@@ -61,3 +61,18 @@ Found while proving that the app is untouched. The dev bar loads the map's copy 
 
 - A (recommended). Accept it until the release, and fix it with the release: the dev bar fetches the copy by a fixed name, or the DevBar chunk is left out of production. It is a change under `src/`, which this task could not make.
 - B. Leave it for good. The cost is a larger download for returning readers after a deploy that follows a map change.
+
+## Round 3 (2026-12-05)
+
+Q5 is ruled by the owner (A) and built: see SUMMARY.md, "Round 3". Q6 is ruled and goes to another builder.
+
+### Q7. For the owner: which sign is due next for the six lived forms
+
+The ruling on Q5 put `per_next_sign: "戊申"` on all 12 variables written again for each year sign, and that is what is built. Six of the 12 are lived forms (`tpl_year · lived.animal`, `lived.closing`, `lived.feel`, `lived.makeup`, `lived.mantra`, `lived.seasons`). Their one written sign is 乙巳. The sentence the map holds for them reads: "By 4 February 2027 the lived form of 丙午 and the Fire Goat painting. By 1 July 2027 the year after, 戊申." So the lived form due first is 丙午, and the lived form of 戊申 comes two years after it. Today the six templates hold 92 empty slots for the lived form of 戊申 and none for the lived form of 丙午.
+
+- A (recommended). Set `per_next_sign` of the six lived variables to `丙午`. One word in six records of `variables.json`, then the ordered tool sequence. The 92 slots change their sign and their names (`lived.closing.丙午.grow`). No number changes: 184 units, 909 to write. A value a writer has typed into a slot of 戊申 by then is kept and said, under `values_with_no_slot`.
+- B. Leave 戊申 on all 12, as ruled.
+
+Nothing was done for this beyond the ruling: it changes which lines a writer is asked for first.
+
+A second point on the same slots, for the owner to know and not to rule: the year animal has a slot for all 25 landings of the sign due, and the map says a sign reaches 13 to 21 of them and does not name which. The template says so.

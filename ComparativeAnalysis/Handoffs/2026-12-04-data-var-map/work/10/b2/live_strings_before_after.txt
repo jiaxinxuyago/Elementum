@@ -1,0 +1,12 @@
+Text of the dev bar in the built files of the live build: files that hold it, before B23 and after.
+  DevBar           before 1   after 0
+  dataVarMap       before 1   after 0
+  __schemaPage     before 0   after 0
+  __screen\b       before 2   after 0
+  data-devbar      before 1   after 0
+  DEV ONLY         before 1   after 0
+  Jump to Screen   before 1   after 0
+  elm.dev.design   before 1   after 0
+  elm.dev.device   before 1   after 0
+JavaScript in assets/: 3208125 bytes before, 3144170 bytes after.
+Still in the main chunk, as before, and never run on a live build (IS_DEV is false): the dev hooks of App.jsx (window.__goto, __screens, __seedBirth and the like).

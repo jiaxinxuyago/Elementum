@@ -1,0 +1,12 @@
+(c) One character of src/components/dev/dataVarMap.generated.json changed (the first character of its hash, 0 to 1), then a build without dev tools.
+
+AFTER B23: the build with the changed map against the build with the map as it is
+  all 334 files: same names, same bytes (sha256 of every file compared). 0 renamed, 0 changed.
+
+BEFORE B23 (the same tree with App.jsx as committed in ab3f148): the same one character
+  before: 335 files   after: 335 files
+  gone: 0  
+  new: 0  
+  same name and same bytes: 310
+  renamed (the hash in the name changed): 23
+  same name, other bytes: 2  index.html, sw.js

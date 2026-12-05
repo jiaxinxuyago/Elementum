@@ -5,12 +5,12 @@ The buddy check (`work/9check/CHECK.md`) failed the work on two must-fix faults 
 ### What is not done, or is weak, in round 3
 
 1. **The six lived variables carry 戊申 as the sign due, as ruled, and the map's own sentence says their next lived sign is 丙午.** The ruling put `per_next_sign: "戊申"` on all 12 variables. For the six lived forms (`tpl_year · lived.*`) the sentence the map holds reads "By 4 February 2027 the lived form of 丙午". So their 92 empty slots are for the lived form of 戊申, which is due after the lived forms of 丙午 and 丁未. The field takes one sign for each variable, so the change is one word in six records. Question Q7.
-2. **The year animal has a slot for all 25 landings of 戊申, and the map says a sign reaches fewer.** The map counts 25 units a sign for `tpl_year · animal` and `tpl_year · lived.animal` and says the reach is 21 of 25 for 丙午 and 丁未 and 13 for 乙巳. It does not name the landings 戊申 reaches. So each template has 25 empty slots and says this in its `each_year_sign` note. Up to 4 lines (animal) and up to 12 (lived) may be written for a landing no reader reaches, as happened for the signs written.
+2. **The year animal has a slot for all 25 landings of 戊申, and the map says a sign reaches fewer.** The map counts 25 units a sign for `tpl_year · animal` and `tpl_year · lived.animal` and says the reach is 21 of 25 for 丙午 and 丁未 and 13 for 乙巳. It does not name the landings 戊申 reaches. So each template has 25 empty slots and says this in its `each_year_sign` note. By the map's reach of 13 to 21, between 4 and 12 of the 25 slots are for a landing the sign does not reach. The same happened for the signs written: 8 and 12 of their lines are written and out of reach.
 3. **Three axes with slots of the due sign stay in the tier "to home".** `LANDING`, `POLE` and `FAMILY·PERIOD·POLE` sit under `00_NEW_AXES/2_TO_HOME/`, and their cards say "nothing waits to be written" (a sentence of the source). The tier follows ruling 29: it turns on a planned or partial variable, and the year lines are live and counted apart. No folder moved. REA_03 now says under its part 2 that the lines of the sign due are counted apart.
-4. **The builds were run again for production only** (see the gates). The dev build with `VITE_DEVTOOLS=1` was not run again: nothing under `src` changed but the generated copy, as in rounds 1 and 2.
+4. **The build was run again for production only.** 335 files, 310 byte for byte the parent's, 25 with a new hashed name and the same code, 0 that differ in content (`builds_compare_round3.log`). That is the result of rounds 1 and 2, and its cause is Q6, which is ruled and goes to another builder. The build with `VITE_DEVTOOLS=1` was not run again: under `src` only the generated copy changed, as before.
 5. **A check that is stricter than the ruling S5 in one case.** A template a person has changed (its seal is broken) fails when one of its station pointers names a key the station does not hold today. The ruling makes "the key is gone" a warning. It stays a warning for every template nobody touched, which is the case of another session. I made the hand-changed case a failure because the tool cannot tell there a pointer a person retyped from a key the station dropped, and the file is left as it is.
 6. **A one-time flag stays in the tool: `--adopt-unsealed`.** The 359 templates of rounds 1 and 2 had no seal. I ran `node tools/build-data-var-map.mjs --adopt-unsealed` once to seal them. A template with no seal is otherwise held as a hand-made file. The flag is of use again only if a template from before round 3 comes back (an old branch merged in).
-7. **A deletion by hand is not held.** A slot line or a header line a person deletes is written again by the tool, and nothing typed is lost. `--check` fails on it until the tool has run.
+7. **A deletion by hand is not held.** A slot line or a header line a person deletes is written again by the tool, and nothing typed is lost. `--check` fails on it until the tool has run. One rare case is held all the same: a line deleted by hand in a template that is also behind the station. The message then names a line of the header the tool wrote (tried: `slot_count.pointer: 54`), and deleting that line, as the message says, lets the tool write the file again (tried on a scratch copy).
 8. **The variable name `Hour chip line (cast without your hour)` is in a template header.** The map held that name before this work. Four of its words open the reader line. The line itself is in no template (S1).
 9. Items 1 to 5 and 8 to 12 of the first list below still stand. Item 6 is done (Q5). Item 7 is replaced by S5 in this round.
 
@@ -66,7 +66,7 @@ The buddy check (`work/9check/CHECK.md`) failed the work on two must-fix faults 
 | `tools/backup-customer-data.mjs` 100 | the backup folder | cannot (never edited) |
 | `tools/domains-gate`, `tools/routines`, the `.ps1` files, root `tools/*.mjs`, `Elementum_App/workers`, `supabase/migrations` | no station folder | no mention of the station |
 
-The two READMEs name `validate-template.mjs` and say the rule for a script that lists a station folder. Proof: the checker's command now exits with the validator's own verdict, and `npm run check` passes.
+The two READMEs name `validate-template.mjs` and say the rule for a script that lists a station folder. Proof: the checker's command now ends with the validator's own result line, and `npm run check` passes.
 
 **M2. The tool never erases what a person typed.** Each template carries a `seal`: a sha256 of the whole file as the tool writes it, less the values. A true seal means the file holds nothing typed by hand but values. A broken seal makes the tool compare the file with what it would itself write. Anything on disk the tool would not write holds the file: it is not written, the tool prints the file, the place and the first words, says what to do, writes the other files and exits 1. `--check` and the twin tool say the same words and exit 1. No message for a held file says "run the tool". Proof: `work/9/proof_hand_changes.sh`, log `proof_hand_changes.log`. The checker's cases: (1) a line under another key of a slot, (2) `"state":"written"` with a key `line`, (3) a second copy of a slot with its own value, (4) words typed into a station pointer. Mine: (5) a key of the person's own at the top and words over a header line, (6) words over the reason of a row and the same key twice in one slot, (8) a code pointer changed, (9) a row of another shape in `values_with_no_slot`. In each: check exit 1, run exit 1, the file byte for byte the same (sha256 printed), and grep finds the words on disk after the tool and after the twin tool.
 
@@ -84,7 +84,27 @@ The two READMEs name `validate-template.mjs` and say the rule for a script that 
 
 ### The gates of round 3
 
-GATES_PLACEHOLDER
+All on the final tools, in `wtG/Elementum_App`. Logs: `gates_round3.log`, `npm_check_round3.log`.
+
+| Gate | Result |
+|---|---|
+| `node tools/build-data-var-map.mjs` | exit 0, wrote 0 |
+| `node tools/build-template-twins.mjs` | exit 0 |
+| `node tools/build-data-var-map.mjs` again | exit 0, "wrote 0, unchanged 1416" |
+| `node tools/build-data-var-map.mjs --check` | exit 0, 914 generated files agree, no warning |
+| The twin tool a second time | exit 0. The hash of every file under `Reading/Database/templates` is the same before it, after its first run and after its second |
+| `node tools/export-reading-templates.mjs --check` | exit 0 |
+| `node tools/qa-data-var-map.mjs` | exit 0. Recount: 197 of 197 station variables hold the lines the map counts, no warning. The 30 cells with no line equal the code. The members of 22 axes equal the lists made again from the code |
+| The checker's M1 command | the validator runs its gate and prints its FAIL line for the page, as at the parent. No crash |
+| `npm run check` | NPM_RESULT |
+| REA_03 | 401 KB (limit 450). Section 4b: 50 rows, the same sha256 as at the parent of `1ddca01` |
+| No station JSON changed | `git diff` against the parent of `1ddca01`, under `by_axis/json`, less the templates and the cards: empty |
+| Under `src` | one file changed: `components/dev/dataVarMap.generated.json` |
+| Production build | see item 4 above |
+| The checker's scripts, run again | `ptr.mjs`: 7,610 of 7,610 station pointers lead to a key that holds text, none pointed at twice. `ptr4.mjs`: 162 picture pointers, 0 files missing, 0 keys that name nothing. `count.mjs`: 359 templates, 11,166 slots, 8,707, 756, 909, 794, no value filled. `words2.mjs`: see S1. `derive.mjs`: 12 of the 14 lists it makes match member for member, and the other two are the two its own output explains. `axes.json` did not change in round 3 |
+| The four proofs | PROOF_RESULT |
+
+Size: the 359 templates are 3.8 MB together (3.5 MB in round 2: the seal and its note, and 184 slots).
 
 ### Files of round 3 in this folder
 
