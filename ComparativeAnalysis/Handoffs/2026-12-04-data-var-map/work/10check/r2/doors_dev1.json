@@ -1,0 +1,213 @@
+{
+ "pillars": {
+  "tapped": true,
+  "codex": {
+   "hash": "#/app-codex",
+   "journey": null,
+   "head": "THE REFERENCE The Codex The eight characters, explained plainly 四柱 Wha"
+  },
+  "back": "Back",
+  "after": {
+   "hash": "#/app-pillars",
+   "journey": null,
+   "head": "YOUR ENERGIES · PILLAR CHART FOUR PILLARS · EIGHT CHARACTERS YEAR 乙 亥 "
+  },
+  "errors": 0
+ },
+ "day": {
+  "tapped": true,
+  "codex": {
+   "hash": "#/app-codex",
+   "journey": null,
+   "head": "THE REFERENCE The Codex The eight characters, explained plainly 四柱 Wha"
+  },
+  "back": "Back",
+  "after": {
+   "hash": "#/app-day",
+   "journey": null,
+   "head": "ALMANAC · DAY SATURDAY 5 DEC · A WATER DAY Water loosens your tongue, "
+  },
+  "errors": 0
+ },
+ "month": {
+  "tapped": true,
+  "codex": {
+   "hash": "#/app-codex",
+   "journey": null,
+   "head": "THE REFERENCE The Codex The eight characters, explained plainly 四柱 Wha"
+  },
+  "back": "Back",
+  "after": {
+   "hash": "#/app-month",
+   "journey": null,
+   "head": "ALMANAC · MONTH 7 NOV TO 6 DEC · AN EARTH MONTH Earth keeps you in you"
+  },
+  "errors": 0
+ },
+ "year": {
+  "tapped": true,
+  "codex": {
+   "hash": "#/app-codex",
+   "journey": null,
+   "head": "THE REFERENCE The Codex The eight characters, explained plainly 四柱 Wha"
+  },
+  "back": "Back",
+  "after": {
+   "hash": "#/app-year",
+   "journey": null,
+   "head": "ALMANAC · YEAR THE YEAR BEFORE Wood Snake THIS YEAR Fire Horse THE YEA"
+  },
+  "errors": 0
+ },
+ "compat": {
+  "tapped": true,
+  "codex": {
+   "hash": "#/app-codex",
+   "journey": null,
+   "head": "THE REFERENCE The Codex The eight characters, explained plainly 四柱 Wha"
+  },
+  "back": "Back",
+  "after": {
+   "hash": "#/app-compat",
+   "journey": null,
+   "head": "YOUR CIRCLE YOU The Blade YANG METAL 72 % THEM The Field YIN EARTH MET"
+  },
+  "errors": 0
+ },
+ "guidance_card": {
+  "tapped": true,
+  "codex": {
+   "hash": "#/app-codex",
+   "journey": null,
+   "head": "THE REFERENCE The Codex The eight characters, explained plainly 四柱 Wha"
+  },
+  "back": "Back",
+  "after": {
+   "hash": "#/app-guidance",
+   "journey": "gcat",
+   "head": "Guidance You know your five energies. Four readings look at the same c"
+  },
+  "errors": 0
+ },
+ "guidance_any": {
+  "tapped": true,
+  "codex": {
+   "hash": "#/app-codex",
+   "journey": null,
+   "head": "THE REFERENCE The Codex The eight characters, explained plainly 四柱 Wha"
+  },
+  "back": "Back",
+  "after": {
+   "hash": "#/app-guidance",
+   "journey": "gcat",
+   "head": "Guidance You know your five energies. Four readings look at the same c"
+  },
+  "errors": 0
+ },
+ "chapters": {
+  "tapped": true,
+  "codex": {
+   "hash": "#/app-codex",
+   "journey": null,
+   "head": "THE REFERENCE The Codex The eight characters, explained plainly 四柱 Wha"
+  },
+  "back": "Back",
+  "after": {
+   "hash": "#/app-guidance",
+   "journey": "chapters",
+   "head": "GUIDANCE · LIFE CHAPTERS 13 of 13 · 4 min The Late Chapter FROM AGE 48"
+  },
+  "errors": 0
+ },
+ "stars": {
+  "tapped": true,
+  "codex": {
+   "hash": "#/app-codex",
+   "journey": null,
+   "head": "THE REFERENCE The Codex The eight characters, explained plainly 四柱 Wha"
+  },
+  "back": "Back",
+  "after": {
+   "hash": "#/app-guidance",
+   "journey": "stars",
+   "head": "GUIDANCE · STARS 13 of 13 · 3 min GUESTS YOUR YEARS BRING 2030 THE QUI"
+  },
+  "errors": 0
+ },
+ "blueprint": {
+  "tapped": true,
+  "codex": {
+   "hash": "#/app-codex",
+   "journey": null,
+   "head": "THE REFERENCE The Codex The eight characters, explained plainly 四柱 Wha"
+  },
+  "back": "Back",
+  "after": {
+   "hash": "#/app-guidance",
+   "journey": "blueprint",
+   "head": "GUIDANCE · ENERGY BLUEPRINT 9 of 9 · 2 min 4 · PAIRINGS AND CLASHES DA"
+  },
+  "errors": 0
+ },
+ "reading_chapters": {
+  "tapped": true,
+  "codex": {
+   "hash": "#/app-codex",
+   "journey": null,
+   "head": "THE REFERENCE The Codex The eight characters, explained plainly 四柱 Wha"
+  },
+  "back": "Back",
+  "after": {
+   "hash": "#/app-reading",
+   "journey": "catalogue",
+   "head": "YOUR READING YOU ARE The Blade Birth chart › Mind mode. Your chart is "
+  },
+  "errors": 0
+ },
+ "word_sheet": {
+  "tapped": true,
+  "codex": {
+   "hash": "#/app-codex",
+   "journey": null,
+   "head": "THE REFERENCE The Codex The eight characters, explained plainly 四柱 Wha"
+  },
+  "back": "Back",
+  "after": {
+   "hash": "#/app-reading",
+   "journey": "catalogue",
+   "head": "YOUR READING YOU ARE The Blade Birth chart › Mind mode. Your chart is "
+  },
+  "errors": 0
+ },
+ "address": {
+  "back": "Back",
+  "after": {
+   "hash": "#/app-guidance",
+   "journey": "gcat",
+   "head": "Guidance You know your five energies. Four readings look at the same c"
+  }
+ },
+ "stale": {
+  "codex": {
+   "hash": "#/app-codex",
+   "journey": null,
+   "head": "THE REFERENCE The Codex The eight characters, explained plainly 四柱 Wha"
+  },
+  "back": "Back",
+  "after": {
+   "hash": "#/app-today",
+   "journey": null,
+   "head": "YOUR ALMANAC Across time TODAY · SAT 5 DEC · A WATER DAY Water loosens"
+  }
+ },
+ "hop1": {
+  "hash": "#/app-day",
+  "journey": null,
+  "head": "ALMANAC · DAY SATURDAY 5 DEC · A WATER DAY Water loosens your tongue, "
+ },
+ "hop2": {
+  "hash": "#/app-guidance",
+  "journey": "gcat",
+  "head": "Guidance You know your five energies. Four readings look at the same c"
+ }
+}

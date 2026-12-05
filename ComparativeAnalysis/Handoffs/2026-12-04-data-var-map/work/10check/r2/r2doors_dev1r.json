@@ -1,0 +1,152 @@
+{
+ "free_guidance_tile": {
+  "tapped": true,
+  "opened": {
+   "hash": "#/app-codex",
+   "journey": null,
+   "head": "THE REFERENCE The Codex The eight characters, explained plai"
+  },
+  "back": "Back",
+  "after": {
+   "hash": "#/app-guidance",
+   "journey": "gcat",
+   "head": "Guidance You know your five energies. Four readings look at "
+  },
+  "errors": 0
+ },
+ "free_word_sheet": {
+  "tapped": true,
+  "opened": {
+   "hash": "#/app-codex",
+   "journey": null,
+   "head": "THE REFERENCE The Codex The eight characters, explained plai"
+  },
+  "back": "Back",
+  "after": {
+   "hash": "#/app-reading",
+   "journey": "catalogue",
+   "head": "YOUR READING YOU ARE The Blade Birth chart › Mind mode. Your"
+  },
+  "errors": 0
+ },
+ "free_reveal": {
+  "tapped": true,
+  "opened": {
+   "hash": "#/app-codex",
+   "journey": null,
+   "head": "THE REFERENCE The Codex The eight characters, explained plai"
+  },
+  "back": "Back",
+  "after": {
+   "hash": "#/app-reading",
+   "journey": "catalogue",
+   "head": "YOUR READING YOU ARE The Blade Birth chart › Mind mode. Your"
+  },
+  "errors": 0
+ },
+ "free_resonance_profile": {
+  "tapped": true,
+  "opened": {
+   "hash": "#/chart-resonance",
+   "journey": null,
+   "head": "Back CHART RESONANCE Discover your birth hour Traditional re"
+  },
+  "back": "Back",
+  "after": {
+   "hash": "#/app-profile",
+   "journey": null,
+   "head": "YOUR PROFILE Account & Settings BIRTH DATA BIRTH DATE 1995 /"
+  },
+  "errors": 0
+ },
+ "free_resonance_pillars": {
+  "tapped": true,
+  "opened": {
+   "hash": "#/chart-resonance",
+   "journey": null,
+   "head": "Back CHART RESONANCE Discover your birth hour Traditional re"
+  },
+  "back": "Back",
+  "after": {
+   "hash": "#/app-pillars",
+   "journey": null,
+   "head": "YOUR ENERGIES · PILLAR CHART FOUR PILLARS · EIGHT CHARACTERS"
+  },
+  "errors": 0
+ },
+ "advisor_guidance_tile": {
+  "tapped": true,
+  "opened": {
+   "hash": "#/app-codex",
+   "journey": null,
+   "head": "THE REFERENCE The Codex The eight characters, explained plai"
+  },
+  "back": "Back",
+  "after": {
+   "hash": "#/app-guidance",
+   "journey": "gcat",
+   "head": "Guidance You know your five energies. Four readings look at "
+  },
+  "errors": 0
+ },
+ "advisor_word_sheet": {
+  "tapped": true,
+  "opened": {
+   "hash": "#/app-codex",
+   "journey": null,
+   "head": "THE REFERENCE The Codex The eight characters, explained plai"
+  },
+  "back": "Back",
+  "after": {
+   "hash": "#/app-reading",
+   "journey": "catalogue",
+   "head": "YOUR READING YOU ARE The Blade Birth chart › Mind mode. Your"
+  },
+  "errors": 0
+ },
+ "advisor_reveal": {
+  "tapped": true,
+  "opened": {
+   "hash": "#/app-codex",
+   "journey": null,
+   "head": "THE REFERENCE The Codex The eight characters, explained plai"
+  },
+  "back": "Back",
+  "after": {
+   "hash": "#/app-reading",
+   "journey": "catalogue",
+   "head": "YOUR READING YOU ARE The Blade Birth chart › Mind mode. Your"
+  },
+  "errors": 0
+ },
+ "advisor_resonance_profile": {
+  "tapped": true,
+  "opened": {
+   "hash": "#/chart-resonance",
+   "journey": null,
+   "head": "Back CHART RESONANCE Discover your birth hour Traditional re"
+  },
+  "back": "Back",
+  "after": {
+   "hash": "#/app-profile",
+   "journey": null,
+   "head": "YOUR PROFILE Account & Settings BIRTH DATA BIRTH DATE 1995 /"
+  },
+  "errors": 0
+ },
+ "advisor_resonance_pillars": {
+  "tapped": true,
+  "opened": {
+   "hash": "#/chart-resonance",
+   "journey": null,
+   "head": "Back CHART RESONANCE Discover your birth hour Traditional re"
+  },
+  "back": "Back",
+  "after": {
+   "hash": "#/app-pillars",
+   "journey": null,
+   "head": "YOUR ENERGIES · PILLAR CHART FOUR PILLARS · EIGHT CHARACTERS"
+  },
+  "errors": 0
+ }
+}
