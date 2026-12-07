@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable tpl_cycle_line · relation_labels, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:6e637f47fa9ca65a7a952efc5f70b7c9c142708607426f39608ca7e19d0ecd36",
-  "seal_parts": "7590a305dc78feed48915f89baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc819796ffbffe964d0957973fe8248ad1d2c354c76398c9e5d0e3e3a5226d3f4ef2a98218a06f81d374d511c332b6fa9d7a3c203d6991490f6f3f7fe9b3d5ca7c8cb0365667f9d43ee0c7aa2276d7497a0671294912ec5c5ad73229f62b8381cec48518ba39de8287d5e165b0b7f79a9aebbf71b128993eb04070926d95210aa1e3cb841448e261eabd3ccf24aece2f8429590e53",
+  "seal": "sha256:5db8ec3cad8c17634732f14b171780e6c86354496e4f1d4957ef623ad03f0397",
+  "seal_parts": "7590a305dc78feed48915f89baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc819796ffbffe964d0957973fe8248ad1d2c354c76398c9e5d0e3e3a5226d3f4ef2a98218a06f81d374d511c332b6fa9d7a3c203d6991490f6f3f7fe9b3d5ca7c8cb0365667f9d43ee0c7aa2276d7497a0671294912ec5c5ad73229f62b8381cec48518ba39de8287d5e165b0b7f79a9aebbf71b128993eb0b6f70c7bbcd22a2aaeb7da218b5c2402b2743a3086f8f73b",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -60,13 +60,12 @@
     "to_write": 0,
     "unreachable": 0
   },
-  "slots_listed": "by station key",
-  "slot_note": "The lines of this variable do not sort onto the 5 members of FAMILY by their keys, so each is listed by its station key.",
+  "slots_listed": "by member",
   "slots": [
-    {"slot":"relation_labels.own","member":null,"state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_cycle_line.json","key":"candidates.relation_labels.own"}},
-    {"slot":"relation_labels.feeds","member":null,"form":"feeds","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_cycle_line.json","key":"candidates.relation_labels.feeds"}},
-    {"slot":"relation_labels.tames","member":null,"form":"tames","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_cycle_line.json","key":"candidates.relation_labels.tames"}},
-    {"slot":"relation_labels.you_feed","member":null,"state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_cycle_line.json","key":"candidates.relation_labels.you_feed"}},
-    {"slot":"relation_labels.you_tame","member":null,"form":"you_tame","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_cycle_line.json","key":"candidates.relation_labels.you_tame"}}
+    {"slot":"relation_labels.own","member":"body","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_cycle_line.json","key":"candidates.relation_labels.own"}},
+    {"slot":"relation_labels.feeds","member":"mind","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_cycle_line.json","key":"candidates.relation_labels.feeds"}},
+    {"slot":"relation_labels.you_feed","member":"expression","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_cycle_line.json","key":"candidates.relation_labels.you_feed"}},
+    {"slot":"relation_labels.you_tame","member":"action","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_cycle_line.json","key":"candidates.relation_labels.you_tame"}},
+    {"slot":"relation_labels.tames","member":"order","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_cycle_line.json","key":"candidates.relation_labels.tames"}}
   ]
 }

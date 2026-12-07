@@ -230,7 +230,8 @@
           "seal",
           "feeds you",
           "印",
-          "Root"
+          "Root",
+          "feeds"
         ],
         "expression": [
           "output",
@@ -242,13 +243,15 @@
           "wealth",
           "you shape",
           "財",
-          "Drive"
+          "Drive",
+          "you tame"
         ],
         "order": [
           "officer",
           "shapes you",
           "官殺",
-          "Duty"
+          "Duty",
+          "tames"
         ]
       },
       "of": [],
@@ -842,6 +845,41 @@
         "建禄": "Self-made structure",
         "月刃": "Rival structure",
         "月劫": "Rival structure"
+      },
+      "aliases": {
+        "正官": [
+          "zhengguan_ge"
+        ],
+        "七杀": [
+          "qisha_ge"
+        ],
+        "正财": [
+          "zhengcai_ge"
+        ],
+        "偏财": [
+          "piancai_ge"
+        ],
+        "正印": [
+          "zhengyin_ge"
+        ],
+        "偏印": [
+          "pianyin_ge"
+        ],
+        "食神": [
+          "shishen_ge"
+        ],
+        "伤官": [
+          "shangguan_ge"
+        ],
+        "建禄": [
+          "jianlu_ge"
+        ],
+        "月刃": [
+          "yueren_ge"
+        ],
+        "月劫": [
+          "yuejie_ge"
+        ]
       },
       "of": [],
       "unreachable": null,

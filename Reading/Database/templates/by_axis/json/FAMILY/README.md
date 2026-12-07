@@ -13,7 +13,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Kind | primitive |
 | Count | 5 |
 | Members | `body`, `mind`, `expression`, `action`, `order` |
-| Other keys for a member | `body` = self, own, 比劫, Core. `mind` = resource, seal, feeds you, 印, Root. `expression` = output, you feed, 食傷, Voice. `action` = wealth, you shape, 財, Drive. `order` = officer, shapes you, 官殺, Duty |
+| Other keys for a member | `body` = self, own, 比劫, Core. `mind` = resource, seal, feeds you, 印, Root, feeds. `expression` = output, you feed, 食傷, Voice. `action` = wealth, you shape, 財, Drive, you tame. `order` = officer, shapes you, 官殺, Duty, tames |
 | Basis | The ten gods in their five families (比劫, 印, 食傷, 財, 官殺). It is the same class as the five relations an element can hold to the Day Master. The app names them the five functions: Body, Mind, Expression, Action, Order. |
 | Proof of the count | src/content/k2.js · K2_FUNCTIONS:33. aliases (ruling 3): body = self = own = 比劫. mind = resource = seal = feeds you = 印. expression = output = you feed = 食傷. action = wealth = you shape = 財. order = officer = shapes you = 官殺. journeyData.js FAMILY_FN keys: self, resource, output, wealth, officer. mergedReading.js RELATION_LABELS keys: own, feeds, tames, you_feed, you_tame. engine/almanac/index.js FN_OF_FAMILY uses seal for resource. The station folders FAMILY and FUNCTION_METRICS are both keyed by it |
 | Station folder | `by_axis/json/FAMILY/` |

@@ -62,50 +62,127 @@
       "月劫"
     ]
   },
-  "station_rows": [
+  "members": [
     {
-      "key": "STRUCTURE jianlu_ge · reading",
-      "text": "Your chart takes its shape from your own strength, with little handed down and most things built by hand. You do best where effort is paid to you directly. You are proudest of what you made with nobody's help."
+      "member": "正官",
+      "name": "Magistrate structure",
+      "state": "written",
+      "lines": [
+        {
+          "key": "STRUCTURE zhengguan_ge · reading",
+          "text": "Your chart is built around duty kept and a role held in public. You do best inside a clear order, with a title and terms written down. You keep your word long after others have bent theirs."
+        }
+      ]
     },
     {
-      "key": "STRUCTURE piancai_ge · reading",
-      "text": "Your chart runs on range, money that moves and openings that arrive through side doors. You do best with several things in play at once, a deal here and a contact there. You earn most where you are free to roam."
+      "member": "七杀",
+      "name": "General structure",
+      "state": "written",
+      "lines": [
+        {
+          "key": "STRUCTURE qisha_ge · reading",
+          "text": "Your chart answers to pressure, the hard test and the person who pushes back. You rise when the risk is real and the deadline is close. In the thick of a fight, you are at your steadiest."
+        }
+      ]
     },
     {
-      "key": "STRUCTURE pianyin_ge · reading",
-      "text": "At the centre of your chart sits private study, the unusual knowledge few people around you share. You are at your best in a niche of your own, on a problem nobody else can read. You rely on what you worked out more than on what you were taught."
+      "member": "正财",
+      "name": "Steward structure",
+      "state": "written",
+      "lines": [
+        {
+          "key": "STRUCTURE zhengcai_ge · reading",
+          "text": "Your chart is built around money kept and value earned. You do best when the work in front of you has a clear return, and you trust a slow, sure gain over a fast one."
+        }
+      ]
     },
     {
-      "key": "STRUCTURE qisha_ge · reading",
-      "text": "Your chart answers to pressure, the hard test and the person who pushes back. You rise when the risk is real and the deadline is close. In the thick of a fight, you are at your steadiest."
+      "member": "偏财",
+      "name": "Horizon structure",
+      "state": "written",
+      "lines": [
+        {
+          "key": "STRUCTURE piancai_ge · reading",
+          "text": "Your chart runs on range, money that moves and openings that arrive through side doors. You do best with several things in play at once, a deal here and a contact there. You earn most where you are free to roam."
+        }
+      ]
     },
     {
-      "key": "STRUCTURE shangguan_ge · reading",
-      "text": "Your chart turns on a sharp voice and a talent that refuses to sit quietly. You shine where you are judged on what you do, on a stage or under your own name. When nobody stands over you, you do your finest work."
+      "member": "正印",
+      "name": "Sage structure",
+      "state": "written",
+      "lines": [
+        {
+          "key": "STRUCTURE zhengyin_ge · reading",
+          "text": "Your chart rests on shelter and learning, on teachers who back you and places that look after their own. You do your best work where study is valued and someone senior vouches for you. You repay that care with years of loyalty."
+        }
+      ]
     },
     {
-      "key": "STRUCTURE shishen_ge · reading",
-      "text": "Your chart grows out of ease and appetite, the pleasure of making something well and sharing it. You thrive at your own pace on work you enjoy. You make things with a light hand, and that lightness is what people come back for."
+      "member": "偏印",
+      "name": "Alchemist structure",
+      "state": "written",
+      "lines": [
+        {
+          "key": "STRUCTURE pianyin_ge · reading",
+          "text": "At the centre of your chart sits private study, the unusual knowledge few people around you share. You are at your best in a niche of your own, on a problem nobody else can read. You rely on what you worked out more than on what you were taught."
+        }
+      ]
     },
     {
-      "key": "STRUCTURE yuejie_ge · reading",
-      "text": "Your chart centres on the Rival, on equals who compete with you and share in whatever you have. You work hardest in a team where everyone can see the score. You win more in an open contest than in a quiet deal."
+      "member": "食神",
+      "name": "Artisan structure",
+      "state": "written",
+      "lines": [
+        {
+          "key": "STRUCTURE shishen_ge · reading",
+          "text": "Your chart grows out of ease and appetite, the pleasure of making something well and sharing it. You thrive at your own pace on work you enjoy. You make things with a light hand, and that lightness is what people come back for."
+        }
+      ]
     },
     {
-      "key": "STRUCTURE yueren_ge · reading",
-      "text": "Everything in your chart gathers around the Rival, a hard and competitive will that does not back down. You do best against a real opponent or under strict discipline, and that edge earns its keep when you have something to guard."
+      "member": "伤官",
+      "name": "Virtuoso structure",
+      "state": "written",
+      "lines": [
+        {
+          "key": "STRUCTURE shangguan_ge · reading",
+          "text": "Your chart turns on a sharp voice and a talent that refuses to sit quietly. You shine where you are judged on what you do, on a stage or under your own name. When nobody stands over you, you do your finest work."
+        }
+      ]
     },
     {
-      "key": "STRUCTURE zhengcai_ge · reading",
-      "text": "Your chart is built around money kept and value earned. You do best when the work in front of you has a clear return, and you trust a slow, sure gain over a fast one."
+      "member": "建禄",
+      "name": "Self-made structure",
+      "state": "written",
+      "lines": [
+        {
+          "key": "STRUCTURE jianlu_ge · reading",
+          "text": "Your chart takes its shape from your own strength, with little handed down and most things built by hand. You do best where effort is paid to you directly. You are proudest of what you made with nobody's help."
+        }
+      ]
     },
     {
-      "key": "STRUCTURE zhengguan_ge · reading",
-      "text": "Your chart is built around duty kept and a role held in public. You do best inside a clear order, with a title and terms written down. You keep your word long after others have bent theirs."
+      "member": "月刃",
+      "name": "Rival structure",
+      "state": "written",
+      "lines": [
+        {
+          "key": "STRUCTURE yueren_ge · reading",
+          "text": "Everything in your chart gathers around the Rival, a hard and competitive will that does not back down. You do best against a real opponent or under strict discipline, and that edge earns its keep when you have something to guard."
+        }
+      ]
     },
     {
-      "key": "STRUCTURE zhengyin_ge · reading",
-      "text": "Your chart rests on shelter and learning, on teachers who back you and places that look after their own. You do your best work where study is valued and someone senior vouches for you. You repay that care with years of loyalty."
+      "member": "月劫",
+      "name": "Rival structure",
+      "state": "written",
+      "lines": [
+        {
+          "key": "STRUCTURE yuejie_ge · reading",
+          "text": "Your chart centres on the Rival, on equals who compete with you and share in whatever you have. You work hardest in a team where everyone can see the score. You win more in an open contest than in a quiet deal."
+        }
+      ]
     }
   ]
 }

@@ -185,10 +185,16 @@ const isPrefix = (a, b) => a.length <= b.length && a.every((x, i) => x === b[i])
 // Every line of text under a value, with the way to it: [{ steps: ['gifts', 0, 'phrase'], leaf: 'phrase', names: [] }].
 // `names` holds the name an item of a list gives itself under `key` (a bar of a measure: independence), which the way
 // to the line does not spell.
-function* leafPaths(v, steps = [], name = '', names = []) {
-  if (isText(v)) yield { steps, leaf: name, names }
-  else if (Array.isArray(v)) for (let i = 0; i < v.length; i++) yield* leafPaths(v[i], [...steps, i], name, v[i] && typeof v[i] === 'object' && typeof v[i].key === 'string' ? [...names, v[i].key] : names)
-  else if (v && typeof v === 'object') for (const [k, x] of Object.entries(v)) yield* leafPaths(x, [...steps, k], k, names)
+// `items` names each item of a list on the way that gives itself no name: the word before the list and the item's
+// number from 1 ([{ after: 'gifts', n: 1 }]). The data variable map spells such an item as a form (B29).
+function* leafPaths(v, steps = [], name = '', names = [], items = []) {
+  if (isText(v)) yield { steps, leaf: name, names, items }
+  else if (Array.isArray(v)) for (let i = 0; i < v.length; i++) {
+    const named = v[i] && typeof v[i] === 'object' && typeof v[i].key === 'string'
+    const before = [...steps].reverse().find((x) => typeof x === 'string') ?? null
+    yield* leafPaths(v[i], [...steps, i], name, named ? [...names, v[i].key] : names, named ? items : [...items, { after: before, n: i + 1 }])
+  }
+  else if (v && typeof v === 'object') for (const [k, x] of Object.entries(v)) yield* leafPaths(x, [...steps, k], k, names, items)
 }
 const keptLeaves = (value, rule) => [...leafPaths(value)].filter((l) => !(rule && rule.only && !rule.only.includes(l.leaf)) && !(rule && rule.skip && rule.skip.includes(l.leaf)))
 // The way to a line as a key a reader can follow: candidates.gifts[0].phrase
@@ -285,10 +291,10 @@ export function linesOfVariable(v, claims, st) {
     const all = (st.registry[place.folder] || {})[place.key] || []
     const others = (claims.regClaims[`${place.folder}|${place.key}`] || []).filter((c) => c.files)
     const mine = place.files ? all.filter((x) => place.files.includes(x.file)) : all.filter((x) => !others.some((c) => c.files.includes(x.file)))
-    for (const x of mine) for (const l of keptLeaves(x.value, rule)) out.push({ file: `${place.folder}/${x.file}.json`, key: keyText([place.key, ...l.steps]), tokens: [x.file, ...l.names, ...words(l.steps)] })
+    for (const x of mine) for (const l of keptLeaves(x.value, rule)) out.push({ file: `${place.folder}/${x.file}.json`, key: keyText([place.key, ...l.steps]), tokens: [x.file, ...l.names, ...words(l.steps)], items: l.items })
   } else if (place.shape === 'template') {
     const t = st.templated[place.file]
-    if (t && place.key in t.templates) for (const l of keptLeaves(t.templates[place.key], rule)) out.push({ file: `TEMPLATED/${place.file}.json`, key: keyText([place.key, ...l.steps]), tokens: [...l.names, ...words(l.steps)] })
+    if (t && place.key in t.templates) for (const l of keptLeaves(t.templates[place.key], rule)) out.push({ file: `TEMPLATED/${place.file}.json`, key: keyText([place.key, ...l.steps]), tokens: [...l.names, ...words(l.steps)], items: l.items })
   } else if (place.shape === 'units') {
     const c = (claims.unitClaims[place.file] || []).find((x) => x.v === v)
     for (const u of c ? c.keys.filter((k) => isText(k.text)) : []) {

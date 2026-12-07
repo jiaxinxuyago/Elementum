@@ -1,7 +1,7 @@
 # REA_03 · Reading Generation Schema: the data variable map
 
 <!-- GENERATED:datamap:headline START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 3a1696f4efe0). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 747847f676b7). Do not edit between the marks. -->
 
 - **Axes:** 133, of which 122 live and 11 obsolete. Each has its count, basis and proof in [M3](#m3).
 - **Variables:** 359 on 139 pages and 1,077 fields. By type: reading text 138, vocabulary 84, sentence patterns 68, teaser text 3, icons 10, pictures 13, metrics 26, derived facts 17.
@@ -88,7 +88,7 @@ Everything between two marks is written by `Elementum_App/tools/build-data-var-m
 ## M1 · Flags for the owner
 
 <!-- GENERATED:datamap:flags START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 3a1696f4efe0). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 747847f676b7). Do not edit between the marks. -->
 
 The map holds 133 axes, 359 variables, 139 pages and 1,077 fields. 25 axes are new: 11 have content still to write and 14 are parts or sets of outcomes. Every written axis now has a name and a home in REA_01. 76 classes that were new on 2026-12-04 are named there since 2026-12-05, in the table under the taxonomy. 223 fields home to a special family (67 axes, 116 variables). The totals of every flag, each in its unit, are in M2 under "Flags, counted".
 
@@ -564,7 +564,7 @@ One entry a family: the pages, and on each page the fields that draw it.
 ## M2 · Totals
 
 <!-- GENERATED:datamap:totals START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 3a1696f4efe0). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 747847f676b7). Do not edit between the marks. -->
 
 | What | Count | Split |
 |---|---|---|
@@ -650,7 +650,7 @@ One unit for each number, and the same numbers in this document, in the workbook
 ## M3 · The axis family catalogue (was §1)
 
 <!-- GENERATED:datamap:axes START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 3a1696f4efe0). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 747847f676b7). Do not edit between the marks. -->
 
 133 axes: 122 live and 11 obsolete. An axis family is a class of archetypes: the smallest set of chart facts a field's content differs by. Its count is the number of variants that must exist. A compound is shown with `·` between its parts, and its id joins them with `_`.
 
@@ -994,7 +994,7 @@ In taxonomy order. A class of up to thirty members is listed whole. A larger cla
 | `STEM × 10` | 甲, 乙, 丙, 丁, 戊, 己, 庚, 辛, 壬, 癸 |
 | `BRANCH × 12` | 子, 丑, 寅, 卯, 辰, 巳, 午, 未, 申, 酉, 戌, 亥 |
 | `GOD × 10` | 比肩, 劫财, 食神, 伤官, 偏财, 正财, 七杀, 正官, 偏印, 正印 |
-| `FAMILY × 5` | body, mind, expression, action, order<br>Also keyed as: body = self = own = 比劫 = Core. mind = resource = seal = feeds you = 印 = Root. expression = output = you feed = 食傷 = Voice. action = wealth = you shape = 財 = Drive. order = officer = shapes you = 官殺 = Duty |
+| `FAMILY × 5` | body, mind, expression, action, order<br>Also keyed as: body = self = own = 比劫 = Core. mind = resource = seal = feeds you = 印 = Root = feeds. expression = output = you feed = 食傷 = Voice. action = wealth = you shape = 財 = Drive = you tame. order = officer = shapes you = 官殺 = Duty = tames |
 | `CONDITION × 3` | Overfueled, Balanced, Underfueled<br>Also keyed as: Overfueled = concentrated. Balanced = balanced. Underfueled = open<br>Alias set `BAND`: concentrated, balanced, open |
 | `REMEDY × 2` | Channel, Refill |
 | `STRENGTH × 2` | strong, weak |
@@ -1008,7 +1008,7 @@ In taxonomy order. A class of up to thirty members is listed whole. A larger cla
 | `STAR × 19` | tianyi, wenchang, tiande, yuede, lu, jinyu, jiangxing, hongluan, tianxi, huagai, yima, taohua, yangren, jiesha, wangshen, guchen, guasu, kuigang, kongwang |
 | `STAR_KIND × 2` | help, test |
 | `STAR_FAMILY × 8` | protectors, learned, providers, heart, movers, fierce, solitary, empty |
-| `STRUCTURE × 11` | 正官, 七杀, 正财, 偏财, 正印, 偏印, 食神, 伤官, 建禄, 月刃, 月劫<br>Names: 正官 = Magistrate structure, 七杀 = General structure, 正财 = Steward structure, 偏财 = Horizon structure, 正印 = Sage structure, 偏印 = Alchemist structure, 食神 = Artisan structure, 伤官 = Virtuoso structure, 建禄 = Self-made structure, 月刃 = Rival structure, 月劫 = Rival structure |
+| `STRUCTURE × 11` | 正官, 七杀, 正财, 偏财, 正印, 偏印, 食神, 伤官, 建禄, 月刃, 月劫<br>Names: 正官 = Magistrate structure, 七杀 = General structure, 正财 = Steward structure, 偏财 = Horizon structure, 正印 = Sage structure, 偏印 = Alchemist structure, 食神 = Artisan structure, 伤官 = Virtuoso structure, 建禄 = Self-made structure, 月刃 = Rival structure, 月劫 = Rival structure<br>Also keyed as: 正官 = zhengguan_ge. 七杀 = qisha_ge. 正财 = zhengcai_ge. 偏财 = piancai_ge. 正印 = zhengyin_ge. 偏印 = pianyin_ge. 食神 = shishen_ge. 伤官 = shangguan_ge. 建禄 = jianlu_ge. 月刃 = yueren_ge. 月劫 = yuejie_ge |
 | `STRUCTURE_STATUS × 3` | formed, strained, broken |
 | `BOND × 6` | bind, clash, punish, harm, frame, selfpunish |
 | `TG_PAIRING × 9` | shishen_zhi_sha, shang_guan_pei_yin, xiao_shen_duo_shi, shang_guan_jian_guan, sha_yin_xiang_sheng, bi_jie_duo_cai, shi_shang_sheng_cai, cai_guan_xiang_sheng, guan_yin_xiang_sheng<br>Names: shishen_zhi_sha = 食神制杀, shang_guan_pei_yin = 伤官配印, xiao_shen_duo_shi = 枭神夺食, shang_guan_jian_guan = 伤官见官, sha_yin_xiang_sheng = 杀印相生, bi_jie_duo_cai = 比劫夺财, shi_shang_sheng_cai = 食伤生财, cai_guan_xiang_sheng = 财官相生, guan_yin_xiang_sheng = 官印相生<br>Alias set `PAIRING_RULE`: shishen_zhi_sha, shang_guan_pei_yin, xiao_shen_duo_shi, shang_guan_jian_guan, sha_yin_xiang_sheng, bi_jie_duo_cai, shi_shang_sheng_cai, cai_guan_xiang_sheng, guan_yin_xiang_sheng |
@@ -1130,7 +1130,7 @@ In taxonomy order. A class of up to thirty members is listed whole. A larger cla
 ## M4 · The variables (was §3 to §6)
 
 <!-- GENERATED:datamap:variables START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 3a1696f4efe0). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 747847f676b7). Do not edit between the marks. -->
 
 359 variables: one table a type, sorted by axis in the order of the catalogue. Dormant variables have a table of their own at the end, and 14 keys that hold no content follow them.
 
@@ -1648,7 +1648,7 @@ These never change with the chart, so they are not variables. A page counts them
 ## M5 · The pages: index (was §9)
 
 <!-- GENERATED:datamap:pageindex START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 3a1696f4efe0). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 747847f676b7). Do not edit between the marks. -->
 
 139 pages and 1,077 fields. The tables of every page, one row a field in the form `[UI Field] - [Var] - [AXIS] × [Count]`, are in the generated companion [REA_03A](REA_03A_Data_Variable_Map_Pages.md). They are a file of their own so that each document stays small enough for github.com to render. This index lists every page by area, then in the order of the source. A page id names a page template, not a numbered page: a reading whose page count changes with the chart is one template for each kind of page.
 
@@ -1801,7 +1801,7 @@ These never change with the chart, so they are not variables. A page counts them
 ## M6 · Obsolete (was §8)
 
 <!-- GENERATED:datamap:obsolete START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 3a1696f4efe0). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 747847f676b7). Do not edit between the marks. -->
 
 273 rows: what the app holds and the new design does not use. Nothing here is deleted: the content stays where the row says it lives. Grouped by status. Reasons are quoted from the station as written. Nothing in this list is authored further until the owner rules on it.
 

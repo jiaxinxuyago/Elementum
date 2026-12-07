@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable tpl_type · mode, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:42752e0aa137156e5e50c8967d13618b3668bea9a10c800f6061397b507111a3",
-  "seal_parts": "f6b897fedc78feede4c8a565baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccab5c59054b2c8ea10957973fe8248ad1d2c354c76398c9e5d0e3e3a5226d3f4ef2a98218a06f81d374d511c332b6fa9d7a3c203d6991490f6f3f7fe9b3d5ca7c8cb0365667f9d43ee0c7aa2276d7497a4426c4aa12ec5c5a50fd1ee5bc74b742c48518ba39de8287d5e165b0b7f79a9aebbf71b128993eb04070926d95210aa14909c29efac2dbb397b1069479a7ff6aa86cf421",
+  "seal": "sha256:bd5a96b39b0990fbc95f599fcb3fc021d2dcc4c3db361923e69d81a817e82328",
+  "seal_parts": "f6b897fedc78feede4c8a565baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccab5c59054b2c8ea10957973fe8248ad1d2c354c76398c9e5d0e3e3a5226d3f4ef2a98218a06f81d374d511c332b6fa9d7a3c203d6991490f6f3f7fe9b3d5ca7c8cb0365667f9d43ee0c7aa2276d7497a4426c4aa12ec5c5a50fd1ee5bc74b742c48518ba39de8287d5e165b0b7f79a9aebbf71b128993eb0b6f70c7bb36d4b91570caec0442c2495da7f90ab65240bb2",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -60,13 +60,12 @@
     "to_write": 0,
     "unreachable": 0
   },
-  "slots_listed": "by station key",
-  "slot_note": "The lines of this variable do not sort onto the 5 members of FAMILY by their keys, so each is listed by its station key.",
+  "slots_listed": "by member",
   "slots": [
-    {"slot":"mode.own","member":null,"state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_type.json","key":"candidates.mode.own"}},
-    {"slot":"mode.feeds","member":null,"form":"feeds","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_type.json","key":"candidates.mode.feeds"}},
-    {"slot":"mode.tames","member":null,"form":"tames","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_type.json","key":"candidates.mode.tames"}},
-    {"slot":"mode.you_feed","member":null,"state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_type.json","key":"candidates.mode.you_feed"}},
-    {"slot":"mode.you_tame","member":null,"form":"you_tame","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_type.json","key":"candidates.mode.you_tame"}}
+    {"slot":"mode.own","member":"body","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_type.json","key":"candidates.mode.own"}},
+    {"slot":"mode.feeds","member":"mind","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_type.json","key":"candidates.mode.feeds"}},
+    {"slot":"mode.you_feed","member":"expression","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_type.json","key":"candidates.mode.you_feed"}},
+    {"slot":"mode.you_tame","member":"action","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_type.json","key":"candidates.mode.you_tame"}},
+    {"slot":"mode.tames","member":"order","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_type.json","key":"candidates.mode.tames"}}
   ]
 }

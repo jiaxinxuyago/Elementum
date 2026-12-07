@@ -128,6 +128,14 @@ function sorterOf(axis, map, hanzi) {
   if (!list.length) return null
   if (list.length === 1) return (words) => ({ member: list[0], used: 0, rest: cutDots(words) })
   const byNorm = new Map(list.map((m) => [norm(m), m]))
+  // A part `-` at the end of a member of a compound means "none", and a key spells nothing for it
+  // (正官|formed|none|- is read from zhengguan_ge · status.formed.none). Taken only where no member already reads so.
+  for (const m of list) { const k = norm(m).replace(/(_-)+$/, ''); if (k !== norm(m) && !byNorm.has(k)) byNorm.set(k, m) }
+  // A compound member whose last part has no line of its own falls back to the line that stops before that part, as
+  // the resolver does (depthResolve.js: the note of the path, else the note of the status). The sorter gives such a
+  // key the members it heads, and the slots take the one among them that has no line of its own (B29).
+  const headMap = new Map()
+  if (list.some((m) => m.includes('|'))) for (const m of list) { const p = norm(m).split('_'); if (p.length > 1) { const k = p.slice(0, -1).join('_'); if (!byNorm.has(k)) headMap.set(k, [...(headMap.get(k) || []), m]) } }
   const prefixes = new Set()
   let deepest = 1
   for (const n of byNorm.keys()) { const p = n.split('_'); deepest = Math.max(deepest, p.length); for (let i = 1; i <= p.length; i++) prefixes.add(p.slice(0, i).join('_')) }
@@ -137,11 +145,12 @@ function sorterOf(axis, map, hanzi) {
     const T = tokens.map((t) => norm(t))
     let hit = null
     let clash = false
+    let headHit = null
     const walk = (i, used, joined) => {
       if (joined && byNorm.has(joined)) {
         const m = byNorm.get(joined)
         if (!hit || used.length > hit.used.length) { hit = { member: m, used: [...used] }; clash = false } else if (used.length === hit.used.length && hit.member !== m) clash = true
-      }
+      } else if (joined && headMap.has(joined) && used.length === T.length && (!headHit || used.length > headHit.used.length)) headHit = { member: null, heads: headMap.get(joined), used: [...used] }
       if (used.length >= deepest + 2) return
       for (let j = i; j < T.length; j++) {
         for (const form of new Set([T[j], ...(alias.get(T[j]) || [])])) {
@@ -152,6 +161,7 @@ function sorterOf(axis, map, hanzi) {
     }
     walk(0, [], '')
     if (hit && !clash) return hit
+    if (headHit) return headHit
     if (numeric) { const j = T.findIndex((t) => byNorm.has(t)); if (j >= 0) return { member: byNorm.get(T[j]), used: [j] } }
     return null
   }
@@ -160,7 +170,7 @@ function sorterOf(axis, map, hanzi) {
     let best = null
     for (const toks of [cutDots(words), cutAll(words)]) {
       const hit = find(toks)
-      if (hit && (!best || hit.used.length > best.used)) best = { member: hit.member, used: hit.used.length, rest: toks.filter((_, i) => !hit.used.includes(i)) }
+      if (hit && (!best || hit.used.length > best.used || (best.heads && hit.member))) best = { member: hit.member, heads: hit.heads, used: hit.used.length, rest: toks.filter((_, i) => !hit.used.includes(i)) }
     }
     return best
   }
@@ -340,14 +350,31 @@ function slotsOf(v, axis, ctx, frozen = null) {
     if (x.year_sign) signs.add(x.year_sign)
     placed.push({ id: x.slot, at: x.at, sign: x.year_sign || null, member: x.member ?? null, residue: x.form || '' })
   }
+  // An item of a list that gives itself no name is spelled in the form by its number from 1, after the word of
+  // its list (gifts[0].phrase is the form 1.phrase, reading.mech[2] is mech.3), so the form is short and the same
+  // on every member (B29).
+  const withItems = (words, items = []) => {
+    const out = [...words]; let at = 0
+    for (const { after, n } of items) {
+      const i = after == null ? -1 : out.indexOf(after, at)
+      if (i >= 0) { out.splice(i + 1, 0, String(n)); at = i + 2 } else { out.splice(at, 0, String(n)); at += 1 }
+    }
+    return out
+  }
   for (const l of frozen ? [] : linesOfVariable(v, claims, st)) {
     const toks = cutDots(l.tokens)
     const sign = per ? toks.find((t) => SIGN.test(t)) || null : null
     if (sign) signs.add(sign)
     const rest = per ? toks.filter((t) => !SIGN.test(t)) : toks
     const hit = sorter && members.length ? sorter(rest) : null
-    if (!hit) unsorted++
-    placed.push({ l, sign, member: hit ? hit.member : null, residue: hit ? hit.rest.join('.') : rest.join('.') })
+    if (!hit || !hit.member) unsorted++
+    placed.push({ l, sign, member: hit ? hit.member : null, heads: hit ? hit.heads : null, words: withItems(rest, l.items).join('.'), residue: withItems(hit ? hit.rest : rest, l.items).join('.') })
+  }
+  // a key that heads several members: the one member among them with no line of its own reads it
+  for (const p of placed) {
+    if (p.member || !p.heads) continue
+    const free = p.heads.filter((m) => !placed.some((q) => q.member === m && q.sign === p.sign))
+    if (free.length === 1) { p.member = free[0]; unsorted-- }
   }
   // A line written for a cell that is not a member of the axis is a line no reader reaches. The map counts those
   // lines (written_unreachable). Up to that count they are listed as such. More than that, and the keys do not
@@ -431,7 +458,18 @@ function slotsOf(v, axis, ctx, frozen = null) {
     const notDueWhy = `Not due yet: the member due next is ${v.member_due_next} (owner Q36, the next sign only).`
     for (const n of names) slots.push(notDue ? { slot: uid(n), member: m, state: 'not_due', value: '', why: notDueWhy } : { slot: uid(n), member: m, state: 'empty', value: '', ...(open ? {} : { why: missingWhy }) })
   }
-  for (const p of placed.filter((x) => !x.member)) slots.push(pointer(p, true))
+  // A line written for a cell the axis does not list still gets a member: the words of its key, less a form the
+  // lines of the listed members end in (mind.even.a reads member mind.even, form a). It stays out of reach (B29).
+  const endings = [...new Set(placed.filter((x) => x.member && x.residue).map((x) => x.residue))].sort((a, b) => b.length - a.length)
+  const listed = new Set(members)
+  for (const p of placed.filter((x) => !x.member || !listed.has(x.member))) {
+    if (!frozen && !p.member && p.words) {
+      const end = endings.find((r) => p.words.endsWith(`.${r}`))
+      p.member = end ? p.words.slice(0, -end.length - 1) : p.words
+      p.residue = end || ''
+    }
+    slots.push(pointer(p, true))
+  }
   return { slots, mode: 'by member', missing, due_sign: dueSign, due_slots: slots.filter((x) => x.state === 'empty' && x.year_sign === dueSign && dueSign).length }
 }
 
@@ -735,13 +773,14 @@ const isValue = (x) => !(x === '' || x === null || x === undefined)
 function withValues(t, kept) {
   const rows = (kept && Array.isArray(kept.rows) ? kept.rows : []).map((x) => JSON.parse(JSON.stringify(x)))
   let filled = 0
+  let filledNotDue = 0 // a typed word in a slot that is not due yet: kept in its slot, counted as not due, never as to write
   const fresh = []
   if (kept && kept.values) {
     const seen = new Set()
     for (const s of t.slots) {
       if (!kept.values.has(s.slot)) continue
       seen.add(s.slot)
-      if (s.state === 'empty' || s.state === 'not_due') { s.value = kept.values.get(s.slot); filled++ } else fresh.push({ slot: s.slot, value: kept.values.get(s.slot), why: `The slot is now ${s.state === 'pointer' ? 'a pointer: its line is written elsewhere' : s.state}. The value a writer put here is kept.` })
+      if (s.state === 'empty') { s.value = kept.values.get(s.slot); filled++ } else if (s.state === 'not_due') { s.value = kept.values.get(s.slot); filledNotDue++ } else fresh.push({ slot: s.slot, value: kept.values.get(s.slot), why: `The slot is now ${s.state === 'pointer' ? 'a pointer: its line is written elsewhere' : s.state}. The value a writer put here is kept.` })
     }
     for (const [slot, value] of kept.values) if (!seen.has(slot)) fresh.push({ slot, value, why: 'The map no longer holds this slot. The value a writer put here is kept.' })
   }
@@ -754,7 +793,7 @@ function withValues(t, kept) {
   if (rows.length) t.values_with_no_slot = rows
   else delete t.values_with_no_slot
   reseal(t)
-  return { filled, loose: rows.length, parked }
+  return { filled, filled_not_due: filledNotDue, loose: rows.length, parked }
 }
 
 // The file as text: the header in the two-space layout, and one line a slot, so a writer finds a slot and a diff shows one line.
@@ -891,7 +930,7 @@ export function buildTemplates(map, opts = {}) {
     }
     const { counts, mode } = made
     const hold = disk.hold && disk.hold.length ? { file: from, found: disk.hold } : null
-    const entry = { path: rel, content, variable: v.id, axis: v.axis, folder, counts, filled: merged.filled || 0, loose: merged.loose || 0, parked: hold ? [] : merged.parked || [], mode, type: v.type, status: v.status, behind: behind && !hold, hold }
+    const entry = { path: rel, content, variable: v.id, axis: v.axis, folder, counts, filled: merged.filled || 0, filled_not_due: merged.filled_not_due || 0, loose: merged.loose || 0, parked: hold ? [] : merged.parked || [], mode, type: v.type, status: v.status, behind: behind && !hold, hold }
     files.push(entry)
     byVariable[v.id] = entry
   }
@@ -920,7 +959,7 @@ export function buildTemplates(map, opts = {}) {
     }
   }
   const total = (k) => files.reduce((n, f) => n + f.counts[k], 0)
-  const totals = { templates: files.length, slots: total('slots'), pointer: total('pointer'), computed: total('computed'), to_write: total('to_write'), unreachable: total('unreachable'), not_due: files.reduce((n, f) => n + (f.counts.not_due || 0), 0), filled: files.reduce((n, f) => n + f.filled, 0), by_station_key: files.filter((f) => f.mode === 'by station key').length }
+  const totals = { templates: files.length, slots: total('slots'), pointer: total('pointer'), computed: total('computed'), to_write: total('to_write'), unreachable: total('unreachable'), not_due: files.reduce((n, f) => n + (f.counts.not_due || 0), 0), filled: files.reduce((n, f) => n + f.filled, 0), filled_not_due: files.reduce((n, f) => n + (f.filled_not_due || 0), 0), by_station_key: files.filter((f) => f.mode === 'by station key').length }
   return { files, byVariable, byAxis, totals, strays, homeless }
 }
 

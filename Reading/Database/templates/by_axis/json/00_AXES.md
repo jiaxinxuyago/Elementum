@@ -394,7 +394,7 @@ Every variable has one placeholder template, a JSON file named after the variabl
 | 68 | `STRUCTURE_RULE` | computed | `00_NAMED/STRUCTURE_RULE/` | listed (9) | 1 | 1 | 9 | 9 | 0 | 0 | 0 |
 | 69 | `BREAKER` | computed | `00_NEW_AXES/3_PART_ONLY/BREAKER/` | listed (16) | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 70 | `BREAKER_DETAIL` | computed | `00_NEW_AXES/3_PART_ONLY/BREAKER_DETAIL/` | listed (12) | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 71 | `STRUCTURE_STATE` | computed | `00_NAMED/STRUCTURE_STATE/` | listed (87) | 1 | 1 | 116 | 116 | 0 | 0 | 0 |
+| 71 | `STRUCTURE_STATE` | computed | `00_NAMED/STRUCTURE_STATE/` | listed (87) | 1 | 1 | 117 | 116 | 0 | 0 | 1 |
 | 72 | `SHOWN` | computed | `00_NAMED/SHOWN/` | listed (3) | 1 | 1 | 12 | 12 | 0 | 0 | 0 |
 | 73 | `SEEN_KIND` | computed | `00_NEW_AXES/3_PART_ONLY/SEEN_KIND/` | listed (2) | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 74 | `GATE_SET` | computed | `00_NEW_AXES/3_PART_ONLY/GATE_SET/` | listed (11) | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -449,11 +449,11 @@ Every variable has one placeholder template, a JSON file named after the variabl
 
 | Total | Axes | Templates | Slots | Pointed at | Worked out | To write | Unreachable |
 |---|---|---|---|---|---|---|---|
-| Every live axis | 122 | 359 | 11,166 | 8,707 | 756 | 596 | 794 |
+| Every live axis | 122 | 359 | 11,167 | 8,707 | 756 | 596 | 795 |
 
 ## 8. Every template (359)
 
-One row a variable, in the order of the map. 355 templates list their slots by member. 4 list them by station key, because the keys of the station do not spell the members of the axis (the last column says so).
+One row a variable, in the order of the map. 359 templates list their slots by member. 0 list them by station key, because the keys of the station do not spell the members of the axis (the last column says so).
 
 | Variable | Type | Axis | Template | Slots | Pointed at | Worked out | To write | Unreachable | Slots listed |
 |---|---|---|---|---|---|---|---|---|---|
@@ -542,15 +542,15 @@ One row a variable, in the order of the map. 355 templates list their slots by m
 | `tpl_codex_tests · allies` | text.template | `TEST_RESULT` | [tpl_codex_tests.allies.template.json](00_NAMED/TEST_RESULT/tpl_codex_tests.allies.template.json) | 3 | 2 | 0 | 0 | 1 | by member |
 | `tpl_compat · pairs` | text.reading | `ELEMENT_PAIR_UNORDERED` | [tpl_compat.pairs.template.json](00_NAMED/ELEMENT_PAIR_UNORDERED/tpl_compat.pairs.template.json) | 45 | 45 | 0 | 0 | 0 | by member |
 | `tpl_compat · teaser` | text.teaser | `PAIR_RELATION` | [tpl_compat.teaser.template.json](00_NAMED/PAIR_RELATION/tpl_compat.teaser.template.json) | 5 | 5 | 0 | 0 | 0 | by member |
-| `tpl_cycle_line · relation_labels` | text.vocab | `FAMILY` | [tpl_cycle_line.relation_labels.template.json](FAMILY/tpl_cycle_line.relation_labels.template.json) | 5 | 5 | 0 | 0 | 0 | by station key |
+| `tpl_cycle_line · relation_labels` | text.vocab | `FAMILY` | [tpl_cycle_line.relation_labels.template.json](FAMILY/tpl_cycle_line.relation_labels.template.json) | 5 | 5 | 0 | 0 | 0 | by member |
 | `code.journeyData.REL_HEAD_FALLBACK` | text.template | `FAMILY` | [code.journeyData.REL_HEAD_FALLBACK.template.json](FAMILY/code.journeyData.REL_HEAD_FALLBACK.template.json) | 5 | 5 | 0 | 0 | 0 | by member |
 | `tpl_depth · GOD · missing` | text.reading | `GOD` | [tpl_depth.GOD.missing.template.json](GOD/tpl_depth.GOD.missing.template.json) | 10 | 10 | 0 | 0 | 0 | by member |
 | `tpl_depth · GOD · season_need` | text.reading | `GOD_SHOWN` | [tpl_depth.GOD.season_need.template.json](00_NAMED/GOD_SHOWN/tpl_depth.GOD.season_need.template.json) | 30 | 30 | 0 | 0 | 0 | by member |
 | `tpl_depth · GOD · seen` | text.reading | `GOD_SEEN_KIND` | [tpl_depth.GOD.seen.template.json](00_NAMED/GOD_SEEN_KIND/tpl_depth.GOD.seen.template.json) | 20 | 20 | 0 | 0 | 0 | by member |
 | `tpl_depth · GOD · year_domain` | text.reading | `GOD_DOMAIN` | [tpl_depth.GOD.year_domain.template.json](00_NAMED/GOD_DOMAIN/tpl_depth.GOD.year_domain.template.json) | 30 | 30 | 0 | 0 | 0 | by member |
 | `tpl_depth · SEASON · reading` | text.reading | `STEM_MONTH` | [tpl_depth.SEASON.reading.template.json](00_NAMED/STEM_MONTH/tpl_depth.SEASON.reading.template.json) | 120 | 120 | 0 | 0 | 0 | by member |
-| `tpl_depth · STRUCTURE · reading` | text.reading | `STRUCTURE` | [tpl_depth.STRUCTURE.reading.template.json](00_NAMED/STRUCTURE/tpl_depth.STRUCTURE.reading.template.json) | 11 | 11 | 0 | 0 | 0 | by station key |
-| `tpl_depth · STRUCTURE · status` | text.reading | `STRUCTURE_STATE` | [tpl_depth.STRUCTURE.status.template.json](00_NAMED/STRUCTURE_STATE/tpl_depth.STRUCTURE.status.template.json) | 116 | 116 | 0 | 0 | 0 | by station key |
+| `tpl_depth · STRUCTURE · reading` | text.reading | `STRUCTURE` | [tpl_depth.STRUCTURE.reading.template.json](00_NAMED/STRUCTURE/tpl_depth.STRUCTURE.reading.template.json) | 11 | 11 | 0 | 0 | 0 | by member |
+| `tpl_depth · STRUCTURE · status` | text.reading | `STRUCTURE_STATE` | [tpl_depth.STRUCTURE.status.template.json](00_NAMED/STRUCTURE_STATE/tpl_depth.STRUCTURE.status.template.json) | 117 | 116 | 0 | 0 | 1 | by member |
 | `tpl_depth · TEMPLATED · bond` | text.reading | `BOND_GATE_SET` | [tpl_depth.TEMPLATED.bond.template.json](00_NAMED/BOND_GATE_SET/tpl_depth.TEMPLATED.bond.template.json) | 138 | 134 | 0 | 0 | 4 | by member |
 | `tpl_depth · TEMPLATED · bond.none_hard` | text.reading | `TEMPLATED` | [tpl_depth.TEMPLATED.bond.none_hard.template.json](TEMPLATED/tpl_depth.TEMPLATED.bond.none_hard.template.json) | 2 | 2 | 0 | 0 | 0 | by member |
 | `tpl_depth · TEMPLATED · bridge` | text.reading | `TEMPLATED` | [tpl_depth.TEMPLATED.bridge.template.json](TEMPLATED/tpl_depth.TEMPLATED.bridge.template.json) | 2 | 2 | 0 | 0 | 0 | by member |
@@ -598,7 +598,7 @@ One row a variable, in the order of the map. 355 templates list their slots by m
 | `tpl_stars · TEMPLATED · star_void.own` | text.reading | `TEMPLATED` | [tpl_stars.TEMPLATED.star_void.own.template.json](TEMPLATED/tpl_stars.TEMPLATED.star_void.own.template.json) | 2 | 2 | 0 | 0 | 0 | by member |
 | `tpl_type · name` | text.template | `TEMPLATED` | [tpl_type.name.template.json](TEMPLATED/tpl_type.name.template.json) | 1 | 1 | 0 | 0 | 0 | by member |
 | `tpl_type · pattern` | text.template | `TEMPLATED` | [tpl_type.pattern.template.json](TEMPLATED/tpl_type.pattern.template.json) | 1 | 1 | 0 | 0 | 0 | by member |
-| `tpl_type · mode` | text.vocab | `FAMILY` | [tpl_type.mode.template.json](FAMILY/tpl_type.mode.template.json) | 5 | 5 | 0 | 0 | 0 | by station key |
+| `tpl_type · mode` | text.vocab | `FAMILY` | [tpl_type.mode.template.json](FAMILY/tpl_type.mode.template.json) | 5 | 5 | 0 | 0 | 0 | by member |
 | `tpl_type · needs` | text.template | `NEED_STATE` | [tpl_type.needs.template.json](00_NAMED/NEED_STATE/tpl_type.needs.template.json) | 7 | 7 | 0 | 0 | 0 | by member |
 | `tpl_type · circle` | text.template | `TEMPLATED` | [tpl_type.circle.template.json](TEMPLATED/tpl_type.circle.template.json) | 3 | 3 | 0 | 0 | 0 | by member |
 | `tpl_year · animal` | text.reading | `LANDING` | [tpl_year.animal.template.json](00_NAMED/LANDING/tpl_year.animal.template.json) | 75 | 50 | 0 | 25 | 0 | by member |
@@ -828,8 +828,8 @@ The slots are counted from the templates. The numbers of the map are summed from
 | Slots to write | 596 | 412 units missing: 328 on chart classes (the number REA_03 prints) and 84 on the 7 variables keyed by a year (JIAZI, WORLD_YEAR), where one year is due each year (the member due next only, owner Q36: 313 more units missing are not due yet). And 184 units of the year sign due next on the 12 variables written again for each year sign, 戊申 (92 units on 6 variables) and the lived form of 丙午 (92 units on 6 variables). 596 in all | Equal. |
 | Slots worked out | 756 | 489 units of 26 metrics, never written. 17 derived facts, which have no units | 489 slots of metrics, one a unit. 267 slots of derived facts, one a member, or one for a fact with no axis. |
 | Slots not due yet | 313 | 313 units missing on members that are not the member due next (member_due_next, owner Q36) | Equal. |
-| Slots unreachable | 794 | not a number of the map | The cells of members by forms by alternates for which no line is due. They are the cells cut under `units`, less the lines the station writes for them all the same, which are pointed at and marked out of reach. For text held in code they are the cells the map names under `cells_with_no_line`. |
-| Every slot | 11,166 | 10,643 cells (members by forms by alternates, summed) | More slots than cells: a line written again for each year sign has a slot for each sign written and for the sign due next, a cell that holds several lines has a slot for each, and a fact with no axis has one slot. |
+| Slots unreachable | 795 | not a number of the map | The cells of members by forms by alternates for which no line is due. They are the cells cut under `units`, less the lines the station writes for them all the same, which are pointed at and marked out of reach. For text held in code they are the cells the map names under `cells_with_no_line`. |
+| Every slot | 11,167 | 10,643 cells (members by forms by alternates, summed) | More slots than cells: a line written again for each year sign has a slot for each sign written and for the sign due next, a cell that holds several lines has a slot for each, and a fact with no axis has one slot. |
 
 ### The 6 variables where the slots are not the numbers of the map
 

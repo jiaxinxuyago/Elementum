@@ -968,12 +968,12 @@ function templateSections(c, live) {
   } else L.push('No variable differs.', '')
 
   // ---- what writers have filled: counted on every run, never compared by --check
-  const filled = T.files.filter((f) => f.filled || f.loose)
+  const filled = T.files.filter((f) => f.filled || f.loose || f.filled_not_due)
   L.push('## 10. Slots a writer has filled', '')
   L.push('A writer fills the value of an empty slot in a template. This section counts them on every run of the tool. `--check` does not compare it, so a filled slot never fails the check.', '')
   L.push(FILLED_START)
-  L.push('', `Filled: ${num(t.filled)} of ${num(t.to_write)} slots to write. Still empty: ${num(t.to_write - t.filled)}.`, '')
-  if (filled.length) L.push(...table(['Variable', 'Template', 'Filled', 'To write', 'Values kept with no slot'], filled.map((f) => [tick(f.variable), `[${path.posix.basename(f.path)}](${f.folder}/${path.posix.basename(f.path)})`, num(f.filled), num(f.counts.to_write), num(f.loose)])), '')
+  L.push('', `Filled: ${num(t.filled)} of ${num(t.to_write)} slots to write. Still empty: ${num(t.to_write - t.filled)}.${t.filled_not_due ? ` Words typed in a slot that is not due yet (owner Q36): ${num(t.filled_not_due)}, kept in their slots and counted as not due, not as to write.` : ''}`, '')
+  if (filled.length) L.push(...table(['Variable', 'Template', 'Filled', 'To write', 'Typed in a slot not due yet', 'Values kept with no slot'], filled.map((f) => [tick(f.variable), `[${path.posix.basename(f.path)}](${f.folder}/${path.posix.basename(f.path)})`, num(f.filled), num(f.counts.to_write), num(f.filled_not_due || 0), num(f.loose)])), '')
   L.push(FILLED_END, '')
   return L
 }

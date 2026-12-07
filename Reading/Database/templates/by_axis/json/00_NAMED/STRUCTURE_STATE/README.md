@@ -48,7 +48,7 @@ One file for each variable whose axis has its folder here. A template holds a sl
 
 | Template | Variable | Axis | Slots | Pointed at | Worked out | To write | Unreachable |
 |---|---|---|---|---|---|---|---|
-| [`tpl_depth.STRUCTURE.status.template.json`](tpl_depth.STRUCTURE.status.template.json) | [`tpl_depth · STRUCTURE · status`](../../../../by_variable/md/tpl_depth.STRUCTURE.status.md) | `STRUCTURE_STATE` | 116 | 116 | 0 | 0 | 0 |
+| [`tpl_depth.STRUCTURE.status.template.json`](tpl_depth.STRUCTURE.status.template.json) | [`tpl_depth · STRUCTURE · status`](../../../../by_variable/md/tpl_depth.STRUCTURE.status.md) | `STRUCTURE_STATE` | 117 | 116 | 0 | 0 | 1 |
 
 ## Where this card goes next
 

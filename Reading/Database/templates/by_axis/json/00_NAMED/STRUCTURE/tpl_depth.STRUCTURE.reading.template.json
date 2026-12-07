@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable tpl_depth · STRUCTURE · reading, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:e1618768717ee3b12136c8da6d1efd3740dfb847611638b045195042e03a5305",
-  "seal_parts": "d549da00dc78feed61124dcebaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc28f274ca79a053fd23042d06e8248ad13a3dd3b66e7adf9a845b01f7867716d7ece5f625a06f81d374d511c332b6fa9d7a3c203d6991490f44dec185bcaf70373a3bbbd667f9d43ee0c7aa2276d7497a3756e97312ec5c5a2a8055e0a4507d19c48518baf42e529b0900ff45b7f79a9aebbf71b128993eb04070926d29327b5629351e2ff25aad096041809ade6ec4701d8876557560069de84cf55e2726bfbcb0e9bb46e9725814dfb02dce",
+  "seal": "sha256:4d3a61a9c471007a24dc0bb644746e1383740499d8d787469e3403fe8bab234d",
+  "seal_parts": "d549da00dc78feed61124dcebaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc28f274ca79a053fd23042d06e8248ad13a3dd3b66e7adf9a845b01f7867716d7ece5f625a06f81d374d511c332b6fa9d7a3c203d6991490f44dec185bcaf70373a3bbbd667f9d43ee0c7aa2276d7497a3756e97312ec5c5a2a8055e0a4507d19c48518baf42e529b0900ff45b7f79a9aebbf71b128993eb0b6f70c7b39e3f48e836984e070dca86265bcf2b9e8fae3907d576ac7808c712e9165c4893e85eb1ddfdb3ac156db5ebd",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -60,19 +60,18 @@
     "to_write": 0,
     "unreachable": 0
   },
-  "slots_listed": "by station key",
-  "slot_note": "The lines of this variable do not sort onto the 11 members of STRUCTURE by their keys, so each is listed by its station key.",
+  "slots_listed": "by member",
   "slots": [
-    {"slot":"STRUCTURE jianlu_ge · reading","member":null,"form":"jianlu_ge","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"STRUCTURE jianlu_ge · reading\"]"}},
-    {"slot":"STRUCTURE piancai_ge · reading","member":null,"form":"piancai_ge","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"STRUCTURE piancai_ge · reading\"]"}},
-    {"slot":"STRUCTURE pianyin_ge · reading","member":null,"form":"pianyin_ge","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"STRUCTURE pianyin_ge · reading\"]"}},
-    {"slot":"STRUCTURE qisha_ge · reading","member":null,"form":"qisha_ge","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"STRUCTURE qisha_ge · reading\"]"}},
-    {"slot":"STRUCTURE shangguan_ge · reading","member":null,"form":"shangguan_ge","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"STRUCTURE shangguan_ge · reading\"]"}},
-    {"slot":"STRUCTURE shishen_ge · reading","member":null,"form":"shishen_ge","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"STRUCTURE shishen_ge · reading\"]"}},
-    {"slot":"STRUCTURE yuejie_ge · reading","member":null,"form":"yuejie_ge","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"STRUCTURE yuejie_ge · reading\"]"}},
-    {"slot":"STRUCTURE yueren_ge · reading","member":null,"form":"yueren_ge","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"STRUCTURE yueren_ge · reading\"]"}},
-    {"slot":"STRUCTURE zhengcai_ge · reading","member":null,"form":"zhengcai_ge","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"STRUCTURE zhengcai_ge · reading\"]"}},
-    {"slot":"STRUCTURE zhengguan_ge · reading","member":null,"form":"zhengguan_ge","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"STRUCTURE zhengguan_ge · reading\"]"}},
-    {"slot":"STRUCTURE zhengyin_ge · reading","member":null,"form":"zhengyin_ge","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"STRUCTURE zhengyin_ge · reading\"]"}}
+    {"slot":"STRUCTURE zhengguan_ge · reading","member":"正官","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"STRUCTURE zhengguan_ge · reading\"]"}},
+    {"slot":"STRUCTURE qisha_ge · reading","member":"七杀","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"STRUCTURE qisha_ge · reading\"]"}},
+    {"slot":"STRUCTURE zhengcai_ge · reading","member":"正财","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"STRUCTURE zhengcai_ge · reading\"]"}},
+    {"slot":"STRUCTURE piancai_ge · reading","member":"偏财","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"STRUCTURE piancai_ge · reading\"]"}},
+    {"slot":"STRUCTURE zhengyin_ge · reading","member":"正印","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"STRUCTURE zhengyin_ge · reading\"]"}},
+    {"slot":"STRUCTURE pianyin_ge · reading","member":"偏印","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"STRUCTURE pianyin_ge · reading\"]"}},
+    {"slot":"STRUCTURE shishen_ge · reading","member":"食神","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"STRUCTURE shishen_ge · reading\"]"}},
+    {"slot":"STRUCTURE shangguan_ge · reading","member":"伤官","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"STRUCTURE shangguan_ge · reading\"]"}},
+    {"slot":"STRUCTURE jianlu_ge · reading","member":"建禄","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"STRUCTURE jianlu_ge · reading\"]"}},
+    {"slot":"STRUCTURE yueren_ge · reading","member":"月刃","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"STRUCTURE yueren_ge · reading\"]"}},
+    {"slot":"STRUCTURE yuejie_ge · reading","member":"月劫","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"STRUCTURE yuejie_ge · reading\"]"}}
   ]
 }

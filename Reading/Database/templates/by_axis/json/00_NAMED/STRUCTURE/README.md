@@ -13,6 +13,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Kind | primitive |
 | Count | 11 |
 | Members | `正官` Magistrate structure, `七杀` General structure, `正财` Steward structure, `偏财` Horizon structure, `正印` Sage structure, `偏印` Alchemist structure, `食神` Artisan structure, `伤官` Virtuoso structure, `建禄` Self-made structure, `月刃` Rival structure, `月劫` Rival structure |
+| Other keys for a member | `正官` = zhengguan_ge. `七杀` = qisha_ge. `正财` = zhengcai_ge. `偏财` = piancai_ge. `正印` = zhengyin_ge. `偏印` = pianyin_ge. `食神` = shishen_ge. `伤官` = shangguan_ge. `建禄` = jianlu_ge. `月刃` = yueren_ge. `月劫` = yuejie_ge |
 | Basis | 格局 by 子平真诠: the stem the month branch reveals names the structure. Eight god structures, and 建禄, 月刃, 月劫 when the month branch is the Day Master's own. |
 | Proof of the count | src/engine/depth/chartDepth.js · STRUCTURE_NAME:35. 8 god structures + 建禄 + 月刃 + 月劫. Two share the English name Rival structure |
 | Station folder | none of its own. The content stays where it lives today |
