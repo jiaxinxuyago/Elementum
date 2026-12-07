@@ -48,3 +48,11 @@ The app change does what Q13 asks, it holds on the dev link, and the live site d
 **6. Gates.** eslint 0 errors, 91 warnings. `npm run check` exit 0. `npm run build` exit 0. The live build has no DevBar, data-devbar or dataVarMap (0 files). Rebase: fails, must fix 1.
 
 **7. Prose.** Pass. The added code comments, map notes and the commit message have no em dash, no semicolon, no italic and no hedge. The UI words on the new pages are labels the seven-section page already shows. FOLD.md and SUMMARY.md are clean. One small thing: PROGRESS.md writes `__journeyGo` outside backticks, which Markdown can read as bold.
+
+## Re-check after the rebase: fb03b0a on origin/main 58cf45f
+
+**Verdict: PASS.** The must fix and the should fix are done, and nothing else changed. Evidence: `evidence/recheck/`.
+
+1. **Range diff.** `git range-diff 71ab0b9..ff14ac5 58cf45f..fb03b0a`: the app code diff (journey components and the sweep tool) is byte for byte the same in both commits. The range diff touches only the map source, the generated files and the documents. No conflict marks are left. The EL_HZ proof reads `journeyData.js:30`, `RunSequence.jsx:68` and "(line 183)". The DEFLINE row reads `journeyData.js:128` and `JourneyStage.jsx:844`. All four point at the right line. The four map steps exit 0, the third writes 0, `--check` exits 0, and the tree is clean after them, so the generated files are what the tools write.
+2. **The Advisor seal screens.** Live builds of 58cf45f and fb03b0a, Advisor through a mocked session, the clock on 5 December 2026, two invented charts, 7 cards each, captured three times on each build. Texts are identical in every run. fb03b0a runs 1 and 3 match main pixel for pixel. Run 2 of fb03b0a differs on the 7 cards of one chart, at low weight over the whole card (`crop.png` shows no visible change). It differs the same way from runs 1 and 3 of fb03b0a itself, which is the same build. Main against main matched 3 of 3. This is noise from a render run, not a change. The app code is identical to ff14ac5, and the seal on the live site does not reach the fold.
+3. **Gates.** eslint 0 errors (91 warnings), `npm run check` exit 0, `npm run build` exit 0, and the live dist has no DevBar, data-devbar or dataVarMap (0 files).

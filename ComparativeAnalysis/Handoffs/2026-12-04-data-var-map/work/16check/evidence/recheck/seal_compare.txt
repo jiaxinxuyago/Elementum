@@ -1,0 +1,10 @@
+m1 vs f1: 14 shots, 0 differ, texts differ 0 
+m1 vs f2: 14 shots, 7 differ, texts differ 0 A_seal_01.png:px3058/max65 A_seal_02.png:px332/max15 A_seal_03.png:px1135/max48 A_seal_04.png:px427/max35 A_seal_05.png:px959/max36 A_seal_06.png:px1876/max58 A_seal_07.png:px3087/max60
+m1 vs f3: 14 shots, 0 differ, texts differ 0 
+m2 vs f2: 14 shots, 7 differ, texts differ 0 A_seal_01.png:px3058/max65 A_seal_02.png:px332/max15 A_seal_03.png:px1135/max48 A_seal_04.png:px427/max35 A_seal_05.png:px959/max36 A_seal_06.png:px1876/max58 A_seal_07.png:px3087/max60
+m3 vs f3: 14 shots, 0 differ, texts differ 0 
+m1 vs m2: 14 shots, 0 differ, texts differ 0 
+m1 vs m3: 14 shots, 0 differ, texts differ 0 
+m2 vs m3: 14 shots, 0 differ, texts differ 0 
+f1 vs f2: 14 shots, 7 differ, texts differ 0 A_seal_01.png:px3058/max65 A_seal_02.png:px332/max15 A_seal_03.png:px1135/max48 A_seal_04.png:px427/max35 A_seal_05.png:px959/max36 A_seal_06.png:px1876/max58 A_seal_07.png:px3087/max60
+f1 vs f3: 14 shots, 0 differ, texts differ 0 

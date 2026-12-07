@@ -1,0 +1,3 @@
+files generated
+  dist/sw.js
+  dist/workbox-422b2006.js
