@@ -362,10 +362,23 @@ for (const tp of tgp.TG_PATTERNS) {
 // the station behind the live screens while this check compared the station with literals of its own). A JSX change
 // that moves away from the station's words makes the field OWED.
 const jsxOf = (rel) => fs.readFileSync(path.resolve(__dirname, '../src', rel), 'utf8');
-const hourChipLive = (() => { const m = /<div className="hour-chip">([\s\S]*?)<\/div>/.exec(jsxOf('components/reading/ReadingPillarChartCard.jsx')); return m ? m[1].replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim() : null; })();
+// A twin screen that reads the loader counts as in step (B26 L0, work/21/PLAN.md): a screen that imports
+// readingContentLoader.js (or readingContentEager.js) and names the variable's id shows the content file's words,
+// which build-reading-content --check holds to the station. For such a screen the check takes the station's words.
+const readsLoader = (src, id) => /from\s*['"][^'"]*readingContent(?:Loader|Eager)(?:\.js)?['"]/.test(src) && src.includes(id);
+const stationWords = (rel, key) => JSON.parse(fs.readFileSync(path.join(OUT, rel), 'utf8')).candidates?.[key] ?? null;
+const hourChipLive = (() => {
+  const src = jsxOf('components/reading/ReadingPillarChartCard.jsx');
+  if (readsLoader(src, 'tpl_hour_chip · pattern')) return stationWords('TEMPLATED/tpl_hour_chip.json', 'pattern');
+  const m = /<div className="hour-chip">([\s\S]*?)<\/div>/.exec(src); return m ? m[1].replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim() : null;
+})();
 // "{El} is your {Fn}": the element's name, then the function it plays, in each screen that prints the row
-const relationRowLive = ['journey/RunSequence.jsx', 'journey/MergedViews.jsx', 'dashboard/almanac/AlmanacYearB2.jsx', 'journey/LadderViews.jsx', 'journey/EnergyJourney.jsx', 'journey/FunctionReading.jsx']
-  .every((f) => /\{[\w.]+\} is your [{<]/.test(jsxOf(`components/${f}`))) ? '{El} is your {Fn}' : null;
+const relationRowLive = (() => {
+  const srcs = ['journey/RunSequence.jsx', 'journey/MergedViews.jsx', 'dashboard/almanac/AlmanacYearB2.jsx', 'journey/LadderViews.jsx', 'journey/EnergyJourney.jsx', 'journey/FunctionReading.jsx'].map((f) => jsxOf(`components/${f}`));
+  const typed = srcs.filter((src) => !readsLoader(src, 'tpl_relation_row · pattern'));
+  if (!typed.length) return stationWords('TEMPLATED/tpl_relation_row.json', 'pattern');
+  return typed.every((src) => /\{[\w.]+\} is your [{<]/.test(src)) ? '{El} is your {Fn}' : null;
+})();
 const T = (name, status, budget, body) => file('TEMPLATED', name, name, null, body, ['REA_03 §5 (patterns)'], { status_note: status, budget });
 T('tpl_cast_line', 'LIVE · R1 RULED (owner-locked 2026-08-03): month-name format', 'one line', { pattern: 'CAST FROM {y} · {MONTH-NAME} {d} · {hour-range} {tz}', example: 'CAST FROM 1995 · APRIL 29 · 17–19 CST', hour_unknown_fallback: 'CAST FROM {y} · {MONTH-NAME} {d} · HOUR UNSET', tz_derivation: 'birth-place IANA zone → Intl short abbr at the birth date (DST-aware); zones whose short form is a raw GMT offset fall back to the long name initials (Asia/Shanghai → CST); omitted only when no zone is stored (buildIdentity, identity.js)' });
 T('tpl_core_energy_line', 'LIVE', 'one line', { pattern: 'Your Core Energy is {El}' });

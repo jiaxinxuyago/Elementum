@@ -128,6 +128,10 @@ export default defineConfig(({ command }) => ({
     rollupOptions: {
       output: {
         manualChunks(id) {
+          // The one content file (B26 L0, work/21/PLAN.md section 3) goes alone into a chunk named reading-content:
+          // fetched once, with the app core, and precached. Its early slice (reading-content.eager.json) is not matched:
+          // it rides with the first screens that read it.
+          if (/[\\/]src[\\/]content[\\/]reading-content\.json(\?.*)?$/.test(id)) return 'reading-content';
           if (/[\\/]src[\\/]content[\\/](k2|archetypeSource|domains|positions|pairs|depthChaptersEnergy|depth|depthStars|almanac|dmPools)\.js$/.test(id)) return 'content';
           return undefined;
         },
