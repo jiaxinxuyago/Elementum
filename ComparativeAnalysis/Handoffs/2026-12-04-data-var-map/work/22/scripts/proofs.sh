@@ -127,4 +127,73 @@ ok "the md edit is in the JSON and the JSON edit is in the md" '[ "$(jget $J/STE
 ok "only the md edit went to __ore (the JSON edit is not an md edit)" '[ "$(jget $J/STEM/xin.json "[\"candidates\",\"__ore\",\"retired_$(date -u +%F)_md_edit\"]")" == "{\"manifesto\":\"Precise, polished, exacting · You are the Metal that refines until nothing extra remains.\"}" ]'
 ok "every check passes" '(cd Elementum_App && node tools/sync-md-to-station.mjs --check >/dev/null && node tools/build-reading-content.mjs --check >/dev/null)'
 
+echo "== P7 a row marked to write, filled in the md, reaches the station, the map, the template and the content file"
+fresh q7
+T0=$(node $SC/totals.mjs "$S/q7")
+python3 - <<'PY'
+p='Reading/Database/templates/by_axis/md/TEMPLATED/tpl_year.md'; s=open(p,encoding='utf-8').read()
+a='| `units["closing.戊申.grow"]` · to write |  |'; assert a in s
+open(p,'w',encoding='utf-8').write(s.replace(a,'| `units["closing.戊申.grow"]` · to write | The Monkey year closes with room to grow. |'))
+PY
+sync > "$S/q7.log" 2>&1; ok "sync exits 0" "[ $? -eq 0 ]"
+T1=$(node $SC/totals.mjs "$S/q7"); echo "      before $T0"; echo "      after  $T1"
+ok "the map's to-write total, the template's empty slots and the station's marked rows each drop by one, the recount still agrees" 'node -e "const a=JSON.parse(process.argv[1]),b=JSON.parse(process.argv[2]);process.exit(a.map_to_write-b.map_to_write===1&&a.template_empty_slots-b.template_empty_slots===1&&a.station_rows_marked-b.station_rows_marked===1&&b.recount_differ===0?0:1)" "$T0" "$T1"'
+ok "station: the line is at its key, and its row left __to_write" '[ "$(jget $J/TEMPLATED/tpl_year.json "[\"candidates\",\"units\",\"closing.戊申.grow\"]")" == "The Monkey year closes with room to grow." ] && ! grep -q "\"slot\": \"closing.戊申.grow\"" $J/TEMPLATED/tpl_year.json'
+ok "station: a provenance row says the owner wrote it in the md, with the date" 'jget $J/TEMPLATED/tpl_year.json "[\"\$provenance\"]" | grep -q "\"written_by\":\"the owner, in the md twin\"" && jget $J/TEMPLATED/tpl_year.json "[\"\$provenance\"]" | grep -q "\"date\":\"$(date -u +%F)\""'
+ok "map: per_next_sign_written of tpl_year · closing is 1" 'node -e "const v=require(\"./Reading/Database/datamap/variables.json\").variables.find(x=>x.id===\"tpl_year · closing\");process.exit(v.per_next_sign_written===1?0:1)"'
+ok "template: the slot is now a pointer at the key" 'grep -q "units\[\\\\\"closing.戊申.grow\\\\\"\]" Reading/Database/templates/by_axis/json/00_NAMED/POLE/tpl_year.closing.template.json'
+ok "content file: the line is in it" 'grep -q "The Monkey year closes with room to grow." Elementum_App/src/content/reading-content.json'
+ok "the twin shows it as a word, and no longer as a row to write" 'grep -q "| \`units\[\"closing.戊申.grow\"\]\` | The Monkey year closes with room to grow. |" $M/TEMPLATED/tpl_year.md && ! grep -q "closing.戊申.grow\"\]\` · to write" $M/TEMPLATED/tpl_year.md'
+commit filled
+ok "the four map steps write nothing, the map check, the content check and the md check pass" fourclean
+python3 - <<'PY'
+p='Reading/Database/templates/by_axis/md/TEMPLATED/tpl_year.md'; s=open(p,encoding='utf-8').read()
+a='| `units["closing.戊申.release"]` · to write |  |'; assert a in s
+open(p,'w',encoding='utf-8').write(s.replace(a,'| `units["closing.戊申.release"]` · to write | x |').replace('| `units["closing.戊申.grow"]` | The Monkey year closes with room to grow. |','| `units["closing.戊申.grow"]` |  |'))
+PY
+sync > "$S/q7b.log" 2>&1
+ok "a word emptied in the md is not synced (a word is never removed through the md), and the run ends with exit 1" '[ $? -eq 1 ] && grep -q "a word is never removed through the md" "$S/q7b.log" && [ "$(jget $J/TEMPLATED/tpl_year.json "[\"candidates\",\"units\",\"closing.戊申.grow\"]")" == "The Monkey year closes with room to grow." ]'
+
+echo "== P8 every one of the 209 rows marked to write that have a place, filled at once"
+fresh q8
+T0=$(node $SC/totals.mjs "$S/q8")
+python3 - <<'PY'
+import re,glob
+count=[0]
+def fill(m):
+    count[0]+=1
+    return m.group(1)+'Test line %d. |' % count[0]
+for p in glob.glob('Reading/Database/templates/by_axis/md/**/*.md', recursive=True):
+    s=open(p,encoding='utf-8').read()
+    t=re.sub(r'^(\| `[^`]+` · to write \| ) \|$', fill, s, flags=re.M)
+    if t!=s: open(p,'w',encoding='utf-8').write(t)
+print('      filled', count[0], 'rows in the md')
+PY
+sync > "$S/q8.log" 2>&1; ok "sync exits 0 (each line checked against the templates before it is kept)" "[ $? -eq 0 ]"
+T1=$(node $SC/totals.mjs "$S/q8"); echo "      before $T0"; echo "      after  $T1"
+ok "every total drops by 209 and the recount agrees" 'node -e "const a=JSON.parse(process.argv[1]),b=JSON.parse(process.argv[2]);process.exit(a.map_to_write-b.map_to_write===209&&a.template_empty_slots-b.template_empty_slots===209&&a.station_rows_marked-b.station_rows_marked===209&&b.recount_differ===0?0:1)" "$T0" "$T1"'
+commit all
+ok "the four map steps write nothing and every check passes" fourclean
+
+echo "== P9 a hand edit of a by_variable page is never lost"
+fresh q9
+python3 - <<'PY'
+p='Reading/Database/templates/by_variable/md/manifesto.md'; s=open(p,encoding='utf-8').read()
+a='| **The Oak** | 甲 | Upright, eager, forward'; assert a in s
+open(p,'w',encoding='utf-8').write(s.replace(a,'| **The Oak** | 甲 | OWNER EDIT IN A VIEW Upright, eager, forward'))
+p='Reading/Database/templates/by_variable/md/tpl_almanac.ENERGY.day.md'; s=open(p,encoding='utf-8').read()
+open(p,'w',encoding='utf-8').write(s.replace('## Fields that draw it','## Fields that draw it\n\nOWNER NOTE IN A RECORD',1))
+PY
+sha256sum $V/manifesto.md $V/tpl_almanac.ENERGY.day.md > "$S/q9.sha"
+(cd Elementum_App && node tools/build-template-twins.mjs) > "$S/q9-twin.log" 2>&1; ok "the twin tool exits 1 and writes nothing" '[ $? -eq 1 ] && sha256sum -c --quiet "$S/q9.sha" && [ "$(git status --porcelain | wc -l)" -eq 2 ]'
+ok "it names each page, the line, and the twins where its words are edited" 'grep -q "by_variable/md/manifesto.md" "$S/q9-twin.log" && grep -q "OWNER EDIT IN A VIEW" "$S/q9-twin.log" && grep -q "Its words are edited in by_axis/md/STEM/jia.md" "$S/q9-twin.log" && grep -q "by_variable/md/tpl_almanac.ENERGY.day.md" "$S/q9-twin.log" && grep -q "by_axis/md/TEMPLATED/tpl_almanac.md" "$S/q9-twin.log"'
+(cd Elementum_App && node tools/build-data-var-map.mjs) > "$S/q9-map.log" 2>&1; ok "the map tool (step 1) leaves both pages as they are and ends with exit 1" '[ $? -eq 1 ] && sha256sum -c --quiet "$S/q9.sha" && grep -q "read-only pages of by_variable/md were changed by hand" "$S/q9-map.log"'
+ok "the md check fails on them" '! (cd Elementum_App && node tools/sync-md-to-station.mjs --check >/dev/null)'
+python3 $SC/setcell.py $M/STEM/jia.md manifesto 'Upright, eager, forward · You are the Wood that rises before the path is clear, now.' >/dev/null
+sync > "$S/q9-sync.log" 2>&1; ok "the sync writes the twin edit, and its twin run stops on the view" '[ $? -eq 1 ] && grep -q "clear, now." $J/STEM/jia.json && grep -q "by_variable/md/manifesto.md" "$S/q9-sync.log"'
+(cd Elementum_App && node tools/build-template-twins.mjs --restore) > "$S/q9-restore.log" 2>&1; ok "--restore exits 0 and keeps a copy of each page" '[ $? -eq 0 ] && grep -rq "OWNER EDIT IN A VIEW" Reading/Database/_archive/md_restored && grep -rq "OWNER NOTE IN A RECORD" Reading/Database/_archive/md_restored'
+ok "the pages are written again, the view shows the synced word" '! grep -q "OWNER" $V/manifesto.md $V/tpl_almanac.ENERGY.day.md && grep -q "the path is clear, now." $V/manifesto.md'
+rm -rf Reading/Database/_archive/md_restored; (cd Elementum_App && node tools/build-data-var-map.mjs >/dev/null 2>&1; node tools/build-template-twins.mjs >/dev/null 2>&1; node tools/build-reading-content.mjs >/dev/null); commit restored9
+ok "then the four map steps write nothing and every check passes" fourclean
+
 echo "== $pass passed, $fail failed"
