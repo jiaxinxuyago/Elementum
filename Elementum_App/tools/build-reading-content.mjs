@@ -113,16 +113,16 @@ export function driftOf(diskText, want) {
   const have = new Map(unitsOf(disk.variables));
   const lines = [];
   for (const [k, w] of unitsOf(want.variables)) {
-    if (!have.has(k)) lines.push(`  added in the station: ${k}: ${JSON.stringify(w.slice(0, 60))}`);
+    if (!have.has(k)) lines.push(`  in the station, not in the file: ${k}: ${JSON.stringify(w.slice(0, 60))}`);
     else if (have.get(k) !== w) {
       // the words around the first place they differ
       const old = String(have.get(k)); let i = 0; while (i < old.length && old[i] === w[i]) i++;
       const at = (s) => `${i > 30 ? '…' : ''}${s.slice(Math.max(0, i - 30), i + 30)}`;
-      lines.push(`  changed in the station: ${k}: was ${JSON.stringify(at(old))}, now ${JSON.stringify(at(w))}`);
+      lines.push(`  the file and the station differ: ${k}: the file ${JSON.stringify(at(old))}, the station ${JSON.stringify(at(w))}`);
     }
     have.delete(k);
   }
-  for (const [k, w] of have) lines.push(`  gone from the station: ${k}: was ${JSON.stringify(String(w).slice(0, 60))}`);
+  for (const [k, w] of have) lines.push(`  in the file, not in the station: ${k}: the file has ${JSON.stringify(String(w).slice(0, 60))}`);
   return { broken: false, lines };
 }
 

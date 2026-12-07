@@ -93,8 +93,8 @@ One file for each variable whose axis has its folder here. A template holds a sl
 
 | Template | Variable | Axis | Slots | Pointed at | Worked out | To write | Unreachable |
 |---|---|---|---|---|---|---|---|
-| [`tpl_year.tease.template.json`](tpl_year.tease.template.json) | [`tpl_year · tease`](../../../../../by_variable/md/tpl_year.tease.md) | `JIAZI` | 120 | 4 | 0 | 116 | 0 |
-| [`tpl_year.title.animal.template.json`](tpl_year.title.animal.template.json) | [`tpl_year · title.animal`](../../../../../by_variable/md/tpl_year.title.animal.md) | `JIAZI` | 60 | 3 | 0 | 57 | 0 |
+| [`tpl_year.tease.template.json`](tpl_year.tease.template.json) | [`tpl_year · tease`](../../../../../by_variable/md/tpl_year.tease.md) | `JIAZI` | 120 | 4 | 0 | 2 | 0 |
+| [`tpl_year.title.animal.template.json`](tpl_year.title.animal.template.json) | [`tpl_year · title.animal`](../../../../../by_variable/md/tpl_year.title.animal.md) | `JIAZI` | 60 | 3 | 0 | 1 | 0 |
 | [`image.year_sign.template.json`](image.year_sign.template.json) | [`image.year_sign`](../../../../../by_variable/md/image.year_sign.md) | `JIAZI` | 60 | 1 | 0 | 59 | 0 |
 | [`derived.pillar_sign.template.json`](derived.pillar_sign.template.json) | [`derived.pillar_sign`](../../../../../by_variable/md/derived.pillar_sign.md) | `JIAZI` | 60 | 0 | 60 | 0 | 0 |
 | [`derived.year_name.template.json`](derived.year_name.template.json) | [`derived.year_name`](../../../../../by_variable/md/derived.year_name.md) | `JIAZI` | 60 | 0 | 60 | 0 | 0 |

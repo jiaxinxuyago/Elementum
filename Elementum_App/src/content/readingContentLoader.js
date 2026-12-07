@@ -10,6 +10,12 @@
 //   unit(variable, member, form = '-', alternate = '-', values?, opts?)
 //   e.g. unit('tpl_almanac · ENERGY · day', 'body.core_over', '-', 'a', { el: 'Fire' })
 // Nothing imports this module yet (B28): no screen reads through it until B26.
+//
+// Fill-ins are filled by name only. Which value a name takes stays the caller's choice, as in the resolvers today:
+// Life Chapters (chaptersResolve.js) fills {el} and {e} with fill.el and {g} with fill.g, and a missing value
+// becomes nothing (pass { missing: 'empty' }). The Almanac (almanacResolve.js) fills {el} and {e} with e.el and
+// {g} with e.gel, and keeps a token it has no value for. A native app that bundles its own copy of the file uses createReadingContent and fill without the
+// import below: split them into their own module when iOS or Android starts.
 // ===================================================================
 import CONTENT from './reading-content.json' with { type: 'json' };
 

@@ -11,12 +11,16 @@
 // alternates, the numbers of the map, what a writer and a tool do with it) and one slot for every
 // member of the axis, every form and every alternate. It never holds a copy of reading words.
 //
-// A slot is in one of four states:
+// A slot is in one of five states:
 //   pointer      the line is written and lives elsewhere today. `at` names the file and the key (a station
 //                file, a file of code, the icon set or a picture file). Generated, and checked exactly.
 //   computed     the engine works the value out, or it is a fact of the chart. Nothing is ever written.
 //   empty        nothing is written yet. `value` is "". A writer puts the line there.
 //   unreachable  no line is due: the cell cannot occur, or no reader reaches it. Kept so the sums reconcile.
+//   not_due      a cell of a variable keyed by a year whose member is not the one due next (member_due_next in
+//                the map, owner Q36). Nothing is to write for it yet. `value` is "" and a writer's value is kept.
+// A pointer to a line that is written and that no reader reaches carries `out_of_reach`: a line written for a cell
+// that is not a member of the axis, or a cell the map names under written_unreachable_cells.
 //
 // Who owns what. The map owns the structure and a writer owns the values. The tool makes a missing
 // template, adds a missing slot and writes the pointers again. It never changes or removes a value a
@@ -49,7 +53,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import crypto from 'node:crypto'
 import { readStation, claimsOf, linesOfVariable } from './recount.mjs'
-import { dueOfSign } from './load.mjs'
+import { dueOfSign, notDueOf, toWriteOf } from './load.mjs'
 
 export const TEMPLATE_SUFFIX = '.template.json'
 export const isTemplateFile = (name) => String(name).endsWith(TEMPLATE_SUFFIX)
@@ -350,7 +354,11 @@ function slotsOf(v, axis, ctx, frozen = null) {
   // name the members: every line is then listed by its station key.
   const sorted = frozen ? frozen.slots_listed !== 'by station key' : Boolean(sorter) && members.length > 0 && unsorted <= (v.written_unreachable || 0)
   const slotId = (l) => l.unit || (l.file.startsWith('TEMPLATED/') ? l.key.replace(/^candidates\./, '') : `${l.file.replace(/^[A-Z_]+\//, '').replace(/\.json$/, '')} · ${l.key.replace(/^candidates\./, '')}`)
-  const pointer = (p, off) => ({ slot: p.l ? uid(slotId(p.l)) : (ids.add(p.id), p.id), member: p.member, ...(p.sign ? { year_sign: p.sign } : {}), ...(p.residue ? { form: p.residue } : {}), state: 'pointer', ...(off ? { out_of_reach: 'Written for a cell that is not a member of the axis. No reader reaches it.' } : {}), at: p.l ? { kind: 'station', file: stationFile(p.l.file), key: p.l.key } : p.at })
+  const pointer = (p, off) => ({ slot: p.l ? uid(slotId(p.l)) : (ids.add(p.id), p.id), member: p.member, ...(p.sign ? { year_sign: p.sign } : {}), ...(p.residue ? { form: p.residue } : {}), state: 'pointer', ...(off ? { out_of_reach: typeof off === 'string' ? off : 'Written for a cell that is not a member of the axis. No reader reaches it.' } : {}), at: p.l ? { kind: 'station', file: stationFile(p.l.file), key: p.l.key } : p.at })
+  // the written lines the map names as reached by no reader (written_unreachable_cells)
+  const namedOut = new Set(v.written_unreachable_cells || [])
+  const outWhy = 'Written, and no reader reaches it: the map names this cell under written_unreachable_cells. Its words stay where they are.'
+  const outOf = (p) => (namedOut.has(p.l ? slotId(p.l) : p.id) ? outWhy : false)
   // The year sign due next (per_next_sign in the map): its cells are empty slots, the same cells a written sign
   // has. A line of that sign that is in the station already is a pointer, and it is not yet a line the map counts
   // as written, so it is left out of every count of the written signs below.
@@ -400,7 +408,7 @@ function slotsOf(v, axis, ctx, frozen = null) {
   for (const m of members) {
     const all = placed.filter((p) => p.member === m)
     const mine = all.filter((p) => !ofDue(p))
-    for (const p of all) slots.push(pointer(p))
+    for (const p of all) slots.push(pointer(p, outOf(p)))
     // the cells of the sign due: one empty slot for each cell the model sign has on this member, named as its line
     // is named with the sign changed, less the lines of the due sign that are in the station already
     if (dueSign && modelSign) {
@@ -418,7 +426,10 @@ function slotsOf(v, axis, ctx, frozen = null) {
     if (planned) names = planned.map((n) => cellName(m, n))
     else if (namedCells) names = signList.flatMap((sg) => namedCells.filter((r) => !mine.some((p) => p.residue === r && p.sign === sg)).map((r) => cellName(m, sg, r)))
     if (!names || names.length !== short) names = Array.from({ length: short }, (_, i) => cellName(m, open ? `open ${i + 1}` : `missing line ${i + 1}`))
-    for (const n of names) slots.push({ slot: uid(n), member: m, state: 'empty', value: '', ...(open ? {} : { why: missingWhy }) })
+    // a variable keyed by a year: only the member due next is to write (owner Q36), every other member waits
+    const notDue = v.member_due_next && !per && open && m !== String(v.member_due_next)
+    const notDueWhy = `Not due yet: the member due next is ${v.member_due_next} (owner Q36, the next sign only).`
+    for (const n of names) slots.push(notDue ? { slot: uid(n), member: m, state: 'not_due', value: '', why: notDueWhy } : { slot: uid(n), member: m, state: 'empty', value: '', ...(open ? {} : { why: missingWhy }) })
   }
   for (const p of placed.filter((x) => !x.member)) slots.push(pointer(p, true))
   return { slots, mode: 'by member', missing, due_sign: dueSign, due_slots: slots.filter((x) => x.state === 'empty' && x.year_sign === dueSign && dueSign).length }
@@ -430,11 +441,13 @@ const STATE_WORDS = {
   computed: 'The engine works the value out, or it is a fact of the chart. Nothing is written for it.',
   empty: 'Nothing is written yet. A writer puts the line in "value".',
   unreachable: 'No line is due here: the cell cannot occur, or no reader reaches it. "cells" says how many cells one row stands for.',
+  not_due: 'Not due yet: the cell of a member that is not the one due next (owner Q36). Nothing is to write for it now. A value a writer puts in "value" is kept.',
 }
 const weight = (s) => (Number.isInteger(s.cells) ? s.cells : 1)
 function countsOf(slots) {
-  const out = { slots: 0, pointer: 0, computed: 0, to_write: 0, unreachable: 0 }
+  const out = { slots: 0, pointer: 0, computed: 0, to_write: 0, unreachable: 0, not_due: 0 }
   for (const s of slots) { const w = weight(s); out.slots += w; if (s.state === 'empty') out.to_write += w; else out[s.state] += w }
+  if (!out.not_due) delete out.not_due // the header names the count only where a cell is not due yet
   return out
 }
 function livesWords(v) {
@@ -497,13 +510,15 @@ function templateOf(v, axis, folder, ctx, frozen = null) {
       cells: cells,
       units: v.units,
       written: v.written,
-      to_write: v.type === 'metric' || v.type === 'derived' ? 0 : v.per ? dueOfSign(v) : Math.max(0, v.units - v.written),
+      to_write: toWriteOf(v),
+      ...(notDueOf(v) ? { not_due_yet: notDueOf(v) } : {}),
       written_and_out_of_reach: v.written_unreachable || 0,
       note: [
         'cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04.',
         v.units_reason ? `Why units are not the plain product: ${v.units_reason}` : '',
         v.to_write ? `Written for ${v.to_write} of ${v.count} members. ${v.to_write_note || ''}` : '',
-        v.written_unreachable ? `${v.written_unreachable} of the lines pointed at are written and no reader reaches them. The map counts them and does not name them.` : '',
+        v.written_unreachable ? `${v.written_unreachable} of the lines pointed at are written and no reader reaches them. ${(v.written_unreachable_cells || []).length ? 'The map names them (written_unreachable_cells), and each of their slots says out_of_reach.' : 'The map counts them and does not name them.'}` : '',
+        notDueOf(v) ? `to_write is the need of the member due next, ${v.member_due_next}. The other ${n(notDueOf(v))} units missing are not due yet (owner Q36).` : '',
         v.per ? `units is the need of one year sign, and written is the count over every sign written.${dueOfSign(v) ? ` to_write is the need of the sign due next, ${v.per_next_sign}.` : ''}` : '',
         made.missing ? `${n(made.missing)} of the lines the map counts as written ${made.missing === 1 ? 'is' : 'are'} not in the station today.` : '',
         (v.cells_with_no_line || []).length ? `${v.cells_with_no_line.length} ${v.cells_with_no_line.length === 1 ? 'cell holds' : 'cells hold'} no line by design. The map names ${v.cells_with_no_line.length === 1 ? 'it' : 'them'}.` : '',
@@ -726,7 +741,7 @@ function withValues(t, kept) {
     for (const s of t.slots) {
       if (!kept.values.has(s.slot)) continue
       seen.add(s.slot)
-      if (s.state === 'empty') { s.value = kept.values.get(s.slot); filled++ } else fresh.push({ slot: s.slot, value: kept.values.get(s.slot), why: `The slot is now ${s.state === 'pointer' ? 'a pointer: its line is written elsewhere' : s.state}. The value a writer put here is kept.` })
+      if (s.state === 'empty' || s.state === 'not_due') { s.value = kept.values.get(s.slot); filled++ } else fresh.push({ slot: s.slot, value: kept.values.get(s.slot), why: `The slot is now ${s.state === 'pointer' ? 'a pointer: its line is written elsewhere' : s.state}. The value a writer put here is kept.` })
     }
     for (const [slot, value] of kept.values) if (!seen.has(slot)) fresh.push({ slot, value, why: 'The map no longer holds this slot. The value a writer put here is kept.' })
   }
@@ -905,7 +920,7 @@ export function buildTemplates(map, opts = {}) {
     }
   }
   const total = (k) => files.reduce((n, f) => n + f.counts[k], 0)
-  const totals = { templates: files.length, slots: total('slots'), pointer: total('pointer'), computed: total('computed'), to_write: total('to_write'), unreachable: total('unreachable'), filled: files.reduce((n, f) => n + f.filled, 0), by_station_key: files.filter((f) => f.mode === 'by station key').length }
+  const totals = { templates: files.length, slots: total('slots'), pointer: total('pointer'), computed: total('computed'), to_write: total('to_write'), unreachable: total('unreachable'), not_due: files.reduce((n, f) => n + (f.counts.not_due || 0), 0), filled: files.reduce((n, f) => n + f.filled, 0), by_station_key: files.filter((f) => f.mode === 'by station key').length }
   return { files, byVariable, byAxis, totals, strays, homeless }
 }
 

@@ -40,7 +40,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
-import { dueOfSign, signsDueWords } from './load.mjs'
+import { dueOfSign, notDueOf, signsDueWords } from './load.mjs'
 import { buildTemplates, explainTemplate, folderOfAxis, HOLD_HEAD, holdLines, isTemplateFile, readStray, NAMED_DIR, NEW_AXES_DIR, NO_AXIS_DIR, PARKED_CURE, slug, TEMPLATE_SUFFIX, TIER_DIR, WHAT_TO_DO } from './templates.mjs'
 
 export { NEW_AXES_DIR, TIER_DIR, slug }
@@ -923,10 +923,11 @@ function templateSections(c, live) {
   const sum = (l, fn) => l.reduce((n, v) => n + fn(v), 0)
   const mapWritten = sum(written, (v) => v.written)
   const mapOut = sum(written, (v) => v.written_unreachable || 0)
-  const mapMissing = sum(written.filter((v) => !v.per), (v) => v.units - v.written)
+  const mapNotDue = sum(written, notDueOf) // owner Q36: the members of a year-keyed variable that are not due next
+  const mapMissing = sum(written.filter((v) => !v.per), (v) => v.units - v.written) - mapNotDue
   const yearKeyed = written.filter((v) => !v.per && YEAR_AXES.includes(v.axis))
   const chartMissing = sum(written.filter((v) => !v.per && !YEAR_AXES.includes(v.axis) && v.status !== 'dormant'), (v) => v.units - v.written)
-  const yearMissing = sum(yearKeyed, (v) => v.units - v.written)
+  const yearMissing = sum(yearKeyed, (v) => v.units - v.written - notDueOf(v))
   const dueVars = vars.filter((v) => dueOfSign(v) > 0)
   const signDue = sum(dueVars, dueOfSign)
   const mapToWrite = mapMissing + signDue
@@ -936,7 +937,7 @@ function templateSections(c, live) {
     const v = c.VAR[f.variable]
     if (v.type === 'metric' || v.type === 'derived') return null
     const wantP = v.written + (v.written_unreachable || 0)
-    const wantE = v.per ? dueOfSign(v) : v.units - v.written
+    const wantE = v.per ? dueOfSign(v) : v.units - v.written - notDueOf(v)
     if (f.counts.pointer === wantP && f.counts.to_write === wantE) return null
     const cells = v.count * v.forms * v.alternates
     const why = f.counts.pointer !== wantP && v.source.kind !== 'station'
@@ -954,8 +955,9 @@ function templateSections(c, live) {
   L.push(...table(['What', 'The templates', 'The map', 'How they meet'], [
     ['Templates', num(t.templates), `${num(vars.length)} variables`, t.templates === vars.length ? 'One template a variable.' : 'A variable has no template: its axis has no folder.'],
     ['Slots pointed at', num(t.pointer), `${num(mapWritten)} written and ${num(mapOut)} written and out of reach: ${num(mapWritten + mapOut)}`, t.pointer === mapWritten + mapOut ? 'Equal.' : `${sign(t.pointer - mapWritten - mapOut)}, in ${diffs.filter((r) => r[3]).length} variables listed below (${sign(dP)}).`],
-    ['Slots to write', num(t.to_write), `${num(mapMissing)} units missing: ${num(chartMissing)} on chart classes (the number REA_03 prints) and ${num(yearMissing)} on the ${yearKeyed.length} variables keyed by a year (${YEAR_AXES.join(', ')}), where one year is due each year${signDue ? `. And ${num(signDue)} units of the year sign due next on the ${dueVars.length} variables written again for each year sign, ${signsDueWords(dueVars)}. ${num(mapToWrite)} in all` : ''}`, t.to_write === mapToWrite ? 'Equal.' : `${sign(t.to_write - mapToWrite)}, in ${diffs.filter((r) => r[6]).length} variables listed below (${sign(dE)}).`],
+    ['Slots to write', num(t.to_write), `${num(mapMissing)} units missing: ${num(chartMissing)} on chart classes (the number REA_03 prints) and ${num(yearMissing)} on the ${yearKeyed.length} variables keyed by a year (${YEAR_AXES.join(', ')}), where one year is due each year${mapNotDue ? ` (the member due next only, owner Q36: ${num(mapNotDue)} more units missing are not due yet)` : ''}${signDue ? `. And ${num(signDue)} units of the year sign due next on the ${dueVars.length} variables written again for each year sign, ${signsDueWords(dueVars)}. ${num(mapToWrite)} in all` : ''}`, t.to_write === mapToWrite ? 'Equal.' : `${sign(t.to_write - mapToWrite)}, in ${diffs.filter((r) => r[6]).length} variables listed below (${sign(dE)}).`],
     ['Slots worked out', num(t.computed), `${num(sum(metrics, (v) => v.units))} units of ${metrics.length} metrics, never written. ${derived.length} derived facts, which have no units`, `${num(sum(metrics, (v) => T.byVariable[v.id] ? T.byVariable[v.id].counts.computed : 0))} slots of metrics, one a unit. ${num(sum(derived, (v) => T.byVariable[v.id] ? T.byVariable[v.id].counts.computed : 0))} slots of derived facts, one a member, or one for a fact with no axis.`],
+    ...(t.not_due || mapNotDue ? [['Slots not due yet', num(t.not_due || 0), `${num(mapNotDue)} units missing on members that are not the member due next (member_due_next, owner Q36)`, (t.not_due || 0) === mapNotDue ? 'Equal.' : sign((t.not_due || 0) - mapNotDue)]] : []),
     ['Slots unreachable', num(t.unreachable), 'not a number of the map', 'The cells of members by forms by alternates for which no line is due. They are the cells cut under `units`, less the lines the station writes for them all the same, which are pointed at and marked out of reach. For text held in code they are the cells the map names under `cells_with_no_line`.'],
     ['Every slot', num(t.slots), `${num(sum(vars, (v) => v.count * v.forms * v.alternates))} cells (members by forms by alternates, summed)`, 'More slots than cells: a line written again for each year sign has a slot for each sign written and for the sign due next, a cell that holds several lines has a slot for each, and a fact with no axis has one slot.'],
   ]), '')

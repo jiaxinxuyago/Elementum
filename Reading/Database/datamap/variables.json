@@ -5552,6 +5552,20 @@
       "units": 25,
       "written": 13,
       "written_unreachable": 12,
+      "written_unreachable_cells": [
+        "lived.animal.乙巳.bind.year",
+        "lived.animal.乙巳.bind.month",
+        "lived.animal.乙巳.bind.day",
+        "lived.animal.乙巳.bind.hour",
+        "lived.animal.乙巳.harm.year",
+        "lived.animal.乙巳.harm.month",
+        "lived.animal.乙巳.harm.day",
+        "lived.animal.乙巳.harm.hour",
+        "lived.animal.乙巳.repeat.year",
+        "lived.animal.乙巳.repeat.month",
+        "lived.animal.乙巳.repeat.day",
+        "lived.animal.乙巳.repeat.hour"
+      ],
       "status": "live",
       "source": {
         "kind": "station",
@@ -6345,6 +6359,7 @@
       "alternates": 1,
       "units": 90,
       "written": 10,
+      "member_due_next": "2026",
       "status": "partial",
       "source": {
         "kind": "station",
@@ -6383,6 +6398,7 @@
       "alternates": 1,
       "units": 9,
       "written": 1,
+      "member_due_next": "2026",
       "status": "partial",
       "source": {
         "kind": "station",
@@ -6702,6 +6718,7 @@
       "alternates": 1,
       "units": 120,
       "written": 4,
+      "member_due_next": "戊申",
       "status": "partial",
       "source": {
         "kind": "station",
@@ -6741,6 +6758,7 @@
       "alternates": 1,
       "units": 60,
       "written": 3,
+      "member_due_next": "戊申",
       "status": "partial",
       "source": {
         "kind": "station",
@@ -7281,6 +7299,7 @@
       "alternates": 1,
       "units": 90,
       "written": 20,
+      "member_due_next": "2028",
       "status": "partial",
       "source": {
         "kind": "station",
@@ -7320,6 +7339,7 @@
       "alternates": 1,
       "units": 9,
       "written": 2,
+      "member_due_next": "2028",
       "status": "partial",
       "source": {
         "kind": "station",

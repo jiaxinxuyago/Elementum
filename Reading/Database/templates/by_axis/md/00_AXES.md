@@ -424,9 +424,9 @@ Every variable has one placeholder template, a JSON file named after the variabl
 | 98 | `DAY_MEASURE_BAND` | computed | `00_NEW_AXES/1_TO_WRITE/DAY_MEASURE_BAND/` | listed (15) | 1 | 1 | 30 | 0 | 0 | 30 | 0 |
 | 99 | `PAIR_MEASURE_BAND` | pair | `00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE_BAND/` | listed (21) | 1 | 1 | 21 | 0 | 0 | 21 | 0 |
 | 100 | `DOMAIN_MEASURE_BAND` | computed | `00_NEW_AXES/1_TO_WRITE/DOMAIN_MEASURE_BAND/` | listed (9) | 1 | 1 | 9 | 0 | 0 | 9 | 0 |
-| 101 | `JIAZI` | calendar | `00_NEW_AXES/1_TO_WRITE/JIAZI/` | listed (60) | 5 | 5 | 360 | 8 | 120 | 232 | 0 |
+| 101 | `JIAZI` | calendar | `00_NEW_AXES/1_TO_WRITE/JIAZI/` | listed (60) | 5 | 5 | 360 | 8 | 120 | 62 | 0 |
 | 102 | `ANIMAL` | calendar | `00_NAMED/ANIMAL/` | listed (12) | 1 | 1 | 12 | 12 | 0 | 0 | 0 |
-| 103 | `WORLD_YEAR` | calendar | `00_NEW_AXES/1_TO_WRITE/WORLD_YEAR/` | listed (9) | 5 | 5 | 207 | 33 | 9 | 165 | 0 |
+| 103 | `WORLD_YEAR` | calendar | `00_NEW_AXES/1_TO_WRITE/WORLD_YEAR/` | listed (9) | 5 | 5 | 207 | 33 | 9 | 22 | 0 |
 | 104 | `SOLAR_TERM` | calendar | `00_NEW_AXES/3_PART_ONLY/SOLAR_TERM/` | listed (12) | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 105 | `PERIOD` | calendar | `00_NAMED/PERIOD/` | listed (3) | 2 | 2 | 6 | 0 | 6 | 0 | 0 |
 | 106 | `TIME_SPAN` | calendar | `00_NAMED/TIME_SPAN/` | listed (5) | 1 | 1 | 5 | 0 | 5 | 0 | 0 |
@@ -449,7 +449,7 @@ Every variable has one placeholder template, a JSON file named after the variabl
 
 | Total | Axes | Templates | Slots | Pointed at | Worked out | To write | Unreachable |
 |---|---|---|---|---|---|---|---|
-| Every live axis | 122 | 359 | 11,166 | 8,707 | 756 | 909 | 794 |
+| Every live axis | 122 | 359 | 11,166 | 8,707 | 756 | 596 | 794 |
 
 ## 8. Every template (359)
 
@@ -630,8 +630,8 @@ One row a variable, in the order of the map. 355 templates list their slots by m
 | `tpl_year · lived.title.turn` | text.vocab | `TEMPLATED` | [tpl_year.lived.title.turn.template.json](TEMPLATED/tpl_year.lived.title.turn.template.json) | 1 | 1 | 0 | 0 | 0 | by member |
 | `tpl_year · lived.title.world` | text.vocab | `TEMPLATED` | [tpl_year.lived.title.world.template.json](TEMPLATED/tpl_year.lived.title.world.template.json) | 6 | 6 | 0 | 0 | 0 | by member |
 | `tpl_year · lived.turn` | text.reading | `TURN_KIND_POLE` | [tpl_year.lived.turn.template.json](00_NAMED/TURN_KIND_POLE/tpl_year.lived.turn.template.json) | 9 | 9 | 0 | 0 | 0 | by member |
-| `tpl_year · lived.world` | text.reading | `WORLD_YEAR` | [tpl_year.lived.world.template.json](00_NEW_AXES/1_TO_WRITE/WORLD_YEAR/tpl_year.lived.world.template.json) | 90 | 10 | 0 | 80 | 0 | by member |
-| `tpl_year · lived.worldname` | text.vocab | `WORLD_YEAR` | [tpl_year.lived.worldname.template.json](00_NEW_AXES/1_TO_WRITE/WORLD_YEAR/tpl_year.lived.worldname.template.json) | 9 | 1 | 0 | 8 | 0 | by member |
+| `tpl_year · lived.world` | text.reading | `WORLD_YEAR` | [tpl_year.lived.world.template.json](00_NEW_AXES/1_TO_WRITE/WORLD_YEAR/tpl_year.lived.world.template.json) | 90 | 10 | 0 | 10 | 0 | by member |
+| `tpl_year · lived.worldname` | text.vocab | `WORLD_YEAR` | [tpl_year.lived.worldname.template.json](00_NEW_AXES/1_TO_WRITE/WORLD_YEAR/tpl_year.lived.worldname.template.json) | 9 | 1 | 0 | 1 | 0 | by member |
 | `tpl_year · lunar` | text.template | `LUNAR_SIDE` | [tpl_year.lunar.template.json](00_NAMED/LUNAR_SIDE/tpl_year.lunar.template.json) | 2 | 2 | 0 | 0 | 0 | by member |
 | `tpl_year · makeup` | text.template | `FAMILY_ENERGY_STATE` | [tpl_year.makeup.template.json](00_NEW_AXES/1_TO_WRITE/FAMILY_ENERGY_STATE/tpl_year.makeup.template.json) | 55 | 38 | 0 | 17 | 0 | by member |
 | `tpl_year · mantra` | text.reading | `FAMILY_ENERGY_STATE` | [tpl_year.mantra.template.json](00_NEW_AXES/1_TO_WRITE/FAMILY_ENERGY_STATE/tpl_year.mantra.template.json) | 55 | 38 | 0 | 17 | 0 | by member |
@@ -639,8 +639,8 @@ One row a variable, in the order of the map. 355 templates list their slots by m
 | `tpl_year · react` | text.reading | `YEAR_REACTION_FAMILY_STRENGTH` | [tpl_year.react.template.json](00_NAMED/YEAR_REACTION_FAMILY_STRENGTH/tpl_year.react.template.json) | 44 | 44 | 0 | 0 | 0 | by member |
 | `tpl_year · seasons` | text.reading | `FAMILY_PERIOD_POLE` | [tpl_year.seasons.template.json](00_NAMED/FAMILY_PERIOD_POLE/tpl_year.seasons.template.json) | 43 | 30 | 0 | 13 | 0 | by member |
 | `tpl_year · star` | text.reading | `STAR` | [tpl_year.star.template.json](00_NAMED/STAR/tpl_year.star.template.json) | 19 | 19 | 0 | 0 | 0 | by member |
-| `tpl_year · tease` | text.teaser | `JIAZI` | [tpl_year.tease.template.json](00_NEW_AXES/1_TO_WRITE/JIAZI/tpl_year.tease.template.json) | 120 | 4 | 0 | 116 | 0 | by member |
-| `tpl_year · title.animal` | text.vocab | `JIAZI` | [tpl_year.title.animal.template.json](00_NEW_AXES/1_TO_WRITE/JIAZI/tpl_year.title.animal.template.json) | 60 | 3 | 0 | 57 | 0 | by member |
+| `tpl_year · tease` | text.teaser | `JIAZI` | [tpl_year.tease.template.json](00_NEW_AXES/1_TO_WRITE/JIAZI/tpl_year.tease.template.json) | 120 | 4 | 0 | 2 | 0 | by member |
+| `tpl_year · title.animal` | text.vocab | `JIAZI` | [tpl_year.title.animal.template.json](00_NEW_AXES/1_TO_WRITE/JIAZI/tpl_year.title.animal.template.json) | 60 | 3 | 0 | 1 | 0 | by member |
 | `tpl_year · title.domain` | text.vocab | `DOMAIN` | [tpl_year.title.domain.template.json](00_NAMED/DOMAIN/tpl_year.title.domain.template.json) | 8 | 8 | 0 | 0 | 0 | by member |
 | `tpl_year · title.feel` | text.vocab | `TEMPLATED` | [tpl_year.title.feel.template.json](TEMPLATED/tpl_year.title.feel.template.json) | 1 | 1 | 0 | 0 | 0 | by member |
 | `tpl_year · title.hex` | text.vocab | `TEMPLATED` | [tpl_year.title.hex.template.json](TEMPLATED/tpl_year.title.hex.template.json) | 1 | 1 | 0 | 0 | 0 | by member |
@@ -655,8 +655,8 @@ One row a variable, in the order of the map. 355 templates list their slots by m
 | `tpl_year · title.turn` | text.vocab | `TEMPLATED` | [tpl_year.title.turn.template.json](TEMPLATED/tpl_year.title.turn.template.json) | 1 | 1 | 0 | 0 | 0 | by member |
 | `tpl_year · title.world` | text.vocab | `TEMPLATED` | [tpl_year.title.world.template.json](TEMPLATED/tpl_year.title.world.template.json) | 10 | 10 | 0 | 0 | 0 | by member |
 | `tpl_year · turn` | text.reading | `TURN_KIND_POLE` | [tpl_year.turn.template.json](00_NAMED/TURN_KIND_POLE/tpl_year.turn.template.json) | 9 | 9 | 0 | 0 | 0 | by member |
-| `tpl_year · world` | text.reading | `WORLD_YEAR` | [tpl_year.world.template.json](00_NEW_AXES/1_TO_WRITE/WORLD_YEAR/tpl_year.world.template.json) | 90 | 20 | 0 | 70 | 0 | by member |
-| `tpl_year · worldname` | text.vocab | `WORLD_YEAR` | [tpl_year.worldname.template.json](00_NEW_AXES/1_TO_WRITE/WORLD_YEAR/tpl_year.worldname.template.json) | 9 | 2 | 0 | 7 | 0 | by member |
+| `tpl_year · world` | text.reading | `WORLD_YEAR` | [tpl_year.world.template.json](00_NEW_AXES/1_TO_WRITE/WORLD_YEAR/tpl_year.world.template.json) | 90 | 20 | 0 | 10 | 0 | by member |
+| `tpl_year · worldname` | text.vocab | `WORLD_YEAR` | [tpl_year.worldname.template.json](00_NEW_AXES/1_TO_WRITE/WORLD_YEAR/tpl_year.worldname.template.json) | 9 | 2 | 0 | 1 | 0 | by member |
 | `metric.function_measure.level` | metric | `FUNCTION_MEASURE` | [metric.function_measure.level.template.json](FUNCTION_METRICS/metric.function_measure.level.template.json) | 15 | 0 | 15 | 0 | 0 | by member |
 | `metric.day_measure.level` | metric | `DAY_MEASURE` | [metric.day_measure.level.template.json](00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/metric.day_measure.level.template.json) | 5 | 0 | 5 | 0 | 0 | by member |
 | `metric.pair_measure.level` | metric | `PAIR_MEASURE` | [metric.pair_measure.level.template.json](00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/metric.pair_measure.level.template.json) | 7 | 0 | 7 | 0 | 0 | by member |
@@ -825,8 +825,9 @@ The slots are counted from the templates. The numbers of the map are summed from
 |---|---|---|---|
 | Templates | 359 | 359 variables | One template a variable. |
 | Slots pointed at | 8,707 | 8,562 written and 327 written and out of reach: 8,889 | -182, in 6 variables listed below (-182). |
-| Slots to write | 909 | 725 units missing: 328 on chart classes (the number REA_03 prints) and 397 on the 7 variables keyed by a year (JIAZI, WORLD_YEAR), where one year is due each year. And 184 units of the year sign due next on the 12 variables written again for each year sign, 戊申 (92 units on 6 variables) and the lived form of 丙午 (92 units on 6 variables). 909 in all | Equal. |
+| Slots to write | 596 | 412 units missing: 328 on chart classes (the number REA_03 prints) and 84 on the 7 variables keyed by a year (JIAZI, WORLD_YEAR), where one year is due each year (the member due next only, owner Q36: 313 more units missing are not due yet). And 184 units of the year sign due next on the 12 variables written again for each year sign, 戊申 (92 units on 6 variables) and the lived form of 丙午 (92 units on 6 variables). 596 in all | Equal. |
 | Slots worked out | 756 | 489 units of 26 metrics, never written. 17 derived facts, which have no units | 489 slots of metrics, one a unit. 267 slots of derived facts, one a member, or one for a fact with no axis. |
+| Slots not due yet | 313 | 313 units missing on members that are not the member due next (member_due_next, owner Q36) | Equal. |
 | Slots unreachable | 794 | not a number of the map | The cells of members by forms by alternates for which no line is due. They are the cells cut under `units`, less the lines the station writes for them all the same, which are pointed at and marked out of reach. For text held in code they are the cells the map names under `cells_with_no_line`. |
 | Every slot | 11,166 | 10,643 cells (members by forms by alternates, summed) | More slots than cells: a line written again for each year sign has a slot for each sign written and for the sign due next, a cell that holds several lines has a slot for each, and a fact with no axis has one slot. |
 
@@ -849,6 +850,6 @@ A writer fills the value of an empty slot in a template. This section counts the
 
 <!-- GENERATED:datamap:filled START -->
 
-Filled: 0 of 909 slots to write. Still empty: 909.
+Filled: 0 of 596 slots to write. Still empty: 596.
 
 <!-- GENERATED:datamap:filled END -->

@@ -68,10 +68,10 @@ One file for each variable whose axis has its folder here. A template holds a sl
 
 | Template | Variable | Axis | Slots | Pointed at | Worked out | To write | Unreachable |
 |---|---|---|---|---|---|---|---|
-| [`tpl_year.lived.world.template.json`](tpl_year.lived.world.template.json) | [`tpl_year · lived.world`](../../../../../by_variable/md/tpl_year.lived.world.md) | `WORLD_YEAR` | 90 | 10 | 0 | 80 | 0 |
-| [`tpl_year.lived.worldname.template.json`](tpl_year.lived.worldname.template.json) | [`tpl_year · lived.worldname`](../../../../../by_variable/md/tpl_year.lived.worldname.md) | `WORLD_YEAR` | 9 | 1 | 0 | 8 | 0 |
-| [`tpl_year.world.template.json`](tpl_year.world.template.json) | [`tpl_year · world`](../../../../../by_variable/md/tpl_year.world.md) | `WORLD_YEAR` | 90 | 20 | 0 | 70 | 0 |
-| [`tpl_year.worldname.template.json`](tpl_year.worldname.template.json) | [`tpl_year · worldname`](../../../../../by_variable/md/tpl_year.worldname.md) | `WORLD_YEAR` | 9 | 2 | 0 | 7 | 0 |
+| [`tpl_year.lived.world.template.json`](tpl_year.lived.world.template.json) | [`tpl_year · lived.world`](../../../../../by_variable/md/tpl_year.lived.world.md) | `WORLD_YEAR` | 90 | 10 | 0 | 10 | 0 |
+| [`tpl_year.lived.worldname.template.json`](tpl_year.lived.worldname.template.json) | [`tpl_year · lived.worldname`](../../../../../by_variable/md/tpl_year.lived.worldname.md) | `WORLD_YEAR` | 9 | 1 | 0 | 1 | 0 |
+| [`tpl_year.world.template.json`](tpl_year.world.template.json) | [`tpl_year · world`](../../../../../by_variable/md/tpl_year.world.md) | `WORLD_YEAR` | 90 | 20 | 0 | 10 | 0 |
+| [`tpl_year.worldname.template.json`](tpl_year.worldname.template.json) | [`tpl_year · worldname`](../../../../../by_variable/md/tpl_year.worldname.md) | `WORLD_YEAR` | 9 | 2 | 0 | 1 | 0 |
 | [`metric.year_hexagram.world.template.json`](metric.year_hexagram.world.template.json) | [`metric.year_hexagram.world`](../../../../../by_variable/md/metric.year_hexagram.world.md) | `WORLD_YEAR` | 9 | 0 | 9 | 0 | 0 |
 
 ## Where this card goes next

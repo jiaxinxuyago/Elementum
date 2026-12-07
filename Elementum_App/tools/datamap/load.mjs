@@ -247,6 +247,14 @@ export function loadMap(opts = {}) {
       }
     } else {
       for (const k of ['per_count', 'per_written', 'per_signs_written', 'per_due_next', 'per_next_sign']) if (k in v) fail('a per key on a variable with no per', `${i}: ${k}`)
+      // The member due next of a variable keyed by a year (owner Q36, 7 December 2026: the next sign only). Its cells
+      // are to write. The cells of every other member not written are not due yet.
+      if ('member_due_next' in v) {
+        const m = v.member_due_next
+        if (!YEAR_AXES.includes(v.axis)) fail('member_due_next on a variable not keyed by a year', `${i}: ${v.axis}`)
+        else if (typeof m !== 'string' || !(ax.members || []).map(String).includes(m)) fail('member_due_next is not a member of the axis', `${i}: ${JSON.stringify(m)}`)
+        else if (v.units % v.count !== 0 || v.units / v.count > v.units - v.written) fail('member_due_next', `${i}: the units of one member are not whole, or more than the units missing`)
+      }
       if (v.type === 'metric' || v.type === 'derived') {
         if (v.written !== 0) fail('units arithmetic', `${i}: a metric or a derived fact is never written`)
       } else {
@@ -255,6 +263,11 @@ export function loadMap(opts = {}) {
         if (v.status === 'partial' && !(v.written >= 0 && v.written < v.units)) fail('units arithmetic', `${i}: partial with nothing missing`)
         if (v.status === 'planned' && v.written !== 0) fail('units arithmetic', `${i}: planned and written`)
       }
+    }
+    // The written lines no reader reaches, named one by one (written_unreachable_cells): as many as written_unreachable.
+    if ('written_unreachable_cells' in v) {
+      const l = v.written_unreachable_cells
+      if (!Array.isArray(l) || l.length !== (v.written_unreachable || 0) || l.some((x) => typeof x !== 'string') || new Set(l).size !== l.length) fail('written_unreachable_cells', `${i}: a list of ${v.written_unreachable || 0} distinct slot names`)
     }
     ;(varsByAxis[v.axis] ||= []).push(v)
     if (!v.source || !v.source.kind) fail('no source', i)
@@ -402,6 +415,12 @@ const countBy = (list, fn) => {
 // The units of the year sign due next: for a variable written again for each year sign that names the sign
 // (per_next_sign), the need of one sign, which is its units. Nothing for any other variable.
 export const dueOfSign = (v) => (v.per && v.per_next_sign ? v.units : 0)
+// A variable keyed by a year (JIAZI, WORLD_YEAR) that names its member due next (member_due_next, owner Q36): the
+// cells of that member are to write, the units of one member. The other units missing are not due yet.
+export const notDueOf = (v) => (!v.per && v.member_due_next && v.type !== 'metric' && v.type !== 'derived' ? Math.max(0, v.units - v.written - v.units / v.count) : 0)
+// What the map counts as to write for a variable: the sign due next for a line written again for each year sign,
+// else the units missing less those not due yet. Nothing for a metric or a derived fact.
+export const toWriteOf = (v) => (v.type === 'metric' || v.type === 'derived' ? 0 : v.per ? dueOfSign(v) : Math.max(0, v.units - v.written) - notDueOf(v))
 // The signs due next, said one sign at a time: "戊申 (92 units on 6 variables) and the lived form of 丙午 (92 units on
 // 6 variables)". A sign whose variables are all lived forms is said as a lived form.
 export function signsDueWords(vars) {

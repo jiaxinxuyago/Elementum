@@ -2476,7 +2476,7 @@
     }
   },
   "__to_write": {
-    "note": "Empty marked slots (owner Q32, 7 December 2026): one row for each unit the data variable map counts that this station file does not hold yet, in the shape of an empty slot of the map's placeholder template. Never shown to a reader: no generator, no content file and no screen reads this area. To write one, put the line in candidates where its variable lives, then take the row away. Year lines carry the sign due next only (owner Q36). A row marked unreachable is a cell no chart reaches: do not write it.",
+    "note": "Empty marked slots (owner Q32, 7 December 2026): one row for each unit the data variable map counts that this station file does not hold yet, in the shape of an empty slot of the map's placeholder template. Never shown to a reader: no generator, no content file and no screen reads this area. To write one, put the line in candidates where its variable lives, then take the row away. Year lines carry the sign due next only (owner Q36): the other signs are not due yet, as the map's templates say.",
     "slots": [
       {
         "variable": "tpl_year · animal",
@@ -4333,114 +4333,6 @@
         "state": "empty",
         "value": "",
         "why": "The year sign due next, 戊申 (2028) (owner Q36)."
-      },
-      {
-        "variable": "tpl_year · lived.animal",
-        "slot": "lived.animal.乙巳.bind.year",
-        "member": "bind_year",
-        "year_sign": "乙巳",
-        "state": "unreachable",
-        "value": "",
-        "why": "No chart reaches this cell: in a Snake year a bind and a harm are always outranked by a punish, and a repeat never leads. Do not write it. Its words in candidates.units are kept as they are."
-      },
-      {
-        "variable": "tpl_year · lived.animal",
-        "slot": "lived.animal.乙巳.bind.month",
-        "member": "bind_month",
-        "year_sign": "乙巳",
-        "state": "unreachable",
-        "value": "",
-        "why": "No chart reaches this cell: in a Snake year a bind and a harm are always outranked by a punish, and a repeat never leads. Do not write it. Its words in candidates.units are kept as they are."
-      },
-      {
-        "variable": "tpl_year · lived.animal",
-        "slot": "lived.animal.乙巳.bind.day",
-        "member": "bind_day",
-        "year_sign": "乙巳",
-        "state": "unreachable",
-        "value": "",
-        "why": "No chart reaches this cell: in a Snake year a bind and a harm are always outranked by a punish, and a repeat never leads. Do not write it. Its words in candidates.units are kept as they are."
-      },
-      {
-        "variable": "tpl_year · lived.animal",
-        "slot": "lived.animal.乙巳.bind.hour",
-        "member": "bind_hour",
-        "year_sign": "乙巳",
-        "state": "unreachable",
-        "value": "",
-        "why": "No chart reaches this cell: in a Snake year a bind and a harm are always outranked by a punish, and a repeat never leads. Do not write it. Its words in candidates.units are kept as they are."
-      },
-      {
-        "variable": "tpl_year · lived.animal",
-        "slot": "lived.animal.乙巳.harm.year",
-        "member": "harm_year",
-        "year_sign": "乙巳",
-        "state": "unreachable",
-        "value": "",
-        "why": "No chart reaches this cell: in a Snake year a bind and a harm are always outranked by a punish, and a repeat never leads. Do not write it. Its words in candidates.units are kept as they are."
-      },
-      {
-        "variable": "tpl_year · lived.animal",
-        "slot": "lived.animal.乙巳.harm.month",
-        "member": "harm_month",
-        "year_sign": "乙巳",
-        "state": "unreachable",
-        "value": "",
-        "why": "No chart reaches this cell: in a Snake year a bind and a harm are always outranked by a punish, and a repeat never leads. Do not write it. Its words in candidates.units are kept as they are."
-      },
-      {
-        "variable": "tpl_year · lived.animal",
-        "slot": "lived.animal.乙巳.harm.day",
-        "member": "harm_day",
-        "year_sign": "乙巳",
-        "state": "unreachable",
-        "value": "",
-        "why": "No chart reaches this cell: in a Snake year a bind and a harm are always outranked by a punish, and a repeat never leads. Do not write it. Its words in candidates.units are kept as they are."
-      },
-      {
-        "variable": "tpl_year · lived.animal",
-        "slot": "lived.animal.乙巳.harm.hour",
-        "member": "harm_hour",
-        "year_sign": "乙巳",
-        "state": "unreachable",
-        "value": "",
-        "why": "No chart reaches this cell: in a Snake year a bind and a harm are always outranked by a punish, and a repeat never leads. Do not write it. Its words in candidates.units are kept as they are."
-      },
-      {
-        "variable": "tpl_year · lived.animal",
-        "slot": "lived.animal.乙巳.repeat.year",
-        "member": "repeat_year",
-        "year_sign": "乙巳",
-        "state": "unreachable",
-        "value": "",
-        "why": "No chart reaches this cell: in a Snake year a bind and a harm are always outranked by a punish, and a repeat never leads. Do not write it. Its words in candidates.units are kept as they are."
-      },
-      {
-        "variable": "tpl_year · lived.animal",
-        "slot": "lived.animal.乙巳.repeat.month",
-        "member": "repeat_month",
-        "year_sign": "乙巳",
-        "state": "unreachable",
-        "value": "",
-        "why": "No chart reaches this cell: in a Snake year a bind and a harm are always outranked by a punish, and a repeat never leads. Do not write it. Its words in candidates.units are kept as they are."
-      },
-      {
-        "variable": "tpl_year · lived.animal",
-        "slot": "lived.animal.乙巳.repeat.day",
-        "member": "repeat_day",
-        "year_sign": "乙巳",
-        "state": "unreachable",
-        "value": "",
-        "why": "No chart reaches this cell: in a Snake year a bind and a harm are always outranked by a punish, and a repeat never leads. Do not write it. Its words in candidates.units are kept as they are."
-      },
-      {
-        "variable": "tpl_year · lived.animal",
-        "slot": "lived.animal.乙巳.repeat.hour",
-        "member": "repeat_hour",
-        "year_sign": "乙巳",
-        "state": "unreachable",
-        "value": "",
-        "why": "No chart reaches this cell: in a Snake year a bind and a harm are always outranked by a punish, and a repeat never leads. Do not write it. Its words in candidates.units are kept as they are."
       }
     ]
   }
