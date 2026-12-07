@@ -1,0 +1,28 @@
+station json files 260 files with rows 63 rows 537 states [ 'empty' ]
+ROW ON WORDS ELEMENT_GOD/土_七杀.json ELEMENT_GOD.edge_latent 土_七杀
+ROW ON WORDS ELEMENT_GOD/土_伤官.json ELEMENT_GOD.edge_latent 土_伤官
+ROW ON WORDS ELEMENT_GOD/土_偏印.json ELEMENT_GOD.edge_latent 土_偏印
+ROW ON WORDS ELEMENT_GOD/土_偏财.json ELEMENT_GOD.edge_latent 土_偏财
+rows naming a cell with words: 50 how checked: {
+  'nokey:MEASURES.day_ask': 5,
+  'nokey:MEASURES.day_line': 30,
+  'nokey:MEASURES.domain_ask': 3,
+  'nokey:MEASURES.domain_line': 9,
+  'nokey:MEASURES.pair_ask': 7,
+  'nokey:MEASURES.pair_line': 21,
+  edge: 50,
+  'nokey:MEASURES.function_line': 75,
+  templ: 337
+}
+12 cells: named in map 12 in __to_write 0 in content file with station words 12 template pointer out_of_reach 12 other out_of_reach slots in all templates 198
+to write: map 596 template empty slots 596 template headers 596 station rows 537
+not due: map 313 template not_due slots 313 template headers 313
+rows not template-empty 0 template-empty not rows 59 [
+  'image.year_sign|甲子',
+  'image.year_sign|乙丑',
+  'image.year_sign|丙寅',
+  'image.year_sign|丁卯',
+  'image.year_sign|戊辰'
+]
+text only to write: map 537 templates 537 rows 537
+rows whose cell is in the content file 0 rows of variables in content file 209

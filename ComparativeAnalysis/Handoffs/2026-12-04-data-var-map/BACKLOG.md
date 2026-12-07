@@ -283,7 +283,7 @@ The director's reading of Q31, with no question back to the owner: every variabl
 |---|---|---|
 | B25 | Audit: each of the 293 reading variables classed as (A) JSON is the source and the app reads it, (B) JSON exists but the app reads a hand copy, (C) no JSON, words only in code, (D) written by the engine. Each JSON checked for its md mirror. A batch plan grouped by app file | doing (`work/18/`) |
 | B26 | Q31 built: a JSON source and md mirror for every (B) and (C) variable, the app reading the JSON | todo, after B25 |
-| B27 | Q32 built: station entries marked to write for the 6 MEASURES variables with no station and the 678 missing units, never shown | todo, after B25 |
+| B27 | Q32 built: station entries marked to write for the 6 MEASURES variables with no station and the 678 missing units, never shown | done in B28 (part 4 and the mend): 537 marked rows in 63 station files, 313 year slots not due |
 
 19:42 UTC, 7 December: B25 audit done (`work/18/AUDIT.md`, `PLAN.md`, `audit.json`). Of the 293 reading variables: 122 have the station JSON as the one source through a checked generator, 81 have a station JSON but the app reads a hand-typed copy (2 disagree today: `tpl_hour_chip` and `tpl_relation_row`, the station holds older words than the screens, and `npm run check` does not see it), 82 hold their words only in code, 8 are planned with no words. All 253 station JSON files have their md mirror. Q32: 18 variables short 678 units, plus the 6 MEASURES variables with no station. The plan: 25 batches, no two touching the same file. Questions for the owner: whether the switch may reach the live site with the words proved identical, the 34 variables whose home is a `00_` folder, the 11 classical names the engine uses as keys, and the year lines written per sign. The director's own calls: the 2 that disagree take the live words into the station (the older words to `__ore`). The 12 `lived.animal` units no chart can reach are marked unreachable, not to write.
 
@@ -300,7 +300,7 @@ The owner's rulings (20:16 UTC, 7 December), verbatim:
 
 | # | Item | Status |
 |---|---|---|
-| B28 | The foundation of Q33: the content file's shape, one tool that builds it from every station (live words only, nothing marked to write, no `__ore`, no provenance), one shared loader the app reads through, the check in `npm run check` that fails on any drift, the mirror tool covering `00_` folders, B27's marked empty entries, and the 2 stations that disagree taking the live words. No app screen switched yet | doing (`work/19/`) |
+| B28 | The foundation of Q33: the content file's shape, one tool that builds it from every station (live words only, nothing marked to write, no `__ore`, no provenance), one shared loader the app reads through, the check in `npm run check` that fails on any drift, the mirror tool covering `00_` folders, B27's marked empty entries, and the 2 stations that disagree taking the live words. No app screen switched yet | done. Pushed in `638b8755` and the five before it (7 December) after a FAIL, the mend and its re-check (PASS, `work/19check/CHECK.md`) |
 | B26 | Q31 and Q33: every (B) and (C) variable read through the loader, in the batches of `work/18/PLAN.md` revised for the one file. Then the 122 (A) variables move to it and the six old generators retire | todo, after B28 |
 
 20:25 UTC, 7 December: F18 landed on the dev link in `ff44788e`. The guided reading draws the old page's own taichi marks in the overview, the element line and the edge line: 48 marks on 16 invented charts match the old page in side, size and place. No word changed, no page past the screen, elementum.life text identical on 135 screens. Both deploys succeeded, and elementum.life shows no dev bar, hook or map request. Sheets for the owner in `work/17/shots/`.
@@ -312,3 +312,9 @@ The owner's rulings (20:16 UTC, 7 December), verbatim:
 | # | Item | Status |
 |---|---|---|
 | B29 | Clean the map's cell addresses before any screen switches: 323 units with no member, 2,259 list items that use their slot name as the form | todo, after B28 |
+
+## B28 landed (21:18 UTC, 7 December)
+
+Pushed in six commits ending `638b8755`. On main: `Elementum_App/src/content/reading-content.json` (7,610 units of 194 variables, live words only), `tools/build-reading-content.mjs` with `--check` in `npm run check`, the loader `src/content/readingContentLoader.js` (imported by no screen yet), the mirror tool covering `00_` folders, 537 rows marked to write in 63 station files, 313 year slots marked not due, the two stations with the live words. Gates on the pushed head: the four map steps, the content check, eslint 0 errors, `npm run check`, the build, the live build with no dev bar or map. Both deploys succeeded, and elementum.life shows no dev bar, hook or map request. Small note from the re-check, for B29: `00_AXES.md` counts a typed word in a not-due slot as a filled slot to write.
+
+The director's rulings for B29 (the two choices `work/19/DESIGN.md` leaves open): the year sign is a step of its own in the address (`unit(variable, member, form, alternate, { sign })`), not joined into the member. No index by station key: the resolvers move to the map's address, which keeps the file small and the same on every platform.
