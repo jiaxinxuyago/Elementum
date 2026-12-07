@@ -170,6 +170,22 @@ export function loadMap(opts = {}) {
       else if (a.count < prod && cut && prod - Number(cut[1]) !== a.count) fail('compound count is not the product less the cells cut', `${a.id}: ${prod} less ${cut[1]} is not ${a.count}`)
       else if (a.count === prod && cut && Number(cut[1]) !== 0 && a.kind === 'compound') fail('compound count is the full product and cells are named as cut', `${a.id}`)
     }
+    // A member written <measure>=<its name>_<band> (the three *_MEASURE_BAND axes) carries the name of its first
+    // part inside it. The measure must be a member of that part, the name must be the part's member_names for it,
+    // and the band must be a member of the second part. Each cell that breaks the rule is named.
+    if ((a.of || []).length === 2 && a.of.every((p) => AX[p]) && Array.isArray(a.members) && a.members.some((m) => String(m).includes('='))) {
+      const [first, second] = a.of.map((p) => AX[p])
+      const firstMembers = (first.members || []).map(String)
+      const bands = (second.members || []).map(String)
+      for (const m of a.members.map(String)) {
+        const mm = /^([^=]+)=(.+)_([^_]+)$/.exec(m)
+        if (!mm) { fail('a member of measure=name_band is not spelled so', `${a.id}: ${m}`); continue }
+        const [, key, name, band] = mm
+        if (!firstMembers.includes(key)) fail('the measure of a measure=name_band member is not a member of its part', `${a.id}: ${m}, ${key} is not a member of ${first.id}`)
+        else if (!first.member_names || first.member_names[key] !== name) fail('the name inside a measure=name_band member is not the name of its measure', `${a.id}: ${m}, ${first.id} names ${key} ${JSON.stringify((first.member_names || {})[key] ?? null)}`)
+        if (!bands.includes(band)) fail('the band of a measure=name_band member is not a member of its part', `${a.id}: ${m}, ${band} is not a member of ${second.id}`)
+      }
+    }
     if (a.alias_of) fail('an alias row is in the list of axes (ruling 60)', a.id)
     for (const al of a.alias_sets || []) if ((axisAliases[al.id] || {}).axis !== a.id) fail('alias does not resolve', `alias set ${al.id} of ${a.id}`)
   }

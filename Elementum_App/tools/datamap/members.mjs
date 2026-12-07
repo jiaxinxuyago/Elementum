@@ -13,7 +13,7 @@
 //   node tools/datamap/members.mjs --write         write a list the map does not hold yet into axes.json
 //   node tools/datamap/members.mjs --write --engine <file>
 //        also write the lists only an engine run can make (STRUCTURE_STATE). <file> is the dump of
-//        node tools/qa-data-var-map-engine.mjs --dump <file> (the full run, four minutes).
+//        node tools/qa-data-var-map-engine.mjs --dump <file> (the full run, about five minutes).
 //   --source <dir>                                 work on a scratch copy of the source
 // The same run sets the cells with no line of seven variables of code text (NO_LINE below) against
 // `cells_with_no_line` in variables.json, and --write writes them.

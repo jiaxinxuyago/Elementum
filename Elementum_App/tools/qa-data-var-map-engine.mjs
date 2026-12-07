@@ -9,7 +9,7 @@
 // member the axis lists, and every member it lists must be reached. It exits 1 on a difference, and names
 // each cell that differs. An axis this test proves must list its members: one with no list fails.
 //
-//   node tools/qa-data-var-map-engine.mjs            the full runs, two and a half to four minutes on four cores
+//   node tools/qa-data-var-map-engine.mjs            the full runs, about five minutes on four cores (longer on a busy machine)
 //   node tools/qa-data-var-map-engine.mjs --quick    one chart in eleven, for a first look. A sample cannot
 //                                                    prove a list: it fails only when the engine reaches
 //                                                    a cell the map does not list
@@ -171,7 +171,7 @@ if (PART) {
   }
   const jobs = Math.max(1, Number(argOf('--jobs')) || Math.min(4, os.availableParallelism ? os.availableParallelism() : os.cpus().length))
   const t0 = Date.now()
-  console.log(`data variable map, the engine runs${QUICK ? ' (--quick: one chart in eleven, a first look and not a proof)' : ''}: ${jobs} ${jobs === 1 ? 'process' : 'processes'}. The full runs take two and a half to four minutes on four cores.`)
+  console.log(`data variable map, the engine runs${QUICK ? ' (--quick: one chart in eleven, a first look and not a proof)' : ''}: ${jobs} ${jobs === 1 ? 'process' : 'processes'}. The full runs take about five minutes on four cores, longer on a busy machine.`)
   const parts = await Promise.all(Array.from({ length: jobs }, (_, k) => new Promise((resolve, reject) => {
     const child = fork(__filename, [...(QUICK ? ['--quick'] : []), '--part', `${k}/${jobs}`], { stdio: ['ignore', 'inherit', 'inherit', 'ipc'] })
     let got = null
@@ -267,6 +267,8 @@ if (PART) {
       lines.push(`  ${same ? '✓' : '✗'} ${pad(label(a), 40)} ${pad('text', 9)} ${got.size} returned by domMeasure (${[...got].join(', ')}), ${stray.length + unmet.length} differ from the list`)
       // DOMAIN_MEASURE_BAND: each member is <measure>=<its name>_<band>. The measures and the bands of its
       // members must be the measures domMeasure returns by the members of the other part, every pair once.
+      // The name in the middle is checked by the loader (tools/datamap/load.mjs) against DOMAIN_MEASURE's
+      // member_names, so a wrong name stops this test, and npm run check, before the runs start.
       const b = map.AX.DOMAIN_MEASURE_BAND
       if (b) {
         const others = (b.of || []).filter((x) => x !== 'DOMAIN_MEASURE')
