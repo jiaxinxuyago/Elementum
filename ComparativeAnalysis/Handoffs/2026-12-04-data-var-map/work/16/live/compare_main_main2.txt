@@ -1,0 +1,9 @@
+main against main2: 45 captures, 37 pixel identical, 8 differ, 0 only in main2. Texts: 45 keys, 0 differ.
+  advisor_catalogue: 21512 channel values differ
+  advisor_name_01: 26944 channel values differ
+  advisor_name_02: 10880 channel values differ
+  advisor_name_03: 13596 channel values differ
+  advisor_name_04: 24448 channel values differ
+  advisor_name_05: 12728 channel values differ
+  advisor_name_06: 1096 channel values differ
+  advisor_name_07: 19320 channel values differ

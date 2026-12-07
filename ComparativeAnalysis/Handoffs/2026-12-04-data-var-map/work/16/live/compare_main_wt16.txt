@@ -1,0 +1,1 @@
+main against wt16: 45 captures, 45 pixel identical, 0 differ, 0 only in wt16. Texts: 45 keys, 0 differ.

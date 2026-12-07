@@ -1,0 +1,26 @@
+## B14 proof: who names the five files (git grep at 2407d89)
+### tpl_carry_row in Elementum_App/src, Elementum_App/tools, Elementum_App/workers
+Elementum_App/tools/datamap/stationViews.mjs:88:const OLD_MAP_TEMPLATED = new Set(['tpl_carry_lead', 'tpl_carry_row', 'tpl_cast_line', 'tpl_core_energy_line', 'tpl_core_own_element', 'tpl_core_seal_ex
+Elementum_App/tools/export-reading-templates.mjs:380:// tpl_carry_row, tpl_pool_bridge, tpl_pool_note: RETIRED 2026-10-17 with the
+Elementum_App/tools/export-reading-templates.mjs:383:T('tpl_carry_row', 'RETIRED 2026-10-17 · HIBERNATING in __ore', null, {});
+### tpl_pool_bridge in Elementum_App/src, Elementum_App/tools, Elementum_App/workers
+Elementum_App/tools/datamap/stationViews.mjs:88:const OLD_MAP_TEMPLATED = new Set(['tpl_carry_lead', 'tpl_carry_row', 'tpl_cast_line', 'tpl_core_energy_line', 'tpl_core_own_element', 'tpl_core_seal_ex
+Elementum_App/tools/export-reading-templates.mjs:380:// tpl_carry_row, tpl_pool_bridge, tpl_pool_note: RETIRED 2026-10-17 with the
+Elementum_App/tools/export-reading-templates.mjs:384:T('tpl_pool_bridge', 'RETIRED 2026-10-17 · HIBERNATING in __ore', null, {});
+### tpl_pool_note in Elementum_App/src, Elementum_App/tools, Elementum_App/workers
+Elementum_App/tools/datamap/stationViews.mjs:88:const OLD_MAP_TEMPLATED = new Set(['tpl_carry_lead', 'tpl_carry_row', 'tpl_cast_line', 'tpl_core_energy_line', 'tpl_core_own_element', 'tpl_core_seal_ex
+Elementum_App/tools/export-reading-templates.mjs:380:// tpl_carry_row, tpl_pool_bridge, tpl_pool_note: RETIRED 2026-10-17 with the
+Elementum_App/tools/export-reading-templates.mjs:385:T('tpl_pool_note', 'RETIRED 2026-10-17 · HIBERNATING in __ore', null, {});
+### tpl_pattern_conclusion in Elementum_App/src, Elementum_App/tools, Elementum_App/workers
+Elementum_App/tools/datamap/stationViews.mjs:88:const OLD_MAP_TEMPLATED = new Set(['tpl_carry_lead', 'tpl_carry_row', 'tpl_cast_line', 'tpl_core_energy_line', 'tpl_core_own_element', 'tpl_core_seal_ex
+Elementum_App/tools/export-reading-templates.mjs:405:T('tpl_pattern_conclusion', 'RETIRED 2026-11-29 (owner CC5 A)', '≤25w · per pattern type (~6)', { pattern: null, clauses: null });
+### tpl_presence_frames in Elementum_App/src, Elementum_App/tools, Elementum_App/workers
+Elementum_App/src/components/dev/obsolete/devVariables.js:112:        { name: 'tpl_presence_frames / rx_ribbon / pattern_conclusion', axis: 'T', status: 'PLANNED', value: null },
+Elementum_App/tools/datamap/stationViews.mjs:88:const OLD_MAP_TEMPLATED = new Set(['tpl_carry_lead', 'tpl_carry_row', 'tpl_cast_line', 'tpl_core_energy_line', 'tpl_core_own_element', 'tpl_core_seal_ex
+Elementum_App/tools/export-reading-templates.mjs:386:T('tpl_presence_frames', 'RETIRED 2026-11-29 (owner CC5 A)', '≤20w ×4', { pattern: null, clauses: { dominant: null, present: null, scarce: null,
+### src imports of anything under Reading/ (a JSON import would put station text in the bundle)
+(none above means none)
+### src or workers that name TEMPLATED or by_axis in code (not comments)
+Elementum_App/src/components/dev/SchemaTab.jsx:469:      <KV k="folder">{a.folder ? <span style={{ fontFamily: MONO, fontSize: 10 }}>templates/by_axis/json/{a.folder}</span> : 'no station folder'}</KV
+Elementum_App/src/components/dev/dataVarMap.generated.json:1:{"hash":"3c3bbe5fcdc874aeffe6ddac3a273ddff1d39f0a8cd3e06a2b7e397222571be8","totals":{"axes":133,"variables":359,"pages":136,"fields":1050,"
+Elementum_App/src/components/dev/obsolete/devVariables.js:119:  'Data station: Reading/Database/templates/by_axis/json (source) + /md (twins) + by_variable (pivot) · registry: REA_03 · vocabulary: R

@@ -1,0 +1,27 @@
+ .../src/components/dev/dataVarMap.generated.json   |   2 +-
+ Elementum_App/tools/export-reading-templates.mjs   |  16 ++++++-------
+ Reading/Database/README.md                         |   8 +++----
+ Reading/Database/REA_03_generation_schema.xlsx     | Bin 520239 -> 520370 bytes
+ .../_archive/templates/TEMPLATED/README.md         |  13 +++++++++++
+ .../templates}/TEMPLATED/tpl_carry_row.json        |   0
+ .../templates}/TEMPLATED/tpl_carry_row.md          |   0
+ .../TEMPLATED/tpl_pattern_conclusion.json          |   0
+ .../templates}/TEMPLATED/tpl_pattern_conclusion.md |   0
+ .../templates}/TEMPLATED/tpl_pool_bridge.json      |   0
+ .../templates}/TEMPLATED/tpl_pool_bridge.md        |   0
+ .../templates}/TEMPLATED/tpl_pool_note.json        |   0
+ .../templates}/TEMPLATED/tpl_pool_note.md          |   0
+ .../templates}/TEMPLATED/tpl_presence_frames.json  |   0
+ .../templates}/TEMPLATED/tpl_presence_frames.md    |   0
+ Reading/Database/datamap/_generated.json           |   6 ++---
+ Reading/Database/datamap/_recount.json             |   2 +-
+ Reading/Database/datamap/obsolete.json             |  24 +++++++++----------
+ .../by_axis/json/TEMPLATED/00_ORE_FILES.md         |   4 +---
+ .../templates/by_axis/json/TEMPLATED/README.md     |  16 ++++++-------
+ .../Database/templates/by_axis/json/_ORDER.json    |   5 ----
+ .../templates/by_axis/md/TEMPLATED/00_ORE_FILES.md |   4 +---
+ .../templates/by_axis/md/TEMPLATED/README.md       |  16 ++++++-------
+ Reading/Documents/REA_01_Archetype_System.md       |   4 ++--
+ .../Documents/REA_03A_Data_Variable_Map_Pages.md   |   2 +-
+ .../Documents/REA_03_Reading_Generation_Schema.md  |  26 ++++++++++-----------
+ 26 files changed, 76 insertions(+), 72 deletions(-)

@@ -1,0 +1,6 @@
+STRUCTURE_STATE 87 87 stray [] unmet []
+FAMILY_ENERGY_STATE 17 17 stray [] unmet []
+FAMILY_PERIOD_POLE 13 13 stray [] unmet []
+YEAR_REACTION_FAMILY_STRENGTH 42 42 stray [] unmet []
+PERIOD_LEAD 37 37 stray [] unmet []
+TIME_SPAN 5 5 stray [] unmet []

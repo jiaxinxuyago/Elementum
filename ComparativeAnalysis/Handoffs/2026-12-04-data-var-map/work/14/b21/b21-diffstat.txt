@@ -1,0 +1,32 @@
+ .../src/components/dev/dataVarMap.generated.json   |   2 +-
+ Elementum_App/tools/build-data-var-map.mjs         |  29 +++-
+ Elementum_App/tools/datamap/docs.mjs               |   2 +-
+ Elementum_App/tools/datamap/recount.mjs            | 154 ++++++++++++++++-----
+ Elementum_App/tools/datamap/set-count.mjs          |   8 +-
+ Elementum_App/tools/datamap/xlsx.mjs               |  54 +++++++-
+ Elementum_App/tools/qa-data-var-map.mjs            |  14 +-
+ Reading/Database/REA_03_generation_schema.xlsx     | Bin 519773 -> 520239 bytes
+ Reading/Database/datamap/README.md                 |  10 +-
+ Reading/Database/datamap/_generated.json           |  10 +-
+ Reading/Database/datamap/_recount.json             |  12 +-
+ Reading/Database/datamap/obsolete.json             |   2 +-
+ Reading/Database/datamap/pages.json                |   6 +-
+ Reading/Database/datamap/variables.json            |  22 +--
+ .../templates/by_axis/json/00_NAMED/GATE/README.md |   2 +-
+ .../GATE/code.positions.GATES.template.json        |   6 +-
+ .../templates/by_axis/json/CONDITION/README.md     |   2 +-
+ .../templates/by_axis/json/ELEMENT/README.md       |   2 +-
+ .../code.archetypeSchema.ELEMENTS.template.json    |   8 +-
+ .../templates/by_axis/md/00_NAMED/GATE/README.md   |   2 +-
+ .../templates/by_axis/md/CONDITION/README.md       |   2 +-
+ .../templates/by_axis/md/ELEMENT/README.md         |   2 +-
+ .../json/code.archetypeSchema.ELEMENTS.json        |   4 +-
+ .../by_variable/json/code.positions.GATES.json     |   2 +-
+ .../templates/by_variable/json/defline.json        |   2 +-
+ .../md/code.archetypeSchema.ELEMENTS.md            |   2 +-
+ .../by_variable/md/code.positions.GATES.md         |   2 +-
+ .../Database/templates/by_variable/md/defline.md   |   2 +-
+ Reading/Documents/REA_01_Archetype_System.md       |   4 +-
+ .../Documents/REA_03A_Data_Variable_Map_Pages.md   |   2 +-
+ .../Documents/REA_03_Reading_Generation_Schema.md  |  22 +--
+ 31 files changed, 285 insertions(+), 108 deletions(-)

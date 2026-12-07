@@ -237,3 +237,5 @@ The owner, verbatim: "Go ahead with the remaining database items". The director'
 - Builder 1 (`work/14/`): B21, then B14, then B13. They share the map's tools and source.
 - Builder 2 (`work/15/`): B19, then B12.
 - Builder 3 (`work/16/`): F12, dev link only. The older seven-section page stays in the code. What only it shows is folded into the six-page reading and shown to the owner before that page is retired.
+
+06:53 UTC, 7 December: builder 2 froze B19 (`720fc09`) and B12 (`c989c34`), not pushed (`work/15/SUMMARY.md`). B19: the engine test (`npm run datamap:engine`) now compares each cell on all six axes and fails on a missing or wrong-length list. The full run finds no difference between the engine and the map. Broken on purpose on both sides, it names each difference. Weak point in the builder's words: the STRUCTURE_STATE list was made from this same run, so on that axis the test catches a change, not an error that was already there. F16 is outside what this test sees. B12: REA_05 sections 1 to 3 name the map, the cards, the template files and the four tool steps (hand-written file, no generator). The check is running (`work/15check/CHECK.md`).
