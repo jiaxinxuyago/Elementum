@@ -4,6 +4,48 @@ import reactHooks from 'eslint-plugin-react-hooks'
 import reactRefresh from 'eslint-plugin-react-refresh'
 import { defineConfig, globalIgnores } from 'eslint/config'
 
+// Module boundaries (DEV_03 A1; CR-1 a): see the block that applies them below.
+const BARRELS = {
+  group: [
+    '**/engine/*.js', '!**/engine/index.js',
+    '!**/engine/functionMetrics.js', '!**/engine/dayMetrics.js',
+    '**/engine/*/*.js', '!**/engine/almanac/index.js', '!**/engine/depth/index.js',
+    '!**/engine/almanac/yearSign.js', '!**/engine/almanac/yearReactions.js', '!**/engine/almanac/heluo.js',
+    '**/contract/*.js', '!**/contract/index.js',
+    '**/infra/*.js', '!**/infra/index.js', '!**/infra/monitoring.js',
+    '**/content/reading/*.js', '!**/content/reading/index.js',
+    '**/content/archetypeSource.js', '**/content/resolveVariant.js',
+    '**/content/tgNames.js', '**/content/dailyGuidance.js',
+    '**/content/archetypeCoverage.js', '**/content/stemVariants.js',
+    '**/content/selfReportContent.js',
+  ],
+  message:
+    'Cross-chunk deep import. Import from the chunk barrel instead ' +
+    '(engine/index.js, engine/almanac/index.js, engine/depth/index.js, ' +
+    'contract/index.js, infra/index.js, content/index.js, content/reading/index.js). ' +
+    'The kept deep doors are listed in eslint.config.js.',
+}
+
+// The whole reading content, which no screen that loads first may import (B26 L0).
+const WHOLE_CONTENT = {
+  group: ['**/readingContentLoader', '**/readingContentLoader.js', '**/reading-content.json'],
+  message:
+    'A screen that loads first must not pull the whole reading content into the first paint. ' +
+    'Read src/content/readingContentEager.js (the early slice, built by tools/build-reading-content.mjs, list EAGER).',
+}
+const EAGER_FILES = [
+  'src/main.jsx', 'src/App.jsx', 'src/designPass.js', 'src/devtools.js', 'src/liveFlags.js',
+  'src/store/**', 'src/infra/**', 'src/lib/**', 'src/styles/**', 'src/icons/**', 'src/services/**',
+  'src/engine/{index,calculator,buildEnergyChart,compatMetrics,compatibility,dominanceWheel,energyRoles,stemPinyin,temporal}.js',
+  'src/engine/almanac/solarTerms*.js',
+  'src/components/onboarding/**', 'src/components/{LoadingScreen,ErrorBoundary,DayMasterChangeNote}.jsx',
+  'src/components/dashboard/{AuthModal,DashboardShell,PasswordRecoveryModal,UpgradeModal}.jsx',
+  'src/components/reading/{ReadingSprite,ReadingTabBar}.jsx', 'src/components/shared/{StemSeal.jsx,viewTurn.js}',
+  'src/components/shared/icons/**', 'src/components/guidance/guideName.js',
+  'src/components/journey/{Taichi.jsx,mergeFlag.js,v5State.js}',
+  'src/content/{compatContent,readingContentEager,readingContentCore}.js',
+]
+
 export default defineConfig([
   globalIgnores(['dist']),
   {
@@ -55,31 +97,20 @@ export default defineConfig([
   // ───────────────────────────────────────────────────────────────────────────
   {
     files: ['src/**/*.{js,jsx}'],
-    rules: {
-      'no-restricted-imports': ['error', {
-        patterns: [
-          {
-            group: [
-              '**/engine/*.js', '!**/engine/index.js',
-              '!**/engine/functionMetrics.js', '!**/engine/dayMetrics.js',
-              '**/engine/*/*.js', '!**/engine/almanac/index.js', '!**/engine/depth/index.js',
-              '!**/engine/almanac/yearSign.js', '!**/engine/almanac/yearReactions.js', '!**/engine/almanac/heluo.js',
-              '**/contract/*.js', '!**/contract/index.js',
-              '**/infra/*.js', '!**/infra/index.js', '!**/infra/monitoring.js',
-              '**/content/reading/*.js', '!**/content/reading/index.js',
-              '**/content/archetypeSource.js', '**/content/resolveVariant.js',
-              '**/content/tgNames.js', '**/content/dailyGuidance.js',
-              '**/content/archetypeCoverage.js', '**/content/stemVariants.js',
-              '**/content/selfReportContent.js',
-            ],
-            message:
-              'Cross-chunk deep import. Import from the chunk barrel instead ' +
-              '(engine/index.js, engine/almanac/index.js, engine/depth/index.js, ' +
-              'contract/index.js, infra/index.js, content/index.js, content/reading/index.js). ' +
-              'The kept deep doors are listed in eslint.config.js.',
-          },
-        ],
-      }],
-    },
+    rules: { 'no-restricted-imports': ['error', { patterns: [BARRELS] }] },
+  },
+  // ───────────────────────────────────────────────────────────────────────────
+  // The screens that load first (B26 L0, work/21/PLAN.md section 3). App.jsx
+  // imports these statically, with the shell and the engine they need, so they
+  // are in the first paint. They never import the whole reading content
+  // (readingContentLoader.js or reading-content.json, about 1.5 MB in a chunk of
+  // its own that loads with the app core): they read readingContentEager.js.
+  // The list is the static import graph of main.jsx today. A file that joins it
+  // is caught by `node tools/qa-words-same.mjs sizes <dist>` (the start-up load
+  // must name no reading-content chunk) even before it is added here.
+  // ───────────────────────────────────────────────────────────────────────────
+  {
+    files: EAGER_FILES,
+    rules: { 'no-restricted-imports': ['error', { patterns: [BARRELS, WHOLE_CONTENT] }] },
   },
 ])
