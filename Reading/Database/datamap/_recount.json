@@ -1,6 +1,6 @@
 {
-  "note": "Written by Elementum_App/tools/qa-data-var-map.mjs --write. A record of one run, not kept up by any check: the plain check prints the same table and writes nothing. Never hand-edit.",
-  "source_hash": "b58ed06f900527de466b1d8c8a5b1ded5aaede4188a9a166b9e5b6ccc6a02b72",
+  "note": "Written by Elementum_App/tools/build-data-var-map.mjs on every plain run (and by tools/qa-data-var-map.mjs --write). Its --check fails when the part of this file that comes from the source (source_hash, and each variable with its status and what the map says) is not the source of today, and warns when only what the station and the code hold has moved since. Never hand-edit.",
+  "source_hash": "3c3bbe5fcdc874aeffe6ddac3a273ddff1d39f0a8cd3e06a2b7e397222571be8",
   "totals": {
     "station_variables": 205,
     "counted": 197,
@@ -8,9 +8,10 @@
     "differ": 0,
     "unclaimed_families": 0,
     "retired_sets_unclaimed": 0,
-    "cited_lines": 996,
+    "cited_lines": 1001,
     "cited_lines_stale": 0,
     "cited_files_missing": 0,
+    "cited_lines_moved": 0,
     "new_axes_with_station_files": 0
   },
   "variables": [
@@ -2365,9 +2366,10 @@
   "unclaimed": [],
   "retired_unclaimed": [],
   "cited_lines": {
-    "cited": 996,
+    "cited": 1001,
     "stale": [],
-    "missing": []
+    "missing": [],
+    "moved": []
   },
   "new_axis_with_station_files": [],
   "not_counted": []

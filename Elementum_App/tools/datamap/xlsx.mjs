@@ -49,13 +49,37 @@ export function sheets(map) {
     const push = (flag, tier, on, shown, axis, count, page, field, variable, why, extra) => rows.push([flag, tier, on, shown, axis, count, page, field, variable, cut(why), extra || ''])
     const waits = (v) => (v.status === 'planned' || v.status === 'partial' ? `${waitsLine(v)}${v.ruling ? ' (' + v.ruling + ')' : ''}` : '')
     const newAxes = axes.filter((a) => a.flags.includes('NEW_AXIS'))
+    // Under a new axis come the variables keyed by it, and the variables written again for each of its members (a year
+    // sign). So a variable of a new class written each year sign is listed twice, and a variable of an older class written
+    // each year sign is listed under the year sign without carrying the flag. Each such row says so, and the total row
+    // of the flag counts them (`extra`), so the rows add up to the totals.
+    const extra = { variable: { again: 0, unflagged: 0 }, field: { again: 0, unflagged: 0 } }
+    const seenVar = new Set()
+    const seenBinding = new Set()
+    const sayExtra = (on, v, a, flagged, again) => {
+      const what = on === 'field' ? 'binding' : 'variable'
+      const why = `The line is written again each ${a.display}, and the variable is keyed by ${display(v.axis)}.`
+      if (!flagged) { extra[on].unflagged++; return `${why} ${display(v.axis)} is not a new axis, so this ${what} does not carry the flag and is not in the totals.` }
+      if (again) { extra[on].again++; return `${why} This ${what} is listed under ${display(v.axis)} too, and the totals count it once.` }
+      return ''
+    }
     for (const tier of NEW_AXIS_TIERS) {
       for (const a of newAxes.filter((x) => x.new_axis_tier === tier)) {
         const vs = varsByAxis[a.id] || []
         const missing = vs.filter((v) => v.status === 'planned' || v.status === 'partial')
         push('NEW_AXIS', TIER_WORD[tier], 'axis', `${a.display} × ${a.count}`, a.display, a.count, '', '', '', a.flag_note.NEW_AXIS, missing.length ? `${missing.length} of ${vs.length} variables wait for content` : `${vs.length} variables`)
-        for (const v of vs) push('NEW_AXIS', TIER_WORD[tier], 'variable', `${v.id} - ${shownAs(v, map)}`, a.display, a.count, '', '', v.id, v.flag_note.NEW_AXIS, waits(v))
-        for (const v of vs) for (const r of fieldsByVar[v.id] || []) push('NEW_AXIS', TIER_WORD[tier], 'field', displayRow(r.field, r.binding, map), a.display, a.count, r.page, r.field, v.id, '', waits(v))
+        for (const v of vs) {
+          const said = v.axis === a.id ? '' : sayExtra('variable', v, a, v.flags.includes('NEW_AXIS'), seenVar.has(v))
+          seenVar.add(v)
+          push('NEW_AXIS', TIER_WORD[tier], 'variable', `${v.id} - ${shownAs(v, map)}`, a.display, a.count, '', '', v.id, [said, v.flag_note.NEW_AXIS].filter(Boolean).join(' '), waits(v))
+        }
+        for (const v of vs) {
+          for (const r of fieldsByVar[v.id] || []) {
+            const said = v.axis === a.id ? '' : sayExtra('field', v, a, (r.binding.flags || []).includes('NEW_AXIS'), seenBinding.has(r.binding))
+            seenBinding.add(r.binding)
+            push('NEW_AXIS', TIER_WORD[tier], 'field', displayRow(r.field, r.binding, map), a.display, a.count, r.page, r.field, v.id, said, waits(v))
+          }
+        }
       }
     }
     for (const flag of ['SPECIAL_FAMILY', 'COUNT_UNPROVEN', 'AXIS_CHANGED']) {
@@ -71,17 +95,35 @@ export function sheets(map) {
     // so a flag has more rows than fields and variables: its total row says how many fields and variables the rows are.
     const rowsOf = (f, on) => rows.filter((r) => r[0] === f && r[2] === on).length
     const fieldRows = Object.fromEntries(FLAGS.map((f) => [f, rowsOf(f, 'field')]))
+    const plural = (n, one, many) => `${n} ${n === 1 ? one : many}`
+    // How the rows of a flag add up to its totals: the rows that carry the flag, the rows listed a second time, and the
+    // rows listed without the flag (only under NEW_AXIS, see `extra` above).
+    const restOf = (f, on, total, unit) => {
+      const e = f === 'NEW_AXIS' ? extra[on] : { again: 0, unflagged: 0 }
+      const parts = []
+      if (e.again) parts.push(`${plural(e.again, 'row lists', 'rows list')} a ${unit} a second time`)
+      if (e.unflagged) parts.push(`${e.unflagged === 1 ? `1 row is a ${unit}` : `${e.unflagged} rows are ${unit}s`} without the flag`)
+      const flagged = rowsOf(f, on) - e.again - e.unflagged
+      return { flagged, ok: flagged === total, more: parts.length ? `The other ${e.again + e.unflagged}: ${parts.join(', and ')}, each marked in the column "Why it is flagged". A line written again each year sign is listed under its class and under the year sign.` : '' }
+    }
     const head = FLAGS.map((f) => {
       const x = t.flags[f]
       const said = []
-      if (x.fields != null) said.push(`The ${fieldRows[f]} field rows below, one a binding, are ${x.fields} ${x.fields === 1 ? 'field' : 'fields'}.`)
-      if (x.variables != null && rowsOf(f, 'variable') !== x.variables) said.push(`The ${rowsOf(f, 'variable')} variable rows are ${x.variables} variables: a line written again each year sign is listed under its class and under the year sign.`)
+      if (x.fields != null) {
+        const b = restOf(f, 'field', x.bindings, 'binding')
+        const lead = b.more ? `Of the ${fieldRows[f]} field rows below, ${b.flagged} are the ${b.flagged === 1 ? 'binding' : 'bindings'} that carry the flag` : `The ${fieldRows[f]} field rows below are the ${plural(b.flagged, 'binding', 'bindings')} that carry the flag`
+        said.push(`${lead}, on ${plural(x.fields, 'field', 'fields')}${b.ok ? '' : ` (the totals count ${x.bindings} bindings)`}.${b.more ? ` ${b.more}` : ''}`)
+      }
+      if (x.variables != null && rowsOf(f, 'variable') !== x.variables) {
+        const v = restOf(f, 'variable', x.variables, 'variable')
+        said.push(`Of the ${rowsOf(f, 'variable')} variable rows, ${v.flagged} are the ${v.flagged === 1 ? 'variable' : 'variables'} that carry the flag${v.ok ? '' : ` (the totals count ${x.variables})`}.${v.more ? ` ${v.more}` : ''}`)
+      }
       return [f, '', 'total', x.words, '', '', '', '', '', FLAG_UNIT_RULE, said.join(' ')]
     })
     rows.unshift(...head)
     list.push({
       name: 'Flags',
-      cols: [{ h: 'Flag', w: 18 }, { h: 'New axis tier', w: 14 }, { h: 'Sits on', w: 12 }, { h: `[UI Field] - [Var] - [AXIS] × [Count]. A field row is one binding: ${FLAGS.filter((f) => t.flags[f].fields != null).map((f) => `${f} ${fieldRows[f]} rows are ${t.flags[f].fields} fields`).join(', ')}`, w: 70, wrap: true }, { h: 'Axis', w: 30 }, { h: 'Count', w: 8 }, { h: 'Page', w: 30 }, { h: 'UI field', w: 36, wrap: true }, { h: 'Variable', w: 38 }, { h: 'Why it is flagged', w: 80, wrap: true }, { h: 'What waits', w: 40, wrap: true }],
+      cols: [{ h: 'Flag', w: 18 }, { h: 'New axis tier', w: 14 }, { h: 'Sits on', w: 12 }, { h: `[UI Field] - [Var] - [AXIS] × [Count]. A field row is one binding: ${FLAGS.filter((f) => t.flags[f].fields != null).map((f) => { const b = restOf(f, 'field', t.flags[f].bindings, 'binding'); return fieldRows[f] === b.flagged ? `${f} ${fieldRows[f]} rows are ${t.flags[f].bindings} bindings on ${t.flags[f].fields} fields` : `${f} ${fieldRows[f]} rows, of which ${b.flagged} are the bindings that carry the flag, on ${t.flags[f].fields} fields (the total row says what the other ${fieldRows[f] - b.flagged} are)` }).join(', ')}`, w: 70, wrap: true }, { h: 'Axis', w: 30 }, { h: 'Count', w: 8 }, { h: 'Page', w: 30 }, { h: 'UI field', w: 36, wrap: true }, { h: 'Variable', w: 38 }, { h: 'Why it is flagged', w: 80, wrap: true }, { h: 'What waits', w: 40, wrap: true }],
       rows,
       flagCol: 1,
     })
@@ -232,7 +274,7 @@ export function sheets(map) {
       if (x.axes != null) add(g, 'axes', x.axes, x.tiers ? NEW_AXIS_TIERS.map((k) => `${x.tiers[k]} ${TIER_WORD[k].replace(/^\d /, '')}`).join(', ') : '')
       if (x.variables != null) add(g, 'variables', x.variables)
       if (x.fields != null) add(g, 'fields', x.fields, FLAG_UNIT_RULE)
-      if (x.bindings != null) add(g, 'bindings of those fields', x.bindings, 'the sheet Flags lists one row a binding, and its first rows say how many fields its rows are')
+      if (x.bindings != null) add(g, 'bindings of those fields', x.bindings, 'the sheet Flags lists one row a binding, and its first rows say how many of its rows carry the flag and on how many fields. Under NEW_AXIS a line written again each year sign is also listed under the year sign, and each such row says so')
       if (x.rows != null) add(g, 'obsolete rows', x.rows)
     }
     add('Obsolete rows', 'all', t.obsolete)

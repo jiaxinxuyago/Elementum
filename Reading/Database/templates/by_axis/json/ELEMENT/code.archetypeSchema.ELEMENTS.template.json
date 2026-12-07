@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.archetypeSchema.ELEMENTS, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:7016dac1a6112e19e1da0ecd4358b7d558769f33b7430a7860e9e722bdc28655",
-  "seal_parts": "800ecf05dc78feed3663d7d5baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc17353bf46b4e59700957973fe8248ad11ff71bc99928ffc90f069c4c226d3f4ece7fb5c3a06f81d374d511c332b6fa9d7a3c203d6991490f6f3f7fe9b3d5ca7c8cb0365667f9d43ee0c7aa2276d7497a81308167885b670c235039d733a6bd79e74346e291d90481c48518ba39de8287d5e165b0b7f79a9aebbf71b128993eb0b6f70c7b971ed9347f9bae4b03eb91092df561e55cb24431",
+  "seal": "sha256:4aac28b173d559cbec66aaf1cf8b03f6c86b9fec3f34b4fbc3d064fd87b38aa5",
+  "seal_parts": "800ecf05dc78feed3663d7d5baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc17353bf46b4e59700957973fe8248ad11ff71bc99928ffc90f069c4c226d3f4ece7fb5c3a06f81d374d511c332b6fa9d7a3c203d6991490f6f3f7fe9b3d5ca7c8cb0365667f9d43ee0c7aa2276d7497a81308167885b670c235039d733a6bd79e6c7ddf5d9fabe15c48518ba39de8287d5e165b0b7f79a9aebbf71b128993eb0b6f70c7b971ed9347f9bae4b03eb91092df561e55cb24431",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -49,8 +49,8 @@
       "path": "contract/archetypeSchema.js",
       "key": "ELEMENTS",
       "also": [
-        "components/journey/journeyData.js:28 EL_NAME (what the reading pages print)",
-        "engine/calculator.js:30 STEM_ELEM (what the Almanac reads)"
+        "components/journey/journeyData.js:29 EL_NAME (what the reading pages print)",
+        "engine/calculator.js:32 STEM_ELEM (what the Almanac reads)"
       ]
     }
   },

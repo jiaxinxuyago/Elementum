@@ -14,17 +14,23 @@
 //      variables.json · keys and no obsolete row claims: a registry key of an
 //      axis folder, a template of a TEMPLATED file, a unit family, a retired set.
 //   3. Every note of the source that cites `File.js:NNN` where the file has
-//      fewer than NNN lines, or is no longer there.
-//   4. Every axis flagged NEW_AXIS that has a folder of its own under
-//      by_axis/json/ with a station JSON file in it.
+//      fewer than NNN lines, or is no longer there. And every citation
+//      `File.js:NNN NAME` (a name of code right after the number) whose line no
+//      longer holds NAME: the line moved inside its file.
+//   4. Every axis flagged NEW_AXIS with a station JSON file in a folder of its own
+//      under by_axis/json/ (named by its id, or by its station_folder when no other
+//      axis shares that folder), or in its card folder under 00_NEW_AXES.
 //   5. Every placeholder template that is behind the station: it points at other
 //      station keys than the station holds today (tools/datamap/templates.mjs
 //      finds them, and tools/qa-data-var-map.mjs hands the list to report()).
 //
 // Nothing here fails a check: a difference is a warning, so `npm run check`
-// stays green when a content session writes lines. tools/qa-data-var-map.mjs
-// prints the result, and writes it to Reading/Database/datamap/_recount.json
-// only when run with --write.
+// stays green when a content session writes lines. One exception: a station file
+// that is not JSON stops the recount with a StationError that names the file, and
+// tools/qa-data-var-map.mjs then exits 1. tools/qa-data-var-map.mjs prints the
+// result. Reading/Database/datamap/_recount.json is the record of it: a plain run
+// of tools/build-data-var-map.mjs writes it (so does qa-data-var-map.mjs --write),
+// and --check compares it (recordOf and compareRecord below).
 //
 // How a variable finds its lines (the key grammar of the station):
 //   a registry key      source.path `<FOLDER>/*.json` or `<FOLDER>/{a,b}.json`, source.key `candidates.<key>`.
@@ -44,6 +50,10 @@ import path from 'node:path'
 import { REPO_ROOT } from './load.mjs'
 
 export const STATION_DIR = 'Reading/Database/templates/by_axis/json'
+// The card folders of the new axes, as tools/datamap/templates.mjs names them (NEW_AXES_DIR, TIER_DIR). Written
+// out here because templates.mjs imports this file.
+const NEW_AXES_CARDS = '00_NEW_AXES'
+const CARD_TIER_DIRS = { to_write: '1_TO_WRITE', to_home: '2_TO_HOME', part_only: '3_PART_ONLY' }
 export const RECOUNT_PATH = 'Reading/Database/datamap/_recount.json'
 const APP = path.join(REPO_ROOT, 'Elementum_App')
 
@@ -73,6 +83,13 @@ function countLines(value, rule) {
 }
 
 // ---- the station, read once
+// A station file that cannot be read as JSON. The recount cannot count around it, so the check fails and names it.
+export class StationError extends Error {
+  constructor(file, cause) {
+    super(`${file} is not JSON (${cause}). The recount cannot run until the file is mended.`)
+    this.file = file
+  }
+}
 export function readStation(root = REPO_ROOT) {
   const dir = path.join(root, STATION_DIR)
   // A folder whose name starts with `_` or `00_` is not a station folder (00_NEW_AXES, 00_NO_AXIS). A file that
@@ -87,7 +104,8 @@ export function readStation(root = REPO_ROOT) {
     filesOf[folder] = files.map((f) => f.slice(0, -5))
     for (const f of files) {
       const name = f.slice(0, -5)
-      const doc = JSON.parse(fs.readFileSync(path.join(dir, folder, f), 'utf8'))
+      let doc
+      try { doc = JSON.parse(fs.readFileSync(path.join(dir, folder, f), 'utf8')) } catch (e) { throw new StationError(`${STATION_DIR}/${folder}/${f}`, String((e && e.message) || e)) }
       const cand = doc.candidates || {}
       for (const set of [doc.__ore, cand.__ore]) {
         if (!set || typeof set !== 'object') continue
@@ -357,14 +375,23 @@ export function recount(map, opts = {}) {
   // -- 3. code lines cited in the source
   const cited = citedLines(map)
 
-  // -- 4. a new axis that has a folder of its own with station files
+  // -- 4. a new axis with station files of its own: in a folder named by its id, in the folder its station_folder
+  // names when no other axis shares it (a home under another name), or in its card folder under 00_NEW_AXES,
+  // which no tool reads as a station folder. A folder shared with another axis (GOD_DOMAIN_PERIOD_SIDE held
+  // inside GOD) is not its own.
   const homed = []
+  const sharedFolder = (a, folder) => map.axes.some((b) => b !== a && (b.id === folder || b.station_folder === folder || b.held_in === folder))
   for (const a of map.axes) {
     if (!(a.flags || []).includes('NEW_AXIS')) continue
-    const own = path.join(st.dir, a.id)
-    if (!fs.existsSync(own) || !fs.statSync(own).isDirectory()) continue
-    const files = fs.readdirSync(own).filter((f) => f.endsWith('.json') && !f.endsWith('.template.json'))
-    if (files.length) homed.push({ axis: a.id, display: a.display, folder: `${STATION_DIR}/${a.id}`, files: files.length, tier: a.new_axis_tier || null })
+    const places = [{ where: 'own', folder: a.id }]
+    if (a.station_folder && a.station_folder !== a.id && !sharedFolder(a, a.station_folder)) places.push({ where: 'station_folder', folder: a.station_folder })
+    for (const tier of Object.values(CARD_TIER_DIRS)) places.push({ where: 'card', folder: `${NEW_AXES_CARDS}/${tier}/${a.id}` })
+    for (const p of places) {
+      const dir = path.join(st.dir, p.folder)
+      if (!fs.existsSync(dir) || !fs.statSync(dir).isDirectory()) continue
+      const files = fs.readdirSync(dir).filter((f) => f.endsWith('.json') && !f.endsWith('.template.json'))
+      if (files.length) homed.push({ axis: a.id, display: a.display, where: p.where, folder: `${STATION_DIR}/${p.folder}`, files: files.length, tier: a.new_axis_tier || null })
+    }
   }
 
   const differ = rows.filter((r) => r.state === 'behind' || r.state === 'ahead')
@@ -386,6 +413,10 @@ export function recount(map, opts = {}) {
 // ---- code lines cited in the notes of the source
 // `chaptersResolve.js:201` or `components/reading/domainsResolve.js:182 to 189`. A citation is stale when the
 // file has fewer lines than the number, or when no file of that name is left.
+// A citation followed by a name of code (`journeyData.js:29 EL_HZ holds...`, `depthResolve.js:93 decLabel`) says
+// what is on that line. It has moved when no line of the span holds the name. Only a name that cannot be an English
+// word is tested (a capital inside it, an underscore, or three capitals or more), and only when one file answers to
+// the citation, so a sentence that goes on after the number never warns.
 let fileIndex = null
 function indexFiles() {
   if (fileIndex) return fileIndex
@@ -405,11 +436,14 @@ function indexFiles() {
   for (const top of ['src', 'tools', 'workers', 'functions']) if (fs.existsSync(path.join(APP, top))) walk(path.join(APP, top), top)
   return fileIndex
 }
-const lineCount = new Map()
-const linesOf = (abs) => {
-  if (!lineCount.has(abs)) lineCount.set(abs, fs.readFileSync(abs, 'utf8').split('\n').length)
-  return lineCount.get(abs)
+// The lines of a file as an editor numbers them: a newline at the end opens no line of its own.
+const textOf = new Map()
+const linesTextOf = (abs) => {
+  if (!textOf.has(abs)) { const l = fs.readFileSync(abs, 'utf8').split('\n'); if (l.length > 1 && l[l.length - 1] === '') l.pop(); textOf.set(abs, l) }
+  return textOf.get(abs)
 }
+const linesOf = (abs) => linesTextOf(abs).length
+const isCodeName = (n) => /[a-z][A-Z]/.test(n) || /^[A-Za-z$]\w*_\w*$/.test(n) || /^[A-Z][A-Z0-9]{2,}$/.test(n)
 function resolveCited(cite) {
   const ix = indexFiles()
   const clean = cite.replace(/^(?:Elementum_App\/)/, '')
@@ -421,9 +455,10 @@ function resolveCited(cite) {
   return ix.byBase.get(clean.split('/').pop()) || []
 }
 export function citedLines(map) {
-  const CITE = /((?:[\w.-]+\/)*[\w.-]+\.(?:jsx|mjs|js|css))`?:(\d+)(?:(?: to |-)(\d+))?/g
+  const CITE = /((?:[\w.-]+\/)*[\w.-]+\.(?:jsx|mjs|js|css))`?:(\d+)(?:(?: to |-)(\d+))?(?:`?[ \t]+`?([A-Za-z_$][\w$]*))?/g
   const stale = []
   const missing = []
+  const moved = []
   const seen = new Set()
   let total = 0
   const look = (where, text) => {
@@ -438,7 +473,20 @@ export function citedLines(map) {
       if (!found.length) { missing.push({ where, cites: `${m[1]}:${m[2]}` }); continue }
       // The same name in two folders: stale only when every one of them is too short.
       const longest = Math.max(...found.map((r) => linesOf(fileIndex.byRel.get(r))))
-      if (line > longest) stale.push({ where, cites: `${m[1]}:${line}`, file: found[0], lines: longest })
+      if (line > longest) { stale.push({ where, cites: `${m[1]}:${line}`, file: found[0], lines: longest }); continue }
+      // The name that follows the number: is it still on the line (or inside the span) cited?
+      const name = m[4]
+      if (!name || found.length !== 1 || !isCodeName(name)) continue
+      const text = linesTextOf(fileIndex.byRel.get(found[0]))
+      const from = Number(m[2])
+      const holds = (i) => text[i - 1] != null && new RegExp(`(^|[^\\w$])${name.replace(/\$/g, '\\$')}([^\\w$]|$)`).test(text[i - 1])
+      let ok = false
+      for (let i = from; i <= line && !ok; i++) ok = holds(i)
+      if (ok) continue
+      const at = text.map((_, i) => i + 1).filter(holds)
+      const def = at.find((i) => new RegExp(`\\b(?:const|let|var|function|class)\\s+${name}\\b`).test(text[i - 1]))
+      const near = def || at.sort((x, y) => Math.abs(x - from) - Math.abs(y - from))[0] || null
+      moved.push({ where, cites: `${m[1]}:${m[3] ? `${m[2]} to ${m[3]}` : m[2]}`, name, file: found[0], now: near })
     }
   }
   const walk = (where, v) => {
@@ -454,7 +502,7 @@ export function citedLines(map) {
     walk(`page ${p.id}`, { note: p.note, signal: p.signal, fixed: p.fixed })
     for (const f of p.fields) walk(`field ${p.id} · ${f.field}`, f)
   }
-  return { cited: total, stale, missing }
+  return { cited: total, stale, missing, moved }
 }
 
 // ---- the report, as lines of text
@@ -484,14 +532,23 @@ export function report(r, { all = false, templates = null } = {}) {
     if (r.retired_unclaimed.length > 12) out.push(`    and ${r.retired_unclaimed.length - 12} more`)
   }
   const c = r.cited_lines
-  if (c.stale.length || c.missing.length) {
-    out.push(`  Code lines cited in the source: ${c.cited}. Past the end of the file: ${c.stale.length}. File not found: ${c.missing.length}.`)
+  const moved = c.moved || []
+  if (c.stale.length || c.missing.length || moved.length) {
+    out.push(`  Code lines cited in the source: ${c.cited}. Past the end of the file: ${c.stale.length}. File not found: ${c.missing.length}. The cited line no longer holds the name cited: ${moved.length}.`)
     for (const x of c.stale.slice(0, 12)) out.push(`    ${x.where} cites ${x.cites}, and ${x.file} has ${x.lines} lines`)
     if (c.stale.length > 12) out.push(`    and ${c.stale.length - 12} more past the end of a file`)
     for (const x of c.missing.slice(0, 12)) out.push(`    ${x.where} cites ${x.cites}, and no file of that name is under Elementum_App`)
     if (c.missing.length > 12) out.push(`    and ${c.missing.length - 12} more with no file`)
-  } else out.push(`  Code lines cited in the source: ${c.cited}. None is past the end of its file.`)
-  for (const h of r.new_axis_with_station_files) out.push(`  ${h.display} is flagged NEW_AXIS and has a folder of its own with ${h.files} station ${h.files === 1 ? 'file' : 'files'} (${h.folder}). If that folder is its home, take the flag and new_axis_tier off the axis, its variables and its fields in the source.`)
+    for (const x of moved.slice(0, 12)) out.push(`    ${x.where} cites ${x.cites} ${x.name}, and ${x.now ? `${x.name} is now at line ${x.now} of ${x.file}` : `${x.file} no longer holds ${x.name}`}`)
+    if (moved.length > 12) out.push(`    and ${moved.length - 12} more whose line no longer holds the name`)
+  } else out.push(`  Code lines cited in the source: ${c.cited}. None is past the end of its file, and every line cited with a name of code still holds that name.`)
+  const files = (n) => `${n} station ${n === 1 ? 'file' : 'files'}`
+  const flagOff = 'take the flag and new_axis_tier off the axis, its variables and its fields in the source'
+  for (const h of r.new_axis_with_station_files) {
+    if (h.where === 'card') out.push(`  ${h.display} is flagged NEW_AXIS and its card folder holds ${files(h.files)} (${h.folder}). No tool reads a station file there: a folder whose name starts with 00_ is not a station folder. Move ${h.files === 1 ? 'it' : 'them'} to by_axis/json/${h.axis}/, set station_folder on the axis, and ${flagOff}.`)
+    else if (h.where === 'station_folder') out.push(`  ${h.display} is flagged NEW_AXIS and the folder its station_folder names, which no other axis shares, holds ${files(h.files)} (${h.folder}). If that folder is its home, ${flagOff}.`)
+    else out.push(`  ${h.display} is flagged NEW_AXIS and has a folder of its own with ${files(h.files)} (${h.folder}). If that folder is its home, ${flagOff}.`)
+  }
   for (const n of r.notes) out.push(`  Not counted: ${n}`)
   const late = templates ? templates.behind : []
   if (late.length) {
@@ -507,18 +564,20 @@ export function report(r, { all = false, templates = null } = {}) {
     if (parked.length > 5) out.push(`    and ${parked.length - 5} more`)
     out.push(`    ${templates.parked_cure}`)
   }
-  const warn = r.differ + r.unclaimed.length + r.retired_unclaimed.length + c.stale.length + c.missing.length + r.new_axis_with_station_files.length + late.length + parked.length
+  const warn = r.differ + r.unclaimed.length + r.retired_unclaimed.length + c.stale.length + c.missing.length + moved.length + r.new_axis_with_station_files.length + late.length + parked.length
   out.push(warn ? `  ${warn} ${warn === 1 ? 'warning' : 'warnings'} of the recount. A warning never fails the check. To bring the map in step: Reading/Database/datamap/README.md, "The recount".` : '  No warning of the recount.')
   return out
 }
 
-// Writes the recount beside the source. Only tools/qa-data-var-map.mjs --write calls it.
-export function writeRecount(r, root = REPO_ROOT) {
-  const file = path.join(root, RECOUNT_PATH)
-  const body = {
-    note: 'Written by Elementum_App/tools/qa-data-var-map.mjs --write. A record of one run, not kept up by any check: the plain check prints the same table and writes nothing. Never hand-edit.',
+// ---- the record: Reading/Database/datamap/_recount.json
+// A plain run of tools/build-data-var-map.mjs writes it, and so does tools/qa-data-var-map.mjs --write.
+// tools/build-data-var-map.mjs --check compares it with compareRecord.
+export const RECOUNT_NOTE = 'Written by Elementum_App/tools/build-data-var-map.mjs on every plain run (and by tools/qa-data-var-map.mjs --write). Its --check fails when the part of this file that comes from the source (source_hash, and each variable with its status and what the map says) is not the source of today, and warns when only what the station and the code hold has moved since. Never hand-edit.'
+export function recordOf(r) {
+  return {
+    note: RECOUNT_NOTE,
     source_hash: r.hash,
-    totals: { station_variables: r.station_variables, counted: r.counted, agree: r.agree, differ: r.differ, unclaimed_families: r.unclaimed.length, retired_sets_unclaimed: r.retired_unclaimed.length, cited_lines: r.cited_lines.cited, cited_lines_stale: r.cited_lines.stale.length, cited_files_missing: r.cited_lines.missing.length, new_axes_with_station_files: r.new_axis_with_station_files.length },
+    totals: { station_variables: r.station_variables, counted: r.counted, agree: r.agree, differ: r.differ, unclaimed_families: r.unclaimed.length, retired_sets_unclaimed: r.retired_unclaimed.length, cited_lines: r.cited_lines.cited, cited_lines_stale: r.cited_lines.stale.length, cited_files_missing: r.cited_lines.missing.length, cited_lines_moved: (r.cited_lines.moved || []).length, new_axes_with_station_files: r.new_axis_with_station_files.length },
     variables: r.rows.map((x) => ({ variable: x.id, status: x.status, map_says: x.says, station_holds: x.holds, station_signs: x.signs || undefined, state: x.state, why: x.why || undefined })),
     unclaimed: r.unclaimed,
     retired_unclaimed: r.retired_unclaimed,
@@ -526,6 +585,39 @@ export function writeRecount(r, root = REPO_ROOT) {
     new_axis_with_station_files: r.new_axis_with_station_files,
     not_counted: r.notes,
   }
-  fs.writeFileSync(file, JSON.stringify(body, null, 2) + '\n')
+}
+export const recordText = (r) => JSON.stringify(recordOf(r), null, 2) + '\n'
+// Writes the record beside the source.
+export function writeRecount(r, root = REPO_ROOT) {
+  fs.writeFileSync(path.join(root, RECOUNT_PATH), recordText(r))
   return RECOUNT_PATH
+}
+// The record on disk against the recount of today. Gives { same: true } or
+//   { same: false, source: [what differs that comes from the source], world: [what differs that the station or the code holds] }.
+// The source part is the source hash and, for each variable, its id, status and what the map says. The rest
+// (what the station holds, the key families nobody claims, the cited lines, a new axis with files) is the world part.
+export function compareRecord(diskText, r) {
+  const want = recordText(r)
+  if (diskText === want) return { same: true }
+  let disk
+  try { disk = JSON.parse(diskText) } catch { return { same: false, source: ['the file is not JSON'], world: [] } }
+  const now = JSON.parse(want)
+  const source = []
+  const world = []
+  if (disk.note !== now.note) source.push('its note')
+  if (disk.source_hash !== now.source_hash) source.push(`source_hash ${String(disk.source_hash).slice(0, 12)}, and the source of today is ${now.source_hash.slice(0, 12)}`)
+  const side = (list, pick) => new Map((Array.isArray(list) ? list : []).map((x) => [x.variable, JSON.stringify(pick(x))]))
+  const srcPick = (x) => [x.status, x.map_says]
+  const worldPick = (x) => [x.station_holds, x.station_signs, x.state, x.why]
+  const dS = side(disk.variables, srcPick)
+  const nS = side(now.variables, srcPick)
+  const srcDiffer = [...new Set([...dS.keys(), ...nS.keys()])].filter((id) => dS.get(id) !== nS.get(id))
+  if (srcDiffer.length) source.push(`${srcDiffer.length} ${srcDiffer.length === 1 ? 'variable' : 'variables'} with another status or another count of the map (${srcDiffer.slice(0, 3).join(', ')}${srcDiffer.length > 3 ? ' and more' : ''})`)
+  const dW = side(disk.variables, worldPick)
+  const nW = side(now.variables, worldPick)
+  const worldDiffer = [...nW.keys()].filter((id) => dW.has(id) && dW.get(id) !== nW.get(id))
+  if (worldDiffer.length) world.push(`what the station holds for ${worldDiffer.length} ${worldDiffer.length === 1 ? 'variable' : 'variables'} (${worldDiffer.slice(0, 3).join(', ')}${worldDiffer.length > 3 ? ' and more' : ''})`)
+  for (const k of ['totals', 'unclaimed', 'retired_unclaimed', 'cited_lines', 'new_axis_with_station_files', 'not_counted']) if (JSON.stringify(disk[k]) !== JSON.stringify(now[k]) && !(k === 'totals' && worldDiffer.length)) world.push(k)
+  if (!source.length && !world.length) source.push('its layout')
+  return { same: false, source, world }
 }

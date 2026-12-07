@@ -10799,7 +10799,7 @@
           "flag_note": {
             "NOT_IN_STATION": "code.journeyData.words_sheet: the text is held in code."
           },
-          "note": "Seven entries that are the same for every reader: Core, Grow, Release (journeyData.js:259 to 263) and Seat, Gate, Decade, Star (JourneyStage.jsx:146 DEPTH_WORDS)."
+          "note": "Seven entries that are the same for every reader: Core, Grow, Release (journeyData.js:259 to 263) and Seat, Gate, Decade, Star (JourneyStage.jsx:148 DEPTH_WORDS)."
         },
         {
           "field": "Body: the condition word",
@@ -36144,7 +36144,7 @@
           "from": "free",
           "locked_for": [],
           "singleton": true,
-          "sel": "(from code) src/components/dashboard/UpgradeModal.jsx:469 SealMedallion",
+          "sel": "(from code) src/components/dashboard/UpgradeModal.jsx:487 SealMedallion",
           "flags": [],
           "flag_note": {},
           "note": "StemSeal, the seal of the Day Master stem (components/shared/StemSeal.jsx). Not walked: read from CeremonyScreen, UpgradeModal.jsx:469."
@@ -36164,7 +36164,7 @@
           "from": "free",
           "locked_for": [],
           "singleton": true,
-          "sel": "(from code) src/components/dashboard/UpgradeModal.jsx:483 CeremonyScreen flood",
+          "sel": "(from code) src/components/dashboard/UpgradeModal.jsx:501 CeremonyScreen flood",
           "flags": [],
           "flag_note": {},
           "note": "FLOOD_COLOR[element], UpgradeModal.jsx:484."

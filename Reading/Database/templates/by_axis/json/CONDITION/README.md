@@ -114,7 +114,7 @@ Retired keys and fields of this class. Nothing is deleted: the content stays whe
 |---|---|---|---|---|---|---|
 | `icon.ic-channel` | icon | icon_unused | 1 | src/components/journey/journeyDefs.js BASE_DEFS (jny-) | Remedies (older): no page of the new design draws it. |   |
 | `icon.ic-fuel` | icon | icon_unused | 1 | src/components/journey/journeyDefs.js BASE_DEFS (jny-) | Remedies (older): no page of the new design draws it. |   |
-| `REMEDY.defline` | variable | written_no_page | 2 | CONDITION/{channel,refill}.json · candidates.defline | Written, and no code reads it. journeyData.js:127 DEFLINE holds the Channel and Refill lines, and its only readers (journeyData.js:273, JourneyStage.jsx:842) look up a condition, never a remedy. The base named the wordsheet as its reader. That page draws CONDITION.defline with CONDITION.appr_tail. |   |
+| `REMEDY.defline` | variable | written_no_page | 2 | CONDITION/{channel,refill}.json · candidates.defline | Written, and no code reads it. journeyData.js:128 DEFLINE holds the Channel and Refill lines, and its only readers (journeyData.js:273, JourneyStage.jsx:842) look up a condition, never a remedy. The base named the wordsheet as its reader. That page draws CONDITION.defline with CONDITION.appr_tail. |   |
 
 ## Keys in this folder's files (2)
 

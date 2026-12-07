@@ -4977,7 +4977,7 @@
       "lives_in": "CONDITION/{channel,refill}.json · candidates.defline",
       "status": "written_no_page",
       "retired": "2026-12-04 (the merge of the map)",
-      "why": "Written, and no code reads it. journeyData.js:127 DEFLINE holds the Channel and Refill lines, and its only readers (journeyData.js:273, JourneyStage.jsx:842) look up a condition, never a remedy. The base named the wordsheet as its reader. That page draws CONDITION.defline with CONDITION.appr_tail.",
+      "why": "Written, and no code reads it. journeyData.js:128 DEFLINE holds the Channel and Refill lines, and its only readers (journeyData.js:273, JourneyStage.jsx:842) look up a condition, never a remedy. The base named the wordsheet as its reader. That page draws CONDITION.defline with CONDITION.appr_tail.",
       "replaced_by": null,
       "flags": [
         "NO_DOOR"

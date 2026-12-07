@@ -19,7 +19,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Written | 16 |
 | Missing | 0 |
 | Status | live |
-| Lives today | code: `src/content/positions.js`, GATES, CHAPTERS, and GATE_LIFE in engine/almanac/index.js. Also in: components/journey/DepthViews.jsx:26 (the short chapter word). components/journey/GuidanceHub.jsx:47 (the short chapter word). components/journey/DepthViews.jsx:27 and 29 GATE_AGES, GATE_AGES_WORDED (the age span). components/reading/domainsResolve.js:43 GATE_SPAN (the age span). components/journey/ChaptersViews.jsx:211 AGE_SPAN (the age span). components/reading/chaptersResolve.js:26 (the chapter name). components/reading/depthResolve.js:34 (the chapter name) |
+| Lives today | code: `src/content/positions.js`, GATES, CHAPTERS, and GATE_LIFE in engine/almanac/index.js. Also in: components/journey/DepthViews.jsx:26 (the short chapter word). components/journey/GuidanceHub.jsx:47 (the short chapter word). components/journey/DepthViews.jsx:27 and 29 GATE_AGES, GATE_AGES_WORDED (the age span). components/reading/domainsResolve.js:45 GATE_SPAN (the age span). components/journey/ChaptersViews.jsx:211 AGE_SPAN (the age span). components/reading/chaptersResolve.js:26 (the chapter name). components/reading/depthResolve.js:34 (the chapter name) |
 | New since the Beta 1 design | yes: the old map did not hold it |
 | Flags | `NOT_IN_STATION`: A reader sees this text and it lives in code, with no station file. |
 | Notes | Four forms a gate: gate name, chapter name, part of life, age span. The age span is typed in four spellings and the chapter name in three files. |

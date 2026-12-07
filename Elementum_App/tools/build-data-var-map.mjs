@@ -9,7 +9,8 @@
 //   datamap/devModule.mjs     src/components/dev/dataVarMap.generated.json (the dev bar's slim copy)
 //   datamap/stationViews.mjs  the axis cards, the by-variable files and the placeholder templates, one for each
 //                             variable in the folder of its axis (datamap/templates.mjs)
-//   and Reading/Database/datamap/_generated.json, the record of the run.
+//   and Reading/Database/datamap/_generated.json, the record of the run,
+//   and Reading/Database/datamap/_recount.json, the record of the recount (datamap/recount.mjs).
 //
 //   node tools/build-data-var-map.mjs            write every output
 //   node tools/build-data-var-map.mjs --check    write nothing, exit 1 if a file on disk differs
@@ -44,6 +45,10 @@
 // and REA_01, the dev bar's copy, the hash of the workbook, the axis cards and the indexes. It also compares
 // the placeholder templates, each with what the map asks of it for the station keys the file points at, so a
 // station key added, removed or renamed by another session never fails the check.
+// --check also compares _recount.json with the recount of today. It fails when the part that comes from the source
+// differs (the source hash, each variable with its status and what the map says), and warns with the cure when only
+// what the station or the code holds has moved since: a content session that writes lines keeps the check green.
+// Neither is looked at with --only or --source.
 // Paths are relative to the repo root. Nobody hand-edits a generated file.
 // ===================================================================
 
@@ -51,6 +56,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
 import { loadMap, MapError, REPO_ROOT, SOURCE_FILES } from './datamap/load.mjs'
+import { recount, recordText, compareRecord, RECOUNT_PATH } from './datamap/recount.mjs'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const args = process.argv.slice(2)
@@ -181,6 +187,23 @@ for (const o of outputs) {
   }
 }
 
+// The record of the recount. Of the real source and the whole run only: a scratch copy has no station of its own.
+let recountSays = null // --check: { source: [...], world: [...] } when the file on disk is not the recount of today
+if (!ONLY && !SOURCE) {
+  const r = recount(map)
+  const file = abs(RECOUNT_PATH)
+  const disk = fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : null
+  if (CHECK) {
+    const cmp = disk == null ? { same: false, source: ['the file is missing'], world: [] } : compareRecord(disk, r)
+    if (cmp.same) same++
+    else {
+      recountSays = cmp
+      if (cmp.source.length) differs.push(`${RECOUNT_PATH}: not the recount of the source of today (${cmp.source.join(', ')})`)
+    }
+  } else if (disk === recordText(r)) same++
+  else { fs.writeFileSync(file, recordText(r)); written++ }
+}
+
 // A card of a new axis that the map no longer places where it lies (its tier changed, or it got a home).
 // A normal run takes it away. --check fails on it.
 let strays = []
@@ -240,6 +263,10 @@ if (CHECK) {
     console.log(`    To bring ${behind.length === 1 ? 'it' : 'them'} in step, from Elementum_App: node tools/build-data-var-map.mjs, and when it ends with exit 0, node tools/build-template-twins.mjs, then node tools/build-data-var-map.mjs again.`)
   }
   if (loose.length && sv) console.log(sv.looseLine(loose))
+  if (recountSays && recountSays.world.length) {
+    console.log(`  ! ${RECOUNT_PATH} is behind what the station and the code hold today (${recountSays.world.join(', ')}). A warning, not a failure.`)
+    console.log('    To bring it in step, from Elementum_App: node tools/build-data-var-map.mjs. node tools/qa-data-var-map.mjs prints what moved.')
+  }
   if (skipped_station) console.log(`  ${skipped_station} files that repeat station text were not compared (the twin tool writes them again on its next run)`)
 } else {
   console.log(`✓ ${head}`)

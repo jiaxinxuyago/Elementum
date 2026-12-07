@@ -19,7 +19,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Written | 5 |
 | Missing | 0 |
 | Status | live |
-| Lives today | code: `src/contract/archetypeSchema.js`, ELEMENTS. Also in: components/journey/journeyData.js:28 EL_NAME (what the reading pages print). engine/calculator.js:30 STEM_ELEM (what the Almanac reads) |
+| Lives today | code: `src/contract/archetypeSchema.js`, ELEMENTS. Also in: components/journey/journeyData.js:29 EL_NAME (what the reading pages print). engine/calculator.js:32 STEM_ELEM (what the Almanac reads) |
 | New since the Beta 1 design | yes: the old map did not hold it |
 | Flags | `NOT_IN_STATION`: The text lives in code and has no station file (ruling 12) |
 | Notes | One id for the name of an element wherever a page prints it. Builder 1 binds the same id. The same five words are spelled in several files (journeyData.js EL_NAME, BlueprintFigures.jsx NAME, depthResolve.js STEM_EL). The five names are held in three tables. |

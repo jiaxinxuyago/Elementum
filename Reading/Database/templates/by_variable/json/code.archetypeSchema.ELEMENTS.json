@@ -20,8 +20,8 @@
       "path": "contract/archetypeSchema.js",
       "key": "ELEMENTS",
       "also": [
-        "components/journey/journeyData.js:28 EL_NAME (what the reading pages print)",
-        "engine/calculator.js:30 STEM_ELEM (what the Almanac reads)"
+        "components/journey/journeyData.js:29 EL_NAME (what the reading pages print)",
+        "engine/calculator.js:32 STEM_ELEM (what the Almanac reads)"
       ]
     },
     "flags": [

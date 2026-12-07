@@ -9853,7 +9853,7 @@
           "components/journey/DepthViews.jsx:26 (the short chapter word)",
           "components/journey/GuidanceHub.jsx:47 (the short chapter word)",
           "components/journey/DepthViews.jsx:27 and 29 GATE_AGES, GATE_AGES_WORDED (the age span)",
-          "components/reading/domainsResolve.js:43 GATE_SPAN (the age span)",
+          "components/reading/domainsResolve.js:45 GATE_SPAN (the age span)",
           "components/journey/ChaptersViews.jsx:211 AGE_SPAN (the age span)",
           "components/reading/chaptersResolve.js:26 (the chapter name)",
           "components/reading/depthResolve.js:34 (the chapter name)"
@@ -10180,7 +10180,7 @@
         "NOT_IN_STATION": "The words live in a code table and the station has no file for them (ruling 12)."
       },
       "notes": "One id for the name of a function wherever a page prints it. The same five words also sit in journeyData.js FAMILY_FN and as the keys of content/metrics.js FUNCTION_METRICS. The five function names are held in two tables.",
-      "proof": "content/k2.js:33 K2_FUNCTIONS holds the five keys with their labels. journeyData.js:787 fnLabelFor reads the label by the pair cell's function.primary and falls back to FAMILY_FN (journeyData.js:38), which holds the same five words.",
+      "proof": "content/k2.js:33 K2_FUNCTIONS holds the five keys with their labels. journeyData.js:788 fnLabelFor reads the label by the pair cell's function.primary and falls back to FAMILY_FN (journeyData.js:38), which holds the same five words.",
       "proposed_by": "2P1"
     },
     {
@@ -10364,7 +10364,7 @@
         "NOT_IN_STATION": "The words live in a code table and the station has no file for them (ruling 12)."
       },
       "notes": "One id for the character of an element wherever a page prints it. The five characters are typed in three tables. The two pages that draw them read their own copies (HAN), not this table.",
-      "proof": "journeyData.js:29 EL_HZ holds the five characters. RunSequence.jsx:52 HAN holds the same five and prints one beside the core energy's name (line 144).",
+      "proof": "journeyData.js:30 EL_HZ holds the five characters. RunSequence.jsx:52 HAN holds the same five and prints one beside the core energy's name (line 144).",
       "proposed_by": "2P1"
     },
     {
@@ -10731,8 +10731,8 @@
         "path": "contract/archetypeSchema.js",
         "key": "ELEMENTS",
         "also": [
-          "components/journey/journeyData.js:28 EL_NAME (what the reading pages print)",
-          "engine/calculator.js:30 STEM_ELEM (what the Almanac reads)"
+          "components/journey/journeyData.js:29 EL_NAME (what the reading pages print)",
+          "engine/calculator.js:32 STEM_ELEM (what the Almanac reads)"
         ]
       },
       "pages": [
@@ -10989,7 +10989,7 @@
         "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
       },
       "notes": "Units 10: five rank words, three state words and the two absent lines of the figure. Slots: the stem asked for and its persona name (GOD.persona_name).",
-      "proof": "depthResolve.js:287 STATE_WORD has three states (shown, rooted, hidden) and line 290 builds \"{first need|second need|third need|need|support} · {stem}, the {persona} · {state word}\". BlueprintFigures.jsx:136 to 149 prints the same rank and a short state word under each stem seal, and \"not in your chart\" or \"not in your known gates\" for an absent stem.",
+      "proof": "depthResolve.js:298 STATE_WORD has three states (shown, rooted, hidden) and line 290 builds \"{first need|second need|third need|need|support} · {stem}, the {persona} · {state word}\". BlueprintFigures.jsx:136 to 149 prints the same rank and a short state word under each stem seal, and \"not in your chart\" or \"not in your known gates\" for an absent stem.",
       "proposed_by": "2P2"
     },
     {
@@ -11666,7 +11666,7 @@
         "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
       },
       "notes": "",
-      "proof": "domainsResolve.js:48 OWN has eight entries, one a domain. Printed inside the closing notes.",
+      "proof": "domainsResolve.js:50 OWN has eight entries, one a domain. Printed inside the closing notes.",
       "proposed_by": "2P2"
     },
     {
@@ -12184,7 +12184,7 @@
         "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
       },
       "notes": "Units 4, not 8: four of the eight Codex entries are named here. Three can show on a day, two on a month. The condition page and the pair page print a fixed topic in a literal. To write: 4 of 8. Left out: four entries no Almanac page names. Four are named here.",
-      "proof": "AlmanacViews.jsx:328 CODEX_NOTE holds four topics. Behind (line 366) prints the one for the key the page hands it: a Void day gives voidbranch, a period with a landing gives clashescombos, any other gives fiveelements (AlmanacDayB1.jsx:250, AlmanacMonthB1.jsx:113).",
+      "proof": "AlmanacViews.jsx:331 CODEX_NOTE holds four topics. Behind (line 366) prints the one for the key the page hands it: a Void day gives voidbranch, a period with a landing gives clashescombos, any other gives fiveelements (AlmanacDayB1.jsx:250, AlmanacMonthB1.jsx:113).",
       "proposed_by": "2P3"
     },
     {
@@ -12813,7 +12813,7 @@
         "NOT_IN_STATION": "The words live in code and have no station file (ruling 12)."
       },
       "notes": "Four words for the four outcomes of metric.parts_of_life.level. The axis DOMAIN_STATE × 4 is not in the base: builder 2P3 proposes it (vars_needed_3.json, axes_needed) and binds this same id on the day and month pages. The four words are typed in two files.",
-      "proof": "AlmanacViews.jsx:171 CUE = { quiet, open, tested, mixed }. AlmanacYearB2.jsx:54 and :70 print CUE[r.dir], or the word Quiet when the part is not lit. The direction comes from readPeriod().domains[d].dir (engine/almanac/index.js). The day and month pages print the same four words (Domains and TopAreas in AlmanacViews.jsx).",
+      "proof": "AlmanacViews.jsx:174 CUE = { quiet, open, tested, mixed }. AlmanacYearB2.jsx:54 and :70 print CUE[r.dir], or the word Quiet when the part is not lit. The direction comes from readPeriod().domains[d].dir (engine/almanac/index.js). The day and month pages print the same four words (Domains and TopAreas in AlmanacViews.jsx).",
       "proposed_by": "2P4"
     },
     {
@@ -13240,7 +13240,7 @@
       "flags": [],
       "flag_note": {},
       "notes": "A style token picked by the Day Master element. Never written.",
-      "proof": "UpgradeModal.jsx:460 FLOOD_COLOR holds five colours by element. CeremonyScreen (:483) and WelcomeToSeekerScreen (:593) flood the screen with the colour of the Day Master element. Line 206 sets the tick colour of the feature lists from pigments[element].deep.",
+      "proof": "UpgradeModal.jsx:478 FLOOD_COLOR holds five colours by element. CeremonyScreen (:483) and WelcomeToSeekerScreen (:593) flood the screen with the colour of the Day Master element. Line 206 sets the tick colour of the feature lists from pigments[element].deep.",
       "proposed_by": "2P4"
     }
   ],
@@ -13370,7 +13370,7 @@
       "labels": 2,
       "steers": "which remedy a condition takes",
       "status": "key",
-      "why": "ruling 15: the station field holds the id of the remedy a condition takes (Channel, Refill, none for Balanced) and steers a lookup. No code prints it: the remedy's name on a page is REMEDY.term, and the pairing lives in code (journeyData.js:124 APPROACH)"
+      "why": "ruling 15: the station field holds the id of the remedy a condition takes (Channel, Refill, none for Balanced) and steers a lookup. No code prints it: the remedy's name on a page is REMEDY.term, and the pairing lives in code (journeyData.js:125 APPROACH)"
     }
   ],
   "fixed": {

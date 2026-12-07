@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.positions.GATES, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:23b0e32bc905f581694a4d6b1c65c81ebdb59337c081c98f10b75a2903673c5a",
-  "seal_parts": "61db1073dc78feed7324442fbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc1541a7ed7c233ac50957973fe8248ad1326548e86e0659e772abba32c4685b8b700d647af1907f919e8961ced5a3cbd74232d87d91a13ed0998c8e7d7a3c203d6991490fd38448735813f3b49571ec3a67f9d43ee0c7aa2276d7497aac078bcd885b670c8cd012b88f8ac4675deb6f0fb501857c46d2da842855c9fdc69f0c6c30564d9bc16f10e9c48518bace6f535ad04acfc7b7f79a9aebbf71b128993eb0b6f70c7b56e8bd3d3eff1a342ff062bcebad1dadecbf5dffd2b50599bb699a9545317c4e011b125c4487b94977e06be62b5d45a4c035c27e383975576f5367d009b954a3",
+  "seal": "sha256:146164d6236d0233c080a950099681dfc2d4a912734296674056a2d573875479",
+  "seal_parts": "61db1073dc78feed7324442fbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc1541a7ed7c233ac50957973fe8248ad1326548e86e0659e772abba32c4685b8b700d647af1907f919e8961ced5a3cbd74232d87d91a13ed0998c8e7d7a3c203d6991490fd38448735813f3b49571ec3a67f9d43ee0c7aa2276d7497aac078bcd885b670c8cd012b88f8ac4675deb6f0fb501857c46d2da84c0f6a0b8c69f0c6c30564d9bc16f10e9c48518bace6f535ad04acfc7b7f79a9aebbf71b128993eb0b6f70c7b56e8bd3d3eff1a342ff062bcebad1dadecbf5dffd2b50599bb699a9545317c4e011b125c4487b94977e06be62b5d45a4c035c27e383975576f5367d009b954a3",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -57,7 +57,7 @@
         "components/journey/DepthViews.jsx:26 (the short chapter word)",
         "components/journey/GuidanceHub.jsx:47 (the short chapter word)",
         "components/journey/DepthViews.jsx:27 and 29 GATE_AGES, GATE_AGES_WORDED (the age span)",
-        "components/reading/domainsResolve.js:43 GATE_SPAN (the age span)",
+        "components/reading/domainsResolve.js:45 GATE_SPAN (the age span)",
         "components/journey/ChaptersViews.jsx:211 AGE_SPAN (the age span)",
         "components/reading/chaptersResolve.js:26 (the chapter name)",
         "components/reading/depthResolve.js:34 (the chapter name)"

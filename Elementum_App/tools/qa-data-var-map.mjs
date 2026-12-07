@@ -12,6 +12,7 @@
 //   node tools/qa-data-var-map.mjs --source <dir>   read a scratch copy of the source
 //   node tools/qa-data-var-map.mjs --rows     the recount prints every station variable, not only those that differ
 //   node tools/qa-data-var-map.mjs --write    also writes the recount to Reading/Database/datamap/_recount.json
+//                                             (a plain run of tools/build-data-var-map.mjs writes it too, and its --check compares it)
 //
 // After the counts come the members: every list of members that tools/datamap/members.mjs can make again
 // from the engine's lists and the content tables is set against the list in axes.json, member for member.
@@ -20,10 +21,10 @@
 //
 // Then comes the recount (tools/datamap/recount.mjs): the lines the station holds for every
 // variable against `written`, the key families of the station no row of the map claims, the code lines
-// cited in the source that are past the end of their file, a new axis that has station files of its own, and
+// cited in the source that are past the end of their file or whose line no longer holds the name cited, a new axis that has station files of its own, and
 // the placeholder templates that point at other station keys than the station holds today.
-// The recount only warns. It never changes the exit code, so a content session that writes lines
-// keeps `npm run check` green. The slow engine runs are a test of their own: tools/qa-data-var-map-engine.mjs.
+// The recount only warns, so a content session that writes lines keeps `npm run check` green. It changes the
+// exit code in one case: a station file that is not JSON, which it names (exit 1). The slow engine runs are a test of their own: tools/qa-data-var-map-engine.mjs.
 //
 // How a count is proven, the word in the second column:
 //   list     an exported list or table of the engine or the content, counted
@@ -41,7 +42,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { loadMap, MapError } from './datamap/load.mjs'
-import { recount, report, writeRecount } from './datamap/recount.mjs'
+import { recount, report, writeRecount, StationError } from './datamap/recount.mjs'
 import { compare as compareMembers, compareNoLine, ENGINE_ONLY } from './datamap/members.mjs'
 import { templateWarnings, BEHIND_CURE, PARKED_CURE } from './datamap/templates.mjs'
 
@@ -375,5 +376,10 @@ try {
   else if (WRITE) console.log('  not written: --write records the recount of the real source, not of a scratch copy')
 } catch (e) {
   console.log('')
+  // A station file that is not JSON: every tool that reads the station stumbles on it, so the check fails and names it.
+  if (e instanceof StationError) {
+    console.error(`✗ The recount could not run: ${e.message}`)
+    process.exit(1)
+  }
   console.log(`The recount could not run and the check goes on: ${String((e && e.message) || e)}`)
 }

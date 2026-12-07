@@ -421,7 +421,7 @@ function totalsBlock(map) {
   }
   out.push('#### Flags, counted')
   out.push('')
-  out.push(`One unit for each number, and the same numbers in this document, in the workbook and in the dev bar. ${FLAG_UNIT_RULE} \`NO_DOOR\` sits on rows of the obsolete list and on no variable. The sheet Flags of the workbook lists one row a binding, so it holds more rows than there are fields: its first rows say how many fields its rows are.`)
+  out.push(`One unit for each number, and the same numbers in this document, in the workbook and in the dev bar. ${FLAG_UNIT_RULE} \`NO_DOOR\` sits on rows of the obsolete list and on no variable. The sheet Flags of the workbook lists one row a binding, so it holds more rows than there are fields. Under \`NEW_AXIS\` a line written again each year sign is listed under its class and again under the year sign, so that flag also has rows that list a binding a second time or a binding without the flag: each says so, and the first rows say how many bindings that carry the flag and how many fields the rows are.`)
   out.push('')
   out.push(...table(['Flag', 'Total', 'Bindings of those fields'], FLAGS.map((f) => {
     const x = t.flags[f]

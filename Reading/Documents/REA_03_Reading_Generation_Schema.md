@@ -1,7 +1,7 @@
 # REA_03 · Reading Generation Schema: the data variable map
 
 <!-- GENERATED:datamap:headline START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash aabb6eadd273). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 3c3bbe5fcdc8). Do not edit between the marks. -->
 
 - **Axes:** 133, of which 122 live and 11 obsolete. Each has its count, basis and proof in [M3](#m3).
 - **Variables:** 359 on 136 pages and 1,050 fields. By type: reading text 138, vocabulary 84, sentence patterns 68, teaser text 3, icons 10, pictures 13, metrics 26, derived facts 17.
@@ -88,7 +88,7 @@ Everything between two marks is written by `Elementum_App/tools/build-data-var-m
 ## M1 · Flags for the owner
 
 <!-- GENERATED:datamap:flags START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash aabb6eadd273). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 3c3bbe5fcdc8). Do not edit between the marks. -->
 
 The map holds 133 axes, 359 variables, 136 pages and 1,050 fields. 25 axes are new: 11 have content still to write and 14 are parts or sets of outcomes. Every written axis now has a name and a home in REA_01. 76 classes that were new on 2026-12-04 are named there since 2026-12-05, in the table under the taxonomy. 221 fields home to a special family (67 axes, 116 variables). The totals of every flag, each in its unit, are in M2 under "Flags, counted".
 
@@ -564,7 +564,7 @@ One entry a family: the pages, and on each page the fields that draw it.
 ## M2 · Totals
 
 <!-- GENERATED:datamap:totals START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash aabb6eadd273). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 3c3bbe5fcdc8). Do not edit between the marks. -->
 
 | What | Count | Split |
 |---|---|---|
@@ -617,7 +617,7 @@ Units of chart classes are what must exist once: Units = Written + Missing on ev
 
 ### Flags, counted
 
-One unit for each number, and the same numbers in this document, in the workbook and in the dev bar. A field is counted once, however many of its bindings carry the flag. Axes and variables are counted as axes and variables. `NO_DOOR` sits on rows of the obsolete list and on no variable. The sheet Flags of the workbook lists one row a binding, so it holds more rows than there are fields: its first rows say how many fields its rows are.
+One unit for each number, and the same numbers in this document, in the workbook and in the dev bar. A field is counted once, however many of its bindings carry the flag. Axes and variables are counted as axes and variables. `NO_DOOR` sits on rows of the obsolete list and on no variable. The sheet Flags of the workbook lists one row a binding, so it holds more rows than there are fields. Under `NEW_AXIS` a line written again each year sign is listed under its class and again under the year sign, so that flag also has rows that list a binding a second time or a binding without the flag: each says so, and the first rows say how many bindings that carry the flag and how many fields the rows are.
 
 | Flag | Total | Bindings of those fields |
 |---|---|---|
@@ -650,7 +650,7 @@ One unit for each number, and the same numbers in this document, in the workbook
 ## M3 · The axis family catalogue (was §1)
 
 <!-- GENERATED:datamap:axes START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash aabb6eadd273). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 3c3bbe5fcdc8). Do not edit between the marks. -->
 
 133 axes: 122 live and 11 obsolete. An axis family is a class of archetypes: the smallest set of chart facts a field's content differs by. Its count is the number of variants that must exist. A compound is shown with `·` between its parts, and its id joins them with `_`.
 
@@ -1130,7 +1130,7 @@ In taxonomy order. A class of up to thirty members is listed whole. A larger cla
 ## M4 · The variables (was §3 to §6)
 
 <!-- GENERATED:datamap:variables START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash aabb6eadd273). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 3c3bbe5fcdc8). Do not edit between the marks. -->
 
 359 variables: one table a type, sorted by axis in the order of the catalogue. Dormant variables have a table of their own at the end, and 14 keys that hold no content follow them.
 
@@ -1590,12 +1590,12 @@ The map holds one variable for one set of words, whatever the number of copies (
 | `code.almanacResolve.LIFT_WORD` | code · components/dashboard/almanac/almanacResolve.js · LIFT_WORD | components/reading/chaptersResolve.js:30 LIFT_WORD (the same five words, read by Life Chapters) |
 | `code.compatMetrics.TIE_WORD` | code · engine/compatMetrics.js · TIE_WORD | engine/dayMetrics.js:65 (the same seven ties as verbs: binds, joins, clashes, punishes, harms, repeats, matches. The day facts read this one) |
 | `code.MetricBars.stand_words` | code · components/journey/MetricBars.jsx · the stand line | components/dashboard/almanac/AlmanacDayB1.jsx:194 (stand). components/dashboard/tabs/CompatB1.jsx:72 (stand, with WHERE for a thread) |
-| `code.positions.GATES` | code · content/positions.js · GATES, CHAPTERS, and GATE_LIFE in engine/almanac/index.js | components/journey/DepthViews.jsx:26 (the short chapter word). components/journey/GuidanceHub.jsx:47 (the short chapter word). components/journey/DepthViews.jsx:27 and 29 GATE_AGES, GATE_AGES_WORDED (the age span). components/reading/domainsResolve.js:43 GATE_SPAN (the age span). components/journey/ChaptersViews.jsx:211 AGE_SPAN (the age span). components/reading/chaptersResolve.js:26 (the chapter name). components/reading/depthResolve.js:34 (the chapter name) |
+| `code.positions.GATES` | code · content/positions.js · GATES, CHAPTERS, and GATE_LIFE in engine/almanac/index.js | components/journey/DepthViews.jsx:26 (the short chapter word). components/journey/GuidanceHub.jsx:47 (the short chapter word). components/journey/DepthViews.jsx:27 and 29 GATE_AGES, GATE_AGES_WORDED (the age span). components/reading/domainsResolve.js:45 GATE_SPAN (the age span). components/journey/ChaptersViews.jsx:211 AGE_SPAN (the age span). components/reading/chaptersResolve.js:26 (the chapter name). components/reading/depthResolve.js:34 (the chapter name) |
 | `code.k2.K2_FUNCTIONS` | code · content/k2.js · K2_FUNCTIONS[].label | engine/almanac/index.js:37 FN_OF_FAMILY (what the Almanac reads) |
 | `code.MergedViews.pillOf` | code · components/journey/MergedViews.jsx · pillOf | components/journey/WheelMotion.jsx:69 VERB (the same three words for the wheel). components/journey/JourneyStage.jsx:515 to 518 (the result pill) |
 | `code.journeyData.EL_HZ` | code · components/journey/journeyData.js · EL_HZ | components/journey/EnergyJourney.jsx:25 HAN. components/journey/RunSequence.jsx:52 HAN |
 | `code.DomainsViews.claim` | code · components/journey/DomainsViews.jsx · claim, line 72 | components/journey/DepthViews.jsx:117. components/journey/V5Views.jsx:164. components/journey/JourneyStage.jsx:596 (v5Next.domains) |
-| `code.archetypeSchema.ELEMENTS` | code · contract/archetypeSchema.js · ELEMENTS | components/journey/journeyData.js:28 EL_NAME (what the reading pages print). engine/calculator.js:30 STEM_ELEM (what the Almanac reads) |
+| `code.archetypeSchema.ELEMENTS` | code · contract/archetypeSchema.js · ELEMENTS | components/journey/journeyData.js:29 EL_NAME (what the reading pages print). engine/calculator.js:32 STEM_ELEM (what the Almanac reads) |
 | `code.positions.DOMAIN_TAXONOMY` | code · content/positions.js · DOMAIN_TAXONOMY | engine/almanac/index.js:29 DOMAINS (what the Almanac reads) |
 | `code.chaptersResolve.LAND_VERB` | code · components/reading/chaptersResolve.js · LAND_VERB | components/dashboard/almanac/almanacResolve.js:32 VERB (the same six verbs in lower case, set into the landing clause) |
 | `code.AlmanacViews.also_touched` | code · components/dashboard/almanac/AlmanacViews.jsx · TopAreas · p.al-also | components/dashboard/almanac/AlmanacMonthB1.jsx:141. components/dashboard/almanac/AlmanacYearB2.jsx:315 |
@@ -1648,7 +1648,7 @@ These never change with the chart, so they are not variables. A page counts them
 ## M5 · The pages: index (was §9)
 
 <!-- GENERATED:datamap:pageindex START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash aabb6eadd273). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 3c3bbe5fcdc8). Do not edit between the marks. -->
 
 136 pages and 1,050 fields. The tables of every page, one row a field in the form `[UI Field] - [Var] - [AXIS] × [Count]`, are in the generated companion [REA_03A](REA_03A_Data_Variable_Map_Pages.md). They are a file of their own so that each document stays small enough for github.com to render. This index lists every page by area, then in the order of the source. A page id names a page template, not a numbered page: a reading whose page count changes with the chart is one template for each kind of page.
 
@@ -1798,7 +1798,7 @@ These never change with the chart, so they are not variables. A page counts them
 ## M6 · Obsolete (was §8)
 
 <!-- GENERATED:datamap:obsolete START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash aabb6eadd273). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 3c3bbe5fcdc8). Do not edit between the marks. -->
 
 272 rows: what the app holds and the new design does not use. Nothing here is deleted: the content stays where the row says it lives. Grouped by status. Reasons are quoted from the station as written. Nothing in this list is authored further until the owner rules on it.
 
@@ -1880,7 +1880,7 @@ Written, and no page of the new design opens it. The content is kept. Each row i
 | `code.surfaceContent.ENERGY_TILE` | variable, text.reading | `ELEMENT × 5` | 5 | src/content/reading/surfaceContent.js | Written, and no page of the new design draws it (ruling 11). hook is station text. journeyData.js:407 puts pol on the model row as tag and only the dev bar prints it. art is a picture path The pol field holds the same words as the station field ELEMENT.energy_tile_tag (N4). | NO_DOOR, NOT_IN_STATION |
 | `code.surfaceContent.RIBBON_INTRO` | variable, text.reading | `ELEMENT × 5` | 5 | src/content/reading/surfaceContent.js | Written, and no page of the new design draws it (ruling 11). no importer: exported by content/reading/index.js and named by no other file | NO_DOOR, NOT_IN_STATION |
 | `tpl_depth · TEMPLATED · season_need` | variable, text.template | `TEMPLATED × 1` | 1 | TEMPLATED/tpl_depth.json · candidates.units["TEMPLATED tpl_depth · season_need.none"] | Settled by the engine and the code: no file builds this key (depthResolve.js builds GOD \<id> · season_need.\<state> only), and the main and young runs drew it for 0 of 51,000 charts. work/1b had it as a reader that no walk drew. | NO_DOOR |
-| `REMEDY.defline` | variable, text.reading | `REMEDY × 2` | 2 | CONDITION/{channel,refill}.json · candidates.defline | Written, and no code reads it. journeyData.js:127 DEFLINE holds the Channel and Refill lines, and its only readers (journeyData.js:273, JourneyStage.jsx:842) look up a condition, never a remedy. The base named the wordsheet as its reader. That page draws CONDITION.defline with CONDITION.appr_tail. Retired 2026-12-04 (the merge of the map). | NO_DOOR |
+| `REMEDY.defline` | variable, text.reading | `REMEDY × 2` | 2 | CONDITION/{channel,refill}.json · candidates.defline | Written, and no code reads it. journeyData.js:128 DEFLINE holds the Channel and Refill lines, and its only readers (journeyData.js:273, JourneyStage.jsx:842) look up a condition, never a remedy. The base named the wordsheet as its reader. That page draws CONDITION.defline with CONDITION.appr_tail. Retired 2026-12-04 (the merge of the map). | NO_DOOR |
 | `GOD.keyword` | variable, text.vocab | `GOD × 10` | 10 | GOD/\*.json · candidates.keyword | Written, and no page of the new design draws it (rulings 1 and 11). Its only reader is the block WHO RUNS IT of the older domains section of an energy (components/journey/JourneyStage.jsx:1573 to 1576, the journey screen elsec with the part dom), which is the obsolete page legacy.energy.domains: no door of the new design opens it. The base had it as read with no reader named. Retired 2026-12-04 (the merge of the map). | NO_DOOR |
 
 ### `old_design_only` · 20 rows

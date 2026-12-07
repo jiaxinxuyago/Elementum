@@ -26,7 +26,9 @@
 //   a variable read for fewer members than the axis holds (to_write), when N is not above that number
 //   prose: basis, count_source, the cells cut, flag notes and notes that name the old number
 //   the obsolete rows that name the axis: they keep the count they were retired with
-// Then it checks the result with the loader and prints every rule that still fails.
+// Then it checks the result with the loader and prints every rule that still fails. It writes the source either
+// way (what it could not change waits for a person), and it exits 1 when the loader still fails on the result,
+// so a script that calls it stops there. --dry exits the same way and writes nothing.
 // Afterwards run: node tools/build-data-var-map.mjs, and if that is exit 0, node tools/build-template-twins.mjs.
 // ===================================================================
 
@@ -156,4 +158,8 @@ if (!DRY) {
   let wrote = 0
   for (const f of SOURCE_FILES) if (out[f] !== files[f].raw) { fs.writeFileSync(path.join(dir, f), out[f]); wrote++ }
   console.log(`Wrote ${wrote} ${wrote === 1 ? 'file' : 'files'} in ${dir}. Next: node tools/build-data-var-map.mjs, and only if it is exit 0, node tools/build-template-twins.mjs, then the map tool once more.`)
+}
+if (kinds.length) {
+  console.error(`✗ Exit 1: the source does not load until the ${kinds.reduce((n, [, l]) => n + l.length, 0) === 1 ? 'rule above is' : 'rules above are'} mended by hand.${DRY ? '' : ' The map tool stops on the same rules until then.'}`)
+  process.exit(1)
 }
