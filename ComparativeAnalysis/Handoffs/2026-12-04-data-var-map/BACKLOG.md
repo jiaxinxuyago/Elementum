@@ -253,3 +253,15 @@ B19 and B12 pushed in `e6bf9f0`, `9ae7216`, `d10430f`. B21, B14 and B13 pushed i
 ## F12 landed on the dev link (08:51 UTC, 7 December)
 
 Pushed in `a6e2a43`. Behind the design switch the name and the seal open the same guided reading, now nine pages. The seven-section page's own blocks are folded into pages 2, 3, 4 and a new page 9 with the existing words: 788 folded lines matched word for word on 22 invented charts, no line twice, no page past 390 x 844. The seven-section page stays in the code and on elementum.life. Live site: text identical on 72 screens, the pixel differences are noise (control runs of main against main show the same). Both deploys succeeded, and elementum.life shows no dev bar, hook or map request. The owner's screenshots are in `work/16/shots/`. Questions for the owner from `work/16/FOLD.md` go out now. Q3 (the five energies stay on their own pages) is the owner's DMR1 and is not asked again. Q6 (the edge no chart reaches today) is the director's: if that day comes, the core element line leaves page 3 in that case. The director's own note: page 2 says "the field that turns what it holds into growth" twice, in two existing lines.
+
+## The owner's rulings on F12 (19:06 UTC, 7 December)
+
+The owner saw the eight before-and-after sheets (`work/16/shots/sheets/`) and ruled, verbatim:
+- Q27 Paintings on pages 2 and 4: "Text on paper (Recommended)". No change.
+- Q28 The taichi marks: "Add the marks". New item F18: the guided reading draws the same inline yin-yang marks as the seven-section page, in the element line, the overview and the edge line, dev link only.
+- Q29 The "Try this:" step: "Let it go". No change.
+- Q30 Nine pages: "Keep nine (Recommended)". No change.
+
+| # | Item | Status |
+|---|---|---|
+| F18 | The inline taichi marks in the guided reading (Q28), dev link only, same mark and size as the seven-section page, no page past the screen | todo |
