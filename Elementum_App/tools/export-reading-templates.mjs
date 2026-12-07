@@ -358,19 +358,27 @@ for (const tp of tgp.TG_PATTERNS) {
 }
 
 // ── TEMPLATED ×20 (the sentence patterns) ──
+// Two patterns the app types inline in JSX are read from the JSX itself (B28, 7 December 2026: the B25 audit found
+// the station behind the live screens while this check compared the station with literals of its own). A JSX change
+// that moves away from the station's words makes the field OWED.
+const jsxOf = (rel) => fs.readFileSync(path.resolve(__dirname, '../src', rel), 'utf8');
+const hourChipLive = (() => { const m = /<div className="hour-chip">([\s\S]*?)<\/div>/.exec(jsxOf('components/reading/ReadingPillarChartCard.jsx')); return m ? m[1].replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim() : null; })();
+// "{El} is your {Fn}": the element's name, then the function it plays, in each screen that prints the row
+const relationRowLive = ['journey/RunSequence.jsx', 'journey/MergedViews.jsx', 'dashboard/almanac/AlmanacYearB2.jsx', 'journey/LadderViews.jsx', 'journey/EnergyJourney.jsx', 'journey/FunctionReading.jsx']
+  .every((f) => /\{[\w.]+\} is your [{<]/.test(jsxOf(`components/${f}`))) ? '{El} is your {Fn}' : null;
 const T = (name, status, budget, body) => file('TEMPLATED', name, name, null, body, ['REA_03 §5 (patterns)'], { status_note: status, budget });
 T('tpl_cast_line', 'LIVE · R1 RULED (owner-locked 2026-08-03): month-name format', 'one line', { pattern: 'CAST FROM {y} · {MONTH-NAME} {d} · {hour-range} {tz}', example: 'CAST FROM 1995 · APRIL 29 · 17–19 CST', hour_unknown_fallback: 'CAST FROM {y} · {MONTH-NAME} {d} · HOUR UNSET', tz_derivation: 'birth-place IANA zone → Intl short abbr at the birth date (DST-aware); zones whose short form is a raw GMT offset fall back to the long name initials (Asia/Shanghai → CST); omitted only when no zone is stored (buildIdentity, identity.js)' });
 T('tpl_core_energy_line', 'LIVE', 'one line', { pattern: 'Your Core Energy is {El}' });
 T('tpl_core_own_element', 'LIVE', 'one line', { pattern: "Your core is {El} — the {Arch}'s own element." });
 T('tpl_core_seal_explainer', 'LIVE', '1–2 sentences', { pattern: "The seal at the wheel's center is {El}'s sign — the day master you were cast with; its share leads the wheel." });
-T('tpl_relation_row', 'LIVE', 'one line', { pattern: '{El} is your {Relation}' });
+T('tpl_relation_row', 'LIVE', 'one line', { pattern: relationRowLive });
 T('tpl_pill_title', 'LIVE', 'one line', { pattern: '{El} is Your {Relation}' });
 T('tpl_dx_line', 'LIVE', 'one line', { pattern: 'Your {El} is {Cond} — {Remedy} it.', clauses: { mapping: 'role-driven (owner-ratified 2026-07-23): friction-side incl. core excess → Overfueled·Channel · catalyst-side incl. missing → Underfueled·Refill · Balanced chart → Balanced·keep the mix' } });
 T('tpl_verdict_line', 'LIVE', 'one line', { pattern: '{connector} {pole} · {verb}', clauses: { connectors: { core_overfueled: 'curdling into', core_underfueled: 'reaching for', core_balanced: 'holding', friction: 'curdling into', catalyst: 'rising toward' }, verbs: { core_overfueled: 'channel it', core_underfueled: 'refill it', core_balanced: 'trust it', friction: 'loosen it', catalyst_missing: 'borrow it', catalyst_lead: 'feed it', catalyst_other: 'keep it close' } } });
 T('tpl_share_coreline', 'LIVE', 'one line', { pattern: '{El} is your Core — {Cond}' });
 T('tpl_dm_prescription', 'RETIRED → ore 2026-09-15 (superseded by the P4 carry card, REA_02 §5h); INTERIM (pending K2) — UNSURFACED since the J4 sub-screen retired (owner 2026-08-13); P4 renders no prescription cards', '1–2 sentences', { pattern: 'SEEK THIS · {EL} / SKIP THIS · {EL} + body', clauses: { seek_present: '{El} is the energy your chart asks for — thin in you and worth feeding. Seek it on purpose.', seek_missing: "{El} is the energy you don't carry — the one your chart asks for most. Borrow it daily{, through …}.", skip: '{El} is already rich in you — more of it weighs the core. Stop adding; let what you have ease.' } });
 T('tpl_element_verdict', 'LIVE', '1 sentence', { clauses: { core: 'Balanced — nothing to force; keep the mix. / Underfueled — it burns more than it takes in; refill it.', core_excess: "Overfueled — honor it, don't feed it further.", friction: 'Already rich in you — more of it weighs the core; stop adding.', catalyst_missing: 'Cast with none — borrow it daily · with {others}.', catalyst_thin: 'Thin in you — worth feeding.', catalyst: 'Give it more to shape.' } });
-T('tpl_hour_chip', 'LIVE', '≤12w', { pattern: 'Cast without your hour — close, not exact. Discover it →' });
+T('tpl_hour_chip', 'LIVE', '≤12w', { pattern: hourChipLive });
 // P4 — the lead line (P4 v3 carry card 2026-09-15; the P4 v4 diagnosis lead since 2026-10-17). Code-resident copy: journeyData.buildDiagnosisModel.
 T('tpl_carry_lead', 'LIVE 2026-09-15 · P4 carry card lead line', '≤20w', {
   Overfueled: '{Core} runs Overfueled. {nEase} energies feed a core already full. {nSeek} are where the surplus should go.',

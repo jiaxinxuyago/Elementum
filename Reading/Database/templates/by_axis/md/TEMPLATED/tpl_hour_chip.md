@@ -17,4 +17,10 @@
 
 | Variable | Value |
 |---|---|
-| `pattern` | Cast without your hour — close, not exact. Discover it → |
+| `pattern` | Cast without your hour. Close, not exact. Discover it → |
+
+## Ore (legacy corpus — mining material, fate pending rulings)
+
+| Field | Value |
+|---|---|
+| `retired_2026-12-07_live_words.pattern` | Cast without your hour — close, not exact. Discover it → |

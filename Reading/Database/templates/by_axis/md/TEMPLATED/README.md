@@ -178,7 +178,7 @@ No table of the old map (REA_03 as it stood before the Beta 1 design, kept in th
 - [`code.ChartResonanceScreen.confNote`](../../../by_variable/md/code.ChartResonanceScreen.confNote.md) (text.reading, live): How sure the hour finder is (three lines)
 - [`code.ChartResonanceScreen.result_templates`](../../../by_variable/md/code.ChartResonanceScreen.result_templates.md) (text.template, live): Result page patterns of the hour finder (the runner chip, the add button)
 
-## Obsolete here (58)
+## Obsolete here (59)
 
 Retired keys and fields of this class. Nothing is deleted: the content stays where the row says. The full list is `Reading/Database/datamap/obsolete.json`.
 
@@ -242,6 +242,7 @@ Retired keys and fields of this class. Nothing is deleted: the content stays whe
 | `ore.TEMPLATED.replaced_2026-12-02_2026-12-02_rename_54` | variable | retired_ore | 1 | TEMPLATED/*.json · __ore.replaced_2026-12-02_2026-12-02_rename_54 | Retired content, kept in the station. |   |
 | `ore.TEMPLATED.retired_2026-12-04_beta1_rescore.in_candidates` | variable | retired_ore | 131 | TEMPLATED/*.json · __ore.retired_2026-12-04_beta1_rescore | Domains corrective batch of 2026-12-04 (re-score rules 1 to 10): 359 rows were written again in the station, 131 of them in TEMPLATED. The set holds each line as it read before the batch (commit 1832055). |   |
 | `ore.TEMPLATED.retired_2026-12-04_beta1_final.in_candidates` | variable | retired_ore | 121 | TEMPLATED/*.json · __ore.retired_2026-12-04_beta1_final | Domains final pass of 2026-12-04 (the Hour era and the decade "You" gate rules): 429 rows were written again in the station, 121 of them in TEMPLATED. The set holds each line as it read before the pass (commit c961787). |   |
+| `ore.TEMPLATED.retired_2026-12-07_live_words.in_candidates` | variable | retired_ore | 2 | TEMPLATED/*.json · __ore.retired_2026-12-07_live_words | B28 (the B25 audit found the two stations held older words than the live screens): the station takes the live words, the older words are kept here. | tpl_hour_chip · pattern, tpl_relation_row · pattern (the live words) |
 
 ## Other classes with content in this folder's files (116)
 
@@ -390,9 +391,9 @@ A field that only steers a lookup. It is not content and nobody writes for it.
 | `tpl_cycle_line.feeds` | `ELEMENT` | 1 | cycles.js FEEDS: which element an element feeds. journeyData.js:604 and EnergyJourney.jsx:155 use it to pick the relation, never to print |
 | `tpl_cycle_line.tames` | `ELEMENT` | 1 | cycles.js TAMES: which element an element checks. journeyData.js:606 and EnergyJourney.jsx:154 use it to pick the relation, never to print |
 
-## Retired sets (25)
+## Retired sets (26)
 
-A retired row names a set of retired lines (a key under `__ore`), not the files that hold it. The files of this folder that hold each of the 25 sets are listed in [`00_ORE_FILES.md`](00_ORE_FILES.md). That list is read from the station.
+A retired row names a set of retired lines (a key under `__ore`), not the files that hold it. The files of this folder that hold each of the 26 sets are listed in [`00_ORE_FILES.md`](00_ORE_FILES.md). That list is read from the station.
 
 ## Placeholder templates in this folder (75)
 

@@ -4,13 +4,26 @@
   "key": "tpl_relation_row",
   "canonical_name": null,
   "construct": "Derived slot template (REA_03 §5; REA_02 §5h)",
-  "candidate_note": "Slot-filled at runtime from derived values only (REA_03 §10 rule 3).",
+  "candidate_note": "Slot-filled at runtime from derived values only (REA_03 §10 rule 3). The screens print it three ways: as it stands (RunSequence.jsx, MergedViews.jsx, AlmanacYearB2.jsx), with a full stop (LadderViews.jsx, EnergyJourney.jsx, FunctionReading.jsx), and with \" energy.\" after the function (EnergyJourney.jsx, MergedViews.jsx). {El} is the element, {Fn} the function it plays for the reader (7 December 2026).",
   "sources": [
     "REA_03 §5 (patterns)"
   ],
   "status_note": "LIVE",
   "budget": "one line",
   "candidates": {
-    "pattern": "{El} is your {Relation}"
-  }
+    "pattern": "{El} is your {Fn}",
+    "__ore": {
+      "retired_2026-12-07_live_words": {
+        "pattern": "{El} is your {Relation}"
+      }
+    }
+  },
+  "$provenance": [
+    {
+      "date": "2026-12-07",
+      "ruling": "B28 of the data variable map (the director, from the B25 audit of 7 December 2026): the station takes the words the live screen shows, and the older words are kept in __ore",
+      "live_words_from": "Elementum_App/src/components/journey/RunSequence.jsx:90, MergedViews.jsx:382, AlmanacYearB2.jsx:171, 216, 345 (the plain form), LadderViews.jsx:125, EnergyJourney.jsx:252, FunctionReading.jsx:37 (with a full stop), EnergyJourney.jsx:65, MergedViews.jsx:567, 578 (with \" energy.\")",
+      "older_words_to": "candidates.__ore.retired_2026-12-07_live_words.pattern"
+    }
+  ]
 }

@@ -4,7 +4,7 @@
 
 This list is read from the station, so the map check does not compare it. It is written again on every run of the twin tool.
 
-A retired row of `datamap/obsolete.json` names a set of retired lines, kept under `__ore` in a station file or in its `candidates`. It does not name the files. This list does, for the 25 retired sets of the folder `TEMPLATED`. Nothing here is deleted or edited.
+A retired row of `datamap/obsolete.json` names a set of retired lines, kept under `__ore` in a station file or in its `candidates`. It does not name the files. This list does, for the 26 retired sets of the folder `TEMPLATED`. Nothing here is deleted or edited.
 
 | Obsolete row | Set | Units | Files in the map | Files found | The files |
 |---|---|---|---|---|---|
@@ -33,3 +33,4 @@ A retired row of `datamap/obsolete.json` names a set of retired lines, kept unde
 | `ore.TEMPLATED.replaced_2026-12-02_2026-12-02_rename_54` | `__ore.replaced_2026-12-02_2026-12-02_rename_54` | 1 | 1 | 1 | `tpl_year.json` |
 | `ore.TEMPLATED.retired_2026-12-04_beta1_rescore.in_candidates` | `__ore.retired_2026-12-04_beta1_rescore` | 131 | 2 | 2 | `tpl_depth.json`, `tpl_domains.json` |
 | `ore.TEMPLATED.retired_2026-12-04_beta1_final.in_candidates` | `__ore.retired_2026-12-04_beta1_final` | 121 | 2 | 2 | `tpl_depth.json`, `tpl_domains.json` |
+| `ore.TEMPLATED.retired_2026-12-07_live_words.in_candidates` | `__ore.retired_2026-12-07_live_words` | 2 | 2 | 2 | `tpl_hour_chip.json`, `tpl_relation_row.json` |

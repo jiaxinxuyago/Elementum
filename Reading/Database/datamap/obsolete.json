@@ -3980,6 +3980,26 @@
       "files": 2
     },
     {
+      "id": "ore.TEMPLATED.retired_2026-12-07_live_words.in_candidates",
+      "what": "variable",
+      "type": "text.template",
+      "axis": "TEMPLATED",
+      "count": null,
+      "units": 2,
+      "words": 13,
+      "lives_in": "TEMPLATED/*.json · __ore.retired_2026-12-07_live_words",
+      "file_names": [
+        "tpl_hour_chip",
+        "tpl_relation_row"
+      ],
+      "status": "retired_ore",
+      "retired": "2026-12-07",
+      "why": "B28 (the B25 audit found the two stations held older words than the live screens): the station takes the live words, the older words are kept here.",
+      "replaced_by": "tpl_hour_chip · pattern, tpl_relation_row · pattern (the live words)",
+      "flags": [],
+      "files": 2
+    },
+    {
       "id": "ore.TG_PATTERN.retired_2026-11-29_humanized",
       "what": "variable",
       "type": "text.reading",

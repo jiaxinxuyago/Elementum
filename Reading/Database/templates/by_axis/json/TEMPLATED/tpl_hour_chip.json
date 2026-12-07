@@ -11,6 +11,19 @@
   "status_note": "LIVE",
   "budget": "≤12w",
   "candidates": {
-    "pattern": "Cast without your hour — close, not exact. Discover it →"
-  }
+    "pattern": "Cast without your hour. Close, not exact. Discover it →",
+    "__ore": {
+      "retired_2026-12-07_live_words": {
+        "pattern": "Cast without your hour — close, not exact. Discover it →"
+      }
+    }
+  },
+  "$provenance": [
+    {
+      "date": "2026-12-07",
+      "ruling": "B28 of the data variable map (the director, from the B25 audit of 7 December 2026): the station takes the words the live screen shows, and the older words are kept in __ore",
+      "live_words_from": "Elementum_App/src/components/reading/ReadingPillarChartCard.jsx:115 (div.hour-chip)",
+      "older_words_to": "candidates.__ore.retired_2026-12-07_live_words.pattern"
+    }
+  ]
 }
