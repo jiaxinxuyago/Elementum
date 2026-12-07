@@ -271,3 +271,16 @@ The owner saw the eight before-and-after sheets (`work/16/shots/sheets/`) and ru
 The owner, verbatim: "Besides design, I'd more focus on all the reading variables are established and they have a database file and template/placeholder reading for their archetypes". The director's reading: an audit first, every reading variable in the map against three things: a database file (station) that holds its words, a template file, and a place for each of its archetypes (members) that holds a reading or a clear placeholder. Then build what is missing. F18 is the last design item in flight.
 
 The owner, 19:10 UTC, 7 December, verbatim: "I am talking anout the data map and its associated folders and database". The director's first count from the map source: 359 variables, each with a template file and a slot per member (B16). 293 are reading words: 205 have a station file, 85 keep their words only in app code (5 of them with a station twin), 3 are written by the engine. 6 planned MEASURES variables have no station file at all. 18 variables (11 planned, 7 partial) have a station but 678 units not yet written, each with an empty slot waiting. The other 66 variables are numbers, icons and pictures, with no reading words. A careful audit follows.
+
+## The owner's rulings on the database files (19:24 UTC, 7 December)
+
+- Q31 Reading words held only in code: "Each reading content must have there json file as the source code file for the reading content, and a md file mirrored to it in the database folder, any questions?"
+- Q32 Archetypes with no words yet: "Empty marked slot (Recommended)". An entry for every archetype, empty and marked to write, never shown to a reader. No words generated.
+
+The director's reading of Q31, with no question back to the owner: every variable of reading words (the map's text.* types, all four kinds, short labels included) has its words in a JSON file in the map's database folders as the one source, with its md mirror beside it (the twin tool). The app reads the JSON, through a generator like the existing `build-*-content.mjs` tools or a direct import, never a hand copy. That covers the 85 variables held only in code, and every station variable the app reads from a hand-typed copy instead of its JSON. Live words stay byte for byte the same, and elementum.life must not change.
+
+| # | Item | Status |
+|---|---|---|
+| B25 | Audit: each of the 293 reading variables classed as (A) JSON is the source and the app reads it, (B) JSON exists but the app reads a hand copy, (C) no JSON, words only in code, (D) written by the engine. Each JSON checked for its md mirror. A batch plan grouped by app file | doing (`work/18/`) |
+| B26 | Q31 built: a JSON source and md mirror for every (B) and (C) variable, the app reading the JSON | todo, after B25 |
+| B27 | Q32 built: station entries marked to write for the 6 MEASURES variables with no station and the 678 missing units, never shown | todo, after B25 |

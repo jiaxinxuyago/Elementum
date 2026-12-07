@@ -1,0 +1,1382 @@
+[
+ {
+  "chart": "1987-3-11 14",
+  "head": "YOUR READING · THE FIELD",
+  "rows": [
+   {
+    "cls": "dmr-p1",
+    "h": 522,
+    "over": 0,
+    "next": false,
+    "meta": "1 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-pline",
+    "h": 451,
+    "over": 0,
+    "next": false,
+    "meta": "2 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p2",
+    "h": 511,
+    "over": 0,
+    "next": false,
+    "meta": "3 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-pnature",
+    "h": 323,
+    "over": 0,
+    "next": false,
+    "meta": "4 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p3",
+    "h": 516,
+    "over": 0,
+    "next": false,
+    "meta": "5 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p4",
+    "h": 503,
+    "over": 0,
+    "next": false,
+    "meta": "6 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p5",
+    "h": 560,
+    "over": 0,
+    "next": false,
+    "meta": "7 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p6",
+    "h": 502,
+    "over": 0,
+    "next": false,
+    "meta": "8 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-ptype",
+    "h": 354,
+    "over": 0,
+    "next": true,
+    "meta": "9 of 9 · 3 min"
+   }
+  ]
+ },
+ {
+  "chart": "1971-3-11 14",
+  "head": "YOUR READING · THE VINE",
+  "rows": [
+   {
+    "cls": "dmr-p1",
+    "h": 493,
+    "over": 0,
+    "next": false,
+    "meta": "1 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-pline",
+    "h": 395,
+    "over": 0,
+    "next": false,
+    "meta": "2 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p2",
+    "h": 566,
+    "over": 0,
+    "next": false,
+    "meta": "3 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-pnature",
+    "h": 351,
+    "over": 0,
+    "next": false,
+    "meta": "4 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p3",
+    "h": 560,
+    "over": 0,
+    "next": false,
+    "meta": "5 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p4",
+    "h": 569,
+    "over": 0,
+    "next": false,
+    "meta": "6 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p5",
+    "h": 537,
+    "over": 0,
+    "next": false,
+    "meta": "7 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p6",
+    "h": 420,
+    "over": 0,
+    "next": false,
+    "meta": "8 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-ptype",
+    "h": 382,
+    "over": 0,
+    "next": true,
+    "meta": "9 of 9 · 3 min"
+   }
+  ]
+ },
+ {
+  "chart": "1972-8-2 6",
+  "head": "YOUR READING · THE VINE",
+  "rows": [
+   {
+    "cls": "dmr-p1",
+    "h": 493,
+    "over": 0,
+    "next": false,
+    "meta": "1 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-pline",
+    "h": 395,
+    "over": 0,
+    "next": false,
+    "meta": "2 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p2",
+    "h": 566,
+    "over": 0,
+    "next": false,
+    "meta": "3 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-pnature",
+    "h": 351,
+    "over": 0,
+    "next": false,
+    "meta": "4 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p3",
+    "h": 516,
+    "over": 0,
+    "next": false,
+    "meta": "5 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p4",
+    "h": 503,
+    "over": 0,
+    "next": false,
+    "meta": "6 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p5",
+    "h": 560,
+    "over": 0,
+    "next": false,
+    "meta": "7 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p6",
+    "h": 478,
+    "over": 0,
+    "next": false,
+    "meta": "8 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-ptype",
+    "h": 354,
+    "over": 0,
+    "next": true,
+    "meta": "9 of 9 · 3 min"
+   }
+  ]
+ },
+ {
+  "chart": "1973-3-11 14",
+  "head": "YOUR READING · THE SUN",
+  "rows": [
+   {
+    "cls": "dmr-p1",
+    "h": 493,
+    "over": 0,
+    "next": false,
+    "meta": "1 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-pline",
+    "h": 395,
+    "over": 0,
+    "next": false,
+    "meta": "2 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p2",
+    "h": 566,
+    "over": 0,
+    "next": false,
+    "meta": "3 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-pnature",
+    "h": 351,
+    "over": 0,
+    "next": false,
+    "meta": "4 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p3",
+    "h": 560,
+    "over": 0,
+    "next": false,
+    "meta": "5 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p4",
+    "h": 543,
+    "over": 0,
+    "next": false,
+    "meta": "6 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p5",
+    "h": 537,
+    "over": 0,
+    "next": false,
+    "meta": "7 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p6",
+    "h": 444,
+    "over": 0,
+    "next": false,
+    "meta": "8 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-ptype",
+    "h": 382,
+    "over": 0,
+    "next": true,
+    "meta": "9 of 9 · 3 min"
+   }
+  ]
+ },
+ {
+  "chart": "1977-3-11 14",
+  "head": "YOUR READING · THE CANDLE",
+  "rows": [
+   {
+    "cls": "dmr-p1",
+    "h": 493,
+    "over": 0,
+    "next": false,
+    "meta": "1 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-pline",
+    "h": 395,
+    "over": 0,
+    "next": false,
+    "meta": "2 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p2",
+    "h": 566,
+    "over": 0,
+    "next": false,
+    "meta": "3 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-pnature",
+    "h": 379,
+    "over": 0,
+    "next": false,
+    "meta": "4 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p3",
+    "h": 560,
+    "over": 0,
+    "next": false,
+    "meta": "5 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p4",
+    "h": 569,
+    "over": 0,
+    "next": false,
+    "meta": "6 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p5",
+    "h": 537,
+    "over": 0,
+    "next": false,
+    "meta": "7 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p6",
+    "h": 444,
+    "over": 0,
+    "next": false,
+    "meta": "8 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-ptype",
+    "h": 382,
+    "over": 0,
+    "next": true,
+    "meta": "9 of 9 · 3 min"
+   }
+  ]
+ },
+ {
+  "chart": "1972-5-7 21",
+  "head": "YOUR READING · THE MOUNTAIN",
+  "rows": [
+   {
+    "cls": "dmr-p1",
+    "h": 493,
+    "over": 0,
+    "next": false,
+    "meta": "1 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-pline",
+    "h": 395,
+    "over": 0,
+    "next": false,
+    "meta": "2 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p2",
+    "h": 565,
+    "over": 0,
+    "next": false,
+    "meta": "3 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-pnature",
+    "h": 351,
+    "over": 0,
+    "next": false,
+    "meta": "4 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p3",
+    "h": 560,
+    "over": 0,
+    "next": false,
+    "meta": "5 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p4",
+    "h": 569,
+    "over": 0,
+    "next": false,
+    "meta": "6 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p5",
+    "h": 513,
+    "over": 0,
+    "next": false,
+    "meta": "7 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p6",
+    "h": 444,
+    "over": 0,
+    "next": false,
+    "meta": "8 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-ptype",
+    "h": 382,
+    "over": 0,
+    "next": true,
+    "meta": "9 of 9 · 3 min"
+   }
+  ]
+ },
+ {
+  "chart": "1971-8-2 6",
+  "head": "YOUR READING · THE FIELD",
+  "rows": [
+   {
+    "cls": "dmr-p1",
+    "h": 522,
+    "over": 0,
+    "next": false,
+    "meta": "1 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-pline",
+    "h": 451,
+    "over": 0,
+    "next": false,
+    "meta": "2 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p2",
+    "h": 511,
+    "over": 0,
+    "next": false,
+    "meta": "3 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-pnature",
+    "h": 323,
+    "over": 0,
+    "next": false,
+    "meta": "4 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p3",
+    "h": 560,
+    "over": 0,
+    "next": false,
+    "meta": "5 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p4",
+    "h": 543,
+    "over": 0,
+    "next": false,
+    "meta": "6 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p5",
+    "h": 536,
+    "over": 0,
+    "next": false,
+    "meta": "7 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p6",
+    "h": 502,
+    "over": 0,
+    "next": false,
+    "meta": "8 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-ptype",
+    "h": 354,
+    "over": 0,
+    "next": true,
+    "meta": "9 of 9 · 3 min"
+   }
+  ]
+ },
+ {
+  "chart": "1973-8-2 6",
+  "head": "YOUR READING · THE BLADE",
+  "rows": [
+   {
+    "cls": "dmr-p1",
+    "h": 521,
+    "over": 0,
+    "next": false,
+    "meta": "1 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-pline",
+    "h": 395,
+    "over": 0,
+    "next": false,
+    "meta": "2 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p2",
+    "h": 538,
+    "over": 0,
+    "next": false,
+    "meta": "3 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-pnature",
+    "h": 295,
+    "over": 0,
+    "next": false,
+    "meta": "4 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p3",
+    "h": 560,
+    "over": 0,
+    "next": false,
+    "meta": "5 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p4",
+    "h": 543,
+    "over": 0,
+    "next": false,
+    "meta": "6 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p5",
+    "h": 537,
+    "over": 0,
+    "next": false,
+    "meta": "7 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p6",
+    "h": 301,
+    "over": 0,
+    "next": false,
+    "meta": "8 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-ptype",
+    "h": 409,
+    "over": 0,
+    "next": true,
+    "meta": "9 of 9 · 3 min"
+   }
+  ]
+ },
+ {
+  "chart": "1974-3-11 14",
+  "head": "YOUR READING · THE JEWEL",
+  "rows": [
+   {
+    "cls": "dmr-p1",
+    "h": 521,
+    "over": 0,
+    "next": false,
+    "meta": "1 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-pline",
+    "h": 423,
+    "over": 0,
+    "next": false,
+    "meta": "2 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p2",
+    "h": 511,
+    "over": 0,
+    "next": false,
+    "meta": "3 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-pnature",
+    "h": 379,
+    "over": 0,
+    "next": false,
+    "meta": "4 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p3",
+    "h": 516,
+    "over": 0,
+    "next": false,
+    "meta": "5 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p4",
+    "h": 529,
+    "over": 0,
+    "next": false,
+    "meta": "6 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p5",
+    "h": 560,
+    "over": 0,
+    "next": false,
+    "meta": "7 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p6",
+    "h": 502,
+    "over": 0,
+    "next": false,
+    "meta": "8 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-ptype",
+    "h": 354,
+    "over": 0,
+    "next": true,
+    "meta": "9 of 9 · 3 min"
+   }
+  ]
+ },
+ {
+  "chart": "1971-5-7 21",
+  "head": "YOUR READING · THE OCEAN",
+  "rows": [
+   {
+    "cls": "dmr-p1",
+    "h": 494,
+    "over": 0,
+    "next": false,
+    "meta": "1 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-pline",
+    "h": 451,
+    "over": 0,
+    "next": false,
+    "meta": "2 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p2",
+    "h": 539,
+    "over": 0,
+    "next": false,
+    "meta": "3 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-pnature",
+    "h": 379,
+    "over": 0,
+    "next": false,
+    "meta": "4 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p3",
+    "h": 494,
+    "over": 0,
+    "next": false,
+    "meta": "5 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p4",
+    "h": 569,
+    "over": 0,
+    "next": false,
+    "meta": "6 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p5",
+    "h": 509,
+    "over": 0,
+    "next": false,
+    "meta": "7 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p6",
+    "h": 426,
+    "over": 0,
+    "next": false,
+    "meta": "8 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-ptype",
+    "h": 209,
+    "over": 0,
+    "next": true,
+    "meta": "9 of 9 · 3 min"
+   }
+  ]
+ },
+ {
+  "chart": "1980-3-11 14",
+  "head": "YOUR READING · THE RAIN",
+  "rows": [
+   {
+    "cls": "dmr-p1",
+    "h": 493,
+    "over": 0,
+    "next": false,
+    "meta": "1 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-pline",
+    "h": 423,
+    "over": 0,
+    "next": false,
+    "meta": "2 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p2",
+    "h": 511,
+    "over": 0,
+    "next": false,
+    "meta": "3 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-pnature",
+    "h": 351,
+    "over": 0,
+    "next": false,
+    "meta": "4 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p3",
+    "h": 516,
+    "over": 0,
+    "next": false,
+    "meta": "5 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p4",
+    "h": 503,
+    "over": 0,
+    "next": false,
+    "meta": "6 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p5",
+    "h": 560,
+    "over": 0,
+    "next": false,
+    "meta": "7 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p6",
+    "h": 502,
+    "over": 0,
+    "next": false,
+    "meta": "8 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-ptype",
+    "h": 354,
+    "over": 0,
+    "next": true,
+    "meta": "9 of 9 · 3 min"
+   }
+  ]
+ },
+ {
+  "chart": "1996-5-7 21",
+  "head": "YOUR READING · THE OAK",
+  "rows": [
+   {
+    "cls": "dmr-p1",
+    "h": 493,
+    "over": 0,
+    "next": false,
+    "meta": "1 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-pline",
+    "h": 395,
+    "over": 0,
+    "next": false,
+    "meta": "2 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p2",
+    "h": 566,
+    "over": 0,
+    "next": false,
+    "meta": "3 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-pnature",
+    "h": 406,
+    "over": 0,
+    "next": false,
+    "meta": "4 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p3",
+    "h": 494,
+    "over": 0,
+    "next": false,
+    "meta": "5 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p4",
+    "h": 543,
+    "over": 0,
+    "next": false,
+    "meta": "6 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p5",
+    "h": 509,
+    "over": 0,
+    "next": false,
+    "meta": "7 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p6",
+    "h": 426,
+    "over": 0,
+    "next": false,
+    "meta": "8 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-ptype",
+    "h": 209,
+    "over": 0,
+    "next": true,
+    "meta": "9 of 9 · 3 min"
+   }
+  ]
+ },
+ {
+  "chart": "1986-11-20 10",
+  "head": "YOUR READING · THE MOUNTAIN",
+  "rows": [
+   {
+    "cls": "dmr-p1",
+    "h": 493,
+    "over": 0,
+    "next": false,
+    "meta": "1 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-pline",
+    "h": 395,
+    "over": 0,
+    "next": false,
+    "meta": "2 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p2",
+    "h": 565,
+    "over": 0,
+    "next": false,
+    "meta": "3 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-pnature",
+    "h": 351,
+    "over": 0,
+    "next": false,
+    "meta": "4 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p3",
+    "h": 494,
+    "over": 0,
+    "next": false,
+    "meta": "5 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p4",
+    "h": 543,
+    "over": 0,
+    "next": false,
+    "meta": "6 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p5",
+    "h": 509,
+    "over": 0,
+    "next": false,
+    "meta": "7 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p6",
+    "h": 403,
+    "over": 0,
+    "next": false,
+    "meta": "8 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-ptype",
+    "h": 209,
+    "over": 0,
+    "next": true,
+    "meta": "9 of 9 · 3 min"
+   }
+  ]
+ },
+ {
+  "chart": "1984-5-7 21",
+  "head": "YOUR READING · THE JEWEL",
+  "rows": [
+   {
+    "cls": "dmr-p1",
+    "h": 521,
+    "over": 0,
+    "next": false,
+    "meta": "1 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-pline",
+    "h": 423,
+    "over": 0,
+    "next": false,
+    "meta": "2 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p2",
+    "h": 511,
+    "over": 0,
+    "next": false,
+    "meta": "3 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-pnature",
+    "h": 379,
+    "over": 0,
+    "next": false,
+    "meta": "4 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p3",
+    "h": 560,
+    "over": 0,
+    "next": false,
+    "meta": "5 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p4",
+    "h": 543,
+    "over": 0,
+    "next": false,
+    "meta": "6 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p5",
+    "h": 561,
+    "over": 0,
+    "next": false,
+    "meta": "7 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p6",
+    "h": 420,
+    "over": 0,
+    "next": false,
+    "meta": "8 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-ptype",
+    "h": 409,
+    "over": 0,
+    "next": true,
+    "meta": "9 of 9 · 3 min"
+   }
+  ]
+ },
+ {
+  "chart": "1976-8-2 6",
+  "head": "YOUR READING · THE SUN",
+  "rows": [
+   {
+    "cls": "dmr-p1",
+    "h": 493,
+    "over": 0,
+    "next": false,
+    "meta": "1 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-pline",
+    "h": 395,
+    "over": 0,
+    "next": false,
+    "meta": "2 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p2",
+    "h": 566,
+    "over": 0,
+    "next": false,
+    "meta": "3 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-pnature",
+    "h": 351,
+    "over": 0,
+    "next": false,
+    "meta": "4 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p3",
+    "h": 516,
+    "over": 0,
+    "next": false,
+    "meta": "5 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p4",
+    "h": 503,
+    "over": 0,
+    "next": false,
+    "meta": "6 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p5",
+    "h": 497,
+    "over": 0,
+    "next": false,
+    "meta": "7 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p6",
+    "h": 393,
+    "over": 0,
+    "next": false,
+    "meta": "8 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-ptype",
+    "h": 382,
+    "over": 0,
+    "next": true,
+    "meta": "9 of 9 · 3 min"
+   }
+  ]
+ },
+ {
+  "chart": "1985-8-2 6",
+  "head": "YOUR READING · THE RAIN",
+  "rows": [
+   {
+    "cls": "dmr-p1",
+    "h": 493,
+    "over": 0,
+    "next": false,
+    "meta": "1 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-pline",
+    "h": 423,
+    "over": 0,
+    "next": false,
+    "meta": "2 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p2",
+    "h": 511,
+    "over": 0,
+    "next": false,
+    "meta": "3 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-pnature",
+    "h": 351,
+    "over": 0,
+    "next": false,
+    "meta": "4 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p3",
+    "h": 516,
+    "over": 0,
+    "next": false,
+    "meta": "5 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p4",
+    "h": 503,
+    "over": 0,
+    "next": false,
+    "meta": "6 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p5",
+    "h": 560,
+    "over": 0,
+    "next": false,
+    "meta": "7 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p6",
+    "h": 502,
+    "over": 0,
+    "next": false,
+    "meta": "8 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-ptype",
+    "h": 354,
+    "over": 0,
+    "next": true,
+    "meta": "9 of 9 · 3 min"
+   }
+  ]
+ },
+ {
+  "chart": "1994-8-2 6",
+  "head": "YOUR READING · THE BLADE",
+  "rows": [
+   {
+    "cls": "dmr-p1",
+    "h": 521,
+    "over": 0,
+    "next": false,
+    "meta": "1 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-pline",
+    "h": 395,
+    "over": 0,
+    "next": false,
+    "meta": "2 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p2",
+    "h": 538,
+    "over": 0,
+    "next": false,
+    "meta": "3 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-pnature",
+    "h": 295,
+    "over": 0,
+    "next": false,
+    "meta": "4 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p3",
+    "h": 560,
+    "over": 0,
+    "next": false,
+    "meta": "5 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p4",
+    "h": 543,
+    "over": 0,
+    "next": false,
+    "meta": "6 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p5",
+    "h": 537,
+    "over": 0,
+    "next": false,
+    "meta": "7 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p6",
+    "h": 444,
+    "over": 0,
+    "next": false,
+    "meta": "8 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-ptype",
+    "h": 382,
+    "over": 0,
+    "next": true,
+    "meta": "9 of 9 · 3 min"
+   }
+  ]
+ },
+ {
+  "chart": "1983-11-20 10",
+  "head": "YOUR READING · THE OCEAN",
+  "rows": [
+   {
+    "cls": "dmr-p1",
+    "h": 494,
+    "over": 0,
+    "next": false,
+    "meta": "1 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-pline",
+    "h": 451,
+    "over": 0,
+    "next": false,
+    "meta": "2 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p2",
+    "h": 539,
+    "over": 0,
+    "next": false,
+    "meta": "3 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-pnature",
+    "h": 379,
+    "over": 0,
+    "next": false,
+    "meta": "4 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p3",
+    "h": 560,
+    "over": 0,
+    "next": false,
+    "meta": "5 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p4",
+    "h": 569,
+    "over": 0,
+    "next": false,
+    "meta": "6 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p5",
+    "h": 537,
+    "over": 0,
+    "next": false,
+    "meta": "7 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p6",
+    "h": 420,
+    "over": 0,
+    "next": false,
+    "meta": "8 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-ptype",
+    "h": 382,
+    "over": 0,
+    "next": true,
+    "meta": "9 of 9 · 3 min"
+   }
+  ]
+ },
+ {
+  "chart": "1974-11-20 10",
+  "head": "YOUR READING · THE VINE",
+  "rows": [
+   {
+    "cls": "dmr-p1",
+    "h": 493,
+    "over": 0,
+    "next": false,
+    "meta": "1 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-pline",
+    "h": 395,
+    "over": 0,
+    "next": false,
+    "meta": "2 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p2",
+    "h": 566,
+    "over": 0,
+    "next": false,
+    "meta": "3 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-pnature",
+    "h": 351,
+    "over": 0,
+    "next": false,
+    "meta": "4 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p3",
+    "h": 560,
+    "over": 0,
+    "next": false,
+    "meta": "5 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p4",
+    "h": 569,
+    "over": 0,
+    "next": false,
+    "meta": "6 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p5",
+    "h": 537,
+    "over": 0,
+    "next": false,
+    "meta": "7 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p6",
+    "h": 420,
+    "over": 0,
+    "next": false,
+    "meta": "8 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-ptype",
+    "h": 382,
+    "over": 0,
+    "next": true,
+    "meta": "9 of 9 · 3 min"
+   }
+  ]
+ },
+ {
+  "chart": "1981-5-7 21",
+  "head": "YOUR READING · THE VINE",
+  "rows": [
+   {
+    "cls": "dmr-p1",
+    "h": 493,
+    "over": 0,
+    "next": false,
+    "meta": "1 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-pline",
+    "h": 395,
+    "over": 0,
+    "next": false,
+    "meta": "2 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p2",
+    "h": 566,
+    "over": 0,
+    "next": false,
+    "meta": "3 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-pnature",
+    "h": 351,
+    "over": 0,
+    "next": false,
+    "meta": "4 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p3",
+    "h": 516,
+    "over": 0,
+    "next": false,
+    "meta": "5 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p4",
+    "h": 503,
+    "over": 0,
+    "next": false,
+    "meta": "6 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p5",
+    "h": 560,
+    "over": 0,
+    "next": false,
+    "meta": "7 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-p6",
+    "h": 478,
+    "over": 0,
+    "next": false,
+    "meta": "8 of 9 · 3 min"
+   },
+   {
+    "cls": "dmr-ptype",
+    "h": 354,
+    "over": 0,
+    "next": true,
+    "meta": "9 of 9 · 3 min"
+   }
+  ]
+ }
+]
