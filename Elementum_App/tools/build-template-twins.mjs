@@ -3,7 +3,11 @@
 // ===================================================================
 // The axis station's SOURCE OF TRUTH is templates/by_axis/json/<AXIS>/.
 // This tool renders every GENERATED view of it:
-//   1. templates/by_axis/md/<AXIS>/*.md — review-grade twin per JSON.
+//   1. templates/by_axis/md/<AXIS>/*.md — the md twin of each JSON, where the
+//      owner reads and edits the words (owner Q37, 7 December 2026: "Edit md,
+//      sync to JSON"). Its words are synced into the JSON by
+//      tools/sync-md-to-station.mjs. Written by tools/datamap/stationMd.mjs,
+//      with the sync base by_axis/md/_sync_base.json.
 //   2. templates/by_variable/{json,md}/<variable>.* — the comparative
 //      pivot (owner-ruled 2026-08-03): one file per registry variable
 //      holding ALL archetype variants in taxonomy order (_ORDER.json),
@@ -18,15 +22,23 @@
 //      skips: a template is not a station file and has no md twin). Written by tools/datamap/stationViews.mjs,
 //      called at the end of this file. If the map is not valid, steps
 //      1 to 3 are whole, step 4 writes nothing and the exit code is 1.
-// Views are GENERATED — never hand-edit; edit the by_axis JSON (or
-// request the change) and re-run:
-//   node tools/build-template-twins.mjs
+// Every view but the words of a twin is GENERATED and read-only. The words
+// of a twin are edited in the md and synced:
+//   node tools/sync-md-to-station.mjs     (runs this tool itself)
+// This tool never writes over a word typed in a twin that is not synced yet,
+// nor over a read-only part of a twin changed by hand: before it writes
+// anything it compares every twin with the JSON and the sync base, and if
+// one holds such a change it writes nothing, names each place and ends with
+// exit 1. Run the sync first. --restore writes the held twins from the JSON
+// after copying each whole to Reading/Database/_archive/md_restored/<date>/.
+//   node tools/build-template-twins.mjs [--restore]
 // Spec: REA_05 §1–§3.
 // ===================================================================
 
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { twinTargets, twinOf, compareTwin, readBase, baseEntryOf, baseText, BASE_FILE, firstWords, SYNC_CMD } from './datamap/stationMd.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const STATION = path.resolve(__dirname, '../../Reading/Database/templates');
@@ -35,7 +47,7 @@ const MD_DIR = path.join(STATION, 'by_axis', 'md');
 const VAR_JSON_DIR = path.join(STATION, 'by_variable', 'json');
 const VAR_MD_DIR = path.join(STATION, 'by_variable', 'md');
 
-const GENERATED_BANNER = '> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.';
+const VIEW_BANNER = `> **A read-only view.** This page shows one variable across its archetypes. Each word is edited in the md twin of its archetype (the column "Edit in", or the line under each archetype), then synced with \`${SYNC_CMD}\` in \`Elementum_App\`. An edit made on this page is not synced, and the next run writes over it. How to: [templates/README.md](../../README.md).`;
 
 const esc = (s) => String(s).replace(/\|/g, '\\|').replace(/\n/g, ' ');
 const cell = (v) => {
@@ -55,92 +67,65 @@ const flat = (obj, prefix = '') => Object.entries(obj).flatMap(([k, v]) => {
 });
 
 // ── 1 · axis md twins ──────────────────────────────────────────────
-// The twin of one station JSON file. `axis` is the name of the folder that holds it.
-function twinOf(t, axis) {
-    const L = [];
-    L.push(`# ${t.key || t.$archetype}${t.canonical_name ? ` — ${t.canonical_name}` : ''}  ·  ${axis} archetype`);
-    L.push('');
-    L.push(GENERATED_BANNER);
-    L.push('>');
-    L.push(`> ${esc(t.candidate_note || '')}`);
-    L.push('');
-    L.push('| | |');
-    L.push('|---|---|');
-    L.push(`| **axis** | ${esc(t.axis)} |`);
-    L.push(`| **key** | ${esc(t.key ?? '')} |`);
-    if (t.canonical_name) L.push(`| **canonical name** | ${esc(t.canonical_name)} |`);
-    L.push(`| **construct** | ${esc(t.construct)} |`);
-    if (t.status_note) L.push(`| **status** | ${esc(t.status_note)} |`);
-    if (t.budget) L.push(`| **budget** | ${esc(t.budget)} |`);
-    if (t.sources?.length) L.push(`| **sources** | ${esc(t.sources.join(' · '))} |`);
-    L.push('');
-    const { __ore, ...vars } = t.candidates || {};
-    if (Object.keys(vars).length) {
-      L.push('## Candidate variables');
-      L.push('');
-      L.push('| Variable | Value |');
-      L.push('|---|---|');
-      for (const [k, v] of flat(vars)) L.push(`| \`${esc(k)}\` | ${cell(v) ?? esc(JSON.stringify(v))} |`);
-      L.push('');
-    } else if (!__ore) {
-      L.push('*(no candidates — empty placeholder; construct TBD)*');
-      L.push('');
-    }
-    if (__ore) {
-      L.push('## Ore (legacy corpus — mining material, fate pending rulings)');
-      L.push('');
-      if (__ore.note) { L.push(`*${esc(__ore.note)}*`); L.push(''); }
-      L.push('| Field | Value |');
-      L.push('|---|---|');
-      const { note, ...oreFields } = __ore;
-      for (const [k, v] of flat(oreFields)) L.push(`| \`${esc(k)}\` | ${cell(v) ?? esc(JSON.stringify(v))} |`);
-      L.push('');
-    }
-    // B27 (owner Q32): the empty marked slots, one for each unit the map counts that the station does not hold yet.
-    // Outside candidates, so no generator and no content file reads them. Shown here so a writer sees what waits.
-    const toWrite = t.__to_write;
-    if (toWrite && Array.isArray(toWrite.slots) && toWrite.slots.length) {
-      const open = toWrite.slots.filter((x) => x.state === 'empty').length;
-      L.push(`## To write (${open} empty marked ${open === 1 ? 'slot' : 'slots'}${toWrite.slots.length > open ? `, ${toWrite.slots.length - open} marked unreachable` : ''}, never shown to a reader)`);
-      L.push('');
-      if (toWrite.note) { L.push(esc(toWrite.note)); L.push(''); }
-      L.push('| Slot | Variable | Member | State | Value | Why |');
-      L.push('|---|---|---|---|---|---|');
-      for (const x of toWrite.slots) L.push(`| \`${esc(x.slot)}\` | ${esc(x.variable ?? '')} | ${esc([x.year_sign, x.member].filter(Boolean).join(' '))} | ${esc(x.state ?? '')} | ${cell(x.value) ?? esc(JSON.stringify(x.value))} | ${esc(x.why ?? '')} |`);
-      L.push('');
-    }
-    return L.join('\n');
+// Every twin is compared with its JSON and the sync base before anything is written (stationMd.mjs, compareTwin).
+const RESTORE = process.argv.includes('--restore');
+const base = readBase();
+const plans = twinTargets().map((x) => {
+  const t = JSON.parse(fs.readFileSync(x.json, 'utf8'));
+  const tw = twinOf(t, x.axis, x.rel);
+  const cur = fs.existsSync(x.md) ? fs.readFileSync(x.md, 'utf8') : null;
+  let hold = null;
+  // With no base (the first run after B30, or the base lost) a read-only part cannot be judged, and a twin in the old
+  // layout has no words table: nothing is held. A words table whose word differs from the JSON is still held.
+  if (cur !== null) {
+    const c = compareTwin(cur, tw, base ? base.twins[x.rel] : undefined);
+    const words = c.rows.filter((r) => r.state === 'md edit' || r.state === 'clash' || r.state === 'no word');
+    if (c.readOnly || words.length) hold = { readOnly: c.readOnly, words };
+  }
+  return { ...x, tw, cur, hold };
+});
+const held = plans.filter((p) => p.hold);
+if (held.length) {
+  const say = RESTORE ? console.log : console.error;
+  say(`${RESTORE ? '!' : '✗'} ${held.length} md ${held.length === 1 ? 'twin holds' : 'twins hold'} a change made by hand that is not in the JSON:`);
+  for (const p of held) {
+    say(`    by_axis/md/${p.rel}`);
+    for (const w of p.hold.words.slice(0, 8)) say(`      line ${w.line}, ${w.key}: the md has "${firstWords(w.md)}"${w.json === undefined ? ', and the JSON holds no word there' : `, the JSON has "${firstWords(w.json)}"`}`);
+    if (p.hold.words.length > 8) say(`      and ${p.hold.words.length - 8} more words`);
+    for (const l of (p.hold.readOnly || []).slice(0, 8)) say(`      line ${l.line}, a read-only part: ${firstWords(l.text, 100)}`);
+    if ((p.hold.readOnly || []).length > 8) say(`      and ${p.hold.readOnly.length - 8} more lines`);
+  }
+  if (!RESTORE) {
+    if (!base) console.error(`  The sync base (${path.relative(path.resolve(STATION, '../../..'), BASE_FILE)}) is missing or not readable, so a word that differs from the JSON cannot be told to be an md edit or a JSON edit. Look at each word above: sync it by hand into the JSON, or run this tool with --restore.`);
+    console.error(`  Nothing was written. A word typed in a twin goes into the JSON through the sync: run ${SYNC_CMD} (it runs this tool after). A read-only part changed by hand is never written over: put it back as it was, or run this tool with --restore, which keeps a copy of each held twin under Reading/Database/_archive/md_restored/ and then writes it from the JSON.`);
+    process.exit(1);
+  }
+  const day = new Date().toISOString().slice(0, 10);
+  for (const p of held) {
+    let dst = path.resolve(STATION, '..', '_archive', 'md_restored', day, p.rel);
+    for (let i = 2; fs.existsSync(dst); i++) dst = path.resolve(STATION, '..', '_archive', 'md_restored', day, p.rel.replace(/\.md$/, ` (${i}).md`));
+    fs.mkdirSync(path.dirname(dst), { recursive: true });
+    fs.writeFileSync(dst, p.cur, 'utf8');
+    console.log(`  kept a copy of by_axis/md/${p.rel} at ${path.relative(path.resolve(STATION, '../../..'), dst)}`);
+  }
 }
 fs.rmSync(MD_DIR, { recursive: true, force: true });
 let n = 0;
+const baseTwins = {};
+for (const p of plans) {
+  fs.mkdirSync(path.dirname(p.md), { recursive: true });
+  fs.writeFileSync(p.md, p.tw.text, 'utf8');
+  baseTwins[p.rel] = baseEntryOf(p.tw);
+  n++;
+}
+// the card of each folder (README.md) is copied as before; the map's views of step 4 write the rest
 for (const axis of fs.readdirSync(JSON_DIR)) {
   const src = path.join(JSON_DIR, axis);
-  if (!fs.statSync(src).isDirectory()) continue;
-  const dst = path.join(MD_DIR, axis);
-  fs.mkdirSync(dst, { recursive: true });
-  for (const f of fs.readdirSync(src)) {
-    if (f === 'README.md') { fs.copyFileSync(path.join(src, f), path.join(dst, f)); continue; }
-    // a placeholder template of the data variable map is not a station file: it has no twin (tools/datamap/templates.mjs)
-    if (!f.endsWith('.json') || f.endsWith('.template.json')) continue;
-    fs.writeFileSync(path.join(dst, f.replace('.json', '.md')), twinOf(JSON.parse(fs.readFileSync(path.join(src, f), 'utf8')), axis), 'utf8');
-    n++;
-  }
+  if (!fs.statSync(src).isDirectory() || !fs.existsSync(path.join(src, 'README.md'))) continue;
+  fs.mkdirSync(path.join(MD_DIR, axis), { recursive: true });
+  fs.copyFileSync(path.join(src, 'README.md'), path.join(MD_DIR, axis, 'README.md'));
 }
-// A station file that lives beside its card in a 00_ folder (owner Q34, 7 December 2026: 00_NAMED/<AXIS>/,
-// 00_NEW_AXES/<tier>/<AXIS>/) gets its twin at the same place under by_axis/md. The cards (README.md, written by
-// the map's views in step 4) and the placeholder templates are left alone.
-const walk00 = (rel) => {
-  for (const e of fs.readdirSync(path.join(JSON_DIR, rel), { withFileTypes: true }).sort((a, b) => (a.name < b.name ? -1 : 1))) {
-    const child = `${rel}/${e.name}`;
-    if (e.isDirectory()) { walk00(child); continue; }
-    if (rel.split('/').length < 2 || !e.name.endsWith('.json') || e.name.endsWith('.template.json')) continue;
-    const dst = path.join(MD_DIR, rel);
-    fs.mkdirSync(dst, { recursive: true });
-    fs.writeFileSync(path.join(dst, e.name.replace(/\.json$/, '.md')), twinOf(JSON.parse(fs.readFileSync(path.join(JSON_DIR, child), 'utf8')), path.basename(rel)), 'utf8');
-    n++;
-  }
-};
-for (const d of fs.readdirSync(JSON_DIR)) if (d.startsWith('00_') && fs.statSync(path.join(JSON_DIR, d)).isDirectory()) walk00(d);
+fs.writeFileSync(BASE_FILE, baseText(baseTwins), 'utf8');
 
 // ── 2 · by_variable pivot (comparative view) ───────────────────────
 // _ORDER.json (written by the seeder) fixes the taxonomy order of the
@@ -168,7 +153,9 @@ fs.rmSync(VAR_MD_DIR, { recursive: true, force: true });
 fs.mkdirSync(VAR_JSON_DIR, { recursive: true });
 fs.mkdirSync(VAR_MD_DIR, { recursive: true });
 
-const PIVOT_NOTE = 'GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.';
+const PIVOT_NOTE = 'GENERATED comparative pivot of the by_axis station: registry fields only, with __ore and TEMPLATED left out. The words live in by_axis/json and are edited in the md twins of by_axis/md, then synced with node tools/sync-md-to-station.mjs.';
+// the link from a pivot row to the twin where its words are edited
+const editIn = (axis, id) => `[\`${axis}/${id}.md\`](../../by_axis/md/${encodeURI(`${axis}/${id}.md`)})`;
 let m = 0;
 for (const [varName, p] of Object.entries(pivot)) {
   fs.writeFileSync(path.join(VAR_JSON_DIR, `${varName}.json`),
@@ -178,7 +165,7 @@ for (const [varName, p] of Object.entries(pivot)) {
   const axesNames = Object.keys(p.axes);
   L.push(`# \`${varName}\`  ·  by-variable comparison`);
   L.push('');
-  L.push(GENERATED_BANNER);
+  L.push(VIEW_BANNER);
   L.push('>');
   L.push(`> ${PIVOT_NOTE}`);
   L.push('');
@@ -188,13 +175,15 @@ for (const [varName, p] of Object.entries(pivot)) {
     L.push('');
     const simple = variants.every((v) => cell(v.value) !== null);
     if (simple) {
-      L.push('| Archetype | Key | Value |');
-      L.push('|---|---|---|');
-      for (const v of variants) L.push(`| **${esc(v.canonical_name || v.id)}** | ${esc(v.key ?? v.id)} | ${cell(v.value)} |`);
+      L.push('| Archetype | Key | Value | Edit in |');
+      L.push('|---|---|---|---|');
+      for (const v of variants) L.push(`| **${esc(v.canonical_name || v.id)}** | ${esc(v.key ?? v.id)} | ${cell(v.value)} | ${editIn(axis, v.id)} |`);
       L.push('');
     } else {
       for (const v of variants) {
         L.push(`### ${esc(v.canonical_name || v.id)} · ${esc(v.key ?? v.id)}`);
+        L.push('');
+        L.push(`Edit in ${editIn(axis, v.id)}.`);
         L.push('');
         L.push('| Field | Value |');
         L.push('|---|---|');

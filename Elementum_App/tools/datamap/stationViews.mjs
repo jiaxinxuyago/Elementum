@@ -495,7 +495,7 @@ function recordFile(v, c, st) {
       if (Array.isArray(axis.members)) L.push(`Members: ${axis.members.map((m) => tick(m)).join(', ')}.`, '')
       else L.push(`The map holds the rule of this class and no list: ${esc(axis.members_rule || '')}.${axis.members_sample && axis.members_sample.length ? ` Samples: ${axis.members_sample.map((m) => tick(m)).join(', ')}.` : ''}`, '')
       if (station) {
-        L.push(`### Station rows (${num(station.rows.length)})`, '', `The rows of this family in ${tick(`TEMPLATED/${station.file}.json`)}, by station key. The station file stays the place to edit them.`, '')
+        L.push(`### Station rows (${num(station.rows.length)})`, '', `The rows of this family in ${tick(`TEMPLATED/${station.file}.json`)}, by station key. This page is a read-only view: the rows are edited in the md twin of that file, [${tick(`TEMPLATED/${station.file}.md`)}](../../by_axis/md/TEMPLATED/${encodeURI(station.file)}.md), and synced with ${tick('node tools/sync-md-to-station.mjs')} (owner Q37).`, '')
         if (station.rows.length) L.push(...table(['Station key', 'Text'], station.rows.map((r) => [tick(r.key), esc(r.text)])), '')
       } else if (v.status === 'planned') L.push(`Nothing is written yet. All ${num(v.units)} units are to be written.`, '')
       else if (v.type === 'metric') L.push('The engine computes it for each member. Nothing is written.', '')
