@@ -111,4 +111,20 @@ fresh q5
 python3 $SC/setcell.py $M/STEM/jia.md manifesto 'X' >/dev/null; rm $M/_sync_base.json
 sync > "$S/q5.log" 2>&1; ok "sync exits 1 and says to run the twin tool once" '[ $? -eq 1 ] && grep -q "is missing" "$S/q5.log" && [ -z "$(git status --porcelain $J)" ]'
 
+(cd Elementum_App && node tools/build-template-twins.mjs) > "$S/q5-twin.log" 2>&1
+ok "with no sync base the twin tool still holds a words table whose word differs from the JSON" '[ $? -eq 1 ] && grep -q "manifesto: the md has \"X\"" "$S/q5-twin.log" && grep -q "sync base" "$S/q5-twin.log"'
+
+echo "== P6 an md edit and a JSON edit of two other words of the same twin both stand"
+fresh q6
+python3 $SC/setcell.py $M/STEM/xin.md manifesto 'Precise, polished, exacting · the owner edit in the md.' >/dev/null
+python3 - <<'PY'
+import json
+p='Reading/Database/templates/by_axis/json/STEM/xin.json'; s=open(p,encoding='utf-8').read(); old=json.loads(s)['candidates']['inscription']
+s=s.replace(json.dumps(old,ensure_ascii=False)[1:-1],'An agent edit in the JSON.',1); open(p,'w',encoding='utf-8').write(s)
+PY
+sync > "$S/q6.log" 2>&1; ok "sync exits 0" "[ $? -eq 0 ]"
+ok "the md edit is in the JSON and the JSON edit is in the md" '[ "$(jget $J/STEM/xin.json "[\"candidates\",\"manifesto\"]")" == "Precise, polished, exacting · the owner edit in the md." ] && grep -q "| \`inscription\` | An agent edit in the JSON. |" $M/STEM/xin.md'
+ok "only the md edit went to __ore (the JSON edit is not an md edit)" '[ "$(jget $J/STEM/xin.json "[\"candidates\",\"__ore\",\"retired_$(date -u +%F)_md_edit\"]")" == "{\"manifesto\":\"Precise, polished, exacting · You are the Metal that refines until nothing extra remains.\"}" ]'
+ok "every check passes" '(cd Elementum_App && node tools/sync-md-to-station.mjs --check >/dev/null && node tools/build-reading-content.mjs --check >/dev/null)'
+
 echo "== $pass passed, $fail failed"

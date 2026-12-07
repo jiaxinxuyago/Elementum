@@ -40,7 +40,7 @@ A read-only part changed by hand: the md's skeleton hash is not the base's (and 
 
 1. Reads every twin and the base. For every station file whose twin holds an md edit, sets the new word at its key in place (key order unchanged) and writes the file back in its own layout (its indent, 1 or 2 spaces, and the final newline: checked byte for byte on all 259 today).
 2. The old word is kept, by the repo's convention: `candidates.__ore.retired_<date>_md_edit[<key>]`, a `$provenance` row `{ date, field, ruling, md, older_words_to }`, and one row in `datamap/obsolete.json` of status `retired_ore` for the set of each folder (`ore.<FOLDER>.retired_<date>_md_edit.in_candidates`), counted again on every sync that day. A key retired twice the same day keeps both old words (`<key> #2`).
-3. Clashes and refused edits are listed with the file, the key or line, and the words on each side. Nothing is written for them. The other edits are written.
+3. Clashes and refused edits are listed with the file, the key or line, and the words on each side. Nothing is written for them. The other edits are written. The owner settles a clash with `--keep md <twin> <key>` (the md word into the JSON, the JSON word to `__ore`) or `--keep json <twin> <key>` (the JSON word back into the md, the md word printed).
 4. Then it runs the four map steps when a station or the map changed (map tool, twin tool, map tool, map `--check`), else the twin tool alone, and then the content tool. If a twin still holds an unsynced word, the twin tool stops and the sync ends with exit 1.
 5. `--dry` lists what it would write and writes nothing. `--check` writes nothing and fails (exit 1) when: an editable md word is not its JSON word (fix: run the sync), a twin is not what the twin tool writes from its JSON (fix: run the sync, or the twin tool for a JSON edit), or the base is not the base of the station (fix: run the twin tool). It goes into `npm run check` after the content check.
 
@@ -49,7 +49,7 @@ A read-only part changed by hand: the md's skeleton hash is not the base's (and 
 - The banner of a twin says what is editable and how to sync. The banner of a by_variable page says it is a read-only view and where each word is edited. The heading "Ore (legacy corpus ...)" becomes "Ore (retired words, read-only)".
 - Before it deletes and writes anything, it reads every twin against the base. A twin with an unsynced editable word, or a twin with a read-only part changed by hand, stops the whole run: it writes nothing, names each place with its first words, says to run the sync first (or, for a read-only part, what to do), and ends with exit 1. The same rule as the template tool for typed words.
 - `--restore` is the one way past a hold when the typed text is not wanted: each held file is first copied whole to `Reading/Database/_archive/md_restored/<date>/<its path>`, so nothing is lost, and then written again from the JSON.
-- With no base on disk (the first run after this change), nothing is held: every file on disk was written by the old tool.
+- With no base on disk (the first run after this change, or the base lost), a read-only part cannot be judged and a twin in the old layout has no words table, so neither holds. A words table whose word differs from the JSON still holds, since the tool cannot tell whose edit it is.
 
 ## 6. Out of scope, said plainly
 
