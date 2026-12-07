@@ -43,3 +43,4 @@ One row a member.
 | `earth` | worked out from the chart, never written |
 | `metal` | worked out from the chart, never written |
 | `water` | worked out from the chart, never written |
+<!-- view seal f60aad04dac1 77ace3b08814e3b05da0e3b02cb2e3b08c834199d0e7f35d66ba1b5316f50ad3574d2787c54e4c78b4ca3c7f62bcf21fe3b0ecafe3b007d7e3b0b74f5c953b64910ce3b04320e3b0e3dae3b0479c4199daf5e40f928d81e8ffc8e3b0 -->

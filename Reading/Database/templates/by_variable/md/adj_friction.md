@@ -37,3 +37,4 @@ Note: reader_exists_not_drawn: journeyData.js:450 reads it only where a cell of 
 | **The Magistrate** | 正官 | Conforming · Over-dutiful · Unbending | [`GOD/zhengguan.md`](../../by_axis/md/GOD/zhengguan.md) |
 | **The Alchemist** | 偏印 | Aloof · Overthinking · Shut-off | [`GOD/pianyin.md`](../../by_axis/md/GOD/pianyin.md) |
 | **The Sage** | 正印 | Passive · Over-protected · Inert | [`GOD/zhengyin.md`](../../by_axis/md/GOD/zhengyin.md) |
+<!-- view seal cdeeca9631cb 2ae5e3b0221f62b61c0ae3b0d05d2cb2e3b0bb75e3b05da0e3b050fc18243d43e3b056f1e3b083f7e3b0eb94e3b0c2e5e3b0ef79e3b0dada4da121ab65818f6c9d3ba462c189ce3669a1e2d71624e3b0 -->

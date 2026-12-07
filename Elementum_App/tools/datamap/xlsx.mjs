@@ -17,7 +17,7 @@
 
 import crypto from 'node:crypto'
 import ExcelJS from 'exceljs'
-import { TYPES, AREAS, OBSOLETE_STATUS, NEW_AXIS_TIERS, FLAGS, FLAG_UNIT_RULE, shownAs, displayRow, dueOfSign } from './load.mjs'
+import { TYPES, AREAS, OBSOLETE_STATUS, NEW_AXIS_TIERS, FLAGS, FLAG_UNIT_RULE, shownAs, displayRow, dueLeftOf } from './load.mjs'
 import { waitsLine } from './docs.mjs'
 
 export const XLSX_PATH = 'Reading/Database/REA_03_generation_schema.xlsx'
@@ -158,7 +158,7 @@ export function sheets(map) {
     const rows = variables.map((v) => {
       const written = v.type !== 'metric' && v.type !== 'derived'
       const pg = uniq((fieldsByVar[v.id] || []).map((r) => r.page))
-      return [v.id, v.name, v.type, display(v.axis), v.axis === 'NONE' ? '' : v.count, shownAs(v, map), v.forms, v.form_axis ? display(v.form_axis) : '', v.alternates, v.units, written ? v.written : '', written && !v.per ? v.units - v.written : '', v.to_write ?? '', yes(v.per), (v.per_signs_written || []).join(', '), v.per_next_sign || '', dueOfSign(v) || '', v.status, v.source.kind, v.source.path || '', cut(Array.isArray(v.source.key) ? v.source.key.join(', ') : v.source.key || ''), (v.source.also || []).join('. '), pg.length, pg.join(', '), v.flags.join(', '), outcomes(v), v.waits_behind || '', v.surface || '', v.ruling || '', cut(v.to_write_note || ''), cut(v.notes || '')]
+      return [v.id, v.name, v.type, display(v.axis), v.axis === 'NONE' ? '' : v.count, shownAs(v, map), v.forms, v.form_axis ? display(v.form_axis) : '', v.alternates, v.units, written ? v.written : '', written && !v.per ? v.units - v.written : '', v.to_write ?? '', yes(v.per), (v.per_signs_written || []).join(', '), v.per_next_sign || '', dueLeftOf(v) || '', v.status, v.source.kind, v.source.path || '', cut(Array.isArray(v.source.key) ? v.source.key.join(', ') : v.source.key || ''), (v.source.also || []).join('. '), pg.length, pg.join(', '), v.flags.join(', '), outcomes(v), v.waits_behind || '', v.surface || '', v.ruling || '', cut(v.to_write_note || ''), cut(v.notes || '')]
     })
     list.push({
       name: 'Variables',
@@ -259,7 +259,7 @@ export function sheets(map) {
     }
     for (const v of variables.filter((x) => x.status === 'planned')) add('Planned and not written', v.id, v.units - v.written, `${v.ruling || ''} · ${shownAs(v, map)}`)
     for (const v of variables.filter((x) => x.status === 'partial')) add('Partial', v.id, v.written, `${waitsLine(v)} · ${shownAs(v, map)}`)
-    for (const v of variables.filter((x) => x.per)) add('Written again each year sign', v.id, v.units, `units a sign · written ${v.written} over ${(v.per_signs_written || []).join(', ')}${v.per_next_sign ? ` · due next ${v.per_next_sign}, ${dueOfSign(v)} to write` : ''}`)
+    for (const v of variables.filter((x) => x.per)) add('Written again each year sign', v.id, v.units, `units a sign · written ${v.written} over ${(v.per_signs_written || []).join(', ')}${v.per_next_sign ? ` · due next ${v.per_next_sign}, ${dueLeftOf(v)} to write` : ''}`)
     add('Pages', 'all', t.pages, `${t.pages_from_code} read from code and not walked`)
     for (const a of AREAS) if (t.pages_by_area[a]) add('Pages by area', AREA_NAME[a], t.pages_by_area[a], `${pages.filter((p) => p.area === a).reduce((n, p) => n + p.fields.length, 0)} fields`)
     for (const [k, n] of Object.entries(t.pages_by_kind)) add('Pages by kind', k, n)

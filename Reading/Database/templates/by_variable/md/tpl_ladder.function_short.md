@@ -40,3 +40,4 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_ladder.j
 | `expression` | written |   | `function_short.Expression` | How you put yourself out: speaking, making, showing what you feel. |
 | `action` | written |   | `function_short.Action` | What you go after: work, money, results. |
 | `order` | written |   | `function_short.Order` | The rules, deadlines and people you answer to. |
+<!-- view seal 005e9dc16790 e250e3b08814e3b05da0e3b02cb2e3b08c8341993ce858c2e230fe6c245e0ad3574d500faaf58d4d4c78c2453c7f3dfde3b0ecafe3b007d7e3b030f3e3b073e6e3b01d93e3b0735c12af90482971ded81ce8439de3b0 -->

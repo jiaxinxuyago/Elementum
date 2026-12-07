@@ -39,3 +39,4 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_almanac.
 |---|---|---|---|---|
 | `return` 伏吟, the day pillar returns | written |   | `TEMPLATED tpl_almanac · pillar.return` | Today repeats the day you were born on in a sixty-day cycle, which happens six times a year. You take a second look at what you began two months back. |
 | `turned` 反吟, the day pillar turned over | written |   | `TEMPLATED tpl_almanac · pillar.turned` | Today mirrors the day you were born on, turned against it. Something settled at home gets questioned, while you are the one who answers for it. |
+<!-- view seal 37f2f6b537f5 988ce3b08814e3b05da0e3b02cb2e3b08c8341999be20daf5934ca7582960ad3574dbecd7e008d4d4c7871fa3c7f9efdc985e3b0ecafe3b007d7e3b0b39d851ee3b06ac4e3b0d360e3b0735c12afb18b79e7e3b0 -->

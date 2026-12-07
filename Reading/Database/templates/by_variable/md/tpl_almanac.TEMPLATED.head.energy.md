@@ -61,3 +61,4 @@ The rows of this family in `TEMPLATED/tpl_almanac.json`, by station key. This pa
 | `TEMPLATED tpl_almanac · head.energy.order.even` | {el} keeps you on time |
 | `TEMPLATED tpl_almanac · head.energy.order.grow` | {el} sharpens you |
 | `TEMPLATED tpl_almanac · head.energy.order.release` | {el} presses on you |
+<!-- view seal 247d9d21ff5d 9113e3b08814e3b05da0e3b02cb2e3b08c834199d96cc65e593498932f960ad3574d7c34de078d4d4c78f6583c7fe05c0d05e3b0ecafe3b007d7e3b0dd25ca6cf1345887187cb366ac87e3b0544ee3b0fd3fe3b0c721e3b0bf84e3b0bd2c41993fe548acb8ce765e5b805c438066643a45010b79e3ee91d58876750009d0e3b0 -->

@@ -44,3 +44,4 @@ The rows of this family in `TEMPLATED/tpl_depth.json`, by station key. This page
 | `TEMPLATED tpl_depth · year_bond.clash.month` | You leave a role or a team you have outgrown this year, by your own choice or by theirs. |
 | `TEMPLATED tpl_depth · year_bond.frame.day` | You make a decision about home or love this year that you have been circling for a while. |
 | `TEMPLATED tpl_depth · year_bond.frame.month` | You gather people and momentum around one idea at work this year, and it carries further than you planned. |
+<!-- view seal 0f222ea03f93 0abce3b08814e3b05da0e3b02cb2e3b08c83419999fabd1c593434489ad70ad3574d8a32c1768d4d2a5435763c7f73e10c24e3b0ecafe3b0db9ae3b076bae3b049fce3b02123e3b0d001e3b0bd2c41997e9076636783146b161bf44ee3b0 -->

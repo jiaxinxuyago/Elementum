@@ -51,3 +51,4 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_ladder.j
 | `order_low` | written |   | `notice.Order.low` | a deadline you set yourself slips, while one from someone else holds. |
 | `order_mid` | written |   | `notice.Order.mid` | you keep your word, and you expect others to keep theirs. |
 | `order_high` | written |   | `notice.Order.high` | you check a rule twice before you bend it. |
+<!-- view seal c8409bf933ae 1862e3b08814e3b05da0e3b02cb2e3b08c834199d02c160959349411ba340ad3574d75faad468d4d4c780ee33c7f7c17e3b0ecafe3b007d7e3b07c76277fe3b06aa1e3b01d93e3b0735c12afc4eae1f125e013bdd3202526bf7f0eb208d9711a1604c0c4c481fbbf193fe3b0 -->

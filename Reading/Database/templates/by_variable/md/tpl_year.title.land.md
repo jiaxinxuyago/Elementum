@@ -39,3 +39,4 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_year.jso
 | `month` Month Gate · The Rising Chapter | written |   | `title.land.month` | Where it lands at work |
 | `day` Day Gate · The Home Chapter | written |   | `title.land.day` | At home |
 | `hour` Hour Gate · The Late Chapter | written |   | `title.land.hour` | The ones who come after you |
+<!-- view seal 4f4f91c814f2 a077e3b08814e3b05da0e3b02cb2e3b08c83419957c1753de23054bcc1dc0ad3574d874d175f8d4d4c783fd73c7f62bce3b0ecafe3b007d7e3b048cde3b06472e3b092d7e3b0735c12af0e0c6da64cfac97fe3b0 -->

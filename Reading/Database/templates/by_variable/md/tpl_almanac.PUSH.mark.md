@@ -40,3 +40,4 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_almanac.
 | `birthday` | written |   | `PUSH · mark.birthday` | Your birthday opens a new year today. Read your year. |
 | `gate` | written |   | `PUSH · mark.gate` | A different season of your life begins this year. Read your year. |
 | `decade` | written |   | `PUSH · mark.decade` | The next ten years of your life take shape this year. Read your year. |
+<!-- view seal 3eab409e5788 b571e3b08814e3b05da0e3b02cb2e3b08c8341999888f48dad55bb0d4d8f0ad3574d500faaf58d4d4c782621c46f3c7f842d3325e3b0ecafe3b0d6a6e3b0d69ce3b0d360e3b0735c12af46861dfa1f0227dd343ee3b0 -->

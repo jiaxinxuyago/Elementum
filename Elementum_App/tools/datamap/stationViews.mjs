@@ -40,7 +40,8 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
-import { dueOfSign, notDueOf, signsDueWords } from './load.mjs'
+import { dueLeftOf, dueOfSign, notDueOf, signsDueWords } from './load.mjs'
+import { sealView, unsealView, viewHandEdits, viewEditIn, VIEW_HOLD_HEAD, viewHoldLines, VIEW_WHAT_TO_DO } from './stationMd.mjs'
 import { buildTemplates, explainTemplate, folderOfAxis, HOLD_HEAD, holdLines, isTemplateFile, readStray, NAMED_DIR, NEW_AXES_DIR, NO_AXIS_DIR, PARKED_CURE, slug, TEMPLATE_SUFFIX, TIER_DIR, WHAT_TO_DO } from './templates.mjs'
 
 export { NEW_AXES_DIR, TIER_DIR, slug }
@@ -361,7 +362,7 @@ const writtenCell = (v) => (v.type === 'metric' ? 'computed' : v.type === 'deriv
 const YEAR_AXES = ['JIAZI', 'WORLD_YEAR'] // the same two as YEAR_AXES in load.mjs
 const missingCell = (v) => {
   const m = missingOf(v)
-  if (v.per) return `one sign a year (${v.per_written} of ${v.per_count} written${v.per_next_sign ? `. ${v.per_next_sign} is due next: ${num(dueOfSign(v))} to write` : ''})`
+  if (v.per) return `one sign a year (${v.per_written} of ${v.per_count} written${v.per_next_sign ? `. ${v.per_next_sign} is due next: ${num(dueLeftOf(v))} to write` : ''})`
   if (m !== null && m > 0 && YEAR_AXES.includes(v.axis)) {
     const aYear = v.forms * v.alternates
     return `${num(aYear)} due each year (${plural(Math.round(v.written / aYear), 'year', 'years')} written)`
@@ -427,7 +428,7 @@ function recordTable(v, c) {
   const ax = c.AX[v.axis]
   if (ax && v.axis !== 'NONE') rows.push(['Axis', `${tick(ax.id)}: ${esc(ax.name)} (${ax.kind})`])
   if (v.to_write) rows.push(['To write', `${num(v.to_write)} of ${num(v.count)} members. ${esc(v.to_write_note || '')}`])
-  if (v.per) rows.push(['Each year sign', `Written again for each sign of ${tick(v.per)} × ${v.per_count}. Signs written: ${(v.per_signs_written || []).join(', ') || 'none'} (${v.per_written}). ${esc(v.per_due_next || '')}${v.per_next_sign ? ` The next sign due is ${v.per_next_sign}: ${num(dueOfSign(v))} to write, each with an empty slot in the placeholder template.` : ''}`])
+  if (v.per) rows.push(['Each year sign', `Written again for each sign of ${tick(v.per)} × ${v.per_count}. Signs written: ${(v.per_signs_written || []).join(', ') || 'none'} (${v.per_written}). ${esc(v.per_due_next || '')}${v.per_next_sign ? ` The next sign due is ${v.per_next_sign}: ${num(dueLeftOf(v))} to write, each with an empty slot in the placeholder template.` : ''}`])
   rows.push(['Forms', `${v.forms}${v.form_axis ? ` (${tick(v.form_axis)})` : ''}`])
   rows.push(['Alternates', String(v.alternates)])
   rows.push(['Units', `${num(v.units)}${v.per ? ' for one year sign' : ''}${v.units_reason ? `. ${esc(v.units_reason)}` : ''}`])
@@ -929,7 +930,7 @@ function templateSections(c, live) {
   const chartMissing = sum(written.filter((v) => !v.per && !YEAR_AXES.includes(v.axis) && v.status !== 'dormant'), (v) => v.units - v.written)
   const yearMissing = sum(yearKeyed, (v) => v.units - v.written - notDueOf(v))
   const dueVars = vars.filter((v) => dueOfSign(v) > 0)
-  const signDue = sum(dueVars, dueOfSign)
+  const signDue = sum(dueVars, dueLeftOf)
   const mapToWrite = mapMissing + signDue
   const metrics = vars.filter((v) => v.type === 'metric')
   const derived = vars.filter((v) => v.type === 'derived')
@@ -937,7 +938,7 @@ function templateSections(c, live) {
     const v = c.VAR[f.variable]
     if (v.type === 'metric' || v.type === 'derived') return null
     const wantP = v.written + (v.written_unreachable || 0)
-    const wantE = v.per ? dueOfSign(v) : v.units - v.written - notDueOf(v)
+    const wantE = v.per ? dueLeftOf(v) : v.units - v.written - notDueOf(v)
     if (f.counts.pointer === wantP && f.counts.to_write === wantE) return null
     const cells = v.count * v.forms * v.alternates
     const why = f.counts.pointer !== wantP && v.source.kind !== 'station'
@@ -1070,10 +1071,20 @@ export function outputs(map, opts = {}) {
       const block = pivotBlock(key, Object.keys(json.axes), c)
       const md = path.join(root, VAR_DIR, 'md', `${key}.md`)
       out.push({ path: `${VAR_DIR}/json/${name}`, content: withBlockJson(text, PIVOT_JSON_BLOCK ? block.json : null), kind: 'pivot', station: true })
-      if (fs.existsSync(md)) out.push({ path: `${VAR_DIR}/md/${key}.md`, content: withBlockMd(fs.readFileSync(md, 'utf8'), block.md), kind: 'pivot', station: true })
+      if (fs.existsSync(md)) out.push({ path: `${VAR_DIR}/md/${key}.md`, content: withBlockMd(unsealView(fs.readFileSync(md, 'utf8')).body, block.md), kind: 'pivot', station: true })
     })
   }
   if (unread.length) console.warn(`! ${unread.length} file${unread.length === 1 ? '' : 's'} that repeat station text were left out, because a station file could not be read (${unread[0]}). Mend the station file and run node tools/build-template-twins.mjs.`)
+  // Each page of by_variable/md carries its seal (stationMd.mjs). A page changed by hand since a tool wrote it is held:
+  // never written over, named with the twins where its words are edited (B30).
+  for (const o of out) {
+    if (!o.path.startsWith(`${VAR_DIR}/md/`) || !o.path.endsWith('.md')) continue
+    o.content = sealView(o.content)
+    const file = path.join(root, o.path)
+    const disk = fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : null
+    const edits = disk === null ? null : viewHandEdits(disk)
+    if (edits) o.hold = { file: o.path, view: true, edits, editIn: viewEditIn(disk), found: edits.map((e) => ({ place: e.line ? `line ${e.line}` : 'the page', words: e.text })) }
+  }
   return out
 }
 
@@ -1209,9 +1220,7 @@ export async function writeStationViews(opts = {}) {
   const loose = list.filter((o) => o.loose && !o.hold)
   if (loose.length) console.log(looseLine(loose.map((o) => o.path)))
   if (held.length) {
-    console.error(`✗ ${HOLD_HEAD(held.length)}`)
-    for (const o of held) for (const line of holdLines(o.hold)) console.error(line)
-    console.error(`  ${WHAT_TO_DO}`)
+    sayHeldViews(held, console.error)
     process.exitCode = 1
   }
   if (heldStrays.length) {
@@ -1220,6 +1229,22 @@ export async function writeStationViews(opts = {}) {
     process.exitCode = 1
   }
   return { files: list.length, changed, pruned, held: held.length + heldStrays.length }
+}
+
+// The held files of a run, said by kind: a template a person typed into, a read-only view changed by hand (B30).
+export function sayHeldViews(held, say, indent = '') {
+  const views = held.filter((o) => o.hold.view)
+  const tpl = held.filter((o) => !o.hold.view)
+  if (tpl.length) {
+    say(`${indent}✗ ${HOLD_HEAD(tpl.length)}`)
+    for (const o of tpl) for (const line of holdLines(o.hold)) say(line)
+    say(`  ${WHAT_TO_DO}`)
+  }
+  if (views.length) {
+    say(`${indent}✗ ${VIEW_HOLD_HEAD(views.length)}`)
+    for (const o of views) for (const line of viewHoldLines(o.hold.file, o.hold.edits, o.hold.editIn)) say(line)
+    say(`  ${VIEW_WHAT_TO_DO}`)
+  }
 }
 
 // The line the tool prints when a run moves a value out of its slot, and the warning while a template holds one.

@@ -36,3 +36,4 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_almanac.
 | Member | State | Form | Station key | Text |
 |---|---|---|---|---|
 | `one` | written |   | `PUSH · turned` | Something settled at home gets questioned today. Read your day. |
+<!-- view seal e761dff2baf2 d96fe3b08814e3b05da0e3b02cb2e3b08c8341991faa88a4ad5576aa6fbc0ad3574dd917ec828d4d4c782621812f3c7f1b0f3325e3b0ecafe3b0d6a6e3b0a927e3b0d360e3b0735c12afb4aee3b0 -->

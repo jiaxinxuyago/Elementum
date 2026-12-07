@@ -45,3 +45,4 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_year.jso
 | `Health` | written |   | `title.domain.Health` | Health |
 | `Mind` | written |   | `title.domain.Mind` | Your mind |
 | `Growth` | written |   | `title.domain.Growth` | Growth |
+<!-- view seal b7f71c5802cf 350de3b08814e3b05da0e3b02cb2e3b08c834199f69443abe230f4d0df3eafad0ad3574dc856eeb48d4d4c7891f43c7fe1d9f1b5e3b0ecafe3b007d7e3b09326e3b0b602e3b092d7e3b0735c12aff5b1e7e108c0270af2107c820baff416e3b0 -->

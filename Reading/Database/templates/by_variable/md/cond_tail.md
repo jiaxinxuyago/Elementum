@@ -24,3 +24,4 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | **Overfueled** | 身强 | more comes in than it burns. | [`CONDITION/overfueled.md`](../../by_axis/md/CONDITION/overfueled.md) |
 | **Balanced** | 中和 | intake and burn hold each other. | [`CONDITION/balanced.md`](../../by_axis/md/CONDITION/balanced.md) |
 | **Underfueled** | 身弱 | it burns more than it takes in. | [`CONDITION/underfueled.md`](../../by_axis/md/CONDITION/underfueled.md) |
+<!-- view seal 06a400af2571 383de3b0221f62b61c0ae3b0d05d2cb2e3b0bb75e3b05da0e3b0c28723ccf217e3b0c2e5e3b06eace3b0dada4da1680cfc44cf62e3b0 -->

@@ -38,3 +38,4 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_stars.js
 |---|---|---|---|---|
 | `one` | written |   | `TEMPLATED tpl_stars · star_void.own` | You feel every other gift and cost in this part of your life run lighter. |
 | `one` | written | `lived` | `TEMPLATED tpl_stars · star_void.own.lived` | You felt the other gifts and costs of those years run lighter as well. |
+<!-- view seal 660aced5f601 de52e3b08814e3b05da0e3b02cb2e3b08c834199fcb2ec34593476aa6fbc7a57574dbecd7e008d4d4c781d013c7f1b0f98eee3b0ecafe3b007d7e3b060e7e3b0a927e3b0d008e3b0735c12af3f20a97ee3b0 -->

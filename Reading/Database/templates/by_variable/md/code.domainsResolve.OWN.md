@@ -45,3 +45,4 @@ One row a member.
 | `Health` | written |
 | `Mind` | written |
 | `Growth` | written |
+<!-- view seal f519e6ca0774 e873e3b08814e3b05da0e3b02cb2e3b08c834199808f6e26e230c3b5df3e0ad3574d083fe6358d4d4c7810f53c7f42e2e3b0ecafe3b007d7e3b0e07e6d56bd0ae3b0b602e3b0e3dae3b0479c41998b5fe02f3763a39af523c17d001445a4e3b0 -->

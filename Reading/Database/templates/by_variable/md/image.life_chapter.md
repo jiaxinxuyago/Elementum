@@ -42,3 +42,4 @@ One row a member.
 | `month` | Month Gate · The Rising Chapter | painted |
 | `day` | Day Gate · The Home Chapter | painted |
 | `hour` | Hour Gate · The Late Chapter | painted |
+<!-- view seal 0848ec04839e d780e3b08814e3b05da0e3b02cb2e3b08c834199c0d8ae0924d454bcc1dc0ad3574d874d175f8d4d4c78b137c2db3c7f62bce3b0ecafe3b007d7e3b0b60a88a5dd1be3b06472e3b0e3dae3b0c62c23cc0ab0353b409dc4a8e3b0 -->

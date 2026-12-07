@@ -46,3 +46,4 @@ One row a member.
 | `effort=How it comes_low` | missing: to be written |
 | `effort=How it comes_mid` | missing: to be written |
 | `effort=How it comes_high` | missing: to be written |
+<!-- view seal 0e4c54d21b81 99f4e3b08814e3b05da0e3b02cb2e3b08c834199273438925934dd8f3e380ad3574de8753b1287fef0a6142494053c7f841385c4e3b0ecafe3b007d7e3b0245de3b0e073e3b0e3dae3b0479c41992a065603b97deda17718c8ff9e0e50b505e1e3b0 -->

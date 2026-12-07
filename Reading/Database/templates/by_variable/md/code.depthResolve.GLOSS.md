@@ -44,3 +44,4 @@ One row a member.
 | `正官` | written |
 | `偏印` | written |
 | `正印` | written |
+<!-- view seal b9e3104aa2d5 d93be3b08814e3b05da0e3b02cb2e3b08c83419983faea09e230770a93540ad3574dd6e0f7888d4dfb4fb71b3c7f3114e48fe3b0ecafe3b0db9ae3b0852ee3b0e3dae3b0479c4199b5830c27d751f408376d2d892f31d2afd0b7349fe3b0 -->

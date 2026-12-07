@@ -47,3 +47,4 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_almanac.
 | `action_release` | written |   | `TEMPLATED tpl_almanac · rule.action.release` | Use your Action to finish one task before you take another. |
 | `order_grow` | written |   | `TEMPLATED tpl_almanac · rule.order.grow` | Use your Order to set one deadline and keep it. |
 | `order_release` | written |   | `TEMPLATED tpl_almanac · rule.order.release` | Use your Order on the rules that matter, and let the rest go. |
+<!-- view seal d3421f52a8fc ff16e3b08814e3b05da0e3b02cb2e3b08c834199b9b606eb5934d324263a0ad3574dd6e0f7888d4d4c783c963c7f62bcca56e3b0ecafe3b007d7e3b0033d8051e3b0d178e3b0d360e3b0735c12af94c3a35cae2ecff448ef6e7fa712e9e079d50452e3b0 -->

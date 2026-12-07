@@ -31,3 +31,4 @@ Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 ## Members
 
 No axis: a free number, date or fact. Nothing is written for it.
+<!-- view seal 3b96cc417e18 8df3e3b08814e3b05da0e3b02cb2e3b08c834199da8c534866ba324f0ad3574d2787c54e4c78baa83c7f62bcf48ee3b0ecafe3b007d7e3b0c69de3b049efe3b01d96e3b0 -->

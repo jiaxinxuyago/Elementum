@@ -37,3 +37,4 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_depth.js
 |---|---|---|---|---|
 | `one` | written | `one` | `TEMPLATED tpl_depth · strongest.one` | {a} alone carries {share} of your chart, and you live mostly through {a_noun}. |
 | `one` | written | `two` | `TEMPLATED tpl_depth · strongest.two` | {a} and {b} carry {share} of your chart, and you live mostly through {a_noun} and {b_noun}. |
+<!-- view seal 5fd0ab870c51 2b0ce3b08814e3b05da0e3b02cb2e3b08c834199ec87a7bdad5576aa6fbc21a3574dbecd7e008d4d4c789a5a3c7f1b0fe3b0ecafe3b007d7e3b058c4e3b0a927e3b06926e3b0735c12afd099cfd6e3b0 -->

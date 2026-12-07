@@ -37,3 +37,4 @@ One row a member.
 | Member | State |
 |---|---|
 | `chart` | computed by the engine, never written |
+<!-- view seal 6a4b7576ce07 9d88e3b08814e3b05da0e3b02cb2e3b08c834199797ea589633dfbf6fe040ad3574dd9178fe04c781244c7643c7f62bce590e3b0ecafe3b007d7e3b0dce3e3b04cf2e3b0e3dae3b0479c4199ec73e3b0 -->

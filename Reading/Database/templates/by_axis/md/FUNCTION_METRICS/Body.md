@@ -36,25 +36,42 @@
 | `bars[2].ends[0]` | Team |
 | `bars[2].ends[1]` | Solo |
 | `bars[2].ask` | whether your strength runs best alone or beside people |
+| `Body.independence.low.grow` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `Body.independence.low.release` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `Body.independence.mid.grow` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `Body.independence.mid.release` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `Body.independence.high.grow` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `Body.independence.high.release` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `Body.competitiveness.low.grow` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `Body.competitiveness.low.release` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `Body.competitiveness.mid.grow` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `Body.competitiveness.mid.release` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `Body.competitiveness.high.grow` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `Body.competitiveness.high.release` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `Body.solo_team.low` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `Body.solo_team.mid` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `Body.solo_team.high` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
 
-## To write (15 empty marked slots, never shown to a reader, read-only here)
+## To write (15 empty marked rows, never shown to a reader)
+
+Read-only list. 0 of these rows can be written now: each is a row marked "to write" in the table above, at the key its line will have. Type the line there and sync. The others wait for a place in the station, and the table says why.
 
 Empty marked slots (owner Q32, 7 December 2026): one row for each unit the data variable map counts that this station file does not hold yet, in the shape of an empty slot of the map's placeholder template. Never shown to a reader: no generator, no content file and no screen reads this area. To write one, put the line in candidates where its variable lives, then take the row away. Year lines carry the sign due next only (owner Q36): the other signs are not due yet, as the map's templates say.
 
-| Slot | Variable | Member | State | Value | Why |
-|---|---|---|---|---|---|
-| `Body.independence.low.grow` | MEASURES.function_line | Body.independence.low.grow | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
-| `Body.independence.low.release` | MEASURES.function_line | Body.independence.low.release | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
-| `Body.independence.mid.grow` | MEASURES.function_line | Body.independence.mid.grow | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
-| `Body.independence.mid.release` | MEASURES.function_line | Body.independence.mid.release | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
-| `Body.independence.high.grow` | MEASURES.function_line | Body.independence.high.grow | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
-| `Body.independence.high.release` | MEASURES.function_line | Body.independence.high.release | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
-| `Body.competitiveness.low.grow` | MEASURES.function_line | Body.competitiveness.low.grow | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
-| `Body.competitiveness.low.release` | MEASURES.function_line | Body.competitiveness.low.release | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
-| `Body.competitiveness.mid.grow` | MEASURES.function_line | Body.competitiveness.mid.grow | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
-| `Body.competitiveness.mid.release` | MEASURES.function_line | Body.competitiveness.mid.release | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
-| `Body.competitiveness.high.grow` | MEASURES.function_line | Body.competitiveness.high.grow | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
-| `Body.competitiveness.high.release` | MEASURES.function_line | Body.competitiveness.high.release | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
-| `Body.solo_team.low` | MEASURES.function_line | Body.solo_team.low | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
-| `Body.solo_team.mid` | MEASURES.function_line | Body.solo_team.mid | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
-| `Body.solo_team.high` | MEASURES.function_line | Body.solo_team.high | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| Slot | Variable | Member | State | Why |
+|---|---|---|---|---|
+| `Body.independence.low.grow` | MEASURES.function_line | Body.independence.low.grow | empty | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Body.independence.low.release` | MEASURES.function_line | Body.independence.low.release | empty | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Body.independence.mid.grow` | MEASURES.function_line | Body.independence.mid.grow | empty | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Body.independence.mid.release` | MEASURES.function_line | Body.independence.mid.release | empty | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Body.independence.high.grow` | MEASURES.function_line | Body.independence.high.grow | empty | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Body.independence.high.release` | MEASURES.function_line | Body.independence.high.release | empty | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Body.competitiveness.low.grow` | MEASURES.function_line | Body.competitiveness.low.grow | empty | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Body.competitiveness.low.release` | MEASURES.function_line | Body.competitiveness.low.release | empty | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Body.competitiveness.mid.grow` | MEASURES.function_line | Body.competitiveness.mid.grow | empty | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Body.competitiveness.mid.release` | MEASURES.function_line | Body.competitiveness.mid.release | empty | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Body.competitiveness.high.grow` | MEASURES.function_line | Body.competitiveness.high.grow | empty | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Body.competitiveness.high.release` | MEASURES.function_line | Body.competitiveness.high.release | empty | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Body.solo_team.low` | MEASURES.function_line | Body.solo_team.low | empty | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Body.solo_team.mid` | MEASURES.function_line | Body.solo_team.mid | empty | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Body.solo_team.high` | MEASURES.function_line | Body.solo_team.high | empty | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |

@@ -40,3 +40,4 @@ Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 Members: `甲子`, `乙丑`, `丙寅`, `丁卯`, `戊辰`, `己巳`, `庚午`, `辛未`, `壬申`, `癸酉`, `甲戌`, `乙亥`, `丙子`, `丁丑`, `戊寅`, `己卯`, `庚辰`, `辛巳`, `壬午`, `癸未`, `甲申`, `乙酉`, `丙戌`, `丁亥`, `戊子`, `己丑`, `庚寅`, `辛卯`, `壬辰`, `癸巳`, `甲午`, `乙未`, `丙申`, `丁酉`, `戊戌`, `己亥`, `庚子`, `辛丑`, `壬寅`, `癸卯`, `甲辰`, `乙巳`, `丙午`, `丁未`, `戊申`, `己酉`, `庚戌`, `辛亥`, `壬子`, `癸丑`, `甲寅`, `乙卯`, `丙辰`, `丁巳`, `戊午`, `己未`, `庚申`, `辛酉`, `壬戌`, `癸亥`.
 
 Written: 1 of 60 units. The content is not station text, so it is not listed here. See "Lives today" above.
+<!-- view seal 37333ea9d617 0ecae3b08814e3b05da0e3b02cb2e3b08c83419963ca057424d4968a78ab0ad3574df86cec826775b98e9b1065c0a9e93c7fe9bfc9dbe3b0ecafe3b007d7e3b0b2306e7ccf476fbfe3b08853e3b0113de3b0c2b8e3b0 -->

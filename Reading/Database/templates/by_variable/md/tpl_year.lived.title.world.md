@@ -42,3 +42,4 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_year.jso
 | `one` | written | `heard` | `lived.title.world.heard` | Who was heard |
 | `one` | written | `light` | `lived.title.world.light` | What came to light |
 | `one` | written | `turns` | `lived.title.world.turns` | How the year turned |
+<!-- view seal 0d7e063a9f99 833ce3b08814e3b05da0e3b02cb2e3b08c834199a36e089ce23076aa6fbc64bc574d4555c1768d4d4c785e4d3c7f1b0f81c8e3b0ecafe3b007d7e3b0941ee3b0a927e3b092d7e3b0735c12af00c731fbba69eb61e7c07e65e3b0 -->

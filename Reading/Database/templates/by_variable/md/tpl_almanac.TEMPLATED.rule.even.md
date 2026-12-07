@@ -38,3 +38,4 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_almanac.
 | Member | State | Form | Station key | Text |
 |---|---|---|---|---|
 | `one` | written |   | `TEMPLATED tpl_almanac · rule.even` | Use your {fn} at your usual pace. |
+<!-- view seal de27908fcdb4 c475e3b08814e3b05da0e3b02cb2e3b08c834199fa397c8a593476aa6fbc0ad3574dd917ec828d4d4c7816563c7f1b0f1f21e3b0ecafe3b007d7e3b01c8b1c9ee3b0a927e3b0d360e3b0735c12afe4a8e3b0 -->

@@ -28,3 +28,4 @@ Fields that draw `CONDITION.fold_verdict`, each as `[UI Field] - [Var] - [AXIS] 
 | **Overfueled** | 身强 | channel the surplus. | [`CONDITION/overfueled.md`](../../by_axis/md/CONDITION/overfueled.md) |
 | **Balanced** | 中和 | keep the mix. | [`CONDITION/balanced.md`](../../by_axis/md/CONDITION/balanced.md) |
 | **Underfueled** | 身弱 | refill the tank. | [`CONDITION/underfueled.md`](../../by_axis/md/CONDITION/underfueled.md) |
+<!-- view seal b4b58ee34b8c 2a17e3b0221f62b61c0ae3b0d05d2cb2e3b0bb75e3b05da0e3b050fc18243f5de3b04223e3b0bf00e3b0c2e5e3b06eace3b0dada4da1b4e9e75e67d8e3b0 -->

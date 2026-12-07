@@ -38,7 +38,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { twinTargets, twinOf, compareTwin, readBase, baseEntryOf, baseText, BASE_FILE, firstWords, SYNC_CMD } from './datamap/stationMd.mjs';
+import { twinTargets, twinOf, compareTwin, readBase, baseEntryOf, baseText, BASE_FILE, firstWords, SYNC_CMD, sealView, viewHandEdits, viewEditIn, VIEW_HOLD_HEAD, viewHoldLines, VIEW_WHAT_TO_DO } from './datamap/stationMd.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const STATION = path.resolve(__dirname, '../../Reading/Database/templates');
@@ -85,6 +85,18 @@ const plans = twinTargets().map((x) => {
   return { ...x, tw, cur, hold };
 });
 const held = plans.filter((p) => p.hold);
+// a read-only page of by_variable/md changed by hand (its seal no longer holds): never written over
+const viewsHeld = fs.existsSync(VAR_MD_DIR) ? fs.readdirSync(VAR_MD_DIR).filter((f) => f.endsWith('.md')).sort().flatMap((f) => {
+  const text = fs.readFileSync(path.join(VAR_MD_DIR, f), 'utf8');
+  const edits = viewHandEdits(text);
+  return edits ? [{ name: f, text, edits, editIn: viewEditIn(text) }] : [];
+}) : [];
+if (viewsHeld.length) {
+  const say = RESTORE ? console.log : console.error;
+  say(`${RESTORE ? '!' : '✗'} ${VIEW_HOLD_HEAD(viewsHeld.length)}`);
+  for (const v of viewsHeld) for (const l of viewHoldLines(`by_variable/md/${v.name}`, v.edits, v.editIn)) say(l);
+  if (!RESTORE) console.error(`  ${VIEW_WHAT_TO_DO}`);
+}
 if (held.length) {
   const say = RESTORE ? console.log : console.error;
   say(`${RESTORE ? '!' : '✗'} ${held.length} md ${held.length === 1 ? 'twin holds' : 'twins hold'} a change made by hand that is not in the JSON:`);
@@ -100,14 +112,20 @@ if (held.length) {
     console.error(`  Nothing was written. A word typed in a twin goes into the JSON through the sync: run ${SYNC_CMD} (it runs this tool after). A read-only part changed by hand is never written over: put it back as it was, or run this tool with --restore, which keeps a copy of each held twin under Reading/Database/_archive/md_restored/ and then writes it from the JSON.`);
     process.exit(1);
   }
+}
+if (viewsHeld.length && !RESTORE) { console.error('  Nothing was written.'); process.exit(1); }
+if (RESTORE) {
+  // every held file is kept whole before it is written again
   const day = new Date().toISOString().slice(0, 10);
-  for (const p of held) {
-    let dst = path.resolve(STATION, '..', '_archive', 'md_restored', day, p.rel);
-    for (let i = 2; fs.existsSync(dst); i++) dst = path.resolve(STATION, '..', '_archive', 'md_restored', day, p.rel.replace(/\.md$/, ` (${i}).md`));
+  const keep = (relPath, text) => {
+    let dst = path.resolve(STATION, '..', '_archive', 'md_restored', day, relPath);
+    for (let i = 2; fs.existsSync(dst); i++) dst = path.resolve(STATION, '..', '_archive', 'md_restored', day, relPath.replace(/\.md$/, ` (${i}).md`));
     fs.mkdirSync(path.dirname(dst), { recursive: true });
-    fs.writeFileSync(dst, p.cur, 'utf8');
-    console.log(`  kept a copy of by_axis/md/${p.rel} at ${path.relative(path.resolve(STATION, '../../..'), dst)}`);
-  }
+    fs.writeFileSync(dst, text, 'utf8');
+    console.log(`  kept a copy of ${relPath} at ${path.relative(path.resolve(STATION, '../../..'), dst)}`);
+  };
+  for (const p of held) keep(`by_axis/md/${p.rel}`, p.cur);
+  for (const v of viewsHeld) keep(`by_variable/md/${v.name}`, v.text);
 }
 fs.rmSync(MD_DIR, { recursive: true, force: true });
 let n = 0;
@@ -193,7 +211,7 @@ for (const [varName, p] of Object.entries(pivot)) {
       }
     }
   }
-  fs.writeFileSync(path.join(VAR_MD_DIR, `${varName}.md`), L.join('\n'), 'utf8');
+  fs.writeFileSync(path.join(VAR_MD_DIR, `${varName}.md`), sealView(L.join('\n')), 'utf8');
   m++;
 }
 

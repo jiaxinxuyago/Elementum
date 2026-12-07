@@ -322,6 +322,8 @@ export function recount(map, opts = {}) {
     const place = placeOf.get(v.id)
     const says = { written: v.written, unreachable: v.written_unreachable || 0, units: v.units }
     if (v.per) says.signs = [...(v.per_signs_written || [])].sort()
+    // lines of the sign due next written so far (B30, the owner writing in an md twin): counted, and the sign is in progress
+    if (v.per && v.per_next_sign_written) says.due = { sign: v.per_next_sign, written: v.per_next_sign_written }
     const row = { id: v.id, status: v.status, shape: place ? place.shape : 'none', says, holds: null, signs: null, state: 'not counted', why: '' }
     rows.push(row)
     if (!place) {
@@ -349,8 +351,9 @@ export function recount(map, opts = {}) {
     }
     row.holds = lines
     row.signs = signs
-    const want = says.written + says.unreachable
-    const signsDiffer = v.per && signs && (signs.length !== says.signs.length || signs.some((x) => !says.signs.includes(x)))
+    const want = says.written + says.unreachable + (says.due ? says.due.written : 0)
+    const signsSaid = says.due ? [...says.signs, says.due.sign].sort() : says.signs
+    const signsDiffer = v.per && signs && (signs.length !== signsSaid.length || signs.some((x) => !signsSaid.includes(x)))
     if (lines === want && !signsDiffer) row.state = 'agrees'
     else if (lines > want) { row.state = 'behind'; row.why ||= `the station holds ${lines - want} more ${lines - want === 1 ? 'line' : 'lines'} than the map counts` } else if (lines < want) { row.state = 'ahead'; row.why ||= `the map counts ${want - lines} more ${want - lines === 1 ? 'line' : 'lines'} than the station holds` } else { row.state = 'behind'; row.why = `the signs written differ: the station holds ${signs.join(', ') || 'none'}` }
   }

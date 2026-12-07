@@ -24,7 +24,7 @@
 
 import fs from 'node:fs'
 import path from 'node:path'
-import { REPO_ROOT, TYPES, AREAS, OBSOLETE_STATUS, NEW_AXIS_TIERS, YEAR_AXES, FLAGS, FLAG_UNIT_RULE, shownAs, displayRow, dueOfSign, signsDueWords } from './load.mjs'
+import { REPO_ROOT, TYPES, AREAS, OBSOLETE_STATUS, NEW_AXIS_TIERS, YEAR_AXES, FLAGS, FLAG_UNIT_RULE, shownAs, displayRow, dueLeftOf, dueOfSign, signsDueWords } from './load.mjs'
 import { sourceLine, samplesOf, MEMBERS_LIMIT } from './devModule.mjs'
 import { folderOfAxis, AXIS_JSON } from './templates.mjs'
 
@@ -108,7 +108,7 @@ const unitsMissing = (v) => v.units - v.written
 function dueWords(map, list) {
   const due = (list || map.variables).filter((v) => dueOfSign(v) > 0)
   if (!due.length) return ''
-  const units = due.reduce((n, v) => n + dueOfSign(v), 0)
+  const units = due.reduce((n, v) => n + dueLeftOf(v), 0)
   const signs = uniq(due.map((v) => v.per_next_sign))
   return ` The ${signs.length === 1 ? 'sign' : 'signs'} due next: ${signsDueWords(due)}. In all ${num(units)} units on ${s(due.length, 'variable')}, each with an empty slot in the placeholder template of its variable.`
 }
@@ -411,7 +411,7 @@ function totalsBlock(map) {
     out.push('')
     out.push(`${s(per.length, 'variable')} are keyed by a chart class and written again for every year sign (${uniq(per.map((v) => v.per)).map((p) => axisCell(AX[p])).join(', ')}). A sign in progress needs ${num(sum(live))} of their units and its lived form ${num(sum(lived))}. ${esc(uniq(per.map((v) => v.per_due_next).filter(Boolean)).join(' '))}${dueWords(map, per)}`)
     out.push('')
-    out.push(...table(['Variable', 'Name', 'Shown as', 'Units a sign', 'Signs written', 'Written', 'Sign due next', 'To write for it'], per.map((v) => [code(v.id), esc(v.name), code(shownAs(v, map)), num(v.units), (v.per_signs_written || []).join(', '), num(v.written), v.per_next_sign || '', v.per_next_sign ? num(dueOfSign(v)) : ''])))
+    out.push(...table(['Variable', 'Name', 'Shown as', 'Units a sign', 'Signs written', 'Written', 'Sign due next', 'To write for it'], per.map((v) => [code(v.id), esc(v.name), code(shownAs(v, map)), num(v.units), (v.per_signs_written || []).join(', '), num(v.written), v.per_next_sign || '', v.per_next_sign ? num(dueLeftOf(v)) : ''])))
     out.push('')
   }
   const cal = variables.filter((v) => !v.per && YEAR_AXES.includes(v.axis))

@@ -37,3 +37,4 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_year.jso
 | Member | State | Form | Station key | Text |
 |---|---|---|---|---|
 | `one` | written |   | `title.makeup` | What you are made of |
+<!-- view seal 683c458ea64f 1db9e3b08814e3b05da0e3b02cb2e3b08c834199d7368779e23076aa6fbc0ad3574dd917ec828d4d4c78999b3c7f1b0fe3b0ecafe3b007d7e3b009ff927ce3b0a927e3b092d7e3b0735c12afa150e3b0 -->

@@ -36,25 +36,42 @@
 | `bars[2].ends[0]` | Flexible |
 | `bars[2].ends[1]` | Structured |
 | `bars[2].ask` | how much structure you want around you |
+| `Order.leadership.low.grow` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `Order.leadership.low.release` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `Order.leadership.mid.grow` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `Order.leadership.mid.release` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `Order.leadership.high.grow` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `Order.leadership.high.release` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `Order.responsibility.low.grow` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `Order.responsibility.low.release` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `Order.responsibility.mid.grow` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `Order.responsibility.mid.release` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `Order.responsibility.high.grow` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `Order.responsibility.high.release` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `Order.flexible_structured.low` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `Order.flexible_structured.mid` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `Order.flexible_structured.high` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
 
-## To write (15 empty marked slots, never shown to a reader, read-only here)
+## To write (15 empty marked rows, never shown to a reader)
+
+Read-only list. 0 of these rows can be written now: each is a row marked "to write" in the table above, at the key its line will have. Type the line there and sync. The others wait for a place in the station, and the table says why.
 
 Empty marked slots (owner Q32, 7 December 2026): one row for each unit the data variable map counts that this station file does not hold yet, in the shape of an empty slot of the map's placeholder template. Never shown to a reader: no generator, no content file and no screen reads this area. To write one, put the line in candidates where its variable lives, then take the row away. Year lines carry the sign due next only (owner Q36): the other signs are not due yet, as the map's templates say.
 
-| Slot | Variable | Member | State | Value | Why |
-|---|---|---|---|---|---|
-| `Order.leadership.low.grow` | MEASURES.function_line | Order.leadership.low.grow | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
-| `Order.leadership.low.release` | MEASURES.function_line | Order.leadership.low.release | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
-| `Order.leadership.mid.grow` | MEASURES.function_line | Order.leadership.mid.grow | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
-| `Order.leadership.mid.release` | MEASURES.function_line | Order.leadership.mid.release | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
-| `Order.leadership.high.grow` | MEASURES.function_line | Order.leadership.high.grow | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
-| `Order.leadership.high.release` | MEASURES.function_line | Order.leadership.high.release | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
-| `Order.responsibility.low.grow` | MEASURES.function_line | Order.responsibility.low.grow | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
-| `Order.responsibility.low.release` | MEASURES.function_line | Order.responsibility.low.release | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
-| `Order.responsibility.mid.grow` | MEASURES.function_line | Order.responsibility.mid.grow | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
-| `Order.responsibility.mid.release` | MEASURES.function_line | Order.responsibility.mid.release | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
-| `Order.responsibility.high.grow` | MEASURES.function_line | Order.responsibility.high.grow | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
-| `Order.responsibility.high.release` | MEASURES.function_line | Order.responsibility.high.release | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
-| `Order.flexible_structured.low` | MEASURES.function_line | Order.flexible_structured.low | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
-| `Order.flexible_structured.mid` | MEASURES.function_line | Order.flexible_structured.mid | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
-| `Order.flexible_structured.high` | MEASURES.function_line | Order.flexible_structured.high | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| Slot | Variable | Member | State | Why |
+|---|---|---|---|---|
+| `Order.leadership.low.grow` | MEASURES.function_line | Order.leadership.low.grow | empty | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Order.leadership.low.release` | MEASURES.function_line | Order.leadership.low.release | empty | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Order.leadership.mid.grow` | MEASURES.function_line | Order.leadership.mid.grow | empty | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Order.leadership.mid.release` | MEASURES.function_line | Order.leadership.mid.release | empty | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Order.leadership.high.grow` | MEASURES.function_line | Order.leadership.high.grow | empty | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Order.leadership.high.release` | MEASURES.function_line | Order.leadership.high.release | empty | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Order.responsibility.low.grow` | MEASURES.function_line | Order.responsibility.low.grow | empty | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Order.responsibility.low.release` | MEASURES.function_line | Order.responsibility.low.release | empty | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Order.responsibility.mid.grow` | MEASURES.function_line | Order.responsibility.mid.grow | empty | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Order.responsibility.mid.release` | MEASURES.function_line | Order.responsibility.mid.release | empty | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Order.responsibility.high.grow` | MEASURES.function_line | Order.responsibility.high.grow | empty | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Order.responsibility.high.release` | MEASURES.function_line | Order.responsibility.high.release | empty | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Order.flexible_structured.low` | MEASURES.function_line | Order.flexible_structured.low | empty | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Order.flexible_structured.mid` | MEASURES.function_line | Order.flexible_structured.mid | empty | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Order.flexible_structured.high` | MEASURES.function_line | Order.flexible_structured.high | empty | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |

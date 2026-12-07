@@ -51,3 +51,4 @@ Fields that draw `GOD.persona_name`, each as `[UI Field] - [Var] - [AXIS] × [Co
 | **The Magistrate** | 正官 | The Magistrate | [`GOD/zhengguan.md`](../../by_axis/md/GOD/zhengguan.md) |
 | **The Alchemist** | 偏印 | The Alchemist | [`GOD/pianyin.md`](../../by_axis/md/GOD/pianyin.md) |
 | **The Sage** | 正印 | The Sage | [`GOD/zhengyin.md`](../../by_axis/md/GOD/zhengyin.md) |
+<!-- view seal a5843e65c7b6 8a06e3b0221f62b61c0ae3b0d05d2cb2e3b0bb75e3b05da0e3b050fc18240f71e3b01f88e3b031af01619dd51bd3bca9fbbd0b295f580be0d9393784258762ce0b567a3d5e404734e3b0c2e5e3b0ef79e3b0dada4da15c441e66aea6d829aab884d1291c644a9696af6ce3b0 -->

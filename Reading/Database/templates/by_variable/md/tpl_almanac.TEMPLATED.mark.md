@@ -43,3 +43,4 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_almanac.
 | `birthday` | written |   | `TEMPLATED tpl_almanac · mark.birthday` | Today starts your next year of age. You carry the last one into it, what it taught you and what it cost. |
 | `gate` | written |   | `TEMPLATED tpl_almanac · mark.gate` | One stretch of your life gives way to the next in this season. You bring the years behind you into it, and a fresh side of yourself comes forward. |
 | `decade` | written |   | `TEMPLATED tpl_almanac · mark.decade` | Around this part of the year you enter a new ten-year cycle of your life. You see each year inside it against this new backdrop. |
+<!-- view seal c9ae7d4cf21d c635e3b08814e3b05da0e3b02cb2e3b08c8341992190003b5934ed7c4d8fd7b90ad3574d97a4175f8d4d4c78ebff3c7f842da699e3b0ecafe3b007d7e3b0e991eb6ce3b0d69ce3b0d360e3b0735c12af66b10657f7b67254aab2e3b0 -->

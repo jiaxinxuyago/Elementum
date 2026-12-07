@@ -129,3 +129,4 @@ Note: The remedy half of the station key CONDITION.term: the folder CONDITION ho
 | **Underfueled** | 身弱 | Underfueled | [`CONDITION/underfueled.md`](../../by_axis/md/CONDITION/underfueled.md) |
 | **Channel** | 克泄耗 | Channel | [`CONDITION/channel.md`](../../by_axis/md/CONDITION/channel.md) |
 | **Refill** | 生助 | Refill | [`CONDITION/refill.md`](../../by_axis/md/CONDITION/refill.md) |
+<!-- view seal 9c5848fdea43 283ce3b0221f62b61c0ae3b0d05d2cb2e3b0bb75e3b05da0e3b050fc1824a38ea59ac155e3b01bc5e3b069832982c177d263e3b0b995e3b03ff7e3b068ec10a193abab77a2b67ffce3b0f0a1e3b09555e3b037f4e3b0a322e3b0c2e5e3b04560e3b0dada4da1bf27bef6cd28436dbd6c9722b609a7e74d0a3769d3ed95bf8e0f3ac0683d75307f348adba5fd1d1fbc764cfa040fbf6e8a5c830c12e8d19e6a6463217379dc375032eb332593c8050fd341e60462512a54d491e0a97d1e45e58b23a699627390177aa192b94526eb8b0e6f94b515b20e853d639a05b1bd02ac9c7023b2727624cefa3b2cbfec8c2fcd5e3f69e3b03f57e3b0dada4da1b98ba235f8d6c15e6b0ae3b0 -->

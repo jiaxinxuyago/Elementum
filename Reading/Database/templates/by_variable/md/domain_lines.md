@@ -103,3 +103,4 @@ Edit in [`TG_PATTERN/guan_yin_xiang_sheng.md`](../../by_axis/md/TG_PATTERN/guan_
 |---|---|
 | `Career` | You also find your mentors inside the structures you join, where your name gathers weight the slow and lasting way. |
 | `Mind` | You also take to the frame of a school or a discipline, studying on long after the course has ended. |
+<!-- view seal 5fc5f1a1779d 21cce3b0221f62b61c0ae3b0d05d2cb2e3b0bb75e3b05da0e3b050fc1824bbeae3b02e8ae3b0257ae3b0c2e5e3b0b853e3b026ace3b0aca2e3b018244199fbfdbe8ee3b009c5e3b0d2b9e3b01824419995bb5420e3b0030ae3b0cf0be3b018244199051b4079b961e3b0879de3b00206e3b018244199caace3b0d13de3b064b4e3b018244199337e2efe537be3b077b0e3b04178e3b0182441999cfee3b05f81e3b013fbe3b018244199fc3109a5e3b04a19e3b0799ee3b018244199490cf3d4e3b07ed4e3b058c4e3b0182441993c68f154e3b0 -->

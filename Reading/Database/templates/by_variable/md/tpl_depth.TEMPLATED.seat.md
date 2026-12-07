@@ -38,3 +38,4 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_depth.js
 | Member | State | Form | Station key | Text |
 |---|---|---|---|---|
 | `one` | written | `heavy_decade` | `TEMPLATED tpl_depth · seat.heavy_decade` | A decade that weighs on this same side of you runs through those years, so you earn it slowly and pay for it first. |
+<!-- view seal d7bcd6f177c8 57dee3b08814e3b05da0e3b02cb2e3b08c834199dc5dac87593476aa6fbc0ad3574dd917ec828d4d4c78d8353c7f1b0fe839e3b0ecafe3b007d7e3b0e0d5a150e3b0a927e3b06926e3b0735c12afcda0e3b0 -->

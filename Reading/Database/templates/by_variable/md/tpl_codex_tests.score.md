@@ -37,3 +37,4 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_codex_te
 | Member | State | Form | Station key | Text |
 |---|---|---|---|---|
 | `one` | written |   | `score` | You score {score} of 7. {reason} {Condition} means your core {run}. |
+<!-- view seal 2cd8a4b0a515 7950e3b08814e3b05da0e3b02cb2e3b08c8341991fc6af5aad5576aa6fbc0ad3574dd917ec828d4d4c786ab93c7f1b0f3151e3b0ecafe3b007d7e3b0a176e3b0a927e3b051cbe3b0735c12afb7d0e3b0 -->

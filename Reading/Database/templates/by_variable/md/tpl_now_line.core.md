@@ -39,3 +39,4 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_now_line
 | `Overfueled` | written |   | `core.Overfueled` | A full core needs outlets, and this only adds more of the same weight. |
 | `Balanced` | written |   | `core.Balanced` | Your core holds steady, and this keeps it that way. |
 | `Underfueled` | written |   | `core.Underfueled` | A core that runs low needs backing, and this is more of your own strength. |
+<!-- view seal 809b98b8d843 cd85e3b08814e3b05da0e3b02cb2e3b08c834199961e04895934fdebd58e0ad3574d08525d0f8d4d4c7852103c7fccbd47f3e3b0ecafe3b007d7e3b0abc0e3b09013e3b08b2ce3b0735c12af7bac23832b78e3b0 -->

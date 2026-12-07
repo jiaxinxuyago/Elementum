@@ -41,3 +41,4 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_almanac.
 | `presses` | written |   | `TEMPLATED tpl_almanac · ground.presses` | Under it runs {g}, which the {e} shapes. You take the two as one steady pressure. |
 | `resists` | written |   | `TEMPLATED tpl_almanac · ground.resists` | Under it runs {g}, which shapes the {e}. You find yourself pulled in two directions at once. |
 | `matches` | written |   | `TEMPLATED tpl_almanac · ground.matches` | Under it runs more {g}. You take it at full strength. |
+<!-- view seal d0fcd43027f4 91abe3b08814e3b05da0e3b02cb2e3b08c83419900332b1559344328bda10ad3574d500faaf58d4d4c785de93c7f011be3b0ecafe3b007d7e3b00c58d020e3b06536e3b0d360e3b0735c12af2c99b5582cc1c9a0fb79e3b0 -->

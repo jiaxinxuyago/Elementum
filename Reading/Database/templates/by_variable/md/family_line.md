@@ -26,3 +26,4 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | **Drive** | 财 | This is what you reach for and hold. It is your reward, your ambition and what you want. | [`FAMILY/drive.md`](../../by_axis/md/FAMILY/drive.md) |
 | **Voice** | 食伤 | This is what you put out. It is your expression, your talent and your voice. | [`FAMILY/voice.md`](../../by_axis/md/FAMILY/voice.md) |
 | **Duty** | 官杀 | This is what tests and shapes you. It is the pressure and the duties you answer to. | [`FAMILY/duty.md`](../../by_axis/md/FAMILY/duty.md) |
+<!-- view seal dea7988825be 8d25e3b0221f62b61c0ae3b0d05d2cb2e3b0bb75e3b05da0e3b0c28723ccc7d0e3b0c2e5e3b09e2ae3b0dada4da16e60967f32dd9c106575e3b0 -->

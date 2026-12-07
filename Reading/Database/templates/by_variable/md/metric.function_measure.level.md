@@ -56,3 +56,4 @@ One row a member.
 | `Order.leadership` | computed by the engine, never written |
 | `Order.responsibility` | computed by the engine, never written |
 | `Order.flexible_structured` | computed by the engine, never written |
+<!-- view seal 0d99539b40c0 cafbe3b08814e3b05da0e3b02cb2e3b08c834199a36b89b4633dfc6ade560ad3574d75fa47794c788c989d623c7f62bc34bbe3b0ecafe3b007d7e3b04623cc46da3222bc42fa4dbee3b01b9fe3b0e3dae3b0479c4199fe1374276397d8a94246fe3468691c218fb4fc0f7d14b686bb54c308a251e3b0 -->

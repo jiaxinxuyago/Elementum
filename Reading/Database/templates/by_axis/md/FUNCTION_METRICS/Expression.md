@@ -36,25 +36,42 @@
 | `bars[2].ends[0]` | Reserved |
 | `bars[2].ends[1]` | Expressive |
 | `bars[2].ask` | how much of what is inside shows on the outside |
+| `Expression.warmth.low.grow` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `Expression.warmth.low.release` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `Expression.warmth.mid.grow` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `Expression.warmth.mid.release` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `Expression.warmth.high.grow` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `Expression.warmth.high.release` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `Expression.creativity.low.grow` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `Expression.creativity.low.release` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `Expression.creativity.mid.grow` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `Expression.creativity.mid.release` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `Expression.creativity.high.grow` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `Expression.creativity.high.release` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `Expression.reserved_expressive.low` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `Expression.reserved_expressive.mid` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `Expression.reserved_expressive.high` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
 
-## To write (15 empty marked slots, never shown to a reader, read-only here)
+## To write (15 empty marked rows, never shown to a reader)
+
+Read-only list. 0 of these rows can be written now: each is a row marked "to write" in the table above, at the key its line will have. Type the line there and sync. The others wait for a place in the station, and the table says why.
 
 Empty marked slots (owner Q32, 7 December 2026): one row for each unit the data variable map counts that this station file does not hold yet, in the shape of an empty slot of the map's placeholder template. Never shown to a reader: no generator, no content file and no screen reads this area. To write one, put the line in candidates where its variable lives, then take the row away. Year lines carry the sign due next only (owner Q36): the other signs are not due yet, as the map's templates say.
 
-| Slot | Variable | Member | State | Value | Why |
-|---|---|---|---|---|---|
-| `Expression.warmth.low.grow` | MEASURES.function_line | Expression.warmth.low.grow | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
-| `Expression.warmth.low.release` | MEASURES.function_line | Expression.warmth.low.release | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
-| `Expression.warmth.mid.grow` | MEASURES.function_line | Expression.warmth.mid.grow | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
-| `Expression.warmth.mid.release` | MEASURES.function_line | Expression.warmth.mid.release | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
-| `Expression.warmth.high.grow` | MEASURES.function_line | Expression.warmth.high.grow | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
-| `Expression.warmth.high.release` | MEASURES.function_line | Expression.warmth.high.release | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
-| `Expression.creativity.low.grow` | MEASURES.function_line | Expression.creativity.low.grow | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
-| `Expression.creativity.low.release` | MEASURES.function_line | Expression.creativity.low.release | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
-| `Expression.creativity.mid.grow` | MEASURES.function_line | Expression.creativity.mid.grow | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
-| `Expression.creativity.mid.release` | MEASURES.function_line | Expression.creativity.mid.release | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
-| `Expression.creativity.high.grow` | MEASURES.function_line | Expression.creativity.high.grow | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
-| `Expression.creativity.high.release` | MEASURES.function_line | Expression.creativity.high.release | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
-| `Expression.reserved_expressive.low` | MEASURES.function_line | Expression.reserved_expressive.low | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
-| `Expression.reserved_expressive.mid` | MEASURES.function_line | Expression.reserved_expressive.mid | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
-| `Expression.reserved_expressive.high` | MEASURES.function_line | Expression.reserved_expressive.high | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| Slot | Variable | Member | State | Why |
+|---|---|---|---|---|
+| `Expression.warmth.low.grow` | MEASURES.function_line | Expression.warmth.low.grow | empty | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Expression.warmth.low.release` | MEASURES.function_line | Expression.warmth.low.release | empty | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Expression.warmth.mid.grow` | MEASURES.function_line | Expression.warmth.mid.grow | empty | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Expression.warmth.mid.release` | MEASURES.function_line | Expression.warmth.mid.release | empty | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Expression.warmth.high.grow` | MEASURES.function_line | Expression.warmth.high.grow | empty | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Expression.warmth.high.release` | MEASURES.function_line | Expression.warmth.high.release | empty | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Expression.creativity.low.grow` | MEASURES.function_line | Expression.creativity.low.grow | empty | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Expression.creativity.low.release` | MEASURES.function_line | Expression.creativity.low.release | empty | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Expression.creativity.mid.grow` | MEASURES.function_line | Expression.creativity.mid.grow | empty | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Expression.creativity.mid.release` | MEASURES.function_line | Expression.creativity.mid.release | empty | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Expression.creativity.high.grow` | MEASURES.function_line | Expression.creativity.high.grow | empty | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Expression.creativity.high.release` | MEASURES.function_line | Expression.creativity.high.release | empty | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Expression.reserved_expressive.low` | MEASURES.function_line | Expression.reserved_expressive.low | empty | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Expression.reserved_expressive.mid` | MEASURES.function_line | Expression.reserved_expressive.mid | empty | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Expression.reserved_expressive.high` | MEASURES.function_line | Expression.reserved_expressive.high | empty | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |

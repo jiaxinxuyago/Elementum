@@ -49,3 +49,4 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_ladder.j
 | `Underfueled` | written | `heading` | `condition.Underfueled.heading` | You run Underfueled: more goes out of you than comes in. |
 | `Underfueled` | written | `body` | `condition.Underfueled.body` | You give, spend and adapt more than you take in. It makes you flexible and generous. It also means you run low, and you feel it as a tiredness that is hard to explain. |
 | `Underfueled` | written | `try` | `condition.Underfueled.try` | Take one thing in each day: a slow meal, an hour of rest, a word of help. |
+<!-- view seal 3bed6d7b73ac 3b78e3b08814e3b05da0e3b02cb2e3b08c834199e23d53d65934fdebd58e36b6574de8750ccd8d4d4c7827303c7fccbde3b0ecafe3b007d7e3b004d6060ffedfaf70c9adc094e3b09013e3b01d93e3b0735c12af6c710aa75534a949f2c38e9b5d3e4aadf0b0e3b0 -->

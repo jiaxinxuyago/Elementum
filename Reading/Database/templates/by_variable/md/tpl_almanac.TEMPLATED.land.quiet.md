@@ -40,3 +40,4 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_almanac.
 | Member | State | Form | Station key | Text |
 |---|---|---|---|---|
 | `one` | written |   | `TEMPLATED tpl_almanac · land.quiet` | No strong pull lands on your chart this time. You meet the period at the pace its energy sets. |
+<!-- view seal f4c260d41f2c 8806e3b08814e3b05da0e3b02cb2e3b08c83419922705925593476aa6fbc0ad3574dd917ec828d4d4c78243f3c7f1b0f299ee3b0ecafe3b007d7e3b0460df245d4dd3030e3b0a927e3b0d360e3b0735c12af128ae3b0 -->

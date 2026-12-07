@@ -31,3 +31,4 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | **The Magistrate** | 正官 | Order | [`GOD/zhengguan.md`](../../by_axis/md/GOD/zhengguan.md) |
 | **The Alchemist** | 偏印 | Insight | [`GOD/pianyin.md`](../../by_axis/md/GOD/pianyin.md) |
 | **The Sage** | 正印 | Care | [`GOD/zhengyin.md`](../../by_axis/md/GOD/zhengyin.md) |
+<!-- view seal 7bd326f62bb5 abfae3b0221f62b61c0ae3b0d05d2cb2e3b0bb75e3b05da0e3b0c28723ccf359e3b0c2e5e3b0ef79e3b0dada4da105c4b4fdecaa79656ed6fbcacbc4db26ff11c0f7e3b0 -->

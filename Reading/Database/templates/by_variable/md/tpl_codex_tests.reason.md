@@ -40,3 +40,4 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_codex_te
 | `neither` | written |   | `reason.neither` | Neither your season nor your root feeds your {Core}, and they are the two heaviest tests. |
 | `season_only` | written |   | `reason.season_only` | Your season feeds your {Core} and your root does not. They are the two heaviest tests, and you pass one. |
 | `root_only` | written |   | `reason.root_only` | Your root holds up your {Core} and your season does not. They are the two heaviest tests, and you pass one. |
+<!-- view seal fb6e09b06406 eca3e3b08814e3b05da0e3b02cb2e3b08c834199410ff567ad55c0084dcd0ad3574d874d175f8d4d4c78c0933c7f1c7e4b10e3b0ecafe3b007d7e3b03b13e3b09fd6e3b051cbe3b0735c12afc14f64dfbd80d914e3b0 -->

@@ -37,3 +37,4 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_rx_ribbo
 | Member | State | Form | Station key | Text |
 |---|---|---|---|---|
 | `one` | written |   | `pattern` | Release {ease}. Grow {seek}. |
+<!-- view seal 736c78713159 cff3e3b08814e3b05da0e3b02cb2e3b08c8341999f61e8a1ad5576aa6fbc0ad3574dd917ec828d4d4c783370d5ef1b0f3433e3b0ecafe3b007d7e3b02cc2e3b0a927e3b0f35ee3b0735c12af1edde3b0 -->

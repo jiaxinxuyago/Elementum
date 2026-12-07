@@ -39,3 +39,4 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_type.jso
 | Member | State | Form | Station key | Text |
 |---|---|---|---|---|
 | `one` | written |   | `name` | {Archetype} · {Fn} mode |
+<!-- view seal 885b14e0c4e5 e59ce3b08814e3b05da0e3b02cb2e3b08c834199cb23d702ad5576aa6fbc0ad3574dd917ec828d4d4c7811ae3c7f1b0f785de3b0ecafe3b007d7e3b0c0efc03de62be3b0a927e3b027f8e3b0735c12af671be3b0 -->

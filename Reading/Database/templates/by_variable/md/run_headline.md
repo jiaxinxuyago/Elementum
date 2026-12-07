@@ -28,3 +28,4 @@ Fields that draw `CONDITION.run_headline`, each as `[UI Field] - [Var] - [AXIS] 
 | **Overfueled** | 身强 | You run Overfueled: your {Core} takes in more than it spends. | [`CONDITION/overfueled.md`](../../by_axis/md/CONDITION/overfueled.md) |
 | **Balanced** | 中和 | You run Balanced: your {Core} takes in about what it spends. | [`CONDITION/balanced.md`](../../by_axis/md/CONDITION/balanced.md) |
 | **Underfueled** | 身弱 | You run Underfueled: your {Core} spends more than it takes in. | [`CONDITION/underfueled.md`](../../by_axis/md/CONDITION/underfueled.md) |
+<!-- view seal 744f0d1368c6 1576e3b0221f62b61c0ae3b0d05d2cb2e3b0bb75e3b05da0e3b050fc1824f46be3b020cce3b067c4e3b0c2e5e3b06eace3b0dada4da1a2e165664754e3b0 -->

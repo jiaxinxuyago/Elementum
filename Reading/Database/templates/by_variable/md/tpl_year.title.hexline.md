@@ -36,3 +36,4 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_year.jso
 | Member | State | Form | Station key | Text |
 |---|---|---|---|---|
 | `one` | written |   | `title.hexline` | Where you stand in it |
+<!-- view seal c9e6122478a1 e019e3b08814e3b05da0e3b02cb2e3b08c83419918791194e23076aa6fbc0ad3574dd917ec828d4d4c7825423c7f1b0fe3b0ecafe3b007d7e3b057b0e3b0a927e3b092d7e3b0735c12af68c2e3b0 -->

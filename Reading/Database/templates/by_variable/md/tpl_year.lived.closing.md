@@ -39,3 +39,4 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_year.jso
 | `grow` | written | 乙巳 |   | `lived.closing.乙巳.grow` | What you grew that year is still green in you. |
 | `release` | written | 乙巳 |   | `lived.closing.乙巳.release` | You left a skin on the path, and you walk lighter without it. |
 | `keep` | written | 乙巳 |   | `lived.closing.乙巳.even` | A quiet year grew you all the same, and the growth is yours. |
+<!-- view seal 97c7a5ab51d3 7d8de3b08814e3b05da0e3b02cb2e3b08c834199566500e55934974f732573ff0ad3574d6f6249444c7821693c7f93f6381de3b0ecafe3b007d7e3b06937e3b0e6c6e3b092d7e3b0f6a3cd31992932a5d2bae3b0 -->

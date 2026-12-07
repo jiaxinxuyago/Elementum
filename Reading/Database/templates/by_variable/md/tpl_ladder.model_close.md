@@ -36,3 +36,4 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_ladder.j
 | Member | State | Form | Station key | Text |
 |---|---|---|---|---|
 | `one` | written |   | `model_close` | The next five cards take them one at a time. |
+<!-- view seal 0c6f67be2567 2d3fe3b08814e3b05da0e3b02cb2e3b08c834199a0bf48ab593476aa6fbc0ad3574dd917ec828d4d4c78d7b53c7f1b0fe3b0ecafe3b007d7e3b0275ee3b0a927e3b01d93e3b0735c12af654ee3b0 -->

@@ -37,3 +37,4 @@ Fields that draw `STEM.manifesto`, each as `[UI Field] - [Var] - [AXIS] × [Coun
 | **The Jewel** | 辛 | Precise, polished, exacting · You are the Metal that refines until nothing extra remains. | [`STEM/xin.md`](../../by_axis/md/STEM/xin.md) |
 | **The Ocean** | 壬 | Deep, wide, restless · You are the Water that keeps moving without losing its depth. | [`STEM/ren.md`](../../by_axis/md/STEM/ren.md) |
 | **The Rain** | 癸 | Perceptive, soft, porous · You are the Water that quietly changes whatever it touches. | [`STEM/gui.md`](../../by_axis/md/STEM/gui.md) |
+<!-- view seal f340d96986df d9bbe3b0221f62b61c0ae3b0d05d2cb2e3b0bb75e3b05da0e3b050fc1824ec3ce3b05f4de3b0cb4d19967b33e3b0c2e5e3b0fbbee3b0dada4da1f6bc52212220ea24e8b63cdc20af6805c1dd0315e3b0 -->

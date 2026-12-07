@@ -53,3 +53,4 @@ One row a member.
 | `mind=Instinct vs Intellect_low` | missing: to be written |
 | `mind=Instinct vs Intellect_mid` | missing: to be written |
 | `mind=Instinct vs Intellect_high` | missing: to be written |
+<!-- view seal fb9cbcb4db13 af88e3b08814e3b05da0e3b02cb2e3b08c834199b568244c5934e5dca86e0ad39a99e8aa3b1241c7f0a6142494053c7f550b57afe3b0ecafe3b007d7e3b085ba52bee3b0ba01e3b0e3dae3b0479c419901a738309d8a593473aba331b51d07f5d5b3bbb7eee7c847ade9f3074f07e3b0 -->

@@ -36,25 +36,42 @@
 | `bars[2].ends[0]` | Instinct |
 | `bars[2].ends[1]` | Research |
 | `bars[2].ask` | whether you act on what you sense or read up first |
+| `Mind.intuition.low.grow` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `Mind.intuition.low.release` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `Mind.intuition.mid.grow` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `Mind.intuition.mid.release` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `Mind.intuition.high.grow` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `Mind.intuition.high.release` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `Mind.stability.low.grow` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `Mind.stability.low.release` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `Mind.stability.mid.grow` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `Mind.stability.mid.release` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `Mind.stability.high.grow` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `Mind.stability.high.release` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `Mind.instinct_research.low` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `Mind.instinct_research.mid` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `Mind.instinct_research.high` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
 
-## To write (15 empty marked slots, never shown to a reader, read-only here)
+## To write (15 empty marked rows, never shown to a reader)
+
+Read-only list. 0 of these rows can be written now: each is a row marked "to write" in the table above, at the key its line will have. Type the line there and sync. The others wait for a place in the station, and the table says why.
 
 Empty marked slots (owner Q32, 7 December 2026): one row for each unit the data variable map counts that this station file does not hold yet, in the shape of an empty slot of the map's placeholder template. Never shown to a reader: no generator, no content file and no screen reads this area. To write one, put the line in candidates where its variable lives, then take the row away. Year lines carry the sign due next only (owner Q36): the other signs are not due yet, as the map's templates say.
 
-| Slot | Variable | Member | State | Value | Why |
-|---|---|---|---|---|---|
-| `Mind.intuition.low.grow` | MEASURES.function_line | Mind.intuition.low.grow | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
-| `Mind.intuition.low.release` | MEASURES.function_line | Mind.intuition.low.release | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
-| `Mind.intuition.mid.grow` | MEASURES.function_line | Mind.intuition.mid.grow | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
-| `Mind.intuition.mid.release` | MEASURES.function_line | Mind.intuition.mid.release | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
-| `Mind.intuition.high.grow` | MEASURES.function_line | Mind.intuition.high.grow | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
-| `Mind.intuition.high.release` | MEASURES.function_line | Mind.intuition.high.release | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
-| `Mind.stability.low.grow` | MEASURES.function_line | Mind.stability.low.grow | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
-| `Mind.stability.low.release` | MEASURES.function_line | Mind.stability.low.release | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
-| `Mind.stability.mid.grow` | MEASURES.function_line | Mind.stability.mid.grow | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
-| `Mind.stability.mid.release` | MEASURES.function_line | Mind.stability.mid.release | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
-| `Mind.stability.high.grow` | MEASURES.function_line | Mind.stability.high.grow | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
-| `Mind.stability.high.release` | MEASURES.function_line | Mind.stability.high.release | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
-| `Mind.instinct_research.low` | MEASURES.function_line | Mind.instinct_research.low | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
-| `Mind.instinct_research.mid` | MEASURES.function_line | Mind.instinct_research.mid | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
-| `Mind.instinct_research.high` | MEASURES.function_line | Mind.instinct_research.high | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| Slot | Variable | Member | State | Why |
+|---|---|---|---|---|
+| `Mind.intuition.low.grow` | MEASURES.function_line | Mind.intuition.low.grow | empty | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Mind.intuition.low.release` | MEASURES.function_line | Mind.intuition.low.release | empty | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Mind.intuition.mid.grow` | MEASURES.function_line | Mind.intuition.mid.grow | empty | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Mind.intuition.mid.release` | MEASURES.function_line | Mind.intuition.mid.release | empty | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Mind.intuition.high.grow` | MEASURES.function_line | Mind.intuition.high.grow | empty | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Mind.intuition.high.release` | MEASURES.function_line | Mind.intuition.high.release | empty | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Mind.stability.low.grow` | MEASURES.function_line | Mind.stability.low.grow | empty | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Mind.stability.low.release` | MEASURES.function_line | Mind.stability.low.release | empty | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Mind.stability.mid.grow` | MEASURES.function_line | Mind.stability.mid.grow | empty | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Mind.stability.mid.release` | MEASURES.function_line | Mind.stability.mid.release | empty | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Mind.stability.high.grow` | MEASURES.function_line | Mind.stability.high.grow | empty | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Mind.stability.high.release` | MEASURES.function_line | Mind.stability.high.release | empty | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Mind.instinct_research.low` | MEASURES.function_line | Mind.instinct_research.low | empty | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Mind.instinct_research.mid` | MEASURES.function_line | Mind.instinct_research.mid | empty | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Mind.instinct_research.high` | MEASURES.function_line | Mind.instinct_research.high | empty | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |

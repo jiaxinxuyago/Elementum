@@ -66,3 +66,4 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_depth.js
 | `正印_hidden` | written |   | `GOD zhengyin · season_need.hidden` | Whenever the year turns hard, you go back to a faint source of care and learning that stays with you. |
 | `正印_rooted` | written |   | `GOD zhengyin · season_need.rooted` | Underneath, you draw on a quiet source of learning and care, the steady nourishment you lean on in hard months. |
 | `正印_shown` | written |   | `GOD zhengyin · season_need.shown` | You take help and learning openly, from people who teach and look after you, and that care feeds you all year. |
+<!-- view seal 4913c8ae23e7 89bde3b08814e3b05da0e3b02cb2e3b08c834199be90a4355934d66f045d0ad3574de8aa76698d4d4c7837fe3c7f56a79888e3b0ecafe3b007d7e3b04abde3b00605e3b06926e3b0735c12af9894586d8a88b69e236a4a45a98e8578ff786f673a5034fc5e35e3754882e05975a40a3ebfc9cd7795ed38d1d1a5672b2a17c047fd30c02877882c88e3b0 -->

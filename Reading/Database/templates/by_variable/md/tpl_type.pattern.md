@@ -39,3 +39,4 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_type.jso
 | Member | State | Form | Station key | Text |
 |---|---|---|---|---|
 | `one` | written |   | `pattern` | {Fn} mode. Your chart is heaviest in {mode}, {needs} |
+<!-- view seal 99a1685883a2 1c0ee3b08814e3b05da0e3b02cb2e3b08c834199604a27eead5576aa6fbc0ad3574dd917ec828d4d4c78adfd3c7f1b0fe6c9e3b0ecafe3b007d7e3b080924047bbdae3b0a927e3b027f8e3b0735c12afe037e3b0 -->

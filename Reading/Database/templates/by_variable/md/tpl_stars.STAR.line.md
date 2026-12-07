@@ -73,3 +73,4 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_stars.js
 | `kuigang` | written |   | `STAR kuigang · line` | You decide fast and all the way, with no middle ground. |
 | `kongwang` | written |   | `STAR kongwang · line` | You wait longer for what you work for and carry hardship more lightly. |
 | `kongwang` | written | `arriving` | `STAR kongwang · line.arriving` | You work beside an empty seat and feel both gains and hardships run lighter. |
+<!-- view seal 6863c12024ac 0b72e3b08814e3b05da0e3b02cb2e3b08c834199c98652d05934f140f28521a3574d5d8c914a8d4d4c780b423c7f62bcfe71e3b0ecafe3b007d7e3b0dcdfe3b0a3e3e3b0d008e3b0735c12af4e43d2b6bc313e1115ab1957b104f8c60c98011dccaf9eda4f0fea2fd612d1a868ec55f245ad3675fc037c9496dc8e2d18b6000aa6cb453819785e98b6ed2fe462e876d8a8a47f710be8e3b0 -->

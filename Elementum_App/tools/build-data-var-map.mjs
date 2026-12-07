@@ -233,9 +233,12 @@ const sv = stationWriter ? stationWriter.mod : null
 // A template a person typed into, outside a value. Said the same way by a run and by --check, and never with "run the tool".
 const sayHeld = () => {
   if (held.length) {
-    console.error(`  ${sv.HOLD_HEAD(held.length)}`)
-    for (const o of held) for (const line of sv.holdLines(o.hold)) console.error(line)
-    console.error(`    ${sv.WHAT_TO_DO}`)
+    if (typeof sv.sayHeldViews === 'function') sv.sayHeldViews(held, console.error, '  ')
+    else {
+      console.error(`  ${sv.HOLD_HEAD(held.length)}`)
+      for (const o of held) for (const line of sv.holdLines(o.hold)) console.error(line)
+      console.error(`    ${sv.WHAT_TO_DO}`)
+    }
   }
   if (straysHeld.length) {
     console.error(`  ${sv.STRAY_WORDS(straysHeld.length)}:`)

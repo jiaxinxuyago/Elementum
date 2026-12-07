@@ -40,3 +40,4 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_codex_te
 | `pass` | written |   | `allies.pass` | {N} of your three other signs back {Core}. |
 | `pass_same` | not written for (see to_write in the record) |   |   |   |
 | `fail` | written |   | `allies.fail` | {N} of your three other signs backs {Core}. It takes two. |
+<!-- view seal 9bb1947e4655 19e4e3b08814e3b05da0e3b02cb2e3b08c8341994c84c3dbad5578a4d2ae21b00ad3574d44947e008d4d4c78b0703c7f8c21af36e3b0ecafe3b007d7e3b09ca9e3b0b9e3e3b051cbe3b0735c12af73ec984e1ac4e3b0 -->

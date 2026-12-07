@@ -41,3 +41,4 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_compat.j
 | `they-generate` | written |   | `teaser.they-generate` | Their {They} feeds your {You} — they replenish what you spend. |
 | `you-control` | written |   | `teaser.you-control` | Your {You} shapes their {They} — productive tension, if handled with care. |
 | `they-control` | written |   | `teaser.they-control` | Their {They} shapes your {You} — they press on you in ways that can sharpen or strain. |
+<!-- view seal c5bfa6d7ef6c 8745e3b08814e3b05da0e3b02cb2e3b08c834199594ff8cf85d1f14eb5770ad3574d500faaf58d4d4c78a5e53c7fcfa35face3b0ecafe3b007d7e3b0b043e3b0c024e3b068c0e3b0735c12af9a81e547a5e8034a8f3be3b0 -->

@@ -12,20 +12,34 @@
 | **status** | PLANNED · no words yet, never shown |
 | **sources** | Reading/Database/datamap/variables.json · ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/BACKLOG.md (Q32, Q34) |
 
-(no words in this file yet)
+## Reading words (editable)
 
-## To write (9 empty marked slots, never shown to a reader, read-only here)
+| Key | Words |
+|---|---|
+| `weight=Weight_low` · read-only | (to write, MEASURES.domain_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `weight=Weight_mid` · read-only | (to write, MEASURES.domain_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `weight=Weight_high` · read-only | (to write, MEASURES.domain_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `year=This year_low` · read-only | (to write, MEASURES.domain_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `year=This year_mid` · read-only | (to write, MEASURES.domain_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `year=This year_high` · read-only | (to write, MEASURES.domain_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `effort=How it comes_low` · read-only | (to write, MEASURES.domain_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `effort=How it comes_mid` · read-only | (to write, MEASURES.domain_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `effort=How it comes_high` · read-only | (to write, MEASURES.domain_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+
+## To write (9 empty marked rows, never shown to a reader)
+
+Read-only list. 0 of these rows can be written now: each is a row marked "to write" in the table above, at the key its line will have. Type the line there and sync. The others wait for a place in the station, and the table says why.
 
 Empty marked slots (owner Q32, 7 December 2026): one row for each unit the data variable map counts that this station file does not hold yet, in the shape of an empty slot of the map's placeholder template. Never shown to a reader: no generator, no content file and no screen reads this area. To write one, put the line in candidates where its variable lives, then take the row away. Year lines carry the sign due next only (owner Q36): the other signs are not due yet, as the map's templates say.
 
-| Slot | Variable | Member | State | Value | Why |
-|---|---|---|---|---|---|
-| `weight=Weight_low` | MEASURES.domain_line | weight=Weight_low | empty | *(unauthored)* |  |
-| `weight=Weight_mid` | MEASURES.domain_line | weight=Weight_mid | empty | *(unauthored)* |  |
-| `weight=Weight_high` | MEASURES.domain_line | weight=Weight_high | empty | *(unauthored)* |  |
-| `year=This year_low` | MEASURES.domain_line | year=This year_low | empty | *(unauthored)* |  |
-| `year=This year_mid` | MEASURES.domain_line | year=This year_mid | empty | *(unauthored)* |  |
-| `year=This year_high` | MEASURES.domain_line | year=This year_high | empty | *(unauthored)* |  |
-| `effort=How it comes_low` | MEASURES.domain_line | effort=How it comes_low | empty | *(unauthored)* |  |
-| `effort=How it comes_mid` | MEASURES.domain_line | effort=How it comes_mid | empty | *(unauthored)* |  |
-| `effort=How it comes_high` | MEASURES.domain_line | effort=How it comes_high | empty | *(unauthored)* |  |
+| Slot | Variable | Member | State | Why |
+|---|---|---|---|---|
+| `weight=Weight_low` | MEASURES.domain_line | weight=Weight_low | empty |  |
+| `weight=Weight_mid` | MEASURES.domain_line | weight=Weight_mid | empty |  |
+| `weight=Weight_high` | MEASURES.domain_line | weight=Weight_high | empty |  |
+| `year=This year_low` | MEASURES.domain_line | year=This year_low | empty |  |
+| `year=This year_mid` | MEASURES.domain_line | year=This year_mid | empty |  |
+| `year=This year_high` | MEASURES.domain_line | year=This year_high | empty |  |
+| `effort=How it comes_low` | MEASURES.domain_line | effort=How it comes_low | empty |  |
+| `effort=How it comes_mid` | MEASURES.domain_line | effort=How it comes_mid | empty |  |
+| `effort=How it comes_high` | MEASURES.domain_line | effort=How it comes_high | empty |  |

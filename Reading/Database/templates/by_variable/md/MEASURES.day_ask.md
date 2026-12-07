@@ -40,3 +40,4 @@ One row a member.
 | `stamina` | Stamina | missing: to be written |
 | `closeness` | Intimacy | missing: to be written |
 | `mind` | Instinct vs Intellect | missing: to be written |
+<!-- view seal 9e335b9894a8 40f3e3b08814e3b05da0e3b02cb2e3b08c834199062979dd5934517519540ad3574d500f3b126805f0a6142494053c7fbdca1dfbe3b0ecafe3b0d713e3b0e26fe3b0e3dae3b0c62c23cc3fdc1a5055febfdd7bcde3b0 -->

@@ -100,3 +100,4 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_year.jso
 | `62` | written |   | `hexname.62` | Small Things |
 | `63` | written |   | `hexname.63` | Already Across |
 | `64` | written |   | `hexname.64` | Not Yet Across |
+<!-- view seal f06b2481b889 4face3b08814e3b05da0e3b02cb2e3b08c8341992d2fd0e1e230aefcc9a90ad3574dd71171ee8d4d4c783c263c7f2431e3b0ecafe3b007d7e3b0f5ea2599e3b02b90e3b092d7e3b0735c12af5e560989efe1502eb24a91a42c6aa84a20f227712b3f9030ed1bd6328934961af892222602b6d3595d1a0faa5eb1f31bc009cb91bceb82d29229ae58b0d60d17d9e15e8ea6e68b6ffde267bc361d9f863c8cca4a9b70886537f6224a2795391c11e0236fc39030e25f5a49dfb1af11f2e4008677027b87efdde6804eb733340ae3b0 -->

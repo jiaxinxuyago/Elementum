@@ -39,3 +39,4 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_ladder.j
 | Member | State | Form | Station key | Text |
 |---|---|---|---|---|
 | `one` | written |   | `need_pattern` | Your chart leans on {Mode}. The {El} you need is {phrase}. |
+<!-- view seal 2e0568380284 c589e3b08814e3b05da0e3b02cb2e3b08c8341991867bd29ad5576aa6fbc0ad3574dd917ec828d4d4c783e333c7f1b0fade2e3b0ecafe3b007d7e3b022eecfa3a0aee3b0a927e3b01d93e3b0735c12affb8be3b0 -->

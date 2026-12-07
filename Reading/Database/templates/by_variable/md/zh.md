@@ -26,3 +26,4 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | **Underfueled** | 身弱 | 身弱 | [`CONDITION/underfueled.md`](../../by_axis/md/CONDITION/underfueled.md) |
 | **Channel** | 克泄耗 | 克泄耗 | [`CONDITION/channel.md`](../../by_axis/md/CONDITION/channel.md) |
 | **Refill** | 生助 | 生助 | [`CONDITION/refill.md`](../../by_axis/md/CONDITION/refill.md) |
+<!-- view seal fd48542b57f8 3ee6e3b0221f62b61c0ae3b0d05d2cb2e3b0bb75e3b05da0e3b0c28723cc1eebe3b0c2e5e3b03f57e3b0dada4da1fa11d3fd9cbd20e67287e3b0 -->

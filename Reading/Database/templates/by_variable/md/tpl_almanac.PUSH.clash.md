@@ -39,3 +39,4 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_almanac.
 | `month` Month Gate · The Rising Chapter | written |   | `PUSH · clash.month` | A settled plan at work comes loose today. Read your day. |
 | `day` Day Gate · The Home Chapter | written |   | `PUSH · clash.day` | Plans at home change suddenly today. Read your day. |
 | `hour` Hour Gate · The Late Chapter | written |   | `PUSH · clash.hour` | Something you set for later shifts today. Read your day. |
+<!-- view seal 0958a3f80285 5fa7e3b08814e3b05da0e3b02cb2e3b08c834199cc4a518fad5554bcc1dc0ad3574d874d175f8d4d4c782621772a3c7f62bc3325e3b0ecafe3b0d6a6e3b06472e3b0d360e3b0735c12af43ce0d24fcc41770e3b0 -->

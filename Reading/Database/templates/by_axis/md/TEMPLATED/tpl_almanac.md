@@ -401,138 +401,268 @@
 | `units["TEMPLATED tpl_almanac · rule.mind.release"]` | Use your Mind to decide once, then stop reviewing. |
 | `units["TEMPLATED tpl_almanac · rule.order.grow"]` | Use your Order to set one deadline and keep it. |
 | `units["TEMPLATED tpl_almanac · rule.order.release"]` | Use your Order on the rules that matter, and let the rest go. |
+| `比肩.Family.helping` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `比肩.Family.heavy` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `比肩.Social.helping` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `比肩.Social.heavy` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `比肩.Growth.helping` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `比肩.Growth.heavy` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `劫财.Career.helping` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `劫财.Career.heavy` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `劫财.Wealth.helping` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `劫财.Wealth.heavy` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `劫财.Social.helping` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `劫财.Social.heavy` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `食神.Career.helping` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `食神.Career.heavy` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `食神.Family.helping` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `食神.Family.heavy` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `食神.Health.helping` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `食神.Health.heavy` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `伤官.Career.helping` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `伤官.Career.heavy` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `伤官.Social.helping` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `伤官.Social.heavy` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `伤官.Mind.helping` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `伤官.Mind.heavy` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `偏财.Wealth.helping` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `偏财.Wealth.heavy` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `偏财.Family.helping` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `偏财.Family.heavy` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `偏财.Social.helping` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `偏财.Social.heavy` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `正财.Career.helping` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `正财.Career.heavy` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `正财.Wealth.helping` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `正财.Wealth.heavy` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `正财.Family.helping` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `正财.Family.heavy` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `七杀.Career.helping` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `七杀.Career.heavy` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `七杀.Health.helping` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `七杀.Health.heavy` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `七杀.Growth.helping` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `七杀.Growth.heavy` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `正官.Career.helping` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `正官.Career.heavy` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `正官.Family.helping` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `正官.Family.heavy` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `正官.Social.helping` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `正官.Social.heavy` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `偏印.Career.helping` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `偏印.Career.heavy` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `偏印.Mind.helping` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `偏印.Mind.heavy` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `偏印.Growth.helping` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `偏印.Growth.heavy` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `正印.Family.helping` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `正印.Family.heavy` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `正印.Health.helping` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `正印.Health.heavy` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `正印.Mind.helping` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `正印.Mind.heavy` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `body.core_over · part 1` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `body.core_over · part 2` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `body.core_under · part 1` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `body.core_under · part 2` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `body.core_even · part 1` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `body.core_even · part 2` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `mind.grow · part 1` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `mind.grow · part 2` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `mind.need · part 1` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `mind.need · part 2` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `mind.heavy · part 1` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `mind.heavy · part 2` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `expression.grow · part 1` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `expression.grow · part 2` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `expression.need · part 1` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `expression.need · part 2` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `expression.heavy · part 1` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `expression.heavy · part 2` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `expression.even · part 1` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `expression.even · part 2` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `action.grow · part 1` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `action.grow · part 2` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `action.need · part 1` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `action.need · part 2` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `action.heavy · part 1` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `action.heavy · part 2` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `action.even · part 1` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `action.even · part 2` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `order.grow · part 1` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `order.grow · part 2` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `order.need · part 1` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `order.need · part 2` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `order.heavy · part 1` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `order.heavy · part 2` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `body.core_over · part 1` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `body.core_over · part 2` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `body.core_under · part 1` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `body.core_under · part 2` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `body.core_even · part 1` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `body.core_even · part 2` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `mind.grow · part 1` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `mind.grow · part 2` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `mind.need · part 1` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `mind.need · part 2` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `mind.heavy · part 1` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `mind.heavy · part 2` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `expression.grow · part 1` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `expression.grow · part 2` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `expression.need · part 1` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `expression.need · part 2` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `expression.heavy · part 1` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `expression.heavy · part 2` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `expression.even · part 1` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `expression.even · part 2` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `action.grow · part 1` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `action.grow · part 2` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `action.need · part 1` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `action.need · part 2` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `action.heavy · part 1` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `action.heavy · part 2` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `action.even · part 1` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `action.even · part 2` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `order.grow · part 1` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `order.grow · part 2` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `order.need · part 1` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `order.need · part 2` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `order.heavy · part 1` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `order.heavy · part 2` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
 
-## To write (128 empty marked slots, never shown to a reader, read-only here)
+## To write (128 empty marked rows, never shown to a reader)
+
+Read-only list. 0 of these rows can be written now: each is a row marked "to write" in the table above, at the key its line will have. Type the line there and sync. The others wait for a place in the station, and the table says why.
 
 Empty marked slots (owner Q32, 7 December 2026): one row for each unit the data variable map counts that this station file does not hold yet, in the shape of an empty slot of the map's placeholder template. Never shown to a reader: no generator, no content file and no screen reads this area. To write one, put the line in candidates where its variable lives, then take the row away. Year lines carry the sign due next only (owner Q36): the other signs are not due yet, as the map's templates say.
 
-| Slot | Variable | Member | State | Value | Why |
-|---|---|---|---|---|---|
-| `比肩.Family.helping` | tpl_almanac · GOD · month_line | 比肩.Family.helping | empty | *(unauthored)* |  |
-| `比肩.Family.heavy` | tpl_almanac · GOD · month_line | 比肩.Family.heavy | empty | *(unauthored)* |  |
-| `比肩.Social.helping` | tpl_almanac · GOD · month_line | 比肩.Social.helping | empty | *(unauthored)* |  |
-| `比肩.Social.heavy` | tpl_almanac · GOD · month_line | 比肩.Social.heavy | empty | *(unauthored)* |  |
-| `比肩.Growth.helping` | tpl_almanac · GOD · month_line | 比肩.Growth.helping | empty | *(unauthored)* |  |
-| `比肩.Growth.heavy` | tpl_almanac · GOD · month_line | 比肩.Growth.heavy | empty | *(unauthored)* |  |
-| `劫财.Career.helping` | tpl_almanac · GOD · month_line | 劫财.Career.helping | empty | *(unauthored)* |  |
-| `劫财.Career.heavy` | tpl_almanac · GOD · month_line | 劫财.Career.heavy | empty | *(unauthored)* |  |
-| `劫财.Wealth.helping` | tpl_almanac · GOD · month_line | 劫财.Wealth.helping | empty | *(unauthored)* |  |
-| `劫财.Wealth.heavy` | tpl_almanac · GOD · month_line | 劫财.Wealth.heavy | empty | *(unauthored)* |  |
-| `劫财.Social.helping` | tpl_almanac · GOD · month_line | 劫财.Social.helping | empty | *(unauthored)* |  |
-| `劫财.Social.heavy` | tpl_almanac · GOD · month_line | 劫财.Social.heavy | empty | *(unauthored)* |  |
-| `食神.Career.helping` | tpl_almanac · GOD · month_line | 食神.Career.helping | empty | *(unauthored)* |  |
-| `食神.Career.heavy` | tpl_almanac · GOD · month_line | 食神.Career.heavy | empty | *(unauthored)* |  |
-| `食神.Family.helping` | tpl_almanac · GOD · month_line | 食神.Family.helping | empty | *(unauthored)* |  |
-| `食神.Family.heavy` | tpl_almanac · GOD · month_line | 食神.Family.heavy | empty | *(unauthored)* |  |
-| `食神.Health.helping` | tpl_almanac · GOD · month_line | 食神.Health.helping | empty | *(unauthored)* |  |
-| `食神.Health.heavy` | tpl_almanac · GOD · month_line | 食神.Health.heavy | empty | *(unauthored)* |  |
-| `伤官.Career.helping` | tpl_almanac · GOD · month_line | 伤官.Career.helping | empty | *(unauthored)* |  |
-| `伤官.Career.heavy` | tpl_almanac · GOD · month_line | 伤官.Career.heavy | empty | *(unauthored)* |  |
-| `伤官.Social.helping` | tpl_almanac · GOD · month_line | 伤官.Social.helping | empty | *(unauthored)* |  |
-| `伤官.Social.heavy` | tpl_almanac · GOD · month_line | 伤官.Social.heavy | empty | *(unauthored)* |  |
-| `伤官.Mind.helping` | tpl_almanac · GOD · month_line | 伤官.Mind.helping | empty | *(unauthored)* |  |
-| `伤官.Mind.heavy` | tpl_almanac · GOD · month_line | 伤官.Mind.heavy | empty | *(unauthored)* |  |
-| `偏财.Wealth.helping` | tpl_almanac · GOD · month_line | 偏财.Wealth.helping | empty | *(unauthored)* |  |
-| `偏财.Wealth.heavy` | tpl_almanac · GOD · month_line | 偏财.Wealth.heavy | empty | *(unauthored)* |  |
-| `偏财.Family.helping` | tpl_almanac · GOD · month_line | 偏财.Family.helping | empty | *(unauthored)* |  |
-| `偏财.Family.heavy` | tpl_almanac · GOD · month_line | 偏财.Family.heavy | empty | *(unauthored)* |  |
-| `偏财.Social.helping` | tpl_almanac · GOD · month_line | 偏财.Social.helping | empty | *(unauthored)* |  |
-| `偏财.Social.heavy` | tpl_almanac · GOD · month_line | 偏财.Social.heavy | empty | *(unauthored)* |  |
-| `正财.Career.helping` | tpl_almanac · GOD · month_line | 正财.Career.helping | empty | *(unauthored)* |  |
-| `正财.Career.heavy` | tpl_almanac · GOD · month_line | 正财.Career.heavy | empty | *(unauthored)* |  |
-| `正财.Wealth.helping` | tpl_almanac · GOD · month_line | 正财.Wealth.helping | empty | *(unauthored)* |  |
-| `正财.Wealth.heavy` | tpl_almanac · GOD · month_line | 正财.Wealth.heavy | empty | *(unauthored)* |  |
-| `正财.Family.helping` | tpl_almanac · GOD · month_line | 正财.Family.helping | empty | *(unauthored)* |  |
-| `正财.Family.heavy` | tpl_almanac · GOD · month_line | 正财.Family.heavy | empty | *(unauthored)* |  |
-| `七杀.Career.helping` | tpl_almanac · GOD · month_line | 七杀.Career.helping | empty | *(unauthored)* |  |
-| `七杀.Career.heavy` | tpl_almanac · GOD · month_line | 七杀.Career.heavy | empty | *(unauthored)* |  |
-| `七杀.Health.helping` | tpl_almanac · GOD · month_line | 七杀.Health.helping | empty | *(unauthored)* |  |
-| `七杀.Health.heavy` | tpl_almanac · GOD · month_line | 七杀.Health.heavy | empty | *(unauthored)* |  |
-| `七杀.Growth.helping` | tpl_almanac · GOD · month_line | 七杀.Growth.helping | empty | *(unauthored)* |  |
-| `七杀.Growth.heavy` | tpl_almanac · GOD · month_line | 七杀.Growth.heavy | empty | *(unauthored)* |  |
-| `正官.Career.helping` | tpl_almanac · GOD · month_line | 正官.Career.helping | empty | *(unauthored)* |  |
-| `正官.Career.heavy` | tpl_almanac · GOD · month_line | 正官.Career.heavy | empty | *(unauthored)* |  |
-| `正官.Family.helping` | tpl_almanac · GOD · month_line | 正官.Family.helping | empty | *(unauthored)* |  |
-| `正官.Family.heavy` | tpl_almanac · GOD · month_line | 正官.Family.heavy | empty | *(unauthored)* |  |
-| `正官.Social.helping` | tpl_almanac · GOD · month_line | 正官.Social.helping | empty | *(unauthored)* |  |
-| `正官.Social.heavy` | tpl_almanac · GOD · month_line | 正官.Social.heavy | empty | *(unauthored)* |  |
-| `偏印.Career.helping` | tpl_almanac · GOD · month_line | 偏印.Career.helping | empty | *(unauthored)* |  |
-| `偏印.Career.heavy` | tpl_almanac · GOD · month_line | 偏印.Career.heavy | empty | *(unauthored)* |  |
-| `偏印.Mind.helping` | tpl_almanac · GOD · month_line | 偏印.Mind.helping | empty | *(unauthored)* |  |
-| `偏印.Mind.heavy` | tpl_almanac · GOD · month_line | 偏印.Mind.heavy | empty | *(unauthored)* |  |
-| `偏印.Growth.helping` | tpl_almanac · GOD · month_line | 偏印.Growth.helping | empty | *(unauthored)* |  |
-| `偏印.Growth.heavy` | tpl_almanac · GOD · month_line | 偏印.Growth.heavy | empty | *(unauthored)* |  |
-| `正印.Family.helping` | tpl_almanac · GOD · month_line | 正印.Family.helping | empty | *(unauthored)* |  |
-| `正印.Family.heavy` | tpl_almanac · GOD · month_line | 正印.Family.heavy | empty | *(unauthored)* |  |
-| `正印.Health.helping` | tpl_almanac · GOD · month_line | 正印.Health.helping | empty | *(unauthored)* |  |
-| `正印.Health.heavy` | tpl_almanac · GOD · month_line | 正印.Health.heavy | empty | *(unauthored)* |  |
-| `正印.Mind.helping` | tpl_almanac · GOD · month_line | 正印.Mind.helping | empty | *(unauthored)* |  |
-| `正印.Mind.heavy` | tpl_almanac · GOD · month_line | 正印.Mind.heavy | empty | *(unauthored)* |  |
-| `body.core_over · part 1` | tpl_almanac · ENERGY · day_portrait | body.core_over | empty | *(unauthored)* |  |
-| `body.core_over · part 2` | tpl_almanac · ENERGY · day_portrait | body.core_over | empty | *(unauthored)* |  |
-| `body.core_under · part 1` | tpl_almanac · ENERGY · day_portrait | body.core_under | empty | *(unauthored)* |  |
-| `body.core_under · part 2` | tpl_almanac · ENERGY · day_portrait | body.core_under | empty | *(unauthored)* |  |
-| `body.core_even · part 1` | tpl_almanac · ENERGY · day_portrait | body.core_even | empty | *(unauthored)* |  |
-| `body.core_even · part 2` | tpl_almanac · ENERGY · day_portrait | body.core_even | empty | *(unauthored)* |  |
-| `mind.grow · part 1` | tpl_almanac · ENERGY · day_portrait | mind.grow | empty | *(unauthored)* |  |
-| `mind.grow · part 2` | tpl_almanac · ENERGY · day_portrait | mind.grow | empty | *(unauthored)* |  |
-| `mind.need · part 1` | tpl_almanac · ENERGY · day_portrait | mind.need | empty | *(unauthored)* |  |
-| `mind.need · part 2` | tpl_almanac · ENERGY · day_portrait | mind.need | empty | *(unauthored)* |  |
-| `mind.heavy · part 1` | tpl_almanac · ENERGY · day_portrait | mind.heavy | empty | *(unauthored)* |  |
-| `mind.heavy · part 2` | tpl_almanac · ENERGY · day_portrait | mind.heavy | empty | *(unauthored)* |  |
-| `expression.grow · part 1` | tpl_almanac · ENERGY · day_portrait | expression.grow | empty | *(unauthored)* |  |
-| `expression.grow · part 2` | tpl_almanac · ENERGY · day_portrait | expression.grow | empty | *(unauthored)* |  |
-| `expression.need · part 1` | tpl_almanac · ENERGY · day_portrait | expression.need | empty | *(unauthored)* |  |
-| `expression.need · part 2` | tpl_almanac · ENERGY · day_portrait | expression.need | empty | *(unauthored)* |  |
-| `expression.heavy · part 1` | tpl_almanac · ENERGY · day_portrait | expression.heavy | empty | *(unauthored)* |  |
-| `expression.heavy · part 2` | tpl_almanac · ENERGY · day_portrait | expression.heavy | empty | *(unauthored)* |  |
-| `expression.even · part 1` | tpl_almanac · ENERGY · day_portrait | expression.even | empty | *(unauthored)* |  |
-| `expression.even · part 2` | tpl_almanac · ENERGY · day_portrait | expression.even | empty | *(unauthored)* |  |
-| `action.grow · part 1` | tpl_almanac · ENERGY · day_portrait | action.grow | empty | *(unauthored)* |  |
-| `action.grow · part 2` | tpl_almanac · ENERGY · day_portrait | action.grow | empty | *(unauthored)* |  |
-| `action.need · part 1` | tpl_almanac · ENERGY · day_portrait | action.need | empty | *(unauthored)* |  |
-| `action.need · part 2` | tpl_almanac · ENERGY · day_portrait | action.need | empty | *(unauthored)* |  |
-| `action.heavy · part 1` | tpl_almanac · ENERGY · day_portrait | action.heavy | empty | *(unauthored)* |  |
-| `action.heavy · part 2` | tpl_almanac · ENERGY · day_portrait | action.heavy | empty | *(unauthored)* |  |
-| `action.even · part 1` | tpl_almanac · ENERGY · day_portrait | action.even | empty | *(unauthored)* |  |
-| `action.even · part 2` | tpl_almanac · ENERGY · day_portrait | action.even | empty | *(unauthored)* |  |
-| `order.grow · part 1` | tpl_almanac · ENERGY · day_portrait | order.grow | empty | *(unauthored)* |  |
-| `order.grow · part 2` | tpl_almanac · ENERGY · day_portrait | order.grow | empty | *(unauthored)* |  |
-| `order.need · part 1` | tpl_almanac · ENERGY · day_portrait | order.need | empty | *(unauthored)* |  |
-| `order.need · part 2` | tpl_almanac · ENERGY · day_portrait | order.need | empty | *(unauthored)* |  |
-| `order.heavy · part 1` | tpl_almanac · ENERGY · day_portrait | order.heavy | empty | *(unauthored)* |  |
-| `order.heavy · part 2` | tpl_almanac · ENERGY · day_portrait | order.heavy | empty | *(unauthored)* |  |
-| `body.core_over · part 1` | tpl_almanac · ENERGY · month_portrait | body.core_over | empty | *(unauthored)* |  |
-| `body.core_over · part 2` | tpl_almanac · ENERGY · month_portrait | body.core_over | empty | *(unauthored)* |  |
-| `body.core_under · part 1` | tpl_almanac · ENERGY · month_portrait | body.core_under | empty | *(unauthored)* |  |
-| `body.core_under · part 2` | tpl_almanac · ENERGY · month_portrait | body.core_under | empty | *(unauthored)* |  |
-| `body.core_even · part 1` | tpl_almanac · ENERGY · month_portrait | body.core_even | empty | *(unauthored)* |  |
-| `body.core_even · part 2` | tpl_almanac · ENERGY · month_portrait | body.core_even | empty | *(unauthored)* |  |
-| `mind.grow · part 1` | tpl_almanac · ENERGY · month_portrait | mind.grow | empty | *(unauthored)* |  |
-| `mind.grow · part 2` | tpl_almanac · ENERGY · month_portrait | mind.grow | empty | *(unauthored)* |  |
-| `mind.need · part 1` | tpl_almanac · ENERGY · month_portrait | mind.need | empty | *(unauthored)* |  |
-| `mind.need · part 2` | tpl_almanac · ENERGY · month_portrait | mind.need | empty | *(unauthored)* |  |
-| `mind.heavy · part 1` | tpl_almanac · ENERGY · month_portrait | mind.heavy | empty | *(unauthored)* |  |
-| `mind.heavy · part 2` | tpl_almanac · ENERGY · month_portrait | mind.heavy | empty | *(unauthored)* |  |
-| `expression.grow · part 1` | tpl_almanac · ENERGY · month_portrait | expression.grow | empty | *(unauthored)* |  |
-| `expression.grow · part 2` | tpl_almanac · ENERGY · month_portrait | expression.grow | empty | *(unauthored)* |  |
-| `expression.need · part 1` | tpl_almanac · ENERGY · month_portrait | expression.need | empty | *(unauthored)* |  |
-| `expression.need · part 2` | tpl_almanac · ENERGY · month_portrait | expression.need | empty | *(unauthored)* |  |
-| `expression.heavy · part 1` | tpl_almanac · ENERGY · month_portrait | expression.heavy | empty | *(unauthored)* |  |
-| `expression.heavy · part 2` | tpl_almanac · ENERGY · month_portrait | expression.heavy | empty | *(unauthored)* |  |
-| `expression.even · part 1` | tpl_almanac · ENERGY · month_portrait | expression.even | empty | *(unauthored)* |  |
-| `expression.even · part 2` | tpl_almanac · ENERGY · month_portrait | expression.even | empty | *(unauthored)* |  |
-| `action.grow · part 1` | tpl_almanac · ENERGY · month_portrait | action.grow | empty | *(unauthored)* |  |
-| `action.grow · part 2` | tpl_almanac · ENERGY · month_portrait | action.grow | empty | *(unauthored)* |  |
-| `action.need · part 1` | tpl_almanac · ENERGY · month_portrait | action.need | empty | *(unauthored)* |  |
-| `action.need · part 2` | tpl_almanac · ENERGY · month_portrait | action.need | empty | *(unauthored)* |  |
-| `action.heavy · part 1` | tpl_almanac · ENERGY · month_portrait | action.heavy | empty | *(unauthored)* |  |
-| `action.heavy · part 2` | tpl_almanac · ENERGY · month_portrait | action.heavy | empty | *(unauthored)* |  |
-| `action.even · part 1` | tpl_almanac · ENERGY · month_portrait | action.even | empty | *(unauthored)* |  |
-| `action.even · part 2` | tpl_almanac · ENERGY · month_portrait | action.even | empty | *(unauthored)* |  |
-| `order.grow · part 1` | tpl_almanac · ENERGY · month_portrait | order.grow | empty | *(unauthored)* |  |
-| `order.grow · part 2` | tpl_almanac · ENERGY · month_portrait | order.grow | empty | *(unauthored)* |  |
-| `order.need · part 1` | tpl_almanac · ENERGY · month_portrait | order.need | empty | *(unauthored)* |  |
-| `order.need · part 2` | tpl_almanac · ENERGY · month_portrait | order.need | empty | *(unauthored)* |  |
-| `order.heavy · part 1` | tpl_almanac · ENERGY · month_portrait | order.heavy | empty | *(unauthored)* |  |
-| `order.heavy · part 2` | tpl_almanac · ENERGY · month_portrait | order.heavy | empty | *(unauthored)* |  |
+| Slot | Variable | Member | State | Why |
+|---|---|---|---|---|
+| `比肩.Family.helping` | tpl_almanac · GOD · month_line | 比肩.Family.helping | empty |  |
+| `比肩.Family.heavy` | tpl_almanac · GOD · month_line | 比肩.Family.heavy | empty |  |
+| `比肩.Social.helping` | tpl_almanac · GOD · month_line | 比肩.Social.helping | empty |  |
+| `比肩.Social.heavy` | tpl_almanac · GOD · month_line | 比肩.Social.heavy | empty |  |
+| `比肩.Growth.helping` | tpl_almanac · GOD · month_line | 比肩.Growth.helping | empty |  |
+| `比肩.Growth.heavy` | tpl_almanac · GOD · month_line | 比肩.Growth.heavy | empty |  |
+| `劫财.Career.helping` | tpl_almanac · GOD · month_line | 劫财.Career.helping | empty |  |
+| `劫财.Career.heavy` | tpl_almanac · GOD · month_line | 劫财.Career.heavy | empty |  |
+| `劫财.Wealth.helping` | tpl_almanac · GOD · month_line | 劫财.Wealth.helping | empty |  |
+| `劫财.Wealth.heavy` | tpl_almanac · GOD · month_line | 劫财.Wealth.heavy | empty |  |
+| `劫财.Social.helping` | tpl_almanac · GOD · month_line | 劫财.Social.helping | empty |  |
+| `劫财.Social.heavy` | tpl_almanac · GOD · month_line | 劫财.Social.heavy | empty |  |
+| `食神.Career.helping` | tpl_almanac · GOD · month_line | 食神.Career.helping | empty |  |
+| `食神.Career.heavy` | tpl_almanac · GOD · month_line | 食神.Career.heavy | empty |  |
+| `食神.Family.helping` | tpl_almanac · GOD · month_line | 食神.Family.helping | empty |  |
+| `食神.Family.heavy` | tpl_almanac · GOD · month_line | 食神.Family.heavy | empty |  |
+| `食神.Health.helping` | tpl_almanac · GOD · month_line | 食神.Health.helping | empty |  |
+| `食神.Health.heavy` | tpl_almanac · GOD · month_line | 食神.Health.heavy | empty |  |
+| `伤官.Career.helping` | tpl_almanac · GOD · month_line | 伤官.Career.helping | empty |  |
+| `伤官.Career.heavy` | tpl_almanac · GOD · month_line | 伤官.Career.heavy | empty |  |
+| `伤官.Social.helping` | tpl_almanac · GOD · month_line | 伤官.Social.helping | empty |  |
+| `伤官.Social.heavy` | tpl_almanac · GOD · month_line | 伤官.Social.heavy | empty |  |
+| `伤官.Mind.helping` | tpl_almanac · GOD · month_line | 伤官.Mind.helping | empty |  |
+| `伤官.Mind.heavy` | tpl_almanac · GOD · month_line | 伤官.Mind.heavy | empty |  |
+| `偏财.Wealth.helping` | tpl_almanac · GOD · month_line | 偏财.Wealth.helping | empty |  |
+| `偏财.Wealth.heavy` | tpl_almanac · GOD · month_line | 偏财.Wealth.heavy | empty |  |
+| `偏财.Family.helping` | tpl_almanac · GOD · month_line | 偏财.Family.helping | empty |  |
+| `偏财.Family.heavy` | tpl_almanac · GOD · month_line | 偏财.Family.heavy | empty |  |
+| `偏财.Social.helping` | tpl_almanac · GOD · month_line | 偏财.Social.helping | empty |  |
+| `偏财.Social.heavy` | tpl_almanac · GOD · month_line | 偏财.Social.heavy | empty |  |
+| `正财.Career.helping` | tpl_almanac · GOD · month_line | 正财.Career.helping | empty |  |
+| `正财.Career.heavy` | tpl_almanac · GOD · month_line | 正财.Career.heavy | empty |  |
+| `正财.Wealth.helping` | tpl_almanac · GOD · month_line | 正财.Wealth.helping | empty |  |
+| `正财.Wealth.heavy` | tpl_almanac · GOD · month_line | 正财.Wealth.heavy | empty |  |
+| `正财.Family.helping` | tpl_almanac · GOD · month_line | 正财.Family.helping | empty |  |
+| `正财.Family.heavy` | tpl_almanac · GOD · month_line | 正财.Family.heavy | empty |  |
+| `七杀.Career.helping` | tpl_almanac · GOD · month_line | 七杀.Career.helping | empty |  |
+| `七杀.Career.heavy` | tpl_almanac · GOD · month_line | 七杀.Career.heavy | empty |  |
+| `七杀.Health.helping` | tpl_almanac · GOD · month_line | 七杀.Health.helping | empty |  |
+| `七杀.Health.heavy` | tpl_almanac · GOD · month_line | 七杀.Health.heavy | empty |  |
+| `七杀.Growth.helping` | tpl_almanac · GOD · month_line | 七杀.Growth.helping | empty |  |
+| `七杀.Growth.heavy` | tpl_almanac · GOD · month_line | 七杀.Growth.heavy | empty |  |
+| `正官.Career.helping` | tpl_almanac · GOD · month_line | 正官.Career.helping | empty |  |
+| `正官.Career.heavy` | tpl_almanac · GOD · month_line | 正官.Career.heavy | empty |  |
+| `正官.Family.helping` | tpl_almanac · GOD · month_line | 正官.Family.helping | empty |  |
+| `正官.Family.heavy` | tpl_almanac · GOD · month_line | 正官.Family.heavy | empty |  |
+| `正官.Social.helping` | tpl_almanac · GOD · month_line | 正官.Social.helping | empty |  |
+| `正官.Social.heavy` | tpl_almanac · GOD · month_line | 正官.Social.heavy | empty |  |
+| `偏印.Career.helping` | tpl_almanac · GOD · month_line | 偏印.Career.helping | empty |  |
+| `偏印.Career.heavy` | tpl_almanac · GOD · month_line | 偏印.Career.heavy | empty |  |
+| `偏印.Mind.helping` | tpl_almanac · GOD · month_line | 偏印.Mind.helping | empty |  |
+| `偏印.Mind.heavy` | tpl_almanac · GOD · month_line | 偏印.Mind.heavy | empty |  |
+| `偏印.Growth.helping` | tpl_almanac · GOD · month_line | 偏印.Growth.helping | empty |  |
+| `偏印.Growth.heavy` | tpl_almanac · GOD · month_line | 偏印.Growth.heavy | empty |  |
+| `正印.Family.helping` | tpl_almanac · GOD · month_line | 正印.Family.helping | empty |  |
+| `正印.Family.heavy` | tpl_almanac · GOD · month_line | 正印.Family.heavy | empty |  |
+| `正印.Health.helping` | tpl_almanac · GOD · month_line | 正印.Health.helping | empty |  |
+| `正印.Health.heavy` | tpl_almanac · GOD · month_line | 正印.Health.heavy | empty |  |
+| `正印.Mind.helping` | tpl_almanac · GOD · month_line | 正印.Mind.helping | empty |  |
+| `正印.Mind.heavy` | tpl_almanac · GOD · month_line | 正印.Mind.heavy | empty |  |
+| `body.core_over · part 1` | tpl_almanac · ENERGY · day_portrait | body.core_over | empty |  |
+| `body.core_over · part 2` | tpl_almanac · ENERGY · day_portrait | body.core_over | empty |  |
+| `body.core_under · part 1` | tpl_almanac · ENERGY · day_portrait | body.core_under | empty |  |
+| `body.core_under · part 2` | tpl_almanac · ENERGY · day_portrait | body.core_under | empty |  |
+| `body.core_even · part 1` | tpl_almanac · ENERGY · day_portrait | body.core_even | empty |  |
+| `body.core_even · part 2` | tpl_almanac · ENERGY · day_portrait | body.core_even | empty |  |
+| `mind.grow · part 1` | tpl_almanac · ENERGY · day_portrait | mind.grow | empty |  |
+| `mind.grow · part 2` | tpl_almanac · ENERGY · day_portrait | mind.grow | empty |  |
+| `mind.need · part 1` | tpl_almanac · ENERGY · day_portrait | mind.need | empty |  |
+| `mind.need · part 2` | tpl_almanac · ENERGY · day_portrait | mind.need | empty |  |
+| `mind.heavy · part 1` | tpl_almanac · ENERGY · day_portrait | mind.heavy | empty |  |
+| `mind.heavy · part 2` | tpl_almanac · ENERGY · day_portrait | mind.heavy | empty |  |
+| `expression.grow · part 1` | tpl_almanac · ENERGY · day_portrait | expression.grow | empty |  |
+| `expression.grow · part 2` | tpl_almanac · ENERGY · day_portrait | expression.grow | empty |  |
+| `expression.need · part 1` | tpl_almanac · ENERGY · day_portrait | expression.need | empty |  |
+| `expression.need · part 2` | tpl_almanac · ENERGY · day_portrait | expression.need | empty |  |
+| `expression.heavy · part 1` | tpl_almanac · ENERGY · day_portrait | expression.heavy | empty |  |
+| `expression.heavy · part 2` | tpl_almanac · ENERGY · day_portrait | expression.heavy | empty |  |
+| `expression.even · part 1` | tpl_almanac · ENERGY · day_portrait | expression.even | empty |  |
+| `expression.even · part 2` | tpl_almanac · ENERGY · day_portrait | expression.even | empty |  |
+| `action.grow · part 1` | tpl_almanac · ENERGY · day_portrait | action.grow | empty |  |
+| `action.grow · part 2` | tpl_almanac · ENERGY · day_portrait | action.grow | empty |  |
+| `action.need · part 1` | tpl_almanac · ENERGY · day_portrait | action.need | empty |  |
+| `action.need · part 2` | tpl_almanac · ENERGY · day_portrait | action.need | empty |  |
+| `action.heavy · part 1` | tpl_almanac · ENERGY · day_portrait | action.heavy | empty |  |
+| `action.heavy · part 2` | tpl_almanac · ENERGY · day_portrait | action.heavy | empty |  |
+| `action.even · part 1` | tpl_almanac · ENERGY · day_portrait | action.even | empty |  |
+| `action.even · part 2` | tpl_almanac · ENERGY · day_portrait | action.even | empty |  |
+| `order.grow · part 1` | tpl_almanac · ENERGY · day_portrait | order.grow | empty |  |
+| `order.grow · part 2` | tpl_almanac · ENERGY · day_portrait | order.grow | empty |  |
+| `order.need · part 1` | tpl_almanac · ENERGY · day_portrait | order.need | empty |  |
+| `order.need · part 2` | tpl_almanac · ENERGY · day_portrait | order.need | empty |  |
+| `order.heavy · part 1` | tpl_almanac · ENERGY · day_portrait | order.heavy | empty |  |
+| `order.heavy · part 2` | tpl_almanac · ENERGY · day_portrait | order.heavy | empty |  |
+| `body.core_over · part 1` | tpl_almanac · ENERGY · month_portrait | body.core_over | empty |  |
+| `body.core_over · part 2` | tpl_almanac · ENERGY · month_portrait | body.core_over | empty |  |
+| `body.core_under · part 1` | tpl_almanac · ENERGY · month_portrait | body.core_under | empty |  |
+| `body.core_under · part 2` | tpl_almanac · ENERGY · month_portrait | body.core_under | empty |  |
+| `body.core_even · part 1` | tpl_almanac · ENERGY · month_portrait | body.core_even | empty |  |
+| `body.core_even · part 2` | tpl_almanac · ENERGY · month_portrait | body.core_even | empty |  |
+| `mind.grow · part 1` | tpl_almanac · ENERGY · month_portrait | mind.grow | empty |  |
+| `mind.grow · part 2` | tpl_almanac · ENERGY · month_portrait | mind.grow | empty |  |
+| `mind.need · part 1` | tpl_almanac · ENERGY · month_portrait | mind.need | empty |  |
+| `mind.need · part 2` | tpl_almanac · ENERGY · month_portrait | mind.need | empty |  |
+| `mind.heavy · part 1` | tpl_almanac · ENERGY · month_portrait | mind.heavy | empty |  |
+| `mind.heavy · part 2` | tpl_almanac · ENERGY · month_portrait | mind.heavy | empty |  |
+| `expression.grow · part 1` | tpl_almanac · ENERGY · month_portrait | expression.grow | empty |  |
+| `expression.grow · part 2` | tpl_almanac · ENERGY · month_portrait | expression.grow | empty |  |
+| `expression.need · part 1` | tpl_almanac · ENERGY · month_portrait | expression.need | empty |  |
+| `expression.need · part 2` | tpl_almanac · ENERGY · month_portrait | expression.need | empty |  |
+| `expression.heavy · part 1` | tpl_almanac · ENERGY · month_portrait | expression.heavy | empty |  |
+| `expression.heavy · part 2` | tpl_almanac · ENERGY · month_portrait | expression.heavy | empty |  |
+| `expression.even · part 1` | tpl_almanac · ENERGY · month_portrait | expression.even | empty |  |
+| `expression.even · part 2` | tpl_almanac · ENERGY · month_portrait | expression.even | empty |  |
+| `action.grow · part 1` | tpl_almanac · ENERGY · month_portrait | action.grow | empty |  |
+| `action.grow · part 2` | tpl_almanac · ENERGY · month_portrait | action.grow | empty |  |
+| `action.need · part 1` | tpl_almanac · ENERGY · month_portrait | action.need | empty |  |
+| `action.need · part 2` | tpl_almanac · ENERGY · month_portrait | action.need | empty |  |
+| `action.heavy · part 1` | tpl_almanac · ENERGY · month_portrait | action.heavy | empty |  |
+| `action.heavy · part 2` | tpl_almanac · ENERGY · month_portrait | action.heavy | empty |  |
+| `action.even · part 1` | tpl_almanac · ENERGY · month_portrait | action.even | empty |  |
+| `action.even · part 2` | tpl_almanac · ENERGY · month_portrait | action.even | empty |  |
+| `order.grow · part 1` | tpl_almanac · ENERGY · month_portrait | order.grow | empty |  |
+| `order.grow · part 2` | tpl_almanac · ENERGY · month_portrait | order.grow | empty |  |
+| `order.need · part 1` | tpl_almanac · ENERGY · month_portrait | order.need | empty |  |
+| `order.need · part 2` | tpl_almanac · ENERGY · month_portrait | order.need | empty |  |
+| `order.heavy · part 1` | tpl_almanac · ENERGY · month_portrait | order.heavy | empty |  |
+| `order.heavy · part 2` | tpl_almanac · ENERGY · month_portrait | order.heavy | empty |  |

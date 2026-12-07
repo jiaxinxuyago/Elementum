@@ -57,3 +57,4 @@ The rows of this family in `TEMPLATED/tpl_almanac.json`, by station key. This pa
 | `ENERGY order · year.grow` | {el} brings Order for a whole year, more of a pressure that serves your chart. Responsibility gathers around you season by season, and each new duty claims part of your evenings. |
 | `ENERGY order · year.heavy` | {el} brings Order for a whole year, pressure that works against your chart. Demands come from more sides than you can answer, and they test your patience often. |
 | `ENERGY order · year.need` | {el} brings Order for a whole year, a firmness your chart runs short of. Pressure comes from outside through the seasons, while you learn to hold your shape under it. |
+<!-- view seal 5f09c92ea7fa 9b8ce3b08814e3b05da0e3b02cb2e3b08c834199b8d7744d59344ce1f7270ad3574db99e658a8d4d34561c183c7f2e5012bbe3b0ecafe3b0db9ae3b09649e3b0dc02e3b008f6e3b0bf84e3b0bd2c4199a4882471cb3af679c65c2bb9b970a66988fafc18a21e089effbc4d64473b91701b20aa0c6c2fe3b0 -->

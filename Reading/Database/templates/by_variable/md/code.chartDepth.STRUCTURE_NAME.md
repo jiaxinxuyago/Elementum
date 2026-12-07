@@ -51,3 +51,4 @@ One row a member.
 | `建禄` | Self-made structure | written |
 | `月刃` | Rival structure | written |
 | `月劫` | Rival structure | written |
+<!-- view seal 06e1ccbb2602 a099e3b08814e3b05da0e3b02cb2e3b08c8341998bb8def1e230ef0717fe21a3574d306d96618d4d4c781c303c7f3114fb9be3b0ecafe3b007d7e3b0bbf02d4e5e1d64deb18ee3b0d916e3b0e3dae3b0c62c23cc527158b00d15b6606930c64a6f01f4e07cebbbe7d864e3b0 -->

@@ -41,3 +41,4 @@ One row a member.
 | `weight` | Weight | computed by the engine, never written |
 | `year` | This year | computed by the engine, never written |
 | `effort` | How it comes | computed by the engine, never written |
+<!-- view seal 586a6bf5d181 2298e3b08814e3b05da0e3b02cb2e3b08c834199a12f6a88633dabae857f0ad3574d085247794c783f3268943c7f5dd58f69e3b0ecafe3b007d7e3b02c4aa53dd110e3b0e0bee3b0e3dae3b0c62c23cc7aeae1508ae8e3b0 -->

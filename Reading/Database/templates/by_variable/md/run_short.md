@@ -28,3 +28,4 @@ Fields that draw `CONDITION.run_short`, each as `[UI Field] - [Var] - [AXIS] × 
 | **Overfueled** | 身强 | Takes in more than it spends | [`CONDITION/overfueled.md`](../../by_axis/md/CONDITION/overfueled.md) |
 | **Balanced** | 中和 | Takes in about what it spends | [`CONDITION/balanced.md`](../../by_axis/md/CONDITION/balanced.md) |
 | **Underfueled** | 身弱 | Spends more than it takes in | [`CONDITION/underfueled.md`](../../by_axis/md/CONDITION/underfueled.md) |
+<!-- view seal aaf5eb6472e9 dc20e3b0221f62b61c0ae3b0d05d2cb2e3b0bb75e3b05da0e3b050fc1824cdf9e3b0cfaae3b0639fe3b0c2e5e3b06eace3b0dada4da16756be04a7dce3b0 -->

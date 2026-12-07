@@ -37,3 +37,4 @@ Fields that draw `STEM.inscription`, each as `[UI Field] - [Var] - [AXIS] × [Co
 | **The Jewel** | 辛 | You hold your work to a standard nobody set, and it never says finished. | [`STEM/xin.md`](../../by_axis/md/STEM/xin.md) |
 | **The Ocean** | 壬 | You understand more than you can explain, and live with the distance that leaves. | [`STEM/ren.md`](../../by_axis/md/STEM/ren.md) |
 | **The Rain** | 癸 | You soak up what everyone around you feels, then wonder which of it is yours. | [`STEM/gui.md`](../../by_axis/md/STEM/gui.md) |
+<!-- view seal 552eae40b493 4b9de3b0221f62b61c0ae3b0d05d2cb2e3b0bb75e3b05da0e3b050fc1824ee96e3b09ccae3b03a8d6d81a494e3b0c2e5e3b0fbbee3b0dada4da109fb9a31c209b8ff48d4590c45e971c9b3c56bb6e3b0 -->

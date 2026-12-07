@@ -46,3 +46,4 @@ One row a member.
 | `stamina` | Stamina | computed by the engine, never written |
 | `closeness` | Intimacy | computed by the engine, never written |
 | `mind` | Instinct vs Intellect | computed by the engine, never written |
+<!-- view seal 01d9470b60f6 ca07e3b08814e3b05da0e3b02cb2e3b08c8341990df7d9a5633d517519540ad3574d500f47794c78a382d6c43c7fbdca8722e3b0ecafe3b007d7e3b02beb9ffc094b60159dcc8c2be3b0e26fe3b0e3dae3b0c62c23cc167b8da33cbdb7e96ec3e3b0 -->

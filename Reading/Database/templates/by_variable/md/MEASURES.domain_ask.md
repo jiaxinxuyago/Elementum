@@ -40,3 +40,4 @@ One row a member.
 | `weight` | Weight | missing: to be written |
 | `year` | This year | missing: to be written |
 | `effort` | How it comes | missing: to be written |
+<!-- view seal 333a1b4ad9e0 67e6e3b08814e3b05da0e3b02cb2e3b08c834199760919435934abae857f0ad3574d08523b121118f0a6142494053c7f5dd5d1d1e3b0ecafe3b007d7e3b05bb6e3b0e0bee3b0e3dae3b0c62c23cc84aa587da2c2e3b0 -->

@@ -27,3 +27,4 @@ Fields that draw `CONDITION.appr_tail`, each as `[UI Field] - [Var] - [AXIS] × 
 |---|---|---|---|
 | **Channel** | 克泄耗 | aim the surplus, don’t add to it. | [`CONDITION/channel.md`](../../by_axis/md/CONDITION/channel.md) |
 | **Refill** | 生助 | take in what feeds you. | [`CONDITION/refill.md`](../../by_axis/md/CONDITION/refill.md) |
+<!-- view seal 1cbc3e44a824 fff4e3b0221f62b61c0ae3b0d05d2cb2e3b0bb75e3b05da0e3b050fc1824a560e3b08463e3b087dce3b0c2e5e3b03114e3b0dada4da17b356bfbe3b0 -->

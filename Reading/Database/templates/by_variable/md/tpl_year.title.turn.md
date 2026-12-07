@@ -36,3 +36,4 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_year.jso
 | Member | State | Form | Station key | Text |
 |---|---|---|---|---|
 | `one` | written |   | `title.turn` | Your turning points |
+<!-- view seal 59d077cc365c f5ebe3b08814e3b05da0e3b02cb2e3b08c834199e0712722e23076aa6fbc0ad3574dd917ec828d4d4c78f9c53c7f1b0fe3b0ecafe3b007d7e3b04ae5e3b0a927e3b092d7e3b0735c12af7c1de3b0 -->

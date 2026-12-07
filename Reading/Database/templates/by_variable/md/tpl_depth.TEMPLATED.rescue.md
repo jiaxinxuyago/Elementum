@@ -50,3 +50,4 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_depth.js
 | `order` | written |   | `TEMPLATED tpl_depth · rescue.officer` | Outside pressure protects it, a boss or a rule or a deadline, and you meet that pressure in {when}. |
 | `order` | written | `lived` | `TEMPLATED tpl_depth · rescue.officer.lived` | Outside pressure protects it, a boss or a rule or a deadline, and you met that pressure in years now behind you. |
 | `order` | written | `none` | `TEMPLATED tpl_depth · rescue.officer.none` | Outside pressure protects it, a boss or a rule or a deadline, and you supply that pressure yourself because no decade of yours brings it. |
+<!-- view seal 2847a1bd5ab8 d301e3b08814e3b05da0e3b02cb2e3b08c83419985289f5ead552eb6245e309b46ec574d8b684ef68d4d4c78392f3c7f3dfde23fe3b0ecafe3b007d7e3b0827ce3b073e6e3b06926e3b0735c12afe8cf68bcfe9686948064ab432e59123e02e4929659dcb35e6fe5e3b0 -->

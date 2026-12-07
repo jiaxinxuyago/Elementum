@@ -31,3 +31,4 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | **The Magistrate** | 正官 | the structure you answer to and grow into | [`GOD/zhengguan.md`](../../by_axis/md/GOD/zhengguan.md) |
 | **The Alchemist** | 偏印 | the ground you’re built on | [`GOD/pianyin.md`](../../by_axis/md/GOD/pianyin.md) |
 | **The Sage** | 正印 | the ground you’re built on | [`GOD/zhengyin.md`](../../by_axis/md/GOD/zhengyin.md) |
+<!-- view seal c9ce7d37461a c482e3b0221f62b61c0ae3b0d05d2cb2e3b0bb75e3b05da0e3b0c28723cca173e3b0c2e5e3b0ef79e3b0dada4da1ef6ca94487c5cb07bec32d2bb1c7350565e3ac98e3b0 -->

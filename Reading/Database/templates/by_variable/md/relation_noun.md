@@ -26,3 +26,4 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | **Drive** | 财 | Drive | [`FAMILY/drive.md`](../../by_axis/md/FAMILY/drive.md) |
 | **Voice** | 食伤 | Voice | [`FAMILY/voice.md`](../../by_axis/md/FAMILY/voice.md) |
 | **Duty** | 官杀 | Duty | [`FAMILY/duty.md`](../../by_axis/md/FAMILY/duty.md) |
+<!-- view seal 542cd52ccaed 4c0de3b0221f62b61c0ae3b0d05d2cb2e3b0bb75e3b05da0e3b0c28723cc641ae3b0c2e5e3b09e2ae3b0dada4da1d980674ced0fdfa233f1e3b0 -->

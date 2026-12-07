@@ -38,3 +38,4 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_ladder.j
 | Member | State | Form | Station key | Text |
 |---|---|---|---|---|
 | `one` | written |   | `naming_footnote` | Your Day Master is the element of the day you were born, read as your core self. It is not your year animal. |
+<!-- view seal 48a2a7abac45 be83e3b08814e3b05da0e3b02cb2e3b08c8341995e7fef34593476aa6fbc0ad3574dd917ec828d4d4c788b923c7f1b0fe3b0ecafe3b007d7e3b0415b0376f3d0e3b0a927e3b01d93e3b0735c12afd162e3b0 -->

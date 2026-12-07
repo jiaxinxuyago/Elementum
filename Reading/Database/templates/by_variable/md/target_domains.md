@@ -30,3 +30,4 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | **The maker’s economy** | 食伤生财 | Wealth · Career | [`TG_PATTERN/shi_shang_sheng_cai.md`](../../by_axis/md/TG_PATTERN/shi_shang_sheng_cai.md) |
 | **Wealth underwrites rank** | 财官相生 | Career · Wealth | [`TG_PATTERN/cai_guan_xiang_sheng.md`](../../by_axis/md/TG_PATTERN/cai_guan_xiang_sheng.md) |
 | **Rank shelters the scholar** | 官印相生 | Career · Mind | [`TG_PATTERN/guan_yin_xiang_sheng.md`](../../by_axis/md/TG_PATTERN/guan_yin_xiang_sheng.md) |
+<!-- view seal 7af98d94c072 1f9de3b0221f62b61c0ae3b0d05d2cb2e3b0bb75e3b05da0e3b0c28723cc65fde3b0c2e5e3b0b853e3b0dada4da14c4c481e30b0cfa6b46e554bf33ccc8b45b9e3b0 -->

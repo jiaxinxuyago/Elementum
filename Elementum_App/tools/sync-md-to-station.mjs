@@ -40,10 +40,12 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
-import { twinTargets, twinOf, compareTwin, readBase, baseEntryOf, baseText, norm, firstWords, repoRel, encodeWord, BASE_FILE, REPO } from './datamap/stationMd.mjs';
+import { twinTargets, twinOf, compareTwin, readBase, baseEntryOf, baseText, norm, firstWords, repoRel, encodeWord, isEditableWord, viewHandEdits, viewEditIn, viewHoldLines, VIEW_HOLD_HEAD, VIEW_WHAT_TO_DO, BASE_FILE, REPO } from './datamap/stationMd.mjs';
 
 const APP = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OBSOLETE = path.join(REPO, 'Reading/Database/datamap/obsolete.json');
+const VARIABLES = path.join(REPO, 'Reading/Database/datamap/variables.json');
+const VIEWS = path.join(REPO, 'Reading/Database/templates/by_variable/md');
 const args = process.argv.slice(2);
 const CHECK = args.includes('--check');
 const DRY = args.includes('--dry');
@@ -93,7 +95,8 @@ if (CHECK) {
   }
   const want = baseText(Object.fromEntries(items.map((it) => [it.rel, baseEntryOf(it.tw)])));
   const baseOk = fs.existsSync(BASE_FILE) && norm(fs.readFileSync(BASE_FILE, 'utf8')) === want;
-  if (!words.length && !other.length && baseOk) { console.log(`The md twins agree with the station: ${items.length} twins, ${items.reduce((n, it) => n + it.tw.words.size, 0)} editable words, and the sync base is current.`); process.exit(0); }
+  const views = fs.existsSync(VIEWS) ? fs.readdirSync(VIEWS).filter((f) => f.endsWith('.md')).sort().flatMap((f) => { const text = fs.readFileSync(path.join(VIEWS, f), 'utf8'); const edits = viewHandEdits(text); return edits ? [{ name: f, edits, editIn: viewEditIn(text) }] : []; }) : [];
+  if (!words.length && !other.length && baseOk && !views.length) { console.log(`The md twins agree with the station: ${items.length} twins, ${items.reduce((n, it) => n + it.tw.words.size, 0)} editable words, and the sync base is current.`); process.exit(0); }
   if (words.length) {
     console.log(`✗ ${words.length} ${words.length === 1 ? 'word differs' : 'words differ'} between an md twin and its station JSON. Run ${SYNC} in Elementum_App: it writes an md edit into the JSON, brings the md up to a JSON edit, and stops on a word changed on both sides.`);
     for (const l of words.slice(0, 40)) console.log(l);
@@ -105,6 +108,7 @@ if (CHECK) {
     if (other.length > 20) console.log(`  and ${other.length - 20} more`);
   }
   if (!baseOk) console.log(`✗ ${repoRel(BASE_FILE)} is not the sync base of the station of today. Run ${SYNC} (or node tools/build-template-twins.mjs).`);
+  if (views.length) { console.log(`✗ ${VIEW_HOLD_HEAD(views.length)}`); for (const v of views) for (const l of viewHoldLines(`by_variable/md/${v.name}`, v.edits, v.editIn)) console.log(l); console.log(`  ${VIEW_WHAT_TO_DO}`); }
   process.exit(1);
 }
 
@@ -119,6 +123,8 @@ const applied = [];
 const clashes = [];
 const refused = [];
 const changedFiles = [];
+const filled = []; // rows marked to write that the owner wrote
+const emptied = []; // rows the sync does not take: an emptied word, a line the table cannot hold
 const mdBack = []; // clashes settled for the JSON word: the md row is written back to it
 const kept = new Set();
 for (const it of items) {
@@ -139,6 +145,21 @@ for (const it of items) {
   const t = it.t;
   const leaf = new Map(it.tw.leaves.map((l) => [l.key, l]));
   for (const r of edits) {
+    // a row marked to write (owner Q32): the line goes in at its key, and the row leaves __to_write
+    const mark = it.tw.toWrite.get(r.key);
+    if (mark) {
+      if (!isEditableWord(r.md)) { emptied.push({ it, r, why: 'a line with a space at either end cannot be held by the table' }); continue; }
+      setAt(t.candidates, mark.steps, r.md);
+      const slots = t.__to_write.slots;
+      slots.splice(slots.findIndex((x) => x.slot === mark.slot && x.variable === mark.variable), 1);
+      if (!slots.length) delete t.__to_write;
+      if (t.$provenance !== undefined && !Array.isArray(t.$provenance)) throw new Error(`${repoRel(it.json)}: $provenance is not a list`);
+      (t.$provenance ||= []).push({ date: day, field: `candidates${r.key.startsWith('[') ? '' : '.'}${r.key}`, ruling: 'Owners Q32 and Q37 (7 December 2026): the owner wrote this line in the md twin, in a row marked to write, and tools/sync-md-to-station.mjs wrote it here', written_by: 'the owner, in the md twin', md: repoRel(it.md), to_write: { variable: mark.variable, slot: mark.slot, ...(mark.year_sign ? { year_sign: mark.year_sign } : {}) } });
+      filled.push({ it, key: r.key, to: r.md, variable: mark.variable, slot: mark.slot, year_sign: mark.year_sign });
+      continue;
+    }
+    // a word is never removed through the md: an emptied cell is not synced
+    if (!r.md.trim()) { emptied.push({ it, r, why: 'a word is never removed through the md' }); continue; }
     const l = leaf.get(r.key);
     const old = getAt(t.candidates, l.steps);
     setAt(t.candidates, l.steps, r.md);
@@ -152,15 +173,47 @@ for (const it of items) {
     (t.$provenance ||= []).push({ date: day, field: `candidates${r.key.startsWith('[') ? '' : '.'}${r.key}`, ruling: 'Owner Q37 (7 December 2026, "Edit md, sync to JSON"): the owner replaced the word in the md twin, and tools/sync-md-to-station.mjs wrote it here', md: repoRel(it.md), older_words_to: `candidates.__ore.${SET}[${JSON.stringify(k)}]` });
     applied.push({ it, key: r.key, from: old, to: r.md, oreKey: k });
   }
+  if (!applied.some((a) => a.it === it) && !filled.some((a) => a.it === it)) continue;
   it.out = lay.write(t);
   changedFiles.push(it);
 }
 
+// ---- the map's count of the lines written, for each row marked to write that was filled ----------------
+// A variable written again for each year sign counts the lines of the sign due next (per_next_sign_written). Any other
+// counts them in written, and a variable keyed by a year also in member_due_next_written (the lines of the member due
+// next). The four map steps then bring the templates, the index and the documents in step.
+let variablesOut = null;
+if (filled.length) {
+  const raw = fs.readFileSync(VARIABLES, 'utf8');
+  const lay = layoutOf(raw);
+  const doc = JSON.parse(raw);
+  const by = new Map();
+  for (const f of filled) by.set(f.variable, (by.get(f.variable) || 0) + 1);
+  for (const [id, n] of by) {
+    const i = doc.variables.findIndex((v) => v.id === id);
+    if (i < 0) throw new Error(`the map holds no variable ${id}, named by a row marked to write`);
+    const v = doc.variables[i];
+    if (v.per) {
+      if (filled.some((f) => f.variable === id && f.year_sign !== v.per_next_sign)) throw new Error(`${id}: a row marked to write is not of the sign due next, ${v.per_next_sign}`);
+      // the new count goes right after per_next_sign, so the record reads in order
+      const out = {};
+      for (const [k, x] of Object.entries(v)) { if (k === 'per_next_sign_written') continue; out[k] = x; if (k === 'per_next_sign') out.per_next_sign_written = (v.per_next_sign_written || 0) + n; }
+      doc.variables[i] = out;
+    } else if ('member_due_next' in v) {
+      const out = {};
+      for (const [k, x] of Object.entries(v)) { if (k === 'member_due_next_written') continue; out[k] = k === 'written' ? x + n : x; if (k === 'member_due_next') out.member_due_next_written = (v.member_due_next_written || 0) + n; }
+      doc.variables[i] = out;
+    } else v.written += n;
+  }
+  if (!lay.exact) throw new Error('variables.json is not in the layout the tool writes back byte for byte');
+  variablesOut = lay.write(doc);
+}
+
 // ---- the obsolete row of each folder's set of retired words ---------------
 let obsoleteOut = null;
-if (changedFiles.length) {
+if (applied.length) {
   const folderOf = (it) => path.posix.dirname(it.rel);
-  const folders = [...new Set(changedFiles.map(folderOf))].sort();
+  const folders = [...new Set(applied.map((a) => folderOf(a.it)))].sort();
   const raw = fs.readFileSync(OBSOLETE, 'utf8');
   const lay = layoutOf(raw);
   const doc = JSON.parse(raw);
@@ -196,6 +249,11 @@ async function variableTypes(list) {
 
 // ---- say what it found -----------------------------------------------------
 for (const a of applied) console.log(`${DRY ? 'would write' : 'wrote'} by_axis/json/${a.it.rel.replace(/\.md$/, '.json')} ${a.key}${a.variable ? ` (${a.variable.id})` : ''}: "${firstWords(a.from)}" -> "${firstWords(a.to)}". The old word is kept at __ore.${SET}${JSON.stringify([a.oreKey])}.`);
+for (const f of filled) console.log(`${DRY ? 'would write' : 'wrote'} by_axis/json/${f.it.rel.replace(/\.md$/, '.json')} ${f.key} (${f.variable}, the row marked to write ${f.slot}): "${firstWords(f.to)}". The row leaves __to_write.`);
+if (emptied.length) {
+  console.log(`✗ ${emptied.length} ${emptied.length === 1 ? 'row was' : 'rows were'} not synced:`);
+  for (const { it, r, why } of emptied) console.log(`    by_axis/md/${it.rel} line ${r.line}, ${r.key}: ${why}. The JSON keeps ${r.json ? `"${firstWords(r.json)}"` : 'the row as it was'}. Put the cell back, or write the line you want.`);
+}
 if (clashes.length) {
   console.log(`✗ ${clashes.length} ${clashes.length === 1 ? 'word was' : 'words were'} changed in the md and in the JSON since the twin was last written. Nothing was written for ${clashes.length === 1 ? 'it' : 'them'}:`);
   for (const { it, r } of clashes) {
@@ -216,17 +274,43 @@ if (refused.length) {
 }
 for (const k of keep.keys()) if (!kept.has(k)) console.log(`! --keep ${keep.get(k)} ${k.replace('|', ' ')}: no clash at this twin and key, nothing done.`);
 for (const { it, r } of mdBack) console.log(`${DRY ? 'would put' : 'put'} the JSON word back into by_axis/md/${it.rel} line ${r.line}, ${r.key}. The md word was "${r.md}".`);
-if (DRY) { console.log(`--dry: nothing was written (${applied.length} ${applied.length === 1 ? 'word' : 'words'} to write).`); process.exit(clashes.length || refused.length ? 1 : 0); }
+if (DRY) { console.log(`--dry: nothing was written (${applied.length} ${applied.length === 1 ? 'word' : 'words'} to replace, ${filled.length} ${filled.length === 1 ? 'row' : 'rows'} marked to write to fill).`); process.exit(clashes.length || refused.length || emptied.length ? 1 : 0); }
 
 // ---- write, then bring every view and the content file in step --------------
-for (const it of changedFiles) fs.writeFileSync(it.json, it.out);
+const before = new Map();
+const put = (file, text) => { if (!before.has(file)) before.set(file, fs.readFileSync(file, 'utf8')); fs.writeFileSync(file, text); };
+for (const it of changedFiles) put(it.json, it.out);
+if (variablesOut) put(VARIABLES, variablesOut);
+// each filled row is checked against the placeholder templates: the line must be read at its key, on the row's slot.
+// If one is not, every file this run wrote is put back as it was, and nothing is kept.
+if (filled.length) {
+  const bad = [];
+  try {
+    const { loadMap } = await import('./datamap/load.mjs');
+    const { buildTemplates } = await import('./datamap/templates.mjs');
+    const { files } = buildTemplates(loadMap(), { root: REPO });
+    for (const f of filled) {
+      const tpl = files.find((x) => x.variable === f.variable);
+      const want = `candidates${f.key.startsWith('[') ? '' : '.'}${f.key}`;
+      const ok = tpl && (JSON.parse(tpl.content).slots || []).some((x) => x.state === 'pointer' && x.at && x.at.file === repoRel(f.it.json) && x.at.key === want);
+      if (!ok) bad.push(f);
+    }
+  } catch (e) { bad.push({ key: '(the map could not be read)', variable: String(e.message || e).split('\n')[0], it: { rel: '' } }); }
+  if (bad.length) {
+    for (const [file, text] of before) fs.writeFileSync(file, text);
+    console.log(`✗ ${bad.length} ${bad.length === 1 ? 'line' : 'lines'} written in a row marked to write would not be read by the map at ${bad.length === 1 ? 'its' : 'their'} key, so nothing of this run was kept (every file is as it was):`);
+    for (const f of bad) console.log(`    by_axis/md/${f.it.rel} ${f.key} (${f.variable})`);
+    console.log('  The place of the line needs a ruling. Tell the director which row it was.');
+    process.exit(1);
+  }
+}
 for (const { it, r } of mdBack) {
   const lines = fs.readFileSync(it.md, 'utf8').split('\n');
   const at = r.line - 1;
   lines[at] = lines[at].replace(/^(\|\s*`[^`]+`\s*\|).*\|\s*$/, (_, head) => `${head} ${encodeWord(r.json)} |`);
   fs.writeFileSync(it.md, lines.join('\n'));
 }
-if (obsoleteOut) fs.writeFileSync(OBSOLETE, obsoleteOut);
+if (obsoleteOut) put(OBSOLETE, obsoleteOut);
 const run = (argv) => { const r = spawnSync(process.execPath, argv, { cwd: APP, stdio: 'inherit' }); return r.status === 0; };
 const steps = changedFiles.length
   ? [['tools/build-data-var-map.mjs'], ['tools/build-template-twins.mjs'], ['tools/build-data-var-map.mjs'], ['tools/build-data-var-map.mjs', '--check'], ['tools/build-reading-content.mjs']]
@@ -234,7 +318,8 @@ const steps = changedFiles.length
 const failed = [];
 for (const s of steps) { console.log(`\n> node ${s.join(' ')}`); if (!run(s)) failed.push(s.join(' ')); }
 console.log('');
-console.log(`${applied.length} ${applied.length === 1 ? 'word' : 'words'} written into ${changedFiles.length} station ${changedFiles.length === 1 ? 'file' : 'files'}${obsoleteOut ? `, the set __ore.${SET} named in datamap/obsolete.json` : ''}.`);
-if (applied.length) console.log('The content file holds the new words. Until B26 moves every screen to the content file, some screens read a copy of a word in code: npm run check names each copy that now differs from the station and the tool that writes it. Writing those copies changes the live app, so it waits for the director.');
+if (filled.length) console.log(`${filled.length} ${filled.length === 1 ? 'row' : 'rows'} marked to write filled, counted in datamap/variables.json.`);
+console.log(`${applied.length} ${applied.length === 1 ? 'word' : 'words'} replaced and ${filled.length} ${filled.length === 1 ? 'row' : 'rows'} marked to write filled, in ${changedFiles.length} station ${changedFiles.length === 1 ? 'file' : 'files'}${obsoleteOut ? `, the set __ore.${SET} named in datamap/obsolete.json` : ''}.`);
+if (applied.length || filled.length) console.log('The content file holds the new words. Until B26 moves every screen to the content file, some screens read a copy of a word in code: npm run check names each copy that now differs from the station and the tool that writes it. Writing those copies changes the live app, so it waits for the director.');
 if (failed.length) console.log(`✗ ${failed.length === 1 ? 'A step' : `${failed.length} steps`} ended with exit 1: ${failed.join(', ')}. See above.`);
-process.exit(clashes.length || refused.length || failed.length ? 1 : 0);
+process.exit(clashes.length || refused.length || emptied.length || failed.length ? 1 : 0);

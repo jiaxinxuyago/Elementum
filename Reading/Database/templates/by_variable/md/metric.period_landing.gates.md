@@ -41,3 +41,4 @@ One row a member.
 | `month` | Month Gate · The Rising Chapter | computed by the engine, never written |
 | `day` | Day Gate · The Home Chapter | computed by the engine, never written |
 | `hour` | Hour Gate · The Late Chapter | computed by the engine, never written |
+<!-- view seal 84559106d820 b2aae3b08814e3b05da0e3b02cb2e3b08c834199183ac47e633d54bcc1dc0ad3574d874d8fe04c78836eb9f83c7f62bcbc0ae3b0ecafe3b007d7e3b03ed45c84e3b06472e3b0e3dae3b0c62c23ccc35ad14bb0fb0123e3b0 -->

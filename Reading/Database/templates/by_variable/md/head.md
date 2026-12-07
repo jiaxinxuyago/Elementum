@@ -55,3 +55,4 @@ Note: The yang Day Master's wording. The yin one reads ELEMENT_PAIR.head_yin.
 | **Water core × Earth — the Duty** | 水_土 | Earth shapes {the archetype} | [`ELEMENT_PAIR/水_土.md`](../../by_axis/md/ELEMENT_PAIR/%E6%B0%B4_%E5%9C%9F.md) |
 | **Water core × Metal — the Root** | 水_金 | Metal seasons {the archetype} | [`ELEMENT_PAIR/水_金.md`](../../by_axis/md/ELEMENT_PAIR/%E6%B0%B4_%E9%87%91.md) |
 | **Water core × Water — the Core** | 水_水 | Water widens {the archetype} | [`ELEMENT_PAIR/水_水.md`](../../by_axis/md/ELEMENT_PAIR/%E6%B0%B4_%E6%B0%B4.md) |
+<!-- view seal a08dbe4cb34a 7e2fe3b0221f62b61c0ae3b0d05d2cb2e3b0bb75e3b05da0e3b050fc1824ad2be3b03177e3b0f5e68d3881a394a4e3b01779e3b0c2e5e3b0af07e3b0dada4da1bb9eb426de5d35854f55aa09900e6311e237198de15bec59128651424ad93ed31615dbd9f029b81223facf068b4e0c7689d9e3b0 -->

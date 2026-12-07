@@ -61,3 +61,4 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_almanac.
 | `repeat_month` | written |   | `TEMPLATED tpl_almanac · favours_land.repeat.month` | Clearing a backlog\|a fresh brief |
 | `repeat_day` | written |   | `TEMPLATED tpl_almanac · favours_land.repeat.day` | Breaking a home routine\|the same evenings |
 | `repeat_hour` | written |   | `TEMPLATED tpl_almanac · favours_land.repeat.hour` | A revised plan for later\|the original draft |
+<!-- view seal f60427027418 a638e3b08814e3b05da0e3b02cb2e3b08c83419926e81681593434489ad70ad3574de3b61e008d4d4c7880bc3c7f73e1e3b0ecafe3b007d7e3b00340d45175bae3b076bae3b0d360e3b0735c12af4911d4e63c6ac561e7558bce9245d9ce9b831c19d9b6f81d53621665841ec25601918f46f3f9f6347804e0a5df8b8e33e3b0 -->

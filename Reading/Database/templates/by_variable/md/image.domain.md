@@ -46,3 +46,4 @@ One row a member.
 | `Health` | painted |
 | `Mind` | painted |
 | `Growth` | painted |
+<!-- view seal 24b9b3af19e5 d698e3b08814e3b05da0e3b02cb2e3b08c83419913c50a6524d4c3b5df3e0ad3574d083fe6358d4d4c78b1376c703c7fe1d9e3b0ecafe3b007d7e3b0f527dafa1e56e3b0b602e3b0e3dae3b0479c419991416e87ab8fcf12839dee9c298550c6e3b0 -->

@@ -243,10 +243,13 @@ export function loadMap(opts = {}) {
           if (typeof sign !== 'string' || !(pa.members || []).map(String).includes(sign)) fail('per_next_sign is not a sign of the calendar axis', `${i}: ${JSON.stringify(sign)} is not one of the ${pa.count} members of ${v.per}`)
           else if ((v.per_signs_written || []).includes(sign)) fail('per_next_sign is a sign already written', `${i}: ${sign} is in per_signs_written. Name the sign that is due after it, or take the field out`)
         }
+        // the lines of the sign due next written so far (B30): a whole number, at most the units of a sign
+        if ('per_next_sign_written' in v && (!('per_next_sign' in v) || !Number.isInteger(v.per_next_sign_written) || v.per_next_sign_written < 0 || v.per_next_sign_written > v.units)) fail('per_next_sign_written', `${i}: a whole number from 0 to units, on a variable that names per_next_sign`)
         ;(varsByAxis[v.per] ||= []).push(v)
       }
     } else {
-      for (const k of ['per_count', 'per_written', 'per_signs_written', 'per_due_next', 'per_next_sign']) if (k in v) fail('a per key on a variable with no per', `${i}: ${k}`)
+      if ('member_due_next_written' in v && (!('member_due_next' in v) || !Number.isInteger(v.member_due_next_written) || v.member_due_next_written < 0 || v.member_due_next_written > v.units / v.count)) fail('member_due_next_written', `${i}: a whole number from 0 to the units of one member, on a variable that names member_due_next`)
+      for (const k of ['per_count', 'per_written', 'per_signs_written', 'per_due_next', 'per_next_sign', 'per_next_sign_written']) if (k in v) fail('a per key on a variable with no per', `${i}: ${k}`)
       // The member due next of a variable keyed by a year (owner Q36, 7 December 2026: the next sign only). Its cells
       // are to write. The cells of every other member not written are not due yet.
       if ('member_due_next' in v) {
@@ -415,12 +418,17 @@ const countBy = (list, fn) => {
 // The units of the year sign due next: for a variable written again for each year sign that names the sign
 // (per_next_sign), the need of one sign, which is its units. Nothing for any other variable.
 export const dueOfSign = (v) => (v.per && v.per_next_sign ? v.units : 0)
+// The units of the sign due next that are still to write: the sign, less the lines of it written so far
+// (per_next_sign_written, counted by tools/sync-md-to-station.mjs when the owner writes one in an md twin, B30).
+export const dueLeftOf = (v) => Math.max(0, dueOfSign(v) - (v.per_next_sign_written || 0))
 // A variable keyed by a year (JIAZI, WORLD_YEAR) that names its member due next (member_due_next, owner Q36): the
 // cells of that member are to write, the units of one member. The other units missing are not due yet.
-export const notDueOf = (v) => (!v.per && v.member_due_next && v.type !== 'metric' && v.type !== 'derived' ? Math.max(0, v.units - v.written - v.units / v.count) : 0)
+// A line of the member due next written already (member_due_next_written, counted by tools/sync-md-to-station.mjs, B30)
+// is in written and comes off the cells of that member, not off the members not due.
+export const notDueOf = (v) => (!v.per && v.member_due_next && v.type !== 'metric' && v.type !== 'derived' ? Math.max(0, v.units - v.written - (v.units / v.count - (v.member_due_next_written || 0))) : 0)
 // What the map counts as to write for a variable: the sign due next for a line written again for each year sign,
 // else the units missing less those not due yet. Nothing for a metric or a derived fact.
-export const toWriteOf = (v) => (v.type === 'metric' || v.type === 'derived' ? 0 : v.per ? dueOfSign(v) : Math.max(0, v.units - v.written) - notDueOf(v))
+export const toWriteOf = (v) => (v.type === 'metric' || v.type === 'derived' ? 0 : v.per ? dueLeftOf(v) : Math.max(0, v.units - v.written) - notDueOf(v))
 // The signs due next, said one sign at a time: "戊申 (92 units on 6 variables) and the lived form of 丙午 (92 units on
 // 6 variables)". A sign whose variables are all lived forms is said as a lived form.
 export function signsDueWords(vars) {
@@ -429,7 +437,7 @@ export function signsDueWords(vars) {
   const nf = (n) => Number(n).toLocaleString('en-US')
   const one = (sign) => {
     const of = due.filter((v) => v.per_next_sign === sign)
-    const units = of.reduce((n, v) => n + dueOfSign(v), 0)
+    const units = of.reduce((n, v) => n + dueLeftOf(v), 0)
     const lived = of.every((v) => v.id.includes('lived.'))
     return `${lived ? 'the lived form of ' : ''}${sign} (${nf(units)} units on ${nf(of.length)} variable${of.length === 1 ? '' : 's'})`
   }
@@ -464,7 +472,7 @@ export function totalsOf(map) {
       dormant_units: sum(dormant, (v) => v.units),
       year_need: sum(per, (v) => v.units) + (written ? sum(cal, (v) => v.forms * v.alternates) : 0),
       year_written: sum([...per, ...cal], (v) => v.written),
-      sign_due: sum(per, dueOfSign),
+      sign_due: sum(per, dueLeftOf),
     }
   })
   const all = { type: 'all' }

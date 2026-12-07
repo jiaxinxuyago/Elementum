@@ -38,3 +38,4 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_ladder.j
 | Member | State | Form | Station key | Text |
 |---|---|---|---|---|
 | `one` | written |   | `circle_close` | Who in your life is one? |
+<!-- view seal 9f9f58d32093 ac74e3b08814e3b05da0e3b02cb2e3b08c834199ef4d4d6f593476aa6fbc0ad3574dd917ec828d4d4c783af23c7f1b0fe3b0ecafe3b007d7e3b093b9ef313cbde3b0a927e3b01d93e3b0735c12af104be3b0 -->

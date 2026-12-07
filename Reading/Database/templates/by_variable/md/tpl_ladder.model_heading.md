@@ -37,3 +37,4 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_ladder.j
 | Member | State | Form | Station key | Text |
 |---|---|---|---|---|
 | `one` | written |   | `model_heading` | Everyone holds all five elements. In you, each one runs a part of your life. |
+<!-- view seal d0b755e24b9d 46bbe3b08814e3b05da0e3b02cb2e3b08c83419977421934593476aa6fbc0ad3574dd917ec828d4d4c78bc093c7f1b0fe3b0ecafe3b007d7e3b0fb0fe184e3b0a927e3b01d93e3b0735c12af345ce3b0 -->

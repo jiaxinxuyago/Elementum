@@ -57,3 +57,4 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_year.jso
 | `guasu` | not written for (see to_write in the record) |   |   |   |
 | `kuigang` | written |   | `lived.title.star.kuigang` | A will that did not bend |
 | `kongwang` | written |   | `lived.title.star.kongwang` | The thing that came up empty |
+<!-- view seal 4848d531b34d 4e0de3b08814e3b05da0e3b02cb2e3b08c834199f85b4652e23009d9f285e9660ad3574d0a11e6358d4d4c787e193c7f62bc29dce3b0ecafe3b007d7e3b0ef13342ae3b0a3e3e3b092d7e3b0735c12af6ad64cef5a4cde14fd08ae864d98c85fcd29838183c6696e0e2a58f4775e033b4992678e0746e3b0 -->

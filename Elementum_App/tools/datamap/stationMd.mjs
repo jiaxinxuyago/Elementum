@@ -112,6 +112,42 @@ const readOnlyCell = (v) => {
 };
 const keyCell = (key, editable) => `\`${key.replace(/\|/g, '\\|')}\`${editable ? '' : ' · read-only'}`;
 
+// ---- the rows marked to write (owner Q32), and where a written line goes ----------------------------------
+// A row of __to_write is an empty slot of the map. Its line goes into candidates at the key a written line of the same
+// kind has, with the sign or the member changed: animal.戊申.clash.year beside animal.丁未.clash.year, world.戊申.asks
+// (member 2028) beside world.丙午.asks. Where the station holds no line of that kind, the row has no place yet and stays
+// read-only. The sync checks each place against the placeholder templates before it keeps a line.
+const SIGN = /^[甲乙丙丁戊己庚辛壬癸][子丑寅卯辰巳午未申酉戌亥]$/;
+const signOfYear = (y) => '甲乙丙丁戊己庚辛壬癸'[(((y - 4) % 10) + 10) % 10] + '子丑寅卯辰巳午未申酉戌亥'[(((y - 4) % 12) + 12) % 12];
+export const NO_PLACE = 'the station holds no line of its kind to take a key from, so where the line goes waits for a ruling';
+export function toWritePlace(t, x) {
+  if (!x || x.state !== 'empty') return { why: (x && x.why) || `marked ${x && x.state}` };
+  const units = t.candidates && t.candidates.units;
+  const pre = `${t.$archetype} · `;
+  if (!units || typeof units !== 'object' || Array.isArray(units) || typeof x.variable !== 'string' || !x.variable.startsWith(pre) || typeof x.slot !== 'string') return { why: NO_PLACE };
+  const fam = x.variable.slice(pre.length);
+  const keys = Object.keys(units);
+  let target = null;
+  const st = x.slot.split('.');
+  const at = st.findIndex((p) => SIGN.test(p));
+  if (x.slot.startsWith(`${fam}.`) && at >= 0) {
+    // the slot is named as its line will be keyed: a written line of another sign has the same key
+    if (keys.some((k) => { const kt = k.split('.'); return k !== x.slot && kt.length === st.length && kt.every((p, i) => (i === at ? SIGN.test(p) : p === st[i])); })) target = x.slot;
+  } else {
+    const sign = x.year_sign || (SIGN.test(String(x.member)) ? String(x.member) : /^\d{4}$/.test(String(x.member)) ? signOfYear(Number(x.member)) : null);
+    const form = x.slot.includes(' · ') ? x.slot.split(' · ').slice(1).join(' · ') : '';
+    for (const k of sign ? keys : []) {
+      if (!k.startsWith(`${fam}.`)) continue;
+      const rest = k.slice(fam.length + 1).split('.');
+      if (rest.filter((p) => SIGN.test(p)).length !== 1 || rest.filter((p) => !SIGN.test(p)).join('.') !== form) continue;
+      target = `${fam}.${rest.map((p) => (SIGN.test(p) ? sign : p)).join('.')}`;
+      break;
+    }
+  }
+  if (!target || target in units) return { why: NO_PLACE };
+  return { steps: ['units', target], key: addressOf(['units', target]) };
+}
+
 // A twin's path from the md tree, `STEM/jia.md`, gives the way up to templates/ for its links.
 const upTo = (mdRel, n) => '../'.repeat(mdRel.split('/').length - 1 + n);
 
@@ -139,7 +175,9 @@ export function twinOf(t, axis, mdRel) {
   const { __ore, ...vars } = t.candidates || {};
   const leaves = leavesOf(t.candidates);
   const words = new Map();
-  if (leaves.length) {
+  const toWrite = new Map(); // key -> the row of __to_write a line written there fills
+  const marked = t.__to_write && Array.isArray(t.__to_write.slots) ? t.__to_write.slots : [];
+  if (leaves.length || marked.length) {
     L.push(WORDS_HEAD);
     L.push('');
     L.push('| Key | Words |');
@@ -148,6 +186,15 @@ export function twinOf(t, axis, mdRel) {
       const ed = isEditableWord(l.value);
       if (ed) words.set(l.key, l.value);
       L.push(`| ${keyCell(l.key, ed)} | ${ed ? encodeWord(l.value) : readOnlyCell(l.value)} |`);
+    }
+    // the rows marked to write: empty, at the key the line will have, or read-only with the reason
+    for (const x of marked) {
+      const place = toWritePlace(t, x);
+      if (place.key && !words.has(place.key)) {
+        words.set(place.key, '');
+        toWrite.set(place.key, { slot: x.slot, variable: x.variable, year_sign: x.year_sign || null, steps: place.steps });
+        L.push(`| \`${place.key.replace(/\|/g, '\\|')}\` · to write |  |`);
+      } else L.push(`| \`${esc(x.slot)}\` · read-only | (to write, ${esc(x.variable ?? '')}: ${esc(place.why || NO_PLACE)}) |`);
     }
     L.push('');
   } else if (!__ore && !Object.keys(vars).length) {
@@ -166,20 +213,21 @@ export function twinOf(t, axis, mdRel) {
   }
   // B27 (owner Q32): the empty marked slots, one for each unit the map counts that the station does not hold yet.
   // Outside candidates, so no generator and no content file reads them. Shown here so a writer sees what waits.
-  const toWrite = t.__to_write;
-  if (toWrite && Array.isArray(toWrite.slots) && toWrite.slots.length) {
-    const open = toWrite.slots.filter((x) => x.state === 'empty').length;
-    L.push(`## To write (${open} empty marked ${open === 1 ? 'slot' : 'slots'}${toWrite.slots.length > open ? `, ${toWrite.slots.length - open} marked unreachable` : ''}, never shown to a reader, read-only here)`);
+  if (marked.length) {
+    const open = marked.filter((x) => x.state === 'empty').length;
+    L.push(`## To write (${open} empty marked ${open === 1 ? 'row' : 'rows'}${marked.length > open ? `, ${marked.length - open} not to write now` : ''}, never shown to a reader)`);
     L.push('');
-    if (toWrite.note) { L.push(esc(toWrite.note)); L.push(''); }
-    L.push('| Slot | Variable | Member | State | Value | Why |');
-    L.push('|---|---|---|---|---|---|');
-    for (const x of toWrite.slots) L.push(`| \`${esc(x.slot)}\` | ${esc(x.variable ?? '')} | ${esc([x.year_sign, x.member].filter(Boolean).join(' '))} | ${esc(x.state ?? '')} | ${cell(x.value) ?? esc(JSON.stringify(x.value))} | ${esc(x.why ?? '')} |`);
+    L.push(`Read-only list. ${toWrite.size} of these rows can be written now: each is a row marked "to write" in the table above, at the key its line will have. Type the line there and sync. The others wait for a place in the station, and the table says why.`);
+    L.push('');
+    if (t.__to_write.note) { L.push(esc(t.__to_write.note)); L.push(''); }
+    L.push('| Slot | Variable | Member | State | Why |');
+    L.push('|---|---|---|---|---|');
+    for (const x of marked) L.push(`| \`${esc(x.slot)}\` | ${esc(x.variable ?? '')} | ${esc([x.year_sign, x.member].filter(Boolean).join(' '))} | ${esc(x.state ?? '')} | ${esc(x.why ?? '')} |`);
     L.push('');
   }
   const text = L.join('\n');
   const p = parseTwin(text);
-  return { text, words, leaves, skel: p.skel, keys: p.keys, rows: p.rows };
+  return { text, words, toWrite, leaves, skel: p.skel, keys: p.keys, rows: p.rows };
 }
 
 // ---- reading a twin back --------------------------------------------
@@ -208,9 +256,9 @@ export function parseTwin(text) {
     if (line.startsWith('## ')) inWords = line.trimEnd() === WORDS_HEAD;
     if (inWords && line.startsWith('|')) {
       const cells = splitRow(line);
-      const m = cells && cells.length === 2 ? /^`([^`]+)`$/.exec(cells[0]) : null;
+      const m = cells && cells.length === 2 ? /^`([^`]+)`( · to write)?$/.exec(cells[0]) : null;
       if (m) {
-        rows.push({ key: m[1].replace(/\\\|/g, '|'), word: decodeWord(cells[1]), line: i + 1 });
+        rows.push({ key: m[1].replace(/\\\|/g, '|'), word: decodeWord(cells[1]), line: i + 1, toWrite: Boolean(m[2]) });
         skelLines.push(`| ${cells[0]} | \u0000 |`);
         return;
       }
@@ -301,3 +349,45 @@ export function compareTwin(cur, tw, entry) {
 // The first words of a text, for a message.
 export const firstWords = (s, n = 70) => { const t = String(s ?? '').replace(/\n/g, '⏎'); return t.length > n ? `${t.slice(0, n)}…` : t; };
 export { rel as repoRel };
+
+// ---- the seal of a read-only view (by_variable/md) ------------------------------------------------------
+// Each page of by_variable/md ends in one line, <!-- view seal <hash> <a short hash a line> -->, written by the tool that
+// writes the page (the twin tool for a pivot, stationViews.mjs for a record and for the map block of a pivot). A page
+// whose text no longer gives its seal was changed by hand: the twin tool and the map tool leave it as it is and say
+// where its words are edited, and --restore keeps a copy and writes it again. A page with no seal is not judged.
+const SEAL_HEAD = '<!-- view seal ';
+const h4 = (l) => sha(l, 4);
+export function unsealView(text) {
+  const i = text.lastIndexOf(`\n${SEAL_HEAD}`);
+  const m = i >= 0 ? /^<!-- view seal ([0-9a-f]{12}) ([0-9a-f]*) -->\s*$/.exec(text.slice(i + 1)) : null;
+  return m ? { body: text.slice(0, i + 1), seal: m[1], parts: m[2] } : { body: text, seal: null, parts: '' };
+}
+export function sealView(text) {
+  let body = unsealView(text).body;
+  if (!body.endsWith('\n')) body += '\n';
+  const b = norm(body);
+  return `${body}${SEAL_HEAD}${sha(b, 12)} ${b.split('\n').map(h4).join('')} -->\n`;
+}
+// null when the page is as a tool wrote it (or has no seal), else the lines changed by hand, at most six.
+export function viewHandEdits(text) {
+  const u = unsealView(text);
+  if (!u.seal) return null;
+  const b = norm(u.body);
+  if (sha(b, 12) === u.seal) return null;
+  const lines = b.split('\n');
+  const parts = u.parts.match(/.{4}/g) || [];
+  const out = [];
+  for (let i = 0; i < Math.min(lines.length, parts.length) && out.length < 6; i++) if (h4(lines[i]) !== parts[i]) out.push({ line: i + 1, text: lines[i] });
+  if (lines.length !== parts.length) out.push({ line: 0, text: `${Math.abs(lines.length - parts.length)} ${Math.abs(lines.length - parts.length) === 1 ? 'line' : 'lines'} ${lines.length > parts.length ? 'added' : 'removed'}` });
+  return out.length ? out : [{ line: 0, text: '(a change inside a line the tool cannot place)' }];
+}
+// The twins a view links to: where the words it shows are edited.
+export const viewEditIn = (text) => [...new Set([...String(text).matchAll(/\(\.\.\/\.\.\/by_axis\/md\/([^)]+\.md)\)/g)].map((m) => { try { return decodeURI(m[1]); } catch { return m[1]; } }))];
+export const VIEW_HOLD_HEAD = (n) => `${n} read-only ${n === 1 ? 'page' : 'pages'} of by_variable/md ${n === 1 ? 'was' : 'were'} changed by hand since a tool wrote ${n === 1 ? 'it' : 'them'}. ${n === 1 ? 'It is' : 'They are'} left exactly as ${n === 1 ? 'it is' : 'they are'}, so nothing typed is lost:`;
+export function viewHoldLines(file, edits, editIn) {
+  const out = [`    ${file}`];
+  for (const e of edits) out.push(`      ${e.line ? `line ${e.line}: ` : ''}${firstWords(e.text, 120)}`);
+  out.push(`      Its words are edited in ${editIn.length ? editIn.slice(0, 6).map((x) => `by_axis/md/${x}`).join(', ') + (editIn.length > 6 ? ` and ${editIn.length - 6} more twins` : '') : 'no twin: the page shows the map, which is edited in Reading/Database/datamap'}.`);
+  return out;
+}
+export const VIEW_WHAT_TO_DO = 'A page of by_variable/md is a view and is never synced. Make the change in the twin named under it (then run node tools/sync-md-to-station.mjs), then run node tools/build-template-twins.mjs --restore: it keeps a copy of each page changed by hand under Reading/Database/_archive/md_restored/ and writes it again.';

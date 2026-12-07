@@ -47,3 +47,4 @@ One row a member.
 | `sign-repeat` | drawn |
 | `sign-star` | drawn |
 | `sign-void` | drawn |
+<!-- view seal f167b71f7f1d 0a2ee3b08814e3b05da0e3b02cb2e3b08c834199000bf1ec8ca8aa323fd40ad3574d083fe6358d4d4c7818c843293c7f5378e3b0ecafe3b007d7e3b045c018dec3e1344de3b04f55e3b0e3dae3b0479c4199ce2560508cbb88e875c74721291fcf62e3b0 -->

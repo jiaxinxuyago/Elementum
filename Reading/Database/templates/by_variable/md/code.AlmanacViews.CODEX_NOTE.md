@@ -37,3 +37,4 @@ Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 Members: `What is BaZi?`, `Day Master`, `The Five Elements`, `The Council`, `Life Chapters`, `Clashes & Combinations`, `Void & Empty Branch`, `Yin / Yang Polarity`.
 
 Written: 4 of 4 units. The content is not station text, so it is not listed here. See "Lives today" above.
+<!-- view seal 5fb2e557e065 e707e3b08814e3b05da0e3b02cb2e3b08c83419984be083ae23068b31243757f0ad3574da289175f8d4d4c787a7a3c7f8ae5f8a5e3b0ecafe3b007d7e3b0af461232e3b02efee3b05625e3b06306e3b0 -->
