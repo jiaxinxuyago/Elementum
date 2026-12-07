@@ -334,3 +334,11 @@ The owner asked, verbatim: "2 questions: 1. Are folders named after 00_ the actu
 | # | Item | Status |
 |---|---|---|
 | B30 | Q37: the md files can be edited. Each md line carries its address, a tool writes md edits into the station JSON and rebuilds the content file, `npm run check` fails if md and JSON disagree, and if both were changed the tool stops and shows the clash | todo |
+
+The owner, 22:04 UTC, 7 December, verbatim: "So after this push, we would see one large json file with all the md files for each varaibles and axes?" Answered by the director. Then, verbatim: "Will old data files be removed or stored in a ORE folder and it will not affect the app running, presenting all the reading content? QA sweep after you are done with the entire database structuring and retire old files if not needed. If the new md and json file already recorded the reading data and migrate over to the new structure, the old ones can be deleted. What do you think"
+
+The director's view, given to the owner (Q38): a copy whose every word is proved in a station JSON is deleted, not kept: the hand-typed copies in app code, the generated content modules of the six old tools, and the tools no longer needed. Git keeps their history. Retired words (`__ore` inside a station) and retired whole files (`Reading/Database/_archive/`) stay: they are the only place an old wording lives outside git history, they are small, and neither reaches the app, because the content file is built from live words only. Deletion happens only after the full QA sweep passes.
+
+| # | Item | Status |
+|---|---|---|
+| B31 | After the last B26 batch: the full QA sweep (route, journey and schema sweeps, every route's text as Free, Seeker and Advisor against a baseline taken before B26, the dev link walk, the content check), then delete every copy proved redundant and list each deleted file with the station that holds its words | todo, after B26 |
