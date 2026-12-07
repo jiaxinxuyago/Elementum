@@ -1,0 +1,105 @@
+## ce60135 Data var map B21: six notes of the check on the map tools
+ .../src/components/dev/dataVarMap.generated.json   |   2 +-
+ Elementum_App/tools/build-data-var-map.mjs         |  29 +++-
+ Elementum_App/tools/datamap/docs.mjs               |   2 +-
+ Elementum_App/tools/datamap/recount.mjs            | 154 ++++++++++++++++-----
+ Elementum_App/tools/datamap/set-count.mjs          |   8 +-
+ Elementum_App/tools/datamap/xlsx.mjs               |  54 +++++++-
+ Elementum_App/tools/qa-data-var-map.mjs            |  14 +-
+ Reading/Database/REA_03_generation_schema.xlsx     | Bin 519773 -> 520239 bytes
+ Reading/Database/datamap/README.md                 |  10 +-
+ Reading/Database/datamap/_generated.json           |  10 +-
+ Reading/Database/datamap/_recount.json             |  12 +-
+ Reading/Database/datamap/obsolete.json             |   2 +-
+ Reading/Database/datamap/pages.json                |   6 +-
+ Reading/Database/datamap/variables.json            |  22 +--
+ .../templates/by_axis/json/00_NAMED/GATE/README.md |   2 +-
+ .../GATE/code.positions.GATES.template.json        |   6 +-
+ .../templates/by_axis/json/CONDITION/README.md     |   2 +-
+ .../templates/by_axis/json/ELEMENT/README.md       |   2 +-
+ .../code.archetypeSchema.ELEMENTS.template.json    |   8 +-
+ .../templates/by_axis/md/00_NAMED/GATE/README.md   |   2 +-
+ .../templates/by_axis/md/CONDITION/README.md       |   2 +-
+ .../templates/by_axis/md/ELEMENT/README.md         |   2 +-
+ .../json/code.archetypeSchema.ELEMENTS.json        |   4 +-
+ .../by_variable/json/code.positions.GATES.json     |   2 +-
+ .../templates/by_variable/json/defline.json        |   2 +-
+ .../md/code.archetypeSchema.ELEMENTS.md            |   2 +-
+ .../by_variable/md/code.positions.GATES.md         |   2 +-
+ .../Database/templates/by_variable/md/defline.md   |   2 +-
+ Reading/Documents/REA_01_Archetype_System.md       |   4 +-
+ .../Documents/REA_03A_Data_Variable_Map_Pages.md   |   2 +-
+ .../Documents/REA_03_Reading_Generation_Schema.md  |  22 +--
+ 31 files changed, 285 insertions(+), 108 deletions(-)
+
+## c0dafad Data var map B14: the five dead TEMPLATED files move to the archive
+ .../src/components/dev/dataVarMap.generated.json   |   2 +-
+ Elementum_App/tools/export-reading-templates.mjs   |  16 ++++++-------
+ Reading/Database/README.md                         |   8 +++----
+ Reading/Database/REA_03_generation_schema.xlsx     | Bin 520239 -> 520370 bytes
+ .../_archive/templates/TEMPLATED/README.md         |  13 +++++++++++
+ .../templates}/TEMPLATED/tpl_carry_row.json        |   0
+ .../templates}/TEMPLATED/tpl_carry_row.md          |   0
+ .../TEMPLATED/tpl_pattern_conclusion.json          |   0
+ .../templates}/TEMPLATED/tpl_pattern_conclusion.md |   0
+ .../templates}/TEMPLATED/tpl_pool_bridge.json      |   0
+ .../templates}/TEMPLATED/tpl_pool_bridge.md        |   0
+ .../templates}/TEMPLATED/tpl_pool_note.json        |   0
+ .../templates}/TEMPLATED/tpl_pool_note.md          |   0
+ .../templates}/TEMPLATED/tpl_presence_frames.json  |   0
+ .../templates}/TEMPLATED/tpl_presence_frames.md    |   0
+ Reading/Database/datamap/_generated.json           |   6 ++---
+ Reading/Database/datamap/_recount.json             |   2 +-
+ Reading/Database/datamap/obsolete.json             |  24 +++++++++----------
+ .../by_axis/json/TEMPLATED/00_ORE_FILES.md         |   4 +---
+ .../templates/by_axis/json/TEMPLATED/README.md     |  16 ++++++-------
+ .../Database/templates/by_axis/json/_ORDER.json    |   5 ----
+ .../templates/by_axis/md/TEMPLATED/00_ORE_FILES.md |   4 +---
+ .../templates/by_axis/md/TEMPLATED/README.md       |  16 ++++++-------
+ Reading/Documents/REA_01_Archetype_System.md       |   4 ++--
+ .../Documents/REA_03A_Data_Variable_Map_Pages.md   |   2 +-
+ .../Documents/REA_03_Reading_Generation_Schema.md  |  26 ++++++++++-----------
+ 26 files changed, 76 insertions(+), 72 deletions(-)
+
+## cbe5396 Data var map B13: the April profile page, 18 field cards and 23 rewrite stations archived
+ .../json/STEM_BAND/geng_concentrated.fable-v07p.json      |  0
+ .../\345\234\237_\345\201\217\345\215\260.fable-v07p.md"  |  0
+ .../\346\234\250_\345\201\217\350\264\242.fable-v07p.md"  |  0
+ .../\346\234\250_\346\255\243\350\264\242.fable-v07p.md"  |  0
+ .../\346\260\264_\344\274\244\345\256\230.fable-v07p.md"  |  0
+ .../\346\260\264_\351\243\237\347\245\236.fable-v07p.md"  |  0
+ .../\347\201\253_\344\270\203\346\235\200.fable-v07p.md"  |  0
+ .../\351\207\221_\345\212\253\350\264\242.fable-v07p.md"  |  0
+ .../\351\207\221_\346\257\224\350\202\251.fable-v07p.md"  |  0
+ .../ELEMENT_PAIR/\351\207\221_\345\234\237.fable-v07p.md" |  0
+ .../ELEMENT_PAIR/\351\207\221_\346\234\250.fable-v07p.md" |  0
+ .../ELEMENT_PAIR/\351\207\221_\346\260\264.fable-v07p.md" |  0
+ .../ELEMENT_PAIR/\351\207\221_\347\201\253.fable-v07p.md" |  0
+ .../ELEMENT_PAIR/\351\207\221_\351\207\221.fable-v07p.md" |  0
+ .../fable-v07p/by_axis/md/STEM/geng.fable-v07p.md         |  0
+ .../by_axis/md/STEM_BAND/geng_concentrated.fable-v07p.md  |  0
+ ...EMENT_GOD.fn_reading.catalyst.ledger[].fable-v07p.json |  0
+ ...EMENT_GOD.fn_reading.friction.ledger[].fable-v07p.json |  0
+ .../json/ELEMENT_PAIR.carry.catalyst.fable-v07p.json      |  0
+ .../json/ELEMENT_PAIR.carry.friction.fable-v07p.json      |  0
+ .../json/ELEMENT_PAIR.carry.wide.fable-v07p.json          |  0
+ .../json/ELEMENT_PAIR.cta_verdict.fable-v07p.json         |  0
+ .../ELEMENT_PAIR.function.advise_catalyst.fable-v07p.json |  0
+ .../ELEMENT_PAIR.function.advise_friction.fable-v07p.json |  0
+ ...MENT_PAIR.function.definition_catalyst.fable-v07p.json |  0
+ ...MENT_PAIR.function.definition_friction.fable-v07p.json |  0
+ .../json/ELEMENT_PAIR.mechanism.base.fable-v07p.json      |  0
+ .../ELEMENT_PAIR.mechanism.catalyst_turn.fable-v07p.json  |  0
+ .../ELEMENT_PAIR.mechanism.friction_turn.fable-v07p.json  |  0
+ .../by_variable/json/STEM.dm_overview.fable-v07p.json     |  0
+ .../by_variable/json/STEM.gifts[].fable-v07p.json         |  0
+ .../by_variable/json/STEM.manifesto.fable-v07p.json       |  0
+ .../by_variable/json/STEM.shadows[].fable-v07p.json       |  0
+ .../json/STEM_BAND.self_card.face.fable-v07p.json         |  0
+ .../json/STEM_BAND.self_card.presence.fable-v07p.json     |  0
+ .../json/STEM_BAND.yourNature_desc.fable-v07p.json        |  0
+ .../{ => _archive}/elementum_profile_database.html        |  0
+ Reading/Documents/REA_01_Archetype_System.md              |  2 +-
+ Reading/Documents/REA_02_Concept_Dictionary.md            |  2 +-
+ 985 files changed, 41 insertions(+), 20 deletions(-)
+

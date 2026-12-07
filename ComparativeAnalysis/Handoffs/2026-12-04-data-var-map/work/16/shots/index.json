@@ -1,0 +1,614 @@
+[
+ {
+  "file": "A_catalogue.png",
+  "screen": "catalogue"
+ },
+ {
+  "file": "A_name_p01.png",
+  "screen": "run",
+  "meta": "1 of 9 · 3 min",
+  "page": "dmr-p1",
+  "over": 0,
+  "head": "YOUR DAY MASTER The Field 己 Yin Earth Nurturing Patient Receptive The Field is Yin Earth, "
+ },
+ {
+  "file": "A_name_p02.png",
+  "screen": "run",
+  "meta": "2 of 9 · 3 min",
+  "page": "dmr-pline",
+  "over": 0,
+  "head": "YOUR DAY MASTER Yin Earth, the field that turns what it holds into growth. The people arou"
+ },
+ {
+  "file": "A_name_p03.png",
+  "screen": "run",
+  "meta": "3 of 9 · 3 min",
+  "page": "dmr-p2",
+  "over": 0,
+  "head": "THE FIELD · ITS CORE ENERGY Earth 土 5% OF YOU Earth is the element of ground. It holds, st"
+ },
+ {
+  "file": "A_name_p04.png",
+  "screen": "run",
+  "meta": "4 of 9 · 3 min",
+  "page": "dmr-pnature",
+  "over": 0,
+  "head": "YOUR NATURE As a Field, you are that quiet care in a person. YOU MIGHT NOTICE You notice w"
+ },
+ {
+  "file": "A_name_p05.png",
+  "screen": "run",
+  "meta": "5 of 9 · 3 min",
+  "page": "dmr-p3",
+  "over": 0,
+  "head": "HOW YOU ARE RUNNING UNDERFUELED TAKES IN 16% Mind and Body SPENDS 84% Order, Action and Ex"
+ },
+ {
+  "file": "A_name_p06.png",
+  "screen": "run",
+  "meta": "6 of 9 · 3 min",
+  "page": "dmr-p4",
+  "over": 0,
+  "head": "What Underfueled means You are a smaller field, tended right down to the root. There is le"
+ },
+ {
+  "file": "A_name_p07.png",
+  "screen": "run",
+  "meta": "7 of 9 · 3 min",
+  "page": "dmr-p5",
+  "over": 0,
+  "head": "GROW AND RELEASE GROW Body and Mind Start with Fire, your Mind. Release Wood, Water and Me"
+ },
+ {
+  "file": "A_name_p08.png",
+  "screen": "run",
+  "meta": "8 of 9 · 3 min",
+  "page": "dmr-p6",
+  "over": 0,
+  "head": "GROW AND RELEASE RELEASE Expression, Action and Order Wood is your Order Sorry for everyth"
+ },
+ {
+  "file": "A_name_p09.png",
+  "screen": "run",
+  "meta": "9 of 9 · 3 min",
+  "page": "dmr-ptype",
+  "over": 0,
+  "head": "YOUR TYPE · THE FIELD · ORDER MODE Order mode: you hold yourself to rules and to the stand"
+ },
+ {
+  "file": "A_seal_p01.png",
+  "screen": "run",
+  "meta": "1 of 9 · 3 min",
+  "page": "dmr-p1",
+  "over": 0,
+  "head": "YOUR DAY MASTER The Field 己 Yin Earth Nurturing Patient Receptive The Field is Yin Earth, "
+ },
+ {
+  "file": "A_seal_p02.png",
+  "screen": "run",
+  "meta": "2 of 9 · 3 min",
+  "page": "dmr-pline",
+  "over": 0,
+  "head": "YOUR DAY MASTER Yin Earth, the field that turns what it holds into growth. The people arou"
+ },
+ {
+  "file": "A_seal_p03.png",
+  "screen": "run",
+  "meta": "3 of 9 · 3 min",
+  "page": "dmr-p2",
+  "over": 0,
+  "head": "THE FIELD · ITS CORE ENERGY Earth 土 5% OF YOU Earth is the element of ground. It holds, st"
+ },
+ {
+  "file": "A_seal_p04.png",
+  "screen": "run",
+  "meta": "4 of 9 · 3 min",
+  "page": "dmr-pnature",
+  "over": 0,
+  "head": "YOUR NATURE As a Field, you are that quiet care in a person. YOU MIGHT NOTICE You notice w"
+ },
+ {
+  "file": "A_seal_p05.png",
+  "screen": "run",
+  "meta": "5 of 9 · 3 min",
+  "page": "dmr-p3",
+  "over": 0,
+  "head": "HOW YOU ARE RUNNING UNDERFUELED TAKES IN 16% Mind and Body SPENDS 84% Order, Action and Ex"
+ },
+ {
+  "file": "A_seal_p06.png",
+  "screen": "run",
+  "meta": "6 of 9 · 3 min",
+  "page": "dmr-p4",
+  "over": 0,
+  "head": "What Underfueled means You are a smaller field, tended right down to the root. There is le"
+ },
+ {
+  "file": "A_seal_p07.png",
+  "screen": "run",
+  "meta": "7 of 9 · 3 min",
+  "page": "dmr-p5",
+  "over": 0,
+  "head": "GROW AND RELEASE GROW Body and Mind Start with Fire, your Mind. Release Wood, Water and Me"
+ },
+ {
+  "file": "A_seal_p08.png",
+  "screen": "run",
+  "meta": "8 of 9 · 3 min",
+  "page": "dmr-p6",
+  "over": 0,
+  "head": "GROW AND RELEASE RELEASE Expression, Action and Order Wood is your Order Sorry for everyth"
+ },
+ {
+  "file": "A_seal_p09.png",
+  "screen": "run",
+  "meta": "9 of 9 · 3 min",
+  "page": "dmr-ptype",
+  "over": 0,
+  "head": "YOUR TYPE · THE FIELD · ORDER MODE Order mode: you hold yourself to rules and to the stand"
+ },
+ {
+  "file": "A_old_p01.png",
+  "screen": "daymaster",
+  "meta": "1 of 7 · 3 min",
+  "page": "dmp-head dmp-sec",
+  "over": 0,
+  "head": "YOUR DAY MASTER The Field Yin Earth, the field that turns what it holds into growth. The p"
+ },
+ {
+  "file": "A_old_p02.png",
+  "screen": "daymaster",
+  "meta": "2 of 7 · 3 min",
+  "page": "dmp-sec dmp-inked dmp-signcard",
+  "over": 0,
+  "head": "EARTH · YOUR CORE ENERGY THE SIGN Earth is the element of ground. It holds, steadies and s"
+ },
+ {
+  "file": "A_old_p03.png",
+  "screen": "daymaster",
+  "meta": "3 of 7 · 3 min",
+  "page": "dmp-sec",
+  "over": 19,
+  "head": "YOUR NATURE Everything you tend grows, and the harvest goes home in other people's hands. "
+ },
+ {
+  "file": "A_old_p04.png",
+  "screen": "daymaster",
+  "meta": "4 of 7 · 3 min",
+  "page": "dmp-sec dmp-five dmp-fans dmp-ladder",
+  "over": 1620,
+  "head": "THROUGH YOUR FIVE ENERGIES Everyone holds all five elements. In you, each one runs a part "
+ },
+ {
+  "file": "A_old_p05.png",
+  "screen": "daymaster",
+  "meta": "5 of 7 · 3 min",
+  "page": "dmp-sec",
+  "over": 0,
+  "head": "HOW YOU RUN You run Underfueled: more goes out of you than comes in. You give, spend and a"
+ },
+ {
+  "file": "A_old_p06.png",
+  "screen": "daymaster",
+  "meta": "6 of 7 · 3 min",
+  "page": "dmp-sec dmp-inked",
+  "over": 0,
+  "head": "HOW YOUR EDGE IS BUILT Yin Earth that nourishes quietly, fertile ground that asks for no c"
+ },
+ {
+  "file": "A_old_p07.png",
+  "screen": "daymaster",
+  "meta": "7 of 7 · 3 min",
+  "page": "dmp-sec dmp-typecard",
+  "over": 0,
+  "head": "YOUR TYPE · THE FIELD · ORDER MODE Order mode: you hold yourself to rules and to the stand"
+ },
+ {
+  "file": "B_catalogue.png",
+  "screen": "catalogue"
+ },
+ {
+  "file": "B_name_p01.png",
+  "screen": "run",
+  "meta": "1 of 9 · 3 min",
+  "page": "dmr-p1",
+  "over": 0,
+  "head": "YOUR DAY MASTER The Vine 乙 Yin Wood Adaptable Persistent Resourceful The Vine is Yin Wood,"
+ },
+ {
+  "file": "B_name_p02.png",
+  "screen": "run",
+  "meta": "2 of 9 · 3 min",
+  "page": "dmr-pline",
+  "over": 0,
+  "head": "YOUR DAY MASTER Yin Wood, the green that climbs and finds a way. You get where you're goin"
+ },
+ {
+  "file": "B_name_p03.png",
+  "screen": "run",
+  "meta": "3 of 9 · 3 min",
+  "page": "dmr-p2",
+  "over": 0,
+  "head": "THE VINE · ITS CORE ENERGY Wood 木 73% OF YOU Wood is the element of growth. It reaches, bu"
+ },
+ {
+  "file": "B_name_p04.png",
+  "screen": "run",
+  "meta": "4 of 9 · 3 min",
+  "page": "dmr-pnature",
+  "over": 0,
+  "head": "YOUR NATURE As a Vine, you are that patient reach in a person. YOU MIGHT NOTICE You change"
+ },
+ {
+  "file": "B_name_p05.png",
+  "screen": "run",
+  "meta": "5 of 9 · 3 min",
+  "page": "dmr-p3",
+  "over": 0,
+  "head": "HOW YOU ARE RUNNING OVERFUELED TAKES IN 84% Body and Mind SPENDS 16% Order, Action and Exp"
+ },
+ {
+  "file": "B_name_p06.png",
+  "screen": "run",
+  "meta": "6 of 9 · 3 min",
+  "page": "dmr-p4",
+  "over": 0,
+  "head": "What Overfueled means You are the vine at full reach, working around walls it has not met "
+ },
+ {
+  "file": "B_name_p07.png",
+  "screen": "run",
+  "meta": "7 of 9 · 3 min",
+  "page": "dmr-p5",
+  "over": 0,
+  "head": "GROW AND RELEASE GROW Expression, Action and Order Start with Metal, your Order. Metal is "
+ },
+ {
+  "file": "B_name_p08.png",
+  "screen": "run",
+  "meta": "8 of 9 · 3 min",
+  "page": "dmr-p6",
+  "over": 0,
+  "head": "GROW AND RELEASE RELEASE Body and Mind Release Wood and Water. Grow Metal, Earth and Fire."
+ },
+ {
+  "file": "B_name_p09.png",
+  "screen": "run",
+  "meta": "9 of 9 · 3 min",
+  "page": "dmr-ptype",
+  "over": 0,
+  "head": "YOUR TYPE · THE VINE · BODY MODE Body mode: you trust yourself first and lean on your own "
+ },
+ {
+  "file": "B_seal_p01.png",
+  "screen": "run",
+  "meta": "1 of 9 · 3 min",
+  "page": "dmr-p1",
+  "over": 0,
+  "head": "YOUR DAY MASTER The Vine 乙 Yin Wood Adaptable Persistent Resourceful The Vine is Yin Wood,"
+ },
+ {
+  "file": "B_seal_p02.png",
+  "screen": "run",
+  "meta": "2 of 9 · 3 min",
+  "page": "dmr-pline",
+  "over": 0,
+  "head": "YOUR DAY MASTER Yin Wood, the green that climbs and finds a way. You get where you're goin"
+ },
+ {
+  "file": "B_seal_p03.png",
+  "screen": "run",
+  "meta": "3 of 9 · 3 min",
+  "page": "dmr-p2",
+  "over": 0,
+  "head": "THE VINE · ITS CORE ENERGY Wood 木 73% OF YOU Wood is the element of growth. It reaches, bu"
+ },
+ {
+  "file": "B_seal_p04.png",
+  "screen": "run",
+  "meta": "4 of 9 · 3 min",
+  "page": "dmr-pnature",
+  "over": 0,
+  "head": "YOUR NATURE As a Vine, you are that patient reach in a person. YOU MIGHT NOTICE You change"
+ },
+ {
+  "file": "B_seal_p05.png",
+  "screen": "run",
+  "meta": "5 of 9 · 3 min",
+  "page": "dmr-p3",
+  "over": 0,
+  "head": "HOW YOU ARE RUNNING OVERFUELED TAKES IN 84% Body and Mind SPENDS 16% Order, Action and Exp"
+ },
+ {
+  "file": "B_seal_p06.png",
+  "screen": "run",
+  "meta": "6 of 9 · 3 min",
+  "page": "dmr-p4",
+  "over": 0,
+  "head": "What Overfueled means You are the vine at full reach, working around walls it has not met "
+ },
+ {
+  "file": "B_seal_p07.png",
+  "screen": "run",
+  "meta": "7 of 9 · 3 min",
+  "page": "dmr-p5",
+  "over": 0,
+  "head": "GROW AND RELEASE GROW Expression, Action and Order Start with Metal, your Order. Metal is "
+ },
+ {
+  "file": "B_seal_p08.png",
+  "screen": "run",
+  "meta": "8 of 9 · 3 min",
+  "page": "dmr-p6",
+  "over": 0,
+  "head": "GROW AND RELEASE RELEASE Body and Mind Release Wood and Water. Grow Metal, Earth and Fire."
+ },
+ {
+  "file": "B_seal_p09.png",
+  "screen": "run",
+  "meta": "9 of 9 · 3 min",
+  "page": "dmr-ptype",
+  "over": 0,
+  "head": "YOUR TYPE · THE VINE · BODY MODE Body mode: you trust yourself first and lean on your own "
+ },
+ {
+  "file": "B_old_p01.png",
+  "screen": "daymaster",
+  "meta": "1 of 7 · 3 min",
+  "page": "dmp-head dmp-sec",
+  "over": 0,
+  "head": "YOUR DAY MASTER The Vine Yin Wood, the green that climbs and finds a way. You get where yo"
+ },
+ {
+  "file": "B_old_p02.png",
+  "screen": "daymaster",
+  "meta": "2 of 7 · 3 min",
+  "page": "dmp-sec dmp-inked dmp-signcard",
+  "over": 0,
+  "head": "WOOD · YOUR CORE ENERGY THE SIGN Wood is the element of growth. It reaches, builds and kee"
+ },
+ {
+  "file": "B_old_p03.png",
+  "screen": "daymaster",
+  "meta": "3 of 7 · 3 min",
+  "page": "dmp-sec",
+  "over": 41,
+  "head": "YOUR NATURE You find a way around what stops other people, and they call it luck. You get "
+ },
+ {
+  "file": "B_old_p04.png",
+  "screen": "daymaster",
+  "meta": "4 of 7 · 3 min",
+  "page": "dmp-sec dmp-five dmp-fans dmp-ladder",
+  "over": 1651,
+  "head": "THROUGH YOUR FIVE ENERGIES Everyone holds all five elements. In you, each one runs a part "
+ },
+ {
+  "file": "B_old_p05.png",
+  "screen": "daymaster",
+  "meta": "5 of 7 · 3 min",
+  "page": "dmp-sec",
+  "over": 0,
+  "head": "HOW YOU RUN You run Overfueled: more comes into you than goes out. You take in, prepare an"
+ },
+ {
+  "file": "B_old_p06.png",
+  "screen": "daymaster",
+  "meta": "6 of 7 · 3 min",
+  "page": "dmp-sec dmp-inked",
+  "over": 0,
+  "head": "HOW YOUR EDGE IS BUILT Yin Wood that wins by yielding, resilience dressed as softness."
+ },
+ {
+  "file": "B_old_p07.png",
+  "screen": "daymaster",
+  "meta": "7 of 7 · 3 min",
+  "page": "dmp-sec dmp-typecard",
+  "over": 0,
+  "head": "YOUR TYPE · THE VINE · BODY MODE Body mode: you trust yourself first and lean on your own "
+ },
+ {
+  "file": "C_catalogue.png",
+  "screen": "catalogue"
+ },
+ {
+  "file": "C_name_p01.png",
+  "screen": "run",
+  "meta": "1 of 9 · 3 min",
+  "page": "dmr-p1",
+  "over": 0,
+  "head": "YOUR DAY MASTER The Oak 甲 Yang Wood Driven Upright Pioneering The Oak is Yang Wood, the fi"
+ },
+ {
+  "file": "C_name_p02.png",
+  "screen": "run",
+  "meta": "2 of 9 · 3 min",
+  "page": "dmr-pline",
+  "over": 0,
+  "head": "YOUR DAY MASTER Yang Wood, the tall tree that grows toward the light. You start before the"
+ },
+ {
+  "file": "C_name_p03.png",
+  "screen": "run",
+  "meta": "3 of 9 · 3 min",
+  "page": "dmr-p2",
+  "over": 0,
+  "head": "THE OAK · ITS CORE ENERGY Wood 木 15% OF YOU Wood is the element of growth. It reaches, bui"
+ },
+ {
+  "file": "C_name_p04.png",
+  "screen": "run",
+  "meta": "4 of 9 · 3 min",
+  "page": "dmr-pnature",
+  "over": 0,
+  "head": "YOUR NATURE As an Oak, you are that upward push in a person. YOU MIGHT NOTICE You are alre"
+ },
+ {
+  "file": "C_name_p05.png",
+  "screen": "run",
+  "meta": "5 of 9 · 3 min",
+  "page": "dmr-p3",
+  "over": 0,
+  "head": "HOW YOU ARE RUNNING BALANCED TAKES IN 32% Mind and Body SPENDS 68% Expression, Action and "
+ },
+ {
+  "file": "C_name_p06.png",
+  "screen": "run",
+  "meta": "6 of 9 · 3 min",
+  "page": "dmr-p4",
+  "over": 0,
+  "head": "What Balanced means You grow the way an old tree grows, upward without hurry. You hold abo"
+ },
+ {
+  "file": "C_name_p07.png",
+  "screen": "run",
+  "meta": "7 of 9 · 3 min",
+  "page": "dmr-p5",
+  "over": 0,
+  "head": "YOUR FIVE ENERGIES · WHAT YOU HOLD MOST Keep all five as they are. Fire is your Expression"
+ },
+ {
+  "file": "C_name_p08.png",
+  "screen": "run",
+  "meta": "8 of 9 · 3 min",
+  "page": "dmr-p6",
+  "over": 0,
+  "head": "YOUR FIVE ENERGIES · WHAT YOU HOLD LEAST Wood is your Body Quick to start 15% OF YOU Your "
+ },
+ {
+  "file": "C_name_p09.png",
+  "screen": "run",
+  "meta": "9 of 9 · 3 min",
+  "page": "dmr-ptype",
+  "over": 0,
+  "head": "YOUR TYPE · THE OAK · EXPRESSION MODE Expression mode: you put yourself out, in words, wor"
+ },
+ {
+  "file": "C_seal_p01.png",
+  "screen": "run",
+  "meta": "1 of 9 · 3 min",
+  "page": "dmr-p1",
+  "over": 0,
+  "head": "YOUR DAY MASTER The Oak 甲 Yang Wood Driven Upright Pioneering The Oak is Yang Wood, the fi"
+ },
+ {
+  "file": "C_seal_p02.png",
+  "screen": "run",
+  "meta": "2 of 9 · 3 min",
+  "page": "dmr-pline",
+  "over": 0,
+  "head": "YOUR DAY MASTER Yang Wood, the tall tree that grows toward the light. You start before the"
+ },
+ {
+  "file": "C_seal_p03.png",
+  "screen": "run",
+  "meta": "3 of 9 · 3 min",
+  "page": "dmr-p2",
+  "over": 0,
+  "head": "THE OAK · ITS CORE ENERGY Wood 木 15% OF YOU Wood is the element of growth. It reaches, bui"
+ },
+ {
+  "file": "C_seal_p04.png",
+  "screen": "run",
+  "meta": "4 of 9 · 3 min",
+  "page": "dmr-pnature",
+  "over": 0,
+  "head": "YOUR NATURE As an Oak, you are that upward push in a person. YOU MIGHT NOTICE You are alre"
+ },
+ {
+  "file": "C_seal_p05.png",
+  "screen": "run",
+  "meta": "5 of 9 · 3 min",
+  "page": "dmr-p3",
+  "over": 0,
+  "head": "HOW YOU ARE RUNNING BALANCED TAKES IN 32% Mind and Body SPENDS 68% Expression, Action and "
+ },
+ {
+  "file": "C_seal_p06.png",
+  "screen": "run",
+  "meta": "6 of 9 · 3 min",
+  "page": "dmr-p4",
+  "over": 0,
+  "head": "What Balanced means You grow the way an old tree grows, upward without hurry. You hold abo"
+ },
+ {
+  "file": "C_seal_p07.png",
+  "screen": "run",
+  "meta": "7 of 9 · 3 min",
+  "page": "dmr-p5",
+  "over": 0,
+  "head": "YOUR FIVE ENERGIES · WHAT YOU HOLD MOST Keep all five as they are. Fire is your Expression"
+ },
+ {
+  "file": "C_seal_p08.png",
+  "screen": "run",
+  "meta": "8 of 9 · 3 min",
+  "page": "dmr-p6",
+  "over": 0,
+  "head": "YOUR FIVE ENERGIES · WHAT YOU HOLD LEAST Wood is your Body Quick to start 15% OF YOU Your "
+ },
+ {
+  "file": "C_seal_p09.png",
+  "screen": "run",
+  "meta": "9 of 9 · 3 min",
+  "page": "dmr-ptype",
+  "over": 0,
+  "head": "YOUR TYPE · THE OAK · EXPRESSION MODE Expression mode: you put yourself out, in words, wor"
+ },
+ {
+  "file": "C_old_p01.png",
+  "screen": "daymaster",
+  "meta": "1 of 7 · 3 min",
+  "page": "dmp-head dmp-sec",
+  "over": 0,
+  "head": "YOUR DAY MASTER The Oak Yang Wood, the tall tree that grows toward the light. You start be"
+ },
+ {
+  "file": "C_old_p02.png",
+  "screen": "daymaster",
+  "meta": "2 of 7 · 3 min",
+  "page": "dmp-sec dmp-inked dmp-signcard",
+  "over": 0,
+  "head": "WOOD · YOUR CORE ENERGY THE SIGN Wood is the element of growth. It reaches, builds and kee"
+ },
+ {
+  "file": "C_old_p03.png",
+  "screen": "daymaster",
+  "meta": "3 of 7 · 3 min",
+  "page": "dmp-sec",
+  "over": 113,
+  "head": "YOUR NATURE You grow toward a light you can't prove yet, and never stop to rest under it. "
+ },
+ {
+  "file": "C_old_p04.png",
+  "screen": "daymaster",
+  "meta": "4 of 7 · 3 min",
+  "page": "dmp-sec dmp-five dmp-fans dmp-ladder",
+  "over": 1567,
+  "head": "THROUGH YOUR FIVE ENERGIES Everyone holds all five elements. In you, each one runs a part "
+ },
+ {
+  "file": "C_old_p05.png",
+  "screen": "daymaster",
+  "meta": "5 of 7 · 3 min",
+  "page": "dmp-sec",
+  "over": 0,
+  "head": "HOW YOU RUN You run Balanced: what comes in roughly matches what goes out. You take in abo"
+ },
+ {
+  "file": "C_old_p06.png",
+  "screen": "daymaster",
+  "meta": "6 of 7 · 3 min",
+  "page": "dmp-sec dmp-inked",
+  "over": 0,
+  "head": "HOW YOUR EDGE IS BUILT Yang Wood grown toward light, a spine that rose by reaching, season"
+ },
+ {
+  "file": "C_old_p07.png",
+  "screen": "daymaster",
+  "meta": "7 of 7 · 3 min",
+  "page": "dmp-sec dmp-typecard",
+  "over": 0,
+  "head": "YOUR TYPE · THE OAK · EXPRESSION MODE Expression mode: you put yourself out, in words, wor"
+ }
+]

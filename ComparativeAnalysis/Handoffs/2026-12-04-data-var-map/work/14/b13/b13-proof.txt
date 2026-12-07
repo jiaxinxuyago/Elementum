@@ -1,0 +1,17 @@
+## B13 proof at e903533 (main 2407d89 plus B21 and B14), before the B13 moves (git grep over the whole repo, code files only)
+### the profile page
+HEAD:Elementum_App/src/contract/archetypeSchema.js:30://   - elementum_profile_database.html = design-time editorial copy.
+(only the comment in archetypeSchema.js: no code reads it)
+### Prompts/fields readers
+HEAD:ComparativeAnalysis/Prompts/handoff.mjs:150:for (const k of cardsInScope) fs.copyFileSync(`${PROMPTS}fields/${k.split('.')[0]}/${k}.md`, `${OUTDIR}cards/${k}.md`);
+HEAD:ComparativeAnalysis/Prompts/lib.mjs:40:export const card = (key) => { const axis = key.split('.')[0]; const f = `${PROMPTS}fields/${axis}/${key}.md`; if (!fs.existsSync(f)) throw new Error('no prompt file for card '
+### Rewrites readers
+HEAD:ComparativeAnalysis/Prompts/adopt.mjs:15:const rewFile = `${ROOT}Reading/Database/Rewrites/${model}/by_axis/json/${axis}/${cell}.${model}.json`; if (!fs.existsSync(rewFile)) { console.error('no rewrite station file:
+HEAD:ComparativeAnalysis/Prompts/compare.mjs:3:// filed under Reading/Database/Rewrites/<model>/<chart>/<id>.json beside its
+HEAD:ComparativeAnalysis/Prompts/compare.mjs:15:const REW = ROOT + 'Reading/Database/Rewrites/';
+HEAD:ComparativeAnalysis/Prompts/compare.mjs:26:console.log(`${filed} rewrite(s) filed under Reading/Database/Rewrites/<model>/ · ${sheets} side-by-side sheet(s) → ${outDir}`);
+HEAD:ComparativeAnalysis/Prompts/file-rewrites.mjs:2:// as a station under Reading/Database/Rewrites/<model>/, by axis and by
+HEAD:ComparativeAnalysis/Prompts/file-rewrites.mjs:22:const REW = `${ROOT}Reading/Database/Rewrites/${model}/`; const today = new Date().toISOString().slice(0, 10);
+HEAD:ComparativeAnalysis/Prompts/handoff.mjs:189:- Return each skeleton as a file with the same name, every \`value\` filled, every other key byte-identical, and one line added at the very top of each file: \`"_generated
+HEAD:ComparativeAnalysis/Prompts/handoff.mjs:218:When the filled files come back: check each carries \`_generated_by\`, then save them as \`ComparativeAnalysis/Prompts/out/handoff/${outName}/<model>/<file>\` and run, in 
+### also: ComparativeAnalysis/Handoffs/2026-12-03-content-coverage/scripts/inventory.py walks Reading/Database/Rewrites to count files. A one-off script of a closed handoff, a record: not changed, its counts would differ if run again.
