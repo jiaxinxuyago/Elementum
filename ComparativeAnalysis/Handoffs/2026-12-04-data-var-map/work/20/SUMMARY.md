@@ -39,3 +39,11 @@ Rebased on origin/main 7a2f8db9. Three local commits, not pushed: 55e31261 (part
 - `work/19/DESIGN.md` "For B26": a resolver tries the path member first, then the `|-` member. The section also describes the out-of-reach list and format 3.
 - Gates: eslint 0 errors (91 warnings), `npm run check` exit 0, the four map steps (second run writes 0, `--check` exit 0), the content check current, the build passes, and the live dist matches main's byte for byte (`scripts/dist-diff.txt` empty).
 - Not done: check notes N3 (making `--check` fail on a unit with no member) and N4 (FAMILY `count_source` names the three new spellings).
+
+## Round 3: check notes N3 and N4
+
+Rebased on origin/main 314dc5ca. Four local commits, not pushed: 5876c806 f53fd5a9 60c924d0 e34d8d7b.
+
+- N3: `build-reading-content.mjs` ends with exit 1, in `--check` too, and names every unit with no member or on a shared cell. Two breaks planted in a scratch copy (`scripts/planted-break.out.txt`). With the FAMILY spellings feeds and tames taken out, it names 10 units with no member and 6 on shared cells, exit 1. With list items unnumbered in the template tool, it names 2,255 units on shared cells, exit 1. The clean copy exits 0.
+- N4: the FAMILY `count_source` names feeds, tames and you tame, added by B29 for the keys of RELATION_LABELS.
+- Gates on e34d8d7b: eslint 0 errors (91 warnings), `npm run check` exit 0, the four map steps (second run writes 0, `--check` exit 0), the content check current, the build passes, and the live dist matches main's byte for byte (`scripts/dist-diff.txt` empty).

@@ -15,4 +15,4 @@ Rulings: the year sign is its own step, unit(variable, member, form, alternate, 
 - [x] Proofs, map steps, gates, dist, commits, SUMMARY
 
 ## State for a resumer
-Done. Head 06fa4a39 in scratchpad/wt20, three commits over origin/main 7a2f8db9, not pushed. Part 1 (bf7f0311) is green on its own (its content file built by the tool of that commit). If main moves: rebase, take main's side of generated map files on conflict, run the four map steps and node tools/build-reading-content.mjs, then the gates and a fresh main dist diff.
+Done. Head e34d8d7b in scratchpad/wt20, four commits over origin/main 314dc5ca, not pushed. Part 1 (bf7f0311) is green on its own (its content file built by the tool of that commit). If main moves: rebase, take main's side of generated map files on conflict, run the four map steps and node tools/build-reading-content.mjs, then the gates and a fresh main dist diff.
