@@ -1,0 +1,6 @@
+check with typed words: 0
+"value":"A test line typed ahead"
+"value":"A test line for the sign due"
+Filled: 1 of 596 slots to write. Still empty: 595. Words typed in a slot that is not due yet (owner Q36): 1, kept in their slots and counted as not due, not as to write.
+check after the run: 0
+restored

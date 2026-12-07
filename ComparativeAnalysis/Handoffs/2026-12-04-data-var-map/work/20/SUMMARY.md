@@ -1,0 +1,30 @@
+# B29 summary: the cell address before B26
+
+Builder of B29, 7 December 2026. Worktree `scratchpad/wt20` from origin/main d5b5aec5. Two local commits, not pushed: bf7f0311 (part 1, the map) and 2228424d (part 2, the content file and the loader). Ledger: `PROGRESS.md`. Evidence: `scripts/`.
+
+## What is done
+
+1. A member for every slot (`tools/datamap/templates.mjs`, `axes.json`).
+   - A compound member that ends in `-` is read from a key that stops before it (正官|formed|none|- from `zhengguan_ge · status.formed.none`).
+   - A key that heads several members goes to the one among them with no line of its own, as `depthResolve.js` falls back from the path note to the status note (偏财|formed|none|output reads `piancai_ge · status.formed.none`).
+   - The axis lists the spellings: FAMILY takes `feeds`, `tames`, `you tame`, STRUCTURE its eleven pinyin keys (`jianlu_ge`). `relation_labels`, `tpl_type · mode`, `STRUCTURE · reading` and `STRUCTURE · status` now list their slots by member.
+   - A line written for a cell the axis does not list takes the words of its key as its member (`mind.even`, `jianlu_ge.formed.none`, `土_土.catalyst`), less a form the listed members end in, and keeps `out_of_reach`.
+   - Survey (`scripts/survey.out.txt`): 0 station slots with no member, 0 cells shared (323 and 2,259 before).
+2. One short form per list item: its number from 1 after the word of its list (`1.phrase`, `mech.3`, `ledger.1.word`), the same on every member. `recount.mjs` hands each line its unnamed list items.
+3. The year sign is a step of its own. `reading-content.json` format 2: variable > sign (`-` when not written per sign) > member > form > alternate. Loader: `unit(variable, member, form, alternate, { sign, values, missing })`, `signs`, `units` and `members` with `{ sign }`. No key index. 1.58 MB, 7,610 units.
+4. `00_AXES.md` section 10 counts a word typed in a `not_due` slot as not due, apart from the slots to write.
+
+## Proof
+
+- `scripts/proof-a.out.txt`: 4,111 of 4,111 units of the 119 (A) variables with words equal the generated modules, through the new address. 7,610 of 7,610 leaves back through `unit()`. Members `-`: 0. Slot-name forms: 0. The sign step works (`tpl_year · feel` 丙午 found with `{ sign }`, null without).
+- The tool still keeps a unit the map leaves with no member or a shared cell, and names each one on every run. Today it names none.
+- `scripts/typed-words.out.txt`: a word typed in a `not_due` slot and one in an empty slot of `tpl_year · tease` are kept through the map tool and the twin tool. `--check` stays at exit 0. Section 10 reads "Filled: 1 of 596 ... typed in a slot that is not due yet: 1". The file was restored after.
+- No slot id of any template changed. `STRUCTURE · status` gains one unreachable cell: 正财|formed|none|output shares the note of 正财|formed|none|- (the map's "two states read one note").
+- B27 rows still agree: 537, 537, 537, and 313 not due (`work/19/scripts/agree.mjs`).
+- Gates on 2228424d: eslint 0 errors (91 warnings, the baseline). `npm run check` exit 0. The four map steps: the second run writes 0, `--check` exit 0, no recount warning. `npm run build` exit 0. The live dist matches main's byte for byte (`scripts/dist-diff.txt` empty). No DevBar, data-devbar, dataVarMap or reading-content in it.
+
+## Weak
+
+- A line no reader reaches is named by its key's own spelling (`jianlu_ge.formed.none`), not the axis spelling. It is not a member of the axis.
+- The head fallback rule follows `depthResolve.js` for STRUCTURE_STATE. Any other compound axis with that key shape gets the same rule.
+- `dataVarMap.generated.json` (dev only) was rewritten by the map tool.

@@ -1,0 +1,17 @@
+class (A) variables: 122, with units: 119, with none yet: tpl_almanac · GOD · month_line, tpl_almanac · ENERGY · day_portrait, tpl_almanac · ENERGY · month_portrait
+units compared: 4111, identical: 4111, different or missing: 0
+  almanac: 384 units in the module, 384 reached through (A) variables, 0 not
+  depth: 534 units in the module, 515 reached through (A) variables, 19 not (for example "TEMPLATED tpl_depth · season_job.banks.hidden", "TEMPLATED tpl_depth · season_job.banks.rooted", "TEMPLATED tpl_depth · season_job.banks.shown")
+  chapters: 607 units in the module, 607 reached through (A) variables, 0 not
+  stars: 287 units in the module, 287 reached through (A) variables, 0 not
+  year: 1225 units in the module, 1225 reached through (A) variables, 0 not
+every leaf of the file through unit(): 7610 of 7610. Members '-': 0. Forms that are a slot name: 0
+  STEM.gifts: 10 members, 1 distinct form lists, e.g. 1.desc 1.phrase 2.desc 2.phrase 3.desc 3.phrase
+  STEM.stem_keywords: 10 members, 1 distinct form lists, e.g. 1 2 3
+  GOD.adj_catalyst: 10 members, 1 distinct form lists, e.g. 1 2 3
+  CONDITION.reading: 3 members, 2 distinct form lists, e.g. costs.1 costs.2 costs.3 gifts.1 gifts.2 gifts.3
+  POSITION.domains: 70 members, 2 distinct form lists, e.g. 1 2
+  ELEMENT_GOD.fn_reading: 100 members, 1 distinct form lists, e.g. define ledger.1.angles.cost.others ledger.1.angles.cost.self ledger.1.angles.drive ledger.1.word ledger.2.angles.cost.others
+  FUNCTION_METRICS.bars: 15 members, 2 distinct form lists, e.g. ask label persona
+sign step: feel 丙午 body.core_over found, with no sign null
+fill: "Fire feeds the Blade in {x}" · "Wood and "
