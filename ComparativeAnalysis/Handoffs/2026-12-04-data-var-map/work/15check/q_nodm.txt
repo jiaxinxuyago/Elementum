@@ -1,0 +1,21 @@
+The data variable map failed 16 checks in 3 kinds:
+  axis not in axes.json: 8
+    variable metric.domain_measure.level: DOMAIN_MEASURE
+    variable MEASURES.domain_line: DOMAIN_MEASURE_BAND
+    variable MEASURES.domain_ask: DOMAIN_MEASURE
+    field guidance.domain.open · Measures: Weight and This year level marks: DOMAIN_MEASURE
+    field guidance.domain.open · Measures: Weight cue: DOMAIN_MEASURE
+    field guidance.domain.open · Measures: How it comes thread: DOMAIN_MEASURE
+    field guidance.domain.open · Measure line (planned): DOMAIN_MEASURE_BAND
+    field guidance.domain.open · Measure ask line (planned): DOMAIN_MEASURE
+  field flags are not the union of its bindings: 5
+    guidance.domain.open · Measures: Weight and This year level marks
+    guidance.domain.open · Measures: Weight cue
+    guidance.domain.open · Measures: How it comes thread
+    guidance.domain.open · Measure line (planned)
+    guidance.domain.open · Measure ask line (planned)
+  a variable lists a page that does not draw it: 3
+    metric.domain_measure.level: guidance.domain.open
+    MEASURES.domain_line: guidance.domain.open
+    MEASURES.domain_ask: guidance.domain.open
+exit 1

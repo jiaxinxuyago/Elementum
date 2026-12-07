@@ -1,0 +1,22 @@
+data variable map, the engine runs (--quick: one chart in eleven, a first look and not a proof): 4 processes. The full runs take two and a half to four minutes on four cores.
+  charts: 30,654 in the dense run, 1,858 in the calendar run. 20 seconds.
+  · STRUCTURE_STATE × 87                     dense     85 of 87 members reached, 0 cells not listed, in a sample
+  ✓ FAMILY·ENERGY_STATE × 17                 calendar  17 of 17 members reached, 0 cells not listed (17 for a day, 17 for a month, 17 for a year)
+  ✓ FAMILY·PERIOD·POLE × 13                  calendar  13 of 13 members reached, 0 cells not listed (13 for a day, 13 for a year)
+  ✓ YEAR_REACTION·FAMILY·STRENGTH × 42       calendar  42 of 42 members reached, 0 cells not listed
+  ✗ PERIOD_LEAD × 37                         calendar  37 reached, no list of members to compare with
+  ✓ TIME_SPAN × 5                            calendar  5 of 5 members reached, 0 cells not listed
+  ✓ DOMAIN_MEASURE × 3                       text      3 returned by domMeasure (weight, year, effort), 0 differ from the list
+  ✓ DOMAIN_MEASURE·BAND × 9                  product   3 measures × 3 bands, 0 cells differ from the list
+  Not proven by any run:
+  · PART × 0                                 no count of its own: the number of parts is on each variable
+  · TEMPLATED × 1                            one by definition: text written once for every reader
+  · CHART × 1                                one by definition: one chart a reader
+  · PAIR × 1                                 one by definition: one pair at a time
+  · NONE × 0                                 no class: a free number or date
+  · ROLE_STATE × 8                           obsolete: read from the keys of two retired templates
+  · PRESENCE × 4                             obsolete: empty in the station and read by nothing
+✗ data variable map, the engine runs: 1 difference between the cells the engine reaches and the members Reading/Database/datamap/axes.json lists
+    PERIOD_LEAD × 37: the map lists no members, so the cells cannot be compared. The engine reaches 37
+  First ask which side is wrong. If the engine is right, change the count with node tools/datamap/set-count.mjs AXIS N (and the members, the cells cut and the proof on the axis by hand), then run node tools/build-data-var-map.mjs. If the map is right, the engine has the fault: do not change the map to hide it.
+exit 1

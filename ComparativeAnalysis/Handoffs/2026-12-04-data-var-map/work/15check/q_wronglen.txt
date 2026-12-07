@@ -1,0 +1,4 @@
+The data variable map failed 1 check in 1 kind:
+  members differ from count: 1
+    TIME_SPAN: 4 members, count 5
+exit 1

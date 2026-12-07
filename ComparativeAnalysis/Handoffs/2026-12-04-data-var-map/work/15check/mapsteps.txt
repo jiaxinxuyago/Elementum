@@ -1,0 +1,16 @@
+✓ data variable map · 133 axes, 359 variables, 136 pages, 1050 fields, 272 obsolete rows · hash aabb6eadd273
+  wrote 0, unchanged 1418. Writers: docs 3, xlsx 1, dev 1, station 1412
+  documents: REA_03_Reading_Generation_Schema.md 388 KB, REA_01_Archetype_System.md 33 KB, REA_03A_Data_Variable_Map_Pages.md 274 KB (limit 450 KB each)
+step1 exit 0
+✓ 258 axis twins in /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/wt15c/Reading/Database/templates/by_axis/md
+✓ 91 variable pivots (json + md) in /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/wt15c/Reading/Database/templates/by_variable
+✓ corpus_review.html (10 stems) in /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/wt15c/Reading/Database/templates
+✓ 109 axis cards (13 station folders, 24 new axes, 72 classes named in REA_01) and 00_AXES.md in /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/wt15c/Reading/Database/templates/by_axis/json, copied to by_axis/md
+✓ 311 variable records (json + md), the map block in 91 pivots and 00_INDEX.md in /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/wt15c/Reading/Database/templates/by_variable
+✓ 359 placeholder templates, one for each variable, in the folder of its axis under /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/wt15c/Reading/Database/templates/by_axis/json
+step2 exit 0
+step3 exit 0
+✓ data variable map · 133 axes, 359 variables, 136 pages, 1050 fields, 272 obsolete rows · hash aabb6eadd273
+  916 generated files agree with the source. Writers: docs 3, xlsx 1, dev 1, station 1412
+  502 files that repeat station text were not compared (the twin tool writes them again on its next run)
+step4 exit 0

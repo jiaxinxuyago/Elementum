@@ -1,0 +1,16 @@
+The data variable map failed 19 checks in 1 kind:
+  count differs from axis count: 19
+    variable metric.lift.step: 5 against TIME_SPAN 6
+    field guidance.chapters.board · Years of this decade: lift arrows: metric.lift.step
+    field guidance.chapters.board · Decade lift arrows: metric.lift.step
+    field guidance.chapters.chapter · Chapter lift: arrows and word: metric.lift.step
+    field guidance.chapters.chapter · Decade lift arrows: metric.lift.step
+    field guidance.chapters.decade · Year card: lift arrows: metric.lift.step
+    field guidance.chapters.decade · Years of this decade: lift arrows: metric.lift.step
+    field guidance.chapters.decade · Decade lift arrows: metric.lift.step
+    field guidance.chapters.gap · Decade lift arrows: metric.lift.step
+    field guidance.chapters.open · Age line: lift arrows of each decade: metric.lift.step
+    field guidance.chapters.sections · Years of this decade: lift arrows: metric.lift.step
+    field guidance.chapters.years · Year card: lift arrows: metric.lift.step
+    and 7 more
+exit 1

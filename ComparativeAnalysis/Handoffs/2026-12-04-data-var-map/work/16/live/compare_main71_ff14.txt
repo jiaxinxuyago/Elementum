@@ -1,0 +1,16 @@
+main71 against ff14: 45 captures, 30 pixel identical, 15 differ, 0 only in ff14. Texts: 45 keys, 0 differ.
+  free_seal_01: 8398 channel values differ
+  free_seal_02: 738 channel values differ
+  free_seal_03: 2881 channel values differ
+  free_seal_04: 1029 channel values differ
+  free_seal_05: 2398 channel values differ
+  free_seal_06: 4950 channel values differ
+  free_seal_07: 8634 channel values differ
+  seeker_catalogue: 21512 channel values differ
+  seeker_name_01: 26944 channel values differ
+  seeker_name_02: 10880 channel values differ
+  seeker_name_03: 13596 channel values differ
+  seeker_name_04: 24448 channel values differ
+  seeker_name_05: 12728 channel values differ
+  seeker_name_06: 1096 channel values differ
+  seeker_name_07: 19320 channel values differ

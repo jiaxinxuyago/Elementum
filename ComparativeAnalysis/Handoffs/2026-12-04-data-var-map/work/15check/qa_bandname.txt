@@ -1,0 +1,25 @@
+Not proven here (15), with the reason:
+  · FAMILY·ENERGY_STATE × 17                 the cells the engine can reach, under the product. Proven by the slow test, npm run datamap:engine
+  · FAMILY·PERIOD·POLE × 13                  the cells the engine can reach, under the product. Proven by the slow test, npm run datamap:engine
+  · STRUCTURE_STATE × 87                     the states the engine meets over 337,129 charts. Proven by the slow test, npm run datamap:engine
+  · YEAR_REACTION·FAMILY·STRENGTH × 42       the cells the engine can reach, under the product. Proven by the slow test, npm run datamap:engine
+  · PERIOD_LEAD × 37                         the leads the engine meets. Proven by the slow test, npm run datamap:engine
+  · DOMAIN_MEASURE × 3                       read from a function body in a .jsx file (JourneyStage.jsx domMeasure)
+  · DOMAIN_MEASURE·BAND × 9                  a product, and DOMAIN_MEASURE is not proven here
+  · TIME_SPAN × 5                            the spans liftOf is called for, read from two resolvers
+  · PART × 0                                 no count of its own: the number of parts is on each variable
+  · TEMPLATED × 1                            one by definition: text written once for every reader
+  · CHART × 1                                one by definition: one chart a reader (ruling 41)
+  · PAIR × 1                                 one by definition: one pair at a time (ruling 46)
+  · NONE × 0                                 no class: a free number or date
+  · ROLE_STATE × 8                           obsolete. Read from the keys of two retired templates, no constant
+  · PRESENCE × 4                             obsolete. Empty in the station and read by nothing
+✓ data variable map: 118 of 133 axis counts equal the code (list 59, keys 22, run 8, text 14, files 3, product 12). Live axes: 109 of 122. 15 cannot be proven by this test.
+✓ data variable map: the cells with no line of 7 variables of code text equal the code (30 cells).
+✓ data variable map: the members of 22 axes equal the lists made again from the code, member for member. STRUCTURE_STATE: every member is made of parts the map holds, and the slow test (npm run datamap:engine) proves the list. Live axes with a rule and no list: PART.
+
+The recount: 197 of 197 station variables hold the lines the map counts. 0 differ. 8 could not be counted (planned, with no key of their own yet).
+  Every registry key, template and unit family of the station is claimed by a variable, a key or an obsolete row.
+  Code lines cited in the source: 1001. None is past the end of its file.
+  No warning of the recount.
+exit 0
