@@ -1,0 +1,1027 @@
+[
+ {
+  "id": "L0",
+  "wave": 0,
+  "title": "Loading rails: own chunk, eager slice, proof harness",
+  "vars": [],
+  "a": [],
+  "station": [],
+  "app": [
+   "src/content/readingContentEager.js (new)",
+   "src/content/reading-content.eager.json (new, generated)"
+  ],
+  "tools": [
+   "vite.config.js (manualChunks: reading-content.json alone in a chunk named reading-content)",
+   "tools/build-reading-content.mjs (writes the eager slice, and a size guard in --check)",
+   "tools/export-reading-templates.mjs (a twin screen that reads the loader counts as in step)",
+   "tools/qa-words-same.mjs (new: the proof harness)",
+   "eslint.config.js (no-restricted-imports: no eager file imports readingContentLoader.js)"
+  ],
+  "needs": [],
+  "how": "See section 3 and 4. No screen reads the loader yet.",
+  "proof": "The dist is byte for byte main's (nothing imports the loader, the eager slice or the new chunk rule yet). The harness run main against main gives the control noise per route, kept in the notes for every later batch."
+ },
+ {
+  "id": "S1",
+  "wave": 1,
+  "title": "Member axes: FAMILY, ELEMENT, GOD keys, STEM element_intro",
+  "vars": [
+   "code.journeyData.REL_HEAD_FALLBACK",
+   "code.dailyGuidance.RELATIONS",
+   "code.k2.K2_FUNCTIONS",
+   "code.EnergyJourney.RelationMark",
+   "code.chaptersResolve.FN_WORD",
+   "code.depthResolve.FAMILY_NOUN",
+   "code.journeyData.EL_HZ",
+   "code.archetypeSchema.ELEMENTS",
+   "code.dailyGuidance.ELEMENT_HOURS",
+   "code.depthResolve.GLOSS",
+   "code.facesContent.PERSONA_READING",
+   "code.archetypeSource.STEM_CARD_DATA.elementIntro"
+  ],
+  "a": [],
+  "station": [
+   "Reading/Database/templates/by_axis/json/FAMILY/{core,drive,duty,root,voice}.json",
+   "Reading/Database/templates/by_axis/json/ELEMENT/{wood,fire,earth,metal,water}.json",
+   "Reading/Database/templates/by_axis/json/GOD/*.json (10)",
+   "Reading/Database/templates/by_axis/json/STEM/*.json (10, element_intro only)"
+  ],
+  "app": [],
+  "tools": [
+   "Reading/Database/datamap/variables.json (only the records of its own variables)"
+  ],
+  "needs": [
+   "L0"
+  ],
+  "how": "STEM element_intro is the live copy of `__ore.elementIntro` (the ore stays). FAMILY, ELEMENT, GOD take one new key in each member file.",
+  "proof": "Every new unit, read back with `unit()` at its map address, equals the code words for every member (a script imports the code table, 0 differences). The 7,610 units already in the file are unchanged (bag of words by variable). The four map steps, the twin tool (the md mirror of each new or changed station file), `build-reading-content.mjs --check`. Dist: every file but the reading-content chunk and the files that name its hash is byte for byte main's, and that chunk differs only by the new units (no screen reads them yet)."
+ },
+ {
+  "id": "S2",
+  "wave": 1,
+  "title": "tpl_depth and tpl_chapters keys",
+  "vars": [
+   "code.depthResolve.stars_claim",
+   "code.depthResolve.rescue_label",
+   "code.depthResolve.missing_label",
+   "code.depthResolve.shareWords",
+   "code.depthResolve.WHEN",
+   "code.chaptersResolve.claim",
+   "code.chaptersResolve.decade_label",
+   "code.ChaptersViews.year_head",
+   "code.ChaptersViews.years_lock",
+   "code.chaptersResolve.brings"
+  ],
+  "a": [],
+  "station": [
+   "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+   "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json"
+  ],
+  "app": [],
+  "tools": [
+   "Reading/Database/datamap/variables.json (only the records of its own variables)"
+  ],
+  "needs": [
+   "L0"
+  ],
+  "how": "",
+  "proof": "Every new unit, read back with `unit()` at its map address, equals the code words for every member (a script imports the code table, 0 differences). The 7,610 units already in the file are unchanged (bag of words by variable). The four map steps, the twin tool (the md mirror of each new or changed station file), `build-reading-content.mjs --check`. Dist: every file but the reading-content chunk and the files that name its hash is byte for byte main's, and that chunk differs only by the new units (no screen reads them yet)."
+ },
+ {
+  "id": "S3",
+  "wave": 1,
+  "title": "tpl_domains, tpl_stars and tpl_year keys",
+  "vars": [
+   "code.DomainsViews.claim",
+   "code.depthResolve.domain_intro",
+   "code.DepthViews.seatHead",
+   "code.depthResolve.seat_meta",
+   "code.depthResolve.gap_label",
+   "code.depthResolve.period_label",
+   "code.domainsResolve.notes",
+   "code.DepthViews.domain_frames",
+   "code.depthResolve.star_where",
+   "code.DepthViews.stars_years_lock",
+   "code.AlmanacYearB2.lock_whole_year"
+  ],
+  "a": [],
+  "station": [
+   "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json",
+   "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+   "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json"
+  ],
+  "app": [],
+  "tools": [
+   "Reading/Database/datamap/variables.json (only the records of its own variables)"
+  ],
+  "needs": [
+   "L0"
+  ],
+  "how": "The year tool gates every tpl_year unit by voice (REA_20 section 6): run its --gate on the lock line first. If the gate refuses an interface line, the line goes to tpl_almanac in S4 instead, which the director rules before S3 starts.",
+  "proof": "Every new unit, read back with `unit()` at its map address, equals the code words for every member (a script imports the code table, 0 differences). The 7,610 units already in the file are unchanged (bag of words by variable). The four map steps, the twin tool (the md mirror of each new or changed station file), `build-reading-content.mjs --check`. Dist: every file but the reading-content chunk and the files that name its hash is byte for byte main's, and that chunk differs only by the new units (no screen reads them yet)."
+ },
+ {
+  "id": "S4",
+  "wave": 1,
+  "title": "tpl_almanac and tpl_compat keys, and the 5 code-sourced (B) records",
+  "vars": [
+   "code.AlmanacDayB1.condition_head",
+   "code.almanacResolve.landing_clause",
+   "code.AlmanacViews.also_touched",
+   "code.AlmanacMonthB1.landHead",
+   "code.AlmanacViews.season_month_line",
+   "code.AlmanacDayB1.void_line",
+   "code.almanacResolve.ahead",
+   "code.CompatB1.measuresHead",
+   "POSITION.term",
+   "POSITION.term_zh",
+   "POSITION.slot_zh",
+   "tpl_hour_chip · pattern",
+   "tpl_relation_row · pattern"
+  ],
+  "a": [],
+  "station": [
+   "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json",
+   "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_compat.json"
+  ],
+  "app": [],
+  "tools": [
+   "Reading/Database/datamap/variables.json (only the records of its own variables)"
+  ],
+  "needs": [
+   "L0"
+  ],
+  "how": "New tpl_almanac keys must not start with \"TEMPLATED tpl_almanac · head.\" or \"PUSH · \" (build-push-copy picks those up for the push worker). The 5 (B) variables whose map source is code (POSITION.term, term_zh, slot_zh, tpl_hour_chip, tpl_relation_row) change only their record in variables.json: their station files already hold the live words (B28 part 5), so no station file is touched.",
+  "proof": "Every new unit, read back with `unit()` at its map address, equals the code words for every member (a script imports the code table, 0 differences). The 7,610 units already in the file are unchanged (bag of words by variable). The four map steps, the twin tool (the md mirror of each new or changed station file), `build-reading-content.mjs --check`. Dist: every file but the reading-content chunk and the files that name its hash is byte for byte main's, and that chunk differs only by the new units (no screen reads them yet)."
+ },
+ {
+  "id": "S5",
+  "wave": 1,
+  "title": "New tpl_journey and tpl_hour_finder",
+  "vars": [
+   "code.journeyData.words_sheet",
+   "code.RunSequence.body_mind_line",
+   "code.journeyData.mechTitle",
+   "code.V5Views.AcrossChart",
+   "code.JourneyStage.v5Next",
+   "code.ChartResonanceScreen.ROUNDS",
+   "code.ChartResonanceScreen.confNote",
+   "code.ChartResonanceScreen.result_templates"
+  ],
+  "a": [],
+  "station": [
+   "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_journey.json (new)",
+   "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_hour_finder.json (new)"
+  ],
+  "app": [],
+  "tools": [
+   "Reading/Database/datamap/variables.json (only the records of its own variables)"
+  ],
+  "needs": [
+   "L0"
+  ],
+  "how": "",
+  "proof": "Every new unit, read back with `unit()` at its map address, equals the code words for every member (a script imports the code table, 0 differences). The 7,610 units already in the file are unchanged (bag of words by variable). The four map steps, the twin tool (the md mirror of each new or changed station file), `build-reading-content.mjs --check`. Dist: every file but the reading-content chunk and the files that name its hash is byte for byte main's, and that chunk differs only by the new units (no screen reads them yet)."
+ },
+ {
+  "id": "S6",
+  "wave": 1,
+  "title": "00_ station files, part 1",
+  "vars": [
+   "code.CodexScreen.ENTRIES",
+   "code.CodexScreen.ref",
+   "code.AlmanacViews.CODEX_NOTE",
+   "code.depthResolve.STAR_GLOSS",
+   "code.stars.STARS",
+   "code.dayMetrics.STAGE_EN",
+   "code.dayMetrics.facts",
+   "code.dayMetrics.labels",
+   "code.compatMetrics.facts",
+   "code.compatMetrics.labels",
+   "code.CompatB1.WHERE",
+   "code.almanacResolve.LIFT_WORD",
+   "code.compatMetrics.TIE_WORD",
+   "code.MetricBars.stand_words"
+  ],
+  "a": [],
+  "station": [
+   "Reading/Database/templates/by_axis/json/00_NAMED/CODEX_ENTRY/codex.json",
+   "Reading/Database/templates/by_axis/json/00_NAMED/STAR/stars.json",
+   "Reading/Database/templates/by_axis/json/00_NAMED/LIFE_STAGE/life_stages.json",
+   "Reading/Database/templates/by_axis/json/00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json",
+   "Reading/Database/templates/by_axis/json/00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json",
+   "Reading/Database/templates/by_axis/json/00_NAMED/THREAD_STAND/thread_stands.json",
+   "Reading/Database/templates/by_axis/json/00_NAMED/LIFT/lifts.json",
+   "Reading/Database/templates/by_axis/json/00_NAMED/TIE/ties.json",
+   "Reading/Database/templates/by_axis/json/00_NAMED/LEVEL/levels.json"
+  ],
+  "app": [],
+  "tools": [
+   "Reading/Database/datamap/variables.json (only the records of its own variables)"
+  ],
+  "needs": [
+   "L0"
+  ],
+  "how": "The day and pair measure frames go into the existing `day_measures.json` and `pair_measures.json` (B27 made them for the MEASURES slots), beside `__to_write`. The station holds the frames with their {slots}, not the 142 and 53 sentences.",
+  "proof": "Every new unit, read back with `unit()` at its map address, equals the code words for every member (a script imports the code table, 0 differences). The 7,610 units already in the file are unchanged (bag of words by variable). The four map steps, the twin tool (the md mirror of each new or changed station file), `build-reading-content.mjs --check`. Dist: every file but the reading-content chunk and the files that name its hash is byte for byte main's, and that chunk differs only by the new units (no screen reads them yet)."
+ },
+ {
+  "id": "S7",
+  "wave": 1,
+  "title": "00_ station files, part 2",
+  "vars": [
+   "code.chartDepth.STRUCTURE_NAME",
+   "code.positions.GATES",
+   "code.MergedViews.pillOf",
+   "code.AlmanacViews.energy_row",
+   "code.positions.DOMAIN_TAXONOMY",
+   "code.domainsResolve.OWN",
+   "code.depthResolve.statusLabel",
+   "code.depthResolve.need_label",
+   "code.depthResolve.bond_label",
+   "code.BlueprintFigures.TIE_ZH"
+  ],
+  "a": [],
+  "station": [
+   "Reading/Database/templates/by_axis/json/00_NAMED/STRUCTURE/structures.json",
+   "Reading/Database/templates/by_axis/json/00_NAMED/GATE/gates.json",
+   "Reading/Database/templates/by_axis/json/00_NAMED/POLE/poles.json",
+   "Reading/Database/templates/by_axis/json/00_NAMED/DOMAIN/domains.json",
+   "Reading/Database/templates/by_axis/json/00_NAMED/STRUCTURE_STATUS/structure_status.json",
+   "Reading/Database/templates/by_axis/json/00_NAMED/SHOWN/shown.json",
+   "Reading/Database/templates/by_axis/json/00_NAMED/BOND/bonds.json"
+  ],
+  "app": [],
+  "tools": [
+   "Reading/Database/datamap/variables.json (only the records of its own variables)"
+  ],
+  "needs": [
+   "L0"
+  ],
+  "how": "Q35: the structure names, element and domain names keep their keys in the engine and contract, the station holds the display words only.",
+  "proof": "Every new unit, read back with `unit()` at its map address, equals the code words for every member (a script imports the code table, 0 differences). The 7,610 units already in the file are unchanged (bag of words by variable). The four map steps, the twin tool (the md mirror of each new or changed station file), `build-reading-content.mjs --check`. Dist: every file but the reading-content chunk and the files that name its hash is byte for byte main's, and that chunk differs only by the new units (no screen reads them yet)."
+ },
+ {
+  "id": "S8",
+  "wave": 1,
+  "title": "00_ station files, part 3",
+  "vars": [
+   "code.chaptersResolve.LAND_VERB",
+   "code.almanac.BOND_KIND",
+   "code.almanac.RARITY",
+   "code.CompatB1.TIE",
+   "code.yearSign.YEAR_ANIMAL",
+   "code.AlmanacViews.CUE",
+   "code.yearReactions.REACTION_ID",
+   "code.heluo.GRID",
+   "code.ProfileScreen.energy_current",
+   "code.ChartResonanceScreen.HOURS"
+  ],
+  "a": [],
+  "station": [
+   "Reading/Database/templates/by_axis/json/00_NAMED/EVENT_KIND/event_kinds.json",
+   "Reading/Database/templates/by_axis/json/00_NAMED/LEAD_KIND/lead_kinds.json",
+   "Reading/Database/templates/by_axis/json/00_NAMED/PAIR_RELATION/pair_relations.json",
+   "Reading/Database/templates/by_axis/json/00_NAMED/ANIMAL/animals.json",
+   "Reading/Database/templates/by_axis/json/00_NAMED/DOMAIN_STATE/domain_states.json",
+   "Reading/Database/templates/by_axis/json/00_NAMED/YEAR_REACTION/year_reactions.json",
+   "Reading/Database/templates/by_axis/json/00_NAMED/HEXAGRAM/hexagrams.json",
+   "Reading/Database/templates/by_axis/json/00_NAMED/POLARITY/polarities.json",
+   "Reading/Database/templates/by_axis/json/00_NAMED/BRANCH/branches.json"
+  ],
+  "app": [],
+  "tools": [
+   "Reading/Database/datamap/variables.json (only the records of its own variables)"
+  ],
+  "needs": [
+   "L0"
+  ],
+  "how": "Q35: BOND_KIND, REACTION_ID and the 64 hexagram names keep their keys in the engine, the station holds the display words only.",
+  "proof": "Every new unit, read back with `unit()` at its map address, equals the code words for every member (a script imports the code table, 0 differences). The 7,610 units already in the file are unchanged (bag of words by variable). The four map steps, the twin tool (the md mirror of each new or changed station file), `build-reading-content.mjs --check`. Dist: every file but the reading-content chunk and the files that name its hash is byte for byte main's, and that chunk differs only by the new units (no screen reads them yet)."
+ },
+ {
+  "id": "R1",
+  "wave": 2,
+  "title": "Content modules that are whole station copies",
+  "vars": [
+   "ELEMENT_PAIR.mechanism",
+   "ELEMENT_PAIR.function",
+   "ELEMENT_PAIR.cta_verdict",
+   "ELEMENT_PAIR.carry",
+   "ELEMENT_PAIR.carry_yin",
+   "ELEMENT_PAIR.mechanism_yin",
+   "FUNCTION_METRICS.bars",
+   "GOD.persona_name",
+   "TG_PATTERN.name_zh",
+   "TG_PATTERN.name_en",
+   "TG_PATTERN.fused_line",
+   "STEM_BAND.yourNature_desc",
+   "tpl_compat · pairs",
+   "tpl_compat · teaser"
+  ],
+  "a": [],
+  "station": [],
+  "app": [
+   "src/content/pairs.js",
+   "src/content/metrics.js",
+   "src/content/tgNames.js",
+   "src/content/tgPatterns.js",
+   "src/content/stemVariants.js",
+   "src/content/compatContent.js"
+  ],
+  "tools": [],
+  "needs": [
+   "L0"
+  ],
+  "how": "Each module keeps its export names and shapes, built from the loader instead of typed words (an adapter that holds no words). Its consumers, owned by other batches, do not change.",
+  "proof": ""
+ },
+ {
+  "id": "R2",
+  "wave": 2,
+  "title": "mergedReading.js",
+  "vars": [
+   "CONDITION.run_line",
+   "CONDITION.run_short",
+   "CONDITION.run_headline",
+   "ELEMENT_PAIR.head",
+   "ELEMENT_PAIR.head_yin",
+   "ELEMENT_PAIR.story",
+   "ELEMENT_PAIR.story_yin",
+   "tpl_codex_tests · score",
+   "tpl_codex_tests · reason",
+   "tpl_codex_tests · season",
+   "tpl_codex_tests · root",
+   "tpl_codex_tests · allies",
+   "tpl_cycle_line · relation_labels",
+   "tpl_now_line · fn_clause",
+   "tpl_now_line · core",
+   "tpl_now_line · volume_clause",
+   "tpl_rx_ribbon · pattern",
+   "tpl_rx_ribbon · clauses",
+   "tpl_type · name",
+   "tpl_type · pattern",
+   "tpl_type · mode",
+   "tpl_type · needs",
+   "tpl_type · circle"
+  ],
+  "a": [],
+  "station": [],
+  "app": [
+   "src/content/mergedReading.js"
+  ],
+  "tools": [],
+  "needs": [
+   "L0"
+  ],
+  "how": "Adapter, as R1. 23 variables in one file: a transcription the export check already maps field by field.",
+  "proof": ""
+ },
+ {
+  "id": "R3",
+  "wave": 2,
+  "title": "ladder.js",
+  "vars": [
+   "STEM.ladder",
+   "tpl_ladder · naming_footnote",
+   "tpl_ladder · model_heading",
+   "tpl_ladder · model_close",
+   "tpl_ladder · element_heading",
+   "tpl_ladder · function_plain",
+   "tpl_ladder · function_short",
+   "tpl_ladder · nature_pair",
+   "tpl_ladder · in_you",
+   "tpl_ladder · notice",
+   "tpl_ladder · try",
+   "tpl_ladder · condition",
+   "tpl_ladder · mode_plain",
+   "tpl_ladder · need_phrase",
+   "tpl_ladder · circle_close",
+   "tpl_ladder · need_pattern",
+   "tpl_ladder · bridge",
+   "tpl_ladder · try_bridged"
+  ],
+  "a": [],
+  "station": [],
+  "app": [
+   "src/content/ladder.js"
+  ],
+  "tools": [],
+  "needs": [
+   "L0"
+  ],
+  "how": "Adapter, as R1. LADDER_NOTICE_BAND and LADDER_TRY_POLE are logic and stay. 18 variables in one file.",
+  "proof": ""
+ },
+ {
+  "id": "R11",
+  "wave": 2,
+  "title": "yearResolve.js (the year lines)",
+  "vars": [],
+  "a": [
+   "tpl_year · animal",
+   "tpl_year · closing",
+   "tpl_year · domain",
+   "tpl_year · feel",
+   "tpl_year · hex",
+   "tpl_year · hex.none",
+   "tpl_year · hexname",
+   "tpl_year · land",
+   "tpl_year · lived.animal",
+   "tpl_year · lived.closing",
+   "tpl_year · lived.domain",
+   "tpl_year · lived.feel",
+   "tpl_year · lived.land",
+   "tpl_year · lived.lunar",
+   "tpl_year · lived.makeup",
+   "tpl_year · lived.mantra",
+   "tpl_year · lived.meet",
+   "tpl_year · lived.react",
+   "tpl_year · lived.seasons",
+   "tpl_year · lived.star",
+   "tpl_year · lived.title.feel",
+   "tpl_year · lived.title.mantra",
+   "tpl_year · lived.title.meet",
+   "tpl_year · lived.title.react",
+   "tpl_year · lived.title.seasons",
+   "tpl_year · lived.title.star",
+   "tpl_year · lived.title.turn",
+   "tpl_year · lived.title.world",
+   "tpl_year · lived.turn",
+   "tpl_year · lived.world",
+   "tpl_year · lived.worldname",
+   "tpl_year · lunar",
+   "tpl_year · makeup",
+   "tpl_year · mantra",
+   "tpl_year · meet",
+   "tpl_year · react",
+   "tpl_year · seasons",
+   "tpl_year · star",
+   "tpl_year · tease",
+   "tpl_year · title.animal",
+   "tpl_year · title.domain",
+   "tpl_year · title.feel",
+   "tpl_year · title.hex",
+   "tpl_year · title.hexline",
+   "tpl_year · title.land",
+   "tpl_year · title.makeup",
+   "tpl_year · title.mantra",
+   "tpl_year · title.meet",
+   "tpl_year · title.react",
+   "tpl_year · title.seasons",
+   "tpl_year · title.star",
+   "tpl_year · title.turn",
+   "tpl_year · title.world",
+   "tpl_year · turn",
+   "tpl_year · world",
+   "tpl_year · worldname"
+  ],
+  "station": [],
+  "app": [
+   "src/components/dashboard/almanac/yearResolve.js"
+  ],
+  "tools": [],
+  "needs": [
+   "L0"
+  ],
+  "how": "The resolver's one lookup of YEAR_UNITS by station key becomes `unit(variable, member, form, alternate, { sign })`. One helper, 56 variables of one family.",
+  "proof": ""
+ },
+ {
+  "id": "R4",
+  "wave": 3,
+  "title": "k2, Day Master reading, faces, daily guidance",
+  "vars": [
+   "ELEMENT_GOD.adj_chips",
+   "ELEMENT_GOD.fn_reading",
+   "ELEMENT_GOD.edge",
+   "code.k2.K2_FUNCTIONS",
+   "STEM.dm_claims",
+   "STEM.dm_mechanism",
+   "code.facesContent.PERSONA_READING",
+   "code.dailyGuidance.RELATIONS",
+   "code.dailyGuidance.ELEMENT_HOURS"
+  ],
+  "a": [],
+  "station": [],
+  "app": [
+   "src/content/k2.js",
+   "src/content/reading/readingContent.js",
+   "src/content/reading/facesContent.js",
+   "src/content/dailyGuidance.js"
+  ],
+  "tools": [],
+  "needs": [
+   "L0",
+   "S1"
+  ],
+  "how": "Adapters. The tables of these modules that the map retired (FACE_CARD, ENERGY_CONTENT, GOD_DOMAINS and the like) stay as they are: they are not reading variables of the map.",
+  "proof": ""
+ },
+ {
+  "id": "R5",
+  "wave": 3,
+  "title": "archetypeSource and the two eager name copies",
+  "vars": [
+   "STEM.archetype_name",
+   "STEM.manifesto",
+   "STEM.inscription",
+   "STEM.stem_keywords",
+   "STEM.yourNature_desc",
+   "STEM.dm_overview",
+   "code.archetypeSource.STEM_CARD_DATA.elementIntro"
+  ],
+  "a": [],
+  "station": [],
+  "app": [
+   "src/content/archetypeSource.js",
+   "src/components/onboarding/WelcomeScreen.jsx",
+   "src/components/dashboard/UpgradeModal.jsx"
+  ],
+  "tools": [],
+  "needs": [
+   "L0",
+   "S1"
+  ],
+  "how": "archetypeSource.js builds the six STEM fields and elementIntro from the loader. WelcomeScreen and UpgradeModal are eager (App.jsx:16, :32): they read the ten names from `readingContentEager.js`, never the loader, so Welcome does not wait on the content chunk (PERF-1). The header of archetypeSource names an HTML copy kept as a second editing surface: say whether it is still used.",
+  "proof": ""
+ },
+ {
+  "id": "R6",
+  "wave": 3,
+  "title": "positions and the element contract",
+  "vars": [
+   "POSITION.domains",
+   "POSITION.term",
+   "POSITION.term_zh",
+   "POSITION.slot_zh",
+   "code.positions.GATES",
+   "code.positions.DOMAIN_TAXONOMY",
+   "code.archetypeSchema.ELEMENTS"
+  ],
+  "a": [],
+  "station": [],
+  "app": [
+   "src/content/positions.js",
+   "src/contract/archetypeSchema.js"
+  ],
+  "tools": [],
+  "needs": [
+   "L0",
+   "S1",
+   "S4",
+   "S7"
+  ],
+  "how": "POSITION_READINGS domains and the 70 seat names from the loader. GATES, CHAPTERS, DOMAIN_TAXONOMY, ELEMENTS: Q35, the keys stay in code, the printed words come from the loader.",
+  "proof": ""
+ },
+ {
+  "id": "R7",
+  "wave": 3,
+  "title": "journeyData.js",
+  "vars": [
+   "CONDITION.term",
+   "CONDITION.defline",
+   "CONDITION.fold_verdict",
+   "CONDITION.reading",
+   "CONDITION.appr_tail",
+   "REMEDY.term",
+   "GOD.adj_catalyst",
+   "GOD.adj_friction",
+   "code.journeyData.REL_HEAD_FALLBACK",
+   "code.journeyData.words_sheet",
+   "code.journeyData.EL_HZ",
+   "code.journeyData.mechTitle",
+   "code.archetypeSchema.ELEMENTS",
+   "code.k2.K2_FUNCTIONS"
+  ],
+  "a": [
+   "STEM.gifts",
+   "STEM.shadows"
+  ],
+  "station": [],
+  "app": [
+   "src/components/journey/journeyData.js"
+  ],
+  "tools": [],
+  "needs": [
+   "L0",
+   "S1",
+   "S5"
+  ],
+  "how": "The CONDITION and GOD tables, the glossary, mechTitle and the names read the loader. DM_POOLS (STEM gifts and shadows, class A) is read through the loader too, so dmPools.js has no reader left.",
+  "proof": ""
+ },
+ {
+  "id": "R8",
+  "wave": 4,
+  "title": "depthResolve.js",
+  "vars": [
+   "code.depthResolve.GLOSS",
+   "code.depthResolve.STAR_GLOSS",
+   "code.depthResolve.stars_claim",
+   "code.depthResolve.statusLabel",
+   "code.depthResolve.rescue_label",
+   "code.depthResolve.missing_label",
+   "code.depthResolve.need_label",
+   "code.depthResolve.bond_label",
+   "code.depthResolve.domain_intro",
+   "code.depthResolve.seat_meta",
+   "code.depthResolve.gap_label",
+   "code.depthResolve.period_label",
+   "code.depthResolve.star_where",
+   "code.depthResolve.FAMILY_NOUN",
+   "code.depthResolve.shareWords",
+   "code.depthResolve.WHEN",
+   "code.positions.GATES",
+   "code.stars.STARS",
+   "code.archetypeSchema.ELEMENTS"
+  ],
+  "a": [
+   "tpl_depth · GOD · missing",
+   "tpl_depth · GOD · season_need",
+   "tpl_depth · GOD · seen",
+   "tpl_depth · GOD · year_domain",
+   "tpl_depth · SEASON · reading",
+   "tpl_depth · STRUCTURE · reading",
+   "tpl_depth · STRUCTURE · status",
+   "tpl_depth · TEMPLATED · bond",
+   "tpl_depth · TEMPLATED · bond.none_hard",
+   "tpl_depth · TEMPLATED · bridge",
+   "tpl_depth · TEMPLATED · rescue",
+   "tpl_depth · TEMPLATED · seat",
+   "tpl_depth · TEMPLATED · seen",
+   "tpl_depth · TEMPLATED · strongest",
+   "tpl_depth · TEMPLATED · structure_rule",
+   "tpl_depth · TEMPLATED · year_bond",
+   "tpl_depth · TG_PATTERN · blueprint_line",
+   "tpl_stars · STAR · arriving",
+   "tpl_stars · STAR · line",
+   "tpl_stars · STAR · reading",
+   "tpl_stars · TEMPLATED · star_void",
+   "tpl_stars · TEMPLATED · star_void.own"
+  ],
+  "station": [],
+  "app": [
+   "src/components/reading/depthResolve.js"
+  ],
+  "tools": [],
+  "needs": [
+   "L0",
+   "S1",
+   "S2",
+   "S3",
+   "S6",
+   "S7"
+  ],
+  "how": "The resolver's `unit(key, draft)` and `fill()` helpers move from DEPTH_UNITS and STAR_UNITS to the map address. resolveDomainView reads the domains words from the loader, not the DOMAINS_CONTENT it is passed. The fallback rule the B29 check names: a STRUCTURE status note is the path member, else the `|-` member. 19 (B)(C) variables and 22 (A) in one file: the riskiest batch, alone in its wave.",
+  "proof": ""
+ },
+ {
+  "id": "R9",
+  "wave": 4,
+  "title": "chaptersResolve and domainsResolve",
+  "vars": [
+   "code.chaptersResolve.claim",
+   "code.chaptersResolve.FN_WORD",
+   "code.chaptersResolve.decade_label",
+   "code.chaptersResolve.LAND_VERB",
+   "code.chaptersResolve.brings",
+   "code.almanacResolve.LIFT_WORD",
+   "code.positions.GATES",
+   "code.domainsResolve.notes",
+   "code.domainsResolve.OWN"
+  ],
+  "a": [
+   "tpl_chapters · ENERGY · chapter",
+   "tpl_chapters · ENERGY · chapter_domain",
+   "tpl_chapters · ENERGY · chapter_manual",
+   "tpl_chapters · ENERGY · decade",
+   "tpl_chapters · ENERGY · favours",
+   "tpl_chapters · ENERGY · year",
+   "tpl_chapters · TEMPLATED · land",
+   "tpl_chapters · TEMPLATED · ground",
+   "GOD.decade_lines",
+   "POSITION.domain_climb",
+   "TG_PATTERN.domain_lines",
+   "tpl_domains · domain_gaps",
+   "tpl_domains · domain_unruled",
+   "tpl_domains · domain_unruled_headline",
+   "tpl_domains · domain_waiting",
+   "tpl_domains · domain_waiting_headline",
+   "tpl_domains · domain_note"
+  ],
+  "station": [],
+  "app": [
+   "src/components/reading/chaptersResolve.js",
+   "src/components/reading/domainsResolve.js"
+  ],
+  "tools": [],
+  "needs": [
+   "L0",
+   "S1",
+   "S2",
+   "S3",
+   "S6",
+   "S7",
+   "S8"
+  ],
+  "how": "Life Chapters reads its units and the shared Almanac landing lines through the loader (`{ missing: 'empty' }`, as today). domainsResolve reads the domains words from the loader, not the DOMAINS_CONTENT it is passed.",
+  "proof": ""
+ },
+ {
+  "id": "R10",
+  "wave": 4,
+  "title": "almanacResolve.js",
+  "vars": [
+   "code.almanacResolve.LIFT_WORD",
+   "code.almanacResolve.landing_clause",
+   "code.almanacResolve.ahead",
+   "code.chaptersResolve.LAND_VERB"
+  ],
+  "a": [
+   "tpl_almanac · ENERGY · day",
+   "tpl_almanac · ENERGY · month",
+   "tpl_almanac · ENERGY · year",
+   "tpl_almanac · GOD · favours",
+   "tpl_almanac · PUSH · clash",
+   "tpl_almanac · PUSH · mark",
+   "tpl_almanac · PUSH · punish",
+   "tpl_almanac · PUSH · return",
+   "tpl_almanac · PUSH · turned",
+   "tpl_almanac · STAR · day",
+   "tpl_almanac · TEMPLATED · echo",
+   "tpl_almanac · TEMPLATED · favours_land",
+   "tpl_almanac · TEMPLATED · ground",
+   "tpl_almanac · TEMPLATED · head.energy",
+   "tpl_almanac · TEMPLATED · head.lead",
+   "tpl_almanac · TEMPLATED · land",
+   "tpl_almanac · TEMPLATED · land.void",
+   "tpl_almanac · TEMPLATED · land.quiet",
+   "tpl_almanac · TEMPLATED · mark",
+   "tpl_almanac · TEMPLATED · pillar",
+   "tpl_almanac · TEMPLATED · rule",
+   "tpl_almanac · TEMPLATED · rule.even",
+   "tpl_almanac · GOD · month_line",
+   "tpl_almanac · ENERGY · day_portrait",
+   "tpl_almanac · ENERGY · month_portrait"
+  ],
+  "station": [],
+  "app": [
+   "src/components/dashboard/almanac/almanacResolve.js"
+  ],
+  "tools": [],
+  "needs": [
+   "L0",
+   "S4",
+   "S6",
+   "S8"
+  ],
+  "how": "ALMANAC_UNITS, and the DEPTH_UNITS and chapter units it borrows, read through the loader. The push worker copy is untouched (it is built from almanac.js until T).",
+  "proof": ""
+ },
+ {
+  "id": "E1",
+  "wave": 5,
+  "title": "Engine tables, Almanac side",
+  "vars": [
+   "code.almanac.BOND_KIND",
+   "code.almanac.RARITY",
+   "code.positions.GATES",
+   "code.k2.K2_FUNCTIONS",
+   "code.positions.DOMAIN_TAXONOMY",
+   "code.yearSign.YEAR_ANIMAL",
+   "code.yearReactions.REACTION_ID",
+   "code.heluo.GRID",
+   "code.archetypeSchema.ELEMENTS"
+  ],
+  "a": [],
+  "station": [],
+  "app": [
+   "src/engine/almanac/index.js",
+   "src/engine/almanac/yearSign.js",
+   "src/engine/almanac/yearReactions.js",
+   "src/engine/almanac/heluo.js",
+   "src/engine/calculator.js"
+  ],
+  "tools": [],
+  "needs": [
+   "S1",
+   "S6",
+   "S7",
+   "S8"
+  ],
+  "how": "Q35: every key, id and comparison stays in the engine. Only the printed words come from the loader. The engine is imported by the tools too: the loader is plain JS, so they keep working.",
+  "proof": ""
+ },
+ {
+  "id": "E2",
+  "wave": 5,
+  "title": "Engine tables, metrics and depth",
+  "vars": [
+   "code.dayMetrics.STAGE_EN",
+   "code.dayMetrics.facts",
+   "code.dayMetrics.labels",
+   "code.compatMetrics.facts",
+   "code.compatMetrics.labels",
+   "code.compatMetrics.TIE_WORD",
+   "code.chartDepth.STRUCTURE_NAME",
+   "code.stars.STARS"
+  ],
+  "a": [],
+  "station": [],
+  "app": [
+   "src/engine/dayMetrics.js",
+   "src/engine/compatMetrics.js",
+   "src/engine/depth/chartDepth.js",
+   "src/engine/depth/stars.js"
+  ],
+  "tools": [],
+  "needs": [
+   "S6",
+   "S7"
+  ],
+  "how": "Q35: every key, id and comparison stays in the engine. Only the printed words come from the loader. The engine is imported by the tools too: the loader is plain JS, so they keep working.",
+  "proof": ""
+ },
+ {
+  "id": "J1",
+  "wave": 6,
+  "title": "Reading screens (JSX)",
+  "vars": [
+   "code.MergedViews.pillOf",
+   "tpl_relation_row · pattern",
+   "code.DomainsViews.claim",
+   "code.JourneyStage.v5Next",
+   "code.RunSequence.body_mind_line",
+   "code.journeyData.EL_HZ",
+   "code.EnergyJourney.RelationMark",
+   "code.archetypeSchema.ELEMENTS",
+   "code.V5Views.AcrossChart"
+  ],
+  "a": [],
+  "station": [],
+  "app": [
+   "src/components/journey/MergedViews.jsx",
+   "src/components/journey/WheelMotion.jsx",
+   "src/components/journey/JourneyStage.jsx",
+   "src/components/journey/RunSequence.jsx",
+   "src/components/journey/EnergyJourney.jsx",
+   "src/components/journey/LadderViews.jsx",
+   "src/components/journey/FunctionReading.jsx",
+   "src/components/journey/V5Views.jsx"
+  ],
+  "tools": [],
+  "needs": [
+   "S1",
+   "S3",
+   "S4",
+   "S5",
+   "S7",
+   "R8",
+   "R9"
+  ],
+  "how": "Each literal becomes a loader call and a fill. JourneyStage stops importing domains.js (R8 and R9 no longer read what it passes).",
+  "proof": ""
+ },
+ {
+  "id": "J2",
+  "wave": 6,
+  "title": "Guidance screens (JSX)",
+  "vars": [
+   "code.DepthViews.seatHead",
+   "code.DepthViews.domain_frames",
+   "code.DepthViews.stars_years_lock",
+   "code.positions.GATES",
+   "code.AlmanacViews.CUE",
+   "code.DomainsViews.claim",
+   "code.ChaptersViews.year_head",
+   "code.ChaptersViews.years_lock",
+   "code.BlueprintFigures.TIE_ZH",
+   "code.archetypeSchema.ELEMENTS"
+  ],
+  "a": [],
+  "station": [],
+  "app": [
+   "src/components/journey/DepthViews.jsx",
+   "src/components/journey/DomainsViews.jsx",
+   "src/components/journey/ChaptersViews.jsx",
+   "src/components/journey/GuidanceHub.jsx",
+   "src/components/journey/BlueprintFigures.jsx"
+  ],
+  "tools": [],
+  "needs": [
+   "S1",
+   "S2",
+   "S3",
+   "S7",
+   "S8"
+  ],
+  "how": "Each literal becomes a loader call and a fill.",
+  "proof": ""
+ },
+ {
+  "id": "J3",
+  "wave": 6,
+  "title": "Almanac screens (JSX)",
+  "vars": [
+   "code.AlmanacViews.CODEX_NOTE",
+   "code.AlmanacViews.energy_row",
+   "code.AlmanacViews.also_touched",
+   "code.AlmanacViews.season_month_line",
+   "code.AlmanacViews.CUE",
+   "code.yearSign.YEAR_ANIMAL",
+   "code.AlmanacDayB1.condition_head",
+   "code.AlmanacDayB1.void_line",
+   "code.MetricBars.stand_words",
+   "code.AlmanacMonthB1.landHead",
+   "code.AlmanacYearB2.lock_whole_year",
+   "tpl_relation_row · pattern"
+  ],
+  "a": [],
+  "station": [],
+  "app": [
+   "src/components/dashboard/almanac/AlmanacViews.jsx",
+   "src/components/dashboard/almanac/AlmanacDayB1.jsx",
+   "src/components/dashboard/almanac/AlmanacMonthB1.jsx",
+   "src/components/dashboard/almanac/AlmanacYearB2.jsx"
+  ],
+  "tools": [],
+  "needs": [
+   "S3",
+   "S4",
+   "S6",
+   "S7",
+   "S8"
+  ],
+  "how": "Each literal becomes a loader call and a fill. Most Almanac pages are dev only (ALMANAC_LIVE): the proof names which lines reach elementum.life.",
+  "proof": ""
+ },
+ {
+  "id": "J4",
+  "wave": 6,
+  "title": "Compatibility, Codex, profile, hour finder, chart card (JSX)",
+  "vars": [
+   "code.CompatB1.WHERE",
+   "code.CompatB1.TIE",
+   "code.CompatB1.measuresHead",
+   "code.MetricBars.stand_words",
+   "tpl_type · circle",
+   "code.CodexScreen.ENTRIES",
+   "code.CodexScreen.ref",
+   "code.ProfileScreen.energy_current",
+   "code.ChartResonanceScreen.HOURS",
+   "code.ChartResonanceScreen.ROUNDS",
+   "code.ChartResonanceScreen.confNote",
+   "code.ChartResonanceScreen.result_templates",
+   "tpl_hour_chip · pattern"
+  ],
+  "a": [],
+  "station": [],
+  "app": [
+   "src/components/dashboard/tabs/CompatB1.jsx",
+   "src/components/journey/MetricBars.jsx",
+   "src/components/dashboard/CodexScreen.jsx",
+   "src/components/dashboard/tabs/ProfileScreen.jsx",
+   "src/components/dashboard/ChartResonanceScreen.jsx",
+   "src/components/reading/ReadingPillarChartCard.jsx"
+  ],
+  "tools": [],
+  "needs": [
+   "S4",
+   "S5",
+   "S6",
+   "S8"
+  ],
+  "how": "Each literal becomes a loader call and a fill. The Codex h1 keeps its line break at the same space.",
+  "proof": ""
+ },
+ {
+  "id": "T",
+  "wave": 7,
+  "title": "Retire the six generators and their modules",
+  "vars": [],
+  "a": [],
+  "station": [],
+  "app": [
+   "src/content/almanac.js, depth.js, depthChaptersEnergy.js, depthStars.js, year.js, domains.js, dmPools.js (deleted, kept in git history)"
+  ],
+  "tools": [
+   "tools/build-domains-content.mjs (deleted: it holds nothing but the transcription)",
+   "tools/build-dm-pools.mjs (deleted: nothing else)",
+   "tools/build-almanac-content.mjs, build-depth-content.mjs, build-stars-content.mjs, build-chapters-content.mjs (transcription and --check removed, then moved whole to tools/obsolete/: they still hold --adopt, and chapters --polish and --fix, for the record)",
+   "tools/build-year-content.mjs (stays live: transcription removed, --gate and --adopt kept, --check gates the station by voice only, for the 丙午 lived lines due by 4 February 2027)",
+   "tools/build-push-copy.mjs (reads the content file through createReadingContent, same picks)",
+   "tools/export-reading-templates.mjs (to tools/obsolete/: every table it compared is an adapter over the file, and build-reading-content --check guards drift)",
+   "tools/qa-depth-golden.mjs, qa-year-coverage.mjs, qa-domains-coverage.mjs, qa-domains-shape.mjs, qa-reading-coverage.mjs, qa-measures-spread.mjs, qa-data-var-map.mjs, datamap/members.mjs (read the loader)",
+   "package.json (the check line loses the five --check calls and the export check)",
+   "vite.config.js (the content chunk regex loses the deleted names)",
+   "Reading/Database/datamap/FOUND_ON_THE_WAY.md (close the \"typed twice\" rows)"
+  ],
+  "needs": [
+   "every batch above"
+  ],
+  "how": "Nothing reads the seven modules any more (grep in src, tools, workers and ComparativeAnalysis/Prompts outside out/ gives 0).",
+  "proof": "`workers/push/almanacCopy.js` byte for byte the same after build-push-copy (so the worker needs no deploy). The goldens give the same output through the loader. The full harness (every route, three tiers, both builds) against main."
+ }
+]

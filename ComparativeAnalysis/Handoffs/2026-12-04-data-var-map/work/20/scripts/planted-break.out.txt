@@ -1,0 +1,151 @@
+== clean copy
+reading-content.json is current (7610 units of 194 variables, 1.60 MB).
+exit 0
+== break 1: the FAMILY spellings feeds and tames taken out of axes.json (relation_labels loses its members)
+✗ 10 units with no member in the map. Give the slot a member or a form of its own in the map (tools/datamap/templates.mjs, axes.json aliases):
+    tpl_cycle_line · relation_labels > relation_labels.own
+    tpl_cycle_line · relation_labels > relation_labels.feeds
+    tpl_cycle_line · relation_labels > relation_labels.tames
+    tpl_cycle_line · relation_labels > relation_labels.you_feed
+    tpl_cycle_line · relation_labels > relation_labels.you_tame
+    tpl_type · mode > mode.own
+    tpl_type · mode > mode.feeds
+    tpl_type · mode > mode.tames
+    tpl_type · mode > mode.you_feed
+    tpl_type · mode > mode.you_tame
+✗ 6 units on a cell another unit shares (addressed by its slot name). Give the slot a member or a form of its own in the map (tools/datamap/templates.mjs, axes.json aliases):
+    tpl_cycle_line · relation_labels > relation_labels.own
+    tpl_cycle_line · relation_labels > relation_labels.you_feed
+    tpl_cycle_line · relation_labels > relation_labels.you_tame
+    tpl_type · mode > mode.own
+    tpl_type · mode > mode.you_feed
+    tpl_type · mode > mode.you_tame
+✗ Elementum_App/src/content/reading-content.json is not what the station gives today: 20 units drift. Never edit it by hand: run node tools/build-reading-content.mjs
+  in the station, not in the file: tpl_cycle_line · relation_labels > - > feeds > -: "feeds you"
+  in the station, not in the file: tpl_cycle_line · relation_labels > - > relation_labels.own > -: "more of you"
+  in the station, not in the file: tpl_cycle_line · relation_labels > - > relation_labels.you_feed > -: "you feed it"
+  in the station, not in the file: tpl_cycle_line · relation_labels > - > relation_labels.you_tame > -: "you shape it"
+  in the station, not in the file: tpl_cycle_line · relation_labels > - > tames > -: "shapes you"
+  in the station, not in the file: tpl_type · mode > - > feeds > -: "what feeds you"
+  in the station, not in the file: tpl_type · mode > - > mode.own > -: "more of you"
+  in the station, not in the file: tpl_type · mode > - > mode.you_feed > -: "what you feed"
+  in the station, not in the file: tpl_type · mode > - > mode.you_tame > -: "what you shape"
+  in the station, not in the file: tpl_type · mode > - > tames > -: "what shapes you"
+  in the file, not in the station: tpl_cycle_line · relation_labels > action > - > -: the file has "you shape it"
+  in the file, not in the station: tpl_cycle_line · relation_labels > body > - > -: the file has "more of you"
+  in the file, not in the station: tpl_cycle_line · relation_labels > expression > - > -: the file has "you feed it"
+  in the file, not in the station: tpl_cycle_line · relation_labels > mind > - > -: the file has "feeds you"
+  in the file, not in the station: tpl_cycle_line · relation_labels > order > - > -: the file has "shapes you"
+  in the file, not in the station: tpl_type · mode > action > - > -: the file has "what you shape"
+  in the file, not in the station: tpl_type · mode > body > - > -: the file has "more of you"
+  in the file, not in the station: tpl_type · mode > expression > - > -: the file has "what you feed"
+  in the file, not in the station: tpl_type · mode > mind > - > -: the file has "what feeds you"
+  in the file, not in the station: tpl_type · mode > order > - > -: the file has "what shapes you"
+exit 1
+== break 2: list items lose their numbers in tools/datamap/templates.mjs (STEM.gifts items share a cell)
+1
+✗ 2255 units on a cell another unit shares (addressed by its slot name). Give the slot a member or a form of its own in the map (tools/datamap/templates.mjs, axes.json aliases):
+    CONDITION.reading > overfueled · reading.mech[0]
+    CONDITION.reading > overfueled · reading.mech[1]
+    CONDITION.reading > overfueled · reading.mech[2]
+    CONDITION.reading > overfueled · reading.gifts[0]
+    CONDITION.reading > overfueled · reading.gifts[1]
+    CONDITION.reading > overfueled · reading.gifts[2]
+    CONDITION.reading > overfueled · reading.costs[0]
+    CONDITION.reading > overfueled · reading.costs[1]
+    CONDITION.reading > overfueled · reading.costs[2]
+    CONDITION.reading > overfueled · reading.scenes[0][0]
+    CONDITION.reading > overfueled · reading.scenes[0][1]
+    CONDITION.reading > overfueled · reading.scenes[1][0]
+    CONDITION.reading > overfueled · reading.scenes[1][1]
+    CONDITION.reading > overfueled · reading.scenes[2][0]
+    CONDITION.reading > overfueled · reading.scenes[2][1]
+    CONDITION.reading > balanced · reading.mech[0]
+    CONDITION.reading > balanced · reading.mech[1]
+    CONDITION.reading > balanced · reading.mech[2]
+    CONDITION.reading > balanced · reading.gifts[0]
+    CONDITION.reading > balanced · reading.gifts[1]
+    CONDITION.reading > balanced · reading.gifts[2]
+    CONDITION.reading > balanced · reading.costs[0]
+    CONDITION.reading > balanced · reading.costs[1]
+    CONDITION.reading > balanced · reading.costs[2]
+    CONDITION.reading > balanced · reading.scenes[0][0]
+    CONDITION.reading > balanced · reading.scenes[0][1]
+    CONDITION.reading > balanced · reading.scenes[1][0]
+    CONDITION.reading > balanced · reading.scenes[1][1]
+    CONDITION.reading > balanced · reading.scenes[2][0]
+    CONDITION.reading > balanced · reading.scenes[2][1]
+    CONDITION.reading > underfueled · reading.mech[0]
+    CONDITION.reading > underfueled · reading.mech[1]
+    CONDITION.reading > underfueled · reading.mech[2]
+    CONDITION.reading > underfueled · reading.gifts[0]
+    CONDITION.reading > underfueled · reading.gifts[1]
+    CONDITION.reading > underfueled · reading.gifts[2]
+    CONDITION.reading > underfueled · reading.costs[0]
+    CONDITION.reading > underfueled · reading.costs[1]
+    CONDITION.reading > underfueled · reading.costs[2]
+    CONDITION.reading > underfueled · reading.scenes[0][0]
+    and 2215 more
+✗ Elementum_App/src/content/reading-content.json is not what the station gives today: 4510 units drift. Never edit it by hand: run node tools/build-reading-content.mjs
+  in the station, not in the file: CONDITION.reading > Balanced > balanced · reading.costs[0] > -: "Nothing pushes you to your limit, and you need your own reas"
+  in the station, not in the file: CONDITION.reading > Balanced > balanced · reading.costs[1] > -: "A hard year tips you more than it tips others."
+  in the station, not in the file: CONDITION.reading > Balanced > balanced · reading.costs[2] > -: "You weigh both sides for a long time before you choose."
+  in the station, not in the file: CONDITION.reading > Balanced > balanced · reading.gifts[0] > -: "You fit many settings without losing yourself."
+  in the station, not in the file: CONDITION.reading > Balanced > balanced · reading.gifts[1] > -: "You recover quickly after a hard stretch."
+  in the station, not in the file: CONDITION.reading > Balanced > balanced · reading.gifts[2] > -: "You push hard or hold back, as the moment asks."
+  in the station, not in the file: CONDITION.reading > Balanced > balanced · reading.mech[0] > -: "Body and Mind add to you. Expression, Action and Order spend"
+  in the station, not in the file: CONDITION.reading > Balanced > balanced · reading.mech[1] > -: "In your chart neither side has the stronger claim on your se"
+  in the station, not in the file: CONDITION.reading > Balanced > balanced · reading.mech[2] > -: "The classics treat this as the condition the other two work "
+  in the station, not in the file: CONDITION.reading > Balanced > balanced · reading.scenes[0][0] > -: "At work"
+  in the station, not in the file: CONDITION.reading > Balanced > balanced · reading.scenes[0][1] > -: "You lead a project or support one, and both feel natural."
+  in the station, not in the file: CONDITION.reading > Balanced > balanced · reading.scenes[1][0] > -: "At rest"
+  in the station, not in the file: CONDITION.reading > Balanced > balanced · reading.scenes[1][1] > -: "A busy week and a quiet week both suit you, as long as neith"
+  in the station, not in the file: CONDITION.reading > Balanced > balanced · reading.scenes[2][0] > -: "With people"
+  in the station, not in the file: CONDITION.reading > Balanced > balanced · reading.scenes[2][1] > -: "Friends bring you their problems, because you take neither s"
+  in the station, not in the file: CONDITION.reading > Overfueled > overfueled · reading.costs[0] > -: "You grow restless when nothing asks much of you."
+  in the station, not in the file: CONDITION.reading > Overfueled > overfueled · reading.costs[1] > -: "You feel sure you are right, and criticism lands hard."
+  in the station, not in the file: CONDITION.reading > Overfueled > overfueled · reading.costs[2] > -: "You hold other people to your own pace and standard."
+  in the station, not in the file: CONDITION.reading > Overfueled > overfueled · reading.gifts[0] > -: "You carry a heavy load without asking for help."
+  in the station, not in the file: CONDITION.reading > Overfueled > overfueled · reading.gifts[1] > -: "You stay steady under pressure, and you recover fast."
+  in the station, not in the file: CONDITION.reading > Overfueled > overfueled · reading.gifts[2] > -: "You trust your own judgement and act on it."
+  in the station, not in the file: CONDITION.reading > Overfueled > overfueled · reading.mech[0] > -: "Two of your five energies add to you. Body is more of your o"
+  in the station, not in the file: CONDITION.reading > Overfueled > overfueled · reading.mech[1] > -: "In your chart these two have your birth season or your roots"
+  in the station, not in the file: CONDITION.reading > Overfueled > overfueled · reading.mech[2] > -: "The other three spend you. Expression lets your energy out, "
+  in the station, not in the file: CONDITION.reading > Overfueled > overfueled · reading.scenes[0][0] > -: "At work"
+  in the station, not in the file: CONDITION.reading > Overfueled > overfueled · reading.scenes[0][1] > -: "A hard deadline brings you alive. An easy month leaves you r"
+  in the station, not in the file: CONDITION.reading > Overfueled > overfueled · reading.scenes[1][0] > -: "At rest"
+  in the station, not in the file: CONDITION.reading > Overfueled > overfueled · reading.scenes[1][1] > -: "A free weekend fills with projects by Saturday noon. Doing n"
+  in the station, not in the file: CONDITION.reading > Overfueled > overfueled · reading.scenes[2][0] > -: "With people"
+  in the station, not in the file: CONDITION.reading > Overfueled > overfueled · reading.scenes[2][1] > -: "A friend asks for advice, and you hand over the whole plan. "
+  in the station, not in the file: CONDITION.reading > Underfueled > underfueled · reading.costs[0] > -: "You doubt yourself, even when the work is good."
+  in the station, not in the file: CONDITION.reading > Underfueled > underfueled · reading.costs[1] > -: "You start strong and run out before the finish."
+  in the station, not in the file: CONDITION.reading > Underfueled > underfueled · reading.costs[2] > -: "You give out more than you take in, and you tire without not"
+  in the station, not in the file: CONDITION.reading > Underfueled > underfueled · reading.gifts[0] > -: "You read people quickly and adjust to them."
+  in the station, not in the file: CONDITION.reading > Underfueled > underfueled · reading.gifts[1] > -: "You make a little go a long way."
+  in the station, not in the file: CONDITION.reading > Underfueled > underfueled · reading.gifts[2] > -: "You work well beside others, and you share credit easily."
+  in the station, not in the file: CONDITION.reading > Underfueled > underfueled · reading.mech[0] > -: "Three of your five energies spend you. Expression lets your "
+  in the station, not in the file: CONDITION.reading > Underfueled > underfueled · reading.mech[1] > -: "In your chart these three have your birth season or your roo"
+  in the station, not in the file: CONDITION.reading > Underfueled > underfueled · reading.mech[2] > -: "The other two add to you. Body is more of your own element, "
+  in the station, not in the file: CONDITION.reading > Underfueled > underfueled · reading.scenes[0][0] > -: "At work"
+  in the station, not in the file: CONDITION.reading > Underfueled > underfueled · reading.scenes[0][1] > -: "You say yes to the extra project. Then you carry it alone in"
+  in the station, not in the file: CONDITION.reading > Underfueled > underfueled · reading.scenes[1][0] > -: "At rest"
+  in the station, not in the file: CONDITION.reading > Underfueled > underfueled · reading.scenes[1][1] > -: "A quiet morning with nobody asking for anything feels like a"
+  in the station, not in the file: CONDITION.reading > Underfueled > underfueled · reading.scenes[2][0] > -: "With people"
+  in the station, not in the file: CONDITION.reading > Underfueled > underfueled · reading.scenes[2][1] > -: "The right mentor or friend changes everything for you. With "
+  in the station, not in the file: ELEMENT_GOD.adj_chips > earth_七杀_grow > 土_七杀 · adj_chips.catalyst[0] > -: "Calm under pressure"
+  in the station, not in the file: ELEMENT_GOD.adj_chips > earth_七杀_grow > 土_七杀 · adj_chips.catalyst[1] > -: "Takes charge"
+  in the station, not in the file: ELEMENT_GOD.adj_chips > earth_七杀_grow > 土_七杀 · adj_chips.catalyst[2] > -: "Pushes through"
+  in the station, not in the file: ELEMENT_GOD.adj_chips > earth_七杀_release > 土_七杀 · adj_chips.friction[0] > -: "Hard on yourself"
+  in the station, not in the file: ELEMENT_GOD.adj_chips > earth_七杀_release > 土_七杀 · adj_chips.friction[1] > -: "Never off duty"
+  in the station, not in the file: ELEMENT_GOD.adj_chips > earth_七杀_release > 土_七杀 · adj_chips.friction[2] > -: "Keeps tight control"
+  in the station, not in the file: ELEMENT_GOD.adj_chips > earth_伤官_grow > 土_伤官 · adj_chips.catalyst[0] > -: "Proves it"
+  in the station, not in the file: ELEMENT_GOD.adj_chips > earth_伤官_grow > 土_伤官 · adj_chips.catalyst[1] > -: "Speaks plainly"
+  in the station, not in the file: ELEMENT_GOD.adj_chips > earth_伤官_grow > 土_伤官 · adj_chips.catalyst[2] > -: "Rewrites the rules"
+  in the station, not in the file: ELEMENT_GOD.adj_chips > earth_伤官_release > 土_伤官 · adj_chips.friction[0] > -: "Pushes back"
+  in the station, not in the file: ELEMENT_GOD.adj_chips > earth_伤官_release > 土_伤官 · adj_chips.friction[1] > -: "Says too much"
+  in the station, not in the file: ELEMENT_GOD.adj_chips > earth_伤官_release > 土_伤官 · adj_chips.friction[2] > -: "Overdoes it"
+  in the station, not in the file: ELEMENT_GOD.adj_chips > earth_偏印_grow > 土_偏印 · adj_chips.catalyst[0] > -: "Self-taught"
+  in the station, not in the file: ELEMENT_GOD.adj_chips > earth_偏印_grow > 土_偏印 · adj_chips.catalyst[1] > -: "Reads between lines"
+  in the station, not in the file: ELEMENT_GOD.adj_chips > earth_偏印_grow > 土_偏印 · adj_chips.catalyst[2] > -: "Solo thinker"
+  and 4450 more
+exit 1
