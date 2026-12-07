@@ -1,0 +1,59 @@
+{
+ "CONDITION.term": {
+  "agree": true,
+  "detail": "journeyData.CONDITION values equal station term x3"
+ },
+ "REMEDY.term": {
+  "agree": true,
+  "detail": "journeyData.APPROACH values equal station term x2"
+ },
+ "STEM.archetype_name": {
+  "agree": true,
+  "detail": "STEM_CARD_DATA, WELCOME_PLATES and ARCHETYPE_NAMES equal station x10"
+ },
+ "code.archetypeSource.STEM_CARD_DATA.elementIntro": {
+  "agree": true,
+  "detail": "STEM_CARD_DATA identity.elementIntro equals station __ore.elementIntro x10"
+ },
+ "TG_PATTERN.fused_line": {
+  "agree": true,
+  "detail": "tgPatterns.js fused_line equals station x9 (domains.js is generated from the station)"
+ },
+ "tpl_hour_chip · pattern": {
+  "agree": false,
+  "detail": {
+   "app": "Cast without your hour. Close, not exact. Discover it →",
+   "station": "Cast without your hour — close, not exact. Discover it →"
+  }
+ },
+ "tpl_relation_row · pattern": {
+  "agree": false,
+  "detail": {
+   "station": "{El} is your {Relation}",
+   "app": [
+    "{name} is your {fn}. (LadderViews.jsx:125, EnergyJourney.jsx:252, FunctionReading.jsx:37)",
+    "{name} is your {fn} (RunSequence.jsx:90, MergedViews.jsx:382, AlmanacYearB2.jsx:171, 216, 345)"
+   ]
+  }
+ },
+ "tpl_type · circle": {
+  "agree": true,
+  "detail": {
+   "app_literal": "Who completes<br />your chart?",
+   "station_cta": "Who completes your chart?",
+   "note": "tpl_type.circle head and balanced are read through mergedReading TYPE_LINE (export check in sync)"
+  }
+ },
+ "POSITION.term": {
+  "agree": true,
+  "detail": "positions.js output equals station x70"
+ },
+ "POSITION.term_zh": {
+  "agree": true,
+  "detail": "positions.js output equals station x70"
+ },
+ "POSITION.slot_zh": {
+  "agree": true,
+  "detail": "positions.js output equals station x70 files (7 values)"
+ }
+}
