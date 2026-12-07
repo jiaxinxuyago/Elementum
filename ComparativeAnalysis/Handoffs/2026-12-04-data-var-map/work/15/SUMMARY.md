@@ -37,3 +37,13 @@ Every cited path exists. The old text keeps its em dashes. The new lines have no
 ## Gates (each commit)
 
 Map steps 1 to 4 exit 0, wrote 0. eslint 0 errors, 91 warnings. `npm run check` exit 0. `npm run build` exit 0, no dev bar in `dist`. No file under `src` changed. Logs in `evidence/`.
+
+## The mend after the check (work/15check/CHECK.md, should fix 1)
+
+Commits after the rebase onto origin/main `3eccd2f`: B19 `689c370`, B12 `12a4e8f`, the mend `dd03401`. Local, not pushed.
+
+- The check found that the name between `=` and `_` of a band member was never checked. My line above, "a band member changed fails", was true for the band part only.
+- The loader (`Elementum_App/tools/datamap/load.mjs`) now owns the rule, so every tool that reads the map holds it. For a member written `measure=name_band`: the measure must be a member of the first part, the name must be that part's `member_names` for it, and the band must be a member of the second part. It covers DAY_MEASURE_BAND, PAIR_MEASURE_BAND and DOMAIN_MEASURE_BAND, and names each cell that breaks it.
+- The planted break (`weight=Weight_low` made `weight=Effort_low` in a scratch copy of the source) now fails the engine test, the standing map test and the map `--check`, each with exit 1 and the line `DOMAIN_MEASURE_BAND: weight=Effort_low, DOMAIN_MEASURE names weight "Weight"` (`evidence/m-brk-name-*.log`).
+- The time: the header, the opening line, `members.mjs` and the datamap README now say about five minutes on four cores (longer on a busy machine) and about thirty seconds for `--quick`.
+- On the rebased tree: map steps 1 to 4 exit 0 and wrote 0, eslint 0 errors and 91 warnings, `npm run check` exit 0, `npm run build` exit 0 with no dev bar in `dist`, no file under `src` changed, and the full engine run exit 0 with 8 of 8 axes equal cell for cell (`evidence/m-*.log`).
