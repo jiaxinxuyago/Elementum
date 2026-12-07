@@ -1,0 +1,9 @@
+class (A) variables: 122, with units: 119, with none yet: tpl_almanac · GOD · month_line, tpl_almanac · ENERGY · day_portrait, tpl_almanac · ENERGY · month_portrait
+units compared: 4111, identical: 4111, different or missing: 0
+  almanac: 384 units in the module, 384 reached through (A) variables, 0 not
+  depth: 534 units in the module, 515 reached through (A) variables, 19 not (for example "TEMPLATED tpl_depth · season_job.banks.hidden", "TEMPLATED tpl_depth · season_job.banks.rooted", "TEMPLATED tpl_depth · season_job.banks.shown")
+  chapters: 607 units in the module, 607 reached through (A) variables, 0 not
+  stars: 287 units in the module, 287 reached through (A) variables, 0 not
+  year: 1225 units in the module, 1225 reached through (A) variables, 0 not
+every leaf of the file through unit(): 7610 of 7610
+fill: "Fire feeds the Blade in {x}" · "Wood and "
