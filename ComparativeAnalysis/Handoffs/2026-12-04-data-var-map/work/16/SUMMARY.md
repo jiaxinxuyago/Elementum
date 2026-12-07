@@ -20,3 +20,10 @@
 
 ## Weak
 - Two control runs of main against main differed on one tier's captures, in anti-aliasing only. All three F12 runs matched the first main run exactly.
+
+## After the check (work/16check/CHECK.md, PASS WITH NOTES)
+- **Must fix, done**: rebased onto origin/main `58cf45f`. The new commit is **`fb03b0a`**. Two source hunks were resolved by meaning. variables.json, the EL_HZ proof: `journeyData.js:30` (main) and `RunSequence.jsx:68` (F12). obsolete.json, the DEFLINE row: `journeyData.js:128` (main) and `JourneyStage.jsx:844` (F12). Generated files were taken from main, then the four map steps wrote them again (exit 0, the third wrote 0, `--check` agrees, 139 pages and 1074 fields).
+- **Should fix, done**: the EL_HZ proof now says "(line 183)", where HAN prints beside the core energy's name.
+- **Note, done**: the claims fallback on page 3, which runs 49 to 78 px past the screen, is now item 6 of the owner's questions in FOLD.md. No chart reaches it today.
+- **Gates** (`gates2.log`): eslint 0 errors and 91 warnings, `npm run check` exit 0, both builds exit 0, the live build has no DevBar, data-devbar or dataVarMap, and the worktree is clean.
+- **Live compare against the new main** (45 screens: catalogue, Day Master page, seal reading, Free, Seeker and Advisor). In the first F12 run, the 7 Advisor seal captures came out in an alternate render. That render is byte for byte the one a main build made in run main71 (`live/allpairs_58.txt`). The F12 rerun is 45 of 45 pixel identical to main, and texts are identical (`live/compare_main58_fb03b.txt`).

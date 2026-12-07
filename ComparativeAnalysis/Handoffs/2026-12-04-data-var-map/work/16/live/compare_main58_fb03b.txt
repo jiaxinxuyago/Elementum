@@ -1,0 +1,1 @@
+main58 against fb03b: 45 captures, 45 pixel identical, 0 differ, 0 only in fb03b. Texts: 45 keys, 0 differ.

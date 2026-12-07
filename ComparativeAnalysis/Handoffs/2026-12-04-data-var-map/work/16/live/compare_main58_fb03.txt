@@ -1,0 +1,8 @@
+main58 against fb03: 45 captures, 38 pixel identical, 7 differ, 0 only in fb03. Texts: 45 keys, 0 differ.
+  advisor_seal_01: 8398 channel values differ
+  advisor_seal_02: 738 channel values differ
+  advisor_seal_03: 2881 channel values differ
+  advisor_seal_04: 1029 channel values differ
+  advisor_seal_05: 2398 channel values differ
+  advisor_seal_06: 4950 channel values differ
+  advisor_seal_07: 8634 channel values differ

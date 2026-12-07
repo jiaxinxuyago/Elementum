@@ -1,0 +1,9 @@
+45 captures. Main runs main58, main, main2, main71. Branch runs fb03. Every branch render also made by main: 38 of 45.
+Captures where the runs did not all agree (run noise, seen on main against main too): 30.
+  advisor_seal_01
+  advisor_seal_02
+  advisor_seal_03
+  advisor_seal_04
+  advisor_seal_05
+  advisor_seal_06
+  advisor_seal_07
