@@ -265,3 +265,7 @@ The owner saw the eight before-and-after sheets (`work/16/shots/sheets/`) and ru
 | # | Item | Status |
 |---|---|---|
 | F18 | The inline taichi marks in the guided reading (Q28), dev link only, same mark and size as the seven-section page, no page past the screen | todo |
+
+## The owner's focus (19:09 UTC, 7 December)
+
+The owner, verbatim: "Besides design, I'd more focus on all the reading variables are established and they have a database file and template/placeholder reading for their archetypes". The director's reading: an audit first, every reading variable in the map against three things: a database file (station) that holds its words, a template file, and a place for each of its archetypes (members) that holds a reading or a clear placeholder. Then build what is missing. F18 is the last design item in flight.
