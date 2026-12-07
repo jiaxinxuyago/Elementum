@@ -31,9 +31,14 @@ The station has **two parent views** (owner-ruled 2026-08-03): **`by_axis/`** �
 2. **Generated views** — rebuilt together by `tools/build-template-twins.mjs`; **never hand-edit either** (banner on every file says so):
    - **Axis md twins** (`by_axis/md/<AXIS>/*.md`) — clean per-archetype tables for manual review.
    - **By-variable pivot** (`by_variable/json/<var>.json` + `by_variable/md/<var>.md`) — one file per registry variable holding ALL its archetype variants in taxonomy order. Registry fields only: `__ore` never pivots, and TEMPLATED is excluded (each of its by_axis files already is a single-variable view). This revives the retired variable-major view (§5) as a projection, not a second truth.
+   - **The map's files** (item 4: the cards, the indexes, the per-variable templates) are written again by the same run, as its last step, so a rebuild of `by_axis/md/` and `by_variable/` never loses them.
 3. **`Elementum_App/src/content/`** — the runtime modules (cleanup rule #1: live code lives in the app). Locked template data is **transcribed deliberately** from the JSON station into the content modules — there is **no automatic Reading→app pipeline** (standing owner rule; an auto-pipeline would be a separate owner-scoped project). The JSON station is where content is *decided*; `src/content` is where it *ships*.
+4. **`Reading/Database/datamap/`** (since 2026-12-04): **the data variable map**, the map over the station. Four JSON files kept by hand (`axes.json`, `variables.json`, `pages.json`, `obsolete.json`) say which variable fills each field of each page, which axis it belongs to, the members of that axis and where its content lives today. It holds no reading words and is not a second station. Its rules and how to change it: `Reading/Database/datamap/README.md`. `Elementum_App/tools/build-data-var-map.mjs` writes everything made from it (§3), and nobody hand-edits what it writes:
+   - **The generated pages:** the generated blocks of REA_03 (the numbers under its title, then M1 to M6), its companion `Reading/Documents/REA_03A_Data_Variable_Map_Pages.md` (every page and every field), REA_01's two blocks on the axes of the map (the table "The axes of the map, named on 2026-12-05" and the addendum of 2026-12-04), the workbook `Reading/Database/REA_03_generation_schema.xlsx` and the dev bar's copy (`Elementum_App/src/components/dev/dataVarMap.generated.json`).
+   - **The cards:** one card for each axis, a `README.md` with its members, its basis, the proof of its count and every variable it holds. A station folder carries its card as `by_axis/json/<FOLDER>/README.md`. A class named in REA_01's table "The axes of the map, named on 2026-12-05" has its card under `by_axis/json/00_NAMED/<AXIS>/`, and each row of that table links to it. A new axis has its card under `by_axis/json/00_NEW_AXES/<TIER>/<AXIS>/`. The index of every axis is `by_axis/json/00_AXES.md`, of every variable `by_variable/00_INDEX.md`. The same cards sit under `by_axis/md/` for review.
+   - **The per-variable templates:** one `<variable>.template.json` for each variable of the map, in the folder of its axis (`by_axis/json/STEM/STEM.inscription.template.json`), with a slot for every member, form and alternate (§2). A station reader skips a name that ends in `.template.json`.
 
-**Sync law (station-first since 2026-08-04):** on any content change, the order is **station JSON edit → twins/pivot regen (`build-template-twins.mjs`) → deliberate `src/content` transcription → transcription audit green (`export-reading-templates.mjs`, default mode)**. An `OWED` line is the worklist, not necessarily a defect — it means a station ruling awaits its transcription (or an unintended edit needs reverting). A LIVE variable left `OWED` at session end IS a defect.
+**Sync law (station-first since 2026-08-04):** on any content change, the order is **station JSON edit → twins/pivot regen (`build-template-twins.mjs`) → deliberate `src/content` transcription → transcription audit green (`export-reading-templates.mjs`, default mode)**. An `OWED` line is the worklist, not necessarily a defect — it means a station ruling awaits its transcription (or an unintended edit needs reverting). A LIVE variable left `OWED` at session end IS a defect. A change to the map's source, to a station file or to a template is followed by the four map steps of §3, in their order.
 
 ## §2 · File anatomy
 
@@ -55,14 +60,42 @@ The station has **two parent views** (owner-ruled 2026-08-03): **`by_axis/`** �
 - **V-class is NOT stored here** — vocabulary constants live in REA_02 (doc law) and `src/content`/`journeyData` (code); templates only *reference* them by slot name (REA_03 rule #3).
 - Keys are canonical code keys (汉字 stems, `element_god` compounds) so transcription is mechanical.
 
+```jsonc
+// Reading/Database/templates/by_axis/json/STEM/STEM.inscription.template.json (header cut short)
+{
+  "$template": "STEM.inscription",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable STEM.inscription, …",
+  "seal": "sha256:…",                  // the tool's mark: never edit
+  "variable": { "id": "STEM.inscription", "name": "Day Master inscription", "type": "text.reading", "status": "live" },
+  "axis": { "id": "STEM", "count": 10, "folder": "Reading/Database/templates/by_axis/json/STEM/" },
+  "slots": [
+    { "slot": "jia · inscription", "member": "甲", "state": "pointer",
+      "at": { "kind": "station", "file": "Reading/Database/templates/by_axis/json/STEM/jia.json", "key": "candidates.inscription" } }
+  ]
+}
+```
+
+- **Template files** (`<variable>.template.json`): written from the map, one for each variable. The header names the variable, its axis, the map's numbers and where the content lives today. Each slot has a `state`: `pointer` (the line is written, `at` names its file and key), `computed` (the engine works it out), `empty` (it waits for a writer, and its `value` is the one thing a person edits here) or `unreachable` (a cell with no line by design, or a line that is never read, and `why` says which). The tool never writes over words a person typed: a file with anything typed outside a value is held and named. The reading code does not read these files yet.
+- **Axis cards** (`README.md`): generated Markdown with a banner. Change the map's source and run the map steps of §3.
+
 ## §3 · The tools
 
 | Tool | Job |
 |---|---|
 | `Elementum_App/tools/export-reading-templates.mjs` | **The transcription checker (default mode, station-first since 2026-08-04):** field-level audit of every code-mapped candidate variable, station vs live code — prints `OWED <file> :: <field>` per divergence, exit 1; station-only fields / metadata / `__ore` never compared (station-owned). `--check` = alias of the default. **`--harvest` = the retired seeder, kept as a DESTRUCTIVE bootstrap flag** — rebuilds the station (+ `_ORDER.json`) from live corpus + REA_02 locks + REA_03 §4b, overwriting station-side rulings; prints a warning banner, review the git diff before committing. Flip verified 2026-08-04: green on sync, a planted station edit reports `OWED`, a station-only `inscription_zh` field is tolerated. |
-| `Elementum_App/tools/build-template-twins.mjs` | Regenerates every generated view from the by_axis JSONs: the `by_axis/md` twins, the `by_variable/{json,md}` pivot AND `templates/corpus_review.html`. Run after any JSON edit. |
-| `Elementum_App/tools/build-data-var-map.mjs` | Regenerates REA_03 Part A, its companion REA_03A, the REA_03 xlsx twin and the dev bar's copy from the JSON source in `Reading/Database/datamap/` (`--check` runs inside `npm run check`). It replaced `build-field-map-xlsx.mjs` on 2026-12-04, which is retired to `tools/obsolete/`. |
+| `Elementum_App/tools/build-template-twins.mjs` | Regenerates every generated view from the by_axis JSONs: the `by_axis/md` twins, the `by_variable/{json,md}` pivot AND `templates/corpus_review.html`, then, as its last step, the map's files in the station (§1 item 4). Run after any JSON edit. |
+| `Elementum_App/tools/build-data-var-map.mjs` | **The map tool.** Regenerates, from the JSON source in `Reading/Database/datamap/`, REA_03 Part A, its companion REA_03A, REA_01's two blocks on the axes of the map, the REA_03 xlsx twin, the dev bar's copy, and in the station the axis cards, the indexes and the per-variable templates (§1 item 4). `--check` writes nothing and exits 1 when a generated file differs from what the source gives (it runs inside `npm run check`). It replaced `build-field-map-xlsx.mjs` on 2026-12-04, which is retired to `tools/obsolete/`. |
 | `Elementum_App/tools/voice-audit.mjs` | **The REA_16 mechanical tone audit, v2 registry-driven** (2026-08-05): parses the REA_16 §2c AUDIT REGISTRY live and enforces each row's register rules over the surface it names — every station axis + declared code content (daily guidance). `locked`/`live` rows block (`VOICE`, exit 1); `pending` rows report informationally (`PEND`) so the unauthored ~80% is visible, never blocking; an authored station field with NO registry row is itself a violation (the expansion contract — new variables register in §2c first, zero tool edits). The human half (swap test, angle fidelity, read-aloud) stays human. |
+
+**The four map steps, in this order** (from `Elementum_App`, after any change to the map's source, a station file or a template):
+
+1. `node tools/build-data-var-map.mjs` exits 0.
+2. `node tools/build-template-twins.mjs`.
+3. `node tools/build-data-var-map.mjs` again: it writes 0 files.
+4. `node tools/build-data-var-map.mjs --check` exits 0.
+
+The map tool never writes over words a person typed into a template. When it holds a file, it names the file and the place: read it and stop, never force it.
 
 ## §4 · Consumption map (who reads what at runtime)
 
