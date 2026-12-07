@@ -1036,3 +1036,19 @@ Every moved file, old path then new path:
 | `Reading/Database/Rewrites/fable-v07p/by_variable/json/STEM_BAND.self_card.presence.fable-v07p.json` | `Reading/Database/_archive/Rewrites/fable-v07p/by_variable/json/STEM_BAND.self_card.presence.fable-v07p.json` |
 | `Reading/Database/Rewrites/fable-v07p/by_variable/json/STEM_BAND.yourNature_desc.fable-v07p.json` | `Reading/Database/_archive/Rewrites/fable-v07p/by_variable/json/STEM_BAND.yourNature_desc.fable-v07p.json` |
 | `Reading/Database/elementum_profile_database.html` | `Reading/Database/_archive/elementum_profile_database.html` |
+
+## The mend after the check (7 December)
+
+The check (`work/14check/CHECK.md`) passed B21 and B14 and failed B13 on one card. A fourth commit on top, then all four rebased onto origin/main `cebaf05` (handoff notes only since c15d6df):
+
+| Item | Commit |
+|---|---|
+| B21 | `e5f8740` |
+| B14 | `fbf3d5b` |
+| B13 | `e3f1de5` |
+| B13 mend | `c5c0ad1` |
+
+- `STEM_BAND.self_card.md` moved back from `Reading/Database/_archive/Prompts/fields/STEM_BAND/` to `Reading/Database/Prompts/fields/STEM_BAND/`, its own place and the folder the harness reads. The prompt of the live field `STEM_BAND.yourNature_desc` is built with it. `node assemble.mjs STEM_BAND.yourNature_desc 庚 --band concentrated` exits 0, both cards come from `Prompts/fields/`, and the card's header is in the prompt (`mend/b13fix-assemble.log`, the probe output deleted). Without `--band` the tool asks for one, as on main. So 17 cards are archived and 21 kept. In the table of moved files above, that row is undone.
+- The other 17 cards: every template of `lib.mjs` FIELDS that uses one is a template of an obsolete field, so no live field reaches them. The 23 stations: no code names one. `adopt.mjs` takes the model as an argument. They stay archived.
+- `Operations/README.md` line 120 now calls the page a record in `_archive`, not a twin. REA_06 V4 and V6 give the archive path, nothing else. The new row of `Prompts/README.md` has no semicolon. `_archive/README.md` says that a path in an older record that starts with a moved folder now lives under `_archive/` at the same place. The provenance pointers, evaluation READMEs, backlog notes and the reference study are left as records.
+- Gates on the rebased tree: map steps 0 written and `--check` exit 0, eslint 0 errors and 91 warnings, `npm run check` exit 0 and writes nothing, build exit 0, the live build identical to main's, no DevBar or dataVarMap (`mend/`).

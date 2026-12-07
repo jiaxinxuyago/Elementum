@@ -1,0 +1,9 @@
+## c5c0ad1 Data var map B13 mend: STEM_BAND.self_card back, the last twin claims
+
+ Operations/README.md                                                | 2 +-
+ Reading/Database/Prompts/README.md                                  | 2 +-
+ .../{_archive => }/Prompts/fields/STEM_BAND/STEM_BAND.self_card.md  | 0
+ Reading/Database/README.md                                          | 6 +++---
+ Reading/Database/_archive/README.md                                 | 4 ++--
+ Reading/Documents/REA_06_Concept_Ladder.md                          | 4 ++--
+ 6 files changed, 9 insertions(+), 9 deletions(-)
