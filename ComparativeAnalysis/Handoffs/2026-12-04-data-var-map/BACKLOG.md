@@ -264,7 +264,7 @@ The owner saw the eight before-and-after sheets (`work/16/shots/sheets/`) and ru
 
 | # | Item | Status |
 |---|---|---|
-| F18 | The inline taichi marks in the guided reading (Q28), dev link only, same mark and size as the seven-section page, no page past the screen | todo |
+| F18 | The inline taichi marks in the guided reading (Q28), dev link only, same mark and size as the seven-section page, no page past the screen | done on the dev link. Pushed in `ff44788e` (7 December) after its check (PASS WITH NOTES, `work/17check/CHECK.md`) |
 
 ## The owner's focus (19:09 UTC, 7 December)
 
@@ -302,3 +302,5 @@ The owner's rulings (20:16 UTC, 7 December), verbatim:
 |---|---|---|
 | B28 | The foundation of Q33: the content file's shape, one tool that builds it from every station (live words only, nothing marked to write, no `__ore`, no provenance), one shared loader the app reads through, the check in `npm run check` that fails on any drift, the mirror tool covering `00_` folders, B27's marked empty entries, and the 2 stations that disagree taking the live words. No app screen switched yet | doing (`work/19/`) |
 | B26 | Q31 and Q33: every (B) and (C) variable read through the loader, in the batches of `work/18/PLAN.md` revised for the one file. Then the 122 (A) variables move to it and the six old generators retire | todo, after B28 |
+
+20:25 UTC, 7 December: F18 landed on the dev link in `ff44788e`. The guided reading draws the old page's own taichi marks in the overview, the element line and the edge line: 48 marks on 16 invented charts match the old page in side, size and place. No word changed, no page past the screen, elementum.life text identical on 135 screens. Both deploys succeeded, and elementum.life shows no dev bar, hook or map request. Sheets for the owner in `work/17/shots/`.
