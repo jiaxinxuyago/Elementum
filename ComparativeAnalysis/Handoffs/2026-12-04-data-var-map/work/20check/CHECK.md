@@ -62,3 +62,20 @@ N4. The FAMILY `count_source` text lists the aliases of ruling 3 and does not na
 ## Evidence
 
 `work/20check/scripts/`: `slots.out.txt` (ids, members, forms), `memchg.out.txt` (no member, state or key changed), `forms.out.txt` (list forms), `content.out.txt` (7,610, 0 word differences), `proof.out.txt` (7,610 and 4,111 of 4,111), `eslint.log`, `npm-check.tail.log`, `engine.tail.log`. Worktrees removed after the check.
+
+## Re-check of the mends
+
+Checker of B29, 7 December 2026. Head e34d8d7b over origin/main 314dc5ca: 5876c806 and f53fd5a9 (parts 1 and 2), 60c924d0 (part 3), e34d8d7b (part 4). Own worktree `scratchpad/wt20d`, a second at 314dc5ca for the base build.
+
+Result: PASS. S1, N3 and N4 are mended. N1 and N2 stay notes for B26.
+
+- Parts 1 and 2 unchanged: `git range-diff d5b5aec5..2228424d 314dc5ca..f53fd5a9` gives `=` for both.
+- S1. `reading-content.json` format 3 carries `out_of_reach` (`counts.out_of_reach` 228). The template slots marked `out_of_reach` with words (216 cells the axis does not list, 12 乙巳 `lived.animal` cells under `written_unreachable_cells`) and the file's list are the same 228 addresses, 0 only in the map, 0 only in the file (`scripts/oor.out.txt`). Each slot names its reason (the axis it is missing from, or `written_unreachable_cells`). `unit()` returns the words of all 228 and `isOutOfReach()` is true for each. `members()` of `tpl_depth · STRUCTURE · status` gives 86, with `{ outOfReach: true }` 116. `mind.even` is hidden unless asked. `lived.animal` 乙巳 gives 13 and 25. No hidden member still has a unit a reader reaches (0). Spelling stays the station key's, and the slot says so. That is acceptable now that the file marks them.
+- N3. In a scratch copy of the tool I took the member off one `STEM.gifts` slot and gave another the form of its neighbour. `--check` exits 1 and names `jia · gifts[0].phrase` (no member) and `jia · gifts[1].phrase`, `jia · gifts[1].desc` (shared cell). After a write with the plant, the file is current and `--check` still exits 1. The write itself exits 1. Restored, `--check` exit 0, tree clean.
+- N4. FAMILY `count_source` names feeds, tames and you tame, with the date and the reason.
+- Words: 7,610 units, the bag of words per variable equal to 314dc5ca's file (0 differences). `proof.mjs` again: 7,610 of 7,610 equal to the station through the address, 4,111 of 4,111 class (A) units equal to the generated modules, no shared address.
+- Gates on e34d8d7b: eslint 0 errors, 91 warnings. `npm run check` exit 0, `git status` empty after. The four map steps exit 0, the second run writes 0, `--check` exit 0. Content check current. Build exit 0. The live dist (no VITE_DEVTOOLS) is byte for byte 314dc5ca's (`diff -r` empty), no DevBar, data-devbar or dataVarMap.
+- Rebase onto origin/main b9f30ec5 (moved during the check, notes only): clean, no change under Elementum_App or Reading.
+- Prose added by parts 3 and 4: no em dash, no semicolon, no banned word.
+
+Small: the write line says "1 units with no member" when there is one. Worktrees removed.

@@ -311,7 +311,7 @@ The owner's rulings (20:16 UTC, 7 December), verbatim:
 
 | # | Item | Status |
 |---|---|---|
-| B29 | Clean the map's cell addresses before any screen switches: 323 units with no member, 2,259 list items that use their slot name as the form | todo, after B28 |
+| B29 | Clean the map's cell addresses before any screen switches: 323 units with no member, 2,259 list items that use their slot name as the form | done. Pushed in four commits ending `65e06e30` (7 December) after its check and a re-check of the mends (PASS, `work/20check/CHECK.md`) |
 
 ## B28 landed (21:18 UTC, 7 December)
 
@@ -324,3 +324,13 @@ The director's rulings for B29 (the two choices `work/19/DESIGN.md` leaves open)
 21:45 UTC, 7 December: the B26 plan revised for the one content file (`work/21/PLAN.md`, checked by `work/21/scripts/plan21.py`): 27 batches in 12 rounds of one to three. L0 alone first (the content file in its own chunk, a small early file of the ten archetype names for the first screens, a size guard, the proof tool). S1 to S8 write the station files for the (C) variables. Then the content tables, the resolvers (`depthResolve.js` alone), the engine words, the inline labels, and last T retires the old generators (domains and dm-pools deleted, almanac, depth, stars and chapters to `tools/obsolete/` for their adopt modes, the year tool stays for its voice gate). Size: about 1.70 MB on disk, 445 KB compressed, growing about 70 KB a year sign. No split now, a guard warns at 1.8 MB.
 
 The director's rulings on the plan: the app's content modules may keep their export names as long as they hold no words and read through the loader, since the JSON stays the one source and the compare stays exact. The early file of archetype names is built by the same tool from the same stations and checked by the same `--check`, so it is part of the one content build, not a second source. Each round gets one checker for all its batches before the push.
+
+## B29 landed, and the owner on the md files (22:01 UTC, 7 December)
+
+B29 pushed in four commits ending `65e06e30`: every slot has a member and a cell of its own, the year sign is its own step, 228 out-of-reach units listed in one place in the content file, and `--check` fails on any unit with no member or a shared cell. Both deploys succeeded, elementum.life shows no dev bar, hook or map request.
+
+The owner asked, verbatim: "2 questions: 1. Are folders named after 00_ the actual source folder of the content we have now? The folders outside that tree is outdated version of our data? What are to writes, to home and partly representing? 2. Since json files will be compiled into one large source file, so we only need md files in this reorg folder structure for my own better file directory to read. Have we established a file link on which md file is tracking which variables from json? And if I want to view and edit a variable from md file, the associated json field will also get updated too?" The director answered: the class folders outside `00_` are the live source, the `00_` folders are the index of classes with no station folder yet, and the md files are one-way mirrors today. Then asked how the owner wants to edit. The owner chose, verbatim: "Edit md, sync to JSON (Recommended)" (Q37).
+
+| # | Item | Status |
+|---|---|---|
+| B30 | Q37: the md files can be edited. Each md line carries its address, a tool writes md edits into the station JSON and rebuilds the content file, `npm run check` fails if md and JSON disagree, and if both were changed the tool stops and shows the clash | todo |

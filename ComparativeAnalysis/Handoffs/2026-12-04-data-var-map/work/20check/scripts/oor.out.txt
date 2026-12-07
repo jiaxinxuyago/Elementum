@@ -1,0 +1,28 @@
+{
+  format: 'elementum.reading-content/3',
+  counts: { variables: 194, units: 7610, out_of_reach: 228 },
+  mapOutOfReachText: 228,
+  fileOutOfReach: 228,
+  onlyMap: 0,
+  onlyFile: 0,
+  unitReturnsAndFlagged: 228,
+  offNoText: 0
+}
+{
+  'Written for X, a cell that FAMILY·PERIOD·POLE does not list, so no reader reaches it. The ': 8,
+  'Written, and no reader reaches it: the map names this cell under written_unreachable_cells': 12,
+  'Written for X, a cell that PERIOD_LEAD does not list, so no reader reaches it. The member ': 1,
+  'Written for X, a cell that STRUCTURE_STATE does not list, so no reader reaches it. The mem': 30,
+  'Written for X, a cell that YEAR_REACTION·FAMILY·STRENGTH does not list, so no reader reach': 4,
+  'Written for X, a cell that FAMILY·ENERGY_STATE does not list, so no reader reaches it. The': 36,
+  'Written for X, a cell that ELEMENT·PAIR·CARRY_STATE does not list, so no reader reaches it': 137
+}
+lived.animal 12 [
+  '["tpl_year · lived.animal","乙巳","bind_day","-","-"]',
+  '["tpl_year · lived.animal","乙巳","bind_hour","-","-"]'
+]
+members default 86 with outOfReach 116 first [ '七杀|broken|money|-', '七杀|broken|unchecked|-' ]
+even hidden false true
+unit of hidden Your strength has a place to go, a role  true false
+lived.animal 乙巳 members 13 25
+members hidden that still have a reachable unit 0
