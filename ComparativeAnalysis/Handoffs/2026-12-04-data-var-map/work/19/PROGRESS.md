@@ -16,4 +16,11 @@ Builder of B28. Worktree: /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-
 - [x] SUMMARY.md
 
 ## State for a resumer
-Done. Head c1c50da3 in wt19, five commits over origin/main 6d5838bd, not pushed. If main moves: rebase, take main's side of the generated map files on conflict, run the four map steps and `node tools/build-reading-content.mjs`, then `npm run check`, `npm run build` and `diff -r` against a fresh main dist.
+Done. Head 67e4e91a in wt19, six commits over origin/main 0129ddb5, not pushed. If main moves: rebase, take main's side of the generated map files on conflict, run the four map steps and `node tools/build-reading-content.mjs`, then `npm run check`, `npm run build` and `diff -r` against a fresh main dist.
+
+## Round 2 (the check's rulings, work/19check/CHECK.md)
+- [x] Rebased on 0129ddb5
+- [x] R1: the 12 lived.animal 乙巳 rows out of __to_write, their unreachable status recorded in the map (variables.json names the cells, the template marks the pointers out of reach). Check no row of __to_write names a cell that holds words.
+- [x] R2: state not_due in the template tool for the 6 year variables keyed by sign or year (field due_next_member on the variable), the map's to-write number from it, three numbers agree
+- [x] R3: DESIGN.md says what B29 needs
+- [x] Map steps, gates, dist identical, commit 6 67e4e91a, SUMMARY appended

@@ -26,3 +26,14 @@ Builder of B28, 7 December 2026. Worktree `scratchpad/wt19`, rebased on origin/m
 - `tpl_relation_row` holds one plain form. The full-stop and " energy." forms are named in its note, not as keys.
 - The 25 `lived.animal` cells of 丙午 are all marked to write, though some are out of reach in a Horse year.
 - `dataVarMap.generated.json` (dev only) was rewritten by the map tool after the obsolete row: an app file the brief did not name, generated, not in the live build.
+
+## Round 2: the check's rulings (work/19check/CHECK.md)
+
+Rebased on origin/main 0129ddb5. Six local commits, not pushed: c6c5799c, 7a328271, 2f2f61d3, 30e65764, 8d7de675 (parts 1 to 5, as before) and 67e4e91a (part 6, the rulings).
+
+1. The 12 `lived.animal` cells of 乙巳 left `__to_write`. `variables.json` names them (`written_unreachable_cells`), and their template slots stay pointers that say `out_of_reach`. They stay in `reading-content.json` (still 7,610 units), as `year.js` ships them. Marked rows now: 537 in 63 station files, all empty. No row in any of the 259 station files names a cell that holds words (`scripts/agree.mjs`).
+2. Q36 in the map: the 6 year variables name `member_due_next`. The template tool gives 313 slots the state `not_due` (none deleted, a typed value kept). For every text variable the map's to-write number, the template's empty slots and the station's rows agree. For the six: `tease` 2, `title.animal` 1, `world` 10, `worldname` 1, `lived.world` 10, `lived.worldname` 1. In all: 537, 537, 537, and 313 not due in the map and in the templates (`scripts/agree.out.txt`). Section 9 of `00_AXES.md` prints "Slots to write 596 Equal" (537 plus 59 year-sign pictures) and "Slots not due yet 313 Equal".
+3. B29's needs are in DESIGN.md (last section).
+4. Small notes mended: the drift message says the file and the station differ, the loader header names the fill-in values each resolver passes, the hour chip provenance cites line 116.
+
+Gates on 67e4e91a: eslint 0 errors (91 warnings), `npm run check` exit 0, the four map steps (writes 0, `--check` exit 0, no recount warning), `npm run build` exit 0, the live dist identical to main 0129ddb5's (`scripts/dist-diff.txt` empty), proof-a 4,111 of 4,111.

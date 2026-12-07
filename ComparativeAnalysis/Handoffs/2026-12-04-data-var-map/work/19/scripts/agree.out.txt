@@ -1,0 +1,10 @@
+variable | map to_write | template empty slots | station rows | map not due | template not_due
+tpl_year · lived.animal | 25 | 25 | 25 | 0 | 0
+tpl_year · lived.world | 10 | 10 | 10 | 70 | 70
+tpl_year · lived.worldname | 1 | 1 | 1 | 7 | 7
+tpl_year · tease | 2 | 2 | 2 | 114 | 114
+tpl_year · title.animal | 1 | 1 | 1 | 56 | 56
+tpl_year · world | 10 | 10 | 10 | 60 | 60
+tpl_year · worldname | 1 | 1 | 1 | 6 | 6
+all text variables | 537 | 537 | 537 | 313 | 313
+rows: 537 in 63 station files, 259 station files scanned. Rows that name a cell holding words: 0

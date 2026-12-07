@@ -1,8 +1,9 @@
 // B27 (owner Q32, Q34, Q36): an empty marked slot in the station for every unit the data variable map counts
 // and the station does not hold yet, in the shape of an empty slot of the map's placeholder template.
 // It writes the area __to_write beside candidates, so no generator, no check that reads candidates and no
-// content file reads it. Year lines carry the sign due next only (Q36). The 12 lived.animal cells of 乙巳 that no
-// chart reaches are marked unreachable. Idempotent: a value a writer typed in a row is kept.
+// content file reads it. Year lines carry the sign due next only (Q36): a template slot in state not_due is no row.
+// A row is only ever an empty slot of its template, so no row names a cell that holds words. Idempotent: a value a
+// writer typed in a row is kept.
 //   node mark-to-write.mjs <worktree> [--dry]
 import fs from 'node:fs';
 import path from 'node:path';
@@ -18,7 +19,7 @@ const signOfYear = (y) => { const i = (((y - 4) % 60) + 60) % 60; return STEMS[i
 const NEXT = { present: map.VAR['tpl_year · feel'].per_next_sign, lived: map.VAR['tpl_year · lived.feel'].per_next_sign };
 // the six MEASURES variables with no station: a station file beside the card (Q34)
 const NEW_FILE = { DAY_MEASURE: 'day_measures', DAY_MEASURE_BAND: 'day_measure_bands', PAIR_MEASURE: 'pair_measures', PAIR_MEASURE_BAND: 'pair_measure_bands', DOMAIN_MEASURE: 'domain_measures', DOMAIN_MEASURE_BAND: 'domain_measure_bands' };
-const NOTE = 'Empty marked slots (owner Q32, 7 December 2026): one row for each unit the data variable map counts that this station file does not hold yet, in the shape of an empty slot of the map\'s placeholder template. Never shown to a reader: no generator, no content file and no screen reads this area. To write one, put the line in candidates where its variable lives, then take the row away. Year lines carry the sign due next only (owner Q36). A row marked unreachable is a cell no chart reaches: do not write it.';
+const NOTE = 'Empty marked slots (owner Q32, 7 December 2026): one row for each unit the data variable map counts that this station file does not hold yet, in the shape of an empty slot of the map\'s placeholder template. Never shown to a reader: no generator, no content file and no screen reads this area. To write one, put the line in candidates where its variable lives, then take the row away. Year lines carry the sign due next only (owner Q36): the other signs are not due yet, as the map\'s templates say.';
 
 const out = new Map(); // station file -> rows
 const add = (file, row) => (out.get(file) || out.set(file, []).get(file)).push(row);
@@ -27,11 +28,13 @@ for (const f of files) {
   if (!TEXT_TYPES.includes(f.type)) continue;
   const v = map.VAR[f.variable]; const t = JSON.parse(f.content);
   let empty = t.slots.filter((s) => s.state === 'empty');
+  const before = empty.length;
   if (!empty.length) continue;
   // year lines: the sign due next only (Q36)
   if (v.id.startsWith('tpl_year · ')) {
     const next = v.per && v.per_next_sign ? v.per_next_sign : NEXT[v.id.includes('lived.') ? 'lived' : 'present'];
     empty = empty.filter((s) => (s.year_sign ? s.year_sign === next : /^\d{4}$/.test(s.member) ? signOfYear(Number(s.member)) === next : s.member === next));
+    if (empty.length !== before) throw new Error(`${v.id}: the template has empty slots for a sign that is not due next: the map's member_due_next is out of step`);
   }
   const src = v.source || {};
   let fileOf;
@@ -51,12 +54,8 @@ for (const f of files) {
     add(fileOf(s), row); tally[v.id] = (tally[v.id] || 0) + 1;
   }
 }
-// the 12 lived.animal cells of 乙巳 no chart reaches (variables.json written_unreachable 12)
-const la = map.VAR['tpl_year · lived.animal'];
-for (const kind of ['bind', 'harm', 'repeat']) for (const gate of ['year', 'month', 'day', 'hour']) {
-  add(`${J}/TEMPLATED/tpl_year.json`, { variable: la.id, slot: `lived.animal.乙巳.${kind}.${gate}`, member: `${kind}_${gate}`, year_sign: '乙巳', state: 'unreachable', value: '', why: 'No chart reaches this cell: in a Snake year a bind and a harm are always outranked by a punish, and a repeat never leads. Do not write it. Its words in candidates.units are kept as they are.' });
-  tally[`${la.id} (unreachable)`] = (tally[`${la.id} (unreachable)`] || 0) + 1;
-}
+// The 12 lived.animal cells of 乙巳 no chart reaches hold written words: they are not rows here. The map names them
+// (variables.json written_unreachable_cells) and their template slots say out_of_reach (the check's ruling 1).
 // write
 let written = 0;
 for (const [rel, rows] of [...out].sort()) {
