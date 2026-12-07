@@ -1,0 +1,4 @@
+  Code lines cited in the source: 1000. None is past the end of its file.
+  Every placeholder template points at the keys the station holds today.
+  No warning of the recount.
+SCHEMA STATIC PASS: 139 pages. Signals: 754 pieces read (386 classes, 79 tags with a class, 112 classes that must sit together, 28 attributes, 20 routes, 18 screens, 78 reader ids, 29 texts, 4 window names), 0 missing on 0 pages. 139 pages held against the code that draws them, 0 against the whole source. Fields: 1074 (5 with no path, 4 written by hand), 7843 pieces read, 0 fields with a missing piece on 0 pages (warnings). 10 later classes not set as written and 104 fields the page's own code does not cover, not warned about. Passed by a pattern: prefix 21 (4 in a signal), tag 4 (0 in a signal), slot 8 (1 in a signal), idslot 31 (31 in a signal), value 6 (6 in a signal), pieces 1 (1 in a signal). 2845 places that set a class in 175 files, 29 routes, 11 screens, 20 reader ids. 1.4s.

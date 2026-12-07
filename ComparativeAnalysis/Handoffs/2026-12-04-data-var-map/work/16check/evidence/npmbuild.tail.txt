@@ -1,0 +1,4 @@
+precache  52 entries (3176.58 KiB)
+files generated
+  dist/sw.js
+  dist/workbox-422b2006.js

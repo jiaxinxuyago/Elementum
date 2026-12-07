@@ -1,0 +1,8 @@
+files 332 332
+DIFF assets/appCore.css 208822 208838
+DIFF assets/appCore.js 313886 316904
+DIFF sw.js 3982 3982
+772c772
+< .jny .dmr-p4{isolation:isolate;position:relative}
+---
+> .jny .dmr-p4,.jny .dmr-ptype{isolation:isolate;position:relative}

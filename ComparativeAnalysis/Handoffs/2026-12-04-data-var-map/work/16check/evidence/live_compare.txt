@@ -1,0 +1,28 @@
+# live build (no VITE_DEVTOOLS), signed-out Free, 4 charts, base 71ab0b9 vs ff14ac5
+PIXEL DIFF a-advisor-app-guidance 1 of 1 1 1
+PIXEL DIFF c-free-seal 3 of 3 3 3
+screens 72 shots 144 textdiff 0 pixeldiff 2
+a-advisor-app-guidance_0.png px 8 max 3 bbox (188, 526, 203, 528)
+c-free-seal_0.png px 1501 max 57 bbox (34, 59, 353, 678)
+c-free-seal_1.png px 1501 max 57 bbox (34, 59, 353, 678)
+c-free-seal_2.png px 1501 max 57 bbox (34, 59, 353, 678)
+# control base vs base
+PIXEL DIFF a-advisor-app-guidance 1 of 1 1 1
+PIXEL DIFF bal-advisor-app-guidance 1 of 1 1 1
+PIXEL DIFF bal-advisor-daymaster 3 of 3 3 3
+PIXEL DIFF bal-free-seal 3 of 3 3 3
+PIXEL DIFF c-advisor-app-guidance 1 of 1 1 1
+PIXEL DIFF c-advisor-daymaster 3 of 3 3 3
+screens 72 shots 144 textdiff 0 pixeldiff 6
+# dev build, before view (DP2 off), Free/Seeker/Advisor
+PIXEL DIFF a-advisor-app-guidance 1 of 1 1 1
+PIXEL DIFF a-advisor-app-year 1 of 1 1 1
+PIXEL DIFF a-free-app-guidance 1 of 1 1 1
+PIXEL DIFF a-seeker-app-day 1 of 1 1 1
+PIXEL DIFF a-seeker-app-guidance 1 of 1 1 1
+screens 72 shots 144 textdiff 0 pixeldiff 5
+a-advisor-app-guidance_0.png px 8 max 3 bbox (188, 526, 203, 528)
+a-advisor-app-year_0.png px 57 max 1 bbox (18, 88, 372, 602)
+a-free-app-guidance_0.png px 8 max 3 bbox (188, 526, 203, 528)
+a-seeker-app-day_0.png px 39 max 1 bbox (18, 88, 372, 581)
+a-seeker-app-guidance_0.png px 8 max 3 bbox (188, 526, 203, 528)

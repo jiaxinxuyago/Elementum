@@ -1,0 +1,4 @@
+app.error                          not walked    0                                   no field  (from code)
+app.tabbar                         bar           0                                   no field
+
+SCHEMA SWEEP FAIL: 139 pages. 106 pass, 0 fail, 27 missed, 0 unseen (told by the route alone, nothing of their own to see), 5 not walked (from code), 1 a bar and never a page. 0 thin. 0 second blocks met. Frame 844: 197 stops, 0 failed. Frame 667: 0 stops, 0 failed. Frame 600: 0 stops, 0 failed. 0 continuation cards. 0 rows read in the tab. 0 steps not made, 0 page errors. 197 stops on 1 runs in 245s.
