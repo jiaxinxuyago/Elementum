@@ -690,6 +690,8 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
       switch (name) {
         case 'catalogue': setSheetEl(null); goScreen('catalogue'); break;
         case 'run': if (MERGE_V1 && merged) goScreen('run'); break;
+        // F12 (owner Q13): under DP2 the name opens the guided reading, so the seven-section page keeps this dev door for the comparison
+        case 'daymaster': if (TYPE_V1 && merged?.type) goScreen('daymaster'); break;
         case 'sheet': if (MERGE_V1 && merged && m.byEl[arg]) { goScreen('catalogue'); setSheetEl(arg); } break;
         case 'element': if (m.byEl[arg]) goElement(arg); break;
         case 'elsec': if (m.byEl[arg]) { setElOpen(arg); setElSec(arg2 || 'fn'); setPosOpen(null); setDeepOpen(false); setGodOpen(null); goScreen('elsec'); } break;
@@ -924,7 +926,7 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
                 {V5_LIVE && merged && (
                   <AlbumHub m={m} g={merged} depth={depth} positions={allPositions} hourUnknown={hourUnknown}
                     sealSrc={sealSrc} condIcon={condIcon} Use={Use} DOM={DOM} typeOn={TYPE_V1}
-                    onFirstReading={() => goScreen('daymaster')} onCircle={onOpenCompat || null}
+                    onFirstReading={() => goScreen(DP2 ? 'run' : 'daymaster')} onCircle={onOpenCompat || null}
                     onRun={() => goScreen('run')} onEnergy={(el) => setSheetEl(el)} onBirthChart={onBirthChart}
                     onOpen={(name) => openDepth(name, null, 'catalogue')} onOpenGuidance={DP2 && onOpenGuidance ? onOpenGuidance : null}
                     wheelTile={(
@@ -1013,10 +1015,13 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
                 {V5_LIVE && DP2 ? (
                   /* DMR (owner 2026-12-03, dev only): six pages in three pairs. The Day Master and its core, how the reader
                      runs and how to treat it, what to grow and what to release. The five energies are read on their own pages. */
+                  /* F12 (owner Q13, dev only): the name on the catalogue opens this reading too, and the blocks only the
+                     seven-section Day Master page showed are folded into it (RunSequence.jsx, FOLD). */
                   <LeafReader id="run" title="How am I running?" route="section:run" Use={Use} units=".dmr-page"
                     next={depth ? { label: 'Your domains', title: v5Next.domains, art: SECTION_ART.domains, onGo: () => openDepth('domains', null, 'catalogue') } : null}>
                     <RunSequence m={m} g={merged} nature={runNature} sealSrc={sealSrc} condIcon={condIcon} fnNoun={fnNoun} Use={Use} InkDot={InkDot}
-                      onEnergy={(el) => goElement(el)} onBlueprint={depth ? () => openDepth('blueprint', null, 'run') : null} />
+                      onEnergy={(el) => goElement(el)} onBlueprint={depth ? () => openDepth('blueprint', null, 'run') : null}
+                      onCircle={onOpenCompat || null} onReplay={() => setReplayOn(true)} />
                   </LeafReader>
                 ) : V5_LIVE ? (
                   <LeafReader id="run" title="How am I running?" route="section:run" Use={Use}

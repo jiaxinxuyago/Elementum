@@ -29,7 +29,8 @@
     "notes": "",
     "pages": [
       "reading.catalogue",
-      "reading.daymaster.type"
+      "reading.daymaster.type",
+      "reading.dm.type"
     ],
     "new_since_beta1": true
   },
@@ -46,6 +47,15 @@
     },
     {
       "page": "reading.daymaster.type",
+      "field": "Type line (a Balanced chart)",
+      "shown": "Type line (a Balanced chart) - tpl_type · mode - FAMILY × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "fills {mode}",
+      "flags": []
+    },
+    {
+      "page": "reading.dm.type",
       "field": "Type line (a Balanced chart)",
       "shown": "Type line (a Balanced chart) - tpl_type · mode - FAMILY × 5",
       "type": "text.vocab",

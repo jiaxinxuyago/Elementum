@@ -13,7 +13,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 | Station key | In the map as | Why |
 |---|---|---|
-| `GOD.keyword` | obsolete: written_no_page (NO_DOOR). Row `GOD.keyword` of `datamap/obsolete.json` | Written, and no page of the new design draws it (rulings 1 and 11). Its only reader is the block WHO RUNS IT of the older domains section of an energy (components/journey/JourneyStage.jsx:1573 to 1576, the journey screen elsec with the part dom), which is the obsolete page legacy.energy.domains: no door of the new design opens it. The base had it as read with no reader named. |
+| `GOD.keyword` | obsolete: written_no_page (NO_DOOR). Row `GOD.keyword` of `datamap/obsolete.json` | Written, and no page of the new design draws it (rulings 1 and 11). Its only reader is the block WHO RUNS IT of the older domains section of an energy (components/journey/JourneyStage.jsx:1578 to 1581, the journey screen elsec with the part dom), which is the obsolete page legacy.energy.domains: no door of the new design opens it. The base had it as read with no reader named. |
 
 <!-- GENERATED:datamap:variable END -->
 

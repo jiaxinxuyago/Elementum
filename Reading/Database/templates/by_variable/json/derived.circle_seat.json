@@ -26,6 +26,7 @@
       "revelation.story.rx",
       "reading.catalogue",
       "reading.daymaster.type",
+      "reading.dm.type",
       "reading.share",
       "compat.door"
     ],
@@ -61,6 +62,15 @@
     },
     {
       "page": "reading.daymaster.type",
+      "field": "Circle: plates of the Day Masters who carry the needed energy",
+      "shown": "Circle: plates of the Day Masters who carry the needed energy - derived.circle_seat - no axis",
+      "type": "derived",
+      "from": "free",
+      "when": "which stems stand in the circle: Fuel, Bond, Mirror",
+      "flags": []
+    },
+    {
+      "page": "reading.dm.type",
       "field": "Circle: plates of the Day Masters who carry the needed energy",
       "shown": "Circle: plates of the Day Masters who carry the needed energy - derived.circle_seat - no axis",
       "type": "derived",

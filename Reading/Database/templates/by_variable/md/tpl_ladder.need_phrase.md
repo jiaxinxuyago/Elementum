@@ -29,6 +29,7 @@ Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
 - `revelation.story.rx`: Need line - tpl_ladder · need_phrase - FAMILY × 5 (text.vocab, from free). When: fills {phrase}, by the function of that energy
 - `reading.daymaster.type`: Need line - tpl_ladder · need_phrase - FAMILY × 5 (text.vocab, from free). When: fills {phrase}
+- `reading.dm.type`: Need line - tpl_ladder · need_phrase - FAMILY × 5 (text.vocab, from free). When: fills {phrase}
 
 ## Members of FAMILY × 5
 

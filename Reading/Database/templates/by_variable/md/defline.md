@@ -23,8 +23,8 @@ Note: The folder also holds the two remedy definition lines under the same key. 
 
 | Station key | In the map as | Why |
 |---|---|---|
-| `POSITION.defline` | obsolete: written_no_page (NO_DOOR). Row `POSITION.defline` of `datamap/obsolete.json` | Ruling 1: a seat field. The content is written and the new energy page has no door to the seats list. Written, and no page of the new design draws it (ruling 11). settled from the code: static: its readers are JourneyStage.jsx:1138 and :1549, the older energy page and its seats list, which have no door with the switch on (the new energy page has two tiles, EP1) |
-| `CONDITION.defline` | obsolete: written_no_page (NO_DOOR). Row `REMEDY.defline` of `datamap/obsolete.json` | Written, and no code reads it. journeyData.js:128 DEFLINE holds the Channel and Refill lines, and its only readers (journeyData.js:273, JourneyStage.jsx:842) look up a condition, never a remedy. The base named the wordsheet as its reader. That page draws CONDITION.defline with CONDITION.appr_tail. |
+| `POSITION.defline` | obsolete: written_no_page (NO_DOOR). Row `POSITION.defline` of `datamap/obsolete.json` | Ruling 1: a seat field. The content is written and the new energy page has no door to the seats list. Written, and no page of the new design draws it (ruling 11). settled from the code: static: its readers are JourneyStage.jsx:1143 and :1554, the older energy page and its seats list, which have no door with the switch on (the new energy page has two tiles, EP1) |
+| `CONDITION.defline` | obsolete: written_no_page (NO_DOOR). Row `REMEDY.defline` of `datamap/obsolete.json` | Written, and no code reads it. journeyData.js:128 DEFLINE holds the Channel and Refill lines, and its only readers (journeyData.js:273, JourneyStage.jsx:844) look up a condition, never a remedy. The base named the wordsheet as its reader. That page draws CONDITION.defline with CONDITION.appr_tail. |
 
 <!-- GENERATED:datamap:variable END -->
 

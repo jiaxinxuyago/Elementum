@@ -30,6 +30,7 @@ Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 - `revelation.story.rx`: Start here: the step - tpl_ladder · try_bridged - FAMILY·BRIDGE × 10 (text.reading, from free, SPECIAL_FAMILY). When: when the needed energy is already abundant or dominant
 - `reading.daymaster.five`: Energy row: try line - tpl_ladder · try_bridged - FAMILY·BRIDGE × 10 (text.reading, from free, SPECIAL_FAMILY). When: when the amount and the role pull apart
 - `reading.daymaster.type`: Start here: the step - tpl_ladder · try_bridged - FAMILY·BRIDGE × 10 (text.reading, from free, SPECIAL_FAMILY). When: when the needed energy is already abundant or dominant
+- `reading.dm.type`: Start here: the step - tpl_ladder · try_bridged - FAMILY·BRIDGE × 10 (text.reading, from free, SPECIAL_FAMILY). When: when the needed energy is already abundant or dominant
 - `reading.energy`: Function tile: teaser line - tpl_ladder · try_bridged - FAMILY·BRIDGE × 10 (text.reading, from free, SPECIAL_FAMILY). When: else the last sentence of the bridged step
 - `reading.energy.fn.remedy`: To try - tpl_ladder · try_bridged - FAMILY·BRIDGE × 10 (text.reading, from free, SPECIAL_FAMILY). When: when the amount and the role pull apart
 - `reading.energy.fn.where`: To try - tpl_ladder · try_bridged - FAMILY·BRIDGE × 10 (text.reading, from free, SPECIAL_FAMILY). When: when the amount and the role pull apart

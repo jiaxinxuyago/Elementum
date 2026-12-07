@@ -30,6 +30,7 @@ Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
 - `revelation.story.rx`: Type name - tpl_type · name - TEMPLATED × 1 (text.template, from free, singleton)
 - `reading.daymaster.type`: Type label - tpl_type · name - TEMPLATED × 1 (text.template, from free, singleton)
+- `reading.dm.type`: Type label - tpl_type · name - TEMPLATED × 1 (text.template, from free, singleton)
 
 ## Members of TEMPLATED × 1
 

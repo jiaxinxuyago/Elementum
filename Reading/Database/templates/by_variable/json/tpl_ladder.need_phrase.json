@@ -29,7 +29,8 @@
     "notes": "",
     "pages": [
       "revelation.story.rx",
-      "reading.daymaster.type"
+      "reading.daymaster.type",
+      "reading.dm.type"
     ],
     "new_since_beta1": true
   },
@@ -45,6 +46,15 @@
     },
     {
       "page": "reading.daymaster.type",
+      "field": "Need line",
+      "shown": "Need line - tpl_ladder · need_phrase - FAMILY × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "fills {phrase}",
+      "flags": []
+    },
+    {
+      "page": "reading.dm.type",
       "field": "Need line",
       "shown": "Need line - tpl_ladder · need_phrase - FAMILY × 5",
       "type": "text.vocab",

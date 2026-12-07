@@ -30,6 +30,7 @@ Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
 - `reading.catalogue`: Type line - tpl_type · needs - NEED_STATE × 7 (text.template, from free, singleton, SPECIAL_FAMILY). When: fills {needs}, by the amount of the energy to grow, or same, or balanced
 - `reading.daymaster.type`: Type line (a Balanced chart) - tpl_type · needs - NEED_STATE × 7 (text.template, from free, SPECIAL_FAMILY). When: fills {needs}, the form balanced
+- `reading.dm.type`: Type line (a Balanced chart) - tpl_type · needs - NEED_STATE × 7 (text.template, from free, SPECIAL_FAMILY). When: fills {needs}, the form balanced
 
 ## Members of NEED_STATE × 7
 

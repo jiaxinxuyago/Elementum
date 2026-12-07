@@ -30,6 +30,7 @@ Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 - `revelation.story.rx`: Start here: the step - tpl_ladder · try - FAMILY·POLE × 15 (text.reading, from free). When: the step to grow the function of the needed energy
 - `reading.daymaster.five`: Energy row: try line - tpl_ladder · try - FAMILY·POLE × 15 (text.reading, from free). When: by the function and the role
 - `reading.daymaster.type`: Start here: the step - tpl_ladder · try - FAMILY·POLE × 15 (text.reading, from free). When: the step to grow the function of the needed energy
+- `reading.dm.type`: Start here: the step - tpl_ladder · try - FAMILY·POLE × 15 (text.reading, from free). When: the step to grow the function of the needed energy
 - `reading.energy`: Function tile: teaser line - tpl_ladder · try - FAMILY·POLE × 15 (text.reading, from free). When: else the last sentence of the step, by function and role
 - `reading.energy.fn.remedy`: To try - tpl_ladder · try - FAMILY·POLE × 15 (text.reading, from free). When: by the function and the role
 - `reading.energy.fn.where`: To try - tpl_ladder · try - FAMILY·POLE × 15 (text.reading, from free). When: by the function and the role

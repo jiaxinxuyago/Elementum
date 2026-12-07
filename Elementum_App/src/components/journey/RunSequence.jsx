@@ -37,13 +37,29 @@
 // The balance that listed all five energies with their shares is gone
 // (DMR1). A Balanced chart has nothing to grow or release, so pages 5 and
 // 6 read what the reader holds, by share.
+//
+// F12 (owner Q13, 2026-12-07: "One: the six-page reading"): the name on the catalogue opens this reading as
+// the seal does, and what only the seven-section Day Master page (DayMasterPage, MergedViews.jsx) showed is
+// folded in under FOLD, with its own words and this reading's paper vocabulary. Three pages are added where
+// their blocks belong, and one line joins page 2, which has room for it (LS1: no page runs past the screen):
+//   after 1   the Day Master in its own lines: element line, recognition, manifesto, what a Day Master is,
+//             and how its edge is built
+//   on 2      what the core element is, under the core's name
+//   after 2   its nature: the as line, what you might notice, the contrast
+//   after 6   the type: the mode, the need, the step to start with, the circle and its two doors
+// Recognition and the notice lines show on the new pages only where page 2 does not already show them.
+// Not folded, for the owner (work/16/SUMMARY.md): the nature and edge paintings and the plate (art this
+// reading does not carry, and no room for it), the five energies (DMR1: read on their own pages, one tap
+// from each row of pages 5 and 6), and the condition card (pages 3 and 4 say it in their own words, and
+// page 4 has no room for its one step).
 // ===================================================================
 import { useState } from 'react';
 import { STEM_CARD_DATA } from '../../content/index.js';
 import { DM_READING } from '../../content/reading/index.js';
-import { STEM_LADDER } from '../../content/ladder.js';
+import { LADDER, STEM_LADDER, ladderTry } from '../../content/ladder.js';
+import { DP2 } from '../../designPass.js';
 import { dmArt, dmStage, stripArt, useArtSrc } from './inkArt.jsx';
-import { Dial, energyNature } from './MergedViews.jsx';
+import { Dial, energyNature, plateOf, TypeLine } from './MergedViews.jsx';
 import { BrushLevel } from '../shared/InkMarks.jsx';
 import '../shared/paperPage.css';
 import './runSequence.css';
@@ -52,6 +68,11 @@ import { FnMark, FnText } from './FnMark.jsx';
 const HAN = { metal: '金', wood: '木', fire: '火', earth: '土', water: '水' };
 const YIN = '乙丁己辛癸';
 const sentence = (t) => (t ? t.charAt(0).toUpperCase() + t.slice(1) : t);
+// F12: the folded blocks show on the dev link only. This reading is mounted under DP2 alone (JourneyStage.jsx), so FOLD
+// is the same switch, read here so the fold cannot outlive it.
+const FOLD = DP2;
+// the need phrase of a function for this stem, as the seven-section page reads it (MergedViews.jsx ldNeed)
+const needPhrase = (stem, fn) => STEM_LADDER[stem]?.overrides?.[`need_phrase.${fn}`] ?? LADDER.need_phrase[fn];
 
 // a painting on paper: the file when it is painted, nothing until it is
 function PaperImg({ src, className }) {
@@ -87,7 +108,7 @@ const Rows = ({ rows, face, InkDot, Use, onOpen, down, why }) => (
   </div>
 );
 
-export default function RunSequence({ m, g, nature, sealSrc, condIcon, fnNoun, Use, InkDot, onEnergy, onBlueprint }) {
+export default function RunSequence({ m, g, nature, sealSrc, condIcon, fnNoun, Use, InkDot, onEnergy, onBlueprint, onCircle = null, onReplay = null }) {
   const [codex, setCodex] = useState(false);
   const stem = m.stem;
   const card = STEM_CARD_DATA[stem] || {};
@@ -114,6 +135,12 @@ export default function RunSequence({ m, g, nature, sealSrc, condIcon, fnNoun, U
   // the line that names both sides: on the page with fewer rows, so neither page runs past the screen
   const bothLine = g.rx && !g.balanced ? <p className="paper-p dmr-both">{g.rx}</p> : null;
   const bothOnGrow = !release.length || release.length > grow.length;
+  // F12: what the seven-section page drew, read the same way (MergedViews.jsx:108-116)
+  const edge = DM_READING[stem]?.edge || '';
+  const claimsOnCore = !(baseNature && baseNature !== nature);   // page 2 already shows the claims, the recognition and the behaviour
+  const notices = [ladder.behaviour, ...claims].filter(Boolean);
+  const t = g.type;
+  const need = t?.need ? g.rows[t.need.el] : null;
   const bpLink = onBlueprint ? (
     <button type="button" className="dmr-bplink" onClick={onBlueprint}>
       <Use id="ico-lock" /><span>Your structure, in full: the Energy Blueprint</span><small>Advisor</small><Use id="ico-chev-r" />
@@ -136,6 +163,18 @@ export default function RunSequence({ m, g, nature, sealSrc, condIcon, fnNoun, U
         {id.inscription ? <><i className="paper-rule" /><p className="paper-lead">{id.inscription}</p></> : null}
       </section>
 
+      {/* F12 · the Day Master in its own lines, and how its edge is built (the seven-section page's head and edge) */}
+      {FOLD ? (
+        <section className="paper dmr-page dmr-pline">
+          <span className="paper-ey">Your Day Master</span>
+          <h2 className="paper-h2 dmr-elline">{ladder.element_line || m.stemLit}</h2>
+          {ladder.recognition && !claimsOnCore ? <p className="paper-p dmr-recog">{ladder.recognition}</p> : null}
+          {m.manifesto ? <p className="paper-lead dmr-mani">{m.manifesto}</p> : null}
+          <p className="paper-p dmr-foot">{LADDER.naming_footnote}</p>
+          {edge ? <><i className="paper-rule" /><span className="paper-ey">How your edge is built</span><p className="paper-p dmr-edge">{edge}</p></> : null}
+        </section>
+      ) : null}
+
       {/* 2 · its core energy and its character: the words run beside the core's own strip */}
       <section className="paper dmr-page dmr-p2">
         <span className="paper-ey">{m.archetype} · its core energy</span>
@@ -143,6 +182,7 @@ export default function RunSequence({ m, g, nature, sealSrc, condIcon, fnNoun, U
           <PaperImg src={stripArt(stem, m.core.el)} className="paper-strip" />
           <span className="dmr-corename"><InkDot el={m.core.el} size={44} Use={Use} /><b>{m.core.name}<i className="dmr-han">{HAN[m.core.el]}</i></b></span>
           <span className="dmr-share"><small>{core.presence}% of you</small><BrushLevel level={core.presence} max={100} ticks={false} /></span>
+          {FOLD && LADDER.element_heading[m.core.name] ? <p className="paper-p dmr-elhead">{LADDER.element_heading[m.core.name]}</p> : null}
           <h2 className="paper-h2">{core.head}</h2>
           <p className="paper-p">{[energyNature(stem, m.core.name, core), core.story].filter(Boolean).join(' ')}</p>
           <i className="paper-clear" />
@@ -155,6 +195,21 @@ export default function RunSequence({ m, g, nature, sealSrc, condIcon, fnNoun, U
           </div>
         )}
       </section>
+
+      {/* F12 · its nature (the seven-section page's "Your nature": the as line, what you might notice, the contrast) */}
+      {FOLD && (ladder.as_line || ladder.contrast || (notices.length && !claimsOnCore)) ? (
+        <section className="paper dmr-page dmr-pnature">
+          <span className="paper-ey">Your nature</span>
+          {ladder.as_line ? <p className="paper-lead dmr-asline">{ladder.as_line}</p> : null}
+          {notices.length && !claimsOnCore ? (
+            <>
+              <span className="paper-ey">You might notice</span>
+              <div className="dmr-claims">{notices.map((x) => <p key={x} className="paper-p">{x}</p>)}</div>
+            </>
+          ) : null}
+          {ladder.contrast ? <p className="paper-p dmr-contrast">{ladder.contrast}</p> : null}
+        </section>
+      ) : null}
 
       {/* 3 · how the reader is running: the one box holds the group of marks, the seal over the dial and the two sums */}
       <section className="paper dmr-page dmr-p3">
@@ -234,6 +289,28 @@ export default function RunSequence({ m, g, nature, sealSrc, condIcon, fnNoun, U
           {g.balanced ? null : <h2 className="paper-h2 dmr-fnh"><FnText text={R?.release || release.map((r) => r.fn).join(', ')} size="mark" Use={Use} /></h2>}
           {bothOnGrow ? null : bothLine}
           <Rows rows={release} face={face} InkDot={InkDot} Use={Use} onOpen={onEnergy} down={!g.balanced} why={whyRelease} />
+        </section>
+      ) : null}
+
+      {/* F12 · the type, the step to start with and the circle (the seven-section page's last card), closing the reading */}
+      {FOLD && t ? (
+        <section className="paper dmr-page dmr-ptype">
+          <PaperImg src={dmStage(stem)} className="dmr-ground" />
+          <span className="paper-ey dmr-typey">Your type · {t.name}</span>
+          <h2 className="paper-h2 dmr-mode">{LADDER.mode_plain[t.mode.fn]}</h2>
+          {need ? (
+            <>
+              <p className="paper-p dmr-need">{LADDER.need_pattern.replace('{Mode}', t.mode.fn).replace('{El}', need.name).replace('{phrase}', needPhrase(stem, need.fn))}</p>
+              <p className="paper-p dmr-step"><span className="role-pill cat"><Use id="ar-up" />Start here</span> {ladderTry(need.fn, 'catalyst', g.rows[need.el]?.volume)}</p>
+              <p className="paper-p dmp-circ"><span className="dmp-cp">{t.circle.fuel.map((x) => <img key={x.stem} src={plateOf(x.stem)} alt={x.archetype} />)}</span><span>{t.circle.head}. {LADDER.circle_close}</span></p>
+            </>
+          ) : <TypeLine g={g} className="dmp-tline" />}
+          {onCircle || onReplay ? (
+            <div className="dmr-you">
+              {onCircle ? <button type="button" className="mg-link" onClick={onCircle}><Use id="ico-arrow-r" />{t.circle.cta}</button> : null}
+              {onReplay ? <button type="button" className="mg-link" onClick={onReplay}><Use id="ico-arrow-r" />Replay your first reading</button> : null}
+            </div>
+          ) : null}
         </section>
       ) : null}
     </div>

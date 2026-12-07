@@ -33,6 +33,7 @@
       "reading.catalogue",
       "reading.daymaster.head",
       "reading.daymaster.type",
+      "reading.dm.type",
       "reading.share",
       "reading.sheet"
     ],
@@ -103,6 +104,14 @@
     },
     {
       "page": "reading.daymaster.type",
+      "field": "Circle: plates of the Day Masters who carry the needed energy",
+      "shown": "Circle: plates of the Day Masters who carry the needed energy - image.stem_medallion - STEM × 10",
+      "type": "image",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "reading.dm.type",
       "field": "Circle: plates of the Day Masters who carry the needed energy",
       "shown": "Circle: plates of the Day Masters who carry the needed energy - image.stem_medallion - STEM × 10",
       "type": "image",

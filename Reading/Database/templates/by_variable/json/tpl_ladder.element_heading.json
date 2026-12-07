@@ -25,7 +25,8 @@
     "notes": "",
     "pages": [
       "revelation.story.who",
-      "reading.daymaster.sign"
+      "reading.daymaster.sign",
+      "reading.dm.core"
     ],
     "new_since_beta1": true
   },
@@ -42,6 +43,14 @@
       "page": "reading.daymaster.sign",
       "field": "Headline: what the core element is",
       "shown": "Headline: what the core element is - tpl_ladder · element_heading - ELEMENT × 5",
+      "type": "text.reading",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "reading.dm.core",
+      "field": "What the core element is",
+      "shown": "What the core element is - tpl_ladder · element_heading - ELEMENT × 5",
       "type": "text.reading",
       "from": "free",
       "flags": []

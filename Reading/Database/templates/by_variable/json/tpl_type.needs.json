@@ -29,7 +29,8 @@
     "notes": "Slots: El.",
     "pages": [
       "reading.catalogue",
-      "reading.daymaster.type"
+      "reading.daymaster.type",
+      "reading.dm.type"
     ],
     "new_since_beta1": true
   },
@@ -48,6 +49,17 @@
     },
     {
       "page": "reading.daymaster.type",
+      "field": "Type line (a Balanced chart)",
+      "shown": "Type line (a Balanced chart) - tpl_type · needs - NEED_STATE × 7",
+      "type": "text.template",
+      "from": "free",
+      "when": "fills {needs}, the form balanced",
+      "flags": [
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "reading.dm.type",
       "field": "Type line (a Balanced chart)",
       "shown": "Type line (a Balanced chart) - tpl_type · needs - NEED_STATE × 7",
       "type": "text.template",

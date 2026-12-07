@@ -35,6 +35,7 @@
           "revelation.story.who",
           "reading.daymaster.claims",
           "reading.dm.core",
+          "reading.dm.nature",
           "guidance.mentor"
         ],
         "new_since_beta1": false,
@@ -64,6 +65,15 @@
             "type": "text.reading",
             "from": "free",
             "when": "else a list: the two claims",
+            "flags": []
+          },
+          {
+            "page": "reading.dm.nature",
+            "field": "You might notice: the lines",
+            "shown": "You might notice: the lines - STEM.dm_claims - STEM × 10",
+            "type": "text.reading",
+            "from": "free",
+            "when": "the second and third lines, the two claims",
             "flags": []
           },
           {

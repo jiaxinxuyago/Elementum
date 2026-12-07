@@ -30,12 +30,21 @@
         "notes": "",
         "pages": [
           "reading.daymaster.head",
+          "reading.dm.line",
           "guidance.mentor"
         ],
         "new_since_beta1": false,
         "fields": [
           {
             "page": "reading.daymaster.head",
+            "field": "Manifesto",
+            "shown": "Manifesto - STEM.manifesto - STEM × 10",
+            "type": "text.reading",
+            "from": "free",
+            "flags": []
+          },
+          {
+            "page": "reading.dm.line",
             "field": "Manifesto",
             "shown": "Manifesto - STEM.manifesto - STEM × 10",
             "type": "text.reading",

@@ -27,6 +27,7 @@
       "revelation.story.rx",
       "reading.daymaster.five",
       "reading.daymaster.type",
+      "reading.dm.type",
       "reading.energy",
       "reading.energy.fn.remedy",
       "reading.energy.fn.where"
@@ -54,6 +55,15 @@
     },
     {
       "page": "reading.daymaster.type",
+      "field": "Start here: the step",
+      "shown": "Start here: the step - tpl_ladder · try - FAMILY·POLE × 15",
+      "type": "text.reading",
+      "from": "free",
+      "when": "the step to grow the function of the needed energy",
+      "flags": []
+    },
+    {
+      "page": "reading.dm.type",
       "field": "Start here: the step",
       "shown": "Start here: the step - tpl_ladder · try - FAMILY·POLE × 15",
       "type": "text.reading",

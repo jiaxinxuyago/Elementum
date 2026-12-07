@@ -28,7 +28,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `reading.dm.energies`: Next card: claim of the Domains reading - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from free, NOT_IN_STATION). When: fills the one or two parts of life
+- `reading.dm.type`: Next card: claim of the Domains reading - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from free, NOT_IN_STATION). When: fills the one or two parts of life
 - `guidance.chapters.board`: Where it lands board: part-of-life names - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from free, all shown, NOT_IN_STATION)
 - `guidance.domain.decade`: Back row: the domain name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from advisor, NOT_IN_STATION). When: fills the slot {domain}
 - `guidance.domain.decade`: Empty tab line - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from advisor, NOT_IN_STATION). When: fills the slot {domain}

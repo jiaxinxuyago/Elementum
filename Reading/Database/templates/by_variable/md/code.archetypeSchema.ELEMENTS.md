@@ -50,6 +50,8 @@ Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 - `reading.dm.run`: Codex: which element is Body and which is Mind - code.archetypeSchema.ELEMENTS - ELEMENT × 5 (text.vocab, from free, NOT_IN_STATION). When: fills both slots
 - `reading.dm.run`: Codex: score line - code.archetypeSchema.ELEMENTS - ELEMENT × 5 (text.vocab, from free, NOT_IN_STATION). When: fills {Core} inside the reason
 - `reading.dm.run`: Codex: test row, the line - code.archetypeSchema.ELEMENTS - ELEMENT × 5 (text.vocab, from free, NOT_IN_STATION). When: fills {MonthEl} and {Core}
+- `reading.dm.type`: Need line - code.archetypeSchema.ELEMENTS - ELEMENT × 5 (text.vocab, from free, NOT_IN_STATION). When: fills {El}
+- `reading.dm.type`: Circle line - code.archetypeSchema.ELEMENTS - ELEMENT × 5 (text.vocab, from free, NOT_IN_STATION). When: fills {El}
 - `reading.energy`: Back row: element name - code.archetypeSchema.ELEMENTS - ELEMENT × 5 (text.vocab, from free, NOT_IN_STATION)
 - `reading.energy`: Pager: the energy before and the energy after - code.archetypeSchema.ELEMENTS - ELEMENT × 5 (text.vocab, from free, NOT_IN_STATION)
 - `reading.energy`: Energy tile: element name and character - code.archetypeSchema.ELEMENTS - ELEMENT × 5 (text.vocab, from free, singleton, NOT_IN_STATION)

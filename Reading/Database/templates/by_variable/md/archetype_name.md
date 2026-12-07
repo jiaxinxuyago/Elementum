@@ -34,7 +34,12 @@ Fields that draw `STEM.archetype_name`, each as `[UI Field] - [Var] - [AXIS] × 
 - `reading.dm.core`: Eyebrow: Day Master name - STEM.archetype_name - STEM × 10 (text.vocab, from free)
 - `reading.dm.core`: Core energy: headline - STEM.archetype_name - STEM × 10 (text.vocab, from free). When: fills {the archetype}
 - `reading.dm.energies`: Back row: Day Master name - STEM.archetype_name - STEM × 10 (text.vocab, from free)
+- `reading.dm.line`: Back row: Day Master name - STEM.archetype_name - STEM × 10 (text.vocab, from free)
+- `reading.dm.nature`: Back row: Day Master name - STEM.archetype_name - STEM × 10 (text.vocab, from free)
 - `reading.dm.run`: Back row: Day Master name - STEM.archetype_name - STEM × 10 (text.vocab, from free)
+- `reading.dm.type`: Back row: Day Master name - STEM.archetype_name - STEM × 10 (text.vocab, from free)
+- `reading.dm.type`: Type label - STEM.archetype_name - STEM × 10 (text.vocab, from free). When: fills {Archetype}
+- `reading.dm.type`: Circle line - STEM.archetype_name - STEM × 10 (text.vocab, from free). When: fills {Fuel} in the plural
 - `reading.dm.who`: Back row: Day Master name - STEM.archetype_name - STEM × 10 (text.vocab, from free)
 - `reading.dm.who`: Day Master name - STEM.archetype_name - STEM × 10 (text.vocab, from free)
 - `reading.energy`: Energy tile: headline - STEM.archetype_name - STEM × 10 (text.vocab, from free). When: fills {the archetype}

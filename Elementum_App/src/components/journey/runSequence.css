@@ -21,7 +21,8 @@
 .jny .dmr-name .dmr-han{ font-size:21px; color:#a8402e; }
 .jny .dmr-words{ display:flex; flex-wrap:wrap; gap:6px; margin-top:-34px; position:relative; }
 /* 4 · the stem's own country lies under the foot of the page, faint, and the words are written over its sky */
-.jny .dmr-p4{ position:relative; isolation:isolate; }
+/* F12: the type page lays the same country under its foot, as page 4 does */
+.jny .dmr-p4, .jny .dmr-ptype{ position:relative; isolation:isolate; }
 .jny .dmr-ground{ position:absolute; z-index:-1; left:-22px; bottom:-6px; width:calc(100% + 44px); max-width:none; height:230px; object-fit:cover; object-position:50% 100%; mix-blend-mode:multiply; opacity:.5; pointer-events:none;
   -webkit-mask-image:linear-gradient(to bottom, transparent 0, #000 52%, #000 90%, transparent 100%), linear-gradient(to right, transparent 0, #000 10%, #000 90%, transparent 100%); -webkit-mask-composite:source-in;
   mask-image:linear-gradient(to bottom, transparent 0, #000 52%, #000 90%, transparent 100%), linear-gradient(to right, transparent 0, #000 10%, #000 90%, transparent 100%); mask-composite:intersect; }

@@ -44,6 +44,7 @@
       "reading.dm.core",
       "reading.dm.energies",
       "reading.dm.run",
+      "reading.dm.type",
       "reading.energy",
       "reading.energy.fn.keywords",
       "reading.energy.fn.measures",
@@ -331,6 +332,28 @@
       "type": "text.vocab",
       "from": "free",
       "when": "fills {MonthEl} and {Core}",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "reading.dm.type",
+      "field": "Need line",
+      "shown": "Need line - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "fills {El}",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "reading.dm.type",
+      "field": "Circle line",
+      "shown": "Circle line - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "fills {El}",
       "flags": [
         "NOT_IN_STATION"
       ]

@@ -33,7 +33,7 @@
     },
     "notes": "The eight names are held in two tables.",
     "pages": [
-      "reading.dm.energies",
+      "reading.dm.type",
       "guidance.chapters.board",
       "guidance.domain.decade",
       "guidance.domain.how",
@@ -55,7 +55,7 @@
   },
   "fields": [
     {
-      "page": "reading.dm.energies",
+      "page": "reading.dm.type",
       "field": "Next card: claim of the Domains reading",
       "shown": "Next card: claim of the Domains reading - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8",
       "type": "text.vocab",

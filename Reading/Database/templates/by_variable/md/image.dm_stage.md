@@ -39,6 +39,7 @@ Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 - `reading.daymaster.type`: Page ground: stage painting - image.dm_stage - STEM × 10 (image, from free, singleton)
 - `reading.daymaster.type`: Type card: stage painting - image.dm_stage - STEM × 10 (image, from free, singleton)
 - `reading.dm.condition`: Page ground: stage painting - image.dm_stage - STEM × 10 (image, from free, singleton)
+- `reading.dm.type`: Page ground: stage painting - image.dm_stage - STEM × 10 (image, from free, singleton)
 
 ## Members of STEM × 10
 

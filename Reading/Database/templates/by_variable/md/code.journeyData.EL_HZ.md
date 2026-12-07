@@ -19,7 +19,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Written | 5 |
 | Missing | 0 |
 | Status | live |
-| Lives today | code: `src/components/journey/journeyData.js`, EL_HZ. Also in: components/journey/EnergyJourney.jsx:25 HAN. components/journey/RunSequence.jsx:52 HAN |
+| Lives today | code: `src/components/journey/journeyData.js`, EL_HZ. Also in: components/journey/EnergyJourney.jsx:25 HAN. components/journey/RunSequence.jsx:68 HAN |
 | New since the Beta 1 design | yes: the old map did not hold it |
 | Flags | `NOT_IN_STATION`: The words live in a code table and the station has no file for them (ruling 12). |
 | Notes | One id for the character of an element wherever a page prints it. The five characters are typed in three tables. The two pages that draw them read their own copies (HAN), not this table. |

@@ -31,6 +31,7 @@
       "revelation.story.rx",
       "reading.daymaster.five",
       "reading.daymaster.type",
+      "reading.dm.type",
       "reading.energy.fn.remedy",
       "reading.energy.fn.where"
     ],
@@ -61,6 +62,17 @@
     },
     {
       "page": "reading.daymaster.type",
+      "field": "Start here: the step",
+      "shown": "Start here: the step - tpl_ladder · bridge - BRIDGE × 2",
+      "type": "text.reading",
+      "from": "free",
+      "when": "the bridging line before a bridged step",
+      "flags": [
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "reading.dm.type",
       "field": "Start here: the step",
       "shown": "Start here: the step - tpl_ladder · bridge - BRIDGE × 2",
       "type": "text.reading",

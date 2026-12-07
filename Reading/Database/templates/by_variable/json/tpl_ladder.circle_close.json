@@ -29,7 +29,8 @@
     "notes": "",
     "pages": [
       "revelation.story.rx",
-      "reading.daymaster.type"
+      "reading.daymaster.type",
+      "reading.dm.type"
     ],
     "new_since_beta1": true
   },
@@ -45,6 +46,15 @@
     },
     {
       "page": "reading.daymaster.type",
+      "field": "Circle line",
+      "shown": "Circle line - tpl_ladder · circle_close - TEMPLATED × 1",
+      "type": "text.reading",
+      "from": "free",
+      "when": "the closing question",
+      "flags": []
+    },
+    {
+      "page": "reading.dm.type",
       "field": "Circle line",
       "shown": "Circle line - tpl_ladder · circle_close - TEMPLATED × 1",
       "type": "text.reading",

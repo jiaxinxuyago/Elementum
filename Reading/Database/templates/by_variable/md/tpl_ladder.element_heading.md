@@ -29,6 +29,7 @@ Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
 - `revelation.story.who`: Headline: what the core element is - tpl_ladder · element_heading - ELEMENT × 5 (text.reading, from free)
 - `reading.daymaster.sign`: Headline: what the core element is - tpl_ladder · element_heading - ELEMENT × 5 (text.reading, from free)
+- `reading.dm.core`: What the core element is - tpl_ladder · element_heading - ELEMENT × 5 (text.reading, from free)
 
 ## Members of ELEMENT × 5
 

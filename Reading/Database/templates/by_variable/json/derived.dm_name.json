@@ -25,6 +25,7 @@
     "pages": [
       "revelation.story.model",
       "reading.daymaster.head",
+      "reading.dm.line",
       "reading.dm.who",
       "reading.share",
       "compat.add.current",
@@ -52,6 +53,15 @@
     },
     {
       "page": "reading.daymaster.head",
+      "field": "Element line",
+      "shown": "Element line - derived.dm_name - STEM × 10",
+      "type": "derived",
+      "from": "free",
+      "when": "when the stem has no element line: the stem, its polarity and element in capitals",
+      "flags": []
+    },
+    {
+      "page": "reading.dm.line",
       "field": "Element line",
       "shown": "Element line - derived.dm_name - STEM × 10",
       "type": "derived",

@@ -34,7 +34,10 @@
       "reading.dm.condition",
       "reading.dm.core",
       "reading.dm.energies",
+      "reading.dm.line",
+      "reading.dm.nature",
       "reading.dm.run",
+      "reading.dm.type",
       "reading.dm.who",
       "reading.energy.fn.keywords",
       "reading.energy.fn.measures",
@@ -199,7 +202,31 @@
       "flags": []
     },
     {
+      "page": "reading.dm.line",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "reading.dm.nature",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
       "page": "reading.dm.run",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "reading.dm.type",
       "field": "Reader progress (page k of n, minutes)",
       "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
       "type": "derived",

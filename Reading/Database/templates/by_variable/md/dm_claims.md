@@ -20,6 +20,7 @@ Fields that draw `STEM.dm_claims`, each as `[UI Field] - [Var] - [AXIS] × [Coun
 - `revelation.story.who`: You might notice: three lines - STEM.dm_claims - STEM × 10 (text.reading, from free). When: the second and third lines, the two claims
 - `reading.daymaster.claims`: You might notice: three lines - STEM.dm_claims - STEM × 10 (text.reading, from free). When: the second and third lines, the two claims
 - `reading.dm.core`: Its character - STEM.dm_claims - STEM × 10 (text.reading, from free). When: else a list: the two claims
+- `reading.dm.nature`: You might notice: the lines - STEM.dm_claims - STEM × 10 (text.reading, from free). When: the second and third lines, the two claims
 - `guidance.mentor`: Mentor context (sent to the model, never drawn) - STEM.dm_claims - STEM × 10 (text.reading, from advisor). When: the Day Master's two claims
 
 Note: The Mentor reads a code copy of this text (DM_READING).

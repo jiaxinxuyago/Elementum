@@ -44,6 +44,9 @@ Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 - `reading.dm.energies`: Start line - code.k2.K2_FUNCTIONS - FAMILY × 5 (text.vocab, from free, NOT_IN_STATION). When: fills {Function}
 - `reading.dm.energies`: Energy row: headline - code.k2.K2_FUNCTIONS - FAMILY × 5 (text.vocab, from free, NOT_IN_STATION). When: fills the function
 - `reading.dm.run`: Gauge: function names of each side - code.k2.K2_FUNCTIONS - FAMILY × 5 (text.vocab, from free, NOT_IN_STATION)
+- `reading.dm.type`: Type label - code.k2.K2_FUNCTIONS - FAMILY × 5 (text.vocab, from free, singleton, NOT_IN_STATION). When: fills {Fn}
+- `reading.dm.type`: Need line - code.k2.K2_FUNCTIONS - FAMILY × 5 (text.vocab, from free, NOT_IN_STATION). When: fills {Mode}
+- `reading.dm.type`: Type line (a Balanced chart) - code.k2.K2_FUNCTIONS - FAMILY × 5 (text.vocab, from free, NOT_IN_STATION). When: fills {Fn}
 - `reading.energy`: Function tile: function line - code.k2.K2_FUNCTIONS - FAMILY × 5 (text.vocab, from free, singleton, NOT_IN_STATION). When: fills the function
 - `reading.energy.fn.measures`: Heading: the function name - code.k2.K2_FUNCTIONS - FAMILY × 5 (text.vocab, from free, NOT_IN_STATION)
 - `reading.energy.fn.open`: Title - code.k2.K2_FUNCTIONS - FAMILY × 5 (text.vocab, from free, singleton, NOT_IN_STATION). When: fills the function

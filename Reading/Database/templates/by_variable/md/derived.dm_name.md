@@ -29,6 +29,7 @@ Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
 - `revelation.story.model`: Day Master name and stem sign - derived.dm_name - STEM × 10 (derived, from free, singleton). When: the stem character after the dot
 - `reading.daymaster.head`: Element line - derived.dm_name - STEM × 10 (derived, from free). When: when the stem has no element line: the stem, its polarity and element in capitals
+- `reading.dm.line`: Element line - derived.dm_name - STEM × 10 (derived, from free). When: when the stem has no element line: the stem, its polarity and element in capitals
 - `reading.dm.who`: Stem character, polarity and element - derived.dm_name - STEM × 10 (derived, from free, singleton)
 - `reading.share`: Card: stem line - derived.dm_name - STEM × 10 (derived, from free, singleton)
 - `compat.add.current`: Your seat: sign in words - derived.dm_name - STEM × 10 (derived, from free, singleton)

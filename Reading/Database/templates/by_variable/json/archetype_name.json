@@ -44,7 +44,10 @@
           "reading.dm.condition",
           "reading.dm.core",
           "reading.dm.energies",
+          "reading.dm.line",
+          "reading.dm.nature",
           "reading.dm.run",
+          "reading.dm.type",
           "reading.dm.who",
           "reading.energy",
           "reading.energy.own.nature",
@@ -215,11 +218,54 @@
             "flags": []
           },
           {
+            "page": "reading.dm.line",
+            "field": "Back row: Day Master name",
+            "shown": "Back row: Day Master name - STEM.archetype_name - STEM × 10",
+            "type": "text.vocab",
+            "from": "free",
+            "flags": []
+          },
+          {
+            "page": "reading.dm.nature",
+            "field": "Back row: Day Master name",
+            "shown": "Back row: Day Master name - STEM.archetype_name - STEM × 10",
+            "type": "text.vocab",
+            "from": "free",
+            "flags": []
+          },
+          {
             "page": "reading.dm.run",
             "field": "Back row: Day Master name",
             "shown": "Back row: Day Master name - STEM.archetype_name - STEM × 10",
             "type": "text.vocab",
             "from": "free",
+            "flags": []
+          },
+          {
+            "page": "reading.dm.type",
+            "field": "Back row: Day Master name",
+            "shown": "Back row: Day Master name - STEM.archetype_name - STEM × 10",
+            "type": "text.vocab",
+            "from": "free",
+            "flags": []
+          },
+          {
+            "page": "reading.dm.type",
+            "field": "Type label",
+            "shown": "Type label - STEM.archetype_name - STEM × 10",
+            "type": "text.vocab",
+            "from": "free",
+            "singleton": true,
+            "when": "fills {Archetype}",
+            "flags": []
+          },
+          {
+            "page": "reading.dm.type",
+            "field": "Circle line",
+            "shown": "Circle line - STEM.archetype_name - STEM × 10",
+            "type": "text.vocab",
+            "from": "free",
+            "when": "fills {Fuel} in the plural",
             "flags": []
           },
           {

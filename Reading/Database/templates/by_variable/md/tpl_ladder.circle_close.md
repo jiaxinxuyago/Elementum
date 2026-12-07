@@ -29,6 +29,7 @@ Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
 - `revelation.story.rx`: Circle line - tpl_ladder · circle_close - TEMPLATED × 1 (text.reading, from free). When: the closing question, when the chart has a need
 - `reading.daymaster.type`: Circle line - tpl_ladder · circle_close - TEMPLATED × 1 (text.reading, from free). When: the closing question
+- `reading.dm.type`: Circle line - tpl_ladder · circle_close - TEMPLATED × 1 (text.reading, from free). When: the closing question
 
 ## Members of TEMPLATED × 1
 

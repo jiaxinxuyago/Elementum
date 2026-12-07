@@ -20,7 +20,7 @@
         "written": 3,
         "missing": 0,
         "status": "dormant",
-        "waits_behind": "the ladder reading: its only reader is FirstReading (components/journey/MergedViews.jsx:510), which JourneyStage.jsx:776 to 788 draws only when the type is not built, and journeyData.js:1030 builds the type for every chart",
+        "waits_behind": "the ladder reading: its only reader is FirstReading (components/journey/MergedViews.jsx:510), which JourneyStage.jsx:778 to 790 draws only when the type is not built, and journeyData.js:1030 builds the type for every chart",
         "source": {
           "kind": "station",
           "path": "CONDITION/*.json",
@@ -32,7 +32,7 @@
         "flag_note": {
           "AXIS_CHANGED": "CONDITION: REA_01 and REA_03 give CONDITION ×3 (+2). The code has two classes, CONDITION 3 and REMEDY 2, and the folder CONDITION holds both (ruling 2)."
         },
-        "notes": "Dormant: it cannot show today and nobody needs to write for it. It waits behind the ladder reading: its only reader is FirstReading (components/journey/MergedViews.jsx:510), which JourneyStage.jsx:776 to 788 draws only when the type is not built, and journeyData.js:1030 builds the type for every chart.",
+        "notes": "Dormant: it cannot show today and nobody needs to write for it. It waits behind the ladder reading: its only reader is FirstReading (components/journey/MergedViews.jsx:510), which JourneyStage.jsx:778 to 790 draws only when the type is not built, and journeyData.js:1030 builds the type for every chart.",
         "pages": [],
         "new_since_beta1": true,
         "fields": []

@@ -31,6 +31,7 @@
       "revelation.story.rx",
       "reading.daymaster.five",
       "reading.daymaster.type",
+      "reading.dm.type",
       "reading.energy",
       "reading.energy.fn.remedy",
       "reading.energy.fn.where"
@@ -62,6 +63,17 @@
     },
     {
       "page": "reading.daymaster.type",
+      "field": "Start here: the step",
+      "shown": "Start here: the step - tpl_ladder · try_bridged - FAMILY·BRIDGE × 10",
+      "type": "text.reading",
+      "from": "free",
+      "when": "when the needed energy is already abundant or dominant",
+      "flags": [
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "reading.dm.type",
       "field": "Start here: the step",
       "shown": "Start here: the step - tpl_ladder · try_bridged - FAMILY·BRIDGE × 10",
       "type": "text.reading",

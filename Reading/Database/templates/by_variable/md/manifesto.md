@@ -18,6 +18,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 Fields that draw `STEM.manifesto`, each as `[UI Field] - [Var] - [AXIS] × [Count]`:
 
 - `reading.daymaster.head`: Manifesto - STEM.manifesto - STEM × 10 (text.reading, from free)
+- `reading.dm.line`: Manifesto - STEM.manifesto - STEM × 10 (text.reading, from free)
 - `guidance.mentor`: Mentor context (sent to the model, never drawn) - STEM.manifesto - STEM × 10 (text.reading, from advisor). When: the Day Master's manifesto
 
 <!-- GENERATED:datamap:variable END -->

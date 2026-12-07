@@ -13,7 +13,7 @@
         "axis": "GOD",
         "count": 10,
         "units": 10,
-        "why": "Drawn only where the design switch is off. To be deleted on release (ruling 11). settled from the code: its two readers are off the new design: journey/DomainsViews.jsx:190 sits in DomainPage, rendered only when DOMAINS_V2 is true (JourneyStage.jsx:120 sets it false), and journeyData.js:765 feeds the older seats list (JourneyStage.jsx:1581). The one string a walk matched is a run a decade line also holds (QA2 B5)",
+        "why": "Drawn only where the design switch is off. To be deleted on release (ruling 11). settled from the code: its two readers are off the new design: journey/DomainsViews.jsx:190 sits in DomainPage, rendered only when DOMAINS_V2 is true (JourneyStage.jsx:120 sets it false), and journeyData.js:765 feeds the older seats list (JourneyStage.jsx:1586). The one string a walk matched is a run a decade line also holds (QA2 B5)",
         "replaced_by": null,
         "flags": [
           "NO_DOOR"

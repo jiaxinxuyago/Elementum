@@ -151,7 +151,7 @@
       "units": 3,
       "written": 3,
       "status": "dormant",
-      "waits_behind": "the ladder reading: its only reader is FirstReading (components/journey/MergedViews.jsx:510), which JourneyStage.jsx:776 to 788 draws only when the type is not built, and journeyData.js:1030 builds the type for every chart",
+      "waits_behind": "the ladder reading: its only reader is FirstReading (components/journey/MergedViews.jsx:510), which JourneyStage.jsx:778 to 790 draws only when the type is not built, and journeyData.js:1030 builds the type for every chart",
       "source": {
         "kind": "station",
         "path": "CONDITION/*.json",
@@ -164,7 +164,7 @@
       "flag_note": {
         "AXIS_CHANGED": "CONDITION: REA_01 and REA_03 give CONDITION ×3 (+2). The code has two classes, CONDITION 3 and REMEDY 2, and the folder CONDITION holds both (ruling 2)."
       },
-      "notes": "Dormant: it cannot show today and nobody needs to write for it. It waits behind the ladder reading: its only reader is FirstReading (components/journey/MergedViews.jsx:510), which JourneyStage.jsx:776 to 788 draws only when the type is not built, and journeyData.js:1030 builds the type for every chart.",
+      "notes": "Dormant: it cannot show today and nobody needs to write for it. It waits behind the ladder reading: its only reader is FirstReading (components/journey/MergedViews.jsx:510), which JourneyStage.jsx:778 to 790 draws only when the type is not built, and journeyData.js:1030 builds the type for every chart.",
       "read": "yes",
       "reader": [
         "journey/JourneyStage.jsx + MergedViews.jsx",
@@ -1090,7 +1090,10 @@
         "reading.dm.condition",
         "reading.dm.core",
         "reading.dm.energies",
+        "reading.dm.line",
+        "reading.dm.nature",
         "reading.dm.run",
+        "reading.dm.type",
         "reading.dm.who",
         "reading.energy",
         "reading.energy.own.nature",
@@ -1134,6 +1137,7 @@
       },
       "pages": [
         "reading.daymaster.head",
+        "reading.dm.line",
         "guidance.mentor"
       ],
       "flags": [],
@@ -1235,6 +1239,7 @@
         "revelation.story.who",
         "reading.daymaster.claims",
         "reading.dm.core",
+        "reading.dm.nature",
         "guidance.mentor"
       ],
       "flags": [],
@@ -1271,6 +1276,7 @@
       },
       "pages": [
         "reading.daymaster.edge",
+        "reading.dm.line",
         "guidance.mentor"
       ],
       "flags": [],
@@ -1442,6 +1448,9 @@
         "reading.daymaster.head",
         "reading.daymaster.type",
         "reading.dm.core",
+        "reading.dm.line",
+        "reading.dm.nature",
+        "reading.dm.type",
         "reading.energy",
         "reading.energy.own.hold",
         "reading.energy.own.nature"
@@ -3978,7 +3987,8 @@
       },
       "pages": [
         "revelation.naming",
-        "reading.daymaster.head"
+        "reading.daymaster.head",
+        "reading.dm.line"
       ],
       "flags": [
         "AXIS_CHANGED"
@@ -4086,7 +4096,8 @@
       },
       "pages": [
         "revelation.story.who",
-        "reading.daymaster.sign"
+        "reading.daymaster.sign",
+        "reading.dm.core"
       ],
       "flags": [],
       "flag_note": {},
@@ -4305,6 +4316,7 @@
         "revelation.story.rx",
         "reading.daymaster.five",
         "reading.daymaster.type",
+        "reading.dm.type",
         "reading.energy",
         "reading.energy.fn.remedy",
         "reading.energy.fn.where"
@@ -4380,7 +4392,8 @@
       },
       "pages": [
         "revelation.story.rx",
-        "reading.daymaster.type"
+        "reading.daymaster.type",
+        "reading.dm.type"
       ],
       "flags": [
         "AXIS_CHANGED"
@@ -4417,7 +4430,8 @@
       },
       "pages": [
         "revelation.story.rx",
-        "reading.daymaster.type"
+        "reading.daymaster.type",
+        "reading.dm.type"
       ],
       "flags": [
         "AXIS_CHANGED"
@@ -4453,7 +4467,8 @@
       },
       "pages": [
         "revelation.story.rx",
-        "reading.daymaster.type"
+        "reading.daymaster.type",
+        "reading.dm.type"
       ],
       "flags": [
         "AXIS_CHANGED"
@@ -4490,7 +4505,8 @@
       },
       "pages": [
         "revelation.story.rx",
-        "reading.daymaster.type"
+        "reading.daymaster.type",
+        "reading.dm.type"
       ],
       "flags": [
         "AXIS_CHANGED"
@@ -4531,6 +4547,7 @@
         "revelation.story.rx",
         "reading.daymaster.five",
         "reading.daymaster.type",
+        "reading.dm.type",
         "reading.energy.fn.remedy",
         "reading.energy.fn.where"
       ],
@@ -4571,6 +4588,7 @@
         "revelation.story.rx",
         "reading.daymaster.five",
         "reading.daymaster.type",
+        "reading.dm.type",
         "reading.energy",
         "reading.energy.fn.remedy",
         "reading.energy.fn.where"
@@ -4650,7 +4668,7 @@
       "flag_note": {
         "AXIS_CHANGED": "CONDITION: REA_01 and REA_03 give CONDITION ×3 (+2). The code has two classes, CONDITION 3 and REMEDY 2, and the folder CONDITION holds both (ruling 2)."
       },
-      "notes": "Reader: RunSequence.jsx:74 (N5). The line MergedViews.jsx:409 named before sits in a branch the sheet switches off.",
+      "notes": "Reader: RunSequence.jsx:95 (N5). The line MergedViews.jsx:409 named before sits in a branch the sheet switches off.",
       "read": "yes",
       "reader": [
         "journey/JourneyStage.jsx + MergedViews.jsx",
@@ -4716,7 +4734,7 @@
           "key": "candidates.pattern"
         },
         "also": [
-          "components/journey/RunSequence.jsx:69",
+          "components/journey/RunSequence.jsx:90",
           "components/journey/EnergyJourney.jsx:252",
           "components/journey/FunctionReading.jsx:37",
           "components/journey/MergedViews.jsx:382",
@@ -5010,7 +5028,8 @@
       },
       "pages": [
         "revelation.story.rx",
-        "reading.daymaster.type"
+        "reading.daymaster.type",
+        "reading.dm.type"
       ],
       "flags": [
         "AXIS_CHANGED"
@@ -5047,7 +5066,8 @@
       },
       "pages": [
         "reading.catalogue",
-        "reading.daymaster.type"
+        "reading.daymaster.type",
+        "reading.dm.type"
       ],
       "flags": [
         "AXIS_CHANGED"
@@ -5085,7 +5105,8 @@
       },
       "pages": [
         "reading.catalogue",
-        "reading.daymaster.type"
+        "reading.daymaster.type",
+        "reading.dm.type"
       ],
       "flags": [
         "AXIS_CHANGED"
@@ -5124,7 +5145,8 @@
       },
       "pages": [
         "reading.catalogue",
-        "reading.daymaster.type"
+        "reading.daymaster.type",
+        "reading.dm.type"
       ],
       "flags": [
         "SPECIAL_FAMILY"
@@ -5167,6 +5189,7 @@
         "revelation.story.rx",
         "reading.catalogue",
         "reading.daymaster.type",
+        "reading.dm.type",
         "compat.door"
       ],
       "flags": [
@@ -8972,7 +8995,8 @@
         "reading.daymaster.run",
         "reading.daymaster.sign",
         "reading.daymaster.type",
-        "reading.dm.condition"
+        "reading.dm.condition",
+        "reading.dm.type"
       ],
       "flags": [],
       "flag_note": {},
@@ -9050,6 +9074,7 @@
         "reading.catalogue",
         "reading.daymaster.head",
         "reading.daymaster.type",
+        "reading.dm.type",
         "reading.share",
         "reading.sheet"
       ],
@@ -10148,6 +10173,7 @@
         "reading.daymaster.type",
         "reading.dm.energies",
         "reading.dm.run",
+        "reading.dm.type",
         "reading.energy",
         "reading.energy.fn.measures",
         "reading.energy.fn.open",
@@ -10246,6 +10272,7 @@
       "pages": [
         "revelation.story.model",
         "reading.daymaster.head",
+        "reading.dm.line",
         "reading.dm.who",
         "reading.share",
         "compat.add.current",
@@ -10350,7 +10377,7 @@
         "key": "EL_HZ",
         "also": [
           "components/journey/EnergyJourney.jsx:25 HAN",
-          "components/journey/RunSequence.jsx:52 HAN"
+          "components/journey/RunSequence.jsx:68 HAN"
         ]
       },
       "pages": [
@@ -10364,7 +10391,7 @@
         "NOT_IN_STATION": "The words live in a code table and the station has no file for them (ruling 12)."
       },
       "notes": "One id for the character of an element wherever a page prints it. The five characters are typed in three tables. The two pages that draw them read their own copies (HAN), not this table.",
-      "proof": "journeyData.js:30 EL_HZ holds the five characters. RunSequence.jsx:52 HAN holds the same five and prints one beside the core energy's name (line 144).",
+      "proof": "journeyData.js:30 EL_HZ holds the five characters. RunSequence.jsx:68 HAN holds the same five and prints one beside the core energy's name (line 183).",
       "proposed_by": "2P1"
     },
     {
@@ -10395,7 +10422,7 @@
       "flags": [],
       "flag_note": {},
       "notes": "A measure family the inventory missed. Worked from the five element shares and the function of each element. Two marks, takes in and spends.",
-      "proof": "RunSequence.jsx:101 to 104: adds = the energies whose function is Body or Mind, takes = the sum of their shares, spends = the sum of the other three. Line 165 and 166 draw each as a brush stroke out of 100 (BrushLevel level={takes} max={100}).",
+      "proof": "RunSequence.jsx:122 to 125: adds = the energies whose function is Body or Mind, takes = the sum of their shares, spends = the sum of the other three. Line 165 and 166 draw each as a brush stroke out of 100 (BrushLevel level={takes} max={100}).",
       "proposed_by": "2P1"
     },
     {
@@ -10428,7 +10455,7 @@
         "NOT_IN_STATION": "The words live in a code table and the station has no file for them (ruling 12)."
       },
       "notes": "Slots: two element names.",
-      "proof": "RunSequence.jsx:184: <p>For you, Body is <b>{g.body}</b> and Mind is <b>{g.mind}</b>.</p>. g.body is the core element name and g.mind the name of the element that feeds it (journeyData.js:1067).",
+      "proof": "RunSequence.jsx:239: <p>For you, Body is <b>{g.body}</b> and Mind is <b>{g.mind}</b>.</p>. g.body is the core element name and g.mind the name of the element that feeds it (journeyData.js:1067).",
       "proposed_by": "2P1"
     },
     {
@@ -10455,7 +10482,7 @@
         ]
       },
       "pages": [
-        "reading.dm.energies",
+        "reading.dm.type",
         "guidance.hub"
       ],
       "flags": [
@@ -10634,7 +10661,10 @@
         "reading.dm.condition",
         "reading.dm.core",
         "reading.dm.energies",
+        "reading.dm.line",
+        "reading.dm.nature",
         "reading.dm.run",
+        "reading.dm.type",
         "reading.dm.who",
         "reading.energy.fn.keywords",
         "reading.energy.fn.measures",
@@ -10748,6 +10778,7 @@
         "reading.dm.core",
         "reading.dm.energies",
         "reading.dm.run",
+        "reading.dm.type",
         "reading.energy",
         "reading.energy.fn.keywords",
         "reading.energy.fn.measures",
@@ -10831,7 +10862,7 @@
         ]
       },
       "pages": [
-        "reading.dm.energies",
+        "reading.dm.type",
         "guidance.chapters.board",
         "guidance.domain.decade",
         "guidance.domain.how",
@@ -11705,7 +11736,7 @@
         "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
       },
       "notes": "Nine interface sentences with one slot, the domain name. They vary with the page's domain only.",
-      "proof": "DepthViews.jsx:268 \"The domains · {domain}\", 240 \"See your {domain} across your Life Chapters\", 258 \"Your {domain} seats, what they have already done and what they bring next, open with Seeker.\", 281 \"Your {domain} decade by decade opens with Advisor.\" and \"No decade in your reading window rules your {domain}.\", 282 \"Your {domain} year by year opens with Advisor.\" and \"No year left in this decade touches your {domain} directly.\". DomainScrolls line 182: \"Read {domain}\". JourneyStage.jsx:1612 \"YOUR DOMAINS · {DOMAIN}\" on the back row.",
+      "proof": "DepthViews.jsx:268 \"The domains · {domain}\", 240 \"See your {domain} across your Life Chapters\", 258 \"Your {domain} seats, what they have already done and what they bring next, open with Seeker.\", 281 \"Your {domain} decade by decade opens with Advisor.\" and \"No decade in your reading window rules your {domain}.\", 282 \"Your {domain} year by year opens with Advisor.\" and \"No year left in this decade touches your {domain} directly.\". DomainScrolls line 182: \"Read {domain}\". JourneyStage.jsx:1617 \"YOUR DOMAINS · {DOMAIN}\" on the back row.",
       "proposed_by": "2P2"
     },
     {
@@ -12645,6 +12676,7 @@
         "revelation.story.rx",
         "reading.catalogue",
         "reading.daymaster.type",
+        "reading.dm.type",
         "reading.share",
         "compat.door"
       ],

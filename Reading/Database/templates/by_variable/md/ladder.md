@@ -33,6 +33,12 @@ Fields that draw `STEM.ladder`, each as `[UI Field] - [Var] - [AXIS] × [Count]`
 - `reading.daymaster.type`: Need line - STEM.ladder - STEM × 10 (text.reading, from free). When: fills {phrase} where the stem has its own row
 - `reading.dm.core`: Core energy: nature and story - STEM.ladder - STEM × 10 (text.reading, from free). When: the first sentence, the row self_nature
 - `reading.dm.core`: Its character - STEM.ladder - STEM × 10 (text.reading, from free). When: else a list: the rows recognition and behaviour
+- `reading.dm.line`: Element line - STEM.ladder - STEM × 10 (text.reading, from free)
+- `reading.dm.line`: Recognition line - STEM.ladder - STEM × 10 (text.reading, from free)
+- `reading.dm.nature`: As line - STEM.ladder - STEM × 10 (text.reading, from free)
+- `reading.dm.nature`: You might notice: the lines - STEM.ladder - STEM × 10 (text.reading, from free). When: the first line, the row behaviour
+- `reading.dm.nature`: Contrast line - STEM.ladder - STEM × 10 (text.reading, from free)
+- `reading.dm.type`: Need line - STEM.ladder - STEM × 10 (text.reading, from free). When: fills {phrase} where the stem has its own row
 - `reading.energy`: Energy tile: nature line - STEM.ladder - STEM × 10 (text.reading, from free). When: the core's own row, self_nature
 - `reading.energy.own.hold`: In you - STEM.ladder - STEM × 10 (text.reading, from free). When: where the stem has its own row (overrides in_you.<function>.<amount>)
 - `reading.energy.own.hold`: You might notice - STEM.ladder - STEM × 10 (text.reading, from free). When: where the stem has its own row (overrides notice.<function>.<band>)

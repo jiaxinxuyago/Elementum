@@ -35,14 +35,14 @@
     },
     "notes": "Slots: one or two names of parts of life (DOMAIN 8). Three sentence forms: one part, two parts, and spread evenly. The sentence is typed in four files.",
     "pages": [
-      "reading.dm.energies",
+      "reading.dm.type",
       "guidance.hub"
     ],
     "new_since_beta1": true
   },
   "fields": [
     {
-      "page": "reading.dm.energies",
+      "page": "reading.dm.type",
       "field": "Next card: claim of the Domains reading",
       "shown": "Next card: claim of the Domains reading - code.DomainsViews.claim - TEMPLATED × 1",
       "type": "text.template",

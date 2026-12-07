@@ -30,6 +30,7 @@ Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
 - `reading.catalogue`: Type line - tpl_type · pattern - TEMPLATED × 1 (text.template, from free, singleton)
 - `reading.daymaster.type`: Type line (a Balanced chart) - tpl_type · pattern - TEMPLATED × 1 (text.template, from free)
+- `reading.dm.type`: Type line (a Balanced chart) - tpl_type · pattern - TEMPLATED × 1 (text.template, from free)
 
 ## Members of TEMPLATED × 1
 

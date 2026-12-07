@@ -29,6 +29,7 @@ Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
 - `revelation.story.rx`: Mode line - tpl_ladder · mode_plain - FAMILY × 5 (text.vocab, from free)
 - `reading.daymaster.type`: Mode line - tpl_ladder · mode_plain - FAMILY × 5 (text.vocab, from free)
+- `reading.dm.type`: Mode line - tpl_ladder · mode_plain - FAMILY × 5 (text.vocab, from free)
 
 ## Members of FAMILY × 5
 

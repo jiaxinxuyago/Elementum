@@ -18,6 +18,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 Fields that draw `STEM.dm_mechanism`, each as `[UI Field] - [Var] - [AXIS] × [Count]`:
 
 - `reading.daymaster.edge`: How your edge is built - STEM.dm_mechanism - STEM × 10 (text.reading, from free)
+- `reading.dm.line`: How your edge is built - STEM.dm_mechanism - STEM × 10 (text.reading, from free)
 - `guidance.mentor`: Mentor context (sent to the model, never drawn) - STEM.dm_mechanism - STEM × 10 (text.reading, from advisor). When: the Day Master's mechanism line
 
 Note: The Mentor reads a code copy of this text (DM_READING).

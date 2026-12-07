@@ -29,7 +29,8 @@
     "notes": "",
     "pages": [
       "revelation.naming",
-      "reading.daymaster.head"
+      "reading.daymaster.head",
+      "reading.dm.line"
     ],
     "new_since_beta1": true
   },
@@ -44,6 +45,14 @@
     },
     {
       "page": "reading.daymaster.head",
+      "field": "Foot line: what a Day Master is",
+      "shown": "Foot line: what a Day Master is - tpl_ladder · naming_footnote - TEMPLATED × 1",
+      "type": "text.reading",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "reading.dm.line",
       "field": "Foot line: what a Day Master is",
       "shown": "Foot line: what a Day Master is - tpl_ladder · naming_footnote - TEMPLATED × 1",
       "type": "text.reading",

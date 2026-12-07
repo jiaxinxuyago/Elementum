@@ -41,6 +41,7 @@
       "reading.daymaster.type",
       "reading.dm.energies",
       "reading.dm.run",
+      "reading.dm.type",
       "reading.energy",
       "reading.energy.fn.measures",
       "reading.energy.fn.open",
@@ -238,6 +239,40 @@
       "shown": "Gauge: function names of each side - code.k2.K2_FUNCTIONS - FAMILY × 5",
       "type": "text.vocab",
       "from": "free",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "reading.dm.type",
+      "field": "Type label",
+      "shown": "Type label - code.k2.K2_FUNCTIONS - FAMILY × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "singleton": true,
+      "when": "fills {Fn}",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "reading.dm.type",
+      "field": "Need line",
+      "shown": "Need line - code.k2.K2_FUNCTIONS - FAMILY × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "fills {Mode}",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "reading.dm.type",
+      "field": "Type line (a Balanced chart)",
+      "shown": "Type line (a Balanced chart) - code.k2.K2_FUNCTIONS - FAMILY × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "fills {Fn}",
       "flags": [
         "NOT_IN_STATION"
       ]

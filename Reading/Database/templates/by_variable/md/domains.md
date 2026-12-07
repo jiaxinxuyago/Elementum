@@ -23,7 +23,7 @@ Note: Units as counted: 160. A seat names two or three parts of life.
 
 | Station key | In the map as | Why |
 |---|---|---|
-| `GOD.domains` | obsolete: old_design_only (NO_DOOR). Row `GOD.domains` of `datamap/obsolete.json` | Drawn only where the design switch is off. To be deleted on release (ruling 11). settled from the code: vocabulary of the older seats list (Savings, Steady love, Self-reliance): its one reader is journeyData.js:768 for JourneyStage.jsx:1585, which has no door with the switch on (QA2 B5) |
+| `GOD.domains` | obsolete: old_design_only (NO_DOOR). Row `GOD.domains` of `datamap/obsolete.json` | Drawn only where the design switch is off. To be deleted on release (ruling 11). settled from the code: vocabulary of the older seats list (Savings, Steady love, Self-reliance): its one reader is journeyData.js:768 for JourneyStage.jsx:1590, which has no door with the switch on (QA2 B5) |
 
 <!-- GENERATED:datamap:variable END -->
 

@@ -29,6 +29,7 @@ Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
 - `reading.catalogue`: Type line - tpl_type · mode - FAMILY × 5 (text.vocab, from free, singleton). When: fills {mode}, by that function
 - `reading.daymaster.type`: Type line (a Balanced chart) - tpl_type · mode - FAMILY × 5 (text.vocab, from free). When: fills {mode}
+- `reading.dm.type`: Type line (a Balanced chart) - tpl_type · mode - FAMILY × 5 (text.vocab, from free). When: fills {mode}
 
 ## Members of FAMILY × 5
 

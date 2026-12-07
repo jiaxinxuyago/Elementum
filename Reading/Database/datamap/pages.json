@@ -874,7 +874,7 @@
           "sel": "div.scr2 > div.jstage > div.rvl-overlay > img.rvl-stage",
           "flags": [],
           "flag_note": {},
-          "note": "dmStage(m.stem), JourneyStage.jsx:717."
+          "note": "dmStage(m.stem), JourneyStage.jsx:719."
         },
         {
           "field": "Day Master plate",
@@ -934,7 +934,7 @@
           "sel": "div.jstage > div.rvl-overlay > div.rvl-inner.ladder > p.rvl-kick",
           "flags": [],
           "flag_note": {},
-          "note": "The row element_line of the stem's ladder (JourneyStage.jsx:733)."
+          "note": "The row element_line of the stem's ladder (JourneyStage.jsx:735)."
         },
         {
           "field": "Taichi mark: the yin or yang side",
@@ -2330,7 +2330,7 @@
           "sel": "div.mg-fr.ladder > div.mg-card > ul.ld-list > li~15/400",
           "flags": [],
           "flag_note": {},
-          "note": "×3 list rows (LadderViews.jsx:81). The claims come in from DM_READING[stem].claims (JourneyStage.jsx:777)."
+          "note": "×3 list rows (LadderViews.jsx:81). The claims come in from DM_READING[stem].claims (JourneyStage.jsx:779)."
         },
         {
           "field": "Contrast line",
@@ -2457,7 +2457,7 @@
           "sel": "div.v5-hub > div.v5-id > button.v5-idnm.v5-iddoor > b~24/500",
           "flags": [],
           "flag_note": {},
-          "note": "The door to the Day Master reading behind the name (reading.daymaster.*)."
+          "note": "The door behind the name. On the dev link it opens the guided Day Master reading (reading.dm.*), as the seal does (F12, owner Q13). On elementum.life the name is not a door, and the Archetype chip opens the seven-section Day Master page (reading.daymaster.*)."
         },
         {
           "field": "Type line",
@@ -3041,12 +3041,12 @@
     },
     {
       "id": "reading.daymaster.claims",
-      "name": "Day Master page (the name door): claims",
+      "name": "Day Master page (the seven-section page): claims",
       "area": "reading",
       "kind": "reading",
       "component": "DayMasterPage",
       "file": "src/components/journey/MergedViews.jsx",
-      "reach": "the name on the catalogue (.v5-iddoor), then Next",
+      "reach": "the dev door __journeyGo('daymaster') on the dev link, the Archetype chip on the catalogue (.ty-chips, TypeChips) on elementum.life, then Next",
       "tiers": [
         "free",
         "seeker",
@@ -3066,7 +3066,7 @@
             ".mg-fr"
           ]
         },
-        "how": "journey screen daymaster (the name door .v5-iddoor on the catalogue), card reader page with ul.dmp-claims (the card Your nature)"
+        "how": "journey screen daymaster (on the dev link the dev door __journeyGo('daymaster'), on elementum.life the Archetype chip on the catalogue), card reader page with ul.dmp-claims (the card Your nature)"
       },
       "fields": [
         {
@@ -3107,7 +3107,7 @@
           "sel": "div.el-frame > div.scr2 > div.jstage > img.ground-img2.dmp-stage",
           "flags": [],
           "flag_note": {},
-          "note": "dmStage(m.stem) behind every page of this reading (JourneyStage.jsx:987)."
+          "note": "dmStage(m.stem) behind every page of this reading (JourneyStage.jsx:989)."
         },
         {
           "field": "Nature painting",
@@ -3167,7 +3167,7 @@
           "sel": "div.dmp > div.cardstock.dmp-sec > div.dmp-flow > p.dmp-body",
           "flags": [],
           "flag_note": {},
-          "note": "STEM_CARD_DATA[stem].yourNature.desc, the baseline of the stem (JourneyStage.jsx:995). The line by condition (STEM_BAND.yourNature_desc) is not read here."
+          "note": "STEM_CARD_DATA[stem].yourNature.desc, the baseline of the stem (JourneyStage.jsx:997). The line by condition (STEM_BAND.yourNature_desc) is not read here."
         },
         {
           "field": "As line and contrast line",
@@ -3235,16 +3235,16 @@
         ],
         "marks": []
       },
-      "note": "Two Day Master readings are live at once. This page belongs to the one behind the name on the catalogue (DayMasterPage, MergedViews.jsx:108). The other, reading.dm.*, opens behind the seal in the wheel (RunSequence.jsx). Overlap, the variables this page draws that the other reading also draws: image.dm_stage (reading.dm.condition). image.dm_painting (reading.dm.who). STEM.inscription (reading.dm.who). STEM.yourNature_desc (reading.dm.condition, core). STEM.ladder (reading.dm.core). STEM.dm_claims (reading.dm.core)."
+      "note": "On the dev link the name on the catalogue opens the guided reading reading.dm.* (F12, owner Q13), and this page is reached by the dev door __journeyGo('daymaster'). On elementum.life the name is not a door, and the Archetype chip on the catalogue (TypeChips) opens it. Its blocks that the guided reading did not show are folded into reading.dm.line, reading.dm.nature, reading.dm.core and reading.dm.type on the dev link (work/16/FOLD.md). Overlap, the variables this page draws that the guided reading also draws: derived.reader_progress (reading.dm.condition, core, energies, line, nature, run, type, who). image.dm_stage (reading.dm.condition, type). image.dm_painting (reading.dm.who). STEM.inscription (reading.dm.who). STEM.yourNature_desc (reading.dm.condition, core). STEM.ladder (reading.dm.core, line, nature, type). STEM.dm_claims (reading.dm.core, nature)."
     },
     {
       "id": "reading.daymaster.edge",
-      "name": "Day Master page (the name door): edge",
+      "name": "Day Master page (the seven-section page): edge",
       "area": "reading",
       "kind": "reading",
       "component": "DayMasterPage",
       "file": "src/components/journey/MergedViews.jsx",
-      "reach": "the name on the catalogue (.v5-iddoor), then Next",
+      "reach": "the dev door __journeyGo('daymaster') on the dev link, the Archetype chip on the catalogue (.ty-chips, TypeChips) on elementum.life, then Next",
       "tiers": [
         "free",
         "seeker",
@@ -3264,7 +3264,7 @@
             ".mg-fr"
           ]
         },
-        "how": "journey screen daymaster (the name door .v5-iddoor on the catalogue), card reader page with div.dmp-inked with img.dmp-ink.edge"
+        "how": "journey screen daymaster (on the dev link the dev door __journeyGo('daymaster'), on elementum.life the Archetype chip on the catalogue), card reader page with div.dmp-inked with img.dmp-ink.edge"
       },
       "fields": [
         {
@@ -3305,7 +3305,7 @@
           "sel": "div.el-frame > div.scr2 > div.jstage > img.ground-img2.dmp-stage",
           "flags": [],
           "flag_note": {},
-          "note": "dmStage(m.stem) behind every page of this reading (JourneyStage.jsx:987)."
+          "note": "dmStage(m.stem) behind every page of this reading (JourneyStage.jsx:989)."
         },
         {
           "field": "How your edge is built",
@@ -3325,7 +3325,7 @@
           "sel": "div.jstage > div.dmp > div.cardstock.dmp-sec.dmp-inked > p.dmp-body",
           "flags": [],
           "flag_note": {},
-          "note": "DM_READING[stem].edge (JourneyStage.jsx:995)."
+          "note": "DM_READING[stem].edge (JourneyStage.jsx:997)."
         },
         {
           "field": "Taichi mark inside the line",
@@ -3383,16 +3383,16 @@
         ],
         "marks": []
       },
-      "note": "Two Day Master readings are live at once. This page belongs to the one behind the name on the catalogue (DayMasterPage, MergedViews.jsx:108). The other, reading.dm.*, opens behind the seal in the wheel (RunSequence.jsx). Overlap, the variables this page draws that the other reading also draws: image.dm_stage (reading.dm.condition). image.dm_painting (reading.dm.who)."
+      "note": "On the dev link the name on the catalogue opens the guided reading reading.dm.* (F12, owner Q13), and this page is reached by the dev door __journeyGo('daymaster'). On elementum.life the name is not a door, and the Archetype chip on the catalogue (TypeChips) opens it. Its blocks that the guided reading did not show are folded into reading.dm.line, reading.dm.nature, reading.dm.core and reading.dm.type on the dev link (work/16/FOLD.md). Overlap, the variables this page draws that the guided reading also draws: derived.reader_progress (reading.dm.condition, core, energies, line, nature, run, type, who). image.dm_stage (reading.dm.condition, type). STEM.dm_mechanism (reading.dm.line). image.dm_painting (reading.dm.who)."
     },
     {
       "id": "reading.daymaster.five",
-      "name": "Day Master page (the name door): five",
+      "name": "Day Master page (the seven-section page): five",
       "area": "reading",
       "kind": "reading",
       "component": "DayMasterPage",
       "file": "src/components/journey/MergedViews.jsx",
-      "reach": "the name on the catalogue (.v5-iddoor), then Next",
+      "reach": "the dev door __journeyGo('daymaster') on the dev link, the Archetype chip on the catalogue (.ty-chips, TypeChips) on elementum.life, then Next",
       "tiers": [
         "free",
         "seeker",
@@ -3412,7 +3412,7 @@
             ".mg-fr"
           ]
         },
-        "how": "journey screen daymaster (the name door .v5-iddoor on the catalogue), card reader page with div.dmp-five"
+        "how": "journey screen daymaster (on the dev link the dev door __journeyGo('daymaster'), on elementum.life the Archetype chip on the catalogue), card reader page with div.dmp-five"
       },
       "fields": [
         {
@@ -3453,7 +3453,7 @@
           "sel": "div.el-frame > div.scr2 > div.jstage > img.ground-img2.dmp-stage",
           "flags": [],
           "flag_note": {},
-          "note": "dmStage(m.stem) behind every page of this reading (JourneyStage.jsx:987)."
+          "note": "dmStage(m.stem) behind every page of this reading (JourneyStage.jsx:989)."
         },
         {
           "field": "Lead line: the five elements as one model",
@@ -3807,16 +3807,16 @@
         ],
         "marks": []
       },
-      "note": "Two Day Master readings are live at once. This page belongs to the one behind the name on the catalogue (DayMasterPage, MergedViews.jsx:108). The other, reading.dm.*, opens behind the seal in the wheel (RunSequence.jsx). Overlap, the variables this page draws that the other reading also draws: image.dm_stage (reading.dm.condition). image.dot_sign (reading.dm.core, energies). icon.el (reading.dm.core, energies). code.archetypeSchema.ELEMENTS (reading.dm.core, energies, run). code.k2.K2_FUNCTIONS (reading.dm.energies, run). derived.percent_of_chart (reading.dm.core, energies, run). image.scroll_strip (reading.dm.core). STEM.ladder (reading.dm.core). icon.ic-condition (reading.dm.run)."
+      "note": "On the dev link the name on the catalogue opens the guided reading reading.dm.* (F12, owner Q13), and this page is reached by the dev door __journeyGo('daymaster'). On elementum.life the name is not a door, and the Archetype chip on the catalogue (TypeChips) opens it. Its blocks that the guided reading did not show are folded into reading.dm.line, reading.dm.nature, reading.dm.core and reading.dm.type on the dev link (work/16/FOLD.md). Overlap, the variables this page draws that the guided reading also draws: derived.reader_progress (reading.dm.condition, core, energies, line, nature, run, type, who). image.dm_stage (reading.dm.condition, type). image.dot_sign (reading.dm.core, energies). icon.el (reading.dm.core, energies). code.archetypeSchema.ELEMENTS (reading.dm.core, energies, run, type). code.k2.K2_FUNCTIONS (reading.dm.energies, run, type). derived.percent_of_chart (reading.dm.core, energies, run). image.scroll_strip (reading.dm.core). STEM.ladder (reading.dm.core, line, nature, type). icon.ic-condition (reading.dm.run). tpl_ladder · try (reading.dm.type). tpl_ladder · try_bridged (reading.dm.type). tpl_ladder · bridge (reading.dm.type)."
     },
     {
       "id": "reading.daymaster.head",
-      "name": "Day Master page (the name door): head",
+      "name": "Day Master page (the seven-section page): head",
       "area": "reading",
       "kind": "reading",
       "component": "DayMasterPage",
       "file": "src/components/journey/MergedViews.jsx",
-      "reach": "the name on the catalogue (.v5-iddoor), then Next",
+      "reach": "the dev door __journeyGo('daymaster') on the dev link, the Archetype chip on the catalogue (.ty-chips, TypeChips) on elementum.life, then Next",
       "tiers": [
         "free",
         "seeker",
@@ -3836,7 +3836,7 @@
             ".mg-fr"
           ]
         },
-        "how": "journey screen daymaster (the name door .v5-iddoor on the catalogue), card reader page with div.dmp-head"
+        "how": "journey screen daymaster (on the dev link the dev door __journeyGo('daymaster'), on elementum.life the Archetype chip on the catalogue), card reader page with div.dmp-head"
       },
       "fields": [
         {
@@ -3877,7 +3877,7 @@
           "sel": "div.el-frame > div.scr2 > div.jstage > img.ground-img2.dmp-stage",
           "flags": [],
           "flag_note": {},
-          "note": "dmStage(m.stem) behind every page of this reading (JourneyStage.jsx:987)."
+          "note": "dmStage(m.stem) behind every page of this reading (JourneyStage.jsx:989)."
         },
         {
           "field": "Day Master plate",
@@ -4043,16 +4043,16 @@
         ],
         "marks": []
       },
-      "note": "Two Day Master readings are live at once. This page belongs to the one behind the name on the catalogue (DayMasterPage, MergedViews.jsx:108). The other, reading.dm.*, opens behind the seal in the wheel (RunSequence.jsx). Overlap, the variables this page draws that the other reading also draws: image.dm_stage (reading.dm.condition). STEM.archetype_name (reading.dm.condition, core, energies, run, who). STEM.ladder (reading.dm.core). derived.dm_name (reading.dm.who)."
+      "note": "On the dev link the name on the catalogue opens the guided reading reading.dm.* (F12, owner Q13), and this page is reached by the dev door __journeyGo('daymaster'). On elementum.life the name is not a door, and the Archetype chip on the catalogue (TypeChips) opens it. Its blocks that the guided reading did not show are folded into reading.dm.line, reading.dm.nature, reading.dm.core and reading.dm.type on the dev link (work/16/FOLD.md). Overlap, the variables this page draws that the guided reading also draws: derived.reader_progress (reading.dm.condition, core, energies, line, nature, run, type, who). image.dm_stage (reading.dm.condition, type). image.stem_medallion (reading.dm.type). STEM.archetype_name (reading.dm.condition, core, energies, line, nature, run, type, who). STEM.ladder (reading.dm.core, line, nature, type). derived.dm_name (reading.dm.line, who). STEM.manifesto (reading.dm.line). tpl_ladder · naming_footnote (reading.dm.line)."
     },
     {
       "id": "reading.daymaster.run",
-      "name": "Day Master page (the name door): run",
+      "name": "Day Master page (the seven-section page): run",
       "area": "reading",
       "kind": "reading",
       "component": "DayMasterPage",
       "file": "src/components/journey/MergedViews.jsx",
-      "reach": "the name on the catalogue (.v5-iddoor), then Next",
+      "reach": "the dev door __journeyGo('daymaster') on the dev link, the Archetype chip on the catalogue (.ty-chips, TypeChips) on elementum.life, then Next",
       "tiers": [
         "free",
         "seeker",
@@ -4072,7 +4072,7 @@
             ".mg-fr"
           ]
         },
-        "how": "journey screen daymaster (the name door .v5-iddoor on the catalogue), card reader page with the card How you run (div.dmp-doors with one link)"
+        "how": "journey screen daymaster (on the dev link the dev door __journeyGo('daymaster'), on elementum.life the Archetype chip on the catalogue), card reader page with the card How you run (div.dmp-doors with one link)"
       },
       "fields": [
         {
@@ -4113,7 +4113,7 @@
           "sel": "div.el-frame > div.scr2 > div.jstage > img.ground-img2.dmp-stage",
           "flags": [],
           "flag_note": {},
-          "note": "dmStage(m.stem) behind every page of this reading (JourneyStage.jsx:987)."
+          "note": "dmStage(m.stem) behind every page of this reading (JourneyStage.jsx:989)."
         },
         {
           "field": "Headline: how you run",
@@ -4193,16 +4193,16 @@
         ],
         "marks": []
       },
-      "note": "Two Day Master readings are live at once. This page belongs to the one behind the name on the catalogue (DayMasterPage, MergedViews.jsx:108). The other, reading.dm.*, opens behind the seal in the wheel (RunSequence.jsx). Overlap, the variables this page draws that the other reading also draws: image.dm_stage (reading.dm.condition)."
+      "note": "On the dev link the name on the catalogue opens the guided reading reading.dm.* (F12, owner Q13), and this page is reached by the dev door __journeyGo('daymaster'). On elementum.life the name is not a door, and the Archetype chip on the catalogue (TypeChips) opens it. Its blocks that the guided reading did not show are folded into reading.dm.line, reading.dm.nature, reading.dm.core and reading.dm.type on the dev link (work/16/FOLD.md). Overlap, the variables this page draws that the guided reading also draws: derived.reader_progress (reading.dm.condition, core, energies, line, nature, run, type, who). image.dm_stage (reading.dm.condition, type)."
     },
     {
       "id": "reading.daymaster.sign",
-      "name": "Day Master page (the name door): sign",
+      "name": "Day Master page (the seven-section page): sign",
       "area": "reading",
       "kind": "reading",
       "component": "DayMasterPage",
       "file": "src/components/journey/MergedViews.jsx",
-      "reach": "the name on the catalogue (.v5-iddoor), then Next",
+      "reach": "the dev door __journeyGo('daymaster') on the dev link, the Archetype chip on the catalogue (.ty-chips, TypeChips) on elementum.life, then Next",
       "tiers": [
         "free",
         "seeker",
@@ -4222,7 +4222,7 @@
             ".mg-fr"
           ]
         },
-        "how": "journey screen daymaster (the name door .v5-iddoor on the catalogue), card reader page with div.dmp-signcard"
+        "how": "journey screen daymaster (on the dev link the dev door __journeyGo('daymaster'), on elementum.life the Archetype chip on the catalogue), card reader page with div.dmp-signcard"
       },
       "fields": [
         {
@@ -4263,7 +4263,7 @@
           "sel": "div.el-frame > div.scr2 > div.jstage > img.ground-img2.dmp-stage",
           "flags": [],
           "flag_note": {},
-          "note": "dmStage(m.stem) behind every page of this reading (JourneyStage.jsx:987)."
+          "note": "dmStage(m.stem) behind every page of this reading (JourneyStage.jsx:989)."
         },
         {
           "field": "Sign painting",
@@ -4428,16 +4428,16 @@
         ],
         "marks": []
       },
-      "note": "Two Day Master readings are live at once. This page belongs to the one behind the name on the catalogue (DayMasterPage, MergedViews.jsx:108). The other, reading.dm.*, opens behind the seal in the wheel (RunSequence.jsx). Overlap, the variables this page draws that the other reading also draws: image.dm_stage (reading.dm.condition). image.dm_painting (reading.dm.who). image.dot_sign (reading.dm.core, energies). icon.el (reading.dm.core, energies). code.archetypeSchema.ELEMENTS (reading.dm.core, energies, run). STEM.dm_overview (reading.dm.who)."
+      "note": "On the dev link the name on the catalogue opens the guided reading reading.dm.* (F12, owner Q13), and this page is reached by the dev door __journeyGo('daymaster'). On elementum.life the name is not a door, and the Archetype chip on the catalogue (TypeChips) opens it. Its blocks that the guided reading did not show are folded into reading.dm.line, reading.dm.nature, reading.dm.core and reading.dm.type on the dev link (work/16/FOLD.md). Overlap, the variables this page draws that the guided reading also draws: derived.reader_progress (reading.dm.condition, core, energies, line, nature, run, type, who). image.dm_stage (reading.dm.condition, type). image.dm_painting (reading.dm.who). image.dot_sign (reading.dm.core, energies). icon.el (reading.dm.core, energies). code.archetypeSchema.ELEMENTS (reading.dm.core, energies, run, type). tpl_ladder · element_heading (reading.dm.core). STEM.dm_overview (reading.dm.who)."
     },
     {
       "id": "reading.daymaster.type",
-      "name": "Day Master page (the name door): type",
+      "name": "Day Master page (the seven-section page): type",
       "area": "reading",
       "kind": "reading",
       "component": "DayMasterPage",
       "file": "src/components/journey/MergedViews.jsx",
-      "reach": "the name on the catalogue (.v5-iddoor), then Next",
+      "reach": "the dev door __journeyGo('daymaster') on the dev link, the Archetype chip on the catalogue (.ty-chips, TypeChips) on elementum.life, then Next",
       "tiers": [
         "free",
         "seeker",
@@ -4457,7 +4457,7 @@
             ".mg-fr"
           ]
         },
-        "how": "journey screen daymaster (the name door .v5-iddoor on the catalogue), card reader page with div.dmp-typecard"
+        "how": "journey screen daymaster (on the dev link the dev door __journeyGo('daymaster'), on elementum.life the Archetype chip on the catalogue), card reader page with div.dmp-typecard"
       },
       "fields": [
         {
@@ -4498,7 +4498,7 @@
           "sel": "div.el-frame > div.scr2 > div.jstage > img.ground-img2.dmp-stage",
           "flags": [],
           "flag_note": {},
-          "note": "dmStage(m.stem) behind every page of this reading (JourneyStage.jsx:987)."
+          "note": "dmStage(m.stem) behind every page of this reading (JourneyStage.jsx:989)."
         },
         {
           "field": "Type card: stage painting",
@@ -4858,7 +4858,7 @@
         ],
         "marks": []
       },
-      "note": "Two Day Master readings are live at once. This page belongs to the one behind the name on the catalogue (DayMasterPage, MergedViews.jsx:108). The other, reading.dm.*, opens behind the seal in the wheel (RunSequence.jsx). Overlap, the variables this page draws that the other reading also draws: image.dm_stage (reading.dm.condition). STEM.archetype_name (reading.dm.condition, core, energies, run, who). code.k2.K2_FUNCTIONS (reading.dm.energies, run). code.archetypeSchema.ELEMENTS (reading.dm.core, energies, run). STEM.ladder (reading.dm.core)."
+      "note": "On the dev link the name on the catalogue opens the guided reading reading.dm.* (F12, owner Q13), and this page is reached by the dev door __journeyGo('daymaster'). On elementum.life the name is not a door, and the Archetype chip on the catalogue (TypeChips) opens it. Its blocks that the guided reading did not show are folded into reading.dm.line, reading.dm.nature, reading.dm.core and reading.dm.type on the dev link (work/16/FOLD.md). Overlap, the variables this page draws that the guided reading also draws: derived.reader_progress (reading.dm.condition, core, energies, line, nature, run, type, who). image.dm_stage (reading.dm.condition, type). tpl_type · name (reading.dm.type). STEM.archetype_name (reading.dm.condition, core, energies, line, nature, run, type, who). code.k2.K2_FUNCTIONS (reading.dm.energies, run, type). tpl_ladder · mode_plain (reading.dm.type). tpl_ladder · need_pattern (reading.dm.type). code.archetypeSchema.ELEMENTS (reading.dm.core, energies, run, type). tpl_ladder · need_phrase (reading.dm.type). STEM.ladder (reading.dm.core, line, nature, type). tpl_type · pattern (reading.dm.type). tpl_type · mode (reading.dm.type). tpl_type · needs (reading.dm.type). tpl_ladder · try (reading.dm.type). tpl_ladder · try_bridged (reading.dm.type). tpl_ladder · bridge (reading.dm.type). image.stem_medallion (reading.dm.type). derived.circle_seat (reading.dm.type). tpl_type · circle (reading.dm.type). tpl_ladder · circle_close (reading.dm.type)."
     },
     {
       "id": "reading.dm.condition",
@@ -4867,7 +4867,7 @@
       "kind": "reading",
       "component": "RunSequence",
       "file": "src/components/journey/RunSequence.jsx",
-      "reach": "__journeyGo('run'), Next",
+      "reach": "the seal in the wheel or the name on the catalogue (.v5-iddoor), __journeyGo('run'), Next",
       "tiers": [
         "free",
         "seeker",
@@ -4888,7 +4888,7 @@
             ".mg-fr"
           ]
         },
-        "how": "journey screen run (the seal in the wheel, __journeyGo('run')), card reader id run, page section.dmr-p4: what the condition means"
+        "how": "journey screen run (the seal in the wheel or the name on the catalogue, __journeyGo('run')), card reader id run, page section.dmr-p4: what the condition means"
       },
       "fields": [
         {
@@ -4929,7 +4929,7 @@
           "sel": "div.scr2 > div.jstage > button.backrow > span.bl.el-back",
           "flags": [],
           "flag_note": {},
-          "note": "\"YOUR READING · {NAME}\" in capitals (JourneyStage.jsx:1008)."
+          "note": "\"YOUR READING · {NAME}\" in capitals (JourneyStage.jsx:1010)."
         },
         {
           "field": "Page ground: stage painting",
@@ -4969,7 +4969,7 @@
           "sel": "div.jstage > div.dmr > section.paper.dmr-page > h2.paper-h2.dmr-runh",
           "flags": [],
           "flag_note": {},
-          "note": "\"What {Condition} means\" written in JSX (RunSequence.jsx:204)."
+          "note": "\"What {Condition} means\" written in JSX (RunSequence.jsx:259)."
         },
         {
           "field": "Your nature under this condition",
@@ -5077,7 +5077,7 @@
         ],
         "marks": []
       },
-      "note": "Two Day Master readings are live at once. This page belongs to the one behind the seal in the wheel (RunSequence.jsx). The other, reading.daymaster.*, opens behind the name on the catalogue (DayMasterPage). Overlap, the variables this page draws that the other reading also draws: STEM.archetype_name (reading.daymaster.head, type). image.dm_stage (reading.daymaster.claims, edge, five, head, run, sign, type). STEM.yourNature_desc (reading.daymaster.claims)."
+      "note": "This page belongs to the guided Day Master reading, behind the seal in the wheel and, on the dev link, behind the name on the catalogue too (F12, owner Q13). Overlap, the variables this page draws that the seven-section page (reading.daymaster.*) also draws: derived.reader_progress (reading.daymaster.claims, edge, five, head, run, sign, type). STEM.archetype_name (reading.daymaster.head, type). image.dm_stage (reading.daymaster.claims, edge, five, head, run, sign, type). STEM.yourNature_desc (reading.daymaster.claims)."
     },
     {
       "id": "reading.dm.core",
@@ -5086,7 +5086,7 @@
       "kind": "reading",
       "component": "RunSequence",
       "file": "src/components/journey/RunSequence.jsx",
-      "reach": "__journeyGo('run'), Next",
+      "reach": "the seal in the wheel or the name on the catalogue (.v5-iddoor), __journeyGo('run'), Next",
       "tiers": [
         "free",
         "seeker",
@@ -5107,7 +5107,7 @@
             ".mg-fr"
           ]
         },
-        "how": "journey screen run (the seal in the wheel, __journeyGo('run')), card reader id run, page section.dmr-p2: its core energy and its character"
+        "how": "journey screen run (the seal in the wheel or the name on the catalogue, __journeyGo('run')), card reader id run, page section.dmr-p2: its core energy and its character"
       },
       "fields": [
         {
@@ -5148,7 +5148,7 @@
           "sel": "div.scr2 > div.jstage > button.backrow > span.bl.el-back",
           "flags": [],
           "flag_note": {},
-          "note": "\"YOUR READING · {NAME}\" in capitals (JourneyStage.jsx:1008)."
+          "note": "\"YOUR READING · {NAME}\" in capitals (JourneyStage.jsx:1010)."
         },
         {
           "field": "Eyebrow: Day Master name",
@@ -5307,6 +5307,26 @@
           "note": "A brush stroke as long as the share, out of 100 (BrushLevel max 100)."
         },
         {
+          "field": "What the core element is",
+          "vars": [
+            {
+              "var": "tpl_ladder · element_heading",
+              "type": "text.reading",
+              "axis": "ELEMENT",
+              "count": 5,
+              "flags": []
+            }
+          ],
+          "type": "text.reading",
+          "from": "free",
+          "locked_for": [],
+          "singleton": false,
+          "sel": "div.dmr > section.paper.dmr-page > div.dmr-coreblock > p.paper-p.dmr-elhead",
+          "flags": [],
+          "flag_note": {},
+          "note": "Under the core energy's name and share. Folded from the seven-section Day Master page on the dev link (F12, owner Q13), reading.daymaster.sign."
+        },
+        {
           "field": "Core energy: headline",
           "vars": [
             {
@@ -5392,7 +5412,7 @@
           "sel": "div.dmr > section.paper.dmr-page > div.dmr-coreblock > p.paper-p",
           "flags": [],
           "flag_note": {},
-          "note": "Two units joined by a space (RunSequence.jsx:147)."
+          "note": "Two units joined by a space (RunSequence.jsx:187)."
         },
         {
           "field": "Its character",
@@ -5429,7 +5449,7 @@
           "sel": "div.jstage > div.dmr > section.paper.dmr-page > p.paper-p",
           "flags": [],
           "flag_note": {},
-          "note": "RunSequence.jsx:152 to 156."
+          "note": "RunSequence.jsx:192 to 196."
         }
       ],
       "fixed": {
@@ -5449,7 +5469,7 @@
           "Brush level track"
         ]
       },
-      "note": "Two Day Master readings are live at once. This page belongs to the one behind the seal in the wheel (RunSequence.jsx). The other, reading.daymaster.*, opens behind the name on the catalogue (DayMasterPage). Overlap, the variables this page draws that the other reading also draws: STEM.archetype_name (reading.daymaster.head, type). image.scroll_strip (reading.daymaster.five). image.dot_sign (reading.daymaster.five, sign). icon.el (reading.daymaster.five, sign). code.archetypeSchema.ELEMENTS (reading.daymaster.five, sign, type). derived.percent_of_chart (reading.daymaster.five). STEM.ladder (reading.daymaster.claims, five, head, type). STEM.yourNature_desc (reading.daymaster.claims). STEM.dm_claims (reading.daymaster.claims)."
+      "note": "This page belongs to the guided Day Master reading, behind the seal in the wheel and, on the dev link, behind the name on the catalogue too (F12, owner Q13). Overlap, the variables this page draws that the seven-section page (reading.daymaster.*) also draws: derived.reader_progress (reading.daymaster.claims, edge, five, head, run, sign, type). STEM.archetype_name (reading.daymaster.head, type). image.scroll_strip (reading.daymaster.five). image.dot_sign (reading.daymaster.five, sign). icon.el (reading.daymaster.five, sign). code.archetypeSchema.ELEMENTS (reading.daymaster.five, sign, type). derived.percent_of_chart (reading.daymaster.five). tpl_ladder · element_heading (reading.daymaster.sign). STEM.ladder (reading.daymaster.claims, five, head, type). STEM.yourNature_desc (reading.daymaster.claims). STEM.dm_claims (reading.daymaster.claims)."
     },
     {
       "id": "reading.dm.energies",
@@ -5458,7 +5478,7 @@
       "kind": "reading",
       "component": "RunSequence",
       "file": "src/components/journey/RunSequence.jsx",
-      "reach": "__journeyGo('run'), Next",
+      "reach": "the seal in the wheel or the name on the catalogue (.v5-iddoor), __journeyGo('run'), Next",
       "tiers": [
         "free",
         "seeker",
@@ -5479,7 +5499,7 @@
             ".mg-fr"
           ]
         },
-        "how": "journey screen run (the seal in the wheel, __journeyGo('run')), card reader id run, page section.dmr-p5 and dmr-p6: what to grow and what to release (two pages of one shape)"
+        "how": "journey screen run (the seal in the wheel or the name on the catalogue, __journeyGo('run')), card reader id run, page section.dmr-p5 and dmr-p6: what to grow and what to release (two pages of one shape)"
       },
       "fields": [
         {
@@ -5520,7 +5540,7 @@
           "sel": "div.scr2 > div.jstage > button.backrow > span.bl.el-back",
           "flags": [],
           "flag_note": {},
-          "note": "\"YOUR READING · {NAME}\" in capitals (JourneyStage.jsx:1008)."
+          "note": "\"YOUR READING · {NAME}\" in capitals (JourneyStage.jsx:1010)."
         },
         {
           "field": "Heading: the functions to grow or to release",
@@ -5759,7 +5779,7 @@
           "flag_note": {
             "NOT_IN_STATION": "tpl_relation_row · pattern: the text is held in code. code.archetypeSchema.ELEMENTS: the text is held in code. code.k2.K2_FUNCTIONS: the text is held in code."
           },
-          "note": "\"{Element} is your {Function}\" written in JSX (RunSequence.jsx:69)."
+          "note": "\"{Element} is your {Function}\" written in JSX (RunSequence.jsx:90)."
         },
         {
           "field": "Energy row: function mark in the headline",
@@ -5902,43 +5922,7 @@
           "sel": "div.dmr-ens > div.dmr-enwrap > button.dmr-en.{dir} > span.dmr-entext",
           "flags": [],
           "flag_note": {},
-          "note": "RunSequence.jsx:75. The code also looks for a stem cell energy_faces, which is empty today."
-        },
-        {
-          "field": "Next card: claim of the Domains reading",
-          "vars": [
-            {
-              "var": "code.DomainsViews.claim",
-              "type": "text.template",
-              "axis": "TEMPLATED",
-              "count": 1,
-              "flags": [
-                "NOT_IN_STATION"
-              ]
-            },
-            {
-              "var": "code.positions.DOMAIN_TAXONOMY",
-              "type": "text.vocab",
-              "axis": "DOMAIN",
-              "count": 8,
-              "flags": [
-                "NOT_IN_STATION"
-              ],
-              "when": "fills the one or two parts of life"
-            }
-          ],
-          "type": "text.template",
-          "from": "free",
-          "locked_for": [],
-          "singleton": false,
-          "sel": "div.jstage > button.lf-next > span.lf-ntx > b~18/500",
-          "flags": [
-            "NOT_IN_STATION"
-          ],
-          "flag_note": {
-            "NOT_IN_STATION": "code.DomainsViews.claim: the text is held in code. code.positions.DOMAIN_TAXONOMY: the text is held in code."
-          },
-          "note": "v5Next.domains (JourneyStage.jsx:596). Drawn at the end of the last page."
+          "note": "RunSequence.jsx:96. The code also looks for a stem cell energy_faces, which is empty today."
         }
       ],
       "fixed": {
@@ -5949,8 +5933,6 @@
           "Your five energies · what you hold most",
           "Your five energies · what you hold least",
           "Tap to go on",
-          "The end of this section",
-          "Next · Your domains",
           "YOUR READING ·"
         ],
         "icons": [
@@ -5961,21 +5943,20 @@
           "jny-ico-arrow-r"
         ],
         "images": [
-          "ground plate (inline jpeg)",
-          "/concept-arts/library/g_hero_3.png"
+          "ground plate (inline jpeg)"
         ],
         "marks": []
       },
-      "note": "Two Day Master readings are live at once. This page belongs to the one behind the seal in the wheel (RunSequence.jsx). The other, reading.daymaster.*, opens behind the name on the catalogue (DayMasterPage). Overlap, the variables this page draws that the other reading also draws: STEM.archetype_name (reading.daymaster.head, type). code.k2.K2_FUNCTIONS (reading.daymaster.five, type). code.archetypeSchema.ELEMENTS (reading.daymaster.five, sign, type). image.dot_sign (reading.daymaster.five, sign). icon.el (reading.daymaster.five, sign). derived.percent_of_chart (reading.daymaster.five)."
+      "note": "This page belongs to the guided Day Master reading, behind the seal in the wheel and, on the dev link, behind the name on the catalogue too (F12, owner Q13). Overlap, the variables this page draws that the seven-section page (reading.daymaster.*) also draws: derived.reader_progress (reading.daymaster.claims, edge, five, head, run, sign, type). STEM.archetype_name (reading.daymaster.head, type). code.k2.K2_FUNCTIONS (reading.daymaster.five, type). code.archetypeSchema.ELEMENTS (reading.daymaster.five, sign, type). image.dot_sign (reading.daymaster.five, sign). icon.el (reading.daymaster.five, sign). derived.percent_of_chart (reading.daymaster.five)."
     },
     {
-      "id": "reading.dm.run",
-      "name": "Day Master reading: how you are running",
+      "id": "reading.dm.line",
+      "name": "Day Master reading: the Day Master in its own lines, and its edge",
       "area": "reading",
       "kind": "reading",
       "component": "RunSequence",
       "file": "src/components/journey/RunSequence.jsx",
-      "reach": "__journeyGo('run'), Next",
+      "reach": "the seal in the wheel or the name on the catalogue (.v5-iddoor), __journeyGo('run'), Next",
       "tiers": [
         "free",
         "seeker",
@@ -5985,18 +5966,18 @@
         "route": null,
         "screen": "run",
         "reader": "run",
-        "selector": "section.dmr-p3",
+        "selector": "section.dmr-pline",
         "text": null,
         "test": {
           "screen": "run",
           "reader": "^run$",
-          "visible": "section.dmr-p3",
+          "visible": "section.dmr-pline",
           "absent": [
             ".rvl-overlay",
             ".mg-fr"
           ]
         },
-        "how": "journey screen run (the seal in the wheel, __journeyGo('run')), card reader id run, page section.dmr-p3: how you are running"
+        "how": "journey screen run (the seal in the wheel or the name on the catalogue, __journeyGo('run')), card reader id run, page section.dmr-pline: the Day Master in its own lines and how its edge is built, the second page (F12)"
       },
       "fields": [
         {
@@ -6037,7 +6018,362 @@
           "sel": "div.scr2 > div.jstage > button.backrow > span.bl.el-back",
           "flags": [],
           "flag_note": {},
-          "note": "\"YOUR READING · {NAME}\" in capitals (JourneyStage.jsx:1008)."
+          "note": "\"YOUR READING · {NAME}\" in capitals (JourneyStage.jsx:1010)."
+        },
+        {
+          "field": "Element line",
+          "vars": [
+            {
+              "var": "STEM.ladder",
+              "type": "text.reading",
+              "axis": "STEM",
+              "count": 10,
+              "flags": []
+            },
+            {
+              "var": "derived.dm_name",
+              "type": "derived",
+              "axis": "STEM",
+              "count": 10,
+              "flags": [],
+              "when": "when the stem has no element line: the stem, its polarity and element in capitals"
+            }
+          ],
+          "type": "text.reading",
+          "from": "free",
+          "locked_for": [],
+          "singleton": false,
+          "sel": "div.jstage > div.dmr > section.paper.dmr-page.dmr-pline > h2.paper-h2.dmr-elline",
+          "flags": [],
+          "flag_note": {},
+          "note": "The row element_line. Folded from the seven-section Day Master page on the dev link (F12, owner Q13), reading.daymaster.head."
+        },
+        {
+          "field": "Recognition line",
+          "vars": [
+            {
+              "var": "STEM.ladder",
+              "type": "text.reading",
+              "axis": "STEM",
+              "count": 10,
+              "flags": []
+            }
+          ],
+          "type": "text.reading",
+          "from": "free",
+          "locked_for": [],
+          "singleton": false,
+          "sel": "div.jstage > div.dmr > section.paper.dmr-page.dmr-pline > p.paper-p.dmr-recog",
+          "flags": [],
+          "flag_note": {},
+          "note": "The row recognition. Shown only where page 2 does not show it (RunSequence.jsx claimsOnCore). Folded from the seven-section Day Master page on the dev link (F12, owner Q13), reading.daymaster.head."
+        },
+        {
+          "field": "Manifesto",
+          "vars": [
+            {
+              "var": "STEM.manifesto",
+              "type": "text.reading",
+              "axis": "STEM",
+              "count": 10,
+              "flags": []
+            }
+          ],
+          "type": "text.reading",
+          "from": "free",
+          "locked_for": [],
+          "singleton": false,
+          "sel": "div.jstage > div.dmr > section.paper.dmr-page.dmr-pline > p.paper-lead.dmr-mani",
+          "flags": [],
+          "flag_note": {},
+          "note": "Folded from the seven-section Day Master page on the dev link (F12, owner Q13), reading.daymaster.head."
+        },
+        {
+          "field": "Foot line: what a Day Master is",
+          "vars": [
+            {
+              "var": "tpl_ladder · naming_footnote",
+              "type": "text.reading",
+              "axis": "TEMPLATED",
+              "count": 1,
+              "flags": []
+            }
+          ],
+          "type": "text.reading",
+          "from": "free",
+          "locked_for": [],
+          "singleton": false,
+          "sel": "div.jstage > div.dmr > section.paper.dmr-page.dmr-pline > p.paper-p.dmr-foot",
+          "flags": [],
+          "flag_note": {},
+          "note": "One line for every reader. Folded from the seven-section Day Master page on the dev link (F12, owner Q13), reading.daymaster.head."
+        },
+        {
+          "field": "How your edge is built",
+          "vars": [
+            {
+              "var": "STEM.dm_mechanism",
+              "type": "text.reading",
+              "axis": "STEM",
+              "count": 10,
+              "flags": []
+            }
+          ],
+          "type": "text.reading",
+          "from": "free",
+          "locked_for": [],
+          "singleton": false,
+          "sel": "div.jstage > div.dmr > section.paper.dmr-page.dmr-pline > p.paper-p.dmr-edge",
+          "flags": [],
+          "flag_note": {},
+          "note": "DM_READING[stem].edge. Folded from the seven-section Day Master page on the dev link (F12, owner Q13), reading.daymaster.edge. Its painting was not folded."
+        }
+      ],
+      "fixed": {
+        "labels": [
+          "Your Day Master",
+          "How your edge is built",
+          "Tap to go on"
+        ],
+        "icons": [
+          "jny-ico-chev-l",
+          "jny-ico-arrow-r"
+        ],
+        "images": [
+          "ground plate (inline jpeg)"
+        ],
+        "marks": []
+      },
+      "note": "The head card and the edge card of the seven-section Day Master page (reading.daymaster.head, reading.daymaster.edge), folded into this reading on the dev link (F12, owner Q13). The plate, the taichi marks and the edge painting were not folded. Overlap, the variables this page draws that the seven-section page (reading.daymaster.*) also draws: derived.reader_progress (reading.daymaster.claims, edge, five, head, run, sign, type). STEM.archetype_name (reading.daymaster.head, type). STEM.ladder (reading.daymaster.claims, five, head, type). derived.dm_name (reading.daymaster.head). STEM.manifesto (reading.daymaster.head). tpl_ladder · naming_footnote (reading.daymaster.head). STEM.dm_mechanism (reading.daymaster.edge)."
+    },
+    {
+      "id": "reading.dm.nature",
+      "name": "Day Master reading: its nature",
+      "area": "reading",
+      "kind": "reading",
+      "component": "RunSequence",
+      "file": "src/components/journey/RunSequence.jsx",
+      "reach": "the seal in the wheel or the name on the catalogue (.v5-iddoor), __journeyGo('run'), Next",
+      "tiers": [
+        "free",
+        "seeker",
+        "advisor"
+      ],
+      "signal": {
+        "route": null,
+        "screen": "run",
+        "reader": "run",
+        "selector": "section.dmr-pnature",
+        "text": null,
+        "test": {
+          "screen": "run",
+          "reader": "^run$",
+          "visible": "section.dmr-pnature",
+          "absent": [
+            ".rvl-overlay",
+            ".mg-fr"
+          ]
+        },
+        "how": "journey screen run (the seal in the wheel or the name on the catalogue, __journeyGo('run')), card reader id run, page section.dmr-pnature: its nature, the as line, what you might notice and the contrast, the fourth page (F12)"
+      },
+      "fields": [
+        {
+          "field": "Reader progress (page k of n, minutes)",
+          "vars": [
+            {
+              "var": "derived.reader_progress",
+              "type": "derived",
+              "axis": "NONE",
+              "count": 0,
+              "flags": []
+            }
+          ],
+          "type": "derived",
+          "from": "free",
+          "locked_for": [],
+          "singleton": false,
+          "sel": "div.scr2 > div.jstage > div.lf-bar > div.lf-prog",
+          "flags": [],
+          "flag_note": {},
+          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and :142). The page count and the minutes change with the chart and the tier."
+        },
+        {
+          "field": "Back row: Day Master name",
+          "vars": [
+            {
+              "var": "STEM.archetype_name",
+              "type": "text.vocab",
+              "axis": "STEM",
+              "count": 10,
+              "flags": []
+            }
+          ],
+          "type": "text.vocab",
+          "from": "free",
+          "locked_for": [],
+          "singleton": false,
+          "sel": "div.scr2 > div.jstage > button.backrow > span.bl.el-back",
+          "flags": [],
+          "flag_note": {},
+          "note": "\"YOUR READING · {NAME}\" in capitals (JourneyStage.jsx:1010)."
+        },
+        {
+          "field": "As line",
+          "vars": [
+            {
+              "var": "STEM.ladder",
+              "type": "text.reading",
+              "axis": "STEM",
+              "count": 10,
+              "flags": []
+            }
+          ],
+          "type": "text.reading",
+          "from": "free",
+          "locked_for": [],
+          "singleton": false,
+          "sel": "div.jstage > div.dmr > section.paper.dmr-page.dmr-pnature > p.paper-lead.dmr-asline",
+          "flags": [],
+          "flag_note": {},
+          "note": "The row as_line. Folded from the seven-section Day Master page on the dev link (F12, owner Q13), reading.daymaster.claims."
+        },
+        {
+          "field": "You might notice: the lines",
+          "vars": [
+            {
+              "var": "STEM.ladder",
+              "type": "text.reading",
+              "axis": "STEM",
+              "count": 10,
+              "flags": [],
+              "when": "the first line, the row behaviour"
+            },
+            {
+              "var": "STEM.dm_claims",
+              "type": "text.reading",
+              "axis": "STEM",
+              "count": 10,
+              "flags": [],
+              "when": "the second and third lines, the two claims"
+            }
+          ],
+          "type": "text.reading",
+          "from": "free",
+          "locked_for": [],
+          "singleton": false,
+          "sel": "div.jstage > div.dmr > section.paper.dmr-page.dmr-pnature > div.dmr-claims > p.paper-p",
+          "flags": [],
+          "flag_note": {},
+          "note": "The row behaviour, then the claims. Shown only where page 2 does not show them (RunSequence.jsx claimsOnCore). Folded from the seven-section Day Master page on the dev link (F12, owner Q13), reading.daymaster.claims."
+        },
+        {
+          "field": "Contrast line",
+          "vars": [
+            {
+              "var": "STEM.ladder",
+              "type": "text.reading",
+              "axis": "STEM",
+              "count": 10,
+              "flags": []
+            }
+          ],
+          "type": "text.reading",
+          "from": "free",
+          "locked_for": [],
+          "singleton": false,
+          "sel": "div.jstage > div.dmr > section.paper.dmr-page.dmr-pnature > p.paper-p.dmr-contrast",
+          "flags": [],
+          "flag_note": {},
+          "note": "The row contrast. Folded from the seven-section Day Master page on the dev link (F12, owner Q13), reading.daymaster.claims."
+        }
+      ],
+      "fixed": {
+        "labels": [
+          "Your nature",
+          "You might notice",
+          "Tap to go on"
+        ],
+        "icons": [
+          "jny-ico-chev-l",
+          "jny-ico-arrow-r"
+        ],
+        "images": [
+          "ground plate (inline jpeg)"
+        ],
+        "marks": []
+      },
+      "note": "The card Your nature of the seven-section Day Master page (reading.daymaster.claims), folded into this reading on the dev link (F12, owner Q13). The inscription and the baseline nature were already on pages 1 and 2. The nature painting was not folded. Overlap, the variables this page draws that the seven-section page (reading.daymaster.*) also draws: derived.reader_progress (reading.daymaster.claims, edge, five, head, run, sign, type). STEM.archetype_name (reading.daymaster.head, type). STEM.ladder (reading.daymaster.claims, five, head, type). STEM.dm_claims (reading.daymaster.claims)."
+    },
+    {
+      "id": "reading.dm.run",
+      "name": "Day Master reading: how you are running",
+      "area": "reading",
+      "kind": "reading",
+      "component": "RunSequence",
+      "file": "src/components/journey/RunSequence.jsx",
+      "reach": "the seal in the wheel or the name on the catalogue (.v5-iddoor), __journeyGo('run'), Next",
+      "tiers": [
+        "free",
+        "seeker",
+        "advisor"
+      ],
+      "signal": {
+        "route": null,
+        "screen": "run",
+        "reader": "run",
+        "selector": "section.dmr-p3",
+        "text": null,
+        "test": {
+          "screen": "run",
+          "reader": "^run$",
+          "visible": "section.dmr-p3",
+          "absent": [
+            ".rvl-overlay",
+            ".mg-fr"
+          ]
+        },
+        "how": "journey screen run (the seal in the wheel or the name on the catalogue, __journeyGo('run')), card reader id run, page section.dmr-p3: how you are running"
+      },
+      "fields": [
+        {
+          "field": "Reader progress (page k of n, minutes)",
+          "vars": [
+            {
+              "var": "derived.reader_progress",
+              "type": "derived",
+              "axis": "NONE",
+              "count": 0,
+              "flags": []
+            }
+          ],
+          "type": "derived",
+          "from": "free",
+          "locked_for": [],
+          "singleton": false,
+          "sel": "div.scr2 > div.jstage > div.lf-bar > div.lf-prog",
+          "flags": [],
+          "flag_note": {},
+          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and :142). The page count and the minutes change with the chart and the tier."
+        },
+        {
+          "field": "Back row: Day Master name",
+          "vars": [
+            {
+              "var": "STEM.archetype_name",
+              "type": "text.vocab",
+              "axis": "STEM",
+              "count": 10,
+              "flags": []
+            }
+          ],
+          "type": "text.vocab",
+          "from": "free",
+          "locked_for": [],
+          "singleton": false,
+          "sel": "div.scr2 > div.jstage > button.backrow > span.bl.el-back",
+          "flags": [],
+          "flag_note": {},
+          "note": "\"YOUR READING · {NAME}\" in capitals (JourneyStage.jsx:1010)."
         },
         {
           "field": "Condition pill: name",
@@ -6184,7 +6520,7 @@
           "sel": "span.dmr-iotop > span.fnm-row > span.fnm.fnm-inline > svg",
           "flags": [],
           "flag_note": {},
-          "note": "×5 in all, FnMark inline (RunSequence.jsx:165)."
+          "note": "×5 in all, FnMark inline (RunSequence.jsx:220)."
         },
         {
           "field": "Gauge: function names of each side",
@@ -6503,16 +6839,16 @@
           "Brush level track"
         ]
       },
-      "note": "Two Day Master readings are live at once. This page belongs to the one behind the seal in the wheel (RunSequence.jsx). The other, reading.daymaster.*, opens behind the name on the catalogue (DayMasterPage). Overlap, the variables this page draws that the other reading also draws: STEM.archetype_name (reading.daymaster.head, type). icon.ic-condition (reading.daymaster.five). derived.percent_of_chart (reading.daymaster.five). code.k2.K2_FUNCTIONS (reading.daymaster.five, type). code.archetypeSchema.ELEMENTS (reading.daymaster.five, sign, type)."
+      "note": "This page belongs to the guided Day Master reading, behind the seal in the wheel and, on the dev link, behind the name on the catalogue too (F12, owner Q13). Overlap, the variables this page draws that the seven-section page (reading.daymaster.*) also draws: derived.reader_progress (reading.daymaster.claims, edge, five, head, run, sign, type). STEM.archetype_name (reading.daymaster.head, type). icon.ic-condition (reading.daymaster.five). derived.percent_of_chart (reading.daymaster.five). code.k2.K2_FUNCTIONS (reading.daymaster.five, type). code.archetypeSchema.ELEMENTS (reading.daymaster.five, sign, type)."
     },
     {
-      "id": "reading.dm.who",
-      "name": "Day Master reading (How am I running?): your Day Master",
+      "id": "reading.dm.type",
+      "name": "Day Master reading: your type, the step to start with and the circle",
       "area": "reading",
       "kind": "reading",
       "component": "RunSequence",
       "file": "src/components/journey/RunSequence.jsx",
-      "reach": "__journeyGo('run'), page 1",
+      "reach": "the seal in the wheel or the name on the catalogue (.v5-iddoor), __journeyGo('run'), Next",
       "tiers": [
         "free",
         "seeker",
@@ -6522,18 +6858,18 @@
         "route": null,
         "screen": "run",
         "reader": "run",
-        "selector": "section.dmr-p1",
+        "selector": "section.dmr-ptype",
         "text": null,
         "test": {
           "screen": "run",
           "reader": "^run$",
-          "visible": "section.dmr-p1",
+          "visible": "section.dmr-ptype",
           "absent": [
             ".rvl-overlay",
             ".mg-fr"
           ]
         },
-        "how": "journey screen run (the seal in the wheel, __journeyGo('run')), card reader id run, page section.dmr-p1: what the Day Master is"
+        "how": "journey screen run (the seal in the wheel or the name on the catalogue, __journeyGo('run')), card reader id run, page section.dmr-ptype: the type, the need, the step and the circle, the last page (F12)"
       },
       "fields": [
         {
@@ -6574,7 +6910,477 @@
           "sel": "div.scr2 > div.jstage > button.backrow > span.bl.el-back",
           "flags": [],
           "flag_note": {},
-          "note": "\"YOUR READING · {NAME}\" in capitals (JourneyStage.jsx:1008)."
+          "note": "\"YOUR READING · {NAME}\" in capitals (JourneyStage.jsx:1010)."
+        },
+        {
+          "field": "Page ground: stage painting",
+          "vars": [
+            {
+              "var": "image.dm_stage",
+              "type": "image",
+              "axis": "STEM",
+              "count": 10,
+              "flags": []
+            }
+          ],
+          "type": "image",
+          "from": "free",
+          "locked_for": [],
+          "singleton": true,
+          "sel": "div.jstage > div.dmr > section.paper.dmr-page.dmr-ptype > img.dmr-ground",
+          "flags": [],
+          "flag_note": {},
+          "note": "dmStage(stem), laid faint under the foot as on page 4. Folded from the seven-section Day Master page on the dev link (F12, owner Q13), reading.daymaster.type."
+        },
+        {
+          "field": "Type label",
+          "vars": [
+            {
+              "var": "tpl_type · name",
+              "type": "text.template",
+              "axis": "TEMPLATED",
+              "count": 1,
+              "flags": []
+            },
+            {
+              "var": "STEM.archetype_name",
+              "type": "text.vocab",
+              "axis": "STEM",
+              "count": 10,
+              "flags": [],
+              "when": "fills {Archetype}"
+            },
+            {
+              "var": "code.k2.K2_FUNCTIONS",
+              "type": "text.vocab",
+              "axis": "FAMILY",
+              "count": 5,
+              "flags": [
+                "NOT_IN_STATION"
+              ],
+              "when": "fills {Fn}"
+            }
+          ],
+          "type": "text.template",
+          "from": "free",
+          "locked_for": [],
+          "singleton": true,
+          "sel": "div.jstage > div.dmr > section.paper.dmr-page.dmr-ptype > span.paper-ey.dmr-typey",
+          "flags": [
+            "NOT_IN_STATION"
+          ],
+          "flag_note": {
+            "NOT_IN_STATION": "code.k2.K2_FUNCTIONS: the text is held in code."
+          },
+          "note": "After the fixed words \"Your type ·\". Folded from the seven-section Day Master page on the dev link (F12, owner Q13), reading.daymaster.type."
+        },
+        {
+          "field": "Mode line",
+          "vars": [
+            {
+              "var": "tpl_ladder · mode_plain",
+              "type": "text.vocab",
+              "axis": "FAMILY",
+              "count": 5,
+              "flags": []
+            }
+          ],
+          "type": "text.vocab",
+          "from": "free",
+          "locked_for": [],
+          "singleton": false,
+          "sel": "div.jstage > div.dmr > section.paper.dmr-page.dmr-ptype > h2.paper-h2.dmr-mode",
+          "flags": [],
+          "flag_note": {},
+          "note": "Folded from the seven-section Day Master page on the dev link (F12, owner Q13), reading.daymaster.type."
+        },
+        {
+          "field": "Need line",
+          "vars": [
+            {
+              "var": "tpl_ladder · need_pattern",
+              "type": "text.template",
+              "axis": "TEMPLATED",
+              "count": 1,
+              "flags": []
+            },
+            {
+              "var": "code.k2.K2_FUNCTIONS",
+              "type": "text.vocab",
+              "axis": "FAMILY",
+              "count": 5,
+              "flags": [
+                "NOT_IN_STATION"
+              ],
+              "when": "fills {Mode}"
+            },
+            {
+              "var": "code.archetypeSchema.ELEMENTS",
+              "type": "text.vocab",
+              "axis": "ELEMENT",
+              "count": 5,
+              "flags": [
+                "NOT_IN_STATION"
+              ],
+              "when": "fills {El}"
+            },
+            {
+              "var": "tpl_ladder · need_phrase",
+              "type": "text.vocab",
+              "axis": "FAMILY",
+              "count": 5,
+              "flags": [],
+              "when": "fills {phrase}"
+            },
+            {
+              "var": "STEM.ladder",
+              "type": "text.reading",
+              "axis": "STEM",
+              "count": 10,
+              "flags": [],
+              "when": "fills {phrase} where the stem has its own row"
+            }
+          ],
+          "type": "text.template",
+          "from": "free",
+          "locked_for": [],
+          "singleton": false,
+          "sel": "div.jstage > div.dmr > section.paper.dmr-page.dmr-ptype > p.paper-p.dmr-need",
+          "flags": [
+            "NOT_IN_STATION"
+          ],
+          "flag_note": {
+            "NOT_IN_STATION": "code.k2.K2_FUNCTIONS: the text is held in code. code.archetypeSchema.ELEMENTS: the text is held in code."
+          },
+          "note": "Not drawn on a Balanced chart. Folded from the seven-section Day Master page on the dev link (F12, owner Q13), reading.daymaster.type."
+        },
+        {
+          "field": "Type line (a Balanced chart)",
+          "vars": [
+            {
+              "var": "tpl_type · pattern",
+              "type": "text.template",
+              "axis": "TEMPLATED",
+              "count": 1,
+              "flags": []
+            },
+            {
+              "var": "code.k2.K2_FUNCTIONS",
+              "type": "text.vocab",
+              "axis": "FAMILY",
+              "count": 5,
+              "flags": [
+                "NOT_IN_STATION"
+              ],
+              "when": "fills {Fn}"
+            },
+            {
+              "var": "tpl_type · mode",
+              "type": "text.vocab",
+              "axis": "FAMILY",
+              "count": 5,
+              "flags": [],
+              "when": "fills {mode}"
+            },
+            {
+              "var": "tpl_type · needs",
+              "type": "text.template",
+              "axis": "NEED_STATE",
+              "count": 7,
+              "flags": [
+                "SPECIAL_FAMILY"
+              ],
+              "when": "fills {needs}, the form balanced"
+            }
+          ],
+          "type": "text.template",
+          "from": "free",
+          "locked_for": [],
+          "singleton": false,
+          "sel": "div.jstage > div.dmr > section.paper.dmr-page.dmr-ptype > p.ty-line.dmp-tline",
+          "flags": [
+            "SPECIAL_FAMILY",
+            "NOT_IN_STATION"
+          ],
+          "flag_note": {
+            "SPECIAL_FAMILY": "NEED_STATE: A computed state (ruling 23).",
+            "NOT_IN_STATION": "code.k2.K2_FUNCTIONS: the text is held in code."
+          },
+          "note": "Drawn in place of the need line, the step and the circle when the chart has no need. Folded from the seven-section Day Master page on the dev link (F12, owner Q13), reading.daymaster.type."
+        },
+        {
+          "field": "Start here: the step",
+          "vars": [
+            {
+              "var": "tpl_ladder · try",
+              "type": "text.reading",
+              "axis": "FAMILY_POLE",
+              "count": 15,
+              "flags": [],
+              "when": "the step to grow the function of the needed energy"
+            },
+            {
+              "var": "tpl_ladder · try_bridged",
+              "type": "text.reading",
+              "axis": "FAMILY_BRIDGE",
+              "count": 10,
+              "flags": [
+                "SPECIAL_FAMILY"
+              ],
+              "when": "when the needed energy is already abundant or dominant"
+            },
+            {
+              "var": "tpl_ladder · bridge",
+              "type": "text.reading",
+              "axis": "BRIDGE",
+              "count": 2,
+              "flags": [
+                "SPECIAL_FAMILY"
+              ],
+              "when": "the bridging line before a bridged step"
+            }
+          ],
+          "type": "text.reading",
+          "from": "free",
+          "locked_for": [],
+          "singleton": false,
+          "sel": "div.jstage > div.dmr > section.paper.dmr-page.dmr-ptype > p.paper-p.dmr-step",
+          "flags": [
+            "SPECIAL_FAMILY"
+          ],
+          "flag_note": {
+            "SPECIAL_FAMILY": "FAMILY_BRIDGE: One of its parts is a computed case (BRIDGE). BRIDGE: A computed case (ruling 23)."
+          },
+          "note": "After the pill \"Start here\". Not drawn on a Balanced chart. Folded from the seven-section Day Master page on the dev link (F12, owner Q13), reading.daymaster.type."
+        },
+        {
+          "field": "Circle: plates of the Day Masters who carry the needed energy",
+          "vars": [
+            {
+              "var": "image.stem_medallion",
+              "type": "image",
+              "axis": "STEM",
+              "count": 10,
+              "flags": []
+            },
+            {
+              "var": "derived.circle_seat",
+              "type": "derived",
+              "axis": "NONE",
+              "count": 0,
+              "flags": [],
+              "when": "which stems stand in the circle: Fuel, Bond, Mirror"
+            }
+          ],
+          "type": "image",
+          "from": "free",
+          "locked_for": [],
+          "singleton": false,
+          "sel": "div.jstage > div.dmr > section.paper.dmr-page.dmr-ptype > p.paper-p.dmp-circ > span.dmp-cp > img~16/400",
+          "flags": [],
+          "flag_note": {},
+          "note": "Two plates. Not drawn on a Balanced chart. Folded from the seven-section Day Master page on the dev link (F12, owner Q13), reading.daymaster.type."
+        },
+        {
+          "field": "Circle line",
+          "vars": [
+            {
+              "var": "tpl_type · circle",
+              "type": "text.template",
+              "axis": "TEMPLATED",
+              "count": 1,
+              "flags": []
+            },
+            {
+              "var": "STEM.archetype_name",
+              "type": "text.vocab",
+              "axis": "STEM",
+              "count": 10,
+              "flags": [],
+              "when": "fills {Fuel} in the plural"
+            },
+            {
+              "var": "code.archetypeSchema.ELEMENTS",
+              "type": "text.vocab",
+              "axis": "ELEMENT",
+              "count": 5,
+              "flags": [
+                "NOT_IN_STATION"
+              ],
+              "when": "fills {El}"
+            },
+            {
+              "var": "tpl_ladder · circle_close",
+              "type": "text.reading",
+              "axis": "TEMPLATED",
+              "count": 1,
+              "flags": [],
+              "when": "the closing question"
+            }
+          ],
+          "type": "text.template",
+          "from": "free",
+          "locked_for": [],
+          "singleton": false,
+          "sel": "div.jstage > div.dmr > section.paper.dmr-page.dmr-ptype > p.paper-p.dmp-circ > span~16/400",
+          "flags": [
+            "NOT_IN_STATION"
+          ],
+          "flag_note": {
+            "NOT_IN_STATION": "code.archetypeSchema.ELEMENTS: the text is held in code."
+          },
+          "note": "The form head. Not drawn on a Balanced chart. Folded from the seven-section Day Master page on the dev link (F12, owner Q13), reading.daymaster.type."
+        },
+        {
+          "field": "Door: who completes your chart",
+          "vars": [
+            {
+              "var": "tpl_type · circle",
+              "type": "text.template",
+              "axis": "TEMPLATED",
+              "count": 1,
+              "flags": []
+            }
+          ],
+          "type": "text.template",
+          "from": "free",
+          "locked_for": [],
+          "singleton": false,
+          "sel": "div.jstage > div.dmr > section.paper.dmr-page.dmr-ptype > div.dmr-you > button.mg-link",
+          "flags": [],
+          "flag_note": {},
+          "note": "The form cta. One line for every reader. Folded from the seven-section Day Master page on the dev link (F12, owner Q13), reading.daymaster.type."
+        },
+        {
+          "field": "Next card: claim of the Domains reading",
+          "vars": [
+            {
+              "var": "code.DomainsViews.claim",
+              "type": "text.template",
+              "axis": "TEMPLATED",
+              "count": 1,
+              "flags": [
+                "NOT_IN_STATION"
+              ]
+            },
+            {
+              "var": "code.positions.DOMAIN_TAXONOMY",
+              "type": "text.vocab",
+              "axis": "DOMAIN",
+              "count": 8,
+              "flags": [
+                "NOT_IN_STATION"
+              ],
+              "when": "fills the one or two parts of life"
+            }
+          ],
+          "type": "text.template",
+          "from": "free",
+          "locked_for": [],
+          "singleton": false,
+          "sel": "div.jstage > button.lf-next > span.lf-ntx > b~18/500",
+          "flags": [
+            "NOT_IN_STATION"
+          ],
+          "flag_note": {
+            "NOT_IN_STATION": "code.DomainsViews.claim: the text is held in code. code.positions.DOMAIN_TAXONOMY: the text is held in code."
+          },
+          "note": "v5Next.domains (JourneyStage.jsx:596). Drawn at the end of the last page, which is this one since F12."
+        }
+      ],
+      "fixed": {
+        "labels": [
+          "Your type ·",
+          "Start here",
+          "Replay your first reading",
+          "Tap to go on",
+          "The end of this section",
+          "Next · Your domains",
+          "YOUR READING ·"
+        ],
+        "icons": [
+          "jny-ico-chev-l",
+          "jny-ar-up",
+          "jny-ico-arrow-r"
+        ],
+        "images": [
+          "ground plate (inline jpeg)",
+          "/concept-arts/library/g_hero_3.png"
+        ],
+        "marks": []
+      },
+      "note": "The card Your type of the seven-section Day Master page (reading.daymaster.type), folded into this reading on the dev link as its last page (F12, owner Q13), with its two doors. Overlap, the variables this page draws that the seven-section page (reading.daymaster.*) also draws: derived.reader_progress (reading.daymaster.claims, edge, five, head, run, sign, type). STEM.archetype_name (reading.daymaster.head, type). image.dm_stage (reading.daymaster.claims, edge, five, head, run, sign, type). tpl_type · name (reading.daymaster.type). code.k2.K2_FUNCTIONS (reading.daymaster.five, type). tpl_ladder · mode_plain (reading.daymaster.type). tpl_ladder · need_pattern (reading.daymaster.type). code.archetypeSchema.ELEMENTS (reading.daymaster.five, sign, type). tpl_ladder · need_phrase (reading.daymaster.type). STEM.ladder (reading.daymaster.claims, five, head, type). tpl_type · pattern (reading.daymaster.type). tpl_type · mode (reading.daymaster.type). tpl_type · needs (reading.daymaster.type). tpl_ladder · try (reading.daymaster.five, type). tpl_ladder · try_bridged (reading.daymaster.five, type). tpl_ladder · bridge (reading.daymaster.five, type). image.stem_medallion (reading.daymaster.head, type). derived.circle_seat (reading.daymaster.type). tpl_type · circle (reading.daymaster.type). tpl_ladder · circle_close (reading.daymaster.type)."
+    },
+    {
+      "id": "reading.dm.who",
+      "name": "Day Master reading (How am I running?): your Day Master",
+      "area": "reading",
+      "kind": "reading",
+      "component": "RunSequence",
+      "file": "src/components/journey/RunSequence.jsx",
+      "reach": "the seal in the wheel or the name on the catalogue (.v5-iddoor), __journeyGo('run'), page 1",
+      "tiers": [
+        "free",
+        "seeker",
+        "advisor"
+      ],
+      "signal": {
+        "route": null,
+        "screen": "run",
+        "reader": "run",
+        "selector": "section.dmr-p1",
+        "text": null,
+        "test": {
+          "screen": "run",
+          "reader": "^run$",
+          "visible": "section.dmr-p1",
+          "absent": [
+            ".rvl-overlay",
+            ".mg-fr"
+          ]
+        },
+        "how": "journey screen run (the seal in the wheel or the name on the catalogue, __journeyGo('run')), card reader id run, page section.dmr-p1: what the Day Master is"
+      },
+      "fields": [
+        {
+          "field": "Reader progress (page k of n, minutes)",
+          "vars": [
+            {
+              "var": "derived.reader_progress",
+              "type": "derived",
+              "axis": "NONE",
+              "count": 0,
+              "flags": []
+            }
+          ],
+          "type": "derived",
+          "from": "free",
+          "locked_for": [],
+          "singleton": false,
+          "sel": "div.scr2 > div.jstage > div.lf-bar > div.lf-prog",
+          "flags": [],
+          "flag_note": {},
+          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and :142). The page count and the minutes change with the chart and the tier."
+        },
+        {
+          "field": "Back row: Day Master name",
+          "vars": [
+            {
+              "var": "STEM.archetype_name",
+              "type": "text.vocab",
+              "axis": "STEM",
+              "count": 10,
+              "flags": []
+            }
+          ],
+          "type": "text.vocab",
+          "from": "free",
+          "locked_for": [],
+          "singleton": false,
+          "sel": "div.scr2 > div.jstage > button.backrow > span.bl.el-back",
+          "flags": [],
+          "flag_note": {},
+          "note": "\"YOUR READING · {NAME}\" in capitals (JourneyStage.jsx:1010)."
         },
         {
           "field": "Day Master painting",
@@ -6594,7 +7400,7 @@
           "sel": "div.dmr > section.paper.dmr-page > div.dmr-open > img.paper-art",
           "flags": [],
           "flag_note": {},
-          "note": "The first of the three paintings (RunSequence.jsx:127)."
+          "note": "The first of the three paintings (RunSequence.jsx:154)."
         },
         {
           "field": "Day Master name",
@@ -6634,7 +7440,7 @@
           "sel": "section.paper.dmr-page > div.dmr-open > div.dmr-name > i.dmr-han",
           "flags": [],
           "flag_note": {},
-          "note": "\"乙 Yin Wood\" built in JSX (RunSequence.jsx:131)."
+          "note": "\"乙 Yin Wood\" built in JSX (RunSequence.jsx:158)."
         },
         {
           "field": "Three keywords",
@@ -6711,7 +7517,7 @@
         ],
         "marks": []
       },
-      "note": "Two Day Master readings are live at once. This page belongs to the one behind the seal in the wheel (RunSequence.jsx). The other, reading.daymaster.*, opens behind the name on the catalogue (DayMasterPage). Overlap, the variables this page draws that the other reading also draws: STEM.archetype_name (reading.daymaster.head, type). image.dm_painting (reading.daymaster.claims, edge, sign). derived.dm_name (reading.daymaster.head). STEM.dm_overview (reading.daymaster.sign). STEM.inscription (reading.daymaster.claims)."
+      "note": "This page belongs to the guided Day Master reading, behind the seal in the wheel and, on the dev link, behind the name on the catalogue too (F12, owner Q13). Overlap, the variables this page draws that the seven-section page (reading.daymaster.*) also draws: derived.reader_progress (reading.daymaster.claims, edge, five, head, run, sign, type). STEM.archetype_name (reading.daymaster.head, type). image.dm_painting (reading.daymaster.claims, edge, sign). derived.dm_name (reading.daymaster.head). STEM.dm_overview (reading.daymaster.sign). STEM.inscription (reading.daymaster.claims)."
     },
     {
       "id": "reading.energy",
@@ -9777,7 +10583,7 @@
           "sel": "div.share-card > div.scin > div.sn-top > div.sn-name",
           "flags": [],
           "flag_note": {},
-          "note": "\"You are {name}.\" written in JSX (JourneyStage.jsx:1814)."
+          "note": "\"You are {name}.\" written in JSX (JourneyStage.jsx:1819)."
         },
         {
           "field": "Card: condition pill, name",
@@ -9837,7 +10643,7 @@
           "sel": "div.sn-grid > span.sn-cell > span.sn-well > span.v5-dot",
           "flags": [],
           "flag_note": {},
-          "note": "×5, in the order release then grow. Each dot is sized by its share (JourneyStage.jsx:1851)."
+          "note": "×5, in the order release then grow. Each dot is sized by its share (JourneyStage.jsx:1856)."
         },
         {
           "field": "Five energies: element mark on the dot",
@@ -10733,7 +11539,7 @@
           "sel": "div.wp-sheet.t-{tone} > div.wp-band > span.wp-wm > svg",
           "flags": [],
           "flag_note": {},
-          "note": "JourneyStage.jsx:1767."
+          "note": "JourneyStage.jsx:1772."
         },
         {
           "field": "Chip: the condition word",
@@ -10916,7 +11722,7 @@
           "sel": "div.dpp.dpp-blueprint > div.paper.dpp-page.dpp-open > div.dpp-arthead > img.paper-art",
           "flags": [],
           "flag_note": {},
-          "note": "The first of the Day Master's three paintings: dmArt(dmStem, 1), JourneyStage.jsx:1649, drawn by PaperArt (DepthViews.jsx:47)."
+          "note": "The first of the Day Master's three paintings: dmArt(dmStem, 1), JourneyStage.jsx:1654, drawn by PaperArt (DepthViews.jsx:47)."
         },
         {
           "field": "Reader progress (page k of n, minutes)",
@@ -11945,7 +12751,7 @@
           "sel": "div.fit-b > div.bpf-se > span.bpf-seside > span.v5-dot.bpf-dot",
           "flags": [],
           "flag_note": {},
-          "note": "SeekEase (BlueprintFigures.jsx:157): the energies the chart grows under \"Grow\" and the ones it releases under \"Release\", as ink dots. From m.seek and m.skip (JourneyStage.jsx:1649)."
+          "note": "SeekEase (BlueprintFigures.jsx:157): the energies the chart grows under \"Grow\" and the ones it releases under \"Release\", as ink dots. From m.seek and m.skip (JourneyStage.jsx:1654)."
         }
       ],
       "fixed": {
@@ -17054,7 +17860,7 @@
           "flag_note": {
             "NOT_IN_STATION": "code.DepthViews.domain_frames: the text is held in code. code.positions.DOMAIN_TAXONOMY: the text is held in code."
           },
-          "note": "\"YOUR DOMAINS · {DOMAIN}\" in capitals (JourneyStage.jsx:1612). Opened from an energy page, the row starts with that energy's name."
+          "note": "\"YOUR DOMAINS · {DOMAIN}\" in capitals (JourneyStage.jsx:1617). Opened from an energy page, the row starts with that energy's name."
         },
         {
           "field": "Reader progress (page k of n, minutes)",
@@ -17268,7 +18074,7 @@
           "flag_note": {
             "NOT_IN_STATION": "code.DepthViews.domain_frames: the text is held in code. code.positions.DOMAIN_TAXONOMY: the text is held in code."
           },
-          "note": "\"YOUR DOMAINS · {DOMAIN}\" in capitals (JourneyStage.jsx:1612). Opened from an energy page, the row starts with that energy's name."
+          "note": "\"YOUR DOMAINS · {DOMAIN}\" in capitals (JourneyStage.jsx:1617). Opened from an energy page, the row starts with that energy's name."
         },
         {
           "field": "Reader progress (page k of n, minutes)",
@@ -17728,7 +18534,7 @@
           "flag_note": {
             "NOT_IN_STATION": "code.DepthViews.domain_frames: the text is held in code. code.positions.DOMAIN_TAXONOMY: the text is held in code."
           },
-          "note": "\"YOUR DOMAINS · {DOMAIN}\" in capitals (JourneyStage.jsx:1612). Opened from an energy page, the row starts with that energy's name."
+          "note": "\"YOUR DOMAINS · {DOMAIN}\" in capitals (JourneyStage.jsx:1617). Opened from an energy page, the row starts with that energy's name."
         },
         {
           "field": "Reader progress (page k of n, minutes)",
@@ -18137,7 +18943,7 @@
           "flag_note": {
             "NOT_IN_STATION": "code.DepthViews.domain_frames: the text is held in code. code.positions.DOMAIN_TAXONOMY: the text is held in code."
           },
-          "note": "\"YOUR DOMAINS · {DOMAIN}\" in capitals (JourneyStage.jsx:1612). Opened from an energy page, the row starts with that energy's name."
+          "note": "\"YOUR DOMAINS · {DOMAIN}\" in capitals (JourneyStage.jsx:1617). Opened from an energy page, the row starts with that energy's name."
         },
         {
           "field": "Reader progress (page k of n, minutes)",
@@ -18593,7 +19399,7 @@
           "flag_note": {
             "NOT_IN_STATION": "code.DepthViews.domain_frames: the text is held in code. code.positions.DOMAIN_TAXONOMY: the text is held in code."
           },
-          "note": "\"YOUR DOMAINS · {DOMAIN}\" in capitals (JourneyStage.jsx:1612). Opened from an energy page, the row starts with that energy's name."
+          "note": "\"YOUR DOMAINS · {DOMAIN}\" in capitals (JourneyStage.jsx:1617). Opened from an energy page, the row starts with that energy's name."
         },
         {
           "field": "Reader progress (page k of n, minutes)",
@@ -19028,7 +19834,7 @@
           "flag_note": {
             "NOT_IN_STATION": "code.DepthViews.domain_frames: the text is held in code. code.positions.DOMAIN_TAXONOMY: the text is held in code."
           },
-          "note": "\"YOUR DOMAINS · {DOMAIN}\" in capitals (JourneyStage.jsx:1612). Opened from an energy page, the row starts with that energy's name."
+          "note": "\"YOUR DOMAINS · {DOMAIN}\" in capitals (JourneyStage.jsx:1617). Opened from an energy page, the row starts with that energy's name."
         },
         {
           "field": "Reader progress (page k of n, minutes)",

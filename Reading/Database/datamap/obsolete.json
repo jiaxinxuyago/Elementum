@@ -248,7 +248,7 @@
       "lives_in": "GOD/*.json · candidates.domains",
       "status": "old_design_only",
       "retired": null,
-      "why": "Drawn only where the design switch is off. To be deleted on release (ruling 11). settled from the code: vocabulary of the older seats list (Savings, Steady love, Self-reliance): its one reader is journeyData.js:768 for JourneyStage.jsx:1585, which has no door with the switch on (QA2 B5)",
+      "why": "Drawn only where the design switch is off. To be deleted on release (ruling 11). settled from the code: vocabulary of the older seats list (Savings, Steady love, Self-reliance): its one reader is journeyData.js:768 for JourneyStage.jsx:1590, which has no door with the switch on (QA2 B5)",
       "replaced_by": null,
       "flags": [
         "NO_DOOR"
@@ -272,7 +272,7 @@
       "lives_in": "GOD/*.json · candidates.definition_line",
       "status": "old_design_only",
       "retired": null,
-      "why": "Drawn only where the design switch is off. To be deleted on release (ruling 11). settled from the code: its two readers are off the new design: journey/DomainsViews.jsx:190 sits in DomainPage, rendered only when DOMAINS_V2 is true (JourneyStage.jsx:120 sets it false), and journeyData.js:765 feeds the older seats list (JourneyStage.jsx:1581). The one string a walk matched is a run a decade line also holds (QA2 B5)",
+      "why": "Drawn only where the design switch is off. To be deleted on release (ruling 11). settled from the code: its two readers are off the new design: journey/DomainsViews.jsx:190 sits in DomainPage, rendered only when DOMAINS_V2 is true (JourneyStage.jsx:120 sets it false), and journeyData.js:765 feeds the older seats list (JourneyStage.jsx:1586). The one string a walk matched is a run a decade line also holds (QA2 B5)",
       "replaced_by": null,
       "flags": [
         "NO_DOOR"
@@ -458,7 +458,7 @@
       "lives_in": "POSITION/*.json · candidates.defline",
       "status": "written_no_page",
       "retired": null,
-      "why": "Ruling 1: a seat field. The content is written and the new energy page has no door to the seats list. Written, and no page of the new design draws it (ruling 11). settled from the code: static: its readers are JourneyStage.jsx:1138 and :1549, the older energy page and its seats list, which have no door with the switch on (the new energy page has two tiles, EP1)",
+      "why": "Ruling 1: a seat field. The content is written and the new energy page has no door to the seats list. Written, and no page of the new design draws it (ruling 11). settled from the code: static: its readers are JourneyStage.jsx:1143 and :1554, the older energy page and its seats list, which have no door with the switch on (the new energy page has two tiles, EP1)",
       "replaced_by": null,
       "flags": [
         "NO_DOOR"
@@ -498,7 +498,7 @@
       "lives_in": "POSITION/*.json · candidates.teaser",
       "status": "written_no_page",
       "retired": null,
-      "why": "Ruling 1: a seat field. The content is written and the new energy page has no door to the seats list. Written, and no page of the new design draws it (ruling 11). settled from the code: static: its reader is JourneyStage.jsx:1138, the older energy page, which has no door with the switch on. A walk matched 1 of 70 strings, which reads as a chance match",
+      "why": "Ruling 1: a seat field. The content is written and the new energy page has no door to the seats list. Written, and no page of the new design draws it (ruling 11). settled from the code: static: its reader is JourneyStage.jsx:1143, the older energy page, which has no door with the switch on. A walk matched 1 of 70 strings, which reads as a chance match",
       "replaced_by": null,
       "flags": [
         "NO_DOOR"
@@ -1183,7 +1183,7 @@
       "lives_in": "TEMPLATED/tpl_share_coreline.json · candidates.pattern",
       "status": "written_no_page",
       "retired": null,
-      "why": "Ruling 21: the share card line is drawn nowhere. JourneyStage.jsx:1888 sits in the branch taken when SC_LIVE is false, and liveFlags.js sets it true.",
+      "why": "Ruling 21: the share card line is drawn nowhere. JourneyStage.jsx:1893 sits in the branch taken when SC_LIVE is false, and liveFlags.js sets it true.",
       "replaced_by": null,
       "flags": [
         "NO_DOOR"
@@ -4916,7 +4916,7 @@
       "lives_in": "Elementum_App/public/concept-arts/personas/{god}.png",
       "status": "image_unused",
       "retired": null,
-      "why": "static: PERSONA_ART is drawn where EJ_LIVE and not DP2 (JourneyStage.jsx:1478). 0 of 10 files exist. ASR-2 A: the persona seal slot is hidden.",
+      "why": "static: PERSONA_ART is drawn where EJ_LIVE and not DP2 (JourneyStage.jsx:1483). 0 of 10 files exist. ASR-2 A: the persona seal slot is hidden.",
       "replaced_by": null,
       "flags": [],
       "lives_in_exists": false
@@ -4977,7 +4977,7 @@
       "lives_in": "CONDITION/{channel,refill}.json · candidates.defline",
       "status": "written_no_page",
       "retired": "2026-12-04 (the merge of the map)",
-      "why": "Written, and no code reads it. journeyData.js:128 DEFLINE holds the Channel and Refill lines, and its only readers (journeyData.js:273, JourneyStage.jsx:842) look up a condition, never a remedy. The base named the wordsheet as its reader. That page draws CONDITION.defline with CONDITION.appr_tail.",
+      "why": "Written, and no code reads it. journeyData.js:128 DEFLINE holds the Channel and Refill lines, and its only readers (journeyData.js:273, JourneyStage.jsx:844) look up a condition, never a remedy. The base named the wordsheet as its reader. That page draws CONDITION.defline with CONDITION.appr_tail.",
       "replaced_by": null,
       "flags": [
         "NO_DOOR"
@@ -5011,7 +5011,7 @@
       "lives_in": "GOD/*.json · candidates.keyword",
       "status": "written_no_page",
       "retired": "2026-12-04 (the merge of the map)",
-      "why": "Written, and no page of the new design draws it (rulings 1 and 11). Its only reader is the block WHO RUNS IT of the older domains section of an energy (components/journey/JourneyStage.jsx:1573 to 1576, the journey screen elsec with the part dom), which is the obsolete page legacy.energy.domains: no door of the new design opens it. The base had it as read with no reader named.",
+      "why": "Written, and no page of the new design draws it (rulings 1 and 11). Its only reader is the block WHO RUNS IT of the older domains section of an energy (components/journey/JourneyStage.jsx:1578 to 1581, the journey screen elsec with the part dom), which is the obsolete page legacy.energy.domains: no door of the new design opens it. The base had it as read with no reader named.",
       "replaced_by": null,
       "flags": [
         "NO_DOOR"
@@ -5092,7 +5092,7 @@
       "lives_in": "src/components/journey/JourneyStage.jsx (the block elSec === 'dom', near line 1461) and EnergyJourney.jsx DomainMap and DomainTiles. Station: POSITION/*.json and GOD/*.json",
       "status": "old_design_only",
       "retired": null,
-      "why": "The domains section of an energy (the journey screen elsec with the part dom) is still drawn by the journey stage, and no door of the new design opens it: the new energy page is two tiles (EP1) and its doors lead to the parts mech and fn only (JourneyStage.jsx:1048 to 1050. The door openSec('dom') at line 1067 and line 1129 sits in the branch the switch turns off). The dev hook __journeyGo('elsec', el, 'dom') alone reaches it.",
+      "why": "The domains section of an energy (the journey screen elsec with the part dom) is still drawn by the journey stage, and no door of the new design opens it: the new energy page is two tiles (EP1) and its doors lead to the parts mech and fn only (JourneyStage.jsx:1053 to 1055. The door openSec('dom') at line 1067 and line 1129 sits in the branch the switch turns off). The dev hook __journeyGo('elsec', el, 'dom') alone reaches it.",
       "replaced_by": "guidance.domain.* (the Domains reading in Guidance) and reading.energy.fn.where (the three doors of an energy to grow)",
       "flags": [
         "NO_DOOR"

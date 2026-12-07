@@ -30,6 +30,7 @@ Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 - `reading.catalogue`: Circle tile: plates - derived.circle_seat - no axis (derived, from free). When: which stems stand in the circle: Fuel, Bond, Mirror
 - `reading.catalogue`: Circle tile: names under the plates - derived.circle_seat - no axis (derived, from free). When: which stems stand in the circle: Fuel, Bond, Mirror
 - `reading.daymaster.type`: Circle: plates of the Day Masters who carry the needed energy - derived.circle_seat - no axis (derived, from free). When: which stems stand in the circle: Fuel, Bond, Mirror
+- `reading.dm.type`: Circle: plates of the Day Masters who carry the needed energy - derived.circle_seat - no axis (derived, from free). When: which stems stand in the circle: Fuel, Bond, Mirror
 - `reading.share`: Circle: plates - derived.circle_seat - no axis (derived, from free). When: which stems stand in the circle: Fuel, Bond, Mirror
 - `reading.share`: Circle: names under the plates - derived.circle_seat - no axis (derived, from free). When: which stems stand in the circle: Fuel, Bond, Mirror
 - `compat.door`: Person tile: eyebrow (their name, their sign, their seat in the circle) - derived.circle_seat - no axis (derived, from free). When: the ending "your Fuel", "your Bond" or "your Mirror", when their stem sits in the reader's circle

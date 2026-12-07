@@ -38,6 +38,9 @@
           "reading.daymaster.head",
           "reading.daymaster.type",
           "reading.dm.core",
+          "reading.dm.line",
+          "reading.dm.nature",
+          "reading.dm.type",
           "reading.energy",
           "reading.energy.own.hold",
           "reading.energy.own.nature"
@@ -179,6 +182,56 @@
             "type": "text.reading",
             "from": "free",
             "when": "else a list: the rows recognition and behaviour",
+            "flags": []
+          },
+          {
+            "page": "reading.dm.line",
+            "field": "Element line",
+            "shown": "Element line - STEM.ladder - STEM × 10",
+            "type": "text.reading",
+            "from": "free",
+            "flags": []
+          },
+          {
+            "page": "reading.dm.line",
+            "field": "Recognition line",
+            "shown": "Recognition line - STEM.ladder - STEM × 10",
+            "type": "text.reading",
+            "from": "free",
+            "flags": []
+          },
+          {
+            "page": "reading.dm.nature",
+            "field": "As line",
+            "shown": "As line - STEM.ladder - STEM × 10",
+            "type": "text.reading",
+            "from": "free",
+            "flags": []
+          },
+          {
+            "page": "reading.dm.nature",
+            "field": "You might notice: the lines",
+            "shown": "You might notice: the lines - STEM.ladder - STEM × 10",
+            "type": "text.reading",
+            "from": "free",
+            "when": "the first line, the row behaviour",
+            "flags": []
+          },
+          {
+            "page": "reading.dm.nature",
+            "field": "Contrast line",
+            "shown": "Contrast line - STEM.ladder - STEM × 10",
+            "type": "text.reading",
+            "from": "free",
+            "flags": []
+          },
+          {
+            "page": "reading.dm.type",
+            "field": "Need line",
+            "shown": "Need line - STEM.ladder - STEM × 10",
+            "type": "text.reading",
+            "from": "free",
+            "when": "fills {phrase} where the stem has its own row",
             "flags": []
           },
           {

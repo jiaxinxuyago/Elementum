@@ -29,7 +29,8 @@
     "notes": "",
     "pages": [
       "revelation.story.rx",
-      "reading.daymaster.type"
+      "reading.daymaster.type",
+      "reading.dm.type"
     ],
     "new_since_beta1": true
   },
@@ -44,6 +45,14 @@
     },
     {
       "page": "reading.daymaster.type",
+      "field": "Mode line",
+      "shown": "Mode line - tpl_ladder · mode_plain - FAMILY × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "reading.dm.type",
       "field": "Mode line",
       "shown": "Mode line - tpl_ladder · mode_plain - FAMILY × 5",
       "type": "text.vocab",

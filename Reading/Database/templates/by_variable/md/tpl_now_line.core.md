@@ -22,7 +22,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Lives today | station: `TEMPLATED/tpl_now_line.json`, key `core` |
 | New since the Beta 1 design | yes: the old map did not hold it |
 | Flags | `AXIS_CHANGED`: CONDITION: REA_01 and REA_03 give CONDITION ×3 (+2). The code has two classes, CONDITION 3 and REMEDY 2, and the folder CONDITION holds both (ruling 2). |
-| Notes | Reader: RunSequence.jsx:74 (N5). The line MergedViews.jsx:409 named before sits in a branch the sheet switches off. |
+| Notes | Reader: RunSequence.jsx:95 (N5). The line MergedViews.jsx:409 named before sits in a branch the sheet switches off. |
 
 ## Fields that draw it
 

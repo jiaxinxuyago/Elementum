@@ -30,6 +30,7 @@ Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 - `revelation.story.rx`: Start here: the step - tpl_ladder · bridge - BRIDGE × 2 (text.reading, from free, SPECIAL_FAMILY). When: the bridging line that comes before a bridged step
 - `reading.daymaster.five`: Energy row: try line - tpl_ladder · bridge - BRIDGE × 2 (text.reading, from free, SPECIAL_FAMILY). When: the bridging line before a bridged step
 - `reading.daymaster.type`: Start here: the step - tpl_ladder · bridge - BRIDGE × 2 (text.reading, from free, SPECIAL_FAMILY). When: the bridging line before a bridged step
+- `reading.dm.type`: Start here: the step - tpl_ladder · bridge - BRIDGE × 2 (text.reading, from free, SPECIAL_FAMILY). When: the bridging line before a bridged step
 - `reading.energy.fn.remedy`: To try - tpl_ladder · bridge - BRIDGE × 2 (text.reading, from free, SPECIAL_FAMILY). When: the bridging line before a bridged step
 - `reading.energy.fn.where`: To try - tpl_ladder · bridge - BRIDGE × 2 (text.reading, from free, SPECIAL_FAMILY). When: the bridging line before a bridged step
 

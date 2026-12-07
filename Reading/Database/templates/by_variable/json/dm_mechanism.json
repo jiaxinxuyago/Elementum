@@ -33,12 +33,21 @@
         "notes": "The Mentor reads a code copy of this text (DM_READING).",
         "pages": [
           "reading.daymaster.edge",
+          "reading.dm.line",
           "guidance.mentor"
         ],
         "new_since_beta1": false,
         "fields": [
           {
             "page": "reading.daymaster.edge",
+            "field": "How your edge is built",
+            "shown": "How your edge is built - STEM.dm_mechanism - STEM × 10",
+            "type": "text.reading",
+            "from": "free",
+            "flags": []
+          },
+          {
+            "page": "reading.dm.line",
             "field": "How your edge is built",
             "shown": "How your edge is built - STEM.dm_mechanism - STEM × 10",
             "type": "text.reading",

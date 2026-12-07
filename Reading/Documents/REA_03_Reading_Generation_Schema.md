@@ -1,13 +1,13 @@
 # REA_03 · Reading Generation Schema: the data variable map
 
 <!-- GENERATED:datamap:headline START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 7eb100e494a7). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 3d0eea3d433d). Do not edit between the marks. -->
 
 - **Axes:** 133, of which 122 live and 11 obsolete. Each has its count, basis and proof in [M3](#m3).
-- **Variables:** 359 on 136 pages and 1,050 fields. By type: reading text 138, vocabulary 84, sentence patterns 68, teaser text 3, icons 10, pictures 13, metrics 26, derived facts 17.
+- **Variables:** 359 on 139 pages and 1,074 fields. By type: reading text 138, vocabulary 84, sentence patterns 68, teaser text 3, icons 10, pictures 13, metrics 26, derived facts 17.
 - **Units to write:** 328 on chart classes, on 11 planned variables. 7,845 are written. A year adds the lines of one year sign: 210 units. The signs due next: 戊申 (92 units on 6 variables) and the lived form of 丙午 (92 units on 6 variables). In all 184 units on 12 variables, each with an empty slot in the placeholder template of its variable.
 - **New axes:** 25 in two tiers. 11 have content still to write and 14 are parts or sets of outcomes. Every written axis now has a name and a home in REA_01. 76 classes that were new on 2026-12-04 are named there since 2026-12-05, in the table under the taxonomy.
-- **Flags:** [M1 · Flags for the owner](#m1) gathers every flagged item, work to plan first. Special families: 67 axes, 116 variables, 221 fields. Text not in the station: 88 variables, 311 fields. 78 obsolete rows have no door.
+- **Flags:** [M1 · Flags for the owner](#m1) gathers every flagged item, work to plan first. Special families: 67 axes, 116 variables, 223 fields. Text not in the station: 88 variables, 315 fields. 78 obsolete rows have no door.
 
 <!-- GENERATED:datamap:headline END -->
 
@@ -88,9 +88,9 @@ Everything between two marks is written by `Elementum_App/tools/build-data-var-m
 ## M1 · Flags for the owner
 
 <!-- GENERATED:datamap:flags START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 7eb100e494a7). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 3d0eea3d433d). Do not edit between the marks. -->
 
-The map holds 133 axes, 359 variables, 136 pages and 1,050 fields. 25 axes are new: 11 have content still to write and 14 are parts or sets of outcomes. Every written axis now has a name and a home in REA_01. 76 classes that were new on 2026-12-04 are named there since 2026-12-05, in the table under the taxonomy. 221 fields home to a special family (67 axes, 116 variables). The totals of every flag, each in its unit, are in M2 under "Flags, counted".
+The map holds 133 axes, 359 variables, 139 pages and 1,074 fields. 25 axes are new: 11 have content still to write and 14 are parts or sets of outcomes. Every written axis now has a name and a home in REA_01. 76 classes that were new on 2026-12-04 are named there since 2026-12-05, in the table under the taxonomy. 223 fields home to a special family (67 axes, 116 variables). The totals of every flag, each in its unit, are in M2 under "Flags, counted".
 
 Read in this order. Part 1 is the work to plan. Parts 2 and 3 need a name and a home and no writing. Part 4 lists the fields whose home is not a plain archetype family. Part 5 holds the other flags. Part 6 points at the judgement calls and at the defects met on the way.
 
@@ -265,7 +265,7 @@ No variable is keyed by these alone. Each is a part of a compound or a set of ou
 
 ### 4. Fields that home to a special family
 
-221 fields draw a variable whose home is not a plain archetype family: a class of the calendar, of two charts at once, or an outcome the engine works out. The table groups them by family with the reason. A field that draws variables of two families is counted under each, so the Fields column sums to more than 221. Part 7 lists every one of them, page by page.
+223 fields draw a variable whose home is not a plain archetype family: a class of the calendar, of two charts at once, or an outcome the engine works out. The table groups them by family with the reason. A field that draws variables of two families is counted under each, so the Fields column sums to more than 223. Part 7 lists every one of them, page by page.
 
 | Family | Count | Kind | Fields | Pages | Why it is special |
 |---|---|---|---|---|---|
@@ -293,8 +293,8 @@ No variable is keyed by these alone. Each is a part of a compound or a set of ou
 | `FAMILY·PERIOD·POLE` | 13 | computed | 8 | 6 | Computed for a period, not a standing class of the chart. |
 | `GROUND` | 5 | computed | 2 | 2 | Computed from a period's own stem and branch. |
 | `GROUND·DIRECTION` | 10 | computed | 4 | 4 | One of its parts is computed (GROUND). |
-| `NEED_STATE` | 7 | computed | 2 | 2 | A computed state (ruling 23). |
-| `BRIDGE` | 2 | computed | 5 | 5 | A computed case (ruling 23). |
+| `NEED_STATE` | 7 | computed | 3 | 3 | A computed state (ruling 23). |
+| `BRIDGE` | 2 | computed | 6 | 6 | A computed case (ruling 23). |
 | `STRENGTH_TEST_OUTCOME` | 4 | computed | 1 | 1 | A computed outcome (ruling 23). |
 | `TEST_RESULT` | 3 | computed | 1 | 1 | A computed outcome (ruling 23). |
 | `STRUCTURE_RULE` | 9 | computed | 1 | 1 | A computed outcome of the structure rule. |
@@ -325,7 +325,7 @@ No variable is keyed by these alone. Each is a part of a compound or a set of ou
 | `GOD·DOMAIN·PERIOD_SIDE` | 60 | compound | 4 | 4 | One of its parts is computed for the period (PERIOD_SIDE). |
 | `GOD·SHOWN` | 30 | compound | 1 | 1 | One of its parts is a computed state (SHOWN). |
 | `FAMILY·LEVEL_BAND` | 15 | compound | 2 | 2 | One of its parts is a computed outcome (LEVEL_BAND). |
-| `FAMILY·BRIDGE` | 10 | compound | 6 | 6 | One of its parts is a computed case (BRIDGE). |
+| `FAMILY·BRIDGE` | 10 | compound | 7 | 7 | One of its parts is a computed case (BRIDGE). |
 | `DAY_MEASURE` | 5 | primitive | 13 | 5 | A measure of a day against the chart, not a standing class of the chart. |
 | `DOMAIN_MEASURE` | 3 | primitive | 4 | 1 | Read from a function body, and one member is a reading of the year in progress. |
 | `CODEX_ENTRY` | 8 | primitive | 10 | 4 | A fixed list of entries that can grow, not a class of archetypes. |
@@ -355,7 +355,7 @@ The largest, by units: `code.archetypeSource.STEM_CARD_DATA` 307, `code.archetyp
 
 #### NOT_IN_STATION
 
-88 variables are text a reader sees (or the Mentor is sent) that lives in code and has no station file, or whose station twin no code reads. They fill 311 fields. 1,067 units. The rule since 2026-11-29 is that every line a reader sees comes from the station. The map records where each lives and moves nothing.
+88 variables are text a reader sees (or the Mentor is sent) that lives in code and has no station file, or whose station twin no code reads. They fill 315 fields. 1,067 units. The rule since 2026-11-29 is that every line a reader sees comes from the station. The map records where each lives and moves nothing.
 
 | Variable | Axis × count | Units | Status | Code home | Pages |
 |---|---|---|---|---|---|
@@ -384,7 +384,7 @@ The largest, by units: `code.archetypeSource.STEM_CARD_DATA` 307, `code.archetyp
 | `code.dailyGuidance.RELATIONS` | `FAMILY × 5` | 40 | live | content/dailyGuidance.js | 1 |
 | `code.facesContent.PERSONA_READING` | `GOD × 10` | 50 | live | content/reading/facesContent.js | 1 |
 | `code.archetypeSource.STEM_CARD_DATA.elementIntro` | `STEM × 10` | 20 | live | content/archetypeSource.js | 1 |
-| `code.k2.K2_FUNCTIONS` | `FAMILY × 5` | 5 | live | content/k2.js (and 1 more) | 30 |
+| `code.k2.K2_FUNCTIONS` | `FAMILY × 5` | 5 | live | content/k2.js (and 1 more) | 31 |
 | `code.MergedViews.pillOf` | `POLE × 3` | 3 | live | components/journey/MergedViews.jsx (and 2 more) | 6 |
 | `code.journeyData.EL_HZ` | `ELEMENT × 5` | 5 | live | components/journey/journeyData.js (and 2 more) | 2 |
 | `code.RunSequence.body_mind_line` | `TEMPLATED × 1` | 1 | live | components/journey/RunSequence.jsx | 1 |
@@ -392,7 +392,7 @@ The largest, by units: `code.archetypeSource.STEM_CARD_DATA` 307, `code.archetyp
 | `code.EnergyJourney.RelationMark` | `FAMILY × 5` | 5 | live | components/journey/EnergyJourney.jsx | 3 |
 | `code.journeyData.mechTitle` | `TEMPLATED × 1` | 2 | live | components/journey/journeyData.js | 1 |
 | `code.V5Views.AcrossChart` | `TEMPLATED × 1` | 3 | live | components/journey/V5Views.jsx | 1 |
-| `code.archetypeSchema.ELEMENTS` | `ELEMENT × 5` | 5 | live | contract/archetypeSchema.js (and 2 more) | 62 |
+| `code.archetypeSchema.ELEMENTS` | `ELEMENT × 5` | 5 | live | contract/archetypeSchema.js (and 2 more) | 63 |
 | `code.positions.DOMAIN_TAXONOMY` | `DOMAIN × 8` | 8 | live | content/positions.js (and 1 more) | 17 |
 | `code.depthResolve.statusLabel` | `STRUCTURE_STATUS × 3` | 3 | live | components/reading/depthResolve.js | 1 |
 | `code.depthResolve.rescue_label` | `TEMPLATED × 1` | 1 | live | components/reading/depthResolve.js | 1 |
@@ -506,7 +506,7 @@ One entry a family: the pages, and on each page the fields that draw it.
 - `GOD·DOMAIN·PERIOD_SIDE × 60`, 4 fields on 4 pages. `guidance.domain.decade`: Decade line. `almanac.day.cond.measures`: Measure: its line (Stamina, Intimacy, Instinct vs Intellect). `almanac.day.sits.lands`: Top two parts of life: what the day favours. `almanac.month.lands.domains`: Part of life: what the month favours.
 - `GOD·SHOWN × 30`, 1 field on 1 page. `guidance.blueprint.season`: Season need: line.
 - `FAMILY·LEVEL_BAND × 15`, 2 fields on 2 pages. `reading.daymaster.five`: Energy row: You might notice. `reading.energy.own.hold`: You might notice.
-- `FAMILY·BRIDGE × 10`, 6 fields on 6 pages. `revelation.story.rx`: Start here: the step. `reading.daymaster.five`: Energy row: try line. `reading.daymaster.type`: Start here: the step. `reading.energy`: Function tile: teaser line. `reading.energy.fn.remedy`: To try. `reading.energy.fn.where`: To try.
+- `FAMILY·BRIDGE × 10`, 7 fields on 7 pages. `revelation.story.rx`: Start here: the step. `reading.daymaster.five`: Energy row: try line. `reading.daymaster.type`: Start here: the step. `reading.dm.type`: Start here: the step. `reading.energy`: Function tile: teaser line. `reading.energy.fn.remedy`: To try. `reading.energy.fn.where`: To try.
 - `LEVEL × 5`, 3 fields on 3 pages. `reading.energy.fn.measures`: Measure: where you stand, in words. `almanac.day.cond.measures`: Measure: where it stands, in words. `compat.meas.measure`: Measure: where the two stand, in words.
 - `THREAD_STAND × 5`, 1 field on 1 page. `compat.meas.measure`: Measure: where the two stand, in words.
 - `LIFT × 5`, 7 fields on 7 pages. `guidance.chapters.chapter`: Chapter lift: arrows and word. `almanac.day`: Tile "How it sits with you": the lift in words. `almanac.day.sits.open`: Weighs to lifts thread: the lift in words. `almanac.month`: Tile "How it sits with you": the lift in words. `almanac.month.sits.open`: Weighs to lifts thread: the lift in words. `almanac.year`: Energy tile: lift word. `almanac.year.energy.portrait`: Lift word.
@@ -514,8 +514,8 @@ One entry a family: the pages, and on each page the fields that draw it.
 - `FAMILY·PERIOD·POLE × 13`, 8 fields on 6 pages. `almanac.day`: Header: headline. `almanac.day.sits.week`: Days to plan around: headline of the day. `almanac.hub`: Day tile: headline / Month tile: headline / Year tile: headline. `almanac.month`: Header: headline. `almanac.month.sits.behind`: Days to plan around this month: headline of the day. `almanac.year.zodiac.animal`: The seasons: paragraph.
 - `GROUND × 5`, 2 fields on 2 pages. `almanac.day.sits.work.energy`: Ground line (the energy under it). `almanac.month.sits.work.energy`: Ground line (the energy under it).
 - `GROUND·DIRECTION × 10`, 4 fields on 4 pages. `guidance.chapters.board`: Chapter ground line. `guidance.chapters.chapter`: Chapter ground line. `guidance.chapters.decade`: Decade ground line. `guidance.chapters.sections`: Chapter ground line.
-- `NEED_STATE × 7`, 2 fields on 2 pages. `reading.catalogue`: Type line. `reading.daymaster.type`: Type line (a Balanced chart).
-- `BRIDGE × 2`, 5 fields on 5 pages. `revelation.story.rx`: Start here: the step. `reading.daymaster.five`: Energy row: try line. `reading.daymaster.type`: Start here: the step. `reading.energy.fn.remedy`: To try. `reading.energy.fn.where`: To try.
+- `NEED_STATE × 7`, 3 fields on 3 pages. `reading.catalogue`: Type line. `reading.daymaster.type`: Type line (a Balanced chart). `reading.dm.type`: Type line (a Balanced chart).
+- `BRIDGE × 2`, 6 fields on 6 pages. `revelation.story.rx`: Start here: the step. `reading.daymaster.five`: Energy row: try line. `reading.daymaster.type`: Start here: the step. `reading.dm.type`: Start here: the step. `reading.energy.fn.remedy`: To try. `reading.energy.fn.where`: To try.
 - `STRENGTH_TEST_OUTCOME × 4`, 1 field on 1 page. `reading.dm.run`: Codex: score line.
 - `TEST_RESULT × 3`, 1 field on 1 page. `reading.dm.run`: Codex: test row, the line.
 - `STRUCTURE_RULE × 9`, 1 field on 1 page. `guidance.blueprint.structure`: Why this structure.
@@ -564,14 +564,14 @@ One entry a family: the pages, and on each page the fields that draw it.
 ## M2 · Totals
 
 <!-- GENERATED:datamap:totals START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 7eb100e494a7). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 3d0eea3d433d). Do not edit between the marks. -->
 
 | What | Count | Split |
 |---|---|---|
 | Axes | 133 | By kind: primitive 37, computed 46, compound 29, pair 7, calendar 8, form 5, alternate 1. By status: live 122, obsolete 11. New: 25 (to write 11, part only 14) |
 | Variables | 359 | By status: live 332, partial 7, planned 11, dormant 9. And 14 keys that steer a lookup and hold no content |
-| Pages | 136 | By area: firstrun 12, revelation 6, reading 25, guidance 28, codex 2, almanac 37, compat 14, profile 7, upgrade 3, app 2. By kind: art 6, flow 20, reading 90, catalogue 11, utility 9. Read from code and not walked: 8 |
-| Fields | 1,050 | 1,618 bindings to variables. By type: text.reading 159, text.vocab 212, text.template 123, text.teaser 19, icon 95, image 146, metric 85, derived 211. Singleton 239, shown whole 9 |
+| Pages | 139 | By area: firstrun 12, revelation 6, reading 28, guidance 28, codex 2, almanac 37, compat 14, profile 7, upgrade 3, app 2. By kind: art 6, flow 20, reading 93, catalogue 11, utility 9. Read from code and not walked: 8 |
+| Fields | 1,074 | 1,659 bindings to variables. By type: text.reading 169, text.vocab 216, text.template 128, text.teaser 19, icon 95, image 148, metric 85, derived 214. Singleton 241, shown whole 9 |
 | Obsolete rows | 272 | written_no_page 63, old_design_only 20, parked_by_ruling 4, retired_ore 127, held_empty 8, axis_obsolete 12, icon_unused 30, image_unused 8 |
 
 ### Variables by type and status, and their units
@@ -622,11 +622,11 @@ One unit for each number, and the same numbers in this document, in the workbook
 | Flag | Total | Bindings of those fields |
 |---|---|---|
 | `NEW_AXIS` | 25 axes, 41 variables, 84 fields (axes: 11 to write, 14 part only) | 94 |
-| `SPECIAL_FAMILY` | 67 axes, 116 variables, 221 fields | 281 |
+| `SPECIAL_FAMILY` | 67 axes, 116 variables, 223 fields | 284 |
 | `COUNT_UNPROVEN` | 0 axes, 2 variables, 4 fields | 4 |
 | `AXIS_CHANGED` | 10 axes, 120 variables |   |
 | `NO_DOOR` | 78 obsolete rows |   |
-| `NOT_IN_STATION` | 88 variables, 311 fields | 452 |
+| `NOT_IN_STATION` | 88 variables, 315 fields | 457 |
 
 ### Pages and fields by area
 
@@ -634,7 +634,7 @@ One unit for each number, and the same numbers in this document, in the workbook
 |---|---|---|---|
 | First run | 12 | 11 | 11 |
 | The revelation | 6 | 55 | 74 |
-| Reading | 25 | 285 | 409 |
+| Reading | 28 | 309 | 450 |
 | Guidance | 28 | 275 | 482 |
 | Codex | 2 | 8 | 16 |
 | Almanac | 37 | 278 | 468 |
@@ -650,7 +650,7 @@ One unit for each number, and the same numbers in this document, in the workbook
 ## M3 · The axis family catalogue (was §1)
 
 <!-- GENERATED:datamap:axes START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 7eb100e494a7). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 3d0eea3d433d). Do not edit between the marks. -->
 
 133 axes: 122 live and 11 obsolete. An axis family is a class of archetypes: the smallest set of chart facts a field's content differs by. Its count is the number of variants that must exist. A compound is shown with `·` between its parts, and its id joins them with `_`.
 
@@ -662,12 +662,12 @@ Three tables follow: the catalogue by kind, then the basis and the proof of ever
 
 | Axis | Name | Count | Made of | Station folder | Variables | Bindings | Flags |
 |---|---|---|---|---|---|---|---|
-| `ELEMENT` | The five elements | 5 |   | `ELEMENT` | 14 | 316 |   |
+| `ELEMENT` | The five elements | 5 |   | `ELEMENT` | 14 | 319 |   |
 | `POLARITY` | Yang and yin | 2 |   |   | 2 | 6 |   |
-| `STEM` | The ten Day Masters | 10 |   | `STEM` | 17 | 156 |   |
+| `STEM` | The ten Day Masters | 10 |   | `STEM` | 17 | 173 |   |
 | `BRANCH` | The twelve branches | 12 |   |   | 1 | 3 |   |
 | `GOD` | The ten gods | 10 |   | `GOD` | 6 | 19 |   |
-| `FAMILY` | Function (the five families of the ten gods) | 5 |   | `FAMILY` | 14 | 85 | AXIS_CHANGED |
+| `FAMILY` | Function (the five families of the ten gods) | 5 |   | `FAMILY` | 14 | 91 | AXIS_CHANGED |
 | `CONDITION` | The condition of the Day Master | 3 |   | `CONDITION` | 10 | 33 | AXIS_CHANGED |
 | `REMEDY` | The remedy | 2 |   | `CONDITION` | 2 | 2 | AXIS_CHANGED |
 | `STRENGTH` | Strong or weak | 2 |   |   | 0 | 0 | NEW_AXIS (part only) |
@@ -690,9 +690,9 @@ Three tables follow: the catalogue by kind, then the basis and the proof of ever
 | `FUNCTION_MEASURE` | The fifteen function measures | 15 | FAMILY | `FUNCTION_METRICS` | 2 | 22 |   |
 | `DAY_MEASURE` | The five day measures | 5 |   |   | 5 | 13 | NEW_AXIS (to write), SPECIAL_FAMILY |
 | `DOMAIN_MEASURE` | The three measures of a part of life | 3 | DOMAIN |   | 2 | 4 | NEW_AXIS (to write), SPECIAL_FAMILY |
-| `TEMPLATED` | Written once | 1 |   | `TEMPLATED` | 75 | 157 | AXIS_CHANGED |
+| `TEMPLATED` | Written once | 1 |   | `TEMPLATED` | 75 | 164 | AXIS_CHANGED |
 | `CHART` | The whole chart | 1 |   |   | 7 | 19 |   |
-| `NONE` | No class | 0 |   |   | 12 | 236 |   |
+| `NONE` | No class | 0 |   |   | 12 | 240 |   |
 | `CODEX_ENTRY` | The entries of the Codex | 8 |   |   | 3 | 10 | SPECIAL_FAMILY |
 
 **Compound (26).** Two or more classes multiplied. The count is the product, less the cells the engine cannot reach.
@@ -719,8 +719,8 @@ Three tables follow: the catalogue by kind, then the basis and the proof of ever
 | `DOMAIN·GATE` | Part of life by a gate with no seat for it | 21 | DOMAIN × GATE |   | 1 | 1 |   |
 | `FAMILY·VOLUME` | Function by amount | 25 | FAMILY × VOLUME |   | 1 | 2 |   |
 | `FAMILY·LEVEL_BAND` | Function by low, middle, high | 15 | FAMILY × LEVEL_BAND |   | 1 | 2 | SPECIAL_FAMILY |
-| `FAMILY·POLE` | Function by grow, release, keep | 15 | FAMILY × POLE |   | 1 | 6 |   |
-| `FAMILY·BRIDGE` | Function by a bridging case | 10 | FAMILY × BRIDGE |   | 1 | 6 | SPECIAL_FAMILY |
+| `FAMILY·POLE` | Function by grow, release, keep | 15 | FAMILY × POLE |   | 1 | 7 |   |
+| `FAMILY·BRIDGE` | Function by a bridging case | 10 | FAMILY × BRIDGE |   | 1 | 7 | SPECIAL_FAMILY |
 | `FAMILY·DIRECTION` | Function by grow or release | 10 | FAMILY × DIRECTION |   | 3 | 8 |   |
 | `FAMILY·GATE·DIRECTION` | Function by gate, to grow or to release | 40 | FAMILY × GATE × DIRECTION |   | 1 | 4 |   |
 | `FAMILY·DOMAIN·DIRECTION` | Function by part of life, to grow or to release | 80 | FAMILY × DOMAIN × DIRECTION |   | 2 | 6 |   |
@@ -742,8 +742,8 @@ Three tables follow: the catalogue by kind, then the basis and the proof of ever
 | `GROUND` | The ground under a period's energy | 5 |   |   | 1 | 2 | SPECIAL_FAMILY |
 | `GROUND·DIRECTION` | Ground by grow or release | 10 | GROUND × DIRECTION |   | 1 | 4 | SPECIAL_FAMILY |
 | `CARRY_STATE` | The carry states of an energy | 8 |   |   | 0 | 0 | NEW_AXIS (part only), SPECIAL_FAMILY |
-| `NEED_STATE` | What the chart needs | 7 |   |   | 1 | 2 | SPECIAL_FAMILY |
-| `BRIDGE` | The two bridging cases | 2 |   |   | 1 | 5 | SPECIAL_FAMILY |
+| `NEED_STATE` | What the chart needs | 7 |   |   | 1 | 3 | SPECIAL_FAMILY |
+| `BRIDGE` | The two bridging cases | 2 |   |   | 1 | 6 | SPECIAL_FAMILY |
 | `STRENGTH_TEST_OUTCOME` | The outcomes of the strength score | 4 |   |   | 1 | 1 | SPECIAL_FAMILY |
 | `TEST_RESULT` | The result of one strength test | 3 |   |   | 3 | 3 | SPECIAL_FAMILY |
 | `STRUCTURE_RULE` | The rule that named the structure | 9 |   |   | 1 | 1 | SPECIAL_FAMILY |
@@ -1130,7 +1130,7 @@ In taxonomy order. A class of up to thirty members is listed whole. A larger cla
 ## M4 · The variables (was §3 to §6)
 
 <!-- GENERATED:datamap:variables START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 7eb100e494a7). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 3d0eea3d433d). Do not edit between the marks. -->
 
 359 variables: one table a type, sorted by axis in the order of the catalogue. Dormant variables have a table of their own at the end, and 14 keys that hold no content follow them.
 
@@ -1552,7 +1552,7 @@ Written, and unable to show today: the only reader of each is a fallback that ca
 | `GOD.adj_friction` | `text.vocab` | Three trait words of a god, to release (fallback) | `GOD × 10` | 30 of 30 (3 forms) | ELEMENT_GOD.adj_chips and ELEMENT_GOD.fn_reading: read only for a cell with no chips, and all 100 cells have a ledger |   |
 | `code.depthResolve.GLOSS` | `text.vocab` | Short gloss of a god, printed inside reading lines | `GOD × 10` | 10 of 10 | the units of tpl_depth and tpl_domains: each use sits in the draft line of a unit that is written (depthResolve.js:232, 280, 298, 299, 387) | NOT_IN_STATION |
 | `code.journeyData.REL_HEAD_FALLBACK` | `text.template` | Headline pattern of an energy, used where a pair has no headline | `FAMILY × 5` | 5 of 5 | ELEMENT_PAIR.head and ELEMENT_PAIR.head_yin: all 25 pairs have both | AXIS_CHANGED, NOT_IN_STATION |
-| `CONDITION.run_line` | `text.template` | Run line (how you are running) | `CONDITION × 3` | 3 of 3 | the ladder reading: its only reader is FirstReading (components/journey/MergedViews.jsx:510), which JourneyStage.jsx:776 to 788 draws only when the type is not built, and journeyData.js:1030 builds the type for every chart | AXIS_CHANGED |
+| `CONDITION.run_line` | `text.template` | Run line (how you are running) | `CONDITION × 3` | 3 of 3 | the ladder reading: its only reader is FirstReading (components/journey/MergedViews.jsx:510), which JourneyStage.jsx:778 to 790 draws only when the type is not built, and journeyData.js:1030 builds the type for every chart | AXIS_CHANGED |
 | `code.depthResolve.STAR_GLOSS` | `text.vocab` | Short gloss of a star, used in draft lines | `STAR × 19` | 19 of 19 | tpl_stars · STAR · line, reading and arriving: all are written, so no draft line shows | NOT_IN_STATION |
 | `ELEMENT_GOD.adj_chips` | `text.vocab` | Three trait chips of a god | `ELEMENT·GOD·DIRECTION × 100` | 300 of 300 (3 forms) | ELEMENT_GOD.fn_reading: journeyData.js:505 takes the first three ledger words whenever the cell holds a ledger, and all 100 cells do. The three chips equal those words in all 100 cells, a second copy that must stay in step |   |
 | `tpl_almanac · ENERGY · year` | `text.reading` | Year energy line (Almanac copy) | `FAMILY·ENERGY_STATE × 17` | 17 of 17 | tpl_chapters · ENERGY · year: almanacResolve.js energyLine reads the Life Chapters unit of the same key first, and it is always written | NEW_AXIS, SPECIAL_FAMILY |
@@ -1584,7 +1584,7 @@ The map holds one variable for one set of words, whatever the number of copies (
 | `STEM.archetype_name` | station · STEM/\*.json · candidates.archetype_name | components/onboarding/WelcomeScreen.jsx:19 WELCOME_PLATES (a code copy the welcome screen reads). components/dashboard/UpgradeModal.jsx:31 ARCHETYPE_NAMES (a code copy the upgrade welcome reads) |
 | `STEM.dm_claims` | station · STEM/\*.json · candidates.dm_claims | content/reading/readingContent.js:14 DM_READING (a code copy the Mentor is sent, components/dashboard/consultantPayload.js:149) |
 | `STEM.dm_mechanism` | station · STEM/\*.json · candidates.dm_mechanism | content/reading/readingContent.js:14 DM_READING (a code copy the Mentor is sent, components/dashboard/consultantPayload.js:149) |
-| `tpl_relation_row · pattern` | code · components/journey/LadderViews.jsx · line 125 | components/journey/RunSequence.jsx:69. components/journey/EnergyJourney.jsx:252. components/journey/FunctionReading.jsx:37. components/journey/MergedViews.jsx:382. components/dashboard/almanac/AlmanacYearB2.jsx:171, 216 and 345 |
+| `tpl_relation_row · pattern` | code · components/journey/LadderViews.jsx · line 125 | components/journey/RunSequence.jsx:90. components/journey/EnergyJourney.jsx:252. components/journey/FunctionReading.jsx:37. components/journey/MergedViews.jsx:382. components/dashboard/almanac/AlmanacYearB2.jsx:171, 216 and 345 |
 | `tpl_type · circle` | station · TEMPLATED/tpl_type.json · candidates.circle | components/dashboard/tabs/CompatB1.jsx:206 (the cta form typed as a literal, the headline of the compatibility door) |
 | `image.dot_sign` | asset · /concept-arts/dots/dotf-{el}.png · InkDot · journey/inkDot.jsx | components/journey/journey.css:71 (the five plates embedded as data URIs for the wheel nodes) |
 | `code.almanacResolve.LIFT_WORD` | code · components/dashboard/almanac/almanacResolve.js · LIFT_WORD | components/reading/chaptersResolve.js:30 LIFT_WORD (the same five words, read by Life Chapters) |
@@ -1593,7 +1593,7 @@ The map holds one variable for one set of words, whatever the number of copies (
 | `code.positions.GATES` | code · content/positions.js · GATES, CHAPTERS, and GATE_LIFE in engine/almanac/index.js | components/journey/DepthViews.jsx:26 (the short chapter word). components/journey/GuidanceHub.jsx:47 (the short chapter word). components/journey/DepthViews.jsx:27 and 29 GATE_AGES, GATE_AGES_WORDED (the age span). components/reading/domainsResolve.js:45 GATE_SPAN (the age span). components/journey/ChaptersViews.jsx:211 AGE_SPAN (the age span). components/reading/chaptersResolve.js:26 (the chapter name). components/reading/depthResolve.js:34 (the chapter name) |
 | `code.k2.K2_FUNCTIONS` | code · content/k2.js · K2_FUNCTIONS[].label | engine/almanac/index.js:37 FN_OF_FAMILY (what the Almanac reads) |
 | `code.MergedViews.pillOf` | code · components/journey/MergedViews.jsx · pillOf | components/journey/WheelMotion.jsx:69 VERB (the same three words for the wheel). components/journey/JourneyStage.jsx:515 to 518 (the result pill) |
-| `code.journeyData.EL_HZ` | code · components/journey/journeyData.js · EL_HZ | components/journey/EnergyJourney.jsx:25 HAN. components/journey/RunSequence.jsx:52 HAN |
+| `code.journeyData.EL_HZ` | code · components/journey/journeyData.js · EL_HZ | components/journey/EnergyJourney.jsx:25 HAN. components/journey/RunSequence.jsx:68 HAN |
 | `code.DomainsViews.claim` | code · components/journey/DomainsViews.jsx · claim, line 72 | components/journey/DepthViews.jsx:117. components/journey/V5Views.jsx:164. components/journey/JourneyStage.jsx:596 (v5Next.domains) |
 | `code.archetypeSchema.ELEMENTS` | code · contract/archetypeSchema.js · ELEMENTS | components/journey/journeyData.js:29 EL_NAME (what the reading pages print). engine/calculator.js:32 STEM_ELEM (what the Almanac reads) |
 | `code.positions.DOMAIN_TAXONOMY` | code · content/positions.js · DOMAIN_TAXONOMY | engine/almanac/index.js:29 DOMAINS (what the Almanac reads) |
@@ -1648,9 +1648,9 @@ These never change with the chart, so they are not variables. A page counts them
 ## M5 · The pages: index (was §9)
 
 <!-- GENERATED:datamap:pageindex START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 7eb100e494a7). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 3d0eea3d433d). Do not edit between the marks. -->
 
-136 pages and 1,050 fields. The tables of every page, one row a field in the form `[UI Field] - [Var] - [AXIS] × [Count]`, are in the generated companion [REA_03A](REA_03A_Data_Variable_Map_Pages.md). They are a file of their own so that each document stays small enough for github.com to render. This index lists every page by area, then in the order of the source. A page id names a page template, not a numbered page: a reading whose page count changes with the chart is one template for each kind of page.
+139 pages and 1,074 fields. The tables of every page, one row a field in the form `[UI Field] - [Var] - [AXIS] × [Count]`, are in the generated companion [REA_03A](REA_03A_Data_Variable_Map_Pages.md). They are a file of their own so that each document stays small enough for github.com to render. This index lists every page by area, then in the order of the source. A page id names a page template, not a numbered page: a reading whose page count changes with the chart is one template for each kind of page.
 
 | Area | Page | Name | Kind | Tiers | Fields | Bindings |
 |---|---|---|---|---|---|---|
@@ -1673,17 +1673,20 @@ These never change with the chart, so they are not variables. A page counts them
 | The revelation | [`revelation.story.rx`](REA_03A_Data_Variable_Map_Pages.md#revelation-story-rx) | The revelation: first reading card (rx) | reading | Free, Seeker, Advisor | 7 | 19 |
 | The revelation | [`revelation.story.who`](REA_03A_Data_Variable_Map_Pages.md#revelation-story-who) | The revelation: first reading card (who) | reading | Free, Seeker, Advisor | 10 | 11 |
 | Reading | [`reading.catalogue`](REA_03A_Data_Variable_Map_Pages.md#reading-catalogue) | Your reading: the catalogue (wheel, what the chart asks, tiles) | catalogue | Free, Seeker, Advisor | 23 | 33 |
-| Reading | [`reading.daymaster.claims`](REA_03A_Data_Variable_Map_Pages.md#reading-daymaster-claims) | Day Master page (the name door): claims | reading | Free, Seeker, Advisor | 7 | 8 |
-| Reading | [`reading.daymaster.edge`](REA_03A_Data_Variable_Map_Pages.md#reading-daymaster-edge) | Day Master page (the name door): edge | reading | Free, Seeker, Advisor | 5 | 5 |
-| Reading | [`reading.daymaster.five`](REA_03A_Data_Variable_Map_Pages.md#reading-daymaster-five) | Day Master page (the name door): five | reading | Free, Seeker, Advisor | 14 | 22 |
-| Reading | [`reading.daymaster.head`](REA_03A_Data_Variable_Map_Pages.md#reading-daymaster-head) | Day Master page (the name door): head | reading | Free, Seeker, Advisor | 9 | 10 |
-| Reading | [`reading.daymaster.run`](REA_03A_Data_Variable_Map_Pages.md#reading-daymaster-run) | Day Master page (the name door): run | reading | Free, Seeker, Advisor | 5 | 5 |
-| Reading | [`reading.daymaster.sign`](REA_03A_Data_Variable_Map_Pages.md#reading-daymaster-sign) | Day Master page (the name door): sign | reading | Free, Seeker, Advisor | 9 | 9 |
-| Reading | [`reading.daymaster.type`](REA_03A_Data_Variable_Map_Pages.md#reading-daymaster-type) | Day Master page (the name door): type | reading | Free, Seeker, Advisor | 11 | 26 |
+| Reading | [`reading.daymaster.claims`](REA_03A_Data_Variable_Map_Pages.md#reading-daymaster-claims) | Day Master page (the seven-section page): claims | reading | Free, Seeker, Advisor | 7 | 8 |
+| Reading | [`reading.daymaster.edge`](REA_03A_Data_Variable_Map_Pages.md#reading-daymaster-edge) | Day Master page (the seven-section page): edge | reading | Free, Seeker, Advisor | 5 | 5 |
+| Reading | [`reading.daymaster.five`](REA_03A_Data_Variable_Map_Pages.md#reading-daymaster-five) | Day Master page (the seven-section page): five | reading | Free, Seeker, Advisor | 14 | 22 |
+| Reading | [`reading.daymaster.head`](REA_03A_Data_Variable_Map_Pages.md#reading-daymaster-head) | Day Master page (the seven-section page): head | reading | Free, Seeker, Advisor | 9 | 10 |
+| Reading | [`reading.daymaster.run`](REA_03A_Data_Variable_Map_Pages.md#reading-daymaster-run) | Day Master page (the seven-section page): run | reading | Free, Seeker, Advisor | 5 | 5 |
+| Reading | [`reading.daymaster.sign`](REA_03A_Data_Variable_Map_Pages.md#reading-daymaster-sign) | Day Master page (the seven-section page): sign | reading | Free, Seeker, Advisor | 9 | 9 |
+| Reading | [`reading.daymaster.type`](REA_03A_Data_Variable_Map_Pages.md#reading-daymaster-type) | Day Master page (the seven-section page): type | reading | Free, Seeker, Advisor | 11 | 26 |
 | Reading | [`reading.dm.condition`](REA_03A_Data_Variable_Map_Pages.md#reading-dm-condition) | Day Master reading: what the condition means and what helps | reading | Free, Seeker, Advisor | 8 | 9 |
-| Reading | [`reading.dm.core`](REA_03A_Data_Variable_Map_Pages.md#reading-dm-core) | Day Master reading: its core energy | reading | Free, Seeker, Advisor | 12 | 20 |
-| Reading | [`reading.dm.energies`](REA_03A_Data_Variable_Map_Pages.md#reading-dm-energies) | Day Master reading: grow and release (two pages, one template) | reading | Free, Seeker, Advisor | 16 | 28 |
+| Reading | [`reading.dm.core`](REA_03A_Data_Variable_Map_Pages.md#reading-dm-core) | Day Master reading: its core energy | reading | Free, Seeker, Advisor | 13 | 21 |
+| Reading | [`reading.dm.energies`](REA_03A_Data_Variable_Map_Pages.md#reading-dm-energies) | Day Master reading: grow and release (two pages, one template) | reading | Free, Seeker, Advisor | 15 | 26 |
+| Reading | [`reading.dm.line`](REA_03A_Data_Variable_Map_Pages.md#reading-dm-line) | Day Master reading: the Day Master in its own lines, and its edge | reading | Free, Seeker, Advisor | 7 | 8 |
+| Reading | [`reading.dm.nature`](REA_03A_Data_Variable_Map_Pages.md#reading-dm-nature) | Day Master reading: its nature | reading | Free, Seeker, Advisor | 5 | 6 |
 | Reading | [`reading.dm.run`](REA_03A_Data_Variable_Map_Pages.md#reading-dm-run) | Day Master reading: how you are running | reading | Free, Seeker, Advisor | 17 | 28 |
+| Reading | [`reading.dm.type`](REA_03A_Data_Variable_Map_Pages.md#reading-dm-type) | Day Master reading: your type, the step to start with and the circle | reading | Free, Seeker, Advisor | 12 | 28 |
 | Reading | [`reading.dm.who`](REA_03A_Data_Variable_Map_Pages.md#reading-dm-who) | Day Master reading (How am I running?): your Day Master | reading | Free, Seeker, Advisor | 8 | 8 |
 | Reading | [`reading.energy`](REA_03A_Data_Variable_Map_Pages.md#reading-energy) | An energy: the two tiles (the energy, its function) | catalogue | Free, Seeker, Advisor | 24 | 36 |
 | Reading | [`reading.energy.fn.keywords`](REA_03A_Data_Variable_Map_Pages.md#reading-energy-fn-keywords) | An energy, the function pages: how it shows in you | reading | Free, Seeker, Advisor | 7 | 7 |
@@ -1798,7 +1801,7 @@ These never change with the chart, so they are not variables. A page counts them
 ## M6 · Obsolete (was §8)
 
 <!-- GENERATED:datamap:obsolete START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 7eb100e494a7). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 3d0eea3d433d). Do not edit between the marks. -->
 
 272 rows: what the app holds and the new design does not use. Nothing here is deleted: the content stays where the row says it lives. Grouped by status. Reasons are quoted from the station as written. Nothing in this list is authored further until the owner rules on it.
 
@@ -1835,9 +1838,9 @@ Written, and no page of the new design opens it. The content is kept. Each row i
 | `GOD.family_brief` | variable, text.vocab | `GOD × 10` | 10 | GOD/\*.json · candidates.family_brief | Written, and no page of the new design draws it (ruling 11). settled from the code: no reader: FAMILY_BRIEF is exported by content/reading and imported by no screen | NO_DOOR |
 | `GOD.family_clause` | variable, text.reading | `GOD × 10` | 10 | GOD/\*.json · candidates.family_clause | Written, and no page of the new design draws it (ruling 11). settled from the code: no reader: FAMILY_CLAUSE is exported by content/reading and imported by no screen | NO_DOOR |
 | `GOD.family_element` | variable, text.reading | `GOD × 10` | 20 | GOD/\*.json · candidates.family_element | Written, and no page of the new design draws it (ruling 11). settled from the code: no reader: FAMILY_ELEMENT is exported by content/reading and imported by no screen. A walk matched 1 of 20 strings, which reads as a chance match | NO_DOOR |
-| `POSITION.defline` | variable, text.reading | `GOD·POSITION × 70` | 70 | POSITION/\*.json · candidates.defline | Ruling 1: a seat field. The content is written and the new energy page has no door to the seats list. Written, and no page of the new design draws it (ruling 11). settled from the code: static: its readers are JourneyStage.jsx:1138 and :1549, the older energy page and its seats list, which have no door with the switch on (the new energy page has two tiles, EP1) | NO_DOOR |
+| `POSITION.defline` | variable, text.reading | `GOD·POSITION × 70` | 70 | POSITION/\*.json · candidates.defline | Ruling 1: a seat field. The content is written and the new energy page has no door to the seats list. Written, and no page of the new design draws it (ruling 11). settled from the code: static: its readers are JourneyStage.jsx:1143 and :1554, the older energy page and its seats list, which have no door with the switch on (the new energy page has two tiles, EP1) | NO_DOOR |
 | `POSITION.reading` | variable, text.reading | `GOD·POSITION × 70` | 70 | POSITION/\*.json · candidates.reading | Ruling 1: a seat field. The content is written and the new energy page has no door to the seats list. Written, and no page of the new design draws it (ruling 11). text walk: 16 variants drawn only with the switch off. 3 seen with it on in the first walk, never in the deep walk | NO_DOOR |
-| `POSITION.teaser` | variable, text.reading | `GOD·POSITION × 70` | 70 | POSITION/\*.json · candidates.teaser | Ruling 1: a seat field. The content is written and the new energy page has no door to the seats list. Written, and no page of the new design draws it (ruling 11). settled from the code: static: its reader is JourneyStage.jsx:1138, the older energy page, which has no door with the switch on. A walk matched 1 of 70 strings, which reads as a chance match | NO_DOOR |
+| `POSITION.teaser` | variable, text.reading | `GOD·POSITION × 70` | 70 | POSITION/\*.json · candidates.teaser | Ruling 1: a seat field. The content is written and the new energy page has no door to the seats list. Written, and no page of the new design draws it (ruling 11). settled from the code: static: its reader is JourneyStage.jsx:1143, the older energy page, which has no door with the switch on. A walk matched 1 of 70 strings, which reads as a chance match | NO_DOOR |
 | `POSITION.domain_readings` | variable, text.reading | `GOD·POSITION × 70` | 160 | POSITION/\*.json · candidates.domain_readings | Ruling 1: a seat field. The content is written and the new energy page has no door to the seats list. Written, and no page of the new design draws it (ruling 11). text walk: drawn with the switch off, never with it on | NO_DOOR |
 | `POSITION.relations` | variable, text.reading | `GOD·POSITION × 70` | 70 | POSITION/\*.json · candidates.relations | Ruling 1: a seat field. The content is written and the new energy page has no door to the seats list. Written, and no page of the new design draws it (ruling 11). text walk: drawn with the switch off, never with it on | NO_DOOR |
 | `POSITION.turn_catalyst` | variable, text.reading | `GOD·POSITION × 70` | 70 | POSITION/\*.json · candidates.turn_catalyst | Ruling 1: a seat field. The content is written and the new energy page has no door to the seats list. Written, and no page of the new design draws it (ruling 11). text walk: drawn with the switch off, never with it on | NO_DOOR |
@@ -1869,7 +1872,7 @@ Written, and no page of the new design opens it. The content is kept. Each row i
 | `tpl_pill_title · pattern` | variable, text.template | `TEMPLATED × 1` | 1 | TEMPLATED/tpl_pill_title.json · candidates.pattern | Written, and no page of the new design draws it (ruling 11). settled from the code: the shelf pills of the older catalogue. No page of the new design prints the sentence (QA N2). A walk matched 1 of 0 strings, which reads as a chance match | NO_DOOR |
 | `tpl_section_teasers · pattern` | variable, text.template | `TEMPLATED × 1` | 1 | TEMPLATED/tpl_section_teasers.json · candidates.pattern | Written, and no page of the new design draws it (ruling 11). no reader in code: no table in src holds its text | NO_DOOR |
 | `tpl_section_teasers · balanced_lines` | variable, text.template | `TEMPLATED × 1` | 2 | TEMPLATED/tpl_section_teasers.json · candidates.balanced_lines | Written, and no page of the new design draws it (ruling 11). no reader in code: no table in src holds its text | NO_DOOR |
-| `tpl_share_coreline · pattern` | variable, text.template | `TEMPLATED × 1` | 1 | TEMPLATED/tpl_share_coreline.json · candidates.pattern | Ruling 21: the share card line is drawn nowhere. JourneyStage.jsx:1888 sits in the branch taken when SC_LIVE is false, and liveFlags.js sets it true. | NO_DOOR |
+| `tpl_share_coreline · pattern` | variable, text.template | `TEMPLATED × 1` | 1 | TEMPLATED/tpl_share_coreline.json · candidates.pattern | Ruling 21: the share card line is drawn nowhere. JourneyStage.jsx:1893 sits in the branch taken when SC_LIVE is false, and liveFlags.js sets it true. | NO_DOOR |
 | `tpl_type · five` | variable, text.template | `TEMPLATED × 1` | 2 | TEMPLATED/tpl_type.json · candidates.five | Written, and no page of the new design draws it (ruling 11). settled from the code: no file reads TYPE_LINE.five: journeyData.js:1031 to 1045 reads name, pattern, mode, needs and circle (QA2 B5) | NO_DOOR |
 | `code.archetypeSource.STEM_CARD_DATA` | variable, text.reading | `STEM × 10` | 307 | src/content/archetypeSource.js | The legacy fields of the table (subtitle, chips, yourNature.phrase, blocks, manual) are read by EnergyManualScreen.jsx only, on the route app-manual, which no door leads to. One field of the table is live and is not in this row: identity.elementIntro is sent to the Mentor (consultantPayload.js:148) and is the variable code.archetypeSource.STEM_CARD_DATA.elementIntro (ruling F). A second field of the table also reaches the Mentor: identity.archetypeLabel (components/dashboard/consultantPayload.js:76), the polarity, element and archetype name in one string. It is joined from facts the map already holds, so no variable was added for it. | NO_DOOR, NOT_IN_STATION |
 | `code.archetypeSource.TG_CARD_DATA` | variable, text.reading | `GOD × 10` | 247 | src/content/archetypeSource.js | Written, and no page of the new design draws it (ruling 11). read by dashboard/EnergyManualScreen.jsx:72 (route app-manual, no door) and by reading/readingResolve.js resolveEnergyReading, which no file calls | NO_DOOR, NOT_IN_STATION |
@@ -1880,8 +1883,8 @@ Written, and no page of the new design opens it. The content is kept. Each row i
 | `code.surfaceContent.ENERGY_TILE` | variable, text.reading | `ELEMENT × 5` | 5 | src/content/reading/surfaceContent.js | Written, and no page of the new design draws it (ruling 11). hook is station text. journeyData.js:407 puts pol on the model row as tag and only the dev bar prints it. art is a picture path The pol field holds the same words as the station field ELEMENT.energy_tile_tag (N4). | NO_DOOR, NOT_IN_STATION |
 | `code.surfaceContent.RIBBON_INTRO` | variable, text.reading | `ELEMENT × 5` | 5 | src/content/reading/surfaceContent.js | Written, and no page of the new design draws it (ruling 11). no importer: exported by content/reading/index.js and named by no other file | NO_DOOR, NOT_IN_STATION |
 | `tpl_depth · TEMPLATED · season_need` | variable, text.template | `TEMPLATED × 1` | 1 | TEMPLATED/tpl_depth.json · candidates.units["TEMPLATED tpl_depth · season_need.none"] | Settled by the engine and the code: no file builds this key (depthResolve.js builds GOD \<id> · season_need.\<state> only), and the main and young runs drew it for 0 of 51,000 charts. work/1b had it as a reader that no walk drew. | NO_DOOR |
-| `REMEDY.defline` | variable, text.reading | `REMEDY × 2` | 2 | CONDITION/{channel,refill}.json · candidates.defline | Written, and no code reads it. journeyData.js:128 DEFLINE holds the Channel and Refill lines, and its only readers (journeyData.js:273, JourneyStage.jsx:842) look up a condition, never a remedy. The base named the wordsheet as its reader. That page draws CONDITION.defline with CONDITION.appr_tail. Retired 2026-12-04 (the merge of the map). | NO_DOOR |
-| `GOD.keyword` | variable, text.vocab | `GOD × 10` | 10 | GOD/\*.json · candidates.keyword | Written, and no page of the new design draws it (rulings 1 and 11). Its only reader is the block WHO RUNS IT of the older domains section of an energy (components/journey/JourneyStage.jsx:1573 to 1576, the journey screen elsec with the part dom), which is the obsolete page legacy.energy.domains: no door of the new design opens it. The base had it as read with no reader named. Retired 2026-12-04 (the merge of the map). | NO_DOOR |
+| `REMEDY.defline` | variable, text.reading | `REMEDY × 2` | 2 | CONDITION/{channel,refill}.json · candidates.defline | Written, and no code reads it. journeyData.js:128 DEFLINE holds the Channel and Refill lines, and its only readers (journeyData.js:273, JourneyStage.jsx:844) look up a condition, never a remedy. The base named the wordsheet as its reader. That page draws CONDITION.defline with CONDITION.appr_tail. Retired 2026-12-04 (the merge of the map). | NO_DOOR |
+| `GOD.keyword` | variable, text.vocab | `GOD × 10` | 10 | GOD/\*.json · candidates.keyword | Written, and no page of the new design draws it (rulings 1 and 11). Its only reader is the block WHO RUNS IT of the older domains section of an energy (components/journey/JourneyStage.jsx:1578 to 1581, the journey screen elsec with the part dom), which is the obsolete page legacy.energy.domains: no door of the new design opens it. The base had it as read with no reader named. Retired 2026-12-04 (the merge of the map). | NO_DOOR |
 
 ### `old_design_only` · 20 rows
 
@@ -1891,8 +1894,8 @@ Drawn only where the design switch is off. To be deleted when the new design is 
 |---|---|---|---|---|---|---|
 | `ELEMENT_GOD.k2_functional` | variable, text.reading | `ELEMENT·GOD × 50` | 50 | ELEMENT_GOD/\*.json · candidates.k2_functional | Drawn only where the design switch is off. To be deleted on release (ruling 11). text walk: drawn with the switch off, never with it on | NO_DOOR |
 | `ELEMENT_GOD.k2_domain_readings` | variable, text.reading | `ELEMENT·GOD × 50` | 150 | ELEMENT_GOD/\*.json · candidates.k2_domain_readings | Drawn only where the design switch is off. To be deleted on release (ruling 11). text walk: 39 variants drawn only with the switch off. 1 seen with it on in the first walk, never in the deep walk | NO_DOOR |
-| `GOD.domains` | variable, text.vocab | `GOD × 10` | 30 | GOD/\*.json · candidates.domains | Drawn only where the design switch is off. To be deleted on release (ruling 11). settled from the code: vocabulary of the older seats list (Savings, Steady love, Self-reliance): its one reader is journeyData.js:768 for JourneyStage.jsx:1585, which has no door with the switch on (QA2 B5) | NO_DOOR |
-| `GOD.definition_line` | variable, text.reading | `GOD × 10` | 10 | GOD/\*.json · candidates.definition_line | Drawn only where the design switch is off. To be deleted on release (ruling 11). settled from the code: its two readers are off the new design: journey/DomainsViews.jsx:190 sits in DomainPage, rendered only when DOMAINS_V2 is true (JourneyStage.jsx:120 sets it false), and journeyData.js:765 feeds the older seats list (JourneyStage.jsx:1581). The one string a walk matched is a run a decade line also holds (QA2 B5) | NO_DOOR |
+| `GOD.domains` | variable, text.vocab | `GOD × 10` | 30 | GOD/\*.json · candidates.domains | Drawn only where the design switch is off. To be deleted on release (ruling 11). settled from the code: vocabulary of the older seats list (Savings, Steady love, Self-reliance): its one reader is journeyData.js:768 for JourneyStage.jsx:1590, which has no door with the switch on (QA2 B5) | NO_DOOR |
+| `GOD.definition_line` | variable, text.reading | `GOD × 10` | 10 | GOD/\*.json · candidates.definition_line | Drawn only where the design switch is off. To be deleted on release (ruling 11). settled from the code: its two readers are off the new design: journey/DomainsViews.jsx:190 sits in DomainPage, rendered only when DOMAINS_V2 is true (JourneyStage.jsx:120 sets it false), and journeyData.js:765 feeds the older seats list (JourneyStage.jsx:1586). The one string a walk matched is a run a decade line also holds (QA2 B5) | NO_DOOR |
 | `GOD.pole_catalyst` | variable, text.vocab | `GOD × 10` | 10 | GOD/\*.json · candidates.pole_catalyst | Drawn only where the design switch is off. To be deleted on release (ruling 11). short labels only: 7 of 10 seen with the switch off, 5 with it on | NO_DOOR |
 | `GOD.face_teaser` | variable, text.reading | `GOD × 10` | 10 | GOD/\*.json · candidates.face_teaser | Drawn only where the design switch is off. To be deleted on release (ruling 11). settled from the code: static: its reader is the older energy page and its seats list (JourneyStage.jsx), which have no door with the switch on | NO_DOOR |
 | `TG_PATTERN.reading` | variable, text.reading | `TG_PAIRING × 9` | 9 | TG_PATTERN/\*.json · candidates.reading | Drawn only where the design switch is off. To be deleted on release (ruling 11). text walk: drawn with the switch off, never with it on | NO_DOOR |
@@ -1902,7 +1905,7 @@ Drawn only where the design switch is off. To be deleted when the new design is 
 | `tpl_verdict_line · pattern` | variable, text.template | `TEMPLATED × 1` | 1 | TEMPLATED/tpl_verdict_line.json · candidates.pattern | Drawn only where the design switch is off. To be deleted on release (ruling 11). settled from the code: static: the pole and verb line of the older shelf pills | NO_DOOR |
 | `tpl_verdict_line · clauses` | variable, text.template | `ROLE_STATE × 8` | 12 | TEMPLATED/tpl_verdict_line.json · candidates.clauses | Drawn only where the design switch is off. To be deleted on release (ruling 11). settled from the code: static: the pole and verb line of the older shelf pills | NO_DOOR |
 | `legacy.manual` | page |   |   | src/components/dashboard/EnergyManualScreen.jsx. Its text: src/content STEM_CARD_DATA and TG_CARD_DATA, held in the station only as \_\_ore (STEM and GOD files) | The Energy Manual opens by its route alone. No door of the new design leads to it (work/1a/pages.json obsolete_pages, ruling 11). To be deleted on release. Replaced by: The readings of the new design: reading.daymaster.\*, reading.dm.\*, guidance.domain.\*, guidance.chapters.\*. | NO_DOOR |
-| `legacy.energy.domains` | page |   |   | src/components/journey/JourneyStage.jsx (the block elSec === 'dom', near line 1461) and EnergyJourney.jsx DomainMap and DomainTiles. Station: POSITION/\*.json and GOD/\*.json | The domains section of an energy (the journey screen elsec with the part dom) is still drawn by the journey stage, and no door of the new design opens it: the new energy page is two tiles (EP1) and its doors lead to the parts mech and fn only (JourneyStage.jsx:1048 to 1050. The door openSec('dom') at line 1067 and line 1129 sits in the branch the switch turns off). The dev hook \_\_journeyGo('elsec', el, 'dom') alone reaches it. Replaced by: guidance.domain.\* (the Domains reading in Guidance) and reading.energy.fn.where (the three doors of an energy to grow). | NO_DOOR |
+| `legacy.energy.domains` | page |   |   | src/components/journey/JourneyStage.jsx (the block elSec === 'dom', near line 1461) and EnergyJourney.jsx DomainMap and DomainTiles. Station: POSITION/\*.json and GOD/\*.json | The domains section of an energy (the journey screen elsec with the part dom) is still drawn by the journey stage, and no door of the new design opens it: the new energy page is two tiles (EP1) and its doors lead to the parts mech and fn only (JourneyStage.jsx:1053 to 1055. The door openSec('dom') at line 1067 and line 1129 sits in the branch the switch turns off). The dev hook \_\_journeyGo('elsec', el, 'dom') alone reaches it. Replaced by: guidance.domain.\* (the Domains reading in Guidance) and reading.energy.fn.where (the three doors of an energy to grow). | NO_DOOR |
 | `almanac.year.fallback.page` | page |   |   | src/components/dashboard/almanac/AlmanacViews.jsx · AlmanacYearB1, lines 535 to 543, 550 and 564 to 567 (TopAreas at 336, Ribbon at 217) | No longer reached (ruling Q12 of 4 December). Until then AlmanacYearB2.jsx:101 drew this older layout (Fallback, AlmanacYearB1) when the picked year had no reading or the model failed, and it opened on this year, not on the year picked. A year with no reading now opens the page almanac.year.unwritten in the new layout. AlmanacYearB1 stays in AlmanacViews.jsx with no caller, to be deleted on release. Replaced by: almanac.year and its three readings, and almanac.year.unwritten for a year with no reading (AlmanacYearB2.jsx). For the owner: A defect of the year switch to rule on (ruling 24). The need is on the year variables: one year sign and one lived form a year (JIAZI). |   |
 | `almanac.year.fallback.yr-sec` | page |   |   | src/components/dashboard/almanac/AlmanacViews.jsx · AlmanacYearB1, lines 532, 545 to 549, 551 and 555 to 563 | No longer reached (ruling Q12 of 4 December). Until then AlmanacYearB2.jsx:101 drew this older layout (Fallback, AlmanacYearB1) when the picked year had no reading or the model failed, and it opened on this year, not on the year picked. A year with no reading now opens the page almanac.year.unwritten in the new layout. AlmanacYearB1 stays in AlmanacViews.jsx with no caller, to be deleted on release. Replaced by: almanac.year and its three readings, and almanac.year.unwritten for a year with no reading (AlmanacYearB2.jsx). For the owner: A defect of the year switch to rule on (ruling 24). The need is on the year variables: one year sign and one lived form a year (JIAZI). |   |
 | `almanac.year.fallback.yr-close` | page |   |   | src/components/dashboard/almanac/AlmanacViews.jsx · AlmanacYearB1, line 552 | No longer reached (ruling Q12 of 4 December). Until then AlmanacYearB2.jsx:101 drew this older layout (Fallback, AlmanacYearB1) when the picked year had no reading or the model failed, and it opened on this year, not on the year picked. A year with no reading now opens the page almanac.year.unwritten in the new layout. AlmanacYearB1 stays in AlmanacViews.jsx with no caller, to be deleted on release. Replaced by: almanac.year and its three readings, and almanac.year.unwritten for a year with no reading (AlmanacYearB2.jsx). For the owner: A defect of the year switch to rule on (ruling 24). The need is on the year variables: one year sign and one lived form a year (JIAZI). |   |
@@ -2135,7 +2138,7 @@ A picture no page of the new design draws.
 | `image.pair_painting_3_2` | image, image | `STEM·ELEMENT × 50` | 5 | Elementum_App/public/concept-arts/pairs/pair_{py}_{el}.png | static: PAIR_ART is read at EnergyJourney.jsx:354 inside EnergyLadder, the older energy page, which has no door with the switch on. The 5 庚 files were not drawn on the 庚 chart. ASR-1 A: the scroll strip stands for it. Replaced by: image.scroll_strip. |
 | `image.fan_painting` | image, image | `STEM·ELEMENT × 50` | 5 | Elementum_App/public/concept-arts/pairs/fan_{py}_{el}.png | no file in src names fan_ |
 | `image.function_painting` | image, image | `FAMILY × 5` | 5 | Elementum_App/public/concept-arts/sections/fn_{fn}.png | FN_ART is defined in EnergyJourney.jsx:27 and never called |
-| `image.persona_painting` | image, image | `GOD × 10` | 0 | Elementum_App/public/concept-arts/personas/{god}.png | static: PERSONA_ART is drawn where EJ_LIVE and not DP2 (JourneyStage.jsx:1478). 0 of 10 files exist. ASR-2 A: the persona seal slot is hidden. |
+| `image.persona_painting` | image, image | `GOD × 10` | 0 | Elementum_App/public/concept-arts/personas/{god}.png | static: PERSONA_ART is drawn where EJ_LIVE and not DP2 (JourneyStage.jsx:1483). 0 of 10 files exist. ASR-2 A: the persona seal slot is hidden. |
 | `image.stem_thumbnail` | image, image |   | 1 | Elementum_App/public/Stem Thumbnail/\* | no file in src names it |
 | `image.brush_samples` | image, image |   | 10 | Elementum_App/public/brush-samples/\* | no file in src names it |
 | `image.background_references` | image, image |   | 20 | Elementum_App/public/ChatGPT_Backgrounds_v1/references/\* | no file in src names it |

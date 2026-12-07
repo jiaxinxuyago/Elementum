@@ -28,7 +28,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `reading.dm.energies`: Next card: claim of the Domains reading - code.DomainsViews.claim - TEMPLATED × 1 (text.template, from free, NOT_IN_STATION)
+- `reading.dm.type`: Next card: claim of the Domains reading - code.DomainsViews.claim - TEMPLATED × 1 (text.template, from free, NOT_IN_STATION)
 - `guidance.hub`: Scene headline - code.DomainsViews.claim - TEMPLATED × 1 (text.template, from free, singleton, NOT_IN_STATION). When: Domains: which parts of life carry the most weight
 
 ## Members of TEMPLATED × 1

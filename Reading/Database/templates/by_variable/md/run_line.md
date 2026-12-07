@@ -17,9 +17,9 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Fields that draw `CONDITION.run_line`, each as `[UI Field] - [Var] - [AXIS] × [Count]`:
 
-- none today: dormant, it waits behind the ladder reading: its only reader is FirstReading (components/journey/MergedViews.jsx:510), which JourneyStage.jsx:776 to 788 draws only when the type is not built, and journeyData.js:1030 builds the type for every chart
+- none today: dormant, it waits behind the ladder reading: its only reader is FirstReading (components/journey/MergedViews.jsx:510), which JourneyStage.jsx:778 to 790 draws only when the type is not built, and journeyData.js:1030 builds the type for every chart
 
-Note: Dormant: it cannot show today and nobody needs to write for it. It waits behind the ladder reading: its only reader is FirstReading (components/journey/MergedViews.jsx:510), which JourneyStage.jsx:776 to 788 draws only when the type is not built, and journeyData.js:1030 builds the type for every chart.
+Note: Dormant: it cannot show today and nobody needs to write for it. It waits behind the ladder reading: its only reader is FirstReading (components/journey/MergedViews.jsx:510), which JourneyStage.jsx:778 to 790 draws only when the type is not built, and journeyData.js:1030 builds the type for every chart.
 
 <!-- GENERATED:datamap:variable END -->
 

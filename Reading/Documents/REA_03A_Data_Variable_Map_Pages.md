@@ -2,9 +2,9 @@
 
 > **A generated companion of [REA_03](REA_03_Reading_Generation_Schema.md), the data variable map.** This file is written whole by `Elementum_App/tools/build-data-var-map.mjs` from `Reading/Database/datamap/pages.json`. Never edit it: change the source and run the tool. REA_03 holds the law, the flags, the totals, the axis catalogue, the variables, the obsolete list and the index of these pages (M5). The pages are a file of their own so that each document stays small enough for github.com to render.
 
-<!-- Made from Reading/Database/datamap/ (source hash 7eb100e494a7). -->
+<!-- Made from Reading/Database/datamap/ (source hash 3d0eea3d433d). -->
 
-136 pages and 1,050 fields, by area, then in the order of the source. A page id names a page template, not a numbered page: a reading whose page count changes with the chart is one template for each kind of page.
+139 pages and 1,074 fields, by area, then in the order of the source. A page id names a page template, not a numbered page: a reading whose page count changes with the chart is one template for each kind of page.
 
 How to read a table. The first column is the display form `[UI Field] - [Var] - [AXIS] × [Count]`, one row for each variable a field can draw. `(n to write)` means the variable is read for fewer members than its axis holds. `, each year sign` means the line is written again for every year. `no axis` is a derived number or date. A field with more than one row draws them together or picks between them. Where it picks, the last column says when. **From** is the lowest tier that sees the field, and a tier after "locked for" sees a lock in its place. **Marks** holds the flags of the variable, "singleton" for the reader's own persistent chart data drawn once, and "all shown" for a set every reader sees whole. A catalogue or an art page lists its singletons first. A field that one tier sees and the same tier meets locked has its reason under the table. The types, the flags and the axes are explained in REA_03.
 
@@ -12,7 +12,7 @@ How to read a table. The first column is the display form `[UI Field] - [Var] - 
 
 - **First run (12).** [`firstrun.loading`](#firstrun-loading), [`firstrun.step1`](#firstrun-step1), [`firstrun.step2`](#firstrun-step2), [`firstrun.step3`](#firstrun-step3), [`firstrun.step4`](#firstrun-step4), [`firstrun.step4a`](#firstrun-step4a), [`firstrun.step5`](#firstrun-step5), [`firstrun.step6`](#firstrun-step6), [`firstrun.step6a`](#firstrun-step6a), [`firstrun.step7`](#firstrun-step7), [`firstrun.step7a`](#firstrun-step7a), [`firstrun.welcome`](#firstrun-welcome)
 - **The revelation (6).** [`revelation.naming`](#revelation-naming), [`revelation.story.cond`](#revelation-story-cond), [`revelation.story.energy`](#revelation-story-energy), [`revelation.story.model`](#revelation-story-model), [`revelation.story.rx`](#revelation-story-rx), [`revelation.story.who`](#revelation-story-who)
-- **Reading (25).** [`reading.catalogue`](#reading-catalogue), [`reading.daymaster.claims`](#reading-daymaster-claims), [`reading.daymaster.edge`](#reading-daymaster-edge), [`reading.daymaster.five`](#reading-daymaster-five), [`reading.daymaster.head`](#reading-daymaster-head), [`reading.daymaster.run`](#reading-daymaster-run), [`reading.daymaster.sign`](#reading-daymaster-sign), [`reading.daymaster.type`](#reading-daymaster-type), [`reading.dm.condition`](#reading-dm-condition), [`reading.dm.core`](#reading-dm-core), [`reading.dm.energies`](#reading-dm-energies), [`reading.dm.run`](#reading-dm-run), [`reading.dm.who`](#reading-dm-who), [`reading.energy`](#reading-energy), [`reading.energy.fn.keywords`](#reading-energy-fn-keywords), [`reading.energy.fn.measures`](#reading-energy-fn-measures), [`reading.energy.fn.open`](#reading-energy-fn-open), [`reading.energy.fn.remedy`](#reading-energy-fn-remedy), [`reading.energy.fn.where`](#reading-energy-fn-where), [`reading.energy.own.hold`](#reading-energy-own-hold), [`reading.energy.own.nature`](#reading-energy-own-nature), [`reading.energy.own.why`](#reading-energy-own-why), [`reading.share`](#reading-share), [`reading.sheet`](#reading-sheet), [`reading.wordsheet`](#reading-wordsheet)
+- **Reading (28).** [`reading.catalogue`](#reading-catalogue), [`reading.daymaster.claims`](#reading-daymaster-claims), [`reading.daymaster.edge`](#reading-daymaster-edge), [`reading.daymaster.five`](#reading-daymaster-five), [`reading.daymaster.head`](#reading-daymaster-head), [`reading.daymaster.run`](#reading-daymaster-run), [`reading.daymaster.sign`](#reading-daymaster-sign), [`reading.daymaster.type`](#reading-daymaster-type), [`reading.dm.condition`](#reading-dm-condition), [`reading.dm.core`](#reading-dm-core), [`reading.dm.energies`](#reading-dm-energies), [`reading.dm.line`](#reading-dm-line), [`reading.dm.nature`](#reading-dm-nature), [`reading.dm.run`](#reading-dm-run), [`reading.dm.type`](#reading-dm-type), [`reading.dm.who`](#reading-dm-who), [`reading.energy`](#reading-energy), [`reading.energy.fn.keywords`](#reading-energy-fn-keywords), [`reading.energy.fn.measures`](#reading-energy-fn-measures), [`reading.energy.fn.open`](#reading-energy-fn-open), [`reading.energy.fn.remedy`](#reading-energy-fn-remedy), [`reading.energy.fn.where`](#reading-energy-fn-where), [`reading.energy.own.hold`](#reading-energy-own-hold), [`reading.energy.own.nature`](#reading-energy-own-nature), [`reading.energy.own.why`](#reading-energy-own-why), [`reading.share`](#reading-share), [`reading.sheet`](#reading-sheet), [`reading.wordsheet`](#reading-wordsheet)
 - **Guidance (28).** [`guidance.blueprint.open`](#guidance-blueprint-open), [`guidance.blueprint.pairings`](#guidance-blueprint-pairings), [`guidance.blueprint.runs`](#guidance-blueprint-runs), [`guidance.blueprint.season`](#guidance-blueprint-season), [`guidance.blueprint.seen`](#guidance-blueprint-seen), [`guidance.blueprint.structure`](#guidance-blueprint-structure), [`guidance.blueprint.unseen`](#guidance-blueprint-unseen), [`guidance.chapters.board`](#guidance-chapters-board), [`guidance.chapters.chapter`](#guidance-chapters-chapter), [`guidance.chapters.close`](#guidance-chapters-close), [`guidance.chapters.decade`](#guidance-chapters-decade), [`guidance.chapters.gap`](#guidance-chapters-gap), [`guidance.chapters.open`](#guidance-chapters-open), [`guidance.chapters.sections`](#guidance-chapters-sections), [`guidance.chapters.years`](#guidance-chapters-years), [`guidance.domain.decade`](#guidance-domain-decade), [`guidance.domain.how`](#guidance-domain-how), [`guidance.domain.locked`](#guidance-domain-locked), [`guidance.domain.open`](#guidance-domain-open), [`guidance.domain.seats`](#guidance-domain-seats), [`guidance.domain.year`](#guidance-domain-year), [`guidance.domains`](#guidance-domains), [`guidance.hub`](#guidance-hub), [`guidance.mentor`](#guidance-mentor), [`guidance.stars.close`](#guidance-stars-close), [`guidance.stars.guests`](#guidance-stars-guests), [`guidance.stars.open`](#guidance-stars-open), [`guidance.stars.years`](#guidance-stars-years)
 - **Codex (2).** [`codex.entry`](#codex-entry), [`codex.hub`](#codex-hub)
 - **Almanac (37).** [`almanac.day`](#almanac-day), [`almanac.day.cond.behind`](#almanac-day-cond-behind), [`almanac.day.cond.measures`](#almanac-day-cond-measures), [`almanac.day.cond.open`](#almanac-day-cond-open), [`almanac.day.cond.why.1`](#almanac-day-cond-why-1), [`almanac.day.cond.why.2`](#almanac-day-cond-why-2), [`almanac.day.sits.behind`](#almanac-day-sits-behind), [`almanac.day.sits.lands`](#almanac-day-sits-lands), [`almanac.day.sits.open`](#almanac-day-sits-open), [`almanac.day.sits.week`](#almanac-day-sits-week), [`almanac.day.sits.work.energy`](#almanac-day-sits-work-energy), [`almanac.day.sits.work.five`](#almanac-day-sits-work-five), [`almanac.day.sits.work.land`](#almanac-day-sits-work-land), [`almanac.hub`](#almanac-hub), [`almanac.month`](#almanac-month), [`almanac.month.lands.domains`](#almanac-month-lands-domains), [`almanac.month.lands.open`](#almanac-month-lands-open), [`almanac.month.sits.behind`](#almanac-month-sits-behind), [`almanac.month.sits.open`](#almanac-month-sits-open), [`almanac.month.sits.work.energy`](#almanac-month-sits-work-energy), [`almanac.month.sits.work.five`](#almanac-month-sits-work-five), [`almanac.month.sits.work.land`](#almanac-month-sits-work-land), [`almanac.year`](#almanac-year), [`almanac.year.unwritten`](#almanac-year-unwritten), [`almanac.year.energy.close`](#almanac-year-energy-close), [`almanac.year.energy.open`](#almanac-year-energy-open), [`almanac.year.energy.portrait`](#almanac-year-energy-portrait), [`almanac.year.energy.reactions`](#almanac-year-energy-reactions), [`almanac.year.energy.signs`](#almanac-year-energy-signs), [`almanac.year.measures.domain`](#almanac-year-measures-domain), [`almanac.year.measures.open`](#almanac-year-measures-open), [`almanac.year.zodiac.animal`](#almanac-year-zodiac-animal), [`almanac.year.zodiac.months`](#almanac-year-zodiac-months), [`almanac.year.zodiac.open`](#almanac-year-zodiac-open), [`almanac.year.zodiac.stars`](#almanac-year-zodiac-stars), [`almanac.year.zodiac.meetings`](#almanac-year-zodiac-meetings), [`almanac.year.zodiac.turns`](#almanac-year-zodiac-turns)
@@ -316,7 +316,7 @@ Reading page · Free, Seeker, Advisor · 10 fields · component `LadderReading`.
 
 Fixed, the same for every reader: 4 interface labels, 0 icons, 0 pictures, 0 marks.
 
-## Reading · 25 pages, 285 fields
+## Reading · 28 pages, 309 fields
 
 <a id="reading-catalogue"></a>
 
@@ -371,11 +371,11 @@ Fixed, the same for every reader: 26 interface labels, 5 icons, 2 pictures, 0 ma
 
 <a id="reading-daymaster-claims"></a>
 
-### `reading.daymaster.claims` · Day Master page (the name door): claims
+### `reading.daymaster.claims` · Day Master page (the seven-section page): claims
 
 Reading page · Free, Seeker, Advisor · 7 fields · component `DayMasterPage`.
 
-Note: Two Day Master readings are live at once. This page belongs to the one behind the name on the catalogue (DayMasterPage, MergedViews.jsx:108). The other, reading.dm.\*, opens behind the seal in the wheel (RunSequence.jsx). Overlap, the variables this page draws that the other reading also draws: image.dm_stage (reading.dm.condition). image.dm_painting (reading.dm.who). STEM.inscription (reading.dm.who). STEM.yourNature_desc (reading.dm.condition, core). STEM.ladder (reading.dm.core). STEM.dm_claims (reading.dm.core).
+Note: On the dev link the name on the catalogue opens the guided reading reading.dm.\* (F12, owner Q13), and this page is reached by the dev door \_\_journeyGo('daymaster'). On elementum.life the name is not a door, and the Archetype chip on the catalogue (TypeChips) opens it. Its blocks that the guided reading did not show are folded into reading.dm.line, reading.dm.nature, reading.dm.core and reading.dm.type on the dev link (work/16/FOLD.md). Overlap, the variables this page draws that the guided reading also draws: derived.reader_progress (reading.dm.condition, core, energies, line, nature, run, type, who). image.dm_stage (reading.dm.condition, type). image.dm_painting (reading.dm.who). STEM.inscription (reading.dm.who). STEM.yourNature_desc (reading.dm.condition, core). STEM.ladder (reading.dm.core, line, nature, type). STEM.dm_claims (reading.dm.core, nature).
 
 | Field - Var - Axis × Count | Type | From | Marks | When |
 |---|---|---|---|---|
@@ -392,11 +392,11 @@ Fixed, the same for every reader: 4 interface labels, 2 icons, 1 picture, 0 mark
 
 <a id="reading-daymaster-edge"></a>
 
-### `reading.daymaster.edge` · Day Master page (the name door): edge
+### `reading.daymaster.edge` · Day Master page (the seven-section page): edge
 
 Reading page · Free, Seeker, Advisor · 5 fields · component `DayMasterPage`.
 
-Note: Two Day Master readings are live at once. This page belongs to the one behind the name on the catalogue (DayMasterPage, MergedViews.jsx:108). The other, reading.dm.\*, opens behind the seal in the wheel (RunSequence.jsx). Overlap, the variables this page draws that the other reading also draws: image.dm_stage (reading.dm.condition). image.dm_painting (reading.dm.who).
+Note: On the dev link the name on the catalogue opens the guided reading reading.dm.\* (F12, owner Q13), and this page is reached by the dev door \_\_journeyGo('daymaster'). On elementum.life the name is not a door, and the Archetype chip on the catalogue (TypeChips) opens it. Its blocks that the guided reading did not show are folded into reading.dm.line, reading.dm.nature, reading.dm.core and reading.dm.type on the dev link (work/16/FOLD.md). Overlap, the variables this page draws that the guided reading also draws: derived.reader_progress (reading.dm.condition, core, energies, line, nature, run, type, who). image.dm_stage (reading.dm.condition, type). STEM.dm_mechanism (reading.dm.line). image.dm_painting (reading.dm.who).
 
 | Field - Var - Axis × Count | Type | From | Marks |
 |---|---|---|---|
@@ -410,11 +410,11 @@ Fixed, the same for every reader: 3 interface labels, 2 icons, 1 picture, 0 mark
 
 <a id="reading-daymaster-five"></a>
 
-### `reading.daymaster.five` · Day Master page (the name door): five
+### `reading.daymaster.five` · Day Master page (the seven-section page): five
 
 Reading page · Free, Seeker, Advisor · 14 fields · component `DayMasterPage`.
 
-Note: Two Day Master readings are live at once. This page belongs to the one behind the name on the catalogue (DayMasterPage, MergedViews.jsx:108). The other, reading.dm.\*, opens behind the seal in the wheel (RunSequence.jsx). Overlap, the variables this page draws that the other reading also draws: image.dm_stage (reading.dm.condition). image.dot_sign (reading.dm.core, energies). icon.el (reading.dm.core, energies). code.archetypeSchema.ELEMENTS (reading.dm.core, energies, run). code.k2.K2_FUNCTIONS (reading.dm.energies, run). derived.percent_of_chart (reading.dm.core, energies, run). image.scroll_strip (reading.dm.core). STEM.ladder (reading.dm.core). icon.ic-condition (reading.dm.run).
+Note: On the dev link the name on the catalogue opens the guided reading reading.dm.\* (F12, owner Q13), and this page is reached by the dev door \_\_journeyGo('daymaster'). On elementum.life the name is not a door, and the Archetype chip on the catalogue (TypeChips) opens it. Its blocks that the guided reading did not show are folded into reading.dm.line, reading.dm.nature, reading.dm.core and reading.dm.type on the dev link (work/16/FOLD.md). Overlap, the variables this page draws that the guided reading also draws: derived.reader_progress (reading.dm.condition, core, energies, line, nature, run, type, who). image.dm_stage (reading.dm.condition, type). image.dot_sign (reading.dm.core, energies). icon.el (reading.dm.core, energies). code.archetypeSchema.ELEMENTS (reading.dm.core, energies, run, type). code.k2.K2_FUNCTIONS (reading.dm.energies, run, type). derived.percent_of_chart (reading.dm.core, energies, run). image.scroll_strip (reading.dm.core). STEM.ladder (reading.dm.core, line, nature, type). icon.ic-condition (reading.dm.run). tpl_ladder · try (reading.dm.type). tpl_ladder · try_bridged (reading.dm.type). tpl_ladder · bridge (reading.dm.type).
 
 | Field - Var - Axis × Count | Type | From | Marks | When |
 |---|---|---|---|---|
@@ -445,11 +445,11 @@ Fixed, the same for every reader: 6 interface labels, 2 icons, 1 picture, 0 mark
 
 <a id="reading-daymaster-head"></a>
 
-### `reading.daymaster.head` · Day Master page (the name door): head
+### `reading.daymaster.head` · Day Master page (the seven-section page): head
 
 Reading page · Free, Seeker, Advisor · 9 fields · component `DayMasterPage`.
 
-Note: Two Day Master readings are live at once. This page belongs to the one behind the name on the catalogue (DayMasterPage, MergedViews.jsx:108). The other, reading.dm.\*, opens behind the seal in the wheel (RunSequence.jsx). Overlap, the variables this page draws that the other reading also draws: image.dm_stage (reading.dm.condition). STEM.archetype_name (reading.dm.condition, core, energies, run, who). STEM.ladder (reading.dm.core). derived.dm_name (reading.dm.who).
+Note: On the dev link the name on the catalogue opens the guided reading reading.dm.\* (F12, owner Q13), and this page is reached by the dev door \_\_journeyGo('daymaster'). On elementum.life the name is not a door, and the Archetype chip on the catalogue (TypeChips) opens it. Its blocks that the guided reading did not show are folded into reading.dm.line, reading.dm.nature, reading.dm.core and reading.dm.type on the dev link (work/16/FOLD.md). Overlap, the variables this page draws that the guided reading also draws: derived.reader_progress (reading.dm.condition, core, energies, line, nature, run, type, who). image.dm_stage (reading.dm.condition, type). image.stem_medallion (reading.dm.type). STEM.archetype_name (reading.dm.condition, core, energies, line, nature, run, type, who). STEM.ladder (reading.dm.core, line, nature, type). derived.dm_name (reading.dm.line, who). STEM.manifesto (reading.dm.line). tpl_ladder · naming_footnote (reading.dm.line).
 
 | Field - Var - Axis × Count | Type | From | Marks | When |
 |---|---|---|---|---|
@@ -468,11 +468,11 @@ Fixed, the same for every reader: 3 interface labels, 2 icons, 1 picture, 0 mark
 
 <a id="reading-daymaster-run"></a>
 
-### `reading.daymaster.run` · Day Master page (the name door): run
+### `reading.daymaster.run` · Day Master page (the seven-section page): run
 
 Reading page · Free, Seeker, Advisor · 5 fields · component `DayMasterPage`.
 
-Note: Two Day Master readings are live at once. This page belongs to the one behind the name on the catalogue (DayMasterPage, MergedViews.jsx:108). The other, reading.dm.\*, opens behind the seal in the wheel (RunSequence.jsx). Overlap, the variables this page draws that the other reading also draws: image.dm_stage (reading.dm.condition).
+Note: On the dev link the name on the catalogue opens the guided reading reading.dm.\* (F12, owner Q13), and this page is reached by the dev door \_\_journeyGo('daymaster'). On elementum.life the name is not a door, and the Archetype chip on the catalogue (TypeChips) opens it. Its blocks that the guided reading did not show are folded into reading.dm.line, reading.dm.nature, reading.dm.core and reading.dm.type on the dev link (work/16/FOLD.md). Overlap, the variables this page draws that the guided reading also draws: derived.reader_progress (reading.dm.condition, core, energies, line, nature, run, type, who). image.dm_stage (reading.dm.condition, type).
 
 | Field - Var - Axis × Count | Type | From | Marks |
 |---|---|---|---|
@@ -486,11 +486,11 @@ Fixed, the same for every reader: 5 interface labels, 2 icons, 1 picture, 0 mark
 
 <a id="reading-daymaster-sign"></a>
 
-### `reading.daymaster.sign` · Day Master page (the name door): sign
+### `reading.daymaster.sign` · Day Master page (the seven-section page): sign
 
 Reading page · Free, Seeker, Advisor · 9 fields · component `DayMasterPage`.
 
-Note: Two Day Master readings are live at once. This page belongs to the one behind the name on the catalogue (DayMasterPage, MergedViews.jsx:108). The other, reading.dm.\*, opens behind the seal in the wheel (RunSequence.jsx). Overlap, the variables this page draws that the other reading also draws: image.dm_stage (reading.dm.condition). image.dm_painting (reading.dm.who). image.dot_sign (reading.dm.core, energies). icon.el (reading.dm.core, energies). code.archetypeSchema.ELEMENTS (reading.dm.core, energies, run). STEM.dm_overview (reading.dm.who).
+Note: On the dev link the name on the catalogue opens the guided reading reading.dm.\* (F12, owner Q13), and this page is reached by the dev door \_\_journeyGo('daymaster'). On elementum.life the name is not a door, and the Archetype chip on the catalogue (TypeChips) opens it. Its blocks that the guided reading did not show are folded into reading.dm.line, reading.dm.nature, reading.dm.core and reading.dm.type on the dev link (work/16/FOLD.md). Overlap, the variables this page draws that the guided reading also draws: derived.reader_progress (reading.dm.condition, core, energies, line, nature, run, type, who). image.dm_stage (reading.dm.condition, type). image.dm_painting (reading.dm.who). image.dot_sign (reading.dm.core, energies). icon.el (reading.dm.core, energies). code.archetypeSchema.ELEMENTS (reading.dm.core, energies, run, type). tpl_ladder · element_heading (reading.dm.core). STEM.dm_overview (reading.dm.who).
 
 | Field - Var - Axis × Count | Type | From | Marks |
 |---|---|---|---|
@@ -508,11 +508,11 @@ Fixed, the same for every reader: 4 interface labels, 2 icons, 1 picture, 0 mark
 
 <a id="reading-daymaster-type"></a>
 
-### `reading.daymaster.type` · Day Master page (the name door): type
+### `reading.daymaster.type` · Day Master page (the seven-section page): type
 
 Reading page · Free, Seeker, Advisor · 11 fields · component `DayMasterPage`.
 
-Note: Two Day Master readings are live at once. This page belongs to the one behind the name on the catalogue (DayMasterPage, MergedViews.jsx:108). The other, reading.dm.\*, opens behind the seal in the wheel (RunSequence.jsx). Overlap, the variables this page draws that the other reading also draws: image.dm_stage (reading.dm.condition). STEM.archetype_name (reading.dm.condition, core, energies, run, who). code.k2.K2_FUNCTIONS (reading.dm.energies, run). code.archetypeSchema.ELEMENTS (reading.dm.core, energies, run). STEM.ladder (reading.dm.core).
+Note: On the dev link the name on the catalogue opens the guided reading reading.dm.\* (F12, owner Q13), and this page is reached by the dev door \_\_journeyGo('daymaster'). On elementum.life the name is not a door, and the Archetype chip on the catalogue (TypeChips) opens it. Its blocks that the guided reading did not show are folded into reading.dm.line, reading.dm.nature, reading.dm.core and reading.dm.type on the dev link (work/16/FOLD.md). Overlap, the variables this page draws that the guided reading also draws: derived.reader_progress (reading.dm.condition, core, energies, line, nature, run, type, who). image.dm_stage (reading.dm.condition, type). tpl_type · name (reading.dm.type). STEM.archetype_name (reading.dm.condition, core, energies, line, nature, run, type, who). code.k2.K2_FUNCTIONS (reading.dm.energies, run, type). tpl_ladder · mode_plain (reading.dm.type). tpl_ladder · need_pattern (reading.dm.type). code.archetypeSchema.ELEMENTS (reading.dm.core, energies, run, type). tpl_ladder · need_phrase (reading.dm.type). STEM.ladder (reading.dm.core, line, nature, type). tpl_type · pattern (reading.dm.type). tpl_type · mode (reading.dm.type). tpl_type · needs (reading.dm.type). tpl_ladder · try (reading.dm.type). tpl_ladder · try_bridged (reading.dm.type). tpl_ladder · bridge (reading.dm.type). image.stem_medallion (reading.dm.type). derived.circle_seat (reading.dm.type). tpl_type · circle (reading.dm.type). tpl_ladder · circle_close (reading.dm.type).
 
 | Field - Var - Axis × Count | Type | From | Marks | When |
 |---|---|---|---|---|
@@ -551,7 +551,7 @@ Fixed, the same for every reader: 5 interface labels, 3 icons, 1 picture, 0 mark
 
 Reading page · Free, Seeker, Advisor · 8 fields · component `RunSequence`.
 
-Note: Two Day Master readings are live at once. This page belongs to the one behind the seal in the wheel (RunSequence.jsx). The other, reading.daymaster.\*, opens behind the name on the catalogue (DayMasterPage). Overlap, the variables this page draws that the other reading also draws: STEM.archetype_name (reading.daymaster.head, type). image.dm_stage (reading.daymaster.claims, edge, five, head, run, sign, type). STEM.yourNature_desc (reading.daymaster.claims).
+Note: This page belongs to the guided Day Master reading, behind the seal in the wheel and, on the dev link, behind the name on the catalogue too (F12, owner Q13). Overlap, the variables this page draws that the seven-section page (reading.daymaster.\*) also draws: derived.reader_progress (reading.daymaster.claims, edge, five, head, run, sign, type). STEM.archetype_name (reading.daymaster.head, type). image.dm_stage (reading.daymaster.claims, edge, five, head, run, sign, type). STEM.yourNature_desc (reading.daymaster.claims).
 
 | Field - Var - Axis × Count | Type | From | Marks | When |
 |---|---|---|---|---|
@@ -571,9 +571,9 @@ Fixed, the same for every reader: 5 interface labels, 2 icons, 1 picture, 0 mark
 
 ### `reading.dm.core` · Day Master reading: its core energy
 
-Reading page · Free, Seeker, Advisor · 12 fields · component `RunSequence`.
+Reading page · Free, Seeker, Advisor · 13 fields · component `RunSequence`.
 
-Note: Two Day Master readings are live at once. This page belongs to the one behind the seal in the wheel (RunSequence.jsx). The other, reading.daymaster.\*, opens behind the name on the catalogue (DayMasterPage). Overlap, the variables this page draws that the other reading also draws: STEM.archetype_name (reading.daymaster.head, type). image.scroll_strip (reading.daymaster.five). image.dot_sign (reading.daymaster.five, sign). icon.el (reading.daymaster.five, sign). code.archetypeSchema.ELEMENTS (reading.daymaster.five, sign, type). derived.percent_of_chart (reading.daymaster.five). STEM.ladder (reading.daymaster.claims, five, head, type). STEM.yourNature_desc (reading.daymaster.claims). STEM.dm_claims (reading.daymaster.claims).
+Note: This page belongs to the guided Day Master reading, behind the seal in the wheel and, on the dev link, behind the name on the catalogue too (F12, owner Q13). Overlap, the variables this page draws that the seven-section page (reading.daymaster.\*) also draws: derived.reader_progress (reading.daymaster.claims, edge, five, head, run, sign, type). STEM.archetype_name (reading.daymaster.head, type). image.scroll_strip (reading.daymaster.five). image.dot_sign (reading.daymaster.five, sign). icon.el (reading.daymaster.five, sign). code.archetypeSchema.ELEMENTS (reading.daymaster.five, sign, type). derived.percent_of_chart (reading.daymaster.five). tpl_ladder · element_heading (reading.daymaster.sign). STEM.ladder (reading.daymaster.claims, five, head, type). STEM.yourNature_desc (reading.daymaster.claims). STEM.dm_claims (reading.daymaster.claims).
 
 | Field - Var - Axis × Count | Type | From | Marks | When |
 |---|---|---|---|---|
@@ -587,6 +587,7 @@ Note: Two Day Master readings are live at once. This page belongs to the one beh
 | Core energy: element name and character - code.journeyData.EL_HZ - ELEMENT × 5 | text.vocab | Free | NOT_IN_STATION, singleton | the character beside the name |
 | Core energy: share of the chart - derived.percent_of_chart - no axis | derived | Free | singleton |   |
 | Core energy: share brush mark - metric.element_share.percent - ELEMENT × 5 | metric | Free | singleton |   |
+| What the core element is - tpl_ladder · element_heading - ELEMENT × 5 | text.reading | Free |   |   |
 | Core energy: headline - ELEMENT_PAIR.head - ELEMENT·PAIR × 25 | text.reading | Free |   | a yang Day Master |
 | Core energy: headline - ELEMENT_PAIR.head_yin - ELEMENT·PAIR × 25 | text.reading | Free |   | a yin Day Master |
 | Core energy: headline - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Free | NOT_IN_STATION | fills {El} |
@@ -604,9 +605,9 @@ Fixed, the same for every reader: 3 interface labels, 2 icons, 1 picture, 1 mark
 
 ### `reading.dm.energies` · Day Master reading: grow and release (two pages, one template)
 
-Reading page · Free, Seeker, Advisor · 16 fields · component `RunSequence`.
+Reading page · Free, Seeker, Advisor · 15 fields · component `RunSequence`.
 
-Note: Two Day Master readings are live at once. This page belongs to the one behind the seal in the wheel (RunSequence.jsx). The other, reading.daymaster.\*, opens behind the name on the catalogue (DayMasterPage). Overlap, the variables this page draws that the other reading also draws: STEM.archetype_name (reading.daymaster.head, type). code.k2.K2_FUNCTIONS (reading.daymaster.five, type). code.archetypeSchema.ELEMENTS (reading.daymaster.five, sign, type). image.dot_sign (reading.daymaster.five, sign). icon.el (reading.daymaster.five, sign). derived.percent_of_chart (reading.daymaster.five).
+Note: This page belongs to the guided Day Master reading, behind the seal in the wheel and, on the dev link, behind the name on the catalogue too (F12, owner Q13). Overlap, the variables this page draws that the seven-section page (reading.daymaster.\*) also draws: derived.reader_progress (reading.daymaster.claims, edge, five, head, run, sign, type). STEM.archetype_name (reading.daymaster.head, type). code.k2.K2_FUNCTIONS (reading.daymaster.five, type). code.archetypeSchema.ELEMENTS (reading.daymaster.five, sign, type). image.dot_sign (reading.daymaster.five, sign). icon.el (reading.daymaster.five, sign). derived.percent_of_chart (reading.daymaster.five).
 
 | Field - Var - Axis × Count | Type | From | Marks | When |
 |---|---|---|---|---|
@@ -636,10 +637,48 @@ Note: Two Day Master readings are live at once. This page belongs to the one beh
 | Energy row: face text - STEM.gifts - STEM × 10 | text.reading | Free |   | the text of the gift |
 | Energy row: face text - STEM.shadows - STEM × 10 | text.reading | Free |   | the text of the shadow |
 | Energy row: face text - ELEMENT_PAIR.cta_verdict - ELEMENT·PAIR × 25 | text.teaser | Free |   | when the pool has no face at that door |
-| Next card: claim of the Domains reading - code.DomainsViews.claim - TEMPLATED × 1 | text.template | Free | NOT_IN_STATION |   |
-| Next card: claim of the Domains reading - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Free | NOT_IN_STATION | fills the one or two parts of life |
 
-Fixed, the same for every reader: 9 interface labels, 5 icons, 2 pictures, 0 marks.
+Fixed, the same for every reader: 7 interface labels, 5 icons, 1 picture, 0 marks.
+
+<a id="reading-dm-line"></a>
+
+### `reading.dm.line` · Day Master reading: the Day Master in its own lines, and its edge
+
+Reading page · Free, Seeker, Advisor · 7 fields · component `RunSequence`.
+
+Note: The head card and the edge card of the seven-section Day Master page (reading.daymaster.head, reading.daymaster.edge), folded into this reading on the dev link (F12, owner Q13). The plate, the taichi marks and the edge painting were not folded. Overlap, the variables this page draws that the seven-section page (reading.daymaster.\*) also draws: derived.reader_progress (reading.daymaster.claims, edge, five, head, run, sign, type). STEM.archetype_name (reading.daymaster.head, type). STEM.ladder (reading.daymaster.claims, five, head, type). derived.dm_name (reading.daymaster.head). STEM.manifesto (reading.daymaster.head). tpl_ladder · naming_footnote (reading.daymaster.head). STEM.dm_mechanism (reading.daymaster.edge).
+
+| Field - Var - Axis × Count | Type | From | Marks | When |
+|---|---|---|---|---|
+| Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Free |   |   |
+| Back row: Day Master name - STEM.archetype_name - STEM × 10 | text.vocab | Free |   |   |
+| Element line - STEM.ladder - STEM × 10 | text.reading | Free |   |   |
+| Element line - derived.dm_name - STEM × 10 | derived | Free |   | when the stem has no element line: the stem, its polarity and element in capitals |
+| Recognition line - STEM.ladder - STEM × 10 | text.reading | Free |   |   |
+| Manifesto - STEM.manifesto - STEM × 10 | text.reading | Free |   |   |
+| Foot line: what a Day Master is - tpl_ladder · naming_footnote - TEMPLATED × 1 | text.reading | Free |   |   |
+| How your edge is built - STEM.dm_mechanism - STEM × 10 | text.reading | Free |   |   |
+
+Fixed, the same for every reader: 3 interface labels, 2 icons, 1 picture, 0 marks.
+
+<a id="reading-dm-nature"></a>
+
+### `reading.dm.nature` · Day Master reading: its nature
+
+Reading page · Free, Seeker, Advisor · 5 fields · component `RunSequence`.
+
+Note: The card Your nature of the seven-section Day Master page (reading.daymaster.claims), folded into this reading on the dev link (F12, owner Q13). The inscription and the baseline nature were already on pages 1 and 2. The nature painting was not folded. Overlap, the variables this page draws that the seven-section page (reading.daymaster.\*) also draws: derived.reader_progress (reading.daymaster.claims, edge, five, head, run, sign, type). STEM.archetype_name (reading.daymaster.head, type). STEM.ladder (reading.daymaster.claims, five, head, type). STEM.dm_claims (reading.daymaster.claims).
+
+| Field - Var - Axis × Count | Type | From | Marks | When |
+|---|---|---|---|---|
+| Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Free |   |   |
+| Back row: Day Master name - STEM.archetype_name - STEM × 10 | text.vocab | Free |   |   |
+| As line - STEM.ladder - STEM × 10 | text.reading | Free |   |   |
+| You might notice: the lines - STEM.ladder - STEM × 10 | text.reading | Free |   | the first line, the row behaviour |
+| You might notice: the lines - STEM.dm_claims - STEM × 10 | text.reading | Free |   | the second and third lines, the two claims |
+| Contrast line - STEM.ladder - STEM × 10 | text.reading | Free |   |   |
+
+Fixed, the same for every reader: 3 interface labels, 2 icons, 1 picture, 0 marks.
 
 <a id="reading-dm-run"></a>
 
@@ -647,7 +686,7 @@ Fixed, the same for every reader: 9 interface labels, 5 icons, 2 pictures, 0 mar
 
 Reading page · Free, Seeker, Advisor · 17 fields · component `RunSequence`.
 
-Note: Two Day Master readings are live at once. This page belongs to the one behind the seal in the wheel (RunSequence.jsx). The other, reading.daymaster.\*, opens behind the name on the catalogue (DayMasterPage). Overlap, the variables this page draws that the other reading also draws: STEM.archetype_name (reading.daymaster.head, type). icon.ic-condition (reading.daymaster.five). derived.percent_of_chart (reading.daymaster.five). code.k2.K2_FUNCTIONS (reading.daymaster.five, type). code.archetypeSchema.ELEMENTS (reading.daymaster.five, sign, type).
+Note: This page belongs to the guided Day Master reading, behind the seal in the wheel and, on the dev link, behind the name on the catalogue too (F12, owner Q13). Overlap, the variables this page draws that the seven-section page (reading.daymaster.\*) also draws: derived.reader_progress (reading.daymaster.claims, edge, five, head, run, sign, type). STEM.archetype_name (reading.daymaster.head, type). icon.ic-condition (reading.daymaster.five). derived.percent_of_chart (reading.daymaster.five). code.k2.K2_FUNCTIONS (reading.daymaster.five, type). code.archetypeSchema.ELEMENTS (reading.daymaster.five, sign, type).
 
 | Field - Var - Axis × Count | Type | From | Marks | When |
 |---|---|---|---|---|
@@ -682,13 +721,54 @@ Note: Two Day Master readings are live at once. This page belongs to the one beh
 
 Fixed, the same for every reader: 14 interface labels, 5 icons, 1 picture, 1 mark.
 
+<a id="reading-dm-type"></a>
+
+### `reading.dm.type` · Day Master reading: your type, the step to start with and the circle
+
+Reading page · Free, Seeker, Advisor · 12 fields · component `RunSequence`.
+
+Note: The card Your type of the seven-section Day Master page (reading.daymaster.type), folded into this reading on the dev link as its last page (F12, owner Q13), with its two doors. Overlap, the variables this page draws that the seven-section page (reading.daymaster.\*) also draws: derived.reader_progress (reading.daymaster.claims, edge, five, head, run, sign, type). STEM.archetype_name (reading.daymaster.head, type). image.dm_stage (reading.daymaster.claims, edge, five, head, run, sign, type). tpl_type · name (reading.daymaster.type). code.k2.K2_FUNCTIONS (reading.daymaster.five, type). tpl_ladder · mode_plain (reading.daymaster.type). tpl_ladder · need_pattern (reading.daymaster.type). code.archetypeSchema.ELEMENTS (reading.daymaster.five, sign, type). tpl_ladder · need_phrase (reading.daymaster.type). STEM.ladder (reading.daymaster.claims, five, head, type). tpl_type · pattern (reading.daymaster.type). tpl_type · mode (reading.daymaster.type). tpl_type · needs (reading.daymaster.type). tpl_ladder · try (reading.daymaster.five, type). tpl_ladder · try_bridged (reading.daymaster.five, type). tpl_ladder · bridge (reading.daymaster.five, type). image.stem_medallion (reading.daymaster.head, type). derived.circle_seat (reading.daymaster.type). tpl_type · circle (reading.daymaster.type). tpl_ladder · circle_close (reading.daymaster.type).
+
+| Field - Var - Axis × Count | Type | From | Marks | When |
+|---|---|---|---|---|
+| Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Free |   |   |
+| Back row: Day Master name - STEM.archetype_name - STEM × 10 | text.vocab | Free |   |   |
+| Page ground: stage painting - image.dm_stage - STEM × 10 | image | Free | singleton |   |
+| Type label - tpl_type · name - TEMPLATED × 1 | text.template | Free | singleton |   |
+| Type label - STEM.archetype_name - STEM × 10 | text.vocab | Free | singleton | fills {Archetype} |
+| Type label - code.k2.K2_FUNCTIONS - FAMILY × 5 | text.vocab | Free | NOT_IN_STATION, singleton | fills {Fn} |
+| Mode line - tpl_ladder · mode_plain - FAMILY × 5 | text.vocab | Free |   |   |
+| Need line - tpl_ladder · need_pattern - TEMPLATED × 1 | text.template | Free |   |   |
+| Need line - code.k2.K2_FUNCTIONS - FAMILY × 5 | text.vocab | Free | NOT_IN_STATION | fills {Mode} |
+| Need line - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Free | NOT_IN_STATION | fills {El} |
+| Need line - tpl_ladder · need_phrase - FAMILY × 5 | text.vocab | Free |   | fills {phrase} |
+| Need line - STEM.ladder - STEM × 10 | text.reading | Free |   | fills {phrase} where the stem has its own row |
+| Type line (a Balanced chart) - tpl_type · pattern - TEMPLATED × 1 | text.template | Free |   |   |
+| Type line (a Balanced chart) - code.k2.K2_FUNCTIONS - FAMILY × 5 | text.vocab | Free | NOT_IN_STATION | fills {Fn} |
+| Type line (a Balanced chart) - tpl_type · mode - FAMILY × 5 | text.vocab | Free |   | fills {mode} |
+| Type line (a Balanced chart) - tpl_type · needs - NEED_STATE × 7 | text.template | Free | SPECIAL_FAMILY | fills {needs}, the form balanced |
+| Start here: the step - tpl_ladder · try - FAMILY·POLE × 15 | text.reading | Free |   | the step to grow the function of the needed energy |
+| Start here: the step - tpl_ladder · try_bridged - FAMILY·BRIDGE × 10 | text.reading | Free | SPECIAL_FAMILY | when the needed energy is already abundant or dominant |
+| Start here: the step - tpl_ladder · bridge - BRIDGE × 2 | text.reading | Free | SPECIAL_FAMILY | the bridging line before a bridged step |
+| Circle: plates of the Day Masters who carry the needed energy - image.stem_medallion - STEM × 10 | image | Free |   |   |
+| Circle: plates of the Day Masters who carry the needed energy - derived.circle_seat - no axis | derived | Free |   | which stems stand in the circle: Fuel, Bond, Mirror |
+| Circle line - tpl_type · circle - TEMPLATED × 1 | text.template | Free |   |   |
+| Circle line - STEM.archetype_name - STEM × 10 | text.vocab | Free |   | fills {Fuel} in the plural |
+| Circle line - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Free | NOT_IN_STATION | fills {El} |
+| Circle line - tpl_ladder · circle_close - TEMPLATED × 1 | text.reading | Free |   | the closing question |
+| Door: who completes your chart - tpl_type · circle - TEMPLATED × 1 | text.template | Free |   |   |
+| Next card: claim of the Domains reading - code.DomainsViews.claim - TEMPLATED × 1 | text.template | Free | NOT_IN_STATION |   |
+| Next card: claim of the Domains reading - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Free | NOT_IN_STATION | fills the one or two parts of life |
+
+Fixed, the same for every reader: 7 interface labels, 3 icons, 2 pictures, 0 marks.
+
 <a id="reading-dm-who"></a>
 
 ### `reading.dm.who` · Day Master reading (How am I running?): your Day Master
 
 Reading page · Free, Seeker, Advisor · 8 fields · component `RunSequence`.
 
-Note: Two Day Master readings are live at once. This page belongs to the one behind the seal in the wheel (RunSequence.jsx). The other, reading.daymaster.\*, opens behind the name on the catalogue (DayMasterPage). Overlap, the variables this page draws that the other reading also draws: STEM.archetype_name (reading.daymaster.head, type). image.dm_painting (reading.daymaster.claims, edge, sign). derived.dm_name (reading.daymaster.head). STEM.dm_overview (reading.daymaster.sign). STEM.inscription (reading.daymaster.claims).
+Note: This page belongs to the guided Day Master reading, behind the seal in the wheel and, on the dev link, behind the name on the catalogue too (F12, owner Q13). Overlap, the variables this page draws that the seven-section page (reading.daymaster.\*) also draws: derived.reader_progress (reading.daymaster.claims, edge, five, head, run, sign, type). STEM.archetype_name (reading.daymaster.head, type). image.dm_painting (reading.daymaster.claims, edge, sign). derived.dm_name (reading.daymaster.head). STEM.dm_overview (reading.daymaster.sign). STEM.inscription (reading.daymaster.claims).
 
 | Field - Var - Axis × Count | Type | From | Marks |
 |---|---|---|---|

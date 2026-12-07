@@ -28,7 +28,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 | Variable | Name | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Lives today | Pages that draw it |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| [`tpl_ladder · bridge`](../../../../by_variable/md/tpl_ladder.bridge.md) | Bridging line | text.reading | BRIDGE × 2 | 1 | 1 | 2 | 2 | 0 | live | station: `TEMPLATED/tpl_ladder.json`, key `bridge` | revelation.story.rx, reading.daymaster.five, reading.daymaster.type, reading.energy.fn.remedy, reading.energy.fn.where |
+| [`tpl_ladder · bridge`](../../../../by_variable/md/tpl_ladder.bridge.md) | Bridging line | text.reading | BRIDGE × 2 | 1 | 1 | 2 | 2 | 0 | live | station: `TEMPLATED/tpl_ladder.json`, key `bridge` | revelation.story.rx, reading.daymaster.five, reading.daymaster.type, reading.dm.type, reading.energy.fn.remedy, reading.energy.fn.where |
 
 ## New since the Beta 1 design (1)
 

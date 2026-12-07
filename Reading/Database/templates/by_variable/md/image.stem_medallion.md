@@ -36,6 +36,7 @@ Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 - `reading.catalogue`: Circle tile: plates - image.stem_medallion - STEM × 10 (image, from free)
 - `reading.daymaster.head`: Day Master plate - image.stem_medallion - STEM × 10 (image, from free, singleton)
 - `reading.daymaster.type`: Circle: plates of the Day Masters who carry the needed energy - image.stem_medallion - STEM × 10 (image, from free)
+- `reading.dm.type`: Circle: plates of the Day Masters who carry the needed energy - image.stem_medallion - STEM × 10 (image, from free)
 - `reading.share`: Card: Day Master plate - image.stem_medallion - STEM × 10 (image, from free, singleton)
 - `reading.share`: Circle: plates - image.stem_medallion - STEM × 10 (image, from free)
 - `reading.sheet`: Raised wheel: Day Master seal at the centre - image.stem_medallion - STEM × 10 (image, from free, singleton). When: every stem but 庚

@@ -13,7 +13,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 | Station key | In the map as | Why |
 |---|---|---|
-| `POSITION.teaser` | obsolete: written_no_page (NO_DOOR). Row `POSITION.teaser` of `datamap/obsolete.json` | Ruling 1: a seat field. The content is written and the new energy page has no door to the seats list. Written, and no page of the new design draws it (ruling 11). settled from the code: static: its reader is JourneyStage.jsx:1138, the older energy page, which has no door with the switch on. A walk matched 1 of 70 strings, which reads as a chance match |
+| `POSITION.teaser` | obsolete: written_no_page (NO_DOOR). Row `POSITION.teaser` of `datamap/obsolete.json` | Ruling 1: a seat field. The content is written and the new energy page has no door to the seats list. Written, and no page of the new design draws it (ruling 11). settled from the code: static: its reader is JourneyStage.jsx:1143, the older energy page, which has no door with the switch on. A walk matched 1 of 70 strings, which reads as a chance match |
 
 <!-- GENERATED:datamap:variable END -->
 

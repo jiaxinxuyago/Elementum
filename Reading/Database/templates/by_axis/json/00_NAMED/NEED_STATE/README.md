@@ -27,7 +27,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 | Variable | Name | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Lives today | Pages that draw it |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| [`tpl_type · needs`](../../../../by_variable/md/tpl_type.needs.md) | Needs clause of the type line | text.template | NEED_STATE × 7 | 1 | 1 | 7 | 7 | 0 | live | station: `TEMPLATED/tpl_type.json`, key `needs` | reading.catalogue, reading.daymaster.type |
+| [`tpl_type · needs`](../../../../by_variable/md/tpl_type.needs.md) | Needs clause of the type line | text.template | NEED_STATE × 7 | 1 | 1 | 7 | 7 | 0 | live | station: `TEMPLATED/tpl_type.json`, key `needs` | reading.catalogue, reading.daymaster.type, reading.dm.type |
 
 ## New since the Beta 1 design (1)
 

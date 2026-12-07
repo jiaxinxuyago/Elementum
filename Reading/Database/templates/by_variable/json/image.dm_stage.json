@@ -35,7 +35,8 @@
       "reading.daymaster.run",
       "reading.daymaster.sign",
       "reading.daymaster.type",
-      "reading.dm.condition"
+      "reading.dm.condition",
+      "reading.dm.type"
     ],
     "new_since_beta1": true
   },
@@ -132,6 +133,15 @@
     },
     {
       "page": "reading.dm.condition",
+      "field": "Page ground: stage painting",
+      "shown": "Page ground: stage painting - image.dm_stage - STEM × 10",
+      "type": "image",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "reading.dm.type",
       "field": "Page ground: stage painting",
       "shown": "Page ground: stage painting - image.dm_stage - STEM × 10",
       "type": "image",

@@ -148,7 +148,8 @@ function tellCard(f) {
     return { blocks: out, set: true, loose: true };
   }
   if (leaf === 'run') {
-    for (const [k, id] of [['dmr-p1', 'who'], ['dmr-p2', 'core'], ['dmr-p3', 'run'], ['dmr-p4', 'condition'], ['dmr-p5', 'energies'], ['dmr-p6', 'energies']]) if (has(k) && !out.includes(`reading.dm.${id}`)) out.push(`reading.dm.${id}`);
+    // F12: the pages folded in from the seven-section page are dmr-pline, dmr-pnature and dmr-ptype
+    for (const [k, id] of [['dmr-p1', 'who'], ['dmr-pline', 'line'], ['dmr-p2', 'core'], ['dmr-pnature', 'nature'], ['dmr-p3', 'run'], ['dmr-p4', 'condition'], ['dmr-p5', 'energies'], ['dmr-p6', 'energies'], ['dmr-ptype', 'type']]) if (has(k) && !out.includes(`reading.dm.${id}`)) out.push(`reading.dm.${id}`);
     return { blocks: out };
   }
   if (/^fn-/.test(leaf)) {
@@ -596,8 +597,11 @@ async function walk(R) {
   }
   await step(R, 'day master reading', async () => { await R.jr('run'); await cards(R, 'reading.dm'); });
   await step(R, 'day master page', async () => {
+    // F12 (owner Q13): on the dev link the name opens the guided reading, so the seven-section page is reached by its dev door
     await R.jr('catalogue'); await R.click('.v5-iddoor', 0, 1000);
-    const e = await R.eyes(); if (e.screen !== 'daymaster') { walkLog.push(`${R.name} day master page: the door lands on ${e.screen}`); return; }
+    const d = await R.eyes(); if (d.screen !== 'run') walkLog.push(`${R.name} the name on the catalogue lands on ${d.screen}, not the guided reading`);
+    await R.jr('daymaster');
+    const e = await R.eyes(); if (e.screen !== 'daymaster') { walkLog.push(`${R.name} day master page: the dev door lands on ${e.screen}`); return; }
     await R.rewind();
     for (let n = 0; n < 12; n++) { const r = await stop(R, { family: 'reading.daymaster.', card: true }, `reading.daymaster card ${n + 1}`); if (!r.ids.length) break; if (!(await R.next())) break; }
   });

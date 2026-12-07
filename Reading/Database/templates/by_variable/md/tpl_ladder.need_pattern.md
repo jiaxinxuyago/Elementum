@@ -30,6 +30,7 @@ Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
 - `revelation.story.rx`: Need line - tpl_ladder · need_pattern - TEMPLATED × 1 (text.template, from free)
 - `reading.daymaster.type`: Need line - tpl_ladder · need_pattern - TEMPLATED × 1 (text.template, from free)
+- `reading.dm.type`: Need line - tpl_ladder · need_pattern - TEMPLATED × 1 (text.template, from free)
 
 ## Members of TEMPLATED × 1
 

@@ -29,6 +29,7 @@ Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
 - `revelation.naming`: Foot line: what a Day Master is - tpl_ladder · naming_footnote - TEMPLATED × 1 (text.reading, from free)
 - `reading.daymaster.head`: Foot line: what a Day Master is - tpl_ladder · naming_footnote - TEMPLATED × 1 (text.reading, from free)
+- `reading.dm.line`: Foot line: what a Day Master is - tpl_ladder · naming_footnote - TEMPLATED × 1 (text.reading, from free)
 
 ## Members of TEMPLATED × 1
 
