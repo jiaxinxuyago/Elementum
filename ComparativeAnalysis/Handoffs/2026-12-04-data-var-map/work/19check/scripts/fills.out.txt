@@ -1,0 +1,29 @@
+units with fill-ins checked: 132 ok: 132 {
+  chapters: [ 100, 100 ],
+  depth: [ 7, 7 ],
+  'almanac.day': [ 7, 7 ],
+  'almanac.month': [ 7, 7 ],
+  year: [ 10, 10 ],
+  'almanac.year': [ 1, 1 ]
+}
+ok  chapters | ENERGY action · decade.release.early.a | {"el":"Water"}
+ok  chapters | ENERGY expression · decade.release.teen.a | {"el":"Metal"}
+ok  chapters | ENERGY action · chapter.year.release.lived | {"el":"Water"}
+ok  chapters | TEMPLATED tpl_chapters · ground.matches.release.lived | {"g":"Water","e":"Water"}
+ok  depth | TEMPLATED tpl_depth · structure_rule.none | {"god":"General"}
+ok  depth | TEMPLATED tpl_depth · rescue.seal | {"when":"this decade and the next"}
+ok  depth | TEMPLATED tpl_depth · strongest.one | {"a":"Wood","share":"two thirds","a_noun":"what you answer to"}
+ok  almanac.day | ENERGY order · day.heavy.b | {"el":"Wood"}
+ok  almanac.day | TEMPLATED tpl_almanac · ground.matches | {"g":"Wood"}
+ok  almanac.month | ENERGY expression · month.heavy | {"el":"Metal"}
+ok  almanac.month | TEMPLATED tpl_almanac · ground.drains | {"g":"Water","e":"Metal"}
+ok  year | makeup.丙午.mind.need | {"dm":"earth","top":"wood"}
+ok  year | makeup.丁未.mind.need | {"dm":"earth","top":"wood"}
+ok  depth | TEMPLATED tpl_depth · structure_rule.residual | {"element":"Fire","count":"one","god":"Magistrate","holder":"Alchemist"}
+ok  almanac.day | ENERGY action · day.grow.b | {"el":"Wood"}
+ok  almanac.month | ENERGY body · month.core_over | {"el":"Metal"}
+ok  year | makeup.丙午.order.grow | {"dm":"metal"}
+ok  year | makeup.丁未.order.grow | {"dm":"metal"}
+ok  almanac.day | ENERGY body · day.core_under.b | {"el":"Wood"}
+ok  almanac.month | ENERGY order · month.heavy | {"el":"Metal"}
+ok  almanac.year | ENERGY action · year.need | {"el":"Fire"}

@@ -1,0 +1,32 @@
+rows 549 files 63 states [ 'empty', 'unreachable' ]
+tpl_year · lived.animal                          audit missing   12 rows   25 +unreach 12 丙午,乙巳
+tpl_year · lived.world                           audit missing   80 rows   10 +unreach 0 
+tpl_year · lived.worldname                       audit missing    8 rows    1 +unreach 0 
+tpl_year · tease                                 audit missing  116 rows    2 +unreach 0 
+tpl_year · title.animal                          audit missing   57 rows    1 +unreach 0 
+tpl_year · world                                 audit missing   70 rows   10 +unreach 0 
+tpl_year · worldname                             audit missing    7 rows    1 +unreach 0 
+MEASURES.function_line                           audit missing   75 rows   75 +unreach 0 
+MEASURES.day_line                                audit missing   30 rows   30 +unreach 0 
+MEASURES.pair_line                               audit missing   21 rows   21 +unreach 0 
+MEASURES.domain_line                             audit missing    9 rows    9 +unreach 0 
+MEASURES.day_ask                                 audit missing    5 rows    5 +unreach 0 
+MEASURES.pair_ask                                audit missing    7 rows    7 +unreach 0 
+MEASURES.domain_ask                              audit missing    3 rows    3 +unreach 0 
+tpl_almanac · GOD · month_line                   audit missing   60 rows   60 +unreach 0 
+ELEMENT_GOD.edge_latent                          audit missing   50 rows   50 +unreach 0 
+tpl_almanac · ENERGY · day_portrait              audit missing   34 rows   34 +unreach 0 
+tpl_almanac · ENERGY · month_portrait            audit missing   34 rows   34 +unreach 0 
+q32 sums: audit 678 rows 390
+not in q32: tpl_year · animal 25 0
+not in q32: tpl_year · closing 3 0
+not in q32: tpl_year · feel 17 0
+not in q32: tpl_year · lived.closing 3 0
+not in q32: tpl_year · lived.feel 17 0
+not in q32: tpl_year · lived.makeup 17 0
+not in q32: tpl_year · lived.mantra 17 0
+not in q32: tpl_year · lived.seasons 13 0
+not in q32: tpl_year · makeup 17 0
+not in q32: tpl_year · mantra 17 0
+not in q32: tpl_year · seasons 13 0
+duplicate rows 0

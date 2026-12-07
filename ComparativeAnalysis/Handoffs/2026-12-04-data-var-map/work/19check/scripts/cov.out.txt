@@ -1,0 +1,24 @@
+content units 7610 distinct words 6840
+domains string leaves 822 not in content file 0
+dmPools string leaves 610 not in content file 190
+    /甲/gifts/0/face "echo"
+    /甲/gifts/1/face "wide"
+    /甲/gifts/2/face "echo"
+    /甲/gifts/3/face "wide"
+    /甲/gifts/4/face "echo"
+    /甲/gifts/5/face "echo"
+    /甲/gifts/6/face "echo"
+    /甲/shadows/0/face "echo"
+almanac string leaves 384 not in content file 0
+depthChaptersEnergy string leaves 607 not in content file 0
+depth string leaves 534 not in content file 19
+    /TEMPLATED tpl_depth · season_job.banks.hidden "Far back you keep a thin wall of restraint and lean on it to stop a flood of dem"
+    /TEMPLATED tpl_depth · season_job.banks.rooted "You carry a firm limit inside you and set it where things run over, holding a fu"
+    /TEMPLATED tpl_depth · season_job.banks.shown "People watch you hold a line when things start to flood, putting a limit on a bu"
+    /TEMPLATED tpl_depth · season_job.cools.hidden "Far inside you hold a little coolness in reserve, enough to steady your own temp"
+    /TEMPLATED tpl_depth · season_job.cools.rooted "Out of sight you carry a steady calm and draw on it to slow yourself down when a"
+    /TEMPLATED tpl_depth · season_job.cools.shown "In plain view you cool things down, taking the heat out of a rushed plan or a ra"
+    /TEMPLATED tpl_depth · season_job.cuts.hidden "Buried in you is a fine edge you seldom show, kept for cutting one tangled thing"
+    /TEMPLATED tpl_depth · season_job.cuts.rooted "Behind the scenes you keep a sharp sense of what to drop, pruning your own plans"
+depthStars string leaves 287 not in content file 0
+year string leaves 1225 not in content file 0
