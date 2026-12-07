@@ -342,3 +342,5 @@ The director's view, given to the owner (Q38): a copy whose every word is proved
 | # | Item | Status |
 |---|---|---|
 | B31 | After the last B26 batch: the full QA sweep (route, journey and schema sweeps, every route's text as Free, Seeker and Advisor against a baseline taken before B26, the dev link walk, the content check), then delete every copy proved redundant and list each deleted file with the station that holds its words | todo, after B26 |
+
+The owner, 22:22 UTC, 7 December, verbatim: "Delete after the QA sweep that confirms no error with the new json database piped" (Q39). B31 stands as written: the deletion of the redundant copies waits for a QA sweep that passes with the app reading every reading word from the new JSON database through the content file. Retired words in `__ore` and `_archive` stay.
