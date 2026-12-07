@@ -186,7 +186,7 @@ Born 1995-04-29 at 18:00 in Beijing → pillars 乙亥 / 庚辰 / 庚寅 / 乙�
 | How every field is prompted for generation or comparison (master prompt, input pack per axis, one card per field) | **REA_17 Generation_Prompt_Pack** (DRAFT 2026-09-21) |
 | Why v2.1 decided what it decided | _ARCHIVE_Reading_V2.1_Reconciliation_Audit (record) |
 | The engine's math | **DEV_01** (Operations/Development/) |
-| The authored values themselves | `Elementum_App/src/content/` (runtime truth) · `Reading/Database/elementum_profile_database.html` (HTML twin) |
+| The authored values themselves | `Elementum_App/src/content/` (runtime truth). The profile page of April 2026 is not a twin of the code: it is a record, archived on 2026-12-07 (ruling Q17) at `Reading/Database/_archive/elementum_profile_database.html` |
 
 ## Document Metadata
 

@@ -37,7 +37,11 @@ export const rea17Version = (fs.readFileSync(REA17_PATH, 'utf8').match(/\*\*Vers
 export const master = bodyOf(promptFile('00_MASTER_PROMPT.md'));
 export const inputPackGeneral = bodyOf(promptFile('01_INPUT_PACK.md'));
 // A field card = the "## The card" section of its prompt file, headed by the card's header line.
-export const card = (key) => { const axis = key.split('.')[0]; const f = `${PROMPTS}fields/${axis}/${key}.md`; if (!fs.existsSync(f)) throw new Error('no prompt file for card ' + key + ' (' + f + ')'); const md = fs.readFileSync(f, 'utf8'); const header = (md.match(/^\| \*\*Header\*\* \| (.*) \|$/m) || [])[1] || ''; const a = md.indexOf('## The card'); const b = md.indexOf('\n## ', a + 1); const body = md.slice(a + '## The card'.length, b < 0 ? undefined : b).trim(); return `**\`${key}\`** · ${header}\n${body}`; };
+// The cards of retired fields were archived on 2026-12-07 (ruling Q17 of the data variable map): a card not in
+// fields/ is looked for in Reading/Database/_archive/Prompts/fields/.
+export const PROMPTS_ARCHIVE = ROOT + 'Reading/Database/_archive/Prompts/';
+export const cardPath = (key) => { const axis = key.split('.')[0]; const f = `${PROMPTS}fields/${axis}/${key}.md`; const a = `${PROMPTS_ARCHIVE}fields/${axis}/${key}.md`; return !fs.existsSync(f) && fs.existsSync(a) ? a : f; };
+export const card = (key) => { const f = cardPath(key); if (!fs.existsSync(f)) throw new Error('no prompt file for card ' + key + ' (' + f + ')'); const md = fs.readFileSync(f, 'utf8'); const header = (md.match(/^\| \*\*Header\*\* \| (.*) \|$/m) || [])[1] || ''; const a = md.indexOf('## The card'); const b = md.indexOf('\n## ', a + 1); const body = md.slice(a + '## The card'.length, b < 0 ? undefined : b).trim(); return `**\`${key}\`** · ${header}\n${body}`; };
 // ── elements, stems, gods ────────────────────────────────────────────
 export const HZ = { Wood: '木', Fire: '火', Earth: '土', Metal: '金', Water: '水' };
 export const EL_OF_HZ = Object.fromEntries(Object.entries(HZ).map(([k, v]) => [v, k]));

@@ -4,7 +4,7 @@
 
 **This doc defines terminology — it is never a generation target.** Templates and archetype generation *consume* these terms (REA_03 rule #3); nothing here varies per chart. One concept, one name, one place.
 
-**Sources of the locks:** owner rulings 2026-06-10 → 2026-07-23 (dates on each table) · `Reading/Database/elementum_profile_database.html` (Profile DB — canonical behavioral definitions) · REA_01 (archetype system) · REA_04 (knowledge pool; **PART 8 = the translation & forbidden-terms law**, canonical there — see §8).
+**Sources of the locks:** owner rulings 2026-06-10 → 2026-07-23 (dates on each table) · `Reading/Database/_archive/elementum_profile_database.html` (the Profile DB of April 2026, a source of the locks of its day, archived on 2026-12-07 by ruling Q17 and not a twin of the code) · REA_01 (archetype system) · REA_04 (knowledge pool; **PART 8 = the translation & forbidden-terms law**, canonical there — see §8).
 
 ---
 

@@ -18,7 +18,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { execSync } from 'node:child_process';
-import { FUNCTION_SENTENCES, ROOT, PROMPTS, J, STEMS, HZ, EL_OF_HZ, relation, cureSet, remedyVerb, REMEDY_GLOSS, stemFacts, bandFacts, pairCellFacts, egCellFacts, pairLaw, godPack, WIDE_OPENERS, idioms4w, wc, master, inputPackGeneral, card, ANGLES, GOD_FILE, SIB } from './lib.mjs';
+import { FUNCTION_SENTENCES, ROOT, PROMPTS, J, STEMS, HZ, EL_OF_HZ, relation, cureSet, remedyVerb, REMEDY_GLOSS, stemFacts, bandFacts, pairCellFacts, egCellFacts, pairLaw, godPack, WIDE_OPENERS, idioms4w, wc, master, inputPackGeneral, card, cardPath, ANGLES, GOD_FILE, SIB } from './lib.mjs';
 import { CHARTS, resolveChart, describeChart } from './chart.mjs';
 const argv = process.argv.slice(2); const opt = (n, d) => { const i = argv.indexOf('--' + n); return i >= 0 ? argv[i + 1] : d; };
 const scopeFile = opt('scope', null); const scope = scopeFile ? JSON.parse(fs.readFileSync(scopeFile, 'utf8')) : null;
@@ -147,7 +147,7 @@ if (!scope) {
 // ── copies: the prompt database, the cards in scope, the chart ──
 for (const f of fs.readdirSync(PROMPTS).filter((x) => x.endsWith('.md'))) fs.copyFileSync(PROMPTS + f, OUTDIR + 'prompts/' + f);
 const cardsInScope = [...new Set(skeletons.flatMap((s) => s.read.filter((r) => r.startsWith('cards/')).map((r) => r.slice(6, -3))))];
-for (const k of cardsInScope) fs.copyFileSync(`${PROMPTS}fields/${k.split('.')[0]}/${k}.md`, `${OUTDIR}cards/${k}.md`);
+for (const k of cardsInScope) fs.copyFileSync(cardPath(k), `${OUTDIR}cards/${k}.md`);
 if (scope) { fs.writeFileSync(OUTDIR + 'chart/README.md', `# No chart in this package\n\nThis is a batch package (REA_18 §5): the cells are written for every chart with a ${scope.core || ''} core, not for one chart. No percentage, no band and no state of a particular chart may appear in any value; the engine owns the numbers. Each skeleton's facts carry the pair law and the band table facts for its poles (REA_02 §5c): which band's case each pole is, the remedy verb, and the cure set on the friction pole.\n\nManifest: \`${path.basename(scopeFile)}\` (copied into this package as \`manifest.json\`).\n`); fs.copyFileSync(scopeFile, OUTDIR + 'manifest.json'); }
 else { fs.writeFileSync(OUTDIR + 'chart/' + chartId + '.json', JSON.stringify(ch, null, 1)); fs.writeFileSync(OUTDIR + 'chart/' + chartId + '.md', '# The chart, every variable, from the one calculation model\n\n```\n' + describeChart(ch) + '\n```\n\nSource: `Elementum_App/src/engine/calculator.js` → `buildEnergyChart` → the journey model, read back by `ComparativeAnalysis/Prompts/chart.mjs`. Nothing about this chart comes from anywhere else.\n'); }
 if (targeted) fs.writeFileSync(OUTDIR + 'targets.json', JSON.stringify(targets, null, 1)); // the operator's targets travel with the package

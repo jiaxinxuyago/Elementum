@@ -43,8 +43,8 @@ Elementum_Project/
 ├── Reading/                             ← Reading discipline home (2026-07-27 restructuring)
 │   ├── Documents/                       ← REA_01–REA_06 + REA_16 (formerly DevLog_Docs/Reading/).
 │   └── Database/                        ← Reading data artifacts (was root Reading/, earlier Data/):
-│       └── elementum_profile_database.html  ← HTML twin of archetypeSource.js.
-│                                               Must stay in sync at all times.
+│       └── _archive/elementum_profile_database.html  ← Archived 2026-12-07 (ruling Q17).
+│                                               A record of April 2026, not a twin of the code.
 │
 ├── archive/legacy-monolith/            ← Archived 2026-07. Historical reference only.
 │   ├── Elementum_Engine.jsx             ← Original prototype. Dashboard was REBUILT, not
@@ -75,7 +75,7 @@ Elementum_Project/
 
 | File | Paired with | Rule |
 |---|---|---|
-| `Elementum_App/src/content/archetypeSource.js` | `Reading/Database/elementum_profile_database.html` | Every field change must be applied to both. |
+| `Elementum_App/src/content/archetypeSource.js` | none. `Reading/Database/_archive/elementum_profile_database.html` is a record of April 2026, archived on 2026-12-07 (ruling Q17) | A field change is not applied to the archived page. |
 | `Elementum_App/src/content/archetypeSource.js` | `archive/legacy-monolith/Elementum_Engine.jsx` inlined `STEM_CARD_DATA` (lines 4–979) and `TG_CARD_DATA` (lines 980–1558) | When a field is authored in archetypeSource.js, sync to the engine's inlined copy **only if** you intend to open the engine in legacy browser-preview mode. The live Vite app reads from the content file directly and does not require engine sync. |
 | `Elementum_App/src/content/stemVariants.js` | `archive/legacy-monolith/Elementum_Engine.jsx` inlined variant entries | Same conditional — sync only for legacy preview; Vite app is already authoritative. |
 | `Elementum_App/tools/batchGenerate.js` | `Elementum_App/src/content/stemVariants.js`, `DomEnergyTg_Data.js` | Do not hand-edit generated entries — re-run the pipeline. The script reads the content files from the app folder. |

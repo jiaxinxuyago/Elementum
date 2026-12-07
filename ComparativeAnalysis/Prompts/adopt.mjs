@@ -12,7 +12,10 @@ const get = (o, p) => getDot(o, String(p).replace(/\[(\d+)\]/g, '.$1'));
 const argv = process.argv.slice(2); const opt = (n, d) => { const i = argv.indexOf('--' + n); return i >= 0 ? argv[i + 1] : d; };
 const [model, cellKey, fieldPath] = argv.filter((a) => !a.startsWith('--')); if (!fieldPath) { console.log('usage: node adopt.mjs <model> <AXIS>/<cell> <field path> [--ruling "…"] [--dry]'); process.exit(2); }
 const [axis, cell] = cellKey.split('/');
-const rewFile = `${ROOT}Reading/Database/Rewrites/${model}/by_axis/json/${axis}/${cell}.${model}.json`; if (!fs.existsSync(rewFile)) { console.error('no rewrite station file: ' + rewFile); process.exit(1); }
+// The rewrite stations filed before 2026-12-07 are archived (ruling Q17 of the data variable map): a station not in
+// Rewrites/ is looked for in Reading/Database/_archive/Rewrites/.
+const rewAt = (base) => `${ROOT}Reading/Database/${base}${model}/by_axis/json/${axis}/${cell}.${model}.json`;
+const rewFile = !fs.existsSync(rewAt('Rewrites/')) && fs.existsSync(rewAt('_archive/Rewrites/')) ? rewAt('_archive/Rewrites/') : rewAt('Rewrites/'); if (!fs.existsSync(rewFile)) { console.error('no rewrite station file: ' + rewFile); process.exit(1); }
 const rew = JSON.parse(fs.readFileSync(rewFile, 'utf8')); const value = get(rew.candidates, fieldPath); if (value == null) { console.error(`the ${model} station has no ${fieldPath} for ${cellKey}`); process.exit(1); }
 const gate = rew.$gate_findings; const gateKey = Object.keys(gate).find((k) => k === fieldPath || fieldPath.startsWith(k.replace(/\]$/, ']')) || (k.startsWith('ledger') && fieldPath.includes('ledger')));
 const stationFile = `${S}${axis}/${cell}.json`; const station = JSON.parse(fs.readFileSync(stationFile, 'utf8'));
