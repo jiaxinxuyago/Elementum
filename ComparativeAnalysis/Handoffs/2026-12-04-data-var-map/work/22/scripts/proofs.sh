@@ -48,7 +48,7 @@ ok "after the sync the four map steps write nothing and every check passes" four
 python3 $SC/setcell.py $M/STEM/jia.md 'gifts[0].phrase' 'Quick to start again' >/dev/null
 sync > "$S/q1b.log" 2>&1
 ok "a second edit of the same key the same day keeps both old words (#2)" '[ "$(jget $J/STEM/jia.json "[\"candidates\",\"__ore\",\"retired_$(date -u +%F)_md_edit\",\"gifts[0].phrase #2\"]")" == "Quick to start, 甲" ]'
-ok "obsolete row recounted: 3 units in the STEM set" 'node -e "const o=require(\"./Reading/Database/datamap/obsolete.json\").obsolete.find(x=>x.id===\"ore.STEM.retired_$(date -u +%F)_md_edit.in_candidates\");process.exit(o&&o.units===3&&o.files===1?0:1)"'
+ok "obsolete row recounted: 4 units in 2 files of the STEM set (jia twice, yi once)" 'node -e "const o=require(\"./Reading/Database/datamap/obsolete.json\").obsolete.find(x=>x.id===\"ore.STEM.retired_$(date -u +%F)_md_edit.in_candidates\");process.exit(o&&o.units===4&&o.files===2?0:1)"'
 
 echo "== P2 an edit in both md and JSON stops with the clash shown"
 fresh q2
