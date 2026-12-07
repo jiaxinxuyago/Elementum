@@ -650,5 +650,17 @@
       "k2_domain_readings.Intuition": "Your intuition is sonar: reading what moves beneath speech, sensing the shape of the unsaid. It is uncannily accurate about people. Verify before acting. Sonar shows shape, never color.",
       "k2_domain_readings.Solitude": "Your solitude is the deep itself: home pressure, true thinking depth. The danger is forgetting the surface has weather worth feeling. Schedule the ascent. Bring someone a pearl."
     }
+  },
+  "__to_write": {
+    "note": "Empty marked slots (owner Q32, 7 December 2026): one row for each unit the data variable map counts that this station file does not hold yet, in the shape of an empty slot of the map's placeholder template. Never shown to a reader: no generator, no content file and no screen reads this area. To write one, put the line in candidates where its variable lives, then take the row away. Year lines carry the sign due next only (owner Q36). A row marked unreachable is a cell no chart reaches: do not write it.",
+    "slots": [
+      {
+        "variable": "ELEMENT_GOD.edge_latent",
+        "slot": "水_偏印",
+        "member": "水_偏印",
+        "state": "empty",
+        "value": ""
+      }
+    ]
   }
 }

@@ -578,5 +578,17 @@
       "k2_domain_readings.Intuition": "Your intuition is metallurgical: a felt sense for what is alloyed with falsehood. When something rings wrong, it is wrong. Trust the ear and verify the details later.",
       "k2_domain_readings.Solitude": "Solitude is your workshop: insight forms only with the door closed. Guard those hours without apology. Just open the shop some evenings. Refined gold unshared stays ore."
     }
+  },
+  "__to_write": {
+    "note": "Empty marked slots (owner Q32, 7 December 2026): one row for each unit the data variable map counts that this station file does not hold yet, in the shape of an empty slot of the map's placeholder template. Never shown to a reader: no generator, no content file and no screen reads this area. To write one, put the line in candidates where its variable lives, then take the row away. Year lines carry the sign due next only (owner Q36). A row marked unreachable is a cell no chart reaches: do not write it.",
+    "slots": [
+      {
+        "variable": "ELEMENT_GOD.edge_latent",
+        "slot": "金_偏印",
+        "member": "金_偏印",
+        "state": "empty",
+        "value": ""
+      }
+    ]
   }
 }

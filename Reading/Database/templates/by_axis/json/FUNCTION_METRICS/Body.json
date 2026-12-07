@@ -111,5 +111,130 @@
         "high": "Your strength runs best alone, with the room to yourself."
       }
     }
+  },
+  "__to_write": {
+    "note": "Empty marked slots (owner Q32, 7 December 2026): one row for each unit the data variable map counts that this station file does not hold yet, in the shape of an empty slot of the map's placeholder template. Never shown to a reader: no generator, no content file and no screen reads this area. To write one, put the line in candidates where its variable lives, then take the row away. Year lines carry the sign due next only (owner Q36). A row marked unreachable is a cell no chart reaches: do not write it.",
+    "slots": [
+      {
+        "variable": "MEASURES.function_line",
+        "slot": "Body.independence.low.grow",
+        "member": "Body.independence.low.grow",
+        "state": "empty",
+        "value": "",
+        "why": "Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here."
+      },
+      {
+        "variable": "MEASURES.function_line",
+        "slot": "Body.independence.low.release",
+        "member": "Body.independence.low.release",
+        "state": "empty",
+        "value": "",
+        "why": "Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here."
+      },
+      {
+        "variable": "MEASURES.function_line",
+        "slot": "Body.independence.mid.grow",
+        "member": "Body.independence.mid.grow",
+        "state": "empty",
+        "value": "",
+        "why": "Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here."
+      },
+      {
+        "variable": "MEASURES.function_line",
+        "slot": "Body.independence.mid.release",
+        "member": "Body.independence.mid.release",
+        "state": "empty",
+        "value": "",
+        "why": "Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here."
+      },
+      {
+        "variable": "MEASURES.function_line",
+        "slot": "Body.independence.high.grow",
+        "member": "Body.independence.high.grow",
+        "state": "empty",
+        "value": "",
+        "why": "Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here."
+      },
+      {
+        "variable": "MEASURES.function_line",
+        "slot": "Body.independence.high.release",
+        "member": "Body.independence.high.release",
+        "state": "empty",
+        "value": "",
+        "why": "Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here."
+      },
+      {
+        "variable": "MEASURES.function_line",
+        "slot": "Body.competitiveness.low.grow",
+        "member": "Body.competitiveness.low.grow",
+        "state": "empty",
+        "value": "",
+        "why": "Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here."
+      },
+      {
+        "variable": "MEASURES.function_line",
+        "slot": "Body.competitiveness.low.release",
+        "member": "Body.competitiveness.low.release",
+        "state": "empty",
+        "value": "",
+        "why": "Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here."
+      },
+      {
+        "variable": "MEASURES.function_line",
+        "slot": "Body.competitiveness.mid.grow",
+        "member": "Body.competitiveness.mid.grow",
+        "state": "empty",
+        "value": "",
+        "why": "Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here."
+      },
+      {
+        "variable": "MEASURES.function_line",
+        "slot": "Body.competitiveness.mid.release",
+        "member": "Body.competitiveness.mid.release",
+        "state": "empty",
+        "value": "",
+        "why": "Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here."
+      },
+      {
+        "variable": "MEASURES.function_line",
+        "slot": "Body.competitiveness.high.grow",
+        "member": "Body.competitiveness.high.grow",
+        "state": "empty",
+        "value": "",
+        "why": "Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here."
+      },
+      {
+        "variable": "MEASURES.function_line",
+        "slot": "Body.competitiveness.high.release",
+        "member": "Body.competitiveness.high.release",
+        "state": "empty",
+        "value": "",
+        "why": "Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here."
+      },
+      {
+        "variable": "MEASURES.function_line",
+        "slot": "Body.solo_team.low",
+        "member": "Body.solo_team.low",
+        "state": "empty",
+        "value": "",
+        "why": "Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here."
+      },
+      {
+        "variable": "MEASURES.function_line",
+        "slot": "Body.solo_team.mid",
+        "member": "Body.solo_team.mid",
+        "state": "empty",
+        "value": "",
+        "why": "Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here."
+      },
+      {
+        "variable": "MEASURES.function_line",
+        "slot": "Body.solo_team.high",
+        "member": "Body.solo_team.high",
+        "state": "empty",
+        "value": "",
+        "why": "Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here."
+      }
+    ]
   }
 }

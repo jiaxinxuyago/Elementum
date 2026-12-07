@@ -670,5 +670,17 @@
       "k2_domain_readings.Savings": "You save like an armorer: reserves as protection, kept bright and counted. The vault serves the life, so define what it defends, and spend without guilt inside those lines.",
       "k2_domain_readings.Steady love": "You love in maintained condition: reliability, kept promises, care with no rust on it. Choose someone who values upkeep, then schedule delight as faithfully as inspections."
     }
+  },
+  "__to_write": {
+    "note": "Empty marked slots (owner Q32, 7 December 2026): one row for each unit the data variable map counts that this station file does not hold yet, in the shape of an empty slot of the map's placeholder template. Never shown to a reader: no generator, no content file and no screen reads this area. To write one, put the line in candidates where its variable lives, then take the row away. Year lines carry the sign due next only (owner Q36). A row marked unreachable is a cell no chart reaches: do not write it.",
+    "slots": [
+      {
+        "variable": "ELEMENT_GOD.edge_latent",
+        "slot": "金_正财",
+        "member": "金_正财",
+        "state": "empty",
+        "value": ""
+      }
+    ]
   }
 }

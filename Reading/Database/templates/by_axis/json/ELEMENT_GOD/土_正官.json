@@ -666,5 +666,17 @@
       "k2_domain_readings.Status": "Your standing is landmark-grade: slow to build, nearly impossible to erode. People locate themselves by you. Accept the monument quietly and stay reachable at ground level.",
       "k2_domain_readings.Order": "Your order is settled ground: rules that feel less like commands than terrain. Things stay where you put them. Walk the fences yearly. Even terrain shifts, and you shift last."
     }
+  },
+  "__to_write": {
+    "note": "Empty marked slots (owner Q32, 7 December 2026): one row for each unit the data variable map counts that this station file does not hold yet, in the shape of an empty slot of the map's placeholder template. Never shown to a reader: no generator, no content file and no screen reads this area. To write one, put the line in candidates where its variable lives, then take the row away. Year lines carry the sign due next only (owner Q36). A row marked unreachable is a cell no chart reaches: do not write it.",
+    "slots": [
+      {
+        "variable": "ELEMENT_GOD.edge_latent",
+        "slot": "土_正官",
+        "member": "土_正官",
+        "state": "empty",
+        "value": ""
+      }
+    ]
   }
 }

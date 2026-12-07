@@ -1,0 +1,54 @@
+{
+  "$archetype": "day_measures",
+  "axis": "DAY_MEASURE",
+  "key": "day_measures",
+  "canonical_name": null,
+  "construct": "The five day measures: Day measure ask line (what the measure measures) (MEASURES.day_ask). The station file of the class, beside its card (owner Q34, 7 December 2026).",
+  "candidate_note": "Nothing is written yet. Every unit waits as an empty marked slot under __to_write (owner Q32). Write a line into candidates, then take its row away.",
+  "sources": [
+    "Reading/Database/datamap/variables.json",
+    "ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/BACKLOG.md (Q32, Q34)"
+  ],
+  "status_note": "PLANNED · no words yet, never shown",
+  "candidates": {},
+  "__to_write": {
+    "note": "Empty marked slots (owner Q32, 7 December 2026): one row for each unit the data variable map counts that this station file does not hold yet, in the shape of an empty slot of the map's placeholder template. Never shown to a reader: no generator, no content file and no screen reads this area. To write one, put the line in candidates where its variable lives, then take the row away. Year lines carry the sign due next only (owner Q36). A row marked unreachable is a cell no chart reaches: do not write it.",
+    "slots": [
+      {
+        "variable": "MEASURES.day_ask",
+        "slot": "drive",
+        "member": "drive",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "MEASURES.day_ask",
+        "slot": "mood",
+        "member": "mood",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "MEASURES.day_ask",
+        "slot": "stamina",
+        "member": "stamina",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "MEASURES.day_ask",
+        "slot": "closeness",
+        "member": "closeness",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "MEASURES.day_ask",
+        "slot": "mind",
+        "member": "mind",
+        "state": "empty",
+        "value": ""
+      }
+    ]
+  }
+}

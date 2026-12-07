@@ -698,5 +698,17 @@
       "k2_domain_readings.Savings": "You save for warmth: reserves that keep winters kind. Automate them so celebration cannot raid the woodpile. A banked fire relights fast. An empty grate does not.",
       "k2_domain_readings.Steady love": "You love like kept flame: daily warmth, faithful attention, romance on the calendar and off it. Your constancy is the gift. Add sparks deliberately so the hearth never assumes."
     }
+  },
+  "__to_write": {
+    "note": "Empty marked slots (owner Q32, 7 December 2026): one row for each unit the data variable map counts that this station file does not hold yet, in the shape of an empty slot of the map's placeholder template. Never shown to a reader: no generator, no content file and no screen reads this area. To write one, put the line in candidates where its variable lives, then take the row away. Year lines carry the sign due next only (owner Q36). A row marked unreachable is a cell no chart reaches: do not write it.",
+    "slots": [
+      {
+        "variable": "ELEMENT_GOD.edge_latent",
+        "slot": "火_正财",
+        "member": "火_正财",
+        "state": "empty",
+        "value": ""
+      }
+    ]
   }
 }

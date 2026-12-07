@@ -1336,5 +1336,906 @@
       "TEMPLATED tpl_almanac · land.month.bind.day": "You tie yourself more firmly to a partner or the people you live with this month, around a shared plan. Each evening takes a little more of your time and care.",
       "ENERGY action · month.need.b": "{el} brings Action this month, a drive your chart wants. You spot chances to earn in unfamiliar places, though each wants a quick decision."
     }
+  },
+  "__to_write": {
+    "note": "Empty marked slots (owner Q32, 7 December 2026): one row for each unit the data variable map counts that this station file does not hold yet, in the shape of an empty slot of the map's placeholder template. Never shown to a reader: no generator, no content file and no screen reads this area. To write one, put the line in candidates where its variable lives, then take the row away. Year lines carry the sign due next only (owner Q36). A row marked unreachable is a cell no chart reaches: do not write it.",
+    "slots": [
+      {
+        "variable": "tpl_almanac · GOD · month_line",
+        "slot": "比肩.Family.helping",
+        "member": "比肩.Family.helping",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · GOD · month_line",
+        "slot": "比肩.Family.heavy",
+        "member": "比肩.Family.heavy",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · GOD · month_line",
+        "slot": "比肩.Social.helping",
+        "member": "比肩.Social.helping",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · GOD · month_line",
+        "slot": "比肩.Social.heavy",
+        "member": "比肩.Social.heavy",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · GOD · month_line",
+        "slot": "比肩.Growth.helping",
+        "member": "比肩.Growth.helping",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · GOD · month_line",
+        "slot": "比肩.Growth.heavy",
+        "member": "比肩.Growth.heavy",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · GOD · month_line",
+        "slot": "劫财.Career.helping",
+        "member": "劫财.Career.helping",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · GOD · month_line",
+        "slot": "劫财.Career.heavy",
+        "member": "劫财.Career.heavy",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · GOD · month_line",
+        "slot": "劫财.Wealth.helping",
+        "member": "劫财.Wealth.helping",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · GOD · month_line",
+        "slot": "劫财.Wealth.heavy",
+        "member": "劫财.Wealth.heavy",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · GOD · month_line",
+        "slot": "劫财.Social.helping",
+        "member": "劫财.Social.helping",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · GOD · month_line",
+        "slot": "劫财.Social.heavy",
+        "member": "劫财.Social.heavy",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · GOD · month_line",
+        "slot": "食神.Career.helping",
+        "member": "食神.Career.helping",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · GOD · month_line",
+        "slot": "食神.Career.heavy",
+        "member": "食神.Career.heavy",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · GOD · month_line",
+        "slot": "食神.Family.helping",
+        "member": "食神.Family.helping",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · GOD · month_line",
+        "slot": "食神.Family.heavy",
+        "member": "食神.Family.heavy",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · GOD · month_line",
+        "slot": "食神.Health.helping",
+        "member": "食神.Health.helping",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · GOD · month_line",
+        "slot": "食神.Health.heavy",
+        "member": "食神.Health.heavy",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · GOD · month_line",
+        "slot": "伤官.Career.helping",
+        "member": "伤官.Career.helping",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · GOD · month_line",
+        "slot": "伤官.Career.heavy",
+        "member": "伤官.Career.heavy",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · GOD · month_line",
+        "slot": "伤官.Social.helping",
+        "member": "伤官.Social.helping",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · GOD · month_line",
+        "slot": "伤官.Social.heavy",
+        "member": "伤官.Social.heavy",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · GOD · month_line",
+        "slot": "伤官.Mind.helping",
+        "member": "伤官.Mind.helping",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · GOD · month_line",
+        "slot": "伤官.Mind.heavy",
+        "member": "伤官.Mind.heavy",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · GOD · month_line",
+        "slot": "偏财.Wealth.helping",
+        "member": "偏财.Wealth.helping",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · GOD · month_line",
+        "slot": "偏财.Wealth.heavy",
+        "member": "偏财.Wealth.heavy",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · GOD · month_line",
+        "slot": "偏财.Family.helping",
+        "member": "偏财.Family.helping",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · GOD · month_line",
+        "slot": "偏财.Family.heavy",
+        "member": "偏财.Family.heavy",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · GOD · month_line",
+        "slot": "偏财.Social.helping",
+        "member": "偏财.Social.helping",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · GOD · month_line",
+        "slot": "偏财.Social.heavy",
+        "member": "偏财.Social.heavy",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · GOD · month_line",
+        "slot": "正财.Career.helping",
+        "member": "正财.Career.helping",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · GOD · month_line",
+        "slot": "正财.Career.heavy",
+        "member": "正财.Career.heavy",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · GOD · month_line",
+        "slot": "正财.Wealth.helping",
+        "member": "正财.Wealth.helping",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · GOD · month_line",
+        "slot": "正财.Wealth.heavy",
+        "member": "正财.Wealth.heavy",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · GOD · month_line",
+        "slot": "正财.Family.helping",
+        "member": "正财.Family.helping",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · GOD · month_line",
+        "slot": "正财.Family.heavy",
+        "member": "正财.Family.heavy",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · GOD · month_line",
+        "slot": "七杀.Career.helping",
+        "member": "七杀.Career.helping",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · GOD · month_line",
+        "slot": "七杀.Career.heavy",
+        "member": "七杀.Career.heavy",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · GOD · month_line",
+        "slot": "七杀.Health.helping",
+        "member": "七杀.Health.helping",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · GOD · month_line",
+        "slot": "七杀.Health.heavy",
+        "member": "七杀.Health.heavy",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · GOD · month_line",
+        "slot": "七杀.Growth.helping",
+        "member": "七杀.Growth.helping",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · GOD · month_line",
+        "slot": "七杀.Growth.heavy",
+        "member": "七杀.Growth.heavy",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · GOD · month_line",
+        "slot": "正官.Career.helping",
+        "member": "正官.Career.helping",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · GOD · month_line",
+        "slot": "正官.Career.heavy",
+        "member": "正官.Career.heavy",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · GOD · month_line",
+        "slot": "正官.Family.helping",
+        "member": "正官.Family.helping",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · GOD · month_line",
+        "slot": "正官.Family.heavy",
+        "member": "正官.Family.heavy",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · GOD · month_line",
+        "slot": "正官.Social.helping",
+        "member": "正官.Social.helping",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · GOD · month_line",
+        "slot": "正官.Social.heavy",
+        "member": "正官.Social.heavy",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · GOD · month_line",
+        "slot": "偏印.Career.helping",
+        "member": "偏印.Career.helping",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · GOD · month_line",
+        "slot": "偏印.Career.heavy",
+        "member": "偏印.Career.heavy",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · GOD · month_line",
+        "slot": "偏印.Mind.helping",
+        "member": "偏印.Mind.helping",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · GOD · month_line",
+        "slot": "偏印.Mind.heavy",
+        "member": "偏印.Mind.heavy",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · GOD · month_line",
+        "slot": "偏印.Growth.helping",
+        "member": "偏印.Growth.helping",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · GOD · month_line",
+        "slot": "偏印.Growth.heavy",
+        "member": "偏印.Growth.heavy",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · GOD · month_line",
+        "slot": "正印.Family.helping",
+        "member": "正印.Family.helping",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · GOD · month_line",
+        "slot": "正印.Family.heavy",
+        "member": "正印.Family.heavy",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · GOD · month_line",
+        "slot": "正印.Health.helping",
+        "member": "正印.Health.helping",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · GOD · month_line",
+        "slot": "正印.Health.heavy",
+        "member": "正印.Health.heavy",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · GOD · month_line",
+        "slot": "正印.Mind.helping",
+        "member": "正印.Mind.helping",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · GOD · month_line",
+        "slot": "正印.Mind.heavy",
+        "member": "正印.Mind.heavy",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · day_portrait",
+        "slot": "body.core_over · part 1",
+        "member": "body.core_over",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · day_portrait",
+        "slot": "body.core_over · part 2",
+        "member": "body.core_over",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · day_portrait",
+        "slot": "body.core_under · part 1",
+        "member": "body.core_under",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · day_portrait",
+        "slot": "body.core_under · part 2",
+        "member": "body.core_under",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · day_portrait",
+        "slot": "body.core_even · part 1",
+        "member": "body.core_even",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · day_portrait",
+        "slot": "body.core_even · part 2",
+        "member": "body.core_even",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · day_portrait",
+        "slot": "mind.grow · part 1",
+        "member": "mind.grow",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · day_portrait",
+        "slot": "mind.grow · part 2",
+        "member": "mind.grow",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · day_portrait",
+        "slot": "mind.need · part 1",
+        "member": "mind.need",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · day_portrait",
+        "slot": "mind.need · part 2",
+        "member": "mind.need",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · day_portrait",
+        "slot": "mind.heavy · part 1",
+        "member": "mind.heavy",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · day_portrait",
+        "slot": "mind.heavy · part 2",
+        "member": "mind.heavy",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · day_portrait",
+        "slot": "expression.grow · part 1",
+        "member": "expression.grow",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · day_portrait",
+        "slot": "expression.grow · part 2",
+        "member": "expression.grow",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · day_portrait",
+        "slot": "expression.need · part 1",
+        "member": "expression.need",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · day_portrait",
+        "slot": "expression.need · part 2",
+        "member": "expression.need",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · day_portrait",
+        "slot": "expression.heavy · part 1",
+        "member": "expression.heavy",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · day_portrait",
+        "slot": "expression.heavy · part 2",
+        "member": "expression.heavy",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · day_portrait",
+        "slot": "expression.even · part 1",
+        "member": "expression.even",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · day_portrait",
+        "slot": "expression.even · part 2",
+        "member": "expression.even",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · day_portrait",
+        "slot": "action.grow · part 1",
+        "member": "action.grow",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · day_portrait",
+        "slot": "action.grow · part 2",
+        "member": "action.grow",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · day_portrait",
+        "slot": "action.need · part 1",
+        "member": "action.need",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · day_portrait",
+        "slot": "action.need · part 2",
+        "member": "action.need",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · day_portrait",
+        "slot": "action.heavy · part 1",
+        "member": "action.heavy",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · day_portrait",
+        "slot": "action.heavy · part 2",
+        "member": "action.heavy",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · day_portrait",
+        "slot": "action.even · part 1",
+        "member": "action.even",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · day_portrait",
+        "slot": "action.even · part 2",
+        "member": "action.even",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · day_portrait",
+        "slot": "order.grow · part 1",
+        "member": "order.grow",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · day_portrait",
+        "slot": "order.grow · part 2",
+        "member": "order.grow",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · day_portrait",
+        "slot": "order.need · part 1",
+        "member": "order.need",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · day_portrait",
+        "slot": "order.need · part 2",
+        "member": "order.need",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · day_portrait",
+        "slot": "order.heavy · part 1",
+        "member": "order.heavy",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · day_portrait",
+        "slot": "order.heavy · part 2",
+        "member": "order.heavy",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · month_portrait",
+        "slot": "body.core_over · part 1",
+        "member": "body.core_over",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · month_portrait",
+        "slot": "body.core_over · part 2",
+        "member": "body.core_over",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · month_portrait",
+        "slot": "body.core_under · part 1",
+        "member": "body.core_under",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · month_portrait",
+        "slot": "body.core_under · part 2",
+        "member": "body.core_under",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · month_portrait",
+        "slot": "body.core_even · part 1",
+        "member": "body.core_even",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · month_portrait",
+        "slot": "body.core_even · part 2",
+        "member": "body.core_even",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · month_portrait",
+        "slot": "mind.grow · part 1",
+        "member": "mind.grow",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · month_portrait",
+        "slot": "mind.grow · part 2",
+        "member": "mind.grow",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · month_portrait",
+        "slot": "mind.need · part 1",
+        "member": "mind.need",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · month_portrait",
+        "slot": "mind.need · part 2",
+        "member": "mind.need",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · month_portrait",
+        "slot": "mind.heavy · part 1",
+        "member": "mind.heavy",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · month_portrait",
+        "slot": "mind.heavy · part 2",
+        "member": "mind.heavy",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · month_portrait",
+        "slot": "expression.grow · part 1",
+        "member": "expression.grow",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · month_portrait",
+        "slot": "expression.grow · part 2",
+        "member": "expression.grow",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · month_portrait",
+        "slot": "expression.need · part 1",
+        "member": "expression.need",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · month_portrait",
+        "slot": "expression.need · part 2",
+        "member": "expression.need",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · month_portrait",
+        "slot": "expression.heavy · part 1",
+        "member": "expression.heavy",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · month_portrait",
+        "slot": "expression.heavy · part 2",
+        "member": "expression.heavy",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · month_portrait",
+        "slot": "expression.even · part 1",
+        "member": "expression.even",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · month_portrait",
+        "slot": "expression.even · part 2",
+        "member": "expression.even",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · month_portrait",
+        "slot": "action.grow · part 1",
+        "member": "action.grow",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · month_portrait",
+        "slot": "action.grow · part 2",
+        "member": "action.grow",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · month_portrait",
+        "slot": "action.need · part 1",
+        "member": "action.need",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · month_portrait",
+        "slot": "action.need · part 2",
+        "member": "action.need",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · month_portrait",
+        "slot": "action.heavy · part 1",
+        "member": "action.heavy",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · month_portrait",
+        "slot": "action.heavy · part 2",
+        "member": "action.heavy",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · month_portrait",
+        "slot": "action.even · part 1",
+        "member": "action.even",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · month_portrait",
+        "slot": "action.even · part 2",
+        "member": "action.even",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · month_portrait",
+        "slot": "order.grow · part 1",
+        "member": "order.grow",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · month_portrait",
+        "slot": "order.grow · part 2",
+        "member": "order.grow",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · month_portrait",
+        "slot": "order.need · part 1",
+        "member": "order.need",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · month_portrait",
+        "slot": "order.need · part 2",
+        "member": "order.need",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · month_portrait",
+        "slot": "order.heavy · part 1",
+        "member": "order.heavy",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "tpl_almanac · ENERGY · month_portrait",
+        "slot": "order.heavy · part 2",
+        "member": "order.heavy",
+        "state": "empty",
+        "value": ""
+      }
+    ]
   }
 }

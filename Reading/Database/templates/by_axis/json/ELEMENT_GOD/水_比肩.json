@@ -664,5 +664,17 @@
       "k2_domain_readings.Independence": "Water independence is having your own source: income, opinions, and inner weather that no one else controls upstream. Protect the headwaters. Everything else about you can flex.",
       "k2_domain_readings.Self-reliance": "You route around what others need rescuing from, so smoothly that nobody notices there was an obstacle. Occasionally say the obstacle out loud. Even self-sufficient rivers deserve witnesses."
     }
+  },
+  "__to_write": {
+    "note": "Empty marked slots (owner Q32, 7 December 2026): one row for each unit the data variable map counts that this station file does not hold yet, in the shape of an empty slot of the map's placeholder template. Never shown to a reader: no generator, no content file and no screen reads this area. To write one, put the line in candidates where its variable lives, then take the row away. Year lines carry the sign due next only (owner Q36). A row marked unreachable is a cell no chart reaches: do not write it.",
+    "slots": [
+      {
+        "variable": "ELEMENT_GOD.edge_latent",
+        "slot": "水_比肩",
+        "member": "水_比肩",
+        "state": "empty",
+        "value": ""
+      }
+    ]
   }
 }

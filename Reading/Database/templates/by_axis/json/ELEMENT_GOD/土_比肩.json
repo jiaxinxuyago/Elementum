@@ -610,5 +610,17 @@
       "k2_domain_readings.Independence": "Earth independence is owned ground: a home, a trade, a name that stands without cosigners. You will have it, because you refuse alternatives. Just leave a gate in the fence.",
       "k2_domain_readings.Self-reliance": "You carry your own weather and everyone else’s overflow without filing complaints. Twice a year, let someone shovel your side. The ground stays firmer when it is not also the whole world’s floor."
     }
+  },
+  "__to_write": {
+    "note": "Empty marked slots (owner Q32, 7 December 2026): one row for each unit the data variable map counts that this station file does not hold yet, in the shape of an empty slot of the map's placeholder template. Never shown to a reader: no generator, no content file and no screen reads this area. To write one, put the line in candidates where its variable lives, then take the row away. Year lines carry the sign due next only (owner Q36). A row marked unreachable is a cell no chart reaches: do not write it.",
+    "slots": [
+      {
+        "variable": "ELEMENT_GOD.edge_latent",
+        "slot": "土_比肩",
+        "member": "土_比肩",
+        "state": "empty",
+        "value": ""
+      }
+    ]
   }
 }

@@ -12,7 +12,7 @@
     "cited_lines_stale": 0,
     "cited_files_missing": 0,
     "cited_lines_moved": 0,
-    "new_axes_with_station_files": 0
+    "new_axes_with_station_files": 6
   },
   "variables": [
     {
@@ -2371,6 +2371,55 @@
     "missing": [],
     "moved": []
   },
-  "new_axis_with_station_files": [],
+  "new_axis_with_station_files": [
+    {
+      "axis": "DAY_MEASURE",
+      "display": "DAY_MEASURE",
+      "where": "card",
+      "folder": "Reading/Database/templates/by_axis/json/00_NEW_AXES/1_TO_WRITE/DAY_MEASURE",
+      "files": 1,
+      "tier": "to_write"
+    },
+    {
+      "axis": "PAIR_MEASURE",
+      "display": "PAIR_MEASURE",
+      "where": "card",
+      "folder": "Reading/Database/templates/by_axis/json/00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE",
+      "files": 1,
+      "tier": "to_write"
+    },
+    {
+      "axis": "DOMAIN_MEASURE",
+      "display": "DOMAIN_MEASURE",
+      "where": "card",
+      "folder": "Reading/Database/templates/by_axis/json/00_NEW_AXES/1_TO_WRITE/DOMAIN_MEASURE",
+      "files": 1,
+      "tier": "to_write"
+    },
+    {
+      "axis": "DAY_MEASURE_BAND",
+      "display": "DAY_MEASURE·BAND",
+      "where": "card",
+      "folder": "Reading/Database/templates/by_axis/json/00_NEW_AXES/1_TO_WRITE/DAY_MEASURE_BAND",
+      "files": 1,
+      "tier": "to_write"
+    },
+    {
+      "axis": "PAIR_MEASURE_BAND",
+      "display": "PAIR_MEASURE·BAND",
+      "where": "card",
+      "folder": "Reading/Database/templates/by_axis/json/00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE_BAND",
+      "files": 1,
+      "tier": "to_write"
+    },
+    {
+      "axis": "DOMAIN_MEASURE_BAND",
+      "display": "DOMAIN_MEASURE·BAND",
+      "where": "card",
+      "folder": "Reading/Database/templates/by_axis/json/00_NEW_AXES/1_TO_WRITE/DOMAIN_MEASURE_BAND",
+      "files": 1,
+      "tier": "to_write"
+    }
+  ],
   "not_counted": []
 }

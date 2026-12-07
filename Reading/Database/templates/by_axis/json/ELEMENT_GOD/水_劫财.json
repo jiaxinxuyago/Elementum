@@ -738,5 +738,17 @@
       "k2_domain_readings.Shared stakes": "Money and effort pool around you like watersheds: group funds, family flows, blended accounts. You track it all mentally and forgive it all eventually. Put banks around what must not flood away.",
       "k2_domain_readings.Boldness": "Your daring is fluid: risks taken by drift and momentum more than announcement. It carries you far. Just check occasionally that the current you are riding is one you chose."
     }
+  },
+  "__to_write": {
+    "note": "Empty marked slots (owner Q32, 7 December 2026): one row for each unit the data variable map counts that this station file does not hold yet, in the shape of an empty slot of the map's placeholder template. Never shown to a reader: no generator, no content file and no screen reads this area. To write one, put the line in candidates where its variable lives, then take the row away. Year lines carry the sign due next only (owner Q36). A row marked unreachable is a cell no chart reaches: do not write it.",
+    "slots": [
+      {
+        "variable": "ELEMENT_GOD.edge_latent",
+        "slot": "水_劫财",
+        "member": "水_劫财",
+        "state": "empty",
+        "value": ""
+      }
+    ]
   }
 }

@@ -724,5 +724,17 @@
       "k2_domain_readings.Performance": "Performance is your natural habitat: the pitch, the stage, the moment all eyes turn. Rehearse enough to deserve the attention you attract. Brilliance plus preparation looks effortless from the seats.",
       "k2_domain_readings.Defiance": "Your defiance burns visibly: the public no, the bridge lit for warmth. Some bridges deserve it. Count to ten anyway, and keep a fireproof list of the ones that lead home."
     }
+  },
+  "__to_write": {
+    "note": "Empty marked slots (owner Q32, 7 December 2026): one row for each unit the data variable map counts that this station file does not hold yet, in the shape of an empty slot of the map's placeholder template. Never shown to a reader: no generator, no content file and no screen reads this area. To write one, put the line in candidates where its variable lives, then take the row away. Year lines carry the sign due next only (owner Q36). A row marked unreachable is a cell no chart reaches: do not write it.",
+    "slots": [
+      {
+        "variable": "ELEMENT_GOD.edge_latent",
+        "slot": "火_伤官",
+        "member": "火_伤官",
+        "state": "empty",
+        "value": ""
+      }
+    ]
   }
 }

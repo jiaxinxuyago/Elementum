@@ -1,0 +1,166 @@
+{
+  "$archetype": "pair_measure_bands",
+  "axis": "PAIR_MEASURE_BAND",
+  "key": "pair_measure_bands",
+  "canonical_name": null,
+  "construct": "Pair measure by band: Pair measure line (a line for each band or stand) (MEASURES.pair_line). The station file of the class, beside its card (owner Q34, 7 December 2026).",
+  "candidate_note": "Nothing is written yet. Every unit waits as an empty marked slot under __to_write (owner Q32). Write a line into candidates, then take its row away.",
+  "sources": [
+    "Reading/Database/datamap/variables.json",
+    "ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/BACKLOG.md (Q32, Q34)"
+  ],
+  "status_note": "PLANNED · no words yet, never shown",
+  "candidates": {},
+  "__to_write": {
+    "note": "Empty marked slots (owner Q32, 7 December 2026): one row for each unit the data variable map counts that this station file does not hold yet, in the shape of an empty slot of the map's placeholder template. Never shown to a reader: no generator, no content file and no screen reads this area. To write one, put the line in candidates where its variable lives, then take the row away. Year lines carry the sign due next only (owner Q36). A row marked unreachable is a cell no chart reaches: do not write it.",
+    "slots": [
+      {
+        "variable": "MEASURES.pair_line",
+        "slot": "chemistry=Chemistry_low",
+        "member": "chemistry=Chemistry_low",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "MEASURES.pair_line",
+        "slot": "chemistry=Chemistry_mid",
+        "member": "chemistry=Chemistry_mid",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "MEASURES.pair_line",
+        "slot": "chemistry=Chemistry_high",
+        "member": "chemistry=Chemistry_high",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "MEASURES.pair_line",
+        "slot": "comfort=Comfort_low",
+        "member": "comfort=Comfort_low",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "MEASURES.pair_line",
+        "slot": "comfort=Comfort_mid",
+        "member": "comfort=Comfort_mid",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "MEASURES.pair_line",
+        "slot": "comfort=Comfort_high",
+        "member": "comfort=Comfort_high",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "MEASURES.pair_line",
+        "slot": "trust=Trust_low",
+        "member": "trust=Trust_low",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "MEASURES.pair_line",
+        "slot": "trust=Trust_mid",
+        "member": "trust=Trust_mid",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "MEASURES.pair_line",
+        "slot": "trust=Trust_high",
+        "member": "trust=Trust_high",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "MEASURES.pair_line",
+        "slot": "growth=Growth_low",
+        "member": "growth=Growth_low",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "MEASURES.pair_line",
+        "slot": "growth=Growth_mid",
+        "member": "growth=Growth_mid",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "MEASURES.pair_line",
+        "slot": "growth=Growth_high",
+        "member": "growth=Growth_high",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "MEASURES.pair_line",
+        "slot": "lasting=Lasting_low",
+        "member": "lasting=Lasting_low",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "MEASURES.pair_line",
+        "slot": "lasting=Lasting_mid",
+        "member": "lasting=Lasting_mid",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "MEASURES.pair_line",
+        "slot": "lasting=Lasting_high",
+        "member": "lasting=Lasting_high",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "MEASURES.pair_line",
+        "slot": "gives=Who gives_low",
+        "member": "gives=Who gives_low",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "MEASURES.pair_line",
+        "slot": "gives=Who gives_mid",
+        "member": "gives=Who gives_mid",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "MEASURES.pair_line",
+        "slot": "gives=Who gives_high",
+        "member": "gives=Who gives_high",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "MEASURES.pair_line",
+        "slot": "leads=Who leads_low",
+        "member": "leads=Who leads_low",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "MEASURES.pair_line",
+        "slot": "leads=Who leads_mid",
+        "member": "leads=Who leads_mid",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "MEASURES.pair_line",
+        "slot": "leads=Who leads_high",
+        "member": "leads=Who leads_high",
+        "state": "empty",
+        "value": ""
+      }
+    ]
+  }
+}

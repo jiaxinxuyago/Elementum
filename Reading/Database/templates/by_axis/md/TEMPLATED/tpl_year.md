@@ -1242,3 +1242,231 @@
 | `units.world.丙午.work` | The ground moves under work. New tools take over old tasks, and whole trades are asked to become something else. Money moves fast and in both directions, toward what is bright and new and away from what is heavy and slow. The year rewards people who prepared. It is hard on people who decide in the heat of a moment. |
 | `units.worldname.丁未` | Approach |
 | `units.worldname.丙午` | Fellowship |
+
+## To write (209 empty marked slots, 12 marked unreachable, never shown to a reader)
+
+Empty marked slots (owner Q32, 7 December 2026): one row for each unit the data variable map counts that this station file does not hold yet, in the shape of an empty slot of the map's placeholder template. Never shown to a reader: no generator, no content file and no screen reads this area. To write one, put the line in candidates where its variable lives, then take the row away. Year lines carry the sign due next only (owner Q36). A row marked unreachable is a cell no chart reaches: do not write it.
+
+| Slot | Variable | Member | State | Value | Why |
+|---|---|---|---|---|---|
+| `animal.戊申.clash.year` | tpl_year · animal | 戊申 clash_year | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `animal.戊申.clash.month` | tpl_year · animal | 戊申 clash_month | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `animal.戊申.clash.day` | tpl_year · animal | 戊申 clash_day | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `animal.戊申.clash.hour` | tpl_year · animal | 戊申 clash_hour | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `animal.戊申.punish.year` | tpl_year · animal | 戊申 punish_year | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `animal.戊申.punish.month` | tpl_year · animal | 戊申 punish_month | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `animal.戊申.punish.day` | tpl_year · animal | 戊申 punish_day | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `animal.戊申.punish.hour` | tpl_year · animal | 戊申 punish_hour | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `animal.戊申.harm.year` | tpl_year · animal | 戊申 harm_year | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `animal.戊申.harm.month` | tpl_year · animal | 戊申 harm_month | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `animal.戊申.harm.day` | tpl_year · animal | 戊申 harm_day | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `animal.戊申.harm.hour` | tpl_year · animal | 戊申 harm_hour | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `animal.戊申.bind.year` | tpl_year · animal | 戊申 bind_year | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `animal.戊申.bind.month` | tpl_year · animal | 戊申 bind_month | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `animal.戊申.bind.day` | tpl_year · animal | 戊申 bind_day | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `animal.戊申.bind.hour` | tpl_year · animal | 戊申 bind_hour | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `animal.戊申.frame.year` | tpl_year · animal | 戊申 frame_year | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `animal.戊申.frame.month` | tpl_year · animal | 戊申 frame_month | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `animal.戊申.frame.day` | tpl_year · animal | 戊申 frame_day | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `animal.戊申.frame.hour` | tpl_year · animal | 戊申 frame_hour | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `animal.戊申.repeat.year` | tpl_year · animal | 戊申 repeat_year | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `animal.戊申.repeat.month` | tpl_year · animal | 戊申 repeat_month | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `animal.戊申.repeat.day` | tpl_year · animal | 戊申 repeat_day | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `animal.戊申.repeat.hour` | tpl_year · animal | 戊申 repeat_hour | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `animal.戊申.none` | tpl_year · animal | 戊申 none | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `closing.戊申.grow` | tpl_year · closing | 戊申 grow | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `closing.戊申.release` | tpl_year · closing | 戊申 release | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `closing.戊申.even` | tpl_year · closing | 戊申 keep | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `feel.戊申.body.core_over` | tpl_year · feel | 戊申 body.core_over | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `feel.戊申.body.core_under` | tpl_year · feel | 戊申 body.core_under | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `feel.戊申.body.core_even` | tpl_year · feel | 戊申 body.core_even | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `feel.戊申.mind.grow` | tpl_year · feel | 戊申 mind.grow | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `feel.戊申.mind.need` | tpl_year · feel | 戊申 mind.need | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `feel.戊申.mind.heavy` | tpl_year · feel | 戊申 mind.heavy | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `feel.戊申.expression.grow` | tpl_year · feel | 戊申 expression.grow | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `feel.戊申.expression.need` | tpl_year · feel | 戊申 expression.need | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `feel.戊申.expression.heavy` | tpl_year · feel | 戊申 expression.heavy | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `feel.戊申.expression.even` | tpl_year · feel | 戊申 expression.even | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `feel.戊申.action.grow` | tpl_year · feel | 戊申 action.grow | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `feel.戊申.action.need` | tpl_year · feel | 戊申 action.need | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `feel.戊申.action.heavy` | tpl_year · feel | 戊申 action.heavy | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `feel.戊申.action.even` | tpl_year · feel | 戊申 action.even | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `feel.戊申.order.grow` | tpl_year · feel | 戊申 order.grow | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `feel.戊申.order.need` | tpl_year · feel | 戊申 order.need | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `feel.戊申.order.heavy` | tpl_year · feel | 戊申 order.heavy | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `lived.animal.丙午.clash.year` | tpl_year · lived.animal | 丙午 clash_year | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.animal.丙午.clash.month` | tpl_year · lived.animal | 丙午 clash_month | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.animal.丙午.clash.day` | tpl_year · lived.animal | 丙午 clash_day | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.animal.丙午.clash.hour` | tpl_year · lived.animal | 丙午 clash_hour | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.animal.丙午.punish.year` | tpl_year · lived.animal | 丙午 punish_year | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.animal.丙午.punish.month` | tpl_year · lived.animal | 丙午 punish_month | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.animal.丙午.punish.day` | tpl_year · lived.animal | 丙午 punish_day | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.animal.丙午.punish.hour` | tpl_year · lived.animal | 丙午 punish_hour | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.animal.丙午.harm.year` | tpl_year · lived.animal | 丙午 harm_year | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.animal.丙午.harm.month` | tpl_year · lived.animal | 丙午 harm_month | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.animal.丙午.harm.day` | tpl_year · lived.animal | 丙午 harm_day | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.animal.丙午.harm.hour` | tpl_year · lived.animal | 丙午 harm_hour | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.animal.丙午.bind.year` | tpl_year · lived.animal | 丙午 bind_year | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.animal.丙午.bind.month` | tpl_year · lived.animal | 丙午 bind_month | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.animal.丙午.bind.day` | tpl_year · lived.animal | 丙午 bind_day | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.animal.丙午.bind.hour` | tpl_year · lived.animal | 丙午 bind_hour | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.animal.丙午.frame.year` | tpl_year · lived.animal | 丙午 frame_year | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.animal.丙午.frame.month` | tpl_year · lived.animal | 丙午 frame_month | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.animal.丙午.frame.day` | tpl_year · lived.animal | 丙午 frame_day | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.animal.丙午.frame.hour` | tpl_year · lived.animal | 丙午 frame_hour | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.animal.丙午.repeat.year` | tpl_year · lived.animal | 丙午 repeat_year | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.animal.丙午.repeat.month` | tpl_year · lived.animal | 丙午 repeat_month | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.animal.丙午.repeat.day` | tpl_year · lived.animal | 丙午 repeat_day | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.animal.丙午.repeat.hour` | tpl_year · lived.animal | 丙午 repeat_hour | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.animal.丙午.none` | tpl_year · lived.animal | 丙午 none | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.closing.丙午.grow` | tpl_year · lived.closing | 丙午 grow | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.closing.丙午.release` | tpl_year · lived.closing | 丙午 release | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.closing.丙午.even` | tpl_year · lived.closing | 丙午 keep | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.feel.丙午.body.core_over` | tpl_year · lived.feel | 丙午 body.core_over | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.feel.丙午.body.core_under` | tpl_year · lived.feel | 丙午 body.core_under | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.feel.丙午.body.core_even` | tpl_year · lived.feel | 丙午 body.core_even | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.feel.丙午.mind.grow` | tpl_year · lived.feel | 丙午 mind.grow | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.feel.丙午.mind.need` | tpl_year · lived.feel | 丙午 mind.need | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.feel.丙午.mind.heavy` | tpl_year · lived.feel | 丙午 mind.heavy | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.feel.丙午.expression.grow` | tpl_year · lived.feel | 丙午 expression.grow | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.feel.丙午.expression.need` | tpl_year · lived.feel | 丙午 expression.need | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.feel.丙午.expression.heavy` | tpl_year · lived.feel | 丙午 expression.heavy | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.feel.丙午.expression.even` | tpl_year · lived.feel | 丙午 expression.even | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.feel.丙午.action.grow` | tpl_year · lived.feel | 丙午 action.grow | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.feel.丙午.action.need` | tpl_year · lived.feel | 丙午 action.need | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.feel.丙午.action.heavy` | tpl_year · lived.feel | 丙午 action.heavy | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.feel.丙午.action.even` | tpl_year · lived.feel | 丙午 action.even | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.feel.丙午.order.grow` | tpl_year · lived.feel | 丙午 order.grow | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.feel.丙午.order.need` | tpl_year · lived.feel | 丙午 order.need | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.feel.丙午.order.heavy` | tpl_year · lived.feel | 丙午 order.heavy | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.makeup.丙午.body.core_over` | tpl_year · lived.makeup | 丙午 body.core_over | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.makeup.丙午.body.core_under` | tpl_year · lived.makeup | 丙午 body.core_under | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.makeup.丙午.body.core_even` | tpl_year · lived.makeup | 丙午 body.core_even | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.makeup.丙午.mind.grow` | tpl_year · lived.makeup | 丙午 mind.grow | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.makeup.丙午.mind.need` | tpl_year · lived.makeup | 丙午 mind.need | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.makeup.丙午.mind.heavy` | tpl_year · lived.makeup | 丙午 mind.heavy | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.makeup.丙午.expression.grow` | tpl_year · lived.makeup | 丙午 expression.grow | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.makeup.丙午.expression.need` | tpl_year · lived.makeup | 丙午 expression.need | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.makeup.丙午.expression.heavy` | tpl_year · lived.makeup | 丙午 expression.heavy | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.makeup.丙午.expression.even` | tpl_year · lived.makeup | 丙午 expression.even | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.makeup.丙午.action.grow` | tpl_year · lived.makeup | 丙午 action.grow | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.makeup.丙午.action.need` | tpl_year · lived.makeup | 丙午 action.need | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.makeup.丙午.action.heavy` | tpl_year · lived.makeup | 丙午 action.heavy | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.makeup.丙午.action.even` | tpl_year · lived.makeup | 丙午 action.even | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.makeup.丙午.order.grow` | tpl_year · lived.makeup | 丙午 order.grow | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.makeup.丙午.order.need` | tpl_year · lived.makeup | 丙午 order.need | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.makeup.丙午.order.heavy` | tpl_year · lived.makeup | 丙午 order.heavy | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.mantra.丙午.body.core_over` | tpl_year · lived.mantra | 丙午 body.core_over | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.mantra.丙午.body.core_under` | tpl_year · lived.mantra | 丙午 body.core_under | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.mantra.丙午.body.core_even` | tpl_year · lived.mantra | 丙午 body.core_even | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.mantra.丙午.mind.grow` | tpl_year · lived.mantra | 丙午 mind.grow | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.mantra.丙午.mind.need` | tpl_year · lived.mantra | 丙午 mind.need | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.mantra.丙午.mind.heavy` | tpl_year · lived.mantra | 丙午 mind.heavy | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.mantra.丙午.expression.grow` | tpl_year · lived.mantra | 丙午 expression.grow | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.mantra.丙午.expression.need` | tpl_year · lived.mantra | 丙午 expression.need | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.mantra.丙午.expression.heavy` | tpl_year · lived.mantra | 丙午 expression.heavy | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.mantra.丙午.expression.even` | tpl_year · lived.mantra | 丙午 expression.even | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.mantra.丙午.action.grow` | tpl_year · lived.mantra | 丙午 action.grow | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.mantra.丙午.action.need` | tpl_year · lived.mantra | 丙午 action.need | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.mantra.丙午.action.heavy` | tpl_year · lived.mantra | 丙午 action.heavy | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.mantra.丙午.action.even` | tpl_year · lived.mantra | 丙午 action.even | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.mantra.丙午.order.grow` | tpl_year · lived.mantra | 丙午 order.grow | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.mantra.丙午.order.need` | tpl_year · lived.mantra | 丙午 order.need | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.mantra.丙午.order.heavy` | tpl_year · lived.mantra | 丙午 order.heavy | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.seasons.丙午.body.grow` | tpl_year · lived.seasons | 丙午 body.grow | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.seasons.丙午.body.release` | tpl_year · lived.seasons | 丙午 body.release | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.seasons.丙午.body.even` | tpl_year · lived.seasons | 丙午 body.even | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.seasons.丙午.mind.grow` | tpl_year · lived.seasons | 丙午 mind.grow | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.seasons.丙午.mind.release` | tpl_year · lived.seasons | 丙午 mind.release | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.seasons.丙午.expression.grow` | tpl_year · lived.seasons | 丙午 expression.grow | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.seasons.丙午.expression.release` | tpl_year · lived.seasons | 丙午 expression.release | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.seasons.丙午.expression.even` | tpl_year · lived.seasons | 丙午 expression.even | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.seasons.丙午.action.grow` | tpl_year · lived.seasons | 丙午 action.grow | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.seasons.丙午.action.release` | tpl_year · lived.seasons | 丙午 action.release | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.seasons.丙午.action.even` | tpl_year · lived.seasons | 丙午 action.even | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.seasons.丙午.order.grow` | tpl_year · lived.seasons | 丙午 order.grow | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `lived.seasons.丙午.order.release` | tpl_year · lived.seasons | 丙午 order.release | empty | *(unauthored)* | The year sign due next, 丙午. Nothing is written for it yet. |
+| `2026 · asks` | tpl_year · lived.world | 2026 | empty | *(unauthored)* | The year sign due next, 丙午 (2026) (owner Q36). |
+| `2026 · body` | tpl_year · lived.world | 2026 | empty | *(unauthored)* | The year sign due next, 丙午 (2026) (owner Q36). |
+| `2026 · ends` | tpl_year · lived.world | 2026 | empty | *(unauthored)* | The year sign due next, 丙午 (2026) (owner Q36). |
+| `2026 · gathers` | tpl_year · lived.world | 2026 | empty | *(unauthored)* | The year sign due next, 丙午 (2026) (owner Q36). |
+| `2026 · heard` | tpl_year · lived.world | 2026 | empty | *(unauthored)* | The year sign due next, 丙午 (2026) (owner Q36). |
+| `2026 · light` | tpl_year · lived.world | 2026 | empty | *(unauthored)* | The year sign due next, 丙午 (2026) (owner Q36). |
+| `2026 · mood` | tpl_year · lived.world | 2026 | empty | *(unauthored)* | The year sign due next, 丙午 (2026) (owner Q36). |
+| `2026 · sign` | tpl_year · lived.world | 2026 | empty | *(unauthored)* | The year sign due next, 丙午 (2026) (owner Q36). |
+| `2026 · turns` | tpl_year · lived.world | 2026 | empty | *(unauthored)* | The year sign due next, 丙午 (2026) (owner Q36). |
+| `2026 · work` | tpl_year · lived.world | 2026 | empty | *(unauthored)* | The year sign due next, 丙午 (2026) (owner Q36). |
+| `2026` | tpl_year · lived.worldname | 2026 | empty | *(unauthored)* | The year sign due next, 丙午 (2026) (owner Q36). |
+| `makeup.戊申.body.core_over` | tpl_year · makeup | 戊申 body.core_over | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `makeup.戊申.body.core_under` | tpl_year · makeup | 戊申 body.core_under | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `makeup.戊申.body.core_even` | tpl_year · makeup | 戊申 body.core_even | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `makeup.戊申.mind.grow` | tpl_year · makeup | 戊申 mind.grow | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `makeup.戊申.mind.need` | tpl_year · makeup | 戊申 mind.need | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `makeup.戊申.mind.heavy` | tpl_year · makeup | 戊申 mind.heavy | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `makeup.戊申.expression.grow` | tpl_year · makeup | 戊申 expression.grow | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `makeup.戊申.expression.need` | tpl_year · makeup | 戊申 expression.need | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `makeup.戊申.expression.heavy` | tpl_year · makeup | 戊申 expression.heavy | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `makeup.戊申.expression.even` | tpl_year · makeup | 戊申 expression.even | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `makeup.戊申.action.grow` | tpl_year · makeup | 戊申 action.grow | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `makeup.戊申.action.need` | tpl_year · makeup | 戊申 action.need | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `makeup.戊申.action.heavy` | tpl_year · makeup | 戊申 action.heavy | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `makeup.戊申.action.even` | tpl_year · makeup | 戊申 action.even | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `makeup.戊申.order.grow` | tpl_year · makeup | 戊申 order.grow | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `makeup.戊申.order.need` | tpl_year · makeup | 戊申 order.need | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `makeup.戊申.order.heavy` | tpl_year · makeup | 戊申 order.heavy | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `mantra.戊申.body.core_over` | tpl_year · mantra | 戊申 body.core_over | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `mantra.戊申.body.core_under` | tpl_year · mantra | 戊申 body.core_under | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `mantra.戊申.body.core_even` | tpl_year · mantra | 戊申 body.core_even | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `mantra.戊申.mind.grow` | tpl_year · mantra | 戊申 mind.grow | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `mantra.戊申.mind.need` | tpl_year · mantra | 戊申 mind.need | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `mantra.戊申.mind.heavy` | tpl_year · mantra | 戊申 mind.heavy | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `mantra.戊申.expression.grow` | tpl_year · mantra | 戊申 expression.grow | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `mantra.戊申.expression.need` | tpl_year · mantra | 戊申 expression.need | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `mantra.戊申.expression.heavy` | tpl_year · mantra | 戊申 expression.heavy | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `mantra.戊申.expression.even` | tpl_year · mantra | 戊申 expression.even | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `mantra.戊申.action.grow` | tpl_year · mantra | 戊申 action.grow | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `mantra.戊申.action.need` | tpl_year · mantra | 戊申 action.need | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `mantra.戊申.action.heavy` | tpl_year · mantra | 戊申 action.heavy | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `mantra.戊申.action.even` | tpl_year · mantra | 戊申 action.even | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `mantra.戊申.order.grow` | tpl_year · mantra | 戊申 order.grow | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `mantra.戊申.order.need` | tpl_year · mantra | 戊申 order.need | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `mantra.戊申.order.heavy` | tpl_year · mantra | 戊申 order.heavy | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `seasons.戊申.body.grow` | tpl_year · seasons | 戊申 body.grow | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `seasons.戊申.body.release` | tpl_year · seasons | 戊申 body.release | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `seasons.戊申.body.even` | tpl_year · seasons | 戊申 body.even | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `seasons.戊申.mind.grow` | tpl_year · seasons | 戊申 mind.grow | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `seasons.戊申.mind.release` | tpl_year · seasons | 戊申 mind.release | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `seasons.戊申.expression.grow` | tpl_year · seasons | 戊申 expression.grow | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `seasons.戊申.expression.release` | tpl_year · seasons | 戊申 expression.release | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `seasons.戊申.expression.even` | tpl_year · seasons | 戊申 expression.even | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `seasons.戊申.action.grow` | tpl_year · seasons | 戊申 action.grow | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `seasons.戊申.action.release` | tpl_year · seasons | 戊申 action.release | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `seasons.戊申.action.even` | tpl_year · seasons | 戊申 action.even | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `seasons.戊申.order.grow` | tpl_year · seasons | 戊申 order.grow | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `seasons.戊申.order.release` | tpl_year · seasons | 戊申 order.release | empty | *(unauthored)* | The year sign due next, 戊申. Nothing is written for it yet. |
+| `戊申 · advisor` | tpl_year · tease | 戊申 | empty | *(unauthored)* | The year sign due next, 戊申 (owner Q36). |
+| `戊申 · seeker` | tpl_year · tease | 戊申 | empty | *(unauthored)* | The year sign due next, 戊申 (owner Q36). |
+| `戊申` | tpl_year · title.animal | 戊申 | empty | *(unauthored)* | The year sign due next, 戊申 (owner Q36). |
+| `2028 · asks` | tpl_year · world | 2028 | empty | *(unauthored)* | The year sign due next, 戊申 (2028) (owner Q36). |
+| `2028 · body` | tpl_year · world | 2028 | empty | *(unauthored)* | The year sign due next, 戊申 (2028) (owner Q36). |
+| `2028 · ends` | tpl_year · world | 2028 | empty | *(unauthored)* | The year sign due next, 戊申 (2028) (owner Q36). |
+| `2028 · gathers` | tpl_year · world | 2028 | empty | *(unauthored)* | The year sign due next, 戊申 (2028) (owner Q36). |
+| `2028 · heard` | tpl_year · world | 2028 | empty | *(unauthored)* | The year sign due next, 戊申 (2028) (owner Q36). |
+| `2028 · light` | tpl_year · world | 2028 | empty | *(unauthored)* | The year sign due next, 戊申 (2028) (owner Q36). |
+| `2028 · mood` | tpl_year · world | 2028 | empty | *(unauthored)* | The year sign due next, 戊申 (2028) (owner Q36). |
+| `2028 · sign` | tpl_year · world | 2028 | empty | *(unauthored)* | The year sign due next, 戊申 (2028) (owner Q36). |
+| `2028 · turns` | tpl_year · world | 2028 | empty | *(unauthored)* | The year sign due next, 戊申 (2028) (owner Q36). |
+| `2028 · work` | tpl_year · world | 2028 | empty | *(unauthored)* | The year sign due next, 戊申 (2028) (owner Q36). |
+| `2028` | tpl_year · worldname | 2028 | empty | *(unauthored)* | The year sign due next, 戊申 (2028) (owner Q36). |
+| `lived.animal.乙巳.bind.year` | tpl_year · lived.animal | 乙巳 bind_year | unreachable | *(unauthored)* | No chart reaches this cell: in a Snake year a bind and a harm are always outranked by a punish, and a repeat never leads. Do not write it. Its words in candidates.units are kept as they are. |
+| `lived.animal.乙巳.bind.month` | tpl_year · lived.animal | 乙巳 bind_month | unreachable | *(unauthored)* | No chart reaches this cell: in a Snake year a bind and a harm are always outranked by a punish, and a repeat never leads. Do not write it. Its words in candidates.units are kept as they are. |
+| `lived.animal.乙巳.bind.day` | tpl_year · lived.animal | 乙巳 bind_day | unreachable | *(unauthored)* | No chart reaches this cell: in a Snake year a bind and a harm are always outranked by a punish, and a repeat never leads. Do not write it. Its words in candidates.units are kept as they are. |
+| `lived.animal.乙巳.bind.hour` | tpl_year · lived.animal | 乙巳 bind_hour | unreachable | *(unauthored)* | No chart reaches this cell: in a Snake year a bind and a harm are always outranked by a punish, and a repeat never leads. Do not write it. Its words in candidates.units are kept as they are. |
+| `lived.animal.乙巳.harm.year` | tpl_year · lived.animal | 乙巳 harm_year | unreachable | *(unauthored)* | No chart reaches this cell: in a Snake year a bind and a harm are always outranked by a punish, and a repeat never leads. Do not write it. Its words in candidates.units are kept as they are. |
+| `lived.animal.乙巳.harm.month` | tpl_year · lived.animal | 乙巳 harm_month | unreachable | *(unauthored)* | No chart reaches this cell: in a Snake year a bind and a harm are always outranked by a punish, and a repeat never leads. Do not write it. Its words in candidates.units are kept as they are. |
+| `lived.animal.乙巳.harm.day` | tpl_year · lived.animal | 乙巳 harm_day | unreachable | *(unauthored)* | No chart reaches this cell: in a Snake year a bind and a harm are always outranked by a punish, and a repeat never leads. Do not write it. Its words in candidates.units are kept as they are. |
+| `lived.animal.乙巳.harm.hour` | tpl_year · lived.animal | 乙巳 harm_hour | unreachable | *(unauthored)* | No chart reaches this cell: in a Snake year a bind and a harm are always outranked by a punish, and a repeat never leads. Do not write it. Its words in candidates.units are kept as they are. |
+| `lived.animal.乙巳.repeat.year` | tpl_year · lived.animal | 乙巳 repeat_year | unreachable | *(unauthored)* | No chart reaches this cell: in a Snake year a bind and a harm are always outranked by a punish, and a repeat never leads. Do not write it. Its words in candidates.units are kept as they are. |
+| `lived.animal.乙巳.repeat.month` | tpl_year · lived.animal | 乙巳 repeat_month | unreachable | *(unauthored)* | No chart reaches this cell: in a Snake year a bind and a harm are always outranked by a punish, and a repeat never leads. Do not write it. Its words in candidates.units are kept as they are. |
+| `lived.animal.乙巳.repeat.day` | tpl_year · lived.animal | 乙巳 repeat_day | unreachable | *(unauthored)* | No chart reaches this cell: in a Snake year a bind and a harm are always outranked by a punish, and a repeat never leads. Do not write it. Its words in candidates.units are kept as they are. |
+| `lived.animal.乙巳.repeat.hour` | tpl_year · lived.animal | 乙巳 repeat_hour | unreachable | *(unauthored)* | No chart reaches this cell: in a Snake year a bind and a harm are always outranked by a punish, and a repeat never leads. Do not write it. Its words in candidates.units are kept as they are. |

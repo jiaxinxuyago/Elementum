@@ -1,0 +1,52 @@
+# day_measure_bands  ·  DAY_MEASURE_BAND archetype
+
+> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+>
+> Nothing is written yet. Every unit waits as an empty marked slot under __to_write (owner Q32). Write a line into candidates, then take its row away.
+
+| | |
+|---|---|
+| **axis** | DAY_MEASURE_BAND |
+| **key** | day_measure_bands |
+| **construct** | Day measure by band: Day measure line (a line for each band, in two alternates) (MEASURES.day_line). The station file of the class, beside its card (owner Q34, 7 December 2026). |
+| **status** | PLANNED · no words yet, never shown |
+| **sources** | Reading/Database/datamap/variables.json · ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/BACKLOG.md (Q32, Q34) |
+
+*(no candidates — empty placeholder; construct TBD)*
+
+## To write (30 empty marked slots, never shown to a reader)
+
+Empty marked slots (owner Q32, 7 December 2026): one row for each unit the data variable map counts that this station file does not hold yet, in the shape of an empty slot of the map's placeholder template. Never shown to a reader: no generator, no content file and no screen reads this area. To write one, put the line in candidates where its variable lives, then take the row away. Year lines carry the sign due next only (owner Q36). A row marked unreachable is a cell no chart reaches: do not write it.
+
+| Slot | Variable | Member | State | Value | Why |
+|---|---|---|---|---|---|
+| `drive=Drive_low · a` | MEASURES.day_line | drive=Drive_low | empty | *(unauthored)* |  |
+| `drive=Drive_low · b` | MEASURES.day_line | drive=Drive_low | empty | *(unauthored)* |  |
+| `drive=Drive_mid · a` | MEASURES.day_line | drive=Drive_mid | empty | *(unauthored)* |  |
+| `drive=Drive_mid · b` | MEASURES.day_line | drive=Drive_mid | empty | *(unauthored)* |  |
+| `drive=Drive_high · a` | MEASURES.day_line | drive=Drive_high | empty | *(unauthored)* |  |
+| `drive=Drive_high · b` | MEASURES.day_line | drive=Drive_high | empty | *(unauthored)* |  |
+| `mood=Mood_low · a` | MEASURES.day_line | mood=Mood_low | empty | *(unauthored)* |  |
+| `mood=Mood_low · b` | MEASURES.day_line | mood=Mood_low | empty | *(unauthored)* |  |
+| `mood=Mood_mid · a` | MEASURES.day_line | mood=Mood_mid | empty | *(unauthored)* |  |
+| `mood=Mood_mid · b` | MEASURES.day_line | mood=Mood_mid | empty | *(unauthored)* |  |
+| `mood=Mood_high · a` | MEASURES.day_line | mood=Mood_high | empty | *(unauthored)* |  |
+| `mood=Mood_high · b` | MEASURES.day_line | mood=Mood_high | empty | *(unauthored)* |  |
+| `stamina=Stamina_low · a` | MEASURES.day_line | stamina=Stamina_low | empty | *(unauthored)* |  |
+| `stamina=Stamina_low · b` | MEASURES.day_line | stamina=Stamina_low | empty | *(unauthored)* |  |
+| `stamina=Stamina_mid · a` | MEASURES.day_line | stamina=Stamina_mid | empty | *(unauthored)* |  |
+| `stamina=Stamina_mid · b` | MEASURES.day_line | stamina=Stamina_mid | empty | *(unauthored)* |  |
+| `stamina=Stamina_high · a` | MEASURES.day_line | stamina=Stamina_high | empty | *(unauthored)* |  |
+| `stamina=Stamina_high · b` | MEASURES.day_line | stamina=Stamina_high | empty | *(unauthored)* |  |
+| `closeness=Intimacy_low · a` | MEASURES.day_line | closeness=Intimacy_low | empty | *(unauthored)* |  |
+| `closeness=Intimacy_low · b` | MEASURES.day_line | closeness=Intimacy_low | empty | *(unauthored)* |  |
+| `closeness=Intimacy_mid · a` | MEASURES.day_line | closeness=Intimacy_mid | empty | *(unauthored)* |  |
+| `closeness=Intimacy_mid · b` | MEASURES.day_line | closeness=Intimacy_mid | empty | *(unauthored)* |  |
+| `closeness=Intimacy_high · a` | MEASURES.day_line | closeness=Intimacy_high | empty | *(unauthored)* |  |
+| `closeness=Intimacy_high · b` | MEASURES.day_line | closeness=Intimacy_high | empty | *(unauthored)* |  |
+| `mind=Instinct vs Intellect_low · a` | MEASURES.day_line | mind=Instinct vs Intellect_low | empty | *(unauthored)* |  |
+| `mind=Instinct vs Intellect_low · b` | MEASURES.day_line | mind=Instinct vs Intellect_low | empty | *(unauthored)* |  |
+| `mind=Instinct vs Intellect_mid · a` | MEASURES.day_line | mind=Instinct vs Intellect_mid | empty | *(unauthored)* |  |
+| `mind=Instinct vs Intellect_mid · b` | MEASURES.day_line | mind=Instinct vs Intellect_mid | empty | *(unauthored)* |  |
+| `mind=Instinct vs Intellect_high · a` | MEASURES.day_line | mind=Instinct vs Intellect_high | empty | *(unauthored)* |  |
+| `mind=Instinct vs Intellect_high · b` | MEASURES.day_line | mind=Instinct vs Intellect_high | empty | *(unauthored)* |  |

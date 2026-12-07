@@ -2474,5 +2474,1974 @@
     "replaced_2026-12-02_2026-12-02_rename_54": {
       "hexname.54": "The Marrying Maiden"
     }
+  },
+  "__to_write": {
+    "note": "Empty marked slots (owner Q32, 7 December 2026): one row for each unit the data variable map counts that this station file does not hold yet, in the shape of an empty slot of the map's placeholder template. Never shown to a reader: no generator, no content file and no screen reads this area. To write one, put the line in candidates where its variable lives, then take the row away. Year lines carry the sign due next only (owner Q36). A row marked unreachable is a cell no chart reaches: do not write it.",
+    "slots": [
+      {
+        "variable": "tpl_year · animal",
+        "slot": "animal.戊申.clash.year",
+        "member": "clash_year",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · animal",
+        "slot": "animal.戊申.clash.month",
+        "member": "clash_month",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · animal",
+        "slot": "animal.戊申.clash.day",
+        "member": "clash_day",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · animal",
+        "slot": "animal.戊申.clash.hour",
+        "member": "clash_hour",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · animal",
+        "slot": "animal.戊申.punish.year",
+        "member": "punish_year",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · animal",
+        "slot": "animal.戊申.punish.month",
+        "member": "punish_month",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · animal",
+        "slot": "animal.戊申.punish.day",
+        "member": "punish_day",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · animal",
+        "slot": "animal.戊申.punish.hour",
+        "member": "punish_hour",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · animal",
+        "slot": "animal.戊申.harm.year",
+        "member": "harm_year",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · animal",
+        "slot": "animal.戊申.harm.month",
+        "member": "harm_month",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · animal",
+        "slot": "animal.戊申.harm.day",
+        "member": "harm_day",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · animal",
+        "slot": "animal.戊申.harm.hour",
+        "member": "harm_hour",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · animal",
+        "slot": "animal.戊申.bind.year",
+        "member": "bind_year",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · animal",
+        "slot": "animal.戊申.bind.month",
+        "member": "bind_month",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · animal",
+        "slot": "animal.戊申.bind.day",
+        "member": "bind_day",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · animal",
+        "slot": "animal.戊申.bind.hour",
+        "member": "bind_hour",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · animal",
+        "slot": "animal.戊申.frame.year",
+        "member": "frame_year",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · animal",
+        "slot": "animal.戊申.frame.month",
+        "member": "frame_month",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · animal",
+        "slot": "animal.戊申.frame.day",
+        "member": "frame_day",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · animal",
+        "slot": "animal.戊申.frame.hour",
+        "member": "frame_hour",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · animal",
+        "slot": "animal.戊申.repeat.year",
+        "member": "repeat_year",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · animal",
+        "slot": "animal.戊申.repeat.month",
+        "member": "repeat_month",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · animal",
+        "slot": "animal.戊申.repeat.day",
+        "member": "repeat_day",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · animal",
+        "slot": "animal.戊申.repeat.hour",
+        "member": "repeat_hour",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · animal",
+        "slot": "animal.戊申.none",
+        "member": "none",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · closing",
+        "slot": "closing.戊申.grow",
+        "member": "grow",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · closing",
+        "slot": "closing.戊申.release",
+        "member": "release",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · closing",
+        "slot": "closing.戊申.even",
+        "member": "keep",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · feel",
+        "slot": "feel.戊申.body.core_over",
+        "member": "body.core_over",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · feel",
+        "slot": "feel.戊申.body.core_under",
+        "member": "body.core_under",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · feel",
+        "slot": "feel.戊申.body.core_even",
+        "member": "body.core_even",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · feel",
+        "slot": "feel.戊申.mind.grow",
+        "member": "mind.grow",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · feel",
+        "slot": "feel.戊申.mind.need",
+        "member": "mind.need",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · feel",
+        "slot": "feel.戊申.mind.heavy",
+        "member": "mind.heavy",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · feel",
+        "slot": "feel.戊申.expression.grow",
+        "member": "expression.grow",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · feel",
+        "slot": "feel.戊申.expression.need",
+        "member": "expression.need",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · feel",
+        "slot": "feel.戊申.expression.heavy",
+        "member": "expression.heavy",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · feel",
+        "slot": "feel.戊申.expression.even",
+        "member": "expression.even",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · feel",
+        "slot": "feel.戊申.action.grow",
+        "member": "action.grow",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · feel",
+        "slot": "feel.戊申.action.need",
+        "member": "action.need",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · feel",
+        "slot": "feel.戊申.action.heavy",
+        "member": "action.heavy",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · feel",
+        "slot": "feel.戊申.action.even",
+        "member": "action.even",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · feel",
+        "slot": "feel.戊申.order.grow",
+        "member": "order.grow",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · feel",
+        "slot": "feel.戊申.order.need",
+        "member": "order.need",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · feel",
+        "slot": "feel.戊申.order.heavy",
+        "member": "order.heavy",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.animal",
+        "slot": "lived.animal.丙午.clash.year",
+        "member": "clash_year",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.animal",
+        "slot": "lived.animal.丙午.clash.month",
+        "member": "clash_month",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.animal",
+        "slot": "lived.animal.丙午.clash.day",
+        "member": "clash_day",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.animal",
+        "slot": "lived.animal.丙午.clash.hour",
+        "member": "clash_hour",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.animal",
+        "slot": "lived.animal.丙午.punish.year",
+        "member": "punish_year",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.animal",
+        "slot": "lived.animal.丙午.punish.month",
+        "member": "punish_month",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.animal",
+        "slot": "lived.animal.丙午.punish.day",
+        "member": "punish_day",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.animal",
+        "slot": "lived.animal.丙午.punish.hour",
+        "member": "punish_hour",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.animal",
+        "slot": "lived.animal.丙午.harm.year",
+        "member": "harm_year",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.animal",
+        "slot": "lived.animal.丙午.harm.month",
+        "member": "harm_month",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.animal",
+        "slot": "lived.animal.丙午.harm.day",
+        "member": "harm_day",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.animal",
+        "slot": "lived.animal.丙午.harm.hour",
+        "member": "harm_hour",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.animal",
+        "slot": "lived.animal.丙午.bind.year",
+        "member": "bind_year",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.animal",
+        "slot": "lived.animal.丙午.bind.month",
+        "member": "bind_month",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.animal",
+        "slot": "lived.animal.丙午.bind.day",
+        "member": "bind_day",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.animal",
+        "slot": "lived.animal.丙午.bind.hour",
+        "member": "bind_hour",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.animal",
+        "slot": "lived.animal.丙午.frame.year",
+        "member": "frame_year",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.animal",
+        "slot": "lived.animal.丙午.frame.month",
+        "member": "frame_month",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.animal",
+        "slot": "lived.animal.丙午.frame.day",
+        "member": "frame_day",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.animal",
+        "slot": "lived.animal.丙午.frame.hour",
+        "member": "frame_hour",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.animal",
+        "slot": "lived.animal.丙午.repeat.year",
+        "member": "repeat_year",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.animal",
+        "slot": "lived.animal.丙午.repeat.month",
+        "member": "repeat_month",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.animal",
+        "slot": "lived.animal.丙午.repeat.day",
+        "member": "repeat_day",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.animal",
+        "slot": "lived.animal.丙午.repeat.hour",
+        "member": "repeat_hour",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.animal",
+        "slot": "lived.animal.丙午.none",
+        "member": "none",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.closing",
+        "slot": "lived.closing.丙午.grow",
+        "member": "grow",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.closing",
+        "slot": "lived.closing.丙午.release",
+        "member": "release",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.closing",
+        "slot": "lived.closing.丙午.even",
+        "member": "keep",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.feel",
+        "slot": "lived.feel.丙午.body.core_over",
+        "member": "body.core_over",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.feel",
+        "slot": "lived.feel.丙午.body.core_under",
+        "member": "body.core_under",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.feel",
+        "slot": "lived.feel.丙午.body.core_even",
+        "member": "body.core_even",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.feel",
+        "slot": "lived.feel.丙午.mind.grow",
+        "member": "mind.grow",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.feel",
+        "slot": "lived.feel.丙午.mind.need",
+        "member": "mind.need",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.feel",
+        "slot": "lived.feel.丙午.mind.heavy",
+        "member": "mind.heavy",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.feel",
+        "slot": "lived.feel.丙午.expression.grow",
+        "member": "expression.grow",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.feel",
+        "slot": "lived.feel.丙午.expression.need",
+        "member": "expression.need",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.feel",
+        "slot": "lived.feel.丙午.expression.heavy",
+        "member": "expression.heavy",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.feel",
+        "slot": "lived.feel.丙午.expression.even",
+        "member": "expression.even",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.feel",
+        "slot": "lived.feel.丙午.action.grow",
+        "member": "action.grow",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.feel",
+        "slot": "lived.feel.丙午.action.need",
+        "member": "action.need",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.feel",
+        "slot": "lived.feel.丙午.action.heavy",
+        "member": "action.heavy",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.feel",
+        "slot": "lived.feel.丙午.action.even",
+        "member": "action.even",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.feel",
+        "slot": "lived.feel.丙午.order.grow",
+        "member": "order.grow",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.feel",
+        "slot": "lived.feel.丙午.order.need",
+        "member": "order.need",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.feel",
+        "slot": "lived.feel.丙午.order.heavy",
+        "member": "order.heavy",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.makeup",
+        "slot": "lived.makeup.丙午.body.core_over",
+        "member": "body.core_over",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.makeup",
+        "slot": "lived.makeup.丙午.body.core_under",
+        "member": "body.core_under",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.makeup",
+        "slot": "lived.makeup.丙午.body.core_even",
+        "member": "body.core_even",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.makeup",
+        "slot": "lived.makeup.丙午.mind.grow",
+        "member": "mind.grow",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.makeup",
+        "slot": "lived.makeup.丙午.mind.need",
+        "member": "mind.need",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.makeup",
+        "slot": "lived.makeup.丙午.mind.heavy",
+        "member": "mind.heavy",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.makeup",
+        "slot": "lived.makeup.丙午.expression.grow",
+        "member": "expression.grow",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.makeup",
+        "slot": "lived.makeup.丙午.expression.need",
+        "member": "expression.need",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.makeup",
+        "slot": "lived.makeup.丙午.expression.heavy",
+        "member": "expression.heavy",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.makeup",
+        "slot": "lived.makeup.丙午.expression.even",
+        "member": "expression.even",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.makeup",
+        "slot": "lived.makeup.丙午.action.grow",
+        "member": "action.grow",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.makeup",
+        "slot": "lived.makeup.丙午.action.need",
+        "member": "action.need",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.makeup",
+        "slot": "lived.makeup.丙午.action.heavy",
+        "member": "action.heavy",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.makeup",
+        "slot": "lived.makeup.丙午.action.even",
+        "member": "action.even",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.makeup",
+        "slot": "lived.makeup.丙午.order.grow",
+        "member": "order.grow",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.makeup",
+        "slot": "lived.makeup.丙午.order.need",
+        "member": "order.need",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.makeup",
+        "slot": "lived.makeup.丙午.order.heavy",
+        "member": "order.heavy",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.mantra",
+        "slot": "lived.mantra.丙午.body.core_over",
+        "member": "body.core_over",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.mantra",
+        "slot": "lived.mantra.丙午.body.core_under",
+        "member": "body.core_under",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.mantra",
+        "slot": "lived.mantra.丙午.body.core_even",
+        "member": "body.core_even",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.mantra",
+        "slot": "lived.mantra.丙午.mind.grow",
+        "member": "mind.grow",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.mantra",
+        "slot": "lived.mantra.丙午.mind.need",
+        "member": "mind.need",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.mantra",
+        "slot": "lived.mantra.丙午.mind.heavy",
+        "member": "mind.heavy",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.mantra",
+        "slot": "lived.mantra.丙午.expression.grow",
+        "member": "expression.grow",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.mantra",
+        "slot": "lived.mantra.丙午.expression.need",
+        "member": "expression.need",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.mantra",
+        "slot": "lived.mantra.丙午.expression.heavy",
+        "member": "expression.heavy",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.mantra",
+        "slot": "lived.mantra.丙午.expression.even",
+        "member": "expression.even",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.mantra",
+        "slot": "lived.mantra.丙午.action.grow",
+        "member": "action.grow",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.mantra",
+        "slot": "lived.mantra.丙午.action.need",
+        "member": "action.need",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.mantra",
+        "slot": "lived.mantra.丙午.action.heavy",
+        "member": "action.heavy",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.mantra",
+        "slot": "lived.mantra.丙午.action.even",
+        "member": "action.even",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.mantra",
+        "slot": "lived.mantra.丙午.order.grow",
+        "member": "order.grow",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.mantra",
+        "slot": "lived.mantra.丙午.order.need",
+        "member": "order.need",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.mantra",
+        "slot": "lived.mantra.丙午.order.heavy",
+        "member": "order.heavy",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.seasons",
+        "slot": "lived.seasons.丙午.body.grow",
+        "member": "body.grow",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.seasons",
+        "slot": "lived.seasons.丙午.body.release",
+        "member": "body.release",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.seasons",
+        "slot": "lived.seasons.丙午.body.even",
+        "member": "body.even",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.seasons",
+        "slot": "lived.seasons.丙午.mind.grow",
+        "member": "mind.grow",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.seasons",
+        "slot": "lived.seasons.丙午.mind.release",
+        "member": "mind.release",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.seasons",
+        "slot": "lived.seasons.丙午.expression.grow",
+        "member": "expression.grow",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.seasons",
+        "slot": "lived.seasons.丙午.expression.release",
+        "member": "expression.release",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.seasons",
+        "slot": "lived.seasons.丙午.expression.even",
+        "member": "expression.even",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.seasons",
+        "slot": "lived.seasons.丙午.action.grow",
+        "member": "action.grow",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.seasons",
+        "slot": "lived.seasons.丙午.action.release",
+        "member": "action.release",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.seasons",
+        "slot": "lived.seasons.丙午.action.even",
+        "member": "action.even",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.seasons",
+        "slot": "lived.seasons.丙午.order.grow",
+        "member": "order.grow",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.seasons",
+        "slot": "lived.seasons.丙午.order.release",
+        "member": "order.release",
+        "year_sign": "丙午",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · lived.world",
+        "slot": "2026 · asks",
+        "member": "2026",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午 (2026) (owner Q36)."
+      },
+      {
+        "variable": "tpl_year · lived.world",
+        "slot": "2026 · body",
+        "member": "2026",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午 (2026) (owner Q36)."
+      },
+      {
+        "variable": "tpl_year · lived.world",
+        "slot": "2026 · ends",
+        "member": "2026",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午 (2026) (owner Q36)."
+      },
+      {
+        "variable": "tpl_year · lived.world",
+        "slot": "2026 · gathers",
+        "member": "2026",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午 (2026) (owner Q36)."
+      },
+      {
+        "variable": "tpl_year · lived.world",
+        "slot": "2026 · heard",
+        "member": "2026",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午 (2026) (owner Q36)."
+      },
+      {
+        "variable": "tpl_year · lived.world",
+        "slot": "2026 · light",
+        "member": "2026",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午 (2026) (owner Q36)."
+      },
+      {
+        "variable": "tpl_year · lived.world",
+        "slot": "2026 · mood",
+        "member": "2026",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午 (2026) (owner Q36)."
+      },
+      {
+        "variable": "tpl_year · lived.world",
+        "slot": "2026 · sign",
+        "member": "2026",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午 (2026) (owner Q36)."
+      },
+      {
+        "variable": "tpl_year · lived.world",
+        "slot": "2026 · turns",
+        "member": "2026",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午 (2026) (owner Q36)."
+      },
+      {
+        "variable": "tpl_year · lived.world",
+        "slot": "2026 · work",
+        "member": "2026",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午 (2026) (owner Q36)."
+      },
+      {
+        "variable": "tpl_year · lived.worldname",
+        "slot": "2026",
+        "member": "2026",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 丙午 (2026) (owner Q36)."
+      },
+      {
+        "variable": "tpl_year · makeup",
+        "slot": "makeup.戊申.body.core_over",
+        "member": "body.core_over",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · makeup",
+        "slot": "makeup.戊申.body.core_under",
+        "member": "body.core_under",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · makeup",
+        "slot": "makeup.戊申.body.core_even",
+        "member": "body.core_even",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · makeup",
+        "slot": "makeup.戊申.mind.grow",
+        "member": "mind.grow",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · makeup",
+        "slot": "makeup.戊申.mind.need",
+        "member": "mind.need",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · makeup",
+        "slot": "makeup.戊申.mind.heavy",
+        "member": "mind.heavy",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · makeup",
+        "slot": "makeup.戊申.expression.grow",
+        "member": "expression.grow",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · makeup",
+        "slot": "makeup.戊申.expression.need",
+        "member": "expression.need",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · makeup",
+        "slot": "makeup.戊申.expression.heavy",
+        "member": "expression.heavy",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · makeup",
+        "slot": "makeup.戊申.expression.even",
+        "member": "expression.even",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · makeup",
+        "slot": "makeup.戊申.action.grow",
+        "member": "action.grow",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · makeup",
+        "slot": "makeup.戊申.action.need",
+        "member": "action.need",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · makeup",
+        "slot": "makeup.戊申.action.heavy",
+        "member": "action.heavy",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · makeup",
+        "slot": "makeup.戊申.action.even",
+        "member": "action.even",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · makeup",
+        "slot": "makeup.戊申.order.grow",
+        "member": "order.grow",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · makeup",
+        "slot": "makeup.戊申.order.need",
+        "member": "order.need",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · makeup",
+        "slot": "makeup.戊申.order.heavy",
+        "member": "order.heavy",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · mantra",
+        "slot": "mantra.戊申.body.core_over",
+        "member": "body.core_over",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · mantra",
+        "slot": "mantra.戊申.body.core_under",
+        "member": "body.core_under",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · mantra",
+        "slot": "mantra.戊申.body.core_even",
+        "member": "body.core_even",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · mantra",
+        "slot": "mantra.戊申.mind.grow",
+        "member": "mind.grow",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · mantra",
+        "slot": "mantra.戊申.mind.need",
+        "member": "mind.need",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · mantra",
+        "slot": "mantra.戊申.mind.heavy",
+        "member": "mind.heavy",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · mantra",
+        "slot": "mantra.戊申.expression.grow",
+        "member": "expression.grow",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · mantra",
+        "slot": "mantra.戊申.expression.need",
+        "member": "expression.need",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · mantra",
+        "slot": "mantra.戊申.expression.heavy",
+        "member": "expression.heavy",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · mantra",
+        "slot": "mantra.戊申.expression.even",
+        "member": "expression.even",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · mantra",
+        "slot": "mantra.戊申.action.grow",
+        "member": "action.grow",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · mantra",
+        "slot": "mantra.戊申.action.need",
+        "member": "action.need",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · mantra",
+        "slot": "mantra.戊申.action.heavy",
+        "member": "action.heavy",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · mantra",
+        "slot": "mantra.戊申.action.even",
+        "member": "action.even",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · mantra",
+        "slot": "mantra.戊申.order.grow",
+        "member": "order.grow",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · mantra",
+        "slot": "mantra.戊申.order.need",
+        "member": "order.need",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · mantra",
+        "slot": "mantra.戊申.order.heavy",
+        "member": "order.heavy",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · seasons",
+        "slot": "seasons.戊申.body.grow",
+        "member": "body.grow",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · seasons",
+        "slot": "seasons.戊申.body.release",
+        "member": "body.release",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · seasons",
+        "slot": "seasons.戊申.body.even",
+        "member": "body.even",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · seasons",
+        "slot": "seasons.戊申.mind.grow",
+        "member": "mind.grow",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · seasons",
+        "slot": "seasons.戊申.mind.release",
+        "member": "mind.release",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · seasons",
+        "slot": "seasons.戊申.expression.grow",
+        "member": "expression.grow",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · seasons",
+        "slot": "seasons.戊申.expression.release",
+        "member": "expression.release",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · seasons",
+        "slot": "seasons.戊申.expression.even",
+        "member": "expression.even",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · seasons",
+        "slot": "seasons.戊申.action.grow",
+        "member": "action.grow",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · seasons",
+        "slot": "seasons.戊申.action.release",
+        "member": "action.release",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · seasons",
+        "slot": "seasons.戊申.action.even",
+        "member": "action.even",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · seasons",
+        "slot": "seasons.戊申.order.grow",
+        "member": "order.grow",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · seasons",
+        "slot": "seasons.戊申.order.release",
+        "member": "order.release",
+        "year_sign": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申. Nothing is written for it yet."
+      },
+      {
+        "variable": "tpl_year · tease",
+        "slot": "戊申 · advisor",
+        "member": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申 (owner Q36)."
+      },
+      {
+        "variable": "tpl_year · tease",
+        "slot": "戊申 · seeker",
+        "member": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申 (owner Q36)."
+      },
+      {
+        "variable": "tpl_year · title.animal",
+        "slot": "戊申",
+        "member": "戊申",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申 (owner Q36)."
+      },
+      {
+        "variable": "tpl_year · world",
+        "slot": "2028 · asks",
+        "member": "2028",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申 (2028) (owner Q36)."
+      },
+      {
+        "variable": "tpl_year · world",
+        "slot": "2028 · body",
+        "member": "2028",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申 (2028) (owner Q36)."
+      },
+      {
+        "variable": "tpl_year · world",
+        "slot": "2028 · ends",
+        "member": "2028",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申 (2028) (owner Q36)."
+      },
+      {
+        "variable": "tpl_year · world",
+        "slot": "2028 · gathers",
+        "member": "2028",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申 (2028) (owner Q36)."
+      },
+      {
+        "variable": "tpl_year · world",
+        "slot": "2028 · heard",
+        "member": "2028",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申 (2028) (owner Q36)."
+      },
+      {
+        "variable": "tpl_year · world",
+        "slot": "2028 · light",
+        "member": "2028",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申 (2028) (owner Q36)."
+      },
+      {
+        "variable": "tpl_year · world",
+        "slot": "2028 · mood",
+        "member": "2028",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申 (2028) (owner Q36)."
+      },
+      {
+        "variable": "tpl_year · world",
+        "slot": "2028 · sign",
+        "member": "2028",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申 (2028) (owner Q36)."
+      },
+      {
+        "variable": "tpl_year · world",
+        "slot": "2028 · turns",
+        "member": "2028",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申 (2028) (owner Q36)."
+      },
+      {
+        "variable": "tpl_year · world",
+        "slot": "2028 · work",
+        "member": "2028",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申 (2028) (owner Q36)."
+      },
+      {
+        "variable": "tpl_year · worldname",
+        "slot": "2028",
+        "member": "2028",
+        "state": "empty",
+        "value": "",
+        "why": "The year sign due next, 戊申 (2028) (owner Q36)."
+      },
+      {
+        "variable": "tpl_year · lived.animal",
+        "slot": "lived.animal.乙巳.bind.year",
+        "member": "bind_year",
+        "year_sign": "乙巳",
+        "state": "unreachable",
+        "value": "",
+        "why": "No chart reaches this cell: in a Snake year a bind and a harm are always outranked by a punish, and a repeat never leads. Do not write it. Its words in candidates.units are kept as they are."
+      },
+      {
+        "variable": "tpl_year · lived.animal",
+        "slot": "lived.animal.乙巳.bind.month",
+        "member": "bind_month",
+        "year_sign": "乙巳",
+        "state": "unreachable",
+        "value": "",
+        "why": "No chart reaches this cell: in a Snake year a bind and a harm are always outranked by a punish, and a repeat never leads. Do not write it. Its words in candidates.units are kept as they are."
+      },
+      {
+        "variable": "tpl_year · lived.animal",
+        "slot": "lived.animal.乙巳.bind.day",
+        "member": "bind_day",
+        "year_sign": "乙巳",
+        "state": "unreachable",
+        "value": "",
+        "why": "No chart reaches this cell: in a Snake year a bind and a harm are always outranked by a punish, and a repeat never leads. Do not write it. Its words in candidates.units are kept as they are."
+      },
+      {
+        "variable": "tpl_year · lived.animal",
+        "slot": "lived.animal.乙巳.bind.hour",
+        "member": "bind_hour",
+        "year_sign": "乙巳",
+        "state": "unreachable",
+        "value": "",
+        "why": "No chart reaches this cell: in a Snake year a bind and a harm are always outranked by a punish, and a repeat never leads. Do not write it. Its words in candidates.units are kept as they are."
+      },
+      {
+        "variable": "tpl_year · lived.animal",
+        "slot": "lived.animal.乙巳.harm.year",
+        "member": "harm_year",
+        "year_sign": "乙巳",
+        "state": "unreachable",
+        "value": "",
+        "why": "No chart reaches this cell: in a Snake year a bind and a harm are always outranked by a punish, and a repeat never leads. Do not write it. Its words in candidates.units are kept as they are."
+      },
+      {
+        "variable": "tpl_year · lived.animal",
+        "slot": "lived.animal.乙巳.harm.month",
+        "member": "harm_month",
+        "year_sign": "乙巳",
+        "state": "unreachable",
+        "value": "",
+        "why": "No chart reaches this cell: in a Snake year a bind and a harm are always outranked by a punish, and a repeat never leads. Do not write it. Its words in candidates.units are kept as they are."
+      },
+      {
+        "variable": "tpl_year · lived.animal",
+        "slot": "lived.animal.乙巳.harm.day",
+        "member": "harm_day",
+        "year_sign": "乙巳",
+        "state": "unreachable",
+        "value": "",
+        "why": "No chart reaches this cell: in a Snake year a bind and a harm are always outranked by a punish, and a repeat never leads. Do not write it. Its words in candidates.units are kept as they are."
+      },
+      {
+        "variable": "tpl_year · lived.animal",
+        "slot": "lived.animal.乙巳.harm.hour",
+        "member": "harm_hour",
+        "year_sign": "乙巳",
+        "state": "unreachable",
+        "value": "",
+        "why": "No chart reaches this cell: in a Snake year a bind and a harm are always outranked by a punish, and a repeat never leads. Do not write it. Its words in candidates.units are kept as they are."
+      },
+      {
+        "variable": "tpl_year · lived.animal",
+        "slot": "lived.animal.乙巳.repeat.year",
+        "member": "repeat_year",
+        "year_sign": "乙巳",
+        "state": "unreachable",
+        "value": "",
+        "why": "No chart reaches this cell: in a Snake year a bind and a harm are always outranked by a punish, and a repeat never leads. Do not write it. Its words in candidates.units are kept as they are."
+      },
+      {
+        "variable": "tpl_year · lived.animal",
+        "slot": "lived.animal.乙巳.repeat.month",
+        "member": "repeat_month",
+        "year_sign": "乙巳",
+        "state": "unreachable",
+        "value": "",
+        "why": "No chart reaches this cell: in a Snake year a bind and a harm are always outranked by a punish, and a repeat never leads. Do not write it. Its words in candidates.units are kept as they are."
+      },
+      {
+        "variable": "tpl_year · lived.animal",
+        "slot": "lived.animal.乙巳.repeat.day",
+        "member": "repeat_day",
+        "year_sign": "乙巳",
+        "state": "unreachable",
+        "value": "",
+        "why": "No chart reaches this cell: in a Snake year a bind and a harm are always outranked by a punish, and a repeat never leads. Do not write it. Its words in candidates.units are kept as they are."
+      },
+      {
+        "variable": "tpl_year · lived.animal",
+        "slot": "lived.animal.乙巳.repeat.hour",
+        "member": "repeat_hour",
+        "year_sign": "乙巳",
+        "state": "unreachable",
+        "value": "",
+        "why": "No chart reaches this cell: in a Snake year a bind and a harm are always outranked by a punish, and a repeat never leads. Do not write it. Its words in candidates.units are kept as they are."
+      }
+    ]
   }
 }

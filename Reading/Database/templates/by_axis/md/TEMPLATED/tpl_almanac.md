@@ -401,3 +401,138 @@
 | `units.TEMPLATED tpl_almanac · rule.mind.release` | Use your Mind to decide once, then stop reviewing. |
 | `units.TEMPLATED tpl_almanac · rule.order.grow` | Use your Order to set one deadline and keep it. |
 | `units.TEMPLATED tpl_almanac · rule.order.release` | Use your Order on the rules that matter, and let the rest go. |
+
+## To write (128 empty marked slots, never shown to a reader)
+
+Empty marked slots (owner Q32, 7 December 2026): one row for each unit the data variable map counts that this station file does not hold yet, in the shape of an empty slot of the map's placeholder template. Never shown to a reader: no generator, no content file and no screen reads this area. To write one, put the line in candidates where its variable lives, then take the row away. Year lines carry the sign due next only (owner Q36). A row marked unreachable is a cell no chart reaches: do not write it.
+
+| Slot | Variable | Member | State | Value | Why |
+|---|---|---|---|---|---|
+| `比肩.Family.helping` | tpl_almanac · GOD · month_line | 比肩.Family.helping | empty | *(unauthored)* |  |
+| `比肩.Family.heavy` | tpl_almanac · GOD · month_line | 比肩.Family.heavy | empty | *(unauthored)* |  |
+| `比肩.Social.helping` | tpl_almanac · GOD · month_line | 比肩.Social.helping | empty | *(unauthored)* |  |
+| `比肩.Social.heavy` | tpl_almanac · GOD · month_line | 比肩.Social.heavy | empty | *(unauthored)* |  |
+| `比肩.Growth.helping` | tpl_almanac · GOD · month_line | 比肩.Growth.helping | empty | *(unauthored)* |  |
+| `比肩.Growth.heavy` | tpl_almanac · GOD · month_line | 比肩.Growth.heavy | empty | *(unauthored)* |  |
+| `劫财.Career.helping` | tpl_almanac · GOD · month_line | 劫财.Career.helping | empty | *(unauthored)* |  |
+| `劫财.Career.heavy` | tpl_almanac · GOD · month_line | 劫财.Career.heavy | empty | *(unauthored)* |  |
+| `劫财.Wealth.helping` | tpl_almanac · GOD · month_line | 劫财.Wealth.helping | empty | *(unauthored)* |  |
+| `劫财.Wealth.heavy` | tpl_almanac · GOD · month_line | 劫财.Wealth.heavy | empty | *(unauthored)* |  |
+| `劫财.Social.helping` | tpl_almanac · GOD · month_line | 劫财.Social.helping | empty | *(unauthored)* |  |
+| `劫财.Social.heavy` | tpl_almanac · GOD · month_line | 劫财.Social.heavy | empty | *(unauthored)* |  |
+| `食神.Career.helping` | tpl_almanac · GOD · month_line | 食神.Career.helping | empty | *(unauthored)* |  |
+| `食神.Career.heavy` | tpl_almanac · GOD · month_line | 食神.Career.heavy | empty | *(unauthored)* |  |
+| `食神.Family.helping` | tpl_almanac · GOD · month_line | 食神.Family.helping | empty | *(unauthored)* |  |
+| `食神.Family.heavy` | tpl_almanac · GOD · month_line | 食神.Family.heavy | empty | *(unauthored)* |  |
+| `食神.Health.helping` | tpl_almanac · GOD · month_line | 食神.Health.helping | empty | *(unauthored)* |  |
+| `食神.Health.heavy` | tpl_almanac · GOD · month_line | 食神.Health.heavy | empty | *(unauthored)* |  |
+| `伤官.Career.helping` | tpl_almanac · GOD · month_line | 伤官.Career.helping | empty | *(unauthored)* |  |
+| `伤官.Career.heavy` | tpl_almanac · GOD · month_line | 伤官.Career.heavy | empty | *(unauthored)* |  |
+| `伤官.Social.helping` | tpl_almanac · GOD · month_line | 伤官.Social.helping | empty | *(unauthored)* |  |
+| `伤官.Social.heavy` | tpl_almanac · GOD · month_line | 伤官.Social.heavy | empty | *(unauthored)* |  |
+| `伤官.Mind.helping` | tpl_almanac · GOD · month_line | 伤官.Mind.helping | empty | *(unauthored)* |  |
+| `伤官.Mind.heavy` | tpl_almanac · GOD · month_line | 伤官.Mind.heavy | empty | *(unauthored)* |  |
+| `偏财.Wealth.helping` | tpl_almanac · GOD · month_line | 偏财.Wealth.helping | empty | *(unauthored)* |  |
+| `偏财.Wealth.heavy` | tpl_almanac · GOD · month_line | 偏财.Wealth.heavy | empty | *(unauthored)* |  |
+| `偏财.Family.helping` | tpl_almanac · GOD · month_line | 偏财.Family.helping | empty | *(unauthored)* |  |
+| `偏财.Family.heavy` | tpl_almanac · GOD · month_line | 偏财.Family.heavy | empty | *(unauthored)* |  |
+| `偏财.Social.helping` | tpl_almanac · GOD · month_line | 偏财.Social.helping | empty | *(unauthored)* |  |
+| `偏财.Social.heavy` | tpl_almanac · GOD · month_line | 偏财.Social.heavy | empty | *(unauthored)* |  |
+| `正财.Career.helping` | tpl_almanac · GOD · month_line | 正财.Career.helping | empty | *(unauthored)* |  |
+| `正财.Career.heavy` | tpl_almanac · GOD · month_line | 正财.Career.heavy | empty | *(unauthored)* |  |
+| `正财.Wealth.helping` | tpl_almanac · GOD · month_line | 正财.Wealth.helping | empty | *(unauthored)* |  |
+| `正财.Wealth.heavy` | tpl_almanac · GOD · month_line | 正财.Wealth.heavy | empty | *(unauthored)* |  |
+| `正财.Family.helping` | tpl_almanac · GOD · month_line | 正财.Family.helping | empty | *(unauthored)* |  |
+| `正财.Family.heavy` | tpl_almanac · GOD · month_line | 正财.Family.heavy | empty | *(unauthored)* |  |
+| `七杀.Career.helping` | tpl_almanac · GOD · month_line | 七杀.Career.helping | empty | *(unauthored)* |  |
+| `七杀.Career.heavy` | tpl_almanac · GOD · month_line | 七杀.Career.heavy | empty | *(unauthored)* |  |
+| `七杀.Health.helping` | tpl_almanac · GOD · month_line | 七杀.Health.helping | empty | *(unauthored)* |  |
+| `七杀.Health.heavy` | tpl_almanac · GOD · month_line | 七杀.Health.heavy | empty | *(unauthored)* |  |
+| `七杀.Growth.helping` | tpl_almanac · GOD · month_line | 七杀.Growth.helping | empty | *(unauthored)* |  |
+| `七杀.Growth.heavy` | tpl_almanac · GOD · month_line | 七杀.Growth.heavy | empty | *(unauthored)* |  |
+| `正官.Career.helping` | tpl_almanac · GOD · month_line | 正官.Career.helping | empty | *(unauthored)* |  |
+| `正官.Career.heavy` | tpl_almanac · GOD · month_line | 正官.Career.heavy | empty | *(unauthored)* |  |
+| `正官.Family.helping` | tpl_almanac · GOD · month_line | 正官.Family.helping | empty | *(unauthored)* |  |
+| `正官.Family.heavy` | tpl_almanac · GOD · month_line | 正官.Family.heavy | empty | *(unauthored)* |  |
+| `正官.Social.helping` | tpl_almanac · GOD · month_line | 正官.Social.helping | empty | *(unauthored)* |  |
+| `正官.Social.heavy` | tpl_almanac · GOD · month_line | 正官.Social.heavy | empty | *(unauthored)* |  |
+| `偏印.Career.helping` | tpl_almanac · GOD · month_line | 偏印.Career.helping | empty | *(unauthored)* |  |
+| `偏印.Career.heavy` | tpl_almanac · GOD · month_line | 偏印.Career.heavy | empty | *(unauthored)* |  |
+| `偏印.Mind.helping` | tpl_almanac · GOD · month_line | 偏印.Mind.helping | empty | *(unauthored)* |  |
+| `偏印.Mind.heavy` | tpl_almanac · GOD · month_line | 偏印.Mind.heavy | empty | *(unauthored)* |  |
+| `偏印.Growth.helping` | tpl_almanac · GOD · month_line | 偏印.Growth.helping | empty | *(unauthored)* |  |
+| `偏印.Growth.heavy` | tpl_almanac · GOD · month_line | 偏印.Growth.heavy | empty | *(unauthored)* |  |
+| `正印.Family.helping` | tpl_almanac · GOD · month_line | 正印.Family.helping | empty | *(unauthored)* |  |
+| `正印.Family.heavy` | tpl_almanac · GOD · month_line | 正印.Family.heavy | empty | *(unauthored)* |  |
+| `正印.Health.helping` | tpl_almanac · GOD · month_line | 正印.Health.helping | empty | *(unauthored)* |  |
+| `正印.Health.heavy` | tpl_almanac · GOD · month_line | 正印.Health.heavy | empty | *(unauthored)* |  |
+| `正印.Mind.helping` | tpl_almanac · GOD · month_line | 正印.Mind.helping | empty | *(unauthored)* |  |
+| `正印.Mind.heavy` | tpl_almanac · GOD · month_line | 正印.Mind.heavy | empty | *(unauthored)* |  |
+| `body.core_over · part 1` | tpl_almanac · ENERGY · day_portrait | body.core_over | empty | *(unauthored)* |  |
+| `body.core_over · part 2` | tpl_almanac · ENERGY · day_portrait | body.core_over | empty | *(unauthored)* |  |
+| `body.core_under · part 1` | tpl_almanac · ENERGY · day_portrait | body.core_under | empty | *(unauthored)* |  |
+| `body.core_under · part 2` | tpl_almanac · ENERGY · day_portrait | body.core_under | empty | *(unauthored)* |  |
+| `body.core_even · part 1` | tpl_almanac · ENERGY · day_portrait | body.core_even | empty | *(unauthored)* |  |
+| `body.core_even · part 2` | tpl_almanac · ENERGY · day_portrait | body.core_even | empty | *(unauthored)* |  |
+| `mind.grow · part 1` | tpl_almanac · ENERGY · day_portrait | mind.grow | empty | *(unauthored)* |  |
+| `mind.grow · part 2` | tpl_almanac · ENERGY · day_portrait | mind.grow | empty | *(unauthored)* |  |
+| `mind.need · part 1` | tpl_almanac · ENERGY · day_portrait | mind.need | empty | *(unauthored)* |  |
+| `mind.need · part 2` | tpl_almanac · ENERGY · day_portrait | mind.need | empty | *(unauthored)* |  |
+| `mind.heavy · part 1` | tpl_almanac · ENERGY · day_portrait | mind.heavy | empty | *(unauthored)* |  |
+| `mind.heavy · part 2` | tpl_almanac · ENERGY · day_portrait | mind.heavy | empty | *(unauthored)* |  |
+| `expression.grow · part 1` | tpl_almanac · ENERGY · day_portrait | expression.grow | empty | *(unauthored)* |  |
+| `expression.grow · part 2` | tpl_almanac · ENERGY · day_portrait | expression.grow | empty | *(unauthored)* |  |
+| `expression.need · part 1` | tpl_almanac · ENERGY · day_portrait | expression.need | empty | *(unauthored)* |  |
+| `expression.need · part 2` | tpl_almanac · ENERGY · day_portrait | expression.need | empty | *(unauthored)* |  |
+| `expression.heavy · part 1` | tpl_almanac · ENERGY · day_portrait | expression.heavy | empty | *(unauthored)* |  |
+| `expression.heavy · part 2` | tpl_almanac · ENERGY · day_portrait | expression.heavy | empty | *(unauthored)* |  |
+| `expression.even · part 1` | tpl_almanac · ENERGY · day_portrait | expression.even | empty | *(unauthored)* |  |
+| `expression.even · part 2` | tpl_almanac · ENERGY · day_portrait | expression.even | empty | *(unauthored)* |  |
+| `action.grow · part 1` | tpl_almanac · ENERGY · day_portrait | action.grow | empty | *(unauthored)* |  |
+| `action.grow · part 2` | tpl_almanac · ENERGY · day_portrait | action.grow | empty | *(unauthored)* |  |
+| `action.need · part 1` | tpl_almanac · ENERGY · day_portrait | action.need | empty | *(unauthored)* |  |
+| `action.need · part 2` | tpl_almanac · ENERGY · day_portrait | action.need | empty | *(unauthored)* |  |
+| `action.heavy · part 1` | tpl_almanac · ENERGY · day_portrait | action.heavy | empty | *(unauthored)* |  |
+| `action.heavy · part 2` | tpl_almanac · ENERGY · day_portrait | action.heavy | empty | *(unauthored)* |  |
+| `action.even · part 1` | tpl_almanac · ENERGY · day_portrait | action.even | empty | *(unauthored)* |  |
+| `action.even · part 2` | tpl_almanac · ENERGY · day_portrait | action.even | empty | *(unauthored)* |  |
+| `order.grow · part 1` | tpl_almanac · ENERGY · day_portrait | order.grow | empty | *(unauthored)* |  |
+| `order.grow · part 2` | tpl_almanac · ENERGY · day_portrait | order.grow | empty | *(unauthored)* |  |
+| `order.need · part 1` | tpl_almanac · ENERGY · day_portrait | order.need | empty | *(unauthored)* |  |
+| `order.need · part 2` | tpl_almanac · ENERGY · day_portrait | order.need | empty | *(unauthored)* |  |
+| `order.heavy · part 1` | tpl_almanac · ENERGY · day_portrait | order.heavy | empty | *(unauthored)* |  |
+| `order.heavy · part 2` | tpl_almanac · ENERGY · day_portrait | order.heavy | empty | *(unauthored)* |  |
+| `body.core_over · part 1` | tpl_almanac · ENERGY · month_portrait | body.core_over | empty | *(unauthored)* |  |
+| `body.core_over · part 2` | tpl_almanac · ENERGY · month_portrait | body.core_over | empty | *(unauthored)* |  |
+| `body.core_under · part 1` | tpl_almanac · ENERGY · month_portrait | body.core_under | empty | *(unauthored)* |  |
+| `body.core_under · part 2` | tpl_almanac · ENERGY · month_portrait | body.core_under | empty | *(unauthored)* |  |
+| `body.core_even · part 1` | tpl_almanac · ENERGY · month_portrait | body.core_even | empty | *(unauthored)* |  |
+| `body.core_even · part 2` | tpl_almanac · ENERGY · month_portrait | body.core_even | empty | *(unauthored)* |  |
+| `mind.grow · part 1` | tpl_almanac · ENERGY · month_portrait | mind.grow | empty | *(unauthored)* |  |
+| `mind.grow · part 2` | tpl_almanac · ENERGY · month_portrait | mind.grow | empty | *(unauthored)* |  |
+| `mind.need · part 1` | tpl_almanac · ENERGY · month_portrait | mind.need | empty | *(unauthored)* |  |
+| `mind.need · part 2` | tpl_almanac · ENERGY · month_portrait | mind.need | empty | *(unauthored)* |  |
+| `mind.heavy · part 1` | tpl_almanac · ENERGY · month_portrait | mind.heavy | empty | *(unauthored)* |  |
+| `mind.heavy · part 2` | tpl_almanac · ENERGY · month_portrait | mind.heavy | empty | *(unauthored)* |  |
+| `expression.grow · part 1` | tpl_almanac · ENERGY · month_portrait | expression.grow | empty | *(unauthored)* |  |
+| `expression.grow · part 2` | tpl_almanac · ENERGY · month_portrait | expression.grow | empty | *(unauthored)* |  |
+| `expression.need · part 1` | tpl_almanac · ENERGY · month_portrait | expression.need | empty | *(unauthored)* |  |
+| `expression.need · part 2` | tpl_almanac · ENERGY · month_portrait | expression.need | empty | *(unauthored)* |  |
+| `expression.heavy · part 1` | tpl_almanac · ENERGY · month_portrait | expression.heavy | empty | *(unauthored)* |  |
+| `expression.heavy · part 2` | tpl_almanac · ENERGY · month_portrait | expression.heavy | empty | *(unauthored)* |  |
+| `expression.even · part 1` | tpl_almanac · ENERGY · month_portrait | expression.even | empty | *(unauthored)* |  |
+| `expression.even · part 2` | tpl_almanac · ENERGY · month_portrait | expression.even | empty | *(unauthored)* |  |
+| `action.grow · part 1` | tpl_almanac · ENERGY · month_portrait | action.grow | empty | *(unauthored)* |  |
+| `action.grow · part 2` | tpl_almanac · ENERGY · month_portrait | action.grow | empty | *(unauthored)* |  |
+| `action.need · part 1` | tpl_almanac · ENERGY · month_portrait | action.need | empty | *(unauthored)* |  |
+| `action.need · part 2` | tpl_almanac · ENERGY · month_portrait | action.need | empty | *(unauthored)* |  |
+| `action.heavy · part 1` | tpl_almanac · ENERGY · month_portrait | action.heavy | empty | *(unauthored)* |  |
+| `action.heavy · part 2` | tpl_almanac · ENERGY · month_portrait | action.heavy | empty | *(unauthored)* |  |
+| `action.even · part 1` | tpl_almanac · ENERGY · month_portrait | action.even | empty | *(unauthored)* |  |
+| `action.even · part 2` | tpl_almanac · ENERGY · month_portrait | action.even | empty | *(unauthored)* |  |
+| `order.grow · part 1` | tpl_almanac · ENERGY · month_portrait | order.grow | empty | *(unauthored)* |  |
+| `order.grow · part 2` | tpl_almanac · ENERGY · month_portrait | order.grow | empty | *(unauthored)* |  |
+| `order.need · part 1` | tpl_almanac · ENERGY · month_portrait | order.need | empty | *(unauthored)* |  |
+| `order.need · part 2` | tpl_almanac · ENERGY · month_portrait | order.need | empty | *(unauthored)* |  |
+| `order.heavy · part 1` | tpl_almanac · ENERGY · month_portrait | order.heavy | empty | *(unauthored)* |  |
+| `order.heavy · part 2` | tpl_almanac · ENERGY · month_portrait | order.heavy | empty | *(unauthored)* |  |

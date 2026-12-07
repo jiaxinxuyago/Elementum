@@ -1,0 +1,229 @@
+{
+  "$archetype": "day_measure_bands",
+  "axis": "DAY_MEASURE_BAND",
+  "key": "day_measure_bands",
+  "canonical_name": null,
+  "construct": "Day measure by band: Day measure line (a line for each band, in two alternates) (MEASURES.day_line). The station file of the class, beside its card (owner Q34, 7 December 2026).",
+  "candidate_note": "Nothing is written yet. Every unit waits as an empty marked slot under __to_write (owner Q32). Write a line into candidates, then take its row away.",
+  "sources": [
+    "Reading/Database/datamap/variables.json",
+    "ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/BACKLOG.md (Q32, Q34)"
+  ],
+  "status_note": "PLANNED · no words yet, never shown",
+  "candidates": {},
+  "__to_write": {
+    "note": "Empty marked slots (owner Q32, 7 December 2026): one row for each unit the data variable map counts that this station file does not hold yet, in the shape of an empty slot of the map's placeholder template. Never shown to a reader: no generator, no content file and no screen reads this area. To write one, put the line in candidates where its variable lives, then take the row away. Year lines carry the sign due next only (owner Q36). A row marked unreachable is a cell no chart reaches: do not write it.",
+    "slots": [
+      {
+        "variable": "MEASURES.day_line",
+        "slot": "drive=Drive_low · a",
+        "member": "drive=Drive_low",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "MEASURES.day_line",
+        "slot": "drive=Drive_low · b",
+        "member": "drive=Drive_low",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "MEASURES.day_line",
+        "slot": "drive=Drive_mid · a",
+        "member": "drive=Drive_mid",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "MEASURES.day_line",
+        "slot": "drive=Drive_mid · b",
+        "member": "drive=Drive_mid",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "MEASURES.day_line",
+        "slot": "drive=Drive_high · a",
+        "member": "drive=Drive_high",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "MEASURES.day_line",
+        "slot": "drive=Drive_high · b",
+        "member": "drive=Drive_high",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "MEASURES.day_line",
+        "slot": "mood=Mood_low · a",
+        "member": "mood=Mood_low",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "MEASURES.day_line",
+        "slot": "mood=Mood_low · b",
+        "member": "mood=Mood_low",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "MEASURES.day_line",
+        "slot": "mood=Mood_mid · a",
+        "member": "mood=Mood_mid",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "MEASURES.day_line",
+        "slot": "mood=Mood_mid · b",
+        "member": "mood=Mood_mid",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "MEASURES.day_line",
+        "slot": "mood=Mood_high · a",
+        "member": "mood=Mood_high",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "MEASURES.day_line",
+        "slot": "mood=Mood_high · b",
+        "member": "mood=Mood_high",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "MEASURES.day_line",
+        "slot": "stamina=Stamina_low · a",
+        "member": "stamina=Stamina_low",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "MEASURES.day_line",
+        "slot": "stamina=Stamina_low · b",
+        "member": "stamina=Stamina_low",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "MEASURES.day_line",
+        "slot": "stamina=Stamina_mid · a",
+        "member": "stamina=Stamina_mid",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "MEASURES.day_line",
+        "slot": "stamina=Stamina_mid · b",
+        "member": "stamina=Stamina_mid",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "MEASURES.day_line",
+        "slot": "stamina=Stamina_high · a",
+        "member": "stamina=Stamina_high",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "MEASURES.day_line",
+        "slot": "stamina=Stamina_high · b",
+        "member": "stamina=Stamina_high",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "MEASURES.day_line",
+        "slot": "closeness=Intimacy_low · a",
+        "member": "closeness=Intimacy_low",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "MEASURES.day_line",
+        "slot": "closeness=Intimacy_low · b",
+        "member": "closeness=Intimacy_low",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "MEASURES.day_line",
+        "slot": "closeness=Intimacy_mid · a",
+        "member": "closeness=Intimacy_mid",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "MEASURES.day_line",
+        "slot": "closeness=Intimacy_mid · b",
+        "member": "closeness=Intimacy_mid",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "MEASURES.day_line",
+        "slot": "closeness=Intimacy_high · a",
+        "member": "closeness=Intimacy_high",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "MEASURES.day_line",
+        "slot": "closeness=Intimacy_high · b",
+        "member": "closeness=Intimacy_high",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "MEASURES.day_line",
+        "slot": "mind=Instinct vs Intellect_low · a",
+        "member": "mind=Instinct vs Intellect_low",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "MEASURES.day_line",
+        "slot": "mind=Instinct vs Intellect_low · b",
+        "member": "mind=Instinct vs Intellect_low",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "MEASURES.day_line",
+        "slot": "mind=Instinct vs Intellect_mid · a",
+        "member": "mind=Instinct vs Intellect_mid",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "MEASURES.day_line",
+        "slot": "mind=Instinct vs Intellect_mid · b",
+        "member": "mind=Instinct vs Intellect_mid",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "MEASURES.day_line",
+        "slot": "mind=Instinct vs Intellect_high · a",
+        "member": "mind=Instinct vs Intellect_high",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "MEASURES.day_line",
+        "slot": "mind=Instinct vs Intellect_high · b",
+        "member": "mind=Instinct vs Intellect_high",
+        "state": "empty",
+        "value": ""
+      }
+    ]
+  }
+}

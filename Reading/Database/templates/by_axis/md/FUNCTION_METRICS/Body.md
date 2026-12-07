@@ -34,3 +34,25 @@
 | `bars[2].style` | true |
 | `bars[2].ends` | Team · Solo |
 | `bars[2].ask` | whether your strength runs best alone or beside people |
+
+## To write (15 empty marked slots, never shown to a reader)
+
+Empty marked slots (owner Q32, 7 December 2026): one row for each unit the data variable map counts that this station file does not hold yet, in the shape of an empty slot of the map's placeholder template. Never shown to a reader: no generator, no content file and no screen reads this area. To write one, put the line in candidates where its variable lives, then take the row away. Year lines carry the sign due next only (owner Q36). A row marked unreachable is a cell no chart reaches: do not write it.
+
+| Slot | Variable | Member | State | Value | Why |
+|---|---|---|---|---|---|
+| `Body.independence.low.grow` | MEASURES.function_line | Body.independence.low.grow | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Body.independence.low.release` | MEASURES.function_line | Body.independence.low.release | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Body.independence.mid.grow` | MEASURES.function_line | Body.independence.mid.grow | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Body.independence.mid.release` | MEASURES.function_line | Body.independence.mid.release | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Body.independence.high.grow` | MEASURES.function_line | Body.independence.high.grow | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Body.independence.high.release` | MEASURES.function_line | Body.independence.high.release | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Body.competitiveness.low.grow` | MEASURES.function_line | Body.competitiveness.low.grow | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Body.competitiveness.low.release` | MEASURES.function_line | Body.competitiveness.low.release | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Body.competitiveness.mid.grow` | MEASURES.function_line | Body.competitiveness.mid.grow | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Body.competitiveness.mid.release` | MEASURES.function_line | Body.competitiveness.mid.release | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Body.competitiveness.high.grow` | MEASURES.function_line | Body.competitiveness.high.grow | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Body.competitiveness.high.release` | MEASURES.function_line | Body.competitiveness.high.release | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Body.solo_team.low` | MEASURES.function_line | Body.solo_team.low | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Body.solo_team.mid` | MEASURES.function_line | Body.solo_team.mid | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Body.solo_team.high` | MEASURES.function_line | Body.solo_team.high | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |

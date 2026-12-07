@@ -634,5 +634,17 @@
       "k2_domain_readings.Independence": "Fire independence is your own hearth: warmth that no one can dim by leaving. Build a life that stays lit in an empty house, and company becomes a pleasure instead of a fuel line.",
       "k2_domain_readings.Self-reliance": "You reignite yourself after setbacks that extinguish others, usually overnight. The skill to learn is banking coals: resting without calling it defeat, so the relight costs less each time."
     }
+  },
+  "__to_write": {
+    "note": "Empty marked slots (owner Q32, 7 December 2026): one row for each unit the data variable map counts that this station file does not hold yet, in the shape of an empty slot of the map's placeholder template. Never shown to a reader: no generator, no content file and no screen reads this area. To write one, put the line in candidates where its variable lives, then take the row away. Year lines carry the sign due next only (owner Q36). A row marked unreachable is a cell no chart reaches: do not write it.",
+    "slots": [
+      {
+        "variable": "ELEMENT_GOD.edge_latent",
+        "slot": "火_比肩",
+        "member": "火_比肩",
+        "state": "empty",
+        "value": ""
+      }
+    ]
   }
 }

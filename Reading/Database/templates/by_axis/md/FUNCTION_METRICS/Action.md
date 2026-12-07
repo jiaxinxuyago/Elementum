@@ -34,3 +34,25 @@
 | `bars[2].style` | true |
 | `bars[2].ends` | Focused · Multitasking |
 | `bars[2].ask` | one thing at a time or several in motion |
+
+## To write (15 empty marked slots, never shown to a reader)
+
+Empty marked slots (owner Q32, 7 December 2026): one row for each unit the data variable map counts that this station file does not hold yet, in the shape of an empty slot of the map's placeholder template. Never shown to a reader: no generator, no content file and no screen reads this area. To write one, put the line in candidates where its variable lives, then take the row away. Year lines carry the sign due next only (owner Q36). A row marked unreachable is a cell no chart reaches: do not write it.
+
+| Slot | Variable | Member | State | Value | Why |
+|---|---|---|---|---|---|
+| `Action.ambition.low.grow` | MEASURES.function_line | Action.ambition.low.grow | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Action.ambition.low.release` | MEASURES.function_line | Action.ambition.low.release | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Action.ambition.mid.grow` | MEASURES.function_line | Action.ambition.mid.grow | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Action.ambition.mid.release` | MEASURES.function_line | Action.ambition.mid.release | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Action.ambition.high.grow` | MEASURES.function_line | Action.ambition.high.grow | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Action.ambition.high.release` | MEASURES.function_line | Action.ambition.high.release | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Action.discipline.low.grow` | MEASURES.function_line | Action.discipline.low.grow | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Action.discipline.low.release` | MEASURES.function_line | Action.discipline.low.release | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Action.discipline.mid.grow` | MEASURES.function_line | Action.discipline.mid.grow | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Action.discipline.mid.release` | MEASURES.function_line | Action.discipline.mid.release | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Action.discipline.high.grow` | MEASURES.function_line | Action.discipline.high.grow | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Action.discipline.high.release` | MEASURES.function_line | Action.discipline.high.release | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Action.focused_multitasking.low` | MEASURES.function_line | Action.focused_multitasking.low | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Action.focused_multitasking.mid` | MEASURES.function_line | Action.focused_multitasking.mid | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |
+| `Action.focused_multitasking.high` | MEASURES.function_line | Action.focused_multitasking.high | empty | *(unauthored)* | Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here. |

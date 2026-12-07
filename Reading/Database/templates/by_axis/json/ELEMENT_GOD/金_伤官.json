@@ -636,5 +636,17 @@
       "fn_reading.catalyst.define": "As a catalyst, the gate opens rarely and what does come out is sharp. Your finest work waits for a moment with an audience.",
       "fn_reading.friction.define": "As a friction, the gate stays wide open, since being exact is how you feel safe. Your edge comes out before your warmth, and closeness pays for it."
     }
+  },
+  "__to_write": {
+    "note": "Empty marked slots (owner Q32, 7 December 2026): one row for each unit the data variable map counts that this station file does not hold yet, in the shape of an empty slot of the map's placeholder template. Never shown to a reader: no generator, no content file and no screen reads this area. To write one, put the line in candidates where its variable lives, then take the row away. Year lines carry the sign due next only (owner Q36). A row marked unreachable is a cell no chart reaches: do not write it.",
+    "slots": [
+      {
+        "variable": "ELEMENT_GOD.edge_latent",
+        "slot": "金_伤官",
+        "member": "金_伤官",
+        "state": "empty",
+        "value": ""
+      }
+    ]
   }
 }

@@ -1,0 +1,68 @@
+{
+  "$archetype": "pair_measures",
+  "axis": "PAIR_MEASURE",
+  "key": "pair_measures",
+  "canonical_name": null,
+  "construct": "The seven pair measures: Pair measure ask line (what the measure measures) (MEASURES.pair_ask). The station file of the class, beside its card (owner Q34, 7 December 2026).",
+  "candidate_note": "Nothing is written yet. Every unit waits as an empty marked slot under __to_write (owner Q32). Write a line into candidates, then take its row away.",
+  "sources": [
+    "Reading/Database/datamap/variables.json",
+    "ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/BACKLOG.md (Q32, Q34)"
+  ],
+  "status_note": "PLANNED · no words yet, never shown",
+  "candidates": {},
+  "__to_write": {
+    "note": "Empty marked slots (owner Q32, 7 December 2026): one row for each unit the data variable map counts that this station file does not hold yet, in the shape of an empty slot of the map's placeholder template. Never shown to a reader: no generator, no content file and no screen reads this area. To write one, put the line in candidates where its variable lives, then take the row away. Year lines carry the sign due next only (owner Q36). A row marked unreachable is a cell no chart reaches: do not write it.",
+    "slots": [
+      {
+        "variable": "MEASURES.pair_ask",
+        "slot": "chemistry",
+        "member": "chemistry",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "MEASURES.pair_ask",
+        "slot": "comfort",
+        "member": "comfort",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "MEASURES.pair_ask",
+        "slot": "trust",
+        "member": "trust",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "MEASURES.pair_ask",
+        "slot": "growth",
+        "member": "growth",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "MEASURES.pair_ask",
+        "slot": "lasting",
+        "member": "lasting",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "MEASURES.pair_ask",
+        "slot": "gives",
+        "member": "gives",
+        "state": "empty",
+        "value": ""
+      },
+      {
+        "variable": "MEASURES.pair_ask",
+        "slot": "leads",
+        "member": "leads",
+        "state": "empty",
+        "value": ""
+      }
+    ]
+  }
+}
