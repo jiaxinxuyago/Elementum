@@ -1,0 +1,76 @@
+templates 359 359
+added tpl_depth · STRUCTURE · status 正财|formed|none|output · no line
+count diff tpl_depth · STRUCTURE · status 116 117
+{ slotsA: 10880, slotsB: 10881, added: 1, removed: 0 }
+{
+  noMember: 12,
+  notInAxis: 216,
+  formIsSlot: 0,
+  total: 10881,
+  byState: {
+    pointer: 8707,
+    unreachable: 509,
+    computed: 756,
+    empty: 596,
+    not_due: 313
+  }
+}
+no member sample [
+  'derived.account_email > value [computed]',
+  'derived.age > value [computed]',
+  'derived.birth_chart > value [computed]',
+  'derived.circle_seat > value [computed]',
+  'derived.date > value [computed]',
+  'derived.dm_strength_tests > value [computed]',
+  'derived.mentor_reply > value [computed]',
+  'derived.percent_of_chart > value [computed]',
+  'derived.place_search > value [computed]',
+  'derived.reader_input > value [computed]'
+]
+not in axis tpl_almanac · TEMPLATED · head.energy (FAMILY_PERIOD_POLE) [pointer] 2 [ 'mind.even', 'order.even' ]
+not in axis tpl_year · lived.seasons (FAMILY_PERIOD_POLE) [pointer] 2 [ 'mind.even', 'order.even' ]
+not in axis tpl_year · seasons (FAMILY_PERIOD_POLE) [pointer] 4 [ 'mind.even', 'order.even' ]
+not in axis tpl_almanac · TEMPLATED · head.lead (PERIOD_LEAD) [pointer] 1 [ 'mark.decade' ]
+not in axis tpl_depth · STRUCTURE · status (STRUCTURE_STATE) [pointer] 30 [
+  'jianlu_ge.formed.none',
+  'officer.broken.unchecked',
+  'officer.broken.virtuoso',
+  'officer.formed.none',
+  'officer.strained.general',
+  'officer.strained.mixed',
+  'officer.strained.unchecked',
+  'output.broken.alchemist'
+]
+not in axis tpl_year · lived.react (YEAR_REACTION_FAMILY_STRENGTH) [pointer] 2 [ 'bijie_bang.self.strong', 'yangren_qisha.officer.weak' ]
+not in axis tpl_year · react (YEAR_REACTION_FAMILY_STRENGTH) [pointer] 2 [ 'bijie_bang.self.strong', 'yangren_qisha.officer.weak' ]
+not in axis tpl_almanac · ENERGY · day (FAMILY_ENERGY_STATE) [pointer] 4 [ 'mind.even', 'order.even' ]
+not in axis tpl_almanac · ENERGY · month (FAMILY_ENERGY_STATE) [pointer] 4 [ 'mind.even', 'order.even' ]
+not in axis tpl_almanac · ENERGY · year (FAMILY_ENERGY_STATE) [pointer] 2 [ 'mind.even', 'order.even' ]
+not in axis tpl_chapters · ENERGY · year (FAMILY_ENERGY_STATE) [pointer] 8 [ 'mind.even', 'order.even' ]
+not in axis tpl_year · feel (FAMILY_ENERGY_STATE) [pointer] 4 [ 'mind.even', 'order.even' ]
+not in axis tpl_year · lived.feel (FAMILY_ENERGY_STATE) [pointer] 2 [ 'mind.even', 'order.even' ]
+not in axis tpl_year · lived.makeup (FAMILY_ENERGY_STATE) [pointer] 2 [ 'mind.even', 'order.even' ]
+not in axis tpl_year · lived.mantra (FAMILY_ENERGY_STATE) [pointer] 2 [ 'mind.even', 'order.even' ]
+not in axis tpl_year · makeup (FAMILY_ENERGY_STATE) [pointer] 4 [ 'mind.even', 'order.even' ]
+not in axis tpl_year · mantra (FAMILY_ENERGY_STATE) [pointer] 4 [ 'mind.even', 'order.even' ]
+not in axis ELEMENT_PAIR.carry (ELEMENT_PAIR_CARRY_STATE) [pointer] 100 [
+  '土_土.catalyst',
+  '土_土.friction',
+  '土_木.catalyst',
+  '土_木.friction',
+  '土_水.catalyst',
+  '土_水.friction',
+  '土_火.catalyst',
+  '土_火.friction'
+]
+not in axis ELEMENT_PAIR.carry_yin (ELEMENT_PAIR_CARRY_STATE) [pointer] 37 [
+  '土_土.friction',
+  '土_火.catalyst',
+  '土_金.friction',
+  '木_土.friction',
+  '木_木.catalyst',
+  '木_木.friction',
+  '木_水.catalyst',
+  '木_水.friction'
+]
+form==slot []

@@ -1,0 +1,10 @@
+{
+  pointerTextSlots: 7610,
+  loaderEqualsStation: 7610,
+  noMember: 0,
+  duplicateAddresses: 0,
+  classA_vars_with_units: 119,
+  classA_units: 4111,
+  classA_equal_module: 4111,
+  bad: 0
+}

@@ -1,0 +1,32 @@
+{
+  memChanged: 0,
+  nullFilled: 323,
+  stateChanged: 0,
+  atChanged: 0,
+  signChanged: 0,
+  formChanged: 2574
+}
+{
+  'tpl_almanac · TEMPLATED · head.energy': 2,
+  'tpl_year · lived.seasons': 2,
+  'tpl_year · seasons': 4,
+  'tpl_almanac · TEMPLATED · head.lead': 1,
+  'tpl_depth · STRUCTURE · reading': 11,
+  'tpl_depth · STRUCTURE · status': 116,
+  'tpl_year · lived.react': 2,
+  'tpl_year · react': 2,
+  'tpl_almanac · ENERGY · day': 4,
+  'tpl_almanac · ENERGY · month': 4,
+  'tpl_almanac · ENERGY · year': 2,
+  'tpl_chapters · ENERGY · year': 8,
+  'tpl_year · feel': 4,
+  'tpl_year · lived.feel': 2,
+  'tpl_year · lived.makeup': 2,
+  'tpl_year · lived.mantra': 2,
+  'tpl_year · makeup': 4,
+  'tpl_year · mantra': 4,
+  'ELEMENT_PAIR.carry': 100,
+  'ELEMENT_PAIR.carry_yin': 37,
+  'tpl_cycle_line · relation_labels': 5,
+  'tpl_type · mode': 5
+}

@@ -1,0 +1,6 @@
+format elementum.reading-content/1 elementum.reading-content/2 counts {"variables":194,"units":7610} {"variables":194,"units":7610}
+units 7610 7610
+word-bag differences 0
+depths [ [ 5, 7610 ] ]
+{ dashMember: 0, longForm: 0, signs: [ '丁未', '丙午', '乙巳' ] }
+[]
