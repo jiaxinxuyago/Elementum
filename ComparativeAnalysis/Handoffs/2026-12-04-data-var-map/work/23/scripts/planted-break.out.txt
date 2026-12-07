@@ -1,0 +1,14 @@
+# planted breaks of the early slice and the size guard (restored after)
+## a word changed in the slice by hand
+✗ Elementum_App/src/content/reading-content.eager.json is not the slice the station gives today. Never edit it by hand: run node tools/build-reading-content.mjs
+exit 1
+## the slice removed
+✗ Elementum_App/src/content/reading-content.eager.json is missing. Never edit it by hand: run node tools/build-reading-content.mjs
+exit 1
+## the guard at 1.3 MB (a scratch copy of the tool)
+⚠ the content file is 1.40 MB compact, past the guard of 1.3 MB: split tpl_year into a file of its own (work/21/PLAN.md section 4)
+reading-content.json and its early slice are current (7610 units of 194 variables, 1.60 MB, 1.40 MB compact; early slice 10 units, 1.4 KB).
+exit 0
+## restored
+reading-content.json and its early slice are current (7610 units of 194 variables, 1.60 MB, 1.40 MB compact; early slice 10 units, 1.4 KB).
+exit 0

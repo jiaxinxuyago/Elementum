@@ -1,0 +1,15 @@
+early slice variables: STEM.archetype_name | members: 丁 丙 乙 壬 己 庚 戊 甲 癸 辛
+WelcomeScreen WELCOME_PLATES: 10 names, 10 equal the early slice, 0 differ, 0 stems only in the slice, 0 only in the screen
+UpgradeModal ARCHETYPE_NAMES (DayMasterChangeNote reads it): 10 names, 10 equal the early slice, 0 differ, 0 stems only in the slice, 0 only in the screen
+early slice against the whole file: 10 of 10 equal
+   甲 The Oak
+   乙 The Vine
+   丙 The Sun
+   丁 The Candle
+   戊 The Mountain
+   己 The Field
+   庚 The Blade
+   辛 The Jewel
+   壬 The Ocean
+   癸 The Rain
+✓ the early slice holds exactly the ten names the first screens show

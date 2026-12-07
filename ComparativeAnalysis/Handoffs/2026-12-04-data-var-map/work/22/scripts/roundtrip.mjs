@@ -12,6 +12,7 @@ for (const x of m.twinTargets()) {
   const p = m.parseTwin(fs.readFileSync(x.md, 'utf8'));
   const leaf = new Map(m.leavesOf(t.candidates).map((l) => [l.key, l]));
   for (const r of p.rows) {
+    if (r.toWrite) continue; // a row marked to write: no word in the JSON yet
     const l = leaf.get(r.key);
     if (!l) { bad.push(`${x.rel} ${r.key}: no leaf`); continue; }
     let o = t.candidates; for (const s of l.steps.slice(0, -1)) o = o[s];

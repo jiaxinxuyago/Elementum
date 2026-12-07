@@ -21,3 +21,16 @@ Worktree `scratchpad/wt22`, two local commits on `6ca6e307`: `985a01c5` (tools, 
 - An owner edit of a word the app still copies into code makes `npm run check` fail on `export-reading-templates --check` or a `build-*-content --check` until B26: the sync says so. Writing those copies changes the live site.
 - A hand edit of a by_variable page is written over by the next run, as before. Its banner says so.
 - `__ore` kept at the top level of 109 files is not shown in their twins (as before). A synced old word always goes to `candidates.__ore`, which the twin shows.
+
+## Part 3 (the coordinator's two points), commit `36afe2e0`
+
+Rebased onto `59773b90`. Commits now `13461e7c`, `0940d9d3`, `36afe2e0`. Not pushed.
+
+- Rows marked to write (Q32) can be filled from the md. Each of the 537 rows of `__to_write` is in its twin's editable table. 209 rows (the 18 year families of `tpl_year`, signs 戊申 and lived 丙午, the years 2028 and 2026) have a place: the key a written line of the same kind has, with the sign or member changed (`units["closing.戊申.grow"]` beside `units["closing.丁未.grow"]`). They show empty, marked `· to write`. The other 328 (the six MEASURES files, `MEASURES.function_line`, `ELEMENT_GOD.edge_latent`, the three `tpl_almanac` families) show read-only with the reason: the station holds no line of their kind to take a key from, so their place waits for a ruling.
+- A line typed into a row and synced: goes into the station at its key, the row leaves `__to_write`, a `$provenance` row records it (`written_by: "the owner, in the md twin"`, the date, the slot and variable), and the map counts it in `variables.json` (`per_next_sign_written` for a sign due next, `written` and `member_due_next_written` for a year-keyed member). The sync checks each line against the placeholder templates before it keeps it, and puts every file back if one would not be read. Then the four map steps and the content tool.
+- The map's count: `dueLeftOf` and a new `notDueOf` in `tools/datamap/load.mjs`, used by the index, the documents, the workbook and the recount. No output changes today (the map tool writes 0).
+- A by_variable page changed by hand: each page now ends in a view seal. The twin tool and the map tool leave a changed page as it is, name the line and the twins where its words are edited, and end with exit 1. `--restore` keeps a copy in `_archive/md_restored/` and writes the page again. The md check fails on such a page.
+
+Evidence: `proofs.log`, 71 of 71 (P7: one row filled, the map's to-write total, the templates' empty slots and the station's marked rows each 596/596/537 to 595/595/536, recount agrees, every check green. P8: all 209 rows at once, each total down by 209. P9: two hand-edited views held by the twin tool and the map tool, named with their twins, restored). Gates: the four map steps write 0, content check and md check pass, eslint 0 errors and 91 warnings, `npm run check` exit 0, `npm run build` exit 0, live dist byte for byte main's.
+
+Still weak: 328 marked rows have no place in the station and stay read-only until a ruling names their keys. A word cannot be emptied through the md.
