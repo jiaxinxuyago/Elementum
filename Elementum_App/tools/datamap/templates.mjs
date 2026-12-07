@@ -468,7 +468,8 @@ function slotsOf(v, axis, ctx, frozen = null) {
       p.member = end ? p.words.slice(0, -end.length - 1) : p.words
       p.residue = end || ''
     }
-    slots.push(pointer(p, true))
+    // the reason, named on each slot: the cell the axis does not list, spelled as the station key spells it
+    slots.push(pointer(p, p.member ? `Written for ${p.member}, a cell that ${axis.display || axis.id} does not list, so no reader reaches it. The member is spelled as the station key spells it, where the words live.` : true))
   }
   return { slots, mode: 'by member', missing, due_sign: dueSign, due_slots: slots.filter((x) => x.state === 'empty' && x.year_sign === dueSign && dueSign).length }
 }

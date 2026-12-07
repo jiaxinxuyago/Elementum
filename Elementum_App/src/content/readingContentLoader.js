@@ -13,6 +13,9 @@
 //   e.g. unit('tpl_almanac · ENERGY · day', 'body.core_over', '-', 'a', { values: { el: 'Fire' } })
 //        unit('tpl_year · feel', 'body.core_over', '-', '-', { sign: '丙午' })
 //        unit('STEM.gifts', '甲', '1.phrase')          an item of a list: its number, then its field
+// A unit no reader reaches (a cell the axis does not list) stays in the file, as the app ships it today. The file
+// marks it in one place (out_of_reach). members() leaves such members out unless { outOfReach: true }, and
+// unit() still returns its words when asked by its address. isOutOfReach() tells.
 // Nothing imports this module yet: no screen reads through it until B26.
 //
 // Fill-ins are filled by name only. Which value a name takes stays the caller's choice, as in the resolvers today:
@@ -43,6 +46,8 @@ const own = (o, k) => o != null && typeof o === 'object' && Object.prototype.has
 export function createReadingContent(data) {
   if (!data || typeof data !== 'object' || !data.variables) throw new Error('reading content: not a reading-content file');
   const vars = freeze(data.variables);
+  const off = new Map(Object.entries(data.out_of_reach || {}).map(([id, list]) => [id, new Set(list.map((a) => JSON.stringify(a)))]));
+  const isOut = (variable, member, form = NONE, alternate = NONE, sign = NONE) => Boolean(off.get(variable)?.has(JSON.stringify([sign, member, form, alternate])));
   const has = (variable) => own(vars, variable);
   // the members of one sign of a variable ('-': a variable not written per year sign)
   const ofSign = (variable, sign = NONE) => (has(variable) && own(vars[variable], sign) ? vars[variable][sign] : null);
@@ -55,7 +60,12 @@ export function createReadingContent(data) {
     // the year signs a variable is written for ([] for a variable not written per sign)
     signs: (variable) => (has(variable) ? Object.keys(vars[variable]).filter((s) => s !== NONE).sort() : []),
     units: (variable, { sign = NONE } = {}) => ofSign(variable, sign),
-    members: (variable, { sign = NONE } = {}) => Object.keys(ofSign(variable, sign) || {}).sort(),
+    // the members of a variable. A member all of whose units no reader reaches is left out unless { outOfReach: true }.
+    members: (variable, { sign = NONE, outOfReach = false } = {}) => {
+      const m = ofSign(variable, sign) || {};
+      return Object.keys(m).filter((x) => outOfReach || !Object.entries(m[x]).every(([f, alts]) => Object.keys(alts).every((a) => isOut(variable, x, f, a, sign)))).sort();
+    },
+    isOutOfReach: (variable, member, form = NONE, alternate = NONE, { sign = NONE } = {}) => isOut(variable, member, form, alternate, sign),
     unit(variable, member, form = NONE, alternate = NONE, { sign = NONE, values, missing } = {}) {
       const m = ofSign(variable, sign);
       const words = own(m, member) && own(m[member], form) && own(m[member][form], alternate) ? m[member][form][alternate] : undefined;
