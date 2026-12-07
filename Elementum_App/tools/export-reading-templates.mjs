@@ -377,13 +377,12 @@ T('tpl_carry_lead', 'LIVE 2026-09-15 · P4 carry card lead line', '≤20w', {
   Underfueled: '{Core} runs Underfueled. {nSeek} energies are what the core is asking for. {nEase} already carry weight.',
   Balanced: '{Core} runs Balanced. Your five energies hold each other, and none of them needs to grow or be released.',
 });
-// tpl_carry_row, tpl_pool_bridge, tpl_pool_note: RETIRED 2026-10-17 with the
-// P4 v3 panel (the diagnosis page, owner Q1-Q12 A). Their text hibernates in
-// each station file's __ore.retired_2026-10-17_diagnosis; nothing is code-mapped.
-T('tpl_carry_row', 'RETIRED 2026-10-17 · HIBERNATING in __ore', null, {});
-T('tpl_pool_bridge', 'RETIRED 2026-10-17 · HIBERNATING in __ore', null, {});
-T('tpl_pool_note', 'RETIRED 2026-10-17 · HIBERNATING in __ore', null, {});
-T('tpl_presence_frames', 'RETIRED 2026-11-29 (owner CC5 A)', '≤20w ×4', { pattern: null, clauses: { dominant: null, present: null, scarce: null, absent: null } });
+// tpl_carry_row, tpl_pool_bridge, tpl_pool_note (RETIRED 2026-10-17 with the
+// P4 v3 panel, their text kept in __ore.retired_2026-10-17_diagnosis) and
+// tpl_presence_frames (RETIRED 2026-11-29, owner CC5 A) left the station on
+// 2026-12-07 (ruling Q18 of the data variable map): the files are kept whole,
+// with their md twins, in Reading/Database/_archive/templates/TEMPLATED/.
+// Nothing was code-mapped in them, so this check no longer audits them.
 T('tpl_cycle_line', 'VOCABULARY LOCKED (REA_02 §5d, owner 2026-08-14) — the 生/克 cognition floor; surfaces pending (wheel arrows · seat derivations · team sentence · Codex chapter)', 'law verb + image line ≤8w · ×10', {
   pattern: '{ElA} {feeds|tames} {ElB} — {image line}',
   law_verbs: cyc.LAW_VERB, feeds: cyc.FEEDS, tames: cyc.TAMES,
@@ -402,7 +401,8 @@ const selfReport = await import('../src/content/selfReportContent.js');
 T('tpl_elemental_draw', 'LIVE, NOT RULED · moved into the station 2026-11-29 (owner ST1 A, ST2 A), wording unchanged; for the Beta 1 content audit', 'question ≤18w · answer ≤45w', { decks: draw.DRAW_DECKS });
 T('tpl_compat', 'LIVE, NOT RULED · moved into the station 2026-11-29 (owner ST1 A, ST2 A), wording unchanged; for the Beta 1 content audit', 'reading 3–4 sentences', { pairs: compat.COMPAT_PAIR_TEXT, teaser: compat.COMPAT_TEASER });
 T('tpl_self_report', 'LIVE, NOT RULED · moved into the station 2026-11-29 (owner ST1 A, ST2 A), wording unchanged; for the Beta 1 content audit', 'one short paragraph each', { chapter_element: selfReport.CHAPTER_ELEMENT, domain_element: selfReport.DOMAIN_ELEMENT, catalyst_close: selfReport.CATALYST_CLOSE });
-T('tpl_pattern_conclusion', 'RETIRED 2026-11-29 (owner CC5 A)', '≤25w · per pattern type (~6)', { pattern: null, clauses: null });
+// tpl_pattern_conclusion (RETIRED 2026-11-29, owner CC5 A, never written) left the station on 2026-12-07
+// (ruling Q18): kept whole in Reading/Database/_archive/templates/TEMPLATED/.
 T('tpl_section_teasers', 'LIVE (curation v6, owner 2026-08-19) — ONE conclusive quoted line per section card', 'one line each', {
   pattern: 'mech: "{state turn, first sentence}" · fn: "{function body, first sentence}" · dom: "{lead seat defline}[ And {n-1 word} more seat(s) besides.]" — position rows above the dom line: {term} · {汉字} / "rules {declared domains}"',
   balanced_lines: { core: 'In your chart it holds its measure.', other: 'In your chart it runs balanced: nothing to force.' },

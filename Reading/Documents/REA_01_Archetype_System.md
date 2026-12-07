@@ -47,7 +47,7 @@ Around the compound sit the two non-archetype classes: **derived values** (perce
 The data variable map of 2026-12-04 found classes of archetypes that the content and the code already use and that the table above does not name. On 2026-12-05 the owner named 76 of them here, one row each, and ruled that their content stays where it is (owner answers Q8 and Q26, recorded in `ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/BACKLOG.md`). None of these classes has a station folder of its own. Four have their content inside a coarser station folder, and the row says which. The others have their lines in a `TEMPLATED` file, in code, in the icon set or the picture files, or the engine works them out. The table above still owns the classes with a station folder. The rows below are written by `Elementum_App/tools/build-data-var-map.mjs` from `Reading/Database/datamap/axes.json` (each class there carries `named_in: "REA_01"`), so they stay true to the map. The full catalogue, with the basis, the proof and the members of every class, is REA_03 M3.
 
 <!-- GENERATED:datamap:rea01_named START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 3c3bbe5fcdc8). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 7eb100e494a7). Do not edit between the marks. -->
 
 76 classes, in five groups by kind. Each row names the class, its count, what its archetypes are and where its content lives today. The last column is the folder of its card and of one placeholder template for each of its variables, under `Reading/Database/templates/by_axis/json/`. No content moved.
 
@@ -202,7 +202,7 @@ Born 1995-04-29 at 18:00 in Beijing → pillars 乙亥 / 庚辰 / 庚寅 / 乙�
 The data variable map (REA_03, rebuilt 2026-12-04 for the Beta 1 design) traced every field of the UI to its variable and its axis family. It found classes of archetypes this document did not name, and classes it names that the code no longer keys content by. The list below is written by `Elementum_App/tools/build-data-var-map.mjs` from `Reading/Database/datamap/axes.json`. The full catalogue, with the basis, the proof and the members of every axis, is REA_03 M3. The taxonomy table was left as it was finalized until 2026-12-05, when the owner named 76 of these classes in the table "The axes of the map, named on 2026-12-05" under it. That table is made from the map's source, so a change to `Reading/Database/datamap/axes.json` rewrites its rows on the next run of the map tool.
 
 <!-- GENERATED:datamap:rea01 START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 3c3bbe5fcdc8). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 7eb100e494a7). Do not edit between the marks. -->
 
 The map of 2026-12-04 holds 133 axes: 122 live and 11 obsolete. 101 of the live ones had no folder of their own in the station and no name in this document. On 2026-12-05 the owner named 76 of them in the table under the taxonomy. 25 are still new.
 

@@ -1,7 +1,7 @@
 # REA_03 · Reading Generation Schema: the data variable map
 
 <!-- GENERATED:datamap:headline START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 3c3bbe5fcdc8). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 7eb100e494a7). Do not edit between the marks. -->
 
 - **Axes:** 133, of which 122 live and 11 obsolete. Each has its count, basis and proof in [M3](#m3).
 - **Variables:** 359 on 136 pages and 1,050 fields. By type: reading text 138, vocabulary 84, sentence patterns 68, teaser text 3, icons 10, pictures 13, metrics 26, derived facts 17.
@@ -88,7 +88,7 @@ Everything between two marks is written by `Elementum_App/tools/build-data-var-m
 ## M1 · Flags for the owner
 
 <!-- GENERATED:datamap:flags START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 3c3bbe5fcdc8). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 7eb100e494a7). Do not edit between the marks. -->
 
 The map holds 133 axes, 359 variables, 136 pages and 1,050 fields. 25 axes are new: 11 have content still to write and 14 are parts or sets of outcomes. Every written axis now has a name and a home in REA_01. 76 classes that were new on 2026-12-04 are named there since 2026-12-05, in the table under the taxonomy. 221 fields home to a special family (67 axes, 116 variables). The totals of every flag, each in its unit, are in M2 under "Flags, counted".
 
@@ -564,7 +564,7 @@ One entry a family: the pages, and on each page the fields that draw it.
 ## M2 · Totals
 
 <!-- GENERATED:datamap:totals START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 3c3bbe5fcdc8). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 7eb100e494a7). Do not edit between the marks. -->
 
 | What | Count | Split |
 |---|---|---|
@@ -650,7 +650,7 @@ One unit for each number, and the same numbers in this document, in the workbook
 ## M3 · The axis family catalogue (was §1)
 
 <!-- GENERATED:datamap:axes START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 3c3bbe5fcdc8). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 7eb100e494a7). Do not edit between the marks. -->
 
 133 axes: 122 live and 11 obsolete. An axis family is a class of archetypes: the smallest set of chart facts a field's content differs by. Its count is the number of variants that must exist. A compound is shown with `·` between its parts, and its id joins them with `_`.
 
@@ -1130,7 +1130,7 @@ In taxonomy order. A class of up to thirty members is listed whole. A larger cla
 ## M4 · The variables (was §3 to §6)
 
 <!-- GENERATED:datamap:variables START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 3c3bbe5fcdc8). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 7eb100e494a7). Do not edit between the marks. -->
 
 359 variables: one table a type, sorted by axis in the order of the catalogue. Dormant variables have a table of their own at the end, and 14 keys that hold no content follow them.
 
@@ -1648,7 +1648,7 @@ These never change with the chart, so they are not variables. A page counts them
 ## M5 · The pages: index (was §9)
 
 <!-- GENERATED:datamap:pageindex START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 3c3bbe5fcdc8). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 7eb100e494a7). Do not edit between the marks. -->
 
 136 pages and 1,050 fields. The tables of every page, one row a field in the form `[UI Field] - [Var] - [AXIS] × [Count]`, are in the generated companion [REA_03A](REA_03A_Data_Variable_Map_Pages.md). They are a file of their own so that each document stays small enough for github.com to render. This index lists every page by area, then in the order of the source. A page id names a page template, not a numbered page: a reading whose page count changes with the chart is one template for each kind of page.
 
@@ -1798,7 +1798,7 @@ These never change with the chart, so they are not variables. A page counts them
 ## M6 · Obsolete (was §8)
 
 <!-- GENERATED:datamap:obsolete START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 3c3bbe5fcdc8). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 7eb100e494a7). Do not edit between the marks. -->
 
 272 rows: what the app holds and the new design does not use. Nothing here is deleted: the content stays where the row says it lives. Grouped by status. Reasons are quoted from the station as written. Nothing in this list is authored further until the owner rules on it.
 
@@ -2022,7 +2022,7 @@ Retired content, kept in the station under `__ore` for reference.
 | `ore.TEMPLATED.retired_2026-11-29_humanized_fix` | variable, text.reading | `TEMPLATED` | 1 | TEMPLATED/\*.json · \_\_ore.retired_2026-11-29_humanized_fix<br>Files: tpl_almanac | owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 "All sixteen now" Retired 2026-11-29. |
 | `ore.TEMPLATED.retired_2026-12-01_beta1_audit.in_candidates` | variable, text.reading | `TEMPLATED` | 27 | TEMPLATED/\*.json · \_\_ore.retired_2026-12-01_beta1_audit<br>Files: tpl_almanac, tpl_depth | Beta 1 content audit 2026-11-30, TWEAK LC-T01 to LC-T19: 19 exact whole-unit replacements adopted by the coordinator (PM_04 §4); ids in ComparativeAnalysis/Eval Retired 2026-12-01. |
 | `ore.TEMPLATED.retired_2026-10-17_balanced_lead.in_candidates` | variable, text.reading | `TEMPLATED` | 2 | TEMPLATED/\*.json · \_\_ore.retired_2026-10-17_balanced_lead<br>Files: tpl_carry_lead | Replaced by owner Q11 A (2026-10-17): the old line said 'door' and used 'X, so Y'. Retired 2026-10-17. |
-| `ore.TEMPLATED.retired_2026-10-17_diagnosis.in_candidates` | variable, text.reading | `TEMPLATED` | 14 | TEMPLATED/\*.json · \_\_ore.retired_2026-10-17_diagnosis<br>Files: tpl_carry_row, tpl_pool_bridge, tpl_pool_note | The P4 v3 carry card EASE / SEEK rows, retired from the Day Master page on 2026-10-17 when it became the chart's diagnosis (owner: 'Go with your proposed diagnosis page'). Kept whole, never deleted. Retired 2026-10-17. |
+| `ore.TEMPLATED.retired_2026-10-17_diagnosis.in_candidates` | variable, text.reading | `TEMPLATED` | 14 | Reading/Database/_archive/templates/TEMPLATED/{tpl_carry_row,tpl_pool_bridge,tpl_pool_note}.json · \_\_ore.retired_2026-10-17_diagnosis<br>Files: tpl_carry_row, tpl_pool_bridge, tpl_pool_note | The P4 v3 carry card EASE / SEEK rows, retired from the Day Master page on 2026-10-17 when it became the chart's diagnosis (owner: 'Go with your proposed diagnosis page'). Kept whole, never deleted. The three files hold nothing else. They left the station on 2026-12-07 (ruling Q18) and are kept whole, with their md twins, in Reading/Database/_archive/templates/TEMPLATED/. Retired 2026-10-17. |
 | `ore.TEMPLATED.retired.in_candidates` | variable, text.reading | `TEMPLATED` | 6,753 | TEMPLATED/\*.json · \_\_ore.retired<br>Files: tpl_chapters, tpl_ladder, tpl_stars | Retired content, kept in the station. |
 | `ore.TEMPLATED.retired_2026-11-14_rulings_round.in_candidates` | variable, text.reading | `TEMPLATED` | 165 | TEMPLATED/\*.json · \_\_ore.retired_2026-11-14_rulings_round<br>Files: tpl_depth, tpl_domains | owner 2026-11-14: R1–R17, G1, MN all A (Domains + Blueprint section audit) Retired 2026-11-14. |
 | `ore.TEMPLATED.retired_2026-11-14_dom_p1.in_candidates` | variable, text.reading | `TEMPLATED` | 6 | TEMPLATED/\*.json · \_\_ore.retired_2026-11-14_dom_p1<br>Files: tpl_depth | owner 2026-11-14: R1–R17, G1, MN all A (Domains + Blueprint section audit) Retired 2026-11-14. |
@@ -2034,7 +2034,7 @@ Retired content, kept in the station under `__ore` for reference.
 | `ore.TEMPLATED.retired_2026-11-30_tense.in_candidates` | variable, text.reading | `TEMPLATED` | 30 | TEMPLATED/\*.json · \_\_ore.retired_2026-11-30_tense<br>Files: tpl_depth | AU-13 A with R3 A: a lived bond line reads in the present perfect, as R3's seven and the Domains lived beats do, true for a reader still in the chapter and one Retired 2026-11-30. |
 | `ore.TEMPLATED.retired_2026-12-03_beta1_batch.in_candidates` | variable, text.reading | `TEMPLATED` | 32 | TEMPLATED/\*.json · \_\_ore.retired_2026-12-03_beta1_batch<br>Files: tpl_depth, tpl_domains | Beta 1 content audit, ruling P-1, P-2, P-3, P-4, LC-1 to LC-6 and the MINOR polish rows (owner CS-ALL A, 2026-12-01; audit closed 2026-12-03): 313 whole-unit re Retired 2026-12-03. |
 | `ore.TEMPLATED.domains_round1_retired_2026-10-21.in_candidates` | variable, text.reading | `TEMPLATED` | 18 | TEMPLATED/\*.json · \_\_ore.domains_round1_retired_2026-10-21<br>Files: tpl_domains | DOM-1 round-1 text replaced by the round-2 revisions (owner B4 A; R2 A 2026-10-21). Kept per the station law: retired text goes to \_\_ore. Retired 2026-10-21. |
-| `ore.TEMPLATED.retired_2026-11-29_cc5` | variable, text.reading | `TEMPLATED` | 2 | TEMPLATED/\*.json · \_\_ore.retired_2026-11-29_cc5<br>Files: tpl_presence_frames | owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 "All sixteen now" Retired 2026-11-29. |
+| `ore.TEMPLATED.retired_2026-11-29_cc5` | variable, text.reading | `TEMPLATED` | 2 | Reading/Database/_archive/templates/TEMPLATED/tpl_presence_frames.json · \_\_ore.retired_2026-11-29_cc5<br>Files: tpl_presence_frames | owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 "All sixteen now". The file left the station on 2026-12-07 (ruling Q18) and is kept whole, with its md twin, in Reading/Database/_archive/templates/TEMPLATED/. Retired 2026-11-29. |
 | `ore.TEMPLATED.retired_2026-11-14_bc1` | variable, text.reading | `TEMPLATED` | 1 | TEMPLATED/\*.json · \_\_ore.retired_2026-11-14_bc1<br>Files: tpl_type | owner 2026-11-14: R1–R17, G1, MN all A (Domains + Blueprint section audit) Retired 2026-11-14. |
 | `ore.TEMPLATED.replaced_2026-12-02_2026-12-02_world_wood-snake_lived` | variable, text.reading | `TEMPLATED` | 1 | TEMPLATED/\*.json · \_\_ore.replaced_2026-12-02_2026-12-02_world_wood-snake_lived<br>Files: tpl_year | Retired content, kept in the station. Retired 2026-12-02. |
 | `ore.TEMPLATED.replaced_2026-12-02_2026-12-02_rename_54` | variable, text.reading | `TEMPLATED` | 1 | TEMPLATED/\*.json · \_\_ore.replaced_2026-12-02_2026-12-02_rename_54<br>Files: tpl_year | Retired content, kept in the station. Retired 2026-12-02. |
@@ -2065,10 +2065,10 @@ A field that is held and holds no text.
 | `POSITION.life_chapter` | variable, text.reading | `GOD·POSITION × 70` | 0 | POSITION/\*.json · candidates.life_chapter | The field is held in the station and holds no text in any file. No page of the new design reads it. |
 | `STEM.who` | variable, text.reading | `STEM × 10` | 0 | STEM/\*.json · candidates.who | The field is held in the station and holds no text in any file. No page of the new design reads it. |
 | `STEM.energy_faces` | variable, text.reading | `STEM × 10` | 0 | STEM/\*.json · candidates.energy_faces | The field is held in the station and holds no text in any file. No page of the new design reads it. |
-| `tpl_pattern_conclusion · pattern` | variable, text.template | `TEMPLATED × 1` | 0 | TEMPLATED/tpl_pattern_conclusion.json · candidates.pattern | The template is held in the station and holds no text. REA_03 lists it as planned. No page of the new design reads it. |
-| `tpl_pattern_conclusion · clauses` | variable, text.template | `TEMPLATED × 1` | 0 | TEMPLATED/tpl_pattern_conclusion.json · candidates.clauses | The template is held in the station and holds no text. REA_03 lists it as planned. No page of the new design reads it. |
-| `tpl_presence_frames · pattern` | variable, text.template | `TEMPLATED × 1` | 0 | TEMPLATED/tpl_presence_frames.json · candidates.pattern | The template is held in the station and holds no text. REA_03 lists it as planned. No page of the new design reads it. |
-| `tpl_presence_frames · clauses` | variable, text.template | `TEMPLATED × 1` | 0 | TEMPLATED/tpl_presence_frames.json · candidates.clauses | The template is held in the station and holds no text. REA_03 lists it as planned. No page of the new design reads it. |
+| `tpl_pattern_conclusion · pattern` | variable, text.template | `TEMPLATED × 1` | 0 | Reading/Database/_archive/templates/TEMPLATED/tpl_pattern_conclusion.json · candidates.pattern | The template holds no text. REA_03 lists it as planned. No page of the new design reads it. The file left the station on 2026-12-07 (ruling Q18) and is kept whole, with its md twin, in Reading/Database/_archive/templates/TEMPLATED/. |
+| `tpl_pattern_conclusion · clauses` | variable, text.template | `TEMPLATED × 1` | 0 | Reading/Database/_archive/templates/TEMPLATED/tpl_pattern_conclusion.json · candidates.clauses | The template holds no text. REA_03 lists it as planned. No page of the new design reads it. The file left the station on 2026-12-07 (ruling Q18) and is kept whole, with its md twin, in Reading/Database/_archive/templates/TEMPLATED/. |
+| `tpl_presence_frames · pattern` | variable, text.template | `TEMPLATED × 1` | 0 | Reading/Database/_archive/templates/TEMPLATED/tpl_presence_frames.json · candidates.pattern | The template holds no text. REA_03 lists it as planned. No page of the new design reads it. The file left the station on 2026-12-07 (ruling Q18) and is kept whole, with its md twin, in Reading/Database/_archive/templates/TEMPLATED/. |
+| `tpl_presence_frames · clauses` | variable, text.template | `TEMPLATED × 1` | 0 | Reading/Database/_archive/templates/TEMPLATED/tpl_presence_frames.json · candidates.clauses | The template holds no text. REA_03 lists it as planned. No page of the new design reads it. The file left the station on 2026-12-07 (ruling Q18) and is kept whole, with its md twin, in Reading/Database/_archive/templates/TEMPLATED/. |
 
 ### `axis_obsolete` · 12 rows
 
