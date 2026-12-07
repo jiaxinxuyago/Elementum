@@ -55,18 +55,8 @@ const flat = (obj, prefix = '') => Object.entries(obj).flatMap(([k, v]) => {
 });
 
 // ── 1 · axis md twins ──────────────────────────────────────────────
-fs.rmSync(MD_DIR, { recursive: true, force: true });
-let n = 0;
-for (const axis of fs.readdirSync(JSON_DIR)) {
-  const src = path.join(JSON_DIR, axis);
-  if (!fs.statSync(src).isDirectory()) continue;
-  const dst = path.join(MD_DIR, axis);
-  fs.mkdirSync(dst, { recursive: true });
-  for (const f of fs.readdirSync(src)) {
-    if (f === 'README.md') { fs.copyFileSync(path.join(src, f), path.join(dst, f)); continue; }
-    // a placeholder template of the data variable map is not a station file: it has no twin (tools/datamap/templates.mjs)
-    if (!f.endsWith('.json') || f.endsWith('.template.json')) continue;
-    const t = JSON.parse(fs.readFileSync(path.join(src, f), 'utf8'));
+// The twin of one station JSON file. `axis` is the name of the folder that holds it.
+function twinOf(t, axis) {
     const L = [];
     L.push(`# ${t.key || t.$archetype}${t.canonical_name ? ` — ${t.canonical_name}` : ''}  ·  ${axis} archetype`);
     L.push('');
@@ -106,10 +96,51 @@ for (const axis of fs.readdirSync(JSON_DIR)) {
       for (const [k, v] of flat(oreFields)) L.push(`| \`${esc(k)}\` | ${cell(v) ?? esc(JSON.stringify(v))} |`);
       L.push('');
     }
-    fs.writeFileSync(path.join(dst, f.replace('.json', '.md')), L.join('\n'), 'utf8');
+    // B27 (owner Q32): the empty marked slots, one for each unit the map counts that the station does not hold yet.
+    // Outside candidates, so no generator and no content file reads them. Shown here so a writer sees what waits.
+    const toWrite = t.__to_write;
+    if (toWrite && Array.isArray(toWrite.slots) && toWrite.slots.length) {
+      const open = toWrite.slots.filter((x) => x.state === 'empty').length;
+      L.push(`## To write (${open} empty marked ${open === 1 ? 'slot' : 'slots'}${toWrite.slots.length > open ? `, ${toWrite.slots.length - open} marked unreachable` : ''}, never shown to a reader)`);
+      L.push('');
+      if (toWrite.note) { L.push(esc(toWrite.note)); L.push(''); }
+      L.push('| Slot | Variable | Member | State | Value | Why |');
+      L.push('|---|---|---|---|---|---|');
+      for (const x of toWrite.slots) L.push(`| \`${esc(x.slot)}\` | ${esc(x.variable ?? '')} | ${esc([x.year_sign, x.member].filter(Boolean).join(' '))} | ${esc(x.state ?? '')} | ${cell(x.value) ?? esc(JSON.stringify(x.value))} | ${esc(x.why ?? '')} |`);
+      L.push('');
+    }
+    return L.join('\n');
+}
+fs.rmSync(MD_DIR, { recursive: true, force: true });
+let n = 0;
+for (const axis of fs.readdirSync(JSON_DIR)) {
+  const src = path.join(JSON_DIR, axis);
+  if (!fs.statSync(src).isDirectory()) continue;
+  const dst = path.join(MD_DIR, axis);
+  fs.mkdirSync(dst, { recursive: true });
+  for (const f of fs.readdirSync(src)) {
+    if (f === 'README.md') { fs.copyFileSync(path.join(src, f), path.join(dst, f)); continue; }
+    // a placeholder template of the data variable map is not a station file: it has no twin (tools/datamap/templates.mjs)
+    if (!f.endsWith('.json') || f.endsWith('.template.json')) continue;
+    fs.writeFileSync(path.join(dst, f.replace('.json', '.md')), twinOf(JSON.parse(fs.readFileSync(path.join(src, f), 'utf8')), axis), 'utf8');
     n++;
   }
 }
+// A station file that lives beside its card in a 00_ folder (owner Q34, 7 December 2026: 00_NAMED/<AXIS>/,
+// 00_NEW_AXES/<tier>/<AXIS>/) gets its twin at the same place under by_axis/md. The cards (README.md, written by
+// the map's views in step 4) and the placeholder templates are left alone.
+const walk00 = (rel) => {
+  for (const e of fs.readdirSync(path.join(JSON_DIR, rel), { withFileTypes: true }).sort((a, b) => (a.name < b.name ? -1 : 1))) {
+    const child = `${rel}/${e.name}`;
+    if (e.isDirectory()) { walk00(child); continue; }
+    if (rel.split('/').length < 2 || !e.name.endsWith('.json') || e.name.endsWith('.template.json')) continue;
+    const dst = path.join(MD_DIR, rel);
+    fs.mkdirSync(dst, { recursive: true });
+    fs.writeFileSync(path.join(dst, e.name.replace(/\.json$/, '.md')), twinOf(JSON.parse(fs.readFileSync(path.join(JSON_DIR, child), 'utf8')), path.basename(rel)), 'utf8');
+    n++;
+  }
+};
+for (const d of fs.readdirSync(JSON_DIR)) if (d.startsWith('00_') && fs.statSync(path.join(JSON_DIR, d)).isDirectory()) walk00(d);
 
 // ── 2 · by_variable pivot (comparative view) ───────────────────────
 // _ORDER.json (written by the seeder) fixes the taxonomy order of the

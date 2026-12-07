@@ -19,7 +19,8 @@
 //      longer holds NAME: the line moved inside its file.
 //   4. Every axis flagged NEW_AXIS with a station JSON file in a folder of its own
 //      under by_axis/json/ (named by its id, or by its station_folder when no other
-//      axis shares that folder), or in its card folder under 00_NEW_AXES.
+//      axis shares that folder), or in its card folder under 00_NEW_AXES. A file in
+//      the card folder is its home by ruling Q34 (7 December 2026): said, not warned.
 //   5. Every placeholder template that is behind the station: it points at other
 //      station keys than the station holds today (tools/datamap/templates.mjs
 //      finds them, and tools/qa-data-var-map.mjs hands the list to report()).
@@ -545,7 +546,9 @@ export function report(r, { all = false, templates = null } = {}) {
   const files = (n) => `${n} station ${n === 1 ? 'file' : 'files'}`
   const flagOff = 'take the flag and new_axis_tier off the axis, its variables and its fields in the source'
   for (const h of r.new_axis_with_station_files) {
-    if (h.where === 'card') out.push(`  ${h.display} is flagged NEW_AXIS and its card folder holds ${files(h.files)} (${h.folder}). No tool reads a station file there: a folder whose name starts with 00_ is not a station folder. Move ${h.files === 1 ? 'it' : 'them'} to by_axis/json/${h.axis}/, set station_folder on the axis, and ${flagOff}.`)
+    // Owner Q34 (7 December 2026): a class in a 00_ folder keeps its station JSON and md beside its card, and the twin
+    // tool mirrors them. So a file there is said, never warned.
+    if (h.where === 'card') out.push(`  ${h.display} holds ${files(h.files)} beside its card (${h.folder}), its home by ruling Q34. The twin tool mirrors ${h.files === 1 ? 'it' : 'them'}.`)
     else if (h.where === 'station_folder') out.push(`  ${h.display} is flagged NEW_AXIS and the folder its station_folder names, which no other axis shares, holds ${files(h.files)} (${h.folder}). If that folder is its home, ${flagOff}.`)
     else out.push(`  ${h.display} is flagged NEW_AXIS and has a folder of its own with ${files(h.files)} (${h.folder}). If that folder is its home, ${flagOff}.`)
   }
@@ -564,7 +567,7 @@ export function report(r, { all = false, templates = null } = {}) {
     if (parked.length > 5) out.push(`    and ${parked.length - 5} more`)
     out.push(`    ${templates.parked_cure}`)
   }
-  const warn = r.differ + r.unclaimed.length + r.retired_unclaimed.length + c.stale.length + c.missing.length + moved.length + r.new_axis_with_station_files.length + late.length + parked.length
+  const warn = r.differ + r.unclaimed.length + r.retired_unclaimed.length + c.stale.length + c.missing.length + moved.length + r.new_axis_with_station_files.filter((h) => h.where !== 'card').length + late.length + parked.length
   out.push(warn ? `  ${warn} ${warn === 1 ? 'warning' : 'warnings'} of the recount. A warning never fails the check. To bring the map in step: Reading/Database/datamap/README.md, "The recount".` : '  No warning of the recount.')
   return out
 }
