@@ -21,7 +21,7 @@
       "key": "EL_HZ",
       "also": [
         "components/journey/EnergyJourney.jsx:25 HAN",
-        "components/journey/RunSequence.jsx:68 HAN"
+        "components/journey/RunSequence.jsx:73 HAN"
       ]
     },
     "flags": [

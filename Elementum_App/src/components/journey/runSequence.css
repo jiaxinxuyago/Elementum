@@ -27,6 +27,12 @@
   -webkit-mask-image:linear-gradient(to bottom, transparent 0, #000 52%, #000 90%, transparent 100%), linear-gradient(to right, transparent 0, #000 10%, #000 90%, transparent 100%); -webkit-mask-composite:source-in;
   mask-image:linear-gradient(to bottom, transparent 0, #000 52%, #000 90%, transparent 100%), linear-gradient(to right, transparent 0, #000 10%, #000 90%, transparent 100%); mask-composite:intersect; }
 
+/* F18 · the element line carries the taichi mark before it, placed as the seven-section page places it (merged.css,
+   .dmp-elline and .dmp-lit .dmp-tai): the mark centred beside the line, 6px of gap and 6px of margin. The mark keeps its
+   18px (flex:none), since this line is larger and the flex row would shrink it to 12px */
+.jny .dmr-elline{ display:flex; align-items:center; gap:6px; }
+.jny .dmr-elline .dmp-tai{ flex:none; display:inline-block; vertical-align:-3px; margin-right:6px; }
+
 /* 2 · the core energy beside its strip */
 .jny .dmr-coreblock{ display:block; }
 .jny .dmr-coreblock > .paper-strip{ width:37%; margin-top:0; }

@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable tpl_relation_row · pattern, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:315358dcad12518c16f6e1d4644f55e7afb80b6d82aa806862fe630793593baf",
-  "seal_parts": "04711df3dc78feed6ac3aac9baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc13e7a2e35983aa4e4adc7ed6e8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0a06f81d374d511c332b6fa9d7a3c203d6991490fa0e7015e8b84b2d65363e8a067f9d43ee0c7aa2276d7497a022d2de4885b670c68950c562e7c6f98b8f7637d9ac8dda537bfbae02a37d1450e9e75c2031c9009ce3e0d735f31aad8c48518baeb1e99b130272c9eb7f79a9aebbf71b128993eb0b6f70c7bc343c6e6",
+  "seal": "sha256:4891a2a3b5651d7039b8e747f210ad7383a6f54bbd3e9928a5b3373d1e919713",
+  "seal_parts": "04711df3dc78feed6ac3aac9baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc13e7a2e35983aa4e4adc7ed6e8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0a06f81d374d511c332b6fa9d7a3c203d6991490fa0e7015e8b84b2d65363e8a067f9d43ee0c7aa2276d7497a022d2de4885b670c68950c562e7c6f98b8f7637d9ac8dda537bfbae0112552ba0e9e75c2031c9009ce3e0d735f31aad8c48518baeb1e99b130272c9eb7f79a9aebbf71b128993eb0b6f70c7bc343c6e6",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -54,7 +54,7 @@
         "key": "candidates.pattern"
       },
       "also": [
-        "components/journey/RunSequence.jsx:90",
+        "components/journey/RunSequence.jsx:97",
         "components/journey/EnergyJourney.jsx:252",
         "components/journey/FunctionReading.jsx:37",
         "components/journey/MergedViews.jsx:382",

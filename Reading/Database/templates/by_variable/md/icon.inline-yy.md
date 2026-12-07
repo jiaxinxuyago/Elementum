@@ -32,6 +32,9 @@ Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 - `reading.daymaster.edge`: Taichi mark inside the line - icon.inline-yy - POLARITY × 2 (icon, from free)
 - `reading.daymaster.head`: Taichi mark: the yin or yang side - icon.inline-yy - POLARITY × 2 (icon, from free, singleton)
 - `reading.daymaster.sign`: Taichi mark inside the overview - icon.inline-yy - POLARITY × 2 (icon, from free)
+- `reading.dm.line`: Taichi mark: the yin or yang side - icon.inline-yy - POLARITY × 2 (icon, from free, singleton)
+- `reading.dm.line`: Taichi mark inside the edge line - icon.inline-yy - POLARITY × 2 (icon, from free)
+- `reading.dm.who`: Taichi mark inside the overview - icon.inline-yy - POLARITY × 2 (icon, from free)
 - `reading.share`: Card: taichi mark - icon.inline-yy - POLARITY × 2 (icon, from free, singleton)
 
 ## Members of POLARITY × 2

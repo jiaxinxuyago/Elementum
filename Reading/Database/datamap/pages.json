@@ -4969,7 +4969,7 @@
           "sel": "div.jstage > div.dmr > section.paper.dmr-page > h2.paper-h2.dmr-runh",
           "flags": [],
           "flag_note": {},
-          "note": "\"What {Condition} means\" written in JSX (RunSequence.jsx:259)."
+          "note": "\"What {Condition} means\" written in JSX (RunSequence.jsx:266)."
         },
         {
           "field": "Your nature under this condition",
@@ -5412,7 +5412,7 @@
           "sel": "div.dmr > section.paper.dmr-page > div.dmr-coreblock > p.paper-p",
           "flags": [],
           "flag_note": {},
-          "note": "Two units joined by a space (RunSequence.jsx:187)."
+          "note": "Two units joined by a space (RunSequence.jsx:194)."
         },
         {
           "field": "Its character",
@@ -5449,7 +5449,7 @@
           "sel": "div.jstage > div.dmr > section.paper.dmr-page > p.paper-p",
           "flags": [],
           "flag_note": {},
-          "note": "RunSequence.jsx:192 to 196."
+          "note": "RunSequence.jsx:199 to 203."
         }
       ],
       "fixed": {
@@ -5779,7 +5779,7 @@
           "flag_note": {
             "NOT_IN_STATION": "tpl_relation_row · pattern: the text is held in code. code.archetypeSchema.ELEMENTS: the text is held in code. code.k2.K2_FUNCTIONS: the text is held in code."
           },
-          "note": "\"{Element} is your {Function}\" written in JSX (RunSequence.jsx:90)."
+          "note": "\"{Element} is your {Function}\" written in JSX (RunSequence.jsx:97)."
         },
         {
           "field": "Energy row: function mark in the headline",
@@ -5922,7 +5922,7 @@
           "sel": "div.dmr-ens > div.dmr-enwrap > button.dmr-en.{dir} > span.dmr-entext",
           "flags": [],
           "flag_note": {},
-          "note": "RunSequence.jsx:96. The code also looks for a stem cell energy_faces, which is empty today."
+          "note": "RunSequence.jsx:103. The code also looks for a stem cell energy_faces, which is empty today."
         }
       ],
       "fixed": {
@@ -6049,6 +6049,26 @@
           "note": "The row element_line. Folded from the seven-section Day Master page on the dev link (F12, owner Q13), reading.daymaster.head."
         },
         {
+          "field": "Taichi mark: the yin or yang side",
+          "vars": [
+            {
+              "var": "icon.inline-yy",
+              "type": "icon",
+              "axis": "POLARITY",
+              "count": 2,
+              "flags": []
+            }
+          ],
+          "type": "icon",
+          "from": "free",
+          "locked_for": [],
+          "singleton": true,
+          "sel": "div.dmr > section.paper.dmr-page.dmr-pline > h2.paper-h2.dmr-elline > svg.taichi.{pol}.dmp-tai",
+          "flags": [],
+          "flag_note": {},
+          "note": "One mark before the element line, as the seven-section page draws it (reading.daymaster.head). Dev link only (F18, owner Q28, RunSequence.jsx:177)."
+        },
+        {
           "field": "Recognition line",
           "vars": [
             {
@@ -6127,6 +6147,26 @@
           "flags": [],
           "flag_note": {},
           "note": "DM_READING[stem].edge. Folded from the seven-section Day Master page on the dev link (F12, owner Q13), reading.daymaster.edge. Its painting was not folded."
+        },
+        {
+          "field": "Taichi mark inside the edge line",
+          "vars": [
+            {
+              "var": "icon.inline-yy",
+              "type": "icon",
+              "axis": "POLARITY",
+              "count": 2,
+              "flags": []
+            }
+          ],
+          "type": "icon",
+          "from": "free",
+          "locked_for": [],
+          "singleton": false,
+          "sel": "section.paper.dmr-page.dmr-pline > p.paper-p.dmr-edge > span.tai-word > svg.taichi.{pol}",
+          "flags": [],
+          "flag_note": {},
+          "note": "WithTaichi sets the mark before each word Yin or Yang in the text, as the seven-section page does (reading.daymaster.edge). Dev link only (F18, owner Q28, RunSequence.jsx:181)."
         }
       ],
       "fixed": {
@@ -6144,7 +6184,7 @@
         ],
         "marks": []
       },
-      "note": "The head card and the edge card of the seven-section Day Master page (reading.daymaster.head, reading.daymaster.edge), folded into this reading on the dev link (F12, owner Q13). The plate, the taichi marks and the edge painting were not folded. Overlap, the variables this page draws that the seven-section page (reading.daymaster.*) also draws: derived.reader_progress (reading.daymaster.claims, edge, five, head, run, sign, type). STEM.archetype_name (reading.daymaster.head, type). STEM.ladder (reading.daymaster.claims, five, head, type). derived.dm_name (reading.daymaster.head). STEM.manifesto (reading.daymaster.head). tpl_ladder · naming_footnote (reading.daymaster.head). STEM.dm_mechanism (reading.daymaster.edge)."
+      "note": "The head card and the edge card of the seven-section Day Master page (reading.daymaster.head, reading.daymaster.edge), folded into this reading on the dev link (F12, owner Q13). The plate and the edge painting were not folded. The taichi marks came in on the dev link with F18 (owner Q28). Overlap, the variables this page draws that the seven-section page (reading.daymaster.*) also draws: derived.reader_progress (reading.daymaster.claims, edge, five, head, run, sign, type). STEM.archetype_name (reading.daymaster.head, type). STEM.ladder (reading.daymaster.claims, five, head, type). derived.dm_name (reading.daymaster.head). STEM.manifesto (reading.daymaster.head). tpl_ladder · naming_footnote (reading.daymaster.head). STEM.dm_mechanism (reading.daymaster.edge). icon.inline-yy (reading.daymaster.edge, head, sign)."
     },
     {
       "id": "reading.dm.nature",
@@ -6520,7 +6560,7 @@
           "sel": "span.dmr-iotop > span.fnm-row > span.fnm.fnm-inline > svg",
           "flags": [],
           "flag_note": {},
-          "note": "×5 in all, FnMark inline (RunSequence.jsx:220)."
+          "note": "×5 in all, FnMark inline (RunSequence.jsx:227)."
         },
         {
           "field": "Gauge: function names of each side",
@@ -7400,7 +7440,7 @@
           "sel": "div.dmr > section.paper.dmr-page > div.dmr-open > img.paper-art",
           "flags": [],
           "flag_note": {},
-          "note": "The first of the three paintings (RunSequence.jsx:154)."
+          "note": "The first of the three paintings (RunSequence.jsx:161)."
         },
         {
           "field": "Day Master name",
@@ -7440,7 +7480,7 @@
           "sel": "section.paper.dmr-page > div.dmr-open > div.dmr-name > i.dmr-han",
           "flags": [],
           "flag_note": {},
-          "note": "\"乙 Yin Wood\" built in JSX (RunSequence.jsx:158)."
+          "note": "\"乙 Yin Wood\" built in JSX (RunSequence.jsx:165)."
         },
         {
           "field": "Three keywords",
@@ -7483,6 +7523,26 @@
           "note": ""
         },
         {
+          "field": "Taichi mark inside the overview",
+          "vars": [
+            {
+              "var": "icon.inline-yy",
+              "type": "icon",
+              "axis": "POLARITY",
+              "count": 2,
+              "flags": []
+            }
+          ],
+          "type": "icon",
+          "from": "free",
+          "locked_for": [],
+          "singleton": false,
+          "sel": "section.paper.dmr-page.dmr-p1 > p.paper-p > span.tai-word > svg.taichi.{pol}",
+          "flags": [],
+          "flag_note": {},
+          "note": "WithTaichi sets the mark before each word Yin or Yang in the text, as the seven-section page does (reading.daymaster.sign). Dev link only (F18, owner Q28, RunSequence.jsx:169)."
+        },
+        {
           "field": "Inscription",
           "vars": [
             {
@@ -7517,7 +7577,7 @@
         ],
         "marks": []
       },
-      "note": "This page belongs to the guided Day Master reading, behind the seal in the wheel and, on the dev link, behind the name on the catalogue too (F12, owner Q13). Overlap, the variables this page draws that the seven-section page (reading.daymaster.*) also draws: derived.reader_progress (reading.daymaster.claims, edge, five, head, run, sign, type). STEM.archetype_name (reading.daymaster.head, type). image.dm_painting (reading.daymaster.claims, edge, sign). derived.dm_name (reading.daymaster.head). STEM.dm_overview (reading.daymaster.sign). STEM.inscription (reading.daymaster.claims)."
+      "note": "This page belongs to the guided Day Master reading, behind the seal in the wheel and, on the dev link, behind the name on the catalogue too (F12, owner Q13). Overlap, the variables this page draws that the seven-section page (reading.daymaster.*) also draws: derived.reader_progress (reading.daymaster.claims, edge, five, head, run, sign, type). STEM.archetype_name (reading.daymaster.head, type). image.dm_painting (reading.daymaster.claims, edge, sign). derived.dm_name (reading.daymaster.head). STEM.dm_overview (reading.daymaster.sign). STEM.inscription (reading.daymaster.claims). icon.inline-yy (reading.daymaster.edge, head, sign)."
     },
     {
       "id": "reading.energy",

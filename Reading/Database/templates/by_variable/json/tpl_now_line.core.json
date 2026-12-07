@@ -26,7 +26,7 @@
     "flag_note": {
       "AXIS_CHANGED": "CONDITION: REA_01 and REA_03 give CONDITION ×3 (+2). The code has two classes, CONDITION 3 and REMEDY 2, and the folder CONDITION holds both (ruling 2)."
     },
-    "notes": "Reader: RunSequence.jsx:95 (N5). The line MergedViews.jsx:409 named before sits in a branch the sheet switches off.",
+    "notes": "Reader: RunSequence.jsx:102 (N5). The line MergedViews.jsx:409 named before sits in a branch the sheet switches off.",
     "pages": [
       "reading.dm.energies"
     ],

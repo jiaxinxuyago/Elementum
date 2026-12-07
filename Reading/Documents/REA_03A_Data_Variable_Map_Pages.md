@@ -2,9 +2,9 @@
 
 > **A generated companion of [REA_03](REA_03_Reading_Generation_Schema.md), the data variable map.** This file is written whole by `Elementum_App/tools/build-data-var-map.mjs` from `Reading/Database/datamap/pages.json`. Never edit it: change the source and run the tool. REA_03 holds the law, the flags, the totals, the axis catalogue, the variables, the obsolete list and the index of these pages (M5). The pages are a file of their own so that each document stays small enough for github.com to render.
 
-<!-- Made from Reading/Database/datamap/ (source hash 3d0eea3d433d). -->
+<!-- Made from Reading/Database/datamap/ (source hash ae7d7aa47d4b). -->
 
-139 pages and 1,074 fields, by area, then in the order of the source. A page id names a page template, not a numbered page: a reading whose page count changes with the chart is one template for each kind of page.
+139 pages and 1,077 fields, by area, then in the order of the source. A page id names a page template, not a numbered page: a reading whose page count changes with the chart is one template for each kind of page.
 
 How to read a table. The first column is the display form `[UI Field] - [Var] - [AXIS] × [Count]`, one row for each variable a field can draw. `(n to write)` means the variable is read for fewer members than its axis holds. `, each year sign` means the line is written again for every year. `no axis` is a derived number or date. A field with more than one row draws them together or picks between them. Where it picks, the last column says when. **From** is the lowest tier that sees the field, and a tier after "locked for" sees a lock in its place. **Marks** holds the flags of the variable, "singleton" for the reader's own persistent chart data drawn once, and "all shown" for a set every reader sees whole. A catalogue or an art page lists its singletons first. A field that one tier sees and the same tier meets locked has its reason under the table. The types, the flags and the axes are explained in REA_03.
 
@@ -316,7 +316,7 @@ Reading page · Free, Seeker, Advisor · 10 fields · component `LadderReading`.
 
 Fixed, the same for every reader: 4 interface labels, 0 icons, 0 pictures, 0 marks.
 
-## Reading · 28 pages, 309 fields
+## Reading · 28 pages, 312 fields
 
 <a id="reading-catalogue"></a>
 
@@ -644,9 +644,9 @@ Fixed, the same for every reader: 7 interface labels, 5 icons, 1 picture, 0 mark
 
 ### `reading.dm.line` · Day Master reading: the Day Master in its own lines, and its edge
 
-Reading page · Free, Seeker, Advisor · 7 fields · component `RunSequence`.
+Reading page · Free, Seeker, Advisor · 9 fields · component `RunSequence`.
 
-Note: The head card and the edge card of the seven-section Day Master page (reading.daymaster.head, reading.daymaster.edge), folded into this reading on the dev link (F12, owner Q13). The plate, the taichi marks and the edge painting were not folded. Overlap, the variables this page draws that the seven-section page (reading.daymaster.\*) also draws: derived.reader_progress (reading.daymaster.claims, edge, five, head, run, sign, type). STEM.archetype_name (reading.daymaster.head, type). STEM.ladder (reading.daymaster.claims, five, head, type). derived.dm_name (reading.daymaster.head). STEM.manifesto (reading.daymaster.head). tpl_ladder · naming_footnote (reading.daymaster.head). STEM.dm_mechanism (reading.daymaster.edge).
+Note: The head card and the edge card of the seven-section Day Master page (reading.daymaster.head, reading.daymaster.edge), folded into this reading on the dev link (F12, owner Q13). The plate and the edge painting were not folded. The taichi marks came in on the dev link with F18 (owner Q28). Overlap, the variables this page draws that the seven-section page (reading.daymaster.\*) also draws: derived.reader_progress (reading.daymaster.claims, edge, five, head, run, sign, type). STEM.archetype_name (reading.daymaster.head, type). STEM.ladder (reading.daymaster.claims, five, head, type). derived.dm_name (reading.daymaster.head). STEM.manifesto (reading.daymaster.head). tpl_ladder · naming_footnote (reading.daymaster.head). STEM.dm_mechanism (reading.daymaster.edge). icon.inline-yy (reading.daymaster.edge, head, sign).
 
 | Field - Var - Axis × Count | Type | From | Marks | When |
 |---|---|---|---|---|
@@ -654,10 +654,12 @@ Note: The head card and the edge card of the seven-section Day Master page (read
 | Back row: Day Master name - STEM.archetype_name - STEM × 10 | text.vocab | Free |   |   |
 | Element line - STEM.ladder - STEM × 10 | text.reading | Free |   |   |
 | Element line - derived.dm_name - STEM × 10 | derived | Free |   | when the stem has no element line: the stem, its polarity and element in capitals |
+| Taichi mark: the yin or yang side - icon.inline-yy - POLARITY × 2 | icon | Free | singleton |   |
 | Recognition line - STEM.ladder - STEM × 10 | text.reading | Free |   |   |
 | Manifesto - STEM.manifesto - STEM × 10 | text.reading | Free |   |   |
 | Foot line: what a Day Master is - tpl_ladder · naming_footnote - TEMPLATED × 1 | text.reading | Free |   |   |
 | How your edge is built - STEM.dm_mechanism - STEM × 10 | text.reading | Free |   |   |
+| Taichi mark inside the edge line - icon.inline-yy - POLARITY × 2 | icon | Free |   |   |
 
 Fixed, the same for every reader: 3 interface labels, 2 icons, 1 picture, 0 marks.
 
@@ -766,9 +768,9 @@ Fixed, the same for every reader: 7 interface labels, 3 icons, 2 pictures, 0 mar
 
 ### `reading.dm.who` · Day Master reading (How am I running?): your Day Master
 
-Reading page · Free, Seeker, Advisor · 8 fields · component `RunSequence`.
+Reading page · Free, Seeker, Advisor · 9 fields · component `RunSequence`.
 
-Note: This page belongs to the guided Day Master reading, behind the seal in the wheel and, on the dev link, behind the name on the catalogue too (F12, owner Q13). Overlap, the variables this page draws that the seven-section page (reading.daymaster.\*) also draws: derived.reader_progress (reading.daymaster.claims, edge, five, head, run, sign, type). STEM.archetype_name (reading.daymaster.head, type). image.dm_painting (reading.daymaster.claims, edge, sign). derived.dm_name (reading.daymaster.head). STEM.dm_overview (reading.daymaster.sign). STEM.inscription (reading.daymaster.claims).
+Note: This page belongs to the guided Day Master reading, behind the seal in the wheel and, on the dev link, behind the name on the catalogue too (F12, owner Q13). Overlap, the variables this page draws that the seven-section page (reading.daymaster.\*) also draws: derived.reader_progress (reading.daymaster.claims, edge, five, head, run, sign, type). STEM.archetype_name (reading.daymaster.head, type). image.dm_painting (reading.daymaster.claims, edge, sign). derived.dm_name (reading.daymaster.head). STEM.dm_overview (reading.daymaster.sign). STEM.inscription (reading.daymaster.claims). icon.inline-yy (reading.daymaster.edge, head, sign).
 
 | Field - Var - Axis × Count | Type | From | Marks |
 |---|---|---|---|
@@ -779,6 +781,7 @@ Note: This page belongs to the guided Day Master reading, behind the seal in the
 | Stem character, polarity and element - derived.dm_name - STEM × 10 | derived | Free | singleton |
 | Three keywords - STEM.stem_keywords - STEM × 10 | text.vocab | Free |   |
 | Overview - STEM.dm_overview - STEM × 10 | text.reading | Free |   |
+| Taichi mark inside the overview - icon.inline-yy - POLARITY × 2 | icon | Free |   |
 | Inscription - STEM.inscription - STEM × 10 | text.reading | Free |   |
 
 Fixed, the same for every reader: 2 interface labels, 2 icons, 1 picture, 0 marks.

@@ -29,6 +29,8 @@
       "reading.daymaster.edge",
       "reading.daymaster.head",
       "reading.daymaster.sign",
+      "reading.dm.line",
+      "reading.dm.who",
       "reading.share"
     ],
     "new_since_beta1": true
@@ -62,6 +64,31 @@
     },
     {
       "page": "reading.daymaster.sign",
+      "field": "Taichi mark inside the overview",
+      "shown": "Taichi mark inside the overview - icon.inline-yy - POLARITY × 2",
+      "type": "icon",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "reading.dm.line",
+      "field": "Taichi mark: the yin or yang side",
+      "shown": "Taichi mark: the yin or yang side - icon.inline-yy - POLARITY × 2",
+      "type": "icon",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "reading.dm.line",
+      "field": "Taichi mark inside the edge line",
+      "shown": "Taichi mark inside the edge line - icon.inline-yy - POLARITY × 2",
+      "type": "icon",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "reading.dm.who",
       "field": "Taichi mark inside the overview",
       "shown": "Taichi mark inside the overview - icon.inline-yy - POLARITY × 2",
       "type": "icon",

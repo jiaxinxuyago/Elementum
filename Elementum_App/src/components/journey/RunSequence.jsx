@@ -52,6 +52,10 @@
 // reading does not carry, and no room for it), the five energies (DMR1: read on their own pages, one tap
 // from each row of pages 5 and 6), and the condition card (pages 3 and 4 say it in their own words, and
 // page 4 has no room for its one step).
+//
+// F18 (owner Q28, 2026-12-07: "Add the marks"): the element line, the overview and the edge line draw the
+// seven-section page's own taichi marks (Taichi.jsx), as that page draws them: one mark before the element line,
+// and a mark before each word Yin or Yang in the overview and the edge line. Dev link only (MARKS).
 // ===================================================================
 import { useState } from 'react';
 import { STEM_CARD_DATA } from '../../content/index.js';
@@ -64,6 +68,7 @@ import { BrushLevel } from '../shared/InkMarks.jsx';
 import '../shared/paperPage.css';
 import './runSequence.css';
 import { FnMark, FnText } from './FnMark.jsx';
+import { Taichi, WithTaichi } from './Taichi.jsx';
 
 const HAN = { metal: '金', wood: '木', fire: '火', earth: '土', water: '水' };
 const YIN = '乙丁己辛癸';
@@ -71,6 +76,8 @@ const sentence = (t) => (t ? t.charAt(0).toUpperCase() + t.slice(1) : t);
 // F12: the folded blocks show on the dev link only. This reading is mounted under DP2 alone (JourneyStage.jsx), so FOLD
 // is the same switch, read here so the fold cannot outlive it.
 const FOLD = DP2;
+// F18: the taichi marks, on the dev link only, the same switch
+const MARKS = DP2;
 // the need phrase of a function for this stem, as the seven-section page reads it (MergedViews.jsx ldNeed)
 const needPhrase = (stem, fn) => STEM_LADDER[stem]?.overrides?.[`need_phrase.${fn}`] ?? LADDER.need_phrase[fn];
 
@@ -159,7 +166,7 @@ export default function RunSequence({ m, g, nature, sealSrc, condIcon, fnNoun, U
           </div>
         </div>
         {id.keywords?.length ? <div className="dmr-words">{id.keywords.map((w) => <i key={w} className="dmr-chip lg">{w}</i>)}</div> : null}
-        {id.overview ? <p className="paper-p">{id.overview}</p> : null}
+        {id.overview ? <p className="paper-p">{MARKS ? <WithTaichi text={id.overview} stem={stem} /> : id.overview}</p> : null}
         {id.inscription ? <><i className="paper-rule" /><p className="paper-lead">{id.inscription}</p></> : null}
       </section>
 
@@ -167,11 +174,11 @@ export default function RunSequence({ m, g, nature, sealSrc, condIcon, fnNoun, U
       {FOLD ? (
         <section className="paper dmr-page dmr-pline">
           <span className="paper-ey">Your Day Master</span>
-          <h2 className="paper-h2 dmr-elline">{ladder.element_line || m.stemLit}</h2>
+          <h2 className="paper-h2 dmr-elline">{MARKS ? <Taichi stem={stem} size={18} className="dmp-tai" /> : null}{ladder.element_line || m.stemLit}</h2>
           {ladder.recognition && !claimsOnCore ? <p className="paper-p dmr-recog">{ladder.recognition}</p> : null}
           {m.manifesto ? <p className="paper-lead dmr-mani">{m.manifesto}</p> : null}
           <p className="paper-p dmr-foot">{LADDER.naming_footnote}</p>
-          {edge ? <><i className="paper-rule" /><span className="paper-ey">How your edge is built</span><p className="paper-p dmr-edge">{edge}</p></> : null}
+          {edge ? <><i className="paper-rule" /><span className="paper-ey">How your edge is built</span><p className="paper-p dmr-edge">{MARKS ? <WithTaichi text={edge} stem={stem} /> : edge}</p></> : null}
         </section>
       ) : null}
 

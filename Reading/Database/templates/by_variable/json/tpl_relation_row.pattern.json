@@ -25,7 +25,7 @@
         "key": "candidates.pattern"
       },
       "also": [
-        "components/journey/RunSequence.jsx:90",
+        "components/journey/RunSequence.jsx:97",
         "components/journey/EnergyJourney.jsx:252",
         "components/journey/FunctionReading.jsx:37",
         "components/journey/MergedViews.jsx:382",

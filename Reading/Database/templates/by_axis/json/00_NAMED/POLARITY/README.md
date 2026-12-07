@@ -34,7 +34,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 | Variable | Name | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Lives today | Pages that draw it |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| [`icon.inline-yy`](../../../../by_variable/md/icon.inline-yy.md) | Taichi mark (drawn inline) | icon | POLARITY × 2 | 1 | 1 | 2 | 2 | 0 | live | icons: drawn inside a component, inline:86dd09, inline:cb04f9 | revelation.naming, reading.daymaster.edge, reading.daymaster.head, reading.daymaster.sign, reading.share |
+| [`icon.inline-yy`](../../../../by_variable/md/icon.inline-yy.md) | Taichi mark (drawn inline) | icon | POLARITY × 2 | 1 | 1 | 2 | 2 | 0 | live | icons: drawn inside a component, inline:86dd09, inline:cb04f9 | revelation.naming, reading.daymaster.edge, reading.daymaster.head, reading.daymaster.sign, reading.dm.line, reading.dm.who and 1 more |
 
 ## New since the Beta 1 design (2)
 

@@ -4668,7 +4668,7 @@
       "flag_note": {
         "AXIS_CHANGED": "CONDITION: REA_01 and REA_03 give CONDITION ×3 (+2). The code has two classes, CONDITION 3 and REMEDY 2, and the folder CONDITION holds both (ruling 2)."
       },
-      "notes": "Reader: RunSequence.jsx:95 (N5). The line MergedViews.jsx:409 named before sits in a branch the sheet switches off.",
+      "notes": "Reader: RunSequence.jsx:102 (N5). The line MergedViews.jsx:409 named before sits in a branch the sheet switches off.",
       "read": "yes",
       "reader": [
         "journey/JourneyStage.jsx + MergedViews.jsx",
@@ -4734,7 +4734,7 @@
           "key": "candidates.pattern"
         },
         "also": [
-          "components/journey/RunSequence.jsx:90",
+          "components/journey/RunSequence.jsx:97",
           "components/journey/EnergyJourney.jsx:252",
           "components/journey/FunctionReading.jsx:37",
           "components/journey/MergedViews.jsx:382",
@@ -8926,6 +8926,8 @@
         "reading.daymaster.edge",
         "reading.daymaster.head",
         "reading.daymaster.sign",
+        "reading.dm.line",
+        "reading.dm.who",
         "reading.share"
       ],
       "flags": [],
@@ -10377,7 +10379,7 @@
         "key": "EL_HZ",
         "also": [
           "components/journey/EnergyJourney.jsx:25 HAN",
-          "components/journey/RunSequence.jsx:68 HAN"
+          "components/journey/RunSequence.jsx:73 HAN"
         ]
       },
       "pages": [
@@ -10391,7 +10393,7 @@
         "NOT_IN_STATION": "The words live in a code table and the station has no file for them (ruling 12)."
       },
       "notes": "One id for the character of an element wherever a page prints it. The five characters are typed in three tables. The two pages that draw them read their own copies (HAN), not this table.",
-      "proof": "journeyData.js:30 EL_HZ holds the five characters. RunSequence.jsx:68 HAN holds the same five and prints one beside the core energy's name (line 183).",
+      "proof": "journeyData.js:30 EL_HZ holds the five characters. RunSequence.jsx:73 HAN holds the same five and prints one beside the core energy's name (line 190).",
       "proposed_by": "2P1"
     },
     {
@@ -10422,7 +10424,7 @@
       "flags": [],
       "flag_note": {},
       "notes": "A measure family the inventory missed. Worked from the five element shares and the function of each element. Two marks, takes in and spends.",
-      "proof": "RunSequence.jsx:122 to 125: adds = the energies whose function is Body or Mind, takes = the sum of their shares, spends = the sum of the other three. Line 165 and 166 draw each as a brush stroke out of 100 (BrushLevel level={takes} max={100}).",
+      "proof": "RunSequence.jsx:129 to 132: adds = the energies whose function is Body or Mind, takes = the sum of their shares, spends = the sum of the other three. Line 165 and 166 draw each as a brush stroke out of 100 (BrushLevel level={takes} max={100}).",
       "proposed_by": "2P1"
     },
     {
@@ -10455,7 +10457,7 @@
         "NOT_IN_STATION": "The words live in a code table and the station has no file for them (ruling 12)."
       },
       "notes": "Slots: two element names.",
-      "proof": "RunSequence.jsx:239: <p>For you, Body is <b>{g.body}</b> and Mind is <b>{g.mind}</b>.</p>. g.body is the core element name and g.mind the name of the element that feeds it (journeyData.js:1067).",
+      "proof": "RunSequence.jsx:246: <p>For you, Body is <b>{g.body}</b> and Mind is <b>{g.mind}</b>.</p>. g.body is the core element name and g.mind the name of the element that feeds it (journeyData.js:1067).",
       "proposed_by": "2P1"
     },
     {
