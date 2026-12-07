@@ -1,6 +1,6 @@
 # 食神在年干 — The Artisan at the Year Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/shishen_year_stem.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,22 +13,23 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The Artisan at the Year Gate |
 | `term_zh` | 食神在年干 |
 | `gate` | Year Gate |
 | `slot_zh` | 年干 |
 | `slot_kind` | stem |
-| `domains` | Social · Health |
+| `domains[0]` | Social |
+| `domains[1]` | Health |
 | `defline` | The Artisan stands at your Year Gate, in plain view. Warmth and easy charm were the first things people saw in you. |
 | `reading` | As a child you drew affection without effort, from the older relatives around you and from children you had only just met. Being liked came so easily that you walk into new places expecting a welcome. You pay for that ease when a welcome does not come, because a cool reception unsettles you more than you let anyone see. |
 | `teaser` | You spoke warmth as your first language, and you still open doors with charm and good taste. |
 | `domain_readings.Social` | People relax when they meet you and remember how it felt, and that first impression has worked for you since childhood. Your standing rises whenever you introduce people or put them at ease. You spend it generously, and the circles you warm give the warmth back with interest. |
 | `domain_readings.Health` | You started life with an easy constitution, and you keep it by enjoying things at a steady pace. Good food and good company restore you more than rest alone, and a lonely week shows in your energy first. You come back to yourself at a shared table. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | The warm older people of your childhood set your idea of care, the ones who praised you, fed you and enjoyed you early on. You repay them by becoming like them. When it is your turn to host the family, you host gladly and in their style. |
 | `turn_catalyst` | When your warmth banks down, you keep your charm but decline invitations. Accept three this month, because openings reach you only when you go out to meet them. |
 | `turn_friction` | You please the whole table once your charm takes over, and nobody remembers what you think. Save your real warmth for the people who have earned it. |
@@ -41,7 +42,7 @@
 | `domain_climb.Health.recognition` | You recover quickly from big meals and short nights, and your body has rarely let you down. Pleasure has never felt dangerous to you, and you let the treats and the late evenings pile up until your energy drops. You come back to yourself within a week of steady food and rest. |
 | `domain_climb.Health.lived` | You ate well and slept soundly in your first years, and eating at home was a joy more than a rule. By your teens you loved a good meal more than most of your friends and treated a full table as part of staying healthy. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

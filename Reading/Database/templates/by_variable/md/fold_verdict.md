@@ -1,8 +1,8 @@
 # `fold_verdict`  ·  by-variable comparison
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **A read-only view.** This page shows one variable across its archetypes. Each word is edited in the md twin of its archetype (the column "Edit in", or the line under each archetype), then synced with `node tools/sync-md-to-station.mjs` in `Elementum_App`. An edit made on this page is not synced, and the next run writes over it. How to: [templates/README.md](../../README.md).
 >
-> GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.
+> GENERATED comparative pivot of the by_axis station: registry fields only, with __ore and TEMPLATED left out. The words live in by_axis/json and are edited in the md twins of by_axis/md, then synced with node tools/sync-md-to-station.mjs.
 
 <!-- GENERATED:datamap:variable START -->
 ## In the data variable map
@@ -23,8 +23,8 @@ Fields that draw `CONDITION.fold_verdict`, each as `[UI Field] - [Var] - [AXIS] 
 
 ## CONDITION (×3)
 
-| Archetype | Key | Value |
-|---|---|---|
-| **Overfueled** | 身强 | channel the surplus. |
-| **Balanced** | 中和 | keep the mix. |
-| **Underfueled** | 身弱 | refill the tank. |
+| Archetype | Key | Value | Edit in |
+|---|---|---|---|
+| **Overfueled** | 身强 | channel the surplus. | [`CONDITION/overfueled.md`](../../by_axis/md/CONDITION/overfueled.md) |
+| **Balanced** | 中和 | keep the mix. | [`CONDITION/balanced.md`](../../by_axis/md/CONDITION/balanced.md) |
+| **Underfueled** | 身弱 | refill the tank. | [`CONDITION/underfueled.md`](../../by_axis/md/CONDITION/underfueled.md) |

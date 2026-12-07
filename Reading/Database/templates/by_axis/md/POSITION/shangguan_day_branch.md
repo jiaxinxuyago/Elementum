@@ -1,6 +1,6 @@
 # 伤官在日支 — The Virtuoso inside the Day Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/shangguan_day_branch.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,22 +13,23 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The Virtuoso inside the Day Gate |
 | `term_zh` | 伤官在日支 |
 | `gate` | Day Gate |
 | `slot_zh` | 日支 |
 | `slot_kind` | branch |
-| `domains` | Love · Mind |
+| `domains[0]` | Love |
+| `domains[1]` | Mind |
 | `defline` | The Virtuoso lives inside your Day Gate, the seat of your partner. Your closest bond runs on talk, wit and honesty. |
 | `reading` | You want a partner quick enough to argue with and warm enough to praise you, and anyone who only agrees soon bores you. Being understood is how you feel loved, and you say exactly what you notice, with the sharpest of it landing on the person you care about most. From your mid-thirties your closest bonds run on these talks. You trust anyone who answers your honesty with their own. |
 | `teaser` | In love you need someone who applauds, and you notice at once when the applause stops. You love best side by side against the world, never against each other. |
 | `domain_readings.Love` | You show love through banter, and your critique slips out by accident in the middle of it. When you praise before you polish, an evening together feels like a writers’ table. When you lead with the notes, the one listening stops joking and starts defending. |
 | `domain_readings.Mind` | You keep your mind lit at close range, and the person closest to you hears your roughest drafts along with your finished ones. For you, closeness means thinking aloud with someone who is unafraid. The play in it is what keeps you sharp, and once you treat home as one more place to win, your brilliance starts to cost you. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | The partner who suits you is hard to intimidate and secretly your favourite audience, someone who chooses the entertainer in you as well as the person. You keep the bond strong for as long as they get the warm side of your wit and the world gets the sharp side. |
 | `turn_catalyst` | If you save your wit for strangers, the people closest to you hear only your quiet side. Bring them your best material this week. |
 | `turn_friction` | You cross-examine whoever is closest to you once your wit takes over. Call off the questioning, because your affection needs no proof. |
@@ -45,7 +46,7 @@
 | `domain_climb.Mind.ahead` | Your thinking grows bolder from your mid-thirties, and you take the arguments you enjoy at home out into work you show in public. You test each idea on someone close first in these years, and you say it more kindly than you once did. |
 | `domain_climb.Mind.lived_past` | Between your mid-thirties and your late forties you did your strongest thinking in argument, in late talks where every point you made was questioned. You changed your mind only when someone argued better, and those talks gave you the sharpest voice in any group. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

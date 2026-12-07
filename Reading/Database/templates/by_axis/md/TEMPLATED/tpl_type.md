@@ -1,6 +1,6 @@
 # tpl_type  ·  TEMPLATED archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/TEMPLATED/tpl_type.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > Slot-filled at runtime from derived values only (REA_03 §10 rule 3): the archetype, the mode (the function the chart holds most of; a tie takes the function that fits the run), and the needed energy with its volume.
 
@@ -13,9 +13,9 @@
 | **budget** | name ≤6w · line ≤22w |
 | **sources** | REA_03 §5 (patterns) · ComparativeAnalysis/Handoffs/2026-10-17-day-master-diagnosis/04_RULINGS.md (the Elementum Type, M1–M6 A) |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `name` | {Archetype} · {Fn} mode |
 | `pattern` | {Fn} mode. Your chart is heaviest in {mode}, {needs} |

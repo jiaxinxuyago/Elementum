@@ -1,6 +1,6 @@
 # 正官在月干 — The Magistrate at the Month Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/zhengguan_month_stem.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,22 +13,23 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The Magistrate at the Month Gate |
 | `term_zh` | 正官在月干 |
 | `gate` | Month Gate |
 | `slot_zh` | 月干 |
 | `slot_kind` | stem |
-| `domains` | Career · Social |
+| `domains[0]` | Career |
+| `domains[1]` | Social |
 | `defline` | The Magistrate stands at your Month Gate, in plain view. At work people see someone reliable and ready for promotion. |
 | `reading` | You do what you said you would, on time, and people answer that by giving you more responsibility. Keeping your word is how you know you are a good person, which is why you treat a promise to a friend as seriously as one to a boss. The cost is that a small slip bothers you far longer than it bothers anyone else. |
 | `teaser` | You climb by rank and record at work and in your studies, keeping that record clean. Your reputation is worth more than your salary. |
 | `domain_readings.Career` | At work you are the person a manager thinks of first when a post opens, because your work arrives finished and correct. You earn titles in steady order and keep them, since you treat each one as a duty rather than a prize. |
 | `domain_readings.Social` | Your circle makes you the responsible one, the emergency contact for whole departments and the friend who books the table. That is how they show you respect. You accept the role, and you save your silliest side for the two or three people who knew you before it. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | Bosses trust you early, mentors write your letters and seniors say your name in the right meetings. You feel you owe them, and you pay it back by doing the same for someone coming up behind you. For you the ladder stays standing only while you hold it for whoever climbs next. |
 | `turn_catalyst` | You keep a correct record and never put it forward. Apply for a higher post this quarter, because your name carries more weight than you think. |
 | `turn_friction` | When your rank follows you home, you wear it at the dinner table as if you were still at the office. Take the title off with your shoes. |
@@ -43,7 +44,7 @@
 | `domain_climb.Social.lived` | From your late teens you have been the dependable one in every group, the friend who organised and the colleague who covered. You have given that role weekends and holidays you planned for yourself, and in return it has earned you standing in every circle you belong to. |
 | `domain_climb.Social.lived_past` | Between sixteen and your mid-thirties you were the dependable one in every group, the friend who organised and the colleague who covered. You gave that role weekends and holidays you had planned for yourself, and in return it earned you standing in every circle you belonged to. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

@@ -1,6 +1,6 @@
 # 劫财在时支 — The Rival inside the Hour Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/jiecai_hour_branch.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,22 +13,23 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The Rival inside the Hour Gate |
 | `term_zh` | 劫财在时支 |
 | `gate` | Hour Gate |
 | `slot_zh` | 时支 |
 | `slot_kind` | branch |
-| `domains` | Family · Wealth |
+| `domains[0]` | Family |
+| `domains[1]` | Wealth |
 | `defline` | The Rival lives inside your Hour Gate. What you build in later life you will share, and you will defend your part of it. |
 | `reading` | Through your later years you want to be matched by the people after you, valuing that more than being obeyed. You feel respected in a good argument, which draws you to the bold ones among them, and you back them hardest. The cost is that you give them more than you promised yourself and notice only when you count it up later. |
 | `teaser` | In later life you pass your boldness on to those who follow you, and you enjoy it most when they turn it into ideas of their own. |
 | `domain_readings.Family` | You keep a lively family around you and love it loudest when it argues. To you, pushing back is how people show they care, and keeping away is the only thing you mind. You set the table anyway, referee lightly and find that the noise is the warmth. |
 | `domain_readings.Wealth` | You guard your own money and decide about it on your clearest days. Requests reach you in the name of family, fairness and honour. Help given from a safe base earns you thanks, and help given past your limit becomes expected. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | You draw headstrong people, from relatives with spirit to the newcomers with nerve you meet at work. You love them by matching that spirit, and they respect you more for keeping your own keys. |
 | `turn_catalyst` | You go without bold company when this side of you stays quiet. Back one bold plan by a friend this month, with a set sum on it. |
 | `turn_friction` | Your purse leaks once sharing takes over, because you treat each request as family. Sleep on each request for a night before you answer it. |
@@ -43,7 +44,7 @@
 | `domain_climb.Wealth.lived` | In your Late Chapter you have split what you had with friends in a bad year and with younger people starting out. You have been repaid in trust more than cash, and that trust has built a circle that would stand by you in a lean season. |
 | `domain_climb.Wealth.ahead` | Through your Late Chapter you turn your money into common ground, pooling it with friends and splitting it among the people after you. You divide it fairly enough that nobody needs to keep score. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

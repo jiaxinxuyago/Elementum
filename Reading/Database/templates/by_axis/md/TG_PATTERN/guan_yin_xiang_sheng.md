@@ -1,6 +1,6 @@
 # 官印相生 — Rank shelters the scholar  ·  TG_PATTERN archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/TG_PATTERN/guan_yin_xiang_sheng.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > Authored ×9 to the 2026-08-19 directives; §2c rows locked; the axis lock in REA_02 §5g is still marked PROPOSED.
 
@@ -13,23 +13,24 @@
 | **status** | TG_PATTERN axis (owner 2026-08-19): triggered when both god sides sit among the chart's resolved positions; FUSED tier when they share a pillar; priority = canon order; one per seat |
 | **sources** | src/content/tgPatterns.js (TG_PATTERNS — classical pattern canon) |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `name_zh` | 官印相生 |
 | `name_en` | Rank shelters the scholar |
-| `trigger_gods[0].0` | 正官 |
-| `trigger_gods[1].0` | 正印 |
-| `trigger_gods[1].1` | 偏印 |
-| `target_domains` | Career · Mind |
+| `trigger_gods[0][0]` | 正官 |
+| `trigger_gods[1][0]` | 正印 |
+| `trigger_gods[1][1]` | 偏印 |
+| `target_domains[0]` | Career |
+| `target_domains[1]` | Mind |
 | `line` | In your chart, structure supports learning. Organisations treat you well, and you find mentors inside them. You rise steadily, one step after another. |
 | `reading` | You travel a protected road. The structures you work inside keep teaching you, and the positions you hold keep sheltering you. You find mentors within hierarchies, you are promoted without scandal, and your name gains weight slowly and durably. Your one risk is staying in a structure after it has stopped being worth it. Review the ladder you are on every few years, then keep climbing. |
 | `fused_line` | You grow in rank and in learning together, gaining little of one without the other. |
 | `domain_lines.Career` | You also find your mentors inside the structures you join, where your name gathers weight the slow and lasting way. |
 | `domain_lines.Mind` | You also take to the frame of a school or a discipline, studying on long after the course has ended. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

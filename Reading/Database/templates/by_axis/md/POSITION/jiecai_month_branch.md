@@ -1,6 +1,6 @@
 # 劫财在月支 — The Rival inside the Month Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/jiecai_month_branch.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,23 +13,25 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The Rival inside the Month Gate |
 | `term_zh` | 劫财在月支 |
 | `gate` | Month Gate |
 | `slot_zh` | 月支 |
 | `slot_kind` | branch |
-| `domains` | Career · Wealth · Social |
+| `domains[0]` | Career |
+| `domains[1]` | Wealth |
+| `domains[2]` | Social |
 | `defline` | The Rival holds your strongest seat, inside your Month Gate. Your working years are built on risk and on people who share it. |
 | `reading` | In work and study you need something on the line, and you want the people around you to have put something in too. You measure yourself against whoever is next to you, pushing hardest when a friend is in the race. You build more than you keep through these years, and it rarely troubles you. |
 | `teaser` | At work you have a gambler’s pulse, and a bold move feels safer to you than waiting. You take your best risks with money that answers to you alone. |
 | `domain_readings.Career` | You suit sales, competitive teams, new businesses and any work scored in public. In your first jobs you pick up a skill within weeks of a target going up for everyone to see. Paired with one patient operator, you turn your daring into a business instead of a story. |
 | `domain_readings.Wealth` | Through your working years your money follows your rivals and teammates, into matched bets, joint plans and rounds you will not let anyone else pay for. You lose more by keeping pace than by any one mistake. You keep what you win once every bet you share has its terms agreed before it starts. |
 | `domain_readings.Social` | Your friendships run hot, quick to start and loud while they last. You turn friends into teammates and teammates into friends again, and your warmth stays real throughout. You keep the ones who stay calm when a plan goes wrong. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | Your people are teammates, business partners and the friends who lend you a hand when a plan runs short. They share your good years and carry your lean ones with you, and they trust you most when you tell them the odds honestly. |
 | `turn_catalyst` | When you mute your taste for risk, you grow restless in safe years. Take one measured stake this year, small enough to lose gracefully, to keep your drive alive. |
 | `turn_friction` | You raise every stake to stay ahead of the people beside you once risk takes over. Name your limit before the next bet and stop when you reach it. |
@@ -48,7 +50,7 @@
 | `domain_climb.Social.lived` | Since your late teens your friendships have been tested by the ventures you went into together and the sums you pooled. You have come away with a few people who stood by you when a venture failed, worth more to you than anything the good deals paid. |
 | `domain_climb.Social.lived_past` | From sixteen to your mid-thirties your friendships were tested by the ventures you went into together and the sums you pooled. You came away with a few people who stood by you when a venture failed, worth more to you than anything the good deals paid. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

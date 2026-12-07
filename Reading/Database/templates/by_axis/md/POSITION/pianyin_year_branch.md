@@ -1,6 +1,6 @@
 # 偏印在年支 — The Alchemist inside the Year Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/pianyin_year_branch.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,23 +13,25 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The Alchemist inside the Year Gate |
 | `term_zh` | 偏印在年支 |
 | `gate` | Year Gate |
 | `slot_zh` | 年支 |
 | `slot_kind` | branch |
-| `domains` | Family · Mind · Growth |
+| `domains[0]` | Family |
+| `domains[1]` | Mind |
+| `domains[2]` | Growth |
 | `defline` | The Alchemist lives inside your Year Gate. Underneath your childhood was care that came in unusual forms. |
 | `reading` | You have depended on yourself for understanding since childhood, because the adults around you showed love in ideas more than in hugs. You grew up through odd subjects and unlikely teachers, at a pace nobody at home could set for you. You are used to being slightly apart, and it still feels easier to puzzle something out alone than to ask. |
 | `teaser` | You grew up on care that reached you sideways, through books, silence or an unconventional guardian. Solitude restores you, today as much as when you were small. |
 | `domain_readings.Family` | Your family never quite followed what you were reading, and they still find you a little puzzling, in a loving way. They paid for your library without reading it, and you knew even then that this was love too. |
 | `domain_readings.Mind` | You have fed your own mind since you were small, teaching yourself in the corners of the house and staying curious past every curriculum. What you teach yourself stays taught, and the syllabus has been yours from the start. |
 | `domain_readings.Growth` | In each stage of your life you grow through the unusual door, an odd mentor, a sideways opportunity or a path few people recommended. The conventional doors were open to you all along, but they never held much for someone built like you. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | In your Early Chapter someone unusual fed your mind when the usual channels missed you, a grandparent with odd wisdom or a shelf of books nobody else read. The care you got was real and strangely shaped. You pass it on in the same shape, with a book or a question at the right moment. |
 | `turn_catalyst` | If you let this side of you starve, your self-taught mind ends up on rations. Give yourself an hour of strange study every day, as real nourishment. |
 | `turn_friction` | You lean on this side so hard that you take only side roads and refuse help unless it is unusual. Accept one ordinary kindness plainly this week. |
@@ -45,7 +47,7 @@
 | `domain_climb.Growth.recognition` | You grow fastest through unusual people and unplanned turns, the odd expert or the subject you stumble on. The standard routes never fitted how you learn, and you find them dull and leave them early. You grow in your own order, and others notice only when it is done. |
 | `domain_climb.Growth.lived` | The adults who taught you most as a child stood outside the usual line, a neighbour or relative with offbeat interests who took you seriously. By fifteen you had grown in directions your family could not follow, and had stopped waiting for anyone to catch up. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

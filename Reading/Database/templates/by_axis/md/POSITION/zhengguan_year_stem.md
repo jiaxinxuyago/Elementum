@@ -1,6 +1,6 @@
 # 正官在年干 — The Magistrate at the Year Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/zhengguan_year_stem.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,22 +13,23 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The Magistrate at the Year Gate |
 | `term_zh` | 正官在年干 |
 | `gate` | Year Gate |
 | `slot_zh` | 年干 |
 | `slot_kind` | stem |
-| `domains` | Social · Family |
+| `domains[0]` | Social |
+| `domains[1]` | Family |
 | `defline` | The Magistrate stands at your Year Gate, in plain view. You come from a family whose good name others could see. |
 | `reading` | Your family’s good name reached school and the street before you did, and your word was believed early while responsibility found you young. The name has its price, and you have always felt the pressure to live up to it. You carry your family’s standing into every group you join, behaving as if the neighbours were still watching. |
 | `teaser` | You grew up under a respected name, with standards met in public. Your reputation keeps paying as long as you keep it clean. |
 | `domain_readings.Social` | Among friends and neighbours you are the one people ask to vouch for them, because a word from you carries weight. You spend your standing on opening doors for other people, and you are careful about using it for yourself. |
 | `domain_readings.Family` | The family name gave you expectations and privileges in equal weight. Part of you wants to carry it more lightly and break its pointless rules in private. You want the name to stand a little taller for your part in it. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | Your parents or grandparents were upstanding people, and their correctness gave you both a shelter and a script to follow. You took on their standing and their expectations together. You want to honour the first and renegotiate the second, and both are ways of being a good child to them. |
 | `turn_catalyst` | You have a good name and leave it unused, with doors you have not knocked on. Use it once this season, because a good name is there to be used. |
 | `turn_friction` | When you let propriety rule you, your collar tightens and you police every appearance you make. Go somewhere once a week on purpose to be unremarkable. |
@@ -41,7 +42,7 @@
 | `domain_climb.Family.recognition` | You hold your family's name with pride and some strain, and its standards still shape what you allow yourself. What the family stood for was visible to others, and you feel its expectations most in public. You honour the values you were given and quietly drop the rules that never made sense. |
 | `domain_climb.Family.lived` | Rules at home were spoken aloud when you were small, and someone older made sure everyone kept them. By your teens you knew exactly what was expected of you and met most of it, keeping a few doubts to yourself. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

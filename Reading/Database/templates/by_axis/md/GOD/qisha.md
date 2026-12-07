@@ -1,6 +1,6 @@
 # 七杀 — The General  ·  GOD archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/GOD/qisha.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > Vocabulary locks (REA_02 law), not generation targets; face_teaser awaits the R5 ruling.
 
@@ -12,26 +12,36 @@
 | **construct** | V-CLASS LOCKS (refreshed 2026-09-21): persona_name + definition_line (REA_02 §2; comma-joined, dashless, owner D8 2026-09-20) · keyword / charge / pole nouns (REA_02 §4, 2026-07-16) · domains ×3 (owner 2026-08-19; the Sage's third word Mother → Nurture 2026-09-20) · adj_catalyst / adj_friction = god-grain fallback tables, superseded by ELEMENT_GOD.adj_chips (dead at runtime; 七杀 Domineering → Bossy 2026-09-21) · face_kw / face_teaser = unrendered since the faces merge 2026-08-19, sign-free 2026-09-21, R5 scope open · family_brief / family_clause / family_element = energy-manual glue. Prompts: REA_17 §3.5. · ruling_domains ×3 in the canonical taxonomy ×8 (owner 2026-10-15: fixed per god from the locked seat corpus, the three domains its seven seats declare most; the vocabulary THE EDGE rows and the Seeker readings share; `domains` keeps the god-flavored nouns for the WHO RUNS IT layer pending the owner's ruling on its readings) |
 | **sources** | REA_02 §2/§4/§4b locks · src/content/tgNames.js · src/components/journey/journeyData.js · src/content/reading/facesContent.js · src/content/archetypeSource.js (TG_CARD_DATA) |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `persona_name` | The General |
-| `domains` | Pressure · Command · Crisis |
+| `domains[0]` | Pressure |
+| `domains[1]` | Command |
+| `domains[2]` | Crisis |
 | `definition_line` | Pressure that doesn't grant permission, the trial that forges |
 | `keyword` | Force |
 | `charge` | fierce |
 | `pole_catalyst` | Command |
 | `pole_friction` | Harshness |
-| `adj_catalyst` | Decisive · Cool-headed · Battle-ready |
-| `adj_friction` | Punishing · Bossy · Burned-out |
-| `face_kw` | Forging · Relentless · Decisive |
+| `adj_catalyst[0]` | Decisive |
+| `adj_catalyst[1]` | Cool-headed |
+| `adj_catalyst[2]` | Battle-ready |
+| `adj_friction[0]` | Punishing |
+| `adj_friction[1]` | Bossy |
+| `adj_friction[2]` | Burned-out |
+| `face_kw[0]` | Forging |
+| `face_kw[1]` | Relentless |
+| `face_kw[2]` | Decisive |
 | `face_teaser` | Pressure never asks your permission. You’re sharpened by the trials you would never have chosen. You meet the hard thing head-on where others flinch, decisive and hard to rattle. The watch is for when force becomes a reflex on what only needed a lighter hand. |
 | `family_brief` | your authority & structure |
 | `family_clause` | the structure you answer to and grow into |
 | `family_element.appetite` | challenge, pressure, and the trials that forge you |
 | `family_element.notAlone` | not control alone, but everything that tests you and steadies you |
-| `ruling_domains` | Career · Health · Growth |
+| `ruling_domains[0]` | Career |
+| `ruling_domains[1]` | Health |
+| `ruling_domains[2]` | Growth |
 | `decade_lines.Career.helping.ahead` | You take on hard assignments and real pressure, and you rise because of them. With every one you see through, you gain authority. |
 | `decade_lines.Career.helping.lived` | You were handed the hard tasks, and you met pressure that would have stopped most people. Handling it, you rose and learned your strength in the worst weeks. |
 | `decade_lines.Career.heavy.lived` | You worked under constant pressure, from hard demands, tight deadlines and fights you had not chosen. On sheer grit you kept going, and the few people who stood by you made the difference. |
@@ -45,7 +55,7 @@
 | `decade_lines.Health.heavy.lived` | You felt strain gather in your body, and you ran on less rest than you needed. Pushing through on grit, you learned in the end that stopping takes courage too. |
 | `decade_lines.Health.heavy.ahead` | You pay for pressure in sleep and energy, and your short nights add up faster than you notice. Once rest has a fixed place in your week, you recover fast whenever the pressure lifts. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 *TG corpus — the K2 generation source (kept per REA_03 §2.4)*
 

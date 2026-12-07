@@ -1,6 +1,6 @@
 # 正财在年干 — The Steward at the Year Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/zhengcai_year_stem.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,22 +13,23 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The Steward at the Year Gate |
 | `term_zh` | 正财在年干 |
 | `gate` | Year Gate |
 | `slot_zh` | 年干 |
 | `slot_kind` | stem |
-| `domains` | Wealth · Family |
+| `domains[0]` | Wealth |
+| `domains[1]` | Family |
 | `defline` | The Steward stands at your Year Gate, in plain view. Your first home ran on care, counting and things kept. |
 | `reading` | You grew up where money was spoken about plainly and spent with a plan, and that good sense was the first thing people saw in your family. Care with money reached you as safety, and you still feel calm when the accounts are in order and uneasy when they are not. The habits you formed before sixteen come back to you whenever money gets tight, and they steady you when others stall. |
 | `teaser` | You learned early what things cost, and it shows in how carefully you build. |
 | `domain_readings.Wealth` | You spend from a list and let your savings grow quietly while louder people show off. A big purchase leaves you uneasy for days, even when the money is there. You keep rising on boring progress, one careful choice at a time. |
 | `domain_readings.Family` | You treat family as a household to keep running more than a stage to perform on. You meet what you owe your relatives, look after your elders and help with groceries and paid bills rather than speeches. In your first home that was how love looked, and it is still the way you show yours. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | Growing up, you had a provident parent or grandparent whose carefulness made you feel safe. You learned from them that a plan is a kind of love, and you still trust a careful person over a charming one. |
 | `turn_catalyst` | Careful keeping comes hard to you, and you build it the way you build savings, one deposit at a time. Budget one small thing each month as practice. |
 | `turn_friction` | When you count too closely, you make your generosity wait on a spreadsheet. Loosen one ledger and let someone treat you. |
@@ -41,7 +42,7 @@
 | `domain_climb.Family.recognition` | You show love in your family by keeping things in order, the bills paid and the arrangements made. Care at home looked like provision when you were small, and you trust a relative who plans more readily than one who says warm things. You are the one your family calls when something needs organising, and you rarely say no. |
 | `domain_climb.Family.lived` | Someone in your first home kept the household running on plans and a careful budget, and you watched closely. By your teens you were the child trusted with the money, the keys or the younger ones. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

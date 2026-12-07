@@ -1,6 +1,6 @@
 # 七杀在时支 — The General inside the Hour Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/qisha_hour_branch.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,23 +13,25 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The General inside the Hour Gate |
 | `term_zh` | 七杀在时支 |
 | `gate` | Hour Gate |
 | `slot_zh` | 时支 |
 | `slot_kind` | branch |
-| `domains` | Health · Family · Growth |
+| `domains[0]` | Health |
+| `domains[1]` | Family |
+| `domains[2]` | Growth |
 | `defline` | The General lives inside your Hour Gate. Your later years keep a private discipline that never quite stops. |
 | `reading` | In your Late Chapter you keep up the habits others let slip, the early start and the daily training. Being strong is how you feel safe, and you push on past the point where others would ease off, with rest coming hard to you. The people after you lean on that strength and see less of your softness than they would like. |
 | `teaser` | You carry your discipline into later life and keep reaching for one more campaign. You earn real respect for how well you hold up under strain. |
 | `domain_readings.Health` | Your body answers training gratefully and fast. You get your strength back when you ask for it and stiffen up when pride gets in the way. You keep to a daily walk and a stretch every night, and you take your rest as if it were an order. |
 | `domain_readings.Family` | You build walls around your family, and they feel safe inside them. Your warmth reaches them through the few doors you leave open on purpose, and on those days they feel cherished as well as guarded. |
 | `domain_readings.Growth` | You grow by putting your discipline to work on something new, a craft or a sport or a demanding practice you take up from scratch. Each hard thing you finish leaves you steadier, and your core stays strong because you keep it in use. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | Your people are the ones who trust you in a crisis, family and the people you train among them. They seldom see how much planning sits behind your calm, the early warnings and the plans for the worst. |
 | `turn_catalyst` | Your discipline sits idle, and you have the will for a routine but have built none. Set a daily drill this month, because you grow on routine. |
 | `turn_friction` | When your discipline takes over, you live like a fortress that lets in no weather, and anything spontaneous has to pass inspection first. Leave one day a week unplanned. |
@@ -48,7 +50,7 @@
 | `domain_climb.Growth.lived` | In your Late Chapter you have taken up one demanding discipline after another, a sport or a skill or a trade, and stayed with each longer than people expected. You are steadier for every one of them, with a courage that holds where it once shook. |
 | `domain_climb.Growth.ahead` | Through your Late Chapter you grow by taking on challenges you choose yourself, and each one asks more of you than the last. You count rest as part of the work at last, and you bring more to each challenge for it. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

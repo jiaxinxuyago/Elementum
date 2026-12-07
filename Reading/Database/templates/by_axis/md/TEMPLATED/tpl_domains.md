@@ -1,6 +1,6 @@
 # tpl_domains — THE DOMAINS: gap lines and no-seat domains  ·  TEMPLATED archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/TEMPLATED/tpl_domains.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > Owner-ruled 2026-10-17 (Q4 A, T0-T10 A).
 
@@ -12,9 +12,9 @@
 | **construct** | Station-only (DOM-1, owner 2026-10-17): domain_gaps.<Domain>.<month\|day\|hour> follows the engine lead "No seat in your <Gate> rules <Domain>." · domain_unruled.<Domain> = step 1 for a domain no seat rules · domain_unruled_headline.<Domain> = its tile line. Built into src/content/domains.js by tools/build-domains-content.mjs. |
 | **sources** | ComparativeAnalysis/Handoffs/2026-10-17-domains/03_RULINGS.md |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `domain_gaps.Wealth.month` | Since sixteen you have put work, study and friends at the centre of your days, with money coming in from whatever jobs you take on. |
 | `domain_gaps.Wealth.day` | From your mid-thirties you shape your money around a life of your own, deciding for yourself how far it stretches. |
@@ -72,7 +72,7 @@
 | `domain_note.love.before35` | What you look for in love is already part of you, and it grows clearer with the years. |
 | `domain_note.love.from35` | What you look for in love holds steady through the years. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

@@ -1,8 +1,8 @@
 # `mechanism_yin`  ·  by-variable comparison
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **A read-only view.** This page shows one variable across its archetypes. Each word is edited in the md twin of its archetype (the column "Edit in", or the line under each archetype), then synced with `node tools/sync-md-to-station.mjs` in `Elementum_App`. An edit made on this page is not synced, and the next run writes over it. How to: [templates/README.md](../../README.md).
 >
-> GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.
+> GENERATED comparative pivot of the by_axis station: registry fields only, with __ore and TEMPLATED left out. The words live in by_axis/json and are edited in the md twins of by_axis/md, then synced with node tools/sync-md-to-station.mjs.
 
 <!-- GENERATED:datamap:variable START -->
 ## In the data variable map
@@ -29,6 +29,8 @@ Note: A sparse override of the base line and the two turns, written in 19 of 25 
 
 ### Wood core × Wood — the Core · 木_木
 
+Edit in [`ELEMENT_PAIR/木_木.md`](../../by_axis/md/ELEMENT_PAIR/%E6%9C%A8_%E6%9C%A8.md).
+
 | Field | Value |
 |---|---|
 | `base` | Things gather by kind, the Book of Changes says, and so wood stands with wood. One hedge shares one root system, and every vine raises the cover that shelters the next shoot. There is no reaction here, only more of the same green force. A single vine is weather's toy. A wall of them makes its own shade. |
@@ -37,12 +39,16 @@ Note: A sparse override of the base line and the two turns, written in 19 of 25 
 
 ### Wood core × Fire — the Voice · 木_火
 
+Edit in [`ELEMENT_PAIR/木_火.md`](../../by_axis/md/ELEMENT_PAIR/%E6%9C%A8_%E7%81%AB.md).
+
 | Field | Value |
 |---|---|
 | `base` | Wood is warm by nature, the classics say, and fire sleeps inside it. Strip the dry vine, strike the stem, and the hidden flame comes out. Every bundle of cuttings is a lantern waiting for permission. What grew for years in silence burns in an evening, and the light was in the wood all along. |
 | `friction_turn` | When Fire runs heavy, you burn faster than you grow, lighting each new shoot the moment it appears. You end up using yourself as fuel. Bank the fire and let some growth stand. |
 
 ### Wood core × Earth — the Drive · 木_土
+
+Edit in [`ELEMENT_PAIR/木_土.md`](../../by_axis/md/ELEMENT_PAIR/%E6%9C%A8_%E5%9C%9F.md).
 
 | Field | Value |
 |---|---|
@@ -51,12 +57,16 @@ Note: A sparse override of the base line and the two turns, written in 19 of 25 
 
 ### Wood core × Metal — the Duty · 木_金
 
+Edit in [`ELEMENT_PAIR/木_金.md`](../../by_axis/md/ELEMENT_PAIR/%E6%9C%A8_%E9%87%91.md).
+
 | Field | Value |
 |---|---|
 | `base` | The hard prevails over the soft, and so metal shapes wood. The shears meet the hedge, the pruning knife meets the vine, and wild growth learns the shape it could not find alone. Unpruned, a vine sprawls and fruits little. Under the edge it loses tendrils and gains a harvest. |
 | `friction_turn` | Under too much Metal, cut follows cut until growing itself feels like a fault to you. A vine pruned this hard has little left. Step back from people who find fault just to find fault. |
 
 ### Wood core × Water — the Root · 木_水
+
+Edit in [`ELEMENT_PAIR/木_水.md`](../../by_axis/md/ELEMENT_PAIR/%E6%9C%A8_%E6%B0%B4.md).
 
 | Field | Value |
 |---|---|
@@ -66,11 +76,15 @@ Note: A sparse override of the base line and the two turns, written in 19 of 25 
 
 ### Fire core × Wood — the Root · 火_木
 
+Edit in [`ELEMENT_PAIR/火_木.md`](../../by_axis/md/ELEMENT_PAIR/%E7%81%AB_%E6%9C%A8.md).
+
 | Field | Value |
 |---|---|
 | `base` | Wood is warm by nature and fire sleeps inside it, the classics say, so every flame is fed by what was gathered before it, the dry branches, the stacked seasons and the years of quiet growth surrendered to one bright hour. A flame is only ever as tall as its fuel. The small light borrows everything from what was gathered. |
 
 ### Fire core × Fire — the Core · 火_火
+
+Edit in [`ELEMENT_PAIR/火_火.md`](../../by_axis/md/ELEMENT_PAIR/%E7%81%AB_%E7%81%AB.md).
 
 | Field | Value |
 |---|---|
@@ -79,11 +93,15 @@ Note: A sparse override of the base line and the two turns, written in 19 of 25 
 
 ### Earth core × Wood — the Duty · 土_木
 
+Edit in [`ELEMENT_PAIR/土_木.md`](../../by_axis/md/ELEMENT_PAIR/%E5%9C%9F_%E6%9C%A8.md).
+
 | Field | Value |
 |---|---|
 | `base` | The concentrated prevails over the scattered, and so wood grips earth. Roots thread the field, take hold, and do not ask permission. The ground carries what grows in it, season after season, the way a field carries its crop. It is a weight and a purpose at once. Unrooted ground is only dust waiting for wind. |
 
 ### Earth core × Fire — the Root · 土_火
+
+Edit in [`ELEMENT_PAIR/土_火.md`](../../by_axis/md/ELEMENT_PAIR/%E5%9C%9F_%E7%81%AB.md).
 
 | Field | Value |
 |---|---|
@@ -92,6 +110,8 @@ Note: A sparse override of the base line and the two turns, written in 19 of 25 
 
 ### Earth core × Earth — the Core · 土_土
 
+Edit in [`ELEMENT_PAIR/土_土.md`](../../by_axis/md/ELEMENT_PAIR/%E5%9C%9F_%E5%9C%9F.md).
+
 | Field | Value |
 |---|---|
 | `base` | Thick virtue carries all things, the Book of Changes says of earth: ground laid upon ground, bedrock under soil, the one element whose nature is simply to hold. Nothing reacts here. Ground settles onto ground, and the stillness deepens until whole harvests stand on it without complaint. What everything else moves through, earth remains. |
@@ -99,12 +119,16 @@ Note: A sparse override of the base line and the two turns, written in 19 of 25 
 
 ### Earth core × Metal — the Voice · 土_金
 
+Edit in [`ELEMENT_PAIR/土_金.md`](../../by_axis/md/ELEMENT_PAIR/%E5%9C%9F_%E9%87%91.md).
+
 | Field | Value |
 |---|---|
 | `base` | Metal is born of earth. It gathers under the field's stones, condensed out of long pressure and deep moisture, the ground's patience arriving at a point. The field speaks rarely. When it does, what it says is ore, and every refined thing that leaves the soil carries the field's patience inside it. |
 | `friction_turn` | When Metal runs heavy in you, you keep mining without a pause and strip your own topsoil for output. Leave some ore in the ground. Your silence is part of the deposit. |
 
 ### Metal core × Wood — the Drive · 金_木
+
+Edit in [`ELEMENT_PAIR/金_木.md`](../../by_axis/md/ELEMENT_PAIR/%E9%87%91_%E6%9C%A8.md).
 
 | Field | Value |
 |---|---|
@@ -114,6 +138,8 @@ Note: A sparse override of the base line and the two turns, written in 19 of 25 
 
 ### Metal core × Fire — the Duty · 金_火
 
+Edit in [`ELEMENT_PAIR/金_火.md`](../../by_axis/md/ELEMENT_PAIR/%E9%87%91_%E7%81%AB.md).
+
 | Field | Value |
 |---|---|
 | `base` | The refined prevails over the stubborn, and fire alone commands metal. In the kiln the unbending learns to bend, ore gives up its rock, and the stone takes whatever colour the flame decides. Heat is the one argument metal cannot win, and what survives the fire comes out finer than what went in. |
@@ -121,6 +147,8 @@ Note: A sparse override of the base line and the two turns, written in 19 of 25 
 | `friction_turn` | With Fire running heavy, you stay on the wheel under constant pressure with no time on the bench, and the polishing wears you thin. Step off the wheel long enough to keep a facet. |
 
 ### Metal core × Earth — the Root · 金_土
+
+Edit in [`ELEMENT_PAIR/金_土.md`](../../by_axis/md/ELEMENT_PAIR/%E9%87%91_%E5%9C%9F.md).
 
 | Field | Value |
 |---|---|
@@ -130,6 +158,8 @@ Note: A sparse override of the base line and the two turns, written in 19 of 25 
 
 ### Metal core × Metal — the Core · 金_金
 
+Edit in [`ELEMENT_PAIR/金_金.md`](../../by_axis/md/ELEMENT_PAIR/%E9%87%91_%E9%87%91.md).
+
 | Field | Value |
 |---|---|
 | `base` | Like answers like, the classics say. The same note struck twice rings once, and louder. When metal stands beside metal there is no reaction, only reinforcement, ore of one seam, stones off one wheel. Such sameness is strength and its own hazard. Two stones in one box keep each other bright, or scratch each other dull. |
@@ -137,6 +167,8 @@ Note: A sparse override of the base line and the two turns, written in 19 of 25 
 | `friction_turn` | When Metal runs too strong in you, you shut yourself in with so much certainty that no other view gets past it. Honor the standard, and let one trusted voice through. |
 
 ### Metal core × Water — the Voice · 金_水
+
+Edit in [`ELEMENT_PAIR/金_水.md`](../../by_axis/md/ELEMENT_PAIR/%E9%87%91_%E6%B0%B4.md).
 
 | Field | Value |
 |---|---|
@@ -146,6 +178,8 @@ Note: A sparse override of the base line and the two turns, written in 19 of 25 
 
 ### Water core × Earth — the Duty · 水_土
 
+Edit in [`ELEMENT_PAIR/水_土.md`](../../by_axis/md/ELEMENT_PAIR/%E6%B0%B4_%E5%9C%9F.md).
+
 | Field | Value |
 |---|---|
 | `base` | The solid prevails over the flowing, and so earth contains water: banks make the stream, walls make the well, and rain without a vessel is only weather. Contained, rain becomes current, direction, force. The old texts do not call the banks a prison. They call them the reason the stream arrives. |
@@ -154,6 +188,8 @@ Note: A sparse override of the base line and the two turns, written in 19 of 25 
 
 ### Water core × Metal — the Root · 水_金
 
+Edit in [`ELEMENT_PAIR/水_金.md`](../../by_axis/md/ELEMENT_PAIR/%E6%B0%B4_%E9%87%91.md).
+
 | Field | Value |
 |---|---|
 | `base` | Water is metal's child, the old reckoning says: dew beads on cold iron, molten metal runs like a river, and the exact hard thing releases the flowing one. So clarity feeds depth. What the whetted edge concentrates, the rain inherits, sharpness dissolved into drops and carried further than any blade could reach. |
@@ -161,6 +197,8 @@ Note: A sparse override of the base line and the two turns, written in 19 of 25 
 | `friction_turn` | When this runs too strong, your care turns rigid. You keep refining a feeling and it stays unsaid. Let something out while it is rough. People only know what you feel once you share it. |
 
 ### Water core × Water — the Core · 水_水
+
+Edit in [`ELEMENT_PAIR/水_水.md`](../../by_axis/md/ELEMENT_PAIR/%E6%B0%B4_%E6%B0%B4.md).
 
 | Field | Value |
 |---|---|

@@ -1,6 +1,6 @@
 # 比肩 — The Twin  ·  GOD archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/GOD/bijian.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > Vocabulary locks (REA_02 law), not generation targets; face_teaser awaits the R5 ruling.
 
@@ -12,26 +12,36 @@
 | **construct** | V-CLASS LOCKS (refreshed 2026-09-21): persona_name + definition_line (REA_02 §2; comma-joined, dashless, owner D8 2026-09-20) · keyword / charge / pole nouns (REA_02 §4, 2026-07-16) · domains ×3 (owner 2026-08-19; the Sage's third word Mother → Nurture 2026-09-20) · adj_catalyst / adj_friction = god-grain fallback tables, superseded by ELEMENT_GOD.adj_chips (dead at runtime; 七杀 Domineering → Bossy 2026-09-21) · face_kw / face_teaser = unrendered since the faces merge 2026-08-19, sign-free 2026-09-21, R5 scope open · family_brief / family_clause / family_element = energy-manual glue. Prompts: REA_17 §3.5. · ruling_domains ×3 in the canonical taxonomy ×8 (owner 2026-10-15: fixed per god from the locked seat corpus, the three domains its seven seats declare most; the vocabulary THE EDGE rows and the Seeker readings share; `domains` keeps the god-flavored nouns for the WHO RUNS IT layer pending the owner's ruling on its readings) |
 | **sources** | REA_02 §2/§4/§4b locks · src/content/tgNames.js · src/components/journey/journeyData.js · src/content/reading/facesContent.js · src/content/archetypeSource.js (TG_CARD_DATA) |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `persona_name` | The Twin |
-| `domains` | Peers · Independence · Self-reliance |
+| `domains[0]` | Peers |
+| `domains[1]` | Independence |
+| `domains[2]` | Self-reliance |
 | `definition_line` | Same nature, same register, the standard you hold yourself to |
 | `keyword` | Independence |
 | `charge` | steady |
 | `pole_catalyst` | Self-trust |
 | `pole_friction` | Isolation |
-| `adj_catalyst` | Self-reliant · Steady · Unshakeable |
-| `adj_friction` | Walled-off · Solitary · Immovable |
-| `face_kw` | Independent · Resolute · Self-made |
+| `adj_catalyst[0]` | Self-reliant |
+| `adj_catalyst[1]` | Steady |
+| `adj_catalyst[2]` | Unshakeable |
+| `adj_friction[0]` | Walled-off |
+| `adj_friction[1]` | Solitary |
+| `adj_friction[2]` | Immovable |
+| `face_kw[0]` | Independent |
+| `face_kw[1]` | Resolute |
+| `face_kw[2]` | Self-made |
 | `face_teaser` | You trust your own counsel first. Self-reliance is a strength, and now and then a wall others can’t get past. You begin without waiting for permission and finish without needing rescue. The art is knowing the moment standing alone costs more than it’s worth. |
 | `family_brief` | you |
 | `family_clause` | the self the other four energies turn around |
 | `family_element.appetite` | identity, autonomy, and the standard you hold yourself to |
 | `family_element.notAlone` | not pride alone, but the self the other four energies turn around |
-| `ruling_domains` | Family · Growth · Social |
+| `ruling_domains[0]` | Family |
+| `ruling_domains[1]` | Growth |
+| `ruling_domains[2]` | Social |
 | `decade_lines.Family.helping.lived` | At home you were level with your relatives, an equal whose voice counted as much as anyone's. Standing on your own feet, you let nobody in the family speak over you. |
 | `decade_lines.Family.helping.ahead` | You share the effort with your family, and each person carries a fair part of the load. As a matter of course, you pull your weight and meet every relative as one equal meets another. |
 | `decade_lines.Family.heavy.lived` | You held yourself apart at home, declining help and keeping your plans to yourself. Except with the relatives who matched you, you kept a distance that stayed quiet rather than cold. |
@@ -45,7 +55,7 @@
 | `decade_lines.Social.heavy.lived` | You held yourself apart from most groups, sure that few people matched your standard. Letting your circle shrink, you stood on your own and found yourself good company. |
 | `decade_lines.Social.heavy.ahead` | You find little company that truly matches you, and crowded groups wear you out quickly. Instead you lean on your own strength and prize a quiet evening over a full calendar. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 *TG corpus — the K2 generation source (kept per REA_03 §2.4)*
 

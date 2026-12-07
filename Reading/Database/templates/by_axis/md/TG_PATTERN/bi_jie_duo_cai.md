@@ -1,6 +1,6 @@
 # 比劫夺财 — The peers contest the purse  ·  TG_PATTERN archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/TG_PATTERN/bi_jie_duo_cai.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > Authored ×9 to the 2026-08-19 directives; §2c rows locked; the axis lock in REA_02 §5g is still marked PROPOSED.
 
@@ -13,23 +13,23 @@
 | **status** | TG_PATTERN axis (owner 2026-08-19): triggered when both god sides sit among the chart's resolved positions; FUSED tier when they share a pillar; priority = canon order; one per seat |
 | **sources** | src/content/tgPatterns.js (TG_PATTERNS — classical pattern canon) |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `name_zh` | 比劫夺财 |
 | `name_en` | The peers contest the purse |
-| `trigger_gods[0].0` | 比肩 |
-| `trigger_gods[0].1` | 劫财 |
-| `trigger_gods[1].0` | 正财 |
-| `trigger_gods[1].1` | 偏财 |
-| `target_domains` | Wealth |
+| `trigger_gods[0][0]` | 比肩 |
+| `trigger_gods[0][1]` | 劫财 |
+| `trigger_gods[1][0]` | 正财 |
+| `trigger_gods[1][1]` | 偏财 |
+| `target_domains[0]` | Wealth |
 | `line` | Your money and the people beside you are tied together in your chart, so other people often claim a share. Keep money plainly in your own name. Partnerships loosen it, lending blurs it, and generosity deserves its own budget line. |
 | `reading` | Your money attracts company. Friends bring ventures, family bring needs, partners bring opinions, and you lose some wherever it is unclear who owns what. These same people would carry you through hard stretches when no bank would. So put every shared asset in writing, decide once a year how much you will give away, and keep one account that only you know about. |
 | `fused_line` | Your people and your money are so closely tied that you rarely own anything that is only yours. |
 | `domain_lines.Wealth` | You lose money most easily where you share it with friends and family, and you also find your safety net among those same people. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

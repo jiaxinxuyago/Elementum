@@ -1,8 +1,8 @@
 # `door_note`  ·  by-variable comparison
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **A read-only view.** This page shows one variable across its archetypes. Each word is edited in the md twin of its archetype (the column "Edit in", or the line under each archetype), then synced with `node tools/sync-md-to-station.mjs` in `Elementum_App`. An edit made on this page is not synced, and the next run writes over it. How to: [templates/README.md](../../README.md).
 >
-> GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.
+> GENERATED comparative pivot of the by_axis station: registry fields only, with __ore and TEMPLATED left out. The words live in by_axis/json and are edited in the md twins of by_axis/md, then synced with node tools/sync-md-to-station.mjs.
 
 <!-- GENERATED:datamap:variable START -->
 ## In the data variable map
@@ -21,6 +21,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The Oak · 甲
 
+Edit in [`STEM/jia.md`](../../by_axis/md/STEM/jia.md).
+
 | Field | Value |
 |---|---|
 | `body` | Wood |
@@ -30,6 +32,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | `order` | Metal |
 
 ### The Vine · 乙
+
+Edit in [`STEM/yi.md`](../../by_axis/md/STEM/yi.md).
 
 | Field | Value |
 |---|---|
@@ -41,6 +45,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The Sun · 丙
 
+Edit in [`STEM/bing.md`](../../by_axis/md/STEM/bing.md).
+
 | Field | Value |
 |---|---|
 | `body` | Fire |
@@ -50,6 +56,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | `order` | Water |
 
 ### The Candle · 丁
+
+Edit in [`STEM/ding.md`](../../by_axis/md/STEM/ding.md).
 
 | Field | Value |
 |---|---|
@@ -61,6 +69,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The Mountain · 戊
 
+Edit in [`STEM/wu.md`](../../by_axis/md/STEM/wu.md).
+
 | Field | Value |
 |---|---|
 | `body` | Earth |
@@ -70,6 +80,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | `order` | Wood |
 
 ### The Field · 己
+
+Edit in [`STEM/ji.md`](../../by_axis/md/STEM/ji.md).
 
 | Field | Value |
 |---|---|
@@ -81,6 +93,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The Blade · 庚
 
+Edit in [`STEM/geng.md`](../../by_axis/md/STEM/geng.md).
+
 | Field | Value |
 |---|---|
 | `body` | Metal |
@@ -90,6 +104,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | `order` | Fire |
 
 ### The Jewel · 辛
+
+Edit in [`STEM/xin.md`](../../by_axis/md/STEM/xin.md).
 
 | Field | Value |
 |---|---|
@@ -101,6 +117,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The Ocean · 壬
 
+Edit in [`STEM/ren.md`](../../by_axis/md/STEM/ren.md).
+
 | Field | Value |
 |---|---|
 | `body` | Water |
@@ -110,6 +128,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | `order` | Earth |
 
 ### The Rain · 癸
+
+Edit in [`STEM/gui.md`](../../by_axis/md/STEM/gui.md).
 
 | Field | Value |
 |---|---|

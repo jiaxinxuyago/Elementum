@@ -1,6 +1,6 @@
 # 癸_balanced  ·  STEM_BAND archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/STEM_BAND/gui_balanced.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×30 (owner 2026-08-14); 辛 concentrated and 乙 open re-cut under D7 (2026-09-20), 壬 concentrated O5 (2026-09-21).
 
@@ -12,13 +12,13 @@
 | **status** | yourNature v2 (BRIDGE structure: myth received → band portrait → person landing; 50–75w) + self_card core-element band mirror — band grain only; resolver falls band → STEM baseline · self_card HIBERNATING in __ore.retired_2026-10-17_band_card (owner 2026-10-17) |
 | **sources** | Elementum_App/src/content/stemVariants.js (STEM_VARIANTS band keys) |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `yourNature_desc` | You fall like rain in its right season, soaking in where it is needed. You have about as much Water as your days require, so you take in what a friend feels and let most of it drain off by evening. It means you know someone is upset from one text and still sleep well after the call. Your gentleness does real work for people, and the catch is that they forget it takes effort. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

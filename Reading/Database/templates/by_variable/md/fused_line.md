@@ -1,8 +1,8 @@
 # `fused_line`  ·  by-variable comparison
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **A read-only view.** This page shows one variable across its archetypes. Each word is edited in the md twin of its archetype (the column "Edit in", or the line under each archetype), then synced with `node tools/sync-md-to-station.mjs` in `Elementum_App`. An edit made on this page is not synced, and the next run writes over it. How to: [templates/README.md](../../README.md).
 >
-> GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.
+> GENERATED comparative pivot of the by_axis station: registry fields only, with __ore and TEMPLATED left out. The words live in by_axis/json and are edited in the md twins of by_axis/md, then synced with node tools/sync-md-to-station.mjs.
 
 <!-- GENERATED:datamap:variable START -->
 ## In the data variable map
@@ -23,14 +23,14 @@ Fields that draw `TG_PATTERN.fused_line`, each as `[UI Field] - [Var] - [AXIS] �
 
 ## TG_PATTERN (×9)
 
-| Archetype | Key | Value |
-|---|---|---|
-| **The Artisan checks the General** | 食神制杀 | You keep your ease right beside your pressure and hold firm against every strain that reaches you. |
-| **The Virtuoso harnessed by the Sage** | 伤官配印 | Your talent and your training sit so close together that you rarely have to choose between them. |
-| **The Alchemist starves the Artisan** | 枭神夺食 | Your thinking and your making pull against each other, and the thinking wins most of their arguments. |
-| **The Virtuoso confronts the Magistrate** | 伤官见官 | You keep your voice and your role tied together, which makes the position you hold your first argument. |
-| **Pressure feeds the Sage** | 杀印相生 | You learn from pressure and rarely meet a strain without taking something from it. |
-| **The peers contest the purse** | 比劫夺财 | Your people and your money are so closely tied that you rarely own anything that is only yours. |
-| **The maker’s economy** | 食伤生财 | You also put a fair price on your craft without fuss, rarely making something you enjoy for nothing. |
-| **Wealth underwrites rank** | 财官相生 | You keep money and rank working together, and each gain you make argues quietly for your next step up. |
-| **Rank shelters the scholar** | 官印相生 | You grow in rank and in learning together, gaining little of one without the other. |
+| Archetype | Key | Value | Edit in |
+|---|---|---|---|
+| **The Artisan checks the General** | 食神制杀 | You keep your ease right beside your pressure and hold firm against every strain that reaches you. | [`TG_PATTERN/shishen_zhi_sha.md`](../../by_axis/md/TG_PATTERN/shishen_zhi_sha.md) |
+| **The Virtuoso harnessed by the Sage** | 伤官配印 | Your talent and your training sit so close together that you rarely have to choose between them. | [`TG_PATTERN/shang_guan_pei_yin.md`](../../by_axis/md/TG_PATTERN/shang_guan_pei_yin.md) |
+| **The Alchemist starves the Artisan** | 枭神夺食 | Your thinking and your making pull against each other, and the thinking wins most of their arguments. | [`TG_PATTERN/xiao_shen_duo_shi.md`](../../by_axis/md/TG_PATTERN/xiao_shen_duo_shi.md) |
+| **The Virtuoso confronts the Magistrate** | 伤官见官 | You keep your voice and your role tied together, which makes the position you hold your first argument. | [`TG_PATTERN/shang_guan_jian_guan.md`](../../by_axis/md/TG_PATTERN/shang_guan_jian_guan.md) |
+| **Pressure feeds the Sage** | 杀印相生 | You learn from pressure and rarely meet a strain without taking something from it. | [`TG_PATTERN/sha_yin_xiang_sheng.md`](../../by_axis/md/TG_PATTERN/sha_yin_xiang_sheng.md) |
+| **The peers contest the purse** | 比劫夺财 | Your people and your money are so closely tied that you rarely own anything that is only yours. | [`TG_PATTERN/bi_jie_duo_cai.md`](../../by_axis/md/TG_PATTERN/bi_jie_duo_cai.md) |
+| **The maker’s economy** | 食伤生财 | You also put a fair price on your craft without fuss, rarely making something you enjoy for nothing. | [`TG_PATTERN/shi_shang_sheng_cai.md`](../../by_axis/md/TG_PATTERN/shi_shang_sheng_cai.md) |
+| **Wealth underwrites rank** | 财官相生 | You keep money and rank working together, and each gain you make argues quietly for your next step up. | [`TG_PATTERN/cai_guan_xiang_sheng.md`](../../by_axis/md/TG_PATTERN/cai_guan_xiang_sheng.md) |
+| **Rank shelters the scholar** | 官印相生 | You grow in rank and in learning together, gaining little of one without the other. | [`TG_PATTERN/guan_yin_xiang_sheng.md`](../../by_axis/md/TG_PATTERN/guan_yin_xiang_sheng.md) |

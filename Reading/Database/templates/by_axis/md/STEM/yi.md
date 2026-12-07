@@ -1,6 +1,6 @@
 # 乙 — The Vine  ·  STEM archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/STEM/yi.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED / LIVE corpus ×10 (per-field status in REA_16 §2c). dm_claims and dm_mechanism remain candidates until their construct is ruled.
 
@@ -13,16 +13,19 @@
 | **status** | manifesto + inscription: axis LOCKED STEM ×10 (identity-seal, owner 2026-08-03) — invariant under band/pattern; band nuance = yourNature_desc (R4) · gifts/shadows: DOOR-TAGGED ×7 (owner 2026-09-15, REA_02 §5h; the ten-stem remap, audited) · gifts/shadows/door_note HIBERNATING in __ore.retired_2026-10-17_diagnosis (owner 2026-10-17, P4 v4 diagnosis) |
 | **sources** | Elementum_App/src/content/archetypeSource.js · src/content/reading/readingContent.js (DM_READING) · buildIdentity |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `archetype_name` | The Vine |
 | `manifesto` | Supple, persistent, resourceful · You are the Wood that gets there anyway. |
 | `inscription` | You find a way around what stops other people, and they call it luck. |
-| `stem_keywords` | Adaptable · Persistent · Resourceful |
+| `stem_keywords[0]` | Adaptable |
+| `stem_keywords[1]` | Persistent |
+| `stem_keywords[2]` | Resourceful |
 | `pinyin_display` | YǏ · YIN WOOD |
-| `dm_claims` | You bend where others break, and arrive intact. · You find the one opening in a wall and grow through it. |
+| `dm_claims[0]` | You bend where others break, and arrive intact. |
+| `dm_claims[1]` | You find the one opening in a wall and grow through it. |
 | `dm_mechanism` | Yin Wood that wins by yielding, resilience dressed as softness. |
 | `gifts[0].phrase` | Starts over easily |
 | `gifts[0].dim` | setbacks |
@@ -115,8 +118,8 @@
 | `door_note.order` | Metal |
 | `yourNature_desc` | You get where you were going, one way or another, and you make it look easy enough that people miss how hard it was. Your route changes all the time and your goal stays put. People read your flexibility as softness, and you stopped correcting them a long time ago because it helps you. |
 | `dm_overview` | The Vine is Yin Wood, the green that came second and learned from it. It is the grass and the climbing plant, life that cannot force a door and so finds every window. Late spring is its season, when growth stops charging and starts weaving. On an old stone wall it looks delicate all day, and by year's end the stones have quietly moved. |
-| `who` | *(unauthored)* |
-| `energy_faces` | *(unauthored)* |
+| `who` · read-only | (no words yet) |
+| `energy_faces` · read-only | (no words yet) |
 | `ladder.element_line` | Yin Wood, the green that climbs and finds a way. |
 | `ladder.recognition` | You get where you're going, one way or another. |
 | `ladder.as_line` | As a Vine, you are that patient reach in a person. |
@@ -124,7 +127,7 @@
 | `ladder.contrast` | People read you as easygoing. Inside, you are working three routes at once. |
 | `ladder.self_nature` | Wood is your own element: the green that climbs. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 *legacy corpus carried as mining material (fates pending rulings incl. §7 #4 / provisional R4)*
 

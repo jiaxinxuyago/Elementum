@@ -1,6 +1,6 @@
 # 伤官在月支 — The Virtuoso inside the Month Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/shangguan_month_branch.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,22 +13,23 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The Virtuoso inside the Month Gate |
 | `term_zh` | 伤官在月支 |
 | `gate` | Month Gate |
 | `slot_zh` | 月支 |
 | `slot_kind` | branch |
-| `domains` | Career · Mind |
+| `domains[0]` | Career |
+| `domains[1]` | Mind |
 | `defline` | The Virtuoso holds your strongest seat, inside your Month Gate. Your working years run on seeing how everything could be better. |
 | `reading` | Good enough has never felt finished to you, and at work or in class you hold every plan and process to the version it could be. You keep at it long after others have moved on, and you miss deadlines that a rougher version would have met. Managers find you tiring and colleagues find you useful, a double name you are proud of. |
 | `teaser` | In work and study you cannot leave a flaw alone, and you earn best where people want your notes. |
 | `domain_readings.Career` | Whatever your title or course, you work as an improver. Revision is the whole job in editing, design, strategy or reform. You aim your critique at systems more easily than at people, and the systems are the ones that thank you. |
 | `domain_readings.Mind` | You file the world under drafts, with every part of it improvable and none of it finished, your own opinions included. It wears you out and it is a gift. You start more revisions than you finish, and the ones you carry all the way through are the ones that make your name. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | You see every colleague and classmate as improvable. The ones who welcome your notes become allies for life, while the rest need your silence more than your insight. Learning to tell them apart through your working years is your whole social curriculum. |
 | `turn_catalyst` | You see improvements and keep them to yourself until they compost into frustration. Make one fix public this month, however small. |
 | `turn_friction` | If your red pen stays uncapped, you mark up every page and enjoy none of them. Read one thing this week purely for pleasure. |
@@ -43,7 +44,7 @@
 | `domain_climb.Mind.lived` | Your mind has gone looking for faults since your late teens, in what you were taught and in what you believed yourself. You have changed big views only after arguing yourself into the new one, which leaves you with beliefs that survived your own questions. |
 | `domain_climb.Mind.lived_past` | From sixteen to your mid-thirties your mind went looking for faults, in what you were taught and in what you believed yourself. You changed big views only after arguing yourself into the new one, which left you with beliefs that had survived your own questions. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

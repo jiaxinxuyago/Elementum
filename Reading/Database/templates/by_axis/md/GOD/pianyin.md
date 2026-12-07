@@ -1,6 +1,6 @@
 # 偏印 — The Alchemist  ·  GOD archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/GOD/pianyin.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > Vocabulary locks (REA_02 law), not generation targets; face_teaser awaits the R5 ruling.
 
@@ -12,26 +12,36 @@
 | **construct** | V-CLASS LOCKS (refreshed 2026-09-21): persona_name + definition_line (REA_02 §2; comma-joined, dashless, owner D8 2026-09-20) · keyword / charge / pole nouns (REA_02 §4, 2026-07-16) · domains ×3 (owner 2026-08-19; the Sage's third word Mother → Nurture 2026-09-20) · adj_catalyst / adj_friction = god-grain fallback tables, superseded by ELEMENT_GOD.adj_chips (dead at runtime; 七杀 Domineering → Bossy 2026-09-21) · face_kw / face_teaser = unrendered since the faces merge 2026-08-19, sign-free 2026-09-21, R5 scope open · family_brief / family_clause / family_element = energy-manual glue. Prompts: REA_17 §3.5. · ruling_domains ×3 in the canonical taxonomy ×8 (owner 2026-10-15: fixed per god from the locked seat corpus, the three domains its seven seats declare most; the vocabulary THE EDGE rows and the Seeker readings share; `domains` keeps the god-flavored nouns for the WHO RUNS IT layer pending the owner's ruling on its readings) |
 | **sources** | REA_02 §2/§4/§4b locks · src/content/tgNames.js · src/components/journey/journeyData.js · src/content/reading/facesContent.js · src/content/archetypeSource.js (TG_CARD_DATA) |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `persona_name` | The Alchemist |
-| `domains` | Learning · Intuition · Solitude |
+| `domains[0]` | Learning |
+| `domains[1]` | Intuition |
+| `domains[2]` | Solitude |
 | `definition_line` | Unconventional nourishment, the insight that transmutes |
 | `keyword` | Insight |
 | `charge` | fierce |
 | `pole_catalyst` | Vision |
 | `pole_friction` | Distance |
-| `adj_catalyst` | Intuitive · Penetrating · Inventive |
-| `adj_friction` | Aloof · Overthinking · Shut-off |
-| `face_kw` | Intuitive · Unorthodox · Transmuting |
+| `adj_catalyst[0]` | Intuitive |
+| `adj_catalyst[1]` | Penetrating |
+| `adj_catalyst[2]` | Inventive |
+| `adj_friction[0]` | Aloof |
+| `adj_friction[1]` | Overthinking |
+| `adj_friction[2]` | Shut-off |
+| `face_kw[0]` | Intuitive |
+| `face_kw[1]` | Unorthodox |
+| `face_kw[2]` | Transmuting |
 | `face_teaser` | You feed on the strange and the oblique. Understanding tends to arrive sideways, rarely on cue. You turn raw, unpromising material into sense the way few others can. Original and self-sufficient, you think best alone. Just don’t let the wondering become a place you never leave. |
 | `family_brief` | your support & nourishment |
 | `family_clause` | the ground you’re built on |
 | `family_element.appetite` | insight, the oblique, and understanding that transmutes |
 | `family_element.notAlone` | not comfort alone, but everything that feeds and restores you |
-| `ruling_domains` | Mind · Growth · Career |
+| `ruling_domains[0]` | Mind |
+| `ruling_domains[1]` | Growth |
+| `ruling_domains[2]` | Career |
 | `decade_lines.Career.heavy.lived` | You were pulled away from steady work by study and odd side paths. Much of what you learned did not pay at the time, while the one skill people kept asking for earned your keep. |
 | `decade_lines.Career.heavy.ahead` | You wander between private study and side projects, and steady output is hard to keep up. Each time a side path stalls, you return to the one method people pay you for. |
 | `decade_lines.Career.helping.lived` | You were suited to unusual subjects and jobs, the kind that need odd knowledge and long hours alone. Good at something few others understood, you earned respect before it earned you anything else. |
@@ -45,7 +55,7 @@
 | `decade_lines.Growth.helping.lived` | You learned most on unconventional paths, from a strange course, a self-taught skill or an expert nobody else had heard of. Developing in your own direction, you turned the difference into your strength. |
 | `decade_lines.Growth.helping.ahead` | You see your private study pay off, as the things you taught yourself start to count. In directions nobody planned for you, you grow toward work only you could do. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 *TG corpus — the K2 generation source (kept per REA_03 §2.4)*
 

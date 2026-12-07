@@ -1,6 +1,6 @@
 # 枭神夺食 — The Alchemist starves the Artisan  ·  TG_PATTERN archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/TG_PATTERN/xiao_shen_duo_shi.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > Authored ×9 to the 2026-08-19 directives; §2c rows locked; the axis lock in REA_02 §5g is still marked PROPOSED.
 
@@ -13,15 +13,17 @@
 | **status** | TG_PATTERN axis (owner 2026-08-19): triggered when both god sides sit among the chart's resolved positions; FUSED tier when they share a pillar; priority = canon order; one per seat |
 | **sources** | src/content/tgPatterns.js (TG_PATTERNS — classical pattern canon) |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `name_zh` | 枭神夺食 |
 | `name_en` | The Alchemist starves the Artisan |
-| `trigger_gods[0].0` | 偏印 |
-| `trigger_gods[1].0` | 食神 |
-| `target_domains` | Mind · Career · Health |
+| `trigger_gods[0][0]` | 偏印 |
+| `trigger_gods[1][0]` | 食神 |
+| `target_domains[0]` | Mind |
+| `target_domains[1]` | Career |
+| `target_domains[2]` | Health |
 | `line` | Your chart pairs heavy thinking with easy making, and they compete. Too much theory starves your ease. When your output stalls, finish one thing with your hands and make fewer perfect plans. |
 | `reading` | Your analysis gets in the way of your output. You polish projects in private until the moment has passed, and your drawer of nearly finished things grows. Fix this with structure. Take deadlines you did not set, work with collaborators who ship, and keep one craft you do with your hands. In seasons of heavy thinking, watch your sleep and appetite first. |
 | `fused_line` | Your thinking and your making pull against each other, and the thinking wins most of their arguments. |
@@ -29,7 +31,7 @@
 | `domain_lines.Career` | You also polish your work in private until the moment to show it has passed, and you lose more chances by not finishing than by failing. |
 | `domain_lines.Health` | You also forget to eat and sleep properly in your heaviest thinking seasons, with your body telling you before your mind admits it. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

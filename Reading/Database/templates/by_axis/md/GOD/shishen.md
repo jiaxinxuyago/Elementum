@@ -1,6 +1,6 @@
 # 食神 — The Artisan  ·  GOD archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/GOD/shishen.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > Vocabulary locks (REA_02 law), not generation targets; face_teaser awaits the R5 ruling.
 
@@ -12,26 +12,36 @@
 | **construct** | V-CLASS LOCKS (refreshed 2026-09-21): persona_name + definition_line (REA_02 §2; comma-joined, dashless, owner D8 2026-09-20) · keyword / charge / pole nouns (REA_02 §4, 2026-07-16) · domains ×3 (owner 2026-08-19; the Sage's third word Mother → Nurture 2026-09-20) · adj_catalyst / adj_friction = god-grain fallback tables, superseded by ELEMENT_GOD.adj_chips (dead at runtime; 七杀 Domineering → Bossy 2026-09-21) · face_kw / face_teaser = unrendered since the faces merge 2026-08-19, sign-free 2026-09-21, R5 scope open · family_brief / family_clause / family_element = energy-manual glue. Prompts: REA_17 §3.5. · ruling_domains ×3 in the canonical taxonomy ×8 (owner 2026-10-15: fixed per god from the locked seat corpus, the three domains its seven seats declare most; the vocabulary THE EDGE rows and the Seeker readings share; `domains` keeps the god-flavored nouns for the WHO RUNS IT layer pending the owner's ruling on its readings) |
 | **sources** | REA_02 §2/§4/§4b locks · src/content/tgNames.js · src/components/journey/journeyData.js · src/content/reading/facesContent.js · src/content/archetypeSource.js (TG_CARD_DATA) |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `persona_name` | The Artisan |
-| `domains` | Expression · Enjoyment · Children |
+| `domains[0]` | Expression |
+| `domains[1]` | Enjoyment |
+| `domains[2]` | Children |
 | `definition_line` | Output that flows from you, giving that feels like being |
 | `keyword` | Flow |
 | `charge` | gentle |
 | `pole_catalyst` | Grace |
 | `pole_friction` | Coasting |
-| `adj_catalyst` | Effortless · Warm · Generous |
-| `adj_friction` | Coasting · Indulgent · Unchallenged |
-| `face_kw` | Fluent · Generous · Easeful |
+| `adj_catalyst[0]` | Effortless |
+| `adj_catalyst[1]` | Warm |
+| `adj_catalyst[2]` | Generous |
+| `adj_friction[0]` | Coasting |
+| `adj_friction[1]` | Indulgent |
+| `adj_friction[2]` | Unchallenged |
+| `face_kw[0]` | Fluent |
+| `face_kw[1]` | Generous |
+| `face_kw[2]` | Easeful |
 | `face_teaser` | Ideas come easily and you give them away gladly. Creation, for you, is play before it is ever work. You make gatherings lighter and tables fuller without seeming to try. The one caution is drift. When everything flows, it’s easy to coast past your best. |
 | `family_brief` | your output & expression |
 | `family_clause` | how you meet and remake the world |
 | `family_element.appetite` | making, voice, and the urge to put something into the world |
 | `family_element.notAlone` | not talent alone, but everything you shape and send outward |
-| `ruling_domains` | Health · Family · Career |
+| `ruling_domains[0]` | Health |
+| `ruling_domains[1]` | Family |
+| `ruling_domains[2]` | Career |
 | `decade_lines.Health.helping.ahead` | You ease into your body, with a better appetite, deeper sleep and more pleasure in ordinary days. Slowly and without guilt, you enjoy your health the way you enjoy a good meal. |
 | `decade_lines.Health.helping.lived` | You had a good appetite and slept soundly, and ordinary pleasures kept you healthy. Eating well and moving without strain, you felt at home in your own body. |
 | `decade_lines.Health.heavy.lived` | You gave in to rich food, late nights and easy evenings, and your energy dropped as the habits grew. With a plain daily routine, you came back and felt the difference within weeks. |
@@ -45,7 +55,7 @@
 | `decade_lines.Career.heavy.lived` | You lost your drive to comfort, and easy work held you longer than it served you. Well liked and under-stretched, you kept your hand in with a skill you practised for pleasure. |
 | `decade_lines.Career.heavy.ahead` | You grow less ambitious, and the easy option keeps getting its way in your work. Through the worth of what you make, you keep your footing and finish the pieces people are waiting to enjoy. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 *TG corpus — the K2 generation source (kept per REA_03 §2.4)*
 

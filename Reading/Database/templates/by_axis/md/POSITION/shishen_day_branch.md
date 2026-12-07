@@ -1,6 +1,6 @@
 # 食神在日支 — The Artisan inside the Day Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/shishen_day_branch.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,23 +13,25 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The Artisan inside the Day Gate |
 | `term_zh` | 食神在日支 |
 | `gate` | Day Gate |
 | `slot_zh` | 日支 |
 | `slot_kind` | branch |
-| `domains` | Love · Family · Health |
+| `domains[0]` | Love |
+| `domains[1]` | Family |
+| `domains[2]` | Health |
 | `defline` | The Artisan lives inside your Day Gate, the seat of your partner. Your private life is built around comfort shared at home. |
 | `reading` | In your Home Chapter you are happiest when rest and easy company are part of every day, and you are drawn to a partner who enjoys them with you. Ease makes you feel safe, which is why you look after the people close to you through meals and small favours more than through words. You give so much to the people around you that your own rest comes last. |
 | `teaser` | You make a warm table the centre of your private life, and anyone gentle who shares it with you feeds you in more ways than one. |
 | `domain_readings.Love` | In love you show care through small daily comforts, the meal kept warm and the evening cleared, wanting warmth given back without anyone keeping score. You wear yourself out on anyone who treats your care like a service they are owed. |
 | `domain_readings.Family` | You turn wherever you live into the family’s meeting point, the place where relatives and stray friends gather and the one they remember. You build that comfort on purpose, and it holds your people together through busy years. You keep your table warm enough to outlast any argument held around it. |
 | `domain_readings.Health` | Your health follows how loved you feel in plain, everyday ways, and it dips in a tense season with someone close. You recover through ease, a slow evening or an unhurried weekend more than any workout. Your daily routines carry more of your wellbeing than your calendar shows, and you feel it when a busy month pushes them aside. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | You warm to a partner who makes ordinary days a pleasure and accepts your care without auditing it. You enjoy the hosting most when it is shared, and you want a second pair of hands in any home you keep. |
 | `turn_catalyst` | When your hearth burns low, you keep giving care on schedule with little warmth behind it. Let someone cook for you this week, since receiving is hosting too. |
 | `turn_friction` | You heap on ease once comfort takes over, until home feels cosy but not quite alive. Take on one hard thing this month with the people around you. |
@@ -51,7 +53,7 @@
 | `domain_climb.Health.ahead` | From your mid-thirties you build your health around your own table, with food you make and evenings left unplanned. Your body shows how much you enjoy the fullest of these years. |
 | `domain_climb.Health.lived_past` | Between your mid-thirties and your late forties you made home cooking the habit you returned to whenever a week got busy. You leaned on that habit to stay well more than on any plan or programme. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

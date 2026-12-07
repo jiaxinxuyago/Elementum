@@ -1,6 +1,6 @@
 # tpl_cycle_line  ·  TEMPLATED archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/TEMPLATED/tpl_cycle_line.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > Slot-filled at runtime from derived values only (REA_03 §10 rule 3).
 
@@ -13,9 +13,9 @@
 | **budget** | law verb + image line ≤8w · ×10 |
 | **sources** | REA_03 §5 (patterns) |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `pattern` | {ElA} {feeds\|tames} {ElB} — {image line} |
 | `law_verbs.feeds` | feeds |
@@ -30,16 +30,16 @@
 | `tames.water` | fire |
 | `tames.fire` | metal |
 | `tames.metal` | wood |
-| `image_lines.wood>fire` | dry branches make the flame |
-| `image_lines.fire>earth` | ash becomes soil |
-| `image_lines.earth>metal` | ore grows in the mountain |
-| `image_lines.metal>water` | dew beads on the cold blade |
-| `image_lines.water>wood` | rain raises the forest |
-| `image_lines.wood>earth` | roots hold the hillside |
-| `image_lines.earth>water` | banks give the river its path |
-| `image_lines.water>fire` | rain ends the blaze |
-| `image_lines.fire>metal` | the forge softens the blade |
-| `image_lines.metal>wood` | the knife prunes the branch |
+| `image_lines["wood>fire"]` | dry branches make the flame |
+| `image_lines["fire>earth"]` | ash becomes soil |
+| `image_lines["earth>metal"]` | ore grows in the mountain |
+| `image_lines["metal>water"]` | dew beads on the cold blade |
+| `image_lines["water>wood"]` | rain raises the forest |
+| `image_lines["wood>earth"]` | roots hold the hillside |
+| `image_lines["earth>water"]` | banks give the river its path |
+| `image_lines["water>fire"]` | rain ends the blaze |
+| `image_lines["fire>metal"]` | the forge softens the blade |
+| `image_lines["metal>wood"]` | the knife prunes the branch |
 | `team_nouns.inflow` | Inflow |
 | `team_nouns.outflow` | Outflow |
 | `family_teams.resource` | inflow |

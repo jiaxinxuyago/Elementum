@@ -1,6 +1,6 @@
 # 七杀在月支 — The General inside the Month Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/qisha_month_branch.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,22 +13,23 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The General inside the Month Gate |
 | `term_zh` | 七杀在月支 |
 | `gate` | Month Gate |
 | `slot_zh` | 月支 |
 | `slot_kind` | branch |
-| `domains` | Career · Health |
+| `domains[0]` | Career |
+| `domains[1]` | Health |
 | `defline` | The General holds your strongest seat, inside your Month Gate. Your working years run on pressure you choose for yourself. |
 | `reading` | From your late teens to your mid-thirties you measure your progress by the weight you carry, and comfort makes you uneasy. Hard stretches build your ability faster than ease could, and teachers and colleagues respect you more with every one you finish. You rarely rest before a job is done, and your sleep and your energy are what that pace costs you. |
 | `teaser` | You pick hard arenas on purpose, because easy work bores you. Through your working years you turn the campaigns others refused into real power. |
 | `domain_readings.Career` | You are wired like a fine machine, built to perform and costly to run. You do your sharpest work on tight deadlines and hard briefs, taking the assignment others have turned down. Colleagues learn to send you the impossible job, and you finish it and win the standing to choose the next one. |
 | `domain_readings.Health` | You spend your body like a salary, drawing on adrenaline daily and putting off the bills. The rest you skip in your working years catches up with you in the weeks after each hard push. You wind down badly, and you are learning to treat it as a professional skill. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | At work and in study you make a few deep friendships with the people who hold the line beside you when the pressure is at its worst. With them you speak a shorthand that people in calmer jobs miss. |
 | `turn_catalyst` | You fill your calendar with ease and leave your appetite for pressure unused. Take on one fight worth having this year, because boredom is what truly burns you out. |
 | `turn_friction` | When pressure runs your working life, you give yourself no off-season and turn every quarter into a campaign. Call a month of truce and hold to it. |
@@ -43,7 +44,7 @@
 | `domain_climb.Health.lived` | Since your late teens your body has kept pace with demands that stopped most people around you. Your hardest seasons have ended with you worn out for weeks, and each one has taught you to stop a little sooner. |
 | `domain_climb.Health.lived_past` | From your late teens to your mid-thirties your body kept pace with demands that stopped most people around you. Your hardest seasons ended with you worn out for weeks, and each one taught you to stop a little sooner. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

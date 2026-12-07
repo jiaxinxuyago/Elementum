@@ -1,6 +1,6 @@
 # 正印在日支 — The Sage inside the Day Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/zhengyin_day_branch.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,23 +13,25 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The Sage inside the Day Gate |
 | `term_zh` | 正印在日支 |
 | `gate` | Day Gate |
 | `slot_zh` | 日支 |
 | `slot_kind` | branch |
-| `domains` | Love · Family · Health |
+| `domains[0]` | Love |
+| `domains[1]` | Family |
+| `domains[2]` | Health |
 | `defline` | The Sage lives inside your Day Gate, the seat of your partner. Your closest life is built around shelter and care. |
 | `reading` | You want a home that feels safe before it feels exciting. Being cared for close up steadies you, and you carry a calm evening at home into everything else you do. That comfort has a cost, because you stay in a safe arrangement long after it stops asking anything of you. From your mid-thirties you start returning the care you are given, learning to look after whoever looks after you. |
 | `teaser` | You thrive when someone cares for you up close and you trust it. You find shelter in steady people and rest more deeply for it. |
 | `domain_readings.Love` | In love you choose the one who nurtures you over the one who dazzles you, and you know you are loved when someone looks after you in small practical ways. The hard part for you is taking that care without second-guessing it, and learning that is the whole lesson. |
 | `domain_readings.Family` | You bring everyday kindness to the people close to you, as a rule rather than a special occasion. In time your door is where the whole family comes to recover, and you recover there first. You protect that softness more fiercely than anyone guesses, because gentleness gives you a real edge in a hard world. |
 | `domain_readings.Health` | Your health follows the mood of your home. You sleep better and wake with more energy after a peaceful dinner, and a week of quarrels shows up in your body just as fast. For you, keeping the peace at home is part of looking after yourself, and it does more for your sleep than any new routine. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | The partner who suits you is a steady nurturer, someone who cares by being reliable and calms you the moment they walk in. With someone like that you lean heavily and notice how much they carry for you only on the days they are too tired to carry it. |
 | `turn_catalyst` | You rarely let anyone look after you and forget how to accept care. Next time you are run down, let someone close to you take over. |
 | `turn_friction` | When care at home grows too thick, you feel managed instead of loved. Ask kindly for some breathing space, because even a shelter needs windows. |
@@ -51,7 +53,7 @@
 | `domain_climb.Health.ahead` | From your mid-thirties you let care run both ways in your closest bond, and looking after someone steadies you as surely as being looked after. In your forties you draw as much strength from the support you give as from the support you get. |
 | `domain_climb.Health.lived_past` | Through the hard stretches of your late thirties and forties, the people who checked on you did more for your health than any plan you made. You learned to accept that care without apology and to give it back in kind. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

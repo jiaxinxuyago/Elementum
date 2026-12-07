@@ -1,6 +1,6 @@
 # 癸 — The Rain  ·  STEM archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/STEM/gui.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED / LIVE corpus ×10 (per-field status in REA_16 §2c). dm_claims and dm_mechanism remain candidates until their construct is ruled.
 
@@ -13,16 +13,19 @@
 | **status** | manifesto + inscription: axis LOCKED STEM ×10 (identity-seal, owner 2026-08-03) — invariant under band/pattern; band nuance = yourNature_desc (R4) · gifts/shadows: DOOR-TAGGED ×7 (owner 2026-09-15, REA_02 §5h; the ten-stem remap, audited) · gifts/shadows/door_note HIBERNATING in __ore.retired_2026-10-17_diagnosis (owner 2026-10-17, P4 v4 diagnosis) |
 | **sources** | Elementum_App/src/content/archetypeSource.js · src/content/reading/readingContent.js (DM_READING) · buildIdentity |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `archetype_name` | The Rain |
 | `manifesto` | Perceptive, soft, porous · You are the Water that quietly changes whatever it touches. |
 | `inscription` | You soak up what everyone around you feels, then wonder which of it is yours. |
-| `stem_keywords` | Intuitive · Subtle · Attuned |
+| `stem_keywords[0]` | Intuitive |
+| `stem_keywords[1]` | Subtle |
+| `stem_keywords[2]` | Attuned |
 | `pinyin_display` | GUǏ · YIN WATER |
-| `dm_claims` | You feel the mood shift a beat before anyone names it. · You reach people through the small, quiet door, not the loud one. |
+| `dm_claims[0]` | You feel the mood shift a beat before anyone names it. |
+| `dm_claims[1]` | You reach people through the small, quiet door, not the loud one. |
 | `dm_mechanism` | Yin Water that finds every opening, perception that travels where pressure cannot. |
 | `gifts[0].phrase` | Quiet to recharge |
 | `gifts[0].dim` | recovery |
@@ -115,8 +118,8 @@
 | `door_note.order` | Earth |
 | `yourNature_desc` | You feel what a day is carrying before anyone says so, and you take it in the way ground takes rain. Most of it grows something in you. Some of it was not yours to hold, and you spend a lot of quiet effort working out which is which. |
 | `dm_overview` | The Rain is Yin Water, the last sign in the count, the water that closes the circle so it can begin again. It is rain, dew, and mist, the moisture that arrives everywhere and forces nothing. At winter's end it falls softly on planted fields through the night. By morning it is gone, and everything it touched has quietly agreed to grow. |
-| `who` | *(unauthored)* |
-| `energy_faces` | *(unauthored)* |
+| `who` · read-only | (no words yet) |
+| `energy_faces` · read-only | (no words yet) |
 | `ladder.element_line` | Yin Water, the rain that reaches everything quietly. |
 | `ladder.recognition` | You take in what others feel without trying. |
 | `ladder.as_line` | As the Rain, you are that sensitivity in a person. |
@@ -124,7 +127,7 @@
 | `ladder.contrast` | People see someone gentle and easy to be with. Inside, you are holding feelings that aren't yours. |
 | `ladder.self_nature` | Water is your own element: the rain itself. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 *legacy corpus carried as mining material (fates pending rulings incl. §7 #4 / provisional R4)*
 

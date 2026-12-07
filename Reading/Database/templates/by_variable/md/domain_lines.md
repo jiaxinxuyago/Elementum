@@ -1,8 +1,8 @@
 # `domain_lines`  ·  by-variable comparison
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **A read-only view.** This page shows one variable across its archetypes. Each word is edited in the md twin of its archetype (the column "Edit in", or the line under each archetype), then synced with `node tools/sync-md-to-station.mjs` in `Elementum_App`. An edit made on this page is not synced, and the next run writes over it. How to: [templates/README.md](../../README.md).
 >
-> GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.
+> GENERATED comparative pivot of the by_axis station: registry fields only, with __ore and TEMPLATED left out. The words live in by_axis/json and are edited in the md twins of by_axis/md, then synced with node tools/sync-md-to-station.mjs.
 
 <!-- GENERATED:datamap:variable START -->
 ## In the data variable map
@@ -25,6 +25,8 @@ Fields that draw `TG_PATTERN.domain_lines`, each as `[UI Field] - [Var] - [AXIS]
 
 ### The Artisan checks the General · 食神制杀
 
+Edit in [`TG_PATTERN/shishen_zhi_sha.md`](../../by_axis/md/TG_PATTERN/shishen_zhi_sha.md).
+
 | Field | Value |
 |---|---|
 | `Career` | Underneath, you do your calmest work closest to pressure, because the deadlines that grind other people turn into steady output in your hands. |
@@ -32,12 +34,16 @@ Fields that draw `TG_PATTERN.domain_lines`, each as `[UI Field] - [Var] - [AXIS]
 
 ### The Virtuoso harnessed by the Sage · 伤官配印
 
+Edit in [`TG_PATTERN/shang_guan_pei_yin.md`](../../by_axis/md/TG_PATTERN/shang_guan_pei_yin.md).
+
 | Field | Value |
 |---|---|
 | `Career` | Your boldest ideas and your patience for study also feed each other, with every course you finish making you braver in public. |
 | `Mind` | You also learn by showing what you learn, turning every course you finish into something you say out loud. |
 
 ### The Alchemist starves the Artisan · 枭神夺食
+
+Edit in [`TG_PATTERN/xiao_shen_duo_shi.md`](../../by_axis/md/TG_PATTERN/xiao_shen_duo_shi.md).
 
 | Field | Value |
 |---|---|
@@ -47,11 +53,15 @@ Fields that draw `TG_PATTERN.domain_lines`, each as `[UI Field] - [Var] - [AXIS]
 
 ### The Virtuoso confronts the Magistrate · 伤官见官
 
+Edit in [`TG_PATTERN/shang_guan_jian_guan.md`](../../by_axis/md/TG_PATTERN/shang_guan_jian_guan.md).
+
 | Field | Value |
 |---|---|
 | `Career` | You also keep correcting the very structures you climb, doing your brightest work wherever the rules are loosest. |
 
 ### Pressure feeds the Sage · 杀印相生
+
+Edit in [`TG_PATTERN/sha_yin_xiang_sheng.md`](../../by_axis/md/TG_PATTERN/sha_yin_xiang_sheng.md).
 
 | Field | Value |
 |---|---|
@@ -61,11 +71,15 @@ Fields that draw `TG_PATTERN.domain_lines`, each as `[UI Field] - [Var] - [AXIS]
 
 ### The peers contest the purse · 比劫夺财
 
+Edit in [`TG_PATTERN/bi_jie_duo_cai.md`](../../by_axis/md/TG_PATTERN/bi_jie_duo_cai.md).
+
 | Field | Value |
 |---|---|
 | `Wealth` | You lose money most easily where you share it with friends and family, and you also find your safety net among those same people. |
 
 ### The maker’s economy · 食伤生财
+
+Edit in [`TG_PATTERN/shi_shang_sheng_cai.md`](../../by_axis/md/TG_PATTERN/shi_shang_sheng_cai.md).
 
 | Field | Value |
 |---|---|
@@ -74,12 +88,16 @@ Fields that draw `TG_PATTERN.domain_lines`, each as `[UI Field] - [Var] - [AXIS]
 
 ### Wealth underwrites rank · 财官相生
 
+Edit in [`TG_PATTERN/cai_guan_xiang_sheng.md`](../../by_axis/md/TG_PATTERN/cai_guan_xiang_sheng.md).
+
 | Field | Value |
 |---|---|
 | `Career` | Underneath, you turn each result into standing, and the title it earns you arrives before you think to claim it. |
 | `Wealth` | You also turn money into position, feeling richer when a gain comes with respect than when it comes alone. |
 
 ### Rank shelters the scholar · 官印相生
+
+Edit in [`TG_PATTERN/guan_yin_xiang_sheng.md`](../../by_axis/md/TG_PATTERN/guan_yin_xiang_sheng.md).
 
 | Field | Value |
 |---|---|

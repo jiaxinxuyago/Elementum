@@ -1,6 +1,6 @@
 # 食伤生财 — The maker’s economy  ·  TG_PATTERN archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/TG_PATTERN/shi_shang_sheng_cai.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > Authored ×9 to the 2026-08-19 directives; §2c rows locked; the axis lock in REA_02 §5g is still marked PROPOSED.
 
@@ -13,24 +13,25 @@
 | **status** | TG_PATTERN axis (owner 2026-08-19): triggered when both god sides sit among the chart's resolved positions; FUSED tier when they share a pillar; priority = canon order; one per seat |
 | **sources** | src/content/tgPatterns.js (TG_PATTERNS — classical pattern canon) |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `name_zh` | 食伤生财 |
 | `name_en` | The maker’s economy |
-| `trigger_gods[0].0` | 食神 |
-| `trigger_gods[0].1` | 伤官 |
-| `trigger_gods[1].0` | 正财 |
-| `trigger_gods[1].1` | 偏财 |
-| `target_domains` | Wealth · Career |
+| `trigger_gods[0][0]` | 食神 |
+| `trigger_gods[0][1]` | 伤官 |
+| `trigger_gods[1][0]` | 正财 |
+| `trigger_gods[1][1]` | 偏财 |
+| `target_domains[0]` | Wealth |
+| `target_domains[1]` | Career |
 | `line` | The things you create become income with rare ease, because making feeds earning directly in your chart. Build one channel where creating flows straight to earning, and keep it yours. |
 | `reading` | What you make turns into money with unusual ease. The work that feels like play earns you more than the work that feels like duty, and this improves with age. Keep one channel where creating flows straight to earning, and protect your appetite to make things. Your income depends on it. |
 | `fused_line` | You also put a fair price on your craft without fuss, rarely making something you enjoy for nothing. |
 | `domain_lines.Wealth` | What you make turns into money more easily for you than for most, and the work that feels like play is the work that pays you best. |
 | `domain_lines.Career` | You also rise by making more rather than by climbing, as each piece of work you finish brings the next one to your door. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

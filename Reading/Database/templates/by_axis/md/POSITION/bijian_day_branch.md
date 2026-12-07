@@ -1,6 +1,6 @@
 # 比肩在日支 — The Twin inside the Day Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/bijian_day_branch.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,22 +13,23 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The Twin inside the Day Gate |
 | `term_zh` | 比肩在日支 |
 | `gate` | Day Gate |
 | `slot_zh` | 日支 |
 | `slot_kind` | branch |
-| `domains` | Love · Social |
+| `domains[0]` | Love |
+| `domains[1]` | Social |
 | `defline` | The Twin lives inside your Day Gate, the seat of your partner. You love as an equal, and only as an equal. |
 | `reading` | With anyone close you want two people deciding and neither one in charge, and you lose patience with someone who leans on you for every choice. Equality is how you feel respected, which is why you notice at once when someone starts deciding for you, though you rarely say so. Your friendships run on the same level terms. You grow easier about being looked after once someone has proved they stand level with you. |
 | `teaser` | In love you need an equal, someone with a spine that matches yours. In any bond you want two captains who take turns to steer. |
 | `domain_readings.Love` | In love you want someone who meets you at your own height. You trust a person more once they have told you no and held to it. Letting someone you love carry you now and then is the hardest move you make, and the one that brings you closest. |
 | `domain_readings.Social` | You earn friends through respect, as equals, and keep them like family instead of collecting them. You keep your circle small and let people see your standards. Some rise to them and others drift away, and both suit you. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | The partner who suits you is your match, strong-willed, capable and unmoved by any show you put on. When you are with someone like that, your close friends come to see you as a pair. You are most at ease with people who expect nothing from you except a straight answer. |
 | `turn_catalyst` | When you play down your need to stand level, you let someone close decide for you and resent it later. Make one shared decision this week as an equal. |
 | `turn_friction` | You treat your independence as a rule and refuse help from the person closest to you, even when you need it. Accept one offer of help from them this week. |
@@ -45,7 +46,7 @@
 | `domain_climb.Social.ahead` | From your mid-thirties you narrow your circle to a few equals, people who run lives of their own and respect the life you have built. By your forties you see fewer people than ever and trust each of them more. |
 | `domain_climb.Social.lived_past` | In your late thirties and forties you kept each friendship between equals, with nothing owed in either direction. You left those years with a handful of friends who stood on their own. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

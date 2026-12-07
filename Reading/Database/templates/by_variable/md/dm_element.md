@@ -1,8 +1,8 @@
 # `dm_element`  ·  by-variable comparison
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **A read-only view.** This page shows one variable across its archetypes. Each word is edited in the md twin of its archetype (the column "Edit in", or the line under each archetype), then synced with `node tools/sync-md-to-station.mjs` in `Elementum_App`. An edit made on this page is not synced, and the next run writes over it. How to: [templates/README.md](../../README.md).
 >
-> GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.
+> GENERATED comparative pivot of the by_axis station: registry fields only, with __ore and TEMPLATED left out. The words live in by_axis/json and are edited in the md twins of by_axis/md, then synced with node tools/sync-md-to-station.mjs.
 
 <!-- GENERATED:datamap:variable START -->
 ## In the data variable map
@@ -19,55 +19,55 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ## ELEMENT_GOD (×50)
 
-| Archetype | Key | Value |
-|---|---|---|
-| **The Twin** | 金_比肩 | Metal |
-| **The Rival** | 金_劫财 | Metal |
-| **The Artisan** | 金_食神 | Earth |
-| **The Virtuoso** | 金_伤官 | Earth |
-| **The Horizon** | 金_偏财 | Fire |
-| **The Steward** | 金_正财 | Fire |
-| **The General** | 金_七杀 | Wood |
-| **The Magistrate** | 金_正官 | Wood |
-| **The Alchemist** | 金_偏印 | Water |
-| **The Sage** | 金_正印 | Water |
-| **The Twin** | 土_比肩 | Earth |
-| **The Rival** | 土_劫财 | Earth |
-| **The Artisan** | 土_食神 | Fire |
-| **The Virtuoso** | 土_伤官 | Fire |
-| **The Horizon** | 土_偏财 | Wood |
-| **The Steward** | 土_正财 | Wood |
-| **The General** | 土_七杀 | Water |
-| **The Magistrate** | 土_正官 | Water |
-| **The Alchemist** | 土_偏印 | Metal |
-| **The Sage** | 土_正印 | Metal |
-| **The Twin** | 木_比肩 | Wood |
-| **The Rival** | 木_劫财 | Wood |
-| **The Artisan** | 木_食神 | Water |
-| **The Virtuoso** | 木_伤官 | Water |
-| **The Horizon** | 木_偏财 | Metal |
-| **The Steward** | 木_正财 | Metal |
-| **The General** | 木_七杀 | Earth |
-| **The Magistrate** | 木_正官 | Earth |
-| **The Alchemist** | 木_偏印 | Fire |
-| **The Sage** | 木_正印 | Fire |
-| **The Twin** | 水_比肩 | Water |
-| **The Rival** | 水_劫财 | Water |
-| **The Artisan** | 水_食神 | Metal |
-| **The Virtuoso** | 水_伤官 | Metal |
-| **The Horizon** | 水_偏财 | Earth |
-| **The Steward** | 水_正财 | Earth |
-| **The General** | 水_七杀 | Fire |
-| **The Magistrate** | 水_正官 | Fire |
-| **The Alchemist** | 水_偏印 | Wood |
-| **The Sage** | 水_正印 | Wood |
-| **The Twin** | 火_比肩 | Fire |
-| **The Rival** | 火_劫财 | Fire |
-| **The Artisan** | 火_食神 | Wood |
-| **The Virtuoso** | 火_伤官 | Wood |
-| **The Horizon** | 火_偏财 | Water |
-| **The Steward** | 火_正财 | Water |
-| **The General** | 火_七杀 | Metal |
-| **The Magistrate** | 火_正官 | Metal |
-| **The Alchemist** | 火_偏印 | Earth |
-| **The Sage** | 火_正印 | Earth |
+| Archetype | Key | Value | Edit in |
+|---|---|---|---|
+| **The Twin** | 金_比肩 | Metal | [`ELEMENT_GOD/金_比肩.md`](../../by_axis/md/ELEMENT_GOD/%E9%87%91_%E6%AF%94%E8%82%A9.md) |
+| **The Rival** | 金_劫财 | Metal | [`ELEMENT_GOD/金_劫财.md`](../../by_axis/md/ELEMENT_GOD/%E9%87%91_%E5%8A%AB%E8%B4%A2.md) |
+| **The Artisan** | 金_食神 | Earth | [`ELEMENT_GOD/金_食神.md`](../../by_axis/md/ELEMENT_GOD/%E9%87%91_%E9%A3%9F%E7%A5%9E.md) |
+| **The Virtuoso** | 金_伤官 | Earth | [`ELEMENT_GOD/金_伤官.md`](../../by_axis/md/ELEMENT_GOD/%E9%87%91_%E4%BC%A4%E5%AE%98.md) |
+| **The Horizon** | 金_偏财 | Fire | [`ELEMENT_GOD/金_偏财.md`](../../by_axis/md/ELEMENT_GOD/%E9%87%91_%E5%81%8F%E8%B4%A2.md) |
+| **The Steward** | 金_正财 | Fire | [`ELEMENT_GOD/金_正财.md`](../../by_axis/md/ELEMENT_GOD/%E9%87%91_%E6%AD%A3%E8%B4%A2.md) |
+| **The General** | 金_七杀 | Wood | [`ELEMENT_GOD/金_七杀.md`](../../by_axis/md/ELEMENT_GOD/%E9%87%91_%E4%B8%83%E6%9D%80.md) |
+| **The Magistrate** | 金_正官 | Wood | [`ELEMENT_GOD/金_正官.md`](../../by_axis/md/ELEMENT_GOD/%E9%87%91_%E6%AD%A3%E5%AE%98.md) |
+| **The Alchemist** | 金_偏印 | Water | [`ELEMENT_GOD/金_偏印.md`](../../by_axis/md/ELEMENT_GOD/%E9%87%91_%E5%81%8F%E5%8D%B0.md) |
+| **The Sage** | 金_正印 | Water | [`ELEMENT_GOD/金_正印.md`](../../by_axis/md/ELEMENT_GOD/%E9%87%91_%E6%AD%A3%E5%8D%B0.md) |
+| **The Twin** | 土_比肩 | Earth | [`ELEMENT_GOD/土_比肩.md`](../../by_axis/md/ELEMENT_GOD/%E5%9C%9F_%E6%AF%94%E8%82%A9.md) |
+| **The Rival** | 土_劫财 | Earth | [`ELEMENT_GOD/土_劫财.md`](../../by_axis/md/ELEMENT_GOD/%E5%9C%9F_%E5%8A%AB%E8%B4%A2.md) |
+| **The Artisan** | 土_食神 | Fire | [`ELEMENT_GOD/土_食神.md`](../../by_axis/md/ELEMENT_GOD/%E5%9C%9F_%E9%A3%9F%E7%A5%9E.md) |
+| **The Virtuoso** | 土_伤官 | Fire | [`ELEMENT_GOD/土_伤官.md`](../../by_axis/md/ELEMENT_GOD/%E5%9C%9F_%E4%BC%A4%E5%AE%98.md) |
+| **The Horizon** | 土_偏财 | Wood | [`ELEMENT_GOD/土_偏财.md`](../../by_axis/md/ELEMENT_GOD/%E5%9C%9F_%E5%81%8F%E8%B4%A2.md) |
+| **The Steward** | 土_正财 | Wood | [`ELEMENT_GOD/土_正财.md`](../../by_axis/md/ELEMENT_GOD/%E5%9C%9F_%E6%AD%A3%E8%B4%A2.md) |
+| **The General** | 土_七杀 | Water | [`ELEMENT_GOD/土_七杀.md`](../../by_axis/md/ELEMENT_GOD/%E5%9C%9F_%E4%B8%83%E6%9D%80.md) |
+| **The Magistrate** | 土_正官 | Water | [`ELEMENT_GOD/土_正官.md`](../../by_axis/md/ELEMENT_GOD/%E5%9C%9F_%E6%AD%A3%E5%AE%98.md) |
+| **The Alchemist** | 土_偏印 | Metal | [`ELEMENT_GOD/土_偏印.md`](../../by_axis/md/ELEMENT_GOD/%E5%9C%9F_%E5%81%8F%E5%8D%B0.md) |
+| **The Sage** | 土_正印 | Metal | [`ELEMENT_GOD/土_正印.md`](../../by_axis/md/ELEMENT_GOD/%E5%9C%9F_%E6%AD%A3%E5%8D%B0.md) |
+| **The Twin** | 木_比肩 | Wood | [`ELEMENT_GOD/木_比肩.md`](../../by_axis/md/ELEMENT_GOD/%E6%9C%A8_%E6%AF%94%E8%82%A9.md) |
+| **The Rival** | 木_劫财 | Wood | [`ELEMENT_GOD/木_劫财.md`](../../by_axis/md/ELEMENT_GOD/%E6%9C%A8_%E5%8A%AB%E8%B4%A2.md) |
+| **The Artisan** | 木_食神 | Water | [`ELEMENT_GOD/木_食神.md`](../../by_axis/md/ELEMENT_GOD/%E6%9C%A8_%E9%A3%9F%E7%A5%9E.md) |
+| **The Virtuoso** | 木_伤官 | Water | [`ELEMENT_GOD/木_伤官.md`](../../by_axis/md/ELEMENT_GOD/%E6%9C%A8_%E4%BC%A4%E5%AE%98.md) |
+| **The Horizon** | 木_偏财 | Metal | [`ELEMENT_GOD/木_偏财.md`](../../by_axis/md/ELEMENT_GOD/%E6%9C%A8_%E5%81%8F%E8%B4%A2.md) |
+| **The Steward** | 木_正财 | Metal | [`ELEMENT_GOD/木_正财.md`](../../by_axis/md/ELEMENT_GOD/%E6%9C%A8_%E6%AD%A3%E8%B4%A2.md) |
+| **The General** | 木_七杀 | Earth | [`ELEMENT_GOD/木_七杀.md`](../../by_axis/md/ELEMENT_GOD/%E6%9C%A8_%E4%B8%83%E6%9D%80.md) |
+| **The Magistrate** | 木_正官 | Earth | [`ELEMENT_GOD/木_正官.md`](../../by_axis/md/ELEMENT_GOD/%E6%9C%A8_%E6%AD%A3%E5%AE%98.md) |
+| **The Alchemist** | 木_偏印 | Fire | [`ELEMENT_GOD/木_偏印.md`](../../by_axis/md/ELEMENT_GOD/%E6%9C%A8_%E5%81%8F%E5%8D%B0.md) |
+| **The Sage** | 木_正印 | Fire | [`ELEMENT_GOD/木_正印.md`](../../by_axis/md/ELEMENT_GOD/%E6%9C%A8_%E6%AD%A3%E5%8D%B0.md) |
+| **The Twin** | 水_比肩 | Water | [`ELEMENT_GOD/水_比肩.md`](../../by_axis/md/ELEMENT_GOD/%E6%B0%B4_%E6%AF%94%E8%82%A9.md) |
+| **The Rival** | 水_劫财 | Water | [`ELEMENT_GOD/水_劫财.md`](../../by_axis/md/ELEMENT_GOD/%E6%B0%B4_%E5%8A%AB%E8%B4%A2.md) |
+| **The Artisan** | 水_食神 | Metal | [`ELEMENT_GOD/水_食神.md`](../../by_axis/md/ELEMENT_GOD/%E6%B0%B4_%E9%A3%9F%E7%A5%9E.md) |
+| **The Virtuoso** | 水_伤官 | Metal | [`ELEMENT_GOD/水_伤官.md`](../../by_axis/md/ELEMENT_GOD/%E6%B0%B4_%E4%BC%A4%E5%AE%98.md) |
+| **The Horizon** | 水_偏财 | Earth | [`ELEMENT_GOD/水_偏财.md`](../../by_axis/md/ELEMENT_GOD/%E6%B0%B4_%E5%81%8F%E8%B4%A2.md) |
+| **The Steward** | 水_正财 | Earth | [`ELEMENT_GOD/水_正财.md`](../../by_axis/md/ELEMENT_GOD/%E6%B0%B4_%E6%AD%A3%E8%B4%A2.md) |
+| **The General** | 水_七杀 | Fire | [`ELEMENT_GOD/水_七杀.md`](../../by_axis/md/ELEMENT_GOD/%E6%B0%B4_%E4%B8%83%E6%9D%80.md) |
+| **The Magistrate** | 水_正官 | Fire | [`ELEMENT_GOD/水_正官.md`](../../by_axis/md/ELEMENT_GOD/%E6%B0%B4_%E6%AD%A3%E5%AE%98.md) |
+| **The Alchemist** | 水_偏印 | Wood | [`ELEMENT_GOD/水_偏印.md`](../../by_axis/md/ELEMENT_GOD/%E6%B0%B4_%E5%81%8F%E5%8D%B0.md) |
+| **The Sage** | 水_正印 | Wood | [`ELEMENT_GOD/水_正印.md`](../../by_axis/md/ELEMENT_GOD/%E6%B0%B4_%E6%AD%A3%E5%8D%B0.md) |
+| **The Twin** | 火_比肩 | Fire | [`ELEMENT_GOD/火_比肩.md`](../../by_axis/md/ELEMENT_GOD/%E7%81%AB_%E6%AF%94%E8%82%A9.md) |
+| **The Rival** | 火_劫财 | Fire | [`ELEMENT_GOD/火_劫财.md`](../../by_axis/md/ELEMENT_GOD/%E7%81%AB_%E5%8A%AB%E8%B4%A2.md) |
+| **The Artisan** | 火_食神 | Wood | [`ELEMENT_GOD/火_食神.md`](../../by_axis/md/ELEMENT_GOD/%E7%81%AB_%E9%A3%9F%E7%A5%9E.md) |
+| **The Virtuoso** | 火_伤官 | Wood | [`ELEMENT_GOD/火_伤官.md`](../../by_axis/md/ELEMENT_GOD/%E7%81%AB_%E4%BC%A4%E5%AE%98.md) |
+| **The Horizon** | 火_偏财 | Water | [`ELEMENT_GOD/火_偏财.md`](../../by_axis/md/ELEMENT_GOD/%E7%81%AB_%E5%81%8F%E8%B4%A2.md) |
+| **The Steward** | 火_正财 | Water | [`ELEMENT_GOD/火_正财.md`](../../by_axis/md/ELEMENT_GOD/%E7%81%AB_%E6%AD%A3%E8%B4%A2.md) |
+| **The General** | 火_七杀 | Metal | [`ELEMENT_GOD/火_七杀.md`](../../by_axis/md/ELEMENT_GOD/%E7%81%AB_%E4%B8%83%E6%9D%80.md) |
+| **The Magistrate** | 火_正官 | Metal | [`ELEMENT_GOD/火_正官.md`](../../by_axis/md/ELEMENT_GOD/%E7%81%AB_%E6%AD%A3%E5%AE%98.md) |
+| **The Alchemist** | 火_偏印 | Earth | [`ELEMENT_GOD/火_偏印.md`](../../by_axis/md/ELEMENT_GOD/%E7%81%AB_%E5%81%8F%E5%8D%B0.md) |
+| **The Sage** | 火_正印 | Earth | [`ELEMENT_GOD/火_正印.md`](../../by_axis/md/ELEMENT_GOD/%E7%81%AB_%E6%AD%A3%E5%8D%B0.md) |

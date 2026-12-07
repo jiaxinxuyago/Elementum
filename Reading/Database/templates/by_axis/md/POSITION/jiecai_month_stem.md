@@ -1,6 +1,6 @@
 # 劫财在月干 — The Rival at the Month Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/jiecai_month_stem.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,22 +13,23 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The Rival at the Month Gate |
 | `term_zh` | 劫财在月干 |
 | `gate` | Month Gate |
 | `slot_zh` | 月干 |
 | `slot_kind` | stem |
-| `domains` | Career · Social |
+| `domains[0]` | Career |
+| `domains[1]` | Social |
 | `defline` | The Rival stands at your Month Gate, in plain view. At work people see your nerve before anything else. |
 | `reading` | You volunteer whenever there is a contest to enter, and the classmate or colleague who ranks first is the one you watch. You prove your worth by winning in the open, and a quiet success that nobody sees barely counts for you. You take your worst knocks on bets you share with someone else, because their half going wrong drags yours down too. |
 | `teaser` | At work and in study you compete the way other people breathe, and everyone around you feels it. |
 | `domain_readings.Career` | You come alive in work and study run as an open contest, with rankings, targets and posted results. You go dull in vague group efforts and sharpen as soon as the stakes are clear. Your nerve unsettles quiet offices, and it is exactly what a scored field pays for. |
 | `domain_readings.Social` | You fill your social life through work and study, making allies fast and competitors faster, and you turn both over quickly. The respect you earn by competing outlasts the friendships it costs you. You trust one rival above your friends, because that person is the one colleague sure to tell you the truth. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | Through your Rising Chapter you measure yourself against your peers and team up with friends on shared goals, while your parents watch nervously. You keep these ties strong by stating the terms out loud. You lose reliably to one opponent only, which is vagueness. |
 | `turn_catalyst` | You skip the contests at work when you hold back, and your nerve goes unseen. Pick one scored contest this quarter and let your peers watch you. |
 | `turn_friction` | You turn meetings, friendships and even lunch into a race when your competitive streak takes over. Save your competing for the contests that pay. |
@@ -43,7 +44,7 @@
 | `domain_climb.Social.lived` | From your late teens you have made your firmest ties through competition, in teams and courses and workplaces where everyone was ranked. You have built a habit of sharing the prize with whoever came second, and those rivals are the friends who have stayed. |
 | `domain_climb.Social.lived_past` | Across your Rising Chapter you made your firmest ties through competition, in teams and courses and workplaces where everyone was ranked. You built a habit of sharing the prize with whoever came second, and those rivals were the friends who stayed. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

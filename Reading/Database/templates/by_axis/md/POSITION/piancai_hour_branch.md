@@ -1,6 +1,6 @@
 # 偏财在时支 — The Horizon inside the Hour Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/piancai_hour_branch.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,22 +13,23 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The Horizon inside the Hour Gate |
 | `term_zh` | 偏财在时支 |
 | `gate` | Hour Gate |
 | `slot_zh` | 时支 |
 | `slot_kind` | branch |
-| `domains` | Family · Wealth |
+| `domains[0]` | Family |
+| `domains[1]` | Wealth |
 | `defline` | The Horizon lives inside your Hour Gate. Underneath your later years runs a wish to keep moving and keep meeting people. |
 | `reading` | From your late forties on you want plans on the calendar and younger people arriving from far away to see you. New places and new company keep you lively, and you say yes to almost every trip and every visit. The cost is that you spend on travel without much counting, and a quiet year weighs on you more than a busy one. |
 | `teaser` | In later life you keep your world wide, with a bag half packed and a reason to visit someone far away. |
 | `domain_readings.Family` | You gather your family in bursts rather than every week, with a trip or a long weekend around one full table. You pay for those gatherings without apologising, and to you they are the best thing your money buys. |
 | `domain_readings.Wealth` | Your money keeps moving, into ventures, trips and other people's plans. You keep one discipline, a floor of savings that stays put while the rest circulates. Once that floor is set you leave it alone. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | The people after you, in the family or among those you mentor, take after your wide range and your itch to move. You hold them together by going to each of them in turn, a spare bed in one city and a long lunch in another. |
 | `turn_catalyst` | When you stop pulling people together, the gatherings thin out and distance wins by default. Book the next reunion yourself, because a close family is something you keep up. |
 | `turn_friction` | With too much travel, you spread yourself so thin that no place feels like home. Pick one home base and protect the days you spend there. |
@@ -43,7 +44,7 @@
 | `domain_climb.Wealth.lived` | In your Late Chapter you have earned much of your income sideways, from projects and offers picked up while travelling. You have spent most of it as fast as it arrived, and that pace has kept fresh chances reaching you from far off. |
 | `domain_climb.Wealth.ahead` | Through your Late Chapter you do best when your money is on the move, and you say yes to offers from far away. You keep most of it working and one part untouched, and that untouched part is what lets you sleep. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

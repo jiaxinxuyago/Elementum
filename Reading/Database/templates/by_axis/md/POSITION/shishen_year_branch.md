@@ -1,6 +1,6 @@
 # 食神在年支 — The Artisan inside the Year Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/shishen_year_branch.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,22 +13,23 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The Artisan inside the Year Gate |
 | `term_zh` | 食神在年支 |
 | `gate` | Year Gate |
 | `slot_zh` | 年支 |
 | `slot_kind` | branch |
-| `domains` | Family · Health |
+| `domains[0]` | Family |
+| `domains[1]` | Health |
 | `defline` | The Artisan lives inside your Year Gate. Underneath your early years were comfort and care, given freely. |
 | `reading` | Ease came to you early, before you had to earn it, and you trust simple pleasures and take them without apology. Whatever else your first home held, you took a store of warmth from the people who raised you and drew on it in every hard season since. You feel the cost when a task offers no comfort at all, putting such work off longer than you mean to. |
 | `teaser` | You were fed well early on in every sense, and you keep that ease alive by looking after other people. |
 | `domain_readings.Family` | Your family’s older generation kept an open door, and as a child you thought every home was like that. You feel it now as an instinct for kinship, gathering relatives the way a hearth gathers chairs. You are the one who keeps the family rituals going, from birthdays to the long holiday visits. |
 | `domain_readings.Health` | You have a friendly constitution and digest food and life well. Your risks come from indulgence more than from fragility, a habit of saying yes to one more treat or one more late night. You follow a full weekend with a few lighter days when you remember to, and you feel the weeks you forget. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | The older people who raised you showed love through the table, and their sayings come back to you when you cook. You carry their recipes into every meal you make for others, and the people you feed taste where you come from. |
 | `turn_catalyst` | If you go short on appetite and ease, your energy runs low. Eat well, rest properly and take the comfort offered, because you refill through your body first. |
 | `turn_friction` | You slide into indulgence once ease takes over, reaching for comfort past what does you good. Keep your pleasures, and spend the quiet days between them making something. |
@@ -41,7 +42,7 @@
 | `domain_climb.Health.recognition` | You trust your body to fix itself with a good meal and a long sleep, and for most of your life it has. Comfort is how you recover, and under stress you reach for it until the extra helping or the lost weekend has become a habit. Your body asks you for rhythm more than for effort. |
 | `domain_climb.Health.lived` | You were a child who bounced back quickly, from late nights and bad days alike. Your appetite and your sleep were steady, and you came into adulthood with more reserve than most of the people around you. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

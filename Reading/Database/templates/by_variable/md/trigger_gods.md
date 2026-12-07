@@ -1,8 +1,8 @@
 # `trigger_gods`  ·  by-variable comparison
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **A read-only view.** This page shows one variable across its archetypes. Each word is edited in the md twin of its archetype (the column "Edit in", or the line under each archetype), then synced with `node tools/sync-md-to-station.mjs` in `Elementum_App`. An edit made on this page is not synced, and the next run writes over it. How to: [templates/README.md](../../README.md).
 >
-> GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.
+> GENERATED comparative pivot of the by_axis station: registry fields only, with __ore and TEMPLATED left out. The words live in by_axis/json and are edited in the md twins of by_axis/md, then synced with node tools/sync-md-to-station.mjs.
 
 <!-- GENERATED:datamap:variable START -->
 ## In the data variable map
@@ -21,12 +21,16 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The Artisan checks the General · 食神制杀
 
+Edit in [`TG_PATTERN/shishen_zhi_sha.md`](../../by_axis/md/TG_PATTERN/shishen_zhi_sha.md).
+
 | Field | Value |
 |---|---|
 | `0` | 食神 |
 | `1` | 七杀 |
 
 ### The Virtuoso harnessed by the Sage · 伤官配印
+
+Edit in [`TG_PATTERN/shang_guan_pei_yin.md`](../../by_axis/md/TG_PATTERN/shang_guan_pei_yin.md).
 
 | Field | Value |
 |---|---|
@@ -35,12 +39,16 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The Alchemist starves the Artisan · 枭神夺食
 
+Edit in [`TG_PATTERN/xiao_shen_duo_shi.md`](../../by_axis/md/TG_PATTERN/xiao_shen_duo_shi.md).
+
 | Field | Value |
 |---|---|
 | `0` | 偏印 |
 | `1` | 食神 |
 
 ### The Virtuoso confronts the Magistrate · 伤官见官
+
+Edit in [`TG_PATTERN/shang_guan_jian_guan.md`](../../by_axis/md/TG_PATTERN/shang_guan_jian_guan.md).
 
 | Field | Value |
 |---|---|
@@ -49,12 +57,16 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### Pressure feeds the Sage · 杀印相生
 
+Edit in [`TG_PATTERN/sha_yin_xiang_sheng.md`](../../by_axis/md/TG_PATTERN/sha_yin_xiang_sheng.md).
+
 | Field | Value |
 |---|---|
 | `0` | 七杀 |
 | `1` | 偏印 · 正印 |
 
 ### The peers contest the purse · 比劫夺财
+
+Edit in [`TG_PATTERN/bi_jie_duo_cai.md`](../../by_axis/md/TG_PATTERN/bi_jie_duo_cai.md).
 
 | Field | Value |
 |---|---|
@@ -63,6 +75,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The maker’s economy · 食伤生财
 
+Edit in [`TG_PATTERN/shi_shang_sheng_cai.md`](../../by_axis/md/TG_PATTERN/shi_shang_sheng_cai.md).
+
 | Field | Value |
 |---|---|
 | `0` | 食神 · 伤官 |
@@ -70,12 +84,16 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### Wealth underwrites rank · 财官相生
 
+Edit in [`TG_PATTERN/cai_guan_xiang_sheng.md`](../../by_axis/md/TG_PATTERN/cai_guan_xiang_sheng.md).
+
 | Field | Value |
 |---|---|
 | `0` | 正财 · 偏财 |
 | `1` | 正官 |
 
 ### Rank shelters the scholar · 官印相生
+
+Edit in [`TG_PATTERN/guan_yin_xiang_sheng.md`](../../by_axis/md/TG_PATTERN/guan_yin_xiang_sheng.md).
 
 | Field | Value |
 |---|---|

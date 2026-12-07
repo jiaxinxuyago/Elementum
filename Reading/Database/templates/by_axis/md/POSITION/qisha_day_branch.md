@@ -1,6 +1,6 @@
 # 七杀在日支 — The General inside the Day Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/qisha_day_branch.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,22 +13,23 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The General inside the Day Gate |
 | `term_zh` | 七杀在日支 |
 | `gate` | Day Gate |
 | `slot_zh` | 日支 |
 | `slot_kind` | branch |
-| `domains` | Love · Health |
+| `domains[0]` | Love |
+| `domains[1]` | Health |
 | `defline` | The General lives inside your Day Gate, the seat of your partner. Your closest bond runs on force and pressure. |
 | `reading` | Pressure is how you know a bond is real, which is why a calm, easy match leaves you restless. You run hot with the people closest to you, holding on to a fight for days before you let it go. From your mid-thirties this side of you shows most at close range, where you give your full force and want it back. |
 | `teaser` | Up close you want intensity, a partner with force and a home with some weather in it. You love best when that pressure points outward. |
 | `domain_readings.Love` | In love you respect a partner who says no to you and lose interest in one who gives way every time. When you argue with someone you love, you argue to win, and you stay restless until it is settled. |
 | `domain_readings.Health` | Your body carries every quarrel with someone you love, and a season of fighting lands in your sleep, your shoulders and your appetite. When you make up before midnight, your strength holds, and the tension leaves you before it settles in. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | A partner who suits you brings force of their own, an authority that is unimpressed by yours. With someone like that you act as joint commanders who share the lead. Any home you share runs smoothly once the work in it is split clearly and your loyalty to each other stays whole. |
 | `turn_catalyst` | You hold your intensity in with the people you love, and passion fades into politeness. Start a shared project this season, because your love runs on missions. |
 | `turn_friction` | When your intensity turns inward, you put someone you love under siege. Give way on one small thing each day, because that is your strongest move. |
@@ -45,7 +46,7 @@
 | `domain_climb.Health.ahead` | From your mid-thirties you stay fittest beside someone who pushes as hard as you do, and a long quarrel close to home wears you out faster than any workload. In these years you notice at once whether the people closest to you pull with you or against you. |
 | `domain_climb.Health.lived_past` | Between your mid-thirties and your late forties you held up on nerve through the stretches when home and work both tested you. You left each test tougher and surer of where your limit sat. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

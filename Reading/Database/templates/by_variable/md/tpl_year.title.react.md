@@ -37,7 +37,7 @@ Members: `yangren_qisha.officer`, `shishen_qisha.officer`, `shishen_qisha.output
 
 ### Station rows (22)
 
-The rows of this family in `TEMPLATED/tpl_year.json`, by station key. The station file stays the place to edit them.
+The rows of this family in `TEMPLATED/tpl_year.json`, by station key. This page is a read-only view: the rows are edited in the md twin of that file, [`TEMPLATED/tpl_year.md`](../../by_axis/md/TEMPLATED/tpl_year.md), and synced with `node tools/sync-md-to-station.mjs` (owner Q37).
 
 | Station key | Text |
 |---|---|

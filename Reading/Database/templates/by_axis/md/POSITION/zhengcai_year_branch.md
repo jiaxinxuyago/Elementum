@@ -1,6 +1,6 @@
 # 正财在年支 — The Steward inside the Year Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/zhengcai_year_branch.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,22 +13,23 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The Steward inside the Year Gate |
 | `term_zh` | 正财在年支 |
 | `gate` | Year Gate |
 | `slot_zh` | 年支 |
 | `slot_kind` | branch |
-| `domains` | Family · Wealth |
+| `domains[0]` | Family |
+| `domains[1]` | Wealth |
 | `defline` | The Steward lives inside your Year Gate. Underneath your first years lay a careful home where nothing was wasted. |
 | `reading` | You picked up your family's habits with money long before you had words for them, and they still shape how you feel about spending. Thrift felt like safety when you were small, and a purchase without a reason feels wrong to you even now. Your relatives remain the people you turn to first, and they turn to you. The cost is that pleasure bought with money arrives with a small bill of guilt. |
 | `teaser` | Your thrift goes back to your first home, and you grow your savings quietly, earlier than anyone notices. |
 | `domain_readings.Family` | You grew up in a home that kept its word about money, and you learned there that care shows up as help that arrives on time. You still show your love for relatives that way, with a lift, a repair or a meal rather than a speech. |
 | `domain_readings.Wealth` | You build wealth layer by layer and turn it into solid ground to stand on. You pass over the flashy moves that would interrupt it, because steady and unexciting is your edge. A windfall unsettles you more than a slow year does. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | In your family a careful parent or grandparent saved without saying so, and their thrift was a love letter you only read as an adult. You honour them by keeping the habit warm. The enjoyment they kept putting off is the part of the lesson left for you to finish. |
 | `turn_catalyst` | If you play down the steadiness you grew up with, you hold it without trusting it. Open one small savings account this month and see how fast the habit returns. |
 | `turn_friction` | Your counting gets too tight, and you treat each joy as a bill against your future. Spend one planned sum on pure delight. |
@@ -41,7 +42,7 @@
 | `domain_climb.Wealth.recognition` | You save without thinking about it, a little from everything, and spending without a reason feels wrong to you. Careful habits were normal in your first home, which is why you build wealth slowly and steadily, and few people notice until it is large. You enjoy keeping money more than spending it, and a big purchase stays on your mind for weeks. |
 | `domain_climb.Wealth.lived` | As a child you kept your coins and small earnings tucked away, and nobody had to tell you to. By your teens you knew that money kept quietly was money that stayed. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

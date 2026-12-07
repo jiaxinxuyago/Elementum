@@ -1,6 +1,6 @@
 # 劫财在年干 — The Rival at the Year Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/jiecai_year_stem.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,22 +13,23 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The Rival at the Year Gate |
 | `term_zh` | 劫财在年干 |
 | `gate` | Year Gate |
 | `slot_zh` | 年干 |
 | `slot_kind` | stem |
-| `domains` | Wealth · Social |
+| `domains[0]` | Wealth |
+| `domains[1]` | Social |
 | `defline` | The Rival stands at your Year Gate, in plain view. You grew up in a bold family where money moved fast. |
 | `reading` | You measure yourself against the boldest person around you, wanting to be the one who goes first. Nerve won the most praise in the house you grew up in, and you came to treat each challenge as a test. The cost is that you hate being outdone and say yes to risks you would never have chosen alone. |
 | `teaser` | You learned your nerve at a loud family table where everyone competed to be heard, and you still enjoy holding your own in a crowd. |
 | `domain_readings.Wealth` | When you were young, money at home was divided quickly, and whoever spoke first got their share. You learned to match your friends round for round and to back their plans before your own. Splitting fairly still matters more to you than keeping more, and you speak up first when a shared bill arrives. |
 | `domain_readings.Social` | You draw people quickly, warmly and in numbers. You win a crowd of allies, and only a handful of them hold steady when times turn hard. When trouble comes, you find out which is which, because the crowd just watches. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | In your family an adult near your parents' age set the pace with daring, and the children you grew up with shared with you and made claims on you. You love them by matching their nerve and keep a clear count of what you lend them. |
 | `turn_catalyst` | When your nerve sits idle, you let friends take the dares you once took first. Enter one friendly contest this month, and your daring wakes with use. |
 | `turn_friction` | Your boldness gets loud and you spend to keep pace with the people around you. Agree who pays what before the next night out, and keep to it. |
@@ -41,7 +42,7 @@
 | `domain_climb.Social.recognition` | You make friends fast, and within an evening a new group counts you in. Generosity and rivalry sit together in you, and you give to friends freely and race them just as hard. You think more of a friend who beats you at something, and less of one who lets you win. |
 | `domain_climb.Social.lived` | As a child you shared what you had and competed for what you wanted, and other children gathered round you. By your teens you had a wide circle, and the friends closest to you were the ones you had raced hardest. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

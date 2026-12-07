@@ -1,8 +1,8 @@
 # `domains`  ·  by-variable comparison
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **A read-only view.** This page shows one variable across its archetypes. Each word is edited in the md twin of its archetype (the column "Edit in", or the line under each archetype), then synced with `node tools/sync-md-to-station.mjs` in `Elementum_App`. An edit made on this page is not synced, and the next run writes over it. How to: [templates/README.md](../../README.md).
 >
-> GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.
+> GENERATED comparative pivot of the by_axis station: registry fields only, with __ore and TEMPLATED left out. The words live in by_axis/json and are edited in the md twins of by_axis/md, then synced with node tools/sync-md-to-station.mjs.
 
 <!-- GENERATED:datamap:variable START -->
 ## In the data variable map
@@ -29,90 +29,90 @@ Note: Units as counted: 160. A seat names two or three parts of life.
 
 ## GOD (×10)
 
-| Archetype | Key | Value |
-|---|---|---|
-| **The Twin** | 比肩 | Peers · Independence · Self-reliance |
-| **The Rival** | 劫财 | Rivalry · Shared stakes · Boldness |
-| **The Artisan** | 食神 | Expression · Enjoyment · Children |
-| **The Virtuoso** | 伤官 | Talent · Performance · Defiance |
-| **The Horizon** | 偏财 | Opportunity · Ventures · Father |
-| **The Steward** | 正财 | Wealth · Savings · Steady love |
-| **The General** | 七杀 | Pressure · Command · Crisis |
-| **The Magistrate** | 正官 | Career · Status · Order |
-| **The Alchemist** | 偏印 | Learning · Intuition · Solitude |
-| **The Sage** | 正印 | Knowledge · Shelter · Nurture |
+| Archetype | Key | Value | Edit in |
+|---|---|---|---|
+| **The Twin** | 比肩 | Peers · Independence · Self-reliance | [`GOD/bijian.md`](../../by_axis/md/GOD/bijian.md) |
+| **The Rival** | 劫财 | Rivalry · Shared stakes · Boldness | [`GOD/jiecai.md`](../../by_axis/md/GOD/jiecai.md) |
+| **The Artisan** | 食神 | Expression · Enjoyment · Children | [`GOD/shishen.md`](../../by_axis/md/GOD/shishen.md) |
+| **The Virtuoso** | 伤官 | Talent · Performance · Defiance | [`GOD/shangguan.md`](../../by_axis/md/GOD/shangguan.md) |
+| **The Horizon** | 偏财 | Opportunity · Ventures · Father | [`GOD/piancai.md`](../../by_axis/md/GOD/piancai.md) |
+| **The Steward** | 正财 | Wealth · Savings · Steady love | [`GOD/zhengcai.md`](../../by_axis/md/GOD/zhengcai.md) |
+| **The General** | 七杀 | Pressure · Command · Crisis | [`GOD/qisha.md`](../../by_axis/md/GOD/qisha.md) |
+| **The Magistrate** | 正官 | Career · Status · Order | [`GOD/zhengguan.md`](../../by_axis/md/GOD/zhengguan.md) |
+| **The Alchemist** | 偏印 | Learning · Intuition · Solitude | [`GOD/pianyin.md`](../../by_axis/md/GOD/pianyin.md) |
+| **The Sage** | 正印 | Knowledge · Shelter · Nurture | [`GOD/zhengyin.md`](../../by_axis/md/GOD/zhengyin.md) |
 
 ## POSITION (×70)
 
-| Archetype | Key | Value |
-|---|---|---|
-| **The Twin at the Year Gate** | 比肩在年干 | Social · Family |
-| **The Twin inside the Year Gate** | 比肩在年支 | Family · Growth |
-| **The Twin at the Month Gate** | 比肩在月干 | Career · Social |
-| **The Twin inside the Month Gate** | 比肩在月支 | Career · Growth |
-| **The Twin inside the Day Gate** | 比肩在日支 | Love · Social |
-| **The Twin at the Hour Gate** | 比肩在时干 | Growth · Family |
-| **The Twin inside the Hour Gate** | 比肩在时支 | Family · Growth |
-| **The Rival at the Year Gate** | 劫财在年干 | Wealth · Social |
-| **The Rival inside the Year Gate** | 劫财在年支 | Family · Wealth |
-| **The Rival at the Month Gate** | 劫财在月干 | Career · Social |
-| **The Rival inside the Month Gate** | 劫财在月支 | Career · Wealth · Social |
-| **The Rival inside the Day Gate** | 劫财在日支 | Love · Wealth |
-| **The Rival at the Hour Gate** | 劫财在时干 | Wealth · Growth |
-| **The Rival inside the Hour Gate** | 劫财在时支 | Family · Wealth |
-| **The Artisan at the Year Gate** | 食神在年干 | Social · Health |
-| **The Artisan inside the Year Gate** | 食神在年支 | Family · Health |
-| **The Artisan at the Month Gate** | 食神在月干 | Career · Social |
-| **The Artisan inside the Month Gate** | 食神在月支 | Career · Health |
-| **The Artisan inside the Day Gate** | 食神在日支 | Love · Family · Health |
-| **The Artisan at the Hour Gate** | 食神在时干 | Family · Career |
-| **The Artisan inside the Hour Gate** | 食神在时支 | Family · Health |
-| **The Virtuoso at the Year Gate** | 伤官在年干 | Social · Mind |
-| **The Virtuoso inside the Year Gate** | 伤官在年支 | Family · Growth |
-| **The Virtuoso at the Month Gate** | 伤官在月干 | Career · Social |
-| **The Virtuoso inside the Month Gate** | 伤官在月支 | Career · Mind |
-| **The Virtuoso inside the Day Gate** | 伤官在日支 | Love · Mind |
-| **The Virtuoso at the Hour Gate** | 伤官在时干 | Career · Growth |
-| **The Virtuoso inside the Hour Gate** | 伤官在时支 | Family · Mind |
-| **The Horizon at the Year Gate** | 偏财在年干 | Wealth · Family |
-| **The Horizon inside the Year Gate** | 偏财在年支 | Family · Wealth |
-| **The Horizon at the Month Gate** | 偏财在月干 | Career · Wealth · Social |
-| **The Horizon inside the Month Gate** | 偏财在月支 | Career · Wealth |
-| **The Horizon inside the Day Gate** | 偏财在日支 | Love · Social · Wealth |
-| **The Horizon at the Hour Gate** | 偏财在时干 | Wealth · Growth |
-| **The Horizon inside the Hour Gate** | 偏财在时支 | Family · Wealth |
-| **The Steward at the Year Gate** | 正财在年干 | Wealth · Family |
-| **The Steward inside the Year Gate** | 正财在年支 | Family · Wealth |
-| **The Steward at the Month Gate** | 正财在月干 | Career · Wealth |
-| **The Steward inside the Month Gate** | 正财在月支 | Career · Wealth |
-| **The Steward inside the Day Gate** | 正财在日支 | Love · Family |
-| **The Steward at the Hour Gate** | 正财在时干 | Wealth · Family |
-| **The Steward inside the Hour Gate** | 正财在时支 | Family · Health · Wealth |
-| **The General at the Year Gate** | 七杀在年干 | Social · Career |
-| **The General inside the Year Gate** | 七杀在年支 | Family · Growth · Health |
-| **The General at the Month Gate** | 七杀在月干 | Career · Social |
-| **The General inside the Month Gate** | 七杀在月支 | Career · Health |
-| **The General inside the Day Gate** | 七杀在日支 | Love · Health |
-| **The General at the Hour Gate** | 七杀在时干 | Career · Growth · Family |
-| **The General inside the Hour Gate** | 七杀在时支 | Health · Family · Growth |
-| **The Magistrate at the Year Gate** | 正官在年干 | Social · Family |
-| **The Magistrate inside the Year Gate** | 正官在年支 | Family · Growth |
-| **The Magistrate at the Month Gate** | 正官在月干 | Career · Social |
-| **The Magistrate inside the Month Gate** | 正官在月支 | Career · Growth · Social |
-| **The Magistrate inside the Day Gate** | 正官在日支 | Love · Family |
-| **The Magistrate at the Hour Gate** | 正官在时干 | Family · Social · Career |
-| **The Magistrate inside the Hour Gate** | 正官在时支 | Family · Growth |
-| **The Alchemist at the Year Gate** | 偏印在年干 | Mind · Social |
-| **The Alchemist inside the Year Gate** | 偏印在年支 | Family · Mind · Growth |
-| **The Alchemist at the Month Gate** | 偏印在月干 | Career · Mind |
-| **The Alchemist inside the Month Gate** | 偏印在月支 | Mind · Growth · Career |
-| **The Alchemist inside the Day Gate** | 偏印在日支 | Love · Mind |
-| **The Alchemist at the Hour Gate** | 偏印在时干 | Mind · Growth · Career |
-| **The Alchemist inside the Hour Gate** | 偏印在时支 | Family · Mind · Growth |
-| **The Sage at the Year Gate** | 正印在年干 | Family · Mind |
-| **The Sage inside the Year Gate** | 正印在年支 | Family · Growth · Health |
-| **The Sage at the Month Gate** | 正印在月干 | Career · Mind · Social |
-| **The Sage inside the Month Gate** | 正印在月支 | Mind · Career · Growth |
-| **The Sage inside the Day Gate** | 正印在日支 | Love · Family · Health |
-| **The Sage at the Hour Gate** | 正印在时干 | Family · Growth · Mind |
-| **The Sage inside the Hour Gate** | 正印在时支 | Family · Health · Mind |
+| Archetype | Key | Value | Edit in |
+|---|---|---|---|
+| **The Twin at the Year Gate** | 比肩在年干 | Social · Family | [`POSITION/bijian_year_stem.md`](../../by_axis/md/POSITION/bijian_year_stem.md) |
+| **The Twin inside the Year Gate** | 比肩在年支 | Family · Growth | [`POSITION/bijian_year_branch.md`](../../by_axis/md/POSITION/bijian_year_branch.md) |
+| **The Twin at the Month Gate** | 比肩在月干 | Career · Social | [`POSITION/bijian_month_stem.md`](../../by_axis/md/POSITION/bijian_month_stem.md) |
+| **The Twin inside the Month Gate** | 比肩在月支 | Career · Growth | [`POSITION/bijian_month_branch.md`](../../by_axis/md/POSITION/bijian_month_branch.md) |
+| **The Twin inside the Day Gate** | 比肩在日支 | Love · Social | [`POSITION/bijian_day_branch.md`](../../by_axis/md/POSITION/bijian_day_branch.md) |
+| **The Twin at the Hour Gate** | 比肩在时干 | Growth · Family | [`POSITION/bijian_hour_stem.md`](../../by_axis/md/POSITION/bijian_hour_stem.md) |
+| **The Twin inside the Hour Gate** | 比肩在时支 | Family · Growth | [`POSITION/bijian_hour_branch.md`](../../by_axis/md/POSITION/bijian_hour_branch.md) |
+| **The Rival at the Year Gate** | 劫财在年干 | Wealth · Social | [`POSITION/jiecai_year_stem.md`](../../by_axis/md/POSITION/jiecai_year_stem.md) |
+| **The Rival inside the Year Gate** | 劫财在年支 | Family · Wealth | [`POSITION/jiecai_year_branch.md`](../../by_axis/md/POSITION/jiecai_year_branch.md) |
+| **The Rival at the Month Gate** | 劫财在月干 | Career · Social | [`POSITION/jiecai_month_stem.md`](../../by_axis/md/POSITION/jiecai_month_stem.md) |
+| **The Rival inside the Month Gate** | 劫财在月支 | Career · Wealth · Social | [`POSITION/jiecai_month_branch.md`](../../by_axis/md/POSITION/jiecai_month_branch.md) |
+| **The Rival inside the Day Gate** | 劫财在日支 | Love · Wealth | [`POSITION/jiecai_day_branch.md`](../../by_axis/md/POSITION/jiecai_day_branch.md) |
+| **The Rival at the Hour Gate** | 劫财在时干 | Wealth · Growth | [`POSITION/jiecai_hour_stem.md`](../../by_axis/md/POSITION/jiecai_hour_stem.md) |
+| **The Rival inside the Hour Gate** | 劫财在时支 | Family · Wealth | [`POSITION/jiecai_hour_branch.md`](../../by_axis/md/POSITION/jiecai_hour_branch.md) |
+| **The Artisan at the Year Gate** | 食神在年干 | Social · Health | [`POSITION/shishen_year_stem.md`](../../by_axis/md/POSITION/shishen_year_stem.md) |
+| **The Artisan inside the Year Gate** | 食神在年支 | Family · Health | [`POSITION/shishen_year_branch.md`](../../by_axis/md/POSITION/shishen_year_branch.md) |
+| **The Artisan at the Month Gate** | 食神在月干 | Career · Social | [`POSITION/shishen_month_stem.md`](../../by_axis/md/POSITION/shishen_month_stem.md) |
+| **The Artisan inside the Month Gate** | 食神在月支 | Career · Health | [`POSITION/shishen_month_branch.md`](../../by_axis/md/POSITION/shishen_month_branch.md) |
+| **The Artisan inside the Day Gate** | 食神在日支 | Love · Family · Health | [`POSITION/shishen_day_branch.md`](../../by_axis/md/POSITION/shishen_day_branch.md) |
+| **The Artisan at the Hour Gate** | 食神在时干 | Family · Career | [`POSITION/shishen_hour_stem.md`](../../by_axis/md/POSITION/shishen_hour_stem.md) |
+| **The Artisan inside the Hour Gate** | 食神在时支 | Family · Health | [`POSITION/shishen_hour_branch.md`](../../by_axis/md/POSITION/shishen_hour_branch.md) |
+| **The Virtuoso at the Year Gate** | 伤官在年干 | Social · Mind | [`POSITION/shangguan_year_stem.md`](../../by_axis/md/POSITION/shangguan_year_stem.md) |
+| **The Virtuoso inside the Year Gate** | 伤官在年支 | Family · Growth | [`POSITION/shangguan_year_branch.md`](../../by_axis/md/POSITION/shangguan_year_branch.md) |
+| **The Virtuoso at the Month Gate** | 伤官在月干 | Career · Social | [`POSITION/shangguan_month_stem.md`](../../by_axis/md/POSITION/shangguan_month_stem.md) |
+| **The Virtuoso inside the Month Gate** | 伤官在月支 | Career · Mind | [`POSITION/shangguan_month_branch.md`](../../by_axis/md/POSITION/shangguan_month_branch.md) |
+| **The Virtuoso inside the Day Gate** | 伤官在日支 | Love · Mind | [`POSITION/shangguan_day_branch.md`](../../by_axis/md/POSITION/shangguan_day_branch.md) |
+| **The Virtuoso at the Hour Gate** | 伤官在时干 | Career · Growth | [`POSITION/shangguan_hour_stem.md`](../../by_axis/md/POSITION/shangguan_hour_stem.md) |
+| **The Virtuoso inside the Hour Gate** | 伤官在时支 | Family · Mind | [`POSITION/shangguan_hour_branch.md`](../../by_axis/md/POSITION/shangguan_hour_branch.md) |
+| **The Horizon at the Year Gate** | 偏财在年干 | Wealth · Family | [`POSITION/piancai_year_stem.md`](../../by_axis/md/POSITION/piancai_year_stem.md) |
+| **The Horizon inside the Year Gate** | 偏财在年支 | Family · Wealth | [`POSITION/piancai_year_branch.md`](../../by_axis/md/POSITION/piancai_year_branch.md) |
+| **The Horizon at the Month Gate** | 偏财在月干 | Career · Wealth · Social | [`POSITION/piancai_month_stem.md`](../../by_axis/md/POSITION/piancai_month_stem.md) |
+| **The Horizon inside the Month Gate** | 偏财在月支 | Career · Wealth | [`POSITION/piancai_month_branch.md`](../../by_axis/md/POSITION/piancai_month_branch.md) |
+| **The Horizon inside the Day Gate** | 偏财在日支 | Love · Social · Wealth | [`POSITION/piancai_day_branch.md`](../../by_axis/md/POSITION/piancai_day_branch.md) |
+| **The Horizon at the Hour Gate** | 偏财在时干 | Wealth · Growth | [`POSITION/piancai_hour_stem.md`](../../by_axis/md/POSITION/piancai_hour_stem.md) |
+| **The Horizon inside the Hour Gate** | 偏财在时支 | Family · Wealth | [`POSITION/piancai_hour_branch.md`](../../by_axis/md/POSITION/piancai_hour_branch.md) |
+| **The Steward at the Year Gate** | 正财在年干 | Wealth · Family | [`POSITION/zhengcai_year_stem.md`](../../by_axis/md/POSITION/zhengcai_year_stem.md) |
+| **The Steward inside the Year Gate** | 正财在年支 | Family · Wealth | [`POSITION/zhengcai_year_branch.md`](../../by_axis/md/POSITION/zhengcai_year_branch.md) |
+| **The Steward at the Month Gate** | 正财在月干 | Career · Wealth | [`POSITION/zhengcai_month_stem.md`](../../by_axis/md/POSITION/zhengcai_month_stem.md) |
+| **The Steward inside the Month Gate** | 正财在月支 | Career · Wealth | [`POSITION/zhengcai_month_branch.md`](../../by_axis/md/POSITION/zhengcai_month_branch.md) |
+| **The Steward inside the Day Gate** | 正财在日支 | Love · Family | [`POSITION/zhengcai_day_branch.md`](../../by_axis/md/POSITION/zhengcai_day_branch.md) |
+| **The Steward at the Hour Gate** | 正财在时干 | Wealth · Family | [`POSITION/zhengcai_hour_stem.md`](../../by_axis/md/POSITION/zhengcai_hour_stem.md) |
+| **The Steward inside the Hour Gate** | 正财在时支 | Family · Health · Wealth | [`POSITION/zhengcai_hour_branch.md`](../../by_axis/md/POSITION/zhengcai_hour_branch.md) |
+| **The General at the Year Gate** | 七杀在年干 | Social · Career | [`POSITION/qisha_year_stem.md`](../../by_axis/md/POSITION/qisha_year_stem.md) |
+| **The General inside the Year Gate** | 七杀在年支 | Family · Growth · Health | [`POSITION/qisha_year_branch.md`](../../by_axis/md/POSITION/qisha_year_branch.md) |
+| **The General at the Month Gate** | 七杀在月干 | Career · Social | [`POSITION/qisha_month_stem.md`](../../by_axis/md/POSITION/qisha_month_stem.md) |
+| **The General inside the Month Gate** | 七杀在月支 | Career · Health | [`POSITION/qisha_month_branch.md`](../../by_axis/md/POSITION/qisha_month_branch.md) |
+| **The General inside the Day Gate** | 七杀在日支 | Love · Health | [`POSITION/qisha_day_branch.md`](../../by_axis/md/POSITION/qisha_day_branch.md) |
+| **The General at the Hour Gate** | 七杀在时干 | Career · Growth · Family | [`POSITION/qisha_hour_stem.md`](../../by_axis/md/POSITION/qisha_hour_stem.md) |
+| **The General inside the Hour Gate** | 七杀在时支 | Health · Family · Growth | [`POSITION/qisha_hour_branch.md`](../../by_axis/md/POSITION/qisha_hour_branch.md) |
+| **The Magistrate at the Year Gate** | 正官在年干 | Social · Family | [`POSITION/zhengguan_year_stem.md`](../../by_axis/md/POSITION/zhengguan_year_stem.md) |
+| **The Magistrate inside the Year Gate** | 正官在年支 | Family · Growth | [`POSITION/zhengguan_year_branch.md`](../../by_axis/md/POSITION/zhengguan_year_branch.md) |
+| **The Magistrate at the Month Gate** | 正官在月干 | Career · Social | [`POSITION/zhengguan_month_stem.md`](../../by_axis/md/POSITION/zhengguan_month_stem.md) |
+| **The Magistrate inside the Month Gate** | 正官在月支 | Career · Growth · Social | [`POSITION/zhengguan_month_branch.md`](../../by_axis/md/POSITION/zhengguan_month_branch.md) |
+| **The Magistrate inside the Day Gate** | 正官在日支 | Love · Family | [`POSITION/zhengguan_day_branch.md`](../../by_axis/md/POSITION/zhengguan_day_branch.md) |
+| **The Magistrate at the Hour Gate** | 正官在时干 | Family · Social · Career | [`POSITION/zhengguan_hour_stem.md`](../../by_axis/md/POSITION/zhengguan_hour_stem.md) |
+| **The Magistrate inside the Hour Gate** | 正官在时支 | Family · Growth | [`POSITION/zhengguan_hour_branch.md`](../../by_axis/md/POSITION/zhengguan_hour_branch.md) |
+| **The Alchemist at the Year Gate** | 偏印在年干 | Mind · Social | [`POSITION/pianyin_year_stem.md`](../../by_axis/md/POSITION/pianyin_year_stem.md) |
+| **The Alchemist inside the Year Gate** | 偏印在年支 | Family · Mind · Growth | [`POSITION/pianyin_year_branch.md`](../../by_axis/md/POSITION/pianyin_year_branch.md) |
+| **The Alchemist at the Month Gate** | 偏印在月干 | Career · Mind | [`POSITION/pianyin_month_stem.md`](../../by_axis/md/POSITION/pianyin_month_stem.md) |
+| **The Alchemist inside the Month Gate** | 偏印在月支 | Mind · Growth · Career | [`POSITION/pianyin_month_branch.md`](../../by_axis/md/POSITION/pianyin_month_branch.md) |
+| **The Alchemist inside the Day Gate** | 偏印在日支 | Love · Mind | [`POSITION/pianyin_day_branch.md`](../../by_axis/md/POSITION/pianyin_day_branch.md) |
+| **The Alchemist at the Hour Gate** | 偏印在时干 | Mind · Growth · Career | [`POSITION/pianyin_hour_stem.md`](../../by_axis/md/POSITION/pianyin_hour_stem.md) |
+| **The Alchemist inside the Hour Gate** | 偏印在时支 | Family · Mind · Growth | [`POSITION/pianyin_hour_branch.md`](../../by_axis/md/POSITION/pianyin_hour_branch.md) |
+| **The Sage at the Year Gate** | 正印在年干 | Family · Mind | [`POSITION/zhengyin_year_stem.md`](../../by_axis/md/POSITION/zhengyin_year_stem.md) |
+| **The Sage inside the Year Gate** | 正印在年支 | Family · Growth · Health | [`POSITION/zhengyin_year_branch.md`](../../by_axis/md/POSITION/zhengyin_year_branch.md) |
+| **The Sage at the Month Gate** | 正印在月干 | Career · Mind · Social | [`POSITION/zhengyin_month_stem.md`](../../by_axis/md/POSITION/zhengyin_month_stem.md) |
+| **The Sage inside the Month Gate** | 正印在月支 | Mind · Career · Growth | [`POSITION/zhengyin_month_branch.md`](../../by_axis/md/POSITION/zhengyin_month_branch.md) |
+| **The Sage inside the Day Gate** | 正印在日支 | Love · Family · Health | [`POSITION/zhengyin_day_branch.md`](../../by_axis/md/POSITION/zhengyin_day_branch.md) |
+| **The Sage at the Hour Gate** | 正印在时干 | Family · Growth · Mind | [`POSITION/zhengyin_hour_stem.md`](../../by_axis/md/POSITION/zhengyin_hour_stem.md) |
+| **The Sage inside the Hour Gate** | 正印在时支 | Family · Health · Mind | [`POSITION/zhengyin_hour_branch.md`](../../by_axis/md/POSITION/zhengyin_hour_branch.md) |

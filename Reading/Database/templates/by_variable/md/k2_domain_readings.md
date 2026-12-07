@@ -1,8 +1,8 @@
 # `k2_domain_readings`  ·  by-variable comparison
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **A read-only view.** This page shows one variable across its archetypes. Each word is edited in the md twin of its archetype (the column "Edit in", or the line under each archetype), then synced with `node tools/sync-md-to-station.mjs` in `Elementum_App`. An edit made on this page is not synced, and the next run writes over it. How to: [templates/README.md](../../README.md).
 >
-> GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.
+> GENERATED comparative pivot of the by_axis station: registry fields only, with __ore and TEMPLATED left out. The words live in by_axis/json and are edited in the md twins of by_axis/md, then synced with node tools/sync-md-to-station.mjs.
 
 <!-- GENERATED:datamap:variable START -->
 ## In the data variable map
@@ -21,6 +21,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The Twin · 金_比肩
 
+Edit in [`ELEMENT_GOD/金_比肩.md`](../../by_axis/md/ELEMENT_GOD/%E9%87%91_%E6%AF%94%E8%82%A9.md).
+
 | Field | Value |
 |---|---|
 | `Peers` | The people beside you are as keen as you are. They are rivals you respect, colleagues you measure yourself against, and friends who earned their place. Keep two or three whose standards match yours. You get better by rubbing up against them, and that is your social life. |
@@ -28,6 +30,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | `Self-reliance` | You carry your own weight, and the people around you feel it. The practice to add is borrowing well, one tool, one favor, or one opinion at a time. Even your strengths were shaped with other people’s help. |
 
 ### The Rival · 金_劫财
+
+Edit in [`ELEMENT_GOD/金_劫财.md`](../../by_axis/md/ELEMENT_GOD/%E9%87%91_%E5%8A%AB%E8%B4%A2.md).
 
 | Field | Value |
 |---|---|
@@ -37,6 +41,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The Artisan · 金_食神
 
+Edit in [`ELEMENT_GOD/金_食神.md`](../../by_axis/md/ELEMENT_GOD/%E9%87%91_%E9%A3%9F%E7%A5%9E.md).
+
 | Field | Value |
 |---|---|
 | `Expression` | You express yourself through craftsmanship. You make things exactly, place words cleanly, and show your taste in each piece you put out. You don’t need volume. One finished piece says what an hour of talk does not, so keep finishing pieces. |
@@ -44,6 +50,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | `Children` | With children and the people you mentor, you teach through craft. You show them how your hands do it, trust them with tools early, and keep your standards warm. What they take from you is the quiet confidence of making things properly. |
 
 ### The Virtuoso · 金_伤官
+
+Edit in [`ELEMENT_GOD/金_伤官.md`](../../by_axis/md/ELEMENT_GOD/%E9%87%91_%E4%BC%A4%E5%AE%98.md).
 
 | Field | Value |
 |---|---|
@@ -53,6 +61,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The Horizon · 金_偏财
 
+Edit in [`ELEMENT_GOD/金_偏财.md`](../../by_axis/md/ELEMENT_GOD/%E9%87%91_%E5%81%8F%E8%B4%A2.md).
+
 | Field | Value |
 |---|---|
 | `Opportunity` | You spot an opening as clearly as a flaw in ore, in an asset priced too low or a moment others misjudged. Trust your eye and question your appetite. Two ventures you commit to deeply beat ten you only scratch at. |
@@ -60,6 +70,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | `Father` | Your father, or a man in his position, stood for standards, trade, or discipline, and you see his mark in how you value things. Settle your accounts with him. Honoring him counts as payment, and so does forgiving him. |
 
 ### The Steward · 金_正财
+
+Edit in [`ELEMENT_GOD/金_正财.md`](../../by_axis/md/ELEMENT_GOD/%E9%87%91_%E6%AD%A3%E8%B4%A2.md).
 
 | Field | Value |
 |---|---|
@@ -69,6 +81,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The General · 金_七杀
 
+Edit in [`ELEMENT_GOD/金_七杀.md`](../../by_axis/md/ELEMENT_GOD/%E9%87%91_%E4%B8%83%E6%9D%80.md).
+
 | Field | Value |
 |---|---|
 | `Pressure` | Pressure is your forge, and you harden well under loads that crack other people. Look for arenas with real stakes. Comfort dulls you faster than any opponent does. |
@@ -76,6 +90,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | `Crisis` | A crisis makes you simple and effective. You sort what matters, decide, and act. People remember your calm longer than the emergency. Keep one habit for afterward, which is to put your tools in order and talk through what you felt. |
 
 ### The Magistrate · 金_正官
+
+Edit in [`ELEMENT_GOD/金_正官.md`](../../by_axis/md/ELEMENT_GOD/%E9%87%91_%E6%AD%A3%E5%AE%98.md).
 
 | Field | Value |
 |---|---|
@@ -85,6 +101,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The Alchemist · 金_偏印
 
+Edit in [`ELEMENT_GOD/金_偏印.md`](../../by_axis/md/ELEMENT_GOD/%E9%87%91_%E5%81%8F%E5%8D%B0.md).
+
 | Field | Value |
 |---|---|
 | `Learning` | You learn by testing, and you strike each teaching against the evidence before you accept it. You take things in slowly and keep them for good. Choose dense material that is worth the effort, because shallow content wastes your time. |
@@ -92,6 +110,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | `Solitude` | Solitude is your workshop, and your insight forms only with the door closed. Protect those hours without apology. Open the shop some evenings, because what you have refined is worth little until you share it. |
 
 ### The Sage · 金_正印
+
+Edit in [`ELEMENT_GOD/金_正印.md`](../../by_axis/md/ELEMENT_GOD/%E9%87%91_%E6%AD%A3%E5%8D%B0.md).
 
 | Field | Value |
 |---|---|
@@ -101,6 +121,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The Twin · 土_比肩
 
+Edit in [`ELEMENT_GOD/土_比肩.md`](../../by_axis/md/ELEMENT_GOD/%E5%9C%9F_%E6%AF%94%E8%82%A9.md).
+
 | Field | Value |
 |---|---|
 | `Peers` | Your friends are solid people like you, with ground of their own and no designs on yours. Swap help with them freely, the way good neighbors do across a fence. The neighbors you still respect at seventy are the real wealth here. |
@@ -108,6 +130,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | `Self-reliance` | You carry your own troubles and take in other people’s overflow, and you don’t complain about either. Twice a year, let someone else do the shoveling on your side. You stay steadier if you stop being the floor under the whole world as well. |
 
 ### The Rival · 土_劫财
+
+Edit in [`ELEMENT_GOD/土_劫财.md`](../../by_axis/md/ELEMENT_GOD/%E5%9C%9F_%E5%8A%AB%E8%B4%A2.md).
 
 | Field | Value |
 |---|---|
@@ -117,6 +141,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The Artisan · 土_食神
 
+Edit in [`ELEMENT_GOD/土_食神.md`](../../by_axis/md/ELEMENT_GOD/%E5%9C%9F_%E9%A3%9F%E7%A5%9E.md).
+
 | Field | Value |
 |---|---|
 | `Expression` | You express yourself by keeping a good table and a comfortable home, through cooking and the craft of looking after people. It looks humble, and whole families run on what you make each day. |
@@ -124,6 +150,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | `Children` | Children grow sturdy in your care because you feed them on time, hold them warmly, and raise them on a steady rhythm. They bring their own children back to your house one day. Build it with that in mind. |
 
 ### The Virtuoso · 土_伤官
+
+Edit in [`ELEMENT_GOD/土_伤官.md`](../../by_axis/md/ELEMENT_GOD/%E5%9C%9F_%E4%BC%A4%E5%AE%98.md).
 
 | Field | Value |
 |---|---|
@@ -133,6 +161,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The Horizon · 土_偏财
 
+Edit in [`ELEMENT_GOD/土_偏财.md`](../../by_axis/md/ELEMENT_GOD/%E5%9C%9F_%E5%81%8F%E8%B4%A2.md).
+
 | Field | Value |
 |---|---|
 | `Opportunity` | Your best chances are things you are able to touch, such as property, stock on shelves, or a business with a floor and a set of keys. You are right to distrust what exists only on paper. Walk the ground before you buy it, and buy ground more often than promises. |
@@ -140,6 +170,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | `Father` | Your father, or whoever stood in his place, sits at the base of how you acquire things. He was tied to property and providing, or his absence weighed on you. What he built or failed to build shaped the way you go after things. Build yours on what you have checked for yourself. |
 
 ### The Steward · 土_正财
+
+Edit in [`ELEMENT_GOD/土_正财.md`](../../by_axis/md/ELEMENT_GOD/%E5%9C%9F_%E6%AD%A3%E8%B4%A2.md).
 
 | Field | Value |
 |---|---|
@@ -149,6 +181,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The General · 土_七杀
 
+Edit in [`ELEMENT_GOD/土_七杀.md`](../../by_axis/md/ELEMENT_GOD/%E5%9C%9F_%E4%B8%83%E6%9D%80.md).
+
 | Field | Value |
 |---|---|
 | `Pressure` | You turn pressure into something to stand on, and loads that flatten other people steady you. The risk is how much you let pile up. Like a mountain, you crack first where it doesn’t show, so check the strain you have started calling normal. |
@@ -156,6 +190,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | `Crisis` | When things fall apart you stay steady, take the shock, and give other people somewhere to stand. Once it is over, look at what it cost you as well. Even solid ground keeps a record of each quake, and so do you. |
 
 ### The Magistrate · 土_正官
+
+Edit in [`ELEMENT_GOD/土_正官.md`](../../by_axis/md/ELEMENT_GOD/%E5%9C%9F_%E6%AD%A3%E5%AE%98.md).
 
 | Field | Value |
 |---|---|
@@ -165,6 +201,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The Alchemist · 土_偏印
 
+Edit in [`ELEMENT_GOD/土_偏印.md`](../../by_axis/md/ELEMENT_GOD/%E5%9C%9F_%E5%81%8F%E5%8D%B0.md).
+
 | Field | Value |
 |---|---|
 | `Learning` | This Earth feeds you best through learning, and the private kind more than the classroom kind. You study an obsession at midnight or enter a field by the side door. Take one strange subject at a time. What you learn this way outlasts what you learned for a grade. |
@@ -172,6 +210,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | `Solitude` | You need time alone, and you end up taking it whether you plan it or not. When you choose it, your best material comes out of it. When it just happens, you drift away from the people who were waiting for you outside the study. |
 
 ### The Sage · 土_正印
+
+Edit in [`ELEMENT_GOD/土_正印.md`](../../by_axis/md/ELEMENT_GOD/%E5%9C%9F_%E6%AD%A3%E5%8D%B0.md).
 
 | Field | Value |
 |---|---|
@@ -181,6 +221,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The Twin · 木_比肩
 
+Edit in [`ELEMENT_GOD/木_比肩.md`](../../by_axis/md/ELEMENT_GOD/%E6%9C%A8_%E6%AF%94%E8%82%A9.md).
+
 | Field | Value |
 |---|---|
 | `Peers` | Your peers are a grove of people growing in the same direction, each at a different speed. Comparing yourself with them feeds you and poisons you. Lean on the group for shelter, and measure your growth only against your own last year. |
@@ -188,6 +230,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | `Self-reliance` | You stay upright through storms that flatten louder people, and afterward you rarely mention the wind. When you have just moved or started over, let someone prop you up. A gardener stakes a new tree, and accepting that is not dependence. |
 
 ### The Rival · 木_劫财
+
+Edit in [`ELEMENT_GOD/木_劫财.md`](../../by_axis/md/ELEMENT_GOD/%E6%9C%A8_%E5%8A%AB%E8%B4%A2.md).
 
 | Field | Value |
 |---|---|
@@ -197,6 +241,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The Artisan · 木_食神
 
+Edit in [`ELEMENT_GOD/木_食神.md`](../../by_axis/md/ELEMENT_GOD/%E6%9C%A8_%E9%A3%9F%E7%A5%9E.md).
+
 | Field | Value |
 |---|---|
 | `Expression` | What you express ends up as something people get to taste and hold, like a garden, a meal, or a finished project. Make producing a rhythm, not an occasion. An orchard bears because bearing is what it does. |
@@ -204,6 +250,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | `Children` | You are patient with children and students. You feed them, give them space, and let them grow at their own speed rather than yours, and you enjoy the raising more than the results. |
 
 ### The Virtuoso · 木_伤官
+
+Edit in [`ELEMENT_GOD/木_伤官.md`](../../by_axis/md/ELEMENT_GOD/%E6%9C%A8_%E4%BC%A4%E5%AE%98.md).
 
 | Field | Value |
 |---|---|
@@ -213,6 +261,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The Horizon · 木_偏财
 
+Edit in [`ELEMENT_GOD/木_偏财.md`](../../by_axis/md/ELEMENT_GOD/%E6%9C%A8_%E5%81%8F%E8%B4%A2.md).
+
 | Field | Value |
 |---|---|
 | `Opportunity` | You see opportunity where a market is unplanted or a niche is unclaimed, and what others call wilderness looks like fertile ground to you. Go and scout it. Test the soil before you move your whole life there. |
@@ -220,6 +270,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | `Father` | The man who fathered you, or filled that place, was reaching, enterprising, and restless. Keep the reach wherever it shaped you. If it left you without firm footing, put that down yourself. |
 
 ### The Steward · 木_正财
+
+Edit in [`ELEMENT_GOD/木_正财.md`](../../by_axis/md/ELEMENT_GOD/%E6%9C%A8_%E6%AD%A3%E8%B4%A2.md).
 
 | Field | Value |
 |---|---|
@@ -229,6 +281,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The General · 木_七杀
 
+Edit in [`ELEMENT_GOD/木_七杀.md`](../../by_axis/md/ELEMENT_GOD/%E6%9C%A8_%E4%B8%83%E6%9D%80.md).
+
 | Field | Value |
 |---|---|
 | `Pressure` | Pressure makes you grow faster, and deadlines, competition, and expectations work on you the way sunlight works on a plant. Pick the pressures that build you up, and drop the ones that only wear you down. |
@@ -236,6 +290,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | `Crisis` | When a crisis hits, you are the tree people shelter under. You bend, you hold, and you grow back what the storm took. After each one, look after yourself before anyone else, because giving shelter costs you something. |
 
 ### The Magistrate · 木_正官
+
+Edit in [`ELEMENT_GOD/木_正官.md`](../../by_axis/md/ELEMENT_GOD/%E6%9C%A8_%E6%AD%A3%E5%AE%98.md).
 
 | Field | Value |
 |---|---|
@@ -245,6 +301,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The Alchemist · 木_偏印
 
+Edit in [`ELEMENT_GOD/木_偏印.md`](../../by_axis/md/ELEMENT_GOD/%E6%9C%A8_%E5%81%8F%E5%8D%B0.md).
+
 | Field | Value |
 |---|---|
 | `Learning` | You learn slowly and sideways, linking each new thing to what you already know. Formal courses feel too small for you, like a pot around a plant. Let yourself roam across mixed sources, and the combinations you come up with will surprise people. |
@@ -252,6 +310,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | `Solitude` | Time alone is your greenhouse, where ideas get protected warmth before they meet the weather. Take that seclusion without guilt. Then bring your finished thoughts out to where other people get to walk among them. |
 
 ### The Sage · 木_正印
+
+Edit in [`ELEMENT_GOD/木_正印.md`](../../by_axis/md/ELEMENT_GOD/%E6%9C%A8_%E6%AD%A3%E5%8D%B0.md).
 
 | Field | Value |
 |---|---|
@@ -261,6 +321,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The Twin · 水_比肩
 
+Edit in [`ELEMENT_GOD/水_比肩.md`](../../by_axis/md/ELEMENT_GOD/%E6%B0%B4_%E6%AF%94%E8%82%A9.md).
+
 | Field | Value |
 |---|---|
 | `Peers` | Your peers travel beside you, heading the same way by different routes. You pick up companions in each place you pass through. Keep a few for the whole length of the journey, not only the pretty stretches. |
@@ -268,6 +330,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | `Self-reliance` | You go around the obstacles other people need rescuing from, so smoothly that no one notices there was one. Every so often, say the obstacle out loud. You deserve a witness even when you manage alone. |
 
 ### The Rival · 水_劫财
+
+Edit in [`ELEMENT_GOD/水_劫财.md`](../../by_axis/md/ELEMENT_GOD/%E6%B0%B4_%E5%8A%AB%E8%B4%A2.md).
 
 | Field | Value |
 |---|---|
@@ -277,6 +341,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The Artisan · 水_食神
 
+Edit in [`ELEMENT_GOD/水_食神.md`](../../by_axis/md/ELEMENT_GOD/%E6%B0%B4_%E9%A3%9F%E7%A5%9E.md).
+
 | Field | Value |
 |---|---|
 | `Expression` | Writing, conversation, and comfort come out of you daily, like a stream. Producing a lot is natural to you, so give it outlets. Publish it, record it, send it. Your gift pays off once it reaches other people. |
@@ -284,6 +350,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | `Children` | You raise the young in ways they do not see, by listening, softening things, and choosing words that shape them without their noticing. They quote you for life, usually without knowing whose words they are. |
 
 ### The Virtuoso · 水_伤官
+
+Edit in [`ELEMENT_GOD/水_伤官.md`](../../by_axis/md/ELEMENT_GOD/%E6%B0%B4_%E4%BC%A4%E5%AE%98.md).
 
 | Field | Value |
 |---|---|
@@ -293,6 +361,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The Horizon · 水_偏财
 
+Edit in [`ELEMENT_GOD/水_偏财.md`](../../by_axis/md/ELEMENT_GOD/%E6%B0%B4_%E5%81%8F%E8%B4%A2.md).
+
 | Field | Value |
 |---|---|
 | `Opportunity` | Your chances reach you from far off, through distant markets, information on the move, and a shift no one else has felt yet. Act while it is early. Your advantage is timing, and it does not last. |
@@ -300,6 +370,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | `Father` | Your father, or the figure who stood there, was distant or hard to reach, a man of travel or trade whom life carried elsewhere. You get your range from him. A place to tie up and stay is often yours to build. |
 
 ### The Steward · 水_正财
+
+Edit in [`ELEMENT_GOD/水_正财.md`](../../by_axis/md/ELEMENT_GOD/%E6%B0%B4_%E6%AD%A3%E8%B4%A2.md).
 
 | Field | Value |
 |---|---|
@@ -309,6 +381,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The General · 水_七杀
 
+Edit in [`ELEMENT_GOD/水_七杀.md`](../../by_axis/md/ELEMENT_GOD/%E6%B0%B4_%E4%B8%83%E6%9D%80.md).
+
 | Field | Value |
 |---|---|
 | `Pressure` | Pressure sends you deeper. A threat makes you quieter and more exact. Watch for the pressure you keep hidden under the surface, because you need to let a storm out now and again. |
@@ -316,6 +390,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | `Crisis` | A crisis freezes other people and you keep moving. You reroute at once, stay calm on the surface, and pull hard underneath. You save situations quietly and collect no credit for it. Keep a record of your wins somewhere. |
 
 ### The Magistrate · 水_正官
+
+Edit in [`ELEMENT_GOD/水_正官.md`](../../by_axis/md/ELEMENT_GOD/%E6%B0%B4_%E6%AD%A3%E5%AE%98.md).
 
 | Field | Value |
 |---|---|
@@ -325,6 +401,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The Alchemist · 水_偏印
 
+Edit in [`ELEMENT_GOD/水_偏印.md`](../../by_axis/md/ELEMENT_GOD/%E6%B0%B4_%E5%81%8F%E5%8D%B0.md).
+
 | Field | Value |
 |---|---|
 | `Learning` | You learn by going under completely, until you are soaked in a field and the understanding arrives whole. An interruption costs you the lot, so protect those long stretches. Come up for air between them. |
@@ -332,6 +410,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | `Solitude` | Being alone is where you live at depth and do your truest thinking. The danger is that you forget life at the surface is worth feeling too. Plan your return, and bring someone a thing you found down there. |
 
 ### The Sage · 水_正印
+
+Edit in [`ELEMENT_GOD/水_正印.md`](../../by_axis/md/ELEMENT_GOD/%E6%B0%B4_%E6%AD%A3%E5%8D%B0.md).
 
 | Field | Value |
 |---|---|
@@ -341,6 +421,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The Twin · 火_比肩
 
+Edit in [`ELEMENT_GOD/火_比肩.md`](../../by_axis/md/ELEMENT_GOD/%E7%81%AB_%E6%AF%94%E8%82%A9.md).
+
 | Field | Value |
 |---|---|
 | `Peers` | Your peers are as vivid as you are, with loud tables and sparks flying both ways. Comparison between you heats up into rivalry fast. Choose companions who celebrate your blaze and do not compete with you for air. |
@@ -348,6 +430,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | `Self-reliance` | You get yourself going again after setbacks that put other people out, usually overnight. The skill to learn is resting without calling it defeat, the way coals are banked for the night. Then each restart costs you less. |
 
 ### The Rival · 火_劫财
+
+Edit in [`ELEMENT_GOD/火_劫财.md`](../../by_axis/md/ELEMENT_GOD/%E7%81%AB_%E5%8A%AB%E8%B4%A2.md).
 
 | Field | Value |
 |---|---|
@@ -357,6 +441,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The Artisan · 火_食神
 
+Edit in [`ELEMENT_GOD/火_食神.md`](../../by_axis/md/ELEMENT_GOD/%E7%81%AB_%E9%A3%9F%E7%A5%9E.md).
+
 | Field | Value |
 |---|---|
 | `Expression` | You express yourself at a lit table, by cooking, performing, hosting, and celebrating. It is real art, so treat it that way. The gatherings you put together are the memories your whole circle keeps. |
@@ -364,6 +450,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | `Children` | With the young you are the warm hearth, full of fun, food, and festivals. They remember your kitchen as childhood itself. Add one steady ritual to all that sparkle, so they get warmth on a schedule they are able to lean on. |
 
 ### The Virtuoso · 火_伤官
+
+Edit in [`ELEMENT_GOD/火_伤官.md`](../../by_axis/md/ELEMENT_GOD/%E7%81%AB_%E4%BC%A4%E5%AE%98.md).
 
 | Field | Value |
 |---|---|
@@ -373,6 +461,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The Horizon · 火_偏财
 
+Edit in [`ELEMENT_GOD/火_偏财.md`](../../by_axis/md/ELEMENT_GOD/%E7%81%AB_%E5%81%8F%E8%B4%A2.md).
+
 | Field | Value |
 |---|---|
 | `Opportunity` | Chances come to you through people, as a tip over dinner or a partner you met at a party. Keep circulating, because that is honestly how you earn. Write things down before the evening ends. |
@@ -380,6 +470,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | `Father` | Whoever played the father for you was warm and irregular, with charisma, generosity, or absence arriving in bursts. You inherited his shine and his volatility. Spend the first freely, and insure yourself against the second. |
 
 ### The Steward · 火_正财
+
+Edit in [`ELEMENT_GOD/火_正财.md`](../../by_axis/md/ELEMENT_GOD/%E7%81%AB_%E6%AD%A3%E8%B4%A2.md).
 
 | Field | Value |
 |---|---|
@@ -389,6 +481,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The General · 火_七杀
 
+Edit in [`ELEMENT_GOD/火_七杀.md`](../../by_axis/md/ELEMENT_GOD/%E7%81%AB_%E4%B8%83%E6%9D%80.md).
+
 | Field | Value |
 |---|---|
 | `Pressure` | Pressure lights you up, and high stakes turn your heat into focus. When you have no real battle you invent one. Keep a worthy campaign going at any given time, at work or in your body. |
@@ -396,6 +490,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | `Crisis` | In a crisis you move while other people are still weighing it up, and you usually win. Afterward, check who got hurt in the rush, yourself included. |
 
 ### The Magistrate · 火_正官
+
+Edit in [`ELEMENT_GOD/火_正官.md`](../../by_axis/md/ELEMENT_GOD/%E7%81%AB_%E6%AD%A3%E5%AE%98.md).
 
 | Field | Value |
 |---|---|
@@ -405,6 +501,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The Alchemist · 火_偏印
 
+Edit in [`ELEMENT_GOD/火_偏印.md`](../../by_axis/md/ELEMENT_GOD/%E7%81%AB_%E5%81%8F%E5%8D%B0.md).
+
 | Field | Value |
 |---|---|
 | `Learning` | You learn in bursts. For weeks you take in little, then a spark catches and you get through a whole field in days. Respect that cycle. Keep material stacked and ready for when the spark comes. |
@@ -412,6 +510,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | `Solitude` | You need to be alone to see your own flashes of insight, because a crowd washes them out. Set aside real darkness, with evenings unplugged and questions you hold alone. Then carry what you saw back out to people. |
 
 ### The Sage · 火_正印
+
+Edit in [`ELEMENT_GOD/火_正印.md`](../../by_axis/md/ELEMENT_GOD/%E7%81%AB_%E6%AD%A3%E5%8D%B0.md).
 
 | Field | Value |
 |---|---|

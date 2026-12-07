@@ -1,6 +1,6 @@
 # 伤官在时干 — The Virtuoso at the Hour Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/shangguan_hour_stem.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,22 +13,23 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The Virtuoso at the Hour Gate |
 | `term_zh` | 伤官在时干 |
 | `gate` | Hour Gate |
 | `slot_zh` | 时干 |
 | `slot_kind` | stem |
-| `domains` | Career · Growth |
+| `domains[0]` | Career |
+| `domains[1]` | Growth |
 | `defline` | The Virtuoso stands at your Hour Gate, in plain view. Your later years are when people hear you most clearly. |
 | `reading` | From your late forties you speak more freely each year, at a point when most people expect you to ease off. Saying the true thing matters more to you than a title, and you say it in public while some who hold rank resent it. You pass your talent to the people after you, along with your dislike of being told what to do. |
 | `teaser` | You do your boldest work in later life, and you say things plainly enough for the young to quote you. |
 | `domain_readings.Career` | Your filters thin out just as your craft matures, and that mix makes your work dangerous and wonderful at once. You treat each new stretch of work as a fresh start and put your sharpest ideas into it. |
 | `domain_readings.Growth` | You keep growing with an edge as long as you keep changing what you work on and who you do it for. You look for new formats, new audiences and new fights worth having. Sameness dulls you, and each unfamiliar setting turns more of your candour into wisdom. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | You are drawn to gifted, headstrong people, in your family or among the people you teach. They push back on you the way you pushed back on everyone, and you respect them more for it. They take exactly what they need from you, which is how you learned too. |
 | `turn_catalyst` | You leave your best material in the wings, ready and unseen. Say the true thing at your next chance, because it is riper than you think. |
 | `turn_friction` | When you deliver your truths at full wattage, people around you stop listening. Put some warmth in the light and your message lands further. |
@@ -43,7 +44,7 @@
 | `domain_climb.Growth.lived` | In your Late Chapter you have said out loud what the people near you kept quiet about, and rebuilt your way of working around it. You have grown more from each fresh start than in the calmer years before, though every one looked risky to everyone watching. |
 | `domain_climb.Growth.ahead` | Once your Late Chapter opens, you argue with more care, and the people who once called you difficult start calling you wise. You keep your edge in these years by finding one settled idea after another to question. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

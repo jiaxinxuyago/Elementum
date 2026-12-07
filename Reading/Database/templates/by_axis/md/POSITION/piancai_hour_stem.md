@@ -1,6 +1,6 @@
 # 偏财在时干 — The Horizon at the Hour Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/piancai_hour_stem.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,22 +13,23 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The Horizon at the Hour Gate |
 | `term_zh` | 偏财在时干 |
 | `gate` | Hour Gate |
 | `slot_zh` | 时干 |
 | `slot_kind` | stem |
-| `domains` | Wealth · Growth |
+| `domains[0]` | Wealth |
+| `domains[1]` | Growth |
 | `defline` | The Horizon stands at your Hour Gate, in plain view. People see your later years as busy with new chances and new ventures. |
 | `reading` | In your Late Chapter you keep finding openings long after most people have settled. A fresh start keeps you sharp, and you take on a new venture while others your age are winding down. In those years you also give the people coming up behind you more of your time and money than you planned. You care more about what you start than about what you keep. |
 | `teaser` | You keep a wide door open in later life, and you say yes to late ventures and late windfalls. |
 | `domain_readings.Wealth` | You find money through side doors, in new ventures and chances nobody else took. You let it go almost as freely as it arrives and count the trying as part of the return. A small share stays fixed while the rest moves, because money that sits still bores you. |
 | `domain_readings.Growth` | You grow by moving into fields you know nothing about yet, a language or a craft or a new trade. Curiosity works like a muscle for you, and yours stays strong because you keep using it. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | You gather venturesome people around you, the promising ones you mentor and friends who are just starting out. They keep your outlook honest and your calendar full. When you back one of them, you put the amount in writing so the help lasts. |
 | `turn_catalyst` | You keep putting off new ventures, and your world narrows even though your reach has not. Start one this month, small enough to enjoy. |
 | `turn_friction` | If you fund every prospect and take every trip, your openness starts to leak money. Settle your own accounts first, then wander as freely as you like. |
@@ -43,7 +44,7 @@
 | `domain_climb.Growth.lived` | In your Late Chapter you have moved into fresh work and unfamiliar towns, and made friends much younger than you. You have gathered a skill from almost every move, and stayed less settled than anyone expected. |
 | `domain_climb.Growth.ahead` | Once your Late Chapter opens, you widen your world through travel and through work in places that are new to you. You become the one in your family with the newest stories, and the most open to the next change. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

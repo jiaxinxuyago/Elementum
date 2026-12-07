@@ -1,6 +1,6 @@
 # 比肩在年干 — The Twin at the Year Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/bijian_year_stem.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,22 +13,23 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The Twin at the Year Gate |
 | `term_zh` | 比肩在年干 |
 | `gate` | Year Gate |
 | `slot_zh` | 年干 |
 | `slot_kind` | stem |
-| `domains` | Social · Family |
+| `domains[0]` | Social |
+| `domains[1]` | Family |
 | `defline` | The Twin stands at your Year Gate, in plain view. Your family raised you to stand on your own. |
 | `reading` | As a child you were noticed for being capable, and help at home was something you earned. Managing alone won you approval early, and people still meet that capable face first and trust you to carry your share. The cost is that you go without more than the people around you guess, at home and everywhere else. |
 | `teaser` | Independence was the family lesson, and you took it early. You still manage on your own before you ask, even when help is right beside you. |
 | `domain_readings.Social` | You sort your friends early and keep them sorted, a few equals held close and a wide ring kept at handshake distance. People see you as complete, which draws the strong and quietly puts off the needy. Your circle is small by design, and you give each place in it real weight. |
 | `domain_readings.Family` | Your family taught you to stand, and you honour that by standing, meeting duties unasked and giving help you do not owe. You are the relative who never calls in need. Your family reads that silence as distance, when to you it is only managing on your own. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | Someone older in your family made their own way, and their example said more than their words. The friends you grew up with met you as equals. Those level friendships from your childhood are the ones that lasted, and they still hold. |
 | `turn_catalyst` | You underplay the standing you have, so it comes across quieter than it really is. Take one visible stand this season and let your early training show. |
 | `turn_friction` | You lean so hard on self-sufficiency that it turns into a wall with your family on the other side. Open one door you keep guarded. |
@@ -41,7 +42,7 @@
 | `domain_climb.Family.recognition` | You do your part in the family before anyone thinks to ask, and you expect nothing back. Your first home rewarded self-reliance, and you still call your relatives when there is something to offer, rarely when there is something to ask. You stay quieter with them than they want, though you mean the quiet as a kindness. |
 | `domain_climb.Family.lived` | Someone you looked up to at home made a point of standing on their own, and you copied it before you understood it. You asked for less with each year you grew, and the adults around you praised you for it. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

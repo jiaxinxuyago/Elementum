@@ -1,8 +1,8 @@
 # `edge`  ·  by-variable comparison
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **A read-only view.** This page shows one variable across its archetypes. Each word is edited in the md twin of its archetype (the column "Edit in", or the line under each archetype), then synced with `node tools/sync-md-to-station.mjs` in `Elementum_App`. An edit made on this page is not synced, and the next run writes over it. How to: [templates/README.md](../../README.md).
 >
-> GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.
+> GENERATED comparative pivot of the by_axis station: registry fields only, with __ore and TEMPLATED left out. The words live in by_axis/json and are edited in the md twins of by_axis/md, then synced with node tools/sync-md-to-station.mjs.
 
 <!-- GENERATED:datamap:variable START -->
 ## In the data variable map
@@ -28,6 +28,8 @@ Note: Five lines a cell: the lead, three part-of-life lines, the measure line.
 
 ### The Twin · 金_比肩
 
+Edit in [`ELEMENT_GOD/金_比肩.md`](../../by_axis/md/ELEMENT_GOD/%E9%87%91_%E6%AF%94%E8%82%A9.md).
+
 | Field | Value |
 |---|---|
 | `lead` | Metal runs through your family, your growth and your social life. It is the weight you carry at home without being asked, the bar you keep raising in private, and the friend who walks beside people and not ahead of them. |
@@ -35,6 +37,8 @@ Note: Five lines a cell: the lead, three part-of-life lines, the measure line.
 | `metric` | independence |
 
 ### The Rival · 金_劫财
+
+Edit in [`ELEMENT_GOD/金_劫财.md`](../../by_axis/md/ELEMENT_GOD/%E9%87%91_%E5%8A%AB%E8%B4%A2.md).
 
 | Field | Value |
 |---|---|
@@ -44,6 +48,8 @@ Note: Five lines a cell: the lead, three part-of-life lines, the measure line.
 
 ### The Artisan · 金_食神
 
+Edit in [`ELEMENT_GOD/金_食神.md`](../../by_axis/md/ELEMENT_GOD/%E9%87%91_%E9%A3%9F%E7%A5%9E.md).
+
 | Field | Value |
 |---|---|
 | `lead` | Metal runs through your health, your family and your career. It is the slow morning you give its whole length, the thing you made by hand that stays in the family, and the care in your work that shows before it gets named. |
@@ -51,6 +57,8 @@ Note: Five lines a cell: the lead, three part-of-life lines, the measure line.
 | `metric` | warmth |
 
 ### The Virtuoso · 金_伤官
+
+Edit in [`ELEMENT_GOD/金_伤官.md`](../../by_axis/md/ELEMENT_GOD/%E9%87%91_%E4%BC%A4%E5%AE%98.md).
 
 | Field | Value |
 |---|---|
@@ -60,6 +68,8 @@ Note: Five lines a cell: the lead, three part-of-life lines, the measure line.
 
 ### The Horizon · 金_偏财
 
+Edit in [`ELEMENT_GOD/金_偏财.md`](../../by_axis/md/ELEMENT_GOD/%E9%87%91_%E5%81%8F%E8%B4%A2.md).
+
 | Field | Value |
 |---|---|
 | `lead` | Metal runs through your wealth, your family and your social life. It is the deal you spot on the table before the price moves, the eye your family borrows ahead of a big purchase, and the friends made on the road off the map. |
@@ -67,6 +77,8 @@ Note: Five lines a cell: the lead, three part-of-life lines, the measure line.
 | `metric` | ambition |
 
 ### The Steward · 金_正财
+
+Edit in [`ELEMENT_GOD/金_正财.md`](../../by_axis/md/ELEMENT_GOD/%E9%87%91_%E6%AD%A3%E8%B4%A2.md).
 
 | Field | Value |
 |---|---|
@@ -76,6 +88,8 @@ Note: Five lines a cell: the lead, three part-of-life lines, the measure line.
 
 ### The General · 金_七杀
 
+Edit in [`ELEMENT_GOD/金_七杀.md`](../../by_axis/md/ELEMENT_GOD/%E9%87%91_%E4%B8%83%E6%9D%80.md).
+
 | Field | Value |
 |---|---|
 | `lead` | Metal runs through your career, your health and your growth. It is the hand on the wheel when the trouble starts, the second wind that comes once something real is on the line, and the quick call you make first and grow into after. |
@@ -83,6 +97,8 @@ Note: Five lines a cell: the lead, three part-of-life lines, the measure line.
 | `metric` | leadership |
 
 ### The Magistrate · 金_正官
+
+Edit in [`ELEMENT_GOD/金_正官.md`](../../by_axis/md/ELEMENT_GOD/%E9%87%91_%E6%AD%A3%E5%AE%98.md).
 
 | Field | Value |
 |---|---|
@@ -92,6 +108,8 @@ Note: Five lines a cell: the lead, three part-of-life lines, the measure line.
 
 ### The Alchemist · 金_偏印
 
+Edit in [`ELEMENT_GOD/金_偏印.md`](../../by_axis/md/ELEMENT_GOD/%E9%87%91_%E5%81%8F%E5%8D%B0.md).
+
 | Field | Value |
 |---|---|
 | `lead` | Metal runs through your mind, your growth and your career. It is the wrong note you catch while the music sounds fine, the odd way of learning that only works for you, and the fix built from a spare part that holds for good. |
@@ -99,6 +117,8 @@ Note: Five lines a cell: the lead, three part-of-life lines, the measure line.
 | `metric` | intuition |
 
 ### The Sage · 金_正印
+
+Edit in [`ELEMENT_GOD/金_正印.md`](../../by_axis/md/ELEMENT_GOD/%E9%87%91_%E6%AD%A3%E5%8D%B0.md).
 
 | Field | Value |
 |---|---|
@@ -108,6 +128,8 @@ Note: Five lines a cell: the lead, three part-of-life lines, the measure line.
 
 ### The Twin · 土_比肩
 
+Edit in [`ELEMENT_GOD/土_比肩.md`](../../by_axis/md/ELEMENT_GOD/%E5%9C%9F_%E6%AF%94%E8%82%A9.md).
+
 | Field | Value |
 |---|---|
 | `lead` | Earth runs through your family, your growth and your social life. It is the home that is still there when you get back, the slow change that holds once it comes, and the friends who find you where they left you. |
@@ -115,6 +137,8 @@ Note: Five lines a cell: the lead, three part-of-life lines, the measure line.
 | `metric` | independence |
 
 ### The Rival · 土_劫财
+
+Edit in [`ELEMENT_GOD/土_劫财.md`](../../by_axis/md/ELEMENT_GOD/%E5%9C%9F_%E5%8A%AB%E8%B4%A2.md).
 
 | Field | Value |
 |---|---|
@@ -124,6 +148,8 @@ Note: Five lines a cell: the lead, three part-of-life lines, the measure line.
 
 ### The Artisan · 土_食神
 
+Edit in [`ELEMENT_GOD/土_食神.md`](../../by_axis/md/ELEMENT_GOD/%E5%9C%9F_%E9%A3%9F%E7%A5%9E.md).
+
 | Field | Value |
 |---|---|
 | `lead` | Earth runs through your health, your family and your career. It is the full night of sleep after a day of giving, the welcome that reaches the door before you do, and the work you make slowly and well enough to be kept. |
@@ -131,6 +157,8 @@ Note: Five lines a cell: the lead, three part-of-life lines, the measure line.
 | `metric` | warmth |
 
 ### The Virtuoso · 土_伤官
+
+Edit in [`ELEMENT_GOD/土_伤官.md`](../../by_axis/md/ELEMENT_GOD/%E5%9C%9F_%E4%BC%A4%E5%AE%98.md).
 
 | Field | Value |
 |---|---|
@@ -140,6 +168,8 @@ Note: Five lines a cell: the lead, three part-of-life lines, the measure line.
 
 ### The Horizon · 土_偏财
 
+Edit in [`ELEMENT_GOD/土_偏财.md`](../../by_axis/md/ELEMENT_GOD/%E5%9C%9F_%E5%81%8F%E8%B4%A2.md).
+
 | Field | Value |
 |---|---|
 | `lead` | Earth runs through your wealth, your family and your social life. It is the chance you spot while it is still far off, the good year that becomes a gift for everyone at home, and the windfall you hand round before it has cooled. |
@@ -147,6 +177,8 @@ Note: Five lines a cell: the lead, three part-of-life lines, the measure line.
 | `metric` | ambition |
 
 ### The Steward · 土_正财
+
+Edit in [`ELEMENT_GOD/土_正财.md`](../../by_axis/md/ELEMENT_GOD/%E5%9C%9F_%E6%AD%A3%E8%B4%A2.md).
 
 | Field | Value |
 |---|---|
@@ -156,6 +188,8 @@ Note: Five lines a cell: the lead, three part-of-life lines, the measure line.
 
 ### The General · 土_七杀
 
+Edit in [`ELEMENT_GOD/土_七杀.md`](../../by_axis/md/ELEMENT_GOD/%E5%9C%9F_%E4%B8%83%E6%9D%80.md).
+
 | Field | Value |
 |---|---|
 | `lead` | Earth runs through your career, your health and your growth. It is the hard call that lands on your desk and ends there, the pulse that stays slow while the day falls apart, and the long wait you sit through because you packed for it. |
@@ -163,6 +197,8 @@ Note: Five lines a cell: the lead, three part-of-life lines, the measure line.
 | `metric` | leadership |
 
 ### The Magistrate · 土_正官
+
+Edit in [`ELEMENT_GOD/土_正官.md`](../../by_axis/md/ELEMENT_GOD/%E5%9C%9F_%E6%AD%A3%E5%AE%98.md).
 
 | Field | Value |
 |---|---|
@@ -172,6 +208,8 @@ Note: Five lines a cell: the lead, three part-of-life lines, the measure line.
 
 ### The Alchemist · 土_偏印
 
+Edit in [`ELEMENT_GOD/土_偏印.md`](../../by_axis/md/ELEMENT_GOD/%E5%9C%9F_%E5%81%8F%E5%8D%B0.md).
+
 | Field | Value |
 |---|---|
 | `lead` | Earth runs through your mind, your growth and your career. It is the idea you work out in your own strange way, the skill you picked up without a teacher and kept to yourself, and the meaning you catch under the words in a meeting. |
@@ -179,6 +217,8 @@ Note: Five lines a cell: the lead, three part-of-life lines, the measure line.
 | `metric` | intuition |
 
 ### The Sage · 土_正印
+
+Edit in [`ELEMENT_GOD/土_正印.md`](../../by_axis/md/ELEMENT_GOD/%E5%9C%9F_%E6%AD%A3%E5%8D%B0.md).
 
 | Field | Value |
 |---|---|
@@ -188,6 +228,8 @@ Note: Five lines a cell: the lead, three part-of-life lines, the measure line.
 
 ### The Twin · 木_比肩
 
+Edit in [`ELEMENT_GOD/木_比肩.md`](../../by_axis/md/ELEMENT_GOD/%E6%9C%A8_%E6%AF%94%E8%82%A9.md).
+
 | Field | Value |
 |---|---|
 | `lead` | Wood runs through your family, your growth and your social life. It is the calm of standing on your own at home, the pace you keep while the street rushes past, and the friend whose voice stays the same in every crowd. |
@@ -195,6 +237,8 @@ Note: Five lines a cell: the lead, three part-of-life lines, the measure line.
 | `metric` | independence |
 
 ### The Rival · 木_劫财
+
+Edit in [`ELEMENT_GOD/木_劫财.md`](../../by_axis/md/ELEMENT_GOD/%E6%9C%A8_%E5%8A%AB%E8%B4%A2.md).
 
 | Field | Value |
 |---|---|
@@ -204,6 +248,8 @@ Note: Five lines a cell: the lead, three part-of-life lines, the measure line.
 
 ### The Artisan · 木_食神
 
+Edit in [`ELEMENT_GOD/木_食神.md`](../../by_axis/md/ELEMENT_GOD/%E6%9C%A8_%E9%A3%9F%E7%A5%9E.md).
+
 | Field | Value |
 |---|---|
 | `lead` | Wood runs through your health, your family and your career. It is the slow pulse a bad day cannot speed up, the lamp left on for whoever comes home late, and the work that arrives finished while the loud ones still talk. |
@@ -211,6 +257,8 @@ Note: Five lines a cell: the lead, three part-of-life lines, the measure line.
 | `metric` | warmth |
 
 ### The Virtuoso · 木_伤官
+
+Edit in [`ELEMENT_GOD/木_伤官.md`](../../by_axis/md/ELEMENT_GOD/%E6%9C%A8_%E4%BC%A4%E5%AE%98.md).
 
 | Field | Value |
 |---|---|
@@ -220,6 +268,8 @@ Note: Five lines a cell: the lead, three part-of-life lines, the measure line.
 
 ### The Horizon · 木_偏财
 
+Edit in [`ELEMENT_GOD/木_偏财.md`](../../by_axis/md/ELEMENT_GOD/%E6%9C%A8_%E5%81%8F%E8%B4%A2.md).
+
 | Field | Value |
 |---|---|
 | `lead` | Wood runs through your wealth, your family and your social life. It is the opening you see before the sign is up, the hand at home that gives without a second thought, and the trip your friends still weigh while you are already packed. |
@@ -227,6 +277,8 @@ Note: Five lines a cell: the lead, three part-of-life lines, the measure line.
 | `metric` | ambition |
 
 ### The Steward · 木_正财
+
+Edit in [`ELEMENT_GOD/木_正财.md`](../../by_axis/md/ELEMENT_GOD/%E6%9C%A8_%E6%AD%A3%E8%B4%A2.md).
 
 | Field | Value |
 |---|---|
@@ -236,6 +288,8 @@ Note: Five lines a cell: the lead, three part-of-life lines, the measure line.
 
 ### The General · 木_七杀
 
+Edit in [`ELEMENT_GOD/木_七杀.md`](../../by_axis/md/ELEMENT_GOD/%E6%9C%A8_%E4%B8%83%E6%9D%80.md).
+
 | Field | Value |
 |---|---|
 | `lead` | Wood runs through your career, your health and your growth. It is the hard stretch at work that feels smaller once begun, the mornings you train for a day not yet here, and the pressure that finds you calm when others shake. |
@@ -243,6 +297,8 @@ Note: Five lines a cell: the lead, three part-of-life lines, the measure line.
 | `metric` | leadership |
 
 ### The Magistrate · 木_正官
+
+Edit in [`ELEMENT_GOD/木_正官.md`](../../by_axis/md/ELEMENT_GOD/%E6%9C%A8_%E6%AD%A3%E5%AE%98.md).
 
 | Field | Value |
 |---|---|
@@ -252,6 +308,8 @@ Note: Five lines a cell: the lead, three part-of-life lines, the measure line.
 
 ### The Alchemist · 木_偏印
 
+Edit in [`ELEMENT_GOD/木_偏印.md`](../../by_axis/md/ELEMENT_GOD/%E6%9C%A8_%E5%81%8F%E5%8D%B0.md).
+
 | Field | Value |
 |---|---|
 | `lead` | Wood runs through your mind, your growth and your career. It is the far-apart things in your head that fit together, the next you that slips in by a side door, and the shift at work you feel while others still miss it. |
@@ -259,6 +317,8 @@ Note: Five lines a cell: the lead, three part-of-life lines, the measure line.
 | `metric` | intuition |
 
 ### The Sage · 木_正印
+
+Edit in [`ELEMENT_GOD/木_正印.md`](../../by_axis/md/ELEMENT_GOD/%E6%9C%A8_%E6%AD%A3%E5%8D%B0.md).
 
 | Field | Value |
 |---|---|
@@ -268,6 +328,8 @@ Note: Five lines a cell: the lead, three part-of-life lines, the measure line.
 
 ### The Twin · 水_比肩
 
+Edit in [`ELEMENT_GOD/水_比肩.md`](../../by_axis/md/ELEMENT_GOD/%E6%B0%B4_%E6%AF%94%E8%82%A9.md).
+
 | Field | Value |
 |---|---|
 | `lead` | Water runs through your family, your growth and your social life. It is the same you who comes home on good days and bad, the choice you make alone and stand by either way, and the friends you choose when being alone already suited you. |
@@ -275,6 +337,8 @@ Note: Five lines a cell: the lead, three part-of-life lines, the measure line.
 | `metric` | independence |
 
 ### The Rival · 水_劫财
+
+Edit in [`ELEMENT_GOD/水_劫财.md`](../../by_axis/md/ELEMENT_GOD/%E6%B0%B4_%E5%8A%AB%E8%B4%A2.md).
 
 | Field | Value |
 |---|---|
@@ -284,6 +348,8 @@ Note: Five lines a cell: the lead, three part-of-life lines, the measure line.
 
 ### The Artisan · 水_食神
 
+Edit in [`ELEMENT_GOD/水_食神.md`](../../by_axis/md/ELEMENT_GOD/%E6%B0%B4_%E9%A3%9F%E7%A5%9E.md).
+
 | Field | Value |
 |---|---|
 | `lead` | Water runs through your health, your family and your career. It is the nap you let yourself take without a reason, the warmth at home that nobody has to earn, and the work you make with a light hand and all your care. |
@@ -291,6 +357,8 @@ Note: Five lines a cell: the lead, three part-of-life lines, the measure line.
 | `metric` | warmth |
 
 ### The Virtuoso · 水_伤官
+
+Edit in [`ELEMENT_GOD/水_伤官.md`](../../by_axis/md/ELEMENT_GOD/%E6%B0%B4_%E4%BC%A4%E5%AE%98.md).
 
 | Field | Value |
 |---|---|
@@ -300,6 +368,8 @@ Note: Five lines a cell: the lead, three part-of-life lines, the measure line.
 
 ### The Horizon · 水_偏财
 
+Edit in [`ELEMENT_GOD/水_偏财.md`](../../by_axis/md/ELEMENT_GOD/%E6%B0%B4_%E5%81%8F%E8%B4%A2.md).
+
 | Field | Value |
 |---|---|
 | `lead` | Water runs through your wealth, your family and your social life. It is the chance from far away that still pays off, the home that comes with you to whatever city is next, and the stranger who sits down beside you and leaves a friend. |
@@ -307,6 +377,8 @@ Note: Five lines a cell: the lead, three part-of-life lines, the measure line.
 | `metric` | ambition |
 
 ### The Steward · 水_正财
+
+Edit in [`ELEMENT_GOD/水_正财.md`](../../by_axis/md/ELEMENT_GOD/%E6%B0%B4_%E6%AD%A3%E8%B4%A2.md).
 
 | Field | Value |
 |---|---|
@@ -316,6 +388,8 @@ Note: Five lines a cell: the lead, three part-of-life lines, the measure line.
 
 ### The General · 水_七杀
 
+Edit in [`ELEMENT_GOD/水_七杀.md`](../../by_axis/md/ELEMENT_GOD/%E6%B0%B4_%E4%B8%83%E6%9D%80.md).
+
 | Field | Value |
 |---|---|
 | `lead` | Water runs through your career, your health and your growth. It is the cool that comes over you when voices rise, the straight look you take at what your body is telling you, and the one quiet move that changes everything after it. |
@@ -323,6 +397,8 @@ Note: Five lines a cell: the lead, three part-of-life lines, the measure line.
 | `metric` | leadership |
 
 ### The Magistrate · 水_正官
+
+Edit in [`ELEMENT_GOD/水_正官.md`](../../by_axis/md/ELEMENT_GOD/%E6%B0%B4_%E6%AD%A3%E5%AE%98.md).
 
 | Field | Value |
 |---|---|
@@ -332,6 +408,8 @@ Note: Five lines a cell: the lead, three part-of-life lines, the measure line.
 
 ### The Alchemist · 水_偏印
 
+Edit in [`ELEMENT_GOD/水_偏印.md`](../../by_axis/md/ELEMENT_GOD/%E6%B0%B4_%E5%81%8F%E5%8D%B0.md).
+
 | Field | Value |
 |---|---|
 | `lead` | Water runs through your mind, your growth and your career. It is the question you keep asking after the easy answer has come, the skill you learned your own way and own for good, and the read you have on someone before the handshake ends. |
@@ -339,6 +417,8 @@ Note: Five lines a cell: the lead, three part-of-life lines, the measure line.
 | `metric` | intuition |
 
 ### The Sage · 水_正印
+
+Edit in [`ELEMENT_GOD/水_正印.md`](../../by_axis/md/ELEMENT_GOD/%E6%B0%B4_%E6%AD%A3%E5%8D%B0.md).
 
 | Field | Value |
 |---|---|
@@ -348,6 +428,8 @@ Note: Five lines a cell: the lead, three part-of-life lines, the measure line.
 
 ### The Twin · 火_比肩
 
+Edit in [`ELEMENT_GOD/火_比肩.md`](../../by_axis/md/ELEMENT_GOD/%E7%81%AB_%E6%AF%94%E8%82%A9.md).
+
 | Field | Value |
 |---|---|
 | `lead` | Fire runs through your family, your growth and your social life. It is the mood you bring home whatever the day did, the setback you are past while others still discuss it, and the same you that each of your friends gets. |
@@ -355,6 +437,8 @@ Note: Five lines a cell: the lead, three part-of-life lines, the measure line.
 | `metric` | independence |
 
 ### The Rival · 火_劫财
+
+Edit in [`ELEMENT_GOD/火_劫财.md`](../../by_axis/md/ELEMENT_GOD/%E7%81%AB_%E5%8A%AB%E8%B4%A2.md).
 
 | Field | Value |
 |---|---|
@@ -364,6 +448,8 @@ Note: Five lines a cell: the lead, three part-of-life lines, the measure line.
 
 ### The Artisan · 火_食神
 
+Edit in [`ELEMENT_GOD/火_食神.md`](../../by_axis/md/ELEMENT_GOD/%E7%81%AB_%E9%A3%9F%E7%A5%9E.md).
+
 | Field | Value |
 |---|---|
 | `lead` | Fire runs through your health, your family and your career. It is the deep sleep that comes when nothing in you is forced, the small thing you hand over before anyone asks, and the work that goes easily because you liked making it. |
@@ -371,6 +457,8 @@ Note: Five lines a cell: the lead, three part-of-life lines, the measure line.
 | `metric` | warmth |
 
 ### The Virtuoso · 火_伤官
+
+Edit in [`ELEMENT_GOD/火_伤官.md`](../../by_axis/md/ELEMENT_GOD/%E7%81%AB_%E4%BC%A4%E5%AE%98.md).
 
 | Field | Value |
 |---|---|
@@ -380,6 +468,8 @@ Note: Five lines a cell: the lead, three part-of-life lines, the measure line.
 
 ### The Horizon · 火_偏财
 
+Edit in [`ELEMENT_GOD/火_偏财.md`](../../by_axis/md/ELEMENT_GOD/%E7%81%AB_%E5%81%8F%E8%B4%A2.md).
+
 | Field | Value |
 |---|---|
 | `lead` | Fire runs through your wealth, your family and your social life. It is the chance you spot while it is still small and cheap, the home that always makes space for another chair, and the stranger who is a friend before the evening ends. |
@@ -387,6 +477,8 @@ Note: Five lines a cell: the lead, three part-of-life lines, the measure line.
 | `metric` | ambition |
 
 ### The Steward · 火_正财
+
+Edit in [`ELEMENT_GOD/火_正财.md`](../../by_axis/md/ELEMENT_GOD/%E7%81%AB_%E6%AD%A3%E8%B4%A2.md).
 
 | Field | Value |
 |---|---|
@@ -396,6 +488,8 @@ Note: Five lines a cell: the lead, three part-of-life lines, the measure line.
 
 ### The General · 火_七杀
 
+Edit in [`ELEMENT_GOD/火_七杀.md`](../../by_axis/md/ELEMENT_GOD/%E7%81%AB_%E4%B8%83%E6%9D%80.md).
+
 | Field | Value |
 |---|---|
 | `lead` | Fire runs through your career, your health and your growth. It is the hard week that wakes you up, the body that finds its second wind when the stakes are real, and the deadline that gets more out of you than you planned to give. |
@@ -403,6 +497,8 @@ Note: Five lines a cell: the lead, three part-of-life lines, the measure line.
 | `metric` | leadership |
 
 ### The Magistrate · 火_正官
+
+Edit in [`ELEMENT_GOD/火_正官.md`](../../by_axis/md/ELEMENT_GOD/%E7%81%AB_%E6%AD%A3%E5%AE%98.md).
 
 | Field | Value |
 |---|---|
@@ -412,6 +508,8 @@ Note: Five lines a cell: the lead, three part-of-life lines, the measure line.
 
 ### The Alchemist · 火_偏印
 
+Edit in [`ELEMENT_GOD/火_偏印.md`](../../by_axis/md/ELEMENT_GOD/%E7%81%AB_%E5%81%8F%E5%8D%B0.md).
+
 | Field | Value |
 |---|---|
 | `lead` | Fire runs through your mind, your growth and your career. It is the feeling you trust before the reasons show up, the person you are quietly turning into before anyone notices, and the finished thing you see while the page is still empty. |
@@ -419,6 +517,8 @@ Note: Five lines a cell: the lead, three part-of-life lines, the measure line.
 | `metric` | intuition |
 
 ### The Sage · 火_正印
+
+Edit in [`ELEMENT_GOD/火_正印.md`](../../by_axis/md/ELEMENT_GOD/%E7%81%AB_%E6%AD%A3%E5%8D%B0.md).
 
 | Field | Value |
 |---|---|

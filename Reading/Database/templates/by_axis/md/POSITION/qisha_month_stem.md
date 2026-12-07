@@ -1,6 +1,6 @@
 # 七杀在月干 — The General at the Month Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/qisha_month_stem.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,22 +13,23 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The General at the Month Gate |
 | `term_zh` | 七杀在月干 |
 | `gate` | Month Gate |
 | `slot_zh` | 月干 |
 | `slot_kind` | stem |
-| `domains` | Career · Social |
+| `domains[0]` | Career |
+| `domains[1]` | Social |
 | `defline` | The General stands at your Month Gate, in plain view. At work people see someone who can handle pressure. |
 | `reading` | In study and at work you meet pressure head on, and you step forward when a task turns hard. You stay level when things go wrong, and people trust you with serious work sooner than your age suggests. The cost is that you take on more than your share, and teachers and managers get used to handing it to you. |
 | `teaser` | You give off command at work before you speak, and you choose jobs with real stakes. You rise fastest in the places where others crack. |
 | `domain_readings.Career` | You are drawn to high-stakes work like operations, crises and leading under strain. You take the task nobody wants and finish it, and that is how your name spreads. Your strength goes furthest on the battles worth it, with the skirmishes left to others. You build real authority one finished crisis at a time. |
 | `domain_readings.Social` | You earn respect from colleagues first and warmth second, and you build your working circle from proven people. Your intensity scares off casual people and draws in the serious ones. You keep one irreverent friend close by, a court jester you trust to laugh at you. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | You trust the colleagues and classmates who shared hard projects with you, and they stay loyal because that loyalty was earned under fire. If your parents worry about your workload in these years, your results reassure them more than your schedule does. |
 | `turn_catalyst` | You hold this side of yourself back and let others make the hard calls at work that you could make. Take charge of one difficult job this quarter. |
 | `turn_friction` | When command takes over, you run your days like an operation and manage meetings, people and even your evenings. Stand down fully one day a week. |
@@ -43,7 +44,7 @@
 | `domain_climb.Social.lived` | Since your late teens you have made your firmest friends in a tough job or a demanding team, among the people you worked beside. You have come out of each hard stretch with an ally who answers your call at any hour. |
 | `domain_climb.Social.lived_past` | In your Rising Chapter your closest friends were the people you worked hardest beside, in a tough job or a demanding team. You came out of each hard stretch with an ally who answered your call at any hour. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

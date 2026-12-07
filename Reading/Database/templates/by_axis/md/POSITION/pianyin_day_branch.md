@@ -1,6 +1,6 @@
 # 偏印在日支 — The Alchemist inside the Day Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/pianyin_day_branch.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,22 +13,23 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The Alchemist inside the Day Gate |
 | `term_zh` | 偏印在日支 |
 | `gate` | Day Gate |
 | `slot_zh` | 日支 |
 | `slot_kind` | branch |
-| `domains` | Love · Mind |
+| `domains[0]` | Love |
+| `domains[1]` | Mind |
 | `defline` | The Alchemist lives inside your Day Gate, the seat of your partner. Your closest life keeps a quiet corner of its own. |
 | `reading` | You want someone close and hours that belong to you alone, and you need both. You go quiet for long stretches without meaning anything by it, and anyone who reads that quiet as coldness wears you down. Those stretches are your thinking time, kept private. Through your Home Chapter you keep a rhythm of company and solitude, most at ease with people who leave your silences alone. |
 | `teaser` | You look for a partner who respects your moods and keeps breathing space inside the closeness. You want love to work like two studies joined by a single door. |
 | `domain_readings.Love` | You fall for a mind before a face, and love grows for you through long talks on subjects most people skip. A partner who follows your thinking wins you more surely than one who flatters you. |
 | `domain_readings.Mind` | Even with someone you love, you think things through alone and speak once you have reached a conclusion. You bring the people closest to you the finished thought rather than the first reaction, which is why a question asked over dinner gets its full answer a week later. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | The partner who suits you treats your solitude as something you share, and guards it. You trust the friends and relatives who explain you to people who find you puzzling, and you count that translating as an act of devotion. |
 | `turn_catalyst` | When your private side runs low, you give every free hour to others and lose the quiet you think in. Keep one hour a day for yourself. |
 | `turn_friction` | You shut yourself away once privacy takes over, and anyone close to you sees you without reaching you. Come out first this week with one thing to share. |
@@ -45,7 +46,7 @@
 | `domain_climb.Mind.ahead` | From your mid-thirties your thinking deepens and turns toward a single subject you have circled for years. You share more of the work in progress with a partner in these years, and your thinking sharpens for it. |
 | `domain_climb.Mind.lived_past` | From your mid-thirties to your late forties your clearest thinking happened alone with a subject, late at night or on long walks by yourself. In those hours you built a command of one unusual field that almost nobody near you followed. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

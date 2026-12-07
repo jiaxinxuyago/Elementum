@@ -1,6 +1,6 @@
 # 比肩在月支 — The Twin inside the Month Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/bijian_month_branch.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,22 +13,23 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The Twin inside the Month Gate |
 | `term_zh` | 比肩在月支 |
 | `gate` | Month Gate |
 | `slot_zh` | 月支 |
 | `slot_kind` | branch |
-| `domains` | Career · Growth |
+| `domains[0]` | Career |
+| `domains[1]` | Growth |
 | `defline` | The Twin holds your strongest seat, inside your Month Gate. Your working years run on your own effort. |
 | `reading` | Under everything you do at work and in study sits a need to own it, the skill and the result and the name on it. Depending on anyone feels like losing yourself, which is why you put your effort where nobody else can claim it. You finish later than you would beside one trusted colleague, and you accept the delay as the price of owning the result. |
 | `teaser` | You run on your own engine, and what you build without rescue holds. |
 | `domain_readings.Career` | You drive your own career and set your own standards, and you want the whole job, not a share of it. You flourish where your freedom is real and stall where it is only for show. When you weigh a job, the freedom it gives you matters more than the salary. |
 | `domain_readings.Growth` | You grow by owning your mastery outright, with skills no one can reassign and a name no one can water down. You stop improving when you go it alone past the point where you are still learning. You keep raising your ceiling whenever you pick a teacher on purpose, the way you pick a tool. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | The working partnerships you keep are with colleagues and classmates who stand level with you, and they last because neither of you is junior. If your parents read your independence as distance, they misread it, because your drive is not a rejection of them. |
 | `turn_catalyst` | You idle below your full power and spend capable years waiting for permission no one needs to give. Start the thing you have been waiting on this month. |
 | `turn_friction` | You push so hard that you renegotiate every joint project into solo work, buying speed with isolation. Keep one true working partnership in good repair. |
@@ -43,7 +44,7 @@
 | `domain_climb.Growth.lived` | Since your late teens you have made a handful of skills fully your own, each one carried past a plateau by a peer as stubborn as you. You owe those few peers more thanks than you have given them. |
 | `domain_climb.Growth.lived_past` | Through your Rising Chapter you made a handful of skills fully your own, each one carried past a plateau by a peer as stubborn as you. You left those years owing more thanks than you ever gave to the few peers who got you moving. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

@@ -1,6 +1,6 @@
 # 偏印在时支 — The Alchemist inside the Hour Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/pianyin_hour_branch.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,23 +13,25 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The Alchemist inside the Hour Gate |
 | `term_zh` | 偏印在时支 |
 | `gate` | Hour Gate |
 | `slot_zh` | 时支 |
 | `slot_kind` | branch |
-| `domains` | Family · Mind · Growth |
+| `domains[0]` | Family |
+| `domains[1]` | Mind |
+| `domains[2]` | Growth |
 | `defline` | The Alchemist lives inside your Hour Gate. Your later years turn inward, toward study and a quiet you choose. |
 | `reading` | In your Late Chapter you gather your days around a few deep interests and let the rest fall away. You trust what you have worked out alone, following your own questions further each year instead of chasing the views of others. The people after you get your thinking slowly, in long talks more than lessons. You are hardest to reach on the very days someone needs you, and you know it. |
 | `teaser` | You spend your later years in an inner library of study, intuition and chosen quiet. Age suits you, because depth is the one thing you own that only grows. |
 | `domain_readings.Family` | You keep a home where a shut door is respected, and your ties there stay calm and lasting. You come out of your study for meals and conversation, and the people around you know you by those returns. |
 | `domain_readings.Mind` | Your mind works best on one hard question at a time, turned over in private for months. You keep one habit that takes your thinking outward, such as writing letters, and it keeps your ideas from going stale. |
 | `domain_readings.Growth` | You grow by boiling down what you have learned until only what mattered is left. You refine more than you collect, and you share what comes out clear with the people who ask for it. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | You let one or two people into your private study, the ones who understand your silences and could be trusted with your notebooks. You need no more than that. What you know reaches others only through that kind of close apprenticeship. |
 | `turn_catalyst` | You fill your days with errands when your depth runs low, and you stop thinking anything through. Give one question a whole quiet morning this week. |
 | `turn_friction` | When this side of you takes over, you hoard what you know and keep your notebooks shut. Leave one out this month where others can read it. |
@@ -48,7 +50,7 @@
 | `domain_climb.Growth.lived` | By your Late Chapter you have dropped the commitments you took on from habit, the groups and roles that once filled your weeks. You have returned every day to the private practices that remain, and they have given you more than anything new. |
 | `domain_climb.Growth.ahead` | Through your Late Chapter you grow by distilling what you already know, until years of odd learning come down to a few clear ideas. You put those ideas into plain words for the people after you, and they go on using them long after you have worked them out. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

@@ -1,6 +1,6 @@
 # 己 — The Field  ·  STEM archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/STEM/ji.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED / LIVE corpus ×10 (per-field status in REA_16 §2c). dm_claims and dm_mechanism remain candidates until their construct is ruled.
 
@@ -13,16 +13,19 @@
 | **status** | manifesto + inscription: axis LOCKED STEM ×10 (identity-seal, owner 2026-08-03) — invariant under band/pattern; band nuance = yourNature_desc (R4) · gifts/shadows: DOOR-TAGGED ×7 (owner 2026-09-15, REA_02 §5h; the ten-stem remap, audited) · gifts/shadows/door_note HIBERNATING in __ore.retired_2026-10-17_diagnosis (owner 2026-10-17, P4 v4 diagnosis) |
 | **sources** | Elementum_App/src/content/archetypeSource.js · src/content/reading/readingContent.js (DM_READING) · buildIdentity |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `archetype_name` | The Field |
 | `manifesto` | Patient, receptive, quiet · You are the Earth that turns what it holds into growth. |
 | `inscription` | Everything you tend grows, and the harvest goes home in other people's hands. |
-| `stem_keywords` | Nurturing · Patient · Receptive |
+| `stem_keywords[0]` | Nurturing |
+| `stem_keywords[1]` | Patient |
+| `stem_keywords[2]` | Receptive |
 | `pinyin_display` | JǏ · YIN EARTH |
-| `dm_claims` | You make things grow by tending, not by forcing. · People feel steadier after time with you and cannot say why. |
+| `dm_claims[0]` | You make things grow by tending, not by forcing. |
+| `dm_claims[1]` | People feel steadier after time with you and cannot say why. |
 | `dm_mechanism` | Yin Earth that nourishes quietly, fertile ground that asks for no credit. |
 | `gifts[0].phrase` | Restful company |
 | `gifts[0].dim` | presence |
@@ -115,8 +118,8 @@
 | `door_note.order` | Wood |
 | `yourNature_desc` | You make the people around you better, mostly by giving them somewhere good to grow. You do it quietly and take little credit. Season after season you give your ground for their growing, and you notice what it has cost you about a season too late. |
 | `dm_overview` | The Field is Yin Earth, the ground that lets itself be opened. It keeps late summer, when the year's work ripens and the soil shows what it has been quietly doing all along. It is the tilled dark earth of the family plot, taking seed, rain, even ash, and answering with harvest. All things return to it, and it turns none of them away. |
-| `who` | *(unauthored)* |
-| `energy_faces` | *(unauthored)* |
+| `who` · read-only | (no words yet) |
+| `energy_faces` · read-only | (no words yet) |
 | `ladder.element_line` | Yin Earth, the field that turns what it holds into growth. |
 | `ladder.recognition` | The people around you grow, and you are part of the reason. |
 | `ladder.as_line` | As a Field, you are that quiet care in a person. |
@@ -124,7 +127,7 @@
 | `ladder.contrast` | People see someone easy and calm. Inside, you are keeping track of everyone's needs, yours last. |
 | `ladder.self_nature` | Earth is your own element: the soil that grows things. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 *legacy corpus carried as mining material (fates pending rulings incl. §7 #4 / provisional R4)*
 

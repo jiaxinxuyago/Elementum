@@ -1,6 +1,6 @@
 # 正印在年支 — The Sage inside the Year Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/zhengyin_year_branch.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,23 +13,25 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The Sage inside the Year Gate |
 | `term_zh` | 正印在年支 |
 | `gate` | Year Gate |
 | `slot_zh` | 年支 |
 | `slot_kind` | branch |
-| `domains` | Family · Growth · Health |
+| `domains[0]` | Family |
+| `domains[1]` | Growth |
+| `domains[2]` | Health |
 | `defline` | The Sage lives inside your Year Gate. Underneath your childhood was real care, steady enough to trust. |
 | `reading` | Someone in your first home gave you decent, patient care, and that ease became the way you meet the world. You learned early that kindness could be counted on, and you find the protective people in any crowd quickly. The same safety made leaving it hard, which is why you have stayed in comfortable places longer than they helped you grow. You judge a new place by how kind it is before you ask what it can teach you. |
 | `teaser` | You carry real nurture from your first years, a warmth at home that lasted. You trust people by default and settle quickly wherever someone is kind to you. |
 | `domain_readings.Family` | You had a caretaker at home whose steadiness became your own. You grew up believing the best of your relatives and still find it hard to think badly of any of them. For you that steady start is worth more than any talent. |
 | `domain_readings.Growth` | You grow from safety, trying hardest from a sheltered place and learning best when you feel held. You set up a secure base before each big move and go further for having it. Needing that base is simply how you are made, and what you build from it succeeds sooner. |
 | `domain_readings.Health` | Your constitution is kind and forgiving, and you bounce back well from tiring weeks. You give care more easily than you take it, and that is where your energy leaks. You feel it most in the weeks you look after everyone and nobody looks after you. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | Whoever raised you most closely gave you the care that became your baseline. What runs between you goes deeper than words. You show it more in what you do for them than in anything you say, passing that care on to the people who rely on you. |
 | `turn_catalyst` | When your early home feels far off, you remember its care but stop drawing on it. Go back to those people or places this season, since contact refills you. |
 | `turn_friction` | You struggle to step away from the comfort you grew up with once it holds you too tight. Leave the nest once a month by choice, and come back proud. |
@@ -45,7 +47,7 @@
 | `domain_climb.Health.recognition` | You get your energy back quickly after tiring weeks and bad nights, and faster still when someone close is fussing over you. Care was what restored you from the start, and you let yourself rest properly only when another person insists. Your body does well on trust, rest and good company. |
 | `domain_climb.Health.lived` | Whenever you were run down as a child, someone at home made you slow down and kept a watchful eye on you. By your teens you had learned that being looked after was part of getting strong again, and letting others do it came easily. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

@@ -1,6 +1,6 @@
 # 七杀在时干 — The General at the Hour Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/qisha_hour_stem.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,23 +13,25 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The General at the Hour Gate |
 | `term_zh` | 七杀在时干 |
 | `gate` | Hour Gate |
 | `slot_zh` | 时干 |
 | `slot_kind` | stem |
-| `domains` | Career · Growth · Family |
+| `domains[0]` | Career |
+| `domains[1]` | Growth |
+| `domains[2]` | Family |
 | `defline` | The General stands at your Hour Gate, in plain view. In later life people see your authority before your warmth. |
 | `reading` | From your late forties you keep working under pressure, and you would rather carry a heavy load than set it down. Demanding work is how you know you matter, and stopping feels like losing your place, though you keep growing in how calmly you handle strain. You set the pace for the people you train, and they respect you more than they relax around you. |
 | `teaser` | You keep command in later life, and younger people both fear you and follow you. You win their deepest loyalty on the days you give your orders gently. |
 | `domain_readings.Career` | You take the hard cases, the rescue job and the crisis others step back from. Your authority grows under pressure instead of thinning. You are the one people call at midnight, and you answer with a plan before you answer with comfort. |
 | `domain_readings.Growth` | You grow by aiming the same force better, using it more sparingly and steering it more wisely. You learn to win without spending soldiers. Teaching fierce newcomers the restraint you learned takes you furthest of all. |
 | `domain_readings.Family` | You are the one in your family who holds steady, and they feel your protection more than your softness, though they lean on both. When a plan falls apart, you stay level and hand each person a next step. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | Your hardest words stay with the people you train longer than you meant them to, and they carry them into their own hard weeks. You find out later that your rare tender word is the one they remember. |
 | `turn_catalyst` | You hold back from the hard jobs, and your nerve goes unused. Take on the task nobody else wants this month. |
 | `turn_friction` | When your authority takes over, you keep giving orders and run every meeting like a garrison. Let one decision go to someone else this month without checking it. |
@@ -48,7 +50,7 @@
 | `domain_climb.Family.lived` | Through your Late Chapter you have been the one the people after you bring their hardest weeks to, and you have pushed them to face what scared them. You have watched them come through tougher than they expected, each test leaving them less afraid of the next. |
 | `domain_climb.Family.ahead` | Once your Late Chapter opens, you lend the people after you the nerve you showed them as they take on fights of their own. You soften with them as they toughen, the one they want beside them when the stakes are real. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

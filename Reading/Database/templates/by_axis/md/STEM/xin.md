@@ -1,6 +1,6 @@
 # 辛 — The Jewel  ·  STEM archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/STEM/xin.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED / LIVE corpus ×10 (per-field status in REA_16 §2c). dm_claims and dm_mechanism remain candidates until their construct is ruled.
 
@@ -13,16 +13,19 @@
 | **status** | manifesto + inscription: axis LOCKED STEM ×10 (identity-seal, owner 2026-08-03) — invariant under band/pattern; band nuance = yourNature_desc (R4) · gifts/shadows: DOOR-TAGGED ×7 (owner 2026-09-15, REA_02 §5h; the ten-stem remap, audited) · gifts/shadows/door_note HIBERNATING in __ore.retired_2026-10-17_diagnosis (owner 2026-10-17, P4 v4 diagnosis) |
 | **sources** | Elementum_App/src/content/archetypeSource.js · src/content/reading/readingContent.js (DM_READING) · buildIdentity |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `archetype_name` | The Jewel |
 | `manifesto` | Precise, polished, exacting · You are the Metal that refines until nothing extra remains. |
 | `inscription` | You hold your work to a standard nobody set, and it never says finished. |
-| `stem_keywords` | Refined · Discerning · Exacting |
+| `stem_keywords[0]` | Refined |
+| `stem_keywords[1]` | Discerning |
+| `stem_keywords[2]` | Exacting |
 | `pinyin_display` | XĪN · YIN METAL |
-| `dm_claims` | You notice the flaw everyone else has agreed to overlook. · Precision is how you show care, even when it reads as cool. |
+| `dm_claims[0]` | You notice the flaw everyone else has agreed to overlook. |
+| `dm_claims[1]` | Precision is how you show care, even when it reads as cool. |
 | `dm_mechanism` | Yin Metal refined under pressure, an edge made keen by polishing, not by force. |
 | `gifts[0].phrase` | Steady under strain |
 | `gifts[0].dim` | being handled |
@@ -115,8 +118,8 @@
 | `door_note.order` | Fire |
 | `yourNature_desc` | You tell real quality from almost-right at once, the way some people hear that a note is flat. It makes what you finish worth keeping. Your standard also follows you home and keeps running at night, and it tells you each time that the work is not quite done. |
 | `dm_overview` | The Jewel is Yin Metal, the metal that survived refinement and came out beautiful. The last of autumn belongs to it, when everything coarse has been carried off and what remains is finish: the ornament, the needle, the struck coin. Under a patient hand it is cut small and exact, holding more light than its size should allow, and it refuses to call the work done early. |
-| `who` | *(unauthored)* |
-| `energy_faces` | *(unauthored)* |
+| `who` · read-only | (no words yet) |
+| `energy_faces` · read-only | (no words yet) |
 | `ladder.element_line` | Yin Metal, the cut stone that holds the light. |
 | `ladder.recognition` | You know good from almost good at a glance. |
 | `ladder.as_line` | As a Jewel, you are that finish in a person. |
@@ -124,7 +127,7 @@
 | `ladder.contrast` | People see someone polished and composed. Inside, you are still finding what isn't quite right. |
 | `ladder.self_nature` | Metal is your own element: the cut stone itself. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 *legacy corpus carried as mining material (fates pending rulings incl. §7 #4 / provisional R4)*
 

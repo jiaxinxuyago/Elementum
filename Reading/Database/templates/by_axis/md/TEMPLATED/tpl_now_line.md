@@ -1,6 +1,6 @@
 # tpl_now_line  ·  TEMPLATED archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/TEMPLATED/tpl_now_line.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > Slot-filled at runtime from derived values only.
 
@@ -13,9 +13,9 @@
 | **budget** | ≤20w |
 | **sources** | merged-journey design 2026-10-18 (energy sheet) |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `fn_clause.Overfueled.mind` | It adds to a core that is already full |
 | `fn_clause.Overfueled.order` | It gives your surplus a shape and a use |

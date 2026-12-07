@@ -1,6 +1,6 @@
 # 食神在时支 — The Artisan inside the Hour Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/shishen_hour_branch.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,22 +13,23 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The Artisan inside the Hour Gate |
 | `term_zh` | 食神在时支 |
 | `gate` | Hour Gate |
 | `slot_zh` | 时支 |
 | `slot_kind` | branch |
-| `domains` | Family · Health |
+| `domains[0]` | Family |
+| `domains[1]` | Health |
 | `defline` | The Artisan lives inside your Hour Gate. Your later life settles into good food, deep sleep and people who keep coming back. |
 | `reading` | In your Late Chapter you fill your home with younger people and old friends. You have always shown care through a good meal and a warm bed, which is why you keep feeding whoever turns up, from a younger cousin to the apprentice you are training. You treat ease as your reward for the years of effort behind you, and it becomes your one risk when you stop making plans. |
 | `teaser` | You grow easier with age, sharing the comfort you earned as freely as you enjoy it. |
 | `domain_readings.Family` | To you, chosen family counts as fully as blood. Your kitchen is the family's true address, and you keep hosting past the point that seems sensible. Anyone who eats at your table twice is on the guest list for good. |
 | `domain_readings.Health` | You run your health on rhythm more than effort, keeping regular hours for sleep and meals. You take comfort without guilt, and when the routine slips you feel it within days and recover as soon as it returns. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | Your people are old friends, neighbours who drop in and the ones you have taken under your wing. They are the support you lean on. You love a visit nobody planned, and you leave the door on the latch for them. |
 | `turn_catalyst` | You put comfort off when ease runs short, as if you had not earned it. Take the nap, book the trip, set the nice table on a Tuesday. |
 | `turn_friction` | When comfort settles in too deep, you let the couch win whole quiet years. Keep one standing appointment that needs proper shoes. |
@@ -43,7 +44,7 @@
 | `domain_climb.Health.lived` | In your Late Chapter your sleep has deepened and your appetite has steadied, and you have enjoyed your food more than ever. Because time alone leaves you flat, you have made a habit of filling the house with guests. |
 | `domain_climb.Health.ahead` | Through your Late Chapter you settle your body into an easy rhythm of long meals, unhurried walks and sleep that comes without effort. You stay strong while there are people to eat with, and those years suit you better than your busier ones did. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

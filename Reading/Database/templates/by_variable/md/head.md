@@ -1,8 +1,8 @@
 # `head`  ·  by-variable comparison
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **A read-only view.** This page shows one variable across its archetypes. Each word is edited in the md twin of its archetype (the column "Edit in", or the line under each archetype), then synced with `node tools/sync-md-to-station.mjs` in `Elementum_App`. An edit made on this page is not synced, and the next run writes over it. How to: [templates/README.md](../../README.md).
 >
-> GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.
+> GENERATED comparative pivot of the by_axis station: registry fields only, with __ore and TEMPLATED left out. The words live in by_axis/json and are edited in the md twins of by_axis/md, then synced with node tools/sync-md-to-station.mjs.
 
 <!-- GENERATED:datamap:variable START -->
 ## In the data variable map
@@ -28,30 +28,30 @@ Note: The yang Day Master's wording. The yin one reads ELEMENT_PAIR.head_yin.
 
 ## ELEMENT_PAIR (×25)
 
-| Archetype | Key | Value |
-|---|---|---|
-| **Wood core × Wood — the Core** | 木_木 | Wood shelters {the archetype} |
-| **Wood core × Fire — the Voice** | 木_火 | Fire is fed by {the archetype} |
-| **Wood core × Earth — the Drive** | 木_土 | Earth is bound by {the archetype} |
-| **Wood core × Metal — the Duty** | 木_金 | Metal prunes {the archetype} |
-| **Wood core × Water — the Root** | 木_水 | Water feeds {the archetype} |
-| **Fire core × Wood — the Root** | 火_木 | Wood rises for {the archetype} |
-| **Fire core × Fire — the Core** | 火_火 | Fire brightens {the archetype} |
-| **Fire core × Earth — the Voice** | 火_土 | Earth is baked by {the archetype} |
-| **Fire core × Metal — the Drive** | 火_金 | Metal is heated by {the archetype} |
-| **Fire core × Water — the Duty** | 火_水 | Water softens {the archetype} |
-| **Earth core × Wood — the Duty** | 土_木 | Wood grips {the archetype} |
-| **Earth core × Fire — the Root** | 土_火 | Fire builds {the archetype} |
-| **Earth core × Earth — the Core** | 土_土 | Earth braces {the archetype} |
-| **Earth core × Metal — the Voice** | 土_金 | Metal grows inside {the archetype} |
-| **Earth core × Water — the Drive** | 土_水 | Water is steered by {the archetype} |
-| **Metal core × Wood — the Drive** | 金_木 | Wood is shaped by {the archetype} |
-| **Metal core × Fire — the Duty** | 金_火 | Fire forges {the archetype} |
-| **Metal core × Earth — the Root** | 金_土 | Earth feeds {the archetype} |
-| **Metal core × Metal — the Core** | 金_金 | Metal strengthens {the archetype} |
-| **Metal core × Water — the Voice** | 金_水 | Water draws from {the archetype} |
-| **Water core × Wood — the Voice** | 水_木 | Wood grows in {the archetype} |
-| **Water core × Fire — the Drive** | 水_火 | Fire is cooled by {the archetype} |
-| **Water core × Earth — the Duty** | 水_土 | Earth shapes {the archetype} |
-| **Water core × Metal — the Root** | 水_金 | Metal seasons {the archetype} |
-| **Water core × Water — the Core** | 水_水 | Water widens {the archetype} |
+| Archetype | Key | Value | Edit in |
+|---|---|---|---|
+| **Wood core × Wood — the Core** | 木_木 | Wood shelters {the archetype} | [`ELEMENT_PAIR/木_木.md`](../../by_axis/md/ELEMENT_PAIR/%E6%9C%A8_%E6%9C%A8.md) |
+| **Wood core × Fire — the Voice** | 木_火 | Fire is fed by {the archetype} | [`ELEMENT_PAIR/木_火.md`](../../by_axis/md/ELEMENT_PAIR/%E6%9C%A8_%E7%81%AB.md) |
+| **Wood core × Earth — the Drive** | 木_土 | Earth is bound by {the archetype} | [`ELEMENT_PAIR/木_土.md`](../../by_axis/md/ELEMENT_PAIR/%E6%9C%A8_%E5%9C%9F.md) |
+| **Wood core × Metal — the Duty** | 木_金 | Metal prunes {the archetype} | [`ELEMENT_PAIR/木_金.md`](../../by_axis/md/ELEMENT_PAIR/%E6%9C%A8_%E9%87%91.md) |
+| **Wood core × Water — the Root** | 木_水 | Water feeds {the archetype} | [`ELEMENT_PAIR/木_水.md`](../../by_axis/md/ELEMENT_PAIR/%E6%9C%A8_%E6%B0%B4.md) |
+| **Fire core × Wood — the Root** | 火_木 | Wood rises for {the archetype} | [`ELEMENT_PAIR/火_木.md`](../../by_axis/md/ELEMENT_PAIR/%E7%81%AB_%E6%9C%A8.md) |
+| **Fire core × Fire — the Core** | 火_火 | Fire brightens {the archetype} | [`ELEMENT_PAIR/火_火.md`](../../by_axis/md/ELEMENT_PAIR/%E7%81%AB_%E7%81%AB.md) |
+| **Fire core × Earth — the Voice** | 火_土 | Earth is baked by {the archetype} | [`ELEMENT_PAIR/火_土.md`](../../by_axis/md/ELEMENT_PAIR/%E7%81%AB_%E5%9C%9F.md) |
+| **Fire core × Metal — the Drive** | 火_金 | Metal is heated by {the archetype} | [`ELEMENT_PAIR/火_金.md`](../../by_axis/md/ELEMENT_PAIR/%E7%81%AB_%E9%87%91.md) |
+| **Fire core × Water — the Duty** | 火_水 | Water softens {the archetype} | [`ELEMENT_PAIR/火_水.md`](../../by_axis/md/ELEMENT_PAIR/%E7%81%AB_%E6%B0%B4.md) |
+| **Earth core × Wood — the Duty** | 土_木 | Wood grips {the archetype} | [`ELEMENT_PAIR/土_木.md`](../../by_axis/md/ELEMENT_PAIR/%E5%9C%9F_%E6%9C%A8.md) |
+| **Earth core × Fire — the Root** | 土_火 | Fire builds {the archetype} | [`ELEMENT_PAIR/土_火.md`](../../by_axis/md/ELEMENT_PAIR/%E5%9C%9F_%E7%81%AB.md) |
+| **Earth core × Earth — the Core** | 土_土 | Earth braces {the archetype} | [`ELEMENT_PAIR/土_土.md`](../../by_axis/md/ELEMENT_PAIR/%E5%9C%9F_%E5%9C%9F.md) |
+| **Earth core × Metal — the Voice** | 土_金 | Metal grows inside {the archetype} | [`ELEMENT_PAIR/土_金.md`](../../by_axis/md/ELEMENT_PAIR/%E5%9C%9F_%E9%87%91.md) |
+| **Earth core × Water — the Drive** | 土_水 | Water is steered by {the archetype} | [`ELEMENT_PAIR/土_水.md`](../../by_axis/md/ELEMENT_PAIR/%E5%9C%9F_%E6%B0%B4.md) |
+| **Metal core × Wood — the Drive** | 金_木 | Wood is shaped by {the archetype} | [`ELEMENT_PAIR/金_木.md`](../../by_axis/md/ELEMENT_PAIR/%E9%87%91_%E6%9C%A8.md) |
+| **Metal core × Fire — the Duty** | 金_火 | Fire forges {the archetype} | [`ELEMENT_PAIR/金_火.md`](../../by_axis/md/ELEMENT_PAIR/%E9%87%91_%E7%81%AB.md) |
+| **Metal core × Earth — the Root** | 金_土 | Earth feeds {the archetype} | [`ELEMENT_PAIR/金_土.md`](../../by_axis/md/ELEMENT_PAIR/%E9%87%91_%E5%9C%9F.md) |
+| **Metal core × Metal — the Core** | 金_金 | Metal strengthens {the archetype} | [`ELEMENT_PAIR/金_金.md`](../../by_axis/md/ELEMENT_PAIR/%E9%87%91_%E9%87%91.md) |
+| **Metal core × Water — the Voice** | 金_水 | Water draws from {the archetype} | [`ELEMENT_PAIR/金_水.md`](../../by_axis/md/ELEMENT_PAIR/%E9%87%91_%E6%B0%B4.md) |
+| **Water core × Wood — the Voice** | 水_木 | Wood grows in {the archetype} | [`ELEMENT_PAIR/水_木.md`](../../by_axis/md/ELEMENT_PAIR/%E6%B0%B4_%E6%9C%A8.md) |
+| **Water core × Fire — the Drive** | 水_火 | Fire is cooled by {the archetype} | [`ELEMENT_PAIR/水_火.md`](../../by_axis/md/ELEMENT_PAIR/%E6%B0%B4_%E7%81%AB.md) |
+| **Water core × Earth — the Duty** | 水_土 | Earth shapes {the archetype} | [`ELEMENT_PAIR/水_土.md`](../../by_axis/md/ELEMENT_PAIR/%E6%B0%B4_%E5%9C%9F.md) |
+| **Water core × Metal — the Root** | 水_金 | Metal seasons {the archetype} | [`ELEMENT_PAIR/水_金.md`](../../by_axis/md/ELEMENT_PAIR/%E6%B0%B4_%E9%87%91.md) |
+| **Water core × Water — the Core** | 水_水 | Water widens {the archetype} | [`ELEMENT_PAIR/水_水.md`](../../by_axis/md/ELEMENT_PAIR/%E6%B0%B4_%E6%B0%B4.md) |

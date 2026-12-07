@@ -1,6 +1,6 @@
 # 偏印在时干 — The Alchemist at the Hour Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/pianyin_hour_stem.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,23 +13,25 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The Alchemist at the Hour Gate |
 | `term_zh` | 偏印在时干 |
 | `gate` | Hour Gate |
 | `slot_zh` | 时干 |
 | `slot_kind` | stem |
-| `domains` | Mind · Growth · Career |
+| `domains[0]` | Mind |
+| `domains[1]` | Growth |
+| `domains[2]` | Career |
 | `defline` | The Alchemist stands at your Hour Gate, in plain view. In later life people come to you for what few others know. |
 | `reading` | In your Late Chapter you become known for a rare kind of knowledge, and people with odd problems come looking for you. You teach the people who seek you out a method you built alone, one no course offered them. That method stays unwritten for years, and you carry more of it in your head than anyone else knows. |
 | `teaser` | You grow sharper with age instead of duller. You mentor the unusual and the gifted, and you do your best thinking later than anyone expects. |
 | `domain_readings.Mind` | You see the odd connection first and work out the explanation afterwards, which leaves people a step behind you for a while. Ordinary puzzles bore you, and one unusual problem a season keeps your mind wide awake. |
 | `domain_readings.Growth` | You grow towards the arcane, studying deeper and gathering knowledge few people pursue. You follow a subject well past the point where most people turn back, and your appetite for what others overlook only sharpens. |
 | `domain_readings.Career` | You move toward advisory work, as the mind people consult and the expert called in on hard cases. You are paid for judgement more than effort, and a single conversation with you saves others months of guessing. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | You keep a few students close, the ones who find you late and stay for the whole of what you know. You teach them slowly and in person, because one true apprentice means more to you than a hundred readers. |
 | `turn_catalyst` | You answer the easy questions and leave the odd ones to others when this side of you runs low. Take on one hard problem nobody else wants this month. |
 | `turn_friction` | When you sink too far into the arcane, you crowd out ordinary life and live in depth without daylight. Come up once a week, among people, on purpose. |
@@ -48,7 +50,7 @@
 | `domain_climb.Career.lived` | In your Late Chapter more of your work has come by word of mouth, from people who heard you could solve what others could not. You have built a niche out of the problems nobody else would touch, and it has kept you in demand on your own terms. |
 | `domain_climb.Career.ahead` | Once your Late Chapter opens, you take on the puzzles the people after you bring, the ones their own training could not solve. You become the one they consult in private, watching your methods carried into work you will never do yourself. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

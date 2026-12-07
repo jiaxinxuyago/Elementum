@@ -1,6 +1,6 @@
 # tpl_ladder  ·  TEMPLATED archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/TEMPLATED/tpl_ladder.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > Selected at runtime from derived values only: the core element, the energy's element and function, its amount band (volumeOf), its pole, the condition, the mode and the need. A stem's `ladder.overrides` replaces a shared row for that stem.
 
@@ -13,9 +13,9 @@
 | **budget** | one sentence per rung, ≤28w; condition body ≤40w |
 | **sources** | REA_03 §5 (patterns) · ComparativeAnalysis/Evaluations/revelation-2026-11-05/EVAL.md (CG1, EV1–EV5 A) · …/LADDER_ALL_STEMS_DRAFT.json (the ruling record) |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `naming_footnote` | Your Day Master is the element of the day you were born, read as your core self. It is not your year animal. |
 | `model_heading` | Everyone holds all five elements. In you, each one runs a part of your life. |
@@ -144,7 +144,7 @@
 | `try_bridged.Order.low_release` | turn down one new obligation this week. |
 | `try_bridged.Order.high_grow` | say yes to one responsibility that stretches you. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

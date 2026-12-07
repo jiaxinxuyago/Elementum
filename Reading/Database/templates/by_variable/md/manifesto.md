@@ -1,8 +1,8 @@
 # `manifesto`  ·  by-variable comparison
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **A read-only view.** This page shows one variable across its archetypes. Each word is edited in the md twin of its archetype (the column "Edit in", or the line under each archetype), then synced with `node tools/sync-md-to-station.mjs` in `Elementum_App`. An edit made on this page is not synced, and the next run writes over it. How to: [templates/README.md](../../README.md).
 >
-> GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.
+> GENERATED comparative pivot of the by_axis station: registry fields only, with __ore and TEMPLATED left out. The words live in by_axis/json and are edited in the md twins of by_axis/md, then synced with node tools/sync-md-to-station.mjs.
 
 <!-- GENERATED:datamap:variable START -->
 ## In the data variable map
@@ -25,15 +25,15 @@ Fields that draw `STEM.manifesto`, each as `[UI Field] - [Var] - [AXIS] × [Coun
 
 ## STEM (×10)
 
-| Archetype | Key | Value |
-|---|---|---|
-| **The Oak** | 甲 | Upright, eager, forward · You are the Wood that rises before the path is clear. |
-| **The Vine** | 乙 | Supple, persistent, resourceful · You are the Wood that gets there anyway. |
-| **The Sun** | 丙 | Warm, open, bright · You are the Fire that gives light before anyone asks. |
-| **The Candle** | 丁 | Focused, intimate, constant · You are the Fire that burns closest, not widest. |
-| **The Mountain** | 戊 | Steady, solid, unhurried · You are the Earth others use to find their footing. |
-| **The Field** | 己 | Patient, receptive, quiet · You are the Earth that turns what it holds into growth. |
-| **The Blade** | 庚 | Honest, exact, decisive · You are the Metal that cuts things clean. |
-| **The Jewel** | 辛 | Precise, polished, exacting · You are the Metal that refines until nothing extra remains. |
-| **The Ocean** | 壬 | Deep, wide, restless · You are the Water that keeps moving without losing its depth. |
-| **The Rain** | 癸 | Perceptive, soft, porous · You are the Water that quietly changes whatever it touches. |
+| Archetype | Key | Value | Edit in |
+|---|---|---|---|
+| **The Oak** | 甲 | Upright, eager, forward · You are the Wood that rises before the path is clear. | [`STEM/jia.md`](../../by_axis/md/STEM/jia.md) |
+| **The Vine** | 乙 | Supple, persistent, resourceful · You are the Wood that gets there anyway. | [`STEM/yi.md`](../../by_axis/md/STEM/yi.md) |
+| **The Sun** | 丙 | Warm, open, bright · You are the Fire that gives light before anyone asks. | [`STEM/bing.md`](../../by_axis/md/STEM/bing.md) |
+| **The Candle** | 丁 | Focused, intimate, constant · You are the Fire that burns closest, not widest. | [`STEM/ding.md`](../../by_axis/md/STEM/ding.md) |
+| **The Mountain** | 戊 | Steady, solid, unhurried · You are the Earth others use to find their footing. | [`STEM/wu.md`](../../by_axis/md/STEM/wu.md) |
+| **The Field** | 己 | Patient, receptive, quiet · You are the Earth that turns what it holds into growth. | [`STEM/ji.md`](../../by_axis/md/STEM/ji.md) |
+| **The Blade** | 庚 | Honest, exact, decisive · You are the Metal that cuts things clean. | [`STEM/geng.md`](../../by_axis/md/STEM/geng.md) |
+| **The Jewel** | 辛 | Precise, polished, exacting · You are the Metal that refines until nothing extra remains. | [`STEM/xin.md`](../../by_axis/md/STEM/xin.md) |
+| **The Ocean** | 壬 | Deep, wide, restless · You are the Water that keeps moving without losing its depth. | [`STEM/ren.md`](../../by_axis/md/STEM/ren.md) |
+| **The Rain** | 癸 | Perceptive, soft, porous · You are the Water that quietly changes whatever it touches. | [`STEM/gui.md`](../../by_axis/md/STEM/gui.md) |

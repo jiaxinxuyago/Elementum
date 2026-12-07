@@ -1,6 +1,6 @@
 # 正官在时干 — The Magistrate at the Hour Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/zhengguan_hour_stem.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,23 +13,25 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The Magistrate at the Hour Gate |
 | `term_zh` | 正官在时干 |
 | `gate` | Hour Gate |
 | `slot_zh` | 时干 |
 | `slot_kind` | stem |
-| `domains` | Family · Social · Career |
+| `domains[0]` | Family |
+| `domains[1]` | Social |
+| `domains[2]` | Career |
 | `defline` | The Magistrate stands at your Hour Gate, in plain view. In later life your standing and your standards are what people see. |
 | `reading` | In your Late Chapter you are still asked for your judgement after a job has ended, and the requests grow with each year. You earn your place by doing things properly, taking on roles of trust and filling them with care. Friends and colleagues bring you their duties more than their company, and you rarely turn a duty down. |
 | `teaser` | You gain standing as you age and collect most of your honours late. You become the measure the younger people around you hold themselves to. |
 | `domain_readings.Family` | You are the one in the family whose opinion settles a question, and the others listen closely to how you say it. You praise before you correct, and they stop bracing when you walk in. You hold them to a high standard while letting them see you forgive your own mistakes. |
 | `domain_readings.Social` | You are the person your circles trust with the job nobody else will do properly. Your community keeps electing you to things, and you take each unpaid post as seriously as a paid one. Friends come to you for a fair view, which you give even when it costs you their good mood. |
 | `domain_readings.Career` | At work you move toward governing, drawn to the committee, the review and the rulebook more than the front line. You make decisions other people can follow, and you explain your reasons so that the people you train learn to judge for themselves. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | You become the approval the people after you work for, a relative starting out or a newcomer you bring along. You give it sparingly, and they value it more with every year. |
 | `turn_catalyst` | You keep your good judgement to yourself and let chances to serve go by. Take on one small duty this month, the rota or the minutes, and do it properly. |
 | `turn_friction` | With standards this high, you check even the youngest in the family for correctness. Let one small mistake pass this week without a word. |
@@ -48,7 +50,7 @@
 | `domain_climb.Career.lived` | In your Late Chapter your work has shifted toward oversight, a senior post or a place on a board or a role answering for the people below you. You have been handed the running of things you once only served, a charge you have carried with care. |
 | `domain_climb.Career.ahead` | Once your Late Chapter opens, you move into roles that govern more than they produce, and your judgement becomes your main asset. You earn a respect in these years that lasts longer than any post you hold. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

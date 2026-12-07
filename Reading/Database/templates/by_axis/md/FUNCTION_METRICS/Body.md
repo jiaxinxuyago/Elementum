@@ -1,6 +1,6 @@
 # body — Body  ·  FUNCTION_METRICS archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/FUNCTION_METRICS/Body.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > DRAFT 2026-10-14: the fifteen metrics and their lines were agreed with the owner in session (the names, the three-bar balance, the style bars with no better end) and wired into the app on the owner's "start writing and map those into our app artifact and station database"; every gloss line stays provisional until the owner reads it in the app and rules it, line by line, as with every other field. RETIRED 2026-10-15: the owner ruled the level glosses unnecessary (the labels explain themselves, as the MBTI metrics do; a line per level is a reading of the person, which the ledger owns); the seventy-five lines moved to retired_gloss, the bars render static.
 
@@ -12,12 +12,13 @@
 | **construct** | THE FUNCTION METRICS (owner 2026-10-14, step 2 of the owner's order for The Function section; REA_19): three bars per function on the energy page between the definition and the chips. Two TRAIT bars, one per god of the family, each with a fixed everyday label (the words other astrology and personality apps use) and a height from that god's share of the chart; one STYLE bar with two plain ends and no better end, tilted by the energy's balance against the core. No gloss line per level (owner 2026-10-15: the labels explain themselves; the level glosses retired to retired_gloss). Each bar carries one fixed ask line, the metric defined in one plain question, backlogged for the glossary and not rendered for now. Derived, never written per chart: the engine computes the levels (Elementum_App/src/engine/functionMetrics.js), the words come from this file. |
 | **sources** | REA_19 Function Metrics (the derivation and the scale) · REA_02 §5f (the five functions and their families) · the owner's rulings of 2026-10-14 (three bars; two trait bars from the ten-god distribution; the style bar with no better end) |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `function` | body |
-| `gods` | 比肩 · 劫财 |
+| `gods[0]` | 比肩 |
+| `gods[1]` | 劫财 |
 | `element_note` | the core element itself; the style bar reads the core band |
 | `bars[0].key` | independence |
 | `bars[0].label` | Independence |
@@ -31,11 +32,12 @@
 | `bars[1].ask` | how much a rival sharpens you |
 | `bars[2].key` | solo_team |
 | `bars[2].label` | Solo · Team |
-| `bars[2].style` | true |
-| `bars[2].ends` | Team · Solo |
+| `bars[2].style` · read-only | `true` |
+| `bars[2].ends[0]` | Team |
+| `bars[2].ends[1]` | Solo |
 | `bars[2].ask` | whether your strength runs best alone or beside people |
 
-## To write (15 empty marked slots, never shown to a reader)
+## To write (15 empty marked slots, never shown to a reader, read-only here)
 
 Empty marked slots (owner Q32, 7 December 2026): one row for each unit the data variable map counts that this station file does not hold yet, in the shape of an empty slot of the map's placeholder template. Never shown to a reader: no generator, no content file and no screen reads this area. To write one, put the line in candidates where its variable lives, then take the row away. Year lines carry the sign due next only (owner Q36): the other signs are not due yet, as the map's templates say.
 

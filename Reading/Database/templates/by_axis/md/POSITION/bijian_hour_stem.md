@@ -1,6 +1,6 @@
 # 比肩在时干 — The Twin at the Hour Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/bijian_hour_stem.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,22 +13,23 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The Twin at the Hour Gate |
 | `term_zh` | 比肩在时干 |
 | `gate` | Hour Gate |
 | `slot_zh` | 时干 |
 | `slot_kind` | stem |
-| `domains` | Growth · Family |
+| `domains[0]` | Growth |
+| `domains[1]` | Family |
 | `defline` | The Twin stands at your Hour Gate, in plain view. People see you run your later life on your own terms. |
 | `reading` | Through your Late Chapter you look after yourself and keep your own pace, and the people around you notice. You show who you are by standing on your own, and you would rather do a thing slowly yourself than quickly with help. The cost is that fewer people think to offer, because you seem to need nothing. |
 | `teaser` | You make independence look easy in later life. You teach the younger people around you to stand on their own just by letting them watch. |
 | `domain_readings.Growth` | You keep learning new skills and raising your standards with no one watching. Some apprenticeship is always running in your life, with you as the teacher or the learner. Each skill you add makes you more fully yourself. |
 | `domain_readings.Family` | In your family you sort out your own problems before anyone hears of them, and the others learn to do the same by watching you. You steady them by what you do more than by what you say. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | The people after you, in your family and at work, see your strength far more than your need. You grow closer to them when you let yourself need them now and then, and asking is the one gift your strength holds back. |
 | `turn_catalyst` | You have the skill and leave your initiative on hold. Take up the project you postponed and give it one hour this week. |
 | `turn_friction` | You keep such tight command of yourself that you turn down help even when it costs nothing to take. Accept one standing offer of help this month. |
@@ -43,7 +44,7 @@
 | `domain_climb.Family.lived` | Through your Late Chapter you have handled things yourself, the forms and the repairs and the lean months alike. You turned down so much help that the people after you stopped offering it and started copying you instead. |
 | `domain_climb.Family.ahead` | Once your Late Chapter opens, you step back from the people after you and build a bond between equals instead. You stand side by side with them through their own hard weeks, trusting them to cope alone as you always have. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

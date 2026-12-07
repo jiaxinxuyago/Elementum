@@ -1,6 +1,6 @@
 # 食神在月支 — The Artisan inside the Month Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/shishen_month_branch.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,22 +13,23 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The Artisan inside the Month Gate |
 | `term_zh` | 食神在月支 |
 | `gate` | Month Gate |
 | `slot_zh` | 月支 |
 | `slot_kind` | branch |
-| `domains` | Career · Health |
+| `domains[0]` | Career |
+| `domains[1]` | Health |
 | `defline` | The Artisan holds your strongest seat, inside your Month Gate. Your working years run on steady craft and a body kept well. |
 | `reading` | In your Rising Chapter you put your best energy into learning a craft properly, at work or in your studies. Making things settles you, and you practise for the enjoyment of it more than for anyone’s praise. You pay for it in time with friends and family, because practice takes the evenings they hoped to share with you. |
 | `teaser` | You carry craft in your bones, and you get ahead of louder people through quiet and steady practice at whatever you study or build. |
 | `domain_readings.Career` | You are suited to making, teaching or caring work, and to any field where your hands come to know things. You learn fastest with the tools in your hands, and the theory makes sense to you once you have tried it. You earn trust at work through output people can hold, a finished piece rather than a promise. |
 | `domain_readings.Health` | Your body runs on a steady routine of regular meals, movement you enjoy and enough sleep. You bounce back quickly with honest rest, and a slow Sunday restores you more than an extra hour of practice. You look after your body the way you look after your tools, because both decide how good the work is. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | You are drawn to fellow makers and colleagues who respect craft and to a mentor who teaches by hand. In time people come to watch you work, and you teach them the way you were taught. |
 | `turn_catalyst` | If your bench sits idle, you put off practice even though the skill is still in your hands. Return to a little making each day, since routine restarts you. |
 | `turn_friction` | You make the workshop your whole world once craft takes over, perfecting the work while your life outside it goes untended. Close the bench at a fixed hour. |
@@ -43,7 +44,7 @@
 | `domain_climb.Health.lived` | From sixteen on you have built a daily routine and kept to it, with fixed hours for eating and an early bedtime before any big day. You have leaned on that routine through crowded weeks far more than on willpower. |
 | `domain_climb.Health.lived_past` | From sixteen to your mid-thirties you built a daily routine and kept to it, with fixed hours for eating and an early bedtime before any big day. You leaned on that routine through crowded weeks far more than on willpower. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

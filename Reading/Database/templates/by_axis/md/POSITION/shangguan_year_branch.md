@@ -1,6 +1,6 @@
 # 伤官在年支 — The Virtuoso inside the Year Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/shangguan_year_branch.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,22 +13,23 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The Virtuoso inside the Year Gate |
 | `term_zh` | 伤官在年支 |
 | `gate` | Year Gate |
 | `slot_zh` | 年支 |
 | `slot_kind` | branch |
-| `domains` | Family · Growth |
+| `domains[0]` | Family |
+| `domains[1]` | Growth |
 | `defline` | The Virtuoso lives inside your Year Gate. Underneath your childhood ran a quiet disagreement with the way things were done at home. |
 | `reading` | You asked why before most children do, and the habit of doubting first has stayed with you. You learned early to trust your own judgement over what you were told, growing fastest in places that let you test things for yourself. Some in your family took your honesty for defiance, and you still bristle when anyone calls it that. |
 | `teaser` | You carry an early refusal, because as a child you knew a house rule did not fit you. Your edge becomes brilliance once you stop needing an audience. |
 | `domain_readings.Family` | As an adult you get on best with the relatives who let you disagree with them. At family gatherings you ask the question everyone else steps around, and you would rather be thought difficult than pretend. |
 | `domain_readings.Growth` | You grow by upgrading what you are handed, which makes you allergic to received wisdom and brilliant at revision. When your doubt has real material such as systems, drafts and broken things, it turns from rebellion into engineering. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | You love the family you grew up in fiercely, and you argue with them honestly in the same breath. What keeps you close to them is truth and warmth given together. You spent your childhood telling the truth, and now you add the warmth. |
 | `turn_catalyst` | When you swallow your objections, they rust into a dissatisfaction you do not act on. Fix one thing you complain about this month, because your drive wants work. |
 | `turn_friction` | You hear the old house rule in every exchange, treating bosses as parents and feedback as control. Sort the past from the present before you reply. |
@@ -41,7 +42,7 @@
 | `domain_climb.Growth.recognition` | You improve anything you are handed by questioning it first, a method or a belief or a piece of advice. Accepting things whole has never felt honest to you, and you learn more slowly from instruction and faster from your own mistakes. Your doubt sharpens into skill when it has real work, and it turns on you when it has none. |
 | `domain_climb.Growth.lived` | You had outgrown some of what your family believed by your teens, and you got there by arguing with it. In school you did best in the subjects that let you question the answer, coasting through the ones that did not. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

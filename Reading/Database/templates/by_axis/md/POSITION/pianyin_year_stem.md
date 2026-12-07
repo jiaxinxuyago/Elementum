@@ -1,6 +1,6 @@
 # 偏印在年干 — The Alchemist at the Year Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/pianyin_year_stem.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,22 +13,23 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The Alchemist at the Year Gate |
 | `term_zh` | 偏印在年干 |
 | `gate` | Year Gate |
 | `slot_zh` | 年干 |
 | `slot_kind` | stem |
-| `domains` | Mind · Social |
+| `domains[0]` | Mind |
+| `domains[1]` | Social |
 | `defline` | The Alchemist stands at your Year Gate, in plain view. As a child you were seen as watchful, deep and a little apart. |
 | `reading` | Adults noticed your difference early, and some of them were unsure what to make of it. You took in the world on your own terms, and teachers found you older than your years while other children found you hard to read. That early difference still shapes how people see you, as thoughtful and selective, and new people take your quiet for distance. |
 | `teaser` | You were the watchful child who learned differently, and your path stays unusual. You make your way with the strange skills you gathered early. |
 | `domain_readings.Mind` | Ordinary input starves your mind, which is why you go looking for something unusual to feed it every week. You read the footnote before the chapter and the forum before the manual. You trust an answer more when you found it by a road nobody showed you. |
 | `domain_readings.Social` | You have been selective since childhood, choosing three real friends over thirty acquaintances and depth over a busy social calendar. You grew into the adult people confide in, precisely because you are not everywhere. You treat your friendships as savings you hold rather than cash you spend. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | Your family loved you without quite figuring you out, and your teachers sensed more in you than they could grade. A few of these adults saw you clearly, and you remember each of them, along with what being seen did for you. |
 | `turn_catalyst` | You hide your oddness, capping your own lens and rationing what you notice. Show your strange skill openly this month, because it has been your asset all along. |
 | `turn_friction` | When watching takes over, you hang back in the doorway and observe life instead of joining in. Walk into one gathering fully this month and take your coat off. |
@@ -41,7 +42,7 @@
 | `domain_climb.Social.recognition` | You prefer a handful of people who really know you to a wide circle who only recognise you. You open up slowly, and the friends you keep have earned it and tell you secrets they tell nobody else. You choose friends for how they think, and one shared odd interest outweighs years of small talk. |
 | `domain_climb.Social.lived` | Other children took a while to warm to you, because you stood at the edge of each group for a long time before you joined it. By your teens you had one or two close friends who understood you, and they were enough for you. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

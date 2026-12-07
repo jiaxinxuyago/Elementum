@@ -1,8 +1,8 @@
 # `domain_climb`  ·  by-variable comparison
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **A read-only view.** This page shows one variable across its archetypes. Each word is edited in the md twin of its archetype (the column "Edit in", or the line under each archetype), then synced with `node tools/sync-md-to-station.mjs` in `Elementum_App`. An edit made on this page is not synced, and the next run writes over it. How to: [templates/README.md](../../README.md).
 >
-> GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.
+> GENERATED comparative pivot of the by_axis station: registry fields only, with __ore and TEMPLATED left out. The words live in by_axis/json and are edited in the md twins of by_axis/md, then synced with node tools/sync-md-to-station.mjs.
 
 <!-- GENERATED:datamap:variable START -->
 ## In the data variable map
@@ -31,6 +31,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 
 ### The Twin at the Year Gate · 比肩在年干
 
+Edit in [`POSITION/bijian_year_stem.md`](../../by_axis/md/POSITION/bijian_year_stem.md).
+
 | Field | Value |
 |---|---|
 | `Social.headline` | Your friends are equals, or they are not friends. |
@@ -42,6 +44,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 
 ### The Twin inside the Year Gate · 比肩在年支
 
+Edit in [`POSITION/bijian_year_branch.md`](../../by_axis/md/POSITION/bijian_year_branch.md).
+
 | Field | Value |
 |---|---|
 | `Family.headline` | You meet your family as an equal. |
@@ -52,6 +56,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 | `Growth.lived` | From your first years you taught yourself what the adults around you had not shown you, and you kept quiet about how hard it was. You came into your teens with a stubborn way of learning, on your own terms and at your own pace. |
 
 ### The Twin at the Month Gate · 比肩在月干
+
+Edit in [`POSITION/bijian_month_stem.md`](../../by_axis/md/POSITION/bijian_month_stem.md).
 
 | Field | Value |
 |---|---|
@@ -66,6 +72,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 
 ### The Twin inside the Month Gate · 比肩在月支
 
+Edit in [`POSITION/bijian_month_branch.md`](../../by_axis/md/POSITION/bijian_month_branch.md).
+
 | Field | Value |
 |---|---|
 | `Career.headline` | You work best when the whole job is yours. |
@@ -78,6 +86,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 | `Growth.lived_past` | Through your Rising Chapter you made a handful of skills fully your own, each one carried past a plateau by a peer as stubborn as you. You left those years owing more thanks than you ever gave to the few peers who got you moving. |
 
 ### The Twin inside the Day Gate · 比肩在日支
+
+Edit in [`POSITION/bijian_day_branch.md`](../../by_axis/md/POSITION/bijian_day_branch.md).
 
 | Field | Value |
 |---|---|
@@ -94,6 +104,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 
 ### The Twin at the Hour Gate · 比肩在时干
 
+Edit in [`POSITION/bijian_hour_stem.md`](../../by_axis/md/POSITION/bijian_hour_stem.md).
+
 | Field | Value |
 |---|---|
 | `Growth.headline` | Your growth runs on your own measure. |
@@ -106,6 +118,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 | `Family.ahead` | Once your Late Chapter opens, you step back from the people after you and build a bond between equals instead. You stand side by side with them through their own hard weeks, trusting them to cope alone as you always have. |
 
 ### The Twin inside the Hour Gate · 比肩在时支
+
+Edit in [`POSITION/bijian_hour_branch.md`](../../by_axis/md/POSITION/bijian_hour_branch.md).
 
 | Field | Value |
 |---|---|
@@ -120,6 +134,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 
 ### The Rival at the Year Gate · 劫财在年干
 
+Edit in [`POSITION/jiecai_year_stem.md`](../../by_axis/md/POSITION/jiecai_year_stem.md).
+
 | Field | Value |
 |---|---|
 | `Wealth.headline` | You spend at the pace your friends set. |
@@ -131,6 +147,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 
 ### The Rival inside the Year Gate · 劫财在年支
 
+Edit in [`POSITION/jiecai_year_branch.md`](../../by_axis/md/POSITION/jiecai_year_branch.md).
+
 | Field | Value |
 |---|---|
 | `Family.headline` | What is yours is also your family's. |
@@ -141,6 +159,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 | `Wealth.lived` | Growing up you watched cash pass from hand to hand among your relatives, and little of it was ever written down. By your teens you shared your pocket money as soon as you had it and knew exactly which cousin still owed you a turn. |
 
 ### The Rival at the Month Gate · 劫财在月干
+
+Edit in [`POSITION/jiecai_month_stem.md`](../../by_axis/md/POSITION/jiecai_month_stem.md).
 
 | Field | Value |
 |---|---|
@@ -154,6 +174,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 | `Social.lived_past` | Across your Rising Chapter you made your firmest ties through competition, in teams and courses and workplaces where everyone was ranked. You built a habit of sharing the prize with whoever came second, and those rivals were the friends who stayed. |
 
 ### The Rival inside the Month Gate · 劫财在月支
+
+Edit in [`POSITION/jiecai_month_branch.md`](../../by_axis/md/POSITION/jiecai_month_branch.md).
 
 | Field | Value |
 |---|---|
@@ -172,6 +194,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 
 ### The Rival inside the Day Gate · 劫财在日支
 
+Edit in [`POSITION/jiecai_day_branch.md`](../../by_axis/md/POSITION/jiecai_day_branch.md).
+
 | Field | Value |
 |---|---|
 | `Love.headline` | Your love runs on sharing, and on keeping count. |
@@ -187,6 +211,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 
 ### The Rival at the Hour Gate · 劫财在时干
 
+Edit in [`POSITION/jiecai_hour_stem.md`](../../by_axis/md/POSITION/jiecai_hour_stem.md).
+
 | Field | Value |
 |---|---|
 | `Wealth.headline` | Your money moves through the people you back. |
@@ -199,6 +225,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 | `Growth.ahead` | Once your Late Chapter opens, you pick younger rivals and grow by keeping up with them. You share what you know freely, because a race you win too easily teaches you nothing. |
 
 ### The Rival inside the Hour Gate · 劫财在时支
+
+Edit in [`POSITION/jiecai_hour_branch.md`](../../by_axis/md/POSITION/jiecai_hour_branch.md).
 
 | Field | Value |
 |---|---|
@@ -213,6 +241,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 
 ### The Artisan at the Year Gate · 食神在年干
 
+Edit in [`POSITION/shishen_year_stem.md`](../../by_axis/md/POSITION/shishen_year_stem.md).
+
 | Field | Value |
 |---|---|
 | `Social.headline` | You are welcomed in almost any company. |
@@ -224,6 +254,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 
 ### The Artisan inside the Year Gate · 食神在年支
 
+Edit in [`POSITION/shishen_year_branch.md`](../../by_axis/md/POSITION/shishen_year_branch.md).
+
 | Field | Value |
 |---|---|
 | `Family.headline` | Fed well as a child, you now feed everyone else. |
@@ -234,6 +266,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 | `Health.lived` | You were a child who bounced back quickly, from late nights and bad days alike. Your appetite and your sleep were steady, and you came into adulthood with more reserve than most of the people around you. |
 
 ### The Artisan at the Month Gate · 食神在月干
+
+Edit in [`POSITION/shishen_month_stem.md`](../../by_axis/md/POSITION/shishen_month_stem.md).
 
 | Field | Value |
 |---|---|
@@ -248,6 +282,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 
 ### The Artisan inside the Month Gate · 食神在月支
 
+Edit in [`POSITION/shishen_month_branch.md`](../../by_axis/md/POSITION/shishen_month_branch.md).
+
 | Field | Value |
 |---|---|
 | `Career.headline` | Your career runs on craft and good habits. |
@@ -260,6 +296,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 | `Health.lived_past` | From sixteen to your mid-thirties you built a daily routine and kept to it, with fixed hours for eating and an early bedtime before any big day. You leaned on that routine through crowded weeks far more than on willpower. |
 
 ### The Artisan inside the Day Gate · 食神在日支
+
+Edit in [`POSITION/shishen_day_branch.md`](../../by_axis/md/POSITION/shishen_day_branch.md).
 
 | Field | Value |
 |---|---|
@@ -281,6 +319,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 
 ### The Artisan at the Hour Gate · 食神在时干
 
+Edit in [`POSITION/shishen_hour_stem.md`](../../by_axis/md/POSITION/shishen_hour_stem.md).
+
 | Field | Value |
 |---|---|
 | `Family.headline` | Your family gathers where you are cooking. |
@@ -293,6 +333,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 | `Career.ahead` | Once your Late Chapter opens, you slow your working life to the pace that suits you and make for others the work you enjoy most. You are paid for it in thanks as well as money, a trade that pleases you more each year. |
 
 ### The Artisan inside the Hour Gate · 食神在时支
+
+Edit in [`POSITION/shishen_hour_branch.md`](../../by_axis/md/POSITION/shishen_hour_branch.md).
 
 | Field | Value |
 |---|---|
@@ -307,6 +349,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 
 ### The Virtuoso at the Year Gate · 伤官在年干
 
+Edit in [`POSITION/shangguan_year_stem.md`](../../by_axis/md/POSITION/shangguan_year_stem.md).
+
 | Field | Value |
 |---|---|
 | `Social.headline` | People quote you after one meeting. |
@@ -318,6 +362,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 
 ### The Virtuoso inside the Year Gate · 伤官在年支
 
+Edit in [`POSITION/shangguan_year_branch.md`](../../by_axis/md/POSITION/shangguan_year_branch.md).
+
 | Field | Value |
 |---|---|
 | `Family.headline` | Your family gets your honesty along with your love. |
@@ -328,6 +374,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 | `Growth.lived` | You had outgrown some of what your family believed by your teens, and you got there by arguing with it. In school you did best in the subjects that let you question the answer, coasting through the ones that did not. |
 
 ### The Virtuoso at the Month Gate · 伤官在月干
+
+Edit in [`POSITION/shangguan_month_stem.md`](../../by_axis/md/POSITION/shangguan_month_stem.md).
 
 | Field | Value |
 |---|---|
@@ -342,6 +390,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 
 ### The Virtuoso inside the Month Gate · 伤官在月支
 
+Edit in [`POSITION/shangguan_month_branch.md`](../../by_axis/md/POSITION/shangguan_month_branch.md).
+
 | Field | Value |
 |---|---|
 | `Career.headline` | You are paid to make things better. |
@@ -354,6 +404,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 | `Mind.lived_past` | From sixteen to your mid-thirties your mind went looking for faults, in what you were taught and in what you believed yourself. You changed big views only after arguing yourself into the new one, which left you with beliefs that had survived your own questions. |
 
 ### The Virtuoso inside the Day Gate · 伤官在日支
+
+Edit in [`POSITION/shangguan_day_branch.md`](../../by_axis/md/POSITION/shangguan_day_branch.md).
 
 | Field | Value |
 |---|---|
@@ -370,6 +422,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 
 ### The Virtuoso at the Hour Gate · 伤官在时干
 
+Edit in [`POSITION/shangguan_hour_stem.md`](../../by_axis/md/POSITION/shangguan_hour_stem.md).
+
 | Field | Value |
 |---|---|
 | `Career.headline` | Your work says what others will not. |
@@ -382,6 +436,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 | `Growth.ahead` | Once your Late Chapter opens, you argue with more care, and the people who once called you difficult start calling you wise. You keep your edge in these years by finding one settled idea after another to question. |
 
 ### The Virtuoso inside the Hour Gate · 伤官在时支
+
+Edit in [`POSITION/shangguan_hour_branch.md`](../../by_axis/md/POSITION/shangguan_hour_branch.md).
 
 | Field | Value |
 |---|---|
@@ -396,6 +452,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 
 ### The Horizon at the Year Gate · 偏财在年干
 
+Edit in [`POSITION/piancai_year_stem.md`](../../by_axis/md/POSITION/piancai_year_stem.md).
+
 | Field | Value |
 |---|---|
 | `Wealth.headline` | For you, money is for moving toward the next opening. |
@@ -407,6 +465,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 
 ### The Horizon inside the Year Gate · 偏财在年支
 
+Edit in [`POSITION/piancai_year_branch.md`](../../by_axis/md/POSITION/piancai_year_branch.md).
+
 | Field | Value |
 |---|---|
 | `Family.headline` | Your family holds together across distance. |
@@ -417,6 +477,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 | `Wealth.lived` | When you were young, the things that excited you came from somewhere else, a visitor from far off or news of work in another town. You looked past your own streets for every chance, and a coin from a distance pleased you more than any from next door. |
 
 ### The Horizon at the Month Gate · 偏财在月干
+
+Edit in [`POSITION/piancai_month_stem.md`](../../by_axis/md/POSITION/piancai_month_stem.md).
 
 | Field | Value |
 |---|---|
@@ -435,6 +497,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 
 ### The Horizon inside the Month Gate · 偏财在月支
 
+Edit in [`POSITION/piancai_month_branch.md`](../../by_axis/md/POSITION/piancai_month_branch.md).
+
 | Field | Value |
 |---|---|
 | `Career.headline` | You build a career by spotting openings first. |
@@ -447,6 +511,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 | `Wealth.lived_past` | What you earned from sixteen to your mid-thirties followed your instinct, with good runs and lean months in turn. You came out of those years knowing how your own streaks ran, a lesson paid for with the gains of good years spent chasing better ones. |
 
 ### The Horizon inside the Day Gate · 偏财在日支
+
+Edit in [`POSITION/piancai_day_branch.md`](../../by_axis/md/POSITION/piancai_day_branch.md).
 
 | Field | Value |
 |---|---|
@@ -468,6 +534,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 
 ### The Horizon at the Hour Gate · 偏财在时干
 
+Edit in [`POSITION/piancai_hour_stem.md`](../../by_axis/md/POSITION/piancai_hour_stem.md).
+
 | Field | Value |
 |---|---|
 | `Wealth.headline` | Your money comes in through side doors. |
@@ -480,6 +548,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 | `Growth.ahead` | Once your Late Chapter opens, you widen your world through travel and through work in places that are new to you. You become the one in your family with the newest stories, and the most open to the next change. |
 
 ### The Horizon inside the Hour Gate · 偏财在时支
+
+Edit in [`POSITION/piancai_hour_branch.md`](../../by_axis/md/POSITION/piancai_hour_branch.md).
 
 | Field | Value |
 |---|---|
@@ -494,6 +564,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 
 ### The Steward at the Year Gate · 正财在年干
 
+Edit in [`POSITION/zhengcai_year_stem.md`](../../by_axis/md/POSITION/zhengcai_year_stem.md).
+
 | Field | Value |
 |---|---|
 | `Wealth.headline` | You know the value of money, and always have. |
@@ -505,6 +577,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 
 ### The Steward inside the Year Gate · 正财在年支
 
+Edit in [`POSITION/zhengcai_year_branch.md`](../../by_axis/md/POSITION/zhengcai_year_branch.md).
+
 | Field | Value |
 |---|---|
 | `Family.headline` | Your family pays back what it is given, and so do you. |
@@ -515,6 +589,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 | `Wealth.lived` | As a child you kept your coins and small earnings tucked away, and nobody had to tell you to. By your teens you knew that money kept quietly was money that stayed. |
 
 ### The Steward at the Month Gate · 正财在月干
+
+Edit in [`POSITION/zhengcai_month_stem.md`](../../by_axis/md/POSITION/zhengcai_month_stem.md).
 
 | Field | Value |
 |---|---|
@@ -529,6 +605,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 
 ### The Steward inside the Month Gate · 正财在月支
 
+Edit in [`POSITION/zhengcai_month_branch.md`](../../by_axis/md/POSITION/zhengcai_month_branch.md).
+
 | Field | Value |
 |---|---|
 | `Career.headline` | Every step you earn at work, you keep. |
@@ -541,6 +619,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 | `Wealth.lived_past` | You put money aside even in the lean months from your late teens to your mid-thirties, and your savings grew more than people expected. You turned down exciting offers that asked too much risk, and none of those refusals cost you a night of sleep. |
 
 ### The Steward inside the Day Gate · 正财在日支
+
+Edit in [`POSITION/zhengcai_day_branch.md`](../../by_axis/md/POSITION/zhengcai_day_branch.md).
 
 | Field | Value |
 |---|---|
@@ -557,6 +637,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 
 ### The Steward at the Hour Gate · 正财在时干
 
+Edit in [`POSITION/zhengcai_hour_stem.md`](../../by_axis/md/POSITION/zhengcai_hour_stem.md).
+
 | Field | Value |
 |---|---|
 | `Wealth.headline` | Your money gets steadier every decade. |
@@ -569,6 +651,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 | `Family.ahead` | Once your Late Chapter opens, you put what you have saved to work for the people after you, paying for what is needed in the year it is needed. You become the relative whose judgement on spending everyone trusts, saying in words at last what your money has long said. |
 
 ### The Steward inside the Hour Gate · 正财在时支
+
+Edit in [`POSITION/zhengcai_hour_branch.md`](../../by_axis/md/POSITION/zhengcai_hour_branch.md).
 
 | Field | Value |
 |---|---|
@@ -587,6 +671,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 
 ### The General at the Year Gate · 七杀在年干
 
+Edit in [`POSITION/qisha_year_stem.md`](../../by_axis/md/POSITION/qisha_year_stem.md).
+
 | Field | Value |
 |---|---|
 | `Social.headline` | People respect you first and like you second. |
@@ -597,6 +683,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 | `Career.lived` | Pressure beyond your age reached you in your first years, a job at home or a team to lead or younger children to mind. You carried it young and grew tougher than most of your friends. |
 
 ### The General inside the Year Gate · 七杀在年支
+
+Edit in [`POSITION/qisha_year_branch.md`](../../by_axis/md/POSITION/qisha_year_branch.md).
 
 | Field | Value |
 |---|---|
@@ -612,6 +700,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 
 ### The General at the Month Gate · 七杀在月干
 
+Edit in [`POSITION/qisha_month_stem.md`](../../by_axis/md/POSITION/qisha_month_stem.md).
+
 | Field | Value |
 |---|---|
 | `Career.headline` | Pressure is where your career is made. |
@@ -625,6 +715,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 
 ### The General inside the Month Gate · 七杀在月支
 
+Edit in [`POSITION/qisha_month_branch.md`](../../by_axis/md/POSITION/qisha_month_branch.md).
+
 | Field | Value |
 |---|---|
 | `Career.headline` | You do your best work under real pressure. |
@@ -637,6 +729,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 | `Health.lived_past` | From your late teens to your mid-thirties your body kept pace with demands that stopped most people around you. Your hardest seasons ended with you worn out for weeks, and each one taught you to stop a little sooner. |
 
 ### The General inside the Day Gate · 七杀在日支
+
+Edit in [`POSITION/qisha_day_branch.md`](../../by_axis/md/POSITION/qisha_day_branch.md).
 
 | Field | Value |
 |---|---|
@@ -652,6 +746,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 | `Health.lived_past` | Between your mid-thirties and your late forties you held up on nerve through the stretches when home and work both tested you. You left each test tougher and surer of where your limit sat. |
 
 ### The General at the Hour Gate · 七杀在时干
+
+Edit in [`POSITION/qisha_hour_stem.md`](../../by_axis/md/POSITION/qisha_hour_stem.md).
 
 | Field | Value |
 |---|---|
@@ -670,6 +766,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 
 ### The General inside the Hour Gate · 七杀在时支
 
+Edit in [`POSITION/qisha_hour_branch.md`](../../by_axis/md/POSITION/qisha_hour_branch.md).
+
 | Field | Value |
 |---|---|
 | `Health.headline` | Your body stays strong by being tested. |
@@ -687,6 +785,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 
 ### The Magistrate at the Year Gate · 正官在年干
 
+Edit in [`POSITION/zhengguan_year_stem.md`](../../by_axis/md/POSITION/zhengguan_year_stem.md).
+
 | Field | Value |
 |---|---|
 | `Social.headline` | People trust you before they know you. |
@@ -698,6 +798,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 
 ### The Magistrate inside the Year Gate · 正官在年支
 
+Edit in [`POSITION/zhengguan_year_branch.md`](../../by_axis/md/POSITION/zhengguan_year_branch.md).
+
 | Field | Value |
 |---|---|
 | `Family.headline` | Your family's rules still live in you. |
@@ -708,6 +810,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 | `Growth.lived` | Through your first school years you made steady progress, each year finished strongly and responsibilities taken on early. By fifteen you held a role that the adults in charge had trusted you with, measuring your growth by the stages behind you. |
 
 ### The Magistrate at the Month Gate · 正官在月干
+
+Edit in [`POSITION/zhengguan_month_stem.md`](../../by_axis/md/POSITION/zhengguan_month_stem.md).
 
 | Field | Value |
 |---|---|
@@ -721,6 +825,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 | `Social.lived_past` | Between sixteen and your mid-thirties you were the dependable one in every group, the friend who organised and the colleague who covered. You gave that role weekends and holidays you had planned for yourself, and in return it earned you standing in every circle you belonged to. |
 
 ### The Magistrate inside the Month Gate · 正官在月支
+
+Edit in [`POSITION/zhengguan_month_branch.md`](../../by_axis/md/POSITION/zhengguan_month_branch.md).
 
 | Field | Value |
 |---|---|
@@ -739,6 +845,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 
 ### The Magistrate inside the Day Gate · 正官在日支
 
+Edit in [`POSITION/zhengguan_day_branch.md`](../../by_axis/md/POSITION/zhengguan_day_branch.md).
+
 | Field | Value |
 |---|---|
 | `Love.headline` | You love with promises, and you keep them. |
@@ -753,6 +861,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 | `Family.lived_past` | Between your mid-thirties and your late forties you built your days on set routines and arrangements that held. When others forgot, you kept the promises made at home, and relatives came to rely on you for it. |
 
 ### The Magistrate at the Hour Gate · 正官在时干
+
+Edit in [`POSITION/zhengguan_hour_stem.md`](../../by_axis/md/POSITION/zhengguan_hour_stem.md).
 
 | Field | Value |
 |---|---|
@@ -771,6 +881,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 
 ### The Magistrate inside the Hour Gate · 正官在时支
 
+Edit in [`POSITION/zhengguan_hour_branch.md`](../../by_axis/md/POSITION/zhengguan_hour_branch.md).
+
 | Field | Value |
 |---|---|
 | `Family.headline` | Your family trusts your word completely. |
@@ -784,6 +896,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 
 ### The Alchemist at the Year Gate · 偏印在年干
 
+Edit in [`POSITION/pianyin_year_stem.md`](../../by_axis/md/POSITION/pianyin_year_stem.md).
+
 | Field | Value |
 |---|---|
 | `Mind.headline` | Your mind works at an angle. |
@@ -794,6 +908,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 | `Social.lived` | Other children took a while to warm to you, because you stood at the edge of each group for a long time before you joined it. By your teens you had one or two close friends who understood you, and they were enough for you. |
 
 ### The Alchemist inside the Year Gate · 偏印在年支
+
+Edit in [`POSITION/pianyin_year_branch.md`](../../by_axis/md/POSITION/pianyin_year_branch.md).
 
 | Field | Value |
 |---|---|
@@ -809,6 +925,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 
 ### The Alchemist at the Month Gate · 偏印在月干
 
+Edit in [`POSITION/pianyin_month_stem.md`](../../by_axis/md/POSITION/pianyin_month_stem.md).
+
 | Field | Value |
 |---|---|
 | `Career.headline` | Your work starts where the standard method fails. |
@@ -821,6 +939,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 | `Mind.lived_past` | Through your Rising Chapter your thinking set you apart at work, quick to reach an odd answer and slow to explain it. You handed project after project to a finisher once the puzzle was solved, because the finishing bored you. |
 
 ### The Alchemist inside the Month Gate · 偏印在月支
+
+Edit in [`POSITION/pianyin_month_branch.md`](../../by_axis/md/POSITION/pianyin_month_branch.md).
 
 | Field | Value |
 |---|---|
@@ -839,6 +959,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 
 ### The Alchemist inside the Day Gate · 偏印在日支
 
+Edit in [`POSITION/pianyin_day_branch.md`](../../by_axis/md/POSITION/pianyin_day_branch.md).
+
 | Field | Value |
 |---|---|
 | `Love.headline` | You love best with time alone built in. |
@@ -853,6 +975,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 | `Mind.lived_past` | From your mid-thirties to your late forties your clearest thinking happened alone with a subject, late at night or on long walks by yourself. In those hours you built a command of one unusual field that almost nobody near you followed. |
 
 ### The Alchemist at the Hour Gate · 偏印在时干
+
+Edit in [`POSITION/pianyin_hour_stem.md`](../../by_axis/md/POSITION/pianyin_hour_stem.md).
 
 | Field | Value |
 |---|---|
@@ -871,6 +995,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 
 ### The Alchemist inside the Hour Gate · 偏印在时支
 
+Edit in [`POSITION/pianyin_hour_branch.md`](../../by_axis/md/POSITION/pianyin_hour_branch.md).
+
 | Field | Value |
 |---|---|
 | `Family.headline` | Your family narrows to a few who understand your silences. |
@@ -888,6 +1014,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 
 ### The Sage at the Year Gate · 正印在年干
 
+Edit in [`POSITION/zhengyin_year_stem.md`](../../by_axis/md/POSITION/zhengyin_year_stem.md).
+
 | Field | Value |
 |---|---|
 | `Family.headline` | You carry the shelter of your first home. |
@@ -898,6 +1026,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 | `Mind.lived` | As a child you had books at home and adults who answered your questions, and school came easily. By your teens you drew the special interest of teachers and older relatives, and their attention made you work harder. |
 
 ### The Sage inside the Year Gate · 正印在年支
+
+Edit in [`POSITION/zhengyin_year_branch.md`](../../by_axis/md/POSITION/zhengyin_year_branch.md).
 
 | Field | Value |
 |---|---|
@@ -912,6 +1042,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 | `Health.lived` | Whenever you were run down as a child, someone at home made you slow down and kept a watchful eye on you. By your teens you had learned that being looked after was part of getting strong again, and letting others do it came easily. |
 
 ### The Sage at the Month Gate · 正印在月干
+
+Edit in [`POSITION/zhengyin_month_stem.md`](../../by_axis/md/POSITION/zhengyin_month_stem.md).
 
 | Field | Value |
 |---|---|
@@ -930,6 +1062,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 
 ### The Sage inside the Month Gate · 正印在月支
 
+Edit in [`POSITION/zhengyin_month_branch.md`](../../by_axis/md/POSITION/zhengyin_month_branch.md).
+
 | Field | Value |
 |---|---|
 | `Mind.headline` | You learn steadily, and the learning holds. |
@@ -946,6 +1080,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 | `Growth.lived_past` | From your late teens to your mid-thirties you grew in sheltered steps, under teachers and seniors who prepared you well. You did better than you feared each time you moved, standing on the base they gave you. |
 
 ### The Sage inside the Day Gate · 正印在日支
+
+Edit in [`POSITION/zhengyin_day_branch.md`](../../by_axis/md/POSITION/zhengyin_day_branch.md).
 
 | Field | Value |
 |---|---|
@@ -967,6 +1103,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 
 ### The Sage at the Hour Gate · 正印在时干
 
+Edit in [`POSITION/zhengyin_hour_stem.md`](../../by_axis/md/POSITION/zhengyin_hour_stem.md).
+
 | Field | Value |
 |---|---|
 | `Family.headline` | Your family takes shelter with you. |
@@ -983,6 +1121,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 | `Mind.ahead` | Once your Late Chapter opens, you take the questions the people after you bring and teach the answers properly. You give more of your time to explaining than ever before, and you feel most yourself when someone leaves understanding more than they came with. |
 
 ### The Sage inside the Hour Gate · 正印在时支
+
+Edit in [`POSITION/zhengyin_hour_branch.md`](../../by_axis/md/POSITION/zhengyin_hour_branch.md).
 
 | Field | Value |
 |---|---|

@@ -1,6 +1,6 @@
 # 正印在时支 — The Sage inside the Hour Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/zhengyin_hour_branch.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,23 +13,25 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The Sage inside the Hour Gate |
 | `term_zh` | 正印在时支 |
 | `gate` | Hour Gate |
 | `slot_zh` | 时支 |
 | `slot_kind` | branch |
-| `domains` | Family · Health · Mind |
+| `domains[0]` | Family |
+| `domains[1]` | Health |
+| `domains[2]` | Mind |
 | `defline` | The Sage lives inside your Hour Gate. Underneath your later years is a quiet store of care, given back. |
 | `reading` | As you grow older you keep a house that people like to visit, and help reaches you from the people after you without your asking. Being looked after is how you refill, and others take on jobs you once did alone. The cost is that you hand over more than you need to and lose the knack of the jobs you gave away. You feel smallest in the weeks when nobody needs anything from you, and you rarely say so. |
 | `teaser` | In later years you lean on quiet backing, drawing on goodwill you built when you were younger. You sleep easily, because you know who would come if you called. |
 | `domain_readings.Family` | You take your family's help and want to return every favour the same day. You count what they do for you, and they would rather you did not. On your better days you thank them plainly and let the favour stand. |
 | `domain_readings.Health` | You stay healthy on company more than on discipline. You get more energy from an afternoon visit than from a whole quiet day of rest, and you notice the difference by evening in your step and your mood. |
 | `domain_readings.Mind` | You keep your mind clear the way a gardener keeps a garden green, with daily reading and weekly conversation. Your sharp thinking comes from that upkeep. You notice the weeks you skip it, because you have less to say at the table. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | Your people are the ones you were kind to first, relatives, old students and neighbours you helped years ago. They turn up with news and stay for your stories, and you value the staying more than the news. |
 | `turn_catalyst` | You wave help away and leave goodwill sitting unused. Accept the next three offers outright, because you earned them. |
 | `turn_friction` | Once the gentle care around you settles too deep, you drift into letting others do it all. Keep one responsibility that is genuinely yours. |
@@ -48,7 +50,7 @@
 | `domain_climb.Mind.lived` | In your Late Chapter you have grown surer in your judgement season by season, guided by a few wise teachers. You now take a hard problem slowly and trust the conclusion you reach. |
 | `domain_climb.Mind.ahead` | Through your Late Chapter you fill more of your days with reading, and you remember more of it than you did in your busiest years. You take up study for its own sake, a course or a long book read slowly, with your judgement growing calmer and surer alongside it. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

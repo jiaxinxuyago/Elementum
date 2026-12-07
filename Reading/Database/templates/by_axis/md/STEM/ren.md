@@ -1,6 +1,6 @@
 # 壬 — The Ocean  ·  STEM archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/STEM/ren.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED / LIVE corpus ×10 (per-field status in REA_16 §2c). dm_claims and dm_mechanism remain candidates until their construct is ruled.
 
@@ -13,16 +13,19 @@
 | **status** | manifesto + inscription: axis LOCKED STEM ×10 (identity-seal, owner 2026-08-03) — invariant under band/pattern; band nuance = yourNature_desc (R4) · gifts/shadows: DOOR-TAGGED ×7 (owner 2026-09-15, REA_02 §5h; the ten-stem remap, audited) · gifts/shadows/door_note HIBERNATING in __ore.retired_2026-10-17_diagnosis (owner 2026-10-17, P4 v4 diagnosis) |
 | **sources** | Elementum_App/src/content/archetypeSource.js · src/content/reading/readingContent.js (DM_READING) · buildIdentity |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `archetype_name` | The Ocean |
 | `manifesto` | Deep, wide, restless · You are the Water that keeps moving without losing its depth. |
 | `inscription` | You understand more than you can explain, and live with the distance that leaves. |
-| `stem_keywords` | Expansive · Fluid · Deep |
+| `stem_keywords[0]` | Expansive |
+| `stem_keywords[1]` | Fluid |
+| `stem_keywords[2]` | Deep |
 | `pinyin_display` | RÉN · YANG WATER |
-| `dm_claims` | You see the whole current while others watch the wave. · You move around obstacles rather than through them, and still arrive first. |
+| `dm_claims[0]` | You see the whole current while others watch the wave. |
+| `dm_claims[1]` | You move around obstacles rather than through them, and still arrive first. |
 | `dm_mechanism` | Yang Water that carves by patience, force that wins by not insisting. |
 | `gifts[0].phrase` | Recharges in silence |
 | `gifts[0].dim` | recovery |
@@ -115,8 +118,8 @@
 | `door_note.order` | Earth |
 | `yourNature_desc` | You think far below the surface while most conversation stays near the shore. What you show is a fraction of what is moving in you, and most of it is hard to put into words. You are not exactly lonely, but you live a long way down from where people usually meet you. |
 | `dm_overview` | The Ocean is Yang Water, the water that never learned the meaning of far. Early winter is its season, pulling everything down into depth and moving on under a still surface. It is the open sea and the long river, the current that crosses what the eye gives up on. Past the harbor mouth it keeps its own maps. |
-| `who` | *(unauthored)* |
-| `energy_faces` | *(unauthored)* |
+| `who` · read-only | (no words yet) |
+| `energy_faces` · read-only | (no words yet) |
 | `ladder.element_line` | Yang Water, the open sea that keeps moving. |
 | `ladder.recognition` | Your mind runs a few moves further out than the conversation. |
 | `ladder.as_line` | As an Ocean, you are that depth in a person. |
@@ -124,7 +127,7 @@
 | `ladder.contrast` | People see someone calm on the surface. Inside, there is a whole current they don't see. |
 | `ladder.self_nature` | Water is your own element: the open sea itself. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 *legacy corpus carried as mining material (fates pending rulings incl. §7 #4 / provisional R4)*
 

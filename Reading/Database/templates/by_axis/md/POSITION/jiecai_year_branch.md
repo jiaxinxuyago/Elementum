@@ -1,6 +1,6 @@
 # 劫财在年支 — The Rival inside the Year Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/jiecai_year_branch.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,22 +13,23 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The Rival inside the Year Gate |
 | `term_zh` | 劫财在年支 |
 | `gate` | Year Gate |
 | `slot_zh` | 年支 |
 | `slot_kind` | branch |
-| `domains` | Family · Wealth |
+| `domains[0]` | Family |
+| `domains[1]` | Wealth |
 | `defline` | The Rival lives inside your Year Gate. In your first home almost everything was shared, and almost everything was claimed. |
 | `reading` | As a child you shared a bed or a bike or a birthday with a sibling or a cousin who wanted their turn. Nothing at home stayed yours for long, which taught you to give quickly and to keep a quiet count. As an adult you say yes to family before you have worked out what it costs you. |
 | `teaser` | You grew up where mine and yours blurred, and you learned that loose money costs you relationships before it costs you cash. |
 | `domain_readings.Family` | You learned at home that a family runs on who asks first and who asks loudest. You stay close to your relatives once the terms between you are clear, and you pay for it whenever they are left loose. |
 | `domain_readings.Wealth` | Since childhood your money has had company, in shared accounts, borrowed sums and the relative whose need arrives before your surplus does. You set yourself the limits your first home lacked, and you set them late. You give gladly when some of it is yours alone and resent giving when all of it is open to a claim. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | Your brothers, sisters and cousins shared your whole childhood with you, and they still reach for you first. When they ask you for help, that is love in its work clothes, the practical way they show they need you. |
 | `turn_catalyst` | When your competitive side runs low, you let relatives take the bigger share and say nothing. Ask for your part out loud once this season. |
 | `turn_friction` | You let every relative act as a stakeholder in your wallet when sharing gets out of hand. Say no to one request this month and keep it kind. |
@@ -41,7 +42,7 @@
 | `domain_climb.Wealth.recognition` | You lend to family before you have finished saving for yourself, and you rarely ask for it back. You grew up with money that was always pooled, and a private account feels slightly selfish to you. You grow your own money slowly while the family's claims stay open, which leaves you generous and short at once. |
 | `domain_climb.Wealth.lived` | Growing up you watched cash pass from hand to hand among your relatives, and little of it was ever written down. By your teens you shared your pocket money as soon as you had it and knew exactly which cousin still owed you a turn. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

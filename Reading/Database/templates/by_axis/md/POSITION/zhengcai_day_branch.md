@@ -1,6 +1,6 @@
 # 正财在日支 — The Steward inside the Day Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/zhengcai_day_branch.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,22 +13,23 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The Steward inside the Day Gate |
 | `term_zh` | 正财在日支 |
 | `gate` | Day Gate |
 | `slot_zh` | 日支 |
 | `slot_kind` | branch |
-| `domains` | Love · Family |
+| `domains[0]` | Love |
+| `domains[1]` | Family |
 | `defline` | The Steward lives inside your Day Gate, the seat of your partner. Your private life is built on steady, practical care. |
 | `reading` | You love by providing, with the bills paid and food in the cupboard on ordinary days. Steadiness is how you feel safe, and you want a partner who values upkeep as much as you do. The cost comes when care turns into chores, and the people around you stop hearing the love in them. The people you love come to rely on the calm you keep, which is what you are proudest of. |
 | `teaser` | You want a steady partner who keeps what you build and builds what you keep. You tend love the way you tend your savings, a little every week. |
 | `domain_readings.Love` | You are made for steady love, and for you romance is reliability with warmth in it, like a free evening kept clear at the end of a busy week. You show love through upkeep. The treats you plan alongside the chores are what let someone you love feel it. |
 | `domain_readings.Family` | You keep the place you live well stocked, with the bills covered and the cupboards full, and whoever stays with you feels safe without knowing why. You make yourself the steady point of the family. When trouble comes through, the people you love have somewhere to go, because you built it carefully. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | The right partner for you finds upkeep romantic and gives it back in kind. With someone like that you become the pair other people quietly lean on, and the little time you keep for love alone counts most. |
 | `turn_catalyst` | When you hold back on looking after money and upkeep, your days feel unsteady and you worry in silence. Sort out one overdue bill this week. |
 | `turn_friction` | You run your days like a list of jobs once upkeep takes over, and the spark goes out. Break one routine this week for something unplanned. |
@@ -45,7 +46,7 @@
 | `domain_climb.Family.ahead` | From your mid-thirties the place you live runs on what you put by, the savings and the repairs done before anything breaks. You spend these years keeping it stocked and mended, and every lean spell that passes through finds it ready. |
 | `domain_climb.Family.lived_past` | From your mid-thirties through your forties you were the one at home who knew where the spare keys and the papers were. You carried relatives through lean weeks on your careful keeping, with something always put by for whoever needed it. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

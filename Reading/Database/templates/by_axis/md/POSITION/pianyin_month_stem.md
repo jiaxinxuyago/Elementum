@@ -1,6 +1,6 @@
 # 偏印在月干 — The Alchemist at the Month Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/pianyin_month_stem.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,22 +13,23 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The Alchemist at the Month Gate |
 | `term_zh` | 偏印在月干 |
 | `gate` | Month Gate |
 | `slot_zh` | 月干 |
 | `slot_kind` | stem |
-| `domains` | Career · Mind |
+| `domains[0]` | Career |
+| `domains[1]` | Mind |
 | `defline` | The Alchemist stands at your Month Gate, in plain view. At work you are known as the specialist nobody quite understands. |
 | `reading` | From your first jobs and courses people bring you the problems that have beaten everyone else. Your thinking catches what training does not teach, and you are paid for insight more than for hours. The same oddness keeps you outside the circle that hands out promotions. You are remembered for the problem you solved yet left out of the meeting after it. |
 | `teaser` | You come across at work as the specialist with an odd angle, the one who reads between the lines. You build your work in a niche, not up a ladder. |
 | `domain_readings.Career` | Your name at work grows one solved problem at a time, each one a puzzle others had given up on. Beyond your own field few people know you yet, and staying unknown is the only price you pay for working this way. |
 | `domain_readings.Mind` | Your insight is the tool of your trade, and it needs quiet, independence and a steady supply of unusual material. You step out of company for a few hours each day, and you come back with your sharpest ideas. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | Your closest colleagues and classmates are the ones who come to you with a hard problem and stay to talk it through. You make your work friendships over puzzles rather than small talk, and those friendships fade between crises, because gratitude at work has a short memory. |
 | `turn_catalyst` | If you play this side down, you have real expertise but no sign on your door saying so. Announce your niche publicly this quarter, by name. |
 | `turn_friction` | You keep reading people even at dinner once this side takes over, picking apart their motives. Take everyone at face value for one evening this week. |
@@ -43,7 +44,7 @@
 | `domain_climb.Mind.lived` | Your thinking has set you apart at work since your late teens, quick to reach an odd answer and slow to explain it. You have handed project after project to a finisher once the puzzle was solved, because the finishing bores you. |
 | `domain_climb.Mind.lived_past` | Through your Rising Chapter your thinking set you apart at work, quick to reach an odd answer and slow to explain it. You handed project after project to a finisher once the puzzle was solved, because the finishing bored you. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

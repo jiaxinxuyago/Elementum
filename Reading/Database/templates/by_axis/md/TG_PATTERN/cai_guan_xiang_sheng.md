@@ -1,6 +1,6 @@
 # 财官相生 — Wealth underwrites rank  ·  TG_PATTERN archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/TG_PATTERN/cai_guan_xiang_sheng.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > Authored ×9 to the 2026-08-19 directives; §2c rows locked; the axis lock in REA_02 §5g is still marked PROPOSED.
 
@@ -13,23 +13,24 @@
 | **status** | TG_PATTERN axis (owner 2026-08-19): triggered when both god sides sit among the chart's resolved positions; FUSED tier when they share a pillar; priority = canon order; one per seat |
 | **sources** | src/content/tgPatterns.js (TG_PATTERNS — classical pattern canon) |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `name_zh` | 财官相生 |
 | `name_en` | Wealth underwrites rank |
-| `trigger_gods[0].0` | 正财 |
-| `trigger_gods[0].1` | 偏财 |
-| `trigger_gods[1].0` | 正官 |
-| `target_domains` | Career · Wealth |
+| `trigger_gods[0][0]` | 正财 |
+| `trigger_gods[0][1]` | 偏财 |
+| `trigger_gods[1][0]` | 正官 |
+| `target_domains[0]` | Career |
+| `target_domains[1]` | Wealth |
 | `line` | Your earnings feed your standing. Your hard work turns into titles and your resources into reputation, and you rise by being worth promoting. Negotiate rank as deliberately as you earn. |
 | `reading` | What you earn keeps turning into standing, steadily, like an engine running in the background. When you bank results, people offer you titles, and through your middle decades your property and your position strengthen each other. Your one weak point is asking for too little. Negotiate rank as deliberately as you earn it, and make sure someone senior sees what you have delivered. |
 | `fused_line` | You keep money and rank working together, and each gain you make argues quietly for your next step up. |
 | `domain_lines.Career` | Underneath, you turn each result into standing, and the title it earns you arrives before you think to claim it. |
 | `domain_lines.Wealth` | You also turn money into position, feeling richer when a gain comes with respect than when it comes alone. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

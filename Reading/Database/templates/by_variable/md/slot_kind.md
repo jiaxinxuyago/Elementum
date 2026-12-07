@@ -1,8 +1,8 @@
 # `slot_kind`  ·  by-variable comparison
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **A read-only view.** This page shows one variable across its archetypes. Each word is edited in the md twin of its archetype (the column "Edit in", or the line under each archetype), then synced with `node tools/sync-md-to-station.mjs` in `Elementum_App`. An edit made on this page is not synced, and the next run writes over it. How to: [templates/README.md](../../README.md).
 >
-> GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.
+> GENERATED comparative pivot of the by_axis station: registry fields only, with __ore and TEMPLATED left out. The words live in by_axis/json and are edited in the md twins of by_axis/md, then synced with node tools/sync-md-to-station.mjs.
 
 <!-- GENERATED:datamap:variable START -->
 ## In the data variable map
@@ -19,75 +19,75 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ## POSITION (×70)
 
-| Archetype | Key | Value |
-|---|---|---|
-| **The Twin at the Year Gate** | 比肩在年干 | stem |
-| **The Twin inside the Year Gate** | 比肩在年支 | branch |
-| **The Twin at the Month Gate** | 比肩在月干 | stem |
-| **The Twin inside the Month Gate** | 比肩在月支 | branch |
-| **The Twin inside the Day Gate** | 比肩在日支 | branch |
-| **The Twin at the Hour Gate** | 比肩在时干 | stem |
-| **The Twin inside the Hour Gate** | 比肩在时支 | branch |
-| **The Rival at the Year Gate** | 劫财在年干 | stem |
-| **The Rival inside the Year Gate** | 劫财在年支 | branch |
-| **The Rival at the Month Gate** | 劫财在月干 | stem |
-| **The Rival inside the Month Gate** | 劫财在月支 | branch |
-| **The Rival inside the Day Gate** | 劫财在日支 | branch |
-| **The Rival at the Hour Gate** | 劫财在时干 | stem |
-| **The Rival inside the Hour Gate** | 劫财在时支 | branch |
-| **The Artisan at the Year Gate** | 食神在年干 | stem |
-| **The Artisan inside the Year Gate** | 食神在年支 | branch |
-| **The Artisan at the Month Gate** | 食神在月干 | stem |
-| **The Artisan inside the Month Gate** | 食神在月支 | branch |
-| **The Artisan inside the Day Gate** | 食神在日支 | branch |
-| **The Artisan at the Hour Gate** | 食神在时干 | stem |
-| **The Artisan inside the Hour Gate** | 食神在时支 | branch |
-| **The Virtuoso at the Year Gate** | 伤官在年干 | stem |
-| **The Virtuoso inside the Year Gate** | 伤官在年支 | branch |
-| **The Virtuoso at the Month Gate** | 伤官在月干 | stem |
-| **The Virtuoso inside the Month Gate** | 伤官在月支 | branch |
-| **The Virtuoso inside the Day Gate** | 伤官在日支 | branch |
-| **The Virtuoso at the Hour Gate** | 伤官在时干 | stem |
-| **The Virtuoso inside the Hour Gate** | 伤官在时支 | branch |
-| **The Horizon at the Year Gate** | 偏财在年干 | stem |
-| **The Horizon inside the Year Gate** | 偏财在年支 | branch |
-| **The Horizon at the Month Gate** | 偏财在月干 | stem |
-| **The Horizon inside the Month Gate** | 偏财在月支 | branch |
-| **The Horizon inside the Day Gate** | 偏财在日支 | branch |
-| **The Horizon at the Hour Gate** | 偏财在时干 | stem |
-| **The Horizon inside the Hour Gate** | 偏财在时支 | branch |
-| **The Steward at the Year Gate** | 正财在年干 | stem |
-| **The Steward inside the Year Gate** | 正财在年支 | branch |
-| **The Steward at the Month Gate** | 正财在月干 | stem |
-| **The Steward inside the Month Gate** | 正财在月支 | branch |
-| **The Steward inside the Day Gate** | 正财在日支 | branch |
-| **The Steward at the Hour Gate** | 正财在时干 | stem |
-| **The Steward inside the Hour Gate** | 正财在时支 | branch |
-| **The General at the Year Gate** | 七杀在年干 | stem |
-| **The General inside the Year Gate** | 七杀在年支 | branch |
-| **The General at the Month Gate** | 七杀在月干 | stem |
-| **The General inside the Month Gate** | 七杀在月支 | branch |
-| **The General inside the Day Gate** | 七杀在日支 | branch |
-| **The General at the Hour Gate** | 七杀在时干 | stem |
-| **The General inside the Hour Gate** | 七杀在时支 | branch |
-| **The Magistrate at the Year Gate** | 正官在年干 | stem |
-| **The Magistrate inside the Year Gate** | 正官在年支 | branch |
-| **The Magistrate at the Month Gate** | 正官在月干 | stem |
-| **The Magistrate inside the Month Gate** | 正官在月支 | branch |
-| **The Magistrate inside the Day Gate** | 正官在日支 | branch |
-| **The Magistrate at the Hour Gate** | 正官在时干 | stem |
-| **The Magistrate inside the Hour Gate** | 正官在时支 | branch |
-| **The Alchemist at the Year Gate** | 偏印在年干 | stem |
-| **The Alchemist inside the Year Gate** | 偏印在年支 | branch |
-| **The Alchemist at the Month Gate** | 偏印在月干 | stem |
-| **The Alchemist inside the Month Gate** | 偏印在月支 | branch |
-| **The Alchemist inside the Day Gate** | 偏印在日支 | branch |
-| **The Alchemist at the Hour Gate** | 偏印在时干 | stem |
-| **The Alchemist inside the Hour Gate** | 偏印在时支 | branch |
-| **The Sage at the Year Gate** | 正印在年干 | stem |
-| **The Sage inside the Year Gate** | 正印在年支 | branch |
-| **The Sage at the Month Gate** | 正印在月干 | stem |
-| **The Sage inside the Month Gate** | 正印在月支 | branch |
-| **The Sage inside the Day Gate** | 正印在日支 | branch |
-| **The Sage at the Hour Gate** | 正印在时干 | stem |
-| **The Sage inside the Hour Gate** | 正印在时支 | branch |
+| Archetype | Key | Value | Edit in |
+|---|---|---|---|
+| **The Twin at the Year Gate** | 比肩在年干 | stem | [`POSITION/bijian_year_stem.md`](../../by_axis/md/POSITION/bijian_year_stem.md) |
+| **The Twin inside the Year Gate** | 比肩在年支 | branch | [`POSITION/bijian_year_branch.md`](../../by_axis/md/POSITION/bijian_year_branch.md) |
+| **The Twin at the Month Gate** | 比肩在月干 | stem | [`POSITION/bijian_month_stem.md`](../../by_axis/md/POSITION/bijian_month_stem.md) |
+| **The Twin inside the Month Gate** | 比肩在月支 | branch | [`POSITION/bijian_month_branch.md`](../../by_axis/md/POSITION/bijian_month_branch.md) |
+| **The Twin inside the Day Gate** | 比肩在日支 | branch | [`POSITION/bijian_day_branch.md`](../../by_axis/md/POSITION/bijian_day_branch.md) |
+| **The Twin at the Hour Gate** | 比肩在时干 | stem | [`POSITION/bijian_hour_stem.md`](../../by_axis/md/POSITION/bijian_hour_stem.md) |
+| **The Twin inside the Hour Gate** | 比肩在时支 | branch | [`POSITION/bijian_hour_branch.md`](../../by_axis/md/POSITION/bijian_hour_branch.md) |
+| **The Rival at the Year Gate** | 劫财在年干 | stem | [`POSITION/jiecai_year_stem.md`](../../by_axis/md/POSITION/jiecai_year_stem.md) |
+| **The Rival inside the Year Gate** | 劫财在年支 | branch | [`POSITION/jiecai_year_branch.md`](../../by_axis/md/POSITION/jiecai_year_branch.md) |
+| **The Rival at the Month Gate** | 劫财在月干 | stem | [`POSITION/jiecai_month_stem.md`](../../by_axis/md/POSITION/jiecai_month_stem.md) |
+| **The Rival inside the Month Gate** | 劫财在月支 | branch | [`POSITION/jiecai_month_branch.md`](../../by_axis/md/POSITION/jiecai_month_branch.md) |
+| **The Rival inside the Day Gate** | 劫财在日支 | branch | [`POSITION/jiecai_day_branch.md`](../../by_axis/md/POSITION/jiecai_day_branch.md) |
+| **The Rival at the Hour Gate** | 劫财在时干 | stem | [`POSITION/jiecai_hour_stem.md`](../../by_axis/md/POSITION/jiecai_hour_stem.md) |
+| **The Rival inside the Hour Gate** | 劫财在时支 | branch | [`POSITION/jiecai_hour_branch.md`](../../by_axis/md/POSITION/jiecai_hour_branch.md) |
+| **The Artisan at the Year Gate** | 食神在年干 | stem | [`POSITION/shishen_year_stem.md`](../../by_axis/md/POSITION/shishen_year_stem.md) |
+| **The Artisan inside the Year Gate** | 食神在年支 | branch | [`POSITION/shishen_year_branch.md`](../../by_axis/md/POSITION/shishen_year_branch.md) |
+| **The Artisan at the Month Gate** | 食神在月干 | stem | [`POSITION/shishen_month_stem.md`](../../by_axis/md/POSITION/shishen_month_stem.md) |
+| **The Artisan inside the Month Gate** | 食神在月支 | branch | [`POSITION/shishen_month_branch.md`](../../by_axis/md/POSITION/shishen_month_branch.md) |
+| **The Artisan inside the Day Gate** | 食神在日支 | branch | [`POSITION/shishen_day_branch.md`](../../by_axis/md/POSITION/shishen_day_branch.md) |
+| **The Artisan at the Hour Gate** | 食神在时干 | stem | [`POSITION/shishen_hour_stem.md`](../../by_axis/md/POSITION/shishen_hour_stem.md) |
+| **The Artisan inside the Hour Gate** | 食神在时支 | branch | [`POSITION/shishen_hour_branch.md`](../../by_axis/md/POSITION/shishen_hour_branch.md) |
+| **The Virtuoso at the Year Gate** | 伤官在年干 | stem | [`POSITION/shangguan_year_stem.md`](../../by_axis/md/POSITION/shangguan_year_stem.md) |
+| **The Virtuoso inside the Year Gate** | 伤官在年支 | branch | [`POSITION/shangguan_year_branch.md`](../../by_axis/md/POSITION/shangguan_year_branch.md) |
+| **The Virtuoso at the Month Gate** | 伤官在月干 | stem | [`POSITION/shangguan_month_stem.md`](../../by_axis/md/POSITION/shangguan_month_stem.md) |
+| **The Virtuoso inside the Month Gate** | 伤官在月支 | branch | [`POSITION/shangguan_month_branch.md`](../../by_axis/md/POSITION/shangguan_month_branch.md) |
+| **The Virtuoso inside the Day Gate** | 伤官在日支 | branch | [`POSITION/shangguan_day_branch.md`](../../by_axis/md/POSITION/shangguan_day_branch.md) |
+| **The Virtuoso at the Hour Gate** | 伤官在时干 | stem | [`POSITION/shangguan_hour_stem.md`](../../by_axis/md/POSITION/shangguan_hour_stem.md) |
+| **The Virtuoso inside the Hour Gate** | 伤官在时支 | branch | [`POSITION/shangguan_hour_branch.md`](../../by_axis/md/POSITION/shangguan_hour_branch.md) |
+| **The Horizon at the Year Gate** | 偏财在年干 | stem | [`POSITION/piancai_year_stem.md`](../../by_axis/md/POSITION/piancai_year_stem.md) |
+| **The Horizon inside the Year Gate** | 偏财在年支 | branch | [`POSITION/piancai_year_branch.md`](../../by_axis/md/POSITION/piancai_year_branch.md) |
+| **The Horizon at the Month Gate** | 偏财在月干 | stem | [`POSITION/piancai_month_stem.md`](../../by_axis/md/POSITION/piancai_month_stem.md) |
+| **The Horizon inside the Month Gate** | 偏财在月支 | branch | [`POSITION/piancai_month_branch.md`](../../by_axis/md/POSITION/piancai_month_branch.md) |
+| **The Horizon inside the Day Gate** | 偏财在日支 | branch | [`POSITION/piancai_day_branch.md`](../../by_axis/md/POSITION/piancai_day_branch.md) |
+| **The Horizon at the Hour Gate** | 偏财在时干 | stem | [`POSITION/piancai_hour_stem.md`](../../by_axis/md/POSITION/piancai_hour_stem.md) |
+| **The Horizon inside the Hour Gate** | 偏财在时支 | branch | [`POSITION/piancai_hour_branch.md`](../../by_axis/md/POSITION/piancai_hour_branch.md) |
+| **The Steward at the Year Gate** | 正财在年干 | stem | [`POSITION/zhengcai_year_stem.md`](../../by_axis/md/POSITION/zhengcai_year_stem.md) |
+| **The Steward inside the Year Gate** | 正财在年支 | branch | [`POSITION/zhengcai_year_branch.md`](../../by_axis/md/POSITION/zhengcai_year_branch.md) |
+| **The Steward at the Month Gate** | 正财在月干 | stem | [`POSITION/zhengcai_month_stem.md`](../../by_axis/md/POSITION/zhengcai_month_stem.md) |
+| **The Steward inside the Month Gate** | 正财在月支 | branch | [`POSITION/zhengcai_month_branch.md`](../../by_axis/md/POSITION/zhengcai_month_branch.md) |
+| **The Steward inside the Day Gate** | 正财在日支 | branch | [`POSITION/zhengcai_day_branch.md`](../../by_axis/md/POSITION/zhengcai_day_branch.md) |
+| **The Steward at the Hour Gate** | 正财在时干 | stem | [`POSITION/zhengcai_hour_stem.md`](../../by_axis/md/POSITION/zhengcai_hour_stem.md) |
+| **The Steward inside the Hour Gate** | 正财在时支 | branch | [`POSITION/zhengcai_hour_branch.md`](../../by_axis/md/POSITION/zhengcai_hour_branch.md) |
+| **The General at the Year Gate** | 七杀在年干 | stem | [`POSITION/qisha_year_stem.md`](../../by_axis/md/POSITION/qisha_year_stem.md) |
+| **The General inside the Year Gate** | 七杀在年支 | branch | [`POSITION/qisha_year_branch.md`](../../by_axis/md/POSITION/qisha_year_branch.md) |
+| **The General at the Month Gate** | 七杀在月干 | stem | [`POSITION/qisha_month_stem.md`](../../by_axis/md/POSITION/qisha_month_stem.md) |
+| **The General inside the Month Gate** | 七杀在月支 | branch | [`POSITION/qisha_month_branch.md`](../../by_axis/md/POSITION/qisha_month_branch.md) |
+| **The General inside the Day Gate** | 七杀在日支 | branch | [`POSITION/qisha_day_branch.md`](../../by_axis/md/POSITION/qisha_day_branch.md) |
+| **The General at the Hour Gate** | 七杀在时干 | stem | [`POSITION/qisha_hour_stem.md`](../../by_axis/md/POSITION/qisha_hour_stem.md) |
+| **The General inside the Hour Gate** | 七杀在时支 | branch | [`POSITION/qisha_hour_branch.md`](../../by_axis/md/POSITION/qisha_hour_branch.md) |
+| **The Magistrate at the Year Gate** | 正官在年干 | stem | [`POSITION/zhengguan_year_stem.md`](../../by_axis/md/POSITION/zhengguan_year_stem.md) |
+| **The Magistrate inside the Year Gate** | 正官在年支 | branch | [`POSITION/zhengguan_year_branch.md`](../../by_axis/md/POSITION/zhengguan_year_branch.md) |
+| **The Magistrate at the Month Gate** | 正官在月干 | stem | [`POSITION/zhengguan_month_stem.md`](../../by_axis/md/POSITION/zhengguan_month_stem.md) |
+| **The Magistrate inside the Month Gate** | 正官在月支 | branch | [`POSITION/zhengguan_month_branch.md`](../../by_axis/md/POSITION/zhengguan_month_branch.md) |
+| **The Magistrate inside the Day Gate** | 正官在日支 | branch | [`POSITION/zhengguan_day_branch.md`](../../by_axis/md/POSITION/zhengguan_day_branch.md) |
+| **The Magistrate at the Hour Gate** | 正官在时干 | stem | [`POSITION/zhengguan_hour_stem.md`](../../by_axis/md/POSITION/zhengguan_hour_stem.md) |
+| **The Magistrate inside the Hour Gate** | 正官在时支 | branch | [`POSITION/zhengguan_hour_branch.md`](../../by_axis/md/POSITION/zhengguan_hour_branch.md) |
+| **The Alchemist at the Year Gate** | 偏印在年干 | stem | [`POSITION/pianyin_year_stem.md`](../../by_axis/md/POSITION/pianyin_year_stem.md) |
+| **The Alchemist inside the Year Gate** | 偏印在年支 | branch | [`POSITION/pianyin_year_branch.md`](../../by_axis/md/POSITION/pianyin_year_branch.md) |
+| **The Alchemist at the Month Gate** | 偏印在月干 | stem | [`POSITION/pianyin_month_stem.md`](../../by_axis/md/POSITION/pianyin_month_stem.md) |
+| **The Alchemist inside the Month Gate** | 偏印在月支 | branch | [`POSITION/pianyin_month_branch.md`](../../by_axis/md/POSITION/pianyin_month_branch.md) |
+| **The Alchemist inside the Day Gate** | 偏印在日支 | branch | [`POSITION/pianyin_day_branch.md`](../../by_axis/md/POSITION/pianyin_day_branch.md) |
+| **The Alchemist at the Hour Gate** | 偏印在时干 | stem | [`POSITION/pianyin_hour_stem.md`](../../by_axis/md/POSITION/pianyin_hour_stem.md) |
+| **The Alchemist inside the Hour Gate** | 偏印在时支 | branch | [`POSITION/pianyin_hour_branch.md`](../../by_axis/md/POSITION/pianyin_hour_branch.md) |
+| **The Sage at the Year Gate** | 正印在年干 | stem | [`POSITION/zhengyin_year_stem.md`](../../by_axis/md/POSITION/zhengyin_year_stem.md) |
+| **The Sage inside the Year Gate** | 正印在年支 | branch | [`POSITION/zhengyin_year_branch.md`](../../by_axis/md/POSITION/zhengyin_year_branch.md) |
+| **The Sage at the Month Gate** | 正印在月干 | stem | [`POSITION/zhengyin_month_stem.md`](../../by_axis/md/POSITION/zhengyin_month_stem.md) |
+| **The Sage inside the Month Gate** | 正印在月支 | branch | [`POSITION/zhengyin_month_branch.md`](../../by_axis/md/POSITION/zhengyin_month_branch.md) |
+| **The Sage inside the Day Gate** | 正印在日支 | branch | [`POSITION/zhengyin_day_branch.md`](../../by_axis/md/POSITION/zhengyin_day_branch.md) |
+| **The Sage at the Hour Gate** | 正印在时干 | stem | [`POSITION/zhengyin_hour_stem.md`](../../by_axis/md/POSITION/zhengyin_hour_stem.md) |
+| **The Sage inside the Hour Gate** | 正印在时支 | branch | [`POSITION/zhengyin_hour_branch.md`](../../by_axis/md/POSITION/zhengyin_hour_branch.md) |

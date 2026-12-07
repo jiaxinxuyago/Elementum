@@ -1,6 +1,6 @@
 # 正印在年干 — The Sage at the Year Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/zhengyin_year_stem.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,22 +13,23 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The Sage at the Year Gate |
 | `term_zh` | 正印在年干 |
 | `gate` | Year Gate |
 | `slot_zh` | 年干 |
 | `slot_kind` | stem |
-| `domains` | Family · Mind |
+| `domains[0]` | Family |
+| `domains[1]` | Mind |
 | `defline` | The Sage stands at your Year Gate, in plain view. As a child you were seen to be well looked after and well taught. |
 | `reading` | As a child you did your best work with an adult close by, checking in and cheering you on. Learning was valued at home, and teachers took to you early while help arrived each time you needed it. Older people still trust you on sight. You expect shelter to appear when things go wrong, and you are slower than most to build your own. |
 | `teaser` | You were sheltered by a principled person, and it shows in how you hold yourself. You seek out a teacher wherever you go. |
 | `domain_readings.Family` | The protection you had at home gave you a baseline of trust that most people have to build for themselves. Your family stays your first idea of safety, and you measure every home you walk into against the one you grew up in. |
 | `domain_readings.Mind` | You grew up around adults who answered your questions properly, and your mind still expects every question to have a good answer somewhere. You stay a student in some form in every decade, and that early start keeps working for you while you do. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | A teacher, an elder or a parent kept you steady as a child, and that steadiness was the first solid ground under your feet. You feel the pull to give someone else the same protection, without being asked and without expecting anything back. |
 | `turn_catalyst` | You leave the help close at hand unclaimed while you say nothing. Ask a mentor for one thing this month, since what you were given works once you ask. |
 | `turn_friction` | When you shelter under others too long, their protection turns into a ceiling and you stop growing. Step out from under it on purpose. |
@@ -41,7 +42,7 @@
 | `domain_climb.Mind.recognition` | You approach a new subject expecting to be taught well, and you go looking for the best teacher before you open a book. A guide makes learning feel safe to you, and you value a qualification for its own sake. You find it harder to learn where nobody is showing you the way. |
 | `domain_climb.Mind.lived` | As a child you had books at home and adults who answered your questions, and school came easily. By your teens you drew the special interest of teachers and older relatives, and their attention made you work harder. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

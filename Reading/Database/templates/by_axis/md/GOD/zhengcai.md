@@ -1,6 +1,6 @@
 # 正财 — The Steward  ·  GOD archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/GOD/zhengcai.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > Vocabulary locks (REA_02 law), not generation targets; face_teaser awaits the R5 ruling.
 
@@ -12,26 +12,36 @@
 | **construct** | V-CLASS LOCKS (refreshed 2026-09-21): persona_name + definition_line (REA_02 §2; comma-joined, dashless, owner D8 2026-09-20) · keyword / charge / pole nouns (REA_02 §4, 2026-07-16) · domains ×3 (owner 2026-08-19; the Sage's third word Mother → Nurture 2026-09-20) · adj_catalyst / adj_friction = god-grain fallback tables, superseded by ELEMENT_GOD.adj_chips (dead at runtime; 七杀 Domineering → Bossy 2026-09-21) · face_kw / face_teaser = unrendered since the faces merge 2026-08-19, sign-free 2026-09-21, R5 scope open · family_brief / family_clause / family_element = energy-manual glue. Prompts: REA_17 §3.5. · ruling_domains ×3 in the canonical taxonomy ×8 (owner 2026-10-15: fixed per god from the locked seat corpus, the three domains its seven seats declare most; the vocabulary THE EDGE rows and the Seeker readings share; `domains` keeps the god-flavored nouns for the WHO RUNS IT layer pending the owner's ruling on its readings) |
 | **sources** | REA_02 §2/§4/§4b locks · src/content/tgNames.js · src/components/journey/journeyData.js · src/content/reading/facesContent.js · src/content/archetypeSource.js (TG_CARD_DATA) |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `persona_name` | The Steward |
-| `domains` | Wealth · Savings · Steady love |
+| `domains[0]` | Wealth |
+| `domains[1]` | Savings |
+| `domains[2]` | Steady love |
 | `definition_line` | Methodical, directed acquisition, the value built and kept |
 | `keyword` | Caution |
 | `charge` | gentle |
 | `pole_catalyst` | Security |
 | `pole_friction` | Hoarding |
-| `adj_catalyst` | Reliable · Compounding · Loyal |
-| `adj_friction` | Clenched · Risk-averse · Unyielding |
-| `face_kw` | Steady · Accruing · Enduring |
+| `adj_catalyst[0]` | Reliable |
+| `adj_catalyst[1]` | Compounding |
+| `adj_catalyst[2]` | Loyal |
+| `adj_friction[0]` | Clenched |
+| `adj_friction[1]` | Risk-averse |
+| `adj_friction[2]` | Unyielding |
+| `face_kw[0]` | Steady |
+| `face_kw[1]` | Accruing |
+| `face_kw[2]` | Enduring |
 | `face_teaser` | Worth, to you, is built slowly and kept. Security is something earned in steady, deliberate increments. You trust the slow ledger over the quick win, and it makes you dependable with what matters. The only real risk is holding a thing so tightly it stops growing. |
 | `family_brief` | your wealth & desire |
 | `family_clause` | everything you treat as worth having and keeping |
 | `family_element.appetite` | value, growth, and the things worth having |
 | `family_element.notAlone` | not money alone, but everything you treat as worth acquiring and tending |
-| `ruling_domains` | Wealth · Family · Career |
+| `ruling_domains[0]` | Wealth |
+| `ruling_domains[1]` | Family |
+| `ruling_domains[2]` | Career |
 | `decade_lines.Wealth.helping.ahead` | You turn steady effort into something you own, a home or savings or a share in something lasting. Keeping more of what comes in, you watch it add up. |
 | `decade_lines.Wealth.helping.lived` | You earned carefully and saved steadily from regular work. Without gambles or shortcuts, you built something solid, trusting your own counting more than any tip. |
 | `decade_lines.Wealth.heavy.lived` | You felt every expense as a weight and counted money long after there was enough. On the security your careful habits built, you came through, though your pleasure shrank as your savings grew. |
@@ -45,7 +55,7 @@
 | `decade_lines.Career.heavy.lived` | You stayed in one safe place too long, taking on more work than your pay covered. Carrying the extra load reliably, you earned a trust that later work paid for. |
 | `decade_lines.Career.heavy.ahead` | You settle deeper into routine at work, and your caution keeps you from moves that would pay more. Taking your steadiness where it is valued, you find a better fit. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 *TG corpus — the K2 generation source (kept per REA_03 §2.4)*
 

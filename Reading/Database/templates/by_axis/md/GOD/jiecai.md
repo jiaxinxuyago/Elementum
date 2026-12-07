@@ -1,6 +1,6 @@
 # 劫财 — The Rival  ·  GOD archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/GOD/jiecai.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > Vocabulary locks (REA_02 law), not generation targets; face_teaser awaits the R5 ruling.
 
@@ -12,26 +12,36 @@
 | **construct** | V-CLASS LOCKS (refreshed 2026-09-21): persona_name + definition_line (REA_02 §2; comma-joined, dashless, owner D8 2026-09-20) · keyword / charge / pole nouns (REA_02 §4, 2026-07-16) · domains ×3 (owner 2026-08-19; the Sage's third word Mother → Nurture 2026-09-20) · adj_catalyst / adj_friction = god-grain fallback tables, superseded by ELEMENT_GOD.adj_chips (dead at runtime; 七杀 Domineering → Bossy 2026-09-21) · face_kw / face_teaser = unrendered since the faces merge 2026-08-19, sign-free 2026-09-21, R5 scope open · family_brief / family_clause / family_element = energy-manual glue. Prompts: REA_17 §3.5. · ruling_domains ×3 in the canonical taxonomy ×8 (owner 2026-10-15: fixed per god from the locked seat corpus, the three domains its seven seats declare most; the vocabulary THE EDGE rows and the Seeker readings share; `domains` keeps the god-flavored nouns for the WHO RUNS IT layer pending the owner's ruling on its readings) |
 | **sources** | REA_02 §2/§4/§4b locks · src/content/tgNames.js · src/components/journey/journeyData.js · src/content/reading/facesContent.js · src/content/archetypeSource.js (TG_CARD_DATA) |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `persona_name` | The Rival |
-| `domains` | Rivalry · Shared stakes · Boldness |
+| `domains[0]` | Rivalry |
+| `domains[1]` | Shared stakes |
+| `domains[2]` | Boldness |
 | `definition_line` | Same nature, different register, the edge of comparison |
 | `keyword` | Rivalry |
 | `charge` | fierce |
 | `pole_catalyst` | Daring |
 | `pole_friction` | Drain |
-| `adj_catalyst` | Bold · Fired-up · Fearless |
-| `adj_friction` | Combative · Envious · Reckless |
-| `face_kw` | Driven · Competitive · Bold |
+| `adj_catalyst[0]` | Bold |
+| `adj_catalyst[1]` | Fired-up |
+| `adj_catalyst[2]` | Fearless |
+| `adj_friction[0]` | Combative |
+| `adj_friction[1]` | Envious |
+| `adj_friction[2]` | Reckless |
+| `face_kw[0]` | Driven |
+| `face_kw[1]` | Competitive |
+| `face_kw[2]` | Bold |
 | `face_teaser` | You rise to a contest. Comparison sharpens you, though it can also spend the energy you meant to keep. Put an equal in front of you and you find a gear you forgot you had. Just watch that the race doesn’t cost more than the finish line pays. |
 | `family_brief` | you |
 | `family_clause` | the self the other four energies turn around |
 | `family_element.appetite` | drive, contest, and the edge you sharpen against equals |
 | `family_element.notAlone` | not pride alone, but the self the other four energies turn around |
-| `ruling_domains` | Wealth · Social · Career |
+| `ruling_domains[0]` | Wealth |
+| `ruling_domains[1]` | Social |
+| `ruling_domains[2]` | Career |
 | `decade_lines.Wealth.helping.lived` | You handled money more sharply in a contest, going after the same prizes others wanted. With a rival close by, you learned exactly what your effort was worth. |
 | `decade_lines.Wealth.helping.ahead` | You do well with shared money, because the contest with others keeps you sharp. Alongside others, you earn more than alone and keep a fair cut of what you win together. |
 | `decade_lines.Wealth.heavy.lived` | You spent money on friends, through loans to them or the cost of keeping up with them. Learning what generosity costs, you stayed afloat on work you could do on your own. |
@@ -45,7 +55,7 @@
 | `decade_lines.Career.heavy.lived` | You saw others claim credit for your work, and the reward kept going to people who pushed harder. What you kept from the contest was a skill nobody else could claim, built on your own effort. |
 | `decade_lines.Career.heavy.ahead` | You lose energy to rivalry over shared work, and a joint effort takes more from you than it pays. With work that is plainly yours, you make your mark where the people who matter see it. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 *TG corpus — the K2 generation source (kept per REA_03 §2.4)*
 

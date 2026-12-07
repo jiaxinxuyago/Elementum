@@ -1,6 +1,6 @@
 # 正财在时干 — The Steward at the Hour Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/zhengcai_hour_stem.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,22 +13,23 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The Steward at the Hour Gate |
 | `term_zh` | 正财在时干 |
 | `gate` | Hour Gate |
 | `slot_zh` | 时干 |
 | `slot_kind` | stem |
-| `domains` | Wealth · Family |
+| `domains[0]` | Wealth |
+| `domains[1]` | Family |
 | `defline` | The Steward stands at your Hour Gate, in plain view. Your later life is ordered and well provided for. |
 | `reading` | In later life you pay your own way and owe nobody, and that gives you a calm you value more than any purchase. Careful saving is how you look after people, and in those years you cover what they need without being asked. The cost is that you find it hard to ask for help with money, even from those you have helped. |
 | `teaser` | In your later years you trust slow saving over quick wins, and you still enjoy watching what you built grow. You share it with the people you care for. |
 | `domain_readings.Wealth` | You always know where your money stands, while people around you are still catching up. You let yourself enjoy part of what you have, a trip or a good dinner, without guilt. Your accounts stay calm because you check them before you need to. |
 | `domain_readings.Family` | In your family you are the one who plans the spending, and the others learn by watching. You show them how you budget and wait for what you want. You also spend on good days with them, which teaches them what the saving is for. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | The people you bring along, in the family or at work, bring their money questions to you first. You give them straight numbers and no lecture, and they trust you for it. |
 | `turn_catalyst` | When this side of you runs low, you let small sums slip away without noticing where they went. Write down what you spend for one week this month. |
 | `turn_friction` | You turn providing into control and use the purse to keep people close. Give one gift this month with no conditions attached. |
@@ -43,7 +44,7 @@
 | `domain_climb.Family.lived` | Through your Late Chapter you have covered the gaps in your family, paying the fees and the deposits before anyone had to ask. You have earned the family's trust one settled bill at a time. |
 | `domain_climb.Family.ahead` | Once your Late Chapter opens, you put what you have saved to work for the people after you, paying for what is needed in the year it is needed. You become the relative whose judgement on spending everyone trusts, saying in words at last what your money has long said. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

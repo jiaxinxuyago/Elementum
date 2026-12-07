@@ -1,6 +1,6 @@
 # 正印在月干 — The Sage at the Month Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/zhengyin_month_stem.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,23 +13,25 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The Sage at the Month Gate |
 | `term_zh` | 正印在月干 |
 | `gate` | Month Gate |
 | `slot_zh` | 月干 |
 | `slot_kind` | stem |
-| `domains` | Career · Mind · Social |
+| `domains[0]` | Career |
+| `domains[1]` | Mind |
+| `domains[2]` | Social |
 | `defline` | The Sage stands at your Month Gate, in plain view. At work you are seen as the calm one who knows things. |
 | `reading` | The people above you at work take you seriously early, because you have the facts and a steady manner. Their trust moves your career through reputation and study more than through pushing, and you learn whatever they are willing to teach. You give a great deal of calm away, yet you are rarely the one anyone thinks to look after. |
 | `teaser` | At work you come across as someone worth believing, because you know your subject properly. You move up on your name and your study. |
 | `domain_readings.Career` | You pick up a new role at the side of someone senior, glad to be recommended rather than compete in the open. You give a manager who trusts you your full effort and hold back with one who keeps testing you. |
 | `domain_readings.Mind` | You learn by soaking things up, until study turns into instinct and people take your knowledge for your temperament. You underrate what you know, and a friend or a teacher has to point it out to you. You trust a fact once you have it from a good source, and you keep it for years. |
 | `domain_readings.Social` | Early in your working life you become the one people confide in, the colleague others consult, the friend who keeps secrets and the steady voice in every storm. The more senior you get, the bigger that role grows. The counsel table you keep has no closing time, and you leave it after everyone else has gone home. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | At work you are helped along by mentors who sponsor you and seniors who vouch for you. You become the next link in that line, backing others before you feel senior enough. |
 | `turn_catalyst` | If you study steadily but put off claiming it, your credentials sit unfinished. Finish one public qualification this year, because your name grows on paper. |
 | `turn_friction` | You counsel around the clock, the calm for your whole circle, and lose your own evenings. Post your hours and keep to them. |
@@ -48,7 +50,7 @@
 | `domain_climb.Social.lived` | Since your late teens your closest friendships have grown out of being taken in, an older colleague who taught you or a friend's family who treated you as their own. You have gone to those people first for advice and learned from them how to listen. |
 | `domain_climb.Social.lived_past` | Through your Rising Chapter your closest friendships grew out of being taken in, an older colleague who taught you or a friend's family who treated you as their own. You went to those people first for advice and learned from them how to listen. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

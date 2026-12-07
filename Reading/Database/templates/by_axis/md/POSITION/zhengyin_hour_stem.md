@@ -1,6 +1,6 @@
 # 正印在时干 — The Sage at the Hour Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/zhengyin_hour_stem.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,23 +13,25 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The Sage at the Hour Gate |
 | `term_zh` | 正印在时干 |
 | `gate` | Hour Gate |
 | `slot_zh` | 时干 |
 | `slot_kind` | stem |
-| `domains` | Family · Growth · Mind |
+| `domains[0]` | Family |
+| `domains[1]` | Growth |
+| `domains[2]` | Mind |
 | `defline` | The Sage stands at your Hour Gate, in plain view. In later life you are seen as the one who teaches and protects. |
 | `reading` | In your Late Chapter you give care and knowledge freely to anyone younger who will listen, in the family or out of it. Teaching keeps you useful, which is why you are the person others call when something goes wrong. You hear other people’s troubles far more than anyone asks after you, and you feel that on quiet evenings. |
 | `teaser` | Later on you become the elder people consult, and you keep your knowledge warm by giving it away. |
 | `domain_readings.Family` | You are the one who keeps the family's stories, recipes and rules. You hand them on without being asked, at the table and in the kitchen, and the youngest pick them up from you first. |
 | `domain_readings.Growth` | You grow by giving your learning a form, in classes, letters and advice that people keep. You shape what you know into things people can hold and use, and you learn as much from it as they do. |
 | `domain_readings.Mind` | Your mind works like a well-kept library, warm, in order and well visited. You think most clearly with someone else's question in front of you. You feel slower in a week when nobody brings you one, and sharper as soon as someone does. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | You shelter whoever comes to your door, from relatives to the people you have trained and the strays who found warmth there. They carry your teaching past the reach of your name, which is the better way for it to travel. |
 | `turn_catalyst` | You teach only out loud, and people hear what you know but have nothing to keep. Write one page of notes this month and give it to someone who asks. |
 | `turn_friction` | When giving takes over, you shelter all the people around you and leave yourself out. Let the people you protect look after you, since they have been offering. |
@@ -48,7 +50,7 @@
 | `domain_climb.Mind.lived` | In your Late Chapter you have read and studied more than at any time since school, and you have kept most of it. You have built a store of learning wide enough that few questions catch you out. |
 | `domain_climb.Mind.ahead` | Once your Late Chapter opens, you take the questions the people after you bring and teach the answers properly. You give more of your time to explaining than ever before, and you feel most yourself when someone leaves understanding more than they came with. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

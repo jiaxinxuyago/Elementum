@@ -1,6 +1,6 @@
 # 戊 — The Mountain  ·  STEM archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/STEM/wu.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED / LIVE corpus ×10 (per-field status in REA_16 §2c). dm_claims and dm_mechanism remain candidates until their construct is ruled.
 
@@ -13,16 +13,19 @@
 | **status** | manifesto + inscription: axis LOCKED STEM ×10 (identity-seal, owner 2026-08-03) — invariant under band/pattern; band nuance = yourNature_desc (R4) · gifts/shadows: DOOR-TAGGED ×7 (owner 2026-09-15, REA_02 §5h; the ten-stem remap, audited) · gifts/shadows/door_note HIBERNATING in __ore.retired_2026-10-17_diagnosis (owner 2026-10-17, P4 v4 diagnosis) |
 | **sources** | Elementum_App/src/content/archetypeSource.js · src/content/reading/readingContent.js (DM_READING) · buildIdentity |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `archetype_name` | The Mountain |
 | `manifesto` | Steady, solid, unhurried · You are the Earth others use to find their footing. |
 | `inscription` | You hold what others set down, and nothing has ever offered to hold you. |
-| `stem_keywords` | Steady · Centered · Dependable |
+| `stem_keywords[0]` | Steady |
+| `stem_keywords[1]` | Centered |
+| `stem_keywords[2]` | Dependable |
 | `pinyin_display` | WÙ · YANG EARTH |
-| `dm_claims` | You become the ground others stand on without being asked. · When plans wobble, yours is the version everyone quietly adopts. |
+| `dm_claims[0]` | You become the ground others stand on without being asked. |
+| `dm_claims[1]` | When plans wobble, yours is the version everyone quietly adopts. |
 | `dm_mechanism` | Yang Earth that holds its shape, weight that becomes shelter under load. |
 | `gifts[0].phrase` | Everyone's rock |
 | `gifts[0].dim` | being leaned on |
@@ -115,8 +118,8 @@
 | `door_note.order` | Wood |
 | `yourNature_desc` | You are the one people build their plans on, the way they build on ground they trust without thinking about it. When things shake, you stay steady. You keep what that takes out of sight, so the people leaning on you rarely think to ask how much you are carrying. |
 | `dm_overview` | The Mountain is Yang Earth, the ground raised up until it touches weather. It was here before the roads and will be here after them, the wall that rivers learn to walk around. Travelers set their course by it and never ask how it is doing. It carries snow on its shoulders and the sky's own weight, and it calls the arrangement fair. |
-| `who` | *(unauthored)* |
-| `energy_faces` | *(unauthored)* |
+| `who` · read-only | (no words yet) |
+| `energy_faces` · read-only | (no words yet) |
 | `ladder.element_line` | Yang Earth, the mountain others find their footing on. |
 | `ladder.recognition` | You're the steady one when things start to shake. |
 | `ladder.as_line` | As a Mountain, you are that ground in a person. |
@@ -124,7 +127,7 @@
 | `ladder.contrast` | People see someone unshakeable. Inside, you are carrying more than you've told anyone. |
 | `ladder.self_nature` | Earth is your own element: the mountain itself. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 *legacy corpus carried as mining material (fates pending rulings incl. §7 #4 / provisional R4)*
 

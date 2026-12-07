@@ -1,6 +1,6 @@
 # 正财在月支 — The Steward inside the Month Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/zhengcai_month_branch.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,22 +13,23 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The Steward inside the Month Gate |
 | `term_zh` | 正财在月支 |
 | `gate` | Month Gate |
 | `slot_zh` | 月支 |
 | `slot_kind` | branch |
-| `domains` | Career · Wealth |
+| `domains[0]` | Career |
+| `domains[1]` | Wealth |
 | `defline` | The Steward lives inside your Month Gate. Your working years rest on steady effort and money you have plainly earned. |
 | `reading` | You want to build something that lasts, a skill kept up and savings that grow each year. You trust only what you have earned yourself, turning down quick gains that would ask you to become someone else. The cost is a tight grip, and you take less pleasure in what you have built than it could give you. |
 | `teaser` | You stand on earned ground at work, with income you could account for line by line. |
 | `domain_readings.Career` | At work you put in the slow, honest hours, keeping your skills sharp and finishing what you take on. Your career grows season by season, a little more each year. You trust your own character over any shortcut, and colleagues learn they can build on it. |
 | `domain_readings.Wealth` | You grow your money on purpose, a fixed amount put by from every pay packet and left alone. Patience is what drives you, and you keep it safe from exciting bets. Each boring year you put in is secretly a very good one for you. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | Your people are the colleagues and classmates you keep for the long haul, the ones who speak warmly of you when it counts. You hold on to work friendships the way other people hold on to photographs. Your network does not dazzle or fail, because you keep in touch year after year. |
 | `turn_catalyst` | You delay the slow work, and your savings and skills stay unbuilt despite your patience. Start the boring, valuable thing now, since time is the other ingredient. |
 | `turn_friction` | When you keep building without a pause, you maintain things out of compulsion and treat rest as a risk. Put a fallow season with no new projects on your calendar. |
@@ -43,7 +44,7 @@
 | `domain_climb.Wealth.lived` | Even in lean months you have put money aside since your late teens, and your savings have grown more than people expected. You have turned down exciting offers that asked too much risk, and none of those refusals has cost you a night of sleep. |
 | `domain_climb.Wealth.lived_past` | You put money aside even in the lean months from your late teens to your mid-thirties, and your savings grew more than people expected. You turned down exciting offers that asked too much risk, and none of those refusals cost you a night of sleep. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

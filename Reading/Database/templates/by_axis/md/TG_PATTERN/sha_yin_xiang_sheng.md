@@ -1,6 +1,6 @@
 # 杀印相生 — Pressure feeds the Sage  ·  TG_PATTERN archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/TG_PATTERN/sha_yin_xiang_sheng.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > Authored ×9 to the 2026-08-19 directives; §2c rows locked; the axis lock in REA_02 §5g is still marked PROPOSED.
 
@@ -13,16 +13,18 @@
 | **status** | TG_PATTERN axis (owner 2026-08-19): triggered when both god sides sit among the chart's resolved positions; FUSED tier when they share a pillar; priority = canon order; one per seat |
 | **sources** | src/content/tgPatterns.js (TG_PATTERNS — classical pattern canon) |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `name_zh` | 杀印相生 |
 | `name_en` | Pressure feeds the Sage |
-| `trigger_gods[0].0` | 七杀 |
-| `trigger_gods[1].0` | 偏印 |
-| `trigger_gods[1].1` | 正印 |
-| `target_domains` | Career · Growth · Mind |
+| `trigger_gods[0][0]` | 七杀 |
+| `trigger_gods[1][0]` | 偏印 |
+| `trigger_gods[1][1]` | 正印 |
+| `target_domains[0]` | Career |
+| `target_domains[1]` | Growth |
+| `target_domains[2]` | Mind |
 | `line` | Pressure and protection feed each other in your chart. Your hard chapters keep making you wiser and more senior. What tests you also promotes you, and this grows stronger as you age. |
 | `reading` | Hardship keeps turning into wisdom and rank for you, and that pull is strong. You have come out of each heavy chapter promoted, qualified, or deeper as a person, and usually all three. It strengthens with age. Treat a heavy load as a ladder you are climbing. Rest between climbs, because turning strain into growth uses you up. |
 | `fused_line` | You learn from pressure and rarely meet a strain without taking something from it. |
@@ -30,7 +32,7 @@
 | `domain_lines.Growth` | Underneath, you answer the years that weigh on you with study and the people who steady you, ending every heavy stretch more sure of who you are. |
 | `domain_lines.Mind` | Underneath, you turn pressure into understanding, and the hardest years of your life are the ones that taught you how to think. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

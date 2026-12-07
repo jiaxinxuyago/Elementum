@@ -1,6 +1,6 @@
 # 伤官在年干 — The Virtuoso at the Year Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/shangguan_year_stem.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,22 +13,23 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The Virtuoso at the Year Gate |
 | `term_zh` | 伤官在年干 |
 | `gate` | Year Gate |
 | `slot_zh` | 年干 |
 | `slot_kind` | stem |
-| `domains` | Social · Mind |
+| `domains[0]` | Social |
+| `domains[1]` | Mind |
 | `defline` | The Virtuoso stands at your Year Gate, in plain view. You were known early as the bright child who answered back. |
 | `reading` | In class you spotted the flaws in lessons and said so before the teacher had finished. Your mind moves faster than others expect, and the company you keep sorts quickly into those who enjoy you and those who resent you. Teachers and older relatives were the first to feel both reactions, back when you were still too young to soften what you said. |
 | `teaser` | You outgrew the script early, and you and authority started rough. You do better every year you pick your own stage. |
 | `domain_readings.Social` | You arrived brightly at every gathering as a child, and people remembered you as the quick one with the sharp tongue that adults quoted. The friends you keep today are the ones who were delighted by that tongue from the start, and you spend little time on anyone it offends. |
 | `domain_readings.Mind` | Since childhood you have spotted patterns early and grown bored while others were still starting. You think best with a hard problem in hand and someone to show the answer to. Without both you pick holes in everything, and with both you make things nobody asked you for. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | Your teachers shaped you, the ones who saw your gift and the ones who fought it alike. Your family learned early that you would not be told what to think. Those who tried to give you direction were showing love in their own way, even when it missed. |
 | `turn_catalyst` | If you dim your brightness, you ration your wit and turn down stages. Say the clever, true thing out loud this week, because people were waiting. |
 | `turn_friction` | Your sparkle starts to cut, and you treat every audience as a jury and every silence as a review. Perform one night purely for joy, with no score kept. |
@@ -41,7 +42,7 @@
 | `domain_climb.Mind.recognition` | You spot the weak step in an argument at once, and you say so before the speaker has finished. Your thinking was praised early for speed, and you are still careless with the slower parts of a problem. Your mind does its best work on hard problems with someone watching, and it drifts when it has neither. |
 | `domain_climb.Mind.lived` | At school you were done with the set tasks before anyone else, and you went looking for something harder or for trouble when nothing harder came. By your teens you were teaching yourself subjects well beyond your class and hiding how bored you were. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

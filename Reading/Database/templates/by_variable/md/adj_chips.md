@@ -1,8 +1,8 @@
 # `adj_chips`  ·  by-variable comparison
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **A read-only view.** This page shows one variable across its archetypes. Each word is edited in the md twin of its archetype (the column "Edit in", or the line under each archetype), then synced with `node tools/sync-md-to-station.mjs` in `Elementum_App`. An edit made on this page is not synced, and the next run writes over it. How to: [templates/README.md](../../README.md).
 >
-> GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.
+> GENERATED comparative pivot of the by_axis station: registry fields only, with __ore and TEMPLATED left out. The words live in by_axis/json and are edited in the md twins of by_axis/md, then synced with node tools/sync-md-to-station.mjs.
 
 <!-- GENERATED:datamap:variable START -->
 ## In the data variable map
@@ -27,12 +27,16 @@ Note: Three chips for the energy to grow and three for the energy to release, in
 
 ### The Twin · 金_比肩
 
+Edit in [`ELEMENT_GOD/金_比肩.md`](../../by_axis/md/ELEMENT_GOD/%E9%87%91_%E6%AF%94%E8%82%A9.md).
+
 | Field | Value |
 |---|---|
 | `catalyst` | Self-made · Even-handed · Recovers alone |
 | `friction` | Sealed-off · Unteachable · Asks no one |
 
 ### The Rival · 金_劫财
+
+Edit in [`ELEMENT_GOD/金_劫财.md`](../../by_axis/md/ELEMENT_GOD/%E9%87%91_%E5%8A%AB%E8%B4%A2.md).
 
 | Field | Value |
 |---|---|
@@ -41,12 +45,16 @@ Note: Three chips for the energy to grow and three for the energy to release, in
 
 ### The Artisan · 金_食神
 
+Edit in [`ELEMENT_GOD/金_食神.md`](../../by_axis/md/ELEMENT_GOD/%E9%87%91_%E9%A3%9F%E7%A5%9E.md).
+
 | Field | Value |
 |---|---|
 | `catalyst` | Loves the craft · Chooses well · Teaches by doing |
 | `friction` | Hard to please · Gives too much · Looks effortless |
 
 ### The Virtuoso · 金_伤官
+
+Edit in [`ELEMENT_GOD/金_伤官.md`](../../by_axis/md/ELEMENT_GOD/%E9%87%91_%E4%BC%A4%E5%AE%98.md).
 
 | Field | Value |
 |---|---|
@@ -55,12 +63,16 @@ Note: Three chips for the energy to grow and three for the energy to release, in
 
 ### The Horizon · 金_偏财
 
+Edit in [`ELEMENT_GOD/金_偏财.md`](../../by_axis/md/ELEMENT_GOD/%E9%87%91_%E5%81%8F%E8%B4%A2.md).
+
 | Field | Value |
 |---|---|
 | `catalyst` | Spots the opening · Starts fast · Open-handed |
 | `friction` | Always moving on · Spread thin · Spends it all |
 
 ### The Steward · 金_正财
+
+Edit in [`ELEMENT_GOD/金_正财.md`](../../by_axis/md/ELEMENT_GOD/%E9%87%91_%E6%AD%A3%E8%B4%A2.md).
 
 | Field | Value |
 |---|---|
@@ -69,12 +81,16 @@ Note: Three chips for the energy to grow and three for the energy to release, in
 
 ### The General · 金_七杀
 
+Edit in [`ELEMENT_GOD/金_七杀.md`](../../by_axis/md/ELEMENT_GOD/%E9%87%91_%E4%B8%83%E6%9D%80.md).
+
 | Field | Value |
 |---|---|
 | `catalyst` | Takes charge · Thrives under pressure · Decides fast |
 | `friction` | Hard on yourself · Never off duty · Pushes too hard |
 
 ### The Magistrate · 金_正官
+
+Edit in [`ELEMENT_GOD/金_正官.md`](../../by_axis/md/ELEMENT_GOD/%E9%87%91_%E6%AD%A3%E5%AE%98.md).
 
 | Field | Value |
 |---|---|
@@ -83,12 +99,16 @@ Note: Three chips for the energy to grow and three for the energy to release, in
 
 ### The Alchemist · 金_偏印
 
+Edit in [`ELEMENT_GOD/金_偏印.md`](../../by_axis/md/ELEMENT_GOD/%E9%87%91_%E5%81%8F%E5%8D%B0.md).
+
 | Field | Value |
 |---|---|
 | `catalyst` | Tests everything · Rarely fooled · Thinks alone |
 | `friction` | Never done checking · Too exact · Hard to reach |
 
 ### The Sage · 金_正印
+
+Edit in [`ELEMENT_GOD/金_正印.md`](../../by_axis/md/ELEMENT_GOD/%E9%87%91_%E6%AD%A3%E5%8D%B0.md).
 
 | Field | Value |
 |---|---|
@@ -97,12 +117,16 @@ Note: Three chips for the energy to grow and three for the energy to release, in
 
 ### The Twin · 土_比肩
 
+Edit in [`ELEMENT_GOD/土_比肩.md`](../../by_axis/md/ELEMENT_GOD/%E5%9C%9F_%E6%AF%94%E8%82%A9.md).
+
 | Field | Value |
 |---|---|
 | `catalyst` | Sets own bar · Needs no backup · Holds steady |
 | `friction` | Never asks · Shuts people out · Takes no advice |
 
 ### The Rival · 土_劫财
+
+Edit in [`ELEMENT_GOD/土_劫财.md`](../../by_axis/md/ELEMENT_GOD/%E5%9C%9F_%E5%8A%AB%E8%B4%A2.md).
 
 | Field | Value |
 |---|---|
@@ -111,12 +135,16 @@ Note: Three chips for the energy to grow and three for the energy to release, in
 
 ### The Artisan · 土_食神
 
+Edit in [`ELEMENT_GOD/土_食神.md`](../../by_axis/md/ELEMENT_GOD/%E5%9C%9F_%E9%A3%9F%E7%A5%9E.md).
+
 | Field | Value |
 |---|---|
 | `catalyst` | Gives first · Unhurried · Happy with enough |
 | `friction` | Never stops giving · Drifts along · Too soft |
 
 ### The Virtuoso · 土_伤官
+
+Edit in [`ELEMENT_GOD/土_伤官.md`](../../by_axis/md/ELEMENT_GOD/%E5%9C%9F_%E4%BC%A4%E5%AE%98.md).
 
 | Field | Value |
 |---|---|
@@ -125,12 +153,16 @@ Note: Three chips for the energy to grow and three for the energy to release, in
 
 ### The Horizon · 土_偏财
 
+Edit in [`ELEMENT_GOD/土_偏财.md`](../../by_axis/md/ELEMENT_GOD/%E5%9C%9F_%E5%81%8F%E8%B4%A2.md).
+
 | Field | Value |
 |---|---|
 | `catalyst` | Far-sighted · Takes the chance · Shares the win |
 | `friction` | Chases every chance · Spread too thin · Half-finished |
 
 ### The Steward · 土_正财
+
+Edit in [`ELEMENT_GOD/土_正财.md`](../../by_axis/md/ELEMENT_GOD/%E5%9C%9F_%E6%AD%A3%E8%B4%A2.md).
 
 | Field | Value |
 |---|---|
@@ -139,12 +171,16 @@ Note: Three chips for the energy to grow and three for the energy to release, in
 
 ### The General · 土_七杀
 
+Edit in [`ELEMENT_GOD/土_七杀.md`](../../by_axis/md/ELEMENT_GOD/%E5%9C%9F_%E4%B8%83%E6%9D%80.md).
+
 | Field | Value |
 |---|---|
 | `catalyst` | Calm under pressure · Takes charge · Pushes through |
 | `friction` | Hard on yourself · Never off duty · Keeps tight control |
 
 ### The Magistrate · 土_正官
+
+Edit in [`ELEMENT_GOD/土_正官.md`](../../by_axis/md/ELEMENT_GOD/%E5%9C%9F_%E6%AD%A3%E5%AE%98.md).
 
 | Field | Value |
 |---|---|
@@ -153,12 +189,16 @@ Note: Three chips for the energy to grow and three for the energy to release, in
 
 ### The Alchemist · 土_偏印
 
+Edit in [`ELEMENT_GOD/土_偏印.md`](../../by_axis/md/ELEMENT_GOD/%E5%9C%9F_%E5%81%8F%E5%8D%B0.md).
+
 | Field | Value |
 |---|---|
 | `catalyst` | Self-taught · Reads between lines · Solo thinker |
 | `friction` | Never quite ready · Hard to reach · Second-guesses |
 
 ### The Sage · 土_正印
+
+Edit in [`ELEMENT_GOD/土_正印.md`](../../by_axis/md/ELEMENT_GOD/%E5%9C%9F_%E6%AD%A3%E5%8D%B0.md).
 
 | Field | Value |
 |---|---|
@@ -167,12 +207,16 @@ Note: Three chips for the energy to grow and three for the energy to release, in
 
 ### The Twin · 木_比肩
 
+Edit in [`ELEMENT_GOD/木_比肩.md`](../../by_axis/md/ELEMENT_GOD/%E6%9C%A8_%E6%AF%94%E8%82%A9.md).
+
 | Field | Value |
 |---|---|
 | `catalyst` | Does it alone · Sets own pace · Consistent |
 | `friction` | Asks no one · Always right · Keeps distance |
 
 ### The Rival · 木_劫财
+
+Edit in [`ELEMENT_GOD/木_劫财.md`](../../by_axis/md/ELEMENT_GOD/%E6%9C%A8_%E5%8A%AB%E8%B4%A2.md).
 
 | Field | Value |
 |---|---|
@@ -181,12 +225,16 @@ Note: Three chips for the energy to grow and three for the energy to release, in
 
 ### The Artisan · 木_食神
 
+Edit in [`ELEMENT_GOD/木_食神.md`](../../by_axis/md/ELEMENT_GOD/%E6%9C%A8_%E9%A3%9F%E7%A5%9E.md).
+
 | Field | Value |
 |---|---|
 | `catalyst` | Gives first · Always making · Relaxed |
 | `friction` | Coasts along · Never says no · Comfort first |
 
 ### The Virtuoso · 木_伤官
+
+Edit in [`ELEMENT_GOD/木_伤官.md`](../../by_axis/md/ELEMENT_GOD/%E6%9C%A8_%E4%BC%A4%E5%AE%98.md).
 
 | Field | Value |
 |---|---|
@@ -195,12 +243,16 @@ Note: Three chips for the energy to grow and three for the energy to release, in
 
 ### The Horizon · 木_偏财
 
+Edit in [`ELEMENT_GOD/木_偏财.md`](../../by_axis/md/ELEMENT_GOD/%E6%9C%A8_%E5%81%8F%E8%B4%A2.md).
+
 | Field | Value |
 |---|---|
 | `catalyst` | Spots openings · Quick to start · Generous |
 | `friction` | Chases the new · Spread thin · Spends freely |
 
 ### The Steward · 木_正财
+
+Edit in [`ELEMENT_GOD/木_正财.md`](../../by_axis/md/ELEMENT_GOD/%E6%9C%A8_%E6%AD%A3%E8%B4%A2.md).
 
 | Field | Value |
 |---|---|
@@ -209,12 +261,16 @@ Note: Three chips for the energy to grow and three for the energy to release, in
 
 ### The General · 木_七杀
 
+Edit in [`ELEMENT_GOD/木_七杀.md`](../../by_axis/md/ELEMENT_GOD/%E6%9C%A8_%E4%B8%83%E6%9D%80.md).
+
 | Field | Value |
 |---|---|
 | `catalyst` | Clear under pressure · Takes charge · Pushes through |
 | `friction` | Hard on yourself · Always on call · Never satisfied |
 
 ### The Magistrate · 木_正官
+
+Edit in [`ELEMENT_GOD/木_正官.md`](../../by_axis/md/ELEMENT_GOD/%E6%9C%A8_%E6%AD%A3%E5%AE%98.md).
 
 | Field | Value |
 |---|---|
@@ -223,12 +279,16 @@ Note: Three chips for the energy to grow and three for the energy to release, in
 
 ### The Alchemist · 木_偏印
 
+Edit in [`ELEMENT_GOD/木_偏印.md`](../../by_axis/md/ELEMENT_GOD/%E6%9C%A8_%E5%81%8F%E5%8D%B0.md).
+
 | Field | Value |
 |---|---|
 | `catalyst` | Senses it first · Self-taught · Asks why |
 | `friction` | Thinks in circles · Keeps it in · Hides away |
 
 ### The Sage · 木_正印
+
+Edit in [`ELEMENT_GOD/木_正印.md`](../../by_axis/md/ELEMENT_GOD/%E6%9C%A8_%E6%AD%A3%E5%8D%B0.md).
 
 | Field | Value |
 |---|---|
@@ -237,12 +297,16 @@ Note: Three chips for the energy to grow and three for the energy to release, in
 
 ### The Twin · 水_比肩
 
+Edit in [`ELEMENT_GOD/水_比肩.md`](../../by_axis/md/ELEMENT_GOD/%E6%B0%B4_%E6%AF%94%E8%82%A9.md).
+
 | Field | Value |
 |---|---|
 | `catalyst` | Carries own weight · Even pace · Decides alone |
 | `friction` | Keeps to yourself · Never asks · Expects the same |
 
 ### The Rival · 水_劫财
+
+Edit in [`ELEMENT_GOD/水_劫财.md`](../../by_axis/md/ELEMENT_GOD/%E6%B0%B4_%E5%8A%AB%E8%B4%A2.md).
 
 | Field | Value |
 |---|---|
@@ -251,12 +315,16 @@ Note: Three chips for the energy to grow and three for the energy to release, in
 
 ### The Artisan · 水_食神
 
+Edit in [`ELEMENT_GOD/水_食神.md`](../../by_axis/md/ELEMENT_GOD/%E6%B0%B4_%E9%A3%9F%E7%A5%9E.md).
+
 | Field | Value |
 |---|---|
 | `catalyst` | Giving · Unforced · Warm |
 | `friction` | Drifts along · Comfort first · Gives it away |
 
 ### The Virtuoso · 水_伤官
+
+Edit in [`ELEMENT_GOD/水_伤官.md`](../../by_axis/md/ELEMENT_GOD/%E6%B0%B4_%E4%BC%A4%E5%AE%98.md).
 
 | Field | Value |
 |---|---|
@@ -265,12 +333,16 @@ Note: Three chips for the energy to grow and three for the energy to release, in
 
 ### The Horizon · 水_偏财
 
+Edit in [`ELEMENT_GOD/水_偏财.md`](../../by_axis/md/ELEMENT_GOD/%E6%B0%B4_%E5%81%8F%E8%B4%A2.md).
+
 | Field | Value |
 |---|---|
 | `catalyst` | Sees it coming · Moves early · Shares freely |
 | `friction` | Leaves too soon · Spends it fast · Looks past people |
 
 ### The Steward · 水_正财
+
+Edit in [`ELEMENT_GOD/水_正财.md`](../../by_axis/md/ELEMENT_GOD/%E6%B0%B4_%E6%AD%A3%E8%B4%A2.md).
 
 | Field | Value |
 |---|---|
@@ -279,12 +351,16 @@ Note: Three chips for the energy to grow and three for the energy to release, in
 
 ### The General · 水_七杀
 
+Edit in [`ELEMENT_GOD/水_七杀.md`](../../by_axis/md/ELEMENT_GOD/%E6%B0%B4_%E4%B8%83%E6%9D%80.md).
+
 | Field | Value |
 |---|---|
 | `catalyst` | Clear-headed in crisis · Picks the moment · Leads without shouting |
 | `friction` | Goes cold · Hard on yourself · Never lets up |
 
 ### The Magistrate · 水_正官
+
+Edit in [`ELEMENT_GOD/水_正官.md`](../../by_axis/md/ELEMENT_GOD/%E6%B0%B4_%E6%AD%A3%E5%AE%98.md).
 
 | Field | Value |
 |---|---|
@@ -293,12 +369,16 @@ Note: Three chips for the energy to grow and three for the energy to release, in
 
 ### The Alchemist · 水_偏印
 
+Edit in [`ELEMENT_GOD/水_偏印.md`](../../by_axis/md/ELEMENT_GOD/%E6%B0%B4_%E5%81%8F%E5%8D%B0.md).
+
 | Field | Value |
 |---|---|
 | `catalyst` | Goes deep · Reads people · Self-taught |
 | `friction` | Thinks too much · Keeps it in · Hard to reach |
 
 ### The Sage · 水_正印
+
+Edit in [`ELEMENT_GOD/水_正印.md`](../../by_axis/md/ELEMENT_GOD/%E6%B0%B4_%E6%AD%A3%E5%8D%B0.md).
 
 | Field | Value |
 |---|---|
@@ -307,12 +387,16 @@ Note: Three chips for the energy to grow and three for the energy to release, in
 
 ### The Twin · 火_比肩
 
+Edit in [`ELEMENT_GOD/火_比肩.md`](../../by_axis/md/ELEMENT_GOD/%E7%81%AB_%E6%AF%94%E8%82%A9.md).
+
 | Field | Value |
 |---|---|
 | `catalyst` | Self-starting · Side by side · Bounces back |
 | `friction` | Goes it alone · Won't be told · Walls people out |
 
 ### The Rival · 火_劫财
+
+Edit in [`ELEMENT_GOD/火_劫财.md`](../../by_axis/md/ELEMENT_GOD/%E7%81%AB_%E5%8A%AB%E8%B4%A2.md).
 
 | Field | Value |
 |---|---|
@@ -321,12 +405,16 @@ Note: Three chips for the energy to grow and three for the energy to release, in
 
 ### The Artisan · 火_食神
 
+Edit in [`ELEMENT_GOD/火_食神.md`](../../by_axis/md/ELEMENT_GOD/%E7%81%AB_%E9%A3%9F%E7%A5%9E.md).
+
 | Field | Value |
 |---|---|
 | `catalyst` | Gives freely · Enjoys out loud · Effortless |
 | `friction` | Never says no · Drifts · Pleasure first |
 
 ### The Virtuoso · 火_伤官
+
+Edit in [`ELEMENT_GOD/火_伤官.md`](../../by_axis/md/ELEMENT_GOD/%E7%81%AB_%E4%BC%A4%E5%AE%98.md).
 
 | Field | Value |
 |---|---|
@@ -335,12 +423,16 @@ Note: Three chips for the energy to grow and three for the energy to release, in
 
 ### The Horizon · 火_偏财
 
+Edit in [`ELEMENT_GOD/火_偏财.md`](../../by_axis/md/ELEMENT_GOD/%E7%81%AB_%E5%81%8F%E8%B4%A2.md).
+
 | Field | Value |
 |---|---|
 | `catalyst` | Sees chances early · Gives easily · Starts fast |
 | `friction` | Chases the new · Spends it fast · Looks past home |
 
 ### The Steward · 火_正财
+
+Edit in [`ELEMENT_GOD/火_正财.md`](../../by_axis/md/ELEMENT_GOD/%E7%81%AB_%E6%AD%A3%E8%B4%A2.md).
 
 | Field | Value |
 |---|---|
@@ -349,12 +441,16 @@ Note: Three chips for the energy to grow and three for the energy to release, in
 
 ### The General · 火_七杀
 
+Edit in [`ELEMENT_GOD/火_七杀.md`](../../by_axis/md/ELEMENT_GOD/%E7%81%AB_%E4%B8%83%E6%9D%80.md).
+
 | Field | Value |
 |---|---|
 | `catalyst` | Clear under pressure · Takes charge · Loves high stakes |
 | `friction` | Hard on yourself · Pushes too hard · Never off duty |
 
 ### The Magistrate · 火_正官
+
+Edit in [`ELEMENT_GOD/火_正官.md`](../../by_axis/md/ELEMENT_GOD/%E7%81%AB_%E6%AD%A3%E5%AE%98.md).
 
 | Field | Value |
 |---|---|
@@ -363,12 +459,16 @@ Note: Three chips for the energy to grow and three for the energy to release, in
 
 ### The Alchemist · 火_偏印
 
+Edit in [`ELEMENT_GOD/火_偏印.md`](../../by_axis/md/ELEMENT_GOD/%E7%81%AB_%E5%81%8F%E5%8D%B0.md).
+
 | Field | Value |
 |---|---|
 | `catalyst` | Sees it whole · Self-taught · Thinks best alone |
 | `friction` | One-track · All or nothing · Holds things in |
 
 ### The Sage · 火_正印
+
+Edit in [`ELEMENT_GOD/火_正印.md`](../../by_axis/md/ELEMENT_GOD/%E7%81%AB_%E6%AD%A3%E5%8D%B0.md).
 
 | Field | Value |
 |---|---|

@@ -1,8 +1,8 @@
 # `domain_readings`  ·  by-variable comparison
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **A read-only view.** This page shows one variable across its archetypes. Each word is edited in the md twin of its archetype (the column "Edit in", or the line under each archetype), then synced with `node tools/sync-md-to-station.mjs` in `Elementum_App`. An edit made on this page is not synced, and the next run writes over it. How to: [templates/README.md](../../README.md).
 >
-> GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.
+> GENERATED comparative pivot of the by_axis station: registry fields only, with __ore and TEMPLATED left out. The words live in by_axis/json and are edited in the md twins of by_axis/md, then synced with node tools/sync-md-to-station.mjs.
 
 <!-- GENERATED:datamap:variable START -->
 ## In the data variable map
@@ -21,12 +21,16 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The Twin at the Year Gate · 比肩在年干
 
+Edit in [`POSITION/bijian_year_stem.md`](../../by_axis/md/POSITION/bijian_year_stem.md).
+
 | Field | Value |
 |---|---|
 | `Social` | You sort your friends early and keep them sorted, a few equals held close and a wide ring kept at handshake distance. People see you as complete, which draws the strong and quietly puts off the needy. Your circle is small by design, and you give each place in it real weight. |
 | `Family` | Your family taught you to stand, and you honour that by standing, meeting duties unasked and giving help you do not owe. You are the relative who never calls in need. Your family reads that silence as distance, when to you it is only managing on your own. |
 
 ### The Twin inside the Year Gate · 比肩在年支
+
+Edit in [`POSITION/bijian_year_branch.md`](../../by_axis/md/POSITION/bijian_year_branch.md).
 
 | Field | Value |
 |---|---|
@@ -35,12 +39,16 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The Twin at the Month Gate · 比肩在月干
 
+Edit in [`POSITION/bijian_month_stem.md`](../../by_axis/md/POSITION/bijian_month_stem.md).
+
 | Field | Value |
 |---|---|
 | `Career` | You work like a soloist playing in public, and you rise when people can see your skill. You thrive in roles where everyone’s part is clear. On a project run by committee you lose interest within weeks and start looking for the exit. |
 | `Social` | Outside work you keep a small circle you chose yourself. People trust you quickly and lean on you rarely, because you show so little need. You let two or three of them all the way in and keep the wider crowd at a friendly distance. |
 
 ### The Twin inside the Month Gate · 比肩在月支
+
+Edit in [`POSITION/bijian_month_branch.md`](../../by_axis/md/POSITION/bijian_month_branch.md).
 
 | Field | Value |
 |---|---|
@@ -49,12 +57,16 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The Twin inside the Day Gate · 比肩在日支
 
+Edit in [`POSITION/bijian_day_branch.md`](../../by_axis/md/POSITION/bijian_day_branch.md).
+
 | Field | Value |
 |---|---|
 | `Love` | In love you want someone who meets you at your own height. You trust a person more once they have told you no and held to it. Letting someone you love carry you now and then is the hardest move you make, and the one that brings you closest. |
 | `Social` | You earn friends through respect, as equals, and keep them like family instead of collecting them. You keep your circle small and let people see your standards. Some rise to them and others drift away, and both suit you. |
 
 ### The Twin at the Hour Gate · 比肩在时干
+
+Edit in [`POSITION/bijian_hour_stem.md`](../../by_axis/md/POSITION/bijian_hour_stem.md).
 
 | Field | Value |
 |---|---|
@@ -63,12 +75,16 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The Twin inside the Hour Gate · 比肩在时支
 
+Edit in [`POSITION/bijian_hour_branch.md`](../../by_axis/md/POSITION/bijian_hour_branch.md).
+
 | Field | Value |
 |---|---|
 | `Family` | You treat anyone who meets you level as kin, whatever the family tree says. At your table you put respect ahead of ceremony. You would rather the people after you argue with you as an equal than defer to you. |
 | `Growth` | You keep growing through two or three equals who argue with you and expect your best. They sharpen you more than any class. On your own you hold steady, and with them you keep improving. |
 
 ### The Rival at the Year Gate · 劫财在年干
+
+Edit in [`POSITION/jiecai_year_stem.md`](../../by_axis/md/POSITION/jiecai_year_stem.md).
 
 | Field | Value |
 |---|---|
@@ -77,6 +93,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The Rival inside the Year Gate · 劫财在年支
 
+Edit in [`POSITION/jiecai_year_branch.md`](../../by_axis/md/POSITION/jiecai_year_branch.md).
+
 | Field | Value |
 |---|---|
 | `Family` | You learned at home that a family runs on who asks first and who asks loudest. You stay close to your relatives once the terms between you are clear, and you pay for it whenever they are left loose. |
@@ -84,12 +102,16 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The Rival at the Month Gate · 劫财在月干
 
+Edit in [`POSITION/jiecai_month_stem.md`](../../by_axis/md/POSITION/jiecai_month_stem.md).
+
 | Field | Value |
 |---|---|
 | `Career` | You come alive in work and study run as an open contest, with rankings, targets and posted results. You go dull in vague group efforts and sharpen as soon as the stakes are clear. Your nerve unsettles quiet offices, and it is exactly what a scored field pays for. |
 | `Social` | You fill your social life through work and study, making allies fast and competitors faster, and you turn both over quickly. The respect you earn by competing outlasts the friendships it costs you. You trust one rival above your friends, because that person is the one colleague sure to tell you the truth. |
 
 ### The Rival inside the Month Gate · 劫财在月支
+
+Edit in [`POSITION/jiecai_month_branch.md`](../../by_axis/md/POSITION/jiecai_month_branch.md).
 
 | Field | Value |
 |---|---|
@@ -99,12 +121,16 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The Rival inside the Day Gate · 劫财在日支
 
+Edit in [`POSITION/jiecai_day_branch.md`](../../by_axis/md/POSITION/jiecai_day_branch.md).
+
 | Field | Value |
 |---|---|
 | `Love` | You get restless when the stakes go out of a relationship, and you know it. You stay for someone who is vivid and fully alive, wanting to be chosen again at the end of a loud evening. |
 | `Wealth` | You meet another strong-willed person head on whenever money is shared with someone close. In those weeks you let the split blur out of fondness and pay for it later. You see the muddle clearly each time and argue about the money before you sort it out. |
 
 ### The Rival at the Hour Gate · 劫财在时干
+
+Edit in [`POSITION/jiecai_hour_stem.md`](../../by_axis/md/POSITION/jiecai_hour_stem.md).
 
 | Field | Value |
 |---|---|
@@ -113,12 +139,16 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The Rival inside the Hour Gate · 劫财在时支
 
+Edit in [`POSITION/jiecai_hour_branch.md`](../../by_axis/md/POSITION/jiecai_hour_branch.md).
+
 | Field | Value |
 |---|---|
 | `Family` | You keep a lively family around you and love it loudest when it argues. To you, pushing back is how people show they care, and keeping away is the only thing you mind. You set the table anyway, referee lightly and find that the noise is the warmth. |
 | `Wealth` | You guard your own money and decide about it on your clearest days. Requests reach you in the name of family, fairness and honour. Help given from a safe base earns you thanks, and help given past your limit becomes expected. |
 
 ### The Artisan at the Year Gate · 食神在年干
+
+Edit in [`POSITION/shishen_year_stem.md`](../../by_axis/md/POSITION/shishen_year_stem.md).
 
 | Field | Value |
 |---|---|
@@ -127,12 +157,16 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The Artisan inside the Year Gate · 食神在年支
 
+Edit in [`POSITION/shishen_year_branch.md`](../../by_axis/md/POSITION/shishen_year_branch.md).
+
 | Field | Value |
 |---|---|
 | `Family` | Your family’s older generation kept an open door, and as a child you thought every home was like that. You feel it now as an instinct for kinship, gathering relatives the way a hearth gathers chairs. You are the one who keeps the family rituals going, from birthdays to the long holiday visits. |
 | `Health` | You have a friendly constitution and digest food and life well. Your risks come from indulgence more than from fragility, a habit of saying yes to one more treat or one more late night. You follow a full weekend with a few lighter days when you remember to, and you feel the weeks you forget. |
 
 ### The Artisan at the Month Gate · 食神在月干
+
+Edit in [`POSITION/shishen_month_stem.md`](../../by_axis/md/POSITION/shishen_month_stem.md).
 
 | Field | Value |
 |---|---|
@@ -141,12 +175,16 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The Artisan inside the Month Gate · 食神在月支
 
+Edit in [`POSITION/shishen_month_branch.md`](../../by_axis/md/POSITION/shishen_month_branch.md).
+
 | Field | Value |
 |---|---|
 | `Career` | You are suited to making, teaching or caring work, and to any field where your hands come to know things. You learn fastest with the tools in your hands, and the theory makes sense to you once you have tried it. You earn trust at work through output people can hold, a finished piece rather than a promise. |
 | `Health` | Your body runs on a steady routine of regular meals, movement you enjoy and enough sleep. You bounce back quickly with honest rest, and a slow Sunday restores you more than an extra hour of practice. You look after your body the way you look after your tools, because both decide how good the work is. |
 
 ### The Artisan inside the Day Gate · 食神在日支
+
+Edit in [`POSITION/shishen_day_branch.md`](../../by_axis/md/POSITION/shishen_day_branch.md).
 
 | Field | Value |
 |---|---|
@@ -156,12 +194,16 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The Artisan at the Hour Gate · 食神在时干
 
+Edit in [`POSITION/shishen_hour_stem.md`](../../by_axis/md/POSITION/shishen_hour_stem.md).
+
 | Field | Value |
 |---|---|
 | `Family` | You carry the family's sweetness, as the one who hosts, gives and marks birthdays with actual presents. Those who come after you learn more from your kitchen than from your advice, and your recipes are the lessons they keep. |
 | `Career` | At work you lean toward mentoring and finishing what you started, choosing jobs that serve people directly. You would rather teach a skill or make something people use every day than climb for its own sake. |
 
 ### The Artisan inside the Hour Gate · 食神在时支
+
+Edit in [`POSITION/shishen_hour_branch.md`](../../by_axis/md/POSITION/shishen_hour_branch.md).
 
 | Field | Value |
 |---|---|
@@ -170,12 +212,16 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The Virtuoso at the Year Gate · 伤官在年干
 
+Edit in [`POSITION/shangguan_year_stem.md`](../../by_axis/md/POSITION/shangguan_year_stem.md).
+
 | Field | Value |
 |---|---|
 | `Social` | You arrived brightly at every gathering as a child, and people remembered you as the quick one with the sharp tongue that adults quoted. The friends you keep today are the ones who were delighted by that tongue from the start, and you spend little time on anyone it offends. |
 | `Mind` | Since childhood you have spotted patterns early and grown bored while others were still starting. You think best with a hard problem in hand and someone to show the answer to. Without both you pick holes in everything, and with both you make things nobody asked you for. |
 
 ### The Virtuoso inside the Year Gate · 伤官在年支
+
+Edit in [`POSITION/shangguan_year_branch.md`](../../by_axis/md/POSITION/shangguan_year_branch.md).
 
 | Field | Value |
 |---|---|
@@ -184,12 +230,16 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The Virtuoso at the Month Gate · 伤官在月干
 
+Edit in [`POSITION/shangguan_month_stem.md`](../../by_axis/md/POSITION/shangguan_month_stem.md).
+
 | Field | Value |
 |---|---|
 | `Career` | You do better on a stage than at a desk, and work with performance in it suits you. Pitching, teaching, creating and leading from the front all bring out your best. You wilt under close supervision and grow under a spotlight. |
 | `Social` | You split the people you work and study with into champions and detractors, with few in between. Your champions carry you further than any consensus would, while the detractors keep each other company. You choose the sides yourself and accept being polarising as the cost of being heard. |
 
 ### The Virtuoso inside the Month Gate · 伤官在月支
+
+Edit in [`POSITION/shangguan_month_branch.md`](../../by_axis/md/POSITION/shangguan_month_branch.md).
 
 | Field | Value |
 |---|---|
@@ -198,12 +248,16 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The Virtuoso inside the Day Gate · 伤官在日支
 
+Edit in [`POSITION/shangguan_day_branch.md`](../../by_axis/md/POSITION/shangguan_day_branch.md).
+
 | Field | Value |
 |---|---|
 | `Love` | You show love through banter, and your critique slips out by accident in the middle of it. When you praise before you polish, an evening together feels like a writers’ table. When you lead with the notes, the one listening stops joking and starts defending. |
 | `Mind` | You keep your mind lit at close range, and the person closest to you hears your roughest drafts along with your finished ones. For you, closeness means thinking aloud with someone who is unafraid. The play in it is what keeps you sharp, and once you treat home as one more place to win, your brilliance starts to cost you. |
 
 ### The Virtuoso at the Hour Gate · 伤官在时干
+
+Edit in [`POSITION/shangguan_hour_stem.md`](../../by_axis/md/POSITION/shangguan_hour_stem.md).
 
 | Field | Value |
 |---|---|
@@ -212,12 +266,16 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The Virtuoso inside the Hour Gate · 伤官在时支
 
+Edit in [`POSITION/shangguan_hour_branch.md`](../../by_axis/md/POSITION/shangguan_hour_branch.md).
+
 | Field | Value |
 |---|---|
 | `Family` | You keep your family loud with ideas, and debate is the house language around your table. Your affection arrives as banter, and the people after you come back for the conversation. A family that thinks together stays entertained together, and you keep it thinking. |
 | `Mind` | Your mind stays quick because you keep finding something to question, including ideas you held for years. You think out loud and in company. You keep a project and an argument on the go, and in an idle month your mind makes trouble instead of resting. |
 
 ### The Horizon at the Year Gate · 偏财在年干
+
+Edit in [`POSITION/piancai_year_stem.md`](../../by_axis/md/POSITION/piancai_year_stem.md).
 
 | Field | Value |
 |---|---|
@@ -226,12 +284,16 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The Horizon inside the Year Gate · 偏财在年支
 
+Edit in [`POSITION/piancai_year_branch.md`](../../by_axis/md/POSITION/piancai_year_branch.md).
+
 | Field | Value |
 |---|---|
 | `Family` | As a child you took after the restless side of your family. You love your relatives most easily with a little distance between you. You come home for the occasions that matter and leave again without guilt. |
 | `Wealth` | Your money carries a passport. You earn most freely in unfamiliar markets and at tables where you are the newcomer. Every trip counts as part of the work to you, and you plan your spending around the next one. |
 
 ### The Horizon at the Month Gate · 偏财在月干
+
+Edit in [`POSITION/piancai_month_stem.md`](../../by_axis/md/POSITION/piancai_month_stem.md).
 
 | Field | Value |
 |---|---|
@@ -241,12 +303,16 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The Horizon inside the Month Gate · 偏财在月支
 
+Edit in [`POSITION/piancai_month_branch.md`](../../by_axis/md/POSITION/piancai_month_branch.md).
+
 | Field | Value |
 |---|---|
 | `Career` | Whether you are studying or working, you look for the part of the task where timing pays. Markets, sourcing and scouting suit you outright. In any other field you become the one who sees around corners, and that is the job under your job. |
 | `Wealth` | Through your working years your real skill with money is staying calm in the middle of a hot streak. When you skim part of every peak into something slow and patient, your good seasons build on each other instead of just repeating. |
 
 ### The Horizon inside the Day Gate · 偏财在日支
+
+Edit in [`POSITION/piancai_day_branch.md`](../../by_axis/md/POSITION/piancai_day_branch.md).
 
 | Field | Value |
 |---|---|
@@ -256,12 +322,16 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The Horizon at the Hour Gate · 偏财在时干
 
+Edit in [`POSITION/piancai_hour_stem.md`](../../by_axis/md/POSITION/piancai_hour_stem.md).
+
 | Field | Value |
 |---|---|
 | `Wealth` | You find money through side doors, in new ventures and chances nobody else took. You let it go almost as freely as it arrives and count the trying as part of the return. A small share stays fixed while the rest moves, because money that sits still bores you. |
 | `Growth` | You grow by moving into fields you know nothing about yet, a language or a craft or a new trade. Curiosity works like a muscle for you, and yours stays strong because you keep using it. |
 
 ### The Horizon inside the Hour Gate · 偏财在时支
+
+Edit in [`POSITION/piancai_hour_branch.md`](../../by_axis/md/POSITION/piancai_hour_branch.md).
 
 | Field | Value |
 |---|---|
@@ -270,12 +340,16 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The Steward at the Year Gate · 正财在年干
 
+Edit in [`POSITION/zhengcai_year_stem.md`](../../by_axis/md/POSITION/zhengcai_year_stem.md).
+
 | Field | Value |
 |---|---|
 | `Wealth` | You spend from a list and let your savings grow quietly while louder people show off. A big purchase leaves you uneasy for days, even when the money is there. You keep rising on boring progress, one careful choice at a time. |
 | `Family` | You treat family as a household to keep running more than a stage to perform on. You meet what you owe your relatives, look after your elders and help with groceries and paid bills rather than speeches. In your first home that was how love looked, and it is still the way you show yours. |
 
 ### The Steward inside the Year Gate · 正财在年支
+
+Edit in [`POSITION/zhengcai_year_branch.md`](../../by_axis/md/POSITION/zhengcai_year_branch.md).
 
 | Field | Value |
 |---|---|
@@ -284,12 +358,16 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The Steward at the Month Gate · 正财在月干
 
+Edit in [`POSITION/zhengcai_month_stem.md`](../../by_axis/md/POSITION/zhengcai_month_stem.md).
+
 | Field | Value |
 |---|---|
 | `Career` | At work you are the one who checks what nobody else bothers to check. In roles that look after something of value you earn steadily, and the trust you build keeps paying you for years. Your reliability is a premium service dressed in modest clothes. |
 | `Wealth` | You build wealth along a smooth line while other people spike and crash. Borrowed excitement costs you more than it costs most people, which is why you leave the trends to others and keep your savings plain. Your line keeps rising, because for you predictability is the thing that pays. |
 
 ### The Steward inside the Month Gate · 正财在月支
+
+Edit in [`POSITION/zhengcai_month_branch.md`](../../by_axis/md/POSITION/zhengcai_month_branch.md).
 
 | Field | Value |
 |---|---|
@@ -298,6 +376,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The Steward inside the Day Gate · 正财在日支
 
+Edit in [`POSITION/zhengcai_day_branch.md`](../../by_axis/md/POSITION/zhengcai_day_branch.md).
+
 | Field | Value |
 |---|---|
 | `Love` | You are made for steady love, and for you romance is reliability with warmth in it, like a free evening kept clear at the end of a busy week. You show love through upkeep. The treats you plan alongside the chores are what let someone you love feel it. |
@@ -305,12 +385,16 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The Steward at the Hour Gate · 正财在时干
 
+Edit in [`POSITION/zhengcai_hour_stem.md`](../../by_axis/md/POSITION/zhengcai_hour_stem.md).
+
 | Field | Value |
 |---|---|
 | `Wealth` | You always know where your money stands, while people around you are still catching up. You let yourself enjoy part of what you have, a trip or a good dinner, without guilt. Your accounts stay calm because you check them before you need to. |
 | `Family` | In your family you are the one who plans the spending, and the others learn by watching. You show them how you budget and wait for what you want. You also spend on good days with them, which teaches them what the saving is for. |
 
 ### The Steward inside the Hour Gate · 正财在时支
+
+Edit in [`POSITION/zhengcai_hour_branch.md`](../../by_axis/md/POSITION/zhengcai_hour_branch.md).
 
 | Field | Value |
 |---|---|
@@ -320,12 +404,16 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The General at the Year Gate · 七杀在年干
 
+Edit in [`POSITION/qisha_year_stem.md`](../../by_axis/md/POSITION/qisha_year_stem.md).
+
 | Field | Value |
 |---|---|
 | `Social` | You sort the people in your life by respect, and they either match your intensity or orbit around it. You stay honest with friends who push back, because unopposed you forget how heavy your authority is. |
 | `Career` | You knew authority first as a weight you carried and later as something you held. Jobs with real stakes keep finding you, and you keep turning them into wins, because that early pressure became your qualification. You wear that armour in any field you enter and choose fields worth wearing it for. |
 
 ### The General inside the Year Gate · 七杀在年支
+
+Edit in [`POSITION/qisha_year_branch.md`](../../by_axis/md/POSITION/qisha_year_branch.md).
 
 | Field | Value |
 |---|---|
@@ -335,12 +423,16 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The General at the Month Gate · 七杀在月干
 
+Edit in [`POSITION/qisha_month_stem.md`](../../by_axis/md/POSITION/qisha_month_stem.md).
+
 | Field | Value |
 |---|---|
 | `Career` | You are drawn to high-stakes work like operations, crises and leading under strain. You take the task nobody wants and finish it, and that is how your name spreads. Your strength goes furthest on the battles worth it, with the skirmishes left to others. You build real authority one finished crisis at a time. |
 | `Social` | You earn respect from colleagues first and warmth second, and you build your working circle from proven people. Your intensity scares off casual people and draws in the serious ones. You keep one irreverent friend close by, a court jester you trust to laugh at you. |
 
 ### The General inside the Month Gate · 七杀在月支
+
+Edit in [`POSITION/qisha_month_branch.md`](../../by_axis/md/POSITION/qisha_month_branch.md).
 
 | Field | Value |
 |---|---|
@@ -349,12 +441,16 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The General inside the Day Gate · 七杀在日支
 
+Edit in [`POSITION/qisha_day_branch.md`](../../by_axis/md/POSITION/qisha_day_branch.md).
+
 | Field | Value |
 |---|---|
 | `Love` | In love you respect a partner who says no to you and lose interest in one who gives way every time. When you argue with someone you love, you argue to win, and you stay restless until it is settled. |
 | `Health` | Your body carries every quarrel with someone you love, and a season of fighting lands in your sleep, your shoulders and your appetite. When you make up before midnight, your strength holds, and the tension leaves you before it settles in. |
 
 ### The General at the Hour Gate · 七杀在时干
+
+Edit in [`POSITION/qisha_hour_stem.md`](../../by_axis/md/POSITION/qisha_hour_stem.md).
 
 | Field | Value |
 |---|---|
@@ -364,6 +460,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The General inside the Hour Gate · 七杀在时支
 
+Edit in [`POSITION/qisha_hour_branch.md`](../../by_axis/md/POSITION/qisha_hour_branch.md).
+
 | Field | Value |
 |---|---|
 | `Health` | Your body answers training gratefully and fast. You get your strength back when you ask for it and stiffen up when pride gets in the way. You keep to a daily walk and a stretch every night, and you take your rest as if it were an order. |
@@ -372,12 +470,16 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The Magistrate at the Year Gate · 正官在年干
 
+Edit in [`POSITION/zhengguan_year_stem.md`](../../by_axis/md/POSITION/zhengguan_year_stem.md).
+
 | Field | Value |
 |---|---|
 | `Social` | Among friends and neighbours you are the one people ask to vouch for them, because a word from you carries weight. You spend your standing on opening doors for other people, and you are careful about using it for yourself. |
 | `Family` | The family name gave you expectations and privileges in equal weight. Part of you wants to carry it more lightly and break its pointless rules in private. You want the name to stand a little taller for your part in it. |
 
 ### The Magistrate inside the Year Gate · 正官在年支
+
+Edit in [`POSITION/zhengguan_year_branch.md`](../../by_axis/md/POSITION/zhengguan_year_branch.md).
 
 | Field | Value |
 |---|---|
@@ -386,12 +488,16 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The Magistrate at the Month Gate · 正官在月干
 
+Edit in [`POSITION/zhengguan_month_stem.md`](../../by_axis/md/POSITION/zhengguan_month_stem.md).
+
 | Field | Value |
 |---|---|
 | `Career` | At work you are the person a manager thinks of first when a post opens, because your work arrives finished and correct. You earn titles in steady order and keep them, since you treat each one as a duty rather than a prize. |
 | `Social` | Your circle makes you the responsible one, the emergency contact for whole departments and the friend who books the table. That is how they show you respect. You accept the role, and you save your silliest side for the two or three people who knew you before it. |
 
 ### The Magistrate inside the Month Gate · 正官在月支
+
+Edit in [`POSITION/zhengguan_month_branch.md`](../../by_axis/md/POSITION/zhengguan_month_branch.md).
 
 | Field | Value |
 |---|---|
@@ -401,12 +507,16 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The Magistrate inside the Day Gate · 正官在日支
 
+Edit in [`POSITION/zhengguan_day_branch.md`](../../by_axis/md/POSITION/zhengguan_day_branch.md).
+
 | Field | Value |
 |---|---|
 | `Love` | With a partner you look for character first and chemistry a close second. You mark anniversaries, remember the small dates and keep up the little ceremonies that most couples let slide. Your love lives on the forms you keep, and when a partner treats them as optional you feel it at once. |
 | `Family` | You bring clear standards and shared duties to the people close to you, and others point to the way you run things as an example. Keeping things in order is how you show affection, even when nobody calls it that. Tenderness off the schedule comes to you less easily, and it is what the people around you want most. |
 
 ### The Magistrate at the Hour Gate · 正官在时干
+
+Edit in [`POSITION/zhengguan_hour_stem.md`](../../by_axis/md/POSITION/zhengguan_hour_stem.md).
 
 | Field | Value |
 |---|---|
@@ -416,6 +526,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The Magistrate inside the Hour Gate · 正官在时支
 
+Edit in [`POSITION/zhengguan_hour_branch.md`](../../by_axis/md/POSITION/zhengguan_hour_branch.md).
+
 | Field | Value |
 |---|---|
 | `Family` | You give your family order, and every duty you take on gets done. The order you keep protects them, and reliability is what they learn from you without being told. The stories you tell are what make them feel like family, and those come to you less easily. |
@@ -423,12 +535,16 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The Alchemist at the Year Gate · 偏印在年干
 
+Edit in [`POSITION/pianyin_year_stem.md`](../../by_axis/md/POSITION/pianyin_year_stem.md).
+
 | Field | Value |
 |---|---|
 | `Mind` | Ordinary input starves your mind, which is why you go looking for something unusual to feed it every week. You read the footnote before the chapter and the forum before the manual. You trust an answer more when you found it by a road nobody showed you. |
 | `Social` | You have been selective since childhood, choosing three real friends over thirty acquaintances and depth over a busy social calendar. You grew into the adult people confide in, precisely because you are not everywhere. You treat your friendships as savings you hold rather than cash you spend. |
 
 ### The Alchemist inside the Year Gate · 偏印在年支
+
+Edit in [`POSITION/pianyin_year_branch.md`](../../by_axis/md/POSITION/pianyin_year_branch.md).
 
 | Field | Value |
 |---|---|
@@ -438,12 +554,16 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The Alchemist at the Month Gate · 偏印在月干
 
+Edit in [`POSITION/pianyin_month_stem.md`](../../by_axis/md/POSITION/pianyin_month_stem.md).
+
 | Field | Value |
 |---|---|
 | `Career` | Your name at work grows one solved problem at a time, each one a puzzle others had given up on. Beyond your own field few people know you yet, and staying unknown is the only price you pay for working this way. |
 | `Mind` | Your insight is the tool of your trade, and it needs quiet, independence and a steady supply of unusual material. You step out of company for a few hours each day, and you come back with your sharpest ideas. |
 
 ### The Alchemist inside the Month Gate · 偏印在月支
+
+Edit in [`POSITION/pianyin_month_branch.md`](../../by_axis/md/POSITION/pianyin_month_branch.md).
 
 | Field | Value |
 |---|---|
@@ -453,12 +573,16 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The Alchemist inside the Day Gate · 偏印在日支
 
+Edit in [`POSITION/pianyin_day_branch.md`](../../by_axis/md/POSITION/pianyin_day_branch.md).
+
 | Field | Value |
 |---|---|
 | `Love` | You fall for a mind before a face, and love grows for you through long talks on subjects most people skip. A partner who follows your thinking wins you more surely than one who flatters you. |
 | `Mind` | Even with someone you love, you think things through alone and speak once you have reached a conclusion. You bring the people closest to you the finished thought rather than the first reaction, which is why a question asked over dinner gets its full answer a week later. |
 
 ### The Alchemist at the Hour Gate · 偏印在时干
+
+Edit in [`POSITION/pianyin_hour_stem.md`](../../by_axis/md/POSITION/pianyin_hour_stem.md).
 
 | Field | Value |
 |---|---|
@@ -468,6 +592,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The Alchemist inside the Hour Gate · 偏印在时支
 
+Edit in [`POSITION/pianyin_hour_branch.md`](../../by_axis/md/POSITION/pianyin_hour_branch.md).
+
 | Field | Value |
 |---|---|
 | `Family` | You keep a home where a shut door is respected, and your ties there stay calm and lasting. You come out of your study for meals and conversation, and the people around you know you by those returns. |
@@ -476,12 +602,16 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The Sage at the Year Gate · 正印在年干
 
+Edit in [`POSITION/zhengyin_year_stem.md`](../../by_axis/md/POSITION/zhengyin_year_stem.md).
+
 | Field | Value |
 |---|---|
 | `Family` | The protection you had at home gave you a baseline of trust that most people have to build for themselves. Your family stays your first idea of safety, and you measure every home you walk into against the one you grew up in. |
 | `Mind` | You grew up around adults who answered your questions properly, and your mind still expects every question to have a good answer somewhere. You stay a student in some form in every decade, and that early start keeps working for you while you do. |
 
 ### The Sage inside the Year Gate · 正印在年支
+
+Edit in [`POSITION/zhengyin_year_branch.md`](../../by_axis/md/POSITION/zhengyin_year_branch.md).
 
 | Field | Value |
 |---|---|
@@ -491,6 +621,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The Sage at the Month Gate · 正印在月干
 
+Edit in [`POSITION/zhengyin_month_stem.md`](../../by_axis/md/POSITION/zhengyin_month_stem.md).
+
 | Field | Value |
 |---|---|
 | `Career` | You pick up a new role at the side of someone senior, glad to be recommended rather than compete in the open. You give a manager who trusts you your full effort and hold back with one who keeps testing you. |
@@ -498,6 +630,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | `Social` | Early in your working life you become the one people confide in, the colleague others consult, the friend who keeps secrets and the steady voice in every storm. The more senior you get, the bigger that role grows. The counsel table you keep has no closing time, and you leave it after everyone else has gone home. |
 
 ### The Sage inside the Month Gate · 正印在月支
+
+Edit in [`POSITION/zhengyin_month_branch.md`](../../by_axis/md/POSITION/zhengyin_month_branch.md).
 
 | Field | Value |
 |---|---|
@@ -507,6 +641,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The Sage inside the Day Gate · 正印在日支
 
+Edit in [`POSITION/zhengyin_day_branch.md`](../../by_axis/md/POSITION/zhengyin_day_branch.md).
+
 | Field | Value |
 |---|---|
 | `Love` | In love you choose the one who nurtures you over the one who dazzles you, and you know you are loved when someone looks after you in small practical ways. The hard part for you is taking that care without second-guessing it, and learning that is the whole lesson. |
@@ -515,6 +651,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ### The Sage at the Hour Gate · 正印在时干
 
+Edit in [`POSITION/zhengyin_hour_stem.md`](../../by_axis/md/POSITION/zhengyin_hour_stem.md).
+
 | Field | Value |
 |---|---|
 | `Family` | You are the one who keeps the family's stories, recipes and rules. You hand them on without being asked, at the table and in the kitchen, and the youngest pick them up from you first. |
@@ -522,6 +660,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | `Mind` | Your mind works like a well-kept library, warm, in order and well visited. You think most clearly with someone else's question in front of you. You feel slower in a week when nobody brings you one, and sharper as soon as someone does. |
 
 ### The Sage inside the Hour Gate · 正印在时支
+
+Edit in [`POSITION/zhengyin_hour_branch.md`](../../by_axis/md/POSITION/zhengyin_hour_branch.md).
 
 | Field | Value |
 |---|---|

@@ -1,6 +1,6 @@
 # 七杀在年干 — The General at the Year Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/qisha_year_stem.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,22 +13,23 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The General at the Year Gate |
 | `term_zh` | 七杀在年干 |
 | `gate` | Year Gate |
 | `slot_zh` | 年干 |
 | `slot_kind` | stem |
-| `domains` | Social · Career |
+| `domains[0]` | Social |
+| `domains[1]` | Career |
 | `defline` | The General stands at your Year Gate, in plain view. From childhood people saw you as someone strong under pressure. |
 | `reading` | A demanding home, a tough school or a name you had to defend kept you in public view as a child. You learned early that strength earned respect, and authority came to you sooner than to your friends. That made you hard to push around. The cost is that you size up every new group before you let it near you, and warmth reaches you late. |
 | `teaser` | You carried real pressure from the start, and it forged you early. You still draw on it in every hard test you take on. |
 | `domain_readings.Social` | You sort the people in your life by respect, and they either match your intensity or orbit around it. You stay honest with friends who push back, because unopposed you forget how heavy your authority is. |
 | `domain_readings.Career` | You knew authority first as a weight you carried and later as something you held. Jobs with real stakes keep finding you, and you keep turning them into wins, because that early pressure became your qualification. You wear that armour in any field you enter and choose fields worth wearing it for. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | You carry the demanding elders of your childhood with you, whoever pressed you first and hardest and shaped you most in their own way. Your relationship with them softens once you outgrow the memory of those years. The strength you now lead with came from them, however rough their forge was. |
 | `turn_catalyst` | You have earned authority and dodge the arenas that need it, leaving your command idle. Take the demanding role this season and use your early training. |
 | `turn_friction` | When you treat home like a posting, you turn every family dinner into a debriefing. Ask one question at the table tonight and take the answer without ranking it. |
@@ -41,7 +42,7 @@
 | `domain_climb.Career.recognition` | You are handed the difficult cases in most places you work, before you have asked for them. Having grown up on hard tests, you find that serious work which makes others nervous feels like familiar ground. You rise through the toughest jobs and find easy ones dull within months. |
 | `domain_climb.Career.lived` | Pressure beyond your age reached you in your first years, a job at home or a team to lead or younger children to mind. You carried it young and grew tougher than most of your friends. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

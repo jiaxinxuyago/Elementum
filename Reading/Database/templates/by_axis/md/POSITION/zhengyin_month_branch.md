@@ -1,6 +1,6 @@
 # 正印在月支 — The Sage inside the Month Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/zhengyin_month_branch.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,23 +13,25 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The Sage inside the Month Gate |
 | `term_zh` | 正印在月支 |
 | `gate` | Month Gate |
 | `slot_zh` | 月支 |
 | `slot_kind` | branch |
-| `domains` | Mind · Career · Growth |
+| `domains[0]` | Mind |
+| `domains[1]` | Career |
+| `domains[2]` | Growth |
 | `defline` | The Sage holds your strongest seat, inside your Month Gate. Your working years are carried by steady learning. |
 | `reading` | You keep studying long after the people around you have stopped, and what you know sits under everything you do. Learning is how you feel safe, and you prepare thoroughly for every step, waiting to feel ready before you put yourself forward at work. Your ability has outrun your confidence for years, and the people who taught you saw it before you did. You are the last to see how far you have come. |
 | `teaser` | Through your working years you rise on learning, and the deeper your study goes, the steadier your climb. You let your name rest on what you know, which ages well. |
 | `domain_readings.Mind` | You learn by going deep, one subject at a time, understanding a thing only when you could teach it. You check your thinking against the books before you trust it. A half-learned idea makes you uneasy, and you keep it to yourself until you know it from the ground up. |
 | `domain_readings.Career` | At work you turn what you know into quiet authority, and people come to check their facts with you. You make your case through depth rather than noise and get trusted with the questions that need a careful answer. |
 | `domain_readings.Growth` | You grow in sheltered steps, with a teacher or a senior close by each time you move. You take a step once someone you trust has seen you ready for it. The steps you take this way hold, and you rarely have to take one back. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | Your teachers and your students take turns in your working life, first the mentors who deepen you, then the learners who sharpen you with their questions. Your family notices the calm your studies give you more than the studies themselves. You carry something from each of them into every new role. |
 | `turn_catalyst` | If you sit on what you know, you keep the knowledge banked and unused. Teach or apply one thing this quarter, since depth pays only once you use it. |
 | `turn_friction` | You turn study into shelter and use learning as a way to put off the leap. Book that leap with a date on it. |
@@ -48,7 +50,7 @@
 | `domain_climb.Growth.lived` | From your late teens you have grown in sheltered stages, under teachers and seniors who prepared you well. You have managed every move better than you feared, standing on the base those mentors gave you. |
 | `domain_climb.Growth.lived_past` | From your late teens to your mid-thirties you grew in sheltered steps, under teachers and seniors who prepared you well. You did better than you feared each time you moved, standing on the base they gave you. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

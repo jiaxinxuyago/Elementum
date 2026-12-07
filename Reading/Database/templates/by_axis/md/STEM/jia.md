@@ -1,6 +1,6 @@
 # 甲 — The Oak  ·  STEM archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/STEM/jia.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED / LIVE corpus ×10 (per-field status in REA_16 §2c). dm_claims and dm_mechanism remain candidates until their construct is ruled.
 
@@ -13,16 +13,19 @@
 | **status** | manifesto + inscription: axis LOCKED STEM ×10 (identity-seal, owner 2026-08-03) — invariant under band/pattern; band nuance = yourNature_desc (R4) · gifts/shadows: DOOR-TAGGED ×7 (owner 2026-09-15, REA_02 §5h; the ten-stem remap, audited) · gifts/shadows/door_note HIBERNATING in __ore.retired_2026-10-17_diagnosis (owner 2026-10-17, P4 v4 diagnosis) |
 | **sources** | Elementum_App/src/content/archetypeSource.js · src/content/reading/readingContent.js (DM_READING) · buildIdentity |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `archetype_name` | The Oak |
 | `manifesto` | Upright, eager, forward · You are the Wood that rises before the path is clear. |
 | `inscription` | You grow toward a light you can't prove yet, and never stop to rest under it. |
-| `stem_keywords` | Driven · Upright · Pioneering |
+| `stem_keywords[0]` | Driven |
+| `stem_keywords[1]` | Upright |
+| `stem_keywords[2]` | Pioneering |
 | `pinyin_display` | JIǍ · YANG WOOD |
-| `dm_claims` | You would rather stand alone upright than bend to belong. · People lean on the structure you build without noticing it is yours. |
+| `dm_claims[0]` | You would rather stand alone upright than bend to belong. |
+| `dm_claims[1]` | People lean on the structure you build without noticing it is yours. |
 | `dm_mechanism` | Yang Wood grown toward light, a spine that rose by reaching, season over season. |
 | `gifts[0].phrase` | Quick to start |
 | `gifts[0].dim` | beginnings |
@@ -115,8 +118,8 @@
 | `door_note.order` | Metal |
 | `yourNature_desc` | You see where things could go before most people see they could go anywhere, and you start moving while they are still deciding. What you build lasts longer than your attention on it. Halfway through finishing one thing you have already started the next, so you are rarely there to see it done. |
 | `dm_overview` | The Oak is Yang Wood, the first sign in the count of days, the oldest picture of beginning itself. It is the seed that argues with the ground and wins, the trunk that spends a hundred years walking toward the sky. Spring belongs to it, and so does every road that is still mostly promise. Whatever refuses to stay small grows under this sign. |
-| `who` | *(unauthored)* |
-| `energy_faces` | *(unauthored)* |
+| `who` · read-only | (no words yet) |
+| `energy_faces` · read-only | (no words yet) |
 | `ladder.element_line` | Yang Wood, the tall tree that grows toward the light. |
 | `ladder.recognition` | You start before the path is clear. |
 | `ladder.as_line` | As an Oak, you are that upward push in a person. |
@@ -124,7 +127,7 @@
 | `ladder.contrast` | People see someone sure of where they're going. Inside, you aren't certain the light is there, and you go anyway. |
 | `ladder.self_nature` | Wood is your own element: the trunk itself. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 *legacy corpus carried as mining material (fates pending rulings incl. §7 #4 / provisional R4)*
 

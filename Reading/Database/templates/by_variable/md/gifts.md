@@ -1,8 +1,8 @@
 # `gifts`  ·  by-variable comparison
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **A read-only view.** This page shows one variable across its archetypes. Each word is edited in the md twin of its archetype (the column "Edit in", or the line under each archetype), then synced with `node tools/sync-md-to-station.mjs` in `Elementum_App`. An edit made on this page is not synced, and the next run writes over it. How to: [templates/README.md](../../README.md).
 >
-> GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.
+> GENERATED comparative pivot of the by_axis station: registry fields only, with __ore and TEMPLATED left out. The words live in by_axis/json and are edited in the md twins of by_axis/md, then synced with node tools/sync-md-to-station.mjs.
 
 <!-- GENERATED:datamap:variable START -->
 ## In the data variable map
@@ -27,6 +27,8 @@ Note: Seven gifts a Day Master, each tagged with the function it opens through (
 ## STEM (×10)
 
 ### The Oak · 甲
+
+Edit in [`STEM/jia.md`](../../by_axis/md/STEM/jia.md).
 
 | Field | Value |
 |---|---|
@@ -75,6 +77,8 @@ Note: Seven gifts a Day Master, each tagged with the function it opens through (
 
 ### The Vine · 乙
 
+Edit in [`STEM/yi.md`](../../by_axis/md/STEM/yi.md).
+
 | Field | Value |
 |---|---|
 | `0.phrase` | Starts over easily |
@@ -121,6 +125,8 @@ Note: Seven gifts a Day Master, each tagged with the function it opens through (
 | `6.desc` | Cut back by the right hands, you come back stronger. An editor, a coach, a rule you chose, and the vine climbs straighter. |
 
 ### The Sun · 丙
+
+Edit in [`STEM/bing.md`](../../by_axis/md/STEM/bing.md).
 
 | Field | Value |
 |---|---|
@@ -169,6 +175,8 @@ Note: Seven gifts a Day Master, each tagged with the function it opens through (
 
 ### The Candle · 丁
 
+Edit in [`STEM/ding.md`](../../by_axis/md/STEM/ding.md).
+
 | Field | Value |
 |---|---|
 | `0.phrase` | Fully committed |
@@ -215,6 +223,8 @@ Note: Seven gifts a Day Master, each tagged with the function it opens through (
 | `6.desc` | One calm person whose questions slow you down before the leap. Your best decisions all survived a night of doubt. |
 
 ### The Mountain · 戊
+
+Edit in [`STEM/wu.md`](../../by_axis/md/STEM/wu.md).
 
 | Field | Value |
 |---|---|
@@ -263,6 +273,8 @@ Note: Seven gifts a Day Master, each tagged with the function it opens through (
 
 ### The Field · 己
 
+Edit in [`STEM/ji.md`](../../by_axis/md/STEM/ji.md).
+
 | Field | Value |
 |---|---|
 | `0.phrase` | Restful company |
@@ -309,6 +321,8 @@ Note: Seven gifts a Day Master, each tagged with the function it opens through (
 | `6.desc` | Your care does not have seasons of convenience. What you said in spring still stands in winter, and people build their lives on that. |
 
 ### The Blade · 庚
+
+Edit in [`STEM/geng.md`](../../by_axis/md/STEM/geng.md).
 
 | Field | Value |
 |---|---|
@@ -357,6 +371,8 @@ Note: Seven gifts a Day Master, each tagged with the function it opens through (
 
 ### The Jewel · 辛
 
+Edit in [`STEM/xin.md`](../../by_axis/md/STEM/xin.md).
+
 | Field | Value |
 |---|---|
 | `0.phrase` | Steady under strain |
@@ -404,6 +420,8 @@ Note: Seven gifts a Day Master, each tagged with the function it opens through (
 
 ### The Ocean · 壬
 
+Edit in [`STEM/ren.md`](../../by_axis/md/STEM/ren.md).
+
 | Field | Value |
 |---|---|
 | `0.phrase` | Recharges in silence |
@@ -450,6 +468,8 @@ Note: Seven gifts a Day Master, each tagged with the function it opens through (
 | `6.desc` | Fixed roles, steady schedules, commitments that do not move with your moods. Inside walls you chose, the depth becomes force. |
 
 ### The Rain · 癸
+
+Edit in [`STEM/gui.md`](../../by_axis/md/STEM/gui.md).
 
 | Field | Value |
 |---|---|

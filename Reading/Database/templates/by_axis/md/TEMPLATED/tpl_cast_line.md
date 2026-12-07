@@ -1,6 +1,6 @@
 # tpl_cast_line  ·  TEMPLATED archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/TEMPLATED/tpl_cast_line.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > Slot-filled at runtime from derived values only (REA_03 §10 rule 3).
 
@@ -13,9 +13,9 @@
 | **budget** | one line |
 | **sources** | REA_03 §5 (patterns) |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `pattern` | CAST FROM {y} · {MONTH-NAME} {d} · {hour-range} {tz} |
 | `example` | CAST FROM 1995 · APRIL 29 · 17–19 CST |

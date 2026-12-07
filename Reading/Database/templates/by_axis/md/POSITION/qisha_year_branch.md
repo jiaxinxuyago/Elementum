@@ -1,6 +1,6 @@
 # 七杀在年支 — The General inside the Year Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/qisha_year_branch.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,23 +13,25 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The General inside the Year Gate |
 | `term_zh` | 七杀在年支 |
 | `gate` | Year Gate |
 | `slot_zh` | 年支 |
 | `slot_kind` | branch |
-| `domains` | Family · Growth · Health |
+| `domains[0]` | Family |
+| `domains[1]` | Growth |
+| `domains[2]` | Health |
 | `defline` | The General lives inside your Year Gate. Underneath your early years was a weight you carried quietly. |
 | `reading` | As a child you gave your family more strength than anyone thought to ask about, because home asked a lot of you. Having to be strong early, you grew up quickly and learned to handle things before anyone showed you how. That left you with a habit of carrying everything alone, and you still rarely ask for help. Each hard stretch since has added to what you are able to carry, leaving you steadier. |
 | `teaser` | You turned the strain you lived with as a child into spine. You rise in a crisis, because hard times are what you know best. |
 | `domain_readings.Family` | Nobody at home saw how much you carried, and as an adult you give the ones you love the protection you went without. That protection lands twice as deep on the days you let your softness show with it. |
 | `domain_readings.Growth` | You have been restless in easy times since your first years, because the hidden pressure back then set that pattern. You grow most when you choose difficulty on purpose through training, hard projects and honest stakes, and that turns an old reflex into an engine instead of a weight. |
 | `domain_readings.Health` | Your body kept the records of every early campaign, taking on the tension along with the strength. You train under load on purpose and are still learning to treat rest as a discipline. When you hold to that, your stamina lasts, and when you let it slip the strain shows in your sleep. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | Your first household pressed on you, and you are tied to your family by the hard stretches you came through, together or on your own. Your ties to them are complicated and load-bearing. What held you and what pressed you both live in that tie, and your strength stays yours either way. |
 | `turn_catalyst` | If you keep declining challenges, you leave the resilience you built unused. Volunteer for one hard thing this season, because you miss the heat of being tested. |
 | `turn_friction` | Your guard stays up, and you read each calm stretch as the lull before a fight. Tell yourself the war is over, and say it again nightly. |
@@ -45,7 +47,7 @@
 | `domain_climb.Health.recognition` | Your body keeps pushing under strain, long after most people would stop. As a child you learned to hide how tired you were, and you notice you are worn out only when your sleep gets short and your temper with it. You bounce back quickly once you finally stop, and the stop comes late every time. |
 | `domain_climb.Health.lived` | In your first years you were hardy, slow to complain and the last to quit a tough game. Your grit carried you through hard weeks most children never faced, long before you were fifteen. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

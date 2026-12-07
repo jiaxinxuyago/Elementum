@@ -1,8 +1,8 @@
 # `function`  ·  by-variable comparison
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **A read-only view.** This page shows one variable across its archetypes. Each word is edited in the md twin of its archetype (the column "Edit in", or the line under each archetype), then synced with `node tools/sync-md-to-station.mjs` in `Elementum_App`. An edit made on this page is not synced, and the next run writes over it. How to: [templates/README.md](../../README.md).
 >
-> GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.
+> GENERATED comparative pivot of the by_axis station: registry fields only, with __ore and TEMPLATED left out. The words live in by_axis/json and are edited in the md twins of by_axis/md, then synced with node tools/sync-md-to-station.mjs.
 
 <!-- GENERATED:datamap:variable START -->
 ## In the data variable map
@@ -35,6 +35,8 @@ Note: Seven lines a pair: the function name, and a definition and an advice line
 
 ### Wood core × Wood — the Core · 木_木
 
+Edit in [`ELEMENT_PAIR/木_木.md`](../../by_axis/md/ELEMENT_PAIR/%E6%9C%A8_%E6%9C%A8.md).
+
 | Field | Value |
 |---|---|
 | `primary` | body |
@@ -46,6 +48,8 @@ Note: Seven lines a pair: the function name, and a definition and an advice line
 | `advise_balanced` | Your reach holds while what you take in keeps pace with how far you push. Grow one plant from seed and tend it until it stands on its own. Begin one new habit for your body this month and let it grow slowly. |
 
 ### Wood core × Fire — the Voice · 木_火
+
+Edit in [`ELEMENT_PAIR/木_火.md`](../../by_axis/md/ELEMENT_PAIR/%E6%9C%A8_%E7%81%AB.md).
 
 | Field | Value |
 |---|---|
@@ -59,6 +63,8 @@ Note: Seven lines a pair: the function name, and a definition and an advice line
 
 ### Wood core × Earth — the Drive · 木_土
 
+Edit in [`ELEMENT_PAIR/木_土.md`](../../by_axis/md/ELEMENT_PAIR/%E6%9C%A8_%E5%9C%9F.md).
+
 | Field | Value |
 |---|---|
 | `primary` | action |
@@ -70,6 +76,8 @@ Note: Seven lines a pair: the function name, and a definition and an advice line
 | `advise_balanced` | What you reach for and what you keep stay level while both get your hours. Mend one worn thing you own before you buy anything new. Pick one plan for the season and keep at it until the season turns. |
 
 ### Wood core × Metal — the Duty · 木_金
+
+Edit in [`ELEMENT_PAIR/木_金.md`](../../by_axis/md/ELEMENT_PAIR/%E6%9C%A8_%E9%87%91.md).
 
 | Field | Value |
 |---|---|
@@ -83,6 +91,8 @@ Note: Seven lines a pair: the function name, and a definition and an advice line
 
 ### Wood core × Water — the Root · 木_水
 
+Edit in [`ELEMENT_PAIR/木_水.md`](../../by_axis/md/ELEMENT_PAIR/%E6%9C%A8_%E6%B0%B4.md).
+
 | Field | Value |
 |---|---|
 | `primary` | mind |
@@ -94,6 +104,8 @@ Note: Seven lines a pair: the function name, and a definition and an advice line
 | `advise_balanced` | Your Mind takes in as much as it uses, and the mix holds while both keep moving. Ask one person who knows more than you and wait for the whole reply. Leave one hard question open for a week before you answer it. |
 
 ### Fire core × Wood — the Root · 火_木
+
+Edit in [`ELEMENT_PAIR/火_木.md`](../../by_axis/md/ELEMENT_PAIR/%E7%81%AB_%E6%9C%A8.md).
 
 | Field | Value |
 |---|---|
@@ -107,6 +119,8 @@ Note: Seven lines a pair: the function name, and a definition and an advice line
 
 ### Fire core × Fire — the Core · 火_火
 
+Edit in [`ELEMENT_PAIR/火_火.md`](../../by_axis/md/ELEMENT_PAIR/%E7%81%AB_%E7%81%AB.md).
+
 | Field | Value |
 |---|---|
 | `primary` | body |
@@ -118,6 +132,8 @@ Note: Seven lines a pair: the function name, and a definition and an advice line
 | `advise_balanced` | Your strength holds while what you put back keeps pace with what you spend. Ask one person for help on a job you usually do alone. Get two friends together once a month just for fun. Stand in the sun for ten minutes each morning. |
 
 ### Fire core × Earth — the Voice · 火_土
+
+Edit in [`ELEMENT_PAIR/火_土.md`](../../by_axis/md/ELEMENT_PAIR/%E7%81%AB_%E5%9C%9F.md).
 
 | Field | Value |
 |---|---|
@@ -131,6 +147,8 @@ Note: Seven lines a pair: the function name, and a definition and an advice line
 
 ### Fire core × Metal — the Drive · 火_金
 
+Edit in [`ELEMENT_PAIR/火_金.md`](../../by_axis/md/ELEMENT_PAIR/%E7%81%AB_%E9%87%91.md).
+
 | Field | Value |
 |---|---|
 | `primary` | action |
@@ -142,6 +160,8 @@ Note: Seven lines a pair: the function name, and a definition and an advice line
 | `advise_balanced` | Your drive goes where it counts while your aims stay few and clear. Choose one aim for this month and cross two others off. Sort your open tasks into now, later and never. |
 
 ### Fire core × Water — the Duty · 火_水
+
+Edit in [`ELEMENT_PAIR/火_水.md`](../../by_axis/md/ELEMENT_PAIR/%E7%81%AB_%E6%B0%B4.md).
 
 | Field | Value |
 |---|---|
@@ -155,6 +175,8 @@ Note: Seven lines a pair: the function name, and a definition and an advice line
 
 ### Earth core × Wood — the Duty · 土_木
 
+Edit in [`ELEMENT_PAIR/土_木.md`](../../by_axis/md/ELEMENT_PAIR/%E5%9C%9F_%E6%9C%A8.md).
+
 | Field | Value |
 |---|---|
 | `primary` | order |
@@ -166,6 +188,8 @@ Note: Seven lines a pair: the function name, and a definition and an advice line
 | `advise_balanced` | Your standards and your ease stay level while each rule you keep grows at your own pace. Pick one goal for this season and mark the finish on a calendar. Begin one new habit this spring and let it grow all year. |
 
 ### Earth core × Fire — the Root · 土_火
+
+Edit in [`ELEMENT_PAIR/土_火.md`](../../by_axis/md/ELEMENT_PAIR/%E5%9C%9F_%E7%81%AB.md).
 
 | Field | Value |
 |---|---|
@@ -179,6 +203,8 @@ Note: Seven lines a pair: the function name, and a definition and an advice line
 
 ### Earth core × Earth — the Core · 土_土
 
+Edit in [`ELEMENT_PAIR/土_土.md`](../../by_axis/md/ELEMENT_PAIR/%E5%9C%9F_%E5%9C%9F.md).
+
 | Field | Value |
 |---|---|
 | `primary` | body |
@@ -190,6 +216,8 @@ Note: Seven lines a pair: the function name, and a definition and an advice line
 | `advise_balanced` | Your ground stays firm while the load you carry matches the strength you keep for it. Keep one routine that survives a bad month. Tend one pot of herbs from spring to autumn. |
 
 ### Earth core × Metal — the Voice · 土_金
+
+Edit in [`ELEMENT_PAIR/土_金.md`](../../by_axis/md/ELEMENT_PAIR/%E5%9C%9F_%E9%87%91.md).
 
 | Field | Value |
 |---|---|
@@ -203,6 +231,8 @@ Note: Seven lines a pair: the function name, and a definition and an advice line
 
 ### Earth core × Water — the Drive · 土_水
 
+Edit in [`ELEMENT_PAIR/土_水.md`](../../by_axis/md/ELEMENT_PAIR/%E5%9C%9F_%E6%B0%B4.md).
+
 | Field | Value |
 |---|---|
 | `primary` | action |
@@ -214,6 +244,8 @@ Note: Seven lines a pair: the function name, and a definition and an advice line
 | `advise_balanced` | Your Action stays steady while what you go out for and what you bring home keep the same pace. Follow one lead you heard about and see what it turns up. Let one quiet morning a month pass with no plans at all. |
 
 ### Metal core × Wood — the Drive · 金_木
+
+Edit in [`ELEMENT_PAIR/金_木.md`](../../by_axis/md/ELEMENT_PAIR/%E9%87%91_%E6%9C%A8.md).
 
 | Field | Value |
 |---|---|
@@ -227,6 +259,8 @@ Note: Seven lines a pair: the function name, and a definition and an advice line
 
 ### Metal core × Fire — the Duty · 金_火
 
+Edit in [`ELEMENT_PAIR/金_火.md`](../../by_axis/md/ELEMENT_PAIR/%E9%87%91_%E7%81%AB.md).
+
 | Field | Value |
 |---|---|
 | `primary` | order |
@@ -238,6 +272,8 @@ Note: Seven lines a pair: the function name, and a definition and an advice line
 | `advise_balanced` | The demands that reach you come at a pace you can meet, and you stay sharp while one fair standard stays in view. Join one team this month where another person calls the plays. Volunteer for the most visible job at the next gathering. |
 
 ### Metal core × Earth — the Root · 金_土
+
+Edit in [`ELEMENT_PAIR/金_土.md`](../../by_axis/md/ELEMENT_PAIR/%E9%87%91_%E5%9C%9F.md).
 
 | Field | Value |
 |---|---|
@@ -251,6 +287,8 @@ Note: Seven lines a pair: the function name, and a definition and an advice line
 
 ### Metal core × Metal — the Core · 金_金
 
+Edit in [`ELEMENT_PAIR/金_金.md`](../../by_axis/md/ELEMENT_PAIR/%E9%87%91_%E9%87%91.md).
+
 | Field | Value |
 |---|---|
 | `primary` | body |
@@ -262,6 +300,8 @@ Note: Seven lines a pair: the function name, and a definition and an advice line
 | `advise_balanced` | Your strength holds firm while you spend it no faster than you refill it. Sort one week into hours that drain you and hours that restore you, and even out the two. Decide your stopping time before you start, and stop there. |
 
 ### Metal core × Water — the Voice · 金_水
+
+Edit in [`ELEMENT_PAIR/金_水.md`](../../by_axis/md/ELEMENT_PAIR/%E9%87%91_%E6%B0%B4.md).
 
 | Field | Value |
 |---|---|
@@ -275,6 +315,8 @@ Note: Seven lines a pair: the function name, and a definition and an advice line
 
 ### Water core × Wood — the Voice · 水_木
 
+Edit in [`ELEMENT_PAIR/水_木.md`](../../by_axis/md/ELEMENT_PAIR/%E6%B0%B4_%E6%9C%A8.md).
+
 | Field | Value |
 |---|---|
 | `primary` | expression |
@@ -286,6 +328,8 @@ Note: Seven lines a pair: the function name, and a definition and an advice line
 | `advise_balanced` | Your work reaches people at a steady pace, and it keeps that pace while each new piece grows out of the one before. Take one idea you dropped last year one step further. Let one small project grow for a month before you judge it. |
 
 ### Water core × Fire — the Drive · 水_火
+
+Edit in [`ELEMENT_PAIR/水_火.md`](../../by_axis/md/ELEMENT_PAIR/%E6%B0%B4_%E7%81%AB.md).
 
 | Field | Value |
 |---|---|
@@ -299,6 +343,8 @@ Note: Seven lines a pair: the function name, and a definition and an advice line
 
 ### Water core × Earth — the Duty · 水_土
 
+Edit in [`ELEMENT_PAIR/水_土.md`](../../by_axis/md/ELEMENT_PAIR/%E6%B0%B4_%E5%9C%9F.md).
+
 | Field | Value |
 |---|---|
 | `primary` | order |
@@ -310,6 +356,8 @@ Note: Seven lines a pair: the function name, and a definition and an advice line
 | `advise_balanced` | Your frame holds while the rules you keep are the ones you chose. Keep one promise this week that nobody will check. Stay with one thing you signed up for through its dull middle weeks. |
 
 ### Water core × Metal — the Root · 水_金
+
+Edit in [`ELEMENT_PAIR/水_金.md`](../../by_axis/md/ELEMENT_PAIR/%E6%B0%B4_%E9%87%91.md).
 
 | Field | Value |
 |---|---|
@@ -323,6 +371,8 @@ Note: Seven lines a pair: the function name, and a definition and an advice line
 
 ### Water core × Water — the Core · 水_水
 
+Edit in [`ELEMENT_PAIR/水_水.md`](../../by_axis/md/ELEMENT_PAIR/%E6%B0%B4_%E6%B0%B4.md).
+
 | Field | Value |
 |---|---|
 | `primary` | body |
@@ -335,10 +385,10 @@ Note: Seven lines a pair: the function name, and a definition and an advice line
 
 ## FUNCTION_METRICS (×5)
 
-| Archetype | Key | Value |
-|---|---|---|
-| **Body** | body | body |
-| **Mind** | mind | mind |
-| **Expression** | expression | expression |
-| **Action** | action | action |
-| **Order** | order | order |
+| Archetype | Key | Value | Edit in |
+|---|---|---|---|
+| **Body** | body | body | [`FUNCTION_METRICS/Body.md`](../../by_axis/md/FUNCTION_METRICS/Body.md) |
+| **Mind** | mind | mind | [`FUNCTION_METRICS/Mind.md`](../../by_axis/md/FUNCTION_METRICS/Mind.md) |
+| **Expression** | expression | expression | [`FUNCTION_METRICS/Expression.md`](../../by_axis/md/FUNCTION_METRICS/Expression.md) |
+| **Action** | action | action | [`FUNCTION_METRICS/Action.md`](../../by_axis/md/FUNCTION_METRICS/Action.md) |
+| **Order** | order | order | [`FUNCTION_METRICS/Order.md`](../../by_axis/md/FUNCTION_METRICS/Order.md) |

@@ -1,8 +1,8 @@
 # `archetype_name`  ·  by-variable comparison
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **A read-only view.** This page shows one variable across its archetypes. Each word is edited in the md twin of its archetype (the column "Edit in", or the line under each archetype), then synced with `node tools/sync-md-to-station.mjs` in `Elementum_App`. An edit made on this page is not synced, and the next run writes over it. How to: [templates/README.md](../../README.md).
 >
-> GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.
+> GENERATED comparative pivot of the by_axis station: registry fields only, with __ore and TEMPLATED left out. The words live in by_axis/json and are edited in the md twins of by_axis/md, then synced with node tools/sync-md-to-station.mjs.
 
 <!-- GENERATED:datamap:variable START -->
 ## In the data variable map
@@ -72,15 +72,15 @@ Note: Two code copies of the ten names exist. A name changed in the station does
 
 ## STEM (×10)
 
-| Archetype | Key | Value |
-|---|---|---|
-| **The Oak** | 甲 | The Oak |
-| **The Vine** | 乙 | The Vine |
-| **The Sun** | 丙 | The Sun |
-| **The Candle** | 丁 | The Candle |
-| **The Mountain** | 戊 | The Mountain |
-| **The Field** | 己 | The Field |
-| **The Blade** | 庚 | The Blade |
-| **The Jewel** | 辛 | The Jewel |
-| **The Ocean** | 壬 | The Ocean |
-| **The Rain** | 癸 | The Rain |
+| Archetype | Key | Value | Edit in |
+|---|---|---|---|
+| **The Oak** | 甲 | The Oak | [`STEM/jia.md`](../../by_axis/md/STEM/jia.md) |
+| **The Vine** | 乙 | The Vine | [`STEM/yi.md`](../../by_axis/md/STEM/yi.md) |
+| **The Sun** | 丙 | The Sun | [`STEM/bing.md`](../../by_axis/md/STEM/bing.md) |
+| **The Candle** | 丁 | The Candle | [`STEM/ding.md`](../../by_axis/md/STEM/ding.md) |
+| **The Mountain** | 戊 | The Mountain | [`STEM/wu.md`](../../by_axis/md/STEM/wu.md) |
+| **The Field** | 己 | The Field | [`STEM/ji.md`](../../by_axis/md/STEM/ji.md) |
+| **The Blade** | 庚 | The Blade | [`STEM/geng.md`](../../by_axis/md/STEM/geng.md) |
+| **The Jewel** | 辛 | The Jewel | [`STEM/xin.md`](../../by_axis/md/STEM/xin.md) |
+| **The Ocean** | 壬 | The Ocean | [`STEM/ren.md`](../../by_axis/md/STEM/ren.md) |
+| **The Rain** | 癸 | The Rain | [`STEM/gui.md`](../../by_axis/md/STEM/gui.md) |

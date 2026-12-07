@@ -1,6 +1,6 @@
 # 比肩在年支 — The Twin inside the Year Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/bijian_year_branch.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,22 +13,23 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The Twin inside the Year Gate |
 | `term_zh` | 比肩在年支 |
 | `gate` | Year Gate |
 | `slot_zh` | 年支 |
 | `slot_kind` | branch |
-| `domains` | Family · Growth |
+| `domains[0]` | Family |
+| `domains[1]` | Growth |
 | `defline` | The Twin lives inside your Year Gate. Underneath your early years you learned to rely on yourself. |
 | `reading` | Your first home expected you to manage, and you were trusted with your own problems before most children are. Being trusted that young taught you to trust yourself before anyone else, which is why you worked out much of what you know without asking. The habit makes you slow to accept help, at home or anywhere, until you have tried alone first. |
 | `teaser` | Some part of you grew up fast and private, learning to need very little. That toughness still holds, and people get in only when you decide. |
 | `domain_readings.Family` | You grew up in a house of quiet capability, where small children were treated as able people, and you rose to it. As an adult you hold your family the same way, present, level and unfussy. Your tenderness is real underneath, and it shows most when an occasion draws it out. |
 | `domain_readings.Growth` | You grow outward from self-trust, and every skill you own began with deciding you could learn it. That makes you nearly impossible to teach by force and endlessly teachable by choice. You choose your teachers yourself, and you keep the ones who work alongside you. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | You grew up level with the other children of your first home, loyal to each other without ceremony. Whoever stood beside you in your Early Chapter keeps a claim on you, and honouring it keeps you whole. The support between you still runs both ways. |
 | `turn_catalyst` | Your early footing holds, but you doubt yourself at exactly the wrong moments. Keep one small promise to yourself each week so the habit steadies you. |
 | `turn_friction` | You grow so sturdy that needing no one turns into knowing no one deeply. Start by letting the person you have known longest back in. |
@@ -41,7 +42,7 @@
 | `domain_climb.Growth.recognition` | Every skill you have began with deciding that you could do it. Having learned early to depend on yourself, you cannot be pushed into learning, and you take instruction only from someone you have chosen. You pick things up fastest with one equal working beside you, a peer you have let in. |
 | `domain_climb.Growth.lived` | From your first years you taught yourself what the adults around you had not shown you, and you kept quiet about how hard it was. You came into your teens with a stubborn way of learning, on your own terms and at your own pace. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

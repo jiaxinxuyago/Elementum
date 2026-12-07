@@ -1,6 +1,6 @@
 # 正官在日支 — The Magistrate inside the Day Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/zhengguan_day_branch.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,22 +13,23 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The Magistrate inside the Day Gate |
 | `term_zh` | 正官在日支 |
 | `gate` | Day Gate |
 | `slot_zh` | 日支 |
 | `slot_kind` | branch |
-| `domains` | Love · Family |
+| `domains[0]` | Love |
+| `domains[1]` | Family |
 | `defline` | The Magistrate lives inside your Day Gate, the seat of your partner. You love seriously, with promises meant to last. |
 | `reading` | You want a partner whose word holds as firmly as yours, and you offer the same in return. You show care by keeping promises, so you judge someone from the start by what they do on ordinary days. Through your Home Chapter that seriousness turns part of your love into routine, and the warmth goes quiet before you notice. |
 | `teaser` | You are made for committed love, with promises kept on both sides. You steady once a bond is clear and settled, and you want romance with weight that stays. |
 | `domain_readings.Love` | With a partner you look for character first and chemistry a close second. You mark anniversaries, remember the small dates and keep up the little ceremonies that most couples let slide. Your love lives on the forms you keep, and when a partner treats them as optional you feel it at once. |
 | `domain_readings.Family` | You bring clear standards and shared duties to the people close to you, and others point to the way you run things as an example. Keeping things in order is how you show affection, even when nobody calls it that. Tenderness off the schedule comes to you less easily, and it is what the people around you want most. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | You want a bond where you and a partner each rely on the other. The people close to a partner trust you early, because they see how seriously you take what you say. You keep courting long after the promise is made, since for you the promise is the frame and romance keeps it warm. |
 | `turn_catalyst` | When you hold back in love, you feel ready to commit and leave the promise unsaid. Say one promise aloud this month, since you love by building. |
 | `turn_friction` | You run your love life like an office once duty takes over, with everything filed correctly. Leave one evening a week unplanned and see what happens. |
@@ -45,7 +46,7 @@
 | `domain_climb.Family.ahead` | From your mid-thirties you become the one in the family who decides and keeps its word. You hold its order so firmly in these years that the warmth goes quiet before you notice, until you learn to bring it back on purpose. |
 | `domain_climb.Family.lived_past` | Between your mid-thirties and your late forties you built your days on set routines and arrangements that held. When others forgot, you kept the promises made at home, and relatives came to rely on you for it. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

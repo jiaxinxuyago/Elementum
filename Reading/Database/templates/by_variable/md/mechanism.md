@@ -1,8 +1,8 @@
 # `mechanism`  ·  by-variable comparison
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **A read-only view.** This page shows one variable across its archetypes. Each word is edited in the md twin of its archetype (the column "Edit in", or the line under each archetype), then synced with `node tools/sync-md-to-station.mjs` in `Elementum_App`. An edit made on this page is not synced, and the next run writes over it. How to: [templates/README.md](../../README.md).
 >
-> GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.
+> GENERATED comparative pivot of the by_axis station: registry fields only, with __ore and TEMPLATED left out. The words live in by_axis/json and are edited in the md twins of by_axis/md, then synced with node tools/sync-md-to-station.mjs.
 
 <!-- GENERATED:datamap:variable START -->
 ## In the data variable map
@@ -29,6 +29,8 @@ Note: Four lines a pair: the classical line in Chinese, the base line, the turn 
 
 ### Wood core × Wood — the Core · 木_木
 
+Edit in [`ELEMENT_PAIR/木_木.md`](../../by_axis/md/ELEMENT_PAIR/%E6%9C%A8_%E6%9C%A8.md).
+
 | Field | Value |
 |---|---|
 | `classic` | 方以類聚，物以群分 |
@@ -37,6 +39,8 @@ Note: Four lines a pair: the classical line in Chinese, the base line, the turn 
 | `friction_turn` | With too much Wood, you grow thicker than you have any use for, and because no one shaped that growth, you bend for no one. Give one thing a hard deadline and finish it. |
 
 ### Wood core × Fire — the Voice · 木_火
+
+Edit in [`ELEMENT_PAIR/木_火.md`](../../by_axis/md/ELEMENT_PAIR/%E6%9C%A8_%E7%81%AB.md).
 
 | Field | Value |
 |---|---|
@@ -47,6 +51,8 @@ Note: Four lines a pair: the classical line in Chinese, the base line, the turn 
 
 ### Wood core × Earth — the Drive · 木_土
 
+Edit in [`ELEMENT_PAIR/木_土.md`](../../by_axis/md/ELEMENT_PAIR/%E6%9C%A8_%E5%9C%9F.md).
+
 | Field | Value |
 |---|---|
 | `classic` | 專勝散，故木勝土 |
@@ -55,6 +61,8 @@ Note: Four lines a pair: the classical line in Chinese, the base line, the turn 
 | `friction_turn` | With too much Earth, you hold more than one person is built to carry, and you bend close to breaking while still saying yes. Rest before you take on more ground. |
 
 ### Wood core × Metal — the Duty · 木_金
+
+Edit in [`ELEMENT_PAIR/木_金.md`](../../by_axis/md/ELEMENT_PAIR/%E6%9C%A8_%E9%87%91.md).
 
 | Field | Value |
 |---|---|
@@ -65,6 +73,8 @@ Note: Four lines a pair: the classical line in Chinese, the base line, the turn 
 
 ### Wood core × Water — the Root · 木_水
 
+Edit in [`ELEMENT_PAIR/木_水.md`](../../by_axis/md/ELEMENT_PAIR/%E6%9C%A8_%E6%B0%B4.md).
+
 | Field | Value |
 |---|---|
 | `classic` | 因水潤而能生 |
@@ -73,6 +83,8 @@ Note: Four lines a pair: the classical line in Chinese, the base line, the turn 
 | `friction_turn` | With too much Water, your ground goes soft and you keep taking in long after it stops helping you grow. Set one plan on firm ground and build it. |
 
 ### Fire core × Wood — the Root · 火_木
+
+Edit in [`ELEMENT_PAIR/火_木.md`](../../by_axis/md/ELEMENT_PAIR/%E7%81%AB_%E6%9C%A8.md).
 
 | Field | Value |
 |---|---|
@@ -83,6 +95,8 @@ Note: Four lines a pair: the classical line in Chinese, the base line, the turn 
 
 ### Fire core × Fire — the Core · 火_火
 
+Edit in [`ELEMENT_PAIR/火_火.md`](../../by_axis/md/ELEMENT_PAIR/%E7%81%AB_%E7%81%AB.md).
+
 | Field | Value |
 |---|---|
 | `classic` | 同明相照，同類相求 |
@@ -91,6 +105,8 @@ Note: Four lines a pair: the classical line in Chinese, the base line, the turn 
 | `friction_turn` | With too much Fire, you outgrow your hearth and treat every bright person nearby as a rival for the same air. Your warmth turns to glare. Finish one thing before lighting the next. |
 
 ### Fire core × Earth — the Voice · 火_土
+
+Edit in [`ELEMENT_PAIR/火_土.md`](../../by_axis/md/ELEMENT_PAIR/%E7%81%AB_%E5%9C%9F.md).
 
 | Field | Value |
 |---|---|
@@ -101,6 +117,8 @@ Note: Four lines a pair: the classical line in Chinese, the base line, the turn 
 
 ### Fire core × Metal — the Drive · 火_金
 
+Edit in [`ELEMENT_PAIR/火_金.md`](../../by_axis/md/ELEMENT_PAIR/%E7%81%AB_%E9%87%91.md).
+
 | Field | Value |
 |---|---|
 | `classic` | 精勝堅，故火勝金 |
@@ -109,6 +127,8 @@ Note: Four lines a pair: the classical line in Chinese, the base line, the turn 
 | `friction_turn` | With too much Metal, you have more work on hand than your Fire is able to soften, and you go dim under the load. Set most of it aside and feed the fire first. |
 
 ### Fire core × Water — the Duty · 火_水
+
+Edit in [`ELEMENT_PAIR/火_水.md`](../../by_axis/md/ELEMENT_PAIR/%E7%81%AB_%E6%B0%B4.md).
 
 | Field | Value |
 |---|---|
@@ -119,6 +139,8 @@ Note: Four lines a pair: the classical line in Chinese, the base line, the turn 
 
 ### Earth core × Wood — the Duty · 土_木
 
+Edit in [`ELEMENT_PAIR/土_木.md`](../../by_axis/md/ELEMENT_PAIR/%E5%9C%9F_%E6%9C%A8.md).
+
 | Field | Value |
 |---|---|
 | `classic` | 專勝散，故木勝土 |
@@ -127,6 +149,8 @@ Note: Four lines a pair: the classical line in Chinese, the base line, the turn 
 | `friction_turn` | With too much Wood, the demands on you take more than you have to give, and you start to give way under them. Turn down the next demand and rest a week. |
 
 ### Earth core × Fire — the Root · 土_火
+
+Edit in [`ELEMENT_PAIR/土_火.md`](../../by_axis/md/ELEMENT_PAIR/%E5%9C%9F_%E7%81%AB.md).
 
 | Field | Value |
 |---|---|
@@ -137,6 +161,8 @@ Note: Four lines a pair: the classical line in Chinese, the base line, the turn 
 
 ### Earth core × Earth — the Core · 土_土
 
+Edit in [`ELEMENT_PAIR/土_土.md`](../../by_axis/md/ELEMENT_PAIR/%E5%9C%9F_%E5%9C%9F.md).
+
 | Field | Value |
 |---|---|
 | `classic` | 厚德載物 |
@@ -145,6 +171,8 @@ Note: Four lines a pair: the classical line in Chinese, the base line, the turn 
 | `friction_turn` | With too much Earth, you settle so firmly that you stop moving and stop taking in anything new. Each opinion you hold hardens into fact. Say yes to one deadline you did not set. |
 
 ### Earth core × Metal — the Voice · 土_金
+
+Edit in [`ELEMENT_PAIR/土_金.md`](../../by_axis/md/ELEMENT_PAIR/%E5%9C%9F_%E9%87%91.md).
 
 | Field | Value |
 |---|---|
@@ -155,6 +183,8 @@ Note: Four lines a pair: the classical line in Chinese, the base line, the turn 
 
 ### Earth core × Water — the Drive · 土_水
 
+Edit in [`ELEMENT_PAIR/土_水.md`](../../by_axis/md/ELEMENT_PAIR/%E5%9C%9F_%E6%B0%B4.md).
+
 | Field | Value |
 |---|---|
 | `classic` | 實勝虛，故土勝水 |
@@ -163,6 +193,8 @@ Note: Four lines a pair: the classical line in Chinese, the base line, the turn 
 | `friction_turn` | More Water moves in you than your ground holds. Like a river wider than its banks, you chase too much and your footing wears away. Keep one weekend free of anything new. |
 
 ### Metal core × Wood — the Drive · 金_木
+
+Edit in [`ELEMENT_PAIR/金_木.md`](../../by_axis/md/ELEMENT_PAIR/%E9%87%91_%E6%9C%A8.md).
 
 | Field | Value |
 |---|---|
@@ -173,6 +205,8 @@ Note: Four lines a pair: the classical line in Chinese, the base line, the turn 
 
 ### Metal core × Fire — the Duty · 金_火
 
+Edit in [`ELEMENT_PAIR/金_火.md`](../../by_axis/md/ELEMENT_PAIR/%E9%87%91_%E7%81%AB.md).
+
 | Field | Value |
 |---|---|
 | `classic` | 精勝堅，故火勝金 |
@@ -181,6 +215,8 @@ Note: Four lines a pair: the classical line in Chinese, the base line, the turn 
 | `friction_turn` | With too much Fire, you face more heat than you are built for, and you soften with every demand until you stop holding your line. Sleep on the next demand before you answer it. |
 
 ### Metal core × Earth — the Root · 金_土
+
+Edit in [`ELEMENT_PAIR/金_土.md`](../../by_axis/md/ELEMENT_PAIR/%E9%87%91_%E5%9C%9F.md).
 
 | Field | Value |
 |---|---|
@@ -191,6 +227,8 @@ Note: Four lines a pair: the classical line in Chinese, the base line, the turn 
 
 ### Metal core × Metal — the Core · 金_金
 
+Edit in [`ELEMENT_PAIR/金_金.md`](../../by_axis/md/ELEMENT_PAIR/%E9%87%91_%E9%87%91.md).
+
 | Field | Value |
 |---|---|
 | `classic` | 同聲相應，同氣相求 |
@@ -199,6 +237,8 @@ Note: Four lines a pair: the classical line in Chinese, the base line, the turn 
 | `friction_turn` | With too much Metal, you grind on yourself for lack of real work, and you turn every argument into a test of who holds the harder line. Hand the edge one real job this week. |
 
 ### Metal core × Water — the Voice · 金_水
+
+Edit in [`ELEMENT_PAIR/金_水.md`](../../by_axis/md/ELEMENT_PAIR/%E9%87%91_%E6%B0%B4.md).
 
 | Field | Value |
 |---|---|
@@ -209,6 +249,8 @@ Note: Four lines a pair: the classical line in Chinese, the base line, the turn 
 
 ### Water core × Wood — the Voice · 水_木
 
+Edit in [`ELEMENT_PAIR/水_木.md`](../../by_axis/md/ELEMENT_PAIR/%E6%B0%B4_%E6%9C%A8.md).
+
 | Field | Value |
 |---|---|
 | `classic` | 因水潤而能生 |
@@ -217,6 +259,8 @@ Note: Four lines a pair: the classical line in Chinese, the base line, the turn 
 | `friction_turn` | With too much Wood, you pour out faster than you refill, and every word you give away leaves you drier. Sleep on one thing you meant to say. |
 
 ### Water core × Fire — the Drive · 水_火
+
+Edit in [`ELEMENT_PAIR/水_火.md`](../../by_axis/md/ELEMENT_PAIR/%E6%B0%B4_%E7%81%AB.md).
 
 | Field | Value |
 |---|---|
@@ -227,6 +271,8 @@ Note: Four lines a pair: the classical line in Chinese, the base line, the turn 
 
 ### Water core × Earth — the Duty · 水_土
 
+Edit in [`ELEMENT_PAIR/水_土.md`](../../by_axis/md/ELEMENT_PAIR/%E6%B0%B4_%E5%9C%9F.md).
+
 | Field | Value |
 |---|---|
 | `classic` | 實勝虛，故土勝水 |
@@ -236,6 +282,8 @@ Note: Four lines a pair: the classical line in Chinese, the base line, the turn 
 
 ### Water core × Metal — the Root · 水_金
 
+Edit in [`ELEMENT_PAIR/水_金.md`](../../by_axis/md/ELEMENT_PAIR/%E6%B0%B4_%E9%87%91.md).
+
 | Field | Value |
 |---|---|
 | `classic` | 少陰之氣，銷金為水 |
@@ -244,6 +292,8 @@ Note: Four lines a pair: the classical line in Chinese, the base line, the turn 
 | `friction_turn` | With too much Metal, more settles in you than you pour out. It clouds your thinking, and you hold each clear thought back for one more check. Say one unfinished thing out loud. |
 
 ### Water core × Water — the Core · 水_水
+
+Edit in [`ELEMENT_PAIR/水_水.md`](../../by_axis/md/ELEMENT_PAIR/%E6%B0%B4_%E6%B0%B4.md).
 
 | Field | Value |
 |---|---|

@@ -1,8 +1,8 @@
 # `target_domains`  ·  by-variable comparison
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **A read-only view.** This page shows one variable across its archetypes. Each word is edited in the md twin of its archetype (the column "Edit in", or the line under each archetype), then synced with `node tools/sync-md-to-station.mjs` in `Elementum_App`. An edit made on this page is not synced, and the next run writes over it. How to: [templates/README.md](../../README.md).
 >
-> GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.
+> GENERATED comparative pivot of the by_axis station: registry fields only, with __ore and TEMPLATED left out. The words live in by_axis/json and are edited in the md twins of by_axis/md, then synced with node tools/sync-md-to-station.mjs.
 
 <!-- GENERATED:datamap:variable START -->
 ## In the data variable map
@@ -19,14 +19,14 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 ## TG_PATTERN (×9)
 
-| Archetype | Key | Value |
-|---|---|---|
-| **The Artisan checks the General** | 食神制杀 | Career · Health |
-| **The Virtuoso harnessed by the Sage** | 伤官配印 | Career · Mind |
-| **The Alchemist starves the Artisan** | 枭神夺食 | Mind · Career · Health |
-| **The Virtuoso confronts the Magistrate** | 伤官见官 | Career |
-| **Pressure feeds the Sage** | 杀印相生 | Career · Growth · Mind |
-| **The peers contest the purse** | 比劫夺财 | Wealth |
-| **The maker’s economy** | 食伤生财 | Wealth · Career |
-| **Wealth underwrites rank** | 财官相生 | Career · Wealth |
-| **Rank shelters the scholar** | 官印相生 | Career · Mind |
+| Archetype | Key | Value | Edit in |
+|---|---|---|---|
+| **The Artisan checks the General** | 食神制杀 | Career · Health | [`TG_PATTERN/shishen_zhi_sha.md`](../../by_axis/md/TG_PATTERN/shishen_zhi_sha.md) |
+| **The Virtuoso harnessed by the Sage** | 伤官配印 | Career · Mind | [`TG_PATTERN/shang_guan_pei_yin.md`](../../by_axis/md/TG_PATTERN/shang_guan_pei_yin.md) |
+| **The Alchemist starves the Artisan** | 枭神夺食 | Mind · Career · Health | [`TG_PATTERN/xiao_shen_duo_shi.md`](../../by_axis/md/TG_PATTERN/xiao_shen_duo_shi.md) |
+| **The Virtuoso confronts the Magistrate** | 伤官见官 | Career | [`TG_PATTERN/shang_guan_jian_guan.md`](../../by_axis/md/TG_PATTERN/shang_guan_jian_guan.md) |
+| **Pressure feeds the Sage** | 杀印相生 | Career · Growth · Mind | [`TG_PATTERN/sha_yin_xiang_sheng.md`](../../by_axis/md/TG_PATTERN/sha_yin_xiang_sheng.md) |
+| **The peers contest the purse** | 比劫夺财 | Wealth | [`TG_PATTERN/bi_jie_duo_cai.md`](../../by_axis/md/TG_PATTERN/bi_jie_duo_cai.md) |
+| **The maker’s economy** | 食伤生财 | Wealth · Career | [`TG_PATTERN/shi_shang_sheng_cai.md`](../../by_axis/md/TG_PATTERN/shi_shang_sheng_cai.md) |
+| **Wealth underwrites rank** | 财官相生 | Career · Wealth | [`TG_PATTERN/cai_guan_xiang_sheng.md`](../../by_axis/md/TG_PATTERN/cai_guan_xiang_sheng.md) |
+| **Rank shelters the scholar** | 官印相生 | Career · Mind | [`TG_PATTERN/guan_yin_xiang_sheng.md`](../../by_axis/md/TG_PATTERN/guan_yin_xiang_sheng.md) |

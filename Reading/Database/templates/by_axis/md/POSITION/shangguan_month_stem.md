@@ -1,6 +1,6 @@
 # 伤官在月干 — The Virtuoso at the Month Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/shangguan_month_stem.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,22 +13,23 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The Virtuoso at the Month Gate |
 | `term_zh` | 伤官在月干 |
 | `gate` | Month Gate |
 | `slot_zh` | 月干 |
 | `slot_kind` | stem |
-| `domains` | Career · Social |
+| `domains[0]` | Career |
+| `domains[1]` | Social |
 | `defline` | The Virtuoso stands at your Month Gate, in plain view. At work and among friends you are seen as gifted and hard to manage. |
 | `reading` | At work and in class you run out of patience quickly with rules that exist only for show. You need your work to be judged fairly, shining under bosses who reward results and stalling under bosses who want obedience. Your friends are the people who enjoy your sharpest remarks, and you have lost a few who did not. You lose interest fast in any job that wants you quieter. |
 | `teaser` | You show your talent first and your discipline later, and both are real. You get in the door on the first and stay on the second. |
 | `domain_readings.Career` | You do better on a stage than at a desk, and work with performance in it suits you. Pitching, teaching, creating and leading from the front all bring out your best. You wilt under close supervision and grow under a spotlight. |
 | `domain_readings.Social` | You split the people you work and study with into champions and detractors, with few in between. Your champions carry you further than any consensus would, while the detractors keep each other company. You choose the sides yourself and accept being polarising as the cost of being heard. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | Among your bosses and teachers you remember the ones who bet on you and the ones who tried to leash you. You are fiercely loyal at work as long as you are respected, and a boss who learns that early saves you both a wasted season. |
 | `turn_catalyst` | If you rehearse only in private, your talent waits for a show you have not announced. Book a venue, any venue, because your gift grows with witnesses. |
 | `turn_friction` | You turn every gathering into a stage, with your colleagues as the audience and your meetings as reviews. Do one thing anonymously this month. |
@@ -43,7 +44,7 @@
 | `domain_climb.Social.lived` | Since your late teens your friendships have been sorted by what you said in public, in class and at work. You have ended up trusting the people who argued back far more than anyone who simply agreed. |
 | `domain_climb.Social.lived_past` | Through your Rising Chapter your friendships were sorted by what you said in public, in class and at work. You ended up trusting the people who argued back far more than anyone who simply agreed. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

@@ -1,6 +1,6 @@
 # 偏印在月支 — The Alchemist inside the Month Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/pianyin_month_branch.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,23 +13,25 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The Alchemist inside the Month Gate |
 | `term_zh` | 偏印在月支 |
 | `gate` | Month Gate |
 | `slot_zh` | 月支 |
 | `slot_kind` | branch |
-| `domains` | Mind · Growth · Career |
+| `domains[0]` | Mind |
+| `domains[1]` | Growth |
+| `domains[2]` | Career |
 | `defline` | The Alchemist holds your strongest seat, inside your Month Gate. Your working years run on thinking done in private. |
 | `reading` | You trust what you have worked out yourself more than what you were taught, and your work and study rest on that. The real effort happens inside your head, and you look quiet from outside while people in group work take your silence for having nothing to add. Through your late teens and twenties you find your important teachers off the usual path, in books nobody assigned and mentors few others would pick. |
 | `teaser` | You think best in private, on subjects few people care about. You build your study and work around that niche, and it repays you better than the mainstream would. |
 | `domain_readings.Mind` | You think things through privately and for a long time, taking ideas in from the side. You feed your thinking with odd books and quiet hours, and you lose the thread when someone rushes you. |
 | `domain_readings.Growth` | Your progress goes up like a staircase, a long flat landing of quiet gathering and then a sudden step up. You look stalled on the landings beside people who climb at a steady pace, and those landings are exactly where you do the real work. |
 | `domain_readings.Career` | Early in your working life you take the task with no manual and stay with it after others drop it. Your name grows with each problem you solve that others called unsolvable, and more of the unusual work finds you each year. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | The people who shape your study and working years are unusual ones, a teacher or a guardian whose care comes as instruction more than comfort. You seek out that kind of guide, and in time you become one yourself for someone younger. |
 | `turn_catalyst` | When this side of you runs low, you go hungry for real study. Set aside one hour of deep reading every day and guard it like income. |
 | `turn_friction` | You keep researching instead of acting once thinking takes over, and the errand has no end. Finish one thing and hand it over before you open the next book. |
@@ -48,7 +50,7 @@
 | `domain_climb.Career.lived` | So far you have worked out of sight, in jobs that looked quiet while you were building a skill nobody asked for. You have won roles over people with better connections on the strength of something strange you knew. |
 | `domain_climb.Career.lived_past` | Until your mid-thirties you worked out of sight, in jobs that looked quiet while you built a skill nobody asked for. You won roles over people with better connections on the strength of something strange you knew. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

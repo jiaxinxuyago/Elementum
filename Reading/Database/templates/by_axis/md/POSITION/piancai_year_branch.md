@@ -1,6 +1,6 @@
 # 偏财在年支 — The Horizon inside the Year Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/piancai_year_branch.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,22 +13,23 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The Horizon inside the Year Gate |
 | `term_zh` | 偏财在年支 |
 | `gate` | Year Gate |
 | `slot_zh` | 年支 |
 | `slot_kind` | branch |
-| `domains` | Family · Wealth |
+| `domains[0]` | Family |
+| `domains[1]` | Wealth |
 | `defline` | The Horizon lives inside your Year Gate. Underneath your settled surface sits a pull toward somewhere else, carried down your family. |
 | `reading` | As a child you were drawn to anywhere beyond your own street, and talk of elsewhere at home held you longest. Distance feels like possibility to you, and a plan with a ticket in it wakes you up. You feel most alive in unfamiliar places. The cost is that an ordinary week at home bores you before it has had a chance to work. |
 | `teaser` | You find more of your openings far from home, farther than feels comfortable, and you go after them anyway. |
 | `domain_readings.Family` | As a child you took after the restless side of your family. You love your relatives most easily with a little distance between you. You come home for the occasions that matter and leave again without guilt. |
 | `domain_readings.Wealth` | Your money carries a passport. You earn most freely in unfamiliar markets and at tables where you are the newcomer. Every trip counts as part of the work to you, and you plan your spending around the next one. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | Whoever raised you showed you how far a family's ties can stretch. Yours stretch further than most, and you are the one who links the far ends of the family. You make the calls the others leave unmade, and the family holds together while you do. |
 | `turn_catalyst` | When you ignore your pull toward elsewhere, you read about places and buy no tickets. Go somewhere new this quarter, because this part of you feeds on distance. |
 | `turn_friction` | You wander so long that you lose the map home, moving on to avoid what you would rather not face. Return on purpose, and bring the stories with you. |
@@ -41,7 +42,7 @@
 | `domain_climb.Wealth.recognition` | You find your best chances away from home, in a new city or an unfamiliar market or among people you have just met. Familiar places feel small to you, and you look outward for money before you look nearby. You earn far from home and feel safe only once the money is back in one place. |
 | `domain_climb.Wealth.lived` | When you were young, the things that excited you came from somewhere else, a visitor from far off or news of work in another town. You looked past your own streets for every chance, and a coin from a distance pleased you more than any from next door. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

@@ -1,6 +1,6 @@
 # 正财在时支 — The Steward inside the Hour Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/zhengcai_hour_branch.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,23 +13,25 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The Steward inside the Hour Gate |
 | `term_zh` | 正财在时支 |
 | `gate` | Hour Gate |
 | `slot_zh` | 时支 |
 | `slot_kind` | branch |
-| `domains` | Family · Health · Wealth |
+| `domains[0]` | Family |
+| `domains[1]` | Health |
+| `domains[2]` | Wealth |
 | `defline` | The Steward lives inside your Hour Gate. Underneath your later years sits a quiet habit of keeping everything provided for. |
 | `reading` | In later life you want your money steady, with the bills met and little left to chance. Providing is how you love, and you cover a need before anyone has named it. In these years you keep things so steady that the younger people around you, at home or at work, come to count on it. Enjoying what you have earned is the part that comes to you last. |
 | `teaser` | You grow calmer with age and teach the people after you thrift just by how you live. |
 | `domain_readings.Family` | You hold your family up with what you provide, the rent helped and the table full. You count a week of outings with them as money well used, and you spend on those days without a second thought. |
 | `domain_readings.Health` | You bring the patience of your accounts to your body, keeping your rest like appointments and eating well without making a misery of it. That care adds up the way your money does, and it leaves you the energy to enjoy the weeks you have. |
 | `domain_readings.Wealth` | Your money is steady, with savings you add to each month and a floor under you that holds through hard times. You built it with patient saving, and you spend part of it on comfort you have earned twice over. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | The people at your table feel your warmth and miss the work behind it, because you keep the ledger to yourself. Whoever leans on you finds the bill already paid and no story attached. |
 | `turn_catalyst` | You let money slip through small gaps when this side of you runs low. Check this month’s spending against what you meant to spend. |
 | `turn_friction` | You put the balance before living once keeping takes over, postponing every comfort. Book the trip, since what you have can spare it. |
@@ -48,7 +50,7 @@
 | `domain_climb.Wealth.lived` | In your Late Chapter you have kept your money steady while hard times went on around you. You have built a calm about money that the people near you lean on whenever a lean month comes. |
 | `domain_climb.Wealth.ahead` | Through your Late Chapter you keep your money steady while others worry, and you know each month what comes in and what goes out. You find that part of what you saved was always meant for you, and spending it on yourself stops feeling like a loss. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

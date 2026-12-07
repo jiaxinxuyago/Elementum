@@ -1,8 +1,8 @@
 # `decade_lines`  ·  by-variable comparison
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **A read-only view.** This page shows one variable across its archetypes. Each word is edited in the md twin of its archetype (the column "Edit in", or the line under each archetype), then synced with `node tools/sync-md-to-station.mjs` in `Elementum_App`. An edit made on this page is not synced, and the next run writes over it. How to: [templates/README.md](../../README.md).
 >
-> GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.
+> GENERATED comparative pivot of the by_axis station: registry fields only, with __ore and TEMPLATED left out. The words live in by_axis/json and are edited in the md twins of by_axis/md, then synced with node tools/sync-md-to-station.mjs.
 
 <!-- GENERATED:datamap:variable START -->
 ## In the data variable map
@@ -27,6 +27,8 @@ Note: Each god holds its three parts of life, each for a helping and a heavy dec
 
 ### The Twin · 比肩
 
+Edit in [`GOD/bijian.md`](../../by_axis/md/GOD/bijian.md).
+
 | Field | Value |
 |---|---|
 | `Family.helping.lived` | At home you were level with your relatives, an equal whose voice counted as much as anyone's. Standing on your own feet, you let nobody in the family speak over you. |
@@ -43,6 +45,8 @@ Note: Each god holds its three parts of life, each for a helping and a heavy dec
 | `Social.heavy.ahead` | You find little company that truly matches you, and crowded groups wear you out quickly. Instead you lean on your own strength and prize a quiet evening over a full calendar. |
 
 ### The Rival · 劫财
+
+Edit in [`GOD/jiecai.md`](../../by_axis/md/GOD/jiecai.md).
 
 | Field | Value |
 |---|---|
@@ -61,6 +65,8 @@ Note: Each god holds its three parts of life, each for a helping and a heavy dec
 
 ### The Artisan · 食神
 
+Edit in [`GOD/shishen.md`](../../by_axis/md/GOD/shishen.md).
+
 | Field | Value |
 |---|---|
 | `Health.helping.ahead` | You ease into your body, with a better appetite, deeper sleep and more pleasure in ordinary days. Slowly and without guilt, you enjoy your health the way you enjoy a good meal. |
@@ -77,6 +83,8 @@ Note: Each god holds its three parts of life, each for a helping and a heavy dec
 | `Career.heavy.ahead` | You grow less ambitious, and the easy option keeps getting its way in your work. Through the worth of what you make, you keep your footing and finish the pieces people are waiting to enjoy. |
 
 ### The Virtuoso · 伤官
+
+Edit in [`GOD/shangguan.md`](../../by_axis/md/GOD/shangguan.md).
 
 | Field | Value |
 |---|---|
@@ -95,6 +103,8 @@ Note: Each god holds its three parts of life, each for a helping and a heavy dec
 
 ### The Horizon · 偏财
 
+Edit in [`GOD/piancai.md`](../../by_axis/md/GOD/piancai.md).
+
 | Field | Value |
 |---|---|
 | `Wealth.helping.ahead` | You make money through openings, an offer or a sale or a well-timed move, more than through regular pay. Bolder than you are used to, you take chances with it and most of them pay. |
@@ -111,6 +121,8 @@ Note: Each god holds its three parts of life, each for a helping and a heavy dec
 | `Social.heavy.ahead` | You meet more people than you have time for, and old friends see less of you. Letting the busy evenings go, you stay steady by giving your time to the few new contacts who open a real door. |
 
 ### The Steward · 正财
+
+Edit in [`GOD/zhengcai.md`](../../by_axis/md/GOD/zhengcai.md).
 
 | Field | Value |
 |---|---|
@@ -129,6 +141,8 @@ Note: Each god holds its three parts of life, each for a helping and a heavy dec
 
 ### The General · 七杀
 
+Edit in [`GOD/qisha.md`](../../by_axis/md/GOD/qisha.md).
+
 | Field | Value |
 |---|---|
 | `Career.helping.ahead` | You take on hard assignments and real pressure, and you rise because of them. With every one you see through, you gain authority. |
@@ -145,6 +159,8 @@ Note: Each god holds its three parts of life, each for a helping and a heavy dec
 | `Health.heavy.ahead` | You pay for pressure in sleep and energy, and your short nights add up faster than you notice. Once rest has a fixed place in your week, you recover fast whenever the pressure lifts. |
 
 ### The Magistrate · 正官
+
+Edit in [`GOD/zhengguan.md`](../../by_axis/md/GOD/zhengguan.md).
 
 | Field | Value |
 |---|---|
@@ -163,6 +179,8 @@ Note: Each god holds its three parts of life, each for a helping and a heavy dec
 
 ### The Alchemist · 偏印
 
+Edit in [`GOD/pianyin.md`](../../by_axis/md/GOD/pianyin.md).
+
 | Field | Value |
 |---|---|
 | `Career.heavy.lived` | You were pulled away from steady work by study and odd side paths. Much of what you learned did not pay at the time, while the one skill people kept asking for earned your keep. |
@@ -179,6 +197,8 @@ Note: Each god holds its three parts of life, each for a helping and a heavy dec
 | `Growth.helping.ahead` | You see your private study pay off, as the things you taught yourself start to count. In directions nobody planned for you, you grow toward work only you could do. |
 
 ### The Sage · 正印
+
+Edit in [`GOD/zhengyin.md`](../../by_axis/md/GOD/zhengyin.md).
 
 | Field | Value |
 |---|---|

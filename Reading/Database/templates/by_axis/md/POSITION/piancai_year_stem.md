@@ -1,6 +1,6 @@
 # 偏财在年干 — The Horizon at the Year Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/piancai_year_stem.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,22 +13,23 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The Horizon at the Year Gate |
 | `term_zh` | 偏财在年干 |
 | `gate` | Year Gate |
 | `slot_zh` | 年干 |
 | `slot_kind` | stem |
-| `domains` | Wealth · Family |
+| `domains[0]` | Wealth |
+| `domains[1]` | Family |
 | `defline` | The Horizon stands at your Year Gate, in plain view. Your first home spent openly on people and on chances. |
 | `reading` | Money moved freely in the house you grew up in, and you learned early to spot a chance quickly and to hold your cash loosely. As a child you met a steady stream of guests and relatives, watching how one contact led to the next. That ease with risk has served you well, though you still give faster than you keep. |
 | `teaser` | You find your money on the move and through strangers, and rarely by sitting still. |
 | `domain_readings.Wealth` | Your money comes through open doors rather than vaults, much as your family's money did when you were young. You spend on the next chance before the last one has paid, and you count the people you meet along the way as part of the return. |
 | `domain_readings.Family` | You grew up in a household that spent on visitors and new plans, and it taught you what a wide door is worth and what it costs. You still treat relatives to the trip or the outing first and look at what is left afterwards. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | You learned about giving from your father or an older patron, through their generosity or through what its absence cost you. You repay that lesson by giving the way they did, quickly and in person, and you are still learning to plan it. |
 | `turn_catalyst` | You sense an opening and stay put, leaving the door unknocked. Take a trip on a hunch this month and see who you meet on the way. |
 | `turn_friction` | When you keep money, favours and attention moving, you let none of it settle. Anchor one asset this year and let it bore you. |
@@ -41,7 +42,7 @@
 | `domain_climb.Family.recognition` | You are generous with your family in bursts, the trip paid for and the outing nobody planned. A wide door is what feels like home to you, and you say yes to a relative’s plan before you ask what it costs. You widen the circle you treat past what your pocket allows, and you notice only when the bill arrives. |
 | `domain_climb.Family.lived` | An older relative kept an open door at home and spent widely on whoever came through it. Growing up you learned both the warmth of that generosity and what it cost the household. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

@@ -1,8 +1,8 @@
 # `carry_yin`  ·  by-variable comparison
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **A read-only view.** This page shows one variable across its archetypes. Each word is edited in the md twin of its archetype (the column "Edit in", or the line under each archetype), then synced with `node tools/sync-md-to-station.mjs` in `Elementum_App`. An edit made on this page is not synced, and the next run writes over it. How to: [templates/README.md](../../README.md).
 >
-> GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.
+> GENERATED comparative pivot of the by_axis station: registry fields only, with __ore and TEMPLATED left out. The words live in by_axis/json and are edited in the md twins of by_axis/md, then synced with node tools/sync-md-to-station.mjs.
 
 <!-- GENERATED:datamap:variable START -->
 ## In the data variable map
@@ -27,6 +27,8 @@ Note: A sparse override, written only where the yin Day Master reads differently
 
 ### Wood core × Wood — the Core · 木_木
 
+Edit in [`ELEMENT_PAIR/木_木.md`](../../by_axis/md/ELEMENT_PAIR/%E6%9C%A8_%E6%9C%A8.md).
+
 | Field | Value |
 |---|---|
 | `catalyst.clause` | You doubt yourself, borrow your direction and wait for permission to grow. |
@@ -35,11 +37,15 @@ Note: A sparse override, written only where the yin Day Master reads differently
 
 ### Wood core × Fire — the Voice · 木_火
 
+Edit in [`ELEMENT_PAIR/木_火.md`](../../by_axis/md/ELEMENT_PAIR/%E6%9C%A8_%E7%81%AB.md).
+
 | Field | Value |
 |---|---|
 | `friction.clause` | You burn faster than you grow, lighting each new shoot the moment it appears. |
 
 ### Wood core × Earth — the Drive · 木_土
+
+Edit in [`ELEMENT_PAIR/木_土.md`](../../by_axis/md/ELEMENT_PAIR/%E6%9C%A8_%E5%9C%9F.md).
 
 | Field | Value |
 |---|---|
@@ -47,6 +53,8 @@ Note: A sparse override, written only where the yin Day Master reads differently
 | `friction.remedy` | Hold less wall, and hold it deeper. |
 
 ### Wood core × Water — the Root · 木_水
+
+Edit in [`ELEMENT_PAIR/木_水.md`](../../by_axis/md/ELEMENT_PAIR/%E6%9C%A8_%E6%B0%B4.md).
 
 | Field | Value |
 |---|---|
@@ -57,6 +65,8 @@ Note: A sparse override, written only where the yin Day Master reads differently
 
 ### Fire core × Fire — the Core · 火_火
 
+Edit in [`ELEMENT_PAIR/火_火.md`](../../by_axis/md/ELEMENT_PAIR/%E7%81%AB_%E7%81%AB.md).
+
 | Field | Value |
 |---|---|
 | `friction.clause` | You take the whole table, shining so brightly up close that no one else at it is visible. |
@@ -64,17 +74,23 @@ Note: A sparse override, written only where the yin Day Master reads differently
 
 ### Earth core × Fire — the Root · 土_火
 
+Edit in [`ELEMENT_PAIR/土_火.md`](../../by_axis/md/ELEMENT_PAIR/%E5%9C%9F_%E7%81%AB.md).
+
 | Field | Value |
 |---|---|
 | `catalyst.clause` | Your field goes gray when you keep up your duties and take in no warmth. |
 
 ### Earth core × Earth — the Core · 土_土
 
+Edit in [`ELEMENT_PAIR/土_土.md`](../../by_axis/md/ELEMENT_PAIR/%E5%9C%9F_%E5%9C%9F.md).
+
 | Field | Value |
 |---|---|
 | `friction.remedy` | Even good soil is improved by weather. |
 
 ### Earth core × Metal — the Voice · 土_金
+
+Edit in [`ELEMENT_PAIR/土_金.md`](../../by_axis/md/ELEMENT_PAIR/%E5%9C%9F_%E9%87%91.md).
 
 | Field | Value |
 |---|---|
@@ -83,6 +99,8 @@ Note: A sparse override, written only where the yin Day Master reads differently
 | `wide.remedy` | Ship the piece that is already finished. |
 
 ### Metal core × Wood — the Drive · 金_木
+
+Edit in [`ELEMENT_PAIR/金_木.md`](../../by_axis/md/ELEMENT_PAIR/%E9%87%91_%E6%9C%A8.md).
 
 | Field | Value |
 |---|---|
@@ -94,6 +112,8 @@ Note: A sparse override, written only where the yin Day Master reads differently
 
 ### Metal core × Fire — the Duty · 金_火
 
+Edit in [`ELEMENT_PAIR/金_火.md`](../../by_axis/md/ELEMENT_PAIR/%E9%87%91_%E7%81%AB.md).
+
 | Field | Value |
 |---|---|
 | `catalyst.clause` | No one tests you, so you keep your first cut and call it character. |
@@ -103,6 +123,8 @@ Note: A sparse override, written only where the yin Day Master reads differently
 | `wide.remedy` | Take the pressure you have. Let it sharpen you. |
 
 ### Metal core × Earth — the Root · 金_土
+
+Edit in [`ELEMENT_PAIR/金_土.md`](../../by_axis/md/ELEMENT_PAIR/%E9%87%91_%E5%9C%9F.md).
 
 | Field | Value |
 |---|---|
@@ -115,6 +137,8 @@ Note: A sparse override, written only where the yin Day Master reads differently
 
 ### Metal core × Metal — the Core · 金_金
 
+Edit in [`ELEMENT_PAIR/金_金.md`](../../by_axis/md/ELEMENT_PAIR/%E9%87%91_%E9%87%91.md).
+
 | Field | Value |
 |---|---|
 | `catalyst.clause` | You waver, borrow your opinions and bend your standards for whoever held you last. |
@@ -122,6 +146,8 @@ Note: A sparse override, written only where the yin Day Master reads differently
 | `friction.clause` | You shut yourself in with so much certainty that no other view gets past it. |
 
 ### Metal core × Water — the Voice · 金_水
+
+Edit in [`ELEMENT_PAIR/金_水.md`](../../by_axis/md/ELEMENT_PAIR/%E9%87%91_%E6%B0%B4.md).
 
 | Field | Value |
 |---|---|
@@ -131,6 +157,8 @@ Note: A sparse override, written only where the yin Day Master reads differently
 | `wide.remedy` | Say it while it is fresh. Ship the draft. |
 
 ### Water core × Earth — the Duty · 水_土
+
+Edit in [`ELEMENT_PAIR/水_土.md`](../../by_axis/md/ELEMENT_PAIR/%E6%B0%B4_%E5%9C%9F.md).
 
 | Field | Value |
 |---|---|
@@ -142,6 +170,8 @@ Note: A sparse override, written only where the yin Day Master reads differently
 
 ### Water core × Metal — the Root · 水_金
 
+Edit in [`ELEMENT_PAIR/水_金.md`](../../by_axis/md/ELEMENT_PAIR/%E6%B0%B4_%E9%87%91.md).
+
 | Field | Value |
 |---|---|
 | `catalyst.clause` | You draw on your intuition without refilling it, and spend feeling faster than it gathers. |
@@ -151,6 +181,8 @@ Note: A sparse override, written only where the yin Day Master reads differently
 | `wide.remedy` | Use the exact sources you already have. |
 
 ### Water core × Water — the Core · 水_水
+
+Edit in [`ELEMENT_PAIR/水_水.md`](../../by_axis/md/ELEMENT_PAIR/%E6%B0%B4_%E6%B0%B4.md).
 
 | Field | Value |
 |---|---|

@@ -1,6 +1,6 @@
 # 比肩在时支 — The Twin inside the Hour Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/bijian_hour_branch.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,22 +13,23 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The Twin inside the Hour Gate |
 | `term_zh` | 比肩在时支 |
 | `gate` | Hour Gate |
 | `slot_zh` | 时支 |
 | `slot_kind` | branch |
-| `domains` | Family · Growth |
+| `domains[0]` | Family |
+| `domains[1]` | Growth |
 | `defline` | The Twin lives inside your Hour Gate. Your later years rest on a few people who treat you as their equal. |
 | `reading` | In your Late Chapter you keep company only where you are met as an equal, with old friends and with younger people in your family or at work who talk to you as a peer. Dignity matters more to you than comfort, and you turn down help that comes with pity. The cost is the help you go without, and some weeks are harder than they needed to be. |
 | `teaser` | In later life you count on a few friends who turned into family, and you give that small circle your best hours. |
 | `domain_readings.Family` | You treat anyone who meets you level as kin, whatever the family tree says. At your table you put respect ahead of ceremony. You would rather the people after you argue with you as an equal than defer to you. |
 | `domain_readings.Growth` | You keep growing through two or three equals who argue with you and expect your best. They sharpen you more than any class. On your own you hold steady, and with them you keep improving. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | Your people are the equals you chose, old friends with a key to your door and newer companions who knock without ceremony. You keep that company close and let wider acquaintance go without regret. |
 | `turn_catalyst` | When this side of you runs low, you settle for company that talks down to you. Spend one evening this month with an equal. |
 | `turn_friction` | You seal your small circle so tightly that you vet newcomers until they give up. Leave one chair empty on purpose and see who sits down. |
@@ -43,7 +44,7 @@
 | `domain_climb.Growth.lived` | In your Late Chapter you have kept learning on your own terms, choosing what to study and when to stop. You have let a few friends and colleagues match you step for step, and you have grown further in that company than in any class. |
 | `domain_climb.Growth.ahead` | Through your Late Chapter you look for your peers among younger people as well as old friends, and you ask to be met as one of them. Kept level by that company, you stay sharp long past the point where others slow down. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

@@ -1,8 +1,8 @@
 # `carry`  ·  by-variable comparison
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **A read-only view.** This page shows one variable across its archetypes. Each word is edited in the md twin of its archetype (the column "Edit in", or the line under each archetype), then synced with `node tools/sync-md-to-station.mjs` in `Elementum_App`. An edit made on this page is not synced, and the next run writes over it. How to: [templates/README.md](../../README.md).
 >
-> GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.
+> GENERATED comparative pivot of the by_axis station: registry fields only, with __ore and TEMPLATED left out. The words live in by_axis/json and are edited in the md twins of by_axis/md, then synced with node tools/sync-md-to-station.mjs.
 
 <!-- GENERATED:datamap:variable START -->
 ## In the data variable map
@@ -27,6 +27,8 @@ Note: Two lines a cell: the clause and the remedy. The station also holds 50 cat
 
 ### Wood core × Wood — the Core · 木_木
 
+Edit in [`ELEMENT_PAIR/木_木.md`](../../by_axis/md/ELEMENT_PAIR/%E6%9C%A8_%E6%9C%A8.md).
+
 | Field | Value |
 |---|---|
 | `catalyst.clause` | The trunk is thin for the height it carries. |
@@ -41,6 +43,8 @@ Note: Two lines a cell: the clause and the remedy. The station also holds 50 cat
 | `thin.remedy` | Keep it small and spend what it grows. |
 
 ### Wood core × Fire — the Voice · 木_火
+
+Edit in [`ELEMENT_PAIR/木_火.md`](../../by_axis/md/ELEMENT_PAIR/%E6%9C%A8_%E7%81%AB.md).
 
 | Field | Value |
 |---|---|
@@ -61,6 +65,8 @@ Note: Two lines a cell: the clause and the remedy. The station also holds 50 cat
 
 ### Wood core × Earth — the Drive · 木_土
 
+Edit in [`ELEMENT_PAIR/木_土.md`](../../by_axis/md/ELEMENT_PAIR/%E6%9C%A8_%E5%9C%9F.md).
+
 | Field | Value |
 |---|---|
 | `catalyst.clause` | Your roots have no ground to grip, so you grow without claiming anything. |
@@ -79,6 +85,8 @@ Note: Two lines a cell: the clause and the remedy. The station also holds 50 cat
 | `excess.remedy` | Set most of it down. Sleep, then lift one thing. |
 
 ### Wood core × Metal — the Duty · 木_金
+
+Edit in [`ELEMENT_PAIR/木_金.md`](../../by_axis/md/ELEMENT_PAIR/%E6%9C%A8_%E9%87%91.md).
 
 | Field | Value |
 |---|---|
@@ -99,6 +107,8 @@ Note: Two lines a cell: the clause and the remedy. The station also holds 50 cat
 
 ### Wood core × Water — the Root · 木_水
 
+Edit in [`ELEMENT_PAIR/木_水.md`](../../by_axis/md/ELEMENT_PAIR/%E6%9C%A8_%E6%B0%B4.md).
+
 | Field | Value |
 |---|---|
 | `catalyst.clause` | you grow on thin rain and pay for every new leaf from your own store |
@@ -117,6 +127,8 @@ Note: Two lines a cell: the clause and the remedy. The station also holds 50 cat
 | `excess.remedy` | Drain it. Think less and build one thing. |
 
 ### Fire core × Wood — the Root · 火_木
+
+Edit in [`ELEMENT_PAIR/火_木.md`](../../by_axis/md/ELEMENT_PAIR/%E7%81%AB_%E6%9C%A8.md).
 
 | Field | Value |
 |---|---|
@@ -137,6 +149,8 @@ Note: Two lines a cell: the clause and the remedy. The station also holds 50 cat
 
 ### Fire core × Fire — the Core · 火_火
 
+Edit in [`ELEMENT_PAIR/火_火.md`](../../by_axis/md/ELEMENT_PAIR/%E7%81%AB_%E7%81%AB.md).
+
 | Field | Value |
 |---|---|
 | `catalyst.clause` | you run on your own fuel with no second light to borrow warmth from |
@@ -151,6 +165,8 @@ Note: Two lines a cell: the clause and the remedy. The station also holds 50 cat
 | `thin.remedy` | Keep it small. Feed it only what it asks. |
 
 ### Fire core × Earth — the Voice · 火_土
+
+Edit in [`ELEMENT_PAIR/火_土.md`](../../by_axis/md/ELEMENT_PAIR/%E7%81%AB_%E5%9C%9F.md).
 
 | Field | Value |
 |---|---|
@@ -171,6 +187,8 @@ Note: Two lines a cell: the clause and the remedy. The station also holds 50 cat
 
 ### Fire core × Metal — the Drive · 火_金
 
+Edit in [`ELEMENT_PAIR/火_金.md`](../../by_axis/md/ELEMENT_PAIR/%E7%81%AB_%E9%87%91.md).
+
 | Field | Value |
 |---|---|
 | `catalyst.clause` | your Fire has no solid material to work on |
@@ -189,6 +207,8 @@ Note: Two lines a cell: the clause and the remedy. The station also holds 50 cat
 | `excess.remedy` | Put most of it down. Fuel the fire before the work. |
 
 ### Fire core × Water — the Duty · 火_水
+
+Edit in [`ELEMENT_PAIR/火_水.md`](../../by_axis/md/ELEMENT_PAIR/%E7%81%AB_%E6%B0%B4.md).
 
 | Field | Value |
 |---|---|
@@ -209,6 +229,8 @@ Note: Two lines a cell: the clause and the remedy. The station also holds 50 cat
 
 ### Earth core × Wood — the Duty · 土_木
 
+Edit in [`ELEMENT_PAIR/土_木.md`](../../by_axis/md/ELEMENT_PAIR/%E5%9C%9F_%E6%9C%A8.md).
+
 | Field | Value |
 |---|---|
 | `catalyst.clause` | you have few outside demands holding you in place |
@@ -227,6 +249,8 @@ Note: Two lines a cell: the clause and the remedy. The station also holds 50 cat
 | `excess.remedy` | Rest first. Drop every demand you did not choose. |
 
 ### Earth core × Fire — the Root · 土_火
+
+Edit in [`ELEMENT_PAIR/土_火.md`](../../by_axis/md/ELEMENT_PAIR/%E5%9C%9F_%E7%81%AB.md).
 
 | Field | Value |
 |---|---|
@@ -247,6 +271,8 @@ Note: Two lines a cell: the clause and the remedy. The station also holds 50 cat
 
 ### Earth core × Earth — the Core · 土_土
 
+Edit in [`ELEMENT_PAIR/土_土.md`](../../by_axis/md/ELEMENT_PAIR/%E5%9C%9F_%E5%9C%9F.md).
+
 | Field | Value |
 |---|---|
 | `catalyst.clause` | the ground under you is shallow, and every load goes straight through to your knees |
@@ -261,6 +287,8 @@ Note: Two lines a cell: the clause and the remedy. The station also holds 50 cat
 | `thin.remedy` | Keep it that size, and use it only to rest on. |
 
 ### Earth core × Metal — the Voice · 土_金
+
+Edit in [`ELEMENT_PAIR/土_金.md`](../../by_axis/md/ELEMENT_PAIR/%E5%9C%9F_%E9%87%91.md).
 
 | Field | Value |
 |---|---|
@@ -281,6 +309,8 @@ Note: Two lines a cell: the clause and the remedy. The station also holds 50 cat
 
 ### Earth core × Water — the Drive · 土_水
 
+Edit in [`ELEMENT_PAIR/土_水.md`](../../by_axis/md/ELEMENT_PAIR/%E5%9C%9F_%E6%B0%B4.md).
+
 | Field | Value |
 |---|---|
 | `catalyst.clause` | The ground has banks and no river between them |
@@ -299,6 +329,8 @@ Note: Two lines a cell: the clause and the remedy. The station also holds 50 cat
 | `excess.remedy` | Bank it. Finish one thing before you start another. |
 
 ### Metal core × Wood — the Drive · 金_木
+
+Edit in [`ELEMENT_PAIR/金_木.md`](../../by_axis/md/ELEMENT_PAIR/%E9%87%91_%E6%9C%A8.md).
 
 | Field | Value |
 |---|---|
@@ -319,6 +351,8 @@ Note: Two lines a cell: the clause and the remedy. The station also holds 50 cat
 
 ### Metal core × Fire — the Duty · 金_火
 
+Edit in [`ELEMENT_PAIR/金_火.md`](../../by_axis/md/ELEMENT_PAIR/%E9%87%91_%E7%81%AB.md).
+
 | Field | Value |
 |---|---|
 | `catalyst.clause` | The steel does not reach the forge and stays hard, cold and unshaped. |
@@ -337,6 +371,8 @@ Note: Two lines a cell: the clause and the remedy. The station also holds 50 cat
 | `excess.remedy` | Step back from the pressure. Ask fewer opinions and sleep more. |
 
 ### Metal core × Earth — the Root · 金_土
+
+Edit in [`ELEMENT_PAIR/金_土.md`](../../by_axis/md/ELEMENT_PAIR/%E9%87%91_%E5%9C%9F.md).
 
 | Field | Value |
 |---|---|
@@ -357,6 +393,8 @@ Note: Two lines a cell: the clause and the remedy. The station also holds 50 cat
 
 ### Metal core × Metal — the Core · 金_金
 
+Edit in [`ELEMENT_PAIR/金_金.md`](../../by_axis/md/ELEMENT_PAIR/%E9%87%91_%E9%87%91.md).
+
 | Field | Value |
 |---|---|
 | `catalyst.clause` | The edge has no weight behind it and every cut costs more than it takes. |
@@ -371,6 +409,8 @@ Note: Two lines a cell: the clause and the remedy. The station also holds 50 cat
 | `thin.remedy` | Keep it that size. Spend the rest elsewhere. |
 
 ### Metal core × Water — the Voice · 金_水
+
+Edit in [`ELEMENT_PAIR/金_水.md`](../../by_axis/md/ELEMENT_PAIR/%E9%87%91_%E6%B0%B4.md).
 
 | Field | Value |
 |---|---|
@@ -391,6 +431,8 @@ Note: Two lines a cell: the clause and the remedy. The station also holds 50 cat
 
 ### Water core × Wood — the Voice · 水_木
 
+Edit in [`ELEMENT_PAIR/水_木.md`](../../by_axis/md/ELEMENT_PAIR/%E6%B0%B4_%E6%9C%A8.md).
+
 | Field | Value |
 |---|---|
 | `catalyst.clause` | The rain has no plants to raise and pools where it lands. |
@@ -409,6 +451,8 @@ Note: Two lines a cell: the clause and the remedy. The station also holds 50 cat
 | `excess.remedy` | Start no new projects this month. Rest and fill back up. |
 
 ### Water core × Fire — the Drive · 水_火
+
+Edit in [`ELEMENT_PAIR/水_火.md`](../../by_axis/md/ELEMENT_PAIR/%E6%B0%B4_%E7%81%AB.md).
 
 | Field | Value |
 |---|---|
@@ -429,6 +473,8 @@ Note: Two lines a cell: the clause and the remedy. The station also holds 50 cat
 
 ### Water core × Earth — the Duty · 水_土
 
+Edit in [`ELEMENT_PAIR/水_土.md`](../../by_axis/md/ELEMENT_PAIR/%E6%B0%B4_%E5%9C%9F.md).
+
 | Field | Value |
 |---|---|
 | `catalyst.clause` | the water has no banks to push against |
@@ -448,6 +494,8 @@ Note: Two lines a cell: the clause and the remedy. The station also holds 50 cat
 
 ### Water core × Metal — the Root · 水_金
 
+Edit in [`ELEMENT_PAIR/水_金.md`](../../by_axis/md/ELEMENT_PAIR/%E6%B0%B4_%E9%87%91.md).
+
 | Field | Value |
 |---|---|
 | `catalyst.clause` | Your thoughts have no cool surface to gather on |
@@ -466,6 +514,8 @@ Note: Two lines a cell: the clause and the remedy. The station also holds 50 cat
 | `excess.remedy` | Pour something out. Make one decision and stop checking. |
 
 ### Water core × Water — the Core · 水_水
+
+Edit in [`ELEMENT_PAIR/水_水.md`](../../by_axis/md/ELEMENT_PAIR/%E6%B0%B4_%E6%B0%B4.md).
 
 | Field | Value |
 |---|---|

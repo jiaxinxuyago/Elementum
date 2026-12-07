@@ -1,6 +1,6 @@
 # 正财在月干 — The Steward at the Month Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/zhengcai_month_stem.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,22 +13,23 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The Steward at the Month Gate |
 | `term_zh` | 正财在月干 |
 | `gate` | Month Gate |
 | `slot_zh` | 月干 |
 | `slot_kind` | stem |
-| `domains` | Career · Wealth |
+| `domains[0]` | Career |
+| `domains[1]` | Wealth |
 | `defline` | The Steward stands at your Month Gate, in plain view. At work you are known as the one trusted with the money. |
 | `reading` | In every place you work or study you are handed the jobs that need careful hands, the rota, the shared money or the thing that must not go wrong. Being relied on tells you that you matter, and you take on other people’s messes and sort them without fuss. Your pay rises a step at a time, and every step is one you clearly earned. The cost is that you do more than your job description says and rarely ask for credit. |
 | `teaser` | You choose steady roles with real budgets over flashier work, and you keep the value in your care safe. |
 | `domain_readings.Career` | At work you are the one who checks what nobody else bothers to check. In roles that look after something of value you earn steadily, and the trust you build keeps paying you for years. Your reliability is a premium service dressed in modest clothes. |
 | `domain_readings.Wealth` | You build wealth along a smooth line while other people spike and crash. Borrowed excitement costs you more than it costs most people, which is why you leave the trends to others and keep your savings plain. Your line keeps rising, because for you predictability is the thing that pays. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | At work your people are the bosses who hand you the books and the colleagues who come to you when the numbers go wrong. Being trusted is your standing with them. You keep close the few who notice your care, and you work hardest for them. |
 | `turn_catalyst` | If you leave the trust you have earned unclaimed, your reliable work stays invisible. Ask for the raise this quarter, because the ledger of your work supports the request. |
 | `turn_friction` | You get swallowed by looking after other people’s affairs, and your own evenings go missing. Give two hours back to yourself each night. |
@@ -43,7 +44,7 @@
 | `domain_climb.Wealth.lived` | Since your late teens you have counted on regular money, an allowance or a wage raised a step at a time and known well in advance. You have built a habit of planning each year before it starts and keeping to the plan in lean months and good ones. |
 | `domain_climb.Wealth.lived_past` | Through your Rising Chapter you counted on a salary, raised a step at a time and known well in advance. You built a habit of planning each year before it started and kept to the plan in lean months and good ones. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

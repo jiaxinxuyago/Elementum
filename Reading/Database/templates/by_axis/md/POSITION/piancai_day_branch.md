@@ -1,6 +1,6 @@
 # 偏财在日支 — The Horizon inside the Day Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/piancai_day_branch.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,23 +13,25 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The Horizon inside the Day Gate |
 | `term_zh` | 偏财在日支 |
 | `gate` | Day Gate |
 | `slot_zh` | 日支 |
 | `slot_kind` | branch |
-| `domains` | Love · Social · Wealth |
+| `domains[0]` | Love |
+| `domains[1]` | Social |
+| `domains[2]` | Wealth |
 | `defline` | The Horizon lives inside your Day Gate, the seat of your partner. Your private life always has an opening in it. |
 | `reading` | You want a home life with somewhere to go in it, and your appetite for new chances does not switch off at the front door. The cost is that love and business blur, and a quiet weekend with someone close turns into planning the next venture. That pull is strongest in your Home Chapter, the years from your mid-thirties to your late forties. |
 | `teaser` | You let new people and their plans into your private life, and they open doors you would not find alone. For you, love is also where opportunity walks in. |
 | `domain_readings.Love` | In love you fall for people with reach and plans, the kind who keep a suitcase half-packed. You want love to be headed somewhere, with trips and the next plan made over breakfast. You stay for someone who ranges widely, and you want them to know where home is. |
 | `domain_readings.Social` | You build your social life around your own table. The friends you have to dinner turn into collaborators, and the circles of the people nearest you join your own. You set the dates and host on purpose, and your evenings work as a quiet engine that runs on invitations. |
 | `domain_readings.Wealth` | Your money moves through your private life, and your windfalls come through side doors, a plan hatched on holiday or a venture begun at a kitchen table. You agree to a shared plan first and write it down later, if at all, until your affections and your money run together. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | A partner with reach suits you, someone with plans of their own and friends in other cities. You check each new contact kindly before you rely on it, and you keep the ones who prove themselves. |
 | `turn_catalyst` | When this side of you runs low, your private life stays closed to newcomers and goes still. Accept this month's invitations and meet who they bring. |
 | `turn_friction` | You keep open house until every visitor turns into a project and your own evenings disappear. Keep one night a week with no guests and no plans. |
@@ -51,7 +53,7 @@
 | `domain_climb.Wealth.ahead` | From your mid-thirties more of your income comes from the life you build with the people nearest you, through a joint venture, a move or an opening on their side. You keep the money that has a clear owner and watch the part with no owner slip away. |
 | `domain_climb.Wealth.lived_past` | Between your mid-thirties and your late forties you earned the most from openings people close to you handed you, a job offer or a deal over dinner. You lost some of it the same way, on ventures you joined blind, yet you kept widening the circle that brought chances. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

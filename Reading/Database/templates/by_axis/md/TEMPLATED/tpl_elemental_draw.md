@@ -1,6 +1,6 @@
 # tpl_elemental_draw  ·  TEMPLATED archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/TEMPLATED/tpl_elemental_draw.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > The deck is chosen by the day's stem element; two pairs are drawn per calendar day.
 
@@ -13,9 +13,9 @@
 | **budget** | question ≤18w · answer ≤45w |
 | **sources** | src/content/elementalDraw.js · DES_04 (deck-name mapping) |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `decks.Wood.name` | Growth & Vision |
 | `decks.Wood.questions[0].q` | What are you ready to begin that you have only been imagining? |

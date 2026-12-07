@@ -1,6 +1,6 @@
 # 正官在时支 — The Magistrate inside the Hour Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/zhengguan_hour_branch.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,22 +13,23 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The Magistrate inside the Hour Gate |
 | `term_zh` | 正官在时支 |
 | `gate` | Hour Gate |
 | `slot_zh` | 时支 |
 | `slot_kind` | branch |
-| `domains` | Family · Growth |
+| `domains[0]` | Family |
+| `domains[1]` | Growth |
 | `defline` | The Magistrate lives inside your Hour Gate. Your later years rest on a quiet sense of duty done well. |
 | `reading` | In later life you want your word kept and your debts paid, and an unanswered letter stays on your mind until it is done. You only feel at peace once a promise is met, and one still open weighs on you more than a full day of work. You turn up when you said you would for the people who count on you, though few of them see what that certainty costs you. |
 | `teaser` | In your later years you see to your duties as they come and keep your name in good repair. You earn the trust of the people after you. |
 | `domain_readings.Family` | You give your family order, and every duty you take on gets done. The order you keep protects them, and reliability is what they learn from you without being told. The stories you tell are what make them feel like family, and those come to you less easily. |
 | `domain_readings.Growth` | You grow by refining rather than reinventing, holding the values you have always held to a higher polish. You work on your character the way a carpenter finishes wood, patiently and coat by coat, until it glows. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | The people after you, in the family or among those you train, organise themselves around your word. They lean on your reliability far more than you lean on theirs. While trust runs only one way you are doing a duty, and once it runs both ways you have a home. |
 | `turn_catalyst` | You mean to keep a promise and let it slide while smaller jobs get done. Keep the oldest one this week, since a kept word is how you show love. |
 | `turn_friction` | When the need to finish takes over, you keep polishing work that is already done. Call it finished today and go outside. |
@@ -43,7 +44,7 @@
 | `domain_climb.Growth.lived` | In your Late Chapter you have grown through commitments you kept, a practice deepened or a standard raised year by year. You have gained standing with it, to the point where people bring you the work that has to be done right. |
 | `domain_climb.Growth.ahead` | Through your Late Chapter you keep improving at what you know well, adding polish more than novelty with each year. You grow wiser through repetition and order, and the people after you hold you up as the example of doing things properly. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

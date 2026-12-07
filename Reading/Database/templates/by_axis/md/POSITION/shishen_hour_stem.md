@@ -1,6 +1,6 @@
 # 食神在时干 — The Artisan at the Hour Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/shishen_hour_stem.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,22 +13,23 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The Artisan at the Hour Gate |
 | `term_zh` | 食神在时干 |
 | `gate` | Hour Gate |
 | `slot_zh` | 时干 |
 | `slot_kind` | stem |
-| `domains` | Family · Career |
+| `domains[0]` | Family |
+| `domains[1]` | Career |
 | `defline` | The Artisan stands at your Hour Gate, in plain view. Your later years are known for what you make and give. |
 | `reading` | In later life you cook, mend and teach for the younger ones around you, and your generosity shows in all of it. Being useful puts you at ease, and you keep making things for the pleasure of it. In the weeks with no one to make anything for, you sink into easy comfort and your work stalls. |
 | `teaser` | Later in life you do some of your finest making, and you pass your gifts to the people learning beside you. |
 | `domain_readings.Family` | You carry the family's sweetness, as the one who hosts, gives and marks birthdays with actual presents. Those who come after you learn more from your kitchen than from your advice, and your recipes are the lessons they keep. |
 | `domain_readings.Career` | At work you lean toward mentoring and finishing what you started, choosing jobs that serve people directly. You would rather teach a skill or make something people use every day than climb for its own sake. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | Students and relatives come to you for exactly what you have, a calm pace and hands that know the work. You give both freely, and you feel most yourself in the hours you spend with them. |
 | `turn_catalyst` | When you sit on your gifts, you keep putting your projects off until someday. Finish one beautiful thing this month and give it to someone you love. |
 | `turn_friction` | You keep the kitchen open until you are worn out once hosting takes over. Let your visitors wash up, because they have been waiting to help. |
@@ -43,7 +44,7 @@
 | `domain_climb.Career.lived` | In your Late Chapter you have turned your work toward craft and hosting, and finished the projects you had put off for years. You have made some of your finest pieces in this stretch, better received than anything from your busier decades. |
 | `domain_climb.Career.ahead` | Once your Late Chapter opens, you slow your working life to the pace that suits you and make for others the work you enjoy most. You are paid for it in thanks as well as money, a trade that pleases you more each year. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

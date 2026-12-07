@@ -1,6 +1,6 @@
 # 劫财在日支 — The Rival inside the Day Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/jiecai_day_branch.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,22 +13,23 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The Rival inside the Day Gate |
 | `term_zh` | 劫财在日支 |
 | `gate` | Day Gate |
 | `slot_zh` | 日支 |
 | `slot_kind` | branch |
-| `domains` | Love · Wealth |
+| `domains[0]` | Love |
+| `domains[1]` | Wealth |
 | `defline` | The Rival lives inside your Day Gate, the seat of your partner. Your love life carries real stakes, in money and in pride. |
 | `reading` | In your Home Chapter you want closeness with some contest in it, where every opinion gets argued out. You feel most alive when someone pushes back, and wherever you live you fill the place with debate and shared plans. The cost is that a calm week makes you uneasy, and you pick a fight just to feel close again. |
 | `teaser` | In love you are drawn to fire, a bold partner who matches you instead of giving way. |
 | `domain_readings.Love` | You get restless when the stakes go out of a relationship, and you know it. You stay for someone who is vivid and fully alive, wanting to be chosen again at the end of a loud evening. |
 | `domain_readings.Wealth` | You meet another strong-willed person head on whenever money is shared with someone close. In those weeks you let the split blur out of fondness and pay for it later. You see the muddle clearly each time and argue about the money before you sort it out. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | The partner who suits you runs their own life and has plans of their own, and you want it that way. In a bond like that you each keep your own friends and argue openly instead of sulking. You stay longest with someone who argues back and still stays warm. |
 | `turn_catalyst` | When this side of you runs low, you let closeness cool from passion into politeness. Have one honest argument this week with someone close. |
 | `turn_friction` | You run closeness as a contest and keep score over love and money. Let one disagreement end this week without deciding who won. |
@@ -45,7 +46,7 @@
 | `domain_climb.Wealth.ahead` | From your mid-thirties, whenever money and love share a pot, you keep count of who brings more in and who takes more out. You argue hardest over the split and grow calmer once each side holds a share of its own. |
 | `domain_climb.Wealth.lived_past` | Between your mid-thirties and your late forties you treated money with the people closest to you as a quiet contest over who earned more and who gave more. You tried to win it by giving, which is why your spending swung between generous seasons and tight ones. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

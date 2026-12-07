@@ -1,6 +1,6 @@
 # 正官 — The Magistrate  ·  GOD archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/GOD/zhengguan.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > Vocabulary locks (REA_02 law), not generation targets; face_teaser awaits the R5 ruling.
 
@@ -12,26 +12,36 @@
 | **construct** | V-CLASS LOCKS (refreshed 2026-09-21): persona_name + definition_line (REA_02 §2; comma-joined, dashless, owner D8 2026-09-20) · keyword / charge / pole nouns (REA_02 §4, 2026-07-16) · domains ×3 (owner 2026-08-19; the Sage's third word Mother → Nurture 2026-09-20) · adj_catalyst / adj_friction = god-grain fallback tables, superseded by ELEMENT_GOD.adj_chips (dead at runtime; 七杀 Domineering → Bossy 2026-09-21) · face_kw / face_teaser = unrendered since the faces merge 2026-08-19, sign-free 2026-09-21, R5 scope open · family_brief / family_clause / family_element = energy-manual glue. Prompts: REA_17 §3.5. · ruling_domains ×3 in the canonical taxonomy ×8 (owner 2026-10-15: fixed per god from the locked seat corpus, the three domains its seven seats declare most; the vocabulary THE EDGE rows and the Seeker readings share; `domains` keeps the god-flavored nouns for the WHO RUNS IT layer pending the owner's ruling on its readings) |
 | **sources** | REA_02 §2/§4/§4b locks · src/content/tgNames.js · src/components/journey/journeyData.js · src/content/reading/facesContent.js · src/content/archetypeSource.js (TG_CARD_DATA) |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `persona_name` | The Magistrate |
-| `domains` | Career · Status · Order |
+| `domains[0]` | Career |
+| `domains[1]` | Status |
+| `domains[2]` | Order |
 | `definition_line` | Framework-mediated pressure, the standard that steadies |
 | `keyword` | Order |
 | `charge` | gentle |
 | `pole_catalyst` | Integrity |
 | `pole_friction` | Rigidity |
-| `adj_catalyst` | Principled · Trusted · Fair |
-| `adj_friction` | Conforming · Over-dutiful · Unbending |
-| `face_kw` | Principled · Measured · Ordered |
+| `adj_catalyst[0]` | Principled |
+| `adj_catalyst[1]` | Trusted |
+| `adj_catalyst[2]` | Fair |
+| `adj_friction[0]` | Conforming |
+| `adj_friction[1]` | Over-dutiful |
+| `adj_friction[2]` | Unbending |
+| `face_kw[0]` | Principled |
+| `face_kw[1]` | Measured |
+| `face_kw[2]` | Ordered |
 | `face_teaser` | A discipline to grow into: measured authority that holds the line without forcing it. People trust you with responsibility because you carry it evenly. You’d rather be fair than feared, and it shows. The caution is rigidity, keeping the rule after it has outlived its reason. |
 | `family_brief` | your authority & structure |
 | `family_clause` | the structure you answer to and grow into |
 | `family_element.appetite` | order, duty, and the structure worth answering to |
 | `family_element.notAlone` | not control alone, but everything that tests you and steadies you |
-| `ruling_domains` | Family · Social · Career |
+| `ruling_domains[0]` | Family |
+| `ruling_domains[1]` | Social |
+| `ruling_domains[2]` | Career |
 | `decade_lines.Family.helping.ahead` | You take a formal place in the family, the one who speaks for it and keeps its promises. Among your relatives you earn a standing that holds for years to come. |
 | `decade_lines.Family.helping.lived` | You lived by order and good manners at home, and everyone knew their place and their duties. Keeping the family's rules, you earned its respect and felt secure inside them. |
 | `decade_lines.Family.heavy.lived` | You felt family duty weigh on you, with expectations that left you little say in your own life. Doing well what was asked of you, you earned real respect for it. |
@@ -45,7 +55,7 @@
 | `decade_lines.Social.heavy.lived` | You let what was proper rule your social life, keeping company with people you were expected to know. Respected and a little lonely, you were held up by a role that gave you standing among them. |
 | `decade_lines.Social.heavy.ahead` | You feel duty pressing on your friendships, and you go out more from obligation than for pleasure. Steadied by each promise you honour, you hold on to your good name. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 *TG corpus — the K2 generation source (kept per REA_03 §2.4)*
 

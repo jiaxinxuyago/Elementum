@@ -1,8 +1,8 @@
 # `fn_reading`  ·  by-variable comparison
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **A read-only view.** This page shows one variable across its archetypes. Each word is edited in the md twin of its archetype (the column "Edit in", or the line under each archetype), then synced with `node tools/sync-md-to-station.mjs` in `Elementum_App`. An edit made on this page is not synced, and the next run writes over it. How to: [templates/README.md](../../README.md).
 >
-> GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.
+> GENERATED comparative pivot of the by_axis station: registry fields only, with __ore and TEMPLATED left out. The words live in by_axis/json and are edited in the md twins of by_axis/md, then synced with node tools/sync-md-to-station.mjs.
 
 <!-- GENERATED:datamap:variable START -->
 ## In the data variable map
@@ -32,6 +32,8 @@ Note: Thirteen lines a cell: one define line, and three ledger rows of a word an
 ## ELEMENT_GOD (×50)
 
 ### The Twin · 金_比肩
+
+Edit in [`ELEMENT_GOD/金_比肩.md`](../../by_axis/md/ELEMENT_GOD/%E9%87%91_%E6%AF%94%E8%82%A9.md).
 
 | Field | Value |
 |---|---|
@@ -64,6 +66,8 @@ Note: Thirteen lines a cell: one define line, and three ledger rows of a word an
 
 ### The Rival · 金_劫财
 
+Edit in [`ELEMENT_GOD/金_劫财.md`](../../by_axis/md/ELEMENT_GOD/%E9%87%91_%E5%8A%AB%E8%B4%A2.md).
+
 | Field | Value |
 |---|---|
 | `catalyst.define` | Running thin, your strength needs someone across the table to wake it. With no one to measure against, you go flat. |
@@ -94,6 +98,8 @@ Note: Thirteen lines a cell: one define line, and three ledger rows of a word an
 | `friction.ledger[2].angles.cost_others` | Even a friendly game feels like a test you cannot fail. Since you want the win more than the evening, you keep arguing after the last point. You cost the people you play with the fun of the game. |
 
 ### The Artisan · 金_食神
+
+Edit in [`ELEMENT_GOD/金_食神.md`](../../by_axis/md/ELEMENT_GOD/%E9%87%91_%E9%A3%9F%E7%A5%9E.md).
 
 | Field | Value |
 |---|---|
@@ -126,6 +132,8 @@ Note: Thirteen lines a cell: one define line, and three ledger rows of a word an
 
 ### The Virtuoso · 金_伤官
 
+Edit in [`ELEMENT_GOD/金_伤官.md`](../../by_axis/md/ELEMENT_GOD/%E9%87%91_%E4%BC%A4%E5%AE%98.md).
+
 | Field | Value |
 |---|---|
 | `catalyst.define` | Your chart gains from this energy, though you use it rarely. What you put out is sharp, and you save your finest work for a moment with an audience. |
@@ -156,6 +164,8 @@ Note: Thirteen lines a cell: one define line, and three ledger rows of a word an
 | `friction.ledger[2].angles.cost_others` | When you meet someone, you grade them before you greet them. The fast read feels more honest than the slow one, and you give people the grade instead of your attention. You rarely let anyone change the first grade you gave them. |
 
 ### The Horizon · 金_偏财
+
+Edit in [`ELEMENT_GOD/金_偏财.md`](../../by_axis/md/ELEMENT_GOD/%E9%87%91_%E5%81%8F%E8%B4%A2.md).
 
 | Field | Value |
 |---|---|
@@ -188,6 +198,8 @@ Note: Thirteen lines a cell: one define line, and three ledger rows of a word an
 
 ### The Steward · 金_正财
 
+Edit in [`ELEMENT_GOD/金_正财.md`](../../by_axis/md/ELEMENT_GOD/%E9%87%91_%E6%AD%A3%E8%B4%A2.md).
+
 | Field | Value |
 |---|---|
 | `catalyst.define` | As a catalyst, the edge runs thin and you take on little. Each piece you pick up is carried to its end. |
@@ -218,6 +230,8 @@ Note: Thirteen lines a cell: one define line, and three ledger rows of a word an
 | `friction.ledger[2].angles.cost_others` | Where you avoid change, you avoid it for others too. The old plan is the one you trust, and you keep the people close to you inside it instead of letting them change it. You put off the new starts they wanted to make. |
 
 ### The General · 金_七杀
+
+Edit in [`ELEMENT_GOD/金_七杀.md`](../../by_axis/md/ELEMENT_GOD/%E9%87%91_%E4%B8%83%E6%9D%80.md).
 
 | Field | Value |
 |---|---|
@@ -250,6 +264,8 @@ Note: Thirteen lines a cell: one define line, and three ledger rows of a word an
 
 ### The Magistrate · 金_正官
 
+Edit in [`ELEMENT_GOD/金_正官.md`](../../by_axis/md/ELEMENT_GOD/%E9%87%91_%E6%AD%A3%E5%AE%98.md).
+
 | Field | Value |
 |---|---|
 | `catalyst.define` | As a catalyst, the line runs faint and you draw it yourself. You built your standing one rule after another. |
@@ -280,6 +296,8 @@ Note: Thirteen lines a cell: one define line, and three ledger rows of a word an
 | `friction.ledger[2].angles.cost_others` | Unsure of someone, you put the rule first. A rule treats everyone the same, and you apply it before the person's case. Each time the rule goes first, their side of it comes last. |
 
 ### The Alchemist · 金_偏印
+
+Edit in [`ELEMENT_GOD/金_偏印.md`](../../by_axis/md/ELEMENT_GOD/%E9%87%91_%E5%81%8F%E5%8D%B0.md).
 
 | Field | Value |
 |---|---|
@@ -312,6 +330,8 @@ Note: Thirteen lines a cell: one define line, and three ledger rows of a word an
 
 ### The Sage · 金_正印
 
+Edit in [`ELEMENT_GOD/金_正印.md`](../../by_axis/md/ELEMENT_GOD/%E9%87%91_%E6%AD%A3%E5%8D%B0.md).
+
 | Field | Value |
 |---|---|
 | `catalyst.define` | As a catalyst, shelter comes in small measure. You are drawn to the few places that feel safe and settle deep in them. |
@@ -342,6 +362,8 @@ Note: Thirteen lines a cell: one define line, and three ledger rows of a word an
 | `friction.ledger[2].angles.cost_others` | When others look to you for a call, you wait to be told too. You want the shelter of a wiser word first, and the people counting on you wait while you ask. They lose days to a decision you had already reached. |
 
 ### The Twin · 土_比肩
+
+Edit in [`ELEMENT_GOD/土_比肩.md`](../../by_axis/md/ELEMENT_GOD/%E5%9C%9F_%E6%AF%94%E8%82%A9.md).
 
 | Field | Value |
 |---|---|
@@ -374,6 +396,8 @@ Note: Thirteen lines a cell: one define line, and three ledger rows of a word an
 
 ### The Rival · 土_劫财
 
+Edit in [`ELEMENT_GOD/土_劫财.md`](../../by_axis/md/ELEMENT_GOD/%E5%9C%9F_%E5%8A%AB%E8%B4%A2.md).
+
 | Field | Value |
 |---|---|
 | `catalyst.define` | Running thin, your strength is slow to wake by itself. It comes alive in company, where a contest and your own people give it the push it lacks. |
@@ -404,6 +428,8 @@ Note: Thirteen lines a cell: one define line, and three ledger rows of a word an
 | `friction.ledger[2].angles.cost_others` | Paying for everyone feels like winning to you. You would rather cover the whole bill than split it, even out of savings meant for a trip with friends. Along with the money, you spend a plan you made together. |
 
 ### The Artisan · 土_食神
+
+Edit in [`ELEMENT_GOD/土_食神.md`](../../by_axis/md/ELEMENT_GOD/%E5%9C%9F_%E9%A3%9F%E7%A5%9E.md).
 
 | Field | Value |
 |---|---|
@@ -436,6 +462,8 @@ Note: Thirteen lines a cell: one define line, and three ledger rows of a word an
 
 ### The Virtuoso · 土_伤官
 
+Edit in [`ELEMENT_GOD/土_伤官.md`](../../by_axis/md/ELEMENT_GOD/%E5%9C%9F_%E4%BC%A4%E5%AE%98.md).
+
 | Field | Value |
 |---|---|
 | `catalyst.define` | This energy helps you, and it is slow to start. You hold your work back until it is ready, and then you deliver it whole and without softening. |
@@ -466,6 +494,8 @@ Note: Thirteen lines a cell: one define line, and three ledger rows of a word an
 | `friction.ledger[2].angles.cost_others` | You overdo it for people who asked for something modest. A plain job feels beneath what you can do, and you hand them a bigger thing later instead of the small thing now. You make them wait for more than they asked for. |
 
 ### The Horizon · 土_偏财
+
+Edit in [`ELEMENT_GOD/土_偏财.md`](../../by_axis/md/ELEMENT_GOD/%E5%9C%9F_%E5%81%8F%E8%B4%A2.md).
 
 | Field | Value |
 |---|---|
@@ -498,6 +528,8 @@ Note: Thirteen lines a cell: one define line, and three ledger rows of a word an
 
 ### The Steward · 土_正财
 
+Edit in [`ELEMENT_GOD/土_正财.md`](../../by_axis/md/ELEMENT_GOD/%E5%9C%9F_%E6%AD%A3%E8%B4%A2.md).
+
 | Field | Value |
 |---|---|
 | `catalyst.define` | As a catalyst, firm ground is scarce. You hold each piece of it close, and what you have wears well. |
@@ -528,6 +560,8 @@ Note: Thirteen lines a cell: one define line, and three ledger rows of a word an
 | `friction.ledger[2].angles.cost_others` | Spending on the people you love comes no easier than spending on yourself. Giving less feels safer than giving more, and you cut back on them as hard as on yourself. You take what you save out of their share. |
 
 ### The General · 土_七杀
+
+Edit in [`ELEMENT_GOD/土_七杀.md`](../../by_axis/md/ELEMENT_GOD/%E5%9C%9F_%E4%B8%83%E6%9D%80.md).
 
 | Field | Value |
 |---|---|
@@ -560,6 +594,8 @@ Note: Thirteen lines a cell: one define line, and three ledger rows of a word an
 
 ### The Magistrate · 土_正官
 
+Edit in [`ELEMENT_GOD/土_正官.md`](../../by_axis/md/ELEMENT_GOD/%E5%9C%9F_%E6%AD%A3%E5%AE%98.md).
+
 | Field | Value |
 |---|---|
 | `catalyst.define` | As a catalyst, the frame runs thin. The few lines you live by are ones you drew yourself. |
@@ -590,6 +626,8 @@ Note: Thirteen lines a cell: one define line, and three ledger rows of a word an
 | `friction.ledger[2].angles.cost_others` | Even for those who need you to, you change slowly. Changing for one person feels less fair to you than keeping things the same, and you keep that person waiting. You make them live the old way while you decide. |
 
 ### The Alchemist · 土_偏印
+
+Edit in [`ELEMENT_GOD/土_偏印.md`](../../by_axis/md/ELEMENT_GOD/%E5%9C%9F_%E5%81%8F%E5%8D%B0.md).
 
 | Field | Value |
 |---|---|
@@ -622,6 +660,8 @@ Note: Thirteen lines a cell: one define line, and three ledger rows of a word an
 
 ### The Sage · 土_正印
 
+Edit in [`ELEMENT_GOD/土_正印.md`](../../by_axis/md/ELEMENT_GOD/%E5%9C%9F_%E6%AD%A3%E5%8D%B0.md).
+
 | Field | Value |
 |---|---|
 | `catalyst.define` | As a catalyst, steadiness is in short supply. You lean toward the people and places that feel solid, and you settle where they are. |
@@ -652,6 +692,8 @@ Note: Thirteen lines a cell: one define line, and three ledger rows of a word an
 | `friction.ledger[2].angles.cost_others` | Your first reply to someone's new idea is what worked last time. A tested answer feels kinder to you than an untried one, and you give it before you hear them out. You send them off with your answer in place of theirs. |
 
 ### The Twin · 木_比肩
+
+Edit in [`ELEMENT_GOD/木_比肩.md`](../../by_axis/md/ELEMENT_GOD/%E6%9C%A8_%E6%AF%94%E8%82%A9.md).
 
 | Field | Value |
 |---|---|
@@ -684,6 +726,8 @@ Note: Thirteen lines a cell: one define line, and three ledger rows of a word an
 
 ### The Rival · 木_劫财
 
+Edit in [`ELEMENT_GOD/木_劫财.md`](../../by_axis/md/ELEMENT_GOD/%E6%9C%A8_%E5%8A%AB%E8%B4%A2.md).
+
 | Field | Value |
 |---|---|
 | `catalyst.define` | Running thin, your reserve is shallow and spent in quick bursts. The people around you are where the rest of your reach comes from. |
@@ -714,6 +758,8 @@ Note: Thirteen lines a cell: one define line, and three ledger rows of a word an
 | `friction.ledger[2].angles.cost_others` | Before asking, you spend what was pooled and settle up later. Keeping things moving counts for more than a fair split, and that puts their savings behind your speed. Each time you spend the shared money, you spend their say in it too. |
 
 ### The Artisan · 木_食神
+
+Edit in [`ELEMENT_GOD/木_食神.md`](../../by_axis/md/ELEMENT_GOD/%E6%9C%A8_%E9%A3%9F%E7%A5%9E.md).
 
 | Field | Value |
 |---|---|
@@ -746,6 +792,8 @@ Note: Thirteen lines a cell: one define line, and three ledger rows of a word an
 
 ### The Virtuoso · 木_伤官
 
+Edit in [`ELEMENT_GOD/木_伤官.md`](../../by_axis/md/ELEMENT_GOD/%E6%9C%A8_%E4%BC%A4%E5%AE%98.md).
+
 | Field | Value |
 |---|---|
 | `catalyst.define` | As a catalyst, the growth comes in bursts. A bold idea breaks through hard, and then the ground lies quiet for a while. |
@@ -776,6 +824,8 @@ Note: Thirteen lines a cell: one define line, and three ledger rows of a word an
 | `friction.ledger[2].angles.cost_others` | You go too far with people who have to live with it. Because a half-done thing bothers you more than a worn-out person, you push the shared plan past where they meant to stop. You spend their rest along with yours on the extra step. |
 
 ### The Horizon · 木_偏财
+
+Edit in [`ELEMENT_GOD/木_偏财.md`](../../by_axis/md/ELEMENT_GOD/%E6%9C%A8_%E5%81%8F%E8%B4%A2.md).
 
 | Field | Value |
 |---|---|
@@ -808,6 +858,8 @@ Note: Thirteen lines a cell: one define line, and three ledger rows of a word an
 
 ### The Steward · 木_正财
 
+Edit in [`ELEMENT_GOD/木_正财.md`](../../by_axis/md/ELEMENT_GOD/%E6%9C%A8_%E6%AD%A3%E8%B4%A2.md).
+
 | Field | Value |
 |---|---|
 | `catalyst.define` | As a catalyst, little takes root at first. What does take hold grows slowly under your care and lasts. |
@@ -838,6 +890,8 @@ Note: Thirteen lines a cell: one define line, and three ledger rows of a word an
 | `friction.ledger[2].angles.cost_others` | You make the people who love you prove it first. Trusting early feels like handing someone the means to hurt you, and proof has to come before closeness. You leave them all the work of getting near you. |
 
 ### The General · 木_七杀
+
+Edit in [`ELEMENT_GOD/木_七杀.md`](../../by_axis/md/ELEMENT_GOD/%E6%9C%A8_%E4%B8%83%E6%9D%80.md).
 
 | Field | Value |
 |---|---|
@@ -870,6 +924,8 @@ Note: Thirteen lines a cell: one define line, and three ledger rows of a word an
 
 ### The Magistrate · 木_正官
 
+Edit in [`ELEMENT_GOD/木_正官.md`](../../by_axis/md/ELEMENT_GOD/%E6%9C%A8_%E6%AD%A3%E5%AE%98.md).
+
 | Field | Value |
 |---|---|
 | `catalyst.define` | As a catalyst, the order around you runs thin and you supply it from inside. Your own promises and rules become the structure you lean on. |
@@ -900,6 +956,8 @@ Note: Thirteen lines a cell: one define line, and three ledger rows of a word an
 | `friction.ledger[2].angles.cost_others` | In how you treat people, rank comes first. Because a clear order feels safer than standing as equals, you give the one in charge your best rather than the one beside you. You send the credit for shared work upward, past your peers. |
 
 ### The Alchemist · 木_偏印
+
+Edit in [`ELEMENT_GOD/木_偏印.md`](../../by_axis/md/ELEMENT_GOD/%E6%9C%A8_%E5%81%8F%E5%8D%B0.md).
 
 | Field | Value |
 |---|---|
@@ -932,6 +990,8 @@ Note: Thirteen lines a cell: one define line, and three ledger rows of a word an
 
 ### The Sage · 木_正印
 
+Edit in [`ELEMENT_GOD/木_正印.md`](../../by_axis/md/ELEMENT_GOD/%E6%9C%A8_%E6%AD%A3%E5%8D%B0.md).
+
 | Field | Value |
 |---|---|
 | `catalyst.define` | As a catalyst, little soaks in and shelter seldom comes your way. The safe place you look for is the one you end up making for others. |
@@ -962,6 +1022,8 @@ Note: Thirteen lines a cell: one define line, and three ledger rows of a word an
 | `friction.ledger[2].angles.cost_others` | When those close to you want to move, you stay put and stall. Keeping things as they are feels steadier to you than change, and you hold everyone in place. You slow the move they wanted to the pace that suits you. |
 
 ### The Twin · 水_比肩
+
+Edit in [`ELEMENT_GOD/水_比肩.md`](../../by_axis/md/ELEMENT_GOD/%E6%B0%B4_%E6%AF%94%E8%82%A9.md).
 
 | Field | Value |
 |---|---|
@@ -994,6 +1056,8 @@ Note: Thirteen lines a cell: one define line, and three ledger rows of a word an
 
 ### The Rival · 水_劫财
 
+Edit in [`ELEMENT_GOD/水_劫财.md`](../../by_axis/md/ELEMENT_GOD/%E6%B0%B4_%E5%8A%AB%E8%B4%A2.md).
+
 | Field | Value |
 |---|---|
 | `catalyst.define` | Running thin, the well is shallow. Other people's energy fills it faster than rest does. |
@@ -1024,6 +1088,8 @@ Note: Thirteen lines a cell: one define line, and three ledger rows of a word an
 | `friction.ledger[2].angles.cost_others` | Whenever enough is not enough, you keep your partners running past their finish. You push for the next round before asking, and they put in more than they meant. You use up the break they had planned to take at the end. |
 
 ### The Artisan · 水_食神
+
+Edit in [`ELEMENT_GOD/水_食神.md`](../../by_axis/md/ELEMENT_GOD/%E6%B0%B4_%E9%A3%9F%E7%A5%9E.md).
 
 | Field | Value |
 |---|---|
@@ -1056,6 +1122,8 @@ Note: Thirteen lines a cell: one define line, and three ledger rows of a word an
 
 ### The Virtuoso · 水_伤官
 
+Edit in [`ELEMENT_GOD/水_伤官.md`](../../by_axis/md/ELEMENT_GOD/%E6%B0%B4_%E4%BC%A4%E5%AE%98.md).
+
 | Field | Value |
 |---|---|
 | `catalyst.define` | This energy supports your chart, and it makes you sparing. You say little, and the little you say is sharp. A few of your words cut where many would not. |
@@ -1086,6 +1154,8 @@ Note: Thirteen lines a cell: one define line, and three ledger rows of a word an
 | `friction.ledger[2].angles.cost_others` | With whoever is in charge, you pick fights as your own kind of honesty. Because you fight in public rather than in private, you cost them their footing in front of others. You leave them no quiet way to answer you. |
 
 ### The Horizon · 水_偏财
+
+Edit in [`ELEMENT_GOD/水_偏财.md`](../../by_axis/md/ELEMENT_GOD/%E6%B0%B4_%E5%81%8F%E8%B4%A2.md).
 
 | Field | Value |
 |---|---|
@@ -1118,6 +1188,8 @@ Note: Thirteen lines a cell: one define line, and three ledger rows of a word an
 
 ### The Steward · 水_正财
 
+Edit in [`ELEMENT_GOD/水_正财.md`](../../by_axis/md/ELEMENT_GOD/%E6%B0%B4_%E6%AD%A3%E8%B4%A2.md).
+
 | Field | Value |
 |---|---|
 | `catalyst.define` | As a catalyst, the current runs thin and every drop has to count. What you build grows slowly and stays built. |
@@ -1148,6 +1220,8 @@ Note: Thirteen lines a cell: one define line, and three ledger rows of a word an
 | `friction.ledger[2].angles.cost_others` | No matter how close the person asking, you wait to be sure. You put being certain ahead of being there, and you leave them holding the question. By the time you stop waiting, you have already taken the time they needed to plan. |
 
 ### The General · 水_七杀
+
+Edit in [`ELEMENT_GOD/水_七杀.md`](../../by_axis/md/ELEMENT_GOD/%E6%B0%B4_%E4%B8%83%E6%9D%80.md).
 
 | Field | Value |
 |---|---|
@@ -1180,6 +1254,8 @@ Note: Thirteen lines a cell: one define line, and three ledger rows of a word an
 
 ### The Magistrate · 水_正官
 
+Edit in [`ELEMENT_GOD/水_正官.md`](../../by_axis/md/ELEMENT_GOD/%E6%B0%B4_%E6%AD%A3%E5%AE%98.md).
+
 | Field | Value |
 |---|---|
 | `catalyst.define` | As a catalyst, the pull stays faint. You rise by small, steady steps. |
@@ -1210,6 +1286,8 @@ Note: Thirteen lines a cell: one define line, and three ledger rows of a word an
 | `friction.ledger[2].angles.cost_others` | You bite your tongue hardest around the people who need your answer. You smooth things over instead of saying what you see, and you bite down while a bad plan passes. Biting your tongue costs them the one no they needed from you. |
 
 ### The Alchemist · 水_偏印
+
+Edit in [`ELEMENT_GOD/水_偏印.md`](../../by_axis/md/ELEMENT_GOD/%E6%B0%B4_%E5%81%8F%E5%8D%B0.md).
 
 | Field | Value |
 |---|---|
@@ -1242,6 +1320,8 @@ Note: Thirteen lines a cell: one define line, and three ledger rows of a word an
 
 ### The Sage · 水_正印
 
+Edit in [`ELEMENT_GOD/水_正印.md`](../../by_axis/md/ELEMENT_GOD/%E6%B0%B4_%E6%AD%A3%E5%8D%B0.md).
+
 | Field | Value |
 |---|---|
 | `catalyst.define` | As a catalyst, the intake runs short. What comes in reaches you through safe places and steady people, and it settles slowly and stays. |
@@ -1272,6 +1352,8 @@ Note: Thirteen lines a cell: one define line, and three ledger rows of a word an
 | `friction.ledger[2].angles.cost_others` | Whenever someone you love is about to struggle, you over-protect and step in first. Sparing them the hard part feels like love, and you choose their comfort rather than their growth. You take from them the one lesson that would have stuck. |
 
 ### The Twin · 火_比肩
+
+Edit in [`ELEMENT_GOD/火_比肩.md`](../../by_axis/md/ELEMENT_GOD/%E7%81%AB_%E6%AF%94%E8%82%A9.md).
 
 | Field | Value |
 |---|---|
@@ -1304,6 +1386,8 @@ Note: Thirteen lines a cell: one define line, and three ledger rows of a word an
 
 ### The Rival · 火_劫财
 
+Edit in [`ELEMENT_GOD/火_劫财.md`](../../by_axis/md/ELEMENT_GOD/%E7%81%AB_%E5%8A%AB%E8%B4%A2.md).
+
 | Field | Value |
 |---|---|
 | `catalyst.define` | Running thin, the reserve is small and needs a contest to light it. Your heat comes most easily from someone else's. |
@@ -1334,6 +1418,8 @@ Note: Thirteen lines a cell: one define line, and three ledger rows of a word an
 | `friction.ledger[2].angles.cost_others` | Even with friends, you stay switched on and hand them a race instead of yourself. Being ahead counts more with you than being beside someone, so you set the pace even on a walk. You keep from them a friend with nothing to prove. |
 
 ### The Artisan · 火_食神
+
+Edit in [`ELEMENT_GOD/火_食神.md`](../../by_axis/md/ELEMENT_GOD/%E7%81%AB_%E9%A3%9F%E7%A5%9E.md).
 
 | Field | Value |
 |---|---|
@@ -1366,6 +1452,8 @@ Note: Thirteen lines a cell: one define line, and three ledger rows of a word an
 
 ### The Virtuoso · 火_伤官
 
+Edit in [`ELEMENT_GOD/火_伤官.md`](../../by_axis/md/ELEMENT_GOD/%E7%81%AB_%E4%BC%A4%E5%AE%98.md).
+
 | Field | Value |
 |---|---|
 | `catalyst.define` | As a catalyst, the light burns low and comes in short bright flashes. Each one catches when the moment calls for it. |
@@ -1396,6 +1484,8 @@ Note: Thirteen lines a cell: one define line, and three ledger rows of a word an
 | `friction.ledger[2].angles.cost_others` | For people who asked for little, you overdo it anyway. A plain yes seems too small to you, so you hand them the full production instead of what they named. You load them with more than they wanted, plus the work of thanking you. |
 
 ### The Horizon · 火_偏财
+
+Edit in [`ELEMENT_GOD/火_偏财.md`](../../by_axis/md/ELEMENT_GOD/%E7%81%AB_%E5%81%8F%E8%B4%A2.md).
 
 | Field | Value |
 |---|---|
@@ -1428,6 +1518,8 @@ Note: Thirteen lines a cell: one define line, and three ledger rows of a word an
 
 ### The Steward · 火_正财
 
+Edit in [`ELEMENT_GOD/火_正财.md`](../../by_axis/md/ELEMENT_GOD/%E7%81%AB_%E6%AD%A3%E8%B4%A2.md).
+
 | Field | Value |
 |---|---|
 | `catalyst.define` | As a catalyst, what little warmth there is gets guarded close. It reaches a few and stays with them. |
@@ -1458,6 +1550,8 @@ Note: Thirteen lines a cell: one define line, and three ledger rows of a word an
 | `friction.ledger[2].angles.cost_others` | You hold back hardest where you love most. You keep a reserve rather than give it all, and the person closest to you gets the careful share only. You feel more warmth than they ever get to see. |
 
 ### The General · 火_七杀
+
+Edit in [`ELEMENT_GOD/火_七杀.md`](../../by_axis/md/ELEMENT_GOD/%E7%81%AB_%E4%B8%83%E6%9D%80.md).
 
 | Field | Value |
 |---|---|
@@ -1490,6 +1584,8 @@ Note: Thirteen lines a cell: one define line, and three ledger rows of a word an
 
 ### The Magistrate · 火_正官
 
+Edit in [`ELEMENT_GOD/火_正官.md`](../../by_axis/md/ELEMENT_GOD/%E7%81%AB_%E6%AD%A3%E5%AE%98.md).
+
 | Field | Value |
 |---|---|
 | `catalyst.define` | As a catalyst, few of those demands reach you. You look for a standard worth meeting, and rank comes slowly through proof. |
@@ -1521,6 +1617,8 @@ Note: Thirteen lines a cell: one define line, and three ledger rows of a word an
 
 ### The Alchemist · 火_偏印
 
+Edit in [`ELEMENT_GOD/火_偏印.md`](../../by_axis/md/ELEMENT_GOD/%E7%81%AB_%E5%81%8F%E5%8D%B0.md).
+
 | Field | Value |
 |---|---|
 | `catalyst.define` | As a catalyst, little teaching reaches you. You feed on what you find by yourself, and insight arrives in flashes with nobody there to share it. |
@@ -1551,6 +1649,8 @@ Note: Thirteen lines a cell: one define line, and three ledger rows of a word an
 | `friction.ledger[2].angles.cost_others` | Most troubles you hold in until you have handled them. Since a struggle feels safer unspoken, you give your family the outcome rather than the story. Each time you do, you take from them the chance to stand beside you through it. |
 
 ### The Sage · 火_正印
+
+Edit in [`ELEMENT_GOD/火_正印.md`](../../by_axis/md/ELEMENT_GOD/%E7%81%AB_%E6%AD%A3%E5%8D%B0.md).
 
 | Field | Value |
 |---|---|

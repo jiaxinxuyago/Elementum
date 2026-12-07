@@ -1,6 +1,6 @@
 # 正官在年支 — The Magistrate inside the Year Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/zhengguan_year_branch.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,22 +13,23 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The Magistrate inside the Year Gate |
 | `term_zh` | 正官在年支 |
 | `gate` | Year Gate |
 | `slot_zh` | 年支 |
 | `slot_kind` | branch |
-| `domains` | Family · Growth |
+| `domains[0]` | Family |
+| `domains[1]` | Growth |
 | `defline` | The Magistrate lives inside your Year Gate. Underneath your early years was a quiet order you absorbed as a child. |
 | `reading` | Rules in your first home were felt more than spoken, and you took them in before you could name them. Order meant safety to you when you were small, which is why you formed a firm sense of right early. The same conscience keeps a close record of your mistakes, and guilt reaches you faster than it reaches most people. |
 | `teaser` | You breathed in discipline in your early home, and it gave you a straight spine. You keep to a rule even when nobody is checking. |
 | `domain_readings.Family` | Your family ran on expectations that each of you kept, and you learned early to show care by doing your part. Whether you hold that order out of love or out of fear decides how it ages in you. |
 | `domain_readings.Growth` | You grow within clear frameworks, finishing your courses and earning each step while raising the standards you took in young. You climb the way a vine climbs a trellis. You give each programme everything it asks for and leave any that gives nothing back. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | Your parents set the standards you grew up with, and their approval still checks your work quietly. What stays with you is a conscience that speaks in their accent. Even now you hear it first when you are about to cut a corner. |
 | `turn_catalyst` | You have discipline to spare and no chosen framework, so it sits idle. Enrol in one worthy programme this year, because your discipline wants a ladder. |
 | `turn_friction` | If you audit yourself all day, you keep filing reports on your own conduct until you are worn out. Approve of yourself once a day, without asking for evidence. |
@@ -41,7 +42,7 @@
 | `domain_climb.Growth.recognition` | You grow by finishing what you start, the course completed and the level passed and the standard met. Order is where you first felt secure, which is why you do well wherever the steps are clear and lose heart when they are not. You climb steadily, further in the end than people who started faster. |
 | `domain_climb.Growth.lived` | Through your first school years you made steady progress, each year finished strongly and responsibilities taken on early. By fifteen you held a role that the adults in charge had trusted you with, measuring your growth by the stages behind you. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

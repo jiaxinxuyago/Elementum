@@ -1,6 +1,6 @@
 # 庚 — The Blade  ·  STEM archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/STEM/geng.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED / LIVE corpus ×10 (per-field status in REA_16 §2c). dm_claims and dm_mechanism remain candidates until their construct is ruled.
 
@@ -13,16 +13,19 @@
 | **status** | manifesto + inscription: axis LOCKED STEM ×10 (identity-seal, owner 2026-08-03) — invariant under band/pattern; band nuance = yourNature_desc (R4) · gifts/shadows: DOOR-TAGGED ×7 (owner 2026-09-15, REA_02 §5h; the ten-stem remap, audited) · gifts/shadows/door_note HIBERNATING in __ore.retired_2026-10-17_diagnosis (owner 2026-10-17, P4 v4 diagnosis) |
 | **sources** | Elementum_App/src/content/archetypeSource.js · src/content/reading/readingContent.js (DM_READING) · buildIdentity |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `archetype_name` | The Blade |
 | `manifesto` | Honest, exact, decisive · You are the Metal that cuts things clean. |
 | `inscription` | You say what others soften, then quietly pay for being the one who did. |
-| `stem_keywords` | Direct · Decisive · Sharp |
+| `stem_keywords[0]` | Direct |
+| `stem_keywords[1]` | Decisive |
+| `stem_keywords[2]` | Sharp |
 | `pinyin_display` | GĒNG · YANG METAL |
-| `dm_claims` | Being vague feels worse to you than being wrong. · People come to you when they need the unsoftened truth. |
+| `dm_claims[0]` | Being vague feels worse to you than being wrong. |
+| `dm_claims[1]` | People come to you when they need the unsoftened truth. |
 | `dm_mechanism` | Yang Metal tempered by spring wood, strength that grew against resistance, not in its absence. |
 | `gifts[0].phrase` | Never looks tired |
 | `gifts[0].dim` | running low |
@@ -115,19 +118,19 @@
 | `door_note.order` | Fire |
 | `yourNature_desc` | You put the truth ahead of your own comfort, and usually ahead of your own company. People keep the clarity you hand them and stay careful around the edge it came from. You carry the cost of that yourself, and you have not shown anyone what it comes to. |
 | `dm_overview` | The Blade is Yang Metal, the metal that has already been through fire. It arrives with autumn, the season that ends what summer started, and it does the harvest's honest arithmetic, deciding what was worth growing. Kept plain and kept sharp, it is drawn once, only for the true thing. Between wars it hangs on the wall and says nothing, which is its own kind of speech. |
-| `who` | *(unauthored)* |
-| `energy_faces` | *(unauthored)* |
+| `who` · read-only | (no words yet) |
+| `energy_faces` · read-only | (no words yet) |
 | `ladder.element_line` | Yang Metal, steel that has already been through the fire. |
 | `ladder.recognition` | You'd rather say the true thing than the easy one. |
 | `ladder.as_line` | As a Blade, you are that edge in a person. |
 | `ladder.behaviour` | You see the flaw in a plan before anyone asks. |
 | `ladder.contrast` | People see someone sharp and certain. Inside, you are checking every word for whether it is true. |
 | `ladder.self_nature` | Metal is your own element: the edge itself. |
-| `ladder.overrides.in_you.Order.thin` | You have almost none. Without someone real to answer to, you sharpen alone and wait for a test worth meeting. |
-| `ladder.overrides.notice.Order.low` | you do your best work when someone whose judgement you respect sets the bar. |
-| `ladder.overrides.need_phrase.Order` | real stakes from outside, someone or something that tests the edge |
+| `ladder.overrides["in_you.Order.thin"]` | You have almost none. Without someone real to answer to, you sharpen alone and wait for a test worth meeting. |
+| `ladder.overrides["notice.Order.low"]` | you do your best work when someone whose judgement you respect sets the bar. |
+| `ladder.overrides["need_phrase.Order"]` | real stakes from outside, someone or something that tests the edge |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 *legacy corpus carried as mining material (fates pending rulings incl. §7 #4 / provisional R4)*
 

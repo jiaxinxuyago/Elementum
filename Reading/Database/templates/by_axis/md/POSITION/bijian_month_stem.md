@@ -1,6 +1,6 @@
 # 比肩在月干 — The Twin at the Month Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/bijian_month_stem.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,22 +13,23 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The Twin at the Month Gate |
 | `term_zh` | 比肩在月干 |
 | `gate` | Month Gate |
 | `slot_zh` | 月干 |
 | `slot_kind` | stem |
-| `domains` | Career · Social |
+| `domains[0]` | Career |
+| `domains[1]` | Social |
 | `defline` | The Twin stands at your Month Gate, in plain view. At work you are seen as the one who carries their own weight. |
 | `reading` | In study and at work people learn early that a job handed to you comes back done. Doing it yourself is what keeps you sure of your worth, and you put your name to a job from start to finish. The cost is that you carry more alone than you need to. You stay friends with the classmates and colleagues who let you see a task through. |
 | `teaser` | At work you want one task that is fully yours and no one checking it. You stay independent by taking the jobs that leave the method to you. |
 | `domain_readings.Career` | You work like a soloist playing in public, and you rise when people can see your skill. You thrive in roles where everyone’s part is clear. On a project run by committee you lose interest within weeks and start looking for the exit. |
 | `domain_readings.Social` | Outside work you keep a small circle you chose yourself. People trust you quickly and lean on you rarely, because you show so little need. You let two or three of them all the way in and keep the wider crowd at a friendly distance. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | Your people at work are the peers who feel like family, colleagues and classmates who mirror you and sharpen you. They expect from you the effort you expect from them, and while things stay level between you, they stay your allies. |
 | `turn_catalyst` | When you share every task, you stop trusting your own judgement at work. Make one decision this month without asking for a second opinion. |
 | `turn_friction` | At work you wall yourself in with self-reliance until delegating feels like defeat. Hand one job over to someone on purpose. |
@@ -43,7 +44,7 @@
 | `domain_climb.Social.lived` | Since your late teens your closest friends have been people at your own stage, classmates and colleagues who grew up beside you like siblings. You have learned among them to settle your own trouble first and to mention it once it is solved. |
 | `domain_climb.Social.lived_past` | Through your Rising Chapter your closest friends were people at your own stage, classmates and colleagues who grew up beside you like siblings. Among them you learned to settle your own trouble first and to mention it once it was solved. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

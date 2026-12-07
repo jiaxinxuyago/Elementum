@@ -1,8 +1,8 @@
 # `persona_name`  ·  by-variable comparison
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **A read-only view.** This page shows one variable across its archetypes. Each word is edited in the md twin of its archetype (the column "Edit in", or the line under each archetype), then synced with `node tools/sync-md-to-station.mjs` in `Elementum_App`. An edit made on this page is not synced, and the next run writes over it. How to: [templates/README.md](../../README.md).
 >
-> GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.
+> GENERATED comparative pivot of the by_axis station: registry fields only, with __ore and TEMPLATED left out. The words live in by_axis/json and are edited in the md twins of by_axis/md, then synced with node tools/sync-md-to-station.mjs.
 
 <!-- GENERATED:datamap:variable START -->
 ## In the data variable map
@@ -39,15 +39,15 @@ Fields that draw `GOD.persona_name`, each as `[UI Field] - [Var] - [AXIS] × [Co
 
 ## GOD (×10)
 
-| Archetype | Key | Value |
-|---|---|---|
-| **The Twin** | 比肩 | The Twin |
-| **The Rival** | 劫财 | The Rival |
-| **The Artisan** | 食神 | The Artisan |
-| **The Virtuoso** | 伤官 | The Virtuoso |
-| **The Horizon** | 偏财 | The Horizon |
-| **The Steward** | 正财 | The Steward |
-| **The General** | 七杀 | The General |
-| **The Magistrate** | 正官 | The Magistrate |
-| **The Alchemist** | 偏印 | The Alchemist |
-| **The Sage** | 正印 | The Sage |
+| Archetype | Key | Value | Edit in |
+|---|---|---|---|
+| **The Twin** | 比肩 | The Twin | [`GOD/bijian.md`](../../by_axis/md/GOD/bijian.md) |
+| **The Rival** | 劫财 | The Rival | [`GOD/jiecai.md`](../../by_axis/md/GOD/jiecai.md) |
+| **The Artisan** | 食神 | The Artisan | [`GOD/shishen.md`](../../by_axis/md/GOD/shishen.md) |
+| **The Virtuoso** | 伤官 | The Virtuoso | [`GOD/shangguan.md`](../../by_axis/md/GOD/shangguan.md) |
+| **The Horizon** | 偏财 | The Horizon | [`GOD/piancai.md`](../../by_axis/md/GOD/piancai.md) |
+| **The Steward** | 正财 | The Steward | [`GOD/zhengcai.md`](../../by_axis/md/GOD/zhengcai.md) |
+| **The General** | 七杀 | The General | [`GOD/qisha.md`](../../by_axis/md/GOD/qisha.md) |
+| **The Magistrate** | 正官 | The Magistrate | [`GOD/zhengguan.md`](../../by_axis/md/GOD/zhengguan.md) |
+| **The Alchemist** | 偏印 | The Alchemist | [`GOD/pianyin.md`](../../by_axis/md/GOD/pianyin.md) |
+| **The Sage** | 正印 | The Sage | [`GOD/zhengyin.md`](../../by_axis/md/GOD/zhengyin.md) |

@@ -1,6 +1,6 @@
 # 伤官在时支 — The Virtuoso inside the Hour Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/shangguan_hour_branch.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,22 +13,23 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The Virtuoso inside the Hour Gate |
 | `term_zh` | 伤官在时支 |
 | `gate` | Hour Gate |
 | `slot_zh` | 时支 |
 | `slot_kind` | branch |
-| `domains` | Family · Mind |
+| `domains[0]` | Family |
+| `domains[1]` | Mind |
 | `defline` | The Virtuoso lives inside your Hour Gate. Your later life stays full of ideas, opinions and people who argue back. |
 | `reading` | In your Late Chapter you keep saying what you think and look for younger people who will take you on. Being heard is how you feel alive, and the ones who stand up to you become your favourites. You give them your sharpest wit and your newest plans. The cost is that only the few who also get your warmth stay close to you. |
 | `teaser` | In your later years you keep making, correcting and dazzling, and your voice does not retire. Staying in the conversation is what keeps you sharp. |
 | `domain_readings.Family` | You keep your family loud with ideas, and debate is the house language around your table. Your affection arrives as banter, and the people after you come back for the conversation. A family that thinks together stays entertained together, and you keep it thinking. |
 | `domain_readings.Mind` | Your mind stays quick because you keep finding something to question, including ideas you held for years. You think out loud and in company. You keep a project and an argument on the go, and in an idle month your mind makes trouble instead of resting. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | The people you train and the children in your family learn to argue like you and then turn it on you, which was the point. You take real pleasure in losing an argument to them. Each loss is the diploma you were handing out all along. |
 | `turn_catalyst` | If you go quiet too early, your opinions stay sharp and nobody hears them. Start the argument you have been saving, since speaking up suits you at every age. |
 | `turn_friction` | You put correcting before connecting and edit your family more than you embrace them. Give the hug first and save your revisions for later. |
@@ -43,7 +44,7 @@
 | `domain_climb.Mind.lived` | In your Late Chapter you have taken up a new cause each time an old one ran out. You have argued your way through every one of them, and the habit has left you quicker than most people your age. |
 | `domain_climb.Mind.ahead` | Through your Late Chapter you let your thinking turn bolder and question the ideas you once took on trust. You stay with an idea that grips you until you have argued it out with someone. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

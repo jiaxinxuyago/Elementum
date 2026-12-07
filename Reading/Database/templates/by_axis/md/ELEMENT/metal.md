@@ -1,6 +1,6 @@
 # 金  ·  ELEMENT archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/ELEMENT/metal.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > Interim candidates, unrendered. Kept as ore until the axis is ruled or retired.
 
@@ -12,9 +12,9 @@
 | **status** | interim copy — target grain is ELEMENT_GOD per the K2 pass |
 | **sources** | src/content/reading/surfaceContent.js (ENERGY_TILE — interim, 庚-voiced) · src/components/journey/journeyData.js (MEAN) |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `energy_tile_hook` | Your core — precision before intention. |
 | `energy_tile_tag` | Refinement · the edge |

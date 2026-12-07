@@ -1,6 +1,6 @@
 # 劫财在时干 — The Rival at the Hour Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/jiecai_hour_stem.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,22 +13,23 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The Rival at the Hour Gate |
 | `term_zh` | 劫财在时干 |
 | `gate` | Hour Gate |
 | `slot_zh` | 时干 |
 | `slot_kind` | stem |
-| `domains` | Wealth · Growth |
+| `domains[0]` | Wealth |
+| `domains[1]` | Growth |
 | `defline` | The Rival stands at your Hour Gate, in plain view. In later life people see your nerve and ask you to back them. |
 | `reading` | Through your Late Chapter you keep taking risks in public after most people your age have stopped. Being in the contest keeps you feeling alive, and you learn from the young people you back as much as they learn from you. You say yes to them more than you planned. You lose part of what you give, because you agree before you know what the money is for. |
 | `teaser` | In later life you treat the young people around you as your favourite rivals, and they copy your daring before your caution. |
 | `domain_readings.Wealth` | You back bold people with your money, match what your friends put in and share out what you win. Your giving brings you real joy, and it also draws people who only come for it. You learn to tell the two apart by who stays when the money stops. |
 | `domain_readings.Growth` | You grow by putting your judgement to work on other people's bets, which sharpens it faster than your own risks did. You pick the people you coach the way you pick a risk, carefully at first and then completely. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | The people who seek you out are bold, from relatives with big plans to the newcomers you mentor. They bring their plans to you before anyone else and want your backing and your honest view in equal measure. You teach them the bookkeeping alongside the daring, and that part stays with them. |
 | `turn_catalyst` | You keep your nerve and stop backing anyone with it. Put a small stake behind one friend’s plan this month, a sum you could lose without minding. |
 | `turn_friction` | Your yes outruns your budget, and you answer every request with money. Set a sum for this month and let that number answer the next one. |
@@ -43,7 +44,7 @@
 | `domain_climb.Growth.lived` | In your Late Chapter you have raced people half your age at whatever they tried, and learned their skills along the way. You have won more of those races than anyone expected, and lost the rest with good grace. |
 | `domain_climb.Growth.ahead` | Once your Late Chapter opens, you pick younger rivals and grow by keeping up with them. You share what you know freely, because a race you win too easily teaches you nothing. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

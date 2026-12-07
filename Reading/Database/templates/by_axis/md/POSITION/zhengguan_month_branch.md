@@ -1,6 +1,6 @@
 # 正官在月支 — The Magistrate inside the Month Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/zhengguan_month_branch.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,23 +13,25 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The Magistrate inside the Month Gate |
 | `term_zh` | 正官在月支 |
 | `gate` | Month Gate |
 | `slot_zh` | 月支 |
 | `slot_kind` | branch |
-| `domains` | Career · Growth · Social |
+| `domains[0]` | Career |
+| `domains[1]` | Growth |
+| `domains[2]` | Social |
 | `defline` | The Magistrate holds your strongest seat, inside your Month Gate. Your working years are built on duty done properly. |
 | `reading` | You feel most yourself with a clear role and a job done right, looking for that in every place you join. Steady reliability earns trust, and your responsibilities grow year by year while each new role teaches you what the last one could not. Among friends you end up making the plans and keeping the dates, and you find it hard to simply turn up and let someone else hold the details. |
 | `teaser` | You take on responsibility early, at work and in your studies, carrying it well. You keep each title you earn by doing the next task properly. |
 | `domain_readings.Career` | You build your working life inside institutions, and you grow there the way interest compounds in a bank. The price is your flexibility, which comes back only when you renegotiate your role and look again at the frame you work in. |
 | `domain_readings.Growth` | You grow inside frameworks and outgrow them on schedule. Each one teaches you, then hems you in, then hands you on to the next. When a promotion or a new course takes you beyond one, you are still showing it loyalty, and you owe it no guilt for the climb. |
 | `domain_readings.Social` | When you join a team or a committee, it settles down and starts to work, because people organise themselves around your steadiness. Your influence looks like plain reliability, and few people see how much it is worth. As the one who keeps things standing, you quietly decide what stands. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | At work you stand inside a scaffolding of people, with juniors who trust you and seniors who rely on you. Many of your friendships start among these colleagues. The ones you invite beyond the office grow over the years into something like brothers and sisters. |
 | `turn_catalyst` | You keep clear of institutions and leave your ability unused. Join one worth a decade of your work this year, because your drive needs a building. |
 | `turn_friction` | When your workplace becomes who you are, you let the badge outrank the person wearing it. Spend one weekend a month somewhere no one knows your title. |
@@ -48,7 +50,7 @@
 | `domain_climb.Social.lived` | Your friendships have grown out of work and shared duties since your late teens, among the colleagues you trusted and the seniors who trusted you. Friends with no shared task drifted away, and you have stayed in touch with the ones bound to you by duty. |
 | `domain_climb.Social.lived_past` | You found your friends from sixteen to your mid-thirties through work and shared duties, among the colleagues you trusted and the seniors who trusted you. You kept the ones bound to you by duty for years after the job ended, while friends with no shared task drifted away. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

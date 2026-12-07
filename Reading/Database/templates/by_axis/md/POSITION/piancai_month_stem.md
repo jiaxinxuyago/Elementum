@@ -1,6 +1,6 @@
 # 偏财在月干 — The Horizon at the Month Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/piancai_month_stem.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,23 +13,25 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The Horizon at the Month Gate |
 | `term_zh` | 偏财在月干 |
 | `gate` | Month Gate |
 | `slot_zh` | 月干 |
 | `slot_kind` | stem |
-| `domains` | Career · Wealth · Social |
+| `domains[0]` | Career |
+| `domains[1]` | Wealth |
+| `domains[2]` | Social |
 | `defline` | The Horizon stands at your Month Gate, in plain view. At work you are known as the one who spots the opening first. |
 | `reading` | You want to be where things are moving, at the meeting or the party where the next lead turns up. Your chances arrive through conversation, and you spend your working and studying years meeting people and saying yes to most invitations. You let money go the same way it comes, through gifts and plans that drift. |
 | `teaser` | You find work and money through people, and your circle and your income grow together. |
 | `domain_readings.Career` | You earn what your instinct is worth in deals, scouting or sales, any kind of work where you chase a lead. A still, salaried job dulls you, so you keep at least one pursuit going on the side. |
 | `domain_readings.Wealth` | You control only one of your money flows, the money going out, because the windfalls arrive on their own timing. You celebrate each windfall first and look for somewhere boring to put it afterwards. Your instinct finds the money, and your discipline keeps enough to go after the next one. |
 | `domain_readings.Social` | You know someone in every corner, and introducing people is your signature move. Favours pass back and forth around you, and you keep track of who needs whom. You are the friend who connects people, so each gathering ends with you at its centre. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | Your working circle feels like family, and underneath it you carry a lesson from your father's side about providing. You keep the warm friendships and the useful ones in separate columns, since both are real and mixing them up costs you both. |
 | `turn_catalyst` | If your nose for openings goes unused, you notice chances and act on none of them. Follow one lead to its end this month, because your instinct sharpens with use. |
 | `turn_friction` | You work every angle until you put a price on friendships and scan each party for prospects. Go to one gathering where you have no advantage to gain. |
@@ -48,7 +50,7 @@
 | `domain_climb.Social.lived` | Many of your friendships since your late teens have begun far from home, over a deal or a trip or a shared plan. You have kept a friend in each of the worlds you passed through, and a few of them have become close for life. |
 | `domain_climb.Social.lived_past` | From sixteen to your mid-thirties many of your friendships began far from home, over a deal or a trip or a shared plan. You kept a friend in each of the worlds you passed through, and a few of them became close for life. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

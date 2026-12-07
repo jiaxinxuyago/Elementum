@@ -1,6 +1,6 @@
 # 丙_concentrated  ·  STEM_BAND archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/STEM_BAND/bing_concentrated.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×30 (owner 2026-08-14); 辛 concentrated and 乙 open re-cut under D7 (2026-09-20), 壬 concentrated O5 (2026-09-21).
 
@@ -12,13 +12,13 @@
 | **status** | yourNature v2 (BRIDGE structure: myth received → band portrait → person landing; 50–75w) + self_card core-element band mirror — band grain only; resolver falls band → STEM baseline · self_card HIBERNATING in __ore.retired_2026-10-17_band_card (owner 2026-10-17) |
 | **sources** | Elementum_App/src/content/stemVariants.js (STEM_VARIANTS band keys) |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `yourNature_desc` | You are the sun the whole village plans its day around. There is more Fire in you than a day uses up, and the extra goes out as warmth to whoever is near, asked for or not. Because it keeps pouring, you are the one who lifts the mood, pulls in the person at the edge, and goes home empty. People bloom around you, and you end up the last person anyone checks on. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

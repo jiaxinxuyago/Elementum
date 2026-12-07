@@ -1,6 +1,6 @@
 # 食神在月干 — The Artisan at the Month Gate  ·  POSITION archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/POSITION/shishen_month_stem.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED corpus ×70 (owner 2026-08-19: template pianyin_month_branch approved, batch ×63 authored to it).
 
@@ -13,22 +13,23 @@
 | **status** | POSITION axis LOCKED ×70 (owner 2026-08-19): domains declared from the canonical taxonomy ×8; template pianyin_month_branch locked, batch authored to it |
 | **sources** | REA_02 §5e (position vocabulary) · engine pillar gods |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `term` | The Artisan at the Month Gate |
 | `term_zh` | 食神在月干 |
 | `gate` | Month Gate |
 | `slot_zh` | 月干 |
 | `slot_kind` | stem |
-| `domains` | Career · Social |
+| `domains[0]` | Career |
+| `domains[1]` | Social |
 | `defline` | The Artisan stands at your Month Gate, in plain view. At work and among friends you are known as the easy, gifted maker. |
 | `reading` | In your Rising Chapter much of what you produce looks effortless to the people around you, and most of it is simply work you enjoy. Enjoyment is what drives you, and a job you only endure stalls in your hands. You coast through a smooth year without noticing, and you feel the cost only when it ends. |
 | `teaser` | You follow your appetite more than your ambition, and you earn the most from the work you would gladly do for its own sake. |
 | `domain_readings.Career` | Your strongest roles grow out of side projects and favours you took on out of curiosity. You pick the jobs where you make something whole, a design or a lesson or an event people enjoy. Colleagues see the care in what you hand in. |
 | `domain_readings.Social` | Tension leaves a meeting when you walk in, and that ease is a real asset in your working life. Plans get made over the lunches you suggested. As the one who brings people together, you quietly end up with everyone’s number. |
-| `life_chapter` | *(unauthored)* |
+| `life_chapter` · read-only | (no words yet) |
 | `relations` | Colleagues and creative peers gather around you, collaborators drawn by your ease and classmates drawn by your generosity. If your parents read your easy pace as a lack of ambition, you answer them with finished work rather than argument. |
 | `turn_catalyst` | When you ration your enjoyment, your flow narrows and your output follows it down. Put one thing you love back into each week and your work recovers. |
 | `turn_friction` | You drift between pleasant projects and finish few, because the work comes too easily. Pick one project this month and see it through to the end. |
@@ -43,7 +44,7 @@
 | `domain_climb.Social.lived` | Since your late teens your closest friends at work have grown out of shared breaks and long evenings, the colleagues you ate with. You have kept many of them after the job ended and still see them over a meal more than anywhere else. |
 | `domain_climb.Social.lived_past` | Through your Rising Chapter your closest friends at work came out of shared breaks and long evenings, the colleagues you ate with. You kept many of them after the job ended and saw them over a meal more than anywhere else. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 | Field | Value |
 |---|---|

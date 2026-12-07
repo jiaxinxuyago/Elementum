@@ -1,6 +1,6 @@
 # 丙 — The Sun  ·  STEM archetype
 
-> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+> **You can edit the words of this file.** Only the Words column of the table "Reading words (editable)" is editable. Change a word there, then run `node tools/sync-md-to-station.mjs` in `Elementum_App`: it writes the word into `by_axis/json/STEM/bing.json`, keeps the old word under `__ore` and builds the content file again. Everything else here is written from that JSON and is read-only. How to: [templates/README.md](../../../README.md).
 >
 > LOCKED / LIVE corpus ×10 (per-field status in REA_16 §2c). dm_claims and dm_mechanism remain candidates until their construct is ruled.
 
@@ -13,16 +13,19 @@
 | **status** | manifesto + inscription: axis LOCKED STEM ×10 (identity-seal, owner 2026-08-03) — invariant under band/pattern; band nuance = yourNature_desc (R4) · gifts/shadows: DOOR-TAGGED ×7 (owner 2026-09-15, REA_02 §5h; the ten-stem remap, audited) · gifts/shadows/door_note HIBERNATING in __ore.retired_2026-10-17_diagnosis (owner 2026-10-17, P4 v4 diagnosis) |
 | **sources** | Elementum_App/src/content/archetypeSource.js · src/content/reading/readingContent.js (DM_READING) · buildIdentity |
 
-## Candidate variables
+## Reading words (editable)
 
-| Variable | Value |
+| Key | Words |
 |---|---|
 | `archetype_name` | The Sun |
 | `manifesto` | Warm, open, bright · You are the Fire that gives light before anyone asks. |
 | `inscription` | You warm whoever stands near you, and run on warmth nobody returns. |
-| `stem_keywords` | Warm · Radiant · Unreserved |
+| `stem_keywords[0]` | Warm |
+| `stem_keywords[1]` | Radiant |
+| `stem_keywords[2]` | Unreserved |
 | `pinyin_display` | BǏNG · YANG FIRE |
-| `dm_claims` | You give warmth before you are asked, and rarely count the cost. · People take their mood from you before you say a word. |
+| `dm_claims[0]` | You give warmth before you are asked, and rarely count the cost. |
+| `dm_claims[1]` | People take their mood from you before you say a word. |
 | `dm_mechanism` | Yang Fire that gives without dimming, radiance steadied by what it warms. |
 | `gifts[0].phrase` | Lifts the morning |
 | `gifts[0].dim` | energy |
@@ -115,8 +118,8 @@
 | `door_note.order` | Water |
 | `yourNature_desc` | You brighten the day of whoever is near you, and you don't do it on purpose. Your warmth runs from morning to night, and you are the fuel for it. People plan around it the way they plan around daylight, and you forget to ask what it costs you, just as they do. |
 | `dm_overview` | The Sun is Yang Fire, the fire that no one lit and no one owns. It keeps high summer and full noon, opening every market and warming every back without asking a single name. The sky itself is its lantern. Everything that grows turns toward it, and on the day it slips behind clouds, the whole village looks up and wonders. |
-| `who` | *(unauthored)* |
-| `energy_faces` | *(unauthored)* |
+| `who` · read-only | (no words yet) |
+| `energy_faces` · read-only | (no words yet) |
 | `ladder.element_line` | Yang Fire, the sun that gives light to everyone. |
 | `ladder.recognition` | You light up a gathering before you've said anything. |
 | `ladder.as_line` | As a Sun, you are that warmth in a person. |
@@ -124,7 +127,7 @@
 | `ladder.contrast` | People see someone with warmth to spare. Inside, you are rarely the one anyone checks on. |
 | `ladder.self_nature` | Fire is your own element: the sunlight itself. |
 
-## Ore (legacy corpus — mining material, fate pending rulings)
+## Ore (retired words, read-only)
 
 *legacy corpus carried as mining material (fates pending rulings incl. §7 #4 / provisional R4)*
 
