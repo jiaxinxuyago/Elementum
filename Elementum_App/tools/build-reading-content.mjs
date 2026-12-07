@@ -27,7 +27,7 @@
 //   alternate: the slot's form, split at an alternate of the variable ('-' where none). An item of a list is
 //   spelled in the form by its number (1.phrase). The map gives every slot a member and a cell of its own
 //   (B29). Should a slot ever lack one, the tool still keeps the unit (member '-', or the slot's name as its
-//   form) and names it on every run. Keys sorted at every level. Design: work/19/DESIGN.md, work/20/.
+//   form), names it, and ends with exit 1, in --check too, so the address stays clean. Keys sorted at every level. Design: work/19/DESIGN.md, work/20/.
 //
 //   node tools/build-reading-content.mjs           write the file
 //   node tools/build-reading-content.mjs --check   write nothing, exit 1 and name each unit that drifts
@@ -150,15 +150,19 @@ if (isMain) {
   }
   const { content, text, stats } = built;
   const say = `${content.counts.units} units of ${content.counts.variables} variables, ${(Buffer.byteLength(text) / 1e6).toFixed(2)} MB`;
-  // a unit the map gives no member, or no cell of its own: kept, and named on every run (B29 leaves none)
-  for (const [what, list] of [['with no member in the map', stats.no_member], ['addressed by its slot name (its cell is shared)', stats.by_slot_name]]) {
+  // a unit the map gives no member, or no cell of its own: the address is no longer clean. The unit is kept in the
+  // file, every such unit is named, and the run and --check end with exit 1 (B29: the address stays clean).
+  let unclean = 0;
+  for (const [what, list] of [['with no member in the map', stats.no_member], ['on a cell another unit shares (addressed by its slot name)', stats.by_slot_name]]) {
     if (!list.length) continue;
-    console.log(`! ${list.length} ${list.length === 1 ? 'unit' : 'units'} ${what}. Give the slot a member or a form of its own in the map (tools/datamap/templates.mjs):`);
-    for (const x of list.slice(0, 20)) console.log(`    ${x}`);
+    unclean += list.length;
+    console.log(`✗ ${list.length} ${list.length === 1 ? 'unit' : 'units'} ${what}. Give the slot a member or a form of its own in the map (tools/datamap/templates.mjs, axes.json aliases):`);
+    for (const x of list.slice(0, 40)) console.log(`    ${x}`);
+    if (list.length > 40) console.log(`    and ${list.length - 40} more`);
   }
   if (process.argv.includes('--check')) {
     const cur = fs.existsSync(OUT) ? fs.readFileSync(OUT, 'utf8') : null;
-    if (cur === text) { console.log(`reading-content.json is current (${say}).`); process.exit(0); }
+    if (cur === text) { console.log(`reading-content.json is current (${say}).`); process.exit(unclean ? 1 : 0); }
     if (cur === null) { console.log(`✗ ${CONTENT_FILE} is missing: run node tools/build-reading-content.mjs`); process.exit(1); }
     const d = driftOf(cur, content);
     console.log(`✗ ${CONTENT_FILE} is not what the station gives today${d.broken ? ' (the file is not JSON)' : `: ${d.lines.length} ${d.lines.length === 1 ? 'unit drifts' : 'units drift'}`}. Never edit it by hand: run node tools/build-reading-content.mjs`);
@@ -169,4 +173,5 @@ if (isMain) {
   }
   fs.writeFileSync(OUT, text);
   console.log(`wrote ${CONTENT_FILE} (${say}; ${stats.no_member.length} units with no member, ${stats.by_slot_name.length} addressed by their slot name)`);
+  process.exit(unclean ? 1 : 0);
 }
