@@ -292,3 +292,13 @@ The director's reading of Q31, with no question back to the owner: every variabl
 The owner asked, verbatim: "Answer me the question before you aks me this: For our current app, do we pull reading content data from the json file already in our reading/database folder?" The director answered: partly, 122 of 293 through build tools, 81 from hand copies, 82 only in code, 8 unwritten. The owner asked: "Which one is the most efficient and flexible consider we will need to build Android and iOS app out of this later on". The director recommended one lean content file built from the station JSON, read by every app through one shared loader, bundled now and servable later. The owner, verbatim: "I agree that we should have one source file ready to house all the reading content template, but the station files database should be kept for better classification as I need to visualize and pull them up for reference. Make sure all the content in that json file is synced with all the station files as we polished along. Clear to you?"
 
 The director's reading (Q33): the station JSON and md files stay as the classified database, where words are written, polished and looked up. One content file is built from them by a tool, holds only live words, and is what the web app (and later iOS and Android) reads. It is never edited by hand. `npm run check` fails if it is out of step with any station, so a polish in a station reaches the app only through the tool. This replaces B26's per-area generators: one tool, one file, one loader. The live switch is part of the agreed plan, with the words and screens proved identical before each push.
+
+The owner's rulings (20:16 UTC, 7 December), verbatim:
+- Q34 The 34 classes in `00_` folders: "In their 00_ folder (Recommended)". Their station JSON and md go beside their card, and the mirror tool covers those folders.
+- Q35 Classical names the engine uses as keys: "Words in station, keys stay (Recommended)".
+- Q36 Year lines: "Next sign only (Recommended)".
+
+| # | Item | Status |
+|---|---|---|
+| B28 | The foundation of Q33: the content file's shape, one tool that builds it from every station (live words only, nothing marked to write, no `__ore`, no provenance), one shared loader the app reads through, the check in `npm run check` that fails on any drift, the mirror tool covering `00_` folders, B27's marked empty entries, and the 2 stations that disagree taking the live words. No app screen switched yet | doing (`work/19/`) |
+| B26 | Q31 and Q33: every (B) and (C) variable read through the loader, in the batches of `work/18/PLAN.md` revised for the one file. Then the 122 (A) variables move to it and the six old generators retire | todo, after B28 |

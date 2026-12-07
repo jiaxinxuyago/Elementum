@@ -1,0 +1,3 @@
+live_main1 vs live_f18b: screens 135, missing [], text differ 0, pixel differ 7 ['bal-free-seal_01', 'bal-free-seal_02', 'bal-free-seal_03', 'bal-free-seal_04', 'bal-free-seal_05', 'bal-free-seal_06', 'bal-free-seal_07']
+live_main2 vs live_f18b: screens 135, missing [], text differ 0, pixel differ 0 []
+live_f18 vs live_f18b: screens 135, missing [], text differ 0, pixel differ 15 ['bal-seeker-seal_01', 'bal-seeker-seal_02', 'bal-seeker-seal_03', 'bal-seeker-seal_04', 'bal-seeker-seal_05', 'bal-seeker-seal_06', 'bal-seeker-seal_07', 'yin-free-catalogue', 'yin-free-daymaster_01', 'yin-free-daymaster_02', 'yin-free-daymaster_03', 'yin-free-daymaster_04', 'yin-free-daymaster_05', 'yin-free-daymaster_06', 'yin-free-daymaster_07']

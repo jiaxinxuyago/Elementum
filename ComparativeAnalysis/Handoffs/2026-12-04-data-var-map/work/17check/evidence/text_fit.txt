@@ -1,0 +1,5 @@
+pages compared 240 text differ 0 []
+conditions {'Underfueled': 9, 'Balanced': 1, 'Overfueled': 2} archetypes ['The Blade', 'The Candle', 'The Oak', 'The Ocean', 'The Rain', 'The Sun']
+pages over the screen (f18): 0 []
+tallest page by class (f18 h, chart): {'dmr-p1': (521, '1987-3-12 7', 'free'), 'dmr-pline': (451, '1979-1-25 11', 'free'), 'dmr-p2': (566, '1998-8-8 8', 'free'), 'dmr-pnature': (406, '1995-5-13 16', 'free'), 'dmr-p3': (560, '1990-6-30 19', 'free'), 'dmr-p4': (569, '1958-12-1 9', 'free'), 'dmr-p5': (560, '2004-2-14 15', 'free'), 'dmr-p6': (549, '1987-3-12 7', 'free'), 'dmr-ptype': (382, '1990-6-30 19', 'free')}
+pages whose height changed main->f18: 0

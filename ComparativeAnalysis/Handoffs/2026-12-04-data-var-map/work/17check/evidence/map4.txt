@@ -1,0 +1,4 @@
+✓ data variable map · 133 axes, 359 variables, 139 pages, 1077 fields, 272 obsolete rows · hash ae7d7aa47d4b
+  917 generated files agree with the source. Writers: docs 3, xlsx 1, dev 1, station 1412
+  502 files that repeat station text were not compared (the twin tool writes them again on its next run)
+EXIT 0

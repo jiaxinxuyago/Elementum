@@ -1,0 +1,5 @@
+pages compared 40 text differ 0 []
+conditions {'Underfueled': 3, 'Overfueled': 1} archetypes ['The Field', 'The Jewel', 'The Mountain', 'The Vine']
+pages over the screen (f18): 0 []
+tallest page by class (f18 h, chart): {'dmr-p1': (522, '1987-3-21 7', 'free'), 'dmr-pline': (451, '1987-3-21 7', 'free'), 'dmr-p2': (566, '1987-3-17 7', 'free'), 'dmr-pnature': (379, '1987-3-13 7', 'free'), 'dmr-p3': (560, '1987-3-17 7', 'free'), 'dmr-p4': (569, '1987-3-17 7', 'free'), 'dmr-p5': (560, '1987-3-21 7', 'free'), 'dmr-p6': (502, '1987-3-21 7', 'free'), 'dmr-ptype': (382, '1987-3-21 7', 'free')}
+pages whose height changed main->f18: 0

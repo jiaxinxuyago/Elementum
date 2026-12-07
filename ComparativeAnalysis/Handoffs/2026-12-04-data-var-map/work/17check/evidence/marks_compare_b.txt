@@ -1,0 +1,17 @@
+1987-3-13 7 The Jewel Underfueled
+  element line new: ('taichi yin dmp-tai', 18, 'Yin Metal, t', 12, 13.4)  old: ('taichi yin dmp-tai', 18, 'Yin Metal, t', 12, 0)  svg same: True
+  overview     new: ('taichi yin ', 14, 'Yin', 4, 1)  old: ('taichi yin ', 14, 'Yin', 4, 0.5)  svg same: True
+  edge         new: ('taichi yin ', 14, 'Yin', 4, 1)  old: ('taichi yin ', 14, 'Yin', 4, 0.5)  svg same: True
+1987-3-17 7 The Vine Overfueled
+  element line new: ('taichi yin dmp-tai', 18, 'Yin Wood, th', 12, 13.4)  old: ('taichi yin dmp-tai', 18, 'Yin Wood, th', 12, 0)  svg same: True
+  overview     new: ('taichi yin ', 14, 'Yin', 4, 1)  old: ('taichi yin ', 14, 'Yin', 4, 0.5)  svg same: True
+  edge         new: ('taichi yin ', 14, 'Yin', 4, 1)  old: ('taichi yin ', 14, 'Yin', 4, 0.5)  svg same: True
+1987-3-20 7 The Mountain Underfueled
+  element line new: ('taichi yang dmp-tai', 18, 'Yang Earth, ', 12, 13.4)  old: ('taichi yang dmp-tai', 18, 'Yang Earth, ', 12, 0)  svg same: True
+  overview     new: ('taichi yang ', 14, 'Yang', 4, 1)  old: ('taichi yang ', 14, 'Yang', 4, 0.5)  svg same: True
+  edge         new: ('taichi yang ', 14, 'Yang', 4, 1)  old: ('taichi yang ', 14, 'Yang', 4, 0.5)  svg same: True
+1987-3-21 7 The Field Underfueled
+  element line new: ('taichi yin dmp-tai', 18, 'Yin Earth, t', 12, 13.4)  old: ('taichi yin dmp-tai', 17.7, 'Yin Earth, t', 31.9, 9)  svg same: True
+  overview     new: ('taichi yin ', 14, 'Yin', 4, 1)  old: ('taichi yin ', 14, 'Yin', 4, 0.5)  svg same: True
+  edge         new: ('taichi yin ', 14, 'Yin', 4, 1)  old: ('taichi yin ', 14, 'Yin', 4, 0.5)  svg same: True
+mismatches 0
