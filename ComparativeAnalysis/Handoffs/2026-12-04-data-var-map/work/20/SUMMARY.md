@@ -28,3 +28,14 @@ Builder of B29, 7 December 2026. Worktree `scratchpad/wt20` from origin/main d5b
 - A line no reader reaches is named by its key's own spelling (`jianlu_ge.formed.none`), not the axis spelling. It is not a member of the axis.
 - The head fallback rule follows `depthResolve.js` for STRUCTURE_STATE. Any other compound axis with that key shape gets the same rule.
 - `dataVarMap.generated.json` (dev only) was rewritten by the map tool.
+
+## Round 2: the check's should fix (work/20check/CHECK.md S1)
+
+Rebased on origin/main 7a2f8db9. Three local commits, not pushed: 55e31261 (part 1), c1030e4d (part 2), 06fa4a39 (part 3).
+
+- The 228 units the map marks out of reach stay in `reading-content.json` and are listed once, per variable, under `out_of_reach` (format 3, 1.60 MB). They are 216 lines written for cells the axis does not list and the 12 `lived.animal` cells of 乙巳. `members()` leaves them out unless `{ outOfReach: true }` (`tpl_depth · STRUCTURE · status`: 86, with the option 116). `isOutOfReach()` tells, and `unit()` still returns their words by address.
+- Their member spelling stays (it names where the words live). Each template slot names its own reason ("Written for jianlu_ge.formed.none, a cell that STRUCTURE_STATE does not list, so no reader reaches it ...").
+- Proof (`scripts/proof-a.out.txt`): the 228 slots in the map equal the 228 addresses in the file. 4,111 of 4,111 (A) units, 7,610 of 7,610 entries back through `unit()`, no member `-`, no slot-name form.
+- `work/19/DESIGN.md` "For B26": a resolver tries the path member first, then the `|-` member. The section also describes the out-of-reach list and format 3.
+- Gates: eslint 0 errors (91 warnings), `npm run check` exit 0, the four map steps (second run writes 0, `--check` exit 0), the content check current, the build passes, and the live dist matches main's byte for byte (`scripts/dist-diff.txt` empty).
+- Not done: check notes N3 (making `--check` fail on a unit with no member) and N4 (FAMILY `count_source` names the three new spellings).

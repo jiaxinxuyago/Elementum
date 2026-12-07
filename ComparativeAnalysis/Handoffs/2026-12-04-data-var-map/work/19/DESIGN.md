@@ -145,3 +145,9 @@ B26 switches the resolvers to `unit(variable, member, form, alternate)`, so the 
 4. Lookup by station key (Question 1). If resolvers are to keep their unit keys (`ENERGY action · day.even.a`), B29 decides it, and the tool adds a key index (about 0.5 MB raw, so the file then nears the 2 MiB precache limit and wants splitting by area).
 5. Proof for B29: the same `proof-a.mjs` (every unit of the (A) variables equal to the generated modules, through the new address), the leaf count unchanged at 7,610, and `--check` green.
 
+
+## For B26 (from the B29 check, 7 December 2026)
+
+1. A structure state note. A resolver asks for the path member first (`正财|formed|none|output`), then the `|-` member of the same structure and status (`正财|formed|none|-`), as `depthResolve.js` does today (the note of the path, else the note of the status). The map marks `正财|formed|none|output` as a cell with no line because its note is the shared one. The template tool's head rule (`tools/datamap/templates.mjs`) mirrors this fallback. If B26 changes the fallback, change the rule with it.
+2. Out of reach. 228 units of the content file no reader reaches: 216 lines written for cells the axis does not list (member spelled as the station key spells it, for example `jianlu_ge.formed.none`) and the 12 `lived.animal` cells of 乙巳. The file lists them under `out_of_reach`. `members()` leaves them out unless `{ outOfReach: true }`, `isOutOfReach()` tells, and `unit()` still returns their words by address. A resolver never builds such an address.
+3. Format 3 of the file: `variables` (variable > sign > member > form > alternate) and `out_of_reach` (variable > [sign, member, form, alternate]).

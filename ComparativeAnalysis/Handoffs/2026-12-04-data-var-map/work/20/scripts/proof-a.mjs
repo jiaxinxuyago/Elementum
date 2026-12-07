@@ -97,6 +97,13 @@ for (const id of ['STEM.gifts', 'STEM.stem_keywords', 'GOD.adj_catalyst', 'CONDI
   const ms = data.variables[id]['-']; const sets = Object.values(ms).map((x) => Object.keys(x).sort().join(' '));
   console.log(`  ${id}: ${Object.keys(ms).length} members, ${new Set(sets).size} distinct form lists, e.g. ${Object.keys(Object.values(ms)[0]).slice(0, 6).join(' ')}`);
 }
+// out of reach: every pointer slot the map marks out_of_reach is listed in the file, and nothing else
+const offMap = new Set(); const AL = (t) => t.alternates?.names || [];
+for (const e of files) { const t = JSON.parse(e.content); for (const s of t.slots) { if (s.state !== 'pointer' || s.at?.kind !== 'station' || !s.out_of_reach || !t.variable.type.startsWith('text.')) continue; let fm = s.form ?? '-', a = '-'; for (const x of AL(t)) { if (fm === x) { fm = '-'; a = x; } else if (fm.endsWith('.' + x)) { fm = fm.slice(0, -x.length - 1); a = x; } } offMap.add(JSON.stringify([e.variable, s.year_sign || '-', s.member, fm, a])); } }
+const offFile = new Set(Object.entries(data.out_of_reach || {}).flatMap(([id, l]) => l.map((x) => JSON.stringify([id, ...x]))));
+const offSame = offMap.size === offFile.size && [...offMap].every((x) => offFile.has(x));
+const stat = 'tpl_depth · STRUCTURE · status';
+console.log(`out of reach: ${offMap.size} slots in the map, ${offFile.size} addresses in the file, the same: ${offSame}. members() of ${stat}: ${readingContent.members(stat).length}, with { outOfReach: true }: ${readingContent.members(stat, { outOfReach: true }).length}. unit() of an out-of-reach address: ${readingContent.unit(stat, 'jianlu_ge.formed.none') ? 'words' : 'NULL'}`);
 // fill-ins
 const { fill } = await imp('src/content/readingContentLoader.js');
 const t1 = fill('{El} feeds {the archetype} in {x}', { El: 'Fire', 'the archetype': 'the Blade' });
@@ -104,4 +111,4 @@ const t3 = readingContent.unit('tpl_year · feel', 'body.core_over', '-', '-', {
 console.log(`sign step: feel 丙午 body.core_over ${t3 ? 'found' : 'MISSING'}, with no sign ${t4 === null ? 'null' : 'FOUND'}`);
 const t2 = fill('{el} and {g}', { el: 'Wood' }, { missing: 'empty' });
 console.log(`fill: ${JSON.stringify(t1)} · ${JSON.stringify(t2)}`);
-process.exit(bad.length || back !== leaves || dash || slotForms || !t3 || t4 !== null || leaves !== 7610 || t1 !== 'Fire feeds the Blade in {x}' || t2 !== 'Wood and ' ? 1 : 0);
+process.exit(!offSame || !readingContent.unit(stat, 'jianlu_ge.formed.none') || bad.length || back !== leaves || dash || slotForms || !t3 || t4 !== null || leaves !== 7610 || t1 !== 'Fire feeds the Blade in {x}' || t2 !== 'Wood and ' ? 1 : 0);
