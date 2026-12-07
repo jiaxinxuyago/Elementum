@@ -37,3 +37,23 @@ None.
 
 ## Rebase
 origin/main is 71ab0b9 (two notes-only commits after 2407d89). `git rebase --onto origin/main 2407d89` applies clean: 145e0ac, 8cf026c. range-diff shows both identical. Map --check on the rebased tree exits 0.
+
+## Re-check of the mend (dd03401 on 689c370 and 12a4e8f, base origin/main 3eccd2f)
+
+Verdict: PASS. Should fix 1 is closed.
+
+- `git range-diff 2407d89..c989c34 3eccd2f..12a4e8f`: both commits are `=` (unchanged).
+- The fix is in `tools/datamap/load.mjs`. Every member of a band axis, spelled `measure=name_band`, is checked three ways. The measure must be a member of the first part. The name must be that part's `member_names` entry. The band must be a member of the second part. All axes are indexed before the loop, so the order of the axes does not matter.
+- Three breaks, each in a scratch copy of the source, each exit 1 with the cell named:
+  - DOMAIN_MEASURE_BAND `weight=Effort_low` (my first break), wrong name: `npm run check`'s map test.
+  - PAIR_MEASURE_BAND `chemistryX=Chemistry_low`, wrong measure: the map test and `qa-data-var-map-engine.mjs --quick`.
+  - DAY_MEASURE_BAND `drive=Drive_middle`, wrong band: the map test and the map `--check`.
+- No false alarm on today's data. The quick engine run exits 0. The full run was not repeated, because the mend leaves the engine-run logic as it was.
+- Gates at dd03401:
+  - eslint: 0 errors, 91 warnings.
+  - `npm run check`: exit 0, and the tree is clean afterwards.
+  - Map steps: 1 and 2 exit 0, 3 "wrote 0, unchanged 1418", 4 exits 0.
+  - `npm run build`: exit 0. No DevBar, data-devbar or dataVarMap in dist.
+  - No change under `src`.
+- The time is now given as about five minutes and about thirty seconds, in the header and in the README.
+- Note: the rule runs only on an axis where some member contains `=`. On a band axis with no `=` in any member, the rule does not run. For DOMAIN_MEASURE_BAND the engine test still fails on that case.

@@ -64,3 +64,17 @@ These are records. None is a tool path.
 ## Rebase
 
 origin/main is now 71ab0b9 (handoff notes only, on top of c15d6df). The three commits rebase onto it with no conflict.
+
+## Re-check of the mend (c5c0ad1, on origin/main cebaf05)
+
+Result: PASS WITH NOTES. The must fix is mended. One should fix is new.
+
+- `git range-diff c15d6df..cbe5396 cebaf05..e3f1de5`: all three commits `=` (ce60135 = e5f8740, c0dafad = fbf3d5b, cbe5396 = e3f1de5). Nothing changed in them.
+- The mend is one rename at 100 percent (`STEM_BAND.self_card.md` from `_archive/Prompts/fields/` back to `Prompts/fields/STEM_BAND/`) and five documents. No code changed.
+- `node assemble.mjs STEM_BAND.yourNature_desc 庚 --band concentrated` exits 0, the prompt holds the self_card card, and `cardPath('STEM_BAND.self_card')` is `Reading/Database/Prompts/fields/STEM_BAND/STEM_BAND.self_card.md`, its own place.
+- My test of reach: every key of `FIELDS` and `FIELD_ALIASES` in `lib.mjs`, each part checked against the live variables of the map. 0 live keys reach any of the 17 archived cards. The 23 stations are read only by `adopt.mjs`, with a model named by hand. `deck.mjs` and `synth-picks.mjs` read `out/handoff/`, not `Rewrites/`. No app, tool or worker code reads them.
+- The documents: `Operations/README.md` now calls the page a record in `_archive`, not a twin. REA_06 V4 and V6 carry the archive path, nothing else changed. The `Prompts/README.md` row has no semicolon. The counts (17 archived, 21 kept) agree in the three READMEs. Each new sentence is true and keeps the prose rules, but for the one below.
+- Gates on c5c0ad1: eslint 0 errors, 91 warnings. `npm run check` exit 0, no warning of the recount, `git status` empty. Map steps: wrote 0, twin tool exit 0, wrote 0, `--check` exit 0 (917 agree). `datamap:engine` exit 0, 8 of 8. `npm run build` exit 0 on cebaf05 and on c5c0ad1 without VITE_DEVTOOLS, and `diff -r` of the two dist folders (334 files) is empty. No DevBar, data-devbar or dataVarMap in the live dist.
+- origin/main is cebaf05, the base of the four commits.
+
+Should fix: the new line of `Reading/Database/_archive/README.md` says a path that starts with `Reading/Database/Rewrites/<model>/` or `Reading/Database/Prompts/fields/` now lives under `_archive/`. That is too wide. `Rewrites/owner-northstar/` stays, and 21 cards stay in `Prompts/fields/` (self_card among them, which the 2026-10-14 v071 backlog note cites). Name the moved paths: the 23 model folders and the 17 cards the table lists.
