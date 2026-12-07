@@ -1,0 +1,25 @@
+# scratch probe build (never committed): appCore.js imports readingContentLoader.js, WelcomeScreen.jsx reads readingContentEager.js
+../../L0/dist_probe_live/assets/index-DYcoDnC9.css 54.65 kB 10.76 kB
+../../L0/dist_probe_live/assets/appCore-Br9Tkr-L.css 208.98 kB 37.04 kB
+../../L0/dist_probe_live/assets/content-o4s3FYcx.js 31.15 kB 12.51 kB
+../../L0/dist_probe_live/assets/appCore-BiKJkSf1.js 318.75 kB 86.53 kB
+../../L0/dist_probe_live/assets/index-BkORCFGS.js 708.54 kB 210.51 kB
+../../L0/dist_probe_live/assets/content-CtxU0xxu.js 1,290.25 kB 368.94 kB
+../../L0/dist_probe_live/assets/reading-content-Bq-UW_DT.js 1,396.54 kB 400.22 kB
+
+start-up load (index.html, its scripts, modulepreloads, stylesheets and their static imports): 6 files, 805.08 KB raw, 241.30 KB gzip
+    assets/engine-DIDbJtVB.js 58.24 KB (26.55 KB gzip)
+    assets/index-BkORCFGS.js 691.93 KB (203.37 KB gzip)
+    assets/index-DYcoDnC9.css 53.37 KB (10.39 KB gzip)
+    assets/rolldown-runtime-BYbx6iT9.js 0.81 KB (0.46 KB gzip)
+    assets/tokens-BJCox1Nd.js 0.60 KB (0.40 KB gzip)
+    registerSW.js 0.13 KB (0.12 KB gzip)
+content chunk content-CtxU0xxu.js: 1260.01 KB raw, 356.07 KB gzip
+content chunk content-o4s3FYcx.js: 30.43 KB raw, 12.13 KB gzip
+content chunk reading-content-Bq-UW_DT.js: 1363.81 KB raw, 385.91 KB gzip
+✓ the start-up load names no reading-content chunk
+
+precached by the service worker: reading-content-Bq-UW_DT.js
+appCore imports it statically: from"./reading-content-Bq-UW_DT.js"
+the entry chunk names it only in the preload list of the dynamic appCore import
+the ten names in the entry chunk (the early slice): 3 times 'The Mountain' (main: 2: WELCOME_PLATES and ARCHETYPE_NAMES)

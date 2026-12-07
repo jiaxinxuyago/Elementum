@@ -4,3 +4,11 @@ Builder of B26 batch L0. Worktree scratchpad/wt23 from origin/main a4866519. Por
 
 - Read the rules, the backlog from "The owner's focus", work/21/PLAN.md (L0, sections 3 to 5), work/19/DESIGN.md, work/20/SUMMARY.md.
 - Worktree made, node_modules linked.
+- Main live and dev builds of a4866519 (app code identical to 65e06e30: `git diff --stat 65e06e30 a4866519 -- Elementum_App` is empty) in scratchpad/L0/dist_main_{live,dev}.
+- Picked 22 invented charts by a fixed walk over invented dates (every day stem at least twice, five strengths) with the engine (scratchpad/L0/x/pick.mjs). Never the real birth.
+- Built tools/qa-words-same.mjs. Tuned for repeatable walks: a new document for each path of taps, storage reseeded on every load, Math.random seeded, the clock from 10:00 on a fixed day, DOM clicks with no scroll (a scroll moved the wheel pickers), a still screen (no change for 350 ms, no animation, every picture in, the dev bar's own changes ignored), taps looked for again up to three times. Two runs of one build: 302 of 302 screens the same text, 0 only in one (scratchpad/L0/t4, t5).
+- Scope, measured: a full walk at two taps everywhere ran past 45 minutes for one case and tier on the dev build. So: one tap from each route's start for all 27 cases, one more level for the 4 quick cases, from a screen in a place not met before. Roughly 1.3 s a screen.
+- App: readingContentCore.js (createReadingContent and fill, moved unchanged), the loader re-exports them; readingContentEager.js over reading-content.eager.json; build-reading-content.mjs writes the slice, checks it, guards the size; vite chunk rule; eslint guard for the first-paint files; export-reading-templates counts a loader-reading twin screen as in step.
+- Proofs so far: scripts/planted-break.out.txt (slice and guard), scripts/early-names.out.txt (10 of 10 names on both first screens), scripts/twin-in-step.out.txt, scripts/probe-chunk.out.txt and scripts/probe-guard.out.txt (scratch builds, never committed), sizes.out.txt (live and dev builds byte for byte main's), map-steps.log, npm-check.log (exit 0), eslint.log (0 errors, 91 warnings).
+- Commits in wt23: f8100ead (part 1, rails), 6a2f667a (part 2, the proof tool). Not pushed.
+- Baseline (owner's B31 sweep, coordinator's addition): capture of main's live and dev builds into work/23/baseline/{live,dev}, running.

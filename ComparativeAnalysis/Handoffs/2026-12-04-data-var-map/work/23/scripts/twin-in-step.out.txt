@@ -1,0 +1,12 @@
+# export-reading-templates: a twin screen that reads the loader counts as in step (planted in a scratch edit, restored after)
+## 1. the hour chip reads the loader by the variable id
+1:import { unit } from '../../content/readingContentLoader.js';
+117:          <div className="hour-chip">{unit('tpl_hour_chip · pattern')} <span className="go" style={{ cursor: 'pointer' }} onClick={onDiscoverHour}>Discover it →</span></div>
+✓ station ↔ live code: every code-mapped field in sync across 248 files (station-only fields not compared — station-owned)
+exit 0
+## 2. the hour chip types other words, no loader
+OWED     TEMPLATED/tpl_hour_chip.json :: pattern
+✗ 1 transcription(s) owed between the station and live code (248 files audited) — station is the editing surface; resolve by transcribing to src/content (or fixing an unintended station edit)
+exit 1
+## restored
+✓ station ↔ live code: every code-mapped field in sync across 248 files (station-only fields not compared — station-owned)

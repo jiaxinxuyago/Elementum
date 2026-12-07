@@ -1,0 +1,11 @@
+# scratch probe 2 (never committed): WelcomeScreen.jsx imports readingContentLoader.js
+## eslint
+  1:1  error  '../../content/readingContentLoader.js' import is restricted from being used by a pattern. A screen that loads first must not pull the whole reading content into the first paint. Read src/content/readingContentEager.js (the early slice, built by tools/build-reading-content.mjs, list EAGER)  no-restricted-imports
+✖ 1 problem (1 error, 0 warnings)
+## sizes
+start-up load (index.html, its scripts, modulepreloads, stylesheets and their static imports): 7 files, 2167.97 KB raw, 626.67 KB gzip
+content chunk content-DJTQ9_d3.js: 30.43 KB raw, 12.13 KB gzip
+content chunk content-RN86dCOD.js: 1260.01 KB raw, 356.07 KB gzip
+content chunk reading-content-CpkvIgD4.js: 1363.81 KB raw, 385.91 KB gzip
+✗ the start-up load names a reading-content chunk: assets/reading-content-CpkvIgD4.js
+exit 1 (the tool's own exit code)
