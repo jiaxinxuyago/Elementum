@@ -230,3 +230,10 @@ The owner, 05:54 UTC, 5 December, verbatim: "Notify me the dev link fixes when t
 Re-check of the round 2 merge: PASS WITH NOTES, no must fix and no should fix (`work/10check/CHECK_R2.md`). Without the design switch the Codex Back is main's own `backFrom`. The two kept pieces are switch-only and built on it, and nothing stale is left behind. 86 live screens are identical to main, and so are the three live Codex doors and both chart-resonance Backs. Note: under the switch, a Codex opened from Life Chapters on Your reading now returns to Your reading's catalogue. That is main's `backFrom` behaviour and fits the ruling. Not rerun: the journey and schema sweeps, the 64 hour-finder answer sets, and the live year pages.
 
 Pushed in `37e2928` on top of main (F1, F2, F6, F7, F8, F9, F14, F15, F17, B23 and the map source). Gates on the pushed commit: eslint 0 errors, `npm run check` exit 0, map `--check` exit 0, live build exit 0 with no dev bar or map in it. Both deploys succeeded. elementum.life checked: no dev bar, no dev hook, no map request. dev.elementum.life sits behind the Cloudflare Access sign-in, so the director cannot look at it from here. The owner is notified, per their words: "Notify me the dev link fixes when they land".
+
+## The owner's go-ahead on the remaining database items (06:22 UTC, 7 December)
+
+The owner, verbatim: "Go ahead with the remaining database items". The director's reading: B21, B14, B13, B12, B19 and F12 now, then B9 last (the tools read this folder). F16 stays with the BaZi reader. Three builders on Opus (Fable is back 9 December), each in a worktree of its own from main, each frozen as a local commit and checked by an agent that did not build it before the push.
+- Builder 1 (`work/14/`): B21, then B14, then B13. They share the map's tools and source.
+- Builder 2 (`work/15/`): B19, then B12.
+- Builder 3 (`work/16/`): F12, dev link only. The older seven-section page stays in the code. What only it shows is folded into the six-page reading and shown to the owner before that page is retired.
