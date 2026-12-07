@@ -25,10 +25,11 @@
 //
 // Who proves a list:
 //   tools/qa-data-var-map.mjs (every `npm run check`) compares each list here with axes.json.
-//   tools/qa-data-var-map-engine.mjs (before a release) compares the four lists that are "the cells
-//   the engine reaches" with what it reaches: STRUCTURE_STATE, FAMILY_PERIOD_POLE,
-//   YEAR_REACTION_FAMILY_STRENGTH and PERIOD_LEAD. STRUCTURE_STATE has no quick enumeration at all:
-//   only the dense run of 337,129 charts meets its 87 states.
+//   tools/qa-data-var-map-engine.mjs (before a release) compares the lists of the six axes that are
+//   "the cells the engine reaches" with what it reaches, cell for cell: STRUCTURE_STATE,
+//   FAMILY_ENERGY_STATE, FAMILY_PERIOD_POLE, YEAR_REACTION_FAMILY_STRENGTH, PERIOD_LEAD and TIME_SPAN
+//   (and DOMAIN_MEASURE and its product with the bands, read from the code). STRUCTURE_STATE has no
+//   quick enumeration at all: only the dense run of 337,129 charts meets its 87 states.
 // A list is never typed by hand and never guessed: an axis this module cannot enumerate to its
 // count stays a rule, and the index of the axes says so.
 // ===================================================================

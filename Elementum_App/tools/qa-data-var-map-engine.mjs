@@ -1,21 +1,23 @@
 // ===================================================================
-// ELEMENTUM · the data variable map · the counts only the engine can prove (slow)
+// ELEMENTUM · the data variable map · the cells only the engine can prove (slow)
 // ===================================================================
 // tools/qa-data-var-map.mjs proves 118 axis counts from the engine's own lists in a second.
 // It cannot prove a count that is "the cells the engine can reach": that takes a run over many
 // charts. This test repeats the engine runs of Phase 2 of the map (the handoff of 2026-12-04,
 // work/2/base/scripts/count_engine.mjs and count_calendar.mjs) and compares what the engine
-// reaches with Reading/Database/datamap/axes.json. It exits 1 on a difference.
+// reaches with Reading/Database/datamap/axes.json, cell by cell: every cell the engine reaches must be a
+// member the axis lists, and every member it lists must be reached. It exits 1 on a difference, and names
+// each cell that differs. An axis this test proves must list its members: one with no list fails.
 //
 //   node tools/qa-data-var-map-engine.mjs            the full runs, two and a half to four minutes on four cores
 //   node tools/qa-data-var-map-engine.mjs --quick    one chart in eleven, for a first look. A sample cannot
-//                                                    prove a count: it fails only when the engine reaches
-//                                                    MORE than the map holds, or a cell the map does not list
+//                                                    prove a list: it fails only when the engine reaches
+//                                                    a cell the map does not list
 //   --source <dir>     read a scratch copy of the source
 //   --jobs <n>         the number of processes (default: the cores of the machine, four at most)
 //   --dump <file>      also write every cell each run reached, as JSON: { AXIS: [cells, sorted] }. The member
-//                      lists of STRUCTURE_STATE, FAMILY_PERIOD_POLE, YEAR_REACTION_FAMILY_STRENGTH and PERIOD_LEAD
-//                      in axes.json are these cells (tools/datamap/members.mjs says how each list is made)
+//                      list of STRUCTURE_STATE in axes.json is these cells. The other lists are made from the
+//                      engine's tables and the content (tools/datamap/members.mjs says how each list is made)
 //   npm run datamap:engine    the same as the first line
 //
 // It is NOT part of `npm run check`. Run it before a release, and after any change under src/engine
@@ -25,7 +27,7 @@
 //   STRUCTURE_STATE                 dense run: every day of 1940 to 2010 at the twelve double-hours and once
 //                                   with no hour (337,129 charts). The states structureOf returns, with the
 //                                   path that formed each. The rarest state is met in 3 charts, so nothing
-//                                   smaller than the whole run proves the count.
+//                                   smaller than the whole run proves the list.
 //   FAMILY_ENERGY_STATE             calendar run: one birth for each month and hour of 1940 to 2010 (20,448
 //   FAMILY_PERIOD_POLE              charts), each read against the sixty years 2024 to 2083, 36 months and
 //   PERIOD_LEAD                     the 400 days from 2026-01-15, and against the twelve years 2024 to 2035
@@ -34,7 +36,8 @@
 //                                   Life Chapters and the Almanac on every 500th chart of the calendar run.
 //   DOMAIN_MEASURE                  the measures domMeasure returns (JourneyStage.jsx), read as text: the
 //                                   function sits in a .jsx file and no engine function returns the set.
-//   DOMAIN_MEASURE_BAND             the product of DOMAIN_MEASURE and LEVEL_BAND.
+//   DOMAIN_MEASURE_BAND             the product of DOMAIN_MEASURE and LEVEL_BAND: each member names a measure
+//                                   domMeasure returns and a band, every pair once.
 // Not proven by any run, and why, is printed at the end: a class that is one by definition, a set with
 // no count of its own, and the obsolete axes.
 // ===================================================================
@@ -224,19 +227,29 @@ if (PART) {
   const lines = []
   const label = (a) => `${a.display} × ${a.count}`
   const pad = (x, w) => String(x).padEnd(w)
+  const cellsOf = (list) => list.map((c) => `      ${c}`).join('\n')
+  // Each axis is compared cell by cell: every cell the engine reaches must be a member the map lists, and
+  // (in the full run) every member the map lists must be reached. An axis with no list of members, or a list
+  // that is not as long as its count, fails: the test never falls back to the count alone.
   for (const [id, p] of Object.entries(PROOFS)) {
     const a = map.AX[id]
     if (!a) { fails.push(`${id}: this test holds a proof for an axis the map no longer has`); continue }
     const got = p.reached.size
-    const members = Array.isArray(a.members) && a.members.length === a.count ? new Set(a.members) : null
-    const stray = members ? [...p.reached].filter((c) => !members.has(c)) : []
-    const unmet = members ? [...members].filter((c) => !p.reached.has(c)) : []
     const partsLine = p.parts ? ` (${Object.entries(p.parts).map(([w, set]) => `${set.size} for ${w}`).join(', ')})` : ''
+    if (!Array.isArray(a.members) || a.members.length !== a.count) {
+      fails.push(`${label(a)}: the map lists ${Array.isArray(a.members) ? `${a.members.length} members against a count of ${a.count}` : 'no members'}, so the cells cannot be compared. The engine reaches ${got}${partsLine}`)
+      lines.push(`  ✗ ${pad(label(a), 40)} ${pad(p.run, 9)} ${got} reached${partsLine}, no list of members to compare with`)
+      continue
+    }
+    const members = new Set(a.members.map(String))
+    const stray = [...p.reached].filter((c) => !members.has(c)).sort()
+    const unmet = QUICK ? [] : a.members.map(String).filter((c) => !p.reached.has(c))
+    const met = a.members.length - a.members.map(String).filter((c) => !p.reached.has(c)).length
     let ok = true
-    if (stray.length) { ok = false; fails.push(`${label(a)}: the engine reaches ${stray.length === 1 ? 'a cell' : 'cells'} the map does not list: ${stray.slice(0, 6).join(', ')}`) }
-    if (got > a.count) { ok = false; fails.push(`${label(a)}: the engine reaches ${got}${partsLine}. For example: ${[...p.reached].slice(0, 3).join(', ')}`) }
-    if (!QUICK && got < a.count) { ok = false; fails.push(`${label(a)}: the engine reaches ${got}${partsLine}${unmet.length ? `. Not met: ${unmet.slice(0, 6).join(', ')}` : ''}`) }
-    lines.push(`  ${ok ? (QUICK && got < a.count ? '·' : '✓') : '✗'} ${pad(label(a), 40)} ${pad(p.run, 9)} ${got} reached${partsLine}${QUICK && got < a.count ? ', in a sample' : ''}`)
+    if (stray.length) { ok = false; fails.push(`${label(a)}: the engine reaches ${stray.length} ${stray.length === 1 ? 'cell' : 'cells'} the map does not list:\n${cellsOf(stray)}`) }
+    if (unmet.length) { ok = false; fails.push(`${label(a)}: the map lists ${unmet.length} ${unmet.length === 1 ? 'member' : 'members'} the engine never reaches (it reaches ${got}${partsLine}):\n${cellsOf(unmet)}`) }
+    const sample = QUICK && met < a.count && !stray.length
+    lines.push(`  ${ok ? (sample ? '·' : '✓') : '✗'} ${pad(label(a), 40)} ${pad(p.run, 9)} ${met} of ${a.count} members reached, ${stray.length} ${stray.length === 1 ? 'cell' : 'cells'} not listed${partsLine}${sample ? ', in a sample' : ''}`)
   }
   // DOMAIN_MEASURE from the text, then its product
   {
@@ -244,16 +257,33 @@ if (PART) {
     let got = null
     try { got = domMeasures() } catch (e) { fails.push(`DOMAIN_MEASURE: the proof could not run: ${e.message}`) }
     if (a && got) {
-      const want = new Set(a.members || [])
-      const same = got.size === a.count && [...got].every((x) => want.has(x))
-      if (!same) fails.push(`${label(a)}: domMeasure returns ${got.size} measures (${[...got].join(', ')})`)
-      lines.push(`  ${same ? '✓' : '✗'} ${pad(label(a), 40)} ${pad('text', 9)} ${got.size} returned by domMeasure (${[...got].join(', ')})`)
+      const want = new Set((a.members || []).map(String))
+      const stray = [...got].filter((x) => !want.has(x))
+      const unmet = [...want].filter((x) => !got.has(x))
+      const same = Array.isArray(a.members) && a.members.length === a.count && !stray.length && !unmet.length
+      if (!Array.isArray(a.members) || a.members.length !== a.count) fails.push(`${label(a)}: the map lists ${Array.isArray(a.members) ? `${a.members.length} members against a count of ${a.count}` : 'no members'}, so the measures cannot be compared`)
+      if (stray.length) fails.push(`${label(a)}: domMeasure returns ${stray.length === 1 ? 'a measure' : 'measures'} the map does not list:\n${cellsOf(stray)}`)
+      if (unmet.length) fails.push(`${label(a)}: the map lists ${unmet.length === 1 ? 'a measure' : 'measures'} domMeasure does not return:\n${cellsOf(unmet)}`)
+      lines.push(`  ${same ? '✓' : '✗'} ${pad(label(a), 40)} ${pad('text', 9)} ${got.size} returned by domMeasure (${[...got].join(', ')}), ${stray.length + unmet.length} differ from the list`)
+      // DOMAIN_MEASURE_BAND: each member is <measure>=<its name>_<band>. The measures and the bands of its
+      // members must be the measures domMeasure returns by the members of the other part, every pair once.
       const b = map.AX.DOMAIN_MEASURE_BAND
       if (b) {
-        const other = (b.of || []).filter((x) => x !== 'DOMAIN_MEASURE').reduce((nn, x) => nn * map.AX[x].count, 1)
-        const prod = got.size * other
-        if (prod !== b.count) fails.push(`${label(b)}: ${got.size} measures by ${other} bands is ${prod}`)
-        lines.push(`  ${prod === b.count ? '✓' : '✗'} ${pad(label(b), 40)} ${pad('product', 9)} ${got.size} × ${other}`)
+        const others = (b.of || []).filter((x) => x !== 'DOMAIN_MEASURE')
+        const bands = others.length === 1 && Array.isArray(map.AX[others[0]]?.members) ? map.AX[others[0]].members.map(String) : null
+        const want2 = bands ? [...got].flatMap((m) => bands.map((x) => `${m}.${x}`)) : []
+        const have2 = (b.members || []).map(String).map((c) => { const mm = /^([^=]+)=.*_([^_]+)$/.exec(c); return mm ? `${mm[1]}.${mm[2]}` : `?${c}` })
+        const haveSet = new Set(have2)
+        const stray2 = have2.filter((c) => !want2.includes(c))
+        const unmet2 = want2.filter((c) => !haveSet.has(c))
+        const twice = have2.length - haveSet.size
+        const ok2 = bands && have2.length === b.count && !stray2.length && !unmet2.length && !twice
+        if (!bands) fails.push(`${label(b)}: its other part (${others.join(', ')}) lists no members, so the cells cannot be compared`)
+        if (have2.length !== b.count) fails.push(`${label(b)}: the map lists ${have2.length} members against a count of ${b.count}`)
+        if (stray2.length) fails.push(`${label(b)}: the map lists ${stray2.length === 1 ? 'a cell' : 'cells'} that no measure of domMeasure by a band makes (measure.band):\n${cellsOf(stray2)}`)
+        if (unmet2.length) fails.push(`${label(b)}: ${unmet2.length === 1 ? 'a measure by a band is' : 'measures by bands are'} not listed (measure.band):\n${cellsOf(unmet2)}`)
+        if (twice) fails.push(`${label(b)}: ${twice} ${twice === 1 ? 'cell is' : 'cells are'} listed twice`)
+        lines.push(`  ${ok2 ? '✓' : '✗'} ${pad(label(b), 40)} ${pad('product', 9)} ${got.size} measures × ${bands ? bands.length : '?'} bands, ${stray2.length + unmet2.length} cells differ from the list`)
       }
     }
   }
@@ -273,13 +303,13 @@ if (PART) {
   console.log('  Not proven by any run:')
   for (const [id, why] of Object.entries(BY_DEFINITION)) if (map.AX[id]) console.log(`  · ${pad(label(map.AX[id]), 40)} ${why}`)
   if (fails.length) {
-    console.error(`✗ data variable map, the engine runs: ${fails.length} ${fails.length === 1 ? 'difference' : 'differences'} between what the engine reaches and Reading/Database/datamap/axes.json`)
+    console.error(`✗ data variable map, the engine runs: ${fails.length} ${fails.length === 1 ? 'difference' : 'differences'} between the cells the engine reaches and the members Reading/Database/datamap/axes.json lists`)
     for (const f of fails) console.error(`    ${f}`)
-    console.error('  If the engine is right, change the count with node tools/datamap/set-count.mjs AXIS N (and the members, the cells cut and the proof on the axis by hand), then run node tools/build-data-var-map.mjs.')
+    console.error('  First ask which side is wrong. If the engine is right, change the count with node tools/datamap/set-count.mjs AXIS N (and the members, the cells cut and the proof on the axis by hand), then run node tools/build-data-var-map.mjs. If the map is right, the engine has the fault: do not change the map to hide it.')
     process.exit(1)
   }
   const n = Object.keys(PROOFS).length + 2
   console.log(QUICK
-    ? `✓ data variable map, the engine runs (--quick): no count of the ${n} is passed by the sample. The full run is the proof.`
-    : `✓ data variable map, the engine runs: ${n} of ${n} axis counts equal what the engine reaches.`)
+    ? `✓ data variable map, the engine runs (--quick): the sample reaches no cell the ${n} axes do not list. The full run is the proof.`
+    : `✓ data variable map, the engine runs: on ${n} of ${n} axes the cells the engine reaches equal the members the map lists, cell for cell.`)
 }
