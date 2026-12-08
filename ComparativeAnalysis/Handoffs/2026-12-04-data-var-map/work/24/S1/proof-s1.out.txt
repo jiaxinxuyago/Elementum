@@ -1,0 +1,4 @@
+1. S1 units read back with unit(): 185 of 185 equal the code words, 0 differences, 12 variables: 12
+2. main's variables unchanged: 194 of 194 (7610 units), changed 0. New variables: 12 (12 of them S1). out_of_reach equal: true. Counts: main {"variables":194,"units":7610,"out_of_reach":228}, now {"variables":206,"units":7795,"out_of_reach":228}
+3. fill-ins: 8 of 8 resolve to the words the code builds
+PASS

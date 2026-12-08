@@ -1,0 +1,61 @@
+B26 S2 proof, 2026-12-08, worktree HEAD fbedeb41
+1. New units read back with unit() from Elementum_App/src/content/reading-content.json
+   units of the ten variables in the file: 37, each used by a case: 37
+   comparisons (station unit filled with real values against the app code's own expression): 815
+   differences: 17
+   code.depthResolve.stars_claim > many (as read from the code)
+    app:     "{Count} guests sit in your chart."
+    station: "{Count} guests sits in your chart."
+   code.depthResolve.WHEN > now_next (as read from the code)
+    app:     "this decade and the next"
+    station: "this decade and the nexT"
+   stars_claim n=0 helper=false
+    app:     "No guests sit in your chart."
+    station: "No guests sits in your chart."
+   stars_claim n=2 helper=false
+    app:     "Two guests sit in your chart."
+    station: "Two guests sits in your chart."
+   stars_claim n=3 helper=false
+    app:     "Three guests sit in your chart."
+    station: "Three guests sits in your chart."
+   stars_claim n=4 helper=false
+    app:     "Four guests sit in your chart."
+    station: "Four guests sits in your chart."
+   stars_claim n=5 helper=false
+    app:     "Five guests sit in your chart."
+    station: "Five guests sits in your chart."
+   stars_claim n=6 helper=false
+    app:     "Six guests sit in your chart."
+    station: "Six guests sits in your chart."
+   stars_claim n=7 helper=false
+    app:     "Seven guests sit in your chart."
+    station: "Seven guests sits in your chart."
+   stars_claim n=8 helper=false
+    app:     "Eight guests sit in your chart."
+    station: "Eight guests sits in your chart."
+   stars_claim n=9 helper=false
+    app:     "Nine guests sit in your chart."
+    station: "Nine guests sits in your chart."
+   stars_claim n=10 helper=false
+    app:     "Ten guests sit in your chart."
+    station: "Ten guests sits in your chart."
+   stars_claim n=11 helper=false
+    app:     "Eleven guests sit in your chart."
+    station: "Eleven guests sits in your chart."
+   stars_claim n=12 helper=false
+    app:     "Twelve guests sit in your chart."
+    station: "Twelve guests sits in your chart."
+   stars_claim n=13 helper=false
+    app:     "13 guests sit in your chart."
+    station: "13 guests sits in your chart."
+   stars_claim n=14 helper=false
+    app:     "14 guests sit in your chart."
+    station: "14 guests sits in your chart."
+   WHEN "now next"
+    app:     "this decade and the next"
+    station: "this decade and the nexT"
+2. Units already in main's file (origin/main fbedeb41)
+   main: 7610 units of 194 variables. now: 7647 units of 204 variables
+   main's variables changed: 0
+   variables added: 10 (code.ChaptersViews.year_head, code.ChaptersViews.years_lock, code.chaptersResolve.brings, code.chaptersResolve.claim, code.chaptersResolve.decade_label, code.depthResolve.WHEN, code.depthResolve.missing_label, code.depthResolve.rescue_label, code.depthResolve.shareWords, code.depthResolve.stars_claim), 37 units
+   out_of_reach the same: true

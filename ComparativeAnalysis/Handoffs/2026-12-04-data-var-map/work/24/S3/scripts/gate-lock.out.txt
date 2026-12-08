@@ -1,0 +1,3 @@
+✗ lock.whole_year: unknown family "lock" · slot {year} is not allowed in lock
+✗ gate-lock.json: 1 units, 1 failing
+exit 1
