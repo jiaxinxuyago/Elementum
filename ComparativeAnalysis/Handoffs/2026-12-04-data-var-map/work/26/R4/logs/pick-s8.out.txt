@@ -1,0 +1,51 @@
+cherry-pick -n 2b415d32: exit 1 (13 paths in conflict)
+variables.json: 10 records taken from 2b415d32 (code.chaptersResolve.LAND_VERB, code.almanac.RARITY, code.CompatB1.TIE, code.yearSign.YEAR_ANIMAL, code.AlmanacViews.CUE, code.yearReactions.REACTION_ID, code.almanac.BOND_KIND, code.heluo.GRID, code.ProfileScreen.energy_current, code.ChartResonanceScreen.HOURS), 15 records of HEAD differ from the commit's parent and are kept, 334 the same on all sides
+  hand-kept: Reading/Database/datamap/variables.json
+  hand-kept: Reading/Database/templates/by_axis/json/00_NAMED/ANIMAL/animals.json
+  hand-kept: Reading/Database/templates/by_axis/json/00_NAMED/BRANCH/branches.json
+  hand-kept: Reading/Database/templates/by_axis/json/00_NAMED/DOMAIN_STATE/domain_states.json
+  hand-kept: Reading/Database/templates/by_axis/json/00_NAMED/EVENT_KIND/event_kinds.json
+  hand-kept: Reading/Database/templates/by_axis/json/00_NAMED/HEXAGRAM/hexagrams.json
+  hand-kept: Reading/Database/templates/by_axis/json/00_NAMED/LEAD_KIND/lead_kinds.json
+  hand-kept: Reading/Database/templates/by_axis/json/00_NAMED/PAIR_RELATION/pair_relations.json
+  hand-kept: Reading/Database/templates/by_axis/json/00_NAMED/POLARITY/polarities.json
+  hand-kept: Reading/Database/templates/by_axis/json/00_NAMED/YEAR_REACTION/year_reactions.json
+  10 hand-kept files from the commit, 70 generated files put back to HEAD's for the tools to write
+  map1 exit 0:   wrote 58, unchanged 1361. Writers: docs 3, xlsx 1, dev 1, station 1412
+  twin exit 0:   215 files written again
+  map2 exit 0:   wrote 0, unchanged 1419. Writers: docs 3, xlsx 1, dev 1, station 1412
+  map3 exit 0:   wrote 0, unchanged 1419. Writers: docs 3, xlsx 1, dev 1, station 1412
+  map-check exit 0:   815 generated files agree with the source. Writers: docs 3, xlsx 1, dev 1, station 1412
+  content exit 0: wrote Elementum_App/src/content/reading-content.json (8710 units of 282 variables, 1.70 MB; 0 units with no member, 0 addressed by their slot name)
+  content-check exit 0: reading-content.json is current (8710 units of 282 variables, 1.70 MB).
+  lock-check exit 0: Every locked word is as moved from code (1100 words).
+  sync-check exit 0: The md twins agree with the station: 284 twins, 7819 editable words, the sync base is current, every generated file is as a tool wrote it, and every c
+  committed e1d7ebee: B26 S8: station files beside the cards for 10 code-held variables (00_ station files, part
+cherry-pick -n de63bfd5: exit 1 (9 paths in conflict)
+variables.json: 2 records taken from de63bfd5 (code.almanac.BOND_KIND, code.ProfileScreen.energy_current), 15 records of HEAD differ from the commit's parent and are kept, 342 the same on all sides
+  hand-kept: Reading/Database/datamap/variables.json
+  1 hand-kept files from the commit, 17 generated files put back to HEAD's for the tools to write
+  map1 exit 0:   wrote 14, unchanged 1405. Writers: docs 3, xlsx 1, dev 1, station 1412
+  twin exit 0:   207 files written again
+  map2 exit 0:   wrote 0, unchanged 1419. Writers: docs 3, xlsx 1, dev 1, station 1412
+  map3 exit 0:   wrote 0, unchanged 1419. Writers: docs 3, xlsx 1, dev 1, station 1412
+  map-check exit 0:   815 generated files agree with the source. Writers: docs 3, xlsx 1, dev 1, station 1412
+  content exit 0: wrote Elementum_App/src/content/reading-content.json (8710 units of 282 variables, 1.70 MB; 0 units with no member, 0 addressed by their slot name)
+  content-check exit 0: reading-content.json is current (8710 units of 282 variables, 1.70 MB).
+  lock-check exit 0: Every locked word is as moved from code (1100 words).
+  sync-check exit 0: The md twins agree with the station: 284 twins, 7819 editable words, the sync base is current, every generated file is as a tool wrote it, and every c
+  committed f50f61ac: B26 S8: the labels of the current's two choices listed under the energy current record
+cherry-pick -n 3a444ec0: exit 1 (9 paths in conflict)
+variables.json: 2 records taken from 3a444ec0 (code.yearReactions.REACTION_ID, code.almanac.BOND_KIND), 15 records of HEAD differ from the commit's parent and are kept, 342 the same on all sides
+  hand-kept: Reading/Database/datamap/variables.json
+  1 hand-kept files from the commit, 20 generated files put back to HEAD's for the tools to write
+  map1 exit 0:   wrote 17, unchanged 1402. Writers: docs 3, xlsx 1, dev 1, station 1412
+  twin exit 0:   207 files written again
+  map2 exit 0:   wrote 0, unchanged 1419. Writers: docs 3, xlsx 1, dev 1, station 1412
+  map3 exit 0:   wrote 0, unchanged 1419. Writers: docs 3, xlsx 1, dev 1, station 1412
+  map-check exit 0:   815 generated files agree with the source. Writers: docs 3, xlsx 1, dev 1, station 1412
+  content exit 0: wrote Elementum_App/src/content/reading-content.json (8710 units of 282 variables, 1.70 MB; 0 units with no member, 0 addressed by their slot name)
+  content-check exit 0: reading-content.json is current (8710 units of 282 variables, 1.70 MB).
+  lock-check exit 0: Every locked word is as moved from code (1100 words).
+  sync-check exit 0: The md twins agree with the station: 284 twins, 7819 editable words, the sync base is current, every generated file is as a tool wrote it, and every c
+  committed 27885547: B26 S8: the places where a name is only a key of the engine go under engine_keys, off the 

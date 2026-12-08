@@ -1,4 +1,6 @@
-// B26 S8 proof (PLAN.md section 5, S batches). Run: node proof.mjs <worktree root> [<base ref>] [<main ref>]
+// B26 S8 proof (PLAN.md section 5, S batches). Run: node proof.mjs <worktree root> [<base ref>] [<main ref>] [--stack]
+// --stack: on a stack merged with another batch, the rules that only hold for S8 alone are told and not failed (the
+// file holds no new units but S8's, no other record changed, no tool changed). A union check of the merge replaces them.
 // 1. Every new unit, read back with unit() from the built content file through the loader, equals the words the app
 //    code holds, for every member and form of the 10 variables. The code side is taken by a route of its own, not the
 //    one that wrote the station (spec.mjs reads the syntax tree): an exported table is imported, a table that is not
@@ -15,13 +17,16 @@ import { execFileSync } from 'node:child_process';
 import { createRequire } from 'node:module';
 
 const root = path.resolve(process.argv[2]);
-const BASE = process.argv[3] || '1482a04d';
-const MAIN = process.argv[4] || 'origin/main';
+const STACK = process.argv.includes('--stack');
+const ARGS = process.argv.slice(2).filter((a) => a !== '--stack');
+const BASE = ARGS[1] || '1482a04d';
+const MAIN = ARGS[2] || 'origin/main';
 const SRC = path.join(root, 'Elementum_App/src');
 const require = createRequire('/home/user/elementum/Elementum_App/package.json');
 const acorn = require('acorn'); const jsx = require('acorn-jsx'); const Parser = acorn.Parser.extend(jsx());
 const out = []; const say = (s) => { out.push(s); console.log(s); };
 let bad = 0; const fail = (s) => { bad++; if (bad <= 60) say(`  ✗ ${s}`); };
+let alone = 0; const failAlone = (s) => { if (STACK) { alone++; say(`  (stack) ${s}`); } else fail(s); };
 
 const { createReadingContent } = await import(path.join(SRC, 'content/readingContentLoader.js'));
 const content = JSON.parse(fs.readFileSync(path.join(SRC, 'content/reading-content.json'), 'utf8'));
@@ -186,9 +191,10 @@ const base = show(BASE);
 const baseIds = Object.keys(base.variables); let changed = 0;
 for (const id of baseIds) if (JSON.stringify(base.variables[id]) !== JSON.stringify(content.variables[id])) { changed++; fail(`${id} changed against the base`); }
 const added = Object.keys(content.variables).filter((id) => !(id in base.variables));
-if (JSON.stringify(added.sort()) !== JSON.stringify([...IDS].sort())) fail(`added variables: ${added.join(', ')}`);
-if (JSON.stringify(base.out_of_reach) !== JSON.stringify(content.out_of_reach)) fail('out_of_reach differs');
-if (content.counts.units - base.counts.units !== expected.size) fail(`the file grew by ${content.counts.units - base.counts.units} units, not ${expected.size}`);
+if (IDS.some((id) => !added.includes(id))) fail('a variable of S8 was in the base already');
+if (JSON.stringify(added.sort()) !== JSON.stringify([...IDS].sort())) failAlone(`${added.length - IDS.length} added variables are not of S8: ${added.filter((id) => !IDS.includes(id)).join(', ')}`);
+if (JSON.stringify(base.out_of_reach) !== JSON.stringify(content.out_of_reach)) failAlone('out_of_reach differs from the base');
+if (content.counts.units - base.counts.units !== expected.size) failAlone(`the file grew by ${content.counts.units - base.counts.units} units, not ${expected.size}`);
 say(`  base (${BASE}, the round 3 stack): ${base.counts.units} units of ${baseIds.length} variables, ${changed} changed. Now ${content.counts.units} units of ${content.counts.variables} variables: added ${added.length} variables, ${content.counts.units - base.counts.units} units. out_of_reach equal: ${JSON.stringify(base.out_of_reach) === JSON.stringify(content.out_of_reach)}.`);
 const main = show(MAIN); let mainChanged = 0;
 for (const id of Object.keys(main.variables)) if (JSON.stringify(main.variables[id]) !== JSON.stringify(content.variables[id])) { mainChanged++; fail(`${id} changed against main`); }
@@ -199,7 +205,7 @@ const diff = execFileSync('git', ['-C', root, 'diff', '--name-only', BASE, '--',
 const dirty = execFileSync('git', ['-C', root, 'status', '--porcelain', '--', 'Elementum_App'], { encoding: 'utf8' }).split('\n').filter(Boolean);
 const other = diff.filter((f) => !['Elementum_App/src/content/reading-content.json', 'Elementum_App/src/components/dev/dataVarMap.generated.json'].includes(f));
 say(`3. Elementum_App against ${BASE}: ${diff.length} files differ (${diff.join(', ') || 'none'}). Other than the content file and the dev map copy: ${other.length}. Uncommitted under Elementum_App: ${dirty.length}.`);
-for (const f of other) fail(`${f} differs from the base`);
+for (const f of other) failAlone(`${f} differs from the base`);
 
 // ======== 4. the ten records
 const vars = JSON.parse(fs.readFileSync(path.join(root, 'Reading/Database/datamap/variables.json'), 'utf8')).variables;
@@ -208,7 +214,7 @@ let places = 0; let keyPlaces = 0; let locked = 0; let otherRecords = 0;
 const { shownFromCode } = await import(path.join(root, 'Elementum_App/tools/datamap/load.mjs'));
 for (const v of vars) {
   const b = baseVars.find((x) => x.id === v.id);
-  if (!IDS.includes(v.id)) { if (JSON.stringify(b) !== JSON.stringify(v)) { otherRecords++; fail(`the record of ${v.id} changed`); } continue; }
+  if (!IDS.includes(v.id)) { if (JSON.stringify(b) !== JSON.stringify(v)) { otherRecords++; failAlone(`the record of ${v.id} changed`); } continue; }
   if (v.source.kind !== 'station' || !v.source.path.startsWith('00_NAMED/') || !/^candidates\.\w+$/.test(v.source.key)) fail(`${v.id}: source`);
   if (v.flags.includes('NOT_IN_STATION') || (v.flag_note || {}).NOT_IN_STATION) fail(`${v.id}: NOT_IN_STATION`);
   const mine = [...expected.keys()].filter((k) => k.startsWith(`${v.id} > `)).length;
@@ -236,6 +242,6 @@ for (const v of vars) {
 }
 say(`4. The ten records: the station is the source, NOT_IN_STATION off, units and written as the code gives, the lock base holds ${locked} words, ${places} code places under source.also and ${keyPlaces} under engine_keys each name a line that holds a word of the variable (and the name given), none under both, and the lock reads the files of source.also only. Every other field the map counts by is unchanged. Other records changed: ${otherRecords}.`);
 
-say(bad ? `FAIL: ${bad} problems` : `PASS: ${expected.size} units of 10 variables equal the code (${n.tables} table comparisons, ${n.run} words given by the engine on ${charts} invented charts), the base and main unchanged.`);
-fs.writeFileSync(path.join(path.dirname(new URL(import.meta.url).pathname), process.env.PROOF_OUT || 'proof.out.txt'), out.join('\n') + '\n');
+say(bad ? `FAIL: ${bad} problems` : `PASS: ${expected.size} units of 10 variables equal the code (${n.tables} table comparisons, ${n.run} words given by the engine on ${charts} invented charts), the base and main unchanged.${STACK ? ` On a merged stack: ${alone} lines above are another batch's and are for the union check.` : ''}`);
+fs.writeFileSync(path.join(path.dirname(new URL(import.meta.url).pathname), process.env.PROOF_OUT || (STACK ? 'proof-stack.out.txt' : 'proof.out.txt')), out.join('\n') + '\n');
 process.exit(bad ? 1 : 0);

@@ -1,0 +1,7 @@
+base: 338 files, head: 338 files
+files only in the base: 0. Only in the head: 0.
+paired by the name without its hash: 338. The hash in the name differs on 25. The same content once each hashed name is read without its hash: 336. Different: 2.
+  assets/dataVarMap.generated.json: assets/dataVarMap.generated-CYLLo5t8.json (913041 bytes) against assets/dataVarMap.generated-ZMpHmm18.json (934494 bytes)
+  sw.js: the cache list holds 53 entries in the base and 53 in the head, the same files once each hashed name is read without its hash: true. The revision differs on 1: index.html (the page names the hashed chunks). The rest of the file, read as its syntax tree with the list sorted and the minifier's short local names read by their order: the same.
+  the dev map data: the keys hash, totals, variables differ. 20 of 359 records changed: code.chartDepth.STRUCTURE_NAME, code.positions.GATES, code.MergedViews.pillOf, code.positions.DOMAIN_TAXONOMY, code.depthResolve.statusLabel, code.depthResolve.need_label, code.depthResolve.bond_label, code.BlueprintFigures.TIE_ZH, code.chaptersResolve.LAND_VERB, code.domainsResolve.OWN, code.almanac.RARITY, code.CompatB1.TIE, code.AlmanacViews.energy_row, code.yearSign.YEAR_ANIMAL, code.AlmanacViews.CUE, code.yearReactions.REACTION_ID, code.almanac.BOND_KIND, code.heluo.GRID, code.ProfileScreen.energy_current, code.ChartResonanceScreen.HOURS.
+PASS: the only differences are the dev map data and the cache list of the service worker.

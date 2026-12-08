@@ -1,0 +1,259 @@
+scratch worktree of 27885547
+== A. The map tools, the twin tool, the content tool and the sync: no mode changes a station word
+$ node tools/build-template-twins.mjs
+  exit 0
+  the 9 station files: byte for byte the same
+$ node tools/build-template-twins.mjs --restore
+  exit 0
+  the 9 station files: byte for byte the same
+$ node tools/build-data-var-map.mjs
+  exit 0
+  the 9 station files: byte for byte the same
+$ node tools/build-data-var-map.mjs --check
+  exit 0
+  the 9 station files: byte for byte the same
+$ node tools/build-reading-content.mjs
+  exit 0
+$ node tools/build-reading-content.mjs --check
+  exit 0
+  the 9 station files: byte for byte the same
+$ node tools/sync-md-to-station.mjs --dry
+  exit 0
+  the 9 station files: byte for byte the same
+$ node tools/sync-md-to-station.mjs --check
+  exit 0
+  the 9 station files: byte for byte the same
+$ node tools/sync-md-to-station.mjs
+  exit 0
+  the 9 station files: byte for byte the same
+$ node tools/sync-md-to-station.mjs --no-code
+  exit 0
+  the 9 station files: byte for byte the same
+$ node tools/datamap/lockBase.mjs --check
+  exit 0
+$ node tools/datamap/members.mjs
+  exit 0
+$ node tools/datamap/members.mjs --write
+  exit 0
+  the 9 station files: byte for byte the same
+$ node tools/qa-data-var-map.mjs
+  exit 0
+  |   No warning of the recount.
+  git status of the worktree after A: 0 files changed
+== A2. The six generators and the export check, every mode, each from the committed tree: the 9 files stay as they are
+  node tools/build-almanac-content.mjs: exit 0, 0 files of the tree changed, the 9 files the same
+  node tools/build-almanac-content.mjs --check: exit 0, 0 files of the tree changed, the 9 files the same
+  node tools/build-almanac-content.mjs --adopt: exit 0, 1 files of the tree changed [Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json], the 9 files the same
+  node tools/build-chapters-content.mjs: exit 0, 0 files of the tree changed, the 9 files the same
+  node tools/build-chapters-content.mjs --check: exit 0, 0 files of the tree changed, the 9 files the same
+  node tools/build-chapters-content.mjs --adopt: exit 1, 0 files of the tree changed, the 9 files the same
+  node tools/build-chapters-content.mjs --all: exit 0, 0 files of the tree changed, the 9 files the same
+  node tools/build-chapters-content.mjs --fix: exit 1, 0 files of the tree changed, the 9 files the same
+  node tools/build-chapters-content.mjs --polish: exit 1, 0 files of the tree changed, the 9 files the same
+  node tools/build-chapters-content.mjs --retire: exit 0, 0 files of the tree changed, the 9 files the same
+  node tools/build-chapters-content.mjs --why: exit 0, 0 files of the tree changed, the 9 files the same
+  node tools/build-depth-content.mjs: exit 0, 0 files of the tree changed, the 9 files the same
+  node tools/build-depth-content.mjs --check: exit 0, 0 files of the tree changed, the 9 files the same
+  node tools/build-depth-content.mjs --adopt: exit 1, 0 files of the tree changed, the 9 files the same
+  node tools/build-domains-content.mjs: exit 0, 0 files of the tree changed, the 9 files the same
+  node tools/build-domains-content.mjs --check: exit 0, 0 files of the tree changed, the 9 files the same
+  node tools/build-stars-content.mjs: exit 0, 0 files of the tree changed, the 9 files the same
+  node tools/build-stars-content.mjs --check: exit 0, 0 files of the tree changed, the 9 files the same
+  node tools/build-stars-content.mjs --adopt: exit 1, 0 files of the tree changed, the 9 files the same
+  node tools/build-stars-content.mjs --all: exit 0, 0 files of the tree changed, the 9 files the same
+  node tools/build-stars-content.mjs --why: exit 0, 0 files of the tree changed, the 9 files the same
+  node tools/build-year-content.mjs: exit 0, 0 files of the tree changed, the 9 files the same
+  node tools/build-year-content.mjs --check: exit 0, 0 files of the tree changed, the 9 files the same
+  node tools/build-year-content.mjs --adopt: exit 0, 0 files of the tree changed, the 9 files the same
+  node tools/build-year-content.mjs --gate: exit 1, 0 files of the tree changed, the 9 files the same
+  node tools/build-dm-pools.mjs: exit 0, 0 files of the tree changed, the 9 files the same
+  node tools/build-dm-pools.mjs --check: exit 0, 0 files of the tree changed, the 9 files the same
+  node tools/build-push-copy.mjs: exit 0, 0 files of the tree changed, the 9 files the same
+  node tools/export-reading-templates.mjs: exit 0, 0 files of the tree changed, the 9 files the same
+  node tools/export-reading-templates.mjs --check: exit 0, 0 files of the tree changed, the 9 files the same
+  not run: export-reading-templates.mjs --harvest (the rules forbid it: by its code it deletes the whole by_axis/json tree and builds it again from code)
+== B. A locked word edited in the md: refused, the station keeps the word
+  edits in the md: by_axis/md/00_NAMED/EVENT_KIND/event_kinds.md:1
+  edits in the md: by_axis/md/00_NAMED/HEXAGRAM/hexagrams.md:1
+  edits in the md: by_axis/md/00_NAMED/LEAD_KIND/lead_kinds.md:1
+$ node tools/sync-md-to-station.mjs
+  exit 1
+  | ✗ 3 md twins have a read-only part changed by hand. Only the Words column of "Reading words (editable)" is synced, so nothing of these twins was written:
+  |     by_axis/md/00_NAMED/EVENT_KIND/event_kinds.md
+  |       line 19: | `land_verb.clash` · read-only: still shown from Elementum_App/src/components/reading/chaptersResolve.js, Elementum_App/src/components/dash…
+  |       missing: | `land_verb.clash` · read-only: still shown from Elementum_App/src/components/reading/chaptersResolve.js, Elementum_App/src/compon…
+  |       line 19, land_verb.clash: the app still shows this word from Elementum_App/src/components/reading/chaptersResolve.js, Elementum_App/src/components/dashboard/almanac/almanacResolve.js, so an edit here would never reach a reader. It is not synced. The word
+  |     by_axis/md/00_NAMED/HEXAGRAM/hexagrams.md
+  |       line 31: | `name_zh["13"]` · read-only: still shown from Elementum_App/src/engine/almanac/heluo.js, Elementum_App/src/engine/almanac/yearReactions.js…
+  |       missing: | `name_zh["13"]` · read-only: still shown from Elementum_App/src/engine/almanac/heluo.js, Elementum_App/src/engine/almanac/yearRea…
+  the 9 station files: byte for byte the same
+$ node tools/sync-md-to-station.mjs --check
+  exit 1
+  | ✗ 6 md twins are not what the twin tool writes from the JSON (a read-only part, or a twin missing). Run node tools/sync-md-to-station.mjs: it names a read-only part changed by hand, else it writes the twins again.
+  |   by_axis/md/00_NAMED/EVENT_KIND/event_kinds.md: line 19, "| `land_verb.clash` · read-only: still shown from Elementum_App/src/co…"
+  |   line 19, land_verb.clash: the app still shows this word from Elementum_App/src/components/reading/chaptersResolve.js, Elementum_App/src/components/dashboard/almanac/almanacResolve.js, so an edit here would never reach a reader. It is not synced. The word bec
+  |   by_axis/md/00_NAMED/HEXAGRAM/hexagrams.md: line 31, "| `name_zh["13"]` · read-only: still shown from Elementum_App/src/engi…"
+$ node tools/build-template-twins.mjs
+  exit 1
+  | ✗ 3 md twins hold a change made by hand that is not in the JSON:
+  |     by_axis/md/00_NAMED/EVENT_KIND/event_kinds.md
+  the 9 station files: byte for byte the same
+  the three edits still in the md (the twin tool did not write over them): 3
+  content file: unchanged
+$ node tools/sync-md-to-station.mjs --check
+  exit 0
+== C. A locked word changed, removed or renamed in the JSON by hand: the content tool refuses, the checks fail
+  C1. changed: pair_relations.json tie.same.said
+$ node tools/build-reading-content.mjs
+  exit 1
+  | ✗ 1 locked word in the station is not as moved from code (B26 lock). The app still shows the code's words, so the content file keeps them as they were:
+  |   00_NAMED/PAIR_RELATION/pair_relations.json · tie.same.said (code.CompatB1.TIE): the station word "You match, checker" is not the word that was moved from code. The app still shows this word from Elementum_App/src/components/dashboard/tabs/CompatB1.jsx. Put 
+$ node tools/build-reading-content.mjs --check
+  exit 1
+  | ✗ 1 locked word in the station is not as moved from code (B26 lock). The app still shows the code's words, so the content file keeps them as they were:
+  |   00_NAMED/PAIR_RELATION/pair_relations.json · tie.same.said (code.CompatB1.TIE): the station word "You match, checker" is not the word that was moved from code. The app still shows this word from Elementum_App/src/components/dashboard/tabs/CompatB1.jsx. Put 
+$ node tools/sync-md-to-station.mjs --check
+  exit 1
+  | ✗ 1 md twin is not what the twin tool writes from the JSON (a read-only part, or a twin missing). Run node tools/sync-md-to-station.mjs: it names a read-only part changed by hand, else it writes the twins again.
+  |   by_axis/md/00_NAMED/PAIR_RELATION/pair_relations.md
+  content file: unchanged
+  C2. removed: hexagrams.json name_zh.64
+$ node tools/build-data-var-map.mjs --check
+  exit 0
+$ node tools/build-reading-content.mjs --check
+  exit 1
+  | ✗ 1 locked word in the station is not as moved from code (B26 lock). The app still shows the code's words, so the content file keeps them as they were:
+  |   00_NAMED/HEXAGRAM/hexagrams.json · name_zh["64"] (code.heluo.GRID): the station word is in the lock base, and no slot of the map reaches it now (the key was renamed or removed). The app still shows this word from Elementum_App/src/engine/almanac/heluo.js, E
+  content file: unchanged
+  C3. renamed: event_kinds.json sign_zh.frame 半合 to 半合局
+$ node tools/build-data-var-map.mjs --check
+  exit 0
+$ node tools/build-reading-content.mjs --check
+  exit 1
+  | ✗ 2 locked words in the station are not as moved from code (B26 lock). The app still shows the code's words, so the content file keeps them as they were:
+  |   00_NAMED/EVENT_KIND/event_kinds.json · sign_zh.frame["半合局"] (code.almanac.BOND_KIND): the station word "半合" has no lock base: the record does not say what was moved. The app still shows this word from Elementum_App/src/engine/depth/chartDepth.js, 
+  |   00_NAMED/EVENT_KIND/event_kinds.json · sign_zh.frame["半合"] (code.almanac.BOND_KIND): the station word is in the lock base, and no slot of the map reaches it now (the key was renamed or removed). The app still shows this word from Elementum_App/src/engin
+  content file: unchanged
+$ node tools/build-reading-content.mjs --check
+  exit 0
+== D. The lock taken off two variables (as their screen batch will), then md edits synced: only the edited words change
+$ node tools/build-data-var-map.mjs
+  exit 0
+$ node tools/build-template-twins.mjs
+  exit 0
+$ node tools/build-data-var-map.mjs
+  exit 0
+$ node tools/build-reading-content.mjs
+  exit 0
+  locked rows now: by_axis/md/00_NAMED/EVENT_KIND/event_kinds.md:6
+  locked rows now: by_axis/md/00_NAMED/HEXAGRAM/hexagrams.md:0
+  the 9 station files: byte for byte the same
+$ node tools/sync-md-to-station.mjs
+  exit 0
+  | wrote by_axis/json/00_NAMED/EVENT_KIND/event_kinds.json sign_zh.frame["半合"] (code.almanac.BOND_KIND): "半合" -> "半合局". The old word is kept at __ore.retired_2026-12-08_md_edit["sign_zh.frame[\"半合\"]"].
+  | wrote by_axis/json/00_NAMED/HEXAGRAM/hexagrams.json name_zh["13"] (code.heluo.GRID): "同人" -> "同人卦". The old word is kept at __ore.retired_2026-12-08_md_edit["name_zh[\"13\"]"].
+  the 9 station files: DIFFER
+  changed 00_NAMED/EVENT_KIND/event_kinds.json /candidates/sign_zh/frame/半合: "半合" -> "半合局"
+  added 00_NAMED/EVENT_KIND/event_kinds.json /candidates/__ore/retired_2026-12-08_md_edit/sign_zh.frame["半合"] "半合"
+  added 00_NAMED/EVENT_KIND/event_kinds.json /$provenance/2/date "2026-12-08"
+  added 00_NAMED/EVENT_KIND/event_kinds.json /$provenance/2/field "candidates.sign_zh.frame[\"半合\"]"
+  added 00_NAMED/EVENT_KIND/event_kinds.json /$provenance/2/ruling "Owner Q37 (7 December 2026, \"Edit md, sync to JSON\"): the owner replaced the 
+  added 00_NAMED/EVENT_KIND/event_kinds.json /$provenance/2/md "Reading/Database/templates/by_axis/md/00_NAMED/EVENT_KIND/event_kinds.md"
+  added 00_NAMED/EVENT_KIND/event_kinds.json /$provenance/2/older_words_to "candidates.__ore.retired_2026-12-08_md_edit[\"sign_zh.frame[\\\"半合\\\"]\"]"
+  changed 00_NAMED/HEXAGRAM/hexagrams.json /candidates/name_zh/13: "同人" -> "同人卦"
+  added 00_NAMED/HEXAGRAM/hexagrams.json /candidates/__ore/retired_2026-12-08_md_edit/name_zh["13"] "同人"
+  added 00_NAMED/HEXAGRAM/hexagrams.json /$provenance/1/date "2026-12-08"
+  added 00_NAMED/HEXAGRAM/hexagrams.json /$provenance/1/field "candidates.name_zh[\"13\"]"
+  added 00_NAMED/HEXAGRAM/hexagrams.json /$provenance/1/ruling "Owner Q37 (7 December 2026, \"Edit md, sync to JSON\"): the owner replaced the 
+  added 00_NAMED/HEXAGRAM/hexagrams.json /$provenance/1/md "Reading/Database/templates/by_axis/md/00_NAMED/HEXAGRAM/hexagrams.md"
+  added 00_NAMED/HEXAGRAM/hexagrams.json /$provenance/1/older_words_to "candidates.__ore.retired_2026-12-08_md_edit[\"name_zh[\\\"13\\\"]\"]"
+  leaves compared: 342, differences: 14
+  station: sign_zh.frame = {"半合":"半合局","三合":"三合"} | name_zh.13 = "同人卦"
+  content: frame 半合 = "半合局" | hexagram 13 = "同人卦"
+  event_kinds.json keys of candidates: land_verb, sign_zh, __ore | land_verb: Strikes, Grinds against, Wears at, Ties into, Joins, Repeats | $provenance rows: 3
+  hexagrams.json: names 64 | __ore: {"retired_2026-12-08_md_edit":{"name_zh[\"13\"]":"同人"}}
+  content file units: 8710 variables: 282
+$ node tools/sync-md-to-station.mjs --check
+  exit 0
+== E. A clash (the same word changed in the md and in the JSON), then --keep md and --keep json
+$ node tools/sync-md-to-station.mjs
+  exit 1
+  | ✗ 1 word was changed in the md and in the JSON since the twin was last written. Nothing was written for it:
+  |     by_axis/md/00_NAMED/HEXAGRAM/hexagrams.md line 82, name_zh["64"]
+  |   To settle one, choose the word to keep: node tools/sync-md-to-station.mjs --keep md <twin> <key> writes the md word into the JSON (the JSON word goes to __ore, or the key comes back if the JSON removed it). node tools/sync-md-to-station.mjs --keep json <twin
+  | ✗ 1 md twin holds a change made by hand that is not in the JSON:
+  |     by_axis/md/00_NAMED/HEXAGRAM/hexagrams.md
+  |   A word typed in a twin goes into the JSON through the sync: run node tools/sync-md-to-station.mjs (it runs this tool after). A read-only part changed by hand is never written over: put it back as it was, or run this tool with --restore.
+  the 9 station files: byte for byte the same
+$ node tools/sync-md-to-station.mjs --keep md 00_NAMED/HEXAGRAM/hexagrams.md name_zh["64"]
+  exit 0
+  | wrote by_axis/json/00_NAMED/HEXAGRAM/hexagrams.json name_zh["64"] (code.heluo.GRID): "未济, JSON side" -> "未济, md side". The old word is kept at __ore.retired_2026-12-08_md_edit["name_zh[\"64\"]"].
+  the 9 station files: DIFFER
+  changed 00_NAMED/HEXAGRAM/hexagrams.json /candidates/name_zh/64: "未济, JSON side" -> "未济, md side"
+  added 00_NAMED/HEXAGRAM/hexagrams.json /candidates/__ore/retired_2026-12-08_md_edit/name_zh["64"] "未济, JSON side"
+  added 00_NAMED/HEXAGRAM/hexagrams.json /$provenance/2/date "2026-12-08"
+  added 00_NAMED/HEXAGRAM/hexagrams.json /$provenance/2/field "candidates.name_zh[\"64\"]"
+  added 00_NAMED/HEXAGRAM/hexagrams.json /$provenance/2/ruling "Owner Q37 (7 December 2026, \"Edit md, sync to JSON\"): the owner replaced the 
+  added 00_NAMED/HEXAGRAM/hexagrams.json /$provenance/2/md "Reading/Database/templates/by_axis/md/00_NAMED/HEXAGRAM/hexagrams.md"
+  added 00_NAMED/HEXAGRAM/hexagrams.json /$provenance/2/older_words_to "candidates.__ore.retired_2026-12-08_md_edit[\"name_zh[\\\"64\\\"]\"]"
+  leaves compared: 354, differences: 7
+$ node tools/sync-md-to-station.mjs --keep json 00_NAMED/EVENT_KIND/event_kinds.md sign_zh.clash["六冲"]
+  exit 0
+  | kept the JSON word at by_axis/json/00_NAMED/EVENT_KIND/event_kinds.json sign_zh.clash["六冲"] (code.almanac.BOND_KIND). The md word "六冲, md side" is kept at __ore.retired_2026-12-08_md_edit["md: sign_zh.clash[\"六冲\"]"].
+  | put the JSON word back into by_axis/md/00_NAMED/EVENT_KIND/event_kinds.md line 25, sign_zh.clash["六冲"].
+  the 9 station files: DIFFER
+  added 00_NAMED/EVENT_KIND/event_kinds.json /candidates/__ore/retired_2026-12-08_md_edit/md: sign_zh.clash["六冲"] "六冲, md side"
+  added 00_NAMED/EVENT_KIND/event_kinds.json /$provenance/3/date "2026-12-08"
+  added 00_NAMED/EVENT_KIND/event_kinds.json /$provenance/3/field "candidates.sign_zh.clash[\"六冲\"]"
+  added 00_NAMED/EVENT_KIND/event_kinds.json /$provenance/3/ruling "Owner Q37: the owner kept the JSON word with --keep json, and tools/sync-md-to-
+  added 00_NAMED/EVENT_KIND/event_kinds.json /$provenance/3/md "Reading/Database/templates/by_axis/md/00_NAMED/EVENT_KIND/event_kinds.md"
+  added 00_NAMED/EVENT_KIND/event_kinds.json /$provenance/3/md_word_to "candidates.__ore.retired_2026-12-08_md_edit[\"md: sign_zh.clash[\\\"六冲\\\"]\"]"
+  leaves compared: 360, differences: 6
+$ node tools/sync-md-to-station.mjs --check
+  exit 0
+  the other 7 station files after D and E against A:
+    00_NAMED/LEAD_KIND/lead_kinds.json same
+    00_NAMED/PAIR_RELATION/pair_relations.json same
+    00_NAMED/ANIMAL/animals.json same
+    00_NAMED/DOMAIN_STATE/domain_states.json same
+    00_NAMED/YEAR_REACTION/year_reactions.json same
+    00_NAMED/POLARITY/polarities.json same
+    00_NAMED/BRANCH/branches.json same
+  event_kinds.json and hexagrams.json, every leaf after D and E against A:
+  changed 00_NAMED/EVENT_KIND/event_kinds.json /candidates/sign_zh/clash/六冲: "六冲" -> "六冲, JSON side"
+  changed 00_NAMED/EVENT_KIND/event_kinds.json /candidates/sign_zh/frame/半合: "半合" -> "半合局"
+  added 00_NAMED/EVENT_KIND/event_kinds.json /candidates/__ore/retired_2026-12-08_md_edit/sign_zh.frame["半合"] "半合"
+  added 00_NAMED/EVENT_KIND/event_kinds.json /candidates/__ore/retired_2026-12-08_md_edit/md: sign_zh.clash["六冲"] "六冲, md side"
+  added 00_NAMED/EVENT_KIND/event_kinds.json /$provenance/2/date "2026-12-08"
+  added 00_NAMED/EVENT_KIND/event_kinds.json /$provenance/2/field "candidates.sign_zh.frame[\"半合\"]"
+  added 00_NAMED/EVENT_KIND/event_kinds.json /$provenance/2/ruling "Owner Q37 (7 December 2026, \"Edit md, sync to JSON\"): the owner replaced the 
+  added 00_NAMED/EVENT_KIND/event_kinds.json /$provenance/2/md "Reading/Database/templates/by_axis/md/00_NAMED/EVENT_KIND/event_kinds.md"
+  added 00_NAMED/EVENT_KIND/event_kinds.json /$provenance/2/older_words_to "candidates.__ore.retired_2026-12-08_md_edit[\"sign_zh.frame[\\\"半合\\\"]\"]"
+  added 00_NAMED/EVENT_KIND/event_kinds.json /$provenance/3/date "2026-12-08"
+  added 00_NAMED/EVENT_KIND/event_kinds.json /$provenance/3/field "candidates.sign_zh.clash[\"六冲\"]"
+  added 00_NAMED/EVENT_KIND/event_kinds.json /$provenance/3/ruling "Owner Q37: the owner kept the JSON word with --keep json, and tools/sync-md-to-
+  added 00_NAMED/EVENT_KIND/event_kinds.json /$provenance/3/md "Reading/Database/templates/by_axis/md/00_NAMED/EVENT_KIND/event_kinds.md"
+  added 00_NAMED/EVENT_KIND/event_kinds.json /$provenance/3/md_word_to "candidates.__ore.retired_2026-12-08_md_edit[\"md: sign_zh.clash[\\\"六冲\\\"]\"]"
+  changed 00_NAMED/HEXAGRAM/hexagrams.json /candidates/name_zh/13: "同人" -> "同人卦"
+  changed 00_NAMED/HEXAGRAM/hexagrams.json /candidates/name_zh/64: "未济" -> "未济, md side"
+  added 00_NAMED/HEXAGRAM/hexagrams.json /candidates/__ore/retired_2026-12-08_md_edit/name_zh["13"] "同人"
+  added 00_NAMED/HEXAGRAM/hexagrams.json /candidates/__ore/retired_2026-12-08_md_edit/name_zh["64"] "未济, JSON side"
+  added 00_NAMED/HEXAGRAM/hexagrams.json /$provenance/1/date "2026-12-08"
+  added 00_NAMED/HEXAGRAM/hexagrams.json /$provenance/1/field "candidates.name_zh[\"13\"]"
+  added 00_NAMED/HEXAGRAM/hexagrams.json /$provenance/1/ruling "Owner Q37 (7 December 2026, \"Edit md, sync to JSON\"): the owner replaced the 
+  added 00_NAMED/HEXAGRAM/hexagrams.json /$provenance/1/md "Reading/Database/templates/by_axis/md/00_NAMED/HEXAGRAM/hexagrams.md"
+  added 00_NAMED/HEXAGRAM/hexagrams.json /$provenance/1/older_words_to "candidates.__ore.retired_2026-12-08_md_edit[\"name_zh[\\\"13\\\"]\"]"
+  added 00_NAMED/HEXAGRAM/hexagrams.json /$provenance/2/date "2026-12-08"
+  added 00_NAMED/HEXAGRAM/hexagrams.json /$provenance/2/field "candidates.name_zh[\"64\"]"
+  added 00_NAMED/HEXAGRAM/hexagrams.json /$provenance/2/ruling "Owner Q37 (7 December 2026, \"Edit md, sync to JSON\"): the owner replaced the 
+  added 00_NAMED/HEXAGRAM/hexagrams.json /$provenance/2/md "Reading/Database/templates/by_axis/md/00_NAMED/HEXAGRAM/hexagrams.md"
+  added 00_NAMED/HEXAGRAM/hexagrams.json /$provenance/2/older_words_to "candidates.__ore.retired_2026-12-08_md_edit[\"name_zh[\\\"64\\\"]\"]"
+  leaves compared: 342, differences: 28
+== F. After the sync: the map and its recount
+$ node tools/build-data-var-map.mjs --check
+  exit 0
+$ node tools/qa-data-var-map.mjs
+  exit 0
+  |   No warning of the recount.
+  obsolete row: "lives_in": "00_NAMED/EVENT_KIND/*.json · __ore.retired_2026-12-08_md_edit"
+  obsolete row: "lives_in": "00_NAMED/HEXAGRAM/*.json · __ore.retired_2026-12-08_md_edit"

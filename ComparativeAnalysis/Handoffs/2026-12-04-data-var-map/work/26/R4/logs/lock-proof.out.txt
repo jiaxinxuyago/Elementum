@@ -1,0 +1,97 @@
+scratch worktree of 27885547
+== 1. An md edit of one locked word of each batch: refused and named
+  edits in the md: gates.md 1 (S7, gate.year.name), animals.md 1 (S8, name.Rat)
+$ node tools/sync-md-to-station.mjs
+  exit 1
+  | ✗ 2 md twins have a read-only part changed by hand. Only the Words column of "Reading words (editable)" is synced, so nothing of these twins was written:
+  |       line 19: | `name.Rat` · read-only: still shown from Elementum_App/src/engine/almanac/yearSign.js, Elementum_App/src/components/dashboard/almanac/Alma…
+  |       missing: | `name.Rat` · read-only: still shown from Elementum_App/src/engine/almanac/yearSign.js, Elementum_App/src/components/dashboard/alm…
+  |       line 19: | `gate.year.name` · read-only: still shown from Elementum_App/src/content/positions.js, Elementum_App/src/engine/depth/chartDepth.js, Eleme…
+  |       missing: | `gate.year.name` · read-only: still shown from Elementum_App/src/content/positions.js, Elementum_App/src/engine/depth/chartDepth.…
+  | ✗ 2 md twins hold a change made by hand that is not in the JSON:
+  |       line 19, a read-only part: | `name.Rat` · read-only: still shown from Elementum_App/src/engine/almanac/yearSign.js, Elementum_A…
+  |       line 0, a read-only part: missing: | `name.Rat` · read-only: still shown from Elementum_App/src/engine/almanac/yearSign.js, El…
+  |       line 19, a read-only part: | `gate.year.name` · read-only: still shown from Elementum_App/src/content/positions.js, Elementum_A…
+  station JSON changed: 0 files. Content file: unchanged
+$ node tools/sync-md-to-station.mjs --check
+  exit 1
+  | ✗ 4 md twins are not what the twin tool writes from the JSON (a read-only part, or a twin missing). Run node tools/sync-md-to-station.mjs: it names a read-only part changed by hand, else it writes the twins again.
+  |   by_axis/md/00_NAMED/ANIMAL/animals.md: line 19, "| `name.Rat` · read-only: still shown from Elementum_App/src/engine/al…"
+  |   by_axis/md/00_NAMED/GATE/gates.md: line 19, "| `gate.year.name` · read-only: still shown from Elementum_App/src/con…"
+$ node tools/build-template-twins.mjs
+  exit 1
+  | ✗ 2 md twins hold a change made by hand that is not in the JSON:
+  |       line 19, a read-only part: | `name.Rat` · read-only: still shown from Elementum_App/src/engine/almanac/yearSign.js, Elementum_A…
+  |       line 0, a read-only part: missing: | `name.Rat` · read-only: still shown from Elementum_App/src/engine/almanac/yearSign.js, El…
+  the two typed words still in the md: 2
+  station JSON changed: 0 files. Content file: unchanged
+$ node tools/sync-md-to-station.mjs --check
+  exit 0
+== 2. A JSON hand edit of one locked word of each batch: refused and named
+  edits in the JSON: poles.json pill.grow.button (S7), lead_kinds.json rarity.punish.exact.year (S8)
+$ node tools/build-reading-content.mjs
+  exit 1
+  | ✗ 2 locked words in the station are not as moved from code (B26 lock). The app still shows the code's words, so the content file keeps them as they were:
+  |   00_NAMED/POLE/poles.json · pill.grow.button (code.MergedViews.pillOf): the station word "Grow it, checker" is not the word that was moved from code. The app still shows this word from Elementum_App/src/components/journey/MergedViews.jsx, Elementum_App/src/components/journey/WheelMotion.jsx, Eleme
+  |   00_NAMED/LEAD_KIND/lead_kinds.json · rarity.punish.exact.year (code.almanac.RARITY): the station word "once in 61 years" is not the word that was moved from code. The app still shows this word from Elementum_App/src/engine/almanac/index.js. Put the word back as it was moved. It can change once it
+$ node tools/build-reading-content.mjs --check
+  exit 1
+  | ✗ 2 locked words in the station are not as moved from code (B26 lock). The app still shows the code's words, so the content file keeps them as they were:
+  |   00_NAMED/POLE/poles.json · pill.grow.button (code.MergedViews.pillOf): the station word "Grow it, checker" is not the word that was moved from code. The app still shows this word from Elementum_App/src/components/journey/MergedViews.jsx, Elementum_App/src/components/journey/WheelMotion.jsx, Eleme
+  |   00_NAMED/LEAD_KIND/lead_kinds.json · rarity.punish.exact.year (code.almanac.RARITY): the station word "once in 61 years" is not the word that was moved from code. The app still shows this word from Elementum_App/src/engine/almanac/index.js. Put the word back as it was moved. It can change once it
+$ node tools/datamap/lockBase.mjs --check
+  exit 1
+  | ✗ 2 locked words in the station are not as moved from code (B26 lock). The app still shows the code's words, so the content file keeps them as they were:
+  |   00_NAMED/POLE/poles.json · pill.grow.button (code.MergedViews.pillOf): the station word "Grow it, checker" is not the word that was moved from code. The app still shows this word from Elementum_App/src/components/journey/MergedViews.jsx, Elementum_App/src/components/journey/WheelMotion.jsx, Eleme
+  |   00_NAMED/LEAD_KIND/lead_kinds.json · rarity.punish.exact.year (code.almanac.RARITY): the station word "once in 61 years" is not the word that was moved from code. The app still shows this word from Elementum_App/src/engine/almanac/index.js. Put the word back as it was moved. It can change once it
+$ node tools/sync-md-to-station.mjs --check
+  exit 1
+  | ✗ 2 md twins are not what the twin tool writes from the JSON (a read-only part, or a twin missing). Run node tools/sync-md-to-station.mjs: it names a read-only part changed by hand, else it writes the twins again.
+  | ✗ Reading/Database/templates/by_axis/md/_sync_base.json is not the sync base of the station of today. Run node tools/sync-md-to-station.mjs (or node tools/build-template-twins.mjs).
+  | ✗ 2 locked words in the station are not as moved from code (B26 lock). The app still shows the code's words, so the content file keeps them as they were:
+$ node tools/sync-md-to-station.mjs
+  exit 1
+  | ✗ 2 locked words in the station are not as moved from code (B26 lock). The app still shows the code's words, so the content file keeps them as they were:
+  |   00_NAMED/POLE/poles.json · pill.grow.button (code.MergedViews.pillOf): the station word "Grow it, checker" is not the word that was moved from code. The app still shows this word from Elementum_App/src/components/journey/MergedViews.jsx, Elementum_App/src/components/journey/WheelMotion.jsx, Eleme
+  |   00_NAMED/LEAD_KIND/lead_kinds.json · rarity.punish.exact.year (code.almanac.RARITY): the station word "once in 61 years" is not the word that was moved from code. The app still shows this word from Elementum_App/src/engine/almanac/index.js. Put the word back as it was moved. It can change once it
+  | ✗ 2 locked words in the station are not as moved from code (B26 lock). The app still shows the code's words, so the content file keeps them as they were:
+  the two edited words still in the JSON: 2
+  Content file: unchanged
+$ node tools/build-reading-content.mjs --check
+  exit 0
+$ node tools/datamap/lockBase.mjs --check
+  exit 0
+== 3. The two new fields on one map
+  3a. engine_keys added to a record that holds members_beside_axis (code.depthResolve.need_label): the tools take it
+$ node tools/build-data-var-map.mjs
+  exit 0
+  |   wrote 7, unchanged 1412. Writers: docs 3, xlsx 1, dev 1, station 1412
+$ node tools/build-template-twins.mjs
+  exit 0
+$ node tools/build-data-var-map.mjs --check
+  exit 0
+$ node tools/build-reading-content.mjs --check
+  exit 0
+$ node tools/datamap/lockBase.mjs --check
+  exit 0
+  files changed by 3a: dataVarMap.generated.json REA_03_generation_schema.xlsx _generated.json _recount.json variables.json REA_01_Archetype_System.md REA_03A_Data_Variable_Map_Pages.md REA_03_Reading_Generation_Schema.md 
+  station JSON changed: 0 files. Content file: unchanged
+  3b. every place of code.almanac.BOND_KIND moved from source.also to engine_keys, lock_base left: the map fails, so engine_keys holds no lock
+$ node tools/build-data-var-map.mjs --check
+  exit 1
+  |   a lock base with no lock: 1
+  3c. the same, and lock_base taken out too: the lock is off, and the words of sign_zh are editable in the md
+$ node tools/build-data-var-map.mjs
+  exit 0
+$ node tools/build-template-twins.mjs
+  exit 0
+$ node tools/build-data-var-map.mjs --check
+  exit 0
+  read-only rows in event_kinds.md: 6 (the six of land_verb, which keep their lock)
+  3d. S7's guard with engine_keys on the same record: a member beside the axis that is a member of the axis fails the map
+$ node tools/build-data-var-map.mjs --check
+  exit 1
+  |   members_beside_axis: 1
+  |     code.depthResolve.need_label: an object of a word (lower case, not a member of SHOWN) to why, on a record whose source is the station
+$ node tools/build-data-var-map.mjs --check
+  exit 0

@@ -1,0 +1,12 @@
+Merged head 27885547 against main 1a7dd45a, S7 1ab5853a, S8 3a444ec0
+1. The content file
+  main: 8403 units of 262 variables, 0 changed. Added: 20 variables, 125 units of S7 and 182 of S8, each variable word for word as in its batch's head. Now 8710 units of 282 variables. out_of_reach: main 228, now 229, the same as S7's head (229). S8's head holds main's.
+2. variables.json
+  20 records differ from main: the 10 of S7 and the 10 of S8, each equal to the record in its batch's head. The other 339 records and the keys outside the records are main's.
+3. Hand-kept files and generated files
+  141 files differ from main. Station files: 16 new (7 of S7, 9 of S8), each byte for byte its batch head's. Tools: load.mjs, templates.mjs, as in S7's head. The datamap README: as in S7's head. Files a tool writes: 121 (the content file and the dev map copy 2, the map's own outputs 4, cards and the index of axes 17, placeholder templates 20, md mirrors and their records 34, by_variable pages 41, REA documents 3).
+  under Elementum_App: Elementum_App/src/components/dev/dataVarMap.generated.json, Elementum_App/src/content/reading-content.json, Elementum_App/tools/datamap/load.mjs, Elementum_App/tools/datamap/templates.mjs
+4. The 20 records, with members_beside_axis (S7) and engine_keys (S8) in one map
+  the map loads with both fields. engine_keys: almanac.BOND_KIND 12, yearReactions.REACTION_ID 1. members_beside_axis: AlmanacViews.energy_row (row), depthResolve.need_label (rank, absent, frame).
+  20 of 20 records: the station is the source, NOT_IN_STATION off, the lock waits on the files of source.also and no other, no place under both lists, every unit on a member of its axis or on a member named beside it, the lock base holds 307 words, one a unit.
+PASS
