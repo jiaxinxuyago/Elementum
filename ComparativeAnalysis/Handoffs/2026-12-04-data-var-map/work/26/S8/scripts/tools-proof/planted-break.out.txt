@@ -1,0 +1,76 @@
+1a. Tables: every member and form against the code table (imported, or evaluated from its source text)
+  ✗ code.heluo.GRID > 62 > -: the file has "小過", the code "小过"
+  179 comparisons with the code tables, 179 distinct units. The 6 lower-case verbs of almanacResolve.js VERB equal the unit in lower case.
+1b. The engine run on invented charts: every word it gives equals the unit at its address
+  ✗ a year led by punish.month (伏吟) gives "once in 60 years", the file "once in 61 years" at punish exact.year
+  ✗ a year led by punish.year (伏吟) gives "once in 60 years", the file "once in 61 years" at punish exact.year
+  ✗ a year led by punish.year (伏吟) gives "once in 60 years", the file "once in 61 years" at punish exact.year
+  ✗ a year led by punish.day (伏吟) gives "once in 60 years", the file "once in 61 years" at punish exact.year
+  ✗ a year led by punish.month (伏吟) gives "once in 60 years", the file "once in 61 years" at punish exact.year
+  ✗ a year led by punish.day (伏吟) gives "once in 60 years", the file "once in 61 years" at punish exact.year
+  ✗ a year led by punish.year (伏吟) gives "once in 60 years", the file "once in 61 years" at punish exact.year
+  ✗ the year 2035 gives the hexagram 62 小过
+  ✗ a year led by punish.day (伏吟) gives "once in 60 years", the file "once in 61 years" at punish exact.year
+  ✗ a year led by punish.month (伏吟) gives "once in 60 years", the file "once in 61 years" at punish exact.year
+  ✗ a year led by punish.month (伏吟) gives "once in 60 years", the file "once in 61 years" at punish exact.year
+  ✗ the year 2030 gives the hexagram 62 小过
+  ✗ the year 2023 gives the hexagram 62 小过
+  ✗ a year led by punish.hour (伏吟) gives "once in 60 years", the file "once in 61 years" at punish exact.year
+  ✗ a year led by punish.day (伏吟) gives "once in 60 years", the file "once in 61 years" at punish exact.year
+  ✗ a year led by punish.year (伏吟) gives "once in 60 years", the file "once in 61 years" at punish exact.year
+  ✗ a year led by punish.hour (伏吟) gives "once in 60 years", the file "once in 61 years" at punish exact.year
+  ✗ the year 2026 gives the hexagram 62 小过
+  ✗ a year led by punish.day (伏吟) gives "once in 60 years", the file "once in 61 years" at punish exact.year
+  ✗ a year led by punish.year (伏吟) gives "once in 60 years", the file "once in 61 years" at punish exact.year
+  ✗ a year led by punish.hour (伏吟) gives "once in 60 years", the file "once in 61 years" at punish exact.year
+  ✗ a year led by punish.month (伏吟) gives "once in 60 years", the file "once in 61 years" at punish exact.year
+  ✗ a year led by punish.month (伏吟) gives "once in 60 years", the file "once in 61 years" at punish exact.year
+  ✗ a year led by punish.year (伏吟) gives "once in 60 years", the file "once in 61 years" at punish exact.year
+  ✗ a year led by punish.month (伏吟) gives "once in 60 years", the file "once in 61 years" at punish exact.year
+  ✗ a year led by punish.day (伏吟) gives "once in 60 years", the file "once in 61 years" at punish exact.year
+  ✗ the year 2020 gives the hexagram 62 小过
+  ✗ a year led by punish.year (伏吟) gives "once in 60 years", the file "once in 61 years" at punish exact.year
+  ✗ a year led by punish.hour (伏吟) gives "once in 60 years", the file "once in 61 years" at punish exact.year
+  ✗ a year led by punish.year (伏吟) gives "once in 60 years", the file "once in 61 years" at punish exact.year
+  ✗ a year led by punish.month (伏吟) gives "once in 60 years", the file "once in 61 years" at punish exact.year
+  ✗ a year led by punish.day (伏吟) gives "once in 60 years", the file "once in 61 years" at punish exact.year
+  ✗ a year led by punish.hour (伏吟) gives "once in 60 years", the file "once in 61 years" at punish exact.year
+  ✗ a year led by punish.year (伏吟) gives "once in 60 years", the file "once in 61 years" at punish exact.year
+  ✗ a year led by punish.day (伏吟) gives "once in 60 years", the file "once in 61 years" at punish exact.year
+  ✗ a year led by punish.day (伏吟) gives "once in 60 years", the file "once in 61 years" at punish exact.year
+  ✗ a year led by punish.year (伏吟) gives "once in 60 years", the file "once in 61 years" at punish exact.year
+  ✗ the year 2032 gives the hexagram 62 小过
+  ✗ the year 2020 gives the hexagram 62 小过
+  ✗ the year 2021 gives the hexagram 62 小过
+  ✗ the year 2033 gives the hexagram 62 小过
+  ✗ a year led by punish.year (伏吟) gives "once in 60 years", the file "once in 61 years" at punish exact.year
+  ✗ the year 2029 gives the hexagram 62 小过
+  ✗ a year led by punish.hour (伏吟) gives "once in 60 years", the file "once in 61 years" at punish exact.year
+  ✗ the year 2031 gives the hexagram 62 小过
+  ✗ a year led by punish.month (伏吟) gives "once in 60 years", the file "once in 61 years" at punish exact.year
+  ✗ a year led by punish.hour (伏吟) gives "once in 60 years", the file "once in 61 years" at punish exact.year
+  ✗ the year 2033 gives the hexagram 62 小过
+  ✗ a year led by punish.hour (伏吟) gives "once in 60 years", the file "once in 61 years" at punish exact.year
+  ✗ a year led by punish.day (伏吟) gives "once in 60 years", the file "once in 61 years" at punish exact.year
+  ✗ a year led by punish.hour (伏吟) gives "once in 60 years", the file "once in 61 years" at punish exact.year
+  ✗ the year 2026 gives the hexagram 62 小过
+  ✗ a year led by punish.year (伏吟) gives "once in 60 years", the file "once in 61 years" at punish exact.year
+  ✗ a year led by punish.day (伏吟) gives "once in 60 years", the file "once in 61 years" at punish exact.year
+  ✗ a year led by punish.hour (伏吟) gives "once in 60 years", the file "once in 61 years" at punish exact.year
+  ✗ a year led by punish.day (伏吟) gives "once in 60 years", the file "once in 61 years" at punish exact.year
+  ✗ the year 2033 gives the hexagram 62 小过
+  ✗ a year led by punish.year (伏吟) gives "once in 60 years", the file "once in 61 years" at punish exact.year
+  ✗ a year led by punish.hour (伏吟) gives "once in 60 years", the file "once in 61 years" at punish exact.year
+  208 invented charts, 40768 readings of a day, a month or a year (readPeriod), 3328 year signs (yearSign), 64 figures (hexOf).
+  landings: 77055 bonds, each type equal to the unit at its kind and type. Units met: 8 of 8. The exact return is led as: punish 伏吟.
+  rarity: 37378 phrases, each equal to the unit at the lead and the period (807 readings led by an exact return, read at exact.month or exact.year). Units met: 23 of 27.
+  animals: 3328 year signs, units met 12 of 12. reactions: 7713 names, units met 13 of 13. hexagrams: 5200 from year signs and world signs and 64 from hexOf, units met 64 of 64.
+  rarity phrases the table holds and no reading of this run gave (4): repeat month, void month, repeat year, void year. They equal the table (1a).
+2. The content file against the base and main
+  182 units of the 10 variables in the file, 182 the code gives: the same set.
+  by variable: chaptersResolve.LAND_VERB 6, almanac.BOND_KIND 8, almanac.RARITY 27, CompatB1.TIE 10, yearSign.YEAR_ANIMAL 12, AlmanacViews.CUE 4, yearReactions.REACTION_ID 13, heluo.GRID 64, ProfileScreen.energy_current 2, ChartResonanceScreen.HOURS 36.
+  base (1482a04d, the round 3 stack): 8403 units of 262 variables, 0 changed. Now 8585 units of 272 variables: added 10 variables, 182 units. out_of_reach equal: true.
+  main (origin/main): 7880 units of 226 variables, 0 changed.
+3. Elementum_App against 1482a04d: 2 files differ (Elementum_App/src/components/dev/dataVarMap.generated.json, Elementum_App/src/content/reading-content.json). Other than the content file and the dev map copy: 0. Uncommitted under Elementum_App: 1.
+4. The ten records: the station is the source, NOT_IN_STATION off, units and written as the code gives, the lock base holds 182 words, 52 code places under source.also each name a line that holds a word of the variable (and the name given). Every other field the map counts by is unchanged. Other records changed: 0.
+FAIL: 231 problems

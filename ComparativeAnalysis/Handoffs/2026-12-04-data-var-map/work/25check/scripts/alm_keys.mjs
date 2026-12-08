@@ -1,0 +1,12 @@
+import fs from 'node:fs'; import { execSync } from 'node:child_process';
+const f = 'Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json';
+const a = JSON.parse(execSync(`git show HEAD:${f}`, { encoding: 'utf8', maxBuffer: 1e9 })); const b = JSON.parse(fs.readFileSync(f, 'utf8'));
+console.log('top keys before', Object.keys(a).join(','), '| after', Object.keys(b).join(','));
+console.log('candidates keys before', Object.keys(a.candidates).join(','), '| after', Object.keys(b.candidates).join(','));
+for (const k of Object.keys(a.candidates)) if (!['units', '__ore'].includes(k)) console.log('  ', k, JSON.stringify(a.candidates[k]) === JSON.stringify(b.candidates?.[k]) ? 'same' : 'DIFFERENT');
+for (const k of Object.keys(a)) if (!['candidates', 'provenance', '$provenance'].includes(k)) console.log('  top', k, JSON.stringify(a[k]) === JSON.stringify(b[k]) ? 'same' : 'DIFFERENT');
+const ua = a.candidates.units, ub = b.candidates.units || {}; const ore = (b.candidates.__ore?.retired || []);
+const repl = Object.keys(ua).filter((k) => ua[k] !== ub[k]); const inOre = repl.filter((k) => ore.some((r) => r.key === k && r.text === ua[k]));
+console.log('units before', Object.keys(ua).length, 'after', Object.keys(ub).length, 'replaced or left out', repl.length, 'of them in __ore.retired with their words', inOre.length, '| ore rows before', (a.candidates.__ore?.retired || []).length, 'after', ore.length);
+console.log('$provenance rows before', (a.$provenance || []).length, 'after', (b.$provenance || []).length, 'earlier rows same', JSON.stringify(a.$provenance) === JSON.stringify((b.$provenance || []).slice(0, (a.$provenance || []).length)));
+console.log('last $provenance row', JSON.stringify((b.$provenance || []).at(-1)).slice(0, 300));

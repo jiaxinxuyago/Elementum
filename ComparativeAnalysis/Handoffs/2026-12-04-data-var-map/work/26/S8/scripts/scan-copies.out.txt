@@ -1,0 +1,811 @@
+
+"Strikes" [chaptersResolve.LAND_VERB] 1 places
+  components/reading/chaptersResolve.js: 34
+
+"strikes" [chaptersResolve.LAND_VERB] 1 places
+  components/dashboard/almanac/almanacResolve.js: 32
+
+"Grinds against" [chaptersResolve.LAND_VERB] 1 places
+  components/reading/chaptersResolve.js: 34
+
+"grinds against" [chaptersResolve.LAND_VERB] 1 places
+  components/dashboard/almanac/almanacResolve.js: 32
+
+"Wears at" [chaptersResolve.LAND_VERB] 1 places
+  components/reading/chaptersResolve.js: 34
+
+"wears at" [chaptersResolve.LAND_VERB] 1 places
+  components/dashboard/almanac/almanacResolve.js: 32
+
+"Ties into" [chaptersResolve.LAND_VERB] 1 places
+  components/reading/chaptersResolve.js: 34
+
+"ties into" [chaptersResolve.LAND_VERB] 1 places
+  components/dashboard/almanac/almanacResolve.js: 32
+
+"Joins" [chaptersResolve.LAND_VERB] 2 places
+  components/reading/chaptersResolve.js: 34
+  components/reading/depthResolve.js: 56
+
+"joins" [chaptersResolve.LAND_VERB] 4 places
+  components/dashboard/almanac/almanacResolve.js: 32
+  components/journey/BlueprintFigures.jsx: 26
+  engine/compatMetrics.js: 136
+  engine/dayMetrics.js: 65
+
+"Repeats" [chaptersResolve.LAND_VERB] 2 places
+  components/reading/chaptersResolve.js: 34
+  components/reading/depthResolve.js: 56
+
+"repeats" [chaptersResolve.LAND_VERB] 3 places
+  components/dashboard/almanac/almanacResolve.js: 32
+  components/journey/BlueprintFigures.jsx: 26
+  engine/dayMetrics.js: 65
+
+"六冲" [almanac.BOND_KIND] 9 places
+  components/reading/chaptersResolve.js: 31 key, 32 key
+  components/reading/depthResolve.js: 55 key, 188 key, 330, 335
+  engine/almanac/index.js: 41 key
+  engine/calculator.js: 140
+  engine/depth/chartDepth.js: 206
+
+"刑" [almanac.BOND_KIND] 12 places
+  components/journey/BlueprintFigures.jsx: 27
+  components/reading/chaptersResolve.js: 31 key, 32 key
+  components/reading/depthResolve.js: 55 key, 188 key, 193, 197, 330, 331 template text, 335
+  engine/almanac/index.js: 41 key
+  engine/depth/chartDepth.js: 208
+
+"伏吟" [almanac.BOND_KIND] 2 places
+  engine/almanac/index.js: 196, 223
+
+"六害" [almanac.BOND_KIND] 9 places
+  components/reading/chaptersResolve.js: 31 key, 32 key
+  components/reading/depthResolve.js: 55 key, 188 key, 330, 335
+  engine/almanac/index.js: 41 key
+  engine/calculator.js: 142
+  engine/depth/chartDepth.js: 207
+
+"六合" [almanac.BOND_KIND] 9 places
+  components/reading/chaptersResolve.js: 31 key, 32 key
+  components/reading/depthResolve.js: 55 key, 188 key, 330
+  engine/almanac/index.js: 41 key, 188
+  engine/calculator.js: 138
+  engine/depth/chartDepth.js: 205
+
+"半合" [almanac.BOND_KIND] 7 places
+  components/reading/chaptersResolve.js: 31 key, 32 key
+  components/reading/depthResolve.js: 55 key, 188 key
+  engine/almanac/index.js: 41 key
+  engine/depth/chartDepth.js: 216
+  engine/depth/season.js: 41
+
+"三合" [almanac.BOND_KIND] 7 places
+  components/reading/chaptersResolve.js: 31 key, 32 key
+  components/reading/depthResolve.js: 55 key, 188 key
+  engine/almanac/index.js: 41 key
+  engine/depth/chartDepth.js: 215
+  engine/depth/season.js: 41
+
+"自刑" [almanac.BOND_KIND] 9 places
+  components/reading/chaptersResolve.js: 31 key, 32 key
+  components/reading/depthResolve.js: 55 key, 188 key, 330, 335
+  engine/almanac/index.js: 41 key
+  engine/calculator.js: 148
+  engine/depth/chartDepth.js: 209
+
+"every 12 days" [almanac.RARITY] 1 places
+  engine/almanac/index.js: 48
+
+"once a year" [almanac.RARITY] 2 places
+  engine/almanac/index.js: 48, 49
+
+"once in 12 years" [almanac.RARITY] 1 places
+  engine/almanac/index.js: 50
+
+"once in 5 years" [almanac.RARITY] 1 places
+  engine/almanac/index.js: 54
+
+"once in 60 years" [almanac.RARITY] 1 places
+  engine/almanac/index.js: 54
+
+"2 days in 12" [almanac.RARITY] 1 places
+  engine/almanac/index.js: 48
+
+"6 days a year" [almanac.RARITY] 1 places
+  engine/almanac/index.js: 48
+
+"You match" [CompatB1.TIE] 1 places
+  components/dashboard/tabs/CompatB1.jsx: 99
+
+"you match" [CompatB1.TIE] 0 places
+
+"比" [CompatB1.TIE, heluo.GRID] 2 places
+  components/dashboard/tabs/CompatB1.jsx: 99
+  engine/almanac/heluo.js: 46
+
+"You feed them" [CompatB1.TIE] 1 places
+  components/dashboard/tabs/CompatB1.jsx: 95
+
+"you feed them" [CompatB1.TIE] 0 places
+
+"生" [CompatB1.TIE] 7 places
+  components/dashboard/tabs/CompatB1.jsx: 95, 96
+  components/journey/EnergyJourney.jsx: 101, 158, 209, 351
+  components/journey/JourneyStage.jsx: 535
+
+"They feed you" [CompatB1.TIE] 1 places
+  components/dashboard/tabs/CompatB1.jsx: 96
+
+"they feed you" [CompatB1.TIE] 0 places
+
+"You shape them" [CompatB1.TIE] 1 places
+  components/dashboard/tabs/CompatB1.jsx: 97
+
+"you shape them" [CompatB1.TIE] 0 places
+
+"克" [CompatB1.TIE] 7 places
+  components/dashboard/tabs/CompatB1.jsx: 97, 98
+  components/journey/EnergyJourney.jsx: 101, 158, 209, 351
+  components/journey/JourneyStage.jsx: 535
+
+"They shape you" [CompatB1.TIE] 1 places
+  components/dashboard/tabs/CompatB1.jsx: 98
+
+"they shape you" [CompatB1.TIE] 0 places
+
+"Rat" [yearSign.YEAR_ANIMAL, ChartResonanceScreen.HOURS] 3 places
+  components/dashboard/ChartResonanceScreen.jsx: 22
+  components/dashboard/almanac/AlmanacViews.jsx: 302
+  engine/almanac/yearSign.js: 19
+
+"rat" [yearSign.YEAR_ANIMAL, ChartResonanceScreen.HOURS] 0 places
+
+"Ox" [yearSign.YEAR_ANIMAL, ChartResonanceScreen.HOURS] 3 places
+  components/dashboard/ChartResonanceScreen.jsx: 23
+  components/dashboard/almanac/AlmanacViews.jsx: 302
+  engine/almanac/yearSign.js: 19
+
+"ox" [yearSign.YEAR_ANIMAL, ChartResonanceScreen.HOURS] 0 places
+
+"Tiger" [yearSign.YEAR_ANIMAL, ChartResonanceScreen.HOURS] 3 places
+  components/dashboard/ChartResonanceScreen.jsx: 24
+  components/dashboard/almanac/AlmanacViews.jsx: 302
+  engine/almanac/yearSign.js: 19
+
+"tiger" [yearSign.YEAR_ANIMAL, ChartResonanceScreen.HOURS] 0 places
+
+"Rabbit" [yearSign.YEAR_ANIMAL, ChartResonanceScreen.HOURS] 3 places
+  components/dashboard/ChartResonanceScreen.jsx: 25
+  components/dashboard/almanac/AlmanacViews.jsx: 302
+  engine/almanac/yearSign.js: 19
+
+"rabbit" [yearSign.YEAR_ANIMAL, ChartResonanceScreen.HOURS] 0 places
+
+"Dragon" [yearSign.YEAR_ANIMAL, ChartResonanceScreen.HOURS] 3 places
+  components/dashboard/ChartResonanceScreen.jsx: 26
+  components/dashboard/almanac/AlmanacViews.jsx: 302
+  engine/almanac/yearSign.js: 19
+
+"dragon" [yearSign.YEAR_ANIMAL, ChartResonanceScreen.HOURS] 0 places
+
+"Snake" [yearSign.YEAR_ANIMAL, ChartResonanceScreen.HOURS] 3 places
+  components/dashboard/ChartResonanceScreen.jsx: 27
+  components/dashboard/almanac/AlmanacViews.jsx: 302
+  engine/almanac/yearSign.js: 19
+
+"snake" [yearSign.YEAR_ANIMAL, ChartResonanceScreen.HOURS] 0 places
+
+"Horse" [yearSign.YEAR_ANIMAL, ChartResonanceScreen.HOURS] 3 places
+  components/dashboard/ChartResonanceScreen.jsx: 28
+  components/dashboard/almanac/AlmanacViews.jsx: 302
+  engine/almanac/yearSign.js: 19
+
+"horse" [yearSign.YEAR_ANIMAL, ChartResonanceScreen.HOURS] 0 places
+
+"Goat" [yearSign.YEAR_ANIMAL, ChartResonanceScreen.HOURS] 3 places
+  components/dashboard/ChartResonanceScreen.jsx: 29
+  components/dashboard/almanac/AlmanacViews.jsx: 302
+  engine/almanac/yearSign.js: 19
+
+"goat" [yearSign.YEAR_ANIMAL, ChartResonanceScreen.HOURS] 0 places
+
+"Monkey" [yearSign.YEAR_ANIMAL, ChartResonanceScreen.HOURS] 3 places
+  components/dashboard/ChartResonanceScreen.jsx: 30
+  components/dashboard/almanac/AlmanacViews.jsx: 302
+  engine/almanac/yearSign.js: 19
+
+"monkey" [yearSign.YEAR_ANIMAL, ChartResonanceScreen.HOURS] 0 places
+
+"Rooster" [yearSign.YEAR_ANIMAL, ChartResonanceScreen.HOURS] 3 places
+  components/dashboard/ChartResonanceScreen.jsx: 31
+  components/dashboard/almanac/AlmanacViews.jsx: 302
+  engine/almanac/yearSign.js: 19
+
+"rooster" [yearSign.YEAR_ANIMAL, ChartResonanceScreen.HOURS] 0 places
+
+"Dog" [yearSign.YEAR_ANIMAL, ChartResonanceScreen.HOURS] 3 places
+  components/dashboard/ChartResonanceScreen.jsx: 32
+  components/dashboard/almanac/AlmanacViews.jsx: 302
+  engine/almanac/yearSign.js: 19
+
+"dog" [yearSign.YEAR_ANIMAL, ChartResonanceScreen.HOURS] 0 places
+
+"Pig" [yearSign.YEAR_ANIMAL, ChartResonanceScreen.HOURS] 3 places
+  components/dashboard/ChartResonanceScreen.jsx: 33
+  components/dashboard/almanac/AlmanacViews.jsx: 302
+  engine/almanac/yearSign.js: 19
+
+"pig" [yearSign.YEAR_ANIMAL, ChartResonanceScreen.HOURS] 10 places
+  components/dashboard/ElementalDrawScreen.jsx: 149 key, 168 key, 181 key
+  components/dashboard/EnergyManualScreen.jsx: 49 key, 50 key, 51 key, 52 key, 53 key, 190 key
+  components/journey/journeyData.js: 649 key
+
+"Quiet" [AlmanacViews.CUE] 8 places
+  components/dashboard/almanac/AlmanacMonthB1.jsx: 51, 54
+  components/dashboard/almanac/AlmanacViews.jsx: 174
+  components/dashboard/almanac/AlmanacYearB2.jsx: 53, 54, 67, 70
+  components/journey/DepthViews.jsx: 218
+
+"quiet" [AlmanacViews.CUE] 12 places
+  components/dashboard/CompatFriendB1.jsx: 130 key
+  components/dashboard/almanac/AlmanacMonthB1.jsx: 51
+  components/dashboard/almanac/AlmanacViews.jsx: 174 key
+  components/dashboard/almanac/AlmanacYearB2.jsx: 53, 67
+  components/journey/DepthViews.jsx: 218 key
+  components/shared/InkMarks.jsx: 26 key
+  engine/almanac/index.js: 48 key, 49 key, 50 key, 221, 230
+
+"Open" [AlmanacViews.CUE] 5 places
+  components/dashboard/almanac/AlmanacViews.jsx: 174, 227 template text, 239 template text
+  components/journey/DepthViews.jsx: 218
+  components/journey/EnergyJourney.jsx: 289 template text
+
+"open" [AlmanacViews.CUE] 121 places
+  components/dashboard/AuthModal.jsx: 32 key
+  components/dashboard/almanac/AlmanacDayB1.jsx: 244
+  components/dashboard/almanac/AlmanacMonthB1.jsx: 75
+  components/dashboard/almanac/AlmanacViews.jsx: 168, 174 key, 356 key
+  components/dashboard/almanac/AlmanacYearB2.jsx: 156, 211, 246, 305
+  components/dashboard/almanac/almanacResolve.js: 118
+  components/dashboard/tabs/CompatB1.jsx: 196
+  components/dev/SchemaTab.jsx: 84 key, 261 key, 318 key, 418 key, 501 key
+  components/journey/DepthViews.jsx: 218 key
+  components/journey/EnergyJourney.jsx: 110 key
+  components/journey/journeyData.js: 124 key, 125 key
+  components/shared/InkMarks.jsx: 26 key
+  content/archetypeSource.js: 81, 87 key, 96, 102 key, 111, 120, 127, 135 key, 183, 189 key, 198, 204 key, 213, 220 … (86)
+  contract/archetypeSchema.js: 50, 333 key
+  engine/almanac/index.js: 105 key, 230
+  engine/calculator.js: 399 key, 400 key, 401 key, 402 key, 403 key, 409
+  engine/depth/pairings.js: 89 key
+  engine/energyRoles.js: 49, 70 key
+
+"Tested" [AlmanacViews.CUE] 3 places
+  components/dashboard/almanac/AlmanacViews.jsx: 174
+  components/journey/DepthViews.jsx: 218
+  engine/calculator.js: 550
+
+"tested" [AlmanacViews.CUE] 89 places
+  components/dashboard/almanac/AlmanacViews.jsx: 168, 174 key
+  components/dashboard/almanac/almanacResolve.js: 118
+  components/journey/DepthViews.jsx: 218 key
+  components/shared/InkMarks.jsx: 26 key
+  content/archetypeSource.js: 82, 88 key, 97, 103 key, 112, 121, 128, 184, 190 key, 199, 205 key, 214, 221, 228 … (80)
+  contract/archetypeSchema.js: 51
+  engine/almanac/index.js: 230
+  engine/calculator.js: 472, 550 key
+
+"Mixed" [AlmanacViews.CUE] 2 places
+  components/dashboard/almanac/AlmanacViews.jsx: 174
+  components/journey/DepthViews.jsx: 218
+
+"mixed" [AlmanacViews.CUE] 13 places
+  components/dashboard/almanac/AlmanacViews.jsx: 174 key
+  components/journey/DepthViews.jsx: 218 key
+  components/reading/depthResolve.js: 210, 222 key
+  components/shared/InkMarks.jsx: 26 key
+  contract/archetypeSchema.js: 44, 265, 330, 335
+  engine/almanac/index.js: 230
+  engine/depth/chartDepth.js: 139, 143
+  engine/depth/pairings.js: 79
+
+"羊刃驾杀" [yearReactions.REACTION_ID] 2 places
+  engine/almanac/yearReactions.js: 37 key, 64
+
+"食神制杀" [yearReactions.REACTION_ID] 4 places
+  content/tgPatterns.js: 22
+  engine/almanac/yearReactions.js: 37 key, 40, 45
+
+"杀印相生" [yearReactions.REACTION_ID] 4 places
+  content/tgPatterns.js: 54
+  engine/almanac/yearReactions.js: 37 key, 40, 47
+
+"官杀混杂" [yearReactions.REACTION_ID] 7 places
+  components/reading/depthResolve.js: 210 key, 211 key
+  engine/almanac/yearReactions.js: 37 key, 41
+  engine/depth/chartDepth.js: 101, 139, 143
+
+"财生官杀" [yearReactions.REACTION_ID] 2 places
+  engine/almanac/yearReactions.js: 37 key, 42
+
+"伤官见官" [yearReactions.REACTION_ID] 5 places
+  content/tgPatterns.js: 46
+  engine/almanac/yearReactions.js: 37 key, 43, 45
+  engine/depth/chartDepth.js: 168
+
+"官印相生" [yearReactions.REACTION_ID] 4 places
+  content/tgPatterns.js: 86
+  engine/almanac/yearReactions.js: 37 key, 43, 47
+
+"枭神夺食" [yearReactions.REACTION_ID] 5 places
+  content/tgPatterns.js: 38
+  engine/almanac/yearReactions.js: 37 key, 44, 47
+  engine/depth/chartDepth.js: 157
+
+"食伤生财" [yearReactions.REACTION_ID] 4 places
+  content/tgPatterns.js: 70
+  engine/almanac/yearReactions.js: 37 key, 44, 46
+
+"伤官配印" [yearReactions.REACTION_ID] 3 places
+  content/tgPatterns.js: 30
+  engine/almanac/yearReactions.js: 37 key, 45
+
+"比劫夺财" [yearReactions.REACTION_ID] 4 places
+  content/tgPatterns.js: 62
+  engine/almanac/yearReactions.js: 37 key, 46, 48
+
+"财坏印" [yearReactions.REACTION_ID] 3 places
+  engine/almanac/yearReactions.js: 37 key, 46, 47
+
+"比劫帮身" [yearReactions.REACTION_ID] 2 places
+  engine/almanac/yearReactions.js: 37 key, 70
+
+"乾" [heluo.GRID] 5 places
+  engine/almanac/heluo.js: 30 key, 32, 39, 41 key, 41
+
+"坤" [heluo.GRID] 6 places
+  engine/almanac/heluo.js: 30 key, 32, 34, 39, 48 key, 48
+
+"屯" [heluo.GRID] 1 places
+  engine/almanac/heluo.js: 46
+
+"蒙" [heluo.GRID] 1 places
+  engine/almanac/heluo.js: 47
+
+"需" [heluo.GRID] 1 places
+  engine/almanac/heluo.js: 46
+
+"讼" [heluo.GRID] 1 places
+  engine/almanac/heluo.js: 41
+
+"师" [heluo.GRID] 1 places
+  engine/almanac/heluo.js: 48
+
+"小畜" [heluo.GRID] 1 places
+  engine/almanac/heluo.js: 45
+
+"履" [heluo.GRID] 1 places
+  engine/almanac/heluo.js: 41
+
+"泰" [heluo.GRID] 1 places
+  engine/almanac/heluo.js: 48
+
+"否" [heluo.GRID] 1 places
+  engine/almanac/heluo.js: 41
+
+"同人" [heluo.GRID] 2 places
+  engine/almanac/heluo.js: 41
+  engine/almanac/yearReactions.js: 94
+
+"大有" [heluo.GRID] 1 places
+  engine/almanac/heluo.js: 43
+
+"谦" [heluo.GRID] 1 places
+  engine/almanac/heluo.js: 48
+
+"豫" [heluo.GRID] 1 places
+  engine/almanac/heluo.js: 44
+
+"随" [heluo.GRID] 1 places
+  engine/almanac/heluo.js: 42
+
+"蛊" [heluo.GRID] 1 places
+  engine/almanac/heluo.js: 47
+
+"临" [heluo.GRID] 2 places
+  engine/almanac/heluo.js: 48
+  engine/almanac/yearReactions.js: 94
+
+"观" [heluo.GRID] 1 places
+  engine/almanac/heluo.js: 45
+
+"噬嗑" [heluo.GRID] 1 places
+  engine/almanac/heluo.js: 43
+
+"贲" [heluo.GRID] 1 places
+  engine/almanac/heluo.js: 47
+
+"剥" [heluo.GRID] 1 places
+  engine/almanac/heluo.js: 47
+
+"复" [heluo.GRID] 1 places
+  engine/almanac/heluo.js: 48
+
+"无妄" [heluo.GRID] 1 places
+  engine/almanac/heluo.js: 41
+
+"大畜" [heluo.GRID] 1 places
+  engine/almanac/heluo.js: 47
+
+"颐" [heluo.GRID] 1 places
+  engine/almanac/heluo.js: 47
+
+"大过" [heluo.GRID] 1 places
+  engine/almanac/heluo.js: 42
+
+"坎" [heluo.GRID] 5 places
+  engine/almanac/heluo.js: 30 key, 32, 39, 46 key, 46
+
+"离" [heluo.GRID] 6 places
+  engine/almanac/heluo.js: 30 key, 32, 34, 39, 43 key, 43
+
+"咸" [heluo.GRID] 1 places
+  engine/almanac/heluo.js: 42
+
+"恒" [heluo.GRID] 1 places
+  engine/almanac/heluo.js: 44
+
+"遁" [heluo.GRID] 1 places
+  engine/almanac/heluo.js: 41
+
+"大壮" [heluo.GRID] 1 places
+  engine/almanac/heluo.js: 44
+
+"晋" [heluo.GRID] 1 places
+  engine/almanac/heluo.js: 43
+
+"明夷" [heluo.GRID] 1 places
+  engine/almanac/heluo.js: 48
+
+"家人" [heluo.GRID] 1 places
+  engine/almanac/heluo.js: 45
+
+"睽" [heluo.GRID] 2 places
+  engine/almanac/heluo.js: 43
+  engine/almanac/yearReactions.js: 94
+
+"蹇" [heluo.GRID] 1 places
+  engine/almanac/heluo.js: 46
+
+"解" [heluo.GRID] 4 places
+  components/dashboard/almanac/AlmanacDayB1.jsx: 326 JSX text
+  components/dashboard/almanac/AlmanacViews.jsx: 362 JSX text
+  components/dashboard/tabs/CompatB1.jsx: 335 JSX text
+  engine/almanac/heluo.js: 44
+
+"损" [heluo.GRID] 2 places
+  engine/almanac/heluo.js: 47
+  engine/almanac/yearReactions.js: 94
+
+"益" [heluo.GRID] 1 places
+  engine/almanac/heluo.js: 45
+
+"夬" [heluo.GRID] 1 places
+  engine/almanac/heluo.js: 42
+
+"姤" [heluo.GRID] 1 places
+  engine/almanac/heluo.js: 41
+
+"萃" [heluo.GRID] 1 places
+  engine/almanac/heluo.js: 42
+
+"升" [heluo.GRID] 1 places
+  engine/almanac/heluo.js: 48
+
+"困" [heluo.GRID] 1 places
+  engine/almanac/heluo.js: 42
+
+"井" [heluo.GRID] 1 places
+  engine/almanac/heluo.js: 46
+
+"革" [heluo.GRID] 2 places
+  engine/almanac/heluo.js: 42
+  engine/almanac/yearReactions.js: 94
+
+"鼎" [heluo.GRID] 1 places
+  engine/almanac/heluo.js: 43
+
+"震" [heluo.GRID] 5 places
+  engine/almanac/heluo.js: 30 key, 32, 39, 44 key, 44
+
+"艮" [heluo.GRID] 6 places
+  engine/almanac/heluo.js: 30 key, 32, 34, 39, 47 key, 47
+
+"渐" [heluo.GRID] 1 places
+  engine/almanac/heluo.js: 45
+
+"归妹" [heluo.GRID] 2 places
+  engine/almanac/heluo.js: 44
+  engine/almanac/yearReactions.js: 94
+
+"丰" [heluo.GRID] 2 places
+  engine/almanac/heluo.js: 44
+  engine/almanac/yearReactions.js: 94
+
+"旅" [heluo.GRID] 1 places
+  engine/almanac/heluo.js: 43
+
+"巽" [heluo.GRID] 5 places
+  engine/almanac/heluo.js: 30 key, 32, 39, 45 key, 45
+
+"兑" [heluo.GRID] 6 places
+  engine/almanac/heluo.js: 30 key, 32, 34, 39, 42 key, 42
+
+"涣" [heluo.GRID] 1 places
+  engine/almanac/heluo.js: 45
+
+"节" [heluo.GRID] 2 places
+  engine/almanac/heluo.js: 46
+  engine/almanac/yearReactions.js: 94
+
+"中孚" [heluo.GRID] 2 places
+  engine/almanac/heluo.js: 45
+  engine/almanac/yearReactions.js: 94
+
+"小过" [heluo.GRID] 1 places
+  engine/almanac/heluo.js: 44
+
+"既济" [heluo.GRID] 1 places
+  engine/almanac/heluo.js: 46
+
+"未济" [heluo.GRID] 1 places
+  engine/almanac/heluo.js: 43
+
+"Forward / Yang" [ProfileScreen.energy_current] 4 places
+  components/dashboard/CompatFriendB1.jsx: 267 JSX text
+  components/dashboard/CompatFriendSteps.jsx: 260
+  components/dashboard/tabs/ProfileScreen.jsx: 64
+  components/onboarding/OnboardingSteps.jsx: 923
+
+"forward / yang" [ProfileScreen.energy_current] 0 places
+
+"Inward / Yin" [ProfileScreen.energy_current] 4 places
+  components/dashboard/CompatFriendB1.jsx: 268 JSX text
+  components/dashboard/CompatFriendSteps.jsx: 261
+  components/dashboard/tabs/ProfileScreen.jsx: 64
+  components/onboarding/OnboardingSteps.jsx: 924
+
+"inward / yin" [ProfileScreen.energy_current] 0 places
+
+"子" [ChartResonanceScreen.HOURS] 54 places
+  components/dashboard/ChartResonanceScreen.jsx: 22
+  components/dashboard/almanac/AlmanacViews.jsx: 302 key
+  components/reading/depthResolve.js: 33 key, 61 key
+  components/reading/identity.js: 14
+  engine/almanac/heluo.js: 25 key, 27
+  engine/almanac/index.js: 56 key, 56
+  engine/almanac/yearReactions.js: 23
+  engine/almanac/yearSign.js: 19 key
+  engine/calculator.js: 31, 33 key, 35 key, 122, 123, 124, 126, 157, 183, 244, 289, 294, 356
+  engine/compatMetrics.js: 56, 57, 58, 59, 61, 63 key, 63
+  engine/dayMetrics.js: 54, 56
+  engine/depth/chartDepth.js: 30, 31, 188, 189, 190, 191, 193
+  engine/depth/seasonTable.js: 3
+  engine/depth/stars.js: 19 key, 21 key, 32, 34 key, 38, 42, 44 key, 44, 46 key, 46, 52, 54
+  engine/temporal.js: 37
+
+"11pm–1am" [ChartResonanceScreen.HOURS] 1 places
+  components/dashboard/ChartResonanceScreen.jsx: 22
+
+"丑" [ChartResonanceScreen.HOURS] 49 places
+  components/dashboard/ChartResonanceScreen.jsx: 23
+  components/dashboard/almanac/AlmanacViews.jsx: 302 key
+  components/reading/depthResolve.js: 33 key, 61 key
+  components/reading/identity.js: 14
+  engine/almanac/heluo.js: 25 key, 27
+  engine/almanac/index.js: 56 key, 56
+  engine/almanac/yearSign.js: 19 key
+  engine/calculator.js: 31, 33 key, 35 key, 122, 123, 124, 125, 158, 184, 244, 289, 295, 356
+  engine/compatMetrics.js: 56, 57, 58, 59, 61, 63 key
+  engine/dayMetrics.js: 54
+  engine/depth/chartDepth.js: 33, 188, 189, 190, 191, 193
+  engine/depth/seasonTable.js: 3
+  engine/depth/stars.js: 19 key, 21 key, 34 key, 40, 44 key, 44, 46 key, 46, 48, 55, 63
+  engine/temporal.js: 37
+
+"1–3am" [ChartResonanceScreen.HOURS] 1 places
+  components/dashboard/ChartResonanceScreen.jsx: 23
+
+"寅" [ChartResonanceScreen.HOURS] 54 places
+  components/dashboard/ChartResonanceScreen.jsx: 24
+  components/dashboard/almanac/AlmanacViews.jsx: 302 key
+  components/reading/depthResolve.js: 33 key, 61 key
+  components/reading/identity.js: 14
+  engine/almanac/heluo.js: 25 key, 27
+  engine/almanac/index.js: 56 key, 56
+  engine/almanac/yearSign.js: 19 key
+  engine/calculator.js: 31, 33 key, 35 key, 122, 123, 124, 125, 159, 173, 244, 289, 294, 356
+  engine/compatMetrics.js: 56, 57, 58, 59, 61, 63 key
+  engine/dayMetrics.js: 54, 56
+  engine/depth/chartDepth.js: 30, 188, 189, 190, 191, 193
+  engine/depth/seasonTable.js: 3
+  engine/depth/stars.js: 19 key, 21 key, 32, 34 key, 34, 38, 40, 44, 44 key, 46 key, 46, 50, 57, 59 … (15)
+  engine/temporal.js: 37
+
+"3–5am" [ChartResonanceScreen.HOURS] 1 places
+  components/dashboard/ChartResonanceScreen.jsx: 24
+
+"卯" [ChartResonanceScreen.HOURS] 54 places
+  components/dashboard/ChartResonanceScreen.jsx: 25
+  components/dashboard/almanac/AlmanacViews.jsx: 302 key
+  components/reading/depthResolve.js: 33 key, 61 key
+  components/reading/identity.js: 14
+  engine/almanac/heluo.js: 25 key, 27
+  engine/almanac/index.js: 56 key, 56
+  engine/almanac/yearReactions.js: 23
+  engine/almanac/yearSign.js: 19 key
+  engine/calculator.js: 31, 33 key, 35 key, 122, 123, 124, 126, 160, 174, 244, 290, 295, 356
+  engine/compatMetrics.js: 56, 57, 58, 59, 61, 63, 63 key
+  engine/dayMetrics.js: 54, 56
+  engine/depth/chartDepth.js: 30, 31, 188, 189, 190, 191, 193
+  engine/depth/seasonTable.js: 3
+  engine/depth/stars.js: 19 key, 21 key, 32, 34 key, 38, 42, 44, 44 key, 46 key, 46, 52, 54
+  engine/temporal.js: 37
+
+"5–7am" [ChartResonanceScreen.HOURS] 1 places
+  components/dashboard/ChartResonanceScreen.jsx: 25
+
+"辰" [ChartResonanceScreen.HOURS] 50 places
+  components/dashboard/ChartResonanceScreen.jsx: 26
+  components/dashboard/almanac/AlmanacViews.jsx: 302 key
+  components/reading/depthResolve.js: 33 key, 61 key
+  components/reading/identity.js: 15
+  engine/almanac/heluo.js: 25 key, 27
+  engine/almanac/index.js: 56 key, 56
+  engine/almanac/yearSign.js: 19 key
+  engine/calculator.js: 31, 33 key, 35 key, 122, 123, 124, 127, 161, 175, 205, 244, 290, 294, 356
+  engine/compatMetrics.js: 56, 57, 58, 60, 61, 63 key
+  engine/dayMetrics.js: 54
+  engine/depth/chartDepth.js: 33, 188, 189, 190, 192, 193
+  engine/depth/seasonTable.js: 3
+  engine/depth/stars.js: 19 key, 21 key, 34 key, 40, 44 key, 44, 46 key, 46, 48, 55, 63
+  engine/temporal.js: 37
+
+"7–9am" [ChartResonanceScreen.HOURS] 1 places
+  components/dashboard/ChartResonanceScreen.jsx: 26
+
+"巳" [ChartResonanceScreen.HOURS] 54 places
+  components/dashboard/ChartResonanceScreen.jsx: 27
+  components/dashboard/almanac/AlmanacViews.jsx: 302 key
+  components/reading/depthResolve.js: 33 key, 61 key
+  components/reading/identity.js: 15
+  engine/almanac/heluo.js: 25 key, 27
+  engine/almanac/index.js: 56 key, 56
+  engine/almanac/yearSign.js: 19 key
+  engine/calculator.js: 31, 33 key, 35 key, 122, 123, 124, 125, 162, 176, 244, 291, 295, 356
+  engine/compatMetrics.js: 56, 57, 58, 59, 61, 63 key
+  engine/dayMetrics.js: 54, 56
+  engine/depth/chartDepth.js: 30, 188, 189, 190, 191, 193
+  engine/depth/seasonTable.js: 3
+  engine/depth/stars.js: 19 key, 21 key, 32, 34 key, 34, 38, 40, 44 key, 44, 46, 46 key, 50, 57, 59 … (15)
+  engine/temporal.js: 37
+
+"9–11am" [ChartResonanceScreen.HOURS] 1 places
+  components/dashboard/ChartResonanceScreen.jsx: 27
+
+"午" [ChartResonanceScreen.HOURS] 54 places
+  components/dashboard/ChartResonanceScreen.jsx: 28
+  components/dashboard/almanac/AlmanacViews.jsx: 302 key
+  components/reading/depthResolve.js: 33 key, 61 key
+  components/reading/identity.js: 15
+  engine/almanac/heluo.js: 25 key, 27
+  engine/almanac/index.js: 56, 56 key
+  engine/almanac/yearReactions.js: 23
+  engine/almanac/yearSign.js: 19 key
+  engine/calculator.js: 31, 33 key, 35 key, 122, 123, 124, 127, 163, 177, 244, 291, 294, 356
+  engine/compatMetrics.js: 56, 57, 58, 60, 61, 63 key, 63
+  engine/dayMetrics.js: 54, 56
+  engine/depth/chartDepth.js: 30, 31, 188, 189, 190, 192, 193
+  engine/depth/seasonTable.js: 3
+  engine/depth/stars.js: 19 key, 21 key, 32, 34 key, 38, 42, 44 key, 44, 46, 46 key, 52, 54
+  engine/temporal.js: 37
+
+"11am–1pm" [ChartResonanceScreen.HOURS] 1 places
+  components/dashboard/ChartResonanceScreen.jsx: 28
+
+"未" [ChartResonanceScreen.HOURS] 49 places
+  components/dashboard/ChartResonanceScreen.jsx: 29
+  components/dashboard/almanac/AlmanacViews.jsx: 302 key
+  components/reading/depthResolve.js: 33 key, 61 key
+  components/reading/identity.js: 15
+  engine/almanac/heluo.js: 25 key, 27
+  engine/almanac/index.js: 56, 56 key
+  engine/almanac/yearSign.js: 19 key
+  engine/calculator.js: 31, 33 key, 35 key, 122, 123, 124, 125, 164, 178, 244, 291, 295, 356
+  engine/compatMetrics.js: 56, 57, 58, 59, 61, 63 key
+  engine/dayMetrics.js: 54
+  engine/depth/chartDepth.js: 33, 188, 189, 190, 191, 193
+  engine/depth/seasonTable.js: 3
+  engine/depth/stars.js: 19 key, 21 key, 34 key, 40, 44 key, 44, 46, 46 key, 48, 55, 63
+  engine/temporal.js: 37
+
+"1–3pm" [ChartResonanceScreen.HOURS] 1 places
+  components/dashboard/ChartResonanceScreen.jsx: 29
+
+"申" [ChartResonanceScreen.HOURS] 54 places
+  components/dashboard/ChartResonanceScreen.jsx: 30
+  components/dashboard/almanac/AlmanacViews.jsx: 302 key
+  components/reading/depthResolve.js: 33 key, 61 key
+  components/reading/identity.js: 16
+  engine/almanac/heluo.js: 25 key, 27
+  engine/almanac/index.js: 56, 56 key
+  engine/almanac/yearSign.js: 19 key
+  engine/calculator.js: 31, 33 key, 35 key, 122, 123, 124, 125, 165, 179, 244, 291, 294, 356
+  engine/compatMetrics.js: 56, 57, 58, 59, 61, 63 key
+  engine/dayMetrics.js: 54, 56
+  engine/depth/chartDepth.js: 30, 188, 189, 190, 191, 193
+  engine/depth/seasonTable.js: 3
+  engine/depth/stars.js: 19 key, 21 key, 32, 34, 34 key, 38, 40, 44, 44 key, 46, 46 key, 50, 57, 59 … (15)
+  engine/temporal.js: 37
+
+"3–5pm" [ChartResonanceScreen.HOURS] 1 places
+  components/dashboard/ChartResonanceScreen.jsx: 30
+
+"酉" [ChartResonanceScreen.HOURS] 54 places
+  components/dashboard/ChartResonanceScreen.jsx: 31
+  components/dashboard/almanac/AlmanacViews.jsx: 302 key
+  components/reading/depthResolve.js: 33 key, 61 key
+  components/reading/identity.js: 16
+  engine/almanac/heluo.js: 25 key, 27
+  engine/almanac/index.js: 56, 56 key
+  engine/almanac/yearReactions.js: 23
+  engine/almanac/yearSign.js: 19 key
+  engine/calculator.js: 31, 33 key, 35 key, 122, 123, 124, 127, 166, 180, 244, 290, 295, 356
+  engine/compatMetrics.js: 56, 57, 58, 60, 61, 63, 63 key
+  engine/dayMetrics.js: 54, 56
+  engine/depth/chartDepth.js: 30, 31, 188, 189, 190, 192, 193
+  engine/depth/seasonTable.js: 3
+  engine/depth/stars.js: 19 key, 21 key, 32, 34 key, 38, 42, 44, 44 key, 46, 46 key, 52, 54
+  engine/temporal.js: 37
+
+"5–7pm" [ChartResonanceScreen.HOURS] 1 places
+  components/dashboard/ChartResonanceScreen.jsx: 31
+
+"戌" [ChartResonanceScreen.HOURS] 49 places
+  components/dashboard/ChartResonanceScreen.jsx: 32
+  components/dashboard/almanac/AlmanacViews.jsx: 302 key
+  components/reading/depthResolve.js: 33 key, 61 key
+  components/reading/identity.js: 16
+  engine/almanac/heluo.js: 25 key, 27
+  engine/almanac/index.js: 56, 56 key
+  engine/almanac/yearSign.js: 19 key
+  engine/calculator.js: 31, 33 key, 35 key, 122, 123, 124, 125, 167, 181, 244, 290, 294, 356
+  engine/compatMetrics.js: 56, 57, 58, 59, 61, 63 key
+  engine/dayMetrics.js: 54
+  engine/depth/chartDepth.js: 33, 188, 189, 190, 191, 193
+  engine/depth/seasonTable.js: 3
+  engine/depth/stars.js: 19 key, 21 key, 34 key, 40, 44, 44 key, 46 key, 46, 48, 55, 63
+  engine/temporal.js: 37
+
+"7–9pm" [ChartResonanceScreen.HOURS] 1 places
+  components/dashboard/ChartResonanceScreen.jsx: 32
+
+"亥" [ChartResonanceScreen.HOURS] 54 places
+  components/dashboard/ChartResonanceScreen.jsx: 33
+  components/dashboard/almanac/AlmanacViews.jsx: 302 key
+  components/reading/depthResolve.js: 33 key, 61 key
+  components/reading/identity.js: 16
+  engine/almanac/heluo.js: 25 key, 27
+  engine/almanac/index.js: 56, 56 key
+  engine/almanac/yearSign.js: 19 key
+  engine/calculator.js: 31, 33 key, 35 key, 122, 123, 124, 127, 168, 182, 244, 289, 295, 356
+  engine/compatMetrics.js: 56, 57, 58, 60, 61, 63 key
+  engine/dayMetrics.js: 54, 56
+  engine/depth/chartDepth.js: 30, 188, 189, 190, 192, 193
+  engine/depth/seasonTable.js: 3
+  engine/depth/stars.js: 19 key, 21 key, 32, 34, 34 key, 38, 40, 44, 44 key, 46, 46 key, 50, 57, 59 … (15)
+  engine/temporal.js: 37
+
+"9–11pm" [ChartResonanceScreen.HOURS] 1 places
+  components/dashboard/ChartResonanceScreen.jsx: 33

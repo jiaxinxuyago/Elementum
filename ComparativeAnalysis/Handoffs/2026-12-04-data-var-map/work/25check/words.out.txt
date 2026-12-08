@@ -1,0 +1,39 @@
+variable | checks | differences | units in the content file | units reached | map units
+POSITION.term | 1470 | 0 | 70 | 70 | 70
+POSITION.term_zh | 1470 | 0 | 70 | 70 | 70
+POSITION.slot_zh | 1470 | 0 | 70 | 70 | 70
+tpl_hour_chip · pattern | 1 | 0 | 1 | 1 | 1
+tpl_relation_row · pattern | 17 | 0 | 1 | 1 | 1
+code.AlmanacDayB1.condition_head | 4 | 0 | 2 | 2 | 2
+code.CompatB1.measuresHead | 12 | 0 | 8 | 8 | 8
+code.almanacResolve.landing_clause | 72 | 0 | 1 | 1 | 1
+code.AlmanacViews.also_touched | 12 | 0 | 3 | 3 | 3
+code.AlmanacMonthB1.landHead | 3 | 0 | 3 | 3 | 3
+code.AlmanacViews.season_month_line | 6 | 0 | 3 | 3 | 3
+code.AlmanacDayB1.void_line | 3 | 0 | 1 | 1 | 1
+code.almanacResolve.ahead | 10 | 0 | 3 | 3 | 3
+code.AlmanacYearB2.lock_whole_year | 4 | 0 | 1 | 1 | 1
+code.journeyData.words_sheet | 16 | 0 | 9 | 9 | 9
+code.RunSequence.body_mind_line | 3 | 0 | 1 | 1 | 1
+code.journeyData.mechTitle | 302 | 0 | 2 | 2 | 2
+code.V5Views.AcrossChart | 15 | 0 | 9 | 9 | 9
+code.JourneyStage.v5Next | 3 | 0 | 1 | 1 | 1
+code.ChartResonanceScreen.ROUNDS | 15 | 0 | 15 | 15 | 15
+code.ChartResonanceScreen.confNote | 3 | 0 | 3 | 3 | 3
+code.ChartResonanceScreen.result_templates | 5 | 0 | 2 | 2 | 2
+code.CodexScreen.ENTRIES | 40 | 0 | 40 | 40 | 40
+code.CodexScreen.ref | 95 | 0 | 10 | 10 | 10
+code.AlmanacViews.CODEX_NOTE | 7 | 0 | 4 | 4 | 4
+code.depthResolve.STAR_GLOSS | 19 | 0 | 19 | 19 | 19
+code.stars.STARS | 1654 | 0 | 38 | 38 | 38 | engine rows 808
+code.dayMetrics.STAGE_EN | 12 | 0 | 12 | 12 | 12
+code.CompatB1.WHERE | 11 | 0 | 5 | 5 | 5
+code.almanacResolve.LIFT_WORD | 10 | 0 | 5 | 5 | 5
+code.compatMetrics.TIE_WORD | 14 | 0 | 14 | 14 | 14
+code.MetricBars.stand_words | 30 | 0 | 10 | 10 | 10
+code.dayMetrics.facts | 38760 | 0 | 34 | 34 | 34
+code.dayMetrics.labels | 21 | 0 | 7 | 7 | 7
+code.compatMetrics.facts | 28767 | 0 | 35 | 35 | 35
+code.compatMetrics.labels | 33 | 0 | 11 | 11 | 11
+
+36 variables, 74389 checks, 0 differences, 523 units, 0 not reached

@@ -1,0 +1,49 @@
+## S4 code. record, void_line (TEMPLATED/tpl_almanac.md): sync exit 1
+1:✗ 1 md twin has a read-only part changed by hand. Only the Words column of "Reading words (editable)" is synced, so nothing of this twin was written:
+3:      line 416: | `void_line` · read-only: still shown from Elementum_App/src/components/dashboard/almanac/AlmanacDayB1.jsx, Elementum_App/src/components/da…
+4:      missing: | `void_line` · read-only: still shown from Elementum_App/src/components/dashboard/almanac/AlmanacDayB1.jsx, Elementum_App/src/comp…
+9:✗ 1 md twin holds a change made by hand that is not in the JSON:
+   changed outside the md: 0 files | station JSON changed: 0 | content file changed: 0 | the typed md kept: 1
+   twin tool after: exit 1 | md still holds the typed word: 1
+## S4 (B) record, POSITION.term (POSITION/bijian_day_branch.md): sync exit 1
+1:✗ 1 md twin has a read-only part changed by hand. Only the Words column of "Reading words (editable)" is synced, so nothing of this twin was written:
+3:      line 20: | `term` · read-only: still shown from Elementum_App/src/content/positions.js, Elementum_App/src/components/reading/positionsResolve.js, edi…
+4:      missing: | `term` · read-only: still shown from Elementum_App/src/content/positions.js, Elementum_App/src/components/reading/positionsResolv…
+9:✗ 1 md twin holds a change made by hand that is not in the JSON:
+   changed outside the md: 0 files | station JSON changed: 0 | content file changed: 0 | the typed md kept: 1
+   twin tool after: exit 1 | md still holds the typed word: 1
+## S4 (B) record, tpl_hour_chip (TEMPLATED/tpl_hour_chip.md): sync exit 1
+1:✗ 1 md twin has a read-only part changed by hand. Only the Words column of "Reading words (editable)" is synced, so nothing of this twin was written:
+3:      line 20: | `pattern` · read-only: still shown from Elementum_App/src/components/reading/ReadingPillarChartCard.jsx, editable once its screen reads th…
+4:      missing: | `pattern` · read-only: still shown from Elementum_App/src/components/reading/ReadingPillarChartCard.jsx, editable once its screen…
+9:✗ 1 md twin holds a change made by hand that is not in the JSON:
+   changed outside the md: 0 files | station JSON changed: 0 | content file changed: 0 | the typed md kept: 1
+   twin tool after: exit 1 | md still holds the typed word: 1
+## S5 tpl_journey, mechTitle.core (TEMPLATED/tpl_journey.md): sync exit 1
+1:✗ 1 md twin has a read-only part changed by hand. Only the Words column of "Reading words (editable)" is synced, so nothing of this twin was written:
+3:      line 30: | `mech_title.core` · read-only: still shown from Elementum_App/src/components/journey/journeyData.js, editable once its screen reads the co…
+4:      missing: | `mech_title.core` · read-only: still shown from Elementum_App/src/components/journey/journeyData.js, editable once its screen rea…
+9:✗ 1 md twin holds a change made by hand that is not in the JSON:
+   changed outside the md: 0 files | station JSON changed: 0 | content file changed: 0 | the typed md kept: 1
+   twin tool after: exit 1 | md still holds the typed word: 1
+## S5 tpl_hour_finder, a round answer (TEMPLATED/tpl_hour_finder.md): sync exit 1
+1:✗ 1 md twin has a read-only part changed by hand. Only the Words column of "Reading words (editable)" is synced, so nothing of this twin was written:
+3:      line 31: | `rounds[2].answers[0]` · read-only: still shown from Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx, editable once its sc…
+4:      missing: | `rounds[2].answers[0]` · read-only: still shown from Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx, editable on…
+9:✗ 1 md twin holds a change made by hand that is not in the JSON:
+   changed outside the md: 0 files | station JSON changed: 0 | content file changed: 0 | the typed md kept: 1
+   twin tool after: exit 1 | md still holds the typed word: 1
+## S6 00_NAMED, LIFT Even (00_NAMED/LIFT/lifts.md): sync exit 1
+1:✗ 1 md twin has a read-only part changed by hand. Only the Words column of "Reading words (editable)" is synced, so nothing of this twin was written:
+3:      line 21: | `word.Even` · read-only: still shown from Elementum_App/src/components/dashboard/almanac/almanacResolve.js, Elementum_App/src/components/r…
+4:      missing: | `word.Even` · read-only: still shown from Elementum_App/src/components/dashboard/almanac/almanacResolve.js, Elementum_App/src/com…
+9:✗ 1 md twin holds a change made by hand that is not in the JSON:
+   changed outside the md: 0 files | station JSON changed: 0 | content file changed: 0 | the typed md kept: 1
+   twin tool after: exit 1 | md still holds the typed word: 1
+## S6 00_NEW_AXES, day fact drive.void (00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.md): sync exit 1
+1:✗ 1 md twin has a read-only part changed by hand. Only the Words column of "Reading words (editable)" is synced, so nothing of this twin was written:
+3:      line 24: | `facts.drive.void` · read-only: still shown from Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file |…
+4:      missing: | `facts.drive.void` · read-only: still shown from Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the conte…
+9:✗ 1 md twin holds a change made by hand that is not in the JSON:
+   changed outside the md: 0 files | station JSON changed: 0 | content file changed: 0 | the typed md kept: 1
+   twin tool after: exit 1 | md still holds the typed word: 1

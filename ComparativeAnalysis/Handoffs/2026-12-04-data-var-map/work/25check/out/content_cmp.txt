@@ -1,0 +1,10 @@
+top keys [ 'about', 'format', 'counts', 'digest', 'variables', 'out_of_reach' ] [ 'about', 'format', 'counts', 'digest', 'variables', 'out_of_reach' ]
+base units 7880 vars 226 | head units 8403 vars 262
+base units unchanged 7880 changed 0 gone 0
+added units 523 in 36 variables
+problems []
+out_of_reach same true counts {"variables":226,"units":7880,"out_of_reach":228} {"variables":262,"units":8403,"out_of_reach":228} format elementum.reading-content/3 elementum.reading-content/3
+about same
+format same
+out_of_reach same
+base var order kept true

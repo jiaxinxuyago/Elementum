@@ -1,0 +1,16 @@
+## S4 lock_whole_year: npm run check exit 1 | content file unchanged | tree:  M Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json 
+140:✗ 1 md twin is not what the twin tool writes from the JSON (a read-only part, or a twin missing). Run node tools/sync-md-to-station.mjs: it names a read-only part changed by hand, else it writes the twins again.
+142:✗ Reading/Database/templates/by_axis/md/_sync_base.json is not the sync base of the station of today. Run node tools/sync-md-to-station.mjs (or node tools/build-template-twins.mjs).
+143:✗ 1 locked word in the station is not as moved from code (B26 lock). The app still shows the code's words, so the content file keeps them as they were:
+144:  TEMPLATED/tpl_almanac.json · lock_whole_year (code.AlmanacYearB2.lock_whole_year): the station word "The whole of {year}, with its turning points, opens with Advisor." is not the word that was moved from code. The app still shows this word from Elementum_App/src/components/dashboard/almanac/AlmanacYearB2.jsx. Put the word back as it was moved. It can change once its scre
+## S5 result.add: npm run check exit 1 | content file unchanged | tree:  M Reading/Database/templates/by_axis/json/TEMPLATED/tpl_hour_finder.json 
+140:✗ 1 md twin is not what the twin tool writes from the JSON (a read-only part, or a twin missing). Run node tools/sync-md-to-station.mjs: it names a read-only part changed by hand, else it writes the twins again.
+142:✗ Reading/Database/templates/by_axis/md/_sync_base.json is not the sync base of the station of today. Run node tools/sync-md-to-station.mjs (or node tools/build-template-twins.mjs).
+143:✗ 1 locked word in the station is not as moved from code (B26 lock). The app still shows the code's words, so the content file keeps them as they were:
+144:  TEMPLATED/tpl_hour_finder.json · result.add (code.ChartResonanceScreen.result_templates): the station word "Add this hour {mark} →" is not the word that was moved from code. The app still shows this word from Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx. Put the word back as it was moved. It can change once its screen reads the content file (its B26 
+## S6 stars name: npm run check exit 1 | content file unchanged | tree:  M Reading/Database/templates/by_axis/json/00_NAMED/STAR/stars.json 
+140:✗ 1 md twin is not what the twin tool writes from the JSON (a read-only part, or a twin missing). Run node tools/sync-md-to-station.mjs: it names a read-only part changed by hand, else it writes the twins again.
+142:✗ Reading/Database/templates/by_axis/md/_sync_base.json is not the sync base of the station of today. Run node tools/sync-md-to-station.mjs (or node tools/build-template-twins.mjs).
+143:✗ 1 locked word in the station is not as moved from code (B26 lock). The app still shows the code's words, so the content file keeps them as they were:
+144:  00_NAMED/STAR/stars.json · name.lu.en (code.stars.STARS): the station word "the Rice Farmer" is not the word that was moved from code. The app still shows this word from Elementum_App/src/engine/depth/stars.js, Elementum_App/src/components/reading/depthResolve.js. Put the word back as it was moved. It can change once its screen reads the content file (its B26 batch takes
+DONE

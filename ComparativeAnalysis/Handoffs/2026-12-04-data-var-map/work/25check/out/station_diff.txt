@@ -1,0 +1,59 @@
+T 00_NAMED/CODEX_ENTRY/code.AlmanacViews.CODEX_NOTE.template.json: +4 -4 ~30
+T 00_NAMED/CODEX_ENTRY/code.CodexScreen.ENTRIES.template.json: +41 -40 ~166
+T 00_NAMED/CODEX_ENTRY/code.CodexScreen.ref.template.json: +62 -16 ~48
+A Reading/Database/templates/by_axis/json/00_NAMED/CODEX_ENTRY/codex.json: top keys $archetype, axis, key, canonical_name, construct, candidate_note, sources, status_note, candidates, $provenance
+T 00_NAMED/LEVEL/code.MetricBars.stand_words.template.json: +43 -6 ~39
+A Reading/Database/templates/by_axis/json/00_NAMED/LEVEL/levels.json: top keys $archetype, axis, key, canonical_name, construct, candidate_note, sources, status_note, candidates, $provenance
+T 00_NAMED/LIFE_STAGE/code.dayMetrics.STAGE_EN.template.json: +1 -12 ~54
+A Reading/Database/templates/by_axis/json/00_NAMED/LIFE_STAGE/life_stages.json: top keys $archetype, axis, key, canonical_name, construct, candidate_note, sources, status_note, candidates, $provenance
+T 00_NAMED/LIFT/code.almanacResolve.LIFT_WORD.template.json: +1 -5 ~27
+A Reading/Database/templates/by_axis/json/00_NAMED/LIFT/lifts.json: top keys $archetype, axis, key, canonical_name, construct, candidate_note, sources, status_note, candidates, $provenance
+T 00_NAMED/STAR/code.depthResolve.STAR_GLOSS.template.json: +1 -19 ~82
+T 00_NAMED/STAR/code.stars.STARS.template.json: +41 -38 ~158
+A Reading/Database/templates/by_axis/json/00_NAMED/STAR/stars.json: top keys $archetype, axis, key, canonical_name, construct, candidate_note, sources, status_note, candidates, $provenance
+T 00_NAMED/THREAD_STAND/code.CompatB1.WHERE.template.json: +2 -5 ~26
+A Reading/Database/templates/by_axis/json/00_NAMED/THREAD_STAND/thread_stands.json: top keys $archetype, axis, key, canonical_name, construct, candidate_note, sources, status_note, candidates, $provenance
+T 00_NAMED/TIE/code.compatMetrics.TIE_WORD.template.json: +59 -8 ~49
+A Reading/Database/templates/by_axis/json/00_NAMED/TIE/ties.json: top keys $archetype, axis, key, canonical_name, construct, candidate_note, sources, status_note, candidates, $provenance
+T 00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/code.dayMetrics.facts.template.json: +241 -6 ~39
+T 00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/code.dayMetrics.labels.template.json: +14 -6 ~40
+M 00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json: added 66 leaves, removed 1, changed 2
+   added under: {"sources/2":1,"sources/3":1,"candidates/facts":34,"candidates/labels":7,"$provenance/0":16,"$provenance/1":7}
+   GONE /candidates = {}
+   CHANGED /candidate_note: "Nothing is written yet. Every unit waits as an empty marked slot under __to_write (owner Q32). Writ -> "The words as the app code held them on 2026-12-08, moved by B26 S6. The app still reads them from c
+   CHANGED /status_note: "PLANNED · no words yet, never shown" -> "LIVE · facts and labels moved from code (B26 S6), still shown from code until their screen batch. T
+T 00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/code.compatMetrics.facts.template.json: +254 -11 ~47
+T 00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/code.compatMetrics.labels.template.json: +24 -9 ~58
+M 00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json: added 69 leaves, removed 1, changed 2
+   added under: {"sources/2":1,"sources/3":1,"candidates/facts":35,"candidates/labels":11,"$provenance/0":14,"$provenance/1":7}
+   GONE /candidates = {}
+   CHANGED /candidate_note: "Nothing is written yet. Every unit waits as an empty marked slot under __to_write (owner Q32). Writ -> "The words as the app code held them on 2026-12-08, moved by B26 S6. The app still reads them from c
+   CHANGED /status_note: "PLANNED · no words yet, never shown" -> "LIVE · facts and labels moved from code (B26 S6), still shown from code until their screen batch. T
+T POSITION/POSITION.slot_zh.template.json: +460 -11 ~47
+T POSITION/POSITION.term.template.json: +2 -73 ~286
+T POSITION/POSITION.term_zh.template.json: +2 -73 ~286
+T TEMPLATED/code.AlmanacDayB1.condition_head.template.json: +4 -2 ~14
+T TEMPLATED/code.AlmanacDayB1.void_line.template.json: +3 -1 ~10
+T TEMPLATED/code.AlmanacMonthB1.landHead.template.json: +4 -3 ~18
+T TEMPLATED/code.AlmanacViews.also_touched.template.json: +5 -3 ~20
+T TEMPLATED/code.AlmanacViews.season_month_line.template.json: +4 -3 ~18
+T TEMPLATED/code.AlmanacYearB2.lock_whole_year.template.json: +1 -1 ~10
+T TEMPLATED/code.ChartResonanceScreen.ROUNDS.template.json: +16 -15 ~82
+T TEMPLATED/code.ChartResonanceScreen.confNote.template.json: +4 -3 ~22
+T TEMPLATED/code.ChartResonanceScreen.result_templates.template.json: +4 -2 ~17
+T TEMPLATED/code.CompatB1.measuresHead.template.json: +25 -6 ~36
+T TEMPLATED/code.JourneyStage.v5Next.template.json: +3 -1 ~10
+T TEMPLATED/code.RunSequence.body_mind_line.template.json: +1 -1 ~10
+T TEMPLATED/code.V5Views.AcrossChart.template.json: +55 -3 ~28
+T TEMPLATED/code.almanacResolve.ahead.template.json: +6 -3 ~22
+T TEMPLATED/code.almanacResolve.landing_clause.template.json: +1 -1 ~10
+T TEMPLATED/code.journeyData.mechTitle.template.json: +3 -2 ~17
+T TEMPLATED/code.journeyData.words_sheet.template.json: +24 -8 ~44
+M TEMPLATED/tpl_almanac.json: added 93 leaves, removed 0, changed 0
+   added under: {"candidates/condition_head":2,"candidates/landing_clause":1,"candidates/also_touched":3,"candidates/land_head":3,"candidates/season_month":3,"candidates/void_line":1,"candidates/ahead":3,"candidates/lock_whole_year":1,"$provenance/0":9,"$provenance/1":13,"$provenance/2":9,"$provenan
+M TEMPLATED/tpl_compat.json: added 18 leaves, removed 0, changed 0
+   added under: {"candidates/measures_head":8,"$provenance/0":10}
+T TEMPLATED/tpl_hour_chip.pattern.template.json: +1 -4 ~10
+A Reading/Database/templates/by_axis/json/TEMPLATED/tpl_hour_finder.json: top keys $archetype, axis, key, canonical_name, construct, candidate_note, sources, status_note, candidates, $provenance
+A Reading/Database/templates/by_axis/json/TEMPLATED/tpl_journey.json: top keys $archetype, axis, key, canonical_name, construct, candidate_note, sources, status_note, candidates, $provenance
+T TEMPLATED/tpl_relation_row.pattern.template.json: +16 -4 ~15

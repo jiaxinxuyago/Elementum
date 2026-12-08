@@ -1,0 +1,565 @@
+{
+ "files": {
+  "00_NAMED/STRUCTURE/structures.json": {
+   "name": {
+    "正官": {
+     "zh": "正官格",
+     "en": "Magistrate structure"
+    },
+    "七杀": {
+     "zh": "七杀格",
+     "en": "General structure"
+    },
+    "正财": {
+     "zh": "正财格",
+     "en": "Steward structure"
+    },
+    "偏财": {
+     "zh": "偏财格",
+     "en": "Horizon structure"
+    },
+    "正印": {
+     "zh": "正印格",
+     "en": "Sage structure"
+    },
+    "偏印": {
+     "zh": "偏印格",
+     "en": "Alchemist structure"
+    },
+    "食神": {
+     "zh": "食神格",
+     "en": "Artisan structure"
+    },
+    "伤官": {
+     "zh": "伤官格",
+     "en": "Virtuoso structure"
+    },
+    "建禄": {
+     "zh": "建禄格",
+     "en": "Self-made structure"
+    },
+    "月刃": {
+     "zh": "月刃格",
+     "en": "Rival structure"
+    },
+    "月劫": {
+     "zh": "月劫格",
+     "en": "Rival structure"
+    }
+   }
+  },
+  "00_NAMED/GATE/gates.json": {
+   "gate": {
+    "year": {
+     "name": "Year Gate",
+     "chapter": "The Early Chapter",
+     "chapter_short": "Early Chapter",
+     "chapter_word": "Early",
+     "life": "your first home",
+     "age_span": "birth to 15",
+     "age_span_dash": "birth–15",
+     "age_span_worded": "birth to 15",
+     "age_span_head": "Birth to age 15"
+    },
+    "month": {
+     "name": "Month Gate",
+     "chapter": "The Rising Chapter",
+     "chapter_short": "Rising Chapter",
+     "chapter_word": "Rising",
+     "life": "your work",
+     "age_span": "16 to 34",
+     "age_span_dash": "16–34",
+     "age_span_worded": "ages 16 to 34",
+     "age_span_head": "Ages 16 to 34"
+    },
+    "day": {
+     "name": "Day Gate",
+     "chapter": "The Home Chapter",
+     "chapter_short": "Home Chapter",
+     "chapter_word": "Home",
+     "life": "your home and partner",
+     "age_span": "35 to 47",
+     "age_span_dash": "35–47",
+     "age_span_worded": "ages 35 to 47",
+     "age_span_head": "Ages 35 to 47"
+    },
+    "hour": {
+     "name": "Hour Gate",
+     "chapter": "The Late Chapter",
+     "chapter_short": "Late Chapter",
+     "chapter_word": "Late",
+     "life": "the people after you",
+     "age_span": "48 on",
+     "age_span_dash": "48 on",
+     "age_span_worded": "from age 48",
+     "age_span_head": "From age 48"
+    }
+   }
+  },
+  "00_NAMED/POLE/poles.json": {
+   "pill": {
+    "grow": {
+     "word": "Grow",
+     "button": "Grow it"
+    },
+    "release": {
+     "word": "Release",
+     "button": "Release it"
+    },
+    "keep": {
+     "word": "Keep",
+     "button": "Keep"
+    }
+   },
+   "energy_row": {
+    "grow": "you grow it",
+    "release": "you release it",
+    "keep": "you hold it even",
+    "row": {
+     "over": "{el}, over {gel}",
+     "under": "{gel} underneath"
+    }
+   }
+  },
+  "00_NAMED/DOMAIN/domains.json": {
+   "name": {
+    "Wealth": "Wealth",
+    "Health": "Health",
+    "Career": "Career",
+    "Love": "Love",
+    "Family": "Family",
+    "Social": "Social",
+    "Mind": "Mind",
+    "Growth": "Growth"
+   },
+   "own": {
+    "Wealth": "your money",
+    "Family": "your family",
+    "Career": "your work",
+    "Social": "your social life",
+    "Mind": "your mind",
+    "Growth": "your growth",
+    "Health": "your body",
+    "Love": "your love life"
+   }
+  },
+  "00_NAMED/STRUCTURE_STATUS/structure_status.json": {
+   "label": {
+    "formed": "Formed.",
+    "strained": "Formed, under strain.",
+    "broken": "Broken."
+   }
+  },
+  "00_NAMED/SHOWN/shown.json": {
+   "need_label": {
+    "hidden": {
+     "word": "hidden deep",
+     "figure": "hidden deep"
+    },
+    "rooted": {
+     "word": "inside a branch, not on show",
+     "figure": "inside"
+    },
+    "shown": {
+     "word": "on show",
+     "figure": "on show"
+    },
+    "rank": {
+     "first": "first need",
+     "second": "second need",
+     "third": "third need",
+     "need": "need",
+     "support": "support"
+    },
+    "absent": {
+     "chart": "not in your chart",
+     "known_gates": "not in your known gates"
+    },
+    "frame": "{rank} · {stem}, the {persona} · {state}"
+   }
+  },
+  "00_NAMED/BOND/bonds.json": {
+   "label": {
+    "bind": {
+     "verb": "Binds with",
+     "line": "{later} {verb} {earlier} · {branches}合"
+    },
+    "clash": {
+     "verb": "Clashes with",
+     "line": "{later} {verb} {earlier} · {branches}冲"
+    },
+    "punish": {
+     "verb": "Punishes",
+     "line": "{later} {verb} {earlier} · {branches}刑",
+     "trio": "{later}, {middle} and {earlier} punish each other · {branches}刑"
+    },
+    "harm": {
+     "verb": "Harms",
+     "line": "{later} {verb} {earlier} · {branches}害"
+    },
+    "frame": {
+     "verb": "Joins",
+     "line": "{later} {verb} {earlier} · {branches}"
+    },
+    "selfpunish": {
+     "verb": "Repeats",
+     "line": "{earlier} and {later} share {branch} · 自刑"
+    }
+   },
+   "sign_zh": {
+    "bind": "合",
+    "clash": "冲",
+    "punish": "刑",
+    "harm": "害",
+    "frame": "合",
+    "selfpunish": "刑"
+   }
+  }
+ },
+ "prov": [
+  {
+   "file": "00_NAMED/STRUCTURE/structures.json",
+   "field": "name",
+   "variable": "code.chartDepth.STRUCTURE_NAME",
+   "places": [
+    "engine/depth/chartDepth.js:35"
+   ],
+   "fills": {},
+   "note": "zh: the Chinese name of the structure. en: the English name. The engine keeps the eleven keys (Q35): structureOf returns the key, and chartDepth.js:112 and depthResolve.js:337 read the two names by it. Two structures share the English name Rival structure."
+  },
+  {
+   "file": "00_NAMED/GATE/gates.json",
+   "field": "gate",
+   "variable": "code.positions.GATES",
+   "places": [
+    "content/positions.js:12",
+    "content/positions.js:18",
+    "components/reading/chaptersResolve.js:26",
+    "components/journey/DepthViews.jsx:26",
+    "engine/almanac/index.js:32",
+    "components/reading/domainsResolve.js:45",
+    "components/journey/DepthViews.jsx:27",
+    "components/journey/DepthViews.jsx:29",
+    "components/journey/ChaptersViews.jsx:211"
+   ],
+   "fills": {},
+   "note": "Nine forms a gate, one for each spelling the code types. name: the gate (positions.js GATES). chapter: its chapter with The (positions.js CHAPTERS). chapter_short: the chapter with no The (CHAPTER of chaptersResolve.js and depthResolve.js). chapter_word: the one word of the chapter (DepthViews.jsx GATE_NAME, the strip of GuidanceHub.jsx). life: the part of life the gate stands for (engine/almanac/index.js GATE_LIFE). age_span: the ages of the gate in words (domainsResolve.js GATE_SPAN). age_span_dash: the ages with a dash (DepthViews.jsx GATE_AGES). age_span_worded: the ages said as ages (DepthViews.jsx GATE_AGES_WORDED). age_span_head: the ages as a heading (ChaptersViews.jsx AGE_SPAN). The engine keeps the four keys (year, month, day, hour)."
+  },
+  {
+   "file": "00_NAMED/POLE/poles.json",
+   "field": "pill",
+   "variable": "code.MergedViews.pillOf",
+   "places": [
+    "components/journey/MergedViews.jsx:227"
+   ],
+   "fills": {},
+   "note": "word: the role word (Grow, Release, Keep). button: the word as a button says it (pillOf with it: the code adds \" it\" to Grow and Release, and Keep stays Keep). The pole keys (catalyst, friction, balanced) stay in the code: grow is catalyst, release is friction, keep is balanced (the other spellings of POLE in axes.json)."
+  },
+  {
+   "file": "00_NAMED/POLE/poles.json",
+   "field": "energy_row",
+   "variable": "code.AlmanacViews.energy_row",
+   "places": [
+    "components/dashboard/almanac/AlmanacViews.jsx:279",
+    "components/dashboard/almanac/AlmanacViews.jsx:382",
+    "components/dashboard/almanac/AlmanacViews.jsx:279",
+    "components/dashboard/almanac/AlmanacViews.jsx:280"
+   ],
+   "fills": {
+    "el": "the element of the energy the period carries",
+    "gel": "the element under it (the ground)"
+   },
+   "note": "grow, release, keep: what the reader does with the energy, by its sign (above 0 grow, below 0 release, 0 keep). row.over: the head of the row when the ground matches the energy. row.under: the head of the second row, the ground, when it does not match. The code keeps the glue: the head with no ground is the element alone, and the line under the head is the function, \" · \" and the phrase. The row is typed twice in AlmanacViews.jsx (the energy card and the Workings), the same words."
+  },
+  {
+   "file": "00_NAMED/DOMAIN/domains.json",
+   "field": "name",
+   "variable": "code.positions.DOMAIN_TAXONOMY",
+   "places": [
+    "content/positions.js:32"
+   ],
+   "fills": {},
+   "note": "The eight names, in the order of DOMAIN_TAXONOMY. Each name is also the key of its part of life in the engine, the contract and every station file keyed by domain: the keys stay (Q35), and this is the word a page prints."
+  },
+  {
+   "file": "00_NAMED/DOMAIN/domains.json",
+   "field": "own",
+   "variable": "code.domainsResolve.OWN",
+   "places": [
+    "components/reading/domainsResolve.js:50"
+   ],
+   "fills": {},
+   "note": "The part of life as the closing notes say it to the reader (your money, your work)."
+  },
+  {
+   "file": "00_NAMED/STRUCTURE_STATUS/structure_status.json",
+   "field": "label",
+   "variable": "code.depthResolve.statusLabel",
+   "places": [
+    "components/reading/depthResolve.js:240"
+   ],
+   "fills": {},
+   "note": "The word in bold before the state note of a structure."
+  },
+  {
+   "file": "00_NAMED/SHOWN/shown.json",
+   "field": "need_label",
+   "variable": "code.depthResolve.need_label",
+   "places": [
+    "components/reading/depthResolve.js:298",
+    "components/reading/depthResolve.js:301",
+    "components/journey/BlueprintFigures.jsx:136",
+    "components/journey/BlueprintFigures.jsx:140",
+    "components/journey/BlueprintFigures.jsx:149"
+   ],
+   "fills": {
+    "rank": "the rank word (rank: first, second, third, need or support)",
+    "stem": "the stem the season asks for",
+    "persona": "the persona name of its god (GOD.persona_name)",
+    "state": "the state word (word)"
+   },
+   "note": "hidden, rooted, shown: the state word in the label of a need (word, depthResolve.js STATE_WORD) and the shorter word under the stem seal of the season figure (figure, BlueprintFigures.jsx STATE_WORD). rank: the rank of the need, the same five words in the label and under the seal. The word need is the word of a fourth first-rank need: no cell of the season table asks for more than three, so no reader meets it (the map names it out of reach). absent: the line under the seal of a stem the chart does not hold (chart), or does not hold in its three known gates when the hour is unknown (known_gates). frame: the label itself. rank, absent and frame are keyed by no state: the map names them as members beside the axis."
+  },
+  {
+   "file": "00_NAMED/BOND/bonds.json",
+   "field": "label",
+   "variable": "code.depthResolve.bond_label",
+   "places": [
+    "components/reading/depthResolve.js:56",
+    "components/reading/depthResolve.js:330",
+    "components/reading/depthResolve.js:331"
+   ],
+   "fills": {
+    "later": "the later gate of the bond, with no Gate (Year, Month, Day, Hour)",
+    "earlier": "the earlier gate, with no Gate",
+    "middle": "the gate or the two gates between them, with no Gate, joined by a comma",
+    "verb": "the verb of the bond in lower case (verb)",
+    "branches": "the branches of the bond, in their classical order",
+    "branch": "the branch the two gates share"
+   },
+   "note": "verb: the verb of a bond (BOND_LABEL). line: the label of a bond between two gates, with the classical sign of its kind as the code adds it (a frame takes no sign, and a self-punishment has a line of its own). trio: the label of a punishment of three branches, which joins three or four gates. The code writes the first letter of a label as a capital, and it lowers the verb before it fills it in. The keys of the six kinds stay in the code (BOND_KEY)."
+  },
+  {
+   "file": "00_NAMED/BOND/bonds.json",
+   "field": "sign_zh",
+   "variable": "code.BlueprintFigures.TIE_ZH",
+   "places": [
+    "components/journey/BlueprintFigures.jsx:27"
+   ],
+   "fills": {},
+   "note": "The classical sign drawn over the line of a tie on the gates figure. Six kinds, four signs: bind and frame share one, punish and selfpunish share one. The keys stay in the code."
+  }
+ ],
+ "also": {
+  "code.chartDepth.STRUCTURE_NAME": [
+   {
+    "place": "engine/depth/chartDepth.js:35",
+    "name": "STRUCTURE_NAME",
+    "note": "zh and en of the eleven structures"
+   }
+  ],
+  "code.positions.GATES": [
+   {
+    "place": "content/positions.js:12",
+    "name": "GATES",
+    "note": "name"
+   },
+   {
+    "place": "engine/depth/chartDepth.js:25",
+    "name": "GATE_OF",
+    "note": "name, the same four words"
+   },
+   {
+    "place": "components/reading/chaptersResolve.js:27",
+    "name": "GATE_NAME",
+    "note": "name, the same four words"
+   },
+   {
+    "place": "components/journey/DomainsViews.jsx:23",
+    "name": "GATE_NAME",
+    "note": "name, the same four words"
+   },
+   {
+    "place": "content/positions.js:18",
+    "name": "CHAPTERS",
+    "note": "chapter"
+   },
+   {
+    "place": "components/reading/chaptersResolve.js:26",
+    "name": "CHAPTER",
+    "note": "chapter_short"
+   },
+   {
+    "place": "components/reading/depthResolve.js:34",
+    "name": "CHAPTER",
+    "note": "chapter_short, the same four words"
+   },
+   {
+    "place": "components/journey/DepthViews.jsx:26",
+    "name": "GATE_NAME",
+    "note": "chapter_word"
+   },
+   {
+    "place": "components/journey/GuidanceHub.jsx:47",
+    "name": "",
+    "note": "chapter_word, the same four words in the strip of the four chapters"
+   },
+   {
+    "place": "engine/almanac/index.js:32",
+    "name": "GATE_LIFE",
+    "note": "life"
+   },
+   {
+    "place": "components/reading/domainsResolve.js:45",
+    "name": "GATE_SPAN",
+    "note": "age_span"
+   },
+   {
+    "place": "components/journey/DepthViews.jsx:27",
+    "name": "GATE_AGES",
+    "note": "age_span_dash"
+   },
+   {
+    "place": "components/journey/DepthViews.jsx:29",
+    "name": "GATE_AGES_WORDED",
+    "note": "age_span_worded"
+   },
+   {
+    "place": "components/journey/ChaptersViews.jsx:211",
+    "name": "AGE_SPAN",
+    "note": "age_span_head"
+   }
+  ],
+  "code.MergedViews.pillOf": [
+   {
+    "place": "components/journey/MergedViews.jsx:227",
+    "name": "pillOf",
+    "note": "word and button"
+   },
+   {
+    "place": "components/journey/WheelMotion.jsx:69",
+    "name": "VERB",
+    "note": "word, the same three words for the wheel"
+   },
+   {
+    "place": "components/journey/JourneyStage.jsx:518",
+    "name": "",
+    "note": "word, Release on the result pill"
+   },
+   {
+    "place": "components/journey/JourneyStage.jsx:519",
+    "name": "",
+    "note": "word, Grow on the result pill"
+   }
+  ],
+  "code.AlmanacViews.energy_row": [
+   {
+    "place": "components/dashboard/almanac/AlmanacViews.jsx:279",
+    "name": "",
+    "note": "grow, release and keep, in the energy card"
+   },
+   {
+    "place": "components/dashboard/almanac/AlmanacViews.jsx:382",
+    "name": "",
+    "note": "grow, release and keep, in the Workings"
+   },
+   {
+    "place": "components/dashboard/almanac/AlmanacViews.jsx:279",
+    "name": "",
+    "note": "row.over, in the energy card"
+   },
+   {
+    "place": "components/dashboard/almanac/AlmanacViews.jsx:382",
+    "name": "",
+    "note": "row.over, in the Workings"
+   },
+   {
+    "place": "components/dashboard/almanac/AlmanacViews.jsx:280",
+    "name": "",
+    "note": "row.under, in the energy card"
+   },
+   {
+    "place": "components/dashboard/almanac/AlmanacViews.jsx:383",
+    "name": "",
+    "note": "row.under, in the Workings"
+   }
+  ],
+  "code.positions.DOMAIN_TAXONOMY": [
+   {
+    "place": "content/positions.js:32",
+    "name": "DOMAIN_TAXONOMY",
+    "note": "the eight names"
+   },
+   {
+    "place": "engine/almanac/index.js:29",
+    "name": "DOMAINS",
+    "note": "the same eight names, what the Almanac reads"
+   }
+  ],
+  "code.domainsResolve.OWN": [
+   {
+    "place": "components/reading/domainsResolve.js:50",
+    "name": "OWN",
+    "note": "the eight phrases"
+   }
+  ],
+  "code.depthResolve.statusLabel": [
+   {
+    "place": "components/reading/depthResolve.js:240",
+    "name": "statusLabel",
+    "note": "the three words"
+   }
+  ],
+  "code.depthResolve.need_label": [
+   {
+    "place": "components/reading/depthResolve.js:298",
+    "name": "STATE_WORD",
+    "note": "word"
+   },
+   {
+    "place": "components/reading/depthResolve.js:301",
+    "name": "",
+    "note": "frame, and the five rank words"
+   },
+   {
+    "place": "components/journey/BlueprintFigures.jsx:136",
+    "name": "STATE_WORD",
+    "note": "figure"
+   },
+   {
+    "place": "components/journey/BlueprintFigures.jsx:140",
+    "name": "rank",
+    "note": "the five rank words, the same"
+   },
+   {
+    "place": "components/journey/BlueprintFigures.jsx:149",
+    "name": "",
+    "note": "absent: known_gates and chart"
+   }
+  ],
+  "code.depthResolve.bond_label": [
+   {
+    "place": "components/reading/depthResolve.js:56",
+    "name": "BOND_LABEL",
+    "note": "verb"
+   },
+   {
+    "place": "components/reading/depthResolve.js:330",
+    "name": "label",
+    "note": "line"
+   },
+   {
+    "place": "components/reading/depthResolve.js:331",
+    "name": "lab",
+    "note": "trio"
+   }
+  ],
+  "code.BlueprintFigures.TIE_ZH": [
+   {
+    "place": "components/journey/BlueprintFigures.jsx:27",
+    "name": "TIE_ZH",
+    "note": "the six signs"
+   }
+  ]
+ }
+}
