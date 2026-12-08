@@ -22,7 +22,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Lives today | code: `src/components/dashboard/almanac/AlmanacYearB2.jsx`, line 140 |
 | New since the Beta 1 design | yes: the old map did not hold it |
 | Flags | `AXIS_CHANGED`: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.<br>`NOT_IN_STATION`: The words live in code and have no station file (ruling 12). |
-| Notes | One pattern. Slot: the year name (derived.year_name). Ruling 25 names it as data. |
+| Notes | One pattern. Slot: the year name (derived.year_name). Ruling 25 names it as data. B26 S3 (8 December 2026): the year voice gate refused this line (build-year-content.mjs --gate: unknown family "lock", slot {year} not allowed), so it does not go into tpl_year. By the fallback of work/21/PLAN.md S3 it goes to tpl_almanac in batch S4. |
 
 ## Fields that draw it
 

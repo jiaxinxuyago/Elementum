@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.DepthViews.stars_years_lock, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:5b84b6b0efe73a821d623ea0936cb301b2dfde9a15756fd6669afb05373b024b",
-  "seal_parts": "ac633ee2dc78feed535e7478baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccd824d8385443e1ea4adc7ed6e8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0a06f81d374d511c332b6fa9d7a3c203d6991490fa0e7015e8b84b2d65363e8a067f9d43ee0c7aa2276d7497a31b15772885b670c089cbc577ebca3ecc48518baeb1e99b130272c9eb7f79a9aebbf71b128993eb0b6f70c7b7da848de",
+  "seal": "sha256:07f298c551c759a523f40bde01b042ec0578b23991aae3fd99c2f4b27b2f1053",
+  "seal_parts": "ac633ee2dc78feed535e7478baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccd824d8385443e1ea4adc7ed6e8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0a06f81d374d511c332b6fa9d7a3c203d6991490fa0e7015e8b84b2d65363e8a067f9d43ee0c7aa2276d7497a99e8bee812ec5c5a2ce9e08fc7fb7de6012aaa121fdb25b3c48518baeb1e99b130272c9eb7f79a9aebbf71b128993eb0b6f70c7bde68784a",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -43,11 +43,15 @@
     "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
   },
   "content_lives_today": {
-    "words": "Code: Elementum_App/src/components/journey/DepthViews.jsx, StarsPaper · locks.",
+    "words": "The station file Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json, key candidates.years_lock.",
     "source": {
-      "kind": "code",
-      "path": "components/journey/DepthViews.jsx",
-      "key": "StarsPaper · locks"
+      "kind": "station",
+      "path": "TEMPLATED/tpl_stars.json",
+      "key": "candidates.years_lock",
+      "also": [
+        "components/journey/DepthViews.jsx:403 Lock (StarsPaper. The app reads this code copy until its B26 batch switches the screen.)",
+        "components/journey/DepthViews.jsx:456 Lock (the cards view)"
+      ]
     }
   },
   "slot_states": {
@@ -62,6 +66,6 @@
   },
   "slots_listed": "by member",
   "slots": [
-    {"slot":"one","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/journey/DepthViews.jsx","key":"StarsPaper · locks","entry":"one"}}
+    {"slot":"years_lock","member":"one","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json","key":"candidates.years_lock"}}
   ]
 }

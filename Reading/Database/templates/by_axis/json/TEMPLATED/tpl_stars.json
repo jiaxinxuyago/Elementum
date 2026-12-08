@@ -5818,7 +5818,15 @@
           "date": "2026-12-04"
         }
       ]
-    }
+    },
+    "star_where": {
+      "gate": "{gate} · {chapter}",
+      "gate_now": "{gate} · {chapter} · now",
+      "gate_from": "{gate} · {chapter} · from {year}",
+      "decade": "With your {persona} decade, {start} to {end}",
+      "decades": "With your {personas} decades, {start} to {end}"
+    },
+    "years_lock": "The guests your years bring, from {first} to {last}, open with Advisor."
   },
   "$provenance": [
     {
@@ -5899,6 +5907,37 @@
       "date": "2026-12-04",
       "ruling": "Beta 1 content audit, final pass, items 1 to 7 of the Stars final corrective pass after the second re-score (owner A on every Stars ruling, 2026-12-01): 113 whole-unit replacements; rows in ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/stars/rescore3/batch-landed.json, record in TWEAKS_LANDED.md",
       "gate": "section gate --all PASS (final-pass rule added: at most three year units with \"than usual\"), voice-audit, export --check, npm run check, qa-reading-coverage --n 1200, npm run build"
+    },
+    {
+      "field": "star_where",
+      "variable": "code.depthResolve.star_where",
+      "adopted_from": "app code, the words as the app holds them on 2026-12-08: components/reading/depthResolve.js:106 · components/reading/depthResolve.js:152 · components/reading/depthResolve.js:162",
+      "date": "2026-12-08",
+      "ruling": "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 batch S3 (work/21/PLAN.md). Read from the code by work/24/S3/scripts/write-station.mjs, never retyped.",
+      "batch": "B26 S3",
+      "fills": {
+        "gate": "the gate name (GATES)",
+        "chapter": "the chapter name (CHAPTER)",
+        "year": "the calendar year the gate opens",
+        "persona": "the persona name of the decade",
+        "personas": "the persona names of the decades, joined by \" and \"",
+        "start": "the first year",
+        "end": "the last year"
+      },
+      "note": "gate: one gate. With several gates the code joins the gate names with \" · \" (depthResolve.js:125). decades: one card for a guest of two decades, the persona names joined by \" and \"."
+    },
+    {
+      "field": "years_lock",
+      "variable": "code.DepthViews.stars_years_lock",
+      "adopted_from": "app code, the words as the app holds them on 2026-12-08: components/journey/DepthViews.jsx:403, 456",
+      "date": "2026-12-08",
+      "ruling": "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 batch S3 (work/21/PLAN.md). Read from the code by work/24/S3/scripts/write-station.mjs, never retyped.",
+      "batch": "B26 S3",
+      "fills": {
+        "first": "the first year a guest visits",
+        "last": "the last year a guest visits"
+      },
+      "note": "Shown to Free and Seeker when a year of the next five brings a guest (DepthViews.jsx:403)."
     }
   ]
 }

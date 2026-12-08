@@ -8,17 +8,21 @@
     "axis": "TEMPLATED",
     "count": 1,
     "shown_as": "TEMPLATED × 1",
-    "forms": 3,
+    "forms": 9,
     "form_axis": "PART",
     "alternates": 1,
-    "units": 3,
-    "written": 3,
+    "units": 9,
+    "written": 9,
     "missing": 0,
     "status": "live",
     "source": {
-      "kind": "code",
-      "path": "components/reading/depthResolve.js",
-      "key": "resolveDomainView · intro"
+      "kind": "station",
+      "path": "TEMPLATED/tpl_domains.json",
+      "key": "candidates.domain_intro",
+      "also": [
+        "components/reading/depthResolve.js:395 intro (resolveDomainView: rules_one, rules_many, rules_none. The app reads this code copy until its B26 batch switches the screen.)",
+        "components/reading/depthResolve.js:393 where (resolveDomainView: sits_one, sits_both, sits_all, split_first_one, split_first_many, split_next)"
+      ]
     },
     "flags": [
       "AXIS_CHANGED",
@@ -26,9 +30,9 @@
     ],
     "flag_note": {
       "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
-      "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+      "NOT_IN_STATION": "The station holds the words since B26 S3 (8 December 2026), TEMPLATED/tpl_domains.json, candidates.domain_intro. No code reads them yet: the app reads its own copy (source.also) until the B26 batch of its file."
     },
-    "notes": "Three sentence shapes. Slots: a number word, the domain name and the chapter names (code.positions.GATES).",
+    "notes": "Three sentence shapes. Slots: a number word, the domain name and the chapter names (code.positions.GATES). B26 S3 (8 December 2026): the words moved into the station, read from the code: 9 units, each a form (rules_many, rules_none, rules_one, sits_all, sits_both, sits_one, split_first_many, split_first_one, split_next). Every code place that still holds them: source.also. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/reading/depthResolve.js (resolveDomainView · intro).",
     "pages": [
       "guidance.domain.open"
     ],
@@ -56,10 +60,5 @@
       "one"
     ]
   },
-  "members": [
-    {
-      "member": "one",
-      "state": "written"
-    }
-  ]
+  "station_rows": []
 }

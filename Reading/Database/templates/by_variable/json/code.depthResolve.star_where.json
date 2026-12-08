@@ -8,17 +8,23 @@
     "axis": "TEMPLATED",
     "count": 1,
     "shown_as": "TEMPLATED × 1",
-    "forms": 2,
+    "forms": 5,
     "form_axis": "PART",
     "alternates": 1,
-    "units": 2,
-    "written": 2,
+    "units": 5,
+    "written": 5,
     "missing": 0,
     "status": "live",
     "source": {
-      "kind": "code",
-      "path": "components/reading/depthResolve.js",
-      "key": "gateWhere, resolveStars · where"
+      "kind": "station",
+      "path": "TEMPLATED/tpl_stars.json",
+      "key": "candidates.star_where",
+      "also": [
+        "components/reading/depthResolve.js:106 gateWhere (gate, gate_now, gate_from. The app reads this code copy until its B26 batch switches the screen.)",
+        "components/reading/depthResolve.js:125 where (resolveStars, several gates: the gate names joined by \" · \")",
+        "components/reading/depthResolve.js:152 where (resolveStars arriving: decade)",
+        "components/reading/depthResolve.js:162 where (resolveStars arriving: decades)"
+      ]
     },
     "flags": [
       "AXIS_CHANGED",
@@ -26,9 +32,9 @@
     ],
     "flag_note": {
       "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
-      "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+      "NOT_IN_STATION": "The station holds the words since B26 S3 (8 December 2026), TEMPLATED/tpl_stars.json, candidates.star_where. No code reads them yet: the app reads its own copy (source.also) until the B26 batch of its file."
     },
-    "notes": "Two shapes: a star in the chart, a star on its way. Slots: the gate and chapter names (code.positions.GATES), the persona name of a decade (GOD.persona_name), years.",
+    "notes": "Two shapes: a star in the chart, a star on its way. Slots: the gate and chapter names (code.positions.GATES), the persona name of a decade (GOD.persona_name), years. B26 S3 (8 December 2026): the words moved into the station, read from the code: 5 units, each a form (decade, decades, gate, gate_from, gate_now). Every code place that still holds them: source.also. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/reading/depthResolve.js (gateWhere, resolveStars · where).",
     "pages": [
       "guidance.stars.guests"
     ],
@@ -70,10 +76,5 @@
       "one"
     ]
   },
-  "members": [
-    {
-      "member": "one",
-      "state": "written"
-    }
-  ]
+  "station_rows": []
 }

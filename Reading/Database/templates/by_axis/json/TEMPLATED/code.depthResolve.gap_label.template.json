@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.depthResolve.gap_label, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:8eae54d0dacccc11550edaab105ed9f1927ba7fde2aa1d4c86176553003d53ff",
-  "seal_parts": "40348e3ddc78feede75fe1b6baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cce4f3c97e3dee57634adc7ed6e8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0a06f81d374d511c332b6fa9d7a3c203d6991490fa0e7015e8b84b2d65363e8a067f9d43ee0c7aa2276d7497a9ca7872b885b670cb4344686819ea2c1c48518baeb1e99b130272c9eb7f79a9aebbf71b128993eb0b6f70c7b2d3cd5c2",
+  "seal": "sha256:5b9ba7feefd3808303be3082ee664e6d75632eb7b5dd2c47232ac7b92130a0ed",
+  "seal_parts": "40348e3ddc78feede75fe1b6baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cce4f3c97e3dee57634adc7ed6e8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0a06f81d374d511c332b6fa9d7a3c203d6991490fa0e7015e8b84b2d65363e8a067f9d43ee0c7aa2276d7497a279e05b612ec5c5a1d3e22add4f9ba6659cdb0f0c48518baeb1e99b130272c9eb7f79a9aebbf71b128993eb0b6f70c7bc8e2382b",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -43,11 +43,14 @@
     "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
   },
   "content_lives_today": {
-    "words": "Code: Elementum_App/src/components/reading/depthResolve.js, resolveDomainView · gap label.",
+    "words": "The station file Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json, key candidates.gap_label.",
     "source": {
-      "kind": "code",
-      "path": "components/reading/depthResolve.js",
-      "key": "resolveDomainView · gap label"
+      "kind": "station",
+      "path": "TEMPLATED/tpl_domains.json",
+      "key": "candidates.gap_label",
+      "also": [
+        "components/reading/depthResolve.js:387 label (resolveDomainView, the gap block. The app reads this code copy until its B26 batch switches the screen.)"
+      ]
     }
   },
   "slot_states": {
@@ -62,6 +65,6 @@
   },
   "slots_listed": "by member",
   "slots": [
-    {"slot":"one","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/depthResolve.js","key":"resolveDomainView · gap label","entry":"one"}}
+    {"slot":"gap_label","member":"one","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json","key":"candidates.gap_label"}}
   ]
 }

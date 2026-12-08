@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.depthResolve.domain_intro, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:c4a278d07ba081165d5aed31c1a4e9818e45239133f94cd222f04d8a085646f6",
-  "seal_parts": "175dc909dc78feedfd4e8550baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cce9285c39f35ae56a4adc7ed6e8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0f9d4ce189e8961ced5a3cbd74232d87d91a13ed07a3c203d6991490ff519c4c8d57d6d42a2d5f16267f9d43ee0c7aa2276d7497a1834c0fe885b670cb43446869c744f86c48518ba8c92a7811b108ef6b7f79a9aebbf71b128993eb0b6f70c7be0edd0c4d61057462e395c2e",
+  "seal": "sha256:978a1c307fa208798bed331faf33bff56d80a144903c86c905c1e5539946a89e",
+  "seal_parts": "175dc909dc78feedfd4e8550baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cce9285c39f35ae56a4adc7ed6e8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0cc099b859e8961ced5a3cbd74232d87d91a13ed0998c8e7dc24f3715ab1d0bb5c10c3923eb690060c76fc1a77a3c203d6991490f3b0e5616f7e669bfaef569a267f9d43ee0c7aa2276d7497acae17e8912ec5c5a1d3e22ad0ea49877801aa4c8966b34eac48518ba9eafc1ac740105ecb7f79a9aebbf71b128993eb0b6f70c7b6b696da3a77e47ad7a3c669bcfa1b6fd1d8a11b66a6af40aa9d1dd575dd6635bffed9e40",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -26,12 +26,18 @@
     "folder": "Reading/Database/templates/by_axis/json/TEMPLATED/"
   },
   "forms": {
-    "count": 3,
+    "count": 9,
     "axis": "PART",
     "names": [
       "part 1",
       "part 2",
-      "part 3"
+      "part 3",
+      "part 4",
+      "part 5",
+      "part 6",
+      "part 7",
+      "part 8",
+      "part 9"
     ]
   },
   "alternates": {
@@ -39,35 +45,45 @@
     "names": []
   },
   "numbers_of_the_map": {
-    "cells": 3,
-    "units": 3,
-    "written": 3,
+    "cells": 9,
+    "units": 9,
+    "written": 9,
     "to_write": 0,
     "written_and_out_of_reach": 0,
     "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
   },
   "content_lives_today": {
-    "words": "Code: Elementum_App/src/components/reading/depthResolve.js, resolveDomainView · intro.",
+    "words": "The station file Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json, key candidates.domain_intro.",
     "source": {
-      "kind": "code",
-      "path": "components/reading/depthResolve.js",
-      "key": "resolveDomainView · intro"
+      "kind": "station",
+      "path": "TEMPLATED/tpl_domains.json",
+      "key": "candidates.domain_intro",
+      "also": [
+        "components/reading/depthResolve.js:395 intro (resolveDomainView: rules_one, rules_many, rules_none. The app reads this code copy until its B26 batch switches the screen.)",
+        "components/reading/depthResolve.js:393 where (resolveDomainView: sits_one, sits_both, sits_all, split_first_one, split_first_many, split_next)"
+      ]
     }
   },
   "slot_states": {
     "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
   },
   "slot_count": {
-    "slots": 3,
-    "pointer": 3,
+    "slots": 9,
+    "pointer": 9,
     "computed": 0,
     "to_write": 0,
     "unreachable": 0
   },
   "slots_listed": "by member",
   "slots": [
-    {"slot":"one · part 1","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/depthResolve.js","key":"resolveDomainView · intro","entry":"one"}},
-    {"slot":"one · part 2","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/depthResolve.js","key":"resolveDomainView · intro","entry":"one"}},
-    {"slot":"one · part 3","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/depthResolve.js","key":"resolveDomainView · intro","entry":"one"}}
+    {"slot":"domain_intro.rules_one","member":"one","form":"rules_one","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json","key":"candidates.domain_intro.rules_one"}},
+    {"slot":"domain_intro.rules_many","member":"one","form":"rules_many","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json","key":"candidates.domain_intro.rules_many"}},
+    {"slot":"domain_intro.rules_none","member":"one","form":"rules_none","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json","key":"candidates.domain_intro.rules_none"}},
+    {"slot":"domain_intro.sits_one","member":"one","form":"sits_one","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json","key":"candidates.domain_intro.sits_one"}},
+    {"slot":"domain_intro.sits_both","member":"one","form":"sits_both","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json","key":"candidates.domain_intro.sits_both"}},
+    {"slot":"domain_intro.sits_all","member":"one","form":"sits_all","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json","key":"candidates.domain_intro.sits_all"}},
+    {"slot":"domain_intro.split_first_one","member":"one","form":"split_first_one","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json","key":"candidates.domain_intro.split_first_one"}},
+    {"slot":"domain_intro.split_first_many","member":"one","form":"split_first_many","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json","key":"candidates.domain_intro.split_first_many"}},
+    {"slot":"domain_intro.split_next","member":"one","form":"split_next","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json","key":"candidates.domain_intro.split_next"}}
   ]
 }

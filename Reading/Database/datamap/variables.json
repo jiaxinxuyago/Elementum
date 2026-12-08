@@ -10506,20 +10506,21 @@
       "axis": "TEMPLATED",
       "count": 1,
       "shown_as": "TEMPLATED × 1",
-      "forms": 1,
-      "form_axis": null,
+      "forms": 3,
+      "form_axis": "PART",
       "alternates": 1,
-      "units": 1,
-      "written": 1,
+      "units": 3,
+      "written": 3,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "components/journey/DomainsViews.jsx",
-        "key": "claim, line 72",
+        "kind": "station",
+        "path": "TEMPLATED/tpl_domains.json",
+        "key": "candidates.claim",
         "also": [
-          "components/journey/DepthViews.jsx:117",
-          "components/journey/V5Views.jsx:164",
-          "components/journey/JourneyStage.jsx:596 (v5Next.domains)"
+          "components/journey/DomainsViews.jsx:72 claim (hubClaim: single, pair, even. The app reads this code copy until its B26 batch switches the screen.)",
+          "components/journey/DepthViews.jsx:117 (single and pair in JSX, no full stop, the names in bold)",
+          "components/journey/V5Views.jsx:164 (single and pair, no full stop)",
+          "components/journey/JourneyStage.jsx:598 domains (v5Next.domains: single and pair, no full stop)"
         ]
       },
       "pages": [
@@ -10532,9 +10533,9 @@
       ],
       "flag_note": {
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
-        "NOT_IN_STATION": "The words live in a code table and the station has no file for them (ruling 12)."
+        "NOT_IN_STATION": "The station holds the words since B26 S3 (8 December 2026), TEMPLATED/tpl_domains.json, candidates.claim. No code reads them yet: the app reads its own copy (source.also) until the B26 batch of its file."
       },
-      "notes": "Slots: one or two names of parts of life (DOMAIN 8). Three sentence forms: one part, two parts, and spread evenly. The sentence is typed in four files.",
+      "notes": "Slots: one or two names of parts of life (DOMAIN 8). Three sentence forms: one part, two parts, and spread evenly. The sentence is typed in four files. B26 S3 (8 December 2026): the words moved into the station, read from the code: 3 units, each a form (even, pair, single). Every code place that still holds them: source.also. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/journey/DomainsViews.jsx (claim, line 72), and components/journey/DepthViews.jsx:117, and components/journey/V5Views.jsx:164, and components/journey/JourneyStage.jsx:596 (v5Next.domains).",
       "proof": "The sentence \"{Domain} carries the most weight in your life\" is written in code four times: DomainsViews.jsx:72, DepthViews.jsx:117, V5Views.jsx:164 and JourneyStage.jsx:596 (v5Next.domains, the title of the next card at the end of the Day Master reading). Two parts of life share it when they tie.",
       "proposed_by": "2P1"
     },
@@ -11521,16 +11522,20 @@
       "axis": "TEMPLATED",
       "count": 1,
       "shown_as": "TEMPLATED × 1",
-      "forms": 3,
+      "forms": 9,
       "form_axis": "PART",
       "alternates": 1,
-      "units": 3,
-      "written": 3,
+      "units": 9,
+      "written": 9,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "components/reading/depthResolve.js",
-        "key": "resolveDomainView · intro"
+        "kind": "station",
+        "path": "TEMPLATED/tpl_domains.json",
+        "key": "candidates.domain_intro",
+        "also": [
+          "components/reading/depthResolve.js:395 intro (resolveDomainView: rules_one, rules_many, rules_none. The app reads this code copy until its B26 batch switches the screen.)",
+          "components/reading/depthResolve.js:393 where (resolveDomainView: sits_one, sits_both, sits_all, split_first_one, split_first_many, split_next)"
+        ]
       },
       "pages": [
         "guidance.domain.open"
@@ -11541,9 +11546,9 @@
       ],
       "flag_note": {
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
-        "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+        "NOT_IN_STATION": "The station holds the words since B26 S3 (8 December 2026), TEMPLATED/tpl_domains.json, candidates.domain_intro. No code reads them yet: the app reads its own copy (source.also) until the B26 batch of its file."
       },
-      "notes": "Three sentence shapes. Slots: a number word, the domain name and the chapter names (code.positions.GATES).",
+      "notes": "Three sentence shapes. Slots: a number word, the domain name and the chapter names (code.positions.GATES). B26 S3 (8 December 2026): the words moved into the station, read from the code: 9 units, each a form (rules_many, rules_none, rules_one, sits_all, sits_both, sits_one, split_first_many, split_first_one, split_next). Every code place that still holds them: source.also. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/reading/depthResolve.js (resolveDomainView · intro).",
       "proof": "depthResolve.js:378 to 380: \"{N} seat rules|seats rule {domain} in your chart. {It sits|Both sit|All N sit} in your {chapter}.\" or one clause a chapter, or \"No seat rules {domain} in your chart, and your decades set its course.\"",
       "proposed_by": "2P2"
     },
@@ -11561,9 +11566,13 @@
       "written": 3,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "components/journey/DepthViews.jsx",
-        "key": "DomainPaper · seatHead"
+        "kind": "station",
+        "path": "TEMPLATED/tpl_domains.json",
+        "key": "candidates.seat_head",
+        "also": [
+          "components/journey/DepthViews.jsx:236 seatHead (DomainPaper: one, many, none. The app reads this code copy until its B26 batch switches the screen.)",
+          "components/journey/DepthViews.jsx:307 (DomainReadingCards, the live page: one, many, in JSX)"
+        ]
       },
       "pages": [
         "guidance.domain.how",
@@ -11576,9 +11585,9 @@
       ],
       "flag_note": {
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
-        "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+        "NOT_IN_STATION": "The station holds the words since B26 S3 (8 December 2026), TEMPLATED/tpl_domains.json, candidates.seat_head. No code reads them yet: the app reads its own copy (source.also) until the B26 batch of its file."
       },
-      "notes": "Slots: a number word and the domain name.",
+      "notes": "Slots: a number word and the domain name. B26 S3 (8 December 2026): the words moved into the station, read from the code: 3 units, each a form (many, none, one). Every code place that still holds them: source.also. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/journey/DepthViews.jsx (DomainPaper · seatHead).",
       "proof": "DepthViews.jsx:236: \"The seat that rules your {domain}\", \"The {two|three|...} seats that rule your {domain}\", or \"Your {domain}\" when no seat rules it.",
       "proposed_by": "2P2"
     },
@@ -11589,16 +11598,21 @@
       "axis": "TEMPLATED",
       "count": 1,
       "shown_as": "TEMPLATED × 1",
-      "forms": 1,
-      "form_axis": null,
+      "forms": 6,
+      "form_axis": "PART",
       "alternates": 1,
-      "units": 1,
-      "written": 1,
+      "units": 6,
+      "written": 6,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "components/reading/depthResolve.js",
-        "key": "resolveDomainView · blocks[].meta"
+        "kind": "station",
+        "path": "TEMPLATED/tpl_domains.json",
+        "key": "candidates.seat_meta",
+        "also": [
+          "components/reading/depthResolve.js:362 meta (resolveDomainView blocks[].meta: from, from_year, plain_view, tense_now. The app reads this code copy until its B26 batch switches the screen.)",
+          "components/reading/depthResolve.js:78 (gateTense: tense_coming, the tense key shown as a word)",
+          "components/reading/depthResolve.js:79 (gateTense: tense_now and tense_lived, the tense keys shown as words)"
+        ]
       },
       "pages": [
         "guidance.domain.how",
@@ -11611,9 +11625,9 @@
       ],
       "flag_note": {
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
-        "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+        "NOT_IN_STATION": "The station holds the words since B26 S3 (8 December 2026), TEMPLATED/tpl_domains.json, candidates.seat_meta. No code reads them yet: the app reads its own copy (source.also) until the B26 batch of its file."
       },
-      "notes": "Slots: the chapter name (code.positions.GATES), the ages of the gate (GATE_SPAN, domainsResolve.js:43), a year.",
+      "notes": "Slots: the chapter name (code.positions.GATES), the ages of the gate (GATE_SPAN, domainsResolve.js:43), a year. B26 S3 (8 December 2026): the words moved into the station, read from the code: 6 units, each a form (from, from_year, plain_view, tense_coming, tense_lived, tense_now). Every code place that still holds them: source.also. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/reading/depthResolve.js (resolveDomainView · blocks[].meta).",
       "proof": "depthResolve.js:350: \"{chapter} · {ages, or from {age} · {year}} · in plain view · {lived|now|coming}\", the parts joined by a middle dot. \"in plain view\" shows for a stem seat only.",
       "proposed_by": "2P2"
     },
@@ -11631,9 +11645,12 @@
       "written": 1,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "components/reading/depthResolve.js",
-        "key": "resolveDomainView · gap label"
+        "kind": "station",
+        "path": "TEMPLATED/tpl_domains.json",
+        "key": "candidates.gap_label",
+        "also": [
+          "components/reading/depthResolve.js:387 label (resolveDomainView, the gap block. The app reads this code copy until its B26 batch switches the screen.)"
+        ]
       },
       "pages": [
         "guidance.domain.locked",
@@ -11645,9 +11662,9 @@
       ],
       "flag_note": {
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
-        "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+        "NOT_IN_STATION": "The station holds the words since B26 S3 (8 December 2026), TEMPLATED/tpl_domains.json, candidates.gap_label. No code reads them yet: the app reads its own copy (source.also) until the B26 batch of its file."
       },
-      "notes": "Slots: the chapter name, its start age, the domain name.",
+      "notes": "Slots: the chapter name, its start age, the domain name. B26 S3 (8 December 2026): the words moved into the station, read from the code: 1 unit. Every code place that still holds them: source.also. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/reading/depthResolve.js (resolveDomainView · gap label).",
       "proof": "depthResolve.js:372: \"{chapter} · {start age} to now · no {domain} seat.\" Drawn in bold before the gap line (DepthViews.jsx:249).",
       "proposed_by": "2P2"
     },
@@ -11658,16 +11675,21 @@
       "axis": "TEMPLATED",
       "count": 1,
       "shown_as": "TEMPLATED × 1",
-      "forms": 2,
+      "forms": 3,
       "form_axis": "PART",
       "alternates": 1,
-      "units": 2,
-      "written": 2,
+      "units": 3,
+      "written": 3,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "components/reading/depthResolve.js",
-        "key": "decLabel, resolveDomainView · byYear label"
+        "kind": "station",
+        "path": "TEMPLATED/tpl_domains.json",
+        "key": "candidates.period_label",
+        "also": [
+          "components/reading/depthResolve.js:93 decLabel (decade. The app reads this code copy until its B26 batch switches the screen.)",
+          "components/reading/depthResolve.js:399 label (byDecade: decade_now)",
+          "components/reading/depthResolve.js:402 label (byYear: year)"
+        ]
       },
       "pages": [
         "guidance.domain.decade",
@@ -11679,9 +11701,9 @@
       ],
       "flag_note": {
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
-        "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+        "NOT_IN_STATION": "The station holds the words since B26 S3 (8 December 2026), TEMPLATED/tpl_domains.json, candidates.period_label. No code reads them yet: the app reads its own copy (source.also) until the B26 batch of its file."
       },
-      "notes": "Two shapes. Slots: the persona name (GOD.persona_name) and the years.",
+      "notes": "Two shapes. Slots: the persona name (GOD.persona_name) and the years. B26 S3 (8 December 2026): the words moved into the station, read from the code: 3 units, each a form (decade, decade_now, year). Every code place that still holds them: source.also. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/reading/depthResolve.js (decLabel, resolveDomainView · byYear label).",
       "proof": "depthResolve.js:93 decLabel: \"{A|An} {persona} decade · {start} to {end}\", with \" · now\" added at line 384. Line 387: \"{year} · {a|an} {persona} year\".",
       "proposed_by": "2P2"
     },
@@ -11699,9 +11721,15 @@
       "written": 6,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "components/reading/domainsResolve.js",
-        "key": "resolveDomains · notes"
+        "kind": "station",
+        "path": "TEMPLATED/tpl_domains.json",
+        "key": "candidates.notes",
+        "also": [
+          "components/reading/domainsResolve.js:185 notes (resolveDomains: later_none. The app reads this code copy until its B26 batch switches the screen.)",
+          "components/reading/domainsResolve.js:186 notes (love_before35, love_from35)",
+          "components/reading/domainsResolve.js:187 notes (later_none, all_open)",
+          "components/reading/domainsResolve.js:188 notes (hour_with_seats, hour_no_seat)"
+        ]
       },
       "pages": [
         "guidance.domain.how",
@@ -11714,9 +11742,9 @@
       ],
       "flag_note": {
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
-        "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+        "NOT_IN_STATION": "The station holds the words since B26 S3 (8 December 2026), TEMPLATED/tpl_domains.json, candidates.notes. No code reads them yet: the app reads its own copy (source.also) until the B26 batch of its file."
       },
-      "notes": "Slot {own}: the domain in the reader's words (code.domainsResolve.OWN).",
+      "notes": "Slot {own}: the domain in the reader's words (code.domainsResolve.OWN). B26 S3 (8 December 2026): the words moved into the station, read from the code: 6 units, each a form (all_open, hour_no_seat, hour_with_seats, later_none, love_before35, love_from35). Every code place that still holds them: source.also. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/reading/domainsResolve.js (resolveDomains · notes).",
       "proof": "domainsResolve.js:177 to 182 pick from six sentences: nothing in your later chapters rules {own}, the two Love notes (under 35, from 35), all four chapters have opened, and the two notes on a missing birth hour.",
       "proposed_by": "2P2"
     },
@@ -11762,16 +11790,34 @@
       "axis": "TEMPLATED",
       "count": 1,
       "shown_as": "TEMPLATED × 1",
-      "forms": 9,
+      "forms": 11,
       "form_axis": "PART",
       "alternates": 1,
-      "units": 9,
-      "written": 9,
+      "units": 11,
+      "written": 11,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "components/journey/DepthViews.jsx",
-        "key": "DomainPaper"
+        "kind": "station",
+        "path": "TEMPLATED/tpl_domains.json",
+        "key": "candidates.frames",
+        "also": [
+          "components/journey/DepthViews.jsx:268 (DomainPaper: eyebrow. The app reads this code copy until its B26 batch switches the screen.)",
+          "components/journey/DepthViews.jsx:240 Door (DomainPaper: door)",
+          "components/journey/DepthViews.jsx:258 Lock (DomainPaper: seats_lock)",
+          "components/journey/DepthViews.jsx:281 lockPage (DomainPaper: decade_lock and decade_none)",
+          "components/journey/DepthViews.jsx:282 lockPage (DomainPaper: year_lock and year_none)",
+          "components/journey/DepthViews.jsx:182 (DomainScrolls: read)",
+          "components/journey/DepthViews.jsx:293 (DomainReadingCards, the live page: eyebrow_caps)",
+          "components/journey/DepthViews.jsx:315 (DomainReadingCards: seat_lock)",
+          "components/journey/DepthViews.jsx:318 Lock (DomainReadingCards: seats_lock)",
+          "components/journey/DepthViews.jsx:322 (DomainReadingCards: door, with \" ›\" after it)",
+          "components/journey/DepthViews.jsx:327 (DomainReadingCards: decade_none)",
+          "components/journey/DepthViews.jsx:329 Lock (DomainReadingCards: decade_lock)",
+          "components/journey/DepthViews.jsx:333 (DomainReadingCards: year_none)",
+          "components/journey/DepthViews.jsx:335 Lock (DomainReadingCards: year_lock)",
+          "components/journey/JourneyStage.jsx:1619 (back, the domain view)",
+          "components/journey/JourneyStage.jsx:1674 (back, the domain page)"
+        ]
       },
       "pages": [
         "guidance.domain.decade",
@@ -11788,9 +11834,9 @@
       ],
       "flag_note": {
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
-        "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+        "NOT_IN_STATION": "The station holds the words since B26 S3 (8 December 2026), TEMPLATED/tpl_domains.json, candidates.frames. No code reads them yet: the app reads its own copy (source.also) until the B26 batch of its file."
       },
-      "notes": "Nine interface sentences with one slot, the domain name. They vary with the page's domain only.",
+      "notes": "Nine interface sentences with one slot, the domain name. They vary with the page's domain only. B26 S3 (8 December 2026): the words moved into the station, read from the code: 11 units, each a form (back, decade_lock, decade_none, door, eyebrow, eyebrow_caps, read, seat_lock, seats_lock, year_lock, year_none). Every code place that still holds them: source.also. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/journey/DepthViews.jsx (DomainPaper).",
       "proof": "DepthViews.jsx:268 \"The domains · {domain}\", 240 \"See your {domain} across your Life Chapters\", 258 \"Your {domain} seats, what they have already done and what they bring next, open with Seeker.\", 281 \"Your {domain} decade by decade opens with Advisor.\" and \"No decade in your reading window rules your {domain}.\", 282 \"Your {domain} year by year opens with Advisor.\" and \"No year left in this decade touches your {domain} directly.\". DomainScrolls line 182: \"Read {domain}\". JourneyStage.jsx:1617 \"YOUR DOMAINS · {DOMAIN}\" on the back row.",
       "proposed_by": "2P2"
     },
@@ -11835,16 +11881,22 @@
       "axis": "TEMPLATED",
       "count": 1,
       "shown_as": "TEMPLATED × 1",
-      "forms": 2,
+      "forms": 5,
       "form_axis": "PART",
       "alternates": 1,
-      "units": 2,
-      "written": 2,
+      "units": 5,
+      "written": 5,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "components/reading/depthResolve.js",
-        "key": "gateWhere, resolveStars · where"
+        "kind": "station",
+        "path": "TEMPLATED/tpl_stars.json",
+        "key": "candidates.star_where",
+        "also": [
+          "components/reading/depthResolve.js:106 gateWhere (gate, gate_now, gate_from. The app reads this code copy until its B26 batch switches the screen.)",
+          "components/reading/depthResolve.js:125 where (resolveStars, several gates: the gate names joined by \" · \")",
+          "components/reading/depthResolve.js:152 where (resolveStars arriving: decade)",
+          "components/reading/depthResolve.js:162 where (resolveStars arriving: decades)"
+        ]
       },
       "pages": [
         "guidance.stars.guests"
@@ -11855,9 +11907,9 @@
       ],
       "flag_note": {
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
-        "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+        "NOT_IN_STATION": "The station holds the words since B26 S3 (8 December 2026), TEMPLATED/tpl_stars.json, candidates.star_where. No code reads them yet: the app reads its own copy (source.also) until the B26 batch of its file."
       },
-      "notes": "Two shapes: a star in the chart, a star on its way. Slots: the gate and chapter names (code.positions.GATES), the persona name of a decade (GOD.persona_name), years.",
+      "notes": "Two shapes: a star in the chart, a star on its way. Slots: the gate and chapter names (code.positions.GATES), the persona name of a decade (GOD.persona_name), years. B26 S3 (8 December 2026): the words moved into the station, read from the code: 5 units, each a form (decade, decades, gate, gate_from, gate_now). Every code place that still holds them: source.also. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/reading/depthResolve.js (gateWhere, resolveStars · where).",
       "proof": "depthResolve.js:106 gateWhere: \"{gate} · {chapter}\", with \" · now\" or \" · from {year}\". Line 125 joins the gate names with a middle dot when a star sits at several gates. Line 152: \"With your {persona} decade, {start} to {end}\", and line 162 the form for two decades.",
       "proposed_by": "2P2"
     },
@@ -11875,9 +11927,13 @@
       "written": 1,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "components/journey/DepthViews.jsx",
-        "key": "StarsPaper · locks"
+        "kind": "station",
+        "path": "TEMPLATED/tpl_stars.json",
+        "key": "candidates.years_lock",
+        "also": [
+          "components/journey/DepthViews.jsx:403 Lock (StarsPaper. The app reads this code copy until its B26 batch switches the screen.)",
+          "components/journey/DepthViews.jsx:456 Lock (the cards view)"
+        ]
       },
       "pages": [
         "guidance.stars.close"
@@ -11888,9 +11944,9 @@
       ],
       "flag_note": {
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
-        "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+        "NOT_IN_STATION": "The station holds the words since B26 S3 (8 December 2026), TEMPLATED/tpl_stars.json, candidates.years_lock. No code reads them yet: the app reads its own copy (source.also) until the B26 batch of its file."
       },
-      "notes": "Slots: the first and the last year a guest visits.",
+      "notes": "Slots: the first and the last year a guest visits. B26 S3 (8 December 2026): the words moved into the station, read from the code: 1 unit. Every code place that still holds them: source.also. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/journey/DepthViews.jsx (StarsPaper · locks).",
       "proof": "DepthViews.jsx:403: \"The guests your years bring, from {first year} to {last year}, open with Advisor.\" Shown to Free and Seeker when a year of the next five brings a guest.",
       "proposed_by": "2P2"
     },
@@ -13087,7 +13143,7 @@
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
         "NOT_IN_STATION": "The words live in code and have no station file (ruling 12)."
       },
-      "notes": "One pattern. Slot: the year name (derived.year_name). Ruling 25 names it as data.",
+      "notes": "One pattern. Slot: the year name (derived.year_name). Ruling 25 names it as data. B26 S3 (8 December 2026): the year voice gate refused this line (build-year-content.mjs --gate: unknown family \"lock\", slot {year} not allowed), so it does not go into tpl_year. By the fallback of work/21/PLAN.md S3 it goes to tpl_almanac in batch S4.",
       "proof": "AlmanacYearB2.jsx:140: `The whole of the {year name}, with its turning points and its two signs, opens with Advisor.` Shown to a Seeker on the year after, which Seeker reads as a portrait only (yearResolve.js:102).",
       "proposed_by": "2P4"
     },

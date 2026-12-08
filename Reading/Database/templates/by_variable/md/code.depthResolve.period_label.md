@@ -13,16 +13,16 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Type | text.template |
 | Axis and count | TEMPLATED × 1 |
 | Axis | `TEMPLATED`: Written once (primitive) |
-| Forms | 2 (`PART`) |
+| Forms | 3 (`PART`) |
 | Alternates | 1 |
-| Units | 2 |
-| Written | 2 |
+| Units | 3 |
+| Written | 3 |
 | Missing | 0 |
 | Status | live |
-| Lives today | code: `src/components/reading/depthResolve.js`, decLabel, resolveDomainView · byYear label |
+| Lives today | station: `TEMPLATED/tpl_domains.json`, key `period_label`. Also in: components/reading/depthResolve.js:93 decLabel (decade. The app reads this code copy until its B26 batch switches the screen.). components/reading/depthResolve.js:399 label (byDecade: decade_now). components/reading/depthResolve.js:402 label (byYear: year) |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `AXIS_CHANGED`: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.<br>`NOT_IN_STATION`: The text lives in code and has no station file (ruling 12) |
-| Notes | Two shapes. Slots: the persona name (GOD.persona_name) and the years. |
+| Flags | `AXIS_CHANGED`: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.<br>`NOT_IN_STATION`: The station holds the words since B26 S3 (8 December 2026), TEMPLATED/tpl_domains.json, candidates.period_label. No code reads them yet: the app reads its own copy (source.also) until the B26 batch of its file. |
+| Notes | Two shapes. Slots: the persona name (GOD.persona_name) and the years. B26 S3 (8 December 2026): the words moved into the station, read from the code: 3 units, each a form (decade, decade_now, year). Every code place that still holds them: source.also. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/reading/depthResolve.js (decLabel, resolveDomainView · byYear label). |
 
 ## Fields that draw it
 
@@ -33,8 +33,8 @@ Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
 ## Members of TEMPLATED × 1
 
-One row a member.
+Members: `one`.
 
-| Member | State |
-|---|---|
-| `one` | written |
+### Station rows (0)
+
+The rows of this family in `TEMPLATED/tpl_domains.json`, by station key. This page is a read-only view: the rows are edited in the md twin of that file, [`TEMPLATED/tpl_domains.md`](../../by_axis/md/TEMPLATED/tpl_domains.md), and synced with `node tools/sync-md-to-station.mjs` (owner Q37).

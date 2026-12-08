@@ -247,6 +247,62 @@
         "before35": "What you look for in love is already part of you, and it grows clearer with the years.",
         "from35": "What you look for in love holds steady through the years."
       }
+    },
+    "claim": {
+      "single": "{domain} carries the most weight in your life.",
+      "pair": "{first} and {second} carry the most weight in your life.",
+      "even": "Your life is spread evenly across its domains."
+    },
+    "domain_intro": {
+      "rules_one": "{Number} seat rules {domain} in your chart.",
+      "rules_many": "{Number} seats rule {domain} in your chart.",
+      "rules_none": "No seat rules {domain} in your chart, and your decades set its course.",
+      "sits_one": "It sits in your {chapter}.",
+      "sits_both": "Both sit in your {chapter}.",
+      "sits_all": "All {number} sit in your {chapter}.",
+      "split_first_one": "{Number} sits in your {chapter}",
+      "split_first_many": "{Number} sit in your {chapter}",
+      "split_next": "{number} in your {chapter}"
+    },
+    "seat_head": {
+      "one": "The seat that rules your {domain}",
+      "many": "The {number} seats that rule your {domain}",
+      "none": "Your {domain}"
+    },
+    "seat_meta": {
+      "from": "from {age}",
+      "from_year": "from {age} · {year}",
+      "plain_view": "in plain view",
+      "tense_coming": "coming",
+      "tense_now": "now",
+      "tense_lived": "lived"
+    },
+    "gap_label": "{chapter} · {age} to now · no {domain} seat.",
+    "period_label": {
+      "decade": "{A} {persona} decade · {start} to {end}",
+      "decade_now": "{A} {persona} decade · {start} to {end} · now",
+      "year": "{year} · {a} {persona} year"
+    },
+    "notes": {
+      "later_none": "Nothing in your later chapters rules {own}, so your decades set its course from here.",
+      "love_before35": "Love has no decade of its own, and you read it from your Home Chapter alone.",
+      "love_from35": "Love has no decade of its own, and the pattern of your Home Chapter is the one your love life keeps.",
+      "all_open": "All four of your chapters have opened, so {own} moves with your decades from here.",
+      "hour_with_seats": "Your Late Chapter opens once you add your birth hour.",
+      "hour_no_seat": "Your Late Chapter, and what it holds for {own}, opens once you add your birth hour."
+    },
+    "frames": {
+      "eyebrow": "The domains · {domain}",
+      "eyebrow_caps": "THE DOMAINS · {DOMAIN}",
+      "back": "YOUR DOMAINS · {DOMAIN}",
+      "door": "See your {domain} across your Life Chapters",
+      "read": "Read {domain}",
+      "seats_lock": "Your {domain} seats, what they have already done and what they bring next, open with Seeker.",
+      "seat_lock": "This seat’s {domain} reading opens with Seeker.",
+      "decade_lock": "Your {domain} decade by decade opens with Advisor.",
+      "decade_none": "No decade in your reading window rules your {domain}.",
+      "year_lock": "Your {domain} year by year opens with Advisor.",
+      "year_none": "No year left in this decade touches your {domain} directly."
     }
   },
   "$provenance": [
@@ -1099,6 +1155,117 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch-new-keys.json",
       "date": "2026-12-04",
       "ruling": "Beta 1 content audit, final pass, item 7 (DR3-N1), a new key"
+    },
+    {
+      "field": "claim",
+      "variable": "code.DomainsViews.claim",
+      "adopted_from": "app code, the words as the app holds them on 2026-12-08: components/journey/DomainsViews.jsx:72",
+      "date": "2026-12-08",
+      "ruling": "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 batch S3 (work/21/PLAN.md). Read from the code by work/24/S3/scripts/write-station.mjs, never retyped.",
+      "batch": "B26 S3",
+      "fills": {
+        "domain": "the domain name (DOMAIN)",
+        "first": "the first of two tied domains",
+        "second": "the second of two tied domains"
+      },
+      "note": "DomainsViews.jsx:72 holds these words. DepthViews.jsx:117, V5Views.jsx:164 and JourneyStage.jsx:598 (v5Next.domains) show the single and pair forms with no full stop, and DepthViews.jsx draws the names in bold."
+    },
+    {
+      "field": "domain_intro",
+      "variable": "code.depthResolve.domain_intro",
+      "adopted_from": "app code, the words as the app holds them on 2026-12-08: components/reading/depthResolve.js:395 · components/reading/depthResolve.js:393 · components/reading/depthResolve.js:394",
+      "date": "2026-12-08",
+      "ruling": "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 batch S3 (work/21/PLAN.md). Read from the code by work/24/S3/scripts/write-station.mjs, never retyped.",
+      "batch": "B26 S3",
+      "fills": {
+        "Number": "the number word, capital first (NUMW: One, Two ...)",
+        "number": "the number word, lower case",
+        "domain": "the domain name",
+        "chapter": "the chapter name (CHAPTER)"
+      },
+      "note": "The intro is a rules line, then a sits line. When the seats sit in more than one chapter, the code joins the split clauses with \", \", the last with \" and \", and ends with \".\"."
+    },
+    {
+      "field": "seat_head",
+      "variable": "code.DepthViews.seatHead",
+      "adopted_from": "app code, the words as the app holds them on 2026-12-08: components/journey/DepthViews.jsx:236",
+      "date": "2026-12-08",
+      "ruling": "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 batch S3 (work/21/PLAN.md). Read from the code by work/24/S3/scripts/write-station.mjs, never retyped.",
+      "batch": "B26 S3",
+      "fills": {
+        "number": "the number word, lower case",
+        "domain": "the domain name"
+      },
+      "note": "DepthViews.jsx:236 (the paper page) and :307 (the live page) hold the same words."
+    },
+    {
+      "field": "seat_meta",
+      "variable": "code.depthResolve.seat_meta",
+      "adopted_from": "app code, the words as the app holds them on 2026-12-08: components/reading/depthResolve.js:362 · components/reading/depthResolve.js:78 · components/reading/depthResolve.js:79",
+      "date": "2026-12-08",
+      "ruling": "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 batch S3 (work/21/PLAN.md). Read from the code by work/24/S3/scripts/write-station.mjs, never retyped.",
+      "batch": "B26 S3",
+      "fills": {
+        "age": "the age the gate opens (GATE_START)",
+        "year": "the calendar year the reader reaches that age"
+      },
+      "note": "The code joins the parts with \" · \": the chapter name, the ages of the gate (GATE_SPAN) or a from line, plain_view for a stem seat, then the tense word. The tense word is the tense key the code shows as it is (t === 'now' ? 'now' : t)."
+    },
+    {
+      "field": "gap_label",
+      "variable": "code.depthResolve.gap_label",
+      "adopted_from": "app code, the words as the app holds them on 2026-12-08: components/reading/depthResolve.js:387",
+      "date": "2026-12-08",
+      "ruling": "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 batch S3 (work/21/PLAN.md). Read from the code by work/24/S3/scripts/write-station.mjs, never retyped.",
+      "batch": "B26 S3",
+      "fills": {
+        "chapter": "the chapter name",
+        "age": "the age the chapter opens",
+        "domain": "the domain name"
+      },
+      "note": "Drawn in bold before the gap line (DepthViews.jsx:249, :255, :311)."
+    },
+    {
+      "field": "period_label",
+      "variable": "code.depthResolve.period_label",
+      "adopted_from": "app code, the words as the app holds them on 2026-12-08: components/reading/depthResolve.js:93 · components/reading/depthResolve.js:399 · components/reading/depthResolve.js:402",
+      "date": "2026-12-08",
+      "ruling": "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 batch S3 (work/21/PLAN.md). Read from the code by work/24/S3/scripts/write-station.mjs, never retyped.",
+      "batch": "B26 S3",
+      "fills": {
+        "A": "the article, capital first (A or An)",
+        "a": "the article (a or an)",
+        "persona": "the persona name of the decade or year (GOD)",
+        "start": "the first year",
+        "end": "the last year",
+        "year": "the calendar year"
+      },
+      "note": "decade_now is decLabel with \" · now\" (depthResolve.js:399)."
+    },
+    {
+      "field": "notes",
+      "variable": "code.domainsResolve.notes",
+      "adopted_from": "app code, the words as the app holds them on 2026-12-08: components/reading/domainsResolve.js:185, 187 · components/reading/domainsResolve.js:186 · components/reading/domainsResolve.js:187 · components/reading/domainsResolve.js:188",
+      "date": "2026-12-08",
+      "ruling": "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 batch S3 (work/21/PLAN.md). Read from the code by work/24/S3/scripts/write-station.mjs, never retyped.",
+      "batch": "B26 S3",
+      "fills": {
+        "own": "the domain in the reader's words (OWN: your money, your family ...)"
+      },
+      "note": "domainsResolve.js reads tpl_domains domain_note first and falls back to these sentences."
+    },
+    {
+      "field": "frames",
+      "variable": "code.DepthViews.domain_frames",
+      "adopted_from": "app code, the words as the app holds them on 2026-12-08: components/journey/DepthViews.jsx:268 · components/journey/DepthViews.jsx:293 · components/journey/JourneyStage.jsx:1619 · components/journey/DepthViews.jsx:240, 322 · components/journey/DepthViews.jsx:182 · components/journey/DepthViews.jsx:258, 318 · components/journey/DepthViews.jsx:315 · components/journey/DepthViews.jsx:281, 329 · components/journey/DepthViews.jsx:281 · components/journey/DepthViews.jsx:282, 335 · components/journey/DepthViews.jsx:282",
+      "date": "2026-12-08",
+      "ruling": "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 batch S3 (work/21/PLAN.md). Read from the code by work/24/S3/scripts/write-station.mjs, never retyped.",
+      "batch": "B26 S3",
+      "fills": {
+        "domain": "the domain name",
+        "DOMAIN": "the domain name in capitals"
+      },
+      "note": "door: the live page (DepthViews.jsx:322) adds \" ›\" after it. back: JourneyStage.jsx:1619 and :1674. eyebrow_caps and seat_lock are on the live page (DepthViews.jsx:293, :315), found by B26 S3."
     }
   ]
 }

@@ -441,7 +441,7 @@ Every variable has one placeholder template, a JSON file named after the variabl
 | 115 | `PART` | form | none: a form, not a class | not listed: named on each variable | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 116 | `TIER` | form | none: a form, not a class | listed (3) | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 117 | `ALTERNATE` | alternate | none: an alternate, not a class | listed (3) | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 118 | `TEMPLATED` | primitive | `TEMPLATED/` | listed (1) | 75 | 75 | 183 | 183 | 0 | 0 | 0 |
+| 118 | `TEMPLATED` | primitive | `TEMPLATED/` | listed (1) | 75 | 75 | 202 | 202 | 0 | 0 | 0 |
 | 119 | `CHART` | primitive | `00_NAMED/CHART/` | listed (1) | 7 | 7 | 8 | 0 | 8 | 0 | 0 |
 | 120 | `PAIR` | pair | `00_NAMED/PAIR/` | listed (1) | 2 | 2 | 2 | 0 | 2 | 0 | 0 |
 | 121 | `NONE` | primitive | none: no axis. Its 12 templates are in `00_NO_AXIS/`, which is not an axis folder | no members: it ranges over no class | 12 | 12 | 12 | 0 | 12 | 0 | 0 |
@@ -449,7 +449,7 @@ Every variable has one placeholder template, a JSON file named after the variabl
 
 | Total | Axes | Templates | Slots | Pointed at | Worked out | To write | Unreachable |
 |---|---|---|---|---|---|---|---|
-| Every live axis | 122 | 359 | 11,176 | 8,716 | 756 | 596 | 795 |
+| Every live axis | 122 | 359 | 11,195 | 8,735 | 756 | 596 | 795 |
 
 ## 8. Every template (359)
 
@@ -740,7 +740,7 @@ One row a variable, in the order of the map. 359 templates list their slots by m
 | `code.journeyData.EL_HZ` | text.vocab | `ELEMENT` | [code.journeyData.EL_HZ.template.json](ELEMENT/code.journeyData.EL_HZ.template.json) | 5 | 5 | 0 | 0 | 0 | by member |
 | `metric.intake_spend.percent` | metric | `CHART` | [metric.intake_spend.percent.template.json](00_NAMED/CHART/metric.intake_spend.percent.template.json) | 2 | 0 | 2 | 0 | 0 | by member |
 | `code.RunSequence.body_mind_line` | text.template | `TEMPLATED` | [code.RunSequence.body_mind_line.template.json](TEMPLATED/code.RunSequence.body_mind_line.template.json) | 1 | 1 | 0 | 0 | 0 | by member |
-| `code.DomainsViews.claim` | text.template | `TEMPLATED` | [code.DomainsViews.claim.template.json](TEMPLATED/code.DomainsViews.claim.template.json) | 1 | 1 | 0 | 0 | 0 | by member |
+| `code.DomainsViews.claim` | text.template | `TEMPLATED` | [code.DomainsViews.claim.template.json](TEMPLATED/code.DomainsViews.claim.template.json) | 3 | 3 | 0 | 0 | 0 | by member |
 | `metric.relation.family` | metric | `ELEMENT` | [metric.relation.family.template.json](ELEMENT/metric.relation.family.template.json) | 5 | 0 | 5 | 0 | 0 | by member |
 | `code.EnergyJourney.RelationMark` | text.template | `FAMILY` | [code.EnergyJourney.RelationMark.template.json](FAMILY/code.EnergyJourney.RelationMark.template.json) | 5 | 5 | 0 | 0 | 0 | by member |
 | `code.journeyData.mechTitle` | text.template | `TEMPLATED` | [code.journeyData.mechTitle.template.json](TEMPLATED/code.journeyData.mechTitle.template.json) | 2 | 2 | 0 | 0 | 0 | by member |
@@ -764,16 +764,16 @@ One row a variable, in the order of the map. 359 templates list their slots by m
 | `code.chaptersResolve.LAND_VERB` | text.vocab | `EVENT_KIND` | [code.chaptersResolve.LAND_VERB.template.json](00_NAMED/EVENT_KIND/code.chaptersResolve.LAND_VERB.template.json) | 6 | 6 | 0 | 0 | 0 | by member |
 | `code.chaptersResolve.brings` | text.template | `TEMPLATED` | [code.chaptersResolve.brings.template.json](TEMPLATED/code.chaptersResolve.brings.template.json) | 3 | 3 | 0 | 0 | 0 | by member |
 | `metric.chapter_board.weight` | metric | `DOMAIN` | [metric.chapter_board.weight.template.json](00_NAMED/DOMAIN/metric.chapter_board.weight.template.json) | 8 | 0 | 8 | 0 | 0 | by member |
-| `code.depthResolve.domain_intro` | text.template | `TEMPLATED` | [code.depthResolve.domain_intro.template.json](TEMPLATED/code.depthResolve.domain_intro.template.json) | 3 | 3 | 0 | 0 | 0 | by member |
+| `code.depthResolve.domain_intro` | text.template | `TEMPLATED` | [code.depthResolve.domain_intro.template.json](TEMPLATED/code.depthResolve.domain_intro.template.json) | 9 | 9 | 0 | 0 | 0 | by member |
 | `code.DepthViews.seatHead` | text.template | `TEMPLATED` | [code.DepthViews.seatHead.template.json](TEMPLATED/code.DepthViews.seatHead.template.json) | 3 | 3 | 0 | 0 | 0 | by member |
-| `code.depthResolve.seat_meta` | text.template | `TEMPLATED` | [code.depthResolve.seat_meta.template.json](TEMPLATED/code.depthResolve.seat_meta.template.json) | 1 | 1 | 0 | 0 | 0 | by member |
+| `code.depthResolve.seat_meta` | text.template | `TEMPLATED` | [code.depthResolve.seat_meta.template.json](TEMPLATED/code.depthResolve.seat_meta.template.json) | 6 | 6 | 0 | 0 | 0 | by member |
 | `code.depthResolve.gap_label` | text.template | `TEMPLATED` | [code.depthResolve.gap_label.template.json](TEMPLATED/code.depthResolve.gap_label.template.json) | 1 | 1 | 0 | 0 | 0 | by member |
-| `code.depthResolve.period_label` | text.template | `TEMPLATED` | [code.depthResolve.period_label.template.json](TEMPLATED/code.depthResolve.period_label.template.json) | 2 | 2 | 0 | 0 | 0 | by member |
+| `code.depthResolve.period_label` | text.template | `TEMPLATED` | [code.depthResolve.period_label.template.json](TEMPLATED/code.depthResolve.period_label.template.json) | 3 | 3 | 0 | 0 | 0 | by member |
 | `code.domainsResolve.notes` | text.template | `TEMPLATED` | [code.domainsResolve.notes.template.json](TEMPLATED/code.domainsResolve.notes.template.json) | 6 | 6 | 0 | 0 | 0 | by member |
 | `code.domainsResolve.OWN` | text.vocab | `DOMAIN` | [code.domainsResolve.OWN.template.json](00_NAMED/DOMAIN/code.domainsResolve.OWN.template.json) | 8 | 8 | 0 | 0 | 0 | by member |
-| `code.DepthViews.domain_frames` | text.template | `TEMPLATED` | [code.DepthViews.domain_frames.template.json](TEMPLATED/code.DepthViews.domain_frames.template.json) | 9 | 9 | 0 | 0 | 0 | by member |
+| `code.DepthViews.domain_frames` | text.template | `TEMPLATED` | [code.DepthViews.domain_frames.template.json](TEMPLATED/code.DepthViews.domain_frames.template.json) | 11 | 11 | 0 | 0 | 0 | by member |
 | `code.JourneyStage.v5Next` | text.template | `TEMPLATED` | [code.JourneyStage.v5Next.template.json](TEMPLATED/code.JourneyStage.v5Next.template.json) | 1 | 1 | 0 | 0 | 0 | by member |
-| `code.depthResolve.star_where` | text.template | `TEMPLATED` | [code.depthResolve.star_where.template.json](TEMPLATED/code.depthResolve.star_where.template.json) | 2 | 2 | 0 | 0 | 0 | by member |
+| `code.depthResolve.star_where` | text.template | `TEMPLATED` | [code.depthResolve.star_where.template.json](TEMPLATED/code.depthResolve.star_where.template.json) | 5 | 5 | 0 | 0 | 0 | by member |
 | `code.DepthViews.stars_years_lock` | text.template | `TEMPLATED` | [code.DepthViews.stars_years_lock.template.json](TEMPLATED/code.DepthViews.stars_years_lock.template.json) | 1 | 1 | 0 | 0 | 0 | by member |
 | `derived.mentor_reply` | derived | `NONE` | [derived.mentor_reply.template.json](00_NO_AXIS/derived.mentor_reply.template.json) | 1 | 0 | 1 | 0 | 0 | no axis |
 | `code.dailyGuidance.ELEMENT_HOURS` | text.vocab | `ELEMENT` | [code.dailyGuidance.ELEMENT_HOURS.template.json](ELEMENT/code.dailyGuidance.ELEMENT_HOURS.template.json) | 30 | 30 | 0 | 0 | 0 | by member |
@@ -824,12 +824,12 @@ The slots are counted from the templates. The numbers of the map are summed from
 | What | The templates | The map | How they meet |
 |---|---|---|---|
 | Templates | 359 | 359 variables | One template a variable. |
-| Slots pointed at | 8,716 | 8,571 written and 327 written and out of reach: 8,898 | -182, in 6 variables listed below (-182). |
+| Slots pointed at | 8,735 | 8,590 written and 327 written and out of reach: 8,917 | -182, in 6 variables listed below (-182). |
 | Slots to write | 596 | 412 units missing: 328 on chart classes (the number REA_03 prints) and 84 on the 7 variables keyed by a year (JIAZI, WORLD_YEAR), where one year is due each year (the member due next only, owner Q36: 313 more units missing are not due yet). And 184 units of the year sign due next on the 12 variables written again for each year sign, 戊申 (92 units on 6 variables) and the lived form of 丙午 (92 units on 6 variables). 596 in all | Equal. |
 | Slots worked out | 756 | 489 units of 26 metrics, never written. 17 derived facts, which have no units | 489 slots of metrics, one a unit. 267 slots of derived facts, one a member, or one for a fact with no axis. |
 | Slots not due yet | 313 | 313 units missing on members that are not the member due next (member_due_next, owner Q36) | Equal. |
 | Slots unreachable | 795 | not a number of the map | The cells of members by forms by alternates for which no line is due. They are the cells cut under `units`, less the lines the station writes for them all the same, which are pointed at and marked out of reach. For text held in code they are the cells the map names under `cells_with_no_line`. |
-| Every slot | 11,176 | 10,652 cells (members by forms by alternates, summed) | More slots than cells: a line written again for each year sign has a slot for each sign written and for the sign due next, a cell that holds several lines has a slot for each, and a fact with no axis has one slot. |
+| Every slot | 11,195 | 10,671 cells (members by forms by alternates, summed) | More slots than cells: a line written again for each year sign has a slot for each sign written and for the sign due next, a cell that holds several lines has a slot for each, and a fact with no axis has one slot. |
 
 ### The 6 variables where the slots are not the numbers of the map
 

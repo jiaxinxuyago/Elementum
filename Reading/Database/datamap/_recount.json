@@ -1,14 +1,14 @@
 {
   "note": "Written by Elementum_App/tools/build-data-var-map.mjs on every plain run (and by tools/qa-data-var-map.mjs --write). Its --check fails when the part of this file that comes from the source (source_hash, and each variable with its status and what the map says) is not the source of today, and warns when only what the station and the code hold has moved since. Never hand-edit.",
-  "source_hash": "99b1bc514a89cff10cc0913281fc4eac3a1b48aa51dcb34efb15f8e64eca5c44",
+  "source_hash": "0cb055f36127a1eca4dc41a61753b82fd801d6b876742b18d475c7aa7b4edf89",
   "totals": {
-    "station_variables": 227,
-    "counted": 219,
-    "agree": 219,
+    "station_variables": 237,
+    "counted": 229,
+    "agree": 229,
     "differ": 0,
     "unclaimed_families": 0,
     "retired_sets_unclaimed": 0,
-    "cited_lines": 1013,
+    "cited_lines": 1052,
     "cited_lines_stale": 0,
     "cited_files_missing": 0,
     "cited_lines_moved": 0,
@@ -2462,6 +2462,17 @@
       "state": "agrees"
     },
     {
+      "variable": "code.DomainsViews.claim",
+      "status": "live",
+      "map_says": {
+        "written": 3,
+        "unreachable": 0,
+        "units": 3
+      },
+      "station_holds": 3,
+      "state": "agrees"
+    },
+    {
       "variable": "code.EnergyJourney.RelationMark",
       "status": "live",
       "map_says": {
@@ -2561,6 +2572,105 @@
       "state": "agrees"
     },
     {
+      "variable": "code.depthResolve.domain_intro",
+      "status": "live",
+      "map_says": {
+        "written": 9,
+        "unreachable": 0,
+        "units": 9
+      },
+      "station_holds": 9,
+      "state": "agrees"
+    },
+    {
+      "variable": "code.DepthViews.seatHead",
+      "status": "live",
+      "map_says": {
+        "written": 3,
+        "unreachable": 0,
+        "units": 3
+      },
+      "station_holds": 3,
+      "state": "agrees"
+    },
+    {
+      "variable": "code.depthResolve.seat_meta",
+      "status": "live",
+      "map_says": {
+        "written": 6,
+        "unreachable": 0,
+        "units": 6
+      },
+      "station_holds": 6,
+      "state": "agrees"
+    },
+    {
+      "variable": "code.depthResolve.gap_label",
+      "status": "live",
+      "map_says": {
+        "written": 1,
+        "unreachable": 0,
+        "units": 1
+      },
+      "station_holds": 1,
+      "state": "agrees"
+    },
+    {
+      "variable": "code.depthResolve.period_label",
+      "status": "live",
+      "map_says": {
+        "written": 3,
+        "unreachable": 0,
+        "units": 3
+      },
+      "station_holds": 3,
+      "state": "agrees"
+    },
+    {
+      "variable": "code.domainsResolve.notes",
+      "status": "live",
+      "map_says": {
+        "written": 6,
+        "unreachable": 0,
+        "units": 6
+      },
+      "station_holds": 6,
+      "state": "agrees"
+    },
+    {
+      "variable": "code.DepthViews.domain_frames",
+      "status": "live",
+      "map_says": {
+        "written": 11,
+        "unreachable": 0,
+        "units": 11
+      },
+      "station_holds": 11,
+      "state": "agrees"
+    },
+    {
+      "variable": "code.depthResolve.star_where",
+      "status": "live",
+      "map_says": {
+        "written": 5,
+        "unreachable": 0,
+        "units": 5
+      },
+      "station_holds": 5,
+      "state": "agrees"
+    },
+    {
+      "variable": "code.DepthViews.stars_years_lock",
+      "status": "live",
+      "map_says": {
+        "written": 1,
+        "unreachable": 0,
+        "units": 1
+      },
+      "station_holds": 1,
+      "state": "agrees"
+    },
+    {
       "variable": "code.dailyGuidance.ELEMENT_HOURS",
       "status": "live",
       "map_says": {
@@ -2608,7 +2718,7 @@
   "unclaimed": [],
   "retired_unclaimed": [],
   "cited_lines": {
-    "cited": 1013,
+    "cited": 1052,
     "stale": [],
     "missing": [],
     "moved": []

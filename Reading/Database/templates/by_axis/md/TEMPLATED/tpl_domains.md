@@ -71,6 +71,48 @@
 | `domain_note.ahead.Love` | From here your love life follows what you learn about yourself. |
 | `domain_note.love.before35` | What you look for in love is already part of you, and it grows clearer with the years. |
 | `domain_note.love.from35` | What you look for in love holds steady through the years. |
+| `claim.single` | {domain} carries the most weight in your life. |
+| `claim.pair` | {first} and {second} carry the most weight in your life. |
+| `claim.even` | Your life is spread evenly across its domains. |
+| `domain_intro.rules_one` | {Number} seat rules {domain} in your chart. |
+| `domain_intro.rules_many` | {Number} seats rule {domain} in your chart. |
+| `domain_intro.rules_none` | No seat rules {domain} in your chart, and your decades set its course. |
+| `domain_intro.sits_one` | It sits in your {chapter}. |
+| `domain_intro.sits_both` | Both sit in your {chapter}. |
+| `domain_intro.sits_all` | All {number} sit in your {chapter}. |
+| `domain_intro.split_first_one` | {Number} sits in your {chapter} |
+| `domain_intro.split_first_many` | {Number} sit in your {chapter} |
+| `domain_intro.split_next` | {number} in your {chapter} |
+| `seat_head.one` | The seat that rules your {domain} |
+| `seat_head.many` | The {number} seats that rule your {domain} |
+| `seat_head.none` | Your {domain} |
+| `seat_meta.from` | from {age} |
+| `seat_meta.from_year` | from {age} · {year} |
+| `seat_meta.plain_view` | in plain view |
+| `seat_meta.tense_coming` | coming |
+| `seat_meta.tense_now` | now |
+| `seat_meta.tense_lived` | lived |
+| `gap_label` | {chapter} · {age} to now · no {domain} seat. |
+| `period_label.decade` | {A} {persona} decade · {start} to {end} |
+| `period_label.decade_now` | {A} {persona} decade · {start} to {end} · now |
+| `period_label.year` | {year} · {a} {persona} year |
+| `notes.later_none` | Nothing in your later chapters rules {own}, so your decades set its course from here. |
+| `notes.love_before35` | Love has no decade of its own, and you read it from your Home Chapter alone. |
+| `notes.love_from35` | Love has no decade of its own, and the pattern of your Home Chapter is the one your love life keeps. |
+| `notes.all_open` | All four of your chapters have opened, so {own} moves with your decades from here. |
+| `notes.hour_with_seats` | Your Late Chapter opens once you add your birth hour. |
+| `notes.hour_no_seat` | Your Late Chapter, and what it holds for {own}, opens once you add your birth hour. |
+| `frames.eyebrow` | The domains · {domain} |
+| `frames.eyebrow_caps` | THE DOMAINS · {DOMAIN} |
+| `frames.back` | YOUR DOMAINS · {DOMAIN} |
+| `frames.door` | See your {domain} across your Life Chapters |
+| `frames.read` | Read {domain} |
+| `frames.seats_lock` | Your {domain} seats, what they have already done and what they bring next, open with Seeker. |
+| `frames.seat_lock` | This seat’s {domain} reading opens with Seeker. |
+| `frames.decade_lock` | Your {domain} decade by decade opens with Advisor. |
+| `frames.decade_none` | No decade in your reading window rules your {domain}. |
+| `frames.year_lock` | Your {domain} year by year opens with Advisor. |
+| `frames.year_none` | No year left in this decade touches your {domain} directly. |
 
 ## Ore (retired words, read-only)
 

@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.depthResolve.period_label, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:fcfccde6bec7f8ed489691ff51d46a74acf8e0a06d0a3c51d0608e6112676b1f",
-  "seal_parts": "d2385e8adc78feed5269c687baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cca4403f1ca463c5d94adc7ed6e8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0d2ca98509e8961ced5a3cbd74232d87d7a3c203d6991490f554fa0ec2f66c31f584a5e0a67f9d43ee0c7aa2276d7497af3b03121885b670cb43446865816db9fc48518baa1450097735ff1dab7f79a9aebbf71b128993eb0b6f70c7b06285e516b65a187",
+  "seal": "sha256:c5bffa8fc61cdfd7575ac08a8006a7f6690ede1d639e119107ebb60d25626fbe",
+  "seal_parts": "d2385e8adc78feed5269c687baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cca4403f1ca463c5d94adc7ed6e8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0f9d4ce189e8961ced5a3cbd74232d87d91a13ed07a3c203d6991490ff519c4c8d57d6d42a2d5f16267f9d43ee0c7aa2276d7497a7289effc12ec5c5a1d3e22ad558d76c2a6f60df4883a3f4863811127c48518ba8c92a7811b108ef6b7f79a9aebbf71b128993eb0b6f70c7bcbbd2e8b583b35379f7c876f",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -26,11 +26,12 @@
     "folder": "Reading/Database/templates/by_axis/json/TEMPLATED/"
   },
   "forms": {
-    "count": 2,
+    "count": 3,
     "axis": "PART",
     "names": [
       "part 1",
-      "part 2"
+      "part 2",
+      "part 3"
     ]
   },
   "alternates": {
@@ -38,34 +39,40 @@
     "names": []
   },
   "numbers_of_the_map": {
-    "cells": 2,
-    "units": 2,
-    "written": 2,
+    "cells": 3,
+    "units": 3,
+    "written": 3,
     "to_write": 0,
     "written_and_out_of_reach": 0,
     "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
   },
   "content_lives_today": {
-    "words": "Code: Elementum_App/src/components/reading/depthResolve.js, decLabel, resolveDomainView · byYear label.",
+    "words": "The station file Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json, key candidates.period_label.",
     "source": {
-      "kind": "code",
-      "path": "components/reading/depthResolve.js",
-      "key": "decLabel, resolveDomainView · byYear label"
+      "kind": "station",
+      "path": "TEMPLATED/tpl_domains.json",
+      "key": "candidates.period_label",
+      "also": [
+        "components/reading/depthResolve.js:93 decLabel (decade. The app reads this code copy until its B26 batch switches the screen.)",
+        "components/reading/depthResolve.js:399 label (byDecade: decade_now)",
+        "components/reading/depthResolve.js:402 label (byYear: year)"
+      ]
     }
   },
   "slot_states": {
     "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
   },
   "slot_count": {
-    "slots": 2,
-    "pointer": 2,
+    "slots": 3,
+    "pointer": 3,
     "computed": 0,
     "to_write": 0,
     "unreachable": 0
   },
   "slots_listed": "by member",
   "slots": [
-    {"slot":"one · part 1","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/depthResolve.js","key":"decLabel, resolveDomainView · byYear label","entry":"one"}},
-    {"slot":"one · part 2","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/depthResolve.js","key":"decLabel, resolveDomainView · byYear label","entry":"one"}}
+    {"slot":"period_label.decade","member":"one","form":"decade","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json","key":"candidates.period_label.decade"}},
+    {"slot":"period_label.decade_now","member":"one","form":"decade_now","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json","key":"candidates.period_label.decade_now"}},
+    {"slot":"period_label.year","member":"one","form":"year","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json","key":"candidates.period_label.year"}}
   ]
 }
