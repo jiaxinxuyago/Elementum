@@ -56,14 +56,15 @@ export const NEW_AXIS_TIERS = ['to_write', 'to_home', 'part_only']
 export const CARRIED_FLAGS = ['NEW_AXIS', 'SPECIAL_FAMILY', 'COUNT_UNPROVEN', 'AXIS_CHANGED']
 
 // ---- a word the app still shows from code (B26) --------------------------------------------------------------
-// A variable B26 moved from code to the station (its id starts with `code.`, its source is the station) keeps, under
-// source.also, the code places the app still reads its words from. Until its screen reads the content file (its R, E or
+// A variable B26 moved from code to the station (its id starts with `code.`, or its record names the batch that made
+// the station its source in `switched_from_code`, as B26 S4 did for the five (B) variables whose map source was code;
+// its source is the station) keeps, under source.also, the code places the app still reads its words from. Until its screen reads the content file (its R, E or
 // J batch takes those places out of source.also), its words are locked: read-only in the md twin, and held to the
 // words as they were moved (`lock_base` on the record: station file and key -> a hash of the word). The lock and its
 // base come off together: a record with a lock base and no code place fails the map.
 const CODE_FILE = /^([\w./-]+\.(?:jsx|mjs|js))(?=[:\s,]|$)/
 export function shownFromCode(v) {
-  if (!v || typeof v.id !== 'string' || !v.id.startsWith('code.') || !v.source || v.source.kind !== 'station' || !Array.isArray(v.source.also)) return []
+  if (!v || typeof v.id !== 'string' || !(v.id.startsWith('code.') || (typeof v.switched_from_code === 'string' && v.switched_from_code)) || !v.source || v.source.kind !== 'station' || !Array.isArray(v.source.also)) return []
   const files = []
   for (const x of v.source.also) { const m = CODE_FILE.exec(String(x).trim()); if (m && !files.includes(`Elementum_App/src/${m[1]}`)) files.push(`Elementum_App/src/${m[1]}`) }
   return files
@@ -288,6 +289,7 @@ export function loadMap(opts = {}) {
     }
     ;(varsByAxis[v.axis] ||= []).push(v)
     if (!v.source || !v.source.kind) fail('no source', i)
+    if ('switched_from_code' in v && (typeof v.switched_from_code !== 'string' || !v.switched_from_code || !v.source || v.source.kind !== 'station')) fail('switched_from_code', `${i}: the batch that made the station the source (a string), on a record whose source is the station`)
     if ('lock_base' in v) {
       const lb = v.lock_base
       if (!shownFromCode(v).length) fail('a lock base with no lock', `${i}: source.also names no code file the app reads, so the lock is off: take lock_base out of the record`)

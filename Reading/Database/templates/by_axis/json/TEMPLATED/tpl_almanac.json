@@ -783,7 +783,34 @@
       "TEMPLATED tpl_almanac · rule.mind.release": "Use your Mind to decide once, then stop reviewing.",
       "TEMPLATED tpl_almanac · rule.order.grow": "Use your Order to set one deadline and keep it.",
       "TEMPLATED tpl_almanac · rule.order.release": "Use your Order on the rules that matter, and let the rest go."
-    }
+    },
+    "condition_head": {
+      "top_low": "{top} runs highest, {low} lowest",
+      "even": "Even on every measure"
+    },
+    "landing_clause": "{Period} {ground} {verb} the {seat} in your {gate}, which stands for {life}.",
+    "also_touched": {
+      "also": "Also touched: {names}.",
+      "quiet": "Quiet: {names}.",
+      "all_quiet": "All eight parts of your life are quiet {when}."
+    },
+    "land_head": {
+      "pair": "{first} and {second} carry the most weight",
+      "one": "{part} carries the most weight",
+      "none": "A quiet month in every part"
+    },
+    "season_month": {
+      "brings": "{elements}. This month brings it.",
+      "trace": "{elements}. This month holds a trace.",
+      "none": "{elements}. This month brings none."
+    },
+    "void_line": "A Void day: what starts today arrives late or light.",
+    "ahead": {
+      "year": "{A} {element} year begins",
+      "gate": "Your {gate} opens, at {age}",
+      "decade": "A new decade, at {age}"
+    },
+    "lock_whole_year": "The whole of {year}, with its turning points and its two signs, opens with Advisor."
   },
   "__ore": {
     "retired_2026-10-21_section_audit": {
@@ -2237,5 +2264,113 @@
         "value": ""
       }
     ]
-  }
+  },
+  "$provenance": [
+    {
+      "field": "condition_head",
+      "variable": "code.AlmanacDayB1.condition_head",
+      "adopted_from": "app code, the words as the app holds them on 2026-12-08: components/dashboard/almanac/AlmanacDayB1.jsx:311, 371",
+      "date": "2026-12-08",
+      "ruling": "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 batch S4 (work/21/PLAN.md). Read from the code by work/25/S4/scripts/write-station.mjs, never retyped.",
+      "batch": "B26 S4",
+      "fills": {
+        "top": "the name of the day measure that runs highest (code.dayMetrics.labels)",
+        "low": "the name of the day measure that runs lowest"
+      },
+      "note": "The headline of the day condition tile and page (AlmanacDayB1.jsx:311 the page, :371 the tile). even is shown when the four day measures stand at one level. CompatB1.jsx holds the same two frames for the pair measures (tpl_compat measures_head)."
+    },
+    {
+      "field": "landing_clause",
+      "variable": "code.almanacResolve.landing_clause",
+      "adopted_from": "app code, the words as the app holds them on 2026-12-08: components/dashboard/almanac/almanacResolve.js:88",
+      "date": "2026-12-08",
+      "ruling": "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 batch S4 (work/21/PLAN.md). Read from the code by work/25/S4/scripts/write-station.mjs, never retyped.",
+      "batch": "B26 S4",
+      "fills": {
+        "Period": "whose energy: \"The day's\", \"The month's\" or \"The year's\" (almanacResolve.js landing, who)",
+        "ground": "the element of the ground energy",
+        "verb": "the verb of the landing kind (VERB, the lower-case twin of code.chaptersResolve.LAND_VERB)",
+        "seat": "the element of the seat it lands on",
+        "gate": "the gate name (GATES)",
+        "life": "the part of life the gate stands for (GATE_LIFE)"
+      },
+      "note": "Drawn by the Advisor layer (Workings, AlmanacViews.jsx:389) for a landing on a gate. The verb is one of six (VERB, almanacResolve.js:32)."
+    },
+    {
+      "field": "also_touched",
+      "variable": "code.AlmanacViews.also_touched",
+      "adopted_from": "app code, the words as the app holds them on 2026-12-08: components/dashboard/almanac/AlmanacViews.jsx:351 · components/dashboard/almanac/AlmanacViews.jsx:342",
+      "date": "2026-12-08",
+      "ruling": "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 batch S4 (work/21/PLAN.md). Read from the code by work/25/S4/scripts/write-station.mjs, never retyped.",
+      "batch": "B26 S4",
+      "fills": {
+        "names": "the names of the parts of life, joined by \", \"",
+        "when": "the time: \"today\", \"this month\" or \"this year\" (AlmanacViews.jsx WHO)"
+      },
+      "note": "The day and the month put also, a space, then quiet (AlmanacViews.jsx:351, AlmanacMonthB1.jsx:141). The year puts quiet, a space, then also (AlmanacYearB2.jsx:315). all_quiet is the day page when no part of life is lit (AlmanacViews.jsx:342)."
+    },
+    {
+      "field": "land_head",
+      "variable": "code.AlmanacMonthB1.landHead",
+      "adopted_from": "app code, the words as the app holds them on 2026-12-08: components/dashboard/almanac/AlmanacMonthB1.jsx:86",
+      "date": "2026-12-08",
+      "ruling": "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 batch S4 (work/21/PLAN.md). Read from the code by work/25/S4/scripts/write-station.mjs, never retyped.",
+      "batch": "B26 S4",
+      "fills": {
+        "first": "the first of the two parts of life that carry the most weight",
+        "second": "the second of the two",
+        "part": "the one part of life that carries the most weight"
+      },
+      "note": "pair: the two names joined by listJoin (AlmanacMonthB1.jsx:44, \"A and B\"). Shown as the lead of the month page (:131), the tile head (:165), and inside the tile aria-label (:163)."
+    },
+    {
+      "field": "season_month",
+      "variable": "code.AlmanacViews.season_month_line",
+      "adopted_from": "app code, the words as the app holds them on 2026-12-08: components/dashboard/almanac/AlmanacViews.jsx:391",
+      "date": "2026-12-08",
+      "ruling": "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 batch S4 (work/21/PLAN.md). Read from the code by work/25/S4/scripts/write-station.mjs, never retyped.",
+      "batch": "B26 S4",
+      "fills": {
+        "elements": "the element names of the stems the birth season asks for, joined by \" and \""
+      },
+      "note": "The line beside the season slots in the month Workings card (Advisor). The state is met (brings), trace or none (seasonSlots, almanacResolve.js)."
+    },
+    {
+      "field": "void_line",
+      "variable": "code.AlmanacDayB1.void_line",
+      "adopted_from": "app code, the words as the app holds them on 2026-12-08: components/dashboard/almanac/AlmanacDayB1.jsx:251",
+      "date": "2026-12-08",
+      "ruling": "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 batch S4 (work/21/PLAN.md). Read from the code by work/25/S4/scripts/write-station.mjs, never retyped.",
+      "batch": "B26 S4",
+      "fills": {},
+      "note": "Shown with the void sign on a Void day (m.isVoid): AlmanacDayB1.jsx:251, AlmanacViews.jsx:294 and :403 hold the same words."
+    },
+    {
+      "field": "ahead",
+      "variable": "code.almanacResolve.ahead",
+      "adopted_from": "app code, the words as the app holds them on 2026-12-08: components/dashboard/almanac/almanacResolve.js:189 · components/dashboard/almanac/almanacResolve.js:191 · components/dashboard/almanac/almanacResolve.js:192",
+      "date": "2026-12-08",
+      "ruling": "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 batch S4 (work/21/PLAN.md). Read from the code by work/25/S4/scripts/write-station.mjs, never retyped.",
+      "batch": "B26 S4",
+      "fills": {
+        "A": "the article, A or An, by the element name",
+        "element": "the element of next year",
+        "gate": "the gate name (GATES)",
+        "age": "the age the gate opens or the decade starts"
+      },
+      "note": "Up to three rows in the decade box of the year page, sorted by date (almanacResolve.js:189 to :192). year: A or An by the element name."
+    },
+    {
+      "field": "lock_whole_year",
+      "variable": "code.AlmanacYearB2.lock_whole_year",
+      "adopted_from": "app code, the words as the app holds them on 2026-12-08: components/dashboard/almanac/AlmanacYearB2.jsx:140",
+      "date": "2026-12-08",
+      "ruling": "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 batch S4 (work/21/PLAN.md). Read from the code by work/25/S4/scripts/write-station.mjs, never retyped.",
+      "batch": "B26 S4",
+      "fills": {
+        "year": "the year name, with a leading \"The\" made \"the\" (the year name of derived.year_name)"
+      },
+      "note": "B26 S3 sent this line here: the year voice gate (build-year-content.mjs --gate) refused it in tpl_year (unknown family \"lock\", slot {year} not allowed), so by the fallback of work/21/PLAN.md S3 it lives in tpl_almanac. Shown to a Seeker on a year page, with the button \"Open with Advisor\" (AlmanacYearB2.jsx:136)."
+    }
+  ]
 }

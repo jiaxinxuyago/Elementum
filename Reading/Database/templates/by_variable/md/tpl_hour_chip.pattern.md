@@ -19,10 +19,10 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Written | 1 |
 | Missing | 0 |
 | Status | live |
-| Lives today | code: `src/components/reading/ReadingPillarChartCard.jsx`, line 116. Station twin no code reads: `TEMPLATED/tpl_hour_chip.json`, key `pattern` |
+| Lives today | station: `TEMPLATED/tpl_hour_chip.json`, key `pattern`. Also in: components/reading/ReadingPillarChartCard.jsx:116 (div.hour-chip, the sentence in JSX. The app reads this code copy until its B26 batch switches the screen.) |
 | New since the Beta 1 design | no: the old map named it |
-| Flags | `AXIS_CHANGED`: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.<br>`NOT_IN_STATION`: The page writes the sentence in JSX and reads no station text. |
-| Notes | Ruling 21: the sentence is drawn from JSX. The station twin TEMPLATED/tpl_hour_chip.json holds it in older words that no code reads, and it is the home the code must come to read. The twin is not obsolete. |
+| Flags | `AXIS_CHANGED`: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. |
+| Notes | Ruling 21: the sentence is drawn from JSX. The station twin TEMPLATED/tpl_hour_chip.json holds it in older words that no code reads, and it is the home the code must come to read. The twin is not obsolete. B26 S4 (8 December 2026): the station, which holds the live words since B28 part 5, is the source. No station word changed. Every code place that still holds them: source.also. The app still reads the code there until the B26 batch of its screen switches it to the content file, so the words are locked in the station (read-only in the md twin, lock_base). The code before the switch: components/reading/ReadingPillarChartCard.jsx (line 116). |
 
 ## Fields that draw it
 
@@ -32,8 +32,8 @@ Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
 ## Members of TEMPLATED × 1
 
-One row a member.
+One row a member. The text is read from the station file `TEMPLATED/tpl_hour_chip.json`, which stays the place to edit it.
 
-| Member | State |
-|---|---|
-| `one` | written |
+| Member | State | Form | Station key | Text |
+|---|---|---|---|---|
+| `one` | written |   | `pattern` | Cast without your hour. Close, not exact. Discover it → |

@@ -17,10 +17,10 @@
 
 | Key | Words |
 |---|---|
-| `term` · read-only | The Artisan at the Hour Gate |
-| `term_zh` · read-only | 食神在时干 |
+| `term` · read-only: still shown from Elementum_App/src/content/positions.js, Elementum_App/src/components/reading/positionsResolve.js, editable once its screen reads the content file | The Artisan at the Hour Gate |
+| `term_zh` · read-only: still shown from Elementum_App/src/content/positions.js, Elementum_App/src/components/reading/positionsResolve.js, editable once its screen reads the content file | 食神在时干 |
 | `gate` · read-only | Hour Gate |
-| `slot_zh` · read-only | 时干 |
+| `slot_zh` · read-only: still shown from Elementum_App/src/content/positions.js, Elementum_App/src/components/reading/positionsResolve.js, editable once its screen reads the content file | 时干 |
 | `slot_kind` · read-only | stem |
 | `domains[0]` | Family |
 | `domains[1]` | Career |

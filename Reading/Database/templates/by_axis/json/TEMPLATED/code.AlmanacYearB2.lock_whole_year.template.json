@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.AlmanacYearB2.lock_whole_year, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:92ee9d74f8bd1346be54436e02912342bac51e21168cef0bd3b7e13a3c2878cf",
-  "seal_parts": "451afe99dc78feedbd7fd9fdbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc8371de979b3168c74adc7ed6e8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0a06f81d374d511c332b6fa9d7a3c203d6991490fa0e7015e8b84b2d65363e8a067f9d43ee0c7aa2276d7497a5be49f2c885b670c86dc59f1802a917fc48518baeb1e99b130272c9eb7f79a9aebbf71b128993eb0b6f70c7ba4f143a4",
+  "seal": "sha256:aa31bcef56e4ed6afe2a2329554a17b1f361ac9e5eb94dd2b4543efcdf632d40",
+  "seal_parts": "451afe99dc78feedbd7fd9fdbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc8371de979b3168c74adc7ed6e8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0a06f81d374d511c332b6fa9d7a3c203d6991490fa0e7015e8b84b2d65363e8a067f9d43ee0c7aa2276d7497a23e8bbc412ec5c5a33a56233359a2e0600d963b6c48518baeb1e99b130272c9eb7f79a9aebbf71b128993eb0b6f70c7b7bd43f69",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -43,11 +43,14 @@
     "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
   },
   "content_lives_today": {
-    "words": "Code: Elementum_App/src/components/dashboard/almanac/AlmanacYearB2.jsx, line 140.",
+    "words": "The station file Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json, key candidates.lock_whole_year.",
     "source": {
-      "kind": "code",
-      "path": "components/dashboard/almanac/AlmanacYearB2.jsx",
-      "key": "line 140"
+      "kind": "station",
+      "path": "TEMPLATED/tpl_almanac.json",
+      "key": "candidates.lock_whole_year",
+      "also": [
+        "components/dashboard/almanac/AlmanacYearB2.jsx:140 lockLine (the Advisor lock of the year page. The app reads this code copy until its B26 batch switches the screen.)"
+      ]
     }
   },
   "slot_states": {
@@ -62,6 +65,6 @@
   },
   "slots_listed": "by member",
   "slots": [
-    {"slot":"one","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/almanac/AlmanacYearB2.jsx","key":"line 140","entry":"one"}}
+    {"slot":"lock_whole_year","member":"one","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.lock_whole_year"}}
   ]
 }

@@ -21,24 +21,21 @@
         "missing": 0,
         "status": "live",
         "source": {
-          "kind": "code",
-          "path": "content/positions.js",
-          "key": "positionTerm (line 47), called at components/reading/positionsResolve.js:59",
-          "twin": {
-            "kind": "station",
-            "path": "POSITION/*.json",
-            "key": "candidates.term"
-          }
+          "kind": "station",
+          "path": "POSITION/*.json",
+          "key": "candidates.term",
+          "also": [
+            "content/positions.js:47 positionTerm (builds the 70 names from the persona name of the god and the gate name. The app reads this code copy until its B26 batch switches the screen.)",
+            "components/reading/positionsResolve.js:59 positionTerm (the call that names each seat of the chart)"
+          ]
         },
         "flags": [
-          "AXIS_CHANGED",
-          "NOT_IN_STATION"
+          "AXIS_CHANGED"
         ],
         "flag_note": {
-          "AXIS_CHANGED": "GOD_POSITION: REA_03 section 1 gives POSITION ×7. The folder POSITION holds 70 files, god by seat. The map names the compound GOD_POSITION and keeps POSITION for the seven seats (ruling 1).",
-          "NOT_IN_STATION": "Built in code from the persona name of the god and the gate name. The station holds the same 70 names under POSITION · term and no code reads them. That key is the home the code must come to read (rulings 21 and 33)."
+          "AXIS_CHANGED": "GOD_POSITION: REA_03 section 1 gives POSITION ×7. The folder POSITION holds 70 files, god by seat. The map names the compound GOD_POSITION and keeps POSITION for the seven seats (ruling 1)."
         },
-        "notes": "Built in code: {persona} at the {gate} for a stem seat, {persona} inside the {gate} for a branch seat. Slots: GOD.persona_name and code.positions.GATES. The station twin is not obsolete.",
+        "notes": "Built in code: {persona} at the {gate} for a stem seat, {persona} inside the {gate} for a branch seat. Slots: GOD.persona_name and code.positions.GATES. The station twin is not obsolete. B26 S4 (8 December 2026): the station, which holds the live words since B28 part 5, is the source. No station word changed. Every code place that still holds them: source.also. The app still reads the code there until the B26 batch of its screen switches it to the content file, so the words are locked in the station (read-only in the md twin, lock_base). The code before the switch: content/positions.js (positionTerm (line 47), called at components/reading/positionsResolve.js:59).",
         "pages": [
           "guidance.domain.how",
           "guidance.domain.locked",
