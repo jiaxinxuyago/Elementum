@@ -59,3 +59,60 @@ N5. Twin header `# 甲 — The Oak` keeps an em dash from main's generator.
 10. Gates at 36afe2e0: the four map steps exit 0 and write 0, content check current, md check green, `npm run check` exit 0 and writes nothing (git status empty), eslint 0 errors and 91 warnings, `npm run build` exit 0, live dist (no VITE_DEVTOOLS) `diff -r` identical to the 59773b90 build, no DevBar, data-devbar or dataVarMap in it. origin/main is 59773b90, the base of the three commits: they sit on it with nothing to rebase.
 
 Prose of the README, banners and messages: no em dash, semicolon, italic, hedge or banned word in text B30 adds.
+
+## Re-check of the mends (8 December, 9a5e3c3e on cd2c9919)
+
+Worktree of my own at 9a5e3c3e. `git range-diff 59773b90..36afe2e0 cd2c9919..17638959`: parts 1 to 3 are `=` (unchanged). Part 4 holds the mends.
+
+### Verdict: FAIL
+
+Every reproduction from the first check now keeps the word or the file and says so. Two new paths still lose a typed change with no message, and both start from a record file the owner deletes or edits. The rulings say that when in doubt a tool stops and names the file. Here it writes over.
+
+### Must fix
+
+R1. With `_written_files.json` deleted or one of its rows removed, a generated page that was changed by hand is written over with no message.
+- Record deleted, a note appended to by_variable/md/gifts.md: `--check` exit 0 and says "every generated file is as a tool wrote it". The twin tool exits 0, the note is gone, git status is clean.
+- The gifts.md row removed from the record, the same note: `--check` lists gifts.md as "not written by a tool (a note: no tool writes or removes it)". Then the twin tool exits 0 and writes over it.
+Cause: `handChange` in tools/datamap/written.mjs treats a file the record does not name as "the tools' own". The same path also catches an owner's draft placed where a tool will later write a file (a new variable page). README steps 8 and 9 are not true in these cases.
+Fix: when a file the tool would write is on disk, differs from the text the tool writes, and has no record row (or the record is missing), hold it and name it.
+
+R2. With `_sync_base.json` deleted, the twin tool writes over a twin's read-only part changed by hand.
+Repro: delete the base, change jia.md's header to "The Great Oak", append a note to yi.md. `--check` flags both twins. The sync refuses because the base is missing and tells the owner to run the twin tool. The twin tool then exits 0 and both edits are gone, with no message.
+Cause: `compareTwin` judges read-only parts only when a base exists, and the twin tool does not check the twin md files against `_written_files.json`, even though their hashes are in it.
+Fix: with no base, judge each twin against its row in `_written_files.json` and hold any twin that differs (a hand-edited version field in the base has the same effect as a missing base).
+
+### Should fix
+
+R3. The md check decides that a code copy holds a word if the word appears anywhere in the code file (`holds` in tools/datamap/codeCopies.mjs). When jia's archetype_name is set to "The Vine" (the name of 乙), the md check lists no copy, because the word is in all three files already. The sync names the three files correctly. `export-reading-templates --check` catches archetypeSource.js later in the chain, but WelcomeScreen.jsx and UpgradeModal.jsx are named by nothing. That makes README step 10 ("lists every copy") untrue in this case.
+
+### Notes
+
+- A twin the owner renames (jia.md to jia_mine.md, with an edit inside) is kept and named as "not written by a tool", and jia.md is written again. The edit is kept but not synced, and `--check` treats the renamed file only as a note. It would help to say that the file holds a twin's table.
+- After `--keep md` on a removed key, the key comes back at the end of candidates, after `__ore`.
+- A twin tool run writes 182 to 184 pivot pages twice (without, then with, the map block). The bytes end the same.
+- `--restore` prints two of its kept paths with the full repo prefix and four without.
+
+### Each first-check item, rerun
+
+- M1: the same repro (jia gifts[0].phrase synced, a clash on shishen_zhi_sha name_zh holds the twin tool, the old word typed back). `--dry` now lists the revert. `--keep md` writes it ("Quick begin" goes to `__ore` as "gifts[0].phrase #2"), jia.md and jia.json both read "Quick to start". PASS.
+- M2: a note after the end of by_variable/md/gifts.md, a hand edit in by_variable/json/gifts.json. Both held by the twin tool, the map tool and the sync, all exit 1, and a tar of Reading and src before and after shows no byte changed. `--restore` kept all six copies in `_archive/md_restored/2026-12-08/` and wrote the files again. PASS.
+- M3: notes appended to by_axis/md/STEM/README.md, 00_ORE_FILES.md, by_variable/00_INDEX.md and corpus_review.html are held the same way. Owner drafts (by_axis/md/STEM/jia_draft.md, by_variable/my_notes.md) are left alone and named. PASS, except R1.
+- S1: a key the JSON removed. `--keep md` puts it back with the md word. `--keep json` keeps the JSON, and the md word goes to `__ore` as "md: archetype_name" with a `$provenance` row (`md_word_to`). PASS.
+- S2: the sync names each word that has a copy in code, with its files: archetype_name in archetypeSource.js, WelcomeScreen.jsx and UpgradeModal.jsx, inscription, and gifts[0].phrase in dmPools.js with its tool. `npm run check` now runs the md check second (after eslint) and lists all five copies. PASS, except R3.
+- S3: the README is updated, with 11 steps. It is true except for steps 8, 9 and 10 in the R1 to R3 cases. It has no em dash and no semicolon.
+- S4: door, face, echo_of, trigger_gods and pinyin_display show read-only. 7,819 words are editable. PASS.
+
+### New attempts
+
+- An edit made while a twin was held (a by_variable page changed by hand): jia gifts[0].phrase A to B synced, then B to C plus gifts[1] synced, then the page put back. Both old words are in `__ore` ("gifts[0].phrase", "gifts[0].phrase #2"), there are three `$provenance` rows, and the twin shows C. PASS.
+- A deleted generated file (by_variable/md/gifts.md, renamed away): `--check` lists it as missing, and the sync writes it again. PASS.
+- `_written_files.json` with one hash corrupted and the file untouched: the file is held. That is a false alarm, but safe. PASS. The record deleted or a row removed: see R1.
+- 1,027 words edited at once across 21 station files (every editable row of STEM, GOD and tpl_almanac): one sync, exit 0, 15 s. Each word is in its JSON and in the content file. There are 1,027 `__ore` entries and 1,027 `$provenance` rows, and the sync names 1,027 code copies.
+
+### Gates at 9a5e3c3e
+
+- The four map steps exit 0 and the map tool writes 0. The content check is current and the md check is green.
+- `npm run check` exits 0 and writes nothing. eslint shows 0 errors and 91 warnings.
+- A full sync with no edits changes no byte.
+- `npm run build` exits 0. The live dist (no VITE_DEVTOOLS) is byte-identical (`diff -r`) to the cd2c9919 build, and has no DevBar, data-devbar or dataVarMap.
+- origin/main is now 2e461f8b, which adds only notes under work/22. `git merge-tree` with 9a5e3c3e is clean.
