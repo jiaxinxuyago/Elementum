@@ -1,7 +1,7 @@
 # REA_03 · Reading Generation Schema: the data variable map
 
 <!-- GENERATED:datamap:headline START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 6585de12e9c2). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 1b1667b4d3f6). Do not edit between the marks. -->
 
 - **Axes:** 133, of which 122 live and 11 obsolete. Each has its count, basis and proof in [M3](#m3).
 - **Variables:** 359 on 139 pages and 1,077 fields. By type: reading text 138, vocabulary 84, sentence patterns 68, teaser text 3, icons 10, pictures 13, metrics 26, derived facts 17.
@@ -88,7 +88,7 @@ Everything between two marks is written by `Elementum_App/tools/build-data-var-m
 ## M1 · Flags for the owner
 
 <!-- GENERATED:datamap:flags START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 6585de12e9c2). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 1b1667b4d3f6). Do not edit between the marks. -->
 
 The map holds 133 axes, 359 variables, 139 pages and 1,077 fields. 25 axes are new: 11 have content still to write and 14 are parts or sets of outcomes. Every written axis now has a name and a home in REA_01. 76 classes that were new on 2026-12-04 are named there since 2026-12-05, in the table under the taxonomy. 223 fields home to a special family (67 axes, 116 variables). The totals of every flag, each in its unit, are in M2 under "Flags, counted".
 
@@ -564,7 +564,7 @@ One entry a family: the pages, and on each page the fields that draw it.
 ## M2 · Totals
 
 <!-- GENERATED:datamap:totals START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 6585de12e9c2). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 1b1667b4d3f6). Do not edit between the marks. -->
 
 | What | Count | Split |
 |---|---|---|
@@ -650,7 +650,7 @@ One unit for each number, and the same numbers in this document, in the workbook
 ## M3 · The axis family catalogue (was §1)
 
 <!-- GENERATED:datamap:axes START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 6585de12e9c2). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 1b1667b4d3f6). Do not edit between the marks. -->
 
 133 axes: 122 live and 11 obsolete. An axis family is a class of archetypes: the smallest set of chart facts a field's content differs by. Its count is the number of variants that must exist. A compound is shown with `·` between its parts, and its id joins them with `_`.
 
@@ -1130,7 +1130,7 @@ In taxonomy order. A class of up to thirty members is listed whole. A larger cla
 ## M4 · The variables (was §3 to §6)
 
 <!-- GENERATED:datamap:variables START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 6585de12e9c2). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 1b1667b4d3f6). Do not edit between the marks. -->
 
 359 variables: one table a type, sorted by axis in the order of the catalogue. Dormant variables have a table of their own at the end, and 14 keys that hold no content follow them.
 
@@ -1595,8 +1595,8 @@ The map holds one variable for one set of words, whatever the number of copies (
 | `code.positions.GATES` | code · content/positions.js · GATES, CHAPTERS, and GATE_LIFE in engine/almanac/index.js | components/journey/DepthViews.jsx:26 (the short chapter word). components/journey/GuidanceHub.jsx:47 (the short chapter word). components/journey/DepthViews.jsx:27 and 29 GATE_AGES, GATE_AGES_WORDED (the age span). components/reading/domainsResolve.js:45 GATE_SPAN (the age span). components/journey/ChaptersViews.jsx:211 AGE_SPAN (the age span). components/reading/chaptersResolve.js:26 (the chapter name). components/reading/depthResolve.js:34 (the chapter name) |
 | `code.dailyGuidance.RELATIONS` | station · FAMILY/\*.json · candidates.day_relation | content/dailyGuidance.js:42 RELATIONS (the narrative is a function of the Day Master element and the day element, held in the station with the fill-ins {dm} and {today}. The tone tag stays in code. The app reads this code copy until its B26 batch switches the screen.) |
 | `code.facesContent.PERSONA_READING` | station · GOD/\*.json · candidates.persona_reading | content/reading/facesContent.js:73 PERSONA_READING (The app reads this code copy until its B26 batch switches the screen.) |
-| `code.archetypeSource.STEM_CARD_DATA.elementIntro` | station · STEM/\*.json · candidates.element_intro | content/archetypeSource.js:37 STEM_CARD_DATA (each stem's identity.elementIntro, sent to the Mentor by components/dashboard/consultantPayload.js:148. The station's older copy in \_\_ore.elementIntro stays. The app reads this code copy until its B26 batch switches the screen.) |
-| `code.k2.K2_FUNCTIONS` | station · FAMILY/\*.json · candidates.function_label | content/k2.js:33 K2_FUNCTIONS (The app reads this code copy until its B26 batch switches the screen.). engine/almanac/index.js:37 FN_OF_FAMILY (what the Almanac reads) |
+| `code.archetypeSource.STEM_CARD_DATA.elementIntro` | station · STEM/\*.json · candidates.element_intro | content/archetypeSource.js:37 STEM_CARD_DATA[].identity.elementIntro (sent to the Mentor by components/dashboard/consultantPayload.js:148. The station's older copy in \_\_ore.elementIntro stays. The app reads this code copy until its B26 batch switches the screen.) |
+| `code.k2.K2_FUNCTIONS` | station · FAMILY/\*.json · candidates.function_label | content/k2.js:33 K2_FUNCTIONS[].label (The app reads this code copy until its B26 batch switches the screen.). engine/almanac/index.js:37 FN_OF_FAMILY (what the Almanac reads) |
 | `code.MergedViews.pillOf` | code · components/journey/MergedViews.jsx · pillOf | components/journey/WheelMotion.jsx:69 VERB (the same three words for the wheel). components/journey/JourneyStage.jsx:515 to 518 (the result pill) |
 | `code.journeyData.EL_HZ` | station · ELEMENT/\*.json · candidates.han | components/journey/journeyData.js:30 EL_HZ (The app reads this code copy until its B26 batch switches the screen.). components/journey/EnergyJourney.jsx:25 HAN. components/journey/RunSequence.jsx:73 HAN |
 | `code.DomainsViews.claim` | code · components/journey/DomainsViews.jsx · claim, line 72 | components/journey/DepthViews.jsx:117. components/journey/V5Views.jsx:164. components/journey/JourneyStage.jsx:596 (v5Next.domains) |
@@ -1657,7 +1657,7 @@ These never change with the chart, so they are not variables. A page counts them
 ## M5 · The pages: index (was §9)
 
 <!-- GENERATED:datamap:pageindex START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 6585de12e9c2). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 1b1667b4d3f6). Do not edit between the marks. -->
 
 139 pages and 1,077 fields. The tables of every page, one row a field in the form `[UI Field] - [Var] - [AXIS] × [Count]`, are in the generated companion [REA_03A](REA_03A_Data_Variable_Map_Pages.md). They are a file of their own so that each document stays small enough for github.com to render. This index lists every page by area, then in the order of the source. A page id names a page template, not a numbered page: a reading whose page count changes with the chart is one template for each kind of page.
 
@@ -1810,7 +1810,7 @@ These never change with the chart, so they are not variables. A page counts them
 ## M6 · Obsolete (was §8)
 
 <!-- GENERATED:datamap:obsolete START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 6585de12e9c2). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 1b1667b4d3f6). Do not edit between the marks. -->
 
 273 rows: what the app holds and the new design does not use. Nothing here is deleted: the content stays where the row says it lives. Grouped by status. Reasons are quoted from the station as written. Nothing in this list is authored further until the owner rules on it.
 

@@ -10095,7 +10095,7 @@
         "path": "STEM/*.json",
         "key": "candidates.element_intro",
         "also": [
-          "content/archetypeSource.js:37 STEM_CARD_DATA (each stem's identity.elementIntro, sent to the Mentor by components/dashboard/consultantPayload.js:148. The station's older copy in __ore.elementIntro stays. The app reads this code copy until its B26 batch switches the screen.)"
+          "content/archetypeSource.js:37 STEM_CARD_DATA[].identity.elementIntro (sent to the Mentor by components/dashboard/consultantPayload.js:148. The station's older copy in __ore.elementIntro stays. The app reads this code copy until its B26 batch switches the screen.)"
         ]
       },
       "pages": [
@@ -10198,7 +10198,7 @@
         "path": "FAMILY/*.json",
         "key": "candidates.function_label",
         "also": [
-          "content/k2.js:33 K2_FUNCTIONS (The app reads this code copy until its B26 batch switches the screen.)",
+          "content/k2.js:33 K2_FUNCTIONS[].label (The app reads this code copy until its B26 batch switches the screen.)",
           "engine/almanac/index.js:37 FN_OF_FAMILY (what the Almanac reads)"
         ]
       },

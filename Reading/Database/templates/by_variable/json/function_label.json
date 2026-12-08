@@ -25,7 +25,7 @@
           "path": "FAMILY/*.json",
           "key": "candidates.function_label",
           "also": [
-            "content/k2.js:33 K2_FUNCTIONS (The app reads this code copy until its B26 batch switches the screen.)",
+            "content/k2.js:33 K2_FUNCTIONS[].label (The app reads this code copy until its B26 batch switches the screen.)",
             "engine/almanac/index.js:37 FN_OF_FAMILY (what the Almanac reads)"
           ]
         },

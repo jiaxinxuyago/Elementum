@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.archetypeSource.STEM_CARD_DATA.elementIntro, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:361bf7396489bd2f2c7cf7cec8d170ff72f4fc494fdca5730dc06328f4b0077a",
-  "seal_parts": "b5eed8ebdc78feed898ca629baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc1c1e2c44463a2c3a23042d06e8248ad1ab20731680524da61b5df785112f7521a7dd4851d2ca98509e8961ced5a3cbd74232d87d7a3c203d6991490fe2ba3e223d5af0b64802fdee67f9d43ee0c7aa2276d7497a0d1aa03f12ec5c5aa5e6ce52655117dc8b4388f5c48518bab48638ee8b5b8b65b7f79a9aebbf71b128993eb0b6f70c7bc1d1bd9cf590c329710adc168a05084a9b31bb3daf5765ad8e025929ecc523ed5a6d15563fadf1a4b8512ce03c7d6a27b03d93cf39cf7bcc1a5addca7dfe18636673631833fa8a95006abcbda7cbba17",
+  "seal": "sha256:4668967a1730a8a3ca15f48e09fc94dee283c111220d5e6bb743d113691bf8ec",
+  "seal_parts": "b5eed8ebdc78feed898ca629baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc1c1e2c44463a2c3a23042d06e8248ad1ab20731680524da61b5df785112f7521a7dd4851d2ca98509e8961ced5a3cbd74232d87d7a3c203d6991490fe2ba3e223d5af0b64802fdee67f9d43ee0c7aa2276d7497a0d1aa03f12ec5c5aa5e6ce52655117dc8f163d3ac48518bab48638ee8b5b8b65b7f79a9aebbf71b128993eb0b6f70c7bc1d1bd9cf590c329710adc168a05084a9b31bb3daf5765ad8e025929ecc523ed5a6d15563fadf1a4b8512ce03c7d6a27b03d93cf39cf7bcc1a5addca7dfe18636673631833fa8a95006abcbda7cbba17",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -52,7 +52,7 @@
       "path": "STEM/*.json",
       "key": "candidates.element_intro",
       "also": [
-        "content/archetypeSource.js:37 STEM_CARD_DATA (each stem's identity.elementIntro, sent to the Mentor by components/dashboard/consultantPayload.js:148. The station's older copy in __ore.elementIntro stays. The app reads this code copy until its B26 batch switches the screen.)"
+        "content/archetypeSource.js:37 STEM_CARD_DATA[].identity.elementIntro (sent to the Mentor by components/dashboard/consultantPayload.js:148. The station's older copy in __ore.elementIntro stays. The app reads this code copy until its B26 batch switches the screen.)"
       ]
     }
   },
