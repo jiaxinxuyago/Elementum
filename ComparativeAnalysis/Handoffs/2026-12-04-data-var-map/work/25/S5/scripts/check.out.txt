@@ -1,0 +1,181 @@
+
+> elementum-app@0.0.0 check
+> eslint . && node tools/sync-md-to-station.mjs --check && node tools/qa-engine-regression.mjs && node tools/qa-pillar-crosscheck.mjs && node tools/qa-depth-golden.mjs && node tools/qa-almanac-golden.mjs && node tools/build-solar-terms.mjs --check && node tools/qa-archetype-schema.mjs && node tools/qa-flow-calendar.mjs && node tools/qa-birth-instant.mjs && node tools/qa-stripe-webhook.mjs && node tools/qa-llm-worker.mjs && node tools/qa-push-worker.mjs && node tools/qa-heluo.mjs && node tools/build-lunar-new-year.mjs --check && node tools/qa-selection-fixtures.mjs && node tools/qa-measures-spread.mjs && node tools/qa-domains-coverage.mjs && node tools/qa-domains-gate.mjs --au && node tools/qa-seat-gate.mjs && node tools/qa-blend-clashes.mjs && node tools/build-dm-pools.mjs --check && node tools/build-domains-content.mjs --check && node tools/build-depth-content.mjs --check && node tools/build-chapters-content.mjs --check && node tools/build-stars-content.mjs --check && node tools/build-almanac-content.mjs --check && node tools/build-year-content.mjs --check && node tools/build-reading-content.mjs --check && node tools/qa-year-coverage.mjs && node tools/export-reading-templates.mjs --check && node tools/build-data-var-map.mjs --check && node tools/qa-data-var-map.mjs && node tools/qa-schema-static.mjs
+
+
+/tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/wtS5/Elementum_App/src/components/dashboard/AIConsultantScreen.jsx
+  52:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/wtS5/Elementum_App/src/components/dashboard/UpgradeModal.jsx
+  31:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  42:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/wtS5/Elementum_App/src/components/dashboard/tabs/CompatCircle.jsx
+  27:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  40:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/wtS5/Elementum_App/src/components/journey/EnergyJourney.jsx
+  145:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  241:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/wtS5/Elementum_App/src/components/journey/FnMark.jsx
+  32:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/wtS5/Elementum_App/src/components/journey/JourneyStage.jsx
+  110:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/wtS5/Elementum_App/src/components/journey/MergedViews.jsx
+   55:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  233:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/wtS5/Elementum_App/src/components/journey/V5Reader.jsx
+   12:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+   14:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  169:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/wtS5/Elementum_App/src/components/journey/V5Views.jsx
+   32:49  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  235:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/wtS5/Elementum_App/src/components/journey/WheelMotion.jsx
+   36:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+   46:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  153:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/wtS5/Elementum_App/src/components/journey/inkArt.jsx
+  28:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  29:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  31:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  32:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  46:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  72:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  74:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  80:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/wtS5/Elementum_App/src/components/onboarding/OnboardingShell.jsx
+  24:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  26:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/wtS5/Elementum_App/src/components/shared/InkMarks.jsx
+  26:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  46:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/wtS5/Elementum_App/src/components/shared/StemSeal.jsx
+  19:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/wtS5/Elementum_App/src/components/shared/icons/Icon.jsx
+  79:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  99:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/wtS5/Elementum_App/src/icons/obsolete/readingIconsV1.jsx
+  36:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/wtS5/Elementum_App/src/store/authContext.jsx
+  71:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/wtS5/Elementum_App/src/store/chartContext.jsx
+  306:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  320:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  343:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  353:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  357:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  396:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  412:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  434:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/wtS5/Elementum_App/src/styles/tokens.jsx
+   27:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+   28:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+   29:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+   30:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+   31:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+   32:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+   34:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+   35:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+   36:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+   37:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+   38:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+   39:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+   41:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+   42:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+   43:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+   44:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+   45:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+   46:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+   49:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+   50:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+   51:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+   52:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+   55:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+   55:51  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+   56:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+   56:51  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+   57:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+   57:51  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+   58:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+   58:51  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+   59:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+   59:51  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+   60:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+   61:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+   64:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+   65:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+   66:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+   67:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+   70:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+   71:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+   72:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+   73:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+   74:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+   77:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+   80:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  334:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/wtS5/Elementum_App/tools/build-dm-pools.mjs
+  27:63  warning  Unused eslint-disable directive (no problems were reported from 'no-unused-vars')
+
+✖ 91 problems (0 errors, 91 warnings)
+  0 errors and 1 warning potentially fixable with the `--fix` option.
+
+The md twins agree with the station: 261 twins, 7819 editable words, the sync base is current, every generated file is as a tool wrote it, and every copy in code of a word written from an md twin that can be read at its place holds it.
+✓ engine output matches golden (6 cases, blessed 2026-10-22T02:25:58.595Z)
+✓ REFERENCE 庚 (strong)
+   independent: 乙亥 庚辰 庚寅 乙酉 · gods 正财/比肩/正财 · 六合(寅亥) 六合(辰酉)
+✓ 丁 yin-fire winter female
+   independent: 戊辰 甲子 丁未 甲辰 · gods 伤官/正印/正印
+✓ 乙 weak-wood autumn
+   independent: 庚午 乙酉 乙酉 己卯 · gods 正官/比肩/偏财 · 冲(卯酉)
+✓ 庚-anchor late-子 rollover
+   independent: 乙亥 庚辰 辛卯 戊子 · gods 偏财/劫财/正印
+✓ 庚 pre-立春 year boundary
+   independent: 丙子 辛丑 庚午 壬午 · gods 七杀/劫财/食神 · 六合(子丑) 冲(子午)
+✓ 庚 Ürümqi solar-time
+   independent: 乙亥 庚辰 庚寅 甲申 · gods 正财/比肩/偏财 · 六合(寅亥) 冲(寅申)
+
+✓ engine agrees with the independent derivation on all cases
+PASS: the in-depth layer matches the round-8 golden values, the S1 structure cases and the R1 state rules.
+almanac golden: all match
+build-solar-terms: 60 published instants, 53 on the minute, 7 one minute off, 0 further
+warning  identity.manifesto violates:words>14 (甲己壬)
+warning  identity.elementIntro.punch violates:words>12 (甲丙丁戊己辛壬)
+warning  identity.elementIntro.expand violates:words>20 (甲乙丁戊己辛癸)
+warning  chips violates:1 item(s) >3w (癸)
+qa-archetype-schema: 10 cards, 20 declared fields, 0 failures, 4 warnings
+UTC: 10265 readings, 0 differences
+Asia/Shanghai: 10265 readings, 0 differences
+Asia/Kolkata: 10265 readings, 0 differences
+Europe/London: 10265 readings, 0 differences
+America/New_York: 10265 readings, 0 differences
+America/Los_Angeles: 10265 readings, 0 differences
+Australia/Sydney: 10265 readings, 0 differences
+Pacific/Auckland: 10265 readings, 0 differences
+
+Flow calendar clean: the chart's current flow agrees with periodOf in 8 zones.
+✓ Beijing 1995-04-29 23:00 (solar 22:46, the same day): 庚寅 丁亥
+✓ Beijing 1995-04-30 00:00 (solar 23:46 on the 29th, 晚子时): 辛卯 戊子
+✓ Beijing 1995-04-30 01:00 (solar 00:46): 辛卯 戊子
+✓ Ürümqi 1995-04-30 00:00 Beijing time (solar 21:50 on the 29th): 庚寅 丁亥
+✓ Tokyo 1995-04-29 23:00 (solar 23:19, 晚子时): 辛卯 戊子
+✓ New York 1990-07-15 12:00 summer time (solar 11:04): 辛巳 甲午
+✓ Shanghai 1988-07-01 00:30 summer time (solar 23:36 on 30 June): 丁巳 庚子
+✓ The golden chart, 120°E, 1995-04-29 18:00: 庚寅 乙酉

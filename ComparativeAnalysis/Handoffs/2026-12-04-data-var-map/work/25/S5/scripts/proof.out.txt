@@ -1,0 +1,47 @@
+base origin/main = 3937b929. App source files that differ from it (but the content file and the dev map): 0
+ok  code.journeyData.words_sheet · one · core · - = "The energy you were cast with — your day master, the fixed center every other energy is read against. It doesn’t change; it’s the you the whole chart orbits." · components/journey/journeyData.js:260 · 3 of 3 renders equal
+ok  code.journeyData.words_sheet · one · cond · - = "{defline} So {remedy} it: {tail}" · components/journey/journeyData.js:270 · 2 of 2 renders equal
+ok  code.journeyData.words_sheet · one · cond_balanced · - = "{defline} Nothing to force; {verdict}" · components/journey/journeyData.js:273 · 1 of 1 renders equal
+ok  code.journeyData.words_sheet · one · cat · - = "The energy your chart runs short on. Feed it and the whole system moves easier — these are the energies to grow." · components/journey/journeyData.js:263 · 3 of 3 renders equal
+ok  code.journeyData.words_sheet · one · fric · - = "The energy already carrying weight. Add more and it jams the works — these are the energies to release." · components/journey/journeyData.js:264 · 3 of 3 renders equal
+ok  code.journeyData.words_sheet · one · seat · - = "Your chart has seven seats, a stem and a branch at each of four gates (the day stem is you). One of ten characters sits in each seat, and the seat says where in your life that character works." · components/journey/JourneyStage.jsx:149 · 1 of 1 renders equal
+ok  code.journeyData.words_sheet · one · gate · - = "Each of your four gates is a stretch of your life: the Year Gate to fifteen, the Month Gate from sixteen to thirty-four, the Day Gate from thirty-five to forty-seven, the Hour Gate from forty-eight on." · components/journey/JourneyStage.jsx:150 · 1 of 1 renders equal
+ok  code.journeyData.words_sheet · one · decade · - = "Every ten years a new character runs underneath your life, set by your birth month. Some decades help your chart and some weigh on it, and each one colours the chapter it falls in." · components/journey/JourneyStage.jsx:151 · 1 of 1 renders equal
+ok  code.journeyData.words_sheet · one · star · - = "The symbolic stars are an older, lighter layer of the reading. Each one colours the gate it sits in, and some arrive with a decade or a year." · components/journey/JourneyStage.jsx:152 · 1 of 1 renders equal
+ok  code.RunSequence.body_mind_line · one · - · - = "For you, Body is {body} and Mind is {mind}." · components/journey/RunSequence.jsx:246 · 1 of 1 renders equal
+ok  code.journeyData.mechTitle · one · core · - = "The energy that is you" · components/journey/journeyData.js:658 · 1 of 1 renders equal
+ok  code.journeyData.mechTitle · one · other · - = "Why {element} is your {function}" · components/journey/journeyData.js:658 · 1 of 1 renders equal
+ok  code.V5Views.AcrossChart · one · decade_one · - = "Your decade from {age} carries {element}." · components/journey/V5Views.jsx:268 · 1 of 1 renders equal
+ok  code.V5Views.AcrossChart · one · decade_many · - = "Your decades from {ages} carry {element}." · components/journey/V5Views.jsx:268 · 2 of 2 renders equal
+ok  code.V5Views.AcrossChart · one · decade_one_aged · - = "Your ten years from age {age} carry {element}." · components/journey/V5Views.jsx:267 · 1 of 1 renders equal
+ok  code.V5Views.AcrossChart · one · decade_many_aged · - = "Your decades from ages {ages} carry {element}." · components/journey/V5Views.jsx:267 · 2 of 2 renders equal
+ok  code.V5Views.AcrossChart · one · returns_one · - = "{periods} carries {element}. Open your Almanac." · components/journey/V5Views.jsx:274 · 4 of 4 renders equal
+ok  code.V5Views.AcrossChart · one · returns_many · - = "{periods} carry {element}. Open your Almanac." · components/journey/V5Views.jsx:274 · 2 of 2 renders equal
+ok  code.V5Views.AcrossChart · one · period_day · - = "Today" · components/journey/V5Views.jsx:255 · 1 of 1 renders equal
+ok  code.V5Views.AcrossChart · one · period_month · - = "This month" · components/journey/V5Views.jsx:255 · 1 of 1 renders equal
+ok  code.V5Views.AcrossChart · one · period_year · - = "This year" · components/journey/V5Views.jsx:255 · 1 of 1 renders equal
+ok  code.JourneyStage.v5Next · one · - · - = "You are in your {chapter}" · components/journey/JourneyStage.jsx:599 · 1 of 1 renders equal
+ok  code.ChartResonanceScreen.ROUNDS · one · 1.question · - = "When does your energy naturally rise?" · components/dashboard/ChartResonanceScreen.jsx:38 · 1 of 1 renders equal
+ok  code.ChartResonanceScreen.ROUNDS · one · 1.answers.1 · - = "Before the world wakes, in stillness" · components/dashboard/ChartResonanceScreen.jsx:39 · 1 of 1 renders equal
+ok  code.ChartResonanceScreen.ROUNDS · one · 1.answers.2 · - = "As the day begins, fresh and climbing" · components/dashboard/ChartResonanceScreen.jsx:40 · 1 of 1 renders equal
+ok  code.ChartResonanceScreen.ROUNDS · one · 1.answers.3 · - = "At the height of day, full and bright" · components/dashboard/ChartResonanceScreen.jsx:41 · 1 of 1 renders equal
+ok  code.ChartResonanceScreen.ROUNDS · one · 1.answers.4 · - = "As things wind down, in the quiet after" · components/dashboard/ChartResonanceScreen.jsx:42 · 1 of 1 renders equal
+ok  code.ChartResonanceScreen.ROUNDS · one · 2.question · - = "How do you meet a new situation?" · components/dashboard/ChartResonanceScreen.jsx:44 · 1 of 1 renders equal
+ok  code.ChartResonanceScreen.ROUNDS · one · 2.answers.1 · - = "I watch and read it first" · components/dashboard/ChartResonanceScreen.jsx:45 · 1 of 1 renders equal
+ok  code.ChartResonanceScreen.ROUNDS · one · 2.answers.2 · - = "I move in boldly" · components/dashboard/ChartResonanceScreen.jsx:46 · 1 of 1 renders equal
+ok  code.ChartResonanceScreen.ROUNDS · one · 2.answers.3 · - = "I find the gentle way in" · components/dashboard/ChartResonanceScreen.jsx:47 · 1 of 1 renders equal
+ok  code.ChartResonanceScreen.ROUNDS · one · 2.answers.4 · - = "I look for the clever angle" · components/dashboard/ChartResonanceScreen.jsx:48 · 1 of 1 renders equal
+ok  code.ChartResonanceScreen.ROUNDS · one · 3.question · - = "What do people most rely on you for?" · components/dashboard/ChartResonanceScreen.jsx:50 · 1 of 1 renders equal
+ok  code.ChartResonanceScreen.ROUNDS · one · 3.answers.1 · - = "Steadiness" · components/dashboard/ChartResonanceScreen.jsx:51 · 1 of 1 renders equal
+ok  code.ChartResonanceScreen.ROUNDS · one · 3.answers.2 · - = "Vision" · components/dashboard/ChartResonanceScreen.jsx:52 · 1 of 1 renders equal
+ok  code.ChartResonanceScreen.ROUNDS · one · 3.answers.3 · - = "Warmth" · components/dashboard/ChartResonanceScreen.jsx:53 · 1 of 1 renders equal
+ok  code.ChartResonanceScreen.ROUNDS · one · 3.answers.4 · - = "Precision" · components/dashboard/ChartResonanceScreen.jsx:54 · 1 of 1 renders equal
+ok  code.ChartResonanceScreen.confNote · one · high · - = "A clear resonance. Your hour reads with confidence." · components/dashboard/ChartResonanceScreen.jsx:137 · 1 of 1 renders equal
+ok  code.ChartResonanceScreen.confNote · one · moderate · - = "A strong resonance, with a close second. Your hour stem will carry a ~ until confirmed." · components/dashboard/ChartResonanceScreen.jsx:138 · 1 of 1 renders equal
+ok  code.ChartResonanceScreen.confNote · one · approximate · - = "Two periods resonate nearly equally. We’ll use the closest, marked ~ as approximate." · components/dashboard/ChartResonanceScreen.jsx:139 · 1 of 1 renders equal
+ok  code.ChartResonanceScreen.result_templates · one · runner · - = "also resonant · {branch} {hour}" · components/dashboard/ChartResonanceScreen.jsx:161 · 2 of 2 renders equal
+ok  code.ChartResonanceScreen.result_templates · one · add · - = "Add this hour to my chart {mark} →" · components/dashboard/ChartResonanceScreen.jsx:165 · 3 of 3 renders equal
+
+units: 42 in the spec (8 variables), 42 read back with unit() equal to the code words, 58 renders by the code's own expression equal to fill(unit)
+content file: base 7880 units of 226 variables, now 7922 of 234. Base units changed 0, removed 0. Added 42, of them not in the spec 0, spec units not added 0. Variables whose bag of words differs from the base's: 0. out_of_reach equal: true
+differences: 0
