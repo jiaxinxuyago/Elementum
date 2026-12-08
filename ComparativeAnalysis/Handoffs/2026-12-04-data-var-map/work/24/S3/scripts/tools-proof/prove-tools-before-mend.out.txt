@@ -1,0 +1,10 @@
+== build-stars-content.mjs --adopt (a handoff of the station's own 287 units)
+station: wrote 287 units to TEMPLATED/tpl_stars.json (0 earlier texts into __ore)
+wrote src/content/depthStars.js (287 units)
+  tpl_stars.json: KEYS NOT OWNED DIFFER
+2,11c2
+<   "candidates_not_owned": {
+<     "star_where": {
+<       "gate": "{gate} · {chapter}",
+<       "gate_now": "{gate} · {chapter} · now",
+  top-level fields that changed: ['$provenance', 'candidates', 'sources'] | units equal: True | __ore equal: True | provenance rows added: 1 | sources[1] now: ../../../../../tmp.KhmHLRPrDJ/stars/BRIEF.md
