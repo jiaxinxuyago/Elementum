@@ -19,19 +19,23 @@
     "missing": 0,
     "status": "live",
     "source": {
-      "kind": "code",
-      "path": "components/dashboard/almanac/AlmanacViews.jsx",
-      "key": "CODEX_NOTE"
+      "kind": "station",
+      "path": "00_NAMED/CODEX_ENTRY/codex.json",
+      "key": "candidates.almanac_note",
+      "also": [
+        "components/dashboard/almanac/AlmanacViews.jsx:331 CODEX_NOTE (The app reads this code copy until its B26 batch switches the screen.)",
+        "components/dashboard/almanac/AlmanacViews.jsx:572 (Decades and years, typed in the Codex door of a reading)",
+        "components/dashboard/almanac/AlmanacYearB2.jsx:146 (Decades and years, typed in the Codex door of the year)",
+        "components/dashboard/tabs/CompatB1.jsx:342 (Clashes and combinations, typed in the Codex door of the pair page)"
+      ]
     },
     "flags": [
-      "SPECIAL_FAMILY",
-      "NOT_IN_STATION"
+      "SPECIAL_FAMILY"
     ],
     "flag_note": {
-      "SPECIAL_FAMILY": "CODEX_ENTRY: A fixed list of entries that can grow, not a class of archetypes.",
-      "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
+      "SPECIAL_FAMILY": "CODEX_ENTRY: A fixed list of entries that can grow, not a class of archetypes."
     },
-    "notes": "Units 4, not 8: four of the eight Codex entries are named here. Three can show on a day, two on a month. The condition page and the pair page print a fixed topic in a literal. To write: 4 of 8. Left out: four entries no Almanac page names. Four are named here.",
+    "notes": "Units 4, not 8: four of the eight Codex entries are named here. Three can show on a day, two on a month. The condition page and the pair page print a fixed topic in a literal. To write: 4 of 8. Left out: four entries no Almanac page names. Four are named here. B26 S6 (8 December 2026): the words moved into the station file beside the card of CODEX_ENTRY (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/dashboard/almanac/AlmanacViews.jsx, CODEX_NOTE.",
     "pages": [
       "almanac.day.sits.behind",
       "almanac.month.sits.behind"

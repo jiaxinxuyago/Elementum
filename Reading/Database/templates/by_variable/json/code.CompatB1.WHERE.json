@@ -16,19 +16,21 @@
     "missing": 0,
     "status": "live",
     "source": {
-      "kind": "code",
-      "path": "components/dashboard/tabs/CompatB1.jsx",
-      "key": "WHERE"
+      "kind": "station",
+      "path": "00_NAMED/THREAD_STAND/thread_stands.json",
+      "key": "candidates.where",
+      "also": [
+        "components/dashboard/tabs/CompatB1.jsx:71 WHERE (The app reads this code copy until its B26 batch switches the screen.)",
+        "components/dashboard/tabs/CompatB1.jsx:72 stand (WHERE[b.level], and Even for a level it does not hold)"
+      ]
     },
     "flags": [
-      "SPECIAL_FAMILY",
-      "NOT_IN_STATION"
+      "SPECIAL_FAMILY"
     ],
     "flag_note": {
-      "SPECIAL_FAMILY": "THREAD_STAND: A computed outcome: where a thread measure stands.",
-      "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
+      "SPECIAL_FAMILY": "THREAD_STAND: A computed outcome: where a thread measure stands."
     },
-    "notes": "",
+    "notes": "B26 S6 (8 December 2026): the words moved into the station file beside the card of THREAD_STAND (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/dashboard/tabs/CompatB1.jsx, WHERE.",
     "pages": [
       "compat.meas.measure"
     ],

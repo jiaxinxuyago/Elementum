@@ -19,10 +19,10 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Written | 7 |
 | Missing | 0 |
 | Status | live |
-| Lives today | engine: `src/engine/dayMetrics.js`, `dayMetrics · bars[].label and ends` |
+| Lives today | station: `00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json`, key `labels`. Also in: engine/dayMetrics.js:152 bars (the label of each measure, and the ends of mind at line 157. The app reads this code copy until its B26 batch switches the screen.) |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NEW_AXIS`: DAY_MEASURE: No folder in the station and no name in REA_01. To write: 1 of its 5 variables wait for content a ruling asks for (CBR-1 A).<br>`SPECIAL_FAMILY`: DAY_MEASURE: A measure of a day against the chart, not a standing class of the chart.<br>`NOT_IN_STATION`: A reader sees this text and it lives in code, with no station file. |
-| Notes | Units as counted: 5 names and the 2 ends of the one thread. Owner ruling AD4 named the five. |
+| Flags | `NEW_AXIS`: DAY_MEASURE: No folder in the station and no name in REA_01. To write: 1 of its 5 variables wait for content a ruling asks for (CBR-1 A).<br>`SPECIAL_FAMILY`: DAY_MEASURE: A measure of a day against the chart, not a standing class of the chart. |
+| Notes | Units as counted: 5 names and the 2 ends of the one thread. Owner ruling AD4 named the five. B26 S6 (8 December 2026): the words moved into the station file beside the card of DAY_MEASURE (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: engine: engine/dayMetrics.js, dayMetrics · bars[].label and ends. |
 
 ## Fields that draw it
 

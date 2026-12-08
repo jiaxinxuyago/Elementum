@@ -19,9 +19,10 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Written | 12 |
 | Missing | 0 |
 | Status | live |
-| Lives today | code: `src/engine/dayMetrics.js`, STAGE_EN |
+| Lives today | station: `00_NAMED/LIFE_STAGE/life_stages.json`, key `name_en`. Also in: engine/dayMetrics.js:60 STAGE_EN (The app reads this code copy until its B26 batch switches the screen.) |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NOT_IN_STATION`: A reader sees this text and it lives in code, with no station file. |
+| Flags | none |
+| Notes | B26 S6 (8 December 2026): the words moved into the station file beside the card of LIFE_STAGE (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: engine/dayMetrics.js, STAGE_EN. |
 
 ## Fields that draw it
 

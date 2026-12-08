@@ -19,10 +19,10 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Written | 40 |
 | Missing | 0 |
 | Status | live |
-| Lives today | code: `src/components/dashboard/CodexScreen.jsx`, ENTRIES |
+| Lives today | station: `00_NAMED/CODEX_ENTRY/codex.json`, key `entries`. Also in: components/dashboard/CodexScreen.jsx:29 ENTRIES (title, hanzi, def and body of each entry. The app reads this code copy until its B26 batch switches the screen.) |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `SPECIAL_FAMILY`: CODEX_ENTRY: A fixed list of entries that can grow, not a class of archetypes.<br>`NOT_IN_STATION`: A reader sees this text and it lives in code, with no station file. |
-| Notes | Eight teaching entries, each with a title, a Chinese sign and a body. Fixed text: the Five Elements entry lists the five elements. Five parts an entry: title, sign, definition and two paragraphs (components/dashboard/CodexScreen.jsx:29 to 127). The line In your chart is the variable code.CodexScreen.ref. |
+| Flags | `SPECIAL_FAMILY`: CODEX_ENTRY: A fixed list of entries that can grow, not a class of archetypes. |
+| Notes | Eight teaching entries, each with a title, a Chinese sign and a body. Fixed text: the Five Elements entry lists the five elements. Five parts an entry: title, sign, definition and two paragraphs (components/dashboard/CodexScreen.jsx:29 to 127). The line In your chart is the variable code.CodexScreen.ref. B26 S6 (8 December 2026): the words moved into the station file beside the card of CODEX_ENTRY (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/dashboard/CodexScreen.jsx, ENTRIES. |
 
 ## Fields that draw it
 

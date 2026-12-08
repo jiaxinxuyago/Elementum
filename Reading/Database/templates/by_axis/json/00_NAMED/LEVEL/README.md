@@ -27,7 +27,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 | Variable | Name | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Lives today | Pages that draw it |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| [`code.MetricBars.stand_words`](../../../../by_variable/md/code.MetricBars.stand_words.md) | The stand of a measure in words (N of 5, Leans X, Between the two) | text.template | LEVEL × 5 | 1 | 1 | 5 | 5 | 0 | live | code: `src/components/journey/MetricBars.jsx`, the stand line. Also in: components/dashboard/almanac/AlmanacDayB1.jsx:194 (stand). components/dashboard/tabs/CompatB1.jsx:72 (stand, with WHERE for a thread) | reading.energy.fn.measures, almanac.day.cond.measures, compat.meas.measure |
+| [`code.MetricBars.stand_words`](../../../../by_variable/md/code.MetricBars.stand_words.md) | The stand of a measure in words (N of 5, Leans X, Between the two) | text.template | LEVEL × 5 | 2 | 1 | 10 | 10 | 0 | live | station: `00_NAMED/LEVEL/levels.json`, key `stand`. Also in: components/journey/MetricBars.jsx:67 (trait and style. The app reads this code copy until its B26 batch switches the screen.). components/dashboard/almanac/AlmanacDayB1.jsx:194 stand (trait and style). components/dashboard/tabs/CompatB1.jsx:72 stand (trait. A thread is said with WHERE) | reading.energy.fn.measures, almanac.day.cond.measures, compat.meas.measure |
 
 ## New since the Beta 1 design (1)
 
@@ -45,7 +45,7 @@ One file for each variable whose axis has its folder here. A template holds a sl
 
 | Template | Variable | Axis | Slots | Pointed at | Worked out | To write | Unreachable |
 |---|---|---|---|---|---|---|---|
-| [`code.MetricBars.stand_words.template.json`](code.MetricBars.stand_words.template.json) | [`code.MetricBars.stand_words`](../../../../by_variable/md/code.MetricBars.stand_words.md) | `LEVEL` | 5 | 5 | 0 | 0 | 0 |
+| [`code.MetricBars.stand_words.template.json`](code.MetricBars.stand_words.template.json) | [`code.MetricBars.stand_words`](../../../../by_variable/md/code.MetricBars.stand_words.md) | `LEVEL` | 10 | 10 | 0 | 0 | 0 |
 
 ## Where this card goes next
 

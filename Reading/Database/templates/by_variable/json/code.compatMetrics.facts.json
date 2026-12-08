@@ -8,32 +8,39 @@
     "axis": "PAIR_MEASURE",
     "count": 7,
     "shown_as": "PAIR_MEASURE × 7",
-    "forms": 1,
-    "form_axis": null,
+    "forms": 8,
+    "form_axis": "PART",
     "alternates": 1,
-    "units": 53,
-    "units_reason": "53 sentences counted by the audit of 2026-12-03 over 1,797 pairs. Not recounted: COUNT_UNPROVEN.",
-    "written": 53,
+    "units": 35,
+    "units_reason": "35 frames of 56 cells: the station holds the sentence frames with their fill-ins, not the 53 sentences the audit of 2026-12-03 counted over 1,797 pairs. Chemistry 5, Comfort 5, Trust 4, Growth 5, Lasting 8, Who gives 3, Who leads 5.",
+    "written": 35,
     "missing": 0,
     "status": "live",
     "source": {
-      "kind": "code",
-      "path": "engine/compatMetrics.js",
-      "key": "compatMetrics · bars[].facts"
+      "kind": "station",
+      "path": "00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json",
+      "key": "candidates.facts",
+      "also": [
+        "engine/compatMetrics.js:65 SEAT (Year, Month and Day in tie_year, tie_month and tie_day. The app reads this code copy until its B26 batch switches the screen.)",
+        "engine/compatMetrics.js:80 tieFact (tie_year, tie_month, tie_day)",
+        "engine/compatMetrics.js:112 easeFacts (comfort)",
+        "engine/compatMetrics.js:117 teamFacts (growth)",
+        "engine/compatMetrics.js:123 sparkFacts (chemistry)",
+        "engine/compatMetrics.js:127 closeFacts (trust)",
+        "engine/compatMetrics.js:136 stayFacts (lasting)",
+        "engine/compatMetrics.js:162 facts (gives)",
+        "engine/compatMetrics.js:152 leadFacts (leads)"
+      ]
     },
     "flags": [
       "NEW_AXIS",
-      "SPECIAL_FAMILY",
-      "COUNT_UNPROVEN",
-      "NOT_IN_STATION"
+      "SPECIAL_FAMILY"
     ],
     "flag_note": {
       "NEW_AXIS": "PAIR_MEASURE: No folder in the station and no name in REA_01. To write: 1 of its 5 variables wait for content a ruling asks for (CBR-1 A).",
-      "SPECIAL_FAMILY": "PAIR_MEASURE: Its home is two charts at once.",
-      "COUNT_UNPROVEN": "The 53 sentences are the audit's count, not recounted.",
-      "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
+      "SPECIAL_FAMILY": "PAIR_MEASURE: Its home is two charts at once."
     },
-    "notes": "Units 53: the audit of 2026-12-03 counted 53 distinct sentences over 1,797 pairs. Not recounted here.",
+    "notes": "Units 53: the audit of 2026-12-03 counted 53 distinct sentences over 1,797 pairs. Not recounted here. B26 S6 (8 December 2026): the words moved into the station file beside the card of PAIR_MEASURE (owner Q34), read from the code by script, never retyped. Forms 8 (PART), units 35, see units_reason. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: engine/compatMetrics.js, compatMetrics · bars[].facts.",
     "pages": [
       "compat.meas.behind",
       "compat.meas.measure"

@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.compatMetrics.labels, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:54a8ce868eeb6e3069d04ea99e3b96c9fa31967ec9de6d2ff6edeb0ae25e2d0c",
-  "seal_parts": "3750431edc78feed606f036ebaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cce13713e554e7fef30957973fe8248ad14fc19c9f9362cee84a82ccb282a17ee0766e5d74d2ca98509e8961ced5a3cbd74232d87d7a3c203d6991490fe273e288f7e669bfaef569a267f9d43ee0c7aa22cce43ae15bafa3db78e256079a5ab4e1c6828c11c48518ba0d831b7b34ddd552740105ecb7f79a9aebbf71b11d68d11fb6f70c7b62882c8fff29b17025e8bafaa313972e9ce9baac6ef4bc06128992438e9c275267fb099d9327318453e6ff2811e20f79a7c5c8d794b68384",
+  "seal": "sha256:63b3e181548fa0a68ec0f2ec1f330f41ad7fe49d94856bcf1b2ab55a40b7886e",
+  "seal_parts": "3750431edc78feed606f036ebaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cce13713e554e7fef30957973fe8248ad14fc19c9f9362cee84a82ccb282a17ee0766e5d74d2ca98509e8961ced5a3cbd74232d87d7a3c203d6991490fe273e288bcaf70373a3bbbd667f9d43ee0c7aa22173b612a96bad81312ec5c5ab5f6a05a383cf17d2cd3f491c48518ba0d831b7bce6f535a0900ff45b7f79a9aebbf71b11d68d11fb6f70c7b58fef809fbff475054af4d940eddeaba1778b9f2eb783f8fd0e327a3bc58632b49baadcb95187d81bf50d8d1f8c6b4c1d6c53d6528f2c433207586a50dceabad",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -39,18 +39,21 @@
   },
   "numbers_of_the_map": {
     "cells": 14,
-    "units": 9,
-    "written": 9,
+    "units": 11,
+    "written": 11,
     "to_write": 0,
     "written_and_out_of_reach": 0,
-    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04. Why units are not the plain product: 9 of 14: seven names and the two ends of a thread. 5 cells hold no line by design. The map names them."
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04. Why units are not the plain product: 11 of 14: seven names, and the two ends of each of the two threads (Who gives and Who leads each hold You and Them, as the engine gives each bar its own ends). 5 cells hold no line by design. The map names them."
   },
   "content_lives_today": {
-    "words": "The engine: Elementum_App/src/engine/compatMetrics.js, compatMetrics · bars[].label and ends.",
+    "words": "The station file Reading/Database/templates/by_axis/json/00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json, key candidates.labels.",
     "source": {
-      "kind": "engine",
-      "path": "engine/compatMetrics.js",
-      "key": "compatMetrics · bars[].label and ends"
+      "kind": "station",
+      "path": "00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json",
+      "key": "candidates.labels",
+      "also": [
+        "engine/compatMetrics.js:156 bars (the label of each measure, and the ends of gives and leads at lines 162 and 163. The app reads this code copy until its B26 batch switches the screen.)"
+      ]
     }
   },
   "slot_states": {
@@ -58,27 +61,29 @@
     "unreachable": "No line is due here: the cell cannot occur, or no reader reaches it. \"cells\" says how many cells one row stands for."
   },
   "slot_count": {
-    "slots": 14,
-    "pointer": 9,
+    "slots": 16,
+    "pointer": 11,
     "computed": 0,
     "to_write": 0,
     "unreachable": 5
   },
   "slots_listed": "by member",
   "slots": [
-    {"slot":"chemistry · part 1","member":"chemistry","state":"pointer","at":{"kind":"engine","file":"Elementum_App/src/engine/compatMetrics.js","key":"compatMetrics · bars[].label and ends","entry":"chemistry"}},
-    {"slot":"chemistry · part 2","member":"chemistry","state":"unreachable","cells":1,"why":"No line by design: Elementum_App/src/engine/compatMetrics.js, compatMetrics · bars[].label and ends holds no line for this cell."},
-    {"slot":"comfort · part 1","member":"comfort","state":"pointer","at":{"kind":"engine","file":"Elementum_App/src/engine/compatMetrics.js","key":"compatMetrics · bars[].label and ends","entry":"comfort"}},
-    {"slot":"comfort · part 2","member":"comfort","state":"unreachable","cells":1,"why":"No line by design: Elementum_App/src/engine/compatMetrics.js, compatMetrics · bars[].label and ends holds no line for this cell."},
-    {"slot":"trust · part 1","member":"trust","state":"pointer","at":{"kind":"engine","file":"Elementum_App/src/engine/compatMetrics.js","key":"compatMetrics · bars[].label and ends","entry":"trust"}},
-    {"slot":"trust · part 2","member":"trust","state":"unreachable","cells":1,"why":"No line by design: Elementum_App/src/engine/compatMetrics.js, compatMetrics · bars[].label and ends holds no line for this cell."},
-    {"slot":"growth · part 1","member":"growth","state":"pointer","at":{"kind":"engine","file":"Elementum_App/src/engine/compatMetrics.js","key":"compatMetrics · bars[].label and ends","entry":"growth"}},
-    {"slot":"growth · part 2","member":"growth","state":"unreachable","cells":1,"why":"No line by design: Elementum_App/src/engine/compatMetrics.js, compatMetrics · bars[].label and ends holds no line for this cell."},
-    {"slot":"lasting · part 1","member":"lasting","state":"pointer","at":{"kind":"engine","file":"Elementum_App/src/engine/compatMetrics.js","key":"compatMetrics · bars[].label and ends","entry":"lasting"}},
-    {"slot":"lasting · part 2","member":"lasting","state":"unreachable","cells":1,"why":"No line by design: Elementum_App/src/engine/compatMetrics.js, compatMetrics · bars[].label and ends holds no line for this cell."},
-    {"slot":"gives · part 1","member":"gives","state":"pointer","at":{"kind":"engine","file":"Elementum_App/src/engine/compatMetrics.js","key":"compatMetrics · bars[].label and ends","entry":"gives"}},
-    {"slot":"gives · part 2","member":"gives","state":"pointer","at":{"kind":"engine","file":"Elementum_App/src/engine/compatMetrics.js","key":"compatMetrics · bars[].label and ends","entry":"gives"}},
-    {"slot":"leads · part 1","member":"leads","state":"pointer","at":{"kind":"engine","file":"Elementum_App/src/engine/compatMetrics.js","key":"compatMetrics · bars[].label and ends","entry":"leads"}},
-    {"slot":"leads · part 2","member":"leads","state":"pointer","at":{"kind":"engine","file":"Elementum_App/src/engine/compatMetrics.js","key":"compatMetrics · bars[].label and ends","entry":"leads"}}
+    {"slot":"labels.chemistry.label","member":"chemistry","form":"label","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json","key":"candidates.labels.chemistry.label"}},
+    {"slot":"chemistry · no line","member":"chemistry","state":"unreachable","cells":1,"why":"11 of 14: seven names, and the two ends of each of the two threads (Who gives and Who leads each hold You and Them, as the engine gives each bar its own ends)."},
+    {"slot":"labels.comfort.label","member":"comfort","form":"label","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json","key":"candidates.labels.comfort.label"}},
+    {"slot":"comfort · no line","member":"comfort","state":"unreachable","cells":1,"why":"11 of 14: seven names, and the two ends of each of the two threads (Who gives and Who leads each hold You and Them, as the engine gives each bar its own ends)."},
+    {"slot":"labels.trust.label","member":"trust","form":"label","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json","key":"candidates.labels.trust.label"}},
+    {"slot":"trust · no line","member":"trust","state":"unreachable","cells":1,"why":"11 of 14: seven names, and the two ends of each of the two threads (Who gives and Who leads each hold You and Them, as the engine gives each bar its own ends)."},
+    {"slot":"labels.growth.label","member":"growth","form":"label","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json","key":"candidates.labels.growth.label"}},
+    {"slot":"growth · no line","member":"growth","state":"unreachable","cells":1,"why":"11 of 14: seven names, and the two ends of each of the two threads (Who gives and Who leads each hold You and Them, as the engine gives each bar its own ends)."},
+    {"slot":"labels.lasting.label","member":"lasting","form":"label","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json","key":"candidates.labels.lasting.label"}},
+    {"slot":"lasting · no line","member":"lasting","state":"unreachable","cells":1,"why":"11 of 14: seven names, and the two ends of each of the two threads (Who gives and Who leads each hold You and Them, as the engine gives each bar its own ends)."},
+    {"slot":"labels.gives.label","member":"gives","form":"label","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json","key":"candidates.labels.gives.label"}},
+    {"slot":"labels.gives.ends[0]","member":"gives","form":"ends.1","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json","key":"candidates.labels.gives.ends[0]"}},
+    {"slot":"labels.gives.ends[1]","member":"gives","form":"ends.2","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json","key":"candidates.labels.gives.ends[1]"}},
+    {"slot":"labels.leads.label","member":"leads","form":"label","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json","key":"candidates.labels.leads.label"}},
+    {"slot":"labels.leads.ends[0]","member":"leads","form":"ends.1","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json","key":"candidates.labels.leads.ends[0]"}},
+    {"slot":"labels.leads.ends[1]","member":"leads","form":"ends.2","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json","key":"candidates.labels.leads.ends[1]"}}
   ]
 }

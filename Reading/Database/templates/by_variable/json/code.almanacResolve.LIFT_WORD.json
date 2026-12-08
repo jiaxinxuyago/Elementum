@@ -16,22 +16,21 @@
     "missing": 0,
     "status": "live",
     "source": {
-      "kind": "code",
-      "path": "components/dashboard/almanac/almanacResolve.js",
-      "key": "LIFT_WORD",
+      "kind": "station",
+      "path": "00_NAMED/LIFT/lifts.json",
+      "key": "candidates.word",
       "also": [
+        "components/dashboard/almanac/almanacResolve.js:35 LIFT_WORD (The app reads this code copy until its B26 batch switches the screen.)",
         "components/reading/chaptersResolve.js:30 LIFT_WORD (the same five words, read by Life Chapters)"
       ]
     },
     "flags": [
-      "SPECIAL_FAMILY",
-      "NOT_IN_STATION"
+      "SPECIAL_FAMILY"
     ],
     "flag_note": {
-      "SPECIAL_FAMILY": "LIFT: A computed outcome of a period read against the chart.",
-      "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
+      "SPECIAL_FAMILY": "LIFT: A computed outcome of a period read against the chart."
     },
-    "notes": "chaptersResolve.js holds the same five words. The five words are typed in two files.",
+    "notes": "chaptersResolve.js holds the same five words. The five words are typed in two files. B26 S6 (8 December 2026): the words moved into the station file beside the card of LIFT (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/dashboard/almanac/almanacResolve.js, LIFT_WORD.",
     "pages": [
       "guidance.chapters.chapter",
       "almanac.day",

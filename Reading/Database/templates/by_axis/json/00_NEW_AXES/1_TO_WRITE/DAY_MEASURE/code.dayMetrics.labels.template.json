@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.dayMetrics.labels, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:db82d47109eb50a0f7b674ede7ebf089b34ff3bac79e386fb94aa41ffbc8cd4c",
-  "seal_parts": "c933c002dc78feedb48e43d3baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc59603c0f777fd4bd0957973fe8248ad164faa1016be7aba79b2fdac4226d3f4efb9e649bd2ca98509e8961ced5a3cbd74232d87d7a3c203d6991490f6d2f58195a7b2f04c6e38d3467f9d43ee0c7aa22f3f31a71678e2e6b78e25607b19392539d2e0538c48518ba0d831b7bc75a08612284d0beb7f79a9aebbf71b15b41fe74b6f70c7baf7e83ec71df1e0c72cbf3b640ff52492541464bf3b6921d589968d662f982186aa8a3d82a3e4bd5",
+  "seal": "sha256:915d31ff5734528e245e940d8b00ed21eb06c4696c4f91b04b00e5de6c6ba7bf",
+  "seal_parts": "c933c002dc78feedb48e43d3baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc59603c0f777fd4bd0957973fe8248ad164faa1016be7aba79b2fdac4226d3f4efb9e649bd2ca98509e8961ced5a3cbd74232d87d7a3c203d6991490f6d2f58195a7b2f04c6e38d3467f9d43ee0c7aa22f3f31a71d74b4f6512ec5c5a784ae248383cf17d35282559c48518ba0d831b7bf42e529b4b0144a1b7f79a9aebbf71b15b41fe74b6f70c7bd88afcc4893ef49e69335f77a460a6542ef22ab07e69fde659c29d7b630db62783176fea7434a37f86a0c215",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -46,11 +46,14 @@
     "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04. Why units are not the plain product: 7 of 10: five names and the two ends of the one thread. 4 cells hold no line by design. The map names them."
   },
   "content_lives_today": {
-    "words": "The engine: Elementum_App/src/engine/dayMetrics.js, dayMetrics · bars[].label and ends.",
+    "words": "The station file Reading/Database/templates/by_axis/json/00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json, key candidates.labels.",
     "source": {
-      "kind": "engine",
-      "path": "engine/dayMetrics.js",
-      "key": "dayMetrics · bars[].label and ends"
+      "kind": "station",
+      "path": "00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json",
+      "key": "candidates.labels",
+      "also": [
+        "engine/dayMetrics.js:152 bars (the label of each measure, and the ends of mind at line 157. The app reads this code copy until its B26 batch switches the screen.)"
+      ]
     }
   },
   "slot_states": {
@@ -58,23 +61,24 @@
     "unreachable": "No line is due here: the cell cannot occur, or no reader reaches it. \"cells\" says how many cells one row stands for."
   },
   "slot_count": {
-    "slots": 10,
-    "pointer": 6,
+    "slots": 11,
+    "pointer": 7,
     "computed": 0,
     "to_write": 0,
     "unreachable": 4
   },
   "slots_listed": "by member",
   "slots": [
-    {"slot":"drive · part 1","member":"drive","state":"pointer","at":{"kind":"engine","file":"Elementum_App/src/engine/dayMetrics.js","key":"dayMetrics · bars[].label and ends","entry":"drive"}},
-    {"slot":"drive · part 2","member":"drive","state":"unreachable","cells":1,"why":"No line by design: Elementum_App/src/engine/dayMetrics.js, dayMetrics · bars[].label and ends holds no line for this cell."},
-    {"slot":"mood · part 1","member":"mood","state":"pointer","at":{"kind":"engine","file":"Elementum_App/src/engine/dayMetrics.js","key":"dayMetrics · bars[].label and ends","entry":"mood"}},
-    {"slot":"mood · part 2","member":"mood","state":"unreachable","cells":1,"why":"No line by design: Elementum_App/src/engine/dayMetrics.js, dayMetrics · bars[].label and ends holds no line for this cell."},
-    {"slot":"stamina · part 1","member":"stamina","state":"pointer","at":{"kind":"engine","file":"Elementum_App/src/engine/dayMetrics.js","key":"dayMetrics · bars[].label and ends","entry":"stamina"}},
-    {"slot":"stamina · part 2","member":"stamina","state":"unreachable","cells":1,"why":"No line by design: Elementum_App/src/engine/dayMetrics.js, dayMetrics · bars[].label and ends holds no line for this cell."},
-    {"slot":"closeness · part 1","member":"closeness","state":"pointer","at":{"kind":"engine","file":"Elementum_App/src/engine/dayMetrics.js","key":"dayMetrics · bars[].label and ends","entry":"closeness"}},
-    {"slot":"closeness · part 2","member":"closeness","state":"unreachable","cells":1,"why":"No line by design: Elementum_App/src/engine/dayMetrics.js, dayMetrics · bars[].label and ends holds no line for this cell."},
-    {"slot":"mind · part 1","member":"mind","state":"pointer","at":{"kind":"engine","file":"Elementum_App/src/engine/dayMetrics.js","key":"dayMetrics · bars[].label and ends","entry":"mind"}},
-    {"slot":"mind · part 2","member":"mind","state":"pointer","at":{"kind":"engine","file":"Elementum_App/src/engine/dayMetrics.js","key":"dayMetrics · bars[].label and ends","entry":"mind"}}
+    {"slot":"labels.drive.label","member":"drive","form":"label","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json","key":"candidates.labels.drive.label"}},
+    {"slot":"drive · no line","member":"drive","state":"unreachable","cells":1,"why":"7 of 10: five names and the two ends of the one thread."},
+    {"slot":"labels.mood.label","member":"mood","form":"label","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json","key":"candidates.labels.mood.label"}},
+    {"slot":"mood · no line","member":"mood","state":"unreachable","cells":1,"why":"7 of 10: five names and the two ends of the one thread."},
+    {"slot":"labels.stamina.label","member":"stamina","form":"label","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json","key":"candidates.labels.stamina.label"}},
+    {"slot":"stamina · no line","member":"stamina","state":"unreachable","cells":1,"why":"7 of 10: five names and the two ends of the one thread."},
+    {"slot":"labels.closeness.label","member":"closeness","form":"label","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json","key":"candidates.labels.closeness.label"}},
+    {"slot":"closeness · no line","member":"closeness","state":"unreachable","cells":1,"why":"7 of 10: five names and the two ends of the one thread."},
+    {"slot":"labels.mind.label","member":"mind","form":"label","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json","key":"candidates.labels.mind.label"}},
+    {"slot":"labels.mind.ends[0]","member":"mind","form":"ends.1","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json","key":"candidates.labels.mind.ends[0]"}},
+    {"slot":"labels.mind.ends[1]","member":"mind","form":"ends.2","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json","key":"candidates.labels.mind.ends[1]"}}
   ]
 }

@@ -27,7 +27,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 | Variable | Name | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Lives today | Pages that draw it |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| [`code.almanacResolve.LIFT_WORD`](../../../../by_variable/md/code.almanacResolve.LIFT_WORD.md) | The word of a lift step (Weighs on you to Lifts you) | text.vocab | LIFT × 5 | 1 | 1 | 5 | 5 | 0 | live | code: `src/components/dashboard/almanac/almanacResolve.js`, LIFT_WORD. Also in: components/reading/chaptersResolve.js:30 LIFT_WORD (the same five words, read by Life Chapters) | guidance.chapters.chapter, almanac.day, almanac.day.sits.open, almanac.month, almanac.month.sits.open, almanac.year and 1 more |
+| [`code.almanacResolve.LIFT_WORD`](../../../../by_variable/md/code.almanacResolve.LIFT_WORD.md) | The word of a lift step (Weighs on you to Lifts you) | text.vocab | LIFT × 5 | 1 | 1 | 5 | 5 | 0 | live | station: `00_NAMED/LIFT/lifts.json`, key `word`. Also in: components/dashboard/almanac/almanacResolve.js:35 LIFT_WORD (The app reads this code copy until its B26 batch switches the screen.). components/reading/chaptersResolve.js:30 LIFT_WORD (the same five words, read by Life Chapters) | guidance.chapters.chapter, almanac.day, almanac.day.sits.open, almanac.month, almanac.month.sits.open, almanac.year and 1 more |
 
 ## New since the Beta 1 design (1)
 

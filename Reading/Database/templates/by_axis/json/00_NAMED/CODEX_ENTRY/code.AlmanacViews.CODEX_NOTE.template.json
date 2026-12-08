@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.AlmanacViews.CODEX_NOTE, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:ac6fa565a602c2e922e4a950b09d663ef3beb53520ff982fd76fa7d090c536b8",
-  "seal_parts": "442943c3dc78feed236e68ecbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc16070591fefec0690957973fe8248ad12d4e2994449285777a5c6535d9fecc86af33045da06f81d374d511c332b6fa9d7a3c203d6991490f3efab861203102e76462ded067f9d43ee0c7aa22736c2abc77819607885b670c4d908d23519276aac48518ba0d831b7b46b83df03cebd752b7f79a9aebbf71b15b41fe74b6f70c7b6f47efe3ff53443789952f3d79e772dbdae18a4ec8f8f5762e2a99efd84ecda0",
+  "seal": "sha256:d888f8acf9ce389d96fba915132ce3f91b8d3a8d180e3fe5c787caba569723ba",
+  "seal_parts": "442943c3dc78feed236e68ecbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc16070591fefec0690957973fe8248ad12d4e2994449285777a5c6535d9fecc86af33045da06f81d374d511c332b6fa9d7a3c203d6991490f3efab861203102e76462ded067f9d43ee0c7aa22736c2abcbda3793412ec5c5a08946b0be7842e09d8cb117996c7f7c325b180e7be7a05ccc48518ba0d831b7b46b83df03cebd752b7f79a9aebbf71b15b41fe74b6f70c7b3418a74ebdc5dddfaeacd6068430d99c56e5a18011b0e24c9a330dfaf2b6774e",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -43,11 +43,17 @@
     "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04. Why units are not the plain product: Units 4, not 8: four of the eight Codex entries are named here. Three can show on a day, two on a month. Written for 4 of 8 members. Left out: four entries no Almanac page names. Four are named here. 4 cells hold no line by design. The map names them."
   },
   "content_lives_today": {
-    "words": "Code: Elementum_App/src/components/dashboard/almanac/AlmanacViews.jsx, CODEX_NOTE.",
+    "words": "The station file Reading/Database/templates/by_axis/json/00_NAMED/CODEX_ENTRY/codex.json, key candidates.almanac_note.",
     "source": {
-      "kind": "code",
-      "path": "components/dashboard/almanac/AlmanacViews.jsx",
-      "key": "CODEX_NOTE"
+      "kind": "station",
+      "path": "00_NAMED/CODEX_ENTRY/codex.json",
+      "key": "candidates.almanac_note",
+      "also": [
+        "components/dashboard/almanac/AlmanacViews.jsx:331 CODEX_NOTE (The app reads this code copy until its B26 batch switches the screen.)",
+        "components/dashboard/almanac/AlmanacViews.jsx:572 (Decades and years, typed in the Codex door of a reading)",
+        "components/dashboard/almanac/AlmanacYearB2.jsx:146 (Decades and years, typed in the Codex door of the year)",
+        "components/dashboard/tabs/CompatB1.jsx:342 (Clashes and combinations, typed in the Codex door of the pair page)"
+      ]
     }
   },
   "slot_states": {
@@ -63,13 +69,13 @@
   },
   "slots_listed": "by member",
   "slots": [
-    {"slot":"What is BaZi?","member":"What is BaZi?","state":"unreachable","cells":1,"why":"No line by design: Elementum_App/src/components/dashboard/almanac/AlmanacViews.jsx, CODEX_NOTE holds no line for this cell. Left out: four entries no Almanac page names. Four are named here."},
-    {"slot":"Day Master","member":"Day Master","state":"unreachable","cells":1,"why":"No line by design: Elementum_App/src/components/dashboard/almanac/AlmanacViews.jsx, CODEX_NOTE holds no line for this cell. Left out: four entries no Almanac page names. Four are named here."},
-    {"slot":"The Five Elements","member":"The Five Elements","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/almanac/AlmanacViews.jsx","key":"CODEX_NOTE","entry":"The Five Elements"}},
-    {"slot":"The Council","member":"The Council","state":"unreachable","cells":1,"why":"No line by design: Elementum_App/src/components/dashboard/almanac/AlmanacViews.jsx, CODEX_NOTE holds no line for this cell. Left out: four entries no Almanac page names. Four are named here."},
-    {"slot":"Life Chapters","member":"Life Chapters","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/almanac/AlmanacViews.jsx","key":"CODEX_NOTE","entry":"Life Chapters"}},
-    {"slot":"Clashes & Combinations","member":"Clashes & Combinations","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/almanac/AlmanacViews.jsx","key":"CODEX_NOTE","entry":"Clashes & Combinations"}},
-    {"slot":"Void & Empty Branch","member":"Void & Empty Branch","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/almanac/AlmanacViews.jsx","key":"CODEX_NOTE","entry":"Void & Empty Branch"}},
-    {"slot":"Yin / Yang Polarity","member":"Yin / Yang Polarity","state":"unreachable","cells":1,"why":"No line by design: Elementum_App/src/components/dashboard/almanac/AlmanacViews.jsx, CODEX_NOTE holds no line for this cell. Left out: four entries no Almanac page names. Four are named here."}
+    {"slot":"What is BaZi? · no line","member":"What is BaZi?","state":"unreachable","cells":1,"why":"Not written for this member. Left out: four entries no Almanac page names. Four are named here."},
+    {"slot":"Day Master · no line","member":"Day Master","state":"unreachable","cells":1,"why":"Not written for this member. Left out: four entries no Almanac page names. Four are named here."},
+    {"slot":"almanac_note[\"The Five Elements\"]","member":"The Five Elements","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/CODEX_ENTRY/codex.json","key":"candidates.almanac_note[\"The Five Elements\"]"}},
+    {"slot":"The Council · no line","member":"The Council","state":"unreachable","cells":1,"why":"Not written for this member. Left out: four entries no Almanac page names. Four are named here."},
+    {"slot":"almanac_note[\"Life Chapters\"]","member":"Life Chapters","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/CODEX_ENTRY/codex.json","key":"candidates.almanac_note[\"Life Chapters\"]"}},
+    {"slot":"almanac_note[\"Clashes & Combinations\"]","member":"Clashes & Combinations","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/CODEX_ENTRY/codex.json","key":"candidates.almanac_note[\"Clashes & Combinations\"]"}},
+    {"slot":"almanac_note[\"Void & Empty Branch\"]","member":"Void & Empty Branch","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/CODEX_ENTRY/codex.json","key":"candidates.almanac_note[\"Void & Empty Branch\"]"}},
+    {"slot":"Yin / Yang Polarity · no line","member":"Yin / Yang Polarity","state":"unreachable","cells":1,"why":"Not written for this member. Left out: four entries no Almanac page names. Four are named here."}
   ]
 }

@@ -4,34 +4,33 @@
   "map": {
     "id": "code.compatMetrics.TIE_WORD",
     "type": "text.vocab",
-    "name": "The word of a tie between two branches",
+    "name": "The word of a tie between two branches (word), and its verb (verb)",
     "axis": "TIE",
     "count": 7,
     "shown_as": "TIE × 7",
-    "forms": 1,
-    "form_axis": null,
+    "forms": 2,
+    "form_axis": "PART",
     "alternates": 1,
-    "units": 7,
-    "written": 7,
+    "units": 14,
+    "written": 14,
     "missing": 0,
     "status": "live",
     "source": {
-      "kind": "code",
-      "path": "engine/compatMetrics.js",
-      "key": "TIE_WORD",
+      "kind": "station",
+      "path": "00_NAMED/TIE/ties.json",
+      "key": "candidates.tie",
       "also": [
-        "engine/dayMetrics.js:65 (the same seven ties as verbs: binds, joins, clashes, punishes, harms, repeats, matches. The day facts read this one)"
+        "engine/compatMetrics.js:79 TIE_WORD (word, read by the pair facts. The app reads this code copy until its B26 batch switches the screen.)",
+        "engine/dayMetrics.js:65 TIE_WORD (verb, read by the day facts)"
       ]
     },
     "flags": [
-      "SPECIAL_FAMILY",
-      "NOT_IN_STATION"
+      "SPECIAL_FAMILY"
     ],
     "flag_note": {
-      "SPECIAL_FAMILY": "TIE: Its home is two charts at once.",
-      "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
+      "SPECIAL_FAMILY": "TIE: Its home is two charts at once."
     },
-    "notes": "The seven ties are typed in two tables.",
+    "notes": "The seven ties are typed in two tables. B26 S6 (8 December 2026): the words moved into the station file beside the card of TIE (owner Q34), read from the code by script, never retyped. Forms 2 (PART), units 14. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: engine/compatMetrics.js, TIE_WORD.",
     "pages": [
       "almanac.day.cond.why.1",
       "almanac.day.cond.why.2",
