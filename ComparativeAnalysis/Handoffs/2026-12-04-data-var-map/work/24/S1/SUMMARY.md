@@ -41,3 +41,18 @@ Twelve variables, 185 units, 75 station keys in 30 station files (5 FAMILY, 5 EL
 
 - Not rebased on L0: origin/main had not moved at the freeze. When L0 lands, rebase and rerun (the steps are in `PROGRESS.md`), and the dist compare becomes "all but the reading-content chunk".
 - A gap for the director: `tools/datamap/codeCopies.mjs` names a code copy only for variables the B25 audit classes A or B. These twelve are C in `work/18/audit.json`, so an owner edit in one of their md twins passes `npm run check` while the app still shows the code word, until the R batch. The audit record (or the check) needs them as B.
+
+## Round 2: the copy check covers the switched variables (coordinator, 8 December)
+
+Commit 28fd4763 (on 11f5c7fb, rebased on origin/main 76fda922, notes only since fbedeb41). Not pushed.
+
+- `tools/datamap/codeCopies.mjs` takes the code copies of a variable from its record in `variables.json` (`source.also`, a station source) and from the B25 audit (class A and B rows), one place judged once. Format of an entry of `source.also`: `<path under src>:<line> <TABLE>[[].<field>] (a note)`. S2 to S8 need only fill it.
+- The exact-place rule of B30 stays and goes further: below the entry and its field the word's own steps under the variable's key are followed (`day_relation.doThis[1]` is item 2 of the field doThis), else "cannot verify". A member file's entry is found by the axis member and its other spellings (FAMILY root is also mind, resource, seal, feeds). A list of plain strings (ELEMENTS) takes the string as the entry. A template literal with fill-ins no longer derails the entry search.
+- The two S1 records name their places in full: `K2_FUNCTIONS[].label`, `STEM_CARD_DATA[].identity.elementIntro`. The sync's message says "the audit or the map".
+
+Proof:
+- `copy-proof.out.txt`: two S1 words edited in their md twins (FAMILY/root.md fn_word, FAMILY/voice.md day_relation.doThis[1]) and synced. `npm run check` exits 1 and names `chaptersResolve.js (FN_WORD)` and `dailyGuidance.js (RELATIONS)`, each with the word it still holds. Control: the same edit with B30's module passes (exit 0), the gap. The edit was then reverted.
+- `copies-regress.out.txt` (`scripts/copies-regress.mjs`, every word of every variable with a code copy, its own word and a changed word, B30's module against the new): exact judgements of a changed word rose from 405 to 3,408, "cannot verify" fell from 3,146 to 333. 0 judgements lost, 0 copies said to differ while they hold the word.
+- Gates: eslint 0 errors (91 warnings), `npm run check` exit 0, the four map steps (the third writes 0), the content check current, the live build byte for byte main's.
+
+Still "cannot verify" among the S1 words (named by the check, not counted as written): the RELATIONS narrative (a function in code), RelationMark (built in JSX), ELEMENT_HOURS (a pair in code, a record in the station), and `STEM_ELEM` for the element names (keyed by stem).

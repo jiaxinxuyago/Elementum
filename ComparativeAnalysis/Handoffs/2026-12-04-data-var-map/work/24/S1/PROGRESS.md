@@ -23,3 +23,6 @@
 ## Round 2: the copy-check gap (coordinator, 8 December)
 - Task: codeCopies.mjs finds code copies from variables.json source.also too (audit file kept as a second source), exact-place rule kept. Prove with an md edit of an S1 word: npm run check fails naming the copy. Second local commit.
 - Plan: copiesOf merges audit app list and source.also (deduped by file and table). judgeCopy descends the steps of the word below the variable's key (field, list item). Ids of a member file take the axis member and its aliases (FAMILY: self, own, Body ...). A list of plain literals (ELEMENTS) takes the literal itself as the entry. Regression harness: old and new judge on every word of every variable with copies.
+- Round 2 done. codeCopies.mjs: copies from source.also and the audit, word steps followed, axis member ids, template literals skipped. Regression copies-regress.out.txt: 0 lost, 0 false differs. Proof copy-proof.out.txt: md edit, sync, npm run check exit 1 naming chaptersResolve.js FN_WORD and dailyGuidance.js RELATIONS. Control with B30's module: exit 0 (the gap). Test edit reverted with git reset.
+- Gates: map-steps-2.log, npm-check-2.log (exit 0, eslint 0 errors 91 warnings), live dist diff -r empty against main.
+- Rebased on origin/main 76fda922 (notes only). Commits 11f5c7fb (S1), 28fd4763 (round 2). Not pushed.
