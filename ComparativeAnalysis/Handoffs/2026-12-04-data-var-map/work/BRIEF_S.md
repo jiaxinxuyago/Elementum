@@ -13,3 +13,11 @@ Batch L0 (the loading rails and the proof tool) is still being built and may lan
 Other S batches run beside you. Touch only your batch's station files and your own variables' records in variables.json.
 
 Write notes with Bash heredocs. Keep PROGRESS.md as a ledger often: the container has restarted twice today. Freeze as local commits, do not push. Report in under 200 words: the variables done, units written, station files made, the proof numbers, and anything that did not fit.
+
+## Lessons from round 2 (on main since 572a3c2d), binding on S4 to S8
+- List every code place that still holds a variable's words under `source.also` in its record (file:line plus the name on that line, checked on that line). The copy check and the edit lock read it.
+- Lock each switched variable (the lock and lock base mechanism of round 2, see work/24/R2/SUMMARY.md): its words read-only in the md, refused by the sync, and `npm run check` red if the station word differs from its lock base.
+- Take NOT_IN_STATION off each switched record, and say in its note that the app still reads code until its screen batch.
+- Put new words in keys of their own beside `units` when a generator copies `units` whole into an app module, so no app file changes.
+- Test every mode of every tool that writes the station files you touch (generators with --polish, --fix, --adopt and the like, the md sync, the twin tool) on a scratch copy: none may drop or change your keys or lose a word. Mend any that does, and prove it.
+- Words you find only in code that the map never counted: do not move them, list them under "For the J batches" in your SUMMARY.md with file and line.
