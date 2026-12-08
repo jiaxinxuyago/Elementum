@@ -1,0 +1,6 @@
+main: 7880 units of 226 variables, changed or removed in the stack: 0
+S4 (525bebe1): 14 variables, 237 units. Same variable in two batches: 0
+S5 (e1f537b3): 8 variables, 42 units. Same variable in two batches: 0
+S6 (27f5be7a): 14 variables, 244 units. Same variable in two batches: 0
+stack: 8403 units of 262 variables. Units the batches built and main had, not in the stack as built: 0. Units in the stack from nowhere: 0. out_of_reach equal to main: True
+PASS

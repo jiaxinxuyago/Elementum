@@ -1,0 +1,8 @@
+== the locked words by batch (lockBase): Every locked word is as moved from code (793 words).
+  S4: 14 records locked, 0 not
+  S6: 14 records locked, 0 not
+  S5: 8 records locked, 0 not
+  round 2: 20 records locked, 0 not
+  switched_from_code: POSITION.term locked, POSITION.term_zh locked, POSITION.slot_zh locked, tpl_hour_chip · pattern locked, tpl_relation_row · pattern locked
+  sources in 00_ folders: 14, 0 not locked
+== md edit, S4: TEMPLATED/tpl_almanac.md (1 row edited)

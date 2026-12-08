@@ -1,0 +1,34 @@
+app source files that differ from origin/main (but the content file and the dev map): 0
+ok  code.AlmanacDayB1.condition_head · one · top_low = "{top} runs highest, {low} lowest" · components/dashboard/almanac/AlmanacDayB1.jsx:311, 371 · render "Focus runs highest, Rest lowest"
+ok  code.AlmanacDayB1.condition_head · one · even = "Even on every measure" · components/dashboard/almanac/AlmanacDayB1.jsx:311, 371 · render "Even on every measure"
+ok  code.almanacResolve.landing_clause · one · - = "{Period} {ground} {verb} the {seat} in your {gate}, which stands for {life}." · components/dashboard/almanac/almanacResolve.js:88 · render "The day's Fire strikes the Metal in your Day Gate, which stands for your home and your partner."
+ok  code.AlmanacViews.also_touched · one · also = "Also touched: {names}." · components/dashboard/almanac/AlmanacViews.jsx:351 · render "Also touched: Love, Career. "
+ok  code.AlmanacViews.also_touched · one · quiet = "Quiet: {names}." · components/dashboard/almanac/AlmanacViews.jsx:351 · render "Quiet: Health, Wealth."
+ok  code.AlmanacViews.also_touched · one · all_quiet = "All eight parts of your life are quiet {when}." · components/dashboard/almanac/AlmanacViews.jsx:342 · render "All eight parts of your life are quiet this month."
+ok  code.AlmanacMonthB1.landHead · one · pair = "{first} and {second} carry the most weight" · components/dashboard/almanac/AlmanacMonthB1.jsx:86 · render "Love and Career carry the most weight"
+ok  code.AlmanacMonthB1.landHead · one · one = "{part} carries the most weight" · components/dashboard/almanac/AlmanacMonthB1.jsx:86 · render "Love carries the most weight"
+ok  code.AlmanacMonthB1.landHead · one · none = "A quiet month in every part" · components/dashboard/almanac/AlmanacMonthB1.jsx:86 · render "A quiet month in every part"
+ok  code.AlmanacViews.season_month_line · one · brings = "{elements}. This month brings it." · components/dashboard/almanac/AlmanacViews.jsx:391 · render "Wood and Fire. This month brings it."
+ok  code.AlmanacViews.season_month_line · one · trace = "{elements}. This month holds a trace." · components/dashboard/almanac/AlmanacViews.jsx:391 · render "Wood and Fire. This month holds a trace."
+ok  code.AlmanacViews.season_month_line · one · none = "{elements}. This month brings none." · components/dashboard/almanac/AlmanacViews.jsx:391 · render "Wood and Fire. This month brings none."
+ok  code.AlmanacDayB1.void_line · one · - = "A Void day: what starts today arrives late or light." · components/dashboard/almanac/AlmanacDayB1.jsx:251 · render "A Void day: what starts today arrives late or light."
+ok  code.almanacResolve.ahead · one · year = "{A} {element} year begins" · components/dashboard/almanac/almanacResolve.js:189 · render "An Earth year begins" and "A Wood year begins"
+ok  code.almanacResolve.ahead · one · gate = "Your {gate} opens, at {age}" · components/dashboard/almanac/almanacResolve.js:191 · render "Your Day Gate opens, at 35"
+ok  code.almanacResolve.ahead · one · decade = "A new decade, at {age}" · components/dashboard/almanac/almanacResolve.js:192 · render "A new decade, at 38"
+ok  code.AlmanacYearB2.lock_whole_year · one · - = "The whole of {year}, with its turning points and its two signs, opens with Advisor." · components/dashboard/almanac/AlmanacYearB2.jsx:140 · render "The whole of the Year of the Fire Horse, with its turning points and its two signs, opens with Advisor."
+ok  code.CompatB1.measuresHead · one · you_give = "You give more." · components/dashboard/tabs/CompatB1.jsx:75 · render "You give more."
+ok  code.CompatB1.measuresHead · one · they_give = "They give more." · components/dashboard/tabs/CompatB1.jsx:75 · render "They give more."
+ok  code.CompatB1.measuresHead · one · you_lead = "You lead." · components/dashboard/tabs/CompatB1.jsx:75 · render "You lead."
+ok  code.CompatB1.measuresHead · one · they_lead = "They lead." · components/dashboard/tabs/CompatB1.jsx:75 · render "They lead."
+ok  code.CompatB1.measuresHead · one · highest = "{label} runs highest." · components/dashboard/tabs/CompatB1.jsx:85 · render "You give more. Trust runs highest."
+ok  code.CompatB1.measuresHead · one · top_low = "{top} runs highest, {low} lowest" · components/dashboard/tabs/CompatB1.jsx:86 · render "Trust runs highest, Comfort lowest"
+ok  code.CompatB1.measuresHead · one · even = "Even on every measure" · components/dashboard/tabs/CompatB1.jsx:86 · render "Even on every measure"
+ok  code.CompatB1.measuresHead · one · even_between = "Even between you" · components/dashboard/tabs/CompatB1.jsx:81 · render "Even between you"
+
+POSITION.term, term_zh, slot_zh: 210 of 210 units equal the code (positionTerm, positionZh, SLOTS[].zh) for 10 gods by 7 seats
+tpl_hour_chip · pattern: div.hour-chip "Cast without your hour. Close, not exact. Discover it →", unit() "Cast without your hour. Close, not exact. Discover it →": equal
+tpl_relation_row · pattern: unit() "{El} is your {Fn}". 21 of 21 code places hold "<name> is your <function>" on their line, each equal to fill(unit) with what the code adds after it: components/journey/LadderViews.jsx:125 ".", components/journey/RunSequence.jsx:93 ". Open its page", components/journey/RunSequence.jsx:97, components/journey/EnergyJourney.jsx:65 " energy.", components/journey/EnergyJourney.jsx:247 ". Read what it means in you", components/journey/EnergyJourney.jsx:252 ".", components/journey/EnergyJourney.jsx:366 ".", components/journey/FunctionReading.jsx:37 ".", components/journey/MergedViews.jsx:382, components/journey/MergedViews.jsx:567 " energy.", components/journey/MergedViews.jsx:578 " energy.", components/dashboard/almanac/AlmanacYearB2.jsx:171, components/dashboard/almanac/AlmanacYearB2.jsx:216, components/dashboard/almanac/AlmanacYearB2.jsx:345, components/reading/ReadingDayMasterCard.jsx:35 ", open its reading", components/reading/ReadingDayMasterCard.jsx:40, components/journey/JourneyStage.jsx:562 ".", components/journey/JourneyStage.jsx:1115 ".", components/journey/JourneyStage.jsx:1205, components/journey/JourneyStage.jsx:1220 ".", components/journey/JourneyStage.jsx:1727
+
+the 9 code.* variables: 25 units, 25 read back with unit() equal to the code words, 26 renders by the code's own expression equal to fill(unit)
+content file: main 7880 units of 226 variables, now 8403 of 262. Main's units changed 0, removed 0. Added 523 (S4's 237), of them not S4's 286, S4's missing 0. Variables whose bag of words differs from main's: 0. out_of_reach equal: true
+differences: 286

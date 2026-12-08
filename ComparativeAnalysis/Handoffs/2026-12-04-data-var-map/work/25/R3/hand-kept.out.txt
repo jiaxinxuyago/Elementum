@@ -1,0 +1,22 @@
+ok  Elementum_App/tools/build-almanac-content.mjs: equal to S4's head
+ok  Elementum_App/tools/datamap/docs.mjs: equal to S4's head
+ok  Elementum_App/tools/datamap/load.mjs: equal to S4's head
+ok  Elementum_App/tools/datamap/recount.mjs: equal to S6's head
+ok  Elementum_App/tools/datamap/stationMd.mjs: equal to S4's head
+ok  Elementum_App/tools/datamap/templates.mjs: equal to S6's head
+ok  Reading/Database/templates/README.md: equal to S4's head
+ok  Reading/Database/templates/by_axis/json/00_NAMED/CODEX_ENTRY/codex.json: equal to S6's head
+ok  Reading/Database/templates/by_axis/json/00_NAMED/LEVEL/levels.json: equal to S6's head
+ok  Reading/Database/templates/by_axis/json/00_NAMED/LIFE_STAGE/life_stages.json: equal to S6's head
+ok  Reading/Database/templates/by_axis/json/00_NAMED/LIFT/lifts.json: equal to S6's head
+ok  Reading/Database/templates/by_axis/json/00_NAMED/STAR/stars.json: equal to S6's head
+ok  Reading/Database/templates/by_axis/json/00_NAMED/THREAD_STAND/thread_stands.json: equal to S6's head
+ok  Reading/Database/templates/by_axis/json/00_NAMED/TIE/ties.json: equal to S6's head
+ok  Reading/Database/templates/by_axis/json/00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json: equal to S6's head
+ok  Reading/Database/templates/by_axis/json/00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json: equal to S6's head
+ok  Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json: equal to S4's head
+ok  Reading/Database/templates/by_axis/json/TEMPLATED/tpl_compat.json: equal to S4's head
+ok  Reading/Database/templates/by_axis/json/TEMPLATED/tpl_hour_finder.json: equal to S5's head
+ok  Reading/Database/templates/by_axis/json/TEMPLATED/tpl_journey.json: equal to S5's head
+records: 36 changed by the batches (S4 14, S5 8, S6 14), each equal to its batch's head. Other records differing from main: 0. Same ids and order as main: True
+PASS

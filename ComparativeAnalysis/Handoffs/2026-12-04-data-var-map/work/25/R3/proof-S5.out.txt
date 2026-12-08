@@ -1,0 +1,528 @@
+base 0d718aa8 = 0d718aa8. App source files that differ from it (but the content file and the dev map): 0
+ok  code.journeyData.words_sheet · one · core · - = "The energy you were cast with — your day master, the fixed center every other energy is read against. It doesn’t change; it’s the you the whole chart orbits." · components/journey/journeyData.js:260 · 3 of 3 renders equal
+ok  code.journeyData.words_sheet · one · cond · - = "{defline} So {remedy} it: {tail}" · components/journey/journeyData.js:270 · 2 of 2 renders equal
+ok  code.journeyData.words_sheet · one · cond_balanced · - = "{defline} Nothing to force; {balanced_line}" · components/journey/journeyData.js:273 · 1 of 1 renders equal
+ok  code.journeyData.words_sheet · one · cat · - = "The energy your chart runs short on. Feed it and the whole system moves easier — these are the energies to grow." · components/journey/journeyData.js:263 · 3 of 3 renders equal
+ok  code.journeyData.words_sheet · one · fric · - = "The energy already carrying weight. Add more and it jams the works — these are the energies to release." · components/journey/journeyData.js:264 · 3 of 3 renders equal
+ok  code.journeyData.words_sheet · one · seat · - = "Your chart has seven seats, a stem and a branch at each of four gates (the day stem is you). One of ten characters sits in each seat, and the seat says where in your life that character works." · components/journey/JourneyStage.jsx:149 · 1 of 1 renders equal
+ok  code.journeyData.words_sheet · one · gate · - = "Each of your four gates is a stretch of your life: the Year Gate to fifteen, the Month Gate from sixteen to thirty-four, the Day Gate from thirty-five to forty-seven, the Hour Gate from forty-eight on." · components/journey/JourneyStage.jsx:150 · 1 of 1 renders equal
+ok  code.journeyData.words_sheet · one · decade · - = "Every ten years a new character runs underneath your life, set by your birth month. Some decades help your chart and some weigh on it, and each one colours the chapter it falls in." · components/journey/JourneyStage.jsx:151 · 1 of 1 renders equal
+ok  code.journeyData.words_sheet · one · star · - = "The symbolic stars are an older, lighter layer of the reading. Each one colours the gate it sits in, and some arrive with a decade or a year." · components/journey/JourneyStage.jsx:152 · 1 of 1 renders equal
+ok  code.RunSequence.body_mind_line · one · - · - = "For you, Body is {body} and Mind is {mind}." · components/journey/RunSequence.jsx:246 · 1 of 1 renders equal
+ok  code.journeyData.mechTitle · one · core · - = "The energy that is you" · components/journey/journeyData.js:658 · 1 of 1 renders equal
+ok  code.journeyData.mechTitle · one · other · - = "Why {element} is your {function}" · components/journey/journeyData.js:658 · 1 of 1 renders equal
+ok  code.V5Views.AcrossChart · one · decade_one · - = "Your decade from {age} carries {element}." · components/journey/V5Views.jsx:268 · 1 of 1 renders equal
+ok  code.V5Views.AcrossChart · one · decade_many · - = "Your decades from {ages} carry {element}." · components/journey/V5Views.jsx:268 · 2 of 2 renders equal
+ok  code.V5Views.AcrossChart · one · decade_one_aged · - = "Your ten years from age {age} carry {element}." · components/journey/V5Views.jsx:267 · 1 of 1 renders equal
+ok  code.V5Views.AcrossChart · one · decade_many_aged · - = "Your decades from ages {ages} carry {element}." · components/journey/V5Views.jsx:267 · 2 of 2 renders equal
+ok  code.V5Views.AcrossChart · one · returns_one · - = "{periods} carries {element}. Open your Almanac." · components/journey/V5Views.jsx:274 · 4 of 4 renders equal
+ok  code.V5Views.AcrossChart · one · returns_many · - = "{periods} carry {element}. Open your Almanac." · components/journey/V5Views.jsx:274 · 2 of 2 renders equal
+ok  code.V5Views.AcrossChart · one · period_day · - = "Today" · components/journey/V5Views.jsx:255 · 1 of 1 renders equal
+ok  code.V5Views.AcrossChart · one · period_month · - = "This month" · components/journey/V5Views.jsx:255 · 1 of 1 renders equal
+ok  code.V5Views.AcrossChart · one · period_year · - = "This year" · components/journey/V5Views.jsx:255 · 1 of 1 renders equal
+ok  code.JourneyStage.v5Next · one · - · - = "You are in your {chapter}" · components/journey/JourneyStage.jsx:599 · 1 of 1 renders equal
+ok  code.ChartResonanceScreen.ROUNDS · one · 1.question · - = "When does your energy naturally rise?" · components/dashboard/ChartResonanceScreen.jsx:38 · 1 of 1 renders equal
+ok  code.ChartResonanceScreen.ROUNDS · one · 1.answers.1 · - = "Before the world wakes, in stillness" · components/dashboard/ChartResonanceScreen.jsx:39 · 1 of 1 renders equal
+ok  code.ChartResonanceScreen.ROUNDS · one · 1.answers.2 · - = "As the day begins, fresh and climbing" · components/dashboard/ChartResonanceScreen.jsx:40 · 1 of 1 renders equal
+ok  code.ChartResonanceScreen.ROUNDS · one · 1.answers.3 · - = "At the height of day, full and bright" · components/dashboard/ChartResonanceScreen.jsx:41 · 1 of 1 renders equal
+ok  code.ChartResonanceScreen.ROUNDS · one · 1.answers.4 · - = "As things wind down, in the quiet after" · components/dashboard/ChartResonanceScreen.jsx:42 · 1 of 1 renders equal
+ok  code.ChartResonanceScreen.ROUNDS · one · 2.question · - = "How do you meet a new situation?" · components/dashboard/ChartResonanceScreen.jsx:44 · 1 of 1 renders equal
+ok  code.ChartResonanceScreen.ROUNDS · one · 2.answers.1 · - = "I watch and read it first" · components/dashboard/ChartResonanceScreen.jsx:45 · 1 of 1 renders equal
+ok  code.ChartResonanceScreen.ROUNDS · one · 2.answers.2 · - = "I move in boldly" · components/dashboard/ChartResonanceScreen.jsx:46 · 1 of 1 renders equal
+ok  code.ChartResonanceScreen.ROUNDS · one · 2.answers.3 · - = "I find the gentle way in" · components/dashboard/ChartResonanceScreen.jsx:47 · 1 of 1 renders equal
+ok  code.ChartResonanceScreen.ROUNDS · one · 2.answers.4 · - = "I look for the clever angle" · components/dashboard/ChartResonanceScreen.jsx:48 · 1 of 1 renders equal
+ok  code.ChartResonanceScreen.ROUNDS · one · 3.question · - = "What do people most rely on you for?" · components/dashboard/ChartResonanceScreen.jsx:50 · 1 of 1 renders equal
+ok  code.ChartResonanceScreen.ROUNDS · one · 3.answers.1 · - = "Steadiness" · components/dashboard/ChartResonanceScreen.jsx:51 · 1 of 1 renders equal
+ok  code.ChartResonanceScreen.ROUNDS · one · 3.answers.2 · - = "Vision" · components/dashboard/ChartResonanceScreen.jsx:52 · 1 of 1 renders equal
+ok  code.ChartResonanceScreen.ROUNDS · one · 3.answers.3 · - = "Warmth" · components/dashboard/ChartResonanceScreen.jsx:53 · 1 of 1 renders equal
+ok  code.ChartResonanceScreen.ROUNDS · one · 3.answers.4 · - = "Precision" · components/dashboard/ChartResonanceScreen.jsx:54 · 1 of 1 renders equal
+ok  code.ChartResonanceScreen.confNote · one · high · - = "A clear resonance. Your hour reads with confidence." · components/dashboard/ChartResonanceScreen.jsx:137 · 1 of 1 renders equal
+ok  code.ChartResonanceScreen.confNote · one · moderate · - = "A strong resonance, with a close second. Your hour stem will carry a ~ until confirmed." · components/dashboard/ChartResonanceScreen.jsx:138 · 1 of 1 renders equal
+ok  code.ChartResonanceScreen.confNote · one · approximate · - = "Two periods resonate nearly equally. We’ll use the closest, marked ~ as approximate." · components/dashboard/ChartResonanceScreen.jsx:139 · 1 of 1 renders equal
+ok  code.ChartResonanceScreen.result_templates · one · runner · - = "also resonant · {branch} {hour}" · components/dashboard/ChartResonanceScreen.jsx:161 · 2 of 2 renders equal
+ok  code.ChartResonanceScreen.result_templates · one · add · - = "Add this hour to my chart {mark} →" · components/dashboard/ChartResonanceScreen.jsx:165 · 3 of 3 renders equal
+
+units: 42 in the spec (8 variables), 42 read back with unit() equal to the code words, 58 renders by the code's own expression equal to fill(unit)
+content file: base 7880 units of 226 variables, now 8403 of 262. Base units changed 0, removed 0. Added 523, of them not in the spec 481, spec units not added 0. Variables whose bag of words differs from the base's: 0. out_of_reach equal: true
+differences: 481
+ADDED NOT IN SPEC POSITION.slot_zh > - > day_branch > bijian > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > day_branch > jiecai > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > day_branch > piancai > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > day_branch > pianyin > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > day_branch > qisha > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > day_branch > shangguan > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > day_branch > shishen > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > day_branch > zhengcai > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > day_branch > zhengguan > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > day_branch > zhengyin > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > hour_branch > bijian > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > hour_branch > jiecai > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > hour_branch > piancai > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > hour_branch > pianyin > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > hour_branch > qisha > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > hour_branch > shangguan > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > hour_branch > shishen > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > hour_branch > zhengcai > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > hour_branch > zhengguan > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > hour_branch > zhengyin > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > hour_stem > bijian > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > hour_stem > jiecai > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > hour_stem > piancai > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > hour_stem > pianyin > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > hour_stem > qisha > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > hour_stem > shangguan > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > hour_stem > shishen > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > hour_stem > zhengcai > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > hour_stem > zhengguan > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > hour_stem > zhengyin > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > month_branch > bijian > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > month_branch > jiecai > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > month_branch > piancai > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > month_branch > pianyin > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > month_branch > qisha > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > month_branch > shangguan > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > month_branch > shishen > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > month_branch > zhengcai > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > month_branch > zhengguan > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > month_branch > zhengyin > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > month_stem > bijian > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > month_stem > jiecai > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > month_stem > piancai > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > month_stem > pianyin > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > month_stem > qisha > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > month_stem > shangguan > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > month_stem > shishen > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > month_stem > zhengcai > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > month_stem > zhengguan > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > month_stem > zhengyin > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > year_branch > bijian > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > year_branch > jiecai > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > year_branch > piancai > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > year_branch > pianyin > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > year_branch > qisha > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > year_branch > shangguan > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > year_branch > shishen > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > year_branch > zhengcai > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > year_branch > zhengguan > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > year_branch > zhengyin > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > year_stem > bijian > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > year_stem > jiecai > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > year_stem > piancai > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > year_stem > pianyin > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > year_stem > qisha > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > year_stem > shangguan > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > year_stem > shishen > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > year_stem > zhengcai > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > year_stem > zhengguan > -
+ADDED NOT IN SPEC POSITION.slot_zh > - > year_stem > zhengyin > -
+ADDED NOT IN SPEC POSITION.term > - > bijian_day_branch > - > -
+ADDED NOT IN SPEC POSITION.term > - > bijian_hour_branch > - > -
+ADDED NOT IN SPEC POSITION.term > - > bijian_hour_stem > - > -
+ADDED NOT IN SPEC POSITION.term > - > bijian_month_branch > - > -
+ADDED NOT IN SPEC POSITION.term > - > bijian_month_stem > - > -
+ADDED NOT IN SPEC POSITION.term > - > bijian_year_branch > - > -
+ADDED NOT IN SPEC POSITION.term > - > bijian_year_stem > - > -
+ADDED NOT IN SPEC POSITION.term > - > jiecai_day_branch > - > -
+ADDED NOT IN SPEC POSITION.term > - > jiecai_hour_branch > - > -
+ADDED NOT IN SPEC POSITION.term > - > jiecai_hour_stem > - > -
+ADDED NOT IN SPEC POSITION.term > - > jiecai_month_branch > - > -
+ADDED NOT IN SPEC POSITION.term > - > jiecai_month_stem > - > -
+ADDED NOT IN SPEC POSITION.term > - > jiecai_year_branch > - > -
+ADDED NOT IN SPEC POSITION.term > - > jiecai_year_stem > - > -
+ADDED NOT IN SPEC POSITION.term > - > piancai_day_branch > - > -
+ADDED NOT IN SPEC POSITION.term > - > piancai_hour_branch > - > -
+ADDED NOT IN SPEC POSITION.term > - > piancai_hour_stem > - > -
+ADDED NOT IN SPEC POSITION.term > - > piancai_month_branch > - > -
+ADDED NOT IN SPEC POSITION.term > - > piancai_month_stem > - > -
+ADDED NOT IN SPEC POSITION.term > - > piancai_year_branch > - > -
+ADDED NOT IN SPEC POSITION.term > - > piancai_year_stem > - > -
+ADDED NOT IN SPEC POSITION.term > - > pianyin_day_branch > - > -
+ADDED NOT IN SPEC POSITION.term > - > pianyin_hour_branch > - > -
+ADDED NOT IN SPEC POSITION.term > - > pianyin_hour_stem > - > -
+ADDED NOT IN SPEC POSITION.term > - > pianyin_month_branch > - > -
+ADDED NOT IN SPEC POSITION.term > - > pianyin_month_stem > - > -
+ADDED NOT IN SPEC POSITION.term > - > pianyin_year_branch > - > -
+ADDED NOT IN SPEC POSITION.term > - > pianyin_year_stem > - > -
+ADDED NOT IN SPEC POSITION.term > - > qisha_day_branch > - > -
+ADDED NOT IN SPEC POSITION.term > - > qisha_hour_branch > - > -
+ADDED NOT IN SPEC POSITION.term > - > qisha_hour_stem > - > -
+ADDED NOT IN SPEC POSITION.term > - > qisha_month_branch > - > -
+ADDED NOT IN SPEC POSITION.term > - > qisha_month_stem > - > -
+ADDED NOT IN SPEC POSITION.term > - > qisha_year_branch > - > -
+ADDED NOT IN SPEC POSITION.term > - > qisha_year_stem > - > -
+ADDED NOT IN SPEC POSITION.term > - > shangguan_day_branch > - > -
+ADDED NOT IN SPEC POSITION.term > - > shangguan_hour_branch > - > -
+ADDED NOT IN SPEC POSITION.term > - > shangguan_hour_stem > - > -
+ADDED NOT IN SPEC POSITION.term > - > shangguan_month_branch > - > -
+ADDED NOT IN SPEC POSITION.term > - > shangguan_month_stem > - > -
+ADDED NOT IN SPEC POSITION.term > - > shangguan_year_branch > - > -
+ADDED NOT IN SPEC POSITION.term > - > shangguan_year_stem > - > -
+ADDED NOT IN SPEC POSITION.term > - > shishen_day_branch > - > -
+ADDED NOT IN SPEC POSITION.term > - > shishen_hour_branch > - > -
+ADDED NOT IN SPEC POSITION.term > - > shishen_hour_stem > - > -
+ADDED NOT IN SPEC POSITION.term > - > shishen_month_branch > - > -
+ADDED NOT IN SPEC POSITION.term > - > shishen_month_stem > - > -
+ADDED NOT IN SPEC POSITION.term > - > shishen_year_branch > - > -
+ADDED NOT IN SPEC POSITION.term > - > shishen_year_stem > - > -
+ADDED NOT IN SPEC POSITION.term > - > zhengcai_day_branch > - > -
+ADDED NOT IN SPEC POSITION.term > - > zhengcai_hour_branch > - > -
+ADDED NOT IN SPEC POSITION.term > - > zhengcai_hour_stem > - > -
+ADDED NOT IN SPEC POSITION.term > - > zhengcai_month_branch > - > -
+ADDED NOT IN SPEC POSITION.term > - > zhengcai_month_stem > - > -
+ADDED NOT IN SPEC POSITION.term > - > zhengcai_year_branch > - > -
+ADDED NOT IN SPEC POSITION.term > - > zhengcai_year_stem > - > -
+ADDED NOT IN SPEC POSITION.term > - > zhengguan_day_branch > - > -
+ADDED NOT IN SPEC POSITION.term > - > zhengguan_hour_branch > - > -
+ADDED NOT IN SPEC POSITION.term > - > zhengguan_hour_stem > - > -
+ADDED NOT IN SPEC POSITION.term > - > zhengguan_month_branch > - > -
+ADDED NOT IN SPEC POSITION.term > - > zhengguan_month_stem > - > -
+ADDED NOT IN SPEC POSITION.term > - > zhengguan_year_branch > - > -
+ADDED NOT IN SPEC POSITION.term > - > zhengguan_year_stem > - > -
+ADDED NOT IN SPEC POSITION.term > - > zhengyin_day_branch > - > -
+ADDED NOT IN SPEC POSITION.term > - > zhengyin_hour_branch > - > -
+ADDED NOT IN SPEC POSITION.term > - > zhengyin_hour_stem > - > -
+ADDED NOT IN SPEC POSITION.term > - > zhengyin_month_branch > - > -
+ADDED NOT IN SPEC POSITION.term > - > zhengyin_month_stem > - > -
+ADDED NOT IN SPEC POSITION.term > - > zhengyin_year_branch > - > -
+ADDED NOT IN SPEC POSITION.term > - > zhengyin_year_stem > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > bijian_day_branch > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > bijian_hour_branch > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > bijian_hour_stem > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > bijian_month_branch > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > bijian_month_stem > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > bijian_year_branch > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > bijian_year_stem > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > jiecai_day_branch > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > jiecai_hour_branch > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > jiecai_hour_stem > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > jiecai_month_branch > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > jiecai_month_stem > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > jiecai_year_branch > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > jiecai_year_stem > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > piancai_day_branch > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > piancai_hour_branch > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > piancai_hour_stem > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > piancai_month_branch > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > piancai_month_stem > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > piancai_year_branch > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > piancai_year_stem > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > pianyin_day_branch > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > pianyin_hour_branch > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > pianyin_hour_stem > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > pianyin_month_branch > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > pianyin_month_stem > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > pianyin_year_branch > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > pianyin_year_stem > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > qisha_day_branch > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > qisha_hour_branch > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > qisha_hour_stem > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > qisha_month_branch > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > qisha_month_stem > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > qisha_year_branch > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > qisha_year_stem > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > shangguan_day_branch > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > shangguan_hour_branch > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > shangguan_hour_stem > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > shangguan_month_branch > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > shangguan_month_stem > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > shangguan_year_branch > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > shangguan_year_stem > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > shishen_day_branch > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > shishen_hour_branch > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > shishen_hour_stem > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > shishen_month_branch > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > shishen_month_stem > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > shishen_year_branch > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > shishen_year_stem > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > zhengcai_day_branch > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > zhengcai_hour_branch > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > zhengcai_hour_stem > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > zhengcai_month_branch > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > zhengcai_month_stem > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > zhengcai_year_branch > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > zhengcai_year_stem > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > zhengguan_day_branch > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > zhengguan_hour_branch > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > zhengguan_hour_stem > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > zhengguan_month_branch > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > zhengguan_month_stem > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > zhengguan_year_branch > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > zhengguan_year_stem > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > zhengyin_day_branch > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > zhengyin_hour_branch > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > zhengyin_hour_stem > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > zhengyin_month_branch > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > zhengyin_month_stem > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > zhengyin_year_branch > - > -
+ADDED NOT IN SPEC POSITION.term_zh > - > zhengyin_year_stem > - > -
+ADDED NOT IN SPEC code.AlmanacDayB1.condition_head > - > one > even > -
+ADDED NOT IN SPEC code.AlmanacDayB1.condition_head > - > one > top_low > -
+ADDED NOT IN SPEC code.AlmanacDayB1.void_line > - > one > - > -
+ADDED NOT IN SPEC code.AlmanacMonthB1.landHead > - > one > none > -
+ADDED NOT IN SPEC code.AlmanacMonthB1.landHead > - > one > one > -
+ADDED NOT IN SPEC code.AlmanacMonthB1.landHead > - > one > pair > -
+ADDED NOT IN SPEC code.AlmanacViews.CODEX_NOTE > - > Clashes & Combinations > - > -
+ADDED NOT IN SPEC code.AlmanacViews.CODEX_NOTE > - > Life Chapters > - > -
+ADDED NOT IN SPEC code.AlmanacViews.CODEX_NOTE > - > The Five Elements > - > -
+ADDED NOT IN SPEC code.AlmanacViews.CODEX_NOTE > - > Void & Empty Branch > - > -
+ADDED NOT IN SPEC code.AlmanacViews.also_touched > - > one > all_quiet > -
+ADDED NOT IN SPEC code.AlmanacViews.also_touched > - > one > also > -
+ADDED NOT IN SPEC code.AlmanacViews.also_touched > - > one > quiet > -
+ADDED NOT IN SPEC code.AlmanacViews.season_month_line > - > one > brings > -
+ADDED NOT IN SPEC code.AlmanacViews.season_month_line > - > one > none > -
+ADDED NOT IN SPEC code.AlmanacViews.season_month_line > - > one > trace > -
+ADDED NOT IN SPEC code.AlmanacYearB2.lock_whole_year > - > one > - > -
+ADDED NOT IN SPEC code.CodexScreen.ENTRIES > - > Clashes & Combinations > body.1 > -
+ADDED NOT IN SPEC code.CodexScreen.ENTRIES > - > Clashes & Combinations > body.2 > -
+ADDED NOT IN SPEC code.CodexScreen.ENTRIES > - > Clashes & Combinations > def > -
+ADDED NOT IN SPEC code.CodexScreen.ENTRIES > - > Clashes & Combinations > hanzi > -
+ADDED NOT IN SPEC code.CodexScreen.ENTRIES > - > Clashes & Combinations > title > -
+ADDED NOT IN SPEC code.CodexScreen.ENTRIES > - > Day Master > body.1 > -
+ADDED NOT IN SPEC code.CodexScreen.ENTRIES > - > Day Master > body.2 > -
+ADDED NOT IN SPEC code.CodexScreen.ENTRIES > - > Day Master > def > -
+ADDED NOT IN SPEC code.CodexScreen.ENTRIES > - > Day Master > hanzi > -
+ADDED NOT IN SPEC code.CodexScreen.ENTRIES > - > Day Master > title > -
+ADDED NOT IN SPEC code.CodexScreen.ENTRIES > - > Life Chapters > body.1 > -
+ADDED NOT IN SPEC code.CodexScreen.ENTRIES > - > Life Chapters > body.2 > -
+ADDED NOT IN SPEC code.CodexScreen.ENTRIES > - > Life Chapters > def > -
+ADDED NOT IN SPEC code.CodexScreen.ENTRIES > - > Life Chapters > hanzi > -
+ADDED NOT IN SPEC code.CodexScreen.ENTRIES > - > Life Chapters > title > -
+ADDED NOT IN SPEC code.CodexScreen.ENTRIES > - > The Council > body.1 > -
+ADDED NOT IN SPEC code.CodexScreen.ENTRIES > - > The Council > body.2 > -
+ADDED NOT IN SPEC code.CodexScreen.ENTRIES > - > The Council > def > -
+ADDED NOT IN SPEC code.CodexScreen.ENTRIES > - > The Council > hanzi > -
+ADDED NOT IN SPEC code.CodexScreen.ENTRIES > - > The Council > title > -
+ADDED NOT IN SPEC code.CodexScreen.ENTRIES > - > The Five Elements > body.1 > -
+ADDED NOT IN SPEC code.CodexScreen.ENTRIES > - > The Five Elements > body.2 > -
+ADDED NOT IN SPEC code.CodexScreen.ENTRIES > - > The Five Elements > def > -
+ADDED NOT IN SPEC code.CodexScreen.ENTRIES > - > The Five Elements > hanzi > -
+ADDED NOT IN SPEC code.CodexScreen.ENTRIES > - > The Five Elements > title > -
+ADDED NOT IN SPEC code.CodexScreen.ENTRIES > - > Void & Empty Branch > body.1 > -
+ADDED NOT IN SPEC code.CodexScreen.ENTRIES > - > Void & Empty Branch > body.2 > -
+ADDED NOT IN SPEC code.CodexScreen.ENTRIES > - > Void & Empty Branch > def > -
+ADDED NOT IN SPEC code.CodexScreen.ENTRIES > - > Void & Empty Branch > hanzi > -
+ADDED NOT IN SPEC code.CodexScreen.ENTRIES > - > Void & Empty Branch > title > -
+ADDED NOT IN SPEC code.CodexScreen.ENTRIES > - > What is BaZi? > body.1 > -
+ADDED NOT IN SPEC code.CodexScreen.ENTRIES > - > What is BaZi? > body.2 > -
+ADDED NOT IN SPEC code.CodexScreen.ENTRIES > - > What is BaZi? > def > -
+ADDED NOT IN SPEC code.CodexScreen.ENTRIES > - > What is BaZi? > hanzi > -
+ADDED NOT IN SPEC code.CodexScreen.ENTRIES > - > What is BaZi? > title > -
+ADDED NOT IN SPEC code.CodexScreen.ENTRIES > - > Yin / Yang Polarity > body.1 > -
+ADDED NOT IN SPEC code.CodexScreen.ENTRIES > - > Yin / Yang Polarity > body.2 > -
+ADDED NOT IN SPEC code.CodexScreen.ENTRIES > - > Yin / Yang Polarity > def > -
+ADDED NOT IN SPEC code.CodexScreen.ENTRIES > - > Yin / Yang Polarity > hanzi > -
+ADDED NOT IN SPEC code.CodexScreen.ENTRIES > - > Yin / Yang Polarity > title > -
+ADDED NOT IN SPEC code.CodexScreen.ref > - > Clashes & Combinations > many > -
+ADDED NOT IN SPEC code.CodexScreen.ref > - > Clashes & Combinations > one > -
+ADDED NOT IN SPEC code.CodexScreen.ref > - > Day Master > band > -
+ADDED NOT IN SPEC code.CodexScreen.ref > - > Day Master > no_band > -
+ADDED NOT IN SPEC code.CodexScreen.ref > - > Life Chapters > - > -
+ADDED NOT IN SPEC code.CodexScreen.ref > - > The Council > - > -
+ADDED NOT IN SPEC code.CodexScreen.ref > - > The Five Elements > dominant > -
+ADDED NOT IN SPEC code.CodexScreen.ref > - > The Five Elements > no_dominant > -
+ADDED NOT IN SPEC code.CodexScreen.ref > - > What is BaZi? > - > -
+ADDED NOT IN SPEC code.CodexScreen.ref > - > Yin / Yang Polarity > - > -
+ADDED NOT IN SPEC code.CompatB1.WHERE > - > Even > - > -
+ADDED NOT IN SPEC code.CompatB1.WHERE > - > Them, a little > - > -
+ADDED NOT IN SPEC code.CompatB1.WHERE > - > Them, clearly > - > -
+ADDED NOT IN SPEC code.CompatB1.WHERE > - > You, a little > - > -
+ADDED NOT IN SPEC code.CompatB1.WHERE > - > You, clearly > - > -
+ADDED NOT IN SPEC code.CompatB1.measuresHead > - > one > even > -
+ADDED NOT IN SPEC code.CompatB1.measuresHead > - > one > even_between > -
+ADDED NOT IN SPEC code.CompatB1.measuresHead > - > one > highest > -
+ADDED NOT IN SPEC code.CompatB1.measuresHead > - > one > they_give > -
+ADDED NOT IN SPEC code.CompatB1.measuresHead > - > one > they_lead > -
+ADDED NOT IN SPEC code.CompatB1.measuresHead > - > one > top_low > -
+ADDED NOT IN SPEC code.CompatB1.measuresHead > - > one > you_give > -
+ADDED NOT IN SPEC code.CompatB1.measuresHead > - > one > you_lead > -
+ADDED NOT IN SPEC code.MetricBars.stand_words > - > 1 > style > -
+ADDED NOT IN SPEC code.MetricBars.stand_words > - > 1 > trait > -
+ADDED NOT IN SPEC code.MetricBars.stand_words > - > 2 > style > -
+ADDED NOT IN SPEC code.MetricBars.stand_words > - > 2 > trait > -
+ADDED NOT IN SPEC code.MetricBars.stand_words > - > 3 > style > -
+ADDED NOT IN SPEC code.MetricBars.stand_words > - > 3 > trait > -
+ADDED NOT IN SPEC code.MetricBars.stand_words > - > 4 > style > -
+ADDED NOT IN SPEC code.MetricBars.stand_words > - > 4 > trait > -
+ADDED NOT IN SPEC code.MetricBars.stand_words > - > 5 > style > -
+ADDED NOT IN SPEC code.MetricBars.stand_words > - > 5 > trait > -
+ADDED NOT IN SPEC code.almanacResolve.LIFT_WORD > - > Even > - > -
+ADDED NOT IN SPEC code.almanacResolve.LIFT_WORD > - > Leans against you > - > -
+ADDED NOT IN SPEC code.almanacResolve.LIFT_WORD > - > Leans with you > - > -
+ADDED NOT IN SPEC code.almanacResolve.LIFT_WORD > - > Lifts you > - > -
+ADDED NOT IN SPEC code.almanacResolve.LIFT_WORD > - > Weighs on you > - > -
+ADDED NOT IN SPEC code.almanacResolve.ahead > - > one > decade > -
+ADDED NOT IN SPEC code.almanacResolve.ahead > - > one > gate > -
+ADDED NOT IN SPEC code.almanacResolve.ahead > - > one > year > -
+ADDED NOT IN SPEC code.almanacResolve.landing_clause > - > one > - > -
+ADDED NOT IN SPEC code.compatMetrics.TIE_WORD > - > bind > verb > -
+ADDED NOT IN SPEC code.compatMetrics.TIE_WORD > - > bind > word > -
+ADDED NOT IN SPEC code.compatMetrics.TIE_WORD > - > clash > verb > -
+ADDED NOT IN SPEC code.compatMetrics.TIE_WORD > - > clash > word > -
+ADDED NOT IN SPEC code.compatMetrics.TIE_WORD > - > harm > verb > -
+ADDED NOT IN SPEC code.compatMetrics.TIE_WORD > - > harm > word > -
+ADDED NOT IN SPEC code.compatMetrics.TIE_WORD > - > join > verb > -
+ADDED NOT IN SPEC code.compatMetrics.TIE_WORD > - > join > word > -
+ADDED NOT IN SPEC code.compatMetrics.TIE_WORD > - > punish > verb > -
+ADDED NOT IN SPEC code.compatMetrics.TIE_WORD > - > punish > word > -
+ADDED NOT IN SPEC code.compatMetrics.TIE_WORD > - > repeat > verb > -
+ADDED NOT IN SPEC code.compatMetrics.TIE_WORD > - > repeat > word > -
+ADDED NOT IN SPEC code.compatMetrics.TIE_WORD > - > same > verb > -
+ADDED NOT IN SPEC code.compatMetrics.TIE_WORD > - > same > word > -
+ADDED NOT IN SPEC code.compatMetrics.facts > - > chemistry > element_checks > -
+ADDED NOT IN SPEC code.compatMetrics.facts > - > chemistry > peach > -
+ADDED NOT IN SPEC code.compatMetrics.facts > - > chemistry > polarity_opposite > -
+ADDED NOT IN SPEC code.compatMetrics.facts > - > chemistry > same_sign > -
+ADDED NOT IN SPEC code.compatMetrics.facts > - > chemistry > stems_pair > -
+ADDED NOT IN SPEC code.compatMetrics.facts > - > comfort > element_checks > -
+ADDED NOT IN SPEC code.compatMetrics.facts > - > comfort > element_feeds > -
+ADDED NOT IN SPEC code.compatMetrics.facts > - > comfort > same_element > -
+ADDED NOT IN SPEC code.compatMetrics.facts > - > comfort > same_polarity > -
+ADDED NOT IN SPEC code.compatMetrics.facts > - > comfort > tie_year > -
+ADDED NOT IN SPEC code.compatMetrics.facts > - > gives > even > -
+ADDED NOT IN SPEC code.compatMetrics.facts > - > gives > they_carry > -
+ADDED NOT IN SPEC code.compatMetrics.facts > - > gives > you_carry > -
+ADDED NOT IN SPEC code.compatMetrics.facts > - > growth > carries > -
+ADDED NOT IN SPEC code.compatMetrics.facts > - > growth > carries_little > -
+ADDED NOT IN SPEC code.compatMetrics.facts > - > growth > carries_some > -
+ADDED NOT IN SPEC code.compatMetrics.facts > - > growth > element_feeds > -
+ADDED NOT IN SPEC code.compatMetrics.facts > - > growth > tie_month > -
+ADDED NOT IN SPEC code.compatMetrics.facts > - > lasting > clashes_many > -
+ADDED NOT IN SPEC code.compatMetrics.facts > - > lasting > clashes_one > -
+ADDED NOT IN SPEC code.compatMetrics.facts > - > lasting > joins_many > -
+ADDED NOT IN SPEC code.compatMetrics.facts > - > lasting > joins_one > -
+ADDED NOT IN SPEC code.compatMetrics.facts > - > lasting > lean_same > -
+ADDED NOT IN SPEC code.compatMetrics.facts > - > lasting > more_even_both > -
+ADDED NOT IN SPEC code.compatMetrics.facts > - > lasting > more_even_one > -
+ADDED NOT IN SPEC code.compatMetrics.facts > - > lasting > seats_alone > -
+ADDED NOT IN SPEC code.compatMetrics.facts > - > leads > fuel > -
+ADDED NOT IN SPEC code.compatMetrics.facts > - > leads > they_check > -
+ADDED NOT IN SPEC code.compatMetrics.facts > - > leads > they_yang > -
+ADDED NOT IN SPEC code.compatMetrics.facts > - > leads > you_check > -
+ADDED NOT IN SPEC code.compatMetrics.facts > - > leads > you_yang > -
+ADDED NOT IN SPEC code.compatMetrics.facts > - > trust > carries > -
+ADDED NOT IN SPEC code.compatMetrics.facts > - > trust > day_alone > -
+ADDED NOT IN SPEC code.compatMetrics.facts > - > trust > stems_pair > -
+ADDED NOT IN SPEC code.compatMetrics.facts > - > trust > tie_day > -
+ADDED NOT IN SPEC code.compatMetrics.labels > - > chemistry > label > -
+ADDED NOT IN SPEC code.compatMetrics.labels > - > comfort > label > -
+ADDED NOT IN SPEC code.compatMetrics.labels > - > gives > ends.1 > -
+ADDED NOT IN SPEC code.compatMetrics.labels > - > gives > ends.2 > -
+ADDED NOT IN SPEC code.compatMetrics.labels > - > gives > label > -
+ADDED NOT IN SPEC code.compatMetrics.labels > - > growth > label > -
+ADDED NOT IN SPEC code.compatMetrics.labels > - > lasting > label > -
+ADDED NOT IN SPEC code.compatMetrics.labels > - > leads > ends.1 > -
+ADDED NOT IN SPEC code.compatMetrics.labels > - > leads > ends.2 > -
+ADDED NOT IN SPEC code.compatMetrics.labels > - > leads > label > -
+ADDED NOT IN SPEC code.compatMetrics.labels > - > trust > label > -
+ADDED NOT IN SPEC code.dayMetrics.STAGE_EN > - > 临官 > - > -
+ADDED NOT IN SPEC code.dayMetrics.STAGE_EN > - > 养 > - > -
+ADDED NOT IN SPEC code.dayMetrics.STAGE_EN > - > 冠带 > - > -
+ADDED NOT IN SPEC code.dayMetrics.STAGE_EN > - > 墓 > - > -
+ADDED NOT IN SPEC code.dayMetrics.STAGE_EN > - > 帝旺 > - > -
+ADDED NOT IN SPEC code.dayMetrics.STAGE_EN > - > 死 > - > -
+ADDED NOT IN SPEC code.dayMetrics.STAGE_EN > - > 沐浴 > - > -
+ADDED NOT IN SPEC code.dayMetrics.STAGE_EN > - > 病 > - > -
+ADDED NOT IN SPEC code.dayMetrics.STAGE_EN > - > 绝 > - > -
+ADDED NOT IN SPEC code.dayMetrics.STAGE_EN > - > 胎 > - > -
+ADDED NOT IN SPEC code.dayMetrics.STAGE_EN > - > 衰 > - > -
+ADDED NOT IN SPEC code.dayMetrics.STAGE_EN > - > 长生 > - > -
+ADDED NOT IN SPEC code.dayMetrics.facts > - > closeness > day_alone > -
+ADDED NOT IN SPEC code.dayMetrics.facts > - > closeness > god > -
+ADDED NOT IN SPEC code.dayMetrics.facts > - > closeness > peach > -
+ADDED NOT IN SPEC code.dayMetrics.facts > - > closeness > phoenix > -
+ADDED NOT IN SPEC code.dayMetrics.facts > - > closeness > stem_pairs > -
+ADDED NOT IN SPEC code.dayMetrics.facts > - > closeness > tie_day > -
+ADDED NOT IN SPEC code.dayMetrics.facts > - > drive > day_clash > -
+ADDED NOT IN SPEC code.dayMetrics.facts > - > drive > lift_even > -
+ADDED NOT IN SPEC code.dayMetrics.facts > - > drive > lift_grows > -
+ADDED NOT IN SPEC code.dayMetrics.facts > - > drive > lift_weighs > -
+ADDED NOT IN SPEC code.dayMetrics.facts > - > drive > stage > -
+ADDED NOT IN SPEC code.dayMetrics.facts > - > drive > void > -
+ADDED NOT IN SPEC code.dayMetrics.facts > - > mind > god_measured > -
+ADDED NOT IN SPEC code.dayMetrics.facts > - > mind > god_quick > -
+ADDED NOT IN SPEC code.dayMetrics.facts > - > mind > lean_measured > -
+ADDED NOT IN SPEC code.dayMetrics.facts > - > mind > lean_quick > -
+ADDED NOT IN SPEC code.dayMetrics.facts > - > mind > scholar > -
+ADDED NOT IN SPEC code.dayMetrics.facts > - > mind > under_measured > -
+ADDED NOT IN SPEC code.dayMetrics.facts > - > mind > under_mixed > -
+ADDED NOT IN SPEC code.dayMetrics.facts > - > mind > under_quick > -
+ADDED NOT IN SPEC code.dayMetrics.facts > - > mood > god > -
+ADDED NOT IN SPEC code.dayMetrics.facts > - > mood > noble > -
+ADDED NOT IN SPEC code.dayMetrics.facts > - > mood > stem_clashes > -
+ADDED NOT IN SPEC code.dayMetrics.facts > - > mood > stem_pairs > -
+ADDED NOT IN SPEC code.dayMetrics.facts > - > mood > tie_day > -
+ADDED NOT IN SPEC code.dayMetrics.facts > - > mood > tie_month > -
+ADDED NOT IN SPEC code.dayMetrics.facts > - > stamina > day_calm > -
+ADDED NOT IN SPEC code.dayMetrics.facts > - > stamina > god_draws > -
+ADDED NOT IN SPEC code.dayMetrics.facts > - > stamina > god_leaves > -
+ADDED NOT IN SPEC code.dayMetrics.facts > - > stamina > god_rests > -
+ADDED NOT IN SPEC code.dayMetrics.facts > - > stamina > stage > -
+ADDED NOT IN SPEC code.dayMetrics.facts > - > stamina > tie_day > -
+ADDED NOT IN SPEC code.dayMetrics.facts > - > stamina > tie_month > -
+ADDED NOT IN SPEC code.dayMetrics.facts > - > stamina > virtue > -
+ADDED NOT IN SPEC code.dayMetrics.labels > - > closeness > label > -
+ADDED NOT IN SPEC code.dayMetrics.labels > - > drive > label > -
+ADDED NOT IN SPEC code.dayMetrics.labels > - > mind > ends.1 > -
+ADDED NOT IN SPEC code.dayMetrics.labels > - > mind > ends.2 > -
+ADDED NOT IN SPEC code.dayMetrics.labels > - > mind > label > -
+ADDED NOT IN SPEC code.dayMetrics.labels > - > mood > label > -
+ADDED NOT IN SPEC code.dayMetrics.labels > - > stamina > label > -
+ADDED NOT IN SPEC code.depthResolve.STAR_GLOSS > - > guasu > - > -
+ADDED NOT IN SPEC code.depthResolve.STAR_GLOSS > - > guchen > - > -
+ADDED NOT IN SPEC code.depthResolve.STAR_GLOSS > - > hongluan > - > -
+ADDED NOT IN SPEC code.depthResolve.STAR_GLOSS > - > huagai > - > -
+ADDED NOT IN SPEC code.depthResolve.STAR_GLOSS > - > jiangxing > - > -
+ADDED NOT IN SPEC code.depthResolve.STAR_GLOSS > - > jiesha > - > -
+ADDED NOT IN SPEC code.depthResolve.STAR_GLOSS > - > jinyu > - > -
+ADDED NOT IN SPEC code.depthResolve.STAR_GLOSS > - > kongwang > - > -
+ADDED NOT IN SPEC code.depthResolve.STAR_GLOSS > - > kuigang > - > -
+ADDED NOT IN SPEC code.depthResolve.STAR_GLOSS > - > lu > - > -
+ADDED NOT IN SPEC code.depthResolve.STAR_GLOSS > - > taohua > - > -
+ADDED NOT IN SPEC code.depthResolve.STAR_GLOSS > - > tiande > - > -
+ADDED NOT IN SPEC code.depthResolve.STAR_GLOSS > - > tianxi > - > -
+ADDED NOT IN SPEC code.depthResolve.STAR_GLOSS > - > tianyi > - > -
+ADDED NOT IN SPEC code.depthResolve.STAR_GLOSS > - > wangshen > - > -
+ADDED NOT IN SPEC code.depthResolve.STAR_GLOSS > - > wenchang > - > -
+ADDED NOT IN SPEC code.depthResolve.STAR_GLOSS > - > yangren > - > -
+ADDED NOT IN SPEC code.depthResolve.STAR_GLOSS > - > yima > - > -
+ADDED NOT IN SPEC code.depthResolve.STAR_GLOSS > - > yuede > - > -
+ADDED NOT IN SPEC code.stars.STARS > - > guasu > en > -
+ADDED NOT IN SPEC code.stars.STARS > - > guasu > zh > -
+ADDED NOT IN SPEC code.stars.STARS > - > guchen > en > -
+ADDED NOT IN SPEC code.stars.STARS > - > guchen > zh > -
+ADDED NOT IN SPEC code.stars.STARS > - > hongluan > en > -
+ADDED NOT IN SPEC code.stars.STARS > - > hongluan > zh > -
+ADDED NOT IN SPEC code.stars.STARS > - > huagai > en > -
+ADDED NOT IN SPEC code.stars.STARS > - > huagai > zh > -
+ADDED NOT IN SPEC code.stars.STARS > - > jiangxing > en > -
+ADDED NOT IN SPEC code.stars.STARS > - > jiangxing > zh > -
+ADDED NOT IN SPEC code.stars.STARS > - > jiesha > en > -
+ADDED NOT IN SPEC code.stars.STARS > - > jiesha > zh > -
+ADDED NOT IN SPEC code.stars.STARS > - > jinyu > en > -
+ADDED NOT IN SPEC code.stars.STARS > - > jinyu > zh > -
+ADDED NOT IN SPEC code.stars.STARS > - > kongwang > en > -
+ADDED NOT IN SPEC code.stars.STARS > - > kongwang > zh > -
+ADDED NOT IN SPEC code.stars.STARS > - > kuigang > en > -
+ADDED NOT IN SPEC code.stars.STARS > - > kuigang > zh > -
+ADDED NOT IN SPEC code.stars.STARS > - > lu > en > -
+ADDED NOT IN SPEC code.stars.STARS > - > lu > zh > -
+ADDED NOT IN SPEC code.stars.STARS > - > taohua > en > -
+ADDED NOT IN SPEC code.stars.STARS > - > taohua > zh > -
+ADDED NOT IN SPEC code.stars.STARS > - > tiande > en > -
+ADDED NOT IN SPEC code.stars.STARS > - > tiande > zh > -
+ADDED NOT IN SPEC code.stars.STARS > - > tianxi > en > -
+ADDED NOT IN SPEC code.stars.STARS > - > tianxi > zh > -
+ADDED NOT IN SPEC code.stars.STARS > - > tianyi > en > -
+ADDED NOT IN SPEC code.stars.STARS > - > tianyi > zh > -
+ADDED NOT IN SPEC code.stars.STARS > - > wangshen > en > -
+ADDED NOT IN SPEC code.stars.STARS > - > wangshen > zh > -
+ADDED NOT IN SPEC code.stars.STARS > - > wenchang > en > -
+ADDED NOT IN SPEC code.stars.STARS > - > wenchang > zh > -
+ADDED NOT IN SPEC code.stars.STARS > - > yangren > en > -
+ADDED NOT IN SPEC code.stars.STARS > - > yangren > zh > -
+ADDED NOT IN SPEC code.stars.STARS > - > yima > en > -
+ADDED NOT IN SPEC code.stars.STARS > - > yima > zh > -
+ADDED NOT IN SPEC code.stars.STARS > - > yuede > en > -
+ADDED NOT IN SPEC code.stars.STARS > - > yuede > zh > -
+ADDED NOT IN SPEC tpl_hour_chip · pattern > - > one > - > -
+ADDED NOT IN SPEC tpl_relation_row · pattern > - > one > - > -

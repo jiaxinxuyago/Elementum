@@ -377,3 +377,7 @@ The owner, 06:21 UTC, 8 December, verbatim: "Budget the token left and see if we
 S5 built (`work/25/S5/`, commit `e1f537b3`, 8 variables, 42 words, two new station files tpl_journey and tpl_hour_finder). S4 built (`work/25/S4/`, 14 variables, 237 words, and the almanac tool's --adopt mended: on main it would drop every S4 key and lose 769 strings).
 
 06:26 UTC, 8 December: S6 built (`work/25/S6/`, 14 variables, 244 words in 9 station files beside their cards in the 00_ folders, the map tools taught to read station files there). Round 3 is built: S4, S5, S6, 36 variables and 523 words. The S4 builder merges them into one stack (`work/25/R3/`), then one checker.
+
+## Paused (06:37 UTC, 8 December)
+
+The owner, verbatim: "I am at 90% of my weekly limit". The director asked how to spend what was left. The owner chose, verbatim: "Save work, pause (Recommended)". Then, verbatim: "Save the memory and track it please, we will resume the session tomorrow". All agents stopped. Built but unchecked work saved on branches, not main: `claude/wip-b26-R3` (round 3 merged), `claude/wip-b26-S4`, `-S5`, `-S6`, `claude/wip-b26-L0`. Where to start again: `RESUME.md` in this folder.
