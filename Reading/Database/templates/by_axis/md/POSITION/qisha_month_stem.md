@@ -17,24 +17,24 @@
 
 | Key | Words |
 |---|---|
-| `term` | The General at the Month Gate |
-| `term_zh` | 七杀在月干 |
-| `gate` | Month Gate |
-| `slot_zh` | 月干 |
-| `slot_kind` | stem |
+| `term` · read-only | The General at the Month Gate |
+| `term_zh` · read-only | 七杀在月干 |
+| `gate` · read-only | Month Gate |
+| `slot_zh` · read-only | 月干 |
+| `slot_kind` · read-only | stem |
 | `domains[0]` | Career |
 | `domains[1]` | Social |
-| `defline` | The General stands at your Month Gate, in plain view. At work people see someone who can handle pressure. |
-| `reading` | In study and at work you meet pressure head on, and you step forward when a task turns hard. You stay level when things go wrong, and people trust you with serious work sooner than your age suggests. The cost is that you take on more than your share, and teachers and managers get used to handing it to you. |
-| `teaser` | You give off command at work before you speak, and you choose jobs with real stakes. You rise fastest in the places where others crack. |
-| `domain_readings.Career` | You are drawn to high-stakes work like operations, crises and leading under strain. You take the task nobody wants and finish it, and that is how your name spreads. Your strength goes furthest on the battles worth it, with the skirmishes left to others. You build real authority one finished crisis at a time. |
-| `domain_readings.Social` | You earn respect from colleagues first and warmth second, and you build your working circle from proven people. Your intensity scares off casual people and draws in the serious ones. You keep one irreverent friend close by, a court jester you trust to laugh at you. |
+| `defline` · read-only | The General stands at your Month Gate, in plain view. At work people see someone who can handle pressure. |
+| `reading` · read-only | In study and at work you meet pressure head on, and you step forward when a task turns hard. You stay level when things go wrong, and people trust you with serious work sooner than your age suggests. The cost is that you take on more than your share, and teachers and managers get used to handing it to you. |
+| `teaser` · read-only | You give off command at work before you speak, and you choose jobs with real stakes. You rise fastest in the places where others crack. |
+| `domain_readings.Career` · read-only | You are drawn to high-stakes work like operations, crises and leading under strain. You take the task nobody wants and finish it, and that is how your name spreads. Your strength goes furthest on the battles worth it, with the skirmishes left to others. You build real authority one finished crisis at a time. |
+| `domain_readings.Social` · read-only | You earn respect from colleagues first and warmth second, and you build your working circle from proven people. Your intensity scares off casual people and draws in the serious ones. You keep one irreverent friend close by, a court jester you trust to laugh at you. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | You trust the colleagues and classmates who shared hard projects with you, and they stay loyal because that loyalty was earned under fire. If your parents worry about your workload in these years, your results reassure them more than your schedule does. |
-| `turn_catalyst` | You hold this side of yourself back and let others make the hard calls at work that you could make. Take charge of one difficult job this quarter. |
-| `turn_friction` | When command takes over, you run your days like an operation and manage meetings, people and even your evenings. Stand down fully one day a week. |
-| `shadow_line` | At your most driven you cannot switch off, and resting feels to you like deserting your post. |
-| `health_line` | You run on adrenaline at work, and it taxes you as it fuels you. When you wind down as professionally as you perform, your body repays the discipline. |
+| `relations` · read-only | You trust the colleagues and classmates who shared hard projects with you, and they stay loyal because that loyalty was earned under fire. If your parents worry about your workload in these years, your results reassure them more than your schedule does. |
+| `turn_catalyst` · read-only | You hold this side of yourself back and let others make the hard calls at work that you could make. Take charge of one difficult job this quarter. |
+| `turn_friction` · read-only | When command takes over, you run your days like an operation and manage meetings, people and even your evenings. Stand down fully one day a week. |
+| `shadow_line` · read-only | At your most driven you cannot switch off, and resting feels to you like deserting your post. |
+| `health_line` · read-only | You run on adrenaline at work, and it taxes you as it fuels you. When you wind down as professionally as you perform, your body repays the discipline. |
 | `domain_climb.Career.headline` | Pressure is where your career is made. |
 | `domain_climb.Career.recognition` | You are given the urgent problem, the team in trouble or the deadline that cannot slip. You stay steady when others panic, and your managers answer by handing you more than your position covers, a load that keeps growing. You are at your calmest when the stakes are highest, and a quiet week makes you restless. |
 | `domain_climb.Career.lived` | Since your late teens you have been the one who kept a cool head in the hard moments, the exam week or the emergency at a first job. You have been trusted with more after the worst weeks, each time for staying level when the work was close to collapse. |

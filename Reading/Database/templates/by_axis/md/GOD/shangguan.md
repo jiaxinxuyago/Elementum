@@ -17,31 +17,31 @@
 | Key | Words |
 |---|---|
 | `persona_name` | The Virtuoso |
-| `domains[0]` | Talent |
-| `domains[1]` | Performance |
-| `domains[2]` | Defiance |
-| `definition_line` | Cross-current output, brilliance made of what it meets |
-| `keyword` | Brilliance |
-| `charge` | fierce |
-| `pole_catalyst` | Spark |
-| `pole_friction` | Pushback |
+| `domains[0]` · read-only | Talent |
+| `domains[1]` · read-only | Performance |
+| `domains[2]` · read-only | Defiance |
+| `definition_line` · read-only | Cross-current output, brilliance made of what it meets |
+| `keyword` · read-only | Brilliance |
+| `charge` · read-only | fierce |
+| `pole_catalyst` · read-only | Spark |
+| `pole_friction` · read-only | Pushback |
 | `adj_catalyst[0]` | Dazzling |
 | `adj_catalyst[1]` | Unruly |
 | `adj_catalyst[2]` | Rule-breaking |
 | `adj_friction[0]` | Rebellious |
 | `adj_friction[1]` | Over-exposed |
 | `adj_friction[2]` | Biting |
-| `face_kw[0]` | Brilliant |
-| `face_kw[1]` | Unruly |
-| `face_kw[2]` | Daring |
-| `face_teaser` | You dazzle when you break form. The same spark that wins the crowd can unsettle the ones who run it. You’d rather be brilliant than merely correct, and often you’re both. The craft is aiming it where invention is wanted, not just where rules happen to be. |
-| `family_brief` | your output & expression |
-| `family_clause` | how you meet and remake the world |
-| `family_element.appetite` | brilliance, invention, and expression that bends the rules |
-| `family_element.notAlone` | not talent alone, but everything you shape and send outward |
-| `ruling_domains[0]` | Mind |
-| `ruling_domains[1]` | Career |
-| `ruling_domains[2]` | Social |
+| `face_kw[0]` · read-only | Brilliant |
+| `face_kw[1]` · read-only | Unruly |
+| `face_kw[2]` · read-only | Daring |
+| `face_teaser` · read-only | You dazzle when you break form. The same spark that wins the crowd can unsettle the ones who run it. You’d rather be brilliant than merely correct, and often you’re both. The craft is aiming it where invention is wanted, not just where rules happen to be. |
+| `family_brief` · read-only | your output & expression |
+| `family_clause` · read-only | how you meet and remake the world |
+| `family_element.appetite` · read-only | brilliance, invention, and expression that bends the rules |
+| `family_element.notAlone` · read-only | not talent alone, but everything you shape and send outward |
+| `ruling_domains[0]` · read-only | Mind |
+| `ruling_domains[1]` · read-only | Career |
+| `ruling_domains[2]` · read-only | Social |
 | `decade_lines.Social.helping.ahead` | You become more outspoken, and the people who enjoy a sharp voice seek you out. Soon you gather an audience of your own and lose patience with company that asks you to be quieter. |
 | `decade_lines.Social.helping.lived` | In company you were the lively one, quick with a joke and a sharp opinion. Sought out for your wit, you loved being heard. |
 | `decade_lines.Social.heavy.lived` | You lost friends over things you said aloud, and groups closed ranks after you spoke your mind. Among the ones who wanted the sharp voice, you found your people, who laughed where others took offence. |

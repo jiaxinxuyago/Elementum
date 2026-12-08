@@ -35,4 +35,3 @@ Fields that draw `STEM.stem_keywords`, each as `[UI Field] - [Var] - [AXIS] × [
 | **The Jewel** | 辛 | Refined · Discerning · Exacting | [`STEM/xin.md`](../../by_axis/md/STEM/xin.md) |
 | **The Ocean** | 壬 | Expansive · Fluid · Deep | [`STEM/ren.md`](../../by_axis/md/STEM/ren.md) |
 | **The Rain** | 癸 | Intuitive · Subtle · Attuned | [`STEM/gui.md`](../../by_axis/md/STEM/gui.md) |
-<!-- view seal 8e0a08f0b930 5a3ae3b0221f62b61c0ae3b0d05d2cb2e3b0bb75e3b05da0e3b050fc18247ee9e3b0c28de3b09039e3b0c2e5e3b0fbbee3b0dada4da17c3e5bf501141fa5e238c09539e1b46b6ae4f5fde3b0 -->

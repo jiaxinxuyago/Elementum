@@ -67,4 +67,3 @@ One row a member.
 | `month` | Month Gate · The Rising Chapter | written |
 | `day` | Day Gate · The Home Chapter | written |
 | `hour` | Hour Gate · The Late Chapter | written |
-<!-- view seal 31ea1e42b42f 3de8e3b08814e3b05da0e3b02cb2e3b08c834199c31b1a83e23054bcc1dc5b80574d5bbcc9d18d4d4c788b843c7f3114fafde3b0ecafe3b007d7e3b0148a987be067039e519adb62ffeb4e0069c8a8db4b1c4172a054ae694839c6cfc42ccc69c1c16c5e880db3664d105526717c4e302764428ee3b06472e3b0e3dae3b0c62c23cca60d64fbeb50701ce3b0 -->

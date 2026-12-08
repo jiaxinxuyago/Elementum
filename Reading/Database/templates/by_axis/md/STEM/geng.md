@@ -23,99 +23,99 @@
 | `stem_keywords[0]` | Direct |
 | `stem_keywords[1]` | Decisive |
 | `stem_keywords[2]` | Sharp |
-| `pinyin_display` | GĒNG · YANG METAL |
+| `pinyin_display` · read-only | GĒNG · YANG METAL |
 | `dm_claims[0]` | Being vague feels worse to you than being wrong. |
 | `dm_claims[1]` | People come to you when they need the unsoftened truth. |
 | `dm_mechanism` | Yang Metal tempered by spring wood, strength that grew against resistance, not in its absence. |
 | `gifts[0].phrase` | Never looks tired |
-| `gifts[0].dim` | running low |
-| `gifts[0].door` | body |
-| `gifts[0].face` | echo |
-| `gifts[0].echo_of` | 金_金.function.definition_catalyst |
+| `gifts[0].dim` · read-only | running low |
+| `gifts[0].door` · read-only | body |
+| `gifts[0].face` · read-only | echo |
+| `gifts[0].echo_of` · read-only | 金_金.function.definition_catalyst |
 | `gifts[0].desc` | You keep your shape long after the fuel is low. Nobody sees you run down, because the line stays straight while it happens. |
 | `gifts[1].phrase` | Finishes properly |
-| `gifts[1].dim` | at work |
-| `gifts[1].door` | body |
-| `gifts[1].face` | wide |
-| `gifts[1].echo_of` | 金_金.function.definition_catalyst |
+| `gifts[1].dim` · read-only | at work |
+| `gifts[1].door` · read-only | body |
+| `gifts[1].face` · read-only | wide |
+| `gifts[1].echo_of` · read-only | 金_金.function.definition_catalyst |
 | `gifts[1].desc` | You take longer to call something done, and it shows. What leaves your hands doesn't come back for fixing. |
 | `gifts[2].phrase` | First-handshake read |
-| `gifts[2].dim` | first impressions |
-| `gifts[2].door` | mind |
-| `gifts[2].face` | echo |
-| `gifts[2].echo_of` | 金_土.function.definition_catalyst |
+| `gifts[2].dim` · read-only | first impressions |
+| `gifts[2].door` · read-only | mind |
+| `gifts[2].face` · read-only | echo |
+| `gifts[2].echo_of` · read-only | 金_土.function.definition_catalyst |
 | `gifts[2].desc` | Ten minutes in, you know who they are. Years of quiet watching went in first, and it comes back as judgment. Months later everyone else catches up to the handshake. |
 | `gifts[3].phrase` | Practices alone |
-| `gifts[3].dim` | practice |
-| `gifts[3].door` | mind |
-| `gifts[3].face` | wide |
-| `gifts[3].echo_of` | 金_土.carry.wide |
+| `gifts[3].dim` · read-only | practice |
+| `gifts[3].door` · read-only | mind |
+| `gifts[3].face` · read-only | wide |
+| `gifts[3].echo_of` · read-only | 金_土.carry.wide |
 | `gifts[3].desc` | The skill arrives finished. Nobody saw the quiet months of practice behind it, and you like it that way. |
 | `gifts[4].phrase` | No dressed-up answers |
-| `gifts[4].dim` | communication |
-| `gifts[4].door` | expression |
-| `gifts[4].face` | echo |
-| `gifts[4].echo_of` | 金_水.function.definition_catalyst |
+| `gifts[4].dim` · read-only | communication |
+| `gifts[4].door` · read-only | expression |
+| `gifts[4].face` · read-only | echo |
+| `gifts[4].echo_of` · read-only | 金_水.function.definition_catalyst |
 | `gifts[4].desc` | What is inside you moves outward without forcing. When you speak, you say the thing the table has been talking around, and the answer comes back plain. |
 | `gifts[5].phrase` | Plays the long game |
-| `gifts[5].dim` | trimming a plan |
-| `gifts[5].door` | action |
-| `gifts[5].face` | echo |
-| `gifts[5].echo_of` | 金_木.function.definition_catalyst |
+| `gifts[5].dim` · read-only | trimming a plan |
+| `gifts[5].door` · read-only | action |
+| `gifts[5].face` · read-only | echo |
+| `gifts[5].echo_of` · read-only | 金_木.function.definition_catalyst |
 | `gifts[5].desc` | You cut so the thing can grow. What you plant and keep cutting back, money, skill, trust, comes back with interest because you never let it sprawl. |
 | `gifts[6].phrase` | Crisis performer |
-| `gifts[6].dim` | under pressure |
-| `gifts[6].door` | order |
-| `gifts[6].face` | echo |
-| `gifts[6].echo_of` | 金_火.function.definition_catalyst |
+| `gifts[6].dim` · read-only | under pressure |
+| `gifts[6].door` · read-only | order |
+| `gifts[6].face` · read-only | echo |
+| `gifts[6].echo_of` · read-only | 金_火.function.definition_catalyst |
 | `gifts[6].desc` | The day everything breaks is the day you are calmest. Others freeze. You are already cutting the problem into pieces that can be solved. |
 | `shadows[0].phrase` | Tense all over |
-| `shadows[0].dim` | unspent discipline |
-| `shadows[0].door` | body |
-| `shadows[0].face` | echo |
-| `shadows[0].echo_of` | 金_金.function.definition_friction |
+| `shadows[0].dim` · read-only | unspent discipline |
+| `shadows[0].door` · read-only | body |
+| `shadows[0].face` · read-only | echo |
+| `shadows[0].echo_of` · read-only | 金_金.function.definition_friction |
 | `shadows[0].desc` | Discipline with nothing to spend itself on turns into tension. It lives in your shoulders and your jaw, and people read it before you speak. |
 | `shadows[1].phrase` | Never reconsiders |
-| `shadows[1].dim` | second chances |
-| `shadows[1].door` | body |
-| `shadows[1].face` | excess |
-| `shadows[1].echo_of` | 金_金.carry.excess |
+| `shadows[1].dim` · read-only | second chances |
+| `shadows[1].door` · read-only | body |
+| `shadows[1].face` · read-only | excess |
+| `shadows[1].echo_of` · read-only | 金_金.carry.excess |
 | `shadows[1].desc` | Once you have decided what something is, it stays that way. The person who grew, the plan that improved, the second chance that was earned, they all arrive at a door already shut. |
 | `shadows[2].phrase` | Lives inside plans |
-| `shadows[2].dim` | testing the plan |
-| `shadows[2].door` | mind |
-| `shadows[2].face` | echo |
-| `shadows[2].echo_of` | 金_土.function.definition_friction |
+| `shadows[2].dim` · read-only | testing the plan |
+| `shadows[2].door` · read-only | mind |
+| `shadows[2].face` · read-only | echo |
+| `shadows[2].echo_of` · read-only | 金_土.function.definition_friction |
 | `shadows[2].desc` | The plan is complete down to the week, and it has been complete for a year. Living inside it is easier than testing it. |
 | `shadows[3].phrase` | Overprepared |
-| `shadows[3].dim` | showing the work |
-| `shadows[3].door` | mind |
-| `shadows[3].face` | excess |
-| `shadows[3].echo_of` | 金_土.carry.excess |
+| `shadows[3].dim` · read-only | showing the work |
+| `shadows[3].door` · read-only | mind |
+| `shadows[3].face` · read-only | excess |
+| `shadows[3].echo_of` · read-only | 金_土.carry.excess |
 | `shadows[3].desc` | Fed past use, the edge stalls. Everything goes in and nothing comes out, and the brooding gets mistaken for depth. |
 | `shadows[4].phrase` | No filter |
-| `shadows[4].dim` | saying too much |
-| `shadows[4].door` | expression |
-| `shadows[4].face` | echo |
-| `shadows[4].echo_of` | 金_水.function.definition_friction |
+| `shadows[4].dim` · read-only | saying too much |
+| `shadows[4].door` · read-only | expression |
+| `shadows[4].face` · read-only | echo |
+| `shadows[4].echo_of` · read-only | 金_水.function.definition_friction |
 | `shadows[4].desc` | Talent with no banks runs into snacks, scrolling, remarks that cut deeper than you meant, and half-made things. Nothing is wrong, exactly. That is the problem. |
 | `shadows[5].phrase` | Spins its wheels |
-| `shadows[5].dim` | trimming |
-| `shadows[5].door` | action |
-| `shadows[5].face` | echo |
-| `shadows[5].echo_of` | 金_木.function.definition_friction |
+| `shadows[5].dim` · read-only | trimming |
+| `shadows[5].door` · read-only | action |
+| `shadows[5].face` · read-only | echo |
+| `shadows[5].echo_of` · read-only | 金_木.function.definition_friction |
 | `shadows[5].desc` | Effort goes wherever the branches already point: old ground held too hard, new shoots started too freely. The season ends with plenty of motion and nothing brought in. |
 | `shadows[6].phrase` | Own harshest critic |
-| `shadows[6].dim` | self-worth |
-| `shadows[6].door` | order |
-| `shadows[6].face` | echo |
-| `shadows[6].echo_of` | 金_火.function.definition_friction |
+| `shadows[6].dim` · read-only | self-worth |
+| `shadows[6].door` · read-only | order |
+| `shadows[6].face` · read-only | echo |
+| `shadows[6].echo_of` · read-only | 金_火.function.definition_friction |
 | `shadows[6].desc` | Every rule runs hot and every moment is an emergency. The standard presses down on people first, then hardest on you. Finishing and feeling finished are two different days. |
-| `door_note.body` | Metal |
-| `door_note.mind` | Earth |
-| `door_note.expression` | Water |
-| `door_note.action` | Wood |
-| `door_note.order` | Fire |
+| `door_note.body` · read-only | Metal |
+| `door_note.mind` · read-only | Earth |
+| `door_note.expression` · read-only | Water |
+| `door_note.action` · read-only | Wood |
+| `door_note.order` · read-only | Fire |
 | `yourNature_desc` | You put the truth ahead of your own comfort, and usually ahead of your own company. People keep the clarity you hand them and stay careful around the edge it came from. You carry the cost of that yourself, and you have not shown anyone what it comes to. |
 | `dm_overview` | The Blade is Yang Metal, the metal that has already been through fire. It arrives with autumn, the season that ends what summer started, and it does the harvest's honest arithmetic, deciding what was worth growing. Kept plain and kept sharp, it is drawn once, only for the true thing. Between wars it hangs on the wall and says nothing, which is its own kind of speech. |
 | `who` · read-only | (no words yet) |

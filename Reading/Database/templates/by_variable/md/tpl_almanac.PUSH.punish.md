@@ -39,4 +39,3 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_almanac.
 | `month` Month Gate · The Rising Chapter | written |   | `PUSH · punish.month` | The same complaint at work returns today. Read your day. |
 | `day` Day Gate · The Home Chapter | written |   | `PUSH · punish.day` | An old friction at home returns today. Read your day. |
 | `hour` Hour Gate · The Late Chapter | written |   | `PUSH · punish.hour` | An old sticking point with someone younger returns. Read your day. |
-<!-- view seal 1704a72cb49a 2a2ae3b08814e3b05da0e3b02cb2e3b08c83419950d63556ad5554bcc1dc0ad3574d874d175f8d4d4c78262115843c7f62bc3325e3b0ecafe3b0d6a6e3b06472e3b0d360e3b0735c12af82efaa877cdadd30e3b0 -->

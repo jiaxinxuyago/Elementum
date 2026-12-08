@@ -17,24 +17,24 @@
 
 | Key | Words |
 |---|---|
-| `term` | The Twin inside the Hour Gate |
-| `term_zh` | 比肩在时支 |
-| `gate` | Hour Gate |
-| `slot_zh` | 时支 |
-| `slot_kind` | branch |
+| `term` · read-only | The Twin inside the Hour Gate |
+| `term_zh` · read-only | 比肩在时支 |
+| `gate` · read-only | Hour Gate |
+| `slot_zh` · read-only | 时支 |
+| `slot_kind` · read-only | branch |
 | `domains[0]` | Family |
 | `domains[1]` | Growth |
-| `defline` | The Twin lives inside your Hour Gate. Your later years rest on a few people who treat you as their equal. |
-| `reading` | In your Late Chapter you keep company only where you are met as an equal, with old friends and with younger people in your family or at work who talk to you as a peer. Dignity matters more to you than comfort, and you turn down help that comes with pity. The cost is the help you go without, and some weeks are harder than they needed to be. |
-| `teaser` | In later life you count on a few friends who turned into family, and you give that small circle your best hours. |
-| `domain_readings.Family` | You treat anyone who meets you level as kin, whatever the family tree says. At your table you put respect ahead of ceremony. You would rather the people after you argue with you as an equal than defer to you. |
-| `domain_readings.Growth` | You keep growing through two or three equals who argue with you and expect your best. They sharpen you more than any class. On your own you hold steady, and with them you keep improving. |
+| `defline` · read-only | The Twin lives inside your Hour Gate. Your later years rest on a few people who treat you as their equal. |
+| `reading` · read-only | In your Late Chapter you keep company only where you are met as an equal, with old friends and with younger people in your family or at work who talk to you as a peer. Dignity matters more to you than comfort, and you turn down help that comes with pity. The cost is the help you go without, and some weeks are harder than they needed to be. |
+| `teaser` · read-only | In later life you count on a few friends who turned into family, and you give that small circle your best hours. |
+| `domain_readings.Family` · read-only | You treat anyone who meets you level as kin, whatever the family tree says. At your table you put respect ahead of ceremony. You would rather the people after you argue with you as an equal than defer to you. |
+| `domain_readings.Growth` · read-only | You keep growing through two or three equals who argue with you and expect your best. They sharpen you more than any class. On your own you hold steady, and with them you keep improving. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | Your people are the equals you chose, old friends with a key to your door and newer companions who knock without ceremony. You keep that company close and let wider acquaintance go without regret. |
-| `turn_catalyst` | When this side of you runs low, you settle for company that talks down to you. Spend one evening this month with an equal. |
-| `turn_friction` | You seal your small circle so tightly that you vet newcomers until they give up. Leave one chair empty on purpose and see who sits down. |
-| `shadow_line` | You pick your people so strictly that your chosen few shrink to none, and you keep your dignity at the cost of your company. |
-| `health_line` | Company keeps your body going, and caring for your friendships is caring for your health. A walk with a friend does more for you than an hour alone. |
+| `relations` · read-only | Your people are the equals you chose, old friends with a key to your door and newer companions who knock without ceremony. You keep that company close and let wider acquaintance go without regret. |
+| `turn_catalyst` · read-only | When this side of you runs low, you settle for company that talks down to you. Spend one evening this month with an equal. |
+| `turn_friction` · read-only | You seal your small circle so tightly that you vet newcomers until they give up. Leave one chair empty on purpose and see who sits down. |
+| `shadow_line` · read-only | You pick your people so strictly that your chosen few shrink to none, and you keep your dignity at the cost of your company. |
+| `health_line` · read-only | Company keeps your body going, and caring for your friendships is caring for your health. A walk with a friend does more for you than an hour alone. |
 | `domain_climb.Family.headline` | Your family in later life is chosen as much as born. |
 | `domain_climb.Family.recognition` | You treat the people after you as equals, and you want them standing on their own more than leaning on you. To you being fussed over feels like being looked down on, and you keep a hard week to yourself and manage it alone. You keep your family close on level terms, each of you with a life of your own. |
 | `domain_climb.Family.lived` | In your Late Chapter you have made a family of your own choosing, old friends with a key and younger ones who meet you as a match. You have built that small circle yourself, and it has seen you through every bad patch without anyone taking charge of you. |

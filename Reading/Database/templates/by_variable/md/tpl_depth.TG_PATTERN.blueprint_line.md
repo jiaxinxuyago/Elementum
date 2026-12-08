@@ -45,4 +45,3 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_depth.js
 | `shi_shang_sheng_cai` 食伤生财 | written |   | `TG_PATTERN shi_shang_sheng_cai · blueprint_line` | What you make sells without much pushing, and the best pay comes from projects you would have done for nothing. |
 | `cai_guan_xiang_sheng` 财官相生 | written |   | `TG_PATTERN cai_guan_xiang_sheng · blueprint_line` | Your good results keep earning you a bigger role, and promotion comes on your record more than on anything you ask for. |
 | `guan_yin_xiang_sheng` 官印相生 | written |   | `TG_PATTERN guan_yin_xiang_sheng · blueprint_line` | You rise slowly and cleanly inside the places that take you in, and each step up comes with something new to learn. |
-<!-- view seal 231d7958f7c1 8a78e3b08814e3b05da0e3b02cb2e3b08c834199439bb981593447c758ca0ad3574de8750ccd8d4d4c78dbd53c7fe53cbc2ae3b0ecafe3b007d7e3b01543e3b0979ce3b06926e3b0735c12afa1b73d3ccaead01a9d744e7e229b8b57dccce3b0 -->

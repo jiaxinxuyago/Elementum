@@ -17,9 +17,9 @@
 
 | Key | Words |
 |---|---|
-| `clauses.core` | Balanced — nothing to force; keep the mix. / Underfueled — it burns more than it takes in; refill it. |
-| `clauses.core_excess` | Overfueled — honor it, don't feed it further. |
-| `clauses.friction` | Already rich in you — more of it weighs the core; stop adding. |
-| `clauses.catalyst_missing` | Cast with none — borrow it daily · with {others}. |
-| `clauses.catalyst_thin` | Thin in you — worth feeding. |
-| `clauses.catalyst` | Give it more to shape. |
+| `clauses.core` · read-only | Balanced — nothing to force; keep the mix. / Underfueled — it burns more than it takes in; refill it. |
+| `clauses.core_excess` · read-only | Overfueled — honor it, don't feed it further. |
+| `clauses.friction` · read-only | Already rich in you — more of it weighs the core; stop adding. |
+| `clauses.catalyst_missing` · read-only | Cast with none — borrow it daily · with {others}. |
+| `clauses.catalyst_thin` · read-only | Thin in you — worth feeding. |
+| `clauses.catalyst` · read-only | Give it more to shape. |

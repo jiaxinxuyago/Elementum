@@ -17,26 +17,26 @@
 
 | Key | Words |
 |---|---|
-| `term` | The Sage at the Month Gate |
-| `term_zh` | 正印在月干 |
-| `gate` | Month Gate |
-| `slot_zh` | 月干 |
-| `slot_kind` | stem |
+| `term` · read-only | The Sage at the Month Gate |
+| `term_zh` · read-only | 正印在月干 |
+| `gate` · read-only | Month Gate |
+| `slot_zh` · read-only | 月干 |
+| `slot_kind` · read-only | stem |
 | `domains[0]` | Career |
 | `domains[1]` | Mind |
 | `domains[2]` | Social |
-| `defline` | The Sage stands at your Month Gate, in plain view. At work you are seen as the calm one who knows things. |
-| `reading` | The people above you at work take you seriously early, because you have the facts and a steady manner. Their trust moves your career through reputation and study more than through pushing, and you learn whatever they are willing to teach. You give a great deal of calm away, yet you are rarely the one anyone thinks to look after. |
-| `teaser` | At work you come across as someone worth believing, because you know your subject properly. You move up on your name and your study. |
-| `domain_readings.Career` | You pick up a new role at the side of someone senior, glad to be recommended rather than compete in the open. You give a manager who trusts you your full effort and hold back with one who keeps testing you. |
-| `domain_readings.Mind` | You learn by soaking things up, until study turns into instinct and people take your knowledge for your temperament. You underrate what you know, and a friend or a teacher has to point it out to you. You trust a fact once you have it from a good source, and you keep it for years. |
-| `domain_readings.Social` | Early in your working life you become the one people confide in, the colleague others consult, the friend who keeps secrets and the steady voice in every storm. The more senior you get, the bigger that role grows. The counsel table you keep has no closing time, and you leave it after everyone else has gone home. |
+| `defline` · read-only | The Sage stands at your Month Gate, in plain view. At work you are seen as the calm one who knows things. |
+| `reading` · read-only | The people above you at work take you seriously early, because you have the facts and a steady manner. Their trust moves your career through reputation and study more than through pushing, and you learn whatever they are willing to teach. You give a great deal of calm away, yet you are rarely the one anyone thinks to look after. |
+| `teaser` · read-only | At work you come across as someone worth believing, because you know your subject properly. You move up on your name and your study. |
+| `domain_readings.Career` · read-only | You pick up a new role at the side of someone senior, glad to be recommended rather than compete in the open. You give a manager who trusts you your full effort and hold back with one who keeps testing you. |
+| `domain_readings.Mind` · read-only | You learn by soaking things up, until study turns into instinct and people take your knowledge for your temperament. You underrate what you know, and a friend or a teacher has to point it out to you. You trust a fact once you have it from a good source, and you keep it for years. |
+| `domain_readings.Social` · read-only | Early in your working life you become the one people confide in, the colleague others consult, the friend who keeps secrets and the steady voice in every storm. The more senior you get, the bigger that role grows. The counsel table you keep has no closing time, and you leave it after everyone else has gone home. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | At work you are helped along by mentors who sponsor you and seniors who vouch for you. You become the next link in that line, backing others before you feel senior enough. |
-| `turn_catalyst` | If you study steadily but put off claiming it, your credentials sit unfinished. Finish one public qualification this year, because your name grows on paper. |
-| `turn_friction` | You counsel around the clock, the calm for your whole circle, and lose your own evenings. Post your hours and keep to them. |
-| `shadow_line` | Your credibility tips into caretaking, and everyone trusts you with their troubles while you trust nobody with yours. |
-| `health_line` | You spend real energy holding the calm for others. You get it back fastest on evenings when someone else cooks and you have nothing to solve. |
+| `relations` · read-only | At work you are helped along by mentors who sponsor you and seniors who vouch for you. You become the next link in that line, backing others before you feel senior enough. |
+| `turn_catalyst` · read-only | If you study steadily but put off claiming it, your credentials sit unfinished. Finish one public qualification this year, because your name grows on paper. |
+| `turn_friction` · read-only | You counsel around the clock, the calm for your whole circle, and lose your own evenings. Post your hours and keep to them. |
+| `shadow_line` · read-only | Your credibility tips into caretaking, and everyone trusts you with their troubles while you trust nobody with yours. |
+| `health_line` · read-only | You spend real energy holding the calm for others. You get it back fastest on evenings when someone else cooks and you have nothing to solve. |
 | `domain_climb.Career.headline` | Your career grows under the people who teach you. |
 | `domain_climb.Career.recognition` | You pick up a new role fastest with someone senior beside you, and within weeks you know what took them years. You learn best under someone's wing and rarely have to sell yourself, while open competition puts you off. You let your record speak for you and stay out of any scramble for attention. |
 | `domain_climb.Career.lived` | Older people at work have backed you since your late teens, vouched for you or quietly put your name forward. You have collected qualifications and references in those years that still carry weight wherever you apply, and you have needed to push less than most. |

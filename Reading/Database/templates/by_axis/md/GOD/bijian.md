@@ -17,31 +17,31 @@
 | Key | Words |
 |---|---|
 | `persona_name` | The Twin |
-| `domains[0]` | Peers |
-| `domains[1]` | Independence |
-| `domains[2]` | Self-reliance |
-| `definition_line` | Same nature, same register, the standard you hold yourself to |
-| `keyword` | Independence |
-| `charge` | steady |
-| `pole_catalyst` | Self-trust |
-| `pole_friction` | Isolation |
+| `domains[0]` · read-only | Peers |
+| `domains[1]` · read-only | Independence |
+| `domains[2]` · read-only | Self-reliance |
+| `definition_line` · read-only | Same nature, same register, the standard you hold yourself to |
+| `keyword` · read-only | Independence |
+| `charge` · read-only | steady |
+| `pole_catalyst` · read-only | Self-trust |
+| `pole_friction` · read-only | Isolation |
 | `adj_catalyst[0]` | Self-reliant |
 | `adj_catalyst[1]` | Steady |
 | `adj_catalyst[2]` | Unshakeable |
 | `adj_friction[0]` | Walled-off |
 | `adj_friction[1]` | Solitary |
 | `adj_friction[2]` | Immovable |
-| `face_kw[0]` | Independent |
-| `face_kw[1]` | Resolute |
-| `face_kw[2]` | Self-made |
-| `face_teaser` | You trust your own counsel first. Self-reliance is a strength, and now and then a wall others can’t get past. You begin without waiting for permission and finish without needing rescue. The art is knowing the moment standing alone costs more than it’s worth. |
-| `family_brief` | you |
-| `family_clause` | the self the other four energies turn around |
-| `family_element.appetite` | identity, autonomy, and the standard you hold yourself to |
-| `family_element.notAlone` | not pride alone, but the self the other four energies turn around |
-| `ruling_domains[0]` | Family |
-| `ruling_domains[1]` | Growth |
-| `ruling_domains[2]` | Social |
+| `face_kw[0]` · read-only | Independent |
+| `face_kw[1]` · read-only | Resolute |
+| `face_kw[2]` · read-only | Self-made |
+| `face_teaser` · read-only | You trust your own counsel first. Self-reliance is a strength, and now and then a wall others can’t get past. You begin without waiting for permission and finish without needing rescue. The art is knowing the moment standing alone costs more than it’s worth. |
+| `family_brief` · read-only | you |
+| `family_clause` · read-only | the self the other four energies turn around |
+| `family_element.appetite` · read-only | identity, autonomy, and the standard you hold yourself to |
+| `family_element.notAlone` · read-only | not pride alone, but the self the other four energies turn around |
+| `ruling_domains[0]` · read-only | Family |
+| `ruling_domains[1]` · read-only | Growth |
+| `ruling_domains[2]` · read-only | Social |
 | `decade_lines.Family.helping.lived` | At home you were level with your relatives, an equal whose voice counted as much as anyone's. Standing on your own feet, you let nobody in the family speak over you. |
 | `decade_lines.Family.helping.ahead` | You share the effort with your family, and each person carries a fair part of the load. As a matter of course, you pull your weight and meet every relative as one equal meets another. |
 | `decade_lines.Family.heavy.lived` | You held yourself apart at home, declining help and keeping your plans to yourself. Except with the relatives who matched you, you kept a distance that stayed quiet rather than cold. |

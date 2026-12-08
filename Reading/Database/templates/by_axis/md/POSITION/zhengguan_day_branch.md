@@ -17,24 +17,24 @@
 
 | Key | Words |
 |---|---|
-| `term` | The Magistrate inside the Day Gate |
-| `term_zh` | 正官在日支 |
-| `gate` | Day Gate |
-| `slot_zh` | 日支 |
-| `slot_kind` | branch |
+| `term` · read-only | The Magistrate inside the Day Gate |
+| `term_zh` · read-only | 正官在日支 |
+| `gate` · read-only | Day Gate |
+| `slot_zh` · read-only | 日支 |
+| `slot_kind` · read-only | branch |
 | `domains[0]` | Love |
 | `domains[1]` | Family |
-| `defline` | The Magistrate lives inside your Day Gate, the seat of your partner. You love seriously, with promises meant to last. |
-| `reading` | You want a partner whose word holds as firmly as yours, and you offer the same in return. You show care by keeping promises, so you judge someone from the start by what they do on ordinary days. Through your Home Chapter that seriousness turns part of your love into routine, and the warmth goes quiet before you notice. |
-| `teaser` | You are made for committed love, with promises kept on both sides. You steady once a bond is clear and settled, and you want romance with weight that stays. |
-| `domain_readings.Love` | With a partner you look for character first and chemistry a close second. You mark anniversaries, remember the small dates and keep up the little ceremonies that most couples let slide. Your love lives on the forms you keep, and when a partner treats them as optional you feel it at once. |
-| `domain_readings.Family` | You bring clear standards and shared duties to the people close to you, and others point to the way you run things as an example. Keeping things in order is how you show affection, even when nobody calls it that. Tenderness off the schedule comes to you less easily, and it is what the people around you want most. |
+| `defline` · read-only | The Magistrate lives inside your Day Gate, the seat of your partner. You love seriously, with promises meant to last. |
+| `reading` · read-only | You want a partner whose word holds as firmly as yours, and you offer the same in return. You show care by keeping promises, so you judge someone from the start by what they do on ordinary days. Through your Home Chapter that seriousness turns part of your love into routine, and the warmth goes quiet before you notice. |
+| `teaser` · read-only | You are made for committed love, with promises kept on both sides. You steady once a bond is clear and settled, and you want romance with weight that stays. |
+| `domain_readings.Love` · read-only | With a partner you look for character first and chemistry a close second. You mark anniversaries, remember the small dates and keep up the little ceremonies that most couples let slide. Your love lives on the forms you keep, and when a partner treats them as optional you feel it at once. |
+| `domain_readings.Family` · read-only | You bring clear standards and shared duties to the people close to you, and others point to the way you run things as an example. Keeping things in order is how you show affection, even when nobody calls it that. Tenderness off the schedule comes to you less easily, and it is what the people around you want most. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | You want a bond where you and a partner each rely on the other. The people close to a partner trust you early, because they see how seriously you take what you say. You keep courting long after the promise is made, since for you the promise is the frame and romance keeps it warm. |
-| `turn_catalyst` | When you hold back in love, you feel ready to commit and leave the promise unsaid. Say one promise aloud this month, since you love by building. |
-| `turn_friction` | You run your love life like an office once duty takes over, with everything filed correctly. Leave one evening a week unplanned and see what happens. |
-| `shadow_line` | You weigh a promise above the person you made it to, seeing to every duty and taking that person for granted. |
-| `health_line` | You keep your body to a timetable, with meals at set hours and a fixed bedtime. On the weeks it slips, you feel it in your energy first. |
+| `relations` · read-only | You want a bond where you and a partner each rely on the other. The people close to a partner trust you early, because they see how seriously you take what you say. You keep courting long after the promise is made, since for you the promise is the frame and romance keeps it warm. |
+| `turn_catalyst` · read-only | When you hold back in love, you feel ready to commit and leave the promise unsaid. Say one promise aloud this month, since you love by building. |
+| `turn_friction` · read-only | You run your love life like an office once duty takes over, with everything filed correctly. Leave one evening a week unplanned and see what happens. |
+| `shadow_line` · read-only | You weigh a promise above the person you made it to, seeing to every duty and taking that person for granted. |
+| `health_line` · read-only | You keep your body to a timetable, with meals at set hours and a fixed bedtime. On the weeks it slips, you feel it in your energy first. |
 | `domain_climb.Love.headline` | You love with promises, and you keep them. |
 | `domain_climb.Love.recognition` | You are drawn to a partner with clear values, someone who keeps their word and expects you to keep yours. Reliability is what love means to you, and you trust slowly, commit fully and find casual romance empty. You want a partner whose word you never have to check, and you give the same in return. |
 | `domain_climb.Love.lived` | So far in love you have made plans early and stood by every promise. You have become known as the one who follows through, and you have learned that a promise holds best with warmth inside it. |

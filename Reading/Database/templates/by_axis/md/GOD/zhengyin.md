@@ -17,31 +17,31 @@
 | Key | Words |
 |---|---|
 | `persona_name` | The Sage |
-| `domains[0]` | Knowledge |
-| `domains[1]` | Shelter |
-| `domains[2]` | Nurture |
-| `definition_line` | Nourishment that deepens without redirecting, the root that holds |
-| `keyword` | Care |
-| `charge` | gentle |
-| `pole_catalyst` | Wisdom |
-| `pole_friction` | Comfort |
+| `domains[0]` · read-only | Knowledge |
+| `domains[1]` · read-only | Shelter |
+| `domains[2]` · read-only | Nurture |
+| `definition_line` · read-only | Nourishment that deepens without redirecting, the root that holds |
+| `keyword` · read-only | Care |
+| `charge` · read-only | gentle |
+| `pole_catalyst` · read-only | Wisdom |
+| `pole_friction` · read-only | Comfort |
 | `adj_catalyst[0]` | Patient |
 | `adj_catalyst[1]` | Sheltering |
 | `adj_catalyst[2]` | Recharging |
 | `adj_friction[0]` | Passive |
 | `adj_friction[1]` | Over-protected |
 | `adj_friction[2]` | Inert |
-| `face_kw[0]` | Grounding |
-| `face_kw[1]` | Nurturing |
-| `face_kw[2]` | Patient |
-| `face_teaser` | You learn deeply and keep what you learn. Support, given or received, is never wasted on you. You’re nourished by what others hurry past, and steadied by roots that run long and quiet. The watch is for when “not ready yet” quietly becomes a place to stay. |
-| `family_brief` | your support & nourishment |
-| `family_clause` | the ground you’re built on |
-| `family_element.appetite` | learning, care, and the roots that steady you |
-| `family_element.notAlone` | not comfort alone, but everything that feeds and restores you |
-| `ruling_domains[0]` | Family |
-| `ruling_domains[1]` | Mind |
-| `ruling_domains[2]` | Health |
+| `face_kw[0]` · read-only | Grounding |
+| `face_kw[1]` · read-only | Nurturing |
+| `face_kw[2]` · read-only | Patient |
+| `face_teaser` · read-only | You learn deeply and keep what you learn. Support, given or received, is never wasted on you. You’re nourished by what others hurry past, and steadied by roots that run long and quiet. The watch is for when “not ready yet” quietly becomes a place to stay. |
+| `family_brief` · read-only | your support & nourishment |
+| `family_clause` · read-only | the ground you’re built on |
+| `family_element.appetite` · read-only | learning, care, and the roots that steady you |
+| `family_element.notAlone` · read-only | not comfort alone, but everything that feeds and restores you |
+| `ruling_domains[0]` · read-only | Family |
+| `ruling_domains[1]` · read-only | Mind |
+| `ruling_domains[2]` · read-only | Health |
 | `decade_lines.Family.heavy.lived` | You were sheltered by your family more than you needed, and the care came with expectations attached. Doing as you were asked, you kept the peace and held on to one thing you chose for yourself. |
 | `decade_lines.Family.heavy.ahead` | You accept family care that comes with conditions, and help arrives with a say in your choices. Keeping a way of your own without a quarrel, you hold steady, and the closeness survives the distance you need. |
 | `decade_lines.Family.helping.lived` | You had care and support all around you, from family who put your needs first and stepped in at the earliest sign of trouble. Feeling protected, you found the confidence to take on more than before. |

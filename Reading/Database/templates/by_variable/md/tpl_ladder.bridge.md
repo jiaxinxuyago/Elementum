@@ -42,4 +42,3 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_ladder.j
 |---|---|---|---|---|
 | `low_release` | written |   | `bridge.low_release` | There is little here, and your chart runs easier with it small. Leave it that way. |
 | `high_grow` | written |   | `bridge.high_grow` | You hold plenty, and your chart does well on it. Put it to use. |
-<!-- view seal 6b77446c1acf 8c43e3b08814e3b05da0e3b02cb2e3b08c834199f24db0345934d551ddf00ad3574dbecd7e008d4d4c78e3a83c7f33ffe3b0ecafe3b007d7e3b0634432e7f015c7d1e24ac667e3b0f7e0e3b01d93e3b0735c12af5f0dae50e3b0 -->

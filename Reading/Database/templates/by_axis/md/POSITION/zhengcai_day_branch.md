@@ -17,24 +17,24 @@
 
 | Key | Words |
 |---|---|
-| `term` | The Steward inside the Day Gate |
-| `term_zh` | 正财在日支 |
-| `gate` | Day Gate |
-| `slot_zh` | 日支 |
-| `slot_kind` | branch |
+| `term` · read-only | The Steward inside the Day Gate |
+| `term_zh` · read-only | 正财在日支 |
+| `gate` · read-only | Day Gate |
+| `slot_zh` · read-only | 日支 |
+| `slot_kind` · read-only | branch |
 | `domains[0]` | Love |
 | `domains[1]` | Family |
-| `defline` | The Steward lives inside your Day Gate, the seat of your partner. Your private life is built on steady, practical care. |
-| `reading` | You love by providing, with the bills paid and food in the cupboard on ordinary days. Steadiness is how you feel safe, and you want a partner who values upkeep as much as you do. The cost comes when care turns into chores, and the people around you stop hearing the love in them. The people you love come to rely on the calm you keep, which is what you are proudest of. |
-| `teaser` | You want a steady partner who keeps what you build and builds what you keep. You tend love the way you tend your savings, a little every week. |
-| `domain_readings.Love` | You are made for steady love, and for you romance is reliability with warmth in it, like a free evening kept clear at the end of a busy week. You show love through upkeep. The treats you plan alongside the chores are what let someone you love feel it. |
-| `domain_readings.Family` | You keep the place you live well stocked, with the bills covered and the cupboards full, and whoever stays with you feels safe without knowing why. You make yourself the steady point of the family. When trouble comes through, the people you love have somewhere to go, because you built it carefully. |
+| `defline` · read-only | The Steward lives inside your Day Gate, the seat of your partner. Your private life is built on steady, practical care. |
+| `reading` · read-only | You love by providing, with the bills paid and food in the cupboard on ordinary days. Steadiness is how you feel safe, and you want a partner who values upkeep as much as you do. The cost comes when care turns into chores, and the people around you stop hearing the love in them. The people you love come to rely on the calm you keep, which is what you are proudest of. |
+| `teaser` · read-only | You want a steady partner who keeps what you build and builds what you keep. You tend love the way you tend your savings, a little every week. |
+| `domain_readings.Love` · read-only | You are made for steady love, and for you romance is reliability with warmth in it, like a free evening kept clear at the end of a busy week. You show love through upkeep. The treats you plan alongside the chores are what let someone you love feel it. |
+| `domain_readings.Family` · read-only | You keep the place you live well stocked, with the bills covered and the cupboards full, and whoever stays with you feels safe without knowing why. You make yourself the steady point of the family. When trouble comes through, the people you love have somewhere to go, because you built it carefully. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | The right partner for you finds upkeep romantic and gives it back in kind. With someone like that you become the pair other people quietly lean on, and the little time you keep for love alone counts most. |
-| `turn_catalyst` | When you hold back on looking after money and upkeep, your days feel unsteady and you worry in silence. Sort out one overdue bill this week. |
-| `turn_friction` | You run your days like a list of jobs once upkeep takes over, and the spark goes out. Break one routine this week for something unplanned. |
-| `shadow_line` | Your caring turns into plain upkeep, and you keep everything perfect while nobody near you feels at ease. |
-| `health_line` | Regular meals and early nights keep your energy steady, and a week without them tires you fast. You sleep best on the days you finish what you planned. |
+| `relations` · read-only | The right partner for you finds upkeep romantic and gives it back in kind. With someone like that you become the pair other people quietly lean on, and the little time you keep for love alone counts most. |
+| `turn_catalyst` · read-only | When you hold back on looking after money and upkeep, your days feel unsteady and you worry in silence. Sort out one overdue bill this week. |
+| `turn_friction` · read-only | You run your days like a list of jobs once upkeep takes over, and the spark goes out. Break one routine this week for something unplanned. |
+| `shadow_line` · read-only | Your caring turns into plain upkeep, and you keep everything perfect while nobody near you feels at ease. |
+| `health_line` · read-only | Regular meals and early nights keep your energy steady, and a week without them tires you fast. You sleep best on the days you finish what you planned. |
 | `domain_climb.Love.headline` | You love by keeping everyday life running. |
 | `domain_climb.Love.recognition` | You show love by providing, the rent covered and the car serviced before anyone thinks to ask. Steady provision is how you feel secure, and you trust a partner who treats shared money as carefully as you do. When the accounts fill your evenings, you put romance off before anything else. |
 | `domain_climb.Love.lived` | So far you have felt safest with someone who cares about upkeep and careful money as much as you do. You have learned to keep the everyday running smoothly, and to notice when the upkeep starts to crowd out the warmth. |

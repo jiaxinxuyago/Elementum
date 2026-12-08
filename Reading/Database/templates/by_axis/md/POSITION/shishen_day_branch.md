@@ -17,26 +17,26 @@
 
 | Key | Words |
 |---|---|
-| `term` | The Artisan inside the Day Gate |
-| `term_zh` | 食神在日支 |
-| `gate` | Day Gate |
-| `slot_zh` | 日支 |
-| `slot_kind` | branch |
+| `term` · read-only | The Artisan inside the Day Gate |
+| `term_zh` · read-only | 食神在日支 |
+| `gate` · read-only | Day Gate |
+| `slot_zh` · read-only | 日支 |
+| `slot_kind` · read-only | branch |
 | `domains[0]` | Love |
 | `domains[1]` | Family |
 | `domains[2]` | Health |
-| `defline` | The Artisan lives inside your Day Gate, the seat of your partner. Your private life is built around comfort shared at home. |
-| `reading` | In your Home Chapter you are happiest when rest and easy company are part of every day, and you are drawn to a partner who enjoys them with you. Ease makes you feel safe, which is why you look after the people close to you through meals and small favours more than through words. You give so much to the people around you that your own rest comes last. |
-| `teaser` | You make a warm table the centre of your private life, and anyone gentle who shares it with you feeds you in more ways than one. |
-| `domain_readings.Love` | In love you show care through small daily comforts, the meal kept warm and the evening cleared, wanting warmth given back without anyone keeping score. You wear yourself out on anyone who treats your care like a service they are owed. |
-| `domain_readings.Family` | You turn wherever you live into the family’s meeting point, the place where relatives and stray friends gather and the one they remember. You build that comfort on purpose, and it holds your people together through busy years. You keep your table warm enough to outlast any argument held around it. |
-| `domain_readings.Health` | Your health follows how loved you feel in plain, everyday ways, and it dips in a tense season with someone close. You recover through ease, a slow evening or an unhurried weekend more than any workout. Your daily routines carry more of your wellbeing than your calendar shows, and you feel it when a busy month pushes them aside. |
+| `defline` · read-only | The Artisan lives inside your Day Gate, the seat of your partner. Your private life is built around comfort shared at home. |
+| `reading` · read-only | In your Home Chapter you are happiest when rest and easy company are part of every day, and you are drawn to a partner who enjoys them with you. Ease makes you feel safe, which is why you look after the people close to you through meals and small favours more than through words. You give so much to the people around you that your own rest comes last. |
+| `teaser` · read-only | You make a warm table the centre of your private life, and anyone gentle who shares it with you feeds you in more ways than one. |
+| `domain_readings.Love` · read-only | In love you show care through small daily comforts, the meal kept warm and the evening cleared, wanting warmth given back without anyone keeping score. You wear yourself out on anyone who treats your care like a service they are owed. |
+| `domain_readings.Family` · read-only | You turn wherever you live into the family’s meeting point, the place where relatives and stray friends gather and the one they remember. You build that comfort on purpose, and it holds your people together through busy years. You keep your table warm enough to outlast any argument held around it. |
+| `domain_readings.Health` · read-only | Your health follows how loved you feel in plain, everyday ways, and it dips in a tense season with someone close. You recover through ease, a slow evening or an unhurried weekend more than any workout. Your daily routines carry more of your wellbeing than your calendar shows, and you feel it when a busy month pushes them aside. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | You warm to a partner who makes ordinary days a pleasure and accepts your care without auditing it. You enjoy the hosting most when it is shared, and you want a second pair of hands in any home you keep. |
-| `turn_catalyst` | When your hearth burns low, you keep giving care on schedule with little warmth behind it. Let someone cook for you this week, since receiving is hosting too. |
-| `turn_friction` | You heap on ease once comfort takes over, until home feels cosy but not quite alive. Take on one hard thing this month with the people around you. |
-| `shadow_line` | You disappear into feeding others when your care goes too far, and the whole table leaves full while you go hungry. |
-| `health_line` | You take in the mood at home along with the food, and tension there hits your appetite first. You eat well again once your table is at ease. |
+| `relations` · read-only | You warm to a partner who makes ordinary days a pleasure and accepts your care without auditing it. You enjoy the hosting most when it is shared, and you want a second pair of hands in any home you keep. |
+| `turn_catalyst` · read-only | When your hearth burns low, you keep giving care on schedule with little warmth behind it. Let someone cook for you this week, since receiving is hosting too. |
+| `turn_friction` · read-only | You heap on ease once comfort takes over, until home feels cosy but not quite alive. Take on one hard thing this month with the people around you. |
+| `shadow_line` · read-only | You disappear into feeding others when your care goes too far, and the whole table leaves full while you go hungry. |
+| `health_line` · read-only | You take in the mood at home along with the food, and tension there hits your appetite first. You eat well again once your table is at ease. |
 | `domain_climb.Love.headline` | You show love by making life easy. |
 | `domain_climb.Love.recognition` | You love by doing, the meal made and the evening kept free and the worry taken off someone's hands. Giving comfort is how you feel close, and you feel most loved by a partner who receives it gladly and gives some back. You give without keeping count and are the last of your friends to notice a partner who only takes. |
 | `domain_climb.Love.lived` | So far in love you have been happiest beside someone who enjoys a slow night in as much as you do. You have learned that ease has to run both ways, and that cooking for someone who returns nothing wears thin. |

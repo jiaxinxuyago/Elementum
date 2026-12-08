@@ -79,4 +79,3 @@ The rows of this family in `TEMPLATED/tpl_almanac.json`, by station key. This pa
 | `ENERGY order · day.heavy.b` | {el} brings Order, more weight than your chart wants. When a deadline tightens or a rule bites, you put more effort into the same result. |
 | `ENERGY order · day.need.a` | {el} brings Order, the firm lines your chart runs short of. Today you put your strength in one clear direction, though finishing what you start takes your own effort. |
 | `ENERGY order · day.need.b` | {el} brings Order, an energy your chart wants. You work inside a frame of rules and set times today and see each task through. |
-<!-- view seal b02919ae499f 6abbe3b08814e3b05da0e3b02cb2e3b08c834199a8547b2a59344ce1f7270ad39a994ad529bb8d4d4c78e1c03c7f2e5008ebe3b0ecafe3b007d7e3b01df28209e3b09649e3b0dc02e3b0f4b2e3b0bf84e3b0bd2c41991b7554cb2230c2678fa47eb2bc794f4a7f86c674a213e5d14ed9b3c135fd4b1dcf830765d5fdf9a7d41eef18890f0ba6309ee08827bb9ac2bfb1cede508c1413e74e84fca28e9f563ff4e5d7e3b0 -->

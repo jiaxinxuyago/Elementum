@@ -17,24 +17,24 @@
 
 | Key | Words |
 |---|---|
-| `term` | The Steward at the Hour Gate |
-| `term_zh` | 正财在时干 |
-| `gate` | Hour Gate |
-| `slot_zh` | 时干 |
-| `slot_kind` | stem |
+| `term` · read-only | The Steward at the Hour Gate |
+| `term_zh` · read-only | 正财在时干 |
+| `gate` · read-only | Hour Gate |
+| `slot_zh` · read-only | 时干 |
+| `slot_kind` · read-only | stem |
 | `domains[0]` | Wealth |
 | `domains[1]` | Family |
-| `defline` | The Steward stands at your Hour Gate, in plain view. Your later life is ordered and well provided for. |
-| `reading` | In later life you pay your own way and owe nobody, and that gives you a calm you value more than any purchase. Careful saving is how you look after people, and in those years you cover what they need without being asked. The cost is that you find it hard to ask for help with money, even from those you have helped. |
-| `teaser` | In your later years you trust slow saving over quick wins, and you still enjoy watching what you built grow. You share it with the people you care for. |
-| `domain_readings.Wealth` | You always know where your money stands, while people around you are still catching up. You let yourself enjoy part of what you have, a trip or a good dinner, without guilt. Your accounts stay calm because you check them before you need to. |
-| `domain_readings.Family` | In your family you are the one who plans the spending, and the others learn by watching. You show them how you budget and wait for what you want. You also spend on good days with them, which teaches them what the saving is for. |
+| `defline` · read-only | The Steward stands at your Hour Gate, in plain view. Your later life is ordered and well provided for. |
+| `reading` · read-only | In later life you pay your own way and owe nobody, and that gives you a calm you value more than any purchase. Careful saving is how you look after people, and in those years you cover what they need without being asked. The cost is that you find it hard to ask for help with money, even from those you have helped. |
+| `teaser` · read-only | In your later years you trust slow saving over quick wins, and you still enjoy watching what you built grow. You share it with the people you care for. |
+| `domain_readings.Wealth` · read-only | You always know where your money stands, while people around you are still catching up. You let yourself enjoy part of what you have, a trip or a good dinner, without guilt. Your accounts stay calm because you check them before you need to. |
+| `domain_readings.Family` · read-only | In your family you are the one who plans the spending, and the others learn by watching. You show them how you budget and wait for what you want. You also spend on good days with them, which teaches them what the saving is for. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | The people you bring along, in the family or at work, bring their money questions to you first. You give them straight numbers and no lecture, and they trust you for it. |
-| `turn_catalyst` | When this side of you runs low, you let small sums slip away without noticing where they went. Write down what you spend for one week this month. |
-| `turn_friction` | You turn providing into control and use the purse to keep people close. Give one gift this month with no conditions attached. |
-| `shadow_line` | You rank the balance above your evenings and put off comfort you have already earned. |
-| `health_line` | You keep your energy with small daily habits and look after your body early instead of fixing it late. You bring it the patience you give your accounts. |
+| `relations` · read-only | The people you bring along, in the family or at work, bring their money questions to you first. You give them straight numbers and no lecture, and they trust you for it. |
+| `turn_catalyst` · read-only | When this side of you runs low, you let small sums slip away without noticing where they went. Write down what you spend for one week this month. |
+| `turn_friction` · read-only | You turn providing into control and use the purse to keep people close. Give one gift this month with no conditions attached. |
+| `shadow_line` · read-only | You rank the balance above your evenings and put off comfort you have already earned. |
+| `health_line` · read-only | You keep your energy with small daily habits and look after your body early instead of fixing it late. You bring it the patience you give your accounts. |
 | `domain_climb.Wealth.headline` | Your money gets steadier every decade. |
 | `domain_climb.Wealth.recognition` | You plan for the long run even when the present is messy, and a small regular saving pleases you more than a big win. Security matters more to you than excitement, and you judge a year by what you kept rather than what you earned. You are building something slowly, and you know it. |
 | `domain_climb.Wealth.lived` | In your Late Chapter you have paid your own way, with no debts and money enough for what you want. You have become the one in your family with enough, quietly paying for more than you mention. |

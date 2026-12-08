@@ -39,4 +39,3 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_rx_ribbo
 |---|---|---|---|---|
 | `one` | written | `balanced` | `clauses.balanced` | Keep all five as they are. |
 | `one` | written | `start` | `clauses.start` | Start with {El}, your {Function}. |
-<!-- view seal ba78144745bf 0603e3b08814e3b05da0e3b02cb2e3b08c8341998aa8fff8ad5576aa6fbc21a3574dbecd7e008d4d4c780f23d5ef1b0fb31ee3b0ecafe3b007d7e3b0f5db1745e3b0a927e3b0f35ee3b0735c12af77a71029e3b0 -->

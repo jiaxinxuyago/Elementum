@@ -47,4 +47,3 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_now_line
 | `Underfueled_expression` | written |   | `fn_clause.Underfueled.expression` | It lets out energy you need to keep |
 | `Underfueled_action` | written |   | `fn_clause.Underfueled.action` | It spends strength you are short of |
 | `Underfueled_order` | written |   | `fn_clause.Underfueled.order` | It asks more of a core that is already stretched |
-<!-- view seal 64db831f0754 8abce3b08814e3b05da0e3b02cb2e3b08c834199404ea04a5934066445c50ad3574d79624ef68d4d4c78b4f53c7f62bce3b0ecafe3b007d7e3b02f24e3b08016e3b08b2ce3b0735c12af438474e30af73c8728cdb61af391980c7303a316d38740a3e3b0 -->

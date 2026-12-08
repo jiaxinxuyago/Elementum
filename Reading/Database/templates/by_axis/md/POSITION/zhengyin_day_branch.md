@@ -17,26 +17,26 @@
 
 | Key | Words |
 |---|---|
-| `term` | The Sage inside the Day Gate |
-| `term_zh` | 正印在日支 |
-| `gate` | Day Gate |
-| `slot_zh` | 日支 |
-| `slot_kind` | branch |
+| `term` · read-only | The Sage inside the Day Gate |
+| `term_zh` · read-only | 正印在日支 |
+| `gate` · read-only | Day Gate |
+| `slot_zh` · read-only | 日支 |
+| `slot_kind` · read-only | branch |
 | `domains[0]` | Love |
 | `domains[1]` | Family |
 | `domains[2]` | Health |
-| `defline` | The Sage lives inside your Day Gate, the seat of your partner. Your closest life is built around shelter and care. |
-| `reading` | You want a home that feels safe before it feels exciting. Being cared for close up steadies you, and you carry a calm evening at home into everything else you do. That comfort has a cost, because you stay in a safe arrangement long after it stops asking anything of you. From your mid-thirties you start returning the care you are given, learning to look after whoever looks after you. |
-| `teaser` | You thrive when someone cares for you up close and you trust it. You find shelter in steady people and rest more deeply for it. |
-| `domain_readings.Love` | In love you choose the one who nurtures you over the one who dazzles you, and you know you are loved when someone looks after you in small practical ways. The hard part for you is taking that care without second-guessing it, and learning that is the whole lesson. |
-| `domain_readings.Family` | You bring everyday kindness to the people close to you, as a rule rather than a special occasion. In time your door is where the whole family comes to recover, and you recover there first. You protect that softness more fiercely than anyone guesses, because gentleness gives you a real edge in a hard world. |
-| `domain_readings.Health` | Your health follows the mood of your home. You sleep better and wake with more energy after a peaceful dinner, and a week of quarrels shows up in your body just as fast. For you, keeping the peace at home is part of looking after yourself, and it does more for your sleep than any new routine. |
+| `defline` · read-only | The Sage lives inside your Day Gate, the seat of your partner. Your closest life is built around shelter and care. |
+| `reading` · read-only | You want a home that feels safe before it feels exciting. Being cared for close up steadies you, and you carry a calm evening at home into everything else you do. That comfort has a cost, because you stay in a safe arrangement long after it stops asking anything of you. From your mid-thirties you start returning the care you are given, learning to look after whoever looks after you. |
+| `teaser` · read-only | You thrive when someone cares for you up close and you trust it. You find shelter in steady people and rest more deeply for it. |
+| `domain_readings.Love` · read-only | In love you choose the one who nurtures you over the one who dazzles you, and you know you are loved when someone looks after you in small practical ways. The hard part for you is taking that care without second-guessing it, and learning that is the whole lesson. |
+| `domain_readings.Family` · read-only | You bring everyday kindness to the people close to you, as a rule rather than a special occasion. In time your door is where the whole family comes to recover, and you recover there first. You protect that softness more fiercely than anyone guesses, because gentleness gives you a real edge in a hard world. |
+| `domain_readings.Health` · read-only | Your health follows the mood of your home. You sleep better and wake with more energy after a peaceful dinner, and a week of quarrels shows up in your body just as fast. For you, keeping the peace at home is part of looking after yourself, and it does more for your sleep than any new routine. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | The partner who suits you is a steady nurturer, someone who cares by being reliable and calms you the moment they walk in. With someone like that you lean heavily and notice how much they carry for you only on the days they are too tired to carry it. |
-| `turn_catalyst` | You rarely let anyone look after you and forget how to accept care. Next time you are run down, let someone close to you take over. |
-| `turn_friction` | When care at home grows too thick, you feel managed instead of loved. Ask kindly for some breathing space, because even a shelter needs windows. |
-| `shadow_line` | You take the love you are given as a service that will keep coming, and stop noticing what it costs. |
-| `health_line` | Your body runs on home cooking and familiar routines. You get your energy back under your own roof, with a pot of tea and nothing asked of you. |
+| `relations` · read-only | The partner who suits you is a steady nurturer, someone who cares by being reliable and calms you the moment they walk in. With someone like that you lean heavily and notice how much they carry for you only on the days they are too tired to carry it. |
+| `turn_catalyst` · read-only | You rarely let anyone look after you and forget how to accept care. Next time you are run down, let someone close to you take over. |
+| `turn_friction` · read-only | When care at home grows too thick, you feel managed instead of loved. Ask kindly for some breathing space, because even a shelter needs windows. |
+| `shadow_line` · read-only | You take the love you are given as a service that will keep coming, and stop noticing what it costs. |
+| `health_line` · read-only | Your body runs on home cooking and familiar routines. You get your energy back under your own roof, with a pot of tea and nothing asked of you. |
 | `domain_climb.Love.headline` | You love the person who makes you feel safe. |
 | `domain_climb.Love.recognition` | You fall for steadiness, the partner who turns up on time and stays calm when you are not. Being looked after is how you know you are loved, and you relax completely with the right person and take their care as a given. You are slow to notice how much they carry, and slower to thank them. |
 | `domain_climb.Love.lived` | So far in love you have been drawn to someone who handles the practical side without fuss. You have learned how easily you hand things over to that kind of support, and which parts of your life you want to keep running yourself. |

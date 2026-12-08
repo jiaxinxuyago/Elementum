@@ -90,4 +90,3 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_compat.j
 | `Earth×Water` | written | `archetype` | `pairs.Earth×Water.archetype` | The Riverbank |
 | `Earth×Water` | written | `headline` | `pairs.Earth×Water.headline` | Complementary Opposites |
 | `Earth×Water` | written | `reading` | `pairs.Earth×Water.reading` | Earth dams Water. One contains and directs; the other flows and erodes. Boundaries are the whole story here — with clear ones, the bank gives the river its shape; without them, the water just wears the ground away. |
-<!-- view seal eb54aa41776e 8190e3b08814e3b05da0e3b02cb2e3b08c8341995da172b45934d9a6307536b6574d5f6411bb8d4d4c78f86a3c7f8f07e3b0ecafe3b007d7e3b0ef7e574fc0dee48612165d94d176eaa2237f0472860de3b033f3e3b068c0e3b0735c12af03edef6f38f84c2befe3ed506555118db7967d3dfefffbfa38aba11ddc87a05440756536489613eea160ebcdd2735f813fdc3721123fb79a00be5b4f9511d7174fb491130f76eae7c5ec7ad5f75a51761c4cacb6c87abe0e84d0e3b0 -->

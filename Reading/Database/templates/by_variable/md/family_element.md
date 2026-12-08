@@ -108,4 +108,3 @@ Edit in [`GOD/zhengyin.md`](../../by_axis/md/GOD/zhengyin.md).
 |---|---|
 | `appetite` | learning, care, and the roots that steady you |
 | `notAlone` | not comfort alone, but everything that feeds and restores you |
-<!-- view seal 42e31d85bfb0 694ce3b0221f62b61c0ae3b0d05d2cb2e3b0bb75e3b05da0e3b0c28723cc4a91e3b0c2e5e3b0ef79e3b0b44fe3b05b4be3b018244199b7d15041e3b0baf0e3b05fc3e3b018244199df4d5041e3b0692be3b0a0abe3b0182441995d368507e3b03f46e3b0abeee3b0182441992ddd8507e3b07d5ee3b047e7e3b0182441995f01a70ee3b063d0e3b064bce3b0182441995f01a70ee3b0844ae3b095e0e3b0182441996c87af41e3b0d339e3b02775e3b018244199e17daf41e3b0cb83e3b09d32e3b0182441998c214bd2e3b0e078e3b00d5ae3b01824419910af4bd2e3b0 -->

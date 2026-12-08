@@ -57,4 +57,3 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_ladder.j
 | `water_fire` | written |   | `nature_pair.Water.Fire` | Fire is heat and light: what water cools and puts out. |
 | `water_earth` | written |   | `nature_pair.Water.Earth` | Earth is the ground: the banks that give a river its course. |
 | `water_metal` | written |   | `nature_pair.Water.Metal` | Metal is stone and ore: the rock a spring rises from. |
-<!-- view seal 7db4aaaac818 f0d5e3b08814e3b05da0e3b02cb2e3b08c834199de79022c593452e8536d0ad3574da6dcb0458d4d4c7804fd3c7f62bce3b0ecafe3b007d7e3b01993a9e56f91e3b0793fe3b01d93e3b0735c12af597f175ba0fd9b31ac0ad67487597c8e657efd119db744129468d70d7fff8ab12572c1886e7808ebe3b0 -->

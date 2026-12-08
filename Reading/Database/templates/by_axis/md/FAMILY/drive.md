@@ -16,7 +16,7 @@
 
 | Key | Words |
 |---|---|
-| `relation_noun` | Drive |
-| `shadow_noun` | Grind |
-| `family_line` | This is what you reach for and hold. It is your reward, your ambition and what you want. |
-| `family_key` | wealth |
+| `relation_noun` · read-only | Drive |
+| `shadow_noun` · read-only | Grind |
+| `family_line` · read-only | This is what you reach for and hold. It is your reward, your ambition and what you want. |
+| `family_key` · read-only | wealth |

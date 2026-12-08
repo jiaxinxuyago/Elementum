@@ -26,4 +26,3 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | **wood** | 木 | Growth · the upward push | [`ELEMENT/wood.md`](../../by_axis/md/ELEMENT/wood.md) |
 | **water** | 水 | Flow · the descent | [`ELEMENT/water.md`](../../by_axis/md/ELEMENT/water.md) |
 | **fire** | 火 | Radiance · the rising heat | [`ELEMENT/fire.md`](../../by_axis/md/ELEMENT/fire.md) |
-<!-- view seal d2f3b4e6817a 059ae3b0221f62b61c0ae3b0d05d2cb2e3b0bb75e3b05da0e3b0c28723cc55d6e3b0c2e5e3b0a7afe3b0dada4da1986136c096d5e66fa3a9e3b0 -->

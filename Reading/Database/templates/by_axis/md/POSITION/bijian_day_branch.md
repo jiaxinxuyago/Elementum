@@ -17,24 +17,24 @@
 
 | Key | Words |
 |---|---|
-| `term` | The Twin inside the Day Gate |
-| `term_zh` | 比肩在日支 |
-| `gate` | Day Gate |
-| `slot_zh` | 日支 |
-| `slot_kind` | branch |
+| `term` · read-only | The Twin inside the Day Gate |
+| `term_zh` · read-only | 比肩在日支 |
+| `gate` · read-only | Day Gate |
+| `slot_zh` · read-only | 日支 |
+| `slot_kind` · read-only | branch |
 | `domains[0]` | Love |
 | `domains[1]` | Social |
-| `defline` | The Twin lives inside your Day Gate, the seat of your partner. You love as an equal, and only as an equal. |
-| `reading` | With anyone close you want two people deciding and neither one in charge, and you lose patience with someone who leans on you for every choice. Equality is how you feel respected, which is why you notice at once when someone starts deciding for you, though you rarely say so. Your friendships run on the same level terms. You grow easier about being looked after once someone has proved they stand level with you. |
-| `teaser` | In love you need an equal, someone with a spine that matches yours. In any bond you want two captains who take turns to steer. |
-| `domain_readings.Love` | In love you want someone who meets you at your own height. You trust a person more once they have told you no and held to it. Letting someone you love carry you now and then is the hardest move you make, and the one that brings you closest. |
-| `domain_readings.Social` | You earn friends through respect, as equals, and keep them like family instead of collecting them. You keep your circle small and let people see your standards. Some rise to them and others drift away, and both suit you. |
+| `defline` · read-only | The Twin lives inside your Day Gate, the seat of your partner. You love as an equal, and only as an equal. |
+| `reading` · read-only | With anyone close you want two people deciding and neither one in charge, and you lose patience with someone who leans on you for every choice. Equality is how you feel respected, which is why you notice at once when someone starts deciding for you, though you rarely say so. Your friendships run on the same level terms. You grow easier about being looked after once someone has proved they stand level with you. |
+| `teaser` · read-only | In love you need an equal, someone with a spine that matches yours. In any bond you want two captains who take turns to steer. |
+| `domain_readings.Love` · read-only | In love you want someone who meets you at your own height. You trust a person more once they have told you no and held to it. Letting someone you love carry you now and then is the hardest move you make, and the one that brings you closest. |
+| `domain_readings.Social` · read-only | You earn friends through respect, as equals, and keep them like family instead of collecting them. You keep your circle small and let people see your standards. Some rise to them and others drift away, and both suit you. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | The partner who suits you is your match, strong-willed, capable and unmoved by any show you put on. When you are with someone like that, your close friends come to see you as a pair. You are most at ease with people who expect nothing from you except a straight answer. |
-| `turn_catalyst` | When you play down your need to stand level, you let someone close decide for you and resent it later. Make one shared decision this week as an equal. |
-| `turn_friction` | You treat your independence as a rule and refuse help from the person closest to you, even when you need it. Accept one offer of help from them this week. |
-| `shadow_line` | You guard your independence so hard that closeness becomes a negotiation, with terms attached to your affection. |
-| `health_line` | You hold your tiredness in until you have dealt with it alone, and your body pays for the delay. In weeks you admit it early, you recover within days. |
+| `relations` · read-only | The partner who suits you is your match, strong-willed, capable and unmoved by any show you put on. When you are with someone like that, your close friends come to see you as a pair. You are most at ease with people who expect nothing from you except a straight answer. |
+| `turn_catalyst` · read-only | When you play down your need to stand level, you let someone close decide for you and resent it later. Make one shared decision this week as an equal. |
+| `turn_friction` · read-only | You treat your independence as a rule and refuse help from the person closest to you, even when you need it. Accept one offer of help from them this week. |
+| `shadow_line` · read-only | You guard your independence so hard that closeness becomes a negotiation, with terms attached to your affection. |
+| `health_line` · read-only | You hold your tiredness in until you have dealt with it alone, and your body pays for the delay. In weeks you admit it early, you recover within days. |
 | `domain_climb.Love.headline` | You love best as an equal, or not at all. |
 | `domain_climb.Love.recognition` | You want a partner with a full life of their own, and you go cold on anyone who needs you to lead. You feel respected only when you stand level, keeping your own friends, money and plans to stay that way. You find it harder to be carried, even for a day, than to carry yourself. |
 | `domain_climb.Love.lived` | In love so far you have looked for an equal, someone who needs no rescuing and does not try to rescue you. You have learned to say early, in any closeness, what you take on and what you refuse. |

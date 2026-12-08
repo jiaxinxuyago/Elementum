@@ -17,24 +17,24 @@
 
 | Key | Words |
 |---|---|
-| `term` | The Horizon inside the Year Gate |
-| `term_zh` | 偏财在年支 |
-| `gate` | Year Gate |
-| `slot_zh` | 年支 |
-| `slot_kind` | branch |
+| `term` · read-only | The Horizon inside the Year Gate |
+| `term_zh` · read-only | 偏财在年支 |
+| `gate` · read-only | Year Gate |
+| `slot_zh` · read-only | 年支 |
+| `slot_kind` · read-only | branch |
 | `domains[0]` | Family |
 | `domains[1]` | Wealth |
-| `defline` | The Horizon lives inside your Year Gate. Underneath your settled surface sits a pull toward somewhere else, carried down your family. |
-| `reading` | As a child you were drawn to anywhere beyond your own street, and talk of elsewhere at home held you longest. Distance feels like possibility to you, and a plan with a ticket in it wakes you up. You feel most alive in unfamiliar places. The cost is that an ordinary week at home bores you before it has had a chance to work. |
-| `teaser` | You find more of your openings far from home, farther than feels comfortable, and you go after them anyway. |
-| `domain_readings.Family` | As a child you took after the restless side of your family. You love your relatives most easily with a little distance between you. You come home for the occasions that matter and leave again without guilt. |
-| `domain_readings.Wealth` | Your money carries a passport. You earn most freely in unfamiliar markets and at tables where you are the newcomer. Every trip counts as part of the work to you, and you plan your spending around the next one. |
+| `defline` · read-only | The Horizon lives inside your Year Gate. Underneath your settled surface sits a pull toward somewhere else, carried down your family. |
+| `reading` · read-only | As a child you were drawn to anywhere beyond your own street, and talk of elsewhere at home held you longest. Distance feels like possibility to you, and a plan with a ticket in it wakes you up. You feel most alive in unfamiliar places. The cost is that an ordinary week at home bores you before it has had a chance to work. |
+| `teaser` · read-only | You find more of your openings far from home, farther than feels comfortable, and you go after them anyway. |
+| `domain_readings.Family` · read-only | As a child you took after the restless side of your family. You love your relatives most easily with a little distance between you. You come home for the occasions that matter and leave again without guilt. |
+| `domain_readings.Wealth` · read-only | Your money carries a passport. You earn most freely in unfamiliar markets and at tables where you are the newcomer. Every trip counts as part of the work to you, and you plan your spending around the next one. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | Whoever raised you showed you how far a family's ties can stretch. Yours stretch further than most, and you are the one who links the far ends of the family. You make the calls the others leave unmade, and the family holds together while you do. |
-| `turn_catalyst` | When you ignore your pull toward elsewhere, you read about places and buy no tickets. Go somewhere new this quarter, because this part of you feeds on distance. |
-| `turn_friction` | You wander so long that you lose the map home, moving on to avoid what you would rather not face. Return on purpose, and bring the stories with you. |
-| `shadow_line` | You mistake restlessness for purpose, leaving again and again and rarely letting yourself arrive. |
-| `health_line` | You need new air on a regular schedule, because stale surroundings drain you faster than hard work does. A change of scenery restores you before sameness wears you down. |
+| `relations` · read-only | Whoever raised you showed you how far a family's ties can stretch. Yours stretch further than most, and you are the one who links the far ends of the family. You make the calls the others leave unmade, and the family holds together while you do. |
+| `turn_catalyst` · read-only | When you ignore your pull toward elsewhere, you read about places and buy no tickets. Go somewhere new this quarter, because this part of you feeds on distance. |
+| `turn_friction` · read-only | You wander so long that you lose the map home, moving on to avoid what you would rather not face. Return on purpose, and bring the stories with you. |
+| `shadow_line` · read-only | You mistake restlessness for purpose, leaving again and again and rarely letting yourself arrive. |
+| `health_line` · read-only | You need new air on a regular schedule, because stale surroundings drain you faster than hard work does. A change of scenery restores you before sameness wears you down. |
 | `domain_climb.Family.headline` | Your family holds together across distance. |
 | `domain_climb.Family.recognition` | You keep close ties with relatives who live far away, and you are the one who calls first. Distance was ordinary when you were growing up, which is why a long absence never feels to you like a break in love. You are the link between relatives who would otherwise lose touch. |
 | `domain_climb.Family.lived` | In your first years your family was spread out, and visits and phone calls did the work of living nearby. By your teens you were the one who carried news from one side of the family to the other. |

@@ -19,11 +19,11 @@
 |---|---|
 | `name_zh` | 伤官见官 |
 | `name_en` | The Virtuoso confronts the Magistrate |
-| `trigger_gods[0][0]` | 伤官 |
-| `trigger_gods[1][0]` | 正官 |
-| `target_domains[0]` | Career |
-| `line` | Your chart carries an old clash between brilliance and rank. Your talent chafes exactly where your career climbs. Work runs smoothest when that talent has a stage inside the structure, under a title with some give in it. |
-| `reading` | You keep correcting the very structures you are climbing. Under close supervision you dim and chafe, and you do your brightest work where you are given the most freedom. Choose settings that permit your candor, such as your own practice, your own desk, or a title that bends a little. Then your urge to correct turns into reform. |
+| `trigger_gods[0][0]` · read-only | 伤官 |
+| `trigger_gods[1][0]` · read-only | 正官 |
+| `target_domains[0]` · read-only | Career |
+| `line` · read-only | Your chart carries an old clash between brilliance and rank. Your talent chafes exactly where your career climbs. Work runs smoothest when that talent has a stage inside the structure, under a title with some give in it. |
+| `reading` · read-only | You keep correcting the very structures you are climbing. Under close supervision you dim and chafe, and you do your brightest work where you are given the most freedom. Choose settings that permit your candor, such as your own practice, your own desk, or a title that bends a little. Then your urge to correct turns into reform. |
 | `fused_line` | You keep your voice and your role tied together, which makes the position you hold your first argument. |
 | `domain_lines.Career` | You also keep correcting the very structures you climb, doing your brightest work wherever the rules are loosest. |
 

@@ -47,4 +47,3 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_type.jso
 | `one` | written | `head` | `circle.head` | {Fuel} carry the {El} you need |
 | `one` | written | `balanced` | `circle.balanced` | Your chart is even. {Bond} is your closest match |
 | `one` | written | `cta` | `circle.cta` | Who completes your chart? |
-<!-- view seal ed7c3d83ee54 d139e3b08814e3b05da0e3b02cb2e3b08c834199222baf96ad5576aa6fbc36b6574d08525d0f8d4d4c782e383c7f1b0fca2be3b0ecafe3b007d7e3b093ca31e87a91850af193abfcaf8212de72efe3b0a927e3b027f8e3b0735c12af95b321701bc6e3b0 -->

@@ -16,5 +16,5 @@
 
 | Key | Words |
 |---|---|
-| `energy_tile_hook` | The forge you borrow, never own. |
-| `energy_tile_tag` | Radiance · the rising heat |
+| `energy_tile_hook` · read-only | The forge you borrow, never own. |
+| `energy_tile_tag` · read-only | Radiance · the rising heat |

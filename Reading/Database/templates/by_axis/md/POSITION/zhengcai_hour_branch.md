@@ -17,26 +17,26 @@
 
 | Key | Words |
 |---|---|
-| `term` | The Steward inside the Hour Gate |
-| `term_zh` | 正财在时支 |
-| `gate` | Hour Gate |
-| `slot_zh` | 时支 |
-| `slot_kind` | branch |
+| `term` · read-only | The Steward inside the Hour Gate |
+| `term_zh` · read-only | 正财在时支 |
+| `gate` · read-only | Hour Gate |
+| `slot_zh` · read-only | 时支 |
+| `slot_kind` · read-only | branch |
 | `domains[0]` | Family |
 | `domains[1]` | Health |
 | `domains[2]` | Wealth |
-| `defline` | The Steward lives inside your Hour Gate. Underneath your later years sits a quiet habit of keeping everything provided for. |
-| `reading` | In later life you want your money steady, with the bills met and little left to chance. Providing is how you love, and you cover a need before anyone has named it. In these years you keep things so steady that the younger people around you, at home or at work, come to count on it. Enjoying what you have earned is the part that comes to you last. |
-| `teaser` | You grow calmer with age and teach the people after you thrift just by how you live. |
-| `domain_readings.Family` | You hold your family up with what you provide, the rent helped and the table full. You count a week of outings with them as money well used, and you spend on those days without a second thought. |
-| `domain_readings.Health` | You bring the patience of your accounts to your body, keeping your rest like appointments and eating well without making a misery of it. That care adds up the way your money does, and it leaves you the energy to enjoy the weeks you have. |
-| `domain_readings.Wealth` | Your money is steady, with savings you add to each month and a floor under you that holds through hard times. You built it with patient saving, and you spend part of it on comfort you have earned twice over. |
+| `defline` · read-only | The Steward lives inside your Hour Gate. Underneath your later years sits a quiet habit of keeping everything provided for. |
+| `reading` · read-only | In later life you want your money steady, with the bills met and little left to chance. Providing is how you love, and you cover a need before anyone has named it. In these years you keep things so steady that the younger people around you, at home or at work, come to count on it. Enjoying what you have earned is the part that comes to you last. |
+| `teaser` · read-only | You grow calmer with age and teach the people after you thrift just by how you live. |
+| `domain_readings.Family` · read-only | You hold your family up with what you provide, the rent helped and the table full. You count a week of outings with them as money well used, and you spend on those days without a second thought. |
+| `domain_readings.Health` · read-only | You bring the patience of your accounts to your body, keeping your rest like appointments and eating well without making a misery of it. That care adds up the way your money does, and it leaves you the energy to enjoy the weeks you have. |
+| `domain_readings.Wealth` · read-only | Your money is steady, with savings you add to each month and a floor under you that holds through hard times. You built it with patient saving, and you spend part of it on comfort you have earned twice over. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | The people at your table feel your warmth and miss the work behind it, because you keep the ledger to yourself. Whoever leans on you finds the bill already paid and no story attached. |
-| `turn_catalyst` | You let money slip through small gaps when this side of you runs low. Check this month’s spending against what you meant to spend. |
-| `turn_friction` | You put the balance before living once keeping takes over, postponing every comfort. Book the trip, since what you have can spare it. |
-| `shadow_line` | You let providing stand in for you, saying your love only through what you pay for. |
-| `health_line` | You keep your strength through steady walks, early nights and honest portions. A little upkeep every week suits you better than any big effort. |
+| `relations` · read-only | The people at your table feel your warmth and miss the work behind it, because you keep the ledger to yourself. Whoever leans on you finds the bill already paid and no story attached. |
+| `turn_catalyst` · read-only | You let money slip through small gaps when this side of you runs low. Check this month’s spending against what you meant to spend. |
+| `turn_friction` · read-only | You put the balance before living once keeping takes over, postponing every comfort. Book the trip, since what you have can spare it. |
+| `shadow_line` · read-only | You let providing stand in for you, saying your love only through what you pay for. |
+| `health_line` · read-only | You keep your strength through steady walks, early nights and honest portions. A little upkeep every week suits you better than any big effort. |
 | `domain_climb.Family.headline` | Your family rests on what you quietly arrange. |
 | `domain_climb.Family.recognition` | You keep your family covered, the bills paid and the plans made for whoever needs them. To you care means provision, and you say almost nothing about what you have paid for. You prefer it when your family sees the calm and not the work behind it. |
 | `domain_climb.Family.lived` | In your Late Chapter you have kept a steady store for your family, quietly topped up and ready before anyone asks. You have shown the people after you how to be careful with money mostly by example, and they have spent more wisely for it. |

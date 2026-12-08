@@ -17,24 +17,24 @@
 
 | Key | Words |
 |---|---|
-| `term` | The Virtuoso at the Month Gate |
-| `term_zh` | 伤官在月干 |
-| `gate` | Month Gate |
-| `slot_zh` | 月干 |
-| `slot_kind` | stem |
+| `term` · read-only | The Virtuoso at the Month Gate |
+| `term_zh` · read-only | 伤官在月干 |
+| `gate` · read-only | Month Gate |
+| `slot_zh` · read-only | 月干 |
+| `slot_kind` · read-only | stem |
 | `domains[0]` | Career |
 | `domains[1]` | Social |
-| `defline` | The Virtuoso stands at your Month Gate, in plain view. At work and among friends you are seen as gifted and hard to manage. |
-| `reading` | At work and in class you run out of patience quickly with rules that exist only for show. You need your work to be judged fairly, shining under bosses who reward results and stalling under bosses who want obedience. Your friends are the people who enjoy your sharpest remarks, and you have lost a few who did not. You lose interest fast in any job that wants you quieter. |
-| `teaser` | You show your talent first and your discipline later, and both are real. You get in the door on the first and stay on the second. |
-| `domain_readings.Career` | You do better on a stage than at a desk, and work with performance in it suits you. Pitching, teaching, creating and leading from the front all bring out your best. You wilt under close supervision and grow under a spotlight. |
-| `domain_readings.Social` | You split the people you work and study with into champions and detractors, with few in between. Your champions carry you further than any consensus would, while the detractors keep each other company. You choose the sides yourself and accept being polarising as the cost of being heard. |
+| `defline` · read-only | The Virtuoso stands at your Month Gate, in plain view. At work and among friends you are seen as gifted and hard to manage. |
+| `reading` · read-only | At work and in class you run out of patience quickly with rules that exist only for show. You need your work to be judged fairly, shining under bosses who reward results and stalling under bosses who want obedience. Your friends are the people who enjoy your sharpest remarks, and you have lost a few who did not. You lose interest fast in any job that wants you quieter. |
+| `teaser` · read-only | You show your talent first and your discipline later, and both are real. You get in the door on the first and stay on the second. |
+| `domain_readings.Career` · read-only | You do better on a stage than at a desk, and work with performance in it suits you. Pitching, teaching, creating and leading from the front all bring out your best. You wilt under close supervision and grow under a spotlight. |
+| `domain_readings.Social` · read-only | You split the people you work and study with into champions and detractors, with few in between. Your champions carry you further than any consensus would, while the detractors keep each other company. You choose the sides yourself and accept being polarising as the cost of being heard. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | Among your bosses and teachers you remember the ones who bet on you and the ones who tried to leash you. You are fiercely loyal at work as long as you are respected, and a boss who learns that early saves you both a wasted season. |
-| `turn_catalyst` | If you rehearse only in private, your talent waits for a show you have not announced. Book a venue, any venue, because your gift grows with witnesses. |
-| `turn_friction` | You turn every gathering into a stage, with your colleagues as the audience and your meetings as reviews. Do one thing anonymously this month. |
-| `shadow_line` | You keep the show running all day once performing takes over, and you need applause even at breakfast. |
-| `health_line` | You run on attention like sugar, with highs, dips and cravings. Your energy drops hardest on the evening after a big show, once the house has gone quiet. |
+| `relations` · read-only | Among your bosses and teachers you remember the ones who bet on you and the ones who tried to leash you. You are fiercely loyal at work as long as you are respected, and a boss who learns that early saves you both a wasted season. |
+| `turn_catalyst` · read-only | If you rehearse only in private, your talent waits for a show you have not announced. Book a venue, any venue, because your gift grows with witnesses. |
+| `turn_friction` · read-only | You turn every gathering into a stage, with your colleagues as the audience and your meetings as reviews. Do one thing anonymously this month. |
+| `shadow_line` · read-only | You keep the show running all day once performing takes over, and you need applause even at breakfast. |
+| `health_line` · read-only | You run on attention like sugar, with highs, dips and cravings. Your energy drops hardest on the evening after a big show, once the house has gone quiet. |
 | `domain_climb.Career.headline` | You are hired for your talent and tested on your discipline. |
 | `domain_climb.Career.recognition` | You do your strongest work where people see you doing it, pitching or performing or leading from the front. Honest credit is what keeps you interested, and a desk job under close supervision drains you within months. You win the meeting with your sharpest ideas, though the work you finish decides how far they take you. |
 | `domain_climb.Career.lived` | Bosses have either backed you fully or tried to slow you down since your late teens, and few have stayed neutral about you. You have done your best work for the ones who believed in you, and you have outstayed most of the ones who did not. |

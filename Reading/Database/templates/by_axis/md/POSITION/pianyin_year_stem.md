@@ -17,24 +17,24 @@
 
 | Key | Words |
 |---|---|
-| `term` | The Alchemist at the Year Gate |
-| `term_zh` | 偏印在年干 |
-| `gate` | Year Gate |
-| `slot_zh` | 年干 |
-| `slot_kind` | stem |
+| `term` · read-only | The Alchemist at the Year Gate |
+| `term_zh` · read-only | 偏印在年干 |
+| `gate` · read-only | Year Gate |
+| `slot_zh` · read-only | 年干 |
+| `slot_kind` · read-only | stem |
 | `domains[0]` | Mind |
 | `domains[1]` | Social |
-| `defline` | The Alchemist stands at your Year Gate, in plain view. As a child you were seen as watchful, deep and a little apart. |
-| `reading` | Adults noticed your difference early, and some of them were unsure what to make of it. You took in the world on your own terms, and teachers found you older than your years while other children found you hard to read. That early difference still shapes how people see you, as thoughtful and selective, and new people take your quiet for distance. |
-| `teaser` | You were the watchful child who learned differently, and your path stays unusual. You make your way with the strange skills you gathered early. |
-| `domain_readings.Mind` | Ordinary input starves your mind, which is why you go looking for something unusual to feed it every week. You read the footnote before the chapter and the forum before the manual. You trust an answer more when you found it by a road nobody showed you. |
-| `domain_readings.Social` | You have been selective since childhood, choosing three real friends over thirty acquaintances and depth over a busy social calendar. You grew into the adult people confide in, precisely because you are not everywhere. You treat your friendships as savings you hold rather than cash you spend. |
+| `defline` · read-only | The Alchemist stands at your Year Gate, in plain view. As a child you were seen as watchful, deep and a little apart. |
+| `reading` · read-only | Adults noticed your difference early, and some of them were unsure what to make of it. You took in the world on your own terms, and teachers found you older than your years while other children found you hard to read. That early difference still shapes how people see you, as thoughtful and selective, and new people take your quiet for distance. |
+| `teaser` · read-only | You were the watchful child who learned differently, and your path stays unusual. You make your way with the strange skills you gathered early. |
+| `domain_readings.Mind` · read-only | Ordinary input starves your mind, which is why you go looking for something unusual to feed it every week. You read the footnote before the chapter and the forum before the manual. You trust an answer more when you found it by a road nobody showed you. |
+| `domain_readings.Social` · read-only | You have been selective since childhood, choosing three real friends over thirty acquaintances and depth over a busy social calendar. You grew into the adult people confide in, precisely because you are not everywhere. You treat your friendships as savings you hold rather than cash you spend. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | Your family loved you without quite figuring you out, and your teachers sensed more in you than they could grade. A few of these adults saw you clearly, and you remember each of them, along with what being seen did for you. |
-| `turn_catalyst` | You hide your oddness, capping your own lens and rationing what you notice. Show your strange skill openly this month, because it has been your asset all along. |
-| `turn_friction` | When watching takes over, you hang back in the doorway and observe life instead of joining in. Walk into one gathering fully this month and take your coat off. |
-| `shadow_line` | You make your difference into a fortress, and few people understand you while even fewer try to come near. |
-| `health_line` | You run sensitive and private, picking up what others miss and tiring from what others enjoy. You come back to yourself with an early night after a busy day. |
+| `relations` · read-only | Your family loved you without quite figuring you out, and your teachers sensed more in you than they could grade. A few of these adults saw you clearly, and you remember each of them, along with what being seen did for you. |
+| `turn_catalyst` · read-only | You hide your oddness, capping your own lens and rationing what you notice. Show your strange skill openly this month, because it has been your asset all along. |
+| `turn_friction` · read-only | When watching takes over, you hang back in the doorway and observe life instead of joining in. Walk into one gathering fully this month and take your coat off. |
+| `shadow_line` · read-only | You make your difference into a fortress, and few people understand you while even fewer try to come near. |
+| `health_line` · read-only | You run sensitive and private, picking up what others miss and tiring from what others enjoy. You come back to yourself with an early night after a busy day. |
 | `domain_climb.Mind.headline` | Your mind works at an angle. |
 | `domain_climb.Mind.recognition` | You come at problems from an unexpected direction, and the strange angle is the one you take. Your mind took its own path from the start, which is why a private hunch carries more weight with you than the method everyone else was taught. You trust your mind most when nobody else agrees with it. |
 | `domain_climb.Mind.lived` | As a child you reached the right answer by routes nobody had shown you, working things out alone with a book or a puzzle. By your teens you were known as the clever one or the odd one, and both were true. |

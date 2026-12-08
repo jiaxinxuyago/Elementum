@@ -16,21 +16,21 @@
 
 | Key | Words |
 |---|---|
-| `function` | action |
-| `gods[0]` | 偏财 |
-| `gods[1]` | 正财 |
-| `element_note` | the tamed element; the style bar reads its volume |
-| `bars[0].key` | ambition |
+| `function` · read-only | action |
+| `gods[0]` · read-only | 偏财 |
+| `gods[1]` · read-only | 正财 |
+| `element_note` · read-only | the tamed element; the style bar reads its volume |
+| `bars[0].key` · read-only | ambition |
 | `bars[0].label` | Ambition |
-| `bars[0].god` | 偏财 |
+| `bars[0].god` · read-only | 偏财 |
 | `bars[0].persona` | The Horizon |
 | `bars[0].ask` | how much you reach for the next opening |
-| `bars[1].key` | discipline |
+| `bars[1].key` · read-only | discipline |
 | `bars[1].label` | Discipline |
-| `bars[1].god` | 正财 |
+| `bars[1].god` · read-only | 正财 |
 | `bars[1].persona` | The Steward |
 | `bars[1].ask` | how much you keep what you build |
-| `bars[2].key` | focused_multitasking |
+| `bars[2].key` · read-only | focused_multitasking |
 | `bars[2].label` | Focused · Multitasking |
 | `bars[2].style` · read-only | `true` |
 | `bars[2].ends[0]` | Focused |

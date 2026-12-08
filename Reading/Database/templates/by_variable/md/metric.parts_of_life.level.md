@@ -51,4 +51,3 @@ One row a member.
 | `Health` | computed by the engine, never written |
 | `Mind` | computed by the engine, never written |
 | `Growth` | computed by the engine, never written |
-<!-- view seal a9466ab0edc9 7ff6e3b08814e3b05da0e3b02cb2e3b08c83419990fbf8fc633dc3b5df3e0ad3574d083f47794c78d3e247853c7fe1d99e4be3b0ecafe3b007d7e3b08df0df039943f717090aaddef41eb8fee3b0b602e3b0e3dae3b0479c4199794b0714ed0989c47f3edc164b7784d5e3b0 -->

@@ -56,4 +56,3 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_depth.js
 | `偏印_plain` | written |   | `GOD pianyin · seen.plain` | From the outside you look unusual and hard to read, with a specialist interest nobody saw coming. |
 | `正印_inside` | written |   | `GOD zhengyin · seen.inside` | Privately you want to be looked after and stay close to the people who once taught you. |
 | `正印_plain` | written |   | `GOD zhengyin · seen.plain` | You look calm and well taught, someone a teacher or an older friend has clearly looked after. |
-<!-- view seal 29d3887e0afc 8693e3b08814e3b05da0e3b02cb2e3b08c834199b5994b1b5934629619940ad3574da6dcb0458d4d4c78946c3c7f62bce3b0ecafe3b007d7e3b08d70f7b5e3b070f3e3b06926e3b0735c12afc0f3994251d4268219761693bcf4197b6741caf05c7379d9ae8a9295a22bf45795099d20d81bfc8ce3b0 -->

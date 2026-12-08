@@ -17,24 +17,24 @@
 
 | Key | Words |
 |---|---|
-| `term` | The Steward at the Month Gate |
-| `term_zh` | 正财在月干 |
-| `gate` | Month Gate |
-| `slot_zh` | 月干 |
-| `slot_kind` | stem |
+| `term` · read-only | The Steward at the Month Gate |
+| `term_zh` · read-only | 正财在月干 |
+| `gate` · read-only | Month Gate |
+| `slot_zh` · read-only | 月干 |
+| `slot_kind` · read-only | stem |
 | `domains[0]` | Career |
 | `domains[1]` | Wealth |
-| `defline` | The Steward stands at your Month Gate, in plain view. At work you are known as the one trusted with the money. |
-| `reading` | In every place you work or study you are handed the jobs that need careful hands, the rota, the shared money or the thing that must not go wrong. Being relied on tells you that you matter, and you take on other people’s messes and sort them without fuss. Your pay rises a step at a time, and every step is one you clearly earned. The cost is that you do more than your job description says and rarely ask for credit. |
-| `teaser` | You choose steady roles with real budgets over flashier work, and you keep the value in your care safe. |
-| `domain_readings.Career` | At work you are the one who checks what nobody else bothers to check. In roles that look after something of value you earn steadily, and the trust you build keeps paying you for years. Your reliability is a premium service dressed in modest clothes. |
-| `domain_readings.Wealth` | You build wealth along a smooth line while other people spike and crash. Borrowed excitement costs you more than it costs most people, which is why you leave the trends to others and keep your savings plain. Your line keeps rising, because for you predictability is the thing that pays. |
+| `defline` · read-only | The Steward stands at your Month Gate, in plain view. At work you are known as the one trusted with the money. |
+| `reading` · read-only | In every place you work or study you are handed the jobs that need careful hands, the rota, the shared money or the thing that must not go wrong. Being relied on tells you that you matter, and you take on other people’s messes and sort them without fuss. Your pay rises a step at a time, and every step is one you clearly earned. The cost is that you do more than your job description says and rarely ask for credit. |
+| `teaser` · read-only | You choose steady roles with real budgets over flashier work, and you keep the value in your care safe. |
+| `domain_readings.Career` · read-only | At work you are the one who checks what nobody else bothers to check. In roles that look after something of value you earn steadily, and the trust you build keeps paying you for years. Your reliability is a premium service dressed in modest clothes. |
+| `domain_readings.Wealth` · read-only | You build wealth along a smooth line while other people spike and crash. Borrowed excitement costs you more than it costs most people, which is why you leave the trends to others and keep your savings plain. Your line keeps rising, because for you predictability is the thing that pays. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | At work your people are the bosses who hand you the books and the colleagues who come to you when the numbers go wrong. Being trusted is your standing with them. You keep close the few who notice your care, and you work hardest for them. |
-| `turn_catalyst` | If you leave the trust you have earned unclaimed, your reliable work stays invisible. Ask for the raise this quarter, because the ledger of your work supports the request. |
-| `turn_friction` | You get swallowed by looking after other people’s affairs, and your own evenings go missing. Give two hours back to yourself each night. |
-| `shadow_line` | You make being dependable your whole identity, needed in every corner and celebrated in none. |
-| `health_line` | You run your energy on the same schedule as your money, with steady deposits and rare withdrawals. Regular sleep keeps your energy solvent. |
+| `relations` · read-only | At work your people are the bosses who hand you the books and the colleagues who come to you when the numbers go wrong. Being trusted is your standing with them. You keep close the few who notice your care, and you work hardest for them. |
+| `turn_catalyst` · read-only | If you leave the trust you have earned unclaimed, your reliable work stays invisible. Ask for the raise this quarter, because the ledger of your work supports the request. |
+| `turn_friction` · read-only | You get swallowed by looking after other people’s affairs, and your own evenings go missing. Give two hours back to yourself each night. |
+| `shadow_line` · read-only | You make being dependable your whole identity, needed in every corner and celebrated in none. |
+| `health_line` · read-only | You run your energy on the same schedule as your money, with steady deposits and rare withdrawals. Regular sleep keeps your energy solvent. |
 | `domain_climb.Career.headline` | You are the one trusted with the books. |
 | `domain_climb.Career.recognition` | You notice the figure that does not add up before anyone else opens the file, and things run better near your desk. Steady work is what you offer, and you take on extra tasks without asking for a raise. You carry more of the work than your pay shows, and the whole team runs on your numbers. |
 | `domain_climb.Career.lived` | Since your late teens you have been handed the money to mind in each place you studied or worked, a club’s budget or a shop till or a team’s accounts. Your pay has gone up in small steps, each one a little later than your work deserved. |

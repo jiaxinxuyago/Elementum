@@ -40,4 +40,3 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_codex_te
 | `pass` | written |   | `root.pass` | {Core} sits in the lower half of your chart and holds you up. |
 | `pass_same` | not written for (see to_write in the record) |   |   |   |
 | `fail` | written |   | `root.fail` | No {Core} sits in the lower half of your chart to hold you up. |
-<!-- view seal df25b28c2e01 6650e3b08814e3b05da0e3b02cb2e3b08c8341997254a80aad5578a4d2ae1f290ad3574dad257e008d4d4c78d9ff3c7f8c21e5bee3b0ecafe3b007d7e3b04b18e3b0b9e3e3b051cbe3b0735c12af70ac984e080ae3b0 -->

@@ -17,36 +17,36 @@
 
 | Key | Words |
 |---|---|
-| `pattern` | {ElA} {feeds\|tames} {ElB} — {image line} |
-| `law_verbs.feeds` | feeds |
-| `law_verbs.tames` | tames |
-| `feeds.wood` | fire |
-| `feeds.fire` | earth |
-| `feeds.earth` | metal |
-| `feeds.metal` | water |
-| `feeds.water` | wood |
-| `tames.wood` | earth |
-| `tames.earth` | water |
-| `tames.water` | fire |
-| `tames.fire` | metal |
-| `tames.metal` | wood |
-| `image_lines["wood>fire"]` | dry branches make the flame |
-| `image_lines["fire>earth"]` | ash becomes soil |
-| `image_lines["earth>metal"]` | ore grows in the mountain |
-| `image_lines["metal>water"]` | dew beads on the cold blade |
-| `image_lines["water>wood"]` | rain raises the forest |
-| `image_lines["wood>earth"]` | roots hold the hillside |
-| `image_lines["earth>water"]` | banks give the river its path |
-| `image_lines["water>fire"]` | rain ends the blaze |
-| `image_lines["fire>metal"]` | the forge softens the blade |
-| `image_lines["metal>wood"]` | the knife prunes the branch |
-| `team_nouns.inflow` | Inflow |
-| `team_nouns.outflow` | Outflow |
-| `family_teams.resource` | inflow |
-| `family_teams.self` | inflow |
-| `family_teams.output` | outflow |
-| `family_teams.wealth` | outflow |
-| `family_teams.officer` | outflow |
+| `pattern` · read-only | {ElA} {feeds\|tames} {ElB} — {image line} |
+| `law_verbs.feeds` · read-only | feeds |
+| `law_verbs.tames` · read-only | tames |
+| `feeds.wood` · read-only | fire |
+| `feeds.fire` · read-only | earth |
+| `feeds.earth` · read-only | metal |
+| `feeds.metal` · read-only | water |
+| `feeds.water` · read-only | wood |
+| `tames.wood` · read-only | earth |
+| `tames.earth` · read-only | water |
+| `tames.water` · read-only | fire |
+| `tames.fire` · read-only | metal |
+| `tames.metal` · read-only | wood |
+| `image_lines["wood>fire"]` · read-only | dry branches make the flame |
+| `image_lines["fire>earth"]` · read-only | ash becomes soil |
+| `image_lines["earth>metal"]` · read-only | ore grows in the mountain |
+| `image_lines["metal>water"]` · read-only | dew beads on the cold blade |
+| `image_lines["water>wood"]` · read-only | rain raises the forest |
+| `image_lines["wood>earth"]` · read-only | roots hold the hillside |
+| `image_lines["earth>water"]` · read-only | banks give the river its path |
+| `image_lines["water>fire"]` · read-only | rain ends the blaze |
+| `image_lines["fire>metal"]` · read-only | the forge softens the blade |
+| `image_lines["metal>wood"]` · read-only | the knife prunes the branch |
+| `team_nouns.inflow` · read-only | Inflow |
+| `team_nouns.outflow` · read-only | Outflow |
+| `family_teams.resource` · read-only | inflow |
+| `family_teams.self` · read-only | inflow |
+| `family_teams.output` · read-only | outflow |
+| `family_teams.wealth` · read-only | outflow |
+| `family_teams.officer` · read-only | outflow |
 | `relation_labels.own` | more of you |
 | `relation_labels.feeds` | feeds you |
 | `relation_labels.tames` | shapes you |

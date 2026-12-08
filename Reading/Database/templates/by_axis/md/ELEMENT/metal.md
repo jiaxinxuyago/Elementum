@@ -16,5 +16,5 @@
 
 | Key | Words |
 |---|---|
-| `energy_tile_hook` | Your core — precision before intention. |
-| `energy_tile_tag` | Refinement · the edge |
+| `energy_tile_hook` · read-only | Your core — precision before intention. |
+| `energy_tile_tag` · read-only | Refinement · the edge |

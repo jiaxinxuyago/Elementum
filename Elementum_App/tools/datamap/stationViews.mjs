@@ -41,7 +41,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
 import { dueLeftOf, dueOfSign, notDueOf, signsDueWords } from './load.mjs'
-import { sealView, unsealView, viewHandEdits, viewEditIn, VIEW_HOLD_HEAD, viewHoldLines, VIEW_WHAT_TO_DO } from './stationMd.mjs'
+import { isRecorded, readWritten, recordWritten, handChange, heldLines, keepCopy, HELD_HEAD, HELD_WHAT_TO_DO } from './written.mjs'
 import { buildTemplates, explainTemplate, folderOfAxis, HOLD_HEAD, holdLines, isTemplateFile, readStray, NAMED_DIR, NEW_AXES_DIR, NO_AXIS_DIR, PARKED_CURE, slug, TEMPLATE_SUFFIX, TIER_DIR, WHAT_TO_DO } from './templates.mjs'
 
 export { NEW_AXES_DIR, TIER_DIR, slug }
@@ -1071,19 +1071,19 @@ export function outputs(map, opts = {}) {
       const block = pivotBlock(key, Object.keys(json.axes), c)
       const md = path.join(root, VAR_DIR, 'md', `${key}.md`)
       out.push({ path: `${VAR_DIR}/json/${name}`, content: withBlockJson(text, PIVOT_JSON_BLOCK ? block.json : null), kind: 'pivot', station: true })
-      if (fs.existsSync(md)) out.push({ path: `${VAR_DIR}/md/${key}.md`, content: withBlockMd(unsealView(fs.readFileSync(md, 'utf8')).body, block.md), kind: 'pivot', station: true })
+      if (fs.existsSync(md)) out.push({ path: `${VAR_DIR}/md/${key}.md`, content: withBlockMd(fs.readFileSync(md, 'utf8'), block.md), kind: 'pivot', station: true })
     })
   }
   if (unread.length) console.warn(`! ${unread.length} file${unread.length === 1 ? '' : 's'} that repeat station text were left out, because a station file could not be read (${unread[0]}). Mend the station file and run node tools/build-template-twins.mjs.`)
-  // Each page of by_variable/md carries its seal (stationMd.mjs). A page changed by hand since a tool wrote it is held:
-  // never written over, named with the twins where its words are edited (B30).
+  // A generated file under templates/ that is not what a tool last wrote (written.mjs) is held: never written over,
+  // named with the lines that differ (B30, the check's rulings M2 and M3). A placeholder template keeps its own seal.
+  const written = readWritten(root)
   for (const o of out) {
-    if (!o.path.startsWith(`${VAR_DIR}/md/`) || !o.path.endsWith('.md')) continue
-    o.content = sealView(o.content)
-    const file = path.join(root, o.path)
-    const disk = fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : null
-    const edits = disk === null ? null : viewHandEdits(disk)
-    if (edits) o.hold = { file: o.path, view: true, edits, editIn: viewEditIn(disk), found: edits.map((e) => ({ place: e.line ? `line ${e.line}` : 'the page', words: e.text })) }
+    if (o.hold || !isRecorded(o.path)) continue
+    // a pivot is made from the page on disk (the twin tool's part, then this block), so only the record can tell a
+    // change by hand there: what the tool would write now is no proof
+    const h = handChange(o.path, o.kind === 'pivot' ? null : o.content, written, root)
+    if (h) { const disk = fs.readFileSync(path.join(root, o.path), 'utf8'); o.hold = { file: o.path, generated: true, change: h, disk, found: h.lines.map((l) => ({ place: `line ${l.line}`, words: l.text })) } }
   }
   return out
 }
@@ -1167,7 +1167,12 @@ export function pruneStrayCards(list, root = REPO_ROOT, { say = true } = {}) {
   const held = strayTemplates(list, root).filter((x) => !x.safe)
   if (held.length && say) { console.warn(`! ${STRAY_WORDS(held.length)}:`); for (const x of held) for (const l of strayLines(x)) console.warn(l) }
   const keepThese = new Set(held.map((x) => x.path))
-  const gone = strayCards(list, root).filter((rel) => !keepThese.has(rel))
+  // a stray card changed by hand since a tool wrote it, or never written by one, is kept and named (B30, M3)
+  const written = readWritten(root)
+  const kept = strayCards(list, root).filter((rel) => !keepThese.has(rel) && isRecorded(rel) && handChange(rel, null, written, root))
+  if (kept.length) { console.error(`✗ ${kept.length} ${kept.length === 1 ? 'card the map no longer places was' : 'cards the map no longer places were'} changed by hand, so ${kept.length === 1 ? 'it is' : 'they are'} kept where ${kept.length === 1 ? 'it lies' : 'they lie'}: ${kept.join(', ')}. Move what you need from ${kept.length === 1 ? 'it' : 'them'}, then remove ${kept.length === 1 ? 'it' : 'them'} yourself.`); process.exitCode = 1 }
+  const gone = strayCards(list, root).filter((rel) => !keepThese.has(rel) && !kept.includes(rel))
+  if (gone.length) recordWritten([], gone, root)
   for (const rel of gone) {
     fs.rmSync(path.join(root, rel))
     let dir = path.dirname(path.join(root, rel))
@@ -1196,6 +1201,8 @@ export async function writeStationViews(opts = {}) {
     return { files: 0, changed: 0, pruned: [], failed: true }
   }
   let changed = 0
+  // --restore (from the twin tool): a generated file changed by hand is kept whole in _archive/md_restored, then written
+  if (opts.restore) for (const o of list) if (o.hold && o.hold.generated) { console.log(`  kept a copy of ${o.path} at ${keepCopy(o.path, root)}`); delete o.hold }
   const held = list.filter((o) => o.hold)
   for (const o of list) {
     if (o.hold) continue // a person typed something in it that the tool does not keep: the file is left as it is
@@ -1206,6 +1213,7 @@ export async function writeStationViews(opts = {}) {
     changed++
     for (const x of o.parked || []) console.log(parkedLine(o.path, x))
   }
+  recordWritten(list.filter((o) => !o.hold && isRecorded(o.path)).map((o) => [o.path, o.content]), [], root)
   const heldFiles = new Set(list.filter((o) => o.hold).map((o) => o.hold.file))
   const heldStrays = strayTemplates(list, root).filter((x) => !x.safe && !heldFiles.has(x.path))
   const pruned = pruneStrayCards(list, root, { say: false })
@@ -1231,19 +1239,19 @@ export async function writeStationViews(opts = {}) {
   return { files: list.length, changed, pruned, held: held.length + heldStrays.length }
 }
 
-// The held files of a run, said by kind: a template a person typed into, a read-only view changed by hand (B30).
+// The held files of a run, said by kind: a template a person typed into, a generated file changed by hand (B30).
 export function sayHeldViews(held, say, indent = '') {
-  const views = held.filter((o) => o.hold.view)
-  const tpl = held.filter((o) => !o.hold.view)
+  const gen = held.filter((o) => o.hold.generated)
+  const tpl = held.filter((o) => !o.hold.generated)
   if (tpl.length) {
     say(`${indent}✗ ${HOLD_HEAD(tpl.length)}`)
     for (const o of tpl) for (const line of holdLines(o.hold)) say(line)
     say(`  ${WHAT_TO_DO}`)
   }
-  if (views.length) {
-    say(`${indent}✗ ${VIEW_HOLD_HEAD(views.length)}`)
-    for (const o of views) for (const line of viewHoldLines(o.hold.file, o.hold.edits, o.hold.editIn)) say(line)
-    say(`  ${VIEW_WHAT_TO_DO}`)
+  if (gen.length) {
+    say(`${indent}✗ ${HELD_HEAD(gen.length)}`)
+    for (const o of gen) for (const line of heldLines(o.hold.file, o.hold.change, o.hold.disk)) say(line)
+    say(`  ${HELD_WHAT_TO_DO}`)
   }
 }
 

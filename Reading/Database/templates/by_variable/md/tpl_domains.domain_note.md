@@ -48,4 +48,3 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_domains.
 | `Health` | written | `ahead` | `domain_note.ahead.Health` | From here your body follows the habits you keep. |
 | `Mind` | written | `ahead` | `domain_note.ahead.Mind` | From here your mind follows the questions your life puts to you. |
 | `Growth` | written | `ahead` | `domain_note.ahead.Growth` | From here you grow through the choices you make, one year at a time. |
-<!-- view seal 0ba532ad5d27 a3c2e3b08814e3b05da0e3b02cb2e3b08c8341995adc25c65934c3b5df3e36b6574d0e850ccd8d4d4c78e2903c7fe1d9b456e3b0ecafe3b007d7e3b01593a8d743ede3b0b602e3b08ab7e3b0735c12af7d86b69e5b876da03f457eeb9851df75fcd97b03e3b0 -->

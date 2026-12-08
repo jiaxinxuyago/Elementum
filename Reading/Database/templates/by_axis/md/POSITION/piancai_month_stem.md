@@ -17,26 +17,26 @@
 
 | Key | Words |
 |---|---|
-| `term` | The Horizon at the Month Gate |
-| `term_zh` | 偏财在月干 |
-| `gate` | Month Gate |
-| `slot_zh` | 月干 |
-| `slot_kind` | stem |
+| `term` · read-only | The Horizon at the Month Gate |
+| `term_zh` · read-only | 偏财在月干 |
+| `gate` · read-only | Month Gate |
+| `slot_zh` · read-only | 月干 |
+| `slot_kind` · read-only | stem |
 | `domains[0]` | Career |
 | `domains[1]` | Wealth |
 | `domains[2]` | Social |
-| `defline` | The Horizon stands at your Month Gate, in plain view. At work you are known as the one who spots the opening first. |
-| `reading` | You want to be where things are moving, at the meeting or the party where the next lead turns up. Your chances arrive through conversation, and you spend your working and studying years meeting people and saying yes to most invitations. You let money go the same way it comes, through gifts and plans that drift. |
-| `teaser` | You find work and money through people, and your circle and your income grow together. |
-| `domain_readings.Career` | You earn what your instinct is worth in deals, scouting or sales, any kind of work where you chase a lead. A still, salaried job dulls you, so you keep at least one pursuit going on the side. |
-| `domain_readings.Wealth` | You control only one of your money flows, the money going out, because the windfalls arrive on their own timing. You celebrate each windfall first and look for somewhere boring to put it afterwards. Your instinct finds the money, and your discipline keeps enough to go after the next one. |
-| `domain_readings.Social` | You know someone in every corner, and introducing people is your signature move. Favours pass back and forth around you, and you keep track of who needs whom. You are the friend who connects people, so each gathering ends with you at its centre. |
+| `defline` · read-only | The Horizon stands at your Month Gate, in plain view. At work you are known as the one who spots the opening first. |
+| `reading` · read-only | You want to be where things are moving, at the meeting or the party where the next lead turns up. Your chances arrive through conversation, and you spend your working and studying years meeting people and saying yes to most invitations. You let money go the same way it comes, through gifts and plans that drift. |
+| `teaser` · read-only | You find work and money through people, and your circle and your income grow together. |
+| `domain_readings.Career` · read-only | You earn what your instinct is worth in deals, scouting or sales, any kind of work where you chase a lead. A still, salaried job dulls you, so you keep at least one pursuit going on the side. |
+| `domain_readings.Wealth` · read-only | You control only one of your money flows, the money going out, because the windfalls arrive on their own timing. You celebrate each windfall first and look for somewhere boring to put it afterwards. Your instinct finds the money, and your discipline keeps enough to go after the next one. |
+| `domain_readings.Social` · read-only | You know someone in every corner, and introducing people is your signature move. Favours pass back and forth around you, and you keep track of who needs whom. You are the friend who connects people, so each gathering ends with you at its centre. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | Your working circle feels like family, and underneath it you carry a lesson from your father's side about providing. You keep the warm friendships and the useful ones in separate columns, since both are real and mixing them up costs you both. |
-| `turn_catalyst` | If your nose for openings goes unused, you notice chances and act on none of them. Follow one lead to its end this month, because your instinct sharpens with use. |
-| `turn_friction` | You work every angle until you put a price on friendships and scan each party for prospects. Go to one gathering where you have no advantage to gain. |
-| `shadow_line` | You keep hunting once the chase takes over, because no amount feels like enough and the next opening sounds louder than what you hold. |
-| `health_line` | You run on the chase, bright while you pursue something and flat between hunts. You get through the lulls best on steady meals, sleep and walks. |
+| `relations` · read-only | Your working circle feels like family, and underneath it you carry a lesson from your father's side about providing. You keep the warm friendships and the useful ones in separate columns, since both are real and mixing them up costs you both. |
+| `turn_catalyst` · read-only | If your nose for openings goes unused, you notice chances and act on none of them. Follow one lead to its end this month, because your instinct sharpens with use. |
+| `turn_friction` · read-only | You work every angle until you put a price on friendships and scan each party for prospects. Go to one gathering where you have no advantage to gain. |
+| `shadow_line` · read-only | You keep hunting once the chase takes over, because no amount feels like enough and the next opening sounds louder than what you hold. |
+| `health_line` · read-only | You run on the chase, bright while you pursue something and flat between hunts. You get through the lulls best on steady meals, sleep and walks. |
 | `domain_climb.Career.headline` | You are paid for spotting the chance others miss. |
 | `domain_climb.Career.recognition` | You do your best work wherever there is something to find, a client or a deal or a gap in the market. The search is what keeps you sharp, and a fixed salary and a quiet desk wear you down faster than hard work. You are the colleague people come to first when they need a way in. |
 | `domain_climb.Career.lived` | Your best career moves since your late teens have come through timing, a job heard about early or an offer made in a casual conversation. Your working life has turned with each better chance, and it has grown wider than any single ladder. |

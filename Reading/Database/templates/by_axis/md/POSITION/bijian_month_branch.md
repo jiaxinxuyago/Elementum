@@ -17,24 +17,24 @@
 
 | Key | Words |
 |---|---|
-| `term` | The Twin inside the Month Gate |
-| `term_zh` | 比肩在月支 |
-| `gate` | Month Gate |
-| `slot_zh` | 月支 |
-| `slot_kind` | branch |
+| `term` · read-only | The Twin inside the Month Gate |
+| `term_zh` · read-only | 比肩在月支 |
+| `gate` · read-only | Month Gate |
+| `slot_zh` · read-only | 月支 |
+| `slot_kind` · read-only | branch |
 | `domains[0]` | Career |
 | `domains[1]` | Growth |
-| `defline` | The Twin holds your strongest seat, inside your Month Gate. Your working years run on your own effort. |
-| `reading` | Under everything you do at work and in study sits a need to own it, the skill and the result and the name on it. Depending on anyone feels like losing yourself, which is why you put your effort where nobody else can claim it. You finish later than you would beside one trusted colleague, and you accept the delay as the price of owning the result. |
-| `teaser` | You run on your own engine, and what you build without rescue holds. |
-| `domain_readings.Career` | You drive your own career and set your own standards, and you want the whole job, not a share of it. You flourish where your freedom is real and stall where it is only for show. When you weigh a job, the freedom it gives you matters more than the salary. |
-| `domain_readings.Growth` | You grow by owning your mastery outright, with skills no one can reassign and a name no one can water down. You stop improving when you go it alone past the point where you are still learning. You keep raising your ceiling whenever you pick a teacher on purpose, the way you pick a tool. |
+| `defline` · read-only | The Twin holds your strongest seat, inside your Month Gate. Your working years run on your own effort. |
+| `reading` · read-only | Under everything you do at work and in study sits a need to own it, the skill and the result and the name on it. Depending on anyone feels like losing yourself, which is why you put your effort where nobody else can claim it. You finish later than you would beside one trusted colleague, and you accept the delay as the price of owning the result. |
+| `teaser` · read-only | You run on your own engine, and what you build without rescue holds. |
+| `domain_readings.Career` · read-only | You drive your own career and set your own standards, and you want the whole job, not a share of it. You flourish where your freedom is real and stall where it is only for show. When you weigh a job, the freedom it gives you matters more than the salary. |
+| `domain_readings.Growth` · read-only | You grow by owning your mastery outright, with skills no one can reassign and a name no one can water down. You stop improving when you go it alone past the point where you are still learning. You keep raising your ceiling whenever you pick a teacher on purpose, the way you pick a tool. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | The working partnerships you keep are with colleagues and classmates who stand level with you, and they last because neither of you is junior. If your parents read your independence as distance, they misread it, because your drive is not a rejection of them. |
-| `turn_catalyst` | You idle below your full power and spend capable years waiting for permission no one needs to give. Start the thing you have been waiting on this month. |
-| `turn_friction` | You push so hard that you renegotiate every joint project into solo work, buying speed with isolation. Keep one true working partnership in good repair. |
-| `shadow_line` | You let self-reliance turn your prime into a fortress, stacking up wins behind walls you invite no one past. |
-| `health_line` | You run hot and quiet at work, and you push on until your body forces a pause. You recover best when rest is a task on your own list. |
+| `relations` · read-only | The working partnerships you keep are with colleagues and classmates who stand level with you, and they last because neither of you is junior. If your parents read your independence as distance, they misread it, because your drive is not a rejection of them. |
+| `turn_catalyst` · read-only | You idle below your full power and spend capable years waiting for permission no one needs to give. Start the thing you have been waiting on this month. |
+| `turn_friction` · read-only | You push so hard that you renegotiate every joint project into solo work, buying speed with isolation. Keep one true working partnership in good repair. |
+| `shadow_line` · read-only | You let self-reliance turn your prime into a fortress, stacking up wins behind walls you invite no one past. |
+| `health_line` · read-only | You run hot and quiet at work, and you push on until your body forces a pause. You recover best when rest is a task on your own list. |
 | `domain_climb.Career.headline` | You work best when the whole job is yours. |
 | `domain_climb.Career.recognition` | You take a task from start to finish and want your name on the result. Your sense of worth comes from your own output, and you lose energy fast in any job where freedom exists only on paper. You speed up with every piece of real freedom you get, and a manager who checks in daily costs you more than a lower salary would. |
 | `domain_climb.Career.lived` | You have picked work you could own outright since your late teens, even when a shared role paid better. You have started a record of work that is yours alone, made in the jobs that gave you a free hand. |

@@ -78,4 +78,3 @@ The rows of this family in `TEMPLATED/tpl_year.json`, by station key. This page 
 | `mantra.丙午.order.grow` | Step up. The weight of this year fits your hands. |
 | `mantra.丙午.order.heavy` | You have carried enough. Put one thing down today. |
 | `mantra.丙午.order.need` | Someone is counting on you now. Stand where they can see you. |
-<!-- view seal e38111256df4 e1fee3b08814e3b05da0e3b02cb2e3b08c834199367bf3e759346cb8f72763c30ad3574ddbfa80a34c78137c3c7f43f22640e3b0ecafe3b007d7e3b07c20e3b09649e3b0dc02e3b0f4b2e3b0ceb2e3b0bd2c4199cd3d4a3aa915d0947d0416e00a966aa6d130d253652e9ac4b865c72c1923088c95f45745e194817cc7ba49ce9d8d811a9f2a75ec08541e08f5e5e153c6883adf1e9f6b20b20da9b7c652e505e3b0 -->

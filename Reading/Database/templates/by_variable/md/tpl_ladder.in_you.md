@@ -62,4 +62,3 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_ladder.j
 | `order_present` | written |   | `in_you.Order.present` | You have a fair amount. You respect structure and carry responsibility without being crushed by it. |
 | `order_abundant` | written |   | `in_you.Order.abundant` | You have a lot of it. You feel the weight of rules, deadlines and other people's expectations. |
 | `order_dominant` | written |   | `in_you.Order.dominant` | You have a great deal. Pressure from outside sits on you most days, and you hold yourself to every standard. |
-<!-- view seal a7df29770a1a 55f8e3b08814e3b05da0e3b02cb2e3b08c8341996a86cd0c5934f456fde00ad3574d6e242ee28d4d4c78fc303c7f62bc039ae3b0ecafe3b007d7e3b04b627afae3b03d50e3b01d93e3b0735c12afea604ab0a734dc3c850b06f33209a8b80c9af0ed3782218046081c3357fddc0bd25c0ef8a6677fccbd5dca7973a43fc47220e3b0 -->

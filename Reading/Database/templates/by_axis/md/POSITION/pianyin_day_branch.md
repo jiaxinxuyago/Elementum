@@ -17,24 +17,24 @@
 
 | Key | Words |
 |---|---|
-| `term` | The Alchemist inside the Day Gate |
-| `term_zh` | 偏印在日支 |
-| `gate` | Day Gate |
-| `slot_zh` | 日支 |
-| `slot_kind` | branch |
+| `term` · read-only | The Alchemist inside the Day Gate |
+| `term_zh` · read-only | 偏印在日支 |
+| `gate` · read-only | Day Gate |
+| `slot_zh` · read-only | 日支 |
+| `slot_kind` · read-only | branch |
 | `domains[0]` | Love |
 | `domains[1]` | Mind |
-| `defline` | The Alchemist lives inside your Day Gate, the seat of your partner. Your closest life keeps a quiet corner of its own. |
-| `reading` | You want someone close and hours that belong to you alone, and you need both. You go quiet for long stretches without meaning anything by it, and anyone who reads that quiet as coldness wears you down. Those stretches are your thinking time, kept private. Through your Home Chapter you keep a rhythm of company and solitude, most at ease with people who leave your silences alone. |
-| `teaser` | You look for a partner who respects your moods and keeps breathing space inside the closeness. You want love to work like two studies joined by a single door. |
-| `domain_readings.Love` | You fall for a mind before a face, and love grows for you through long talks on subjects most people skip. A partner who follows your thinking wins you more surely than one who flatters you. |
-| `domain_readings.Mind` | Even with someone you love, you think things through alone and speak once you have reached a conclusion. You bring the people closest to you the finished thought rather than the first reaction, which is why a question asked over dinner gets its full answer a week later. |
+| `defline` · read-only | The Alchemist lives inside your Day Gate, the seat of your partner. Your closest life keeps a quiet corner of its own. |
+| `reading` · read-only | You want someone close and hours that belong to you alone, and you need both. You go quiet for long stretches without meaning anything by it, and anyone who reads that quiet as coldness wears you down. Those stretches are your thinking time, kept private. Through your Home Chapter you keep a rhythm of company and solitude, most at ease with people who leave your silences alone. |
+| `teaser` · read-only | You look for a partner who respects your moods and keeps breathing space inside the closeness. You want love to work like two studies joined by a single door. |
+| `domain_readings.Love` · read-only | You fall for a mind before a face, and love grows for you through long talks on subjects most people skip. A partner who follows your thinking wins you more surely than one who flatters you. |
+| `domain_readings.Mind` · read-only | Even with someone you love, you think things through alone and speak once you have reached a conclusion. You bring the people closest to you the finished thought rather than the first reaction, which is why a question asked over dinner gets its full answer a week later. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | The partner who suits you treats your solitude as something you share, and guards it. You trust the friends and relatives who explain you to people who find you puzzling, and you count that translating as an act of devotion. |
-| `turn_catalyst` | When your private side runs low, you give every free hour to others and lose the quiet you think in. Keep one hour a day for yourself. |
-| `turn_friction` | You shut yourself away once privacy takes over, and anyone close to you sees you without reaching you. Come out first this week with one thing to share. |
-| `shadow_line` | You let a mood set the weather around you and leave anyone close guessing at the forecast. |
-| `health_line` | You recharge alone and run down in crowds, even crowds you love. A quiet evening on your own restores you faster than any night out. |
+| `relations` · read-only | The partner who suits you treats your solitude as something you share, and guards it. You trust the friends and relatives who explain you to people who find you puzzling, and you count that translating as an act of devotion. |
+| `turn_catalyst` · read-only | When your private side runs low, you give every free hour to others and lose the quiet you think in. Keep one hour a day for yourself. |
+| `turn_friction` · read-only | You shut yourself away once privacy takes over, and anyone close to you sees you without reaching you. Come out first this week with one thing to share. |
+| `shadow_line` · read-only | You let a mood set the weather around you and leave anyone close guessing at the forecast. |
+| `health_line` · read-only | You recharge alone and run down in crowds, even crowds you love. A quiet evening on your own restores you faster than any night out. |
 | `domain_climb.Love.headline` | You love best with time alone built in. |
 | `domain_climb.Love.recognition` | You want someone close, and you also want hours each week that belong only to you. You work your feelings out in private, which is why you go quiet before a serious talk, and a partner who presses gets less of you. You keep loving someone who waits for you to come back. |
 | `domain_climb.Love.lived` | So far in love you have kept time alone with your thoughts, and you have felt closest to anyone who let it be. You have learned to say that your silence is thinking and not distance. |

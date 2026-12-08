@@ -17,26 +17,26 @@
 
 | Key | Words |
 |---|---|
-| `term` | The General at the Hour Gate |
-| `term_zh` | 七杀在时干 |
-| `gate` | Hour Gate |
-| `slot_zh` | 时干 |
-| `slot_kind` | stem |
+| `term` · read-only | The General at the Hour Gate |
+| `term_zh` · read-only | 七杀在时干 |
+| `gate` · read-only | Hour Gate |
+| `slot_zh` · read-only | 时干 |
+| `slot_kind` · read-only | stem |
 | `domains[0]` | Career |
 | `domains[1]` | Growth |
 | `domains[2]` | Family |
-| `defline` | The General stands at your Hour Gate, in plain view. In later life people see your authority before your warmth. |
-| `reading` | From your late forties you keep working under pressure, and you would rather carry a heavy load than set it down. Demanding work is how you know you matter, and stopping feels like losing your place, though you keep growing in how calmly you handle strain. You set the pace for the people you train, and they respect you more than they relax around you. |
-| `teaser` | You keep command in later life, and younger people both fear you and follow you. You win their deepest loyalty on the days you give your orders gently. |
-| `domain_readings.Career` | You take the hard cases, the rescue job and the crisis others step back from. Your authority grows under pressure instead of thinning. You are the one people call at midnight, and you answer with a plan before you answer with comfort. |
-| `domain_readings.Growth` | You grow by aiming the same force better, using it more sparingly and steering it more wisely. You learn to win without spending soldiers. Teaching fierce newcomers the restraint you learned takes you furthest of all. |
-| `domain_readings.Family` | You are the one in your family who holds steady, and they feel your protection more than your softness, though they lean on both. When a plan falls apart, you stay level and hand each person a next step. |
+| `defline` · read-only | The General stands at your Hour Gate, in plain view. In later life people see your authority before your warmth. |
+| `reading` · read-only | From your late forties you keep working under pressure, and you would rather carry a heavy load than set it down. Demanding work is how you know you matter, and stopping feels like losing your place, though you keep growing in how calmly you handle strain. You set the pace for the people you train, and they respect you more than they relax around you. |
+| `teaser` · read-only | You keep command in later life, and younger people both fear you and follow you. You win their deepest loyalty on the days you give your orders gently. |
+| `domain_readings.Career` · read-only | You take the hard cases, the rescue job and the crisis others step back from. Your authority grows under pressure instead of thinning. You are the one people call at midnight, and you answer with a plan before you answer with comfort. |
+| `domain_readings.Growth` · read-only | You grow by aiming the same force better, using it more sparingly and steering it more wisely. You learn to win without spending soldiers. Teaching fierce newcomers the restraint you learned takes you furthest of all. |
+| `domain_readings.Family` · read-only | You are the one in your family who holds steady, and they feel your protection more than your softness, though they lean on both. When a plan falls apart, you stay level and hand each person a next step. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | Your hardest words stay with the people you train longer than you meant them to, and they carry them into their own hard weeks. You find out later that your rare tender word is the one they remember. |
-| `turn_catalyst` | You hold back from the hard jobs, and your nerve goes unused. Take on the task nobody else wants this month. |
-| `turn_friction` | When your authority takes over, you keep giving orders and run every meeting like a garrison. Let one decision go to someone else this month without checking it. |
-| `shadow_line` | You cannot stand down once your commanding side runs too strong, managing times of peace instead of enjoying them. |
-| `health_line` | Your strength is real, and you hoard tension in your body as well. A small evening ritual that takes the armour off loosens you more than a free day. |
+| `relations` · read-only | Your hardest words stay with the people you train longer than you meant them to, and they carry them into their own hard weeks. You find out later that your rare tender word is the one they remember. |
+| `turn_catalyst` · read-only | You hold back from the hard jobs, and your nerve goes unused. Take on the task nobody else wants this month. |
+| `turn_friction` · read-only | When your authority takes over, you keep giving orders and run every meeting like a garrison. Let one decision go to someone else this month without checking it. |
+| `shadow_line` · read-only | You cannot stand down once your commanding side runs too strong, managing times of peace instead of enjoying them. |
+| `health_line` · read-only | Your strength is real, and you hoard tension in your body as well. A small evening ritual that takes the armour off loosens you more than a free day. |
 | `domain_climb.Career.headline` | You come alive when the work gets hard. |
 | `domain_climb.Career.recognition` | You are the one handed the crisis and the deadline nobody else will carry. Pressure is where you feel useful, and you take on the hard jobs other people step away from. What you find hardest is a calendar with nothing urgent in it, which you fill fast. |
 | `domain_climb.Career.lived` | In your Late Chapter you have been the one asked to lead when things went wrong, the rescue job or the team already under strain. You have built a name on those rescues as the person to call. |

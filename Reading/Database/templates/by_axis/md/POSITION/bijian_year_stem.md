@@ -17,24 +17,24 @@
 
 | Key | Words |
 |---|---|
-| `term` | The Twin at the Year Gate |
-| `term_zh` | 比肩在年干 |
-| `gate` | Year Gate |
-| `slot_zh` | 年干 |
-| `slot_kind` | stem |
+| `term` · read-only | The Twin at the Year Gate |
+| `term_zh` · read-only | 比肩在年干 |
+| `gate` · read-only | Year Gate |
+| `slot_zh` · read-only | 年干 |
+| `slot_kind` · read-only | stem |
 | `domains[0]` | Social |
 | `domains[1]` | Family |
-| `defline` | The Twin stands at your Year Gate, in plain view. Your family raised you to stand on your own. |
-| `reading` | As a child you were noticed for being capable, and help at home was something you earned. Managing alone won you approval early, and people still meet that capable face first and trust you to carry your share. The cost is that you go without more than the people around you guess, at home and everywhere else. |
-| `teaser` | Independence was the family lesson, and you took it early. You still manage on your own before you ask, even when help is right beside you. |
-| `domain_readings.Social` | You sort your friends early and keep them sorted, a few equals held close and a wide ring kept at handshake distance. People see you as complete, which draws the strong and quietly puts off the needy. Your circle is small by design, and you give each place in it real weight. |
-| `domain_readings.Family` | Your family taught you to stand, and you honour that by standing, meeting duties unasked and giving help you do not owe. You are the relative who never calls in need. Your family reads that silence as distance, when to you it is only managing on your own. |
+| `defline` · read-only | The Twin stands at your Year Gate, in plain view. Your family raised you to stand on your own. |
+| `reading` · read-only | As a child you were noticed for being capable, and help at home was something you earned. Managing alone won you approval early, and people still meet that capable face first and trust you to carry your share. The cost is that you go without more than the people around you guess, at home and everywhere else. |
+| `teaser` · read-only | Independence was the family lesson, and you took it early. You still manage on your own before you ask, even when help is right beside you. |
+| `domain_readings.Social` · read-only | You sort your friends early and keep them sorted, a few equals held close and a wide ring kept at handshake distance. People see you as complete, which draws the strong and quietly puts off the needy. Your circle is small by design, and you give each place in it real weight. |
+| `domain_readings.Family` · read-only | Your family taught you to stand, and you honour that by standing, meeting duties unasked and giving help you do not owe. You are the relative who never calls in need. Your family reads that silence as distance, when to you it is only managing on your own. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | Someone older in your family made their own way, and their example said more than their words. The friends you grew up with met you as equals. Those level friendships from your childhood are the ones that lasted, and they still hold. |
-| `turn_catalyst` | You underplay the standing you have, so it comes across quieter than it really is. Take one visible stand this season and let your early training show. |
-| `turn_friction` | You lean so hard on self-sufficiency that it turns into a wall with your family on the other side. Open one door you keep guarded. |
-| `shadow_line` | If the pride you learned early sets too hard, you refuse help on principle, even the help you wanted. |
-| `health_line` | You carry your loads without mentioning them, and your strong frame hides how much you are holding. You feel lighter in the weeks you set one of them down. |
+| `relations` · read-only | Someone older in your family made their own way, and their example said more than their words. The friends you grew up with met you as equals. Those level friendships from your childhood are the ones that lasted, and they still hold. |
+| `turn_catalyst` · read-only | You underplay the standing you have, so it comes across quieter than it really is. Take one visible stand this season and let your early training show. |
+| `turn_friction` · read-only | You lean so hard on self-sufficiency that it turns into a wall with your family on the other side. Open one door you keep guarded. |
+| `shadow_line` · read-only | If the pride you learned early sets too hard, you refuse help on principle, even the help you wanted. |
+| `health_line` · read-only | You carry your loads without mentioning them, and your strong frame hides how much you are holding. You feel lighter in the weeks you set one of them down. |
 | `domain_climb.Social.headline` | Your friends are equals, or they are not friends. |
 | `domain_climb.Social.recognition` | You keep a few equals close and everyone else at a friendly distance. You seem to need nothing, which draws people as capable as you are and sends the ones who want support elsewhere. Your circle is small and sturdy, and you feel its gaps more than you admit. |
 | `domain_climb.Social.lived` | The friends you made as a child were your equals, children who kept pace with you and stood up for you in turn. By your teens you had kept only the level friendships, letting the rest go without a fuss. |

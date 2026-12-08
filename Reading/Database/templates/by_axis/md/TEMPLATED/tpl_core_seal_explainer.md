@@ -17,4 +17,4 @@
 
 | Key | Words |
 |---|---|
-| `pattern` | The seal at the wheel's center is {El}'s sign — the day master you were cast with; its share leads the wheel. |
+| `pattern` · read-only | The seal at the wheel's center is {El}'s sign — the day master you were cast with; its share leads the wheel. |

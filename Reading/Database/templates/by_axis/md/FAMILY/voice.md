@@ -16,7 +16,7 @@
 
 | Key | Words |
 |---|---|
-| `relation_noun` | Voice |
-| `shadow_noun` | Echo |
-| `family_line` | This is what you put out. It is your expression, your talent and your voice. |
-| `family_key` | output |
+| `relation_noun` · read-only | Voice |
+| `shadow_noun` · read-only | Echo |
+| `family_line` · read-only | This is what you put out. It is your expression, your talent and your voice. |
+| `family_key` · read-only | output |

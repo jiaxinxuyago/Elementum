@@ -30,4 +30,3 @@ Note: Dormant: it cannot show today and nobody needs to write for it. It waits b
 | **Overfueled** | 身强 | Your {Core} takes in more than it spends. | [`CONDITION/overfueled.md`](../../by_axis/md/CONDITION/overfueled.md) |
 | **Balanced** | 中和 | Your {Core} takes in about what it spends. | [`CONDITION/balanced.md`](../../by_axis/md/CONDITION/balanced.md) |
 | **Underfueled** | 身弱 | Your {Core} spends more than it takes in. | [`CONDITION/underfueled.md`](../../by_axis/md/CONDITION/underfueled.md) |
-<!-- view seal cfbf0038b764 035ce3b0221f62b61c0ae3b0d05d2cb2e3b0bb75e3b05da0e3b050fc18240161e3b0d373e3b0af37e3b04d58e3b0c2e5e3b06eace3b0dada4da152ca7593aa91e3b0 -->

@@ -34,5 +34,5 @@
 | `circle.head` | {Fuel} carry the {El} you need |
 | `circle.balanced` | Your chart is even. {Bond} is your closest match |
 | `circle.cta` | Who completes your chart? |
-| `five.lead` | Each energy brings out a side of {the archetype}: a gift through the energies that grow you, a shadow through the ones to release. |
-| `five.balanced` | Each energy brings out a side of {the archetype}, and in a balanced chart every side shows as a gift. |
+| `five.lead` · read-only | Each energy brings out a side of {the archetype}: a gift through the energies that grow you, a shadow through the ones to release. |
+| `five.balanced` · read-only | Each energy brings out a side of {the archetype}, and in a balanced chart every side shows as a gift. |

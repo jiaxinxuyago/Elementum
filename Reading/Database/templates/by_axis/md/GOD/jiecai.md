@@ -17,31 +17,31 @@
 | Key | Words |
 |---|---|
 | `persona_name` | The Rival |
-| `domains[0]` | Rivalry |
-| `domains[1]` | Shared stakes |
-| `domains[2]` | Boldness |
-| `definition_line` | Same nature, different register, the edge of comparison |
-| `keyword` | Rivalry |
-| `charge` | fierce |
-| `pole_catalyst` | Daring |
-| `pole_friction` | Drain |
+| `domains[0]` · read-only | Rivalry |
+| `domains[1]` · read-only | Shared stakes |
+| `domains[2]` · read-only | Boldness |
+| `definition_line` · read-only | Same nature, different register, the edge of comparison |
+| `keyword` · read-only | Rivalry |
+| `charge` · read-only | fierce |
+| `pole_catalyst` · read-only | Daring |
+| `pole_friction` · read-only | Drain |
 | `adj_catalyst[0]` | Bold |
 | `adj_catalyst[1]` | Fired-up |
 | `adj_catalyst[2]` | Fearless |
 | `adj_friction[0]` | Combative |
 | `adj_friction[1]` | Envious |
 | `adj_friction[2]` | Reckless |
-| `face_kw[0]` | Driven |
-| `face_kw[1]` | Competitive |
-| `face_kw[2]` | Bold |
-| `face_teaser` | You rise to a contest. Comparison sharpens you, though it can also spend the energy you meant to keep. Put an equal in front of you and you find a gear you forgot you had. Just watch that the race doesn’t cost more than the finish line pays. |
-| `family_brief` | you |
-| `family_clause` | the self the other four energies turn around |
-| `family_element.appetite` | drive, contest, and the edge you sharpen against equals |
-| `family_element.notAlone` | not pride alone, but the self the other four energies turn around |
-| `ruling_domains[0]` | Wealth |
-| `ruling_domains[1]` | Social |
-| `ruling_domains[2]` | Career |
+| `face_kw[0]` · read-only | Driven |
+| `face_kw[1]` · read-only | Competitive |
+| `face_kw[2]` · read-only | Bold |
+| `face_teaser` · read-only | You rise to a contest. Comparison sharpens you, though it can also spend the energy you meant to keep. Put an equal in front of you and you find a gear you forgot you had. Just watch that the race doesn’t cost more than the finish line pays. |
+| `family_brief` · read-only | you |
+| `family_clause` · read-only | the self the other four energies turn around |
+| `family_element.appetite` · read-only | drive, contest, and the edge you sharpen against equals |
+| `family_element.notAlone` · read-only | not pride alone, but the self the other four energies turn around |
+| `ruling_domains[0]` · read-only | Wealth |
+| `ruling_domains[1]` · read-only | Social |
+| `ruling_domains[2]` · read-only | Career |
 | `decade_lines.Wealth.helping.lived` | You handled money more sharply in a contest, going after the same prizes others wanted. With a rival close by, you learned exactly what your effort was worth. |
 | `decade_lines.Wealth.helping.ahead` | You do well with shared money, because the contest with others keeps you sharp. Alongside others, you earn more than alone and keep a fair cut of what you win together. |
 | `decade_lines.Wealth.heavy.lived` | You spent money on friends, through loans to them or the cost of keeping up with them. Learning what generosity costs, you stayed afloat on work you could do on your own. |

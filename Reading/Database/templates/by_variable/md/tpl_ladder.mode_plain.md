@@ -42,4 +42,3 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_ladder.j
 | `expression` | written |   | `mode_plain.Expression` | Expression mode: you put yourself out, in words, work and feeling. |
 | `action` | written |   | `mode_plain.Action` | Action mode: you go after results and measure the day by what got done. |
 | `order` | written |   | `mode_plain.Order` | Order mode: you hold yourself to rules and to the standards others set. |
-<!-- view seal c5b3a4f76003 4f32e3b08814e3b05da0e3b02cb2e3b08c834199a6df23b5e230fe6c245e0ad3574d500faaf58d4d4c78a5713c7f3dfde3b0ecafe3b007d7e3b00efbdb73dcb0e3b073e6e3b01d93e3b0735c12af27b5941cdf803c843630e3b0 -->

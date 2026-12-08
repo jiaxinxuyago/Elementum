@@ -17,31 +17,31 @@
 | Key | Words |
 |---|---|
 | `persona_name` | The Magistrate |
-| `domains[0]` | Career |
-| `domains[1]` | Status |
-| `domains[2]` | Order |
-| `definition_line` | Framework-mediated pressure, the standard that steadies |
-| `keyword` | Order |
-| `charge` | gentle |
-| `pole_catalyst` | Integrity |
-| `pole_friction` | Rigidity |
+| `domains[0]` · read-only | Career |
+| `domains[1]` · read-only | Status |
+| `domains[2]` · read-only | Order |
+| `definition_line` · read-only | Framework-mediated pressure, the standard that steadies |
+| `keyword` · read-only | Order |
+| `charge` · read-only | gentle |
+| `pole_catalyst` · read-only | Integrity |
+| `pole_friction` · read-only | Rigidity |
 | `adj_catalyst[0]` | Principled |
 | `adj_catalyst[1]` | Trusted |
 | `adj_catalyst[2]` | Fair |
 | `adj_friction[0]` | Conforming |
 | `adj_friction[1]` | Over-dutiful |
 | `adj_friction[2]` | Unbending |
-| `face_kw[0]` | Principled |
-| `face_kw[1]` | Measured |
-| `face_kw[2]` | Ordered |
-| `face_teaser` | A discipline to grow into: measured authority that holds the line without forcing it. People trust you with responsibility because you carry it evenly. You’d rather be fair than feared, and it shows. The caution is rigidity, keeping the rule after it has outlived its reason. |
-| `family_brief` | your authority & structure |
-| `family_clause` | the structure you answer to and grow into |
-| `family_element.appetite` | order, duty, and the structure worth answering to |
-| `family_element.notAlone` | not control alone, but everything that tests you and steadies you |
-| `ruling_domains[0]` | Family |
-| `ruling_domains[1]` | Social |
-| `ruling_domains[2]` | Career |
+| `face_kw[0]` · read-only | Principled |
+| `face_kw[1]` · read-only | Measured |
+| `face_kw[2]` · read-only | Ordered |
+| `face_teaser` · read-only | A discipline to grow into: measured authority that holds the line without forcing it. People trust you with responsibility because you carry it evenly. You’d rather be fair than feared, and it shows. The caution is rigidity, keeping the rule after it has outlived its reason. |
+| `family_brief` · read-only | your authority & structure |
+| `family_clause` · read-only | the structure you answer to and grow into |
+| `family_element.appetite` · read-only | order, duty, and the structure worth answering to |
+| `family_element.notAlone` · read-only | not control alone, but everything that tests you and steadies you |
+| `ruling_domains[0]` · read-only | Family |
+| `ruling_domains[1]` · read-only | Social |
+| `ruling_domains[2]` · read-only | Career |
 | `decade_lines.Family.helping.ahead` | You take a formal place in the family, the one who speaks for it and keeps its promises. Among your relatives you earn a standing that holds for years to come. |
 | `decade_lines.Family.helping.lived` | You lived by order and good manners at home, and everyone knew their place and their duties. Keeping the family's rules, you earned its respect and felt secure inside them. |
 | `decade_lines.Family.heavy.lived` | You felt family duty weigh on you, with expectations that left you little say in your own life. Doing well what was asked of you, you earned real respect for it. |

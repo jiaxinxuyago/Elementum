@@ -16,7 +16,7 @@
 
 | Key | Words |
 |---|---|
-| `relation_noun` | Core |
-| `shadow_noun` | Bubble |
-| `family_line` | This energy is you. It is your identity and how you stand among equals. |
-| `family_key` | self |
+| `relation_noun` · read-only | Core |
+| `shadow_noun` · read-only | Bubble |
+| `family_line` · read-only | This energy is you. It is your identity and how you stand among equals. |
+| `family_key` · read-only | self |

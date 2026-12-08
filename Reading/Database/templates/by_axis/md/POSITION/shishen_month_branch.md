@@ -17,24 +17,24 @@
 
 | Key | Words |
 |---|---|
-| `term` | The Artisan inside the Month Gate |
-| `term_zh` | 食神在月支 |
-| `gate` | Month Gate |
-| `slot_zh` | 月支 |
-| `slot_kind` | branch |
+| `term` · read-only | The Artisan inside the Month Gate |
+| `term_zh` · read-only | 食神在月支 |
+| `gate` · read-only | Month Gate |
+| `slot_zh` · read-only | 月支 |
+| `slot_kind` · read-only | branch |
 | `domains[0]` | Career |
 | `domains[1]` | Health |
-| `defline` | The Artisan holds your strongest seat, inside your Month Gate. Your working years run on steady craft and a body kept well. |
-| `reading` | In your Rising Chapter you put your best energy into learning a craft properly, at work or in your studies. Making things settles you, and you practise for the enjoyment of it more than for anyone’s praise. You pay for it in time with friends and family, because practice takes the evenings they hoped to share with you. |
-| `teaser` | You carry craft in your bones, and you get ahead of louder people through quiet and steady practice at whatever you study or build. |
-| `domain_readings.Career` | You are suited to making, teaching or caring work, and to any field where your hands come to know things. You learn fastest with the tools in your hands, and the theory makes sense to you once you have tried it. You earn trust at work through output people can hold, a finished piece rather than a promise. |
-| `domain_readings.Health` | Your body runs on a steady routine of regular meals, movement you enjoy and enough sleep. You bounce back quickly with honest rest, and a slow Sunday restores you more than an extra hour of practice. You look after your body the way you look after your tools, because both decide how good the work is. |
+| `defline` · read-only | The Artisan holds your strongest seat, inside your Month Gate. Your working years run on steady craft and a body kept well. |
+| `reading` · read-only | In your Rising Chapter you put your best energy into learning a craft properly, at work or in your studies. Making things settles you, and you practise for the enjoyment of it more than for anyone’s praise. You pay for it in time with friends and family, because practice takes the evenings they hoped to share with you. |
+| `teaser` · read-only | You carry craft in your bones, and you get ahead of louder people through quiet and steady practice at whatever you study or build. |
+| `domain_readings.Career` · read-only | You are suited to making, teaching or caring work, and to any field where your hands come to know things. You learn fastest with the tools in your hands, and the theory makes sense to you once you have tried it. You earn trust at work through output people can hold, a finished piece rather than a promise. |
+| `domain_readings.Health` · read-only | Your body runs on a steady routine of regular meals, movement you enjoy and enough sleep. You bounce back quickly with honest rest, and a slow Sunday restores you more than an extra hour of practice. You look after your body the way you look after your tools, because both decide how good the work is. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | You are drawn to fellow makers and colleagues who respect craft and to a mentor who teaches by hand. In time people come to watch you work, and you teach them the way you were taught. |
-| `turn_catalyst` | If your bench sits idle, you put off practice even though the skill is still in your hands. Return to a little making each day, since routine restarts you. |
-| `turn_friction` | You make the workshop your whole world once craft takes over, perfecting the work while your life outside it goes untended. Close the bench at a fixed hour. |
-| `shadow_line` | You start hiding in your making when it goes too far, turning out beautiful work while you yourself go unvisited. |
-| `health_line` | Your body and craft share one engine, so strain shows in your work before it shows in the mirror. You notice tiredness first as a dip in quality. |
+| `relations` · read-only | You are drawn to fellow makers and colleagues who respect craft and to a mentor who teaches by hand. In time people come to watch you work, and you teach them the way you were taught. |
+| `turn_catalyst` · read-only | If your bench sits idle, you put off practice even though the skill is still in your hands. Return to a little making each day, since routine restarts you. |
+| `turn_friction` · read-only | You make the workshop your whole world once craft takes over, perfecting the work while your life outside it goes untended. Close the bench at a fixed hour. |
+| `shadow_line` · read-only | You start hiding in your making when it goes too far, turning out beautiful work while you yourself go unvisited. |
+| `health_line` · read-only | Your body and craft share one engine, so strain shows in your work before it shows in the mirror. You notice tiredness first as a dip in quality. |
 | `domain_climb.Career.headline` | Your career runs on craft and good habits. |
 | `domain_climb.Career.recognition` | Your best results come from a skill you enjoy, in fields where the hands or the senses know things. The craft itself is the pleasure, which is why you stay with what you already do well and let harder chances pass. You are seldom the loudest on a team, though what you make is what holds up. |
 | `domain_climb.Career.lived` | Since your late teens you have learned a craft quietly, through practice more than ambition, in jobs where you made or tended something. You have heard people call it a gift, although you built it one day at a time. |

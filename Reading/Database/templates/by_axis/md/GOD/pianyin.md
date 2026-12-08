@@ -17,31 +17,31 @@
 | Key | Words |
 |---|---|
 | `persona_name` | The Alchemist |
-| `domains[0]` | Learning |
-| `domains[1]` | Intuition |
-| `domains[2]` | Solitude |
-| `definition_line` | Unconventional nourishment, the insight that transmutes |
-| `keyword` | Insight |
-| `charge` | fierce |
-| `pole_catalyst` | Vision |
-| `pole_friction` | Distance |
+| `domains[0]` · read-only | Learning |
+| `domains[1]` · read-only | Intuition |
+| `domains[2]` · read-only | Solitude |
+| `definition_line` · read-only | Unconventional nourishment, the insight that transmutes |
+| `keyword` · read-only | Insight |
+| `charge` · read-only | fierce |
+| `pole_catalyst` · read-only | Vision |
+| `pole_friction` · read-only | Distance |
 | `adj_catalyst[0]` | Intuitive |
 | `adj_catalyst[1]` | Penetrating |
 | `adj_catalyst[2]` | Inventive |
 | `adj_friction[0]` | Aloof |
 | `adj_friction[1]` | Overthinking |
 | `adj_friction[2]` | Shut-off |
-| `face_kw[0]` | Intuitive |
-| `face_kw[1]` | Unorthodox |
-| `face_kw[2]` | Transmuting |
-| `face_teaser` | You feed on the strange and the oblique. Understanding tends to arrive sideways, rarely on cue. You turn raw, unpromising material into sense the way few others can. Original and self-sufficient, you think best alone. Just don’t let the wondering become a place you never leave. |
-| `family_brief` | your support & nourishment |
-| `family_clause` | the ground you’re built on |
-| `family_element.appetite` | insight, the oblique, and understanding that transmutes |
-| `family_element.notAlone` | not comfort alone, but everything that feeds and restores you |
-| `ruling_domains[0]` | Mind |
-| `ruling_domains[1]` | Growth |
-| `ruling_domains[2]` | Career |
+| `face_kw[0]` · read-only | Intuitive |
+| `face_kw[1]` · read-only | Unorthodox |
+| `face_kw[2]` · read-only | Transmuting |
+| `face_teaser` · read-only | You feed on the strange and the oblique. Understanding tends to arrive sideways, rarely on cue. You turn raw, unpromising material into sense the way few others can. Original and self-sufficient, you think best alone. Just don’t let the wondering become a place you never leave. |
+| `family_brief` · read-only | your support & nourishment |
+| `family_clause` · read-only | the ground you’re built on |
+| `family_element.appetite` · read-only | insight, the oblique, and understanding that transmutes |
+| `family_element.notAlone` · read-only | not comfort alone, but everything that feeds and restores you |
+| `ruling_domains[0]` · read-only | Mind |
+| `ruling_domains[1]` · read-only | Growth |
+| `ruling_domains[2]` · read-only | Career |
 | `decade_lines.Career.heavy.lived` | You were pulled away from steady work by study and odd side paths. Much of what you learned did not pay at the time, while the one skill people kept asking for earned your keep. |
 | `decade_lines.Career.heavy.ahead` | You wander between private study and side projects, and steady output is hard to keep up. Each time a side path stalls, you return to the one method people pay you for. |
 | `decade_lines.Career.helping.lived` | You were suited to unusual subjects and jobs, the kind that need odd knowledge and long hours alone. Good at something few others understood, you earned respect before it earned you anything else. |

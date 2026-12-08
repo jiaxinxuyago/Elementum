@@ -17,11 +17,11 @@
 | Key | Words |
 |---|---|
 | `term` | Underfueled |
-| `zh` | 身弱 |
+| `zh` · read-only | 身弱 |
 | `defline` | You use more energy than you take in, so your chart asks for the right kind of support. This is how you are built. It is not a passing mood. |
-| `cond_tail` | it burns more than it takes in. |
+| `cond_tail` · read-only | it burns more than it takes in. |
 | `fold_verdict` | refill the tank. |
-| `reading.status` | ruled |
+| `reading.status` · read-only | ruled |
 | `reading.mech[0]` | Three of your five energies spend you. Expression lets your energy out, Action puts it to work, and Order gives it a shape. |
 | `reading.mech[1]` | In your chart these three have your birth season or your roots behind them. Your core spends more than it takes in. |
 | `reading.mech[2]` | The other two add to you. Body is more of your own element, and Mind is the element that feeds it. They are the intake your chart is asking for. |
@@ -41,7 +41,7 @@
 | `reading.helps` | Take in what feeds you. Intake is your engine, not a crutch. |
 | `reading.grow` | Body and Mind |
 | `reading.release` | Expression, Action and Order |
-| `remedy` | Refill |
+| `remedy` · read-only | Refill |
 | `run_line` | Your {Core} spends more than it takes in. |
 | `run_short` | Spends more than it takes in |
 | `run_headline` | You run Underfueled: your {Core} spends more than it takes in. |

@@ -31,4 +31,3 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | **The Magistrate** | 正官 | Framework-mediated pressure, the standard that steadies | [`GOD/zhengguan.md`](../../by_axis/md/GOD/zhengguan.md) |
 | **The Alchemist** | 偏印 | Unconventional nourishment, the insight that transmutes | [`GOD/pianyin.md`](../../by_axis/md/GOD/pianyin.md) |
 | **The Sage** | 正印 | Nourishment that deepens without redirecting, the root that holds | [`GOD/zhengyin.md`](../../by_axis/md/GOD/zhengyin.md) |
-<!-- view seal e847171f212e bd63e3b0221f62b61c0ae3b0d05d2cb2e3b0bb75e3b05da0e3b0c28723cc7fb9e3b0c2e5e3b0ef79e3b0dada4da18eec7a38f0867903f52d7acd84b90abdcde88528e3b0 -->

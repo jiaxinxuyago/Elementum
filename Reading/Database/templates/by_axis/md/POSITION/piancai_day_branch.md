@@ -17,26 +17,26 @@
 
 | Key | Words |
 |---|---|
-| `term` | The Horizon inside the Day Gate |
-| `term_zh` | 偏财在日支 |
-| `gate` | Day Gate |
-| `slot_zh` | 日支 |
-| `slot_kind` | branch |
+| `term` · read-only | The Horizon inside the Day Gate |
+| `term_zh` · read-only | 偏财在日支 |
+| `gate` · read-only | Day Gate |
+| `slot_zh` · read-only | 日支 |
+| `slot_kind` · read-only | branch |
 | `domains[0]` | Love |
 | `domains[1]` | Social |
 | `domains[2]` | Wealth |
-| `defline` | The Horizon lives inside your Day Gate, the seat of your partner. Your private life always has an opening in it. |
-| `reading` | You want a home life with somewhere to go in it, and your appetite for new chances does not switch off at the front door. The cost is that love and business blur, and a quiet weekend with someone close turns into planning the next venture. That pull is strongest in your Home Chapter, the years from your mid-thirties to your late forties. |
-| `teaser` | You let new people and their plans into your private life, and they open doors you would not find alone. For you, love is also where opportunity walks in. |
-| `domain_readings.Love` | In love you fall for people with reach and plans, the kind who keep a suitcase half-packed. You want love to be headed somewhere, with trips and the next plan made over breakfast. You stay for someone who ranges widely, and you want them to know where home is. |
-| `domain_readings.Social` | You build your social life around your own table. The friends you have to dinner turn into collaborators, and the circles of the people nearest you join your own. You set the dates and host on purpose, and your evenings work as a quiet engine that runs on invitations. |
-| `domain_readings.Wealth` | Your money moves through your private life, and your windfalls come through side doors, a plan hatched on holiday or a venture begun at a kitchen table. You agree to a shared plan first and write it down later, if at all, until your affections and your money run together. |
+| `defline` · read-only | The Horizon lives inside your Day Gate, the seat of your partner. Your private life always has an opening in it. |
+| `reading` · read-only | You want a home life with somewhere to go in it, and your appetite for new chances does not switch off at the front door. The cost is that love and business blur, and a quiet weekend with someone close turns into planning the next venture. That pull is strongest in your Home Chapter, the years from your mid-thirties to your late forties. |
+| `teaser` · read-only | You let new people and their plans into your private life, and they open doors you would not find alone. For you, love is also where opportunity walks in. |
+| `domain_readings.Love` · read-only | In love you fall for people with reach and plans, the kind who keep a suitcase half-packed. You want love to be headed somewhere, with trips and the next plan made over breakfast. You stay for someone who ranges widely, and you want them to know where home is. |
+| `domain_readings.Social` · read-only | You build your social life around your own table. The friends you have to dinner turn into collaborators, and the circles of the people nearest you join your own. You set the dates and host on purpose, and your evenings work as a quiet engine that runs on invitations. |
+| `domain_readings.Wealth` · read-only | Your money moves through your private life, and your windfalls come through side doors, a plan hatched on holiday or a venture begun at a kitchen table. You agree to a shared plan first and write it down later, if at all, until your affections and your money run together. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | A partner with reach suits you, someone with plans of their own and friends in other cities. You check each new contact kindly before you rely on it, and you keep the ones who prove themselves. |
-| `turn_catalyst` | When this side of you runs low, your private life stays closed to newcomers and goes still. Accept this month's invitations and meet who they bring. |
-| `turn_friction` | You keep open house until every visitor turns into a project and your own evenings disappear. Keep one night a week with no guests and no plans. |
-| `shadow_line` | You bring your eye for openings home with you, and your charm turns into a trade that prices affection without a word said. |
-| `health_line` | You come alive on novelty, and a stale stretch dulls your mood first and then your body. You feel lightest in the weeks you keep moving and travelling. |
+| `relations` · read-only | A partner with reach suits you, someone with plans of their own and friends in other cities. You check each new contact kindly before you rely on it, and you keep the ones who prove themselves. |
+| `turn_catalyst` · read-only | When this side of you runs low, your private life stays closed to newcomers and goes still. Accept this month's invitations and meet who they bring. |
+| `turn_friction` · read-only | You keep open house until every visitor turns into a project and your own evenings disappear. Keep one night a week with no guests and no plans. |
+| `shadow_line` · read-only | You bring your eye for openings home with you, and your charm turns into a trade that prices affection without a word said. |
+| `health_line` · read-only | You come alive on novelty, and a stale stretch dulls your mood first and then your body. You feel lightest in the weeks you keep moving and travelling. |
 | `domain_climb.Love.headline` | You fall for people who widen your life. |
 | `domain_climb.Love.recognition` | In love you fall for the one with plans and friends and somewhere to be. Range is what draws you, and closeness on its own soon leaves you restless. You want someone who brings the world home, and anyone who shuts it out loses you. |
 | `domain_climb.Love.lived` | So far you have been drawn to love that came with a life attached, a circle of friends, a plan to move or a family that took you in. You have learned to tell the person from the life around them. |

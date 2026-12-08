@@ -19,12 +19,12 @@
 |---|---|
 | `name_zh` | 食神制杀 |
 | `name_en` | The Artisan checks the General |
-| `trigger_gods[0][0]` | 食神 |
-| `trigger_gods[1][0]` | 七杀 |
-| `target_domains[0]` | Career |
-| `target_domains[1]` | Health |
-| `line` | Your chart holds a rare pairing, in which your ease keeps your pressure in check. Stress that grinds other people down becomes production in you, and your calmest work happens close to the deadline. |
-| `reading` | Stress reaches you already half handled, which is rare. Deadlines that wear other people down turn into output in your hands, and you are at your calmest when the pressure is closest. You produce that composure, and it costs you energy. Protect the rest, the craft, and the small pleasures it comes from, and pressure keeps working for you. |
+| `trigger_gods[0][0]` · read-only | 食神 |
+| `trigger_gods[1][0]` · read-only | 七杀 |
+| `target_domains[0]` · read-only | Career |
+| `target_domains[1]` · read-only | Health |
+| `line` · read-only | Your chart holds a rare pairing, in which your ease keeps your pressure in check. Stress that grinds other people down becomes production in you, and your calmest work happens close to the deadline. |
+| `reading` · read-only | Stress reaches you already half handled, which is rare. Deadlines that wear other people down turn into output in your hands, and you are at your calmest when the pressure is closest. You produce that composure, and it costs you energy. Protect the rest, the craft, and the small pleasures it comes from, and pressure keeps working for you. |
 | `fused_line` | You keep your ease right beside your pressure and hold firm against every strain that reaches you. |
 | `domain_lines.Career` | Underneath, you do your calmest work closest to pressure, because the deadlines that grind other people turn into steady output in your hands. |
 | `domain_lines.Health` | You find your protection in comfort, because good food and work with your hands turn pressure into something useful to you. |

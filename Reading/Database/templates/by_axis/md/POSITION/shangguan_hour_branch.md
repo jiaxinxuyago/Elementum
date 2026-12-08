@@ -17,24 +17,24 @@
 
 | Key | Words |
 |---|---|
-| `term` | The Virtuoso inside the Hour Gate |
-| `term_zh` | 伤官在时支 |
-| `gate` | Hour Gate |
-| `slot_zh` | 时支 |
-| `slot_kind` | branch |
+| `term` · read-only | The Virtuoso inside the Hour Gate |
+| `term_zh` · read-only | 伤官在时支 |
+| `gate` · read-only | Hour Gate |
+| `slot_zh` · read-only | 时支 |
+| `slot_kind` · read-only | branch |
 | `domains[0]` | Family |
 | `domains[1]` | Mind |
-| `defline` | The Virtuoso lives inside your Hour Gate. Your later life stays full of ideas, opinions and people who argue back. |
-| `reading` | In your Late Chapter you keep saying what you think and look for younger people who will take you on. Being heard is how you feel alive, and the ones who stand up to you become your favourites. You give them your sharpest wit and your newest plans. The cost is that only the few who also get your warmth stay close to you. |
-| `teaser` | In your later years you keep making, correcting and dazzling, and your voice does not retire. Staying in the conversation is what keeps you sharp. |
-| `domain_readings.Family` | You keep your family loud with ideas, and debate is the house language around your table. Your affection arrives as banter, and the people after you come back for the conversation. A family that thinks together stays entertained together, and you keep it thinking. |
-| `domain_readings.Mind` | Your mind stays quick because you keep finding something to question, including ideas you held for years. You think out loud and in company. You keep a project and an argument on the go, and in an idle month your mind makes trouble instead of resting. |
+| `defline` · read-only | The Virtuoso lives inside your Hour Gate. Your later life stays full of ideas, opinions and people who argue back. |
+| `reading` · read-only | In your Late Chapter you keep saying what you think and look for younger people who will take you on. Being heard is how you feel alive, and the ones who stand up to you become your favourites. You give them your sharpest wit and your newest plans. The cost is that only the few who also get your warmth stay close to you. |
+| `teaser` · read-only | In your later years you keep making, correcting and dazzling, and your voice does not retire. Staying in the conversation is what keeps you sharp. |
+| `domain_readings.Family` · read-only | You keep your family loud with ideas, and debate is the house language around your table. Your affection arrives as banter, and the people after you come back for the conversation. A family that thinks together stays entertained together, and you keep it thinking. |
+| `domain_readings.Mind` · read-only | Your mind stays quick because you keep finding something to question, including ideas you held for years. You think out loud and in company. You keep a project and an argument on the go, and in an idle month your mind makes trouble instead of resting. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | The people you train and the children in your family learn to argue like you and then turn it on you, which was the point. You take real pleasure in losing an argument to them. Each loss is the diploma you were handing out all along. |
-| `turn_catalyst` | If you go quiet too early, your opinions stay sharp and nobody hears them. Start the argument you have been saving, since speaking up suits you at every age. |
-| `turn_friction` | You put correcting before connecting and edit your family more than you embrace them. Give the hug first and save your revisions for later. |
-| `shadow_line` | You keep people at a distance with unchecked wit, delivering brilliant commentary to empty chairs. |
-| `health_line` | You run warm on the fire of an engaged mind, a fire that forgets to want sleep. You burn steadily in the weeks you sleep enough. |
+| `relations` · read-only | The people you train and the children in your family learn to argue like you and then turn it on you, which was the point. You take real pleasure in losing an argument to them. Each loss is the diploma you were handing out all along. |
+| `turn_catalyst` · read-only | If you go quiet too early, your opinions stay sharp and nobody hears them. Start the argument you have been saving, since speaking up suits you at every age. |
+| `turn_friction` · read-only | You put correcting before connecting and edit your family more than you embrace them. Give the hug first and save your revisions for later. |
+| `shadow_line` · read-only | You keep people at a distance with unchecked wit, delivering brilliant commentary to empty chairs. |
+| `health_line` · read-only | You run warm on the fire of an engaged mind, a fire that forgets to want sleep. You burn steadily in the weeks you sleep enough. |
 | `domain_climb.Family.headline` | Your family stays sharp with talk and argument. |
 | `domain_climb.Family.recognition` | You love your family through talk, about ideas and plans and whatever they are getting wrong. Saying the true thing is how you stay close, which makes you sharper with the people you love than with anyone else, and the gentler ones keep their distance. You want a family with plenty to say, and a quiet week with them is the one you like least. |
 | `domain_climb.Family.lived` | In your Late Chapter you have taught the young around you to answer you back, and your gatherings have grown funnier and quicker for it. You have been proudest when one of them beat you in an argument, though you have rarely said so. |

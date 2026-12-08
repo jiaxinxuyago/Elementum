@@ -16,5 +16,5 @@
 
 | Key | Words |
 |---|---|
-| `energy_tile_hook` | Where your edge learns to flow. |
-| `energy_tile_tag` | Flow · the descent |
+| `energy_tile_hook` · read-only | Where your edge learns to flow. |
+| `energy_tile_tag` · read-only | Flow · the descent |

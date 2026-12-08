@@ -17,24 +17,24 @@
 
 | Key | Words |
 |---|---|
-| `term` | The Horizon at the Hour Gate |
-| `term_zh` | 偏财在时干 |
-| `gate` | Hour Gate |
-| `slot_zh` | 时干 |
-| `slot_kind` | stem |
+| `term` · read-only | The Horizon at the Hour Gate |
+| `term_zh` · read-only | 偏财在时干 |
+| `gate` · read-only | Hour Gate |
+| `slot_zh` · read-only | 时干 |
+| `slot_kind` · read-only | stem |
 | `domains[0]` | Wealth |
 | `domains[1]` | Growth |
-| `defline` | The Horizon stands at your Hour Gate, in plain view. People see your later years as busy with new chances and new ventures. |
-| `reading` | In your Late Chapter you keep finding openings long after most people have settled. A fresh start keeps you sharp, and you take on a new venture while others your age are winding down. In those years you also give the people coming up behind you more of your time and money than you planned. You care more about what you start than about what you keep. |
-| `teaser` | You keep a wide door open in later life, and you say yes to late ventures and late windfalls. |
-| `domain_readings.Wealth` | You find money through side doors, in new ventures and chances nobody else took. You let it go almost as freely as it arrives and count the trying as part of the return. A small share stays fixed while the rest moves, because money that sits still bores you. |
-| `domain_readings.Growth` | You grow by moving into fields you know nothing about yet, a language or a craft or a new trade. Curiosity works like a muscle for you, and yours stays strong because you keep using it. |
+| `defline` · read-only | The Horizon stands at your Hour Gate, in plain view. People see your later years as busy with new chances and new ventures. |
+| `reading` · read-only | In your Late Chapter you keep finding openings long after most people have settled. A fresh start keeps you sharp, and you take on a new venture while others your age are winding down. In those years you also give the people coming up behind you more of your time and money than you planned. You care more about what you start than about what you keep. |
+| `teaser` · read-only | You keep a wide door open in later life, and you say yes to late ventures and late windfalls. |
+| `domain_readings.Wealth` · read-only | You find money through side doors, in new ventures and chances nobody else took. You let it go almost as freely as it arrives and count the trying as part of the return. A small share stays fixed while the rest moves, because money that sits still bores you. |
+| `domain_readings.Growth` · read-only | You grow by moving into fields you know nothing about yet, a language or a craft or a new trade. Curiosity works like a muscle for you, and yours stays strong because you keep using it. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | You gather venturesome people around you, the promising ones you mentor and friends who are just starting out. They keep your outlook honest and your calendar full. When you back one of them, you put the amount in writing so the help lasts. |
-| `turn_catalyst` | You keep putting off new ventures, and your world narrows even though your reach has not. Start one this month, small enough to enjoy. |
-| `turn_friction` | If you fund every prospect and take every trip, your openness starts to leak money. Settle your own accounts first, then wander as freely as you like. |
-| `shadow_line` | You chase the next opening so hard that you keep moving and set no date for landing anywhere. |
-| `health_line` | Your energy feeds on new places, new voices and plans on the calendar. A long spell of sitting still drains you faster than any trip. |
+| `relations` · read-only | You gather venturesome people around you, the promising ones you mentor and friends who are just starting out. They keep your outlook honest and your calendar full. When you back one of them, you put the amount in writing so the help lasts. |
+| `turn_catalyst` · read-only | You keep putting off new ventures, and your world narrows even though your reach has not. Start one this month, small enough to enjoy. |
+| `turn_friction` · read-only | If you fund every prospect and take every trip, your openness starts to leak money. Settle your own accounts first, then wander as freely as you like. |
+| `shadow_line` · read-only | You chase the next opening so hard that you keep moving and set no date for landing anywhere. |
+| `health_line` · read-only | Your energy feeds on new places, new voices and plans on the calendar. A long spell of sitting still drains you faster than any trip. |
 | `domain_climb.Wealth.headline` | Your money comes in through side doors. |
 | `domain_climb.Wealth.recognition` | You notice a chance to earn where others see an ending, a venture someone else gave up on or a deal nobody followed up. New money excites you more than kept money, and you move it on to the next opening and write down too little of it. You carry your plans in your head far longer than you put them on paper. |
 | `domain_climb.Wealth.lived` | In your Late Chapter money has reached you through doors you had stopped watching, late ventures and deals brought by people a generation younger. You have built a wide spread of small ventures in place of one steady income, each one opened on a hunch. |

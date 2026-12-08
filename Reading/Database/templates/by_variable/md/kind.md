@@ -23,4 +23,3 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 |---|---|---|---|
 | **Channel** | 克泄耗 | remedy verb | [`CONDITION/channel.md`](../../by_axis/md/CONDITION/channel.md) |
 | **Refill** | 生助 | remedy verb | [`CONDITION/refill.md`](../../by_axis/md/CONDITION/refill.md) |
-<!-- view seal 3c27305ab3a5 7fc6e3b0221f62b61c0ae3b0d05d2cb2e3b0bb75e3b05da0e3b0c28723cc7551e3b0c2e5e3b03114e3b0dada4da1f0d94174e3b0 -->

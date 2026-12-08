@@ -16,21 +16,21 @@
 
 | Key | Words |
 |---|---|
-| `function` | body |
-| `gods[0]` | 比肩 |
-| `gods[1]` | 劫财 |
-| `element_note` | the core element itself; the style bar reads the core band |
-| `bars[0].key` | independence |
+| `function` · read-only | body |
+| `gods[0]` · read-only | 比肩 |
+| `gods[1]` · read-only | 劫财 |
+| `element_note` · read-only | the core element itself; the style bar reads the core band |
+| `bars[0].key` · read-only | independence |
 | `bars[0].label` | Independence |
-| `bars[0].god` | 比肩 |
+| `bars[0].god` · read-only | 比肩 |
 | `bars[0].persona` | The Twin |
 | `bars[0].ask` | how much you handle on your own |
-| `bars[1].key` | competitiveness |
+| `bars[1].key` · read-only | competitiveness |
 | `bars[1].label` | Competitiveness |
-| `bars[1].god` | 劫财 |
+| `bars[1].god` · read-only | 劫财 |
 | `bars[1].persona` | The Rival |
 | `bars[1].ask` | how much a rival sharpens you |
-| `bars[2].key` | solo_team |
+| `bars[2].key` · read-only | solo_team |
 | `bars[2].label` | Solo · Team |
 | `bars[2].style` · read-only | `true` |
 | `bars[2].ends[0]` | Team |

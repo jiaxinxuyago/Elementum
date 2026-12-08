@@ -17,24 +17,24 @@
 
 | Key | Words |
 |---|---|
-| `term` | The Artisan inside the Hour Gate |
-| `term_zh` | 食神在时支 |
-| `gate` | Hour Gate |
-| `slot_zh` | 时支 |
-| `slot_kind` | branch |
+| `term` · read-only | The Artisan inside the Hour Gate |
+| `term_zh` · read-only | 食神在时支 |
+| `gate` · read-only | Hour Gate |
+| `slot_zh` · read-only | 时支 |
+| `slot_kind` · read-only | branch |
 | `domains[0]` | Family |
 | `domains[1]` | Health |
-| `defline` | The Artisan lives inside your Hour Gate. Your later life settles into good food, deep sleep and people who keep coming back. |
-| `reading` | In your Late Chapter you fill your home with younger people and old friends. You have always shown care through a good meal and a warm bed, which is why you keep feeding whoever turns up, from a younger cousin to the apprentice you are training. You treat ease as your reward for the years of effort behind you, and it becomes your one risk when you stop making plans. |
-| `teaser` | You grow easier with age, sharing the comfort you earned as freely as you enjoy it. |
-| `domain_readings.Family` | To you, chosen family counts as fully as blood. Your kitchen is the family's true address, and you keep hosting past the point that seems sensible. Anyone who eats at your table twice is on the guest list for good. |
-| `domain_readings.Health` | You run your health on rhythm more than effort, keeping regular hours for sleep and meals. You take comfort without guilt, and when the routine slips you feel it within days and recover as soon as it returns. |
+| `defline` · read-only | The Artisan lives inside your Hour Gate. Your later life settles into good food, deep sleep and people who keep coming back. |
+| `reading` · read-only | In your Late Chapter you fill your home with younger people and old friends. You have always shown care through a good meal and a warm bed, which is why you keep feeding whoever turns up, from a younger cousin to the apprentice you are training. You treat ease as your reward for the years of effort behind you, and it becomes your one risk when you stop making plans. |
+| `teaser` · read-only | You grow easier with age, sharing the comfort you earned as freely as you enjoy it. |
+| `domain_readings.Family` · read-only | To you, chosen family counts as fully as blood. Your kitchen is the family's true address, and you keep hosting past the point that seems sensible. Anyone who eats at your table twice is on the guest list for good. |
+| `domain_readings.Health` · read-only | You run your health on rhythm more than effort, keeping regular hours for sleep and meals. You take comfort without guilt, and when the routine slips you feel it within days and recover as soon as it returns. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | Your people are old friends, neighbours who drop in and the ones you have taken under your wing. They are the support you lean on. You love a visit nobody planned, and you leave the door on the latch for them. |
-| `turn_catalyst` | You put comfort off when ease runs short, as if you had not earned it. Take the nap, book the trip, set the nice table on a Tuesday. |
-| `turn_friction` | When comfort settles in too deep, you let the couch win whole quiet years. Keep one standing appointment that needs proper shoes. |
-| `shadow_line` | You let ease pile up until it settles on you like sediment, and you sink slowly into a cosy stillness. |
-| `health_line` | You run on warmth, with gentle movement and people close by. You wear down fastest when you spend long stretches alone. |
+| `relations` · read-only | Your people are old friends, neighbours who drop in and the ones you have taken under your wing. They are the support you lean on. You love a visit nobody planned, and you leave the door on the latch for them. |
+| `turn_catalyst` · read-only | You put comfort off when ease runs short, as if you had not earned it. Take the nap, book the trip, set the nice table on a Tuesday. |
+| `turn_friction` · read-only | When comfort settles in too deep, you let the couch win whole quiet years. Keep one standing appointment that needs proper shoes. |
+| `shadow_line` · read-only | You let ease pile up until it settles on you like sediment, and you sink slowly into a cosy stillness. |
+| `health_line` · read-only | You run on warmth, with gentle movement and people close by. You wear down fastest when you spend long stretches alone. |
 | `domain_climb.Family.headline` | Your later family is the people at your table. |
 | `domain_climb.Family.recognition` | You treat anyone who eats at your home every week as family, and a regular guest matters to you as much as a cousin. Cooking for people is the pleasure you never tire of, and you keep inviting them in years when others have given up hosting. You would feel lost in a home that no one visits, and yours stays busy because of it. |
 | `domain_climb.Family.lived` | Through your Late Chapter you have filled your table with the generation after you, and with friends who come for the food. You have hosted more in this stretch than in any earlier decade, and lately the ones you once fed have started to cook for you. |

@@ -17,24 +17,24 @@
 
 | Key | Words |
 |---|---|
-| `term` | The Twin at the Month Gate |
-| `term_zh` | 比肩在月干 |
-| `gate` | Month Gate |
-| `slot_zh` | 月干 |
-| `slot_kind` | stem |
+| `term` · read-only | The Twin at the Month Gate |
+| `term_zh` · read-only | 比肩在月干 |
+| `gate` · read-only | Month Gate |
+| `slot_zh` · read-only | 月干 |
+| `slot_kind` · read-only | stem |
 | `domains[0]` | Career |
 | `domains[1]` | Social |
-| `defline` | The Twin stands at your Month Gate, in plain view. At work you are seen as the one who carries their own weight. |
-| `reading` | In study and at work people learn early that a job handed to you comes back done. Doing it yourself is what keeps you sure of your worth, and you put your name to a job from start to finish. The cost is that you carry more alone than you need to. You stay friends with the classmates and colleagues who let you see a task through. |
-| `teaser` | At work you want one task that is fully yours and no one checking it. You stay independent by taking the jobs that leave the method to you. |
-| `domain_readings.Career` | You work like a soloist playing in public, and you rise when people can see your skill. You thrive in roles where everyone’s part is clear. On a project run by committee you lose interest within weeks and start looking for the exit. |
-| `domain_readings.Social` | Outside work you keep a small circle you chose yourself. People trust you quickly and lean on you rarely, because you show so little need. You let two or three of them all the way in and keep the wider crowd at a friendly distance. |
+| `defline` · read-only | The Twin stands at your Month Gate, in plain view. At work you are seen as the one who carries their own weight. |
+| `reading` · read-only | In study and at work people learn early that a job handed to you comes back done. Doing it yourself is what keeps you sure of your worth, and you put your name to a job from start to finish. The cost is that you carry more alone than you need to. You stay friends with the classmates and colleagues who let you see a task through. |
+| `teaser` · read-only | At work you want one task that is fully yours and no one checking it. You stay independent by taking the jobs that leave the method to you. |
+| `domain_readings.Career` · read-only | You work like a soloist playing in public, and you rise when people can see your skill. You thrive in roles where everyone’s part is clear. On a project run by committee you lose interest within weeks and start looking for the exit. |
+| `domain_readings.Social` · read-only | Outside work you keep a small circle you chose yourself. People trust you quickly and lean on you rarely, because you show so little need. You let two or three of them all the way in and keep the wider crowd at a friendly distance. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | Your people at work are the peers who feel like family, colleagues and classmates who mirror you and sharpen you. They expect from you the effort you expect from them, and while things stay level between you, they stay your allies. |
-| `turn_catalyst` | When you share every task, you stop trusting your own judgement at work. Make one decision this month without asking for a second opinion. |
-| `turn_friction` | At work you wall yourself in with self-reliance until delegating feels like defeat. Hand one job over to someone on purpose. |
-| `shadow_line` | You make equal footing a rule you never bend, and you refuse every lead but your own, even from people who know more. |
-| `health_line` | Your body works the way you do, alone and hard, thriving on training you set and wearing down quietly instead of complaining. |
+| `relations` · read-only | Your people at work are the peers who feel like family, colleagues and classmates who mirror you and sharpen you. They expect from you the effort you expect from them, and while things stay level between you, they stay your allies. |
+| `turn_catalyst` · read-only | When you share every task, you stop trusting your own judgement at work. Make one decision this month without asking for a second opinion. |
+| `turn_friction` · read-only | At work you wall yourself in with self-reliance until delegating feels like defeat. Hand one job over to someone on purpose. |
+| `shadow_line` · read-only | You make equal footing a rule you never bend, and you refuse every lead but your own, even from people who know more. |
+| `health_line` · read-only | Your body works the way you do, alone and hard, thriving on training you set and wearing down quietly instead of complaining. |
 | `domain_climb.Career.headline` | You do your best work as nobody's junior. |
 | `domain_climb.Career.recognition` | You work as a peer of whoever runs the project, whatever your level, and you expect to be judged on what you finish. Your own effort is the measure you use, and you slow down the moment a manager hovers and speed up once you are left alone. What you want from a job is a standard you set and meet yourself. |
 | `domain_climb.Career.lived` | Since your late teens you have been handed the tasks that need one person to carry them, and you have built a record of seeing them through. You have learned to plan a task from its first step to its last. |

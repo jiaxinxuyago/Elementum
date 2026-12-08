@@ -38,7 +38,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { twinTargets, twinOf, compareTwin, readBase, baseEntryOf, baseText, BASE_FILE, firstWords, SYNC_CMD, sealView, viewHandEdits, viewEditIn, VIEW_HOLD_HEAD, viewHoldLines, VIEW_WHAT_TO_DO } from './datamap/stationMd.mjs';
+import { twinTargets, twinOf, compareTwin, readBase, baseEntryOf, baseText, BASE_FILE, firstWords, SYNC_CMD, editableIndex } from './datamap/stationMd.mjs';
+import { readWritten, recordWritten, handChange, hashOf, filesUnder, heldLines, keepCopy, diffLines, HELD_HEAD, HELD_WHAT_TO_DO, RECORDS } from './datamap/written.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const STATION = path.resolve(__dirname, '../../Reading/Database/templates');
@@ -66,84 +67,40 @@ const flat = (obj, prefix = '') => Object.entries(obj).flatMap(([k, v]) => {
   return [[key, v]];
 });
 
-// ── 1 · axis md twins ──────────────────────────────────────────────
-// Every twin is compared with its JSON and the sync base before anything is written (stationMd.mjs, compareTwin).
+// ── 1 · what this run writes, before anything is written ─────────────
+// Every file the run writes is planned first (plan: repo path -> text). Then every twin is compared with its JSON and
+// the sync base (stationMd.mjs, compareTwin), and every other file the tools write under templates/ with the hash it
+// had when a tool last wrote it (written.mjs). A change by hand anywhere stops the run: nothing is written.
 const RESTORE = process.argv.includes('--restore');
+const REPO = path.resolve(STATION, '../../..');
+const rel = (abs) => path.relative(REPO, abs).split(path.sep).join('/');
+const plan = new Map();
 const base = readBase();
+const editable = await editableIndex();
+if (!editable.ok) {
+  console.error(`✗ The data variable map could not be read, so the twin tool cannot tell a reading word from a setting, and wrote nothing (${editable.why}). Run node tools/build-data-var-map.mjs --check and mend the map.`);
+  process.exit(1);
+}
 const plans = twinTargets().map((x) => {
   const t = JSON.parse(fs.readFileSync(x.json, 'utf8'));
-  const tw = twinOf(t, x.axis, x.rel);
+  const tw = twinOf(t, x.axis, x.rel, editable.of(x.json));
   const cur = fs.existsSync(x.md) ? fs.readFileSync(x.md, 'utf8') : null;
   let hold = null;
   // With no base (the first run after B30, or the base lost) a read-only part cannot be judged, and a twin in the old
   // layout has no words table: nothing is held. A words table whose word differs from the JSON is still held.
   if (cur !== null) {
-    const c = compareTwin(cur, tw, base ? base.twins[x.rel] : undefined);
+    const c = compareTwin(cur, tw, base ? base.twins[x.rel] : undefined, Boolean(base && base.skeletons));
     const words = c.rows.filter((r) => r.state === 'md edit' || r.state === 'clash' || r.state === 'no word');
     if (c.readOnly || words.length) hold = { readOnly: c.readOnly, words };
   }
+  plan.set(rel(x.md), tw.text);
   return { ...x, tw, cur, hold };
 });
-const held = plans.filter((p) => p.hold);
-// a read-only page of by_variable/md changed by hand (its seal no longer holds): never written over
-const viewsHeld = fs.existsSync(VAR_MD_DIR) ? fs.readdirSync(VAR_MD_DIR).filter((f) => f.endsWith('.md')).sort().flatMap((f) => {
-  const text = fs.readFileSync(path.join(VAR_MD_DIR, f), 'utf8');
-  const edits = viewHandEdits(text);
-  return edits ? [{ name: f, text, edits, editIn: viewEditIn(text) }] : [];
-}) : [];
-if (viewsHeld.length) {
-  const say = RESTORE ? console.log : console.error;
-  say(`${RESTORE ? '!' : '✗'} ${VIEW_HOLD_HEAD(viewsHeld.length)}`);
-  for (const v of viewsHeld) for (const l of viewHoldLines(`by_variable/md/${v.name}`, v.edits, v.editIn)) say(l);
-  if (!RESTORE) console.error(`  ${VIEW_WHAT_TO_DO}`);
-}
-if (held.length) {
-  const say = RESTORE ? console.log : console.error;
-  say(`${RESTORE ? '!' : '✗'} ${held.length} md ${held.length === 1 ? 'twin holds' : 'twins hold'} a change made by hand that is not in the JSON:`);
-  for (const p of held) {
-    say(`    by_axis/md/${p.rel}`);
-    for (const w of p.hold.words.slice(0, 8)) say(`      line ${w.line}, ${w.key}: the md has "${firstWords(w.md)}"${w.json === undefined ? ', and the JSON holds no word there' : `, the JSON has "${firstWords(w.json)}"`}`);
-    if (p.hold.words.length > 8) say(`      and ${p.hold.words.length - 8} more words`);
-    for (const l of (p.hold.readOnly || []).slice(0, 8)) say(`      line ${l.line}, a read-only part: ${firstWords(l.text, 100)}`);
-    if ((p.hold.readOnly || []).length > 8) say(`      and ${p.hold.readOnly.length - 8} more lines`);
-  }
-  if (!RESTORE) {
-    if (!base) console.error(`  The sync base (${path.relative(path.resolve(STATION, '../../..'), BASE_FILE)}) is missing or not readable, so a word that differs from the JSON cannot be told to be an md edit or a JSON edit. Look at each word above: sync it by hand into the JSON, or run this tool with --restore.`);
-    console.error(`  Nothing was written. A word typed in a twin goes into the JSON through the sync: run ${SYNC_CMD} (it runs this tool after). A read-only part changed by hand is never written over: put it back as it was, or run this tool with --restore, which keeps a copy of each held twin under Reading/Database/_archive/md_restored/ and then writes it from the JSON.`);
-    process.exit(1);
-  }
-}
-if (viewsHeld.length && !RESTORE) { console.error('  Nothing was written.'); process.exit(1); }
-if (RESTORE) {
-  // every held file is kept whole before it is written again
-  const day = new Date().toISOString().slice(0, 10);
-  const keep = (relPath, text) => {
-    let dst = path.resolve(STATION, '..', '_archive', 'md_restored', day, relPath);
-    for (let i = 2; fs.existsSync(dst); i++) dst = path.resolve(STATION, '..', '_archive', 'md_restored', day, relPath.replace(/\.md$/, ` (${i}).md`));
-    fs.mkdirSync(path.dirname(dst), { recursive: true });
-    fs.writeFileSync(dst, text, 'utf8');
-    console.log(`  kept a copy of ${relPath} at ${path.relative(path.resolve(STATION, '../../..'), dst)}`);
-  };
-  for (const p of held) keep(`by_axis/md/${p.rel}`, p.cur);
-  for (const v of viewsHeld) keep(`by_variable/md/${v.name}`, v.text);
-}
-fs.rmSync(MD_DIR, { recursive: true, force: true });
-let n = 0;
-const baseTwins = {};
-for (const p of plans) {
-  fs.mkdirSync(path.dirname(p.md), { recursive: true });
-  fs.writeFileSync(p.md, p.tw.text, 'utf8');
-  baseTwins[p.rel] = baseEntryOf(p.tw);
-  n++;
-}
-// the card of each folder (README.md) is copied as before; the map's views of step 4 write the rest
-for (const axis of fs.readdirSync(JSON_DIR)) {
+// the card of each folder (README.md) is copied into by_axis/md as before
+for (const axis of fs.readdirSync(JSON_DIR).sort()) {
   const src = path.join(JSON_DIR, axis);
-  if (!fs.statSync(src).isDirectory() || !fs.existsSync(path.join(src, 'README.md'))) continue;
-  fs.mkdirSync(path.join(MD_DIR, axis), { recursive: true });
-  fs.copyFileSync(path.join(src, 'README.md'), path.join(MD_DIR, axis, 'README.md'));
+  if (fs.statSync(src).isDirectory() && fs.existsSync(path.join(src, 'README.md'))) plan.set(rel(path.join(MD_DIR, axis, 'README.md')), fs.readFileSync(path.join(src, 'README.md'), 'utf8'));
 }
-fs.writeFileSync(BASE_FILE, baseText(baseTwins), 'utf8');
 
 // ── 2 · by_variable pivot (comparative view) ───────────────────────
 // _ORDER.json (written by the seeder) fixes the taxonomy order of the
@@ -166,18 +123,12 @@ for (const [axis, names] of Object.entries(order)) {
   }
 }
 
-fs.rmSync(VAR_JSON_DIR, { recursive: true, force: true });
-fs.rmSync(VAR_MD_DIR, { recursive: true, force: true });
-fs.mkdirSync(VAR_JSON_DIR, { recursive: true });
-fs.mkdirSync(VAR_MD_DIR, { recursive: true });
 
 const PIVOT_NOTE = 'GENERATED comparative pivot of the by_axis station: registry fields only, with __ore and TEMPLATED left out. The words live in by_axis/json and are edited in the md twins of by_axis/md, then synced with node tools/sync-md-to-station.mjs.';
 // the link from a pivot row to the twin where its words are edited
 const editIn = (axis, id) => `[\`${axis}/${id}.md\`](../../by_axis/md/${encodeURI(`${axis}/${id}.md`)})`;
-let m = 0;
 for (const [varName, p] of Object.entries(pivot)) {
-  fs.writeFileSync(path.join(VAR_JSON_DIR, `${varName}.json`),
-    JSON.stringify({ $variable: varName, generated_note: PIVOT_NOTE, axes: p.axes }, null, 2) + '\n', 'utf8');
+  plan.set(rel(path.join(VAR_JSON_DIR, `${varName}.json`)), JSON.stringify({ $variable: varName, generated_note: PIVOT_NOTE, axes: p.axes }, null, 2) + '\n');
 
   const L = [];
   const axesNames = Object.keys(p.axes);
@@ -211,8 +162,7 @@ for (const [varName, p] of Object.entries(pivot)) {
       }
     }
   }
-  fs.writeFileSync(path.join(VAR_MD_DIR, `${varName}.md`), sealView(L.join('\n')), 'utf8');
-  m++;
+  plan.set(rel(path.join(VAR_MD_DIR, `${varName}.md`)), L.join('\n'));
 }
 
 // ── 3 · corpus_review.html (the silk reading view of the LOCKED corpus) ──
@@ -258,14 +208,94 @@ for (const name of (order.STEM || [])) {
   if (c.dm_overview) C.push(`<div class="lab">Day Master Overview (P4 pending)</div><div class="line">${escH(c.dm_overview)}</div>`);
 }
 C.push('</div></body></html>');
-fs.writeFileSync(path.join(STATION, 'corpus_review.html'), C.join('\n'), 'utf8');
+plan.set(rel(path.join(STATION, 'corpus_review.html')), C.join('\n'));
 
-console.log(`✓ ${n} axis twins in ${MD_DIR}`);
-console.log(`✓ ${m} variable pivots (json + md) in ${path.join(STATION, 'by_variable')}`);
+// ── the guard ───────────────────────────────────────────────────────
+const written = readWritten(REPO);
+const held = plans.filter((p) => p.hold);
+// every other file this run writes, and every file the map's views write next (step 4), against its record
+const sv = await import('./datamap/stationViews.mjs');
+let svList = null;
+try { svList = sv.outputs(await sv.loadTheMap(REPO), { root: REPO }); } catch { svList = null; }
+const genHeld = [];
+// a page the map's views also write (a pivot with its block) is judged there, against the whole page
+const svPaths = new Set((svList || []).map((o) => o.path));
+for (const [r, text] of plan) if ((!r.startsWith(rel(MD_DIR) + '/') || r.endsWith('/README.md')) && !svPaths.has(r)) { const h = handChange(r, text, written, REPO); if (h) genHeld.push({ rel: r, h }); }
+for (const o of svList || []) {
+  if (!o.hold || !o.hold.generated || genHeld.some((g) => g.rel === o.path)) continue;
+  // a pivot: the lines that differ from this tool's part of the page, the map block left out
+  if (plan.has(o.path)) { const disk = fs.readFileSync(path.join(REPO, o.path), 'utf8').replace(/<!-- GENERATED:datamap:variable START -->[\s\S]*?<!-- GENERATED:datamap:variable END -->\n*/, ''); o.hold.change.lines = diffLines(disk, plan.get(o.path)); }
+  genHeld.push({ rel: o.path, h: o.hold.change, views: true });
+}
+// the files under by_axis/md and by_variable that no tool writes any more: a tool's own file as last written is removed,
+// one changed by hand is held, and a file no tool wrote (a draft of the owner's) is left alone and named
+const expected = new Set([...plan.keys(), ...(svList || []).map((o) => o.path), ...RECORDS]);
+const stale = [];
+const foreign = [];
+if (svList) {
+  for (const r of filesUnder(REPO)) {
+    if (expected.has(r)) continue;
+    if (written && written[r] && hashOf(fs.readFileSync(path.join(REPO, r))) === written[r]) stale.push(r);
+    else if (written && written[r]) genHeld.push({ rel: r, h: { why: 'changed by hand, and no tool writes it any more', lines: [] } });
+    else foreign.push(r);
+  }
+}
+if (foreign.length) {
+  console.log(`! ${foreign.length} ${foreign.length === 1 ? 'file' : 'files'} under by_axis/md or by_variable ${foreign.length === 1 ? 'was' : 'were'} not written by a tool. Left exactly as ${foreign.length === 1 ? 'it is' : 'they are'}:`);
+  for (const r of foreign) console.log(`    ${r.replace('Reading/Database/templates/', '')}`);
+}
+if (held.length || genHeld.length) {
+  const say = RESTORE ? console.log : console.error;
+  if (held.length) {
+    say(`${RESTORE ? '!' : '✗'} ${held.length} md ${held.length === 1 ? 'twin holds' : 'twins hold'} a change made by hand that is not in the JSON:`);
+    for (const p of held) {
+      say(`    by_axis/md/${p.rel}`);
+      for (const w of p.hold.words.slice(0, 8)) say(`      line ${w.line}, ${w.key}: the md has "${firstWords(w.md)}"${w.json === undefined ? ', and the JSON holds no word there' : `, the JSON has "${firstWords(w.json)}"`}`);
+      if (p.hold.words.length > 8) say(`      and ${p.hold.words.length - 8} more words`);
+      for (const l of (p.hold.readOnly || []).slice(0, 8)) say(`      line ${l.line}, a read-only part: ${firstWords(l.text, 100)}`);
+      if ((p.hold.readOnly || []).length > 8) say(`      and ${p.hold.readOnly.length - 8} more lines`);
+    }
+  }
+  if (genHeld.length) {
+    say(`${RESTORE ? '!' : '✗'} ${HELD_HEAD(genHeld.length)}`);
+    for (const g of genHeld) for (const l of heldLines(g.rel, g.h, fs.readFileSync(path.join(REPO, g.rel), 'utf8'))) say(l);
+  }
+  if (!RESTORE) {
+    if (held.length && !base) console.error(`  The sync base (${rel(BASE_FILE)}) is missing or not readable, so a word that differs from the JSON cannot be told to be an md edit or a JSON edit. Look at each word above: sync it by hand into the JSON, or run this tool with --restore.`);
+    if (held.length) console.error(`  A word typed in a twin goes into the JSON through the sync: run ${SYNC_CMD} (it runs this tool after). A read-only part changed by hand is never written over: put it back as it was, or run this tool with --restore.`);
+    if (genHeld.length) console.error(`  ${HELD_WHAT_TO_DO}`);
+    console.error('  Nothing was written.');
+    process.exit(1);
+  }
+  // --restore: every held file is kept whole before it is written again (or removed, when no tool writes it any more)
+  for (const p of held) console.log(`  kept a copy of by_axis/md/${p.rel} at ${keepCopy(rel(p.md), REPO)}`);
+  // a file only the map's views write is kept and written again by step 4 (writeStationViews, restore)
+  console.log('  --restore: each held file is kept whole under Reading/Database/_archive/md_restored/, then written again.');
+  for (const g of genHeld) { if (g.views && !plan.has(g.rel)) continue; console.log(`  kept a copy of ${g.rel.replace('Reading/Database/templates/', '')} at ${keepCopy(g.rel, REPO)}`); if (!expected.has(g.rel)) stale.push(g.rel); }
+}
+
+// ── write ───────────────────────────────────────────────────────────
+let changed = 0;
+for (const [r, text] of plan) {
+  const f = path.join(REPO, r);
+  if (fs.existsSync(f) && fs.readFileSync(f, 'utf8') === text) continue;
+  fs.mkdirSync(path.dirname(f), { recursive: true });
+  fs.writeFileSync(f, text, 'utf8');
+  changed++;
+}
+for (const r of stale) {
+  fs.rmSync(path.join(REPO, r));
+  for (let d = path.dirname(path.join(REPO, r)); d !== STATION && fs.existsSync(d) && !fs.readdirSync(d).length; d = path.dirname(d)) fs.rmdirSync(d);
+}
+recordWritten([...plan], stale, REPO);
+fs.writeFileSync(BASE_FILE, baseText(Object.fromEntries(plans.map((p) => [p.rel, baseEntryOf(p.tw)]))), 'utf8');
+console.log(`✓ ${plans.length} axis twins in ${MD_DIR}`);
+console.log(`✓ ${Object.keys(pivot).length} variable pivots (json + md) in ${path.join(STATION, 'by_variable')}`);
 console.log(`✓ corpus_review.html (${(order.STEM || []).length} stems) in ${STATION}`);
+console.log(`  ${changed} ${changed === 1 ? 'file' : 'files'} written again${stale.length ? `, ${stale.length} that no tool writes any more removed (${stale.slice(0, 5).map((x) => x.split('/').pop()).join(', ')}${stale.length > 5 ? ' and more' : ''})` : ''}`);
 
 // ── 4 · the data variable map's views ──────────────────────────────
-// Steps 1 and 2 delete and rebuild by_axis/md and by_variable, so the map's
-// files there (the axis cards, 00_AXES.md, the by-variable records and the map
-// block of each pivot) are written by this same run. Source: Reading/Database/datamap.
-await (await import('./datamap/stationViews.mjs')).writeStationViews();
+// The map's files under templates/ (the axis cards, 00_AXES.md, the by-variable
+// records and the map block of each pivot) are written by this same run, each
+// guarded and recorded the same way. Source: Reading/Database/datamap.
+await sv.writeStationViews({ restore: RESTORE });

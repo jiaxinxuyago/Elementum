@@ -16,7 +16,7 @@
 
 | Key | Words |
 |---|---|
-| `relation_noun` | Duty |
-| `shadow_noun` | Weight |
-| `family_line` | This is what tests and shapes you. It is the pressure and the duties you answer to. |
-| `family_key` | officer |
+| `relation_noun` · read-only | Duty |
+| `shadow_noun` · read-only | Weight |
+| `family_line` · read-only | This is what tests and shapes you. It is the pressure and the duties you answer to. |
+| `family_key` · read-only | officer |

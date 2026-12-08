@@ -43,4 +43,3 @@ One row a member.
 | `lasting` | Lasting | drawn |
 | `gives` | Who gives | drawn |
 | `leads` | Who leads | drawn |
-<!-- view seal 919cfaaa7c83 de66e3b08814e3b05da0e3b02cb2e3b08c83419932f6f2be8ca8275373dd0ad3574df733eeb48d4d4c788973a0c33c7f60cfe3b0ecafe3b007d7e3b04cd0e3b00babe3b0e3dae3b0c62c23ccaaecf31843bf6b1fdf344f4ff74ee3b0 -->

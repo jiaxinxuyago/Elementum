@@ -48,4 +48,3 @@ One row a member.
 | `lasting` | Lasting | computed by the engine, never written |
 | `gives` | Who gives | computed by the engine, never written |
 | `leads` | Who leads | computed by the engine, never written |
-<!-- view seal 12fd132e57bb 837ce3b08814e3b05da0e3b02cb2e3b08c83419977e5b969633d275373dd0ad3574df73347794c789c8ebebd3c7f60cfd1f6e3b0ecafe3b007d7e3b0684ee46d4c62b94fda04e0b0e3b00babe3b0e3dae3b0c62c23ccb4c3624a3801c4915a8219366fc5e3b0 -->

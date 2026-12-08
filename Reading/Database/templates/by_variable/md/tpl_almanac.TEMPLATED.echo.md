@@ -39,4 +39,3 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_almanac.
 | `month` Month Gate · The Rising Chapter | written |   | `TEMPLATED tpl_almanac · echo.month` | Today you meet the pressure the month has put on your work again, now at its sharpest. |
 | `day` Day Gate · The Home Chapter | written |   | `TEMPLATED tpl_almanac · echo.day` | At home, with a partner or the people you live with, you carry the month's pressure and the day's at once. |
 | `hour` Hour Gate · The Late Chapter | written |   | `TEMPLATED tpl_almanac · echo.hour` | You meet the month's pull and the day's together in your plans for later and with the young people in your life. |
-<!-- view seal 1481af8e36d0 e2f5e3b08814e3b05da0e3b02cb2e3b08c8341992beb4220593454bcc1dc0ad3574d874d175f8d4d4c7896763c7f62bce3b0ecafe3b007d7e3b078e9e3b06472e3b0d360e3b0735c12af1d0d9b4020e17117e3b0 -->

@@ -17,7 +17,7 @@
 
 | Key | Words |
 |---|---|
-| `pattern` | {El} is your {Fn} |
+| `pattern` · read-only | {El} is your {Fn} |
 
 ## Ore (retired words, read-only)
 

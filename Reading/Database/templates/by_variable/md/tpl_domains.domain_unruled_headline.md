@@ -46,4 +46,3 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_domains.
 | `Health` | written |   | `domain_unruled_headline.Health` | Your body runs on feel more than plans. |
 | `Mind` | written |   | `domain_unruled_headline.Mind` | Your mind goes where your days point it. |
 | `Growth` | written |   | `domain_unruled_headline.Growth` | You grow through the company you keep. |
-<!-- view seal 21824e742eb2 3ec2e3b08814e3b05da0e3b02cb2e3b08c834199352ac41f5934e95fdf3eb2fc0ad3574de8c0aaf58d4d4c781a5c3c7fe1d9f001e3b0ecafe3b007d7e3b0566bc7b4e3b0b602e3b08ab7e3b0735c12af5ac751bc3972d56146045bf112bbd825e3b0 -->

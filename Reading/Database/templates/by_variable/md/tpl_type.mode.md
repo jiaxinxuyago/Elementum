@@ -46,4 +46,3 @@ The rows of this family in `TEMPLATED/tpl_type.json`, by station key. This page 
 | `mode.tames` | what shapes you |
 | `mode.you_feed` | what you feed |
 | `mode.you_tame` | what you shape |
-<!-- view seal 8cc508f06ff4 c59ae3b08814e3b05da0e3b02cb2e3b08c834199961264f9e230fe6c245e0ad3574d500faaf58d4d4c7820693c7f3dfde3b0ecafe3b007d7e3b04b989fd1aa55e3b073e6e3b0b93de3b05fdae3b06e51e3b0bd2c41996a1c56f6d820f29dd220e3b0 -->

@@ -71,4 +71,3 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | **The Magistrate** | 火_正官 | Metal | [`ELEMENT_GOD/火_正官.md`](../../by_axis/md/ELEMENT_GOD/%E7%81%AB_%E6%AD%A3%E5%AE%98.md) |
 | **The Alchemist** | 火_偏印 | Earth | [`ELEMENT_GOD/火_偏印.md`](../../by_axis/md/ELEMENT_GOD/%E7%81%AB_%E5%81%8F%E5%8D%B0.md) |
 | **The Sage** | 火_正印 | Earth | [`ELEMENT_GOD/火_正印.md`](../../by_axis/md/ELEMENT_GOD/%E7%81%AB_%E6%AD%A3%E5%8D%B0.md) |
-<!-- view seal 023d1c6aff8e ce05e3b0221f62b61c0ae3b0d05d2cb2e3b0bb75e3b05da0e3b0c28723cc5c51e3b0c2e5e3b08ff0e3b0dada4da1cf5ed8be04a5e8c285291cfcdcebac5b893321a035c9ad2bd61689337004fdf0f194ae5017b4d995592c87f5e098b99c597768fd3e7de3cdb33730fb49c714683347c2f1e8e05e16f59a1df3265fef91a4b19c6ec787360fd41cd3ee7ea770aa15ae0a77e3b0 -->

@@ -17,24 +17,24 @@
 
 | Key | Words |
 |---|---|
-| `term` | The Artisan at the Hour Gate |
-| `term_zh` | 食神在时干 |
-| `gate` | Hour Gate |
-| `slot_zh` | 时干 |
-| `slot_kind` | stem |
+| `term` · read-only | The Artisan at the Hour Gate |
+| `term_zh` · read-only | 食神在时干 |
+| `gate` · read-only | Hour Gate |
+| `slot_zh` · read-only | 时干 |
+| `slot_kind` · read-only | stem |
 | `domains[0]` | Family |
 | `domains[1]` | Career |
-| `defline` | The Artisan stands at your Hour Gate, in plain view. Your later years are known for what you make and give. |
-| `reading` | In later life you cook, mend and teach for the younger ones around you, and your generosity shows in all of it. Being useful puts you at ease, and you keep making things for the pleasure of it. In the weeks with no one to make anything for, you sink into easy comfort and your work stalls. |
-| `teaser` | Later in life you do some of your finest making, and you pass your gifts to the people learning beside you. |
-| `domain_readings.Family` | You carry the family's sweetness, as the one who hosts, gives and marks birthdays with actual presents. Those who come after you learn more from your kitchen than from your advice, and your recipes are the lessons they keep. |
-| `domain_readings.Career` | At work you lean toward mentoring and finishing what you started, choosing jobs that serve people directly. You would rather teach a skill or make something people use every day than climb for its own sake. |
+| `defline` · read-only | The Artisan stands at your Hour Gate, in plain view. Your later years are known for what you make and give. |
+| `reading` · read-only | In later life you cook, mend and teach for the younger ones around you, and your generosity shows in all of it. Being useful puts you at ease, and you keep making things for the pleasure of it. In the weeks with no one to make anything for, you sink into easy comfort and your work stalls. |
+| `teaser` · read-only | Later in life you do some of your finest making, and you pass your gifts to the people learning beside you. |
+| `domain_readings.Family` · read-only | You carry the family's sweetness, as the one who hosts, gives and marks birthdays with actual presents. Those who come after you learn more from your kitchen than from your advice, and your recipes are the lessons they keep. |
+| `domain_readings.Career` · read-only | At work you lean toward mentoring and finishing what you started, choosing jobs that serve people directly. You would rather teach a skill or make something people use every day than climb for its own sake. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | Students and relatives come to you for exactly what you have, a calm pace and hands that know the work. You give both freely, and you feel most yourself in the hours you spend with them. |
-| `turn_catalyst` | When you sit on your gifts, you keep putting your projects off until someday. Finish one beautiful thing this month and give it to someone you love. |
-| `turn_friction` | You keep the kitchen open until you are worn out once hosting takes over. Let your visitors wash up, because they have been waiting to help. |
-| `shadow_line` | You overdo the giving and hide behind it, handing people presents in place of your presence. |
-| `health_line` | You stay well when you eat kindly, and your appetite tells you how you are. Your body wants rhythm first, regular meals and early nights. |
+| `relations` · read-only | Students and relatives come to you for exactly what you have, a calm pace and hands that know the work. You give both freely, and you feel most yourself in the hours you spend with them. |
+| `turn_catalyst` · read-only | When you sit on your gifts, you keep putting your projects off until someday. Finish one beautiful thing this month and give it to someone you love. |
+| `turn_friction` · read-only | You keep the kitchen open until you are worn out once hosting takes over. Let your visitors wash up, because they have been waiting to help. |
+| `shadow_line` · read-only | You overdo the giving and hide behind it, handing people presents in place of your presence. |
+| `health_line` · read-only | You stay well when you eat kindly, and your appetite tells you how you are. Your body wants rhythm first, regular meals and early nights. |
 | `domain_climb.Family.headline` | Your family gathers where you are cooking. |
 | `domain_climb.Family.recognition` | In your family you remember the birthdays, cook for the holidays and never arrive empty-handed. Ease is what you want for the people you love, and you make an evening with you feel like time off. You are glad when the people after you copy your kindness more than your opinions. |
 | `domain_climb.Family.lived` | Through your Late Chapter you have become the relative who hosts, the one whose table the people after you head for first. You see your own habits of ease in how they now treat their guests, down to the second helping. |

@@ -17,24 +17,24 @@
 
 | Key | Words |
 |---|---|
-| `term` | The Artisan at the Year Gate |
-| `term_zh` | 食神在年干 |
-| `gate` | Year Gate |
-| `slot_zh` | 年干 |
-| `slot_kind` | stem |
+| `term` · read-only | The Artisan at the Year Gate |
+| `term_zh` · read-only | 食神在年干 |
+| `gate` · read-only | Year Gate |
+| `slot_zh` · read-only | 年干 |
+| `slot_kind` · read-only | stem |
 | `domains[0]` | Social |
 | `domains[1]` | Health |
-| `defline` | The Artisan stands at your Year Gate, in plain view. Warmth and easy charm were the first things people saw in you. |
-| `reading` | As a child you drew affection without effort, from the older relatives around you and from children you had only just met. Being liked came so easily that you walk into new places expecting a welcome. You pay for that ease when a welcome does not come, because a cool reception unsettles you more than you let anyone see. |
-| `teaser` | You spoke warmth as your first language, and you still open doors with charm and good taste. |
-| `domain_readings.Social` | People relax when they meet you and remember how it felt, and that first impression has worked for you since childhood. Your standing rises whenever you introduce people or put them at ease. You spend it generously, and the circles you warm give the warmth back with interest. |
-| `domain_readings.Health` | You started life with an easy constitution, and you keep it by enjoying things at a steady pace. Good food and good company restore you more than rest alone, and a lonely week shows in your energy first. You come back to yourself at a shared table. |
+| `defline` · read-only | The Artisan stands at your Year Gate, in plain view. Warmth and easy charm were the first things people saw in you. |
+| `reading` · read-only | As a child you drew affection without effort, from the older relatives around you and from children you had only just met. Being liked came so easily that you walk into new places expecting a welcome. You pay for that ease when a welcome does not come, because a cool reception unsettles you more than you let anyone see. |
+| `teaser` · read-only | You spoke warmth as your first language, and you still open doors with charm and good taste. |
+| `domain_readings.Social` · read-only | People relax when they meet you and remember how it felt, and that first impression has worked for you since childhood. Your standing rises whenever you introduce people or put them at ease. You spend it generously, and the circles you warm give the warmth back with interest. |
+| `domain_readings.Health` · read-only | You started life with an easy constitution, and you keep it by enjoying things at a steady pace. Good food and good company restore you more than rest alone, and a lonely week shows in your energy first. You come back to yourself at a shared table. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | The warm older people of your childhood set your idea of care, the ones who praised you, fed you and enjoyed you early on. You repay them by becoming like them. When it is your turn to host the family, you host gladly and in their style. |
-| `turn_catalyst` | When your warmth banks down, you keep your charm but decline invitations. Accept three this month, because openings reach you only when you go out to meet them. |
-| `turn_friction` | You please the whole table once your charm takes over, and nobody remembers what you think. Save your real warmth for the people who have earned it. |
-| `shadow_line` | Charm does all your work, and people like you everywhere you go while few of them really know you. |
-| `health_line` | Your body forgives you generously but remembers, so your indulgences add up quietly. You stay well when late nights are the exception rather than the habit. |
+| `relations` · read-only | The warm older people of your childhood set your idea of care, the ones who praised you, fed you and enjoyed you early on. You repay them by becoming like them. When it is your turn to host the family, you host gladly and in their style. |
+| `turn_catalyst` · read-only | When your warmth banks down, you keep your charm but decline invitations. Accept three this month, because openings reach you only when you go out to meet them. |
+| `turn_friction` · read-only | You please the whole table once your charm takes over, and nobody remembers what you think. Save your real warmth for the people who have earned it. |
+| `shadow_line` · read-only | Charm does all your work, and people like you everywhere you go while few of them really know you. |
+| `health_line` · read-only | Your body forgives you generously but remembers, so your indulgences add up quietly. You stay well when late nights are the exception rather than the habit. |
 | `domain_climb.Social.headline` | You are welcomed in almost any company. |
 | `domain_climb.Social.recognition` | People warm to you on first meeting, and they remember how you made them feel long after the talk itself. Being liked was your first way of belonging, and you give more than you take in every circle you join, through the dinners you host and small kindnesses. Your friends are many and loyal, though you show your worries to very few of them. |
 | `domain_climb.Social.lived` | Other children wanted to sit next to you, and the adults at family meals made a fuss of you. By your teens you had more invitations than you could accept, and the pleasure of company was what took you to them. |

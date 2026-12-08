@@ -17,7 +17,7 @@
 
 | Key | Words |
 |---|---|
-| `pattern` | Cast without your hour. Close, not exact. Discover it → |
+| `pattern` · read-only | Cast without your hour. Close, not exact. Discover it → |
 
 ## Ore (retired words, read-only)
 

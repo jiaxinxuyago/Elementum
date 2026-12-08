@@ -41,4 +41,3 @@ One row a member.
 | `earth` | drawn |
 | `metal` | drawn |
 | `water` | drawn |
-<!-- view seal 095efdd3ce10 44bce3b08814e3b05da0e3b02cb2e3b08c83419904820bb98ca81b5316f50ad3574d500faaf58d4d4c7871e96b053c7f62bce3b0ecafe3b007d7e3b0873ee3b04320e3b0e3dae3b0479c41992d55ec3f2edf0cbd51e6e3b0 -->

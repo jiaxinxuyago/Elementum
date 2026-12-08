@@ -34,4 +34,3 @@ Fields that draw `TG_PATTERN.fused_line`, each as `[UI Field] - [Var] - [AXIS] �
 | **The maker’s economy** | 食伤生财 | You also put a fair price on your craft without fuss, rarely making something you enjoy for nothing. | [`TG_PATTERN/shi_shang_sheng_cai.md`](../../by_axis/md/TG_PATTERN/shi_shang_sheng_cai.md) |
 | **Wealth underwrites rank** | 财官相生 | You keep money and rank working together, and each gain you make argues quietly for your next step up. | [`TG_PATTERN/cai_guan_xiang_sheng.md`](../../by_axis/md/TG_PATTERN/cai_guan_xiang_sheng.md) |
 | **Rank shelters the scholar** | 官印相生 | You grow in rank and in learning together, gaining little of one without the other. | [`TG_PATTERN/guan_yin_xiang_sheng.md`](../../by_axis/md/TG_PATTERN/guan_yin_xiang_sheng.md) |
-<!-- view seal 6d6bb2f361b2 f0bae3b0221f62b61c0ae3b0d05d2cb2e3b0bb75e3b05da0e3b050fc18245694e3b03695e3b0a50be3b0c2e5e3b0b853e3b0dada4da1022360dfb3fbcad597e598932401967e6dc1e3b0 -->

@@ -17,24 +17,24 @@
 
 | Key | Words |
 |---|---|
-| `term` | The Magistrate inside the Hour Gate |
-| `term_zh` | 正官在时支 |
-| `gate` | Hour Gate |
-| `slot_zh` | 时支 |
-| `slot_kind` | branch |
+| `term` · read-only | The Magistrate inside the Hour Gate |
+| `term_zh` · read-only | 正官在时支 |
+| `gate` · read-only | Hour Gate |
+| `slot_zh` · read-only | 时支 |
+| `slot_kind` · read-only | branch |
 | `domains[0]` | Family |
 | `domains[1]` | Growth |
-| `defline` | The Magistrate lives inside your Hour Gate. Your later years rest on a quiet sense of duty done well. |
-| `reading` | In later life you want your word kept and your debts paid, and an unanswered letter stays on your mind until it is done. You only feel at peace once a promise is met, and one still open weighs on you more than a full day of work. You turn up when you said you would for the people who count on you, though few of them see what that certainty costs you. |
-| `teaser` | In your later years you see to your duties as they come and keep your name in good repair. You earn the trust of the people after you. |
-| `domain_readings.Family` | You give your family order, and every duty you take on gets done. The order you keep protects them, and reliability is what they learn from you without being told. The stories you tell are what make them feel like family, and those come to you less easily. |
-| `domain_readings.Growth` | You grow by refining rather than reinventing, holding the values you have always held to a higher polish. You work on your character the way a carpenter finishes wood, patiently and coat by coat, until it glows. |
+| `defline` · read-only | The Magistrate lives inside your Hour Gate. Your later years rest on a quiet sense of duty done well. |
+| `reading` · read-only | In later life you want your word kept and your debts paid, and an unanswered letter stays on your mind until it is done. You only feel at peace once a promise is met, and one still open weighs on you more than a full day of work. You turn up when you said you would for the people who count on you, though few of them see what that certainty costs you. |
+| `teaser` · read-only | In your later years you see to your duties as they come and keep your name in good repair. You earn the trust of the people after you. |
+| `domain_readings.Family` · read-only | You give your family order, and every duty you take on gets done. The order you keep protects them, and reliability is what they learn from you without being told. The stories you tell are what make them feel like family, and those come to you less easily. |
+| `domain_readings.Growth` · read-only | You grow by refining rather than reinventing, holding the values you have always held to a higher polish. You work on your character the way a carpenter finishes wood, patiently and coat by coat, until it glows. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | The people after you, in the family or among those you train, organise themselves around your word. They lean on your reliability far more than you lean on theirs. While trust runs only one way you are doing a duty, and once it runs both ways you have a home. |
-| `turn_catalyst` | You mean to keep a promise and let it slide while smaller jobs get done. Keep the oldest one this week, since a kept word is how you show love. |
-| `turn_friction` | When the need to finish takes over, you keep polishing work that is already done. Call it finished today and go outside. |
-| `shadow_line` | You keep everything maintained and correct, and you forget to live in it. |
-| `health_line` | You sleep better each time a duty comes off your list, because your body rests once things are done. |
+| `relations` · read-only | The people after you, in the family or among those you train, organise themselves around your word. They lean on your reliability far more than you lean on theirs. While trust runs only one way you are doing a duty, and once it runs both ways you have a home. |
+| `turn_catalyst` · read-only | You mean to keep a promise and let it slide while smaller jobs get done. Keep the oldest one this week, since a kept word is how you show love. |
+| `turn_friction` · read-only | When the need to finish takes over, you keep polishing work that is already done. Call it finished today and go outside. |
+| `shadow_line` · read-only | You keep everything maintained and correct, and you forget to live in it. |
+| `health_line` · read-only | You sleep better each time a duty comes off your list, because your body rests once things are done. |
 | `domain_climb.Family.headline` | Your family trusts your word completely. |
 | `domain_climb.Family.recognition` | You serve your family by keeping its word, the promise honoured and the duty done on time. A role is how you know your place, and you take the formal jobs in the family that others avoid. You hold that word more carefully than your own feelings, and the family builds on it. |
 | `domain_climb.Family.lived` | In your Late Chapter the people after you have taken your word as settled, and they have built their plans on the promises you made them. You have kept every one of them, which has given you a standing in the family that no title could. |

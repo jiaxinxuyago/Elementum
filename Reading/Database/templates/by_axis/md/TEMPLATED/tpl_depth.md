@@ -503,25 +503,25 @@
 | `units["TEMPLATED tpl_depth · rescue.wealth"]` | Money protects it, a steady income or a shared venture, and that money reaches you in {when}. |
 | `units["TEMPLATED tpl_depth · rescue.wealth.lived"]` | Money protects it, a steady income or a shared venture, and that money reached you in years now behind you. |
 | `units["TEMPLATED tpl_depth · rescue.wealth.none"]` | Money protects it, a steady income or a shared venture, and you earn it yourself because no decade of yours brings it. |
-| `units["TEMPLATED tpl_depth · season_job.banks.hidden"]` | Far back you keep a thin wall of restraint and lean on it to stop a flood of demands from carrying you off. |
-| `units["TEMPLATED tpl_depth · season_job.banks.rooted"]` | You carry a firm limit inside you and set it where things run over, holding a full week to what it is able to hold. |
-| `units["TEMPLATED tpl_depth · season_job.banks.shown"]` | People watch you hold a line when things start to flood, putting a limit on a busy week before it runs over. |
-| `units["TEMPLATED tpl_depth · season_job.cools.hidden"]` | Far inside you hold a little coolness in reserve, enough to steady your own temper when the heat of a season gets into you. |
-| `units["TEMPLATED tpl_depth · season_job.cools.rooted"]` | Out of sight you carry a steady calm and draw on it to slow yourself down when a hot season pushes you to rush. |
-| `units["TEMPLATED tpl_depth · season_job.cools.shown"]` | In plain view you cool things down, taking the heat out of a rushed plan or a raised voice before it spreads. |
-| `units["TEMPLATED tpl_depth · season_job.cuts.hidden"]` | Buried in you is a fine edge you seldom show, kept for cutting one tangled thing free when a season grows too thick. |
-| `units["TEMPLATED tpl_depth · season_job.cuts.rooted"]` | Behind the scenes you keep a sharp sense of what to drop, pruning your own plans before they grow past what you are able to carry. |
-| `units["TEMPLATED tpl_depth · season_job.cuts.shown"]` | In public you cut back what has overgrown, trimming a sprawling plan to the part worth keeping. |
-| `units["TEMPLATED tpl_depth · season_job.loosens.hidden"]` | Somewhere deep you hold a knack for loosening what has set hard, and you use it when a heavy season packs your days too tight. |
-| `units["TEMPLATED tpl_depth · season_job.loosens.rooted"]` | In private you keep a dependable way of breaking up heavy ground, turning over a stuck plan until something new is able to start. |
-| `units["TEMPLATED tpl_depth · season_job.loosens.shown"]` | Openly you break up what has set too hard, a fixed routine or a crowded plan, to make space for something to grow. |
-| `units["TEMPLATED tpl_depth · season_job.moistens.hidden"]` | Tucked away you keep a trace of softness and spend it carefully when a dry spell leaves you or your work brittle. |
-| `units["TEMPLATED tpl_depth · season_job.moistens.rooted"]` | You hold a quiet store of gentleness and use it on the days that have gone dry, easing a slow task or a tired friend. |
-| `units["TEMPLATED tpl_depth · season_job.moistens.shown"]` | Where people can see it, you soften what has gone dry, adding the kind word or the small help that lets work begin again. |
-| `units["TEMPLATED tpl_depth · season_job.warms.hidden"]` | Deep down you keep a small flame going and reach for it on cold days to start the one thing that has to be started. |
-| `units["TEMPLATED tpl_depth · season_job.warms.rooted"]` | You keep a steady warmth in private and spend it where things have gone cold, on a stalled task or a person who has gone quiet. |
-| `units["TEMPLATED tpl_depth · season_job.warms.shown"]` | In the open you bring warmth to a cold start, getting a slow group or a stalled plan moving before anyone asks. |
-| `units["TEMPLATED tpl_depth · season_need.none"]` | Your chart holds none of what your season asks for, and you borrow it from the people around you and the years that bring it. |
+| `units["TEMPLATED tpl_depth · season_job.banks.hidden"]` · read-only | Far back you keep a thin wall of restraint and lean on it to stop a flood of demands from carrying you off. |
+| `units["TEMPLATED tpl_depth · season_job.banks.rooted"]` · read-only | You carry a firm limit inside you and set it where things run over, holding a full week to what it is able to hold. |
+| `units["TEMPLATED tpl_depth · season_job.banks.shown"]` · read-only | People watch you hold a line when things start to flood, putting a limit on a busy week before it runs over. |
+| `units["TEMPLATED tpl_depth · season_job.cools.hidden"]` · read-only | Far inside you hold a little coolness in reserve, enough to steady your own temper when the heat of a season gets into you. |
+| `units["TEMPLATED tpl_depth · season_job.cools.rooted"]` · read-only | Out of sight you carry a steady calm and draw on it to slow yourself down when a hot season pushes you to rush. |
+| `units["TEMPLATED tpl_depth · season_job.cools.shown"]` · read-only | In plain view you cool things down, taking the heat out of a rushed plan or a raised voice before it spreads. |
+| `units["TEMPLATED tpl_depth · season_job.cuts.hidden"]` · read-only | Buried in you is a fine edge you seldom show, kept for cutting one tangled thing free when a season grows too thick. |
+| `units["TEMPLATED tpl_depth · season_job.cuts.rooted"]` · read-only | Behind the scenes you keep a sharp sense of what to drop, pruning your own plans before they grow past what you are able to carry. |
+| `units["TEMPLATED tpl_depth · season_job.cuts.shown"]` · read-only | In public you cut back what has overgrown, trimming a sprawling plan to the part worth keeping. |
+| `units["TEMPLATED tpl_depth · season_job.loosens.hidden"]` · read-only | Somewhere deep you hold a knack for loosening what has set hard, and you use it when a heavy season packs your days too tight. |
+| `units["TEMPLATED tpl_depth · season_job.loosens.rooted"]` · read-only | In private you keep a dependable way of breaking up heavy ground, turning over a stuck plan until something new is able to start. |
+| `units["TEMPLATED tpl_depth · season_job.loosens.shown"]` · read-only | Openly you break up what has set too hard, a fixed routine or a crowded plan, to make space for something to grow. |
+| `units["TEMPLATED tpl_depth · season_job.moistens.hidden"]` · read-only | Tucked away you keep a trace of softness and spend it carefully when a dry spell leaves you or your work brittle. |
+| `units["TEMPLATED tpl_depth · season_job.moistens.rooted"]` · read-only | You hold a quiet store of gentleness and use it on the days that have gone dry, easing a slow task or a tired friend. |
+| `units["TEMPLATED tpl_depth · season_job.moistens.shown"]` · read-only | Where people can see it, you soften what has gone dry, adding the kind word or the small help that lets work begin again. |
+| `units["TEMPLATED tpl_depth · season_job.warms.hidden"]` · read-only | Deep down you keep a small flame going and reach for it on cold days to start the one thing that has to be started. |
+| `units["TEMPLATED tpl_depth · season_job.warms.rooted"]` · read-only | You keep a steady warmth in private and spend it where things have gone cold, on a stalled task or a person who has gone quiet. |
+| `units["TEMPLATED tpl_depth · season_job.warms.shown"]` · read-only | In the open you bring warmth to a cold start, getting a slow group or a stalled plan moving before anyone asks. |
+| `units["TEMPLATED tpl_depth · season_need.none"]` · read-only | Your chart holds none of what your season asks for, and you borrow it from the people around you and the years that bring it. |
 | `units["TEMPLATED tpl_depth · seat.heavy_decade"]` | A decade that weighs on this same side of you runs through those years, so you earn it slowly and pay for it first. |
 | `units["TEMPLATED tpl_depth · seen.close"]` | What sits inside you save for the few people who know you best. |
 | `units["TEMPLATED tpl_depth · strongest.one"]` | {a} alone carries {share} of your chart, and you live mostly through {a_noun}. |

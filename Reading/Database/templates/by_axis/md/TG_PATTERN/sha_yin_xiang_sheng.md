@@ -19,14 +19,14 @@
 |---|---|
 | `name_zh` | 杀印相生 |
 | `name_en` | Pressure feeds the Sage |
-| `trigger_gods[0][0]` | 七杀 |
-| `trigger_gods[1][0]` | 偏印 |
-| `trigger_gods[1][1]` | 正印 |
-| `target_domains[0]` | Career |
-| `target_domains[1]` | Growth |
-| `target_domains[2]` | Mind |
-| `line` | Pressure and protection feed each other in your chart. Your hard chapters keep making you wiser and more senior. What tests you also promotes you, and this grows stronger as you age. |
-| `reading` | Hardship keeps turning into wisdom and rank for you, and that pull is strong. You have come out of each heavy chapter promoted, qualified, or deeper as a person, and usually all three. It strengthens with age. Treat a heavy load as a ladder you are climbing. Rest between climbs, because turning strain into growth uses you up. |
+| `trigger_gods[0][0]` · read-only | 七杀 |
+| `trigger_gods[1][0]` · read-only | 偏印 |
+| `trigger_gods[1][1]` · read-only | 正印 |
+| `target_domains[0]` · read-only | Career |
+| `target_domains[1]` · read-only | Growth |
+| `target_domains[2]` · read-only | Mind |
+| `line` · read-only | Pressure and protection feed each other in your chart. Your hard chapters keep making you wiser and more senior. What tests you also promotes you, and this grows stronger as you age. |
+| `reading` · read-only | Hardship keeps turning into wisdom and rank for you, and that pull is strong. You have come out of each heavy chapter promoted, qualified, or deeper as a person, and usually all three. It strengthens with age. Treat a heavy load as a ladder you are climbing. Rest between climbs, because turning strain into growth uses you up. |
 | `fused_line` | You learn from pressure and rarely meet a strain without taking something from it. |
 | `domain_lines.Career` | Underneath, you rise at work through the hard stretches and each one adds to your standing, a pattern that grows stronger with age. |
 | `domain_lines.Growth` | Underneath, you answer the years that weigh on you with study and the people who steady you, ending every heavy stretch more sure of who you are. |

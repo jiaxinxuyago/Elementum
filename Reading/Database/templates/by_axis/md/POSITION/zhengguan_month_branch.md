@@ -17,26 +17,26 @@
 
 | Key | Words |
 |---|---|
-| `term` | The Magistrate inside the Month Gate |
-| `term_zh` | 正官在月支 |
-| `gate` | Month Gate |
-| `slot_zh` | 月支 |
-| `slot_kind` | branch |
+| `term` · read-only | The Magistrate inside the Month Gate |
+| `term_zh` · read-only | 正官在月支 |
+| `gate` · read-only | Month Gate |
+| `slot_zh` · read-only | 月支 |
+| `slot_kind` · read-only | branch |
 | `domains[0]` | Career |
 | `domains[1]` | Growth |
 | `domains[2]` | Social |
-| `defline` | The Magistrate holds your strongest seat, inside your Month Gate. Your working years are built on duty done properly. |
-| `reading` | You feel most yourself with a clear role and a job done right, looking for that in every place you join. Steady reliability earns trust, and your responsibilities grow year by year while each new role teaches you what the last one could not. Among friends you end up making the plans and keeping the dates, and you find it hard to simply turn up and let someone else hold the details. |
-| `teaser` | You take on responsibility early, at work and in your studies, carrying it well. You keep each title you earn by doing the next task properly. |
-| `domain_readings.Career` | You build your working life inside institutions, and you grow there the way interest compounds in a bank. The price is your flexibility, which comes back only when you renegotiate your role and look again at the frame you work in. |
-| `domain_readings.Growth` | You grow inside frameworks and outgrow them on schedule. Each one teaches you, then hems you in, then hands you on to the next. When a promotion or a new course takes you beyond one, you are still showing it loyalty, and you owe it no guilt for the climb. |
-| `domain_readings.Social` | When you join a team or a committee, it settles down and starts to work, because people organise themselves around your steadiness. Your influence looks like plain reliability, and few people see how much it is worth. As the one who keeps things standing, you quietly decide what stands. |
+| `defline` · read-only | The Magistrate holds your strongest seat, inside your Month Gate. Your working years are built on duty done properly. |
+| `reading` · read-only | You feel most yourself with a clear role and a job done right, looking for that in every place you join. Steady reliability earns trust, and your responsibilities grow year by year while each new role teaches you what the last one could not. Among friends you end up making the plans and keeping the dates, and you find it hard to simply turn up and let someone else hold the details. |
+| `teaser` · read-only | You take on responsibility early, at work and in your studies, carrying it well. You keep each title you earn by doing the next task properly. |
+| `domain_readings.Career` · read-only | You build your working life inside institutions, and you grow there the way interest compounds in a bank. The price is your flexibility, which comes back only when you renegotiate your role and look again at the frame you work in. |
+| `domain_readings.Growth` · read-only | You grow inside frameworks and outgrow them on schedule. Each one teaches you, then hems you in, then hands you on to the next. When a promotion or a new course takes you beyond one, you are still showing it loyalty, and you owe it no guilt for the climb. |
+| `domain_readings.Social` · read-only | When you join a team or a committee, it settles down and starts to work, because people organise themselves around your steadiness. Your influence looks like plain reliability, and few people see how much it is worth. As the one who keeps things standing, you quietly decide what stands. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | At work you stand inside a scaffolding of people, with juniors who trust you and seniors who rely on you. Many of your friendships start among these colleagues. The ones you invite beyond the office grow over the years into something like brothers and sisters. |
-| `turn_catalyst` | You keep clear of institutions and leave your ability unused. Join one worth a decade of your work this year, because your drive needs a building. |
-| `turn_friction` | When your workplace becomes who you are, you let the badge outrank the person wearing it. Spend one weekend a month somewhere no one knows your title. |
-| `shadow_line` | You cling to the safety of your workplace until you are held in more than held up, and security starts to feel like confinement. |
-| `health_line` | A working rhythm and regular hours suit your body. When your weekends stay free of the working week, you feel better in both. |
+| `relations` · read-only | At work you stand inside a scaffolding of people, with juniors who trust you and seniors who rely on you. Many of your friendships start among these colleagues. The ones you invite beyond the office grow over the years into something like brothers and sisters. |
+| `turn_catalyst` · read-only | You keep clear of institutions and leave your ability unused. Join one worth a decade of your work this year, because your drive needs a building. |
+| `turn_friction` · read-only | When your workplace becomes who you are, you let the badge outrank the person wearing it. Spend one weekend a month somewhere no one knows your title. |
+| `shadow_line` · read-only | You cling to the safety of your workplace until you are held in more than held up, and security starts to feel like confinement. |
+| `health_line` · read-only | A working rhythm and regular hours suit your body. When your weekends stay free of the working week, you feel better in both. |
 | `domain_climb.Career.headline` | Your career grows steadily inside an organisation. |
 | `domain_climb.Career.recognition` | You are at home inside an organisation with fixed rules and a visible ladder, and you climb it by doing every step properly. You need to know where you stand, and open-ended jobs leave you uneasy until a clear title settles you. Your reward is lasting rank, and the price is the freedom to move quickly. |
 | `domain_climb.Career.lived` | In each class and workplace since your late teens you have learned the rules faster than anyone who started with you, and you have kept your word in every one. Your seniors and tutors noticed your reliability early, and you were trusted with more than your age suggested. |

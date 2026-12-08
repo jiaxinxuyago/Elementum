@@ -17,31 +17,31 @@
 | Key | Words |
 |---|---|
 | `persona_name` | The Horizon |
-| `domains[0]` | Opportunity |
-| `domains[1]` | Ventures |
-| `domains[2]` | Father |
-| `definition_line` | Wide-ranging engagement, opportunity sensed at a distance |
-| `keyword` | Reach |
-| `charge` | dynamic |
-| `pole_catalyst` | Momentum |
-| `pole_friction` | Scatter |
+| `domains[0]` · read-only | Opportunity |
+| `domains[1]` · read-only | Ventures |
+| `domains[2]` · read-only | Father |
+| `definition_line` · read-only | Wide-ranging engagement, opportunity sensed at a distance |
+| `keyword` · read-only | Reach |
+| `charge` · read-only | dynamic |
+| `pole_catalyst` · read-only | Momentum |
+| `pole_friction` · read-only | Scatter |
 | `adj_catalyst[0]` | Resourceful |
 | `adj_catalyst[1]` | Venturing |
 | `adj_catalyst[2]` | Magnetic |
 | `adj_friction[0]` | Restless |
 | `adj_friction[1]` | Overextended |
 | `adj_friction[2]` | Ungrounded |
-| `face_kw[0]` | Expansive |
-| `face_kw[1]` | Sensing |
-| `face_kw[2]` | Distant |
-| `face_teaser` | You read money as movement, pulled toward the deal on the horizon more than the one already in hand. Opportunity registers at a distance, and you back the bet others hesitate on. Windfall energizes you. Routine quietly bores you. The skill is choosing which horizons are actually worth crossing. |
-| `family_brief` | your wealth & desire |
-| `family_clause` | everything you treat as worth having and keeping |
-| `family_element.appetite` | value, growth, and the things worth having |
-| `family_element.notAlone` | not money alone, but everything you treat as worth acquiring and tending |
-| `ruling_domains[0]` | Wealth |
-| `ruling_domains[1]` | Family |
-| `ruling_domains[2]` | Social |
+| `face_kw[0]` · read-only | Expansive |
+| `face_kw[1]` · read-only | Sensing |
+| `face_kw[2]` · read-only | Distant |
+| `face_teaser` · read-only | You read money as movement, pulled toward the deal on the horizon more than the one already in hand. Opportunity registers at a distance, and you back the bet others hesitate on. Windfall energizes you. Routine quietly bores you. The skill is choosing which horizons are actually worth crossing. |
+| `family_brief` · read-only | your wealth & desire |
+| `family_clause` · read-only | everything you treat as worth having and keeping |
+| `family_element.appetite` · read-only | value, growth, and the things worth having |
+| `family_element.notAlone` · read-only | not money alone, but everything you treat as worth acquiring and tending |
+| `ruling_domains[0]` · read-only | Wealth |
+| `ruling_domains[1]` · read-only | Family |
+| `ruling_domains[2]` · read-only | Social |
 | `decade_lines.Wealth.helping.ahead` | You make money through openings, an offer or a sale or a well-timed move, more than through regular pay. Bolder than you are used to, you take chances with it and most of them pay. |
 | `decade_lines.Wealth.helping.lived` | You caught openings as they came, through a timely move, a chance offer or someone who knew someone. Bolder for it, you trusted money that reached you by routes regular pay never took. |
 | `decade_lines.Wealth.heavy.lived` | You saw easy money come and go, and each windfall left as fast as it arrived. Chasing too many openings at once, you held on through the one steady source you kept. |

@@ -97,4 +97,3 @@ Note: Seven distinct values, stored once in each of the 70 seat files. Read from
 | **The Sage inside the Day Gate** | 正印在日支 | 日支 | [`POSITION/zhengyin_day_branch.md`](../../by_axis/md/POSITION/zhengyin_day_branch.md) |
 | **The Sage at the Hour Gate** | 正印在时干 | 时干 | [`POSITION/zhengyin_hour_stem.md`](../../by_axis/md/POSITION/zhengyin_hour_stem.md) |
 | **The Sage inside the Hour Gate** | 正印在时支 | 时支 | [`POSITION/zhengyin_hour_branch.md`](../../by_axis/md/POSITION/zhengyin_hour_branch.md) |
-<!-- view seal 29bf64853db5 fba0e3b0221f62b61c0ae3b0d05d2cb2e3b0bb75e3b05da0e3b050fc1824f9f5e3b04c65e3b01d42e3b04ba2e3b0c2e5e3b04560e3b0dada4da1672eadcdd73a466d84d6e4d15276e90a87070205a2a97c174d096d3f621466f1067ad5f562419ffeadfdf3339fef35f82d78b941bab9d9c69bc6a9137b0d3e70ddb452626ceb4accfde71f7950c42f5a06078ce18004e1dd00b547f7f768dd2fe34364567eebec5042fa84e5d5d60708e0b56af15a0e9c173794ec418b880bb843b532ebc1578e3d7009bff4e3b0 -->

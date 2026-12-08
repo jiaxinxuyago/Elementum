@@ -49,4 +49,3 @@ One row a member.
 | `Clashes & Combinations` | written |
 | `Void & Empty Branch` | written |
 | `Yin / Yang Polarity` | written |
-<!-- view seal 8664edb6a618 010ce3b08814e3b05da0e3b02cb2e3b08c834199552724bf5934b8eb1243a8da574debd464c88d4d4c78da863c7f8ae5ff7be3b0ecafe3b007d7e3b0498d4ff6e7babe28cf90d0fbe3b02efee3b0e3dae3b0479c4199d750b702fcd2c701708ea435e11d5988e3b0 -->

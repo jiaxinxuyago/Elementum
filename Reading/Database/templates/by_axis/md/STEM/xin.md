@@ -23,99 +23,99 @@
 | `stem_keywords[0]` | Refined |
 | `stem_keywords[1]` | Discerning |
 | `stem_keywords[2]` | Exacting |
-| `pinyin_display` | XĪN · YIN METAL |
+| `pinyin_display` · read-only | XĪN · YIN METAL |
 | `dm_claims[0]` | You notice the flaw everyone else has agreed to overlook. |
 | `dm_claims[1]` | Precision is how you show care, even when it reads as cool. |
 | `dm_mechanism` | Yin Metal refined under pressure, an edge made keen by polishing, not by force. |
 | `gifts[0].phrase` | Steady under strain |
-| `gifts[0].dim` | being handled |
-| `gifts[0].door` | body |
-| `gifts[0].face` | echo |
-| `gifts[0].echo_of` | 金_金.function.definition_catalyst |
+| `gifts[0].dim` · read-only | being handled |
+| `gifts[0].door` · read-only | body |
+| `gifts[0].face` · read-only | echo |
+| `gifts[0].echo_of` · read-only | 金_金.function.definition_catalyst |
 | `gifts[0].desc` | Handled by everyone, changed by no one. You hold your form long after the fuel is low, so you notice you are tired late. |
 | `gifts[1].phrase` | Polished by default |
-| `gifts[1].dim` | finishing |
-| `gifts[1].door` | body |
-| `gifts[1].face` | wide |
-| `gifts[1].echo_of` | 金_金.function.definition_catalyst |
+| `gifts[1].dim` · read-only | finishing |
+| `gifts[1].door` · read-only | body |
+| `gifts[1].face` · read-only | wide |
+| `gifts[1].echo_of` · read-only | 金_金.function.definition_catalyst |
 | `gifts[1].desc` | Plenty of the material and all of it finished. Even the things nobody will see leave your hands done properly. |
 | `gifts[2].phrase` | Impeccable taste |
-| `gifts[2].dim` | quality |
-| `gifts[2].door` | mind |
-| `gifts[2].face` | echo |
-| `gifts[2].echo_of` | 金_土.function.definition_catalyst |
+| `gifts[2].dim` · read-only | quality |
+| `gifts[2].door` · read-only | mind |
+| `gifts[2].face` · read-only | echo |
+| `gifts[2].echo_of` · read-only | 金_土.function.definition_catalyst |
 | `gifts[2].desc` | Years of quiet looking went in first. Now you know the good one from the almost-good one at a glance, and friends borrow your eye before they buy. |
 | `gifts[3].phrase` | Spots the crack |
-| `gifts[3].dim` | early warnings |
-| `gifts[3].door` | mind |
-| `gifts[3].face` | wide |
-| `gifts[3].echo_of` | 金_土.carry.wide |
+| `gifts[3].dim` · read-only | early warnings |
+| `gifts[3].door` · read-only | mind |
+| `gifts[3].face` · read-only | wide |
+| `gifts[3].echo_of` · read-only | 金_土.carry.wide |
 | `gifts[3].desc` | With this much ground under the stone, you saw the flaw three months before it became the problem. You say it out loud exactly once, and then wait. |
 | `gifts[4].phrase` | Understated excellence |
-| `gifts[4].dim` | self-presentation |
-| `gifts[4].door` | expression |
-| `gifts[4].face` | echo |
-| `gifts[4].echo_of` | 金_水.function.definition_catalyst |
+| `gifts[4].dim` · read-only | self-presentation |
+| `gifts[4].door` · read-only | expression |
+| `gifts[4].face` · read-only | echo |
+| `gifts[4].echo_of` · read-only | 金_水.function.definition_catalyst |
 | `gifts[4].desc` | What is inside moves outward without forcing. You do not advertise, compete, or explain. The work speaks quietly, and the people who know, know. |
 | `gifts[5].phrase` | Prices it right |
-| `gifts[5].dim` | placing value |
-| `gifts[5].door` | action |
-| `gifts[5].face` | echo |
-| `gifts[5].echo_of` | 金_木.function.definition_catalyst |
+| `gifts[5].dim` · read-only | placing value |
+| `gifts[5].door` · read-only | action |
+| `gifts[5].face` · read-only | echo |
+| `gifts[5].echo_of` · read-only | 金_木.function.definition_catalyst |
 | `gifts[5].desc` | You know what a thing is worth and where it belongs, and what you place keeps growing in value after you have placed it. |
 | `gifts[6].phrase` | Built to last |
-| `gifts[6].dim` | at work |
-| `gifts[6].door` | order |
-| `gifts[6].face` | echo |
-| `gifts[6].echo_of` | 金_火.function.definition_catalyst |
+| `gifts[6].dim` · read-only | at work |
+| `gifts[6].door` · read-only | order |
+| `gifts[6].face` · read-only | echo |
+| `gifts[6].echo_of` · read-only | 金_火.function.definition_catalyst |
 | `gifts[6].desc` | Pressure organizes you instead of scattering you. Nothing leaves your hands that you do not believe in, and years later your work is the one still holding up under inspection. |
 | `shadows[0].phrase` | Polishes forever |
-| `shadows[0].dim` | deadlines |
-| `shadows[0].door` | body |
-| `shadows[0].face` | echo |
-| `shadows[0].echo_of` | 金_金.function.definition_friction |
+| `shadows[0].dim` · read-only | deadlines |
+| `shadows[0].door` · read-only | body |
+| `shadows[0].face` · read-only | echo |
+| `shadows[0].echo_of` · read-only | 金_金.function.definition_friction |
 | `shadows[0].desc` | Discipline with no outlet turns on the work. The tenth revision was ready. So was the sixth. The deadline passed while you fixed a flaw nobody else will ever perceive. |
 | `shadows[1].phrase` | Trusts one judge |
-| `shadows[1].dim` | taking advice |
-| `shadows[1].door` | body |
-| `shadows[1].face` | excess |
-| `shadows[1].echo_of` | 金_金.carry.excess |
+| `shadows[1].dim` · read-only | taking advice |
+| `shadows[1].door` · read-only | body |
+| `shadows[1].face` · read-only | excess |
+| `shadows[1].echo_of` · read-only | 金_金.carry.excess |
 | `shadows[1].desc` | So much certainty it cuts everything the same way. The only opinion that counts on your work is yours, and it has never once been satisfied. |
 | `shadows[2].phrase` | Never stops preparing |
-| `shadows[2].dim` | preparation |
-| `shadows[2].door` | mind |
-| `shadows[2].face` | echo |
-| `shadows[2].echo_of` | 金_土.function.definition_friction |
+| `shadows[2].dim` · read-only | preparation |
+| `shadows[2].door` · read-only | mind |
+| `shadows[2].face` · read-only | echo |
+| `shadows[2].echo_of` · read-only | 金_土.function.definition_friction |
 | `shadows[2].desc` | One more course on the craft before the first stone is cut. The preparation is exquisite, and it has quietly replaced the work. |
 | `shadows[3].phrase` | Buried talent |
-| `shadows[3].dim` | being sheltered |
-| `shadows[3].door` | mind |
-| `shadows[3].face` | excess |
-| `shadows[3].echo_of` | 金_土.carry_yin.excess |
+| `shadows[3].dim` · read-only | being sheltered |
+| `shadows[3].door` · read-only | mind |
+| `shadows[3].face` · read-only | excess |
+| `shadows[3].echo_of` · read-only | 金_土.carry_yin.excess |
 | `shadows[3].desc` | Kept safe for so long that nobody has seen the stone. The setting became the shelter, and the shelter became the box. |
 | `shadows[4].phrase` | Sharp tongue |
-| `shadows[4].dim` | small remarks |
-| `shadows[4].door` | expression |
-| `shadows[4].face` | echo |
-| `shadows[4].echo_of` | 金_水.function.definition_friction |
+| `shadows[4].dim` · read-only | small remarks |
+| `shadows[4].door` · read-only | expression |
+| `shadows[4].face` · read-only | echo |
+| `shadows[4].echo_of` · read-only | 金_水.function.definition_friction |
 | `shadows[4].desc` | Output with no banks. The remark was accurate and it was small, and it went in deeper than you meant. You forgot it by dinner. They did not. |
 | `shadows[5].phrase` | Hoarder of starts |
-| `shadows[5].dim` | acquiring |
-| `shadows[5].door` | action |
-| `shadows[5].face` | echo |
-| `shadows[5].echo_of` | 金_木.function.definition_friction |
+| `shadows[5].dim` · read-only | acquiring |
+| `shadows[5].door` · read-only | action |
+| `shadows[5].face` · read-only | echo |
+| `shadows[5].echo_of` · read-only | 金_木.function.definition_friction |
 | `shadows[5].desc` | Every good piece deserves a setting, so you keep buying stones for settings you never make. Plenty of motion, nothing finished. |
 | `shadows[6].phrase` | Hardest on itself |
-| `shadows[6].dim` | being judged |
-| `shadows[6].door` | order |
-| `shadows[6].face` | echo |
-| `shadows[6].echo_of` | 金_火.function.definition_friction |
+| `shadows[6].dim` · read-only | being judged |
+| `shadows[6].door` · read-only | order |
+| `shadows[6].face` · read-only | echo |
+| `shadows[6].echo_of` · read-only | 金_火.function.definition_friction |
 | `shadows[6].desc` | Every small flaw gets treated like an emergency, and nobody judges the stone as harshly as you do. The rules run hot, hardest on you. |
-| `door_note.body` | Metal |
-| `door_note.mind` | Earth |
-| `door_note.expression` | Water |
-| `door_note.action` | Wood |
-| `door_note.order` | Fire |
+| `door_note.body` · read-only | Metal |
+| `door_note.mind` · read-only | Earth |
+| `door_note.expression` · read-only | Water |
+| `door_note.action` · read-only | Wood |
+| `door_note.order` · read-only | Fire |
 | `yourNature_desc` | You tell real quality from almost-right at once, the way some people hear that a note is flat. It makes what you finish worth keeping. Your standard also follows you home and keeps running at night, and it tells you each time that the work is not quite done. |
 | `dm_overview` | The Jewel is Yin Metal, the metal that survived refinement and came out beautiful. The last of autumn belongs to it, when everything coarse has been carried off and what remains is finish: the ornament, the needle, the struck coin. Under a patient hand it is cut small and exact, holding more light than its size should allow, and it refuses to call the work done early. |
 | `who` · read-only | (no words yet) |

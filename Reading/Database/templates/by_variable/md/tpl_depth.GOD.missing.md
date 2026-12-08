@@ -45,4 +45,3 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_depth.js
 | `正官` | written |   | `GOD zhengguan · missing` | No rulebook comes built into you. You find where the lines are by crossing one, and you take a rule seriously once someone shows you what it protects. |
 | `偏印` | written |   | `GOD pianyin · missing` | Odd subjects and second thoughts rarely pull at you. You take knowledge as it is taught and act on a straight answer before you think to question it. |
 | `正印` | written |   | `GOD zhengyin · missing` | You learned early to reassure yourself and to praise your own effort. You trust help more when you have not had to ask for it. |
-<!-- view seal f38658970681 18e1e3b08814e3b05da0e3b02cb2e3b08c8341993b42ae865934770a93540ad3574dd6e0f7888d4d4c78f9033c7f62bce3b0ecafe3b007d7e3b06d84e3b0852ee3b06926e3b0735c12af3b2a0a0ddc9d923b7552576f0e5ada7ff4c905f7e3b0 -->

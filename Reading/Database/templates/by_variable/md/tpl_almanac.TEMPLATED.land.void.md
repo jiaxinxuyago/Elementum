@@ -38,4 +38,3 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_almanac.
 | Member | State | Form | Station key | Text |
 |---|---|---|---|---|
 | `one` | written |   | `TEMPLATED tpl_almanac · land.void` | Today falls in a gap in your chart that opens two days in every twelve. Check twice anything you start today, because it stands on thin ground. |
-<!-- view seal 8eccc644976d 4251e3b08814e3b05da0e3b02cb2e3b08c83419939776a4c593476aa6fbc0ad3574dd917ec828d4d4c78c03b3c7f1b0f2a4ee3b0ecafe3b007d7e3b0bebb19d2e3b0a927e3b0d360e3b0735c12af8393e3b0 -->

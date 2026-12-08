@@ -17,26 +17,26 @@
 
 | Key | Words |
 |---|---|
-| `term` | The Alchemist inside the Month Gate |
-| `term_zh` | 偏印在月支 |
-| `gate` | Month Gate |
-| `slot_zh` | 月支 |
-| `slot_kind` | branch |
+| `term` · read-only | The Alchemist inside the Month Gate |
+| `term_zh` · read-only | 偏印在月支 |
+| `gate` · read-only | Month Gate |
+| `slot_zh` · read-only | 月支 |
+| `slot_kind` · read-only | branch |
 | `domains[0]` | Mind |
 | `domains[1]` | Growth |
 | `domains[2]` | Career |
-| `defline` | The Alchemist holds your strongest seat, inside your Month Gate. Your working years run on thinking done in private. |
-| `reading` | You trust what you have worked out yourself more than what you were taught, and your work and study rest on that. The real effort happens inside your head, and you look quiet from outside while people in group work take your silence for having nothing to add. Through your late teens and twenties you find your important teachers off the usual path, in books nobody assigned and mentors few others would pick. |
-| `teaser` | You think best in private, on subjects few people care about. You build your study and work around that niche, and it repays you better than the mainstream would. |
-| `domain_readings.Mind` | You think things through privately and for a long time, taking ideas in from the side. You feed your thinking with odd books and quiet hours, and you lose the thread when someone rushes you. |
-| `domain_readings.Growth` | Your progress goes up like a staircase, a long flat landing of quiet gathering and then a sudden step up. You look stalled on the landings beside people who climb at a steady pace, and those landings are exactly where you do the real work. |
-| `domain_readings.Career` | Early in your working life you take the task with no manual and stay with it after others drop it. Your name grows with each problem you solve that others called unsolvable, and more of the unusual work finds you each year. |
+| `defline` · read-only | The Alchemist holds your strongest seat, inside your Month Gate. Your working years run on thinking done in private. |
+| `reading` · read-only | You trust what you have worked out yourself more than what you were taught, and your work and study rest on that. The real effort happens inside your head, and you look quiet from outside while people in group work take your silence for having nothing to add. Through your late teens and twenties you find your important teachers off the usual path, in books nobody assigned and mentors few others would pick. |
+| `teaser` · read-only | You think best in private, on subjects few people care about. You build your study and work around that niche, and it repays you better than the mainstream would. |
+| `domain_readings.Mind` · read-only | You think things through privately and for a long time, taking ideas in from the side. You feed your thinking with odd books and quiet hours, and you lose the thread when someone rushes you. |
+| `domain_readings.Growth` · read-only | Your progress goes up like a staircase, a long flat landing of quiet gathering and then a sudden step up. You look stalled on the landings beside people who climb at a steady pace, and those landings are exactly where you do the real work. |
+| `domain_readings.Career` · read-only | Early in your working life you take the task with no manual and stay with it after others drop it. Your name grows with each problem you solve that others called unsolvable, and more of the unusual work finds you each year. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | The people who shape your study and working years are unusual ones, a teacher or a guardian whose care comes as instruction more than comfort. You seek out that kind of guide, and in time you become one yourself for someone younger. |
-| `turn_catalyst` | When this side of you runs low, you go hungry for real study. Set aside one hour of deep reading every day and guard it like income. |
-| `turn_friction` | You keep researching instead of acting once thinking takes over, and the errand has no end. Finish one thing and hand it over before you open the next book. |
-| `shadow_line` | You trust your insight too far, and it sours into suspicion until you see motives in what is only a passing mood. |
-| `health_line` | When you are deep in a stretch of thinking, your appetite and sleep thin as your mind runs long. You get both back once you step outside between projects. |
+| `relations` · read-only | The people who shape your study and working years are unusual ones, a teacher or a guardian whose care comes as instruction more than comfort. You seek out that kind of guide, and in time you become one yourself for someone younger. |
+| `turn_catalyst` · read-only | When this side of you runs low, you go hungry for real study. Set aside one hour of deep reading every day and guard it like income. |
+| `turn_friction` · read-only | You keep researching instead of acting once thinking takes over, and the errand has no end. Finish one thing and hand it over before you open the next book. |
+| `shadow_line` · read-only | You trust your insight too far, and it sours into suspicion until you see motives in what is only a passing mood. |
+| `health_line` · read-only | When you are deep in a stretch of thinking, your appetite and sleep thin as your mind runs long. You get both back once you step outside between projects. |
 | `domain_climb.Mind.headline` | Your mind runs best on what others find strange. |
 | `domain_climb.Mind.recognition` | You think best alone, on problems other people have given up on or never noticed. You trust only the conclusions you reached on your own, reworking a problem long after others have moved on, and you find small talk harder than hard questions. You keep most of what you know to yourself, including the part that matters most. |
 | `domain_climb.Mind.lived` | From your late teens your mind has gone its own way, into a subject or a method most people around you do not follow. You have spent more nights with a question than with company, and the result is a corner of knowledge almost nobody else holds. |

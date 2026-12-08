@@ -17,31 +17,31 @@
 | Key | Words |
 |---|---|
 | `persona_name` | The Artisan |
-| `domains[0]` | Expression |
-| `domains[1]` | Enjoyment |
-| `domains[2]` | Children |
-| `definition_line` | Output that flows from you, giving that feels like being |
-| `keyword` | Flow |
-| `charge` | gentle |
-| `pole_catalyst` | Grace |
-| `pole_friction` | Coasting |
+| `domains[0]` · read-only | Expression |
+| `domains[1]` · read-only | Enjoyment |
+| `domains[2]` · read-only | Children |
+| `definition_line` · read-only | Output that flows from you, giving that feels like being |
+| `keyword` · read-only | Flow |
+| `charge` · read-only | gentle |
+| `pole_catalyst` · read-only | Grace |
+| `pole_friction` · read-only | Coasting |
 | `adj_catalyst[0]` | Effortless |
 | `adj_catalyst[1]` | Warm |
 | `adj_catalyst[2]` | Generous |
 | `adj_friction[0]` | Coasting |
 | `adj_friction[1]` | Indulgent |
 | `adj_friction[2]` | Unchallenged |
-| `face_kw[0]` | Fluent |
-| `face_kw[1]` | Generous |
-| `face_kw[2]` | Easeful |
-| `face_teaser` | Ideas come easily and you give them away gladly. Creation, for you, is play before it is ever work. You make gatherings lighter and tables fuller without seeming to try. The one caution is drift. When everything flows, it’s easy to coast past your best. |
-| `family_brief` | your output & expression |
-| `family_clause` | how you meet and remake the world |
-| `family_element.appetite` | making, voice, and the urge to put something into the world |
-| `family_element.notAlone` | not talent alone, but everything you shape and send outward |
-| `ruling_domains[0]` | Health |
-| `ruling_domains[1]` | Family |
-| `ruling_domains[2]` | Career |
+| `face_kw[0]` · read-only | Fluent |
+| `face_kw[1]` · read-only | Generous |
+| `face_kw[2]` · read-only | Easeful |
+| `face_teaser` · read-only | Ideas come easily and you give them away gladly. Creation, for you, is play before it is ever work. You make gatherings lighter and tables fuller without seeming to try. The one caution is drift. When everything flows, it’s easy to coast past your best. |
+| `family_brief` · read-only | your output & expression |
+| `family_clause` · read-only | how you meet and remake the world |
+| `family_element.appetite` · read-only | making, voice, and the urge to put something into the world |
+| `family_element.notAlone` · read-only | not talent alone, but everything you shape and send outward |
+| `ruling_domains[0]` · read-only | Health |
+| `ruling_domains[1]` · read-only | Family |
+| `ruling_domains[2]` · read-only | Career |
 | `decade_lines.Health.helping.ahead` | You ease into your body, with a better appetite, deeper sleep and more pleasure in ordinary days. Slowly and without guilt, you enjoy your health the way you enjoy a good meal. |
 | `decade_lines.Health.helping.lived` | You had a good appetite and slept soundly, and ordinary pleasures kept you healthy. Eating well and moving without strain, you felt at home in your own body. |
 | `decade_lines.Health.heavy.lived` | You gave in to rich food, late nights and easy evenings, and your energy dropped as the habits grew. With a plain daily routine, you came back and felt the difference within weeks. |

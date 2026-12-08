@@ -23,99 +23,99 @@
 | `stem_keywords[0]` | Steady |
 | `stem_keywords[1]` | Centered |
 | `stem_keywords[2]` | Dependable |
-| `pinyin_display` | WÙ · YANG EARTH |
+| `pinyin_display` · read-only | WÙ · YANG EARTH |
 | `dm_claims[0]` | You become the ground others stand on without being asked. |
 | `dm_claims[1]` | When plans wobble, yours is the version everyone quietly adopts. |
 | `dm_mechanism` | Yang Earth that holds its shape, weight that becomes shelter under load. |
 | `gifts[0].phrase` | Everyone's rock |
-| `gifts[0].dim` | being leaned on |
-| `gifts[0].door` | body |
-| `gifts[0].face` | echo |
-| `gifts[0].echo_of` | 土_土.function.definition_catalyst |
+| `gifts[0].dim` · read-only | being leaned on |
+| `gifts[0].door` · read-only | body |
+| `gifts[0].face` · read-only | echo |
+| `gifts[0].echo_of` · read-only | 土_土.function.definition_catalyst |
 | `gifts[0].desc` | The physical calm under everything else. Friends plan around you the way builders plan around bedrock, and it only erodes under skipped meals and moved bedtimes. |
 | `gifts[1].phrase` | Shows up regardless |
-| `gifts[1].dim` | showing up |
-| `gifts[1].door` | body |
-| `gifts[1].face` | wide |
-| `gifts[1].echo_of` | 土_土.function.definition_catalyst |
+| `gifts[1].dim` · read-only | showing up |
+| `gifts[1].door` · read-only | body |
+| `gifts[1].face` · read-only | wide |
+| `gifts[1].echo_of` · read-only | 土_土.function.definition_catalyst |
 | `gifts[1].desc` | Storms, funerals, moving days, the long boring middle of hard times. Plenty of steadiness, and you are still there in week six. |
 | `gifts[2].phrase` | Learns from people |
-| `gifts[2].dim` | how you learn |
-| `gifts[2].door` | mind |
-| `gifts[2].face` | echo |
-| `gifts[2].echo_of` | 土_火.function.definition_catalyst |
+| `gifts[2].dim` · read-only | how you learn |
+| `gifts[2].door` · read-only | mind |
+| `gifts[2].face` · read-only | echo |
+| `gifts[2].echo_of` · read-only | 土_火.function.definition_catalyst |
 | `gifts[2].desc` | Cold text slides off. What warmed you stays: the person who showed you, the evening it was said, the praise that made it stick. |
 | `gifts[3].phrase` | Keeps the record |
-| `gifts[3].dim` | memory |
-| `gifts[3].door` | mind |
-| `gifts[3].face` | wide |
-| `gifts[3].echo_of` | 土_火.carry.wide |
+| `gifts[3].dim` · read-only | memory |
+| `gifts[3].door` · read-only | mind |
+| `gifts[3].face` · read-only | wide |
+| `gifts[3].echo_of` · read-only | 土_火.carry.wide |
 | `gifts[3].desc` | So much has warmed its way in that you remember what was said, when, and by whom. Not to use it. Because it happened. |
 | `gifts[4].phrase` | Says it once |
-| `gifts[4].dim` | speaking up |
-| `gifts[4].door` | expression |
-| `gifts[4].face` | echo |
-| `gifts[4].echo_of` | 土_金.function.definition_catalyst |
+| `gifts[4].dim` · read-only | speaking up |
+| `gifts[4].door` · read-only | expression |
+| `gifts[4].face` · read-only | echo |
+| `gifts[4].echo_of` · read-only | 土_金.function.definition_catalyst |
 | `gifts[4].desc` | You say the thing one time, plainly, the exact word, and do not repeat it. People learn to listen the first time. |
 | `gifts[5].phrase` | Safe hands |
-| `gifts[5].dim` | things in motion |
-| `gifts[5].door` | action |
-| `gifts[5].face` | echo |
-| `gifts[5].echo_of` | 土_水.function.definition_catalyst |
+| `gifts[5].dim` · read-only | things in motion |
+| `gifts[5].door` · read-only | action |
+| `gifts[5].face` · read-only | echo |
+| `gifts[5].echo_of` · read-only | 土_水.function.definition_catalyst |
 | `gifts[5].desc` | Money, chances, people in motion all need somewhere reliable to land. You profit by being the still point in a moving system. |
 | `gifts[6].phrase` | Carries the family |
-| `gifts[6].dim` | obligations |
-| `gifts[6].door` | order |
-| `gifts[6].face` | echo |
-| `gifts[6].echo_of` | 土_木.function.definition_catalyst |
+| `gifts[6].dim` · read-only | obligations |
+| `gifts[6].door` · read-only | order |
+| `gifts[6].face` · read-only | echo |
+| `gifts[6].echo_of` · read-only | 土_木.function.definition_catalyst |
 | `gifts[6].desc` | Family, teams, the people who grow back each season and ask you to grow with them. Care is your discipline, and it keeps you moving. |
 | `shadows[0].phrase` | Sinks into routine |
-| `shadows[0].dim` | habits |
-| `shadows[0].door` | body |
-| `shadows[0].face` | echo |
-| `shadows[0].echo_of` | 土_土.function.definition_friction |
+| `shadows[0].dim` · read-only | habits |
+| `shadows[0].door` · read-only | body |
+| `shadows[0].face` · read-only | echo |
+| `shadows[0].echo_of` · read-only | 土_土.function.definition_friction |
 | `shadows[0].desc` | Heaviness accumulating. Routines hardened into ruts, comfort eaten past comfort, a body built for staying that now resists moving. |
 | `shadows[1].phrase` | Can't let go |
-| `shadows[1].dim` | endings |
-| `shadows[1].door` | body |
-| `shadows[1].face` | excess |
-| `shadows[1].echo_of` | 土_土.carry.excess |
+| `shadows[1].dim` · read-only | endings |
+| `shadows[1].door` · read-only | body |
+| `shadows[1].face` · read-only | excess |
+| `shadows[1].echo_of` · read-only | 土_土.carry.excess |
 | `shadows[1].desc` | So much steadiness nothing new can root. Jobs, grudges, houses, roles that ended years ago, all still held, because letting go feels like betraying everyone who leaned on the holding. |
 | `shadows[2].phrase` | Feeds on distraction |
-| `shadows[2].dim` | what counts as input |
-| `shadows[2].door` | mind |
-| `shadows[2].face` | echo |
-| `shadows[2].echo_of` | 土_火.function.definition_friction |
+| `shadows[2].dim` · read-only | what counts as input |
+| `shadows[2].door` · read-only | mind |
+| `shadows[2].face` · read-only | echo |
+| `shadows[2].echo_of` · read-only | 土_火.function.definition_friction |
 | `shadows[2].desc` | Company, praise, a good evening, the feed on your phone: all of it feels like taking something in. By morning the ground knows nothing it did not know before. |
 | `shadows[3].phrase` | Hard to persuade |
-| `shadows[3].dim` | changing course |
-| `shadows[3].door` | mind |
-| `shadows[3].face` | excess |
-| `shadows[3].echo_of` | 土_火.carry.excess |
+| `shadows[3].dim` · read-only | changing course |
+| `shadows[3].door` · read-only | mind |
+| `shadows[3].face` · read-only | excess |
+| `shadows[3].echo_of` · read-only | 土_火.carry.excess |
 | `shadows[3].desc` | Baked hard by too much heat. Once your footing is chosen, argument works on you in centuries, not conversations, and people stop bringing the map. |
 | `shadows[4].phrase` | Drained by deadlines |
-| `shadows[4].dim` | output on demand |
-| `shadows[4].door` | expression |
-| `shadows[4].face` | echo |
-| `shadows[4].echo_of` | 土_金.function.definition_friction |
+| `shadows[4].dim` · read-only | output on demand |
+| `shadows[4].door` · read-only | expression |
+| `shadows[4].face` · read-only | echo |
+| `shadows[4].echo_of` · read-only | 土_金.function.definition_friction |
 | `shadows[4].desc` | More deliverables, more opinions, more polish than your quiet depth can supply. Producing is starting to hollow you. |
 | `shadows[5].phrase` | Micromanages |
-| `shadows[5].dim` | control |
-| `shadows[5].door` | action |
-| `shadows[5].face` | echo |
-| `shadows[5].echo_of` | 土_水.function.definition_friction |
+| `shadows[5].dim` · read-only | control |
+| `shadows[5].door` · read-only | action |
+| `shadows[5].face` · read-only | echo |
+| `shadows[5].echo_of` · read-only | 土_水.function.definition_friction |
 | `shadows[5].desc` | Accounts checked daily, opportunities tracked past usefulness, control spending the calm it was meant to protect. |
 | `shadows[6].phrase` | Never forgives itself |
-| `shadows[6].dim` | being judged |
-| `shadows[6].door` | order |
-| `shadows[6].face` | echo |
-| `shadows[6].echo_of` | 土_木.function.definition_friction |
+| `shadows[6].dim` · read-only | being judged |
+| `shadows[6].door` · read-only | order |
+| `shadows[6].face` · read-only | echo |
+| `shadows[6].echo_of` · read-only | 土_木.function.definition_friction |
 | `shadows[6].desc` | Everyone rooted in you, nothing rooted for you. Fall short once and the harshest judgement comes from inside, and it stays for years. |
-| `door_note.body` | Earth |
-| `door_note.mind` | Fire |
-| `door_note.expression` | Metal |
-| `door_note.action` | Water |
-| `door_note.order` | Wood |
+| `door_note.body` · read-only | Earth |
+| `door_note.mind` · read-only | Fire |
+| `door_note.expression` · read-only | Metal |
+| `door_note.action` · read-only | Water |
+| `door_note.order` · read-only | Wood |
 | `yourNature_desc` | You are the one people build their plans on, the way they build on ground they trust without thinking about it. When things shake, you stay steady. You keep what that takes out of sight, so the people leaning on you rarely think to ask how much you are carrying. |
 | `dm_overview` | The Mountain is Yang Earth, the ground raised up until it touches weather. It was here before the roads and will be here after them, the wall that rivers learn to walk around. Travelers set their course by it and never ask how it is doing. It carries snow on its shoulders and the sky's own weight, and it calls the arrangement fair. |
 | `who` · read-only | (no words yet) |

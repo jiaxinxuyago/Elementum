@@ -17,26 +17,26 @@
 
 | Key | Words |
 |---|---|
-| `term` | The Alchemist at the Hour Gate |
-| `term_zh` | 偏印在时干 |
-| `gate` | Hour Gate |
-| `slot_zh` | 时干 |
-| `slot_kind` | stem |
+| `term` · read-only | The Alchemist at the Hour Gate |
+| `term_zh` · read-only | 偏印在时干 |
+| `gate` · read-only | Hour Gate |
+| `slot_zh` · read-only | 时干 |
+| `slot_kind` · read-only | stem |
 | `domains[0]` | Mind |
 | `domains[1]` | Growth |
 | `domains[2]` | Career |
-| `defline` | The Alchemist stands at your Hour Gate, in plain view. In later life people come to you for what few others know. |
-| `reading` | In your Late Chapter you become known for a rare kind of knowledge, and people with odd problems come looking for you. You teach the people who seek you out a method you built alone, one no course offered them. That method stays unwritten for years, and you carry more of it in your head than anyone else knows. |
-| `teaser` | You grow sharper with age instead of duller. You mentor the unusual and the gifted, and you do your best thinking later than anyone expects. |
-| `domain_readings.Mind` | You see the odd connection first and work out the explanation afterwards, which leaves people a step behind you for a while. Ordinary puzzles bore you, and one unusual problem a season keeps your mind wide awake. |
-| `domain_readings.Growth` | You grow towards the arcane, studying deeper and gathering knowledge few people pursue. You follow a subject well past the point where most people turn back, and your appetite for what others overlook only sharpens. |
-| `domain_readings.Career` | You move toward advisory work, as the mind people consult and the expert called in on hard cases. You are paid for judgement more than effort, and a single conversation with you saves others months of guessing. |
+| `defline` · read-only | The Alchemist stands at your Hour Gate, in plain view. In later life people come to you for what few others know. |
+| `reading` · read-only | In your Late Chapter you become known for a rare kind of knowledge, and people with odd problems come looking for you. You teach the people who seek you out a method you built alone, one no course offered them. That method stays unwritten for years, and you carry more of it in your head than anyone else knows. |
+| `teaser` · read-only | You grow sharper with age instead of duller. You mentor the unusual and the gifted, and you do your best thinking later than anyone expects. |
+| `domain_readings.Mind` · read-only | You see the odd connection first and work out the explanation afterwards, which leaves people a step behind you for a while. Ordinary puzzles bore you, and one unusual problem a season keeps your mind wide awake. |
+| `domain_readings.Growth` · read-only | You grow towards the arcane, studying deeper and gathering knowledge few people pursue. You follow a subject well past the point where most people turn back, and your appetite for what others overlook only sharpens. |
+| `domain_readings.Career` · read-only | You move toward advisory work, as the mind people consult and the expert called in on hard cases. You are paid for judgement more than effort, and a single conversation with you saves others months of guessing. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | You keep a few students close, the ones who find you late and stay for the whole of what you know. You teach them slowly and in person, because one true apprentice means more to you than a hundred readers. |
-| `turn_catalyst` | You answer the easy questions and leave the odd ones to others when this side of you runs low. Take on one hard problem nobody else wants this month. |
-| `turn_friction` | When you sink too far into the arcane, you crowd out ordinary life and live in depth without daylight. Come up once a week, among people, on purpose. |
-| `shadow_line` | You lose yourself in your method, and people consult you while almost none of them keep you company. |
-| `health_line` | Your energy burns like a candle, steady and quiet, and strain makes it flicker. You stay bright on calm, regular days and deep sleep. |
+| `relations` · read-only | You keep a few students close, the ones who find you late and stay for the whole of what you know. You teach them slowly and in person, because one true apprentice means more to you than a hundred readers. |
+| `turn_catalyst` · read-only | You answer the easy questions and leave the odd ones to others when this side of you runs low. Take on one hard problem nobody else wants this month. |
+| `turn_friction` · read-only | When you sink too far into the arcane, you crowd out ordinary life and live in depth without daylight. Come up once a week, among people, on purpose. |
+| `shadow_line` · read-only | You lose yourself in your method, and people consult you while almost none of them keep you company. |
+| `health_line` · read-only | Your energy burns like a candle, steady and quiet, and strain makes it flicker. You stay bright on calm, regular days and deep sleep. |
 | `domain_climb.Mind.headline` | You see further than you have words for. |
 | `domain_climb.Mind.recognition` | You see the shape of a problem before anyone has finished describing it to you. Your judgement rests on patterns gathered from odd corners, and you name the answer long before you are able to show the working, which people find hard to follow. You rarely explain how you got there, and some people stop asking. |
 | `domain_climb.Mind.lived` | By your Late Chapter you have turned your intuitions into a private method, quick, accurate and hard to pass on. You have been right about what everyone else missed so many times that people now bring you the puzzles they cannot crack. |

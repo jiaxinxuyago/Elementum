@@ -32,20 +32,25 @@
 //                                               a twin is not what the twin tool writes, or the sync base is behind
 //   node tools/sync-md-to-station.mjs --keep md|json <twin> <key>
 //                                               settle a clash: md writes the md word into the JSON (the JSON word
-//                                               to __ore), json puts the JSON word back into the md (the md word is
-//                                               printed). <twin> as the clash names it, STEM/jia.md. Repeatable.
+//                                               to __ore, or the key put back when the JSON removed it), json keeps
+//                                               the JSON (the md word goes to __ore, with a $provenance row).
+//                                               <twin> as the clash names it, STEM/jia.md. Repeatable.
+//   --check --no-code                           the check without the copies in code
+// The sync owns its base: each word it writes (or settles) has its hash put into by_axis/md/_sync_base.json at once,
+// whatever the twin tool then does or holds (the check's ruling M1).
 // Design: ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/work/22/DESIGN.md
 // ===================================================================
 import fs from 'node:fs';
 import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
-import { twinTargets, twinOf, compareTwin, readBase, baseEntryOf, baseText, norm, firstWords, repoRel, encodeWord, isEditableWord, viewHandEdits, viewEditIn, viewHoldLines, VIEW_HOLD_HEAD, VIEW_WHAT_TO_DO, BASE_FILE, REPO } from './datamap/stationMd.mjs';
+import { twinTargets, twinOf, compareTwin, readBase, baseEntryOf, baseText, parseBaseEntry, wordHash, norm, firstWords, repoRel, encodeWord, isEditableWord, editableIndex, stepsOfKey, BASE_FILE, REPO } from './datamap/stationMd.mjs';
+import { readWritten, filesUnder, hashOf, heldLines, RECORDS, HELD_WHAT_TO_DO, TEMPLATES } from './datamap/written.mjs';
+import { copiesOf, missingCopies, copyLine } from './datamap/codeCopies.mjs';
 
 const APP = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OBSOLETE = path.join(REPO, 'Reading/Database/datamap/obsolete.json');
 const VARIABLES = path.join(REPO, 'Reading/Database/datamap/variables.json');
-const VIEWS = path.join(REPO, 'Reading/Database/templates/by_variable/md');
 const args = process.argv.slice(2);
 const CHECK = args.includes('--check');
 const DRY = args.includes('--dry');
@@ -73,16 +78,21 @@ const wordsIn = (s) => String(s).split(/\s+/).filter(Boolean).length;
 
 // ---- read every twin ---------------------------------------------------
 const base = readBase();
+const ix = await editableIndex();
+if (!ix.ok) { console.log(`✗ The data variable map could not be read, so a reading word cannot be told from a setting. Nothing was ${CHECK ? 'checked' : 'written'} (${ix.why}). Run node tools/build-data-var-map.mjs --check and mend the map.`); process.exit(1); }
 const items = twinTargets().map((x) => {
   const text = fs.readFileSync(x.json, 'utf8');
   const t = JSON.parse(text);
-  const tw = twinOf(t, x.axis, x.rel);
+  const tw = twinOf(t, x.axis, x.rel, ix.of(x.json));
   const cur = fs.existsSync(x.md) ? fs.readFileSync(x.md, 'utf8') : null;
-  const cmp = cur === null ? null : compareTwin(cur, tw, base && base.twins[x.rel]);
+  const cmp = cur === null ? null : compareTwin(cur, tw, base && base.twins[x.rel], Boolean(base && base.skeletons));
   return { ...x, text, t, tw, cur, cmp };
 });
 
 // ---- --check -------------------------------------------------------------
+// Lists every difference, never only the first: every md word that is not its JSON word, every twin that is not what
+// the twin tool writes, every generated file changed by hand, and every copy in code of a word written from an md twin
+// that does not hold it yet. A file the tools never wrote is named as a note.
 if (CHECK) {
   const words = [];
   const other = [];
@@ -95,20 +105,44 @@ if (CHECK) {
   }
   const want = baseText(Object.fromEntries(items.map((it) => [it.rel, baseEntryOf(it.tw)])));
   const baseOk = fs.existsSync(BASE_FILE) && norm(fs.readFileSync(BASE_FILE, 'utf8')) === want;
-  const views = fs.existsSync(VIEWS) ? fs.readdirSync(VIEWS).filter((f) => f.endsWith('.md')).sort().flatMap((f) => { const text = fs.readFileSync(path.join(VIEWS, f), 'utf8'); const edits = viewHandEdits(text); return edits ? [{ name: f, edits, editIn: viewEditIn(text) }] : []; }) : [];
-  if (!words.length && !other.length && baseOk && !views.length) { console.log(`The md twins agree with the station: ${items.length} twins, ${items.reduce((n, it) => n + it.tw.words.size, 0)} editable words, and the sync base is current.`); process.exit(0); }
+  // the generated files under templates/ against the hash they had when a tool last wrote them
+  const written = readWritten(REPO);
+  const changed = [];
+  const missing = [];
+  const foreign = [];
+  if (written) {
+    for (const [r, h] of Object.entries(written)) {
+      const f = path.join(REPO, r);
+      if (!fs.existsSync(f)) missing.push(r);
+      else if (hashOf(fs.readFileSync(f)) !== h && !items.some((it) => repoRel(it.md) === r && it.cmp && it.cmp.same)) changed.push(r);
+    }
+    for (const r of filesUnder(REPO)) if (!written[r] && !RECORDS.has(r)) foreign.push(r);
+  }
+  // a twin is judged above, word by word: its hash is only for the twin tool
+  const twinRel = new Set(items.map((it) => repoRel(it.md)));
+  const changedPages = changed.filter((r) => !twinRel.has(r));
+  const copies = args.includes('--no-code') ? [] : missingCopies(items, ix);
+  if (foreign.length) { console.log(`! ${foreign.length} ${foreign.length === 1 ? 'file' : 'files'} under by_axis/md or by_variable ${foreign.length === 1 ? 'was' : 'were'} not written by a tool (a note: no tool writes or removes ${foreign.length === 1 ? 'it' : 'them'}):`); for (const r of foreign) console.log(`    ${r.replace(`${TEMPLATES}/`, '')}`); }
+  if (!words.length && !other.length && baseOk && !changedPages.length && !missing.length && !copies.length) { console.log(`The md twins agree with the station: ${items.length} twins, ${items.reduce((n, it) => n + it.tw.words.size, 0)} editable words, the sync base is current, every generated file is as a tool wrote it${args.includes('--no-code') ? '' : ', and every copy in code of a word written from an md twin holds it'}.`); process.exit(0); }
   if (words.length) {
     console.log(`✗ ${words.length} ${words.length === 1 ? 'word differs' : 'words differ'} between an md twin and its station JSON. Run ${SYNC} in Elementum_App: it writes an md edit into the JSON, brings the md up to a JSON edit, and stops on a word changed on both sides.`);
-    for (const l of words.slice(0, 40)) console.log(l);
-    if (words.length > 40) console.log(`  and ${words.length - 40} more`);
+    for (const l of words) console.log(l);
   }
   if (other.length) {
     console.log(`✗ ${other.length} md ${other.length === 1 ? 'twin is' : 'twins are'} not what the twin tool writes from the JSON (a read-only part, or a twin missing). Run ${SYNC}: it names a read-only part changed by hand, else it writes the twins again.`);
-    for (const l of other.slice(0, 20)) console.log(`  ${l}`);
-    if (other.length > 20) console.log(`  and ${other.length - 20} more`);
+    for (const l of other) console.log(`  ${l}`);
   }
   if (!baseOk) console.log(`✗ ${repoRel(BASE_FILE)} is not the sync base of the station of today. Run ${SYNC} (or node tools/build-template-twins.mjs).`);
-  if (views.length) { console.log(`✗ ${VIEW_HOLD_HEAD(views.length)}`); for (const v of views) for (const l of viewHoldLines(`by_variable/md/${v.name}`, v.edits, v.editIn)) console.log(l); console.log(`  ${VIEW_WHAT_TO_DO}`); }
+  if (changedPages.length) {
+    console.log(`✗ ${changedPages.length} generated ${changedPages.length === 1 ? 'file was' : 'files were'} changed by hand since a tool wrote ${changedPages.length === 1 ? 'it' : 'them'}:`);
+    for (const r of changedPages) for (const l of heldLines(r, { why: 'changed by hand', lines: [] }, fs.readFileSync(path.join(REPO, r), 'utf8'))) console.log(l);
+    console.log(`  ${HELD_WHAT_TO_DO}`);
+  }
+  if (missing.length) { console.log(`✗ ${missing.length} generated ${missing.length === 1 ? 'file is' : 'files are'} missing. Run node tools/build-template-twins.mjs:`); for (const r of missing) console.log(`    ${r.replace(`${TEMPLATES}/`, '')}`); }
+  if (copies.length) {
+    console.log(`✗ ${copies.length} ${copies.length === 1 ? 'copy' : 'copies'} in code of a word written from an md twin ${copies.length === 1 ? 'does' : 'do'} not hold it yet. The app shows the copy, so the word reaches a reader only when the director writes ${copies.length === 1 ? 'it' : 'them'} (it changes the live app). npm run check stays red until then:`);
+    for (const m of copies) console.log(copyLine(m));
+  }
   process.exit(1);
 }
 
@@ -135,10 +169,11 @@ for (const it of items) {
     const side = keep.get(`${it.rel}|${r.key}`);
     if (side) kept.add(`${it.rel}|${r.key}`);
     if (side === 'md' && r.state === 'clash') r.state = 'md edit';
-    else if (side === 'json' && r.json !== undefined) mdBack.push({ it, r });
+    else if (side === 'md') r.state = 'key back'; // the JSON removed the key: it comes back with the md word
+    else if (side === 'json') { r.state = 'md to ore'; if (r.json !== undefined) mdBack.push({ it, r }); } // the md word kept in __ore
     else clashes.push({ it, r });
   }
-  const edits = it.cmp.rows.filter((r) => r.state === 'md edit');
+  const edits = it.cmp.rows.filter((r) => r.state === 'md edit' || r.state === 'key back' || r.state === 'md to ore');
   if (!edits.length) continue;
   const lay = layoutOf(it.text);
   if (!lay.exact) { refused.push({ it, lines: [{ line: 0, text: `the station file ${repoRel(it.json)} is not in the layout the tool writes back byte for byte, so it is not written. Make the edit in the JSON by hand.` }] }); continue; }
@@ -155,11 +190,32 @@ for (const it of items) {
       if (!slots.length) delete t.__to_write;
       if (t.$provenance !== undefined && !Array.isArray(t.$provenance)) throw new Error(`${repoRel(it.json)}: $provenance is not a list`);
       (t.$provenance ||= []).push({ date: day, field: `candidates${r.key.startsWith('[') ? '' : '.'}${r.key}`, ruling: 'Owners Q32 and Q37 (7 December 2026): the owner wrote this line in the md twin, in a row marked to write, and tools/sync-md-to-station.mjs wrote it here', written_by: 'the owner, in the md twin', md: repoRel(it.md), to_write: { variable: mark.variable, slot: mark.slot, ...(mark.year_sign ? { year_sign: mark.year_sign } : {}) } });
-      filled.push({ it, key: r.key, to: r.md, variable: mark.variable, slot: mark.slot, year_sign: mark.year_sign });
+      filled.push({ it, key: r.key, to: r.md, variable: mark.variable, slot: mark.slot, year_sign: mark.year_sign, row: r });
+      continue;
+    }
+    if (t.$provenance !== undefined && !Array.isArray(t.$provenance)) throw new Error(`${repoRel(it.json)}: $provenance is not a list`);
+    // --keep json: the md word is not lost. It goes to __ore with a provenance row, and the JSON stays as it is.
+    if (r.state === 'md to ore') {
+      const set = ((t.candidates.__ore ||= {})[SET] ||= {});
+      let k = `md: ${r.key}`;
+      for (let i = 2; k in set && set[k] !== r.md; i++) k = `md: ${r.key} #${i}`;
+      set[k] = r.md;
+      t.$provenance.push({ date: day, field: `candidates${r.key.startsWith('[') ? '' : '.'}${r.key}`, ruling: 'Owner Q37: the owner kept the JSON word with --keep json, and tools/sync-md-to-station.mjs kept the md word here', md: repoRel(it.md), md_word_to: `candidates.__ore.${SET}[${JSON.stringify(k)}]` });
+      applied.push({ it, key: r.key, from: r.md, to: r.json, oreKey: k, kind: 'md to ore', row: r });
       continue;
     }
     // a word is never removed through the md: an emptied cell is not synced
     if (!r.md.trim()) { emptied.push({ it, r, why: 'a word is never removed through the md' }); continue; }
+    // --keep md where the JSON removed the key: the key comes back, with the md word, where its parent still is
+    if (r.state === 'key back') {
+      const steps = stepsOfKey(r.key);
+      const parent = getAt(t.candidates, steps.slice(0, -1));
+      if (!steps.length || !parent || typeof parent !== 'object' || (Array.isArray(parent) && typeof steps[steps.length - 1] !== 'number')) { emptied.push({ it, r, why: 'the JSON no longer holds the place of this key, so it cannot come back: ask the director' }); continue; }
+      setAt(t.candidates, steps, r.md);
+      (t.$provenance ||= []).push({ date: day, field: `candidates${r.key.startsWith('[') ? '' : '.'}${r.key}`, ruling: 'Owner Q37: the JSON had removed this key, the owner kept the md word with --keep md, and tools/sync-md-to-station.mjs put it back here', md: repoRel(it.md) });
+      applied.push({ it, key: r.key, from: '(no word: the JSON had removed the key)', to: r.md, oreKey: null, kind: 'key back', row: r });
+      continue;
+    }
     const l = leaf.get(r.key);
     const old = getAt(t.candidates, l.steps);
     setAt(t.candidates, l.steps, r.md);
@@ -171,7 +227,7 @@ for (const it of items) {
     set[k] = old;
     if (t.$provenance !== undefined && !Array.isArray(t.$provenance)) throw new Error(`${repoRel(it.json)}: $provenance is not a list`);
     (t.$provenance ||= []).push({ date: day, field: `candidates${r.key.startsWith('[') ? '' : '.'}${r.key}`, ruling: 'Owner Q37 (7 December 2026, "Edit md, sync to JSON"): the owner replaced the word in the md twin, and tools/sync-md-to-station.mjs wrote it here', md: repoRel(it.md), older_words_to: `candidates.__ore.${SET}[${JSON.stringify(k)}]` });
-    applied.push({ it, key: r.key, from: old, to: r.md, oreKey: k });
+    applied.push({ it, key: r.key, from: old, to: r.md, oreKey: k, kind: 'replace', row: r });
   }
   if (!applied.some((a) => a.it === it) && !filled.some((a) => a.it === it)) continue;
   it.out = lay.write(t);
@@ -211,9 +267,9 @@ if (filled.length) {
 
 // ---- the obsolete row of each folder's set of retired words ---------------
 let obsoleteOut = null;
-if (applied.length) {
+if (applied.some((a) => a.oreKey)) {
   const folderOf = (it) => path.posix.dirname(it.rel);
-  const folders = [...new Set(applied.map((a) => folderOf(a.it)))].sort();
+  const folders = [...new Set(applied.filter((a) => a.oreKey).map((a) => folderOf(a.it)))].sort();
   const raw = fs.readFileSync(OBSOLETE, 'utf8');
   const lay = layoutOf(raw);
   const doc = JSON.parse(raw);
@@ -242,13 +298,18 @@ async function variableTypes(list) {
     const { files } = buildTemplates(map, { root: REPO });
     const at = new Map();
     for (const f of files) for (const s of JSON.parse(f.content).slots || []) if (s.at && s.at.kind === 'station' && s.at.file) at.set(`${s.at.file}|${s.at.key}`, { id: f.variable, type: f.type });
-    for (const a of list) a.variable = at.get(`${repoRel(a.it.json)}|candidates${a.key.startsWith('[') ? '' : '.'}${a.key}`) || null;
+    for (const a of list) a.variable = at.get(`${repoRel(a.it.json)}|candidates${a.key.startsWith('[') ? '' : '.'}${a.key}`) || ix.variableAt(a.it.json, a.key);
     return (a) => (a.variable ? a.variable.type : null);
   } catch { return () => null; }
 }
 
 // ---- say what it found -----------------------------------------------------
-for (const a of applied) console.log(`${DRY ? 'would write' : 'wrote'} by_axis/json/${a.it.rel.replace(/\.md$/, '.json')} ${a.key}${a.variable ? ` (${a.variable.id})` : ''}: "${firstWords(a.from)}" -> "${firstWords(a.to)}". The old word is kept at __ore.${SET}${JSON.stringify([a.oreKey])}.`);
+for (const a of applied) {
+  const where = `by_axis/json/${a.it.rel.replace(/\.md$/, '.json')} ${a.key}${a.variable ? ` (${a.variable.id})` : ''}`;
+  if (a.kind === 'md to ore') console.log(`${DRY ? 'would keep' : 'kept'} the JSON word at ${where}. The md word "${firstWords(a.from)}" is kept at __ore.${SET}${JSON.stringify([a.oreKey])}.`);
+  else if (a.kind === 'key back') console.log(`${DRY ? 'would put back' : 'put back'} ${where}, which the JSON had removed: "${firstWords(a.to)}".`);
+  else console.log(`${DRY ? 'would write' : 'wrote'} ${where}: "${firstWords(a.from)}" -> "${firstWords(a.to)}". The old word is kept at __ore.${SET}${JSON.stringify([a.oreKey])}.`);
+}
 for (const f of filled) console.log(`${DRY ? 'would write' : 'wrote'} by_axis/json/${f.it.rel.replace(/\.md$/, '.json')} ${f.key} (${f.variable}, the row marked to write ${f.slot}): "${firstWords(f.to)}". The row leaves __to_write.`);
 if (emptied.length) {
   console.log(`✗ ${emptied.length} ${emptied.length === 1 ? 'row was' : 'rows were'} not synced:`);
@@ -261,7 +322,7 @@ if (clashes.length) {
     console.log(`      the md:   "${firstWords(r.md, 200)}"`);
     console.log(`      the JSON: ${r.json === undefined ? '(no word at this key now: the JSON removed it, or it is not a word)' : `"${firstWords(r.json, 200)}"`}`);
   }
-  console.log(`  To settle one, choose the word to keep: ${SYNC} --keep md <twin> <key> writes the md word into the JSON (the JSON word goes to __ore). ${SYNC} --keep json <twin> <key> puts the JSON word back into the md. For example: ${SYNC} --keep md ${clashes[0].it.rel} ${/^[\w.[\]]+$/.test(clashes[0].r.key) ? clashes[0].r.key : `'${clashes[0].r.key}'`}`);
+  console.log(`  To settle one, choose the word to keep: ${SYNC} --keep md <twin> <key> writes the md word into the JSON (the JSON word goes to __ore, or the key comes back if the JSON removed it). ${SYNC} --keep json <twin> <key> keeps the JSON as it is (the md word goes to __ore, with a provenance row, and the md shows the JSON). For example: ${SYNC} --keep md ${clashes[0].it.rel} ${/^[\w.[\]]+$/.test(clashes[0].r.key) ? clashes[0].r.key : `'${clashes[0].r.key}'`}`);
 }
 if (refused.length) {
   console.log(`✗ ${refused.length} md ${refused.length === 1 ? 'twin has' : 'twins have'} a read-only part changed by hand. Only the Words column of "Reading words (editable)" is synced, so nothing of ${refused.length === 1 ? 'this twin was' : 'these twins was'} written:`);
@@ -273,7 +334,14 @@ if (refused.length) {
   console.log('  What to do: put the line back as the twin wrote it. A | inside a word is written \\|, and a line break <br>, so that the row stays one row of two cells. A row is never added or removed through the md. Or, if the typed text is not needed, run node tools/build-template-twins.mjs --restore: it keeps a copy of the twin under Reading/Database/_archive/md_restored/ and writes it again from the JSON.');
 }
 for (const k of keep.keys()) if (!kept.has(k)) console.log(`! --keep ${keep.get(k)} ${k.replace('|', ' ')}: no clash at this twin and key, nothing done.`);
-for (const { it, r } of mdBack) console.log(`${DRY ? 'would put' : 'put'} the JSON word back into by_axis/md/${it.rel} line ${r.line}, ${r.key}. The md word was "${r.md}".`);
+for (const { it, r } of mdBack) console.log(`${DRY ? 'would put' : 'put'} the JSON word back into by_axis/md/${it.rel} line ${r.line}, ${r.key}.`);
+// the words with a copy in code: named, with each file (until B26 the app reads the copy)
+const withCopies = [...applied.filter((a) => a.kind !== 'md to ore').map((a) => ({ a, id: a.variable && a.variable.id })), ...filled.map((f) => ({ a: f, id: f.variable }))].map((x) => ({ ...x, c: x.id && copiesOf(x.id) })).filter((x) => x.c);
+if (withCopies.length) {
+  console.log(`! ${withCopies.length} ${withCopies.length === 1 ? 'word has' : 'words have'} a copy in app code, and the app shows the copy until B26:`);
+  for (const { a, id, c } of withCopies) console.log(`    ${a.it.rel} ${a.key} (${id}): ${c.files.map((f) => f.file.replace('Elementum_App/', '')).join(', ')}${c.generator ? `, written by node ${c.generator}` : ', typed by hand'}`);
+  console.log('  The director writes the copies (they change the live app). npm run check stays red until then, and lists each one.');
+}
 if (DRY) { console.log(`--dry: nothing was written (${applied.length} ${applied.length === 1 ? 'word' : 'words'} to replace, ${filled.length} ${filled.length === 1 ? 'row' : 'rows'} marked to write to fill).`); process.exit(clashes.length || refused.length || emptied.length ? 1 : 0); }
 
 // ---- write, then bring every view and the content file in step --------------
@@ -311,6 +379,21 @@ for (const { it, r } of mdBack) {
   fs.writeFileSync(it.md, lines.join('\n'));
 }
 if (obsoleteOut) put(OBSOLETE, obsoleteOut);
+// The sync owns its base (the check's ruling M1): the word of each row it settled is now the word last written, so a
+// later revert typed by the owner is an edit, whatever the twin tool does next.
+{
+  const b = readBase();
+  const done = [...applied.map((a) => ({ it: a.it, r: a.row, word: a.kind === 'md to ore' ? (a.to === undefined ? a.from : a.to) : a.to })), ...filled.map((f) => ({ it: f.it, r: f.row, word: f.to }))];
+  let n = 0;
+  for (const { it, r, word } of done) {
+    const e = parseBaseEntry(b && b.twins[it.rel]);
+    if (!e || !it.cmp.aligned || r.index === undefined || r.index >= e.w.length) continue;
+    e.w[r.index] = wordHash(word);
+    b.twins[it.rel] = [e.skel, e.keys, ...e.w].join(' ');
+    n++;
+  }
+  if (n) fs.writeFileSync(BASE_FILE, baseText(b.twins));
+}
 const run = (argv) => { const r = spawnSync(process.execPath, argv, { cwd: APP, stdio: 'inherit' }); return r.status === 0; };
 const steps = changedFiles.length
   ? [['tools/build-data-var-map.mjs'], ['tools/build-template-twins.mjs'], ['tools/build-data-var-map.mjs'], ['tools/build-data-var-map.mjs', '--check'], ['tools/build-reading-content.mjs']]
@@ -319,7 +402,6 @@ const failed = [];
 for (const s of steps) { console.log(`\n> node ${s.join(' ')}`); if (!run(s)) failed.push(s.join(' ')); }
 console.log('');
 if (filled.length) console.log(`${filled.length} ${filled.length === 1 ? 'row' : 'rows'} marked to write filled, counted in datamap/variables.json.`);
-console.log(`${applied.length} ${applied.length === 1 ? 'word' : 'words'} replaced and ${filled.length} ${filled.length === 1 ? 'row' : 'rows'} marked to write filled, in ${changedFiles.length} station ${changedFiles.length === 1 ? 'file' : 'files'}${obsoleteOut ? `, the set __ore.${SET} named in datamap/obsolete.json` : ''}.`);
-if (applied.length || filled.length) console.log('The content file holds the new words. Until B26 moves every screen to the content file, some screens read a copy of a word in code: npm run check names each copy that now differs from the station and the tool that writes it. Writing those copies changes the live app, so it waits for the director.');
+console.log(`${applied.filter((a) => a.kind !== 'md to ore').length} ${applied.length === 1 ? 'word' : 'words'} written and ${filled.length} ${filled.length === 1 ? 'row' : 'rows'} marked to write filled, in ${changedFiles.length} station ${changedFiles.length === 1 ? 'file' : 'files'}${obsoleteOut ? `, the set __ore.${SET} named in datamap/obsolete.json` : ''}.`);
 if (failed.length) console.log(`✗ ${failed.length === 1 ? 'A step' : `${failed.length} steps`} ended with exit 1: ${failed.join(', ')}. See above.`);
 process.exit(clashes.length || refused.length || emptied.length || failed.length ? 1 : 0);

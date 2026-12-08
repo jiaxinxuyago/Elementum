@@ -17,26 +17,26 @@
 
 | Key | Words |
 |---|---|
-| `term` | The General inside the Year Gate |
-| `term_zh` | 七杀在年支 |
-| `gate` | Year Gate |
-| `slot_zh` | 年支 |
-| `slot_kind` | branch |
+| `term` · read-only | The General inside the Year Gate |
+| `term_zh` · read-only | 七杀在年支 |
+| `gate` · read-only | Year Gate |
+| `slot_zh` · read-only | 年支 |
+| `slot_kind` · read-only | branch |
 | `domains[0]` | Family |
 | `domains[1]` | Growth |
 | `domains[2]` | Health |
-| `defline` | The General lives inside your Year Gate. Underneath your early years was a weight you carried quietly. |
-| `reading` | As a child you gave your family more strength than anyone thought to ask about, because home asked a lot of you. Having to be strong early, you grew up quickly and learned to handle things before anyone showed you how. That left you with a habit of carrying everything alone, and you still rarely ask for help. Each hard stretch since has added to what you are able to carry, leaving you steadier. |
-| `teaser` | You turned the strain you lived with as a child into spine. You rise in a crisis, because hard times are what you know best. |
-| `domain_readings.Family` | Nobody at home saw how much you carried, and as an adult you give the ones you love the protection you went without. That protection lands twice as deep on the days you let your softness show with it. |
-| `domain_readings.Growth` | You have been restless in easy times since your first years, because the hidden pressure back then set that pattern. You grow most when you choose difficulty on purpose through training, hard projects and honest stakes, and that turns an old reflex into an engine instead of a weight. |
-| `domain_readings.Health` | Your body kept the records of every early campaign, taking on the tension along with the strength. You train under load on purpose and are still learning to treat rest as a discipline. When you hold to that, your stamina lasts, and when you let it slip the strain shows in your sleep. |
+| `defline` · read-only | The General lives inside your Year Gate. Underneath your early years was a weight you carried quietly. |
+| `reading` · read-only | As a child you gave your family more strength than anyone thought to ask about, because home asked a lot of you. Having to be strong early, you grew up quickly and learned to handle things before anyone showed you how. That left you with a habit of carrying everything alone, and you still rarely ask for help. Each hard stretch since has added to what you are able to carry, leaving you steadier. |
+| `teaser` · read-only | You turned the strain you lived with as a child into spine. You rise in a crisis, because hard times are what you know best. |
+| `domain_readings.Family` · read-only | Nobody at home saw how much you carried, and as an adult you give the ones you love the protection you went without. That protection lands twice as deep on the days you let your softness show with it. |
+| `domain_readings.Growth` · read-only | You have been restless in easy times since your first years, because the hidden pressure back then set that pattern. You grow most when you choose difficulty on purpose through training, hard projects and honest stakes, and that turns an old reflex into an engine instead of a weight. |
+| `domain_readings.Health` · read-only | Your body kept the records of every early campaign, taking on the tension along with the strength. You train under load on purpose and are still learning to treat rest as a discipline. When you hold to that, your stamina lasts, and when you let it slip the strain shows in your sleep. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | Your first household pressed on you, and you are tied to your family by the hard stretches you came through, together or on your own. Your ties to them are complicated and load-bearing. What held you and what pressed you both live in that tie, and your strength stays yours either way. |
-| `turn_catalyst` | If you keep declining challenges, you leave the resilience you built unused. Volunteer for one hard thing this season, because you miss the heat of being tested. |
-| `turn_friction` | Your guard stays up, and you read each calm stretch as the lull before a fight. Tell yourself the war is over, and say it again nightly. |
-| `shadow_line` | You go looking for new battles once your survival instinct runs too hot, turning calm into crisis because crisis feels like home. |
-| `health_line` | You have deep reserves and spend them in private, so tiredness reaches you before any signal does. Your body stays well when you watch for your own early signs. |
+| `relations` · read-only | Your first household pressed on you, and you are tied to your family by the hard stretches you came through, together or on your own. Your ties to them are complicated and load-bearing. What held you and what pressed you both live in that tie, and your strength stays yours either way. |
+| `turn_catalyst` · read-only | If you keep declining challenges, you leave the resilience you built unused. Volunteer for one hard thing this season, because you miss the heat of being tested. |
+| `turn_friction` · read-only | Your guard stays up, and you read each calm stretch as the lull before a fight. Tell yourself the war is over, and say it again nightly. |
+| `shadow_line` · read-only | You go looking for new battles once your survival instinct runs too hot, turning calm into crisis because crisis feels like home. |
+| `health_line` · read-only | You have deep reserves and spend them in private, so tiredness reaches you before any signal does. Your body stays well when you watch for your own early signs. |
 | `domain_climb.Family.headline` | You carry more for your family than anyone knows. |
 | `domain_climb.Family.recognition` | At home you fight your family's battles, and you take on their problems before they ask. You learned early to carry weight without help, and you find it hard to let anyone see you struggle. You are the strength your family leans on, though you have told few of them what it took to build. |
 | `domain_climb.Family.lived` | In your first years you quietly took on burdens most children never meet, heavy demands and worries beyond your age. By your teens you were the person your household turned to in a bad week, holding firm when others gave way. |

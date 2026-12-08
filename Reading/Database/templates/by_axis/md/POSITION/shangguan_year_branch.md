@@ -17,24 +17,24 @@
 
 | Key | Words |
 |---|---|
-| `term` | The Virtuoso inside the Year Gate |
-| `term_zh` | 伤官在年支 |
-| `gate` | Year Gate |
-| `slot_zh` | 年支 |
-| `slot_kind` | branch |
+| `term` · read-only | The Virtuoso inside the Year Gate |
+| `term_zh` · read-only | 伤官在年支 |
+| `gate` · read-only | Year Gate |
+| `slot_zh` · read-only | 年支 |
+| `slot_kind` · read-only | branch |
 | `domains[0]` | Family |
 | `domains[1]` | Growth |
-| `defline` | The Virtuoso lives inside your Year Gate. Underneath your childhood ran a quiet disagreement with the way things were done at home. |
-| `reading` | You asked why before most children do, and the habit of doubting first has stayed with you. You learned early to trust your own judgement over what you were told, growing fastest in places that let you test things for yourself. Some in your family took your honesty for defiance, and you still bristle when anyone calls it that. |
-| `teaser` | You carry an early refusal, because as a child you knew a house rule did not fit you. Your edge becomes brilliance once you stop needing an audience. |
-| `domain_readings.Family` | As an adult you get on best with the relatives who let you disagree with them. At family gatherings you ask the question everyone else steps around, and you would rather be thought difficult than pretend. |
-| `domain_readings.Growth` | You grow by upgrading what you are handed, which makes you allergic to received wisdom and brilliant at revision. When your doubt has real material such as systems, drafts and broken things, it turns from rebellion into engineering. |
+| `defline` · read-only | The Virtuoso lives inside your Year Gate. Underneath your childhood ran a quiet disagreement with the way things were done at home. |
+| `reading` · read-only | You asked why before most children do, and the habit of doubting first has stayed with you. You learned early to trust your own judgement over what you were told, growing fastest in places that let you test things for yourself. Some in your family took your honesty for defiance, and you still bristle when anyone calls it that. |
+| `teaser` · read-only | You carry an early refusal, because as a child you knew a house rule did not fit you. Your edge becomes brilliance once you stop needing an audience. |
+| `domain_readings.Family` · read-only | As an adult you get on best with the relatives who let you disagree with them. At family gatherings you ask the question everyone else steps around, and you would rather be thought difficult than pretend. |
+| `domain_readings.Growth` · read-only | You grow by upgrading what you are handed, which makes you allergic to received wisdom and brilliant at revision. When your doubt has real material such as systems, drafts and broken things, it turns from rebellion into engineering. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | You love the family you grew up in fiercely, and you argue with them honestly in the same breath. What keeps you close to them is truth and warmth given together. You spent your childhood telling the truth, and now you add the warmth. |
-| `turn_catalyst` | When you swallow your objections, they rust into a dissatisfaction you do not act on. Fix one thing you complain about this month, because your drive wants work. |
-| `turn_friction` | You hear the old house rule in every exchange, treating bosses as parents and feedback as control. Sort the past from the present before you reply. |
-| `shadow_line` | You need a cage to push against once your rebel streak takes over, and freedom feels empty without something to refuse. |
-| `health_line` | You stay on guard from old friction, holding tension in your shoulders and breathing shallow. You loosen up on the days you stop at set times to breathe slowly. |
+| `relations` · read-only | You love the family you grew up in fiercely, and you argue with them honestly in the same breath. What keeps you close to them is truth and warmth given together. You spent your childhood telling the truth, and now you add the warmth. |
+| `turn_catalyst` · read-only | When you swallow your objections, they rust into a dissatisfaction you do not act on. Fix one thing you complain about this month, because your drive wants work. |
+| `turn_friction` · read-only | You hear the old house rule in every exchange, treating bosses as parents and feedback as control. Sort the past from the present before you reply. |
+| `shadow_line` · read-only | You need a cage to push against once your rebel streak takes over, and freedom feels empty without something to refuse. |
+| `health_line` · read-only | You stay on guard from old friction, holding tension in your shoulders and breathing shallow. You loosen up on the days you stop at set times to breathe slowly. |
 | `domain_climb.Family.headline` | Your family gets your honesty along with your love. |
 | `domain_climb.Family.recognition` | You love your family most easily where you are allowed to disagree, and a home that asks you to keep quiet feels cold to you. Honesty was your first way of belonging at home, and you say what others leave unsaid, which a relative or two finds hard work. You stay warm all the same, most of all with the people who argue back. |
 | `domain_climb.Family.lived` | As a child you questioned the house rules that everyone else accepted, and you said so out loud. You reached your teens with a name for being difficult and a sharp sense of which opinions to keep to yourself. |

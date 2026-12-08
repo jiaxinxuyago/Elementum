@@ -51,4 +51,3 @@ One row a member.
 | `wood_earth` | painted |
 | `earth_water` | painted |
 | `water_fire` | painted |
-<!-- view seal 6e32ab350889 0ca1e3b08814e3b05da0e3b02cb2e3b08c8341993357d98b24d45727eec30ad3574dae04f75c8d4d4c78b1373b003c7f700f0f0fe3b0ecafe3b007d7e3b03836d822e375d2cae3b0b9d3e3b0e3dae3b0479c4199416daa262c30f02f50ad93feab828b478897139128ffe3b0 -->

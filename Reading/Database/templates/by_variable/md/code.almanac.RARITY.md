@@ -37,4 +37,3 @@ Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 Members: `clash`, `punish`, `harm`, `bind`, `frame`, `repeat`, `star`, `void`, `return`, `turned`, `mark`, `quiet`.
 
 Written: 27 of 27 units. The content is not station text, so it is not listed here. See "Lives today" above.
-<!-- view seal 5f4f1e288271 e969e3b08814e3b05da0e3b02cb2e3b08c834199eed4473fe230f33124eb0aa72ef3574d3bb11e798d4d4c784eb03c7f12694e3be3b0ecafe3b007d7e3b07402a075e3b0777be3b0a38de3b061b2e3b0 -->

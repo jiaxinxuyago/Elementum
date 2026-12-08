@@ -17,26 +17,26 @@
 
 | Key | Words |
 |---|---|
-| `term` | The Rival inside the Month Gate |
-| `term_zh` | 劫财在月支 |
-| `gate` | Month Gate |
-| `slot_zh` | 月支 |
-| `slot_kind` | branch |
+| `term` · read-only | The Rival inside the Month Gate |
+| `term_zh` · read-only | 劫财在月支 |
+| `gate` · read-only | Month Gate |
+| `slot_zh` · read-only | 月支 |
+| `slot_kind` · read-only | branch |
 | `domains[0]` | Career |
 | `domains[1]` | Wealth |
 | `domains[2]` | Social |
-| `defline` | The Rival holds your strongest seat, inside your Month Gate. Your working years are built on risk and on people who share it. |
-| `reading` | In work and study you need something on the line, and you want the people around you to have put something in too. You measure yourself against whoever is next to you, pushing hardest when a friend is in the race. You build more than you keep through these years, and it rarely troubles you. |
-| `teaser` | At work you have a gambler’s pulse, and a bold move feels safer to you than waiting. You take your best risks with money that answers to you alone. |
-| `domain_readings.Career` | You suit sales, competitive teams, new businesses and any work scored in public. In your first jobs you pick up a skill within weeks of a target going up for everyone to see. Paired with one patient operator, you turn your daring into a business instead of a story. |
-| `domain_readings.Wealth` | Through your working years your money follows your rivals and teammates, into matched bets, joint plans and rounds you will not let anyone else pay for. You lose more by keeping pace than by any one mistake. You keep what you win once every bet you share has its terms agreed before it starts. |
-| `domain_readings.Social` | Your friendships run hot, quick to start and loud while they last. You turn friends into teammates and teammates into friends again, and your warmth stays real throughout. You keep the ones who stay calm when a plan goes wrong. |
+| `defline` · read-only | The Rival holds your strongest seat, inside your Month Gate. Your working years are built on risk and on people who share it. |
+| `reading` · read-only | In work and study you need something on the line, and you want the people around you to have put something in too. You measure yourself against whoever is next to you, pushing hardest when a friend is in the race. You build more than you keep through these years, and it rarely troubles you. |
+| `teaser` · read-only | At work you have a gambler’s pulse, and a bold move feels safer to you than waiting. You take your best risks with money that answers to you alone. |
+| `domain_readings.Career` · read-only | You suit sales, competitive teams, new businesses and any work scored in public. In your first jobs you pick up a skill within weeks of a target going up for everyone to see. Paired with one patient operator, you turn your daring into a business instead of a story. |
+| `domain_readings.Wealth` · read-only | Through your working years your money follows your rivals and teammates, into matched bets, joint plans and rounds you will not let anyone else pay for. You lose more by keeping pace than by any one mistake. You keep what you win once every bet you share has its terms agreed before it starts. |
+| `domain_readings.Social` · read-only | Your friendships run hot, quick to start and loud while they last. You turn friends into teammates and teammates into friends again, and your warmth stays real throughout. You keep the ones who stay calm when a plan goes wrong. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | Your people are teammates, business partners and the friends who lend you a hand when a plan runs short. They share your good years and carry your lean ones with you, and they trust you most when you tell them the odds honestly. |
-| `turn_catalyst` | When you mute your taste for risk, you grow restless in safe years. Take one measured stake this year, small enough to lose gracefully, to keep your drive alive. |
-| `turn_friction` | You raise every stake to stay ahead of the people beside you once risk takes over. Name your limit before the next bet and stop when you reach it. |
-| `shadow_line` | You make risk into who you are, and you start betting to feel real rather than to win. |
-| `health_line` | You thrive on stakes and pay for them in tension, carrying each open bet into the night. You sleep deepest on the days you settle what is still open. |
+| `relations` · read-only | Your people are teammates, business partners and the friends who lend you a hand when a plan runs short. They share your good years and carry your lean ones with you, and they trust you most when you tell them the odds honestly. |
+| `turn_catalyst` · read-only | When you mute your taste for risk, you grow restless in safe years. Take one measured stake this year, small enough to lose gracefully, to keep your drive alive. |
+| `turn_friction` · read-only | You raise every stake to stay ahead of the people beside you once risk takes over. Name your limit before the next bet and stop when you reach it. |
+| `shadow_line` · read-only | You make risk into who you are, and you start betting to feel real rather than to win. |
+| `health_line` · read-only | You thrive on stakes and pay for them in tension, carrying each open bet into the night. You sleep deepest on the days you settle what is still open. |
 | `domain_climb.Career.headline` | You are at your best with a rival at the next desk. |
 | `domain_climb.Career.recognition` | You come alive when the score is public, a sales board or a ranking or a race for one target. To know you are good you have to beat the people beside you, and you push hardest in the weeks a colleague pulls level. You make your boldest moves with a partner who shares the risk and lose most when nobody does. |
 | `domain_climb.Career.lived` | Since your late teens you have chosen work where you were measured against colleagues, by results anyone could see. You have won big beside teammates and lost ground to them, and the race has made you faster than the job alone would have. |

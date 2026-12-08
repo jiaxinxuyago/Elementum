@@ -37,4 +37,3 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_year.jso
 | Member | State | Form | Station key | Text |
 |---|---|---|---|---|
 | `one` | written |   | `lived.title.mantra` | The line of that year |
-<!-- view seal b6b2d3c383ee fb5de3b08814e3b05da0e3b02cb2e3b08c8341991baab043e23076aa6fbc0ad3574dd917ec828d4d4c78dc113c7f1b0fe3b0ecafe3b007d7e3b0164a6548e3b0a927e3b092d7e3b0735c12af61b8e3b0 -->

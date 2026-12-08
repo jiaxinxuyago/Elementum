@@ -17,24 +17,24 @@
 
 | Key | Words |
 |---|---|
-| `term` | The Virtuoso at the Year Gate |
-| `term_zh` | 伤官在年干 |
-| `gate` | Year Gate |
-| `slot_zh` | 年干 |
-| `slot_kind` | stem |
+| `term` · read-only | The Virtuoso at the Year Gate |
+| `term_zh` · read-only | 伤官在年干 |
+| `gate` · read-only | Year Gate |
+| `slot_zh` · read-only | 年干 |
+| `slot_kind` · read-only | stem |
 | `domains[0]` | Social |
 | `domains[1]` | Mind |
-| `defline` | The Virtuoso stands at your Year Gate, in plain view. You were known early as the bright child who answered back. |
-| `reading` | In class you spotted the flaws in lessons and said so before the teacher had finished. Your mind moves faster than others expect, and the company you keep sorts quickly into those who enjoy you and those who resent you. Teachers and older relatives were the first to feel both reactions, back when you were still too young to soften what you said. |
-| `teaser` | You outgrew the script early, and you and authority started rough. You do better every year you pick your own stage. |
-| `domain_readings.Social` | You arrived brightly at every gathering as a child, and people remembered you as the quick one with the sharp tongue that adults quoted. The friends you keep today are the ones who were delighted by that tongue from the start, and you spend little time on anyone it offends. |
-| `domain_readings.Mind` | Since childhood you have spotted patterns early and grown bored while others were still starting. You think best with a hard problem in hand and someone to show the answer to. Without both you pick holes in everything, and with both you make things nobody asked you for. |
+| `defline` · read-only | The Virtuoso stands at your Year Gate, in plain view. You were known early as the bright child who answered back. |
+| `reading` · read-only | In class you spotted the flaws in lessons and said so before the teacher had finished. Your mind moves faster than others expect, and the company you keep sorts quickly into those who enjoy you and those who resent you. Teachers and older relatives were the first to feel both reactions, back when you were still too young to soften what you said. |
+| `teaser` · read-only | You outgrew the script early, and you and authority started rough. You do better every year you pick your own stage. |
+| `domain_readings.Social` · read-only | You arrived brightly at every gathering as a child, and people remembered you as the quick one with the sharp tongue that adults quoted. The friends you keep today are the ones who were delighted by that tongue from the start, and you spend little time on anyone it offends. |
+| `domain_readings.Mind` · read-only | Since childhood you have spotted patterns early and grown bored while others were still starting. You think best with a hard problem in hand and someone to show the answer to. Without both you pick holes in everything, and with both you make things nobody asked you for. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | Your teachers shaped you, the ones who saw your gift and the ones who fought it alike. Your family learned early that you would not be told what to think. Those who tried to give you direction were showing love in their own way, even when it missed. |
-| `turn_catalyst` | If you dim your brightness, you ration your wit and turn down stages. Say the clever, true thing out loud this week, because people were waiting. |
-| `turn_friction` | Your sparkle starts to cut, and you treat every audience as a jury and every silence as a review. Perform one night purely for joy, with no score kept. |
-| `shadow_line` | You need an audience when your brilliance runs too strong, and good work that goes unseen feels wasted to you. |
-| `health_line` | Your nerves run close to the surface, and stimulation lifts you until it starts to drain you. You stay level when some silence is part of every day. |
+| `relations` · read-only | Your teachers shaped you, the ones who saw your gift and the ones who fought it alike. Your family learned early that you would not be told what to think. Those who tried to give you direction were showing love in their own way, even when it missed. |
+| `turn_catalyst` · read-only | If you dim your brightness, you ration your wit and turn down stages. Say the clever, true thing out loud this week, because people were waiting. |
+| `turn_friction` · read-only | Your sparkle starts to cut, and you treat every audience as a jury and every silence as a review. Perform one night purely for joy, with no score kept. |
+| `shadow_line` · read-only | You need an audience when your brilliance runs too strong, and good work that goes unseen feels wasted to you. |
+| `health_line` · read-only | Your nerves run close to the surface, and stimulation lifts you until it starts to drain you. You stay level when some silence is part of every day. |
 | `domain_climb.Social.headline` | People quote you after one meeting. |
 | `domain_climb.Social.recognition` | You get noticed in any group, for a quick remark or an opinion nobody else would voice. You have been seen as bright since childhood, and you feel flat in company that only wants small talk. You keep the friends who enjoy your sharpness for years and lose interest in the ones who only tolerate it. |
 | `domain_climb.Social.lived` | When you were a child, your remarks were the ones other people repeated, at home and at school. By your teens you had a few friends who loved your wit and one or two adults who had given up on correcting you. |

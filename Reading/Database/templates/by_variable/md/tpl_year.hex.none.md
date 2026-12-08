@@ -37,4 +37,3 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_year.jso
 | Member | State | Form | Station key | Text |
 |---|---|---|---|---|
 | `one` | written |   | `hex.none` | Your own sign for the year is drawn from the exact hour you were born. Without that hour it stays closed, because the reading would belong to someone else. Add your birth hour in your profile and your sign for this year opens here, with the place you stand in it. |
-<!-- view seal 7b7ff1dc6f57 e158e3b08814e3b05da0e3b02cb2e3b08c834199793d945a593476aa6fbc0ad3574dd917ec828d4d4c7818033c7f1b0fba14e3b0ecafe3b007d7e3b0d78be3b0a927e3b092d7e3b0735c12af0fece3b0 -->

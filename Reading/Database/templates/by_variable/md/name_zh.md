@@ -34,4 +34,3 @@ Fields that draw `TG_PATTERN.name_zh`, each as `[UI Field] - [Var] - [AXIS] × [
 | **The maker’s economy** | 食伤生财 | 食伤生财 | [`TG_PATTERN/shi_shang_sheng_cai.md`](../../by_axis/md/TG_PATTERN/shi_shang_sheng_cai.md) |
 | **Wealth underwrites rank** | 财官相生 | 财官相生 | [`TG_PATTERN/cai_guan_xiang_sheng.md`](../../by_axis/md/TG_PATTERN/cai_guan_xiang_sheng.md) |
 | **Rank shelters the scholar** | 官印相生 | 官印相生 | [`TG_PATTERN/guan_yin_xiang_sheng.md`](../../by_axis/md/TG_PATTERN/guan_yin_xiang_sheng.md) |
-<!-- view seal 1f60a8441d38 9ac8e3b0221f62b61c0ae3b0d05d2cb2e3b0bb75e3b05da0e3b050fc18243155e3b02828e3b0ed93e3b0c2e5e3b0b853e3b0dada4da13352f893c18a9e21ab22091c53ea544f16dee3b0 -->

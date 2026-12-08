@@ -17,24 +17,24 @@
 
 | Key | Words |
 |---|---|
-| `term` | The Magistrate at the Year Gate |
-| `term_zh` | 正官在年干 |
-| `gate` | Year Gate |
-| `slot_zh` | 年干 |
-| `slot_kind` | stem |
+| `term` · read-only | The Magistrate at the Year Gate |
+| `term_zh` · read-only | 正官在年干 |
+| `gate` · read-only | Year Gate |
+| `slot_zh` · read-only | 年干 |
+| `slot_kind` · read-only | stem |
 | `domains[0]` | Social |
 | `domains[1]` | Family |
-| `defline` | The Magistrate stands at your Year Gate, in plain view. You come from a family whose good name others could see. |
-| `reading` | Your family’s good name reached school and the street before you did, and your word was believed early while responsibility found you young. The name has its price, and you have always felt the pressure to live up to it. You carry your family’s standing into every group you join, behaving as if the neighbours were still watching. |
-| `teaser` | You grew up under a respected name, with standards met in public. Your reputation keeps paying as long as you keep it clean. |
-| `domain_readings.Social` | Among friends and neighbours you are the one people ask to vouch for them, because a word from you carries weight. You spend your standing on opening doors for other people, and you are careful about using it for yourself. |
-| `domain_readings.Family` | The family name gave you expectations and privileges in equal weight. Part of you wants to carry it more lightly and break its pointless rules in private. You want the name to stand a little taller for your part in it. |
+| `defline` · read-only | The Magistrate stands at your Year Gate, in plain view. You come from a family whose good name others could see. |
+| `reading` · read-only | Your family’s good name reached school and the street before you did, and your word was believed early while responsibility found you young. The name has its price, and you have always felt the pressure to live up to it. You carry your family’s standing into every group you join, behaving as if the neighbours were still watching. |
+| `teaser` · read-only | You grew up under a respected name, with standards met in public. Your reputation keeps paying as long as you keep it clean. |
+| `domain_readings.Social` · read-only | Among friends and neighbours you are the one people ask to vouch for them, because a word from you carries weight. You spend your standing on opening doors for other people, and you are careful about using it for yourself. |
+| `domain_readings.Family` · read-only | The family name gave you expectations and privileges in equal weight. Part of you wants to carry it more lightly and break its pointless rules in private. You want the name to stand a little taller for your part in it. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | Your parents or grandparents were upstanding people, and their correctness gave you both a shelter and a script to follow. You took on their standing and their expectations together. You want to honour the first and renegotiate the second, and both are ways of being a good child to them. |
-| `turn_catalyst` | You have a good name and leave it unused, with doors you have not knocked on. Use it once this season, because a good name is there to be used. |
-| `turn_friction` | When you let propriety rule you, your collar tightens and you police every appearance you make. Go somewhere once a week on purpose to be unremarkable. |
-| `shadow_line` | You wear your family name so heavily that you arrange your whole life for an audience of ancestors. |
-| `health_line` | You hold yourself correctly and pay for it in stiffness, with shoulders that carry the family name. You loosen up only where it feels safe to slouch. |
+| `relations` · read-only | Your parents or grandparents were upstanding people, and their correctness gave you both a shelter and a script to follow. You took on their standing and their expectations together. You want to honour the first and renegotiate the second, and both are ways of being a good child to them. |
+| `turn_catalyst` · read-only | You have a good name and leave it unused, with doors you have not knocked on. Use it once this season, because a good name is there to be used. |
+| `turn_friction` · read-only | When you let propriety rule you, your collar tightens and you police every appearance you make. Go somewhere once a week on purpose to be unremarkable. |
+| `shadow_line` · read-only | You wear your family name so heavily that you arrange your whole life for an audience of ancestors. |
+| `health_line` · read-only | You hold yourself correctly and pay for it in stiffness, with shoulders that carry the family name. You loosen up only where it feels safe to slouch. |
 | `domain_climb.Social.headline` | People trust you before they know you. |
 | `domain_climb.Social.recognition` | New people give you their trust quickly, and you are offered responsibility in a group before you have earned it. You were brought up to guard a good name, and you behave in public with care and dislike being seen at your worst. You guard your standing more closely than anyone asks you to. |
 | `domain_climb.Social.lived` | Neighbours and the adults at school trusted you as a child, partly because of the name your family carried. By your teens you were the one picked to lead or represent the group, and behaving well had become your role. |

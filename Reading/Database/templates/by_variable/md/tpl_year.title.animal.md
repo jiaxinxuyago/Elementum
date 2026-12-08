@@ -101,4 +101,3 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_year.jso
 | `辛酉` | missing: to be written |   |   |   |
 | `壬戌` | missing: to be written |   |   |   |
 | `癸亥` | missing: to be written |   |   |   |
-<!-- view seal 322d19001e71 79a1e3b08814e3b05da0e3b02cb2e3b08c834199001f1843e230968a78ab0ad3574df86c5d0f3ea3b98e3abda34b3c7fe9bf66ede3b0ecafe3b007d7e3b00cd6236f5181e30bb703e3b08853e3b092d7e3b0735c12af49734c53578b542abb8c70a4fcda5f428aa69e4085446fab47a31dba0f8db4c21da9b8edd4f9070f818fde15a2383f3e5d487a6733b39718699e5e13aec004eaaaa990c08e40ee95fcb575f02a9f39143025f364c4d3277107b942e59f51d0c1e1930d4f09967d03a227a3ff1505d19227a0381922f8c8bce3b0 -->

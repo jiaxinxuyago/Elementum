@@ -69,4 +69,3 @@ The rows of this family in `TEMPLATED/tpl_depth.json`, by station key. This page
 | `GOD zhengyin · year_domain.Family` | This year you get more help and more opinions from a relative than you asked for, looked after whether you planned it or not. |
 | `GOD zhengyin · year_domain.Health` | This year you accept more looking after than you normally allow, leaning on quiet evenings, a calm home and someone else's care. |
 | `GOD zhengyin · year_domain.Mind` | This year you learn most when someone else sets the syllabus, with books, courses and a patient teacher filling your evenings. |
-<!-- view seal b552a4cca65d db67e3b08814e3b05da0e3b02cb2e3b08c834199564e173059346dbeb67e0ad3574de8aa76698d4d4c78755d3c7f62bce3b0ecafe3b007d7e3b01b51e3b0c1c8e3b0d03de3b0a9bfe3b0d001e3b0bd2c4199dd945bb8a56ae6496129862473b655679c00fd9d4b52e709517915a736b0c41314f662b1a21bdb35a5672a68f59bb421e3918e8e5e1c67171183b379e3b0 -->

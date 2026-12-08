@@ -19,13 +19,13 @@
 |---|---|
 | `name_zh` | 官印相生 |
 | `name_en` | Rank shelters the scholar |
-| `trigger_gods[0][0]` | 正官 |
-| `trigger_gods[1][0]` | 正印 |
-| `trigger_gods[1][1]` | 偏印 |
-| `target_domains[0]` | Career |
-| `target_domains[1]` | Mind |
-| `line` | In your chart, structure supports learning. Organisations treat you well, and you find mentors inside them. You rise steadily, one step after another. |
-| `reading` | You travel a protected road. The structures you work inside keep teaching you, and the positions you hold keep sheltering you. You find mentors within hierarchies, you are promoted without scandal, and your name gains weight slowly and durably. Your one risk is staying in a structure after it has stopped being worth it. Review the ladder you are on every few years, then keep climbing. |
+| `trigger_gods[0][0]` · read-only | 正官 |
+| `trigger_gods[1][0]` · read-only | 正印 |
+| `trigger_gods[1][1]` · read-only | 偏印 |
+| `target_domains[0]` · read-only | Career |
+| `target_domains[1]` · read-only | Mind |
+| `line` · read-only | In your chart, structure supports learning. Organisations treat you well, and you find mentors inside them. You rise steadily, one step after another. |
+| `reading` · read-only | You travel a protected road. The structures you work inside keep teaching you, and the positions you hold keep sheltering you. You find mentors within hierarchies, you are promoted without scandal, and your name gains weight slowly and durably. Your one risk is staying in a structure after it has stopped being worth it. Review the ladder you are on every few years, then keep climbing. |
 | `fused_line` | You grow in rank and in learning together, gaining little of one without the other. |
 | `domain_lines.Career` | You also find your mentors inside the structures you join, where your name gathers weight the slow and lasting way. |
 | `domain_lines.Mind` | You also take to the frame of a school or a discipline, studying on long after the course has ended. |

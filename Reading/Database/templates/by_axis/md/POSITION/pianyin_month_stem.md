@@ -17,24 +17,24 @@
 
 | Key | Words |
 |---|---|
-| `term` | The Alchemist at the Month Gate |
-| `term_zh` | 偏印在月干 |
-| `gate` | Month Gate |
-| `slot_zh` | 月干 |
-| `slot_kind` | stem |
+| `term` · read-only | The Alchemist at the Month Gate |
+| `term_zh` · read-only | 偏印在月干 |
+| `gate` · read-only | Month Gate |
+| `slot_zh` · read-only | 月干 |
+| `slot_kind` · read-only | stem |
 | `domains[0]` | Career |
 | `domains[1]` | Mind |
-| `defline` | The Alchemist stands at your Month Gate, in plain view. At work you are known as the specialist nobody quite understands. |
-| `reading` | From your first jobs and courses people bring you the problems that have beaten everyone else. Your thinking catches what training does not teach, and you are paid for insight more than for hours. The same oddness keeps you outside the circle that hands out promotions. You are remembered for the problem you solved yet left out of the meeting after it. |
-| `teaser` | You come across at work as the specialist with an odd angle, the one who reads between the lines. You build your work in a niche, not up a ladder. |
-| `domain_readings.Career` | Your name at work grows one solved problem at a time, each one a puzzle others had given up on. Beyond your own field few people know you yet, and staying unknown is the only price you pay for working this way. |
-| `domain_readings.Mind` | Your insight is the tool of your trade, and it needs quiet, independence and a steady supply of unusual material. You step out of company for a few hours each day, and you come back with your sharpest ideas. |
+| `defline` · read-only | The Alchemist stands at your Month Gate, in plain view. At work you are known as the specialist nobody quite understands. |
+| `reading` · read-only | From your first jobs and courses people bring you the problems that have beaten everyone else. Your thinking catches what training does not teach, and you are paid for insight more than for hours. The same oddness keeps you outside the circle that hands out promotions. You are remembered for the problem you solved yet left out of the meeting after it. |
+| `teaser` · read-only | You come across at work as the specialist with an odd angle, the one who reads between the lines. You build your work in a niche, not up a ladder. |
+| `domain_readings.Career` · read-only | Your name at work grows one solved problem at a time, each one a puzzle others had given up on. Beyond your own field few people know you yet, and staying unknown is the only price you pay for working this way. |
+| `domain_readings.Mind` · read-only | Your insight is the tool of your trade, and it needs quiet, independence and a steady supply of unusual material. You step out of company for a few hours each day, and you come back with your sharpest ideas. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | Your closest colleagues and classmates are the ones who come to you with a hard problem and stay to talk it through. You make your work friendships over puzzles rather than small talk, and those friendships fade between crises, because gratitude at work has a short memory. |
-| `turn_catalyst` | If you play this side down, you have real expertise but no sign on your door saying so. Announce your niche publicly this quarter, by name. |
-| `turn_friction` | You keep reading people even at dinner once this side takes over, picking apart their motives. Take everyone at face value for one evening this week. |
-| `shadow_line` | You isolate yourself when your insight goes too far, seeing through the people around you until none of them invite you anywhere. |
-| `health_line` | At work you run on clean fuel or none at all, and noise and interruptions drain you twice as fast. Your stamina returns once you have quiet around you. |
+| `relations` · read-only | Your closest colleagues and classmates are the ones who come to you with a hard problem and stay to talk it through. You make your work friendships over puzzles rather than small talk, and those friendships fade between crises, because gratitude at work has a short memory. |
+| `turn_catalyst` · read-only | If you play this side down, you have real expertise but no sign on your door saying so. Announce your niche publicly this quarter, by name. |
+| `turn_friction` · read-only | You keep reading people even at dinner once this side takes over, picking apart their motives. Take everyone at face value for one evening this week. |
+| `shadow_line` · read-only | You isolate yourself when your insight goes too far, seeing through the people around you until none of them invite you anywhere. |
+| `health_line` · read-only | At work you run on clean fuel or none at all, and noise and interruptions drain you twice as fast. Your stamina returns once you have quiet around you. |
 | `domain_climb.Career.headline` | Your work starts where the standard method fails. |
 | `domain_climb.Career.recognition` | Colleagues come to you when a problem has stopped making sense, and you find the angle nobody else tried. You know that your value lies in unusual knowledge, and you choose a narrow speciality over a broad ladder and lose interest in work anyone could do. You build a name that travels further than your rank, though it travels slowly. |
 | `domain_climb.Career.lived` | Work with an odd corner to it has drawn you since your late teens, a niche most people around you ignored. You have watched people easier to explain win the early promotions, then found yourself sent for when their fixes failed. |

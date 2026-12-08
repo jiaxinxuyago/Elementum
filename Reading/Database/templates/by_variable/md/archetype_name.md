@@ -84,4 +84,3 @@ Note: Two code copies of the ten names exist. A name changed in the station does
 | **The Jewel** | 辛 | The Jewel | [`STEM/xin.md`](../../by_axis/md/STEM/xin.md) |
 | **The Ocean** | 壬 | The Ocean | [`STEM/ren.md`](../../by_axis/md/STEM/ren.md) |
 | **The Rain** | 癸 | The Rain | [`STEM/gui.md`](../../by_axis/md/STEM/gui.md) |
-<!-- view seal 31dade90e536 8045e3b0221f62b61c0ae3b0d05d2cb2e3b0bb75e3b05da0e3b050fc18241da8e3b039c4e3b08716210de6efd5ec19fdcd17345d7c5876c6b8f1c0aa8ac41b0231ef2887731ff592248511a614cabc70297891536cbb00c5a21c0baadd0a12391ac251a830f9a5439fac7d1f1d134e2f5b466cdac3295e945399dd2f2803154a9e5668314a09e3b051f6e3b0c2e5e3b0fbbee3b0dada4da1394e1aef2b65a42600034f812cc8840687241be3e3b0 -->

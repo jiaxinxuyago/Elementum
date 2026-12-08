@@ -91,4 +91,3 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | **The Sage inside the Day Gate** | 正印在日支 | Day Gate | [`POSITION/zhengyin_day_branch.md`](../../by_axis/md/POSITION/zhengyin_day_branch.md) |
 | **The Sage at the Hour Gate** | 正印在时干 | Hour Gate | [`POSITION/zhengyin_hour_stem.md`](../../by_axis/md/POSITION/zhengyin_hour_stem.md) |
 | **The Sage inside the Hour Gate** | 正印在时支 | Hour Gate | [`POSITION/zhengyin_hour_branch.md`](../../by_axis/md/POSITION/zhengyin_hour_branch.md) |
-<!-- view seal 13c5c89308a2 9e75e3b0221f62b61c0ae3b0d05d2cb2e3b0bb75e3b05da0e3b0c28723cc58e3e3b0c2e5e3b04560e3b0dada4da14f072d92ed7a11627b1512a65ef56c8fa017a7422d795429c9d40d303464a8a5f6f709111394394158fccb30b6172fbaf0008f93a6bf9320012d1412a8ad19d930e45d5dc2f54e54135b383b56f4d4766dab3b5ab5e9668087b9e1065514131f52ef4145fd519346edd013dced08312639bacbb71709cf238f5e5b6f2265793e24c00db721373ad6419ee2dce3b0 -->

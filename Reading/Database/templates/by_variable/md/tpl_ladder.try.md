@@ -56,4 +56,3 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_ladder.j
 | `order_grow` | written |   | `try.Order.grow` | take on one commitment someone else will hold you to. |
 | `order_release` | written |   | `try.Order.release` | let one rule go this week and see what holds. |
 | `order_keep` | written |   | `try.Order.keep` | keep one promise to someone else this week, on time. |
-<!-- view seal e24a93803bde b642e3b08814e3b05da0e3b02cb2e3b08c83419947f4034b5934cd8df26c0ad3574d75faad468d4d4c781a0f3c7f62bce3b0ecafe3b007d7e3b03ab8f90675a872ccfc72bd4530e8e3b0bd1fe3b01d93e3b0735c12af5aae12010329087b10d0a84f0938c35de9d766cb80f424dcb6c1fb5e96f1e3b0 -->

@@ -23,99 +23,99 @@
 | `stem_keywords[0]` | Expansive |
 | `stem_keywords[1]` | Fluid |
 | `stem_keywords[2]` | Deep |
-| `pinyin_display` | RÉN · YANG WATER |
+| `pinyin_display` · read-only | RÉN · YANG WATER |
 | `dm_claims[0]` | You see the whole current while others watch the wave. |
 | `dm_claims[1]` | You move around obstacles rather than through them, and still arrive first. |
 | `dm_mechanism` | Yang Water that carves by patience, force that wins by not insisting. |
 | `gifts[0].phrase` | Recharges in silence |
-| `gifts[0].dim` | recovery |
-| `gifts[0].door` | body |
-| `gifts[0].face` | echo |
-| `gifts[0].echo_of` | 水_水.function.definition_catalyst |
+| `gifts[0].dim` · read-only | recovery |
+| `gifts[0].door` · read-only | body |
+| `gifts[0].face` · read-only | echo |
+| `gifts[0].echo_of` · read-only | 水_水.function.definition_catalyst |
 | `gifts[0].desc` | The reserve under everything you notice refills in stillness. Noise and company drain it long before you feel tired, and one quiet evening brings it back. |
 | `gifts[1].phrase` | Deep calm |
-| `gifts[1].dim` | storms |
-| `gifts[1].door` | body |
-| `gifts[1].face` | wide |
-| `gifts[1].echo_of` | 水_水.function.definition_catalyst |
+| `gifts[1].dim` · read-only | storms |
+| `gifts[1].door` · read-only | body |
+| `gifts[1].face` · read-only | wide |
+| `gifts[1].echo_of` · read-only | 水_水.function.definition_catalyst |
 | `gifts[1].desc` | Plenty of depth. Storms cross the surface, and ten fathoms down nothing has moved. |
 | `gifts[2].phrase` | Learns from experts |
-| `gifts[2].dim` | good teachers |
-| `gifts[2].door` | mind |
-| `gifts[2].face` | echo |
-| `gifts[2].echo_of` | 水_金.function.definition_catalyst |
+| `gifts[2].dim` · read-only | good teachers |
+| `gifts[2].door` · read-only | mind |
+| `gifts[2].face` · read-only | echo |
+| `gifts[2].echo_of` · read-only | 水_金.function.definition_catalyst |
 | `gifts[2].desc` | Vague knowing becomes usable the moment someone exact gets hold of it. A rigorous teacher, a clean method, and the depth finally has a shape to pour through. |
 | `gifts[3].phrase` | Strategic mind |
-| `gifts[3].dim` | connections |
-| `gifts[3].door` | mind |
-| `gifts[3].face` | wide |
-| `gifts[3].echo_of` | 水_金.carry.wide |
+| `gifts[3].dim` · read-only | connections |
+| `gifts[3].door` · read-only | mind |
+| `gifts[3].face` · read-only | wide |
+| `gifts[3].echo_of` · read-only | 水_金.carry.wide |
 | `gifts[3].desc` | Fed by exact sources, the depth has structure. While the meeting argues about one tile, you see the whole mosaic and where it is heading. |
 | `gifts[4].phrase` | Makes others grow |
-| `gifts[4].dim` | what grows after you |
-| `gifts[4].door` | expression |
-| `gifts[4].face` | echo |
-| `gifts[4].echo_of` | 水_木.function.definition_catalyst |
+| `gifts[4].dim` · read-only | what grows after you |
+| `gifts[4].door` · read-only | expression |
+| `gifts[4].face` · read-only | echo |
+| `gifts[4].echo_of` · read-only | 水_木.function.definition_catalyst |
 | `gifts[4].desc` | You mention it once at dinner and walk away. A year later it is someone's company, and they are only half sure where it came from. |
 | `gifts[5].phrase` | Thinks big |
-| `gifts[5].dim` | horizons |
-| `gifts[5].door` | action |
-| `gifts[5].face` | echo |
-| `gifts[5].echo_of` | 水_火.function.definition_catalyst |
+| `gifts[5].dim` · read-only | horizons |
+| `gifts[5].door` · read-only | action |
+| `gifts[5].face` · read-only | echo |
+| `gifts[5].echo_of` · read-only | 水_火.function.definition_catalyst |
 | `gifts[5].desc` | Launches, markets, the moment that rewards whoever read it early. Small plans bore you, and you see the far shore clearly where others squint. |
 | `gifts[6].phrase` | Thrives on structure |
-| `gifts[6].dim` | walls you chose |
-| `gifts[6].door` | order |
-| `gifts[6].face` | echo |
-| `gifts[6].echo_of` | 水_土.function.definition_catalyst |
+| `gifts[6].dim` · read-only | walls you chose |
+| `gifts[6].door` · read-only | order |
+| `gifts[6].face` · read-only | echo |
+| `gifts[6].echo_of` · read-only | 水_土.function.definition_catalyst |
 | `gifts[6].desc` | Fixed roles, steady schedules, commitments that do not move with your moods. Inside walls you chose, the depth becomes force. |
 | `shadows[0].phrase` | Stagnant |
-| `shadows[0].dim` | recovery |
-| `shadows[0].door` | body |
-| `shadows[0].face` | echo |
-| `shadows[0].echo_of` | 水_水.function.definition_friction |
+| `shadows[0].dim` · read-only | recovery |
+| `shadows[0].door` · read-only | body |
+| `shadows[0].face` · read-only | echo |
+| `shadows[0].echo_of` · read-only | 水_水.function.definition_friction |
 | `shadows[0].desc` | Stillness pooling into stagnation. Sleep that stretches without refreshing, energy waiting for a current that never comes. |
 | `shadows[1].phrase` | Closed book |
-| `shadows[1].dim` | close bonds |
-| `shadows[1].door` | body |
-| `shadows[1].face` | excess |
-| `shadows[1].echo_of` | 水_水.carry.excess |
+| `shadows[1].dim` · read-only | close bonds |
+| `shadows[1].door` · read-only | body |
+| `shadows[1].face` · read-only | excess |
+| `shadows[1].echo_of` · read-only | 水_水.carry.excess |
 | `shadows[1].desc` | So much depth that nothing surfaces. Even the people closest to you work from a fraction, and whole regions of you stay unmapped, never offered. |
 | `shadows[2].phrase` | Over-organized |
-| `shadows[2].dim` | sources |
-| `shadows[2].door` | mind |
-| `shadows[2].face` | echo |
-| `shadows[2].echo_of` | 水_金.function.definition_friction |
+| `shadows[2].dim` · read-only | sources |
+| `shadows[2].door` · read-only | mind |
+| `shadows[2].face` · read-only | echo |
+| `shadows[2].echo_of` · read-only | 水_金.function.definition_friction |
 | `shadows[2].desc` | Systems perfected, methods collected, understanding organized so thoroughly it never gets used. The structure is displacing the thinking. |
 | `shadows[3].phrase` | Drowning in advice |
-| `shadows[3].dim` | taking counsel |
-| `shadows[3].door` | mind |
-| `shadows[3].face` | excess |
-| `shadows[3].echo_of` | 水_金.carry.excess |
+| `shadows[3].dim` · read-only | taking counsel |
+| `shadows[3].door` · read-only | mind |
+| `shadows[3].face` · read-only | excess |
+| `shadows[3].echo_of` · read-only | 水_金.carry.excess |
 | `shadows[3].desc` | So much counsel has gone in that the water will not clear. You cannot see your own bottom anymore. |
 | `shadows[4].phrase` | Overgives |
-| `shadows[4].dim` | other people's gardens |
-| `shadows[4].door` | expression |
-| `shadows[4].face` | echo |
-| `shadows[4].echo_of` | 水_木.function.definition_friction |
+| `shadows[4].dim` · read-only | other people's gardens |
+| `shadows[4].door` · read-only | expression |
+| `shadows[4].face` · read-only | echo |
+| `shadows[4].echo_of` · read-only | 水_木.function.definition_friction |
 | `shadows[4].desc` | Every person developed, every idea watered, your depth spent raising gardens you do not live in. |
 | `shadows[5].phrase` | Chases hot chances |
-| `shadows[5].dim` | focus |
-| `shadows[5].door` | action |
-| `shadows[5].face` | echo |
-| `shadows[5].echo_of` | 水_火.function.definition_friction |
+| `shadows[5].dim` · read-only | focus |
+| `shadows[5].door` · read-only | action |
+| `shadows[5].face` · read-only | echo |
+| `shadows[5].echo_of` · read-only | 水_火.function.definition_friction |
 | `shadows[5].desc` | Hot chances chased, quick pivots made, each one costing more recovery than it returns. Fast money is expensive for you. |
 | `shadows[6].phrase` | Carries every blame |
-| `shadows[6].dim` | being judged |
-| `shadows[6].door` | order |
-| `shadows[6].face` | echo |
-| `shadows[6].echo_of` | 水_土.function.definition_friction |
+| `shadows[6].dim` · read-only | being judged |
+| `shadows[6].door` · read-only | order |
+| `shadows[6].face` · read-only | echo |
+| `shadows[6].echo_of` · read-only | 水_土.function.definition_friction |
 | `shadows[6].desc` | A calendar with no slack, roles held from duty, and when you miss one the sternest voice you hear is your own. Quiet is not the same as calm. |
-| `door_note.body` | Water |
-| `door_note.mind` | Metal |
-| `door_note.expression` | Wood |
-| `door_note.action` | Fire |
-| `door_note.order` | Earth |
+| `door_note.body` · read-only | Water |
+| `door_note.mind` · read-only | Metal |
+| `door_note.expression` · read-only | Wood |
+| `door_note.action` · read-only | Fire |
+| `door_note.order` · read-only | Earth |
 | `yourNature_desc` | You think far below the surface while most conversation stays near the shore. What you show is a fraction of what is moving in you, and most of it is hard to put into words. You are not exactly lonely, but you live a long way down from where people usually meet you. |
 | `dm_overview` | The Ocean is Yang Water, the water that never learned the meaning of far. Early winter is its season, pulling everything down into depth and moving on under a still surface. It is the open sea and the long river, the current that crosses what the eye gives up on. Past the harbor mouth it keeps its own maps. |
 | `who` · read-only | (no words yet) |

@@ -26,4 +26,3 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | **Expression** | expression | the fed element; the style bar reads its volume | [`FUNCTION_METRICS/Expression.md`](../../by_axis/md/FUNCTION_METRICS/Expression.md) |
 | **Action** | action | the tamed element; the style bar reads its volume | [`FUNCTION_METRICS/Action.md`](../../by_axis/md/FUNCTION_METRICS/Action.md) |
 | **Order** | order | the tamer element; the style bar reads its volume | [`FUNCTION_METRICS/Order.md`](../../by_axis/md/FUNCTION_METRICS/Order.md) |
-<!-- view seal e0b9cccac96a 0f0fe3b0221f62b61c0ae3b0d05d2cb2e3b0bb75e3b05da0e3b0c28723cce5d5e3b0c2e5e3b084d3e3b0dada4da168585eed459d37748320e3b0 -->

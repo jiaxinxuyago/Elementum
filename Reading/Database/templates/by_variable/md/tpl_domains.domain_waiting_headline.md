@@ -46,4 +46,3 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_domains.
 | `Health` | written |   | `domain_waiting_headline.Health` | Your body keeps time with your week. |
 | `Mind` | written |   | `domain_waiting_headline.Mind` | Your mind is practical before it is curious. |
 | `Growth` | written |   | `domain_waiting_headline.Growth` | Your growth comes from what you take on. |
-<!-- view seal bc46e11317d2 221ee3b08814e3b05da0e3b02cb2e3b08c8341999ae14aba5934f4d0df3e58340ad3574d7cfbeeb48d4d4c78aa273c7fe1d94a04e3b0ecafe3b007d7e3b089dbf5dfe3b0b602e3b08ab7e3b0735c12af0206a99f397254a436ddc94ccb35d1d1e3b0 -->

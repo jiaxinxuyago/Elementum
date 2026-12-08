@@ -97,4 +97,3 @@ One row a member.
 | `正印.Health.heavy` | missing: to be written |
 | `正印.Mind.helping` | missing: to be written |
 | `正印.Mind.heavy` | missing: to be written |
-<!-- view seal 65124484c1db 74b5e3b08814e3b05da0e3b02cb2e3b08c834199ac4e3e535934c1c774200ad3574df86c3b129d4df0a678a4b90c3c7f39afc752e3b0ecafe3b007d7e3b0eae3e3b065dee3b0e3dae3b0479c419926f6bf9f9a9c276fcd2f977e2727251805c581e386a77f7b7a7fe0dd49b3c2c3aaa4b2b9ac62e21eb26bb5e0b88bc036da1bba9f327a47576d1b946f202df86391f7e99dc8297804070f2020efad07f2aa80d70b2c721689f505d5cc34a0ad49459a40f7b2c062d7207666865ef9a5515b28ac7db38c3067e3b0 -->

@@ -37,4 +37,3 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_year.jso
 | Member | State | Form | Station key | Text |
 |---|---|---|---|---|
 | `one` | written |   | `lived.title.feel` | How that year felt |
-<!-- view seal 4c864d75f324 4ceee3b08814e3b05da0e3b02cb2e3b08c834199f90a63a2e23076aa6fbc0ad3574dd917ec828d4d4c786a4d3c7f1b0fe3b0ecafe3b007d7e3b0f807d500e3b0a927e3b092d7e3b0735c12afdaabe3b0 -->

@@ -17,7 +17,7 @@
 
 | Key | Words |
 |---|---|
-| `pattern` | SEEK THIS · {EL} / SKIP THIS · {EL} + body |
-| `clauses.seek_present` | {El} is the energy your chart asks for — thin in you and worth feeding. Seek it on purpose. |
-| `clauses.seek_missing` | {El} is the energy you don't carry — the one your chart asks for most. Borrow it daily{, through …}. |
-| `clauses.skip` | {El} is already rich in you — more of it weighs the core. Stop adding; let what you have ease. |
+| `pattern` · read-only | SEEK THIS · {EL} / SKIP THIS · {EL} + body |
+| `clauses.seek_present` · read-only | {El} is the energy your chart asks for — thin in you and worth feeding. Seek it on purpose. |
+| `clauses.seek_missing` · read-only | {El} is the energy you don't carry — the one your chart asks for most. Borrow it daily{, through …}. |
+| `clauses.skip` · read-only | {El} is already rich in you — more of it weighs the core. Stop adding; let what you have ease. |

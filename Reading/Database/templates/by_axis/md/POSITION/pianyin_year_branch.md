@@ -17,26 +17,26 @@
 
 | Key | Words |
 |---|---|
-| `term` | The Alchemist inside the Year Gate |
-| `term_zh` | 偏印在年支 |
-| `gate` | Year Gate |
-| `slot_zh` | 年支 |
-| `slot_kind` | branch |
+| `term` · read-only | The Alchemist inside the Year Gate |
+| `term_zh` · read-only | 偏印在年支 |
+| `gate` · read-only | Year Gate |
+| `slot_zh` · read-only | 年支 |
+| `slot_kind` · read-only | branch |
 | `domains[0]` | Family |
 | `domains[1]` | Mind |
 | `domains[2]` | Growth |
-| `defline` | The Alchemist lives inside your Year Gate. Underneath your childhood was care that came in unusual forms. |
-| `reading` | You have depended on yourself for understanding since childhood, because the adults around you showed love in ideas more than in hugs. You grew up through odd subjects and unlikely teachers, at a pace nobody at home could set for you. You are used to being slightly apart, and it still feels easier to puzzle something out alone than to ask. |
-| `teaser` | You grew up on care that reached you sideways, through books, silence or an unconventional guardian. Solitude restores you, today as much as when you were small. |
-| `domain_readings.Family` | Your family never quite followed what you were reading, and they still find you a little puzzling, in a loving way. They paid for your library without reading it, and you knew even then that this was love too. |
-| `domain_readings.Mind` | You have fed your own mind since you were small, teaching yourself in the corners of the house and staying curious past every curriculum. What you teach yourself stays taught, and the syllabus has been yours from the start. |
-| `domain_readings.Growth` | In each stage of your life you grow through the unusual door, an odd mentor, a sideways opportunity or a path few people recommended. The conventional doors were open to you all along, but they never held much for someone built like you. |
+| `defline` · read-only | The Alchemist lives inside your Year Gate. Underneath your childhood was care that came in unusual forms. |
+| `reading` · read-only | You have depended on yourself for understanding since childhood, because the adults around you showed love in ideas more than in hugs. You grew up through odd subjects and unlikely teachers, at a pace nobody at home could set for you. You are used to being slightly apart, and it still feels easier to puzzle something out alone than to ask. |
+| `teaser` · read-only | You grew up on care that reached you sideways, through books, silence or an unconventional guardian. Solitude restores you, today as much as when you were small. |
+| `domain_readings.Family` · read-only | Your family never quite followed what you were reading, and they still find you a little puzzling, in a loving way. They paid for your library without reading it, and you knew even then that this was love too. |
+| `domain_readings.Mind` · read-only | You have fed your own mind since you were small, teaching yourself in the corners of the house and staying curious past every curriculum. What you teach yourself stays taught, and the syllabus has been yours from the start. |
+| `domain_readings.Growth` · read-only | In each stage of your life you grow through the unusual door, an odd mentor, a sideways opportunity or a path few people recommended. The conventional doors were open to you all along, but they never held much for someone built like you. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | In your Early Chapter someone unusual fed your mind when the usual channels missed you, a grandparent with odd wisdom or a shelf of books nobody else read. The care you got was real and strangely shaped. You pass it on in the same shape, with a book or a question at the right moment. |
-| `turn_catalyst` | If you let this side of you starve, your self-taught mind ends up on rations. Give yourself an hour of strange study every day, as real nourishment. |
-| `turn_friction` | You lean on this side so hard that you take only side roads and refuse help unless it is unusual. Accept one ordinary kindness plainly this week. |
-| `shadow_line` | At your most withdrawn, you hide in your own depths, feeding your mind alone and letting almost no one know you. |
-| `health_line` | You are particular about what keeps you well, thriving on routines others find austere and wearing down on excess others call fun. You go by your own sense of enough. |
+| `relations` · read-only | In your Early Chapter someone unusual fed your mind when the usual channels missed you, a grandparent with odd wisdom or a shelf of books nobody else read. The care you got was real and strangely shaped. You pass it on in the same shape, with a book or a question at the right moment. |
+| `turn_catalyst` · read-only | If you let this side of you starve, your self-taught mind ends up on rations. Give yourself an hour of strange study every day, as real nourishment. |
+| `turn_friction` · read-only | You lean on this side so hard that you take only side roads and refuse help unless it is unusual. Accept one ordinary kindness plainly this week. |
+| `shadow_line` · read-only | At your most withdrawn, you hide in your own depths, feeding your mind alone and letting almost no one know you. |
+| `health_line` · read-only | You are particular about what keeps you well, thriving on routines others find austere and wearing down on excess others call fun. You go by your own sense of enough. |
 | `domain_climb.Family.headline` | You love your family through ideas more than fuss. |
 | `domain_climb.Family.recognition` | You show love to your family through ideas and help with problems more than through surface warmth. The care you got early was quiet and odd, and you trust a relative who understands you over one who fusses. You come home as the quiet one at noisy gatherings, a part your relatives have long stopped trying to change. |
 | `domain_climb.Family.lived` | Instead of the usual fuss you got books, questions and hours of silence from an adult in the house who lived in their own head. What you took from it was the habit of working out your own puzzles before you thought to ask anyone else. |

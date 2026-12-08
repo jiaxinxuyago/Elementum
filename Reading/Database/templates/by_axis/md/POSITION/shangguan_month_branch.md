@@ -17,24 +17,24 @@
 
 | Key | Words |
 |---|---|
-| `term` | The Virtuoso inside the Month Gate |
-| `term_zh` | 伤官在月支 |
-| `gate` | Month Gate |
-| `slot_zh` | 月支 |
-| `slot_kind` | branch |
+| `term` · read-only | The Virtuoso inside the Month Gate |
+| `term_zh` · read-only | 伤官在月支 |
+| `gate` · read-only | Month Gate |
+| `slot_zh` · read-only | 月支 |
+| `slot_kind` · read-only | branch |
 | `domains[0]` | Career |
 | `domains[1]` | Mind |
-| `defline` | The Virtuoso holds your strongest seat, inside your Month Gate. Your working years run on seeing how everything could be better. |
-| `reading` | Good enough has never felt finished to you, and at work or in class you hold every plan and process to the version it could be. You keep at it long after others have moved on, and you miss deadlines that a rougher version would have met. Managers find you tiring and colleagues find you useful, a double name you are proud of. |
-| `teaser` | In work and study you cannot leave a flaw alone, and you earn best where people want your notes. |
-| `domain_readings.Career` | Whatever your title or course, you work as an improver. Revision is the whole job in editing, design, strategy or reform. You aim your critique at systems more easily than at people, and the systems are the ones that thank you. |
-| `domain_readings.Mind` | You file the world under drafts, with every part of it improvable and none of it finished, your own opinions included. It wears you out and it is a gift. You start more revisions than you finish, and the ones you carry all the way through are the ones that make your name. |
+| `defline` · read-only | The Virtuoso holds your strongest seat, inside your Month Gate. Your working years run on seeing how everything could be better. |
+| `reading` · read-only | Good enough has never felt finished to you, and at work or in class you hold every plan and process to the version it could be. You keep at it long after others have moved on, and you miss deadlines that a rougher version would have met. Managers find you tiring and colleagues find you useful, a double name you are proud of. |
+| `teaser` · read-only | In work and study you cannot leave a flaw alone, and you earn best where people want your notes. |
+| `domain_readings.Career` · read-only | Whatever your title or course, you work as an improver. Revision is the whole job in editing, design, strategy or reform. You aim your critique at systems more easily than at people, and the systems are the ones that thank you. |
+| `domain_readings.Mind` · read-only | You file the world under drafts, with every part of it improvable and none of it finished, your own opinions included. It wears you out and it is a gift. You start more revisions than you finish, and the ones you carry all the way through are the ones that make your name. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | You see every colleague and classmate as improvable. The ones who welcome your notes become allies for life, while the rest need your silence more than your insight. Learning to tell them apart through your working years is your whole social curriculum. |
-| `turn_catalyst` | You see improvements and keep them to yourself until they compost into frustration. Make one fix public this month, however small. |
-| `turn_friction` | If your red pen stays uncapped, you mark up every page and enjoy none of them. Read one thing this week purely for pleasure. |
-| `shadow_line` | You turn your inner editor on yourself, revising endlessly and never letting yourself reach a final draft. |
-| `health_line` | You carry the unfinished list in your body, so sleep waits until your problems are solved. On nights you write tomorrow’s fixes down, your mind clocks out sooner. |
+| `relations` · read-only | You see every colleague and classmate as improvable. The ones who welcome your notes become allies for life, while the rest need your silence more than your insight. Learning to tell them apart through your working years is your whole social curriculum. |
+| `turn_catalyst` · read-only | You see improvements and keep them to yourself until they compost into frustration. Make one fix public this month, however small. |
+| `turn_friction` · read-only | If your red pen stays uncapped, you mark up every page and enjoy none of them. Read one thing this week purely for pleasure. |
+| `shadow_line` · read-only | You turn your inner editor on yourself, revising endlessly and never letting yourself reach a final draft. |
+| `health_line` · read-only | You carry the unfinished list in your body, so sleep waits until your problems are solved. On nights you write tomorrow’s fixes down, your mind clocks out sooner. |
 | `domain_climb.Career.headline` | You are paid to make things better. |
 | `domain_climb.Career.recognition` | You are best in jobs where improving things is the work itself, editing or design or reform of some kind. A weak plan is plain to you before anyone asks, and you correct work that was never yours to correct. Your value at work grows with every process you improve, and you are known as the colleague who will not let poor work pass. |
 | `domain_climb.Career.lived` | In class, in teams and in your first jobs you have been the one who said out loud what could be better. You have clashed with bosses over it, and you are still the first person they call when a project goes wrong. |

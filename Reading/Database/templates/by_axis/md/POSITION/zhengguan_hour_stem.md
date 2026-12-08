@@ -17,26 +17,26 @@
 
 | Key | Words |
 |---|---|
-| `term` | The Magistrate at the Hour Gate |
-| `term_zh` | 正官在时干 |
-| `gate` | Hour Gate |
-| `slot_zh` | 时干 |
-| `slot_kind` | stem |
+| `term` · read-only | The Magistrate at the Hour Gate |
+| `term_zh` · read-only | 正官在时干 |
+| `gate` · read-only | Hour Gate |
+| `slot_zh` · read-only | 时干 |
+| `slot_kind` · read-only | stem |
 | `domains[0]` | Family |
 | `domains[1]` | Social |
 | `domains[2]` | Career |
-| `defline` | The Magistrate stands at your Hour Gate, in plain view. In later life your standing and your standards are what people see. |
-| `reading` | In your Late Chapter you are still asked for your judgement after a job has ended, and the requests grow with each year. You earn your place by doing things properly, taking on roles of trust and filling them with care. Friends and colleagues bring you their duties more than their company, and you rarely turn a duty down. |
-| `teaser` | You gain standing as you age and collect most of your honours late. You become the measure the younger people around you hold themselves to. |
-| `domain_readings.Family` | You are the one in the family whose opinion settles a question, and the others listen closely to how you say it. You praise before you correct, and they stop bracing when you walk in. You hold them to a high standard while letting them see you forgive your own mistakes. |
-| `domain_readings.Social` | You are the person your circles trust with the job nobody else will do properly. Your community keeps electing you to things, and you take each unpaid post as seriously as a paid one. Friends come to you for a fair view, which you give even when it costs you their good mood. |
-| `domain_readings.Career` | At work you move toward governing, drawn to the committee, the review and the rulebook more than the front line. You make decisions other people can follow, and you explain your reasons so that the people you train learn to judge for themselves. |
+| `defline` · read-only | The Magistrate stands at your Hour Gate, in plain view. In later life your standing and your standards are what people see. |
+| `reading` · read-only | In your Late Chapter you are still asked for your judgement after a job has ended, and the requests grow with each year. You earn your place by doing things properly, taking on roles of trust and filling them with care. Friends and colleagues bring you their duties more than their company, and you rarely turn a duty down. |
+| `teaser` · read-only | You gain standing as you age and collect most of your honours late. You become the measure the younger people around you hold themselves to. |
+| `domain_readings.Family` · read-only | You are the one in the family whose opinion settles a question, and the others listen closely to how you say it. You praise before you correct, and they stop bracing when you walk in. You hold them to a high standard while letting them see you forgive your own mistakes. |
+| `domain_readings.Social` · read-only | You are the person your circles trust with the job nobody else will do properly. Your community keeps electing you to things, and you take each unpaid post as seriously as a paid one. Friends come to you for a fair view, which you give even when it costs you their good mood. |
+| `domain_readings.Career` · read-only | At work you move toward governing, drawn to the committee, the review and the rulebook more than the front line. You make decisions other people can follow, and you explain your reasons so that the people you train learn to judge for themselves. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | You become the approval the people after you work for, a relative starting out or a newcomer you bring along. You give it sparingly, and they value it more with every year. |
-| `turn_catalyst` | You keep your good judgement to yourself and let chances to serve go by. Take on one small duty this month, the rota or the minutes, and do it properly. |
-| `turn_friction` | With standards this high, you check even the youngest in the family for correctness. Let one small mistake pass this week without a word. |
-| `shadow_line` | When you put being an example first, you forget to embrace the people who look up to you, and they revere you from arm’s length. |
-| `health_line` | You keep your appointments and your posture with the care you give a duty. Pleasures with no duty attached keep you well too, though you ration them. |
+| `relations` · read-only | You become the approval the people after you work for, a relative starting out or a newcomer you bring along. You give it sparingly, and they value it more with every year. |
+| `turn_catalyst` · read-only | You keep your good judgement to yourself and let chances to serve go by. Take on one small duty this month, the rota or the minutes, and do it properly. |
+| `turn_friction` · read-only | With standards this high, you check even the youngest in the family for correctness. Let one small mistake pass this week without a word. |
+| `shadow_line` · read-only | When you put being an example first, you forget to embrace the people who look up to you, and they revere you from arm’s length. |
+| `health_line` · read-only | You keep your appointments and your posture with the care you give a duty. Pleasures with no duty attached keep you well too, though you ration them. |
 | `domain_climb.Family.headline` | Your word holds your family together. |
 | `domain_climb.Family.recognition` | You take the formal roles in your family, as the one who gives the toast, keeps the dates and speaks for everyone when it counts. A role tells you where you stand, and you keep the family's promises even when others have forgotten making them. You hold yourself to your word more strictly than you hold anyone else. |
 | `domain_climb.Family.lived` | In your Late Chapter you have carried the family's public duties, answering for its name and seeing that its agreements are kept. You have watched the people after you learn to keep a promise the way you keep yours. |

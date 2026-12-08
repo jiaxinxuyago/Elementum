@@ -46,4 +46,3 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_almanac.
 | `yuede` | written |   | `STAR yuede · day` | You hit a setback today that carries something useful inside it. The gain in it comes out only through your own work. |
 | `wenchang` | not written for (see to_write in the record) |   |   |   |
 | `hongluan` | not written for (see to_write in the record) |   |   |   |
-<!-- view seal c830c5cf411c 3988e3b08814e3b05da0e3b02cb2e3b08c8341991f800cb9593487d0af83ddb20ad3574d3a60aaf58d4d4c78a4483c7fd64b6e88e3b0ecafe3b007d7e3b0a4bb66f8e3b0895ae3b0d360e3b0735c12af48f1e9dd4195c8ad9902b4504c3c5224e3b0 -->

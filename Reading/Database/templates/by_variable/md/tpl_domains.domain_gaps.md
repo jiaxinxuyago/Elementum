@@ -56,4 +56,3 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_domains.
 | `Growth_month` | written |   | `domain_gaps.Growth.month` | Since sixteen you have grown through work and study and through friends and family, picking up what each one had to teach. |
 | `Growth_day` | written |   | `domain_gaps.Growth.day` | From your mid-thirties you grow through the life you already have, its work and its people, changing at the pace that life sets. |
 | `Growth_hour` | written |   | `domain_gaps.Growth.hour` | In your Late Chapter, you grow by settling into who you are and by teaching what you know to the people after you. |
-<!-- view seal b60ce1812b81 e2b8e3b08814e3b05da0e3b02cb2e3b08c834199f11eae67593422b5397e0ad3574d524356e38d4d4c78c73c3c7f62bce3b0ecafe3b007d7e3b0e92de3b09519e3b08ab7e3b0735c12af8020e1a76a4cd4a151e94b5ddfd3dd7b75562e2dfdc05d6ba586addd90094a358b469c0541479cefe7fae3b0 -->

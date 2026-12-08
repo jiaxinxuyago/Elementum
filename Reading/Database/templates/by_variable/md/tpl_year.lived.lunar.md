@@ -37,4 +37,3 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_year.jso
 |---|---|---|---|---|
 | `after` | written |   | `lived.lunar.after` | {name} began at the start of spring, {start}. Lunar New Year followed on {lny}. |
 | `before` | written |   | `lived.lunar.before` | {name} began at the start of spring, {start}. Lunar New Year came first, on {lny}. |
-<!-- view seal 041554c07862 8b61e3b08814e3b05da0e3b02cb2e3b08c834199d325ab72ad5550deb50f0ad3574dbecd7e008d4d4c78de2b3c7f8416e3b0ecafe3b007d7e3b0fab2e3b0f8efe3b092d7e3b0735c12af07564c39e3b0 -->

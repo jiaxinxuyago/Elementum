@@ -17,31 +17,31 @@
 | Key | Words |
 |---|---|
 | `persona_name` | The Steward |
-| `domains[0]` | Wealth |
-| `domains[1]` | Savings |
-| `domains[2]` | Steady love |
-| `definition_line` | Methodical, directed acquisition, the value built and kept |
-| `keyword` | Caution |
-| `charge` | gentle |
-| `pole_catalyst` | Security |
-| `pole_friction` | Hoarding |
+| `domains[0]` · read-only | Wealth |
+| `domains[1]` · read-only | Savings |
+| `domains[2]` · read-only | Steady love |
+| `definition_line` · read-only | Methodical, directed acquisition, the value built and kept |
+| `keyword` · read-only | Caution |
+| `charge` · read-only | gentle |
+| `pole_catalyst` · read-only | Security |
+| `pole_friction` · read-only | Hoarding |
 | `adj_catalyst[0]` | Reliable |
 | `adj_catalyst[1]` | Compounding |
 | `adj_catalyst[2]` | Loyal |
 | `adj_friction[0]` | Clenched |
 | `adj_friction[1]` | Risk-averse |
 | `adj_friction[2]` | Unyielding |
-| `face_kw[0]` | Steady |
-| `face_kw[1]` | Accruing |
-| `face_kw[2]` | Enduring |
-| `face_teaser` | Worth, to you, is built slowly and kept. Security is something earned in steady, deliberate increments. You trust the slow ledger over the quick win, and it makes you dependable with what matters. The only real risk is holding a thing so tightly it stops growing. |
-| `family_brief` | your wealth & desire |
-| `family_clause` | everything you treat as worth having and keeping |
-| `family_element.appetite` | value, growth, and the things worth having |
-| `family_element.notAlone` | not money alone, but everything you treat as worth acquiring and tending |
-| `ruling_domains[0]` | Wealth |
-| `ruling_domains[1]` | Family |
-| `ruling_domains[2]` | Career |
+| `face_kw[0]` · read-only | Steady |
+| `face_kw[1]` · read-only | Accruing |
+| `face_kw[2]` · read-only | Enduring |
+| `face_teaser` · read-only | Worth, to you, is built slowly and kept. Security is something earned in steady, deliberate increments. You trust the slow ledger over the quick win, and it makes you dependable with what matters. The only real risk is holding a thing so tightly it stops growing. |
+| `family_brief` · read-only | your wealth & desire |
+| `family_clause` · read-only | everything you treat as worth having and keeping |
+| `family_element.appetite` · read-only | value, growth, and the things worth having |
+| `family_element.notAlone` · read-only | not money alone, but everything you treat as worth acquiring and tending |
+| `ruling_domains[0]` · read-only | Wealth |
+| `ruling_domains[1]` · read-only | Family |
+| `ruling_domains[2]` · read-only | Career |
 | `decade_lines.Wealth.helping.ahead` | You turn steady effort into something you own, a home or savings or a share in something lasting. Keeping more of what comes in, you watch it add up. |
 | `decade_lines.Wealth.helping.lived` | You earned carefully and saved steadily from regular work. Without gambles or shortcuts, you built something solid, trusting your own counting more than any tip. |
 | `decade_lines.Wealth.heavy.lived` | You felt every expense as a weight and counted money long after there was enough. On the security your careful habits built, you came through, though your pleasure shrank as your savings grew. |

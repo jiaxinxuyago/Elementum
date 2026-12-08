@@ -19,14 +19,14 @@
 |---|---|
 | `name_zh` | 食伤生财 |
 | `name_en` | The maker’s economy |
-| `trigger_gods[0][0]` | 食神 |
-| `trigger_gods[0][1]` | 伤官 |
-| `trigger_gods[1][0]` | 正财 |
-| `trigger_gods[1][1]` | 偏财 |
-| `target_domains[0]` | Wealth |
-| `target_domains[1]` | Career |
-| `line` | The things you create become income with rare ease, because making feeds earning directly in your chart. Build one channel where creating flows straight to earning, and keep it yours. |
-| `reading` | What you make turns into money with unusual ease. The work that feels like play earns you more than the work that feels like duty, and this improves with age. Keep one channel where creating flows straight to earning, and protect your appetite to make things. Your income depends on it. |
+| `trigger_gods[0][0]` · read-only | 食神 |
+| `trigger_gods[0][1]` · read-only | 伤官 |
+| `trigger_gods[1][0]` · read-only | 正财 |
+| `trigger_gods[1][1]` · read-only | 偏财 |
+| `target_domains[0]` · read-only | Wealth |
+| `target_domains[1]` · read-only | Career |
+| `line` · read-only | The things you create become income with rare ease, because making feeds earning directly in your chart. Build one channel where creating flows straight to earning, and keep it yours. |
+| `reading` · read-only | What you make turns into money with unusual ease. The work that feels like play earns you more than the work that feels like duty, and this improves with age. Keep one channel where creating flows straight to earning, and protect your appetite to make things. Your income depends on it. |
 | `fused_line` | You also put a fair price on your craft without fuss, rarely making something you enjoy for nothing. |
 | `domain_lines.Wealth` | What you make turns into money more easily for you than for most, and the work that feels like play is the work that pays you best. |
 | `domain_lines.Career` | You also rise by making more rather than by climbing, as each piece of work you finish brings the next one to your door. |

@@ -17,16 +17,16 @@
 
 | Key | Words |
 |---|---|
-| `pattern` | {connector} {pole} · {verb} |
-| `clauses.connectors.core_overfueled` | curdling into |
-| `clauses.connectors.core_underfueled` | reaching for |
-| `clauses.connectors.core_balanced` | holding |
-| `clauses.connectors.friction` | curdling into |
-| `clauses.connectors.catalyst` | rising toward |
-| `clauses.verbs.core_overfueled` | channel it |
-| `clauses.verbs.core_underfueled` | refill it |
-| `clauses.verbs.core_balanced` | trust it |
-| `clauses.verbs.friction` | loosen it |
-| `clauses.verbs.catalyst_missing` | borrow it |
-| `clauses.verbs.catalyst_lead` | feed it |
-| `clauses.verbs.catalyst_other` | keep it close |
+| `pattern` · read-only | {connector} {pole} · {verb} |
+| `clauses.connectors.core_overfueled` · read-only | curdling into |
+| `clauses.connectors.core_underfueled` · read-only | reaching for |
+| `clauses.connectors.core_balanced` · read-only | holding |
+| `clauses.connectors.friction` · read-only | curdling into |
+| `clauses.connectors.catalyst` · read-only | rising toward |
+| `clauses.verbs.core_overfueled` · read-only | channel it |
+| `clauses.verbs.core_underfueled` · read-only | refill it |
+| `clauses.verbs.core_balanced` · read-only | trust it |
+| `clauses.verbs.friction` · read-only | loosen it |
+| `clauses.verbs.catalyst_missing` · read-only | borrow it |
+| `clauses.verbs.catalyst_lead` · read-only | feed it |
+| `clauses.verbs.catalyst_other` · read-only | keep it close |

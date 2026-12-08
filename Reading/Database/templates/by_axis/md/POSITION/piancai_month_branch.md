@@ -17,24 +17,24 @@
 
 | Key | Words |
 |---|---|
-| `term` | The Horizon inside the Month Gate |
-| `term_zh` | 偏财在月支 |
-| `gate` | Month Gate |
-| `slot_zh` | 月支 |
-| `slot_kind` | branch |
+| `term` · read-only | The Horizon inside the Month Gate |
+| `term_zh` · read-only | 偏财在月支 |
+| `gate` · read-only | Month Gate |
+| `slot_zh` · read-only | 月支 |
+| `slot_kind` · read-only | branch |
 | `domains[0]` | Career |
 | `domains[1]` | Wealth |
-| `defline` | The Horizon lives inside your Month Gate. Under your working years runs a quiet sense of where value is about to move. |
-| `reading` | You read where prices, people and fashions are heading before most of the people around you, and you build your work on that read. You trust it more than any plan, which is why you earn in waves, with strong seasons followed by flat ones. From your late teens to your mid-thirties you are still finding out which of your hunches pay. |
-| `teaser` | You work on a trader’s instinct, sensing where value is heading before it moves, and you back that sense out in the field. |
-| `domain_readings.Career` | Whether you are studying or working, you look for the part of the task where timing pays. Markets, sourcing and scouting suit you outright. In any other field you become the one who sees around corners, and that is the job under your job. |
-| `domain_readings.Wealth` | Through your working years your real skill with money is staying calm in the middle of a hot streak. When you skim part of every peak into something slow and patient, your good seasons build on each other instead of just repeating. |
+| `defline` · read-only | The Horizon lives inside your Month Gate. Under your working years runs a quiet sense of where value is about to move. |
+| `reading` · read-only | You read where prices, people and fashions are heading before most of the people around you, and you build your work on that read. You trust it more than any plan, which is why you earn in waves, with strong seasons followed by flat ones. From your late teens to your mid-thirties you are still finding out which of your hunches pay. |
+| `teaser` · read-only | You work on a trader’s instinct, sensing where value is heading before it moves, and you back that sense out in the field. |
+| `domain_readings.Career` · read-only | Whether you are studying or working, you look for the part of the task where timing pays. Markets, sourcing and scouting suit you outright. In any other field you become the one who sees around corners, and that is the job under your job. |
+| `domain_readings.Wealth` · read-only | Through your working years your real skill with money is staying calm in the middle of a hot streak. When you skim part of every peak into something slow and patient, your good seasons build on each other instead of just repeating. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | You pair up with colleagues of the opposite temper, people patient enough to hold what you catch. You pick them with the care you give to a good opening. You hunt and they keep, and that pairing is your whole formula for lasting wealth. |
-| `turn_catalyst` | A steady salary lets your instincts idle, and you stop reading which way your market moves. Paper-trade something this season, because your eye stays sharp only in use. |
-| `turn_friction` | When you treat every season as hunting season, you count rest as a loss. Sit out one obvious opening on purpose, and notice that you came through fine. |
-| `shadow_line` | You gamble your own harvest once your nose for the next deal runs too hot, staking each win again until it is gone. |
-| `health_line` | Your energy runs in bright sprints and flat spells. You find the fallow weeks harder than the busy ones and rest through them poorly. |
+| `relations` · read-only | You pair up with colleagues of the opposite temper, people patient enough to hold what you catch. You pick them with the care you give to a good opening. You hunt and they keep, and that pairing is your whole formula for lasting wealth. |
+| `turn_catalyst` · read-only | A steady salary lets your instincts idle, and you stop reading which way your market moves. Paper-trade something this season, because your eye stays sharp only in use. |
+| `turn_friction` · read-only | When you treat every season as hunting season, you count rest as a loss. Sit out one obvious opening on purpose, and notice that you came through fine. |
+| `shadow_line` · read-only | You gamble your own harvest once your nose for the next deal runs too hot, staking each win again until it is gone. |
+| `health_line` · read-only | Your energy runs in bright sprints and flat spells. You find the fallow weeks harder than the busy ones and rest through them poorly. |
 | `domain_climb.Career.headline` | You build a career by spotting openings first. |
 | `domain_climb.Career.recognition` | You are drawn to work where timing matters, buying and selling or finding things before others notice them. You read change early, and a job where nothing moves bores you into leaving sooner than you planned. In any role you end up as the person who sees what is coming next. |
 | `domain_climb.Career.lived` | Since your late teens your best jobs have been the ones where you could spot a trend early, in trading or sales or finding the right people. With every move you have widened your range of contacts, until a chance reaches you before anyone announces it. |

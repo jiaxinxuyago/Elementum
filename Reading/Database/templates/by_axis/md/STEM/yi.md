@@ -23,99 +23,99 @@
 | `stem_keywords[0]` | Adaptable |
 | `stem_keywords[1]` | Persistent |
 | `stem_keywords[2]` | Resourceful |
-| `pinyin_display` | YǏ · YIN WOOD |
+| `pinyin_display` · read-only | YǏ · YIN WOOD |
 | `dm_claims[0]` | You bend where others break, and arrive intact. |
 | `dm_claims[1]` | You find the one opening in a wall and grow through it. |
 | `dm_mechanism` | Yin Wood that wins by yielding, resilience dressed as softness. |
 | `gifts[0].phrase` | Starts over easily |
-| `gifts[0].dim` | setbacks |
-| `gifts[0].door` | body |
-| `gifts[0].face` | echo |
-| `gifts[0].echo_of` | 木_木.function.definition_catalyst |
+| `gifts[0].dim` · read-only | setbacks |
+| `gifts[0].door` · read-only | body |
+| `gifts[0].face` · read-only | echo |
+| `gifts[0].echo_of` · read-only | 木_木.function.definition_catalyst |
 | `gifts[0].desc` | Cut back to nothing in March, and by June there is a green line up the wall again. The will to start is your reserve, and it refills. |
 | `gifts[1].phrase` | Thrives on little |
-| `gifts[1].dim` | conditions |
-| `gifts[1].door` | body |
-| `gifts[1].face` | wide |
-| `gifts[1].echo_of` | 木_木.function.definition_catalyst |
+| `gifts[1].dim` · read-only | conditions |
+| `gifts[1].door` · read-only | body |
+| `gifts[1].face` · read-only | wide |
+| `gifts[1].echo_of` · read-only | 木_木.function.definition_catalyst |
 | `gifts[1].desc` | Give you a wall, any wall, and by summer there is green on it. Plenty of growing force, and it never waits for ideal conditions. |
 | `gifts[2].phrase` | Remembers the route |
-| `gifts[2].dim` | second attempts |
-| `gifts[2].door` | mind |
-| `gifts[2].face` | echo |
-| `gifts[2].echo_of` | 木_水.function.definition_catalyst |
+| `gifts[2].dim` · read-only | second attempts |
+| `gifts[2].door` · read-only | mind |
+| `gifts[2].face` · read-only | echo |
+| `gifts[2].echo_of` · read-only | 木_水.function.definition_catalyst |
 | `gifts[2].desc` | Every wall you have climbed is a map you keep. It goes in quietly, over rest and long conversations, and the second time is never the long way. |
 | `gifts[3].phrase` | Nobody's fool |
-| `gifts[3].dim` | reading people |
-| `gifts[3].door` | mind |
-| `gifts[3].face` | wide |
-| `gifts[3].echo_of` | 木_水.carry.wide |
+| `gifts[3].dim` · read-only | reading people |
+| `gifts[3].door` · read-only | mind |
+| `gifts[3].face` · read-only | wide |
+| `gifts[3].echo_of` · read-only | 木_水.carry.wide |
 | `gifts[3].desc` | Years of quiet taking-in, and now you clock the difference between what is said and what is meant almost instantly. People stopped managing you long ago. |
 | `gifts[4].phrase` | Wins people over |
-| `gifts[4].dim` | trust |
-| `gifts[4].door` | expression |
-| `gifts[4].face` | echo |
-| `gifts[4].echo_of` | 木_火.function.definition_catalyst |
+| `gifts[4].dim` · read-only | trust |
+| `gifts[4].door` · read-only | expression |
+| `gifts[4].face` · read-only | echo |
+| `gifts[4].echo_of` · read-only | 木_火.function.definition_catalyst |
 | `gifts[4].desc` | Not loudly, and not fast. But put your name on the work and give it a season, and the skeptics are asking your opinion first. |
 | `gifts[5].phrase` | Settles in |
-| `gifts[5].dim` | holding on |
-| `gifts[5].door` | action |
-| `gifts[5].face` | echo |
-| `gifts[5].echo_of` | 木_土.function.definition_catalyst |
+| `gifts[5].dim` · read-only | holding on |
+| `gifts[5].door` · read-only | action |
+| `gifts[5].face` · read-only | echo |
+| `gifts[5].echo_of` · read-only | 木_土.function.definition_catalyst |
 | `gifts[5].desc` | Where you arrive, you stay. The job, the flat, the friendship you climbed toward becomes something held, and it holds you back. |
 | `gifts[6].phrase` | Thrives on feedback |
-| `gifts[6].dim` | under review |
-| `gifts[6].door` | order |
-| `gifts[6].face` | echo |
-| `gifts[6].echo_of` | 木_金.function.definition_catalyst |
+| `gifts[6].dim` · read-only | under review |
+| `gifts[6].door` · read-only | order |
+| `gifts[6].face` · read-only | echo |
+| `gifts[6].echo_of` · read-only | 木_金.function.definition_catalyst |
 | `gifts[6].desc` | Cut back by the right hands, you come back stronger. An editor, a coach, a rule you chose, and the vine climbs straighter. |
 | `shadows[0].phrase` | Tangled in others |
-| `shadows[0].dim` | pulling free |
-| `shadows[0].door` | body |
-| `shadows[0].face` | echo |
-| `shadows[0].echo_of` | 木_木.function.definition_friction |
+| `shadows[0].dim` · read-only | pulling free |
+| `shadows[0].door` · read-only | body |
+| `shadows[0].face` · read-only | echo |
+| `shadows[0].echo_of` · read-only | 木_木.function.definition_friction |
 | `shadows[0].desc` | More growing force than your life has outlets for, so it wraps around people. Pulling free now would take them down too. |
 | `shadows[1].phrase` | Grows over others |
-| `shadows[1].dim` | the shared wall |
-| `shadows[1].door` | body |
-| `shadows[1].face` | excess |
-| `shadows[1].echo_of` | 木_木.carry.excess |
+| `shadows[1].dim` · read-only | the shared wall |
+| `shadows[1].door` · read-only | body |
+| `shadows[1].face` · read-only | excess |
+| `shadows[1].echo_of` · read-only | 木_木.carry.excess |
 | `shadows[1].desc` | Given a shared wall, you take the sunny side without noticing. Growth so dense no other light gets in, and later you wonder why the other vine went quiet. |
 | `shadows[2].phrase` | Loses the thread |
-| `shadows[2].dim` | direction |
-| `shadows[2].door` | mind |
-| `shadows[2].face` | echo |
-| `shadows[2].echo_of` | 木_水.function.definition_friction |
+| `shadows[2].dim` · read-only | direction |
+| `shadows[2].door` · read-only | mind |
+| `shadows[2].face` · read-only | echo |
+| `shadows[2].echo_of` · read-only | 木_水.function.definition_friction |
 | `shadows[2].desc` | One more opinion, one more book, and the winding forgets where it was going. Reflection has turned into stalling. |
 | `shadows[3].phrase` | Drifts with advice |
-| `shadows[3].dim` | face value |
-| `shadows[3].door` | mind |
-| `shadows[3].face` | excess |
-| `shadows[3].echo_of` | 木_水.carry.excess |
+| `shadows[3].dim` · read-only | face value |
+| `shadows[3].door` · read-only | mind |
+| `shadows[3].face` · read-only | excess |
+| `shadows[3].echo_of` · read-only | 木_水.carry.excess |
 | `shadows[3].desc` | So much taken in that the roots lift off the ground. Every opinion moves you a little, and lately the destination moves too. |
 | `shadows[4].phrase` | Announces too early |
-| `shadows[4].dim` | the bare wall |
-| `shadows[4].door` | expression |
-| `shadows[4].face` | echo |
-| `shadows[4].echo_of` | 木_火.function.definition_friction |
+| `shadows[4].dim` · read-only | the bare wall |
+| `shadows[4].door` · read-only | expression |
+| `shadows[4].face` · read-only | echo |
+| `shadows[4].echo_of` · read-only | 木_火.function.definition_friction |
 | `shadows[4].desc` | You tell people where you will be by summer while the wall is still bare. The saying comes easily. Then the summer has to keep the promise. |
 | `shadows[5].phrase` | Can't say no |
-| `shadows[5].dim` | saying yes |
-| `shadows[5].door` | action |
-| `shadows[5].face` | echo |
-| `shadows[5].echo_of` | 木_土.function.definition_friction |
+| `shadows[5].dim` · read-only | saying yes |
+| `shadows[5].door` · read-only | action |
+| `shadows[5].face` · read-only | echo |
+| `shadows[5].echo_of` · read-only | 木_土.function.definition_friction |
 | `shadows[5].desc` | A gap is a gap. You grow into all of them, hold all of them, and the garden has no space left for anything else. |
 | `shadows[6].phrase` | Blames itself first |
-| `shadows[6].dim` | being judged |
-| `shadows[6].door` | order |
-| `shadows[6].face` | echo |
-| `shadows[6].echo_of` | 木_金.function.definition_friction |
+| `shadows[6].dim` · read-only | being judged |
+| `shadows[6].door` · read-only | order |
+| `shadows[6].face` · read-only | echo |
+| `shadows[6].echo_of` · read-only | 木_金.function.definition_friction |
 | `shadows[6].desc` | You keep adapting long after the honest move was to stop, and when the shape stops being yours, the first name on the blame list is your own. |
-| `door_note.body` | Wood |
-| `door_note.mind` | Water |
-| `door_note.expression` | Fire |
-| `door_note.action` | Earth |
-| `door_note.order` | Metal |
+| `door_note.body` · read-only | Wood |
+| `door_note.mind` · read-only | Water |
+| `door_note.expression` · read-only | Fire |
+| `door_note.action` · read-only | Earth |
+| `door_note.order` · read-only | Metal |
 | `yourNature_desc` | You get where you were going, one way or another, and you make it look easy enough that people miss how hard it was. Your route changes all the time and your goal stays put. People read your flexibility as softness, and you stopped correcting them a long time ago because it helps you. |
 | `dm_overview` | The Vine is Yin Wood, the green that came second and learned from it. It is the grass and the climbing plant, life that cannot force a door and so finds every window. Late spring is its season, when growth stops charging and starts weaving. On an old stone wall it looks delicate all day, and by year's end the stones have quietly moved. |
 | `who` · read-only | (no words yet) |

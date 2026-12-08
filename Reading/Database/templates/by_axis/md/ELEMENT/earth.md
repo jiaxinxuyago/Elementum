@@ -16,5 +16,5 @@
 
 | Key | Words |
 |---|---|
-| `energy_tile_hook` | The ground that feeds your edge. |
-| `energy_tile_tag` | Stability · the centre |
+| `energy_tile_hook` · read-only | The ground that feeds your edge. |
+| `energy_tile_tag` · read-only | Stability · the centre |

@@ -17,24 +17,24 @@
 
 | Key | Words |
 |---|---|
-| `term` | The Magistrate at the Month Gate |
-| `term_zh` | 正官在月干 |
-| `gate` | Month Gate |
-| `slot_zh` | 月干 |
-| `slot_kind` | stem |
+| `term` · read-only | The Magistrate at the Month Gate |
+| `term_zh` · read-only | 正官在月干 |
+| `gate` · read-only | Month Gate |
+| `slot_zh` · read-only | 月干 |
+| `slot_kind` · read-only | stem |
 | `domains[0]` | Career |
 | `domains[1]` | Social |
-| `defline` | The Magistrate stands at your Month Gate, in plain view. At work people see someone reliable and ready for promotion. |
-| `reading` | You do what you said you would, on time, and people answer that by giving you more responsibility. Keeping your word is how you know you are a good person, which is why you treat a promise to a friend as seriously as one to a boss. The cost is that a small slip bothers you far longer than it bothers anyone else. |
-| `teaser` | You climb by rank and record at work and in your studies, keeping that record clean. Your reputation is worth more than your salary. |
-| `domain_readings.Career` | At work you are the person a manager thinks of first when a post opens, because your work arrives finished and correct. You earn titles in steady order and keep them, since you treat each one as a duty rather than a prize. |
-| `domain_readings.Social` | Your circle makes you the responsible one, the emergency contact for whole departments and the friend who books the table. That is how they show you respect. You accept the role, and you save your silliest side for the two or three people who knew you before it. |
+| `defline` · read-only | The Magistrate stands at your Month Gate, in plain view. At work people see someone reliable and ready for promotion. |
+| `reading` · read-only | You do what you said you would, on time, and people answer that by giving you more responsibility. Keeping your word is how you know you are a good person, which is why you treat a promise to a friend as seriously as one to a boss. The cost is that a small slip bothers you far longer than it bothers anyone else. |
+| `teaser` · read-only | You climb by rank and record at work and in your studies, keeping that record clean. Your reputation is worth more than your salary. |
+| `domain_readings.Career` · read-only | At work you are the person a manager thinks of first when a post opens, because your work arrives finished and correct. You earn titles in steady order and keep them, since you treat each one as a duty rather than a prize. |
+| `domain_readings.Social` · read-only | Your circle makes you the responsible one, the emergency contact for whole departments and the friend who books the table. That is how they show you respect. You accept the role, and you save your silliest side for the two or three people who knew you before it. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | Bosses trust you early, mentors write your letters and seniors say your name in the right meetings. You feel you owe them, and you pay it back by doing the same for someone coming up behind you. For you the ladder stays standing only while you hold it for whoever climbs next. |
-| `turn_catalyst` | You keep a correct record and never put it forward. Apply for a higher post this quarter, because your name carries more weight than you think. |
-| `turn_friction` | When your rank follows you home, you wear it at the dinner table as if you were still at the office. Take the title off with your shoes. |
-| `shadow_line` | You lean so hard on your job title that it stands in for who you are, and the person behind it goes untended. |
-| `health_line` | You carry on with your duties and file your body’s tiredness under later. A full day off each season clears that file faster than you expect. |
+| `relations` · read-only | Bosses trust you early, mentors write your letters and seniors say your name in the right meetings. You feel you owe them, and you pay it back by doing the same for someone coming up behind you. For you the ladder stays standing only while you hold it for whoever climbs next. |
+| `turn_catalyst` · read-only | You keep a correct record and never put it forward. Apply for a higher post this quarter, because your name carries more weight than you think. |
+| `turn_friction` · read-only | When your rank follows you home, you wear it at the dinner table as if you were still at the office. Take the title off with your shoes. |
+| `shadow_line` · read-only | You lean so hard on your job title that it stands in for who you are, and the person behind it goes untended. |
+| `health_line` · read-only | You carry on with your duties and file your body’s tiredness under later. A full day off each season clears that file faster than you expect. |
 | `domain_climb.Career.headline` | Your record earns you rank. |
 | `domain_climb.Career.recognition` | You climb at work through trust and the job done the proper way, whoever is watching. Order matters to you, and you hold to the rules others bend while senior people notice. You rise steadily and step back from any risk that could put a mark against your name. |
 | `domain_climb.Career.lived` | Since your late teens your record has spoken for you, each task carried out to the letter in class and in your first jobs. You have been given the next responsibility on schedule and have rarely had to ask for it. |

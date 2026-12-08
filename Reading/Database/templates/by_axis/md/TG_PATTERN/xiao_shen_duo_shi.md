@@ -19,13 +19,13 @@
 |---|---|
 | `name_zh` | 枭神夺食 |
 | `name_en` | The Alchemist starves the Artisan |
-| `trigger_gods[0][0]` | 偏印 |
-| `trigger_gods[1][0]` | 食神 |
-| `target_domains[0]` | Mind |
-| `target_domains[1]` | Career |
-| `target_domains[2]` | Health |
-| `line` | Your chart pairs heavy thinking with easy making, and they compete. Too much theory starves your ease. When your output stalls, finish one thing with your hands and make fewer perfect plans. |
-| `reading` | Your analysis gets in the way of your output. You polish projects in private until the moment has passed, and your drawer of nearly finished things grows. Fix this with structure. Take deadlines you did not set, work with collaborators who ship, and keep one craft you do with your hands. In seasons of heavy thinking, watch your sleep and appetite first. |
+| `trigger_gods[0][0]` · read-only | 偏印 |
+| `trigger_gods[1][0]` · read-only | 食神 |
+| `target_domains[0]` · read-only | Mind |
+| `target_domains[1]` · read-only | Career |
+| `target_domains[2]` · read-only | Health |
+| `line` · read-only | Your chart pairs heavy thinking with easy making, and they compete. Too much theory starves your ease. When your output stalls, finish one thing with your hands and make fewer perfect plans. |
+| `reading` · read-only | Your analysis gets in the way of your output. You polish projects in private until the moment has passed, and your drawer of nearly finished things grows. Fix this with structure. Take deadlines you did not set, work with collaborators who ship, and keep one craft you do with your hands. In seasons of heavy thinking, watch your sleep and appetite first. |
 | `fused_line` | Your thinking and your making pull against each other, and the thinking wins most of their arguments. |
 | `domain_lines.Mind` | You also think so long about a thing that you miss the moment to make it, keeping a drawer of nearly finished work. |
 | `domain_lines.Career` | You also polish your work in private until the moment to show it has passed, and you lose more chances by not finishing than by failing. |

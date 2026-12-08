@@ -17,4 +17,4 @@
 
 | Key | Words |
 |---|---|
-| `pattern` | Your Core Energy is {El} |
+| `pattern` · read-only | Your Core Energy is {El} |

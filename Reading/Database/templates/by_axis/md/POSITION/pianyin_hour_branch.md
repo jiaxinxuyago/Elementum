@@ -17,26 +17,26 @@
 
 | Key | Words |
 |---|---|
-| `term` | The Alchemist inside the Hour Gate |
-| `term_zh` | 偏印在时支 |
-| `gate` | Hour Gate |
-| `slot_zh` | 时支 |
-| `slot_kind` | branch |
+| `term` · read-only | The Alchemist inside the Hour Gate |
+| `term_zh` · read-only | 偏印在时支 |
+| `gate` · read-only | Hour Gate |
+| `slot_zh` · read-only | 时支 |
+| `slot_kind` · read-only | branch |
 | `domains[0]` | Family |
 | `domains[1]` | Mind |
 | `domains[2]` | Growth |
-| `defline` | The Alchemist lives inside your Hour Gate. Your later years turn inward, toward study and a quiet you choose. |
-| `reading` | In your Late Chapter you gather your days around a few deep interests and let the rest fall away. You trust what you have worked out alone, following your own questions further each year instead of chasing the views of others. The people after you get your thinking slowly, in long talks more than lessons. You are hardest to reach on the very days someone needs you, and you know it. |
-| `teaser` | You spend your later years in an inner library of study, intuition and chosen quiet. Age suits you, because depth is the one thing you own that only grows. |
-| `domain_readings.Family` | You keep a home where a shut door is respected, and your ties there stay calm and lasting. You come out of your study for meals and conversation, and the people around you know you by those returns. |
-| `domain_readings.Mind` | Your mind works best on one hard question at a time, turned over in private for months. You keep one habit that takes your thinking outward, such as writing letters, and it keeps your ideas from going stale. |
-| `domain_readings.Growth` | You grow by boiling down what you have learned until only what mattered is left. You refine more than you collect, and you share what comes out clear with the people who ask for it. |
+| `defline` · read-only | The Alchemist lives inside your Hour Gate. Your later years turn inward, toward study and a quiet you choose. |
+| `reading` · read-only | In your Late Chapter you gather your days around a few deep interests and let the rest fall away. You trust what you have worked out alone, following your own questions further each year instead of chasing the views of others. The people after you get your thinking slowly, in long talks more than lessons. You are hardest to reach on the very days someone needs you, and you know it. |
+| `teaser` · read-only | You spend your later years in an inner library of study, intuition and chosen quiet. Age suits you, because depth is the one thing you own that only grows. |
+| `domain_readings.Family` · read-only | You keep a home where a shut door is respected, and your ties there stay calm and lasting. You come out of your study for meals and conversation, and the people around you know you by those returns. |
+| `domain_readings.Mind` · read-only | Your mind works best on one hard question at a time, turned over in private for months. You keep one habit that takes your thinking outward, such as writing letters, and it keeps your ideas from going stale. |
+| `domain_readings.Growth` · read-only | You grow by boiling down what you have learned until only what mattered is left. You refine more than you collect, and you share what comes out clear with the people who ask for it. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | You let one or two people into your private study, the ones who understand your silences and could be trusted with your notebooks. You need no more than that. What you know reaches others only through that kind of close apprenticeship. |
-| `turn_catalyst` | You fill your days with errands when your depth runs low, and you stop thinking anything through. Give one question a whole quiet morning this week. |
-| `turn_friction` | When this side of you takes over, you hoard what you know and keep your notebooks shut. Leave one out this month where others can read it. |
-| `shadow_line` | You go so deep into your own quiet that you become a well with no bucket, and in time people stop coming to draw from it. |
-| `health_line` | Your energy follows your stillness. You spend long still hours and take a daily walk, and a crowded calendar wears you thin. |
+| `relations` · read-only | You let one or two people into your private study, the ones who understand your silences and could be trusted with your notebooks. You need no more than that. What you know reaches others only through that kind of close apprenticeship. |
+| `turn_catalyst` · read-only | You fill your days with errands when your depth runs low, and you stop thinking anything through. Give one question a whole quiet morning this week. |
+| `turn_friction` · read-only | When this side of you takes over, you hoard what you know and keep your notebooks shut. Leave one out this month where others can read it. |
+| `shadow_line` · read-only | You go so deep into your own quiet that you become a well with no bucket, and in time people stop coming to draw from it. |
+| `health_line` · read-only | Your energy follows your stillness. You spend long still hours and take a daily walk, and a crowded calendar wears you thin. |
 | `domain_climb.Family.headline` | Your family narrows to a few who understand your silences. |
 | `domain_climb.Family.recognition` | You keep family life quiet and close, with a small number of people who know when to leave you be. Your private life comes before a full house, and you see your relatives less than they would like and love them no less. You sense trouble in one of them long before anyone mentions it, by an intuition they find odd. |
 | `domain_climb.Family.lived` | In your Late Chapter you have given more of your afternoons to an unusual subject of your own, and welcomed only the quietest visits. You have built a home life with more silence in it than most, and the few who share it understand you best. |

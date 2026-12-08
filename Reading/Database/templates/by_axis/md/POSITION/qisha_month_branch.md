@@ -17,24 +17,24 @@
 
 | Key | Words |
 |---|---|
-| `term` | The General inside the Month Gate |
-| `term_zh` | 七杀在月支 |
-| `gate` | Month Gate |
-| `slot_zh` | 月支 |
-| `slot_kind` | branch |
+| `term` · read-only | The General inside the Month Gate |
+| `term_zh` · read-only | 七杀在月支 |
+| `gate` · read-only | Month Gate |
+| `slot_zh` · read-only | 月支 |
+| `slot_kind` · read-only | branch |
 | `domains[0]` | Career |
 | `domains[1]` | Health |
-| `defline` | The General holds your strongest seat, inside your Month Gate. Your working years run on pressure you choose for yourself. |
-| `reading` | From your late teens to your mid-thirties you measure your progress by the weight you carry, and comfort makes you uneasy. Hard stretches build your ability faster than ease could, and teachers and colleagues respect you more with every one you finish. You rarely rest before a job is done, and your sleep and your energy are what that pace costs you. |
-| `teaser` | You pick hard arenas on purpose, because easy work bores you. Through your working years you turn the campaigns others refused into real power. |
-| `domain_readings.Career` | You are wired like a fine machine, built to perform and costly to run. You do your sharpest work on tight deadlines and hard briefs, taking the assignment others have turned down. Colleagues learn to send you the impossible job, and you finish it and win the standing to choose the next one. |
-| `domain_readings.Health` | You spend your body like a salary, drawing on adrenaline daily and putting off the bills. The rest you skip in your working years catches up with you in the weeks after each hard push. You wind down badly, and you are learning to treat it as a professional skill. |
+| `defline` · read-only | The General holds your strongest seat, inside your Month Gate. Your working years run on pressure you choose for yourself. |
+| `reading` · read-only | From your late teens to your mid-thirties you measure your progress by the weight you carry, and comfort makes you uneasy. Hard stretches build your ability faster than ease could, and teachers and colleagues respect you more with every one you finish. You rarely rest before a job is done, and your sleep and your energy are what that pace costs you. |
+| `teaser` · read-only | You pick hard arenas on purpose, because easy work bores you. Through your working years you turn the campaigns others refused into real power. |
+| `domain_readings.Career` · read-only | You are wired like a fine machine, built to perform and costly to run. You do your sharpest work on tight deadlines and hard briefs, taking the assignment others have turned down. Colleagues learn to send you the impossible job, and you finish it and win the standing to choose the next one. |
+| `domain_readings.Health` · read-only | You spend your body like a salary, drawing on adrenaline daily and putting off the bills. The rest you skip in your working years catches up with you in the weeks after each hard push. You wind down badly, and you are learning to treat it as a professional skill. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | At work and in study you make a few deep friendships with the people who hold the line beside you when the pressure is at its worst. With them you speak a shorthand that people in calmer jobs miss. |
-| `turn_catalyst` | You fill your calendar with ease and leave your appetite for pressure unused. Take on one fight worth having this year, because boredom is what truly burns you out. |
-| `turn_friction` | When pressure runs your working life, you give yourself no off-season and turn every quarter into a campaign. Call a month of truce and hold to it. |
-| `shadow_line` | You make difficulty your drug, and you walk away from peace to get back the weight you know. |
-| `health_line` | You hold each deadline in your shoulders until the work is handed in. A long walk on the evening it ends settles you faster than a lie-in. |
+| `relations` · read-only | At work and in study you make a few deep friendships with the people who hold the line beside you when the pressure is at its worst. With them you speak a shorthand that people in calmer jobs miss. |
+| `turn_catalyst` · read-only | You fill your calendar with ease and leave your appetite for pressure unused. Take on one fight worth having this year, because boredom is what truly burns you out. |
+| `turn_friction` · read-only | When pressure runs your working life, you give yourself no off-season and turn every quarter into a campaign. Call a month of truce and hold to it. |
+| `shadow_line` · read-only | You make difficulty your drug, and you walk away from peace to get back the weight you know. |
+| `health_line` · read-only | You hold each deadline in your shoulders until the work is handed in. A long walk on the evening it ends settles you faster than a lie-in. |
 | `domain_climb.Career.headline` | You do your best work under real pressure. |
 | `domain_climb.Career.recognition` | You pick the job with the highest stakes and the tightest deadlines, and you are at your sharpest when it is going badly for everyone else. Pressure is how you prove yourself to yourself, and calm work leaves you flat and restless. What you build fastest is respect, and what you lose first is rest. |
 | `domain_climb.Career.lived` | You have asked for the hard assignment since your late teens, the toughest module or the task nobody else on the team would take. You have won more trust with each one you finished, until the hardest work reaches you first. |

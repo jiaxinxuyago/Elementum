@@ -26,4 +26,3 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | **wood** | 木 | What your blade is for. | [`ELEMENT/wood.md`](../../by_axis/md/ELEMENT/wood.md) |
 | **water** | 水 | Where your edge learns to flow. | [`ELEMENT/water.md`](../../by_axis/md/ELEMENT/water.md) |
 | **fire** | 火 | The forge you borrow, never own. | [`ELEMENT/fire.md`](../../by_axis/md/ELEMENT/fire.md) |
-<!-- view seal 219611a81d75 9da2e3b0221f62b61c0ae3b0d05d2cb2e3b0bb75e3b05da0e3b0c28723cc7bcae3b0c2e5e3b0a7afe3b0dada4da1dede132e478222b04771e3b0 -->

@@ -45,4 +45,3 @@ One row a member.
 |---|---|
 | `yang` | drawn |
 | `yin` | drawn |
-<!-- view seal 6f48cb9bfd32 7a29e3b08814e3b05da0e3b02cb2e3b08c83419968cee8888ca873e89ac40ad3574dbecd7e008d4d4c78834a56563c7f62bce3b0ecafe3b007d7e3b096e4dae2942e229a0fe9767fd47a6f9be3b026a6e3b0e3dae3b0479c4199e1dd9217e3b0 -->

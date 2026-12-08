@@ -42,4 +42,3 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_year.jso
 | `release` | written | 丙午 |   | `closing.丙午.release` | I will set down what burns me and keep what warms me. |
 | `keep` | written | 丁未 |   | `closing.丁未.even` | You are allowed to keep an ordinary flame and call it enough. |
 | `keep` | written | 丙午 |   | `closing.丙午.even` | You are allowed to enjoy a steady year without earning it twice. |
-<!-- view seal 8138979fb7b4 afa0e3b08814e3b05da0e3b02cb2e3b08c834199b335735b5934974f7325a3900ad3574d6f62317e4c78830e3c7f93f62364e3b0ecafe3b007d7e3b01488e3b0e6c6e3b092d7e3b0f6a3cd3186a16e2a479a037cd2bbd804e3b0 -->

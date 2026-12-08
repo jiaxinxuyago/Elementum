@@ -16,5 +16,5 @@
 
 | Key | Words |
 |---|---|
-| `energy_tile_hook` | What your blade is for. |
-| `energy_tile_tag` | Growth · the upward push |
+| `energy_tile_hook` · read-only | What your blade is for. |
+| `energy_tile_tag` · read-only | Growth · the upward push |

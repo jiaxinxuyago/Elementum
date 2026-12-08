@@ -17,7 +17,7 @@
 
 | Key | Words |
 |---|---|
-| `pattern` | mech: "{state turn, first sentence}" · fn: "{function body, first sentence}" · dom: "{lead seat defline}[ And {n-1 word} more seat(s) besides.]" — position rows above the dom line: {term} · {汉字} / "rules {declared domains}" |
-| `balanced_lines.core` | In your chart it holds its measure. |
-| `balanced_lines.other` | In your chart it runs balanced: nothing to force. |
-| `dom_unseated` | {El} holds no seat in your pillars. It reaches you through the hidden stems, felt more than placed. |
+| `pattern` · read-only | mech: "{state turn, first sentence}" · fn: "{function body, first sentence}" · dom: "{lead seat defline}[ And {n-1 word} more seat(s) besides.]" — position rows above the dom line: {term} · {汉字} / "rules {declared domains}" |
+| `balanced_lines.core` · read-only | In your chart it holds its measure. |
+| `balanced_lines.other` · read-only | In your chart it runs balanced: nothing to force. |
+| `dom_unseated` · read-only | {El} holds no seat in your pillars. It reaches you through the hidden stems, felt more than placed. |

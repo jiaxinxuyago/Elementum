@@ -17,7 +17,7 @@
 | Key | Words |
 |---|---|
 | `term` | Refill |
-| `zh` | 生助 |
-| `defline` | Take in what feeds you. Support is what you run on, and leaning on it is not a weakness. The two lists below show where it comes from. |
+| `zh` · read-only | 生助 |
+| `defline` · read-only | Take in what feeds you. Support is what you run on, and leaning on it is not a weakness. The two lists below show where it comes from. |
 | `appr_tail` | take in what feeds you. |
-| `kind` | remedy verb |
+| `kind` · read-only | remedy verb |

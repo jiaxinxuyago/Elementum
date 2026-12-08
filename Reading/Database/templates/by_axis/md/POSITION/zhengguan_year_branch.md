@@ -17,24 +17,24 @@
 
 | Key | Words |
 |---|---|
-| `term` | The Magistrate inside the Year Gate |
-| `term_zh` | 正官在年支 |
-| `gate` | Year Gate |
-| `slot_zh` | 年支 |
-| `slot_kind` | branch |
+| `term` · read-only | The Magistrate inside the Year Gate |
+| `term_zh` · read-only | 正官在年支 |
+| `gate` · read-only | Year Gate |
+| `slot_zh` · read-only | 年支 |
+| `slot_kind` · read-only | branch |
 | `domains[0]` | Family |
 | `domains[1]` | Growth |
-| `defline` | The Magistrate lives inside your Year Gate. Underneath your early years was a quiet order you absorbed as a child. |
-| `reading` | Rules in your first home were felt more than spoken, and you took them in before you could name them. Order meant safety to you when you were small, which is why you formed a firm sense of right early. The same conscience keeps a close record of your mistakes, and guilt reaches you faster than it reaches most people. |
-| `teaser` | You breathed in discipline in your early home, and it gave you a straight spine. You keep to a rule even when nobody is checking. |
-| `domain_readings.Family` | Your family ran on expectations that each of you kept, and you learned early to show care by doing your part. Whether you hold that order out of love or out of fear decides how it ages in you. |
-| `domain_readings.Growth` | You grow within clear frameworks, finishing your courses and earning each step while raising the standards you took in young. You climb the way a vine climbs a trellis. You give each programme everything it asks for and leave any that gives nothing back. |
+| `defline` · read-only | The Magistrate lives inside your Year Gate. Underneath your early years was a quiet order you absorbed as a child. |
+| `reading` · read-only | Rules in your first home were felt more than spoken, and you took them in before you could name them. Order meant safety to you when you were small, which is why you formed a firm sense of right early. The same conscience keeps a close record of your mistakes, and guilt reaches you faster than it reaches most people. |
+| `teaser` · read-only | You breathed in discipline in your early home, and it gave you a straight spine. You keep to a rule even when nobody is checking. |
+| `domain_readings.Family` · read-only | Your family ran on expectations that each of you kept, and you learned early to show care by doing your part. Whether you hold that order out of love or out of fear decides how it ages in you. |
+| `domain_readings.Growth` · read-only | You grow within clear frameworks, finishing your courses and earning each step while raising the standards you took in young. You climb the way a vine climbs a trellis. You give each programme everything it asks for and leave any that gives nothing back. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | Your parents set the standards you grew up with, and their approval still checks your work quietly. What stays with you is a conscience that speaks in their accent. Even now you hear it first when you are about to cut a corner. |
-| `turn_catalyst` | You have discipline to spare and no chosen framework, so it sits idle. Enrol in one worthy programme this year, because your discipline wants a ladder. |
-| `turn_friction` | If you audit yourself all day, you keep filing reports on your own conduct until you are worn out. Approve of yourself once a day, without asking for evidence. |
-| `shadow_line` | You guard yourself like a warden once your conscience gets too strict, punishing each small mistake long after everyone else has forgotten it. |
-| `health_line` | You settle into routine gladly and quietly rebel against chaos, and irregular days tire you more than long ones. You keep the schedule, and it keeps you. |
+| `relations` · read-only | Your parents set the standards you grew up with, and their approval still checks your work quietly. What stays with you is a conscience that speaks in their accent. Even now you hear it first when you are about to cut a corner. |
+| `turn_catalyst` · read-only | You have discipline to spare and no chosen framework, so it sits idle. Enrol in one worthy programme this year, because your discipline wants a ladder. |
+| `turn_friction` · read-only | If you audit yourself all day, you keep filing reports on your own conduct until you are worn out. Approve of yourself once a day, without asking for evidence. |
+| `shadow_line` · read-only | You guard yourself like a warden once your conscience gets too strict, punishing each small mistake long after everyone else has forgotten it. |
+| `health_line` · read-only | You settle into routine gladly and quietly rebel against chaos, and irregular days tire you more than long ones. You keep the schedule, and it keeps you. |
 | `domain_climb.Family.headline` | Your family's rules still live in you. |
 | `domain_climb.Family.recognition` | The expectations you grew up with stay with you, and you feel uneasy when a family duty goes undone. Approval at home came through doing things right, and you still check yourself against what your elders would think. You hold a strong and dutiful bond with your family, and its pull reaches you wherever you live. |
 | `domain_climb.Family.lived` | You knew the rules of your first home without being told, and you rarely needed correcting. You came into your teens holding yourself to an older relative's standards as strictly as if they were your own. |

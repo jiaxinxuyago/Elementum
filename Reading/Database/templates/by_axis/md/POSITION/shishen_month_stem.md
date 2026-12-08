@@ -17,24 +17,24 @@
 
 | Key | Words |
 |---|---|
-| `term` | The Artisan at the Month Gate |
-| `term_zh` | 食神在月干 |
-| `gate` | Month Gate |
-| `slot_zh` | 月干 |
-| `slot_kind` | stem |
+| `term` · read-only | The Artisan at the Month Gate |
+| `term_zh` · read-only | 食神在月干 |
+| `gate` · read-only | Month Gate |
+| `slot_zh` · read-only | 月干 |
+| `slot_kind` · read-only | stem |
 | `domains[0]` | Career |
 | `domains[1]` | Social |
-| `defline` | The Artisan stands at your Month Gate, in plain view. At work and among friends you are known as the easy, gifted maker. |
-| `reading` | In your Rising Chapter much of what you produce looks effortless to the people around you, and most of it is simply work you enjoy. Enjoyment is what drives you, and a job you only endure stalls in your hands. You coast through a smooth year without noticing, and you feel the cost only when it ends. |
-| `teaser` | You follow your appetite more than your ambition, and you earn the most from the work you would gladly do for its own sake. |
-| `domain_readings.Career` | Your strongest roles grow out of side projects and favours you took on out of curiosity. You pick the jobs where you make something whole, a design or a lesson or an event people enjoy. Colleagues see the care in what you hand in. |
-| `domain_readings.Social` | Tension leaves a meeting when you walk in, and that ease is a real asset in your working life. Plans get made over the lunches you suggested. As the one who brings people together, you quietly end up with everyone’s number. |
+| `defline` · read-only | The Artisan stands at your Month Gate, in plain view. At work and among friends you are known as the easy, gifted maker. |
+| `reading` · read-only | In your Rising Chapter much of what you produce looks effortless to the people around you, and most of it is simply work you enjoy. Enjoyment is what drives you, and a job you only endure stalls in your hands. You coast through a smooth year without noticing, and you feel the cost only when it ends. |
+| `teaser` · read-only | You follow your appetite more than your ambition, and you earn the most from the work you would gladly do for its own sake. |
+| `domain_readings.Career` · read-only | Your strongest roles grow out of side projects and favours you took on out of curiosity. You pick the jobs where you make something whole, a design or a lesson or an event people enjoy. Colleagues see the care in what you hand in. |
+| `domain_readings.Social` · read-only | Tension leaves a meeting when you walk in, and that ease is a real asset in your working life. Plans get made over the lunches you suggested. As the one who brings people together, you quietly end up with everyone’s number. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | Colleagues and creative peers gather around you, collaborators drawn by your ease and classmates drawn by your generosity. If your parents read your easy pace as a lack of ambition, you answer them with finished work rather than argument. |
-| `turn_catalyst` | When you ration your enjoyment, your flow narrows and your output follows it down. Put one thing you love back into each week and your work recovers. |
-| `turn_friction` | You drift between pleasant projects and finish few, because the work comes too easily. Pick one project this month and see it through to the end. |
-| `shadow_line` | You make pleasantness your whole method and stop making progress, loved in every meeting but absent from every decision. |
-| `health_line` | You work at the pace of your appetite, so your output and your hunger rise and fall together. When you skip meals and breaks, your work dips the same day. |
+| `relations` · read-only | Colleagues and creative peers gather around you, collaborators drawn by your ease and classmates drawn by your generosity. If your parents read your easy pace as a lack of ambition, you answer them with finished work rather than argument. |
+| `turn_catalyst` · read-only | When you ration your enjoyment, your flow narrows and your output follows it down. Put one thing you love back into each week and your work recovers. |
+| `turn_friction` · read-only | You drift between pleasant projects and finish few, because the work comes too easily. Pick one project this month and see it through to the end. |
+| `shadow_line` · read-only | You make pleasantness your whole method and stop making progress, loved in every meeting but absent from every decision. |
+| `health_line` · read-only | You work at the pace of your appetite, so your output and your hunger rise and fall together. When you skip meals and breaks, your work dips the same day. |
 | `domain_climb.Career.headline` | You earn most from the work you enjoy. |
 | `domain_climb.Career.recognition` | Your best work comes when you like it, and everyone around you sees the difference within a week. You keep going on pleasure, and a joyless job empties you out faster than a demanding one. You set your own pace and rest between pieces of work, whatever the schedule says. |
 | `domain_climb.Career.lived` | From your late teens on, a parent or a first boss has mistaken your ease for a lack of drive. You have answered each doubt with something finished, and a craft of your own has grown out of the jobs you enjoyed. |

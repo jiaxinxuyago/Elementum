@@ -16,21 +16,21 @@
 
 | Key | Words |
 |---|---|
-| `function` | order |
-| `gods[0]` | 七杀 |
-| `gods[1]` | 正官 |
-| `element_note` | the tamer element; the style bar reads its volume |
-| `bars[0].key` | leadership |
+| `function` · read-only | order |
+| `gods[0]` · read-only | 七杀 |
+| `gods[1]` · read-only | 正官 |
+| `element_note` · read-only | the tamer element; the style bar reads its volume |
+| `bars[0].key` · read-only | leadership |
 | `bars[0].label` | Leadership |
-| `bars[0].god` | 七杀 |
+| `bars[0].god` · read-only | 七杀 |
 | `bars[0].persona` | The General |
 | `bars[0].ask` | how much pressure you take on and hand out |
-| `bars[1].key` | responsibility |
+| `bars[1].key` · read-only | responsibility |
 | `bars[1].label` | Responsibility |
-| `bars[1].god` | 正官 |
+| `bars[1].god` · read-only | 正官 |
 | `bars[1].persona` | The Magistrate |
 | `bars[1].ask` | how much you answer to the rules you accepted |
-| `bars[2].key` | flexible_structured |
+| `bars[2].key` · read-only | flexible_structured |
 | `bars[2].label` | Flexible · Structured |
 | `bars[2].style` · read-only | `true` |
 | `bars[2].ends[0]` | Flexible |

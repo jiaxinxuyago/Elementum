@@ -19,13 +19,13 @@
 |---|---|
 | `name_zh` | 比劫夺财 |
 | `name_en` | The peers contest the purse |
-| `trigger_gods[0][0]` | 比肩 |
-| `trigger_gods[0][1]` | 劫财 |
-| `trigger_gods[1][0]` | 正财 |
-| `trigger_gods[1][1]` | 偏财 |
-| `target_domains[0]` | Wealth |
-| `line` | Your money and the people beside you are tied together in your chart, so other people often claim a share. Keep money plainly in your own name. Partnerships loosen it, lending blurs it, and generosity deserves its own budget line. |
-| `reading` | Your money attracts company. Friends bring ventures, family bring needs, partners bring opinions, and you lose some wherever it is unclear who owns what. These same people would carry you through hard stretches when no bank would. So put every shared asset in writing, decide once a year how much you will give away, and keep one account that only you know about. |
+| `trigger_gods[0][0]` · read-only | 比肩 |
+| `trigger_gods[0][1]` · read-only | 劫财 |
+| `trigger_gods[1][0]` · read-only | 正财 |
+| `trigger_gods[1][1]` · read-only | 偏财 |
+| `target_domains[0]` · read-only | Wealth |
+| `line` · read-only | Your money and the people beside you are tied together in your chart, so other people often claim a share. Keep money plainly in your own name. Partnerships loosen it, lending blurs it, and generosity deserves its own budget line. |
+| `reading` · read-only | Your money attracts company. Friends bring ventures, family bring needs, partners bring opinions, and you lose some wherever it is unclear who owns what. These same people would carry you through hard stretches when no bank would. So put every shared asset in writing, decide once a year how much you will give away, and keep one account that only you know about. |
 | `fused_line` | Your people and your money are so closely tied that you rarely own anything that is only yours. |
 | `domain_lines.Wealth` | You lose money most easily where you share it with friends and family, and you also find your safety net among those same people. |
 

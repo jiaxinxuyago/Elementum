@@ -17,26 +17,26 @@
 
 | Key | Words |
 |---|---|
-| `term` | The General inside the Hour Gate |
-| `term_zh` | 七杀在时支 |
-| `gate` | Hour Gate |
-| `slot_zh` | 时支 |
-| `slot_kind` | branch |
+| `term` · read-only | The General inside the Hour Gate |
+| `term_zh` · read-only | 七杀在时支 |
+| `gate` · read-only | Hour Gate |
+| `slot_zh` · read-only | 时支 |
+| `slot_kind` · read-only | branch |
 | `domains[0]` | Health |
 | `domains[1]` | Family |
 | `domains[2]` | Growth |
-| `defline` | The General lives inside your Hour Gate. Your later years keep a private discipline that never quite stops. |
-| `reading` | In your Late Chapter you keep up the habits others let slip, the early start and the daily training. Being strong is how you feel safe, and you push on past the point where others would ease off, with rest coming hard to you. The people after you lean on that strength and see less of your softness than they would like. |
-| `teaser` | You carry your discipline into later life and keep reaching for one more campaign. You earn real respect for how well you hold up under strain. |
-| `domain_readings.Health` | Your body answers training gratefully and fast. You get your strength back when you ask for it and stiffen up when pride gets in the way. You keep to a daily walk and a stretch every night, and you take your rest as if it were an order. |
-| `domain_readings.Family` | You build walls around your family, and they feel safe inside them. Your warmth reaches them through the few doors you leave open on purpose, and on those days they feel cherished as well as guarded. |
-| `domain_readings.Growth` | You grow by putting your discipline to work on something new, a craft or a sport or a demanding practice you take up from scratch. Each hard thing you finish leaves you steadier, and your core stays strong because you keep it in use. |
+| `defline` · read-only | The General lives inside your Hour Gate. Your later years keep a private discipline that never quite stops. |
+| `reading` · read-only | In your Late Chapter you keep up the habits others let slip, the early start and the daily training. Being strong is how you feel safe, and you push on past the point where others would ease off, with rest coming hard to you. The people after you lean on that strength and see less of your softness than they would like. |
+| `teaser` · read-only | You carry your discipline into later life and keep reaching for one more campaign. You earn real respect for how well you hold up under strain. |
+| `domain_readings.Health` · read-only | Your body answers training gratefully and fast. You get your strength back when you ask for it and stiffen up when pride gets in the way. You keep to a daily walk and a stretch every night, and you take your rest as if it were an order. |
+| `domain_readings.Family` · read-only | You build walls around your family, and they feel safe inside them. Your warmth reaches them through the few doors you leave open on purpose, and on those days they feel cherished as well as guarded. |
+| `domain_readings.Growth` · read-only | You grow by putting your discipline to work on something new, a craft or a sport or a demanding practice you take up from scratch. Each hard thing you finish leaves you steadier, and your core stays strong because you keep it in use. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | Your people are the ones who trust you in a crisis, family and the people you train among them. They seldom see how much planning sits behind your calm, the early warnings and the plans for the worst. |
-| `turn_catalyst` | Your discipline sits idle, and you have the will for a routine but have built none. Set a daily drill this month, because you grow on routine. |
-| `turn_friction` | When your discipline takes over, you live like a fortress that lets in no weather, and anything spontaneous has to pass inspection first. Leave one day a week unplanned. |
-| `shadow_line` | You treat every disagreement as a threat to be met, and the people near you stop telling you things. |
-| `health_line` | You hold a fixed routine, and shapeless days wear you down. Your morning habit, whatever it is, holds the rest of your day together. |
+| `relations` · read-only | Your people are the ones who trust you in a crisis, family and the people you train among them. They seldom see how much planning sits behind your calm, the early warnings and the plans for the worst. |
+| `turn_catalyst` · read-only | Your discipline sits idle, and you have the will for a routine but have built none. Set a daily drill this month, because you grow on routine. |
+| `turn_friction` · read-only | When your discipline takes over, you live like a fortress that lets in no weather, and anything spontaneous has to pass inspection first. Leave one day a week unplanned. |
+| `shadow_line` · read-only | You treat every disagreement as a threat to be met, and the people near you stop telling you things. |
+| `health_line` · read-only | You hold a fixed routine, and shapeless days wear you down. Your morning habit, whatever it is, holds the rest of your day together. |
 | `domain_climb.Health.headline` | Your body stays strong by being tested. |
 | `domain_climb.Health.recognition` | You treat your body as something to challenge, with an early start and a tough workout most days. You count strength as part of who you are, and you ignore tiredness until it slows you down. You gain energy from a week that asks something hard of you. |
 | `domain_climb.Health.lived` | In your Late Chapter you have passed every test you set yourself in training, and you have come back fitter from each new round. Once too proud to rest, you have learned to plan your easy weeks as carefully as your hardest ones. |

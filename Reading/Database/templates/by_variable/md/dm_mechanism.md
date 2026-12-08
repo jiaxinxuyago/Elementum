@@ -39,4 +39,3 @@ Note: The Mentor reads a code copy of this text (DM_READING).
 | **The Jewel** | 辛 | Yin Metal refined under pressure, an edge made keen by polishing, not by force. | [`STEM/xin.md`](../../by_axis/md/STEM/xin.md) |
 | **The Ocean** | 壬 | Yang Water that carves by patience, force that wins by not insisting. | [`STEM/ren.md`](../../by_axis/md/STEM/ren.md) |
 | **The Rain** | 癸 | Yin Water that finds every opening, perception that travels where pressure cannot. | [`STEM/gui.md`](../../by_axis/md/STEM/gui.md) |
-<!-- view seal be8073d61857 8e11e3b0221f62b61c0ae3b0d05d2cb2e3b0bb75e3b05da0e3b050fc1824a198e3b023cbe3b09c9635142bc6e3b034f9e3b0c2e5e3b0fbbee3b0dada4da1e5369bb8545c8d939ec3e90ee61e8f51b2f6c9b1e3b0 -->

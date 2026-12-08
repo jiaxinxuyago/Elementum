@@ -17,24 +17,24 @@
 
 | Key | Words |
 |---|---|
-| `term` | The Rival at the Month Gate |
-| `term_zh` | 劫财在月干 |
-| `gate` | Month Gate |
-| `slot_zh` | 月干 |
-| `slot_kind` | stem |
+| `term` · read-only | The Rival at the Month Gate |
+| `term_zh` · read-only | 劫财在月干 |
+| `gate` · read-only | Month Gate |
+| `slot_zh` · read-only | 月干 |
+| `slot_kind` · read-only | stem |
 | `domains[0]` | Career |
 | `domains[1]` | Social |
-| `defline` | The Rival stands at your Month Gate, in plain view. At work people see your nerve before anything else. |
-| `reading` | You volunteer whenever there is a contest to enter, and the classmate or colleague who ranks first is the one you watch. You prove your worth by winning in the open, and a quiet success that nobody sees barely counts for you. You take your worst knocks on bets you share with someone else, because their half going wrong drags yours down too. |
-| `teaser` | At work and in study you compete the way other people breathe, and everyone around you feels it. |
-| `domain_readings.Career` | You come alive in work and study run as an open contest, with rankings, targets and posted results. You go dull in vague group efforts and sharpen as soon as the stakes are clear. Your nerve unsettles quiet offices, and it is exactly what a scored field pays for. |
-| `domain_readings.Social` | You fill your social life through work and study, making allies fast and competitors faster, and you turn both over quickly. The respect you earn by competing outlasts the friendships it costs you. You trust one rival above your friends, because that person is the one colleague sure to tell you the truth. |
+| `defline` · read-only | The Rival stands at your Month Gate, in plain view. At work people see your nerve before anything else. |
+| `reading` · read-only | You volunteer whenever there is a contest to enter, and the classmate or colleague who ranks first is the one you watch. You prove your worth by winning in the open, and a quiet success that nobody sees barely counts for you. You take your worst knocks on bets you share with someone else, because their half going wrong drags yours down too. |
+| `teaser` · read-only | At work and in study you compete the way other people breathe, and everyone around you feels it. |
+| `domain_readings.Career` · read-only | You come alive in work and study run as an open contest, with rankings, targets and posted results. You go dull in vague group efforts and sharpen as soon as the stakes are clear. Your nerve unsettles quiet offices, and it is exactly what a scored field pays for. |
+| `domain_readings.Social` · read-only | You fill your social life through work and study, making allies fast and competitors faster, and you turn both over quickly. The respect you earn by competing outlasts the friendships it costs you. You trust one rival above your friends, because that person is the one colleague sure to tell you the truth. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | Through your Rising Chapter you measure yourself against your peers and team up with friends on shared goals, while your parents watch nervously. You keep these ties strong by stating the terms out loud. You lose reliably to one opponent only, which is vagueness. |
-| `turn_catalyst` | You skip the contests at work when you hold back, and your nerve goes unseen. Pick one scored contest this quarter and let your peers watch you. |
-| `turn_friction` | You turn meetings, friendships and even lunch into a race when your competitive streak takes over. Save your competing for the contests that pay. |
-| `shadow_line` | Once your drive to win takes over, you treat every colleague as an opponent and count your wins in their losses. |
-| `health_line` | You feel each contest in your body, keyed up before it and flat for a day after. You sleep best after hard exercise burns the tension off. |
+| `relations` · read-only | Through your Rising Chapter you measure yourself against your peers and team up with friends on shared goals, while your parents watch nervously. You keep these ties strong by stating the terms out loud. You lose reliably to one opponent only, which is vagueness. |
+| `turn_catalyst` · read-only | You skip the contests at work when you hold back, and your nerve goes unseen. Pick one scored contest this quarter and let your peers watch you. |
+| `turn_friction` · read-only | You turn meetings, friendships and even lunch into a race when your competitive streak takes over. Save your competing for the contests that pay. |
+| `shadow_line` · read-only | Once your drive to win takes over, you treat every colleague as an opponent and count your wins in their losses. |
+| `health_line` · read-only | You feel each contest in your body, keyed up before it and flat for a day after. You sleep best after hard exercise burns the tension off. |
 | `domain_climb.Career.headline` | You rise fastest where the score is public. |
 | `domain_climb.Career.recognition` | You come alive in work that ranks people openly, commissions and targets and anything with a clear winner. A vague team goal leaves you flat, because you need proof that you are winning. You unsettle quieter colleagues without meaning to, and the teams that suit you are the ones that like a race. |
 | `domain_climb.Career.lived` | Since your late teens your hardest rivals in class and at work have also been your partners on group projects and joint bids. After a few loose splits went sour, you have learned to settle who gets what before a job begins. |

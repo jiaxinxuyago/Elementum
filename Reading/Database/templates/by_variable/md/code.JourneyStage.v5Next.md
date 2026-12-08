@@ -38,4 +38,3 @@ One row a member.
 | Member | State |
 |---|---|
 | `one` | written |
-<!-- view seal 9abd33d413e7 e3dfe3b08814e3b05da0e3b02cb2e3b08c834199f532a225ad5576aa6fbc0ad3574dd917ec828d4d4c78b5e63c7f185d8030e3b0ecafe3b007d7e3b0631c6c97e3b0a927e3b0e3dae3b0479c419947b8e3b0 -->

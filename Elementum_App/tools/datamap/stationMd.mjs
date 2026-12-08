@@ -153,7 +153,9 @@ const upTo = (mdRel, n) => '../'.repeat(mdRel.split('/').length - 1 + n);
 
 // The twin of one station JSON file. `axis` names the folder that holds it, `mdRel` its path under by_axis/md.
 // Gives { text, words: Map(key -> word) of the editable rows, leaves, skel, keys, rows }.
-export function twinOf(t, axis, mdRel) {
+// `editable`: the keys of this file that the map's text variables point at (editableIndex). Only those words are
+// editable. Without it (a caller that has no map) every word is.
+export function twinOf(t, axis, mdRel, editable) {
   const jsonRel = mdRel.replace(/\.md$/, '.json');
   const L = [];
   L.push(`# ${t.key || t.$archetype}${t.canonical_name ? ` — ${t.canonical_name}` : ''}  ·  ${axis} archetype`);
@@ -183,9 +185,10 @@ export function twinOf(t, axis, mdRel) {
     L.push('| Key | Words |');
     L.push('|---|---|');
     for (const l of leaves) {
-      const ed = isEditableWord(l.value);
+      const ed = isEditableWord(l.value) && (!editable || editable.has(l.key));
       if (ed) words.set(l.key, l.value);
-      L.push(`| ${keyCell(l.key, ed)} | ${ed ? encodeWord(l.value) : readOnlyCell(l.value)} |`);
+      // a setting (a word no text variable of the map reads: a door, a face, a pointer, an engine key) shows as it is, read-only
+      L.push(`| ${keyCell(l.key, ed)} | ${ed ? encodeWord(l.value) : isEditableWord(l.value) ? esc(l.value) : readOnlyCell(l.value)} |`);
     }
     // the rows marked to write: empty, at the key the line will have, or read-only with the reason
     for (const x of marked) {
@@ -263,7 +266,9 @@ export function parseTwin(text) {
         return;
       }
     }
-    skelLines.push(line.trimEnd());
+    // a table line is read by its cells, so an editor that spaces a table or writes | --- | changes nothing
+    const cells = line.startsWith('|') ? splitRow(line) : null;
+    skelLines.push(cells ? `| ${cells.map((c) => (/^:?-{3,}:?$/.test(c) ? '---' : c)).join(' | ')} |` : line.trimEnd());
   });
   const skelText = skelLines.join('\n').replace(/\n+$/, '');
   return { rows, skel: sha(skelText, 12), keys: sha(rows.map((r) => r.key).join('\n'), 12), skelLines: skelText.split('\n') };
@@ -300,24 +305,27 @@ export function parseBaseEntry(s) {
   const [skel, keys, ...w] = s.split(' ');
   return { skel, keys, w };
 }
+// The way a skeleton is read (parseTwin). A base written under another way of reading still tells each word, but not
+// the read-only parts: those are judged again from the next base the twin tool writes.
+export const BASE_VERSION = 2;
 export function readBase() {
   if (!fs.existsSync(BASE_FILE)) return null;
-  try { const j = JSON.parse(fs.readFileSync(BASE_FILE, 'utf8')); return j && typeof j.twins === 'object' ? j : null; } catch { return null; }
+  try { const j = JSON.parse(fs.readFileSync(BASE_FILE, 'utf8')); return j && typeof j.twins === 'object' ? { ...j, skeletons: j.version === BASE_VERSION } : null; } catch { return null; }
 }
-export const baseText = (twins) => JSON.stringify({ note: BASE_NOTE, twins: Object.fromEntries(Object.keys(twins).sort().map((k) => [k, twins[k]])) }, null, 1) + '\n';
+export const baseText = (twins) => JSON.stringify({ note: BASE_NOTE, version: BASE_VERSION, twins: Object.fromEntries(Object.keys(twins).sort().map((k) => [k, twins[k]])) }, null, 1) + '\n';
 
 // ---- one twin on disk against the JSON and the base ---------------------
 // cur: the md on disk. tw: twinOf(the JSON of today). entry: the base entry of the md, or undefined.
 // Gives { same, readOnly: [lines] | null, rows: [{ key, line, md, json, state }] } where state is
 //   'in step' | 'md edit' (apply md to JSON) | 'md behind' (the JSON moved) | 'clash' | 'no word' (the JSON holds no
 //   editable word at the key, and the md row is not what was last written there).
-export function compareTwin(cur, tw, entry) {
+export function compareTwin(cur, tw, entry, skeletons = true) {
   if (norm(cur) === tw.text) return { same: true, readOnly: null, rows: [] };
   const p = parseTwin(cur);
   const base = parseBaseEntry(entry);
   let readOnly = null;
   // a read-only part changed by hand: the skeleton is neither the one last written nor the one the JSON gives today
-  if (base && p.skel !== base.skel && p.skel !== tw.skel) {
+  if (base && skeletons && p.skel !== base.skel && p.skel !== tw.skel) {
     // the lines of the md that the twin of today does not hold (word cells blanked): the place of the hand change,
     // then the lines the twin writes that the md no longer holds (a row removed, or a line typed over)
     const wantLines = parseTwin(tw.text).skelLines;
@@ -333,6 +341,7 @@ export function compareTwin(cur, tw, entry) {
   }
   const aligned = base && p.keys === base.keys;
   const rows = p.rows.map((r, i) => {
+    const index = i;
     const json = tw.words.get(r.key);
     const B = aligned ? base.w[i] : undefined;
     let state;
@@ -341,7 +350,7 @@ export function compareTwin(cur, tw, entry) {
     else if (json === undefined) state = 'no word';
     else if (B !== undefined && wordHash(json) === B) state = 'md edit';
     else state = 'clash';
-    return { key: r.key, line: r.line, md: r.word, json, state };
+    return { key: r.key, line: r.line, md: r.word, json, state, index };
   });
   return { same: false, readOnly, rows, aligned: Boolean(aligned), noBase: !base };
 }
@@ -350,44 +359,32 @@ export function compareTwin(cur, tw, entry) {
 export const firstWords = (s, n = 70) => { const t = String(s ?? '').replace(/\n/g, '⏎'); return t.length > n ? `${t.slice(0, n)}…` : t; };
 export { rel as repoRel };
 
-// ---- the seal of a read-only view (by_variable/md) ------------------------------------------------------
-// Each page of by_variable/md ends in one line, <!-- view seal <hash> <a short hash a line> -->, written by the tool that
-// writes the page (the twin tool for a pivot, stationViews.mjs for a record and for the map block of a pivot). A page
-// whose text no longer gives its seal was changed by hand: the twin tool and the map tool leave it as it is and say
-// where its words are edited, and --restore keeps a copy and writes it again. A page with no seal is not judged.
-const SEAL_HEAD = '<!-- view seal ';
-const h4 = (l) => sha(l, 4);
-export function unsealView(text) {
-  const i = text.lastIndexOf(`\n${SEAL_HEAD}`);
-  const m = i >= 0 ? /^<!-- view seal ([0-9a-f]{12}) ([0-9a-f]*) -->\s*$/.exec(text.slice(i + 1)) : null;
-  return m ? { body: text.slice(0, i + 1), seal: m[1], parts: m[2] } : { body: text, seal: null, parts: '' };
+// ---- which words are reading words: the keys the map's text variables point at ---------------------------
+// From the placeholder templates the map gives today (the same pointers the content tool follows), so a door, a face,
+// a pointer or an engine key such as trigger_gods is a setting and shows read-only. { ok, why, of(json file) -> Set }
+export async function editableIndex(root = REPO) {
+  try {
+    const { loadMap, TEXT_TYPES } = await import('./load.mjs');
+    const { buildTemplates } = await import('./templates.mjs');
+    const map = loadMap(root === REPO ? {} : { dir: path.join(root, 'Reading/Database/datamap') });
+    const { files } = buildTemplates(map, { root });
+    const by = new Map();
+    const at = new Map(); // `${station file}|${key}` -> { id, type } of the variable that reads it
+    for (const f of files) {
+      for (const s of JSON.parse(f.content).slots || []) {
+        if (s.state !== 'pointer' || !s.at || s.at.kind !== 'station' || !s.at.file || typeof s.at.key !== 'string') continue;
+        const key = s.at.key.replace(/^candidates\.?/, '');
+        at.set(`${s.at.file}|${key}`, { id: f.variable, type: f.type });
+        if (!TEXT_TYPES.includes(f.type)) continue;
+        if (!by.has(s.at.file)) by.set(s.at.file, new Set());
+        by.get(s.at.file).add(key);
+      }
+    }
+    const relOf = (jsonAbs) => path.relative(root, jsonAbs).split(path.sep).join('/');
+    return { ok: true, of: (jsonAbs) => by.get(relOf(jsonAbs)) || new Set(), variableAt: (jsonAbs, key) => at.get(`${relOf(jsonAbs)}|${key}`) || null };
+  } catch (e) {
+    return { ok: false, why: String((e && e.message) || e).split('\n')[0], of: () => new Set(), variableAt: () => null };
+  }
 }
-export function sealView(text) {
-  let body = unsealView(text).body;
-  if (!body.endsWith('\n')) body += '\n';
-  const b = norm(body);
-  return `${body}${SEAL_HEAD}${sha(b, 12)} ${b.split('\n').map(h4).join('')} -->\n`;
-}
-// null when the page is as a tool wrote it (or has no seal), else the lines changed by hand, at most six.
-export function viewHandEdits(text) {
-  const u = unsealView(text);
-  if (!u.seal) return null;
-  const b = norm(u.body);
-  if (sha(b, 12) === u.seal) return null;
-  const lines = b.split('\n');
-  const parts = u.parts.match(/.{4}/g) || [];
-  const out = [];
-  for (let i = 0; i < Math.min(lines.length, parts.length) && out.length < 6; i++) if (h4(lines[i]) !== parts[i]) out.push({ line: i + 1, text: lines[i] });
-  if (lines.length !== parts.length) out.push({ line: 0, text: `${Math.abs(lines.length - parts.length)} ${Math.abs(lines.length - parts.length) === 1 ? 'line' : 'lines'} ${lines.length > parts.length ? 'added' : 'removed'}` });
-  return out.length ? out : [{ line: 0, text: '(a change inside a line the tool cannot place)' }];
-}
-// The twins a view links to: where the words it shows are edited.
-export const viewEditIn = (text) => [...new Set([...String(text).matchAll(/\(\.\.\/\.\.\/by_axis\/md\/([^)]+\.md)\)/g)].map((m) => { try { return decodeURI(m[1]); } catch { return m[1]; } }))];
-export const VIEW_HOLD_HEAD = (n) => `${n} read-only ${n === 1 ? 'page' : 'pages'} of by_variable/md ${n === 1 ? 'was' : 'were'} changed by hand since a tool wrote ${n === 1 ? 'it' : 'them'}. ${n === 1 ? 'It is' : 'They are'} left exactly as ${n === 1 ? 'it is' : 'they are'}, so nothing typed is lost:`;
-export function viewHoldLines(file, edits, editIn) {
-  const out = [`    ${file}`];
-  for (const e of edits) out.push(`      ${e.line ? `line ${e.line}: ` : ''}${firstWords(e.text, 120)}`);
-  out.push(`      Its words are edited in ${editIn.length ? editIn.slice(0, 6).map((x) => `by_axis/md/${x}`).join(', ') + (editIn.length > 6 ? ` and ${editIn.length - 6} more twins` : '') : 'no twin: the page shows the map, which is edited in Reading/Database/datamap'}.`);
-  return out;
-}
-export const VIEW_WHAT_TO_DO = 'A page of by_variable/md is a view and is never synced. Make the change in the twin named under it (then run node tools/sync-md-to-station.mjs), then run node tools/build-template-twins.mjs --restore: it keeps a copy of each page changed by hand under Reading/Database/_archive/md_restored/ and writes it again.';
+// The steps of an address: units["a.b"] -> ['units', 'a.b'], gifts[0].phrase -> ['gifts', 0, 'phrase'].
+export const stepsOfKey = (key) => [...`.${key}`.replace(/^\.\[/, '[').matchAll(/\.([A-Za-z_$][\w$]*)|\[(\d+)\]|\["((?:[^"\\]|\\.)*)"\]/g)].map((m) => m[1] ?? (m[2] !== undefined ? Number(m[2]) : JSON.parse(`"${m[3]}"`)));

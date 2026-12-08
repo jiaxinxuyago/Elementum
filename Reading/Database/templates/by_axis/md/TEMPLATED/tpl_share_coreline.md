@@ -17,4 +17,4 @@
 
 | Key | Words |
 |---|---|
-| `pattern` | {El} is your Core — {Cond} |
+| `pattern` · read-only | {El} is your Core — {Cond} |

@@ -17,24 +17,24 @@
 
 | Key | Words |
 |---|---|
-| `term` | The Twin at the Hour Gate |
-| `term_zh` | 比肩在时干 |
-| `gate` | Hour Gate |
-| `slot_zh` | 时干 |
-| `slot_kind` | stem |
+| `term` · read-only | The Twin at the Hour Gate |
+| `term_zh` · read-only | 比肩在时干 |
+| `gate` · read-only | Hour Gate |
+| `slot_zh` · read-only | 时干 |
+| `slot_kind` · read-only | stem |
 | `domains[0]` | Growth |
 | `domains[1]` | Family |
-| `defline` | The Twin stands at your Hour Gate, in plain view. People see you run your later life on your own terms. |
-| `reading` | Through your Late Chapter you look after yourself and keep your own pace, and the people around you notice. You show who you are by standing on your own, and you would rather do a thing slowly yourself than quickly with help. The cost is that fewer people think to offer, because you seem to need nothing. |
-| `teaser` | You make independence look easy in later life. You teach the younger people around you to stand on their own just by letting them watch. |
-| `domain_readings.Growth` | You keep learning new skills and raising your standards with no one watching. Some apprenticeship is always running in your life, with you as the teacher or the learner. Each skill you add makes you more fully yourself. |
-| `domain_readings.Family` | In your family you sort out your own problems before anyone hears of them, and the others learn to do the same by watching you. You steady them by what you do more than by what you say. |
+| `defline` · read-only | The Twin stands at your Hour Gate, in plain view. People see you run your later life on your own terms. |
+| `reading` · read-only | Through your Late Chapter you look after yourself and keep your own pace, and the people around you notice. You show who you are by standing on your own, and you would rather do a thing slowly yourself than quickly with help. The cost is that fewer people think to offer, because you seem to need nothing. |
+| `teaser` · read-only | You make independence look easy in later life. You teach the younger people around you to stand on their own just by letting them watch. |
+| `domain_readings.Growth` · read-only | You keep learning new skills and raising your standards with no one watching. Some apprenticeship is always running in your life, with you as the teacher or the learner. Each skill you add makes you more fully yourself. |
+| `domain_readings.Family` · read-only | In your family you sort out your own problems before anyone hears of them, and the others learn to do the same by watching you. You steady them by what you do more than by what you say. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | The people after you, in your family and at work, see your strength far more than your need. You grow closer to them when you let yourself need them now and then, and asking is the one gift your strength holds back. |
-| `turn_catalyst` | You have the skill and leave your initiative on hold. Take up the project you postponed and give it one hour this week. |
-| `turn_friction` | You keep such tight command of yourself that you turn down help even when it costs nothing to take. Accept one standing offer of help this month. |
-| `shadow_line` | If you hold yourself up as the example too rigidly, you harden into a distant figure, admired from across a gap that no one chose. |
-| `health_line` | You stay strong through steady training, and you stiffen up when pride keeps you from asking for a hand. |
+| `relations` · read-only | The people after you, in your family and at work, see your strength far more than your need. You grow closer to them when you let yourself need them now and then, and asking is the one gift your strength holds back. |
+| `turn_catalyst` · read-only | You have the skill and leave your initiative on hold. Take up the project you postponed and give it one hour this week. |
+| `turn_friction` · read-only | You keep such tight command of yourself that you turn down help even when it costs nothing to take. Accept one standing offer of help this month. |
+| `shadow_line` · read-only | If you hold yourself up as the example too rigidly, you harden into a distant figure, admired from across a gap that no one chose. |
+| `health_line` · read-only | You stay strong through steady training, and you stiffen up when pride keeps you from asking for a hand. |
 | `domain_climb.Growth.headline` | Your growth runs on your own measure. |
 | `domain_climb.Growth.recognition` | You measure yourself against your own last attempt now, not against the crowd. Your own standard is the only one you answer to, and you keep raising it long after anyone else is watching. You grow best alone, at the price of the help you turn down. |
 | `domain_climb.Growth.lived` | In your Late Chapter you have taught yourself one new skill after another, without a class or a coach to keep you at it. You have become more fully your own person than at any age before, and less willing to be judged by others. |

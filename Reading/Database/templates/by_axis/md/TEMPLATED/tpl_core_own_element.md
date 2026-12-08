@@ -17,4 +17,4 @@
 
 | Key | Words |
 |---|---|
-| `pattern` | Your core is {El} — the {Arch}'s own element. |
+| `pattern` · read-only | Your core is {El} — the {Arch}'s own element. |

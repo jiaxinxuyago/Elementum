@@ -17,24 +17,24 @@
 
 | Key | Words |
 |---|---|
-| `term` | The Horizon inside the Hour Gate |
-| `term_zh` | 偏财在时支 |
-| `gate` | Hour Gate |
-| `slot_zh` | 时支 |
-| `slot_kind` | branch |
+| `term` · read-only | The Horizon inside the Hour Gate |
+| `term_zh` · read-only | 偏财在时支 |
+| `gate` · read-only | Hour Gate |
+| `slot_zh` · read-only | 时支 |
+| `slot_kind` · read-only | branch |
 | `domains[0]` | Family |
 | `domains[1]` | Wealth |
-| `defline` | The Horizon lives inside your Hour Gate. Underneath your later years runs a wish to keep moving and keep meeting people. |
-| `reading` | From your late forties on you want plans on the calendar and younger people arriving from far away to see you. New places and new company keep you lively, and you say yes to almost every trip and every visit. The cost is that you spend on travel without much counting, and a quiet year weighs on you more than a busy one. |
-| `teaser` | In later life you keep your world wide, with a bag half packed and a reason to visit someone far away. |
-| `domain_readings.Family` | You gather your family in bursts rather than every week, with a trip or a long weekend around one full table. You pay for those gatherings without apologising, and to you they are the best thing your money buys. |
-| `domain_readings.Wealth` | Your money keeps moving, into ventures, trips and other people's plans. You keep one discipline, a floor of savings that stays put while the rest circulates. Once that floor is set you leave it alone. |
+| `defline` · read-only | The Horizon lives inside your Hour Gate. Underneath your later years runs a wish to keep moving and keep meeting people. |
+| `reading` · read-only | From your late forties on you want plans on the calendar and younger people arriving from far away to see you. New places and new company keep you lively, and you say yes to almost every trip and every visit. The cost is that you spend on travel without much counting, and a quiet year weighs on you more than a busy one. |
+| `teaser` · read-only | In later life you keep your world wide, with a bag half packed and a reason to visit someone far away. |
+| `domain_readings.Family` · read-only | You gather your family in bursts rather than every week, with a trip or a long weekend around one full table. You pay for those gatherings without apologising, and to you they are the best thing your money buys. |
+| `domain_readings.Wealth` · read-only | Your money keeps moving, into ventures, trips and other people's plans. You keep one discipline, a floor of savings that stays put while the rest circulates. Once that floor is set you leave it alone. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | The people after you, in the family or among those you mentor, take after your wide range and your itch to move. You hold them together by going to each of them in turn, a spare bed in one city and a long lunch in another. |
-| `turn_catalyst` | When you stop pulling people together, the gatherings thin out and distance wins by default. Book the next reunion yourself, because a close family is something you keep up. |
-| `turn_friction` | With too much travel, you spread yourself so thin that no place feels like home. Pick one home base and protect the days you spend there. |
-| `shadow_line` | You keep making the rounds until the travel takes the place of real contact, paying many visits and truly sitting down with few people. |
-| `health_line` | You feel loose and easy while you keep moving, and you stiffen when you park yourself at home. Long walks and the odd flight keep your energy up. |
+| `relations` · read-only | The people after you, in the family or among those you mentor, take after your wide range and your itch to move. You hold them together by going to each of them in turn, a spare bed in one city and a long lunch in another. |
+| `turn_catalyst` · read-only | When you stop pulling people together, the gatherings thin out and distance wins by default. Book the next reunion yourself, because a close family is something you keep up. |
+| `turn_friction` · read-only | With too much travel, you spread yourself so thin that no place feels like home. Pick one home base and protect the days you spend there. |
+| `shadow_line` · read-only | You keep making the rounds until the travel takes the place of real contact, paying many visits and truly sitting down with few people. |
+| `health_line` · read-only | You feel loose and easy while you keep moving, and you stiffen when you park yourself at home. Long walks and the odd flight keep your energy up. |
 | `domain_climb.Family.headline` | Your family spreads wide and gathers in bursts. |
 | `domain_climb.Family.recognition` | You love it best when your whole family gathers for a few full days, and you plan those days months early. You have never felt distance as loss, and you let long gaps between visits pass without worry. You travel far for a short visit, and the people you miss get many arrivals and few long stays. |
 | `domain_climb.Family.lived` | In your Late Chapter you have watched the people after you settle in new places, each in a different city from you and the others. You have travelled more for them than for any holiday, and their streets have grown nearly as familiar to you as your own. |

@@ -38,4 +38,3 @@ One row a member.
 | `formed` | written |
 | `strained` | written |
 | `broken` | written |
-<!-- view seal 8476679f64f2 f94be3b08814e3b05da0e3b02cb2e3b08c8341999a161c5de230b1fdebcb0ad3574d08525d0f8d4d4c7857ea3c7fccdde3b0ecafe3b007d7e3b0d1ede3b0e9d0e3b0e3dae3b0479c4199d2ee7d9816e2e3b0 -->

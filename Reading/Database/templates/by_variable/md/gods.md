@@ -26,4 +26,3 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | **Expression** | expression | 食神 · 伤官 | [`FUNCTION_METRICS/Expression.md`](../../by_axis/md/FUNCTION_METRICS/Expression.md) |
 | **Action** | action | 偏财 · 正财 | [`FUNCTION_METRICS/Action.md`](../../by_axis/md/FUNCTION_METRICS/Action.md) |
 | **Order** | order | 七杀 · 正官 | [`FUNCTION_METRICS/Order.md`](../../by_axis/md/FUNCTION_METRICS/Order.md) |
-<!-- view seal b20d907411cb d851e3b0221f62b61c0ae3b0d05d2cb2e3b0bb75e3b05da0e3b0c28723cc6025e3b0c2e5e3b084d3e3b0dada4da158431500f71435ce27dbe3b0 -->

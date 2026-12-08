@@ -17,26 +17,26 @@
 
 | Key | Words |
 |---|---|
-| `term` | The Sage inside the Year Gate |
-| `term_zh` | 正印在年支 |
-| `gate` | Year Gate |
-| `slot_zh` | 年支 |
-| `slot_kind` | branch |
+| `term` · read-only | The Sage inside the Year Gate |
+| `term_zh` · read-only | 正印在年支 |
+| `gate` · read-only | Year Gate |
+| `slot_zh` · read-only | 年支 |
+| `slot_kind` · read-only | branch |
 | `domains[0]` | Family |
 | `domains[1]` | Growth |
 | `domains[2]` | Health |
-| `defline` | The Sage lives inside your Year Gate. Underneath your childhood was real care, steady enough to trust. |
-| `reading` | Someone in your first home gave you decent, patient care, and that ease became the way you meet the world. You learned early that kindness could be counted on, and you find the protective people in any crowd quickly. The same safety made leaving it hard, which is why you have stayed in comfortable places longer than they helped you grow. You judge a new place by how kind it is before you ask what it can teach you. |
-| `teaser` | You carry real nurture from your first years, a warmth at home that lasted. You trust people by default and settle quickly wherever someone is kind to you. |
-| `domain_readings.Family` | You had a caretaker at home whose steadiness became your own. You grew up believing the best of your relatives and still find it hard to think badly of any of them. For you that steady start is worth more than any talent. |
-| `domain_readings.Growth` | You grow from safety, trying hardest from a sheltered place and learning best when you feel held. You set up a secure base before each big move and go further for having it. Needing that base is simply how you are made, and what you build from it succeeds sooner. |
-| `domain_readings.Health` | Your constitution is kind and forgiving, and you bounce back well from tiring weeks. You give care more easily than you take it, and that is where your energy leaks. You feel it most in the weeks you look after everyone and nobody looks after you. |
+| `defline` · read-only | The Sage lives inside your Year Gate. Underneath your childhood was real care, steady enough to trust. |
+| `reading` · read-only | Someone in your first home gave you decent, patient care, and that ease became the way you meet the world. You learned early that kindness could be counted on, and you find the protective people in any crowd quickly. The same safety made leaving it hard, which is why you have stayed in comfortable places longer than they helped you grow. You judge a new place by how kind it is before you ask what it can teach you. |
+| `teaser` · read-only | You carry real nurture from your first years, a warmth at home that lasted. You trust people by default and settle quickly wherever someone is kind to you. |
+| `domain_readings.Family` · read-only | You had a caretaker at home whose steadiness became your own. You grew up believing the best of your relatives and still find it hard to think badly of any of them. For you that steady start is worth more than any talent. |
+| `domain_readings.Growth` · read-only | You grow from safety, trying hardest from a sheltered place and learning best when you feel held. You set up a secure base before each big move and go further for having it. Needing that base is simply how you are made, and what you build from it succeeds sooner. |
+| `domain_readings.Health` · read-only | Your constitution is kind and forgiving, and you bounce back well from tiring weeks. You give care more easily than you take it, and that is where your energy leaks. You feel it most in the weeks you look after everyone and nobody looks after you. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | Whoever raised you most closely gave you the care that became your baseline. What runs between you goes deeper than words. You show it more in what you do for them than in anything you say, passing that care on to the people who rely on you. |
-| `turn_catalyst` | When your early home feels far off, you remember its care but stop drawing on it. Go back to those people or places this season, since contact refills you. |
-| `turn_friction` | You struggle to step away from the comfort you grew up with once it holds you too tight. Leave the nest once a month by choice, and come back proud. |
-| `shadow_line` | You cling to being held until it turns into being kept, and you give up growing in exchange for feeling safe. |
-| `health_line` | You recover on trust and rest, though you only rest properly when someone close insists on it. |
+| `relations` · read-only | Whoever raised you most closely gave you the care that became your baseline. What runs between you goes deeper than words. You show it more in what you do for them than in anything you say, passing that care on to the people who rely on you. |
+| `turn_catalyst` · read-only | When your early home feels far off, you remember its care but stop drawing on it. Go back to those people or places this season, since contact refills you. |
+| `turn_friction` · read-only | You struggle to step away from the comfort you grew up with once it holds you too tight. Leave the nest once a month by choice, and come back proud. |
+| `shadow_line` · read-only | You cling to being held until it turns into being kept, and you give up growing in exchange for feeling safe. |
+| `health_line` · read-only | You recover on trust and rest, though you only rest properly when someone close insists on it. |
 | `domain_climb.Family.headline` | For you, family means being looked after. |
 | `domain_climb.Family.recognition` | Family is your shelter, the place you go back to and the people you look after in turn. Care at home was steady from the start, and you trust your relatives easily and find it hard to believe the worst of them. You take it harder than most when a relative lets you down, because you never expected it. |
 | `domain_climb.Family.lived` | An older relative looked after you closely when you were small, and you came to rely on their calm. You grew up expecting the world to treat you with the same care, and mostly it did. |

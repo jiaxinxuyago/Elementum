@@ -41,4 +41,3 @@ Note: The Mentor reads a code copy of this text (DM_READING).
 | **The Jewel** | 辛 | You notice the flaw everyone else has agreed to overlook. · Precision is how you show care, even when it reads as cool. | [`STEM/xin.md`](../../by_axis/md/STEM/xin.md) |
 | **The Ocean** | 壬 | You see the whole current while others watch the wave. · You move around obstacles rather than through them, and still arrive first. | [`STEM/ren.md`](../../by_axis/md/STEM/ren.md) |
 | **The Rain** | 癸 | You feel the mood shift a beat before anyone names it. · You reach people through the small, quiet door, not the loud one. | [`STEM/gui.md`](../../by_axis/md/STEM/gui.md) |
-<!-- view seal b2877efd0cc0 00c9e3b0221f62b61c0ae3b0d05d2cb2e3b0bb75e3b05da0e3b050fc182453ede3b0f7ede3b00df8144b3efb7e9a3785e3b034f9e3b0c2e5e3b0fbbee3b0dada4da19e3e67b525c398a255822b9b5fb2254747ab8f2ae3b0 -->

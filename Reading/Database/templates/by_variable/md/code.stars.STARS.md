@@ -60,4 +60,3 @@ One row a member.
 | `guasu` | written |
 | `kuigang` | written |
 | `kongwang` | written |
-<!-- view seal 7b2cce9e7ce0 858ee3b08814e3b05da0e3b02cb2e3b08c8341990b90a60ee230f140f28521a3574dee0789508d4d4c78ecfe3c7f3114e3b0ecafe3b007d7e3b0e78b3161209f93384c64d7550498e3b0a3e3e3b0e3dae3b0479c41995dfcdf2980151081732c183da194c3a8eca9b72cd809ac8731fea4d7bf701e942fd5f22c405ae3b0 -->

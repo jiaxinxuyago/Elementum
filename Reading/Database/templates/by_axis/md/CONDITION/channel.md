@@ -17,7 +17,7 @@
 | Key | Words |
 |---|---|
 | `term` | Channel |
-| `zh` | 克泄耗 |
-| `defline` | Give your extra strength somewhere to go. Aim it at something instead of storing it. The two lists below show where it goes. |
+| `zh` · read-only | 克泄耗 |
+| `defline` · read-only | Give your extra strength somewhere to go. Aim it at something instead of storing it. The two lists below show where it goes. |
 | `appr_tail` | aim the surplus, don’t add to it. |
-| `kind` | remedy verb |
+| `kind` · read-only | remedy verb |

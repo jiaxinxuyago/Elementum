@@ -17,4 +17,4 @@
 
 | Key | Words |
 |---|---|
-| `pattern` | {El} is Your {Relation} |
+| `pattern` · read-only | {El} is Your {Relation} |

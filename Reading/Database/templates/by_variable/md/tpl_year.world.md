@@ -64,4 +64,3 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_year.jso
 | `2030` | missing: to be written |   |   |   |
 | `2031` | missing: to be written |   |   |   |
 | `2032` | missing: to be written |   |   |   |
-<!-- view seal 829f417cd63f b211e3b08814e3b05da0e3b02cb2e3b08c83419947f4915859347c1a92d84ff4574d0f0bb0450073b98e3abd24fa3c7fa506d366e3b0ecafe3b007d7e3b06295e3b04eb0e3b092d7e3b0735c12afff7af4c85dd4c4d759cf052fbf15697413c2d5b736c6a9b900ce88f91b8ade03fb6e1871d046a440bcab9f41d685848de5439b1190a2e3b0 -->

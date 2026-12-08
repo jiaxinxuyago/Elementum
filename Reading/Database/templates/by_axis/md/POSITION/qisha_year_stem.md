@@ -17,24 +17,24 @@
 
 | Key | Words |
 |---|---|
-| `term` | The General at the Year Gate |
-| `term_zh` | 七杀在年干 |
-| `gate` | Year Gate |
-| `slot_zh` | 年干 |
-| `slot_kind` | stem |
+| `term` · read-only | The General at the Year Gate |
+| `term_zh` · read-only | 七杀在年干 |
+| `gate` · read-only | Year Gate |
+| `slot_zh` · read-only | 年干 |
+| `slot_kind` · read-only | stem |
 | `domains[0]` | Social |
 | `domains[1]` | Career |
-| `defline` | The General stands at your Year Gate, in plain view. From childhood people saw you as someone strong under pressure. |
-| `reading` | A demanding home, a tough school or a name you had to defend kept you in public view as a child. You learned early that strength earned respect, and authority came to you sooner than to your friends. That made you hard to push around. The cost is that you size up every new group before you let it near you, and warmth reaches you late. |
-| `teaser` | You carried real pressure from the start, and it forged you early. You still draw on it in every hard test you take on. |
-| `domain_readings.Social` | You sort the people in your life by respect, and they either match your intensity or orbit around it. You stay honest with friends who push back, because unopposed you forget how heavy your authority is. |
-| `domain_readings.Career` | You knew authority first as a weight you carried and later as something you held. Jobs with real stakes keep finding you, and you keep turning them into wins, because that early pressure became your qualification. You wear that armour in any field you enter and choose fields worth wearing it for. |
+| `defline` · read-only | The General stands at your Year Gate, in plain view. From childhood people saw you as someone strong under pressure. |
+| `reading` · read-only | A demanding home, a tough school or a name you had to defend kept you in public view as a child. You learned early that strength earned respect, and authority came to you sooner than to your friends. That made you hard to push around. The cost is that you size up every new group before you let it near you, and warmth reaches you late. |
+| `teaser` · read-only | You carried real pressure from the start, and it forged you early. You still draw on it in every hard test you take on. |
+| `domain_readings.Social` · read-only | You sort the people in your life by respect, and they either match your intensity or orbit around it. You stay honest with friends who push back, because unopposed you forget how heavy your authority is. |
+| `domain_readings.Career` · read-only | You knew authority first as a weight you carried and later as something you held. Jobs with real stakes keep finding you, and you keep turning them into wins, because that early pressure became your qualification. You wear that armour in any field you enter and choose fields worth wearing it for. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | You carry the demanding elders of your childhood with you, whoever pressed you first and hardest and shaped you most in their own way. Your relationship with them softens once you outgrow the memory of those years. The strength you now lead with came from them, however rough their forge was. |
-| `turn_catalyst` | You have earned authority and dodge the arenas that need it, leaving your command idle. Take the demanding role this season and use your early training. |
-| `turn_friction` | When you treat home like a posting, you turn every family dinner into a debriefing. Ask one question at the table tonight and take the answer without ranking it. |
-| `shadow_line` | You demand respect above all, making it the only currency you deal in and pricing warmth out of every exchange. |
-| `health_line` | Your body holds tension like an old uniform, worn loyally long after the drill. You shed it best with real exercise and then real rest. |
+| `relations` · read-only | You carry the demanding elders of your childhood with you, whoever pressed you first and hardest and shaped you most in their own way. Your relationship with them softens once you outgrow the memory of those years. The strength you now lead with came from them, however rough their forge was. |
+| `turn_catalyst` · read-only | You have earned authority and dodge the arenas that need it, leaving your command idle. Take the demanding role this season and use your early training. |
+| `turn_friction` · read-only | When you treat home like a posting, you turn every family dinner into a debriefing. Ask one question at the table tonight and take the answer without ranking it. |
+| `shadow_line` · read-only | You demand respect above all, making it the only currency you deal in and pricing warmth out of every exchange. |
+| `health_line` · read-only | Your body holds tension like an old uniform, worn loyally long after the drill. You shed it best with real exercise and then real rest. |
 | `domain_climb.Social.headline` | People respect you first and like you second. |
 | `domain_climb.Social.recognition` | You walk into a group and people sort themselves around you, some squaring up and others stepping aside. You learned early to earn being taken seriously, and you are slow to relax with new people, testing them before you trust them. You keep the few friends who push back when you push. |
 | `domain_climb.Social.lived` | As a child you were the one other children looked to in a fight or a dare, and you did not give way easily. By your teens you ran with a crowd as tough as you, kept everyone else at a distance and picked up diplomacy slowly. |

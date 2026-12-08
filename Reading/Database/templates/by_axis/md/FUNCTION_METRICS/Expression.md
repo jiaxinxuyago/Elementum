@@ -16,21 +16,21 @@
 
 | Key | Words |
 |---|---|
-| `function` | expression |
-| `gods[0]` | 食神 |
-| `gods[1]` | 伤官 |
-| `element_note` | the fed element; the style bar reads its volume |
-| `bars[0].key` | warmth |
+| `function` · read-only | expression |
+| `gods[0]` · read-only | 食神 |
+| `gods[1]` · read-only | 伤官 |
+| `element_note` · read-only | the fed element; the style bar reads its volume |
+| `bars[0].key` · read-only | warmth |
 | `bars[0].label` | Warmth |
-| `bars[0].god` | 食神 |
+| `bars[0].god` · read-only | 食神 |
 | `bars[0].persona` | The Artisan |
 | `bars[0].ask` | how much of you comes out as care |
-| `bars[1].key` | creativity |
+| `bars[1].key` · read-only | creativity |
 | `bars[1].label` | Creativity |
-| `bars[1].god` | 伤官 |
+| `bars[1].god` · read-only | 伤官 |
 | `bars[1].persona` | The Virtuoso |
 | `bars[1].ask` | how much of you comes out as the new idea or the sharp line |
-| `bars[2].key` | reserved_expressive |
+| `bars[2].key` · read-only | reserved_expressive |
 | `bars[2].label` | Reserved · Expressive |
 | `bars[2].style` · read-only | `true` |
 | `bars[2].ends[0]` | Reserved |

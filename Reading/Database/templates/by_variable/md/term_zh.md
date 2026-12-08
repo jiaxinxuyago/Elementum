@@ -97,4 +97,3 @@ Note: Built in code from the god and the seat. The station twin is not obsolete.
 | **The Sage inside the Day Gate** | 正印在日支 | 正印在日支 | [`POSITION/zhengyin_day_branch.md`](../../by_axis/md/POSITION/zhengyin_day_branch.md) |
 | **The Sage at the Hour Gate** | 正印在时干 | 正印在时干 | [`POSITION/zhengyin_hour_stem.md`](../../by_axis/md/POSITION/zhengyin_hour_stem.md) |
 | **The Sage inside the Hour Gate** | 正印在时支 | 正印在时支 | [`POSITION/zhengyin_hour_branch.md`](../../by_axis/md/POSITION/zhengyin_hour_branch.md) |
-<!-- view seal 571a0b217953 d0b6e3b0221f62b61c0ae3b0d05d2cb2e3b0bb75e3b05da0e3b050fc18244900e3b0f43ce3b0fb1ae3b03359e3b0c2e5e3b04560e3b0dada4da1926708addb10710af10b9e490a4c8351fccc83e22a2aa4d5dcfbadbc423e188aa675fa00a034d6787dcd051e3c3023d102867057fdfd464ea5b31302119e5b215692791b465cdf469a6ab5b75178ad7b475a48a82bfd59824a4b63440b96a8601939663a07e290ea6efa76bf821e49763e1cf9d1b6e1687ed4e1e5a0aa8807329e19209128fdb9d65b5eef78e3b0 -->

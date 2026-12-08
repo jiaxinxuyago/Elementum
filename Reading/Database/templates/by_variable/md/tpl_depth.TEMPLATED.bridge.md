@@ -38,4 +38,3 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_depth.js
 |---|---|---|---|---|
 | `one` | written | `season_breaker` | `TEMPLATED tpl_depth · bridge.season_breaker` | Your season leans on the same force that strains what your chart is built on. You use it for balance and watch what it takes from your work. |
 | `one` | written | `season_structure` | `TEMPLATED tpl_depth · bridge.season_structure` | Your chart is built on {element}, and your birth season asks you not to take on more of it. You lean on it as your backbone and ease off in the years that pile more of it on you. |
-<!-- view seal 94fcb28a68f9 2ee3e3b08814e3b05da0e3b02cb2e3b08c83419961465002593476aa6fbc0ad3574dd917ec828d4d4c781a0a3c7f1b0f6154e3b0ecafe3b007d7e3b025f5e3b0a927e3b06926e3b0735c12af952c445fe3b0 -->

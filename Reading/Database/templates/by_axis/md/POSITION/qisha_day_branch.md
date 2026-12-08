@@ -17,24 +17,24 @@
 
 | Key | Words |
 |---|---|
-| `term` | The General inside the Day Gate |
-| `term_zh` | 七杀在日支 |
-| `gate` | Day Gate |
-| `slot_zh` | 日支 |
-| `slot_kind` | branch |
+| `term` · read-only | The General inside the Day Gate |
+| `term_zh` · read-only | 七杀在日支 |
+| `gate` · read-only | Day Gate |
+| `slot_zh` · read-only | 日支 |
+| `slot_kind` · read-only | branch |
 | `domains[0]` | Love |
 | `domains[1]` | Health |
-| `defline` | The General lives inside your Day Gate, the seat of your partner. Your closest bond runs on force and pressure. |
-| `reading` | Pressure is how you know a bond is real, which is why a calm, easy match leaves you restless. You run hot with the people closest to you, holding on to a fight for days before you let it go. From your mid-thirties this side of you shows most at close range, where you give your full force and want it back. |
-| `teaser` | Up close you want intensity, a partner with force and a home with some weather in it. You love best when that pressure points outward. |
-| `domain_readings.Love` | In love you respect a partner who says no to you and lose interest in one who gives way every time. When you argue with someone you love, you argue to win, and you stay restless until it is settled. |
-| `domain_readings.Health` | Your body carries every quarrel with someone you love, and a season of fighting lands in your sleep, your shoulders and your appetite. When you make up before midnight, your strength holds, and the tension leaves you before it settles in. |
+| `defline` · read-only | The General lives inside your Day Gate, the seat of your partner. Your closest bond runs on force and pressure. |
+| `reading` · read-only | Pressure is how you know a bond is real, which is why a calm, easy match leaves you restless. You run hot with the people closest to you, holding on to a fight for days before you let it go. From your mid-thirties this side of you shows most at close range, where you give your full force and want it back. |
+| `teaser` · read-only | Up close you want intensity, a partner with force and a home with some weather in it. You love best when that pressure points outward. |
+| `domain_readings.Love` · read-only | In love you respect a partner who says no to you and lose interest in one who gives way every time. When you argue with someone you love, you argue to win, and you stay restless until it is settled. |
+| `domain_readings.Health` · read-only | Your body carries every quarrel with someone you love, and a season of fighting lands in your sleep, your shoulders and your appetite. When you make up before midnight, your strength holds, and the tension leaves you before it settles in. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | A partner who suits you brings force of their own, an authority that is unimpressed by yours. With someone like that you act as joint commanders who share the lead. Any home you share runs smoothly once the work in it is split clearly and your loyalty to each other stays whole. |
-| `turn_catalyst` | You hold your intensity in with the people you love, and passion fades into politeness. Start a shared project this season, because your love runs on missions. |
-| `turn_friction` | When your intensity turns inward, you put someone you love under siege. Give way on one small thing each day, because that is your strongest move. |
-| `shadow_line` | You take your appetite for a fight too far and turn closeness into a battlefield, winning arguments while your love loses ground. |
-| `health_line` | You brace your body for every contest and stay braced after it ends. A week with nothing to push against restores you fully. |
+| `relations` · read-only | A partner who suits you brings force of their own, an authority that is unimpressed by yours. With someone like that you act as joint commanders who share the lead. Any home you share runs smoothly once the work in it is split clearly and your loyalty to each other stays whole. |
+| `turn_catalyst` · read-only | You hold your intensity in with the people you love, and passion fades into politeness. Start a shared project this season, because your love runs on missions. |
+| `turn_friction` · read-only | When your intensity turns inward, you put someone you love under siege. Give way on one small thing each day, because that is your strongest move. |
+| `shadow_line` · read-only | You take your appetite for a fight too far and turn closeness into a battlefield, winning arguments while your love loses ground. |
+| `health_line` · read-only | You brace your body for every contest and stay braced after it ends. A week with nothing to push against restores you fully. |
 | `domain_climb.Love.headline` | You love hardest when something is at stake. |
 | `domain_climb.Love.recognition` | You trust a love that has come through something hard, and you feel closest to a partner in the weeks when everything is on the line. Pressure is how you know a bond is real, and you test a partner without meaning to whenever love runs easy. You feel safest with a partner who has the nerve to stand beside you when it counts. |
 | `domain_climb.Love.lived` | So far in love you have felt the strain of a heavy stretch as a kind of closeness. You have learned to tell strain that draws two people together from strain that only wears them down. |

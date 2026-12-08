@@ -45,4 +45,3 @@ The rows of this family in `TEMPLATED/tpl_cycle_line.json`, by station key. This
 | `relation_labels.tames` | shapes you |
 | `relation_labels.you_feed` | you feed it |
 | `relation_labels.you_tame` | you shape it |
-<!-- view seal 1d6b40e112e5 6e74e3b08814e3b05da0e3b02cb2e3b08c8341994e08f841e230fe6c245e0ad3574d500faaf58d4d4c789a1ad5ef3dfde3b0ecafe3b007d7e3b0205da71de3b073e6e3b0b93de3b05fdae3b0c073e3b0bd2c4199059b691ad764cc131d6de3b0 -->

@@ -17,24 +17,24 @@
 
 | Key | Words |
 |---|---|
-| `term` | The Twin inside the Year Gate |
-| `term_zh` | 比肩在年支 |
-| `gate` | Year Gate |
-| `slot_zh` | 年支 |
-| `slot_kind` | branch |
+| `term` · read-only | The Twin inside the Year Gate |
+| `term_zh` · read-only | 比肩在年支 |
+| `gate` · read-only | Year Gate |
+| `slot_zh` · read-only | 年支 |
+| `slot_kind` · read-only | branch |
 | `domains[0]` | Family |
 | `domains[1]` | Growth |
-| `defline` | The Twin lives inside your Year Gate. Underneath your early years you learned to rely on yourself. |
-| `reading` | Your first home expected you to manage, and you were trusted with your own problems before most children are. Being trusted that young taught you to trust yourself before anyone else, which is why you worked out much of what you know without asking. The habit makes you slow to accept help, at home or anywhere, until you have tried alone first. |
-| `teaser` | Some part of you grew up fast and private, learning to need very little. That toughness still holds, and people get in only when you decide. |
-| `domain_readings.Family` | You grew up in a house of quiet capability, where small children were treated as able people, and you rose to it. As an adult you hold your family the same way, present, level and unfussy. Your tenderness is real underneath, and it shows most when an occasion draws it out. |
-| `domain_readings.Growth` | You grow outward from self-trust, and every skill you own began with deciding you could learn it. That makes you nearly impossible to teach by force and endlessly teachable by choice. You choose your teachers yourself, and you keep the ones who work alongside you. |
+| `defline` · read-only | The Twin lives inside your Year Gate. Underneath your early years you learned to rely on yourself. |
+| `reading` · read-only | Your first home expected you to manage, and you were trusted with your own problems before most children are. Being trusted that young taught you to trust yourself before anyone else, which is why you worked out much of what you know without asking. The habit makes you slow to accept help, at home or anywhere, until you have tried alone first. |
+| `teaser` · read-only | Some part of you grew up fast and private, learning to need very little. That toughness still holds, and people get in only when you decide. |
+| `domain_readings.Family` · read-only | You grew up in a house of quiet capability, where small children were treated as able people, and you rose to it. As an adult you hold your family the same way, present, level and unfussy. Your tenderness is real underneath, and it shows most when an occasion draws it out. |
+| `domain_readings.Growth` · read-only | You grow outward from self-trust, and every skill you own began with deciding you could learn it. That makes you nearly impossible to teach by force and endlessly teachable by choice. You choose your teachers yourself, and you keep the ones who work alongside you. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | You grew up level with the other children of your first home, loyal to each other without ceremony. Whoever stood beside you in your Early Chapter keeps a claim on you, and honouring it keeps you whole. The support between you still runs both ways. |
-| `turn_catalyst` | Your early footing holds, but you doubt yourself at exactly the wrong moments. Keep one small promise to yourself each week so the habit steadies you. |
-| `turn_friction` | You grow so sturdy that needing no one turns into knowing no one deeply. Start by letting the person you have known longest back in. |
-| `shadow_line` | When self-reliance runs too deep, you refuse to be replanted and turn down growth because it would mean asking for help. |
-| `health_line` | You are quietly durable, carrying a lot before your body asks you to stop. Early rest, taken on your own terms, keeps you at your best. |
+| `relations` · read-only | You grew up level with the other children of your first home, loyal to each other without ceremony. Whoever stood beside you in your Early Chapter keeps a claim on you, and honouring it keeps you whole. The support between you still runs both ways. |
+| `turn_catalyst` · read-only | Your early footing holds, but you doubt yourself at exactly the wrong moments. Keep one small promise to yourself each week so the habit steadies you. |
+| `turn_friction` · read-only | You grow so sturdy that needing no one turns into knowing no one deeply. Start by letting the person you have known longest back in. |
+| `shadow_line` · read-only | When self-reliance runs too deep, you refuse to be replanted and turn down growth because it would mean asking for help. |
+| `health_line` · read-only | You are quietly durable, carrying a lot before your body asks you to stop. Early rest, taken on your own terms, keeps you at your best. |
 | `domain_climb.Family.headline` | You meet your family as an equal. |
 | `domain_climb.Family.recognition` | You stand level with your relatives, present and practical and never fussy. You learned closeness by standing side by side in your first years, which is why your tenderness shows late and mostly through what you do. You turn up to fix a family problem before anyone asks, saying little about what you feel. |
 | `domain_climb.Family.lived` | In your first home you grew up beside another child who stood level with you, and the two of you handled most things together. As a child you settled your own quarrels, and the adults were the last to hear of them. |

@@ -17,24 +17,24 @@
 
 | Key | Words |
 |---|---|
-| `term` | The Steward inside the Year Gate |
-| `term_zh` | 正财在年支 |
-| `gate` | Year Gate |
-| `slot_zh` | 年支 |
-| `slot_kind` | branch |
+| `term` · read-only | The Steward inside the Year Gate |
+| `term_zh` · read-only | 正财在年支 |
+| `gate` · read-only | Year Gate |
+| `slot_zh` · read-only | 年支 |
+| `slot_kind` · read-only | branch |
 | `domains[0]` | Family |
 | `domains[1]` | Wealth |
-| `defline` | The Steward lives inside your Year Gate. Underneath your first years lay a careful home where nothing was wasted. |
-| `reading` | You picked up your family's habits with money long before you had words for them, and they still shape how you feel about spending. Thrift felt like safety when you were small, and a purchase without a reason feels wrong to you even now. Your relatives remain the people you turn to first, and they turn to you. The cost is that pleasure bought with money arrives with a small bill of guilt. |
-| `teaser` | Your thrift goes back to your first home, and you grow your savings quietly, earlier than anyone notices. |
-| `domain_readings.Family` | You grew up in a home that kept its word about money, and you learned there that care shows up as help that arrives on time. You still show your love for relatives that way, with a lift, a repair or a meal rather than a speech. |
-| `domain_readings.Wealth` | You build wealth layer by layer and turn it into solid ground to stand on. You pass over the flashy moves that would interrupt it, because steady and unexciting is your edge. A windfall unsettles you more than a slow year does. |
+| `defline` · read-only | The Steward lives inside your Year Gate. Underneath your first years lay a careful home where nothing was wasted. |
+| `reading` · read-only | You picked up your family's habits with money long before you had words for them, and they still shape how you feel about spending. Thrift felt like safety when you were small, and a purchase without a reason feels wrong to you even now. Your relatives remain the people you turn to first, and they turn to you. The cost is that pleasure bought with money arrives with a small bill of guilt. |
+| `teaser` · read-only | Your thrift goes back to your first home, and you grow your savings quietly, earlier than anyone notices. |
+| `domain_readings.Family` · read-only | You grew up in a home that kept its word about money, and you learned there that care shows up as help that arrives on time. You still show your love for relatives that way, with a lift, a repair or a meal rather than a speech. |
+| `domain_readings.Wealth` · read-only | You build wealth layer by layer and turn it into solid ground to stand on. You pass over the flashy moves that would interrupt it, because steady and unexciting is your edge. A windfall unsettles you more than a slow year does. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | In your family a careful parent or grandparent saved without saying so, and their thrift was a love letter you only read as an adult. You honour them by keeping the habit warm. The enjoyment they kept putting off is the part of the lesson left for you to finish. |
-| `turn_catalyst` | If you play down the steadiness you grew up with, you hold it without trusting it. Open one small savings account this month and see how fast the habit returns. |
-| `turn_friction` | Your counting gets too tight, and you treat each joy as a bill against your future. Spend one planned sum on pure delight. |
-| `shadow_line` | You save out of fear instead of for a plan once thrift turns into the worry you absorbed at home, and the money stops feeling like safety. |
-| `health_line` | You come from steady stock and keep well on routine, wearing down only through neglect that slips past you. |
+| `relations` · read-only | In your family a careful parent or grandparent saved without saying so, and their thrift was a love letter you only read as an adult. You honour them by keeping the habit warm. The enjoyment they kept putting off is the part of the lesson left for you to finish. |
+| `turn_catalyst` · read-only | If you play down the steadiness you grew up with, you hold it without trusting it. Open one small savings account this month and see how fast the habit returns. |
+| `turn_friction` · read-only | Your counting gets too tight, and you treat each joy as a bill against your future. Spend one planned sum on pure delight. |
+| `shadow_line` · read-only | You save out of fear instead of for a plan once thrift turns into the worry you absorbed at home, and the money stops feeling like safety. |
+| `health_line` · read-only | You come from steady stock and keep well on routine, wearing down only through neglect that slips past you. |
 | `domain_climb.Family.headline` | Your family pays back what it is given, and so do you. |
 | `domain_climb.Family.recognition` | You rely on your family more than on friends, because help between you has come back each time it was needed. Your first home kept careful accounts, and you keep track of what is owed between relatives without saying so. You give help readily, and a debt left open sits on your mind until it is settled. |
 | `domain_climb.Family.lived` | As a child you knew that money at home was handled carefully and that nothing was spent without a reason. Early on you counted your own money and saved it the way the household did. |

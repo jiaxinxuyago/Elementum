@@ -17,24 +17,24 @@
 
 | Key | Words |
 |---|---|
-| `term` | The Rival at the Year Gate |
-| `term_zh` | 劫财在年干 |
-| `gate` | Year Gate |
-| `slot_zh` | 年干 |
-| `slot_kind` | stem |
+| `term` · read-only | The Rival at the Year Gate |
+| `term_zh` · read-only | 劫财在年干 |
+| `gate` · read-only | Year Gate |
+| `slot_zh` · read-only | 年干 |
+| `slot_kind` · read-only | stem |
 | `domains[0]` | Wealth |
 | `domains[1]` | Social |
-| `defline` | The Rival stands at your Year Gate, in plain view. You grew up in a bold family where money moved fast. |
-| `reading` | You measure yourself against the boldest person around you, wanting to be the one who goes first. Nerve won the most praise in the house you grew up in, and you came to treat each challenge as a test. The cost is that you hate being outdone and say yes to risks you would never have chosen alone. |
-| `teaser` | You learned your nerve at a loud family table where everyone competed to be heard, and you still enjoy holding your own in a crowd. |
-| `domain_readings.Wealth` | When you were young, money at home was divided quickly, and whoever spoke first got their share. You learned to match your friends round for round and to back their plans before your own. Splitting fairly still matters more to you than keeping more, and you speak up first when a shared bill arrives. |
-| `domain_readings.Social` | You draw people quickly, warmly and in numbers. You win a crowd of allies, and only a handful of them hold steady when times turn hard. When trouble comes, you find out which is which, because the crowd just watches. |
+| `defline` · read-only | The Rival stands at your Year Gate, in plain view. You grew up in a bold family where money moved fast. |
+| `reading` · read-only | You measure yourself against the boldest person around you, wanting to be the one who goes first. Nerve won the most praise in the house you grew up in, and you came to treat each challenge as a test. The cost is that you hate being outdone and say yes to risks you would never have chosen alone. |
+| `teaser` · read-only | You learned your nerve at a loud family table where everyone competed to be heard, and you still enjoy holding your own in a crowd. |
+| `domain_readings.Wealth` · read-only | When you were young, money at home was divided quickly, and whoever spoke first got their share. You learned to match your friends round for round and to back their plans before your own. Splitting fairly still matters more to you than keeping more, and you speak up first when a shared bill arrives. |
+| `domain_readings.Social` · read-only | You draw people quickly, warmly and in numbers. You win a crowd of allies, and only a handful of them hold steady when times turn hard. When trouble comes, you find out which is which, because the crowd just watches. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | In your family an adult near your parents' age set the pace with daring, and the children you grew up with shared with you and made claims on you. You love them by matching their nerve and keep a clear count of what you lend them. |
-| `turn_catalyst` | When your nerve sits idle, you let friends take the dares you once took first. Enter one friendly contest this month, and your daring wakes with use. |
-| `turn_friction` | Your boldness gets loud and you spend to keep pace with the people around you. Agree who pays what before the next night out, and keep to it. |
-| `shadow_line` | You start performing your daring when it goes too far, taking risks for the audience and paying for them alone. |
-| `health_line` | You burn energy in bursts and borrow from tomorrow, so brilliant days come before flat weeks. You feel sharpest when meals and sleep keep an even pace. |
+| `relations` · read-only | In your family an adult near your parents' age set the pace with daring, and the children you grew up with shared with you and made claims on you. You love them by matching their nerve and keep a clear count of what you lend them. |
+| `turn_catalyst` · read-only | When your nerve sits idle, you let friends take the dares you once took first. Enter one friendly contest this month, and your daring wakes with use. |
+| `turn_friction` · read-only | Your boldness gets loud and you spend to keep pace with the people around you. Agree who pays what before the next night out, and keep to it. |
+| `shadow_line` · read-only | You start performing your daring when it goes too far, taking risks for the audience and paying for them alone. |
+| `health_line` · read-only | You burn energy in bursts and borrow from tomorrow, so brilliant days come before flat weeks. You feel sharpest when meals and sleep keep an even pace. |
 | `domain_climb.Wealth.headline` | You spend at the pace your friends set. |
 | `domain_climb.Wealth.recognition` | You spend quickly and in company, and money that comes in through friends goes out keeping up with them. A free hand with money still feels like the right way to live, and saving feels cautious to you in a way you dislike. Your bank balance swings more than most people's, yet you stay calm about it until a lean month arrives. |
 | `domain_climb.Wealth.lived` | Money in your family moved fast while you were growing up, won boldly and shared out among whoever was close. By your teens you matched your family's daring, spending what you had almost as soon as you had it. |

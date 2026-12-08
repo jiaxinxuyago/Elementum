@@ -17,24 +17,24 @@
 
 | Key | Words |
 |---|---|
-| `term` | The Virtuoso at the Hour Gate |
-| `term_zh` | 伤官在时干 |
-| `gate` | Hour Gate |
-| `slot_zh` | 时干 |
-| `slot_kind` | stem |
+| `term` · read-only | The Virtuoso at the Hour Gate |
+| `term_zh` · read-only | 伤官在时干 |
+| `gate` · read-only | Hour Gate |
+| `slot_zh` · read-only | 时干 |
+| `slot_kind` · read-only | stem |
 | `domains[0]` | Career |
 | `domains[1]` | Growth |
-| `defline` | The Virtuoso stands at your Hour Gate, in plain view. Your later years are when people hear you most clearly. |
-| `reading` | From your late forties you speak more freely each year, at a point when most people expect you to ease off. Saying the true thing matters more to you than a title, and you say it in public while some who hold rank resent it. You pass your talent to the people after you, along with your dislike of being told what to do. |
-| `teaser` | You do your boldest work in later life, and you say things plainly enough for the young to quote you. |
-| `domain_readings.Career` | Your filters thin out just as your craft matures, and that mix makes your work dangerous and wonderful at once. You treat each new stretch of work as a fresh start and put your sharpest ideas into it. |
-| `domain_readings.Growth` | You keep growing with an edge as long as you keep changing what you work on and who you do it for. You look for new formats, new audiences and new fights worth having. Sameness dulls you, and each unfamiliar setting turns more of your candour into wisdom. |
+| `defline` · read-only | The Virtuoso stands at your Hour Gate, in plain view. Your later years are when people hear you most clearly. |
+| `reading` · read-only | From your late forties you speak more freely each year, at a point when most people expect you to ease off. Saying the true thing matters more to you than a title, and you say it in public while some who hold rank resent it. You pass your talent to the people after you, along with your dislike of being told what to do. |
+| `teaser` · read-only | You do your boldest work in later life, and you say things plainly enough for the young to quote you. |
+| `domain_readings.Career` · read-only | Your filters thin out just as your craft matures, and that mix makes your work dangerous and wonderful at once. You treat each new stretch of work as a fresh start and put your sharpest ideas into it. |
+| `domain_readings.Growth` · read-only | You keep growing with an edge as long as you keep changing what you work on and who you do it for. You look for new formats, new audiences and new fights worth having. Sameness dulls you, and each unfamiliar setting turns more of your candour into wisdom. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | You are drawn to gifted, headstrong people, in your family or among the people you teach. They push back on you the way you pushed back on everyone, and you respect them more for it. They take exactly what they need from you, which is how you learned too. |
-| `turn_catalyst` | You leave your best material in the wings, ready and unseen. Say the true thing at your next chance, because it is riper than you think. |
-| `turn_friction` | When you deliver your truths at full wattage, people around you stop listening. Put some warmth in the light and your message lands further. |
-| `shadow_line` | You make the last word your only goal and end up right, loud and alone. |
-| `health_line` | You rally for big occasions and run flat afterwards. You stay well when you plan the rest that follows each one. |
+| `relations` · read-only | You are drawn to gifted, headstrong people, in your family or among the people you teach. They push back on you the way you pushed back on everyone, and you respect them more for it. They take exactly what they need from you, which is how you learned too. |
+| `turn_catalyst` · read-only | You leave your best material in the wings, ready and unseen. Say the true thing at your next chance, because it is riper than you think. |
+| `turn_friction` · read-only | When you deliver your truths at full wattage, people around you stop listening. Put some warmth in the light and your message lands further. |
+| `shadow_line` · read-only | You make the last word your only goal and end up right, loud and alone. |
+| `health_line` · read-only | You rally for big occasions and run flat afterwards. You stay well when you plan the rest that follows each one. |
 | `domain_climb.Career.headline` | Your work says what others will not. |
 | `domain_climb.Career.recognition` | You do your best work where you are free to say what you think, and a job that asks for quiet manners tires you. Your skill has grown faster than your patience for rules, and you are better at the job than many who manage it. You judge yourself by the work alone, never by the rank of whoever praised it. |
 | `domain_climb.Career.lived` | In your Late Chapter you have said in public what you once kept back, and your work has turned bolder each year. You have moved on from the posts that wanted a quieter voice, and each one that followed has had the finest work you have done. |

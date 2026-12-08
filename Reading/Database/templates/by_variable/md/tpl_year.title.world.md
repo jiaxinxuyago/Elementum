@@ -46,4 +46,3 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_year.jso
 | `one` | written | `sign` | `title.world.sign` | The world's sign |
 | `one` | written | `turns` | `title.world.turns` | How the year turns |
 | `one` | written | `work` | `title.world.work` | Work and money |
-<!-- view seal 0ac54853666b e149e3b08814e3b05da0e3b02cb2e3b08c834199443e5295e23076aa6fbc4ff4574dd6e0f7888d4d4c7844c83c7f1b0fe3b0ecafe3b007d7e3b04f65397ee3b0a927e3b092d7e3b0735c12affd8769e8b74604f424dd97b84761e4f6fdbc0f27e3b0 -->

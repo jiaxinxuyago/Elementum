@@ -31,4 +31,3 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | **The Magistrate** | 正官 | Family · Social · Career | [`GOD/zhengguan.md`](../../by_axis/md/GOD/zhengguan.md) |
 | **The Alchemist** | 偏印 | Mind · Growth · Career | [`GOD/pianyin.md`](../../by_axis/md/GOD/pianyin.md) |
 | **The Sage** | 正印 | Family · Mind · Health | [`GOD/zhengyin.md`](../../by_axis/md/GOD/zhengyin.md) |
-<!-- view seal 362ae9911a39 af52e3b0221f62b61c0ae3b0d05d2cb2e3b0bb75e3b05da0e3b0c28723cc48e3e3b0c2e5e3b0ef79e3b0dada4da13278089910ca8ca9b9c44f17583e0ae25508d54be3b0 -->

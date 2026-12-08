@@ -51,4 +51,3 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_ladder.j
 | `action_high_grow` | written |   | `try_bridged.Action.high_grow` | give your biggest goal your best hours this week. |
 | `order_low_release` | written |   | `try_bridged.Order.low_release` | turn down one new obligation this week. |
 | `order_high_grow` | written |   | `try_bridged.Order.high_grow` | say yes to one responsibility that stretches you. |
-<!-- view seal 0e416f8efd2e a215e3b08814e3b05da0e3b02cb2e3b08c83419924cec3ee593422f981b70ad3574dd6e0f7888d4d4c7876523c7fca47e3b0ecafe3b007d7e3b0bcb046238ca9cdbb23ece36a5ae7e3b082b5e3b01d93e3b0735c12af60a508d590e7897acba9fcf2c7d201d69bd203bae3b0 -->

@@ -84,4 +84,3 @@ The rows of this family in `TEMPLATED/tpl_almanac.json`, by station key. This pa
 | `TEMPLATED tpl_almanac · head.star.yuede` | a hard turn has its uses |
 | `TEMPLATED tpl_almanac · head.turned` | your own day turns over |
 | `TEMPLATED tpl_almanac · head.void` | the day runs light |
-<!-- view seal 7a42250add09 ede1e3b08814e3b05da0e3b02cb2e3b08c834199b9a6634359347007ecc308f10ad3574de740b1b88d4d4c7886463c7fa05a7cf4e3b0ecafe3b007d7e3b08f954ffc6fd32f834e05b8f06aece3b07ba3e3b0311be3b0854de3b0bf84e3b0bd2c4199af7420af891a58debbf37644226374ac03cd98421f0c9eae94880607ddff82f20786ff872bdd5103c3176ba4a2955e9511f8a146b6030d9abc90790b9fccfca26465c032627fe2ad8ec5e3b0 -->

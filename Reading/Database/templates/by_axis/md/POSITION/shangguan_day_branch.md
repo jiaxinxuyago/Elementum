@@ -17,24 +17,24 @@
 
 | Key | Words |
 |---|---|
-| `term` | The Virtuoso inside the Day Gate |
-| `term_zh` | 伤官在日支 |
-| `gate` | Day Gate |
-| `slot_zh` | 日支 |
-| `slot_kind` | branch |
+| `term` · read-only | The Virtuoso inside the Day Gate |
+| `term_zh` · read-only | 伤官在日支 |
+| `gate` · read-only | Day Gate |
+| `slot_zh` · read-only | 日支 |
+| `slot_kind` · read-only | branch |
 | `domains[0]` | Love |
 | `domains[1]` | Mind |
-| `defline` | The Virtuoso lives inside your Day Gate, the seat of your partner. Your closest bond runs on talk, wit and honesty. |
-| `reading` | You want a partner quick enough to argue with and warm enough to praise you, and anyone who only agrees soon bores you. Being understood is how you feel loved, and you say exactly what you notice, with the sharpest of it landing on the person you care about most. From your mid-thirties your closest bonds run on these talks. You trust anyone who answers your honesty with their own. |
-| `teaser` | In love you need someone who applauds, and you notice at once when the applause stops. You love best side by side against the world, never against each other. |
-| `domain_readings.Love` | You show love through banter, and your critique slips out by accident in the middle of it. When you praise before you polish, an evening together feels like a writers’ table. When you lead with the notes, the one listening stops joking and starts defending. |
-| `domain_readings.Mind` | You keep your mind lit at close range, and the person closest to you hears your roughest drafts along with your finished ones. For you, closeness means thinking aloud with someone who is unafraid. The play in it is what keeps you sharp, and once you treat home as one more place to win, your brilliance starts to cost you. |
+| `defline` · read-only | The Virtuoso lives inside your Day Gate, the seat of your partner. Your closest bond runs on talk, wit and honesty. |
+| `reading` · read-only | You want a partner quick enough to argue with and warm enough to praise you, and anyone who only agrees soon bores you. Being understood is how you feel loved, and you say exactly what you notice, with the sharpest of it landing on the person you care about most. From your mid-thirties your closest bonds run on these talks. You trust anyone who answers your honesty with their own. |
+| `teaser` · read-only | In love you need someone who applauds, and you notice at once when the applause stops. You love best side by side against the world, never against each other. |
+| `domain_readings.Love` · read-only | You show love through banter, and your critique slips out by accident in the middle of it. When you praise before you polish, an evening together feels like a writers’ table. When you lead with the notes, the one listening stops joking and starts defending. |
+| `domain_readings.Mind` · read-only | You keep your mind lit at close range, and the person closest to you hears your roughest drafts along with your finished ones. For you, closeness means thinking aloud with someone who is unafraid. The play in it is what keeps you sharp, and once you treat home as one more place to win, your brilliance starts to cost you. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | The partner who suits you is hard to intimidate and secretly your favourite audience, someone who chooses the entertainer in you as well as the person. You keep the bond strong for as long as they get the warm side of your wit and the world gets the sharp side. |
-| `turn_catalyst` | If you save your wit for strangers, the people closest to you hear only your quiet side. Bring them your best material this week. |
-| `turn_friction` | You cross-examine whoever is closest to you once your wit takes over. Call off the questioning, because your affection needs no proof. |
-| `shadow_line` | Your critical eye takes over, and you stop enjoying someone you love and start marking their work. |
-| `health_line` | How well you sleep depends on the last conversation of your day. You sleep soundly after a warm evening and badly after one that ends in debate. |
+| `relations` · read-only | The partner who suits you is hard to intimidate and secretly your favourite audience, someone who chooses the entertainer in you as well as the person. You keep the bond strong for as long as they get the warm side of your wit and the world gets the sharp side. |
+| `turn_catalyst` · read-only | If you save your wit for strangers, the people closest to you hear only your quiet side. Bring them your best material this week. |
+| `turn_friction` · read-only | You cross-examine whoever is closest to you once your wit takes over. Call off the questioning, because your affection needs no proof. |
+| `shadow_line` · read-only | Your critical eye takes over, and you stop enjoying someone you love and start marking their work. |
+| `health_line` · read-only | How well you sleep depends on the last conversation of your day. You sleep soundly after a warm evening and badly after one that ends in debate. |
 | `domain_climb.Love.headline` | You love the person who can answer you back. |
 | `domain_climb.Love.recognition` | You show love by talking and teasing, and a quiet partner leaves you lonely even on a happy evening. You feel close only when your mind is met, picking arguments for the thrill of the reply until some evenings end colder than you meant. You want praise and honesty in the same person and rarely settle for half. |
 | `domain_climb.Love.lived` | So far you have fallen for quick wit, for someone who argues well and laughs at the right moments. You have learned how much of your honesty love can take, and that a cold spell starts when the truth comes before the warmth. |

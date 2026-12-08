@@ -23,99 +23,99 @@
 | `stem_keywords[0]` | Driven |
 | `stem_keywords[1]` | Upright |
 | `stem_keywords[2]` | Pioneering |
-| `pinyin_display` | JIǍ · YANG WOOD |
+| `pinyin_display` · read-only | JIǍ · YANG WOOD |
 | `dm_claims[0]` | You would rather stand alone upright than bend to belong. |
 | `dm_claims[1]` | People lean on the structure you build without noticing it is yours. |
 | `dm_mechanism` | Yang Wood grown toward light, a spine that rose by reaching, season over season. |
 | `gifts[0].phrase` | Quick to start |
-| `gifts[0].dim` | beginnings |
-| `gifts[0].door` | body |
-| `gifts[0].face` | echo |
-| `gifts[0].echo_of` | 木_木.function.definition_catalyst |
+| `gifts[0].dim` · read-only | beginnings |
+| `gifts[0].door` · read-only | body |
+| `gifts[0].face` · read-only | echo |
+| `gifts[0].echo_of` · read-only | 木_木.function.definition_catalyst |
 | `gifts[0].desc` | The will to start is your reserve. When it is full you begin things before anyone has finished worrying, and when it dips you feel flat before you feel tired. |
 | `gifts[1].phrase` | Holds its ground |
-| `gifts[1].dim` | standing alone |
-| `gifts[1].door` | body |
-| `gifts[1].face` | wide |
-| `gifts[1].echo_of` | 木_木.function.definition_catalyst |
+| `gifts[1].dim` · read-only | standing alone |
+| `gifts[1].door` · read-only | body |
+| `gifts[1].face` · read-only | wide |
+| `gifts[1].echo_of` · read-only | 木_木.function.definition_catalyst |
 | `gifts[1].desc` | Wind from every side, and you are still where you were planted, still facing the same way. Plenty of growing force, and all of it rooted. |
 | `gifts[2].phrase` | Takes the lesson |
-| `gifts[2].dim` | hard seasons |
-| `gifts[2].door` | mind |
-| `gifts[2].face` | echo |
-| `gifts[2].echo_of` | 木_水.function.definition_catalyst |
+| `gifts[2].dim` · read-only | hard seasons |
+| `gifts[2].door` · read-only | mind |
+| `gifts[2].face` · read-only | echo |
+| `gifts[2].echo_of` · read-only | 木_水.function.definition_catalyst |
 | `gifts[2].desc` | One hard season teaches you what a decade of easy ones could not. It goes in quietly, over reading and long talks and rest, and you keep it. |
 | `gifts[3].phrase` | Grows on rest |
-| `gifts[3].dim` | refueling |
-| `gifts[3].door` | mind |
-| `gifts[3].face` | wide |
-| `gifts[3].echo_of` | 木_水.carry.wide |
+| `gifts[3].dim` · read-only | refueling |
+| `gifts[3].door` · read-only | mind |
+| `gifts[3].face` · read-only | wide |
+| `gifts[3].echo_of` · read-only | 木_水.carry.wide |
 | `gifts[3].desc` | Give you water and you grow. A quiet week, a long book, and the reaching starts again on its own. |
 | `gifts[4].phrase` | Owns the stage |
-| `gifts[4].dim` | influence on others |
-| `gifts[4].door` | expression |
-| `gifts[4].face` | echo |
-| `gifts[4].echo_of` | 木_火.function.definition_catalyst |
+| `gifts[4].dim` · read-only | influence on others |
+| `gifts[4].door` · read-only | expression |
+| `gifts[4].face` · read-only | echo |
+| `gifts[4].echo_of` · read-only | 木_火.function.definition_catalyst |
 | `gifts[4].desc` | Put your name on the work and the whole table aims higher. Your reach, once visible, becomes the new ceiling, and nobody remembers deciding that. |
 | `gifts[5].phrase` | Makes it real |
-| `gifts[5].dim` | commitments |
-| `gifts[5].door` | action |
-| `gifts[5].face` | echo |
-| `gifts[5].echo_of` | 木_土.function.definition_catalyst |
+| `gifts[5].dim` · read-only | commitments |
+| `gifts[5].door` · read-only | action |
+| `gifts[5].face` · read-only | echo |
+| `gifts[5].echo_of` · read-only | 木_土.function.definition_catalyst |
 | `gifts[5].desc` | Ambition lands somewhere real with you. The idea becomes a lease, a title, a name on the door, while other people are still describing theirs. |
 | `gifts[6].phrase` | Sharpened by review |
-| `gifts[6].dim` | under review |
-| `gifts[6].door` | order |
-| `gifts[6].face` | echo |
-| `gifts[6].echo_of` | 木_金.function.definition_catalyst |
+| `gifts[6].dim` · read-only | under review |
+| `gifts[6].door` · read-only | order |
+| `gifts[6].face` · read-only | echo |
+| `gifts[6].echo_of` · read-only | 木_金.function.definition_catalyst |
 | `gifts[6].desc` | You grow fastest under exacting eyes. Give you an editor, a coach, a rule you chose, and the work comes back sharper every round. |
 | `shadows[0].phrase` | Starts five things |
-| `shadows[0].dim` | follow-through |
-| `shadows[0].door` | body |
-| `shadows[0].face` | echo |
-| `shadows[0].echo_of` | 木_木.function.definition_friction |
+| `shadows[0].dim` · read-only | follow-through |
+| `shadows[0].door` · read-only | body |
+| `shadows[0].face` · read-only | echo |
+| `shadows[0].echo_of` · read-only | 木_木.function.definition_friction |
 | `shadows[0].desc` | More growing force than your life has outlets for. Restless, overcommitted, five things begun just to spend the energy, and none of them finished. |
 | `shadows[1].phrase` | Crowds everyone out |
-| `shadows[1].dim` | close bonds |
-| `shadows[1].door` | body |
-| `shadows[1].face` | excess |
-| `shadows[1].echo_of` | 木_木.carry.excess |
+| `shadows[1].dim` · read-only | close bonds |
+| `shadows[1].door` · read-only | body |
+| `shadows[1].face` · read-only | excess |
+| `shadows[1].echo_of` · read-only | 木_木.carry.excess |
 | `shadows[1].desc` | Growth so dense no other light gets in. The people around you stop growing in your shade, and one day you notice you have too. |
 | `shadows[2].phrase` | Waits for signs |
-| `shadows[2].dim` | advice |
-| `shadows[2].door` | mind |
-| `shadows[2].face` | echo |
-| `shadows[2].echo_of` | 木_水.function.definition_friction |
+| `shadows[2].dim` · read-only | advice |
+| `shadows[2].door` · read-only | mind |
+| `shadows[2].face` · read-only | echo |
+| `shadows[2].echo_of` · read-only | 木_水.function.definition_friction |
 | `shadows[2].desc` | The move is ready. You are waiting for one more piece of advice before you make it, and the waiting has started to look like thinking. |
 | `shadows[3].phrase` | Floats between plans |
-| `shadows[3].dim` | direction |
-| `shadows[3].door` | mind |
-| `shadows[3].face` | excess |
-| `shadows[3].echo_of` | 木_水.carry.excess |
+| `shadows[3].dim` · read-only | direction |
+| `shadows[3].door` · read-only | mind |
+| `shadows[3].face` · read-only | excess |
+| `shadows[3].echo_of` · read-only | 木_水.carry.excess |
 | `shadows[3].desc` | Every new idea is a river, and you have followed so many that the roots are off the ground. Nothing is anchored. |
 | `shadows[4].phrase` | Promises too much |
-| `shadows[4].dim` | announcing early |
-| `shadows[4].door` | expression |
-| `shadows[4].face` | echo |
-| `shadows[4].echo_of` | 木_火.function.definition_friction |
+| `shadows[4].dim` · read-only | announcing early |
+| `shadows[4].door` · read-only | expression |
+| `shadows[4].face` · read-only | echo |
+| `shadows[4].echo_of` · read-only | 木_火.function.definition_friction |
 | `shadows[4].desc` | The announcement comes before the growth. You say yes on stage and pay for it offstage, and the next thing gets promised before this one is real. |
 | `shadows[5].phrase` | Owns too much |
-| `shadows[5].dim` | what you keep |
-| `shadows[5].door` | action |
-| `shadows[5].face` | echo |
-| `shadows[5].echo_of` | 木_土.function.definition_friction |
+| `shadows[5].dim` · read-only | what you keep |
+| `shadows[5].door` · read-only | action |
+| `shadows[5].face` · read-only | echo |
+| `shadows[5].echo_of` · read-only | 木_土.function.definition_friction |
 | `shadows[5].desc` | Every commitment you ever took on is still yours. The old role, the side venture, the promise from years ago, all kept, and all charging rent. |
 | `shadows[6].phrase` | Never good enough |
-| `shadows[6].dim` | being judged |
-| `shadows[6].door` | order |
-| `shadows[6].face` | echo |
-| `shadows[6].echo_of` | 木_金.function.definition_friction |
+| `shadows[6].dim` · read-only | being judged |
+| `shadows[6].door` · read-only | order |
+| `shadows[6].face` · read-only | echo |
+| `shadows[6].echo_of` · read-only | 木_金.function.definition_friction |
 | `shadows[6].desc` | Every rule met, every critique taken, until the standards stop shaping you and start shrinking you. The harshest voice you hear is your own, and it never says done. |
-| `door_note.body` | Wood |
-| `door_note.mind` | Water |
-| `door_note.expression` | Fire |
-| `door_note.action` | Earth |
-| `door_note.order` | Metal |
+| `door_note.body` · read-only | Wood |
+| `door_note.mind` · read-only | Water |
+| `door_note.expression` · read-only | Fire |
+| `door_note.action` · read-only | Earth |
+| `door_note.order` · read-only | Metal |
 | `yourNature_desc` | You see where things could go before most people see they could go anywhere, and you start moving while they are still deciding. What you build lasts longer than your attention on it. Halfway through finishing one thing you have already started the next, so you are rarely there to see it done. |
 | `dm_overview` | The Oak is Yang Wood, the first sign in the count of days, the oldest picture of beginning itself. It is the seed that argues with the ground and wins, the trunk that spends a hundred years walking toward the sky. Spring belongs to it, and so does every road that is still mostly promise. Whatever refuses to stay small grows under this sign. |
 | `who` · read-only | (no words yet) |

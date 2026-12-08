@@ -47,4 +47,3 @@ One row a member.
 | `Even` | written |
 | `Leans with you` | written |
 | `Lifts you` | written |
-<!-- view seal 17ba1cfa78dd f553e3b08814e3b05da0e3b02cb2e3b08c834199bb04e3fee2309e164d160ad3574d500faaf58d4d4c7822213c7f1546045ce3b0ecafe3b007d7e3b0143450468c91c7cd3f2b1e4bebcbe3b07d9be3b0e3dae3b0479c419978afb01f5524b2558317e3b0 -->

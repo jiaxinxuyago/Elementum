@@ -17,11 +17,11 @@
 | Key | Words |
 |---|---|
 | `term` | Overfueled |
-| `zh` | 身强 |
+| `zh` · read-only | 身强 |
 | `defline` | You take in more energy than you use, so the extra needs somewhere to go. This is how your chart is built. It is not a passing mood. |
-| `cond_tail` | more comes in than it burns. |
+| `cond_tail` · read-only | more comes in than it burns. |
 | `fold_verdict` | channel the surplus. |
-| `reading.status` | ruled |
+| `reading.status` · read-only | ruled |
 | `reading.mech[0]` | Two of your five energies add to you. Body is more of your own element, and Mind is the element that feeds it. |
 | `reading.mech[1]` | In your chart these two have your birth season or your roots behind them. Your core takes in more than a day can spend. |
 | `reading.mech[2]` | The other three spend you. Expression lets your energy out, Action puts it to work, and Order gives it a shape. They are the outlets your surplus is looking for. |
@@ -41,7 +41,7 @@
 | `reading.helps` | Give your extra force a place to go. Aim it, and do not store it. |
 | `reading.grow` | Expression, Action and Order |
 | `reading.release` | Body and Mind |
-| `remedy` | Channel |
+| `remedy` · read-only | Channel |
 | `run_line` | Your {Core} takes in more than it spends. |
 | `run_short` | Takes in more than it spends |
 | `run_headline` | You run Overfueled: your {Core} takes in more than it spends. |

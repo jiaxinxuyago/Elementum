@@ -39,4 +39,3 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_codex_te
 | `pass` | written |   | `season.pass` | You were born in {a} {MonthEl} month, and {MonthEl} feeds {Core}. |
 | `pass_same` | written |   | `season.pass_same` | You were born in {a} {MonthEl} month, the season of your own element. |
 | `fail` | written |   | `season.fail` | You were born in {a} {MonthEl} month, and {MonthEl} spends {Core}. |
-<!-- view seal 33e9311b3a24 1919e3b08814e3b05da0e3b02cb2e3b08c8341995fc23ccfad55550cd2ae0ad3574d08525d0f8d4d4c7899553c7f8c2134dbe3b0ecafe3b007d7e3b0f9d4e3b0b9e3e3b051cbe3b0735c12aff4670f47105fe3b0 -->

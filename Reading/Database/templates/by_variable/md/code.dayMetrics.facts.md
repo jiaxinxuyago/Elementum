@@ -42,4 +42,3 @@ One row a member.
 | `stamina` | Stamina | written |
 | `closeness` | Intimacy | written |
 | `mind` | Instinct vs Intellect | written |
-<!-- view seal 629ce39381bf 4cbce3b08814e3b05da0e3b02cb2e3b08c8341999e70eee3ad55517519540ad3574ddc7941528d4d4c78caa03c7f867e3559e3b0ecafe3b007d7e3b003a95fe3e3b0e26fe3b0e3dae3b0c62c23cc91905f07ae73a4048467e3b0 -->

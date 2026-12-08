@@ -53,4 +53,3 @@ Fields that draw `ELEMENT_PAIR.head_yin`, each as `[UI Field] - [Var] - [AXIS] �
 | **Water core × Earth — the Duty** | 水_土 | Earth channels {the archetype} | [`ELEMENT_PAIR/水_土.md`](../../by_axis/md/ELEMENT_PAIR/%E6%B0%B4_%E5%9C%9F.md) |
 | **Water core × Metal — the Root** | 水_金 | Metal gathers {the archetype} | [`ELEMENT_PAIR/水_金.md`](../../by_axis/md/ELEMENT_PAIR/%E6%B0%B4_%E9%87%91.md) |
 | **Water core × Water — the Core** | 水_水 | Water swells {the archetype} | [`ELEMENT_PAIR/水_水.md`](../../by_axis/md/ELEMENT_PAIR/%E6%B0%B4_%E6%B0%B4.md) |
-<!-- view seal 110e42dd968c c75be3b0221f62b61c0ae3b0d05d2cb2e3b0bb75e3b05da0e3b050fc1824f0cbe3b0e093e3b03deb27ef2577eecae3b0c2e5e3b0af07e3b0dada4da19439bb9033e7f91f4a675a83642d0a93ea04c0cce120084a95630cea58904c98f09daa356cd4d76e11088f4fdebcb08533e0e3b0 -->

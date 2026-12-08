@@ -23,99 +23,99 @@
 | `stem_keywords[0]` | Nurturing |
 | `stem_keywords[1]` | Patient |
 | `stem_keywords[2]` | Receptive |
-| `pinyin_display` | JǏ · YIN EARTH |
+| `pinyin_display` · read-only | JǏ · YIN EARTH |
 | `dm_claims[0]` | You make things grow by tending, not by forcing. |
 | `dm_claims[1]` | People feel steadier after time with you and cannot say why. |
 | `dm_mechanism` | Yin Earth that nourishes quietly, fertile ground that asks for no credit. |
 | `gifts[0].phrase` | Restful company |
-| `gifts[0].dim` | presence |
-| `gifts[0].door` | body |
-| `gifts[0].face` | echo |
-| `gifts[0].echo_of` | 土_土.function.definition_catalyst |
+| `gifts[0].dim` · read-only | presence |
+| `gifts[0].door` · read-only | body |
+| `gifts[0].face` · read-only | echo |
+| `gifts[0].echo_of` · read-only | 土_土.function.definition_catalyst |
 | `gifts[0].desc` | Nobody performs around you. The physical calm under everything lets friends unclench, say the true version, and stay an hour longer than they planned. |
 | `gifts[1].phrase` | Quietly essential |
-| `gifts[1].dim` | being noticed |
-| `gifts[1].door` | body |
-| `gifts[1].face` | wide |
-| `gifts[1].echo_of` | 土_土.function.definition_catalyst |
+| `gifts[1].dim` · read-only | being noticed |
+| `gifts[1].door` · read-only | body |
+| `gifts[1].face` · read-only | wide |
+| `gifts[1].echo_of` · read-only | 土_土.function.definition_catalyst |
 | `gifts[1].desc` | Plenty of ground and none of it announces itself. When you step back for a while, everything wilts a little, and everyone finally notices who was watering. |
 | `gifts[2].phrase` | Never forgets a kindness |
-| `gifts[2].dim` | how you learn |
-| `gifts[2].door` | mind |
-| `gifts[2].face` | echo |
-| `gifts[2].echo_of` | 土_火.function.definition_catalyst |
+| `gifts[2].dim` · read-only | how you learn |
+| `gifts[2].door` · read-only | mind |
+| `gifts[2].face` · read-only | echo |
+| `gifts[2].echo_of` · read-only | 土_火.function.definition_catalyst |
 | `gifts[2].desc` | Affection, praise and festivity all count as study for you. You learn best from people who were warm while they taught, and you never forget them. |
 | `gifts[3].phrase` | Perfect timing |
-| `gifts[3].dim` | timing |
-| `gifts[3].door` | mind |
-| `gifts[3].face` | wide |
-| `gifts[3].echo_of` | 土_火.carry.wide |
+| `gifts[3].dim` · read-only | timing |
+| `gifts[3].door` · read-only | mind |
+| `gifts[3].face` · read-only | wide |
+| `gifts[3].echo_of` · read-only | 土_火.carry.wide |
 | `gifts[3].desc` | With this much warmth in the ground, you know when to plant and when to leave it alone. Timing is the thing you never explain. |
 | `gifts[4].phrase` | Every word counts |
-| `gifts[4].dim` | speaking up |
-| `gifts[4].door` | expression |
-| `gifts[4].face` | echo |
-| `gifts[4].echo_of` | 土_金.function.definition_catalyst |
+| `gifts[4].dim` · read-only | speaking up |
+| `gifts[4].door` · read-only | expression |
+| `gifts[4].face` · read-only | echo |
+| `gifts[4].echo_of` · read-only | 土_金.function.definition_catalyst |
 | `gifts[4].desc` | You speak rarely and it lands. The exact word, the finished piece, the standard people quote after you leave. |
 | `gifts[5].phrase` | Feeds the table |
-| `gifts[5].dim` | provision |
-| `gifts[5].door` | action |
-| `gifts[5].face` | echo |
-| `gifts[5].echo_of` | 土_水.function.definition_catalyst |
+| `gifts[5].dim` · read-only | provision |
+| `gifts[5].door` · read-only | action |
+| `gifts[5].face` · read-only | echo |
+| `gifts[5].echo_of` · read-only | 土_水.function.definition_catalyst |
 | `gifts[5].desc` | There is always enough. Money, chances, people in motion pass through your steady hands, and nobody asks how it was there before they were hungry. |
 | `gifts[6].phrase` | Keeps every promise |
-| `gifts[6].dim` | obligations |
-| `gifts[6].door` | order |
-| `gifts[6].face` | echo |
-| `gifts[6].echo_of` | 土_木.function.definition_catalyst |
+| `gifts[6].dim` · read-only | obligations |
+| `gifts[6].door` · read-only | order |
+| `gifts[6].face` · read-only | echo |
+| `gifts[6].echo_of` · read-only | 土_木.function.definition_catalyst |
 | `gifts[6].desc` | Your care does not have seasons of convenience. What you said in spring still stands in winter, and people build their lives on that. |
 | `shadows[0].phrase` | Bogged down |
-| `shadows[0].dim` | what gets dropped |
-| `shadows[0].door` | body |
-| `shadows[0].face` | echo |
-| `shadows[0].echo_of` | 土_土.function.definition_friction |
+| `shadows[0].dim` · read-only | what gets dropped |
+| `shadows[0].door` · read-only | body |
+| `shadows[0].face` · read-only | echo |
+| `shadows[0].echo_of` · read-only | 土_土.function.definition_friction |
 | `shadows[0].desc` | Heaviness accumulating. Everything anyone drops goes into you and nothing drains out, and the field that grew things is turning to mud. |
 | `shadows[1].phrase` | Resists change |
-| `shadows[1].dim` | changing course |
-| `shadows[1].door` | body |
-| `shadows[1].face` | excess |
-| `shadows[1].echo_of` | 土_土.carry.excess |
+| `shadows[1].dim` · read-only | changing course |
+| `shadows[1].door` · read-only | body |
+| `shadows[1].face` · read-only | excess |
+| `shadows[1].echo_of` · read-only | 土_土.carry.excess |
 | `shadows[1].desc` | So much settled ground that nothing new can take root. The plan that worked once is still the plan, and the fresh idea never gets past the doorway. |
 | `shadows[2].phrase` | Lives on praise |
-| `shadows[2].dim` | praise |
-| `shadows[2].door` | mind |
-| `shadows[2].face` | echo |
-| `shadows[2].echo_of` | 土_火.function.definition_friction |
+| `shadows[2].dim` · read-only | praise |
+| `shadows[2].door` · read-only | mind |
+| `shadows[2].face` · read-only | echo |
+| `shadows[2].echo_of` · read-only | 土_火.function.definition_friction |
 | `shadows[2].desc` | Praise, sparks, novelty taken in all day while real understanding stays shallow. The warmth is spending you, and it feels like learning. |
 | `shadows[3].phrase` | Busy but barren |
-| `shadows[3].dim` | producing |
-| `shadows[3].door` | mind |
-| `shadows[3].face` | excess |
-| `shadows[3].echo_of` | 土_火.carry.excess |
+| `shadows[3].dim` · read-only | producing |
+| `shadows[3].door` · read-only | mind |
+| `shadows[3].face` · read-only | excess |
+| `shadows[3].echo_of` · read-only | 土_火.carry.excess |
 | `shadows[3].desc` | Baked hard by too much heat. Busy, warm, and producing nothing you wanted. |
 | `shadows[4].phrase` | Drained by demands |
-| `shadows[4].dim` | output on demand |
-| `shadows[4].door` | expression |
-| `shadows[4].face` | echo |
-| `shadows[4].echo_of` | 土_金.function.definition_friction |
+| `shadows[4].dim` · read-only | output on demand |
+| `shadows[4].door` · read-only | expression |
+| `shadows[4].face` · read-only | echo |
+| `shadows[4].echo_of` · read-only | 土_金.function.definition_friction |
 | `shadows[4].desc` | Everyone wants a harvest, and the field gives one every season without lying fallow. Producing on demand is starting to hollow the ground. |
 | `shadows[5].phrase` | Penny-watcher |
-| `shadows[5].dim` | control |
-| `shadows[5].door` | action |
-| `shadows[5].face` | echo |
-| `shadows[5].echo_of` | 土_水.function.definition_friction |
+| `shadows[5].dim` · read-only | control |
+| `shadows[5].door` · read-only | action |
+| `shadows[5].face` · read-only | echo |
+| `shadows[5].echo_of` · read-only | 土_水.function.definition_friction |
 | `shadows[5].desc` | Accounts checked daily, favors tracked, every flow managed past usefulness. The control spends the calm it was meant to protect. |
 | `shadows[6].phrase` | Sorry for everything |
-| `shadows[6].dim` | being judged |
-| `shadows[6].door` | order |
-| `shadows[6].face` | echo |
-| `shadows[6].echo_of` | 土_木.function.definition_friction |
+| `shadows[6].dim` · read-only | being judged |
+| `shadows[6].door` · read-only | order |
+| `shadows[6].face` · read-only | echo |
+| `shadows[6].echo_of` · read-only | 土_木.function.definition_friction |
 | `shadows[6].desc` | The yes is out before you have checked the tank, and when you fall short the harshest judgement comes from inside. You apologize for the weather. |
-| `door_note.body` | Earth |
-| `door_note.mind` | Fire |
-| `door_note.expression` | Metal |
-| `door_note.action` | Water |
-| `door_note.order` | Wood |
+| `door_note.body` · read-only | Earth |
+| `door_note.mind` · read-only | Fire |
+| `door_note.expression` · read-only | Metal |
+| `door_note.action` · read-only | Water |
+| `door_note.order` · read-only | Wood |
 | `yourNature_desc` | You make the people around you better, mostly by giving them somewhere good to grow. You do it quietly and take little credit. Season after season you give your ground for their growing, and you notice what it has cost you about a season too late. |
 | `dm_overview` | The Field is Yin Earth, the ground that lets itself be opened. It keeps late summer, when the year's work ripens and the soil shows what it has been quietly doing all along. It is the tilled dark earth of the family plot, taking seed, rain, even ash, and answering with harvest. All things return to it, and it turns none of them away. |
 | `who` · read-only | (no words yet) |

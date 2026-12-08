@@ -37,4 +37,3 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_year.jso
 | Member | State | Form | Station key | Text |
 |---|---|---|---|---|
 | `one` | written |   | `lived.title.seasons` | That year, season by season |
-<!-- view seal 875e2c676de0 64a9e3b08814e3b05da0e3b02cb2e3b08c83419935c1e4b7e23076aa6fbc0ad3574dd917ec828d4d4c786f733c7f1b0fe3b0ecafe3b007d7e3b01c9230a8e3b0a927e3b092d7e3b0735c12af990be3b0 -->

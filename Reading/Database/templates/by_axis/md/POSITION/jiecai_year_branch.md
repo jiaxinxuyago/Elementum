@@ -17,24 +17,24 @@
 
 | Key | Words |
 |---|---|
-| `term` | The Rival inside the Year Gate |
-| `term_zh` | 劫财在年支 |
-| `gate` | Year Gate |
-| `slot_zh` | 年支 |
-| `slot_kind` | branch |
+| `term` · read-only | The Rival inside the Year Gate |
+| `term_zh` · read-only | 劫财在年支 |
+| `gate` · read-only | Year Gate |
+| `slot_zh` · read-only | 年支 |
+| `slot_kind` · read-only | branch |
 | `domains[0]` | Family |
 | `domains[1]` | Wealth |
-| `defline` | The Rival lives inside your Year Gate. In your first home almost everything was shared, and almost everything was claimed. |
-| `reading` | As a child you shared a bed or a bike or a birthday with a sibling or a cousin who wanted their turn. Nothing at home stayed yours for long, which taught you to give quickly and to keep a quiet count. As an adult you say yes to family before you have worked out what it costs you. |
-| `teaser` | You grew up where mine and yours blurred, and you learned that loose money costs you relationships before it costs you cash. |
-| `domain_readings.Family` | You learned at home that a family runs on who asks first and who asks loudest. You stay close to your relatives once the terms between you are clear, and you pay for it whenever they are left loose. |
-| `domain_readings.Wealth` | Since childhood your money has had company, in shared accounts, borrowed sums and the relative whose need arrives before your surplus does. You set yourself the limits your first home lacked, and you set them late. You give gladly when some of it is yours alone and resent giving when all of it is open to a claim. |
+| `defline` · read-only | The Rival lives inside your Year Gate. In your first home almost everything was shared, and almost everything was claimed. |
+| `reading` · read-only | As a child you shared a bed or a bike or a birthday with a sibling or a cousin who wanted their turn. Nothing at home stayed yours for long, which taught you to give quickly and to keep a quiet count. As an adult you say yes to family before you have worked out what it costs you. |
+| `teaser` · read-only | You grew up where mine and yours blurred, and you learned that loose money costs you relationships before it costs you cash. |
+| `domain_readings.Family` · read-only | You learned at home that a family runs on who asks first and who asks loudest. You stay close to your relatives once the terms between you are clear, and you pay for it whenever they are left loose. |
+| `domain_readings.Wealth` · read-only | Since childhood your money has had company, in shared accounts, borrowed sums and the relative whose need arrives before your surplus does. You set yourself the limits your first home lacked, and you set them late. You give gladly when some of it is yours alone and resent giving when all of it is open to a claim. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | Your brothers, sisters and cousins shared your whole childhood with you, and they still reach for you first. When they ask you for help, that is love in its work clothes, the practical way they show they need you. |
-| `turn_catalyst` | When your competitive side runs low, you let relatives take the bigger share and say nothing. Ask for your part out loud once this season. |
-| `turn_friction` | You let every relative act as a stakeholder in your wallet when sharing gets out of hand. Say no to one request this month and keep it kind. |
-| `shadow_line` | You grow resentful when you give too much, keeping receipts for each gift and reading them aloud. |
-| `health_line` | You spend your reserves on people, and busy family seasons drain you further than you notice. You recover fastest with a quiet day alone after each gathering. |
+| `relations` · read-only | Your brothers, sisters and cousins shared your whole childhood with you, and they still reach for you first. When they ask you for help, that is love in its work clothes, the practical way they show they need you. |
+| `turn_catalyst` · read-only | When your competitive side runs low, you let relatives take the bigger share and say nothing. Ask for your part out loud once this season. |
+| `turn_friction` · read-only | You let every relative act as a stakeholder in your wallet when sharing gets out of hand. Say no to one request this month and keep it kind. |
+| `shadow_line` · read-only | You grow resentful when you give too much, keeping receipts for each gift and reading them aloud. |
+| `health_line` · read-only | You spend your reserves on people, and busy family seasons drain you further than you notice. You recover fastest with a quiet day alone after each gathering. |
 | `domain_climb.Family.headline` | What is yours is also your family's. |
 | `domain_climb.Family.recognition` | You treat family as people with a natural claim on your time, your space and your money. Sharing was how your first home held together, and refusing a relative still feels like disloyalty to you. You give without fuss, though privately you keep score of who takes the most. |
 | `domain_climb.Family.lived` | When you were small, clothes and attention were divided among several children, and you learned early to stand up for your part. By your teens you could win a share and hand it straight back, knowing exactly who had taken more. |

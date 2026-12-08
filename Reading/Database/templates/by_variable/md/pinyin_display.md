@@ -31,4 +31,3 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | **The Jewel** | 辛 | XĪN · YIN METAL | [`STEM/xin.md`](../../by_axis/md/STEM/xin.md) |
 | **The Ocean** | 壬 | RÉN · YANG WATER | [`STEM/ren.md`](../../by_axis/md/STEM/ren.md) |
 | **The Rain** | 癸 | GUǏ · YIN WATER | [`STEM/gui.md`](../../by_axis/md/STEM/gui.md) |
-<!-- view seal 31ecc40e5129 760fe3b0221f62b61c0ae3b0d05d2cb2e3b0bb75e3b05da0e3b0c28723ccc3ace3b0c2e5e3b0fbbee3b0dada4da19138010880db6ede9086040c27bc4c438b1534fbe3b0 -->

@@ -17,31 +17,31 @@
 | Key | Words |
 |---|---|
 | `persona_name` | The General |
-| `domains[0]` | Pressure |
-| `domains[1]` | Command |
-| `domains[2]` | Crisis |
-| `definition_line` | Pressure that doesn't grant permission, the trial that forges |
-| `keyword` | Force |
-| `charge` | fierce |
-| `pole_catalyst` | Command |
-| `pole_friction` | Harshness |
+| `domains[0]` · read-only | Pressure |
+| `domains[1]` · read-only | Command |
+| `domains[2]` · read-only | Crisis |
+| `definition_line` · read-only | Pressure that doesn't grant permission, the trial that forges |
+| `keyword` · read-only | Force |
+| `charge` · read-only | fierce |
+| `pole_catalyst` · read-only | Command |
+| `pole_friction` · read-only | Harshness |
 | `adj_catalyst[0]` | Decisive |
 | `adj_catalyst[1]` | Cool-headed |
 | `adj_catalyst[2]` | Battle-ready |
 | `adj_friction[0]` | Punishing |
 | `adj_friction[1]` | Bossy |
 | `adj_friction[2]` | Burned-out |
-| `face_kw[0]` | Forging |
-| `face_kw[1]` | Relentless |
-| `face_kw[2]` | Decisive |
-| `face_teaser` | Pressure never asks your permission. You’re sharpened by the trials you would never have chosen. You meet the hard thing head-on where others flinch, decisive and hard to rattle. The watch is for when force becomes a reflex on what only needed a lighter hand. |
-| `family_brief` | your authority & structure |
-| `family_clause` | the structure you answer to and grow into |
-| `family_element.appetite` | challenge, pressure, and the trials that forge you |
-| `family_element.notAlone` | not control alone, but everything that tests you and steadies you |
-| `ruling_domains[0]` | Career |
-| `ruling_domains[1]` | Health |
-| `ruling_domains[2]` | Growth |
+| `face_kw[0]` · read-only | Forging |
+| `face_kw[1]` · read-only | Relentless |
+| `face_kw[2]` · read-only | Decisive |
+| `face_teaser` · read-only | Pressure never asks your permission. You’re sharpened by the trials you would never have chosen. You meet the hard thing head-on where others flinch, decisive and hard to rattle. The watch is for when force becomes a reflex on what only needed a lighter hand. |
+| `family_brief` · read-only | your authority & structure |
+| `family_clause` · read-only | the structure you answer to and grow into |
+| `family_element.appetite` · read-only | challenge, pressure, and the trials that forge you |
+| `family_element.notAlone` · read-only | not control alone, but everything that tests you and steadies you |
+| `ruling_domains[0]` · read-only | Career |
+| `ruling_domains[1]` · read-only | Health |
+| `ruling_domains[2]` · read-only | Growth |
 | `decade_lines.Career.helping.ahead` | You take on hard assignments and real pressure, and you rise because of them. With every one you see through, you gain authority. |
 | `decade_lines.Career.helping.lived` | You were handed the hard tasks, and you met pressure that would have stopped most people. Handling it, you rose and learned your strength in the worst weeks. |
 | `decade_lines.Career.heavy.lived` | You worked under constant pressure, from hard demands, tight deadlines and fights you had not chosen. On sheer grit you kept going, and the few people who stood by you made the difference. |

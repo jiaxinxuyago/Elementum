@@ -59,4 +59,3 @@ The rows of this family in `TEMPLATED/tpl_year.json`, by station key. This page 
 | `lived.mantra.乙巳.order.grow` | You grew toward the standard. It fit you. |
 | `lived.mantra.乙巳.order.heavy` | You learned which duties were yours. The others you set down. |
 | `lived.mantra.乙巳.order.need` | The year gave you a shape to grow along. |
-<!-- view seal 49f5f7843a35 1417e3b08814e3b05da0e3b02cb2e3b08c83419983b073ef59346cb8f727fa350ad3574ddbfa42254c7864963c7f43f2e3f7e3b0ecafe3b007d7e3b024fae3b09649e3b0dc02e3b008f6e3b0ceb2e3b0bd2c4199eba48f151df43515691c11107aa777ff7de4136ee799d81cab4064a89ddb5991b48a22894450e3b0 -->

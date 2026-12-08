@@ -40,4 +40,3 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_now_line
 | `present` | written |   | `volume_clause.present` | you have a fair share of it |
 | `abundant` | written |   | `volume_clause.abundant` | you have plenty of it |
 | `dominant` | written |   | `volume_clause.dominant` | you have more of it than of any other energy |
-<!-- view seal f8cfa4ac3f37 234ee3b08814e3b05da0e3b02cb2e3b08c83419992ca49e75934274d4ba40ad3574d500faaf58d4d4c78a39a3c7f62bce3b0ecafe3b007d7e3b02c69e3b0d42ce3b08b2ce3b0735c12af6758606042d6b370528ce3b0 -->

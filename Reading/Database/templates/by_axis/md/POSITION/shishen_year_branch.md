@@ -17,24 +17,24 @@
 
 | Key | Words |
 |---|---|
-| `term` | The Artisan inside the Year Gate |
-| `term_zh` | 食神在年支 |
-| `gate` | Year Gate |
-| `slot_zh` | 年支 |
-| `slot_kind` | branch |
+| `term` · read-only | The Artisan inside the Year Gate |
+| `term_zh` · read-only | 食神在年支 |
+| `gate` · read-only | Year Gate |
+| `slot_zh` · read-only | 年支 |
+| `slot_kind` · read-only | branch |
 | `domains[0]` | Family |
 | `domains[1]` | Health |
-| `defline` | The Artisan lives inside your Year Gate. Underneath your early years were comfort and care, given freely. |
-| `reading` | Ease came to you early, before you had to earn it, and you trust simple pleasures and take them without apology. Whatever else your first home held, you took a store of warmth from the people who raised you and drew on it in every hard season since. You feel the cost when a task offers no comfort at all, putting such work off longer than you mean to. |
-| `teaser` | You were fed well early on in every sense, and you keep that ease alive by looking after other people. |
-| `domain_readings.Family` | Your family’s older generation kept an open door, and as a child you thought every home was like that. You feel it now as an instinct for kinship, gathering relatives the way a hearth gathers chairs. You are the one who keeps the family rituals going, from birthdays to the long holiday visits. |
-| `domain_readings.Health` | You have a friendly constitution and digest food and life well. Your risks come from indulgence more than from fragility, a habit of saying yes to one more treat or one more late night. You follow a full weekend with a few lighter days when you remember to, and you feel the weeks you forget. |
+| `defline` · read-only | The Artisan lives inside your Year Gate. Underneath your early years were comfort and care, given freely. |
+| `reading` · read-only | Ease came to you early, before you had to earn it, and you trust simple pleasures and take them without apology. Whatever else your first home held, you took a store of warmth from the people who raised you and drew on it in every hard season since. You feel the cost when a task offers no comfort at all, putting such work off longer than you mean to. |
+| `teaser` · read-only | You were fed well early on in every sense, and you keep that ease alive by looking after other people. |
+| `domain_readings.Family` · read-only | Your family’s older generation kept an open door, and as a child you thought every home was like that. You feel it now as an instinct for kinship, gathering relatives the way a hearth gathers chairs. You are the one who keeps the family rituals going, from birthdays to the long holiday visits. |
+| `domain_readings.Health` · read-only | You have a friendly constitution and digest food and life well. Your risks come from indulgence more than from fragility, a habit of saying yes to one more treat or one more late night. You follow a full weekend with a few lighter days when you remember to, and you feel the weeks you forget. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | The older people who raised you showed love through the table, and their sayings come back to you when you cook. You carry their recipes into every meal you make for others, and the people you feed taste where you come from. |
-| `turn_catalyst` | If you go short on appetite and ease, your energy runs low. Eat well, rest properly and take the comfort offered, because you refill through your body first. |
-| `turn_friction` | You slide into indulgence once ease takes over, reaching for comfort past what does you good. Keep your pleasures, and spend the quiet days between them making something. |
-| `shadow_line` | You drift when ease runs too strong, using small comforts to dull yourself until whole seasons pass without a plan. |
-| `health_line` | A hard week shows first in your appetite, and your meals stop keeping their hours. A full night's sleep puts you right faster than anything else does. |
+| `relations` · read-only | The older people who raised you showed love through the table, and their sayings come back to you when you cook. You carry their recipes into every meal you make for others, and the people you feed taste where you come from. |
+| `turn_catalyst` · read-only | If you go short on appetite and ease, your energy runs low. Eat well, rest properly and take the comfort offered, because you refill through your body first. |
+| `turn_friction` · read-only | You slide into indulgence once ease takes over, reaching for comfort past what does you good. Keep your pleasures, and spend the quiet days between them making something. |
+| `shadow_line` · read-only | You drift when ease runs too strong, using small comforts to dull yourself until whole seasons pass without a plan. |
+| `health_line` · read-only | A hard week shows first in your appetite, and your meals stop keeping their hours. A full night's sleep puts you right faster than anything else does. |
 | `domain_climb.Family.headline` | Fed well as a child, you now feed everyone else. |
 | `domain_climb.Family.recognition` | You hold your family together through comfort, the visit kept and the favour done and the table set. Care reached you first as warmth and you give it back the same way, which leaves you feeling useless in a family crisis that kindness cannot touch. What you want from your family is ease, and you work hard to make it. |
 | `domain_climb.Family.lived` | When you were small, food and warmth were on hand every day, given before anyone thought to ask. By your teens you judged every home by how it felt to walk into. |

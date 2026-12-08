@@ -41,4 +41,3 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_year.jso
 | `day_opposed` | written |   | `title.meet.day_opposed` | The year that tests you |
 | `day_same` | written |   | `title.meet.day_same` | You meet yourself |
 | `decade_same` | written |   | `title.meet.decade_same` | The decade comes to a head |
-<!-- view seal b357c748a49b ffe8e3b08814e3b05da0e3b02cb2e3b08c83419969d05f58e230c63357100ad3574d874d175f8d4d4c78c6c43c7f6545b0dce3b0ecafe3b007d7e3b097aecec5e3b060e5e3b092d7e3b0735c12afd1f8d1dac1ca9d62e3b0 -->

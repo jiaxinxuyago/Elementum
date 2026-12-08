@@ -17,9 +17,9 @@
 
 | Key | Words |
 |---|---|
-| `Overfueled` | {Core} runs Overfueled. {nEase} energies feed a core already full. {nSeek} are where the surplus should go. |
-| `Underfueled` | {Core} runs Underfueled. {nSeek} energies are what the core is asking for. {nEase} already carry weight. |
-| `Balanced` | {Core} runs Balanced. Your five energies hold each other, and none of them needs to grow or be released. |
+| `Overfueled` · read-only | {Core} runs Overfueled. {nEase} energies feed a core already full. {nSeek} are where the surplus should go. |
+| `Underfueled` · read-only | {Core} runs Underfueled. {nSeek} energies are what the core is asking for. {nEase} already carry weight. |
+| `Balanced` · read-only | {Core} runs Balanced. Your five energies hold each other, and none of them needs to grow or be released. |
 
 ## Ore (retired words, read-only)
 

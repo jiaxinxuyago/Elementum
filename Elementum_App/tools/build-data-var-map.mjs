@@ -186,6 +186,11 @@ for (const o of outputs) {
     for (const x of o.parked || []) parked.push([o.path, x])
   }
 }
+// The hash of each file of templates/ as now written, so that a later run tells a change by hand (B30, written.mjs).
+if (!CHECK && stationWriter) {
+  const { isRecorded, recordWritten } = await import(pathToFileURL(path.join(__dirname, 'datamap', 'written.mjs')).href)
+  recordWritten(outputs.filter((o) => !o.build && !o.hold && isRecorded(o.path)).map((o) => [o.path, o.content]), [], REPO_ROOT)
+}
 
 // The record of the recount. Of the real source and the whole run only: a scratch copy has no station of its own.
 let recountSays = null // --check: { source: [...], world: [...] } when the file on disk is not the recount of today

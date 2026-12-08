@@ -17,26 +17,26 @@
 
 | Key | Words |
 |---|---|
-| `term` | The Sage inside the Hour Gate |
-| `term_zh` | 正印在时支 |
-| `gate` | Hour Gate |
-| `slot_zh` | 时支 |
-| `slot_kind` | branch |
+| `term` · read-only | The Sage inside the Hour Gate |
+| `term_zh` · read-only | 正印在时支 |
+| `gate` · read-only | Hour Gate |
+| `slot_zh` · read-only | 时支 |
+| `slot_kind` · read-only | branch |
 | `domains[0]` | Family |
 | `domains[1]` | Health |
 | `domains[2]` | Mind |
-| `defline` | The Sage lives inside your Hour Gate. Underneath your later years is a quiet store of care, given back. |
-| `reading` | As you grow older you keep a house that people like to visit, and help reaches you from the people after you without your asking. Being looked after is how you refill, and others take on jobs you once did alone. The cost is that you hand over more than you need to and lose the knack of the jobs you gave away. You feel smallest in the weeks when nobody needs anything from you, and you rarely say so. |
-| `teaser` | In later years you lean on quiet backing, drawing on goodwill you built when you were younger. You sleep easily, because you know who would come if you called. |
-| `domain_readings.Family` | You take your family's help and want to return every favour the same day. You count what they do for you, and they would rather you did not. On your better days you thank them plainly and let the favour stand. |
-| `domain_readings.Health` | You stay healthy on company more than on discipline. You get more energy from an afternoon visit than from a whole quiet day of rest, and you notice the difference by evening in your step and your mood. |
-| `domain_readings.Mind` | You keep your mind clear the way a gardener keeps a garden green, with daily reading and weekly conversation. Your sharp thinking comes from that upkeep. You notice the weeks you skip it, because you have less to say at the table. |
+| `defline` · read-only | The Sage lives inside your Hour Gate. Underneath your later years is a quiet store of care, given back. |
+| `reading` · read-only | As you grow older you keep a house that people like to visit, and help reaches you from the people after you without your asking. Being looked after is how you refill, and others take on jobs you once did alone. The cost is that you hand over more than you need to and lose the knack of the jobs you gave away. You feel smallest in the weeks when nobody needs anything from you, and you rarely say so. |
+| `teaser` · read-only | In later years you lean on quiet backing, drawing on goodwill you built when you were younger. You sleep easily, because you know who would come if you called. |
+| `domain_readings.Family` · read-only | You take your family's help and want to return every favour the same day. You count what they do for you, and they would rather you did not. On your better days you thank them plainly and let the favour stand. |
+| `domain_readings.Health` · read-only | You stay healthy on company more than on discipline. You get more energy from an afternoon visit than from a whole quiet day of rest, and you notice the difference by evening in your step and your mood. |
+| `domain_readings.Mind` · read-only | You keep your mind clear the way a gardener keeps a garden green, with daily reading and weekly conversation. Your sharp thinking comes from that upkeep. You notice the weeks you skip it, because you have less to say at the table. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | Your people are the ones you were kind to first, relatives, old students and neighbours you helped years ago. They turn up with news and stay for your stories, and you value the staying more than the news. |
-| `turn_catalyst` | You wave help away and leave goodwill sitting unused. Accept the next three offers outright, because you earned them. |
-| `turn_friction` | Once the gentle care around you settles too deep, you drift into letting others do it all. Keep one responsibility that is genuinely yours. |
-| `shadow_line` | You let others shelter you so completely that you stop facing the weather and end up protected from life itself. |
-| `health_line` | You keep your body on a gentle rhythm of soft exercise and unhurried meals. Your energy holds on the days you keep it and fades when you rush. |
+| `relations` · read-only | Your people are the ones you were kind to first, relatives, old students and neighbours you helped years ago. They turn up with news and stay for your stories, and you value the staying more than the news. |
+| `turn_catalyst` · read-only | You wave help away and leave goodwill sitting unused. Accept the next three offers outright, because you earned them. |
+| `turn_friction` · read-only | Once the gentle care around you settles too deep, you drift into letting others do it all. Keep one responsibility that is genuinely yours. |
+| `shadow_line` · read-only | You let others shelter you so completely that you stop facing the weather and end up protected from life itself. |
+| `health_line` · read-only | You keep your body on a gentle rhythm of soft exercise and unhurried meals. Your energy holds on the days you keep it and fades when you rush. |
 | `domain_climb.Family.headline` | Your family looks after you, and you let it. |
 | `domain_climb.Family.recognition` | Younger people look after you more than you expected, with visits and help and small kindnesses. Being cared for is what lets you rest, and you settle into their care and stop running everything yourself. What you want from your family now is company as much as help. |
 | `domain_climb.Family.lived` | In your Late Chapter kindness has come to you unasked, a lift or a call or a visit from the ones who come after you. You have learned to let it in, and that has drawn your relatives closer than they were in your busiest years. |

@@ -17,24 +17,24 @@
 
 | Key | Words |
 |---|---|
-| `term` | The Steward at the Year Gate |
-| `term_zh` | 正财在年干 |
-| `gate` | Year Gate |
-| `slot_zh` | 年干 |
-| `slot_kind` | stem |
+| `term` · read-only | The Steward at the Year Gate |
+| `term_zh` · read-only | 正财在年干 |
+| `gate` · read-only | Year Gate |
+| `slot_zh` · read-only | 年干 |
+| `slot_kind` · read-only | stem |
 | `domains[0]` | Wealth |
 | `domains[1]` | Family |
-| `defline` | The Steward stands at your Year Gate, in plain view. Your first home ran on care, counting and things kept. |
-| `reading` | You grew up where money was spoken about plainly and spent with a plan, and that good sense was the first thing people saw in your family. Care with money reached you as safety, and you still feel calm when the accounts are in order and uneasy when they are not. The habits you formed before sixteen come back to you whenever money gets tight, and they steady you when others stall. |
-| `teaser` | You learned early what things cost, and it shows in how carefully you build. |
-| `domain_readings.Wealth` | You spend from a list and let your savings grow quietly while louder people show off. A big purchase leaves you uneasy for days, even when the money is there. You keep rising on boring progress, one careful choice at a time. |
-| `domain_readings.Family` | You treat family as a household to keep running more than a stage to perform on. You meet what you owe your relatives, look after your elders and help with groceries and paid bills rather than speeches. In your first home that was how love looked, and it is still the way you show yours. |
+| `defline` · read-only | The Steward stands at your Year Gate, in plain view. Your first home ran on care, counting and things kept. |
+| `reading` · read-only | You grew up where money was spoken about plainly and spent with a plan, and that good sense was the first thing people saw in your family. Care with money reached you as safety, and you still feel calm when the accounts are in order and uneasy when they are not. The habits you formed before sixteen come back to you whenever money gets tight, and they steady you when others stall. |
+| `teaser` · read-only | You learned early what things cost, and it shows in how carefully you build. |
+| `domain_readings.Wealth` · read-only | You spend from a list and let your savings grow quietly while louder people show off. A big purchase leaves you uneasy for days, even when the money is there. You keep rising on boring progress, one careful choice at a time. |
+| `domain_readings.Family` · read-only | You treat family as a household to keep running more than a stage to perform on. You meet what you owe your relatives, look after your elders and help with groceries and paid bills rather than speeches. In your first home that was how love looked, and it is still the way you show yours. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | Growing up, you had a provident parent or grandparent whose carefulness made you feel safe. You learned from them that a plan is a kind of love, and you still trust a careful person over a charming one. |
-| `turn_catalyst` | Careful keeping comes hard to you, and you build it the way you build savings, one deposit at a time. Budget one small thing each month as practice. |
-| `turn_friction` | When you count too closely, you make your generosity wait on a spreadsheet. Loosen one ledger and let someone treat you. |
-| `shadow_line` | You turn prudence miserly, saving your joy for a rainy day and then leaving that day off the calendar. |
-| `health_line` | You budget your energy the way you budget money, thriving on regular hours and straining under sudden splurges of effort. Honest routines keep your energy even. |
+| `relations` · read-only | Growing up, you had a provident parent or grandparent whose carefulness made you feel safe. You learned from them that a plan is a kind of love, and you still trust a careful person over a charming one. |
+| `turn_catalyst` · read-only | Careful keeping comes hard to you, and you build it the way you build savings, one deposit at a time. Budget one small thing each month as practice. |
+| `turn_friction` · read-only | When you count too closely, you make your generosity wait on a spreadsheet. Loosen one ledger and let someone treat you. |
+| `shadow_line` · read-only | You turn prudence miserly, saving your joy for a rainy day and then leaving that day off the calendar. |
+| `health_line` · read-only | You budget your energy the way you budget money, thriving on regular hours and straining under sudden splurges of effort. Honest routines keep your energy even. |
 | `domain_climb.Wealth.headline` | You know the value of money, and always have. |
 | `domain_climb.Wealth.recognition` | You spend with a list and save before anyone asks you to, and money that sits unplanned makes you uneasy. Order around money has felt like safety since your first years, and you lose more sleep over a careless purchase than it ever cost you. You are slower to enjoy what you have than to keep it. |
 | `domain_climb.Wealth.lived` | At home every coin was counted and spent with care, and you learned what things cost before most children do. By your teens you would wait weeks for something you wanted while your friends spent on the spot. |

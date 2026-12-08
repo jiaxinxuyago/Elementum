@@ -19,12 +19,12 @@
 |---|---|
 | `name_zh` | 伤官配印 |
 | `name_en` | The Virtuoso harnessed by the Sage |
-| `trigger_gods[0][0]` | 伤官 |
-| `trigger_gods[1][0]` | 正印 |
-| `target_domains[0]` | Career |
-| `target_domains[1]` | Mind |
-| `line` | You have both flair and the patience to study, and each makes the other stronger. Learn the craft before you show off, and what you make will last. |
-| `reading` | Your boldest ideas and your patience for study help each other instead of fighting. Each credential you earn sharpens how you present, and each time you perform you find out whether the learning holds. Build your stage and your library in the same decade. Together they turn raw talent into a name that lasts. |
+| `trigger_gods[0][0]` · read-only | 伤官 |
+| `trigger_gods[1][0]` · read-only | 正印 |
+| `target_domains[0]` · read-only | Career |
+| `target_domains[1]` · read-only | Mind |
+| `line` · read-only | You have both flair and the patience to study, and each makes the other stronger. Learn the craft before you show off, and what you make will last. |
+| `reading` · read-only | Your boldest ideas and your patience for study help each other instead of fighting. Each credential you earn sharpens how you present, and each time you perform you find out whether the learning holds. Build your stage and your library in the same decade. Together they turn raw talent into a name that lasts. |
 | `fused_line` | Your talent and your training sit so close together that you rarely have to choose between them. |
 | `domain_lines.Career` | Your boldest ideas and your patience for study also feed each other, with every course you finish making you braver in public. |
 | `domain_lines.Mind` | You also learn by showing what you learn, turning every course you finish into something you say out loud. |

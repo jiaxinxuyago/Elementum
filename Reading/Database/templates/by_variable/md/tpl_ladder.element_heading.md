@@ -42,4 +42,3 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_ladder.j
 | `earth` | written |   | `element_heading.Earth` | Earth is the element of ground. It holds, steadies and supports. |
 | `metal` | written |   | `element_heading.Metal` | Metal is the element of clarity. It sorts, cuts and decides. |
 | `water` | written |   | `element_heading.Water` | Water is the element of flow. It moves, senses and finds a way. |
-<!-- view seal 6543d1a9776d daf6e3b08814e3b05da0e3b02cb2e3b08c83419950f8d3d7e2301b5316f50ad3574d500faaf58d4d4c78ac763c7f62bce3b0ecafe3b007d7e3b0c957b77d2a15e3b04320e3b01d93e3b0735c12af08fe5d2c9f6440da852ce3b0 -->

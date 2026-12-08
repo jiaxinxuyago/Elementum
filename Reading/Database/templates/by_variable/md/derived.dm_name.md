@@ -59,4 +59,3 @@ One row a member.
 | `辛` | worked out from the chart, never written |
 | `壬` | worked out from the chart, never written |
 | `癸` | worked out from the chart, never written |
-<!-- view seal 9a72ba558863 af67e3b08814e3b05da0e3b02cb2e3b08c834199aea31d7066ba4d2535720ad3574d2787c54e4c7824dad5ef62bc85cbe3b0ecafe3b007d7e3b04caba4cc027f47f47c1bcbd13da0c4d8d55a29610815ffa56f04f62c4ef6e3b0b8f2e3b0e3dae3b0479c4199e63361c42c8765f6f731cc0d19b06327adb3c80ae3b0 -->

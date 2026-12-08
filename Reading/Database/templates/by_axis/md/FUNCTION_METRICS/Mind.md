@@ -16,21 +16,21 @@
 
 | Key | Words |
 |---|---|
-| `function` | mind |
-| `gods[0]` | 偏印 |
-| `gods[1]` | 正印 |
-| `element_note` | the feeder element; the style bar reads its volume |
-| `bars[0].key` | intuition |
+| `function` · read-only | mind |
+| `gods[0]` · read-only | 偏印 |
+| `gods[1]` · read-only | 正印 |
+| `element_note` · read-only | the feeder element; the style bar reads its volume |
+| `bars[0].key` · read-only | intuition |
 | `bars[0].label` | Intuition |
-| `bars[0].god` | 偏印 |
+| `bars[0].god` · read-only | 偏印 |
 | `bars[0].persona` | The Alchemist |
 | `bars[0].ask` | how much you learn by your own route |
-| `bars[1].key` | stability |
+| `bars[1].key` · read-only | stability |
 | `bars[1].label` | Stability |
-| `bars[1].god` | 正印 |
+| `bars[1].god` · read-only | 正印 |
 | `bars[1].persona` | The Sage |
 | `bars[1].ask` | how much solid ground you need before you move |
-| `bars[2].key` | instinct_research |
+| `bars[2].key` · read-only | instinct_research |
 | `bars[2].label` | Instinct · Research |
 | `bars[2].style` · read-only | `true` |
 | `bars[2].ends[0]` | Instinct |

@@ -17,24 +17,24 @@
 
 | Key | Words |
 |---|---|
-| `term` | The Horizon at the Year Gate |
-| `term_zh` | 偏财在年干 |
-| `gate` | Year Gate |
-| `slot_zh` | 年干 |
-| `slot_kind` | stem |
+| `term` · read-only | The Horizon at the Year Gate |
+| `term_zh` · read-only | 偏财在年干 |
+| `gate` · read-only | Year Gate |
+| `slot_zh` · read-only | 年干 |
+| `slot_kind` · read-only | stem |
 | `domains[0]` | Wealth |
 | `domains[1]` | Family |
-| `defline` | The Horizon stands at your Year Gate, in plain view. Your first home spent openly on people and on chances. |
-| `reading` | Money moved freely in the house you grew up in, and you learned early to spot a chance quickly and to hold your cash loosely. As a child you met a steady stream of guests and relatives, watching how one contact led to the next. That ease with risk has served you well, though you still give faster than you keep. |
-| `teaser` | You find your money on the move and through strangers, and rarely by sitting still. |
-| `domain_readings.Wealth` | Your money comes through open doors rather than vaults, much as your family's money did when you were young. You spend on the next chance before the last one has paid, and you count the people you meet along the way as part of the return. |
-| `domain_readings.Family` | You grew up in a household that spent on visitors and new plans, and it taught you what a wide door is worth and what it costs. You still treat relatives to the trip or the outing first and look at what is left afterwards. |
+| `defline` · read-only | The Horizon stands at your Year Gate, in plain view. Your first home spent openly on people and on chances. |
+| `reading` · read-only | Money moved freely in the house you grew up in, and you learned early to spot a chance quickly and to hold your cash loosely. As a child you met a steady stream of guests and relatives, watching how one contact led to the next. That ease with risk has served you well, though you still give faster than you keep. |
+| `teaser` · read-only | You find your money on the move and through strangers, and rarely by sitting still. |
+| `domain_readings.Wealth` · read-only | Your money comes through open doors rather than vaults, much as your family's money did when you were young. You spend on the next chance before the last one has paid, and you count the people you meet along the way as part of the return. |
+| `domain_readings.Family` · read-only | You grew up in a household that spent on visitors and new plans, and it taught you what a wide door is worth and what it costs. You still treat relatives to the trip or the outing first and look at what is left afterwards. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | You learned about giving from your father or an older patron, through their generosity or through what its absence cost you. You repay that lesson by giving the way they did, quickly and in person, and you are still learning to plan it. |
-| `turn_catalyst` | You sense an opening and stay put, leaving the door unknocked. Take a trip on a hunch this month and see who you meet on the way. |
-| `turn_friction` | When you keep money, favours and attention moving, you let none of it settle. Anchor one asset this year and let it bore you. |
-| `shadow_line` | You turn your generosity into a show, and being seen to give becomes the reason you give. |
-| `health_line` | You feel lively in motion, and your energy pools when you sit still for long. A day indoors leaves you heavier than a long walk does. |
+| `relations` · read-only | You learned about giving from your father or an older patron, through their generosity or through what its absence cost you. You repay that lesson by giving the way they did, quickly and in person, and you are still learning to plan it. |
+| `turn_catalyst` · read-only | You sense an opening and stay put, leaving the door unknocked. Take a trip on a hunch this month and see who you meet on the way. |
+| `turn_friction` · read-only | When you keep money, favours and attention moving, you let none of it settle. Anchor one asset this year and let it bore you. |
+| `shadow_line` · read-only | You turn your generosity into a show, and being seen to give becomes the reason you give. |
+| `health_line` · read-only | You feel lively in motion, and your energy pools when you sit still for long. A day indoors leaves you heavier than a long walk does. |
 | `domain_climb.Wealth.headline` | For you, money is for moving toward the next opening. |
 | `domain_climb.Wealth.recognition` | You spend on people and plans easily, and a good opening excites you more than money sitting still. You learned in childhood that the best things arrive unplanned, and you take bets that frighten more careful people. You find it hardest to keep a nest egg apart from your generosity, and a windfall rarely stays long enough to start one. |
 | `domain_climb.Wealth.lived` | Growing up you saw money come into your first home through side doors and leave again on visitors and new plans. By your teens you had a quick eye for a chance, and saving was something you had to teach yourself. |

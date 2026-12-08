@@ -17,26 +17,26 @@
 
 | Key | Words |
 |---|---|
-| `term` | The Sage at the Hour Gate |
-| `term_zh` | 正印在时干 |
-| `gate` | Hour Gate |
-| `slot_zh` | 时干 |
-| `slot_kind` | stem |
+| `term` · read-only | The Sage at the Hour Gate |
+| `term_zh` · read-only | 正印在时干 |
+| `gate` · read-only | Hour Gate |
+| `slot_zh` · read-only | 时干 |
+| `slot_kind` · read-only | stem |
 | `domains[0]` | Family |
 | `domains[1]` | Growth |
 | `domains[2]` | Mind |
-| `defline` | The Sage stands at your Hour Gate, in plain view. In later life you are seen as the one who teaches and protects. |
-| `reading` | In your Late Chapter you give care and knowledge freely to anyone younger who will listen, in the family or out of it. Teaching keeps you useful, which is why you are the person others call when something goes wrong. You hear other people’s troubles far more than anyone asks after you, and you feel that on quiet evenings. |
-| `teaser` | Later on you become the elder people consult, and you keep your knowledge warm by giving it away. |
-| `domain_readings.Family` | You are the one who keeps the family's stories, recipes and rules. You hand them on without being asked, at the table and in the kitchen, and the youngest pick them up from you first. |
-| `domain_readings.Growth` | You grow by giving your learning a form, in classes, letters and advice that people keep. You shape what you know into things people can hold and use, and you learn as much from it as they do. |
-| `domain_readings.Mind` | Your mind works like a well-kept library, warm, in order and well visited. You think most clearly with someone else's question in front of you. You feel slower in a week when nobody brings you one, and sharper as soon as someone does. |
+| `defline` · read-only | The Sage stands at your Hour Gate, in plain view. In later life you are seen as the one who teaches and protects. |
+| `reading` · read-only | In your Late Chapter you give care and knowledge freely to anyone younger who will listen, in the family or out of it. Teaching keeps you useful, which is why you are the person others call when something goes wrong. You hear other people’s troubles far more than anyone asks after you, and you feel that on quiet evenings. |
+| `teaser` · read-only | Later on you become the elder people consult, and you keep your knowledge warm by giving it away. |
+| `domain_readings.Family` · read-only | You are the one who keeps the family's stories, recipes and rules. You hand them on without being asked, at the table and in the kitchen, and the youngest pick them up from you first. |
+| `domain_readings.Growth` · read-only | You grow by giving your learning a form, in classes, letters and advice that people keep. You shape what you know into things people can hold and use, and you learn as much from it as they do. |
+| `domain_readings.Mind` · read-only | Your mind works like a well-kept library, warm, in order and well visited. You think most clearly with someone else's question in front of you. You feel slower in a week when nobody brings you one, and sharper as soon as someone does. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | You shelter whoever comes to your door, from relatives to the people you have trained and the strays who found warmth there. They carry your teaching past the reach of your name, which is the better way for it to travel. |
-| `turn_catalyst` | You teach only out loud, and people hear what you know but have nothing to keep. Write one page of notes this month and give it to someone who asks. |
-| `turn_friction` | When giving takes over, you shelter all the people around you and leave yourself out. Let the people you protect look after you, since they have been offering. |
-| `shadow_line` | You become the family archive, and every visit turns into a lesson while the hugs get fewer. |
-| `health_line` | Your energy comes from being useful and from rest in equal parts. You feel best after a morning of helping and an afternoon nap. |
+| `relations` · read-only | You shelter whoever comes to your door, from relatives to the people you have trained and the strays who found warmth there. They carry your teaching past the reach of your name, which is the better way for it to travel. |
+| `turn_catalyst` · read-only | You teach only out loud, and people hear what you know but have nothing to keep. Write one page of notes this month and give it to someone who asks. |
+| `turn_friction` · read-only | When giving takes over, you shelter all the people around you and leave yourself out. Let the people you protect look after you, since they have been offering. |
+| `shadow_line` · read-only | You become the family archive, and every visit turns into a lesson while the hugs get fewer. |
+| `health_line` · read-only | Your energy comes from being useful and from rest in equal parts. You feel best after a morning of helping and an afternoon nap. |
 | `domain_climb.Family.headline` | Your family takes shelter with you. |
 | `domain_climb.Family.recognition` | When your family needs advice or a calm word in a bad week, you are the one they call. Protecting the young matters to you deeply, and you step in early when someone younger is struggling, giving more than you are asked for. You are respected at family gatherings more than you are relaxed at them. |
 | `domain_climb.Family.lived` | Through your Late Chapter your door has stood open to the people after you, and they have brought their troubles through it sure of a patient hearing. You have become their home base, the place they return to first when something gives way. |

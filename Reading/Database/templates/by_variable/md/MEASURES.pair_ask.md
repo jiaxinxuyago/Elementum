@@ -42,4 +42,3 @@ One row a member.
 | `lasting` | Lasting | missing: to be written |
 | `gives` | Who gives | missing: to be written |
 | `leads` | Who leads | missing: to be written |
-<!-- view seal 37b7cbac2314 f617e3b08814e3b05da0e3b02cb2e3b08c83419913d7e9525934275373dd0ad3574df7333b121a1bf0a6142494053c7f60cf5d1ce3b0ecafe3b0d713e3b00babe3b0e3dae3b0c62c23cce45591d3a949538f58fbadcf74c4e3b0 -->

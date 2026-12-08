@@ -16,7 +16,7 @@
 
 | Key | Words |
 |---|---|
-| `relation_noun` | Root |
-| `shadow_noun` | Cage |
-| `family_line` | This is what feeds and backs you. It is the support and learning you run on. |
-| `family_key` | resource |
+| `relation_noun` · read-only | Root |
+| `shadow_noun` · read-only | Cage |
+| `family_line` · read-only | This is what feeds and backs you. It is the support and learning you run on. |
+| `family_key` · read-only | resource |

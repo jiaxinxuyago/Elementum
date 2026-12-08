@@ -17,24 +17,24 @@
 
 | Key | Words |
 |---|---|
-| `term` | The Steward inside the Month Gate |
-| `term_zh` | 正财在月支 |
-| `gate` | Month Gate |
-| `slot_zh` | 月支 |
-| `slot_kind` | branch |
+| `term` · read-only | The Steward inside the Month Gate |
+| `term_zh` · read-only | 正财在月支 |
+| `gate` · read-only | Month Gate |
+| `slot_zh` · read-only | 月支 |
+| `slot_kind` · read-only | branch |
 | `domains[0]` | Career |
 | `domains[1]` | Wealth |
-| `defline` | The Steward lives inside your Month Gate. Your working years rest on steady effort and money you have plainly earned. |
-| `reading` | You want to build something that lasts, a skill kept up and savings that grow each year. You trust only what you have earned yourself, turning down quick gains that would ask you to become someone else. The cost is a tight grip, and you take less pleasure in what you have built than it could give you. |
-| `teaser` | You stand on earned ground at work, with income you could account for line by line. |
-| `domain_readings.Career` | At work you put in the slow, honest hours, keeping your skills sharp and finishing what you take on. Your career grows season by season, a little more each year. You trust your own character over any shortcut, and colleagues learn they can build on it. |
-| `domain_readings.Wealth` | You grow your money on purpose, a fixed amount put by from every pay packet and left alone. Patience is what drives you, and you keep it safe from exciting bets. Each boring year you put in is secretly a very good one for you. |
+| `defline` · read-only | The Steward lives inside your Month Gate. Your working years rest on steady effort and money you have plainly earned. |
+| `reading` · read-only | You want to build something that lasts, a skill kept up and savings that grow each year. You trust only what you have earned yourself, turning down quick gains that would ask you to become someone else. The cost is a tight grip, and you take less pleasure in what you have built than it could give you. |
+| `teaser` · read-only | You stand on earned ground at work, with income you could account for line by line. |
+| `domain_readings.Career` · read-only | At work you put in the slow, honest hours, keeping your skills sharp and finishing what you take on. Your career grows season by season, a little more each year. You trust your own character over any shortcut, and colleagues learn they can build on it. |
+| `domain_readings.Wealth` · read-only | You grow your money on purpose, a fixed amount put by from every pay packet and left alone. Patience is what drives you, and you keep it safe from exciting bets. Each boring year you put in is secretly a very good one for you. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | Your people are the colleagues and classmates you keep for the long haul, the ones who speak warmly of you when it counts. You hold on to work friendships the way other people hold on to photographs. Your network does not dazzle or fail, because you keep in touch year after year. |
-| `turn_catalyst` | You delay the slow work, and your savings and skills stay unbuilt despite your patience. Start the boring, valuable thing now, since time is the other ingredient. |
-| `turn_friction` | When you keep building without a pause, you maintain things out of compulsion and treat rest as a risk. Put a fallow season with no new projects on your calendar. |
-| `shadow_line` | You turn earning into hoarding, keeping the value of your work from the people around you and even from yourself. |
-| `health_line` | Your body runs on routine the way machinery runs on oil. You stay well through small daily habits that keep little strains from growing into big ones. |
+| `relations` · read-only | Your people are the colleagues and classmates you keep for the long haul, the ones who speak warmly of you when it counts. You hold on to work friendships the way other people hold on to photographs. Your network does not dazzle or fail, because you keep in touch year after year. |
+| `turn_catalyst` · read-only | You delay the slow work, and your savings and skills stay unbuilt despite your patience. Start the boring, valuable thing now, since time is the other ingredient. |
+| `turn_friction` · read-only | When you keep building without a pause, you maintain things out of compulsion and treat rest as a risk. Put a fallow season with no new projects on your calendar. |
+| `shadow_line` · read-only | You turn earning into hoarding, keeping the value of your work from the people around you and even from yourself. |
+| `health_line` · read-only | Your body runs on routine the way machinery runs on oil. You stay well through small daily habits that keep little strains from growing into big ones. |
 | `domain_climb.Career.headline` | Every step you earn at work, you keep. |
 | `domain_climb.Career.recognition` | You do your best work in a job that lets you stay and get better, with clear tasks and fair pay. You value what you are able to explain and defend, and you distrust shortcuts and the people who take them. Underrated in the early years of any role, you outlast most of the people who doubted you. |
 | `domain_climb.Career.lived` | Since your late teens you have moved forward one step at a time, keeping a skill from each class and each post you held. You have raised your earnings with every one of those skills, earned in full and owed to nobody. |

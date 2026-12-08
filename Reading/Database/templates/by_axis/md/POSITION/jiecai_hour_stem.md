@@ -17,24 +17,24 @@
 
 | Key | Words |
 |---|---|
-| `term` | The Rival at the Hour Gate |
-| `term_zh` | 劫财在时干 |
-| `gate` | Hour Gate |
-| `slot_zh` | 时干 |
-| `slot_kind` | stem |
+| `term` · read-only | The Rival at the Hour Gate |
+| `term_zh` · read-only | 劫财在时干 |
+| `gate` · read-only | Hour Gate |
+| `slot_zh` · read-only | 时干 |
+| `slot_kind` · read-only | stem |
 | `domains[0]` | Wealth |
 | `domains[1]` | Growth |
-| `defline` | The Rival stands at your Hour Gate, in plain view. In later life people see your nerve and ask you to back them. |
-| `reading` | Through your Late Chapter you keep taking risks in public after most people your age have stopped. Being in the contest keeps you feeling alive, and you learn from the young people you back as much as they learn from you. You say yes to them more than you planned. You lose part of what you give, because you agree before you know what the money is for. |
-| `teaser` | In later life you treat the young people around you as your favourite rivals, and they copy your daring before your caution. |
-| `domain_readings.Wealth` | You back bold people with your money, match what your friends put in and share out what you win. Your giving brings you real joy, and it also draws people who only come for it. You learn to tell the two apart by who stays when the money stops. |
-| `domain_readings.Growth` | You grow by putting your judgement to work on other people's bets, which sharpens it faster than your own risks did. You pick the people you coach the way you pick a risk, carefully at first and then completely. |
+| `defline` · read-only | The Rival stands at your Hour Gate, in plain view. In later life people see your nerve and ask you to back them. |
+| `reading` · read-only | Through your Late Chapter you keep taking risks in public after most people your age have stopped. Being in the contest keeps you feeling alive, and you learn from the young people you back as much as they learn from you. You say yes to them more than you planned. You lose part of what you give, because you agree before you know what the money is for. |
+| `teaser` · read-only | In later life you treat the young people around you as your favourite rivals, and they copy your daring before your caution. |
+| `domain_readings.Wealth` · read-only | You back bold people with your money, match what your friends put in and share out what you win. Your giving brings you real joy, and it also draws people who only come for it. You learn to tell the two apart by who stays when the money stops. |
+| `domain_readings.Growth` · read-only | You grow by putting your judgement to work on other people's bets, which sharpens it faster than your own risks did. You pick the people you coach the way you pick a risk, carefully at first and then completely. |
 | `life_chapter` · read-only | (no words yet) |
-| `relations` | The people who seek you out are bold, from relatives with big plans to the newcomers you mentor. They bring their plans to you before anyone else and want your backing and your honest view in equal measure. You teach them the bookkeeping alongside the daring, and that part stays with them. |
-| `turn_catalyst` | You keep your nerve and stop backing anyone with it. Put a small stake behind one friend’s plan this month, a sum you could lose without minding. |
-| `turn_friction` | Your yes outruns your budget, and you answer every request with money. Set a sum for this month and let that number answer the next one. |
-| `shadow_line` | When your generosity runs too strong, you turn it into a contest, giving to outgive everyone else and keeping count of the amounts. |
-| `health_line` | You stay lively by choosing the arena over the armchair, since idle days wear you down. You feel keenest in any sport or game with a winner. |
+| `relations` · read-only | The people who seek you out are bold, from relatives with big plans to the newcomers you mentor. They bring their plans to you before anyone else and want your backing and your honest view in equal measure. You teach them the bookkeeping alongside the daring, and that part stays with them. |
+| `turn_catalyst` · read-only | You keep your nerve and stop backing anyone with it. Put a small stake behind one friend’s plan this month, a sum you could lose without minding. |
+| `turn_friction` · read-only | Your yes outruns your budget, and you answer every request with money. Set a sum for this month and let that number answer the next one. |
+| `shadow_line` · read-only | When your generosity runs too strong, you turn it into a contest, giving to outgive everyone else and keeping count of the amounts. |
+| `health_line` · read-only | You stay lively by choosing the arena over the armchair, since idle days wear you down. You feel keenest in any sport or game with a winner. |
 | `domain_climb.Wealth.headline` | Your money moves through the people you back. |
 | `domain_climb.Wealth.recognition` | You back the people you believe in, a friend's new start or a bold plan you wish were yours, and you give with an open hand. A confident request feels like a dare to you, and you match it before you have thought it through. You know which of your gifts were really losses, though you never claim them back. |
 | `domain_climb.Wealth.lived` | In your Late Chapter money has moved between you and the people after you in both directions, your share going into their plans and their help coming back when you needed it. You have kept a quiet score of who backed whom, without losing anyone over it. |

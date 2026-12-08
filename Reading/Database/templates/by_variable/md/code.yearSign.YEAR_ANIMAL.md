@@ -48,4 +48,3 @@ One row a member.
 | `Rooster` | written |
 | `Dog` | written |
 | `Pig` | written |
-<!-- view seal 7d48bccb777d 8ff5e3b08814e3b05da0e3b02cb2e3b08c8341994a0d7c78e230679475e80ad3574d79624ef68d4d4c787f6d3c7f518978a7e3b0ecafe3b007d7e3b0b953e3b09021e3b0e3dae3b0479c41993299e23eda8180ba549ba24b5ff333027d224d72e90c1e0fe3b0 -->

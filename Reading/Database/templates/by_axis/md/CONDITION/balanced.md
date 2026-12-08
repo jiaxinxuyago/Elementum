@@ -17,11 +17,11 @@
 | Key | Words |
 |---|---|
 | `term` | Balanced |
-| `zh` | 中和 |
+| `zh` · read-only | 中和 |
 | `defline` | What you take in and what you use stay about even. The other two conditions work toward this one. |
-| `cond_tail` | intake and burn hold each other. |
+| `cond_tail` · read-only | intake and burn hold each other. |
 | `fold_verdict` | keep the mix. |
-| `reading.status` | ruled |
+| `reading.status` · read-only | ruled |
 | `reading.mech[0]` | Body and Mind add to you. Expression, Action and Order spend you. |
 | `reading.mech[1]` | In your chart neither side has the stronger claim on your season and your roots. Your core takes in about what it spends. |
 | `reading.mech[2]` | The classics treat this as the condition the other two work toward. None of your energies needs to grow or be released. |
