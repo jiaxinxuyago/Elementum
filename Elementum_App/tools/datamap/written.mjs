@@ -53,16 +53,18 @@ export function recordWritten(pairs, removed = [], root = REPO) {
 }
 
 // Is the file on disk a person's change? null when it may be written: missing, what the tool writes now, or as last
-// written, or not named in the record (a file from before the record). Else { why, lines }.
+// written. A missing record, or a file with no row in it, never means safe (the re-check's R1): such a file may be
+// written only when it already is what the tool would write. `want` null: the tool cannot say what it would write
+// (a pivot, made from the page on disk), so a file with no row is held. Else { why, lines, norecord }.
 export function handChange(rel, want, files, root = REPO) {
   const file = path.join(root, rel);
-  if (!files || !fs.existsSync(file)) return null;
+  if (!fs.existsSync(file)) return null;
   const disk = fs.readFileSync(file);
   if (want !== undefined && want !== null && Buffer.compare(disk, Buffer.from(want, 'utf8')) === 0) return null;
-  const h = files[rel];
-  // a file the record does not name (written before the record began, or the record lost) is the tools' own
-  if (!h || hashOf(disk) === h) return null;
-  return { why: 'changed by hand since a tool wrote it', lines: diffLines(disk.toString('utf8'), want) };
+  const h = files ? files[rel] : undefined;
+  if (h && hashOf(disk) === h) return null;
+  if (h) return { why: 'changed by hand since a tool wrote it', lines: diffLines(disk.toString('utf8'), want) };
+  return { why: files ? 'not in the record of written files, and not what the tool writes: it may be a person\'s' : 'the record of written files is missing, and the file is not what the tool writes: it may be a person\'s', lines: diffLines(disk.toString('utf8'), want), norecord: true };
 }
 // The lines of the file on disk that the tool's text does not hold, at most six, and the lines missing from it.
 export function diffLines(disk, want) {
@@ -93,7 +95,7 @@ export function filesUnder(root = REPO) {
 // The links of a page to the md twins: where the words it shows are edited.
 export const editInOf = (text) => [...new Set([...String(text).matchAll(/\]\((?:\.\.\/)+by_axis\/md\/([^)]+\.md)\)/g)].map((m) => { try { return decodeURI(m[1]); } catch { return m[1]; } }))];
 // How a held file is said, the same by every tool.
-export const HELD_HEAD = (n) => `${n} generated ${n === 1 ? 'file was' : 'files were'} changed by hand since a tool wrote ${n === 1 ? 'it' : 'them'}. ${n === 1 ? 'It is' : 'They are'} left exactly as ${n === 1 ? 'it is' : 'they are'}, and nothing was written over:`;
+export const HELD_HEAD = (n) => `${n} ${n === 1 ? 'file where a tool writes is' : 'files where a tool writes are'} not what a tool last wrote: changed by hand, or a person's. ${n === 1 ? 'It is' : 'They are'} left exactly as ${n === 1 ? 'it is' : 'they are'}, and nothing was written over:`;
 export function heldLines(rel, h, text) {
   const out = [`    ${rel.replace(`${TEMPLATES}/`, '')} (${h.why})`];
   for (const l of h.lines) out.push(`      line ${l.line}: ${l.text.length > 120 ? `${l.text.slice(0, 120)}…` : l.text}`);

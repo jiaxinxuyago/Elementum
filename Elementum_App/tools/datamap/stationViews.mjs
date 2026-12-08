@@ -1202,7 +1202,7 @@ export async function writeStationViews(opts = {}) {
   }
   let changed = 0
   // --restore (from the twin tool): a generated file changed by hand is kept whole in _archive/md_restored, then written
-  if (opts.restore) for (const o of list) if (o.hold && o.hold.generated) { console.log(`  kept a copy of ${o.path} at ${keepCopy(o.path, root)}`); delete o.hold }
+  if (opts.restore) for (const o of list) if (o.hold && o.hold.generated) { console.log(`  kept a copy of ${o.path.replace('Reading/Database/templates/', '')} at ${keepCopy(o.path, root)}`); delete o.hold }
   const held = list.filter((o) => o.hold)
   for (const o of list) {
     if (o.hold) continue // a person typed something in it that the tool does not keep: the file is left as it is

@@ -44,8 +44,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
-import { twinTargets, twinOf, compareTwin, readBase, baseEntryOf, baseText, parseBaseEntry, wordHash, norm, firstWords, repoRel, encodeWord, isEditableWord, editableIndex, stepsOfKey, BASE_FILE, REPO } from './datamap/stationMd.mjs';
-import { readWritten, filesUnder, hashOf, heldLines, RECORDS, HELD_WHAT_TO_DO, TEMPLATES } from './datamap/written.mjs';
+import { twinTargets, twinOf, compareTwin, pivotNames, readBase, baseEntryOf, baseText, parseBaseEntry, wordHash, norm, firstWords, repoRel, encodeWord, isEditableWord, editableIndex, stepsOfKey, BASE_FILE, REPO } from './datamap/stationMd.mjs';
+import { readWritten, filesUnder, hashOf, heldLines, RECORDS, HELD_WHAT_TO_DO, TEMPLATES, WRITTEN_FILE } from './datamap/written.mjs';
 import { copiesOf, missingCopies, copyLine } from './datamap/codeCopies.mjs';
 
 const APP = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -85,7 +85,7 @@ const items = twinTargets().map((x) => {
   const t = JSON.parse(text);
   const tw = twinOf(t, x.axis, x.rel, ix.of(x.json));
   const cur = fs.existsSync(x.md) ? fs.readFileSync(x.md, 'utf8') : null;
-  const cmp = cur === null ? null : compareTwin(cur, tw, base && base.twins[x.rel], Boolean(base && base.skeletons));
+  const cmp = cur === null ? null : compareTwin(cur, tw, base && base.twins[x.rel]);
   return { ...x, text, t, tw, cur, cmp };
 });
 
@@ -110,20 +110,36 @@ if (CHECK) {
   const changed = [];
   const missing = [];
   const foreign = [];
+  const unrecorded = []; // a file at a place a tool writes, with no row in the record, that is not what the tool writes
   if (written) {
     for (const [r, h] of Object.entries(written)) {
       const f = path.join(REPO, r);
       if (!fs.existsSync(f)) missing.push(r);
       else if (hashOf(fs.readFileSync(f)) !== h && !items.some((it) => repoRel(it.md) === r && it.cmp && it.cmp.same)) changed.push(r);
     }
-    for (const r of filesUnder(REPO)) if (!written[r] && !RECORDS.has(r)) foreign.push(r);
+    // what the tools write: the twins, the copied cards, the pivots and every file of the map's views (with its text
+    // where the tool can say it). A file there with no row is a person's unless it already is the tool's text (R1).
+    const want = new Map(items.map((it) => [repoRel(it.md), it.tw.text]));
+    for (const d of fs.readdirSync(path.join(REPO, TEMPLATES, 'by_axis/json'))) { const f = path.join(REPO, TEMPLATES, 'by_axis/json', d, 'README.md'); if (fs.existsSync(f)) want.set(`${TEMPLATES}/by_axis/md/${d}/README.md`, fs.readFileSync(f, 'utf8')); }
+    for (const n of pivotNames()) { want.set(`${TEMPLATES}/by_variable/json/${n}.json`, null); want.set(`${TEMPLATES}/by_variable/md/${n}.md`, null); }
+    try { const sv = await import('./datamap/stationViews.mjs'); for (const o of sv.outputs(await sv.loadTheMap(REPO), { root: REPO })) if (!want.has(o.path)) want.set(o.path, o.kind === 'pivot' ? null : o.content); } catch { /* the map is judged by its own check */ }
+    for (const r of filesUnder(REPO)) {
+      if (written[r] || RECORDS.has(r)) continue;
+      if (!want.has(r)) { foreign.push(r); continue; }
+      const text = want.get(r);
+      if (text === null || fs.readFileSync(path.join(REPO, r), 'utf8') !== text) unrecorded.push(r);
+    }
   }
   // a twin is judged above, word by word: its hash is only for the twin tool
   const twinRel = new Set(items.map((it) => repoRel(it.md)));
   const changedPages = changed.filter((r) => !twinRel.has(r));
-  const copies = args.includes('--no-code') ? [] : missingCopies(items, ix);
+  const judged = args.includes('--no-code') ? [] : missingCopies(items, ix);
+  const copies = judged.filter((m) => m.state === 'differs');
+  const unverified = judged.filter((m) => m.state === 'cannot verify');
+  // a copy whose exact place the tool cannot find is never counted as written: it is named, for the director to read by hand
+  if (unverified.length) { console.log(`! ${unverified.length} ${unverified.length === 1 ? 'copy' : 'copies'} in code of a word written from an md twin cannot be verified: the place the audit names was not found. Not counted as written. The director reads ${unverified.length === 1 ? 'it' : 'each'} by hand:`); for (const m of unverified) console.log(copyLine(m)); }
   if (foreign.length) { console.log(`! ${foreign.length} ${foreign.length === 1 ? 'file' : 'files'} under by_axis/md or by_variable ${foreign.length === 1 ? 'was' : 'were'} not written by a tool (a note: no tool writes or removes ${foreign.length === 1 ? 'it' : 'them'}):`); for (const r of foreign) console.log(`    ${r.replace(`${TEMPLATES}/`, '')}`); }
-  if (!words.length && !other.length && baseOk && !changedPages.length && !missing.length && !copies.length) { console.log(`The md twins agree with the station: ${items.length} twins, ${items.reduce((n, it) => n + it.tw.words.size, 0)} editable words, the sync base is current, every generated file is as a tool wrote it${args.includes('--no-code') ? '' : ', and every copy in code of a word written from an md twin holds it'}.`); process.exit(0); }
+  if (written && !words.length && !other.length && baseOk && !changedPages.length && !missing.length && !unrecorded.length && !copies.length) { console.log(`The md twins agree with the station: ${items.length} twins, ${items.reduce((n, it) => n + it.tw.words.size, 0)} editable words, the sync base is current, every generated file is as a tool wrote it${args.includes('--no-code') ? '' : ', and every copy in code of a word written from an md twin that can be read at its place holds it'}.`); process.exit(0); }
   if (words.length) {
     console.log(`✗ ${words.length} ${words.length === 1 ? 'word differs' : 'words differ'} between an md twin and its station JSON. Run ${SYNC} in Elementum_App: it writes an md edit into the JSON, brings the md up to a JSON edit, and stops on a word changed on both sides.`);
     for (const l of words) console.log(l);
@@ -138,6 +154,11 @@ if (CHECK) {
     for (const r of changedPages) for (const l of heldLines(r, { why: 'changed by hand', lines: [] }, fs.readFileSync(path.join(REPO, r), 'utf8'))) console.log(l);
     console.log(`  ${HELD_WHAT_TO_DO}`);
   }
+  if (!written) console.log(`✗ ${WRITTEN_FILE} is missing or not readable, so no generated file under templates/ can be told from a file changed by hand. Run node tools/build-template-twins.mjs: it compares each file with what it writes, stops on any difference and names it, and writes the record again.`);
+  if (unrecorded.length) {
+    console.log(`✗ ${unrecorded.length} ${unrecorded.length === 1 ? 'file sits' : 'files sit'} where a tool writes, with no row in the record of written files, and ${unrecorded.length === 1 ? 'is' : 'are'} not what the tool writes (or the tool cannot say). ${unrecorded.length === 1 ? 'It' : 'Each'} may be a person's: the tools will not write over ${unrecorded.length === 1 ? 'it' : 'them'}. Move what you need, then run node tools/build-template-twins.mjs --restore (it keeps a copy):`);
+    for (const r of unrecorded) console.log(`    ${r.replace(`${TEMPLATES}/`, '')}`);
+  }
   if (missing.length) { console.log(`✗ ${missing.length} generated ${missing.length === 1 ? 'file is' : 'files are'} missing. Run node tools/build-template-twins.mjs:`); for (const r of missing) console.log(`    ${r.replace(`${TEMPLATES}/`, '')}`); }
   if (copies.length) {
     console.log(`✗ ${copies.length} ${copies.length === 1 ? 'copy' : 'copies'} in code of a word written from an md twin ${copies.length === 1 ? 'does' : 'do'} not hold it yet. The app shows the copy, so the word reaches a reader only when the director writes ${copies.length === 1 ? 'it' : 'them'} (it changes the live app). npm run check stays red until then:`);
@@ -147,10 +168,9 @@ if (CHECK) {
 }
 
 // ---- the sync ------------------------------------------------------------
-if (!base) {
-  console.log(`✗ ${repoRel(BASE_FILE)} is missing or not readable, so an md edit cannot be told from a JSON edit. Nothing was written. Run node tools/build-template-twins.mjs once: it writes the twins and the base from the JSON. If it holds a twin whose word differs from the JSON, put that word into the JSON by hand, or run it with --restore (a copy of each held twin is kept). Then make the edit again.`);
-  process.exit(1);
-}
+// With no base (missing, of another version) nothing is taken as safe: every word that differs from its JSON word is
+// a clash to settle with --keep, and a read-only part that differs from what the JSON gives is refused (R2).
+if (!base) console.log(`! ${repoRel(BASE_FILE)} is missing or of another version, so an md edit cannot be told from a JSON edit: every word that differs from the JSON is shown as a clash, to settle with --keep md or --keep json.`);
 const day = process.env.SYNC_DATE || new Date().toISOString().slice(0, 10);
 const SET = `retired_${day}_md_edit`;
 const applied = [];
@@ -211,7 +231,8 @@ for (const it of items) {
       const steps = stepsOfKey(r.key);
       const parent = getAt(t.candidates, steps.slice(0, -1));
       if (!steps.length || !parent || typeof parent !== 'object' || (Array.isArray(parent) && typeof steps[steps.length - 1] !== 'number')) { emptied.push({ it, r, why: 'the JSON no longer holds the place of this key, so it cannot come back: ask the director' }); continue; }
-      setAt(t.candidates, steps, r.md);
+      // a key of candidates itself comes back before __ore, where the words are
+      if (steps.length === 1 && '__ore' in t.candidates) { const { __ore, ...rest } = t.candidates; t.candidates = { ...rest, [steps[0]]: r.md, __ore }; } else setAt(t.candidates, steps, r.md);
       (t.$provenance ||= []).push({ date: day, field: `candidates${r.key.startsWith('[') ? '' : '.'}${r.key}`, ruling: 'Owner Q37: the JSON had removed this key, the owner kept the md word with --keep md, and tools/sync-md-to-station.mjs put it back here', md: repoRel(it.md) });
       applied.push({ it, key: r.key, from: '(no word: the JSON had removed the key)', to: r.md, oreKey: null, kind: 'key back', row: r });
       continue;

@@ -305,12 +305,12 @@ export function parseBaseEntry(s) {
   const [skel, keys, ...w] = s.split(' ');
   return { skel, keys, w };
 }
-// The way a skeleton is read (parseTwin). A base written under another way of reading still tells each word, but not
-// the read-only parts: those are judged again from the next base the twin tool writes.
+// The way a skeleton is read (parseTwin). A base of another version, or edited by hand, is read as no base at all:
+// a missing record never means safe (the re-check's R2).
 export const BASE_VERSION = 2;
 export function readBase() {
   if (!fs.existsSync(BASE_FILE)) return null;
-  try { const j = JSON.parse(fs.readFileSync(BASE_FILE, 'utf8')); return j && typeof j.twins === 'object' ? { ...j, skeletons: j.version === BASE_VERSION } : null; } catch { return null; }
+  try { const j = JSON.parse(fs.readFileSync(BASE_FILE, 'utf8')); return j && typeof j.twins === 'object' && j.version === BASE_VERSION ? j : null; } catch { return null; }
 }
 export const baseText = (twins) => JSON.stringify({ note: BASE_NOTE, version: BASE_VERSION, twins: Object.fromEntries(Object.keys(twins).sort().map((k) => [k, twins[k]])) }, null, 1) + '\n';
 
@@ -319,13 +319,15 @@ export const baseText = (twins) => JSON.stringify({ note: BASE_NOTE, version: BA
 // Gives { same, readOnly: [lines] | null, rows: [{ key, line, md, json, state }] } where state is
 //   'in step' | 'md edit' (apply md to JSON) | 'md behind' (the JSON moved) | 'clash' | 'no word' (the JSON holds no
 //   editable word at the key, and the md row is not what was last written there).
-export function compareTwin(cur, tw, entry, skeletons = true) {
+// With no base entry (the base missing, of another version, or the row gone) nothing is taken as safe: a skeleton that is
+// not the one the JSON gives is a read-only part changed by hand, and a word that is not the JSON word is a clash.
+export function compareTwin(cur, tw, entry) {
   if (norm(cur) === tw.text) return { same: true, readOnly: null, rows: [] };
   const p = parseTwin(cur);
   const base = parseBaseEntry(entry);
   let readOnly = null;
   // a read-only part changed by hand: the skeleton is neither the one last written nor the one the JSON gives today
-  if (base && skeletons && p.skel !== base.skel && p.skel !== tw.skel) {
+  if (p.skel !== tw.skel && (!base || p.skel !== base.skel)) {
     // the lines of the md that the twin of today does not hold (word cells blanked): the place of the hand change,
     // then the lines the twin writes that the md no longer holds (a row removed, or a line typed over)
     const wantLines = parseTwin(tw.text).skelLines;
@@ -388,3 +390,19 @@ export async function editableIndex(root = REPO) {
 }
 // The steps of an address: units["a.b"] -> ['units', 'a.b'], gifts[0].phrase -> ['gifts', 0, 'phrase'].
 export const stepsOfKey = (key) => [...`.${key}`.replace(/^\.\[/, '[').matchAll(/\.([A-Za-z_$][\w$]*)|\[(\d+)\]|\["((?:[^"\\]|\\.)*)"\]/g)].map((m) => m[1] ?? (m[2] !== undefined ? Number(m[2]) : JSON.parse(`"${m[3]}"`)));
+
+// The pivots the twin tool writes under by_variable (one a registry key of a station folder in _ORDER.json, TEMPLATED
+// left out), by name: the same list build-template-twins.mjs makes.
+export function pivotNames() {
+  const order = JSON.parse(fs.readFileSync(path.join(JSON_DIR, '_ORDER.json'), 'utf8'));
+  const names = new Set();
+  for (const [axis, files] of Object.entries(order)) {
+    if (axis === 'TEMPLATED') continue;
+    for (const name of files) {
+      const fp = path.join(JSON_DIR, axis, `${name}.json`);
+      if (!fs.existsSync(fp)) continue;
+      for (const k of Object.keys(JSON.parse(fs.readFileSync(fp, 'utf8')).candidates || {})) if (k !== '__ore') names.add(k);
+    }
+  }
+  return [...names];
+}

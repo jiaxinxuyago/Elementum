@@ -81,17 +81,20 @@ if (!editable.ok) {
   console.error(`✗ The data variable map could not be read, so the twin tool cannot tell a reading word from a setting, and wrote nothing (${editable.why}). Run node tools/build-data-var-map.mjs --check and mend the map.`);
   process.exit(1);
 }
+const written = readWritten(REPO);
 const plans = twinTargets().map((x) => {
   const t = JSON.parse(fs.readFileSync(x.json, 'utf8'));
   const tw = twinOf(t, x.axis, x.rel, editable.of(x.json));
   const cur = fs.existsSync(x.md) ? fs.readFileSync(x.md, 'utf8') : null;
   let hold = null;
-  // With no base (the first run after B30, or the base lost) a read-only part cannot be judged, and a twin in the old
-  // layout has no words table: nothing is held. A words table whose word differs from the JSON is still held.
+  // With no base row (the base missing, of another version, or the row gone) a twin that differs from what the JSON
+  // gives is held, unless the record of written files shows it is the tool's own text as last written (R2).
   if (cur !== null) {
-    const c = compareTwin(cur, tw, base ? base.twins[x.rel] : undefined, Boolean(base && base.skeletons));
+    const entry = base ? base.twins[x.rel] : undefined;
+    const c = compareTwin(cur, tw, entry);
     const words = c.rows.filter((r) => r.state === 'md edit' || r.state === 'clash' || r.state === 'no word');
-    if (c.readOnly || words.length) hold = { readOnly: c.readOnly, words };
+    const own = !entry && written && written[rel(x.md)] && hashOf(Buffer.from(cur, 'utf8')) === written[rel(x.md)];
+    if ((c.readOnly || words.length) && !own) hold = { readOnly: c.readOnly, words, noBase: !entry };
   }
   plan.set(rel(x.md), tw.text);
   return { ...x, tw, cur, hold };
@@ -211,7 +214,6 @@ C.push('</div></body></html>');
 plan.set(rel(path.join(STATION, 'corpus_review.html')), C.join('\n'));
 
 // ── the guard ───────────────────────────────────────────────────────
-const written = readWritten(REPO);
 const held = plans.filter((p) => p.hold);
 // every other file this run writes, and every file the map's views write next (step 4), against its record
 const sv = await import('./datamap/stationViews.mjs');
@@ -223,8 +225,16 @@ const svPaths = new Set((svList || []).map((o) => o.path));
 for (const [r, text] of plan) if ((!r.startsWith(rel(MD_DIR) + '/') || r.endsWith('/README.md')) && !svPaths.has(r)) { const h = handChange(r, text, written, REPO); if (h) genHeld.push({ rel: r, h }); }
 for (const o of svList || []) {
   if (!o.hold || !o.hold.generated || genHeld.some((g) => g.rel === o.path)) continue;
-  // a pivot: the lines that differ from this tool's part of the page, the map block left out
-  if (plan.has(o.path)) { const disk = fs.readFileSync(path.join(REPO, o.path), 'utf8').replace(/<!-- GENERATED:datamap:variable START -->[\s\S]*?<!-- GENERATED:datamap:variable END -->\n*/, ''); o.hold.change.lines = diffLines(disk, plan.get(o.path)); }
+  // a pivot (md or json): the lines that differ from this tool's part of the page, the map block (or key) left out. A pivot with no row in
+  // the record that is this tool's part to the byte is the tool's own (the map's views could not tell, R1).
+  if (plan.has(o.path)) {
+    const raw = fs.readFileSync(path.join(REPO, o.path), 'utf8');
+    let disk = raw.replace(/<!-- GENERATED:datamap:variable START -->[\s\S]*?<!-- GENERATED:datamap:variable END -->\n*/, '');
+    if (o.path.endsWith('.json')) { try { const j = JSON.parse(raw); delete j.map; disk = JSON.stringify(j, null, 2) + '\n'; } catch { /* not JSON: judged as it is */ } }
+    // the tool's own only when both parts are: this tool's part to the byte, and the map block as the map gives it now
+    if (o.hold.change.norecord && disk === plan.get(o.path) && o.content === raw) continue;
+    o.hold.change.lines = diffLines(disk, plan.get(o.path));
+  }
   genHeld.push({ rel: o.path, h: o.hold.change, views: true });
 }
 // the files under by_axis/md and by_variable that no tool writes any more: a tool's own file as last written is removed,
@@ -249,7 +259,7 @@ if (held.length || genHeld.length) {
   if (held.length) {
     say(`${RESTORE ? '!' : '✗'} ${held.length} md ${held.length === 1 ? 'twin holds' : 'twins hold'} a change made by hand that is not in the JSON:`);
     for (const p of held) {
-      say(`    by_axis/md/${p.rel}`);
+      say(`    by_axis/md/${p.rel}${p.hold.noBase ? ' (the sync base has no row for it, so a difference from the JSON may be a person\'s)' : ''}`);
       for (const w of p.hold.words.slice(0, 8)) say(`      line ${w.line}, ${w.key}: the md has "${firstWords(w.md)}"${w.json === undefined ? ', and the JSON holds no word there' : `, the JSON has "${firstWords(w.json)}"`}`);
       if (p.hold.words.length > 8) say(`      and ${p.hold.words.length - 8} more words`);
       for (const l of (p.hold.readOnly || []).slice(0, 8)) say(`      line ${l.line}, a read-only part: ${firstWords(l.text, 100)}`);
@@ -261,7 +271,7 @@ if (held.length || genHeld.length) {
     for (const g of genHeld) for (const l of heldLines(g.rel, g.h, fs.readFileSync(path.join(REPO, g.rel), 'utf8'))) say(l);
   }
   if (!RESTORE) {
-    if (held.length && !base) console.error(`  The sync base (${rel(BASE_FILE)}) is missing or not readable, so a word that differs from the JSON cannot be told to be an md edit or a JSON edit. Look at each word above: sync it by hand into the JSON, or run this tool with --restore.`);
+    if (held.some((p) => p.hold.noBase)) console.error(`  The sync base (${rel(BASE_FILE)}) is missing, of another version, or has no row for a twin above, so a word that differs from the JSON cannot be told to be an md edit or a JSON edit. Settle each word with ${SYNC_CMD} --keep md|json <twin> <key>, or run this tool with --restore.`);
     if (held.length) console.error(`  A word typed in a twin goes into the JSON through the sync: run ${SYNC_CMD} (it runs this tool after). A read-only part changed by hand is never written over: put it back as it was, or run this tool with --restore.`);
     if (genHeld.length) console.error(`  ${HELD_WHAT_TO_DO}`);
     console.error('  Nothing was written.');
