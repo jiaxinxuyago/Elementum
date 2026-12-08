@@ -19,9 +19,10 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Written | 38 |
 | Missing | 0 |
 | Status | live |
-| Lives today | code: `src/engine/depth/stars.js`, STARS[].en, STARS[].zh, DAY_PILLAR_STARS, and STAR_NAME in depthResolve.js |
+| Lives today | station: `00_NAMED/STAR/stars.json`, key `name`. Also in: engine/depth/stars.js:27 STARS (en and zh of 17 stars. The app reads this code copy until its B26 batch switches the screen.). engine/depth/stars.js:66 DAY_PILLAR_STARS (kuigang). components/reading/depthResolve.js:53 STAR_NAME (kongwang, the Void) |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NOT_IN_STATION`: A reader sees this text and it lives in code, with no station file. |
+| Flags | none |
+| Notes | B26 S6 (8 December 2026): the words moved into the station file beside the card of STAR (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: engine/depth/stars.js, STARS[].en, STARS[].zh, DAY_PILLAR_STARS, and STAR_NAME in depthResolve.js. |
 
 ## Fields that draw it
 

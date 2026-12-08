@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.CodexScreen.ref, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:ca844a6884fb3eb0adb2b7dd9200e742c4ec73c1b2cad0065069bace66d4252c",
-  "seal_parts": "8558958adc78feed88603047baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccc37b1b3b0260cd354adc7ed6e8248ad12d4e2994449285777a5c6535d9fecc86af33045da06f81d374d511c332b6fa9d7a3c203d6991490f3efab8615a7b2f04c6e38d3467f9d43ee0c7aa227f6660c2db2c5b7d885b670cb707e0906a33f41ac48518ba0d831b7b46b83df04b0144a1b7f79a9aebbf71b17aece477b6f70c7bb782e6eb7cd6d69feee02e8a8c046ec2a15c687fc2b7036e3b5a32858d8aa112",
+  "seal": "sha256:8733ba2ef05ce4e7fcb6f076742c63dc7bd2f39dba5c50283b7c1160335b0bca",
+  "seal_parts": "8558958adc78feed88603047baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccc37b1b3b0260cd354adc7ed6e8248ad12d4e2994449285777a5c6535d9fecc86af33045dd2ca98509e8961ced5a3cbd74232d87d7a3c203d6991490fd3844873a978982824c88a8b67f9d43ee0c7aa226bbf0fd6f5113c1f12ec5c5a08946b0ba544a6783587a85ed7c7cc0a7f95289841b49337525db71174396f7279fbfae0cfe20e48c48518ba0d831b7bce6f535ad5359fd0b7f79a9aebbf71b1f0362359b6f70c7baf358128fca31830c0c12863791957ff57a08ff0d347465b15ab9924b02aec1a09faff2cd856ea32ab9f4b070c0898d2c951bdb1c7e7448a8d988897",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -26,28 +26,41 @@
     "folder": "Reading/Database/templates/by_axis/json/00_NAMED/CODEX_ENTRY/"
   },
   "forms": {
-    "count": 1,
-    "axis": null,
-    "names": []
+    "count": 2,
+    "axis": "PART",
+    "names": [
+      "part 1",
+      "part 2"
+    ]
   },
   "alternates": {
     "count": 1,
     "names": []
   },
   "numbers_of_the_map": {
-    "cells": 8,
-    "units": 7,
-    "written": 7,
+    "cells": 16,
+    "units": 10,
+    "written": 10,
     "to_write": 0,
     "written_and_out_of_reach": 0,
-    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04. Why units are not the plain product: Units 7 of 8: the Void entry has no line. Slots: the four pillars, the Day Master's stem, polarity, element and strength band, the count of each element and the dominant one, the persona names on the three stems (GOD.persona_name), the element and ages of the current decade, the count of patterns between branches. Written for 7 of 8 members. Left out: the Void entry, which has no line. 1 cell holds no line by design. The map names it."
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04. Why units are not the plain product: 10 lines of 16 cells: seven entries have a line, three of them a second form (Day Master band and no_band, The Five Elements dominant and no_dominant, Clashes & Combinations many and one). The Void entry has no line. Written for 7 of 8 members. Left out: the Void entry, which has no line. 1 cell holds no line by design. The map names it."
   },
   "content_lives_today": {
-    "words": "Code: Elementum_App/src/components/dashboard/CodexScreen.jsx, ENTRIES[].ref.",
+    "words": "The station file Reading/Database/templates/by_axis/json/00_NAMED/CODEX_ENTRY/codex.json, key candidates.ref.",
     "source": {
-      "kind": "code",
-      "path": "components/dashboard/CodexScreen.jsx",
-      "key": "ENTRIES[].ref"
+      "kind": "station",
+      "path": "00_NAMED/CODEX_ENTRY/codex.json",
+      "key": "candidates.ref",
+      "also": [
+        "components/dashboard/CodexScreen.jsx:29 ENTRIES (ref, one function an entry builds its line. The app reads this code copy until its B26 batch switches the screen.)",
+        "components/dashboard/CodexScreen.jsx:39 (What is BaZi?)",
+        "components/dashboard/CodexScreen.jsx:52 (Day Master: band and no_band)",
+        "components/dashboard/CodexScreen.jsx:66 (The Five Elements: dominant and no_dominant)",
+        "components/dashboard/CodexScreen.jsx:79 (The Council)",
+        "components/dashboard/CodexScreen.jsx:91 (Life Chapters)",
+        "components/dashboard/CodexScreen.jsx:103 (Clashes & Combinations: many and one)",
+        "components/dashboard/CodexScreen.jsx:124 (Yin / Yang Polarity)"
+      ]
     }
   },
   "slot_states": {
@@ -55,21 +68,28 @@
     "unreachable": "No line is due here: the cell cannot occur, or no reader reaches it. \"cells\" says how many cells one row stands for."
   },
   "slot_count": {
-    "slots": 8,
-    "pointer": 7,
+    "slots": 16,
+    "pointer": 10,
     "computed": 0,
     "to_write": 0,
-    "unreachable": 1
+    "unreachable": 6
   },
   "slots_listed": "by member",
   "slots": [
-    {"slot":"What is BaZi?","member":"What is BaZi?","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/CodexScreen.jsx","key":"ENTRIES[].ref","entry":"What is BaZi?"}},
-    {"slot":"Day Master","member":"Day Master","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/CodexScreen.jsx","key":"ENTRIES[].ref","entry":"Day Master"}},
-    {"slot":"The Five Elements","member":"The Five Elements","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/CodexScreen.jsx","key":"ENTRIES[].ref","entry":"The Five Elements"}},
-    {"slot":"The Council","member":"The Council","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/CodexScreen.jsx","key":"ENTRIES[].ref","entry":"The Council"}},
-    {"slot":"Life Chapters","member":"Life Chapters","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/CodexScreen.jsx","key":"ENTRIES[].ref","entry":"Life Chapters"}},
-    {"slot":"Clashes & Combinations","member":"Clashes & Combinations","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/CodexScreen.jsx","key":"ENTRIES[].ref","entry":"Clashes & Combinations"}},
-    {"slot":"Void & Empty Branch","member":"Void & Empty Branch","state":"unreachable","cells":1,"why":"No line by design: Elementum_App/src/components/dashboard/CodexScreen.jsx, ENTRIES[].ref holds no line for this cell. Left out: the Void entry, which has no line."},
-    {"slot":"Yin / Yang Polarity","member":"Yin / Yang Polarity","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/CodexScreen.jsx","key":"ENTRIES[].ref","entry":"Yin / Yang Polarity"}}
+    {"slot":"ref[\"What is BaZi?\"]","member":"What is BaZi?","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/CODEX_ENTRY/codex.json","key":"candidates.ref[\"What is BaZi?\"]"}},
+    {"slot":"What is BaZi? · no line","member":"What is BaZi?","state":"unreachable","cells":1,"why":"Not written for this member. Left out: the Void entry, which has no line."},
+    {"slot":"ref[\"Day Master\"].band","member":"Day Master","form":"band","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/CODEX_ENTRY/codex.json","key":"candidates.ref[\"Day Master\"].band"}},
+    {"slot":"ref[\"Day Master\"].no_band","member":"Day Master","form":"no_band","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/CODEX_ENTRY/codex.json","key":"candidates.ref[\"Day Master\"].no_band"}},
+    {"slot":"ref[\"The Five Elements\"].dominant","member":"The Five Elements","form":"dominant","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/CODEX_ENTRY/codex.json","key":"candidates.ref[\"The Five Elements\"].dominant"}},
+    {"slot":"ref[\"The Five Elements\"].no_dominant","member":"The Five Elements","form":"no_dominant","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/CODEX_ENTRY/codex.json","key":"candidates.ref[\"The Five Elements\"].no_dominant"}},
+    {"slot":"ref[\"The Council\"]","member":"The Council","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/CODEX_ENTRY/codex.json","key":"candidates.ref[\"The Council\"]"}},
+    {"slot":"The Council · no line","member":"The Council","state":"unreachable","cells":1,"why":"Not written for this member. Left out: the Void entry, which has no line."},
+    {"slot":"ref[\"Life Chapters\"]","member":"Life Chapters","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/CODEX_ENTRY/codex.json","key":"candidates.ref[\"Life Chapters\"]"}},
+    {"slot":"Life Chapters · no line","member":"Life Chapters","state":"unreachable","cells":1,"why":"Not written for this member. Left out: the Void entry, which has no line."},
+    {"slot":"ref[\"Clashes & Combinations\"].many","member":"Clashes & Combinations","form":"many","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/CODEX_ENTRY/codex.json","key":"candidates.ref[\"Clashes & Combinations\"].many"}},
+    {"slot":"ref[\"Clashes & Combinations\"].one","member":"Clashes & Combinations","form":"one","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/CODEX_ENTRY/codex.json","key":"candidates.ref[\"Clashes & Combinations\"].one"}},
+    {"slot":"Void & Empty Branch · no line","member":"Void & Empty Branch","state":"unreachable","cells":2,"why":"Not written for this member. Left out: the Void entry, which has no line."},
+    {"slot":"ref[\"Yin / Yang Polarity\"]","member":"Yin / Yang Polarity","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/CODEX_ENTRY/codex.json","key":"candidates.ref[\"Yin / Yang Polarity\"]"}},
+    {"slot":"Yin / Yang Polarity · no line","member":"Yin / Yang Polarity","state":"unreachable","cells":1,"why":"Not written for this member. Left out: the Void entry, which has no line."}
   ]
 }

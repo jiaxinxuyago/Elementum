@@ -1,14 +1,14 @@
 {
   "note": "Written by Elementum_App/tools/build-data-var-map.mjs on every plain run (and by tools/qa-data-var-map.mjs --write). Its --check fails when the part of this file that comes from the source (source_hash, and each variable with its status and what the map says) is not the source of today, and warns when only what the station and the code hold has moved since. Never hand-edit.",
-  "source_hash": "6d4ab0068d5cd23bf0a3c3d0a2b1a0609529d653664a518024e2aa5f5df10fee",
+  "source_hash": "4894da6812412b7d80d96876fc03195185ec1fca80a1715b67148415475908fe",
   "totals": {
-    "station_variables": 237,
-    "counted": 229,
-    "agree": 229,
+    "station_variables": 251,
+    "counted": 243,
+    "agree": 243,
     "differ": 0,
     "unclaimed_families": 0,
     "retired_sets_unclaimed": 0,
-    "cited_lines": 1052,
+    "cited_lines": 1095,
     "cited_lines_stale": 0,
     "cited_files_missing": 0,
     "cited_lines_moved": 0,
@@ -2374,6 +2374,17 @@
       "state": "agrees"
     },
     {
+      "variable": "code.CodexScreen.ENTRIES",
+      "status": "live",
+      "map_says": {
+        "written": 40,
+        "unreachable": 0,
+        "units": 40
+      },
+      "station_holds": 40,
+      "state": "agrees"
+    },
+    {
       "variable": "code.depthResolve.GLOSS",
       "status": "dormant",
       "map_says": {
@@ -2382,6 +2393,105 @@
         "units": 10
       },
       "station_holds": 10,
+      "state": "agrees"
+    },
+    {
+      "variable": "code.depthResolve.STAR_GLOSS",
+      "status": "dormant",
+      "map_says": {
+        "written": 19,
+        "unreachable": 0,
+        "units": 19
+      },
+      "station_holds": 19,
+      "state": "agrees"
+    },
+    {
+      "variable": "code.dayMetrics.STAGE_EN",
+      "status": "live",
+      "map_says": {
+        "written": 12,
+        "unreachable": 0,
+        "units": 12
+      },
+      "station_holds": 12,
+      "state": "agrees"
+    },
+    {
+      "variable": "code.dayMetrics.facts",
+      "status": "live",
+      "map_says": {
+        "written": 34,
+        "unreachable": 0,
+        "units": 34
+      },
+      "station_holds": 34,
+      "state": "agrees"
+    },
+    {
+      "variable": "code.compatMetrics.facts",
+      "status": "live",
+      "map_says": {
+        "written": 35,
+        "unreachable": 0,
+        "units": 35
+      },
+      "station_holds": 35,
+      "state": "agrees"
+    },
+    {
+      "variable": "code.CompatB1.WHERE",
+      "status": "live",
+      "map_says": {
+        "written": 5,
+        "unreachable": 0,
+        "units": 5
+      },
+      "station_holds": 5,
+      "state": "agrees"
+    },
+    {
+      "variable": "code.almanacResolve.LIFT_WORD",
+      "status": "live",
+      "map_says": {
+        "written": 5,
+        "unreachable": 0,
+        "units": 5
+      },
+      "station_holds": 5,
+      "state": "agrees"
+    },
+    {
+      "variable": "code.compatMetrics.TIE_WORD",
+      "status": "live",
+      "map_says": {
+        "written": 14,
+        "unreachable": 0,
+        "units": 14
+      },
+      "station_holds": 14,
+      "state": "agrees"
+    },
+    {
+      "variable": "code.MetricBars.stand_words",
+      "status": "live",
+      "map_says": {
+        "written": 10,
+        "unreachable": 0,
+        "units": 10
+      },
+      "station_holds": 10,
+      "state": "agrees"
+    },
+    {
+      "variable": "code.stars.STARS",
+      "status": "live",
+      "map_says": {
+        "written": 38,
+        "unreachable": 0,
+        "units": 38
+      },
+      "station_holds": 38,
       "state": "agrees"
     },
     {
@@ -2682,6 +2792,17 @@
       "state": "agrees"
     },
     {
+      "variable": "code.CodexScreen.ref",
+      "status": "live",
+      "map_says": {
+        "written": 10,
+        "unreachable": 0,
+        "units": 10
+      },
+      "station_holds": 10,
+      "state": "agrees"
+    },
+    {
       "variable": "code.depthResolve.FAMILY_NOUN",
       "status": "live",
       "map_says": {
@@ -2713,12 +2834,45 @@
       },
       "station_holds": 7,
       "state": "agrees"
+    },
+    {
+      "variable": "code.dayMetrics.labels",
+      "status": "live",
+      "map_says": {
+        "written": 7,
+        "unreachable": 0,
+        "units": 7
+      },
+      "station_holds": 7,
+      "state": "agrees"
+    },
+    {
+      "variable": "code.compatMetrics.labels",
+      "status": "live",
+      "map_says": {
+        "written": 11,
+        "unreachable": 0,
+        "units": 11
+      },
+      "station_holds": 11,
+      "state": "agrees"
+    },
+    {
+      "variable": "code.AlmanacViews.CODEX_NOTE",
+      "status": "live",
+      "map_says": {
+        "written": 4,
+        "unreachable": 0,
+        "units": 4
+      },
+      "station_holds": 4,
+      "state": "agrees"
     }
   ],
   "unclaimed": [],
   "retired_unclaimed": [],
   "cited_lines": {
-    "cited": 1052,
+    "cited": 1095,
     "stale": [],
     "missing": [],
     "moved": []

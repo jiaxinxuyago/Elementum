@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.MetricBars.stand_words, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:024986c1aeee4d63f0a457b687af1c4e62d110660a827bd7f80e010f63db2657",
-  "seal_parts": "91b4feb8dc78feeded786fa4baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc6a347f3c890726d44adc7ed6e8248ad1c00518eacab4f07b7bc08fe1226d3f4e17983b2ea06f81d374d511c332b6fa9d7a3c203d6991490f6f3f7fe9b3d5ca7c8cb0365667f9d43ee0c7aa2276d7497ae1a3374c885b670c1de13ac95781cfb6d4659f236a7c3aaec48518ba39de8287d5e165b0b7f79a9aebbf71b128993eb0b6f70c7ba9b2587bdcaef13ddb2cdc357c07292844cf2c2b",
+  "seal": "sha256:20bafd19a92b57462719f2cafb85aae546015ba87dfd769e8bd3ee8f5629632c",
+  "seal_parts": "91b4feb8dc78feeded786fa4baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc6a347f3c890726d44adc7ed6e8248ad1c00518eacab4f07b7bc08fe1226d3f4e17983b2ed2ca98509e8961ced5a3cbd74232d87d7a3c203d6991490f6d2f5819a978982824c88a8b67f9d43ee0c7aa2276d7497a2f01ce2312ec5c5aa5b8c6603a59ded8cbf5b6b4d3c65993eecc7f09c48518bac75a0861d5359fd0b7f79a9aebbf71b128993eb0b6f70c7bd09b360f95cf3badb1594ddddcaa6e57e0b6036106cae9a958afa550887cdaa643134aa7d708d30a",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -26,31 +26,35 @@
     "folder": "Reading/Database/templates/by_axis/json/00_NAMED/LEVEL/"
   },
   "forms": {
-    "count": 1,
-    "axis": null,
-    "names": []
+    "count": 2,
+    "axis": "PART",
+    "names": [
+      "part 1",
+      "part 2"
+    ]
   },
   "alternates": {
     "count": 1,
     "names": []
   },
   "numbers_of_the_map": {
-    "cells": 5,
-    "units": 5,
-    "written": 5,
+    "cells": 10,
+    "units": 10,
+    "written": 10,
     "to_write": 0,
     "written_and_out_of_reach": 0,
     "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
   },
   "content_lives_today": {
-    "words": "Code: Elementum_App/src/components/journey/MetricBars.jsx, the stand line.",
+    "words": "The station file Reading/Database/templates/by_axis/json/00_NAMED/LEVEL/levels.json, key candidates.stand.",
     "source": {
-      "kind": "code",
-      "path": "components/journey/MetricBars.jsx",
-      "key": "the stand line",
+      "kind": "station",
+      "path": "00_NAMED/LEVEL/levels.json",
+      "key": "candidates.stand",
       "also": [
-        "components/dashboard/almanac/AlmanacDayB1.jsx:194 (stand)",
-        "components/dashboard/tabs/CompatB1.jsx:72 (stand, with WHERE for a thread)"
+        "components/journey/MetricBars.jsx:67 (trait and style. The app reads this code copy until its B26 batch switches the screen.)",
+        "components/dashboard/almanac/AlmanacDayB1.jsx:194 stand (trait and style)",
+        "components/dashboard/tabs/CompatB1.jsx:72 stand (trait. A thread is said with WHERE)"
       ]
     }
   },
@@ -58,18 +62,23 @@
     "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
   },
   "slot_count": {
-    "slots": 5,
-    "pointer": 5,
+    "slots": 10,
+    "pointer": 10,
     "computed": 0,
     "to_write": 0,
     "unreachable": 0
   },
   "slots_listed": "by member",
   "slots": [
-    {"slot":"1","member":"1","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/journey/MetricBars.jsx","key":"the stand line","entry":"1"}},
-    {"slot":"2","member":"2","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/journey/MetricBars.jsx","key":"the stand line","entry":"2"}},
-    {"slot":"3","member":"3","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/journey/MetricBars.jsx","key":"the stand line","entry":"3"}},
-    {"slot":"4","member":"4","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/journey/MetricBars.jsx","key":"the stand line","entry":"4"}},
-    {"slot":"5","member":"5","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/journey/MetricBars.jsx","key":"the stand line","entry":"5"}}
+    {"slot":"stand[\"1\"].trait","member":"1","form":"trait","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/LEVEL/levels.json","key":"candidates.stand[\"1\"].trait"}},
+    {"slot":"stand[\"1\"].style","member":"1","form":"style","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/LEVEL/levels.json","key":"candidates.stand[\"1\"].style"}},
+    {"slot":"stand[\"2\"].trait","member":"2","form":"trait","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/LEVEL/levels.json","key":"candidates.stand[\"2\"].trait"}},
+    {"slot":"stand[\"2\"].style","member":"2","form":"style","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/LEVEL/levels.json","key":"candidates.stand[\"2\"].style"}},
+    {"slot":"stand[\"3\"].trait","member":"3","form":"trait","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/LEVEL/levels.json","key":"candidates.stand[\"3\"].trait"}},
+    {"slot":"stand[\"3\"].style","member":"3","form":"style","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/LEVEL/levels.json","key":"candidates.stand[\"3\"].style"}},
+    {"slot":"stand[\"4\"].trait","member":"4","form":"trait","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/LEVEL/levels.json","key":"candidates.stand[\"4\"].trait"}},
+    {"slot":"stand[\"4\"].style","member":"4","form":"style","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/LEVEL/levels.json","key":"candidates.stand[\"4\"].style"}},
+    {"slot":"stand[\"5\"].trait","member":"5","form":"trait","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/LEVEL/levels.json","key":"candidates.stand[\"5\"].trait"}},
+    {"slot":"stand[\"5\"].style","member":"5","form":"style","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/LEVEL/levels.json","key":"candidates.stand[\"5\"].style"}}
   ]
 }

@@ -1,0 +1,34 @@
+{
+  "$archetype": "lifts",
+  "axis": "LIFT",
+  "key": "lifts",
+  "canonical_name": null,
+  "construct": "The five steps of the lift of a period: the word the Almanac and Life Chapters print. The station file of the class, beside its card (owner Q34, 7 December 2026).",
+  "candidate_note": "The words as the app code held them on 2026-12-08, moved by B26 S6. The app still reads them from code until the screen batch of each variable (source.also of the variable in Reading/Database/datamap/variables.json names each code place). Until then they are read-only in the md twin.",
+  "sources": [
+    "Reading/Database/datamap/variables.json",
+    "ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/BACKLOG.md (Q31, Q33, Q34)",
+    "ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/work/21/PLAN.md (S6)"
+  ],
+  "status_note": "LIVE · moved from code (B26 S6), still shown from code until its screen batch",
+  "candidates": {
+    "word": {
+      "Weighs on you": "Weighs on you",
+      "Leans against you": "Leans against you",
+      "Even": "Even",
+      "Leans with you": "Leans with you",
+      "Lifts you": "Lifts you"
+    }
+  },
+  "$provenance": [
+    {
+      "field": "word",
+      "variable": "code.almanacResolve.LIFT_WORD",
+      "adopted_from": "app code, the words as the app holds them on 2026-12-08: components/dashboard/almanac/almanacResolve.js:35 · components/reading/chaptersResolve.js:30",
+      "date": "2026-12-08",
+      "ruling": "owner Q31, Q33 and Q34 (7 December 2026): every reading word has its station JSON as the one source, and a class with no station folder keeps its station JSON beside its card in its 00_ folder. B26 batch S6 (work/21/PLAN.md). Read from the code by work/25/S6/scripts/write-station.mjs (spec.mjs), never retyped.",
+      "batch": "B26 S6",
+      "note": "LIFT_WORD[0] to LIFT_WORD[4], by the step of the lift (liftOf in engine/almanac/index.js)."
+    }
+  ]
+}

@@ -16,17 +16,18 @@
     "missing": 0,
     "status": "live",
     "source": {
-      "kind": "code",
-      "path": "engine/depth/stars.js",
-      "key": "STARS[].en, STARS[].zh, DAY_PILLAR_STARS, and STAR_NAME in depthResolve.js"
+      "kind": "station",
+      "path": "00_NAMED/STAR/stars.json",
+      "key": "candidates.name",
+      "also": [
+        "engine/depth/stars.js:27 STARS (en and zh of 17 stars. The app reads this code copy until its B26 batch switches the screen.)",
+        "engine/depth/stars.js:66 DAY_PILLAR_STARS (kuigang)",
+        "components/reading/depthResolve.js:53 STAR_NAME (kongwang, the Void)"
+      ]
     },
-    "flags": [
-      "NOT_IN_STATION"
-    ],
-    "flag_note": {
-      "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
-    },
-    "notes": "",
+    "flags": [],
+    "flag_note": {},
+    "notes": "B26 S6 (8 December 2026): the words moved into the station file beside the card of STAR (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: engine/depth/stars.js, STARS[].en, STARS[].zh, DAY_PILLAR_STARS, and STAR_NAME in depthResolve.js.",
     "pages": [
       "guidance.chapters.decade",
       "guidance.chapters.years",

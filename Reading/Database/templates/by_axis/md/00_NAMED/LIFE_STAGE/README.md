@@ -27,7 +27,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 | Variable | Name | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Lives today | Pages that draw it |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| [`code.dayMetrics.STAGE_EN`](../../../../by_variable/md/code.dayMetrics.STAGE_EN.md) | English word of a life stage, printed in the facts of a day measure | text.vocab | LIFE_STAGE × 12 | 1 | 1 | 12 | 12 | 0 | live | code: `src/engine/dayMetrics.js`, STAGE_EN | almanac.day.cond.why.1, almanac.day.cond.why.2 |
+| [`code.dayMetrics.STAGE_EN`](../../../../by_variable/md/code.dayMetrics.STAGE_EN.md) | English word of a life stage, printed in the facts of a day measure | text.vocab | LIFE_STAGE × 12 | 1 | 1 | 12 | 12 | 0 | live | station: `00_NAMED/LIFE_STAGE/life_stages.json`, key `name_en`. Also in: engine/dayMetrics.js:60 STAGE_EN (The app reads this code copy until its B26 batch switches the screen.) | almanac.day.cond.why.1, almanac.day.cond.why.2 |
 
 ## New since the Beta 1 design (1)
 

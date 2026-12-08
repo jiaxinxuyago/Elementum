@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.CompatB1.WHERE, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:01cb8d459d28dafd7847d6b3abff0a17007efb834c3ca1f231ba4c43efed5a39",
-  "seal_parts": "1fdb0701dc78feed205a2043baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc23e90538d208a2f10957973fe8248ad18da9481c18962516d08a8b50226d3f4e389d1886a06f81d374d511c332b6fa9d7a3c203d6991490f6f3f7fe9b3d5ca7c8cb0365667f9d43ee0c7aa2276d7497a93fa0919885b670c394e0ceec995bc14c48518ba39de8287d5e165b0b7f79a9aebbf71b128993eb0b6f70c7bd6445c2e1d70c21a06ccc17b2ca86096d1f3e627",
+  "seal": "sha256:c33917549e900eb29ace904b6d20f1174c2a6106faee0a3da453854e89da0729",
+  "seal_parts": "1fdb0701dc78feed205a2043baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc23e90538d208a2f10957973fe8248ad18da9481c18962516d08a8b50226d3f4e389d1886a06f81d374d511c332b6fa9d7a3c203d6991490f6f3f7fe9b3d5ca7c8cb0365667f9d43ee0c7aa2276d7497a5f5e62a012ec5c5a8c218fa796cecc33cb92d8b39c3128dec48518ba39de8287d5e165b0b7f79a9aebbf71b128993eb0b6f70c7bec7ee9b22e5978721b6157d1664f22a8504f5ee1",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -43,11 +43,15 @@
     "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
   },
   "content_lives_today": {
-    "words": "Code: Elementum_App/src/components/dashboard/tabs/CompatB1.jsx, WHERE.",
+    "words": "The station file Reading/Database/templates/by_axis/json/00_NAMED/THREAD_STAND/thread_stands.json, key candidates.where.",
     "source": {
-      "kind": "code",
-      "path": "components/dashboard/tabs/CompatB1.jsx",
-      "key": "WHERE"
+      "kind": "station",
+      "path": "00_NAMED/THREAD_STAND/thread_stands.json",
+      "key": "candidates.where",
+      "also": [
+        "components/dashboard/tabs/CompatB1.jsx:71 WHERE (The app reads this code copy until its B26 batch switches the screen.)",
+        "components/dashboard/tabs/CompatB1.jsx:72 stand (WHERE[b.level], and Even for a level it does not hold)"
+      ]
     }
   },
   "slot_states": {
@@ -62,10 +66,10 @@
   },
   "slots_listed": "by member",
   "slots": [
-    {"slot":"You, clearly","member":"You, clearly","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/tabs/CompatB1.jsx","key":"WHERE","entry":"You, clearly"}},
-    {"slot":"You, a little","member":"You, a little","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/tabs/CompatB1.jsx","key":"WHERE","entry":"You, a little"}},
-    {"slot":"Even","member":"Even","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/tabs/CompatB1.jsx","key":"WHERE","entry":"Even"}},
-    {"slot":"Them, a little","member":"Them, a little","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/tabs/CompatB1.jsx","key":"WHERE","entry":"Them, a little"}},
-    {"slot":"Them, clearly","member":"Them, clearly","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/tabs/CompatB1.jsx","key":"WHERE","entry":"Them, clearly"}}
+    {"slot":"where[\"You, clearly\"]","member":"You, clearly","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/THREAD_STAND/thread_stands.json","key":"candidates.where[\"You, clearly\"]"}},
+    {"slot":"where[\"You, a little\"]","member":"You, a little","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/THREAD_STAND/thread_stands.json","key":"candidates.where[\"You, a little\"]"}},
+    {"slot":"where.Even","member":"Even","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/THREAD_STAND/thread_stands.json","key":"candidates.where.Even"}},
+    {"slot":"where[\"Them, a little\"]","member":"Them, a little","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/THREAD_STAND/thread_stands.json","key":"candidates.where[\"Them, a little\"]"}},
+    {"slot":"where[\"Them, clearly\"]","member":"Them, clearly","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/THREAD_STAND/thread_stands.json","key":"candidates.where[\"Them, clearly\"]"}}
   ]
 }

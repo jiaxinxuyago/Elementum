@@ -35,8 +35,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Variable | Name | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Lives today | Pages that draw it |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | [`MEASURES.day_ask`](../../../../../by_variable/md/MEASURES.day_ask.md) | Day measure ask line (what the measure measures) | text.reading | DAY_MEASURE × 5 | 1 | 1 | 5 | 0 | 5 | planned | not in the station yet (to be written) | no page |
-| [`code.dayMetrics.facts`](../../../../../by_variable/md/code.dayMetrics.facts.md) | The facts behind a day measure (Advisor) | text.template | DAY_MEASURE × 5 | 1 | 1 | 142 | 142 | 0 | live | code: `src/engine/dayMetrics.js`, dayMetrics · bars[].facts | almanac.day.cond.why.1, almanac.day.cond.why.2 |
-| [`code.dayMetrics.labels`](../../../../../by_variable/md/code.dayMetrics.labels.md) | Name of a day measure (Drive, Mood, Stamina, Intimacy, Instinct vs Intellect) and the two ends of the thread | text.vocab | DAY_MEASURE × 5 | 2 | 1 | 7 | 7 | 0 | live | engine: `src/engine/dayMetrics.js`, `dayMetrics · bars[].label and ends` | almanac.day, almanac.day.cond.measures, almanac.day.cond.open |
+| [`code.dayMetrics.facts`](../../../../../by_variable/md/code.dayMetrics.facts.md) | The facts behind a day measure (Advisor) | text.template | DAY_MEASURE × 5 | 8 | 1 | 34 | 34 | 0 | live | station: `00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json`, key `facts`. Also in: engine/dayMetrics.js:64 SEAT (Day and Month in tie_day and tie_month. The app reads this code copy until its B26 batch switches the screen.). engine/dayMetrics.js:89 tieFact (tie_day, tie_month). engine/dayMetrics.js:108 liftFact (lift_grows, lift_weighs, lift_even). engine/dayMetrics.js:109 godFact (god, and the head of god_rests, god_draws, god_leaves, god_measured, god_quick). engine/dayMetrics.js:113 driveFacts (drive). engine/dayMetrics.js:118 moodFacts (mood). engine/dayMetrics.js:124 staminaFacts (stamina). engine/dayMetrics.js:131 closeFacts (closeness). engine/dayMetrics.js:146 mindFacts (mind) | almanac.day.cond.why.1, almanac.day.cond.why.2 |
+| [`code.dayMetrics.labels`](../../../../../by_variable/md/code.dayMetrics.labels.md) | Name of a day measure (Drive, Mood, Stamina, Intimacy, Instinct vs Intellect) and the two ends of the thread | text.vocab | DAY_MEASURE × 5 | 2 | 1 | 7 | 7 | 0 | live | station: `00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json`, key `labels`. Also in: engine/dayMetrics.js:152 bars (the label of each measure, and the ends of mind at line 157. The app reads this code copy until its B26 batch switches the screen.) | almanac.day, almanac.day.cond.measures, almanac.day.cond.open |
 
 ### Metrics (1)
 
@@ -73,8 +73,8 @@ One file for each variable whose axis has its folder here. A template holds a sl
 | [`metric.day_measure.level.template.json`](metric.day_measure.level.template.json) | [`metric.day_measure.level`](../../../../../by_variable/md/metric.day_measure.level.md) | `DAY_MEASURE` | 5 | 0 | 5 | 0 | 0 |
 | [`MEASURES.day_ask.template.json`](MEASURES.day_ask.template.json) | [`MEASURES.day_ask`](../../../../../by_variable/md/MEASURES.day_ask.md) | `DAY_MEASURE` | 5 | 0 | 0 | 5 | 0 |
 | [`icon.dm-measure.template.json`](icon.dm-measure.template.json) | [`icon.dm-measure`](../../../../../by_variable/md/icon.dm-measure.md) | `DAY_MEASURE` | 5 | 5 | 0 | 0 | 0 |
-| [`code.dayMetrics.facts.template.json`](code.dayMetrics.facts.template.json) | [`code.dayMetrics.facts`](../../../../../by_variable/md/code.dayMetrics.facts.md) | `DAY_MEASURE` | 5 | 5 | 0 | 0 | 0 |
-| [`code.dayMetrics.labels.template.json`](code.dayMetrics.labels.template.json) | [`code.dayMetrics.labels`](../../../../../by_variable/md/code.dayMetrics.labels.md) | `DAY_MEASURE` | 10 | 6 | 0 | 0 | 4 |
+| [`code.dayMetrics.facts.template.json`](code.dayMetrics.facts.template.json) | [`code.dayMetrics.facts`](../../../../../by_variable/md/code.dayMetrics.facts.md) | `DAY_MEASURE` | 40 | 34 | 0 | 0 | 6 |
+| [`code.dayMetrics.labels.template.json`](code.dayMetrics.labels.template.json) | [`code.dayMetrics.labels`](../../../../../by_variable/md/code.dayMetrics.labels.md) | `DAY_MEASURE` | 11 | 7 | 0 | 0 | 4 |
 
 ## Where this card goes next
 

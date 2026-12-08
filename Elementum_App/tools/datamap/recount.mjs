@@ -38,6 +38,8 @@
 //                       Every line of text under that key, in every file named. A claim on named
 //                       files takes those files away from the claim on the whole folder.
 //   a template          source.path `TEMPLATED/<file>.json`, source.key `candidates.<name>`. Every line of text.
+//   a card file         source.path `00_<...>/<AXIS>/<file>.json` (a station file beside the card of its class in a
+//                       00_ folder, owner Q34), source.key `candidates.<name>`. Every line of text, as a template.
 //   a unit family       source.path `TEMPLATED/<file>.json`, source.key `candidates.units[...]`. A unit key reads
 //                       `<NS> <value> · <part>.<part>...` (tpl_year has no NS). The variable's id names the
 //                       family: `<file> · <NS> · <part>[.<part>]`. A key belongs to the variable whose parts
@@ -127,7 +129,24 @@ export function readStation(root = REPO_ROOT) {
       }
     }
   }
-  return { dir, folders, filesOf, registry, templated, ore }
+  // The station files beside a card in a 00_ folder (owner Q34, 7 December 2026: a class with no station folder of its
+  // own keeps its station JSON beside its card). The same files the twin tool mirrors: every *.json that is not a
+  // placeholder template, two or more folders down a 00_ folder. Read as a template file is read: each key of its
+  // candidates is one place (B26 S6). cards: '00_NAMED/LIFT/lifts' -> { templates: { name: value } }
+  const cards = {}
+  const walk = (rel) => {
+    for (const e of fs.readdirSync(path.join(dir, rel), { withFileTypes: true }).sort((a, b) => (a.name < b.name ? -1 : 1))) {
+      const child = `${rel}/${e.name}`
+      if (e.isDirectory()) { walk(child); continue }
+      if (rel.split('/').length < 2 || !e.name.endsWith('.json') || e.name.endsWith('.template.json')) continue
+      let doc
+      try { doc = JSON.parse(fs.readFileSync(path.join(dir, child), 'utf8')) } catch (err) { throw new StationError(`${STATION_DIR}/${child}`, String((err && err.message) || err)) }
+      const c = (cards[child.slice(0, -5)] = { templates: {} })
+      for (const [k, v] of Object.entries(doc.candidates || {})) if (k !== '__ore') c.templates[k] = v
+    }
+  }
+  for (const d of fs.readdirSync(dir, { withFileTypes: true }).filter((x) => x.isDirectory() && x.name.startsWith('00_')).map((x) => x.name).sort()) walk(d)
+  return { dir, folders, filesOf, registry, templated, ore, cards }
 }
 
 // ---- the grammar of a unit key and of a claim
@@ -148,11 +167,18 @@ const JIAZI = /^[甲乙丙丁戊己庚辛壬癸][子丑寅卯辰巳午未申酉�
 // Where a row of the map says its content lives. Gives null when it names no place in the station.
 //   { shape: 'registry', folder, files: null | [names], key }
 //   { shape: 'template', file, key }
+//   { shape: 'card', file: '00_NAMED/LIFT/lifts', key }
 //   { shape: 'units', file, example: 'the key in the brackets' | null }
 //   { shape: 'ore', folder, set }
 export function parsePlace(p, k) {
   const pathText = String(p || '')
   const keyText = String(Array.isArray(k) ? k.join(', ') : k || '')
+  // a station file beside a card in a 00_ folder (owner Q34): one file, each key of its candidates one place
+  const cm = /^(00_[A-Z_]+(?:\/[0-9A-Z_]+)+)\/([\w.-]+)\.json$/.exec(pathText)
+  if (cm) {
+    const tm = /^candidates\.([\w$]+)/.exec(keyText)
+    return tm ? { shape: 'card', file: `${cm[1]}/${cm[2]}`, key: tm[1] } : null
+  }
   const pm = /^([A-Z_]+)\/(\*|\{[^}]+\}|[\w.-]+)\.json$/.exec(pathText)
   if (!pm) return null
   const folder = pm[1]
@@ -211,7 +237,7 @@ export function claimsOf(map, st) {
   const claim = (who, place, v, id) => {
     if (!place) return false
     if (place.shape === 'registry') (regClaims[`${place.folder}|${place.key}`] ||= []).push({ who, files: place.files, v })
-    else if (place.shape === 'template') (tplClaims[`${place.file}|${place.key}`] ||= []).push({ who, v })
+    else if (place.shape === 'template' || place.shape === 'card') (tplClaims[`${place.file}|${place.key}`] ||= []).push({ who, v })
     else if (place.shape === 'ore') oreClaims.add(`${place.folder}|${place.set}`)
     else if (place.shape === 'units') {
       const fam = (id && idFamily(id, place.file)) || (place.example ? familyOf(place.example) : null)
@@ -295,6 +321,9 @@ export function linesOfVariable(v, claims, st) {
   } else if (place.shape === 'template') {
     const t = st.templated[place.file]
     if (t && place.key in t.templates) for (const l of keptLeaves(t.templates[place.key], rule)) out.push({ file: `TEMPLATED/${place.file}.json`, key: keyText([place.key, ...l.steps]), tokens: [...l.names, ...words(l.steps)], items: l.items })
+  } else if (place.shape === 'card') {
+    const t = (st.cards || {})[place.file]
+    if (t && place.key in t.templates) for (const l of keptLeaves(t.templates[place.key], rule)) out.push({ file: `${place.file}.json`, key: keyText([place.key, ...l.steps]), tokens: [...l.names, ...words(l.steps)], items: l.items })
   } else if (place.shape === 'units') {
     const c = (claims.unitClaims[place.file] || []).find((x) => x.v === v)
     for (const u of c ? c.keys.filter((k) => isText(k.text)) : []) {
@@ -343,6 +372,9 @@ export function recount(map, opts = {}) {
     } else if (place.shape === 'template') {
       const t = st.templated[place.file]
       if (!t || !(place.key in t.templates)) { row.why = `${place.file}.json holds no template ${place.key}` } else lines = countLines(t.templates[place.key], LEAF_RULES[v.id])
+    } else if (place.shape === 'card') {
+      const t = (st.cards || {})[place.file]
+      if (!t || !(place.key in t.templates)) { row.holds = 0; row.why = `${place.file}.json holds no key ${place.key}` } else lines = countLines(t.templates[place.key], LEAF_RULES[v.id])
     } else if (place.shape === 'units') {
       const c = (unitClaims[place.file] || []).find((x) => x.v === v)
       const mine = c ? c.keys.filter((u) => isText(u.text)) : []
@@ -378,6 +410,11 @@ export function recount(map, opts = {}) {
     const fams = {}
     for (const u of unitsLeft[file] || []) (fams[famName(familyOf(u.key))] ||= []).push(u.key)
     for (const [fam, ks] of Object.entries(fams)) unclaimed.push({ kind: 'unit family', where: `TEMPLATED/${file}.json`, family: `${file} · ${fam}`, files: 1, lines: ks.length, example: ks[0] })
+  }
+  for (const [file, t] of Object.entries(st.cards || {})) {
+    for (const [name, value] of Object.entries(t.templates)) {
+      if (!(tplClaims[`${file}|${name}`] || []).length) unclaimed.push({ kind: 'card key', where: `${file}.json`, family: `candidates.${name}`, files: 1, lines: countLines(value) })
+    }
   }
   const retired = []
   for (const [folder, sets] of Object.entries(st.ore)) for (const [set, files] of Object.entries(sets)) if (!oreClaims.has(`${folder}|${set}`)) retired.push({ kind: 'retired set', where: `${folder}/*.json`, family: `__ore.${set}`, files: files.length })

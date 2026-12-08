@@ -27,13 +27,13 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 | Variable | Name | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Lives today | Pages that draw it |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| [`code.compatMetrics.TIE_WORD`](../../../../by_variable/md/code.compatMetrics.TIE_WORD.md) | The word of a tie between two branches | text.vocab | TIE × 7 | 1 | 1 | 7 | 7 | 0 | live | code: `src/engine/compatMetrics.js`, TIE_WORD. Also in: engine/dayMetrics.js:65 (the same seven ties as verbs: binds, joins, clashes, punishes, harms, repeats, matches. The day facts read this one) | almanac.day.cond.why.1, almanac.day.cond.why.2, compat.meas.behind |
+| [`code.compatMetrics.TIE_WORD`](../../../../by_variable/md/code.compatMetrics.TIE_WORD.md) | The word of a tie between two branches (word), and its verb (verb) | text.vocab | TIE × 7 | 2 | 1 | 14 | 14 | 0 | live | station: `00_NAMED/TIE/ties.json`, key `tie`. Also in: engine/compatMetrics.js:79 TIE_WORD (word, read by the pair facts. The app reads this code copy until its B26 batch switches the screen.). engine/dayMetrics.js:65 TIE_WORD (verb, read by the day facts) | almanac.day.cond.why.1, almanac.day.cond.why.2, compat.meas.behind |
 
 ## New since the Beta 1 design (1)
 
 No table of the old map (REA_03 as it stood before the Beta 1 design, kept in the archive copy) names these variables.
 
-- [`code.compatMetrics.TIE_WORD`](../../../../by_variable/md/code.compatMetrics.TIE_WORD.md) (text.vocab, live): The word of a tie between two branches
+- [`code.compatMetrics.TIE_WORD`](../../../../by_variable/md/code.compatMetrics.TIE_WORD.md) (text.vocab, live): The word of a tie between two branches (word), and its verb (verb)
 
 ## Obsolete here (0)
 
@@ -45,7 +45,7 @@ One file for each variable whose axis has its folder here. A template holds a sl
 
 | Template | Variable | Axis | Slots | Pointed at | Worked out | To write | Unreachable |
 |---|---|---|---|---|---|---|---|
-| [`code.compatMetrics.TIE_WORD.template.json`](code.compatMetrics.TIE_WORD.template.json) | [`code.compatMetrics.TIE_WORD`](../../../../by_variable/md/code.compatMetrics.TIE_WORD.md) | `TIE` | 7 | 7 | 0 | 0 | 0 |
+| [`code.compatMetrics.TIE_WORD.template.json`](code.compatMetrics.TIE_WORD.template.json) | [`code.compatMetrics.TIE_WORD`](../../../../by_variable/md/code.compatMetrics.TIE_WORD.md) | `TIE` | 14 | 14 | 0 | 0 | 0 |
 
 ## Where this card goes next
 

@@ -9,20 +9,20 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 |   |   |
 |---|---|
 | Variable | `code.compatMetrics.TIE_WORD` |
-| Name | The word of a tie between two branches |
+| Name | The word of a tie between two branches (word), and its verb (verb) |
 | Type | text.vocab |
 | Axis and count | TIE × 7 |
 | Axis | `TIE`: How two branches stand (pair) |
-| Forms | 1 |
+| Forms | 2 (`PART`) |
 | Alternates | 1 |
-| Units | 7 |
-| Written | 7 |
+| Units | 14 |
+| Written | 14 |
 | Missing | 0 |
 | Status | live |
-| Lives today | code: `src/engine/compatMetrics.js`, TIE_WORD. Also in: engine/dayMetrics.js:65 (the same seven ties as verbs: binds, joins, clashes, punishes, harms, repeats, matches. The day facts read this one) |
+| Lives today | station: `00_NAMED/TIE/ties.json`, key `tie`. Also in: engine/compatMetrics.js:79 TIE_WORD (word, read by the pair facts. The app reads this code copy until its B26 batch switches the screen.). engine/dayMetrics.js:65 TIE_WORD (verb, read by the day facts) |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `SPECIAL_FAMILY`: TIE: Its home is two charts at once.<br>`NOT_IN_STATION`: A reader sees this text and it lives in code, with no station file. |
-| Notes | The seven ties are typed in two tables. |
+| Flags | `SPECIAL_FAMILY`: TIE: Its home is two charts at once. |
+| Notes | The seven ties are typed in two tables. B26 S6 (8 December 2026): the words moved into the station file beside the card of TIE (owner Q34), read from the code by script, never retyped. Forms 2 (PART), units 14. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: engine/compatMetrics.js, TIE_WORD. |
 
 ## Fields that draw it
 

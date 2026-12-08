@@ -8,31 +8,30 @@
     "axis": "LEVEL",
     "count": 5,
     "shown_as": "LEVEL × 5",
-    "forms": 1,
-    "form_axis": null,
+    "forms": 2,
+    "form_axis": "PART",
     "alternates": 1,
-    "units": 5,
-    "written": 5,
+    "units": 10,
+    "written": 10,
     "missing": 0,
     "status": "live",
     "source": {
-      "kind": "code",
-      "path": "components/journey/MetricBars.jsx",
-      "key": "the stand line",
+      "kind": "station",
+      "path": "00_NAMED/LEVEL/levels.json",
+      "key": "candidates.stand",
       "also": [
-        "components/dashboard/almanac/AlmanacDayB1.jsx:194 (stand)",
-        "components/dashboard/tabs/CompatB1.jsx:72 (stand, with WHERE for a thread)"
+        "components/journey/MetricBars.jsx:67 (trait and style. The app reads this code copy until its B26 batch switches the screen.)",
+        "components/dashboard/almanac/AlmanacDayB1.jsx:194 stand (trait and style)",
+        "components/dashboard/tabs/CompatB1.jsx:72 stand (trait. A thread is said with WHERE)"
       ]
     },
     "flags": [
-      "SPECIAL_FAMILY",
-      "NOT_IN_STATION"
+      "SPECIAL_FAMILY"
     ],
     "flag_note": {
-      "SPECIAL_FAMILY": "LEVEL: A computed outcome: the level a measure takes for this chart, this day or this pair.",
-      "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
+      "SPECIAL_FAMILY": "LEVEL: A computed outcome: the level a measure takes for this chart, this day or this pair."
     },
-    "notes": "A sentence built from the level or the end a thread leans to. The same sentence pattern is typed in three files.",
+    "notes": "A sentence built from the level or the end a thread leans to. The same sentence pattern is typed in three files. B26 S6 (8 December 2026): the words moved into the station file beside the card of LEVEL (owner Q34), read from the code by script, never retyped. Forms 2 (PART), units 10. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/journey/MetricBars.jsx, the stand line.",
     "pages": [
       "reading.energy.fn.measures",
       "almanac.day.cond.measures",
