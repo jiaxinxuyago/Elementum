@@ -80,7 +80,7 @@ Q35: where a word is also a key of the engine, the station holds the word and th
 
 - The four map steps on de63bfd5: map exit 0, twins exit 0, map again wrote 0, `--check` exit 0 (`logs/gates-mend.log`).
 - `build-reading-content.mjs --check`: current. `lockBase.mjs --check`: 975 words as moved. `sync-md-to-station.mjs --check`: exit 0, 277 twins agree.
-- `npm run check` on 2b415d32: exit 0. eslint 0 errors and 91 warnings (`logs/npm-check.log`). de63bfd5 changes one record and generated files, and the checks that read them passed again on it.
+- `npm run check` on de63bfd5: exit 0, the tree clean after it. eslint 0 errors and 91 warnings (`logs/npm-check.log`. The run on 2b415d32 is `logs/npm-check-2b415d32.log`, exit 0).
 - `npm run build` on de63bfd5: exit 0 (`logs/build.log`). The live dist is byte for byte main's: 334 files, `diff -rq` empty (`logs/dist-diff.txt`), the two sha lists equal. Main's dist was built by me from origin/main 77a37b64 (`logs/build-main.log`). No DevBar, data-devbar or dataVarMap in the dist.
 
 ## For the J batches: words found only in code that the map never counted
@@ -97,7 +97,7 @@ Not moved. Each with its file and line.
 
 ## Not done, or weak
 
-- Round 3 is not on main (origin/main 434b3ee6 holds notes only past the base). When it lands: rebase, keep main's side of every generated file, run `scripts/switch-records.mjs` only if `variables.json` conflicts in my ten records, then `lockBase.mjs --write` for the ten, the twin tool, the four map steps, `build-reading-content.mjs` and `--check`, then `scripts/proof.mjs <wt> <new base>` and the dist compare.
+- Round 3 is not on main (origin/main 25dfc116 holds notes only past 77a37b64, the commit I built main from). When it lands: rebase, keep main's side of every generated file, run `scripts/switch-records.mjs` only if `variables.json` conflicts in my ten records, then `lockBase.mjs --write` for the ten, the twin tool, the four map steps, `build-reading-content.mjs` and `--check`, then `scripts/proof.mjs <wt> <new base>` and the dist compare.
 - S7 was built beside S8. No station file and no record is shared. The merge needs only the generated files rebuilt.
 - The lock on `code.ProfileScreen.energy_current` now waits for three more screens (the onboarding step and the two friend forms). No J batch names them for this word. The director rules whether those labels read the station or leave the list.
 - `code.almanac.BOND_KIND` lists 11 places where a bond name is a key in a table or a test and is not printed (chaptersResolve.js, depthResolve.js, season.js, two lines of index.js). They stay in code by Q35. The batch that switches the year page takes them out of `source.also` with the printed ones, or the lock stays on.
