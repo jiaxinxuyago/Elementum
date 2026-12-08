@@ -3,3 +3,4 @@ tmp/
 *.png
 *.jpg
 __pycache__/
+23/baseline/*/jobs/
