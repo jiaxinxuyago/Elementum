@@ -20,7 +20,7 @@ Builder of batch S3, 8 December 2026. Worktree `scratchpad/wtS3` from origin/mai
 | `code.DepthViews.stars_years_lock` | `tpl_stars.json` `candidates.years_lock` | 1 |
 
 - Address: `unit(<variable>, 'one', <form or '-'>)`. Fill-ins are `{name}` tokens for what the code computes (names, numbers, years, the article). A choice the code makes between typed phrases is a form of its own. Each key has a `$provenance` row (batch `B26 S3`) with the code lines, what each fill-in stands for, and the glue the code keeps (", " and " and " between split clauses, " · " between meta parts).
-- `variables.json`: the 10 records point at the station (`kind station`, path, key), `forms`, `units`, `written` count the units held, `form_axis` PART where forms > 1. `source.also` lists every code place that still holds the words, file:line symbol (forms), as the director asked. `NOT_IN_STATION` stays, with a new flag note: no code reads the station yet.
+- `variables.json`: the 10 records point at the station (`kind station`, path, key), `forms`, `units`, `written` count the units held, `form_axis` PART where forms > 1. `source.also` lists every code place that still holds the words, as the director asked: file:line, the name on that line where there is one, then in brackets the function and the forms it holds (41 places). A name after the line number is checked to be on that line, so the recount gives no warning. `NOT_IN_STATION` stays, with a new flag note: no code reads the station yet.
 - Station files made: none new. Two changed: `TEMPLATED/tpl_domains.json`, `TEMPLATED/tpl_stars.json`, and their md mirrors by the twin tool.
 
 ## code.AlmanacYearB2.lock_whole_year: the fallback
@@ -46,5 +46,6 @@ The year voice gate refused the line (`build-year-content.mjs --gate`, `scripts/
 
 ## Gates
 
-- The four map steps: map exit 0, twins exit 0, map again wrote 0, `--check` exit 0. `build-reading-content.mjs --check` current.
+- The four map steps: map exit 0, twins exit 0, map again wrote 0, `--check` exit 0. `qa-data-var-map`: no warning of the recount. `build-reading-content.mjs --check` current.
+- `npm run check` exit 0, eslint 0 errors (91 warnings, the baseline) (`scripts/check.out.txt`).
 - `npm run build` exit 0. Live dist against main's (origin/main 148eb38e, notes only past fbedeb41): `diff -rq` empty (`scripts/dist-diff.txt`). No DevBar, data-devbar or dataVarMap.

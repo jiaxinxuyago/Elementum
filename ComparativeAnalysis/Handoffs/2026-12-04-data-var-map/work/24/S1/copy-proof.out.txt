@@ -57,3 +57,11 @@ check exit 1
   Elementum_App/src/components/reading/chaptersResolve.js (FN_WORD): does not hold the station word of code.chaptersResolve.FN_WORD, by_axis/md/FAMILY/root.md fn_word: "thinking and support, a test edit". it holds "thinking and support". A copy typed by hand.
   Elementum_App/src/content/dailyGuidance.js (RELATIONS): does not hold the station word of code.dailyGuidance.RELATIONS, by_axis/md/FAMILY/voice.md day_relation.doThis[1]: "Say the sentence you have rehearsed, a test edit". A copy typed by hand.
 npm check exit 1
+== sync --check after the fix (the edit synced above)
+✗ 2 copies in code of a word written from an md twin do not hold it yet. The app shows the copy, so the word reaches a reader only when the director writes them (it changes the live app). npm run check stays red until then:
+  Elementum_App/src/components/reading/chaptersResolve.js (FN_WORD): does not hold the station word of code.chaptersResolve.FN_WORD, by_axis/md/FAMILY/root.md fn_word: "thinking and support, a test edit". it holds "thinking and support". A copy typed by hand.
+  Elementum_App/src/content/dailyGuidance.js (RELATIONS): does not hold the station word of code.dailyGuidance.RELATIONS, by_axis/md/FAMILY/voice.md day_relation.doThis[1]: "Say the sentence you have rehearsed, a test edit". it holds "Say the sentence you have been rehearsing". A copy typed by hand.
+check exit 1
+== control: the same edit with round 1's codeCopies.mjs (B30 as on main)
+The md twins agree with the station: 259 twins, 8004 editable words, the sync base is current, every generated file is as a tool wrote it, and every copy in code of a word written from an md twin that can be read at its place holds it.
+check exit 0
