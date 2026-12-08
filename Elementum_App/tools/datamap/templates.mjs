@@ -380,7 +380,8 @@ function slotsOf(v, axis, ctx, frozen = null) {
   // lines (written_unreachable). Up to that count they are listed as such. More than that, and the keys do not
   // name the members: every line is then listed by its station key.
   const sorted = frozen ? frozen.slots_listed !== 'by station key' : Boolean(sorter) && members.length > 0 && unsorted <= (v.written_unreachable || 0)
-  const slotId = (l) => l.unit || (l.file.startsWith('TEMPLATED/') ? l.key.replace(/^candidates\./, '') : `${l.file.replace(/^[A-Z_]+\//, '').replace(/\.json$/, '')} · ${l.key.replace(/^candidates\./, '')}`)
+  // a line of a TEMPLATED file or of a station file beside a card in a 00_ folder (one file a class) is named by its key
+  const slotId = (l) => l.unit || (l.file.startsWith('TEMPLATED/') || l.file.startsWith('00_') ? l.key.replace(/^candidates\./, '') : `${l.file.replace(/^[A-Z_]+\//, '').replace(/\.json$/, '')} · ${l.key.replace(/^candidates\./, '')}`)
   const pointer = (p, off) => ({ slot: p.l ? uid(slotId(p.l)) : (ids.add(p.id), p.id), member: p.member, ...(p.sign ? { year_sign: p.sign } : {}), ...(p.residue ? { form: p.residue } : {}), state: 'pointer', ...(off ? { out_of_reach: typeof off === 'string' ? off : 'Written for a cell that is not a member of the axis. No reader reaches it.' } : {}), at: p.l ? { kind: 'station', file: stationFile(p.l.file), key: p.l.key } : p.at })
   // the written lines the map names as reached by no reader (written_unreachable_cells)
   const namedOut = new Set(v.written_unreachable_cells || [])

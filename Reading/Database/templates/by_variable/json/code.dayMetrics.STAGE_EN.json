@@ -16,17 +16,16 @@
     "missing": 0,
     "status": "live",
     "source": {
-      "kind": "code",
-      "path": "engine/dayMetrics.js",
-      "key": "STAGE_EN"
+      "kind": "station",
+      "path": "00_NAMED/LIFE_STAGE/life_stages.json",
+      "key": "candidates.name_en",
+      "also": [
+        "engine/dayMetrics.js:60 STAGE_EN (The app reads this code copy until its B26 batch switches the screen.)"
+      ]
     },
-    "flags": [
-      "NOT_IN_STATION"
-    ],
-    "flag_note": {
-      "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
-    },
-    "notes": "",
+    "flags": [],
+    "flag_note": {},
+    "notes": "B26 S6 (8 December 2026): the words moved into the station file beside the card of LIFE_STAGE (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: engine/dayMetrics.js, STAGE_EN.",
     "pages": [
       "almanac.day.cond.why.1",
       "almanac.day.cond.why.2"

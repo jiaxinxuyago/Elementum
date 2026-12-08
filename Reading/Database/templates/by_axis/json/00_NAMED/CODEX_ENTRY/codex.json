@@ -1,0 +1,163 @@
+{
+  "$archetype": "codex",
+  "axis": "CODEX_ENTRY",
+  "key": "codex",
+  "canonical_name": null,
+  "construct": "The eight entries of the Codex: the entry itself (title, sign, definition and two paragraphs), the line In your chart, and the topic line of the Codex door behind an Almanac reading. The station file of the class, beside its card (owner Q34, 7 December 2026).",
+  "candidate_note": "The words as the app code held them on 2026-12-08, moved by B26 S6. The app still reads them from code until the screen batch of each variable (source.also of the variable in Reading/Database/datamap/variables.json names each code place). Until then they are read-only in the md twin.",
+  "sources": [
+    "Reading/Database/datamap/variables.json",
+    "ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/BACKLOG.md (Q31, Q33, Q34)",
+    "ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/work/21/PLAN.md (S6)"
+  ],
+  "status_note": "LIVE · moved from code (B26 S6), still shown from code until its screen batch",
+  "candidates": {
+    "entries": {
+      "What is BaZi?": {
+        "title": "What is BaZi?",
+        "hanzi": "四 柱",
+        "def": "BaZi (八字, “eight characters”) reads the four pillars of your birth — year, month, day, and hour — each a pairing of a Heavenly Stem and an Earthly Branch.",
+        "body": [
+          "Two characters per pillar, four pillars: eight characters in total. Together they map the elemental weather present at the moment you were born.",
+          "The system is not prediction — it is a portrait of tendencies. It describes the forces you move with and against, so you can work with your nature rather than around it."
+        ]
+      },
+      "Day Master": {
+        "title": "Day Master",
+        "hanzi": "日 主",
+        "def": "Your Day Master is the Heavenly Stem of your day pillar — the single character that stands for you, and the lens through which the rest of the chart is read.",
+        "body": [
+          "Every other element in the chart is interpreted by its relationship to the Day Master: what supports it, what drains it, what it controls, what controls it.",
+          "A Day Master can be strong or weak depending on how much the surrounding chart feeds or spends it. Neither is “better” — each asks for a different way of moving through the world."
+        ]
+      },
+      "The Five Elements": {
+        "title": "The Five Elements",
+        "hanzi": "五 行",
+        "def": "Wood, Fire, Earth, Metal, and Water — the five forces that generate and control one another in an endless cycle.",
+        "body": [
+          "Generating: Wood feeds Fire, Fire makes Earth, Earth bears Metal, Metal carries Water, Water grows Wood. Controlling: Wood parts Earth, Earth dams Water, Water quenches Fire, Fire melts Metal, Metal cuts Wood.",
+          "A balanced chart holds all five; most lean toward one or two. The shape of that lean is much of what makes you you."
+        ]
+      },
+      "The Council": {
+        "title": "The Council",
+        "hanzi": "十 神",
+        "def": "Your council (十神) is the ten relational roles every other stem can play toward your Day Master — companion, output, wealth, authority, resource, each in a yin and yang register.",
+        "body": [
+          "They translate raw elements into life meaning: the same Metal that is “Metal” in the abstract becomes Wealth, Authority, or Resource depending on what your Day Master is.",
+          "Your dominant council figures describe how your energy actually deploys — whether you lead with output, accumulate wealth, answer to authority, or draw on resource."
+        ]
+      },
+      "Life Chapters": {
+        "title": "Life Chapters",
+        "hanzi": "大 运",
+        "def": "Your Life Chapters (大运) are ten-year periods, each a stem-and-branch that overlays your chart and shifts which energies are emphasised.",
+        "body": [
+          "The birth chart is fixed; the chapters move. A chapter can amplify a strength, supply a missing element, or press on a weakness.",
+          "Reading your chapters is how the chart becomes a timeline rather than a static portrait."
+        ]
+      },
+      "Clashes & Combinations": {
+        "title": "Clashes & Combinations",
+        "hanzi": "冲 合",
+        "def": "Earthly Branches relate to one another — combining (合), clashing (冲), penalising (刑), or harming (害) — creating internal weather within the chart.",
+        "body": [
+          "Combinations bind energies together; clashes set them in motion; penalties build friction through repetition; harms erode quietly.",
+          "These patterns explain why two people with similar elements can feel so different inside — the relationships between the pieces matter as much as the pieces."
+        ]
+      },
+      "Void & Empty Branch": {
+        "title": "Void & Empty Branch",
+        "hanzi": "空 亡",
+        "def": "The Void (空亡) marks branches that fall “empty” relative to your day pillar — positions where energy is present but ungrounded.",
+        "body": [
+          "A void branch doesn’t disappear; it reads as latent, half-real, often felt as a domain that never quite lands the way the chart suggests it should.",
+          "Classical readers use it to explain the gap between what a chart promises and what a life delivers in one specific area."
+        ]
+      },
+      "Yin / Yang Polarity": {
+        "title": "Yin / Yang Polarity",
+        "hanzi": "阴 阳",
+        "def": "Every stem and branch carries a polarity — Yang (active, outward) or Yin (receptive, inward). Your Day Master’s polarity colours how its element expresses.",
+        "body": [
+          "Yang Metal (庚) is the blade; Yin Metal (辛) is the jewel — same element, opposite temperament. The polarity is the difference between force and finesse.",
+          "Polarity also governs how the council splits into direct and indirect forms, doubling five relationships into ten."
+        ]
+      }
+    },
+    "ref": {
+      "What is BaZi?": "Your four pillars: {year_stem}{year_branch} · {month_stem}{month_branch} · {day_stem}{day_branch} · {hour_stem}{hour_branch}.",
+      "Day Master": {
+        "band": "Yours is {stem} — {polarity} {element}, {band}.",
+        "no_band": "Yours is {stem} — {polarity} {element}."
+      },
+      "The Five Elements": {
+        "dominant": "Your distribution: {counts} — {dominant} dominant.",
+        "no_dominant": "Your distribution: {counts}."
+      },
+      "The Council": "Active in your chart: {names}.",
+      "Life Chapters": "Your current chapter: {element} — age {start}–{end}.",
+      "Clashes & Combinations": {
+        "many": "Your chart has {number} active patterns between its branches.",
+        "one": "Your chart has {number} active pattern between its branches."
+      },
+      "Yin / Yang Polarity": "Your Day Master is {polarity} {element}."
+    },
+    "almanac_note": {
+      "The Five Elements": "The five elements",
+      "Life Chapters": "Decades and years",
+      "Clashes & Combinations": "Clashes and combinations",
+      "Void & Empty Branch": "Void days"
+    }
+  },
+  "$provenance": [
+    {
+      "field": "entries",
+      "variable": "code.CodexScreen.ENTRIES",
+      "adopted_from": "app code, the words as the app holds them on 2026-12-08: components/dashboard/CodexScreen.jsx:29",
+      "date": "2026-12-08",
+      "ruling": "owner Q31, Q33 and Q34 (7 December 2026): every reading word has its station JSON as the one source, and a class with no station folder keeps its station JSON beside its card in its 00_ folder. B26 batch S6 (work/21/PLAN.md). Read from the code by work/25/S6/scripts/write-station.mjs (spec.mjs), never retyped.",
+      "batch": "B26 S6",
+      "note": "title, hanzi (the sign), def (the definition) and body (two paragraphs) of each entry, as ENTRIES holds them. The entry key (fourpillars and the rest) and the tier stay in code."
+    },
+    {
+      "field": "ref",
+      "variable": "code.CodexScreen.ref",
+      "adopted_from": "app code, the words as the app holds them on 2026-12-08: components/dashboard/CodexScreen.jsx:39 · components/dashboard/CodexScreen.jsx:52 · components/dashboard/CodexScreen.jsx:66 · components/dashboard/CodexScreen.jsx:79 · components/dashboard/CodexScreen.jsx:91 · components/dashboard/CodexScreen.jsx:103 · components/dashboard/CodexScreen.jsx:124",
+      "date": "2026-12-08",
+      "ruling": "owner Q31, Q33 and Q34 (7 December 2026): every reading word has its station JSON as the one source, and a class with no station folder keeps its station JSON beside its card in its 00_ folder. B26 batch S6 (work/21/PLAN.md). Read from the code by work/25/S6/scripts/write-station.mjs (spec.mjs), never retyped.",
+      "batch": "B26 S6",
+      "fills": {
+        "year_stem": "the stem of the year pillar",
+        "year_branch": "its branch",
+        "month_stem": "the stem of the month pillar",
+        "month_branch": "its branch",
+        "day_stem": "the stem of the day pillar",
+        "day_branch": "its branch",
+        "hour_stem": "the stem of the hour pillar",
+        "hour_branch": "its branch",
+        "stem": "the Day Master stem",
+        "polarity": "Yin or Yang, as the code spells it",
+        "element": "the element (of the Day Master, or of the current chapter)",
+        "band": "the strength band, underscores as spaces",
+        "counts": "each element and its count, joined by \" · \" in the order Metal, Wood, Water, Fire, Earth",
+        "dominant": "the dominant element",
+        "names": "the persona names on the year, month and hour stems, joined by \", \"",
+        "start": "the first age of the current chapter",
+        "end": "its last age",
+        "number": "the count of patterns between branches"
+      },
+      "note": "A member with a choice holds one form for each: Day Master band and no_band (a chart with no band), The Five Elements dominant and no_dominant, Clashes & Combinations many and one (one pattern). Void & Empty Branch has no line (ref returns null). The code also returns no line when the chart lacks the part it reads."
+    },
+    {
+      "field": "almanac_note",
+      "variable": "code.AlmanacViews.CODEX_NOTE",
+      "adopted_from": "app code, the words as the app holds them on 2026-12-08: components/dashboard/almanac/AlmanacViews.jsx:331",
+      "date": "2026-12-08",
+      "ruling": "owner Q31, Q33 and Q34 (7 December 2026): every reading word has its station JSON as the one source, and a class with no station folder keeps its station JSON beside its card in its 00_ folder. B26 batch S6 (work/21/PLAN.md). Read from the code by work/25/S6/scripts/write-station.mjs (spec.mjs), never retyped.",
+      "batch": "B26 S6",
+      "note": "Keyed by the Codex entry (CODEX_NOTE keys it by the entry key: clashescombos, voidbranch, fiveelements, luckcycles)."
+    }
+  ]
+}

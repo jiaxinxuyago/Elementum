@@ -27,7 +27,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 | Variable | Name | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Lives today | Pages that draw it |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| [`code.CompatB1.WHERE`](../../../../by_variable/md/code.CompatB1.WHERE.md) | The word of a thread stand (You, clearly to Them, clearly) | text.vocab | THREAD_STAND × 5 | 1 | 1 | 5 | 5 | 0 | live | code: `src/components/dashboard/tabs/CompatB1.jsx`, WHERE | compat.meas.measure |
+| [`code.CompatB1.WHERE`](../../../../by_variable/md/code.CompatB1.WHERE.md) | The word of a thread stand (You, clearly to Them, clearly) | text.vocab | THREAD_STAND × 5 | 1 | 1 | 5 | 5 | 0 | live | station: `00_NAMED/THREAD_STAND/thread_stands.json`, key `where`. Also in: components/dashboard/tabs/CompatB1.jsx:71 WHERE (The app reads this code copy until its B26 batch switches the screen.). components/dashboard/tabs/CompatB1.jsx:72 stand (WHERE[b.level], and Even for a level it does not hold) | compat.meas.measure |
 
 ## New since the Beta 1 design (1)
 

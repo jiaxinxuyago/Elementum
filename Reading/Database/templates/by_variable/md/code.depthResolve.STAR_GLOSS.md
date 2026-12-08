@@ -19,10 +19,10 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Written | 19 |
 | Missing | 0 |
 | Status | dormant. Waits behind tpl_stars · STAR · line, reading and arriving: all are written, so no draft line shows |
-| Lives today | code: `src/components/reading/depthResolve.js`, STAR_GLOSS (line 44) |
+| Lives today | station: `00_NAMED/STAR/stars.json`, key `gloss`. Also in: components/reading/depthResolve.js:44 STAR_GLOSS (the draft lines of a star unit. The app reads this code copy until its B26 batch switches the screen.) |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NOT_IN_STATION`: The text lives in code and has no station file (ruling 12). |
-| Notes | Nineteen glosses, read only as the draft that stands in for a star unit that is not written (depthResolve.js:126, 131, 153, 173). Dormant: it cannot show today and nobody needs to write for it. It waits behind tpl_stars · STAR · line, reading and arriving: all are written, so no draft line shows. |
+| Flags | none |
+| Notes | Nineteen glosses, read only as the draft that stands in for a star unit that is not written (depthResolve.js:126, 131, 153, 173). Dormant: it cannot show today and nobody needs to write for it. It waits behind tpl_stars · STAR · line, reading and arriving: all are written, so no draft line shows. B26 S6 (8 December 2026): the words moved into the station file beside the card of STAR (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/reading/depthResolve.js, STAR_GLOSS (line 44). |
 
 ## Fields that draw it
 

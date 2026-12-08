@@ -1,0 +1,134 @@
+{
+  "$archetype": "stars",
+  "axis": "STAR",
+  "key": "stars",
+  "canonical_name": null,
+  "construct": "The nineteen stars: the name of each in English and Chinese, and the short gloss the draft lines use. The station file of the class, beside its card (owner Q34, 7 December 2026). The engine keeps the ids and the rules (Q35).",
+  "candidate_note": "The words as the app code held them on 2026-12-08, moved by B26 S6. The app still reads them from code until the screen batch of each variable (source.also of the variable in Reading/Database/datamap/variables.json names each code place). Until then they are read-only in the md twin.",
+  "sources": [
+    "Reading/Database/datamap/variables.json",
+    "ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/BACKLOG.md (Q31, Q33, Q34)",
+    "ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/work/21/PLAN.md (S6)"
+  ],
+  "status_note": "LIVE · moved from code (B26 S6), still shown from code until its screen batch",
+  "candidates": {
+    "gloss": {
+      "tianyi": "Help from people with standing.",
+      "wenchang": "Words and study come easily.",
+      "tiande": "Trouble passes you more lightly than most.",
+      "yuede": "Effort turns trouble into gain.",
+      "lu": "A livelihood you make yourself.",
+      "jinyu": "Comfort and a gentle manner.",
+      "jiangxing": "People follow your lead.",
+      "hongluan": "Attraction and romance run high.",
+      "tianxi": "Celebrations gather around you.",
+      "huagai": "A solitary mind drawn to art and depth.",
+      "yima": "Movement, travel and change of place.",
+      "taohua": "Charm that draws people in.",
+      "yangren": "A hard, protective will.",
+      "jiesha": "A quick nerve for seizing a chance.",
+      "wangshen": "A mind that thinks further than it shows.",
+      "guchen": "A need for time alone inside closeness.",
+      "guasu": "Long stretches of your own company.",
+      "kuigang": "A fierce, decisive mind.",
+      "kongwang": "Effort here lands late or light."
+    },
+    "name": {
+      "tianyi": {
+        "en": "the Noble Helper",
+        "zh": "天乙贵人"
+      },
+      "wenchang": {
+        "en": "the Bright Scholar",
+        "zh": "文昌"
+      },
+      "tiande": {
+        "en": "the Heavenly Guardian",
+        "zh": "天德贵人"
+      },
+      "yuede": {
+        "en": "the Moon Mender",
+        "zh": "月德贵人"
+      },
+      "lu": {
+        "en": "the Rice Planter",
+        "zh": "禄神"
+      },
+      "jinyu": {
+        "en": "the Golden Courtier",
+        "zh": "金舆"
+      },
+      "jiangxing": {
+        "en": "the Banner Captain",
+        "zh": "将星"
+      },
+      "hongluan": {
+        "en": "the Red Matchmaker",
+        "zh": "红鸾"
+      },
+      "tianxi": {
+        "en": "the Joyful Herald",
+        "zh": "天喜"
+      },
+      "huagai": {
+        "en": "the Temple Poet",
+        "zh": "华盖"
+      },
+      "yima": {
+        "en": "the Post Rider",
+        "zh": "驿马"
+      },
+      "taohua": {
+        "en": "the Blossom Charmer",
+        "zh": "桃花"
+      },
+      "yangren": {
+        "en": "the Ram Warrior",
+        "zh": "羊刃"
+      },
+      "jiesha": {
+        "en": "the Swift Hunter",
+        "zh": "劫煞"
+      },
+      "wangshen": {
+        "en": "the Masked Actor",
+        "zh": "亡神"
+      },
+      "guchen": {
+        "en": "the Lone Watcher",
+        "zh": "孤辰"
+      },
+      "guasu": {
+        "en": "the Quiet Hermit",
+        "zh": "寡宿"
+      },
+      "kuigang": {
+        "en": "the Thunder Champion",
+        "zh": "魁罡"
+      },
+      "kongwang": {
+        "en": "the Empty Seat",
+        "zh": "空亡"
+      }
+    }
+  },
+  "$provenance": [
+    {
+      "field": "gloss",
+      "variable": "code.depthResolve.STAR_GLOSS",
+      "adopted_from": "app code, the words as the app holds them on 2026-12-08: components/reading/depthResolve.js:44",
+      "date": "2026-12-08",
+      "ruling": "owner Q31, Q33 and Q34 (7 December 2026): every reading word has its station JSON as the one source, and a class with no station folder keeps its station JSON beside its card in its 00_ folder. B26 batch S6 (work/21/PLAN.md). Read from the code by work/25/S6/scripts/write-station.mjs (spec.mjs), never retyped.",
+      "batch": "B26 S6"
+    },
+    {
+      "field": "name",
+      "variable": "code.stars.STARS",
+      "adopted_from": "app code, the words as the app holds them on 2026-12-08: engine/depth/stars.js:27 · engine/depth/stars.js:66 · components/reading/depthResolve.js:53",
+      "date": "2026-12-08",
+      "ruling": "owner Q31, Q33 and Q34 (7 December 2026): every reading word has its station JSON as the one source, and a class with no station folder keeps its station JSON beside its card in its 00_ folder. B26 batch S6 (work/21/PLAN.md). Read from the code by work/25/S6/scripts/write-station.mjs (spec.mjs), never retyped.",
+      "batch": "B26 S6",
+      "note": "en and zh of each star: STARS (17), DAY_PILLAR_STARS (kuigang) and STAR_NAME in depthResolve.js (kongwang, the Void). The engine keeps its ids, kind, base and tables (Q35)."
+    }
+  ]
+}

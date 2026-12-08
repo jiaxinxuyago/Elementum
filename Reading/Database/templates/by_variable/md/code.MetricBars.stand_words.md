@@ -13,16 +13,16 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Type | text.template |
 | Axis and count | LEVEL × 5 |
 | Axis | `LEVEL`: The five levels of a measure (computed) |
-| Forms | 1 |
+| Forms | 2 (`PART`) |
 | Alternates | 1 |
-| Units | 5 |
-| Written | 5 |
+| Units | 10 |
+| Written | 10 |
 | Missing | 0 |
 | Status | live |
-| Lives today | code: `src/components/journey/MetricBars.jsx`, the stand line. Also in: components/dashboard/almanac/AlmanacDayB1.jsx:194 (stand). components/dashboard/tabs/CompatB1.jsx:72 (stand, with WHERE for a thread) |
+| Lives today | station: `00_NAMED/LEVEL/levels.json`, key `stand`. Also in: components/journey/MetricBars.jsx:67 (trait and style. The app reads this code copy until its B26 batch switches the screen.). components/dashboard/almanac/AlmanacDayB1.jsx:194 stand (trait and style). components/dashboard/tabs/CompatB1.jsx:72 stand (trait. A thread is said with WHERE) |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `SPECIAL_FAMILY`: LEVEL: A computed outcome: the level a measure takes for this chart, this day or this pair.<br>`NOT_IN_STATION`: A reader sees this text and it lives in code, with no station file. |
-| Notes | A sentence built from the level or the end a thread leans to. The same sentence pattern is typed in three files. |
+| Flags | `SPECIAL_FAMILY`: LEVEL: A computed outcome: the level a measure takes for this chart, this day or this pair. |
+| Notes | A sentence built from the level or the end a thread leans to. The same sentence pattern is typed in three files. B26 S6 (8 December 2026): the words moved into the station file beside the card of LEVEL (owner Q34), read from the code by script, never retyped. Forms 2 (PART), units 10. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/journey/MetricBars.jsx, the stand line. |
 
 ## Fields that draw it
 
