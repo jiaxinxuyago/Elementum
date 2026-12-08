@@ -34,3 +34,19 @@ Rebased onto `59773b90`. Commits now `13461e7c`, `0940d9d3`, `36afe2e0`. Not pus
 Evidence: `proofs.log`, 71 of 71 (P7: one row filled, the map's to-write total, the templates' empty slots and the station's marked rows each 596/596/537 to 595/595/536, recount agrees, every check green. P8: all 209 rows at once, each total down by 209. P9: two hand-edited views held by the twin tool and the map tool, named with their twins, restored). Gates: the four map steps write 0, content check and md check pass, eslint 0 errors and 91 warnings, `npm run check` exit 0, `npm run build` exit 0, live dist byte for byte main's.
 
 Still weak: 328 marked rows have no place in the station and stay read-only until a ruling names their keys. A word cannot be emptied through the md.
+
+## Part 4: the check's rulings (work/22check/CHECK.md), commit `9a5e3c3e`
+
+On `cd2c9919`. Commits now `8a9b2e38`, `8da59c5c`, `17638959`, `9a5e3c3e`. Not pushed.
+
+- M1. The sync owns its base: each word it writes or settles (`--keep` too) has its hash put into `by_axis/md/_sync_base.json` at once, whatever the twin tool holds. The reproduced case passes: jia `gifts[0].phrase` typed back after a held run is listed by `--dry` and kept after `--keep md` settles the other clash.
+- M2, M3. `templates/_written_files.json` keeps the hash of every file the twin tool and the map's views write under templates/ (twins, cards, `00_AXES.md`, `00_ORE_FILES.md`, `00_INDEX.md`, by_variable json and md, `corpus_review.html`). A file that differs at all stops the twin tool and the map tool, named with its lines and the twin to edit. The twin tool no longer deletes its folders: it removes only its own files as last written. An owner's draft is never touched and is named as a note. `--restore` keeps a copy of every held file first. The seal line is gone.
+- S1. `--keep md` puts back a key the JSON removed. `--keep json` keeps the md word in `__ore` with a `$provenance` row (also N1).
+- S2. The sync names each word with a copy in code and its files (from the B25 audit). The md check now runs first in `npm run check` and lists every md and JSON difference, every generated file changed by hand, and every copy in code that does not hold a word written from an md twin. `--no-code` leaves the copies out.
+- S3. The README says what the tools do now, including the cases above.
+- S4. Only words the map's text variables read are editable: 7,819 (the 7,610 units of the content file and 209 rows to write). door, face, echo_of and trigger_gods show read-only.
+- N2. A table that an editor re-spaces (`| --- |`) reads the same.
+
+Evidence: `mustfix-36afe2e0.log` (15 of 16 reproductions fail on 36afe2e0, the one that passes only checks that the md check is green) and `mustfix-mend.log` (16 of 16 pass). `proofs.log`: 71 of 71. Gates: the four map steps write 0, the content check and the md check pass, eslint 0 errors and 91 warnings, `npm run check` exit 0, `npm run build` exit 0, the live dist is byte for byte main's.
+
+Still open: N4 (a line break shows as a space in a by_variable view) and N5 (the em dash in the twin title comes from main's generator). The list of copies in code comes from the B25 audit file in work/18, so a copy the audit does not name is not checked.

@@ -7,10 +7,10 @@ J=Reading/Database/templates/by_axis/json
 V=Reading/Database/templates/by_variable/md
 pass=0; fail=0
 ok() { if eval "$2"; then echo "PASS  $1"; pass=$((pass+1)); else echo "FAIL  $1"; fail=$((fail+1)); fi; }
-jget() { node -e "const j=JSON.parse(require('fs').readFileSync(process.argv[1],'utf8'));let v=j;for(const k of JSON.parse(process.argv[2]))v=v==null?v:v[k];process.stdout.write(typeof v==='string'?v:JSON.stringify(v))" "$1" "$2"; }
+jget() { node -e "const j=JSON.parse(require('fs').readFileSync(process.argv[1],'utf8'));let v=j;for(const k of JSON.parse(process.argv[2]))v=v==null?v:v[k];process.stdout.write(v===undefined?'':typeof v==='string'?v:JSON.stringify(v))" "$1" "$2"; }
 fresh() { "$S/mk.sh" "$1" >/dev/null; cd "$S/$1" || exit 1; }
 sync() { (cd Elementum_App && node tools/sync-md-to-station.mjs "$@"); }
-fourclean() { (cd Elementum_App && node tools/build-data-var-map.mjs | grep -q 'wrote 0,' && node tools/build-template-twins.mjs >/dev/null && node tools/build-data-var-map.mjs | grep -q 'wrote 0,' && node tools/build-data-var-map.mjs --check >/dev/null && node tools/build-reading-content.mjs --check >/dev/null && node tools/sync-md-to-station.mjs --check >/dev/null) && [ -z "$(git status --porcelain)" ]; }
+fourclean() { (cd Elementum_App && node tools/build-data-var-map.mjs | grep -q 'wrote 0,' && node tools/build-template-twins.mjs >/dev/null && node tools/build-data-var-map.mjs | grep -q 'wrote 0,' && node tools/build-data-var-map.mjs --check >/dev/null && node tools/build-reading-content.mjs --check >/dev/null && node tools/sync-md-to-station.mjs --check --no-code >/dev/null) && [ -z "$(git status --porcelain)" ]; }
 commit() { git add -A && git -c user.email=x@x -c user.name=x commit -qm "$1"; }
 
 echo "== P0 a full round trip with no edits changes no byte"
@@ -68,7 +68,7 @@ commit keepmd
 ok "after --keep md every check passes and the map steps write nothing" fourclean
 python3 $SC/setcell.py $M/STEM/bing.md manifesto 'MD bing word' >/dev/null
 sed -i 's|"manifesto": "Warm, open, bright · You are the Fire that gives light before anyone asks."|"manifesto": "JSON bing word"|' $J/STEM/bing.json
-sync --keep json STEM/bing.md manifesto > "$S/q2-keepjson.log" 2>&1; ok "--keep json settles it: exit 0, the md shows the JSON word, the md word printed" '[ $? -eq 0 ] && grep -q "| \`manifesto\` | JSON bing word |" $M/STEM/bing.md && grep -q "The md word was \"MD bing word\"" "$S/q2-keepjson.log"'
+sync --keep json STEM/bing.md manifesto > "$S/q2-keepjson.log" 2>&1; ok "--keep json settles it: exit 0, the md shows the JSON word, the md word kept in __ore with a provenance row" '[ $? -eq 0 ] && grep -q "| \`manifesto\` | JSON bing word |" $M/STEM/bing.md && [ "$(jget $J/STEM/bing.json "[\"candidates\",\"__ore\",\"retired_$(date -u +%F)_md_edit\",\"md: manifesto\"]")" == "MD bing word" ] && grep -q "md_word_to" $J/STEM/bing.json'
 
 echo "== P3 a twin run with an unsynced md edit stops"
 fresh q3
@@ -125,7 +125,7 @@ PY
 sync > "$S/q6.log" 2>&1; ok "sync exits 0" "[ $? -eq 0 ]"
 ok "the md edit is in the JSON and the JSON edit is in the md" '[ "$(jget $J/STEM/xin.json "[\"candidates\",\"manifesto\"]")" == "Precise, polished, exacting · the owner edit in the md." ] && grep -q "| \`inscription\` | An agent edit in the JSON. |" $M/STEM/xin.md'
 ok "only the md edit went to __ore (the JSON edit is not an md edit)" '[ "$(jget $J/STEM/xin.json "[\"candidates\",\"__ore\",\"retired_$(date -u +%F)_md_edit\"]")" == "{\"manifesto\":\"Precise, polished, exacting · You are the Metal that refines until nothing extra remains.\"}" ]'
-ok "every check passes" '(cd Elementum_App && node tools/sync-md-to-station.mjs --check >/dev/null && node tools/build-reading-content.mjs --check >/dev/null)'
+ok "every check passes" '(cd Elementum_App && node tools/sync-md-to-station.mjs --check --no-code >/dev/null && node tools/build-reading-content.mjs --check >/dev/null)'
 
 echo "== P7 a row marked to write, filled in the md, reaches the station, the map, the template and the content file"
 fresh q7
@@ -187,8 +187,8 @@ PY
 sha256sum $V/manifesto.md $V/tpl_almanac.ENERGY.day.md > "$S/q9.sha"
 (cd Elementum_App && node tools/build-template-twins.mjs) > "$S/q9-twin.log" 2>&1; ok "the twin tool exits 1 and writes nothing" '[ $? -eq 1 ] && sha256sum -c --quiet "$S/q9.sha" && [ "$(git status --porcelain | wc -l)" -eq 2 ]'
 ok "it names each page, the line, and the twins where its words are edited" 'grep -q "by_variable/md/manifesto.md" "$S/q9-twin.log" && grep -q "OWNER EDIT IN A VIEW" "$S/q9-twin.log" && grep -q "Its words are edited in by_axis/md/STEM/jia.md" "$S/q9-twin.log" && grep -q "by_variable/md/tpl_almanac.ENERGY.day.md" "$S/q9-twin.log" && grep -q "by_axis/md/TEMPLATED/tpl_almanac.md" "$S/q9-twin.log"'
-(cd Elementum_App && node tools/build-data-var-map.mjs) > "$S/q9-map.log" 2>&1; ok "the map tool (step 1) leaves both pages as they are and ends with exit 1" '[ $? -eq 1 ] && sha256sum -c --quiet "$S/q9.sha" && grep -q "read-only pages of by_variable/md were changed by hand" "$S/q9-map.log"'
-ok "the md check fails on them" '! (cd Elementum_App && node tools/sync-md-to-station.mjs --check >/dev/null)'
+(cd Elementum_App && node tools/build-data-var-map.mjs) > "$S/q9-map.log" 2>&1; ok "the map tool (step 1) leaves both pages as they are and ends with exit 1" '[ $? -eq 1 ] && sha256sum -c --quiet "$S/q9.sha" && grep -q "generated files were changed by hand" "$S/q9-map.log"'
+ok "the md check fails on them" '! (cd Elementum_App && node tools/sync-md-to-station.mjs --check --no-code >/dev/null)'
 python3 $SC/setcell.py $M/STEM/jia.md manifesto 'Upright, eager, forward · You are the Wood that rises before the path is clear, now.' >/dev/null
 sync > "$S/q9-sync.log" 2>&1; ok "the sync writes the twin edit, and its twin run stops on the view" '[ $? -eq 1 ] && grep -q "clear, now." $J/STEM/jia.json && grep -q "by_variable/md/manifesto.md" "$S/q9-sync.log"'
 (cd Elementum_App && node tools/build-template-twins.mjs --restore) > "$S/q9-restore.log" 2>&1; ok "--restore exits 0 and keeps a copy of each page" '[ $? -eq 0 ] && grep -rq "OWNER EDIT IN A VIEW" Reading/Database/_archive/md_restored && grep -rq "OWNER NOTE IN A RECORD" Reading/Database/_archive/md_restored'

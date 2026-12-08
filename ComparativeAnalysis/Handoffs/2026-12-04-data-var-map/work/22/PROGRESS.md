@@ -15,3 +15,4 @@
 - Main moved to 6ca6e307 (notes only). Rebased, gates rerun: same results. Frozen as two local commits 985a01c5 and 6a57ea3d. Not pushed.
 - Coordinator's two points (part 3): rows marked to write editable where a place is known (209 of 537), filled rows counted in the map (new fields per_next_sign_written, member_due_next_written; dueLeftOf, notDueOf), by_variable pages sealed and held. A first notDueOf (written divided by a member's units) moved the next member into due once a member was whole: found by P8 (map down 184, templates 209), replaced by member_due_next_written.
 - Rebased onto 59773b90 (notes only). Gates rerun, all pass. Commit 36afe2e0.
+- Part 4 (check FAIL, rulings M1 to M3 and S1 to S4): written.mjs (the record of generated files), codeCopies.mjs, the twin tool rebuilt as plan, guard, write. 16 reproductions in scripts/mustfix.sh: 15 fail on 36afe2e0, 16 pass on the mend. proofs 71 of 71. Commit 9a5e3c3e on cd2c9919.
