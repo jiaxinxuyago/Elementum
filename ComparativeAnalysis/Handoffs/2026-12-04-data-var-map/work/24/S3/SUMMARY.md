@@ -49,3 +49,7 @@ The year voice gate refused the line (`build-year-content.mjs --gate`, `scripts/
 - The four map steps: map exit 0, twins exit 0, map again wrote 0, `--check` exit 0. `qa-data-var-map`: no warning of the recount. `build-reading-content.mjs --check` current.
 - `npm run check` exit 0, eslint 0 errors (91 warnings, the baseline) (`scripts/check.out.txt`).
 - `npm run build` exit 0. Live dist against main's (origin/main 148eb38e, notes only past fbedeb41): `diff -rq` empty (`scripts/dist-diff.txt`). No DevBar, data-devbar or dataVarMap.
+
+## Frozen
+
+Local commit 0219a979 in `scratchpad/wtS3`, rebased on origin/main 00eac32a (main moved by notes only since fbedeb41). Not pushed. After L0 lands: rebase, keep main's side of every generated file, rerun the twin tool, the four map steps, `build-reading-content.mjs` and `--check`, `scripts/proof.mjs`, and the dist compare.
