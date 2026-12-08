@@ -28,3 +28,4 @@ Builder of B26 batch L0. Worktree scratchpad/wt23 from origin/main a4866519. Por
 - 05:34 UTC: dev baseline done (27,153 screens). Dev control running: scratchpad/L0/run_l0.sh dev 5287, out scratchpad/L0/l0_dev.
 - 05:44 UTC: baseline stored (screens.json.gz, shots out of git). Controls: live 6/12, dev 0/12. Resume: scratchpad/L0/run_l0.sh live 5286 and run_l0.sh dev 5287.
 - 06:14 UTC: controls live 10/12, dev 3/12
+- 06:23 UTC: the first pass of the baseline held 71 live and 107 dev screens caught while a lazy screen was still loading ("A MOMENT…"), which cut those routes' walks short (41 live and 55 dev cases and tiers). The control run met the same fault. Fix: a still screen also needs no request to the app's server in flight (tool sha1 ba8fbf56, commit ba04d259). The baseline is being taken again in full with it (first pass kept in baseline/old/ for the record). Resume after a restart: scratchpad/L0/run_baseline.sh.

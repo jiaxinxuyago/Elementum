@@ -1,8 +1,6 @@
-  ✗ code.dayMetrics.facts mood: no frame gives "A Noble star arrives"
-  ✗ code.dayMetrics.facts mood: no frame gives "A Noble star arrives"
-  ✗ code.dayMetrics.facts mood: no frame gives "A Noble star arrives"
-  ✗ code.dayMetrics.facts mood: no frame gives "A Noble star arrives"
-  ✗ code.dayMetrics.facts mood: no frame gives "A Noble star arrives"
-  ✗ code.dayMetrics.facts mood: no frame gives "A Noble star arrives"
-  ✗ code.dayMetrics.facts mood: no frame gives "A Noble star arrives"
-  ✗ code.dayMetrics.facts mood: no frame gives "A Noble star arrives"
+Planted break: two units of the content file changed by hand (mood noble, stand 3 style), proof.mjs run, then the file put back.
+    367   ✗ code.dayMetrics.facts mood: no frame gives "A Noble star arrives"
+      2   ✗ stand style 3 at MetricBars.jsx:67: Between the two
+      2   ✗ stand style 3 at AlmanacDayB1.jsx:194: Between the two
+      1 FAIL: 372 problems
+      1   ✗ code.dayMetrics.facts: the frame mood > noble was never met
