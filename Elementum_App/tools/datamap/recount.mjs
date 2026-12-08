@@ -143,6 +143,11 @@ export function readStation(root = REPO_ROOT) {
       try { doc = JSON.parse(fs.readFileSync(path.join(dir, child), 'utf8')) } catch (err) { throw new StationError(`${STATION_DIR}/${child}`, String((err && err.message) || err)) }
       const c = (cards[child.slice(0, -5)] = { templates: {} })
       for (const [k, v] of Object.entries(doc.candidates || {})) if (k !== '__ore') c.templates[k] = v
+      // its retired sets, by the folder of the card (the sync keeps a replaced word in candidates.__ore)
+      for (const set of [doc.__ore, (doc.candidates || {}).__ore]) {
+        if (!set || typeof set !== 'object') continue
+        for (const k of Object.keys(set)) ((ore[rel] ||= {})[k] ||= []).push(e.name.slice(0, -5))
+      }
     }
   }
   for (const d of fs.readdirSync(dir, { withFileTypes: true }).filter((x) => x.isDirectory() && x.name.startsWith('00_')).map((x) => x.name).sort()) walk(d)
@@ -174,10 +179,12 @@ export function parsePlace(p, k) {
   const pathText = String(p || '')
   const keyText = String(Array.isArray(k) ? k.join(', ') : k || '')
   // a station file beside a card in a 00_ folder (owner Q34): one file, each key of its candidates one place
-  const cm = /^(00_[A-Z_]+(?:\/[0-9A-Z_]+)+)\/([\w.-]+)\.json$/.exec(pathText)
+  const cm = /^(00_[A-Z_]+(?:\/[0-9A-Z_]+)+)\/(\*|\{[^}]+\}|[\w.-]+)\.json$/.exec(pathText)
   if (cm) {
+    const om = /^__ore\.(.+)$/.exec(keyText)
+    if (om) return { shape: 'ore', folder: cm[1], set: om[1] }
     const tm = /^candidates\.([\w$]+)/.exec(keyText)
-    return tm ? { shape: 'card', file: `${cm[1]}/${cm[2]}`, key: tm[1] } : null
+    return tm && !/^[*{]/.test(cm[2]) ? { shape: 'card', file: `${cm[1]}/${cm[2]}`, key: tm[1] } : null
   }
   const pm = /^([A-Z_]+)\/(\*|\{[^}]+\}|[\w.-]+)\.json$/.exec(pathText)
   if (!pm) return null
