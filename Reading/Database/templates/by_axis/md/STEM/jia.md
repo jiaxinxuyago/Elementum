@@ -126,6 +126,8 @@
 | `ladder.behaviour` | You are already planning the next thing before this one ends. |
 | `ladder.contrast` | People see someone sure of where they're going. Inside, you aren't certain the light is there, and you go anyway. |
 | `ladder.self_nature` | Wood is your own element: the trunk itself. |
+| `element_intro.punch` | The Oak is the first upward break of Yang Wood through frozen ground. |
+| `element_intro.expand` | Forceful and unhurried by doubt, it carries the restless certainty of something already growing toward a light it cannot yet name. |
 
 ## Ore (retired words, read-only)
 

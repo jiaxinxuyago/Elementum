@@ -126,6 +126,8 @@
 | `ladder.behaviour` | You go back to fix a detail most people would not see. |
 | `ladder.contrast` | People see someone polished and composed. Inside, you are still finding what isn't quite right. |
 | `ladder.self_nature` | Metal is your own element: the cut stone itself. |
+| `element_intro.punch` | The Jewel is Yin Metal — the refined edge that reveals true worth. |
+| `element_intro.expand` | Exacting and aesthetically certain, it senses quality the way others sense cold, and is never quite satisfied with what merely passes. |
 
 ## Ore (retired words, read-only)
 

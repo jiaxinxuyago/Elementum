@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.k2.K2_FUNCTIONS, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:0ca430377c97017fcaaf8b7ed09ea00d72ab61020e2382cf784ab59b1e859f8b",
-  "seal_parts": "6cdb1bbedc78feed2756fe06baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc637d6bb62d2bea7c0957973fe8248ad1d2c354c76398c9e5d0e3e3a5226d3f4ef2a98218a06f81d374d511c332b6fa9d7a3c203d6991490f6f3f7fe9b3d5ca7c8cb0365667f9d43ee0c7aa2276d7497aa16c8c1f885b670cd11a6021c282abe7e99ceabec48518ba39de8287d5e165b0b7f79a9aebbf71b128993eb0b6f70c7b323307cb59c07f9c37d916fb80203653b9427d5c",
+  "seal": "sha256:07ad3d25fd8804fb0fcf380c5e7cfcab20050391f8f3291a6d86c278d8cff370",
+  "seal_parts": "6cdb1bbedc78feed2756fe06baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc637d6bb62d2bea7c0957973fe8248ad1d2c354c76398c9e5d0e3e3a5226d3f4ef2a98218a06f81d374d511c332b6fa9d7a3c203d6991490f6f3f7fe9b3d5ca7c8cb0365667f9d43ee0c7aa2276d7497a0678f8a012ec5c5a1270c464bf14625ca2a5d950f8d189cdc48518ba39de8287d5e165b0b7f79a9aebbf71b128993eb0b6f70c7bdb1e3a8b9c3e5754fe8f91dc167912e98a865dc5",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -43,12 +43,13 @@
     "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
   },
   "content_lives_today": {
-    "words": "Code: Elementum_App/src/content/k2.js, K2_FUNCTIONS[].label.",
+    "words": "The station file Reading/Database/templates/by_axis/json/FAMILY/*.json, key candidates.function_label.",
     "source": {
-      "kind": "code",
-      "path": "content/k2.js",
-      "key": "K2_FUNCTIONS[].label",
+      "kind": "station",
+      "path": "FAMILY/*.json",
+      "key": "candidates.function_label",
       "also": [
+        "content/k2.js:33 K2_FUNCTIONS (The app reads this code copy until its B26 batch switches the screen.)",
         "engine/almanac/index.js:37 FN_OF_FAMILY (what the Almanac reads)"
       ]
     }
@@ -65,10 +66,10 @@
   },
   "slots_listed": "by member",
   "slots": [
-    {"slot":"body","member":"body","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/k2.js","key":"K2_FUNCTIONS[].label","entry":"body"}},
-    {"slot":"mind","member":"mind","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/k2.js","key":"K2_FUNCTIONS[].label","entry":"mind"}},
-    {"slot":"expression","member":"expression","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/k2.js","key":"K2_FUNCTIONS[].label","entry":"expression"}},
-    {"slot":"action","member":"action","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/k2.js","key":"K2_FUNCTIONS[].label","entry":"action"}},
-    {"slot":"order","member":"order","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/k2.js","key":"K2_FUNCTIONS[].label","entry":"order"}}
+    {"slot":"core · function_label","member":"body","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FAMILY/core.json","key":"candidates.function_label"}},
+    {"slot":"root · function_label","member":"mind","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FAMILY/root.json","key":"candidates.function_label"}},
+    {"slot":"voice · function_label","member":"expression","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FAMILY/voice.json","key":"candidates.function_label"}},
+    {"slot":"drive · function_label","member":"action","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FAMILY/drive.json","key":"candidates.function_label"}},
+    {"slot":"duty · function_label","member":"order","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FAMILY/duty.json","key":"candidates.function_label"}}
   ]
 }

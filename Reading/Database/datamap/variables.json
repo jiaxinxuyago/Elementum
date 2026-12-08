@@ -3073,9 +3073,12 @@
       "status": "dormant",
       "waits_behind": "ELEMENT_PAIR.head and ELEMENT_PAIR.head_yin: all 25 pairs have both",
       "source": {
-        "kind": "code",
-        "path": "components/journey/journeyData.js",
-        "key": "REL_HEAD_FALLBACK (line 948), read at line 972"
+        "kind": "station",
+        "path": "FAMILY/*.json",
+        "key": "candidates.rel_head_fallback",
+        "also": [
+          "components/journey/journeyData.js:949 REL_HEAD_FALLBACK (read at line 973. The app reads this code copy until its B26 batch switches the screen.)"
+        ]
       },
       "pages": [],
       "flags": [
@@ -3084,7 +3087,7 @@
       ],
       "flag_note": {
         "AXIS_CHANGED": "FAMILY: REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces. The code keys them five ways (K2_FUNCTIONS, FAMILY_FN, RELATION_LABELS, FN_OF_FAMILY, the chartDepth FAMILY map) and every page of the new design draws them as the five functions.",
-        "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)."
+        "NOT_IN_STATION": "The station holds the words (FAMILY · rel_head_fallback, B26 batch S1) and the content file carries them. No code reads them yet: the app reads its code copy, listed under source.also, until its B26 batch switches the screen."
       },
       "notes": "Five patterns, one a tie of the energy to the Day Master. Slots: the element name and the archetype name. Dormant: it cannot show today and nobody needs to write for it. It waits behind ELEMENT_PAIR.head and ELEMENT_PAIR.head_yin: all 25 pairs have both.",
       "added_by": "merge"
@@ -9522,16 +9525,19 @@
       "status": "dormant",
       "waits_behind": "the units of tpl_depth and tpl_domains: each use sits in the draft line of a unit that is written (depthResolve.js:232, 280, 298, 299, 387)",
       "source": {
-        "kind": "code",
-        "path": "components/reading/depthResolve.js",
-        "key": "GLOSS"
+        "kind": "station",
+        "path": "GOD/*.json",
+        "key": "candidates.gloss",
+        "also": [
+          "components/reading/depthResolve.js:43 GLOSS (The app reads this code copy until its B26 batch switches the screen.)"
+        ]
       },
       "pages": [],
       "flags": [
         "NOT_IN_STATION"
       ],
       "flag_note": {
-        "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
+        "NOT_IN_STATION": "The station holds the words (GOD · gloss, B26 batch S1) and the content file carries them. No code reads them yet: the app reads its code copy, listed under source.also, until its B26 batch switches the screen."
       },
       "notes": "Ten glosses. Read by the draft lines of the resolvers and by the labels of Domains and the Blueprint. Dormant: it cannot show today and nobody needs to write for it. It waits behind the units of tpl_depth and tpl_domains: each use sits in the draft line of a unit that is written (depthResolve.js:232, 280, 298, 299, 387)."
     },
@@ -10019,9 +10025,12 @@
       "written": 40,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "content/dailyGuidance.js",
-        "key": "RELATIONS"
+        "kind": "station",
+        "path": "FAMILY/*.json",
+        "key": "candidates.day_relation",
+        "also": [
+          "content/dailyGuidance.js:42 RELATIONS (the narrative is a function of the Day Master element and the day element, held in the station with the fill-ins {dm} and {today}. The tone tag stays in code. The app reads this code copy until its B26 batch switches the screen.)"
+        ]
       },
       "pages": [
         "guidance.mentor"
@@ -10032,7 +10041,7 @@
       ],
       "flag_note": {
         "AXIS_CHANGED": "FAMILY: REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces. The code keys them five ways (K2_FUNCTIONS, FAMILY_FN, RELATION_LABELS, FN_OF_FAMILY, the chartDepth FAMILY map) and every page of the new design draws them as the five functions.",
-        "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
+        "NOT_IN_STATION": "The station holds the words (FAMILY · day_relation, B26 batch S1) and the content file carries them. No code reads them yet: the app reads its code copy, listed under source.also, until its B26 batch switches the screen."
       },
       "notes": "Units as counted by work/1b: 35 lines and 5 labels (label, tone, narrative, do this, avoid, for each of five relations of the day stem to the Day Master). Sent to the Mentor by consultantPayload.js:102 and never drawn (ruling 16)."
     },
@@ -10050,9 +10059,12 @@
       "written": 50,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "content/reading/facesContent.js",
-        "key": "PERSONA_READING"
+        "kind": "station",
+        "path": "GOD/*.json",
+        "key": "candidates.persona_reading",
+        "also": [
+          "content/reading/facesContent.js:73 PERSONA_READING (The app reads this code copy until its B26 batch switches the screen.)"
+        ]
       },
       "pages": [
         "guidance.mentor"
@@ -10061,7 +10073,7 @@
         "NOT_IN_STATION"
       ],
       "flag_note": {
-        "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
+        "NOT_IN_STATION": "The station holds the words (GOD · persona_reading, B26 batch S1) and the content file carries them. No code reads them yet: the app reads its code copy, listed under source.also, until its B26 batch switches the screen."
       },
       "notes": "Lede tail, r, pull and x lines for each god, 50 units. Sent to the Mentor by consultantPayload.js:155 and never drawn (ruling 16)."
     },
@@ -10079,9 +10091,12 @@
       "written": 20,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "content/archetypeSource.js",
-        "key": "STEM_CARD_DATA[stem].identity.elementIntro"
+        "kind": "station",
+        "path": "STEM/*.json",
+        "key": "candidates.element_intro",
+        "also": [
+          "content/archetypeSource.js:37 STEM_CARD_DATA (each stem's identity.elementIntro, sent to the Mentor by components/dashboard/consultantPayload.js:148. The station's older copy in __ore.elementIntro stays. The app reads this code copy until its B26 batch switches the screen.)"
+        ]
       },
       "pages": [
         "guidance.mentor"
@@ -10090,7 +10105,7 @@
         "NOT_IN_STATION"
       ],
       "flag_note": {
-        "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
+        "NOT_IN_STATION": "The station holds the words (STEM · element_intro, B26 batch S1) and the content file carries them. No code reads them yet: the app reads its code copy, listed under source.also, until its B26 batch switches the screen."
       },
       "notes": "A punch line and an expand line for each Day Master. Sent to the Mentor in authoredVoice by consultantPayload.js:148 and never drawn (ruling F). The station holds it only as retired content (STEM/*.json __ore.elementIntro). The other legacy fields of the table are in the obsolete list."
     },
@@ -10179,10 +10194,11 @@
       "written": 5,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "content/k2.js",
-        "key": "K2_FUNCTIONS[].label",
+        "kind": "station",
+        "path": "FAMILY/*.json",
+        "key": "candidates.function_label",
         "also": [
+          "content/k2.js:33 K2_FUNCTIONS (The app reads this code copy until its B26 batch switches the screen.)",
           "engine/almanac/index.js:37 FN_OF_FAMILY (what the Almanac reads)"
         ]
       },
@@ -10225,7 +10241,7 @@
       ],
       "flag_note": {
         "AXIS_CHANGED": "FAMILY: REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces. The code keys them five ways (K2_FUNCTIONS, FAMILY_FN, RELATION_LABELS, FN_OF_FAMILY, the chartDepth FAMILY map) and every page of the new design draws them as the five functions.",
-        "NOT_IN_STATION": "The words live in a code table and the station has no file for them (ruling 12)."
+        "NOT_IN_STATION": "The station holds the words (FAMILY · function_label, B26 batch S1) and the content file carries them. No code reads them yet: the app reads its code copy, listed under source.also, until its B26 batch switches the screen."
       },
       "notes": "One id for the name of a function wherever a page prints it. The same five words also sit in journeyData.js FAMILY_FN and as the keys of content/metrics.js FUNCTION_METRICS. The five function names are held in two tables.",
       "proof": "content/k2.js:33 K2_FUNCTIONS holds the five keys with their labels. journeyData.js:788 fnLabelFor reads the label by the pair cell's function.primary and falls back to FAMILY_FN (journeyData.js:38), which holds the same five words.",
@@ -10394,10 +10410,11 @@
       "written": 5,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "components/journey/journeyData.js",
-        "key": "EL_HZ",
+        "kind": "station",
+        "path": "ELEMENT/*.json",
+        "key": "candidates.han",
         "also": [
+          "components/journey/journeyData.js:30 EL_HZ (The app reads this code copy until its B26 batch switches the screen.)",
           "components/journey/EnergyJourney.jsx:25 HAN",
           "components/journey/RunSequence.jsx:73 HAN"
         ]
@@ -10410,7 +10427,7 @@
         "NOT_IN_STATION"
       ],
       "flag_note": {
-        "NOT_IN_STATION": "The words live in a code table and the station has no file for them (ruling 12)."
+        "NOT_IN_STATION": "The station holds the words (ELEMENT · han, B26 batch S1) and the content file carries them. No code reads them yet: the app reads its code copy, listed under source.also, until its B26 batch switches the screen."
       },
       "notes": "One id for the character of an element wherever a page prints it. The five characters are typed in three tables. The two pages that draw them read their own copies (HAN), not this table.",
       "proof": "journeyData.js:30 EL_HZ holds the five characters. RunSequence.jsx:73 HAN holds the same five and prints one beside the core energy's name (line 190).",
@@ -10566,9 +10583,12 @@
       "written": 5,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "components/journey/EnergyJourney.jsx",
-        "key": "RelationMark · said (line 193), and the core form at lines 186 to 190"
+        "kind": "station",
+        "path": "FAMILY/*.json",
+        "key": "candidates.relation_mark",
+        "also": [
+          "components/journey/EnergyJourney.jsx:193 said (the caption, and the core form at line 189. A mark between two energies that are not the core keeps its words in JSX. The app reads this code copy until its B26 batch switches the screen.)"
+        ]
       },
       "pages": [
         "reading.energy",
@@ -10581,7 +10601,7 @@
       ],
       "flag_note": {
         "AXIS_CHANGED": "FAMILY: REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces. The code keys them five ways (K2_FUNCTIONS, FAMILY_FN, RELATION_LABELS, FN_OF_FAMILY, the chartDepth FAMILY map) and every page of the new design draws them as the five functions.",
-        "NOT_IN_STATION": "The words are written in JSX and the station has no file for them (ruling 12)."
+        "NOT_IN_STATION": "The station holds the words (FAMILY · relation_mark, B26 batch S1) and the content file carries them. No code reads them yet: the app reads its code copy, listed under source.also, until its B26 batch switches the screen."
       },
       "notes": "Five forms, one a relation. Slot: one element name. The census note that names tpl_cycle_line relation_labels as its source is not what the code reads (disputes_1.md).",
       "proof": "EnergyJourney.jsx:193: said = a === coreEl ? `You ${feeds ? 'feed' : 'shape'} ${EL_NAME[b]}` : `${EL_NAME[a]} ${feeds ? 'feeds' : 'shapes'} ${b === coreEl ? 'you' : EL_NAME[b]}`. Line 209 prints it after 生 or 克. The core form prints 主 and \"your own energy\". No table is read: the verbs are written in JSX.",
@@ -10779,10 +10799,11 @@
       "written": 5,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "contract/archetypeSchema.js",
-        "key": "ELEMENTS",
+        "kind": "station",
+        "path": "ELEMENT/*.json",
+        "key": "candidates.name",
         "also": [
+          "contract/archetypeSchema.js:52 ELEMENTS (the five names are keys of the contract and the engine, which keep them. Owner Q35: the station holds the words. The app reads this code copy until its B26 batch switches the screen.)",
           "components/journey/journeyData.js:29 EL_NAME (what the reading pages print)",
           "engine/calculator.js:32 STEM_ELEM (what the Almanac reads)"
         ]
@@ -10856,7 +10877,7 @@
         "NOT_IN_STATION"
       ],
       "flag_note": {
-        "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+        "NOT_IN_STATION": "The station holds the words (ELEMENT · name, B26 batch S1) and the content file carries them. No code reads them yet: the app reads its code copy, listed under source.also, until its B26 batch switches the screen."
       },
       "notes": "One id for the name of an element wherever a page prints it. Builder 1 binds the same id. The same five words are spelled in several files (journeyData.js EL_NAME, BlueprintFigures.jsx NAME, depthResolve.js STEM_EL). The five names are held in three tables.",
       "proof": "contract/archetypeSchema.js:52 ELEMENTS and engine/almanac/index.js:28 ELEMENTS hold the five names. BlueprintFigures.jsx:23 NAME prints them under the share figure. The chart carries the same words as the keys of chart.elements.",
@@ -11249,9 +11270,12 @@
       "written": 5,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "components/reading/chaptersResolve.js",
-        "key": "FN_WORD"
+        "kind": "station",
+        "path": "FAMILY/*.json",
+        "key": "candidates.fn_word",
+        "also": [
+          "components/reading/chaptersResolve.js:29 FN_WORD (The app reads this code copy until its B26 batch switches the screen.)"
+        ]
       },
       "pages": [
         "guidance.chapters.chapter"
@@ -11262,7 +11286,7 @@
       ],
       "flag_note": {
         "AXIS_CHANGED": "FAMILY: REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces. The code keys them five ways (K2_FUNCTIONS, FAMILY_FN, RELATION_LABELS, FN_OF_FAMILY, the chartDepth FAMILY map) and every page of the new design draws them as the five functions.",
-        "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+        "NOT_IN_STATION": "The station holds the words (FAMILY · fn_word, B26 batch S1) and the content file carries them. No code reads them yet: the app reads its code copy, listed under source.also, until its B26 batch switches the screen."
       },
       "notes": "",
       "proof": "chaptersResolve.js:29 FN_WORD has five entries, one a function. ChaptersViews.jsx:234 prints \"{function} · {FN_WORD} · you {grow|release} it\".",
@@ -11902,9 +11926,12 @@
       "written": 30,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "content/dailyGuidance.js",
-        "key": "ELEMENT_HOURS"
+        "kind": "station",
+        "path": "ELEMENT/*.json",
+        "key": "candidates.best_hours",
+        "also": [
+          "content/dailyGuidance.js:141 ELEMENT_HOURS (The app reads this code copy until its B26 batch switches the screen.)"
+        ]
       },
       "pages": [
         "guidance.mentor"
@@ -11913,7 +11940,7 @@
         "NOT_IN_STATION"
       ],
       "flag_note": {
-        "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+        "NOT_IN_STATION": "The station holds the words (ELEMENT · best_hours, B26 batch S1) and the content file carries them. No code reads them yet: the app reads its code copy, listed under source.also, until its B26 batch switches the screen."
       },
       "notes": "Mentor context under ruling 16: sent to the model and never drawn. 30 units: three windows an element, a time and a line each. Sent to the Mentor as bestHours (components/dashboard/consultantPayload.js:106) and never drawn.",
       "proof": "content/dailyGuidance.js:141 ELEMENT_HOURS holds three windows for each of five elements, a time and a line each. getDailyGuidance returns them as bestHours (line 174) and consultantPayload.js:106 sends bestHours to the Mentor. No page draws them.",
@@ -11973,9 +12000,12 @@
       "written": 5,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "components/reading/depthResolve.js",
-        "key": "FAMILY_NOUN"
+        "kind": "station",
+        "path": "FAMILY/*.json",
+        "key": "candidates.family_noun",
+        "also": [
+          "components/reading/depthResolve.js:60 FAMILY_NOUN (The app reads this code copy until its B26 batch switches the screen.)"
+        ]
       },
       "pages": [
         "guidance.blueprint.runs"
@@ -11986,7 +12016,7 @@
       ],
       "flag_note": {
         "AXIS_CHANGED": "FAMILY: REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces. The code keys them five ways (K2_FUNCTIONS, FAMILY_FN, RELATION_LABELS, FN_OF_FAMILY, the chartDepth FAMILY map) and every page of the new design draws them as the five functions.",
-        "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+        "NOT_IN_STATION": "The station holds the words (FAMILY · family_noun, B26 batch S1) and the content file carries them. No code reads them yet: the app reads its code copy, listed under source.also, until its B26 batch switches the screen."
       },
       "notes": "",
       "proof": "depthResolve.js:60 FAMILY_NOUN has five entries, one a function. Lines 266 to 269 fill them into the slots {a_noun} and {b_noun} of the strongest line.",

@@ -1,0 +1,152 @@
+{
+  "$variable": "element_intro",
+  "generated_note": "GENERATED comparative pivot of the by_axis station: registry fields only, with __ore and TEMPLATED left out. The words live in by_axis/json and are edited in the md twins of by_axis/md, then synced with node tools/sync-md-to-station.mjs.",
+  "map": {
+    "note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+    "records": [
+      {
+        "station_key": "STEM.element_intro",
+        "kind": "variable",
+        "id": "code.archetypeSource.STEM_CARD_DATA.elementIntro",
+        "type": "text.reading",
+        "name": "Element intro of the Day Master sent to the Mentor",
+        "axis": "STEM",
+        "count": 10,
+        "shown_as": "STEM × 10",
+        "forms": 2,
+        "form_axis": "PART",
+        "alternates": 1,
+        "units": 20,
+        "written": 20,
+        "missing": 0,
+        "status": "live",
+        "source": {
+          "kind": "station",
+          "path": "STEM/*.json",
+          "key": "candidates.element_intro",
+          "also": [
+            "content/archetypeSource.js:37 STEM_CARD_DATA (each stem's identity.elementIntro, sent to the Mentor by components/dashboard/consultantPayload.js:148. The station's older copy in __ore.elementIntro stays. The app reads this code copy until its B26 batch switches the screen.)"
+          ]
+        },
+        "flags": [
+          "NOT_IN_STATION"
+        ],
+        "flag_note": {
+          "NOT_IN_STATION": "The station holds the words (STEM · element_intro, B26 batch S1) and the content file carries them. No code reads them yet: the app reads its code copy, listed under source.also, until its B26 batch switches the screen."
+        },
+        "notes": "A punch line and an expand line for each Day Master. Sent to the Mentor in authoredVoice by consultantPayload.js:148 and never drawn (ruling F). The station holds it only as retired content (STEM/*.json __ore.elementIntro). The other legacy fields of the table are in the obsolete list.",
+        "pages": [
+          "guidance.mentor"
+        ],
+        "new_since_beta1": false,
+        "fields": [
+          {
+            "page": "guidance.mentor",
+            "field": "Mentor context (sent to the model, never drawn)",
+            "shown": "Mentor context (sent to the model, never drawn) - code.archetypeSource.STEM_CARD_DATA.elementIntro - STEM × 10",
+            "type": "text.reading",
+            "from": "advisor",
+            "when": "the Day Master's element intro",
+            "flags": [
+              "NOT_IN_STATION"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "axes": {
+    "STEM": [
+      {
+        "id": "jia",
+        "key": "甲",
+        "canonical_name": "The Oak",
+        "value": {
+          "punch": "The Oak is the first upward break of Yang Wood through frozen ground.",
+          "expand": "Forceful and unhurried by doubt, it carries the restless certainty of something already growing toward a light it cannot yet name."
+        }
+      },
+      {
+        "id": "yi",
+        "key": "乙",
+        "canonical_name": "The Vine",
+        "value": {
+          "punch": "The Vine is Yin Wood — growth that bends around every obstacle.",
+          "expand": "Supple and quietly relentless, it carries the intelligence of something that reaches its destination by routes no one thought to watch."
+        }
+      },
+      {
+        "id": "bing",
+        "key": "丙",
+        "canonical_name": "The Sun",
+        "value": {
+          "punch": "The Sun is Yang Fire — the broadcasting blaze that lights everything at once.",
+          "expand": "Radiant and indiscriminate, it warms whatever it reaches, making the world around a person feel briefly more possible than before."
+        }
+      },
+      {
+        "id": "ding",
+        "key": "丁",
+        "canonical_name": "The Candle",
+        "value": {
+          "punch": "The Candle is Yin Fire — the single flame that illuminates one thing completely.",
+          "expand": "Precise and intimate, it gives whatever it attends the rare experience of being fully seen, and leaves all else in shadow."
+        }
+      },
+      {
+        "id": "wu",
+        "key": "戊",
+        "canonical_name": "The Mountain",
+        "value": {
+          "punch": "The Mountain is Yang Earth — the settled, load-bearing ground that does not move.",
+          "expand": "Solid and orienting, it is the reference point others find their position by, holding far more than it ever lets show."
+        }
+      },
+      {
+        "id": "ji",
+        "key": "己",
+        "canonical_name": "The Field",
+        "value": {
+          "punch": "The Field is Yin Earth — soil that grows whatever it is given.",
+          "expand": "Receptive and quietly generous, it creates the conditions for others to grow into themselves, and asks no credit for the growth."
+        }
+      },
+      {
+        "id": "geng",
+        "key": "庚",
+        "canonical_name": "The Blade",
+        "value": {
+          "punch": "The Blade is the ancient cutting force of Metal.",
+          "expand": "Sharp without announcement, cold without cruelty — it carries in a person the stillness of something that has already decided."
+        }
+      },
+      {
+        "id": "xin",
+        "key": "辛",
+        "canonical_name": "The Jewel",
+        "value": {
+          "punch": "The Jewel is Yin Metal — the refined edge that reveals true worth.",
+          "expand": "Exacting and aesthetically certain, it senses quality the way others sense cold, and is never quite satisfied with what merely passes."
+        }
+      },
+      {
+        "id": "ren",
+        "key": "壬",
+        "canonical_name": "The Ocean",
+        "value": {
+          "punch": "The Ocean is Yang Water — vast deep that holds more than it shows.",
+          "expand": "Expansive and unannounced, it processes at a depth most rooms cannot follow, moving currents of intelligence beneath an unremarkable surface."
+        }
+      },
+      {
+        "id": "gui",
+        "key": "癸",
+        "canonical_name": "The Rain",
+        "value": {
+          "punch": "The Rain is Yin Water — pervasive moisture that seeps into everything.",
+          "expand": "Permeable and quietly knowing, it senses what is true before it is spoken, absorbing the emotional weather of whatever it falls through."
+        }
+      }
+    ]
+  }
+}

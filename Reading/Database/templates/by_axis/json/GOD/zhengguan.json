@@ -46,6 +46,16 @@
       "appetite": "order, duty, and the structure worth answering to",
       "notAlone": "not control alone, but everything that tests you and steadies you"
     },
+    "gloss": "rules and duty",
+    "persona_reading": {
+      "ledeTail": "the one whose authority earns its weight by being fair",
+      "r": [
+        "You hold the line without needing to raise your voice. There’s a sense of proportion in you — of what’s owed, what’s due, what a thing should rightly be — and people trust you with responsibility because you carry it evenly. You’d rather be fair than feared, and it shows.",
+        "This is a discipline to grow into, and mostly you have. The measured authority that steadies a group can, taken too far, harden into rigidity — rules kept because they’re rules, order valued over the living thing it was meant to serve."
+      ],
+      "pull": "You keep the standard because someone has to, and you’d rather it were done well.",
+      "x": "Take the seat where fairness is the whole job — the call that has to be even-handed, the structure others rely on. Loosen the grip where the rule has outlived the reason, and judgment matters more than procedure."
+    },
     "__ore": {
       "note": "TG corpus — the K2 generation source (kept per REA_03 §2.4)",
       "rulingRealm": {
@@ -515,6 +525,16 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
       "date": "2026-12-04",
       "ruling": "Beta 1 content audit, final pass, item 4 (DR3-305)"
+    },
+    {
+      "field": "candidates.gloss",
+      "date": "2026-12-08",
+      "ruling": "Owner Q31, Q33 and Q35 (7 December 2026), B26 batch S1: the station holds the words of code.depthResolve.GLOSS, copied from Elementum_App/src/components/reading/depthResolve.js GLOSS. The app reads that code copy until its B26 batch switches the screen."
+    },
+    {
+      "field": "candidates.persona_reading",
+      "date": "2026-12-08",
+      "ruling": "Owner Q31, Q33 and Q35 (7 December 2026), B26 batch S1: the station holds the words of code.facesContent.PERSONA_READING, copied from Elementum_App/src/content/reading/facesContent.js PERSONA_READING. The app reads that code copy until its B26 batch switches the screen."
     }
   ]
 }

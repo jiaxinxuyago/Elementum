@@ -20,3 +20,16 @@
 | `shadow_noun` · read-only | Echo |
 | `family_line` · read-only | This is what you put out. It is your expression, your talent and your voice. |
 | `family_key` · read-only | output |
+| `rel_head_fallback` | {El} draws from {the archetype} |
+| `day_relation.label` | A day to express |
+| `day_relation.narrative` | Today runs on {today}, the channel your {dm} nature empties through. Days like this favor finishing over judging. The standard you usually hold over other people's work wants to go into your own hands today. Make first. Assess later. |
+| `day_relation.doThis[0]` | Make the thing — ship work that has been waiting |
+| `day_relation.doThis[1]` | Say the sentence you have been rehearsing |
+| `day_relation.doThis[2]` | Let craft lead; precision follows it today |
+| `day_relation.avoid[0]` | Over-polishing past the point of diminishing return |
+| `day_relation.avoid[1]` | Withholding output until it is "perfect" |
+| `day_relation.avoid[2]` | Spending the energy on critique instead of creation |
+| `function_label` | Expression |
+| `relation_mark` | You feed {El} |
+| `fn_word` | your voice and what you make |
+| `family_noun` | what you make |

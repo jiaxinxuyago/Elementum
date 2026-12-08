@@ -46,6 +46,16 @@
       "appetite": "brilliance, invention, and expression that bends the rules",
       "notAlone": "not talent alone, but everything you shape and send outward"
     },
+    "gloss": "sharp voice",
+    "persona_reading": {
+      "ledeTail": "the one who dazzles precisely by refusing the given form",
+      "r": [
+        "You shine when you break the mold. Talent, for you, isn’t quiet competence — it’s the flourish, the unexpected move, the answer no one asked for that turns out to be right. You’d rather be brilliant than correct, and often you’re both.",
+        "That spark wins rooms and moves work forward in leaps. It also unsettles the people whose job is to keep order — the same brilliance that impresses can read as defiance, and the friction is real."
+      ],
+      "pull": "You will not be told how, and that is both the gift and the bill.",
+      "x": "Aim the fireworks at problems that reward invention, where “because I said so” has failed everyone else. Spend a little of it on tact, so the work lands before the ego does."
+    },
     "__ore": {
       "note": "TG corpus — the K2 generation source (kept per REA_03 §2.4)",
       "rulingRealm": {
@@ -472,6 +482,16 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
       "date": "2026-12-04",
       "ruling": "Beta 1 content audit, final pass, item 4 (DR3-264)"
+    },
+    {
+      "field": "candidates.gloss",
+      "date": "2026-12-08",
+      "ruling": "Owner Q31, Q33 and Q35 (7 December 2026), B26 batch S1: the station holds the words of code.depthResolve.GLOSS, copied from Elementum_App/src/components/reading/depthResolve.js GLOSS. The app reads that code copy until its B26 batch switches the screen."
+    },
+    {
+      "field": "candidates.persona_reading",
+      "date": "2026-12-08",
+      "ruling": "Owner Q31, Q33 and Q35 (7 December 2026), B26 batch S1: the station holds the words of code.facesContent.PERSONA_READING, copied from Elementum_App/src/content/reading/facesContent.js PERSONA_READING. The app reads that code copy until its B26 batch switches the screen."
     }
   ]
 }

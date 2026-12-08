@@ -129,6 +129,8 @@
 | `ladder.overrides["in_you.Order.thin"]` | You have almost none. Without someone real to answer to, you sharpen alone and wait for a test worth meeting. |
 | `ladder.overrides["notice.Order.low"]` | you do your best work when someone whose judgement you respect sets the bar. |
 | `ladder.overrides["need_phrase.Order"]` | real stakes from outside, someone or something that tests the edge |
+| `element_intro.punch` | The Blade is the ancient cutting force of Metal. |
+| `element_intro.expand` | Sharp without announcement, cold without cruelty — it carries in a person the stillness of something that has already decided. |
 
 ## Ore (retired words, read-only)
 

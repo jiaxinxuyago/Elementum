@@ -18,3 +18,11 @@
 |---|---|
 | `energy_tile_hook` · read-only | The ground that feeds your edge. |
 | `energy_tile_tag` · read-only | Stability · the centre |
+| `han` | 土 |
+| `name` | Earth |
+| `best_hours[0].time` | 7–9 AM |
+| `best_hours[0].line` | Ground the day |
+| `best_hours[1].time` | 1–3 PM |
+| `best_hours[1].line` | Steady work — build and hold |
+| `best_hours[2].time` | 7–9 PM |
+| `best_hours[2].line` | Settle and consolidate |

@@ -46,6 +46,16 @@
       "appetite": "learning, care, and the roots that steady you",
       "notAlone": "not comfort alone, but everything that feeds and restores you"
     },
+    "gloss": "shelter and learning",
+    "persona_reading": {
+      "ledeTail": "the one who learns deeply and is held by roots that run quiet and long",
+      "r": [
+        "You take things in and keep them. Knowledge, care, the steadying presence of people who wish you well — none of it is wasted on you; it settles into ground you can stand on later. You’re the one who reads to the end, who remembers, who is nourished by what others rush past.",
+        "This is the root beneath your composure. It makes you patient and hard to rattle — though roots that only ever take in can grow reluctant to move, waiting to feel ready before they begin."
+      ],
+      "pull": "You are steadier than you know, and you know more than you let on.",
+      "x": "Trust the slow accrual — the study, the mentor, the long relationship — where depth is the point. Notice where “not ready yet” has quietly become a place to hide."
+    },
     "__ore": {
       "note": "TG corpus — the K2 generation source (kept per REA_03 §2.4)",
       "rulingRealm": {
@@ -510,6 +520,16 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
       "date": "2026-12-04",
       "ruling": "Beta 1 content audit, final pass, item 4 (DR3-308)"
+    },
+    {
+      "field": "candidates.gloss",
+      "date": "2026-12-08",
+      "ruling": "Owner Q31, Q33 and Q35 (7 December 2026), B26 batch S1: the station holds the words of code.depthResolve.GLOSS, copied from Elementum_App/src/components/reading/depthResolve.js GLOSS. The app reads that code copy until its B26 batch switches the screen."
+    },
+    {
+      "field": "candidates.persona_reading",
+      "date": "2026-12-08",
+      "ruling": "Owner Q31, Q33 and Q35 (7 December 2026), B26 batch S1: the station holds the words of code.facesContent.PERSONA_READING, copied from Elementum_App/src/content/reading/facesContent.js PERSONA_READING. The app reads that code copy until its B26 batch switches the screen."
     }
   ]
 }

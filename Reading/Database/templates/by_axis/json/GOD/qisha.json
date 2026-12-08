@@ -46,6 +46,16 @@
       "appetite": "challenge, pressure, and the trials that forge you",
       "notAlone": "not control alone, but everything that tests you and steadies you"
     },
+    "gloss": "pressure that forges",
+    "persona_reading": {
+      "ledeTail": "the one who is forged by trials they would never have chosen",
+      "r": [
+        "Pressure doesn’t ask your permission. It arrives — the deadline, the rival, the situation with no soft option — and something in you meets it head-on rather than flinching. You don’t go looking for the fight, but you don’t lose your nerve when it finds you.",
+        "This is what forges you. The trials you’d never have picked are exactly the ones that made you sharp, decisive, hard to intimidate. The danger is that a nature built for pressure can start manufacturing it — turning force on situations, and people, that only needed a lighter hand."
+      ],
+      "pull": "You’re sharpened by the trials you would never have chosen.",
+      "x": "Point it at the hard, worthy thing — the challenge that genuinely needs someone who won’t blink. Ease off where force has become a habit, and a steadier touch would carry the room."
+    },
     "__ore": {
       "note": "TG corpus — the K2 generation source (kept per REA_03 §2.4)",
       "rulingRealm": {
@@ -519,6 +529,16 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
       "date": "2026-12-04",
       "ruling": "Beta 1 content audit, final pass, item 4 (DR3-253)"
+    },
+    {
+      "field": "candidates.gloss",
+      "date": "2026-12-08",
+      "ruling": "Owner Q31, Q33 and Q35 (7 December 2026), B26 batch S1: the station holds the words of code.depthResolve.GLOSS, copied from Elementum_App/src/components/reading/depthResolve.js GLOSS. The app reads that code copy until its B26 batch switches the screen."
+    },
+    {
+      "field": "candidates.persona_reading",
+      "date": "2026-12-08",
+      "ruling": "Owner Q31, Q33 and Q35 (7 December 2026), B26 batch S1: the station holds the words of code.facesContent.PERSONA_READING, copied from Elementum_App/src/content/reading/facesContent.js PERSONA_READING. The app reads that code copy until its B26 batch switches the screen."
     }
   ]
 }

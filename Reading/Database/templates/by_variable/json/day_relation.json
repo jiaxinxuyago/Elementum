@@ -1,0 +1,159 @@
+{
+  "$variable": "day_relation",
+  "generated_note": "GENERATED comparative pivot of the by_axis station: registry fields only, with __ore and TEMPLATED left out. The words live in by_axis/json and are edited in the md twins of by_axis/md, then synced with node tools/sync-md-to-station.mjs.",
+  "map": {
+    "note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+    "records": [
+      {
+        "station_key": "FAMILY.day_relation",
+        "kind": "variable",
+        "id": "code.dailyGuidance.RELATIONS",
+        "type": "text.reading",
+        "name": "Daily guidance lines sent to the Mentor",
+        "axis": "FAMILY",
+        "count": 5,
+        "shown_as": "FAMILY × 5",
+        "forms": 8,
+        "form_axis": "PART",
+        "alternates": 1,
+        "units": 40,
+        "written": 40,
+        "missing": 0,
+        "status": "live",
+        "source": {
+          "kind": "station",
+          "path": "FAMILY/*.json",
+          "key": "candidates.day_relation",
+          "also": [
+            "content/dailyGuidance.js:42 RELATIONS (the narrative is a function of the Day Master element and the day element, held in the station with the fill-ins {dm} and {today}. The tone tag stays in code. The app reads this code copy until its B26 batch switches the screen.)"
+          ]
+        },
+        "flags": [
+          "AXIS_CHANGED",
+          "NOT_IN_STATION"
+        ],
+        "flag_note": {
+          "AXIS_CHANGED": "FAMILY: REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces. The code keys them five ways (K2_FUNCTIONS, FAMILY_FN, RELATION_LABELS, FN_OF_FAMILY, the chartDepth FAMILY map) and every page of the new design draws them as the five functions.",
+          "NOT_IN_STATION": "The station holds the words (FAMILY · day_relation, B26 batch S1) and the content file carries them. No code reads them yet: the app reads its code copy, listed under source.also, until its B26 batch switches the screen."
+        },
+        "notes": "Units as counted by work/1b: 35 lines and 5 labels (label, tone, narrative, do this, avoid, for each of five relations of the day stem to the Day Master). Sent to the Mentor by consultantPayload.js:102 and never drawn (ruling 16).",
+        "pages": [
+          "guidance.mentor"
+        ],
+        "new_since_beta1": true,
+        "fields": [
+          {
+            "page": "guidance.mentor",
+            "field": "Mentor context (sent to the model, never drawn)",
+            "shown": "Mentor context (sent to the model, never drawn) - code.dailyGuidance.RELATIONS - FAMILY × 5",
+            "type": "text.reading",
+            "from": "advisor",
+            "when": "today's guidance: label, tone, narrative, do and avoid, by what today's stem is to the Day Master",
+            "flags": [
+              "NOT_IN_STATION"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "axes": {
+    "FAMILY": [
+      {
+        "id": "core",
+        "key": "比劫",
+        "canonical_name": "Core",
+        "value": {
+          "label": "A day that mirrors you",
+          "narrative": "Today carries {today} energy, the same current that runs through your {dm} nature. The day doesn't press you and doesn't feed you. It matches you. Days like this are quietly free: whatever you start runs on your own terms, because the weather isn't pushing either way.",
+          "doThis": [
+            "Act on your own initiative — the day backs your instinct",
+            "Spend time with peers who genuinely match your level",
+            "Reaffirm a standard you hold, without apology"
+          ],
+          "avoid": [
+            "Competing for recognition you do not actually need",
+            "Mistaking agreement for understanding",
+            "Going it alone when help is genuinely on offer"
+          ]
+        }
+      },
+      {
+        "id": "root",
+        "key": "印",
+        "canonical_name": "Root",
+        "value": {
+          "label": "A day that supports you",
+          "narrative": "Today's {today} energy is the one that feeds your {dm} nature, the current your chart draws strength from. Days like this restore more than they demand. Learn, consolidate, let a decision settle before you act on it. What takes root today tends to hold.",
+          "doThis": [
+            "Learn something that deepens what you already do",
+            "Consolidate — close loops rather than open new ones",
+            "Accept support that is genuinely offered"
+          ],
+          "avoid": [
+            "Over-preparing as a way of delaying the move",
+            "Leaning on comfort past the point it serves you",
+            "Forcing a decision the day would rather let settle"
+          ]
+        }
+      },
+      {
+        "id": "drive",
+        "key": "财",
+        "canonical_name": "Drive",
+        "value": {
+          "label": "A day to act",
+          "narrative": "Today's {today} energy is the one your {dm} nature directs, the material your chart likes to work. Days like this reward the move more than the plan. The read is already done, so make the ask, close the open thing, and let the follow-through carry it.",
+          "doThis": [
+            "Make the ask — the timing favors a direct approach",
+            "Close something that has been left open",
+            "Convert a decision into a concrete step"
+          ],
+          "avoid": [
+            "Spreading effort across too many targets",
+            "Acquiring for its own sake rather than purpose",
+            "Letting opportunity sit while you re-evaluate"
+          ]
+        }
+      },
+      {
+        "id": "voice",
+        "key": "食伤",
+        "canonical_name": "Voice",
+        "value": {
+          "label": "A day to express",
+          "narrative": "Today runs on {today}, the channel your {dm} nature empties through. Days like this favor finishing over judging. The standard you usually hold over other people's work wants to go into your own hands today. Make first. Assess later.",
+          "doThis": [
+            "Make the thing — ship work that has been waiting",
+            "Say the sentence you have been rehearsing",
+            "Let craft lead; precision follows it today"
+          ],
+          "avoid": [
+            "Over-polishing past the point of diminishing return",
+            "Withholding output until it is \"perfect\"",
+            "Spending the energy on critique instead of creation"
+          ]
+        }
+      },
+      {
+        "id": "duty",
+        "key": "官杀",
+        "canonical_name": "Duty",
+        "value": {
+          "label": "A day that presses",
+          "narrative": "Today's {today} energy is the one that disciplines your chart, and it's live. The pressure isn't personal, it's structural. It selects for what holds. Work on the thing that's being measured, and leave the unmeasured for a softer day.",
+          "doThis": [
+            "Meet the standard head-on — structure rewards it today",
+            "Bring discipline to the thing you have been avoiding",
+            "Let the pressure refine the work, not rush it"
+          ],
+          "avoid": [
+            "Pushing your conclusion through a system that has not made room for it",
+            "Reading genuine pressure as a personal attack",
+            "Committing under stress to something reversible later"
+          ]
+        }
+      }
+    ]
+  }
+}

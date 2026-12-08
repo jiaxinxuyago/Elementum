@@ -12,7 +12,26 @@
     "relation_noun": "Duty",
     "shadow_noun": "Weight",
     "family_line": "This is what tests and shapes you. It is the pressure and the duties you answer to.",
-    "family_key": "officer"
+    "family_key": "officer",
+    "rel_head_fallback": "{El} shapes {the archetype}",
+    "day_relation": {
+      "label": "A day that presses",
+      "narrative": "Today's {today} energy is the one that disciplines your chart, and it's live. The pressure isn't personal, it's structural. It selects for what holds. Work on the thing that's being measured, and leave the unmeasured for a softer day.",
+      "doThis": [
+        "Meet the standard head-on — structure rewards it today",
+        "Bring discipline to the thing you have been avoiding",
+        "Let the pressure refine the work, not rush it"
+      ],
+      "avoid": [
+        "Pushing your conclusion through a system that has not made room for it",
+        "Reading genuine pressure as a personal attack",
+        "Committing under stress to something reversible later"
+      ]
+    },
+    "function_label": "Order",
+    "relation_mark": "{El} shapes you",
+    "fn_word": "structure and pressure",
+    "family_noun": "what you answer to"
   },
   "__ore": {
     "retired_2026-11-29_humanized": {
@@ -25,6 +44,36 @@
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
       "replaced": "1 line(s), see __ore.retired_2026-11-29_humanized"
+    },
+    {
+      "field": "candidates.rel_head_fallback",
+      "date": "2026-12-08",
+      "ruling": "Owner Q31, Q33 and Q35 (7 December 2026), B26 batch S1: the station holds the words of code.journeyData.REL_HEAD_FALLBACK, copied from Elementum_App/src/components/journey/journeyData.js REL_HEAD_FALLBACK. The app reads that code copy until its B26 batch switches the screen."
+    },
+    {
+      "field": "candidates.day_relation",
+      "date": "2026-12-08",
+      "ruling": "Owner Q31, Q33 and Q35 (7 December 2026), B26 batch S1: the station holds the words of code.dailyGuidance.RELATIONS, copied from Elementum_App/src/content/dailyGuidance.js RELATIONS (narrative rendered with the fill-ins {dm} and {today}, as tools/voice-audit.mjs renders it. The tone tag stays in code). The app reads that code copy until its B26 batch switches the screen."
+    },
+    {
+      "field": "candidates.function_label",
+      "date": "2026-12-08",
+      "ruling": "Owner Q31, Q33 and Q35 (7 December 2026), B26 batch S1: the station holds the words of code.k2.K2_FUNCTIONS, copied from Elementum_App/src/content/k2.js K2_FUNCTIONS[].label. The app reads that code copy until its B26 batch switches the screen."
+    },
+    {
+      "field": "candidates.relation_mark",
+      "date": "2026-12-08",
+      "ruling": "Owner Q31, Q33 and Q35 (7 December 2026), B26 batch S1: the station holds the words of code.EnergyJourney.RelationMark, copied from Elementum_App/src/components/journey/EnergyJourney.jsx RelationMark (the caption said, with {El} for the element name, and the caption of the core form). The app reads that code copy until its B26 batch switches the screen."
+    },
+    {
+      "field": "candidates.fn_word",
+      "date": "2026-12-08",
+      "ruling": "Owner Q31, Q33 and Q35 (7 December 2026), B26 batch S1: the station holds the words of code.chaptersResolve.FN_WORD, copied from Elementum_App/src/components/reading/chaptersResolve.js FN_WORD. The app reads that code copy until its B26 batch switches the screen."
+    },
+    {
+      "field": "candidates.family_noun",
+      "date": "2026-12-08",
+      "ruling": "Owner Q31, Q33 and Q35 (7 December 2026), B26 batch S1: the station holds the words of code.depthResolve.FAMILY_NOUN, copied from Elementum_App/src/components/reading/depthResolve.js FAMILY_NOUN. The app reads that code copy until its B26 batch switches the screen."
     }
   ]
 }

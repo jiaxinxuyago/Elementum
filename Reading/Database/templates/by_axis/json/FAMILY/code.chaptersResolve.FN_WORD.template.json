@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.chaptersResolve.FN_WORD, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:97162701c5cdf888584776090eeb4fc0e476ba96393a88cac3f17fc787813258",
-  "seal_parts": "e29f21e1dc78feed511cbde0baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc9d16590eae99b3b80957973fe8248ad1d2c354c76398c9e5d0e3e3a5226d3f4ef2a98218a06f81d374d511c332b6fa9d7a3c203d6991490f6f3f7fe9b3d5ca7c8cb0365667f9d43ee0c7aa2276d7497aacecc296885b670c510b9d11783efc29c48518ba39de8287d5e165b0b7f79a9aebbf71b128993eb0b6f70c7b087ec43695fdd5d8f8eeab50b2eb2f397161f020",
+  "seal": "sha256:9774cc03c0455525afe2ab4b2a9bb7e5ccef9aed62079b57127e2185ffa4d06a",
+  "seal_parts": "e29f21e1dc78feed511cbde0baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc9d16590eae99b3b80957973fe8248ad1d2c354c76398c9e5d0e3e3a5226d3f4ef2a98218a06f81d374d511c332b6fa9d7a3c203d6991490f6f3f7fe9b3d5ca7c8cb0365667f9d43ee0c7aa2276d7497ae83262ef12ec5c5a1270c46446d6838b6e1187ffc48518ba39de8287d5e165b0b7f79a9aebbf71b128993eb0b6f70c7baecd9f368524f54752e73d810168a63592585760",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -43,11 +43,14 @@
     "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
   },
   "content_lives_today": {
-    "words": "Code: Elementum_App/src/components/reading/chaptersResolve.js, FN_WORD.",
+    "words": "The station file Reading/Database/templates/by_axis/json/FAMILY/*.json, key candidates.fn_word.",
     "source": {
-      "kind": "code",
-      "path": "components/reading/chaptersResolve.js",
-      "key": "FN_WORD"
+      "kind": "station",
+      "path": "FAMILY/*.json",
+      "key": "candidates.fn_word",
+      "also": [
+        "components/reading/chaptersResolve.js:29 FN_WORD (The app reads this code copy until its B26 batch switches the screen.)"
+      ]
     }
   },
   "slot_states": {
@@ -62,10 +65,10 @@
   },
   "slots_listed": "by member",
   "slots": [
-    {"slot":"body","member":"body","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/chaptersResolve.js","key":"FN_WORD","entry":"body"}},
-    {"slot":"mind","member":"mind","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/chaptersResolve.js","key":"FN_WORD","entry":"mind"}},
-    {"slot":"expression","member":"expression","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/chaptersResolve.js","key":"FN_WORD","entry":"expression"}},
-    {"slot":"action","member":"action","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/chaptersResolve.js","key":"FN_WORD","entry":"action"}},
-    {"slot":"order","member":"order","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/chaptersResolve.js","key":"FN_WORD","entry":"order"}}
+    {"slot":"core · fn_word","member":"body","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FAMILY/core.json","key":"candidates.fn_word"}},
+    {"slot":"root · fn_word","member":"mind","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FAMILY/root.json","key":"candidates.fn_word"}},
+    {"slot":"voice · fn_word","member":"expression","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FAMILY/voice.json","key":"candidates.fn_word"}},
+    {"slot":"drive · fn_word","member":"action","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FAMILY/drive.json","key":"candidates.fn_word"}},
+    {"slot":"duty · fn_word","member":"order","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FAMILY/duty.json","key":"candidates.fn_word"}}
   ]
 }

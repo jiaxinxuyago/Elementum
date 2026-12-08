@@ -126,6 +126,8 @@
 | `ladder.behaviour` | People bring you their plans to see if they hold. |
 | `ladder.contrast` | People see someone unshakeable. Inside, you are carrying more than you've told anyone. |
 | `ladder.self_nature` | Earth is your own element: the mountain itself. |
+| `element_intro.punch` | The Mountain is Yang Earth — the settled, load-bearing ground that does not move. |
+| `element_intro.expand` | Solid and orienting, it is the reference point others find their position by, holding far more than it ever lets show. |
 
 ## Ore (retired words, read-only)
 

@@ -4,7 +4,7 @@
 
 Written and missing are the map's own count. See `Reading/Database/datamap/README.md` for the day it was taken and how to recount.
 
-**Existing axis.** This folder is the station home of the class. None of its 14 variables sits in the files of this folder: the tables below say where each lives. What the files of this folder do hold (retired fields, keys, variables of other classes) is listed at the foot of this card. This card is the map of what the folder holds.
+**Existing axis.** This folder is the station home of the class. 6 of its 14 variables sit in the files of this folder. The tables below say where the others live. The station files are the place to edit. This card is the map of what the folder holds.
 
 |   |   |
 |---|---|
@@ -30,18 +30,18 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Variable | Name | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Lives today | Pages that draw it |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | [`tpl_cycle_line · relation_labels`](../../../by_variable/md/tpl_cycle_line.relation_labels.md) | Relation label (what an element is to you) | text.vocab | FAMILY × 5 | 1 | 1 | 5 | 5 | 0 | live | station: `TEMPLATED/tpl_cycle_line.json`, key `relation_labels` | reading.catalogue, reading.sheet |
-| [`code.journeyData.REL_HEAD_FALLBACK`](../../../by_variable/md/code.journeyData.REL_HEAD_FALLBACK.md) | Headline pattern of an energy, used where a pair has no headline | text.template | FAMILY × 5 | 1 | 1 | 5 | 5 | 0 | dormant | code: `src/components/journey/journeyData.js`, REL_HEAD_FALLBACK (line 948), read at line 972 | no page |
+| [`code.journeyData.REL_HEAD_FALLBACK`](../../../by_variable/md/rel_head_fallback.md) | Headline pattern of an energy, used where a pair has no headline | text.template | FAMILY × 5 | 1 | 1 | 5 | 5 | 0 | dormant | this folder: `FAMILY/*.json`, key `rel_head_fallback`. Also in: components/journey/journeyData.js:949 REL_HEAD_FALLBACK (read at line 973. The app reads this code copy until its B26 batch switches the screen.) | no page |
 | [`tpl_depth · TEMPLATED · rescue`](../../../by_variable/md/tpl_depth.TEMPLATED.rescue.md) | What protects the structure | text.template | FAMILY × 5 (4 to write) | 3 | 1 | 12 | 12 | 0 | live | station: `TEMPLATED/tpl_depth.json`, key `units["TEMPLATED tpl_depth · rescue.officer"] and its family` | guidance.blueprint.structure |
 | [`tpl_ladder · function_plain`](../../../by_variable/md/tpl_ladder.function_plain.md) | Function in plain words | text.vocab | FAMILY × 5 | 1 | 1 | 5 | 5 | 0 | live | station: `TEMPLATED/tpl_ladder.json`, key `function_plain` | reading.daymaster.five |
 | [`tpl_ladder · function_short`](../../../by_variable/md/tpl_ladder.function_short.md) | Function, short | text.vocab | FAMILY × 5 | 1 | 1 | 5 | 5 | 0 | live | station: `TEMPLATED/tpl_ladder.json`, key `function_short` | revelation.story.model |
 | [`tpl_ladder · mode_plain`](../../../by_variable/md/tpl_ladder.mode_plain.md) | Mode in plain words | text.vocab | FAMILY × 5 | 1 | 1 | 5 | 5 | 0 | live | station: `TEMPLATED/tpl_ladder.json`, key `mode_plain` | revelation.story.rx, reading.daymaster.type, reading.dm.type |
 | [`tpl_ladder · need_phrase`](../../../by_variable/md/tpl_ladder.need_phrase.md) | Need phrase | text.vocab | FAMILY × 5 | 1 | 1 | 5 | 5 | 0 | live | station: `TEMPLATED/tpl_ladder.json`, key `need_phrase` | revelation.story.rx, reading.daymaster.type, reading.dm.type |
 | [`tpl_type · mode`](../../../by_variable/md/tpl_type.mode.md) | Mode of the type line | text.vocab | FAMILY × 5 | 1 | 1 | 5 | 5 | 0 | live | station: `TEMPLATED/tpl_type.json`, key `mode` | reading.catalogue, reading.daymaster.type, reading.dm.type |
-| [`code.dailyGuidance.RELATIONS`](../../../by_variable/md/code.dailyGuidance.RELATIONS.md) | Daily guidance lines sent to the Mentor | text.reading | FAMILY × 5 | 8 | 1 | 40 | 40 | 0 | live | code: `src/content/dailyGuidance.js`, RELATIONS | guidance.mentor |
-| [`code.k2.K2_FUNCTIONS`](../../../by_variable/md/code.k2.K2_FUNCTIONS.md) | Function name (Body, Mind, Expression, Action, Order) | text.vocab | FAMILY × 5 | 1 | 1 | 5 | 5 | 0 | live | code: `src/content/k2.js`, K2_FUNCTIONS[].label. Also in: engine/almanac/index.js:37 FN_OF_FAMILY (what the Almanac reads) | revelation.story.energy, revelation.story.model, revelation.story.rx, reading.catalogue, reading.daymaster.five, reading.daymaster.type and 25 more |
-| [`code.EnergyJourney.RelationMark`](../../../by_variable/md/code.EnergyJourney.RelationMark.md) | Caption of the relation mark (You feed Fire, Water feeds you, You shape Earth, Metal shapes you) | text.template | FAMILY × 5 | 1 | 1 | 5 | 5 | 0 | live | code: `src/components/journey/EnergyJourney.jsx`, RelationMark · said (line 193), and the core form at lines 186 to 190 | reading.energy, reading.energy.own.nature, reading.sheet |
-| [`code.chaptersResolve.FN_WORD`](../../../by_variable/md/code.chaptersResolve.FN_WORD.md) | A function in a few plain words (your own energy, thinking and support, ...) | text.vocab | FAMILY × 5 | 1 | 1 | 5 | 5 | 0 | live | code: `src/components/reading/chaptersResolve.js`, FN_WORD | guidance.chapters.chapter |
-| [`code.depthResolve.FAMILY_NOUN`](../../../by_variable/md/code.depthResolve.FAMILY_NOUN.md) | What an element is to the reader, as a noun phrase (what you earn, what you think, your own strength, what you make, what you answer to) | text.vocab | FAMILY × 5 | 1 | 1 | 5 | 5 | 0 | live | code: `src/components/reading/depthResolve.js`, FAMILY_NOUN | guidance.blueprint.runs |
+| [`code.dailyGuidance.RELATIONS`](../../../by_variable/md/day_relation.md) | Daily guidance lines sent to the Mentor | text.reading | FAMILY × 5 | 8 | 1 | 40 | 40 | 0 | live | this folder: `FAMILY/*.json`, key `day_relation`. Also in: content/dailyGuidance.js:42 RELATIONS (the narrative is a function of the Day Master element and the day element, held in the station with the fill-ins {dm} and {today}. The tone tag stays in code. The app reads this code copy until its B26 batch switches the screen.) | guidance.mentor |
+| [`code.k2.K2_FUNCTIONS`](../../../by_variable/md/function_label.md) | Function name (Body, Mind, Expression, Action, Order) | text.vocab | FAMILY × 5 | 1 | 1 | 5 | 5 | 0 | live | this folder: `FAMILY/*.json`, key `function_label`. Also in: content/k2.js:33 K2_FUNCTIONS (The app reads this code copy until its B26 batch switches the screen.). engine/almanac/index.js:37 FN_OF_FAMILY (what the Almanac reads) | revelation.story.energy, revelation.story.model, revelation.story.rx, reading.catalogue, reading.daymaster.five, reading.daymaster.type and 25 more |
+| [`code.EnergyJourney.RelationMark`](../../../by_variable/md/relation_mark.md) | Caption of the relation mark (You feed Fire, Water feeds you, You shape Earth, Metal shapes you) | text.template | FAMILY × 5 | 1 | 1 | 5 | 5 | 0 | live | this folder: `FAMILY/*.json`, key `relation_mark`. Also in: components/journey/EnergyJourney.jsx:193 said (the caption, and the core form at line 189. A mark between two energies that are not the core keeps its words in JSX. The app reads this code copy until its B26 batch switches the screen.) | reading.energy, reading.energy.own.nature, reading.sheet |
+| [`code.chaptersResolve.FN_WORD`](../../../by_variable/md/fn_word.md) | A function in a few plain words (your own energy, thinking and support, ...) | text.vocab | FAMILY × 5 | 1 | 1 | 5 | 5 | 0 | live | this folder: `FAMILY/*.json`, key `fn_word`. Also in: components/reading/chaptersResolve.js:29 FN_WORD (The app reads this code copy until its B26 batch switches the screen.) | guidance.chapters.chapter |
+| [`code.depthResolve.FAMILY_NOUN`](../../../by_variable/md/family_noun.md) | What an element is to the reader, as a noun phrase (what you earn, what you think, your own strength, what you make, what you answer to) | text.vocab | FAMILY × 5 | 1 | 1 | 5 | 5 | 0 | live | this folder: `FAMILY/*.json`, key `family_noun`. Also in: components/reading/depthResolve.js:60 FAMILY_NOUN (The app reads this code copy until its B26 batch switches the screen.) | guidance.blueprint.runs |
 
 ### Icons (1)
 
@@ -53,7 +53,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 No table of the old map (REA_03 as it stood before the Beta 1 design, kept in the archive copy) names these variables.
 
-- [`code.journeyData.REL_HEAD_FALLBACK`](../../../by_variable/md/code.journeyData.REL_HEAD_FALLBACK.md) (text.template, dormant): Headline pattern of an energy, used where a pair has no headline
+- [`code.journeyData.REL_HEAD_FALLBACK`](../../../by_variable/md/rel_head_fallback.md) (text.template, dormant): Headline pattern of an energy, used where a pair has no headline
 - [`tpl_depth · TEMPLATED · rescue`](../../../by_variable/md/tpl_depth.TEMPLATED.rescue.md) (text.template, live): What protects the structure
 - [`tpl_ladder · function_plain`](../../../by_variable/md/tpl_ladder.function_plain.md) (text.vocab, live): Function in plain words
 - [`tpl_ladder · function_short`](../../../by_variable/md/tpl_ladder.function_short.md) (text.vocab, live): Function, short
@@ -61,11 +61,11 @@ No table of the old map (REA_03 as it stood before the Beta 1 design, kept in th
 - [`tpl_ladder · need_phrase`](../../../by_variable/md/tpl_ladder.need_phrase.md) (text.vocab, live): Need phrase
 - [`tpl_type · mode`](../../../by_variable/md/tpl_type.mode.md) (text.vocab, live): Mode of the type line
 - [`icon.fn`](../../../by_variable/md/icon.fn.md) (icon, live): Function mark
-- [`code.dailyGuidance.RELATIONS`](../../../by_variable/md/code.dailyGuidance.RELATIONS.md) (text.reading, live): Daily guidance lines sent to the Mentor
-- [`code.k2.K2_FUNCTIONS`](../../../by_variable/md/code.k2.K2_FUNCTIONS.md) (text.vocab, live): Function name (Body, Mind, Expression, Action, Order)
-- [`code.EnergyJourney.RelationMark`](../../../by_variable/md/code.EnergyJourney.RelationMark.md) (text.template, live): Caption of the relation mark (You feed Fire, Water feeds you, You shape Earth, Metal shapes you)
-- [`code.chaptersResolve.FN_WORD`](../../../by_variable/md/code.chaptersResolve.FN_WORD.md) (text.vocab, live): A function in a few plain words (your own energy, thinking and support, ...)
-- [`code.depthResolve.FAMILY_NOUN`](../../../by_variable/md/code.depthResolve.FAMILY_NOUN.md) (text.vocab, live): What an element is to the reader, as a noun phrase (what you earn, what you think, your own strength, what you make, what you answer to)
+- [`code.dailyGuidance.RELATIONS`](../../../by_variable/md/day_relation.md) (text.reading, live): Daily guidance lines sent to the Mentor
+- [`code.k2.K2_FUNCTIONS`](../../../by_variable/md/function_label.md) (text.vocab, live): Function name (Body, Mind, Expression, Action, Order)
+- [`code.EnergyJourney.RelationMark`](../../../by_variable/md/relation_mark.md) (text.template, live): Caption of the relation mark (You feed Fire, Water feeds you, You shape Earth, Metal shapes you)
+- [`code.chaptersResolve.FN_WORD`](../../../by_variable/md/fn_word.md) (text.vocab, live): A function in a few plain words (your own energy, thinking and support, ...)
+- [`code.depthResolve.FAMILY_NOUN`](../../../by_variable/md/family_noun.md) (text.vocab, live): What an element is to the reader, as a noun phrase (what you earn, what you think, your own strength, what you make, what you answer to)
 
 ## Obsolete here (7)
 
@@ -100,7 +100,7 @@ One file for each variable whose axis has its folder here. A template holds a sl
 | Template | Variable | Axis | Slots | Pointed at | Worked out | To write | Unreachable |
 |---|---|---|---|---|---|---|---|
 | [`tpl_cycle_line.relation_labels.template.json`](tpl_cycle_line.relation_labels.template.json) | [`tpl_cycle_line · relation_labels`](../../../by_variable/md/tpl_cycle_line.relation_labels.md) | `FAMILY` | 5 | 5 | 0 | 0 | 0 |
-| [`code.journeyData.REL_HEAD_FALLBACK.template.json`](code.journeyData.REL_HEAD_FALLBACK.template.json) | [`code.journeyData.REL_HEAD_FALLBACK`](../../../by_variable/md/code.journeyData.REL_HEAD_FALLBACK.md) | `FAMILY` | 5 | 5 | 0 | 0 | 0 |
+| [`code.journeyData.REL_HEAD_FALLBACK.template.json`](code.journeyData.REL_HEAD_FALLBACK.template.json) | [`code.journeyData.REL_HEAD_FALLBACK`](../../../by_variable/md/rel_head_fallback.md) | `FAMILY` | 5 | 5 | 0 | 0 | 0 |
 | [`tpl_depth.TEMPLATED.rescue.template.json`](tpl_depth.TEMPLATED.rescue.template.json) | [`tpl_depth · TEMPLATED · rescue`](../../../by_variable/md/tpl_depth.TEMPLATED.rescue.md) | `FAMILY` | 15 | 12 | 0 | 0 | 3 |
 | [`tpl_ladder.function_plain.template.json`](tpl_ladder.function_plain.template.json) | [`tpl_ladder · function_plain`](../../../by_variable/md/tpl_ladder.function_plain.md) | `FAMILY` | 5 | 5 | 0 | 0 | 0 |
 | [`tpl_ladder.function_short.template.json`](tpl_ladder.function_short.template.json) | [`tpl_ladder · function_short`](../../../by_variable/md/tpl_ladder.function_short.md) | `FAMILY` | 5 | 5 | 0 | 0 | 0 |
@@ -108,8 +108,8 @@ One file for each variable whose axis has its folder here. A template holds a sl
 | [`tpl_ladder.need_phrase.template.json`](tpl_ladder.need_phrase.template.json) | [`tpl_ladder · need_phrase`](../../../by_variable/md/tpl_ladder.need_phrase.md) | `FAMILY` | 5 | 5 | 0 | 0 | 0 |
 | [`tpl_type.mode.template.json`](tpl_type.mode.template.json) | [`tpl_type · mode`](../../../by_variable/md/tpl_type.mode.md) | `FAMILY` | 5 | 5 | 0 | 0 | 0 |
 | [`icon.fn.template.json`](icon.fn.template.json) | [`icon.fn`](../../../by_variable/md/icon.fn.md) | `FAMILY` | 5 | 5 | 0 | 0 | 0 |
-| [`code.dailyGuidance.RELATIONS.template.json`](code.dailyGuidance.RELATIONS.template.json) | [`code.dailyGuidance.RELATIONS`](../../../by_variable/md/code.dailyGuidance.RELATIONS.md) | `FAMILY` | 40 | 40 | 0 | 0 | 0 |
-| [`code.k2.K2_FUNCTIONS.template.json`](code.k2.K2_FUNCTIONS.template.json) | [`code.k2.K2_FUNCTIONS`](../../../by_variable/md/code.k2.K2_FUNCTIONS.md) | `FAMILY` | 5 | 5 | 0 | 0 | 0 |
-| [`code.EnergyJourney.RelationMark.template.json`](code.EnergyJourney.RelationMark.template.json) | [`code.EnergyJourney.RelationMark`](../../../by_variable/md/code.EnergyJourney.RelationMark.md) | `FAMILY` | 5 | 5 | 0 | 0 | 0 |
-| [`code.chaptersResolve.FN_WORD.template.json`](code.chaptersResolve.FN_WORD.template.json) | [`code.chaptersResolve.FN_WORD`](../../../by_variable/md/code.chaptersResolve.FN_WORD.md) | `FAMILY` | 5 | 5 | 0 | 0 | 0 |
-| [`code.depthResolve.FAMILY_NOUN.template.json`](code.depthResolve.FAMILY_NOUN.template.json) | [`code.depthResolve.FAMILY_NOUN`](../../../by_variable/md/code.depthResolve.FAMILY_NOUN.md) | `FAMILY` | 5 | 5 | 0 | 0 | 0 |
+| [`code.dailyGuidance.RELATIONS.template.json`](code.dailyGuidance.RELATIONS.template.json) | [`code.dailyGuidance.RELATIONS`](../../../by_variable/md/day_relation.md) | `FAMILY` | 40 | 40 | 0 | 0 | 0 |
+| [`code.k2.K2_FUNCTIONS.template.json`](code.k2.K2_FUNCTIONS.template.json) | [`code.k2.K2_FUNCTIONS`](../../../by_variable/md/function_label.md) | `FAMILY` | 5 | 5 | 0 | 0 | 0 |
+| [`code.EnergyJourney.RelationMark.template.json`](code.EnergyJourney.RelationMark.template.json) | [`code.EnergyJourney.RelationMark`](../../../by_variable/md/relation_mark.md) | `FAMILY` | 5 | 5 | 0 | 0 | 0 |
+| [`code.chaptersResolve.FN_WORD.template.json`](code.chaptersResolve.FN_WORD.template.json) | [`code.chaptersResolve.FN_WORD`](../../../by_variable/md/fn_word.md) | `FAMILY` | 5 | 5 | 0 | 0 | 0 |
+| [`code.depthResolve.FAMILY_NOUN.template.json`](code.depthResolve.FAMILY_NOUN.template.json) | [`code.depthResolve.FAMILY_NOUN`](../../../by_variable/md/family_noun.md) | `FAMILY` | 5 | 5 | 0 | 0 | 0 |

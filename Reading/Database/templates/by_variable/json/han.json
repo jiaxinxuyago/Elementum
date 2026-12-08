@@ -1,0 +1,108 @@
+{
+  "$variable": "han",
+  "generated_note": "GENERATED comparative pivot of the by_axis station: registry fields only, with __ore and TEMPLATED left out. The words live in by_axis/json and are edited in the md twins of by_axis/md, then synced with node tools/sync-md-to-station.mjs.",
+  "map": {
+    "note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+    "records": [
+      {
+        "station_key": "ELEMENT.han",
+        "kind": "variable",
+        "id": "code.journeyData.EL_HZ",
+        "type": "text.vocab",
+        "name": "Element character (木, 火, 土, 金, 水)",
+        "axis": "ELEMENT",
+        "count": 5,
+        "shown_as": "ELEMENT × 5",
+        "forms": 1,
+        "form_axis": null,
+        "alternates": 1,
+        "units": 5,
+        "written": 5,
+        "missing": 0,
+        "status": "live",
+        "source": {
+          "kind": "station",
+          "path": "ELEMENT/*.json",
+          "key": "candidates.han",
+          "also": [
+            "components/journey/journeyData.js:30 EL_HZ (The app reads this code copy until its B26 batch switches the screen.)",
+            "components/journey/EnergyJourney.jsx:25 HAN",
+            "components/journey/RunSequence.jsx:73 HAN"
+          ]
+        },
+        "flags": [
+          "NOT_IN_STATION"
+        ],
+        "flag_note": {
+          "NOT_IN_STATION": "The station holds the words (ELEMENT · han, B26 batch S1) and the content file carries them. No code reads them yet: the app reads its code copy, listed under source.also, until its B26 batch switches the screen."
+        },
+        "notes": "One id for the character of an element wherever a page prints it. The five characters are typed in three tables. The two pages that draw them read their own copies (HAN), not this table.",
+        "pages": [
+          "reading.dm.core",
+          "reading.energy"
+        ],
+        "new_since_beta1": true,
+        "fields": [
+          {
+            "page": "reading.dm.core",
+            "field": "Core energy: element name and character",
+            "shown": "Core energy: element name and character - code.journeyData.EL_HZ - ELEMENT × 5",
+            "type": "text.vocab",
+            "from": "free",
+            "singleton": true,
+            "when": "the character beside the name",
+            "flags": [
+              "NOT_IN_STATION"
+            ]
+          },
+          {
+            "page": "reading.energy",
+            "field": "Energy tile: element name and character",
+            "shown": "Energy tile: element name and character - code.journeyData.EL_HZ - ELEMENT × 5",
+            "type": "text.vocab",
+            "from": "free",
+            "singleton": true,
+            "when": "the character beside the name",
+            "flags": [
+              "NOT_IN_STATION"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "axes": {
+    "ELEMENT": [
+      {
+        "id": "metal",
+        "key": "金",
+        "canonical_name": null,
+        "value": "金"
+      },
+      {
+        "id": "earth",
+        "key": "土",
+        "canonical_name": null,
+        "value": "土"
+      },
+      {
+        "id": "wood",
+        "key": "木",
+        "canonical_name": null,
+        "value": "木"
+      },
+      {
+        "id": "water",
+        "key": "水",
+        "canonical_name": null,
+        "value": "水"
+      },
+      {
+        "id": "fire",
+        "key": "火",
+        "canonical_name": null,
+        "value": "火"
+      }
+    ]
+  }
+}

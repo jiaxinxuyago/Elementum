@@ -1,0 +1,157 @@
+{
+  "$variable": "best_hours",
+  "generated_note": "GENERATED comparative pivot of the by_axis station: registry fields only, with __ore and TEMPLATED left out. The words live in by_axis/json and are edited in the md twins of by_axis/md, then synced with node tools/sync-md-to-station.mjs.",
+  "map": {
+    "note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+    "records": [
+      {
+        "station_key": "ELEMENT.best_hours",
+        "kind": "variable",
+        "id": "code.dailyGuidance.ELEMENT_HOURS",
+        "type": "text.vocab",
+        "name": "Best hours of a day by its element, sent to the Mentor",
+        "axis": "ELEMENT",
+        "count": 5,
+        "shown_as": "ELEMENT × 5",
+        "forms": 6,
+        "form_axis": "PART",
+        "alternates": 1,
+        "units": 30,
+        "written": 30,
+        "missing": 0,
+        "status": "live",
+        "source": {
+          "kind": "station",
+          "path": "ELEMENT/*.json",
+          "key": "candidates.best_hours",
+          "also": [
+            "content/dailyGuidance.js:141 ELEMENT_HOURS (The app reads this code copy until its B26 batch switches the screen.)"
+          ]
+        },
+        "flags": [
+          "NOT_IN_STATION"
+        ],
+        "flag_note": {
+          "NOT_IN_STATION": "The station holds the words (ELEMENT · best_hours, B26 batch S1) and the content file carries them. No code reads them yet: the app reads its code copy, listed under source.also, until its B26 batch switches the screen."
+        },
+        "notes": "Mentor context under ruling 16: sent to the model and never drawn. 30 units: three windows an element, a time and a line each. Sent to the Mentor as bestHours (components/dashboard/consultantPayload.js:106) and never drawn.",
+        "pages": [
+          "guidance.mentor"
+        ],
+        "new_since_beta1": true,
+        "fields": [
+          {
+            "page": "guidance.mentor",
+            "field": "Mentor context (sent to the model, never drawn)",
+            "shown": "Mentor context (sent to the model, never drawn) - code.dailyGuidance.ELEMENT_HOURS - ELEMENT × 5",
+            "type": "text.vocab",
+            "from": "advisor",
+            "when": "today's best hours, by today's element",
+            "flags": [
+              "NOT_IN_STATION"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "axes": {
+    "ELEMENT": [
+      {
+        "id": "metal",
+        "key": "金",
+        "canonical_name": null,
+        "value": [
+          {
+            "time": "5–7 AM",
+            "line": "Sharpest clarity — decide"
+          },
+          {
+            "time": "3–5 PM",
+            "line": "Peak precision — execute"
+          },
+          {
+            "time": "9–11 PM",
+            "line": "Refine, then rest"
+          }
+        ]
+      },
+      {
+        "id": "earth",
+        "key": "土",
+        "canonical_name": null,
+        "value": [
+          {
+            "time": "7–9 AM",
+            "line": "Ground the day"
+          },
+          {
+            "time": "1–3 PM",
+            "line": "Steady work — build and hold"
+          },
+          {
+            "time": "7–9 PM",
+            "line": "Settle and consolidate"
+          }
+        ]
+      },
+      {
+        "id": "wood",
+        "key": "木",
+        "canonical_name": null,
+        "value": [
+          {
+            "time": "5–7 AM",
+            "line": "Rising — plan and set intention"
+          },
+          {
+            "time": "11 AM–1 PM",
+            "line": "Peak growth — start the new thing"
+          },
+          {
+            "time": "7–9 PM",
+            "line": "Wind down — let ideas root"
+          }
+        ]
+      },
+      {
+        "id": "water",
+        "key": "水",
+        "canonical_name": null,
+        "value": [
+          {
+            "time": "5–7 AM",
+            "line": "Quiet planning"
+          },
+          {
+            "time": "9–11 PM",
+            "line": "Peak flow — reflect and connect"
+          },
+          {
+            "time": "11 PM–1 AM",
+            "line": "Deep rest — let it move"
+          }
+        ]
+      },
+      {
+        "id": "fire",
+        "key": "火",
+        "canonical_name": null,
+        "value": [
+          {
+            "time": "7–9 AM",
+            "line": "Planning window"
+          },
+          {
+            "time": "11 AM–1 PM",
+            "line": "Peak Fire — act boldly"
+          },
+          {
+            "time": "9–11 PM",
+            "line": "Wind down, integrate"
+          }
+        ]
+      }
+    ]
+  }
+}

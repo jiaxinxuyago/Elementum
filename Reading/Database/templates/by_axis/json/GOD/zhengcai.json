@@ -46,6 +46,16 @@
       "appetite": "value, growth, and the things worth having",
       "notAlone": "not money alone, but everything you treat as worth acquiring and tending"
     },
+    "gloss": "careful keeping",
+    "persona_reading": {
+      "ledeTail": "the one who builds value slowly and refuses to let it slip",
+      "r": [
+        "You hold what you gather. Worth, for you, is tended over time — accrued in steady increments, compounded, rarely gambled. Where others chase the windfall, you trust the slow ledger: the thing that grows because you kept showing up for it.",
+        "This is the quiet engine behind your security. It makes you dependable with what matters and slow to part with it — sometimes slower than the moment deserves."
+      ],
+      "pull": "“Enough” is a number you can actually name — and you’re nearly always building toward it.",
+      "x": "Put your hand on the long arc: the account that compounds, the craft that deepens, the bond that keeps. Notice the one place you’re holding so tightly it’s stopped growing."
+    },
     "__ore": {
       "note": "TG corpus — the K2 generation source (kept per REA_03 §2.4)",
       "rulingRealm": {
@@ -555,6 +565,16 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
       "date": "2026-12-04",
       "ruling": "Beta 1 content audit, final pass, item 4 (DR3-302)"
+    },
+    {
+      "field": "candidates.gloss",
+      "date": "2026-12-08",
+      "ruling": "Owner Q31, Q33 and Q35 (7 December 2026), B26 batch S1: the station holds the words of code.depthResolve.GLOSS, copied from Elementum_App/src/components/reading/depthResolve.js GLOSS. The app reads that code copy until its B26 batch switches the screen."
+    },
+    {
+      "field": "candidates.persona_reading",
+      "date": "2026-12-08",
+      "ruling": "Owner Q31, Q33 and Q35 (7 December 2026), B26 batch S1: the station holds the words of code.facesContent.PERSONA_READING, copied from Elementum_App/src/content/reading/facesContent.js PERSONA_READING. The app reads that code copy until its B26 batch switches the screen."
     }
   ],
   "__ore": {

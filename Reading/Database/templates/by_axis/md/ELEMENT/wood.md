@@ -18,3 +18,11 @@
 |---|---|
 | `energy_tile_hook` · read-only | What your blade is for. |
 | `energy_tile_tag` · read-only | Growth · the upward push |
+| `han` | 木 |
+| `name` | Wood |
+| `best_hours[0].time` | 5–7 AM |
+| `best_hours[0].line` | Rising — plan and set intention |
+| `best_hours[1].time` | 11 AM–1 PM |
+| `best_hours[1].line` | Peak growth — start the new thing |
+| `best_hours[2].time` | 7–9 PM |
+| `best_hours[2].line` | Wind down — let ideas root |

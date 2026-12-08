@@ -20,3 +20,16 @@
 | `shadow_noun` · read-only | Cage |
 | `family_line` · read-only | This is what feeds and backs you. It is the support and learning you run on. |
 | `family_key` · read-only | resource |
+| `rel_head_fallback` | {El} feeds {the archetype} |
+| `day_relation.label` | A day that supports you |
+| `day_relation.narrative` | Today's {today} energy is the one that feeds your {dm} nature, the current your chart draws strength from. Days like this restore more than they demand. Learn, consolidate, let a decision settle before you act on it. What takes root today tends to hold. |
+| `day_relation.doThis[0]` | Learn something that deepens what you already do |
+| `day_relation.doThis[1]` | Consolidate — close loops rather than open new ones |
+| `day_relation.doThis[2]` | Accept support that is genuinely offered |
+| `day_relation.avoid[0]` | Over-preparing as a way of delaying the move |
+| `day_relation.avoid[1]` | Leaning on comfort past the point it serves you |
+| `day_relation.avoid[2]` | Forcing a decision the day would rather let settle |
+| `function_label` | Mind |
+| `relation_mark` | {El} feeds you |
+| `fn_word` | thinking and support |
+| `family_noun` | what you think |

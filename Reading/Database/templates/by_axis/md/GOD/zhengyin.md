@@ -39,6 +39,12 @@
 | `family_clause` · read-only | the ground you’re built on |
 | `family_element.appetite` · read-only | learning, care, and the roots that steady you |
 | `family_element.notAlone` · read-only | not comfort alone, but everything that feeds and restores you |
+| `gloss` | shelter and learning |
+| `persona_reading.ledeTail` | the one who learns deeply and is held by roots that run quiet and long |
+| `persona_reading.r[0]` | You take things in and keep them. Knowledge, care, the steadying presence of people who wish you well — none of it is wasted on you; it settles into ground you can stand on later. You’re the one who reads to the end, who remembers, who is nourished by what others rush past. |
+| `persona_reading.r[1]` | This is the root beneath your composure. It makes you patient and hard to rattle — though roots that only ever take in can grow reluctant to move, waiting to feel ready before they begin. |
+| `persona_reading.pull` | You are steadier than you know, and you know more than you let on. |
+| `persona_reading.x` | Trust the slow accrual — the study, the mentor, the long relationship — where depth is the point. Notice where “not ready yet” has quietly become a place to hide. |
 | `ruling_domains[0]` · read-only | Family |
 | `ruling_domains[1]` · read-only | Mind |
 | `ruling_domains[2]` · read-only | Health |

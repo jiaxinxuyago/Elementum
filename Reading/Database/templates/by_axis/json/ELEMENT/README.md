@@ -4,7 +4,7 @@
 
 Written and missing are the map's own count. See `Reading/Database/datamap/README.md` for the day it was taken and how to recount.
 
-**Existing axis.** This folder is the station home of the class. None of its 14 variables sits in the files of this folder: the tables below say where each lives. What the files of this folder do hold (retired fields, keys, variables of other classes) is listed at the foot of this card. This card is the map of what the folder holds.
+**Existing axis.** This folder is the station home of the class. 3 of its 14 variables sit in the files of this folder. The tables below say where the others live. The station files are the place to edit. This card is the map of what the folder holds.
 
 |   |   |
 |---|---|
@@ -28,9 +28,9 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Variable | Name | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Lives today | Pages that draw it |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | [`tpl_ladder · element_heading`](../../../by_variable/md/tpl_ladder.element_heading.md) | Element heading | text.vocab | ELEMENT × 5 | 1 | 1 | 5 | 5 | 0 | live | station: `TEMPLATED/tpl_ladder.json`, key `element_heading` | revelation.story.who, reading.daymaster.sign, reading.dm.core |
-| [`code.journeyData.EL_HZ`](../../../by_variable/md/code.journeyData.EL_HZ.md) | Element character (木, 火, 土, 金, 水) | text.vocab | ELEMENT × 5 | 1 | 1 | 5 | 5 | 0 | live | code: `src/components/journey/journeyData.js`, EL_HZ. Also in: components/journey/EnergyJourney.jsx:25 HAN. components/journey/RunSequence.jsx:73 HAN | reading.dm.core, reading.energy |
-| [`code.archetypeSchema.ELEMENTS`](../../../by_variable/md/code.archetypeSchema.ELEMENTS.md) | Name of an element (Wood, Fire, Earth, Metal, Water) | text.vocab | ELEMENT × 5 | 1 | 1 | 5 | 5 | 0 | live | code: `src/contract/archetypeSchema.js`, ELEMENTS. Also in: components/journey/journeyData.js:29 EL_NAME (what the reading pages print). engine/calculator.js:32 STEM_ELEM (what the Almanac reads) | revelation.naming, revelation.story.energy, revelation.story.model, revelation.story.rx, revelation.story.who, reading.catalogue and 57 more |
-| [`code.dailyGuidance.ELEMENT_HOURS`](../../../by_variable/md/code.dailyGuidance.ELEMENT_HOURS.md) | Best hours of a day by its element, sent to the Mentor | text.vocab | ELEMENT × 5 | 6 | 1 | 30 | 30 | 0 | live | code: `src/content/dailyGuidance.js`, ELEMENT_HOURS | guidance.mentor |
+| [`code.journeyData.EL_HZ`](../../../by_variable/md/han.md) | Element character (木, 火, 土, 金, 水) | text.vocab | ELEMENT × 5 | 1 | 1 | 5 | 5 | 0 | live | this folder: `ELEMENT/*.json`, key `han`. Also in: components/journey/journeyData.js:30 EL_HZ (The app reads this code copy until its B26 batch switches the screen.). components/journey/EnergyJourney.jsx:25 HAN. components/journey/RunSequence.jsx:73 HAN | reading.dm.core, reading.energy |
+| [`code.archetypeSchema.ELEMENTS`](../../../by_variable/md/name.md) | Name of an element (Wood, Fire, Earth, Metal, Water) | text.vocab | ELEMENT × 5 | 1 | 1 | 5 | 5 | 0 | live | this folder: `ELEMENT/*.json`, key `name`. Also in: contract/archetypeSchema.js:52 ELEMENTS (the five names are keys of the contract and the engine, which keep them. Owner Q35: the station holds the words. The app reads this code copy until its B26 batch switches the screen.). components/journey/journeyData.js:29 EL_NAME (what the reading pages print). engine/calculator.js:32 STEM_ELEM (what the Almanac reads) | revelation.naming, revelation.story.energy, revelation.story.model, revelation.story.rx, revelation.story.who, reading.catalogue and 57 more |
+| [`code.dailyGuidance.ELEMENT_HOURS`](../../../by_variable/md/best_hours.md) | Best hours of a day by its element, sent to the Mentor | text.vocab | ELEMENT × 5 | 6 | 1 | 30 | 30 | 0 | live | this folder: `ELEMENT/*.json`, key `best_hours`. Also in: content/dailyGuidance.js:141 ELEMENT_HOURS (The app reads this code copy until its B26 batch switches the screen.) | guidance.mentor |
 
 ### Metrics (5)
 
@@ -74,10 +74,10 @@ No table of the old map (REA_03 as it stood before the Beta 1 design, kept in th
 - [`icon.inline-el`](../../../by_variable/md/icon.inline-el.md) (icon, live): First run element sign (drawn inline)
 - [`image.year_element`](../../../by_variable/md/image.year_element.md) (image, live): Year element painting
 - [`image.dot_sign`](../../../by_variable/md/image.dot_sign.md) (image, live): Ink dot of an element
-- [`code.journeyData.EL_HZ`](../../../by_variable/md/code.journeyData.EL_HZ.md) (text.vocab, live): Element character (木, 火, 土, 金, 水)
+- [`code.journeyData.EL_HZ`](../../../by_variable/md/han.md) (text.vocab, live): Element character (木, 火, 土, 金, 水)
 - [`metric.relation.family`](../../../by_variable/md/metric.relation.family.md) (metric, live): Relation mark: how an energy stands to the Day Master (own, feeds you, shapes you, you feed, you shape)
-- [`code.archetypeSchema.ELEMENTS`](../../../by_variable/md/code.archetypeSchema.ELEMENTS.md) (text.vocab, live): Name of an element (Wood, Fire, Earth, Metal, Water)
-- [`code.dailyGuidance.ELEMENT_HOURS`](../../../by_variable/md/code.dailyGuidance.ELEMENT_HOURS.md) (text.vocab, live): Best hours of a day by its element, sent to the Mentor
+- [`code.archetypeSchema.ELEMENTS`](../../../by_variable/md/name.md) (text.vocab, live): Name of an element (Wood, Fire, Earth, Metal, Water)
+- [`code.dailyGuidance.ELEMENT_HOURS`](../../../by_variable/md/best_hours.md) (text.vocab, live): Best hours of a day by its element, sent to the Mentor
 - [`metric.period_mix.adds`](../../../by_variable/md/metric.period_mix.adds.md) (metric, live): What a period adds to the five energies (a plus on each element its sign carries)
 - [`derived.element_colour`](../../../by_variable/md/derived.element_colour.md) (derived, live): The colour of an element, used as a wash or a tick colour
 
@@ -109,9 +109,9 @@ One file for each variable whose axis has its folder here. A template holds a sl
 | [`icon.inline-el.template.json`](icon.inline-el.template.json) | [`icon.inline-el`](../../../by_variable/md/icon.inline-el.md) | `ELEMENT` | 5 | 5 | 0 | 0 | 0 |
 | [`image.year_element.template.json`](image.year_element.template.json) | [`image.year_element`](../../../by_variable/md/image.year_element.md) | `ELEMENT` | 5 | 5 | 0 | 0 | 0 |
 | [`image.dot_sign.template.json`](image.dot_sign.template.json) | [`image.dot_sign`](../../../by_variable/md/image.dot_sign.md) | `ELEMENT` | 5 | 5 | 0 | 0 | 0 |
-| [`code.journeyData.EL_HZ.template.json`](code.journeyData.EL_HZ.template.json) | [`code.journeyData.EL_HZ`](../../../by_variable/md/code.journeyData.EL_HZ.md) | `ELEMENT` | 5 | 5 | 0 | 0 | 0 |
+| [`code.journeyData.EL_HZ.template.json`](code.journeyData.EL_HZ.template.json) | [`code.journeyData.EL_HZ`](../../../by_variable/md/han.md) | `ELEMENT` | 5 | 5 | 0 | 0 | 0 |
 | [`metric.relation.family.template.json`](metric.relation.family.template.json) | [`metric.relation.family`](../../../by_variable/md/metric.relation.family.md) | `ELEMENT` | 5 | 0 | 5 | 0 | 0 |
-| [`code.archetypeSchema.ELEMENTS.template.json`](code.archetypeSchema.ELEMENTS.template.json) | [`code.archetypeSchema.ELEMENTS`](../../../by_variable/md/code.archetypeSchema.ELEMENTS.md) | `ELEMENT` | 5 | 5 | 0 | 0 | 0 |
-| [`code.dailyGuidance.ELEMENT_HOURS.template.json`](code.dailyGuidance.ELEMENT_HOURS.template.json) | [`code.dailyGuidance.ELEMENT_HOURS`](../../../by_variable/md/code.dailyGuidance.ELEMENT_HOURS.md) | `ELEMENT` | 30 | 30 | 0 | 0 | 0 |
+| [`code.archetypeSchema.ELEMENTS.template.json`](code.archetypeSchema.ELEMENTS.template.json) | [`code.archetypeSchema.ELEMENTS`](../../../by_variable/md/name.md) | `ELEMENT` | 5 | 5 | 0 | 0 | 0 |
+| [`code.dailyGuidance.ELEMENT_HOURS.template.json`](code.dailyGuidance.ELEMENT_HOURS.template.json) | [`code.dailyGuidance.ELEMENT_HOURS`](../../../by_variable/md/best_hours.md) | `ELEMENT` | 30 | 30 | 0 | 0 | 0 |
 | [`metric.period_mix.adds.template.json`](metric.period_mix.adds.template.json) | [`metric.period_mix.adds`](../../../by_variable/md/metric.period_mix.adds.md) | `ELEMENT` | 5 | 0 | 5 | 0 | 0 |
 | [`derived.element_colour.template.json`](derived.element_colour.template.json) | [`derived.element_colour`](../../../by_variable/md/derived.element_colour.md) | `ELEMENT` | 5 | 0 | 5 | 0 | 0 |

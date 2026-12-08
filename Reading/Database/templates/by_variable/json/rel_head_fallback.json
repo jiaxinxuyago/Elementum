@@ -1,0 +1,81 @@
+{
+  "$variable": "rel_head_fallback",
+  "generated_note": "GENERATED comparative pivot of the by_axis station: registry fields only, with __ore and TEMPLATED left out. The words live in by_axis/json and are edited in the md twins of by_axis/md, then synced with node tools/sync-md-to-station.mjs.",
+  "map": {
+    "note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+    "records": [
+      {
+        "station_key": "FAMILY.rel_head_fallback",
+        "kind": "variable",
+        "id": "code.journeyData.REL_HEAD_FALLBACK",
+        "type": "text.template",
+        "name": "Headline pattern of an energy, used where a pair has no headline",
+        "axis": "FAMILY",
+        "count": 5,
+        "shown_as": "FAMILY × 5",
+        "forms": 1,
+        "form_axis": null,
+        "alternates": 1,
+        "units": 5,
+        "written": 5,
+        "missing": 0,
+        "status": "dormant",
+        "waits_behind": "ELEMENT_PAIR.head and ELEMENT_PAIR.head_yin: all 25 pairs have both",
+        "source": {
+          "kind": "station",
+          "path": "FAMILY/*.json",
+          "key": "candidates.rel_head_fallback",
+          "also": [
+            "components/journey/journeyData.js:949 REL_HEAD_FALLBACK (read at line 973. The app reads this code copy until its B26 batch switches the screen.)"
+          ]
+        },
+        "flags": [
+          "AXIS_CHANGED",
+          "NOT_IN_STATION"
+        ],
+        "flag_note": {
+          "AXIS_CHANGED": "FAMILY: REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces. The code keys them five ways (K2_FUNCTIONS, FAMILY_FN, RELATION_LABELS, FN_OF_FAMILY, the chartDepth FAMILY map) and every page of the new design draws them as the five functions.",
+          "NOT_IN_STATION": "The station holds the words (FAMILY · rel_head_fallback, B26 batch S1) and the content file carries them. No code reads them yet: the app reads its code copy, listed under source.also, until its B26 batch switches the screen."
+        },
+        "notes": "Five patterns, one a tie of the energy to the Day Master. Slots: the element name and the archetype name. Dormant: it cannot show today and nobody needs to write for it. It waits behind ELEMENT_PAIR.head and ELEMENT_PAIR.head_yin: all 25 pairs have both.",
+        "pages": [],
+        "new_since_beta1": true,
+        "fields": []
+      }
+    ]
+  },
+  "axes": {
+    "FAMILY": [
+      {
+        "id": "core",
+        "key": "比劫",
+        "canonical_name": "Core",
+        "value": "{El} strengthens {the archetype}"
+      },
+      {
+        "id": "root",
+        "key": "印",
+        "canonical_name": "Root",
+        "value": "{El} feeds {the archetype}"
+      },
+      {
+        "id": "drive",
+        "key": "财",
+        "canonical_name": "Drive",
+        "value": "{El} is shaped by {the archetype}"
+      },
+      {
+        "id": "voice",
+        "key": "食伤",
+        "canonical_name": "Voice",
+        "value": "{El} draws from {the archetype}"
+      },
+      {
+        "id": "duty",
+        "key": "官杀",
+        "canonical_name": "Duty",
+        "value": "{El} shapes {the archetype}"
+      }
+    ]
+  }
+}

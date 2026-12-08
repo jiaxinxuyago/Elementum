@@ -161,6 +161,10 @@
    "contrast": "People see someone polished and composed. Inside, you are still finding what isn't quite right.",
    "self_nature": "Metal is your own element: the cut stone itself."
   },
+  "element_intro": {
+   "punch": "The Jewel is Yin Metal — the refined edge that reveals true worth.",
+   "expand": "Exacting and aesthetically certain, it senses quality the way others sense cold, and is never quite satisfied with what merely passes."
+  },
   "__ore": {
    "note": "legacy corpus carried as mining material (fates pending rulings incl. §7 #4 / provisional R4)",
    "ore_gifts_shadows_note": "MINED 2026-08-05 — the ore gifts/shadows were rewritten into the candidates-level tagged pools above (band-tier campaign block B); priors in git.",
@@ -485,7 +489,8 @@
   "gifts": "REVIVED 2026-10-27 from __ore (the Day Master page, one face per energy: a gift through a catalyst, a shadow through a friction)",
   "shadows": "REVIVED 2026-10-27 from __ore (the Day Master page, one face per energy: a gift through a catalyst, a shadow through a friction)",
   "energy_faces": "RETIRED 2026-11-14 (owner EF1 A): replaced on screen by the ladder (STEM.ladder, TEMPLATED tpl_ladder)",
-  "ladder": "RULED 2026-11-13 (owner P-辛 A; the Blade from V0–V9 A): the revelation's stem lines on the explanation ladder"
+  "ladder": "RULED 2026-11-13 (owner P-辛 A; the Blade from V0–V9 A): the revelation's stem lines on the explanation ladder",
+  "element_intro": "LIVE COPY 2026-12-08 (B26 S1): the words the Mentor is sent, from STEM_CARD_DATA. The older copy in __ore.elementIntro stays"
  },
  "__ore": {
   "retired_2026-11-29_yn1": {
@@ -498,6 +503,11 @@
    "date": "2026-11-29",
    "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
    "replaced": "1 line(s), see __ore.retired_2026-11-29_yn1"
+  },
+  {
+   "field": "candidates.element_intro",
+   "date": "2026-12-08",
+   "ruling": "Owner Q31, Q33 and Q35 (7 December 2026), B26 batch S1: the station holds the words of code.archetypeSource.STEM_CARD_DATA.elementIntro, copied from Elementum_App/src/content/archetypeSource.js STEM_CARD_DATA[stem].identity.elementIntro (the same words as candidates.__ore.elementIntro, which stays). The app reads that code copy until its B26 batch switches the screen."
   }
  ]
 }

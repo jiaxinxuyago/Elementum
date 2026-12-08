@@ -1,0 +1,115 @@
+{
+  "$variable": "relation_mark",
+  "generated_note": "GENERATED comparative pivot of the by_axis station: registry fields only, with __ore and TEMPLATED left out. The words live in by_axis/json and are edited in the md twins of by_axis/md, then synced with node tools/sync-md-to-station.mjs.",
+  "map": {
+    "note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+    "records": [
+      {
+        "station_key": "FAMILY.relation_mark",
+        "kind": "variable",
+        "id": "code.EnergyJourney.RelationMark",
+        "type": "text.template",
+        "name": "Caption of the relation mark (You feed Fire, Water feeds you, You shape Earth, Metal shapes you)",
+        "axis": "FAMILY",
+        "count": 5,
+        "shown_as": "FAMILY × 5",
+        "forms": 1,
+        "form_axis": null,
+        "alternates": 1,
+        "units": 5,
+        "written": 5,
+        "missing": 0,
+        "status": "live",
+        "source": {
+          "kind": "station",
+          "path": "FAMILY/*.json",
+          "key": "candidates.relation_mark",
+          "also": [
+            "components/journey/EnergyJourney.jsx:193 said (the caption, and the core form at line 189. A mark between two energies that are not the core keeps its words in JSX. The app reads this code copy until its B26 batch switches the screen.)"
+          ]
+        },
+        "flags": [
+          "AXIS_CHANGED",
+          "NOT_IN_STATION"
+        ],
+        "flag_note": {
+          "AXIS_CHANGED": "FAMILY: REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces. The code keys them five ways (K2_FUNCTIONS, FAMILY_FN, RELATION_LABELS, FN_OF_FAMILY, the chartDepth FAMILY map) and every page of the new design draws them as the five functions.",
+          "NOT_IN_STATION": "The station holds the words (FAMILY · relation_mark, B26 batch S1) and the content file carries them. No code reads them yet: the app reads its code copy, listed under source.also, until its B26 batch switches the screen."
+        },
+        "notes": "Five forms, one a relation. Slot: one element name. The census note that names tpl_cycle_line relation_labels as its source is not what the code reads (disputes_1.md).",
+        "pages": [
+          "reading.energy",
+          "reading.energy.own.nature",
+          "reading.sheet"
+        ],
+        "new_since_beta1": true,
+        "fields": [
+          {
+            "page": "reading.energy",
+            "field": "Energy tile: caption of the mark",
+            "shown": "Energy tile: caption of the mark - code.EnergyJourney.RelationMark - FAMILY × 5",
+            "type": "text.template",
+            "from": "free",
+            "flags": [
+              "NOT_IN_STATION"
+            ]
+          },
+          {
+            "page": "reading.energy.own.nature",
+            "field": "Nature card: caption of the mark",
+            "shown": "Nature card: caption of the mark - code.EnergyJourney.RelationMark - FAMILY × 5",
+            "type": "text.template",
+            "from": "free",
+            "flags": [
+              "NOT_IN_STATION"
+            ]
+          },
+          {
+            "page": "reading.sheet",
+            "field": "Card: caption of the mark",
+            "shown": "Card: caption of the mark - code.EnergyJourney.RelationMark - FAMILY × 5",
+            "type": "text.template",
+            "from": "free",
+            "flags": [
+              "NOT_IN_STATION"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "axes": {
+    "FAMILY": [
+      {
+        "id": "core",
+        "key": "比劫",
+        "canonical_name": "Core",
+        "value": "your own energy"
+      },
+      {
+        "id": "root",
+        "key": "印",
+        "canonical_name": "Root",
+        "value": "{El} feeds you"
+      },
+      {
+        "id": "drive",
+        "key": "财",
+        "canonical_name": "Drive",
+        "value": "You shape {El}"
+      },
+      {
+        "id": "voice",
+        "key": "食伤",
+        "canonical_name": "Voice",
+        "value": "You feed {El}"
+      },
+      {
+        "id": "duty",
+        "key": "官杀",
+        "canonical_name": "Duty",
+        "value": "{El} shapes you"
+      }
+    ]
+  }
+}

@@ -4,7 +4,7 @@
 
 Written and missing are the map's own count. See `Reading/Database/datamap/README.md` for the day it was taken and how to recount.
 
-**Existing axis.** This folder is the station home of the class. 11 of its 17 variables sit in the files of this folder. The tables below say where the others live. The station files are the place to edit. This card is the map of what the folder holds.
+**Existing axis.** This folder is the station home of the class. 12 of its 17 variables sit in the files of this folder. The tables below say where the others live. The station files are the place to edit. This card is the map of what the folder holds.
 
 |   |   |
 |---|---|
@@ -38,7 +38,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | [`STEM.yourNature_desc`](../../../by_variable/md/yourNature_desc.md) | Your nature, the Day Master baseline | text.reading | STEM × 10 | 1 | 1 | 10 | 10 | 0 | live | this folder: `STEM/*.json`, key `yourNature_desc` | reading.daymaster.claims, reading.dm.condition, reading.dm.core |
 | [`STEM.dm_overview`](../../../by_variable/md/dm_overview.md) | Day Master overview (the sign) | text.reading | STEM × 10 | 1 | 1 | 10 | 10 | 0 | live | this folder: `STEM/*.json`, key `dm_overview` | reading.daymaster.sign, reading.dm.who |
 | [`STEM.ladder`](../../../by_variable/md/ladder.md) | The Day Master's own rows of the explanation ladder | text.reading | STEM × 10 | 6 | 1 | 63 | 63 | 0 | live | this folder: `STEM/*.json`, key `ladder` | revelation.naming, revelation.story.rx, revelation.story.who, reading.daymaster.claims, reading.daymaster.five, reading.daymaster.head and 8 more |
-| [`code.archetypeSource.STEM_CARD_DATA.elementIntro`](../../../by_variable/md/code.archetypeSource.STEM_CARD_DATA.elementIntro.md) | Element intro of the Day Master sent to the Mentor | text.reading | STEM × 10 | 2 | 1 | 20 | 20 | 0 | live | code: `src/content/archetypeSource.js`, STEM_CARD_DATA[stem].identity.elementIntro | guidance.mentor |
+| [`code.archetypeSource.STEM_CARD_DATA.elementIntro`](../../../by_variable/md/element_intro.md) | Element intro of the Day Master sent to the Mentor | text.reading | STEM × 10 | 2 | 1 | 20 | 20 | 0 | live | this folder: `STEM/*.json`, key `element_intro`. Also in: content/archetypeSource.js:37 STEM_CARD_DATA (each stem's identity.elementIntro, sent to the Mentor by components/dashboard/consultantPayload.js:148. The station's older copy in __ore.elementIntro stays. The app reads this code copy until its B26 batch switches the screen.) | guidance.mentor |
 
 ### Pictures (4)
 
@@ -141,5 +141,5 @@ One file for each variable whose axis has its folder here. A template holds a sl
 | [`image.dm_stage.template.json`](image.dm_stage.template.json) | [`image.dm_stage`](../../../by_variable/md/image.dm_stage.md) | `STEM` | 10 | 10 | 0 | 0 | 0 |
 | [`image.stem_seal.template.json`](image.stem_seal.template.json) | [`image.stem_seal`](../../../by_variable/md/image.stem_seal.md) | `STEM` | 10 | 10 | 0 | 0 | 0 |
 | [`image.stem_medallion.template.json`](image.stem_medallion.template.json) | [`image.stem_medallion`](../../../by_variable/md/image.stem_medallion.md) | `STEM` | 10 | 10 | 0 | 0 | 0 |
-| [`code.archetypeSource.STEM_CARD_DATA.elementIntro.template.json`](code.archetypeSource.STEM_CARD_DATA.elementIntro.template.json) | [`code.archetypeSource.STEM_CARD_DATA.elementIntro`](../../../by_variable/md/code.archetypeSource.STEM_CARD_DATA.elementIntro.md) | `STEM` | 20 | 20 | 0 | 0 | 0 |
+| [`code.archetypeSource.STEM_CARD_DATA.elementIntro.template.json`](code.archetypeSource.STEM_CARD_DATA.elementIntro.template.json) | [`code.archetypeSource.STEM_CARD_DATA.elementIntro`](../../../by_variable/md/element_intro.md) | `STEM` | 20 | 20 | 0 | 0 | 0 |
 | [`derived.dm_name.template.json`](derived.dm_name.template.json) | [`derived.dm_name`](../../../by_variable/md/derived.dm_name.md) | `STEM` | 10 | 0 | 10 | 0 | 0 |

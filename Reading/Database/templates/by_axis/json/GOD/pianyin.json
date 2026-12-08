@@ -46,6 +46,16 @@
       "appetite": "insight, the oblique, and understanding that transmutes",
       "notAlone": "not comfort alone, but everything that feeds and restores you"
     },
+    "gloss": "strange knowledge",
+    "persona_reading": {
+      "ledeTail": "the one who turns the strange and the unwanted into understanding",
+      "r": [
+        "You feed on the oblique. Insight arrives for you sideways — from the odd source, the dropped remark, the thing everyone else stepped over — and you have a knack for turning raw, unpromising material into sense. Understanding rarely comes on cue; it comes when it comes, and it’s usually worth the wait.",
+        "This is the ground your edge is forged on. It makes you original and quietly self-sufficient — though the same inward turn can tip into over-thinking, or into feeding yourself so privately that nothing gets out."
+      ],
+      "pull": "You make meaning from what others discard — and sometimes forget to share it.",
+      "x": "Give it strange problems and let it wander; that’s where it earns its keep. Then set a deadline, because insight this good is wasted if it never leaves your head."
+    },
     "__ore": {
       "note": "TG corpus — the K2 generation source (kept per REA_03 §2.4)",
       "rulingRealm": {
@@ -495,6 +505,16 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
       "date": "2026-12-04",
       "ruling": "Beta 1 content audit, final pass, item 4 (DR3-244)"
+    },
+    {
+      "field": "candidates.gloss",
+      "date": "2026-12-08",
+      "ruling": "Owner Q31, Q33 and Q35 (7 December 2026), B26 batch S1: the station holds the words of code.depthResolve.GLOSS, copied from Elementum_App/src/components/reading/depthResolve.js GLOSS. The app reads that code copy until its B26 batch switches the screen."
+    },
+    {
+      "field": "candidates.persona_reading",
+      "date": "2026-12-08",
+      "ruling": "Owner Q31, Q33 and Q35 (7 December 2026), B26 batch S1: the station holds the words of code.facesContent.PERSONA_READING, copied from Elementum_App/src/content/reading/facesContent.js PERSONA_READING. The app reads that code copy until its B26 batch switches the screen."
     }
   ]
 }

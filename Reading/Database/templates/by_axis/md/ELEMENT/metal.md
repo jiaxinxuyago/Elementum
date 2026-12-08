@@ -18,3 +18,11 @@
 |---|---|
 | `energy_tile_hook` · read-only | Your core — precision before intention. |
 | `energy_tile_tag` · read-only | Refinement · the edge |
+| `han` | 金 |
+| `name` | Metal |
+| `best_hours[0].time` | 5–7 AM |
+| `best_hours[0].line` | Sharpest clarity — decide |
+| `best_hours[1].time` | 3–5 PM |
+| `best_hours[1].line` | Peak precision — execute |
+| `best_hours[2].time` | 9–11 PM |
+| `best_hours[2].line` | Refine, then rest |

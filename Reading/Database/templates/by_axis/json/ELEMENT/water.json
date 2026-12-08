@@ -12,6 +12,39 @@
   "status_note": "interim copy — target grain is ELEMENT_GOD per the K2 pass",
   "candidates": {
     "energy_tile_hook": "Where your edge learns to flow.",
-    "energy_tile_tag": "Flow · the descent"
-  }
+    "energy_tile_tag": "Flow · the descent",
+    "han": "水",
+    "name": "Water",
+    "best_hours": [
+      {
+        "time": "5–7 AM",
+        "line": "Quiet planning"
+      },
+      {
+        "time": "9–11 PM",
+        "line": "Peak flow — reflect and connect"
+      },
+      {
+        "time": "11 PM–1 AM",
+        "line": "Deep rest — let it move"
+      }
+    ]
+  },
+  "$provenance": [
+    {
+      "field": "candidates.han",
+      "date": "2026-12-08",
+      "ruling": "Owner Q31, Q33 and Q35 (7 December 2026), B26 batch S1: the station holds the words of code.journeyData.EL_HZ, copied from Elementum_App/src/components/journey/journeyData.js EL_HZ. The app reads that code copy until its B26 batch switches the screen."
+    },
+    {
+      "field": "candidates.name",
+      "date": "2026-12-08",
+      "ruling": "Owner Q31, Q33 and Q35 (7 December 2026), B26 batch S1: the station holds the words of code.archetypeSchema.ELEMENTS, copied from Elementum_App/src/contract/archetypeSchema.js ELEMENTS. The app reads that code copy until its B26 batch switches the screen."
+    },
+    {
+      "field": "candidates.best_hours",
+      "date": "2026-12-08",
+      "ruling": "Owner Q31, Q33 and Q35 (7 December 2026), B26 batch S1: the station holds the words of code.dailyGuidance.ELEMENT_HOURS, copied from Elementum_App/src/content/dailyGuidance.js ELEMENT_HOURS. The app reads that code copy until its B26 batch switches the screen."
+    }
+  ]
 }

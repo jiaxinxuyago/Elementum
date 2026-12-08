@@ -20,3 +20,16 @@
 | `shadow_noun` · read-only | Weight |
 | `family_line` · read-only | This is what tests and shapes you. It is the pressure and the duties you answer to. |
 | `family_key` · read-only | officer |
+| `rel_head_fallback` | {El} shapes {the archetype} |
+| `day_relation.label` | A day that presses |
+| `day_relation.narrative` | Today's {today} energy is the one that disciplines your chart, and it's live. The pressure isn't personal, it's structural. It selects for what holds. Work on the thing that's being measured, and leave the unmeasured for a softer day. |
+| `day_relation.doThis[0]` | Meet the standard head-on — structure rewards it today |
+| `day_relation.doThis[1]` | Bring discipline to the thing you have been avoiding |
+| `day_relation.doThis[2]` | Let the pressure refine the work, not rush it |
+| `day_relation.avoid[0]` | Pushing your conclusion through a system that has not made room for it |
+| `day_relation.avoid[1]` | Reading genuine pressure as a personal attack |
+| `day_relation.avoid[2]` | Committing under stress to something reversible later |
+| `function_label` | Order |
+| `relation_mark` | {El} shapes you |
+| `fn_word` | structure and pressure |
+| `family_noun` | what you answer to |

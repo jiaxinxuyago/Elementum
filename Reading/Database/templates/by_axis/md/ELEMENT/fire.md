@@ -18,3 +18,11 @@
 |---|---|
 | `energy_tile_hook` · read-only | The forge you borrow, never own. |
 | `energy_tile_tag` · read-only | Radiance · the rising heat |
+| `han` | 火 |
+| `name` | Fire |
+| `best_hours[0].time` | 7–9 AM |
+| `best_hours[0].line` | Planning window |
+| `best_hours[1].time` | 11 AM–1 PM |
+| `best_hours[1].line` | Peak Fire — act boldly |
+| `best_hours[2].time` | 9–11 PM |
+| `best_hours[2].line` | Wind down, integrate |

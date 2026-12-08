@@ -4,7 +4,7 @@
 
 Written and missing are the map's own count. See `Reading/Database/datamap/README.md` for the day it was taken and how to recount.
 
-**Existing axis.** This folder is the station home of the class. 3 of its 6 variables sit in the files of this folder. The tables below say where the others live. The station files are the place to edit. This card is the map of what the folder holds.
+**Existing axis.** This folder is the station home of the class. 5 of its 6 variables sit in the files of this folder. The tables below say where the others live. The station files are the place to edit. This card is the map of what the folder holds.
 
 |   |   |
 |---|---|
@@ -31,15 +31,15 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | [`GOD.adj_catalyst`](../../../by_variable/md/adj_catalyst.md) | Three trait words of a god, to grow (fallback) | text.vocab | GOD × 10 | 3 | 1 | 30 | 30 | 0 | dormant | this folder: `GOD/*.json`, key `adj_catalyst` | no page |
 | [`GOD.adj_friction`](../../../by_variable/md/adj_friction.md) | Three trait words of a god, to release (fallback) | text.vocab | GOD × 10 | 3 | 1 | 30 | 30 | 0 | dormant | this folder: `GOD/*.json`, key `adj_friction` | no page |
 | [`tpl_depth · GOD · missing`](../../../by_variable/md/tpl_depth.GOD.missing.md) | Missing god line | text.reading | GOD × 10 | 1 | 1 | 10 | 10 | 0 | live | station: `TEMPLATED/tpl_depth.json`, key `units["GOD bijian · missing"] and its family` | guidance.blueprint.runs |
-| [`code.depthResolve.GLOSS`](../../../by_variable/md/code.depthResolve.GLOSS.md) | Short gloss of a god, printed inside reading lines | text.vocab | GOD × 10 | 1 | 1 | 10 | 10 | 0 | dormant | code: `src/components/reading/depthResolve.js`, GLOSS | no page |
-| [`code.facesContent.PERSONA_READING`](../../../by_variable/md/code.facesContent.PERSONA_READING.md) | Persona reading sent to the Mentor | text.reading | GOD × 10 | 5 | 1 | 50 | 50 | 0 | live | code: `src/content/reading/facesContent.js`, PERSONA_READING | guidance.mentor |
+| [`code.depthResolve.GLOSS`](../../../by_variable/md/gloss.md) | Short gloss of a god, printed inside reading lines | text.vocab | GOD × 10 | 1 | 1 | 10 | 10 | 0 | dormant | this folder: `GOD/*.json`, key `gloss`. Also in: components/reading/depthResolve.js:43 GLOSS (The app reads this code copy until its B26 batch switches the screen.) | no page |
+| [`code.facesContent.PERSONA_READING`](../../../by_variable/md/persona_reading.md) | Persona reading sent to the Mentor | text.reading | GOD × 10 | 5 | 1 | 50 | 50 | 0 | live | this folder: `GOD/*.json`, key `persona_reading`. Also in: content/reading/facesContent.js:73 PERSONA_READING (The app reads this code copy until its B26 batch switches the screen.) | guidance.mentor |
 
 ## New since the Beta 1 design (2)
 
 No table of the old map (REA_03 as it stood before the Beta 1 design, kept in the archive copy) names these variables.
 
 - [`tpl_depth · GOD · missing`](../../../by_variable/md/tpl_depth.GOD.missing.md) (text.reading, live): Missing god line
-- [`code.depthResolve.GLOSS`](../../../by_variable/md/code.depthResolve.GLOSS.md) (text.vocab, dormant): Short gloss of a god, printed inside reading lines
+- [`code.depthResolve.GLOSS`](../../../by_variable/md/gloss.md) (text.vocab, dormant): Short gloss of a god, printed inside reading lines
 
 ## Obsolete here (38)
 
@@ -167,5 +167,5 @@ One file for each variable whose axis has its folder here. A template holds a sl
 | [`tpl_almanac.GOD.favours.template.json`](tpl_almanac.GOD.favours.template.json) | [`tpl_almanac · GOD · favours`](../../../by_variable/md/tpl_almanac.GOD.favours.md) | `GOD_DOMAIN_PERIOD_SIDE` | 120 | 120 | 0 | 0 | 0 |
 | [`tpl_depth.GOD.missing.template.json`](tpl_depth.GOD.missing.template.json) | [`tpl_depth · GOD · missing`](../../../by_variable/md/tpl_depth.GOD.missing.md) | `GOD` | 10 | 10 | 0 | 0 | 0 |
 | [`tpl_almanac.GOD.month_line.template.json`](tpl_almanac.GOD.month_line.template.json) | [`tpl_almanac · GOD · month_line`](../../../by_variable/md/tpl_almanac.GOD.month_line.md) | `GOD_DOMAIN_PERIOD_SIDE` | 60 | 0 | 0 | 60 | 0 |
-| [`code.depthResolve.GLOSS.template.json`](code.depthResolve.GLOSS.template.json) | [`code.depthResolve.GLOSS`](../../../by_variable/md/code.depthResolve.GLOSS.md) | `GOD` | 10 | 10 | 0 | 0 | 0 |
-| [`code.facesContent.PERSONA_READING.template.json`](code.facesContent.PERSONA_READING.template.json) | [`code.facesContent.PERSONA_READING`](../../../by_variable/md/code.facesContent.PERSONA_READING.md) | `GOD` | 50 | 50 | 0 | 0 | 0 |
+| [`code.depthResolve.GLOSS.template.json`](code.depthResolve.GLOSS.template.json) | [`code.depthResolve.GLOSS`](../../../by_variable/md/gloss.md) | `GOD` | 10 | 10 | 0 | 0 | 0 |
+| [`code.facesContent.PERSONA_READING.template.json`](code.facesContent.PERSONA_READING.template.json) | [`code.facesContent.PERSONA_READING`](../../../by_variable/md/persona_reading.md) | `GOD` | 50 | 50 | 0 | 0 | 0 |

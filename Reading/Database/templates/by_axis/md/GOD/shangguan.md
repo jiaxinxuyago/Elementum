@@ -39,6 +39,12 @@
 | `family_clause` · read-only | how you meet and remake the world |
 | `family_element.appetite` · read-only | brilliance, invention, and expression that bends the rules |
 | `family_element.notAlone` · read-only | not talent alone, but everything you shape and send outward |
+| `gloss` | sharp voice |
+| `persona_reading.ledeTail` | the one who dazzles precisely by refusing the given form |
+| `persona_reading.r[0]` | You shine when you break the mold. Talent, for you, isn’t quiet competence — it’s the flourish, the unexpected move, the answer no one asked for that turns out to be right. You’d rather be brilliant than correct, and often you’re both. |
+| `persona_reading.r[1]` | That spark wins rooms and moves work forward in leaps. It also unsettles the people whose job is to keep order — the same brilliance that impresses can read as defiance, and the friction is real. |
+| `persona_reading.pull` | You will not be told how, and that is both the gift and the bill. |
+| `persona_reading.x` | Aim the fireworks at problems that reward invention, where “because I said so” has failed everyone else. Spend a little of it on tact, so the work lands before the ego does. |
 | `ruling_domains[0]` · read-only | Mind |
 | `ruling_domains[1]` · read-only | Career |
 | `ruling_domains[2]` · read-only | Social |

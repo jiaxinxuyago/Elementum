@@ -12,6 +12,39 @@
   "status_note": "interim copy — target grain is ELEMENT_GOD per the K2 pass",
   "candidates": {
     "energy_tile_hook": "The forge you borrow, never own.",
-    "energy_tile_tag": "Radiance · the rising heat"
-  }
+    "energy_tile_tag": "Radiance · the rising heat",
+    "han": "火",
+    "name": "Fire",
+    "best_hours": [
+      {
+        "time": "7–9 AM",
+        "line": "Planning window"
+      },
+      {
+        "time": "11 AM–1 PM",
+        "line": "Peak Fire — act boldly"
+      },
+      {
+        "time": "9–11 PM",
+        "line": "Wind down, integrate"
+      }
+    ]
+  },
+  "$provenance": [
+    {
+      "field": "candidates.han",
+      "date": "2026-12-08",
+      "ruling": "Owner Q31, Q33 and Q35 (7 December 2026), B26 batch S1: the station holds the words of code.journeyData.EL_HZ, copied from Elementum_App/src/components/journey/journeyData.js EL_HZ. The app reads that code copy until its B26 batch switches the screen."
+    },
+    {
+      "field": "candidates.name",
+      "date": "2026-12-08",
+      "ruling": "Owner Q31, Q33 and Q35 (7 December 2026), B26 batch S1: the station holds the words of code.archetypeSchema.ELEMENTS, copied from Elementum_App/src/contract/archetypeSchema.js ELEMENTS. The app reads that code copy until its B26 batch switches the screen."
+    },
+    {
+      "field": "candidates.best_hours",
+      "date": "2026-12-08",
+      "ruling": "Owner Q31, Q33 and Q35 (7 December 2026), B26 batch S1: the station holds the words of code.dailyGuidance.ELEMENT_HOURS, copied from Elementum_App/src/content/dailyGuidance.js ELEMENT_HOURS. The app reads that code copy until its B26 batch switches the screen."
+    }
+  ]
 }

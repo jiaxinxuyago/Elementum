@@ -46,6 +46,16 @@
       "appetite": "making, voice, and the urge to put something into the world",
       "notAlone": "not talent alone, but everything you shape and send outward"
     },
+    "gloss": "ease and appetite",
+    "persona_reading": {
+      "ledeTail": "the one for whom making is play before it is ever work",
+      "r": [
+        "Things flow out of you without much strain. Ideas, warmth, the small pleasures of doing a thing well — they come easily, and you give them away gladly. For you, creation starts as play; the work is just the play taken seriously.",
+        "This ease is genuinely rare, and people feel it — you make rooms lighter and tables fuller. Its shadow is drift: when everything comes easily, it’s tempting to let the current carry you past the thing that would have been your best."
+      ],
+      "pull": "You’d make it anyway, whether or not anyone was watching.",
+      "x": "Follow the ease into real craft — pick one thing worth finishing and let the pleasure do the pulling. Guard against comfort so complete that you never test the edge of what you could do."
+    },
     "__ore": {
       "note": "TG corpus — the K2 generation source (kept per REA_03 §2.4)",
       "rulingRealm": {
@@ -523,6 +533,16 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
       "date": "2026-12-04",
       "ruling": "Beta 1 content audit, final pass, item 4 (DR3-300)"
+    },
+    {
+      "field": "candidates.gloss",
+      "date": "2026-12-08",
+      "ruling": "Owner Q31, Q33 and Q35 (7 December 2026), B26 batch S1: the station holds the words of code.depthResolve.GLOSS, copied from Elementum_App/src/components/reading/depthResolve.js GLOSS. The app reads that code copy until its B26 batch switches the screen."
+    },
+    {
+      "field": "candidates.persona_reading",
+      "date": "2026-12-08",
+      "ruling": "Owner Q31, Q33 and Q35 (7 December 2026), B26 batch S1: the station holds the words of code.facesContent.PERSONA_READING, copied from Elementum_App/src/content/reading/facesContent.js PERSONA_READING. The app reads that code copy until its B26 batch switches the screen."
     }
   ]
 }

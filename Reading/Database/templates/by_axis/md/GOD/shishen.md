@@ -39,6 +39,12 @@
 | `family_clause` · read-only | how you meet and remake the world |
 | `family_element.appetite` · read-only | making, voice, and the urge to put something into the world |
 | `family_element.notAlone` · read-only | not talent alone, but everything you shape and send outward |
+| `gloss` | ease and appetite |
+| `persona_reading.ledeTail` | the one for whom making is play before it is ever work |
+| `persona_reading.r[0]` | Things flow out of you without much strain. Ideas, warmth, the small pleasures of doing a thing well — they come easily, and you give them away gladly. For you, creation starts as play; the work is just the play taken seriously. |
+| `persona_reading.r[1]` | This ease is genuinely rare, and people feel it — you make rooms lighter and tables fuller. Its shadow is drift: when everything comes easily, it’s tempting to let the current carry you past the thing that would have been your best. |
+| `persona_reading.pull` | You’d make it anyway, whether or not anyone was watching. |
+| `persona_reading.x` | Follow the ease into real craft — pick one thing worth finishing and let the pleasure do the pulling. Guard against comfort so complete that you never test the edge of what you could do. |
 | `ruling_domains[0]` · read-only | Health |
 | `ruling_domains[1]` · read-only | Family |
 | `ruling_domains[2]` · read-only | Career |
