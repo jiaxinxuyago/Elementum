@@ -52,4 +52,11 @@ The year voice gate refused the line (`build-year-content.mjs --gate`, `scripts/
 
 ## Frozen
 
-Local commit 0219a979 in `scratchpad/wtS3`, rebased on origin/main 00eac32a (main moved by notes only since fbedeb41). Not pushed. After L0 lands: rebase, keep main's side of every generated file, rerun the twin tool, the four map steps, `build-reading-content.mjs` and `--check`, `scripts/proof.mjs`, and the dist compare.
+Two local commits in `scratchpad/wtS3`, f6c96f19 (the station words) and fe1bfd58 (the stars tool mend), rebased on origin/main fd3f7f8c (main moved by notes only since fbedeb41). Not pushed. After L0 lands: rebase, keep main's side of every generated file, rerun the twin tool, the four map steps, `build-reading-content.mjs` and `--check`, `scripts/proof.mjs`, and the dist compare.
+
+## The tools that write tpl_stars.json or tpl_domains.json (coordinator, after the first report)
+
+- `build-stars-content.mjs --adopt` dropped the S3 keys: it rebuilt `candidates` as `{ units, __ore }` (`scripts/tools-proof/prove-tools-before-mend.out.txt`). Mended (commit fe1bfd58): it keeps every key it does not own, in the candidates and at the top level, in its place. It still writes its own header fields and a `$provenance` row, as before.
+- Every mode, each on a clean scratch worktree (`scripts/tools-proof/prove-tools.sh`, out `prove-tools.out.txt`): stars default, `--check`, `--adopt` (a handoff of the station's own 287 units: the S3 keys byte for byte the same, units and `__ore` equal). Domains default and `--check`: tpl_domains.json and tpl_stars.json byte for byte the same (the tool writes only domains.js). Year default, `--check`, `--gate`, `--adopt`: both files byte for byte the same, and a probe key planted beside `units` in tpl_year.json is kept. `sync-md-to-station.mjs --dry` writes nothing, and the sync of an edit to `frames.read` writes that word, keeps the old word in `__ore`, and leaves the other S3 keys and the key order as they were.
+- Other writers: the one-off batch landers under `ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/{stars,domains}/` and `section-audit-2026-10-21/domains/apply-tweaks.mjs` load the whole file and write it back with their edits. None rebuilds `candidates`. They land finished batches and were read, not run.
+- Gates after the mend: `npm run check` exit 0 (eslint 0 errors, 91 warnings), map `--check` and content `--check` pass, build exit 0, the live dist byte for byte main's (`scripts/dist-diff.txt` empty), no DevBar, data-devbar or dataVarMap.
