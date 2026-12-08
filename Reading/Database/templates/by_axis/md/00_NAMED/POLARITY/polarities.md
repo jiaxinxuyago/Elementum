@@ -16,5 +16,5 @@
 
 | Key | Words |
 |---|---|
-| `energy_current.yang` · read-only: still shown from Elementum_App/src/components/dashboard/tabs/ProfileScreen.jsx, editable once its screen reads the content file | Forward / Yang |
-| `energy_current.yin` · read-only: still shown from Elementum_App/src/components/dashboard/tabs/ProfileScreen.jsx, editable once its screen reads the content file | Inward / Yin |
+| `energy_current.yang` · read-only: still shown from Elementum_App/src/components/dashboard/tabs/ProfileScreen.jsx, Elementum_App/src/components/onboarding/OnboardingSteps.jsx, Elementum_App/src/components/dashboard/CompatFriendSteps.jsx, Elementum_App/src/components/dashboard/CompatFriendB1.jsx, editable once its screen reads the content file | Forward / Yang |
+| `energy_current.yin` · read-only: still shown from Elementum_App/src/components/dashboard/tabs/ProfileScreen.jsx, Elementum_App/src/components/onboarding/OnboardingSteps.jsx, Elementum_App/src/components/dashboard/CompatFriendSteps.jsx, Elementum_App/src/components/dashboard/CompatFriendB1.jsx, editable once its screen reads the content file | Inward / Yin |
