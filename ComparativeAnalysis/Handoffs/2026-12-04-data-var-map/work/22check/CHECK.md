@@ -116,3 +116,51 @@ R3. The md check decides that a code copy holds a word if the word appears anywh
 - A full sync with no edits changes no byte.
 - `npm run build` exits 0. The live dist (no VITE_DEVTOOLS) is byte-identical (`diff -r`) to the cd2c9919 build, and has no DevBar, data-devbar or dataVarMap.
 - origin/main is now 2e461f8b, which adds only notes under work/22. `git merge-tree` with 9a5e3c3e is clean.
+
+## Third check (8 December, a0f85a68 on 4a4d818b)
+
+I checked in a fresh worktree of my own at a0f85a68. `git range-diff cd2c9919..9a5e3c3e 4a4d818b..fe3385ac` shows parts 1 to 4 unchanged (`=`). Part 5 holds the mends.
+
+### Verdict: PASS WITH NOTES
+
+No path I found loses a typed word or file. R1, R2 and R3 are closed. Every earlier reproduction and every fresh attack either keeps the change and names it, or settles it with a copy kept.
+
+### R1, R2, R3 rerun
+
+- **R1, the record deleted, with a note at the end of by_variable/md/gifts.md.** The md check exits 1 and names the missing record. The twin tool exits 1 and names gifts.md ("the record of written files is missing ... it may be a person's"). The map tool holds the page too, along with 181 pivots it cannot judge without the record (false alarms, but safe). The note survives. `--restore` keeps a copy and writes the record again.
+- **R1, rows for gifts.md and by_axis/md/STEM/README.md removed from the record, with notes in both.** The md check lists both as "sit where a tool writes, with no row". The sync and the twin tool hold both. Both notes survive.
+- **R2, the sync base deleted, with jia.md's header changed, a note added to yi.md and a word edited.** The sync refuses both read-only parts and shows the word as a clash. The twin tool holds both twins and exits 1. All three edits survive. `--keep md` then writes the word.
+- **R3, jia archetype_name set to "The Vine", gifts[0].phrase set to "Takes the lesson", and inscription changed.** Each of these words also exists elsewhere in the cited files. The md check now lists all five copies as "does not hold": archetypeSource.js names the old value ("it holds \"The Oak\""), UpgradeModal.jsx and WelcomeScreen.jsx are judged at their entries, and dmPools.js goes through `build-dm-pools --check`.
+- **False passes.** I edited all 4,304 words that have a copy in code at once. That gave 4,333 cited places, and every one came back "does not hold" (1,443) or "cannot verify" (2,890). None was judged "holds".
+
+### Fresh attacks
+
+- **Both record files deleted at once,** with a header edit, a word edit, a view note, an index note and a card note pending. Every tool exits 1. A tar taken before and after shows no byte of Reading or src changed, except that the map tool writes `_written_files.json` again from its own rows. Recovery works: `--keep md` writes the word, and `--restore` keeps 8 copies in `_archive/md_restored/2026-12-08/`. After that the md check and the map check are green.
+- **Corrupt record files.** I made `_written_files.json` invalid JSON (read as missing) and corrupted jia's row in `_sync_base.json` (skeleton hash and one word hash). jia's header and word edits and gifts.md's note are all held and named. Nothing is lost.
+- **A draft at a path a later run writes.** The owner wrote drafts at by_variable/md/zz_new.md and by_variable/json/zz_new.json, then a JSON change added the key `zz_new` to jia.json. The twin tool holds both drafts ("not in the record ... it may be a person's") and both survive.
+- **An md edit while another commit changed the station JSON.** I made a real commit in the worktree, then edited the md. The md edit of another word (gifts[1]) is written. The same word changed on both sides (gifts[2]) is a clash, and `--keep md` settles it. The JSON-only change (gifts[3]) reaches the md. The check is green.
+- **Earlier repros rerun.** For M1, the typed revert is synced. The `--keep json` md word goes to `__ore` as "md: name_zh". A row marked to write is filled: it reaches the content file, and "In all 184 units" drops to 183. The five read-only edits are refused, and the reformatted separator `| --- |` is now read as the same row. A full sync with no edits changes no byte.
+
+### The builder's open point: "cannot verify" prints and does not fail
+
+I accept it. Every place it cannot verify is still caught by the export check:
+- In the mass edit, all 21 variables with "cannot verify" places (fn_reading, carry, adj_chips, edge, POSITION.domains, CONDITION.reading and others) also have rows that `export-reading-templates --check` reports as OWED.
+- For a single word: one fn_reading line of 土_七杀 synced gives md check exit 0 with "cannot verify" for k2.js. Then export --check exits 1 with "OWED ELEMENT_GOD/土_七杀.json :: fn_reading", so `npm run check` stays red.
+Should fix: the "cannot verify" line should say which check still covers the copy. If the audit ever lists a variable with an unverifiable copy that no other check covers, the md check should fail for it.
+
+### Should fix
+
+- **A wrong message after a key settled with no base.** With the sync base missing, `--keep md` writes the word, which adds an Ore row to the JSON. The sync and the twin tool then say the owner changed a read-only part ("missing: | `retired_..md_edit.gifts[1].phrase` |") and tell them to put the line back. The change came from the JSON, not the owner. Nothing is lost, and `--restore` is the way out, but the advice is wrong. A missing record also holds every page the JSON change touches (corpus_review.html, the by_variable inscription pages) until `--restore` is run.
+- **A missing capital letter** in the copy line: `"The Vine". it holds "The Oak"`.
+
+### Notes
+
+- `--restore` writes everything held in one go. It keeps a whole copy of each file first, and the README says so.
+- With no record, the map tool holds 181 to 184 pivots it cannot judge (false alarms). One `--restore` clears them.
+
+### Gates at a0f85a68
+
+- The four map steps exit 0 and write 0. The content check is current and the md check is green.
+- `npm run check` exits 0 and writes nothing. eslint shows 0 errors and 91 warnings.
+- `npm run build` exits 0. The live dist (no VITE_DEVTOOLS) is byte-identical (`diff -r`) to the 4a4d818b build, and has no DevBar, data-devbar or dataVarMap.
+- origin/main is now 19131ce4, which only adds notes under work/22 and work/23. `git merge-tree` with a0f85a68 is clean.
