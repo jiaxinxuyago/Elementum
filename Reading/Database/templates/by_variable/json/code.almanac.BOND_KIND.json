@@ -21,26 +21,14 @@
       "path": "00_NAMED/EVENT_KIND/event_kinds.json",
       "key": "candidates.sign_zh",
       "also": [
-        "engine/almanac/index.js:41 BOND_KIND (its keys are the seven names, each with its kind. The app reads this code copy until its B26 batch switches the screen.)",
-        "engine/almanac/index.js:196 (伏吟, the type of the bond the Almanac engine writes for the exact return of a pillar. The year page prints the type of a landing)",
-        "engine/depth/chartDepth.js:205 (六合, the type branchBonds gives a bond: the string the year page prints)",
-        "engine/depth/chartDepth.js:206 (六冲, the type branchBonds gives a bond: the string the year page prints)",
-        "engine/depth/chartDepth.js:207 (六害, the type branchBonds gives a bond: the string the year page prints)",
-        "engine/depth/chartDepth.js:208 (刑, the type branchBonds gives a bond: the string the year page prints)",
-        "engine/depth/chartDepth.js:209 (自刑, the type branchBonds gives a bond: the string the year page prints)",
-        "engine/depth/chartDepth.js:215 (三合, the type branchBonds gives a bond: the string the year page prints)",
-        "engine/depth/chartDepth.js:216 (半合, the type branchBonds gives a bond: the string the year page prints)",
-        "engine/almanac/index.js:188 (六合 in a test of the type of a bond. A key of the engine, not printed from here. By owner Q35 it stays.)",
-        "engine/almanac/index.js:223 (伏吟 in a test of the type of a bond. A key of the engine, not printed from here. By owner Q35 it stays.)",
-        "components/reading/chaptersResolve.js:31 BOND_KIND (a table keyed by the names. A key of the engine, not printed from here. By owner Q35 it stays.)",
-        "components/reading/chaptersResolve.js:32 BOND_PRI (a table keyed by the names. A key of the engine, not printed from here. By owner Q35 it stays.)",
-        "components/reading/depthResolve.js:55 BOND_KEY (a table keyed by the names. A key of the engine, not printed from here. By owner Q35 it stays.)",
-        "components/reading/depthResolve.js:188 BOND_RANK (a table keyed by the names. A key of the engine, not printed from here. By owner Q35 it stays.)",
-        "components/reading/depthResolve.js:193 (刑 in a test or a bond made by the code. A key of the engine, not printed from here. By owner Q35 it stays.)",
-        "components/reading/depthResolve.js:197 (刑 in a test or a bond made by the code. A key of the engine, not printed from here. By owner Q35 it stays.)",
-        "components/reading/depthResolve.js:330 (自刑, 六合, 六冲, 六害, 刑 in a test or a bond made by the code. A key of the engine, not printed from here. By owner Q35 it stays.)",
-        "components/reading/depthResolve.js:335 (六冲, 刑, 六害, 自刑 in a test or a bond made by the code. A key of the engine, not printed from here. By owner Q35 it stays.)",
-        "engine/depth/season.js:41 (三合, 半合 in a test or a bond made by the code. A key of the engine, not printed from here. By owner Q35 it stays.)"
+        "engine/depth/chartDepth.js:205 (六合, the type branchBonds gives a bond: the string the year page prints. The app reads this code copy until its B26 batch switches the screen.)",
+        "engine/depth/chartDepth.js:206 (六冲, the type branchBonds gives a bond: the string the year page prints.)",
+        "engine/depth/chartDepth.js:207 (六害, the type branchBonds gives a bond: the string the year page prints.)",
+        "engine/depth/chartDepth.js:208 (刑, the type branchBonds gives a bond: the string the year page prints.)",
+        "engine/depth/chartDepth.js:209 (自刑, the type branchBonds gives a bond: the string the year page prints.)",
+        "engine/depth/chartDepth.js:215 (三合, the type branchBonds gives a bond: the string the year page prints.)",
+        "engine/depth/chartDepth.js:216 (半合, the type branchBonds gives a bond: the string the year page prints.)",
+        "engine/almanac/index.js:196 (伏吟, the type of the bond the Almanac engine writes for the exact return of a pillar, printed the same way)"
       ]
     },
     "flags": [
@@ -49,7 +37,7 @@
     "flag_note": {
       "SPECIAL_FAMILY": "EVENT_KIND: Computed from a period's branch against the chart."
     },
-    "notes": "Units 8 over 6 kinds: frame holds 半合 and 三合, punish holds 刑 and 伏吟. The others are 六合, 六冲, 六害, 自刑. B26 S8 (8 December 2026): the words moved into the station file beside the card of EVENT_KIND (owner Q34), read from the code by script, never retyped. The form of a word is the name the engine gives the bond (b.type), so a page reads the word of its kind and its type. The names stay keys of the engine (owner Q35). The same characters in other tables are other words: calculator.js detectPatterns (zh of a pattern of the chart, not printed), BlueprintFigures.jsx TIE_ZH and the bond label of depthResolve.js. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: engine/almanac/index.js, BOND_KIND keys, and 伏吟 at line 196.",
+    "notes": "Units 8 over 6 kinds: frame holds 半合 and 三合, punish holds 刑 and 伏吟. The others are 六合, 六冲, 六害, 自刑. B26 S8 (8 December 2026): the words moved into the station file beside the card of EVENT_KIND (owner Q34), read from the code by script, never retyped. The form of a word is the name the engine gives the bond (b.type), so a page reads the word of its kind and its type. The names stay keys of the engine (owner Q35): each place where a name is only a key, never printed, is under engine_keys, which the lock does not wait on. The same characters in other tables are other words: calculator.js detectPatterns (zh of a pattern of the chart, not printed), BlueprintFigures.jsx TIE_ZH and the bond label of depthResolve.js. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: engine/almanac/index.js, BOND_KIND keys, and 伏吟 at line 196.",
     "pages": [
       "almanac.year.measures.domain"
     ],
