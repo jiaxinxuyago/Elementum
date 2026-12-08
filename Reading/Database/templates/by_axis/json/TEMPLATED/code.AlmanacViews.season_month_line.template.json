@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.AlmanacViews.season_month_line, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:9f78c481359482a8665380f328af9022dbdf1f6b275b95b1a40dcb2631f30bd1",
-  "seal_parts": "9e038be8dc78feed2b0779bdbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc9352c6530c59a8f44adc7ed6e8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0f9d4ce189e8961ced5a3cbd74232d87d91a13ed07a3c203d6991490ff519c4c8d57d6d42a2d5f16267f9d43ee0c7aa2276d7497ac58a6de212ec5c5a33a56233dcd9b468346ff3b3c48518ba8c92a7811b108ef6b7f79a9aebbf71b128993eb0b6f70c7bac44eeff905289d24670c977",
+  "seal": "sha256:830118a4f0abc19b44a9aa47d05feba75c5178d639407cd835a36a53af35d1ab",
+  "seal_parts": "9e038be8dc78feed2b0779bdbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc9352c6530c59a8f44adc7ed6e8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0f9d4ce189e8961ced5a3cbd74232d87d91a13ed07a3c203d6991490ff519c4c8d57d6d42a2d5f16267f9d43ee0c7aa2276d7497ac58a6de212ec5c5a33a56233dcd9b468346ff3b3f6b89fe1c48518ba8c92a7811b108ef6b7f79a9aebbf71b128993eb0b6f70c7bac44eeff905289d24670c977",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -53,7 +53,8 @@
       "path": "TEMPLATED/tpl_almanac.json",
       "key": "candidates.season_month",
       "also": [
-        "components/dashboard/almanac/AlmanacViews.jsx:391 (Workings, the season card: brings, trace, none. The app reads this code copy until its B26 batch switches the screen.)"
+        "components/dashboard/almanac/AlmanacViews.jsx:391 (Workings, the season card: brings, trace, none. The app reads this code copy until its B26 batch switches the screen.)",
+        "components/dashboard/almanac/AlmanacViews.jsx:483 (AlmanacMonthOld, the season card of the older month page, the page the live site draws while DP2 is off: brings, trace, none)"
       ]
     }
   },

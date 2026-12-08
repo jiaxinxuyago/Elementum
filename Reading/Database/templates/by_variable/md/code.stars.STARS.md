@@ -19,10 +19,10 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Written | 38 |
 | Missing | 0 |
 | Status | live |
-| Lives today | station: `00_NAMED/STAR/stars.json`, key `name`. Also in: engine/depth/stars.js:27 STARS (en and zh of 17 stars. The app reads this code copy until its B26 batch switches the screen.). engine/depth/stars.js:66 DAY_PILLAR_STARS (kuigang). components/reading/depthResolve.js:53 STAR_NAME (kongwang, the Void) |
+| Lives today | station: `00_NAMED/STAR/stars.json`, key `name`. Also in: engine/depth/stars.js:27 STARS (en and zh of 17 stars. The app reads this code copy until its B26 batch switches the screen.). engine/depth/stars.js:66 DAY_PILLAR_STARS (kuigang). engine/depth/stars.js:104 kongwang (starsOf: the zh and en of the Empty Seat typed again where the engine builds the star of a chart). engine/depth/stars.js:115 kongwang (arrivingStars: the zh and en of the Empty Seat typed again where the engine builds an arriving star). components/reading/depthResolve.js:53 STAR_NAME (kongwang, the Void) |
 | New since the Beta 1 design | yes: the old map did not hold it |
 | Flags | none |
-| Notes | B26 S6 (8 December 2026): the words moved into the station file beside the card of STAR (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: engine/depth/stars.js, STARS[].en, STARS[].zh, DAY_PILLAR_STARS, and STAR_NAME in depthResolve.js. |
+| Notes | B26 S6 (8 December 2026): the words moved into the station file beside the card of STAR (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: engine/depth/stars.js, STARS[].en, STARS[].zh, DAY_PILLAR_STARS, and STAR_NAME in depthResolve.js. R3 mend (8 December 2026): engine/depth/stars.js:104 and 115 added to source.also, the Empty Seat typed again where the engine builds the star. |
 
 ## Fields that draw it
 

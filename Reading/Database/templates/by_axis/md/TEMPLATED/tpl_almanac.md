@@ -417,7 +417,7 @@
 | `ahead.year` · read-only: still shown from Elementum_App/src/components/dashboard/almanac/almanacResolve.js, editable once its screen reads the content file | {A} {element} year begins |
 | `ahead.gate` · read-only: still shown from Elementum_App/src/components/dashboard/almanac/almanacResolve.js, editable once its screen reads the content file | Your {gate} opens, at {age} |
 | `ahead.decade` · read-only: still shown from Elementum_App/src/components/dashboard/almanac/almanacResolve.js, editable once its screen reads the content file | A new decade, at {age} |
-| `lock_whole_year` · read-only: still shown from Elementum_App/src/components/dashboard/almanac/AlmanacYearB2.jsx, editable once its screen reads the content file | The whole of {year}, with its turning points and its two signs, opens with Advisor. |
+| `lock_whole_year` · read-only: still shown from Elementum_App/src/components/dashboard/almanac/AlmanacYearB2.jsx, Elementum_App/src/components/dashboard/almanac/AlmanacViews.jsx, editable once its screen reads the content file | The whole of {year}, with its turning points and its two signs, opens with Advisor. |
 | `比肩.Family.helping` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
 | `比肩.Family.heavy` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
 | `比肩.Social.helping` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
