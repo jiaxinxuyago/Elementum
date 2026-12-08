@@ -14,3 +14,10 @@ Builder of B26 batch L0. Worktree scratchpad/wt23 from origin/main a4866519. Por
 - Baseline (owner's B31 sweep, coordinator's addition): capture of main's live and dev builds into work/23/baseline/{live,dev}, running.
 - 01:15 UTC 8 December: the container restarted mid-baseline. The partial capture held only screenshots (screens.json is written at the end), so it was cleared and the baseline is being taken again. The tool now keeps each case and tier in jobs/ as soon as it is walked, and a rerun of the same command reads them back (tested: scratchpad/L0/r1, r1b, r1c, the resumed run equal to a whole run on text). Runner: scratchpad/L0/run_baseline.sh (rerun it after a restart).
 - Rebased on origin/main 8fcc29a8 (notes only since a4866519; app code still that of 65e06e30). Commits 39d05a78 (part 1), 4849e7f0 (part 2). Gates: gates.log (map steps write 0, content check, eslint 0 errors and 91 warnings, npm run check exit 0, both builds byte for byte main's, no DevBar, data-devbar, dataVarMap or reading-content in the live build).
+- 02:01 UTC 8 December: second restart. Baseline jobs kept: live 16 of 81, dev 17 of 81. Resumed with scratchpad/L0/run_baseline.sh (to resume again after a restart: run that script; the dists it walks are scratchpad/L0/dist_main_{live,dev}, built from a4866519).
+- 02:2x UTC: rebased on df0f7ed6 (B30 landed, no app code changed): 069f184c part 1, 54eef867 part 2. gates.log all pass, both builds byte for byte main's. early-names rerun: 10 of 10.
+- 02:35 UTC: baseline jobs live 25/81 dev 23/81
+- 02:55 UTC: baseline jobs live 36/81 dev 34/81
+- 03:15 UTC: baseline jobs live 41/81 dev 36/81
+- 03:35 UTC: baseline jobs live 52/81 dev 43/81
+- 03:54 UTC: baseline jobs live 61/81 dev 54/81
