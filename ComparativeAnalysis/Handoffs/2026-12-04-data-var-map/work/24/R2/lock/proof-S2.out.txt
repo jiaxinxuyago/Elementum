@@ -1,0 +1,10 @@
+B26 S2 proof, 2026-12-08, worktree HEAD 8b9cd52e
+1. New units read back with unit() from Elementum_App/src/content/reading-content.json
+   units of the ten variables in the file: 37, each used by a case: 37
+   comparisons (station unit filled with real values against the app code's own expression): 815
+   differences: 0
+2. Units already in main's file (origin/main 7bed710b)
+   main: 7610 units of 194 variables. now: 7880 units of 226 variables
+   main's variables changed: 0
+   variables added: 32 (code.ChaptersViews.year_head, code.ChaptersViews.years_lock, code.DepthViews.domain_frames, code.DepthViews.seatHead, code.DepthViews.stars_years_lock, code.DomainsViews.claim, code.EnergyJourney.RelationMark, code.archetypeSchema.ELEMENTS, code.archetypeSource.STEM_CARD_DATA.elementIntro, code.chaptersResolve.FN_WORD, code.chaptersResolve.brings, code.chaptersResolve.claim, code.chaptersResolve.decade_label, code.dailyGuidance.ELEMENT_HOURS, code.dailyGuidance.RELATIONS, code.depthResolve.FAMILY_NOUN, code.depthResolve.GLOSS, code.depthResolve.WHEN, code.depthResolve.domain_intro, code.depthResolve.gap_label, code.depthResolve.missing_label, code.depthResolve.period_label, code.depthResolve.rescue_label, code.depthResolve.seat_meta, code.depthResolve.shareWords, code.depthResolve.star_where, code.depthResolve.stars_claim, code.domainsResolve.notes, code.facesContent.PERSONA_READING, code.journeyData.EL_HZ, code.journeyData.REL_HEAD_FALLBACK, code.k2.K2_FUNCTIONS), 270 units
+   out_of_reach the same: true

@@ -1,0 +1,24 @@
+1. S1 units read back with unit(): 185 of 185 equal the code words, 0 differences, 12 variables: 12
+2. main's variables unchanged: 194 of 194 (7610 units), changed 0. New variables: 32 (12 of them S1). out_of_reach equal: true. Counts: main {"variables":194,"units":7610,"out_of_reach":228}, now {"variables":226,"units":7880,"out_of_reach":228}
+3. fill-ins: 8 of 8 resolve to the words the code builds
+DIFFERENCES:
+  new variable code.ChaptersViews.year_head is not an S1 variable
+  new variable code.ChaptersViews.years_lock is not an S1 variable
+  new variable code.DepthViews.domain_frames is not an S1 variable
+  new variable code.DepthViews.seatHead is not an S1 variable
+  new variable code.DepthViews.stars_years_lock is not an S1 variable
+  new variable code.DomainsViews.claim is not an S1 variable
+  new variable code.chaptersResolve.brings is not an S1 variable
+  new variable code.chaptersResolve.claim is not an S1 variable
+  new variable code.chaptersResolve.decade_label is not an S1 variable
+  new variable code.depthResolve.WHEN is not an S1 variable
+  new variable code.depthResolve.domain_intro is not an S1 variable
+  new variable code.depthResolve.gap_label is not an S1 variable
+  new variable code.depthResolve.missing_label is not an S1 variable
+  new variable code.depthResolve.period_label is not an S1 variable
+  new variable code.depthResolve.rescue_label is not an S1 variable
+  new variable code.depthResolve.seat_meta is not an S1 variable
+  new variable code.depthResolve.shareWords is not an S1 variable
+  new variable code.depthResolve.star_where is not an S1 variable
+  new variable code.depthResolve.stars_claim is not an S1 variable
+  new variable code.domainsResolve.notes is not an S1 variable
