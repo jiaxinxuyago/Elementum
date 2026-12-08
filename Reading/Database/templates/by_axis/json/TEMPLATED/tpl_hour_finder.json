@@ -1,0 +1,88 @@
+{
+  "$archetype": "tpl_hour_finder",
+  "axis": "TEMPLATED",
+  "key": "tpl_hour_finder",
+  "canonical_name": "Finding your hour: the questions, the result note and the result frames",
+  "construct": "Station-only words of the hour finder (ChartResonanceScreen.jsx), held only in code until B26 S5 (8 December 2026). rounds: the three questions in the order the app asks them, each with its four answers in the order shown. conf_note: how sure the result is (high, moderate, approximate). result: the runner chip and the add button. The tags of each answer, which score the twelve hours, stay in code as keys (owner Q35).",
+  "candidate_note": "Copied from the app code by script, the words as the app holds them on 2026-12-08. The app still reads its code copy (the variable's source.also in Reading/Database/datamap/variables.json) until the B26 batch of its file switches the screen, so the words are read-only in the md until then. The batch: J4 (ChartResonanceScreen.jsx).",
+  "sources": [
+    "Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx"
+  ],
+  "status_note": "LIVE",
+  "candidates": {
+    "rounds": [
+      {
+        "question": "When does your energy naturally rise?",
+        "answers": [
+          "Before the world wakes, in stillness",
+          "As the day begins, fresh and climbing",
+          "At the height of day, full and bright",
+          "As things wind down, in the quiet after"
+        ]
+      },
+      {
+        "question": "How do you meet a new situation?",
+        "answers": [
+          "I watch and read it first",
+          "I move in boldly",
+          "I find the gentle way in",
+          "I look for the clever angle"
+        ]
+      },
+      {
+        "question": "What do people most rely on you for?",
+        "answers": [
+          "Steadiness",
+          "Vision",
+          "Warmth",
+          "Precision"
+        ]
+      }
+    ],
+    "conf_note": {
+      "high": "A clear resonance. Your hour reads with confidence.",
+      "moderate": "A strong resonance, with a close second. Your hour stem will carry a ~ until confirmed.",
+      "approximate": "Two periods resonate nearly equally. We’ll use the closest, marked ~ as approximate."
+    },
+    "result": {
+      "runner": "also resonant · {branch} {hour}",
+      "add": "Add this hour to my chart {mark} →"
+    }
+  },
+  "$provenance": [
+    {
+      "field": "rounds",
+      "variable": "code.ChartResonanceScreen.ROUNDS",
+      "adopted_from": "app code, the words as the app holds them on 2026-12-08: components/dashboard/ChartResonanceScreen.jsx:38, 39, 40, 41, 42, 44, 45, 46, 47, 48, 50, 51, 52, 53, 54",
+      "date": "2026-12-08",
+      "ruling": "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 batch S5 (work/21/PLAN.md). Read from the code by work/25/S5/scripts/write-station.mjs, never retyped.",
+      "batch": "B26 S5",
+      "fills": {},
+      "note": "One item a round, in the order asked: its question, then its answers in the order shown. Each answer in code carries tags that score the twelve hours. The tags stay in code."
+    },
+    {
+      "field": "conf_note",
+      "variable": "code.ChartResonanceScreen.confNote",
+      "adopted_from": "app code, the words as the app holds them on 2026-12-08: components/dashboard/ChartResonanceScreen.jsx:137, 138, 139",
+      "date": "2026-12-08",
+      "ruling": "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 batch S5 (work/21/PLAN.md). Read from the code by work/25/S5/scripts/write-station.mjs, never retyped.",
+      "batch": "B26 S5",
+      "fills": {},
+      "note": "The form is the confidence the code works out from the margin between the two best hours (resolve)."
+    },
+    {
+      "field": "result",
+      "variable": "code.ChartResonanceScreen.result_templates",
+      "adopted_from": "app code, the words as the app holds them on 2026-12-08: components/dashboard/ChartResonanceScreen.jsx:161, 165",
+      "date": "2026-12-08",
+      "ruling": "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 batch S5 (work/21/PLAN.md). Read from the code by work/25/S5/scripts/write-station.mjs, never retyped.",
+      "batch": "B26 S5",
+      "fills": {
+        "branch": "the branch character of a runner hour",
+        "hour": "the clock window of that hour under DP2, its animal name on the live build",
+        "mark": "\"(~)\" unless the outcome is high, else nothing"
+      },
+      "note": "runner: the chip of each of the next two hours. add: the button. Under DP2 {hour} is the clock window, on the live build the animal name."
+    }
+  ]
+}

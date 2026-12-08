@@ -9712,29 +9712,48 @@
       "axis": "TEMPLATED",
       "count": 1,
       "shown_as": "TEMPLATED × 1",
-      "forms": 8,
+      "forms": 9,
       "form_axis": "PART",
       "alternates": 1,
-      "units": 8,
-      "written": 8,
+      "units": 9,
+      "written": 9,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "components/journey/journeyData.js",
-        "key": "buildGlossary (lines 260 to 283)"
+        "kind": "station",
+        "path": "TEMPLATED/tpl_journey.json",
+        "key": "candidates.words_sheet",
+        "also": [
+          "components/journey/journeyData.js:260 W_CORE (buildGlossary: core. The app reads this code copy until its B26 batch switches the screen.)",
+          "components/journey/journeyData.js:263 W_CAT (buildGlossary: cat, the word Grow)",
+          "components/journey/journeyData.js:264 W_FRIC (buildGlossary: fric, the word Release)",
+          "components/journey/journeyData.js:270 (condGlossaryBody: cond, the Channel clause)",
+          "components/journey/journeyData.js:272 (condGlossaryBody: cond, the Refill clause)",
+          "components/journey/journeyData.js:273 (condGlossaryBody: cond_balanced)",
+          "components/journey/journeyData.js:274 (condGlossaryBody: cond and cond_balanced, the definition line and the clause joined by a space)",
+          "components/journey/JourneyStage.jsx:148 DEPTH_WORDS (seat, gate, decade, star, shown with the depth sections)"
+        ]
       },
       "pages": [
         "reading.wordsheet"
       ],
       "flags": [
-        "AXIS_CHANGED",
-        "NOT_IN_STATION"
+        "AXIS_CHANGED"
       ],
       "flag_note": {
-        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
-        "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
+        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
-      "notes": "Eight entries: Core, the condition, Grow, Release, Seat, Gate, Decade, Star. The condition entry prints CONDITION.defline and, for Balanced, CONDITION.fold_verdict."
+      "notes": "Eight entries: Core, the condition, Grow, Release, Seat, Gate, Decade, Star. The condition entry prints CONDITION.defline and, for Balanced, CONDITION.fold_verdict. B26 S5 (8 December 2026): the words moved into the new station file TEMPLATED/tpl_journey.json, key candidates.words_sheet, read from the code: 9 units (core, cond, cond_balanced, cat, fric, seat, gate, decade, star). The map counted 8: the station holds every form the code types, so 9. The app still reads its code copy until the B26 batch of its file switches the screen: every code place that still holds the words is under source.also, and the words are locked in the md until then. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/journey/journeyData.js (buildGlossary (lines 260 to 283)).",
+      "lock_base": {
+        "TEMPLATED/tpl_journey.json · words_sheet.cat": "4ed681eb471a",
+        "TEMPLATED/tpl_journey.json · words_sheet.cond": "d21d14114c5a",
+        "TEMPLATED/tpl_journey.json · words_sheet.cond_balanced": "ab5474b71acd",
+        "TEMPLATED/tpl_journey.json · words_sheet.core": "c8c45f15de04",
+        "TEMPLATED/tpl_journey.json · words_sheet.decade": "4cb29332a472",
+        "TEMPLATED/tpl_journey.json · words_sheet.fric": "baabdf4b6b6e",
+        "TEMPLATED/tpl_journey.json · words_sheet.gate": "bd5a401802df",
+        "TEMPLATED/tpl_journey.json · words_sheet.seat": "cc46cffa1d8b",
+        "TEMPLATED/tpl_journey.json · words_sheet.star": "fcba0b4cc731"
+      }
     },
     {
       "id": "code.depthResolve.GLOSS",
@@ -10840,24 +10859,28 @@
       "written": 1,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "components/journey/RunSequence.jsx",
-        "key": "RunSequence, line 184"
+        "kind": "station",
+        "path": "TEMPLATED/tpl_journey.json",
+        "key": "candidates.body_mind_line",
+        "also": [
+          "components/journey/RunSequence.jsx:246 (RunSequence, the Codex box: the two names in bold. The app reads this code copy until its B26 batch switches the screen.)"
+        ]
       },
       "pages": [
         "reading.dm.run"
       ],
       "flags": [
-        "AXIS_CHANGED",
-        "NOT_IN_STATION"
+        "AXIS_CHANGED"
       ],
       "flag_note": {
-        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
-        "NOT_IN_STATION": "The words live in a code table and the station has no file for them (ruling 12)."
+        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
-      "notes": "Slots: two element names.",
+      "notes": "Slots: two element names. B26 S5 (8 December 2026): the words moved into the new station file TEMPLATED/tpl_journey.json, key candidates.body_mind_line, read from the code: 1 unit. The app still reads its code copy until the B26 batch of its file switches the screen: every code place that still holds the words is under source.also, and the words are locked in the md until then. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/journey/RunSequence.jsx (RunSequence, line 184).",
       "proof": "RunSequence.jsx:246: <p>For you, Body is <b>{g.body}</b> and Mind is <b>{g.mind}</b>.</p>. g.body is the core element name and g.mind the name of the element that feeds it (journeyData.js:1067).",
-      "proposed_by": "2P1"
+      "proposed_by": "2P1",
+      "lock_base": {
+        "TEMPLATED/tpl_journey.json · body_mind_line": "c814ab1f515c"
+      }
     },
     {
       "id": "code.DomainsViews.claim",
@@ -10986,30 +11009,35 @@
       "count": 1,
       "shown_as": "TEMPLATED × 1",
       "forms": 2,
-      "form_axis": null,
+      "form_axis": "PART",
       "alternates": 1,
       "units": 2,
       "written": 2,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "components/journey/journeyData.js",
-        "key": "buildElementScreen · mechTitle (line 657)"
+        "kind": "station",
+        "path": "TEMPLATED/tpl_journey.json",
+        "key": "candidates.mech_title",
+        "also": [
+          "components/journey/journeyData.js:658 mechTitle (buildElementScreen: core, other. The app reads this code copy until its B26 batch switches the screen.)"
+        ]
       },
       "pages": [
         "reading.energy.own.why"
       ],
       "flags": [
-        "AXIS_CHANGED",
-        "NOT_IN_STATION"
+        "AXIS_CHANGED"
       ],
       "flag_note": {
-        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
-        "NOT_IN_STATION": "The words live in a code table and the station has no file for them (ruling 12)."
+        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
-      "notes": "Two forms: the core, and any other energy. Slots: an element name and a function name.",
+      "notes": "Two forms: the core, and any other energy. Slots: an element name and a function name. B26 S5 (8 December 2026): the words moved into the new station file TEMPLATED/tpl_journey.json, key candidates.mech_title, read from the code: 2 units (core, other). The app still reads its code copy until the B26 batch of its file switches the screen: every code place that still holds the words is under source.also, and the words are locked in the md until then. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/journey/journeyData.js (buildElementScreen · mechTitle (line 657)).",
       "proof": "journeyData.js:657: mechTitle: r.isCore ? 'The energy that is you' : `Why ${r.name} is your ${fnLabel}`.",
-      "proposed_by": "2P1"
+      "proposed_by": "2P1",
+      "lock_base": {
+        "TEMPLATED/tpl_journey.json · mech_title.core": "a563e0455a0f",
+        "TEMPLATED/tpl_journey.json · mech_title.other": "2dbd27b9aa62"
+      }
     },
     {
       "id": "code.V5Views.AcrossChart",
@@ -11018,31 +11046,46 @@
       "axis": "TEMPLATED",
       "count": 1,
       "shown_as": "TEMPLATED × 1",
-      "forms": 3,
-      "form_axis": null,
+      "forms": 9,
+      "form_axis": "PART",
       "alternates": 1,
-      "units": 3,
-      "written": 3,
+      "units": 9,
+      "written": 9,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "components/journey/V5Views.jsx",
-        "key": "AcrossChart (lines 251 to 278)"
+        "kind": "station",
+        "path": "TEMPLATED/tpl_journey.json",
+        "key": "candidates.across_chart",
+        "also": [
+          "components/journey/V5Views.jsx:268 (AcrossChart: decade_one, decade_many, the live build. The app reads this code copy until its B26 batch switches the screen.)",
+          "components/journey/V5Views.jsx:267 (AcrossChart: decade_one_aged, decade_many_aged, under DP2)",
+          "components/journey/V5Views.jsx:274 (AcrossChart: returns_one, returns_many)",
+          "components/journey/V5Views.jsx:255 hits (AcrossChart: period_day, period_month, period_year)"
+        ]
       },
       "pages": [
         "reading.energy.own.why"
       ],
       "flags": [
-        "AXIS_CHANGED",
-        "NOT_IN_STATION"
+        "AXIS_CHANGED"
       ],
       "flag_note": {
-        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
-        "NOT_IN_STATION": "The words live in a code table and the station has no file for them (ruling 12)."
+        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
-      "notes": "Three forms: one decade, several decades, the periods of today. Slots: start ages, an element name, the names of the periods (Today, This month, This year).",
+      "notes": "Three forms: one decade, several decades, the periods of today. Slots: start ages, an element name, the names of the periods (Today, This month, This year). B26 S5 (8 December 2026): the words moved into the new station file TEMPLATED/tpl_journey.json, key candidates.across_chart, read from the code: 9 units (decade_one, decade_many, decade_one_aged, decade_many_aged, returns_one, returns_many, period_day, period_month, period_year). The map counted 3: the station holds every form the code types, so 9. The app still reads its code copy until the B26 batch of its file switches the screen: every code place that still holds the words is under source.also, and the words are locked in the md until then. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/journey/V5Views.jsx (AcrossChart (lines 251 to 278)).",
       "proof": "V5Views.jsx:267: \"Your ten years from age {n} carry {El}.\" or \"Your decades from ages {list} carry {El}.\". Line 274: \"{Today, This month and This year} carry {El}. Open your Almanac.\". The heading at line 259 is \"{EL} ACROSS YOUR CHART\".",
-      "proposed_by": "2P1"
+      "proposed_by": "2P1",
+      "lock_base": {
+        "TEMPLATED/tpl_journey.json · across_chart.decade_many": "0d4cfd98cfcb",
+        "TEMPLATED/tpl_journey.json · across_chart.decade_many_aged": "9e24d43a77e1",
+        "TEMPLATED/tpl_journey.json · across_chart.decade_one": "74d5031dbbb7",
+        "TEMPLATED/tpl_journey.json · across_chart.decade_one_aged": "d13d5502a1a6",
+        "TEMPLATED/tpl_journey.json · across_chart.period_day": "2b065c7c9ce4",
+        "TEMPLATED/tpl_journey.json · across_chart.period_month": "fd787ef3d46c",
+        "TEMPLATED/tpl_journey.json · across_chart.period_year": "98597183c8c6",
+        "TEMPLATED/tpl_journey.json · across_chart.returns_many": "2485835bb4f4",
+        "TEMPLATED/tpl_journey.json · across_chart.returns_one": "1f9247dce80d"
+      }
     },
     {
       "id": "derived.reader_progress",
@@ -12299,25 +12342,31 @@
       "written": 1,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "components/journey/JourneyStage.jsx",
-        "key": "v5Next.chapters (line 597)"
+        "kind": "station",
+        "path": "TEMPLATED/tpl_journey.json",
+        "key": "candidates.next_chapters",
+        "also": [
+          "components/journey/JourneyStage.jsx:599 chapters (v5Next.chapters. The app reads this code copy until its B26 batch switches the screen.)",
+          "components/journey/V5Views.jsx:173 (the chapters tile: the same words in JSX, the decade after them)",
+          "components/journey/DepthViews.jsx:135 (the chapters line: the same words in JSX, the chapter name in bold, the decade after them)"
+        ]
       },
       "pages": [
         "guidance.domains",
         "guidance.hub"
       ],
       "flags": [
-        "AXIS_CHANGED",
-        "NOT_IN_STATION"
+        "AXIS_CHANGED"
       ],
       "flag_note": {
-        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
-        "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
-      "notes": "One sentence: You are in your {chapter}. Slot: the chapter name (code.positions.GATES). The other lines of v5Next are other variables: the domains line is code.DomainsViews.claim, the stars line code.depthResolve.stars_claim, the blueprint line the structure name.",
+      "notes": "One sentence: You are in your {chapter}. Slot: the chapter name (code.positions.GATES). The other lines of v5Next are other variables: the domains line is code.DomainsViews.claim, the stars line code.depthResolve.stars_claim, the blueprint line the structure name. B26 S5 (8 December 2026): the words moved into the new station file TEMPLATED/tpl_journey.json, key candidates.next_chapters, read from the code: 1 unit. The app still reads its code copy until the B26 batch of its file switches the screen: every code place that still holds the words is under source.also, and the words are locked in the md until then. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/journey/JourneyStage.jsx (v5Next.chapters (line 597)).",
       "proof": "JourneyStage.jsx:595 to 600: domains \"{domain} carries the most weight in your life\" or \"{domain} and {domain} carry the most weight in your life\", chapters \"You are in your {chapter}\". The stars line is the Stars claim (code.depthResolve.stars_claim) and the blueprint line is the structure name (code.chartDepth.STRUCTURE_NAME).",
-      "proposed_by": "2P2"
+      "proposed_by": "2P2",
+      "lock_base": {
+        "TEMPLATED/tpl_journey.json · next_chapters": "a21e2f46a9e3"
+      }
     },
     {
       "id": "code.depthResolve.star_where",
@@ -13830,30 +13879,48 @@
       "count": 1,
       "shown_as": "TEMPLATED × 1",
       "forms": 15,
-      "form_axis": null,
+      "form_axis": "PART",
       "alternates": 1,
       "units": 15,
       "written": 15,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "components/dashboard/ChartResonanceScreen.jsx",
-        "key": "ROUNDS"
+        "kind": "station",
+        "path": "TEMPLATED/tpl_hour_finder.json",
+        "key": "candidates.rounds",
+        "also": [
+          "components/dashboard/ChartResonanceScreen.jsx:37 ROUNDS (q and opts[].t: every question and answer. The tags stay in code. The app reads this code copy until its B26 batch switches the screen.)"
+        ]
       },
       "pages": [
         "profile.hour.question"
       ],
       "flags": [
-        "AXIS_CHANGED",
-        "NOT_IN_STATION"
+        "AXIS_CHANGED"
       ],
       "flag_note": {
-        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
-        "NOT_IN_STATION": "The words live in code and have no station file (ruling 12)."
+        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
-      "notes": "15 units: 3 questions and 12 answers. Each answer carries tags that score the twelve hours. The census matched the answer Warmth to a function measure name. It is an answer option (QA2 note 1).",
+      "notes": "15 units: 3 questions and 12 answers. Each answer carries tags that score the twelve hours. The census matched the answer Warmth to a function measure name. It is an answer option (QA2 note 1). B26 S5 (8 December 2026): the words moved into the new station file TEMPLATED/tpl_hour_finder.json, key candidates.rounds, read from the code: 15 units (1.question, 1.answers.1, 1.answers.2, 1.answers.3, 1.answers.4, 2.question, 2.answers.1, 2.answers.2, 2.answers.3, 2.answers.4, 3.question, 3.answers.1, 3.answers.2, 3.answers.3, 3.answers.4). The app still reads its code copy until the B26 batch of its file switches the screen: every code place that still holds the words is under source.also, and the words are locked in the md until then. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/dashboard/ChartResonanceScreen.jsx (ROUNDS).",
       "proof": "ChartResonanceScreen.jsx:37 to 56 ROUNDS: three questions, four options each. Drawn at :120 (the question) and :127 (the options). The same for every reader: the page changes with the step, not with the chart.",
-      "proposed_by": "2P4"
+      "proposed_by": "2P4",
+      "lock_base": {
+        "TEMPLATED/tpl_hour_finder.json · rounds[0].answers[0]": "c06b05f83b21",
+        "TEMPLATED/tpl_hour_finder.json · rounds[0].answers[1]": "952997ad3105",
+        "TEMPLATED/tpl_hour_finder.json · rounds[0].answers[2]": "d922f1d0bf76",
+        "TEMPLATED/tpl_hour_finder.json · rounds[0].answers[3]": "99ad60f7dc4c",
+        "TEMPLATED/tpl_hour_finder.json · rounds[0].question": "e2eb5fb16da8",
+        "TEMPLATED/tpl_hour_finder.json · rounds[1].answers[0]": "12116197b7f7",
+        "TEMPLATED/tpl_hour_finder.json · rounds[1].answers[1]": "ad5c984ce5e7",
+        "TEMPLATED/tpl_hour_finder.json · rounds[1].answers[2]": "c1e377d2ca44",
+        "TEMPLATED/tpl_hour_finder.json · rounds[1].answers[3]": "7c226217ff0c",
+        "TEMPLATED/tpl_hour_finder.json · rounds[1].question": "92ce84aa581c",
+        "TEMPLATED/tpl_hour_finder.json · rounds[2].answers[0]": "0502c257fbfd",
+        "TEMPLATED/tpl_hour_finder.json · rounds[2].answers[1]": "c587c2601ccf",
+        "TEMPLATED/tpl_hour_finder.json · rounds[2].answers[2]": "f9bab88715f8",
+        "TEMPLATED/tpl_hour_finder.json · rounds[2].answers[3]": "b5d65f0ae389",
+        "TEMPLATED/tpl_hour_finder.json · rounds[2].question": "c79d76d7f111"
+      }
     },
     {
       "id": "code.ChartResonanceScreen.confNote",
@@ -13863,30 +13930,36 @@
       "count": 1,
       "shown_as": "TEMPLATED × 1",
       "forms": 3,
-      "form_axis": null,
+      "form_axis": "PART",
       "alternates": 1,
       "units": 3,
       "written": 3,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "components/dashboard/ChartResonanceScreen.jsx",
-        "key": "line 136 to 140: confNote"
+        "kind": "station",
+        "path": "TEMPLATED/tpl_hour_finder.json",
+        "key": "candidates.conf_note",
+        "also": [
+          "components/dashboard/ChartResonanceScreen.jsx:136 confNote (high, moderate, approximate. The app reads this code copy until its B26 batch switches the screen.)"
+        ]
       },
       "pages": [
         "profile.hour.result"
       ],
       "flags": [
-        "AXIS_CHANGED",
-        "NOT_IN_STATION"
+        "AXIS_CHANGED"
       ],
       "flag_note": {
-        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
-        "NOT_IN_STATION": "The words live in code and have no station file (ruling 12)."
+        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
-      "notes": "Three forms of one line. The outcome is a fact of the answers, not of the chart, so it is not an archetype class. See disputes_4.md, judgement calls. Three forms by how far the best hour leads the second (ruling 35).",
+      "notes": "Three forms of one line. The outcome is a fact of the answers, not of the chart, so it is not an archetype class. See disputes_4.md, judgement calls. Three forms by how far the best hour leads the second (ruling 35). B26 S5 (8 December 2026): the words moved into the new station file TEMPLATED/tpl_hour_finder.json, key candidates.conf_note, read from the code: 3 units (high, moderate, approximate). The app still reads its code copy until the B26 batch of its file switches the screen: every code place that still holds the words is under source.also, and the words are locked in the md until then. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/dashboard/ChartResonanceScreen.jsx (line 136 to 140: confNote).",
       "proof": "ChartResonanceScreen.jsx:136 to 140 holds three lines keyed high, moderate, approximate. resolve() (:58) sets the key from the margin between the two best scores.",
-      "proposed_by": "2P4"
+      "proposed_by": "2P4",
+      "lock_base": {
+        "TEMPLATED/tpl_hour_finder.json · conf_note.approximate": "d52d78b9b034",
+        "TEMPLATED/tpl_hour_finder.json · conf_note.high": "ca5f7acc8d2e",
+        "TEMPLATED/tpl_hour_finder.json · conf_note.moderate": "7afeb56a1147"
+      }
     },
     {
       "id": "code.ChartResonanceScreen.result_templates",
@@ -13896,30 +13969,36 @@
       "count": 1,
       "shown_as": "TEMPLATED × 1",
       "forms": 2,
-      "form_axis": null,
+      "form_axis": "PART",
       "alternates": 1,
       "units": 2,
       "written": 2,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "components/dashboard/ChartResonanceScreen.jsx",
-        "key": "line 161 and 165"
+        "kind": "station",
+        "path": "TEMPLATED/tpl_hour_finder.json",
+        "key": "candidates.result",
+        "also": [
+          "components/dashboard/ChartResonanceScreen.jsx:161 (the runner chip: runner. The app reads this code copy until its B26 batch switches the screen.)",
+          "components/dashboard/ChartResonanceScreen.jsx:165 (the add button: add)"
+        ]
       },
       "pages": [
         "profile.hour.result"
       ],
       "flags": [
-        "AXIS_CHANGED",
-        "NOT_IN_STATION"
+        "AXIS_CHANGED"
       ],
       "flag_note": {
-        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
-        "NOT_IN_STATION": "The words live in code and have no station file (ruling 12)."
+        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
-      "notes": "Slots: the branch character and clock window of a runner hour. The mark (~) by the outcome.",
+      "notes": "Slots: the branch character and clock window of a runner hour. The mark (~) by the outcome. B26 S5 (8 December 2026): the words moved into the new station file TEMPLATED/tpl_hour_finder.json, key candidates.result, read from the code: 2 units (runner, add). The app still reads its code copy until the B26 batch of its file switches the screen: every code place that still holds the words is under source.also, and the words are locked in the md until then. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/dashboard/ChartResonanceScreen.jsx (line 161 and 165).",
       "proof": "ChartResonanceScreen.jsx:161 `also resonant · {branch} {clock window}` (two chips) and :165 `Add this hour to my chart {(~)} →`, where (~) shows unless the outcome is high.",
-      "proposed_by": "2P4"
+      "proposed_by": "2P4",
+      "lock_base": {
+        "TEMPLATED/tpl_hour_finder.json · result.add": "9daeb304c3d3",
+        "TEMPLATED/tpl_hour_finder.json · result.runner": "32c61b749234"
+      }
     },
     {
       "id": "derived.element_colour",

@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.ChartResonanceScreen.result_templates, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:bda11305cde3ee3e2cb1d95195e335e617027db9e1f2d12d8a2894ce955e5b18",
-  "seal_parts": "d8143f50dc78feed7ee4d31bbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc03bcb5d01c28101a4adc7ed6e8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0d2ca985074d511c3e8acc0f4f8c31f9e7a3c203d6991490f554fa0ec2f66c31f584a5e0a67f9d43ee0c7aa2276d7497ae6e5f857885b670c46c48cc4e59dcb03c48518baa1450097735ff1dab7f79a9aebbf71b128993eb0b6f70c7b9c056f26817ad0a6",
+  "seal": "sha256:9608a3368d01f3cec170d66a71e882945326044150a99703687c2eb68225332b",
+  "seal_parts": "d8143f50dc78feed7ee4d31bbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc03bcb5d01c28101a4adc7ed6e8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0d2ca98509e8961ced5a3cbd74232d87d7a3c203d6991490f554fa0ec2f66c31f584a5e0a67f9d43ee0c7aa2276d7497af887d9b112ec5c5ae50e92be1ff8351c6f32019016b61ab4c48518baa1450097735ff1dab7f79a9aebbf71b128993eb0b6f70c7b77ba42a3563635a7",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -27,10 +27,10 @@
   },
   "forms": {
     "count": 2,
-    "axis": null,
+    "axis": "PART",
     "names": [
-      "form 1",
-      "form 2"
+      "part 1",
+      "part 2"
     ]
   },
   "alternates": {
@@ -46,11 +46,15 @@
     "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
   },
   "content_lives_today": {
-    "words": "Code: Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx, line 161 and 165.",
+    "words": "The station file Reading/Database/templates/by_axis/json/TEMPLATED/tpl_hour_finder.json, key candidates.result.",
     "source": {
-      "kind": "code",
-      "path": "components/dashboard/ChartResonanceScreen.jsx",
-      "key": "line 161 and 165"
+      "kind": "station",
+      "path": "TEMPLATED/tpl_hour_finder.json",
+      "key": "candidates.result",
+      "also": [
+        "components/dashboard/ChartResonanceScreen.jsx:161 (the runner chip: runner. The app reads this code copy until its B26 batch switches the screen.)",
+        "components/dashboard/ChartResonanceScreen.jsx:165 (the add button: add)"
+      ]
     }
   },
   "slot_states": {
@@ -65,7 +69,7 @@
   },
   "slots_listed": "by member",
   "slots": [
-    {"slot":"one · form 1","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx","key":"line 161 and 165","entry":"one"}},
-    {"slot":"one · form 2","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx","key":"line 161 and 165","entry":"one"}}
+    {"slot":"result.runner","member":"one","form":"runner","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_hour_finder.json","key":"candidates.result.runner"}},
+    {"slot":"result.add","member":"one","form":"add","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_hour_finder.json","key":"candidates.result.add"}}
   ]
 }

@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.ChartResonanceScreen.ROUNDS, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:04905a48e81837432e8a9302862f4c4dfbb79be34c3d050665e84d8ebe26fefa",
-  "seal_parts": "19e8f014dc78feed05c461e7baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccaf2882d2733428420957973fe8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0131793c174d511c3e8acc0f4f8c31f9e77421204e205b599a08136b212ee08ac848118a3ca9f75ee869c113af99dd6d41060eafc25d382adacff645db01c501654f329a67a3c203d6991490f40f180d009f8e6212ef55fc467f9d43ee0c7aa2276d7497a9dbc1f32885b670c46c48cc4d4bc2cf8c48518ba47ba5ee3187c7068b7f79a9aebbf71b128993eb0b6f70c7bca69443ab7934f6c9d36db236836267e3318b3b2cb7ee6e466b05c84de04b3c0cc353436a601815adffec47df561927a76a836c268e2d270351c1db8",
+  "seal": "sha256:d0424d59ae6724c571462e31279017c69b371234b93061c9d21f145a263286df",
+  "seal_parts": "19e8f014dc78feed05c461e7baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccaf2882d2733428420957973fe8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0131793c19e8961ced5a3cbd74232d87d91a13ed0998c8e7dc24f3715ab1d0bb5c10c3923eb690060c76fc1a70eac9c7c92750d857b3843c4ea5312566639acc3d9fac0847a3c203d6991490f40f180d009f8e6212ef55fc467f9d43ee0c7aa2276d7497a28a8440912ec5c5ae50e92be791ec2795e3e32d1c48518ba47ba5ee3187c7068b7f79a9aebbf71b128993eb0b6f70c7bab6e6d0c48d4b2c7872e4d8b777cb65383b1ce96f05e993844326e95cea071856a6fc22a1e0cef5041d9db427bde9a3edf85824ef33e7fd31c0fb3eb",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -27,23 +27,23 @@
   },
   "forms": {
     "count": 15,
-    "axis": null,
+    "axis": "PART",
     "names": [
-      "form 1",
-      "form 2",
-      "form 3",
-      "form 4",
-      "form 5",
-      "form 6",
-      "form 7",
-      "form 8",
-      "form 9",
-      "form 10",
-      "form 11",
-      "form 12",
-      "form 13",
-      "form 14",
-      "form 15"
+      "part 1",
+      "part 2",
+      "part 3",
+      "part 4",
+      "part 5",
+      "part 6",
+      "part 7",
+      "part 8",
+      "part 9",
+      "part 10",
+      "part 11",
+      "part 12",
+      "part 13",
+      "part 14",
+      "part 15"
     ]
   },
   "alternates": {
@@ -59,11 +59,14 @@
     "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
   },
   "content_lives_today": {
-    "words": "Code: Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx, ROUNDS.",
+    "words": "The station file Reading/Database/templates/by_axis/json/TEMPLATED/tpl_hour_finder.json, key candidates.rounds.",
     "source": {
-      "kind": "code",
-      "path": "components/dashboard/ChartResonanceScreen.jsx",
-      "key": "ROUNDS"
+      "kind": "station",
+      "path": "TEMPLATED/tpl_hour_finder.json",
+      "key": "candidates.rounds",
+      "also": [
+        "components/dashboard/ChartResonanceScreen.jsx:37 ROUNDS (q and opts[].t: every question and answer. The tags stay in code. The app reads this code copy until its B26 batch switches the screen.)"
+      ]
     }
   },
   "slot_states": {
@@ -78,20 +81,20 @@
   },
   "slots_listed": "by member",
   "slots": [
-    {"slot":"one · form 1","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx","key":"ROUNDS","entry":"one"}},
-    {"slot":"one · form 2","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx","key":"ROUNDS","entry":"one"}},
-    {"slot":"one · form 3","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx","key":"ROUNDS","entry":"one"}},
-    {"slot":"one · form 4","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx","key":"ROUNDS","entry":"one"}},
-    {"slot":"one · form 5","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx","key":"ROUNDS","entry":"one"}},
-    {"slot":"one · form 6","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx","key":"ROUNDS","entry":"one"}},
-    {"slot":"one · form 7","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx","key":"ROUNDS","entry":"one"}},
-    {"slot":"one · form 8","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx","key":"ROUNDS","entry":"one"}},
-    {"slot":"one · form 9","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx","key":"ROUNDS","entry":"one"}},
-    {"slot":"one · form 10","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx","key":"ROUNDS","entry":"one"}},
-    {"slot":"one · form 11","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx","key":"ROUNDS","entry":"one"}},
-    {"slot":"one · form 12","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx","key":"ROUNDS","entry":"one"}},
-    {"slot":"one · form 13","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx","key":"ROUNDS","entry":"one"}},
-    {"slot":"one · form 14","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx","key":"ROUNDS","entry":"one"}},
-    {"slot":"one · form 15","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx","key":"ROUNDS","entry":"one"}}
+    {"slot":"rounds[0].question","member":"one","form":"1.question","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_hour_finder.json","key":"candidates.rounds[0].question"}},
+    {"slot":"rounds[0].answers[0]","member":"one","form":"1.answers.1","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_hour_finder.json","key":"candidates.rounds[0].answers[0]"}},
+    {"slot":"rounds[0].answers[1]","member":"one","form":"1.answers.2","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_hour_finder.json","key":"candidates.rounds[0].answers[1]"}},
+    {"slot":"rounds[0].answers[2]","member":"one","form":"1.answers.3","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_hour_finder.json","key":"candidates.rounds[0].answers[2]"}},
+    {"slot":"rounds[0].answers[3]","member":"one","form":"1.answers.4","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_hour_finder.json","key":"candidates.rounds[0].answers[3]"}},
+    {"slot":"rounds[1].question","member":"one","form":"2.question","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_hour_finder.json","key":"candidates.rounds[1].question"}},
+    {"slot":"rounds[1].answers[0]","member":"one","form":"2.answers.1","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_hour_finder.json","key":"candidates.rounds[1].answers[0]"}},
+    {"slot":"rounds[1].answers[1]","member":"one","form":"2.answers.2","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_hour_finder.json","key":"candidates.rounds[1].answers[1]"}},
+    {"slot":"rounds[1].answers[2]","member":"one","form":"2.answers.3","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_hour_finder.json","key":"candidates.rounds[1].answers[2]"}},
+    {"slot":"rounds[1].answers[3]","member":"one","form":"2.answers.4","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_hour_finder.json","key":"candidates.rounds[1].answers[3]"}},
+    {"slot":"rounds[2].question","member":"one","form":"3.question","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_hour_finder.json","key":"candidates.rounds[2].question"}},
+    {"slot":"rounds[2].answers[0]","member":"one","form":"3.answers.1","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_hour_finder.json","key":"candidates.rounds[2].answers[0]"}},
+    {"slot":"rounds[2].answers[1]","member":"one","form":"3.answers.2","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_hour_finder.json","key":"candidates.rounds[2].answers[1]"}},
+    {"slot":"rounds[2].answers[2]","member":"one","form":"3.answers.3","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_hour_finder.json","key":"candidates.rounds[2].answers[2]"}},
+    {"slot":"rounds[2].answers[3]","member":"one","form":"3.answers.4","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_hour_finder.json","key":"candidates.rounds[2].answers[3]"}}
   ]
 }

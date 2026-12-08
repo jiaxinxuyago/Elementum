@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.V5Views.AcrossChart, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:9041650a89487c2e0b14a9fb1290342d0046c1d1cf45cb4f188d7a3e0db88717",
-  "seal_parts": "f725926edc78feed6a5cfc96baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc166d9f1b16f2bf0c4adc7ed6e8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0f9d4ce1874d511c3e8acc0f4f8c31f9e774212047a3c203d6991490ff519c4c8d57d6d42a2d5f16267f9d43ee0c7aa2276d7497a10dd59f3885b670cdd1db06eb05d9b58c48518ba8c92a7811b108ef6b7f79a9aebbf71b128993eb0b6f70c7bd6a81d8f1a68251137e41af3",
+  "seal": "sha256:be720f25d956b8af2f4ee0bf4cd3637ea0aa42ae2a6ac829494b62a1715d459a",
+  "seal_parts": "f725926edc78feed6a5cfc96baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc166d9f1b16f2bf0c4adc7ed6e8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0cc099b859e8961ced5a3cbd74232d87d91a13ed0998c8e7dc24f3715ab1d0bb5c10c3923eb690060c76fc1a77a3c203d6991490f3b0e5616f7e669bfaef569a267f9d43ee0c7aa2276d7497ab3c9b3d612ec5c5a4907dec7f30691c905b979726e4f4a66d01fa63405f3ebc1c48518ba9eafc1ac740105ecb7f79a9aebbf71b128993eb0b6f70c7b51c2b907a8dc653ddf5a80dc616431111c3755c20eb5e14db38cf0200cd853974857a625",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -26,12 +26,18 @@
     "folder": "Reading/Database/templates/by_axis/json/TEMPLATED/"
   },
   "forms": {
-    "count": 3,
-    "axis": null,
+    "count": 9,
+    "axis": "PART",
     "names": [
-      "form 1",
-      "form 2",
-      "form 3"
+      "part 1",
+      "part 2",
+      "part 3",
+      "part 4",
+      "part 5",
+      "part 6",
+      "part 7",
+      "part 8",
+      "part 9"
     ]
   },
   "alternates": {
@@ -39,35 +45,47 @@
     "names": []
   },
   "numbers_of_the_map": {
-    "cells": 3,
-    "units": 3,
-    "written": 3,
+    "cells": 9,
+    "units": 9,
+    "written": 9,
     "to_write": 0,
     "written_and_out_of_reach": 0,
     "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
   },
   "content_lives_today": {
-    "words": "Code: Elementum_App/src/components/journey/V5Views.jsx, AcrossChart (lines 251 to 278).",
+    "words": "The station file Reading/Database/templates/by_axis/json/TEMPLATED/tpl_journey.json, key candidates.across_chart.",
     "source": {
-      "kind": "code",
-      "path": "components/journey/V5Views.jsx",
-      "key": "AcrossChart (lines 251 to 278)"
+      "kind": "station",
+      "path": "TEMPLATED/tpl_journey.json",
+      "key": "candidates.across_chart",
+      "also": [
+        "components/journey/V5Views.jsx:268 (AcrossChart: decade_one, decade_many, the live build. The app reads this code copy until its B26 batch switches the screen.)",
+        "components/journey/V5Views.jsx:267 (AcrossChart: decade_one_aged, decade_many_aged, under DP2)",
+        "components/journey/V5Views.jsx:274 (AcrossChart: returns_one, returns_many)",
+        "components/journey/V5Views.jsx:255 hits (AcrossChart: period_day, period_month, period_year)"
+      ]
     }
   },
   "slot_states": {
     "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
   },
   "slot_count": {
-    "slots": 3,
-    "pointer": 3,
+    "slots": 9,
+    "pointer": 9,
     "computed": 0,
     "to_write": 0,
     "unreachable": 0
   },
   "slots_listed": "by member",
   "slots": [
-    {"slot":"one · form 1","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/journey/V5Views.jsx","key":"AcrossChart (lines 251 to 278)","entry":"one"}},
-    {"slot":"one · form 2","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/journey/V5Views.jsx","key":"AcrossChart (lines 251 to 278)","entry":"one"}},
-    {"slot":"one · form 3","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/journey/V5Views.jsx","key":"AcrossChart (lines 251 to 278)","entry":"one"}}
+    {"slot":"across_chart.decade_one","member":"one","form":"decade_one","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_journey.json","key":"candidates.across_chart.decade_one"}},
+    {"slot":"across_chart.decade_many","member":"one","form":"decade_many","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_journey.json","key":"candidates.across_chart.decade_many"}},
+    {"slot":"across_chart.decade_one_aged","member":"one","form":"decade_one_aged","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_journey.json","key":"candidates.across_chart.decade_one_aged"}},
+    {"slot":"across_chart.decade_many_aged","member":"one","form":"decade_many_aged","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_journey.json","key":"candidates.across_chart.decade_many_aged"}},
+    {"slot":"across_chart.returns_one","member":"one","form":"returns_one","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_journey.json","key":"candidates.across_chart.returns_one"}},
+    {"slot":"across_chart.returns_many","member":"one","form":"returns_many","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_journey.json","key":"candidates.across_chart.returns_many"}},
+    {"slot":"across_chart.period_day","member":"one","form":"period_day","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_journey.json","key":"candidates.across_chart.period_day"}},
+    {"slot":"across_chart.period_month","member":"one","form":"period_month","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_journey.json","key":"candidates.across_chart.period_month"}},
+    {"slot":"across_chart.period_year","member":"one","form":"period_year","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_journey.json","key":"candidates.across_chart.period_year"}}
   ]
 }
