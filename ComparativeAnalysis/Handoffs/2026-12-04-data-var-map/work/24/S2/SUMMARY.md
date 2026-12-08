@@ -24,3 +24,12 @@ Builder of S2, 8 December 2026. Worktree `scratchpad/wtS2`, one local commit `35
 - Forms grew where the code holds more than one fixed piece: stars_claim 1 to 4, rescue_label 1 to 2, chapters claim 1 to 4, decade_label 1 to 2, year_head 2 to 3. Whole sentences where the cases are few. The middle dot that joins clauses (missing_label, rescue_label) stays a rule of the resolver.
 - The map tool rewrites the dev-only `src/components/dev/dataVarMap.generated.json` (generated).
 - Near copies, not listed: "You are in your ..." in `JourneyStage.jsx:599`, `V5Views.jsx:173`, `DepthViews.jsx:135` are other sentences (persona decade, middle dot), not the words of the chapters claim.
+
+## Mend: no generator loses words (the director, 8 December 2026)
+
+Commits now `ce8dbff7` (the keys) and `55a6a8c0` (the mend) on origin/main `269fce1e` (main moved by notes only), not pushed.
+
+- `build-chapters-content.mjs` `--polish`, `--fix` and `--adopt` rebuilt `candidates` as `{ units, __ore }` (and `--adopt` the whole header too). Now every key the tool does not own is written back byte for byte: the five S2 keys, the header and the earlier `__ore` and `$provenance` rows. A unit it replaces or leaves out goes to `candidates.__ore.retired` with a reason. If a key it does not own would still change, the tool refuses, writes nothing and names the keys.
+- `build-depth-content.mjs` `--adopt` kept the keys beside units, but lost the words of a unit it replaced. Those words now go to `candidates.__ore.retired_<date>_adopt`, behind the same guard. Its other modes write only `depth.js`. No other tool writes these two station files.
+- Proof on scratch copies (`scripts/prove-tools.mjs`, `scripts/prove-tools.out.txt`): 45 of 45 pass. Every mode keeps the five keys byte for byte, the header and the earlier rows, and 0 words of the station are lost. Two planted breaks (a key dropped in the keeping code) are refused with exit 1, the key named and the station untouched. On main's tools, `--polish` drops all five keys and depth `--adopt` loses the replaced words.
+- Gates: the four map steps (wrote 0, `--check` exit 0), content check current, eslint 0 errors (91 warnings), `npm run check` exit 0, `npm run build` exit 0, live dist byte for byte main's (`logs/dist-diff2.txt` empty), no DevBar, data-devbar or dataVarMap.
