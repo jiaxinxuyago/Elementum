@@ -24,3 +24,4 @@ Builder of B26 batch L0. Worktree scratchpad/wt23 from origin/main a4866519. Por
 - 04:11 UTC: baseline jobs live 66/81 dev 60/81 (resumed detached after the 2 h limit of a background task)
 - 04:31 UTC: baseline jobs live 71/81 dev 66/81
 - 04:51 UTC: baseline jobs live 78/81 dev 70/81
+- 05:01 UTC: live baseline done (22,671 screens, 3534 s for the last part, log.txt: 36 route walks stopped at the cap of 120 screens, 36 waits ran out). Live control (L0 build, quick cases) running: scratchpad/L0/run_l0.sh live 5286, out scratchpad/L0/l0_live.

@@ -1,0 +1,21 @@
+# Ledger, check of B26 round 2 (S1 S2 S3), head 8b9cd52e on 182b0eec
+- worktree: scratchpad/wtR2c at 8b9cd52e, node_modules linked
+- item 1 words: own script work/24check/words.mjs (reads code literals, imports exported tables, evaluates the code's own expressions sliced from the source with real values). 339 checks over 32 variables, every one of the 270 units reached, 0 differences. Mutation test (3 station words changed in a scratch copy) caught 7 checks. lock_whole_year deferred to S4 (year gate refused it), so 32 of the plan's 33.
+- item 1 content: 7,610 main units unchanged (0 changed or missing), 270 added in 32 variables, each count = the map's units, out_of_reach same.
+- item 1 stations: every station JSON changed vs 182b0eec is additions only (0 removed, 0 changed paths): new candidates keys, $provenance rows, STEM field_status.element_intro.
+- worktrees: wtR2c (gates, clean), wtR2c0 at 182b0eec (base dist), wtR2cx at 8b9cd52e (experiments). Remove all three at the end.
+- md: 270 rows read-only "still shown from" in 35 station md files (all 270 units).
+- eslint: 0 errors, 91 warnings.
+- npm run check on 8b9cd52e: exit 0, wrote nothing (git status same before and after). 259 twins, 7819 editable words, content file 7880 units of 226 variables, 1.63 MB.
+- item 3 (scratch wtR2cx, synthetic handoffs with a pass-through gate): chapters --adopt (607 old units to __ore.retired, S2 keys intact), --polish (+ --retire), --fix; depth --adopt (and twice the same day: "(2)" row); stars --adopt; year --adopt (0 adopted, station same); default and --check of all five: 0 reading words lost, S2/S3 keys intact. Note: stars --adopt still writes its fixed header (sources list loses the earlier BRIEF path; construct, canonical_name too), not a reading word. The chapters mend keeps an existing header.
+- md sync with no edit: writes nothing.
+- item 4: S1 GOD/bijian.md gloss, S2 tpl_depth.md when.now, S3 tpl_domains.md claim.even: each refused, exit 1, named its code file(s), station unchanged, twin tool keeps the typed md. Unlocked edit in another md (tpl_domains domain_gaps.Wealth.day) synced in the same run. Unlocked edit in the same md as a locked edit (bijian adj_catalyst[0]) held back, kept in the md, named only by the twin tool step; it synced once the locked line was put back.
+- bypass: hand edit of FAMILY/core.json candidates.fn_word: sync exit 0, no message, md twin and by_variable page and content file take the new word; sync --check exit 0. npm run check on it running.
+- item 5: live dist of 8b9cd52e byte for byte 182b0eec's (334 files, diff -rq empty; no reading-content chunk: nothing imports the loader yet). No DevBar/data-devbar/dataVarMap in the live dist. Dev build (VITE_DEVTOOLS=1): after normalising the chunk hashes, only assets/dataVarMap.generated-*.json (the dev map data) and sw.js precache revisions differ. src changes: only reading-content.json and components/dev/dataVarMap.generated.json (both generated).
+- item 6: rebased 182b0eec..8b9cd52e onto origin/main a0159a27 (notes only past 182b0eec): clean, head 2d3711ad, differs from 8b9cd52e only in 27 note files. map --check 0, content check current, sync --check 0 on it.
+- four map steps on 8b9cd52e: wrote 0 / twins / wrote 0 / --check 0; content check current; git status clean.
+- map records: S1 and S3 keep the NOT_IN_STATION flag (with a note saying the station holds the words), S2 drops it. Inconsistent.
+- words left in code not in the map's units: RelationMark mark between two non-core energies and its core aria-label; RELATIONS tone tags (sent to the Mentor); GATE_SPAN age words used in seat_meta. Plan did not name them as moving.
+- builders' notes read after own checks: they match; they do not test the JSON hand-edit bypass.
+- bypass result: npm run check exit 0 with FAMILY/core.json fn_word hand-edited ("your own energy, checker"). The content file carried the new word, the app code still "your own energy": words.mjs on that tree finds 1 difference. The lock covers only md edits. Should fix.
+- worktrees removed. CHECK.md written.
