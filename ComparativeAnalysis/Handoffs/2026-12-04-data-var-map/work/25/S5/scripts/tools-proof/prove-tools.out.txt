@@ -1,0 +1,109 @@
+reference: tpl_journey.json sha256 7ecc13246e5bf84a keys words_sheet,body_mind_line,mech_title,across_chart,next_chapters tpl_hour_finder.json sha256 6c296987f9dfee40 keys rounds,conf_note,result 
+== the twin tool
+PASS twins default: exit 0 as it should
+PASS twins default: both station files byte for byte the same, every key and word
+PASS twins --restore: exit 0 as it should
+PASS twins --restore: both station files byte for byte the same, every key and word
+== the map tool
+PASS map default: exit 0 as it should
+PASS map default: both station files byte for byte the same, every key and word
+PASS map --check: exit 0 as it should
+PASS map --check: both station files byte for byte the same, every key and word
+== the content tool
+PASS content default: exit 0 as it should
+PASS content default: both station files byte for byte the same, every key and word
+PASS content --check: exit 0 as it should
+PASS content --check: both station files byte for byte the same, every key and word
+== the lock base
+PASS lockBase --check: exit 0 as it should
+PASS lockBase --check: both station files byte for byte the same, every key and word
+(312 words)
+PASS lockBase --write again: exit 0 as it should
+PASS lockBase --write again: variables.json unchanged
+== the sync, no edit
+PASS sync --check: exit 0 as it should
+PASS sync --check: both station files byte for byte the same, every key and word
+PASS sync --dry: exit 0 as it should
+PASS sync --dry: both station files byte for byte the same, every key and word
+PASS sync default: exit 0 as it should
+PASS sync default: both station files byte for byte the same, every key and word
+PASS sync --no-code --check: exit 0 as it should
+PASS sync --no-code --check: both station files byte for byte the same, every key and word
+== the sync, an md edit of a locked word (one in each file)
+PASS sync --dry refuses the locked edits (exit 1)
+PASS sync --dry, locked edits: both station files byte for byte the same, every key and word
+PASS sync refuses the locked edits (exit 1)
+PASS sync, locked edits: both station files byte for byte the same, every key and word
+  lines of the message that name the code file: 6
+✗ 2 md twins have a read-only part changed by hand. Only the Words column of "Reading words (editable)" is synced, so nothing of these twins was written:
+      line 27: | `rounds[1].answers[1]` · read-only: still shown from Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx, editable once its sc…
+PASS sync --keep md refuses a locked word (exit 1)
+PASS sync --keep md, locked: both station files byte for byte the same, every key and word
+PASS sync --keep json, locked (exit 1): both station files byte for byte the same, every key and word
+PASS sync --check fails on the locked md edits (exit 1)
+PASS twins stop on the unsynced md edit (exit 1), the md keeps it
+PASS the typed md word is still in the md
+PASS twins, unsynced md edit: both station files byte for byte the same, every key and word
+== the JSON side of the lock: a hand edit of a locked word in the station JSON
+PASS content refuses to build (exit 1)
+  TEMPLATED/tpl_hour_finder.json · rounds[2].answers[1] (code.ChartResonanceScreen.ROUNDS): the station word "Vision, checker" is not the word that was moved from code. The app still shows this word from Elementum_App/src/components/dashboard/ChartResonanceSc
+PASS content file unchanged (344adb5aad54643a)
+PASS content --check fails (exit 1)
+PASS lockBase --check fails (exit 1)
+PASS sync --check fails (exit 1)
+== a key renamed by hand in the station JSON
+PASS lockBase --check names the lost key (exit 1)
+  TEMPLATED/tpl_journey.json · next_chapters (code.JourneyStage.v5Next): the station word is in the lock base, and no slot of the map reaches it now (the key was renamed or removed). The app still sh
+== the screen batch takes the lock off: an md edit then syncs, and loses nothing
+PASS unlocking rewrites no station word
+PASS sync of three unlocked edits: exit 0 as it should
+  the station leaves that differ from before (< before, > after):
+    1c1
+    < tpl_journey.json sha256 7ecc13246e5bf84a keys words_sheet,body_mind_line,mech_title,across_chart,next_chapters
+    ---
+    > tpl_journey.json sha256 eeae688794244345 keys words_sheet,body_mind_line,mech_title,across_chart,next_chapters,__ore
+    21c21
+    <   across_chart.period_month = This month
+    ---
+    >   across_chart.period_month = This month, checker
+    24c24,25
+    < tpl_hour_finder.json sha256 6c296987f9dfee40 keys rounds,conf_note,result
+    ---
+    >   __ore.retired_2026-12-08_md_edit.across_chart.period_month = This month
+    > tpl_hour_finder.json sha256 cfed85eacf7848e6 keys rounds,conf_note,result,__ore
+    32c33
+    <   rounds[1].answers[1] = I move in boldly
+    ---
+    >   rounds[1].answers[1] = I move in boldly, checker
+    44c45,47
+    <   result.add = Add this hour to my chart {mark} →
+    ---
+    >   result.add = Add this hour to my chart, checker {mark} →
+    >   __ore.retired_2026-12-08_md_edit.rounds[1].answers[1] = I move in boldly
+    >   __ore.retired_2026-12-08_md_edit.result.add = Add this hour to my chart {mark} →
+PASS only the three edited words changed (6 lines less the file hashes and the new __ore rows), every other key and word kept
+PASS the three old words are kept under __ore
+PASS rounds keeps its shape: 3 items, a question and 4 answers each
+  candidates keys now: rounds,conf_note,result,__ore | words_sheet,body_mind_line,mech_title,across_chart,next_chapters,__ore
+  content file now: ["I move in boldly, checker","Add this hour to my chart, checker {mark} →","This month, checker"]
+PASS the content file carries the three synced words
+== the other tools that write station files (each writes only its own file)
+PASS build-almanac-content default (exit 0): both station files byte for byte the same, every key and word
+PASS build-almanac-content --check (exit 0): both station files byte for byte the same, every key and word
+PASS build-chapters-content default (exit 0): both station files byte for byte the same, every key and word
+PASS build-chapters-content --check (exit 0): both station files byte for byte the same, every key and word
+PASS build-depth-content default (exit 0): both station files byte for byte the same, every key and word
+PASS build-depth-content --check (exit 0): both station files byte for byte the same, every key and word
+PASS build-stars-content default (exit 0): both station files byte for byte the same, every key and word
+PASS build-stars-content --check (exit 0): both station files byte for byte the same, every key and word
+PASS build-domains-content default (exit 0): both station files byte for byte the same, every key and word
+PASS build-domains-content --check (exit 0): both station files byte for byte the same, every key and word
+PASS build-year-content default (exit 0): both station files byte for byte the same, every key and word
+PASS build-year-content --check (exit 0): both station files byte for byte the same, every key and word
+PASS build-dm-pools default (exit 0): both station files byte for byte the same, every key and word
+PASS build-dm-pools --check (exit 0): both station files byte for byte the same, every key and word
+PASS build-year-content --gate (exit 1): both station files byte for byte the same, every key and word
+PASS export-reading-templates check (exit 0): both station files byte for byte the same, every key and word
+✓ station ↔ live code: every code-mapped field in sync across 248 files (station-only fields not compared — station-owned)
+
+passed 63, failed 0

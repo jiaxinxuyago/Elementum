@@ -1,0 +1,12 @@
+1a. Tables: every member and form against the code table
+  155 units equal the code tables
+1b. Frames: the code is run, every sentence is a frame of its member filled with known values, every frame met
+  code.dayMetrics.facts: 2160 runs, 254 distinct sentences, each a frame of its member. Frames met: 34 of 34.
+  code.compatMetrics.facts: 2400 runs, 1905 distinct sentences, each a frame of its member. Frames met: 35 of 35.
+  code.CodexScreen.ref: 7680 runs of the code's own ref() on 240 charts and three variants each. Forms met: 10 of 10.
+  code.MetricBars.stand_words: 60 renders of the three screens' expressions (every level, kind and pair of ends) equal the unit filled.
+2. The content file against main
+  244 units of the 14 variables in the file, 244 the code gives: the same set.
+  main (origin/main): 7880 units of 226 variables, 0 changed. Now 8124 units of 240 variables: added 14 variables, 244 units. out_of_reach equal: true.
+3. App source against origin/main: 2 files differ (Elementum_App/src/components/dev/dataVarMap.generated.json, Elementum_App/src/content/reading-content.json). Other than the content file and the dev map copy: 0.
+PASS: 244 units of 14 variables equal the code (155 by table, the rest by running the code: 2159 distinct fact sentences, 7680 Codex lines, 60 stand lines), main unchanged.

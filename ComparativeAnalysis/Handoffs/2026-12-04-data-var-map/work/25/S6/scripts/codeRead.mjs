@@ -38,7 +38,8 @@ export function codeRead(root) {
       else if (v && typeof v.type === 'string') walk(v, fn, file);
     }
   };
-  const all = (file) => { const { ast } = load(file); if (!ast.__nodes) { ast.__nodes = []; walk(ast, (n) => ast.__nodes.push(n), file); } return ast.__nodes; };
+  const nodes = new Map();
+  const all = (file) => { if (!nodes.has(file)) { const list = []; walk(load(file).ast, (n) => list.push(n), file); nodes.set(file, list); } return nodes.get(file); };
   const src = (node) => load(owner.get(node)).text.slice(node.start, node.end);
   const decl = (file, name) => {
     const d = all(file).find((n) => n.type === 'VariableDeclarator' && n.id.type === 'Identifier' && n.id.name === name);

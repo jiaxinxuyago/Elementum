@@ -9,3 +9,8 @@
   life_stages.json: name_en{hanzi}
   day_measures.json / pair_measures.json: facts{member:{frame}}, labels{member:{label, ends[2]?}}
   thread_stands.json: where{member}; lifts.json: word{member}; ties.json: tie{member:{word,verb}}; levels.json: stand{n:{trait,style}}
+- Step 2 (done): recount.mjs and templates.mjs taught the card shape (map run on main's source: wrote 0, a no-op). scripts/codeRead.mjs (acorn syntax tree), scripts/spec.mjs (the words of the 14 variables from code), scripts/write-station.mjs wrote the 9 station files (7 new, day/pair measures merged, __to_write kept).
+- Next: switch the 14 records in variables.json (scripts/switch-records.py), then twins, map steps, content, lock base.
+- Step 3 (done, local commit in wtS6): 14 records switched (scripts/switch-records.mjs), pair labels 11 units (each thread has its own ends), lock base 244 words, map steps wrote 0, --check 0, recount no warning, content 8,124 units of 240 variables (main 7,880 of 226), --check current.
+- Next: proof script (scripts/proof.mjs), tool modes on scratch copies, gates, dist compare, SUMMARY.
+- Step 4 (done): scripts/proof.mjs PASS (scripts/proof.out.txt): 244 of 244 units equal the code (155 tables, 34 day frames over 254 sentences, 35 pair frames over 1,905 sentences, 10 Codex forms over 7,680 ref() runs, 60 stand renders), main's 226 variables unchanged, app source = main but the content file and dev map copy.

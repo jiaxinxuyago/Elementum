@@ -179,3 +179,312 @@ Flow calendar clean: the chart's current flow agrees with periodOf in 8 zones.
 ✓ New York 1990-07-15 12:00 summer time (solar 11:04): 辛巳 甲午
 ✓ Shanghai 1988-07-01 00:30 summer time (solar 23:36 on 30 June): 丁巳 庚子
 ✓ The golden chart, 120°E, 1995-04-29 18:00: 庚寅 乙酉
+✓ sweep: 371520 births, 0 differ from the independent derivation
+✓ device time zones: 6 zones, 1 answer
+✓ Asia/Shanghai 1995-04-30 (no summer time): 480 min
+✓ Asia/Shanghai 1988-07-01 (summer time): 540 min
+✓ America/New_York 1990-07-15 (summer time): -240 min
+✓ America/New_York 1990-01-15: -300 min
+✓ Asia/Kolkata 2000-06-01: 330 min
+✓ Europe/London 1975-07-01 (summer time): 60 min
+✓ an unknown or missing zone gives no offset (the engine then reads UTC+8)
+
+✓ the birth instant: one solar time, the same on every device
+✓ Self-Report bought by a subscriber: customer link kept (cus_A), report granted
+✓ the cancellation lands: sub_status canceled
+✓ a late "active" from before the cancellation is ignored: 200 received (older event — ignored)
+✓ an "active" of the same second as the cancellation is ignored: canceled
+✓ the first checkout event sent again does not switch it back on: canceled
+✓ a real new subscription later is applied: seeker active
+✓ a cancellation delivered twice is applied both times with the same result
+✓ an early founder who pays again stays advisor
+✓ a new founder: tier seeker, Advisor until a year from the event, the same date when the event is sent again
+✓ a Self-Report grant does not touch the tier
+✓ 900 yen is not a Founding Pass: nothing granted, 200 received (unknown product — logged)
+✓ a dollar price shown in euros (currency_conversion) is granted by its dollar amount
+✓ an unpaid checkout grants nothing: 200 received
+✓ and is granted when the payment settles
+✓ a fresh event for a customer with no row asks Stripe to retry: 500 customer not linked yet
+✓ a cancellation for a customer with no row is acknowledged: 200 received (customer not linked — logged)
+✓ a bad signature is refused before anything is read: 400 invalid signature
+✓ the 100%-off test coupon still grants the Founding Pass
+
+✓ all webhook cases pass
+PASS  1a parallel: exactly 5 of 20 pass, 15 get 429  [200 x5, 429 x15]
+PASS  1b parallel: the model was called exactly 5 times  [anthropic calls 5]
+PASS  1c parallel: stored msgs is 5 (no lost update)  [msgs 5]
+PASS  1d parallel: tokens are the sum of 5 real replies  [in 20500, out 615]
+PASS  1e the old whole-table read is gone  [llm_usage table reads 0]
+PASS  2a abort: counted as one message  [msgs 1]
+PASS  2b abort: the hold stands as its cost (settle never ran)  [in 4000, out 350, add_tokens calls 0]
+PASS  2c abort: after 5 aborted requests the 6th gets 429  [status 429, msgs 5, anthropic calls 5]
+PASS  3 reserve http500: 503, error body, no model call, logged  [status 503, body {"error":"the consultant is momentarily unavailable"}, anthropic calls 0]
+PASS  3 reserve http404: 503, error body, no model call, logged  [status 503, body {"error":"the consultant is momentarily unavailable"}, anthropic calls 0]
+PASS  3 reserve network: 503, error body, no model call, logged  [status 503, body {"error":"the consultant is momentarily unavailable"}, anthropic calls 0]
+PASS  3 reserve malformed: 503, error body, no model call, logged  [status 503, body {"error":"the consultant is momentarily unavailable"}, anthropic calls 0]
+PASS  3 reserve null: 503, error body, no model call, logged  [status 503, body {"error":"the consultant is momentarily unavailable"}, anthropic calls 0]
+PASS  3 reserve html: 503, error body, no model call, logged  [status 503, body {"error":"the consultant is momentarily unavailable"}, anthropic calls 0]
+PASS  3 unreadable DAILY_CAP: 503, no rpc, no model call  [status 503]
+PASS  4a cap: 429 + the same body as before  [status 429, body {"error":"daily limit reached — the consultant returns tomorrow"}]
+PASS  4b budget: 503 + the same body as before, caller not counted  [status 503, body {"error":"the consultant is resting this month"}, log "MONTHLY LLM BUDGET REACHED: $150.00"]
+PASS  4c just under the budget ($149.97): allowed  [status 200]
+PASS  5a normal: 200 text/event-stream, bytes passed through  [status 200, text "Hello there."]
+PASS  5b normal: 1 message, real tokens replace the hold  [msgs 1, in 4100, out 123]
+PASS  6a bad json: 400 and not counted  [status 400, reserve calls 0]
+PASS  6b model error: 502, message stays counted, hold given back  [status 502, msgs 1, in 0, out 0]
+PASS  6c settle fails: reply still delivered, logged loudly, hold kept  [log "LLM USAGE NOT SETTLED (hold kept) user u6 2026-12-08: llm_usage_add_tokens 500: {"message":"boom"}"]
+PASS  6d no session: 401, nothing reserved  [status 401]
+
+ALL CHECKS PASSED
+── 1. real-shaped subscriptions are accepted
+PASS  Chrome accepted (188 chars, fcm.googleapis.com)  [status 200]
+PASS  Firefox accepted (232 chars, updates.push.services.mozilla.com)  [status 200]
+PASS  Safari accepted (108 chars, web.push.apple.com)  [status 200]
+PASS  Edge accepted (397 chars, wns2-by3p.notify.windows.com)  [status 200]
+PASS  signed-in subscribe with a UUID userId accepted
+PASS  four rows stored
+── 2. refused with 400, nothing written
+PASS  http endpoint  [status 400, "endpoint must be https"]
+PASS  host not on the list  [status 400, "endpoint host is not a known push service"]
+PASS  look-alike evil-notify.windows.com.attacker.net  [status 400, "endpoint host is not a known push service"]
+PASS  look-alike attackerpush.apple.com  [status 400, "endpoint host is not a known push service"]
+PASS  look-alike fcm.googleapis.com.attacker.net  [status 400, "endpoint host is not a known push service"]
+PASS  bare push.apple.com.evil.io  [status 400, "endpoint host is not a known push service"]
+PASS  endpoint with a port  [status 400, "endpoint must be https://host/path with no port"]
+PASS  endpoint with the default port spelled out  [status 400, "endpoint must be https://host/path with no port"]
+PASS  endpoint with credentials  [status 400, "endpoint must not carry credentials"]
+PASS  credentials trick (allowed host as userinfo)  [status 400, "endpoint must not carry credentials"]
+PASS  internal address  [status 400, "endpoint host is not a known push service"]
+PASS  oversized endpoint (3000 chars)  [status 400, "endpoint too long"]
+PASS  endpoint not a string  [status 400, "endpoint required"]
+PASS  p256dh wrong length (64 bytes)  [status 400, "p256dh must be a 65 byte P-256 point in base64url"]
+PASS  p256dh 65 bytes not starting 0x04  [status 400, "p256dh must be a 65 byte P-256 point in base64url"]
+PASS  p256dh 65 bytes, 0x04, not on the curve  [status 400, "p256dh is not a valid P-256 point"]
+PASS  p256dh not base64url  [status 400, "p256dh must be a 65 byte P-256 point in base64url"]
+PASS  auth wrong length (15 bytes)  [status 400, "auth must be 16 bytes in base64url"]
+PASS  auth wrong length (32 bytes)  [status 400, "auth must be 16 bytes in base64url"]
+PASS  megabyte p256dh (body cap)  [status 400, "body too large"]
+PASS  megabyte auth (body cap)  [status 400, "body too large"]
+PASS  5,000 char p256dh inside the body cap (field cap)  [status 400, "p256dh must be a 65 byte P-256 point in base64url"]
+PASS  5,000 char auth inside the body cap (field cap)  [status 400, "auth must be 16 bytes in base64url"]
+PASS  megabyte key direct to the key check
+PASS  hour of 24  [status 400, "utcHour must be an integer 0 to 23"]
+PASS  hour of -1  [status 400, "utcHour must be an integer 0 to 23"]
+PASS  hour of 7.5  [status 400, "utcHour must be an integer 0 to 23"]
+PASS  hour as a string  [status 400, "utcHour must be an integer 0 to 23"]
+PASS  userId not a UUID  [status 400, "userId must be a UUID"]
+PASS  oversized body (padding field, 20 KB)  [status 400, "body too large"]
+PASS  body is an array  [status 400, "bad json"]
+PASS  body is not JSON  [status 400, "bad json"]
+PASS  hour absent still defaults to 8 (unchanged)
+── 3. /send-now, /unsubscribe, /schedule cannot be aimed off the list
+PASS  /send-now refuses an off-list endpoint even when a row exists  [status 400]
+PASS  /send-now refuses http://127.0.0.1:8080
+PASS  /unsubscribe refuses an off-list endpoint
+PASS  /schedule (ALMANAC_PUSH off) unchanged: disabled
+PASS  /schedule (ALMANAC_PUSH on) refuses an off-list endpoint
+PASS  /schedule (ALMANAC_PUSH on) still works for a real endpoint
+PASS  /send-now to a real stored subscription sends an encrypted push  [bytes 272]
+PASS  /send-now unknown subscription still 404
+── 4. cron: junk-key row deleted, the others still get their push
+push keys unusable, pruning https://fcm.googleapis.com/fcm/send/junk-keys-row
+push keys unusable, pruning https://fcm.googleapis.com/fcm/send/megabyte-key-row
+push endpoint off the allow list, skipped https://attacker.example/planted-before-fix
+push cron hour=6 subs=7 sent=4 quiet=0 pruned=2 skipped=1 pruneDeferred=0
+PASS  select carries an order and a limit  [utc_hour=eq.6&select=endpoint,p256dh,auth&order=created_at.asc,endpoint.asc&limit=41]
+PASS  junk-key row deleted
+PASS  megabyte-key row deleted
+PASS  all four real subscriptions got a push  [4 pushes]
+PASS  four real rows still stored
+PASS  planted off-list row never fetched (and kept, logged)
+PASS  /send-now on a junk-key row deletes it (410)  [status 410]
+── 5. cron: network failure, 503, 500 keep the row. 404 and 410 prune
+push failed TypeError: fetch failed (simulated network error)
+push non-2xx 503 https://updates.push.services.mozilla.com/wpush/v2/gAAAAAB0R
+push non-2xx 500 https://wns2-by3p.notify.windows.com/w/?token=BQYAAADI2kk0r4
+push cron hour=6 subs=4 sent=1 quiet=0 pruned=0 skipped=0 pruneDeferred=0
+PASS  network failure does not delete the row
+PASS  503 does not delete the row
+PASS  500 does not delete the row
+PASS  the healthy row was still sent
+send-now failed TypeError: fetch failed (simulated network error)
+PASS  /send-now network failure: 502, row kept
+PASS  /send-now 503: reported, row kept
+push failed SyntaxError: Expected property name or '}' in JSON at position 1 (line 1 column 2)
+push failed SyntaxError: Expected property name or '}' in JSON at position 1 (line 1 column 2)
+push failed SyntaxError: Expected property name or '}' in JSON at position 1 (line 1 column 2)
+push failed SyntaxError: Expected property name or '}' in JSON at position 1 (line 1 column 2)
+push cron hour=6 subs=4 sent=0 quiet=0 pruned=0 skipped=0 pruneDeferred=0
+PASS  a broken VAPID secret (our fault) deletes nothing
+push cron hour=6 subs=4 sent=2 quiet=0 pruned=2 skipped=0 pruneDeferred=0
+PASS  410 and 404 still prune (unchanged)
+── 6. cron at scale: limit, order, budget
+push cron hour=6 subs=40 sent=40 quiet=0 pruned=0 skipped=0 pruneDeferred=0
+PASS  60 rows in the hour: exactly 40 sent, the oldest ones
+PASS  overflow logged loudly with the true total  [PUSH CRON OVER LIMIT hour=6 rows=60 limit=40: only the oldes]
+PUSH CRON OVER LIMIT hour=6 rows=60 limit=40: only the oldest 40 subscriptions get today's push. Raise CRON_ROW_LIMIT (needs Workers Paid) or check the table for a flood.
+push cron hour=6 subs=40 sent=0 quiet=0 pruned=9 skipped=0 pruneDeferred=31
+PASS  all 40 rows dead: run stays within 50 subrequests, 9 pruned, rest wait  [50 calls, 51 rows left]
+── 7. unchanged routes
+PASS  /report without key 401
+PASS  /report wrong key 401
+PASS  /report right key sends to REPORT_TO
+PASS  /report keeps accepting a long report (no new body cap)
+PASS  /message 200, CORS still pinned to elementum.life
+PASS  /unsubscribe deletes a real row
+PASS  VAPID header reused for two sends to one service
+PASS  VAPID header differs for another service
+PASS  VAPID headers verify, audience and 12 hour expiry right
+
+74 passed, 0 failed
+✓ 河洛理数: five classical births, the line periods, five 流年 runs and 12960 charts over 110 years
+✓ lunarNewYear.js is current
+✓ golden 庚 (1995-04-29 18:00 Beijing): band concentrated · friction Metal/Earth · catalyst Fire/Wood/Water
+✓ weak 丁, one shadow door (Order): band open · friction Water/Metal/Earth · catalyst Wood/Fire
+✓ strong 庚, no shadow door: band concentrated · friction Metal/Earth · catalyst Fire/Water/Wood
+✓ strong 庚, lone Mind door (Earth 54): band concentrated · friction Metal/Earth · catalyst Fire/Wood/Water
+✓ moderate 庚, Wood 30 (Balanced baseline): band balanced · balanced Wood/Fire/Metal/Earth/Water
+✓ moderate 庚, Wood 40 (band split): band open · friction Wood/Water/Fire · catalyst Earth/Metal
+✓ moderate 庚, Metal 60 (core exempt): band balanced · balanced Metal/Earth/Water/Wood/Fire
+✓ strong 辛 (yin), heavy Earth: band concentrated · friction Metal/Earth · catalyst Fire/Wood/Water
+  volume boundaries (classifier): 12 points + Balanced guard 39.9 / 40 / 40.1 + core 60
+  page turns across the volume boundaries: 10 states
+  ledger · single face 偏财: Spots openings · Quick to start · Generous
+  ledger · lead 59.4 / 40.6 → 2+2: Spots openings (偏财) · Quick to start (偏财) · Saves first (正财) · Loyal (正财)
+  ledger · lead 60 / 40 → 2+1: Spots openings (偏财) · Quick to start (偏财) · Saves first (正财)
+  ledger · lead 60.6 / 39.4 → 2+1: Spots openings (偏财) · Quick to start (偏财) · Saves first (正财)
+  ledger · reversed lead 正财 65 / 35 → 2+1: Patient builder (正财) · Saves first (正财) · Spots openings (偏财)
+  ledger · 50 / 50 tie → 2+2, yang face leads (stable sort): Spots openings (偏财) · Quick to start (偏财) · Saves first (正财) · Loyal (正财)
+  E1/E2 diagnosis rows echo their energy pages: 40 rows across 8 fixtures
+  M1 function metrics: 40 energy pages across 8 fixtures, the core's style level checked on 8
+
+✓ selection fixtures: every contract holds
+  edge · the ruling domains, the lead, the metric: 50 edges checked
+  note · FUNCTION · the core's style bar: level 4 is never reached, by the rule as it stands (known, not ruled on)
+✓ the measures: 17 measure families reach every level their rule allows over 600 charts, 3600 days and 1800 pairs, and the golden set (40 charts, 80 pairs) holds its levels
+203 charts rendered (the three review charts + 200 seeded random)
+
+  0% placeholder  Domains · headline  (0 of 1624 lines)
+  0% placeholder  Domains · How you are  (0 of 1624 lines)
+  0% placeholder  Domains · seat block  (0 of 2559 lines)
+  0% placeholder  Domains · gap row  (0 of 689 lines)
+  0% placeholder  Domains · By year  (0 of 3303 lines)
+  0% placeholder  Blueprint · 1 structure  (0 of 660 lines)
+  0% placeholder  Blueprint · 2 runs on and lacks  (0 of 773 lines)
+  0% placeholder  Blueprint · 2 season  (0 of 552 lines)
+  0% placeholder  Blueprint · 3 seen and unseen  (0 of 1406 lines)
+  0% placeholder  Blueprint · 4 pairings and clashes  (0 of 1025 lines)
+
+0 distinct missing keys.
+PASS: no placeholder line on any Domains surface.
+PASS: 1191 units clean.
+PASS: 650 seat units clean.
+木 catalyst 比肩+劫财 2+1: Does it alone/Sets own pace/Goes first  →  Does it alone/Consistent/Goes first
+木 catalyst 比肩+劫财 2+2: Does it alone/Sets own pace/Goes first/Loves a race  →  Does it alone/Consistent/Goes first/Loves a race
+木 catalyst 劫财+比肩 2+2: Goes first/Loves a race/Does it alone/Sets own pace  →  Goes first/Loves a race/Does it alone/Consistent
+木 friction 食神+伤官 2+1: Coasts along/Never says no/Talks back  →  Coasts along/Never says no/Shows off
+木 friction 食神+伤官 2+2: Coasts along/Never says no/Talks back/Shows off  →  Coasts along/Comfort first/Talks back/Shows off
+木 friction 伤官+食神 2+2: Talks back/Shows off/Coasts along/Never says no  →  Talks back/Shows off/Coasts along/Comfort first
+木 catalyst 偏财+正财 2+1: Spots openings/Quick to start/Patient builder  →  Spots openings/Quick to start/Saves first
+木 catalyst 偏财+正财 2+2: Spots openings/Quick to start/Patient builder/Saves first  →  Spots openings/Quick to start/Saves first/Loyal
+木 catalyst 正财+偏财 2+2: Patient builder/Saves first/Spots openings/Quick to start  →  Patient builder/Loyal/Spots openings/Generous
+木 friction 偏财+正财 2+1: Chases the new/Spread thin/Stays too long  →  Chases the new/Spread thin/Counts everything
+木 friction 偏财+正财 2+2: Chases the new/Spread thin/Stays too long/Counts everything  →  Chases the new/Spread thin/Counts everything/Slow to trust
+木 friction 正财+偏财 2+1: Stays too long/Counts everything/Chases the new  →  Stays too long/Counts everything/Spread thin
+木 friction 正财+偏财 2+2: Stays too long/Counts everything/Chases the new/Spread thin  →  Counts everything/Slow to trust/Chases the new/Spread thin
+火 friction 食神+伤官 2+1: Never says no/Drifts/Talks back  →  Never says no/Drifts/Needs an audience
+火 friction 食神+伤官 2+2: Never says no/Drifts/Talks back/Needs an audience  →  Drifts/Pleasure first/Talks back/Needs an audience
+火 friction 伤官+食神 2+1: Talks back/Needs an audience/Never says no  →  Talks back/Needs an audience/Drifts
+火 friction 伤官+食神 2+2: Talks back/Needs an audience/Never says no/Drifts  →  Talks back/Needs an audience/Drifts/Pleasure first
+火 catalyst 偏财+正财 2+2: Sees chances early/Gives easily/Keeps it going/Saves first  →  Sees chances early/Gives easily/Keeps it going/Shows up daily
+火 catalyst 正财+偏财 2+2: Keeps it going/Saves first/Sees chances early/Gives easily  →  Keeps it going/Shows up daily/Sees chances early/Gives easily
+火 friction 偏财+正财 2+1: Chases the new/Spends it fast/Counts everything  →  Chases the new/Looks past home/Counts everything
+火 friction 偏财+正财 2+2: Chases the new/Spends it fast/Counts everything/Plays it safe  →  Chases the new/Looks past home/Counts everything
+  (no clean 2+2: shows 2+1)
+火 friction 正财+偏财 2+1: Counts everything/Plays it safe/Chases the new  →  Counts everything/Plays it safe/Looks past home
+火 friction 正财+偏财 2+2: Counts everything/Plays it safe/Chases the new/Spends it fast  →  Counts everything/Plays it safe/Looks past home
+  (no clean 2+2: shows 2+1)
+土 catalyst 比肩+劫财 2+1: Sets own bar/Needs no backup/Better with rivals  →  Sets own bar/Needs no backup/Bets big
+土 catalyst 比肩+劫财 2+2: Sets own bar/Needs no backup/Better with rivals/Bets big  →  Sets own bar/Needs no backup/Bets big/Shares the credit
+土 catalyst 劫财+比肩 2+1: Better with rivals/Bets big/Sets own bar  →  Better with rivals/Bets big/Needs no backup
+土 catalyst 劫财+比肩 2+2: Better with rivals/Bets big/Sets own bar/Needs no backup  →  Better with rivals/Bets big/Needs no backup/Holds steady
+土 catalyst 偏财+正财 2+2: Far-sighted/Takes the chance/Makes things last/Saves first  →  Takes the chance/Shares the win/Makes things last/Loyal
+土 catalyst 正财+偏财 2+2: Makes things last/Saves first/Far-sighted/Takes the chance  →  Makes things last/Loyal/Takes the chance/Shares the win
+土 friction 偏财+正财 2+1: Chases every chance/Spread too thin/Keeps everything  →  Chases every chance/Spread too thin/Hates to spend
+土 friction 偏财+正财 2+2: Chases every chance/Spread too thin/Keeps everything/Hard to move  →  Spread too thin/Half-finished/Keeps everything/Hates to spend
+土 friction 正财+偏财 2+1: Keeps everything/Hard to move/Chases every chance  →  Keeps everything/Hard to move/Spread too thin
+土 friction 正财+偏财 2+2: Keeps everything/Hard to move/Chases every chance/Spread too thin  →  Keeps everything/Hates to spend/Spread too thin/Half-finished
+土 catalyst 偏印+正印 2+2: Self-taught/Reads between lines/Calming presence/Knows what works  →  Self-taught/Reads between lines/Calming presence/Patient teacher
+土 catalyst 正印+偏印 2+2: Calming presence/Knows what works/Self-taught/Reads between lines  →  Calming presence/Knows what works/Self-taught/Solo thinker
+金 catalyst 偏财+正财 2+1: Spots the opening/Starts fast/Finishes things  →  Spots the opening/Starts fast/Saves first
+金 catalyst 偏财+正财 2+2: Spots the opening/Starts fast/Finishes things/Saves first  →  Spots the opening/Starts fast/Saves first/Stands by people
+金 catalyst 正财+偏财 2+2: Finishes things/Saves first/Spots the opening/Starts fast  →  Finishes things/Stands by people/Spots the opening/Open-handed
+金 friction 偏财+正财 2+1: Always moving on/Spread thin/Holds on tight  →  Spread thin/Spends it all/Avoids change
+金 friction 偏财+正财 2+2: Always moving on/Spread thin/Holds on tight/Plays it safe  →  Spread thin/Spends it all/Avoids change
+  (no clean 2+2: shows 2+1)
+金 friction 正财+偏财 2+1: Holds on tight/Plays it safe/Always moving on  →  Holds on tight/Plays it safe/Spread thin
+金 friction 正财+偏财 2+2: Holds on tight/Plays it safe/Always moving on/Spread thin  →  Holds on tight/Plays it safe/Spread thin
+  (no clean 2+2: shows 2+1)
+水 catalyst 比肩+劫财 2+1: Carries own weight/Even pace/Loves a race  →  Carries own weight/Decides alone/Loves a race
+水 catalyst 比肩+劫财 2+2: Carries own weight/Even pace/Loves a race/Jumps in first  →  Carries own weight/Decides alone/Loves a race/Jumps in first
+水 catalyst 劫财+比肩 2+2: Loves a race/Jumps in first/Carries own weight/Even pace  →  Loves a race/Jumps in first/Carries own weight/Decides alone
+水 friction 比肩+劫财 2+2: Keeps to yourself/Never asks/Races in secret/Spends shared money  →  Keeps to yourself/Never asks/Races in secret/Never enough
+水 friction 劫财+比肩 2+2: Races in secret/Spends shared money/Keeps to yourself/Never asks  →  Races in secret/Spends shared money/Keeps to yourself/Expects the same
+水 catalyst 食神+伤官 2+1: Giving/Unforced/Quick-witted  →  Giving/Unforced/Original
+水 catalyst 食神+伤官 2+2: Giving/Unforced/Quick-witted/Original  →  Giving/Warm/Quick-witted/Original
+水 catalyst 伤官+食神 2+2: Quick-witted/Original/Giving/Unforced  →  Quick-witted/Original/Giving/Warm
+水 catalyst 偏财+正财 2+2: Sees it coming/Moves early/Saves first/Sleeps on it  →  Sees it coming/Moves early/Saves first/Shows up daily
+水 catalyst 正财+偏财 2+2: Saves first/Sleeps on it/Sees it coming/Moves early  →  Saves first/Shows up daily/Sees it coming/Moves early
+水 friction 偏财+正财 2+1: Leaves too soon/Spends it fast/Holds it back  →  Leaves too soon/Looks past people/Counts every cost
+水 friction 偏财+正财 2+2: Leaves too soon/Spends it fast/Holds it back/Counts every cost  →  Leaves too soon/Looks past people/Counts every cost
+  (no clean 2+2: shows 2+1)
+水 friction 正财+偏财 2+1: Holds it back/Counts every cost/Leaves too soon  →  Holds it back/Counts every cost/Looks past people
+水 friction 正财+偏财 2+2: Holds it back/Counts every cost/Leaves too soon/Spends it fast  →  Holds it back/Counts every cost/Looks past people
+  (no clean 2+2: shows 2+1)
+200 blends checked, 56 changed, 0 failures
+dmPools.js is current (10 stems).
+domains.js in sync (70 seats, 10 gods, 9 pairs)
+depth.js in sync (534 units)
+depthChaptersEnergy.js in sync (607 units)
+depthStars.js in sync (287 units)
+almanac.js is current (384 units).
+✓ the station: 1225 units, 0 failing
+year.js is current (1225 units).
+reading-content.json is current (7922 units of 234 variables, 1.64 MB).
+✓ year reading: 4860 charts, every unit found, 775 different paragraphs used
+✓ station ↔ live code: every code-mapped field in sync across 248 files (station-only fields not compared — station-owned)
+✓ data variable map · 133 axes, 359 variables, 139 pages, 1077 fields, 273 obsolete rows · hash 393368f72df5
+  837 generated files agree with the source. Writers: docs 3, xlsx 1, dev 1, station 1412
+  582 files that repeat station text were not compared (the twin tool writes them again on its next run)
+Not proven here (15), with the reason:
+  · FAMILY·ENERGY_STATE × 17                 the cells the engine can reach, under the product. Proven by the slow test, npm run datamap:engine
+  · FAMILY·PERIOD·POLE × 13                  the cells the engine can reach, under the product. Proven by the slow test, npm run datamap:engine
+  · STRUCTURE_STATE × 87                     the states the engine meets over 337,129 charts. Proven by the slow test, npm run datamap:engine
+  · YEAR_REACTION·FAMILY·STRENGTH × 42       the cells the engine can reach, under the product. Proven by the slow test, npm run datamap:engine
+  · PERIOD_LEAD × 37                         the leads the engine meets. Proven by the slow test, npm run datamap:engine
+  · DOMAIN_MEASURE × 3                       read from a function body in a .jsx file (JourneyStage.jsx domMeasure)
+  · DOMAIN_MEASURE·BAND × 9                  a product, and DOMAIN_MEASURE is not proven here
+  · TIME_SPAN × 5                            the spans liftOf is called for, read from two resolvers
+  · PART × 0                                 no count of its own: the number of parts is on each variable
+  · TEMPLATED × 1                            one by definition: text written once for every reader
+  · CHART × 1                                one by definition: one chart a reader (ruling 41)
+  · PAIR × 1                                 one by definition: one pair at a time (ruling 46)
+  · NONE × 0                                 no class: a free number or date
+  · ROLE_STATE × 8                           obsolete. Read from the keys of two retired templates, no constant
+  · PRESENCE × 4                             obsolete. Empty in the station and read by nothing
+✓ data variable map: 118 of 133 axis counts equal the code (list 59, keys 22, run 8, text 14, files 3, product 12). Live axes: 109 of 122. 15 cannot be proven by this test.
+✓ data variable map: the cells with no line of 7 variables of code text equal the code (30 cells).
+✓ data variable map: the members of 22 axes equal the lists made again from the code, member for member. STRUCTURE_STATE: every member is made of parts the map holds, and the slow test (npm run datamap:engine) proves the list. Live axes with a rule and no list: PART.
+
+The recount: 237 of 237 station variables hold the lines the map counts. 0 differ. 8 could not be counted (planned, with no key of their own yet).
+  Every registry key, template and unit family of the station is claimed by a variable, a key or an obsolete row.
+  Code lines cited in the source: 1073. None is past the end of its file, and every line cited with a name of code still holds that name.
+  DAY_MEASURE holds 1 station file beside its card (Reading/Database/templates/by_axis/json/00_NEW_AXES/1_TO_WRITE/DAY_MEASURE), its home by ruling Q34. The twin tool mirrors it.
+  PAIR_MEASURE holds 1 station file beside its card (Reading/Database/templates/by_axis/json/00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE), its home by ruling Q34. The twin tool mirrors it.
+  DOMAIN_MEASURE holds 1 station file beside its card (Reading/Database/templates/by_axis/json/00_NEW_AXES/1_TO_WRITE/DOMAIN_MEASURE), its home by ruling Q34. The twin tool mirrors it.
+  DAY_MEASURE·BAND holds 1 station file beside its card (Reading/Database/templates/by_axis/json/00_NEW_AXES/1_TO_WRITE/DAY_MEASURE_BAND), its home by ruling Q34. The twin tool mirrors it.
+  PAIR_MEASURE·BAND holds 1 station file beside its card (Reading/Database/templates/by_axis/json/00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE_BAND), its home by ruling Q34. The twin tool mirrors it.
+  DOMAIN_MEASURE·BAND holds 1 station file beside its card (Reading/Database/templates/by_axis/json/00_NEW_AXES/1_TO_WRITE/DOMAIN_MEASURE_BAND), its home by ruling Q34. The twin tool mirrors it.
+  Every placeholder template points at the keys the station holds today.
+  No warning of the recount.
+SCHEMA STATIC PASS: 139 pages. Signals: 754 pieces read (386 classes, 79 tags with a class, 112 classes that must sit together, 28 attributes, 20 routes, 18 screens, 78 reader ids, 29 texts, 4 window names), 0 missing on 0 pages. 139 pages held against the code that draws them, 0 against the whole source. Fields: 1077 (5 with no path, 4 written by hand), 7867 pieces read, 0 fields with a missing piece on 0 pages (warnings). 10 later classes not set as written and 104 fields the page's own code does not cover, not warned about. Passed by a pattern: prefix 21 (4 in a signal), tag 4 (0 in a signal), slot 8 (1 in a signal), idslot 31 (31 in a signal), value 6 (6 in a signal), pieces 1 (1 in a signal). 2846 places that set a class in 176 files, 29 routes, 11 screens, 20 reader ids. 2.0s.

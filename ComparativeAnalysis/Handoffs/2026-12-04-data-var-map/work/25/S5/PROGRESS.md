@@ -11,3 +11,6 @@ Worktree: scratchpad/wtS5 (detached, from origin/main 3937b929). Notes here.
 - Next: proof script, tool modes on a scratch copy, gates, dist compare, commit.
 - [x] Proof (scripts/proof.mjs, out scripts/proof.out.txt): exit 0. 42 of 42 units read back with unit() equal the code words, 58 renders of the code's own expression equal fill(unit) (journeyData.js imported whole, DEPTH_WORDS, ROUNDS, confNote evaluated from their files). Base 7,880 units unchanged, 42 added, all in the spec, bag of words equal, out_of_reach equal. App source files differ from origin/main: 0.
 - Next: tool modes on a scratch copy, npm run check, build, dist compare, commit.
+- [x] npm run check exit 0 (scripts/check.out.txt: eslint 0 errors 91 warnings, recount no warning, 261 twins agree, content current). Live build exit 0, diff -rq against origin/main's build empty (scripts/dist-diff.txt), no DevBar, data-devbar or dataVarMap.
+- [x] Frozen: local commit 58ad6a12 in wtS5 on 3937b929. Not pushed.
+- Next: tool modes (scripts/tools-proof/prove-tools.sh 58ad6a12) on a scratch worktree.

@@ -1,0 +1,81 @@
+== build-almanac-content.mjs (default: write almanac.js and the push copy)
+transcribed 384 units from the station into src/content/almanac.js
+push copy: 15 energy halves, 37 landing halves, 15 bodies
+  tpl_almanac.json: byte for byte the same
+  tpl_compat.json: byte for byte the same
+  almanac.js: byte for byte the same
+  almanacCopy.js: byte for byte the same
+== build-almanac-content.mjs --check
+almanac.js is current (384 units).
+  tpl_almanac.json: byte for byte the same
+== build-almanac-content.mjs --adopt, main's tool (before the mend)
+adopted 378 units into the station from out-1.json, out-2.json, out-3.json, out-4.json, out-5.json, template.json
+    S4 keys the same: 0 of 8 (CHANGED: condition_head, landing_clause, also_touched, land_head, season_month, void_line, ahead, lock_whole_year) · their order kept: false · other top-level keys changed: __ore, __to_write, $provenance (owned by the tool: provenance) · strings of the file before: 1162, lost: 769 e.g. "humanized-language pass batch/out-1.json, gated (owner ALM-H1 A, ALM-H2 A, 2026
+== build-almanac-content.mjs --adopt, the mended tool
+244 earlier units kept in candidates.__ore.retired
+adopted 378 units into the station from out-1.json, out-2.json, out-3.json, out-4.json, out-5.json, template.json
+    S4 keys the same: 8 of 8 · their order kept: true · other top-level keys changed: none (owned by the tool: provenance, $provenance) · strings of the file before: 1162, lost: 0
+    units before 384 · after 378 · changed or left out 244 · each in __ore.retired with its words: true · with its provenance: true · $provenance rows added: 1 · __to_write equal: true · top __ore equal: true
+  tpl_compat.json: byte for byte the same
+== build-almanac-content.mjs --adopt over a station that already has candidates.__ore (a planted retired row and another set): both kept
+adopted 378 units into the station from out-1.json, out-2.json, out-3.json, out-4.json, out-5.json, template.json
+    the planted __ore.retired row first: true · __ore.other kept: true
+== build-chapters-content.mjs (default and --check: it reads the shared land.year units of tpl_almanac)
+wrote src/content/depthChaptersEnergy.js (607 units)
+depthChaptersEnergy.js in sync (607 units)
+  tpl_almanac.json: byte for byte the same
+== build-push-copy.mjs
+push copy: 15 energy halves, 37 landing halves, 15 bodies
+  almanacCopy.js: byte for byte the same
+  tpl_almanac.json: byte for byte the same
+== export-reading-templates.mjs (its default is the check, it writes nothing)
+✓ station ↔ live code: every code-mapped field in sync across 248 files (station-only fields not compared — station-owned)
+  tpl_almanac.json: byte for byte the same
+  tpl_compat.json: byte for byte the same
+== build-template-twins.mjs, then --restore
+✓ 359 placeholder templates, one for each variable, in the folder of its axis under /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/wtS4p/Reading/Database/templates/by_axis/json
+  tpl_almanac.md: byte for byte the same
+  tpl_compat.md: byte for byte the same
+  tpl_almanac.json: byte for byte the same
+✓ 359 placeholder templates, one for each variable, in the folder of its axis under /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/wtS4p/Reading/Database/templates/by_axis/json
+  tpl_almanac.md after --restore: byte for byte the same
+  tpl_compat.json: byte for byte the same
+== sync-md-to-station.mjs --check
+The md twins agree with the station: 259 twins, 7819 editable words, the sync base is current, every generated file is as a tool wrote it, and every copy in code of a word written from an md twin that can be read at its place holds it.
+== sync: an edit of a locked S4 word (tpl_almanac.md land_head.none) is refused
+  edited rows: 1
+  sync exit 1
+      line 412: | `land_head.none` · read-only: still shown from Elementum_App/src/components/dashboard/almanac/AlmanacMonthB1.jsx, editable once its screen…
+      missing: | `land_head.none` · read-only: still shown from Elementum_App/src/components/dashboard/almanac/AlmanacMonthB1.jsx, editable once i…
+      line 412, land_head.none: the app still shows this word from Elementum_App/src/components/dashboard/almanac/AlmanacMonthB1.jsx, so an edit here would never reach a reader. It is not synced. The word becomes editable once its screen reads the content file
+  tpl_almanac.json: byte for byte the same
+== sync: an edit of a locked (B) word (POSITION/bijian_year_stem.md term) is refused
+  edited rows: 2
+  sync exit 1
+      line 20: | `term` · read-only: still shown from Elementum_App/src/content/positions.js, Elementum_App/src/components/reading/positionsResolve.js, edi…
+      missing: | `term` · read-only: still shown from Elementum_App/src/content/positions.js, Elementum_App/src/components/reading/positionsResolv…
+  bijian_year_stem.json: byte for byte the same
+== sync: an edit of a word that is not locked (tpl_almanac.md, a unit) is written, the S4 keys kept
+  edited rows: 1
+  tpl_almanac.json after --dry: byte for byte the same
+  sync exit 0
+    S4 keys the same: 8 of 8 · their order kept: true · other top-level keys changed: none (owned by the tool: $provenance) · strings of the file before: 1162, lost: 0
+    the unit now: "{el} brings Action, a fair share of work that suit" · old word in candidates.__ore: true
+== sync: an edit of a word that is not locked (tpl_compat.md teaser.same) is written, measures_head kept
+  edited rows: 1
+  sync exit 0 (the code copy in compatContent.js is named, as B30 does)
+    S4 keys the same: 1 of 1 · their order kept: true · other top-level keys changed: none (owned by the tool: $provenance) · strings of the file before: 74, lost: 0
+== sync: an edit of a word that is not locked in a POSITION twin (domains[0]) is written, the locked words kept
+  edited rows: 1
+  sync exit 0
+    domains[0] now: Social life · term, term_zh, slot_zh: The Twin at the Year Gate 比肩在年干 年干
+== the lock from the JSON side: a locked S4 word and a locked (B) word changed by hand in the JSON
+  build-reading-content exit 1
+  lines naming the two words: 2
+  the content file is byte for byte as before
+  build-reading-content --check exit 1
+  lockBase --check exit 1
+AlmanacDayB1.jsx positions.js 
+  sync --check exit 1
+== clean
+0
