@@ -1,0 +1,33 @@
+== The generators and the export check, every mode, each from the committed tree (b0cd8bc6): the 7 files stay as they are
+  node tools/build-almanac-content.mjs: exit 0, 0 files of the tree changed, the 7 files the same
+  node tools/build-almanac-content.mjs --check: exit 0, 0 files of the tree changed, the 7 files the same
+  node tools/build-almanac-content.mjs --adopt: exit 0, 1 files of the tree changed [Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json], the 7 files the same
+  node tools/build-chapters-content.mjs: exit 0, 0 files of the tree changed, the 7 files the same
+  node tools/build-chapters-content.mjs --check: exit 0, 0 files of the tree changed, the 7 files the same
+  node tools/build-chapters-content.mjs --adopt: exit 1, 0 files of the tree changed, the 7 files the same
+  node tools/build-chapters-content.mjs --all: exit 0, 0 files of the tree changed, the 7 files the same
+  node tools/build-chapters-content.mjs --fix: exit 1, 0 files of the tree changed, the 7 files the same
+  node tools/build-chapters-content.mjs --polish: exit 1, 0 files of the tree changed, the 7 files the same
+  node tools/build-chapters-content.mjs --retire: exit 0, 0 files of the tree changed, the 7 files the same
+  node tools/build-chapters-content.mjs --why: exit 0, 0 files of the tree changed, the 7 files the same
+  node tools/build-depth-content.mjs: exit 0, 0 files of the tree changed, the 7 files the same
+  node tools/build-depth-content.mjs --check: exit 0, 0 files of the tree changed, the 7 files the same
+  node tools/build-depth-content.mjs --adopt: exit 1, 0 files of the tree changed, the 7 files the same
+  node tools/build-domains-content.mjs: exit 0, 0 files of the tree changed, the 7 files the same
+  node tools/build-domains-content.mjs --check: exit 0, 0 files of the tree changed, the 7 files the same
+  node tools/build-stars-content.mjs: exit 0, 0 files of the tree changed, the 7 files the same
+  node tools/build-stars-content.mjs --check: exit 0, 0 files of the tree changed, the 7 files the same
+  node tools/build-stars-content.mjs --adopt: exit 1, 0 files of the tree changed, the 7 files the same
+  node tools/build-stars-content.mjs --all: exit 0, 0 files of the tree changed, the 7 files the same
+  node tools/build-stars-content.mjs --why: exit 0, 0 files of the tree changed, the 7 files the same
+  node tools/build-year-content.mjs: exit 0, 0 files of the tree changed, the 7 files the same
+  node tools/build-year-content.mjs --check: exit 0, 0 files of the tree changed, the 7 files the same
+  node tools/build-year-content.mjs --adopt: exit 0, 0 files of the tree changed, the 7 files the same
+  node tools/build-year-content.mjs --gate: exit 1, 0 files of the tree changed, the 7 files the same
+  node tools/build-dm-pools.mjs: exit 0, 0 files of the tree changed, the 7 files the same
+  node tools/build-dm-pools.mjs --check: exit 0, 0 files of the tree changed, the 7 files the same
+  node tools/build-push-copy.mjs: exit 0, 0 files of the tree changed, the 7 files the same
+  node tools/export-reading-templates.mjs: exit 0, 0 files of the tree changed, the 7 files the same
+  node tools/export-reading-templates.mjs --check: exit 0, 0 files of the tree changed, the 7 files the same
+  node tools/datamap/members.mjs: exit 0, 0 files of the tree changed, the 7 files the same
+  not run: export-reading-templates.mjs --harvest (the rules forbid it)

@@ -41,3 +41,15 @@ Notes: work/26/S7/. Scripts go to work/26/S7/scripts/.
   signs rendered by React. Base 1482a04d: 8,403 units of 262 variables unchanged. Now 8,524 of 272.
 - [x] Two local commits in wtS7: tools rule (amended), then the station words. Hashes in git log. Not pushed.
 - Next: planted break, tools proof on a scratch copy (every mode of twin tool, map tool, content tool, sync, lock), eslint, npm run check, build, dist compare, SUMMARY.
+- [x] Tools proof scripts/tools-proof/prove-tools.sh (out prove-tools.out.txt) on scratch worktrees of caa32a16 (tools) and b0cd8bc6 (S7):
+  0 the tool rule alone writes 0 on the stack. A every mode of twin tool, map tool, content tool, sync, lockBase leaves the 7 files
+  byte for byte. B locked md edits (gate name, a rank word beside the axis) refused. C JSON hand edit (trio line) refused by the
+  content tool and the checks. D lock off need_label and OWN: md edits synced, only the edited words change (rank.first, absent.chart,
+  own.Wealth), old words to __ore, content follows. E clash, --keep md, --keep json. F recount: no warning, two retired sets claimed.
+  G guards: a beside word that is an axis member fails the map, an empty list fails the map, no list gives 14 units with no member
+  and the content check fails.
+- Running in the background: npm run check in wtS7 (logs/npm-check.log), prove-generators.sh (30 generator modes).
+- Not counted by the map, for the J batches: depthResolve.js:54 GATE_LIFE (draft words), DomainsViews.jsx:24 KEY (childhood, working prime,
+  home years, late life), positions.js:13 GATE_ZH, BlueprintFigures.jsx:24 CAP, BlueprintFigures.jsx:26 TIE_WORD, the regex
+  /Early|Rising|Home|Late/ at GuidanceHub.jsx:40, ChaptersViews.jsx:145 and :208 (reads the chapter word out of a chapter name).
+- Next: planted break, datamap README line for members_beside_axis, eslint count, build and dist compare, SUMMARY.

@@ -145,3 +145,62 @@ $ node tools/sync-md-to-station.mjs
   |   A word typed in a twin goes into the JSON through the sync: run node tools/sync-md-to-station.mjs (it runs this tool after). A read-only part changed by hand is never written over: put it back as it was, or run this tool with --restore.
   the 7 station files: byte for byte the same
 $ node tools/sync-md-to-station.mjs --keep md 00_NAMED/DOMAIN/domains.md own.Career
+  exit 0
+  | wrote by_axis/json/00_NAMED/DOMAIN/domains.json own.Career (code.domainsResolve.OWN): "your work, JSON side" -> "your work, md side". The old word is kept at __ore.retired_2026-12-08_md_edit["own.Career"].
+  |   wrote 9, unchanged 1410. Writers: docs 3, xlsx 1, dev 1, station 1412
+  |   wrote 0, unchanged 1419. Writers: docs 3, xlsx 1, dev 1, station 1412
+  | wrote Elementum_App/src/content/reading-content.json (8524 units of 272 variables, 1.68 MB; 0 units with no member, 0 addressed by their slot name)
+  the 7 station files: DIFFER
+  changed 00_NAMED/DOMAIN/domains.json /candidates/own/Career: "your work, JSON side" -> "your work, md side"
+  added 00_NAMED/DOMAIN/domains.json /candidates/__ore/retired_2026-12-08_md_edit/own.Career "your work, JSON side"
+  added 00_NAMED/DOMAIN/domains.json /$provenance/3/date "2026-12-08"
+  added 00_NAMED/DOMAIN/domains.json /$provenance/3/field "candidates.own.Career"
+  added 00_NAMED/DOMAIN/domains.json /$provenance/3/ruling "Owner Q37 (7 December 2026, \"Edit md, sync to JSON\"): the owner replaced the word in th
+  added 00_NAMED/DOMAIN/domains.json /$provenance/3/md "Reading/Database/templates/by_axis/md/00_NAMED/DOMAIN/domains.md"
+  added 00_NAMED/DOMAIN/domains.json /$provenance/3/older_words_to "candidates.__ore.retired_2026-12-08_md_edit[\"own.Career\"]"
+  leaves compared: 291, differences: 7
+$ node tools/sync-md-to-station.mjs --keep json 00_NAMED/DOMAIN/domains.md own.Health
+  exit 0
+  | kept the JSON word at by_axis/json/00_NAMED/DOMAIN/domains.json own.Health (code.domainsResolve.OWN). The md word "your body, md side" is kept at __ore.retired_2026-12-08_md_edit["md: own.Health"].
+  | put the JSON word back into by_axis/md/00_NAMED/DOMAIN/domains.md line 33, own.Health.
+  |   wrote 9, unchanged 1410. Writers: docs 3, xlsx 1, dev 1, station 1412
+  |   wrote 0, unchanged 1419. Writers: docs 3, xlsx 1, dev 1, station 1412
+  the 7 station files: DIFFER
+  added 00_NAMED/DOMAIN/domains.json /candidates/__ore/retired_2026-12-08_md_edit/md: own.Health "your body, md side"
+  added 00_NAMED/DOMAIN/domains.json /$provenance/4/date "2026-12-08"
+  added 00_NAMED/DOMAIN/domains.json /$provenance/4/field "candidates.own.Health"
+  added 00_NAMED/DOMAIN/domains.json /$provenance/4/ruling "Owner Q37: the owner kept the JSON word with --keep json, and tools/sync-md-to-station.mj
+  added 00_NAMED/DOMAIN/domains.json /$provenance/4/md "Reading/Database/templates/by_axis/md/00_NAMED/DOMAIN/domains.md"
+  added 00_NAMED/DOMAIN/domains.json /$provenance/4/md_word_to "candidates.__ore.retired_2026-12-08_md_edit[\"md: own.Health\"]"
+  leaves compared: 297, differences: 6
+$ node tools/sync-md-to-station.mjs --check
+  exit 0
+  the other 5 station files after D and E against A:
+    00_NAMED/STRUCTURE/structures.json same
+    00_NAMED/GATE/gates.json same
+    00_NAMED/POLE/poles.json same
+    00_NAMED/STRUCTURE_STATUS/structure_status.json same
+    00_NAMED/BOND/bonds.json same
+== F. The recount: the sync's retired sets in the card files are claimed by their obsolete rows
+$ node tools/qa-data-var-map.mjs
+  exit 0
+  |   No warning of the recount.
+  obsolete row:       1 "lives_in": "00_NAMED/DOMAIN/*.json · __ore.retired_2026-12-08_md_edit"
+  obsolete row:       1 "lives_in": "00_NAMED/SHOWN/*.json · __ore.retired_2026-12-08_md_edit"
+== G. The guards of the tool rule, each on a fresh tree of b0cd8bc6
+$ node tools/build-data-var-map.mjs
+  exit 1
+  |   members_beside_axis: 1
+$ node tools/build-data-var-map.mjs
+  exit 1
+  |   members_beside_axis: 1
+  (the record no longer names rank, absent and frame: their lines have no member)
+$ node tools/build-data-var-map.mjs
+  exit 0
+  |   wrote 10, unchanged 1409. Writers: docs 3, xlsx 1, dev 1, station 1412
+$ node tools/build-reading-content.mjs --check
+  exit 1
+  | ✗ 14 units with no member in the map. Give the slot a member or a form of its own in the map (tools/datamap/templates.mjs, axes.json aliases):
+  |     code.depthResolve.need_label > need_label.shown.word
+  |     code.depthResolve.need_label > need_label.shown.figure
+  |     code.depthResolve.need_label > need_label.absent.known_gates

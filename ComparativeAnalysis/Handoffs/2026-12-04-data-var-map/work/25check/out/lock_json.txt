@@ -1,0 +1,39 @@
+ok  POSITION.term | POSITION/shangguan_day_branch.json · term | lockBase --check 1 named | content tool 1 named, file unchanged | content --check 1 named
+ok  POSITION.term_zh | POSITION/shangguan_day_branch.json · term_zh | lockBase --check 1 named | content tool 1 named, file unchanged | content --check 1 named
+ok  POSITION.slot_zh | POSITION/shangguan_day_branch.json · slot_zh | lockBase --check 1 named | content tool 1 named, file unchanged | content --check 1 named
+ok  tpl_hour_chip · pattern | TEMPLATED/tpl_hour_chip.json · pattern | lockBase --check 1 named | content tool 1 named, file unchanged | content --check 1 named
+ok  tpl_relation_row · pattern | TEMPLATED/tpl_relation_row.json · pattern | lockBase --check 1 named | content tool 1 named, file unchanged | content --check 1 named
+ok  code.CodexScreen.ENTRIES | 00_NAMED/CODEX_ENTRY/codex.json · entries["The Five Elements"].body[0] | lockBase --check 1 named | content tool 1 named, file unchanged | content --check 1 named
+ok  code.journeyData.words_sheet | TEMPLATED/tpl_journey.json · words_sheet.decade | lockBase --check 1 named | content tool 1 named, file unchanged | content --check 1 named
+ok  code.depthResolve.STAR_GLOSS | 00_NAMED/STAR/stars.json · gloss.lu | lockBase --check 1 named | content tool 1 named, file unchanged | content --check 1 named
+ok  code.dayMetrics.STAGE_EN | 00_NAMED/LIFE_STAGE/life_stages.json · name_en["沐浴"] | lockBase --check 1 named | content tool 1 named, file unchanged | content --check 1 named
+ok  code.dayMetrics.facts | 00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json · facts.mind.unde | lockBase --check 1 named | content tool 1 named, file unchanged | content --check 1 named
+ok  code.compatMetrics.facts | 00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json · facts.growth. | lockBase --check 1 named | content tool 1 named, file unchanged | content --check 1 named
+ok  code.CompatB1.WHERE | 00_NAMED/THREAD_STAND/thread_stands.json · where["Them, clearly"] | lockBase --check 1 named | content tool 1 named, file unchanged | content --check 1 named
+ok  code.almanacResolve.LIFT_WORD | 00_NAMED/LIFT/lifts.json · word["Leans with you"] | lockBase --check 1 named | content tool 1 named, file unchanged | content --check 1 named
+ok  code.compatMetrics.TIE_WORD | 00_NAMED/TIE/ties.json · tie.join.word | lockBase --check 1 named | content tool 1 named, file unchanged | content --check 1 named
+ok  code.MetricBars.stand_words | 00_NAMED/LEVEL/levels.json · stand["3"].trait | lockBase --check 1 named | content tool 1 named, file unchanged | content --check 1 named
+ok  code.stars.STARS | 00_NAMED/STAR/stars.json · name.lu.zh | lockBase --check 1 named | content tool 1 named, file unchanged | content --check 1 named
+ok  code.RunSequence.body_mind_line | TEMPLATED/tpl_journey.json · body_mind_line | lockBase --check 1 named | content tool 1 named, file unchanged | content --check 1 named
+ok  code.journeyData.mechTitle | TEMPLATED/tpl_journey.json · mech_title.other | lockBase --check 1 named | content tool 1 named, file unchanged | content --check 1 named
+ok  code.V5Views.AcrossChart | TEMPLATED/tpl_journey.json · across_chart.period_day | lockBase --check 1 named | content tool 1 named, file unchanged | content --check 1 named
+ok  code.JourneyStage.v5Next | TEMPLATED/tpl_journey.json · next_chapters | lockBase --check 1 named | content tool 1 named, file unchanged | content --check 1 named
+ok  code.CodexScreen.ref | 00_NAMED/CODEX_ENTRY/codex.json · ref["The Council"] | lockBase --check 1 named | content tool 1 named, file unchanged | content --check 1 named
+ok  code.dayMetrics.labels | 00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json · labels.mind.end | lockBase --check 1 named | content tool 1 named, file unchanged | content --check 1 named
+ok  code.compatMetrics.labels | 00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json · labels.growth | lockBase --check 1 named | content tool 1 named, file unchanged | content --check 1 named
+ok  code.AlmanacViews.CODEX_NOTE | 00_NAMED/CODEX_ENTRY/codex.json · almanac_note["The Five Elements"] | lockBase --check 1 named | content tool 1 named, file unchanged | content --check 1 named
+ok  code.AlmanacDayB1.condition_head | TEMPLATED/tpl_almanac.json · condition_head.top_low | lockBase --check 1 named | content tool 1 named, file unchanged | content --check 1 named
+ok  code.CompatB1.measuresHead | TEMPLATED/tpl_compat.json · measures_head.they_lead | lockBase --check 1 named | content tool 1 named, file unchanged | content --check 1 named
+ok  code.almanacResolve.landing_clause | TEMPLATED/tpl_almanac.json · landing_clause | lockBase --check 1 named | content tool 1 named, file unchanged | content --check 1 named
+ok  code.AlmanacViews.also_touched | TEMPLATED/tpl_almanac.json · also_touched.also | lockBase --check 1 named | content tool 1 named, file unchanged | content --check 1 named
+ok  code.AlmanacMonthB1.landHead | TEMPLATED/tpl_almanac.json · land_head.one | lockBase --check 1 named | content tool 1 named, file unchanged | content --check 1 named
+ok  code.AlmanacViews.season_month_line | TEMPLATED/tpl_almanac.json · season_month.none | lockBase --check 1 named | content tool 1 named, file unchanged | content --check 1 named
+ok  code.AlmanacDayB1.void_line | TEMPLATED/tpl_almanac.json · void_line | lockBase --check 1 named | content tool 1 named, file unchanged | content --check 1 named
+ok  code.almanacResolve.ahead | TEMPLATED/tpl_almanac.json · ahead.gate | lockBase --check 1 named | content tool 1 named, file unchanged | content --check 1 named
+ok  code.AlmanacYearB2.lock_whole_year | TEMPLATED/tpl_almanac.json · lock_whole_year | lockBase --check 1 named | content tool 1 named, file unchanged | content --check 1 named
+ok  code.ChartResonanceScreen.ROUNDS | TEMPLATED/tpl_hour_finder.json · rounds[1].answers[2] | lockBase --check 1 named | content tool 1 named, file unchanged | content --check 1 named
+ok  code.ChartResonanceScreen.confNote | TEMPLATED/tpl_hour_finder.json · conf_note.high | lockBase --check 1 named | content tool 1 named, file unchanged | content --check 1 named
+ok  code.ChartResonanceScreen.result_templates | TEMPLATED/tpl_hour_finder.json · result.runner | lockBase --check 1 named | content tool 1 named, file unchanged | content --check 1 named
+36 of 36 records: the hand edit is red in all three and stays out of the content file
+tree after: 0 changed files
+clean head: lockBase --check exit 0 | Every locked word is as moved from code (793 words).

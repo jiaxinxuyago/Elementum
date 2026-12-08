@@ -1,0 +1,55 @@
+handoff ch/approved.json 607 units, changed: ENERGY action · chapter.day.grow.coming ; ENERGY action · chapter.day.grow.lived
+## chapters --adopt: exit 0 | wrote src/content/depthChaptersEnergy.js (607 units)
+TEMPLATED/tpl_chapters.json: +17 -0 ~2 | strings not found again as a leaf: 0 (not found anywhere: 0)
+changed files 1, strings lost 0
+ M Elementum_App/src/content/depthChaptersEnergy.js
+ M Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json
+   the round's station keys (every candidates key but units and __ore in 85 files): 1225 keys, 0 changed
+handoff chp/base.json 607 units, changed: ENERGY action · chapter.day.grow.coming ; ENERGY action · chapter.day.grow.lived
+## chapters --polish --retire: exit 0 | wrote src/content/depthChaptersEnergy.js (606 units)
+TEMPLATED/tpl_chapters.json: +16 -1 ~1 | strings not found again as a leaf: 0 (not found anywhere: 0)
+changed files 1, strings lost 0
+ M Elementum_App/src/content/depthChaptersEnergy.js
+ M Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json
+   the round's station keys (every candidates key but units and __ore in 85 files): 1225 keys, 0 changed
+handoff chf/approved.json 607 units, changed: ENERGY action · chapter.day.grow.coming ; ENERGY action · chapter.day.grow.lived
+## chapters --fix: exit 0 | wrote src/content/depthChaptersEnergy.js (607 units)
+TEMPLATED/tpl_chapters.json: +11 -0 ~1 | strings not found again as a leaf: 0 (not found anywhere: 0)
+changed files 1, strings lost 0
+ M Elementum_App/src/content/depthChaptersEnergy.js
+ M Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json
+   the round's station keys (every candidates key but units and __ore in 85 files): 1225 keys, 0 changed
+handoff dp/approved.json 534 units, changed: GOD bijian · missing ; GOD bijian · season_need.hidden
+## depth --adopt: exit 0 | wrote src/content/depth.js (534 units)
+TEMPLATED/tpl_depth.json: +8 -0 ~2 | strings not found again as a leaf: 0 (not found anywhere: 0)
+changed files 1, strings lost 0
+ M Elementum_App/src/content/depth.js
+ M Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json
+   the round's station keys (every candidates key but units and __ore in 85 files): 1225 keys, 0 changed
+handoff st/approved.json 287 units, changed: STAR guasu · arriving.decade.coming ; STAR guasu · arriving.decade.now
+## stars --adopt: exit 0 | wrote src/content/depthStars.js (287 units)
+TEMPLATED/tpl_stars.json: +17 -0 ~2 | strings not found again as a leaf: 0 (not found anywhere: 0)
+changed files 1, strings lost 0
+ M Elementum_App/src/content/depthStars.js
+ M Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json
+   the round's station keys (every candidates key but units and __ore in 85 files): 1225 keys, 0 changed
+## year --adopt (the real batch folder): exit 0 | adopted 0 new or changed units into the station from 2026-12-02_fire-goat_free.json, 2026-12-02_fire-horse_free.json, 2026-12-02_hexagrams.j
+changed files 0, strings lost 0
+   the round's station keys (every candidates key but units and __ore in 85 files): 1225 keys, 0 changed
+## almanac --adopt (the real handoff): exit 0 | adopted 378 units into the station from out-1.json, out-2.json, out-3.json, out-4.json, out-5.json, template.json
+TEMPLATED/tpl_almanac.json: +1523 -60 ~428 | strings not found again as a leaf: 0 (not found anywhere: 0)
+changed files 1, strings lost 0
+ M Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json
+   the round's station keys (every candidates key but units and __ore in 85 files): 1225 keys, 0 changed
+## domains default: exit 0 | wrote domains.js (70 seats, 10 gods, 9 pairs)
+changed files 0, strings lost 0
+   the round's station keys (every candidates key but units and __ore in 85 files): 1225 keys, 0 changed
+## dm-pools default: exit 0 | dmPools.js written (10 stems).
+changed files 0, strings lost 0
+   the round's station keys (every candidates key but units and __ore in 85 files): 1225 keys, 0 changed
+## twin tool: exit 0 | ✓ 359 placeholder templates, one for each variable, in the folder of its axis under /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-
+changed files 0, strings lost 0
+   the round's station keys (every candidates key but units and __ore in 85 files): 1225 keys, 0 changed
+## md sync, no edit: exit 0 | 0 words written and 0 rows marked to write filled, in 0 station files.
+changed files 0, strings lost 0
+   the round's station keys (every candidates key but units and __ore in 85 files): 1225 keys, 0 changed

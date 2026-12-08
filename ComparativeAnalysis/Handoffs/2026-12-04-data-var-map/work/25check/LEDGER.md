@@ -31,3 +31,4 @@
 - CHECK.md written: PASS WITH NOTES, no must fix, should fix 1 (nine code places missing from source.also on five records), should fix 2 (words to add to the J lists).
 - Scripts copied to scripts/, outputs to out/ (gates, content_cmp, station_diff, npmcheck_red, and lock_md, lock_json, tools_test being written again on wtR3cx for the record).
 - Worktrees wtR3c, wtR3c0, wtR3cr removed (each clean). wtR3cx to remove once the evidence run ends. Left in the scratchpad: r3c/ (two dist copies, snapshots) and r3c_logs/.
+- Evidence run ended: out/lock_md.txt (7 of 7 refused), out/lock_json.txt (36 of 36), out/tools_test.txt (0 strings lost in every run). wtR3cx removed (clean). All four of my worktrees are gone. Done.
