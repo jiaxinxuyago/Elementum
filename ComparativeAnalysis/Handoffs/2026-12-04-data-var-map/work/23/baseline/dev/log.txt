@@ -1,0 +1,128 @@
+c19|advisor|compat-reveal: could not replay the start
+c19|seeker|compat-reveal: could not replay the start
+c19|free|compat-reveal: could not replay the start
+c18|advisor|compat-reveal: could not replay the start
+c18|seeker|compat-reveal: could not replay the start
+c18|free|compat-reveal: could not replay the start
+c17|advisor|compat-reveal: could not replay the start
+c17|seeker|compat-reveal: could not replay the start
+c17|free|compat-reveal: could not replay the start
+c16|advisor|compat-reveal: could not replay the start
+c16|seeker|compat-reveal: could not replay the start
+c16|free|compat-reveal: could not replay the start
+c15|advisor|compat-reveal: could not replay the start
+c15|seeker|compat-reveal: could not replay the start
+c15|free|compat-reveal: could not replay the start
+c14|advisor|compat-reveal: could not replay the start
+c14|seeker|compat-reveal: could not replay the start
+c14|free|compat-reveal: could not replay the start
+c13|advisor|reveal: 274 taps not tried (the cap of 120 screens)
+c13|advisor|app-reading: 162 taps not tried (the cap of 120 screens)
+c13|advisor|app-daymaster: 269 taps not tried (the cap of 120 screens)
+c13|advisor|compat-reveal: could not replay the start
+c13|seeker|reveal: 264 taps not tried (the cap of 120 screens)
+c13|seeker|app-guidance: 1 taps not tried (the cap of 120 screens)
+c13|seeker|app-reading: 162 taps not tried (the cap of 120 screens)
+c13|seeker|app-daymaster: 252 taps not tried (the cap of 120 screens)
+c13|seeker|app-draw: 1 taps not tried (the cap of 120 screens)
+c13|seeker|compat-reveal: could not replay the start
+c13|free|reveal: 257 taps not tried (the cap of 120 screens)
+c13|free|app-reading: 162 taps not tried (the cap of 120 screens)
+c13|free|app-daymaster: 245 taps not tried (the cap of 120 screens)
+c13|free|compat-reveal: could not replay the start
+c12|advisor|compat-reveal: could not replay the start
+c12|seeker|compat-reveal: could not replay the start
+c12|free|compat-reveal: could not replay the start
+c11|advisor|compat-reveal: could not replay the start
+c11|seeker|reveal: could not replay button:Your starsFive guests sit in your chart.#0
+c11|seeker|compat-reveal: could not replay the start
+c11|free|compat-reveal: could not replay the start
+c10|advisor|compat-reveal: could not replay the start
+c10|seeker|compat-reveal: could not replay the start
+c10|free|compat-reveal: could not replay the start
+c09|advisor|compat-reveal: could not replay the start
+c09|seeker|compat-reveal: could not replay the start
+c09|free|compat-reveal: could not replay the start
+c08|advisor|reveal: 274 taps not tried (the cap of 120 screens)
+c08|advisor|app-guidance: 13 taps not tried (the cap of 120 screens)
+c08|advisor|app-reading: 162 taps not tried (the cap of 120 screens)
+c08|advisor|app-daymaster: 270 taps not tried (the cap of 120 screens)
+c08|advisor|compat-reveal: could not replay the start
+c08|seeker|reveal: 271 taps not tried (the cap of 120 screens)
+c08|seeker|app-guidance: 11 taps not tried (the cap of 120 screens)
+c08|seeker|app-reading: 162 taps not tried (the cap of 120 screens)
+c08|seeker|app-daymaster: 261 taps not tried (the cap of 120 screens)
+c08|seeker|app-draw: 11 taps not tried (the cap of 120 screens)
+c08|seeker|compat-reveal: could not replay the start
+c08|free|reveal: 261 taps not tried (the cap of 120 screens)
+c08|free|app-reading: 162 taps not tried (the cap of 120 screens)
+c08|free|app-daymaster: 249 taps not tried (the cap of 120 screens)
+c08|free|compat-reveal: could not replay the start
+c07|advisor|compat-reveal: could not replay the start
+c07|seeker|compat-reveal: could not replay the start
+c07|free|compat-reveal: could not replay the start
+c06|advisor|compat-reveal: could not replay the start
+c06|seeker|compat-reveal: could not replay the start
+c06|free|compat-reveal: could not replay the start
+c05|advisor|compat-reveal: could not replay the start
+c05|seeker|compat-reveal: could not replay the start
+c05|free|compat-reveal: could not replay the start
+c04|advisor|compat-reveal: could not replay the start
+c04|seeker|compat-reveal: could not replay the start
+c04|free|compat-reveal: could not replay the start
+c03|advisor|compat-reveal: could not replay the start
+c03|seeker|compat-reveal: could not replay the start
+c03|free|compat-reveal: could not replay the start
+c02|advisor|compat-reveal: could not replay the start
+c02|seeker|compat-reveal: could not replay the start
+c02|free|compat-reveal: could not replay the start
+c01|advisor|compat-reveal: could not replay the start
+c01|seeker|compat-reveal: could not replay the start
+c01|free|compat-reveal: could not replay the start
+c20|free|compat-reveal: could not replay the start
+c20|seeker|compat-reveal: could not replay the start
+c20|advisor|compat-reveal: could not replay the start
+c21|free|compat-reveal: could not replay the start
+c21|seeker|compat-reveal: could not replay the start
+c21|advisor|compat-reveal: could not replay the start
+c22|free|compat-reveal: could not replay the start
+c22|seeker|compat-reveal: could not replay the start
+c22|advisor|compat-reveal: could not replay the start
+nohour|free|reveal: 258 taps not tried (the cap of 120 screens)
+nohour|seeker|reveal: 268 taps not tried (the cap of 120 screens)
+nohour|advisor|reveal: 310 taps not tried (the cap of 120 screens)
+nohour|seeker|app-reading: 162 taps not tried (the cap of 120 screens)
+nohour|free|app-reading: 188 taps not tried (the cap of 120 screens)
+nohour|seeker|app-draw: 5 taps not tried (the cap of 120 screens)
+nohour|advisor|app-reading: 188 taps not tried (the cap of 120 screens)
+nohour|seeker|compat-reveal: could not replay the start
+nohour|free|app-daymaster: 246 taps not tried (the cap of 120 screens)
+nohour|advisor|app-daymaster: 284 taps not tried (the cap of 120 screens)
+balanced|free|compat-reveal: could not replay the start
+nohour|free|compat-reveal: could not replay the start
+nohour|advisor|app-draw: 6 taps not tried (the cap of 120 screens)
+nohour|advisor|compat-reveal: could not replay the start
+balanced|seeker|compat-reveal: could not replay the start
+balanced|advisor|compat-reveal: could not replay the start
+meet|free|compat-reveal: could not replay the start
+meet|seeker|compat-reveal: could not replay the start
+y乙巳|free|compat-reveal: could not replay the start
+meet|advisor|compat-reveal: could not replay the start
+y乙巳|seeker|compat-reveal: could not replay the start
+y丁未|free|reveal: 282 taps not tried (the cap of 120 screens)
+y乙巳|advisor|compat-reveal: could not replay the start
+y丁未|seeker|reveal: 261 taps not tried (the cap of 120 screens)
+y丁未|advisor|reveal: 268 taps not tried (the cap of 120 screens)
+y丁未|seeker|app-guidance: 10 taps not tried (the cap of 120 screens)
+y丁未|free|app-reading: 154 taps not tried (the cap of 120 screens)
+y丁未|advisor|app-guidance: 8 taps not tried (the cap of 120 screens)
+y丁未|seeker|app-reading: 179 taps not tried (the cap of 120 screens)
+y丁未|free|app-daymaster: 240 taps not tried (the cap of 120 screens)
+y丁未|advisor|app-reading: 154 taps not tried (the cap of 120 screens)
+y丁未|seeker|app-daymaster: 249 taps not tried (the cap of 120 screens)
+y丁未|advisor|app-daymaster: 263 taps not tried (the cap of 120 screens)
+y丁未|free|compat-reveal: could not replay the start
+y丁未|seeker|app-draw: 10 taps not tried (the cap of 120 screens)
+y丁未|seeker|compat-reveal: could not replay the start
+y丁未|advisor|app-draw: 8 taps not tried (the cap of 120 screens)
+y丁未|advisor|compat-reveal: could not replay the start

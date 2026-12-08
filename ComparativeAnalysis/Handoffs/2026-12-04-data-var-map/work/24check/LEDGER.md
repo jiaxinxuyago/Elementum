@@ -20,3 +20,5 @@
 - bypass result: npm run check exit 0 with FAMILY/core.json fn_word hand-edited ("your own energy, checker"). The content file carried the new word, the app code still "your own energy": words.mjs on that tree finds 1 difference. The lock covers only md edits. Should fix.
 - worktrees removed. CHECK.md written.
 - RE-CHECK: worktree scratchpad/wtM at 24c63495 (remove at end)
+- RE-CHECK: wtM0 at dd8d1bcc for base dist (remove at end). JSON hand edits of fn_word/when.now/claim.even: sync exit 1, content --check 1, sync --check 1, npm run check 1, each named, content file unchanged. Base attacks: garbage/delete entry/delete all -> red; forged hash -> passes that word; delete all + lockBase --write -> records edited word (bypass). stars --adopt keeps header, 0 words lost.
+- RE-CHECK done: CHECK.md appended, wtM and wtM0 removed.

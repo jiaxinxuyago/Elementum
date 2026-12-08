@@ -68,3 +68,36 @@ None.
      - The content check: current, 7,880 units of 226 variables, 1.63 MB.
      - The build: exit 0, live and dev.
 6. **Rebase.** The stack rebases onto origin/main a0159a27 cleanly (head 2d3711ad), and the result differs from 8b9cd52e only in 27 note files. On it, map `--check` 0, the content check is current and `sync --check` is 0.
+
+## Re-check of the mends (head 24c63495 on origin/main dd8d1bcc)
+
+**Verdict: PASS WITH NOTES.** Both should fixes are mended. No must fix. One note on the lock base.
+
+- **Range-diff.** The seven commits checked above are unchanged (all `=`). The eighth commit, 24c63495, holds the mends. Between 182b0eec and dd8d1bcc, main changed only notes and BACKLOG.md.
+- **Should fix 1, the JSON back door, is mended.** I edited three locked words by hand in the JSON: `FAMILY/core.json` fn_word (S1), `tpl_depth.json` when.now (S2) and `tpl_domains.json` claim.even (S3).
+  - The sync exits 1, and the content file is not rebuilt: it is byte for byte the same as before.
+  - `build-reading-content.mjs --check` exits 1, `sync --check` exits 1, and `npm run check` exits 1.
+  - Each word is named with its variable and the code file that still shows it.
+  - `lockBase.mjs --check` passes on the clean head: 270 words, a base on all 32 records.
+- **The lock base, attacked.**
+  - A garbage hash, one entry deleted, or the whole `lock_base` deleted: each is red on `lockBase --check`, the content check and map `--check`.
+  - `lock_base` left on a record whose `source.also` names no code: the map fails ("a lock base with no lock").
+  - `--write` will not write over a base that holds a different hash.
+  - Note: two deliberate paths still get through.
+    - Delete the record's `lock_base`, then run `lockBase.mjs --write <id>`. It records today's edited word as the base, and that word turns green.
+    - Write by hand the sha256 of the new word into the base. That also passes.
+    - Both take a deliberate change to variables.json that shows in the diff. A small mend: `--write` refuses when a station word differs from the content file's unit, since the content file is never rebuilt while there is drift.
+- **Should fix 2 is mended.** NOT_IN_STATION is on none of the 32 records. It stays only on lock_whole_year, which is still held in code.
+- **The stars `--adopt` header is mended.**
+  - The header fields, every `sources` path and the key order are kept, and the provenance row names the handoff.
+  - 0 reading words lost. Every replaced unit is in `__ore`, and star_where and years_lock are intact.
+- **The "For the J batches" list** in work/24/R2/SUMMARY.md names every word I found only in code, plus one more ("Its full reading opens with Seeker.").
+- **words.mjs:** 339 checks over the 32 variables, every one of the 270 units reached, 0 differences.
+- **Gates on 24c63495.**
+  - eslint: 0 errors, 91 warnings.
+  - The four map steps: wrote 0 / twins exit 0 / wrote 0 / `--check` 0.
+  - The content check: current, 7,880 units of 226 variables.
+  - `npm run check`: exit 0, writing nothing.
+  - The build: exit 0.
+- **The app.** The live dist is byte for byte dd8d1bcc's (334 files, `diff -rq` empty), with no DevBar, data-devbar or dataVarMap. Under src, only the two generated files changed (reading-content.json and the dev map data).
+- **Rebase.** The stack rebases cleanly onto the current origin/main b063479b.
