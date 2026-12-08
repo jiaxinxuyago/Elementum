@@ -17,10 +17,10 @@
 
 | Key | Words |
 |---|---|
-| `term` · read-only | The General inside the Month Gate |
-| `term_zh` · read-only | 七杀在月支 |
+| `term` · read-only: still shown from Elementum_App/src/content/positions.js, Elementum_App/src/components/reading/positionsResolve.js, editable once its screen reads the content file | The General inside the Month Gate |
+| `term_zh` · read-only: still shown from Elementum_App/src/content/positions.js, Elementum_App/src/components/reading/positionsResolve.js, editable once its screen reads the content file | 七杀在月支 |
 | `gate` · read-only | Month Gate |
-| `slot_zh` · read-only | 月支 |
+| `slot_zh` · read-only: still shown from Elementum_App/src/content/positions.js, Elementum_App/src/components/reading/positionsResolve.js, editable once its screen reads the content file | 月支 |
 | `slot_kind` · read-only | branch |
 | `domains[0]` | Career |
 | `domains[1]` | Health |

@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.AlmanacMonthB1.landHead, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:351c44128f75be708392cf74aaf68ccd9739854e4a9094e1003e765c6cd011df",
-  "seal_parts": "30ebb008dc78feed7ba3aed6baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc0154b8a95d0b43574adc7ed6e8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0f9d4ce189e8961ced5a3cbd74232d87d91a13ed07a3c203d6991490ff519c4c8d57d6d42a2d5f16267f9d43ee0c7aa2276d7497a95bf43e6885b670c3b9762a2aaac689fc48518ba8c92a7811b108ef6b7f79a9aebbf71b128993eb0b6f70c7b2d4996ce17afe082c6aaac2c",
+  "seal": "sha256:00f38132f48fff4dbdc43c806cbbd8bbeeb8b03da1e63ec10e776aab6058606f",
+  "seal_parts": "30ebb008dc78feed7ba3aed6baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc0154b8a95d0b43574adc7ed6e8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0f9d4ce189e8961ced5a3cbd74232d87d91a13ed07a3c203d6991490ff519c4c8d57d6d42a2d5f16267f9d43ee0c7aa2276d7497a0a31f1d512ec5c5a33a5623317b19f7b752b41b6c48518ba8c92a7811b108ef6b7f79a9aebbf71b128993eb0b6f70c7b7d26c4524a6e1e7b94aeefdd",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -47,11 +47,14 @@
     "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
   },
   "content_lives_today": {
-    "words": "Code: Elementum_App/src/components/dashboard/almanac/AlmanacMonthB1.jsx, landHead.",
+    "words": "The station file Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json, key candidates.land_head.",
     "source": {
-      "kind": "code",
-      "path": "components/dashboard/almanac/AlmanacMonthB1.jsx",
-      "key": "landHead"
+      "kind": "station",
+      "path": "TEMPLATED/tpl_almanac.json",
+      "key": "candidates.land_head",
+      "also": [
+        "components/dashboard/almanac/AlmanacMonthB1.jsx:86 landHead (pair, one, none. The app reads this code copy until its B26 batch switches the screen.)"
+      ]
     }
   },
   "slot_states": {
@@ -66,8 +69,8 @@
   },
   "slots_listed": "by member",
   "slots": [
-    {"slot":"one · part 1","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/almanac/AlmanacMonthB1.jsx","key":"landHead","entry":"one"}},
-    {"slot":"one · part 2","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/almanac/AlmanacMonthB1.jsx","key":"landHead","entry":"one"}},
-    {"slot":"one · part 3","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/almanac/AlmanacMonthB1.jsx","key":"landHead","entry":"one"}}
+    {"slot":"land_head.pair","member":"one","form":"pair","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.land_head.pair"}},
+    {"slot":"land_head.one","member":"one","form":"one","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.land_head.one"}},
+    {"slot":"land_head.none","member":"one","form":"none","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.land_head.none"}}
   ]
 }

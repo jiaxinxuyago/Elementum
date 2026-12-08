@@ -96,6 +96,32 @@
       "they-generate": "Their {They} feeds your {You} — they replenish what you spend.",
       "you-control": "Your {You} shapes their {They} — productive tension, if handled with care.",
       "they-control": "Their {They} shapes your {You} — they press on you in ways that can sharpen or strain."
+    },
+    "measures_head": {
+      "you_give": "You give more.",
+      "they_give": "They give more.",
+      "you_lead": "You lead.",
+      "they_lead": "They lead.",
+      "highest": "{label} runs highest.",
+      "top_low": "{top} runs highest, {low} lowest",
+      "even": "Even on every measure",
+      "even_between": "Even between you"
     }
-  }
+  },
+  "$provenance": [
+    {
+      "field": "measures_head",
+      "variable": "code.CompatB1.measuresHead",
+      "adopted_from": "app code, the words as the app holds them on 2026-12-08: components/dashboard/tabs/CompatB1.jsx:75 · components/dashboard/tabs/CompatB1.jsx:85 · components/dashboard/tabs/CompatB1.jsx:86 · components/dashboard/tabs/CompatB1.jsx:81",
+      "date": "2026-12-08",
+      "ruling": "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 batch S4 (work/21/PLAN.md). Read from the code by work/25/S4/scripts/write-station.mjs, never retyped.",
+      "batch": "B26 S4",
+      "fills": {
+        "label": "the name of the pair measure that runs highest (code.compatMetrics.labels)",
+        "top": "the name of the pair measure that runs highest",
+        "low": "the name of the pair measure that runs lowest"
+      },
+      "note": "measuresHead (CompatB1.jsx:78): two threads that lean are two of you_give, they_give, you_lead, they_lead, joined by a space. One thread that leans is one of them, a space, then highest. With no lean: top_low, or even when every level is the same. even_between when there are no level measures and no lean. The You and They words were a choice in code (say, :75) with FORM (:74): each is a form of its own here."
+    }
+  ]
 }

@@ -17,10 +17,10 @@
 
 | Key | Words |
 |---|---|
-| `term` · read-only | The Magistrate inside the Year Gate |
-| `term_zh` · read-only | 正官在年支 |
+| `term` · read-only: still shown from Elementum_App/src/content/positions.js, Elementum_App/src/components/reading/positionsResolve.js, editable once its screen reads the content file | The Magistrate inside the Year Gate |
+| `term_zh` · read-only: still shown from Elementum_App/src/content/positions.js, Elementum_App/src/components/reading/positionsResolve.js, editable once its screen reads the content file | 正官在年支 |
 | `gate` · read-only | Year Gate |
-| `slot_zh` · read-only | 年支 |
+| `slot_zh` · read-only: still shown from Elementum_App/src/content/positions.js, Elementum_App/src/components/reading/positionsResolve.js, editable once its screen reads the content file | 年支 |
 | `slot_kind` · read-only | branch |
 | `domains[0]` | Family |
 | `domains[1]` | Growth |

@@ -881,14 +881,13 @@
       "written": 70,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "content/positions.js",
-        "key": "positionTerm (line 47), called at components/reading/positionsResolve.js:59",
-        "twin": {
-          "kind": "station",
-          "path": "POSITION/*.json",
-          "key": "candidates.term"
-        }
+        "kind": "station",
+        "path": "POSITION/*.json",
+        "key": "candidates.term",
+        "also": [
+          "content/positions.js:47 positionTerm (builds the 70 names from the persona name of the god and the gate name. The app reads this code copy until its B26 batch switches the screen.)",
+          "components/reading/positionsResolve.js:59 positionTerm (the call that names each seat of the chart)"
+        ]
       },
       "pages": [
         "guidance.domain.how",
@@ -897,21 +896,92 @@
         "profile.chart"
       ],
       "flags": [
-        "AXIS_CHANGED",
-        "NOT_IN_STATION"
+        "AXIS_CHANGED"
       ],
       "flag_note": {
-        "AXIS_CHANGED": "GOD_POSITION: REA_03 section 1 gives POSITION ×7. The folder POSITION holds 70 files, god by seat. The map names the compound GOD_POSITION and keeps POSITION for the seven seats (ruling 1).",
-        "NOT_IN_STATION": "Built in code from the persona name of the god and the gate name. The station holds the same 70 names under POSITION · term and no code reads them. That key is the home the code must come to read (rulings 21 and 33)."
+        "AXIS_CHANGED": "GOD_POSITION: REA_03 section 1 gives POSITION ×7. The folder POSITION holds 70 files, god by seat. The map names the compound GOD_POSITION and keeps POSITION for the seven seats (ruling 1)."
       },
-      "notes": "Built in code: {persona} at the {gate} for a stem seat, {persona} inside the {gate} for a branch seat. Slots: GOD.persona_name and code.positions.GATES. The station twin is not obsolete.",
+      "notes": "Built in code: {persona} at the {gate} for a stem seat, {persona} inside the {gate} for a branch seat. Slots: GOD.persona_name and code.positions.GATES. The station twin is not obsolete. B26 S4 (8 December 2026): the station, which holds the live words since B28 part 5, is the source. No station word changed. Every code place that still holds them: source.also. The app still reads the code there until the B26 batch of its screen switches it to the content file, so the words are locked in the station (read-only in the md twin, lock_base). The code before the switch: content/positions.js (positionTerm (line 47), called at components/reading/positionsResolve.js:59).",
       "read": "yes",
       "reader": [
         "journey/ChaptersViews.jsx",
         "journey/DepthViews.jsx + DomainsViews.jsx",
         "journey/JourneyStage.jsx + MergedViews.jsx",
         "reading/ReadingPillarChartScreen.jsx + ReadingPillarChartCard.jsx"
-      ]
+      ],
+      "switched_from_code": "B26 S4 (8 December 2026)",
+      "lock_base": {
+        "POSITION/bijian_day_branch.json · term": "c27e7c39adcf",
+        "POSITION/bijian_hour_branch.json · term": "696b720db3b3",
+        "POSITION/bijian_hour_stem.json · term": "be117086ab00",
+        "POSITION/bijian_month_branch.json · term": "d22cef411f40",
+        "POSITION/bijian_month_stem.json · term": "ae37027de729",
+        "POSITION/bijian_year_branch.json · term": "735334edf121",
+        "POSITION/bijian_year_stem.json · term": "4fba54ff6719",
+        "POSITION/jiecai_day_branch.json · term": "0dd6962e17f1",
+        "POSITION/jiecai_hour_branch.json · term": "c13d2b0a9e43",
+        "POSITION/jiecai_hour_stem.json · term": "aedd387bef8d",
+        "POSITION/jiecai_month_branch.json · term": "f17e64dee0f3",
+        "POSITION/jiecai_month_stem.json · term": "227bee13baa5",
+        "POSITION/jiecai_year_branch.json · term": "d40dafb3f98b",
+        "POSITION/jiecai_year_stem.json · term": "1a8da19db4ec",
+        "POSITION/piancai_day_branch.json · term": "72ad49401228",
+        "POSITION/piancai_hour_branch.json · term": "bd0efc855a73",
+        "POSITION/piancai_hour_stem.json · term": "bcce06a6cbb5",
+        "POSITION/piancai_month_branch.json · term": "34d4226525f9",
+        "POSITION/piancai_month_stem.json · term": "5f0082e8654a",
+        "POSITION/piancai_year_branch.json · term": "8673ece7fc6f",
+        "POSITION/piancai_year_stem.json · term": "3acb4aec2fbf",
+        "POSITION/pianyin_day_branch.json · term": "e7a11966d6d7",
+        "POSITION/pianyin_hour_branch.json · term": "91134311dd67",
+        "POSITION/pianyin_hour_stem.json · term": "ec6677b74f6d",
+        "POSITION/pianyin_month_branch.json · term": "73776e846e57",
+        "POSITION/pianyin_month_stem.json · term": "358f61293842",
+        "POSITION/pianyin_year_branch.json · term": "e0bbf14a9443",
+        "POSITION/pianyin_year_stem.json · term": "e01e79e796c3",
+        "POSITION/qisha_day_branch.json · term": "510869447d91",
+        "POSITION/qisha_hour_branch.json · term": "91e87ceb0a68",
+        "POSITION/qisha_hour_stem.json · term": "28f4f872e9b5",
+        "POSITION/qisha_month_branch.json · term": "768564fc36d4",
+        "POSITION/qisha_month_stem.json · term": "5a968360c958",
+        "POSITION/qisha_year_branch.json · term": "0f8454c68998",
+        "POSITION/qisha_year_stem.json · term": "c5330a1458db",
+        "POSITION/shangguan_day_branch.json · term": "bcfd6e4ddf7d",
+        "POSITION/shangguan_hour_branch.json · term": "6560cf047d5e",
+        "POSITION/shangguan_hour_stem.json · term": "8e4732cb0808",
+        "POSITION/shangguan_month_branch.json · term": "c77d35a6ed0a",
+        "POSITION/shangguan_month_stem.json · term": "5a8814a78c11",
+        "POSITION/shangguan_year_branch.json · term": "1142bb1bf701",
+        "POSITION/shangguan_year_stem.json · term": "73f635725cd4",
+        "POSITION/shishen_day_branch.json · term": "d0e0a71413ca",
+        "POSITION/shishen_hour_branch.json · term": "5884d6c904b2",
+        "POSITION/shishen_hour_stem.json · term": "ca6cadd5c586",
+        "POSITION/shishen_month_branch.json · term": "86a675fdd3ff",
+        "POSITION/shishen_month_stem.json · term": "8a99b7185b28",
+        "POSITION/shishen_year_branch.json · term": "0318dcb50955",
+        "POSITION/shishen_year_stem.json · term": "e400413b51ee",
+        "POSITION/zhengcai_day_branch.json · term": "352559f36f3b",
+        "POSITION/zhengcai_hour_branch.json · term": "99e787bfab49",
+        "POSITION/zhengcai_hour_stem.json · term": "56951a0cad83",
+        "POSITION/zhengcai_month_branch.json · term": "746445b27fe8",
+        "POSITION/zhengcai_month_stem.json · term": "ab7b6c30d9c6",
+        "POSITION/zhengcai_year_branch.json · term": "80406157b34b",
+        "POSITION/zhengcai_year_stem.json · term": "bf9193c4ed68",
+        "POSITION/zhengguan_day_branch.json · term": "8c096fced0f8",
+        "POSITION/zhengguan_hour_branch.json · term": "cd4477ba958d",
+        "POSITION/zhengguan_hour_stem.json · term": "b52c8bcd4ad9",
+        "POSITION/zhengguan_month_branch.json · term": "04b15a612496",
+        "POSITION/zhengguan_month_stem.json · term": "bd6b276dccf0",
+        "POSITION/zhengguan_year_branch.json · term": "7d7e4a20792f",
+        "POSITION/zhengguan_year_stem.json · term": "fd4ce64dcd2a",
+        "POSITION/zhengyin_day_branch.json · term": "39e289d46c01",
+        "POSITION/zhengyin_hour_branch.json · term": "49b755f67293",
+        "POSITION/zhengyin_hour_stem.json · term": "7935ed1a0104",
+        "POSITION/zhengyin_month_branch.json · term": "a19f7ac596ff",
+        "POSITION/zhengyin_month_stem.json · term": "1dc1e63733b9",
+        "POSITION/zhengyin_year_branch.json · term": "34b19a4b6fa9",
+        "POSITION/zhengyin_year_stem.json · term": "0a76e72a1b88"
+      }
     },
     {
       "id": "POSITION.term_zh",
@@ -927,29 +997,99 @@
       "written": 70,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "content/positions.js",
-        "key": "positionZh (line 49), called at components/reading/positionsResolve.js:60",
-        "twin": {
-          "kind": "station",
-          "path": "POSITION/*.json",
-          "key": "candidates.term_zh"
-        }
+        "kind": "station",
+        "path": "POSITION/*.json",
+        "key": "candidates.term_zh",
+        "also": [
+          "content/positions.js:49 positionZh (builds the 70 names from the god and SLOTS[].zh. The app reads this code copy until its B26 batch switches the screen.)",
+          "components/reading/positionsResolve.js:60 positionZh (the call that names each seat of the chart)"
+        ]
       },
       "pages": [
         "profile.chart"
       ],
       "flags": [
-        "AXIS_CHANGED",
-        "NOT_IN_STATION"
+        "AXIS_CHANGED"
       ],
       "flag_note": {
-        "AXIS_CHANGED": "GOD_POSITION: REA_03 section 1 gives POSITION ×7. The folder POSITION holds 70 files, god by seat. The map names the compound GOD_POSITION and keeps POSITION for the seven seats (ruling 1).",
-        "NOT_IN_STATION": "Built in code. The station key POSITION · term_zh holds the same names and no code reads it (rulings 21 and 33)."
+        "AXIS_CHANGED": "GOD_POSITION: REA_03 section 1 gives POSITION ×7. The folder POSITION holds 70 files, god by seat. The map names the compound GOD_POSITION and keeps POSITION for the seven seats (ruling 1)."
       },
-      "notes": "Built in code from the god and the seat. The station twin is not obsolete.",
+      "notes": "Built in code from the god and the seat. The station twin is not obsolete. B26 S4 (8 December 2026): the station, which holds the live words since B28 part 5, is the source. No station word changed. Every code place that still holds them: source.also. The app still reads the code there until the B26 batch of its screen switches it to the content file, so the words are locked in the station (read-only in the md twin, lock_base). The code before the switch: content/positions.js (positionZh (line 49), called at components/reading/positionsResolve.js:60).",
       "read": "yes",
-      "reader": []
+      "reader": [],
+      "switched_from_code": "B26 S4 (8 December 2026)",
+      "lock_base": {
+        "POSITION/bijian_day_branch.json · term_zh": "d2292b251d15",
+        "POSITION/bijian_hour_branch.json · term_zh": "b88ffd7a9d2d",
+        "POSITION/bijian_hour_stem.json · term_zh": "a746755931ab",
+        "POSITION/bijian_month_branch.json · term_zh": "8de1bfedaf0d",
+        "POSITION/bijian_month_stem.json · term_zh": "a33428f58408",
+        "POSITION/bijian_year_branch.json · term_zh": "dbe32e67bee5",
+        "POSITION/bijian_year_stem.json · term_zh": "368bc1574356",
+        "POSITION/jiecai_day_branch.json · term_zh": "059fdc8e15d9",
+        "POSITION/jiecai_hour_branch.json · term_zh": "77457cd39b47",
+        "POSITION/jiecai_hour_stem.json · term_zh": "3afda3c020ad",
+        "POSITION/jiecai_month_branch.json · term_zh": "c75b13bc49b4",
+        "POSITION/jiecai_month_stem.json · term_zh": "e3d0c8afb082",
+        "POSITION/jiecai_year_branch.json · term_zh": "ded184fab55c",
+        "POSITION/jiecai_year_stem.json · term_zh": "6a7409b06cac",
+        "POSITION/piancai_day_branch.json · term_zh": "778e1a162998",
+        "POSITION/piancai_hour_branch.json · term_zh": "f3b05fd0d0d8",
+        "POSITION/piancai_hour_stem.json · term_zh": "fbc1905feef4",
+        "POSITION/piancai_month_branch.json · term_zh": "08fc74e36d5d",
+        "POSITION/piancai_month_stem.json · term_zh": "2c4769c57706",
+        "POSITION/piancai_year_branch.json · term_zh": "6a207dcdf046",
+        "POSITION/piancai_year_stem.json · term_zh": "c4c0a0ec9947",
+        "POSITION/pianyin_day_branch.json · term_zh": "3e983f218246",
+        "POSITION/pianyin_hour_branch.json · term_zh": "d90b354610a8",
+        "POSITION/pianyin_hour_stem.json · term_zh": "d3ef10bd8cf6",
+        "POSITION/pianyin_month_branch.json · term_zh": "2f966d576235",
+        "POSITION/pianyin_month_stem.json · term_zh": "82430c2e4c6c",
+        "POSITION/pianyin_year_branch.json · term_zh": "d01c97c02d0e",
+        "POSITION/pianyin_year_stem.json · term_zh": "d46f43d81b63",
+        "POSITION/qisha_day_branch.json · term_zh": "43dc60b16535",
+        "POSITION/qisha_hour_branch.json · term_zh": "0319c585b81a",
+        "POSITION/qisha_hour_stem.json · term_zh": "51186d4c583e",
+        "POSITION/qisha_month_branch.json · term_zh": "cae35d13f320",
+        "POSITION/qisha_month_stem.json · term_zh": "46ae66184fc5",
+        "POSITION/qisha_year_branch.json · term_zh": "432e1c911595",
+        "POSITION/qisha_year_stem.json · term_zh": "ef3ab47025f1",
+        "POSITION/shangguan_day_branch.json · term_zh": "1e35d5bb9d41",
+        "POSITION/shangguan_hour_branch.json · term_zh": "227bc686beb6",
+        "POSITION/shangguan_hour_stem.json · term_zh": "cc2a0bad21b3",
+        "POSITION/shangguan_month_branch.json · term_zh": "ec00ad53fce4",
+        "POSITION/shangguan_month_stem.json · term_zh": "2edb6a32ecaa",
+        "POSITION/shangguan_year_branch.json · term_zh": "6565a09d68b3",
+        "POSITION/shangguan_year_stem.json · term_zh": "b4842899e61d",
+        "POSITION/shishen_day_branch.json · term_zh": "3f0670583d32",
+        "POSITION/shishen_hour_branch.json · term_zh": "8a4224e143bb",
+        "POSITION/shishen_hour_stem.json · term_zh": "2ef709fa85bf",
+        "POSITION/shishen_month_branch.json · term_zh": "eae023e599c2",
+        "POSITION/shishen_month_stem.json · term_zh": "233e58ac5b46",
+        "POSITION/shishen_year_branch.json · term_zh": "954254ed32d4",
+        "POSITION/shishen_year_stem.json · term_zh": "fc4ea7f9030d",
+        "POSITION/zhengcai_day_branch.json · term_zh": "face5b2698da",
+        "POSITION/zhengcai_hour_branch.json · term_zh": "cbaf9330d32f",
+        "POSITION/zhengcai_hour_stem.json · term_zh": "52f6bdee63bc",
+        "POSITION/zhengcai_month_branch.json · term_zh": "41ea12da3876",
+        "POSITION/zhengcai_month_stem.json · term_zh": "1ce2a20454dd",
+        "POSITION/zhengcai_year_branch.json · term_zh": "f4e2f4bd2fb1",
+        "POSITION/zhengcai_year_stem.json · term_zh": "c267c9787a59",
+        "POSITION/zhengguan_day_branch.json · term_zh": "dedacebbc908",
+        "POSITION/zhengguan_hour_branch.json · term_zh": "08bda2b8a976",
+        "POSITION/zhengguan_hour_stem.json · term_zh": "ed35ea89d54d",
+        "POSITION/zhengguan_month_branch.json · term_zh": "85a05a0d9c0d",
+        "POSITION/zhengguan_month_stem.json · term_zh": "c472dbc9b033",
+        "POSITION/zhengguan_year_branch.json · term_zh": "077b3e3b3a6b",
+        "POSITION/zhengguan_year_stem.json · term_zh": "a6e31c90bf68",
+        "POSITION/zhengyin_day_branch.json · term_zh": "82114c4a7f55",
+        "POSITION/zhengyin_hour_branch.json · term_zh": "71569550adcc",
+        "POSITION/zhengyin_hour_stem.json · term_zh": "fc42653b9195",
+        "POSITION/zhengyin_month_branch.json · term_zh": "19b1bceb7336",
+        "POSITION/zhengyin_month_stem.json · term_zh": "66eff1b201db",
+        "POSITION/zhengyin_year_branch.json · term_zh": "7285ede556bf",
+        "POSITION/zhengyin_year_stem.json · term_zh": "5e00fbfe44bf"
+      }
     },
     {
       "id": "POSITION.slot_zh",
@@ -958,34 +1098,102 @@
       "axis": "POSITION",
       "count": 7,
       "shown_as": "POSITION × 7",
-      "forms": 1,
-      "form_axis": null,
+      "forms": 10,
+      "form_axis": "GOD",
       "alternates": 1,
-      "units": 7,
-      "written": 7,
+      "units": 70,
+      "written": 70,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "content/positions.js",
-        "key": "SLOTS (line 37)",
-        "twin": {
-          "kind": "station",
-          "path": "POSITION/*.json",
-          "key": "candidates.slot_zh"
-        }
+        "kind": "station",
+        "path": "POSITION/*.json",
+        "key": "candidates.slot_zh",
+        "also": [
+          "content/positions.js:37 SLOTS[].zh (the seven seat names. The app reads this code copy until its B26 batch switches the screen.)",
+          "components/reading/positionsResolve.js:55 slotZh (each seat of the chart takes slot.zh)"
+        ]
       },
       "pages": [
         "profile.chart"
       ],
-      "flags": [
-        "NOT_IN_STATION"
-      ],
-      "flag_note": {
-        "NOT_IN_STATION": "Read from the code list SLOTS. The station key POSITION · slot_zh holds the same seven names and no code reads it (rulings 21 and 33)."
-      },
-      "notes": "Seven distinct values, stored once in each of the 70 seat files. Read from the code list SLOTS. The station twin is not obsolete.",
+      "flags": [],
+      "flag_note": {},
+      "notes": "Seven distinct values, stored once in each of the 70 seat files. Read from the code list SLOTS. The station twin is not obsolete. B26 S4 (8 December 2026): the station, which holds the live words since B28 part 5, is the source. No station word changed. Every code place that still holds them: source.also. The app still reads the code there until the B26 batch of its screen switches it to the content file, so the words are locked in the station (read-only in the md twin, lock_base). The code before the switch: content/positions.js (SLOTS (line 37)). Each of the 70 seat files holds the name of its seat, so the station holds 70 words: the map counts each one, on its seat (the member) and the god of its file (the form, GOD). The seven names are the same in the ten files of a seat.",
       "read": "yes",
-      "reader": []
+      "reader": [],
+      "switched_from_code": "B26 S4 (8 December 2026)",
+      "lock_base": {
+        "POSITION/bijian_day_branch.json · slot_zh": "dc93e99ccc07",
+        "POSITION/bijian_hour_branch.json · slot_zh": "1919531af886",
+        "POSITION/bijian_hour_stem.json · slot_zh": "c10997de2c81",
+        "POSITION/bijian_month_branch.json · slot_zh": "0bae0185350a",
+        "POSITION/bijian_month_stem.json · slot_zh": "eed4b5e76fc5",
+        "POSITION/bijian_year_branch.json · slot_zh": "4c340bca2bdb",
+        "POSITION/bijian_year_stem.json · slot_zh": "1dba9ade2417",
+        "POSITION/jiecai_day_branch.json · slot_zh": "dc93e99ccc07",
+        "POSITION/jiecai_hour_branch.json · slot_zh": "1919531af886",
+        "POSITION/jiecai_hour_stem.json · slot_zh": "c10997de2c81",
+        "POSITION/jiecai_month_branch.json · slot_zh": "0bae0185350a",
+        "POSITION/jiecai_month_stem.json · slot_zh": "eed4b5e76fc5",
+        "POSITION/jiecai_year_branch.json · slot_zh": "4c340bca2bdb",
+        "POSITION/jiecai_year_stem.json · slot_zh": "1dba9ade2417",
+        "POSITION/piancai_day_branch.json · slot_zh": "dc93e99ccc07",
+        "POSITION/piancai_hour_branch.json · slot_zh": "1919531af886",
+        "POSITION/piancai_hour_stem.json · slot_zh": "c10997de2c81",
+        "POSITION/piancai_month_branch.json · slot_zh": "0bae0185350a",
+        "POSITION/piancai_month_stem.json · slot_zh": "eed4b5e76fc5",
+        "POSITION/piancai_year_branch.json · slot_zh": "4c340bca2bdb",
+        "POSITION/piancai_year_stem.json · slot_zh": "1dba9ade2417",
+        "POSITION/pianyin_day_branch.json · slot_zh": "dc93e99ccc07",
+        "POSITION/pianyin_hour_branch.json · slot_zh": "1919531af886",
+        "POSITION/pianyin_hour_stem.json · slot_zh": "c10997de2c81",
+        "POSITION/pianyin_month_branch.json · slot_zh": "0bae0185350a",
+        "POSITION/pianyin_month_stem.json · slot_zh": "eed4b5e76fc5",
+        "POSITION/pianyin_year_branch.json · slot_zh": "4c340bca2bdb",
+        "POSITION/pianyin_year_stem.json · slot_zh": "1dba9ade2417",
+        "POSITION/qisha_day_branch.json · slot_zh": "dc93e99ccc07",
+        "POSITION/qisha_hour_branch.json · slot_zh": "1919531af886",
+        "POSITION/qisha_hour_stem.json · slot_zh": "c10997de2c81",
+        "POSITION/qisha_month_branch.json · slot_zh": "0bae0185350a",
+        "POSITION/qisha_month_stem.json · slot_zh": "eed4b5e76fc5",
+        "POSITION/qisha_year_branch.json · slot_zh": "4c340bca2bdb",
+        "POSITION/qisha_year_stem.json · slot_zh": "1dba9ade2417",
+        "POSITION/shangguan_day_branch.json · slot_zh": "dc93e99ccc07",
+        "POSITION/shangguan_hour_branch.json · slot_zh": "1919531af886",
+        "POSITION/shangguan_hour_stem.json · slot_zh": "c10997de2c81",
+        "POSITION/shangguan_month_branch.json · slot_zh": "0bae0185350a",
+        "POSITION/shangguan_month_stem.json · slot_zh": "eed4b5e76fc5",
+        "POSITION/shangguan_year_branch.json · slot_zh": "4c340bca2bdb",
+        "POSITION/shangguan_year_stem.json · slot_zh": "1dba9ade2417",
+        "POSITION/shishen_day_branch.json · slot_zh": "dc93e99ccc07",
+        "POSITION/shishen_hour_branch.json · slot_zh": "1919531af886",
+        "POSITION/shishen_hour_stem.json · slot_zh": "c10997de2c81",
+        "POSITION/shishen_month_branch.json · slot_zh": "0bae0185350a",
+        "POSITION/shishen_month_stem.json · slot_zh": "eed4b5e76fc5",
+        "POSITION/shishen_year_branch.json · slot_zh": "4c340bca2bdb",
+        "POSITION/shishen_year_stem.json · slot_zh": "1dba9ade2417",
+        "POSITION/zhengcai_day_branch.json · slot_zh": "dc93e99ccc07",
+        "POSITION/zhengcai_hour_branch.json · slot_zh": "1919531af886",
+        "POSITION/zhengcai_hour_stem.json · slot_zh": "c10997de2c81",
+        "POSITION/zhengcai_month_branch.json · slot_zh": "0bae0185350a",
+        "POSITION/zhengcai_month_stem.json · slot_zh": "eed4b5e76fc5",
+        "POSITION/zhengcai_year_branch.json · slot_zh": "4c340bca2bdb",
+        "POSITION/zhengcai_year_stem.json · slot_zh": "1dba9ade2417",
+        "POSITION/zhengguan_day_branch.json · slot_zh": "dc93e99ccc07",
+        "POSITION/zhengguan_hour_branch.json · slot_zh": "1919531af886",
+        "POSITION/zhengguan_hour_stem.json · slot_zh": "c10997de2c81",
+        "POSITION/zhengguan_month_branch.json · slot_zh": "0bae0185350a",
+        "POSITION/zhengguan_month_stem.json · slot_zh": "eed4b5e76fc5",
+        "POSITION/zhengguan_year_branch.json · slot_zh": "4c340bca2bdb",
+        "POSITION/zhengguan_year_stem.json · slot_zh": "1dba9ade2417",
+        "POSITION/zhengyin_day_branch.json · slot_zh": "dc93e99ccc07",
+        "POSITION/zhengyin_hour_branch.json · slot_zh": "1919531af886",
+        "POSITION/zhengyin_hour_stem.json · slot_zh": "c10997de2c81",
+        "POSITION/zhengyin_month_branch.json · slot_zh": "0bae0185350a",
+        "POSITION/zhengyin_month_stem.json · slot_zh": "eed4b5e76fc5",
+        "POSITION/zhengyin_year_branch.json · slot_zh": "4c340bca2bdb",
+        "POSITION/zhengyin_year_stem.json · slot_zh": "1dba9ade2417"
+      }
     },
     {
       "id": "POSITION.domains",
@@ -3950,30 +4158,30 @@
       "written": 1,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "components/reading/ReadingPillarChartCard.jsx",
-        "key": "line 116",
-        "twin": {
-          "kind": "station",
-          "path": "TEMPLATED/tpl_hour_chip.json",
-          "key": "candidates.pattern"
-        }
+        "kind": "station",
+        "path": "TEMPLATED/tpl_hour_chip.json",
+        "key": "candidates.pattern",
+        "also": [
+          "components/reading/ReadingPillarChartCard.jsx:116 (div.hour-chip, the sentence in JSX. The app reads this code copy until its B26 batch switches the screen.)"
+        ]
       },
       "pages": [
         "profile.chart"
       ],
       "flags": [
-        "AXIS_CHANGED",
-        "NOT_IN_STATION"
+        "AXIS_CHANGED"
       ],
       "flag_note": {
-        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
-        "NOT_IN_STATION": "The page writes the sentence in JSX and reads no station text."
+        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
-      "notes": "Ruling 21: the sentence is drawn from JSX. The station twin TEMPLATED/tpl_hour_chip.json holds it in older words that no code reads, and it is the home the code must come to read. The twin is not obsolete.",
+      "notes": "Ruling 21: the sentence is drawn from JSX. The station twin TEMPLATED/tpl_hour_chip.json holds it in older words that no code reads, and it is the home the code must come to read. The twin is not obsolete. B26 S4 (8 December 2026): the station, which holds the live words since B28 part 5, is the source. No station word changed. Every code place that still holds them: source.also. The app still reads the code there until the B26 batch of its screen switches it to the content file, so the words are locked in the station (read-only in the md twin, lock_base). The code before the switch: components/reading/ReadingPillarChartCard.jsx (line 116).",
       "read": "yes",
       "reader": [],
-      "station_units": 1
+      "station_units": 1,
+      "switched_from_code": "B26 S4 (8 December 2026)",
+      "lock_base": {
+        "TEMPLATED/tpl_hour_chip.json · pattern": "20495aece169"
+      }
     },
     {
       "id": "tpl_ladder · naming_footnote",
@@ -4733,20 +4941,31 @@
       "written": 1,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "components/journey/LadderViews.jsx",
-        "key": "line 125",
-        "twin": {
-          "kind": "station",
-          "path": "TEMPLATED/tpl_relation_row.json",
-          "key": "candidates.pattern"
-        },
+        "kind": "station",
+        "path": "TEMPLATED/tpl_relation_row.json",
+        "key": "candidates.pattern",
         "also": [
-          "components/journey/RunSequence.jsx:97",
-          "components/journey/EnergyJourney.jsx:252",
-          "components/journey/FunctionReading.jsx:37",
-          "components/journey/MergedViews.jsx:382",
-          "components/dashboard/almanac/AlmanacYearB2.jsx:171, 216 and 345"
+          "components/journey/LadderViews.jsx:125 (with a full stop. The app reads this code copy until its B26 batch switches the screen.)",
+          "components/journey/RunSequence.jsx:93 (in the aria-label, then \". Open its page\")",
+          "components/journey/RunSequence.jsx:97 (the function as FnText)",
+          "components/journey/EnergyJourney.jsx:65 (with \" energy.\")",
+          "components/journey/EnergyJourney.jsx:247 (in the aria-label, then \". Read what it means in you\")",
+          "components/journey/EnergyJourney.jsx:252 (with a full stop)",
+          "components/journey/EnergyJourney.jsx:366 (with a full stop)",
+          "components/journey/FunctionReading.jsx:37 (with a full stop)",
+          "components/journey/MergedViews.jsx:382 (the function as FnText in focus)",
+          "components/journey/MergedViews.jsx:567 (with \" energy.\")",
+          "components/journey/MergedViews.jsx:578 (with \" energy.\")",
+          "components/dashboard/almanac/AlmanacYearB2.jsx:171",
+          "components/dashboard/almanac/AlmanacYearB2.jsx:216",
+          "components/dashboard/almanac/AlmanacYearB2.jsx:345",
+          "components/reading/ReadingDayMasterCard.jsx:35 (in the aria-label, then \", open its reading\")",
+          "components/reading/ReadingDayMasterCard.jsx:40 (the names in bold)",
+          "components/journey/JourneyStage.jsx:562 (with a full stop, the older design)",
+          "components/journey/JourneyStage.jsx:1115 (with a full stop, the older design)",
+          "components/journey/JourneyStage.jsx:1205 (the LeafReader title, the older design)",
+          "components/journey/JourneyStage.jsx:1220 (with a full stop, the older design)",
+          "components/journey/JourneyStage.jsx:1727 (the older design)"
         ]
       },
       "aliases": [
@@ -4763,17 +4982,19 @@
         "almanac.year.energy.open"
       ],
       "flags": [
-        "AXIS_CHANGED",
-        "NOT_IN_STATION"
+        "AXIS_CHANGED"
       ],
       "flag_note": {
-        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
-        "NOT_IN_STATION": "The page writes the sentence in JSX and reads no station text."
+        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
-      "notes": "Ruling 21: the sentence is drawn from JSX. The station twin TEMPLATED/tpl_relation_row.json holds it in older words that no code reads, and it is the home the code must come to read. The twin is not obsolete. Slots: El, Relation. The sentence is typed in JSX in six files. The lines the base cited (JourneyStage.jsx:560 and 1198) are not drawn by the new design.",
+      "notes": "Ruling 21: the sentence is drawn from JSX. The station twin TEMPLATED/tpl_relation_row.json holds it in older words that no code reads, and it is the home the code must come to read. The twin is not obsolete. Slots: El, Relation. The sentence is typed in JSX in six files. The lines the base cited (JourneyStage.jsx:560 and 1198) are not drawn by the new design. B26 S4 (8 December 2026): the station, which holds the live words since B28 part 5, is the source. No station word changed. Every code place that still holds them: source.also. The app still reads the code there until the B26 batch of its screen switches it to the content file, so the words are locked in the station (read-only in the md twin, lock_base). The code before the switch: components/journey/LadderViews.jsx (line 125).",
       "read": "yes",
       "reader": [],
-      "station_units": 1
+      "station_units": 1,
+      "switched_from_code": "B26 S4 (8 December 2026)",
+      "lock_base": {
+        "TEMPLATED/tpl_relation_row.json · pattern": "76f9414e37fa"
+      }
     },
     {
       "id": "tpl_rx_ribbon · pattern",
@@ -12663,25 +12884,31 @@
       "written": 2,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "components/dashboard/almanac/AlmanacDayB1.jsx",
-        "key": "the headline of the condition tile and page"
+        "kind": "station",
+        "path": "TEMPLATED/tpl_almanac.json",
+        "key": "candidates.condition_head",
+        "also": [
+          "components/dashboard/almanac/AlmanacDayB1.jsx:311 (the lead of the condition page: top_low, even. The app reads this code copy until its B26 batch switches the screen.)",
+          "components/dashboard/almanac/AlmanacDayB1.jsx:371 (the head of the condition tile: top_low, even)"
+        ]
       },
       "pages": [
         "almanac.day",
         "almanac.day.cond.open"
       ],
       "flags": [
-        "AXIS_CHANGED",
-        "NOT_IN_STATION"
+        "AXIS_CHANGED"
       ],
       "flag_note": {
-        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
-        "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
+        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
-      "notes": "Slots: two day measure names (code.dayMetrics.labels). Two frames.",
+      "notes": "Slots: two day measure names (code.dayMetrics.labels). Two frames. B26 S4 (8 December 2026): the words moved into the station, read from the code: 2 units, each a form (even, top_low), in TEMPLATED/tpl_almanac.json candidates.condition_head, a key of its own beside units. Every code place that still holds them: source.also. The app still reads the code there until the B26 batch of its screen switches it to the content file, so the words are locked in the station (read-only in the md twin, lock_base). The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/dashboard/almanac/AlmanacDayB1.jsx (the headline of the condition tile and page).",
       "proof": "AlmanacDayB1.jsx:311 and 371: \"{top.label} runs highest, {low.label} lowest\", or \"Even on every measure\" when the four levels are equal.",
-      "proposed_by": "2P3"
+      "proposed_by": "2P3",
+      "lock_base": {
+        "TEMPLATED/tpl_almanac.json · condition_head.even": "9b67ee2cc9cf",
+        "TEMPLATED/tpl_almanac.json · condition_head.top_low": "4ddcae216b7e"
+      }
     },
     {
       "id": "code.CompatB1.measuresHead",
@@ -12690,32 +12917,45 @@
       "axis": "TEMPLATED",
       "count": 1,
       "shown_as": "TEMPLATED × 1",
-      "forms": 6,
+      "forms": 8,
       "form_axis": "PART",
       "alternates": 1,
-      "units": 6,
-      "written": 6,
+      "units": 8,
+      "written": 8,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "components/dashboard/tabs/CompatB1.jsx",
-        "key": "measuresHead, say, FORM"
+        "kind": "station",
+        "path": "TEMPLATED/tpl_compat.json",
+        "key": "candidates.measures_head",
+        "also": [
+          "components/dashboard/tabs/CompatB1.jsx:78 measuresHead (highest, top_low, even, even_between. The app reads this code copy until its B26 batch switches the screen.)",
+          "components/dashboard/tabs/CompatB1.jsx:74 FORM (the give more and lead words of you_give, they_give, you_lead, they_lead)",
+          "components/dashboard/tabs/CompatB1.jsx:75 say (the You and They words of you_give, they_give, you_lead, they_lead)"
+        ]
       },
       "pages": [
         "compat.meas.open",
         "compat.reveal"
       ],
       "flags": [
-        "AXIS_CHANGED",
-        "NOT_IN_STATION"
+        "AXIS_CHANGED"
       ],
       "flag_note": {
-        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
-        "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
+        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
-      "notes": "Slots: pair measure names (code.compatMetrics.labels). Six frames, picked by how the two threads lean.",
+      "notes": "Slots: pair measure names (code.compatMetrics.labels). Six frames, picked by how the two threads lean. B26 S4 (8 December 2026): the words moved into the station, read from the code: 8 units, each a form (even, even_between, highest, they_give, they_lead, top_low, you_give, you_lead), in TEMPLATED/tpl_compat.json candidates.measures_head, a key of its own beside units. Every code place that still holds them: source.also. The app still reads the code there until the B26 batch of its screen switches it to the content file, so the words are locked in the station (read-only in the md twin, lock_base). The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/dashboard/tabs/CompatB1.jsx (measuresHead, say, FORM).",
       "proof": "CompatB1.jsx:74 to 88: \"You give more.\" or \"They give more.\", \"You lead.\" or \"They lead.\", \"{label} runs highest.\", \"{top} runs highest, {low} lowest\", \"Even on every measure\", \"Even between you\".",
-      "proposed_by": "2P3"
+      "proposed_by": "2P3",
+      "lock_base": {
+        "TEMPLATED/tpl_compat.json · measures_head.even": "9b67ee2cc9cf",
+        "TEMPLATED/tpl_compat.json · measures_head.even_between": "e73fc2d6dd9b",
+        "TEMPLATED/tpl_compat.json · measures_head.highest": "f65ccb637072",
+        "TEMPLATED/tpl_compat.json · measures_head.they_give": "f40aa7b277d5",
+        "TEMPLATED/tpl_compat.json · measures_head.they_lead": "e58515a80cbc",
+        "TEMPLATED/tpl_compat.json · measures_head.top_low": "4ddcae216b7e",
+        "TEMPLATED/tpl_compat.json · measures_head.you_give": "f8b89ef3181e",
+        "TEMPLATED/tpl_compat.json · measures_head.you_lead": "0020587b9e19"
+      }
     },
     {
       "id": "code.almanacResolve.landing_clause",
@@ -12731,25 +12971,29 @@
       "written": 1,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "components/dashboard/almanac/almanacResolve.js",
-        "key": "landing · clause (line 86)"
+        "kind": "station",
+        "path": "TEMPLATED/tpl_almanac.json",
+        "key": "candidates.landing_clause",
+        "also": [
+          "components/dashboard/almanac/almanacResolve.js:88 clause (landing: the one frame. The app reads this code copy until its B26 batch switches the screen.)"
+        ]
       },
       "pages": [
         "almanac.day.sits.work.land",
         "almanac.month.sits.work.land"
       ],
       "flags": [
-        "AXIS_CHANGED",
-        "NOT_IN_STATION"
+        "AXIS_CHANGED"
       ],
       "flag_note": {
-        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
-        "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
+        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
-      "notes": "One sentence frame: {The day's} {ground element} {verb} the {seat element} in your {gate name}, which stands for {gate life}. Slots: the period, two element names (code.archetypeSchema.ELEMENTS), the verb (code.chaptersResolve.LAND_VERB), the gate name and the life of the gate (code.positions.GATES). Drawn by Workings for Advisor only (AlmanacViews.jsx:384).",
+      "notes": "One sentence frame: {The day's} {ground element} {verb} the {seat element} in your {gate name}, which stands for {gate life}. Slots: the period, two element names (code.archetypeSchema.ELEMENTS), the verb (code.chaptersResolve.LAND_VERB), the gate name and the life of the gate (code.positions.GATES). Drawn by Workings for Advisor only (AlmanacViews.jsx:384). B26 S4 (8 December 2026): the words moved into the station, read from the code: 1 unit, in TEMPLATED/tpl_almanac.json candidates.landing_clause, a key of its own beside units. Every code place that still holds them: source.also. The app still reads the code there until the B26 batch of its screen switches it to the content file, so the words are locked in the station (read-only in the md twin, lock_base). The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/dashboard/almanac/almanacResolve.js (landing · clause (line 86)).",
       "proof": "almanacResolve.js:86: \"{The day's} {ground element} {VERB[kind]} the {seat element} in your {gate name}, which stands for {gate life}.\" VERB (line 32) holds one verb for each of the six landing kinds.",
-      "proposed_by": "2P3"
+      "proposed_by": "2P3",
+      "lock_base": {
+        "TEMPLATED/tpl_almanac.json · landing_clause": "3745b64f474a"
+      }
     },
     {
       "id": "code.AlmanacViews.energy_row",
@@ -12797,12 +13041,14 @@
       "written": 3,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "components/dashboard/almanac/AlmanacViews.jsx",
-        "key": "TopAreas · p.al-also",
+        "kind": "station",
+        "path": "TEMPLATED/tpl_almanac.json",
+        "key": "candidates.also_touched",
         "also": [
-          "components/dashboard/almanac/AlmanacMonthB1.jsx:141",
-          "components/dashboard/almanac/AlmanacYearB2.jsx:315"
+          "components/dashboard/almanac/AlmanacViews.jsx:351 (TopAreas p.al-also: also, then quiet. The app reads this code copy until its B26 batch switches the screen.)",
+          "components/dashboard/almanac/AlmanacViews.jsx:342 (TopAreas: all_quiet)",
+          "components/dashboard/almanac/AlmanacMonthB1.jsx:141 (p.amb-rest: also, then quiet)",
+          "components/dashboard/almanac/AlmanacYearB2.jsx:315 (p.yc-rest: quiet, then also)"
         ]
       },
       "pages": [
@@ -12811,16 +13057,19 @@
         "almanac.year.measures.open"
       ],
       "flags": [
-        "AXIS_CHANGED",
-        "NOT_IN_STATION"
+        "AXIS_CHANGED"
       ],
       "flag_note": {
-        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
-        "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
+        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
-      "notes": "Slots: names of parts of life (code.positions.DOMAIN_TAXONOMY). The census matched one row of it to tpl_year · title.domain, which is wrong (QA2 note 1). The frame Also touched and Quiet is typed in three files.",
+      "notes": "Slots: names of parts of life (code.positions.DOMAIN_TAXONOMY). The census matched one row of it to tpl_year · title.domain, which is wrong (QA2 note 1). The frame Also touched and Quiet is typed in three files. B26 S4 (8 December 2026): the words moved into the station, read from the code: 3 units, each a form (all_quiet, also, quiet), in TEMPLATED/tpl_almanac.json candidates.also_touched, a key of its own beside units. Every code place that still holds them: source.also. The app still reads the code there until the B26 batch of its screen switches it to the content file, so the words are locked in the station (read-only in the md twin, lock_base). The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/dashboard/almanac/AlmanacViews.jsx (TopAreas · p.al-also), and components/dashboard/almanac/AlmanacMonthB1.jsx:141, components/dashboard/almanac/AlmanacYearB2.jsx:315.",
       "proof": "AlmanacViews.jsx:348: \"Also touched: {names}. \" and \"Quiet: {names}.\". Line 339: \"All eight parts of your life are quiet {today}.\" AlmanacMonthB1.jsx:141 holds the same two frames for the month (p.amb-rest).",
-      "proposed_by": "2P3"
+      "proposed_by": "2P3",
+      "lock_base": {
+        "TEMPLATED/tpl_almanac.json · also_touched.all_quiet": "7d76a9d3b45e",
+        "TEMPLATED/tpl_almanac.json · also_touched.also": "e01809e5da7d",
+        "TEMPLATED/tpl_almanac.json · also_touched.quiet": "819a4808a166"
+      }
     },
     {
       "id": "code.AlmanacMonthB1.landHead",
@@ -12836,25 +13085,31 @@
       "written": 3,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "components/dashboard/almanac/AlmanacMonthB1.jsx",
-        "key": "landHead"
+        "kind": "station",
+        "path": "TEMPLATED/tpl_almanac.json",
+        "key": "candidates.land_head",
+        "also": [
+          "components/dashboard/almanac/AlmanacMonthB1.jsx:86 landHead (pair, one, none. The app reads this code copy until its B26 batch switches the screen.)"
+        ]
       },
       "pages": [
         "almanac.month",
         "almanac.month.lands.open"
       ],
       "flags": [
-        "AXIS_CHANGED",
-        "NOT_IN_STATION"
+        "AXIS_CHANGED"
       ],
       "flag_note": {
-        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
-        "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
+        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
-      "notes": "Slots: one or two names of parts of life, out of the six the month measures (SIX, line 39).",
+      "notes": "Slots: one or two names of parts of life, out of the six the month measures (SIX, line 39). B26 S4 (8 December 2026): the words moved into the station, read from the code: 3 units, each a form (none, one, pair), in TEMPLATED/tpl_almanac.json candidates.land_head, a key of its own beside units. Every code place that still holds them: source.also. The app still reads the code there until the B26 batch of its screen switches it to the content file, so the words are locked in the station (read-only in the md twin, lock_base). The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/dashboard/almanac/AlmanacMonthB1.jsx (landHead).",
       "proof": "AlmanacMonthB1.jsx:86: \"{A} and {B} carry the most weight\", \"{A} carries the most weight\", or \"A quiet month in every part\".",
-      "proposed_by": "2P3"
+      "proposed_by": "2P3",
+      "lock_base": {
+        "TEMPLATED/tpl_almanac.json · land_head.none": "638105c7ced7",
+        "TEMPLATED/tpl_almanac.json · land_head.one": "ff4fae9d35da",
+        "TEMPLATED/tpl_almanac.json · land_head.pair": "f0041cff05a1"
+      }
     },
     {
       "id": "code.AlmanacViews.season_month_line",
@@ -12870,24 +13125,30 @@
       "written": 3,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "components/dashboard/almanac/AlmanacViews.jsx",
-        "key": "Workings · the season card"
+        "kind": "station",
+        "path": "TEMPLATED/tpl_almanac.json",
+        "key": "candidates.season_month",
+        "also": [
+          "components/dashboard/almanac/AlmanacViews.jsx:391 (Workings, the season card: brings, trace, none. The app reads this code copy until its B26 batch switches the screen.)"
+        ]
       },
       "pages": [
         "almanac.month.sits.work.five"
       ],
       "flags": [
-        "AXIS_CHANGED",
-        "NOT_IN_STATION"
+        "AXIS_CHANGED"
       ],
       "flag_note": {
-        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
-        "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
+        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
-      "notes": "Slots: element names of the stems the birth season asks for first.",
+      "notes": "Slots: element names of the stems the birth season asks for first. B26 S4 (8 December 2026): the words moved into the station, read from the code: 3 units, each a form (brings, none, trace), in TEMPLATED/tpl_almanac.json candidates.season_month, a key of its own beside units. Every code place that still holds them: source.also. The app still reads the code there until the B26 batch of its screen switches it to the content file, so the words are locked in the station (read-only in the md twin, lock_base). The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/dashboard/almanac/AlmanacViews.jsx (Workings · the season card).",
       "proof": "AlmanacViews.jsx:388: \"{El} and {El}. This month brings it.\", \"This month holds a trace.\" or \"This month brings none.\". The states come from seasonSlots, almanacResolve.js:126.",
-      "proposed_by": "2P3"
+      "proposed_by": "2P3",
+      "lock_base": {
+        "TEMPLATED/tpl_almanac.json · season_month.brings": "bfdd9c920442",
+        "TEMPLATED/tpl_almanac.json · season_month.none": "7d75e5259004",
+        "TEMPLATED/tpl_almanac.json · season_month.trace": "a98db57434b6"
+      }
     },
     {
       "id": "code.AlmanacDayB1.void_line",
@@ -12903,24 +13164,30 @@
       "written": 1,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "components/dashboard/almanac/AlmanacDayB1.jsx",
-        "key": "voidRow"
+        "kind": "station",
+        "path": "TEMPLATED/tpl_almanac.json",
+        "key": "candidates.void_line",
+        "also": [
+          "components/dashboard/almanac/AlmanacDayB1.jsx:251 voidRow (the day page. The app reads this code copy until its B26 batch switches the screen.)",
+          "components/dashboard/almanac/AlmanacViews.jsx:294 (the day reading, Void row)",
+          "components/dashboard/almanac/AlmanacViews.jsx:403 (the day reading, Void row)"
+        ]
       },
       "pages": [
         "almanac.day.sits.open"
       ],
       "flags": [
-        "AXIS_CHANGED",
-        "NOT_IN_STATION"
+        "AXIS_CHANGED"
       ],
       "flag_note": {
-        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
-        "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
+        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
-      "notes": "One line, shown on a Void day only. The station holds the Void lead line as tpl_almanac · TEMPLATED · land (land.void). This second line is written in JSX.",
+      "notes": "One line, shown on a Void day only. The station holds the Void lead line as tpl_almanac · TEMPLATED · land (land.void). This second line is written in JSX. B26 S4 (8 December 2026): the words moved into the station, read from the code: 1 unit, in TEMPLATED/tpl_almanac.json candidates.void_line, a key of its own beside units. Every code place that still holds them: source.also. The app still reads the code there until the B26 batch of its screen switches it to the content file, so the words are locked in the station (read-only in the md twin, lock_base). The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/dashboard/almanac/AlmanacDayB1.jsx (voidRow).",
       "proof": "AlmanacDayB1.jsx:251: \"A Void day: what starts today arrives late or light.\" It is drawn when m.isVoid (the day's branch is the reader's 空亡), with the sign-void icon.",
-      "proposed_by": "2P3"
+      "proposed_by": "2P3",
+      "lock_base": {
+        "TEMPLATED/tpl_almanac.json · void_line": "07282344a9c6"
+      }
     },
     {
       "id": "metric.period_landing.gates",
@@ -13365,30 +13632,38 @@
       "count": 1,
       "shown_as": "TEMPLATED × 1",
       "forms": 3,
-      "form_axis": null,
+      "form_axis": "PART",
       "alternates": 1,
       "units": 3,
       "written": 3,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "components/dashboard/almanac/almanacResolve.js",
-        "key": "resolveAlmanac: ahead"
+        "kind": "station",
+        "path": "TEMPLATED/tpl_almanac.json",
+        "key": "candidates.ahead",
+        "also": [
+          "components/dashboard/almanac/almanacResolve.js:189 ahead (resolveAlmanac: year. The app reads this code copy until its B26 batch switches the screen.)",
+          "components/dashboard/almanac/almanacResolve.js:191 ahead (gate)",
+          "components/dashboard/almanac/almanacResolve.js:192 ahead (decade)"
+        ]
       },
       "pages": [
         "almanac.year.zodiac.months"
       ],
       "flags": [
-        "AXIS_CHANGED",
-        "NOT_IN_STATION"
+        "AXIS_CHANGED"
       ],
       "flag_note": {
-        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
-        "NOT_IN_STATION": "The words live in code and have no station file (ruling 12)."
+        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
-      "notes": "Three patterns. Slots: the element name of next year, the gate name (code.positions.GATES), an age.",
+      "notes": "Three patterns. Slots: the element name of next year, the gate name (code.positions.GATES), an age. B26 S4 (8 December 2026): the words moved into the station, read from the code: 3 units, each a form (decade, gate, year), in TEMPLATED/tpl_almanac.json candidates.ahead, a key of its own beside units. Every code place that still holds them: source.also. The app still reads the code there until the B26 batch of its screen switches it to the content file, so the words are locked in the station (read-only in the md twin, lock_base). The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/dashboard/almanac/almanacResolve.js (resolveAlmanac: ahead).",
       "proof": "almanacResolve.js:187 `A {el} year begins`, :189 `Your {Gate} opens, at {age}`, :190 `A new decade, at {age}`. AlmanacYearB2.jsx:268 prints up to three rows.",
-      "proposed_by": "2P4"
+      "proposed_by": "2P4",
+      "lock_base": {
+        "TEMPLATED/tpl_almanac.json · ahead.decade": "8dfcdde2c125",
+        "TEMPLATED/tpl_almanac.json · ahead.gate": "fd2e8805f9a3",
+        "TEMPLATED/tpl_almanac.json · ahead.year": "77be6cd59731"
+      }
     },
     {
       "id": "code.AlmanacYearB2.lock_whole_year",
@@ -13404,9 +13679,12 @@
       "written": 1,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "components/dashboard/almanac/AlmanacYearB2.jsx",
-        "key": "line 140"
+        "kind": "station",
+        "path": "TEMPLATED/tpl_almanac.json",
+        "key": "candidates.lock_whole_year",
+        "also": [
+          "components/dashboard/almanac/AlmanacYearB2.jsx:140 lockLine (the Advisor lock of the year page. The app reads this code copy until its B26 batch switches the screen.)"
+        ]
       },
       "pages": [
         "almanac.year.energy.reactions",
@@ -13414,16 +13692,17 @@
         "almanac.year.zodiac.stars"
       ],
       "flags": [
-        "AXIS_CHANGED",
-        "NOT_IN_STATION"
+        "AXIS_CHANGED"
       ],
       "flag_note": {
-        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
-        "NOT_IN_STATION": "The words live in code and have no station file (ruling 12)."
+        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
-      "notes": "One pattern. Slot: the year name (derived.year_name). Ruling 25 names it as data. B26 S3 (8 December 2026): the year voice gate refused this line (build-year-content.mjs --gate: unknown family \"lock\", slot {year} not allowed), so it does not go into tpl_year. By the fallback of work/21/PLAN.md S3 it goes to tpl_almanac in batch S4.",
+      "notes": "One pattern. Slot: the year name (derived.year_name). Ruling 25 names it as data. B26 S3 (8 December 2026): the year voice gate refused this line (build-year-content.mjs --gate: unknown family \"lock\", slot {year} not allowed), so it does not go into tpl_year. By the fallback of work/21/PLAN.md S3 it goes to tpl_almanac in batch S4. B26 S4 (8 December 2026): the words moved into the station, read from the code: 1 unit, in TEMPLATED/tpl_almanac.json candidates.lock_whole_year, a key of its own beside units. Every code place that still holds them: source.also. The app still reads the code there until the B26 batch of its screen switches it to the content file, so the words are locked in the station (read-only in the md twin, lock_base). The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/dashboard/almanac/AlmanacYearB2.jsx (line 140).",
       "proof": "AlmanacYearB2.jsx:140: `The whole of the {year name}, with its turning points and its two signs, opens with Advisor.` Shown to a Seeker on the year after, which Seeker reads as a portrait only (yearResolve.js:102).",
-      "proposed_by": "2P4"
+      "proposed_by": "2P4",
+      "lock_base": {
+        "TEMPLATED/tpl_almanac.json · lock_whole_year": "e0129e26e03d"
+      }
     },
     {
       "id": "code.ProfileScreen.energy_current",

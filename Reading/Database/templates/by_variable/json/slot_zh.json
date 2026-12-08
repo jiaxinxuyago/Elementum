@@ -13,30 +13,25 @@
         "axis": "POSITION",
         "count": 7,
         "shown_as": "POSITION × 7",
-        "forms": 1,
-        "form_axis": null,
+        "forms": 10,
+        "form_axis": "GOD",
         "alternates": 1,
-        "units": 7,
-        "written": 7,
+        "units": 70,
+        "written": 70,
         "missing": 0,
         "status": "live",
         "source": {
-          "kind": "code",
-          "path": "content/positions.js",
-          "key": "SLOTS (line 37)",
-          "twin": {
-            "kind": "station",
-            "path": "POSITION/*.json",
-            "key": "candidates.slot_zh"
-          }
+          "kind": "station",
+          "path": "POSITION/*.json",
+          "key": "candidates.slot_zh",
+          "also": [
+            "content/positions.js:37 SLOTS[].zh (the seven seat names. The app reads this code copy until its B26 batch switches the screen.)",
+            "components/reading/positionsResolve.js:55 slotZh (each seat of the chart takes slot.zh)"
+          ]
         },
-        "flags": [
-          "NOT_IN_STATION"
-        ],
-        "flag_note": {
-          "NOT_IN_STATION": "Read from the code list SLOTS. The station key POSITION · slot_zh holds the same seven names and no code reads it (rulings 21 and 33)."
-        },
-        "notes": "Seven distinct values, stored once in each of the 70 seat files. Read from the code list SLOTS. The station twin is not obsolete.",
+        "flags": [],
+        "flag_note": {},
+        "notes": "Seven distinct values, stored once in each of the 70 seat files. Read from the code list SLOTS. The station twin is not obsolete. B26 S4 (8 December 2026): the station, which holds the live words since B28 part 5, is the source. No station word changed. Every code place that still holds them: source.also. The app still reads the code there until the B26 batch of its screen switches it to the content file, so the words are locked in the station (read-only in the md twin, lock_base). The code before the switch: content/positions.js (SLOTS (line 37)). Each of the 70 seat files holds the name of its seat, so the station holds 70 words: the map counts each one, on its seat (the member) and the god of its file (the form, GOD). The seven names are the same in the ten files of a seat.",
         "pages": [
           "profile.chart"
         ],

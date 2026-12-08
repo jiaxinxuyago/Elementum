@@ -67,3 +67,11 @@
 | `teaser["they-generate"]` | Their {They} feeds your {You} — they replenish what you spend. |
 | `teaser["you-control"]` | Your {You} shapes their {They} — productive tension, if handled with care. |
 | `teaser["they-control"]` | Their {They} shapes your {You} — they press on you in ways that can sharpen or strain. |
+| `measures_head.you_give` · read-only: still shown from Elementum_App/src/components/dashboard/tabs/CompatB1.jsx, editable once its screen reads the content file | You give more. |
+| `measures_head.they_give` · read-only: still shown from Elementum_App/src/components/dashboard/tabs/CompatB1.jsx, editable once its screen reads the content file | They give more. |
+| `measures_head.you_lead` · read-only: still shown from Elementum_App/src/components/dashboard/tabs/CompatB1.jsx, editable once its screen reads the content file | You lead. |
+| `measures_head.they_lead` · read-only: still shown from Elementum_App/src/components/dashboard/tabs/CompatB1.jsx, editable once its screen reads the content file | They lead. |
+| `measures_head.highest` · read-only: still shown from Elementum_App/src/components/dashboard/tabs/CompatB1.jsx, editable once its screen reads the content file | {label} runs highest. |
+| `measures_head.top_low` · read-only: still shown from Elementum_App/src/components/dashboard/tabs/CompatB1.jsx, editable once its screen reads the content file | {top} runs highest, {low} lowest |
+| `measures_head.even` · read-only: still shown from Elementum_App/src/components/dashboard/tabs/CompatB1.jsx, editable once its screen reads the content file | Even on every measure |
+| `measures_head.even_between` · read-only: still shown from Elementum_App/src/components/dashboard/tabs/CompatB1.jsx, editable once its screen reads the content file | Even between you |

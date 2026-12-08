@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.AlmanacDayB1.condition_head, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:109b2f01d7085f6b47570d206b99c0119bfe9e0dd78d5b0bde80a689c1c7162b",
-  "seal_parts": "d8b1c477dc78feed665d692cbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc949f7f2d8eeba3b64adc7ed6e8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0d2ca98509e8961ced5a3cbd74232d87d7a3c203d6991490f554fa0ec2f66c31f584a5e0a67f9d43ee0c7aa2276d7497aad99dd42885b670c2722a33f6eac084bc48518baa1450097735ff1dab7f79a9aebbf71b128993eb0b6f70c7ba650aa39441d5ab3",
+  "seal": "sha256:e0e57f8579bc8e3c07fcd52e9caa8c9ab464b8e3bac29f7d309fbbb9ddfe926d",
+  "seal_parts": "d8b1c477dc78feed665d692cbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc949f7f2d8eeba3b64adc7ed6e8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0d2ca98509e8961ced5a3cbd74232d87d7a3c203d6991490f554fa0ec2f66c31f584a5e0a67f9d43ee0c7aa2276d7497a5c692f7012ec5c5a33a562334212f523b7618ed61b56a6fac48518baa1450097735ff1dab7f79a9aebbf71b128993eb0b6f70c7be64665478021ea2e",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -46,11 +46,15 @@
     "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
   },
   "content_lives_today": {
-    "words": "Code: Elementum_App/src/components/dashboard/almanac/AlmanacDayB1.jsx, the headline of the condition tile and page.",
+    "words": "The station file Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json, key candidates.condition_head.",
     "source": {
-      "kind": "code",
-      "path": "components/dashboard/almanac/AlmanacDayB1.jsx",
-      "key": "the headline of the condition tile and page"
+      "kind": "station",
+      "path": "TEMPLATED/tpl_almanac.json",
+      "key": "candidates.condition_head",
+      "also": [
+        "components/dashboard/almanac/AlmanacDayB1.jsx:311 (the lead of the condition page: top_low, even. The app reads this code copy until its B26 batch switches the screen.)",
+        "components/dashboard/almanac/AlmanacDayB1.jsx:371 (the head of the condition tile: top_low, even)"
+      ]
     }
   },
   "slot_states": {
@@ -65,7 +69,7 @@
   },
   "slots_listed": "by member",
   "slots": [
-    {"slot":"one · part 1","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/almanac/AlmanacDayB1.jsx","key":"the headline of the condition tile and page","entry":"one"}},
-    {"slot":"one · part 2","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/almanac/AlmanacDayB1.jsx","key":"the headline of the condition tile and page","entry":"one"}}
+    {"slot":"condition_head.top_low","member":"one","form":"top_low","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.condition_head.top_low"}},
+    {"slot":"condition_head.even","member":"one","form":"even","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.condition_head.even"}}
   ]
 }
