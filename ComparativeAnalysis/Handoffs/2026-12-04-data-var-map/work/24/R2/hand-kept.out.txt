@@ -1,0 +1,3 @@
+variables.json: 33 records switched (S1 12, S2 10, S3 11), others equal main: 326
+station JSON and tool files equal to their batch head: 39 of 39
+PASS

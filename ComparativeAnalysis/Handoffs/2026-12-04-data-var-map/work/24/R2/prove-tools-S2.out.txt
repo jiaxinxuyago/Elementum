@@ -1,0 +1,49 @@
+B26 S2 mend: the two generators keep the keys they do not own (scratch copies under /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/R2tools)
+INFO  main's tool, --polish: exit 0, keys beside units after: none (all five dropped)
+PASS  chapters --polish exit 0 wrote src/content/depthChaptersEnergy.js (605 units)
+PASS  chapters --polish: candidates.claim byte for byte
+PASS  chapters --polish: candidates.decade_label byte for byte
+PASS  chapters --polish: candidates.year_head byte for byte
+PASS  chapters --polish: candidates.years_lock byte for byte
+PASS  chapters --polish: candidates.brings byte for byte
+PASS  chapters --polish: header keys ($archetype, axis, key, canonical_name, construct, candidate_note, sources) as they were
+PASS  chapters --polish: every earlier __ore row as it was
+PASS  chapters --polish: every earlier $provenance row as it was
+PASS  chapters --polish: every word of the station before is in the file after (0 lost)
+PASS  chapters --polish: the polished, the retired and the left-out unit are in __ore.retired (3 new rows)
+PASS  chapters --fix exit 0 wrote src/content/depthChaptersEnergy.js (605 units)
+PASS  chapters --fix: candidates.claim byte for byte
+PASS  chapters --fix: candidates.decade_label byte for byte
+PASS  chapters --fix: candidates.year_head byte for byte
+PASS  chapters --fix: candidates.years_lock byte for byte
+PASS  chapters --fix: candidates.brings byte for byte
+PASS  chapters --fix: header keys ($archetype, axis, key, canonical_name, construct, candidate_note, sources) as they were
+PASS  chapters --fix: every earlier __ore row as it was
+PASS  chapters --fix: every earlier $provenance row as it was
+PASS  chapters --fix: every word of the station before is in the file after (0 lost)
+PASS  chapters --fix: the fix is in units, the left-out units are not
+PASS  chapters --adopt exit 0 wrote src/content/depthChaptersEnergy.js (604 units)
+PASS  chapters --adopt: candidates.claim byte for byte
+PASS  chapters --adopt: candidates.decade_label byte for byte
+PASS  chapters --adopt: candidates.year_head byte for byte
+PASS  chapters --adopt: candidates.years_lock byte for byte
+PASS  chapters --adopt: candidates.brings byte for byte
+PASS  chapters --adopt: header keys ($archetype, axis, key, canonical_name, construct, candidate_note, sources) as they were
+PASS  chapters --adopt: every earlier __ore row as it was
+PASS  chapters --adopt: every earlier $provenance row as it was
+PASS  chapters --adopt: every word of the station before is in the file after (0 lost)
+PASS  chapters planted break: exit 1, "✗ build-chapters-content: the write would change keys this tool does not own, so nothing is written: candidates.claim", station untouched
+PASS  depth --adopt exit 0 station: adopted 2 units from handoff (535 in TEMPLATED/tpl_depth.json)
+PASS  depth --adopt: candidates.stars_claim byte for byte
+PASS  depth --adopt: candidates.rescue_label byte for byte
+PASS  depth --adopt: candidates.missing_label byte for byte
+PASS  depth --adopt: candidates.share byte for byte
+PASS  depth --adopt: candidates.when byte for byte
+PASS  depth --adopt: header keys ($archetype, axis, key, canonical_name, construct, candidate_note, sources) as they were
+PASS  depth --adopt: every earlier __ore row as it was
+PASS  depth --adopt: every earlier $provenance row as it was
+PASS  depth --adopt: every word of the station before is in the file after (0 lost)
+PASS  depth --adopt: the replaced words are in candidates.__ore.retired_2026-12-08_adopt
+INFO  main's depth tool, --adopt: the five keys beside units kept, the replaced words lost (no __ore row)
+PASS  depth planted break: exit 1, "✗ build-depth-content: the adopt would change keys this tool does not own, so nothing is written: candidates.when", station untouched
+0 failed

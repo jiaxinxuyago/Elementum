@@ -1,0 +1,50 @@
+== build-stars-content.mjs (default: write depthStars.js)
+wrote src/content/depthStars.js (287 units)
+  tpl_stars.json: byte for byte the same
+  tpl_domains.json: byte for byte the same
+  depthStars.js: byte for byte the same
+== build-stars-content.mjs --check
+depthStars.js in sync (287 units)
+  tpl_stars.json: byte for byte the same
+== build-stars-content.mjs --adopt (a handoff of the station's own 287 units)
+station: wrote 287 units to TEMPLATED/tpl_stars.json (0 earlier texts into __ore)
+wrote src/content/depthStars.js (287 units)
+  tpl_stars.json: the keys it does not own, byte for byte the same, in their place (13 lines)
+  top-level fields that changed: ['$provenance', 'sources'] | units equal: True | __ore equal: True | provenance rows added: 1 | sources[1] now: ../../../../../tmp.bC9P0UawyN/stars/BRIEF.md
+  tpl_domains.json: byte for byte the same
+== build-domains-content.mjs (default: write domains.js)
+wrote domains.js (70 seats, 10 gods, 9 pairs)
+  tpl_domains.json: byte for byte the same
+  tpl_stars.json: byte for byte the same
+  domains.js: byte for byte the same
+== build-domains-content.mjs --check
+domains.js in sync (70 seats, 10 gods, 9 pairs)
+  tpl_domains.json: byte for byte the same
+== build-year-content.mjs (default: write year.js)
+transcribed 1225 units from the station into src/content/year.js
+  tpl_domains.json: byte for byte the same
+  tpl_stars.json: byte for byte the same
+  tpl_year.json: byte for byte the same
+== build-year-content.mjs --check
+year.js is current (1225 units).
+  tpl_domains.json: byte for byte the same
+  tpl_stars.json: byte for byte the same
+== build-year-content.mjs --gate
+✗ gate-lock.json: 1 units, 1 failing
+  tpl_domains.json: byte for byte the same
+  tpl_stars.json: byte for byte the same
+== build-year-content.mjs --adopt (the year batch files; a probe key planted beside units in tpl_year)
+adopted 0 new or changed units into the station from 2026-12-02_fire-goat_free.json, 2026-12-02_fire-horse_free.json, 2026-12-02_hexagrams.json, 2026-12-02_lunar.json, 2026-12-02_rename_54.json, 2026-12-02_seeker.json, 2026-12-02_seeker_lived.json, 2026-12-02_titles_free.json, 2026-12-02_titles_seeker.json, 2026-12-02_wood-snake_lived_free.json, 2026-12-02_world_fire-goat.json, 2026-12-02_world_fire-horse.json, 2026-12-02_world_wood-snake_lived.json, 2026-12-03_titles_lived.json
+  tpl_year.json probe key kept: true
+  tpl_domains.json: byte for byte the same
+  tpl_stars.json: byte for byte the same
+== sync-md-to-station.mjs --dry, then sync (an edit of frames.read in the tpl_domains md twin)
+  rows found in the twin: 1
+would write by_axis/json/TEMPLATED/tpl_domains.json frames.read (code.DepthViews.domain_frames): "Read {domain}" -> "Read {domain} now". The old word is kept at __ore.retired_2026-12-08_md_edit["frames.read"].
+    TEMPLATED/tpl_domains.md frames.read (code.DepthViews.domain_frames): src/components/journey/DepthViews.jsx, src/components/journey/JourneyStage.jsx, typed by hand
+  tpl_domains.json after --dry: byte for byte the same
+  sync exit 0
+  frames.read now: "Read {domain} now" | old word in __ore: "Read {domain}"
+  the other S3 keys unchanged: true | candidates order kept: true
+  tpl_stars.json: byte for byte the same
+== clean
