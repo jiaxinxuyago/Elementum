@@ -3,7 +3,7 @@ wrote by_axis/json/TEMPLATED/tpl_hour_finder.json result.add (code.ChartResonanc
 wrote by_axis/json/TEMPLATED/tpl_journey.json across_chart.period_month (code.V5Views.AcrossChart): "This month" -> "This month, checker". The old word is kept at __ore.retired_2026-12-08_md_edit["across_chart.period_month"].
 
 > node tools/build-data-var-map.mjs
-✓ data variable map · 133 axes, 359 variables, 139 pages, 1077 fields, 274 obsolete rows · hash ce0f415e98db
+✓ data variable map · 133 axes, 359 variables, 139 pages, 1077 fields, 274 obsolete rows · hash e16c3a9b1824
   wrote 12, unchanged 1407. Writers: docs 3, xlsx 1, dev 1, station 1412
   documents: REA_03_Reading_Generation_Schema.md 399 KB, REA_01_Archetype_System.md 34 KB, REA_03A_Data_Variable_Map_Pages.md 286 KB (limit 450 KB each)
 
@@ -17,12 +17,12 @@ wrote by_axis/json/TEMPLATED/tpl_journey.json across_chart.period_month (code.V5
 ✓ 359 placeholder templates, one for each variable, in the folder of its axis under /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/wtS5tools/Reading/Database/templates/by_axis/json
 
 > node tools/build-data-var-map.mjs
-✓ data variable map · 133 axes, 359 variables, 139 pages, 1077 fields, 274 obsolete rows · hash ce0f415e98db
+✓ data variable map · 133 axes, 359 variables, 139 pages, 1077 fields, 274 obsolete rows · hash e16c3a9b1824
   wrote 0, unchanged 1419. Writers: docs 3, xlsx 1, dev 1, station 1412
   documents: REA_03_Reading_Generation_Schema.md 399 KB, REA_01_Archetype_System.md 34 KB, REA_03A_Data_Variable_Map_Pages.md 286 KB (limit 450 KB each)
 
 > node tools/build-data-var-map.mjs --check
-✓ data variable map · 133 axes, 359 variables, 139 pages, 1077 fields, 274 obsolete rows · hash ce0f415e98db
+✓ data variable map · 133 axes, 359 variables, 139 pages, 1077 fields, 274 obsolete rows · hash e16c3a9b1824
   837 generated files agree with the source. Writers: docs 3, xlsx 1, dev 1, station 1412
   582 files that repeat station text were not compared (the twin tool writes them again on its next run)
 

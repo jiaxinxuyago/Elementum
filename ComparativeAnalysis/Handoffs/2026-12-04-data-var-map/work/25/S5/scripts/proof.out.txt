@@ -1,7 +1,7 @@
-base origin/main = 3937b929. App source files that differ from it (but the content file and the dev map): 0
+base origin/main = bf5bb2ff. App source files that differ from it (but the content file and the dev map): 0
 ok  code.journeyData.words_sheet · one · core · - = "The energy you were cast with — your day master, the fixed center every other energy is read against. It doesn’t change; it’s the you the whole chart orbits." · components/journey/journeyData.js:260 · 3 of 3 renders equal
 ok  code.journeyData.words_sheet · one · cond · - = "{defline} So {remedy} it: {tail}" · components/journey/journeyData.js:270 · 2 of 2 renders equal
-ok  code.journeyData.words_sheet · one · cond_balanced · - = "{defline} Nothing to force; {verdict}" · components/journey/journeyData.js:273 · 1 of 1 renders equal
+ok  code.journeyData.words_sheet · one · cond_balanced · - = "{defline} Nothing to force; {balanced_line}" · components/journey/journeyData.js:273 · 1 of 1 renders equal
 ok  code.journeyData.words_sheet · one · cat · - = "The energy your chart runs short on. Feed it and the whole system moves easier — these are the energies to grow." · components/journey/journeyData.js:263 · 3 of 3 renders equal
 ok  code.journeyData.words_sheet · one · fric · - = "The energy already carrying weight. Add more and it jams the works — these are the energies to release." · components/journey/journeyData.js:264 · 3 of 3 renders equal
 ok  code.journeyData.words_sheet · one · seat · - = "Your chart has seven seats, a stem and a branch at each of four gates (the day stem is you). One of ten characters sits in each seat, and the seat says where in your life that character works." · components/journey/JourneyStage.jsx:149 · 1 of 1 renders equal

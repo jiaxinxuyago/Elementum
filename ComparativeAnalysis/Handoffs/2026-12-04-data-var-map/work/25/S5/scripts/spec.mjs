@@ -31,7 +31,7 @@ export function unitsOf(root) {
   add({ ...ws, form: 'core', file: JD, pick: `const W_CORE = ${LIT};`, subs: [] });
   add({ ...ws, form: 'cond', file: JD, src: '`So ${APPR_LINE.Channel.verb.toLowerCase()} it: ${APPR_LINE.Channel.tail}`', subs: [['${APPR_LINE.Channel.verb.toLowerCase()}', '{remedy}'], ['${APPR_LINE.Channel.tail}', '{tail}']], wrap: condWrap,
     twin: { src: '`So ${APPR_LINE.Refill.verb.toLowerCase()} it: ${APPR_LINE.Refill.tail}`', subs: [['${APPR_LINE.Refill.verb.toLowerCase()}', '{remedy}'], ['${APPR_LINE.Refill.tail}', '{tail}']] } });
-  add({ ...ws, form: 'cond_balanced', file: JD, src: '`Nothing to force; ${FOLD_VERDICT.Balanced}`', subs: [['${FOLD_VERDICT.Balanced}', '{verdict}']], wrap: condWrap });
+  add({ ...ws, form: 'cond_balanced', file: JD, src: '`Nothing to force; ${FOLD_VERDICT.Balanced}`', subs: [['${FOLD_VERDICT.Balanced}', '{balanced_line}']], wrap: condWrap });
   add({ ...ws, form: 'cat', file: JD, pick: `const W_CAT = ${LIT};`, subs: [] });
   add({ ...ws, form: 'fric', file: JD, pick: `const W_FRIC = ${LIT};`, subs: [] });
   for (const [k, label] of [['seat', 'Seat'], ['gate', 'Gate'], ['decade', 'Decade'], ['star', 'Star']]) {
@@ -92,7 +92,7 @@ export function unitsOf(root) {
 
 // what each fill-in stands for, by station key (written into the station's $provenance)
 export const FILLS = {
-  words_sheet: { defline: 'the definition line of the condition (CONDITION.defline, journeyData.js DEFLINE)', remedy: 'the remedy verb in small letters (REMEDY.term: channel or refill, APPR_LINE[].verb)', tail: 'the tail of the remedy (CONDITION.appr_tail, APPR_LINE[].tail)', verdict: 'the Balanced verdict (CONDITION.fold_verdict, FOLD_VERDICT.Balanced)' },
+  words_sheet: { defline: 'the definition line of the condition (CONDITION.defline, journeyData.js DEFLINE)', remedy: 'the remedy verb in small letters (REMEDY.term: channel or refill, APPR_LINE[].verb)', tail: 'the tail of the remedy (CONDITION.appr_tail, APPR_LINE[].tail)', balanced_line: 'the closing line of Balanced (CONDITION.fold_verdict, FOLD_VERDICT.Balanced)' },
   body_mind_line: { body: 'the name of the core element (the Body)', mind: 'the name of the element that feeds the core (the Mind)' },
   mech_title: { element: 'the element name of the energy', function: 'the function name of the energy (K2_FUNCTIONS[].label)' },
   across_chart: { age: 'the start age of the one decade that carries the energy', ages: 'the start ages of the decades that carry it, joined by ", " and the last by " and "', element: 'the element name', periods: 'the names of the periods of today that carry it (period_day, period_month, period_year), joined by ", " and the last by " and "' },

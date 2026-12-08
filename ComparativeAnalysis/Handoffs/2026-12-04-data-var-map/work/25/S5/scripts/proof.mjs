@@ -66,7 +66,7 @@ for (const c of ['Overfueled', 'Balanced', 'Underfueled']) {
   add('words_sheet.core', g.core.body, U('words_sheet', 'core'));
   add('words_sheet.cat', g.cat.body, U('words_sheet', 'cat'));
   add('words_sheet.fric', g.fric.body, U('words_sheet', 'fric'));
-  if (c === 'Balanced') add('words_sheet.cond_balanced', g.cond.body, fill(U('words_sheet', 'cond_balanced'), { defline: jd.DEFLINE[c], verdict: jd.FOLD_VERDICT.Balanced }));
+  if (c === 'Balanced') add('words_sheet.cond_balanced', g.cond.body, fill(U('words_sheet', 'cond_balanced'), { defline: jd.DEFLINE[c], balanced_line: jd.FOLD_VERDICT.Balanced }));
   else { const r = c === 'Overfueled' ? jd.APPR_LINE.Channel : jd.APPR_LINE.Refill; add('words_sheet.cond', g.cond.body, fill(U('words_sheet', 'cond'), { defline: jd.DEFLINE[c], remedy: r.verb.toLowerCase(), tail: r.tail })); }
 }
 for (const k of ['seat', 'gate', 'decade', 'star']) add(`words_sheet.${k}`, DEPTH_WORDS[k].body, U('words_sheet', k));

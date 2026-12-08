@@ -1,0 +1,105 @@
+== A. Modes that must not change a station word
+$ node tools/build-template-twins.mjs
+  exit 0
+  the 9 station files: byte for byte the same
+$ node tools/build-template-twins.mjs --restore
+  exit 0
+  the 9 station files: byte for byte the same
+$ node tools/build-data-var-map.mjs
+  exit 0
+  the 9 station files: byte for byte the same
+$ node tools/build-data-var-map.mjs --check
+  exit 0
+  the 9 station files: byte for byte the same
+$ node tools/build-reading-content.mjs
+  exit 0
+$ node tools/build-reading-content.mjs --check
+  exit 0
+  the 9 station files: byte for byte the same
+$ node tools/sync-md-to-station.mjs --dry
+  exit 0
+  the 9 station files: byte for byte the same
+$ node tools/sync-md-to-station.mjs --check
+  exit 0
+  the 9 station files: byte for byte the same
+$ node tools/sync-md-to-station.mjs
+  exit 0
+  the 9 station files: byte for byte the same
+$ node tools/datamap/lockBase.mjs --check
+  exit 0
+  git status of the worktree after A: 0 files changed
+== B. A locked word edited in the md: refused, the station keeps the word
+  edits in the md: /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/wtS6tools/Reading/Database/templates/by_axis/md/00_NAMED/LIFT/lifts.md:1
+  edits in the md: /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/wtS6tools/Reading/Database/templates/by_axis/md/00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.md:1
+$ node tools/sync-md-to-station.mjs
+  exit 1
+  | ✗ 2 md twins have a read-only part changed by hand. Only the Words column of "Reading words (editable)" is synced, so nothing of these twins was written:
+  |     by_axis/md/00_NAMED/LIFT/lifts.md
+  |       line 23: | `word["Lifts you"]` · read-only: still shown from Elementum_App/src/components/dashboard/almanac/almanacResolve.js, Elementum_App/src/comp…
+  |       missing: | `word["Lifts you"]` · read-only: still shown from Elementum_App/src/components/dashboard/almanac/almanacResolve.js, Elementum_App…
+  |     by_axis/md/00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.md
+  |       line 30: | `facts.mood.noble` · read-only: still shown from Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file |…
+  |       missing: | `facts.mood.noble` · read-only: still shown from Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the conte…
+  | ✗ 2 md twins hold a change made by hand that is not in the JSON:
+  the 9 station files: byte for byte the same
+$ node tools/sync-md-to-station.mjs --check
+  exit 1
+  | ✗ 4 md twins are not what the twin tool writes from the JSON (a read-only part, or a twin missing). Run node tools/sync-md-to-station.mjs: it names a read-only part changed by hand, else it writes the twins again.
+  |   by_axis/md/00_NAMED/LIFT/lifts.md: line 23, "| `word["Lifts you"]` · read-only: still shown from Elementum_App/src/…"
+  |   by_axis/md/00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.md: line 30, "| `facts.mood.noble` · read-only: still shown from Elementum_App/src/e…"
+  content file: unchanged
+$ node tools/sync-md-to-station.mjs --check
+  exit 0
+== C. A locked word edited in the JSON by hand: the content tool refuses, the checks fail
+$ node tools/build-reading-content.mjs
+  exit 1
+  | ✗ 1 locked word in the station is not as moved from code (B26 lock). The app still shows the code's words, so the content file keeps them as they were:
+  |   00_NAMED/CODEX_ENTRY/codex.json · entries["Day Master"].title (code.CodexScreen.ENTRIES): the station word "Day Master, checker" is not the word that was moved from code. The app still shows this word from Elementum_App/src/components/dashboard/CodexScreen.
+$ node tools/build-reading-content.mjs --check
+  exit 1
+  | ✗ 1 locked word in the station is not as moved from code (B26 lock). The app still shows the code's words, so the content file keeps them as they were:
+  |   00_NAMED/CODEX_ENTRY/codex.json · entries["Day Master"].title (code.CodexScreen.ENTRIES): the station word "Day Master, checker" is not the word that was moved from code. The app still shows this word from Elementum_App/src/components/dashboard/CodexScreen.
+$ node tools/sync-md-to-station.mjs --check
+  exit 1
+  | ✗ 1 md twin is not what the twin tool writes from the JSON (a read-only part, or a twin missing). Run node tools/sync-md-to-station.mjs: it names a read-only part changed by hand, else it writes the twins again.
+  |   by_axis/md/00_NAMED/CODEX_ENTRY/codex.md
+  | ✗ Reading/Database/templates/by_axis/md/_sync_base.json is not the sync base of the station of today. Run node tools/sync-md-to-station.mjs (or node tools/build-template-twins.mjs).
+  content file: unchanged
+$ node tools/build-reading-content.mjs --check
+  exit 0
+== D. The lock taken off two variables (as their screen batch will), then md edits synced: only the edited words change
+$ node tools/build-data-var-map.mjs
+  exit 0
+$ node tools/build-template-twins.mjs
+  exit 0
+$ node tools/build-data-var-map.mjs
+  exit 0
+$ node tools/build-reading-content.mjs
+  exit 0
+  locked rows now: /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/wtS6tools/Reading/Database/templates/by_axis/md/00_NAMED/LIFT/lifts.md:0
+  locked rows now: /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/wtS6tools/Reading/Database/templates/by_axis/md/00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.md:7
+  the 9 station files: byte for byte the same
+$ node tools/sync-md-to-station.mjs
+  exit 0
+  | wrote by_axis/json/00_NAMED/LIFT/lifts.json word["Lifts you"] (code.almanacResolve.LIFT_WORD): "Lifts you" -> "Lifts you up". The old word is kept at __ore.retired_2026-12-08_md_edit["word[\"Lifts you\"]"].
+  | wrote by_axis/json/00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json facts.mood.noble (code.dayMetrics.facts): "A Noble star arrives" -> "A Noble star arrives today". The old word is kept at __ore.retired_2026-12-08_md_edit["facts.mood.noble"].
+  the 9 station files: DIFFER
+  changed 00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json /candidates/facts/mood/noble: "A Noble star arrives" -> "A Noble star arrives today"
+  added 00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json /candidates/__ore/retired_2026-12-08_md_edit/facts.mood.noble "A Noble star arrives"
+  added 00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json /$provenance/2/date "2026-12-08"
+  added 00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json /$provenance/2/field "candidates.facts.mood.noble"
+  added 00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json /$provenance/2/ruling "Owner Q37 (7 December 2026, \"Edit md, sync to JSON\"): the owner replaced the 
+  added 00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json /$provenance/2/md "Reading/Database/templates/by_axis/md/00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_me
+  added 00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json /$provenance/2/older_words_to "candidates.__ore.retired_2026-12-08_md_edit[\"facts.mood.noble\"]"
+  changed 00_NAMED/LIFT/lifts.json /candidates/word/Lifts you: "Lifts you" -> "Lifts you up"
+  added 00_NAMED/LIFT/lifts.json /candidates/__ore/retired_2026-12-08_md_edit/word["Lifts you"] "Lifts you"
+  added 00_NAMED/LIFT/lifts.json /$provenance/1/date "2026-12-08"
+  added 00_NAMED/LIFT/lifts.json /$provenance/1/field "candidates.word[\"Lifts you\"]"
+  added 00_NAMED/LIFT/lifts.json /$provenance/1/ruling "Owner Q37 (7 December 2026, \"Edit md, sync to JSON\"): the owner replaced the 
+  added 00_NAMED/LIFT/lifts.json /$provenance/1/md "Reading/Database/templates/by_axis/md/00_NAMED/LIFT/lifts.md"
+  added 00_NAMED/LIFT/lifts.json /$provenance/1/older_words_to "candidates.__ore.retired_2026-12-08_md_edit[\"word[\\\"Lifts you\\\"]\"]"
+  leaves compared: 530, differences: 14
+  station: day noble = "A Noble star arrives today" | lifts Lifts you = "Lifts you up"
+  content: day noble = "A Noble star arrives today" | lift = "Lifts you up"
+  __to_write rows of day_measures: 5 | keys of candidates: facts, labels, __ore | $provenance rows: 3
+$ node tools/sync-md-to-station.mjs --check

@@ -1,0 +1,167 @@
+⚠ B was walked with another scope than A (cases, tiers, routes, depth, deep or the cap)
+  held against each other: the 4 cases both runs walked (c08, c13, nohour, y丁未)
+A /home/user/elementum/ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/work/23/baseline/live (5465 screens)
+B /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/L0/l0_live (5610 screens)
+text: 5343 screens in both, 5285 the same byte for byte, 58 differ; 122 only in A, 267 only in B
+pixels: 5343 screenshots compared, 4191 identical, 524 within the control's noise, 628 over it
+  text differs:
+    c08|advisor|app-consultant|: A "COUNSEL\nThe Consultant\n\nAnswers grounded" B "A MOMENT…\u0000aria-label=Primary navigation\n"
+    c08|advisor|app-pillars|button:Read your four pillars as your Life Chapters ›#0: A "YOUR READING · LIFE CHAPTERS\n1 of 7 · 4 min\nR" B "YOUR ENERGIES · PILLAR CHART\nFOUR PILLARS · E"
+    c08|advisor|app-pillars|div:Back#0: A "YOUR READING\nYOU ARE\nThe Oak\nBirth chart ›\n\nO" B "YOUR ENERGIES · PILLAR CHART\nFOUR PILLARS · E"
+    c08|advisor|app-reading|button:ModeOrderMetal 64%#0 > button:Seat#0: A " the seal for how you run.\n\n0 of 6 read\nWHAT DOES MY CHART ASK FOR?\nRELEASE\nGROW" B " the seal for how you run.\n\n0 of 6 read\n11 min left\nWHAT DOES MY CHART ASK FOR?\n"
+    c08|advisor|app-selfreport|: A "A MOMENT…\u0000aria-label=Primary navigation\nar" B "A QUIET RECKONING\nSelf-Report\n\nTell your r"
+    c08|advisor|reveal|button:Core#0: A " the seal for how you run.\n\n0 of 6 read\n11 min left\nWHAT DOES MY CHART ASK FOR?\n" B " the seal for how you run.\n\n0 of 6 read\nWHAT DOES MY CHART ASK FOR?\nRELEASE\nGROW"
+    c08|free|app-consultant|: A "A MOMENT…\u0000aria-label=Primary navigation\n" B "COUNSEL\nThe Consultant\n\nAnswers grounded"
+    c08|free|app-daymaster|button:ModeOrderMetal 64%#0 > button:Fire: open its sheet#0: A " the seal for how you run.\n\n0 of 6 read\n5 min left\nWHAT DOES MY CHART ASK FOR?\nR" B " the seal for how you run.\n\n0 of 6 read\nWHAT DOES MY CHART ASK FOR?\nRELEASE\nGROW"
+    c08|free|app-pillars|button:Read your four pillars as your Life Chapters ›#0: A "YOUR ENERGIES · PILLAR CHART\nFOUR PILLARS · E" B "YOUR READING · LIFE CHAPTERS\n1 of 6 · 1 min\nR"
+    c08|free|app-profile|button:Daily reading#0: A "View birth chart\nEdit\nDaily reading\nOFF\nCurrent plan\n◦\nFREE · $0\nSIGN IN / CREAT" B "View birth chart\nEdit\nDaily reading\nOFF\nNotifications are blocked for this site."
+    c08|free|reveal|button:ModeOrderMetal 64%#0: A " the seal for how you run.\n\n0 of 6 read\n5 min left\nWHAT DOES MY CHART ASK FOR?\nR" B " the seal for how you run.\n\n0 of 6 read\nWHAT DOES MY CHART ASK FOR?\nRELEASE\nGROW"
+    c08|free|reveal|button:ModeOrderMetal 64%#0 > button:Continue to your energies: swipe up or tap#0: A " the seal for how you run.\n\n0 of 6 read\n5 min left\nWHAT DOES MY CHART ASK FOR?\nR" B " the seal for how you run.\n\n0 of 6 read\nWHAT DOES MY CHART ASK FOR?\nRELEASE\nGROW"
+    c08|free|reveal|button:ModeOrderMetal 64%#0 > button:Water, 22 percent, catalyst, and its relation with your core#0: A " the seal for how you run.\n\n0 of 6 read\nWHAT DOES MY CHART ASK FOR?\nRELEASE\nGROW" B " the seal for how you run.\n\n0 of 6 read\n5 min left\nWHAT DOES MY CHART ASK FOR?\nR"
+    c08|seeker|app-pillars|: A "YOUR ENERGIES · PILLAR CHART\nFOUR PILLAR" B "A MOMENT…\u0000aria-label=Primary navigation\n"
+    c08|seeker|app-reading|button:NeedsWaterMind 22%#0 > button:ModeOrderMetal 64%#0: A " the seal for how you run.\n\n0 of 6 read\nWHAT DOES MY CHART ASK FOR?\nRELEASE\nGROW" B " the seal for how you run.\n\n0 of 6 read\n8 min left\nWHAT DOES MY CHART ASK FOR?\nR"
+    c13|advisor|app-month|: A "ou dig in, and a family quarrel returns\n1 of 6 · 1 min\nRead it all as one page\nW" B "ou dig in, and a family quarrel returns\nWHAT THE MONTH CARRIES\nMetal\nBODY · YOU "
+    c13|advisor|app-pillars|div:Back#0: A "YOUR READING\nYOU ARE\nThe Jewel\nBirth chart ›\n" B "YOUR ENERGIES · PILLAR CHART\nFOUR PILLARS · E"
+    c13|advisor|app-reading|button:Earth, 50 percent, friction, and its relation with your core#0: A " the seal for how you run.\n\n0 of 6 read\nWHAT DOES MY CHART ASK FOR?\nRELEASE\nGROW" B " the seal for how you run.\n\n0 of 6 read\n11 min left\nWHAT DOES MY CHART ASK FOR?\n"
+    c13|advisor|app-reading|button:ModeMindEarth 50%#0 > button:Metal, 2 percent, your core, and its relation with your core#0: A " the seal for how you run.\n\n0 of 6 read\nWHAT DOES MY CHART ASK FOR?\nRELEASE\nGROW" B " the seal for how you run.\n\n0 of 6 read\n11 min left\nWHAT DOES MY CHART ASK FOR?\n"
+    c13|advisor|reveal|button:Share your identity card#0: A " the seal for how you run.\n\n0 of 6 read\nWHAT DOES MY CHART ASK FOR?\nRELEASE\nGROW" B " the seal for how you run.\n\n0 of 6 read\n11 min left\nWHAT DOES MY CHART ASK FOR?\n"
+    c13|free|app-draw|button:Back#0: A "YOUR GUIDANCE\nPaths Forward\n\nThree ways " B "TODAY'S RITE\nThe Daily Draw\n\nWood Day · "
+    c13|free|app-reading|: A "YOUR READING\nYOU ARE\nThe Jewel\nBirth cha" B "A MOMENT…\u0000aria-label=Primary navigation\n"
+    c13|free|app-reading|button:NeedsFireOrder 11%#0 > button:Water: open its sheet#0: A " the seal for how you run.\n\n0 of 6 read\nWHAT DOES MY CHART ASK FOR?\nRELEASE\nGROW" B " the seal for how you run.\n\n0 of 6 read\n5 min left\nWHAT DOES MY CHART ASK FOR?\nR"
+    c13|free|reveal|: A "YOUR DAY MASTER\nThe Jewel\n\nYin Metal, th" B "A MOMENT…\u0000"
+    c13|seeker|app-month|: A "ALMANAC · MONTH\n7 DEC TO 4 JA · AN METAL " B "A MOMENT…\u0000aria-label=Primary navigation\na"
+    c13|seeker|app-pillars|button:Read your four pillars as your Life Chapters ›#0: A "YOUR READING · LIFE CHAPTERS\n1 of 6 · 3 min\nRead it all as one page\nY" B "YOUR READING · LIFE CHAPTERS\nYOUR LIFE CHAPTERS\nYou are in your Late "
+    nohour|advisor|app-pillars|button:Read your four pillars as your Life Chapters ›#0: A "YOUR ENERGIES · PILLAR CHART\nFOUR PILLARS · E" B "YOUR READING · LIFE CHAPTERS\n1 of 7 · 3 min\nR"
+    nohour|advisor|app-pillars|div:Back#0: A "YOUR ENERGIES · PILLAR CHART\nFOUR PILLARS · E" B "YOUR READING\nYOU ARE\nThe Field\nBirth chart ›\n"
+    nohour|advisor|app-reading|button:Earth, 7 percent, your core, and its relation with your core#0: A " the seal for how you run.\n\n0 of 6 read\nWHAT DOES MY CHART ASK FOR?\nRELEASE\nGROW" B " the seal for how you run.\n\n0 of 6 read\n11 min left\nWHAT DOES MY CHART ASK FOR?\n"
+    nohour|advisor|app-reading|button:ModeActionWater 62%#0 > button:Gate#0: A " the seal for how you run.\n\n0 of 6 read\n11 min left\nWHAT DOES MY CHART ASK FOR?\n" B " the seal for how you run.\n\n0 of 6 read\nWHAT DOES MY CHART ASK FOR?\nRELEASE\nGROW"
+    and 28 more
+  only in A:
+    c08|seeker|app-pillars|button:Read your four pillars as your Life Chapters ›#0
+    c08|seeker|app-pillars|div:Back#0
+    c13|free|reveal|button:ArchetypeThe Jewel#0
+    c13|free|reveal|button:ArchetypeThe Jewel#0 > button:Back to Your reading#0
+    c13|free|reveal|button:ArchetypeThe Jewel#0 > button:Continue to your energies: swipe up or tap#0
+    c13|free|reveal|button:ArchetypeThe Jewel#0 > button:Continue to your energies: swipe up or tap#0 > next
+    c13|free|reveal|button:ArchetypeThe Jewel#0 > button:Continue to your energies: swipe up or tap#0 > next > next
+    c13|free|reveal|button:ArchetypeThe Jewel#0 > button:Continue to your energies: swipe up or tap#0 > next > next > next
+    c13|free|reveal|button:ArchetypeThe Jewel#0 > button:Continue to your energies: swipe up or tap#0 > next > next > next > next
+    c13|free|reveal|button:ArchetypeThe Jewel#0 > button:Continue to your energies: swipe up or tap#0 > next > next > next > next > next
+    c13|free|reveal|button:ArchetypeThe Jewel#0 > button:Continue to your energies: swipe up or tap#0 > next > next > next > next > next > next
+    c13|free|reveal|button:ArchetypeThe Jewel#0 > button:Read it all as one page#0
+    c13|free|reveal|button:ArchetypeThe Jewel#0 > div:Your Day MasterThe JewelYin Metal, the cut stone that holds #0
+    c13|free|reveal|button:ArchetypeThe Jewel#0 > next
+    c13|free|reveal|button:ArchetypeThe Jewel#0 > next > next
+    c13|free|reveal|button:ArchetypeThe Jewel#0 > next > next > next
+    c13|free|reveal|button:ArchetypeThe Jewel#0 > next > next > next > next
+    c13|free|reveal|button:ArchetypeThe Jewel#0 > next > next > next > next > next
+    c13|free|reveal|button:ArchetypeThe Jewel#0 > next > next > next > next > next > next
+    c13|free|reveal|button:ArchetypeThe Jewel#0 > next > next > next > next > next > next > button:Back to Your reading#0
+    c13|free|reveal|button:ArchetypeThe Jewel#0 > next > next > next > next > next > next > button:Continue to your energies: swipe up or tap#0
+    c13|free|reveal|button:ArchetypeThe Jewel#0 > next > next > next > next > next > next > button:Read it all as one page#0
+    c13|free|reveal|button:ArchetypeThe Jewel#0 > next > next > next > next > next > next > button:Replay your first reading#0
+    c13|free|reveal|button:ArchetypeThe Jewel#0 > next > next > next > next > next > next > div:Your Day MasterThe JewelYin Metal, the cut stone that holds #0
+    c13|free|reveal|button:Birth chart ›#0
+    c13|free|reveal|button:By amount#0
+    c13|free|reveal|button:Continue to your energies: swipe up or tap#0
+    c13|free|reveal|button:Core#0
+    c13|free|reveal|button:Decade#0
+    c13|free|reveal|button:Earth, 50 percent, friction, and its relation with your core#0
+    and 92 more
+  only in B:
+    c08|advisor|app-codex|
+    c08|advisor|app-codex|button:Back#0
+    c08|advisor|app-codex|button:五行The Five Elements#0
+    c08|advisor|app-codex|button:冲合Clashes & Combinations◆ Seeker#0
+    c08|advisor|app-codex|button:十神The Council◆ Seeker#0
+    c08|advisor|app-codex|button:四柱What is BaZi?#0
+    c08|advisor|app-codex|button:大运Life Chapters◆ Seeker#0
+    c08|advisor|app-codex|button:日主Day Master#0
+    c08|advisor|app-codex|button:空亡Void & Empty Branch◆ Seeker#0
+    c08|advisor|app-codex|button:阴阳Yin / Yang Polarity◆ Seeker#0
+    c08|advisor|compat-friends|
+    c08|advisor|compat-friends|button:Cancel#0
+    c08|advisor|compat-friends|button:Continue→#0
+    c08|advisor|compat-friends|button:next#0
+    c08|advisor|compat-friends|button:previous#0
+    c08|advisor|compat-friends|button:← Back#0
+    c08|advisor|compat-friends|div:1982#0
+    c08|advisor|compat-friends|div:1983#0
+    c08|advisor|compat-friends|div:1984#0
+    c08|advisor|compat-friends|div:1985#0
+    c08|advisor|compat-friends|div:1986#0
+    c08|advisor|compat-friends|div:1987#0
+    c08|advisor|compat-friends|div:1988#0
+    c08|advisor|compat-friends|div:1989#0
+    c08|advisor|compat-friends|div:1990#0
+    c08|advisor|compat-friends|div:1991#0
+    c08|advisor|compat-friends|div:1992#0
+    c08|advisor|compat-friends|div:1993#0
+    c08|advisor|compat-friends|div:1994#0
+    c08|advisor|compat-friends|div:1995#0
+    and 237 more
+  pixels over the control:
+    c08|advisor|app-consultant|: 2249 pixels differ, control 0
+    c08|advisor|app-consultant|button:Back#0: 246 pixels differ, control 0
+    c08|advisor|app-daymaster|button:ArchetypeThe Oak#0 > next > next > next > next > next > next > div:Your Day MasterThe OakYang Wood, the tall tree that grows to#0: 14 pixels differ, control 0
+    c08|advisor|app-daymaster|button:Earth: open its sheet#0: 387 pixels differ, control 0
+    c08|advisor|app-daymaster|button:Grow#0: 296 pixels differ, control 0
+    c08|advisor|app-daymaster|button:ModeOrderMetal 64%#0 > button:Core#0: 40 pixels differ, control 0
+    c08|advisor|app-daymaster|button:ModeOrderMetal 64%#0 > button:Earth, 2 percent, friction, and its relation with your core#0: 387 pixels differ, control 0
+    c08|advisor|app-daymaster|button:ModeOrderMetal 64%#0 > button:Metal, 64 percent, friction, and its relation with your core#0: 374 pixels differ, control 0
+    c08|advisor|app-daymaster|button:ModeOrderMetal 64%#0 > button:Your circleOceans and Rains carry the Water you needFuelOcea#0: 278 pixels differ, control 0
+    c08|advisor|app-daymaster|button:Your blueprintA Magistrate structure · 正官格Advisor#0: 119 pixels differ, control 0
+    c08|advisor|app-daymaster|button:Your blueprintA Magistrate structure · 正官格Advisor#0 > next: 16 pixels differ, control 0
+    c08|advisor|app-daymaster|button:Your blueprintA Magistrate structure · 正官格Advisor#0 > next > next: 35 pixels differ, control 0
+    c08|advisor|app-daymaster|button:Your blueprintA Magistrate structure · 正官格Advisor#0 > next > next > next: 16 pixels differ, control 0
+    c08|advisor|app-daymaster|button:Your blueprintA Magistrate structure · 正官格Advisor#0 > next > next > next > next: 32 pixels differ, control 0
+    c08|advisor|app-daymaster|button:Your life chaptersYou are in your Late Chapter · a Water dec#0: 102 pixels differ, control 0
+    c08|advisor|app-daymaster|button:Your life chaptersYou are in your Late Chapter · a Water dec#0 > next: 5 pixels differ, control 0
+    c08|advisor|app-daymaster|button:Your life chaptersYou are in your Late Chapter · a Water dec#0 > next > next: 138 pixels differ, control 0
+    c08|advisor|app-daymaster|button:Your life chaptersYou are in your Late Chapter · a Water dec#0 > next > next > next: 110 pixels differ, control 0
+    c08|advisor|app-daymaster|button:Your life chaptersYou are in your Late Chapter · a Water dec#0 > next > next > next > next: 83 pixels differ, control 0
+    c08|advisor|app-daymaster|button:Your life chaptersYou are in your Late Chapter · a Water dec#0 > next > next > next > next > next: 30 pixels differ, control 0
+    c08|advisor|app-daymaster|button:Your life chaptersYou are in your Late Chapter · a Water dec#0 > next > next > next > next > next > next: 15 pixels differ, control 0
+    c08|advisor|app-day|button:Read it all as one page#0: 517 pixels differ, control 0
+    c08|advisor|app-guidance|button:AI Consultant#0: 202 pixels differ, control 0
+    c08|advisor|app-manual|button:Generate my Manual →#0: 78 pixels differ, control 0
+    c08|advisor|app-reading|button:ArchetypeThe Oak#0: 706 pixels differ, control 0
+    c08|advisor|app-reading|button:ArchetypeThe Oak#0 > button:Back to Your reading#0: 489 pixels differ, control 0
+    c08|advisor|app-reading|button:ArchetypeThe Oak#0 > next: 319 pixels differ, control 0
+    c08|advisor|app-reading|button:ArchetypeThe Oak#0 > next > next: 263 pixels differ, control 0
+    c08|advisor|app-reading|button:ArchetypeThe Oak#0 > next > next > next: 346 pixels differ, control 0
+    c08|advisor|app-reading|button:ArchetypeThe Oak#0 > next > next > next > next: 255 pixels differ, control 0
+    and 598 more
+coverage: 31 pages draw the variables asked; A met 7, B met 8
+    compat.add.current: A 0 screens, B 0
+    compat.add.date: A 0 screens, B 0
+    compat.add.gender: A 0 screens, B 0
+    compat.add.hour: A 0 screens, B 0
+    compat.add.hourwindow: A 0 screens, B 0
+    compat.add.name: A 0 screens, B 0
+    compat.door: A 0 screens, B 0
+    compat.reveal: A 0 screens, B 0
+    firstrun.welcome: A 0 screens, B 8
+    guidance.hub: A 0 screens, B 0
+    guidance.mentor: A 40 screens, B 40
+    reading.catalogue: A 943 screens, B 937
+    reading.daymaster.head: A 144 screens, B 144
+    reading.daymaster.type: A 72 screens, B 72
+    reading.dm.condition: A 0 screens, B 0
+    reading.dm.core: A 0 screens, B 0
+    reading.dm.energies: A 0 screens, B 0
+    reading.dm.line: A 0 screens, B 0
+    reading.dm.nature: A 0 screens, B 0
+    reading.dm.run: A 0 screens, B 0
+    reading.dm.type: A 0 screens, B 0
+    reading.dm.who: A 0 screens, B 0
+    reading.energy: A 0 screens, B 0
+    reading.energy.own.nature: A 0 screens, B 0
+    reading.share: A 88 screens, B 86
+    reading.sheet: A 0 screens, B 0
+    revelation.naming: A 1186 screens, B 1089
+    revelation.story.model: A 0 screens, B 0
+    revelation.story.rx: A 0 screens, B 0
+    revelation.story.who: A 253 screens, B 233
+    upgrade.welcome: A 0 screens, B 0
+✗ 1075 differences

@@ -1,4 +1,4 @@
-reference: tpl_journey.json sha256 7ecc13246e5bf84a keys words_sheet,body_mind_line,mech_title,across_chart,next_chapters tpl_hour_finder.json sha256 6c296987f9dfee40 keys rounds,conf_note,result 
+reference: tpl_journey.json sha256 6e010e5850480fd3 keys words_sheet,body_mind_line,mech_title,across_chart,next_chapters tpl_hour_finder.json sha256 6c296987f9dfee40 keys rounds,conf_note,result 
 == the twin tool
 PASS twins default: exit 0 as it should
 PASS twins default: both station files byte for byte the same, every key and word
@@ -47,7 +47,7 @@ PASS twins, unsynced md edit: both station files byte for byte the same, every k
 == the JSON side of the lock: a hand edit of a locked word in the station JSON
 PASS content refuses to build (exit 1)
   TEMPLATED/tpl_hour_finder.json · rounds[2].answers[1] (code.ChartResonanceScreen.ROUNDS): the station word "Vision, checker" is not the word that was moved from code. The app still shows this word from Elementum_App/src/components/dashboard/ChartResonanceSc
-PASS content file unchanged (344adb5aad54643a)
+PASS content file unchanged (69e874e2005fed2e)
 PASS content --check fails (exit 1)
 PASS lockBase --check fails (exit 1)
 PASS sync --check fails (exit 1)
@@ -59,9 +59,9 @@ PASS unlocking rewrites no station word
 PASS sync of three unlocked edits: exit 0 as it should
   the station leaves that differ from before (< before, > after):
     1c1
-    < tpl_journey.json sha256 7ecc13246e5bf84a keys words_sheet,body_mind_line,mech_title,across_chart,next_chapters
+    < tpl_journey.json sha256 6e010e5850480fd3 keys words_sheet,body_mind_line,mech_title,across_chart,next_chapters
     ---
-    > tpl_journey.json sha256 eeae688794244345 keys words_sheet,body_mind_line,mech_title,across_chart,next_chapters,__ore
+    > tpl_journey.json sha256 4e5d64932b27dd0d keys words_sheet,body_mind_line,mech_title,across_chart,next_chapters,__ore
     21c21
     <   across_chart.period_month = This month
     ---

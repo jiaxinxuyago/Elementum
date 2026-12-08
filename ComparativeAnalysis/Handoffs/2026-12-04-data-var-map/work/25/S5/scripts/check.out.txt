@@ -240,7 +240,7 @@ ALL CHECKS PASSED
 PASS  Chrome accepted (188 chars, fcm.googleapis.com)  [status 200]
 PASS  Firefox accepted (232 chars, updates.push.services.mozilla.com)  [status 200]
 PASS  Safari accepted (108 chars, web.push.apple.com)  [status 200]
-PASS  Edge accepted (397 chars, wns2-by3p.notify.windows.com)  [status 200]
+PASS  Edge accepted (383 chars, wns2-by3p.notify.windows.com)  [status 200]
 PASS  signed-in subscribe with a UUID userId accepted
 PASS  four rows stored
 ── 2. refused with 400, nothing written
@@ -300,8 +300,8 @@ PASS  planted off-list row never fetched (and kept, logged)
 PASS  /send-now on a junk-key row deletes it (410)  [status 410]
 ── 5. cron: network failure, 503, 500 keep the row. 404 and 410 prune
 push failed TypeError: fetch failed (simulated network error)
-push non-2xx 503 https://updates.push.services.mozilla.com/wpush/v2/gAAAAAB0R
-push non-2xx 500 https://wns2-by3p.notify.windows.com/w/?token=BQYAAADI2kk0r4
+push non-2xx 503 https://updates.push.services.mozilla.com/wpush/v2/gAAAAABJh
+push non-2xx 500 https://wns2-by3p.notify.windows.com/w/?token=BQYAAADjFnfIF6
 push cron hour=6 subs=4 sent=1 quiet=0 pruned=0 skipped=0 pruneDeferred=0
 PASS  network failure does not delete the row
 PASS  503 does not delete the row
@@ -453,7 +453,7 @@ year.js is current (1225 units).
 reading-content.json is current (7922 units of 234 variables, 1.64 MB).
 ✓ year reading: 4860 charts, every unit found, 775 different paragraphs used
 ✓ station ↔ live code: every code-mapped field in sync across 248 files (station-only fields not compared — station-owned)
-✓ data variable map · 133 axes, 359 variables, 139 pages, 1077 fields, 273 obsolete rows · hash 393368f72df5
+✓ data variable map · 133 axes, 359 variables, 139 pages, 1077 fields, 273 obsolete rows · hash 8ba7b2ca98f3
   837 generated files agree with the source. Writers: docs 3, xlsx 1, dev 1, station 1412
   582 files that repeat station text were not compared (the twin tool writes them again on its next run)
 Not proven here (15), with the reason:
@@ -487,4 +487,4 @@ The recount: 237 of 237 station variables hold the lines the map counts. 0 diffe
   DOMAIN_MEASURE·BAND holds 1 station file beside its card (Reading/Database/templates/by_axis/json/00_NEW_AXES/1_TO_WRITE/DOMAIN_MEASURE_BAND), its home by ruling Q34. The twin tool mirrors it.
   Every placeholder template points at the keys the station holds today.
   No warning of the recount.
-SCHEMA STATIC PASS: 139 pages. Signals: 754 pieces read (386 classes, 79 tags with a class, 112 classes that must sit together, 28 attributes, 20 routes, 18 screens, 78 reader ids, 29 texts, 4 window names), 0 missing on 0 pages. 139 pages held against the code that draws them, 0 against the whole source. Fields: 1077 (5 with no path, 4 written by hand), 7867 pieces read, 0 fields with a missing piece on 0 pages (warnings). 10 later classes not set as written and 104 fields the page's own code does not cover, not warned about. Passed by a pattern: prefix 21 (4 in a signal), tag 4 (0 in a signal), slot 8 (1 in a signal), idslot 31 (31 in a signal), value 6 (6 in a signal), pieces 1 (1 in a signal). 2846 places that set a class in 176 files, 29 routes, 11 screens, 20 reader ids. 2.0s.
+SCHEMA STATIC PASS: 139 pages. Signals: 754 pieces read (386 classes, 79 tags with a class, 112 classes that must sit together, 28 attributes, 20 routes, 18 screens, 78 reader ids, 29 texts, 4 window names), 0 missing on 0 pages. 139 pages held against the code that draws them, 0 against the whole source. Fields: 1077 (5 with no path, 4 written by hand), 7867 pieces read, 0 fields with a missing piece on 0 pages (warnings). 10 later classes not set as written and 104 fields the page's own code does not cover, not warned about. Passed by a pattern: prefix 21 (4 in a signal), tag 4 (0 in a signal), slot 8 (1 in a signal), idslot 31 (31 in a signal), value 6 (6 in a signal), pieces 1 (1 in a signal). 2846 places that set a class in 176 files, 29 routes, 11 screens, 20 reader ids. 2.3s.
