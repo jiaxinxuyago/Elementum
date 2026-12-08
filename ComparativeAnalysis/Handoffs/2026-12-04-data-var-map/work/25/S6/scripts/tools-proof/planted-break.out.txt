@@ -1,0 +1,8 @@
+  ✗ code.dayMetrics.facts mood: no frame gives "A Noble star arrives"
+  ✗ code.dayMetrics.facts mood: no frame gives "A Noble star arrives"
+  ✗ code.dayMetrics.facts mood: no frame gives "A Noble star arrives"
+  ✗ code.dayMetrics.facts mood: no frame gives "A Noble star arrives"
+  ✗ code.dayMetrics.facts mood: no frame gives "A Noble star arrives"
+  ✗ code.dayMetrics.facts mood: no frame gives "A Noble star arrives"
+  ✗ code.dayMetrics.facts mood: no frame gives "A Noble star arrives"
+  ✗ code.dayMetrics.facts mood: no frame gives "A Noble star arrives"

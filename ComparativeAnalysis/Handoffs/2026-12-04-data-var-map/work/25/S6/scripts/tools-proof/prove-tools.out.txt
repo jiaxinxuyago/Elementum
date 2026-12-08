@@ -103,3 +103,59 @@ $ node tools/sync-md-to-station.mjs
   content: day noble = "A Noble star arrives today" | lift = "Lifts you up"
   __to_write rows of day_measures: 5 | keys of candidates: facts, labels, __ore | $provenance rows: 3
 $ node tools/sync-md-to-station.mjs --check
+  exit 0
+== E. A clash (the same word changed in the md and in the JSON), then --keep md and --keep json
+$ node tools/sync-md-to-station.mjs
+  exit 1
+  | ✗ 1 word was changed in the md and in the JSON since the twin was last written. Nothing was written for it:
+  |     by_axis/md/00_NAMED/LIFT/lifts.md line 21, word.Even
+  |   To settle one, choose the word to keep: node tools/sync-md-to-station.mjs --keep md <twin> <key> writes the md word into the JSON (the JSON word goes to __ore, or the key comes back if the JSON removed it). node tools/sync-md-to-station.mjs --keep json <twin
+  | ✗ 1 md twin holds a change made by hand that is not in the JSON:
+  |     by_axis/md/00_NAMED/LIFT/lifts.md
+  |   A word typed in a twin goes into the JSON through the sync: run node tools/sync-md-to-station.mjs (it runs this tool after). A read-only part changed by hand is never written over: put it back as it was, or run this tool with --restore.
+  the 9 station files: byte for byte the same
+$ node tools/sync-md-to-station.mjs --keep md 00_NAMED/LIFT/lifts.md word.Even
+  exit 0
+  | wrote by_axis/json/00_NAMED/LIFT/lifts.json word.Even (code.almanacResolve.LIFT_WORD): "Even, JSON side" -> "Even, md side". The old word is kept at __ore.retired_2026-12-08_md_edit["word.Even"].
+  the 9 station files: DIFFER
+  changed 00_NAMED/LIFT/lifts.json /candidates/word/Even: "Even, JSON side" -> "Even, md side"
+  added 00_NAMED/LIFT/lifts.json /candidates/__ore/retired_2026-12-08_md_edit/word.Even "Even, JSON side"
+  added 00_NAMED/LIFT/lifts.json /$provenance/2/date "2026-12-08"
+  added 00_NAMED/LIFT/lifts.json /$provenance/2/field "candidates.word.Even"
+  added 00_NAMED/LIFT/lifts.json /$provenance/2/ruling "Owner Q37 (7 December 2026, \"Edit md, sync to JSON\"): the owner replaced the 
+  added 00_NAMED/LIFT/lifts.json /$provenance/2/md "Reading/Database/templates/by_axis/md/00_NAMED/LIFT/lifts.md"
+  added 00_NAMED/LIFT/lifts.json /$provenance/2/older_words_to "candidates.__ore.retired_2026-12-08_md_edit[\"word.Even\"]"
+  leaves compared: 542, differences: 7
+$ node tools/sync-md-to-station.mjs --keep json 00_NAMED/LIFT/lifts.md word["Weighs on you"]
+  exit 0
+  | kept the JSON word at by_axis/json/00_NAMED/LIFT/lifts.json word["Weighs on you"] (code.almanacResolve.LIFT_WORD). The md word "Weighs on you, md side" is kept at __ore.retired_2026-12-08_md_edit["md: word[\"Weighs on you\"]"].
+  | put the JSON word back into by_axis/md/00_NAMED/LIFT/lifts.md line 19, word["Weighs on you"].
+  the 9 station files: DIFFER
+  added 00_NAMED/LIFT/lifts.json /candidates/__ore/retired_2026-12-08_md_edit/md: word["Weighs on you"] "Weighs on you, md side"
+  added 00_NAMED/LIFT/lifts.json /$provenance/3/date "2026-12-08"
+  added 00_NAMED/LIFT/lifts.json /$provenance/3/field "candidates.word[\"Weighs on you\"]"
+  added 00_NAMED/LIFT/lifts.json /$provenance/3/ruling "Owner Q37: the owner kept the JSON word with --keep json, and tools/sync-md-to-
+  added 00_NAMED/LIFT/lifts.json /$provenance/3/md "Reading/Database/templates/by_axis/md/00_NAMED/LIFT/lifts.md"
+  added 00_NAMED/LIFT/lifts.json /$provenance/3/md_word_to "candidates.__ore.retired_2026-12-08_md_edit[\"md: word[\\\"Weighs on you\\\"]\"
+  leaves compared: 548, differences: 6
+$ node tools/sync-md-to-station.mjs --check
+  exit 0
+  every leaf of the other 7 station files after D and E against A:
+    00_NAMED/CODEX_ENTRY/codex.json same
+    00_NAMED/STAR/stars.json same
+    00_NAMED/LIFE_STAGE/life_stages.json same
+    00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json same
+    00_NAMED/THREAD_STAND/thread_stands.json same
+    00_NAMED/TIE/ties.json same
+    00_NAMED/LEVEL/levels.json same
+== F. The recount reads the retired sets of a card file: the sync's set is claimed by its obsolete row, a planted set is warned
+$ node tools/qa-data-var-map.mjs
+  exit 0
+  |   No warning of the recount.
+  obsolete row: "lives_in": "00_NAMED/LIFT/*.json · __ore.retired_2026-12-08_md_edit"
+$ node tools/qa-data-var-map.mjs
+  exit 0
+  |   Retired sets under __ore that no obsolete row names: 1
+  |     00_NAMED/TIE/*.json · __ore.planted_by_the_proof (1 file)
+  | --
+  |   1 warning of the recount. A warning never fails the check. To bring the map in step: Reading/Database/datamap/README.md, "The recount".
