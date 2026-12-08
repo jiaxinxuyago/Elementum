@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.RunSequence.body_mind_line, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:f89f59e79d33b73e918188dc084925701819ccadba965760e14ecde0cb460214",
-  "seal_parts": "02ec9145dc78feed5d3788dbbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc30bdb6ccd77fc3db4adc7ed6e8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0a06f81d374d511c332b6fa9d7a3c203d6991490fa0e7015e8b84b2d65363e8a067f9d43ee0c7aa2276d7497ae2a68927885b670c76c29d5b64e5c4aac48518baeb1e99b130272c9eb7f79a9aebbf71b128993eb0b6f70c7b45242593",
+  "seal": "sha256:33e49cc582616eaa080895ac60a07866aa6734ca1c4e9c0be2ed8001c59289ed",
+  "seal_parts": "02ec9145dc78feed5d3788dbbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc30bdb6ccd77fc3db4adc7ed6e8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0a06f81d374d511c332b6fa9d7a3c203d6991490fa0e7015e8b84b2d65363e8a067f9d43ee0c7aa2276d7497ab83bafa112ec5c5a4907dec744d6af4930301816c48518baeb1e99b130272c9eb7f79a9aebbf71b128993eb0b6f70c7b5bc6a4a8",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -43,11 +43,14 @@
     "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
   },
   "content_lives_today": {
-    "words": "Code: Elementum_App/src/components/journey/RunSequence.jsx, RunSequence, line 184.",
+    "words": "The station file Reading/Database/templates/by_axis/json/TEMPLATED/tpl_journey.json, key candidates.body_mind_line.",
     "source": {
-      "kind": "code",
-      "path": "components/journey/RunSequence.jsx",
-      "key": "RunSequence, line 184"
+      "kind": "station",
+      "path": "TEMPLATED/tpl_journey.json",
+      "key": "candidates.body_mind_line",
+      "also": [
+        "components/journey/RunSequence.jsx:246 (RunSequence, the Codex box: the two names in bold. The app reads this code copy until its B26 batch switches the screen.)"
+      ]
     }
   },
   "slot_states": {
@@ -62,6 +65,6 @@
   },
   "slots_listed": "by member",
   "slots": [
-    {"slot":"one","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/journey/RunSequence.jsx","key":"RunSequence, line 184","entry":"one"}}
+    {"slot":"body_mind_line","member":"one","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_journey.json","key":"candidates.body_mind_line"}}
   ]
 }

@@ -1,0 +1,115 @@
+{
+  "$archetype": "tpl_journey",
+  "axis": "TEMPLATED",
+  "key": "tpl_journey",
+  "canonical_name": "The Reading tab: frames the app types in code",
+  "construct": "Station-only words of the Reading tab that the app held only in code until B26 S5 (8 December 2026). words_sheet: the bodies of the word sheet (Core, the condition, Grow, Release, Seat, Gate, Decade, Star). body_mind_line: the Codex line of the Day Master reading. mech_title: the heading of an energy's mechanism page. across_chart: the lines of the across-your-chart box. next_chapters: the Life Chapters line of the next card. Fill-ins are {name} tokens, and the $provenance row of each key says what each one stands for.",
+  "candidate_note": "Copied from the app code by script, the words as the app holds them on 2026-12-08. The app still reads its code copy (the variable's source.also in Reading/Database/datamap/variables.json) until the B26 batch of its file switches the screen, so the words are read-only in the md until then. The batches: R7 (journeyData.js) and J1 (JourneyStage.jsx, RunSequence.jsx, V5Views.jsx).",
+  "sources": [
+    "Elementum_App/src/components/journey/journeyData.js",
+    "Elementum_App/src/components/journey/JourneyStage.jsx",
+    "Elementum_App/src/components/journey/RunSequence.jsx",
+    "Elementum_App/src/components/journey/V5Views.jsx"
+  ],
+  "status_note": "LIVE",
+  "candidates": {
+    "words_sheet": {
+      "core": "The energy you were cast with — your day master, the fixed center every other energy is read against. It doesn’t change; it’s the you the whole chart orbits.",
+      "cond": "{defline} So {remedy} it: {tail}",
+      "cond_balanced": "{defline} Nothing to force; {balanced_line}",
+      "cat": "The energy your chart runs short on. Feed it and the whole system moves easier — these are the energies to grow.",
+      "fric": "The energy already carrying weight. Add more and it jams the works — these are the energies to release.",
+      "seat": "Your chart has seven seats, a stem and a branch at each of four gates (the day stem is you). One of ten characters sits in each seat, and the seat says where in your life that character works.",
+      "gate": "Each of your four gates is a stretch of your life: the Year Gate to fifteen, the Month Gate from sixteen to thirty-four, the Day Gate from thirty-five to forty-seven, the Hour Gate from forty-eight on.",
+      "decade": "Every ten years a new character runs underneath your life, set by your birth month. Some decades help your chart and some weigh on it, and each one colours the chapter it falls in.",
+      "star": "The symbolic stars are an older, lighter layer of the reading. Each one colours the gate it sits in, and some arrive with a decade or a year."
+    },
+    "body_mind_line": "For you, Body is {body} and Mind is {mind}.",
+    "mech_title": {
+      "core": "The energy that is you",
+      "other": "Why {element} is your {function}"
+    },
+    "across_chart": {
+      "decade_one": "Your decade from {age} carries {element}.",
+      "decade_many": "Your decades from {ages} carry {element}.",
+      "decade_one_aged": "Your ten years from age {age} carry {element}.",
+      "decade_many_aged": "Your decades from ages {ages} carry {element}.",
+      "returns_one": "{periods} carries {element}. Open your Almanac.",
+      "returns_many": "{periods} carry {element}. Open your Almanac.",
+      "period_day": "Today",
+      "period_month": "This month",
+      "period_year": "This year"
+    },
+    "next_chapters": "You are in your {chapter}"
+  },
+  "$provenance": [
+    {
+      "field": "words_sheet",
+      "variable": "code.journeyData.words_sheet",
+      "adopted_from": "app code, the words as the app holds them on 2026-12-08: components/journey/journeyData.js:260, 263, 264, 270, 272, 273, 274 · components/journey/JourneyStage.jsx:149, 150, 151, 152",
+      "date": "2026-12-08",
+      "ruling": "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 batch S5 (work/21/PLAN.md). Read from the code by work/25/S5/scripts/write-station.mjs, never retyped.",
+      "batch": "B26 S5",
+      "fills": {
+        "defline": "the definition line of the condition (CONDITION.defline, journeyData.js DEFLINE)",
+        "remedy": "the remedy verb in small letters (REMEDY.term: channel or refill, APPR_LINE[].verb)",
+        "tail": "the tail of the remedy (CONDITION.appr_tail, APPR_LINE[].tail)",
+        "balanced_line": "the closing line of Balanced (CONDITION.fold_verdict, FOLD_VERDICT.Balanced)"
+      },
+      "note": "Each form is the body of one word of the sheet, keyed as the code keys it: core, cat (Grow), fric (Release) in journeyData.js buildGlossary, seat, gate, decade, star in JourneyStage.jsx DEPTH_WORDS (shown with the depth sections). cond and cond_balanced are the body of the condition word: condGlossaryBody joins the definition line and the remedy clause with a space. cond is the clause of Overfueled (Channel) and Underfueled (Refill), cond_balanced the clause of Balanced. The labels of the words (Core, Grow, Release, Seat, Gate, Decade, Star) stay in code, fixed labels of the page."
+    },
+    {
+      "field": "body_mind_line",
+      "variable": "code.RunSequence.body_mind_line",
+      "adopted_from": "app code, the words as the app holds them on 2026-12-08: components/journey/RunSequence.jsx:246",
+      "date": "2026-12-08",
+      "ruling": "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 batch S5 (work/21/PLAN.md). Read from the code by work/25/S5/scripts/write-station.mjs, never retyped.",
+      "batch": "B26 S5",
+      "fills": {
+        "body": "the name of the core element (the Body)",
+        "mind": "the name of the element that feeds the core (the Mind)"
+      },
+      "note": "RunSequence.jsx draws the two names in bold (<b>)."
+    },
+    {
+      "field": "mech_title",
+      "variable": "code.journeyData.mechTitle",
+      "adopted_from": "app code, the words as the app holds them on 2026-12-08: components/journey/journeyData.js:658",
+      "date": "2026-12-08",
+      "ruling": "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 batch S5 (work/21/PLAN.md). Read from the code by work/25/S5/scripts/write-station.mjs, never retyped.",
+      "batch": "B26 S5",
+      "fills": {
+        "element": "the element name of the energy",
+        "function": "the function name of the energy (K2_FUNCTIONS[].label)"
+      },
+      "note": "core: the core's own energy. other: any other energy."
+    },
+    {
+      "field": "across_chart",
+      "variable": "code.V5Views.AcrossChart",
+      "adopted_from": "app code, the words as the app holds them on 2026-12-08: components/journey/V5Views.jsx:255, 267, 268, 274",
+      "date": "2026-12-08",
+      "ruling": "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 batch S5 (work/21/PLAN.md). Read from the code by work/25/S5/scripts/write-station.mjs, never retyped.",
+      "batch": "B26 S5",
+      "fills": {
+        "age": "the start age of the one decade that carries the energy",
+        "ages": "the start ages of the decades that carry it, joined by \", \" and the last by \" and \"",
+        "element": "the element name",
+        "periods": "the names of the periods of today that carry it (period_day, period_month, period_year), joined by \", \" and the last by \" and \""
+      },
+      "note": "decade_one and decade_many: the live build. decade_one_aged and decade_many_aged: the same lines under DP2 (owner LCV2, 3 December 2026). returns_one and returns_many: one period of today, or more. period_day, period_month and period_year: the names the code joins into {periods}."
+    },
+    {
+      "field": "next_chapters",
+      "variable": "code.JourneyStage.v5Next",
+      "adopted_from": "app code, the words as the app holds them on 2026-12-08: components/journey/JourneyStage.jsx:599",
+      "date": "2026-12-08",
+      "ruling": "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 batch S5 (work/21/PLAN.md). Read from the code by work/25/S5/scripts/write-station.mjs, never retyped.",
+      "batch": "B26 S5",
+      "fills": {
+        "chapter": "the name of the chapter the reader is in, less a leading \"The \" (code.positions.GATES)"
+      },
+      "note": "JourneyStage.jsx v5Next.chapters. V5Views.jsx:173 and DepthViews.jsx:135 draw the same words in JSX with the chapter name in bold, and add the decade after it."
+    }
+  ]
+}

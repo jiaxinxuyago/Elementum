@@ -13,16 +13,16 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Type | text.template |
 | Axis and count | TEMPLATED × 1 |
 | Axis | `TEMPLATED`: Written once (primitive) |
-| Forms | 3 |
+| Forms | 9 (`PART`) |
 | Alternates | 1 |
-| Units | 3 |
-| Written | 3 |
+| Units | 9 |
+| Written | 9 |
 | Missing | 0 |
 | Status | live |
-| Lives today | code: `src/components/journey/V5Views.jsx`, AcrossChart (lines 251 to 278) |
+| Lives today | station: `TEMPLATED/tpl_journey.json`, key `across_chart`. Also in: components/journey/V5Views.jsx:268 (AcrossChart: decade_one, decade_many, the live build. The app reads this code copy until its B26 batch switches the screen.). components/journey/V5Views.jsx:267 (AcrossChart: decade_one_aged, decade_many_aged, under DP2). components/journey/V5Views.jsx:274 (AcrossChart: returns_one, returns_many). components/journey/V5Views.jsx:255 hits (AcrossChart: period_day, period_month, period_year) |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `AXIS_CHANGED`: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.<br>`NOT_IN_STATION`: The words live in a code table and the station has no file for them (ruling 12). |
-| Notes | Three forms: one decade, several decades, the periods of today. Slots: start ages, an element name, the names of the periods (Today, This month, This year). |
+| Flags | `AXIS_CHANGED`: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. |
+| Notes | Three forms: one decade, several decades, the periods of today. Slots: start ages, an element name, the names of the periods (Today, This month, This year). B26 S5 (8 December 2026): the words moved into the new station file TEMPLATED/tpl_journey.json, key candidates.across_chart, read from the code: 9 units (decade_one, decade_many, decade_one_aged, decade_many_aged, returns_one, returns_many, period_day, period_month, period_year). The map counted 3: the station holds every form the code types, so 9. The app still reads its code copy until the B26 batch of its file switches the screen: every code place that still holds the words is under source.also, and the words are locked in the md until then. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/journey/V5Views.jsx (AcrossChart (lines 251 to 278)). |
 
 ## Fields that draw it
 
@@ -32,8 +32,8 @@ Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
 ## Members of TEMPLATED × 1
 
-One row a member.
+Members: `one`.
 
-| Member | State |
-|---|---|
-| `one` | written |
+### Station rows (0)
+
+The rows of this family in `TEMPLATED/tpl_journey.json`, by station key. This page is a read-only view: the rows are edited in the md twin of that file, [`TEMPLATED/tpl_journey.md`](../../by_axis/md/TEMPLATED/tpl_journey.md), and synced with `node tools/sync-md-to-station.mjs` (owner Q37).
