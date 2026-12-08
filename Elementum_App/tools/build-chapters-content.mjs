@@ -34,6 +34,44 @@ const ST = ROOT + 'Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapter
 const OUT = ROOT + 'Elementum_App/src/content/depthChaptersEnergy.js';
 const argv = process.argv.slice(2);
 
+// No mode of this tool loses words (B26 S2, the director, 8 December 2026). The tool owns candidates.units and
+// candidates.__ore.retired. Every other key of the station (the keys beside units, such as claim, decade_label,
+// year_head, years_lock and brings, which hold words the app built in code, and every other key of the file) is
+// written back as it was, byte for byte. The words of a unit the new set replaces or leaves out go to
+// candidates.__ore.retired with a reason, never deleted. If a key it does not own would change, the tool writes
+// nothing, names the keys and stops.
+const today = () => new Date().toISOString().slice(0, 10);
+function nextCandidates(prev, units, retired, why) {
+  const pc = (prev && prev.candidates) || {};
+  const gone = Object.keys(pc.units || {}).filter((k) => units[k] !== pc.units[k] && !retired.some((r) => r.key === k && r.text === pc.units[k]));
+  const left = gone.map((k) => ({ key: k, text: pc.units[k], replaced_by: k in units ? why : '', why: k in units ? `replaced by ${why}: kept here, never deleted` : `not in the units ${why} wrote: kept here, never deleted`, date: today() }));
+  const ore = { ...(pc.__ore || {}), retired: [...(pc.__ore?.retired || []), ...retired, ...left] };
+  const keys = Object.keys(pc);
+  if (!keys.includes('units')) keys.unshift('units');
+  if (!keys.includes('__ore')) keys.push('__ore');
+  return { candidates: Object.fromEntries(keys.map((k) => [k, k === 'units' ? units : k === '__ore' ? ore : pc[k]])), left: left.length };
+}
+// the keys this tool does not own, as they are in the station before and after: any difference stops the write
+function guardOthers(prev, next) {
+  if (!prev) return;
+  const changed = [];
+  const top = new Set([...Object.keys(prev), ...Object.keys(next)]);
+  for (const k of top) {
+    if (k === 'candidates' || k === '$provenance') continue;
+    if (JSON.stringify(prev[k]) !== JSON.stringify(next[k])) changed.push(k);
+  }
+  const pc = prev.candidates || {}; const nc = next.candidates || {};
+  for (const k of new Set([...Object.keys(pc), ...Object.keys(nc)])) {
+    if (k === 'units') continue;
+    if (k === '__ore') { for (const o of Object.keys(pc.__ore || {})) if (o !== 'retired' && JSON.stringify(pc.__ore[o]) !== JSON.stringify((nc.__ore || {})[o])) changed.push(`candidates.__ore.${o}`); continue; }
+    if (JSON.stringify(pc[k]) !== JSON.stringify(nc[k])) changed.push(`candidates.${k}`);
+  }
+  const lost = (pc.__ore?.retired || []).filter((r, i) => JSON.stringify(r) !== JSON.stringify((nc.__ore?.retired || [])[i]));
+  if (lost.length) changed.push('candidates.__ore.retired (earlier rows)');
+  if ((prev.$provenance || []).some((r, i) => JSON.stringify(r) !== JSON.stringify((next.$provenance || [])[i]))) changed.push('$provenance (earlier rows)');
+  if (changed.length) { console.log(`✗ build-chapters-content: the write would change keys this tool does not own, so nothing is written: ${changed.join(', ')}`); process.exit(1); }
+}
+
 let retired = [];
 let polished = null;
 let polishWhy = 'owner 2026-11-14: Life Chapters audit M1–M9 A, MINOR A';
@@ -66,10 +104,11 @@ if (argv[0] === '--fix') {
 if (polished) {
   const prev = JSON.parse(fs.readFileSync(ST, 'utf8')); const rel = path.relative(ROOT, polished.dir);
   const sorted = Object.fromEntries(Object.keys(polished.units).sort().map((k) => [k, polished.units[k]]));
-  prev.candidates = { units: sorted, __ore: { ...(prev.candidates.__ore || {}), retired: [...(prev.candidates.__ore?.retired || []), ...retired] } };
-  prev.$provenance = [...(prev.$provenance || []), { adopted_from: rel, count: Object.keys(sorted).length, replaced_or_retired: retired.length, date: new Date().toISOString().slice(0, 10), ruling: polishWhy, gate: rel + '/gate.mjs --all PASS' }];
-  fs.writeFileSync(ST, JSON.stringify(prev, null, 2) + '\n');
-  console.log(`station: wrote ${Object.keys(sorted).length} units (${retired.length} replaced or retired into __ore)`);
+  const { candidates, left } = nextCandidates(prev, sorted, retired, 'the polish round');
+  const next = { ...prev, candidates, $provenance: [...(prev.$provenance || []), { adopted_from: rel, count: Object.keys(sorted).length, replaced_or_retired: retired.length + left, date: today(), ruling: polishWhy, gate: rel + '/gate.mjs --all PASS' }] };
+  guardOthers(prev, next);
+  fs.writeFileSync(ST, JSON.stringify(next, null, 2) + '\n');
+  console.log(`station: wrote ${Object.keys(sorted).length} units (${retired.length + left} replaced or retired into __ore)`);
 }
 if (argv[0] === '--adopt') {
   const dir = path.resolve(argv[1]);
@@ -80,15 +119,19 @@ if (argv[0] === '--adopt') {
   const sorted = Object.fromEntries(Object.keys(units).sort().map((k) => [k, units[k]]));
   const prev = fs.existsSync(ST) ? JSON.parse(fs.readFileSync(ST, 'utf8')) : null;
   const rel = path.relative(ROOT, dir);
-  const doc = {
+  const { candidates, left } = nextCandidates(prev, sorted, retired, 'the adopted handoff');
+  const row = { adopted_from: rel, files, count: Object.keys(sorted).length, date: today(), ruling: retired.length ? `section audit 2026-10-21: ${retired.length} fix(es)` : 'owner 2026-10-21 (L1–L10 A, S1–S2 A)', gate: rel + '/gate.mjs PASS', ...(left ? { units_kept_in_ore: left } : {}) };
+  // a station that exists keeps its own header, as it is (the tool writes a header only for a new file). The handoff is
+  // named in the provenance row.
+  const doc = prev ? { ...prev, candidates, $provenance: [...(prev.$provenance || []), row] } : {
     $archetype: 'tpl_chapters', axis: 'TEMPLATED', key: 'tpl_chapters',
     canonical_name: 'LIFE CHAPTERS, energy first: chapters, decades and years read by the energy they carry',
     construct: 'Station-only (owner 2026-10-21, L1–L10 A): every unit is keyed by the energy\'s function (Body, Mind, Expression, Action, Order) and whether the reader\'s chart grows or releases it, with {el}/{g}/{e} filled by the resolver; chapter lines also by gate and tense, decade lines by tense with a/b variants, domain lines and favours pairs by domain. Year lines and year landings carry Your Almanac\'s keys and serve both pages (L9 A).',
     candidate_note: 'Owner-ruled 2026-10-21 (round 2 L1–L10 A, R1–R4 A, S1–S2 A; round 1 Q1–Q11 A).',
     sources: ['ComparativeAnalysis/Handoffs/2026-10-19-life-chapters-content/03_RULINGS.md', rel + '/BRIEF.md'],
-    candidates: { units: sorted, __ore: { ...(prev?.candidates?.__ore || {}), retired: [...(prev?.candidates?.__ore?.retired || []), ...retired] } },
-    $provenance: [...(prev?.$provenance || []), { adopted_from: rel, files, count: Object.keys(sorted).length, date: new Date().toISOString().slice(0, 10), ruling: retired.length ? `section audit 2026-10-21: ${retired.length} fix(es)` : 'owner 2026-10-21 (L1–L10 A, S1–S2 A)', gate: rel + '/gate.mjs PASS' }],
+    candidates, $provenance: [row],
   };
+  guardOthers(prev, doc);
   fs.writeFileSync(ST, JSON.stringify(doc, null, 2) + '\n');
   console.log(`station: wrote ${Object.keys(sorted).length} units to TEMPLATED/tpl_chapters.json`);
 }
