@@ -19,10 +19,10 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Written | 1 |
 | Missing | 0 |
 | Status | live |
-| Lives today | code: `src/components/journey/RunSequence.jsx`, RunSequence, line 184 |
+| Lives today | station: `TEMPLATED/tpl_journey.json`, key `body_mind_line`. Also in: components/journey/RunSequence.jsx:246 (RunSequence, the Codex box: the two names in bold. The app reads this code copy until its B26 batch switches the screen.) |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `AXIS_CHANGED`: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.<br>`NOT_IN_STATION`: The words live in a code table and the station has no file for them (ruling 12). |
-| Notes | Slots: two element names. |
+| Flags | `AXIS_CHANGED`: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. |
+| Notes | Slots: two element names. B26 S5 (8 December 2026): the words moved into the new station file TEMPLATED/tpl_journey.json, key candidates.body_mind_line, read from the code: 1 unit. The app still reads its code copy until the B26 batch of its file switches the screen: every code place that still holds the words is under source.also, and the words are locked in the md until then. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/journey/RunSequence.jsx (RunSequence, line 184). |
 
 ## Fields that draw it
 
@@ -32,8 +32,8 @@ Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
 ## Members of TEMPLATED × 1
 
-One row a member.
+Members: `one`.
 
-| Member | State |
-|---|---|
-| `one` | written |
+### Station rows (0)
+
+The rows of this family in `TEMPLATED/tpl_journey.json`, by station key. This page is a read-only view: the rows are edited in the md twin of that file, [`TEMPLATED/tpl_journey.md`](../../by_axis/md/TEMPLATED/tpl_journey.md), and synced with `node tools/sync-md-to-station.mjs` (owner Q37).

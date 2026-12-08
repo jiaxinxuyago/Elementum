@@ -1,14 +1,14 @@
 {
   "note": "Written by Elementum_App/tools/build-data-var-map.mjs on every plain run (and by tools/qa-data-var-map.mjs --write). Its --check fails when the part of this file that comes from the source (source_hash, and each variable with its status and what the map says) is not the source of today, and warns when only what the station and the code hold has moved since. Never hand-edit.",
-  "source_hash": "6d4ab0068d5cd23bf0a3c3d0a2b1a0609529d653664a518024e2aa5f5df10fee",
+  "source_hash": "8ba7b2ca98f3189140ae7f1e78c14b28cf9e967ca3775d598196881d6b457431",
   "totals": {
-    "station_variables": 237,
-    "counted": 229,
-    "agree": 229,
+    "station_variables": 245,
+    "counted": 237,
+    "agree": 237,
     "differ": 0,
     "unclaimed_families": 0,
     "retired_sets_unclaimed": 0,
-    "cited_lines": 1052,
+    "cited_lines": 1073,
     "cited_lines_stale": 0,
     "cited_files_missing": 0,
     "cited_lines_moved": 0,
@@ -2374,6 +2374,17 @@
       "state": "agrees"
     },
     {
+      "variable": "code.journeyData.words_sheet",
+      "status": "live",
+      "map_says": {
+        "written": 9,
+        "unreachable": 0,
+        "units": 9
+      },
+      "station_holds": 9,
+      "state": "agrees"
+    },
+    {
       "variable": "code.depthResolve.GLOSS",
       "status": "dormant",
       "map_says": {
@@ -2462,6 +2473,17 @@
       "state": "agrees"
     },
     {
+      "variable": "code.RunSequence.body_mind_line",
+      "status": "live",
+      "map_says": {
+        "written": 1,
+        "unreachable": 0,
+        "units": 1
+      },
+      "station_holds": 1,
+      "state": "agrees"
+    },
+    {
       "variable": "code.DomainsViews.claim",
       "status": "live",
       "map_says": {
@@ -2481,6 +2503,28 @@
         "units": 5
       },
       "station_holds": 5,
+      "state": "agrees"
+    },
+    {
+      "variable": "code.journeyData.mechTitle",
+      "status": "live",
+      "map_says": {
+        "written": 2,
+        "unreachable": 0,
+        "units": 2
+      },
+      "station_holds": 2,
+      "state": "agrees"
+    },
+    {
+      "variable": "code.V5Views.AcrossChart",
+      "status": "live",
+      "map_says": {
+        "written": 9,
+        "unreachable": 0,
+        "units": 9
+      },
+      "station_holds": 9,
       "state": "agrees"
     },
     {
@@ -2649,6 +2693,17 @@
       "state": "agrees"
     },
     {
+      "variable": "code.JourneyStage.v5Next",
+      "status": "live",
+      "map_says": {
+        "written": 1,
+        "unreachable": 0,
+        "units": 1
+      },
+      "station_holds": 1,
+      "state": "agrees"
+    },
+    {
       "variable": "code.depthResolve.star_where",
       "status": "live",
       "map_says": {
@@ -2713,12 +2768,45 @@
       },
       "station_holds": 7,
       "state": "agrees"
+    },
+    {
+      "variable": "code.ChartResonanceScreen.ROUNDS",
+      "status": "live",
+      "map_says": {
+        "written": 15,
+        "unreachable": 0,
+        "units": 15
+      },
+      "station_holds": 15,
+      "state": "agrees"
+    },
+    {
+      "variable": "code.ChartResonanceScreen.confNote",
+      "status": "live",
+      "map_says": {
+        "written": 3,
+        "unreachable": 0,
+        "units": 3
+      },
+      "station_holds": 3,
+      "state": "agrees"
+    },
+    {
+      "variable": "code.ChartResonanceScreen.result_templates",
+      "status": "live",
+      "map_says": {
+        "written": 2,
+        "unreachable": 0,
+        "units": 2
+      },
+      "station_holds": 2,
+      "state": "agrees"
     }
   ],
   "unclaimed": [],
   "retired_unclaimed": [],
   "cited_lines": {
-    "cited": 1052,
+    "cited": 1073,
     "stale": [],
     "missing": [],
     "moved": []

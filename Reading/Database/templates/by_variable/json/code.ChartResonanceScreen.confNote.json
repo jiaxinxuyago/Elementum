@@ -9,26 +9,27 @@
     "count": 1,
     "shown_as": "TEMPLATED × 1",
     "forms": 3,
-    "form_axis": null,
+    "form_axis": "PART",
     "alternates": 1,
     "units": 3,
     "written": 3,
     "missing": 0,
     "status": "live",
     "source": {
-      "kind": "code",
-      "path": "components/dashboard/ChartResonanceScreen.jsx",
-      "key": "line 136 to 140: confNote"
+      "kind": "station",
+      "path": "TEMPLATED/tpl_hour_finder.json",
+      "key": "candidates.conf_note",
+      "also": [
+        "components/dashboard/ChartResonanceScreen.jsx:136 confNote (high, moderate, approximate. The app reads this code copy until its B26 batch switches the screen.)"
+      ]
     },
     "flags": [
-      "AXIS_CHANGED",
-      "NOT_IN_STATION"
+      "AXIS_CHANGED"
     ],
     "flag_note": {
-      "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
-      "NOT_IN_STATION": "The words live in code and have no station file (ruling 12)."
+      "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
     },
-    "notes": "Three forms of one line. The outcome is a fact of the answers, not of the chart, so it is not an archetype class. See disputes_4.md, judgement calls. Three forms by how far the best hour leads the second (ruling 35).",
+    "notes": "Three forms of one line. The outcome is a fact of the answers, not of the chart, so it is not an archetype class. See disputes_4.md, judgement calls. Three forms by how far the best hour leads the second (ruling 35). B26 S5 (8 December 2026): the words moved into the new station file TEMPLATED/tpl_hour_finder.json, key candidates.conf_note, read from the code: 3 units (high, moderate, approximate). The app still reads its code copy until the B26 batch of its file switches the screen: every code place that still holds the words is under source.also, and the words are locked in the md until then. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/dashboard/ChartResonanceScreen.jsx (line 136 to 140: confNote).",
     "pages": [
       "profile.hour.result"
     ],
@@ -56,10 +57,5 @@
       "one"
     ]
   },
-  "members": [
-    {
-      "member": "one",
-      "state": "written"
-    }
-  ]
+  "station_rows": []
 }

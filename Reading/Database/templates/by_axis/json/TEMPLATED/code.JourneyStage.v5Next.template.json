@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.JourneyStage.v5Next, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:346f69d033b2229104e9c2968c9609a43b6dd7668524eea3b64f1ba7a038f5a8",
-  "seal_parts": "b67842e9dc78feed5a96a80fbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc10d66538813734314adc7ed6e8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0a06f81d374d511c332b6fa9d7a3c203d6991490fa0e7015e8b84b2d65363e8a067f9d43ee0c7aa2276d7497a57e718f0885b670c54d6dce9a08225a7c48518baeb1e99b130272c9eb7f79a9aebbf71b128993eb0b6f70c7b749615ec",
+  "seal": "sha256:946de99ebef9a46da9dd2588ab048f8d4419541ab9a34561b7c339d5dfa1ee7e",
+  "seal_parts": "b67842e9dc78feed5a96a80fbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc10d66538813734314adc7ed6e8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0a06f81d374d511c332b6fa9d7a3c203d6991490fa0e7015e8b84b2d65363e8a067f9d43ee0c7aa2276d7497a2d0c9ec812ec5c5a4907dec74af20628658dc9d90f8906fdccd602efc48518baeb1e99b130272c9eb7f79a9aebbf71b128993eb0b6f70c7b16bf2de9",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -43,11 +43,16 @@
     "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
   },
   "content_lives_today": {
-    "words": "Code: Elementum_App/src/components/journey/JourneyStage.jsx, v5Next.chapters (line 597).",
+    "words": "The station file Reading/Database/templates/by_axis/json/TEMPLATED/tpl_journey.json, key candidates.next_chapters.",
     "source": {
-      "kind": "code",
-      "path": "components/journey/JourneyStage.jsx",
-      "key": "v5Next.chapters (line 597)"
+      "kind": "station",
+      "path": "TEMPLATED/tpl_journey.json",
+      "key": "candidates.next_chapters",
+      "also": [
+        "components/journey/JourneyStage.jsx:599 chapters (v5Next.chapters. The app reads this code copy until its B26 batch switches the screen.)",
+        "components/journey/V5Views.jsx:173 (the chapters tile: the same words in JSX, the decade after them)",
+        "components/journey/DepthViews.jsx:135 (the chapters line: the same words in JSX, the chapter name in bold, the decade after them)"
+      ]
     }
   },
   "slot_states": {
@@ -62,6 +67,6 @@
   },
   "slots_listed": "by member",
   "slots": [
-    {"slot":"one","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/journey/JourneyStage.jsx","key":"v5Next.chapters (line 597)","entry":"one"}}
+    {"slot":"next_chapters","member":"one","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_journey.json","key":"candidates.next_chapters"}}
   ]
 }

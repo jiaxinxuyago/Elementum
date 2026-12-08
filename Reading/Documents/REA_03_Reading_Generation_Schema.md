@@ -1,13 +1,13 @@
 # REA_03 · Reading Generation Schema: the data variable map
 
 <!-- GENERATED:datamap:headline START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 6d4ab0068d5c). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 8ba7b2ca98f3). Do not edit between the marks. -->
 
 - **Axes:** 133, of which 122 live and 11 obsolete. Each has its count, basis and proof in [M3](#m3).
 - **Variables:** 359 on 139 pages and 1,077 fields. By type: reading text 138, vocabulary 84, sentence patterns 68, teaser text 3, icons 10, pictures 13, metrics 26, derived facts 17.
-- **Units to write:** 328 on chart classes, on 11 planned variables. 7,873 are written. A year adds the lines of one year sign: 210 units. The signs due next: 戊申 (92 units on 6 variables) and the lived form of 丙午 (92 units on 6 variables). In all 184 units on 12 variables, each with an empty slot in the placeholder template of its variable.
+- **Units to write:** 328 on chart classes, on 11 planned variables. 7,880 are written. A year adds the lines of one year sign: 210 units. The signs due next: 戊申 (92 units on 6 variables) and the lived form of 丙午 (92 units on 6 variables). In all 184 units on 12 variables, each with an empty slot in the placeholder template of its variable.
 - **New axes:** 25 in two tiers. 11 have content still to write and 14 are parts or sets of outcomes. Every written axis now has a name and a home in REA_01. 76 classes that were new on 2026-12-04 are named there since 2026-12-05, in the table under the taxonomy.
-- **Flags:** [M1 · Flags for the owner](#m1) gathers every flagged item, work to plan first. Special families: 67 axes, 116 variables, 223 fields. Text not in the station: 56 variables, 315 fields. 78 obsolete rows have no door.
+- **Flags:** [M1 · Flags for the owner](#m1) gathers every flagged item, work to plan first. Special families: 67 axes, 116 variables, 223 fields. Text not in the station: 48 variables, 315 fields. 78 obsolete rows have no door.
 
 <!-- GENERATED:datamap:headline END -->
 
@@ -88,7 +88,7 @@ Everything between two marks is written by `Elementum_App/tools/build-data-var-m
 ## M1 · Flags for the owner
 
 <!-- GENERATED:datamap:flags START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 6d4ab0068d5c). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 8ba7b2ca98f3). Do not edit between the marks. -->
 
 The map holds 133 axes, 359 variables, 139 pages and 1,077 fields. 25 axes are new: 11 have content still to write and 14 are parts or sets of outcomes. Every written axis now has a name and a home in REA_01. 76 classes that were new on 2026-12-04 are named there since 2026-12-05, in the table under the taxonomy. 223 fields home to a special family (67 axes, 116 variables). The totals of every flag, each in its unit, are in M2 under "Flags, counted".
 
@@ -355,7 +355,7 @@ The largest, by units: `code.archetypeSource.STEM_CARD_DATA` 307, `code.archetyp
 
 #### NOT_IN_STATION
 
-56 variables are text a reader sees (or the Mentor is sent) that lives in code and has no station file, or whose station twin no code reads. They fill 315 fields. 825 units. The rule since 2026-11-29 is that every line a reader sees comes from the station. The map records where each lives and moves nothing. A variable B26 moved into the station (its id starts with code.) carries the flag no more, as its words are in the station: while the app still reads the code, its source.also names the code files and the md twin holds its words locked (lock_base). A page field keeps the flag while its page draws the words from code.
+48 variables are text a reader sees (or the Mentor is sent) that lives in code and has no station file, or whose station twin no code reads. They fill 315 fields. 790 units. The rule since 2026-11-29 is that every line a reader sees comes from the station. The map records where each lives and moves nothing. A variable B26 moved into the station (its id starts with code.) carries the flag no more, as its words are in the station: while the app still reads the code, its source.also names the code files and the md twin holds its words locked (lock_base). A page field keeps the flag while its page draws the words from code.
 
 | Variable | Axis × count | Units | Status | Code home | Pages |
 |---|---|---|---|---|---|
@@ -365,7 +365,6 @@ The largest, by units: `code.archetypeSource.STEM_CARD_DATA` 307, `code.archetyp
 | `tpl_hour_chip · pattern` | `TEMPLATED × 1` | 1 | live | components/reading/ReadingPillarChartCard.jsx | 1 |
 | `tpl_relation_row · pattern` | `TEMPLATED × 1` | 1 | live | components/journey/LadderViews.jsx (and 5 more) | 8 |
 | `code.CodexScreen.ENTRIES` | `CODEX_ENTRY × 8` | 40 | live | components/dashboard/CodexScreen.jsx | 2 |
-| `code.journeyData.words_sheet` | `TEMPLATED × 1` | 8 | live | components/journey/journeyData.js | 1 |
 | `code.depthResolve.STAR_GLOSS` | `STAR × 19` | 19 | dormant | components/reading/depthResolve.js | 0 |
 | `code.dayMetrics.STAGE_EN` | `LIFE_STAGE × 12` | 12 | live | engine/dayMetrics.js | 2 |
 | `code.dayMetrics.facts` | `DAY_MEASURE × 5` | 142 | live | engine/dayMetrics.js | 2 |
@@ -378,9 +377,6 @@ The largest, by units: `code.archetypeSource.STEM_CARD_DATA` 307, `code.archetyp
 | `code.stars.STARS` | `STAR × 19` | 38 | live | engine/depth/stars.js | 7 |
 | `code.positions.GATES` | `GATE × 4` | 16 | live | content/positions.js (and 7 more) | 19 |
 | `code.MergedViews.pillOf` | `POLE × 3` | 3 | live | components/journey/MergedViews.jsx (and 2 more) | 6 |
-| `code.RunSequence.body_mind_line` | `TEMPLATED × 1` | 1 | live | components/journey/RunSequence.jsx | 1 |
-| `code.journeyData.mechTitle` | `TEMPLATED × 1` | 2 | live | components/journey/journeyData.js | 1 |
-| `code.V5Views.AcrossChart` | `TEMPLATED × 1` | 3 | live | components/journey/V5Views.jsx | 1 |
 | `code.positions.DOMAIN_TAXONOMY` | `DOMAIN × 8` | 8 | live | content/positions.js (and 1 more) | 17 |
 | `code.depthResolve.statusLabel` | `STRUCTURE_STATUS × 3` | 3 | live | components/reading/depthResolve.js | 1 |
 | `code.depthResolve.need_label` | `SHOWN × 3` | 10 | live | components/reading/depthResolve.js | 1 |
@@ -388,7 +384,6 @@ The largest, by units: `code.archetypeSource.STEM_CARD_DATA` 307, `code.archetyp
 | `code.BlueprintFigures.TIE_ZH` | `BOND × 6` | 4 | live | components/journey/BlueprintFigures.jsx | 1 |
 | `code.chaptersResolve.LAND_VERB` | `EVENT_KIND × 6` | 6 | live | components/reading/chaptersResolve.js (and 1 more) | 4 |
 | `code.domainsResolve.OWN` | `DOMAIN × 8` | 8 | live | components/reading/domainsResolve.js | 3 |
-| `code.JourneyStage.v5Next` | `TEMPLATED × 1` | 1 | live | components/journey/JourneyStage.jsx | 2 |
 | `code.CodexScreen.ref` | `CODEX_ENTRY × 8 (7 to write)` | 7 | live | components/dashboard/CodexScreen.jsx | 2 |
 | `code.dayMetrics.labels` | `DAY_MEASURE × 5` | 7 | live | engine/dayMetrics.js | 3 |
 | `code.compatMetrics.labels` | `PAIR_MEASURE × 7` | 9 | live | engine/compatMetrics.js | 3 |
@@ -412,9 +407,6 @@ The largest, by units: `code.archetypeSource.STEM_CARD_DATA` 307, `code.archetyp
 | `code.AlmanacYearB2.lock_whole_year` | `TEMPLATED × 1` | 1 | live | components/dashboard/almanac/AlmanacYearB2.jsx | 3 |
 | `code.ProfileScreen.energy_current` | `POLARITY × 2` | 2 | live | components/dashboard/tabs/ProfileScreen.jsx | 1 |
 | `code.ChartResonanceScreen.HOURS` | `BRANCH × 12` | 36 | live | components/dashboard/ChartResonanceScreen.jsx | 1 |
-| `code.ChartResonanceScreen.ROUNDS` | `TEMPLATED × 1` | 15 | live | components/dashboard/ChartResonanceScreen.jsx | 1 |
-| `code.ChartResonanceScreen.confNote` | `TEMPLATED × 1` | 3 | live | components/dashboard/ChartResonanceScreen.jsx | 1 |
-| `code.ChartResonanceScreen.result_templates` | `TEMPLATED × 1` | 2 | live | components/dashboard/ChartResonanceScreen.jsx | 1 |
 
 #### COUNT_UNPROVEN
 
@@ -532,7 +524,7 @@ One entry a family: the pages, and on each page the fields that draw it.
 ## M2 · Totals
 
 <!-- GENERATED:datamap:totals START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 6d4ab0068d5c). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 8ba7b2ca98f3). Do not edit between the marks. -->
 
 | What | Count | Split |
 |---|---|---|
@@ -548,15 +540,15 @@ Units of chart classes are what must exist once: Units = Written + Missing on ev
 
 | Type | Variables | Live | Partial | Planned | Dormant | Units | Written | Missing | Never written | Dormant units | Need of one year | Written over the years | Of the sign due next |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| `text.reading` | 138 | 123 | 2 | 11 | 2 | 6,498 | 6,170 | 328 | 0 | 23 | 170 | 235 | 150 |
+| `text.reading` | 138 | 123 | 2 | 11 | 2 | 6,499 | 6,171 | 328 | 0 | 23 | 170 | 235 | 150 |
 | `text.vocab` | 84 | 76 | 3 | 0 | 5 | 1,051 | 1,051 | 0 | 0 | 389 | 3 | 6 | 0 |
-| `text.template` | 68 | 66 | 0 | 0 | 2 | 411 | 411 | 0 | 0 | 8 | 34 | 51 | 34 |
+| `text.template` | 68 | 66 | 0 | 0 | 2 | 417 | 417 | 0 | 0 | 8 | 34 | 51 | 34 |
 | `text.teaser` | 3 | 2 | 1 | 0 | 0 | 30 | 30 | 0 | 0 | 0 | 2 | 4 | 0 |
 | `icon` | 10 | 10 | 0 | 0 | 0 | 50 | 50 | 0 | 0 | 0 | 0 | 0 | 0 |
 | `image` | 13 | 12 | 1 | 0 | 0 | 161 | 161 | 0 | 0 | 0 | 1 | 1 | 0 |
 | `metric` | 26 | 26 | 0 | 0 | 0 | 0 | 0 | 0 | 480 | 0 | 0 | 0 | 0 |
 | `derived` | 17 | 17 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| **all** | 359 | 332 | 7 | 11 | 9 | 8,201 | 7,873 | 328 | 480 | 420 | 210 | 297 | 184 |
+| **all** | 359 | 332 | 7 | 11 | 9 | 8,208 | 7,880 | 328 | 480 | 420 | 210 | 297 | 184 |
 
 **Planned and not written:** 11 variables, 328 units. CBR-1 A: `MEASURES.function_line` 75. CBR-1 A: `MEASURES.day_line` 30. CBR-1 A: `MEASURES.pair_line` 21. CBR-1 A: `MEASURES.domain_line` 9. CBR-1 A: `MEASURES.day_ask` 5. CBR-1 A: `MEASURES.pair_ask` 7. CBR-1 A: `MEASURES.domain_ask` 3. CBR-2 A: `tpl_almanac · GOD · month_line` 60. CBR-3 A: `ELEMENT_GOD.edge_latent` 50. UX7 A: `tpl_almanac · ENERGY · day_portrait` 34. UX7 A: `tpl_almanac · ENERGY · month_portrait` 34.
 
@@ -594,7 +586,7 @@ One unit for each number, and the same numbers in this document, in the workbook
 | `COUNT_UNPROVEN` | 0 axes, 2 variables, 4 fields | 4 |
 | `AXIS_CHANGED` | 10 axes, 120 variables |   |
 | `NO_DOOR` | 78 obsolete rows |   |
-| `NOT_IN_STATION` | 56 variables, 315 fields | 457 |
+| `NOT_IN_STATION` | 48 variables, 315 fields | 457 |
 
 ### Pages and fields by area
 
@@ -618,7 +610,7 @@ One unit for each number, and the same numbers in this document, in the workbook
 ## M3 · The axis family catalogue (was §1)
 
 <!-- GENERATED:datamap:axes START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 6d4ab0068d5c). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 8ba7b2ca98f3). Do not edit between the marks. -->
 
 133 axes: 122 live and 11 obsolete. An axis family is a class of archetypes: the smallest set of chart facts a field's content differs by. Its count is the number of variants that must exist. A compound is shown with `·` between its parts, and its id joins them with `_`.
 
@@ -1098,7 +1090,7 @@ In taxonomy order. A class of up to thirty members is listed whole. A larger cla
 ## M4 · The variables (was §3 to §6)
 
 <!-- GENERATED:datamap:variables START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 6d4ab0068d5c). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 8ba7b2ca98f3). Do not edit between the marks. -->
 
 359 variables: one table a type, sorted by axis in the order of the catalogue. Dormant variables have a table of their own at the end, and 14 keys that hold no content follow them.
 
@@ -1242,9 +1234,9 @@ Written text of a reading page.
 | `tpl_ladder · circle_close` | ladder: circle close | `TEMPLATED × 1` | 1 of 1 | live | station · TEMPLATED/tpl_ladder.json · candidates.circle_close | AXIS_CHANGED |
 | `tpl_stars · TEMPLATED · star_void.own` | Empty Seat note on the Empty Seat's own card | `TEMPLATED × 1` | 2 of 2 (2 forms by TENSE) | live | station · TEMPLATED/tpl_stars.json · candidates.units["TEMPLATED tpl_stars · star_void.own"] and .own.lived | AXIS_CHANGED |
 | `tpl_year · hex.none` | Own sign: the line for a reader with no birth hour | `TEMPLATED × 1` | 1 of 1 | live | station · TEMPLATED/tpl_year.json · candidates.units["hex.none"] | AXIS_CHANGED |
-| `code.journeyData.words_sheet` | The words on this page (the words sheet of the Reading tab) | `TEMPLATED × 1` | 8 of 8 (8 forms) | live | code · components/journey/journeyData.js · buildGlossary (lines 260 to 283) | AXIS_CHANGED, NOT_IN_STATION |
+| `code.journeyData.words_sheet` | The words on this page (the words sheet of the Reading tab) | `TEMPLATED × 1` | 9 of 9 (9 forms) | live | station · TEMPLATED/tpl_journey.json · candidates.words_sheet (and 8 more homes, listed below) | AXIS_CHANGED |
 | `code.AlmanacDayB1.void_line` | Void day line | `TEMPLATED × 1` | 1 of 1 | live | code · components/dashboard/almanac/AlmanacDayB1.jsx · voidRow | AXIS_CHANGED, NOT_IN_STATION |
-| `code.ChartResonanceScreen.confNote` | How sure the hour finder is (three lines) | `TEMPLATED × 1` | 3 of 3 (3 forms) | live | code · components/dashboard/ChartResonanceScreen.jsx · line 136 to 140: confNote | AXIS_CHANGED, NOT_IN_STATION |
+| `code.ChartResonanceScreen.confNote` | How sure the hour finder is (three lines) | `TEMPLATED × 1` | 3 of 3 (3 forms) | live | station · TEMPLATED/tpl_hour_finder.json · candidates.conf_note (and 1 more home, listed below) | AXIS_CHANGED |
 | `code.CodexScreen.ENTRIES` | Codex entry (title, sign, body) | `CODEX_ENTRY × 8` | 40 of 40 (5 forms) | live | code · components/dashboard/CodexScreen.jsx · ENTRIES | SPECIAL_FAMILY, NOT_IN_STATION |
 
 ### Vocabulary · `text.vocab` · 79 variables
@@ -1330,7 +1322,7 @@ A short written label that changes with an axis: a name, a keyword, a term.
 | `tpl_year · title.world` | Titles of the ten parts of the world's sign | `TEMPLATED × 1` | 10 of 10 (10 forms by WORLD_PART) | live | station · TEMPLATED/tpl_year.json · candidates.units["title.world.asks"] and its family | AXIS_CHANGED |
 | `code.depthResolve.shareWords` | A share of the chart in words (nearly half, more than half, two thirds, three quarters) | `TEMPLATED × 1` | 4 of 4 (4 forms) | live | station · TEMPLATED/tpl_depth.json · candidates.share (and 1 more home, listed below) | AXIS_CHANGED |
 | `code.depthResolve.WHEN` | When the decades bring what protects a structure (this decade, your next decade, a later decade, ...) | `TEMPLATED × 1` | 7 of 7 (7 forms) | live | station · TEMPLATED/tpl_depth.json · candidates.when (and 1 more home, listed below) | AXIS_CHANGED |
-| `code.ChartResonanceScreen.ROUNDS` | The three questions of the hour finder and their four answers each | `TEMPLATED × 1` | 15 of 15 (15 forms) | live | code · components/dashboard/ChartResonanceScreen.jsx · ROUNDS | AXIS_CHANGED, NOT_IN_STATION |
+| `code.ChartResonanceScreen.ROUNDS` | The three questions of the hour finder and their four answers each | `TEMPLATED × 1` | 15 of 15 (15 forms) | live | station · TEMPLATED/tpl_hour_finder.json · candidates.rounds (and 1 more home, listed below) | AXIS_CHANGED |
 | `code.AlmanacViews.CODEX_NOTE` | Topic line of the Codex door behind a reading | `CODEX_ENTRY × 8 (4 to write)` | 4 of 4 | live | code · components/dashboard/almanac/AlmanacViews.jsx · CODEX_NOTE | SPECIAL_FAMILY, NOT_IN_STATION |
 
 ### Sentence patterns · `text.template` · 66 variables
@@ -1375,10 +1367,10 @@ A sentence written once, whose slots fill from other variables.
 | `tpl_type · circle` | type: circle | `TEMPLATED × 1` | 3 of 3 (3 forms) | live | station · TEMPLATED/tpl_type.json · candidates.circle (and 1 more home, listed below) | AXIS_CHANGED |
 | `code.depthResolve.stars_claim` | Claim line of the Stars page | `TEMPLATED × 1` | 4 of 4 (4 forms) | live | station · TEMPLATED/tpl_depth.json · candidates.stars_claim (and 1 more home, listed below) | AXIS_CHANGED |
 | `code.chaptersResolve.claim` | Claim line of Life Chapters | `TEMPLATED × 1` | 4 of 4 (4 forms) | live | station · TEMPLATED/tpl_chapters.json · candidates.claim (and 1 more home, listed below) | AXIS_CHANGED |
-| `code.RunSequence.body_mind_line` | Codex line: which element is your Body and which is your Mind | `TEMPLATED × 1` | 1 of 1 | live | code · components/journey/RunSequence.jsx · RunSequence, line 184 | AXIS_CHANGED, NOT_IN_STATION |
+| `code.RunSequence.body_mind_line` | Codex line: which element is your Body and which is your Mind | `TEMPLATED × 1` | 1 of 1 | live | station · TEMPLATED/tpl_journey.json · candidates.body_mind_line (and 1 more home, listed below) | AXIS_CHANGED |
 | `code.DomainsViews.claim` | Claim line of the Domains reading (which parts of life carry the most weight) | `TEMPLATED × 1` | 3 of 3 (3 forms) | live | station · TEMPLATED/tpl_domains.json · candidates.claim (and 4 more homes, listed below) | AXIS_CHANGED |
-| `code.journeyData.mechTitle` | Heading of the mechanism (Why Wood is your Mind, or The energy that is you) | `TEMPLATED × 1` | 2 of 2 (2 forms) | live | code · components/journey/journeyData.js · buildElementScreen · mechTitle (line 657) | AXIS_CHANGED, NOT_IN_STATION |
-| `code.V5Views.AcrossChart` | When an energy comes and returns: the note lines of the across-your-chart box | `TEMPLATED × 1` | 3 of 3 (3 forms) | live | code · components/journey/V5Views.jsx · AcrossChart (lines 251 to 278) | AXIS_CHANGED, NOT_IN_STATION |
+| `code.journeyData.mechTitle` | Heading of the mechanism (Why Wood is your Mind, or The energy that is you) | `TEMPLATED × 1` | 2 of 2 (2 forms) | live | station · TEMPLATED/tpl_journey.json · candidates.mech_title (and 1 more home, listed below) | AXIS_CHANGED |
+| `code.V5Views.AcrossChart` | When an energy comes and returns: the note lines of the across-your-chart box | `TEMPLATED × 1` | 9 of 9 (9 forms) | live | station · TEMPLATED/tpl_journey.json · candidates.across_chart (and 4 more homes, listed below) | AXIS_CHANGED |
 | `code.depthResolve.rescue_label` | Label over the line on what protects a structure | `TEMPLATED × 1` | 2 of 2 (2 forms) | live | station · TEMPLATED/tpl_depth.json · candidates.rescue_label (and 1 more home, listed below) | AXIS_CHANGED |
 | `code.depthResolve.missing_label` | Label over a missing god line | `TEMPLATED × 1` | 7 of 7 (7 forms) | live | station · TEMPLATED/tpl_depth.json · candidates.missing_label (and 1 more home, listed below) | AXIS_CHANGED |
 | `code.chaptersResolve.decade_label` | Label of a decade (its energy, ages and first year) | `TEMPLATED × 1` | 2 of 2 (2 forms) | live | station · TEMPLATED/tpl_chapters.json · candidates.decade_label (and 1 more home, listed below) | AXIS_CHANGED |
@@ -1392,7 +1384,7 @@ A sentence written once, whose slots fill from other variables.
 | `code.depthResolve.period_label` | Heading of a decade or a year on a domain's Advisor tabs | `TEMPLATED × 1` | 3 of 3 (3 forms) | live | station · TEMPLATED/tpl_domains.json · candidates.period_label (and 3 more homes, listed below) | AXIS_CHANGED |
 | `code.domainsResolve.notes` | Closing notes of a domain page | `TEMPLATED × 1` | 6 of 6 (6 forms) | live | station · TEMPLATED/tpl_domains.json · candidates.notes (and 4 more homes, listed below) | AXIS_CHANGED |
 | `code.DepthViews.domain_frames` | Lines of a domain page that carry the domain's name (eyebrow, door, lock lines, empty tab lines) | `TEMPLATED × 1` | 11 of 11 (11 forms) | live | station · TEMPLATED/tpl_domains.json · candidates.frames (and 16 more homes, listed below) | AXIS_CHANGED |
-| `code.JourneyStage.v5Next` | Next reading line for Life Chapters: You are in your {chapter} | `TEMPLATED × 1` | 1 of 1 | live | code · components/journey/JourneyStage.jsx · v5Next.chapters (line 597) | AXIS_CHANGED, NOT_IN_STATION |
+| `code.JourneyStage.v5Next` | Next reading line for Life Chapters: You are in your {chapter} | `TEMPLATED × 1` | 1 of 1 | live | station · TEMPLATED/tpl_journey.json · candidates.next_chapters (and 3 more homes, listed below) | AXIS_CHANGED |
 | `code.depthResolve.star_where` | Where a star sits or when it comes (under its name) | `TEMPLATED × 1` | 5 of 5 (5 forms) | live | station · TEMPLATED/tpl_stars.json · candidates.star_where (and 4 more homes, listed below) | AXIS_CHANGED |
 | `code.DepthViews.stars_years_lock` | Lock line of the guests the years bring | `TEMPLATED × 1` | 1 of 1 | live | station · TEMPLATED/tpl_stars.json · candidates.years_lock (and 2 more homes, listed below) | AXIS_CHANGED |
 | `code.AlmanacDayB1.condition_head` | Headline of the day condition (which measure runs highest and which lowest) | `TEMPLATED × 1` | 2 of 2 (2 forms) | live | code · components/dashboard/almanac/AlmanacDayB1.jsx · the headline of the condition tile and page | AXIS_CHANGED, NOT_IN_STATION |
@@ -1403,7 +1395,7 @@ A sentence written once, whose slots fill from other variables.
 | `code.AlmanacViews.season_month_line` | Birth season line of a month (which elements the season asks for, and whether the month brings them) | `TEMPLATED × 1` | 3 of 3 (3 forms) | live | code · components/dashboard/almanac/AlmanacViews.jsx · Workings · the season card | AXIS_CHANGED, NOT_IN_STATION |
 | `code.almanacResolve.ahead` | What lies ahead in the decade box (a new year, a gate that opens, a new decade) | `TEMPLATED × 1` | 3 of 3 (3 forms) | live | code · components/dashboard/almanac/almanacResolve.js · resolveAlmanac: ahead | AXIS_CHANGED, NOT_IN_STATION |
 | `code.AlmanacYearB2.lock_whole_year` | Lock line with the year name (the whole year opens with Advisor) | `TEMPLATED × 1` | 1 of 1 | live | code · components/dashboard/almanac/AlmanacYearB2.jsx · line 140 | AXIS_CHANGED, NOT_IN_STATION |
-| `code.ChartResonanceScreen.result_templates` | Result page patterns of the hour finder (the runner chip, the add button) | `TEMPLATED × 1` | 2 of 2 (2 forms) | live | code · components/dashboard/ChartResonanceScreen.jsx · line 161 and 165 | AXIS_CHANGED, NOT_IN_STATION |
+| `code.ChartResonanceScreen.result_templates` | Result page patterns of the hour finder (the runner chip, the add button) | `TEMPLATED × 1` | 2 of 2 (2 forms) | live | station · TEMPLATED/tpl_hour_finder.json · candidates.result (and 2 more homes, listed below) | AXIS_CHANGED |
 | `code.CodexScreen.ref` | Codex entry: the line "In your chart" | `CODEX_ENTRY × 8 (7 to write)` | 7 of 7 | live | code · components/dashboard/CodexScreen.jsx · ENTRIES[].ref | SPECIAL_FAMILY, NOT_IN_STATION |
 
 ### Teaser text · `text.teaser` · 3 variables
@@ -1543,7 +1535,7 @@ A push line is sent as a notification and no page draws it. A Mentor context var
 | `derived.mentor_reply` | The Mentor's answer, written by the model when the reader asks | `no axis` | the Mentor is sent it |
 | `code.dailyGuidance.ELEMENT_HOURS` | Best hours of a day by its element, sent to the Mentor | `ELEMENT × 5` | the Mentor is sent it |
 
-### Words typed in more than one place · 48 variables
+### Words typed in more than one place · 56 variables
 
 The map holds one variable for one set of words, whatever the number of copies (ruling 48). The other homes of the same words are listed here. A change made in one home does not reach the others.
 
@@ -1556,6 +1548,7 @@ The map holds one variable for one set of words, whatever the number of copies (
 | `tpl_relation_row · pattern` | code · components/journey/LadderViews.jsx · line 125 | components/journey/RunSequence.jsx:97. components/journey/EnergyJourney.jsx:252. components/journey/FunctionReading.jsx:37. components/journey/MergedViews.jsx:382. components/dashboard/almanac/AlmanacYearB2.jsx:171, 216 and 345 |
 | `tpl_type · circle` | station · TEMPLATED/tpl_type.json · candidates.circle | components/dashboard/tabs/CompatB1.jsx:206 (the cta form typed as a literal, the headline of the compatibility door) |
 | `image.dot_sign` | asset · /concept-arts/dots/dotf-{el}.png · InkDot · journey/inkDot.jsx | components/journey/journey.css:71 (the five plates embedded as data URIs for the wheel nodes) |
+| `code.journeyData.words_sheet` | station · TEMPLATED/tpl_journey.json · candidates.words_sheet | components/journey/journeyData.js:260 W_CORE (buildGlossary: core. The app reads this code copy until its B26 batch switches the screen.). components/journey/journeyData.js:263 W_CAT (buildGlossary: cat, the word Grow). components/journey/journeyData.js:264 W_FRIC (buildGlossary: fric, the word Release). components/journey/journeyData.js:270 (condGlossaryBody: cond, the Channel clause). components/journey/journeyData.js:272 (condGlossaryBody: cond, the Refill clause). components/journey/journeyData.js:273 (condGlossaryBody: cond_balanced). components/journey/journeyData.js:274 (condGlossaryBody: cond and cond_balanced, the definition line and the clause joined by a space). components/journey/JourneyStage.jsx:148 DEPTH_WORDS (seat, gate, decade, star, shown with the depth sections) |
 | `code.depthResolve.GLOSS` | station · GOD/\*.json · candidates.gloss | components/reading/depthResolve.js:43 GLOSS (The app reads this code copy until its B26 batch switches the screen.) |
 | `code.almanacResolve.LIFT_WORD` | code · components/dashboard/almanac/almanacResolve.js · LIFT_WORD | components/reading/chaptersResolve.js:30 LIFT_WORD (the same five words, read by Life Chapters) |
 | `code.compatMetrics.TIE_WORD` | code · engine/compatMetrics.js · TIE_WORD | engine/dayMetrics.js:65 (the same seven ties as verbs: binds, joins, clashes, punishes, harms, repeats, matches. The day facts read this one) |
@@ -1569,8 +1562,11 @@ The map holds one variable for one set of words, whatever the number of copies (
 | `code.k2.K2_FUNCTIONS` | station · FAMILY/\*.json · candidates.function_label | content/k2.js:33 K2_FUNCTIONS[].label (The app reads this code copy until its B26 batch switches the screen.). engine/almanac/index.js:37 FN_OF_FAMILY (what the Almanac reads) |
 | `code.MergedViews.pillOf` | code · components/journey/MergedViews.jsx · pillOf | components/journey/WheelMotion.jsx:69 VERB (the same three words for the wheel). components/journey/JourneyStage.jsx:515 to 518 (the result pill) |
 | `code.journeyData.EL_HZ` | station · ELEMENT/\*.json · candidates.han | components/journey/journeyData.js:30 EL_HZ (The app reads this code copy until its B26 batch switches the screen.). components/journey/EnergyJourney.jsx:25 HAN. components/journey/RunSequence.jsx:73 HAN |
+| `code.RunSequence.body_mind_line` | station · TEMPLATED/tpl_journey.json · candidates.body_mind_line | components/journey/RunSequence.jsx:246 (RunSequence, the Codex box: the two names in bold. The app reads this code copy until its B26 batch switches the screen.) |
 | `code.DomainsViews.claim` | station · TEMPLATED/tpl_domains.json · candidates.claim | components/journey/DomainsViews.jsx:72 claim (hubClaim: single, pair, even. The app reads this code copy until its B26 batch switches the screen.). components/journey/DepthViews.jsx:117 (single and pair in JSX, no full stop, the names in bold). components/journey/V5Views.jsx:164 (single and pair, no full stop). components/journey/JourneyStage.jsx:598 domains (v5Next.domains: single and pair, no full stop) |
 | `code.EnergyJourney.RelationMark` | station · FAMILY/\*.json · candidates.relation_mark | components/journey/EnergyJourney.jsx:193 said (the caption, and the core form at line 189. A mark between two energies that are not the core keeps its words in JSX. The app reads this code copy until its B26 batch switches the screen.) |
+| `code.journeyData.mechTitle` | station · TEMPLATED/tpl_journey.json · candidates.mech_title | components/journey/journeyData.js:658 mechTitle (buildElementScreen: core, other. The app reads this code copy until its B26 batch switches the screen.) |
+| `code.V5Views.AcrossChart` | station · TEMPLATED/tpl_journey.json · candidates.across_chart | components/journey/V5Views.jsx:268 (AcrossChart: decade_one, decade_many, the live build. The app reads this code copy until its B26 batch switches the screen.). components/journey/V5Views.jsx:267 (AcrossChart: decade_one_aged, decade_many_aged, under DP2). components/journey/V5Views.jsx:274 (AcrossChart: returns_one, returns_many). components/journey/V5Views.jsx:255 hits (AcrossChart: period_day, period_month, period_year) |
 | `code.archetypeSchema.ELEMENTS` | station · ELEMENT/\*.json · candidates.name | contract/archetypeSchema.js:52 ELEMENTS (the five names are keys of the contract and the engine, which keep them. Owner Q35: the station holds the words. The app reads this code copy until its B26 batch switches the screen.). components/journey/journeyData.js:29 EL_NAME (what the reading pages print). engine/calculator.js:32 STEM_ELEM (what the Almanac reads) |
 | `code.positions.DOMAIN_TAXONOMY` | code · content/positions.js · DOMAIN_TAXONOMY | engine/almanac/index.js:29 DOMAINS (what the Almanac reads) |
 | `code.depthResolve.rescue_label` | station · TEMPLATED/tpl_depth.json · candidates.rescue_label | components/reading/depthResolve.js resolveBlueprint rescue.label |
@@ -1588,6 +1584,7 @@ The map holds one variable for one set of words, whatever the number of copies (
 | `code.depthResolve.period_label` | station · TEMPLATED/tpl_domains.json · candidates.period_label | components/reading/depthResolve.js:93 decLabel (decade. The app reads this code copy until its B26 batch switches the screen.). components/reading/depthResolve.js:399 label (byDecade: decade_now). components/reading/depthResolve.js:402 label (byYear: year) |
 | `code.domainsResolve.notes` | station · TEMPLATED/tpl_domains.json · candidates.notes | components/reading/domainsResolve.js:185 notes (resolveDomains: later_none. The app reads this code copy until its B26 batch switches the screen.). components/reading/domainsResolve.js:186 notes (love_before35, love_from35). components/reading/domainsResolve.js:187 notes (later_none, all_open). components/reading/domainsResolve.js:188 notes (hour_with_seats, hour_no_seat) |
 | `code.DepthViews.domain_frames` | station · TEMPLATED/tpl_domains.json · candidates.frames | components/journey/DepthViews.jsx:268 (DomainPaper: eyebrow. The app reads this code copy until its B26 batch switches the screen.). components/journey/DepthViews.jsx:240 Door (DomainPaper: door). components/journey/DepthViews.jsx:258 Lock (DomainPaper: seats_lock). components/journey/DepthViews.jsx:281 lockPage (DomainPaper: decade_lock and decade_none). components/journey/DepthViews.jsx:282 lockPage (DomainPaper: year_lock and year_none). components/journey/DepthViews.jsx:182 (DomainScrolls: read). components/journey/DepthViews.jsx:293 (DomainReadingCards, the live page: eyebrow_caps). components/journey/DepthViews.jsx:315 (DomainReadingCards: seat_lock). components/journey/DepthViews.jsx:318 Lock (DomainReadingCards: seats_lock). components/journey/DepthViews.jsx:322 (DomainReadingCards: door, with " ›" after it). components/journey/DepthViews.jsx:327 (DomainReadingCards: decade_none). components/journey/DepthViews.jsx:329 Lock (DomainReadingCards: decade_lock). components/journey/DepthViews.jsx:333 (DomainReadingCards: year_none). components/journey/DepthViews.jsx:335 Lock (DomainReadingCards: year_lock). components/journey/JourneyStage.jsx:1619 (back, the domain view). components/journey/JourneyStage.jsx:1674 (back, the domain page) |
+| `code.JourneyStage.v5Next` | station · TEMPLATED/tpl_journey.json · candidates.next_chapters | components/journey/JourneyStage.jsx:599 chapters (v5Next.chapters. The app reads this code copy until its B26 batch switches the screen.). components/journey/V5Views.jsx:173 (the chapters tile: the same words in JSX, the decade after them). components/journey/DepthViews.jsx:135 (the chapters line: the same words in JSX, the chapter name in bold, the decade after them) |
 | `code.depthResolve.star_where` | station · TEMPLATED/tpl_stars.json · candidates.star_where | components/reading/depthResolve.js:106 gateWhere (gate, gate_now, gate_from. The app reads this code copy until its B26 batch switches the screen.). components/reading/depthResolve.js:125 where (resolveStars, several gates: the gate names joined by " · "). components/reading/depthResolve.js:152 where (resolveStars arriving: decade). components/reading/depthResolve.js:162 where (resolveStars arriving: decades) |
 | `code.DepthViews.stars_years_lock` | station · TEMPLATED/tpl_stars.json · candidates.years_lock | components/journey/DepthViews.jsx:403 Lock (StarsPaper. The app reads this code copy until its B26 batch switches the screen.). components/journey/DepthViews.jsx:456 Lock (the cards view) |
 | `code.dailyGuidance.ELEMENT_HOURS` | station · ELEMENT/\*.json · candidates.best_hours | content/dailyGuidance.js:141 ELEMENT_HOURS (The app reads this code copy until its B26 batch switches the screen.) |
@@ -1597,6 +1594,9 @@ The map holds one variable for one set of words, whatever the number of copies (
 | `code.AlmanacViews.also_touched` | code · components/dashboard/almanac/AlmanacViews.jsx · TopAreas · p.al-also | components/dashboard/almanac/AlmanacMonthB1.jsx:141. components/dashboard/almanac/AlmanacYearB2.jsx:315 |
 | `code.yearSign.YEAR_ANIMAL` | code · engine/almanac/yearSign.js · YEAR_ANIMAL | components/dashboard/almanac/AlmanacViews.jsx:299 (a second copy of the twelve names) |
 | `code.AlmanacViews.CUE` | code · components/dashboard/almanac/AlmanacViews.jsx · CUE | components/journey/DepthViews.jsx:218 (its own copy of Quiet, Open, Tested, Mixed, read by a domain page) |
+| `code.ChartResonanceScreen.ROUNDS` | station · TEMPLATED/tpl_hour_finder.json · candidates.rounds | components/dashboard/ChartResonanceScreen.jsx:37 ROUNDS (q and opts[].t: every question and answer. The tags stay in code. The app reads this code copy until its B26 batch switches the screen.) |
+| `code.ChartResonanceScreen.confNote` | station · TEMPLATED/tpl_hour_finder.json · candidates.conf_note | components/dashboard/ChartResonanceScreen.jsx:136 confNote (high, moderate, approximate. The app reads this code copy until its B26 batch switches the screen.) |
+| `code.ChartResonanceScreen.result_templates` | station · TEMPLATED/tpl_hour_finder.json · candidates.result | components/dashboard/ChartResonanceScreen.jsx:161 (the runner chip: runner. The app reads this code copy until its B26 batch switches the screen.). components/dashboard/ChartResonanceScreen.jsx:165 (the add button: add) |
 
 ### Keys, not content · 14 keys
 
@@ -1644,7 +1644,7 @@ These never change with the chart, so they are not variables. A page counts them
 ## M5 · The pages: index (was §9)
 
 <!-- GENERATED:datamap:pageindex START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 6d4ab0068d5c). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 8ba7b2ca98f3). Do not edit between the marks. -->
 
 139 pages and 1,077 fields. The tables of every page, one row a field in the form `[UI Field] - [Var] - [AXIS] × [Count]`, are in the generated companion [REA_03A](REA_03A_Data_Variable_Map_Pages.md). They are a file of their own so that each document stays small enough for github.com to render. This index lists every page by area, then in the order of the source. A page id names a page template, not a numbered page: a reading whose page count changes with the chart is one template for each kind of page.
 
@@ -1797,7 +1797,7 @@ These never change with the chart, so they are not variables. A page counts them
 ## M6 · Obsolete (was §8)
 
 <!-- GENERATED:datamap:obsolete START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 6d4ab0068d5c). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 8ba7b2ca98f3). Do not edit between the marks. -->
 
 273 rows: what the app holds and the new design does not use. Nothing here is deleted: the content stays where the row says it lives. Grouped by status. Reasons are quoted from the station as written. Nothing in this list is authored further until the owner rules on it.
 
