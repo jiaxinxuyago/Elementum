@@ -45,6 +45,7 @@ import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { twinTargets, twinOf, compareTwin, pivotNames, readBase, baseEntryOf, baseText, parseBaseEntry, wordHash, norm, firstWords, repoRel, encodeWord, isEditableWord, editableIndex, stepsOfKey, BASE_FILE, REPO, LOCKED_ROW } from './datamap/stationMd.mjs';
+import { driftLine, DRIFT_HEAD } from './datamap/lockBase.mjs';
 import { readWritten, filesUnder, hashOf, heldLines, RECORDS, HELD_WHAT_TO_DO, TEMPLATES, WRITTEN_FILE } from './datamap/written.mjs';
 import { copiesOf, missingCopies, copyLine } from './datamap/codeCopies.mjs';
 
@@ -80,6 +81,8 @@ const wordsIn = (s) => String(s).split(/\s+/).filter(Boolean).length;
 const base = readBase();
 const ix = await editableIndex();
 if (!ix.ok) { console.log(`✗ The data variable map could not be read, so a reading word cannot be told from a setting. Nothing was ${CHECK ? 'checked' : 'written'} (${ix.why}). Run node tools/build-data-var-map.mjs --check and mend the map.`); process.exit(1); }
+// a locked word changed in the JSON (B26 lock): named first. The content step of this run then refuses to build.
+if (!CHECK && ix.drift.length) { console.log(DRIFT_HEAD(ix.drift.length)); for (const d of ix.drift) console.log(driftLine(d)); console.log('  The md edits below are synced as usual. The content file is not built again until the locked words are put back.'); }
 const items = twinTargets().map((x) => {
   const text = fs.readFileSync(x.json, 'utf8');
   const t = JSON.parse(text);
@@ -143,7 +146,8 @@ if (CHECK) {
   // a copy whose exact place the tool cannot find is never counted as written: it is named, for the director to read by hand
   if (unverified.length) { console.log(`! ${unverified.length} ${unverified.length === 1 ? 'copy' : 'copies'} in code of a word written from an md twin cannot be verified: the place the audit or the map (source.also) names was not found. Not counted as written. The director reads ${unverified.length === 1 ? 'it' : 'each'} by hand:`); for (const m of unverified) console.log(copyLine(m)); }
   if (foreign.length) { console.log(`! ${foreign.length} ${foreign.length === 1 ? 'file' : 'files'} under by_axis/md or by_variable ${foreign.length === 1 ? 'was' : 'were'} not written by a tool (a note: no tool writes or removes ${foreign.length === 1 ? 'it' : 'them'}):`); for (const r of foreign) console.log(`    ${r.replace(`${TEMPLATES}/`, '')}`); }
-  if (written && !words.length && !other.length && baseOk && !changedPages.length && !missing.length && !unrecorded.length && !copies.length) { console.log(`The md twins agree with the station: ${items.length} twins, ${items.reduce((n, it) => n + it.tw.words.size, 0)} editable words, the sync base is current, every generated file is as a tool wrote it${args.includes('--no-code') ? '' : ', and every copy in code of a word written from an md twin that can be read at its place holds it'}.`); process.exit(0); }
+  const drift = ix.drift || [];
+  if (written && !words.length && !other.length && baseOk && !changedPages.length && !missing.length && !unrecorded.length && !copies.length && !drift.length) { console.log(`The md twins agree with the station: ${items.length} twins, ${items.reduce((n, it) => n + it.tw.words.size, 0)} editable words, the sync base is current, every generated file is as a tool wrote it${args.includes('--no-code') ? '' : ', and every copy in code of a word written from an md twin that can be read at its place holds it'}.`); process.exit(0); }
   if (words.length) {
     console.log(`✗ ${words.length} ${words.length === 1 ? 'word differs' : 'words differ'} between an md twin and its station JSON. Run ${SYNC} in Elementum_App: it writes an md edit into the JSON, brings the md up to a JSON edit, and stops on a word changed on both sides.`);
     for (const l of words) console.log(l);
@@ -164,6 +168,7 @@ if (CHECK) {
     for (const r of unrecorded) console.log(`    ${r.replace(`${TEMPLATES}/`, '')}`);
   }
   if (missing.length) { console.log(`✗ ${missing.length} generated ${missing.length === 1 ? 'file is' : 'files are'} missing. Run node tools/build-template-twins.mjs:`); for (const r of missing) console.log(`    ${r.replace(`${TEMPLATES}/`, '')}`); }
+  if (drift.length) { console.log(DRIFT_HEAD(drift.length)); for (const d of drift) console.log(driftLine(d)); }
   if (copies.length) {
     console.log(`✗ ${copies.length} ${copies.length === 1 ? 'copy' : 'copies'} in code of a word written from an md twin ${copies.length === 1 ? 'does' : 'do'} not hold it yet. The app shows the copy, so the word reaches a reader only when the director writes ${copies.length === 1 ? 'it' : 'them'} (it changes the live app). npm run check stays red until then:`);
     for (const m of copies) console.log(copyLine(m));

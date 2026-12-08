@@ -13,7 +13,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 | Station key | Variable | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Flags |
 |---|---|---|---|---|---|---|---|---|---|---|
-| `ELEMENT.name` | `code.archetypeSchema.ELEMENTS` | text.vocab | ELEMENT × 5 | 1 | 1 | 5 | 5 | 0 | live | NOT_IN_STATION |
+| `ELEMENT.name` | `code.archetypeSchema.ELEMENTS` | text.vocab | ELEMENT × 5 | 1 | 1 | 5 | 5 | 0 | live | none |
 
 Fields that draw `code.archetypeSchema.ELEMENTS`, each as `[UI Field] - [Var] - [AXIS] × [Count]`:
 

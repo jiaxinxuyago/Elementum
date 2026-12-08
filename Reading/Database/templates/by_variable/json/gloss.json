@@ -29,12 +29,8 @@
             "components/reading/depthResolve.js:43 GLOSS (The app reads this code copy until its B26 batch switches the screen.)"
           ]
         },
-        "flags": [
-          "NOT_IN_STATION"
-        ],
-        "flag_note": {
-          "NOT_IN_STATION": "The station holds the words (GOD · gloss, B26 batch S1) and the content file carries them. No code reads them yet: the app reads its code copy, listed under source.also, until its B26 batch switches the screen."
-        },
+        "flags": [],
+        "flag_note": {},
         "notes": "Ten glosses. Read by the draft lines of the resolvers and by the labels of Domains and the Blueprint. Dormant: it cannot show today and nobody needs to write for it. It waits behind the units of tpl_depth and tpl_domains: each use sits in the draft line of a unit that is written (depthResolve.js:232, 280, 298, 299, 387).",
         "pages": [],
         "new_since_beta1": true,

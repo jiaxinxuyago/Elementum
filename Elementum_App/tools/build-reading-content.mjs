@@ -38,6 +38,7 @@ import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { loadMap, MapError, TEXT_TYPES } from './datamap/load.mjs';
 import { buildTemplates } from './datamap/templates.mjs';
+import { lockDrift, driftLine, DRIFT_HEAD } from './datamap/lockBase.mjs';
 
 const APP = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const ROOT = path.resolve(APP, '..');
@@ -110,7 +111,7 @@ export function buildContent({ root = ROOT } = {}) {
   const digest = 'sha256:' + crypto.createHash('sha256').update(JSON.stringify(body)).digest('hex');
   const off = Object.fromEntries(Object.keys(outOfReach).sort().map((id) => [id, outOfReach[id].sort((a, b) => (JSON.stringify(a) < JSON.stringify(b) ? -1 : 1))]));
   const content = { about: ABOUT, format: FORMAT, counts: { variables: Object.keys(body).length, units: stats.units, out_of_reach: stats.out_of_reach }, digest, variables: body, out_of_reach: off };
-  return { content, text: JSON.stringify(content, null, 1) + '\n', stats };
+  return { content, text: JSON.stringify(content, null, 1) + '\n', stats, drift: lockDrift(map, files, root) };
 }
 
 // every unit of the file as [address, words]
@@ -148,7 +149,15 @@ if (isMain) {
     if (e instanceof ContentError || e instanceof MapError) { console.log(`✗ build-reading-content: ${e.message}`); process.exit(1); }
     throw e;
   }
-  const { content, text, stats } = built;
+  const { content, text, stats, drift } = built;
+  // a locked word (B26: the app still shows it from code) that is not as it was moved: the file is not written, so it
+  // keeps the words the app shows, and --check fails. Each word is named with its code file.
+  if (drift.length) {
+    console.log(DRIFT_HEAD(drift.length));
+    for (const d of drift) console.log(driftLine(d));
+    console.log(`  ${CONTENT_FILE} was not ${process.argv.includes('--check') ? 'checked further' : 'written'}.`);
+    process.exit(1);
+  }
   const say = `${content.counts.units} units of ${content.counts.variables} variables, ${(Buffer.byteLength(text) / 1e6).toFixed(2)} MB`;
   // a unit the map gives no member, or no cell of its own: the address is no longer clean. The unit is kept in the
   // file, every such unit is named, and the run and --check end with exit 1 (B29: the address stays clean).

@@ -28,12 +28,8 @@
             "content/dailyGuidance.js:141 ELEMENT_HOURS (The app reads this code copy until its B26 batch switches the screen.)"
           ]
         },
-        "flags": [
-          "NOT_IN_STATION"
-        ],
-        "flag_note": {
-          "NOT_IN_STATION": "The station holds the words (ELEMENT · best_hours, B26 batch S1) and the content file carries them. No code reads them yet: the app reads its code copy, listed under source.also, until its B26 batch switches the screen."
-        },
+        "flags": [],
+        "flag_note": {},
         "notes": "Mentor context under ruling 16: sent to the model and never drawn. 30 units: three windows an element, a time and a line each. Sent to the Mentor as bestHours (components/dashboard/consultantPayload.js:106) and never drawn.",
         "pages": [
           "guidance.mentor"

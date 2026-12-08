@@ -27,6 +27,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
+import { shownFromCode } from './load.mjs';
+export { shownFromCode };
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 export const REPO = path.resolve(__dirname, '../../..');
@@ -370,13 +372,6 @@ export { rel as repoRel };
 // source.also, the code places the app still reads its words from. Until its screen reads the content file (its R, E or
 // J batch takes those places out of source.also), an edit in the md would never reach a reader, so its words are
 // read-only in the twin and the sync refuses an edit. The lock comes off by itself when source.also names no code file.
-const CODE_FILE = /^([\w./-]+\.(?:jsx|mjs|js))(?=[:\s,]|$)/;
-export function shownFromCode(v) {
-  if (!v || typeof v.id !== 'string' || !v.id.startsWith('code.') || !v.source || v.source.kind !== 'station' || !Array.isArray(v.source.also)) return [];
-  const files = [];
-  for (const x of v.source.also) { const m = CODE_FILE.exec(String(x).trim()); if (m && !files.includes(`Elementum_App/src/${m[1]}`)) files.push(`Elementum_App/src/${m[1]}`); }
-  return files;
-}
 export const lockedReason = (files) => `still shown from ${files.join(', ')}, editable once its screen reads the content file`;
 export const LOCKED_ROW = /^\| `((?:[^`\\]|\\.)+)` · read-only: still shown from (.+?), editable once its screen reads the content file \|/;
 
@@ -406,9 +401,11 @@ export async function editableIndex(root = REPO) {
       }
     }
     const relOf = (jsonAbs) => path.relative(root, jsonAbs).split(path.sep).join('/');
-    return { ok: true, of: (jsonAbs) => by.get(relOf(jsonAbs)) || new Set(), locked: (jsonAbs) => lock.get(relOf(jsonAbs)) || new Map(), variableAt: (jsonAbs, key) => at.get(`${relOf(jsonAbs)}|${key}`) || null };
+    const { lockDrift } = await import('./lockBase.mjs');
+    const drift = lockDrift(map, files, root);
+    return { ok: true, drift, of: (jsonAbs) => by.get(relOf(jsonAbs)) || new Set(), locked: (jsonAbs) => lock.get(relOf(jsonAbs)) || new Map(), variableAt: (jsonAbs, key) => at.get(`${relOf(jsonAbs)}|${key}`) || null };
   } catch (e) {
-    return { ok: false, why: String((e && e.message) || e).split('\n')[0], of: () => new Set(), locked: () => new Map(), variableAt: () => null };
+    return { ok: false, why: String((e && e.message) || e).split('\n')[0], drift: [], of: () => new Set(), locked: () => new Map(), variableAt: () => null };
   }
 }
 // The steps of an address: units["a.b"] -> ['units', 'a.b'], gifts[0].phrase -> ['gifts', 0, 'phrase'].

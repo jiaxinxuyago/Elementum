@@ -13,7 +13,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 | Station key | Variable | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Flags |
 |---|---|---|---|---|---|---|---|---|---|---|
-| `FAMILY.family_noun` | `code.depthResolve.FAMILY_NOUN` | text.vocab | FAMILY × 5 | 1 | 1 | 5 | 5 | 0 | live | AXIS_CHANGED, NOT_IN_STATION |
+| `FAMILY.family_noun` | `code.depthResolve.FAMILY_NOUN` | text.vocab | FAMILY × 5 | 1 | 1 | 5 | 5 | 0 | live | AXIS_CHANGED |
 
 Fields that draw `code.depthResolve.FAMILY_NOUN`, each as `[UI Field] - [Var] - [AXIS] × [Count]`:
 

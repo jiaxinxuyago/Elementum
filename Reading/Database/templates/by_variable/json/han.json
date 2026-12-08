@@ -30,12 +30,8 @@
             "components/journey/RunSequence.jsx:73 HAN"
           ]
         },
-        "flags": [
-          "NOT_IN_STATION"
-        ],
-        "flag_note": {
-          "NOT_IN_STATION": "The station holds the words (ELEMENT · han, B26 batch S1) and the content file carries them. No code reads them yet: the app reads its code copy, listed under source.also, until its B26 batch switches the screen."
-        },
+        "flags": [],
+        "flag_note": {},
         "notes": "One id for the character of an element wherever a page prints it. The five characters are typed in three tables. The two pages that draw them read their own copies (HAN), not this table.",
         "pages": [
           "reading.dm.core",

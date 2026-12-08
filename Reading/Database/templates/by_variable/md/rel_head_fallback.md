@@ -13,7 +13,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 | Station key | Variable | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Flags |
 |---|---|---|---|---|---|---|---|---|---|---|
-| `FAMILY.rel_head_fallback` | `code.journeyData.REL_HEAD_FALLBACK` | text.template | FAMILY × 5 | 1 | 1 | 5 | 5 | 0 | dormant | AXIS_CHANGED, NOT_IN_STATION |
+| `FAMILY.rel_head_fallback` | `code.journeyData.REL_HEAD_FALLBACK` | text.template | FAMILY × 5 | 1 | 1 | 5 | 5 | 0 | dormant | AXIS_CHANGED |
 
 Fields that draw `code.journeyData.REL_HEAD_FALLBACK`, each as `[UI Field] - [Var] - [AXIS] × [Count]`:
 

@@ -45,18 +45,20 @@ if (argv[0] === '--adopt') {
   Object.assign(before, prev?.candidates?.units || {});
   const retired = Object.entries(before).filter(([k, t]) => units[k] !== t).map(([k, t]) => ({ key: k, text: t, replaced_by: units[k] ? 'batch ' + path.basename(dir) : '', why, date: today }));
   const rel = path.relative(ROOT, dir);
-  // Every key this tool does not own is kept as it is, in its place (B26 S3, 8 December 2026): the top-level fields of
-  // the file other than those written below, and every candidates key but units and __ore (star_where and years_lock,
-  // the words of code.depthResolve.star_where and code.DepthViews.stars_years_lock, are read by the content file).
-  const doc = {
-    ...(prev || {}),
+  // Every key this tool does not own is kept as it is, in its place (B26 S3, 8 December 2026): every candidates key but
+  // units and __ore (star_where and years_lock, the words of code.depthResolve.star_where and
+  // code.DepthViews.stars_years_lock, are read by the content file). A station that exists keeps its own header as it
+  // is, every path of its sources included (the round 2 check): the handoff is named in the provenance row. The tool
+  // writes a header only for a new file.
+  const candidates = { ...(prev?.candidates || {}), units: sorted, __ore: { ...(prev?.candidates?.__ore || {}), retired: [...(prev?.candidates?.__ore?.retired || []), ...retired] } };
+  const row = { adopted_from: rel, files, count: Object.keys(sorted).length, retired: retired.length, date: today, ruling: why, gate: rel + '/gate.mjs --all PASS' };
+  const doc = prev ? { ...prev, candidates, $provenance: [...(prev.$provenance || []), row] } : {
     $archetype: 'tpl_stars', axis: 'TEMPLATED', key: 'tpl_stars',
     canonical_name: 'STARS (神煞): the guests who visit your gates, read by star, gate and tense',
     construct: 'Station-only (owner round 9 v5, all A, 2026-11-14): 19 stars as guests (N0: two-word names). Each star has a tense-free chip line, a line and a reading for each decade it visits with (now, coming), a year unit true for any of the next five years, and a reading for each gate it can visit by the reader\'s tense (S3, S8). Readings say what the guest gives, its cost and where it works best (P3), with the gate in words (G1 ages), no events, no advice. Two Empty Seat notes (S4).',
     candidate_note: 'Owner-ruled 2026-11-14 (round 9 v5: N0, G0, C0, N13, P3, L1, N1–N19, H1–H10, S1–S10 all A).',
     sources: ['ComparativeAnalysis/Handoffs/2026-10-19-stars-content/03_RULINGS.md', rel + '/BRIEF.md'],
-    candidates: { ...(prev?.candidates || {}), units: sorted, __ore: { ...(prev?.candidates?.__ore || {}), retired: [...(prev?.candidates?.__ore?.retired || []), ...retired] } },
-    $provenance: [...(prev?.$provenance || []), { adopted_from: rel, files, count: Object.keys(sorted).length, retired: retired.length, date: today, ruling: why, gate: rel + '/gate.mjs --all PASS' }],
+    candidates, $provenance: [row],
   };
   fs.writeFileSync(ST, JSON.stringify(doc, null, 2) + '\n');
   console.log(`station: wrote ${Object.keys(sorted).length} units to TEMPLATED/tpl_stars.json (${retired.length} earlier texts into __ore)`);

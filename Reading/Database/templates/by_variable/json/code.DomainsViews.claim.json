@@ -27,12 +27,10 @@
       ]
     },
     "flags": [
-      "AXIS_CHANGED",
-      "NOT_IN_STATION"
+      "AXIS_CHANGED"
     ],
     "flag_note": {
-      "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
-      "NOT_IN_STATION": "The station holds the words since B26 S3 (8 December 2026), TEMPLATED/tpl_domains.json, candidates.claim. No code reads them yet: the app reads its own copy (source.also) until the B26 batch of its file."
+      "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
     },
     "notes": "Slots: one or two names of parts of life (DOMAIN 8). Three sentence forms: one part, two parts, and spread evenly. The sentence is typed in four files. B26 S3 (8 December 2026): the words moved into the station, read from the code: 3 units, each a form (even, pair, single). Every code place that still holds them: source.also. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/journey/DomainsViews.jsx (claim, line 72), and components/journey/DepthViews.jsx:117, and components/journey/V5Views.jsx:164, and components/journey/JourneyStage.jsx:596 (v5Next.domains).",
     "pages": [

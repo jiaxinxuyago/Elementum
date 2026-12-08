@@ -28,12 +28,8 @@
             "content/reading/facesContent.js:73 PERSONA_READING (The app reads this code copy until its B26 batch switches the screen.)"
           ]
         },
-        "flags": [
-          "NOT_IN_STATION"
-        ],
-        "flag_note": {
-          "NOT_IN_STATION": "The station holds the words (GOD · persona_reading, B26 batch S1) and the content file carries them. No code reads them yet: the app reads its code copy, listed under source.also, until its B26 batch switches the screen."
-        },
+        "flags": [],
+        "flag_note": {},
         "notes": "Lede tail, r, pull and x lines for each god, 50 units. Sent to the Mentor by consultantPayload.js:155 and never drawn (ruling 16).",
         "pages": [
           "guidance.mentor"

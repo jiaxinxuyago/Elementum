@@ -13,7 +13,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 | Station key | Variable | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Flags |
 |---|---|---|---|---|---|---|---|---|---|---|
-| `FAMILY.day_relation` | `code.dailyGuidance.RELATIONS` | text.reading | FAMILY × 5 | 8 | 1 | 40 | 40 | 0 | live | AXIS_CHANGED, NOT_IN_STATION |
+| `FAMILY.day_relation` | `code.dailyGuidance.RELATIONS` | text.reading | FAMILY × 5 | 8 | 1 | 40 | 40 | 0 | live | AXIS_CHANGED |
 
 Fields that draw `code.dailyGuidance.RELATIONS`, each as `[UI Field] - [Var] - [AXIS] × [Count]`:
 

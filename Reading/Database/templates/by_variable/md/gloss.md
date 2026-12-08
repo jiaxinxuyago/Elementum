@@ -13,7 +13,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 | Station key | Variable | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Flags |
 |---|---|---|---|---|---|---|---|---|---|---|
-| `GOD.gloss` | `code.depthResolve.GLOSS` | text.vocab | GOD × 10 | 1 | 1 | 10 | 10 | 0 | dormant | NOT_IN_STATION |
+| `GOD.gloss` | `code.depthResolve.GLOSS` | text.vocab | GOD × 10 | 1 | 1 | 10 | 10 | 0 | dormant | none |
 
 Fields that draw `code.depthResolve.GLOSS`, each as `[UI Field] - [Var] - [AXIS] × [Count]`:
 

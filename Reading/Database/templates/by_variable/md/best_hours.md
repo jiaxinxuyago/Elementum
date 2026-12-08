@@ -13,7 +13,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 | Station key | Variable | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Flags |
 |---|---|---|---|---|---|---|---|---|---|---|
-| `ELEMENT.best_hours` | `code.dailyGuidance.ELEMENT_HOURS` | text.vocab | ELEMENT × 5 | 6 | 1 | 30 | 30 | 0 | live | NOT_IN_STATION |
+| `ELEMENT.best_hours` | `code.dailyGuidance.ELEMENT_HOURS` | text.vocab | ELEMENT × 5 | 6 | 1 | 30 | 30 | 0 | live | none |
 
 Fields that draw `code.dailyGuidance.ELEMENT_HOURS`, each as `[UI Field] - [Var] - [AXIS] × [Count]`:
 
