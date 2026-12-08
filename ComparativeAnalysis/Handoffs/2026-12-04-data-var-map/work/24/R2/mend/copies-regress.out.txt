@@ -1,0 +1,113 @@
+Judgements (one per word and copy):
+  old: {"same word: holds":402,"changed word: differs":405,"same word: cannot verify":3146,"changed word: cannot verify":3146,"same word: differs":3}
+  new: {"same word: holds":3408,"changed word: differs":3408,"same word: cannot verify":456,"changed word: cannot verify":456}
+By variable, a changed word (what an owner edit would give), old -> new:
+  CONDITION.term (3 words): {"differs":1,"cannot verify":2} -> {"differs":3}
+  CONDITION.defline (3 words): {"cannot verify":3} -> {"differs":3}
+  CONDITION.fold_verdict (3 words): {"cannot verify":3} -> {"differs":3}
+  CONDITION.reading (55 words): {"cannot verify":55} -> {"differs":55}
+  CONDITION.run_line (3 words): {"cannot verify":3} -> {"differs":3}
+  CONDITION.run_short (3 words): {"cannot verify":3} -> {"differs":3}
+  CONDITION.run_headline (3 words): {"cannot verify":3} -> {"differs":3}
+  CONDITION.appr_tail (2 words): {"cannot verify":2} -> {"differs":2}
+  ELEMENT_GOD.adj_chips (300 words): {"cannot verify":300} -> {"differs":300}
+  ELEMENT_GOD.fn_reading (1300 words): {"cannot verify":1300} -> {"differs":1300}
+  ELEMENT_GOD.edge (250 words): {"cannot verify":250} -> {"differs":250}
+  ELEMENT_PAIR.mechanism (100 words): {"cannot verify":100} -> {"differs":100}
+  ELEMENT_PAIR.function (175 words): {"cannot verify":175} -> {"differs":175}
+  ELEMENT_PAIR.cta_verdict (25 words): {"differs":25} -> {"differs":25}
+  ELEMENT_PAIR.carry (330 words): {"cannot verify":330} -> {"differs":330}
+  ELEMENT_PAIR.carry_yin (53 words): {"cannot verify":53} -> {"differs":53}
+  ELEMENT_PAIR.mechanism_yin (46 words): {"cannot verify":46} -> {"differs":46}
+  ELEMENT_PAIR.head (25 words): {"differs":25} -> {"differs":25}
+  ELEMENT_PAIR.head_yin (25 words): {"differs":25} -> {"differs":25}
+  ELEMENT_PAIR.story (25 words): {"differs":25} -> {"differs":25}
+  ELEMENT_PAIR.story_yin (25 words): {"differs":25} -> {"differs":25}
+  FUNCTION_METRICS.bars (50 words): {"cannot verify":50} -> {"cannot verify":50}
+  GOD.persona_name (10 words): {"differs":10} -> {"differs":10}
+  GOD.adj_catalyst (30 words): {"differs":30} -> {"differs":30}
+  GOD.adj_friction (30 words): {"differs":30} -> {"differs":30}
+  POSITION.domains (160 words): {"cannot verify":160} -> {"differs":160}
+  STEM.archetype_name (10 words): {"differs":30} -> {"differs":30}
+  STEM.manifesto (10 words): {"differs":10} -> {"differs":10}
+  STEM.inscription (10 words): {"differs":10} -> {"differs":10}
+  STEM.stem_keywords (30 words): {"cannot verify":30} -> {"differs":30}
+  STEM.dm_claims (20 words): {"cannot verify":20} -> {"differs":20}
+  STEM.dm_mechanism (10 words): {"differs":10} -> {"differs":10}
+  STEM.yourNature_desc (10 words): {"differs":10} -> {"differs":10}
+  STEM.dm_overview (10 words): {"differs":10} -> {"differs":10}
+  STEM.ladder (63 words): {"differs":63} -> {"differs":63}
+  STEM_BAND.yourNature_desc (30 words): {"differs":30} -> {"differs":30}
+  TG_PATTERN.name_zh (9 words): {"differs":9} -> {"differs":9}
+  TG_PATTERN.name_en (9 words): {"differs":9} -> {"differs":9}
+  TG_PATTERN.fused_line (9 words): {"differs":18} -> {"differs":18}
+  REMEDY.term (2 words): {"cannot verify":2} -> {"cannot verify":2}
+  tpl_codex_tests · score (1 words): {"cannot verify":1} -> {"cannot verify":1}
+  tpl_codex_tests · reason (4 words): {"cannot verify":4} -> {"cannot verify":4}
+  tpl_codex_tests · season (3 words): {"cannot verify":3} -> {"cannot verify":3}
+  tpl_codex_tests · root (2 words): {"cannot verify":2} -> {"cannot verify":2}
+  tpl_codex_tests · allies (2 words): {"cannot verify":2} -> {"cannot verify":2}
+  tpl_compat · pairs (45 words): {"cannot verify":45} -> {"cannot verify":45}
+  tpl_compat · teaser (5 words): {"cannot verify":5} -> {"cannot verify":5}
+  tpl_cycle_line · relation_labels (5 words): {"cannot verify":5} -> {"cannot verify":5}
+  code.journeyData.REL_HEAD_FALLBACK (5 words): {} -> {"differs":5}
+  tpl_ladder · naming_footnote (1 words): {"cannot verify":1} -> {"cannot verify":1}
+  tpl_ladder · model_heading (1 words): {"cannot verify":1} -> {"cannot verify":1}
+  tpl_ladder · model_close (1 words): {"cannot verify":1} -> {"cannot verify":1}
+  tpl_ladder · element_heading (5 words): {"cannot verify":5} -> {"cannot verify":5}
+  tpl_ladder · function_plain (5 words): {"cannot verify":5} -> {"cannot verify":5}
+  tpl_ladder · function_short (5 words): {"cannot verify":5} -> {"cannot verify":5}
+  tpl_ladder · nature_pair (20 words): {"cannot verify":20} -> {"cannot verify":20}
+  tpl_ladder · in_you (25 words): {"cannot verify":25} -> {"cannot verify":25}
+  tpl_ladder · notice (15 words): {"cannot verify":15} -> {"cannot verify":15}
+  tpl_ladder · try (15 words): {"cannot verify":15} -> {"cannot verify":15}
+  tpl_ladder · condition (9 words): {"cannot verify":9} -> {"cannot verify":9}
+  tpl_ladder · mode_plain (5 words): {"cannot verify":5} -> {"cannot verify":5}
+  tpl_ladder · need_phrase (5 words): {"cannot verify":5} -> {"cannot verify":5}
+  tpl_ladder · circle_close (1 words): {"cannot verify":1} -> {"cannot verify":1}
+  tpl_ladder · need_pattern (1 words): {"cannot verify":1} -> {"cannot verify":1}
+  tpl_ladder · bridge (2 words): {"cannot verify":2} -> {"cannot verify":2}
+  tpl_ladder · try_bridged (10 words): {"cannot verify":10} -> {"cannot verify":10}
+  tpl_now_line · fn_clause (12 words): {"cannot verify":12} -> {"cannot verify":12}
+  tpl_now_line · core (3 words): {"cannot verify":3} -> {"cannot verify":3}
+  tpl_now_line · volume_clause (5 words): {"cannot verify":5} -> {"cannot verify":5}
+  tpl_rx_ribbon · pattern (1 words): {"cannot verify":1} -> {"cannot verify":1}
+  tpl_rx_ribbon · clauses (2 words): {"cannot verify":2} -> {"cannot verify":2}
+  tpl_type · name (1 words): {"cannot verify":1} -> {"cannot verify":1}
+  tpl_type · pattern (1 words): {"cannot verify":1} -> {"cannot verify":1}
+  tpl_type · mode (5 words): {"cannot verify":5} -> {"cannot verify":5}
+  tpl_type · needs (7 words): {"cannot verify":7} -> {"cannot verify":7}
+  tpl_type · circle (3 words): {"cannot verify":6} -> {"cannot verify":6}
+  code.depthResolve.GLOSS (10 words): {} -> {"differs":10}
+  code.depthResolve.stars_claim (4 words): {} -> {"cannot verify":4}
+  code.chaptersResolve.claim (4 words): {} -> {"cannot verify":4}
+  code.dailyGuidance.RELATIONS (40 words): {} -> {"differs":35,"cannot verify":5}
+  code.facesContent.PERSONA_READING (50 words): {} -> {"differs":50}
+  code.archetypeSource.STEM_CARD_DATA.elementIntro (20 words): {"cannot verify":20} -> {"differs":20}
+  code.k2.K2_FUNCTIONS (5 words): {} -> {"differs":10}
+  code.journeyData.EL_HZ (5 words): {} -> {"differs":15}
+  code.DomainsViews.claim (3 words): {} -> {"cannot verify":12}
+  code.EnergyJourney.RelationMark (5 words): {} -> {"cannot verify":5}
+  code.archetypeSchema.ELEMENTS (5 words): {} -> {"differs":10,"cannot verify":5}
+  code.depthResolve.rescue_label (2 words): {} -> {"cannot verify":2}
+  code.depthResolve.missing_label (7 words): {} -> {"cannot verify":7}
+  code.chaptersResolve.FN_WORD (5 words): {} -> {"differs":5}
+  code.chaptersResolve.decade_label (2 words): {} -> {"cannot verify":2}
+  code.ChaptersViews.year_head (3 words): {} -> {"cannot verify":3}
+  code.ChaptersViews.years_lock (1 words): {} -> {"cannot verify":2}
+  code.chaptersResolve.brings (3 words): {} -> {"cannot verify":3}
+  code.depthResolve.domain_intro (9 words): {} -> {"cannot verify":18}
+  code.DepthViews.seatHead (3 words): {} -> {"cannot verify":3}
+  code.depthResolve.seat_meta (6 words): {} -> {"cannot verify":6}
+  code.depthResolve.gap_label (1 words): {} -> {"cannot verify":1}
+  code.depthResolve.period_label (3 words): {} -> {"cannot verify":6}
+  code.domainsResolve.notes (6 words): {} -> {"cannot verify":6}
+  code.DepthViews.domain_frames (11 words): {} -> {"cannot verify":22}
+  code.depthResolve.star_where (5 words): {} -> {"cannot verify":10}
+  code.DepthViews.stars_years_lock (1 words): {} -> {"cannot verify":1}
+  code.dailyGuidance.ELEMENT_HOURS (30 words): {} -> {"cannot verify":30}
+  code.depthResolve.FAMILY_NOUN (5 words): {} -> {"differs":5}
+  code.depthResolve.shareWords (4 words): {} -> {"cannot verify":4}
+  code.depthResolve.WHEN (7 words): {} -> {"cannot verify":7}
+Words whose judgement moved: 3111. Lost (held or differed before, not now): 0
+New judgements that say a copy differs while it holds the station word: 0

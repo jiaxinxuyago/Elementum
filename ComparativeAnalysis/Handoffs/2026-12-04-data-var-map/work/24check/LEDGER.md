@@ -19,3 +19,4 @@
 - builders' notes read after own checks: they match; they do not test the JSON hand-edit bypass.
 - bypass result: npm run check exit 0 with FAMILY/core.json fn_word hand-edited ("your own energy, checker"). The content file carried the new word, the app code still "your own energy": words.mjs on that tree finds 1 difference. The lock covers only md edits. Should fix.
 - worktrees removed. CHECK.md written.
+- RE-CHECK: worktree scratchpad/wtM at 24c63495 (remove at end)

@@ -56,3 +56,7 @@ Proof:
 - Gates: eslint 0 errors (91 warnings), `npm run check` exit 0, the four map steps (the third writes 0), the content check current, the live build byte for byte main's.
 
 Still "cannot verify" among the S1 words (named by the check, not counted as written): the RELATIONS narrative (a function in code), RelationMark (built in JSX), ELEMENT_HOURS (a pair in code, a record in the station), and `STEM_ELEM` for the element names (keyed by stem).
+
+## Later (R2 mends, 8 December)
+
+NOT_IN_STATION is off the twelve records now. One rule for all 32 switched records, from the round 2 check: the words are in the station, and `source.also` with the lock and its `lock_base` says the app still reads code. See work/24/R2/SUMMARY.md.

@@ -1,0 +1,37 @@
+variables.json: 33 records switched (S1 12, S2 10, S3 11), others equal main: 326
+station JSON and tool files equal to their batch head: 36 of 39
+PROBLEMS:
+  code.journeyData.REL_HEAD_FALLBACK: merged record differs from S1
+  code.depthResolve.GLOSS: merged record differs from S1
+  code.dailyGuidance.RELATIONS: merged record differs from S1
+  code.facesContent.PERSONA_READING: merged record differs from S1
+  code.archetypeSource.STEM_CARD_DATA.elementIntro: merged record differs from S1
+  code.k2.K2_FUNCTIONS: merged record differs from S1
+  code.journeyData.EL_HZ: merged record differs from S1
+  code.EnergyJourney.RelationMark: merged record differs from S1
+  code.archetypeSchema.ELEMENTS: merged record differs from S1
+  code.chaptersResolve.FN_WORD: merged record differs from S1
+  code.dailyGuidance.ELEMENT_HOURS: merged record differs from S1
+  code.depthResolve.FAMILY_NOUN: merged record differs from S1
+  code.depthResolve.stars_claim: merged record differs from S2
+  code.chaptersResolve.claim: merged record differs from S2
+  code.depthResolve.rescue_label: merged record differs from S2
+  code.depthResolve.missing_label: merged record differs from S2
+  code.chaptersResolve.decade_label: merged record differs from S2
+  code.ChaptersViews.year_head: merged record differs from S2
+  code.ChaptersViews.years_lock: merged record differs from S2
+  code.chaptersResolve.brings: merged record differs from S2
+  code.depthResolve.shareWords: merged record differs from S2
+  code.depthResolve.WHEN: merged record differs from S2
+  code.DomainsViews.claim: merged record differs from S3
+  code.depthResolve.domain_intro: merged record differs from S3
+  code.DepthViews.seatHead: merged record differs from S3
+  code.depthResolve.seat_meta: merged record differs from S3
+  code.depthResolve.gap_label: merged record differs from S3
+  code.depthResolve.period_label: merged record differs from S3
+  code.domainsResolve.notes: merged record differs from S3
+  code.DepthViews.domain_frames: merged record differs from S3
+  code.depthResolve.star_where: merged record differs from S3
+  code.DepthViews.stars_years_lock: merged record differs from S3
+  Elementum_App/tools/sync-md-to-station.mjs: differs from S1 head
+  Elementum_App/tools/build-stars-content.mjs: differs from S3 head

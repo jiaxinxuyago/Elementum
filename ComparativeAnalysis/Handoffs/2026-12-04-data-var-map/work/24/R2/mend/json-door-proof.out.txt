@@ -1,0 +1,31 @@
+== FAMILY/core.json candidates.fn_word changed by hand: "your own energy" -> "your own energy, checker"
+== sync
+✗ 1 locked word in the station is not as moved from code (B26 lock). The app still shows the code's words, so the content file keeps them as they were:
+  FAMILY/core.json · fn_word (code.chaptersResolve.FN_WORD): the station word "your own energy, checker" is not the word that was moved from code. The app still shows this word from Elementum_App/src/components/reading/chaptersResolve.js. Put the word back as it was moved. It can change once its screen reads the content file (its B26 batch takes the code place out of source.also, and lock_base with it).
+  The md edits below are synced as usual. The content file is not built again until the locked words are put back.
+✗ 1 locked word in the station is not as moved from code (B26 lock). The app still shows the code's words, so the content file keeps them as they were:
+  FAMILY/core.json · fn_word (code.chaptersResolve.FN_WORD): the station word "your own energy, checker" is not the word that was moved from code. The app still shows this word from Elementum_App/src/components/reading/chaptersResolve.js. Put the word back as it was moved. It can change once its screen reads the content file (its B26 batch takes the code place out of source.also, and lock_base with it).
+  Elementum_App/src/content/reading-content.json was not written.
+0 words written and 0 rows marked to write filled, in 0 station files.
+✗ A step ended with exit 1: tools/build-reading-content.mjs. See above.
+sync exit 1
+== the content file: before cca1bd1acbde6fac, after cca1bd1acbde6fac
+   unit(code.chaptersResolve.FN_WORD, body): {"-":{"-":"your own energy"}}
+== build-reading-content.mjs --check
+✗ 1 locked word in the station is not as moved from code (B26 lock). The app still shows the code's words, so the content file keeps them as they were:
+  FAMILY/core.json · fn_word (code.chaptersResolve.FN_WORD): the station word "your own energy, checker" is not the word that was moved from code. The app still shows this word from Elementum_App/src/components/reading/chaptersResolve.js. Put the word back as it was moved. It can change once its sc
+  Elementum_App/src/content/reading-content.json was not checked further.
+exit 1
+== sync --check
+✗ 1 locked word in the station is not as moved from code (B26 lock). The app still shows the code's words, so the content file keeps them as they were:
+  FAMILY/core.json · fn_word (code.chaptersResolve.FN_WORD): the station word "your own energy, checker" is not the word that was moved from code. The app still shows this word from Elementum_App/src/components/reading/chaptersResolve.js. Put the word back as it was moved. It can change once its screen reads the content file (its B26 batch takes the code place out of source.also, and lock_base wi
+exit 1
+== npm run check
+✖ 91 problems (0 errors, 91 warnings)
+✗ 1 locked word in the station is not as moved from code (B26 lock). The app still shows the code's words, so the content file keeps them as they were:
+  FAMILY/core.json · fn_word (code.chaptersResolve.FN_WORD): the station word "your own energy, checker" is not the word that was moved from code. The app still shows this word from Elementum_App/src/components/reading/chaptersResolve.js. Put the word back as it was moved. It can change once its sc
+npm check exit 1
+== a lock base with no lock: the code places taken out of one record, lock_base left
+  a lock base with no lock: 1
+    code.chaptersResolve.FN_WORD: source.also names no code file the app reads, so the lock is off: take lock_base out of the record
+load exit 1

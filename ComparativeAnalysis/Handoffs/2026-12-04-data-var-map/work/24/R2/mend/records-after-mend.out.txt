@@ -1,0 +1,2 @@
+records equal to their batch less the mend: 33, lock base words: 270
+PASS

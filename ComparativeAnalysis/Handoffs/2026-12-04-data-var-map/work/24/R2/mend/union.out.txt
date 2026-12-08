@@ -1,0 +1,6 @@
+S1: 12 variables, 185 units in its own head (its proof: 185), equal in the merged file: 12 of 12
+S2: 10 variables, 37 units in its own head (its proof: 37), equal in the merged file: 10 of 10
+S3: 10 variables, 48 units in its own head (its proof: 48), equal in the merged file: 10 of 10
+added on the merged stack: 32 variables, 270 units, not from a batch: 0
+main variables unchanged: 194 of 194 (7610 units)
+PASS

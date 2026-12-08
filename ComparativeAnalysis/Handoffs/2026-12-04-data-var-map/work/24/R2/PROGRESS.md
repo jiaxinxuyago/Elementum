@@ -8,3 +8,7 @@
 - 270 words of 32 variables locked (S1 185, S2 37, S3 48). Editable words 8,089 to 7,819.
 - Proofs in lock/: lock-proof.out.txt, lock-proof-alone.out.txt, batch proofs, union, hand-kept, copies-regress, tools proofs. Gates: npm-check.log exit 0, map steps wrote 0, dist-diff.txt empty.
 - origin/main moved to 2fdc30a6 (notes only). The stack stays on 182b0eec.
+- Check of round 2 (work/24check/CHECK.md): PASS WITH NOTES. Mends asked: lock base from the JSON side, one flag rule, stars header, the J batch list.
+- Rebased on origin/main dd8d1bcc (notes only). Stack: d3cc1719 e65eb85e (S1), 9f8c99a9 6b78335e (S2), f2c10adf 92ff744a (S3), ffa86af3 (lock), 24c63495 (mends).
+- Mend proofs and gates in mend/. All pass. Content file unchanged by the mends.
+- A slip: a shell variable left empty wrote a stray file /ids.txt (the list of the 32 ids, 988 bytes) outside the repo. The safety check refused its removal. It is harmless. Remove by hand.
