@@ -9951,16 +9951,19 @@
       "axis": "TEMPLATED",
       "count": 1,
       "shown_as": "TEMPLATED × 1",
-      "forms": 1,
-      "form_axis": null,
+      "forms": 4,
+      "form_axis": "PART",
       "alternates": 1,
-      "units": 1,
-      "written": 1,
+      "units": 4,
+      "written": 4,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "components/reading/depthResolve.js",
-        "key": "resolveStars · claim"
+        "kind": "station",
+        "path": "TEMPLATED/tpl_depth.json",
+        "key": "candidates.stars_claim",
+        "also": [
+          "components/reading/depthResolve.js resolveStars claim (labelled \"TEMPLATED tpl_depth · stars.claim\")"
+        ]
       },
       "pages": [
         "guidance.chapters.chapter",
@@ -9971,14 +9974,12 @@
         "guidance.stars.open"
       ],
       "flags": [
-        "AXIS_CHANGED",
-        "NOT_IN_STATION"
+        "AXIS_CHANGED"
       ],
       "flag_note": {
-        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
-        "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
+        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
-      "notes": "Built in code and labelled with the key \"TEMPLATED tpl_depth · stars.claim\", which no station file holds. main run: drawn for every chart."
+      "notes": "Station since 2026-12-08 (B26 S2): TEMPLATED/tpl_depth.json candidates.stars_claim. Four whole sentences: one guest or many, with or without the helper clause. {Count} is the number word. The app builds the same words in code (source.also) until batch R8 of B26 reads them from the content file. Main run: drawn for every chart."
     },
     {
       "id": "code.chaptersResolve.claim",
@@ -9987,29 +9988,30 @@
       "axis": "TEMPLATED",
       "count": 1,
       "shown_as": "TEMPLATED × 1",
-      "forms": 1,
-      "form_axis": null,
+      "forms": 4,
+      "form_axis": "PART",
       "alternates": 1,
-      "units": 1,
-      "written": 1,
+      "units": 4,
+      "written": 4,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "components/reading/chaptersResolve.js",
-        "key": "resolveEnergyChapters · claim (line 199)"
+        "kind": "station",
+        "path": "TEMPLATED/tpl_chapters.json",
+        "key": "candidates.claim",
+        "also": [
+          "components/reading/chaptersResolve.js resolveEnergyChapters claim (labelled \"TEMPLATED tpl_chapters · claim\")"
+        ]
       },
       "pages": [
         "guidance.chapters.open"
       ],
       "flags": [
-        "AXIS_CHANGED",
-        "NOT_IN_STATION"
+        "AXIS_CHANGED"
       ],
       "flag_note": {
-        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
-        "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
+        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
-      "notes": "Built in code and labelled with the key \"TEMPLATED tpl_chapters · claim\", which no station file holds. main run: drawn for every chart."
+      "notes": "Station since 2026-12-08 (B26 S2): TEMPLATED/tpl_chapters.json candidates.claim. Four whole sentences: with or without the chapter's energy ({el}) and the decade you are in ({decade_el}, {an} its article). The app builds the same words in code (source.also) until batch R9 of B26 reads them from the content file. Main run: drawn for every chart."
     },
     {
       "id": "code.dailyGuidance.RELATIONS",
@@ -10973,29 +10975,30 @@
       "axis": "TEMPLATED",
       "count": 1,
       "shown_as": "TEMPLATED × 1",
-      "forms": 1,
-      "form_axis": null,
+      "forms": 2,
+      "form_axis": "PART",
       "alternates": 1,
-      "units": 1,
-      "written": 1,
+      "units": 2,
+      "written": 2,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "components/reading/depthResolve.js",
-        "key": "resolveBlueprint · rescue.label"
+        "kind": "station",
+        "path": "TEMPLATED/tpl_depth.json",
+        "key": "candidates.rescue_label",
+        "also": [
+          "components/reading/depthResolve.js resolveBlueprint rescue.label"
+        ]
       },
       "pages": [
         "guidance.blueprint.structure"
       ],
       "flags": [
-        "AXIS_CHANGED",
-        "NOT_IN_STATION"
+        "AXIS_CHANGED"
       ],
       "flag_note": {
-        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
-        "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
-      "notes": "Slots: the persona name of the decade (GOD.persona_name) and its years.",
+      "notes": "Station since 2026-12-08 (B26 S2): TEMPLATED/tpl_depth.json candidates.rescue_label. Two forms: the label alone, and the words of one decade that brings the protection ({god} is the persona). The code joins the label and each decade with a middle dot. The app builds the same words in code (source.also) until batch R8 of B26 reads them from the content file.",
       "proof": "depthResolve.js:261: \"what protects it\" alone, or \"what protects it · {persona} decade {start} to {end}\" for each decade that brings it. Drawn by item() at DepthViews.jsx:492.",
       "proposed_by": "2P2"
     },
@@ -11013,22 +11016,23 @@
       "written": 7,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "components/reading/depthResolve.js",
-        "key": "resolveBlueprint · missing[].label"
+        "kind": "station",
+        "path": "TEMPLATED/tpl_depth.json",
+        "key": "candidates.missing_label",
+        "also": [
+          "components/reading/depthResolve.js resolveBlueprint missing[].label"
+        ]
       },
       "pages": [
         "guidance.blueprint.runs"
       ],
       "flags": [
-        "AXIS_CHANGED",
-        "NOT_IN_STATION"
+        "AXIS_CHANGED"
       ],
       "flag_note": {
-        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
-        "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
-      "notes": "Seven clauses, joined by rule. Slots: the persona name (GOD.persona_name) and the years of a decade.",
+      "notes": "Station since 2026-12-08 (B26 S2): TEMPLATED/tpl_depth.json candidates.missing_label. Seven clauses, joined by the code with a middle dot: no {god} (or the Hour Gate clause with no birth hour), the season clause, and one of four decade clauses. The app builds the same words in code (source.also) until batch R8 of B26 reads them from the content file.",
       "proof": "depthResolve.js:276 to 277 join up to three clauses with a middle dot: \"no {persona}\" (or \"not in your three known gates · your Hour Gate could hold it\" with no birth hour), \"your season asks for it too\", and one of four decade clauses (it comes with your decade now, it arrives with your decade, your {persona} decade is lived, no decade of yours brings it).",
       "proposed_by": "2P2"
     },
@@ -11299,16 +11303,19 @@
       "axis": "TEMPLATED",
       "count": 1,
       "shown_as": "TEMPLATED × 1",
-      "forms": 1,
-      "form_axis": null,
+      "forms": 2,
+      "form_axis": "PART",
       "alternates": 1,
-      "units": 1,
-      "written": 1,
+      "units": 2,
+      "written": 2,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "components/reading/chaptersResolve.js",
-        "key": "resolveEnergyChapters · decades[].label"
+        "kind": "station",
+        "path": "TEMPLATED/tpl_chapters.json",
+        "key": "candidates.decade_label",
+        "also": [
+          "components/reading/chaptersResolve.js decades[].label"
+        ]
       },
       "pages": [
         "guidance.chapters.board",
@@ -11317,14 +11324,12 @@
         "guidance.chapters.gap"
       ],
       "flags": [
-        "AXIS_CHANGED",
-        "NOT_IN_STATION"
+        "AXIS_CHANGED"
       ],
       "flag_note": {
-        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
-        "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
-      "notes": "Slots: the element name, the ages, the first year, and the function name.",
+      "notes": "Station since 2026-12-08 (B26 S2): TEMPLATED/tpl_chapters.json candidates.decade_label. Two forms: the line ({An} the article with a capital), and the line of the decade you are in, which starts with Now. The app builds the same words in code (source.also) until batch R9 of B26 reads them from the content file.",
       "proof": "chaptersResolve.js:135: \"{Now · }{A|An} {element} decade · ages {start} to {end} · from {year}\". ChaptersViews.jsx:262 adds \" · {function}\".",
       "proposed_by": "2P2"
     },
@@ -11335,30 +11340,31 @@
       "axis": "TEMPLATED",
       "count": 1,
       "shown_as": "TEMPLATED × 1",
-      "forms": 2,
+      "forms": 3,
       "form_axis": "PART",
       "alternates": 1,
-      "units": 2,
-      "written": 2,
+      "units": 3,
+      "written": 3,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "components/journey/ChaptersViews.jsx",
-        "key": "YearCard"
+        "kind": "station",
+        "path": "TEMPLATED/tpl_chapters.json",
+        "key": "candidates.year_head",
+        "also": [
+          "components/journey/ChaptersViews.jsx YearCard"
+        ]
       },
       "pages": [
         "guidance.chapters.decade",
         "guidance.chapters.years"
       ],
       "flags": [
-        "AXIS_CHANGED",
-        "NOT_IN_STATION"
+        "AXIS_CHANGED"
       ],
       "flag_note": {
-        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
-        "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
-      "notes": "Two sentences. Slots: the year, the element name, the function name.",
+      "notes": "Station since 2026-12-08 (B26 S2): TEMPLATED/tpl_chapters.json candidates.year_head. Three forms: the year head, the small line of the year you are in ({fn} the function name, shown alone in other years), and the line on the year a decade turns. The app builds the same words in code (source.also) until batch J2 of B26 reads them from the content file.",
       "proof": "ChaptersViews.jsx:116: \"{year}, {a|an} {element} year\", then \"now · \" and the function name in small type. Line 115: \"A new decade begins · {element}\" on the year a decade turns.",
       "proposed_by": "2P2"
     },
@@ -11376,9 +11382,13 @@
       "written": 1,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "components/journey/ChaptersViews.jsx",
-        "key": "ChaptersPaper · Lock what"
+        "kind": "station",
+        "path": "TEMPLATED/tpl_chapters.json",
+        "key": "candidates.years_lock",
+        "also": [
+          "components/journey/ChaptersViews.jsx ChaptersPaper lock",
+          "components/journey/ChaptersViews.jsx EnergyChaptersPage lock"
+        ]
       },
       "pages": [
         "guidance.chapters.board",
@@ -11386,14 +11396,12 @@
         "guidance.chapters.sections"
       ],
       "flags": [
-        "AXIS_CHANGED",
-        "NOT_IN_STATION"
+        "AXIS_CHANGED"
       ],
       "flag_note": {
-        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
-        "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
-      "notes": "Slots: this year, its element name, the last year shown.",
+      "notes": "Station since 2026-12-08 (B26 S2): TEMPLATED/tpl_chapters.json candidates.years_lock. One sentence, the lock shown to Free and Seeker in place of the year cards. The app builds the same words in code (source.also) until batch J2 of B26 reads them from the content file.",
       "proof": "ChaptersViews.jsx:278: \"{year}, {a|an} {element} year: what it brings you, and each year to {last year}.\" Shown to Free and Seeker in place of the year cards.",
       "proposed_by": "2P2"
     },
@@ -11450,23 +11458,24 @@
       "written": 3,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "components/reading/chaptersResolve.js",
-        "key": "resolveEnergyChapters · manual.brings"
+        "kind": "station",
+        "path": "TEMPLATED/tpl_chapters.json",
+        "key": "candidates.brings",
+        "also": [
+          "components/reading/chaptersResolve.js manual.brings"
+        ]
       },
       "pages": [
         "guidance.chapters.decade",
         "guidance.chapters.sections"
       ],
       "flags": [
-        "AXIS_CHANGED",
-        "NOT_IN_STATION"
+        "AXIS_CHANGED"
       ],
       "flag_note": {
-        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
-        "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
-      "notes": "Three sentences. Slots: the element name and a year.",
+      "notes": "Station since 2026-12-08 (B26 S2): TEMPLATED/tpl_chapters.json candidates.brings. Three sentences: the decade you are in brings it, a decade to come brings it from {year}, no decade brings it. The app builds the same words in code (source.also) until batch R9 of B26 reads them from the content file.",
       "proof": "chaptersResolve.js:157: one of \"{element} is in the decade you are in now\", \"{element} arrives with your decade from {year}\", \"No decade of yours brings {element}\".",
       "proposed_by": "2P2"
     },
@@ -12036,22 +12045,23 @@
       "written": 4,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "components/reading/depthResolve.js",
-        "key": "shareWords"
+        "kind": "station",
+        "path": "TEMPLATED/tpl_depth.json",
+        "key": "candidates.share",
+        "also": [
+          "components/reading/depthResolve.js shareWords"
+        ]
       },
       "pages": [
         "guidance.blueprint.runs"
       ],
       "flags": [
-        "AXIS_CHANGED",
-        "NOT_IN_STATION"
+        "AXIS_CHANGED"
       ],
       "flag_note": {
-        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
-        "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
-      "notes": "Four phrases chosen by a threshold. The base holds no axis for this set, so it is one variable in four forms.",
+      "notes": "Station since 2026-12-08 (B26 S2): TEMPLATED/tpl_depth.json candidates.share. Four phrases by the share of the one or two leading elements: from 0.72, from 0.6, from 0.5, under 0.5. They fill {share} of the strongest line. The app builds the same words in code (source.also) until batch R8 of B26 reads them from the content file.",
       "proof": "depthResolve.js:208: four phrases by the share of the one or two leading elements (under 0.5, from 0.5, from 0.6, from 0.72). Fills the slot {share} of the strongest line.",
       "proposed_by": "2P2"
     },
@@ -12069,22 +12079,23 @@
       "written": 7,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "components/reading/depthResolve.js",
-        "key": "WHEN"
+        "kind": "station",
+        "path": "TEMPLATED/tpl_depth.json",
+        "key": "candidates.when",
+        "also": [
+          "components/reading/depthResolve.js WHEN"
+        ]
       },
       "pages": [
         "guidance.blueprint.structure"
       ],
       "flags": [
-        "AXIS_CHANGED",
-        "NOT_IN_STATION"
+        "AXIS_CHANGED"
       ],
       "flag_note": {
-        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
-        "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
-      "notes": "Seven phrases. The base holds no axis for this set, so it is one variable in seven forms.",
+      "notes": "Station since 2026-12-08 (B26 S2): TEMPLATED/tpl_depth.json candidates.when. Seven phrases keyed by the decades that bring the protection (now, next, later, as the code keys them, joined by underscores). They fill {when} of the rescue line. The app builds the same words in code (source.also) until batch R8 of B26 reads them from the content file.",
       "proof": "depthResolve.js:220 WHEN has seven phrases, by which of the decades now, next and later bring the protection. Line 262 fills one into the slot {when} of the rescue line.",
       "proposed_by": "2P2"
     },

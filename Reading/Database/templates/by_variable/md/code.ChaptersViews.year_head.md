@@ -13,16 +13,16 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Type | text.template |
 | Axis and count | TEMPLATED × 1 |
 | Axis | `TEMPLATED`: Written once (primitive) |
-| Forms | 2 (`PART`) |
+| Forms | 3 (`PART`) |
 | Alternates | 1 |
-| Units | 2 |
-| Written | 2 |
+| Units | 3 |
+| Written | 3 |
 | Missing | 0 |
 | Status | live |
-| Lives today | code: `src/components/journey/ChaptersViews.jsx`, YearCard |
+| Lives today | station: `TEMPLATED/tpl_chapters.json`, key `year_head`. Also in: components/journey/ChaptersViews.jsx YearCard |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `AXIS_CHANGED`: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.<br>`NOT_IN_STATION`: The text lives in code and has no station file (ruling 12) |
-| Notes | Two sentences. Slots: the year, the element name, the function name. |
+| Flags | `AXIS_CHANGED`: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. |
+| Notes | Station since 2026-12-08 (B26 S2): TEMPLATED/tpl_chapters.json candidates.year_head. Three forms: the year head, the small line of the year you are in ({fn} the function name, shown alone in other years), and the line on the year a decade turns. The app builds the same words in code (source.also) until batch J2 of B26 reads them from the content file. |
 
 ## Fields that draw it
 
@@ -35,8 +35,8 @@ Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
 ## Members of TEMPLATED × 1
 
-One row a member.
+Members: `one`.
 
-| Member | State |
-|---|---|
-| `one` | written |
+### Station rows (0)
+
+The rows of this family in `TEMPLATED/tpl_chapters.json`, by station key. This page is a read-only view: the rows are edited in the md twin of that file, [`TEMPLATED/tpl_chapters.md`](../../by_axis/md/TEMPLATED/tpl_chapters.md), and synced with `node tools/sync-md-to-station.mjs` (owner Q37).

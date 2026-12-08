@@ -546,6 +546,40 @@
       "TG_PATTERN shishen_zhi_sha · blueprint_line": "You meet pressure by making things, and a hard week ends with finished work instead of worry.",
       "TG_PATTERN xiao_shen_duo_shi · blueprint_line": "Your thinking outweighs your making, and you study a thing so long that the moment to make it passes."
     },
+    "stars_claim": {
+      "single": "{Count} guest sits in your chart.",
+      "many": "{Count} guests sit in your chart.",
+      "single_helper": "{Count} guest sits in your chart, and a helper is on the way.",
+      "many_helper": "{Count} guests sit in your chart, and a helper is on the way."
+    },
+    "rescue_label": {
+      "label": "what protects it",
+      "decade": "{god} decade {start_year} to {end_year}"
+    },
+    "missing_label": {
+      "hour_unknown": "not in your three known gates · your Hour Gate could hold it",
+      "no_god": "no {god}",
+      "season": "your season asks for it too",
+      "decade_now": "it comes with your decade now, {start_year} to {end_year}",
+      "decade_coming": "it arrives with your decade {start_year} to {end_year}",
+      "decade_lived": "your {god} decade {start_year} to {end_year} is lived",
+      "no_decade": "no decade of yours brings it"
+    },
+    "share": {
+      "from_72": "three quarters",
+      "from_60": "two thirds",
+      "from_50": "more than half",
+      "under_50": "nearly half"
+    },
+    "when": {
+      "now": "this decade",
+      "next": "your next decade",
+      "later": "a later decade",
+      "now_next": "this decade and the next",
+      "now_later": "this decade and a later one",
+      "next_later": "your next decade and later ones",
+      "now_next_later": "this decade and the ones after it"
+    },
     "__ore": {
       "retired_2026-10-21_section_audit": {
         "SEASON jia.chou · reading": "Winter's last month is the coldest stretch of your year, and your Wood sits frozen with no sign of growth. The season asks for Metal first to split you open and then for Fire to catch in the opened grain, the half it cannot do without. You shine in the deep cold the moment that flame takes hold.",
@@ -6142,6 +6176,25 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch-new-keys.json",
       "date": "2026-12-04",
       "ruling": "Beta 1 content audit, final pass, item 7 (DR3-N2), a new key, stored and not read by the resolver until the owner answers ENG-Q3"
+    },
+    {
+      "date": "2026-12-08",
+      "batch": "B26 S2",
+      "ruling": "B26 of the data variable map (owner Q31 and Q33): words the app held only in code take keys of their own in the station, read out of the code by evaluating its own expressions, never retyped. Beside units, so the generated module of units stays as it is. The app reads its code copy until its resolver batch (work/21/PLAN.md R8, R9, J2) switches it to the content file.",
+      "keys_added": [
+        "candidates.stars_claim",
+        "candidates.rescue_label",
+        "candidates.missing_label",
+        "candidates.share",
+        "candidates.when"
+      ],
+      "words_from": [
+        "Elementum_App/src/components/reading/depthResolve.js resolveStars claim (labelled \"TEMPLATED tpl_depth · stars.claim\")",
+        "Elementum_App/src/components/reading/depthResolve.js resolveBlueprint rescue.label",
+        "Elementum_App/src/components/reading/depthResolve.js resolveBlueprint missing[].label",
+        "Elementum_App/src/components/reading/depthResolve.js shareWords",
+        "Elementum_App/src/components/reading/depthResolve.js WHEN"
+      ]
     }
   ]
 }

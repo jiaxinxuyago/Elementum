@@ -13,16 +13,16 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Type | text.template |
 | Axis and count | TEMPLATED × 1 |
 | Axis | `TEMPLATED`: Written once (primitive) |
-| Forms | 1 |
+| Forms | 2 (`PART`) |
 | Alternates | 1 |
-| Units | 1 |
-| Written | 1 |
+| Units | 2 |
+| Written | 2 |
 | Missing | 0 |
 | Status | live |
-| Lives today | code: `src/components/reading/depthResolve.js`, resolveBlueprint · rescue.label |
+| Lives today | station: `TEMPLATED/tpl_depth.json`, key `rescue_label`. Also in: components/reading/depthResolve.js resolveBlueprint rescue.label |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `AXIS_CHANGED`: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.<br>`NOT_IN_STATION`: The text lives in code and has no station file (ruling 12) |
-| Notes | Slots: the persona name of the decade (GOD.persona_name) and its years. |
+| Flags | `AXIS_CHANGED`: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. |
+| Notes | Station since 2026-12-08 (B26 S2): TEMPLATED/tpl_depth.json candidates.rescue_label. Two forms: the label alone, and the words of one decade that brings the protection ({god} is the persona). The code joins the label and each decade with a middle dot. The app builds the same words in code (source.also) until batch R8 of B26 reads them from the content file. |
 
 ## Fields that draw it
 
@@ -32,8 +32,8 @@ Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
 ## Members of TEMPLATED × 1
 
-One row a member.
+Members: `one`.
 
-| Member | State |
-|---|---|
-| `one` | written |
+### Station rows (0)
+
+The rows of this family in `TEMPLATED/tpl_depth.json`, by station key. This page is a read-only view: the rows are edited in the md twin of that file, [`TEMPLATED/tpl_depth.md`](../../by_axis/md/TEMPLATED/tpl_depth.md), and synced with `node tools/sync-md-to-station.mjs` (owner Q37).

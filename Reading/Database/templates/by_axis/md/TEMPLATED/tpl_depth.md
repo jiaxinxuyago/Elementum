@@ -550,6 +550,30 @@
 | `units["TG_PATTERN shi_shang_sheng_cai · blueprint_line"]` | What you make sells without much pushing, and the best pay comes from projects you would have done for nothing. |
 | `units["TG_PATTERN shishen_zhi_sha · blueprint_line"]` | You meet pressure by making things, and a hard week ends with finished work instead of worry. |
 | `units["TG_PATTERN xiao_shen_duo_shi · blueprint_line"]` | Your thinking outweighs your making, and you study a thing so long that the moment to make it passes. |
+| `stars_claim.single` | {Count} guest sits in your chart. |
+| `stars_claim.many` | {Count} guests sit in your chart. |
+| `stars_claim.single_helper` | {Count} guest sits in your chart, and a helper is on the way. |
+| `stars_claim.many_helper` | {Count} guests sit in your chart, and a helper is on the way. |
+| `rescue_label.label` | what protects it |
+| `rescue_label.decade` | {god} decade {start_year} to {end_year} |
+| `missing_label.hour_unknown` | not in your three known gates · your Hour Gate could hold it |
+| `missing_label.no_god` | no {god} |
+| `missing_label.season` | your season asks for it too |
+| `missing_label.decade_now` | it comes with your decade now, {start_year} to {end_year} |
+| `missing_label.decade_coming` | it arrives with your decade {start_year} to {end_year} |
+| `missing_label.decade_lived` | your {god} decade {start_year} to {end_year} is lived |
+| `missing_label.no_decade` | no decade of yours brings it |
+| `share.from_72` | three quarters |
+| `share.from_60` | two thirds |
+| `share.from_50` | more than half |
+| `share.under_50` | nearly half |
+| `when.now` | this decade |
+| `when.next` | your next decade |
+| `when.later` | a later decade |
+| `when.now_next` | this decade and the next |
+| `when.now_later` | this decade and a later one |
+| `when.next_later` | your next decade and later ones |
+| `when.now_next_later` | this decade and the ones after it |
 
 ## Ore (retired words, read-only)
 

@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.chaptersResolve.decade_label, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:094e93177ff85b3bf10cb9ce266d8556fa8180a71eb25c7bf11ac71f767e4590",
-  "seal_parts": "0be3d951dc78feed6abeeb6fbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc953652b243c765474adc7ed6e8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0a06f81d374d511c332b6fa9d7a3c203d6991490fa0e7015e8b84b2d65363e8a067f9d43ee0c7aa2276d7497af6b9a8b5885b670c510b9d1123665411c48518baeb1e99b130272c9eb7f79a9aebbf71b128993eb0b6f70c7bd86fe108",
+  "seal": "sha256:848bd426a5337034f6d4ed4042ebb73c612ba5767a7ed0dc2a7ee097ea86d333",
+  "seal_parts": "0be3d951dc78feed6abeeb6fbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc953652b243c765474adc7ed6e8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0d2ca98509e8961ced5a3cbd74232d87d7a3c203d6991490f554fa0ec2f66c31f584a5e0a67f9d43ee0c7aa2276d7497a8d2a391912ec5c5ac854c5f47d27ac39da914910c48518baa1450097735ff1dab7f79a9aebbf71b128993eb0b6f70c7b12c505d2b8759b2e",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -26,42 +26,49 @@
     "folder": "Reading/Database/templates/by_axis/json/TEMPLATED/"
   },
   "forms": {
-    "count": 1,
-    "axis": null,
-    "names": []
+    "count": 2,
+    "axis": "PART",
+    "names": [
+      "part 1",
+      "part 2"
+    ]
   },
   "alternates": {
     "count": 1,
     "names": []
   },
   "numbers_of_the_map": {
-    "cells": 1,
-    "units": 1,
-    "written": 1,
+    "cells": 2,
+    "units": 2,
+    "written": 2,
     "to_write": 0,
     "written_and_out_of_reach": 0,
     "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
   },
   "content_lives_today": {
-    "words": "Code: Elementum_App/src/components/reading/chaptersResolve.js, resolveEnergyChapters · decades[].label.",
+    "words": "The station file Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json, key candidates.decade_label.",
     "source": {
-      "kind": "code",
-      "path": "components/reading/chaptersResolve.js",
-      "key": "resolveEnergyChapters · decades[].label"
+      "kind": "station",
+      "path": "TEMPLATED/tpl_chapters.json",
+      "key": "candidates.decade_label",
+      "also": [
+        "components/reading/chaptersResolve.js decades[].label"
+      ]
     }
   },
   "slot_states": {
     "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
   },
   "slot_count": {
-    "slots": 1,
-    "pointer": 1,
+    "slots": 2,
+    "pointer": 2,
     "computed": 0,
     "to_write": 0,
     "unreachable": 0
   },
   "slots_listed": "by member",
   "slots": [
-    {"slot":"one","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/chaptersResolve.js","key":"resolveEnergyChapters · decades[].label","entry":"one"}}
+    {"slot":"decade_label.line","member":"one","form":"line","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json","key":"candidates.decade_label.line"}},
+    {"slot":"decade_label.now","member":"one","form":"now","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json","key":"candidates.decade_label.now"}}
   ]
 }

@@ -8,27 +8,28 @@
     "axis": "TEMPLATED",
     "count": 1,
     "shown_as": "TEMPLATED × 1",
-    "forms": 1,
-    "form_axis": null,
+    "forms": 4,
+    "form_axis": "PART",
     "alternates": 1,
-    "units": 1,
-    "written": 1,
+    "units": 4,
+    "written": 4,
     "missing": 0,
     "status": "live",
     "source": {
-      "kind": "code",
-      "path": "components/reading/depthResolve.js",
-      "key": "resolveStars · claim"
+      "kind": "station",
+      "path": "TEMPLATED/tpl_depth.json",
+      "key": "candidates.stars_claim",
+      "also": [
+        "components/reading/depthResolve.js resolveStars claim (labelled \"TEMPLATED tpl_depth · stars.claim\")"
+      ]
     },
     "flags": [
-      "AXIS_CHANGED",
-      "NOT_IN_STATION"
+      "AXIS_CHANGED"
     ],
     "flag_note": {
-      "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
-      "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
+      "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
     },
-    "notes": "Built in code and labelled with the key \"TEMPLATED tpl_depth · stars.claim\", which no station file holds. main run: drawn for every chart.",
+    "notes": "Station since 2026-12-08 (B26 S2): TEMPLATED/tpl_depth.json candidates.stars_claim. Four whole sentences: one guest or many, with or without the helper clause. {Count} is the number word. The app builds the same words in code (source.also) until batch R8 of B26 reads them from the content file. Main run: drawn for every chart.",
     "pages": [
       "guidance.chapters.chapter",
       "guidance.chapters.close",
@@ -114,10 +115,5 @@
       "one"
     ]
   },
-  "members": [
-    {
-      "member": "one",
-      "state": "written"
-    }
-  ]
+  "station_rows": []
 }

@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.depthResolve.rescue_label, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:a5b0a09280c04a3bc3f9229ca7a296e68aa4baa70110d13f317a05e823e75413",
-  "seal_parts": "fdb35d5ddc78feed7da8b828baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccf17c45f843a2a6d54adc7ed6e8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0a06f81d374d511c332b6fa9d7a3c203d6991490fa0e7015e8b84b2d65363e8a067f9d43ee0c7aa2276d7497a5f2e4d1f885b670cb4344686f9a83837c48518baeb1e99b130272c9eb7f79a9aebbf71b128993eb0b6f70c7b33533b2b",
+  "seal": "sha256:733eed94bfd5d6e75b7f1f1eaa959e5c1165ec9adf5d8d229cf470aeaa5361e6",
+  "seal_parts": "fdb35d5ddc78feed7da8b828baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccf17c45f843a2a6d54adc7ed6e8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0d2ca98509e8961ced5a3cbd74232d87d7a3c203d6991490f554fa0ec2f66c31f584a5e0a67f9d43ee0c7aa2276d7497aae5e2d4912ec5c5a2a8055e086160cf96a398f53c48518baa1450097735ff1dab7f79a9aebbf71b128993eb0b6f70c7b8fe729ac4a527b64",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -26,42 +26,49 @@
     "folder": "Reading/Database/templates/by_axis/json/TEMPLATED/"
   },
   "forms": {
-    "count": 1,
-    "axis": null,
-    "names": []
+    "count": 2,
+    "axis": "PART",
+    "names": [
+      "part 1",
+      "part 2"
+    ]
   },
   "alternates": {
     "count": 1,
     "names": []
   },
   "numbers_of_the_map": {
-    "cells": 1,
-    "units": 1,
-    "written": 1,
+    "cells": 2,
+    "units": 2,
+    "written": 2,
     "to_write": 0,
     "written_and_out_of_reach": 0,
     "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
   },
   "content_lives_today": {
-    "words": "Code: Elementum_App/src/components/reading/depthResolve.js, resolveBlueprint · rescue.label.",
+    "words": "The station file Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json, key candidates.rescue_label.",
     "source": {
-      "kind": "code",
-      "path": "components/reading/depthResolve.js",
-      "key": "resolveBlueprint · rescue.label"
+      "kind": "station",
+      "path": "TEMPLATED/tpl_depth.json",
+      "key": "candidates.rescue_label",
+      "also": [
+        "components/reading/depthResolve.js resolveBlueprint rescue.label"
+      ]
     }
   },
   "slot_states": {
     "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
   },
   "slot_count": {
-    "slots": 1,
-    "pointer": 1,
+    "slots": 2,
+    "pointer": 2,
     "computed": 0,
     "to_write": 0,
     "unreachable": 0
   },
   "slots_listed": "by member",
   "slots": [
-    {"slot":"one","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/depthResolve.js","key":"resolveBlueprint · rescue.label","entry":"one"}}
+    {"slot":"rescue_label.label","member":"one","form":"label","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.rescue_label.label"}},
+    {"slot":"rescue_label.decade","member":"one","form":"decade","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.rescue_label.decade"}}
   ]
 }

@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.depthResolve.shareWords, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:0abaa5ffb6bfd3e3897c00bb2f24d2acb9cc25bd3d82568467c8a799be3fdb86",
-  "seal_parts": "71296541dc78feed14f8bc63baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc5d7cdc8a1189f7dc0957973fe8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0f1907f919e8961ced5a3cbd74232d87d91a13ed0998c8e7d7a3c203d6991490f6842c3e6203102e76462ded067f9d43ee0c7aa2276d7497ad54ce2c0885b670cb4344686dd39c1ecc48518ba220516833cebd752b7f79a9aebbf71b128993eb0b6f70c7b19923f04d22fc1b76657840a91957735",
+  "seal": "sha256:1c3bd2a34b0db80250e0e01195239f17e71ce6be973aba3f4258cbb80398e767",
+  "seal_parts": "71296541dc78feed14f8bc63baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc5d7cdc8a1189f7dc0957973fe8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0f1907f919e8961ced5a3cbd74232d87d91a13ed0998c8e7d7a3c203d6991490f6842c3e6203102e76462ded067f9d43ee0c7aa2276d7497a8618d79012ec5c5a2a8055e0ac50ebc0e8cf6dcfc48518ba220516833cebd752b7f79a9aebbf71b128993eb0b6f70c7b184f60f412bc4de839c17c5a27cd9210",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -48,11 +48,14 @@
     "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
   },
   "content_lives_today": {
-    "words": "Code: Elementum_App/src/components/reading/depthResolve.js, shareWords.",
+    "words": "The station file Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json, key candidates.share.",
     "source": {
-      "kind": "code",
-      "path": "components/reading/depthResolve.js",
-      "key": "shareWords"
+      "kind": "station",
+      "path": "TEMPLATED/tpl_depth.json",
+      "key": "candidates.share",
+      "also": [
+        "components/reading/depthResolve.js shareWords"
+      ]
     }
   },
   "slot_states": {
@@ -67,9 +70,9 @@
   },
   "slots_listed": "by member",
   "slots": [
-    {"slot":"one · part 1","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/depthResolve.js","key":"shareWords","entry":"one"}},
-    {"slot":"one · part 2","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/depthResolve.js","key":"shareWords","entry":"one"}},
-    {"slot":"one · part 3","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/depthResolve.js","key":"shareWords","entry":"one"}},
-    {"slot":"one · part 4","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/depthResolve.js","key":"shareWords","entry":"one"}}
+    {"slot":"share.from_72","member":"one","form":"from_72","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.share.from_72"}},
+    {"slot":"share.from_60","member":"one","form":"from_60","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.share.from_60"}},
+    {"slot":"share.from_50","member":"one","form":"from_50","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.share.from_50"}},
+    {"slot":"share.under_50","member":"one","form":"under_50","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.share.under_50"}}
   ]
 }

@@ -6,10 +6,10 @@
     "station_text": "An output that repeats text read from the station is written by a normal run, skipped by --check and not counted in writers below.",
     "quoted_reasons": "The reasons of the obsolete rows are quoted from the station as written. They are data and are not held to the prose rules."
   },
-  "hash": "1b1667b4d3f69c39e5f619541ee5e0f2a90a2c0495652c5a97d7b65413969443",
+  "hash": "99b1bc514a89cff10cc0913281fc4eac3a1b48aa51dcb34efb15f8e64eca5c44",
   "source": {
     "axes.json": "5251ea892e73005937805c356216f48d38db0a5956fe16f10ea83639d3eda5f5",
-    "variables.json": "310b5501a1f0d28fa0515622c3a0442e88586044221d3d37b042e4ff044f95da",
+    "variables.json": "b1015c10e5f2f1d65cb9d36d97e1b2f39e8708468945e2bf6971a598d85c7cab",
     "pages.json": "c899e72ab201db0edf2387016bfe9b889474be20ed07037cfe0797a97ce45c82",
     "obsolete.json": "e67165b35de2c448c66e2a79f809c2d1c41ddcb699823304c4990060a254fb2d"
   },
@@ -23,7 +23,7 @@
     "obsolete": 273
   },
   "binary": {
-    "Reading/Database/REA_03_generation_schema.xlsx": "da97b7fac9fe1ec2c79edeea86b2eaac3432c0b17aaf262201f84b2c894bd719"
+    "Reading/Database/REA_03_generation_schema.xlsx": "673473cadf2e0b18c6164382b015e27c3e35b497c7eae4131aad61c06f9c8fd9"
   },
   "writers": {
     "docs": [
@@ -38,13 +38,13 @@
       "Elementum_App/src/components/dev/dataVarMap.generated.json"
     ],
     "station": {
-      "files": 886,
+      "files": 866,
       "folders": {
         "Reading/Database/templates/by_axis/json": 472,
         "Reading/Database/templates/by_axis/md": 113,
         "Reading/Database/templates/by_variable": 1,
-        "Reading/Database/templates/by_variable/json": 150,
-        "Reading/Database/templates/by_variable/md": 150
+        "Reading/Database/templates/by_variable/json": 140,
+        "Reading/Database/templates/by_variable/md": 140
       }
     }
   }

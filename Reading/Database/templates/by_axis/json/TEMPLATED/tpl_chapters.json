@@ -619,6 +619,27 @@
       "TEMPLATED tpl_chapters · ground.feeds.release.c": "You find the strain rising again whenever you set it down, as the {g} underneath feeds the {e} without a pause.",
       "TEMPLATED tpl_almanac · land.year.frame.year.early.b": "You see your family gather round one shared plan this year, then pick a way to help that suits you."
     },
+    "claim": {
+      "plain": "You are in your {chapter}.",
+      "carrying": "You are in your {chapter}, carrying {el}.",
+      "decade": "You are in your {chapter}, in {an} {decade_el} decade.",
+      "carrying_decade": "You are in your {chapter}, carrying {el}, in {an} {decade_el} decade."
+    },
+    "decade_label": {
+      "line": "{An} {el} decade · ages {start_age} to {end_age} · from {start_year}",
+      "now": "Now · {an} {el} decade · ages {start_age} to {end_age} · from {start_year}"
+    },
+    "year_head": {
+      "head": "{year}, {an} {el} year",
+      "now": "now · {fn}",
+      "new_decade": "A new decade begins · {el}"
+    },
+    "years_lock": "{year}, {an} {el} year: what it brings you, and each year to {last_year}.",
+    "brings": {
+      "now": "{el} is in the decade you are in now",
+      "coming": "{el} arrives with your decade from {year}",
+      "none": "No decade of yours brings {el}"
+    },
     "__ore": {
       "retired": [
         {
@@ -11133,6 +11154,26 @@
       "date": "2026-12-04",
       "ruling": "Beta 1 content audit, final pass, items 1 to 7 (the second re-score, rescore2/audit/group-G1.md and group-G4.md; owner option A on every Life Chapters ruling, 2026-12-01; RULINGS.md): 77 whole-unit replacements and 5 new keys (ground .c lines read on a third use, land.year.frame.year.early.b; read by chaptersResolve.js); rows in ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/life-chapters/rescore3/batch-landed.json, record in TWEAKS_LANDED.md",
       "gate": "section gate --all PASS (with the new rule: a coming decade opens on a time phrase from the bank), Almanac gate over the year landings, voice-audit, export --check, npm run check, qa-reading-coverage --n 1200 and --n 600 --from 2010 --to 2026, npm run build"
+    },
+    {
+      "date": "2026-12-08",
+      "batch": "B26 S2",
+      "ruling": "B26 of the data variable map (owner Q31 and Q33): words the app held only in code take keys of their own in the station, read out of the code by evaluating its own expressions, never retyped. Beside units, so the generated module of units stays as it is. The app reads its code copy until its resolver batch (work/21/PLAN.md R8, R9, J2) switches it to the content file.",
+      "keys_added": [
+        "candidates.claim",
+        "candidates.decade_label",
+        "candidates.year_head",
+        "candidates.years_lock",
+        "candidates.brings"
+      ],
+      "words_from": [
+        "Elementum_App/src/components/reading/chaptersResolve.js resolveEnergyChapters claim (labelled \"TEMPLATED tpl_chapters · claim\")",
+        "Elementum_App/src/components/reading/chaptersResolve.js decades[].label",
+        "Elementum_App/src/components/journey/ChaptersViews.jsx YearCard",
+        "Elementum_App/src/components/journey/ChaptersViews.jsx ChaptersPaper lock",
+        "Elementum_App/src/components/journey/ChaptersViews.jsx EnergyChaptersPage lock",
+        "Elementum_App/src/components/reading/chaptersResolve.js manual.brings"
+      ]
     }
   ]
 }
