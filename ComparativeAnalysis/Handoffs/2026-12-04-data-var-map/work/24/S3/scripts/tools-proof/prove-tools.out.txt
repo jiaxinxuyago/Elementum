@@ -42,3 +42,8 @@ adopted 0 new or changed units into the station from 2026-12-02_fire-goat_free.j
   rows found in the twin: 1
 would write by_axis/json/TEMPLATED/tpl_domains.json frames.read (code.DepthViews.domain_frames): "Read {domain}" -> "Read {domain} now". The old word is kept at __ore.retired_2026-12-08_md_edit["frames.read"].
   tpl_domains.json after --dry: byte for byte the same
+  sync exit 0
+  frames.read now: "Read {domain} now" | old word in __ore: "Read {domain}"
+  the other S3 keys unchanged: true | candidates order kept: true
+  tpl_stars.json: byte for byte the same
+== clean
