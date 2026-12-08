@@ -20,10 +20,10 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Written | 27 |
 | Missing | 0 |
 | Status | live |
-| Lives today | engine: `src/engine/almanac/index.js`, `RARITY and RARITY_EXACT` |
+| Lives today | station: `00_NAMED/LEAD_KIND/lead_kinds.json`, key `rarity`. Also in: engine/almanac/index.js:47 RARITY (a phrase for each lead of a day, a month and a year, lines 48 to 50. The app reads this code copy until its B26 batch switches the screen.). engine/almanac/index.js:54 RARITY_EXACT (the two phrases of the exact return of a pillar, a month and a year) |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `SPECIAL_FAMILY`: LEAD_KIND: Computed from a period against the chart.<br>`NOT_IN_STATION`: A reader sees this text and it lives in code, with no station file. |
-| Notes | Units as counted: 27. RARITY holds 25 phrases (11 for a day, 7 for a month, 7 for a year, 7 of them distinct) and RARITY_EXACT holds 2 more for an exact return of the pillar. A quiet period has none. To write: 11 of 12. Left out: quiet. A quiet period has no phrase. |
+| Flags | `SPECIAL_FAMILY`: LEAD_KIND: Computed from a period against the chart. |
+| Notes | Units as counted: 27. RARITY holds 25 phrases (11 for a day, 7 for a month, 7 for a year, 7 of them distinct) and RARITY_EXACT holds 2 more for an exact return of the pillar. A quiet period has none. To write: 11 of 12. Left out: quiet. A quiet period has no phrase. B26 S8 (8 December 2026): the words moved into the station file beside the card of LEAD_KIND (owner Q34), read from the code by script, never retyped. Forms: day, month and year (PERIOD). The two phrases of RARITY_EXACT sit under punish as exact.month and exact.year: the exact return of a pillar is led as a punish, and the engine keeps the choice. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: engine: engine/almanac/index.js, RARITY and RARITY_EXACT. |
 
 ## Fields that draw it
 

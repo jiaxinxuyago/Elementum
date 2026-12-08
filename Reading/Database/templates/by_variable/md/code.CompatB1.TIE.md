@@ -19,10 +19,10 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Written | 10 |
 | Missing | 0 |
 | Status | live |
-| Lives today | code: `src/components/dashboard/tabs/CompatB1.jsx`, TIE |
+| Lives today | station: `00_NAMED/PAIR_RELATION/pair_relations.json`, key `tie`. Also in: components/dashboard/tabs/CompatB1.jsx:94 TIE (said and zh of the five relations, lines 95 to 99. The app reads this code copy until its B26 batch switches the screen.) |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `SPECIAL_FAMILY`: PAIR_RELATION: Its home is two charts at once (ruling 8).<br>`NOT_IN_STATION`: A reader sees this text and it lives in code, with no station file. |
-| Notes | Two forms a relation: the sentence and the sign. |
+| Flags | `SPECIAL_FAMILY`: PAIR_RELATION: Its home is two charts at once (ruling 8). |
+| Notes | Two forms a relation: the sentence and the sign. B26 S8 (8 December 2026): the words moved into the station file beside the card of PAIR_RELATION (owner Q34), read from the code by script, never retyped. Forms: said (the sentence) and sign (the sign, zh in the code). Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/dashboard/tabs/CompatB1.jsx, TIE. |
 
 ## Fields that draw it
 

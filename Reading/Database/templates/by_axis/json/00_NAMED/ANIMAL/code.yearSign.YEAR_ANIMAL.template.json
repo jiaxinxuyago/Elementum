@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.yearSign.YEAR_ANIMAL, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:6484841bf17c806fea2115c919782643c1dfbf26eb461c2170fc3bd3a619591b",
-  "seal_parts": "7189caf8dc78feed2f380a66baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc8383c72f59dbd38c0957973fe8248ad172e85f5b8649da0600669cea5ebd9930d7e962b8a06f81d374d511c332b6fa9d7a3c203d6991490fdc6c576b5e42bdb042393b7067f9d43ee0c7aa2276d7497ae6c565e5885b670c54810fbce8d299d5ebabb80cc48518ba11c26f43b1ef3d1db7f79a9aebbf71b128993eb0b6f70c7b208f729de779ddcf4e0d746e950e8ebc44d0d8877c99e3b3f677d7059bcb577f569dc167841ddc3c8cd44b8bdcb611c4",
+  "seal": "sha256:a9c6d9a6c2edfa583ffa79d812f406998454b0759264f020bf97597f4a5e4b7c",
+  "seal_parts": "7189caf8dc78feed2f380a66baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc8383c72f59dbd38c0957973fe8248ad172e85f5b8649da0600669cea5ebd9930d7e962b8a06f81d374d511c332b6fa9d7a3c203d6991490fdc6c576b5e42bdb042393b7067f9d43ee0c7aa2276d7497a916845f612ec5c5aba1593d2f0f8c640ee16f1cb1e5475d4c48518ba11c26f43b1ef3d1db7f79a9aebbf71b128993eb0b6f70c7b9cbd098cafaf0f86bcc4409634c94a847664bbab771d2e1fd325041c1d7337c629c65e9cfcf88e3437419d4b6f5bd23a",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -43,13 +43,14 @@
     "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
   },
   "content_lives_today": {
-    "words": "Code: Elementum_App/src/engine/almanac/yearSign.js, YEAR_ANIMAL.",
+    "words": "The station file Reading/Database/templates/by_axis/json/00_NAMED/ANIMAL/animals.json, key candidates.name.",
     "source": {
-      "kind": "code",
-      "path": "engine/almanac/yearSign.js",
-      "key": "YEAR_ANIMAL",
+      "kind": "station",
+      "path": "00_NAMED/ANIMAL/animals.json",
+      "key": "candidates.name",
       "also": [
-        "components/dashboard/almanac/AlmanacViews.jsx:299 (a second copy of the twelve names)"
+        "engine/almanac/yearSign.js:19 YEAR_ANIMAL (the twelve names by the branch of the year. The app reads this code copy until its B26 batch switches the screen.)",
+        "components/dashboard/almanac/AlmanacViews.jsx:302 YEAR_ANIMAL (a second copy of the twelve names, handed to the year page in its kit)"
       ]
     }
   },
@@ -65,17 +66,17 @@
   },
   "slots_listed": "by member",
   "slots": [
-    {"slot":"Rat","member":"Rat","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"YEAR_ANIMAL","entry":"Rat"}},
-    {"slot":"Ox","member":"Ox","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"YEAR_ANIMAL","entry":"Ox"}},
-    {"slot":"Tiger","member":"Tiger","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"YEAR_ANIMAL","entry":"Tiger"}},
-    {"slot":"Rabbit","member":"Rabbit","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"YEAR_ANIMAL","entry":"Rabbit"}},
-    {"slot":"Dragon","member":"Dragon","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"YEAR_ANIMAL","entry":"Dragon"}},
-    {"slot":"Snake","member":"Snake","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"YEAR_ANIMAL","entry":"Snake"}},
-    {"slot":"Horse","member":"Horse","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"YEAR_ANIMAL","entry":"Horse"}},
-    {"slot":"Goat","member":"Goat","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"YEAR_ANIMAL","entry":"Goat"}},
-    {"slot":"Monkey","member":"Monkey","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"YEAR_ANIMAL","entry":"Monkey"}},
-    {"slot":"Rooster","member":"Rooster","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"YEAR_ANIMAL","entry":"Rooster"}},
-    {"slot":"Dog","member":"Dog","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"YEAR_ANIMAL","entry":"Dog"}},
-    {"slot":"Pig","member":"Pig","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"YEAR_ANIMAL","entry":"Pig"}}
+    {"slot":"name.Rat","member":"Rat","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/ANIMAL/animals.json","key":"candidates.name.Rat"}},
+    {"slot":"name.Ox","member":"Ox","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/ANIMAL/animals.json","key":"candidates.name.Ox"}},
+    {"slot":"name.Tiger","member":"Tiger","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/ANIMAL/animals.json","key":"candidates.name.Tiger"}},
+    {"slot":"name.Rabbit","member":"Rabbit","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/ANIMAL/animals.json","key":"candidates.name.Rabbit"}},
+    {"slot":"name.Dragon","member":"Dragon","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/ANIMAL/animals.json","key":"candidates.name.Dragon"}},
+    {"slot":"name.Snake","member":"Snake","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/ANIMAL/animals.json","key":"candidates.name.Snake"}},
+    {"slot":"name.Horse","member":"Horse","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/ANIMAL/animals.json","key":"candidates.name.Horse"}},
+    {"slot":"name.Goat","member":"Goat","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/ANIMAL/animals.json","key":"candidates.name.Goat"}},
+    {"slot":"name.Monkey","member":"Monkey","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/ANIMAL/animals.json","key":"candidates.name.Monkey"}},
+    {"slot":"name.Rooster","member":"Rooster","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/ANIMAL/animals.json","key":"candidates.name.Rooster"}},
+    {"slot":"name.Dog","member":"Dog","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/ANIMAL/animals.json","key":"candidates.name.Dog"}},
+    {"slot":"name.Pig","member":"Pig","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/ANIMAL/animals.json","key":"candidates.name.Pig"}}
   ]
 }

@@ -39,8 +39,8 @@ A new axis with no folder has its card under `00_NEW_AXES/`, in one of three fol
 
 | Axis | Count | Kind | State | Variables | Where the content lives today | Card |
 |---|---|---|---|---|---|---|
-| `POLARITY` Yang and yin | 2 | primitive | NAMED in REA_01 | 2 | the icon set, code | [00_NAMED/POLARITY/](00_NAMED/POLARITY/README.md) |
-| `BRANCH` The twelve branches | 12 | primitive | NAMED in REA_01 | 1 | code | [00_NAMED/BRANCH/](00_NAMED/BRANCH/README.md) |
+| `POLARITY` Yang and yin | 2 | primitive | NAMED in REA_01 | 2 | the icon set, `00_NAMED/POLARITY/polarities.json` | [00_NAMED/POLARITY/](00_NAMED/POLARITY/README.md) |
+| `BRANCH` The twelve branches | 12 | primitive | NAMED in REA_01 | 1 | `00_NAMED/BRANCH/branches.json` | [00_NAMED/BRANCH/](00_NAMED/BRANCH/README.md) |
 | `POLE` Grow, release, keep | 3 | primitive | NAMED in REA_01 | 4 | `TEMPLATED/tpl_year.json`, `00_NAMED/POLE/poles.json` | [00_NAMED/POLE/](00_NAMED/POLE/README.md) |
 | `DIRECTION` Grow or release | 2 | primitive | NAMED in REA_01 | 1 | the icon set | [00_NAMED/DIRECTION/](00_NAMED/DIRECTION/README.md) |
 | `VOLUME` How much of an energy | 5 | primitive | NAMED in REA_01 | 1 | `TEMPLATED/tpl_now_line.json` | [00_NAMED/VOLUME/](00_NAMED/VOLUME/README.md) |
@@ -53,7 +53,7 @@ A new axis with no folder has its card under `00_NEW_AXES/`, in one of three fol
 | `STRUCTURE_STATUS` Formed, strained, broken | 3 | primitive | NAMED in REA_01 | 1 | `00_NAMED/STRUCTURE_STATUS/structure_status.json` | [00_NAMED/STRUCTURE_STATUS/](00_NAMED/STRUCTURE_STATUS/README.md) |
 | `BOND` The bonds between branches | 6 | primitive | NAMED in REA_01 | 2 | `00_NAMED/BOND/bonds.json` | [00_NAMED/BOND/](00_NAMED/BOND/README.md) |
 | `LIFE_STAGE` The twelve life stages | 12 | primitive | NAMED in REA_01 | 1 | `00_NAMED/LIFE_STAGE/life_stages.json` | [00_NAMED/LIFE_STAGE/](00_NAMED/LIFE_STAGE/README.md) |
-| `HEXAGRAM` The sixty-four hexagrams | 64 | computed | NAMED in REA_01 | 4 | `TEMPLATED/tpl_year.json`, the engine (computed), code | [00_NAMED/HEXAGRAM/](00_NAMED/HEXAGRAM/README.md) |
+| `HEXAGRAM` The sixty-four hexagrams | 64 | computed | NAMED in REA_01 | 4 | `TEMPLATED/tpl_year.json`, the engine (computed), `00_NAMED/HEXAGRAM/hexagrams.json` | [00_NAMED/HEXAGRAM/](00_NAMED/HEXAGRAM/README.md) |
 | `ELEMENT_PAIR_OTHER` Two different elements, in order | 20 | compound | NAMED in REA_01 | 1 | `TEMPLATED/tpl_ladder.json` | [00_NAMED/ELEMENT_PAIR_OTHER/](00_NAMED/ELEMENT_PAIR_OTHER/README.md) |
 | `ELEMENT_GOD_DIRECTION` God by Day Master element, to grow or to release | 100 | compound | NAMED in REA_01, held in ELEMENT_GOD | 2 | `ELEMENT_GOD/*.json` | [ELEMENT_GOD/](ELEMENT_GOD/README.md) |
 | `ELEMENT_PAIR_CARRY_STATE` Element pair by carry state | 115 | compound | NAMED in REA_01, held in ELEMENT_PAIR | 2 | `ELEMENT_PAIR/*.json` | [ELEMENT_PAIR/](ELEMENT_PAIR/README.md) |
@@ -89,28 +89,28 @@ A new axis with no folder has its card under `00_NEW_AXES/`, in one of three fol
 | `STRUCTURE_STATE` The state of a structure | 87 | computed | NAMED in REA_01 | 1 | `TEMPLATED/tpl_depth.json` | [00_NAMED/STRUCTURE_STATE/](00_NAMED/STRUCTURE_STATE/README.md) |
 | `SHOWN` Shown, rooted, hidden | 3 | computed | NAMED in REA_01 | 1 | `00_NAMED/SHOWN/shown.json` | [00_NAMED/SHOWN/](00_NAMED/SHOWN/README.md) |
 | `BOND_GATE_SET` Bond by the gates it joins | 41 | computed | NAMED in REA_01 | 1 | `TEMPLATED/tpl_depth.json` | [00_NAMED/BOND_GATE_SET/](00_NAMED/BOND_GATE_SET/README.md) |
-| `YEAR_REACTION` The reactions of a year | 14 | computed | NAMED in REA_01 | 1 | code | [00_NAMED/YEAR_REACTION/](00_NAMED/YEAR_REACTION/README.md) |
+| `YEAR_REACTION` The reactions of a year | 14 | computed | NAMED in REA_01 | 1 | `00_NAMED/YEAR_REACTION/year_reactions.json` | [00_NAMED/YEAR_REACTION/](00_NAMED/YEAR_REACTION/README.md) |
 | `YEAR_REACTION_FAMILY` Reaction by the function of the year's god | 22 | computed | NAMED in REA_01 | 2 | `TEMPLATED/tpl_year.json` | [00_NAMED/YEAR_REACTION_FAMILY/](00_NAMED/YEAR_REACTION_FAMILY/README.md) |
 | `YEAR_REACTION_FAMILY_STRENGTH` Reaction by function and strength | 42 | computed | NAMED in REA_01 | 2 | `TEMPLATED/tpl_year.json` | [00_NAMED/YEAR_REACTION_FAMILY_STRENGTH/](00_NAMED/YEAR_REACTION_FAMILY_STRENGTH/README.md) |
 | `MEET_KIND` Rare meetings of a year sign | 4 | computed | NAMED in REA_01 | 4 | `TEMPLATED/tpl_year.json` | [00_NAMED/MEET_KIND/](00_NAMED/MEET_KIND/README.md) |
 | `TURN_KIND_POLE` Turning month by grow, release, even | 9 | computed | NAMED in REA_01 | 2 | `TEMPLATED/tpl_year.json` | [00_NAMED/TURN_KIND_POLE/](00_NAMED/TURN_KIND_POLE/README.md) |
-| `DOMAIN_STATE` How a period touches a part of life | 4 | computed | NAMED in REA_01 | 1 | code | [00_NAMED/DOMAIN_STATE/](00_NAMED/DOMAIN_STATE/README.md) |
-| `EVENT_KIND` The six landings | 6 | computed | NAMED in REA_01 | 2 | code | [00_NAMED/EVENT_KIND/](00_NAMED/EVENT_KIND/README.md) |
+| `DOMAIN_STATE` How a period touches a part of life | 4 | computed | NAMED in REA_01 | 1 | `00_NAMED/DOMAIN_STATE/domain_states.json` | [00_NAMED/DOMAIN_STATE/](00_NAMED/DOMAIN_STATE/README.md) |
+| `EVENT_KIND` The six landings | 6 | computed | NAMED in REA_01 | 2 | `00_NAMED/EVENT_KIND/event_kinds.json` | [00_NAMED/EVENT_KIND/](00_NAMED/EVENT_KIND/README.md) |
 | `EVENT_KIND_GATE` Landing by the gate it lands on | 24 | computed | NAMED in REA_01 | 6 | `TEMPLATED/tpl_almanac.json`, `TEMPLATED/tpl_chapters.json`, `TEMPLATED/tpl_depth.json`, `TEMPLATED/tpl_year.json` | [00_NAMED/EVENT_KIND_GATE/](00_NAMED/EVENT_KIND_GATE/README.md) |
 | `LANDING` The lead landing of a period, or none | 25 | computed | NAMED in REA_01 | 2 | `TEMPLATED/tpl_year.json` | [00_NAMED/LANDING/](00_NAMED/LANDING/README.md) |
-| `LEAD_KIND` What leads a period | 12 | computed | NAMED in REA_01 | 1 | the engine (computed) | [00_NAMED/LEAD_KIND/](00_NAMED/LEAD_KIND/README.md) |
+| `LEAD_KIND` What leads a period | 12 | computed | NAMED in REA_01 | 1 | `00_NAMED/LEAD_KIND/lead_kinds.json` | [00_NAMED/LEAD_KIND/](00_NAMED/LEAD_KIND/README.md) |
 | `PILLAR_ECHO` The reader's own day comes back | 2 | computed | NAMED in REA_01 | 1 | `TEMPLATED/tpl_almanac.json` | [00_NAMED/PILLAR_ECHO/](00_NAMED/PILLAR_ECHO/README.md) |
 | `PERIOD_LEAD` The lead of a period, in full | 37 | computed | NAMED in REA_01 | 1 | `TEMPLATED/tpl_almanac.json` | [00_NAMED/PERIOD_LEAD/](00_NAMED/PERIOD_LEAD/README.md) |
 | `MARK` The marks of a reader's calendar | 5 | computed | NAMED in REA_01 | 2 | `TEMPLATED/tpl_almanac.json` | [00_NAMED/MARK/](00_NAMED/MARK/README.md) |
 | `STAR_DAY` The stars of a passing day | 8 | computed | NAMED in REA_01 | 1 | `TEMPLATED/tpl_almanac.json` | [00_NAMED/STAR_DAY/](00_NAMED/STAR_DAY/README.md) |
 | `DAY_SIGN` The signs of a day's lead | 8 | computed | NAMED in REA_01 | 1 | the icon set | [00_NAMED/DAY_SIGN/](00_NAMED/DAY_SIGN/README.md) |
 | `TIE` How two branches stand | 7 | pair | NAMED in REA_01 | 1 | `00_NAMED/TIE/ties.json` | [00_NAMED/TIE/](00_NAMED/TIE/README.md) |
-| `ANIMAL` The twelve animals | 12 | calendar | NAMED in REA_01 | 1 | code | [00_NAMED/ANIMAL/](00_NAMED/ANIMAL/README.md) |
+| `ANIMAL` The twelve animals | 12 | calendar | NAMED in REA_01 | 1 | `00_NAMED/ANIMAL/animals.json` | [00_NAMED/ANIMAL/](00_NAMED/ANIMAL/README.md) |
 | `PERIOD` Day, month, year | 3 | calendar | NAMED in REA_01 | 2 | the engine (computed) | [00_NAMED/PERIOD/](00_NAMED/PERIOD/README.md) |
 | `TIME_SPAN` Chapter, decade, year, month, day | 5 | calendar | NAMED in REA_01 | 1 | the engine (computed) | [00_NAMED/TIME_SPAN/](00_NAMED/TIME_SPAN/README.md) |
 | `LUNAR_SIDE` Lunar New Year before or after 立春 | 2 | calendar | NAMED in REA_01 | 2 | `TEMPLATED/tpl_year.json` | [00_NAMED/LUNAR_SIDE/](00_NAMED/LUNAR_SIDE/README.md) |
 | `ELEMENT_PAIR_UNORDERED` Two Day Master elements, in either order | 15 | pair | NAMED in REA_01 | 1 | `TEMPLATED/tpl_compat.json` | [00_NAMED/ELEMENT_PAIR_UNORDERED/](00_NAMED/ELEMENT_PAIR_UNORDERED/README.md) |
-| `PAIR_RELATION` How one element stands to the other | 5 | pair | NAMED in REA_01 | 2 | `TEMPLATED/tpl_compat.json`, code | [00_NAMED/PAIR_RELATION/](00_NAMED/PAIR_RELATION/README.md) |
+| `PAIR_RELATION` How one element stands to the other | 5 | pair | NAMED in REA_01 | 2 | `TEMPLATED/tpl_compat.json`, `00_NAMED/PAIR_RELATION/pair_relations.json` | [00_NAMED/PAIR_RELATION/](00_NAMED/PAIR_RELATION/README.md) |
 | `COMPAT_ART` The picture class of a pair | 11 | pair | NAMED in REA_01 | 1 | picture files | [00_NAMED/COMPAT_ART/](00_NAMED/COMPAT_ART/README.md) |
 | `CHART` The whole chart | 1 | primitive | NAMED in REA_01 | 7 | the engine (computed), code | [00_NAMED/CHART/](00_NAMED/CHART/README.md) |
 | `PAIR` The pair of charts | 1 | pair | NAMED in REA_01 | 2 | the engine (computed) | [00_NAMED/PAIR/](00_NAMED/PAIR/README.md) |
@@ -409,7 +409,7 @@ Every variable has one placeholder template, a JSON file named after the variabl
 | 83 | `EVENT_KIND` | computed | `00_NAMED/EVENT_KIND/` | listed (6) | 2 | 2 | 18 | 14 | 0 | 0 | 4 |
 | 84 | `EVENT_KIND_GATE` | computed | `00_NAMED/EVENT_KIND_GATE/` | listed (24) | 6 | 6 | 288 | 189 | 0 | 0 | 99 |
 | 85 | `LANDING` | computed | `00_NAMED/LANDING/` | listed (25) | 2 | 2 | 125 | 75 | 0 | 50 | 0 |
-| 86 | `LEAD_KIND` | computed | `00_NAMED/LEAD_KIND/` | listed (12) | 1 | 1 | 36 | 25 | 0 | 0 | 11 |
+| 86 | `LEAD_KIND` | computed | `00_NAMED/LEAD_KIND/` | listed (12) | 1 | 1 | 38 | 27 | 0 | 0 | 11 |
 | 87 | `PILLAR_ECHO` | computed | `00_NAMED/PILLAR_ECHO/` | listed (2) | 1 | 1 | 2 | 2 | 0 | 0 | 0 |
 | 88 | `PERIOD_LEAD` | computed | `00_NAMED/PERIOD_LEAD/` | listed (37) | 1 | 1 | 38 | 37 | 0 | 0 | 1 |
 | 89 | `MARK` | computed | `00_NAMED/MARK/` | listed (5) | 2 | 2 | 10 | 10 | 0 | 0 | 0 |
@@ -449,7 +449,7 @@ Every variable has one placeholder template, a JSON file named after the variabl
 
 | Total | Axes | Templates | Slots | Pointed at | Worked out | To write | Unreachable |
 |---|---|---|---|---|---|---|---|
-| Every live axis | 122 | 359 | 11,417 | 8,920 | 756 | 596 | 832 |
+| Every live axis | 122 | 359 | 11,419 | 8,922 | 756 | 596 | 832 |
 
 ## 8. Every template (359)
 
@@ -783,7 +783,7 @@ One row a variable, in the order of the map. 359 templates list their slots by m
 | `code.depthResolve.WHEN` | text.vocab | `TEMPLATED` | [code.depthResolve.WHEN.template.json](TEMPLATED/code.depthResolve.WHEN.template.json) | 7 | 7 | 0 | 0 | 0 | by member |
 | `code.dayMetrics.labels` | text.vocab | `DAY_MEASURE` | [code.dayMetrics.labels.template.json](00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/code.dayMetrics.labels.template.json) | 11 | 7 | 0 | 0 | 4 | by member |
 | `code.compatMetrics.labels` | text.vocab | `PAIR_MEASURE` | [code.compatMetrics.labels.template.json](00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/code.compatMetrics.labels.template.json) | 16 | 11 | 0 | 0 | 5 | by member |
-| `code.almanac.RARITY` | text.vocab | `LEAD_KIND` | [code.almanac.RARITY.template.json](00_NAMED/LEAD_KIND/code.almanac.RARITY.template.json) | 36 | 25 | 0 | 0 | 11 | by member |
+| `code.almanac.RARITY` | text.vocab | `LEAD_KIND` | [code.almanac.RARITY.template.json](00_NAMED/LEAD_KIND/code.almanac.RARITY.template.json) | 38 | 27 | 0 | 0 | 11 | by member |
 | `code.AlmanacViews.CODEX_NOTE` | text.vocab | `CODEX_ENTRY` | [code.AlmanacViews.CODEX_NOTE.template.json](00_NAMED/CODEX_ENTRY/code.AlmanacViews.CODEX_NOTE.template.json) | 8 | 4 | 0 | 0 | 4 | by member |
 | `code.CompatB1.TIE` | text.vocab | `PAIR_RELATION` | [code.CompatB1.TIE.template.json](00_NAMED/PAIR_RELATION/code.CompatB1.TIE.template.json) | 10 | 10 | 0 | 0 | 0 | by member |
 | `code.AlmanacDayB1.condition_head` | text.template | `TEMPLATED` | [code.AlmanacDayB1.condition_head.template.json](TEMPLATED/code.AlmanacDayB1.condition_head.template.json) | 2 | 2 | 0 | 0 | 0 | by member |
@@ -824,20 +824,14 @@ The slots are counted from the templates. The numbers of the map are summed from
 | What | The templates | The map | How they meet |
 |---|---|---|---|
 | Templates | 359 | 359 variables | One template a variable. |
-| Slots pointed at | 8,920 | 8,594 written and 328 written and out of reach: 8,922 | -2, in 1 variables listed below (-2). |
+| Slots pointed at | 8,922 | 8,594 written and 328 written and out of reach: 8,922 | Equal. |
 | Slots to write | 596 | 412 units missing: 328 on chart classes (the number REA_03 prints) and 84 on the 7 variables keyed by a year (JIAZI, WORLD_YEAR), where one year is due each year (the member due next only, owner Q36: 313 more units missing are not due yet). And 184 units of the year sign due next on the 12 variables written again for each year sign, 戊申 (92 units on 6 variables) and the lived form of 丙午 (92 units on 6 variables). 596 in all | Equal. |
 | Slots worked out | 756 | 489 units of 26 metrics, never written. 17 derived facts, which have no units | 489 slots of metrics, one a unit. 267 slots of derived facts, one a member, or one for a fact with no axis. |
 | Slots not due yet | 313 | 313 units missing on members that are not the member due next (member_due_next, owner Q36) | Equal. |
 | Slots unreachable | 832 | not a number of the map | The cells of members by forms by alternates for which no line is due. They are the cells cut under `units`, less the lines the station writes for them all the same, which are pointed at and marked out of reach. For text held in code they are the cells the map names under `cells_with_no_line`. |
-| Every slot | 11,417 | 10,880 cells (members by forms by alternates, summed) | More slots than cells: a line written again for each year sign has a slot for each sign written and for the sign due next, a cell that holds several lines has a slot for each, and a fact with no axis has one slot. |
+| Every slot | 11,419 | 10,880 cells (members by forms by alternates, summed) | More slots than cells: a line written again for each year sign has a slot for each sign written and for the sign due next, a cell that holds several lines has a slot for each, and a fact with no axis has one slot. |
 
-### The 1 variables where the slots are not the numbers of the map
-
-| Variable | Pointed at | The map: written | Difference | To write | The map: missing | Difference | Why |
-|---|---|---|---|---|---|---|---|
-| `code.almanac.RARITY` | 25 | 27 | -2 | 0 | 0 | 0 | The map counts 27 lines, and the template points at 25 cells: a cell holds more than one line, or a line sits beside the table. The lines sit in code, so the template has one slot a cell. Units as counted: 27. RARITY holds 25 phrases (11 for a day, 7 for a month, 7 for a year, 7 of them distinct) and RARITY_EXACT holds 2 more for an exact return of the pillar. A quiet period has none. |
-
-Sum of the differences: pointed at -2, to write 0.
+No variable differs.
 
 ## 10. Slots a writer has filled
 

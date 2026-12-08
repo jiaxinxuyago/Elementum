@@ -19,10 +19,10 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Written | 36 |
 | Missing | 0 |
 | Status | live |
-| Lives today | code: `src/components/dashboard/ChartResonanceScreen.jsx`, HOURS |
+| Lives today | station: `00_NAMED/BRANCH/branches.json`, key `hour`. Also in: components/dashboard/ChartResonanceScreen.jsx:21 HOURS (br, animal and win of the twelve rows, lines 22 to 33. The app reads this code copy until its B26 batch switches the screen.) |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NOT_IN_STATION`: The words live in code and have no station file (ruling 12). |
-| Notes | Three parts a branch hour: the character, the animal name, the clock window. 36 units. The animal names repeat code.yearSign.YEAR_ANIMAL, here as the names of the twelve double-hours. The new design does not print the animal (ruling Q9 of 4 December): the hour reads by its character and its clock window. The twelve names stay in the table for the older version. |
+| Flags | none |
+| Notes | Three parts a branch hour: the character, the animal name, the clock window. 36 units. The animal names repeat code.yearSign.YEAR_ANIMAL, here as the names of the twelve double-hours. The new design does not print the animal (ruling Q9 of 4 December): the hour reads by its character and its clock window. The twelve names stay in the table for the older version. B26 S8 (8 December 2026): the words moved into the station file beside the card of BRANCH (owner Q34), read from the code by script, never retyped. Forms: sign (br in the code), animal and window (win). Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/dashboard/ChartResonanceScreen.jsx, HOURS. |
 
 ## Fields that draw it
 

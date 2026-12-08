@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.AlmanacViews.CUE, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:c31f89c3e3d9e0df3b80ae935977676e7d6e1e9581ff900332dbea2eb17a7085",
-  "seal_parts": "38b2b41edc78feed0081eea7baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc339671a95d0edcdd0957973fe8248ad1c54aee0bd6c8d51df043ed0ac4685b8b6bec553aa06f81d374d511c332b6fa9d7a3c203d6991490f6842c3e6203102e76462ded067f9d43ee0c7aa2276d7497a753a50af885b670c4d908d23c0b33c29b3e56fefc48518ba220516833cebd752b7f79a9aebbf71b128993eb0b6f70c7b3fda90daec9aea15672a4bc7cfeaa2bd",
+  "seal": "sha256:55425c2c6d98c654c95b078ecb35dc4fb8647e300e99ef764e5fa72148fe97dc",
+  "seal_parts": "38b2b41edc78feed0081eea7baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc339671a95d0edcdd0957973fe8248ad1c54aee0bd6c8d51df043ed0ac4685b8b6bec553aa06f81d374d511c332b6fa9d7a3c203d6991490f6842c3e6203102e76462ded067f9d43ee0c7aa2276d7497ac72eeb7c12ec5c5ae2993607a253c66f6c20e602578086a73444af7b437260d96c873052c1c59c3a33d6925045227ffbc48518ba220516833cebd752b7f79a9aebbf71b128993eb0b6f70c7bbc101ed3d9adc5ac71af0b02bc5e6654",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -43,13 +43,20 @@
     "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
   },
   "content_lives_today": {
-    "words": "Code: Elementum_App/src/components/dashboard/almanac/AlmanacViews.jsx, CUE.",
+    "words": "The station file Reading/Database/templates/by_axis/json/00_NAMED/DOMAIN_STATE/domain_states.json, key candidates.cue.",
     "source": {
-      "kind": "code",
-      "path": "components/dashboard/almanac/AlmanacViews.jsx",
-      "key": "CUE",
+      "kind": "station",
+      "path": "00_NAMED/DOMAIN_STATE/domain_states.json",
+      "key": "candidates.cue",
       "also": [
-        "components/journey/DepthViews.jsx:218 (its own copy of Quiet, Open, Tested, Mixed, read by a domain page)"
+        "components/dashboard/almanac/AlmanacViews.jsx:174 CUE (the four words. The app reads this code copy until its B26 batch switches the screen.)",
+        "components/journey/DepthViews.jsx:218 YEAR_CUE (its own copy of the four words, read by a domain page)",
+        "components/dashboard/almanac/AlmanacYearB2.jsx:53 (the word of quiet, typed for a part that is not lit)",
+        "components/dashboard/almanac/AlmanacYearB2.jsx:54 (the word of quiet, typed for a part that is not lit)",
+        "components/dashboard/almanac/AlmanacYearB2.jsx:67 (the word of quiet, typed for a part that is not lit)",
+        "components/dashboard/almanac/AlmanacYearB2.jsx:70 (the word of quiet, typed for a part that is not lit)",
+        "components/dashboard/almanac/AlmanacMonthB1.jsx:51 (the word of quiet, typed for a part that is not lit)",
+        "components/dashboard/almanac/AlmanacMonthB1.jsx:54 (the word of quiet, typed for a part that is not lit)"
       ]
     }
   },
@@ -65,9 +72,9 @@
   },
   "slots_listed": "by member",
   "slots": [
-    {"slot":"quiet","member":"quiet","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/almanac/AlmanacViews.jsx","key":"CUE","entry":"quiet"}},
-    {"slot":"open","member":"open","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/almanac/AlmanacViews.jsx","key":"CUE","entry":"open"}},
-    {"slot":"tested","member":"tested","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/almanac/AlmanacViews.jsx","key":"CUE","entry":"tested"}},
-    {"slot":"mixed","member":"mixed","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/almanac/AlmanacViews.jsx","key":"CUE","entry":"mixed"}}
+    {"slot":"cue.quiet","member":"quiet","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/DOMAIN_STATE/domain_states.json","key":"candidates.cue.quiet"}},
+    {"slot":"cue.open","member":"open","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/DOMAIN_STATE/domain_states.json","key":"candidates.cue.open"}},
+    {"slot":"cue.tested","member":"tested","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/DOMAIN_STATE/domain_states.json","key":"candidates.cue.tested"}},
+    {"slot":"cue.mixed","member":"mixed","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/DOMAIN_STATE/domain_states.json","key":"candidates.cue.mixed"}}
   ]
 }

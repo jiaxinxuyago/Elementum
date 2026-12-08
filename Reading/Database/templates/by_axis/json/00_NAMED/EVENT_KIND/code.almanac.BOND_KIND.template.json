@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.almanac.BOND_KIND, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:429e1e9f376418e78135f338654e9bdfb70039448931437bac61fb7ddfc4ad14",
-  "seal_parts": "0afd59ffdc78feed94f08b78baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc641eb4b5e44530620957973fe8248ad173c5f54c4bec550c4876d778fe549d1c0e7167d9d2ca98509e8961ced5a3cbd74232d87d7a3c203d6991490fdc6c576b6dcc872824b039d867f9d43ee0c7aa22c58dd93e1f59ccc0885b670cc8715e79590f078cc48518ba0d831b7b11c26f43f94c7ffab7f79a9aebbf71b15b41fe74b6f70c7b2efe6500c74f0db598dcd653a35a137abaa341e685fe3dd7d4bf77b761286b266abd7a02cbd48dfcc7f0035db0b79872",
+  "seal": "sha256:b9d5082a571e6c76d2d50c099253fe71ce876747883d900975cc85ebd2b19283",
+  "seal_parts": "0afd59ffdc78feed94f08b78baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc641eb4b5e44530620957973fe8248ad173c5f54c4bec550c4876d778fe549d1c0e7167d9d2ca98509e8961ced5a3cbd74232d87d7a3c203d6991490fdc6c576b6dcc872824b039d867f9d43ee0c7aa22c58dd93e3f02e9b912ec5c5a3f1cc4ebd19d893d5f7fa8d0b3e5d52ee8e6f0b59b203cce0b6ed2c6ece005ebf5af25c519755e9d6bf53ea007c7568823cab06ddb579cf6111d44da921b8ef044aba5d1cac6e5a0e257a96eb22763031fa4d6f1b5ac959bc48518ba0d831b7b11c26f43f94c7ffab7f79a9aebbf71b15b41fe74b6f70c7bb3a4c32119f370911c266a4ce180098f1ebad38f2c954bc5fbec4e79abb30407d023a2205df9c82c96bb66e494f3a381",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -46,11 +46,33 @@
     "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04. Why units are not the plain product: 8 of 12: frame holds 半合 and 三合, punish holds 刑 and 伏吟, and the other four kinds hold one name. 4 cells hold no line by design. The map names them."
   },
   "content_lives_today": {
-    "words": "Code: Elementum_App/src/engine/almanac/index.js, BOND_KIND keys, and 伏吟 at line 196.",
+    "words": "The station file Reading/Database/templates/by_axis/json/00_NAMED/EVENT_KIND/event_kinds.json, key candidates.sign_zh.",
     "source": {
-      "kind": "code",
-      "path": "engine/almanac/index.js",
-      "key": "BOND_KIND keys, and 伏吟 at line 196"
+      "kind": "station",
+      "path": "00_NAMED/EVENT_KIND/event_kinds.json",
+      "key": "candidates.sign_zh",
+      "also": [
+        "engine/almanac/index.js:41 BOND_KIND (its keys are the seven names, each with its kind. The app reads this code copy until its B26 batch switches the screen.)",
+        "engine/almanac/index.js:196 (伏吟, the type of the bond the Almanac engine writes for the exact return of a pillar. The year page prints the type of a landing)",
+        "engine/depth/chartDepth.js:205 (六合, the type branchBonds gives a bond: the string the year page prints)",
+        "engine/depth/chartDepth.js:206 (六冲, the type branchBonds gives a bond: the string the year page prints)",
+        "engine/depth/chartDepth.js:207 (六害, the type branchBonds gives a bond: the string the year page prints)",
+        "engine/depth/chartDepth.js:208 (刑, the type branchBonds gives a bond: the string the year page prints)",
+        "engine/depth/chartDepth.js:209 (自刑, the type branchBonds gives a bond: the string the year page prints)",
+        "engine/depth/chartDepth.js:215 (三合, the type branchBonds gives a bond: the string the year page prints)",
+        "engine/depth/chartDepth.js:216 (半合, the type branchBonds gives a bond: the string the year page prints)",
+        "engine/almanac/index.js:188 (六合 in a test of the type of a bond. A key of the engine, not printed from here. By owner Q35 it stays.)",
+        "engine/almanac/index.js:223 (伏吟 in a test of the type of a bond. A key of the engine, not printed from here. By owner Q35 it stays.)",
+        "components/reading/chaptersResolve.js:31 BOND_KIND (a table keyed by the names. A key of the engine, not printed from here. By owner Q35 it stays.)",
+        "components/reading/chaptersResolve.js:32 BOND_PRI (a table keyed by the names. A key of the engine, not printed from here. By owner Q35 it stays.)",
+        "components/reading/depthResolve.js:55 BOND_KEY (a table keyed by the names. A key of the engine, not printed from here. By owner Q35 it stays.)",
+        "components/reading/depthResolve.js:188 BOND_RANK (a table keyed by the names. A key of the engine, not printed from here. By owner Q35 it stays.)",
+        "components/reading/depthResolve.js:193 (刑 in a test or a bond made by the code. A key of the engine, not printed from here. By owner Q35 it stays.)",
+        "components/reading/depthResolve.js:197 (刑 in a test or a bond made by the code. A key of the engine, not printed from here. By owner Q35 it stays.)",
+        "components/reading/depthResolve.js:330 (自刑, 六合, 六冲, 六害, 刑 in a test or a bond made by the code. A key of the engine, not printed from here. By owner Q35 it stays.)",
+        "components/reading/depthResolve.js:335 (六冲, 刑, 六害, 自刑 in a test or a bond made by the code. A key of the engine, not printed from here. By owner Q35 it stays.)",
+        "engine/depth/season.js:41 (三合, 半合 in a test or a bond made by the code. A key of the engine, not printed from here. By owner Q35 it stays.)"
+      ]
     }
   },
   "slot_states": {
@@ -66,17 +88,17 @@
   },
   "slots_listed": "by member",
   "slots": [
-    {"slot":"clash · part 1","member":"clash","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/engine/almanac/index.js","key":"BOND_KIND keys, and 伏吟 at line 196","entry":"clash"}},
-    {"slot":"clash · part 2","member":"clash","state":"unreachable","cells":1,"why":"No line by design: Elementum_App/src/engine/almanac/index.js, BOND_KIND keys, and 伏吟 at line 196 holds no line for this cell."},
-    {"slot":"punish · part 1","member":"punish","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/engine/almanac/index.js","key":"BOND_KIND keys, and 伏吟 at line 196","entry":"punish"}},
-    {"slot":"punish · part 2","member":"punish","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/engine/almanac/index.js","key":"BOND_KIND keys, and 伏吟 at line 196","entry":"punish"}},
-    {"slot":"harm · part 1","member":"harm","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/engine/almanac/index.js","key":"BOND_KIND keys, and 伏吟 at line 196","entry":"harm"}},
-    {"slot":"harm · part 2","member":"harm","state":"unreachable","cells":1,"why":"No line by design: Elementum_App/src/engine/almanac/index.js, BOND_KIND keys, and 伏吟 at line 196 holds no line for this cell."},
-    {"slot":"bind · part 1","member":"bind","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/engine/almanac/index.js","key":"BOND_KIND keys, and 伏吟 at line 196","entry":"bind"}},
-    {"slot":"bind · part 2","member":"bind","state":"unreachable","cells":1,"why":"No line by design: Elementum_App/src/engine/almanac/index.js, BOND_KIND keys, and 伏吟 at line 196 holds no line for this cell."},
-    {"slot":"frame · part 1","member":"frame","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/engine/almanac/index.js","key":"BOND_KIND keys, and 伏吟 at line 196","entry":"frame"}},
-    {"slot":"frame · part 2","member":"frame","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/engine/almanac/index.js","key":"BOND_KIND keys, and 伏吟 at line 196","entry":"frame"}},
-    {"slot":"repeat · part 1","member":"repeat","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/engine/almanac/index.js","key":"BOND_KIND keys, and 伏吟 at line 196","entry":"repeat"}},
-    {"slot":"repeat · part 2","member":"repeat","state":"unreachable","cells":1,"why":"No line by design: Elementum_App/src/engine/almanac/index.js, BOND_KIND keys, and 伏吟 at line 196 holds no line for this cell."}
+    {"slot":"sign_zh.clash[\"六冲\"]","member":"clash","form":"六冲","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/EVENT_KIND/event_kinds.json","key":"candidates.sign_zh.clash[\"六冲\"]"}},
+    {"slot":"clash · no line","member":"clash","state":"unreachable","cells":1,"why":"8 of 12: frame holds 半合 and 三合, punish holds 刑 and 伏吟, and the other four kinds hold one name."},
+    {"slot":"sign_zh.punish[\"刑\"]","member":"punish","form":"刑","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/EVENT_KIND/event_kinds.json","key":"candidates.sign_zh.punish[\"刑\"]"}},
+    {"slot":"sign_zh.punish[\"伏吟\"]","member":"punish","form":"伏吟","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/EVENT_KIND/event_kinds.json","key":"candidates.sign_zh.punish[\"伏吟\"]"}},
+    {"slot":"sign_zh.harm[\"六害\"]","member":"harm","form":"六害","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/EVENT_KIND/event_kinds.json","key":"candidates.sign_zh.harm[\"六害\"]"}},
+    {"slot":"harm · no line","member":"harm","state":"unreachable","cells":1,"why":"8 of 12: frame holds 半合 and 三合, punish holds 刑 and 伏吟, and the other four kinds hold one name."},
+    {"slot":"sign_zh.bind[\"六合\"]","member":"bind","form":"六合","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/EVENT_KIND/event_kinds.json","key":"candidates.sign_zh.bind[\"六合\"]"}},
+    {"slot":"bind · no line","member":"bind","state":"unreachable","cells":1,"why":"8 of 12: frame holds 半合 and 三合, punish holds 刑 and 伏吟, and the other four kinds hold one name."},
+    {"slot":"sign_zh.frame[\"半合\"]","member":"frame","form":"半合","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/EVENT_KIND/event_kinds.json","key":"candidates.sign_zh.frame[\"半合\"]"}},
+    {"slot":"sign_zh.frame[\"三合\"]","member":"frame","form":"三合","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/EVENT_KIND/event_kinds.json","key":"candidates.sign_zh.frame[\"三合\"]"}},
+    {"slot":"sign_zh.repeat[\"自刑\"]","member":"repeat","form":"自刑","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/EVENT_KIND/event_kinds.json","key":"candidates.sign_zh.repeat[\"自刑\"]"}},
+    {"slot":"repeat · no line","member":"repeat","state":"unreachable","cells":1,"why":"8 of 12: frame holds 半合 and 三合, punish holds 刑 and 伏吟, and the other four kinds hold one name."}
   ]
 }

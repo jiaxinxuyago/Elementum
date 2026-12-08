@@ -29,7 +29,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 | Variable | Name | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Lives today | Pages that draw it |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| [`code.ChartResonanceScreen.HOURS`](../../../../by_variable/md/code.ChartResonanceScreen.HOURS.md) | The twelve branch hours of the hour finder (sign, animal, clock window) | text.vocab | BRANCH × 12 | 3 | 1 | 36 | 36 | 0 | live | code: `src/components/dashboard/ChartResonanceScreen.jsx`, HOURS | profile.hour.result |
+| [`code.ChartResonanceScreen.HOURS`](../../../../by_variable/md/code.ChartResonanceScreen.HOURS.md) | The twelve branch hours of the hour finder (sign, animal, clock window) | text.vocab | BRANCH × 12 | 3 | 1 | 36 | 36 | 0 | live | station: `00_NAMED/BRANCH/branches.json`, key `hour`. Also in: components/dashboard/ChartResonanceScreen.jsx:21 HOURS (br, animal and win of the twelve rows, lines 22 to 33. The app reads this code copy until its B26 batch switches the screen.) | profile.hour.result |
 
 ## New since the Beta 1 design (1)
 

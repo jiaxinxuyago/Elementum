@@ -16,22 +16,21 @@
     "missing": 0,
     "status": "live",
     "source": {
-      "kind": "code",
-      "path": "components/reading/chaptersResolve.js",
-      "key": "LAND_VERB",
+      "kind": "station",
+      "path": "00_NAMED/EVENT_KIND/event_kinds.json",
+      "key": "candidates.land_verb",
       "also": [
-        "components/dashboard/almanac/almanacResolve.js:32 VERB (the same six verbs in lower case, set into the landing clause)"
+        "components/reading/chaptersResolve.js:34 LAND_VERB (the six verbs with a capital, set before \"your {gate name}\". The app reads this code copy until its B26 batch switches the screen.)",
+        "components/dashboard/almanac/almanacResolve.js:32 VERB (the same six verbs with a small first letter, set into the landing clause)"
       ]
     },
     "flags": [
-      "SPECIAL_FAMILY",
-      "NOT_IN_STATION"
+      "SPECIAL_FAMILY"
     ],
     "flag_note": {
-      "SPECIAL_FAMILY": "EVENT_KIND: Computed from a period's branch against the chart.",
-      "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+      "SPECIAL_FAMILY": "EVENT_KIND: Computed from a period's branch against the chart."
     },
-    "notes": "Slot: the gate name (code.positions.GATES). The six verbs are typed in two tables, one with a capital and one without.",
+    "notes": "Slot: the gate name (code.positions.GATES). The six verbs are typed in two tables, one with a capital and one without. B26 S8 (8 December 2026): the words moved into the station file beside the card of EVENT_KIND (owner Q34), read from the code by script, never retyped. The second table holds the word in lower case: a reader of the station takes the word and lowers it. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/reading/chaptersResolve.js, LAND_VERB.",
     "pages": [
       "guidance.chapters.decade",
       "guidance.chapters.years",

@@ -1,0 +1,89 @@
+{
+  "$archetype": "branches",
+  "axis": "BRANCH",
+  "key": "branches",
+  "canonical_name": null,
+  "construct": "The twelve branches: the twelve hours of the hour finder, each with its character, its animal and its clock window (hour). The station file of the class, beside its card (owner Q34, 7 December 2026).",
+  "candidate_note": "The words as the app code held them on 2026-12-08, moved by B26 S8. The app still reads them from code until the screen batch of each variable (source.also of the variable in Reading/Database/datamap/variables.json names each code place). Until then they are read-only in the md twin.",
+  "sources": [
+    "Reading/Database/datamap/variables.json",
+    "ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/BACKLOG.md (Q31, Q33, Q34, Q35)",
+    "ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/work/21/PLAN.md (S8)"
+  ],
+  "status_note": "LIVE · moved from code (B26 S8), still shown from code until its screen batch",
+  "candidates": {
+    "hour": {
+      "子": {
+        "sign": "子",
+        "animal": "Rat",
+        "window": "11pm–1am"
+      },
+      "丑": {
+        "sign": "丑",
+        "animal": "Ox",
+        "window": "1–3am"
+      },
+      "寅": {
+        "sign": "寅",
+        "animal": "Tiger",
+        "window": "3–5am"
+      },
+      "卯": {
+        "sign": "卯",
+        "animal": "Rabbit",
+        "window": "5–7am"
+      },
+      "辰": {
+        "sign": "辰",
+        "animal": "Dragon",
+        "window": "7–9am"
+      },
+      "巳": {
+        "sign": "巳",
+        "animal": "Snake",
+        "window": "9–11am"
+      },
+      "午": {
+        "sign": "午",
+        "animal": "Horse",
+        "window": "11am–1pm"
+      },
+      "未": {
+        "sign": "未",
+        "animal": "Goat",
+        "window": "1–3pm"
+      },
+      "申": {
+        "sign": "申",
+        "animal": "Monkey",
+        "window": "3–5pm"
+      },
+      "酉": {
+        "sign": "酉",
+        "animal": "Rooster",
+        "window": "5–7pm"
+      },
+      "戌": {
+        "sign": "戌",
+        "animal": "Dog",
+        "window": "7–9pm"
+      },
+      "亥": {
+        "sign": "亥",
+        "animal": "Pig",
+        "window": "9–11pm"
+      }
+    }
+  },
+  "$provenance": [
+    {
+      "field": "hour",
+      "variable": "code.ChartResonanceScreen.HOURS",
+      "adopted_from": "app code, the words as the app holds them on 2026-12-08: components/dashboard/ChartResonanceScreen.jsx:21",
+      "date": "2026-12-08",
+      "ruling": "owner Q31, Q33 and Q34 (7 December 2026): every reading word has its station JSON as the one source, and a class with no station folder keeps its station JSON beside its card in its 00_ folder. Owner Q35: where a word is also a key of the engine, the station holds the word and the engine keeps the key. B26 batch S8 (work/21/PLAN.md). Read from the code by work/26/S8/scripts/write-station.mjs (spec.mjs), never retyped.",
+      "batch": "B26 S8",
+      "note": "sign: HOURS[].br, the character of the hour. animal: HOURS[].animal, printed only where the design pass is off (owner Q9 of 4 December 2026: sign and clock, no animal). window: HOURS[].win, the clock window. h and tags of the same table score the answers and are not printed: they stay in the code."
+    }
+  ]
+}

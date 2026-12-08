@@ -19,10 +19,10 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Written | 64 |
 | Missing | 0 |
 | Status | live |
-| Lives today | code: `src/engine/almanac/heluo.js`, GRID |
+| Lives today | station: `00_NAMED/HEXAGRAM/hexagrams.json`, key `name_zh`. Also in: engine/almanac/heluo.js:40 GRID (the 64 names with their King Wen numbers, lines 41 to 48. The app reads this code copy until its B26 batch switches the screen.). engine/almanac/yearReactions.js:94 WORLD (the name of the world sign of each entered year, 9 of the 64) |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `SPECIAL_FAMILY`: HEXAGRAM: Keyed by an outcome the engine works out from the chart and the year, not by a standing class of the chart.<br>`NOT_IN_STATION`: The words live in code and have no station file (ruling 12). |
-| Notes | Shown beside the English name (tpl_year · hexname, tpl_year · worldname). The figure itself is two trigrams (TRIGRAM 8) stacked. No trigram is named on the page. |
+| Flags | `SPECIAL_FAMILY`: HEXAGRAM: Keyed by an outcome the engine works out from the chart and the year, not by a standing class of the chart. |
+| Notes | Shown beside the English name (tpl_year · hexname, tpl_year · worldname). The figure itself is two trigrams (TRIGRAM 8) stacked. No trigram is named on the page. B26 S8 (8 December 2026): the words moved into the station file beside the card of HEXAGRAM (owner Q34), read from the code by script, never retyped. The member is the King Wen number, and the engine keeps the grid (owner Q35). Eight of the names are also the names of the eight trigrams (TRI in heluo.js), which are keys of the engine and not these words. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: engine/almanac/heluo.js, GRID. |
 
 ## Fields that draw it
 

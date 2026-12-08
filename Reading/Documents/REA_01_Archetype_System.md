@@ -47,7 +47,7 @@ Around the compound sit the two non-archetype classes: **derived values** (perce
 The data variable map of 2026-12-04 found classes of archetypes that the content and the code already use and that the table above does not name. On 2026-12-05 the owner named 76 of them here, one row each, and ruled that their content stays where it is (owner answers Q8 and Q26, recorded in `ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/BACKLOG.md`). None of these classes has a station folder of its own. Four have their content inside a coarser station folder, and the row says which. The others have their lines in a `TEMPLATED` file, in code, in the icon set or the picture files, or the engine works them out. The table above still owns the classes with a station folder. The rows below are written by `Elementum_App/tools/build-data-var-map.mjs` from `Reading/Database/datamap/axes.json` (each class there carries `named_in: "REA_01"`), so they stay true to the map. The full catalogue, with the basis, the proof and the members of every class, is REA_03 M3.
 
 <!-- GENERATED:datamap:rea01_named START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 007bdea7199b). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 0b83e12ba9ce). Do not edit between the marks. -->
 
 76 classes, in five groups by kind. Each row names the class, its count, what its archetypes are and where its content lives today. The last column is the folder of its card and of one placeholder template for each of its variables, under `Reading/Database/templates/by_axis/json/`. No content moved.
 
@@ -55,8 +55,8 @@ The data variable map of 2026-12-04 found classes of archetypes that the content
 
 | Axis (archetype class) | Count | What its archetypes are | Where its content lives | Card and templates |
 |---|---|---|---|---|
-| **POLARITY** | ×2 | Yang and yin | the icon set, code (`ProfileScreen.jsx`) | [00_NAMED/POLARITY/](../Database/templates/by_axis/json/00_NAMED/POLARITY/README.md) |
-| **BRANCH** | ×12 | The twelve branches | code (`ChartResonanceScreen.jsx`) | [00_NAMED/BRANCH/](../Database/templates/by_axis/json/00_NAMED/BRANCH/README.md) |
+| **POLARITY** | ×2 | Yang and yin | the icon set, `00_NAMED/POLARITY/polarities.json` | [00_NAMED/POLARITY/](../Database/templates/by_axis/json/00_NAMED/POLARITY/README.md) |
+| **BRANCH** | ×12 | The twelve branches | `00_NAMED/BRANCH/branches.json` | [00_NAMED/BRANCH/](../Database/templates/by_axis/json/00_NAMED/BRANCH/README.md) |
 | **POLE** | ×3 | Grow, release, keep | `TEMPLATED/tpl_year.json`, `00_NAMED/POLE/poles.json` | [00_NAMED/POLE/](../Database/templates/by_axis/json/00_NAMED/POLE/README.md) |
 | **DIRECTION** | ×2 | Grow or release | the icon set | [00_NAMED/DIRECTION/](../Database/templates/by_axis/json/00_NAMED/DIRECTION/README.md) |
 | **VOLUME** | ×5 | How much of an energy | `TEMPLATED/tpl_now_line.json` | [00_NAMED/VOLUME/](../Database/templates/by_axis/json/00_NAMED/VOLUME/README.md) |
@@ -102,7 +102,7 @@ The data variable map of 2026-12-04 found classes of archetypes that the content
 
 | Axis (archetype class) | Count | What its archetypes are | Where its content lives | Card and templates |
 |---|---|---|---|---|
-| **HEXAGRAM** | ×64 | The sixty-four hexagrams | `TEMPLATED/tpl_year.json`, the engine (worked out), code (`heluo.js`) | [00_NAMED/HEXAGRAM/](../Database/templates/by_axis/json/00_NAMED/HEXAGRAM/README.md) |
+| **HEXAGRAM** | ×64 | The sixty-four hexagrams | `TEMPLATED/tpl_year.json`, the engine (worked out), `00_NAMED/HEXAGRAM/hexagrams.json` | [00_NAMED/HEXAGRAM/](../Database/templates/by_axis/json/00_NAMED/HEXAGRAM/README.md) |
 | **LEVEL** | ×5 | The five levels of a measure | `00_NAMED/LEVEL/levels.json` | [00_NAMED/LEVEL/](../Database/templates/by_axis/json/00_NAMED/LEVEL/README.md) |
 | **THREAD_STAND** | ×5 | The five stands on a thread | `00_NAMED/THREAD_STAND/thread_stands.json` | [00_NAMED/THREAD_STAND/](../Database/templates/by_axis/json/00_NAMED/THREAD_STAND/README.md) |
 | **LIFT** | ×5 | The lift of a period | `00_NAMED/LIFT/lifts.json` | [00_NAMED/LIFT/](../Database/templates/by_axis/json/00_NAMED/LIFT/README.md) |
@@ -117,16 +117,16 @@ The data variable map of 2026-12-04 found classes of archetypes that the content
 | **STRUCTURE_STATE** | ×87 | The state of a structure (STRUCTURE by STRUCTURE_STATUS by BREAKER by BREAKER_DETAIL) | `TEMPLATED/tpl_depth.json` | [00_NAMED/STRUCTURE_STATE/](../Database/templates/by_axis/json/00_NAMED/STRUCTURE_STATE/README.md) |
 | **SHOWN** | ×3 | Shown, rooted, hidden | `00_NAMED/SHOWN/shown.json` | [00_NAMED/SHOWN/](../Database/templates/by_axis/json/00_NAMED/SHOWN/README.md) |
 | **BOND·GATE_SET** | ×41 | Bond by the gates it joins (BOND by GATE_SET) | `TEMPLATED/tpl_depth.json` | [00_NAMED/BOND_GATE_SET/](../Database/templates/by_axis/json/00_NAMED/BOND_GATE_SET/README.md) |
-| **YEAR_REACTION** | ×14 | The reactions of a year | code (`yearReactions.js`) | [00_NAMED/YEAR_REACTION/](../Database/templates/by_axis/json/00_NAMED/YEAR_REACTION/README.md) |
+| **YEAR_REACTION** | ×14 | The reactions of a year | `00_NAMED/YEAR_REACTION/year_reactions.json` | [00_NAMED/YEAR_REACTION/](../Database/templates/by_axis/json/00_NAMED/YEAR_REACTION/README.md) |
 | **YEAR_REACTION·FAMILY** | ×22 | Reaction by the function of the year's god (YEAR_REACTION by FAMILY) | `TEMPLATED/tpl_year.json` | [00_NAMED/YEAR_REACTION_FAMILY/](../Database/templates/by_axis/json/00_NAMED/YEAR_REACTION_FAMILY/README.md) |
 | **YEAR_REACTION·FAMILY·STRENGTH** | ×42 | Reaction by function and strength (YEAR_REACTION·FAMILY by STRENGTH) | `TEMPLATED/tpl_year.json` | [00_NAMED/YEAR_REACTION_FAMILY_STRENGTH/](../Database/templates/by_axis/json/00_NAMED/YEAR_REACTION_FAMILY_STRENGTH/README.md) |
 | **MEET_KIND** | ×4 | Rare meetings of a year sign | `TEMPLATED/tpl_year.json` | [00_NAMED/MEET_KIND/](../Database/templates/by_axis/json/00_NAMED/MEET_KIND/README.md) |
 | **TURN_KIND·POLE** | ×9 | Turning month by grow, release, even (TURN_KIND by POLE) | `TEMPLATED/tpl_year.json` | [00_NAMED/TURN_KIND_POLE/](../Database/templates/by_axis/json/00_NAMED/TURN_KIND_POLE/README.md) |
-| **DOMAIN_STATE** | ×4 | How a period touches a part of life | code (`AlmanacViews.jsx`) | [00_NAMED/DOMAIN_STATE/](../Database/templates/by_axis/json/00_NAMED/DOMAIN_STATE/README.md) |
-| **EVENT_KIND** | ×6 | The six landings | code (`chaptersResolve.js`), code (`index.js`) | [00_NAMED/EVENT_KIND/](../Database/templates/by_axis/json/00_NAMED/EVENT_KIND/README.md) |
+| **DOMAIN_STATE** | ×4 | How a period touches a part of life | `00_NAMED/DOMAIN_STATE/domain_states.json` | [00_NAMED/DOMAIN_STATE/](../Database/templates/by_axis/json/00_NAMED/DOMAIN_STATE/README.md) |
+| **EVENT_KIND** | ×6 | The six landings | `00_NAMED/EVENT_KIND/event_kinds.json` | [00_NAMED/EVENT_KIND/](../Database/templates/by_axis/json/00_NAMED/EVENT_KIND/README.md) |
 | **EVENT_KIND·GATE** | ×24 | Landing by the gate it lands on (EVENT_KIND by GATE) | `TEMPLATED/tpl_almanac.json`, `TEMPLATED/tpl_chapters.json`, `TEMPLATED/tpl_depth.json`, `TEMPLATED/tpl_year.json` | [00_NAMED/EVENT_KIND_GATE/](../Database/templates/by_axis/json/00_NAMED/EVENT_KIND_GATE/README.md) |
 | **LANDING** | ×25 | The lead landing of a period, or none (EVENT_KIND·GATE) | `TEMPLATED/tpl_year.json` | [00_NAMED/LANDING/](../Database/templates/by_axis/json/00_NAMED/LANDING/README.md) |
-| **LEAD_KIND** | ×12 | What leads a period | the engine (worked out) | [00_NAMED/LEAD_KIND/](../Database/templates/by_axis/json/00_NAMED/LEAD_KIND/README.md) |
+| **LEAD_KIND** | ×12 | What leads a period | `00_NAMED/LEAD_KIND/lead_kinds.json` | [00_NAMED/LEAD_KIND/](../Database/templates/by_axis/json/00_NAMED/LEAD_KIND/README.md) |
 | **PILLAR_ECHO** | ×2 | The reader's own day comes back | `TEMPLATED/tpl_almanac.json` | [00_NAMED/PILLAR_ECHO/](../Database/templates/by_axis/json/00_NAMED/PILLAR_ECHO/README.md) |
 | **PERIOD_LEAD** | ×37 | The lead of a period, in full (LEAD_KIND by GATE by MARK by STAR_DAY) | `TEMPLATED/tpl_almanac.json` | [00_NAMED/PERIOD_LEAD/](../Database/templates/by_axis/json/00_NAMED/PERIOD_LEAD/README.md) |
 | **MARK** | ×5 | The marks of a reader's calendar | `TEMPLATED/tpl_almanac.json` | [00_NAMED/MARK/](../Database/templates/by_axis/json/00_NAMED/MARK/README.md) |
@@ -137,7 +137,7 @@ The data variable map of 2026-12-04 found classes of archetypes that the content
 
 | Axis (archetype class) | Count | What its archetypes are | Where its content lives | Card and templates |
 |---|---|---|---|---|
-| **ANIMAL** | ×12 | The twelve animals | code (`yearSign.js`) | [00_NAMED/ANIMAL/](../Database/templates/by_axis/json/00_NAMED/ANIMAL/README.md) |
+| **ANIMAL** | ×12 | The twelve animals | `00_NAMED/ANIMAL/animals.json` | [00_NAMED/ANIMAL/](../Database/templates/by_axis/json/00_NAMED/ANIMAL/README.md) |
 | **PERIOD** | ×3 | Day, month, year | the engine (worked out) | [00_NAMED/PERIOD/](../Database/templates/by_axis/json/00_NAMED/PERIOD/README.md) |
 | **TIME_SPAN** | ×5 | Chapter, decade, year, month, day | the engine (worked out) | [00_NAMED/TIME_SPAN/](../Database/templates/by_axis/json/00_NAMED/TIME_SPAN/README.md) |
 | **LUNAR_SIDE** | ×2 | Lunar New Year before or after 立春 | `TEMPLATED/tpl_year.json` | [00_NAMED/LUNAR_SIDE/](../Database/templates/by_axis/json/00_NAMED/LUNAR_SIDE/README.md) |
@@ -148,7 +148,7 @@ The data variable map of 2026-12-04 found classes of archetypes that the content
 |---|---|---|---|---|
 | **TIE** | ×7 | How two branches stand | `00_NAMED/TIE/ties.json` | [00_NAMED/TIE/](../Database/templates/by_axis/json/00_NAMED/TIE/README.md) |
 | **ELEMENT_PAIR_UNORDERED** | ×15 | Two Day Master elements, in either order (ELEMENT by ELEMENT) | `TEMPLATED/tpl_compat.json` | [00_NAMED/ELEMENT_PAIR_UNORDERED/](../Database/templates/by_axis/json/00_NAMED/ELEMENT_PAIR_UNORDERED/README.md) |
-| **PAIR_RELATION** | ×5 | How one element stands to the other | `TEMPLATED/tpl_compat.json`, code (`CompatB1.jsx`) | [00_NAMED/PAIR_RELATION/](../Database/templates/by_axis/json/00_NAMED/PAIR_RELATION/README.md) |
+| **PAIR_RELATION** | ×5 | How one element stands to the other | `TEMPLATED/tpl_compat.json`, `00_NAMED/PAIR_RELATION/pair_relations.json` | [00_NAMED/PAIR_RELATION/](../Database/templates/by_axis/json/00_NAMED/PAIR_RELATION/README.md) |
 | **COMPAT_ART** | ×11 | The picture class of a pair (ELEMENT by ELEMENT) | picture files | [00_NAMED/COMPAT_ART/](../Database/templates/by_axis/json/00_NAMED/COMPAT_ART/README.md) |
 | **PAIR** | ×1 | The pair of charts | the engine (worked out) | [00_NAMED/PAIR/](../Database/templates/by_axis/json/00_NAMED/PAIR/README.md) |
 
@@ -202,7 +202,7 @@ Born 1995-04-29 at 18:00 in Beijing → pillars 乙亥 / 庚辰 / 庚寅 / 乙�
 The data variable map (REA_03, rebuilt 2026-12-04 for the Beta 1 design) traced every field of the UI to its variable and its axis family. It found classes of archetypes this document did not name, and classes it names that the code no longer keys content by. The list below is written by `Elementum_App/tools/build-data-var-map.mjs` from `Reading/Database/datamap/axes.json`. The full catalogue, with the basis, the proof and the members of every axis, is REA_03 M3. The taxonomy table was left as it was finalized until 2026-12-05, when the owner named 76 of these classes in the table "The axes of the map, named on 2026-12-05" under it. That table is made from the map's source, so a change to `Reading/Database/datamap/axes.json` rewrites its rows on the next run of the map tool.
 
 <!-- GENERATED:datamap:rea01 START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 007bdea7199b). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 0b83e12ba9ce). Do not edit between the marks. -->
 
 The map of 2026-12-04 holds 133 axes: 122 live and 11 obsolete. 101 of the live ones had no folder of their own in the station and no name in this document. On 2026-12-05 the owner named 76 of them in the table under the taxonomy. 25 are still new.
 

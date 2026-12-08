@@ -1,0 +1,66 @@
+{
+  "$archetype": "event_kinds",
+  "axis": "EVENT_KIND",
+  "key": "event_kinds",
+  "canonical_name": null,
+  "construct": "The six landings: the verb of a landing on a gate (land_verb), and the classical name of a landing, printed small beside its heading (sign_zh). The station file of the class, beside its card (owner Q34, 7 December 2026). The engine keeps the bond names as its keys (Q35).",
+  "candidate_note": "The words as the app code held them on 2026-12-08, moved by B26 S8. The app still reads them from code until the screen batch of each variable (source.also of the variable in Reading/Database/datamap/variables.json names each code place). Until then they are read-only in the md twin.",
+  "sources": [
+    "Reading/Database/datamap/variables.json",
+    "ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/BACKLOG.md (Q31, Q33, Q34, Q35)",
+    "ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/work/21/PLAN.md (S8)"
+  ],
+  "status_note": "LIVE · moved from code (B26 S8), still shown from code until its screen batch",
+  "candidates": {
+    "land_verb": {
+      "clash": "Strikes",
+      "punish": "Grinds against",
+      "harm": "Wears at",
+      "bind": "Ties into",
+      "frame": "Joins",
+      "repeat": "Repeats"
+    },
+    "sign_zh": {
+      "clash": {
+        "六冲": "六冲"
+      },
+      "punish": {
+        "刑": "刑",
+        "伏吟": "伏吟"
+      },
+      "harm": {
+        "六害": "六害"
+      },
+      "bind": {
+        "六合": "六合"
+      },
+      "frame": {
+        "半合": "半合",
+        "三合": "三合"
+      },
+      "repeat": {
+        "自刑": "自刑"
+      }
+    }
+  },
+  "$provenance": [
+    {
+      "field": "land_verb",
+      "variable": "code.chaptersResolve.LAND_VERB",
+      "adopted_from": "app code, the words as the app holds them on 2026-12-08: components/reading/chaptersResolve.js:34 · components/dashboard/almanac/almanacResolve.js:32",
+      "date": "2026-12-08",
+      "ruling": "owner Q31, Q33 and Q34 (7 December 2026): every reading word has its station JSON as the one source, and a class with no station folder keeps its station JSON beside its card in its 00_ folder. Owner Q35: where a word is also a key of the engine, the station holds the word and the engine keeps the key. B26 batch S8 (work/21/PLAN.md). Read from the code by work/26/S8/scripts/write-station.mjs (spec.mjs), never retyped.",
+      "batch": "B26 S8",
+      "note": "LAND_VERB[kind], set before \"your {gate name}\" (chaptersResolve.js). almanacResolve.js VERB holds the same six verbs with a small first letter, set into the landing clause: the word in lower case."
+    },
+    {
+      "field": "sign_zh",
+      "variable": "code.almanac.BOND_KIND",
+      "adopted_from": "app code, the words as the app holds them on 2026-12-08: engine/almanac/index.js:41 · engine/almanac/index.js:196",
+      "date": "2026-12-08",
+      "ruling": "owner Q31, Q33 and Q34 (7 December 2026): every reading word has its station JSON as the one source, and a class with no station folder keeps its station JSON beside its card in its 00_ folder. Owner Q35: where a word is also a key of the engine, the station holds the word and the engine keeps the key. B26 batch S8 (work/21/PLAN.md). Read from the code by work/26/S8/scripts/write-station.mjs (spec.mjs), never retyped.",
+      "batch": "B26 S8",
+      "note": "The form is the name the engine gives the bond (b.type), and the word is that name as printed. A kind holds one name or two: clash 六冲, punish 刑 and 伏吟, harm 六害, bind 六合, frame 半合 and 三合, repeat 自刑. The names stay keys of the engine (owner Q35): BOND_KIND maps each to its kind, and 伏吟 is the exact return of a pillar, led as a punish (index.js:196)."
+    }
+  ]
+}

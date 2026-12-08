@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.CompatB1.TIE, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:18ba490c587a293b79cc0291554b85aaca8ccd37ef465397bdb20436b3cadef0",
-  "seal_parts": "4211d8a6dc78feed227c98e9baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc0e0a54627320c50d0957973fe8248ad1e6f74646afdc785334ca4f3a226d3f4e3849faafd2ca98509e8961ced5a3cbd74232d87d7a3c203d6991490f6d2f5819a978982824c88a8b67f9d43ee0c7aa2276d7497ab61468fc885b670c394e0cee99dfdc0bc48518bac75a0861d5359fd0b7f79a9aebbf71b128993eb0b6f70c7b253d24ab502e86aec7e70f66eb021a1e1a45a1e9ed73749b8723485ee68453bf25e9533a2b41f727",
+  "seal": "sha256:6099aa5214d3a4952133117b0fe3d4619744fb62943ffba9eedd5b0e7a65be12",
+  "seal_parts": "4211d8a6dc78feed227c98e9baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc0e0a54627320c50d0957973fe8248ad1e6f74646afdc785334ca4f3a226d3f4e3849faafd2ca98509e8961ced5a3cbd74232d87d7a3c203d6991490f6d2f5819a978982824c88a8b67f9d43ee0c7aa2276d7497ac664264e12ec5c5a92bfe575c6eac7ffe651e666c48518bac75a0861d5359fd0b7f79a9aebbf71b128993eb0b6f70c7bc244a1aa759d1bf35864d7ce870eec490ec74d44b4662546de5cca040963d8026ac78dae54e4b780",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -46,11 +46,14 @@
     "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
   },
   "content_lives_today": {
-    "words": "Code: Elementum_App/src/components/dashboard/tabs/CompatB1.jsx, TIE.",
+    "words": "The station file Reading/Database/templates/by_axis/json/00_NAMED/PAIR_RELATION/pair_relations.json, key candidates.tie.",
     "source": {
-      "kind": "code",
-      "path": "components/dashboard/tabs/CompatB1.jsx",
-      "key": "TIE"
+      "kind": "station",
+      "path": "00_NAMED/PAIR_RELATION/pair_relations.json",
+      "key": "candidates.tie",
+      "also": [
+        "components/dashboard/tabs/CompatB1.jsx:94 TIE (said and zh of the five relations, lines 95 to 99. The app reads this code copy until its B26 batch switches the screen.)"
+      ]
     }
   },
   "slot_states": {
@@ -65,15 +68,15 @@
   },
   "slots_listed": "by member",
   "slots": [
-    {"slot":"same · part 1","member":"same","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/tabs/CompatB1.jsx","key":"TIE","entry":"same"}},
-    {"slot":"same · part 2","member":"same","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/tabs/CompatB1.jsx","key":"TIE","entry":"same"}},
-    {"slot":"you-generate · part 1","member":"you-generate","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/tabs/CompatB1.jsx","key":"TIE","entry":"you-generate"}},
-    {"slot":"you-generate · part 2","member":"you-generate","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/tabs/CompatB1.jsx","key":"TIE","entry":"you-generate"}},
-    {"slot":"they-generate · part 1","member":"they-generate","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/tabs/CompatB1.jsx","key":"TIE","entry":"they-generate"}},
-    {"slot":"they-generate · part 2","member":"they-generate","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/tabs/CompatB1.jsx","key":"TIE","entry":"they-generate"}},
-    {"slot":"you-control · part 1","member":"you-control","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/tabs/CompatB1.jsx","key":"TIE","entry":"you-control"}},
-    {"slot":"you-control · part 2","member":"you-control","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/tabs/CompatB1.jsx","key":"TIE","entry":"you-control"}},
-    {"slot":"they-control · part 1","member":"they-control","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/tabs/CompatB1.jsx","key":"TIE","entry":"they-control"}},
-    {"slot":"they-control · part 2","member":"they-control","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/tabs/CompatB1.jsx","key":"TIE","entry":"they-control"}}
+    {"slot":"tie.same.said","member":"same","form":"said","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/PAIR_RELATION/pair_relations.json","key":"candidates.tie.same.said"}},
+    {"slot":"tie.same.sign","member":"same","form":"sign","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/PAIR_RELATION/pair_relations.json","key":"candidates.tie.same.sign"}},
+    {"slot":"tie[\"you-generate\"].said","member":"you-generate","form":"said","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/PAIR_RELATION/pair_relations.json","key":"candidates.tie[\"you-generate\"].said"}},
+    {"slot":"tie[\"you-generate\"].sign","member":"you-generate","form":"sign","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/PAIR_RELATION/pair_relations.json","key":"candidates.tie[\"you-generate\"].sign"}},
+    {"slot":"tie[\"they-generate\"].said","member":"they-generate","form":"said","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/PAIR_RELATION/pair_relations.json","key":"candidates.tie[\"they-generate\"].said"}},
+    {"slot":"tie[\"they-generate\"].sign","member":"they-generate","form":"sign","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/PAIR_RELATION/pair_relations.json","key":"candidates.tie[\"they-generate\"].sign"}},
+    {"slot":"tie[\"you-control\"].said","member":"you-control","form":"said","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/PAIR_RELATION/pair_relations.json","key":"candidates.tie[\"you-control\"].said"}},
+    {"slot":"tie[\"you-control\"].sign","member":"you-control","form":"sign","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/PAIR_RELATION/pair_relations.json","key":"candidates.tie[\"you-control\"].sign"}},
+    {"slot":"tie[\"they-control\"].said","member":"they-control","form":"said","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/PAIR_RELATION/pair_relations.json","key":"candidates.tie[\"they-control\"].said"}},
+    {"slot":"tie[\"they-control\"].sign","member":"they-control","form":"sign","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/PAIR_RELATION/pair_relations.json","key":"candidates.tie[\"they-control\"].sign"}}
   ]
 }

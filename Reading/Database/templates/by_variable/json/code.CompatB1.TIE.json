@@ -16,19 +16,20 @@
     "missing": 0,
     "status": "live",
     "source": {
-      "kind": "code",
-      "path": "components/dashboard/tabs/CompatB1.jsx",
-      "key": "TIE"
+      "kind": "station",
+      "path": "00_NAMED/PAIR_RELATION/pair_relations.json",
+      "key": "candidates.tie",
+      "also": [
+        "components/dashboard/tabs/CompatB1.jsx:94 TIE (said and zh of the five relations, lines 95 to 99. The app reads this code copy until its B26 batch switches the screen.)"
+      ]
     },
     "flags": [
-      "SPECIAL_FAMILY",
-      "NOT_IN_STATION"
+      "SPECIAL_FAMILY"
     ],
     "flag_note": {
-      "SPECIAL_FAMILY": "PAIR_RELATION: Its home is two charts at once (ruling 8).",
-      "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
+      "SPECIAL_FAMILY": "PAIR_RELATION: Its home is two charts at once (ruling 8)."
     },
-    "notes": "Two forms a relation: the sentence and the sign.",
+    "notes": "Two forms a relation: the sentence and the sign. B26 S8 (8 December 2026): the words moved into the station file beside the card of PAIR_RELATION (owner Q34), read from the code by script, never retyped. Forms: said (the sentence) and sign (the sign, zh in the code). Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/dashboard/tabs/CompatB1.jsx, TIE.",
     "pages": [
       "compat.fit.open",
       "compat.reveal"

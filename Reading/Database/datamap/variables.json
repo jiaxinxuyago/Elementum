@@ -12305,11 +12305,12 @@
       "written": 6,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "components/reading/chaptersResolve.js",
-        "key": "LAND_VERB",
+        "kind": "station",
+        "path": "00_NAMED/EVENT_KIND/event_kinds.json",
+        "key": "candidates.land_verb",
         "also": [
-          "components/dashboard/almanac/almanacResolve.js:32 VERB (the same six verbs in lower case, set into the landing clause)"
+          "components/reading/chaptersResolve.js:34 LAND_VERB (the six verbs with a capital, set before \"your {gate name}\". The app reads this code copy until its B26 batch switches the screen.)",
+          "components/dashboard/almanac/almanacResolve.js:32 VERB (the same six verbs with a small first letter, set into the landing clause)"
         ]
       },
       "pages": [
@@ -12319,16 +12320,22 @@
         "almanac.month.sits.work.land"
       ],
       "flags": [
-        "SPECIAL_FAMILY",
-        "NOT_IN_STATION"
+        "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "SPECIAL_FAMILY": "EVENT_KIND: Computed from a period's branch against the chart.",
-        "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+        "SPECIAL_FAMILY": "EVENT_KIND: Computed from a period's branch against the chart."
       },
-      "notes": "Slot: the gate name (code.positions.GATES). The six verbs are typed in two tables, one with a capital and one without.",
+      "notes": "Slot: the gate name (code.positions.GATES). The six verbs are typed in two tables, one with a capital and one without. B26 S8 (8 December 2026): the words moved into the station file beside the card of EVENT_KIND (owner Q34), read from the code by script, never retyped. The second table holds the word in lower case: a reader of the station takes the word and lowers it. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/reading/chaptersResolve.js, LAND_VERB.",
       "proof": "chaptersResolve.js:34 LAND_VERB has six entries, one a kind of landing. Line 189 builds the label \"{verb} your {gate name}\".",
-      "proposed_by": "2P2"
+      "proposed_by": "2P2",
+      "lock_base": {
+        "00_NAMED/EVENT_KIND/event_kinds.json · land_verb.bind": "6a0de88276df",
+        "00_NAMED/EVENT_KIND/event_kinds.json · land_verb.clash": "2b70b28d87cd",
+        "00_NAMED/EVENT_KIND/event_kinds.json · land_verb.frame": "49da3b2728bc",
+        "00_NAMED/EVENT_KIND/event_kinds.json · land_verb.harm": "33392949b84d",
+        "00_NAMED/EVENT_KIND/event_kinds.json · land_verb.punish": "b7f1e8c82be4",
+        "00_NAMED/EVENT_KIND/event_kinds.json · land_verb.repeat": "92ee0233f013"
+      }
     },
     {
       "id": "code.chaptersResolve.brings",
@@ -13318,25 +13325,56 @@
       "written": 27,
       "status": "live",
       "source": {
-        "kind": "engine",
-        "path": "engine/almanac/index.js",
-        "key": "RARITY and RARITY_EXACT"
+        "kind": "station",
+        "path": "00_NAMED/LEAD_KIND/lead_kinds.json",
+        "key": "candidates.rarity",
+        "also": [
+          "engine/almanac/index.js:47 RARITY (a phrase for each lead of a day, a month and a year, lines 48 to 50. The app reads this code copy until its B26 batch switches the screen.)",
+          "engine/almanac/index.js:54 RARITY_EXACT (the two phrases of the exact return of a pillar, a month and a year)"
+        ]
       },
       "pages": [
         "almanac.day.sits.work.land",
         "almanac.month.sits.work.land"
       ],
       "flags": [
-        "SPECIAL_FAMILY",
-        "NOT_IN_STATION"
+        "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "SPECIAL_FAMILY": "LEAD_KIND: Computed from a period against the chart.",
-        "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
+        "SPECIAL_FAMILY": "LEAD_KIND: Computed from a period against the chart."
       },
-      "notes": "Units as counted: 27. RARITY holds 25 phrases (11 for a day, 7 for a month, 7 for a year, 7 of them distinct) and RARITY_EXACT holds 2 more for an exact return of the pillar. A quiet period has none. To write: 11 of 12. Left out: quiet. A quiet period has no phrase.",
+      "notes": "Units as counted: 27. RARITY holds 25 phrases (11 for a day, 7 for a month, 7 for a year, 7 of them distinct) and RARITY_EXACT holds 2 more for an exact return of the pillar. A quiet period has none. To write: 11 of 12. Left out: quiet. A quiet period has no phrase. B26 S8 (8 December 2026): the words moved into the station file beside the card of LEAD_KIND (owner Q34), read from the code by script, never retyped. Forms: day, month and year (PERIOD). The two phrases of RARITY_EXACT sit under punish as exact.month and exact.year: the exact return of a pillar is led as a punish, and the engine keeps the choice. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: engine: engine/almanac/index.js, RARITY and RARITY_EXACT.",
       "proof": "engine/almanac/index.js:47 RARITY holds a phrase for each lead of a day (11), a month (7) and a year (7). Line 54 RARITY_EXACT holds 2 more for an exact pillar repeat. Line 223 picks one. Workings prints it beside \"Where it lands\" (AlmanacViews.jsx:382).",
-      "proposed_by": "2P3"
+      "proposed_by": "2P3",
+      "lock_base": {
+        "00_NAMED/LEAD_KIND/lead_kinds.json · rarity.bind.day": "a53f3f1ef44b",
+        "00_NAMED/LEAD_KIND/lead_kinds.json · rarity.bind.month": "a3adb6b0ed01",
+        "00_NAMED/LEAD_KIND/lead_kinds.json · rarity.bind.year": "3ae19b55064b",
+        "00_NAMED/LEAD_KIND/lead_kinds.json · rarity.clash.day": "a53f3f1ef44b",
+        "00_NAMED/LEAD_KIND/lead_kinds.json · rarity.clash.month": "a3adb6b0ed01",
+        "00_NAMED/LEAD_KIND/lead_kinds.json · rarity.clash.year": "3ae19b55064b",
+        "00_NAMED/LEAD_KIND/lead_kinds.json · rarity.frame.day": "a53f3f1ef44b",
+        "00_NAMED/LEAD_KIND/lead_kinds.json · rarity.frame.month": "a3adb6b0ed01",
+        "00_NAMED/LEAD_KIND/lead_kinds.json · rarity.frame.year": "3ae19b55064b",
+        "00_NAMED/LEAD_KIND/lead_kinds.json · rarity.harm.day": "a53f3f1ef44b",
+        "00_NAMED/LEAD_KIND/lead_kinds.json · rarity.harm.month": "a3adb6b0ed01",
+        "00_NAMED/LEAD_KIND/lead_kinds.json · rarity.harm.year": "3ae19b55064b",
+        "00_NAMED/LEAD_KIND/lead_kinds.json · rarity.mark.day": "a3adb6b0ed01",
+        "00_NAMED/LEAD_KIND/lead_kinds.json · rarity.punish.day": "a53f3f1ef44b",
+        "00_NAMED/LEAD_KIND/lead_kinds.json · rarity.punish.exact.month": "36d7cf79b52c",
+        "00_NAMED/LEAD_KIND/lead_kinds.json · rarity.punish.exact.year": "f96e32abc552",
+        "00_NAMED/LEAD_KIND/lead_kinds.json · rarity.punish.month": "a3adb6b0ed01",
+        "00_NAMED/LEAD_KIND/lead_kinds.json · rarity.punish.year": "3ae19b55064b",
+        "00_NAMED/LEAD_KIND/lead_kinds.json · rarity.repeat.day": "a53f3f1ef44b",
+        "00_NAMED/LEAD_KIND/lead_kinds.json · rarity.repeat.month": "a3adb6b0ed01",
+        "00_NAMED/LEAD_KIND/lead_kinds.json · rarity.repeat.year": "3ae19b55064b",
+        "00_NAMED/LEAD_KIND/lead_kinds.json · rarity.return.day": "cb1024f5a407",
+        "00_NAMED/LEAD_KIND/lead_kinds.json · rarity.star.day": "a53f3f1ef44b",
+        "00_NAMED/LEAD_KIND/lead_kinds.json · rarity.turned.day": "cb1024f5a407",
+        "00_NAMED/LEAD_KIND/lead_kinds.json · rarity.void.day": "057dd7e6cb32",
+        "00_NAMED/LEAD_KIND/lead_kinds.json · rarity.void.month": "a3adb6b0ed01",
+        "00_NAMED/LEAD_KIND/lead_kinds.json · rarity.void.year": "3ae19b55064b"
+      }
     },
     {
       "id": "code.AlmanacViews.CODEX_NOTE",
@@ -13405,25 +13443,38 @@
       "written": 10,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "components/dashboard/tabs/CompatB1.jsx",
-        "key": "TIE"
+        "kind": "station",
+        "path": "00_NAMED/PAIR_RELATION/pair_relations.json",
+        "key": "candidates.tie",
+        "also": [
+          "components/dashboard/tabs/CompatB1.jsx:94 TIE (said and zh of the five relations, lines 95 to 99. The app reads this code copy until its B26 batch switches the screen.)"
+        ]
       },
       "pages": [
         "compat.fit.open",
         "compat.reveal"
       ],
       "flags": [
-        "SPECIAL_FAMILY",
-        "NOT_IN_STATION"
+        "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "SPECIAL_FAMILY": "PAIR_RELATION: Its home is two charts at once (ruling 8).",
-        "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
+        "SPECIAL_FAMILY": "PAIR_RELATION: Its home is two charts at once (ruling 8)."
       },
-      "notes": "Two forms a relation: the sentence and the sign.",
+      "notes": "Two forms a relation: the sentence and the sign. B26 S8 (8 December 2026): the words moved into the station file beside the card of PAIR_RELATION (owner Q34), read from the code by script, never retyped. Forms: said (the sentence) and sign (the sign, zh in the code). Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/dashboard/tabs/CompatB1.jsx, TIE.",
       "proof": "CompatB1.jsx:94 TIE holds, for each of the five relations, the sentence said under the mark and its Chinese sign. PairMark prints both in span.rm-cap (lines 121 and 137). The relation comes from computeCompatibility, engine/compatibility.js:42 to 47.",
-      "proposed_by": "2P3"
+      "proposed_by": "2P3",
+      "lock_base": {
+        "00_NAMED/PAIR_RELATION/pair_relations.json · tie.same.said": "36b7835da870",
+        "00_NAMED/PAIR_RELATION/pair_relations.json · tie.same.sign": "ab158a8483c3",
+        "00_NAMED/PAIR_RELATION/pair_relations.json · tie[\"they-control\"].said": "882fd3a25d46",
+        "00_NAMED/PAIR_RELATION/pair_relations.json · tie[\"they-control\"].sign": "747bf31c6621",
+        "00_NAMED/PAIR_RELATION/pair_relations.json · tie[\"they-generate\"].said": "f048df03854e",
+        "00_NAMED/PAIR_RELATION/pair_relations.json · tie[\"they-generate\"].sign": "c5921e8441bc",
+        "00_NAMED/PAIR_RELATION/pair_relations.json · tie[\"you-control\"].said": "9c565ffd968d",
+        "00_NAMED/PAIR_RELATION/pair_relations.json · tie[\"you-control\"].sign": "747bf31c6621",
+        "00_NAMED/PAIR_RELATION/pair_relations.json · tie[\"you-generate\"].said": "36bb85ecd10e",
+        "00_NAMED/PAIR_RELATION/pair_relations.json · tie[\"you-generate\"].sign": "c5921e8441bc"
+      }
     },
     {
       "id": "code.AlmanacDayB1.condition_head",
@@ -14018,27 +14069,40 @@
       "written": 12,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "engine/almanac/yearSign.js",
-        "key": "YEAR_ANIMAL",
+        "kind": "station",
+        "path": "00_NAMED/ANIMAL/animals.json",
+        "key": "candidates.name",
         "also": [
-          "components/dashboard/almanac/AlmanacViews.jsx:299 (a second copy of the twelve names)"
+          "engine/almanac/yearSign.js:19 YEAR_ANIMAL (the twelve names by the branch of the year. The app reads this code copy until its B26 batch switches the screen.)",
+          "components/dashboard/almanac/AlmanacViews.jsx:302 YEAR_ANIMAL (a second copy of the twelve names, handed to the year page in its kit)"
         ]
       },
       "pages": [
         "almanac.year"
       ],
       "flags": [
-        "SPECIAL_FAMILY",
-        "NOT_IN_STATION"
+        "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "SPECIAL_FAMILY": "ANIMAL: A calendar sign of the year, not of the chart.",
-        "NOT_IN_STATION": "The words live in code and have no station file (ruling 12)."
+        "SPECIAL_FAMILY": "ANIMAL: A calendar sign of the year, not of the chart."
       },
-      "notes": "The animal is the sign of the year, never of the reader (BIZ_07 pillar 1). The hour finder holds its own copy of the twelve names for the twelve hours (code.ChartResonanceScreen.HOURS). The twelve names are held in two tables.",
+      "notes": "The animal is the sign of the year, never of the reader (BIZ_07 pillar 1). The hour finder holds its own copy of the twelve names for the twelve hours (code.ChartResonanceScreen.HOURS). The twelve names are held in two tables. B26 S8 (8 December 2026): the words moved into the station file beside the card of ANIMAL (owner Q34), read from the code by script, never retyped. The member is the animal, and the engine keeps the branch of the year as its key (owner Q35). Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: engine/almanac/yearSign.js, YEAR_ANIMAL.",
       "proof": "engine/almanac/yearSign.js:19 YEAR_ANIMAL holds twelve names keyed by the year branch. AlmanacViews.jsx:299 holds a second copy, handed to the year page in its kit. AlmanacYearB2.jsx:179 prints `The zodiac · the {S.animal}`.",
-      "proposed_by": "2P4"
+      "proposed_by": "2P4",
+      "lock_base": {
+        "00_NAMED/ANIMAL/animals.json · name.Dog": "0eb129bf9459",
+        "00_NAMED/ANIMAL/animals.json · name.Dragon": "bbe963c645f0",
+        "00_NAMED/ANIMAL/animals.json · name.Goat": "ac68bd931568",
+        "00_NAMED/ANIMAL/animals.json · name.Horse": "edc513403366",
+        "00_NAMED/ANIMAL/animals.json · name.Monkey": "bfbd4b7b5252",
+        "00_NAMED/ANIMAL/animals.json · name.Ox": "0cd7b8ca1535",
+        "00_NAMED/ANIMAL/animals.json · name.Pig": "69243f2eec87",
+        "00_NAMED/ANIMAL/animals.json · name.Rabbit": "4ea93dfb214b",
+        "00_NAMED/ANIMAL/animals.json · name.Rat": "d606ae3e2f4a",
+        "00_NAMED/ANIMAL/animals.json · name.Rooster": "6ee0bf793e8a",
+        "00_NAMED/ANIMAL/animals.json · name.Snake": "aaa73ac77213",
+        "00_NAMED/ANIMAL/animals.json · name.Tiger": "410f76d01d8a"
+      }
     },
     {
       "id": "code.AlmanacViews.CUE",
@@ -14054,11 +14118,18 @@
       "written": 4,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "components/dashboard/almanac/AlmanacViews.jsx",
-        "key": "CUE",
+        "kind": "station",
+        "path": "00_NAMED/DOMAIN_STATE/domain_states.json",
+        "key": "candidates.cue",
         "also": [
-          "components/journey/DepthViews.jsx:218 (its own copy of Quiet, Open, Tested, Mixed, read by a domain page)"
+          "components/dashboard/almanac/AlmanacViews.jsx:174 CUE (the four words. The app reads this code copy until its B26 batch switches the screen.)",
+          "components/journey/DepthViews.jsx:218 YEAR_CUE (its own copy of the four words, read by a domain page)",
+          "components/dashboard/almanac/AlmanacYearB2.jsx:53 (the word of quiet, typed for a part that is not lit)",
+          "components/dashboard/almanac/AlmanacYearB2.jsx:54 (the word of quiet, typed for a part that is not lit)",
+          "components/dashboard/almanac/AlmanacYearB2.jsx:67 (the word of quiet, typed for a part that is not lit)",
+          "components/dashboard/almanac/AlmanacYearB2.jsx:70 (the word of quiet, typed for a part that is not lit)",
+          "components/dashboard/almanac/AlmanacMonthB1.jsx:51 (the word of quiet, typed for a part that is not lit)",
+          "components/dashboard/almanac/AlmanacMonthB1.jsx:54 (the word of quiet, typed for a part that is not lit)"
         ]
       },
       "pages": [
@@ -14072,16 +14143,20 @@
         "almanac.year.measures.open"
       ],
       "flags": [
-        "SPECIAL_FAMILY",
-        "NOT_IN_STATION"
+        "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "SPECIAL_FAMILY": "DOMAIN_STATE: Computed from a period against the chart.",
-        "NOT_IN_STATION": "The words live in code and have no station file (ruling 12)."
+        "SPECIAL_FAMILY": "DOMAIN_STATE: Computed from a period against the chart."
       },
-      "notes": "Four words for the four outcomes of metric.parts_of_life.level. The axis DOMAIN_STATE × 4 is not in the base: builder 2P3 proposes it (vars_needed_3.json, axes_needed) and binds this same id on the day and month pages. The four words are typed in two files.",
+      "notes": "Four words for the four outcomes of metric.parts_of_life.level. The axis DOMAIN_STATE × 4 is not in the base: builder 2P3 proposes it (vars_needed_3.json, axes_needed) and binds this same id on the day and month pages. The four words are typed in two files. B26 S8 (8 December 2026): the words moved into the station file beside the card of DOMAIN_STATE (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/dashboard/almanac/AlmanacViews.jsx, CUE.",
       "proof": "AlmanacViews.jsx:174 CUE = { quiet, open, tested, mixed }. AlmanacYearB2.jsx:54 and :70 print CUE[r.dir], or the word Quiet when the part is not lit. The direction comes from readPeriod().domains[d].dir (engine/almanac/index.js). The day and month pages print the same four words (Domains and TopAreas in AlmanacViews.jsx).",
-      "proposed_by": "2P4"
+      "proposed_by": "2P4",
+      "lock_base": {
+        "00_NAMED/DOMAIN_STATE/domain_states.json · cue.mixed": "f340b6d6edef",
+        "00_NAMED/DOMAIN_STATE/domain_states.json · cue.open": "ed077f3d8125",
+        "00_NAMED/DOMAIN_STATE/domain_states.json · cue.quiet": "c0ebb7d6b693",
+        "00_NAMED/DOMAIN_STATE/domain_states.json · cue.tested": "acf9e3728459"
+      }
     },
     {
       "id": "code.yearReactions.REACTION_ID",
@@ -14103,24 +14178,52 @@
       "written": 13,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "engine/almanac/yearReactions.js",
-        "key": "REACTION_ID keys, TABLE names"
+        "kind": "station",
+        "path": "00_NAMED/YEAR_REACTION/year_reactions.json",
+        "key": "candidates.name_zh",
+        "also": [
+          "engine/almanac/yearReactions.js:37 REACTION_ID (its keys are the thirteen names, each with its id. The app reads this code copy until its B26 batch switches the screen.)",
+          "engine/almanac/yearReactions.js:39 TABLE (the name of each row, lines 40 to 48: the name the engine gives a reaction, which the year page prints)",
+          "engine/almanac/yearReactions.js:40 (TABLE: 食神制杀, 杀印相生)",
+          "engine/almanac/yearReactions.js:41 (TABLE: 官杀混杂)",
+          "engine/almanac/yearReactions.js:42 (TABLE: 财生官杀)",
+          "engine/almanac/yearReactions.js:43 (TABLE: 伤官见官, 官印相生)",
+          "engine/almanac/yearReactions.js:44 (TABLE: 枭神夺食, 食伤生财)",
+          "engine/almanac/yearReactions.js:45 (TABLE: 食神制杀, 伤官见官, 伤官配印)",
+          "engine/almanac/yearReactions.js:46 (TABLE: 比劫夺财, 财坏印, 食伤生财)",
+          "engine/almanac/yearReactions.js:47 (TABLE: 枭神夺食, 官印相生, 杀印相生, 财坏印)",
+          "engine/almanac/yearReactions.js:48 (TABLE: 比劫夺财)",
+          "engine/almanac/yearReactions.js:64 (羊刃驾杀, typed in a push)",
+          "engine/almanac/yearReactions.js:70 (比劫帮身, typed in a push)"
+        ]
       },
       "pages": [
         "almanac.year.energy.reactions"
       ],
       "flags": [
-        "SPECIAL_FAMILY",
-        "NOT_IN_STATION"
+        "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "SPECIAL_FAMILY": "YEAR_REACTION: Computed from the year's stem against the chart.",
-        "NOT_IN_STATION": "The words live in code and have no station file (ruling 12)."
+        "SPECIAL_FAMILY": "YEAR_REACTION: Computed from the year's stem against the chart."
       },
-      "notes": "Units 13, not 14: the year that feeds an energy already too strong (feeds_heavy) has no classical name and prints no mark. Seven of the names are also names of the nine pairings (TG_PATTERN.name_zh), which is why the census matched that key. The code reads the engine table, not the station. To write: 13 of 14. Left out: feeds_heavy, the year that feeds an energy already too strong. It has no classical name.",
+      "notes": "Units 13, not 14: the year that feeds an energy already too strong (feeds_heavy) has no classical name and prints no mark. Seven of the names are also names of the nine pairings (TG_PATTERN.name_zh), which is why the census matched that key. The code reads the engine table, not the station. To write: 13 of 14. Left out: feeds_heavy, the year that feeds an energy already too strong. It has no classical name. B26 S8 (8 December 2026): the words moved into the station file beside the card of YEAR_REACTION (owner Q34), read from the code by script, never retyped. The member is the id of the reaction, and the names stay keys of the engine (owner Q35). The same characters in content/tgPatterns.js (TG_PATTERN.name_zh) and in the structure rules (chartDepth.js, depthResolve.js BREAKER) are other words. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: engine/almanac/yearReactions.js, REACTION_ID keys, TABLE names.",
       "proof": "yearResolve.js:51 sets mark = x.name for every reaction but feeds_heavy. x.name is the Chinese name from TABLE (yearReactions.js:39) or from the 羊刃驾杀 and 比劫帮身 lines (:64, :70). AlmanacYearB2.jsx:124 prints it in span.yc-mark.",
-      "proposed_by": "2P4"
+      "proposed_by": "2P4",
+      "lock_base": {
+        "00_NAMED/YEAR_REACTION/year_reactions.json · name_zh.bijie_bang": "585e0036d981",
+        "00_NAMED/YEAR_REACTION/year_reactions.json · name_zh.bijie_cai": "35ab37b04aa5",
+        "00_NAMED/YEAR_REACTION/year_reactions.json · name_zh.cai_guansha": "d6a1d4649f65",
+        "00_NAMED/YEAR_REACTION/year_reactions.json · name_zh.cai_yin": "5f43cb4a85f9",
+        "00_NAMED/YEAR_REACTION/year_reactions.json · name_zh.guan_yin": "3472c9815759",
+        "00_NAMED/YEAR_REACTION/year_reactions.json · name_zh.guansha": "cf0fe4cd03b6",
+        "00_NAMED/YEAR_REACTION/year_reactions.json · name_zh.sha_yin": "980f63ad3310",
+        "00_NAMED/YEAR_REACTION/year_reactions.json · name_zh.shangguan_guan": "abff34c20c4c",
+        "00_NAMED/YEAR_REACTION/year_reactions.json · name_zh.shangguan_yin": "a2db7c9cfa40",
+        "00_NAMED/YEAR_REACTION/year_reactions.json · name_zh.shishang_cai": "e964932890df",
+        "00_NAMED/YEAR_REACTION/year_reactions.json · name_zh.shishen_qisha": "a453384d14ee",
+        "00_NAMED/YEAR_REACTION/year_reactions.json · name_zh.xiao_shi": "63e169c04a78",
+        "00_NAMED/YEAR_REACTION/year_reactions.json · name_zh.yangren_qisha": "d6c4e356e321"
+      }
     },
     {
       "id": "code.almanac.BOND_KIND",
@@ -14143,24 +14246,54 @@
       "written": 8,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "engine/almanac/index.js",
-        "key": "BOND_KIND keys, and 伏吟 at line 196"
+        "kind": "station",
+        "path": "00_NAMED/EVENT_KIND/event_kinds.json",
+        "key": "candidates.sign_zh",
+        "also": [
+          "engine/almanac/index.js:41 BOND_KIND (its keys are the seven names, each with its kind. The app reads this code copy until its B26 batch switches the screen.)",
+          "engine/almanac/index.js:196 (伏吟, the type of the bond the Almanac engine writes for the exact return of a pillar. The year page prints the type of a landing)",
+          "engine/depth/chartDepth.js:205 (六合, the type branchBonds gives a bond: the string the year page prints)",
+          "engine/depth/chartDepth.js:206 (六冲, the type branchBonds gives a bond: the string the year page prints)",
+          "engine/depth/chartDepth.js:207 (六害, the type branchBonds gives a bond: the string the year page prints)",
+          "engine/depth/chartDepth.js:208 (刑, the type branchBonds gives a bond: the string the year page prints)",
+          "engine/depth/chartDepth.js:209 (自刑, the type branchBonds gives a bond: the string the year page prints)",
+          "engine/depth/chartDepth.js:215 (三合, the type branchBonds gives a bond: the string the year page prints)",
+          "engine/depth/chartDepth.js:216 (半合, the type branchBonds gives a bond: the string the year page prints)",
+          "engine/almanac/index.js:188 (六合 in a test of the type of a bond. A key of the engine, not printed from here. By owner Q35 it stays.)",
+          "engine/almanac/index.js:223 (伏吟 in a test of the type of a bond. A key of the engine, not printed from here. By owner Q35 it stays.)",
+          "components/reading/chaptersResolve.js:31 BOND_KIND (a table keyed by the names. A key of the engine, not printed from here. By owner Q35 it stays.)",
+          "components/reading/chaptersResolve.js:32 BOND_PRI (a table keyed by the names. A key of the engine, not printed from here. By owner Q35 it stays.)",
+          "components/reading/depthResolve.js:55 BOND_KEY (a table keyed by the names. A key of the engine, not printed from here. By owner Q35 it stays.)",
+          "components/reading/depthResolve.js:188 BOND_RANK (a table keyed by the names. A key of the engine, not printed from here. By owner Q35 it stays.)",
+          "components/reading/depthResolve.js:193 (刑 in a test or a bond made by the code. A key of the engine, not printed from here. By owner Q35 it stays.)",
+          "components/reading/depthResolve.js:197 (刑 in a test or a bond made by the code. A key of the engine, not printed from here. By owner Q35 it stays.)",
+          "components/reading/depthResolve.js:330 (自刑, 六合, 六冲, 六害, 刑 in a test or a bond made by the code. A key of the engine, not printed from here. By owner Q35 it stays.)",
+          "components/reading/depthResolve.js:335 (六冲, 刑, 六害, 自刑 in a test or a bond made by the code. A key of the engine, not printed from here. By owner Q35 it stays.)",
+          "engine/depth/season.js:41 (三合, 半合 in a test or a bond made by the code. A key of the engine, not printed from here. By owner Q35 it stays.)"
+        ]
       },
       "pages": [
         "almanac.year.measures.domain"
       ],
       "flags": [
-        "SPECIAL_FAMILY",
-        "NOT_IN_STATION"
+        "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "SPECIAL_FAMILY": "EVENT_KIND: Computed from a period's branch against the chart.",
-        "NOT_IN_STATION": "The words live in code and have no station file (ruling 12)."
+        "SPECIAL_FAMILY": "EVENT_KIND: Computed from a period's branch against the chart."
       },
-      "notes": "Units 8 over 6 kinds: frame holds 半合 and 三合, punish holds 刑 and 伏吟. The others are 六合, 六冲, 六害, 自刑.",
+      "notes": "Units 8 over 6 kinds: frame holds 半合 and 三合, punish holds 刑 and 伏吟. The others are 六合, 六冲, 六害, 自刑. B26 S8 (8 December 2026): the words moved into the station file beside the card of EVENT_KIND (owner Q34), read from the code by script, never retyped. The form of a word is the name the engine gives the bond (b.type), so a page reads the word of its kind and its type. The names stay keys of the engine (owner Q35). The same characters in other tables are other words: calculator.js (zh of chart.interactions), BlueprintFigures.jsx TIE_ZH and the bond label of depthResolve.js. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: engine/almanac/index.js, BOND_KIND keys, and 伏吟 at line 196.",
       "proof": "yearResolve.js:55 sets mark = b.type on a landing section. b.type is the bond name from branchBonds (engine/almanac/index.js:188) or 伏吟 (:196). AlmanacYearB2.jsx:124 and :296 print it.",
-      "proposed_by": "2P4"
+      "proposed_by": "2P4",
+      "lock_base": {
+        "00_NAMED/EVENT_KIND/event_kinds.json · sign_zh.bind[\"六合\"]": "c86c8cfb46e9",
+        "00_NAMED/EVENT_KIND/event_kinds.json · sign_zh.clash[\"六冲\"]": "e4f6c27bc23b",
+        "00_NAMED/EVENT_KIND/event_kinds.json · sign_zh.frame[\"三合\"]": "e9de93639ba6",
+        "00_NAMED/EVENT_KIND/event_kinds.json · sign_zh.frame[\"半合\"]": "94cd6959d7e9",
+        "00_NAMED/EVENT_KIND/event_kinds.json · sign_zh.harm[\"六害\"]": "bcd707a1fa5e",
+        "00_NAMED/EVENT_KIND/event_kinds.json · sign_zh.punish[\"伏吟\"]": "a716fb09bb65",
+        "00_NAMED/EVENT_KIND/event_kinds.json · sign_zh.punish[\"刑\"]": "97b267ff8fc8",
+        "00_NAMED/EVENT_KIND/event_kinds.json · sign_zh.repeat[\"自刑\"]": "c4a0b244eb60"
+      }
     },
     {
       "id": "code.heluo.GRID",
@@ -14176,24 +14309,92 @@
       "written": 64,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "engine/almanac/heluo.js",
-        "key": "GRID"
+        "kind": "station",
+        "path": "00_NAMED/HEXAGRAM/hexagrams.json",
+        "key": "candidates.name_zh",
+        "also": [
+          "engine/almanac/heluo.js:40 GRID (the 64 names with their King Wen numbers, lines 41 to 48. The app reads this code copy until its B26 batch switches the screen.)",
+          "engine/almanac/yearReactions.js:94 WORLD (the name of the world sign of each entered year, 9 of the 64)"
+        ]
       },
       "pages": [
         "almanac.year.energy.signs"
       ],
       "flags": [
-        "SPECIAL_FAMILY",
-        "NOT_IN_STATION"
+        "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "SPECIAL_FAMILY": "HEXAGRAM: Keyed by an outcome the engine works out from the chart and the year, not by a standing class of the chart.",
-        "NOT_IN_STATION": "The words live in code and have no station file (ruling 12)."
+        "SPECIAL_FAMILY": "HEXAGRAM: Keyed by an outcome the engine works out from the chart and the year, not by a standing class of the chart."
       },
-      "notes": "Shown beside the English name (tpl_year · hexname, tpl_year · worldname). The figure itself is two trigrams (TRIGRAM 8) stacked. No trigram is named on the page.",
+      "notes": "Shown beside the English name (tpl_year · hexname, tpl_year · worldname). The figure itself is two trigrams (TRIGRAM 8) stacked. No trigram is named on the page. B26 S8 (8 December 2026): the words moved into the station file beside the card of HEXAGRAM (owner Q34), read from the code by script, never retyped. The member is the King Wen number, and the engine keeps the grid (owner Q35). Eight of the names are also the names of the eight trigrams (TRI in heluo.js), which are keys of the engine and not these words. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: engine/almanac/heluo.js, GRID.",
       "proof": "heluo.js:40 GRID holds the 64 names, eight trigrams by eight (TRI, line 30). yearSign.js:66 passes h.hex.zh to the page, and yearReactions.js:94 WORLD repeats the name of the world sign of each entered year. AlmanacYearB2.jsx:142 prints it in the sign box.",
-      "proposed_by": "2P4"
+      "proposed_by": "2P4",
+      "lock_base": {
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"1\"]": "105e631b3fdd",
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"10\"]": "06d0a38c6ba8",
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"11\"]": "75f5bad29fc4",
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"12\"]": "0c70665b6eb6",
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"13\"]": "38ec56490658",
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"14\"]": "8e9590e95be5",
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"15\"]": "d37a5d0db685",
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"16\"]": "e147a94d5f68",
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"17\"]": "727da4f7b5ea",
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"18\"]": "15752e5606a6",
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"19\"]": "6c521cf94644",
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"2\"]": "36f578253107",
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"20\"]": "fa936c7e01f7",
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"21\"]": "7a790df89ed2",
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"22\"]": "5aa078167c4f",
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"23\"]": "904bb3a16f1a",
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"24\"]": "7378c859ee82",
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"25\"]": "b3594a953b54",
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"26\"]": "d7fe6c0a5138",
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"27\"]": "66db876cc764",
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"28\"]": "f3a5dccccc9a",
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"29\"]": "b0e0390d8bd9",
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"3\"]": "59936a1e7110",
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"30\"]": "b266ff35e63c",
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"31\"]": "9f8c9685ea01",
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"32\"]": "b25471b1ca08",
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"33\"]": "ff4eb4de624f",
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"34\"]": "839f883294fd",
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"35\"]": "612aef6f9a8a",
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"36\"]": "8c933ab293d8",
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"37\"]": "9baff1803c0a",
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"38\"]": "5c85c1eb2283",
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"39\"]": "16765c9fee10",
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"4\"]": "d4d891a002c4",
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"40\"]": "09152a2380b0",
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"41\"]": "a3644d840ce6",
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"42\"]": "45b3b9ab2457",
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"43\"]": "0201591d601f",
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"44\"]": "d2b7d575618c",
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"45\"]": "ec647f25f242",
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"46\"]": "aa65429cd42b",
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"47\"]": "6a007737421e",
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"48\"]": "fa0f0461a14b",
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"49\"]": "73e904e74b8c",
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"5\"]": "0a6df94ac8db",
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"50\"]": "c70fc006fbf0",
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"51\"]": "f226b7dcd8da",
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"52\"]": "617bdd5421ed",
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"53\"]": "c3282366c41b",
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"54\"]": "6e0896c34172",
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"55\"]": "91b5fce32eff",
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"56\"]": "6199808a7c30",
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"57\"]": "c09d5659e246",
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"58\"]": "5034d7ac3a0b",
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"59\"]": "d2031834a84e",
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"6\"]": "79e3d10ec972",
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"60\"]": "ada40d1b8bfe",
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"61\"]": "a48e34195a59",
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"62\"]": "fc8f4b8b96d9",
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"63\"]": "9a8c3e1188ca",
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"64\"]": "c0ff87d3a984",
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"7\"]": "8bc706d8f6d1",
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"8\"]": "ab158a8483c3",
+        "00_NAMED/HEXAGRAM/hexagrams.json · name_zh[\"9\"]": "2d3537485b9f"
+      }
     },
     {
       "id": "code.almanacResolve.ahead",
@@ -14290,22 +14491,25 @@
       "written": 2,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "components/dashboard/tabs/ProfileScreen.jsx",
-        "key": "line 64: energyCurrent"
+        "kind": "station",
+        "path": "00_NAMED/POLARITY/polarities.json",
+        "key": "candidates.energy_current",
+        "also": [
+          "components/dashboard/tabs/ProfileScreen.jsx:64 energyCurrent (the two values, chosen by the polarity of the Day Master. The app reads this code copy until its B26 batch switches the screen.)"
+        ]
       },
       "pages": [
         "profile"
       ],
-      "flags": [
-        "NOT_IN_STATION"
-      ],
-      "flag_note": {
-        "NOT_IN_STATION": "The words live in code and have no station file (ruling 12)."
-      },
-      "notes": "Two labels, by the polarity of the Day Master stem.",
+      "flags": [],
+      "flag_note": {},
+      "notes": "Two labels, by the polarity of the Day Master stem. B26 S8 (8 December 2026): the words moved into the station file beside the card of POLARITY (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/dashboard/tabs/ProfileScreen.jsx, line 64: energyCurrent.",
       "proof": "ProfileScreen.jsx:64: `chart.dayMaster.polarity === \"yin\" ? \"Inward / Yin\" : \"Forward / Yang\"`, drawn at :121 in the Birth Data card.",
-      "proposed_by": "2P4"
+      "proposed_by": "2P4",
+      "lock_base": {
+        "00_NAMED/POLARITY/polarities.json · energy_current.yang": "9375542defbd",
+        "00_NAMED/POLARITY/polarities.json · energy_current.yin": "4a89e0d5a656"
+      }
     },
     {
       "id": "derived.true_solar_time",
@@ -14377,22 +14581,59 @@
       "written": 36,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "components/dashboard/ChartResonanceScreen.jsx",
-        "key": "HOURS"
+        "kind": "station",
+        "path": "00_NAMED/BRANCH/branches.json",
+        "key": "candidates.hour",
+        "also": [
+          "components/dashboard/ChartResonanceScreen.jsx:21 HOURS (br, animal and win of the twelve rows, lines 22 to 33. The app reads this code copy until its B26 batch switches the screen.)"
+        ]
       },
       "pages": [
         "profile.hour.result"
       ],
-      "flags": [
-        "NOT_IN_STATION"
-      ],
-      "flag_note": {
-        "NOT_IN_STATION": "The words live in code and have no station file (ruling 12)."
-      },
-      "notes": "Three parts a branch hour: the character, the animal name, the clock window. 36 units. The animal names repeat code.yearSign.YEAR_ANIMAL, here as the names of the twelve double-hours. The new design does not print the animal (ruling Q9 of 4 December): the hour reads by its character and its clock window. The twelve names stay in the table for the older version.",
+      "flags": [],
+      "flag_note": {},
+      "notes": "Three parts a branch hour: the character, the animal name, the clock window. 36 units. The animal names repeat code.yearSign.YEAR_ANIMAL, here as the names of the twelve double-hours. The new design does not print the animal (ruling Q9 of 4 December): the hour reads by its character and its clock window. The twelve names stay in the table for the older version. B26 S8 (8 December 2026): the words moved into the station file beside the card of BRANCH (owner Q34), read from the code by script, never retyped. Forms: sign (br in the code), animal and window (win). Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/dashboard/ChartResonanceScreen.jsx, HOURS.",
       "proof": "ChartResonanceScreen.jsx:21 to 34 HOURS holds twelve rows: branch, animal, window, and the tags the answers score. The result page prints top.br (:146) and top.win as its title (:148). The runner chips print h.br and h.win (:161). The animal column is printed only where the design pass is off (:148, :150 and :161).",
-      "proposed_by": "2P4"
+      "proposed_by": "2P4",
+      "lock_base": {
+        "00_NAMED/BRANCH/branches.json · hour[\"丑\"].animal": "0cd7b8ca1535",
+        "00_NAMED/BRANCH/branches.json · hour[\"丑\"].sign": "025de7b314cf",
+        "00_NAMED/BRANCH/branches.json · hour[\"丑\"].window": "fe08cf290144",
+        "00_NAMED/BRANCH/branches.json · hour[\"亥\"].animal": "69243f2eec87",
+        "00_NAMED/BRANCH/branches.json · hour[\"亥\"].sign": "b8b4d9a7ca0b",
+        "00_NAMED/BRANCH/branches.json · hour[\"亥\"].window": "2915d61c3ee6",
+        "00_NAMED/BRANCH/branches.json · hour[\"午\"].animal": "edc513403366",
+        "00_NAMED/BRANCH/branches.json · hour[\"午\"].sign": "577e4b04bc84",
+        "00_NAMED/BRANCH/branches.json · hour[\"午\"].window": "99ebed106939",
+        "00_NAMED/BRANCH/branches.json · hour[\"卯\"].animal": "4ea93dfb214b",
+        "00_NAMED/BRANCH/branches.json · hour[\"卯\"].sign": "2f19526ceef7",
+        "00_NAMED/BRANCH/branches.json · hour[\"卯\"].window": "e54672260be0",
+        "00_NAMED/BRANCH/branches.json · hour[\"子\"].animal": "d606ae3e2f4a",
+        "00_NAMED/BRANCH/branches.json · hour[\"子\"].sign": "a6b71dae843e",
+        "00_NAMED/BRANCH/branches.json · hour[\"子\"].window": "9a052c61b3d7",
+        "00_NAMED/BRANCH/branches.json · hour[\"寅\"].animal": "410f76d01d8a",
+        "00_NAMED/BRANCH/branches.json · hour[\"寅\"].sign": "e6fff25ec9c0",
+        "00_NAMED/BRANCH/branches.json · hour[\"寅\"].window": "1eaba2df5402",
+        "00_NAMED/BRANCH/branches.json · hour[\"巳\"].animal": "aaa73ac77213",
+        "00_NAMED/BRANCH/branches.json · hour[\"巳\"].sign": "0a15957bf9ab",
+        "00_NAMED/BRANCH/branches.json · hour[\"巳\"].window": "d6738078615b",
+        "00_NAMED/BRANCH/branches.json · hour[\"戌\"].animal": "0eb129bf9459",
+        "00_NAMED/BRANCH/branches.json · hour[\"戌\"].sign": "05e3f0061b52",
+        "00_NAMED/BRANCH/branches.json · hour[\"戌\"].window": "a189a75e61ff",
+        "00_NAMED/BRANCH/branches.json · hour[\"未\"].animal": "ac68bd931568",
+        "00_NAMED/BRANCH/branches.json · hour[\"未\"].sign": "084700c83146",
+        "00_NAMED/BRANCH/branches.json · hour[\"未\"].window": "d59bfdcc5066",
+        "00_NAMED/BRANCH/branches.json · hour[\"申\"].animal": "bfbd4b7b5252",
+        "00_NAMED/BRANCH/branches.json · hour[\"申\"].sign": "7de7745eeffd",
+        "00_NAMED/BRANCH/branches.json · hour[\"申\"].window": "0dcc7ecf47cd",
+        "00_NAMED/BRANCH/branches.json · hour[\"辰\"].animal": "bbe963c645f0",
+        "00_NAMED/BRANCH/branches.json · hour[\"辰\"].sign": "2dafa1780f6e",
+        "00_NAMED/BRANCH/branches.json · hour[\"辰\"].window": "af4a39545eb9",
+        "00_NAMED/BRANCH/branches.json · hour[\"酉\"].animal": "6ee0bf793e8a",
+        "00_NAMED/BRANCH/branches.json · hour[\"酉\"].sign": "1989fd7167aa",
+        "00_NAMED/BRANCH/branches.json · hour[\"酉\"].window": "3beead292add"
+      }
     },
     {
       "id": "code.ChartResonanceScreen.ROUNDS",

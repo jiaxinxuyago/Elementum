@@ -19,10 +19,10 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Written | 2 |
 | Missing | 0 |
 | Status | live |
-| Lives today | code: `src/components/dashboard/tabs/ProfileScreen.jsx`, line 64: energyCurrent |
+| Lives today | station: `00_NAMED/POLARITY/polarities.json`, key `energy_current`. Also in: components/dashboard/tabs/ProfileScreen.jsx:64 energyCurrent (the two values, chosen by the polarity of the Day Master. The app reads this code copy until its B26 batch switches the screen.) |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NOT_IN_STATION`: The words live in code and have no station file (ruling 12). |
-| Notes | Two labels, by the polarity of the Day Master stem. |
+| Flags | none |
+| Notes | Two labels, by the polarity of the Day Master stem. B26 S8 (8 December 2026): the words moved into the station file beside the card of POLARITY (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/dashboard/tabs/ProfileScreen.jsx, line 64: energyCurrent. |
 
 ## Fields that draw it
 

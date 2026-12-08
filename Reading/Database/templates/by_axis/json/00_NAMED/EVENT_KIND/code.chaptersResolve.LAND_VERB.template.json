@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.chaptersResolve.LAND_VERB, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:540ad9c640e9583d51fa2f318216499011abbd9152d426cc9fb71ec2dc4e983c",
-  "seal_parts": "823bf311dc78feed03dbefe7baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccc6ccc3ba29f85e7e0957973fe8248ad173c5f54c4bec550c4876d778fe549d1c0e7167d9a06f81d374d511c332b6fa9d7a3c203d6991490ffa52db1f95af02a5d2808a2067f9d43ee0c7aa2276d7497a1859952f885b670c510b9d117478480f1aa6051fc48518ba76d0955f2284d0beb7f79a9aebbf71b128993eb0b6f70c7bbc18a8a003b6eeee75cb6b91b76d476cb18552ad2f8c0fa4",
+  "seal": "sha256:a9e953b9fbdc2379fc10df5424de88f6d7eeca8d42164f1eeaf40cd19e95bfc9",
+  "seal_parts": "823bf311dc78feed03dbefe7baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccc6ccc3ba29f85e7e0957973fe8248ad173c5f54c4bec550c4876d778fe549d1c0e7167d9a06f81d374d511c332b6fa9d7a3c203d6991490ffa52db1f95af02a5d2808a2067f9d43ee0c7aa2276d7497adc12bddb12ec5c5a3f1cc4eb4bcef4925947a37c928de4fdc48518ba76d0955f2284d0beb7f79a9aebbf71b128993eb0b6f70c7b23b7be1656119b86487822d40f3564a687459780223b21bb",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -43,13 +43,14 @@
     "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
   },
   "content_lives_today": {
-    "words": "Code: Elementum_App/src/components/reading/chaptersResolve.js, LAND_VERB.",
+    "words": "The station file Reading/Database/templates/by_axis/json/00_NAMED/EVENT_KIND/event_kinds.json, key candidates.land_verb.",
     "source": {
-      "kind": "code",
-      "path": "components/reading/chaptersResolve.js",
-      "key": "LAND_VERB",
+      "kind": "station",
+      "path": "00_NAMED/EVENT_KIND/event_kinds.json",
+      "key": "candidates.land_verb",
       "also": [
-        "components/dashboard/almanac/almanacResolve.js:32 VERB (the same six verbs in lower case, set into the landing clause)"
+        "components/reading/chaptersResolve.js:34 LAND_VERB (the six verbs with a capital, set before \"your {gate name}\". The app reads this code copy until its B26 batch switches the screen.)",
+        "components/dashboard/almanac/almanacResolve.js:32 VERB (the same six verbs with a small first letter, set into the landing clause)"
       ]
     }
   },
@@ -65,11 +66,11 @@
   },
   "slots_listed": "by member",
   "slots": [
-    {"slot":"clash","member":"clash","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/chaptersResolve.js","key":"LAND_VERB","entry":"clash"}},
-    {"slot":"punish","member":"punish","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/chaptersResolve.js","key":"LAND_VERB","entry":"punish"}},
-    {"slot":"harm","member":"harm","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/chaptersResolve.js","key":"LAND_VERB","entry":"harm"}},
-    {"slot":"bind","member":"bind","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/chaptersResolve.js","key":"LAND_VERB","entry":"bind"}},
-    {"slot":"frame","member":"frame","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/chaptersResolve.js","key":"LAND_VERB","entry":"frame"}},
-    {"slot":"repeat","member":"repeat","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/chaptersResolve.js","key":"LAND_VERB","entry":"repeat"}}
+    {"slot":"land_verb.clash","member":"clash","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/EVENT_KIND/event_kinds.json","key":"candidates.land_verb.clash"}},
+    {"slot":"land_verb.punish","member":"punish","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/EVENT_KIND/event_kinds.json","key":"candidates.land_verb.punish"}},
+    {"slot":"land_verb.harm","member":"harm","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/EVENT_KIND/event_kinds.json","key":"candidates.land_verb.harm"}},
+    {"slot":"land_verb.bind","member":"bind","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/EVENT_KIND/event_kinds.json","key":"candidates.land_verb.bind"}},
+    {"slot":"land_verb.frame","member":"frame","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/EVENT_KIND/event_kinds.json","key":"candidates.land_verb.frame"}},
+    {"slot":"land_verb.repeat","member":"repeat","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/EVENT_KIND/event_kinds.json","key":"candidates.land_verb.repeat"}}
   ]
 }

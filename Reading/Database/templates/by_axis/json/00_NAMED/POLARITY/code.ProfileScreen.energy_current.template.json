@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.ProfileScreen.energy_current, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:2c8c0101b1ee4ba7a504fe1d882081e1835c83b9413452d9cef3ea03dcf66772",
-  "seal_parts": "565f78ebdc78feed2a466362baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccabcded885273cef50957973fe8248ad15daced13a9a11a6370b0e869ec2ba9b47f2c907aa06f81d374d511c332b6fa9d7a3c203d6991490f554fa0ec2f66c31f584a5e0a67f9d43ee0c7aa2276d7497a8aaca7f8885b670c46880405d75a78d0c48518baa1450097735ff1dab7f79a9aebbf71b128993eb0b6f70c7bdd8117e0a9c3bc85",
+  "seal": "sha256:04b2344f75180167ff79cc1a43a7f6bc03cdec16935dea4b86ea3284ee5cc8ef",
+  "seal_parts": "565f78ebdc78feed2a466362baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccabcded885273cef50957973fe8248ad15daced13a9a11a6370b0e869ec2ba9b47f2c907aa06f81d374d511c332b6fa9d7a3c203d6991490f554fa0ec2f66c31f584a5e0a67f9d43ee0c7aa2276d7497a7278d76a12ec5c5af99105d5c6cf72c5ea7fe2bac48518baa1450097735ff1dab7f79a9aebbf71b128993eb0b6f70c7be760f034e1486413",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -43,11 +43,14 @@
     "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
   },
   "content_lives_today": {
-    "words": "Code: Elementum_App/src/components/dashboard/tabs/ProfileScreen.jsx, line 64: energyCurrent.",
+    "words": "The station file Reading/Database/templates/by_axis/json/00_NAMED/POLARITY/polarities.json, key candidates.energy_current.",
     "source": {
-      "kind": "code",
-      "path": "components/dashboard/tabs/ProfileScreen.jsx",
-      "key": "line 64: energyCurrent"
+      "kind": "station",
+      "path": "00_NAMED/POLARITY/polarities.json",
+      "key": "candidates.energy_current",
+      "also": [
+        "components/dashboard/tabs/ProfileScreen.jsx:64 energyCurrent (the two values, chosen by the polarity of the Day Master. The app reads this code copy until its B26 batch switches the screen.)"
+      ]
     }
   },
   "slot_states": {
@@ -62,7 +65,7 @@
   },
   "slots_listed": "by member",
   "slots": [
-    {"slot":"yang","member":"yang","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/tabs/ProfileScreen.jsx","key":"line 64: energyCurrent","entry":"yang"}},
-    {"slot":"yin","member":"yin","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/tabs/ProfileScreen.jsx","key":"line 64: energyCurrent","entry":"yin"}}
+    {"slot":"energy_current.yang","member":"yang","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/POLARITY/polarities.json","key":"candidates.energy_current.yang"}},
+    {"slot":"energy_current.yin","member":"yin","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/POLARITY/polarities.json","key":"candidates.energy_current.yin"}}
   ]
 }

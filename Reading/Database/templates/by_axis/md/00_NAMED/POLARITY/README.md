@@ -28,7 +28,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 | Variable | Name | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Lives today | Pages that draw it |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| [`code.ProfileScreen.energy_current`](../../../../by_variable/md/code.ProfileScreen.energy_current.md) | Energy current of the Day Master (Inward / Yin, Forward / Yang) | text.vocab | POLARITY × 2 | 1 | 1 | 2 | 2 | 0 | live | code: `src/components/dashboard/tabs/ProfileScreen.jsx`, line 64: energyCurrent | profile |
+| [`code.ProfileScreen.energy_current`](../../../../by_variable/md/code.ProfileScreen.energy_current.md) | Energy current of the Day Master (Inward / Yin, Forward / Yang) | text.vocab | POLARITY × 2 | 1 | 1 | 2 | 2 | 0 | live | station: `00_NAMED/POLARITY/polarities.json`, key `energy_current`. Also in: components/dashboard/tabs/ProfileScreen.jsx:64 energyCurrent (the two values, chosen by the polarity of the Day Master. The app reads this code copy until its B26 batch switches the screen.) | profile |
 
 ### Icons (1)
 
