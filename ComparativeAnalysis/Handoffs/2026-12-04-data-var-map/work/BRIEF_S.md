@@ -21,3 +21,6 @@ Write notes with Bash heredocs. Keep PROGRESS.md as a ledger often: the containe
 - Put new words in keys of their own beside `units` when a generator copies `units` whole into an app module, so no app file changes.
 - Test every mode of every tool that writes the station files you touch (generators with --polish, --fix, --adopt and the like, the md sync, the twin tool) on a scratch copy: none may drop or change your keys or lose a word. Mend any that does, and prove it.
 - Words you find only in code that the map never counted: do not move them, list them under "For the J batches" in your SUMMARY.md with file and line.
+
+## Round 4 note (S7, S8)
+Round 3 (S4, S5, S6) is not on main yet: it is the stack head 1482a04d (remote branch claude/wip-b26-R3), in its check. Build your worktree from 1482a04d, not origin/main, because you need S6's changes (tools/datamap/recount.mjs and templates.mjs read station files in 00_ folders) and S4's lock extension. Read work/25/S6/SUMMARY.md first and follow its pattern for station files beside a card. When round 3 lands on main (possibly with small mends), rebase onto main as the brief says. A QA baseline capture is using this machine's CPU: builds are slower than usual.

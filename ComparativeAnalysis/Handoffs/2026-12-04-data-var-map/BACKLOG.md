@@ -381,3 +381,7 @@ S5 built (`work/25/S5/`, commit `e1f537b3`, 8 variables, 42 words, two new stati
 ## Paused (06:37 UTC, 8 December)
 
 The owner, verbatim: "I am at 90% of my weekly limit". The director asked how to spend what was left. The owner chose, verbatim: "Save work, pause (Recommended)". Then, verbatim: "Save the memory and track it please, we will resume the session tomorrow". All agents stopped. Built but unchecked work saved on branches, not main: `claude/wip-b26-R3` (round 3 merged), `claude/wip-b26-S4`, `-S5`, `-S6`, `claude/wip-b26-L0`. Where to start again: `RESUME.md` in this folder.
+
+## Resumed (22:24 UTC, 8 December)
+
+The owner switched the session to Fable 5.2 and said, verbatim: "Now resume on where you left off". New agents run on Fable. Everything in the container survived the pause. Started: the baseline second pass again (run by the director as a detached script, no agent waiting on it), the checker of round 3 on the merged stack `1482a04d` (`work/25check/`, it also covers the merge proofs the stopped builder had left), and round 4's two station batches S7 and S8 (00_ station files parts 2 and 3, `work/26/`), built on the round 3 stack because they need S6's tool changes. R1 waits for L0.
