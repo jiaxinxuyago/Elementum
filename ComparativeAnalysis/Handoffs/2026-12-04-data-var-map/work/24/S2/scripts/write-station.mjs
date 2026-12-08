@@ -13,18 +13,14 @@ const DATE = '2026-12-08';
 const P = patterns(root);
 
 // where the app still builds the words (the copy it reads until the resolver batch switches it)
-const CODE = {
-  'code.depthResolve.stars_claim': ['components/reading/depthResolve.js resolveStars · claim', 'R8'],
-  'code.depthResolve.rescue_label': ['components/reading/depthResolve.js resolveBlueprint · rescue.label', 'R8'],
-  'code.depthResolve.missing_label': ['components/reading/depthResolve.js resolveBlueprint · missing[].label', 'R8'],
-  'code.depthResolve.shareWords': ['components/reading/depthResolve.js shareWords', 'R8'],
-  'code.depthResolve.WHEN': ['components/reading/depthResolve.js WHEN', 'R8'],
-  'code.chaptersResolve.claim': ['components/reading/chaptersResolve.js resolveEnergyChapters · claim', 'R9'],
-  'code.chaptersResolve.decade_label': ['components/reading/chaptersResolve.js resolveEnergyChapters · decades[].label', 'R9'],
-  'code.ChaptersViews.year_head': ['components/journey/ChaptersViews.jsx YearCard', 'J2'],
-  'code.ChaptersViews.years_lock': ['components/journey/ChaptersViews.jsx ChaptersPaper and EnergyChaptersPage · Lock what', 'J2'],
-  'code.chaptersResolve.brings': ['components/reading/chaptersResolve.js resolveEnergyChapters · manual.brings', 'R9'],
-};
+// every code place that still holds the words, as the B25 audit cites it (work/18/audit.json "app"), with the path
+// relative to Elementum_App/src as the map writes source paths, and the batch of B26 that switches it
+const AUDIT = JSON.parse(fs.readFileSync(path.join(root, 'ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/work/18/audit.json'), 'utf8'));
+const cited = (id) => { const a = AUDIT.variables.find((x) => x.id === id); if (!a || !a.app || !a.app.length) throw new Error(`the audit cites no code place for ${id}`); return [...a.app, ...(a.also || [])].map((x) => x.replace(/^src\//, '')); };
+const BATCH = { 'code.depthResolve.stars_claim': 'R8', 'code.depthResolve.rescue_label': 'R8', 'code.depthResolve.missing_label': 'R8', 'code.depthResolve.shareWords': 'R8', 'code.depthResolve.WHEN': 'R8', 'code.chaptersResolve.claim': 'R9', 'code.chaptersResolve.decade_label': 'R9', 'code.chaptersResolve.brings': 'R9', 'code.ChaptersViews.year_head': 'J2', 'code.ChaptersViews.years_lock': 'J2' };
+// places the audit does not cite that hold the same words (found by a search of src in this batch)
+const MORE = { 'code.ChaptersViews.years_lock': ['components/journey/ChaptersViews.jsx EnergyChaptersPage lock'] };
+const CODE = Object.fromEntries(Object.keys(BATCH).map((id) => [id, [...cited(id), ...(MORE[id] || [])]]));
 // what the forms are, for the record's notes
 const HOW = {
   'code.depthResolve.stars_claim': 'Four whole sentences: one guest or many, with or without the helper clause. {Count} is the number word.',
@@ -60,15 +56,15 @@ function writeStation(rel, ids) {
   doc.candidates = next;
   const keys = ids.map((id) => `candidates.${P[id].key}`);
   const prov = doc.$provenance || (doc.$provenance = []);
-  if (!prov.some((p) => p.batch === 'B26 S2')) {
-    prov.push({
+  const row = {
       date: DATE,
       batch: 'B26 S2',
       ruling: 'B26 of the data variable map (owner Q31 and Q33): words the app held only in code take keys of their own in the station, read out of the code by evaluating its own expressions, never retyped. Beside units, so the generated module of units stays as it is. The app reads its code copy until its resolver batch (work/21/PLAN.md R8, R9, J2) switches it to the content file.',
       keys_added: keys,
-      words_from: ids.map((id) => `Elementum_App/src/${CODE[id][0]}`),
-    });
-  }
+      words_from: ids.flatMap((id) => CODE[id].map((x) => `Elementum_App/src/${x}`)),
+    };
+  const at = prov.findIndex((p) => p.batch === 'B26 S2');
+  if (at >= 0) prov[at] = row; else prov.push(row);
   const after = JSON.stringify(doc, null, 2) + '\n';
   if (after !== before) fs.writeFileSync(file, after);
   return { rel, changed: after !== before, keys };
@@ -89,16 +85,16 @@ for (const v of vdoc.variables) {
   const { file, key, forms } = P[v.id];
   const n = Object.keys(forms).length;
   const was = v.source;
-  v.source = { kind: 'station', path: file, key: `candidates.${key}`, also: [`${CODE[v.id][0]} (the app builds these words in code until batch ${CODE[v.id][1]} of B26 reads them from the content file)`] };
+  v.source = { kind: 'station', path: file, key: `candidates.${key}`, also: CODE[v.id] };
   v.forms = n;
   v.form_axis = n > 1 ? 'PART' : null;
   v.units = n;
   v.written = n;
   v.flags = (v.flags || []).filter((f) => f !== 'NOT_IN_STATION');
   if (v.flag_note) delete v.flag_note.NOT_IN_STATION;
-  const note = `Station since ${DATE} (B26 S2): ${file} candidates.${key}. ${HOW[v.id]}`;
-  const kept = /main run: drawn for every chart/.test(String(v.notes || '')) ? ' Main run: drawn for every chart.' : '';
-  if (was.kind === 'code') v.notes = note + kept;
+  const note = `Station since ${DATE} (B26 S2): ${file} candidates.${key}. ${HOW[v.id]} The app builds the same words in code (source.also) until batch ${BATCH[v.id]} of B26 reads them from the content file.`;
+  const kept = /main run: drawn for every chart/i.test(String(v.notes || '')) ? ' Main run: drawn for every chart.' : '';
+  if (was.kind === 'code' || String(v.notes || '').startsWith(`Station since ${DATE}`)) v.notes = note + kept;
   switched++;
 }
 const vafter = JSON.stringify(vdoc, null, 2) + '\n';

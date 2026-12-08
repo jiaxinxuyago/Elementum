@@ -1,0 +1,59 @@
+== sync
+wrote by_axis/json/FAMILY/root.json fn_word (code.chaptersResolve.FN_WORD): "thinking and support" -> "thinking and support, a test edit". The old word is kept at __ore.retired_2026-12-08_md_edit["fn_word"].
+wrote by_axis/json/FAMILY/voice.json day_relation.doThis[1] (code.dailyGuidance.RELATIONS): "Say the sentence you have been rehearsing" -> "Say the sentence you have rehearsed, a test edit". The old word is kept at __ore.retired_2026-12-08_md_edit["day_relation.doThis[1]"].
+! 2 words have a copy in app code, and the app shows the copy until B26:
+    FAMILY/root.md fn_word (code.chaptersResolve.FN_WORD): src/components/reading/chaptersResolve.js, typed by hand
+    FAMILY/voice.md day_relation.doThis[1] (code.dailyGuidance.RELATIONS): src/content/dailyGuidance.js, typed by hand
+  The director writes the copies (they change the live app). npm run check stays red until then, and lists each one.
+
+> node tools/build-data-var-map.mjs
+✓ data variable map · 133 axes, 359 variables, 139 pages, 1077 fields, 274 obsolete rows · hash a8cc4fb3aba4
+  wrote 18, unchanged 1401. Writers: docs 3, xlsx 1, dev 1, station 1412
+  documents: REA_03_Reading_Generation_Schema.md 394 KB, REA_01_Archetype_System.md 34 KB, REA_03A_Data_Variable_Map_Pages.md 286 KB (limit 450 KB each)
+
+> node tools/build-template-twins.mjs
+✓ 259 axis twins in /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/wtS1/Reading/Database/templates/by_axis/md
+✓ 103 variable pivots (json + md) in /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/wtS1/Reading/Database/templates/by_variable
+✓ corpus_review.html (10 stems) in /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/wtS1/Reading/Database/templates
+  208 files written again
+✓ 109 axis cards (13 station folders, 24 new axes, 72 classes named in REA_01) and 00_AXES.md in /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/wtS1/Reading/Database/templates/by_axis/json, copied to by_axis/md
+✓ 299 variable records (json + md), the map block in 103 pivots and 00_INDEX.md in /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/wtS1/Reading/Database/templates/by_variable
+✓ 359 placeholder templates, one for each variable, in the folder of its axis under /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/wtS1/Reading/Database/templates/by_axis/json
+
+> node tools/build-data-var-map.mjs
+✓ data variable map · 133 axes, 359 variables, 139 pages, 1077 fields, 274 obsolete rows · hash a8cc4fb3aba4
+  wrote 0, unchanged 1419. Writers: docs 3, xlsx 1, dev 1, station 1412
+  documents: REA_03_Reading_Generation_Schema.md 394 KB, REA_01_Archetype_System.md 34 KB, REA_03A_Data_Variable_Map_Pages.md 286 KB (limit 450 KB each)
+
+> node tools/build-data-var-map.mjs --check
+✓ data variable map · 133 axes, 359 variables, 139 pages, 1077 fields, 274 obsolete rows · hash a8cc4fb3aba4
+  893 generated files agree with the source. Writers: docs 3, xlsx 1, dev 1, station 1412
+  526 files that repeat station text were not compared (the twin tool writes them again on its next run)
+
+> node tools/build-reading-content.mjs
+wrote Elementum_App/src/content/reading-content.json (7795 units of 206 variables, 1.62 MB; 0 units with no member, 0 addressed by their slot name)
+
+2 words written and 0 rows marked to write filled, in 2 station files, the set __ore.retired_2026-12-08_md_edit named in datamap/obsolete.json.
+sync exit 0
+== sync --check
+✗ 2 copies in code of a word written from an md twin do not hold it yet. The app shows the copy, so the word reaches a reader only when the director writes them (it changes the live app). npm run check stays red until then:
+  Elementum_App/src/components/reading/chaptersResolve.js (FN_WORD): does not hold the station word of code.chaptersResolve.FN_WORD, by_axis/md/FAMILY/root.md fn_word: "thinking and support, a test edit". it holds "thinking and support". A copy typed by hand.
+  Elementum_App/src/content/dailyGuidance.js (RELATIONS): does not hold the station word of code.dailyGuidance.RELATIONS, by_axis/md/FAMILY/voice.md day_relation.doThis[1]: "Say the sentence you have rehearsed, a test edit". A copy typed by hand.
+check exit 1
+== npm run check
+   73:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+   74:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+   77:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+   80:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  334:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/wtS1/Elementum_App/tools/build-dm-pools.mjs
+  27:63  warning  Unused eslint-disable directive (no problems were reported from 'no-unused-vars')
+
+✖ 91 problems (0 errors, 91 warnings)
+  0 errors and 1 warning potentially fixable with the `--fix` option.
+
+✗ 2 copies in code of a word written from an md twin do not hold it yet. The app shows the copy, so the word reaches a reader only when the director writes them (it changes the live app). npm run check stays red until then:
+  Elementum_App/src/components/reading/chaptersResolve.js (FN_WORD): does not hold the station word of code.chaptersResolve.FN_WORD, by_axis/md/FAMILY/root.md fn_word: "thinking and support, a test edit". it holds "thinking and support". A copy typed by hand.
+  Elementum_App/src/content/dailyGuidance.js (RELATIONS): does not hold the station word of code.dailyGuidance.RELATIONS, by_axis/md/FAMILY/voice.md day_relation.doThis[1]: "Say the sentence you have rehearsed, a test edit". A copy typed by hand.
+npm check exit 1

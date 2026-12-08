@@ -3,7 +3,7 @@ B26 S2 proof, 2026-12-08, worktree HEAD fbedeb41
    units of the ten variables in the file: 37, each used by a case: 37
    comparisons (station unit filled with real values against the app code's own expression): 815
    differences: 0
-2. Units already in main's file (origin/main fbedeb41)
+2. Units already in main's file (origin/main 148eb38e)
    main: 7610 units of 194 variables. now: 7647 units of 204 variables
    main's variables changed: 0
    variables added: 10 (code.ChaptersViews.year_head, code.ChaptersViews.years_lock, code.chaptersResolve.brings, code.chaptersResolve.claim, code.chaptersResolve.decade_label, code.depthResolve.WHEN, code.depthResolve.missing_label, code.depthResolve.rescue_label, code.depthResolve.shareWords, code.depthResolve.stars_claim), 37 units

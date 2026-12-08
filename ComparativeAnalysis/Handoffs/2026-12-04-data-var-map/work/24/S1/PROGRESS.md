@@ -19,3 +19,7 @@
 - Step 6 done: gates pass (gates.log). Live dist byte for byte main's (diff -r empty).
 - Step 7: frozen as local commit f849ca68 in wtS1 on fbedeb41. Not pushed. origin/main had not moved at freeze (L0 not landed).
 - To rebase after L0 lands: git rebase origin/main in wtS1, keep main's side of every generated file, then in Elementum_App: node tools/build-template-twins.mjs, the four map steps, node tools/build-reading-content.mjs and --check, node <notes>/scripts/proof-s1.mjs <wt> <main reading-content.json>, then the dist compare (all but the reading-content chunk and files naming its hash).
+
+## Round 2: the copy-check gap (coordinator, 8 December)
+- Task: codeCopies.mjs finds code copies from variables.json source.also too (audit file kept as a second source), exact-place rule kept. Prove with an md edit of an S1 word: npm run check fails naming the copy. Second local commit.
+- Plan: copiesOf merges audit app list and source.also (deduped by file and table). judgeCopy descends the steps of the word below the variable's key (field, list item). Ids of a member file take the axis member and its aliases (FAMILY: self, own, Body ...). A list of plain literals (ELEMENTS) takes the literal itself as the entry. Regression harness: old and new judge on every word of every variable with copies.

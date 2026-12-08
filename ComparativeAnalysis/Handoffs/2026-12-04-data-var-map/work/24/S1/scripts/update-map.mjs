@@ -14,7 +14,7 @@ const until = 'The app reads this code copy until its B26 batch switches the scr
 const SW = {
   'code.journeyData.REL_HEAD_FALLBACK': ['FAMILY/*.json', 'candidates.rel_head_fallback', [`components/journey/journeyData.js:949 REL_HEAD_FALLBACK (read at line 973. ${until})`]],
   'code.dailyGuidance.RELATIONS': ['FAMILY/*.json', 'candidates.day_relation', [`content/dailyGuidance.js:42 RELATIONS (the narrative is a function of the Day Master element and the day element, held in the station with the fill-ins {dm} and {today}. The tone tag stays in code. ${until})`]],
-  'code.k2.K2_FUNCTIONS': ['FAMILY/*.json', 'candidates.function_label', [`content/k2.js:33 K2_FUNCTIONS (${until})`, 'engine/almanac/index.js:37 FN_OF_FAMILY (what the Almanac reads)']],
+  'code.k2.K2_FUNCTIONS': ['FAMILY/*.json', 'candidates.function_label', [`content/k2.js:33 K2_FUNCTIONS[].label (${until})`, 'engine/almanac/index.js:37 FN_OF_FAMILY (what the Almanac reads)']],
   'code.EnergyJourney.RelationMark': ['FAMILY/*.json', 'candidates.relation_mark', [`components/journey/EnergyJourney.jsx:193 said (the caption, and the core form at line 189. A mark between two energies that are not the core keeps its words in JSX. ${until})`]],
   'code.chaptersResolve.FN_WORD': ['FAMILY/*.json', 'candidates.fn_word', [`components/reading/chaptersResolve.js:29 FN_WORD (${until})`]],
   'code.depthResolve.FAMILY_NOUN': ['FAMILY/*.json', 'candidates.family_noun', [`components/reading/depthResolve.js:60 FAMILY_NOUN (${until})`]],
@@ -23,7 +23,7 @@ const SW = {
   'code.dailyGuidance.ELEMENT_HOURS': ['ELEMENT/*.json', 'candidates.best_hours', [`content/dailyGuidance.js:141 ELEMENT_HOURS (${until})`]],
   'code.depthResolve.GLOSS': ['GOD/*.json', 'candidates.gloss', [`components/reading/depthResolve.js:43 GLOSS (${until})`]],
   'code.facesContent.PERSONA_READING': ['GOD/*.json', 'candidates.persona_reading', [`content/reading/facesContent.js:73 PERSONA_READING (${until})`]],
-  'code.archetypeSource.STEM_CARD_DATA.elementIntro': ['STEM/*.json', 'candidates.element_intro', [`content/archetypeSource.js:37 STEM_CARD_DATA (each stem's identity.elementIntro, sent to the Mentor by components/dashboard/consultantPayload.js:148. The station's older copy in __ore.elementIntro stays. ${until})`]],
+  'code.archetypeSource.STEM_CARD_DATA.elementIntro': ['STEM/*.json', 'candidates.element_intro', [`content/archetypeSource.js:37 STEM_CARD_DATA[].identity.elementIntro (sent to the Mentor by components/dashboard/consultantPayload.js:148. The station's older copy in __ore.elementIntro stays. ${until})`]],
 };
 let n = 0;
 for (const v of doc.variables) {

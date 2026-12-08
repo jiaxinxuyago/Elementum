@@ -1,0 +1,2 @@
+wrote Elementum_App/src/content/reading-content.json (7658 units of 204 variables, 1.61 MB; 0 units with no member, 0 addressed by their slot name)
+reading-content.json is current (7658 units of 204 variables, 1.61 MB).
