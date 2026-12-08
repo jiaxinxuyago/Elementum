@@ -50,3 +50,22 @@ On `cd2c9919`. Commits now `8a9b2e38`, `8da59c5c`, `17638959`, `9a5e3c3e`. Not p
 Evidence: `mustfix-36afe2e0.log` (15 of 16 reproductions fail on 36afe2e0, the one that passes only checks that the md check is green) and `mustfix-mend.log` (16 of 16 pass). `proofs.log`: 71 of 71. Gates: the four map steps write 0, the content check and the md check pass, eslint 0 errors and 91 warnings, `npm run check` exit 0, `npm run build` exit 0, the live dist is byte for byte main's.
 
 Still open: N4 (a line break shows as a space in a by_variable view) and N5 (the em dash in the twin title comes from main's generator). The list of copies in code comes from the B25 audit file in work/18, so a copy the audit does not name is not checked.
+
+## Part 5: the re-check's rulings (CHECK.md, "Re-check of the mends"), commit `a0f85a68`
+
+On `4a4d818b`. Commits now `f4c0887a`, `f48a527c`, `a0c4b4f8`, `fe3385ac`, `a0f85a68`. Not pushed. The container restarted during the runs. The uncommitted work survived in wt22, I checked it against PROGRESS.md, and every run was then repeated.
+
+- R1. A missing record of written files, or a file with no row in it, is never taken as safe. A tool writes such a file only when it already is the tool's text. Otherwise the twin tool and the map tool stop and name it. Pivots are judged by the twin tool against its own part and the map block. An owner's draft at a path a tool would write later is kept and named. The md check fails on a missing record and on such a file.
+- R2. A twin with no sync-base row (the base deleted, of another version, or the row removed) is judged against what the JSON gives. A read-only part that differs is refused, and a word that differs is a clash, settled with `--keep`. The twin tool counts the twin as its own only when the twin's row in the record of written files matches.
+- R3. A copy in code is judged at the exact place the audit cites: the table, the entry of the archetype, the field. A generated module is judged by its generator's own `--check`. With jia archetype_name set to "The Vine", the md check names WelcomeScreen.jsx, UpgradeModal.jsx and archetypeSource.js as not holding it. A place it cannot find is printed as "cannot verify" and never counted as written. It does not fail the check.
+- Notes: a key put back with `--keep md` now comes before `__ore`. Every path `--restore` prints now has the same form. The README is updated.
+
+Evidence:
+- `recheck-9a5e3c3e.log`: 16 of 27 cases fail on 9a5e3c3e, including every one of the re-check's own repros.
+- `recheck-mend.log`: 27 of 27 pass. It covers five record states (record gone, a record row gone, base gone, a base row gone, base version changed) × four hand changes (a by_variable page, a twin header, a note in a twin, a draft at a future path), each through the twin tool, the map tool, the sync and the check. It also covers the re-check's single repros and R3.
+- `mustfix-mend.log`: 16 of 16 pass. `mustfix-36afe2e0.log`: 15 of 16 fail.
+- `proofs.log`: 71 of 71 pass.
+
+Gates: the four map steps write 0, the content check and the md check pass, eslint shows 0 errors and 91 warnings, `npm run check` exits 0, `npm run build` exits 0, and the live dist is byte-identical to main's with no dev bar.
+
+Still open: a "cannot verify" copy is printed but does not turn the check red. Otherwise the check would stay red for good even after the director writes the copy. The re-check's note on a renamed twin (named only as a file of the owner's) and the double write of the pivot pages are unchanged.
