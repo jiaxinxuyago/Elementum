@@ -187,7 +187,7 @@ PY
 sha256sum $V/manifesto.md $V/tpl_almanac.ENERGY.day.md > "$S/q9.sha"
 (cd Elementum_App && node tools/build-template-twins.mjs) > "$S/q9-twin.log" 2>&1; ok "the twin tool exits 1 and writes nothing" '[ $? -eq 1 ] && sha256sum -c --quiet "$S/q9.sha" && [ "$(git status --porcelain | wc -l)" -eq 2 ]'
 ok "it names each page, the line, and the twins where its words are edited" 'grep -q "by_variable/md/manifesto.md" "$S/q9-twin.log" && grep -q "OWNER EDIT IN A VIEW" "$S/q9-twin.log" && grep -q "Its words are edited in by_axis/md/STEM/jia.md" "$S/q9-twin.log" && grep -q "by_variable/md/tpl_almanac.ENERGY.day.md" "$S/q9-twin.log" && grep -q "by_axis/md/TEMPLATED/tpl_almanac.md" "$S/q9-twin.log"'
-(cd Elementum_App && node tools/build-data-var-map.mjs) > "$S/q9-map.log" 2>&1; ok "the map tool (step 1) leaves both pages as they are and ends with exit 1" '[ $? -eq 1 ] && sha256sum -c --quiet "$S/q9.sha" && grep -q "generated files were changed by hand" "$S/q9-map.log"'
+(cd Elementum_App && node tools/build-data-var-map.mjs) > "$S/q9-map.log" 2>&1; ok "the map tool (step 1) leaves both pages as they are and ends with exit 1" '[ $? -eq 1 ] && sha256sum -c --quiet "$S/q9.sha" && grep -q "files where a tool writes are not what a tool last wrote" "$S/q9-map.log"'
 ok "the md check fails on them" '! (cd Elementum_App && node tools/sync-md-to-station.mjs --check --no-code >/dev/null)'
 python3 $SC/setcell.py $M/STEM/jia.md manifesto 'Upright, eager, forward · You are the Wood that rises before the path is clear, now.' >/dev/null
 sync > "$S/q9-sync.log" 2>&1; ok "the sync writes the twin edit, and its twin run stops on the view" '[ $? -eq 1 ] && grep -q "clear, now." $J/STEM/jia.json && grep -q "by_variable/md/manifesto.md" "$S/q9-sync.log"'
