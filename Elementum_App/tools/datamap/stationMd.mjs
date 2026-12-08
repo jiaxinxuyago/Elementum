@@ -155,7 +155,9 @@ const upTo = (mdRel, n) => '../'.repeat(mdRel.split('/').length - 1 + n);
 // Gives { text, words: Map(key -> word) of the editable rows, leaves, skel, keys, rows }.
 // `editable`: the keys of this file that the map's text variables point at (editableIndex). Only those words are
 // editable. Without it (a caller that has no map) every word is.
-export function twinOf(t, axis, mdRel, editable) {
+// `locked`: Map(key -> the code files the app still shows the word from). Such a word is read-only, with the reason in
+// its key cell, until the variable's record lists no code place the app reads (lockedReason).
+export function twinOf(t, axis, mdRel, editable, locked = null) {
   const jsonRel = mdRel.replace(/\.md$/, '.json');
   const L = [];
   L.push(`# ${t.key || t.$archetype}${t.canonical_name ? ` — ${t.canonical_name}` : ''}  ·  ${axis} archetype`);
@@ -185,10 +187,12 @@ export function twinOf(t, axis, mdRel, editable) {
     L.push('| Key | Words |');
     L.push('|---|---|');
     for (const l of leaves) {
-      const ed = isEditableWord(l.value) && (!editable || editable.has(l.key));
+      const lock = locked && isEditableWord(l.value) ? locked.get(l.key) : null;
+      const ed = isEditableWord(l.value) && (!editable || editable.has(l.key)) && !lock;
       if (ed) words.set(l.key, l.value);
       // a setting (a word no text variable of the map reads: a door, a face, a pointer, an engine key) shows as it is, read-only
-      L.push(`| ${keyCell(l.key, ed)} | ${ed ? encodeWord(l.value) : isEditableWord(l.value) ? esc(l.value) : readOnlyCell(l.value)} |`);
+      // a word the app still shows from code (B26) is read-only too, and says where it is shown from
+      L.push(`| ${lock ? `${keyCell(l.key, false)}: ${lockedReason(lock)}` : keyCell(l.key, ed)} | ${ed ? encodeWord(l.value) : isEditableWord(l.value) ? esc(l.value) : readOnlyCell(l.value)} |`);
     }
     // the rows marked to write: empty, at the key the line will have, or read-only with the reason
     for (const x of marked) {
@@ -361,6 +365,21 @@ export function compareTwin(cur, tw, entry) {
 export const firstWords = (s, n = 70) => { const t = String(s ?? '').replace(/\n/g, '⏎'); return t.length > n ? `${t.slice(0, n)}…` : t; };
 export { rel as repoRel };
 
+// ---- a word the app still shows from code (B26) --------------------------------------------------------------
+// A variable B26 moved from code to the station (its id starts with `code.`, its source is the station) keeps, under
+// source.also, the code places the app still reads its words from. Until its screen reads the content file (its R, E or
+// J batch takes those places out of source.also), an edit in the md would never reach a reader, so its words are
+// read-only in the twin and the sync refuses an edit. The lock comes off by itself when source.also names no code file.
+const CODE_FILE = /^([\w./-]+\.(?:jsx|mjs|js))(?=[:\s,]|$)/;
+export function shownFromCode(v) {
+  if (!v || typeof v.id !== 'string' || !v.id.startsWith('code.') || !v.source || v.source.kind !== 'station' || !Array.isArray(v.source.also)) return [];
+  const files = [];
+  for (const x of v.source.also) { const m = CODE_FILE.exec(String(x).trim()); if (m && !files.includes(`Elementum_App/src/${m[1]}`)) files.push(`Elementum_App/src/${m[1]}`); }
+  return files;
+}
+export const lockedReason = (files) => `still shown from ${files.join(', ')}, editable once its screen reads the content file`;
+export const LOCKED_ROW = /^\| `((?:[^`\\]|\\.)+)` · read-only: still shown from (.+?), editable once its screen reads the content file \|/;
+
 // ---- which words are reading words: the keys the map's text variables point at ---------------------------
 // From the placeholder templates the map gives today (the same pointers the content tool follows), so a door, a face,
 // a pointer or an engine key such as trigger_gods is a setting and shows read-only. { ok, why, of(json file) -> Set }
@@ -372,20 +391,24 @@ export async function editableIndex(root = REPO) {
     const { files } = buildTemplates(map, { root });
     const by = new Map();
     const at = new Map(); // `${station file}|${key}` -> { id, type } of the variable that reads it
+    const lock = new Map(); // station file -> Map(key -> the code files the app still shows the word from)
+    const record = new Map(map.variables.map((v) => [v.id, v]));
     for (const f of files) {
+      const shown = shownFromCode(record.get(f.variable));
       for (const s of JSON.parse(f.content).slots || []) {
         if (s.state !== 'pointer' || !s.at || s.at.kind !== 'station' || !s.at.file || typeof s.at.key !== 'string') continue;
         const key = s.at.key.replace(/^candidates\.?/, '');
         at.set(`${s.at.file}|${key}`, { id: f.variable, type: f.type });
+        if (shown.length && TEXT_TYPES.includes(f.type)) { if (!lock.has(s.at.file)) lock.set(s.at.file, new Map()); lock.get(s.at.file).set(key, shown); }
         if (!TEXT_TYPES.includes(f.type)) continue;
         if (!by.has(s.at.file)) by.set(s.at.file, new Set());
         by.get(s.at.file).add(key);
       }
     }
     const relOf = (jsonAbs) => path.relative(root, jsonAbs).split(path.sep).join('/');
-    return { ok: true, of: (jsonAbs) => by.get(relOf(jsonAbs)) || new Set(), variableAt: (jsonAbs, key) => at.get(`${relOf(jsonAbs)}|${key}`) || null };
+    return { ok: true, of: (jsonAbs) => by.get(relOf(jsonAbs)) || new Set(), locked: (jsonAbs) => lock.get(relOf(jsonAbs)) || new Map(), variableAt: (jsonAbs, key) => at.get(`${relOf(jsonAbs)}|${key}`) || null };
   } catch (e) {
-    return { ok: false, why: String((e && e.message) || e).split('\n')[0], of: () => new Set(), variableAt: () => null };
+    return { ok: false, why: String((e && e.message) || e).split('\n')[0], of: () => new Set(), locked: () => new Map(), variableAt: () => null };
   }
 }
 // The steps of an address: units["a.b"] -> ['units', 'a.b'], gifts[0].phrase -> ['gifts', 0, 'phrase'].

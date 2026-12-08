@@ -18,11 +18,11 @@
 |---|---|
 | `energy_tile_hook` · read-only | What your blade is for. |
 | `energy_tile_tag` · read-only | Growth · the upward push |
-| `han` | 木 |
-| `name` | Wood |
-| `best_hours[0].time` | 5–7 AM |
-| `best_hours[0].line` | Rising — plan and set intention |
-| `best_hours[1].time` | 11 AM–1 PM |
-| `best_hours[1].line` | Peak growth — start the new thing |
-| `best_hours[2].time` | 7–9 PM |
-| `best_hours[2].line` | Wind down — let ideas root |
+| `han` · read-only: still shown from Elementum_App/src/components/journey/journeyData.js, Elementum_App/src/components/journey/EnergyJourney.jsx, Elementum_App/src/components/journey/RunSequence.jsx, editable once its screen reads the content file | 木 |
+| `name` · read-only: still shown from Elementum_App/src/contract/archetypeSchema.js, Elementum_App/src/components/journey/journeyData.js, Elementum_App/src/engine/calculator.js, editable once its screen reads the content file | Wood |
+| `best_hours[0].time` · read-only: still shown from Elementum_App/src/content/dailyGuidance.js, editable once its screen reads the content file | 5–7 AM |
+| `best_hours[0].line` · read-only: still shown from Elementum_App/src/content/dailyGuidance.js, editable once its screen reads the content file | Rising — plan and set intention |
+| `best_hours[1].time` · read-only: still shown from Elementum_App/src/content/dailyGuidance.js, editable once its screen reads the content file | 11 AM–1 PM |
+| `best_hours[1].line` · read-only: still shown from Elementum_App/src/content/dailyGuidance.js, editable once its screen reads the content file | Peak growth — start the new thing |
+| `best_hours[2].time` · read-only: still shown from Elementum_App/src/content/dailyGuidance.js, editable once its screen reads the content file | 7–9 PM |
+| `best_hours[2].line` · read-only: still shown from Elementum_App/src/content/dailyGuidance.js, editable once its screen reads the content file | Wind down — let ideas root |

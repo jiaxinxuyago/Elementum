@@ -303,12 +303,12 @@
 | `units["TEMPLATED tpl_stars · star_void.test.lived"]` | You carried this cost more lightly then, with the Empty Seat alongside it. |
 | `units["TEMPLATED tpl_stars · star_void.own"]` | You feel every other gift and cost in this part of your life run lighter. |
 | `units["TEMPLATED tpl_stars · star_void.own.lived"]` | You felt the other gifts and costs of those years run lighter as well. |
-| `star_where.gate` | {gate} · {chapter} |
-| `star_where.gate_now` | {gate} · {chapter} · now |
-| `star_where.gate_from` | {gate} · {chapter} · from {year} |
-| `star_where.decade` | With your {persona} decade, {start} to {end} |
-| `star_where.decades` | With your {personas} decades, {start} to {end} |
-| `years_lock` | The guests your years bring, from {first} to {last}, open with Advisor. |
+| `star_where.gate` · read-only: still shown from Elementum_App/src/components/reading/depthResolve.js, editable once its screen reads the content file | {gate} · {chapter} |
+| `star_where.gate_now` · read-only: still shown from Elementum_App/src/components/reading/depthResolve.js, editable once its screen reads the content file | {gate} · {chapter} · now |
+| `star_where.gate_from` · read-only: still shown from Elementum_App/src/components/reading/depthResolve.js, editable once its screen reads the content file | {gate} · {chapter} · from {year} |
+| `star_where.decade` · read-only: still shown from Elementum_App/src/components/reading/depthResolve.js, editable once its screen reads the content file | With your {persona} decade, {start} to {end} |
+| `star_where.decades` · read-only: still shown from Elementum_App/src/components/reading/depthResolve.js, editable once its screen reads the content file | With your {personas} decades, {start} to {end} |
+| `years_lock` · read-only: still shown from Elementum_App/src/components/journey/DepthViews.jsx, editable once its screen reads the content file | The guests your years bring, from {first} to {last}, open with Advisor. |
 
 ## Ore (retired words, read-only)
 

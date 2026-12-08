@@ -44,7 +44,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
-import { twinTargets, twinOf, compareTwin, pivotNames, readBase, baseEntryOf, baseText, parseBaseEntry, wordHash, norm, firstWords, repoRel, encodeWord, isEditableWord, editableIndex, stepsOfKey, BASE_FILE, REPO } from './datamap/stationMd.mjs';
+import { twinTargets, twinOf, compareTwin, pivotNames, readBase, baseEntryOf, baseText, parseBaseEntry, wordHash, norm, firstWords, repoRel, encodeWord, isEditableWord, editableIndex, stepsOfKey, BASE_FILE, REPO, LOCKED_ROW } from './datamap/stationMd.mjs';
 import { readWritten, filesUnder, hashOf, heldLines, RECORDS, HELD_WHAT_TO_DO, TEMPLATES, WRITTEN_FILE } from './datamap/written.mjs';
 import { copiesOf, missingCopies, copyLine } from './datamap/codeCopies.mjs';
 
@@ -83,11 +83,15 @@ if (!ix.ok) { console.log(`✗ The data variable map could not be read, so a rea
 const items = twinTargets().map((x) => {
   const text = fs.readFileSync(x.json, 'utf8');
   const t = JSON.parse(text);
-  const tw = twinOf(t, x.axis, x.rel, ix.of(x.json));
+  const tw = twinOf(t, x.axis, x.rel, ix.of(x.json), ix.locked(x.json));
   const cur = fs.existsSync(x.md) ? fs.readFileSync(x.md, 'utf8') : null;
   const cmp = cur === null ? null : compareTwin(cur, tw, base && base.twins[x.rel]);
   return { ...x, text, t, tw, cur, cmp };
 });
+
+// The rows of a twin edited while the app still shows their words from code (B26): each named with its code files.
+const lockedEdits = (it) => (it.cmp && it.cmp.readOnly ? it.cmp.readOnly : []).map((l) => [l, LOCKED_ROW.exec(l.text)]).filter(([, m]) => m)
+  .map(([l, m]) => `      ${l.line ? `line ${l.line}, ` : ''}${m[1]}: the app still shows this word from ${m[2]}, so an edit here would never reach a reader. It is not synced. The word becomes editable once its screen reads the content file (its B26 batch takes the code place out of the record's source.also).`);
 
 // ---- --check -------------------------------------------------------------
 // Lists every difference, never only the first: every md word that is not its JSON word, every twin that is not what
@@ -101,7 +105,7 @@ if (CHECK) {
     if (it.cmp.same) continue;
     const differ = it.cmp.rows.filter((r) => r.state !== 'in step');
     for (const r of differ) words.push(`  by_axis/md/${it.rel} line ${r.line}, ${r.key}: the md has "${firstWords(r.md)}", the JSON has ${r.json === undefined ? 'no word there' : `"${firstWords(r.json)}"`}`);
-    if (!differ.length) other.push(`by_axis/md/${it.rel}${it.cmp.readOnly ? `: line ${it.cmp.readOnly[0].line}, "${firstWords(it.cmp.readOnly[0].text)}"` : ''}`);
+    if (!differ.length) other.push(`by_axis/md/${it.rel}${it.cmp.readOnly ? `: line ${it.cmp.readOnly[0].line}, "${firstWords(it.cmp.readOnly[0].text)}"` : ''}`, ...lockedEdits(it).map((x) => x.trim()));
   }
   const want = baseText(Object.fromEntries(items.map((it) => [it.rel, baseEntryOf(it.tw)])));
   const baseOk = fs.existsSync(BASE_FILE) && norm(fs.readFileSync(BASE_FILE, 'utf8')) === want;
@@ -351,6 +355,7 @@ if (refused.length) {
     console.log(`    by_axis/md/${it.rel}`);
     for (const l of lines.slice(0, 8)) console.log(`      ${l.line ? `line ${l.line}: ` : ''}${firstWords(l.text, 140)}`);
     if (lines.length > 8) console.log(`      and ${lines.length - 8} more lines`);
+    for (const x of lockedEdits(it)) console.log(x);
   }
   console.log('  What to do: put the line back as the twin wrote it. A | inside a word is written \\|, and a line break <br>, so that the row stays one row of two cells. A row is never added or removed through the md. Or, if the typed text is not needed, run node tools/build-template-twins.mjs --restore: it keeps a copy of the twin under Reading/Database/_archive/md_restored/ and writes it again from the JSON.');
 }

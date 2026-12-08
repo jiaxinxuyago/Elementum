@@ -18,11 +18,11 @@
 |---|---|
 | `energy_tile_hook` · read-only | The ground that feeds your edge. |
 | `energy_tile_tag` · read-only | Stability · the centre |
-| `han` | 土 |
-| `name` | Earth |
-| `best_hours[0].time` | 7–9 AM |
-| `best_hours[0].line` | Ground the day |
-| `best_hours[1].time` | 1–3 PM |
-| `best_hours[1].line` | Steady work — build and hold |
-| `best_hours[2].time` | 7–9 PM |
-| `best_hours[2].line` | Settle and consolidate |
+| `han` · read-only: still shown from Elementum_App/src/components/journey/journeyData.js, Elementum_App/src/components/journey/EnergyJourney.jsx, Elementum_App/src/components/journey/RunSequence.jsx, editable once its screen reads the content file | 土 |
+| `name` · read-only: still shown from Elementum_App/src/contract/archetypeSchema.js, Elementum_App/src/components/journey/journeyData.js, Elementum_App/src/engine/calculator.js, editable once its screen reads the content file | Earth |
+| `best_hours[0].time` · read-only: still shown from Elementum_App/src/content/dailyGuidance.js, editable once its screen reads the content file | 7–9 AM |
+| `best_hours[0].line` · read-only: still shown from Elementum_App/src/content/dailyGuidance.js, editable once its screen reads the content file | Ground the day |
+| `best_hours[1].time` · read-only: still shown from Elementum_App/src/content/dailyGuidance.js, editable once its screen reads the content file | 1–3 PM |
+| `best_hours[1].line` · read-only: still shown from Elementum_App/src/content/dailyGuidance.js, editable once its screen reads the content file | Steady work — build and hold |
+| `best_hours[2].time` · read-only: still shown from Elementum_App/src/content/dailyGuidance.js, editable once its screen reads the content file | 7–9 PM |
+| `best_hours[2].line` · read-only: still shown from Elementum_App/src/content/dailyGuidance.js, editable once its screen reads the content file | Settle and consolidate |

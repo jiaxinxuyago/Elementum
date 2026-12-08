@@ -20,16 +20,16 @@
 | `shadow_noun` · read-only | Echo |
 | `family_line` · read-only | This is what you put out. It is your expression, your talent and your voice. |
 | `family_key` · read-only | output |
-| `rel_head_fallback` | {El} draws from {the archetype} |
-| `day_relation.label` | A day to express |
-| `day_relation.narrative` | Today runs on {today}, the channel your {dm} nature empties through. Days like this favor finishing over judging. The standard you usually hold over other people's work wants to go into your own hands today. Make first. Assess later. |
-| `day_relation.doThis[0]` | Make the thing — ship work that has been waiting |
-| `day_relation.doThis[1]` | Say the sentence you have been rehearsing |
-| `day_relation.doThis[2]` | Let craft lead; precision follows it today |
-| `day_relation.avoid[0]` | Over-polishing past the point of diminishing return |
-| `day_relation.avoid[1]` | Withholding output until it is "perfect" |
-| `day_relation.avoid[2]` | Spending the energy on critique instead of creation |
-| `function_label` | Expression |
-| `relation_mark` | You feed {El} |
-| `fn_word` | your voice and what you make |
-| `family_noun` | what you make |
+| `rel_head_fallback` · read-only: still shown from Elementum_App/src/components/journey/journeyData.js, editable once its screen reads the content file | {El} draws from {the archetype} |
+| `day_relation.label` · read-only: still shown from Elementum_App/src/content/dailyGuidance.js, editable once its screen reads the content file | A day to express |
+| `day_relation.narrative` · read-only: still shown from Elementum_App/src/content/dailyGuidance.js, editable once its screen reads the content file | Today runs on {today}, the channel your {dm} nature empties through. Days like this favor finishing over judging. The standard you usually hold over other people's work wants to go into your own hands today. Make first. Assess later. |
+| `day_relation.doThis[0]` · read-only: still shown from Elementum_App/src/content/dailyGuidance.js, editable once its screen reads the content file | Make the thing — ship work that has been waiting |
+| `day_relation.doThis[1]` · read-only: still shown from Elementum_App/src/content/dailyGuidance.js, editable once its screen reads the content file | Say the sentence you have been rehearsing |
+| `day_relation.doThis[2]` · read-only: still shown from Elementum_App/src/content/dailyGuidance.js, editable once its screen reads the content file | Let craft lead; precision follows it today |
+| `day_relation.avoid[0]` · read-only: still shown from Elementum_App/src/content/dailyGuidance.js, editable once its screen reads the content file | Over-polishing past the point of diminishing return |
+| `day_relation.avoid[1]` · read-only: still shown from Elementum_App/src/content/dailyGuidance.js, editable once its screen reads the content file | Withholding output until it is "perfect" |
+| `day_relation.avoid[2]` · read-only: still shown from Elementum_App/src/content/dailyGuidance.js, editable once its screen reads the content file | Spending the energy on critique instead of creation |
+| `function_label` · read-only: still shown from Elementum_App/src/content/k2.js, Elementum_App/src/engine/almanac/index.js, editable once its screen reads the content file | Expression |
+| `relation_mark` · read-only: still shown from Elementum_App/src/components/journey/EnergyJourney.jsx, editable once its screen reads the content file | You feed {El} |
+| `fn_word` · read-only: still shown from Elementum_App/src/components/reading/chaptersResolve.js, editable once its screen reads the content file | your voice and what you make |
+| `family_noun` · read-only: still shown from Elementum_App/src/components/reading/depthResolve.js, editable once its screen reads the content file | what you make |

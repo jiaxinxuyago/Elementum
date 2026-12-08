@@ -39,12 +39,12 @@
 | `family_clause` · read-only | the self the other four energies turn around |
 | `family_element.appetite` · read-only | drive, contest, and the edge you sharpen against equals |
 | `family_element.notAlone` · read-only | not pride alone, but the self the other four energies turn around |
-| `gloss` | appetite for a contest |
-| `persona_reading.ledeTail` | the one who comes alive against a worthy equal |
-| `persona_reading.r[0]` | You rise to a contest. Put an equal in front of you and something sharpens — you find a gear you didn’t know you had. Comparison isn’t vanity for you; it’s fuel, the way you learn how far you can actually go. |
-| `persona_reading.r[1]` | That drive wins ground others leave on the table. But rivalry spends what it earns: the same heat that pushes you forward can burn through the very thing — energy, money, goodwill — you meant to keep. |
-| `persona_reading.pull` | You measure yourself against the best in the room, and it makes you better and poorer at once. |
-| `persona_reading.x` | Point it at a real opponent — a standard, a record, a version of yourself worth beating — and let it drive. Pull it back when the contest is costing more than the win is worth. |
+| `gloss` · read-only: still shown from Elementum_App/src/components/reading/depthResolve.js, editable once its screen reads the content file | appetite for a contest |
+| `persona_reading.ledeTail` · read-only: still shown from Elementum_App/src/content/reading/facesContent.js, editable once its screen reads the content file | the one who comes alive against a worthy equal |
+| `persona_reading.r[0]` · read-only: still shown from Elementum_App/src/content/reading/facesContent.js, editable once its screen reads the content file | You rise to a contest. Put an equal in front of you and something sharpens — you find a gear you didn’t know you had. Comparison isn’t vanity for you; it’s fuel, the way you learn how far you can actually go. |
+| `persona_reading.r[1]` · read-only: still shown from Elementum_App/src/content/reading/facesContent.js, editable once its screen reads the content file | That drive wins ground others leave on the table. But rivalry spends what it earns: the same heat that pushes you forward can burn through the very thing — energy, money, goodwill — you meant to keep. |
+| `persona_reading.pull` · read-only: still shown from Elementum_App/src/content/reading/facesContent.js, editable once its screen reads the content file | You measure yourself against the best in the room, and it makes you better and poorer at once. |
+| `persona_reading.x` · read-only: still shown from Elementum_App/src/content/reading/facesContent.js, editable once its screen reads the content file | Point it at a real opponent — a standard, a record, a version of yourself worth beating — and let it drive. Pull it back when the contest is costing more than the win is worth. |
 | `ruling_domains[0]` · read-only | Wealth |
 | `ruling_domains[1]` · read-only | Social |
 | `ruling_domains[2]` · read-only | Career |

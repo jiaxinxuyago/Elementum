@@ -84,7 +84,7 @@ if (!editable.ok) {
 const written = readWritten(REPO);
 const plans = twinTargets().map((x) => {
   const t = JSON.parse(fs.readFileSync(x.json, 'utf8'));
-  const tw = twinOf(t, x.axis, x.rel, editable.of(x.json));
+  const tw = twinOf(t, x.axis, x.rel, editable.of(x.json), editable.locked(x.json));
   const cur = fs.existsSync(x.md) ? fs.readFileSync(x.md, 'utf8') : null;
   let hold = null;
   // With no base row (the base missing, of another version, or the row gone) a twin that differs from what the JSON

@@ -71,48 +71,48 @@
 | `domain_note.ahead.Love` | From here your love life follows what you learn about yourself. |
 | `domain_note.love.before35` | What you look for in love is already part of you, and it grows clearer with the years. |
 | `domain_note.love.from35` | What you look for in love holds steady through the years. |
-| `claim.single` | {domain} carries the most weight in your life. |
-| `claim.pair` | {first} and {second} carry the most weight in your life. |
-| `claim.even` | Your life is spread evenly across its domains. |
-| `domain_intro.rules_one` | {Number} seat rules {domain} in your chart. |
-| `domain_intro.rules_many` | {Number} seats rule {domain} in your chart. |
-| `domain_intro.rules_none` | No seat rules {domain} in your chart, and your decades set its course. |
-| `domain_intro.sits_one` | It sits in your {chapter}. |
-| `domain_intro.sits_both` | Both sit in your {chapter}. |
-| `domain_intro.sits_all` | All {number} sit in your {chapter}. |
-| `domain_intro.split_first_one` | {Number} sits in your {chapter} |
-| `domain_intro.split_first_many` | {Number} sit in your {chapter} |
-| `domain_intro.split_next` | {number} in your {chapter} |
-| `seat_head.one` | The seat that rules your {domain} |
-| `seat_head.many` | The {number} seats that rule your {domain} |
-| `seat_head.none` | Your {domain} |
-| `seat_meta.from` | from {age} |
-| `seat_meta.from_year` | from {age} · {year} |
-| `seat_meta.plain_view` | in plain view |
-| `seat_meta.tense_coming` | coming |
-| `seat_meta.tense_now` | now |
-| `seat_meta.tense_lived` | lived |
-| `gap_label` | {chapter} · {age} to now · no {domain} seat. |
-| `period_label.decade` | {A} {persona} decade · {start} to {end} |
-| `period_label.decade_now` | {A} {persona} decade · {start} to {end} · now |
-| `period_label.year` | {year} · {a} {persona} year |
-| `notes.later_none` | Nothing in your later chapters rules {own}, so your decades set its course from here. |
-| `notes.love_before35` | Love has no decade of its own, and you read it from your Home Chapter alone. |
-| `notes.love_from35` | Love has no decade of its own, and the pattern of your Home Chapter is the one your love life keeps. |
-| `notes.all_open` | All four of your chapters have opened, so {own} moves with your decades from here. |
-| `notes.hour_with_seats` | Your Late Chapter opens once you add your birth hour. |
-| `notes.hour_no_seat` | Your Late Chapter, and what it holds for {own}, opens once you add your birth hour. |
-| `frames.eyebrow` | The domains · {domain} |
-| `frames.eyebrow_caps` | THE DOMAINS · {DOMAIN} |
-| `frames.back` | YOUR DOMAINS · {DOMAIN} |
-| `frames.door` | See your {domain} across your Life Chapters |
-| `frames.read` | Read {domain} |
-| `frames.seats_lock` | Your {domain} seats, what they have already done and what they bring next, open with Seeker. |
-| `frames.seat_lock` | This seat’s {domain} reading opens with Seeker. |
-| `frames.decade_lock` | Your {domain} decade by decade opens with Advisor. |
-| `frames.decade_none` | No decade in your reading window rules your {domain}. |
-| `frames.year_lock` | Your {domain} year by year opens with Advisor. |
-| `frames.year_none` | No year left in this decade touches your {domain} directly. |
+| `claim.single` · read-only: still shown from Elementum_App/src/components/journey/DomainsViews.jsx, Elementum_App/src/components/journey/DepthViews.jsx, Elementum_App/src/components/journey/V5Views.jsx, Elementum_App/src/components/journey/JourneyStage.jsx, editable once its screen reads the content file | {domain} carries the most weight in your life. |
+| `claim.pair` · read-only: still shown from Elementum_App/src/components/journey/DomainsViews.jsx, Elementum_App/src/components/journey/DepthViews.jsx, Elementum_App/src/components/journey/V5Views.jsx, Elementum_App/src/components/journey/JourneyStage.jsx, editable once its screen reads the content file | {first} and {second} carry the most weight in your life. |
+| `claim.even` · read-only: still shown from Elementum_App/src/components/journey/DomainsViews.jsx, Elementum_App/src/components/journey/DepthViews.jsx, Elementum_App/src/components/journey/V5Views.jsx, Elementum_App/src/components/journey/JourneyStage.jsx, editable once its screen reads the content file | Your life is spread evenly across its domains. |
+| `domain_intro.rules_one` · read-only: still shown from Elementum_App/src/components/reading/depthResolve.js, editable once its screen reads the content file | {Number} seat rules {domain} in your chart. |
+| `domain_intro.rules_many` · read-only: still shown from Elementum_App/src/components/reading/depthResolve.js, editable once its screen reads the content file | {Number} seats rule {domain} in your chart. |
+| `domain_intro.rules_none` · read-only: still shown from Elementum_App/src/components/reading/depthResolve.js, editable once its screen reads the content file | No seat rules {domain} in your chart, and your decades set its course. |
+| `domain_intro.sits_one` · read-only: still shown from Elementum_App/src/components/reading/depthResolve.js, editable once its screen reads the content file | It sits in your {chapter}. |
+| `domain_intro.sits_both` · read-only: still shown from Elementum_App/src/components/reading/depthResolve.js, editable once its screen reads the content file | Both sit in your {chapter}. |
+| `domain_intro.sits_all` · read-only: still shown from Elementum_App/src/components/reading/depthResolve.js, editable once its screen reads the content file | All {number} sit in your {chapter}. |
+| `domain_intro.split_first_one` · read-only: still shown from Elementum_App/src/components/reading/depthResolve.js, editable once its screen reads the content file | {Number} sits in your {chapter} |
+| `domain_intro.split_first_many` · read-only: still shown from Elementum_App/src/components/reading/depthResolve.js, editable once its screen reads the content file | {Number} sit in your {chapter} |
+| `domain_intro.split_next` · read-only: still shown from Elementum_App/src/components/reading/depthResolve.js, editable once its screen reads the content file | {number} in your {chapter} |
+| `seat_head.one` · read-only: still shown from Elementum_App/src/components/journey/DepthViews.jsx, editable once its screen reads the content file | The seat that rules your {domain} |
+| `seat_head.many` · read-only: still shown from Elementum_App/src/components/journey/DepthViews.jsx, editable once its screen reads the content file | The {number} seats that rule your {domain} |
+| `seat_head.none` · read-only: still shown from Elementum_App/src/components/journey/DepthViews.jsx, editable once its screen reads the content file | Your {domain} |
+| `seat_meta.from` · read-only: still shown from Elementum_App/src/components/reading/depthResolve.js, editable once its screen reads the content file | from {age} |
+| `seat_meta.from_year` · read-only: still shown from Elementum_App/src/components/reading/depthResolve.js, editable once its screen reads the content file | from {age} · {year} |
+| `seat_meta.plain_view` · read-only: still shown from Elementum_App/src/components/reading/depthResolve.js, editable once its screen reads the content file | in plain view |
+| `seat_meta.tense_coming` · read-only: still shown from Elementum_App/src/components/reading/depthResolve.js, editable once its screen reads the content file | coming |
+| `seat_meta.tense_now` · read-only: still shown from Elementum_App/src/components/reading/depthResolve.js, editable once its screen reads the content file | now |
+| `seat_meta.tense_lived` · read-only: still shown from Elementum_App/src/components/reading/depthResolve.js, editable once its screen reads the content file | lived |
+| `gap_label` · read-only: still shown from Elementum_App/src/components/reading/depthResolve.js, editable once its screen reads the content file | {chapter} · {age} to now · no {domain} seat. |
+| `period_label.decade` · read-only: still shown from Elementum_App/src/components/reading/depthResolve.js, editable once its screen reads the content file | {A} {persona} decade · {start} to {end} |
+| `period_label.decade_now` · read-only: still shown from Elementum_App/src/components/reading/depthResolve.js, editable once its screen reads the content file | {A} {persona} decade · {start} to {end} · now |
+| `period_label.year` · read-only: still shown from Elementum_App/src/components/reading/depthResolve.js, editable once its screen reads the content file | {year} · {a} {persona} year |
+| `notes.later_none` · read-only: still shown from Elementum_App/src/components/reading/domainsResolve.js, editable once its screen reads the content file | Nothing in your later chapters rules {own}, so your decades set its course from here. |
+| `notes.love_before35` · read-only: still shown from Elementum_App/src/components/reading/domainsResolve.js, editable once its screen reads the content file | Love has no decade of its own, and you read it from your Home Chapter alone. |
+| `notes.love_from35` · read-only: still shown from Elementum_App/src/components/reading/domainsResolve.js, editable once its screen reads the content file | Love has no decade of its own, and the pattern of your Home Chapter is the one your love life keeps. |
+| `notes.all_open` · read-only: still shown from Elementum_App/src/components/reading/domainsResolve.js, editable once its screen reads the content file | All four of your chapters have opened, so {own} moves with your decades from here. |
+| `notes.hour_with_seats` · read-only: still shown from Elementum_App/src/components/reading/domainsResolve.js, editable once its screen reads the content file | Your Late Chapter opens once you add your birth hour. |
+| `notes.hour_no_seat` · read-only: still shown from Elementum_App/src/components/reading/domainsResolve.js, editable once its screen reads the content file | Your Late Chapter, and what it holds for {own}, opens once you add your birth hour. |
+| `frames.eyebrow` · read-only: still shown from Elementum_App/src/components/journey/DepthViews.jsx, Elementum_App/src/components/journey/JourneyStage.jsx, editable once its screen reads the content file | The domains · {domain} |
+| `frames.eyebrow_caps` · read-only: still shown from Elementum_App/src/components/journey/DepthViews.jsx, Elementum_App/src/components/journey/JourneyStage.jsx, editable once its screen reads the content file | THE DOMAINS · {DOMAIN} |
+| `frames.back` · read-only: still shown from Elementum_App/src/components/journey/DepthViews.jsx, Elementum_App/src/components/journey/JourneyStage.jsx, editable once its screen reads the content file | YOUR DOMAINS · {DOMAIN} |
+| `frames.door` · read-only: still shown from Elementum_App/src/components/journey/DepthViews.jsx, Elementum_App/src/components/journey/JourneyStage.jsx, editable once its screen reads the content file | See your {domain} across your Life Chapters |
+| `frames.read` · read-only: still shown from Elementum_App/src/components/journey/DepthViews.jsx, Elementum_App/src/components/journey/JourneyStage.jsx, editable once its screen reads the content file | Read {domain} |
+| `frames.seats_lock` · read-only: still shown from Elementum_App/src/components/journey/DepthViews.jsx, Elementum_App/src/components/journey/JourneyStage.jsx, editable once its screen reads the content file | Your {domain} seats, what they have already done and what they bring next, open with Seeker. |
+| `frames.seat_lock` · read-only: still shown from Elementum_App/src/components/journey/DepthViews.jsx, Elementum_App/src/components/journey/JourneyStage.jsx, editable once its screen reads the content file | This seat’s {domain} reading opens with Seeker. |
+| `frames.decade_lock` · read-only: still shown from Elementum_App/src/components/journey/DepthViews.jsx, Elementum_App/src/components/journey/JourneyStage.jsx, editable once its screen reads the content file | Your {domain} decade by decade opens with Advisor. |
+| `frames.decade_none` · read-only: still shown from Elementum_App/src/components/journey/DepthViews.jsx, Elementum_App/src/components/journey/JourneyStage.jsx, editable once its screen reads the content file | No decade in your reading window rules your {domain}. |
+| `frames.year_lock` · read-only: still shown from Elementum_App/src/components/journey/DepthViews.jsx, Elementum_App/src/components/journey/JourneyStage.jsx, editable once its screen reads the content file | Your {domain} year by year opens with Advisor. |
+| `frames.year_none` · read-only: still shown from Elementum_App/src/components/journey/DepthViews.jsx, Elementum_App/src/components/journey/JourneyStage.jsx, editable once its screen reads the content file | No year left in this decade touches your {domain} directly. |
 
 ## Ore (retired words, read-only)
 

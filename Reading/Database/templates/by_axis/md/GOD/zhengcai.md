@@ -39,12 +39,12 @@
 | `family_clause` · read-only | everything you treat as worth having and keeping |
 | `family_element.appetite` · read-only | value, growth, and the things worth having |
 | `family_element.notAlone` · read-only | not money alone, but everything you treat as worth acquiring and tending |
-| `gloss` | careful keeping |
-| `persona_reading.ledeTail` | the one who builds value slowly and refuses to let it slip |
-| `persona_reading.r[0]` | You hold what you gather. Worth, for you, is tended over time — accrued in steady increments, compounded, rarely gambled. Where others chase the windfall, you trust the slow ledger: the thing that grows because you kept showing up for it. |
-| `persona_reading.r[1]` | This is the quiet engine behind your security. It makes you dependable with what matters and slow to part with it — sometimes slower than the moment deserves. |
-| `persona_reading.pull` | “Enough” is a number you can actually name — and you’re nearly always building toward it. |
-| `persona_reading.x` | Put your hand on the long arc: the account that compounds, the craft that deepens, the bond that keeps. Notice the one place you’re holding so tightly it’s stopped growing. |
+| `gloss` · read-only: still shown from Elementum_App/src/components/reading/depthResolve.js, editable once its screen reads the content file | careful keeping |
+| `persona_reading.ledeTail` · read-only: still shown from Elementum_App/src/content/reading/facesContent.js, editable once its screen reads the content file | the one who builds value slowly and refuses to let it slip |
+| `persona_reading.r[0]` · read-only: still shown from Elementum_App/src/content/reading/facesContent.js, editable once its screen reads the content file | You hold what you gather. Worth, for you, is tended over time — accrued in steady increments, compounded, rarely gambled. Where others chase the windfall, you trust the slow ledger: the thing that grows because you kept showing up for it. |
+| `persona_reading.r[1]` · read-only: still shown from Elementum_App/src/content/reading/facesContent.js, editable once its screen reads the content file | This is the quiet engine behind your security. It makes you dependable with what matters and slow to part with it — sometimes slower than the moment deserves. |
+| `persona_reading.pull` · read-only: still shown from Elementum_App/src/content/reading/facesContent.js, editable once its screen reads the content file | “Enough” is a number you can actually name — and you’re nearly always building toward it. |
+| `persona_reading.x` · read-only: still shown from Elementum_App/src/content/reading/facesContent.js, editable once its screen reads the content file | Put your hand on the long arc: the account that compounds, the craft that deepens, the bond that keeps. Notice the one place you’re holding so tightly it’s stopped growing. |
 | `ruling_domains[0]` · read-only | Wealth |
 | `ruling_domains[1]` · read-only | Family |
 | `ruling_domains[2]` · read-only | Career |
