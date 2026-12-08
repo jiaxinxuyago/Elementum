@@ -1,0 +1,8 @@
+build of S7 (1ab5853a): exit 0
+build of main (434b3ee6): exit 0
+diff -rq exit 0, 0 lines in logs/dist-diff.txt
+files in the S7 dist: 334, in main's: 334
+  'DevBar' in the S7 dist: 0 files
+  'data-devbar' in the S7 dist: 0 files
+  'dataVarMap' in the S7 dist: 0 files
+  'reading-content' in the S7 dist: 0 files

@@ -1,0 +1,62 @@
+## code.chartDepth.STRUCTURE_NAME (21 fragments, 1 places listed): 1 lines outside source.also
+  "正官格" [正官.zh]: 1
+     expected (the older pattern table of the calculator (PATTERNS), with names of its own): engine/calculator.js:691  institutional:   {name:"正官格",    en:"Institutional Authority",    family:"institutional",    description:"Success through structured recognition"},
+## code.positions.GATES (36 fragments, 18 places listed): 1 lines outside source.also
+  "Rising" [month.chapter_word]: 1
+     expected (a hexagram name): content/year.js:617  "hexname.46": "Rising",
+## code.MergedViews.pillOf (5 fragments, 48 places listed): 3 lines outside source.also
+  "Grow" [grow.word]: 1
+     expected (a comment): components/journey/ChaptersViews.jsx:207  // the Codex (`codex`, handed over by DepthViews). F14 (owner Q16, 2026-12-04): the pill here reads "Grow". The older page above (EnergyChaptersPage, 
+  "Keep" [keep.button]: 1
+     expected (the remedy verb of the Balanced condition, a table of its own): components/journey/journeyData.js:223  verb: 'Keep',
+  "Release" [release.word]: 1
+     expected (a hexagram name): content/year.js:611  "hexname.40": "Release",
+## code.AlmanacViews.energy_row (3 fragments, 6 places listed): 0 lines outside source.also
+## code.positions.DOMAIN_TAXONOMY (8 fragments, 3 places listed): 5 lines outside source.also
+  "six or more of the eight names" [a table]: 5
+     expected (keys: the domains a page or a rule picks by (Q35)): components/dashboard/almanac/AlmanacMonthB1.jsx:39  const SIX = ['Career', 'Wealth', 'Love', 'Family', 'Health', 'Mind'];
+     expected (keys: the domains a page or a rule picks by (Q35)): components/dashboard/almanac/AlmanacYearB2.jsx:45  const SIX = ['Career', 'Wealth', 'Love', 'Family', 'Health', 'Mind'];
+     expected (the dev tools): components/dev/DevBar.jsx:86  const DOMAIN_WORDS = ['Wealth', 'Family', 'Career', 'Social', 'Health', 'Love', 'Mind', 'Growth'];
+     expected (keys: the domains a page or a rule picks by (Q35)): components/reading/domainsResolve.js:47  export const RULING = { 比肩: ['Family', 'Growth', 'Social'], 劫财: ['Wealth', 'Social', 'Career'], 食神: ['Health', 'Family', 'Career'], 伤官: ['Mind', 'Care
+     expected (keys: the domains a page or a rule picks by (Q35)): components/reading/domainsResolve.js:49  const HOUR_DOMAINS = new Set(['Family', 'Growth', 'Health', 'Mind', 'Wealth', 'Career', 'Social']);
+## code.domainsResolve.OWN (8 fragments, 1 places listed): 2 lines outside source.also
+  "your work" [Career.-]: 2
+     expected (a gate's part of life (code.positions.GATES), not the phrase of a domain): components/reading/depthResolve.js:54  const GATE_LIFE = { year: 'the family you came from', month: 'your work', day: 'your home and partnership', hour: 'the people after you' };
+     expected (a gate's part of life (code.positions.GATES), not the phrase of a domain): engine/almanac/index.js:32  export const GATE_LIFE = { year: 'your first home', month: 'your work', day: 'your home and partner', hour: 'the people after you' };
+## code.depthResolve.statusLabel (3 fragments, 1 places listed): 0 lines outside source.also
+## code.depthResolve.need_label (11 fragments, 5 places listed): 12 lines outside source.also
+  "need" [rank.need]: 4
+     expected (a key or a class name, not the rank word): components/journey/MergedViews.jsx:86  {t.need ? <TyChip k="needs" cls="need" doors={doors} stamp={stamp}><small>Needs</small><span className="ty-cv"><InkDot el={t.need.el} size={30} Use={U
+     expected (a key or a class name, not the rank word): components/reading/chaptersResolve.js:97  // only the scarcest welcomed energy reads the "need" lines; another as scarce reads "grow" (audit M8 A)
+     expected (a key or a class name, not the rank word): components/reading/chaptersResolve.js:99  const stateOf = (e) => (e.state === 'need' && e.el !== needEl ? 'grow' : e.state);
+     expected (a key or a class name, not the rank word): engine/almanac/index.js:156  if (s > 0) return p <= 10 ? 'need' : 'grow';
+  "inside" [rooted.figure]: 8
+     expected (a mode key, the row label of the gates figure, or the word of a seat inside a branch (other variables)): components/journey/BlueprintFigures.jsx:13  //     mode "inside"     the branches lit, the stems dimmed
+     expected (a mode key, the row label of the gates figure, or the word of a seat inside a branch (other variables)): components/journey/BlueprintFigures.jsx:95  : mode === 'inside' ? 'Your four gates, with the branches that stay inside lit'
+     expected (a mode key, the row label of the gates figure, or the word of a seat inside a branch (other variables)): components/journey/BlueprintFigures.jsx:104  <span className="bpf-rowlab b">inside</span>
+     expected (a mode key, the row label of the gates figure, or the word of a seat inside a branch (other variables)): components/journey/DepthViews.jsx:523  : g === 'unseen' ? <GatesFigure cols={cols} mode="inside" Use={Use} />
+     expected (a mode key, the row label of the gates figure, or the word of a seat inside a branch (other variables)): components/journey/DepthViews.jsx:583  <GatesFigure cols={cols} mode="inside" Use={Use} />
+     expected (a mode key, the row label of the gates figure, or the word of a seat inside a branch (other variables)): components/journey/DomainsViews.jsx:51  <span className="dl-k">{k === 'stem' ? 'at' : 'inside'}</span>
+     expected (a mode key, the row label of the gates figure, or the word of a seat inside a branch (other variables)): components/journey/DomainsViews.jsx:187  <span className="dl-meta">{GATE_SPAN[s.gateKey]} · {s.kind === 'stem' ? 'in plain view' : 'inside'} · {s.domains.join(', ')}</span>
+     expected (a mode key, the row label of the gates figure, or the word of a seat inside a branch (other variables)): content/positions.js:48  `${persona} ${slot.kind === 'stem' ? 'at' : 'inside'} the ${GATES[slot.gate]}`;
+## code.depthResolve.bond_label (7 fragments, 3 places listed): 3 lines outside source.also
+  "Joins" [frame.verb]: 1
+     expected (the verb of a landing (code.chaptersResolve.LAND_VERB)): components/reading/chaptersResolve.js:34  const LAND_VERB = { clash: 'Strikes', punish: 'Grinds against', harm: 'Wears at', bind: 'Ties into', frame: 'Joins', repeat: 'Repeats' };
+  "punish each other" [punish.trio]: 1
+     expected (the pair word of a tie (code.compatMetrics.TIE_WORD)): engine/compatMetrics.js:79  const TIE_WORD = { bind: 'bind', join: 'join', clash: 'clash', punish: 'punish each other', harm: 'harm each other', repeat: 'repeat', same: 'match' }
+  "Repeats" [selfpunish.verb]: 1
+     expected (the verb of a landing (code.chaptersResolve.LAND_VERB)): components/reading/chaptersResolve.js:34  const LAND_VERB = { clash: 'Strikes', punish: 'Grinds against', harm: 'Wears at', bind: 'Ties into', frame: 'Joins', repeat: 'Repeats' };
+## code.BlueprintFigures.TIE_ZH (4 fragments, 1 places listed): 8 lines outside source.also
+  "合" [bind.-]: 1
+     expected (the sign in the label of a bond (code.depthResolve.bond_label, listed there)): components/reading/depthResolve.js:330  const label = b.type === '自刑' ? `${GATES[gs[0]].replace(' Gate', '')} and ${GATES[gs[gs.length - 1]].replace(' Gate', '')} share ${b.branches[0]} · 自刑
+  "冲" [clash.-]: 1
+     expected (the sign in the label of a bond (code.depthResolve.bond_label, listed there)): components/reading/depthResolve.js:330  const label = b.type === '自刑' ? `${GATES[gs[0]].replace(' Gate', '')} and ${GATES[gs[gs.length - 1]].replace(' Gate', '')} share ${b.branches[0]} · 自刑
+  "害" [harm.-]: 1
+     expected (the sign in the label of a bond (code.depthResolve.bond_label, listed there)): components/reading/depthResolve.js:330  const label = b.type === '自刑' ? `${GATES[gs[0]].replace(' Gate', '')} and ${GATES[gs[gs.length - 1]].replace(' Gate', '')} share ${b.branches[0]} · 自刑
+  "刑" [punish.-]: 5
+     expected (a key: the classical type of a bond): components/reading/depthResolve.js:193  const xs = out.filter((b) => b.type === '刑' && [...b.branches].every((x) => t.includes(x)));
+     expected (a key: the classical type of a bond): components/reading/depthResolve.js:197  out = [...out.filter((b) => !xs.includes(b)), { type: '刑', en: 'punishment', gates, branches: t, trio: true }];
+     expected (the sign in the label of a bond (code.depthResolve.bond_label, listed there)): components/reading/depthResolve.js:330  const label = b.type === '自刑' ? `${GATES[gs[0]].replace(' Gate', '')} and ${GATES[gs[gs.length - 1]].replace(' Gate', '')} share ${b.branches[0]} · 自刑
+     expected (a key: the classical type of a bond): components/reading/depthResolve.js:335  const hard = bonds.some((b) => ['六冲', '刑', '六害', '自刑'].includes(b.type));
+     expected (a key: the classical type of a bond): engine/depth/chartDepth.js:208  if (pairIn(XING, a.branch, b.branch)) out.push({ type: '刑', en: 'punishment', gates: at, branches: br });
+total: 35 lines outside source.also, 35 expected, 0 not expected

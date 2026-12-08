@@ -71,13 +71,24 @@ const reactAlso = (() => {
   if (Object.keys(hits).length !== 1 + rows.length + pushes.length) throw new Error('a line of yearReactions.js holds a name and is not listed');
   return out;
 })();
+// ---- the two words of the current, typed again as the labels of a choice: every line that holds one, by the syntax tree
+const currentChoices = (() => {
+  const words = Object.values(s.files[F.polarity].energy_current);
+  const out = [];
+  for (const f of ['components/onboarding/OnboardingSteps.jsx', 'components/dashboard/CompatFriendSteps.jsx', 'components/dashboard/CompatFriendB1.jsx']) {
+    const hits = cr.find(f, (x) => (x.type === 'Literal' && words.includes(x.value)) || (x.type === 'JSXText' && words.includes(x.value.trim())));
+    if (hits.length !== 2) throw new Error(`${f}: ${hits.length} labels of the current, not 2`);
+    for (const n of hits) { const w = n.type === 'Literal' ? n.value : n.value.trim(); out.push(entry(`${f}:${cr.line(n)}`, '', `${w}, the same word typed as the label of a choice of the current. A fixed label of its page in the map`, [w])); }
+  }
+  return out;
+})();
 const cue = P('code.AlmanacViews.CUE');
 const SW = {
   'code.chaptersResolve.LAND_VERB': { path: F.event, key: 'candidates.land_verb',
     also: [entry(P('code.chaptersResolve.LAND_VERB')[0], 'LAND_VERB', `the six verbs with a capital, set before "your {gate name}". ${READS}`), entry(P('code.chaptersResolve.LAND_VERB')[1], 'VERB', 'the same six verbs with a small first letter, set into the landing clause')],
     more: 'The second table holds the word in lower case: a reader of the station takes the word and lowers it.' },
   'code.almanac.BOND_KIND': { path: F.event, key: 'candidates.sign_zh', also: bondAlso,
-    more: 'The form of a word is the name the engine gives the bond (b.type), so a page reads the word of its kind and its type. The names stay keys of the engine (owner Q35). The same characters in other tables are other words: calculator.js (zh of chart.interactions), BlueprintFigures.jsx TIE_ZH and the bond label of depthResolve.js.' },
+    more: 'The form of a word is the name the engine gives the bond (b.type), so a page reads the word of its kind and its type. The names stay keys of the engine (owner Q35). The same characters in other tables are other words: calculator.js detectPatterns (zh of a pattern of the chart, not printed), BlueprintFigures.jsx TIE_ZH and the bond label of depthResolve.js.' },
   'code.almanac.RARITY': { path: F.lead, key: 'candidates.rarity',
     also: [entry(P('code.almanac.RARITY')[0], 'RARITY', `a phrase for each lead of a day, a month and a year, lines ${Number(P('code.almanac.RARITY')[0].split(':')[1]) + 1} to ${Number(P('code.almanac.RARITY')[0].split(':')[1]) + 3}. ${READS}`), entry(P('code.almanac.RARITY')[1], 'RARITY_EXACT', 'the two phrases of the exact return of a pillar, a month and a year')],
     more: 'Forms: day, month and year (PERIOD). The two phrases of RARITY_EXACT sit under punish as exact.month and exact.year: the exact return of a pillar is led as a punish, and the engine keeps the choice.' },
@@ -92,7 +103,9 @@ const SW = {
   'code.heluo.GRID': { path: F.hexagram, key: 'candidates.name_zh',
     also: [entry(P('code.heluo.GRID')[0], 'GRID', `the 64 names with their King Wen numbers, lines ${Number(P('code.heluo.GRID')[0].split(':')[1]) + 1} to ${Number(P('code.heluo.GRID')[0].split(':')[1]) + 8}. ${READS}`), entry(P('code.heluo.GRID')[1], 'WORLD', `the name of the world sign of each entered year, ${Object.keys(s.extra.hex.world).length} of the 64`)],
     more: 'The member is the King Wen number, and the engine keeps the grid (owner Q35). Eight of the names are also the names of the eight trigrams (TRI in heluo.js), which are keys of the engine and not these words.' },
-  'code.ProfileScreen.energy_current': { path: F.polarity, key: 'candidates.energy_current', also: [entry(P('code.ProfileScreen.energy_current')[0], 'energyCurrent', `the two values, chosen by the polarity of the Day Master. ${READS}`, Object.values(s.files[F.polarity].energy_current))] },
+  'code.ProfileScreen.energy_current': { path: F.polarity, key: 'candidates.energy_current',
+    also: [entry(P('code.ProfileScreen.energy_current')[0], 'energyCurrent', `the two values, chosen by the polarity of the Day Master. ${READS}`, Object.values(s.files[F.polarity].energy_current)), ...currentChoices],
+    more: 'The same two words are typed as the labels of the two choices of the current, where a reader or a friend is entered (the onboarding step and the two friend forms). The map counts those as fixed labels of their pages. They are listed under source.also so that the lock holds until those screens read the station too.' },
   'code.ChartResonanceScreen.HOURS': { path: F.branch, key: 'candidates.hour', also: [entry(P('code.ChartResonanceScreen.HOURS')[0], 'HOURS', `br, animal and win of the twelve rows, lines ${Number(P('code.ChartResonanceScreen.HOURS')[0].split(':')[1]) + 1} to ${Number(P('code.ChartResonanceScreen.HOURS')[0].split(':')[1]) + 12}. ${READS}`)],
     more: 'Forms: sign (br in the code), animal and window (win).' },
 };

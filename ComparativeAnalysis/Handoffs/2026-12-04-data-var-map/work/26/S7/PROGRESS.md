@@ -53,3 +53,19 @@ Notes: work/26/S7/. Scripts go to work/26/S7/scripts/.
   home years, late life), positions.js:13 GATE_ZH, BlueprintFigures.jsx:24 CAP, BlueprintFigures.jsx:26 TIE_WORD, the regex
   /Early|Rising|Home|Late/ at GuidanceHub.jsx:40, ChaptersViews.jsx:145 and :208 (reads the chapter word out of a chapter name).
 - Next: planted break, datamap README line for members_beside_axis, eslint count, build and dist compare, SUMMARY.
+- [x] First gates on b0cd8bc6 (before the mend below): npm run check exit 0 (eslint 0 errors, 91 warnings), 31 generator runs leave the 7 files the
+  same, planted break fails the proof (139 problems), live dist = main's 434b3ee6 byte for byte (334 files, diff empty).
+- The round 3 check (work/25check/CHECK.md, read after it was written) binds: every code place of a word under source.also. scripts/scan-places.mjs
+  searches every src line. Found and mended (rebuilt from the tools commit caa32a16, deterministic):
+  - pillOf: the role words are typed on 48 lines of 10 files, not 4. All listed now (spec.mjs finds them by syntax tree).
+  - GATES: depthResolve.js:54 GATE_LIFE holds two of the life words and two of its own: a tenth form life_draft (40 units). The
+    regular expression /Early|Rising|Home|Late/ at GuidanceHub.jsx:40, ChaptersViews.jsx:145 and :208 listed.
+  - DOMAIN_TAXONOMY: EnergyJourney.jsx:137 ALL listed (the list a page prints from).
+  - Now 125 units, 87 code places, lock base 125 words. Content 8,528 units of 272 variables.
+- [x] New head 1ab5853a (tools caa32a16, words 29473758, README 1ab5853a). proof.mjs PASS (125 of 125, 129 table checks, 76,064 run checks),
+  scan-places.mjs exit 0 (35 lines outside source.also, each with its reason, 0 not expected), hand-kept.mjs PASS (exactly 10 records, 75 files).
+- Running in the background on 1ab5853a: prove-tools.sh and prove-generators.sh again, npm run check, dist compare.
+- Then: planted break again, SUMMARY.md.
+- [x] Final gates on 1ab5853a: prove-tools.sh and prove-generators.sh rerun (same results), npm run check exit 0 (eslint 0 errors, 91 warnings),
+  live dist = main's 434b3ee6 byte for byte, planted break fails the proof (139 problems), steps.sh all exit 0, worktree clean.
+- [x] SUMMARY.md written. Round 3 is not on main yet (origin/main 434b3ee6, notes only): no rebase done. Not pushed.

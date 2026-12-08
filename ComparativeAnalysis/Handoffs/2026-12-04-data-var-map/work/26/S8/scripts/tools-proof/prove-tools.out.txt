@@ -1,4 +1,4 @@
-scratch worktree of 2b415d32
+scratch worktree of de63bfd5
 == A. The map tools, the twin tool, the content tool and the sync: no mode changes a station word
 $ node tools/build-template-twins.mjs
   exit 0

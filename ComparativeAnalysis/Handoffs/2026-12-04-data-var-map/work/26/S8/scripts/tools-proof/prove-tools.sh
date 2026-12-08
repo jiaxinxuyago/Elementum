@@ -141,5 +141,5 @@ echo "== F. After the sync: the map and its recount"
 run node tools/build-data-var-map.mjs --check
 LINES_SHOWN=0 run node tools/qa-data-var-map.mjs; grep -E -A2 "Retired sets|warning of the recount|No warning" $S/s8tool.log | cut -c1-240 | sed 's/^/  | /'
 grep -o '"lives_in": "00_NAMED/\(EVENT_KIND\|HEXAGRAM\)[^"]*"' $W/Reading/Database/datamap/obsolete.json | sed 's/^/  obsolete row: /'
-git -C /home/user/elementum worktree remove --force $W
+cd / && git -C /home/user/elementum worktree remove --force $W
 rm -rf $S/s8snap-* $S/s8tool.log

@@ -24,7 +24,7 @@ const entries = (id) => s.also[id].map(({ place, name, note }, i) => {
 });
 const SW = {
   'code.chartDepth.STRUCTURE_NAME': { path: F.structure, key: 'candidates.name' },
-  'code.positions.GATES': { path: F.gate, key: 'candidates.gate', forms: 9, units: 36, name: 'Words of a gate: its name, the name of its chapter, its part of life and its ages, in every spelling the app prints' },
+  'code.positions.GATES': { path: F.gate, key: 'candidates.gate', forms: 10, units: 40, name: 'Words of a gate: its name, the name of its chapter, its part of life and its ages, in every spelling the app prints' },
   'code.MergedViews.pillOf': { path: F.pole, key: 'candidates.pill', forms: 2, units: 6, name: 'Role word of an energy (Grow, Release, Keep), alone and on a button' },
   'code.AlmanacViews.energy_row': { path: F.pole, key: 'candidates.energy_row', units: 5,
     units_reason: '5: one phrase a pole (3), and the two heads of the row, which no pole keys (row.over when the ground matches, row.under for the ground row).',

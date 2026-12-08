@@ -1,14 +1,14 @@
 1a. Tables: every member and form against the code table
-  122 checks.
+  129 checks.
 1b. pillOf (MergedViews.jsx), run for every pole, alone and on a button
 1c. The energy row (AlmanacViews.jsx): the JSX of the two rows, in the energy card and in the Workings, run through React
   2250 rows rendered (2 copies, 3 signs, 3 grounds, 25 pairs of elements, 5 functions).
 1d. resolveBlueprint (depthResolve.js) on invented charts
   6000 charts. 11 of 11 structures and 3 of 3 statuses met. 10345 need labels, 13455 bond labels (136 of them a punishment of three branches, 14 of those over four gates).
 1e. The figures (BlueprintFigures.jsx) rendered by React: 1500 season figures, 3454 signs on the gates figures.
-  Units of the lines the code builds (7 variables): 67, met by a run of the code: 67. Held by a table alone: 54 (the gate words but the name, the domain names and phrases, and code.depthResolve.bond_label > selfpunish > verb and code.depthResolve.need_label > rank > need). The season table asks for at most 3 first-rank stems in a cell.
+  Units of the lines the code builds (7 variables): 67, met by a run of the code: 67. Held by a table alone: 58 (the gate words but the name, the domain names and phrases, and code.depthResolve.bond_label > selfpunish > verb and code.depthResolve.need_label > rank > need). The season table asks for at most 3 first-rank stems in a cell.
 2. The content file against the base
-  121 units of the 10 variables in the file, 121 the code gives: the same set.
-  base (1482a04d): 8403 units of 262 variables, 0 changed. Now 8524 units of 272 variables: added 10 variables, 121 units. out_of_reach of the base variables equal: true.
+  125 units of the 10 variables in the file, 125 the code gives: the same set.
+  base (1482a04d): 8403 units of 262 variables, 0 changed. Now 8528 units of 272 variables: added 10 variables, 125 units. out_of_reach of the base variables equal: true.
 3. App source against 1482a04d: 2 files differ (Elementum_App/src/components/dev/dataVarMap.generated.json, Elementum_App/src/content/reading-content.json). Other than the content file and the dev map copy: 0.
-PASS: 121 units of 10 variables equal the code (122 table checks, 76064 checks on lines the code built), the base unchanged.
+PASS: 125 units of 10 variables equal the code (129 table checks, 76064 checks on lines the code built), the base unchanged.

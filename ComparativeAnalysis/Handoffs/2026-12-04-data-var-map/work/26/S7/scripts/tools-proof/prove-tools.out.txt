@@ -7,7 +7,7 @@ $ node tools/build-data-var-map.mjs --check
 $ node tools/build-reading-content.mjs --check
   exit 0
   git status of the worktree after 0: 0 files changed
-== A. Modes that must not change a station word (b0cd8bc6)
+== A. Modes that must not change a station word (1ab5853a)
 $ node tools/build-template-twins.mjs
   exit 0
   the 7 station files: byte for byte the same
@@ -23,7 +23,7 @@ $ node tools/build-data-var-map.mjs --check
   the 7 station files: byte for byte the same
 $ node tools/build-reading-content.mjs
   exit 0
-  | wrote Elementum_App/src/content/reading-content.json (8524 units of 272 variables, 1.68 MB; 0 units with no member, 0 addressed by their slot name)
+  | wrote Elementum_App/src/content/reading-content.json (8528 units of 272 variables, 1.68 MB; 0 units with no member, 0 addressed by their slot name)
 $ node tools/build-reading-content.mjs --check
   exit 0
   the 7 station files: byte for byte the same
@@ -35,7 +35,7 @@ $ node tools/sync-md-to-station.mjs --check
   the 7 station files: byte for byte the same
 $ node tools/sync-md-to-station.mjs
   exit 0
-  | wrote Elementum_App/src/content/reading-content.json (8524 units of 272 variables, 1.68 MB; 0 units with no member, 0 addressed by their slot name)
+  | wrote Elementum_App/src/content/reading-content.json (8528 units of 272 variables, 1.68 MB; 0 units with no member, 0 addressed by their slot name)
   the 7 station files: byte for byte the same
 $ node tools/datamap/lockBase.mjs --check
   exit 0
@@ -91,7 +91,7 @@ $ node tools/build-data-var-map.mjs
   |   wrote 0, unchanged 1419. Writers: docs 3, xlsx 1, dev 1, station 1412
 $ node tools/build-reading-content.mjs
   exit 0
-  | wrote Elementum_App/src/content/reading-content.json (8524 units of 272 variables, 1.68 MB; 0 units with no member, 0 addressed by their slot name)
+  | wrote Elementum_App/src/content/reading-content.json (8528 units of 272 variables, 1.68 MB; 0 units with no member, 0 addressed by their slot name)
   locked rows now: /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/wtS7tools/Reading/Database/templates/by_axis/md/00_NAMED/SHOWN/shown.md:0
   locked rows now: /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/wtS7tools/Reading/Database/templates/by_axis/md/00_NAMED/DOMAIN/domains.md:8
   the 7 station files: byte for byte the same
@@ -102,7 +102,7 @@ $ node tools/sync-md-to-station.mjs
   | wrote by_axis/json/00_NAMED/SHOWN/shown.json need_label.absent.chart (code.depthResolve.need_label): "not in your chart" -> "not in your chart, edited". The old word is kept at __ore.retired_2026-12-08_md_edit["need_label.absent.chart"].
   |   wrote 12, unchanged 1407. Writers: docs 3, xlsx 1, dev 1, station 1412
   |   wrote 0, unchanged 1419. Writers: docs 3, xlsx 1, dev 1, station 1412
-  | wrote Elementum_App/src/content/reading-content.json (8524 units of 272 variables, 1.68 MB; 0 units with no member, 0 addressed by their slot name)
+  | wrote Elementum_App/src/content/reading-content.json (8528 units of 272 variables, 1.68 MB; 0 units with no member, 0 addressed by their slot name)
   the 7 station files: DIFFER
   changed 00_NAMED/DOMAIN/domains.json /candidates/own/Wealth: "your money" -> "your money, edited"
   added 00_NAMED/DOMAIN/domains.json /candidates/__ore/retired_2026-12-08_md_edit/own.Wealth "your money"
@@ -125,7 +125,7 @@ $ node tools/sync-md-to-station.mjs
   added 00_NAMED/SHOWN/shown.json /$provenance/2/ruling "Owner Q37 (7 December 2026, \"Edit md, sync to JSON\"): the owner replaced the word in th
   added 00_NAMED/SHOWN/shown.json /$provenance/2/md "Reading/Database/templates/by_axis/md/00_NAMED/SHOWN/shown.md"
   added 00_NAMED/SHOWN/shown.json /$provenance/2/older_words_to "candidates.__ore.retired_2026-12-08_md_edit[\"need_label.absent.chart\"]"
-  leaves compared: 273, differences: 21
+  leaves compared: 277, differences: 21
   station: rank.first = "first need, edited" | absent.chart = "not in your chart, edited" | own.Wealth = "your money, edited" | name.Wealth = "Wealth"
   content: rank.first = "first need, edited" | absent.chart = "not in your chart, edited" | own.Wealth = "your money, edited" | out of reach: [["-","rank","need","-"]]
   keys of candidates of shown.json: need_label, __ore | of need_label: hidden, rooted, shown, rank, absent, frame | retired: {"retired_2026-12-08_md_edit":{"need_label.rank.first":"first need","need_label.absent.chart":"not in your chart"}}
@@ -149,7 +149,7 @@ $ node tools/sync-md-to-station.mjs --keep md 00_NAMED/DOMAIN/domains.md own.Car
   | wrote by_axis/json/00_NAMED/DOMAIN/domains.json own.Career (code.domainsResolve.OWN): "your work, JSON side" -> "your work, md side". The old word is kept at __ore.retired_2026-12-08_md_edit["own.Career"].
   |   wrote 9, unchanged 1410. Writers: docs 3, xlsx 1, dev 1, station 1412
   |   wrote 0, unchanged 1419. Writers: docs 3, xlsx 1, dev 1, station 1412
-  | wrote Elementum_App/src/content/reading-content.json (8524 units of 272 variables, 1.68 MB; 0 units with no member, 0 addressed by their slot name)
+  | wrote Elementum_App/src/content/reading-content.json (8528 units of 272 variables, 1.68 MB; 0 units with no member, 0 addressed by their slot name)
   the 7 station files: DIFFER
   changed 00_NAMED/DOMAIN/domains.json /candidates/own/Career: "your work, JSON side" -> "your work, md side"
   added 00_NAMED/DOMAIN/domains.json /candidates/__ore/retired_2026-12-08_md_edit/own.Career "your work, JSON side"
@@ -158,7 +158,7 @@ $ node tools/sync-md-to-station.mjs --keep md 00_NAMED/DOMAIN/domains.md own.Car
   added 00_NAMED/DOMAIN/domains.json /$provenance/3/ruling "Owner Q37 (7 December 2026, \"Edit md, sync to JSON\"): the owner replaced the word in th
   added 00_NAMED/DOMAIN/domains.json /$provenance/3/md "Reading/Database/templates/by_axis/md/00_NAMED/DOMAIN/domains.md"
   added 00_NAMED/DOMAIN/domains.json /$provenance/3/older_words_to "candidates.__ore.retired_2026-12-08_md_edit[\"own.Career\"]"
-  leaves compared: 291, differences: 7
+  leaves compared: 295, differences: 7
 $ node tools/sync-md-to-station.mjs --keep json 00_NAMED/DOMAIN/domains.md own.Health
   exit 0
   | kept the JSON word at by_axis/json/00_NAMED/DOMAIN/domains.json own.Health (code.domainsResolve.OWN). The md word "your body, md side" is kept at __ore.retired_2026-12-08_md_edit["md: own.Health"].
@@ -172,7 +172,7 @@ $ node tools/sync-md-to-station.mjs --keep json 00_NAMED/DOMAIN/domains.md own.H
   added 00_NAMED/DOMAIN/domains.json /$provenance/4/ruling "Owner Q37: the owner kept the JSON word with --keep json, and tools/sync-md-to-station.mj
   added 00_NAMED/DOMAIN/domains.json /$provenance/4/md "Reading/Database/templates/by_axis/md/00_NAMED/DOMAIN/domains.md"
   added 00_NAMED/DOMAIN/domains.json /$provenance/4/md_word_to "candidates.__ore.retired_2026-12-08_md_edit[\"md: own.Health\"]"
-  leaves compared: 297, differences: 6
+  leaves compared: 301, differences: 6
 $ node tools/sync-md-to-station.mjs --check
   exit 0
   the other 5 station files after D and E against A:
@@ -187,7 +187,7 @@ $ node tools/qa-data-var-map.mjs
   |   No warning of the recount.
   obsolete row:       1 "lives_in": "00_NAMED/DOMAIN/*.json · __ore.retired_2026-12-08_md_edit"
   obsolete row:       1 "lives_in": "00_NAMED/SHOWN/*.json · __ore.retired_2026-12-08_md_edit"
-== G. The guards of the tool rule, each on a fresh tree of b0cd8bc6
+== G. The guards of the tool rule, each on a fresh tree of 1ab5853a
 $ node tools/build-data-var-map.mjs
   exit 1
   |   members_beside_axis: 1

@@ -1,0 +1,74 @@
+1a. Tables: every member and form against the code table
+  ✗ code.positions.GATES day age_span_head: the file has "Ages 35 to 48", ChaptersViews.jsx AGE_SPAN "Ages 35 to 47"
+  129 checks.
+1b. pillOf (MergedViews.jsx), run for every pole, alone and on a button
+1c. The energy row (AlmanacViews.jsx): the JSX of the two rows, in the energy card and in the Workings, run through React
+  2250 rows rendered (2 copies, 3 signs, 3 grounds, 25 pairs of elements, 5 functions).
+1d. resolveBlueprint (depthResolve.js) on invented charts
+  ✗ chart 2: the label of a punish bond: the code gives "Hour, Day and Year punish each other · 丑戌未刑", the units give "Hour, Day and Year punish one another · 丑戌未刑"
+  ✗ chart 92: the label of a punish bond: the code gives "Hour, Day and Month punish each other · 寅巳申刑", the units give "Hour, Day and Month punish one another · 寅巳申刑"
+  ✗ chart 207: the label of a punish bond: the code gives "Hour, Day and Year punish each other · 寅巳申刑", the units give "Hour, Day and Year punish one another · 寅巳申刑"
+  ✗ chart 294: the label of a punish bond: the code gives "Hour, Day and Month punish each other · 寅巳申刑", the units give "Hour, Day and Month punish one another · 寅巳申刑"
+  ✗ chart 309: the label of a punish bond: the code gives "Hour, Day and Month punish each other · 寅巳申刑", the units give "Hour, Day and Month punish one another · 寅巳申刑"
+  ✗ chart 403: the label of a punish bond: the code gives "Hour, Month and Year punish each other · 寅巳申刑", the units give "Hour, Month and Year punish one another · 寅巳申刑"
+  ✗ chart 419: the label of a punish bond: the code gives "Hour, Month and Year punish each other · 丑戌未刑", the units give "Hour, Month and Year punish one another · 丑戌未刑"
+  ✗ chart 446: the label of a punish bond: the code gives "Hour, Day and Month punish each other · 寅巳申刑", the units give "Hour, Day and Month punish one another · 寅巳申刑"
+  ✗ chart 571: the label of a punish bond: the code gives "Hour, Day and Month punish each other · 丑戌未刑", the units give "Hour, Day and Month punish one another · 丑戌未刑"
+  ✗ chart 625: the label of a punish bond: the code gives "Day, Month and Year punish each other · 丑戌未刑", the units give "Day, Month and Year punish one another · 丑戌未刑"
+  ✗ chart 678: the label of a punish bond: the code gives "Day, Month and Year punish each other · 丑戌未刑", the units give "Day, Month and Year punish one another · 丑戌未刑"
+  ✗ chart 725: the label of a punish bond: the code gives "Day, Month and Year punish each other · 寅巳申刑", the units give "Day, Month and Year punish one another · 寅巳申刑"
+  ✗ chart 800: the label of a punish bond: the code gives "Day, Month and Year punish each other · 寅巳申刑", the units give "Day, Month and Year punish one another · 寅巳申刑"
+  ✗ chart 808: the label of a punish bond: the code gives "Hour, Day and Month punish each other · 寅巳申刑", the units give "Hour, Day and Month punish one another · 寅巳申刑"
+  ✗ chart 814: the label of a punish bond: the code gives "Hour, Day and Month punish each other · 丑戌未刑", the units give "Hour, Day and Month punish one another · 丑戌未刑"
+  ✗ chart 860: the label of a punish bond: the code gives "Hour, Month, Day and Year punish each other · 寅巳申刑", the units give "Hour, Month, Day and Year punish one another · 寅巳申刑"
+  ✗ chart 866: the label of a punish bond: the code gives "Hour, Day and Month punish each other · 丑戌未刑", the units give "Hour, Day and Month punish one another · 丑戌未刑"
+  ✗ chart 940: the label of a punish bond: the code gives "Hour, Day and Month punish each other · 寅巳申刑", the units give "Hour, Day and Month punish one another · 寅巳申刑"
+  ✗ chart 959: the label of a punish bond: the code gives "Hour, Day and Year punish each other · 丑戌未刑", the units give "Hour, Day and Year punish one another · 丑戌未刑"
+  ✗ chart 1042: the label of a punish bond: the code gives "Hour, Month, Day and Year punish each other · 丑戌未刑", the units give "Hour, Month, Day and Year punish one another · 丑戌未刑"
+  ✗ chart 1058: the label of a punish bond: the code gives "Hour, Day and Month punish each other · 丑戌未刑", the units give "Hour, Day and Month punish one another · 丑戌未刑"
+  ✗ chart 1059: the label of a punish bond: the code gives "Hour, Day and Month punish each other · 寅巳申刑", the units give "Hour, Day and Month punish one another · 寅巳申刑"
+  ✗ chart 1087: the label of a punish bond: the code gives "Hour, Month, Day and Year punish each other · 寅巳申刑", the units give "Hour, Month, Day and Year punish one another · 寅巳申刑"
+  ✗ chart 1128: the label of a punish bond: the code gives "Hour, Day and Year punish each other · 寅巳申刑", the units give "Hour, Day and Year punish one another · 寅巳申刑"
+  ✗ chart 1264: the label of a punish bond: the code gives "Hour, Day and Year punish each other · 寅巳申刑", the units give "Hour, Day and Year punish one another · 寅巳申刑"
+  ✗ chart 1285: the label of a punish bond: the code gives "Day, Month and Year punish each other · 寅巳申刑", the units give "Day, Month and Year punish one another · 寅巳申刑"
+  ✗ chart 1307: the label of a punish bond: the code gives "Day, Month and Year punish each other · 寅巳申刑", the units give "Day, Month and Year punish one another · 寅巳申刑"
+  ✗ chart 1311: the label of a punish bond: the code gives "Hour, Month and Year punish each other · 寅巳申刑", the units give "Hour, Month and Year punish one another · 寅巳申刑"
+  ✗ chart 1333: the label of a punish bond: the code gives "Day, Month and Year punish each other · 寅巳申刑", the units give "Day, Month and Year punish one another · 寅巳申刑"
+  ✗ chart 1343: the label of a punish bond: the code gives "Hour, Month and Year punish each other · 寅巳申刑", the units give "Hour, Month and Year punish one another · 寅巳申刑"
+  ✗ chart 1359: the label of a punish bond: the code gives "Hour, Month, Day and Year punish each other · 寅巳申刑", the units give "Hour, Month, Day and Year punish one another · 寅巳申刑"
+  ✗ chart 1385: the label of a punish bond: the code gives "Hour, Day and Month punish each other · 寅巳申刑", the units give "Hour, Day and Month punish one another · 寅巳申刑"
+  ✗ chart 1408: the label of a punish bond: the code gives "Hour, Day and Month punish each other · 丑戌未刑", the units give "Hour, Day and Month punish one another · 丑戌未刑"
+  ✗ chart 1590: the label of a punish bond: the code gives "Hour, Day and Year punish each other · 丑戌未刑", the units give "Hour, Day and Year punish one another · 丑戌未刑"
+  ✗ chart 1621: the label of a punish bond: the code gives "Hour, Month and Year punish each other · 寅巳申刑", the units give "Hour, Month and Year punish one another · 寅巳申刑"
+  ✗ chart 1645: the label of a punish bond: the code gives "Day, Month and Year punish each other · 丑戌未刑", the units give "Day, Month and Year punish one another · 丑戌未刑"
+  ✗ chart 1646: the label of a punish bond: the code gives "Day, Month and Year punish each other · 丑戌未刑", the units give "Day, Month and Year punish one another · 丑戌未刑"
+  ✗ chart 1663: the label of a punish bond: the code gives "Hour, Month, Day and Year punish each other · 寅巳申刑", the units give "Hour, Month, Day and Year punish one another · 寅巳申刑"
+  ✗ chart 1669: the label of a punish bond: the code gives "Hour, Day and Year punish each other · 丑戌未刑", the units give "Hour, Day and Year punish one another · 丑戌未刑"
+  ✗ chart 1705: the label of a punish bond: the code gives "Hour, Month and Year punish each other · 丑戌未刑", the units give "Hour, Month and Year punish one another · 丑戌未刑"
+  ✗ chart 1765: the label of a punish bond: the code gives "Hour, Day and Year punish each other · 寅巳申刑", the units give "Hour, Day and Year punish one another · 寅巳申刑"
+  ✗ chart 1852: the label of a punish bond: the code gives "Hour, Day and Month punish each other · 寅巳申刑", the units give "Hour, Day and Month punish one another · 寅巳申刑"
+  ✗ chart 1908: the label of a punish bond: the code gives "Hour, Month and Year punish each other · 丑戌未刑", the units give "Hour, Month and Year punish one another · 丑戌未刑"
+  ✗ chart 1940: the label of a punish bond: the code gives "Day, Month and Year punish each other · 寅巳申刑", the units give "Day, Month and Year punish one another · 寅巳申刑"
+  ✗ chart 2084: the label of a punish bond: the code gives "Hour, Day and Year punish each other · 寅巳申刑", the units give "Hour, Day and Year punish one another · 寅巳申刑"
+  ✗ chart 2132: the label of a punish bond: the code gives "Day, Month and Year punish each other · 丑戌未刑", the units give "Day, Month and Year punish one another · 丑戌未刑"
+  ✗ chart 2137: the label of a punish bond: the code gives "Hour, Month, Day and Year punish each other · 寅巳申刑", the units give "Hour, Month, Day and Year punish one another · 寅巳申刑"
+  ✗ chart 2156: the label of a punish bond: the code gives "Hour, Month, Day and Year punish each other · 丑戌未刑", the units give "Hour, Month, Day and Year punish one another · 丑戌未刑"
+  ✗ chart 2191: the label of a punish bond: the code gives "Day, Month and Year punish each other · 寅巳申刑", the units give "Day, Month and Year punish one another · 寅巳申刑"
+  ✗ chart 2196: the label of a punish bond: the code gives "Hour, Day and Month punish each other · 丑戌未刑", the units give "Hour, Day and Month punish one another · 丑戌未刑"
+  ✗ chart 2281: the label of a punish bond: the code gives "Hour, Month and Year punish each other · 寅巳申刑", the units give "Hour, Month and Year punish one another · 寅巳申刑"
+  ✗ chart 2301: the label of a punish bond: the code gives "Hour, Day and Month punish each other · 丑戌未刑", the units give "Hour, Day and Month punish one another · 丑戌未刑"
+  ✗ chart 2317: the label of a punish bond: the code gives "Hour, Day and Year punish each other · 寅巳申刑", the units give "Hour, Day and Year punish one another · 寅巳申刑"
+  ✗ chart 2353: the label of a punish bond: the code gives "Hour, Month and Year punish each other · 丑戌未刑", the units give "Hour, Month and Year punish one another · 丑戌未刑"
+  ✗ chart 2415: the label of a punish bond: the code gives "Day, Month and Year punish each other · 寅巳申刑", the units give "Day, Month and Year punish one another · 寅巳申刑"
+  ✗ chart 2426: the label of a punish bond: the code gives "Day, Month and Year punish each other · 丑戌未刑", the units give "Day, Month and Year punish one another · 丑戌未刑"
+  ✗ chart 2427: the label of a punish bond: the code gives "Day, Month and Year punish each other · 寅巳申刑", the units give "Day, Month and Year punish one another · 寅巳申刑"
+  ✗ chart 2435: the label of a punish bond: the code gives "Hour, Day and Year punish each other · 丑戌未刑", the units give "Hour, Day and Year punish one another · 丑戌未刑"
+  ✗ chart 2536: the label of a punish bond: the code gives "Hour, Day and Month punish each other · 寅巳申刑", the units give "Hour, Day and Month punish one another · 寅巳申刑"
+  6000 charts. 11 of 11 structures and 3 of 3 statuses met. 10345 need labels, 13455 bond labels (136 of them a punishment of three branches, 14 of those over four gates).
+1e. The figures (BlueprintFigures.jsx) rendered by React: 1500 season figures, 3454 signs on the gates figures.
+  Units of the lines the code builds (7 variables): 67, met by a run of the code: 67. Held by a table alone: 58 (the gate words but the name, the domain names and phrases, and code.depthResolve.bond_label > selfpunish > verb and code.depthResolve.need_label > rank > need). The season table asks for at most 3 first-rank stems in a cell.
+2. The content file against the base
+  125 units of the 10 variables in the file, 125 the code gives: the same set.
+  base (1482a04d): 8403 units of 262 variables, 0 changed. Now 8528 units of 272 variables: added 10 variables, 125 units. out_of_reach of the base variables equal: true.
+3. App source against 1482a04d: 2 files differ (Elementum_App/src/components/dev/dataVarMap.generated.json, Elementum_App/src/content/reading-content.json). Other than the content file and the dev map copy: 0.
+FAIL: 139 problems

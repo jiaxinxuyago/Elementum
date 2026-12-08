@@ -18,6 +18,13 @@ export const F = {
 };
 const eq = (a, b, what) => { if (JSON.stringify(a) !== JSON.stringify(b)) throw new Error(`${what}: ${JSON.stringify(a)} is not ${JSON.stringify(b)}`); };
 
+// every js and jsx file of src but the dev tools and the content modules, as paths under src
+function srcFiles(root) {
+  const SRC = path.join(root, 'Elementum_App/src'); const out = [];
+  const walk = (d) => { for (const e of fs.readdirSync(d, { withFileTypes: true }).sort((a, b) => (a.name < b.name ? -1 : 1))) { const f = path.join(d, e.name); const rel = path.relative(SRC, f); if (e.isDirectory()) { if (rel !== 'components/dev' && rel !== 'content') walk(f); } else if (/\.jsx?$/.test(e.name)) out.push(rel); } };
+  walk(SRC); return out;
+}
+
 export function spec(root) {
   const cr = codeRead(root);
   const axes = JSON.parse(fs.readFileSync(path.join(root, 'Reading/Database/datamap/axes.json'), 'utf8')).axes;
@@ -57,6 +64,15 @@ export function spec(root) {
     eq(hub.length, 1, 'GuidanceHub.jsx: the array of the four short chapter words');
     eq(cr.value(hub[0]), G.map((g) => WORD.v[g]), 'GuidanceHub.jsx short chapter words against DepthViews.jsx GATE_NAME');
     const LIFE = table('engine/almanac/index.js', 'GATE_LIFE');
+    // a second table of the part of life, for the draft line of a bond (depthResolve.js): two words the same, two of its own
+    const LIFE2 = table('components/reading/depthResolve.js', 'GATE_LIFE');
+    // the regular expression that reads the one word of a chapter out of its name, typed in three places
+    const wordsRe = G.map((g) => WORD.v[g]).join('|');
+    const res = ['components/journey/GuidanceHub.jsx', 'components/journey/ChaptersViews.jsx'].flatMap((f) => cr.find(f, (n) => n.type === 'Literal' && n.regex && n.regex.pattern === wordsRe).map((n) => [f, n]));
+    eq(res.length, 3, 'the regular expressions that hold the four chapter words');
+    // GuidanceHub.jsx falls back to the word of the month gate when the name holds none
+    const fb = cr.find('components/journey/GuidanceHub.jsx', (n) => n.type === 'ArrayExpression' && n.elements.length === 1 && n.elements[0].type === 'Literal' && n.elements[0].value === WORD.v.month);
+    eq(fb.length, 1, 'GuidanceHub.jsx: the word when a chapter name holds none'); eq(cr.line(fb[0]), cr.line(res[0][1]), 'the fallback word sits on the line of the regular expression');
     const SPAN = table('components/reading/domainsResolve.js', 'GATE_SPAN');
     const AGES = table('components/journey/DepthViews.jsx', 'GATE_AGES'); const WORDED = table('components/journey/DepthViews.jsx', 'GATE_AGES_WORDED');
     const HEAD = table('components/journey/ChaptersViews.jsx', 'AGE_SPAN');
@@ -65,18 +81,19 @@ export function spec(root) {
     const gate = {};
     for (const g of G) gate[g] = {
       name: keyed(GATES, 'GATES')[g], chapter: keyed(CHAPTERS, 'CHAPTERS')[g], chapter_short: keyed(CH1, 'CHAPTER')[g], chapter_word: WORD.v[g],
-      life: keyed(LIFE, 'GATE_LIFE')[g],
+      life: keyed(LIFE, 'GATE_LIFE')[g], life_draft: keyed(LIFE2, 'depthResolve.js GATE_LIFE')[g],
       age_span: keyed(SPAN, 'GATE_SPAN')[g], age_span_dash: keyed(AGES, 'GATE_AGES')[g], age_span_worded: keyed(WORDED, 'GATE_AGES_WORDED')[g], age_span_head: keyed(HEAD, 'AGE_SPAN')[g],
     };
-    put(F.gate, 'gate', gate, V, [GATES.at, CHAPTERS.at, CH1.at, WORD.at, LIFE.at, SPAN.at, AGES.at, WORDED.at, HEAD.at], {},
-      'Nine forms a gate, one for each spelling the code types. name: the gate (positions.js GATES). chapter: its chapter with The (positions.js CHAPTERS). chapter_short: the chapter with no The (CHAPTER of chaptersResolve.js and depthResolve.js). chapter_word: the one word of the chapter (DepthViews.jsx GATE_NAME, the strip of GuidanceHub.jsx). life: the part of life the gate stands for (engine/almanac/index.js GATE_LIFE). age_span: the ages of the gate in words (domainsResolve.js GATE_SPAN). age_span_dash: the ages with a dash (DepthViews.jsx GATE_AGES). age_span_worded: the ages said as ages (DepthViews.jsx GATE_AGES_WORDED). age_span_head: the ages as a heading (ChaptersViews.jsx AGE_SPAN). The engine keeps the four keys (year, month, day, hour).');
+    put(F.gate, 'gate', gate, V, [GATES.at, CHAPTERS.at, CH1.at, WORD.at, LIFE.at, LIFE2.at, SPAN.at, AGES.at, WORDED.at, HEAD.at], {},
+      'Ten forms a gate, one for each spelling the code types. name: the gate (positions.js GATES). chapter: its chapter with The (positions.js CHAPTERS). chapter_short: the chapter with no The (CHAPTER of chaptersResolve.js and depthResolve.js). chapter_word: the one word of the chapter (DepthViews.jsx GATE_NAME, the strip of GuidanceHub.jsx). life: the part of life the gate stands for (engine/almanac/index.js GATE_LIFE). life_draft: the part of life as the draft line of a bond says it (depthResolve.js GATE_LIFE, read only where a bond has no written unit: the same words for the month and the hour, its own for the year and the day). age_span: the ages of the gate in words (domainsResolve.js GATE_SPAN). age_span_dash: the ages with a dash (DepthViews.jsx GATE_AGES). age_span_worded: the ages said as ages (DepthViews.jsx GATE_AGES_WORDED). age_span_head: the ages as a heading (ChaptersViews.jsx AGE_SPAN). The engine keeps the four keys (year, month, day, hour).');
     seen(V, GATES.at, 'GATES', 'name');
     for (const [T, n] of same) seen(V, T.at, n, 'name, the same four words');
     seen(V, CHAPTERS.at, 'CHAPTERS', 'chapter');
     seen(V, CH1.at, 'CHAPTER', 'chapter_short'); seen(V, CH2.at, 'CHAPTER', 'chapter_short, the same four words');
     seen(V, WORD.at, 'GATE_NAME', 'chapter_word');
     seen(V, at('components/journey/GuidanceHub.jsx', hub[0]), '', 'chapter_word, the same four words in the strip of the four chapters');
-    seen(V, LIFE.at, 'GATE_LIFE', 'life');
+    for (const [f, n] of res) seen(V, at(f, n), '', f.endsWith('GuidanceHub.jsx') ? `chapter_word, the four words in the regular expression that reads the word out of a chapter name, and ${WORD.v.month} when the name holds none` : 'chapter_word, the four words in the regular expression that reads the word out of a chapter name');
+    seen(V, LIFE.at, 'GATE_LIFE', 'life'); seen(V, LIFE2.at, 'GATE_LIFE', 'life_draft');
     seen(V, SPAN.at, 'GATE_SPAN', 'age_span');
     seen(V, AGES.at, 'GATE_AGES', 'age_span_dash'); seen(V, WORDED.at, 'GATE_AGES_WORDED', 'age_span_worded'); seen(V, HEAD.at, 'AGE_SPAN', 'age_span_head');
   }
@@ -108,10 +125,31 @@ export function spec(root) {
     const JS = 'components/journey/JourneyStage.jsx';
     const pills = cr.find(JS, (n) => n.type === 'JSXElement' && n.openingElement.name.name === 'span' && /className="role-pill (fric|cat)"/.test(src(n.openingElement)) && n.children.some((x) => x.type === 'JSXText' && [pill.release.word, pill.grow.word].includes(x.value)));
     eq(pills.map((n) => n.children.find((x) => x.type === 'JSXText').value).sort(), [pill.grow.word, pill.release.word].sort(), 'JourneyStage.jsx: the result pill');
+    // every other place that types a role word (the map: one id for the role word wherever a page prints it): a whole
+    // string, the whole text of a tag, or the template pillOf uses, in every file of src but the dev tools and content/
+    const WORDS = new Map([[pill.grow.word, 'word'], [pill.release.word, 'word'], [pill.keep.word, 'word'], [pill.grow.button, 'button'], [pill.release.button, 'button']]);
+    const NOT = { 'components/journey/journeyData.js:223': "verb: 'Keep'" }; // the remedy verb of the Balanced condition, a table of its own
+    const hits = new Map(); // place -> Set of `form: word`
+    for (const f of srcFiles(root)) {
+      for (const n of cr.find(f, (x) => (x.type === 'Literal' && WORDS.has(x.value)) || (x.type === 'JSXText' && WORDS.has(x.value.trim())) || (x.type === 'TemplateLiteral' && x.expressions.length === 1 && src(x.expressions[0]) === IT && WORDS.has(x.quasis[0].value.cooked) && x.quasis[1].value.cooked === ''))) {
+        const place = at(f, n);
+        if (NOT[place]) { if (!fs.readFileSync(path.join(root, 'Elementum_App/src', f), 'utf8').split('\n')[cr.line(n) - 1].includes(NOT[place])) throw new Error(`${place} is not ${NOT[place]}`); continue; }
+        const w = n.type === 'Literal' ? n.value : n.type === 'JSXText' ? n.value.trim() : n.quasis[0].value.cooked;
+        const set = hits.get(place) || hits.set(place, new Set()).get(place);
+        set.add(`${WORDS.get(w)}: ${w}`); if (n.type === 'TemplateLiteral') set.add(`button: ${w} it`);
+      }
+    }
     put(F.pole, 'pill', pill, V, [at(MV, fn)], {}, 'word: the role word (Grow, Release, Keep). button: the word as a button says it (pillOf with it: the code adds " it" to Grow and Release, and Keep stays Keep). The pole keys (catalyst, friction, balanced) stay in the code: grow is catalyst, release is friction, keep is balanced (the other spellings of POLE in axes.json).');
     seen(V, at(MV, fn), 'pillOf', 'word and button');
     seen(V, VERB.at, 'VERB', 'word, the same three words for the wheel');
-    for (const n of pills) seen(V, at(JS, n), '', `word, ${n.children.find((x) => x.type === 'JSXText').value} on the result pill`);
+    for (const n of pills) { const p = at(JS, n); if (!hits.has(p)) throw new Error(`${p}: the result pill is not among the places found`); }
+    const first = new Set([at(MV, fn), VERB.at]);
+    const say = (set) => { const by = {}; for (const x of set) { const [form, w] = x.split(': '); (by[form] ||= []).push(w); } return Object.entries(by).map(([form, ws]) => `${form}: ${ws.join(', ')}`).join('. '); };
+    for (const [place, set] of [...hits].sort((a, b) => (a[0].split(':')[0] === b[0].split(':')[0] ? Number(a[0].split(':')[1]) - Number(b[0].split(':')[1]) : a[0] < b[0] ? -1 : 1))) {
+      if (first.has(place)) continue;
+      // the second line of pillOf and of a table is its own place
+      seen(V, place, '', say(set));
+    }
   }
   {
     const V = 'code.AlmanacViews.energy_row'; const AV = 'components/dashboard/almanac/AlmanacViews.jsx';
@@ -145,6 +183,9 @@ export function spec(root) {
     eq(E.v, members('DOMAIN'), 'engine DOMAINS against the DOMAIN members');
     put(F.domain, 'name', Object.fromEntries(T.v.map((d) => [d, d])), V, [T.at], {}, 'The eight names, in the order of DOMAIN_TAXONOMY. Each name is also the key of its part of life in the engine, the contract and every station file keyed by domain: the keys stay (Q35), and this is the word a page prints.');
     seen(V, T.at, 'DOMAIN_TAXONOMY', 'the eight names'); seen(V, E.at, 'DOMAINS', 'the same eight names, what the Almanac reads');
+    // a third list of the eight names, which the energy page prints its row of domains from
+    const ALL = table('components/journey/EnergyJourney.jsx', 'ALL'); eq([...ALL.v].sort(), [...members('DOMAIN')].sort(), 'EnergyJourney.jsx ALL against the DOMAIN members');
+    seen(V, ALL.at, 'ALL', 'the same eight names, the list the energy page prints its row of domains from');
   }
   {
     const V = 'code.domainsResolve.OWN';

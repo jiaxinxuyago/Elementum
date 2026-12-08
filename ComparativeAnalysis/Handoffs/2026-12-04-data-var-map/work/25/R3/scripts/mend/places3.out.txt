@@ -1,0 +1,724 @@
+## POSITION.term (70 units, 70 distinct words, 2 places listed): 0 listed lines hit, 0 lines in a named block, 1 OUTSIDE
+   (listed places where no whole unit is on one line, built from parts: positions.js:47, positionsResolve.js:59)
+   OUTSIDE content/positions.js:6 [pianyin_month_branch|-] :: // EVENTS: "The Alchemist inside the Month Gate · 偏印在月支". Every
+## POSITION.term_zh (70 units, 70 distinct words, 2 places listed): 0 listed lines hit, 0 lines in a named block, 0 OUTSIDE
+   (listed places where no whole unit is on one line, built from parts: positions.js:49, positionsResolve.js:60)
+## POSITION.slot_zh (70 units, 7 distinct words, 2 places listed): 0 listed lines hit, 7 lines in a named block, 0 OUTSIDE
+   (listed places where no whole unit is on one line, built from parts: positionsResolve.js:55)
+## tpl_hour_chip · pattern (1 units, 1 distinct words, 1 places listed): 0 listed lines hit, 0 lines in a named block, 0 OUTSIDE
+   (listed places where no whole unit is on one line, built from parts: ReadingPillarChartCard.jsx:116)
+## tpl_relation_row · pattern (1 units, 1 distinct words, 24 places listed): 24 listed lines hit, 0 lines in a named block, 113 OUTSIDE, 84 in generated or dev files (content/almanac.js, content/depth.js, content/depthChaptersEnergy.js, content/depthStars.js, content/dmPools.js, content/domains.js, content/year.js)
+   OUTSIDE ../workers/llm/index.js:63 [one|-] :: THE VOCABULARY LAW — the app's concept inventory is your ONLY dictionary:
+   OUTSIDE components/dashboard/almanac/almanacResolve.js:101 [one|-] :: return { clause: null, body: unit('TEMPLATED tpl_almanac · land.quiet', 'Nothing touches your gates, and the time is yours to spend.') };
+   OUTSIDE components/dashboard/almanac/almanacResolve.js:65 [one|-] :: const draft = `${e.fn}, an energy you ${e.sign > 0 ? 'grow' : e.sign < 0 ? 'release' : 'hold even'}. ${{ need: 'Your chart is short of it, and this brings it.', grow: 'Yo
+   OUTSIDE components/dashboard/almanac/almanacResolve.js:98 [one|-] :: if (L.kind === 'return' || L.kind === 'turned') return { clause: null, body: unit(`TEMPLATED tpl_almanac · pillar.${L.kind}`, L.kind === 'return' ? 'Today repeats the day
+   OUTSIDE components/journey/EnergyJourney.jsx:187 [one|-] :: <span className={`rm rm-${size} core`} role="img" aria-label={`${EL_NAME[el] || 'This energy'} is your own energy`}>
+   OUTSIDE components/journey/JourneyStage.jsx:1065 [one|-] :: dot, the name and 汉字, "{Energy} is your {Function} energy.", the
+   OUTSIDE components/journey/JourneyStage.jsx:1834 [one|-] :: <span><b>{m.core.name}</b> is your core</span>
+   OUTSIDE components/journey/JourneyStage.jsx:1895 [one|-] :: <span className="sc-ct"><b>{m.core.name}</b><small>is your Core</small></span>
+   OUTSIDE components/journey/JourneyStage.jsx:848 [one|-] :: <p className="body2 man-why">Nothing to force — {m.foldVerdict} The map below is yours to wander.</p>
+   OUTSIDE components/journey/journeyData.js:197 [one|-] :: helps: 'Take in what feeds you. Intake is your engine, not a crutch.',
+   OUTSIDE components/journey/journeyData.js:235 [one|-] :: self: 'This energy is you. It is your identity and how you stand among equals.',
+   OUTSIDE components/journey/journeyData.js:237 [one|-] :: wealth: 'This is what you reach for and hold. It is your reward, your ambition and what you want.',
+   OUTSIDE components/journey/journeyData.js:238 [one|-] :: output: 'This is what you put out. It is your expression, your talent and your voice.',
+   OUTSIDE components/journey/journeyData.js:43 [one|-] :: // speak through the shadow twin instead ("Earth is your Cage"), so the
+   OUTSIDE components/journey/journeyData.js:632 [one|-] :: eq: r.isCore ? `${r.name} is your Core` : `${model.byEl[edge.a].name} ${edge.verb} ${model.byEl[edge.b].name}`,
+   OUTSIDE components/journey/journeyData.js:656 [one|-] :: // the seat noun ("Why Wood is your Action") — the seat noun is taught
+   OUTSIDE components/journey/journeyData.js:658 [one|-] :: mechTitle: r.isCore ? 'The energy that is you' : `Why ${r.name} is your ${fnLabel}`,
+   OUTSIDE components/journey/journeyData.js:692 [one|-] :: const prefix = `${r.name} is your ${fnLabel}, and `;
+   OUTSIDE components/journey/journeyData.js:733 [one|-] :: ? `This is your core itself, and it runs overfueled: more ${r.name} than your chart can spend. The surplus is the friction. Channel it.`
+   OUTSIDE components/journey/journeyData.js:735 [one|-] :: ? `This is your core itself, and it runs underfueled: your ${r.name} spends more than it takes in. Refilling it is the first work of your chart.`
+   OUTSIDE components/journey/journeyData.js:736 [one|-] :: : `This is your core itself, and it holds its measure. Keep the balance rather than forcing it.`;
+   OUTSIDE components/onboarding/OnboardingSteps.jsx:147 [one|-] :: “Your day is your core — the essence
+   OUTSIDE components/onboarding/OnboardingSteps.jsx:822 [one|-] :: question="What is your gender?"
+   OUTSIDE components/reading/ReadingPillarChartCard.jsx:79 [one|-] :: Each of the eight characters pairs with its element. The day stem is your Day Master.{hourUnknown && ' The Hour pillar completes once your birth time is set.'}
+   OUTSIDE content/archetypeSource.js:1020 [one|-] :: pure: `Pure depth — the gift in its least mediated form. With no dominant force directing the perception, what you're good at is the understanding itself: descending to t
+   OUTSIDE content/archetypeSource.js:104 [one|-] :: pure: `Pure initiation — the gift in its least mediated form. With no dominant force directing the output, what you're good at is the recognizing-and-starting itself: see
+   OUTSIDE content/archetypeSource.js:1068 [one|-] :: inscription:    `You soak up what everyone around you feels, then wonder which of it is yours.`,
+   OUTSIDE content/archetypeSource.js:1122 [one|-] :: pure: `Pure attunement — the gift in its least mediated form. With no dominant force directing the care, what you're good at is the knowing-and-meeting itself: sensing wh
+   OUTSIDE content/archetypeSource.js:206 [one|-] :: pure: `Pure navigation — the gift in its least mediated form. With no dominant force directing the route, what you're good at is the reading-and-moving itself: perceiving
+   OUTSIDE content/archetypeSource.js:306 [one|-] :: pure: `Pure warmth — the gift in its least mediated form. With no dominant force directing the light, what you're good at is simply the warming itself: making people feel
+   OUTSIDE content/archetypeSource.js:406 [one|-] :: pure: `Pure attention — the gift in its least mediated form. With no dominant force directing the beam, what you're good at is the seeing itself: attending so completely 
+   OUTSIDE content/archetypeSource.js:508 [one|-] :: pure: `Pure steadiness — the gift in its least mediated form. With no dominant force directing the support, what you're good at is the holding itself: being the ground th
+   OUTSIDE content/archetypeSource.js:610 [one|-] :: pure: `Pure cultivation — the gift in its least mediated form. With no dominant force directing the care, what you're good at is the provision itself: reading what someth
+   OUTSIDE content/archetypeSource.js:920 [one|-] :: pure: `Pure discernment — the gift in its least mediated form. With no dominant force directing the standard, what you're good at is the appraisal itself: knowing genuine
+   OUTSIDE content/elementalDraw.js:19 [one|-] :: { q: 'Where is your precision a gift, and where is it a wall?', a: 'The same edge that makes your work exact can keep people out. Notice where the standard is protecting 
+   OUTSIDE content/elementalDraw.js:7 [one|-] :: { q: 'Where is your reach exceeding your roots?', a: 'Growth without grounding spreads thin. Name the one commitment you have outgrown, and let it close so the rest can d
+   OUTSIDE content/k2.js:121 [one|-] :: fnReading: { catalyst: { define: 'As a catalyst, the growth comes in bursts. A bold idea breaks through hard, and then the ground lies quiet for a while.', ledger: [{ wor
+   OUTSIDE content/k2.js:134 [one|-] :: fnReading: { catalyst: { define: 'As a catalyst, the growth on offer is smaller than your hunger for it. What you gain comes in bursts and leaves as easily as it came.', 
+   OUTSIDE content/k2.js:147 [one|-] :: fnReading: { catalyst: { define: 'As a catalyst, little takes root at first. What does take hold grows slowly under your care and lasts.', ledger: [{ word: 'Patient build
+   OUTSIDE content/k2.js:186 [one|-] :: fnReading: { catalyst: { define: 'As a catalyst, little soaks in from outside. Your own stores feed you, and hunches fill the gaps where lessons would have gone.', ledger
+   OUTSIDE content/k2.js:190 [one|-] :: Solitude: 'Time alone is your greenhouse, where ideas get protected warmth before they meet the weather. Take that seclusion without guilt. Then bring your finished thoug
+   OUTSIDE content/k2.js:199 [one|-] :: fnReading: { catalyst: { define: 'As a catalyst, little soaks in and shelter seldom comes your way. The safe place you look for is the one you end up making for others.',
+   OUTSIDE content/k2.js:209 [one|-] :: overview: 'Your Fire moves as the Twin: a flame that burns on its own fuel and stands level with every other light. You warm a gathering without needing to lead it, and y
+   OUTSIDE content/k2.js:225 [one|-] :: fnReading: { catalyst: { define: 'Running thin, the reserve is small and needs a contest to light it. Your heat comes most easily from someone else\'s.', ledger: [{ word:
+   OUTSIDE content/k2.js:235 [one|-] :: overview: 'Your Fire moves as the Artisan: warmth that cooks instead of burns. You turn heat into hospitality, talent into entertainment, an ordinary evening into somethi
+   OUTSIDE content/k2.js:251 [one|-] :: fnReading: { catalyst: { define: 'As a catalyst, the light burns low and comes in short bright flashes. Each one catches when the moment calls for it.', ledger: [{ word: 
+   OUTSIDE content/k2.js:264 [one|-] :: fnReading: { catalyst: { define: 'As a catalyst, the warmth runs short and travels in sparks rather than a steady glow. What gets through comes in bright, scattered burst
+   OUTSIDE content/k2.js:277 [one|-] :: fnReading: { catalyst: { define: 'As a catalyst, what little warmth there is gets guarded close. It reaches a few and stays with them.', ledger: [{ word: 'Keeps it going'
+   OUTSIDE content/k2.js:290 [one|-] :: fnReading: { catalyst: { define: 'As a catalyst, real demands come rarely and leave you hunting for a test. You feel half awake until something is on the line.', ledger: 
+   OUTSIDE content/k2.js:329 [one|-] :: fnReading: { catalyst: { define: 'As a catalyst, the warmth runs short. You seek out a safe place to learn in, and you open up only once you feel held.', ledger: [{ word:
+   OUTSIDE content/k2.js:365 [one|-] :: overview: 'Your Earth moves as the Artisan: ground that sets a table. Nourishment is your native act, the meal made, the household provisioned, the comfort arranged befor
+   OUTSIDE content/k2.js:368 [one|-] :: fnReading: { catalyst: { define: 'This energy is on your side, and it comes out a little at a time. What you share is modest and useful, and you ask for no audience.', le
+   OUTSIDE content/k2.js:381 [one|-] :: fnReading: { catalyst: { define: 'This energy helps you, and it is slow to start. You hold your work back until it is ready, and then you deliver it whole and without sof
+   OUTSIDE content/k2.js:394 [one|-] :: fnReading: { catalyst: { define: 'As a catalyst, firm ground is scarce and you see good fields everywhere with little seed for any of them. What you gain passes on throug
+   OUTSIDE content/k2.js:407 [one|-] :: fnReading: { catalyst: { define: 'As a catalyst, firm ground is scarce. You hold each piece of it close, and what you have wears well.', ledger: [{ word: 'Makes things la
+   OUTSIDE content/k2.js:459 [one|-] :: fnReading: { catalyst: { define: 'As a catalyst, steadiness is in short supply. You lean toward the people and places that feel solid, and you settle where they are.', le
+   OUTSIDE content/k2.js:472 [one|-] :: fnReading: { catalyst: { define: 'Running thin, your strength has to stretch. You spend it on your own terms, and few see how little is left.', ledger: [{ word: 'Self-mad
+   OUTSIDE content/k2.js:474 [one|-] :: Peers: 'The people beside you are as keen as you are. They are rivals you respect, colleagues you measure yourself against, and friends who earned their place. Keep two o
+   OUTSIDE content/k2.js:485 [one|-] :: fnReading: { catalyst: { define: 'Running thin, your strength needs someone across the table to wake it. With no one to measure against, you go flat.', ledger: [{ word: '
+   OUTSIDE content/k2.js:498 [one|-] :: fnReading: { catalyst: { define: 'This energy does you good, and it keeps you selective. You let few pieces go, each has to be worth it, and your care goes into those few
+   OUTSIDE content/k2.js:511 [one|-] :: fnReading: { catalyst: { define: 'Your chart gains from this energy, though you use it rarely. What you put out is sharp, and you save your finest work for a moment with 
+   OUTSIDE content/k2.js:524 [one|-] :: fnReading: { catalyst: { define: 'As a catalyst, the edge runs thin. You see more openings than you have the means to take.', ledger: [{ word: 'Spots the opening', angles
+   OUTSIDE content/k2.js:550 [one|-] :: fnReading: { catalyst: { define: 'As a catalyst, the line runs faint and shows only when something urgent draws it. Calm days leave you without an edge.', ledger: [{ word
+   OUTSIDE content/k2.js:552 [one|-] :: Pressure: 'Pressure is your forge, and you harden well under loads that crack other people. Look for arenas with real stakes. Comfort dulls you faster than any opponent d
+   OUTSIDE content/k2.js:563 [one|-] :: fnReading: { catalyst: { define: 'As a catalyst, the line runs faint and you draw it yourself. You built your standing one rule after another.', ledger: [{ word: 'Keeps y
+   OUTSIDE content/k2.js:580 [one|-] :: Solitude: 'Solitude is your workshop, and your insight forms only with the door closed. Protect those hours without apology. Open the shop some evenings, because what you
+   OUTSIDE content/k2.js:589 [one|-] :: fnReading: { catalyst: { define: 'As a catalyst, shelter comes in small measure. You are drawn to the few places that feel safe and settle deep in them.', ledger: [{ word
+   OUTSIDE content/k2.js:591 [one|-] :: Knowledge: 'You keep fewer books than most people, and you have tested each of them until it is ready to use at once. You trust what has survived testing. Be strict about
+   OUTSIDE content/k2.js:599 [one|-] :: overview: 'Your Water moves as the Twin: a current that keeps its own channel while running beside others. You match people without merging into them, fluent in company, 
+   OUTSIDE content/k2.js:602 [one|-] :: fnReading: { catalyst: { define: 'Running thin, the well is shallow. You draw from it with care, and little is spilt or shared.', ledger: [{ word: 'Carries own weight', a
+   OUTSIDE content/k2.js:612 [one|-] :: overview: 'Your Water moves as the Rival: current that races current. You compete the way tides do, quietly, continuously, gaining by inches that look like accidents. Sha
+   OUTSIDE content/k2.js:641 [one|-] :: fnReading: { catalyst: { define: 'This energy supports your chart, and it makes you sparing. You say little, and the little you say is sharp. A few of your words cut wher
+   OUTSIDE content/k2.js:667 [one|-] :: fnReading: { catalyst: { define: 'As a catalyst, the current runs thin and every drop has to count. What you build grows slowly and stays built.', ledger: [{ word: 'Saves
+   OUTSIDE content/k2.js:677 [one|-] :: overview: 'Your Water moves as the General: force that arrives as tide. You command indirectly, positioning, timing, the pressure of inevitability, and opponents find the
+   OUTSIDE content/k2.js:680 [one|-] :: fnReading: { catalyst: { define: 'As a catalyst, the pull stays faint until pressure comes. Your rank is earned on hard days more than calm ones.', ledger: [{ word: 'Clea
+   OUTSIDE content/k2.js:706 [one|-] :: fnReading: { catalyst: { define: 'As a catalyst, the intake runs short and you follow one stream to its source. What little comes in, you work out alone.', ledger: [{ wor
+   OUTSIDE content/k2.js:719 [one|-] :: fnReading: { catalyst: { define: 'As a catalyst, the intake runs short. What comes in reaches you through safe places and steady people, and it settles slowly and stays.'
+   OUTSIDE content/k2.js:82 [one|-] :: fnReading: { catalyst: { define: 'Running thin, your strength stretches to one thing at a time. You spend it on ground you know, and what grows there holds its shape.', l
+   OUTSIDE content/k2.js:95 [one|-] :: fnReading: { catalyst: { define: 'Running thin, your reserve is shallow and spent in quick bursts. The people around you are where the rest of your reach comes from.', le
+   OUTSIDE content/ladder.js:235 [one|-] :: "self_nature": "Metal is your own element: the edge itself.",
+   OUTSIDE content/ladder.js:248 [one|-] :: "self_nature": "Metal is your own element: the cut stone itself."
+   OUTSIDE content/ladder.js:256 [one|-] :: "self_nature": "Wood is your own element: the trunk itself."
+   OUTSIDE content/ladder.js:264 [one|-] :: "self_nature": "Wood is your own element: the green that climbs."
+   OUTSIDE content/ladder.js:272 [one|-] :: "self_nature": "Fire is your own element: the sunlight itself."
+   OUTSIDE content/ladder.js:280 [one|-] :: "self_nature": "Fire is your own element: the flame you keep."
+   OUTSIDE content/ladder.js:288 [one|-] :: "self_nature": "Earth is your own element: the mountain itself."
+   OUTSIDE content/ladder.js:296 [one|-] :: "self_nature": "Earth is your own element: the soil that grows things."
+   OUTSIDE content/ladder.js:304 [one|-] :: "self_nature": "Water is your own element: the open sea itself."
+   OUTSIDE content/ladder.js:312 [one|-] :: "self_nature": "Water is your own element: the rain itself."
+   OUTSIDE content/mergedReading.js:203 [one|-] :: circle: { head: '{Fuel} carry the {El} you need', balanced: 'Your chart is even. {Bond} is your closest match', cta: 'Who completes your chart?' },
+   OUTSIDE content/pairs.js:413 [one|-] :: definition_balanced: 'Your Body is the strength the whole of you stands on. Earth gives it weight and patience under a load. In balance, your strength carries what is you
+   OUTSIDE content/pairs.js:510 [one|-] :: advise_friction: 'Seek Metal, your own Body energy. Metal is your own core under the effort, what stays when the wanting stops. Let it trim what Wood spreads. You treat r
+   OUTSIDE content/positions.js:127 [one|-] :: relations: 'The partner who suits you is your match, strong-willed, capable and unmoved by any show you put on. When you are with someone like that, your close friends co
+   OUTSIDE content/positions.js:185 [one|-] :: Wealth: 'Since childhood your money has had company, in shared accounts, borrowed sums and the relative whose need arrives before your surplus does. You set yourself the 
+   OUTSIDE content/positions.js:278 [one|-] :: relations: 'The warm older people of your childhood set your idea of care, the ones who praised you, fed you and enjoyed you early on. You repay them by becoming like the
+   OUTSIDE content/positions.js:429 [one|-] :: relations: 'You see every colleague and classmate as improvable. The ones who welcome your notes become allies for life, while the rest need your silence more than your i
+   OUTSIDE content/positions.js:518 [one|-] :: Social: 'You know someone in every corner, and introducing people is your signature move. Favours pass back and forth around you, and you keep track of who needs whom. Yo
+   OUTSIDE content/positions.js:535 [one|-] :: relations: 'You pair up with colleagues of the opposite temper, people patient enough to hold what you catch. You pick them with the care you give to a good opening. You 
+   OUTSIDE content/positions.js:609 [one|-] :: Wealth: 'You build wealth layer by layer and turn it into solid ground to stand on. You pass over the flashy moves that would interrupt it, because steady and unexciting 
+   OUTSIDE content/positions.js:626 [one|-] :: relations: 'At work your people are the bosses who hand you the books and the colleagues who come to you when the numbers go wrong. Being trusted is your standing with th
+   OUTSIDE content/positions.js:765 [one|-] :: turn_friction: 'When your intensity turns inward, you put someone you love under siege. Give way on one small thing each day, because that is your strongest move.',
+   OUTSIDE content/positions.js:852 [one|-] :: Career: 'You build your working life inside institutions, and you grow there the way interest compounds in a bank. The price is your flexibility, which comes back only wh
+   OUTSIDE content/reading/readingContent.js:32 [one|-] :: 'People lean on the structure you build without noticing it is yours.',
+   OUTSIDE content/selfReportContent.js:37 [one|-] :: Water: `Water builds the way rivers build valleys — by returning. Momentum, not force, is your material; keep the current moving through the same channel and the shape wi
+   OUTSIDE content/selfReportContent.js:44 [one|-] :: Water: `When Water thrives it widens — more channels, more reach, more pull. Watch your depth: breadth is your gift and your leak. Choose where to run deep while the curr
+   OUTSIDE content/selfReportContent.js:58 [one|-] :: Water: `This is your native weather — open water, no banks. Range as far as the current runs. Just keep one line back to the people who hold your shape when you're everyw
+   OUTSIDE content/selfReportContent.js:67 [one|-] :: Earth: `Your career compounds: mastery, trust, the reputation of the one who holds. The long game is yours to win — just don't let loyalty to what is keep you from what's
+   OUTSIDE content/selfReportContent.js:76 [one|-] :: Water: `You meet people where they are — few natures listen deeper. The current flows out easily; let someone upstream once in a while. Being known is your growth edge.`,
+   OUTSIDE content/selfReportContent.js:81 [one|-] :: Earth: `Security built in steady layers — this is your home domain, and the fear of losing it is the shadow side. Audit the fear yearly: is the granary full enough yet to
+   OUTSIDE content/stemVariants.js:96 [one|-] :: desc: `You stand the way high ground stands, solid and open to the weather. You hold just the Earth a day asks for, so you carry what is yours and hand back what is not. 
+   OUTSIDE engine/depth/chartDepth.js:60 [one|-] :: if (LU[dm] === mb) { key = '建禄'; how = 'lu'; rule = 'the month branch is your own prosperity seat (建禄)'; }
+   OUTSIDE engine/depth/chartDepth.js:61 [one|-] :: else if (REN[dm] === mb) { key = '月刃'; how = 'ren'; rule = 'the month branch is your own blade seat (月刃)'; }
+   OUTSIDE engine/depth/chartDepth.js:62 [one|-] :: else if (!STORE.includes(mb) && god(dm, hidden[0]?.s) === '劫财') { key = '月劫'; how = 'jie'; rule = 'the month branch\'s main stem is your Rival (月劫)'; }
+## code.CodexScreen.ENTRIES (40 units, 40 distinct words, 1 places listed): 0 listed lines hit, 33 lines in a named block, 183 OUTSIDE, 4 in generated or dev files (content/dmPools.js, engine/depth/seasonTable.js, components/dev/schemaPage.js, content/depthChaptersEnergy.js)
+   OUTSIDE ../workers/llm/index.js:59 [Life Chapters|title] :: - TIME IS PART OF THE CHART. The context carries today's date, today's composed guidance (dailyGuidance — the same reading their app shows this morning), the current day/
+   OUTSIDE ../workers/llm/index.js:65 [Day Master|title] :: - The ten natures: The Oak, The Vine, The Sun, The Ember, The Mountain, The Field, The Blade, The Jewel, The Ocean, The Rain — the Yin and Yang registers of the five elem
+   OUTSIDE ../workers/llm/index.js:66 [Life Chapters|title] :: - Time vocabulary: ten-year spans are "Life Chapters" — never "decades", "luck pillars", or "luck cycles". The moving layers are "this year's energy", "this month's energ
+   OUTSIDE App.jsx:317 [Life Chapters|title] :: // 'app-decade' RETIRED 2026-11-14 (Life Chapters A4): the decade tile opens Life Chapters (routeOpen);
+   OUTSIDE App.jsx:321 [Day Master|title] :: 'app-daymaster',   // D13 P4 — Day Master card (wheel-centre seal)
+   OUTSIDE App.jsx:322 [Day Master|title] :: 'app-pillars',     // D13 P5 — 八字 Pillar Chart (from the Day Master)
+   OUTSIDE App.jsx:483 [Day Master|title] :: // The energy a Day Master diagnosis row asked to open (P4 v4, see openEnergy).
+   OUTSIDE App.jsx:486 [Life Chapters|title] :: // the journey asked to open (Life Chapters, the Blueprint, Domains).
+   OUTSIDE App.jsx:500 [Day Master|title] :: // THE MERGE (owner 2026-10-18/20; live 2026-10-21): the Day Master page
+   OUTSIDE App.jsx:554 [Day Master|title] :: // P4 v4 (owner 2026-10-17): a Day Master diagnosis row opens that energy's
+   OUTSIDE App.jsx:558 [Life Chapters|title] :: // THE DEPTH (B4, dev only): the Today tab's decade tile → Life Chapters,
+   OUTSIDE App.jsx:559 [Day Master|title, Life Chapters|title] :: // the Day Master page → the Blueprint, the pillar chart → Life Chapters,
+   OUTSIDE App.jsx:601 [Life Chapters|title] :: // opened from (Life Chapters, Stars, the Blueprint, the Domains), which backFrom alone returns to as the hub, and
+   OUTSIDE App.jsx:804 [Day Master|title] :: // THE MERGE: a hash or old link to the Day Master page lands on Your
+   OUTSIDE App.jsx:807 [Day Master|title] :: // D13 P4 — the Day Master reference card; "Birth Chart" → P5.
+   OUTSIDE App.jsx:880 [Day Master|title] :: {/* ENG6-LIVE A: once, to a reader whose Day Master changed with the birth instant */}
+   OUTSIDE App.jsx:910 [Day Master|title] :: const nm = (d) => STEM_CARD_DATA[d.stem]?.identity?.archetypeName || `${d.element} Day Master`;
+   OUTSIDE components/DayMasterChangeNote.jsx:2 [Day Master|title] :: // ELEMENTUM · the one-time note when a reader's Day Master changed
+   OUTSIDE components/DayMasterChangeNote.jsx:32 [Day Master|title] :: Your Day Master is now {now}
+   OUTSIDE components/DayMasterChangeNote.jsx:5 [Day Master|title] :: // one-time note to readers whose Day Master changed". The store finds the
+   OUTSIDE components/dashboard/AIConsultantScreen.jsx:55 [Day Master|title] :: const arch = STEM_CARD_DATA[stem]?.identity?.archetypeName || `${el} Day Master`;
+   OUTSIDE components/dashboard/CodexScreen.jsx:10 [Day Master|title] :: // Free basics (3): Four Pillars · Day Master · Five Elements.
+   OUTSIDE components/dashboard/CodexScreen.jsx:11 [Clashes & Combinations|title] :: // Seeker advanced (5): Ten Gods · Luck Cycles · Clashes & Combinations ·
+   OUTSIDE components/dashboard/CodexScreen.jsx:12 [Void & Empty Branch|title] :: //   Void & Empty Branch · Yin/Yang Polarity.
+   OUTSIDE components/dashboard/CompatFriendB1.jsx:15 [Day Master|title] :: //                     date is in, their Day Master sign stands in the
+   OUTSIDE components/dashboard/CompatFriendB1.jsx:66 [Day Master|title] :: const archetypeOf = (stem, element) => STEM_CARD_DATA[stem]?.identity?.archetypeName || `${element} Day Master`;
+   OUTSIDE components/dashboard/CompatFriendFlow.jsx:30 [Day Master|title] :: const archetypeOf = (stem, element) => STEM_CARD_DATA[stem]?.identity?.archetypeName || `${element} Day Master`;
+   OUTSIDE components/dashboard/CompatFriendSteps.jsx:209 [Life Chapters|title] :: subtitle={<>“This determines the direction of their Life Chapters (大运).”</>}
+   OUTSIDE components/dashboard/CompatFriendSteps.jsx:252 [Life Chapters|title] :: subtitle={<>“A quiet follow-up — this sets the direction of<br />their Life Chapters.”</>}
+   OUTSIDE components/dashboard/EnergyManualScreen.jsx:75 [Day Master|title] :: const archetype = data.identity?.archetypeName || `${element} Day Master`;
+   OUTSIDE components/dashboard/UpgradeModal.jsx:241 [Day Master|title] :: archetype={ARCHETYPE_NAMES[chart?.dayMaster?.stem] || `${dmElement} Day Master`}
+   OUTSIDE components/dashboard/UpgradeModal.jsx:616 [Life Chapters|title] :: 'Life Chapters: your decade-by-decade arc',
+   OUTSIDE components/dashboard/almanac/AlmanacDayB1.jsx:228 [Day Master|title] :: // the day's painting on its reading page: the reader's Day Master meeting the day's energy, feathered into the ground
+   OUTSIDE components/dashboard/almanac/AlmanacViews.jsx:274 [Day Master|title] :: // Beta 1 (owner AL1 and the subject rule): the day's and the month's energy card shows the reader's Day Master meeting that energy
+   OUTSIDE components/dashboard/almanac/almanacResolve.js:180 [Life Chapters|title] :: // the year: Life Chapters' line, the Domains section's By-year lines
+   OUTSIDE components/dashboard/almanac/almanacResolve.js:27 [Life Chapters|title] :: // owner L9 A: one set of year lines, written by Life Chapters and read by both pages; ours stand in where theirs are not written
+   OUTSIDE components/dashboard/almanac/almanacResolve.js:68 [Life Chapters|title] :: // a reader under sixteen reads the year line's child line (.early) where one is written (Life Chapters re-score, 2026-12-04)
+   OUTSIDE components/dashboard/almanac/almanacResolve.js:9 [Life Chapters|title] :: // year's energy line and landing are Life Chapters' units (owner L9 A, one
+   OUTSIDE components/dashboard/consultantPayload.js:123 [Life Chapters|title] :: // Life Chapters (canonical term — never "decades"/"luck pillars" in speech):
+   OUTSIDE components/dashboard/tabs/CompatB1.jsx:19 [Day Master|title] :: //                   the headline, the tie between the two Day Masters
+   OUTSIDE components/dashboard/tabs/CompatB1.jsx:25 [Day Master|title] :: // The tie between two Day Masters is the relation mark itself (EP3 A:
+   OUTSIDE components/dashboard/tabs/CompatB1.jsx:92 [Day Master|title] :: // ── the tie between the two Day Masters: the bleed and the cut ──
+   OUTSIDE components/journey/ChaptersViews.jsx:3 [Life Chapters|title] :: // ELEMENTUM · ChaptersViews — Life Chapters, energy first
+   OUTSIDE components/journey/DepthViews.jsx:240 [Life Chapters|title] :: <Door onClick={onChapters} Use={Use}>See your {v.domain} across your Life Chapters</Door>
+   OUTSIDE components/journey/DepthViews.jsx:322 [Life Chapters|title] :: <button type="button" className="dp-go2" onClick={onChapters}>See your {v.domain} across your Life Chapters ›</button>
+   OUTSIDE components/journey/DepthViews.jsx:340 [Life Chapters|title] :: // ── Life Chapters ────────────────────────────────────────────────────
+   OUTSIDE components/journey/DepthViews.jsx:350 [Life Chapters|title] :: // Life Chapters, energy first (owner 2026-10-21): ChaptersViews.jsx; the round-1 page retired (A4)
+   OUTSIDE components/journey/EnergyJourney.jsx:52 [Day Master|title] :: // Beta 1 (owner 2026-11-30, the subject rule): the cover shows the reader's Day Master meeting this energy,
+   OUTSIDE components/journey/FunctionReading.jsx:14 [Day Master|title] :: // through the card reader, as the Day Master reading is: what it is (with
+   OUTSIDE components/journey/GuidanceHub.jsx:4 [Life Chapters|title] :: // Owner rulings 2026-12-01 and 02: GD1 A (Domains, Life Chapters, Stars and
+   OUTSIDE components/journey/GuidanceHub.jsx:46 [Life Chapters|title] :: { key: 'chapters', seal: '运', q: 'When', name: 'Life Chapters', line: lines.chapters, art: sectionArt('chapter', chap),
+   OUTSIDE components/journey/JourneyStage.jsx:1016 [Day Master|title] :: /* DMR (owner 2026-12-03, dev only): six pages in three pairs. The Day Master and its core, how the reader
+   OUTSIDE components/journey/JourneyStage.jsx:1019 [Day Master|title] :: seven-section Day Master page showed are folded into it (RunSequence.jsx, FOLD). */
+   OUTSIDE components/journey/JourneyStage.jsx:106 [Day Master|title] :: // The share card's Day Master line: which of the stem's two claims is the
+   OUTSIDE components/journey/JourneyStage.jsx:1175 [Day Master|title] :: art={/* ASR-1 A (owner 2026-12-03): the scroll strip stands for all fifty cells, so every Day Master's page looks alike */
+   OUTSIDE components/journey/JourneyStage.jsx:120 [Life Chapters|title] :: // redesigned (a Domains page and a Life Chapters page). Off everywhere;
+   OUTSIDE components/journey/JourneyStage.jsx:1228 [Day Master|title] :: /* owner 2026-11-30: the function page's painting is the reader's Day Master meeting this
+   OUTSIDE components/journey/JourneyStage.jsx:124 [Life Chapters|title] :: // sections below the wheel (Domains, Life Chapters, Stars, the Energy
+   OUTSIDE components/journey/JourneyStage.jsx:130 [Day Master|title] :: // 2026-10-20): the catalogue and the Day Master page as one page, "Your
+   OUTSIDE components/journey/JourneyStage.jsx:162 [Day Master|title] :: // `openEl` (owner 2026-10-17): a Day Master diagnosis row opens straight
+   OUTSIDE components/journey/JourneyStage.jsx:165 [Day Master|title] :: // Day Master and pillar pages open a section page directly.
+   OUTSIDE components/journey/JourneyStage.jsx:593 [Life Chapters|title] :: // THE DEPTH: the section models (Life Chapters, Stars, the Blueprint) and the domain page By position
+   OUTSIDE components/journey/JourneyStage.jsx:620 [Day Master|title] :: // THE MERGE: "How am I running?" opens the Day Master reading card, the
+   OUTSIDE components/journey/JourneyStage.jsx:729 [Day Master|title] :: symbol, the recognition line, the five signs by name, what a Day Master is */
+   OUTSIDE components/journey/JourneyStage.jsx:817 [Day Master|title] :: full Day Master page (P4, app-daymaster) — the journey's
+   OUTSIDE components/journey/JourneyStage.jsx:819 [Day Master|title] :: <button className="readcirc" aria-label="Read your Day Master" onClick={() => onOpenDayMaster && onOpenDayMaster()}><Use id="ico-arrow-r" /></button>
+   OUTSIDE components/journey/JourneyStage.jsx:894 [Day Master|title] :: <button className={centerCls} style={{ backgroundImage: `url('${centerSrc}')` }} aria-label="The Day Master seal: open your identity card" onClick={() => setShowShare(tru
+   OUTSIDE components/journey/JourneyStage.jsx:962 [Life Chapters|title] :: {/* THE DEPTH (owner 2026-10-18): Domains, Life Chapters, Stars, then Going deeper and the Blueprint */}
+   OUTSIDE components/journey/JourneyStage.jsx:987 [Day Master|title] :: {/* ── THE TYPE: the Day Master page (the Archetype chip's door, owner 2026-10-27) ── */}
+   OUTSIDE components/journey/MergedViews.jsx:121 [Day Master|title] :: <span className="dmp-ya">Your Day Master</span>
+   OUTSIDE components/journey/MergedViews.jsx:231 [Day Master|title] :: // rows as the Day Master page's energy card (nature, function, in you, you might notice, try this), under the cover.
+   OUTSIDE components/journey/MergedViews.jsx:387 [Day Master|title] :: {/* PROTOTYPE (owner 2026-12-01): the card as an illustrated thumbnail: the Day Master's strip as a box,
+   OUTSIDE components/journey/MergedViews.jsx:4 [Day Master|title] :: // The catalogue and the Day Master page as one page (option 1, owner
+   OUTSIDE components/journey/MergedViews.jsx:498 [Day Master|title] :: // RS2 (owner 2026-11-05, relayed via the Day Master session): the painted
+   OUTSIDE components/journey/MergedViews.jsx:57 [Day Master|title] :: // The Day Master journey's art slots (A1–A4 A, 2026-10-27): D1–D3 per stem and
+   OUTSIDE components/journey/MergedViews.jsx:92 [Day Master|title] :: // The Archetype chip's door: every Day Master field the stations hold for the
+   OUTSIDE components/journey/RunSequence.jsx:158 [Day Master|title] :: {/* 1 · what the Day Master is: its painting opens the page, the name stands on the painting's empty side */}
+   OUTSIDE components/journey/RunSequence.jsx:163 [Day Master|title] :: <span className="paper-ey">Your Day Master</span>
+   OUTSIDE components/journey/RunSequence.jsx:173 [Day Master|title] :: {/* F12 · the Day Master in its own lines, and how its edge is built (the seven-section page's head and edge) */}
+   OUTSIDE components/journey/RunSequence.jsx:176 [Day Master|title] :: <span className="paper-ey">Your Day Master</span>
+   OUTSIDE components/journey/RunSequence.jsx:18 [Day Master|title] :: //   1  the Day Master         what it is            its painting, its sign
+   OUTSIDE components/journey/RunSequence.jsx:19 [Day Master|title] :: //   2  the Day Master         its core, its nature  the core's strip, one stroke
+   OUTSIDE components/journey/RunSequence.jsx:2 [Day Master|title] :: // ELEMENTUM · the Day Master reading sequence (Beta 1 design pass · DMR · dev only)
+   OUTSIDE components/journey/RunSequence.jsx:42 [Day Master|title] :: // the seal does, and what only the seven-section Day Master page (DayMasterPage, MergedViews.jsx) showed is
+   OUTSIDE components/journey/RunSequence.jsx:45 [Day Master|title] :: //   after 1   the Day Master in its own lines: element line, recognition, manifesto, what a Day Master is,
+   OUTSIDE components/journey/V5Views.jsx:156 [Life Chapters|title] :: <b className="v5-cl">Domains, Life Chapters, Stars and your Blueprint</b>
+   OUTSIDE components/journey/V5Views.jsx:75 [Day Master|title] :: ? <button type="button" className="v5-idnm v5-iddoor" onClick={onFirstReading} aria-label={`${m.archetype}: read your Day Master`}><span className="kick">You are</span><b
+   OUTSIDE components/journey/WheelMotion.jsx:15 [Day Master|title] :: // The wheel's design does not change: the Day Master sign, the ink dots and
+   OUTSIDE components/journey/inkArt.jsx:11 [Day Master|title] :: //   scroll strips   /concept-arts/pairs/strip_{py}_{el}.png     (Day Master card 4, per stem)
+   OUTSIDE components/journey/inkArt.jsx:4 [Day Master|title] :: // One place for every painted slot on the Day Master page and the five-energy
+   OUTSIDE components/journey/inkDot.jsx:8 [Life Chapters|title] :: // reading views (which would close an import loop through Life Chapters).
+   OUTSIDE components/journey/journeyData.js:869 [Day Master|title] :: // the Day Master page reads the chart's five energies as a diagnosis and
+   OUTSIDE components/journey/mergeFlag.js:4 [Day Master|title] :: // The merged "Your reading" (the catalogue and the Day Master page as one
+   OUTSIDE components/journey/mergeFlag.js:8 [Day Master|title] :: // official live link: elementum.life?"). Shared by App.jsx (the Day Master
+   OUTSIDE components/onboarding/OnboardingShell.jsx:477 [Day Master|title] :: Day Master is read from. */}
+   OUTSIDE components/onboarding/OnboardingSteps.jsx:824 [Life Chapters|title] :: <>“This determines the direction of your Life Chapters (大运).”</>
+   OUTSIDE components/onboarding/OnboardingSteps.jsx:904 [Life Chapters|title] :: your Life Chapters.”
+   OUTSIDE components/onboarding/WelcomeScreen.jsx:109 [Day Master|title] :: {/* Pre-Beta P1 (owner DP-OB2 B, 2026-11-29): the ten Day Masters shown one at a time, each
+   OUTSIDE components/reading/ReadingDayMasterCard.jsx:2 [Day Master|title] :: // ELEMENTUM · ReadingDayMasterCard  (P4 — the Day Master page)
+   OUTSIDE components/reading/ReadingDayMasterCard.jsx:237 [Day Master|title] :: What&apos;s a Day Master, and why the day?
+   OUTSIDE components/reading/ReadingPillarChartCard.jsx:4 [Day Master|title] :: // Reached from the Day Master's "Birth Chart" pill. The supplementary
+   OUTSIDE components/reading/ReadingPillarChartCard.jsx:79 [Day Master|title] :: Each of the eight characters pairs with its element. The day stem is your Day Master.{hourUnknown && ' The Hour pillar completes once your birth time is set.'}
+   OUTSIDE components/reading/ReadingPillarChartCard.jsx:89 [Life Chapters|title] :: {onOpenChapters ? <button type="button" className="depth-door-t depth-door-link" onClick={onOpenChapters}>Read your four pillars as your Life Chapters ›</button> : null}
+   OUTSIDE components/reading/ReadingPillarChartScreen.jsx:5 [Day Master|title] :: // 八字 data page. Back returns to the Day Master card; the hour chip (when
+   OUTSIDE components/reading/chaptersResolve.js:190 [Life Chapters|title] :: // the landing follows the reader's age today (P-3 is about what a reader under 16 sees; Life Chapters re-score R4-001,
+   OUTSIDE components/reading/chaptersResolve.js:2 [Life Chapters|title] :: // ELEMENTUM · chaptersResolve — Life Chapters, energy first
+   OUTSIDE components/reading/chaptersResolve.js:77 [Life Chapters|title] :: * Life Chapters, energy first.
+   OUTSIDE components/reading/depthResolve.js:28 [Life Chapters|title] :: // Life Chapters, energy first (owner 2026-10-21, L1–L10 A, live): its own resolver; the round-1 path retired (A4)
+   OUTSIDE components/reading/depthResolve.js:5 [Life Chapters|title] :: // B1–B4): the Domains reading By position, Life Chapters (the gates with
+   OUTSIDE components/reading/depthResolve.js:95 [Life Chapters|title] :: // ── Life Chapters ───────────────────────────────────────────────────
+   OUTSIDE components/reading/depthResolve.js:96 [Life Chapters|title] :: /** Life Chapters, energy first: chaptersResolve.js (owner 2026-10-21, L1–L10 A). */
+   OUTSIDE components/reading/domainsResolve.js:39 [Life Chapters|title] :: // A reader under sixteen (owner P-3 A, 2026-12-01), shared by Life Chapters, Stars and Your Almanac: the domains whose lines
+   OUTSIDE components/reading/domainsResolve.js:61 [Life Chapters|title] :: // "this year" turns at 立春, not on 1 January (section audit 2026-10-21, M-5; as Life Chapters reads it)
+   OUTSIDE components/reading/identity.js:49 [Day Master|title] :: const archetype = card?.identity?.archetypeName || 'The Day Master';
+   OUTSIDE components/reading/positionsResolve.js:6 [Day Master|title] :: // the Day Master), the slot's stem (branches via their 藏干 main qi)
+   OUTSIDE components/reading/readingResolve.js:5 [Day Master|title] :: //   · P4 Day Master card  ← STEM_CARD_DATA, band×pattern-resolved
+   OUTSIDE components/reading/readingResolve.js:8 [Day Master|title] :: //     Ten-God relative to the Day Master (the "dominant ten-god
+   OUTSIDE content/archetypeSource.js:1083 [Day Master|title] :: //   Stem badge     → dm.stem     = "癸"  + "Guǐ"   → taps open Day Master popup
+   OUTSIDE content/archetypeSource.js:167 [Day Master|title] :: //   Stem badge     → dm.stem     = "乙"  + "Yǐ"    → taps open Day Master popup
+   OUTSIDE content/archetypeSource.js:267 [Day Master|title] :: //   Stem badge     → dm.stem     = "丙"  + "Bǐng"  → taps open Day Master popup
+   OUTSIDE content/archetypeSource.js:367 [Day Master|title] :: //   Stem badge     → dm.stem     = "丁"  + "Dīng"  → taps open Day Master popup
+   OUTSIDE content/archetypeSource.js:469 [Day Master|title] :: //   Stem badge     → dm.stem     = "戊"  + "Wù"    → taps open Day Master popup
+   OUTSIDE content/archetypeSource.js:571 [Day Master|title] :: //   Stem badge     → dm.stem     = "己"  + "Jǐ"    → taps open Day Master popup
+   OUTSIDE content/archetypeSource.js:65 [Day Master|title] :: //   Stem badge     → dm.stem     = "甲"  + "Jiǎ"   → taps open Day Master popup
+   OUTSIDE content/archetypeSource.js:667 [Day Master|title] :: //   Stem badge     → dm.stem     = "庚"  + "Gēng"   → taps open Day Master popup
+   OUTSIDE content/archetypeSource.js:881 [Day Master|title] :: //   Stem badge     → dm.stem     = "辛"  + "Xīn"   → taps open Day Master popup
+   OUTSIDE content/archetypeSource.js:981 [Day Master|title] :: //   Stem badge     → dm.stem     = "壬"  + "Rén"   → taps open Day Master popup
+   OUTSIDE content/compatContent.js:2 [Day Master|title] :: // The engine keeps the scores and the logic; this file holds only text. {You} and {They} are the two Day Master elements.
+   OUTSIDE content/dailyGuidance.js:11 [Day Master|title] :: // between today's stem and the Day Master — which the calculator
+   OUTSIDE content/dailyGuidance.js:15 [Day Master|title] :: // from the Day Master's perspective):
+   OUTSIDE content/dailyGuidance.js:6 [Day Master|title] :: // message to the user's Day Master. The Free tier uses pre-authored
+   OUTSIDE content/ladder.js:20 [Day Master|title] :: "naming_footnote": "Your Day Master is the element of the day you were born, read as your core self. It is not your year animal.",
+   OUTSIDE content/ladder.js:9 [Day Master|title] :: // every stem; STEM_LADDER holds each Day Master's own lines (its two
+   OUTSIDE content/mergedReading.js:204 [Day Master|title] :: // the Day Master page's five energies (owner 2026-10-27, F1 A; the face by amount, F2 A)
+   OUTSIDE content/reading/facesContent.js:33 [Day Master|title] :: // The element's meaning relative to the Day Master, by Ten-God FAMILY — so
+   OUTSIDE content/reading/facesContent.js:34 [Day Master|title] :: // it stays correct for any Day Master (Wood is 财/wealth for a Metal DM, but
+   OUTSIDE content/reading/readingContent.js:11 [Day Master|title] :: // ── P4 · Day Master card ──────────────────────────────────────────
+   OUTSIDE content/reading/readingContent.js:4 [Day Master|title] :: // Copy for the reading destinations (P4 Day Master card, P6/P7 energy
+   OUTSIDE content/readingContentLoader.js:22 [Life Chapters|title] :: // Life Chapters (chaptersResolve.js) fills {el} and {e} with fill.el and {g} with fill.g, and a missing value
+   OUTSIDE content/selfReportContent.js:121 [Day Master|title] :: const archetypeName = identity.archetypeName || `${element} Day Master`;
+   OUTSIDE contract/archetypeSchema.js:116 [Day Master|title] :: stem:         { status: 'in-use',    category: 'archetype', description: 'Day Master stem. Primary axis for STEM_CARD_DATA.' },
+   OUTSIDE contract/archetypeSchema.js:239 [Day Master|title] :: note: 'The Day Master overview paragraph, third person. Read by JourneyStage for the Day Master page.',
+   OUTSIDE designPass.js:7 [Life Chapters|title] :: //      energy sheet and the function page, the shorter Life Chapters page,
+   OUTSIDE engine/almanac/index.js:18 [Life Chapters|title] :: // voidOf; the year content is read from Life Chapters by the views.
+   OUTSIDE engine/almanac/yearReactions.js:26 [Day Master|title] :: /** The gods standing in the chart: visible stems and each branch's main hidden stem. The Day Master itself is left out. */
+   OUTSIDE engine/calculator.js:493 [Day Master|title] :: // resolve an element's two polarity FACES relative to the Day Master.
+   OUTSIDE engine/calculator.js:718 [Life Chapters|title] :: // ENG5 (owner A, 2026-12-03): the age counts the birthday, as the Life Chapters pages do (R17 A), so a chapter
+   OUTSIDE engine/calculator.js:758 [Day Master|title] :: tenGods:{yearStem:getTenGod(dayStem,yearStem),yearBranch:getTenGod(dayStem,yearBranch),monthStem:getTenGod(dayStem,monthStem),monthBranch:getTenGod(dayStem,monthBranch),d
+   OUTSIDE engine/compatMetrics.js:17 [Day Master|title] :: //   Comfort     (level) the two Day Master elements (same, feeding,
+   OUTSIDE engine/compatMetrics.js:182 [Day Master|title] :: /** How fuelled a chart is: the share (0 to 100) of the Day Master's own element and of the element that feeds it. `p` is presence by element, capitalised. */
+   OUTSIDE engine/compatMetrics.js:33 [Day Master|title] :: //               the Day Master's own element and in the element that
+   OUTSIDE engine/compatibility.js:6 [Day Master|title] :: // five-element relationship between the two Day Master elements.
+   OUTSIDE engine/dayMetrics.js:16 [Day Master|title] :: //   Drive      (the owner's "Energy (Motivation)") the Day Master's
+   OUTSIDE engine/dayMetrics.js:27 [Day Master|title] :: //              Day Master or draws on it, read against the chart's
+   OUTSIDE engine/dayMetrics.js:29 [Day Master|title] :: //              thin one by what feeds it). The Day Master's stage
+   OUTSIDE engine/dayMetrics.js:69 [Day Master|title] :: /** The Day Master's stage on a branch (十二长生, yang stems forward, yin stems backward). */
+   OUTSIDE engine/depth/chartDepth.js:118 [Day Master|title] :: * what breaks it, what cures it, read with the Day Master's strength and the cure already seated.
+   OUTSIDE engine/depth/chartDepth.js:29 [Day Master|title] :: // the Day Master's prosperity (禄) and blade (刃, yang stems only)
+   OUTSIDE engine/depth/chartDepth.js:6 [Life Chapters|title] :: // derives the layers the Energy Blueprint and Life Chapters need.
+   OUTSIDE engine/depth/chartDepth.js:9 [Day Master|title] :: //                    and 月刃 when the month branch is the Day Master's own
+   OUTSIDE engine/depth/pairings.js:21 [Day Master|title] :: holds: 'The Day Master is not strong.',
+   OUTSIDE engine/depth/pairings.js:26 [Day Master|title] :: holds: 'The Day Master is not weak, no wealth sits in the chart, and no General.',
+   OUTSIDE engine/depth/pairings.js:36 [Day Master|title] :: holds: 'The Day Master is not strong.',
+   OUTSIDE engine/depth/pairings.js:41 [Day Master|title] :: holds: 'The Day Master is not weak, and no officer or output sits in the chart to check or turn the peers.',
+   OUTSIDE engine/depth/pairings.js:46 [Day Master|title] :: holds: 'The Day Master is not weak.',
+   OUTSIDE engine/depth/pairings.js:51 [Day Master|title] :: holds: 'The Day Master is not weak.',
+   OUTSIDE engine/depth/pairings.js:56 [Day Master|title] :: holds: 'The Day Master is not strong.',
+   OUTSIDE engine/depth/season.js:31 [Day Master|title] :: // R4 A (2026-11-14): one coded condition from the 穷通宝鉴 text (research/qiongtong-conditions.json). The Day Master
+   OUTSIDE engine/depth/season.js:4 [Day Master|title] :: // seasonOf(chart) reads the Day Master's cell for its birth month from
+   OUTSIDE engine/depth/season.js:44 [Day Master|title] :: // R4-7 B (owner 2026-11-29): "shown2:壬", the stem on show at least twice (二壬争合); the Day Master never counts
+   OUTSIDE engine/depth/season.js:57 [Day Master|title] :: /** The season the Day Master was born into, what it asks for, and what the chart holds of it. */
+   OUTSIDE engine/energyRoles.js:55 [Day Master|title] :: // Relation of element X to the Day Master element D (internal names).
+   OUTSIDE engine/energyRoles.js:84 [Day Master|title] :: *   dmEl     — Day Master element, capitalized ('Metal' …)
+   OUTSIDE engine/temporal.js:56 [Day Master|title] :: //   resistance — heuristic: a strong Day Master is over-fed by its
+   OUTSIDE engine/temporal.js:57 [Day Master|title] :: //     resource element, so resource = resistance; a weak Day Master is
+   OUTSIDE engine/temporal.js:76 [Day Master|title] :: // The Day Master's own element reads as steady-but-neutral.
+   OUTSIDE liveFlags.js:108 [Day Master|title] :: // the day is counted in calendar days, the same on every device (ENG3). This CHANGES the Day Master or the hour
+   OUTSIDE liveFlags.js:52 [Day Master|title] :: // rewritten Day Master page. A Balanced chart's circle tile stays on the dev
+   OUTSIDE liveFlags.js:66 [Day Master|title] :: // the Day Master page, the type share card), which stays the Day Master
+   OUTSIDE liveFlags.js:8 [Life Chapters|title] :: //   DEPTH_LIVE    Domains, Life Chapters, Stars and the Energy Blueprint on
+   OUTSIDE liveFlags.js:98 [Life Chapters|title] :: // ENG5_LIVE — the chart's current chapter turns at the birthday (owner ENG5 A, 2026-12-03), as the Life Chapters
+   OUTSIDE store/chartContext.jsx:133 [Day Master|title] :: // the stored chart was read before the birth instant, this one after it, and the Day Master differs
+   OUTSIDE store/chartContext.jsx:69 [Day Master|title] :: // ENG6-LIVE A (owner 2026-12-05): "a one-time note to readers whose Day Master changed". When the birth instant
+## code.journeyData.words_sheet (9 units, 9 distinct words, 8 places listed): 6 listed lines hit, 4 lines in a named block, 156 OUTSIDE, 259 in generated or dev files (content/almanac.js, content/depth.js, content/depthChaptersEnergy.js, content/depthStars.js, content/dmPools.js, content/domains.js, content/year.js)
+   (listed places where no whole unit is on one line, built from parts: journeyData.js:274)
+   OUTSIDE ../workers/llm/index.js:83 [one|cond] :: You: (anchor concretely in their ACTUAL temporal context, e.g.) "Better than most, for you specifically. You're three years into a Life Chapter that rewards putting your 
+   OUTSIDE ../workers/push/index.js:313 [one|cond] :: // 1 on the select and 1 per send, and 1 more for each row it prunes. So a run
+   OUTSIDE App.jsx:898 [one|cond] :: // (calculator.js:372). So shifting the date by ±N days shifts the stem
+   OUTSIDE components/DayMasterChangeNote.jsx:34 [one|cond] :: <p style={{ fontFamily: "'EB Garamond', Georgia, serif", fontSize: 14.5, lineHeight: 1.6, color: inkSoft, margin: '0 0 16px' }}>
+   OUTSIDE components/dashboard/AIConsultantScreen.jsx:272 [one|cond] :: <p style={{ fontFamily: "'EB Garamond', Georgia, serif", fontSize: 12.5, lineHeight: 1.55, color: inkSoft, margin: '0 0 10px' }}>
+   OUTSIDE components/dashboard/AIConsultantScreen.jsx:5 [one|cond] :: // elementum-llm Worker (Sonnet behind a model switch), which verifies
+   OUTSIDE components/dashboard/ChartResonanceScreen.jsx:18 [one|cond] :: import { ink, inkSoft, inkLight, bronzeDark, silk, paperHair, cardstockBg } from '../../styles/tokens';
+   OUTSIDE components/dashboard/CodexScreen.jsx:22 [one|cond] :: ink, inkSoft, inkLight, bronzeDark, gold,
+   OUTSIDE components/dashboard/DayPage.jsx:18 [one|cond] :: ink, inkSoft, inkLight, bronzeDark,
+   OUTSIDE components/dashboard/DayPage.jsx:183 [one|cond] :: fontSize: 13, lineHeight: 1.4, color: inkSoft,
+   OUTSIDE components/dashboard/ElementalDrawScreen.jsx:20 [one|cond] :: ink, inkSoft, inkLight, bronzeDark, silk,
+   OUTSIDE components/dashboard/EnergyManualScreen.jsx:27 [one|cond] :: ink, inkSoft, inkLight, bronzeDark, silk,
+   OUTSIDE components/dashboard/MonthPage.jsx:17 [one|cond] :: ink, inkSoft, inkLight, bronzeDark, gold,
+   OUTSIDE components/dashboard/MonthPage.jsx:260 [one|cond] :: fontSize: 13, lineHeight: 1.4, color: inkSoft,
+   OUTSIDE components/dashboard/SelfReportScreen.jsx:22 [one|cond] :: ink, inkSoft, inkLight, bronzeDark, gold, silk,
+   OUTSIDE components/dashboard/SelfReportScreen.jsx:261 [one|cond] :: <p style={{ fontFamily: "'EB Garamond', Georgia, serif", fontSize: 14.5, lineHeight: 1.65, color: inkSoft, margin: 0 }}>
+   OUTSIDE components/dashboard/SelfReportScreen.jsx:302 [one|cond] :: <p style={{ fontFamily: "'EB Garamond', Georgia, serif", fontSize: 14, lineHeight: 1.6, color: inkSoft, margin: '0 0 18px' }}>
+   OUTSIDE components/dashboard/SelfReportScreen.jsx:348 [one|cond] :: <div style={{ fontFamily: "'EB Garamond', Georgia, serif", fontSize: 13.5, color: inkSoft, lineHeight: 1.55, marginBottom: 12 }}>
+   OUTSIDE components/dashboard/SelfReportScreen.jsx:369 [one|cond] :: <p style={{ fontFamily: "'EB Garamond', Georgia, serif", fontSize: 14.5, lineHeight: 1.6, color: inkSoft, margin: '0 0 14px' }}>
+   OUTSIDE components/dashboard/UpgradeModal.jsx:28 [one|cond] :: // does NOT statically import the 276 KB archetypeSource.js content file
+   OUTSIDE components/dashboard/almanac/AlmanacDayB1.jsx:82 [one|cond] :: const joins = isSolo ? (!!b.share && cur.every((c) => c.share === b.share)) : true;
+   OUTSIDE components/dashboard/almanac/AlmanacMonthB1.jsx:79 [one|cond] :: // the parts read in words: the six that are touched and written, then Growth and Social where the month has a line for them
+   OUTSIDE components/dashboard/almanac/AlmanacMonthB1.jsx:80 [one|cond] :: const more = ['Growth', 'Social'].map((d) => row[d]).filter((r) => lit(r) && has(r)).sort(byWeight);
+   OUTSIDE components/dashboard/tabs/CompatScreen.jsx:30 [one|cond] :: ink, inkSoft, inkLight, bronzeDark, gold, silk, cream,
+   OUTSIDE components/dashboard/tabs/ProfileScreen.jsx:26 [one|cond] :: ink, inkSoft, inkLight, bronzeDark, gold, advisor,
+   OUTSIDE components/dashboard/tabs/ProfileScreen.jsx:66 [one|cond] :: // True Solar Time — only when longitude shifts it.
+   OUTSIDE components/guidance/HorizonHeader.jsx:27 [one|cond] :: const SUBCOPY = 'rgb(74,67,59)';    // inkSoft subtitle
+   OUTSIDE components/journey/ChaptersViews.jsx:32 [one|cond] :: // image icon ... For life chapter, year, month and day energies, we need to use the ink dot icon". So a chapter's, a
+   OUTSIDE components/journey/DomainsViews.jsx:26 [one|cond] :: const STEP_HEAD = { Wealth: 'With money', Family: 'With your family', Career: 'At work', Social: 'With friends', Health: 'With your body', Love: 'In love', Mind: 'In your
+   OUTSIDE components/journey/EnergyJourney.jsx:137 [one|cond] :: const ALL = ['Wealth', 'Family', 'Career', 'Social', 'Health', 'Love', 'Mind', 'Growth'];
+   OUTSIDE components/journey/JourneyStage.jsx:848 [one|cond_balanced] :: <p className="body2 man-why">Nothing to force — {m.foldVerdict} The map below is yours to wander.</p>
+   OUTSIDE components/journey/WheelMotion.jsx:92 [one|cond] :: <filter id="wm-bleed" x="-30%" y="-30%" width="160%" height="160%"><feTurbulence type="fractalNoise" baseFrequency="0.014" numOctaves="3" seed="11" result="n" /><feDispla
+   OUTSIDE components/journey/WheelMotion.jsx:93 [one|cond] :: <filter id="wm-dry" x="-20%" y="-20%" width="140%" height="140%"><feTurbulence type="fractalNoise" baseFrequency="0.05 0.9" numOctaves="2" seed="5" result="n" /><feDispla
+   OUTSIDE components/journey/journeyData.js:252 [one|cond] :: '比肩': ['Walled-off', 'Solitary', 'Immovable'], '劫财': ['Combative', 'Envious', 'Reckless'],
+   OUTSIDE components/reading/depthResolve.js:249 [one|cond] :: const statusText2 = v2 ? (s.status === 'formed' ? (bId === 'cured' ? 'Something in your chart pulls against it, and something else in your chart answers it, and you can l
+   OUTSIDE components/reading/identity.js:6 [one|cond] :: // (archetypeSource.js) — this builder only formats. Romanization
+   OUTSIDE components/reading/readingResolve.js:71 [one|cond] :: // ≤8w face-card abstract per persona — the prologue conclusion line. Sourced
+   OUTSIDE content/archetypeSource.js:1019 [one|cond] :: tested: `Sounding the depths under pressure — bringing real understanding to bear while a standard watches. When legitimate authority sets the terms, your gift sharpens f
+   OUTSIDE content/archetypeSource.js:1091 [one|cond] :: desc: `You feel what a day is carrying before anyone says so, and you take it in the way ground takes rain. Most of it grows something in you. Some of it was not yours to
+   OUTSIDE content/archetypeSource.js:1259 [one|cond] :: phrase: `Social Performance — the ego measured against its nearest competition`,  // [FREE]
+   OUTSIDE content/archetypeSource.js:1262 [one|cond] :: chips: ["Competitive", "Comparative", "Socially driven", "Resource-aware", "Sharp"],  // [FREE · personality chips]
+   OUTSIDE content/archetypeSource.js:1266 [one|cond] :: { phrase: `The Social Read`,          desc: `You read with unusual accuracy where you stand relative to the people who actually matter to you.` },
+   OUTSIDE content/archetypeSource.js:1424 [one|cond] :: chips: ["Generous", "Opportunity-sensing", "Wide-ranging", "Socially fluid", "Diffuse"],  // [FREE · personality chips]
+   OUTSIDE content/archetypeSource.js:1589 [one|cond] :: phrase: `Social Armor / Good Student Complex — character shaped by chosen structure`,  // [FREE]
+   OUTSIDE content/archetypeSource.js:334 [one|cond] :: concentrated: `Everything is lit up — and nothing remains private. Social momentum and recognition are high. But excess 丙 is literal overexposure: work that wasn't ready 
+   OUTSIDE content/archetypeSource.js:335 [one|cond] :: open: `Visibility is genuinely harder to access. Quality work exists but doesn't surface. The person or environment struggles to be noticed despite having real substance.
+   OUTSIDE content/archetypeSource.js:461 [one|cond] :: expand: `Solid and orienting, it is the reference point others find their position by, holding far more than it ever lets show.`,
+   OUTSIDE content/archetypeSource.js:774 [one|cond] :: open: `The structural picture builds, but the resolution hangs. Ambiguity lasts longer; new information reopens what felt settled more easily than it should. This isn't i
+   OUTSIDE content/k2.js:102 [one|cond] :: edge: { lead: 'Wood runs through your wealth, your social life and your career. It is the win that feels bigger once it is split in half, the lift you get when a friend p
+   OUTSIDE content/k2.js:108 [one|cond] :: fnReading: { catalyst: { define: 'As a catalyst, the growth stays low to the ground. What you share is small and warm, and it seldom reaches past the people nearest you.'
+   OUTSIDE content/k2.js:128 [one|cond] :: edge: { lead: 'Wood runs through your mind, your career and your social life. It is the idea from nowhere that turns out right, the brief you grow past before anyone sign
+   OUTSIDE content/k2.js:134 [one|cond] :: fnReading: { catalyst: { define: 'As a catalyst, the growth on offer is smaller than your hunger for it. What you gain comes in bursts and leaves as easily as it came.', 
+   OUTSIDE content/k2.js:141 [one|cond] :: edge: { lead: 'Wood runs through your wealth, your family and your social life. It is the opening you see before the sign is up, the hand at home that gives without a sec
+   OUTSIDE content/k2.js:144 [one|cond] :: overview: 'Your Wood moves as the Steward: growth banked in rings. You build worth the way orchards do, planted early, tended patiently, harvested honestly, replanted alw
+   OUTSIDE content/k2.js:147 [one|cond] :: fnReading: { catalyst: { define: 'As a catalyst, little takes root at first. What does take hold grows slowly under your care and lasts.', ledger: [{ word: 'Patient build
+   OUTSIDE content/k2.js:173 [one|cond] :: fnReading: { catalyst: { define: 'As a catalyst, the order around you runs thin and you supply it from inside. Your own promises and rules become the structure you lean o
+   OUTSIDE content/k2.js:180 [one|cond] :: edge: { lead: 'Wood runs through your family, your social life and your career. It is the word you give at home that everyone leans on, the handshake friends trust more t
+   OUTSIDE content/k2.js:190 [one|cond] :: Solitude: 'Time alone is your greenhouse, where ideas get protected warmth before they meet the weather. Take that seclusion without guilt. Then bring your finished thoug
+   OUTSIDE content/k2.js:219 [one|cond] :: edge: { lead: 'Fire runs through your family, your growth and your social life. It is the mood you bring home whatever the day did, the setback you are past while others 
+   OUTSIDE content/k2.js:225 [one|cond] :: fnReading: { catalyst: { define: 'Running thin, the reserve is small and needs a contest to light it. Your heat comes most easily from someone else\'s.', ledger: [{ word:
+   OUTSIDE content/k2.js:232 [one|cond] :: edge: { lead: 'Fire runs through your wealth, your social life and your career. It is the big ask you make before fear catches up, the quiet party that comes alive when y
+   OUTSIDE content/k2.js:238 [one|cond] :: fnReading: { catalyst: { define: 'As a catalyst, the light burns low and reaches only the people nearest you. What little shows comes out as warmth.', ledger: [{ word: 'G
+   OUTSIDE content/k2.js:255 [one|cond] :: Defiance: 'When you defy someone, people see it. You say no in public and you burn the bridge. Some bridges deserve it. Count to ten anyway, and keep a list of the ones t
+   OUTSIDE content/k2.js:258 [one|cond] :: edge: { lead: 'Fire runs through your mind, your career and your social life. It is the answer that comes before the question ends, the idea you say out loud while carefu
+   OUTSIDE content/k2.js:271 [one|cond] :: edge: { lead: 'Fire runs through your wealth, your family and your social life. It is the chance you spot while it is still small and cheap, the home that always makes sp
+   OUTSIDE content/k2.js:277 [one|cond] :: fnReading: { catalyst: { define: 'As a catalyst, what little warmth there is gets guarded close. It reaches a few and stays with them.', ledger: [{ word: 'Keeps it going'
+   OUTSIDE content/k2.js:290 [one|cond] :: fnReading: { catalyst: { define: 'As a catalyst, real demands come rarely and leave you hunting for a test. You feel half awake until something is on the line.', ledger: 
+   OUTSIDE content/k2.js:310 [one|cond] :: edge: { lead: 'Fire runs through your family, your social life and your career. It is the promise made lightly that you still keep, the name people say when a thing has t
+   OUTSIDE content/k2.js:320 [one|cond] :: Solitude: 'You need to be alone to see your own flashes of insight, because a crowd washes them out. Set aside real darkness, with evenings unplugged and questions you ho
+   OUTSIDE content/k2.js:329 [one|cond] :: fnReading: { catalyst: { define: 'As a catalyst, the warmth runs short. You seek out a safe place to learn in, and you open up only once you feel held.', ledger: [{ word:
+   OUTSIDE content/k2.js:349 [one|cond] :: edge: { lead: 'Earth runs through your family, your growth and your social life. It is the home that is still there when you get back, the slow change that holds once it 
+   OUTSIDE content/k2.js:355 [one|cond] :: fnReading: { catalyst: { define: 'Running thin, your strength is slow to wake by itself. It comes alive in company, where a contest and your own people give it the push i
+   OUTSIDE content/k2.js:362 [one|cond] :: edge: { lead: 'Earth runs through your wealth, your social life and your career. It is the deal you win by asking again, the race that makes a friend of the one you beat,
+   OUTSIDE content/k2.js:368 [one|cond] :: fnReading: { catalyst: { define: 'This energy is on your side, and it comes out a little at a time. What you share is modest and useful, and you ask for no audience.', le
+   OUTSIDE content/k2.js:388 [one|cond] :: edge: { lead: 'Earth runs through your mind, your career and your social life. It is the question you ask once everyone else has agreed, the odd way of working that is le
+   OUTSIDE content/k2.js:401 [one|cond] :: edge: { lead: 'Earth runs through your wealth, your family and your social life. It is the chance you spot while it is still far off, the good year that becomes a gift fo
+   OUTSIDE content/k2.js:440 [one|cond] :: edge: { lead: 'Earth runs through your family, your social life and your career. It is the promise at home kept without a reminder, the decision both sides of an argument
+   OUTSIDE content/k2.js:445 [one|cond] :: adj: { catalyst: ['Self-taught', 'Reads between lines', 'Solo thinker'], friction: ['Never quite ready', 'Hard to reach', 'Second-guesses'] },
+   OUTSIDE content/k2.js:446 [one|cond] :: fnReading: { catalyst: { define: 'As a catalyst, what others offer rarely settles in you. The ground you stand on is ground you dug, deep and hard to share.', ledger: [{ 
+   OUTSIDE content/k2.js:450 [one|cond] :: Solitude: 'You need time alone, and you end up taking it whether you plan it or not. When you choose it, your best material comes out of it. When it just happens, you dri
+   OUTSIDE content/k2.js:456 [one|cond] :: overview: 'Your Earth moves as the Sage: mother ground, nurture in its home element, doubled. You hold people the way land holds houses, unconditionally, for generations,
+   OUTSIDE content/k2.js:459 [one|cond] :: fnReading: { catalyst: { define: 'As a catalyst, steadiness is in short supply. You lean toward the people and places that feel solid, and you settle where they are.', le
+   OUTSIDE content/k2.js:479 [one|cond] :: edge: { lead: 'Metal runs through your family, your growth and your social life. It is the weight you carry at home without being asked, the bar you keep raising in priva
+   OUTSIDE content/k2.js:492 [one|cond] :: edge: { lead: 'Metal runs through your wealth, your social life and your career. It is the stake you put down first and count afterwards, the friendship that grows closer
+   OUTSIDE content/k2.js:511 [one|cond] :: fnReading: { catalyst: { define: 'Your chart gains from this energy, though you use it rarely. What you put out is sharp, and you save your finest work for a moment with 
+   OUTSIDE content/k2.js:518 [one|cond] :: edge: { lead: 'Metal runs through your mind, your career and your social life. It is the question that lets the air out of a bad idea, the show you build for a full hall 
+   OUTSIDE content/k2.js:524 [one|cond] :: fnReading: { catalyst: { define: 'As a catalyst, the edge runs thin. You see more openings than you have the means to take.', ledger: [{ word: 'Spots the opening', angles
+   OUTSIDE content/k2.js:531 [one|cond] :: edge: { lead: 'Metal runs through your wealth, your family and your social life. It is the deal you spot on the table before the price moves, the eye your family borrows 
+   OUTSIDE content/k2.js:537 [one|cond] :: fnReading: { catalyst: { define: 'As a catalyst, the edge runs thin and you take on little. Each piece you pick up is carried to its end.', ledger: [{ word: 'Finishes thi
+   OUTSIDE content/k2.js:570 [one|cond] :: edge: { lead: 'Metal runs through your family, your social life and your career. It is the promise at home that stands when keeping it costs you, the friend who turns up 
+   OUTSIDE content/k2.js:580 [one|cond] :: Solitude: 'Solitude is your workshop, and your insight forms only with the door closed. Protect those hours without apology. Open the shop some evenings, because what you
+   OUTSIDE content/k2.js:589 [one|cond] :: fnReading: { catalyst: { define: 'As a catalyst, shelter comes in small measure. You are drawn to the few places that feel safe and settle deep in them.', ledger: [{ word
+   OUTSIDE content/k2.js:609 [one|cond] :: edge: { lead: 'Water runs through your family, your growth and your social life. It is the same you who comes home on good days and bad, the choice you make alone and sta
+   OUTSIDE content/k2.js:622 [one|cond] :: edge: { lead: 'Water runs through your wealth, your social life and your career. It is the money you chase harder once someone else wants it, the dare your friends alread
+   OUTSIDE content/k2.js:628 [one|cond] :: fnReading: { catalyst: { define: 'As a catalyst, what flows out of you is a thin stream. It runs toward whoever needs it most and arrives as care.', ledger: [{ word: 'Giv
+   OUTSIDE content/k2.js:641 [one|cond] :: fnReading: { catalyst: { define: 'This energy supports your chart, and it makes you sparing. You say little, and the little you say is sharp. A few of your words cut wher
+   OUTSIDE content/k2.js:648 [one|cond] :: edge: { lead: 'Water runs through your mind, your career and your social life. It is the answer already in you before the question ends, the version of the job only you w
+   OUTSIDE content/k2.js:661 [one|cond] :: edge: { lead: 'Water runs through your wealth, your family and your social life. It is the chance from far away that still pays off, the home that comes with you to whate
+   OUTSIDE content/k2.js:667 [one|cond] :: fnReading: { catalyst: { define: 'As a catalyst, the current runs thin and every drop has to count. What you build grows slowly and stays built.', ledger: [{ word: 'Saves
+   OUTSIDE content/k2.js:700 [one|cond] :: edge: { lead: 'Water runs through your family, your social life and your career. It is the morning routine the whole home runs by, the promise your friends never have to 
+   OUTSIDE content/k2.js:710 [one|cond] :: Solitude: 'Being alone is where you live at depth and do your truest thinking. The danger is that you forget life at the surface is worth feeling too. Plan your return, a
+   OUTSIDE content/k2.js:718 [one|cond] :: adj: { catalyst: ['Calming presence', 'Soaks it up', 'Patient'], friction: ['Lets it drift', 'Stays sheltered', 'Over-protects'] },
+   OUTSIDE content/k2.js:719 [one|cond] :: fnReading: { catalyst: { define: 'As a catalyst, the intake runs short. What comes in reaches you through safe places and steady people, and it settles slowly and stays.'
+   OUTSIDE content/k2.js:72 [one|cond] :: '偏印': ['Learning', 'Intuition', 'Solitude'],
+   OUTSIDE content/k2.js:82 [one|cond] :: fnReading: { catalyst: { define: 'Running thin, your strength stretches to one thing at a time. You spend it on ground you know, and what grows there holds its shape.', l
+   OUTSIDE content/k2.js:95 [one|cond] :: fnReading: { catalyst: { define: 'Running thin, your reserve is shallow and spent in quick bursts. The people around you are where the rest of your reach comes from.', le
+   OUTSIDE content/pairs.js:277 [one|cond] :: excess: { clause: `So much Earth covers your fire that the light is buried under what it made.`, remedy: `Clear the ash. Make less and rest more.` },
+   OUTSIDE content/pairs.js:292 [one|cond] :: advise_catalyst: 'Your drive is short, and each piece of it needs a clear place to go. Choose one aim for this month and cross two others off. Sort your open tasks into n
+   OUTSIDE content/pairs.js:294 [one|cond] :: advise_balanced: 'Your drive goes where it counts while your aims stay few and clear. Choose one aim for this month and cross two others off. Sort your open tasks into no
+   OUTSIDE content/pairs.js:337 [one|cond] :: base: 'Wood takes hold of earth by going into it. The old texts say the concentrated wins over the scattered, and a root is exactly that, one living line driven through l
+   OUTSIDE content/pairs.js:372 [one|cond] :: base: 'Ash is earth, the old texts say, and everything that burns comes down to soil at last. So the field is fed by every fire that visits it, warmth breaking down into 
+   OUTSIDE content/pairs.js:401 [one|cond] :: base: 'Earth on earth is ground laid over ground. Soil settles onto soil, season after season, until the layers forget where one ended and the next began. Nothing arrives
+   OUTSIDE content/pairs.js:620 [one|cond] :: advise_catalyst: 'You treat rest as something you earn after the work instead of the thing the work runs on. Sort one week into hours that drain you and hours that restor
+   OUTSIDE content/pairs.js:622 [one|cond] :: advise_balanced: 'Your strength holds firm while you spend it no faster than you refill it. Sort one week into hours that drain you and hours that restore you, and even o
+   OUTSIDE content/pairs.js:772 [one|cond] :: base: 'Water is metal\'s child, the old reckoning says: dew beads on cold iron, molten metal runs like a river, and the exact hard thing releases the flowing one. So clar
+   OUTSIDE content/pairs.js:781 [one|cond] :: advise_catalyst: 'You let in less than the world has to offer, and the gap shows when a question needs more than you hold. Pick one hard question and collect three answer
+   OUTSIDE content/pairs.js:783 [one|cond] :: advise_balanced: 'What you take in and what you test keep pace, and the mix holds while what passes gets put to use. Sort what you hear into what you will use now and wha
+   OUTSIDE content/positions.js:1036 [one|cond] :: reading: 'Someone in your first home gave you decent, patient care, and that ease became the way you meet the world. You learned early that kindness could be counted on, 
+   OUTSIDE content/positions.js:1056 [one|cond] :: Social: 'Early in your working life you become the one people confide in, the colleague others consult, the friend who keeps secrets and the steady voice in every storm. 
+   OUTSIDE content/positions.js:125 [one|cond] :: Social: 'You earn friends through respect, as equals, and keep them like family instead of collecting them. You keep your circle small and let people see your standards. 
+   OUTSIDE content/positions.js:139 [one|cond] :: Growth: 'You keep learning new skills and raising your standards with no one watching. Some apprenticeship is always running in your life, with you as the teacher or the 
+   OUTSIDE content/positions.js:200 [one|cond] :: Social: 'You fill your social life through work and study, making allies fast and competitors faster, and you turn both over quickly. The respect you earn by competing ou
+   OUTSIDE content/positions.js:210 [one|cond] :: domains: ['Career', 'Wealth', 'Social'],
+   OUTSIDE content/positions.js:275 [one|cond] :: Social: 'People relax when they meet you and remember how it felt, and that first impression has worked for you since childhood. Your standing rises whenever you introduc
+   OUTSIDE content/positions.js:306 [one|cond] :: Social: 'Tension leaves a meeting when you walk in, and that ease is a real asset in your working life. Plans get made over the lunches you suggested. As the one who brin
+   OUTSIDE content/positions.js:381 [one|cond] :: Social: 'You arrived brightly at every gathering as a child, and people remembered you as the quick one with the sharp tongue that adults quoted. The friends you keep tod
+   OUTSIDE content/positions.js:394 [one|cond] :: reading: 'You asked why before most children do, and the habit of doubting first has stayed with you. You learned early to trust your own judgement over what you were tol
+   OUTSIDE content/positions.js:401 [one|cond] :: turn_friction: 'You hear the old house rule in every exchange, treating bosses as parents and feedback as control. Sort the past from the present before you reply.',
+   OUTSIDE content/positions.js:412 [one|cond] :: Social: 'You split the people you work and study with into champions and detractors, with few in between. Your champions carry you further than any consensus would, while
+   OUTSIDE content/positions.js:518 [one|cond] :: Social: 'You know someone in every corner, and introducing people is your signature move. Favours pass back and forth around you, and you keep track of who needs whom. Yo
+   OUTSIDE content/positions.js:543 [one|cond] :: domains: ['Love', 'Social', 'Wealth'],
+   OUTSIDE content/positions.js:548 [one|cond] :: Social: 'You build your social life around your own table. The friends you have to dinner turn into collaborators, and the circles of the people nearest you join your own
+   OUTSIDE content/positions.js:64 [one|cond] :: Social: 'You sort your friends early and keep them sorted, a few equals held close and a wide ring kept at handshake distance. People see you as complete, which draws the
+   OUTSIDE content/positions.js:67 [one|cond] :: relations: 'Someone older in your family made their own way, and their example said more than their words. The friends you grew up with met you as equals. Those level fri
+   OUTSIDE content/positions.js:699 [one|cond] :: Social: 'You sort the people in your life by respect, and they either match your intensity or orbit around it. You stay honest with friends who push back, because unoppos
+   OUTSIDE content/positions.js:731 [one|cond] :: Social: 'You earn respect from colleagues first and warmth second, and you build your working circle from proven people. Your intensity scares off casual people and draws
+   OUTSIDE content/positions.js:74 [one|cond] :: teaser: 'Some part of you grew up fast and private, learning to need very little. That toughness still holds, and people get in only when you decide.',
+   OUTSIDE content/positions.js:807 [one|cond] :: Social: 'Among friends and neighbours you are the one people ask to vouch for them, because a word from you carries weight. You spend your standing on opening doors for o
+   OUTSIDE content/positions.js:838 [one|cond] :: Social: 'Your circle makes you the responsible one, the emergency contact for whole departments and the friend who books the table. That is how they show you respect. You
+   OUTSIDE content/positions.js:854 [one|cond] :: Social: 'When you join a team or a committee, it settles down and starts to work, because people organise themselves around your steadiness. Your influence looks like pla
+   OUTSIDE content/positions.js:884 [one|cond] :: Social: 'You are the person your circles trust with the job nobody else will do properly. Your community keeps electing you to things, and you take each unpaid post as se
+   OUTSIDE content/positions.js:910 [one|cond] :: domains: ['Mind', 'Social'],
+   OUTSIDE content/positions.js:924 [one|cond] :: teaser: 'You grew up on care that reached you sideways, through books, silence or an unconventional guardian. Solitude restores you, today as much as when you were small.
+   OUTSIDE content/positions.js:95 [one|cond] :: Social: 'Outside work you keep a small circle you chose yourself. People trust you quickly and lean on you rarely, because you show so little need. You let two or three o
+   OUTSIDE content/reading/facesContent.js:13 [one|cond] :: // its strength, change per user. So these maps are Day-Master-independent.
+   OUTSIDE content/stemVariants.js:130 [one|cond] :: desc: `You carry the sword in its sheath and draw it on purpose. Your Metal roughly matches a day's demand, so the true thing gets said when it helps and held when it doe
+   OUTSIDE content/stemVariants.js:164 [one|cond] :: desc: `You range the way a long river does, far out and reliably home. Your supply of Water and what a day asks of you come out even, so your depth shows up when the mome
+   OUTSIDE content/tgPatterns.js:66 [one|cond] :: reading: 'Your money attracts company. Friends bring ventures, family bring needs, partners bring opinions, and you lose some wherever it is unclear who owns what. These 
+   OUTSIDE engine/calculator.js:611 [one|cond] :: if (trueSolarHour >= 23) dateForDay.setDate(dateForDay.getDate() + 1);
+   OUTSIDE engine/calculator.js:612 [one|cond] :: const birthSolar = new Date(year, month-1, day, Number.isFinite(trueSolarHour) ? Math.floor(trueSolarHour) : 12, Number.isFinite(trueSolarHour) ? Math.round((trueSolarHou
+   OUTSIDE engine/calculator.js:769 [one|cond] :: //     manual, etc.) → src/content/archetypeSource.js (STEM_CARD_DATA[stem].identity)
+   OUTSIDE liveFlags.js:80 [one|cond] :: // REL1 the same day: "Elementum.life should stay as the older version for everything". So it is live here
+   OUTSIDE liveFlags.js:95 [one|cond] :: // together". So this is released with the new version, not before it.
+   OUTSIDE styles/backgrounds.js:27 [one|cond] :: // "PLACEHOLDER" through the UI). So for those screens we render a CSS
+   OUTSIDE styles/tokens.js:7 [one|cond] :: //   1. Edit Design/Source/tokens.css FIRST.
+   OUTSIDE styles/tokens.jsx:177 [one|cond] :: <feComposite in2="SourceGraphic" operator="in"/>
+## code.depthResolve.STAR_GLOSS (19 units, 19 distinct words, 1 places listed): 0 listed lines hit, 7 lines in a named block, 1 OUTSIDE
+   OUTSIDE content/k2.js:300 [jiangxing|-] :: overview: 'Your Fire moves as the Magistrate: civic light, authority that illuminates. You carry rules the way lighthouses carry flame, visibly, warmly, for everyone’s na
+## code.dayMetrics.STAGE_EN (12 units, 12 distinct words, 1 places listed): 1 listed lines hit, 0 lines in a named block, 0 OUTSIDE, 4 in generated or dev files (content/year.js)
+## code.dayMetrics.facts (34 units, 28 distinct words, 9 places listed): 7 listed lines hit, 3 lines in a named block, 1 OUTSIDE
+   (listed places where no whole unit is on one line, built from parts: dayMetrics.js:64, dayMetrics.js:89)
+   OUTSIDE components/dashboard/almanac/almanacResolve.js:99 [drive|void] :: if (L.kind === 'void') return { clause: null, body: unit('TEMPLATED tpl_almanac · land.void', 'The day falls in your Void, and what starts today arrives late or light.') 
+## code.compatMetrics.facts (35 units, 32 distinct words, 9 places listed): 7 listed lines hit, 2 lines in a named block, 0 OUTSIDE
+   (listed places where no whole unit is on one line, built from parts: compatMetrics.js:65, compatMetrics.js:80)
+## code.CompatB1.WHERE (5 units, 5 distinct words, 2 places listed): 2 listed lines hit, 0 lines in a named block, 2 OUTSIDE
+   OUTSIDE components/dashboard/almanac/almanacResolve.js:35 [Even|-] :: const LIFT_WORD = ['Weighs on you', 'Leans against you', 'Even', 'Leans with you', 'Lifts you'];
+   OUTSIDE components/reading/chaptersResolve.js:30 [Even|-] :: const LIFT_WORD = ['Weighs on you', 'Leans against you', 'Even', 'Leans with you', 'Lifts you'];
+## code.almanacResolve.LIFT_WORD (5 units, 5 distinct words, 2 places listed): 2 listed lines hit, 0 lines in a named block, 2 OUTSIDE
+   OUTSIDE components/dashboard/tabs/CompatB1.jsx:71 [Even|-] :: const WHERE = ['', 'You, clearly', 'You, a little', 'Even', 'Them, a little', 'Them, clearly'];
+   OUTSIDE components/dashboard/tabs/CompatB1.jsx:72 [Even|-] :: const stand = (b) => (b.kind === 'style' ? (WHERE[b.level] || 'Even') : `${b.level} of 5`);
+## code.compatMetrics.TIE_WORD (14 units, 14 distinct words, 2 places listed): 2 listed lines hit, 0 lines in a named block, 35 OUTSIDE
+   OUTSIDE components/dashboard/almanac/AlmanacViews.jsx:150 [clash|word, repeat|word] :: <line x1="160" y1={ty + 16} x2={gx[b.gate]} y2={gy - 18} stroke={c} strokeWidth={k === 'clash' || k === 'punish' ? 2.4 : 1.6} strokeDasharray={k === 'harm' ? '4 4' : k ==
+   OUTSIDE components/dashboard/almanac/AlmanacViews.jsx:279 [same|verb] :: <div className="al-row"><Dot el={e.el} size={48} sign={e.sign} /><div className="al-fx"><b>{e.el}{e.ground === 'matches' ? `, over ${e.gel}` : ''}</b><span><Use id={FNI[e
+   OUTSIDE components/dashboard/almanac/AlmanacViews.jsx:280 [same|verb] :: {e.ground !== 'matches' ? <div className="al-row" style={{ paddingLeft: 8 }}><Dot el={e.gel} size={34} sign={e.signGround} /><div className="al-fx"><b style={{ fontSize: 
+   OUTSIDE components/dashboard/almanac/AlmanacViews.jsx:382 [same|verb] :: <div className="al-row"><Dot el={e.el} size={44} sign={e.sign} /><div className="al-fx"><b>{e.el}{e.ground === 'matches' ? `, over ${e.gel}` : ''}</b><span><Use id={FNI[e
+   OUTSIDE components/dashboard/almanac/AlmanacViews.jsx:383 [same|verb] :: {e.ground !== 'matches' ? <div className="al-row" style={{ paddingLeft: 8 }}><Dot el={e.gel} size={32} sign={e.signGround} /><div className="al-fx"><b style={{ fontSize: 
+   OUTSIDE components/dashboard/almanac/AlmanacViews.jsx:52 [repeat|word] :: const signOf = (kind) => (kind in KIND ? kind : kind === 'star' ? 'star' : kind === 'void' ? 'void' : kind === 'return' || kind === 'turned' || kind === 'mark' ? 'repeat'
+   OUTSIDE components/dashboard/almanac/almanacResolve.js:32 [join|verb, repeat|verb] :: const VERB = { clash: 'strikes', punish: 'grinds against', harm: 'wears at', bind: 'ties into', frame: 'joins', repeat: 'repeats' };
+   OUTSIDE components/dashboard/almanac/almanacResolve.js:38 [bind|word, clash|word] :: const BOND_KEY_DEPTH = { bind: 'bind', clash: 'clash', punish: 'punish', harm: 'harm', frame: 'frame', repeat: 'selfpunish' };
+   OUTSIDE components/dashboard/tabs/CompatB1.jsx:112 [same|verb] :: if (t.verb === 'matches') {
+   OUTSIDE components/dashboard/tabs/CompatB1.jsx:99 [same|verb] :: same: { left: 'user', verb: 'matches', zh: '比', said: 'You match' },
+   OUTSIDE components/journey/BlueprintFigures.jsx:26 [bind|verb, clash|verb, harm|verb, …] :: const TIE_WORD = { bind: 'binds', frame: 'joins', clash: 'clashes', punish: 'punishes', harm: 'harms', selfpunish: 'repeats' };
+   OUTSIDE components/journey/BlueprintFigures.jsx:28 [bind|word] :: const SOFT = new Set(['bind', 'frame']);
+   OUTSIDE components/reading/chaptersResolve.js:31 [bind|word, clash|word, repeat|word] :: const BOND_KIND = { 六合: 'bind', 六冲: 'clash', 刑: 'punish', 六害: 'harm', 半合: 'frame', 三合: 'frame', 自刑: 'repeat' };
+   OUTSIDE components/reading/depthResolve.js:331 [punish|word] :: const lab = b.trio ? `${GATES[gs[gs.length - 1]].replace(' Gate', '')}, ${gs.slice(1, -1).map((g) => GATES[g].replace(' Gate', '')).join(', ')} and ${GATES[gs[0]].replace
+   OUTSIDE components/reading/depthResolve.js:55 [bind|word, clash|word] :: const BOND_KEY = { 六合: 'bind', 六冲: 'clash', 刑: 'punish', 六害: 'harm', 半合: 'frame', 三合: 'frame', 自刑: 'selfpunish' };
+   OUTSIDE engine/almanac/index.js:146 [same|verb] :: if (stemEl === groundEl) return 'matches';
+   OUTSIDE engine/almanac/index.js:195 [repeat|word] :: for (let i = bonds.length - 1; i >= 0; i--) if (bonds[i].gate === g && bonds[i].kind === 'repeat') bonds.splice(i, 1);
+   OUTSIDE engine/almanac/index.js:41 [bind|word, clash|word, repeat|word] :: const BOND_KIND = { 六合: 'bind', 六冲: 'clash', 刑: 'punish', 六害: 'harm', 半合: 'frame', 三合: 'frame', 自刑: 'repeat' };
+   OUTSIDE engine/almanac/yearReactions.js:82 [clash|word] :: * @returns [{ kind: 'double'|'clash'|'loud', start, end, stem, branch, sign }] in date order
+   OUTSIDE engine/almanac/yearReactions.js:90 [clash|word] :: return [double && pick(double, 'double'), clash && pick(clash, 'clash'), rest[0]].filter(Boolean).sort((a, b) => (a.start < b.start ? -1 : 1));
+   OUTSIDE engine/calculator.js:140 [clash|word] :: if (present.has(a) && present.has(b)) out.push({ type: 'clash', zh: '六冲', en: 'Clash', branches: [a, b], elements: [elOf(a), elOf(b)] });
+   OUTSIDE engine/compatMetrics.js:131 [clash|word] :: const sum = seats.reduce((a, s) => a + tie[s].v, 0); const clashes = seats.filter((s) => tie[s].kinds.includes('clash')).length; const joins = seats.filter((s) => tie[s].
+   OUTSIDE engine/compatMetrics.js:136 [clash|verb, clash|word, join|verb, …] :: const stayFacts = [joins && !clashes ? `${NUM[joins]} of your ${nSeats} seats ${joins === 1 ? 'joins' : 'join'}` : clashes ? `${NUM[clashes]} of your ${nSeats} seats ${cl
+   OUTSIDE engine/compatMetrics.js:71 [bind|word] :: if (pairIn(LIUHE, a, b)) { kinds.push('bind'); v += 2; }
+   OUTSIDE engine/compatMetrics.js:72 [join|word] :: if (a !== b && SANHE.some((t) => t.includes(a) && t.includes(b))) { kinds.push('join'); v += 1; }
+   OUTSIDE engine/compatMetrics.js:73 [clash|word] :: if (pairIn(CHONG, a, b)) { kinds.push('clash'); v -= 2; }
+   OUTSIDE engine/compatMetrics.js:76 [repeat|word] :: if (a === b) { if (SELF_XING.includes(a)) kinds.push('repeat'); else { kinds.push('same'); v += 0.5; } }
+   OUTSIDE engine/compatMetrics.js:80 [bind|word, clash|word] :: const tieFact = (seat, t) => (t.kinds.length ? `Your ${SEAT[seat]} branches ${TIE_WORD[t.kinds.find((k) => ['clash', 'bind'].includes(k)) || t.kinds[0]]}` : null);
+   OUTSIDE engine/dayMetrics.js:112 [clash|word] :: const drive = sv * 0.8 + lift * 1.0 - (has('day', 'clash') ? 0.5 : 0) - (r.isVoid ? 0.5 : 0);
+   OUTSIDE engine/dayMetrics.js:113 [clash|word] :: const driveFacts = [`Your ${dmEl} is ${STAGE_EN[stage]} on today's branch (${stage})`, liftFact, has('day', 'clash') ? "Today's branch clashes your Day branch" : null, r.
+   OUTSIDE engine/dayMetrics.js:122 [clash|word, repeat|word] :: const strain = (has('day', 'clash') ? 1.2 : 0) + (has('day', 'punish') ? 0.8 : 0) + (has('day', 'harm') ? 0.5 : 0) + (has('day', 'repeat') ? 0.3 : 0) + (has('month', 'cla
+   OUTSIDE engine/dayMetrics.js:129 [bind|word, clash|word, join|word, …] :: const seat = (has('day', 'bind') ? 2 : 0) + (has('day', 'join') ? 1 : 0) + (has('day', 'same') ? 0.3 : 0) - (has('day', 'clash') ? 2 : 0) - (has('day', 'punish') ? 1 : 0)
+   OUTSIDE engine/dayMetrics.js:89 [bind|word, clash|word] :: const tieFact = (seat, t) => (t.kinds.length ? `Today's branch ${TIE_WORD[t.kinds.find((k) => ['clash', 'bind'].includes(k)) || t.kinds[0]]} your ${SEAT[seat]} branch` : 
+   OUTSIDE engine/depth/chartDepth.js:205 [bind|word] :: if (pairIn(LIUHE, a.branch, b.branch)) out.push({ type: '六合', en: 'bind', gates: at, branches: br });
+   OUTSIDE engine/depth/chartDepth.js:206 [clash|word] :: if (pairIn(CHONG, a.branch, b.branch)) out.push({ type: '六冲', en: 'clash', gates: at, branches: br });
+## code.MetricBars.stand_words (10 units, 7 distinct words, 3 places listed): 2 listed lines hit, 0 lines in a named block, 5 OUTSIDE
+   (listed places where no whole unit is on one line, built from parts: CompatB1.jsx:72)
+   OUTSIDE components/dashboard/almanac/almanacResolve.js:35 [1|style +3] :: const LIFT_WORD = ['Weighs on you', 'Leans against you', 'Even', 'Leans with you', 'Lifts you'];
+   OUTSIDE components/dashboard/tabs/CompatB1.jsx:319 [3|style] :: <span className="paper-ey">Between the two of you</span>
+   OUTSIDE components/reading/chaptersResolve.js:30 [1|style +3] :: const LIFT_WORD = ['Weighs on you', 'Leans against you', 'Even', 'Leans with you', 'Lifts you'];
+   OUTSIDE content/k2.js:328 [1|style +3] :: adj: { catalyst: ['Good listener', 'Looks after people', 'Slow to judge'], friction: ['Protects too much', 'Leans on others', 'Too comfortable'] },
+   OUTSIDE content/k2.js:329 [1|style +3] :: fnReading: { catalyst: { define: 'As a catalyst, the warmth runs short. You seek out a safe place to learn in, and you open up only once you feel held.', ledger: [{ word:
+## code.stars.STARS (38 units, 38 distinct words, 5 places listed): 3 listed lines hit, 18 lines in a named block, 4 OUTSIDE, 4 in generated or dev files (content/depthStars.js)
+   OUTSIDE components/reading/depthResolve.js:136 [kongwang|en] :: // the Empty Seat note (owner ST-3 A, 2026-12-01): once per card, under the last reading that carries it; when three or
+   OUTSIDE components/reading/depthResolve.js:137 [kongwang|en] :: // more cards carry it, once only, on the Empty Seat's own card (a `star_void.own` unit if one is written, else the test form)
+   OUTSIDE components/reading/domainsResolve.js:40 [hongluan|en, taohua|en] :: // assume adult work, money and a partner, and the two romance guests (红鸾 the Red Matchmaker, 桃花 the Blossom Charmer).
+   OUTSIDE engine/almanac/yearReactions.js:64 [yangren|zh] :: if (god === '七杀' && strong && BLADE[dm] && branches.includes(BLADE[dm])) push({ name: '羊刃驾杀', god, meets: '羊刃', where: 'chart', strong });
+## code.RunSequence.body_mind_line (1 units, 1 distinct words, 3 places listed): 3 listed lines hit, 0 lines in a named block, 0 OUTSIDE
+## code.journeyData.mechTitle (2 units, 2 distinct words, 1 places listed): 1 listed lines hit, 0 lines in a named block, 1 OUTSIDE
+   OUTSIDE components/journey/journeyData.js:656 [one|other] :: // the seat noun ("Why Wood is your Action") — the seat noun is taught
+## code.V5Views.AcrossChart (9 units, 9 distinct words, 4 places listed): 4 listed lines hit, 0 lines in a named block, 30 OUTSIDE, 82 in generated or dev files (content/almanac.js, content/depth.js, content/depthChaptersEnergy.js, content/year.js)
+   OUTSIDE components/dashboard/ElementalDrawScreen.jsx:62 [one|period_day] :: eyebrow="Today's Rite"
+   OUTSIDE components/dashboard/almanac/AlmanacHubB1.jsx:64 [one|period_month] :: {row('app-month', 'month', h.month, mo, `This month · ${fmt(h.month.period.start)} to ${fmt(h.month.period.end)}`, periodArt('month', h.month.el), periodFocus('month', h.
+   OUTSIDE components/dashboard/almanac/AlmanacHubB1.jsx:65 [one|period_year] :: {row('app-year', 'year', h.year, yr, `This year · ${an(h.year.el)} ${h.year.el} year`, yearArt.src, yearArt.painted ? YEARSIGN_FOCUS : periodFocus('year', h.year.el))}
+   OUTSIDE components/dashboard/almanac/AlmanacViews.jsx:391 [one|period_month] :: <span className="al-t" style={{ fontSize: 13 }}>{m.season.map((x) => x.el).join(' and ')}. {m.season.some((x) => x.state === 'met') ? 'This month brings it.' : m.season.s
+   OUTSIDE components/dashboard/almanac/AlmanacViews.jsx:399 [one|period_day] :: <Leaves id="almanac-day" title="Today">
+   OUTSIDE components/dashboard/almanac/AlmanacViews.jsx:421 [one|period_month] :: <Leaves id="almanac-month" title="This month">
+   OUTSIDE components/dashboard/almanac/AlmanacViews.jsx:447 [one|period_day] :: {DP2 ? null : <Leaves id="almanac-day" title="Today">
+   OUTSIDE components/dashboard/almanac/AlmanacViews.jsx:477 [one|period_month] :: {DP2 ? null : <Leaves id="almanac-month" title="This month">
+   OUTSIDE components/dashboard/almanac/AlmanacViews.jsx:483 [one|period_month] :: <span className="al-t" style={{ fontSize: 13 }}>{m.season.map((s) => s.el).join(' and ')}. {m.season.some((s) => s.state === 'met') ? 'This month brings it.' : m.season.s
+   OUTSIDE components/dashboard/almanac/AlmanacViews.jsx:514 [one|period_year] :: <small>{it.which === 'before' ? 'The year before' : it.which === 'after' ? 'The year after' : 'This year'}</small>
+   OUTSIDE components/dashboard/almanac/AlmanacViews.jsx:593 [one|period_year] :: <Leaves id="almanac-year" title="This year">
+   OUTSIDE components/dashboard/almanac/AlmanacViews.jsx:653 [one|period_month, one|period_year] :: <div className="al-tiles">{tile(h.month, 'This month', 'app-month')}{tile(h.year, 'This year', 'app-year')}</div>
+   OUTSIDE components/dashboard/almanac/almanacResolve.js:90 [one|period_year] :: const yk = `TEMPLATED tpl_almanac · land.year.${L.kind}.${L.gate}`; const yearBody = () => chapterUnit(yk, depthUnit(`TEMPLATED tpl_depth · year_bond.${BOND_KEY_DEPTH[L.k
+   OUTSIDE components/dashboard/consultantPayload.js:117 [one|period_year] :: // This year's month-by-month flow, compact. ENG1: the twelve 节 months of the 立春 year, with their dates.
+   OUTSIDE components/dashboard/consultantPayload.js:30 [one|period_year] :: // This year's twelve 节 months, from 立春 to the next 立春, each with its real dates (ENG1): the month turns
+   OUTSIDE components/dashboard/tabs/GuidanceScreen.jsx:86 [one|period_day] :: eyebrow="Today's Rite"
+   OUTSIDE components/dashboard/tabs/TodayScreen.jsx:73 [one|period_day] :: const dayPhrase  = guidance?.label || TODAY_PHRASE[dayElement] || 'Today';
+   OUTSIDE components/guidance/InkTile.jsx:56 [one|period_day] :: eyebrow,                // featured only — 'Today's Rite'
+   OUTSIDE components/journey/DepthViews.jsx:224 [one|period_year] :: {x.year ? <div className="ink-row three" role="listitem" aria-label={`This year: ${YEAR_CUE[x.year.dir]}, weight ${x.year.lvl} of 3`}><span className="ink-lab dp-mlab">Th
+   OUTSIDE components/journey/JourneyStage.jsx:605 [one|period_year] :: // Weight: how many of the reader's seats rule it. This year: the Almanac's level for it. How it comes: the share of
+   OUTSIDE components/reading/chaptersResolve.js:195 [one|period_year] :: let landU = !b ? null : minor ? unit(earlyK, '') : unit([...(age + (y.year - yearNow) >= LATE_AGE && (b.g === 'year' || b.g === 'month') ? [`TEMPLATED tpl_almanac · land.
+   OUTSIDE content/dailyGuidance.js:102 [one|period_day] :: `Today's ${today} energy is the one that disciplines your chart, and it's live. ` +
+   OUTSIDE content/dailyGuidance.js:120 [one|period_day] :: `Today's ${today} energy is the one that feeds your ${dm} nature, the current your ` +
+   OUTSIDE content/dailyGuidance.js:84 [one|period_day] :: `Today's ${today} energy is the one your ${dm} nature directs, the material your ` +
+   OUTSIDE engine/dayMetrics.js:108 [one|period_day] :: const liftFact = lift >= 0.3 ? "Today's energies are ones your chart grows on" : lift <= -0.3 ? "Today's energies are ones your chart is weighed by" : "Today's energies s
+   OUTSIDE engine/dayMetrics.js:109 [one|period_day] :: const godFact = `Today's stem is ${GOD_EN[god] || god} to you (${god})`;
+   OUTSIDE engine/dayMetrics.js:113 [one|period_day] :: const driveFacts = [`Your ${dmEl} is ${STAGE_EN[stage]} on today's branch (${stage})`, liftFact, has('day', 'clash') ? "Today's branch clashes your Day branch" : null, r.
+   OUTSIDE engine/dayMetrics.js:118 [one|period_day] :: const moodFacts = [godFact, tieFact('day', tie.day), tieFact('month', tie.month), combine ? `Today's stem pairs with your Day stem (${stem}${dm})` : stemClash ? `Today's 
+   OUTSIDE engine/dayMetrics.js:131 [one|period_day] :: const closeFacts = [tieFact('day', tie.day) || "Today's branch leaves your Day branch, the partner's seat, alone", combine ? `Today's stem pairs with your Day stem (${ste
+   OUTSIDE engine/dayMetrics.js:89 [one|period_day] :: const tieFact = (seat, t) => (t.kinds.length ? `Today's branch ${TIE_WORD[t.kinds.find((k) => ['clash', 'bind'].includes(k)) || t.kinds[0]]} your ${SEAT[seat]} branch` : 
+## code.JourneyStage.v5Next (1 units, 1 distinct words, 3 places listed): 3 listed lines hit, 0 lines in a named block, 1 OUTSIDE
+   OUTSIDE components/reading/chaptersResolve.js:210 [one|-] :: const claim = `You are in your ${CHAPTER[gateNow]}${chNow?.energy ? `, carrying ${chNow.energy.el}` : ''}${cur ? `, in ${an(cur.el)} ${cur.el} decade` : ''}.`;
+## code.CodexScreen.ref (10 units, 9 distinct words, 8 places listed): 6 listed lines hit, 1 lines in a named block, 2 OUTSIDE
+   (listed places where no whole unit is on one line, built from parts: CodexScreen.jsx:103)
+   OUTSIDE components/DayMasterChangeNote.jsx:32 [Yin / Yang Polarity|-] :: Your Day Master is now {now}
+   OUTSIDE content/ladder.js:20 [Yin / Yang Polarity|-] :: "naming_footnote": "Your Day Master is the element of the day you were born, read as your core self. It is not your year animal.",
+## code.dayMetrics.labels (7 units, 7 distinct words, 1 places listed): 0 listed lines hit, 5 lines in a named block, 15 OUTSIDE
+   OUTSIDE components/dashboard/almanac/dayMeasureIcons.js:15 [closeness|label] :: //   Intimacy   two heads over one pair of shoulders (already three strokes, unchanged)
+   OUTSIDE components/dashboard/almanac/dayMeasureIcons.js:16 [mind|ends.1, mind|ends.2, mind|label] :: //   Instinct vs Intellect   a signpost with two arms and no foot: one way or the other
+   OUTSIDE components/dashboard/almanac/dayMeasureIcons.js:18 [closeness|label, mind|ends.1, mind|ends.2, …] :: // (AD4, owner ruling 2026-12-03: a day is measured by "Drive Mood Stamina Intimacy Instinct vs Intellect". The
+   OUTSIDE components/journey/journeyData.js:37 [drive|label] :: export const RELATION_NOUN = { self: 'Core', resource: 'Root', wealth: 'Drive', output: 'Voice', officer: 'Duty' };
+   OUTSIDE components/reading/ReadingSprite.jsx:41 [mind|ends.1, mind|ends.2] :: Closeness two heads over one pair of shoulders, the Instinct to Intellect thread a two-way signpost.
+   OUTSIDE content/archetypeSource.js:1051 [mind|ends.2] :: open: `Systemic intelligence and movement are reduced. Career positions that should be mobile become fixed. Intellectual curiosity narrows. The depth of understanding tha
+   OUTSIDE content/archetypeSource.js:1436 [mind|ends.1] :: `Instinctive sense for potential before it's visible — the read on what's worth engaging arrives before the evidence does`,
+   OUTSIDE content/archetypeSource.js:1533 [mind|ends.1] :: phrase: `Survival Instinct / Trauma / Resilience — forged, not developed`,  // [FREE]
+   OUTSIDE content/metrics.js:112 [mind|ends.1] :: "label": "Instinct · Research",
+   OUTSIDE content/metrics.js:115 [mind|ends.1] :: "Instinct",
+   OUTSIDE engine/dayMetrics.js:134 [mind|ends.1, mind|ends.2] :: // 5 · Instinct · Intellect (two plain ends)
+   OUTSIDE engine/dayMetrics.js:30 [closeness|label] :: //   Intimacy   the Day branch (日支, the partner's seat) against the
+   OUTSIDE engine/dayMetrics.js:34 [mind|ends.1, mind|ends.2] :: //   Instinct · Intellect   two plain ends, no better end: whether the
+   OUTSIDE engine/dayMetrics.js:38 [mind|ends.2] :: //              the reader's own chart, with 文昌 toward Intellect
+   OUTSIDE engine/dayMetrics.js:47 [closeness|label, mind|ends.1, mind|ends.2, …] :: // AD4 (owner ruling 2026-12-03): the five are named Drive, Mood, Stamina, Intimacy, and Instinct vs Intellect.
+## code.compatMetrics.labels (11 units, 9 distinct words, 1 places listed): 0 listed lines hit, 7 lines in a named block, 79 OUTSIDE, 35 in generated or dev files (components/dev/DevBar.jsx, content/domains.js, content/year.js)
+   OUTSIDE App.jsx:911 [gives|ends.2 +1] :: setCompatResult({ ...computeCompatibility({ stem: u.stem, element: u.element, polarity: u.polarity, archetype: nm(u) }, { stem: o.stem, element: o.element, polarity: o.po
+   OUTSIDE components/dashboard/CompatFriendB1.jsx:106 [gives|ends.2 +1] :: const who = name || 'Them';
+   OUTSIDE components/dashboard/CompatFriendB1.jsx:110 [gives|ends.1 +1] :: <span className="cfb-lab">You</span>
+   OUTSIDE components/dashboard/CompatFriendB1.jsx:195 [gives|ends.2 +1] :: setCompatResult({ ...out.res, metrics, name: cleanName(f.name) || 'Them' });
+   OUTSIDE components/dashboard/CompatFriendB1.jsx:31 [gives|ends.2 +1] :: // the result where 'Them' already stood. No reading words are written
+   OUTSIDE components/dashboard/CompatFriendFlow.jsx:74 [gives|ends.2 +1] :: setCompatResult({ ...res, metrics, name: 'Them' });
+   OUTSIDE components/dashboard/almanac/AlmanacMonthB1.jsx:80 [growth|label] :: const more = ['Growth', 'Social'].map((d) => row[d]).filter((r) => lit(r) && has(r)).sort(byWeight);
+   OUTSIDE components/dashboard/tabs/CompatB1.jsx:369 [gives|ends.1 +1] :: <div className="cmp-pair">{who('You', r.user)}<BrushRing size={58}><span className="cmp-num"><b>{ringOf(r)}</b><small>%</small></span></BrushRing>{who(r.name, r.other)}</
+   OUTSIDE components/dashboard/tabs/CompatB1.jsx:68 [chemistry|label] :: // CM3 (owner 2026-12-03, ruled): "Chemistry, Comfort, Trust, Growth, Lasting, plus who gives and who leads". Five
+   OUTSIDE components/dashboard/tabs/CompatB1.jsx:75 [gives|ends.1 +1] :: const say = (b) => `${b.level < 3 ? 'You' : 'They'} ${FORM[b.key]}.`;
+   OUTSIDE components/dashboard/tabs/CompatScreen.jsx:107 [gives|ends.1 +1] :: <PersonCell label="You" stem={r.user.stem} element={r.user.element} sub={r.user.label} archetype={r.user.archetype} pigKey={userPigKey} />
+   OUTSIDE components/dashboard/tabs/compatMeasureIcons.jsx:12 [chemistry|label] :: //   Chemistry   a spark
+   OUTSIDE components/dashboard/tabs/compatMeasureIcons.jsx:17 [gives|label] :: //   Who gives   a bead sent on
+   OUTSIDE components/dashboard/tabs/compatMeasureIcons.jsx:18 [leads|label] :: //   Who leads   a pennant
+   OUTSIDE components/journey/EnergyJourney.jsx:137 [growth|label] :: const ALL = ['Wealth', 'Family', 'Career', 'Social', 'Health', 'Love', 'Mind', 'Growth'];
+   OUTSIDE components/journey/journeyData.js:71 [comfort|label] :: '偏印': 'Distance', '正印': 'Comfort',
+   OUTSIDE components/reading/ReadingSprite.jsx:43 [chemistry|label] :: {/* the compatibility measures (IC2, owner 2026-12-03): Chemistry a spark struck where two flints meet, Comfort a
+   OUTSIDE components/reading/ReadingSprite.jsx:44 [gives|label] :: cup of tea, Trust two cords tied into one knot, Growth steps rising, Lasting an arched bridge, Who gives an
+   OUTSIDE components/reading/ReadingSprite.jsx:45 [leads|label] :: open hand with one bead over it, Who leads a pennant on its pole. The compatibility screen draws its own
+   OUTSIDE components/reading/domainsResolve.js:47 [growth|label] :: export const RULING = { 比肩: ['Family', 'Growth', 'Social'], 劫财: ['Wealth', 'Social', 'Career'], 食神: ['Health', 'Family', 'Career'], 伤官: ['Mind', 'Career', 'Social'], 偏财: 
+   OUTSIDE components/reading/domainsResolve.js:49 [growth|label] :: const HOUR_DOMAINS = new Set(['Family', 'Growth', 'Health', 'Mind', 'Wealth', 'Career', 'Social']);
+   OUTSIDE content/archetypeSource.js:1377 [gives|ends.1 +1] :: { phrase: `The Authority Clash`,   desc: `You're in structural tension with any authority that tries to judge your output by conventional standards.` },
+   OUTSIDE content/archetypeSource.js:1652 [gives|ends.1 +1] :: { phrase: `The Rare Niche`,         desc: `You're most useful and most trusted exactly where others lack depth — the niche where your unconventional backing produced some
+   OUTSIDE content/archetypeSource.js:489 [gives|ends.1 +1] :: default: `You're what people orient by. You provide a kind of psychological ground — a stable reference point others use without thinking about it. Conversations land dif
+   OUTSIDE content/k2.js:167 [growth|label] :: edge: { lead: 'Wood runs through your career, your health and your growth. It is the hard stretch at work that feels smaller once begun, the mornings you train for a day 
+   OUTSIDE content/k2.js:193 [growth|label] :: edge: { lead: 'Wood runs through your mind, your growth and your career. It is the far-apart things in your head that fit together, the next you that slips in by a side d
+   OUTSIDE content/k2.js:219 [growth|label] :: edge: { lead: 'Fire runs through your family, your growth and your social life. It is the mood you bring home whatever the day did, the setback you are past while others 
+   OUTSIDE content/k2.js:297 [growth|label] :: edge: { lead: 'Fire runs through your career, your health and your growth. It is the hard week that wakes you up, the body that finds its second wind when the stakes are 
+   OUTSIDE content/k2.js:323 [growth|label] :: edge: { lead: 'Fire runs through your mind, your growth and your career. It is the feeling you trust before the reasons show up, the person you are quietly turning into b
+   OUTSIDE content/k2.js:349 [growth|label] :: edge: { lead: 'Earth runs through your family, your growth and your social life. It is the home that is still there when you get back, the slow change that holds once it 
+   OUTSIDE content/k2.js:427 [growth|label] :: edge: { lead: 'Earth runs through your career, your health and your growth. It is the hard call that lands on your desk and ends there, the pulse that stays slow while th
+   OUTSIDE content/k2.js:453 [growth|label] :: edge: { lead: 'Earth runs through your mind, your growth and your career. It is the idea you work out in your own strange way, the skill you picked up without a teacher a
+   OUTSIDE content/k2.js:479 [growth|label] :: edge: { lead: 'Metal runs through your family, your growth and your social life. It is the weight you carry at home without being asked, the bar you keep raising in priva
+   OUTSIDE content/k2.js:51 [growth|label] :: '比肩': ['Family', 'Growth', 'Social'],
+   OUTSIDE content/k2.js:557 [growth|label] :: edge: { lead: 'Metal runs through your career, your health and your growth. It is the hand on the wheel when the trouble starts, the second wind that comes once something
+   OUTSIDE content/k2.js:57 [growth|label] :: '七杀': ['Career', 'Health', 'Growth'],
+   OUTSIDE content/k2.js:583 [growth|label] :: edge: { lead: 'Metal runs through your mind, your growth and your career. It is the wrong note you catch while the music sounds fine, the odd way of learning that only wo
+   OUTSIDE content/k2.js:59 [growth|label] :: '偏印': ['Mind', 'Growth', 'Career'],
+   OUTSIDE content/k2.js:609 [growth|label] :: edge: { lead: 'Water runs through your family, your growth and your social life. It is the same you who comes home on good days and bad, the choice you make alone and sta
+   OUTSIDE content/k2.js:687 [growth|label] :: edge: { lead: 'Water runs through your career, your health and your growth. It is the cool that comes over you when voices rise, the straight look you take at what your b
+   OUTSIDE content/k2.js:713 [growth|label] :: edge: { lead: 'Water runs through your mind, your growth and your career. It is the question you keep asking after the easy answer has come, the skill you learned your ow
+   OUTSIDE content/k2.js:89 [growth|label] :: edge: { lead: 'Wood runs through your family, your growth and your social life. It is the calm of standing on your own at home, the pace you keep while the street rushes 
+   OUTSIDE content/ladder.js:231 [gives|ends.1 +1] :: "recognition": "You'd rather say the true thing than the easy one.",
+   OUTSIDE content/ladder.js:284 [gives|ends.1 +1] :: "recognition": "You're the steady one when things start to shake.",
+   OUTSIDE content/positions.js:1003 [growth|label] :: domains: ['Family', 'Mind', 'Growth'],
+   OUTSIDE content/positions.js:1034 [growth|label] :: domains: ['Family', 'Growth', 'Health'],
+   OUTSIDE content/positions.js:105 [growth|label] :: domains: ['Career', 'Growth'],
+   OUTSIDE content/positions.js:1066 [growth|label] :: domains: ['Mind', 'Career', 'Growth'],
+   OUTSIDE content/positions.js:1098 [growth|label] :: domains: ['Family', 'Growth', 'Mind'],
+   OUTSIDE content/positions.js:135 [growth|label] :: domains: ['Growth', 'Family'],
+   OUTSIDE content/positions.js:150 [growth|label] :: domains: ['Family', 'Growth'],
+   OUTSIDE content/positions.js:241 [growth|label] :: domains: ['Wealth', 'Growth'],
+   OUTSIDE content/positions.js:32 [growth|label] :: export const DOMAIN_TAXONOMY = ['Wealth', 'Health', 'Career', 'Love', 'Family', 'Social', 'Mind', 'Growth'];
+   OUTSIDE content/positions.js:392 [growth|label] :: domains: ['Family', 'Growth'],
+   OUTSIDE content/positions.js:452 [growth|label] :: domains: ['Career', 'Growth'],
+   OUTSIDE content/positions.js:559 [growth|label] :: domains: ['Wealth', 'Growth'],
+   OUTSIDE content/positions.js:710 [growth|label] :: domains: ['Family', 'Growth', 'Health'],
+   OUTSIDE content/positions.js:75 [growth|label] :: domains: ['Family', 'Growth'],
+   OUTSIDE content/positions.js:771 [growth|label] :: domains: ['Career', 'Growth', 'Family'],
+   OUTSIDE content/positions.js:787 [growth|label] :: domains: ['Health', 'Family', 'Growth'],
+   OUTSIDE content/positions.js:818 [growth|label] :: domains: ['Family', 'Growth'],
+   OUTSIDE content/positions.js:848 [growth|label] :: domains: ['Career', 'Growth', 'Social'],
+   OUTSIDE content/positions.js:895 [growth|label] :: domains: ['Family', 'Growth'],
+   OUTSIDE content/positions.js:925 [growth|label] :: domains: ['Family', 'Mind', 'Growth'],
+   OUTSIDE content/positions.js:956 [growth|label] :: domains: ['Mind', 'Growth', 'Career'],
+   OUTSIDE content/positions.js:987 [growth|label] :: domains: ['Mind', 'Growth', 'Career'],
+   OUTSIDE content/tgPatterns.js:56 [growth|label] :: targets: ['Career', 'Growth', 'Mind'],
+   OUTSIDE engine/almanac/index.js:29 [growth|label] :: export const DOMAINS = ['Career', 'Wealth', 'Love', 'Family', 'Social', 'Health', 'Mind', 'Growth'];
+   OUTSIDE engine/almanac/index.js:35 [growth|label] :: export const RULING = { 比肩: ['Family', 'Growth', 'Social'], 劫财: ['Wealth', 'Social', 'Career'], 食神: ['Health', 'Family', 'Career'], 伤官: ['Mind', 'Career', 'Social'], 偏财: 
+   OUTSIDE engine/almanac/index.js:45 [growth|label] :: export const STAR_DAY = { tianyi: ['Social', 45], kongwang: [null, 40], taohua: ['Love', 32], yima: ['Growth', 32], tiande: ['Health', 30], yuede: ['Health', 30], wenchan
+   OUTSIDE engine/compatMetrics.js:120 [chemistry|label] :: // Chemistry (drafted as Spark)
+   OUTSIDE engine/compatMetrics.js:139 [gives|label] :: // Who gives (a thread between the two, no better end)
+   OUTSIDE engine/compatMetrics.js:14 [chemistry|label] :: //   Chemistry   (level) the Day stems' five pairings (天干五合), a checking
+   OUTSIDE engine/compatMetrics.js:145 [leads|label] :: // Who leads (a thread between the two, no better end)
+   OUTSIDE engine/compatMetrics.js:178 [leads|label] :: // how far the two must stand apart before Who leads leans a little, and before it leans clearly. Set from the spread
+   OUTSIDE engine/compatMetrics.js:29 [gives|label] :: //   Who gives   (thread) whose chart carries more of what the other
+   OUTSIDE engine/compatMetrics.js:31 [leads|label] :: //   Who leads   (thread) whose element checks the other's (the strong
+   OUTSIDE engine/compatMetrics.js:4 [chemistry|label] :: // THE NAMES ARE RULED (CM3, owner 2026-12-03): "Chemistry, Comfort,
+   OUTSIDE icons/readingIcons.js:14 [gives|label] :: // Who gives keeps the full brush arrow head. Grow and Release are the
+## code.AlmanacViews.CODEX_NOTE (4 units, 4 distinct words, 4 places listed): 4 listed lines hit, 0 lines in a named block, 0 OUTSIDE
+## code.AlmanacDayB1.condition_head (2 units, 2 distinct words, 2 places listed): 2 listed lines hit, 0 lines in a named block, 2 OUTSIDE
+   OUTSIDE components/dashboard/tabs/CompatB1.jsx:85 [one|top_low] :: if (lean.length === 1) return `${say(lean[0])} ${top.label} runs highest.`;
+   OUTSIDE components/dashboard/tabs/CompatB1.jsx:86 [one|even, one|top_low] :: return top.level === low.level ? 'Even on every measure' : `${top.label} runs highest, ${low.label} lowest`;
+## code.CompatB1.measuresHead (8 units, 8 distinct words, 3 places listed): 0 listed lines hit, 3 lines in a named block, 11 OUTSIDE, 6 in generated or dev files (content/almanac.js, content/domains.js, content/depthStars.js, content/year.js)
+   (listed places where no whole unit is on one line, built from parts: CompatB1.jsx:74, CompatB1.jsx:75)
+   OUTSIDE components/dashboard/almanac/AlmanacDayB1.jsx:311 [one|even, one|highest, one|top_low] :: {top && low ? <p className="paper-lead">{top.level === low.level ? 'Even on every measure' : `${top.label} runs highest, ${low.label} lowest`}</p> : null}
+   OUTSIDE components/dashboard/almanac/AlmanacDayB1.jsx:371 [one|even, one|highest, one|top_low] :: <b className="adb-thead sm">{top.level === low.level ? 'Even on every measure' : `${top.label} runs highest, ${low.label} lowest`}</b>
+   OUTSIDE components/dashboard/tabs/CompatB1.jsx:73 [one|they_lead, one|you_give] :: // a thread said in plain words, for the headline: "You give more." "They lead."
+   OUTSIDE components/dashboard/tabs/CompatB1.jsx:76 [one|you_give] :: // the headline of the measures, from the data and in plain words. The two threads when they lean ("You give more.
+   OUTSIDE components/dashboard/tabs/CompatB1.jsx:77 [one|they_lead] :: // They lead."), one thread and the highest level when only one leans, and the highest and lowest level when neither does.
+   OUTSIDE components/journey/journeyData.js:219 [one|you_lead] :: ['At work', 'You lead a project or support one, and both feel natural.'],
+   OUTSIDE content/k2.js:163 [one|you_lead] :: Command: 'You lead from the front, where you are first up, most exposed, and setting the pace. That inspires people and it also leaves you alone out there. Bring on deput
+   OUTSIDE content/k2.js:293 [one|you_lead] :: Command: 'You lead with a vision hot enough to melt objections, and people follow the light. Watch how far your heat reaches. Hand the discipline to cooler heads, because
+   OUTSIDE content/k2.js:423 [one|you_lead] :: Command: 'You lead by not moving. Your standard holds and a decision you have made stays made, which builds a great deal of order around you. Keep one way open for people
+   OUTSIDE content/k2.js:680 [one|you_lead] :: fnReading: { catalyst: { define: 'As a catalyst, the pull stays faint until pressure comes. Your rank is earned on hard days more than calm ones.', ledger: [{ word: 'Clea
+   OUTSIDE content/k2.js:683 [one|you_lead] :: Command: 'You lead the way a current does. You frame the choices, shape the ground, and let people reach your conclusion by themselves. It is skillful and it unsettles pe
+## code.almanacResolve.landing_clause (1 units, 1 distinct words, 1 places listed): 1 listed lines hit, 0 lines in a named block, 0 OUTSIDE
+## code.AlmanacViews.also_touched (3 units, 3 distinct words, 4 places listed): 4 listed lines hit, 0 lines in a named block, 16 OUTSIDE, 15 in generated or dev files (content/almanac.js, content/depth.js, content/depthStars.js, content/dmPools.js, content/year.js)
+   OUTSIDE components/dashboard/CompatFriendFlow.jsx:102 [one|quiet] :: {/* Quiet cancel — sits in the empty ridge band above the question, clear
+   OUTSIDE components/dashboard/CompatFriendFlow.jsx:52 [one|quiet] :: // Quiet cancel: on the very first step (no data committed yet) just leave;
+   OUTSIDE components/dashboard/MonthPage.jsx:48 [one|quiet] :: Water: ['Listening before deciding', 'Quiet study'],
+   OUTSIDE components/dashboard/SelfReportScreen.jsx:111 [one|quiet] :: eyebrow="A Quiet Reckoning"
+   OUTSIDE components/dashboard/almanac/AlmanacMonthB1.jsx:51 [one|quiet] :: <div key={r.domain} className={`amb-bar d-${lit(r) ? r.dir : 'quiet'}`} role="listitem" aria-label={`${r.domain}: ${lit(r) ? `${CUE[r.dir]}, weight ${r.lvl} of 3` : 'Quie
+   OUTSIDE components/dashboard/almanac/AlmanacMonthB1.jsx:54 [one|quiet] :: <em>{lit(r) ? CUE[r.dir] : 'Quiet'}</em>
+   OUTSIDE components/dashboard/almanac/AlmanacViews.jsx:174 [one|quiet] :: const CUE = { quiet: 'Quiet', open: 'Open', tested: 'Tested', mixed: 'Mixed' };
+   OUTSIDE components/dashboard/almanac/AlmanacYearB2.jsx:53 [one|quiet] :: <span className={`yc-partbar d-${on ? r.dir : 'quiet'}`} role="img" aria-label={on ? `${kit.CUE[r.dir]}, weight ${r.lvl} of 3` : 'Quiet'}>
+   OUTSIDE components/dashboard/almanac/AlmanacYearB2.jsx:54 [one|quiet] :: <BrushLevel level={on ? r.lvl : 0} max={3} tone={on ? r.dir : 'ink'} ticks={false} /><em>{on ? kit.CUE[r.dir] : 'Quiet'}</em>
+   OUTSIDE components/dashboard/almanac/AlmanacYearB2.jsx:67 [one|quiet] :: <Row key={r.domain} {...(go ? { type: 'button', onClick: (e) => onPick(r.domain, e.currentTarget) } : {})} className={`yc-bar d-${lit(r) ? r.dir : 'quiet'}${go ? ' go' : 
+   OUTSIDE components/dashboard/almanac/AlmanacYearB2.jsx:70 [one|quiet] :: <em>{lit(r) ? CUE[r.dir] : 'Quiet'}</em>
+   OUTSIDE components/journey/DepthViews.jsx:218 [one|quiet] :: const YEAR_CUE = { quiet: 'Quiet', open: 'Open', tested: 'Tested', mixed: 'Mixed' };
+   OUTSIDE content/archetypeSource.js:1706 [one|quiet] :: { phrase: `Quiet Confidence`,            desc: `The confidence of having had genuine backing — not asserted or performed, simply present in how you move.` },
+   OUTSIDE content/dailyGuidance.js:146 [one|quiet] :: Water: [['5–7 AM', 'Quiet planning'], ['9–11 PM', 'Peak flow — reflect and connect'], ['11 PM–1 AM', 'Deep rest — let it move']],
+   OUTSIDE content/k2.js:342 [one|quiet] :: fnReading: { catalyst: { define: 'Running thin, your strength is a small store that you guard and rely on before anyone else\'s help. You make it last by keeping an even 
+   OUTSIDE engine/depth/stars.js:62 [one|quiet] :: { id: 'guasu', zh: '寡宿', en: 'the Quiet Hermit', kind: 'test', on: 'branch', base: ['yearBranch'],
+## code.AlmanacMonthB1.landHead (3 units, 3 distinct words, 1 places listed): 1 listed lines hit, 0 lines in a named block, 4 OUTSIDE
+   OUTSIDE components/journey/DepthViews.jsx:117 [one|one, one|pair] :: <span className="idg-t">{tie ? <><b>{top[0].domain}</b> and <b>{top[1].domain}</b> carry the most weight in your life</> : <><b>{top[0]?.domain}</b> carries the most weig
+   OUTSIDE components/journey/DomainsViews.jsx:72 [one|one] :: const claim = tops.length >= 2 ? `${list(tops.slice(0, 2))} carry the most weight in your life.` : tops.length ? `${tops[0]} carries the most weight in your life.` : 'You
+   OUTSIDE components/journey/JourneyStage.jsx:598 [one|one, one|pair] :: domains: v5Top.length === 2 && v5Top[0].seats.length === v5Top[1].seats.length ? `${v5Top[0].domain} and ${v5Top[1].domain} carry the most weight in your life` : `${v5Top
+   OUTSIDE components/journey/V5Views.jsx:164 [one|one, one|pair] :: <b className="v5-cl">{tie ? `${top[0].domain} and ${top[1].domain} carry the most weight in your life` : `${top[0]?.domain} carries the most weight in your life`}</b>
+## code.AlmanacViews.season_month_line (3 units, 3 distinct words, 2 places listed): 2 listed lines hit, 0 lines in a named block, 0 OUTSIDE
+## code.AlmanacDayB1.void_line (1 units, 1 distinct words, 3 places listed): 3 listed lines hit, 0 lines in a named block, 0 OUTSIDE
+## code.almanacResolve.ahead (3 units, 3 distinct words, 3 places listed): 3 listed lines hit, 0 lines in a named block, 0 OUTSIDE, 1 in generated or dev files (content/year.js)
+## code.AlmanacYearB2.lock_whole_year (1 units, 1 distinct words, 2 places listed): 2 listed lines hit, 0 lines in a named block, 0 OUTSIDE
+## code.ChartResonanceScreen.ROUNDS (15 units, 15 distinct words, 1 places listed): 0 listed lines hit, 15 lines in a named block, 13 OUTSIDE
+   OUTSIDE components/journey/journeyData.js:66 [one|3.answers.2] :: '偏印': 'Vision', '正印': 'Wisdom',
+   OUTSIDE content/archetypeSource.js:1488 [one|3.answers.4] :: { phrase: `Precision Turned Inward`,      desc: `The precision can turn on what you value, quietly asking whether a relationship is worthy of the standard that built it.`
+   OUTSIDE content/archetypeSource.js:405 [one|3.answers.4] :: tested: `Precision under scrutiny — doing exacting work while a standard watches. When legitimate authority sets the terms, your gift sharpens from "notice everything" to
+   OUTSIDE content/archetypeSource.js:686 [one|3.answers.4] :: chips: ["Evaluative", "Uncompromising", "Precision-first", "Self-sufficient", "Justice-oriented"],
+   OUTSIDE content/k2.js:576 [one|3.answers.4] :: fnReading: { catalyst: { define: 'As a catalyst, what flows in runs short and is weighed piece by piece. Little gets in by accident.', ledger: [{ word: 'Tests everything'
+   OUTSIDE content/metrics.js:132 [one|3.answers.3] :: "label": "Warmth",
+   OUTSIDE content/positions.js:651 [one|3.answers.1] :: reading: 'You love by providing, with the bills paid and food in the cupboard on ordinary days. Steadiness is how you feel safe, and you want a partner who values upkeep 
+   OUTSIDE content/reading/readingContent.js:25 [one|3.answers.4] :: 'Precision is how you show care, even when it reads as cool.',
+   OUTSIDE content/selfReportContent.js:105 [one|3.answers.1] :: Earth: `Your catalyst is Earth: when this season stalls, add ground — a routine kept, a promise made structural. Steadiness is the medicine your chart reaches for.`,
+   OUTSIDE content/selfReportContent.js:106 [one|3.answers.4] :: Metal: `Your catalyst is Metal: when this season stalls, refine — cut one thing, finish one thing, raise one standard. Precision is the medicine your chart reaches for.`,
+   OUTSIDE contract/archetypeSchema.js:211 [one|3.answers.4] :: example: 'Precision before intention · An edge is never given — it is forged.',
+   OUTSIDE contract/archetypeSchema.js:259 [one|3.answers.4] :: example: ['Evaluative', 'Uncompromising', 'Precision-first', 'Self-sufficient', 'Justice-oriented'],
+   OUTSIDE styles/tokens.jsx:86 [one|3.answers.4] :: essence: 'Precision before intention',
+## code.ChartResonanceScreen.confNote (3 units, 3 distinct words, 1 places listed): 0 listed lines hit, 3 lines in a named block, 0 OUTSIDE
+## code.ChartResonanceScreen.result_templates (2 units, 2 distinct words, 2 places listed): 2 listed lines hit, 0 lines in a named block, 0 OUTSIDE
+TOTAL OUTSIDE: 677 (185 files read, 15 of them generated or dev)

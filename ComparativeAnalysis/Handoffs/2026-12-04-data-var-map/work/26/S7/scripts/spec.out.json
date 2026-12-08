@@ -56,6 +56,7 @@
      "chapter_short": "Early Chapter",
      "chapter_word": "Early",
      "life": "your first home",
+     "life_draft": "the family you came from",
      "age_span": "birth to 15",
      "age_span_dash": "birth–15",
      "age_span_worded": "birth to 15",
@@ -67,6 +68,7 @@
      "chapter_short": "Rising Chapter",
      "chapter_word": "Rising",
      "life": "your work",
+     "life_draft": "your work",
      "age_span": "16 to 34",
      "age_span_dash": "16–34",
      "age_span_worded": "ages 16 to 34",
@@ -78,6 +80,7 @@
      "chapter_short": "Home Chapter",
      "chapter_word": "Home",
      "life": "your home and partner",
+     "life_draft": "your home and partnership",
      "age_span": "35 to 47",
      "age_span_dash": "35–47",
      "age_span_worded": "ages 35 to 47",
@@ -89,6 +92,7 @@
      "chapter_short": "Late Chapter",
      "chapter_word": "Late",
      "life": "the people after you",
+     "life_draft": "the people after you",
      "age_span": "48 on",
      "age_span_dash": "48 on",
      "age_span_worded": "from age 48",
@@ -237,13 +241,14 @@
     "components/reading/chaptersResolve.js:26",
     "components/journey/DepthViews.jsx:26",
     "engine/almanac/index.js:32",
+    "components/reading/depthResolve.js:54",
     "components/reading/domainsResolve.js:45",
     "components/journey/DepthViews.jsx:27",
     "components/journey/DepthViews.jsx:29",
     "components/journey/ChaptersViews.jsx:211"
    ],
    "fills": {},
-   "note": "Nine forms a gate, one for each spelling the code types. name: the gate (positions.js GATES). chapter: its chapter with The (positions.js CHAPTERS). chapter_short: the chapter with no The (CHAPTER of chaptersResolve.js and depthResolve.js). chapter_word: the one word of the chapter (DepthViews.jsx GATE_NAME, the strip of GuidanceHub.jsx). life: the part of life the gate stands for (engine/almanac/index.js GATE_LIFE). age_span: the ages of the gate in words (domainsResolve.js GATE_SPAN). age_span_dash: the ages with a dash (DepthViews.jsx GATE_AGES). age_span_worded: the ages said as ages (DepthViews.jsx GATE_AGES_WORDED). age_span_head: the ages as a heading (ChaptersViews.jsx AGE_SPAN). The engine keeps the four keys (year, month, day, hour)."
+   "note": "Ten forms a gate, one for each spelling the code types. name: the gate (positions.js GATES). chapter: its chapter with The (positions.js CHAPTERS). chapter_short: the chapter with no The (CHAPTER of chaptersResolve.js and depthResolve.js). chapter_word: the one word of the chapter (DepthViews.jsx GATE_NAME, the strip of GuidanceHub.jsx). life: the part of life the gate stands for (engine/almanac/index.js GATE_LIFE). life_draft: the part of life as the draft line of a bond says it (depthResolve.js GATE_LIFE, read only where a bond has no written unit: the same words for the month and the hour, its own for the year and the day). age_span: the ages of the gate in words (domainsResolve.js GATE_SPAN). age_span_dash: the ages with a dash (DepthViews.jsx GATE_AGES). age_span_worded: the ages said as ages (DepthViews.jsx GATE_AGES_WORDED). age_span_head: the ages as a heading (ChaptersViews.jsx AGE_SPAN). The engine keeps the four keys (year, month, day, hour)."
   },
   {
    "file": "00_NAMED/POLE/poles.json",
@@ -405,9 +410,29 @@
     "note": "chapter_word, the same four words in the strip of the four chapters"
    },
    {
+    "place": "components/journey/GuidanceHub.jsx:40",
+    "name": "",
+    "note": "chapter_word, the four words in the regular expression that reads the word out of a chapter name, and Rising when the name holds none"
+   },
+   {
+    "place": "components/journey/ChaptersViews.jsx:145",
+    "name": "",
+    "note": "chapter_word, the four words in the regular expression that reads the word out of a chapter name"
+   },
+   {
+    "place": "components/journey/ChaptersViews.jsx:208",
+    "name": "",
+    "note": "chapter_word, the four words in the regular expression that reads the word out of a chapter name"
+   },
+   {
     "place": "engine/almanac/index.js:32",
     "name": "GATE_LIFE",
     "note": "life"
+   },
+   {
+    "place": "components/reading/depthResolve.js:54",
+    "name": "GATE_LIFE",
+    "note": "life_draft"
    },
    {
     "place": "components/reading/domainsResolve.js:45",
@@ -442,14 +467,234 @@
     "note": "word, the same three words for the wheel"
    },
    {
+    "place": "components/journey/BlueprintFigures.jsx:161",
+    "name": "",
+    "note": "word: Grow"
+   },
+   {
+    "place": "components/journey/BlueprintFigures.jsx:162",
+    "name": "",
+    "note": "word: Release"
+   },
+   {
+    "place": "components/journey/ChaptersViews.jsx:253",
+    "name": "",
+    "note": "word: Grow"
+   },
+   {
+    "place": "components/journey/EnergyJourney.jsx:39",
+    "name": "",
+    "note": "word: Keep, Release, Grow"
+   },
+   {
+    "place": "components/journey/EnergyJourney.jsx:44",
+    "name": "",
+    "note": "word: Release, Grow, Keep. button: Release it, Grow it"
+   },
+   {
+    "place": "components/journey/EnergyJourney.jsx:325",
+    "name": "",
+    "note": "word: Release, Grow"
+   },
+   {
+    "place": "components/journey/EnergyJourney.jsx:380",
+    "name": "",
+    "note": "word: Release, Grow"
+   },
+   {
     "place": "components/journey/JourneyStage.jsx:518",
     "name": "",
-    "note": "word, Release on the result pill"
+    "note": "word: Release"
    },
    {
     "place": "components/journey/JourneyStage.jsx:519",
     "name": "",
-    "note": "word, Grow on the result pill"
+    "note": "word: Grow"
+   },
+   {
+    "place": "components/journey/JourneyStage.jsx:977",
+    "name": "",
+    "note": "word: Grow"
+   },
+   {
+    "place": "components/journey/JourneyStage.jsx:978",
+    "name": "",
+    "note": "word: Release"
+   },
+   {
+    "place": "components/journey/JourneyStage.jsx:1278",
+    "name": "",
+    "note": "word: Release"
+   },
+   {
+    "place": "components/journey/JourneyStage.jsx:1280",
+    "name": "",
+    "note": "word: Grow"
+   },
+   {
+    "place": "components/journey/JourneyStage.jsx:1846",
+    "name": "",
+    "note": "word: Release"
+   },
+   {
+    "place": "components/journey/JourneyStage.jsx:1847",
+    "name": "",
+    "note": "word: Grow"
+   },
+   {
+    "place": "components/journey/JourneyStage.jsx:1851",
+    "name": "",
+    "note": "word: Keep"
+   },
+   {
+    "place": "components/journey/JourneyStage.jsx:1900",
+    "name": "",
+    "note": "word: Grow"
+   },
+   {
+    "place": "components/journey/JourneyStage.jsx:1914",
+    "name": "",
+    "note": "word: Release"
+   },
+   {
+    "place": "components/journey/MergedViews.jsx:228",
+    "name": "",
+    "note": "word: Grow, Keep. button: Grow it"
+   },
+   {
+    "place": "components/journey/MergedViews.jsx:331",
+    "name": "",
+    "note": "word: Release"
+   },
+   {
+    "place": "components/journey/MergedViews.jsx:333",
+    "name": "",
+    "note": "word: Grow"
+   },
+   {
+    "place": "components/journey/MergedViews.jsx:470",
+    "name": "",
+    "note": "word: Grow"
+   },
+   {
+    "place": "components/journey/MergedViews.jsx:471",
+    "name": "",
+    "note": "word: Release"
+   },
+   {
+    "place": "components/journey/MergedViews.jsx:532",
+    "name": "",
+    "note": "word: Release, Grow, Keep"
+   },
+   {
+    "place": "components/journey/MergedViews.jsx:534",
+    "name": "",
+    "note": "word: Keep"
+   },
+   {
+    "place": "components/journey/MergedViews.jsx:535",
+    "name": "",
+    "note": "word: Release, Grow"
+   },
+   {
+    "place": "components/journey/RunSequence.jsx:282",
+    "name": "",
+    "note": "word: Grow"
+   },
+   {
+    "place": "components/journey/RunSequence.jsx:295",
+    "name": "",
+    "note": "word: Release"
+   },
+   {
+    "place": "components/journey/V5Views.jsx:96",
+    "name": "",
+    "note": "word: Keep"
+   },
+   {
+    "place": "components/journey/V5Views.jsx:99",
+    "name": "",
+    "note": "word: Release"
+   },
+   {
+    "place": "components/journey/V5Views.jsx:100",
+    "name": "",
+    "note": "word: Grow"
+   },
+   {
+    "place": "components/journey/V5Views.jsx:121",
+    "name": "",
+    "note": "button: Release it, Grow it"
+   },
+   {
+    "place": "components/journey/V5Views.jsx:131",
+    "name": "",
+    "note": "word: Release"
+   },
+   {
+    "place": "components/journey/V5Views.jsx:132",
+    "name": "",
+    "note": "word: Grow"
+   },
+   {
+    "place": "components/journey/WheelMotion.jsx:183",
+    "name": "",
+    "note": "word: Release"
+   },
+   {
+    "place": "components/journey/WheelMotion.jsx:185",
+    "name": "",
+    "note": "word: Keep"
+   },
+   {
+    "place": "components/journey/WheelMotion.jsx:186",
+    "name": "",
+    "note": "word: Grow"
+   },
+   {
+    "place": "components/journey/journeyData.js:280",
+    "name": "",
+    "note": "word: Grow"
+   },
+   {
+    "place": "components/journey/journeyData.js:281",
+    "name": "",
+    "note": "word: Release"
+   },
+   {
+    "place": "components/journey/journeyData.js:510",
+    "name": "",
+    "note": "word: Release"
+   },
+   {
+    "place": "components/journey/journeyData.js:511",
+    "name": "",
+    "note": "word: Grow"
+   },
+   {
+    "place": "components/journey/journeyData.js:512",
+    "name": "",
+    "note": "word: Grow"
+   },
+   {
+    "place": "components/reading/ReadingDayMasterCard.jsx:27",
+    "name": "",
+    "note": "word: Release"
+   },
+   {
+    "place": "components/reading/ReadingDayMasterCard.jsx:28",
+    "name": "",
+    "note": "word: Grow"
+   },
+   {
+    "place": "components/reading/ReadingDayMasterCard.jsx:140",
+    "name": "",
+    "note": "word: Grow"
+   },
+   {
+    "place": "components/reading/ReadingDayMasterCard.jsx:141",
+    "name": "",
+    "note": "word: Release"
    }
   ],
   "code.AlmanacViews.energy_row": [
@@ -494,6 +739,11 @@
     "place": "engine/almanac/index.js:29",
     "name": "DOMAINS",
     "note": "the same eight names, what the Almanac reads"
+   },
+   {
+    "place": "components/journey/EnergyJourney.jsx:137",
+    "name": "ALL",
+    "note": "the same eight names, the list the energy page prints its row of domains from"
    }
   ],
   "code.domainsResolve.OWN": [

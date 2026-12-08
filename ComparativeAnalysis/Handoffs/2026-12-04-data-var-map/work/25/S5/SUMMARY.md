@@ -52,6 +52,8 @@ These words live only in code, and the map never counted them as variable words.
 - `Elementum_App/src/components/journey/V5Views.jsx:173` and `Elementum_App/src/components/journey/DepthViews.jsx:135`: after "You are in your {chapter}" (named in the `source.also` of `code.JourneyStage.v5Next`), the decade clause " · {a or an} {persona} decade".
 - `Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx:148`: "The {animal} Hour", the result title on the live build. The page note says it is not drawn, which holds under DP2 only.
 - The word sheet's labels (Core, Grow, Release, Seat, Gate, Decade, Star) stay in code as fixed labels of the page. J1 owns JourneyStage.jsx, which holds DEPTH_WORDS, so the J1 switch has to cover `code.journeyData.words_sheet` too. Its list does not name it today. The lock on `words_sheet` holds until R7 and J1 both take their places out of `source.also`.
+- `Elementum_App/src/components/journey/V5Views.jsx:259, 262, 265, 273`: the labels around the AcrossChart lines: "{NAME} ACROSS YOUR CHART" (259), "When it comes" (262), "Age" (265, under DP2), "When it returns" (273). (Added by the R3 mend, from the check: 25check/CHECK.md, should fix 2.)
+- `Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx:99 to 107, 118, 144`: the hour finder's eyebrow "Chart Resonance" (99), its title "Discover your birth hour" (100), its opening paragraph (101 to 106), "Begin →" (107), "{n} of {N}" (118) and the eyebrow "Your hour resonates with" (144). (Added by the R3 mend, from the check: 25check/CHECK.md, should fix 2.)
 
 ## Not done, or weak
 

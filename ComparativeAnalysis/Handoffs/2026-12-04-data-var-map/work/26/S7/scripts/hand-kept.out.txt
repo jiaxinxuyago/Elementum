@@ -1,0 +1,25 @@
+variables.json: 10 records differ from 1482a04d (exactly the 10 of S7), 349 are the base's.
+  code.chartDepth.STRUCTURE_NAME: source, flags, flag_note, notes, lock_base
+  code.positions.GATES: name, forms, units, written, source, flags, flag_note, notes, lock_base
+  code.MergedViews.pillOf: name, forms, form_axis, units, written, source, flags, flag_note, notes, lock_base
+  code.AlmanacViews.energy_row: units, written, source, flags, flag_note, notes, units_reason, members_beside_axis, lock_base
+  code.positions.DOMAIN_TAXONOMY: source, flags, flag_note, notes, lock_base
+  code.domainsResolve.OWN: source, flags, flag_note, notes, lock_base
+  code.depthResolve.statusLabel: source, flags, flag_note, notes, lock_base
+  code.depthResolve.need_label: name, forms, units, units_reason, written, source, flags, flag_note, notes, members_beside_axis, written_unreachable, written_unreachable_cells, lock_base
+  code.depthResolve.bond_label: forms, form_axis, units, written, source, flags, flag_note, notes, units_reason, lock_base
+  code.BlueprintFigures.TIE_ZH: units, units_reason, written, source, flags, flag_note, notes, lock_base
+files changed against 1482a04d: 75
+  14 axis card (map tool)
+  21 by_variable page (twin tool)
+  1 content file (content tool)
+  1 datamap README
+  1 dev map copy (map tool)
+  6 document of the map (map tool)
+  7 md twin of S7 (twin tool), new
+  10 placeholder template (map tool)
+  4 record or index of the tools
+  7 station file of S7, new
+  2 tool rule
+  1 variables.json
+PASS

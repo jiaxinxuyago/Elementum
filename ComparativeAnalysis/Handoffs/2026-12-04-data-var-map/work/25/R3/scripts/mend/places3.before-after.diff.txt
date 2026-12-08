@@ -1,0 +1,13 @@
+10d9
+<    OUTSIDE components/journey/JourneyStage.jsx:841 [one|-] :: <span className="idg-t"><b>{m.core.name}</b> is your <b>{fnNoun(m.core)}</b> · it runs <span className="role-pill cond" role="button" tabIndex={0} onClick={(e) => { e.sto
+12,13d10
+<    OUTSIDE components/journey/JourneyStage.jsx:856 [one|-] :: <span className="crmain"><span className="ik-phrase"><b className="ik-el">{r.name}</b><span className="ik-is">is your</span><b className="ik-rel">{fnNoun(r)}{r.isCore && 
+<    OUTSIDE components/journey/JourneyStage.jsx:864 [one|-] :: <span className="crmain"><span className="ik-phrase"><b className="ik-el">{r.name}</b><span className="ik-is">is your</span><b className="ik-rel">{fnNoun(r)}{r.isCore && 
+507,510d503
+<    OUTSIDE engine/depth/stars.js:104 [kongwang|en, kongwang|zh] :: for (const g of ['year', 'month', 'hour']) if (!(hourUnknown && g === 'hour') && vd.includes(p[g].branch)) out.push({ id: 'kongwang', zh: '空亡', en: 'the Empty Seat', kind
+<    OUTSIDE engine/depth/stars.js:115 [kongwang|en, kongwang|zh] :: if (voidOf(p.day).includes(pillar.branch)) out.push({ id: 'kongwang', zh: '空亡', en: 'the Empty Seat', kind: 'test', base: 'dayPillar', natal: natal.has('kongwang') });
+<    OUTSIDE components/journey/MergedViews.jsx:444 [one|-] :: <p className="mg-you">For you, Body is <b>{g.body}</b> and Mind is <b>{g.mind}</b>.</p>
+<    OUTSIDE components/reading/ReadingDayMasterCard.jsx:121 [one|-] :: <p className="cr-you">For you, Body is <b>{run.body}</b> and Mind is <b>{run.mind}</b>.</p>
+672,673d664
+<    OUTSIDE components/dashboard/almanac/AlmanacViews.jsx:483 [one|brings, one|none, one|trace] :: <span className="al-t" style={{ fontSize: 13 }}>{m.season.map((s) => s.el).join(' and ')}. {m.season.some((s) => s.state === 'met') ? 'This month brings it.' : m.season.s
+<    OUTSIDE components/dashboard/almanac/AlmanacViews.jsx:557 [one|-] :: {!full && tier !== 'free' ? <Lock tier="Advisor" what={`The whole of ${String(y.name).replace(/^The /, 'the ')}, with its turning points and its two signs, opens with Adv

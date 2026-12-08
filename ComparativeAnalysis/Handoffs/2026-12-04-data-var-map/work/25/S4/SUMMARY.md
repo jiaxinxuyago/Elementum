@@ -57,6 +57,7 @@ The four map steps (map exit 0, twins, map again wrote 0, `--check` exit 0), no 
 - `Elementum_App/src/components/dashboard/almanac/AlmanacViews.jsx:330`, `WHO`: "today", "this month", "this year" (the {when} of also_touched.all_quiet, and line 363).
 - `Elementum_App/src/components/dashboard/almanac/AlmanacMonthB1.jsx:163`, the tile aria-label tail ". Read each part".
 - The relation row aria tails: `components/journey/RunSequence.jsx:93` ". Open its page", `components/journey/EnergyJourney.jsx:247` ". Read what it means in you", `components/reading/ReadingDayMasterCard.jsx:35` ", open its reading".
+- `Elementum_App/src/components/dashboard/almanac/almanacResolve.js:189`: "A" or "An", the {A} of `ahead.year`, picked by the first letter of the element name. (Added by the R3 mend, from the check: 25check/CHECK.md, should fix 2.)
 
 ## Weak
 

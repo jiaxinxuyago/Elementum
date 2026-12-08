@@ -92,6 +92,9 @@ No variable on main had its source in a 00_ folder. `recount.mjs` skipped those 
 - `components/journey/BlueprintFigures.jsx:26` TIE_WORD: the verbs of a bond kind on the gates figure (title), keyed by bond kind (frame, selfpunish), not TIE.
 - `engine/compatMetrics.js:135` NUM and nSeats: the number words that fill {Number} and {seats} of the lasting frames.
 - `components/dashboard/CodexScreen.jsx:52, 121`: "Yin" and "Yang", the value of {polarity}.
+- `components/dashboard/almanac/AlmanacDayB1.jsx:333`: the Codex door note "The ten gods". The station holds four door notes (`code.AlmanacViews.CODEX_NOTE`). This fifth one is typed at the door and counted nowhere. (Added by the R3 mend, from the check: 25check/CHECK.md, should fix 2.)
+- The door label "The terms, in the Codex": `components/dashboard/almanac/AlmanacViews.jsx:369` and `:572`, `components/dashboard/almanac/AlmanacYearB2.jsx:146`, `components/dashboard/almanac/AlmanacDayB1.jsx:333`, `components/dashboard/tabs/CompatB1.jsx:342`, `components/journey/DepthViews.jsx:59`. (Added by the R3 mend, from the check: 25check/CHECK.md, should fix 2.)
+- `components/journey/MetricBars.jsx:62, 66`: "HOW YOUR {FN} MEASURES" (62) and the " or " that joins the two ends of a thread (66). (Added by the R3 mend, from the check: 25check/CHECK.md, should fix 2.)
 
 ## Not done, or weak
 

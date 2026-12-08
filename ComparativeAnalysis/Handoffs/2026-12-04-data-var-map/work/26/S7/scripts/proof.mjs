@@ -85,7 +85,14 @@ gateTable(constOf(DV, 'GATE_NAME'), 'chapter_word', 'DepthViews.jsx GATE_NAME');
   const lit = `[${G.map((g) => `'${unit(V_GATE, g, 'chapter_word')}'`).join(', ')}].map(`;
   checked.tables++; if (text('components/journey/GuidanceHub.jsx').split(lit).length !== 2) fail(`GuidanceHub.jsx does not hold ${lit} once`);
 }
-gateTable(almanac.GATE_LIFE, 'life', 'engine/almanac/index.js GATE_LIFE');
+gateTable(almanac.GATE_LIFE, 'life', 'engine/almanac/index.js GATE_LIFE'); gateTable(constOf(DR, 'GATE_LIFE'), 'life_draft', 'depthResolve.js GATE_LIFE');
+{ // the regular expression that reads the chapter word out of a chapter name: once in GuidanceHub.jsx (with the month's word when none is found), twice in ChaptersViews.jsx
+  const re = `/${G.map((g) => unit(V_GATE, g, 'chapter_word')).join('|')}/`;
+  checked.tables += 3;
+  if (text('components/journey/GuidanceHub.jsx').split(re).length !== 2) fail(`GuidanceHub.jsx does not hold ${re} once`);
+  if (!text('components/journey/GuidanceHub.jsx').includes(`${re}) || ['${unit(V_GATE, 'month', 'chapter_word')}'])`)) fail('GuidanceHub.jsx: the word when a chapter name holds none');
+  if (text('components/journey/ChaptersViews.jsx').split(re).length !== 3) fail(`ChaptersViews.jsx does not hold ${re} twice`);
+}
 gateTable(domainsResolve.GATE_SPAN, 'age_span', 'domainsResolve.js GATE_SPAN');
 gateTable(constOf(DV, 'GATE_AGES'), 'age_span_dash', 'DepthViews.jsx GATE_AGES'); gateTable(constOf(DV, 'GATE_AGES_WORDED'), 'age_span_worded', 'DepthViews.jsx GATE_AGES_WORDED');
 gateTable(constOf('components/journey/ChaptersViews.jsx', 'AGE_SPAN'), 'age_span_head', 'ChaptersViews.jsx AGE_SPAN');
