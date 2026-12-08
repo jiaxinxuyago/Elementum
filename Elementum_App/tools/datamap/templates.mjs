@@ -21,6 +21,10 @@
 //                the map, owner Q36). Nothing is to write for it yet. `value` is "" and a writer's value is kept.
 // A pointer to a line that is written and that no reader reaches carries `out_of_reach`: a line written for a cell
 // that is not a member of the axis, or a cell the map names under written_unreachable_cells.
+// A variable can hold lines a reader does reach that no member of its axis keys (the rank words of a season need, which
+// are the same for every state). The record names each such member and why under `members_beside_axis` (word: why).
+// A line whose key starts with that word is a pointer on that member, in reach, and the rest of its key is its form
+// (B26 S7).
 //
 // Who owns what. The map owns the structure and a writer owns the values. The tool makes a missing
 // template, adds a missing slot and writes the pointers again. It never changes or removes a value a
@@ -361,11 +365,16 @@ function slotsOf(v, axis, ctx, frozen = null) {
     }
     return out
   }
+  // A member the record names beside the axis (members_beside_axis: word -> why, B26 S7): a line whose key starts with
+  // the word is a line of that member, which a reader reaches, and what is left of the key is its form.
+  const beside = v.members_beside_axis && typeof v.members_beside_axis === 'object' ? v.members_beside_axis : {}
+  const isBeside = (m) => typeof m === 'string' && Object.hasOwn(beside, m)
   for (const l of frozen ? [] : linesOfVariable(v, claims, st)) {
     const toks = cutDots(l.tokens)
     const sign = per ? toks.find((t) => SIGN.test(t)) || null : null
     if (sign) signs.add(sign)
     const rest = per ? toks.filter((t) => !SIGN.test(t)) : toks
+    if (isBeside(rest[0])) { placed.push({ l, sign, member: rest[0], heads: null, words: withItems(rest, l.items).join('.'), residue: withItems(rest.slice(1), l.items).join('.') }); continue }
     const hit = sorter && members.length ? sorter(rest) : null
     if (!hit || !hit.member) unsorted++
     placed.push({ l, sign, member: hit ? hit.member : null, heads: hit ? hit.heads : null, words: withItems(rest, l.items).join('.'), residue: withItems(hit ? hit.rest : rest, l.items).join('.') })
@@ -427,7 +436,7 @@ function slotsOf(v, axis, ctx, frozen = null) {
   // The cells of a member, named by the words of the keys that are not the member (the form, the alternate), when
   // the station spells exactly as many as the map counts for one member.
   // (both lists are put in one fixed order, so the names do not turn on the order of the lines in a station file)
-  const spelled = [...new Set(placed.filter((p) => p.member).map((p) => p.residue))].sort()
+  const spelled = [...new Set(placed.filter((p) => p.member && !isBeside(p.member)).map((p) => p.residue))].sort()
   const namedCells = placed.length && spelled.length === forms.length * alts.length ? spelled : null
   const planned = !placed.length ? forms.flatMap((f) => alts.map((a) => cellName(f, a))) : null
   const signList = per ? writtenSigns : [null]
@@ -461,9 +470,11 @@ function slotsOf(v, axis, ctx, frozen = null) {
   }
   // A line written for a cell the axis does not list still gets a member: the words of its key, less a form the
   // lines of the listed members end in (mind.even.a reads member mind.even, form a). It stays out of reach (B29).
-  const endings = [...new Set(placed.filter((x) => x.member && x.residue).map((x) => x.residue))].sort((a, b) => b.length - a.length)
+  const endings = [...new Set(placed.filter((x) => x.member && x.residue && !isBeside(x.member)).map((x) => x.residue))].sort((a, b) => b.length - a.length)
   const listed = new Set(members)
   for (const p of placed.filter((x) => !x.member || !listed.has(x.member))) {
+    // a member the record names beside the axis: in reach, but for a cell the map names under written_unreachable_cells
+    if (isBeside(p.member)) { slots.push(pointer(p, outOf(p))); continue }
     if (!frozen && !p.member && p.words) {
       const end = endings.find((r) => p.words.endsWith(`.${r}`))
       p.member = end ? p.words.slice(0, -end.length - 1) : p.words
@@ -543,6 +554,7 @@ function templateOf(v, axis, folder, ctx, frozen = null) {
     },
     variable: { id: v.id, name: v.name, type: v.type, status: v.status },
     axis: { id: axis.id, display: axis.display || axis.id, name: axis.name || '', count: axis.count, folder: `${AXIS_JSON}/${folder}/` },
+    ...(v.members_beside_axis ? { members_beside_axis: v.members_beside_axis } : {}),
     forms: { count: v.forms, axis: v.form_axis || null, names: formNames(v, map).filter(Boolean) },
     alternates: { count: v.alternates, names: alternateNames(v, map).filter(Boolean) },
     ...(v.per ? { each_year_sign: { axis: v.per, signs_written: v.per_signs_written || [], ...(made.due_sign ? { sign_due_next: made.due_sign, slots_of_the_sign_due: made.due_slots, to_write_for_the_sign_due: dueOfSign(v) } : {}), due_next: v.per_due_next || '', note: made.due_sign ? `The lines are written again for each year sign. The slots here are the lines of the signs written so far (${(v.per_signs_written || []).join(', ') || 'none'}), each a pointer, and the cells of the sign due next (${made.due_sign}), each an empty slot. The due sign has the same cells as ${(v.per_signs_written || []).slice(-1)[0] || 'a written sign'}. When its lines are in the station, the map names them as written and names the sign after it.${v.to_write ? ` Not every cell of a sign is reached. ${v.to_write_note || ''} The map does not name the cells ${made.due_sign} reaches, so every cell has a slot.` : ''}` : 'The lines are written again for each year sign. The slots here are the lines of the signs written so far. The map names no sign as due next, so a new sign adds its slots when its lines are in the station.' } } : {}),
@@ -561,6 +573,7 @@ function templateOf(v, axis, folder, ctx, frozen = null) {
         notDueOf(v) ? `to_write is the need of the member due next, ${v.member_due_next}. The other ${n(notDueOf(v))} units missing are not due yet (owner Q36).` : '',
         v.per ? `units is the need of one year sign, and written is the count over every sign written.${dueOfSign(v) ? ` to_write is the need of the sign due next, ${v.per_next_sign}.` : ''}` : '',
         made.missing ? `${n(made.missing)} of the lines the map counts as written ${made.missing === 1 ? 'is' : 'are'} not in the station today.` : '',
+        v.members_beside_axis ? `${made.slots.filter((x) => x.state === 'pointer' && Object.hasOwn(v.members_beside_axis, x.member)).length} of the lines sit on ${Object.keys(v.members_beside_axis).length === 1 ? 'a member' : 'members'} beside the axis (${Object.keys(v.members_beside_axis).join(', ')}): no member of ${axis.display || axis.id} keys them. The map names each and why (members_beside_axis).` : '',
         (v.cells_with_no_line || []).length ? `${v.cells_with_no_line.length} ${v.cells_with_no_line.length === 1 ? 'cell holds' : 'cells hold'} no line by design. The map names ${v.cells_with_no_line.length === 1 ? 'it' : 'them'}.` : '',
       ].filter(Boolean).join(' '),
     },

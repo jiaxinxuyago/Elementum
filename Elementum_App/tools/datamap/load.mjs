@@ -235,7 +235,8 @@ export function loadMap(opts = {}) {
       if (v.units !== 0 || v.written !== 0) fail('units arithmetic', `${i}: a derived fact has 0 units`)
     } else if (v.units !== prod && !(v.units_reason || '').trim()) fail('units arithmetic', `${i}: ${v.units} is not ${v.count} × ${v.forms} × ${v.alternates} and it has no units_reason`)
     else if (v.units === prod && 'units_reason' in v) fail('units arithmetic', `${i}: units_reason on units that equal the product`)
-    if (v.units > prod && v.forms === 1 && v.type !== 'derived' && !v.flags.includes('COUNT_UNPROVEN')) fail('units arithmetic', `${i}: ${v.units} is above ${v.count} × ${v.forms} × ${v.alternates} with forms 1`)
+    // (a variable that names members beside the axis holds their lines above the product of the axis members)
+    if (v.units > prod && v.forms === 1 && v.type !== 'derived' && !v.flags.includes('COUNT_UNPROVEN') && !('members_beside_axis' in v)) fail('units arithmetic', `${i}: ${v.units} is above ${v.count} × ${v.forms} × ${v.alternates} with forms 1`)
     if (v.alternates > 1 && v.forms > 1 && !v.form_axis) fail('units arithmetic', `${i}: forms with no form axis`)
     const tw = v.to_write
     if (tw != null && (!Number.isInteger(tw) || !(tw > 0 && tw < v.count) || !v.to_write_note)) fail('to_write', `${i}: ${tw} against a count of ${v.count}, or no note that names the members left out`)
@@ -289,6 +290,13 @@ export function loadMap(opts = {}) {
     }
     ;(varsByAxis[v.axis] ||= []).push(v)
     if (!v.source || !v.source.kind) fail('no source', i)
+    // Members beside the axis (B26 S7): lines of the variable a reader reaches that no member of its axis keys. An
+    // object of word -> why, on a record whose source is the station. No word may read as a member of the axis.
+    if ('members_beside_axis' in v) {
+      const mb = v.members_beside_axis
+      const taken = new Set([...(ax.members || []).map(String), ...Object.values(ax.aliases || {}).flat().map(String)].map((x) => x.toLowerCase()))
+      if (!mb || typeof mb !== 'object' || Array.isArray(mb) || !Object.keys(mb).length || !v.source || v.source.kind !== 'station' || Object.entries(mb).some(([w, why]) => !/^[a-z][a-z0-9_]*$/.test(w) || taken.has(w) || typeof why !== 'string' || !why.trim())) fail('members_beside_axis', `${i}: an object of a word (lower case, not a member of ${v.axis}) to why, on a record whose source is the station`)
+    }
     if ('switched_from_code' in v && (typeof v.switched_from_code !== 'string' || !v.switched_from_code || !v.source || v.source.kind !== 'station')) fail('switched_from_code', `${i}: the batch that made the station the source (a string), on a record whose source is the station`)
     if ('lock_base' in v) {
       const lb = v.lock_base
