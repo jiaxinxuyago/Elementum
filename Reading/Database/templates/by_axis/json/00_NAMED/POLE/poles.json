@@ -1,0 +1,63 @@
+{
+  "$archetype": "poles",
+  "axis": "POLE",
+  "key": "poles",
+  "canonical_name": null,
+  "construct": "Grow, release, keep: the role word of an energy (pill), and the energy row of a period in the Almanac (energy_row). The station file of the class, beside its card (owner Q34, 7 December 2026).",
+  "candidate_note": "The words as the app code held them on 2026-12-08, moved by B26 S7. The app still reads them from code until the screen batch of each variable (source.also of the variable in Reading/Database/datamap/variables.json names each code place). Until then they are read-only in the md twin.",
+  "sources": [
+    "Reading/Database/datamap/variables.json",
+    "ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/BACKLOG.md (Q31, Q33, Q34, Q35)",
+    "ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/work/21/PLAN.md (S7)"
+  ],
+  "status_note": "LIVE · moved from code (B26 S7), still shown from code until its screen batch",
+  "candidates": {
+    "pill": {
+      "grow": {
+        "word": "Grow",
+        "button": "Grow it"
+      },
+      "release": {
+        "word": "Release",
+        "button": "Release it"
+      },
+      "keep": {
+        "word": "Keep",
+        "button": "Keep"
+      }
+    },
+    "energy_row": {
+      "grow": "you grow it",
+      "release": "you release it",
+      "keep": "you hold it even",
+      "row": {
+        "over": "{el}, over {gel}",
+        "under": "{gel} underneath"
+      }
+    }
+  },
+  "$provenance": [
+    {
+      "field": "pill",
+      "variable": "code.MergedViews.pillOf",
+      "adopted_from": "app code, the words as the app holds them on 2026-12-08: components/journey/MergedViews.jsx:227",
+      "date": "2026-12-08",
+      "ruling": "owner Q31, Q33 and Q34 (7 December 2026): every reading word has its station JSON as the one source, and a class with no station folder keeps its station JSON beside its card in its 00_ folder. Q35: the engine keeps its keys, the station holds the printed words. B26 batch S7 (work/21/PLAN.md). Read from the code by work/26/S7/scripts/write-station.mjs (spec.mjs), never retyped.",
+      "batch": "B26 S7",
+      "note": "word: the role word (Grow, Release, Keep). button: the word as a button says it (pillOf with it: the code adds \" it\" to Grow and Release, and Keep stays Keep). The pole keys (catalyst, friction, balanced) stay in the code: grow is catalyst, release is friction, keep is balanced (the other spellings of POLE in axes.json)."
+    },
+    {
+      "field": "energy_row",
+      "variable": "code.AlmanacViews.energy_row",
+      "adopted_from": "app code, the words as the app holds them on 2026-12-08: components/dashboard/almanac/AlmanacViews.jsx:279 · components/dashboard/almanac/AlmanacViews.jsx:382 · components/dashboard/almanac/AlmanacViews.jsx:279 · components/dashboard/almanac/AlmanacViews.jsx:280",
+      "date": "2026-12-08",
+      "ruling": "owner Q31, Q33 and Q34 (7 December 2026): every reading word has its station JSON as the one source, and a class with no station folder keeps its station JSON beside its card in its 00_ folder. Q35: the engine keeps its keys, the station holds the printed words. B26 batch S7 (work/21/PLAN.md). Read from the code by work/26/S7/scripts/write-station.mjs (spec.mjs), never retyped.",
+      "batch": "B26 S7",
+      "fills": {
+        "el": "the element of the energy the period carries",
+        "gel": "the element under it (the ground)"
+      },
+      "note": "grow, release, keep: what the reader does with the energy, by its sign (above 0 grow, below 0 release, 0 keep). row.over: the head of the row when the ground matches the energy. row.under: the head of the second row, the ground, when it does not match. The code keeps the glue: the head with no ground is the element alone, and the line under the head is the function, \" · \" and the phrase. The row is typed twice in AlmanacViews.jsx (the energy card and the Workings), the same words."
+    }
+  ]
+}

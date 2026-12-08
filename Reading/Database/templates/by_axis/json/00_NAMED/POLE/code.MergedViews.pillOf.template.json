@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.MergedViews.pillOf, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:507ad4349ce72ae7aef0ff127eff08702e0ec81c461da4540a2509753e17b8fc",
-  "seal_parts": "45128026dc78feed6dea11a5baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccbc3fce706ce50c610957973fe8248ad1590b36eec2285d393dae6e022250fed96492af07a06f81d374d511c332b6fa9d7a3c203d6991490ff519c4c8d57d6d42a2d5f16267f9d43ee0c7aa2276d7497af976de4e885b670cc0ebe5e055b061f86b890ae5d13b9579c48518ba8c92a7811b108ef6b7f79a9aebbf71b128993eb0b6f70c7b072383332fb3581ff4a5a069",
+  "seal": "sha256:6ad213e6313d71a795f76c11155ff411c0c03143f7579dbc831c0b4e01105569",
+  "seal_parts": "45128026dc78feed6dea11a5baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccbc3fce70d58ec53c0957973fe8248ad1590b36eec2285d393dae6e022250fed96492af07d2ca98509e8961ced5a3cbd74232d87d7a3c203d6991490ffa52db1f95af02a5d2808a2067f9d43ee0c7aa2276d7497a92631a1812ec5c5a7a2f21f02e3af34c71b66f614a0bb6795472e2ee28588d299f8625a38be7b2e01a3fdf91f7fbf6bc33ae60039ada6ed913f094e31e88c930a3190f986453648af47096e0241fe8d4c5d670c8946ad15368dccbaf1fdee47a44fdbb64a9b9bb1f838696ed8b090689cef8a98a0d16fae9954dea8d149d9534d2b7148646e88db1983eaf2ed04d5912337fc2cbf4d52c9e7eb86577ce6951599d4aafdd49591cb024dfccd3c35d1d93dc424774a25d3e01698b2267beee08bde2a1dd329eb32615018b7872b4e577a0c48518ba76d0955f2284d0beb7f79a9aebbf71b128993eb0b6f70c7b8dcca04128ed509791868217ed316670e1c9b9d880a42e68",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -14,7 +14,7 @@
   },
   "variable": {
     "id": "code.MergedViews.pillOf",
-    "name": "Role word of an energy (Grow, Release, Keep)",
+    "name": "Role word of an energy (Grow, Release, Keep), alone and on a button",
     "type": "text.vocab",
     "status": "live"
   },
@@ -26,31 +26,80 @@
     "folder": "Reading/Database/templates/by_axis/json/00_NAMED/POLE/"
   },
   "forms": {
-    "count": 1,
-    "axis": null,
-    "names": []
+    "count": 2,
+    "axis": "PART",
+    "names": [
+      "part 1",
+      "part 2"
+    ]
   },
   "alternates": {
     "count": 1,
     "names": []
   },
   "numbers_of_the_map": {
-    "cells": 3,
-    "units": 3,
-    "written": 3,
+    "cells": 6,
+    "units": 6,
+    "written": 6,
     "to_write": 0,
     "written_and_out_of_reach": 0,
     "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
   },
   "content_lives_today": {
-    "words": "Code: Elementum_App/src/components/journey/MergedViews.jsx, pillOf.",
+    "words": "The station file Reading/Database/templates/by_axis/json/00_NAMED/POLE/poles.json, key candidates.pill.",
     "source": {
-      "kind": "code",
-      "path": "components/journey/MergedViews.jsx",
-      "key": "pillOf",
+      "kind": "station",
+      "path": "00_NAMED/POLE/poles.json",
+      "key": "candidates.pill",
       "also": [
-        "components/journey/WheelMotion.jsx:69 VERB (the same three words for the wheel)",
-        "components/journey/JourneyStage.jsx:515 to 518 (the result pill)"
+        "components/journey/MergedViews.jsx:227 pillOf (word and button. The app reads this code copy until its B26 batch switches the screen.)",
+        "components/journey/WheelMotion.jsx:69 VERB (word, the same three words for the wheel)",
+        "components/journey/BlueprintFigures.jsx:161 (word: Grow)",
+        "components/journey/BlueprintFigures.jsx:162 (word: Release)",
+        "components/journey/ChaptersViews.jsx:253 (word: Grow)",
+        "components/journey/EnergyJourney.jsx:39 (word: Keep, Release, Grow)",
+        "components/journey/EnergyJourney.jsx:44 (word: Release, Grow, Keep. button: Release it, Grow it)",
+        "components/journey/EnergyJourney.jsx:325 (word: Release, Grow)",
+        "components/journey/EnergyJourney.jsx:380 (word: Release, Grow)",
+        "components/journey/JourneyStage.jsx:518 (word: Release)",
+        "components/journey/JourneyStage.jsx:519 (word: Grow)",
+        "components/journey/JourneyStage.jsx:977 (word: Grow)",
+        "components/journey/JourneyStage.jsx:978 (word: Release)",
+        "components/journey/JourneyStage.jsx:1278 (word: Release)",
+        "components/journey/JourneyStage.jsx:1280 (word: Grow)",
+        "components/journey/JourneyStage.jsx:1846 (word: Release)",
+        "components/journey/JourneyStage.jsx:1847 (word: Grow)",
+        "components/journey/JourneyStage.jsx:1851 (word: Keep)",
+        "components/journey/JourneyStage.jsx:1900 (word: Grow)",
+        "components/journey/JourneyStage.jsx:1914 (word: Release)",
+        "components/journey/MergedViews.jsx:228 (word: Grow, Keep. button: Grow it)",
+        "components/journey/MergedViews.jsx:331 (word: Release)",
+        "components/journey/MergedViews.jsx:333 (word: Grow)",
+        "components/journey/MergedViews.jsx:470 (word: Grow)",
+        "components/journey/MergedViews.jsx:471 (word: Release)",
+        "components/journey/MergedViews.jsx:532 (word: Release, Grow, Keep)",
+        "components/journey/MergedViews.jsx:534 (word: Keep)",
+        "components/journey/MergedViews.jsx:535 (word: Release, Grow)",
+        "components/journey/RunSequence.jsx:282 (word: Grow)",
+        "components/journey/RunSequence.jsx:295 (word: Release)",
+        "components/journey/V5Views.jsx:96 (word: Keep)",
+        "components/journey/V5Views.jsx:99 (word: Release)",
+        "components/journey/V5Views.jsx:100 (word: Grow)",
+        "components/journey/V5Views.jsx:121 (button: Release it, Grow it)",
+        "components/journey/V5Views.jsx:131 (word: Release)",
+        "components/journey/V5Views.jsx:132 (word: Grow)",
+        "components/journey/WheelMotion.jsx:183 (word: Release)",
+        "components/journey/WheelMotion.jsx:185 (word: Keep)",
+        "components/journey/WheelMotion.jsx:186 (word: Grow)",
+        "components/journey/journeyData.js:280 (word: Grow)",
+        "components/journey/journeyData.js:281 (word: Release)",
+        "components/journey/journeyData.js:510 (word: Release)",
+        "components/journey/journeyData.js:511 (word: Grow)",
+        "components/journey/journeyData.js:512 (word: Grow)",
+        "components/reading/ReadingDayMasterCard.jsx:27 (word: Release)",
+        "components/reading/ReadingDayMasterCard.jsx:28 (word: Grow)",
+        "components/reading/ReadingDayMasterCard.jsx:140 (word: Grow)",
+        "components/reading/ReadingDayMasterCard.jsx:141 (word: Release)"
       ]
     }
   },
@@ -58,16 +107,19 @@
     "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
   },
   "slot_count": {
-    "slots": 3,
-    "pointer": 3,
+    "slots": 6,
+    "pointer": 6,
     "computed": 0,
     "to_write": 0,
     "unreachable": 0
   },
   "slots_listed": "by member",
   "slots": [
-    {"slot":"grow","member":"grow","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/journey/MergedViews.jsx","key":"pillOf","entry":"grow"}},
-    {"slot":"release","member":"release","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/journey/MergedViews.jsx","key":"pillOf","entry":"release"}},
-    {"slot":"keep","member":"keep","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/journey/MergedViews.jsx","key":"pillOf","entry":"keep"}}
+    {"slot":"pill.grow.word","member":"grow","form":"word","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/POLE/poles.json","key":"candidates.pill.grow.word"}},
+    {"slot":"pill.grow.button","member":"grow","form":"button","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/POLE/poles.json","key":"candidates.pill.grow.button"}},
+    {"slot":"pill.release.word","member":"release","form":"word","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/POLE/poles.json","key":"candidates.pill.release.word"}},
+    {"slot":"pill.release.button","member":"release","form":"button","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/POLE/poles.json","key":"candidates.pill.release.button"}},
+    {"slot":"pill.keep.word","member":"keep","form":"word","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/POLE/poles.json","key":"candidates.pill.keep.word"}},
+    {"slot":"pill.keep.button","member":"keep","form":"button","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/POLE/poles.json","key":"candidates.pill.keep.button"}}
   ]
 }

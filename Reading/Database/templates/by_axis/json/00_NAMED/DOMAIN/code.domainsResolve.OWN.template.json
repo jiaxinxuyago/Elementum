@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.domainsResolve.OWN, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:455d84ff742144cd597ed08a18717874eaaa5a6f16784cd77921ba6b6c35b8eb",
-  "seal_parts": "92c0d622dc78feed38a2a9cabaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc002a9f4342f48e690957973fe8248ad1f4d1fcdb5f11cbee8bd74524d9fecc86489b0f3aa06f81d374d511c332b6fa9d7a3c203d6991490f3efab8616dcc872824b039d867f9d43ee0c7aa2276d7497a054b833a885b670ce38d559370dff280c48518ba46b83df0f94c7ffab7f79a9aebbf71b128993eb0b6f70c7b411d112211cb53cfc95d2b6a15300b482acfb55a0d12a7eb3a8a9d97248080ce",
+  "seal": "sha256:d4e0c73e7082aec40653f3745d498320d3350db1b5cdbb4ba3716ca87d4db17a",
+  "seal_parts": "92c0d622dc78feed38a2a9cabaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc002a9f4342f48e690957973fe8248ad1f4d1fcdb5f11cbee8bd74524d9fecc86489b0f3aa06f81d374d511c332b6fa9d7a3c203d6991490f3efab8616dcc872824b039d867f9d43ee0c7aa2276d7497aff23644212ec5c5ab1ddc74668dfeb3c2d8c37dcc48518ba46b83df0f94c7ffab7f79a9aebbf71b128993eb0b6f70c7ba2c3201139f18fe8ea134a2f3b11da8655a5d41abc88b4852a5fabbc7835e5a9",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -43,11 +43,14 @@
     "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
   },
   "content_lives_today": {
-    "words": "Code: Elementum_App/src/components/reading/domainsResolve.js, OWN.",
+    "words": "The station file Reading/Database/templates/by_axis/json/00_NAMED/DOMAIN/domains.json, key candidates.own.",
     "source": {
-      "kind": "code",
-      "path": "components/reading/domainsResolve.js",
-      "key": "OWN"
+      "kind": "station",
+      "path": "00_NAMED/DOMAIN/domains.json",
+      "key": "candidates.own",
+      "also": [
+        "components/reading/domainsResolve.js:50 OWN (the eight phrases. The app reads this code copy until its B26 batch switches the screen.)"
+      ]
     }
   },
   "slot_states": {
@@ -62,13 +65,13 @@
   },
   "slots_listed": "by member",
   "slots": [
-    {"slot":"Career","member":"Career","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/domainsResolve.js","key":"OWN","entry":"Career"}},
-    {"slot":"Wealth","member":"Wealth","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/domainsResolve.js","key":"OWN","entry":"Wealth"}},
-    {"slot":"Love","member":"Love","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/domainsResolve.js","key":"OWN","entry":"Love"}},
-    {"slot":"Family","member":"Family","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/domainsResolve.js","key":"OWN","entry":"Family"}},
-    {"slot":"Social","member":"Social","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/domainsResolve.js","key":"OWN","entry":"Social"}},
-    {"slot":"Health","member":"Health","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/domainsResolve.js","key":"OWN","entry":"Health"}},
-    {"slot":"Mind","member":"Mind","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/domainsResolve.js","key":"OWN","entry":"Mind"}},
-    {"slot":"Growth","member":"Growth","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/domainsResolve.js","key":"OWN","entry":"Growth"}}
+    {"slot":"own.Career","member":"Career","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/DOMAIN/domains.json","key":"candidates.own.Career"}},
+    {"slot":"own.Wealth","member":"Wealth","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/DOMAIN/domains.json","key":"candidates.own.Wealth"}},
+    {"slot":"own.Love","member":"Love","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/DOMAIN/domains.json","key":"candidates.own.Love"}},
+    {"slot":"own.Family","member":"Family","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/DOMAIN/domains.json","key":"candidates.own.Family"}},
+    {"slot":"own.Social","member":"Social","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/DOMAIN/domains.json","key":"candidates.own.Social"}},
+    {"slot":"own.Health","member":"Health","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/DOMAIN/domains.json","key":"candidates.own.Health"}},
+    {"slot":"own.Mind","member":"Mind","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/DOMAIN/domains.json","key":"candidates.own.Mind"}},
+    {"slot":"own.Growth","member":"Growth","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/DOMAIN/domains.json","key":"candidates.own.Growth"}}
   ]
 }

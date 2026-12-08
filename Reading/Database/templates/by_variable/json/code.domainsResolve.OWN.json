@@ -16,19 +16,20 @@
     "missing": 0,
     "status": "live",
     "source": {
-      "kind": "code",
-      "path": "components/reading/domainsResolve.js",
-      "key": "OWN"
+      "kind": "station",
+      "path": "00_NAMED/DOMAIN/domains.json",
+      "key": "candidates.own",
+      "also": [
+        "components/reading/domainsResolve.js:50 OWN (the eight phrases. The app reads this code copy until its B26 batch switches the screen.)"
+      ]
     },
     "flags": [
-      "AXIS_CHANGED",
-      "NOT_IN_STATION"
+      "AXIS_CHANGED"
     ],
     "flag_note": {
-      "AXIS_CHANGED": "DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D).",
-      "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+      "AXIS_CHANGED": "DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D)."
     },
-    "notes": "",
+    "notes": "B26 S7 (8 December 2026): the words moved into the station file beside the card of DOMAIN (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/reading/domainsResolve.js, OWN.",
     "pages": [
       "guidance.domain.how",
       "guidance.domain.locked",

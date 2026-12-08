@@ -1,0 +1,77 @@
+{
+  "$archetype": "gates",
+  "axis": "GATE",
+  "key": "gates",
+  "canonical_name": null,
+  "construct": "The four gates: the name of a gate, the name of its chapter, the part of life it stands for and its ages, each in every spelling the app prints. The station file of the class, beside its card (owner Q34, 7 December 2026). The engine keeps the four keys (Q35).",
+  "candidate_note": "The words as the app code held them on 2026-12-08, moved by B26 S7. The app still reads them from code until the screen batch of each variable (source.also of the variable in Reading/Database/datamap/variables.json names each code place). Until then they are read-only in the md twin.",
+  "sources": [
+    "Reading/Database/datamap/variables.json",
+    "ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/BACKLOG.md (Q31, Q33, Q34, Q35)",
+    "ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/work/21/PLAN.md (S7)"
+  ],
+  "status_note": "LIVE · moved from code (B26 S7), still shown from code until its screen batch",
+  "candidates": {
+    "gate": {
+      "year": {
+        "name": "Year Gate",
+        "chapter": "The Early Chapter",
+        "chapter_short": "Early Chapter",
+        "chapter_word": "Early",
+        "life": "your first home",
+        "life_draft": "the family you came from",
+        "age_span": "birth to 15",
+        "age_span_dash": "birth–15",
+        "age_span_worded": "birth to 15",
+        "age_span_head": "Birth to age 15"
+      },
+      "month": {
+        "name": "Month Gate",
+        "chapter": "The Rising Chapter",
+        "chapter_short": "Rising Chapter",
+        "chapter_word": "Rising",
+        "life": "your work",
+        "life_draft": "your work",
+        "age_span": "16 to 34",
+        "age_span_dash": "16–34",
+        "age_span_worded": "ages 16 to 34",
+        "age_span_head": "Ages 16 to 34"
+      },
+      "day": {
+        "name": "Day Gate",
+        "chapter": "The Home Chapter",
+        "chapter_short": "Home Chapter",
+        "chapter_word": "Home",
+        "life": "your home and partner",
+        "life_draft": "your home and partnership",
+        "age_span": "35 to 47",
+        "age_span_dash": "35–47",
+        "age_span_worded": "ages 35 to 47",
+        "age_span_head": "Ages 35 to 47"
+      },
+      "hour": {
+        "name": "Hour Gate",
+        "chapter": "The Late Chapter",
+        "chapter_short": "Late Chapter",
+        "chapter_word": "Late",
+        "life": "the people after you",
+        "life_draft": "the people after you",
+        "age_span": "48 on",
+        "age_span_dash": "48 on",
+        "age_span_worded": "from age 48",
+        "age_span_head": "From age 48"
+      }
+    }
+  },
+  "$provenance": [
+    {
+      "field": "gate",
+      "variable": "code.positions.GATES",
+      "adopted_from": "app code, the words as the app holds them on 2026-12-08: content/positions.js:12 · content/positions.js:18 · components/reading/chaptersResolve.js:26 · components/journey/DepthViews.jsx:26 · engine/almanac/index.js:32 · components/reading/depthResolve.js:54 · components/reading/domainsResolve.js:45 · components/journey/DepthViews.jsx:27 · components/journey/DepthViews.jsx:29 · components/journey/ChaptersViews.jsx:211",
+      "date": "2026-12-08",
+      "ruling": "owner Q31, Q33 and Q34 (7 December 2026): every reading word has its station JSON as the one source, and a class with no station folder keeps its station JSON beside its card in its 00_ folder. Q35: the engine keeps its keys, the station holds the printed words. B26 batch S7 (work/21/PLAN.md). Read from the code by work/26/S7/scripts/write-station.mjs (spec.mjs), never retyped.",
+      "batch": "B26 S7",
+      "note": "Ten forms a gate, one for each spelling the code types. name: the gate (positions.js GATES). chapter: its chapter with The (positions.js CHAPTERS). chapter_short: the chapter with no The (CHAPTER of chaptersResolve.js and depthResolve.js). chapter_word: the one word of the chapter (DepthViews.jsx GATE_NAME, the strip of GuidanceHub.jsx). life: the part of life the gate stands for (engine/almanac/index.js GATE_LIFE). life_draft: the part of life as the draft line of a bond says it (depthResolve.js GATE_LIFE, read only where a bond has no written unit: the same words for the month and the hour, its own for the year and the day). age_span: the ages of the gate in words (domainsResolve.js GATE_SPAN). age_span_dash: the ages with a dash (DepthViews.jsx GATE_AGES). age_span_worded: the ages said as ages (DepthViews.jsx GATE_AGES_WORDED). age_span_head: the ages as a heading (ChaptersViews.jsx AGE_SPAN). The engine keeps the four keys (year, month, day, hour)."
+    }
+  ]
+}

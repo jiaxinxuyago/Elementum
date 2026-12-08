@@ -1,0 +1,59 @@
+{
+  "$archetype": "shown",
+  "axis": "SHOWN",
+  "key": "shown",
+  "canonical_name": null,
+  "construct": "Shown, rooted, hidden: the label of a season need, with its rank words, its state words and the lines of a stem the chart does not hold. The station file of the class, beside its card (owner Q34, 7 December 2026).",
+  "candidate_note": "The words as the app code held them on 2026-12-08, moved by B26 S7. The app still reads them from code until the screen batch of each variable (source.also of the variable in Reading/Database/datamap/variables.json names each code place). Until then they are read-only in the md twin.",
+  "sources": [
+    "Reading/Database/datamap/variables.json",
+    "ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/BACKLOG.md (Q31, Q33, Q34, Q35)",
+    "ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/work/21/PLAN.md (S7)"
+  ],
+  "status_note": "LIVE · moved from code (B26 S7), still shown from code until its screen batch",
+  "candidates": {
+    "need_label": {
+      "hidden": {
+        "word": "hidden deep",
+        "figure": "hidden deep"
+      },
+      "rooted": {
+        "word": "inside a branch, not on show",
+        "figure": "inside"
+      },
+      "shown": {
+        "word": "on show",
+        "figure": "on show"
+      },
+      "rank": {
+        "first": "first need",
+        "second": "second need",
+        "third": "third need",
+        "need": "need",
+        "support": "support"
+      },
+      "absent": {
+        "chart": "not in your chart",
+        "known_gates": "not in your known gates"
+      },
+      "frame": "{rank} · {stem}, the {persona} · {state}"
+    }
+  },
+  "$provenance": [
+    {
+      "field": "need_label",
+      "variable": "code.depthResolve.need_label",
+      "adopted_from": "app code, the words as the app holds them on 2026-12-08: components/reading/depthResolve.js:298 · components/reading/depthResolve.js:301 · components/journey/BlueprintFigures.jsx:136 · components/journey/BlueprintFigures.jsx:140 · components/journey/BlueprintFigures.jsx:149",
+      "date": "2026-12-08",
+      "ruling": "owner Q31, Q33 and Q34 (7 December 2026): every reading word has its station JSON as the one source, and a class with no station folder keeps its station JSON beside its card in its 00_ folder. Q35: the engine keeps its keys, the station holds the printed words. B26 batch S7 (work/21/PLAN.md). Read from the code by work/26/S7/scripts/write-station.mjs (spec.mjs), never retyped.",
+      "batch": "B26 S7",
+      "fills": {
+        "rank": "the rank word (rank: first, second, third, need or support)",
+        "stem": "the stem the season asks for",
+        "persona": "the persona name of its god (GOD.persona_name)",
+        "state": "the state word (word)"
+      },
+      "note": "hidden, rooted, shown: the state word in the label of a need (word, depthResolve.js STATE_WORD) and the shorter word under the stem seal of the season figure (figure, BlueprintFigures.jsx STATE_WORD). rank: the rank of the need, the same five words in the label and under the seal. The word need is the word of a fourth first-rank need: no cell of the season table asks for more than three, so no reader meets it (the map names it out of reach). absent: the line under the seal of a stem the chart does not hold (chart), or does not hold in its three known gates when the hour is unknown (known_gates). frame: the label itself. rank, absent and frame are keyed by no state: the map names them as members beside the axis."
+    }
+  ]
+}

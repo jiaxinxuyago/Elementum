@@ -1,0 +1,56 @@
+{
+  "$archetype": "domains",
+  "axis": "DOMAIN",
+  "key": "domains",
+  "canonical_name": null,
+  "construct": "The eight parts of life: the name of each (name), and the part of life in the reader's words (own). The station file of the class, beside its card (owner Q34, 7 December 2026). The eight names stay the keys of the engine and of every station file keyed by domain (Q35).",
+  "candidate_note": "The words as the app code held them on 2026-12-08, moved by B26 S7. The app still reads them from code until the screen batch of each variable (source.also of the variable in Reading/Database/datamap/variables.json names each code place). Until then they are read-only in the md twin.",
+  "sources": [
+    "Reading/Database/datamap/variables.json",
+    "ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/BACKLOG.md (Q31, Q33, Q34, Q35)",
+    "ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/work/21/PLAN.md (S7)"
+  ],
+  "status_note": "LIVE · moved from code (B26 S7), still shown from code until its screen batch",
+  "candidates": {
+    "name": {
+      "Wealth": "Wealth",
+      "Health": "Health",
+      "Career": "Career",
+      "Love": "Love",
+      "Family": "Family",
+      "Social": "Social",
+      "Mind": "Mind",
+      "Growth": "Growth"
+    },
+    "own": {
+      "Wealth": "your money",
+      "Family": "your family",
+      "Career": "your work",
+      "Social": "your social life",
+      "Mind": "your mind",
+      "Growth": "your growth",
+      "Health": "your body",
+      "Love": "your love life"
+    }
+  },
+  "$provenance": [
+    {
+      "field": "name",
+      "variable": "code.positions.DOMAIN_TAXONOMY",
+      "adopted_from": "app code, the words as the app holds them on 2026-12-08: content/positions.js:32",
+      "date": "2026-12-08",
+      "ruling": "owner Q31, Q33 and Q34 (7 December 2026): every reading word has its station JSON as the one source, and a class with no station folder keeps its station JSON beside its card in its 00_ folder. Q35: the engine keeps its keys, the station holds the printed words. B26 batch S7 (work/21/PLAN.md). Read from the code by work/26/S7/scripts/write-station.mjs (spec.mjs), never retyped.",
+      "batch": "B26 S7",
+      "note": "The eight names, in the order of DOMAIN_TAXONOMY. Each name is also the key of its part of life in the engine, the contract and every station file keyed by domain: the keys stay (Q35), and this is the word a page prints."
+    },
+    {
+      "field": "own",
+      "variable": "code.domainsResolve.OWN",
+      "adopted_from": "app code, the words as the app holds them on 2026-12-08: components/reading/domainsResolve.js:50",
+      "date": "2026-12-08",
+      "ruling": "owner Q31, Q33 and Q34 (7 December 2026): every reading word has its station JSON as the one source, and a class with no station folder keeps its station JSON beside its card in its 00_ folder. Q35: the engine keeps its keys, the station holds the printed words. B26 batch S7 (work/21/PLAN.md). Read from the code by work/26/S7/scripts/write-station.mjs (spec.mjs), never retyped.",
+      "batch": "B26 S7",
+      "note": "The part of life as the closing notes say it to the reader (your money, your work)."
+    }
+  ]
+}

@@ -28,7 +28,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 | Variable | Name | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Lives today | Pages that draw it |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| [`code.depthResolve.statusLabel`](../../../../by_variable/md/code.depthResolve.statusLabel.md) | Status word of a structure (Formed. Formed, under strain. Broken.) | text.vocab | STRUCTURE_STATUS × 3 | 1 | 1 | 3 | 3 | 0 | live | code: `src/components/reading/depthResolve.js`, resolveBlueprint · statusLabel | guidance.blueprint.structure |
+| [`code.depthResolve.statusLabel`](../../../../by_variable/md/code.depthResolve.statusLabel.md) | Status word of a structure (Formed. Formed, under strain. Broken.) | text.vocab | STRUCTURE_STATUS × 3 | 1 | 1 | 3 | 3 | 0 | live | station: `00_NAMED/STRUCTURE_STATUS/structure_status.json`, key `label`. Also in: components/reading/depthResolve.js:240 statusLabel (the three words. The app reads this code copy until its B26 batch switches the screen.) | guidance.blueprint.structure |
 
 ## New since the Beta 1 design (1)
 

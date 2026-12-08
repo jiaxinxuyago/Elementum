@@ -10292,9 +10292,12 @@
       "written": 22,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "engine/depth/chartDepth.js",
-        "key": "STRUCTURE_NAME"
+        "kind": "station",
+        "path": "00_NAMED/STRUCTURE/structures.json",
+        "key": "candidates.name",
+        "also": [
+          "engine/depth/chartDepth.js:35 STRUCTURE_NAME (zh and en of the eleven structures. The app reads this code copy until its B26 batch switches the screen.)"
+        ]
       },
       "pages": [
         "guidance.blueprint.open",
@@ -10302,13 +10305,33 @@
         "guidance.stars.close",
         "guidance.stars.years"
       ],
-      "flags": [
-        "NOT_IN_STATION"
-      ],
-      "flag_note": {
-        "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
-      },
-      "notes": "Two of the eleven share the English name Rival structure."
+      "flags": [],
+      "flag_note": {},
+      "notes": "Two of the eleven share the English name Rival structure. B26 S7 (8 December 2026): the words moved into the station file beside the card of STRUCTURE (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: engine/depth/chartDepth.js, STRUCTURE_NAME.",
+      "lock_base": {
+        "00_NAMED/STRUCTURE/structures.json · name[\"七杀\"].en": "e3e9c9a1ae3a",
+        "00_NAMED/STRUCTURE/structures.json · name[\"七杀\"].zh": "7663e556228c",
+        "00_NAMED/STRUCTURE/structures.json · name[\"伤官\"].en": "e786ff2a340c",
+        "00_NAMED/STRUCTURE/structures.json · name[\"伤官\"].zh": "14b0df087f8f",
+        "00_NAMED/STRUCTURE/structures.json · name[\"偏印\"].en": "e9792854f12c",
+        "00_NAMED/STRUCTURE/structures.json · name[\"偏印\"].zh": "e1ddc5f09b60",
+        "00_NAMED/STRUCTURE/structures.json · name[\"偏财\"].en": "24aba557969f",
+        "00_NAMED/STRUCTURE/structures.json · name[\"偏财\"].zh": "05e45da6a33b",
+        "00_NAMED/STRUCTURE/structures.json · name[\"建禄\"].en": "452a3e07a11d",
+        "00_NAMED/STRUCTURE/structures.json · name[\"建禄\"].zh": "3830d63dbe1b",
+        "00_NAMED/STRUCTURE/structures.json · name[\"月刃\"].en": "4ffd2a4c36b8",
+        "00_NAMED/STRUCTURE/structures.json · name[\"月刃\"].zh": "ea1c6afc11ee",
+        "00_NAMED/STRUCTURE/structures.json · name[\"月劫\"].en": "4ffd2a4c36b8",
+        "00_NAMED/STRUCTURE/structures.json · name[\"月劫\"].zh": "2dbebb064a28",
+        "00_NAMED/STRUCTURE/structures.json · name[\"正印\"].en": "8df69e378426",
+        "00_NAMED/STRUCTURE/structures.json · name[\"正印\"].zh": "3823cf5abc11",
+        "00_NAMED/STRUCTURE/structures.json · name[\"正官\"].en": "0610032c26f6",
+        "00_NAMED/STRUCTURE/structures.json · name[\"正官\"].zh": "c2e2af71ffec",
+        "00_NAMED/STRUCTURE/structures.json · name[\"正财\"].en": "62dd92f1731a",
+        "00_NAMED/STRUCTURE/structures.json · name[\"正财\"].zh": "87cffcd2158b",
+        "00_NAMED/STRUCTURE/structures.json · name[\"食神\"].en": "c0cb83162190",
+        "00_NAMED/STRUCTURE/structures.json · name[\"食神\"].zh": "8e3b57327e4c"
+      }
     },
     {
       "id": "code.stars.STARS",
@@ -10391,28 +10414,39 @@
     {
       "id": "code.positions.GATES",
       "type": "text.vocab",
-      "name": "Name of a gate, of its chapter, and its part of life",
+      "name": "Words of a gate: its name, the name of its chapter, its part of life and its ages, in every spelling the app prints",
       "axis": "GATE",
       "count": 4,
       "shown_as": "GATE × 4",
-      "forms": 4,
+      "forms": 10,
       "form_axis": "PART",
       "alternates": 1,
-      "units": 16,
-      "written": 16,
+      "units": 40,
+      "written": 40,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "content/positions.js",
-        "key": "GATES, CHAPTERS, and GATE_LIFE in engine/almanac/index.js",
+        "kind": "station",
+        "path": "00_NAMED/GATE/gates.json",
+        "key": "candidates.gate",
         "also": [
-          "components/journey/DepthViews.jsx:26 (the short chapter word)",
-          "components/journey/GuidanceHub.jsx:47 (the short chapter word)",
-          "components/journey/DepthViews.jsx:27 and 29 GATE_AGES, GATE_AGES_WORDED (the age span)",
-          "components/reading/domainsResolve.js:45 GATE_SPAN (the age span)",
-          "components/journey/ChaptersViews.jsx:211 AGE_SPAN (the age span)",
-          "components/reading/chaptersResolve.js:26 (the chapter name)",
-          "components/reading/depthResolve.js:34 (the chapter name)"
+          "content/positions.js:12 GATES (name. The app reads this code copy until its B26 batch switches the screen.)",
+          "engine/depth/chartDepth.js:25 GATE_OF (name, the same four words)",
+          "components/reading/chaptersResolve.js:27 GATE_NAME (name, the same four words)",
+          "components/journey/DomainsViews.jsx:23 GATE_NAME (name, the same four words)",
+          "content/positions.js:18 CHAPTERS (chapter)",
+          "components/reading/chaptersResolve.js:26 CHAPTER (chapter_short)",
+          "components/reading/depthResolve.js:34 CHAPTER (chapter_short, the same four words)",
+          "components/journey/DepthViews.jsx:26 GATE_NAME (chapter_word)",
+          "components/journey/GuidanceHub.jsx:47 (chapter_word, the same four words in the strip of the four chapters)",
+          "components/journey/GuidanceHub.jsx:40 (chapter_word, the four words in the regular expression that reads the word out of a chapter name, and Rising when the name holds none)",
+          "components/journey/ChaptersViews.jsx:145 (chapter_word, the four words in the regular expression that reads the word out of a chapter name)",
+          "components/journey/ChaptersViews.jsx:208 (chapter_word, the four words in the regular expression that reads the word out of a chapter name)",
+          "engine/almanac/index.js:32 GATE_LIFE (life)",
+          "components/reading/depthResolve.js:54 GATE_LIFE (life_draft)",
+          "components/reading/domainsResolve.js:45 GATE_SPAN (age_span)",
+          "components/journey/DepthViews.jsx:27 GATE_AGES (age_span_dash)",
+          "components/journey/DepthViews.jsx:29 GATE_AGES_WORDED (age_span_worded)",
+          "components/journey/ChaptersViews.jsx:211 AGE_SPAN (age_span_head)"
         ]
       },
       "aliases": [
@@ -10439,13 +10473,51 @@
         "almanac.year.zodiac.months",
         "profile.chart"
       ],
-      "flags": [
-        "NOT_IN_STATION"
-      ],
-      "flag_note": {
-        "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
-      },
-      "notes": "Four forms a gate: gate name, chapter name, part of life, age span. The age span is typed in four spellings and the chapter name in three files."
+      "flags": [],
+      "flag_note": {},
+      "notes": "Four forms a gate: gate name, chapter name, part of life, age span. The age span is typed in four spellings and the chapter name in three files. B26 S7 (8 December 2026): the words moved into the station file beside the card of GATE (owner Q34), read from the code by script, never retyped. Forms 10 (PART), units 40 (the map counted forms 4, units 16): each spelling the code types is a unit of its own. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: content/positions.js, GATES, CHAPTERS, and GATE_LIFE in engine/almanac/index.js.",
+      "lock_base": {
+        "00_NAMED/GATE/gates.json · gate.day.age_span": "be104af6b5fa",
+        "00_NAMED/GATE/gates.json · gate.day.age_span_dash": "dc3a0aac3a39",
+        "00_NAMED/GATE/gates.json · gate.day.age_span_head": "9896ab1e7274",
+        "00_NAMED/GATE/gates.json · gate.day.age_span_worded": "13080d574d84",
+        "00_NAMED/GATE/gates.json · gate.day.chapter": "ed13150440ee",
+        "00_NAMED/GATE/gates.json · gate.day.chapter_short": "42c0493251fb",
+        "00_NAMED/GATE/gates.json · gate.day.chapter_word": "3a78695388b3",
+        "00_NAMED/GATE/gates.json · gate.day.life": "c68278dd5add",
+        "00_NAMED/GATE/gates.json · gate.day.life_draft": "b5afe729dc23",
+        "00_NAMED/GATE/gates.json · gate.day.name": "b88de1e89c4c",
+        "00_NAMED/GATE/gates.json · gate.hour.age_span": "8f6c2467b263",
+        "00_NAMED/GATE/gates.json · gate.hour.age_span_dash": "8f6c2467b263",
+        "00_NAMED/GATE/gates.json · gate.hour.age_span_head": "e4c5bb1785d3",
+        "00_NAMED/GATE/gates.json · gate.hour.age_span_worded": "a24da4a6963b",
+        "00_NAMED/GATE/gates.json · gate.hour.chapter": "379a0716108a",
+        "00_NAMED/GATE/gates.json · gate.hour.chapter_short": "964610da7eca",
+        "00_NAMED/GATE/gates.json · gate.hour.chapter_word": "0f950da185fc",
+        "00_NAMED/GATE/gates.json · gate.hour.life": "4c3cfc7aed98",
+        "00_NAMED/GATE/gates.json · gate.hour.life_draft": "4c3cfc7aed98",
+        "00_NAMED/GATE/gates.json · gate.hour.name": "8e3173bebecb",
+        "00_NAMED/GATE/gates.json · gate.month.age_span": "1742668baf92",
+        "00_NAMED/GATE/gates.json · gate.month.age_span_dash": "4108344b356f",
+        "00_NAMED/GATE/gates.json · gate.month.age_span_head": "850921613c01",
+        "00_NAMED/GATE/gates.json · gate.month.age_span_worded": "40d0e296b157",
+        "00_NAMED/GATE/gates.json · gate.month.chapter": "407c7525ac44",
+        "00_NAMED/GATE/gates.json · gate.month.chapter_short": "b977745c2a2e",
+        "00_NAMED/GATE/gates.json · gate.month.chapter_word": "522e5549af01",
+        "00_NAMED/GATE/gates.json · gate.month.life": "558a584a752f",
+        "00_NAMED/GATE/gates.json · gate.month.life_draft": "558a584a752f",
+        "00_NAMED/GATE/gates.json · gate.month.name": "a887e9276c1a",
+        "00_NAMED/GATE/gates.json · gate.year.age_span": "24661ad5f4f7",
+        "00_NAMED/GATE/gates.json · gate.year.age_span_dash": "cae5b37bae3b",
+        "00_NAMED/GATE/gates.json · gate.year.age_span_head": "e829fa3dc2a1",
+        "00_NAMED/GATE/gates.json · gate.year.age_span_worded": "24661ad5f4f7",
+        "00_NAMED/GATE/gates.json · gate.year.chapter": "7254e571fa1d",
+        "00_NAMED/GATE/gates.json · gate.year.chapter_short": "d0b8f2f4a3fb",
+        "00_NAMED/GATE/gates.json · gate.year.chapter_word": "c7abfa484299",
+        "00_NAMED/GATE/gates.json · gate.year.life": "4d5daa779a9f",
+        "00_NAMED/GATE/gates.json · gate.year.life_draft": "cd99a6290170",
+        "00_NAMED/GATE/gates.json · gate.year.name": "9e6c4df4c289"
+      }
     },
     {
       "id": "code.depthResolve.stars_claim",
@@ -10987,23 +11059,69 @@
     {
       "id": "code.MergedViews.pillOf",
       "type": "text.vocab",
-      "name": "Role word of an energy (Grow, Release, Keep)",
+      "name": "Role word of an energy (Grow, Release, Keep), alone and on a button",
       "axis": "POLE",
       "count": 3,
       "shown_as": "POLE × 3",
-      "forms": 1,
-      "form_axis": null,
+      "forms": 2,
+      "form_axis": "PART",
       "alternates": 1,
-      "units": 3,
-      "written": 3,
+      "units": 6,
+      "written": 6,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "components/journey/MergedViews.jsx",
-        "key": "pillOf",
+        "kind": "station",
+        "path": "00_NAMED/POLE/poles.json",
+        "key": "candidates.pill",
         "also": [
-          "components/journey/WheelMotion.jsx:69 VERB (the same three words for the wheel)",
-          "components/journey/JourneyStage.jsx:515 to 518 (the result pill)"
+          "components/journey/MergedViews.jsx:227 pillOf (word and button. The app reads this code copy until its B26 batch switches the screen.)",
+          "components/journey/WheelMotion.jsx:69 VERB (word, the same three words for the wheel)",
+          "components/journey/BlueprintFigures.jsx:161 (word: Grow)",
+          "components/journey/BlueprintFigures.jsx:162 (word: Release)",
+          "components/journey/ChaptersViews.jsx:253 (word: Grow)",
+          "components/journey/EnergyJourney.jsx:39 (word: Keep, Release, Grow)",
+          "components/journey/EnergyJourney.jsx:44 (word: Release, Grow, Keep. button: Release it, Grow it)",
+          "components/journey/EnergyJourney.jsx:325 (word: Release, Grow)",
+          "components/journey/EnergyJourney.jsx:380 (word: Release, Grow)",
+          "components/journey/JourneyStage.jsx:518 (word: Release)",
+          "components/journey/JourneyStage.jsx:519 (word: Grow)",
+          "components/journey/JourneyStage.jsx:977 (word: Grow)",
+          "components/journey/JourneyStage.jsx:978 (word: Release)",
+          "components/journey/JourneyStage.jsx:1278 (word: Release)",
+          "components/journey/JourneyStage.jsx:1280 (word: Grow)",
+          "components/journey/JourneyStage.jsx:1846 (word: Release)",
+          "components/journey/JourneyStage.jsx:1847 (word: Grow)",
+          "components/journey/JourneyStage.jsx:1851 (word: Keep)",
+          "components/journey/JourneyStage.jsx:1900 (word: Grow)",
+          "components/journey/JourneyStage.jsx:1914 (word: Release)",
+          "components/journey/MergedViews.jsx:228 (word: Grow, Keep. button: Grow it)",
+          "components/journey/MergedViews.jsx:331 (word: Release)",
+          "components/journey/MergedViews.jsx:333 (word: Grow)",
+          "components/journey/MergedViews.jsx:470 (word: Grow)",
+          "components/journey/MergedViews.jsx:471 (word: Release)",
+          "components/journey/MergedViews.jsx:532 (word: Release, Grow, Keep)",
+          "components/journey/MergedViews.jsx:534 (word: Keep)",
+          "components/journey/MergedViews.jsx:535 (word: Release, Grow)",
+          "components/journey/RunSequence.jsx:282 (word: Grow)",
+          "components/journey/RunSequence.jsx:295 (word: Release)",
+          "components/journey/V5Views.jsx:96 (word: Keep)",
+          "components/journey/V5Views.jsx:99 (word: Release)",
+          "components/journey/V5Views.jsx:100 (word: Grow)",
+          "components/journey/V5Views.jsx:121 (button: Release it, Grow it)",
+          "components/journey/V5Views.jsx:131 (word: Release)",
+          "components/journey/V5Views.jsx:132 (word: Grow)",
+          "components/journey/WheelMotion.jsx:183 (word: Release)",
+          "components/journey/WheelMotion.jsx:185 (word: Keep)",
+          "components/journey/WheelMotion.jsx:186 (word: Grow)",
+          "components/journey/journeyData.js:280 (word: Grow)",
+          "components/journey/journeyData.js:281 (word: Release)",
+          "components/journey/journeyData.js:510 (word: Release)",
+          "components/journey/journeyData.js:511 (word: Grow)",
+          "components/journey/journeyData.js:512 (word: Grow)",
+          "components/reading/ReadingDayMasterCard.jsx:27 (word: Release)",
+          "components/reading/ReadingDayMasterCard.jsx:28 (word: Grow)",
+          "components/reading/ReadingDayMasterCard.jsx:140 (word: Grow)",
+          "components/reading/ReadingDayMasterCard.jsx:141 (word: Release)"
         ]
       },
       "pages": [
@@ -11014,15 +11132,19 @@
         "reading.energy.fn.where",
         "reading.sheet"
       ],
-      "flags": [
-        "NOT_IN_STATION"
-      ],
-      "flag_note": {
-        "NOT_IN_STATION": "The words live in a code table and the station has no file for them (ruling 12)."
-      },
-      "notes": "One id for the role word wherever a page prints it. The mark beside it is icon.ar and the outcome is metric.role.pole. The three words are typed in three files.",
+      "flags": [],
+      "flag_note": {},
+      "notes": "One id for the role word wherever a page prints it. The mark beside it is icon.ar and the outcome is metric.role.pole. The three words are typed in three files. B26 S7 (8 December 2026): the words moved into the station file beside the card of POLE (owner Q34), read from the code by script, never retyped. Forms 2 (PART), units 6 (the map counted forms 1, units 3): each spelling the code types is a unit of its own. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/journey/MergedViews.jsx, pillOf.",
       "proof": "MergedViews.jsx:227 pillOf gives Release (pole friction), Grow (pole catalyst) or Keep (a Balanced chart), with \"it\" added on a button. WheelMotion.jsx:69 VERB holds the same three words for the wheel, and JourneyStage.jsx:515 to 518 writes them on the result pill.",
-      "proposed_by": "2P1"
+      "proposed_by": "2P1",
+      "lock_base": {
+        "00_NAMED/POLE/poles.json · pill.grow.button": "be729d220b1f",
+        "00_NAMED/POLE/poles.json · pill.grow.word": "b97dc5270c17",
+        "00_NAMED/POLE/poles.json · pill.keep.button": "183f00f483d3",
+        "00_NAMED/POLE/poles.json · pill.keep.word": "183f00f483d3",
+        "00_NAMED/POLE/poles.json · pill.release.button": "3fd53df6e5bb",
+        "00_NAMED/POLE/poles.json · pill.release.word": "e020e3c67bd0"
+      }
     },
     {
       "id": "code.journeyData.EL_HZ",
@@ -11566,11 +11688,13 @@
       "written": 8,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "content/positions.js",
-        "key": "DOMAIN_TAXONOMY",
+        "kind": "station",
+        "path": "00_NAMED/DOMAIN/domains.json",
+        "key": "candidates.name",
         "also": [
-          "engine/almanac/index.js:29 DOMAINS (what the Almanac reads)"
+          "content/positions.js:32 DOMAIN_TAXONOMY (the eight names. The app reads this code copy until its B26 batch switches the screen.)",
+          "engine/almanac/index.js:29 DOMAINS (the same eight names, what the Almanac reads)",
+          "components/journey/EnergyJourney.jsx:137 ALL (the same eight names, the list the energy page prints its row of domains from)"
         ]
       },
       "pages": [
@@ -11593,16 +11717,24 @@
         "almanac.year.measures.open"
       ],
       "flags": [
-        "AXIS_CHANGED",
-        "NOT_IN_STATION"
+        "AXIS_CHANGED"
       ],
       "flag_note": {
-        "AXIS_CHANGED": "DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D).",
-        "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+        "AXIS_CHANGED": "DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D)."
       },
-      "notes": "The eight names are held in two tables.",
+      "notes": "The eight names are held in two tables. B26 S7 (8 December 2026): the words moved into the station file beside the card of DOMAIN (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: content/positions.js, DOMAIN_TAXONOMY.",
       "proof": "content/positions.js:32 DOMAIN_TAXONOMY and engine/almanac/index.js:29 DOMAINS hold the eight names. A domain page prints page.domain, which is one of them (domainsResolve.js resolveDomains).",
-      "proposed_by": "2P2"
+      "proposed_by": "2P2",
+      "lock_base": {
+        "00_NAMED/DOMAIN/domains.json · name.Career": "732863fa5c61",
+        "00_NAMED/DOMAIN/domains.json · name.Family": "bd2d677b2ed4",
+        "00_NAMED/DOMAIN/domains.json · name.Growth": "66b06e996553",
+        "00_NAMED/DOMAIN/domains.json · name.Health": "55898449eb74",
+        "00_NAMED/DOMAIN/domains.json · name.Love": "9f4024faec10",
+        "00_NAMED/DOMAIN/domains.json · name.Mind": "a765af77a8a7",
+        "00_NAMED/DOMAIN/domains.json · name.Social": "f1b7505afa5c",
+        "00_NAMED/DOMAIN/domains.json · name.Wealth": "35466d70b118"
+      }
     },
     {
       "id": "code.depthResolve.statusLabel",
@@ -11618,22 +11750,26 @@
       "written": 3,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "components/reading/depthResolve.js",
-        "key": "resolveBlueprint · statusLabel"
+        "kind": "station",
+        "path": "00_NAMED/STRUCTURE_STATUS/structure_status.json",
+        "key": "candidates.label",
+        "also": [
+          "components/reading/depthResolve.js:240 statusLabel (the three words. The app reads this code copy until its B26 batch switches the screen.)"
+        ]
       },
       "pages": [
         "guidance.blueprint.structure"
       ],
-      "flags": [
-        "NOT_IN_STATION"
-      ],
-      "flag_note": {
-        "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
-      },
-      "notes": "",
+      "flags": [],
+      "flag_note": {},
+      "notes": "B26 S7 (8 December 2026): the words moved into the station file beside the card of STRUCTURE_STATUS (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/reading/depthResolve.js, resolveBlueprint · statusLabel.",
       "proof": "depthResolve.js:239: { formed: \"Formed.\", strained: \"Formed, under strain.\", broken: \"Broken.\" }[s.status]. Drawn in bold before the state note at DepthViews.jsx:504.",
-      "proposed_by": "2P2"
+      "proposed_by": "2P2",
+      "lock_base": {
+        "00_NAMED/STRUCTURE_STATUS/structure_status.json · label.broken": "a4425fe442ae",
+        "00_NAMED/STRUCTURE_STATUS/structure_status.json · label.formed": "066723426723",
+        "00_NAMED/STRUCTURE_STATUS/structure_status.json · label.strained": "0e62ce408a5a"
+      }
     },
     {
       "id": "code.depthResolve.rescue_label",
@@ -11719,36 +11855,66 @@
     {
       "id": "code.depthResolve.need_label",
       "type": "text.template",
-      "name": "Label of a season need (rank, stem, persona, where it shows)",
+      "name": "Label of a season need: the state word in the label and under the stem seal, the rank words, the lines of a stem the chart does not hold, and the frame of the label",
       "axis": "SHOWN",
       "count": 3,
       "shown_as": "SHOWN × 3",
-      "forms": 4,
+      "forms": 2,
       "form_axis": "PART",
       "alternates": 1,
-      "units": 10,
-      "units_reason": "10 of 12: three state words, five rank words and two absent lines. The rank words and the absent lines are not keyed by the state.",
-      "written": 10,
+      "units": 13,
+      "units_reason": "13: two state words a state (word in the label, figure under the stem seal, 6), and the lines no state keys: four rank words a reader can meet, two lines for a stem the chart does not hold, and the frame of the label. One more word is written and out of reach: the rank word need, for a fourth first-rank need, and no cell of the season table (engine/depth/seasonTable.js) asks for more than three.",
+      "written": 13,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "components/reading/depthResolve.js",
-        "key": "resolveBlueprint · needs[].label, STATE_WORD"
+        "kind": "station",
+        "path": "00_NAMED/SHOWN/shown.json",
+        "key": "candidates.need_label",
+        "also": [
+          "components/reading/depthResolve.js:298 STATE_WORD (word. The app reads this code copy until its B26 batch switches the screen.)",
+          "components/reading/depthResolve.js:301 (frame, and the five rank words)",
+          "components/journey/BlueprintFigures.jsx:136 STATE_WORD (figure)",
+          "components/journey/BlueprintFigures.jsx:140 rank (the five rank words, the same)",
+          "components/journey/BlueprintFigures.jsx:149 (absent: known_gates and chart)"
+        ]
       },
       "pages": [
         "guidance.blueprint.season"
       ],
       "flags": [
-        "SPECIAL_FAMILY",
-        "NOT_IN_STATION"
+        "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "SPECIAL_FAMILY": "SHOWN: A computed state.",
-        "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+        "SPECIAL_FAMILY": "SHOWN: A computed state."
       },
-      "notes": "Units 10: five rank words, three state words and the two absent lines of the figure. Slots: the stem asked for and its persona name (GOD.persona_name).",
+      "notes": "Units 10: five rank words, three state words and the two absent lines of the figure. Slots: the stem asked for and its persona name (GOD.persona_name). B26 S7 (8 December 2026): the words moved into the station file beside the card of SHOWN (owner Q34), read from the code by script, never retyped. Forms 2 (PART), units 13 (the map counted forms 4, units 10): each spelling the code types is a unit of its own, see units_reason. Members beside the axis: rank, absent, frame (members_beside_axis). Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/reading/depthResolve.js, resolveBlueprint · needs[].label, STATE_WORD.",
       "proof": "depthResolve.js:298 STATE_WORD has three states (shown, rooted, hidden) and line 290 builds \"{first need|second need|third need|need|support} · {stem}, the {persona} · {state word}\". BlueprintFigures.jsx:136 to 149 prints the same rank and a short state word under each stem seal, and \"not in your chart\" or \"not in your known gates\" for an absent stem.",
-      "proposed_by": "2P2"
+      "proposed_by": "2P2",
+      "members_beside_axis": {
+        "rank": "The rank of a need (first need, second need, third need, need, support): the same five words whatever the state.",
+        "absent": "A stem the season asks for that the chart does not hold: no state of SHOWN. The season figure prints one of two lines under its seal.",
+        "frame": "The frame of the label, which the rank word, the stem, the persona and the state word fill."
+      },
+      "written_unreachable": 1,
+      "written_unreachable_cells": [
+        "need_label.rank.need"
+      ],
+      "lock_base": {
+        "00_NAMED/SHOWN/shown.json · need_label.absent.chart": "c98cf2e338b6",
+        "00_NAMED/SHOWN/shown.json · need_label.absent.known_gates": "02f2404bf376",
+        "00_NAMED/SHOWN/shown.json · need_label.frame": "31ad23625217",
+        "00_NAMED/SHOWN/shown.json · need_label.hidden.figure": "b310f047c3b0",
+        "00_NAMED/SHOWN/shown.json · need_label.hidden.word": "b310f047c3b0",
+        "00_NAMED/SHOWN/shown.json · need_label.rank.first": "d2d338cd8d0d",
+        "00_NAMED/SHOWN/shown.json · need_label.rank.need": "be8dff00b0d4",
+        "00_NAMED/SHOWN/shown.json · need_label.rank.second": "2671c30e7524",
+        "00_NAMED/SHOWN/shown.json · need_label.rank.support": "a18603086e5b",
+        "00_NAMED/SHOWN/shown.json · need_label.rank.third": "fc1393e50c5c",
+        "00_NAMED/SHOWN/shown.json · need_label.rooted.figure": "106b086224a4",
+        "00_NAMED/SHOWN/shown.json · need_label.rooted.word": "0684c71654c7",
+        "00_NAMED/SHOWN/shown.json · need_label.shown.figure": "301b9cad3920",
+        "00_NAMED/SHOWN/shown.json · need_label.shown.word": "301b9cad3920"
+      }
     },
     {
       "id": "derived.season_cell",
@@ -11784,29 +11950,46 @@
       "axis": "BOND",
       "count": 6,
       "shown_as": "BOND × 6",
-      "forms": 1,
-      "form_axis": null,
+      "forms": 3,
+      "form_axis": "PART",
       "alternates": 1,
-      "units": 6,
-      "written": 6,
+      "units": 13,
+      "written": 13,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "components/reading/depthResolve.js",
-        "key": "resolveBlueprint · bonds[].label, BOND_LABEL"
+        "kind": "station",
+        "path": "00_NAMED/BOND/bonds.json",
+        "key": "candidates.label",
+        "also": [
+          "components/reading/depthResolve.js:56 BOND_LABEL (verb. The app reads this code copy until its B26 batch switches the screen.)",
+          "components/reading/depthResolve.js:330 label (line)",
+          "components/reading/depthResolve.js:331 lab (trio)"
+        ]
       },
       "pages": [
         "guidance.blueprint.pairings"
       ],
-      "flags": [
-        "NOT_IN_STATION"
-      ],
-      "flag_note": {
-        "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
-      },
-      "notes": "Slots: the gate names (code.positions.GATES) and the branch signs of the chart.",
+      "flags": [],
+      "flag_note": {},
+      "notes": "Slots: the gate names (code.positions.GATES) and the branch signs of the chart. B26 S7 (8 December 2026): the words moved into the station file beside the card of BOND (owner Q34), read from the code by script, never retyped. Forms 3 (PART), units 13 (the map counted forms 1, units 6): each spelling the code types is a unit of its own, see units_reason. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/reading/depthResolve.js, resolveBlueprint · bonds[].label, BOND_LABEL.",
       "proof": "depthResolve.js:56 BOND_LABEL holds six verbs (Binds with, Clashes with, Punishes, Harms, Joins, Repeats). Lines 318 and 319 build \"{Gate} {verb} {Gate} · {branches}{合|冲|害|刑}\", \"{Gate} and {Gate} share {branch} · 自刑\" and, for a full three-way punishment, \"{Gate}, {Gate} and {Gate} punish each other · {branches}刑\".",
-      "proposed_by": "2P2"
+      "proposed_by": "2P2",
+      "units_reason": "13 of 18: a verb and a line for each of the six kinds, and one more line for a punishment of three branches (trio), which joins three or four gates. No other kind has a second line.",
+      "lock_base": {
+        "00_NAMED/BOND/bonds.json · label.bind.line": "03ce145341d8",
+        "00_NAMED/BOND/bonds.json · label.bind.verb": "04179bc39285",
+        "00_NAMED/BOND/bonds.json · label.clash.line": "dcddeba369c2",
+        "00_NAMED/BOND/bonds.json · label.clash.verb": "b81e268e5029",
+        "00_NAMED/BOND/bonds.json · label.frame.line": "13d723ed1367",
+        "00_NAMED/BOND/bonds.json · label.frame.verb": "49da3b2728bc",
+        "00_NAMED/BOND/bonds.json · label.harm.line": "a456917bee9f",
+        "00_NAMED/BOND/bonds.json · label.harm.verb": "6dd62a76e7d5",
+        "00_NAMED/BOND/bonds.json · label.punish.line": "3dfd1330f704",
+        "00_NAMED/BOND/bonds.json · label.punish.trio": "0ae07137e193",
+        "00_NAMED/BOND/bonds.json · label.punish.verb": "e8696cf81165",
+        "00_NAMED/BOND/bonds.json · label.selfpunish.line": "dfec7b5e8376",
+        "00_NAMED/BOND/bonds.json · label.selfpunish.verb": "92ee0233f013"
+      }
     },
     {
       "id": "code.BlueprintFigures.TIE_ZH",
@@ -11818,27 +12001,33 @@
       "forms": 1,
       "form_axis": null,
       "alternates": 1,
-      "units": 4,
-      "units_reason": "4 signs over 6 kinds: bind and frame share 合, punish and selfpunish share 刑.",
-      "written": 4,
+      "units": 6,
+      "written": 6,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "components/journey/BlueprintFigures.jsx",
-        "key": "TIE_ZH"
+        "kind": "station",
+        "path": "00_NAMED/BOND/bonds.json",
+        "key": "candidates.sign_zh",
+        "also": [
+          "components/journey/BlueprintFigures.jsx:27 TIE_ZH (the six signs. The app reads this code copy until its B26 batch switches the screen.)"
+        ]
       },
       "pages": [
         "guidance.blueprint.pairings"
       ],
-      "flags": [
-        "NOT_IN_STATION"
-      ],
-      "flag_note": {
-        "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
-      },
-      "notes": "Six kinds, four signs.",
+      "flags": [],
+      "flag_note": {},
+      "notes": "Six kinds, four signs. B26 S7 (8 December 2026): the words moved into the station file beside the card of BOND (owner Q34), read from the code by script, never retyped. Forms 1, units 6 (the map counted forms 1, units 4): each spelling the code types is a unit of its own. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/journey/BlueprintFigures.jsx, TIE_ZH.",
       "proof": "BlueprintFigures.jsx:27 TIE_ZH maps the six bond kinds to four signs (bind and frame 合, clash 冲, punish and selfpunish 刑, harm 害). Line 67 draws the sign over the line of each tie.",
-      "proposed_by": "2P2"
+      "proposed_by": "2P2",
+      "lock_base": {
+        "00_NAMED/BOND/bonds.json · sign_zh.bind": "a536deee83f7",
+        "00_NAMED/BOND/bonds.json · sign_zh.clash": "c7d1e85e396e",
+        "00_NAMED/BOND/bonds.json · sign_zh.frame": "a536deee83f7",
+        "00_NAMED/BOND/bonds.json · sign_zh.harm": "ca4f1372f3da",
+        "00_NAMED/BOND/bonds.json · sign_zh.punish": "97b267ff8fc8",
+        "00_NAMED/BOND/bonds.json · sign_zh.selfpunish": "97b267ff8fc8"
+      }
     },
     {
       "id": "derived.age",
@@ -12491,9 +12680,12 @@
       "written": 8,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "components/reading/domainsResolve.js",
-        "key": "OWN"
+        "kind": "station",
+        "path": "00_NAMED/DOMAIN/domains.json",
+        "key": "candidates.own",
+        "also": [
+          "components/reading/domainsResolve.js:50 OWN (the eight phrases. The app reads this code copy until its B26 batch switches the screen.)"
+        ]
       },
       "pages": [
         "guidance.domain.how",
@@ -12501,16 +12693,24 @@
         "guidance.domain.seats"
       ],
       "flags": [
-        "AXIS_CHANGED",
-        "NOT_IN_STATION"
+        "AXIS_CHANGED"
       ],
       "flag_note": {
-        "AXIS_CHANGED": "DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D).",
-        "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+        "AXIS_CHANGED": "DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D)."
       },
-      "notes": "",
+      "notes": "B26 S7 (8 December 2026): the words moved into the station file beside the card of DOMAIN (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/reading/domainsResolve.js, OWN.",
       "proof": "domainsResolve.js:50 OWN has eight entries, one a domain. Printed inside the closing notes.",
-      "proposed_by": "2P2"
+      "proposed_by": "2P2",
+      "lock_base": {
+        "00_NAMED/DOMAIN/domains.json · own.Career": "558a584a752f",
+        "00_NAMED/DOMAIN/domains.json · own.Family": "e07aeb609429",
+        "00_NAMED/DOMAIN/domains.json · own.Growth": "7b8cf7ace667",
+        "00_NAMED/DOMAIN/domains.json · own.Health": "5a498c3e4844",
+        "00_NAMED/DOMAIN/domains.json · own.Love": "cd4d25bbd447",
+        "00_NAMED/DOMAIN/domains.json · own.Mind": "23806d1726c5",
+        "00_NAMED/DOMAIN/domains.json · own.Social": "144ee5639835",
+        "00_NAMED/DOMAIN/domains.json · own.Wealth": "9a471a8aa96f"
+      }
     },
     {
       "id": "code.DepthViews.domain_frames",
@@ -13360,27 +13560,42 @@
       "forms": 1,
       "form_axis": null,
       "alternates": 1,
-      "units": 3,
-      "written": 3,
+      "units": 5,
+      "written": 5,
       "status": "live",
       "source": {
-        "kind": "code",
-        "path": "components/dashboard/almanac/AlmanacViews.jsx",
-        "key": "Workings · the two rows"
+        "kind": "station",
+        "path": "00_NAMED/POLE/poles.json",
+        "key": "candidates.energy_row",
+        "also": [
+          "components/dashboard/almanac/AlmanacViews.jsx:279 (grow, release and keep, in the energy card. The app reads this code copy until its B26 batch switches the screen.)",
+          "components/dashboard/almanac/AlmanacViews.jsx:382 (grow, release and keep, in the Workings)",
+          "components/dashboard/almanac/AlmanacViews.jsx:279 (row.over, in the energy card)",
+          "components/dashboard/almanac/AlmanacViews.jsx:382 (row.over, in the Workings)",
+          "components/dashboard/almanac/AlmanacViews.jsx:280 (row.under, in the energy card)",
+          "components/dashboard/almanac/AlmanacViews.jsx:383 (row.under, in the Workings)"
+        ]
       },
       "pages": [
         "almanac.day.sits.work.energy",
         "almanac.month.sits.work.energy"
       ],
-      "flags": [
-        "NOT_IN_STATION"
-      ],
-      "flag_note": {
-        "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
-      },
-      "notes": "Slots: element names and function names. Three phrases, one a pole: grow, release, keep.",
+      "flags": [],
+      "flag_note": {},
+      "notes": "Slots: element names and function names. Three phrases, one a pole: grow, release, keep. B26 S7 (8 December 2026): the words moved into the station file beside the card of POLE (owner Q34), read from the code by script, never retyped. Forms 1, units 5 (the map counted forms 1, units 3): each spelling the code types is a unit of its own, see units_reason. Members beside the axis: row (members_beside_axis). Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/dashboard/almanac/AlmanacViews.jsx, Workings · the two rows.",
       "proof": "AlmanacViews.jsx:379 and 380: \"{El}\" or \"{El}, over {El}\", \"{Fn} · you grow it\", \"you release it\" or \"you hold it even\", and \"{El} underneath\" with its function.",
-      "proposed_by": "2P3"
+      "proposed_by": "2P3",
+      "units_reason": "5: one phrase a pole (3), and the two heads of the row, which no pole keys (row.over when the ground matches, row.under for the ground row).",
+      "members_beside_axis": {
+        "row": "The two heads of the energy row: the element over a matching ground, and the ground row under it. The same for every pole."
+      },
+      "lock_base": {
+        "00_NAMED/POLE/poles.json · energy_row.grow": "f0cd910b3059",
+        "00_NAMED/POLE/poles.json · energy_row.keep": "33647f0e4271",
+        "00_NAMED/POLE/poles.json · energy_row.release": "77b571f094aa",
+        "00_NAMED/POLE/poles.json · energy_row.row.over": "d2ad0cddae1a",
+        "00_NAMED/POLE/poles.json · energy_row.row.under": "d397277efd00"
+      }
     },
     {
       "id": "code.AlmanacViews.also_touched",

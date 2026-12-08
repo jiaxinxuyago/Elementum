@@ -1,0 +1,79 @@
+{
+  "$archetype": "bonds",
+  "axis": "BOND",
+  "key": "bonds",
+  "canonical_name": null,
+  "construct": "The six bonds between branches: the label of a bond between gates (label), and the classical sign of a tie on the gates figure (sign_zh). The station file of the class, beside its card (owner Q34, 7 December 2026). The engine and the resolver keep the keys of the six kinds (Q35).",
+  "candidate_note": "The words as the app code held them on 2026-12-08, moved by B26 S7. The app still reads them from code until the screen batch of each variable (source.also of the variable in Reading/Database/datamap/variables.json names each code place). Until then they are read-only in the md twin.",
+  "sources": [
+    "Reading/Database/datamap/variables.json",
+    "ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/BACKLOG.md (Q31, Q33, Q34, Q35)",
+    "ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/work/21/PLAN.md (S7)"
+  ],
+  "status_note": "LIVE · moved from code (B26 S7), still shown from code until its screen batch",
+  "candidates": {
+    "label": {
+      "bind": {
+        "verb": "Binds with",
+        "line": "{later} {verb} {earlier} · {branches}合"
+      },
+      "clash": {
+        "verb": "Clashes with",
+        "line": "{later} {verb} {earlier} · {branches}冲"
+      },
+      "punish": {
+        "verb": "Punishes",
+        "line": "{later} {verb} {earlier} · {branches}刑",
+        "trio": "{later}, {middle} and {earlier} punish each other · {branches}刑"
+      },
+      "harm": {
+        "verb": "Harms",
+        "line": "{later} {verb} {earlier} · {branches}害"
+      },
+      "frame": {
+        "verb": "Joins",
+        "line": "{later} {verb} {earlier} · {branches}"
+      },
+      "selfpunish": {
+        "verb": "Repeats",
+        "line": "{earlier} and {later} share {branch} · 自刑"
+      }
+    },
+    "sign_zh": {
+      "bind": "合",
+      "clash": "冲",
+      "punish": "刑",
+      "harm": "害",
+      "frame": "合",
+      "selfpunish": "刑"
+    }
+  },
+  "$provenance": [
+    {
+      "field": "label",
+      "variable": "code.depthResolve.bond_label",
+      "adopted_from": "app code, the words as the app holds them on 2026-12-08: components/reading/depthResolve.js:56 · components/reading/depthResolve.js:330 · components/reading/depthResolve.js:331",
+      "date": "2026-12-08",
+      "ruling": "owner Q31, Q33 and Q34 (7 December 2026): every reading word has its station JSON as the one source, and a class with no station folder keeps its station JSON beside its card in its 00_ folder. Q35: the engine keeps its keys, the station holds the printed words. B26 batch S7 (work/21/PLAN.md). Read from the code by work/26/S7/scripts/write-station.mjs (spec.mjs), never retyped.",
+      "batch": "B26 S7",
+      "fills": {
+        "later": "the later gate of the bond, with no Gate (Year, Month, Day, Hour)",
+        "earlier": "the earlier gate, with no Gate",
+        "middle": "the gate or the two gates between them, with no Gate, joined by a comma",
+        "verb": "the verb of the bond in lower case (verb)",
+        "branches": "the branches of the bond, in their classical order",
+        "branch": "the branch the two gates share"
+      },
+      "note": "verb: the verb of a bond (BOND_LABEL). line: the label of a bond between two gates, with the classical sign of its kind as the code adds it (a frame takes no sign, and a self-punishment has a line of its own). trio: the label of a punishment of three branches, which joins three or four gates. The code writes the first letter of a label as a capital, and it lowers the verb before it fills it in. The keys of the six kinds stay in the code (BOND_KEY)."
+    },
+    {
+      "field": "sign_zh",
+      "variable": "code.BlueprintFigures.TIE_ZH",
+      "adopted_from": "app code, the words as the app holds them on 2026-12-08: components/journey/BlueprintFigures.jsx:27",
+      "date": "2026-12-08",
+      "ruling": "owner Q31, Q33 and Q34 (7 December 2026): every reading word has its station JSON as the one source, and a class with no station folder keeps its station JSON beside its card in its 00_ folder. Q35: the engine keeps its keys, the station holds the printed words. B26 batch S7 (work/21/PLAN.md). Read from the code by work/26/S7/scripts/write-station.mjs (spec.mjs), never retyped.",
+      "batch": "B26 S7",
+      "note": "The classical sign drawn over the line of a tie on the gates figure. Six kinds, four signs: bind and frame share one, punish and selfpunish share one. The keys stay in the code."
+    }
+  ]
+}

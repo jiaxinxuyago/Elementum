@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.depthResolve.statusLabel, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:99b78cb422e34b28b156c169e65f5c895708eacaf13cac0dece418c2d3a9e2c3",
-  "seal_parts": "37991f30dc78feed65390acbbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc94e2f005c429158a0957973fe8248ad100ddc6100648c5fb64dc00422250fed95162df42a06f81d374d511c332b6fa9d7a3c203d6991490ff519c4c8d57d6d42a2d5f16267f9d43ee0c7aa2276d7497acb09a67a885b670cb4344686bd879125c48518ba8c92a7811b108ef6b7f79a9aebbf71b128993eb0b6f70c7ba61eed9bcf267bc6c5cfb1a9",
+  "seal": "sha256:f7e0507b6205a4a9043aacab83741306000f9dc418a31ffc8f2d39634a375c93",
+  "seal_parts": "37991f30dc78feed65390acbbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc94e2f005c429158a0957973fe8248ad100ddc6100648c5fb64dc00422250fed95162df42a06f81d374d511c332b6fa9d7a3c203d6991490ff519c4c8d57d6d42a2d5f16267f9d43ee0c7aa2276d7497aa9b253dd12ec5c5a6f651466804c2dc33d2db859c48518ba8c92a7811b108ef6b7f79a9aebbf71b128993eb0b6f70c7b4fffc704f5443d628c8e4b43",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -43,11 +43,14 @@
     "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
   },
   "content_lives_today": {
-    "words": "Code: Elementum_App/src/components/reading/depthResolve.js, resolveBlueprint · statusLabel.",
+    "words": "The station file Reading/Database/templates/by_axis/json/00_NAMED/STRUCTURE_STATUS/structure_status.json, key candidates.label.",
     "source": {
-      "kind": "code",
-      "path": "components/reading/depthResolve.js",
-      "key": "resolveBlueprint · statusLabel"
+      "kind": "station",
+      "path": "00_NAMED/STRUCTURE_STATUS/structure_status.json",
+      "key": "candidates.label",
+      "also": [
+        "components/reading/depthResolve.js:240 statusLabel (the three words. The app reads this code copy until its B26 batch switches the screen.)"
+      ]
     }
   },
   "slot_states": {
@@ -62,8 +65,8 @@
   },
   "slots_listed": "by member",
   "slots": [
-    {"slot":"formed","member":"formed","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/depthResolve.js","key":"resolveBlueprint · statusLabel","entry":"formed"}},
-    {"slot":"strained","member":"strained","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/depthResolve.js","key":"resolveBlueprint · statusLabel","entry":"strained"}},
-    {"slot":"broken","member":"broken","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/depthResolve.js","key":"resolveBlueprint · statusLabel","entry":"broken"}}
+    {"slot":"label.formed","member":"formed","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/STRUCTURE_STATUS/structure_status.json","key":"candidates.label.formed"}},
+    {"slot":"label.strained","member":"strained","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/STRUCTURE_STATUS/structure_status.json","key":"candidates.label.strained"}},
+    {"slot":"label.broken","member":"broken","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/STRUCTURE_STATUS/structure_status.json","key":"candidates.label.broken"}}
   ]
 }

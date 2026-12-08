@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.depthResolve.need_label, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:3811070cd826ebbb7740c18819f8ca4079dfb4a5744cc9f72adaed0e4e80c254",
-  "seal_parts": "8d759c1cdc78feed3e55c2bebaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccf9491c347b67cf4e4adc7ed6e8248ad100a559f8fed26891b5b2e4ee2250fed9e490047ef1907f919e8961ced5a3cbd74232d87d91a13ed0998c8e7d7a3c203d6991490fdc6c576ba978982824c88a8b67f9d43ee0c7aa224d74d47320ad3668885b670cb434468638561aa9c48518ba11c26f43b1ef3d1db7f79a9aebbf71b128993eb0b6f70c7b7575f38b62e27d47a46af44c1793313c5824898d7710b0d55b80265f05289b39b0451ceac8be9038686e4e423209e8ab",
+  "seal": "sha256:ff97b6302d1bd71608a7396353b75bbe87ffc61fd81e4633da556f888d506528",
+  "seal_parts": "8d759c1cdc78feed3e55c2bebaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccf9491c34aab7e71e4adc7ed6e8248ad100a559f8fed26891b5b2e4ee2250fed9e490047eb5e0eaf3278e6a4849c964ded2ca98509e8961ced5a3cbd74232d87d7a3c203d6991490ffa52db1f434449b562f2096767f9d43e83a68af48519d79de512c58312ec5c5af18a83bac3f96ac1c21978e74353bf3896dcbda658d002f5df8d2052c48518ba34ddd5525b023bfeb7f79a9aebbf71b128993eb0b6f70c7bb15bd2b7885aeaab02046cf8546efbf2b7041666c83a3b917ddc2837320c8cb8913f9997ac07ad0202029bcdc6baafce1c5671eb4b39d0c6",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -14,7 +14,7 @@
   },
   "variable": {
     "id": "code.depthResolve.need_label",
-    "name": "Label of a season need (rank, stem, persona, where it shows)",
+    "name": "Label of a season need: the state word in the label and under the stem seal, the rank words, the lines of a stem the chart does not hold, and the frame of the label",
     "type": "text.template",
     "status": "live"
   },
@@ -25,14 +25,17 @@
     "count": 3,
     "folder": "Reading/Database/templates/by_axis/json/00_NAMED/SHOWN/"
   },
+  "members_beside_axis": {
+    "rank": "The rank of a need (first need, second need, third need, need, support): the same five words whatever the state.",
+    "absent": "A stem the season asks for that the chart does not hold: no state of SHOWN. The season figure prints one of two lines under its seal.",
+    "frame": "The frame of the label, which the rank word, the stem, the persona and the state word fill."
+  },
   "forms": {
-    "count": 4,
+    "count": 2,
     "axis": "PART",
     "names": [
       "part 1",
-      "part 2",
-      "part 3",
-      "part 4"
+      "part 2"
     ]
   },
   "alternates": {
@@ -40,44 +43,53 @@
     "names": []
   },
   "numbers_of_the_map": {
-    "cells": 12,
-    "units": 10,
-    "written": 10,
+    "cells": 6,
+    "units": 13,
+    "written": 13,
     "to_write": 0,
-    "written_and_out_of_reach": 0,
-    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04. Why units are not the plain product: 10 of 12: three state words, five rank words and two absent lines. The rank words and the absent lines are not keyed by the state."
+    "written_and_out_of_reach": 1,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04. Why units are not the plain product: 13: two state words a state (word in the label, figure under the stem seal, 6), and the lines no state keys: four rank words a reader can meet, two lines for a stem the chart does not hold, and the frame of the label. One more word is written and out of reach: the rank word need, for a fourth first-rank need, and no cell of the season table (engine/depth/seasonTable.js) asks for more than three. 1 of the lines pointed at are written and no reader reaches them. The map names them (written_unreachable_cells), and each of their slots says out_of_reach. 8 of the lines sit on members beside the axis (rank, absent, frame): no member of SHOWN keys them. The map names each and why (members_beside_axis)."
   },
   "content_lives_today": {
-    "words": "Code: Elementum_App/src/components/reading/depthResolve.js, resolveBlueprint · needs[].label, STATE_WORD.",
+    "words": "The station file Reading/Database/templates/by_axis/json/00_NAMED/SHOWN/shown.json, key candidates.need_label.",
     "source": {
-      "kind": "code",
-      "path": "components/reading/depthResolve.js",
-      "key": "resolveBlueprint · needs[].label, STATE_WORD"
+      "kind": "station",
+      "path": "00_NAMED/SHOWN/shown.json",
+      "key": "candidates.need_label",
+      "also": [
+        "components/reading/depthResolve.js:298 STATE_WORD (word. The app reads this code copy until its B26 batch switches the screen.)",
+        "components/reading/depthResolve.js:301 (frame, and the five rank words)",
+        "components/journey/BlueprintFigures.jsx:136 STATE_WORD (figure)",
+        "components/journey/BlueprintFigures.jsx:140 rank (the five rank words, the same)",
+        "components/journey/BlueprintFigures.jsx:149 (absent: known_gates and chart)"
+      ]
     }
   },
   "slot_states": {
     "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
   },
   "slot_count": {
-    "slots": 12,
-    "pointer": 12,
+    "slots": 14,
+    "pointer": 14,
     "computed": 0,
     "to_write": 0,
     "unreachable": 0
   },
   "slots_listed": "by member",
   "slots": [
-    {"slot":"hidden · part 1","member":"hidden","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/depthResolve.js","key":"resolveBlueprint · needs[].label, STATE_WORD","entry":"hidden"}},
-    {"slot":"hidden · part 2","member":"hidden","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/depthResolve.js","key":"resolveBlueprint · needs[].label, STATE_WORD","entry":"hidden"}},
-    {"slot":"hidden · part 3","member":"hidden","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/depthResolve.js","key":"resolveBlueprint · needs[].label, STATE_WORD","entry":"hidden"}},
-    {"slot":"hidden · part 4","member":"hidden","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/depthResolve.js","key":"resolveBlueprint · needs[].label, STATE_WORD","entry":"hidden"}},
-    {"slot":"rooted · part 1","member":"rooted","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/depthResolve.js","key":"resolveBlueprint · needs[].label, STATE_WORD","entry":"rooted"}},
-    {"slot":"rooted · part 2","member":"rooted","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/depthResolve.js","key":"resolveBlueprint · needs[].label, STATE_WORD","entry":"rooted"}},
-    {"slot":"rooted · part 3","member":"rooted","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/depthResolve.js","key":"resolveBlueprint · needs[].label, STATE_WORD","entry":"rooted"}},
-    {"slot":"rooted · part 4","member":"rooted","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/depthResolve.js","key":"resolveBlueprint · needs[].label, STATE_WORD","entry":"rooted"}},
-    {"slot":"shown · part 1","member":"shown","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/depthResolve.js","key":"resolveBlueprint · needs[].label, STATE_WORD","entry":"shown"}},
-    {"slot":"shown · part 2","member":"shown","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/depthResolve.js","key":"resolveBlueprint · needs[].label, STATE_WORD","entry":"shown"}},
-    {"slot":"shown · part 3","member":"shown","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/depthResolve.js","key":"resolveBlueprint · needs[].label, STATE_WORD","entry":"shown"}},
-    {"slot":"shown · part 4","member":"shown","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/depthResolve.js","key":"resolveBlueprint · needs[].label, STATE_WORD","entry":"shown"}}
+    {"slot":"need_label.hidden.word","member":"hidden","form":"word","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/SHOWN/shown.json","key":"candidates.need_label.hidden.word"}},
+    {"slot":"need_label.hidden.figure","member":"hidden","form":"figure","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/SHOWN/shown.json","key":"candidates.need_label.hidden.figure"}},
+    {"slot":"need_label.rooted.word","member":"rooted","form":"word","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/SHOWN/shown.json","key":"candidates.need_label.rooted.word"}},
+    {"slot":"need_label.rooted.figure","member":"rooted","form":"figure","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/SHOWN/shown.json","key":"candidates.need_label.rooted.figure"}},
+    {"slot":"need_label.shown.word","member":"shown","form":"word","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/SHOWN/shown.json","key":"candidates.need_label.shown.word"}},
+    {"slot":"need_label.shown.figure","member":"shown","form":"figure","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/SHOWN/shown.json","key":"candidates.need_label.shown.figure"}},
+    {"slot":"need_label.rank.first","member":"rank","form":"first","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/SHOWN/shown.json","key":"candidates.need_label.rank.first"}},
+    {"slot":"need_label.rank.second","member":"rank","form":"second","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/SHOWN/shown.json","key":"candidates.need_label.rank.second"}},
+    {"slot":"need_label.rank.third","member":"rank","form":"third","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/SHOWN/shown.json","key":"candidates.need_label.rank.third"}},
+    {"slot":"need_label.rank.need","member":"rank","form":"need","state":"pointer","out_of_reach":"Written, and no reader reaches it: the map names this cell under written_unreachable_cells. Its words stay where they are.","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/SHOWN/shown.json","key":"candidates.need_label.rank.need"}},
+    {"slot":"need_label.rank.support","member":"rank","form":"support","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/SHOWN/shown.json","key":"candidates.need_label.rank.support"}},
+    {"slot":"need_label.absent.chart","member":"absent","form":"chart","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/SHOWN/shown.json","key":"candidates.need_label.absent.chart"}},
+    {"slot":"need_label.absent.known_gates","member":"absent","form":"known_gates","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/SHOWN/shown.json","key":"candidates.need_label.absent.known_gates"}},
+    {"slot":"need_label.frame","member":"frame","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/SHOWN/shown.json","key":"candidates.need_label.frame"}}
   ]
 }

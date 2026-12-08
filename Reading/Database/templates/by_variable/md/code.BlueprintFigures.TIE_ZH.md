@@ -15,14 +15,14 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Axis | `BOND`: The bonds between branches (primitive) |
 | Forms | 1 |
 | Alternates | 1 |
-| Units | 4. 4 signs over 6 kinds: bind and frame share 合, punish and selfpunish share 刑. |
-| Written | 4 |
+| Units | 6 |
+| Written | 6 |
 | Missing | 0 |
 | Status | live |
-| Lives today | code: `src/components/journey/BlueprintFigures.jsx`, TIE_ZH |
+| Lives today | station: `00_NAMED/BOND/bonds.json`, key `sign_zh`. Also in: components/journey/BlueprintFigures.jsx:27 TIE_ZH (the six signs. The app reads this code copy until its B26 batch switches the screen.) |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NOT_IN_STATION`: The text lives in code and has no station file (ruling 12) |
-| Notes | Six kinds, four signs. |
+| Flags | none |
+| Notes | Six kinds, four signs. B26 S7 (8 December 2026): the words moved into the station file beside the card of BOND (owner Q34), read from the code by script, never retyped. Forms 1, units 6 (the map counted forms 1, units 4): each spelling the code types is a unit of its own. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/journey/BlueprintFigures.jsx, TIE_ZH. |
 
 ## Fields that draw it
 

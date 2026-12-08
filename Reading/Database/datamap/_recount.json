@@ -1,14 +1,14 @@
 {
   "note": "Written by Elementum_App/tools/build-data-var-map.mjs on every plain run (and by tools/qa-data-var-map.mjs --write). Its --check fails when the part of this file that comes from the source (source_hash, and each variable with its status and what the map says) is not the source of today, and warns when only what the station and the code hold has moved since. Never hand-edit.",
-  "source_hash": "9135ce21defd476d5f7c3cd007029dd088d29fe15f780359fc4be11cb939fa98",
+  "source_hash": "007bdea7199bd0ecddeaec1108013eb738517ecd52917a0930bd39a94c7a7cb4",
   "totals": {
-    "station_variables": 273,
-    "counted": 265,
-    "agree": 265,
+    "station_variables": 283,
+    "counted": 275,
+    "agree": 275,
     "differ": 0,
     "unclaimed_families": 0,
     "retired_sets_unclaimed": 0,
-    "cited_lines": 1168,
+    "cited_lines": 1242,
     "cited_lines_stale": 0,
     "cited_files_missing": 0,
     "cited_lines_moved": 0,
@@ -2550,6 +2550,17 @@
       "state": "agrees"
     },
     {
+      "variable": "code.chartDepth.STRUCTURE_NAME",
+      "status": "live",
+      "map_says": {
+        "written": 22,
+        "unreachable": 0,
+        "units": 22
+      },
+      "station_holds": 22,
+      "state": "agrees"
+    },
+    {
       "variable": "code.stars.STARS",
       "status": "live",
       "map_says": {
@@ -2558,6 +2569,17 @@
         "units": 38
       },
       "station_holds": 38,
+      "state": "agrees"
+    },
+    {
+      "variable": "code.positions.GATES",
+      "status": "live",
+      "map_says": {
+        "written": 40,
+        "unreachable": 0,
+        "units": 40
+      },
+      "station_holds": 40,
       "state": "agrees"
     },
     {
@@ -2624,6 +2646,17 @@
         "units": 5
       },
       "station_holds": 5,
+      "state": "agrees"
+    },
+    {
+      "variable": "code.MergedViews.pillOf",
+      "status": "live",
+      "map_says": {
+        "written": 6,
+        "unreachable": 0,
+        "units": 6
+      },
+      "station_holds": 6,
       "state": "agrees"
     },
     {
@@ -2704,6 +2737,28 @@
       "state": "agrees"
     },
     {
+      "variable": "code.positions.DOMAIN_TAXONOMY",
+      "status": "live",
+      "map_says": {
+        "written": 8,
+        "unreachable": 0,
+        "units": 8
+      },
+      "station_holds": 8,
+      "state": "agrees"
+    },
+    {
+      "variable": "code.depthResolve.statusLabel",
+      "status": "live",
+      "map_says": {
+        "written": 3,
+        "unreachable": 0,
+        "units": 3
+      },
+      "station_holds": 3,
+      "state": "agrees"
+    },
+    {
       "variable": "code.depthResolve.rescue_label",
       "status": "live",
       "map_says": {
@@ -2723,6 +2778,39 @@
         "units": 7
       },
       "station_holds": 7,
+      "state": "agrees"
+    },
+    {
+      "variable": "code.depthResolve.need_label",
+      "status": "live",
+      "map_says": {
+        "written": 13,
+        "unreachable": 1,
+        "units": 13
+      },
+      "station_holds": 14,
+      "state": "agrees"
+    },
+    {
+      "variable": "code.depthResolve.bond_label",
+      "status": "live",
+      "map_says": {
+        "written": 13,
+        "unreachable": 0,
+        "units": 13
+      },
+      "station_holds": 13,
+      "state": "agrees"
+    },
+    {
+      "variable": "code.BlueprintFigures.TIE_ZH",
+      "status": "live",
+      "map_says": {
+        "written": 6,
+        "unreachable": 0,
+        "units": 6
+      },
+      "station_holds": 6,
       "state": "agrees"
     },
     {
@@ -2844,6 +2932,17 @@
         "units": 6
       },
       "station_holds": 6,
+      "state": "agrees"
+    },
+    {
+      "variable": "code.domainsResolve.OWN",
+      "status": "live",
+      "map_says": {
+        "written": 8,
+        "unreachable": 0,
+        "units": 8
+      },
+      "station_holds": 8,
       "state": "agrees"
     },
     {
@@ -3012,6 +3111,17 @@
       "state": "agrees"
     },
     {
+      "variable": "code.AlmanacViews.energy_row",
+      "status": "live",
+      "map_says": {
+        "written": 5,
+        "unreachable": 0,
+        "units": 5
+      },
+      "station_holds": 5,
+      "state": "agrees"
+    },
+    {
       "variable": "code.AlmanacViews.also_touched",
       "status": "live",
       "map_says": {
@@ -3114,7 +3224,7 @@
   "unclaimed": [],
   "retired_unclaimed": [],
   "cited_lines": {
-    "cited": 1168,
+    "cited": 1242,
     "stale": [],
     "missing": [],
     "moved": []

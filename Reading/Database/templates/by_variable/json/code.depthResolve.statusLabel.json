@@ -16,17 +16,16 @@
     "missing": 0,
     "status": "live",
     "source": {
-      "kind": "code",
-      "path": "components/reading/depthResolve.js",
-      "key": "resolveBlueprint · statusLabel"
+      "kind": "station",
+      "path": "00_NAMED/STRUCTURE_STATUS/structure_status.json",
+      "key": "candidates.label",
+      "also": [
+        "components/reading/depthResolve.js:240 statusLabel (the three words. The app reads this code copy until its B26 batch switches the screen.)"
+      ]
     },
-    "flags": [
-      "NOT_IN_STATION"
-    ],
-    "flag_note": {
-      "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
-    },
-    "notes": "",
+    "flags": [],
+    "flag_note": {},
+    "notes": "B26 S7 (8 December 2026): the words moved into the station file beside the card of STRUCTURE_STATUS (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/reading/depthResolve.js, resolveBlueprint · statusLabel.",
     "pages": [
       "guidance.blueprint.structure"
     ],

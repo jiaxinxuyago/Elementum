@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.chartDepth.STRUCTURE_NAME, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:b1b1678ce48a839418f201bd7cb4277c6eaa72ecbd62270e5ce177cc873d6b3f",
-  "seal_parts": "e9a00812dc78feed9c6cbd1fbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccb1c14553e813e0c40957973fe8248ad13a3dd3b66e7adf9a845b01f7867716d7ece5f625d2ca98509e8961ced5a3cbd74232d87d7a3c203d6991490f4703900a9cfa00cf887da1c667f9d43ee0c7aa2276d7497a4ed42d12885b670c263d39b3ff2185bbc48518ba64b6237151cb5aabb7f79a9aebbf71b128993eb0b6f70c7bdf7dc9d39bcd57c1775bd8019046876dd87391079b359208c422bf1f52a19d6291426a8a6b09c25a5ba25987f81e45e0d1734d24e0bff50ce215106213805a45f19f77d753187cfad8905a4aae0d386bce2e7957154ea38e",
+  "seal": "sha256:6ddd8f68afa132d77f1831b57cc188756fb7dbf198c0b869d8f7918671c9ce6b",
+  "seal_parts": "e9a00812dc78feed9c6cbd1fbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccb1c14553e813e0c40957973fe8248ad13a3dd3b66e7adf9a845b01f7867716d7ece5f625d2ca98509e8961ced5a3cbd74232d87d7a3c203d6991490f4703900a9cfa00cf887da1c667f9d43ee0c7aa2276d7497a764ec59512ec5c5a99b8b6f9f0f8c640058ddb4bc48518ba64b6237151cb5aabb7f79a9aebbf71b128993eb0b6f70c7b5d72f3393ae7f470659ee8c979298d49a15751f346ed3773e14f69c391ba5579259be226ab86c26adbfc598f18f2c2cdb03b26433d726ab3c6d9220edf8b02c6dda0fe5b716912286acd8affa5952fd27b427955108e22b3",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -46,11 +46,14 @@
     "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
   },
   "content_lives_today": {
-    "words": "Code: Elementum_App/src/engine/depth/chartDepth.js, STRUCTURE_NAME.",
+    "words": "The station file Reading/Database/templates/by_axis/json/00_NAMED/STRUCTURE/structures.json, key candidates.name.",
     "source": {
-      "kind": "code",
-      "path": "engine/depth/chartDepth.js",
-      "key": "STRUCTURE_NAME"
+      "kind": "station",
+      "path": "00_NAMED/STRUCTURE/structures.json",
+      "key": "candidates.name",
+      "also": [
+        "engine/depth/chartDepth.js:35 STRUCTURE_NAME (zh and en of the eleven structures. The app reads this code copy until its B26 batch switches the screen.)"
+      ]
     }
   },
   "slot_states": {
@@ -65,27 +68,27 @@
   },
   "slots_listed": "by member",
   "slots": [
-    {"slot":"正官 · part 1","member":"正官","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/engine/depth/chartDepth.js","key":"STRUCTURE_NAME","entry":"正官"}},
-    {"slot":"正官 · part 2","member":"正官","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/engine/depth/chartDepth.js","key":"STRUCTURE_NAME","entry":"正官"}},
-    {"slot":"七杀 · part 1","member":"七杀","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/engine/depth/chartDepth.js","key":"STRUCTURE_NAME","entry":"七杀"}},
-    {"slot":"七杀 · part 2","member":"七杀","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/engine/depth/chartDepth.js","key":"STRUCTURE_NAME","entry":"七杀"}},
-    {"slot":"正财 · part 1","member":"正财","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/engine/depth/chartDepth.js","key":"STRUCTURE_NAME","entry":"正财"}},
-    {"slot":"正财 · part 2","member":"正财","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/engine/depth/chartDepth.js","key":"STRUCTURE_NAME","entry":"正财"}},
-    {"slot":"偏财 · part 1","member":"偏财","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/engine/depth/chartDepth.js","key":"STRUCTURE_NAME","entry":"偏财"}},
-    {"slot":"偏财 · part 2","member":"偏财","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/engine/depth/chartDepth.js","key":"STRUCTURE_NAME","entry":"偏财"}},
-    {"slot":"正印 · part 1","member":"正印","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/engine/depth/chartDepth.js","key":"STRUCTURE_NAME","entry":"正印"}},
-    {"slot":"正印 · part 2","member":"正印","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/engine/depth/chartDepth.js","key":"STRUCTURE_NAME","entry":"正印"}},
-    {"slot":"偏印 · part 1","member":"偏印","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/engine/depth/chartDepth.js","key":"STRUCTURE_NAME","entry":"偏印"}},
-    {"slot":"偏印 · part 2","member":"偏印","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/engine/depth/chartDepth.js","key":"STRUCTURE_NAME","entry":"偏印"}},
-    {"slot":"食神 · part 1","member":"食神","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/engine/depth/chartDepth.js","key":"STRUCTURE_NAME","entry":"食神"}},
-    {"slot":"食神 · part 2","member":"食神","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/engine/depth/chartDepth.js","key":"STRUCTURE_NAME","entry":"食神"}},
-    {"slot":"伤官 · part 1","member":"伤官","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/engine/depth/chartDepth.js","key":"STRUCTURE_NAME","entry":"伤官"}},
-    {"slot":"伤官 · part 2","member":"伤官","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/engine/depth/chartDepth.js","key":"STRUCTURE_NAME","entry":"伤官"}},
-    {"slot":"建禄 · part 1","member":"建禄","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/engine/depth/chartDepth.js","key":"STRUCTURE_NAME","entry":"建禄"}},
-    {"slot":"建禄 · part 2","member":"建禄","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/engine/depth/chartDepth.js","key":"STRUCTURE_NAME","entry":"建禄"}},
-    {"slot":"月刃 · part 1","member":"月刃","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/engine/depth/chartDepth.js","key":"STRUCTURE_NAME","entry":"月刃"}},
-    {"slot":"月刃 · part 2","member":"月刃","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/engine/depth/chartDepth.js","key":"STRUCTURE_NAME","entry":"月刃"}},
-    {"slot":"月劫 · part 1","member":"月劫","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/engine/depth/chartDepth.js","key":"STRUCTURE_NAME","entry":"月劫"}},
-    {"slot":"月劫 · part 2","member":"月劫","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/engine/depth/chartDepth.js","key":"STRUCTURE_NAME","entry":"月劫"}}
+    {"slot":"name[\"正官\"].zh","member":"正官","form":"zh","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/STRUCTURE/structures.json","key":"candidates.name[\"正官\"].zh"}},
+    {"slot":"name[\"正官\"].en","member":"正官","form":"en","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/STRUCTURE/structures.json","key":"candidates.name[\"正官\"].en"}},
+    {"slot":"name[\"七杀\"].zh","member":"七杀","form":"zh","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/STRUCTURE/structures.json","key":"candidates.name[\"七杀\"].zh"}},
+    {"slot":"name[\"七杀\"].en","member":"七杀","form":"en","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/STRUCTURE/structures.json","key":"candidates.name[\"七杀\"].en"}},
+    {"slot":"name[\"正财\"].zh","member":"正财","form":"zh","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/STRUCTURE/structures.json","key":"candidates.name[\"正财\"].zh"}},
+    {"slot":"name[\"正财\"].en","member":"正财","form":"en","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/STRUCTURE/structures.json","key":"candidates.name[\"正财\"].en"}},
+    {"slot":"name[\"偏财\"].zh","member":"偏财","form":"zh","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/STRUCTURE/structures.json","key":"candidates.name[\"偏财\"].zh"}},
+    {"slot":"name[\"偏财\"].en","member":"偏财","form":"en","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/STRUCTURE/structures.json","key":"candidates.name[\"偏财\"].en"}},
+    {"slot":"name[\"正印\"].zh","member":"正印","form":"zh","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/STRUCTURE/structures.json","key":"candidates.name[\"正印\"].zh"}},
+    {"slot":"name[\"正印\"].en","member":"正印","form":"en","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/STRUCTURE/structures.json","key":"candidates.name[\"正印\"].en"}},
+    {"slot":"name[\"偏印\"].zh","member":"偏印","form":"zh","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/STRUCTURE/structures.json","key":"candidates.name[\"偏印\"].zh"}},
+    {"slot":"name[\"偏印\"].en","member":"偏印","form":"en","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/STRUCTURE/structures.json","key":"candidates.name[\"偏印\"].en"}},
+    {"slot":"name[\"食神\"].zh","member":"食神","form":"zh","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/STRUCTURE/structures.json","key":"candidates.name[\"食神\"].zh"}},
+    {"slot":"name[\"食神\"].en","member":"食神","form":"en","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/STRUCTURE/structures.json","key":"candidates.name[\"食神\"].en"}},
+    {"slot":"name[\"伤官\"].zh","member":"伤官","form":"zh","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/STRUCTURE/structures.json","key":"candidates.name[\"伤官\"].zh"}},
+    {"slot":"name[\"伤官\"].en","member":"伤官","form":"en","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/STRUCTURE/structures.json","key":"candidates.name[\"伤官\"].en"}},
+    {"slot":"name[\"建禄\"].zh","member":"建禄","form":"zh","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/STRUCTURE/structures.json","key":"candidates.name[\"建禄\"].zh"}},
+    {"slot":"name[\"建禄\"].en","member":"建禄","form":"en","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/STRUCTURE/structures.json","key":"candidates.name[\"建禄\"].en"}},
+    {"slot":"name[\"月刃\"].zh","member":"月刃","form":"zh","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/STRUCTURE/structures.json","key":"candidates.name[\"月刃\"].zh"}},
+    {"slot":"name[\"月刃\"].en","member":"月刃","form":"en","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/STRUCTURE/structures.json","key":"candidates.name[\"月刃\"].en"}},
+    {"slot":"name[\"月劫\"].zh","member":"月劫","form":"zh","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/STRUCTURE/structures.json","key":"candidates.name[\"月劫\"].zh"}},
+    {"slot":"name[\"月劫\"].en","member":"月劫","form":"en","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/STRUCTURE/structures.json","key":"candidates.name[\"月劫\"].en"}}
   ]
 }
