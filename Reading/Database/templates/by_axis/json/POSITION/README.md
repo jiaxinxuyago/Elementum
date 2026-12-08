@@ -28,8 +28,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 | Variable | Name | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Lives today | Pages that draw it |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| [`POSITION.term`](../../../by_variable/md/term.md) | Seat name (the god at the gate) | text.vocab | GOD·POSITION × 70 | 1 | 1 | 70 | 70 | 0 | live | code: `src/content/positions.js`, positionTerm (line 47), called at components/reading/positionsResolve.js:59. Station twin no code reads: `POSITION/*.json`, key `term` | guidance.domain.how, guidance.domain.locked, guidance.domain.seats, profile.chart |
-| [`POSITION.term_zh`](../../../by_variable/md/term_zh.md) | Seat name in Chinese | text.vocab | GOD·POSITION × 70 | 1 | 1 | 70 | 70 | 0 | live | code: `src/content/positions.js`, positionZh (line 49), called at components/reading/positionsResolve.js:60. Station twin no code reads: `POSITION/*.json`, key `term_zh` | profile.chart |
+| [`POSITION.term`](../../../by_variable/md/term.md) | Seat name (the god at the gate) | text.vocab | GOD·POSITION × 70 | 1 | 1 | 70 | 70 | 0 | live | this folder: `POSITION/*.json`, key `term`. Also in: content/positions.js:47 positionTerm (builds the 70 names from the persona name of the god and the gate name. The app reads this code copy until its B26 batch switches the screen.). components/reading/positionsResolve.js:59 positionTerm (the call that names each seat of the chart) | guidance.domain.how, guidance.domain.locked, guidance.domain.seats, profile.chart |
+| [`POSITION.term_zh`](../../../by_variable/md/term_zh.md) | Seat name in Chinese | text.vocab | GOD·POSITION × 70 | 1 | 1 | 70 | 70 | 0 | live | this folder: `POSITION/*.json`, key `term_zh`. Also in: content/positions.js:49 positionZh (builds the 70 names from the god and SLOTS[].zh. The app reads this code copy until its B26 batch switches the screen.). components/reading/positionsResolve.js:60 positionZh (the call that names each seat of the chart) | profile.chart |
 | [`POSITION.domains`](../../../by_variable/md/domains.md) | The parts of life a seat rules | text.vocab | GOD·POSITION × 70 | 3 | 1 | 160 | 160 | 0 | live | this folder: `POSITION/*.json`, key `domains` | profile.chart |
 
 ## New since the Beta 1 design (0)
@@ -87,7 +87,7 @@ The files of this folder also hold the content of 2 other classes. Each is an ax
 
 | Variable | Name | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Lives today | Pages that draw it |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| [`POSITION.slot_zh`](../../../by_variable/md/slot_zh.md) | Seat in Chinese (年干 and the like) | text.vocab | POSITION × 7 | 1 | 1 | 7 | 7 | 0 | live | code: `src/content/positions.js`, SLOTS (line 37). Station twin no code reads: `POSITION/*.json`, key `slot_zh` | profile.chart |
+| [`POSITION.slot_zh`](../../../by_variable/md/slot_zh.md) | Seat in Chinese (年干 and the like) | text.vocab | POSITION × 7 | 10 | 1 | 70 | 70 | 0 | live | this folder: `POSITION/*.json`, key `slot_zh`. Also in: content/positions.js:37 SLOTS[].zh (the seven seat names. The app reads this code copy until its B26 batch switches the screen.). components/reading/positionsResolve.js:55 slotZh (each seat of the chart takes slot.zh) | profile.chart |
 
 #### New since the Beta 1 design (1)
 
@@ -177,6 +177,6 @@ One file for each variable whose axis has its folder here. A template holds a sl
 |---|---|---|---|---|---|---|---|
 | [`POSITION.term.template.json`](POSITION.term.template.json) | [`POSITION.term`](../../../by_variable/md/term.md) | `GOD_POSITION` | 70 | 70 | 0 | 0 | 0 |
 | [`POSITION.term_zh.template.json`](POSITION.term_zh.template.json) | [`POSITION.term_zh`](../../../by_variable/md/term_zh.md) | `GOD_POSITION` | 70 | 70 | 0 | 0 | 0 |
-| [`POSITION.slot_zh.template.json`](POSITION.slot_zh.template.json) | [`POSITION.slot_zh`](../../../by_variable/md/slot_zh.md) | `POSITION` | 7 | 7 | 0 | 0 | 0 |
+| [`POSITION.slot_zh.template.json`](POSITION.slot_zh.template.json) | [`POSITION.slot_zh`](../../../by_variable/md/slot_zh.md) | `POSITION` | 70 | 70 | 0 | 0 | 0 |
 | [`POSITION.domains.template.json`](POSITION.domains.template.json) | [`POSITION.domains`](../../../by_variable/md/domains.md) | `GOD_POSITION` | 210 | 160 | 0 | 0 | 50 |
 | [`POSITION.domain_climb.template.json`](POSITION.domain_climb.template.json) | [`POSITION.domain_climb`](../../../by_variable/md/domain_climb.md) | `GOD_POSITION_DOMAIN` | 800 | 620 | 0 | 0 | 180 |

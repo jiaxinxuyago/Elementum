@@ -13,7 +13,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 | Station key | Variable | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Flags |
 |---|---|---|---|---|---|---|---|---|---|---|
-| `POSITION.term` | `POSITION.term` | text.vocab | GOD·POSITION × 70 | 1 | 1 | 70 | 70 | 0 | live | AXIS_CHANGED, NOT_IN_STATION |
+| `POSITION.term` | `POSITION.term` | text.vocab | GOD·POSITION × 70 | 1 | 1 | 70 | 70 | 0 | live | AXIS_CHANGED |
 | `CONDITION.term` | `CONDITION.term` | text.vocab | CONDITION × 3 | 1 | 1 | 3 | 3 | 0 | live | AXIS_CHANGED |
 | `CONDITION.term` | `REMEDY.term` | text.vocab | REMEDY × 2 | 1 | 1 | 2 | 2 | 0 | live | AXIS_CHANGED |
 
@@ -24,7 +24,7 @@ Fields that draw `POSITION.term`, each as `[UI Field] - [Var] - [AXIS] × [Count
 - `guidance.domain.seats`: Seat: name - POSITION.term - GOD·POSITION × 70 (text.vocab, from seeker). When: one seat in the gate
 - `profile.chart`: Seat row: seat name - POSITION.term - GOD·POSITION × 70 (text.vocab, from free)
 
-Note: Built in code: {persona} at the {gate} for a stem seat, {persona} inside the {gate} for a branch seat. Slots: GOD.persona_name and code.positions.GATES. The station twin is not obsolete.
+Note: Built in code: {persona} at the {gate} for a stem seat, {persona} inside the {gate} for a branch seat. Slots: GOD.persona_name and code.positions.GATES. The station twin is not obsolete. B26 S4 (8 December 2026): the station, which holds the live words since B28 part 5, is the source. No station word changed. Every code place that still holds them: source.also. The app still reads the code there until the B26 batch of its screen switches it to the content file, so the words are locked in the station (read-only in the md twin, lock_base). The code before the switch: content/positions.js (positionTerm (line 47), called at components/reading/positionsResolve.js:59).
 
 Fields that draw `CONDITION.term`, each as `[UI Field] - [Var] - [AXIS] × [Count]`:
 

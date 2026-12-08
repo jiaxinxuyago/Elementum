@@ -17,10 +17,10 @@
 
 | Key | Words |
 |---|---|
-| `term` · read-only | The Artisan at the Year Gate |
-| `term_zh` · read-only | 食神在年干 |
+| `term` · read-only: still shown from Elementum_App/src/content/positions.js, Elementum_App/src/components/reading/positionsResolve.js, editable once its screen reads the content file | The Artisan at the Year Gate |
+| `term_zh` · read-only: still shown from Elementum_App/src/content/positions.js, Elementum_App/src/components/reading/positionsResolve.js, editable once its screen reads the content file | 食神在年干 |
 | `gate` · read-only | Year Gate |
-| `slot_zh` · read-only | 年干 |
+| `slot_zh` · read-only: still shown from Elementum_App/src/content/positions.js, Elementum_App/src/components/reading/positionsResolve.js, editable once its screen reads the content file | 年干 |
 | `slot_kind` · read-only | stem |
 | `domains[0]` | Social |
 | `domains[1]` | Health |

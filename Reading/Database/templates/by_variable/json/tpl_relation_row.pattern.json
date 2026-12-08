@@ -16,31 +16,40 @@
     "missing": 0,
     "status": "live",
     "source": {
-      "kind": "code",
-      "path": "components/journey/LadderViews.jsx",
-      "key": "line 125",
-      "twin": {
-        "kind": "station",
-        "path": "TEMPLATED/tpl_relation_row.json",
-        "key": "candidates.pattern"
-      },
+      "kind": "station",
+      "path": "TEMPLATED/tpl_relation_row.json",
+      "key": "candidates.pattern",
       "also": [
-        "components/journey/RunSequence.jsx:97",
-        "components/journey/EnergyJourney.jsx:252",
-        "components/journey/FunctionReading.jsx:37",
-        "components/journey/MergedViews.jsx:382",
-        "components/dashboard/almanac/AlmanacYearB2.jsx:171, 216 and 345"
+        "components/journey/LadderViews.jsx:125 (with a full stop. The app reads this code copy until its B26 batch switches the screen.)",
+        "components/journey/RunSequence.jsx:93 (in the aria-label, then \". Open its page\")",
+        "components/journey/RunSequence.jsx:97 (the function as FnText)",
+        "components/journey/EnergyJourney.jsx:65 (with \" energy.\")",
+        "components/journey/EnergyJourney.jsx:247 (in the aria-label, then \". Read what it means in you\")",
+        "components/journey/EnergyJourney.jsx:252 (with a full stop)",
+        "components/journey/EnergyJourney.jsx:366 (with a full stop)",
+        "components/journey/FunctionReading.jsx:37 (with a full stop)",
+        "components/journey/MergedViews.jsx:382 (the function as FnText in focus)",
+        "components/journey/MergedViews.jsx:567 (with \" energy.\")",
+        "components/journey/MergedViews.jsx:578 (with \" energy.\")",
+        "components/dashboard/almanac/AlmanacYearB2.jsx:171",
+        "components/dashboard/almanac/AlmanacYearB2.jsx:216",
+        "components/dashboard/almanac/AlmanacYearB2.jsx:345",
+        "components/reading/ReadingDayMasterCard.jsx:35 (in the aria-label, then \", open its reading\")",
+        "components/reading/ReadingDayMasterCard.jsx:40 (the names in bold)",
+        "components/journey/JourneyStage.jsx:562 (with a full stop, the older design)",
+        "components/journey/JourneyStage.jsx:1115 (with a full stop, the older design)",
+        "components/journey/JourneyStage.jsx:1205 (the LeafReader title, the older design)",
+        "components/journey/JourneyStage.jsx:1220 (with a full stop, the older design)",
+        "components/journey/JourneyStage.jsx:1727 (the older design)"
       ]
     },
     "flags": [
-      "AXIS_CHANGED",
-      "NOT_IN_STATION"
+      "AXIS_CHANGED"
     ],
     "flag_note": {
-      "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
-      "NOT_IN_STATION": "The page writes the sentence in JSX and reads no station text."
+      "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
     },
-    "notes": "Ruling 21: the sentence is drawn from JSX. The station twin TEMPLATED/tpl_relation_row.json holds it in older words that no code reads, and it is the home the code must come to read. The twin is not obsolete. Slots: El, Relation. The sentence is typed in JSX in six files. The lines the base cited (JourneyStage.jsx:560 and 1198) are not drawn by the new design.",
+    "notes": "Ruling 21: the sentence is drawn from JSX. The station twin TEMPLATED/tpl_relation_row.json holds it in older words that no code reads, and it is the home the code must come to read. The twin is not obsolete. Slots: El, Relation. The sentence is typed in JSX in six files. The lines the base cited (JourneyStage.jsx:560 and 1198) are not drawn by the new design. B26 S4 (8 December 2026): the station, which holds the live words since B28 part 5, is the source. No station word changed. Every code place that still holds them: source.also. The app still reads the code there until the B26 batch of its screen switches it to the content file, so the words are locked in the station (read-only in the md twin, lock_base). The code before the switch: components/journey/LadderViews.jsx (line 125).",
     "pages": [
       "revelation.story.energy",
       "reading.dm.energies",
@@ -150,7 +159,13 @@
   "members": [
     {
       "member": "one",
-      "state": "written"
+      "state": "written",
+      "lines": [
+        {
+          "key": "pattern",
+          "text": "{El} is your {Fn}"
+        }
+      ]
     }
   ]
 }

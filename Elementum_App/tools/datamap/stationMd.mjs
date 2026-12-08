@@ -368,7 +368,8 @@ export const firstWords = (s, n = 70) => { const t = String(s ?? '').replace(/\n
 export { rel as repoRel };
 
 // ---- a word the app still shows from code (B26) --------------------------------------------------------------
-// A variable B26 moved from code to the station (its id starts with `code.`, its source is the station) keeps, under
+// A variable B26 moved from code to the station (its id starts with `code.` or its record names `switched_from_code`,
+// its source is the station: shownFromCode in load.mjs) keeps, under
 // source.also, the code places the app still reads its words from. Until its screen reads the content file (its R, E or
 // J batch takes those places out of source.also), an edit in the md would never reach a reader, so its words are
 // read-only in the twin and the sync refuses an edit. The lock comes off by itself when source.also names no code file.

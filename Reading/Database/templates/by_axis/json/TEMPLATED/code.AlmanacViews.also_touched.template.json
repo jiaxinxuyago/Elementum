@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.AlmanacViews.also_touched, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:937357245f0be3baf4b6c0e017059ae6f7271ef9972225cd2818d05f46e1b313",
-  "seal_parts": "f51f80b2dc78feed78f5a1f2baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc72ec3a1627f031c64adc7ed6e8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0f9d4ce189e8961ced5a3cbd74232d87d91a13ed07a3c203d6991490ff519c4c8d57d6d42a2d5f16267f9d43ee0c7aa2276d7497a0d69b4e6885b670c4d908d23b26d6af5e6096a057953dae9c48518ba8c92a7811b108ef6b7f79a9aebbf71b128993eb0b6f70c7b050dd47def65f2e79e32b073",
+  "seal": "sha256:3baa88b2741cd933e45e7cb515955a505be4c720ac497ce0c4e29bdfda72d2dc",
+  "seal_parts": "f51f80b2dc78feed78f5a1f2baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc72ec3a1627f031c64adc7ed6e8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0f9d4ce189e8961ced5a3cbd74232d87d91a13ed07a3c203d6991490ff519c4c8d57d6d42a2d5f16267f9d43ee0c7aa2276d7497a4b3a93a912ec5c5a33a5623387aa18ba480ce0806ad635848871d415edb7d2d8c48518ba8c92a7811b108ef6b7f79a9aebbf71b128993eb0b6f70c7b14f28f380836f8830bbd98f3",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -47,14 +47,16 @@
     "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
   },
   "content_lives_today": {
-    "words": "Code: Elementum_App/src/components/dashboard/almanac/AlmanacViews.jsx, TopAreas · p.al-also.",
+    "words": "The station file Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json, key candidates.also_touched.",
     "source": {
-      "kind": "code",
-      "path": "components/dashboard/almanac/AlmanacViews.jsx",
-      "key": "TopAreas · p.al-also",
+      "kind": "station",
+      "path": "TEMPLATED/tpl_almanac.json",
+      "key": "candidates.also_touched",
       "also": [
-        "components/dashboard/almanac/AlmanacMonthB1.jsx:141",
-        "components/dashboard/almanac/AlmanacYearB2.jsx:315"
+        "components/dashboard/almanac/AlmanacViews.jsx:351 (TopAreas p.al-also: also, then quiet. The app reads this code copy until its B26 batch switches the screen.)",
+        "components/dashboard/almanac/AlmanacViews.jsx:342 (TopAreas: all_quiet)",
+        "components/dashboard/almanac/AlmanacMonthB1.jsx:141 (p.amb-rest: also, then quiet)",
+        "components/dashboard/almanac/AlmanacYearB2.jsx:315 (p.yc-rest: quiet, then also)"
       ]
     }
   },
@@ -70,8 +72,8 @@
   },
   "slots_listed": "by member",
   "slots": [
-    {"slot":"one · part 1","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/almanac/AlmanacViews.jsx","key":"TopAreas · p.al-also","entry":"one"}},
-    {"slot":"one · part 2","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/almanac/AlmanacViews.jsx","key":"TopAreas · p.al-also","entry":"one"}},
-    {"slot":"one · part 3","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/almanac/AlmanacViews.jsx","key":"TopAreas · p.al-also","entry":"one"}}
+    {"slot":"also_touched.also","member":"one","form":"also","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.also_touched.also"}},
+    {"slot":"also_touched.quiet","member":"one","form":"quiet","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.also_touched.quiet"}},
+    {"slot":"also_touched.all_quiet","member":"one","form":"all_quiet","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.also_touched.all_quiet"}}
   ]
 }
