@@ -20,8 +20,9 @@ const code = (l) => l.replace(/\/\/.*$/, ''); // a comment is not a place
 let unlisted = 0;
 for (const id of IDS) {
   const v = vars.find((x) => x.id === id);
-  const listed = new Set(v.source.also.map((a) => /^([\w./-]+):(\d+)/.exec(a)).filter(Boolean).map((m) => `${m[1]}:${m[2]}`));
-  const tables = v.source.also.map((a) => /^([\w./-]+):(\d+) [A-Za-z_$]/.exec(a)).filter(Boolean).map((m) => [m[1], Number(m[2])]); // a named table: its next lines are its rows
+  const all = [...v.source.also, ...(v.engine_keys || [])]; // a place where the word is only a key of the engine is listed under engine_keys
+  const listed = new Set(all.map((a) => /^([\w./-]+):(\d+)/.exec(a)).filter(Boolean).map((m) => `${m[1]}:${m[2]}`));
+  const tables = all.map((a) => /^([\w./-]+):(\d+) [A-Za-z_$]/.exec(a)).filter(Boolean).map((m) => [m[1], Number(m[2])]); // a named table: its next lines are its rows
   const inTable = (f, n) => tables.some(([tf, tn]) => tf === f && n > tn && n <= tn + 12);
   const words = new Set();
   const leaves = (x) => (typeof x === 'string' ? words.add(x) : Object.values(x).forEach(leaves));
@@ -31,7 +32,7 @@ for (const id of IDS) {
   const hits = [];
   for (const [f, ls] of lines) ls.forEach((l, i) => { const c = code(l); const ws = searched.filter((w) => c.includes(w) || (id === 'code.chaptersResolve.LAND_VERB' && c.includes(w.toLowerCase()))); if (ws.length) hits.push({ place: `${f}:${i + 1}`, f, n: i + 1, ws }); });
   const out = hits.filter((h) => !listed.has(h.place) && !inTable(h.f, h.n));
-  console.log(`\n${id}: ${searched.length} words searched inside every line${left.length ? ` (${left.length} left to the exact scan: ${left.join(' ')})` : ''}, ${hits.length} lines hold one, ${out.length} of them not listed under source.also`);
+  console.log(`\n${id}: ${searched.length} words searched inside every line${left.length ? ` (${left.length} left to the exact scan: ${left.join(' ')})` : ''}, ${hits.length} lines hold one, ${out.length} of them not listed under source.also or engine_keys`);
   for (const h of out) { unlisted++; console.log(`  ${h.place}: ${h.ws.slice(0, 4).join(', ')} | ${lines.get(h.f)[h.n - 1].trim().slice(0, 150)}`); }
 }
 console.log(`\n${unlisted} lines hold a word and are not listed. Each is read by hand in SUMMARY.md.`);

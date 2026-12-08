@@ -12,5 +12,5 @@
   base (1482a04d, the round 3 stack): 8403 units of 262 variables, 0 changed. Now 8585 units of 272 variables: added 10 variables, 182 units. out_of_reach equal: true.
   main (origin/main): 7880 units of 226 variables, 0 changed.
 3. Elementum_App against 1482a04d: 2 files differ (Elementum_App/src/components/dev/dataVarMap.generated.json, Elementum_App/src/content/reading-content.json). Other than the content file and the dev map copy: 0. Uncommitted under Elementum_App: 0.
-4. The ten records: the station is the source, NOT_IN_STATION off, units and written as the code gives, the lock base holds 182 words, 58 code places under source.also each name a line that holds a word of the variable (and the name given). Every other field the map counts by is unchanged. Other records changed: 0.
+4. The ten records: the station is the source, NOT_IN_STATION off, units and written as the code gives, the lock base holds 182 words, 45 code places under source.also and 13 under engine_keys each name a line that holds a word of the variable (and the name given), none under both, and the lock reads the files of source.also only. Every other field the map counts by is unchanged. Other records changed: 0.
 PASS: 182 units of 10 variables equal the code (179 table comparisons, 130738 words given by the engine on 208 invented charts), the base and main unchanged.

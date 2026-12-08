@@ -7,7 +7,8 @@
 // 2. The file holds no other unit of the 10 variables, and every other variable of the base is unchanged.
 // 3. Under Elementum_App nothing differs from the base but the content file and the dev map copy.
 // 4. The ten records: the station is the source, the flag is off, the lock base holds every unit, every code place
-//    of source.also names a line that holds what it says.
+//    of source.also and of engine_keys names a line that holds what it says. A place is under one of the two, never
+//    both, and the lock reads source.also only (shownFromCode of the map loader is asked).
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
@@ -203,7 +204,8 @@ for (const f of other) fail(`${f} differs from the base`);
 // ======== 4. the ten records
 const vars = JSON.parse(fs.readFileSync(path.join(root, 'Reading/Database/datamap/variables.json'), 'utf8')).variables;
 const baseVars = JSON.parse(execFileSync('git', ['-C', root, 'show', `${BASE}:Reading/Database/datamap/variables.json`], { encoding: 'utf8', maxBuffer: 1 << 27 })).variables;
-let places = 0; let locked = 0; let otherRecords = 0;
+let places = 0; let keyPlaces = 0; let locked = 0; let otherRecords = 0;
+const { shownFromCode } = await import(path.join(root, 'Elementum_App/tools/datamap/load.mjs'));
 for (const v of vars) {
   const b = baseVars.find((x) => x.id === v.id);
   if (!IDS.includes(v.id)) { if (JSON.stringify(b) !== JSON.stringify(v)) { otherRecords++; fail(`the record of ${v.id} changed`); } continue; }
@@ -214,8 +216,14 @@ for (const v of vars) {
   if (Object.keys(v.lock_base || {}).length !== mine) fail(`${v.id}: lock base ${Object.keys(v.lock_base || {}).length} of ${mine}`);
   locked += Object.keys(v.lock_base || {}).length;
   for (const k of ['id', 'type', 'axis', 'count', 'forms', 'form_axis', 'alternates', 'units', 'written', 'status', 'pages', 'cells_with_no_line', 'units_reason', 'proof', 'name']) if (JSON.stringify(b[k]) !== JSON.stringify(v[k])) fail(`${v.id}: ${k} changed`);
-  for (const a of v.source.also) {
-    places++;
+  // the lock waits on the files of source.also only: a file named only under engine_keys is not among them
+  const lockFiles = shownFromCode(v); const alsoFiles = new Set(v.source.also.map((a) => `Elementum_App/src/${a.split(':')[0]}`));
+  if (JSON.stringify([...lockFiles].sort()) !== JSON.stringify([...alsoFiles].sort())) fail(`${v.id}: the lock reads ${lockFiles.join(', ')}, source.also names ${[...alsoFiles].join(', ')}`);
+  const at = (a) => a.split(' ')[0];
+  for (const k of v.engine_keys || []) if (v.source.also.some((a) => at(a) === at(k))) fail(`${v.id}: ${at(k)} is under source.also and under engine_keys`);
+  if ('engine_keys' in b) fail(`${v.id}: the base held engine_keys already`);
+  for (const a of [...v.source.also, ...(v.engine_keys || [])]) {
+    if (v.source.also.includes(a)) places++; else keyPlaces++;
     const m = /^([\w./-]+\.(?:jsx|js)):(\d+)(?: ([A-Za-z_$][\w$]*))? \((.*)\)$/.exec(a);
     if (!m) { fail(`${v.id}: cannot read ${a}`); continue; }
     const l = text(m[1]).split('\n')[Number(m[2]) - 1] || '';
@@ -226,7 +234,7 @@ for (const v of vars) {
     if (!words.some((w) => l.includes(w) || l.includes(w.toLowerCase()) || (m[3] && block.includes(w)))) fail(`${v.id}: ${m[1]}:${m[2]} holds none of its words`);
   }
 }
-say(`4. The ten records: the station is the source, NOT_IN_STATION off, units and written as the code gives, the lock base holds ${locked} words, ${places} code places under source.also each name a line that holds a word of the variable (and the name given). Every other field the map counts by is unchanged. Other records changed: ${otherRecords}.`);
+say(`4. The ten records: the station is the source, NOT_IN_STATION off, units and written as the code gives, the lock base holds ${locked} words, ${places} code places under source.also and ${keyPlaces} under engine_keys each name a line that holds a word of the variable (and the name given), none under both, and the lock reads the files of source.also only. Every other field the map counts by is unchanged. Other records changed: ${otherRecords}.`);
 
 say(bad ? `FAIL: ${bad} problems` : `PASS: ${expected.size} units of 10 variables equal the code (${n.tables} table comparisons, ${n.run} words given by the engine on ${charts} invented charts), the base and main unchanged.`);
 fs.writeFileSync(path.join(path.dirname(new URL(import.meta.url).pathname), process.env.PROOF_OUT || 'proof.out.txt'), out.join('\n') + '\n');

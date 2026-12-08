@@ -1,0 +1,10 @@
+base: 338 files, head: 338 files
+files only in the base: 0. Only in the head: 0.
+paired by the name without its hash: 338. The hash in the name differs on 25. The same content once each hashed name is read without its hash: 336. Different: 2.
+  assets/dataVarMap.generated.json: assets/dataVarMap.generated-Cplbjbyo.json (911259 bytes) against assets/dataVarMap.generated-BtZrTyo9.json (922117 bytes)
+  sw.js: the cache list holds 53 entries in the base and 53 in the head, the same files once each hashed name is read without its hash: true. The revision differs on 1: index.html (the page names the hashed chunks). The rest of the file, read as its syntax tree with the list sorted and the minifier's short local names read by their order: the same.
+PASS: the only differences are the dev map data and the cache list of the service worker.
+The dev map data (the hash of the map, and):
+  variables: 10 of 359 records changed: code.chaptersResolve.LAND_VERB, code.almanac.RARITY, code.CompatB1.TIE, code.yearSign.YEAR_ANIMAL, code.AlmanacViews.CUE, code.yearReactions.REACTION_ID, code.almanac.BOND_KIND, code.heluo.GRID, code.ProfileScreen.energy_current, code.ChartResonanceScreen.HOURS
+  totals: flags: {"unit":"A field is counted once, however many of its bindings carry the flag. A to {"unit":"A field is counted once, however many of its bindings carry the flag. A
+  every other key equal: true

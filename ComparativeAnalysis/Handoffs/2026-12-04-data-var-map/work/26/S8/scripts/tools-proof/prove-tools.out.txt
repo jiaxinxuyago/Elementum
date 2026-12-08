@@ -1,4 +1,4 @@
-scratch worktree of de63bfd5
+scratch worktree of 3a444ec0
 == A. The map tools, the twin tool, the content tool and the sync: no mode changes a station word
 $ node tools/build-template-twins.mjs
   exit 0
@@ -131,7 +131,7 @@ $ node tools/build-data-var-map.mjs --check
 $ node tools/build-reading-content.mjs --check
   exit 1
   | ✗ 2 locked words in the station are not as moved from code (B26 lock). The app still shows the code's words, so the content file keeps them as they were:
-  |   00_NAMED/EVENT_KIND/event_kinds.json · sign_zh.frame["半合局"] (code.almanac.BOND_KIND): the station word "半合" has no lock base: the record does not say what was moved. The app still shows this word from Elementum_App/src/engine/almanac/index.js, Ele
+  |   00_NAMED/EVENT_KIND/event_kinds.json · sign_zh.frame["半合局"] (code.almanac.BOND_KIND): the station word "半合" has no lock base: the record does not say what was moved. The app still shows this word from Elementum_App/src/engine/depth/chartDepth.js, 
   |   00_NAMED/EVENT_KIND/event_kinds.json · sign_zh.frame["半合"] (code.almanac.BOND_KIND): the station word is in the lock base, and no slot of the map reaches it now (the key was renamed or removed). The app still shows this word from Elementum_App/src/engin
   content file: unchanged
 $ node tools/build-reading-content.mjs --check
@@ -257,4 +257,3 @@ $ node tools/qa-data-var-map.mjs
   |   No warning of the recount.
   obsolete row: "lives_in": "00_NAMED/EVENT_KIND/*.json · __ore.retired_2026-12-08_md_edit"
   obsolete row: "lives_in": "00_NAMED/HEXAGRAM/*.json · __ore.retired_2026-12-08_md_edit"
-sh: 0: getcwd() failed: No such file or directory

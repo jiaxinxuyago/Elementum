@@ -1,25 +1,25 @@
 
-code.chaptersResolve.LAND_VERB: 4 words searched inside every line (2 left to the exact scan: Joins Repeats), 4 lines hold one, 2 of them not listed under source.also
+code.chaptersResolve.LAND_VERB: 4 words searched inside every line (2 left to the exact scan: Joins Repeats), 4 lines hold one, 2 of them not listed under source.also or engine_keys
   content/mergedReading.js:114: Strikes | "火_水": "The Candle sputters as a raindrop from the open window strikes it, and the flame shrinks low and then recovers.",
   engine/dayMetrics.js:124: Strikes | const staminaFacts = [strain ? tieFact('day', tie.day) || tieFact('month', tie.month) : 'Nothing strikes your Day branch, the seat of the body',
 
-code.almanac.BOND_KIND: 7 words searched inside every line (1 left to the exact scan: 刑), 21 lines hold one, 4 of them not listed under source.also
+code.almanac.BOND_KIND: 7 words searched inside every line (1 left to the exact scan: 刑), 21 lines hold one, 4 of them not listed under source.also or engine_keys
   engine/calculator.js:138: 六合 | if (present.has(a) && present.has(b)) out.push({ type: 'combination', zh: '六合', en: 'Combination', branches: [a, b], elements: [elOf(a), elOf(b)] });
   engine/calculator.js:140: 六冲 | if (present.has(a) && present.has(b)) out.push({ type: 'clash', zh: '六冲', en: 'Clash', branches: [a, b], elements: [elOf(a), elOf(b)] });
   engine/calculator.js:142: 六害 | if (present.has(a) && present.has(b)) out.push({ type: 'harm', zh: '六害', en: 'Harm', branches: [a, b], elements: [elOf(a), elOf(b)] });
   engine/calculator.js:148: 自刑 | if (branches.filter((x) => x === b).length >= 2) out.push({ type: 'penalty', zh: '自刑', en: 'Self-Penalty', branches: [b, b], elements: [elOf(b), elOf(
 
-code.almanac.RARITY: 7 words searched inside every line, 8 lines hold one, 4 of them not listed under source.also
+code.almanac.RARITY: 7 words searched inside every line, 8 lines hold one, 4 of them not listed under source.also or engine_keys
   content/k2.js:358: once a year | 'Shared stakes': 'Each significant thing you own ends up shared with someone at some point, through family land, a joint venture, or a marriage. Agree
   content/k2.js:437: once a year | Order: 'Your rules feel less like orders and more like the lay of the land, and things stay where you put them. Go back over those rules once a year. 
   content/k2.js:669: once a year | Wealth: 'You manage wealth as a flow. You direct your salary, spread your income across several streams, and find leaks early. You prosper by routing 
   content/tgPatterns.js:66: once a year | reading: 'Your money attracts company. Friends bring ventures, family bring needs, partners bring opinions, and you lose some wherever it is unclear w
 
-code.CompatB1.TIE: 5 words searched inside every line (3 left to the exact scan: 比 克 生), 7 lines hold one, 2 of them not listed under source.also
+code.CompatB1.TIE: 5 words searched inside every line (3 left to the exact scan: 比 克 生), 7 lines hold one, 2 of them not listed under source.also or engine_keys
   content/k2.js:112: You feed them | Children: 'You are patient with children and students. You feed them, give them space, and let them grow at their own speed rather than yours, and you
   content/k2.js:599: You match | overview: 'Your Water moves as the Twin: a current that keeps its own channel while running beside others. You match people without merging into them,
 
-code.yearSign.YEAR_ANIMAL: 8 words searched inside every line (4 left to the exact scan: Dog Ox Pig Rat), 11 lines hold one, 9 of them not listed under source.also
+code.yearSign.YEAR_ANIMAL: 8 words searched inside every line (4 left to the exact scan: Dog Ox Pig Rat), 11 lines hold one, 9 of them not listed under source.also or engine_keys
   components/dashboard/ChartResonanceScreen.jsx:24: Tiger | { br: '寅', animal: 'Tiger',   win: '3–5am',    h: 4,  tags: ['predawn', 'bold', 'pioneering'] },
   components/dashboard/ChartResonanceScreen.jsx:25: Rabbit | { br: '卯', animal: 'Rabbit',  win: '5–7am',    h: 6,  tags: ['dawn', 'gentle', 'fresh'] },
   components/dashboard/ChartResonanceScreen.jsx:26: Dragon | { br: '辰', animal: 'Dragon',  win: '7–9am',    h: 8,  tags: ['morning', 'ambitious', 'expansive'] },
@@ -30,9 +30,9 @@ code.yearSign.YEAR_ANIMAL: 8 words searched inside every line (4 left to the exa
   components/dashboard/ChartResonanceScreen.jsx:31: Rooster | { br: '酉', animal: 'Rooster', win: '5–7pm',    h: 18, tags: ['dusk', 'precise', 'exacting'] },
   engine/functionMetrics.js:84: Horse | * name of the function its stem belongs to. A Fire Horse year for a Geng Metal reader: Leadership, Responsibility, Order.
 
-code.AlmanacViews.CUE: 0 words searched inside every line (4 left to the exact scan: Mixed Open Quiet Tested), 0 lines hold one, 0 of them not listed under source.also
+code.AlmanacViews.CUE: 0 words searched inside every line (4 left to the exact scan: Mixed Open Quiet Tested), 0 lines hold one, 0 of them not listed under source.also or engine_keys
 
-code.yearReactions.REACTION_ID: 13 words searched inside every line, 33 lines hold one, 21 of them not listed under source.also
+code.yearReactions.REACTION_ID: 13 words searched inside every line, 33 lines hold one, 21 of them not listed under source.also or engine_keys
   components/reading/depthResolve.js:210: 官杀混杂 | const BREAKER_ID = { 比劫: 'peers', 官杀混杂: 'mixed', 伤官: 'virtuoso', 七杀: 'general', 偏印: 'alchemist', 正官: 'magistrate', 财: 'money', '食神 starved': 'starved'
   components/reading/depthResolve.js:211: 官杀混杂 | const BREAKER = { 比劫: 'equals beside it', 官杀混杂: 'the Magistrate and the General mixing', 伤官: 'the Virtuoso', 七杀: 'the General', 偏印: 'the Alchemist', 正
   content/archetypeSource.js:1387: 伤官见官 | `伤官见官，为祸百端: in structural tension with any authority that tries to evaluate the output by conventional standards`,
@@ -55,11 +55,11 @@ code.yearReactions.REACTION_ID: 13 words searched inside every line, 33 lines ho
   engine/depth/chartDepth.js:168: 伤官见官 | return soften(r('broken', 'magistrate', 'seal', SEAL, '伤官见官'), ['正官']);
   engine/depth/chartDepth.js:181: 食伤生财 | if (has(...WEALTH) && has(...OUT)) return r('formed', 'none', null, null, '阳刃用财，食伤生财', 'wealth');
 
-code.heluo.GRID: 15 words searched inside every line (49 left to the exact scan: 乾 坤 屯 蒙 需 讼 师 比 履 泰 否 谦 豫 随 蛊 临 观 贲 剥 复 颐 坎 离 咸 恒 遁 晋 睽 蹇 解 损 益 夬 姤 萃 升 困 井 革 鼎 震 艮 渐 丰 旅 巽 兑 涣 节), 9 lines hold one, 0 of them not listed under source.also
+code.heluo.GRID: 15 words searched inside every line (49 left to the exact scan: 乾 坤 屯 蒙 需 讼 师 比 履 泰 否 谦 豫 随 蛊 临 观 贲 剥 复 颐 坎 离 咸 恒 遁 晋 睽 蹇 解 损 益 夬 姤 萃 升 困 井 革 鼎 震 艮 渐 丰 旅 巽 兑 涣 节), 9 lines hold one, 0 of them not listed under source.also or engine_keys
 
-code.ProfileScreen.energy_current: 2 words searched inside every line, 7 lines hold one, 0 of them not listed under source.also
+code.ProfileScreen.energy_current: 2 words searched inside every line, 7 lines hold one, 0 of them not listed under source.also or engine_keys
 
-code.ChartResonanceScreen.HOURS: 20 words searched inside every line (16 left to the exact scan: Ox 丑 Pig 亥 午 卯 Rat 子 寅 巳 Dog 戌 未 申 辰 酉), 15 lines hold one, 3 of them not listed under source.also
+code.ChartResonanceScreen.HOURS: 20 words searched inside every line (16 left to the exact scan: Ox 丑 Pig 亥 午 卯 Rat 子 寅 巳 Dog 戌 未 申 辰 酉), 15 lines hold one, 3 of them not listed under source.also or engine_keys
   components/dashboard/almanac/AlmanacViews.jsx:302: Horse, Rabbit, Tiger, Snake | const YEAR_ANIMAL = { 子: 'Rat', 丑: 'Ox', 寅: 'Tiger', 卯: 'Rabbit', 辰: 'Dragon', 巳: 'Snake', 午: 'Horse', 未: 'Goat', 申: 'Monkey', 酉: 'Rooster', 戌: 'Dog',
   engine/almanac/yearSign.js:19: Horse, Rabbit, Tiger, Snake | export const YEAR_ANIMAL = { 子: 'Rat', 丑: 'Ox', 寅: 'Tiger', 卯: 'Rabbit', 辰: 'Dragon', 巳: 'Snake', 午: 'Horse', 未: 'Goat', 申: 'Monkey', 酉: 'Rooster', 戌:
   engine/functionMetrics.js:84: Horse | * name of the function its stem belongs to. A Fire Horse year for a Geng Metal reader: Leadership, Responsibility, Order.
