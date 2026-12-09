@@ -9491,10 +9491,7 @@
       "source": {
         "kind": "station",
         "path": "00_NAMED/CODEX_ENTRY/codex.json",
-        "key": "candidates.entries",
-        "also": [
-          "components/dashboard/CodexScreen.jsx:29 ENTRIES (title, hanzi, def and body of each entry. The app reads this code copy until its B26 batch switches the screen.)"
-        ]
+        "key": "candidates.entries"
       },
       "pages": [
         "codex.entry",
@@ -9506,49 +9503,10 @@
       "flag_note": {
         "SPECIAL_FAMILY": "CODEX_ENTRY: A fixed list of entries that can grow, not a class of archetypes."
       },
-      "notes": "Eight teaching entries, each with a title, a Chinese sign and a body. Fixed text: the Five Elements entry lists the five elements. Five parts an entry: title, sign, definition and two paragraphs (components/dashboard/CodexScreen.jsx:29 to 127). The line In your chart is the variable code.CodexScreen.ref. B26 S6 (8 December 2026): the words moved into the station file beside the card of CODEX_ENTRY (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/dashboard/CodexScreen.jsx, ENTRIES.",
-      "lock_base": {
-        "00_NAMED/CODEX_ENTRY/codex.json · entries[\"Clashes & Combinations\"].body[0]": "f5ac0a25aa4d",
-        "00_NAMED/CODEX_ENTRY/codex.json · entries[\"Clashes & Combinations\"].body[1]": "01faec96d72a",
-        "00_NAMED/CODEX_ENTRY/codex.json · entries[\"Clashes & Combinations\"].def": "6b5385d65f6e",
-        "00_NAMED/CODEX_ENTRY/codex.json · entries[\"Clashes & Combinations\"].hanzi": "f781403a5569",
-        "00_NAMED/CODEX_ENTRY/codex.json · entries[\"Clashes & Combinations\"].title": "d06294cef0ef",
-        "00_NAMED/CODEX_ENTRY/codex.json · entries[\"Day Master\"].body[0]": "b1fb58e77223",
-        "00_NAMED/CODEX_ENTRY/codex.json · entries[\"Day Master\"].body[1]": "d0fa45664c21",
-        "00_NAMED/CODEX_ENTRY/codex.json · entries[\"Day Master\"].def": "e0849a010d94",
-        "00_NAMED/CODEX_ENTRY/codex.json · entries[\"Day Master\"].hanzi": "3798e4d66a0c",
-        "00_NAMED/CODEX_ENTRY/codex.json · entries[\"Day Master\"].title": "c475c356c22a",
-        "00_NAMED/CODEX_ENTRY/codex.json · entries[\"Life Chapters\"].body[0]": "2202b35bcda4",
-        "00_NAMED/CODEX_ENTRY/codex.json · entries[\"Life Chapters\"].body[1]": "a4e53e473f14",
-        "00_NAMED/CODEX_ENTRY/codex.json · entries[\"Life Chapters\"].def": "27f3de2950ba",
-        "00_NAMED/CODEX_ENTRY/codex.json · entries[\"Life Chapters\"].hanzi": "b19b47d5cf9d",
-        "00_NAMED/CODEX_ENTRY/codex.json · entries[\"Life Chapters\"].title": "bae018dcca2b",
-        "00_NAMED/CODEX_ENTRY/codex.json · entries[\"The Council\"].body[0]": "064753c0f296",
-        "00_NAMED/CODEX_ENTRY/codex.json · entries[\"The Council\"].body[1]": "c565e9e63236",
-        "00_NAMED/CODEX_ENTRY/codex.json · entries[\"The Council\"].def": "d8d3aab46ed2",
-        "00_NAMED/CODEX_ENTRY/codex.json · entries[\"The Council\"].hanzi": "a319ce411ba5",
-        "00_NAMED/CODEX_ENTRY/codex.json · entries[\"The Council\"].title": "4ab7b33e3981",
-        "00_NAMED/CODEX_ENTRY/codex.json · entries[\"The Five Elements\"].body[0]": "99e569a9dfb5",
-        "00_NAMED/CODEX_ENTRY/codex.json · entries[\"The Five Elements\"].body[1]": "3b1cb3dbd055",
-        "00_NAMED/CODEX_ENTRY/codex.json · entries[\"The Five Elements\"].def": "0627691984fe",
-        "00_NAMED/CODEX_ENTRY/codex.json · entries[\"The Five Elements\"].hanzi": "b2f6a7e38a98",
-        "00_NAMED/CODEX_ENTRY/codex.json · entries[\"The Five Elements\"].title": "a3ef4ba3ff99",
-        "00_NAMED/CODEX_ENTRY/codex.json · entries[\"Void & Empty Branch\"].body[0]": "720c81901e3a",
-        "00_NAMED/CODEX_ENTRY/codex.json · entries[\"Void & Empty Branch\"].body[1]": "3bb3ed53427f",
-        "00_NAMED/CODEX_ENTRY/codex.json · entries[\"Void & Empty Branch\"].def": "5ea1d44641c7",
-        "00_NAMED/CODEX_ENTRY/codex.json · entries[\"Void & Empty Branch\"].hanzi": "f322ce7253cc",
-        "00_NAMED/CODEX_ENTRY/codex.json · entries[\"Void & Empty Branch\"].title": "83223b8d1e44",
-        "00_NAMED/CODEX_ENTRY/codex.json · entries[\"What is BaZi?\"].body[0]": "8a774b66a81a",
-        "00_NAMED/CODEX_ENTRY/codex.json · entries[\"What is BaZi?\"].body[1]": "d86e6192753e",
-        "00_NAMED/CODEX_ENTRY/codex.json · entries[\"What is BaZi?\"].def": "70c53a6a1f4d",
-        "00_NAMED/CODEX_ENTRY/codex.json · entries[\"What is BaZi?\"].hanzi": "d9de771b4abb",
-        "00_NAMED/CODEX_ENTRY/codex.json · entries[\"What is BaZi?\"].title": "a223ea65a03c",
-        "00_NAMED/CODEX_ENTRY/codex.json · entries[\"Yin / Yang Polarity\"].body[0]": "4328a1f7df22",
-        "00_NAMED/CODEX_ENTRY/codex.json · entries[\"Yin / Yang Polarity\"].body[1]": "0264ff2e6ac2",
-        "00_NAMED/CODEX_ENTRY/codex.json · entries[\"Yin / Yang Polarity\"].def": "045a4331d779",
-        "00_NAMED/CODEX_ENTRY/codex.json · entries[\"Yin / Yang Polarity\"].hanzi": "212f1670df1e",
-        "00_NAMED/CODEX_ENTRY/codex.json · entries[\"Yin / Yang Polarity\"].title": "08e5c5cd7af3"
-      }
+      "notes": "Eight teaching entries, each with a title, a Chinese sign and a body. Fixed text: the Five Elements entry lists the five elements. Five parts an entry: title, sign, definition and two paragraphs (components/dashboard/CodexScreen.jsx:29 to 127). The line In your chart is the variable code.CodexScreen.ref. B26 S6 (8 December 2026): the words moved into the station file beside the card of CODEX_ENTRY (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/dashboard/CodexScreen.jsx, ENTRIES. B26 G4 (9 December 2026): CodexScreen.jsx reads the title, the hanzi, the definition and the two paragraphs of each entry from the content file by its title (W, and the getters of ENTRIES). No code copy is left, so the lock is off.",
+      "engine_keys": [
+        "components/dashboard/CodexScreen.jsx:29 ENTRIES (the key, the title, the tier and the line of each of the eight entries. The title (What is BaZi? to Yin / Yang Polarity) is the member of the CODEX_ENTRY axis, the address of the words in the content file, and what the count test and the member lists of the map read. The page prints the title read from the station. A key of the page, never printed from here. By owner Q35 it stays in code.)"
+      ]
     },
     {
       "id": "code.journeyData.words_sheet",
@@ -12210,27 +12168,17 @@
       "forms": 2,
       "form_axis": "PART",
       "alternates": 1,
-      "units": 10,
-      "units_reason": "10 lines of 16 cells: seven entries have a line, three of them a second form (Day Master band and no_band, The Five Elements dominant and no_dominant, Clashes & Combinations many and one). The Void entry has no line.",
+      "units": 12,
+      "units_reason": "12: 10 lines of 16 cells (seven entries have a line, three of them a second form: Day Master band and no_band, The Five Elements dominant and no_dominant, Clashes & Combinations many and one. The Void entry has no line), and the two words of the polarity that fill {polarity} (polarity, yin and yang).",
       "cells_with_no_line": [
         "Void & Empty Branch"
       ],
-      "written": 10,
+      "written": 12,
       "status": "live",
       "source": {
         "kind": "station",
         "path": "00_NAMED/CODEX_ENTRY/codex.json",
-        "key": "candidates.ref",
-        "also": [
-          "components/dashboard/CodexScreen.jsx:29 ENTRIES (ref, one function an entry builds its line. The app reads this code copy until its B26 batch switches the screen.)",
-          "components/dashboard/CodexScreen.jsx:39 (What is BaZi?)",
-          "components/dashboard/CodexScreen.jsx:52 (Day Master: band and no_band)",
-          "components/dashboard/CodexScreen.jsx:66 (The Five Elements: dominant and no_dominant)",
-          "components/dashboard/CodexScreen.jsx:79 (The Council)",
-          "components/dashboard/CodexScreen.jsx:91 (Life Chapters)",
-          "components/dashboard/CodexScreen.jsx:103 (Clashes & Combinations: many and one)",
-          "components/dashboard/CodexScreen.jsx:124 (Yin / Yang Polarity)"
-        ]
+        "key": "candidates.ref"
       },
       "pages": [
         "codex.entry",
@@ -12242,20 +12190,11 @@
       "flag_note": {
         "SPECIAL_FAMILY": "CODEX_ENTRY: A fixed list of entries that can grow, not a class of archetypes."
       },
-      "notes": "Units 7 of 8: the Void entry has no line. Slots: the four pillars, the Day Master's stem, polarity, element and strength band, the count of each element and the dominant one, the persona names on the three stems (GOD.persona_name), the element and ages of the current decade, the count of patterns between branches. To write: 7 of 8. Left out: the Void entry, which has no line. B26 S6 (8 December 2026): the words moved into the station file beside the card of CODEX_ENTRY (owner Q34), read from the code by script, never retyped. Forms 2 (PART), units 10, see units_reason. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/dashboard/CodexScreen.jsx, ENTRIES[].ref.",
+      "notes": "Units 7 of 8: the Void entry has no line. Slots: the four pillars, the Day Master's stem, polarity, element and strength band, the count of each element and the dominant one, the persona names on the three stems (GOD.persona_name), the element and ages of the current decade, the count of patterns between branches. To write: 7 of 8. Left out: the Void entry, which has no line. B26 S6 (8 December 2026): the words moved into the station file beside the card of CODEX_ENTRY (owner Q34), read from the code by script, never retyped. Forms 2 (PART), units 10, see units_reason. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/dashboard/CodexScreen.jsx, ENTRIES[].ref. B26 G4 (9 December 2026): CodexScreen.jsx reads each line from the content file and fills it (REF), every value as the typed template set it. The J list: the word of the polarity that fills {polarity} (Yin, Yang, CodexScreen.jsx:52 and :124), read from the code by script, is in the station under candidates.ref.polarity, a member beside the axis. No code copy is left, so the lock is off.",
       "proof": "CodexScreen.jsx:37, 49, 62, 76, 89, 101, 113 and 122: one function an entry builds the line from the chart. Seven sentences. The Void entry returns none (line 113).",
       "proposed_by": "2P2",
-      "lock_base": {
-        "00_NAMED/CODEX_ENTRY/codex.json · ref[\"Clashes & Combinations\"].many": "5df6c0d98a16",
-        "00_NAMED/CODEX_ENTRY/codex.json · ref[\"Clashes & Combinations\"].one": "19ba4d1cc9f6",
-        "00_NAMED/CODEX_ENTRY/codex.json · ref[\"Day Master\"].band": "3482ea8c7d69",
-        "00_NAMED/CODEX_ENTRY/codex.json · ref[\"Day Master\"].no_band": "5f695915ee8a",
-        "00_NAMED/CODEX_ENTRY/codex.json · ref[\"Life Chapters\"]": "2704aeb12177",
-        "00_NAMED/CODEX_ENTRY/codex.json · ref[\"The Council\"]": "d4796c67cf18",
-        "00_NAMED/CODEX_ENTRY/codex.json · ref[\"The Five Elements\"].dominant": "1a2592ef037d",
-        "00_NAMED/CODEX_ENTRY/codex.json · ref[\"The Five Elements\"].no_dominant": "1c6410ef41b8",
-        "00_NAMED/CODEX_ENTRY/codex.json · ref[\"What is BaZi?\"]": "6173a2fbf9f4",
-        "00_NAMED/CODEX_ENTRY/codex.json · ref[\"Yin / Yang Polarity\"]": "4144a107b0c8"
+      "members_beside_axis": {
+        "polarity": "The word of the Day Master's polarity that fills {polarity} in the lines of Day Master and Yin / Yang Polarity (yin, yang). The same for every entry."
       }
     },
     {

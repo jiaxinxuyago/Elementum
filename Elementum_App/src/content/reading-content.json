@@ -3,15 +3,15 @@
  "format": "elementum.reading-content/4",
  "counts": {
   "variables": 284,
-  "units": 8748,
+  "units": 8750,
   "out_of_reach": 233
  },
- "digest": "sha256:1d0b1ce84a3bde30e5fa39a67d53d1f59f54d74f82d3863e79a078d0612ff367",
+ "digest": "sha256:78ce9ab6e60afefb31f6af0bc62701dc875899e4bcfeef71e463a3a4a68c218d",
  "held": {
   "variables": 218,
-  "units": 7423,
+  "units": 7425,
   "out_of_reach": 193,
-  "digest": "sha256:88bfea2a11cf99d68e4b652da54f0a1ce3f6afbbaa22827cc6b03f05e555804e"
+  "digest": "sha256:8cab18dfd7391cbb5b92bb665926052d09e16db67cae51f3926517cd3f3d7abf"
  },
  "parts": {
   "dev": {
@@ -17048,6 +17048,14 @@
     "Yin / Yang Polarity": {
      "-": {
       "-": "Your Day Master is {polarity} {element}."
+     }
+    },
+    "polarity": {
+     "yang": {
+      "-": "Yang"
+     },
+     "yin": {
+      "-": "Yin"
      }
     }
    }

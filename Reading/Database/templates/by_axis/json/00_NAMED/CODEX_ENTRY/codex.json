@@ -102,7 +102,11 @@
         "many": "Your chart has {number} active patterns between its branches.",
         "one": "Your chart has {number} active pattern between its branches."
       },
-      "Yin / Yang Polarity": "Your Day Master is {polarity} {element}."
+      "Yin / Yang Polarity": "Your Day Master is {polarity} {element}.",
+      "polarity": {
+        "yin": "Yin",
+        "yang": "Yang"
+      }
     },
     "almanac_note": {
       "The Five Elements": "The five elements",
@@ -177,6 +181,19 @@
       "ruling": "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 batch G3 (work/21/PLAN.md section 10: the words of the J lists). Read from the code by work/28/G3/scripts/jwords.mjs, never retyped.",
       "batch": "B26 G3",
       "note": "The Council: the note of the Codex door on the day condition page (AlmanacDayB1.jsx), which opens the entry of the ten gods. door.label: the label of the Codex door. The Almanac pages print it (AlmanacViews.jsx, AlmanacYearB2.jsx, AlmanacDayB1.jsx). The pair page and the Blueprint still hold their own copy. door.fallback: the note of a door whose Codex key has no note of its own."
+    },
+    {
+      "field": "ref",
+      "variable": "code.CodexScreen.ref",
+      "forms": [
+        "polarity.yin",
+        "polarity.yang"
+      ],
+      "adopted_from": "app code, the words as the app held them at commit 6416a8e6 (9 December 2026): components/dashboard/CodexScreen.jsx:52 · components/dashboard/CodexScreen.jsx:124",
+      "date": "2026-12-09",
+      "ruling": "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 batch G4 (work/21/PLAN.md section 10: the words of the J lists). Read from the code by work/29/G4/scripts/g4words.mjs, never retyped.",
+      "batch": "B26 G4",
+      "note": "polarity: the word of the Day Master's polarity that fills {polarity} in the lines of Day Master and Yin / Yang Polarity (CodexScreen.jsx, the same two words typed in both). The same for every entry."
     }
   ]
 }

@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.CodexScreen.ENTRIES, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:13b431ceb5dc2065e619ef516f6ebe3c59308dac9fac2124fd0fb5e072b91742",
-  "seal_parts": "8276a398dc78feedb9fa4545baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc8908176e35d84a8f23042d06e8248ad12d4e2994449285777a5c6535d9fecc86af33045ddea312c89e8961ced5a3cbd74232d87d91a13ed0998c8e7dc24f37157a3c203d6991490f2af3b9b4bb4cca3f5482dc7f67f9d43ee0c7aa2276d7497ad3797f4012ec5c5a08946b0ba5c1caff3a28a74ac48518bab260cc2a5885d5a2b7f79a9aebbf71b128993eb0b6f70c7b36aeda5197dd4f878d591256e430b8a32cdddf78b8f381fa19c6a7515dcd3d7ad905224fb5beb11d70a749380c0f58fa60c4914ceb847df30f60590ef87400a4364313df80216f36d49aac3b4cfe46670af556f83e8b0ebe3ccf2fc181965a187ee71f4f546397b3fc8ad2719b8f9c82768d92e99819fe2b4063725de2403107cfc7cc4276baf423b9d3cfc19c921ac6295d2973e800d42192e3fd4765e170ce",
+  "seal": "sha256:a5115bc755ab8f4c0c3c497c7a6d0a090bdde86b073e8e7f0160d51261447d30",
+  "seal_parts": "8276a398dc78feedb9fa4545baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc8908176e35d84a8f23042d06e8248ad12d4e2994449285777a5c6535d9fecc86af33045ddea312c89e8961ced5a3cbd74232d87d91a13ed0998c8e7dc24f37157a3c203d6991490f2af3b9b4bb4cca3f5482dc7f67f9d43ee0c7aa2276d7497ad3797f4012ec5c5a08946b0ba5c1caffc48518bab260cc2a5885d5a2b7f79a9aebbf71b128993eb0b6f70c7b36aeda5197dd4f878d591256e430b8a32cdddf78b8f381fa19c6a7515dcd3d7ad905224fb5beb11d70a749380c0f58fa60c4914ceb847df30f60590ef87400a4364313df80216f36d49aac3b4cfe46670af556f83e8b0ebe3ccf2fc181965a187ee71f4f546397b3fc8ad2719b8f9c82768d92e99819fe2b4063725de2403107cfc7cc4276baf423b9d3cfc19c921ac6295d2973e800d42192e3fd4765e170ce",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -53,10 +53,7 @@
     "source": {
       "kind": "station",
       "path": "00_NAMED/CODEX_ENTRY/codex.json",
-      "key": "candidates.entries",
-      "also": [
-        "components/dashboard/CodexScreen.jsx:29 ENTRIES (title, hanzi, def and body of each entry. The app reads this code copy until its B26 batch switches the screen.)"
-      ]
+      "key": "candidates.entries"
     }
   },
   "slot_states": {

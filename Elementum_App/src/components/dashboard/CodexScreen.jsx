@@ -12,7 +12,7 @@
 //   Void & Empty Branch · Yin/Yang Polarity.
 // ===================================================================
 
-import { useEffect, useState } from 'react';
+import { useEffect, useState } from 'react'; import { unit } from '../../content/readingContentLoader.js';
 import { useChart } from '../../store/chartContext.jsx';
 import { useUpgrade } from './UpgradeModal.jsx';
 import { Icon } from '../shared/icons';
@@ -24,104 +24,104 @@ import {
 } from '../../styles/tokens';
 
 const ELEMENT_ORDER = ['Metal', 'Wood', 'Water', 'Fire', 'Earth'];
-
-// Each entry: { key, title, hanzi, tier, def, body[], ref(chart) }
+const W = (title, form) => unit('code.CodexScreen.ENTRIES', title, form); const POL = (p) => unit('code.CodexScreen.ref', 'polarity', p === 'yin' ? 'yin' : 'yang');
+const REF = (title, form, values) => unit('code.CodexScreen.ref', title, form, '-', { values: Object.fromEntries(Object.entries(values).map(([k, v]) => [k, `${v}`])) });   // B26 G4: each entry is { key, title, tier, ref(chart) }. title is the member of CODEX_ENTRY, the address of the entry's words in the content file (the title it prints, hanzi, def, body). A line of ref takes every value as its typed template set it
 const ENTRIES = [
   {
-    key: 'fourpillars', title: 'What is BaZi?', hanzi: '四 柱', tier: 'free',
-    def: 'BaZi (八字, “eight characters”) reads the four pillars of your birth — year, month, day, and hour — each a pairing of a Heavenly Stem and an Earthly Branch.',
-    body: [
-      'Two characters per pillar, four pillars: eight characters in total. Together they map the elemental weather present at the moment you were born.',
-      'The system is not prediction — it is a portrait of tendencies. It describes the forces you move with and against, so you can work with your nature rather than around it.',
-    ],
+    key: 'fourpillars', title: 'What is BaZi?', tier: 'free',
+    get hanzi() { return W(this.title, 'hanzi'); }, get def() { return W(this.title, 'def'); },
+    get body() { return [
+      W(this.title, 'body.1'),
+      W(this.title, 'body.2'),
+    ]; },
     ref: (c) => {
       const p = c?.pillars; if (!p) return null;
-      return `Your four pillars: ${p.year.stem}${p.year.branch} · ${p.month.stem}${p.month.branch} · ${p.day.stem}${p.day.branch} · ${p.hour.stem}${p.hour.branch}.`;
+      return REF('What is BaZi?', '-', { year_stem: p.year.stem, year_branch: p.year.branch, month_stem: p.month.stem, month_branch: p.month.branch, day_stem: p.day.stem, day_branch: p.day.branch, hour_stem: p.hour.stem, hour_branch: p.hour.branch });
     },
   },
   {
-    key: 'daymaster', title: 'Day Master', hanzi: '日 主', tier: 'free',
-    def: 'Your Day Master is the Heavenly Stem of your day pillar — the single character that stands for you, and the lens through which the rest of the chart is read.',
-    body: [
-      'Every other element in the chart is interpreted by its relationship to the Day Master: what supports it, what drains it, what it controls, what controls it.',
-      'A Day Master can be strong or weak depending on how much the surrounding chart feeds or spends it. Neither is “better” — each asks for a different way of moving through the world.',
-    ],
+    key: 'daymaster', title: 'Day Master', tier: 'free',
+    get hanzi() { return W(this.title, 'hanzi'); }, get def() { return W(this.title, 'def'); },
+    get body() { return [
+      W(this.title, 'body.1'),
+      W(this.title, 'body.2'),
+    ]; },
     ref: (c) => {
       const dm = c?.dayMaster; if (!dm) return null;
       const band = (dm.strength || '').replace(/_/g, ' ');
-      return `Yours is ${dm.stem} — ${dm.polarity === 'yin' ? 'Yin' : 'Yang'} ${dm.element}${band ? `, ${band}` : ''}.`;
+      return REF('Day Master', band ? 'band' : 'no_band', { stem: dm.stem, polarity: POL(dm.polarity), element: dm.element, band });
     },
   },
   {
-    key: 'fiveelements', title: 'The Five Elements', hanzi: '五 行', tier: 'free',
-    def: 'Wood, Fire, Earth, Metal, and Water — the five forces that generate and control one another in an endless cycle.',
-    body: [
-      'Generating: Wood feeds Fire, Fire makes Earth, Earth bears Metal, Metal carries Water, Water grows Wood. Controlling: Wood parts Earth, Earth dams Water, Water quenches Fire, Fire melts Metal, Metal cuts Wood.',
-      'A balanced chart holds all five; most lean toward one or two. The shape of that lean is much of what makes you you.',
-    ],
+    key: 'fiveelements', title: 'The Five Elements', tier: 'free',
+    get hanzi() { return W(this.title, 'hanzi'); }, get def() { return W(this.title, 'def'); },
+    get body() { return [
+      W(this.title, 'body.1'),
+      W(this.title, 'body.2'),
+    ]; },
     ref: (c) => {
       const e = c?.elements; if (!e) return null;
       const counts = ELEMENT_ORDER.filter((k) => e[k]).map((k) => `${k} ${e[k].count}`).join(' · ');
       const dom = ELEMENT_ORDER.find((k) => e[k]?.dominant);
-      return `Your distribution: ${counts}${dom ? ` — ${dom} dominant.` : '.'}`;
+      return REF('The Five Elements', dom ? 'dominant' : 'no_dominant', { counts, dominant: dom });
     },
   },
   {
-    key: 'tengods', title: 'The Council', hanzi: '十 神', tier: 'seeker',
-    def: 'Your council (十神) is the ten relational roles every other stem can play toward your Day Master — companion, output, wealth, authority, resource, each in a yin and yang register.',
-    body: [
-      'They translate raw elements into life meaning: the same Metal that is “Metal” in the abstract becomes Wealth, Authority, or Resource depending on what your Day Master is.',
-      'Your dominant council figures describe how your energy actually deploys — whether you lead with output, accumulate wealth, answer to authority, or draw on resource.',
-    ],
+    key: 'tengods', title: 'The Council', tier: 'seeker',
+    get hanzi() { return W(this.title, 'hanzi'); }, get def() { return W(this.title, 'def'); },
+    get body() { return [
+      W(this.title, 'body.1'),
+      W(this.title, 'body.2'),
+    ]; },
     ref: (c) => {
       const tg = c?.tenGods; if (!tg) return null;
       const names = [...new Set(['yearStem', 'monthStem', 'hourStem'].map((k) => tgPersona(tg[k]?.zh)).filter(Boolean))];
-      return names.length ? `Active in your chart: ${names.join(', ')}.` : null;
+      return names.length ? REF('The Council', '-', { names: names.join(', ') }) : null;
     },
   },
   {
-    key: 'luckcycles', title: 'Life Chapters', hanzi: '大 运', tier: 'seeker',
-    def: 'Your Life Chapters (大运) are ten-year periods, each a stem-and-branch that overlays your chart and shifts which energies are emphasised.',
-    body: [
-      'The birth chart is fixed; the chapters move. A chapter can amplify a strength, supply a missing element, or press on a weakness.',
-      'Reading your chapters is how the chart becomes a timeline rather than a static portrait.',
-    ],
+    key: 'luckcycles', title: 'Life Chapters', tier: 'seeker',
+    get hanzi() { return W(this.title, 'hanzi'); }, get def() { return W(this.title, 'def'); },
+    get body() { return [
+      W(this.title, 'body.1'),
+      W(this.title, 'body.2'),
+    ]; },
     ref: (c) => {
       const d = (c?.luckPillars || []).find((x) => x.isCurrent);
-      return d ? `Your current chapter: ${d.element} — age ${d.startAge}–${d.endAge}.` : null;
+      return d ? REF('Life Chapters', '-', { element: d.element, start: d.startAge, end: d.endAge }) : null;
     },
   },
   {
-    key: 'clashescombos', title: 'Clashes & Combinations', hanzi: '冲 合', tier: 'seeker',
-    def: 'Earthly Branches relate to one another — combining (合), clashing (冲), penalising (刑), or harming (害) — creating internal weather within the chart.',
-    body: [
-      'Combinations bind energies together; clashes set them in motion; penalties build friction through repetition; harms erode quietly.',
-      'These patterns explain why two people with similar elements can feel so different inside — the relationships between the pieces matter as much as the pieces.',
-    ],
+    key: 'clashescombos', title: 'Clashes & Combinations', tier: 'seeker',
+    get hanzi() { return W(this.title, 'hanzi'); }, get def() { return W(this.title, 'def'); },
+    get body() { return [
+      W(this.title, 'body.1'),
+      W(this.title, 'body.2'),
+    ]; },
     ref: (c) => {
       const n = (c?.patterns || []).length;
-      return `Your chart has ${n} active ${n === 1 ? 'pattern' : 'patterns'} between its branches.`;
+      return REF('Clashes & Combinations', n === 1 ? 'one' : 'many', { number: n });
     },
   },
   {
-    key: 'voidbranch', title: 'Void & Empty Branch', hanzi: '空 亡', tier: 'seeker',
-    def: 'The Void (空亡) marks branches that fall “empty” relative to your day pillar — positions where energy is present but ungrounded.',
-    body: [
-      'A void branch doesn’t disappear; it reads as latent, half-real, often felt as a domain that never quite lands the way the chart suggests it should.',
-      'Classical readers use it to explain the gap between what a chart promises and what a life delivers in one specific area.',
-    ],
+    key: 'voidbranch', title: 'Void & Empty Branch', tier: 'seeker',
+    get hanzi() { return W(this.title, 'hanzi'); }, get def() { return W(this.title, 'def'); },
+    get body() { return [
+      W(this.title, 'body.1'),
+      W(this.title, 'body.2'),
+    ]; },
     ref: () => null,  // void/empty-branch calc isn't surfaced yet — render no personalized line rather than a dev placeholder
   },
   {
-    key: 'yinyang', title: 'Yin / Yang Polarity', hanzi: '阴 阳', tier: 'seeker',
-    def: 'Every stem and branch carries a polarity — Yang (active, outward) or Yin (receptive, inward). Your Day Master’s polarity colours how its element expresses.',
-    body: [
-      'Yang Metal (庚) is the blade; Yin Metal (辛) is the jewel — same element, opposite temperament. The polarity is the difference between force and finesse.',
-      'Polarity also governs how the council splits into direct and indirect forms, doubling five relationships into ten.',
-    ],
+    key: 'yinyang', title: 'Yin / Yang Polarity', tier: 'seeker',
+    get hanzi() { return W(this.title, 'hanzi'); }, get def() { return W(this.title, 'def'); },
+    get body() { return [
+      W(this.title, 'body.1'),
+      W(this.title, 'body.2'),
+    ]; },
     ref: (c) => {
       const dm = c?.dayMaster; if (!dm) return null;
-      return `Your Day Master is ${dm.polarity === 'yin' ? 'Yin' : 'Yang'} ${dm.element}.`;
+      return REF('Yin / Yang Polarity', '-', { polarity: POL(dm.polarity), element: dm.element });
     },
   },
 ];
@@ -178,7 +178,7 @@ export default function CodexScreen({ onBack }) {
               <span style={{
                 flex: 1, fontFamily: "'Cormorant Garamond', Georgia, serif",
                 fontSize: 19, fontWeight: 500, color: ink, lineHeight: 1.1,
-              }}>{e.title}</span>
+              }}>{W(e.title, 'title')}</span>
               {e.tier === 'seeker' && (
                 <span style={{
                   fontFamily: "'EB Garamond', Georgia, serif", fontSize: 9,
