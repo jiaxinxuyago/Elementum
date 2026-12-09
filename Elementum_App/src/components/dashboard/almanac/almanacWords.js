@@ -80,8 +80,8 @@ export const codexNoteDev = (key) => (CODEX_ENTRY[key] ? devUnit('code.AlmanacVi
 export const codexDoorLabel = () => unit('code.AlmanacViews.CODEX_NOTE', 'door', 'label');
 /** The label a screen reader reads on the stroke of a part of life: with the part's name, or the cue and weight alone. */
 export const cueLabel = (r, named = true) => unit('code.AlmanacViews.CUE', 'label', named ? 'part' : 'bare', '-', { values: { domain: domainWord(r.domain), cue: CUE[r.dir], n: r.lvl } });
-/** What the label adds when the stroke opens a page. */
-export const cueReadTail = () => unit('code.AlmanacViews.CUE', 'label', 'read');
+/** What the label adds when the stroke opens a page. Dev only (only the year page of the design pass draws it): read through the dev part. */
+export const cueReadTail = () => devUnit('code.AlmanacViews.CUE', 'label', 'read');
 /** The frames around the animal of a year: the year's name, the title of the zodiac tile, the line of a year not yet written. */
 const animalFrame = (form, element, animal) => unit('code.yearSign.YEAR_ANIMAL', 'frame', form, '-', { values: { element: elWord(element), animal } });
 export const yearNameOf = (element, animal) => animalFrame('year', element, animal);

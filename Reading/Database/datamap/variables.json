@@ -13471,7 +13471,10 @@
       "members_beside_axis": {
         "label": "The frames of the label a screen reader reads on the stroke of a part of life: the part with its cue and weight, the cue and weight alone, and the words added when the stroke opens a page. The same for every state."
       },
-      "units_reason": "Units 7: one word a state (4), and the three frames of the stroke label, which no state keys (label.part, label.bare, label.read)."
+      "units_reason": "Units 7: one word a state (4), and the three frames of the stroke label, which no state keys (label.part, label.bare, label.read).",
+      "dev_only_units": {
+        "label > read": "\". Read it\", what the label of a stroke adds when the stroke opens a page: only the year page of the design pass draws it (AlmanacYearB2.jsx:73, through almanacWords.js cueReadTail). On main the words are typed at AlmanacYearB2.jsx:67, which main's live build drops. The four words and the two other labels are drawn on the live build."
+      }
     },
     {
       "id": "code.yearReactions.REACTION_ID",

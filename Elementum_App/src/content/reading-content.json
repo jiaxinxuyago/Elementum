@@ -9,18 +9,18 @@
  "digest": "sha256:d961fb5eee14d9dd2e05ed86b6a2c57169401a48aaf07b3a38392071bc631b37",
  "held": {
   "variables": 217,
-  "units": 7409,
+  "units": 7408,
   "out_of_reach": 193,
-  "digest": "sha256:7981d4ca88432988f3c9e19a04362d7fe99a9f1e9bf9cf4950f8785df7c732c5"
+  "digest": "sha256:3e7c7ebecf3a1cd148dd1f300832d069b040bb307a296260db7547a730fe9dd0"
  },
  "parts": {
   "dev": {
    "file": "reading-content.dev.json",
    "dev_only": true,
-   "variables": 69,
-   "units": 1324,
+   "variables": 70,
+   "units": 1325,
    "out_of_reach": 40,
-   "digest": "sha256:fecad2e68918e012863a6f9cfe9248dc08cec94e70b89633c81be68ff3d450e5"
+   "digest": "sha256:40276bdc5872802b4a91e62784f3d09c1ade0591017f8a41e752882f69ba98ac"
   }
  },
  "variables": {
@@ -16475,9 +16475,6 @@
      },
      "part": {
       "-": "{domain}: {cue}, weight {n} of 3"
-     },
-     "read": {
-      "-": ". Read it"
      }
     },
     "mixed": {

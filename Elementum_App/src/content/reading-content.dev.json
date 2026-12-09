@@ -3,13 +3,13 @@
  "format": "elementum.reading-content/4",
  "part": "dev",
  "dev_only": true,
- "mark": "dev-only-part:83c84d3ba9164b1ecebd2ba7af05a763e217dcb51a3f14d8e542f8922b682983",
+ "mark": "dev-only-part:59f243ac2960b8737ce87eb72b796755d006cbd9dda402143616804247fef2ed",
  "counts": {
-  "variables": 69,
-  "units": 1324,
+  "variables": 70,
+  "units": 1325,
   "out_of_reach": 40
  },
- "digest": "sha256:fecad2e68918e012863a6f9cfe9248dc08cec94e70b89633c81be68ff3d450e5",
+ "digest": "sha256:40276bdc5872802b4a91e62784f3d09c1ade0591017f8a41e752882f69ba98ac",
  "variables": {
   "code.AlmanacDayB1.condition_head": {
    "-": {
@@ -46,6 +46,15 @@
     "The Council": {
      "-": {
       "-": "The ten gods"
+     }
+    }
+   }
+  },
+  "code.AlmanacViews.CUE": {
+   "-": {
+    "label": {
+     "read": {
+      "-": ". Read it"
      }
     }
    }
