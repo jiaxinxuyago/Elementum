@@ -122,7 +122,7 @@ export function LadderReading({ m, g, claims = [], Use, InkDot, onShare, onEnter
             </span>
             {/* RV3 (owner 2026-12-02): "limit text but metric data to allure the user". One headline, the three words,
                 the measures, one teaser line. The function's definition is on the card before the five. */}
-            <p className="ld-fn">{row.name} is your {row.fn}.</p>
+            <p className="ld-fn">{relationParts(row.name, row.fn)}.</p>
             {words.length ? <span className="ld-words" aria-label={`Three words for your ${row.fn}`}>{words.map((w) => <i key={w}>{w}</i>)}</span> : null}
             <div className="ld-measure">
               <span className="ld-inyou">
@@ -176,3 +176,4 @@ export function LadderReading({ m, g, claims = [], Use, InkDot, onShare, onEnter
     </div>
   );
 }
+import { relationParts } from './journeyWords.js';

@@ -70,7 +70,7 @@ import './runSequence.css';
 import { FnMark, FnText } from './FnMark.jsx';
 import { Taichi, WithTaichi } from './Taichi.jsx';
 
-const HAN = { metal: '金', wood: '木', fire: '火', earth: '土', water: '水' };
+const HAN = Object.fromEntries(['metal', 'wood', 'fire', 'earth', 'water'].map((k) => [k, elHan(k)]));
 const YIN = '乙丁己辛癸';
 const sentence = (t) => (t ? t.charAt(0).toUpperCase() + t.slice(1) : t);
 // F12: the folded blocks show on the dev link only. This reading is mounted under DP2 alone (JourneyStage.jsx), so FOLD
@@ -90,11 +90,11 @@ function PaperImg({ src, className }) {
 // one energy as a row on paper: its sign, what it is in the reader, its share, and the reader's own face through it
 function EnergyRow({ row, face, InkDot, Use, onOpen, down = false, why = false }) {
   return (
-    <button type="button" className={`dmr-en${down ? ' down' : ''}`} onClick={() => onOpen(row.el)} aria-label={`${row.name} is your ${row.fn}. Open its page`}>
+    <button type="button" className={`dmr-en${down ? ' down' : ''}`} onClick={() => onOpen(row.el)} aria-label={`${relationText(row.name, row.fn)}. Open its page`}>
       <span className="dmr-entop">
         <InkDot el={row.el} size={40} Use={Use} />
         <span className="dmr-enhead">
-          <b>{row.name} is your <FnText text={row.fn} size="mark" Use={Use} /></b>
+          <b>{relationParts(row.name, <FnText text={row.fn} size="mark" Use={Use} />)}</b>
           <span className="dmr-ensub">{face?.phrase ? <i className="dmr-chip">{face.phrase}</i> : null}<small>{row.presence}% of you</small></span>
         </span>
         <Use id="ico-chev-r" className="dmr-chev" />
@@ -126,7 +126,7 @@ export default function RunSequence({ m, g, nature, sealSrc, condIcon, fnNoun, U
   const core = g.rows[m.core.el];
   const baseNature = card.yourNature?.desc || '';
   // what adds to the reader against what spends them, as two sums (the five are read on pages 5 and 6)
-  const adds = m.els.filter((r) => ['Body', 'Mind'].includes(fnNoun(r)));
+  const adds = m.els.filter((r) => [fnName('body'), fnName('mind')].includes(fnNoun(r)));
   const takes = adds.reduce((a, r) => a + r.presence, 0);
   const outs = m.els.filter((r) => !adds.includes(r));
   const spends = outs.reduce((a, r) => a + r.presence, 0);
@@ -243,7 +243,7 @@ export default function RunSequence({ m, g, nature, sealSrc, condIcon, fnNoun, U
               <div className="dmr-codex">
                 <span className="paper-ey">From the Codex · optional</span>
                 {R.mech.map((t) => <p key={t} className="paper-p">{t}</p>)}
-                {g.mind ? <p className="paper-p">For you, Body is <b>{g.body}</b> and Mind is <b>{g.mind}</b>.</p> : null}
+                {g.mind ? <p className="paper-p">{nodes(frame('code.RunSequence.body_mind_line'), { body: <b>{g.body}</b>, mind: <b>{g.mind}</b> })}</p> : null}
                 {g.codex ? (
                   <>
                     <p className="paper-p"><b>{g.codex.score}</b></p>
@@ -279,7 +279,7 @@ export default function RunSequence({ m, g, nature, sealSrc, condIcon, fnNoun, U
         <section className="paper dmr-page dmr-p5">
           {/* FNI1: the pill stands at the eyebrow's right, as on the other pages, so the heading has the full width for its functions'
               marks. The pill now says what to grow or release, so the eyebrow keeps only its first half and stays on one line. */}
-          <div className="dmr-toprow"><span className="paper-ey">{g.balanced ? 'Your five energies · what you hold most' : 'Grow and release'}</span>{g.balanced ? null : <span className="role-pill cat"><Use id="ar-up" />Grow</span>}</div>
+          <div className="dmr-toprow"><span className="paper-ey">{g.balanced ? 'Your five energies · what you hold most' : 'Grow and release'}</span>{g.balanced ? null : <span className="role-pill cat"><Use id="ar-up" />{roleWord('grow')}</span>}</div>
           {g.balanced
             ? <h2 className="paper-h2"><FnText text={g.rx} size="mark" Use={Use} /></h2>
             : <h2 className="paper-h2 dmr-fnh"><FnText text={R?.grow || grow.map((r) => r.fn).join(', ')} size="mark" Use={Use} /></h2>}
@@ -292,7 +292,7 @@ export default function RunSequence({ m, g, nature, sealSrc, condIcon, fnNoun, U
       {/* 6 · what to release (a Balanced chart: what the reader holds least) */}
       {release.length ? (
         <section className="paper dmr-page dmr-p6">
-          <div className="dmr-toprow"><span className="paper-ey">{g.balanced ? 'Your five energies · what you hold least' : 'Grow and release'}</span>{g.balanced ? null : <span className="role-pill fric"><Use id="ar-down" />Release</span>}</div>
+          <div className="dmr-toprow"><span className="paper-ey">{g.balanced ? 'Your five energies · what you hold least' : 'Grow and release'}</span>{g.balanced ? null : <span className="role-pill fric"><Use id="ar-down" />{roleWord('release')}</span>}</div>
           {g.balanced ? null : <h2 className="paper-h2 dmr-fnh"><FnText text={R?.release || release.map((r) => r.fn).join(', ')} size="mark" Use={Use} /></h2>}
           {bothOnGrow ? null : bothLine}
           <Rows rows={release} face={face} InkDot={InkDot} Use={Use} onOpen={onEnergy} down={!g.balanced} why={whyRelease} />
@@ -323,3 +323,4 @@ export default function RunSequence({ m, g, nature, sealSrc, condIcon, fnNoun, U
     </div>
   );
 }
+import { elHan, fnName, roleWord, relationParts, relationText, nodes, frame } from './journeyWords.js';

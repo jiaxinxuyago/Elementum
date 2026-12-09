@@ -224,8 +224,8 @@ export function TypeCircle({ g, onOpen }) {
   );
 }
 
-const pillOf = (row, it) => (row.pole === 'friction' ? { cls: 'fric', icon: 'ar-down', t: `Release${it ? ' it' : ''}` }
-  : row.pole === 'catalyst' ? { cls: 'cat', icon: 'ar-up', t: `Grow${it ? ' it' : ''}` } : { cls: 'cond', icon: 'ic-balanced', t: 'Keep' });
+const pillOf = (row, it) => (row.pole === 'friction' ? { cls: 'fric', icon: 'ar-down', t: roleWord('release', it) }
+  : row.pole === 'catalyst' ? { cls: 'cat', icon: 'ar-up', t: roleWord('grow', it) } : { cls: 'cond', icon: 'ic-balanced', t: roleWord('keep', it) });
 
 // THE ENERGY PAGE on the ladder's five rungs (owner 2026-11-29, row 6 of the remaining content): the same ruled
 // rows as the Day Master page's energy card (nature, function, in you, you might notice, try this), under the cover.
@@ -328,9 +328,9 @@ export function MergedBeats({ m, g, Use, sealSrc, condIcon, wheel, view, setView
           <span className="mg-tl">What does my chart ask for?</span>
           {g.balanced ? <p className="mg-tt">{g.rx}</p> : (
             <>
-              <div className="mg-rxline"><span className="mg-rxh fric"><Use id="ar-down" />Release</span>
+              <div className="mg-rxline"><span className="mg-rxh fric"><Use id="ar-down" />{roleWord('release')}</span>
                 {g.ease.map((el) => <button key={el} className="mg-rxe" onClick={() => onEnergy(el)}><Use id={`el-${el}`} className={`e-${el}`} />{g.rows[el].name}{g.rows[el].isCore ? ' (you)' : ''}</button>)}</div>
-              <div className="mg-rxline"><span className="mg-rxh cat"><Use id="ar-up" />Grow</span>
+              <div className="mg-rxline"><span className="mg-rxh cat"><Use id="ar-up" />{roleWord('grow')}</span>
                 {g.seek.map((el) => <button key={el} className="mg-rxe" onClick={() => onEnergy(el)}><Use id={`el-${el}`} className={`e-${el}`} />{g.rows[el].name}{g.rows[el].isCore ? ' (you)' : ''}</button>)}</div>
             </>
           )}
@@ -379,7 +379,7 @@ export function EnergySheet({ row, first, Use, DOM, art = false, artTodo = null,
         {focus ? <span className="mg-grab" role="button" tabIndex={0} aria-label="Close" onClick={close} onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ' || e.key === 'Escape') close(e); }} /> : <span className="mg-grab" />}
         <div className="mg-shhead">
           <span className={`mg-echip e-${row.el}`}><Use id={`el-${row.el}`} /></span>
-          <span className="mg-rt"><b>{row.head}</b><small>{row.name} is your {focus ? <FnText text={row.fn} size="inline" Use={Use} /> : row.fn}{row.isCore ? ' · yourself' : ''}</small></span>
+          <span className="mg-rt"><b>{row.head}</b><small>{relationParts(row.name, focus ? <FnText text={row.fn} size="inline" Use={Use} /> : row.fn)}{row.isCore ? ' · yourself' : ''}</small></span>
           <span className="mg-rr"><Pill row={row} Use={Use} /><em>{row.presence}%</em></span>
         </div>
         {/* the illustration slot: a placeholder on the dev site only, until the
@@ -441,7 +441,7 @@ export function RunPage({ m, g, nature, Use, condIcon, onBlueprint, balance = nu
           <div className="mg-sec"><span className="mg-lab">How it works</span>{R.mech.map((s) => <p key={s}>{s}</p>)}</div>
           {g.mind ? (
             <div className="mg-sec"><span className="mg-lab">On your chart</span>
-              <p className="mg-you">For you, Body is <b>{g.body}</b> and Mind is <b>{g.mind}</b>.</p>
+              <p className="mg-you">{nodes(frame('code.RunSequence.body_mind_line'), { body: <b>{g.body}</b>, mind: <b>{g.mind}</b> })}</p>
               {g.codex ? <button className="mg-link" aria-expanded={codex} onClick={() => setCodex((v) => !v)}><Use id="ic-codex" />How is this worked out? ›</button> : null}
               {codex && g.codex ? (
                 <div className="mg-codex">
@@ -467,8 +467,8 @@ export function RunPage({ m, g, nature, Use, condIcon, onBlueprint, balance = nu
             <p className="mg-helps">{R.helps}</p>
             {R.grow ? (
               <div className="mg-hrows">
-                <span className="role-pill cat"><Use id="ar-up" />Grow</span><span>{R.grow}</span>
-                <span className="role-pill fric"><Use id="ar-down" />Release</span><span>{R.release}</span>
+                <span className="role-pill cat"><Use id="ar-up" />{roleWord('grow')}</span><span>{R.grow}</span>
+                <span className="role-pill fric"><Use id="ar-down" />{roleWord('release')}</span><span>{R.release}</span>
               </div>
             ) : null}
           </div>
@@ -529,10 +529,10 @@ export function FirstReading({ m, g, sealSrc, Use, InkDot, onShare, onEnter, sta
   // the stem's scroll strip for this energy (painted per stem; nothing until it is)
   const strip = useArtSrc(t && row ? stripArt(m.stem, row.el) : null, null);
   const side = !!(t && row && strip.painted);
-  const stateOf = (r) => (r.isCore ? g.condition : r.pole === 'friction' ? 'Release' : r.pole === 'catalyst' ? 'Grow' : 'Keep');
+  const stateOf = (r) => (r.isCore ? g.condition : r.pole === 'friction' ? roleWord('release') : r.pole === 'catalyst' ? roleWord('grow') : roleWord('keep'));
   const groups = g.balanced
-    ? [{ k: 'keep', label: 'Keep', els: g.order }]
-    : [{ k: 'rel', label: 'Release', els: g.ease }, { k: 'gro', label: 'Grow', els: g.seek }];
+    ? [{ k: 'keep', label: roleWord('keep'), els: g.order }]
+    : [{ k: 'rel', label: roleWord('release'), els: g.ease }, { k: 'gro', label: roleWord('grow'), els: g.seek }];
   const typeLine = (line) => { const k = line.indexOf('. '); return k > 0 ? <><b>{line.slice(0, k + 1)}</b> {line.slice(k + 2)}</> : line; };
   return (
     <div className={`mg-fr t-${c.k}${t ? ' painted' : ''}${side ? ' side' : ''}`} onClick={tap} role="group" aria-label="Your first reading"
@@ -564,7 +564,7 @@ export function FirstReading({ m, g, sealSrc, Use, InkDot, onShare, onEnter, sta
               <span className="mg-amt"><b>{row.presence}%</b><span>of your chart</span></span>
             </span>
             <span className="mg-sk">{row.head}</span>
-            <h3>{row.name} is your {row.fn} energy.</h3>
+            <h3>{relationParts(row.name, row.fn)} energy.</h3>
             <span className="mg-dbar" aria-label={`${row.name}, ${row.presence} percent of your chart`}>
               {m.els.map((r) => <i key={r.el} className={r.el === row.el ? 'on' : ''} style={{ flex: Math.max(r.presence, 2), background: WASH[r.el] }} />)}
             </span>
@@ -575,7 +575,7 @@ export function FirstReading({ m, g, sealSrc, Use, InkDot, onShare, onEnter, sta
           <>
             <span className="mg-sk">{row.head}</span>
             <span className="mg-bigdot"><InkDot el={row.el} size={Math.round(96 + 72 * (row.presence / pmax))} Use={Use} label={`${row.name}, ${row.presence} percent`} /></span>
-            <h3>{row.name} is your {row.fn} energy.</h3>
+            <h3>{relationParts(row.name, row.fn)} energy.</h3>
             <p>{row.fnHead || row.teaser}</p>
             <span className="mg-state"><b>{row.presence}%</b><span>· {stateOf(row)} ·</span><Pill row={row} it Use={Use} /></span>
           </>
@@ -628,3 +628,4 @@ export function FirstReading({ m, g, sealSrc, Use, InkDot, onShare, onEnter, sta
     </div>
   );
 }
+import { roleWord, relationParts, nodes, frame } from './journeyWords.js';

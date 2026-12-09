@@ -34,7 +34,7 @@ function Opening({ s, strip, Use }) {
       <div className="fni-intro fnp-fni">
         <FnMark fnKey={s.fnKey} size="emblem" Use={Use} />
         <span className="paper-ey">The function</span>
-        <h2 className="paper-h fnp-title">{s.elName} is your {s.fnLabel}.</h2>
+        <h2 className="paper-h fnp-title">{relationParts(s.elName, s.fnLabel)}.</h2>
       </div>
       <div className="fnp-open">
         {strip ? <img className="paper-strip fnp-strip" src={strip} alt="" /> : null}
@@ -138,3 +138,4 @@ export function EnergyPages({ art, eyebrow, head, mark, nature, share, inYou, me
     </div>
   );
 }
+import { relationParts } from './journeyWords.js';

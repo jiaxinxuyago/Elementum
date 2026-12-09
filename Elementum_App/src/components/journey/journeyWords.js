@@ -1,0 +1,62 @@
+// ===================================================================
+// ELEMENTUM · journeyWords: the words of the Reading and Guidance screens, read from the content file (B26 G5, 9 December 2026)
+// ===================================================================
+// Owner Q33: every reading word is read from src/content/reading-content.json, built from the station.
+// Owner Q35: a name the engine uses as a key (an element, a function, a part of life, a gate) stays a key in the
+// code. Where a screen prints such a name, it prints the station's word for that key through the helpers below.
+// A key the station holds no word for prints as the key itself, as before.
+// This file holds no words: the strings below are variable ids, members and forms of the data variable map.
+// A line with fill-ins comes back as the pieces the screen prints one after another (the words between the fill-ins,
+// and each value), so React makes the same text nodes the typed JSX made, and the browser shapes them the same.
+// ===================================================================
+import { cloneElement, isValidElement } from 'react';
+import { unit, fill } from '../../content/readingContentLoader.js';
+
+const lc = (s) => String(s ?? '').toLowerCase();
+const NONE = '-';
+
+/** A line with its fill-ins, as pieces. A value may be a string, a number or a React element. */
+export function nodes(text, values = {}) {
+  return String(text ?? '').split(/(\{[^{}]+\})/).map((s, i) => {
+    const m = /^\{([^{}]+)\}$/.exec(s);
+    if (!m || values[m[1]] == null) return s;
+    const v = values[m[1]];
+    return isValidElement(v) ? cloneElement(v, { key: `f${i}` }) : String(v);
+  }).filter((s) => s !== '');
+}
+
+/** Pieces where a word stood alone between two spaces in the typed JSX (`{a} {verb} {b}`): the piece ' verb ' as
+ *  the three text nodes ' ', 'verb', ' ' it was. */
+export const loose = (parts) => parts.flatMap((p) => (typeof p === 'string' && /^ \S+ $/.test(p) ? [' ', p.slice(1, -1), ' '] : [p]));
+
+/** The word of an element key ('Fire' or 'fire'). */
+export const elName = (k) => unit('code.archetypeSchema.ELEMENTS', lc(k)) ?? k;
+/** The Chinese sign of an element key. */
+export const elHan = (k) => unit('code.journeyData.EL_HZ', lc(k));
+/** The word of a function key ('Body', 'body', …). */
+export const fnName = (k) => unit('code.k2.K2_FUNCTIONS', lc(k)) ?? k;
+/** The word of a part of life ('Career', …). */
+export const domainName = (k) => unit('code.positions.DOMAIN_TAXONOMY', String(k ?? '')) ?? k;
+/** A word of a gate ('year', 'month', 'day', 'hour') in one of its forms (name, chapter_word, age_span_dash, …). */
+export const gateWord = (g, form) => unit('code.positions.GATES', g, form);
+
+/** The role word of an energy: 'grow', 'release' or 'keep', as a word or as a button (Grow it, Release it). */
+export const roleWord = (role, it = false) => unit('code.MergedViews.pillOf', role, it ? 'button' : 'word');
+/** The same, by the pole of a row of the merged model (friction, catalyst, balanced). */
+export const poleWord = (pole, it = false) => roleWord(pole === 'friction' ? 'release' : pole === 'catalyst' ? 'grow' : 'keep', it);
+
+/** A line of a TEMPLATED family whose member is `one`. */
+export const frame = (variable, form = NONE, values) => unit(variable, 'one', form, NONE, values ? { values } : undefined);
+
+/** The relation sentence ("{El} is your {Fn}") as pieces, and as a string. */
+const RELATION = 'tpl_relation_row · pattern';
+export const relationParts = (El, Fn) => nodes(frame(RELATION), { El, Fn });
+export const relationText = (El, Fn) => frame(RELATION, NONE, { El, Fn });
+/** The words between the element and the function ("is your"), for the rows that set them in a tag of their own. */
+export const relationIs = () => frame(RELATION).split(/\{[^{}]+\}/)[1].trim();
+
+/** The back row of a domain page: the element's own prefix when the page was opened from an energy, else the frame
+ *  of the domains, then the domain in capitals. */
+export const domainBack = (prefix, domain) => (prefix != null ? [prefix, domain.toUpperCase()] : nodes(frame('code.DepthViews.domain_frames', 'back'), { DOMAIN: domain.toUpperCase() }));
+
+export { fill, unit };

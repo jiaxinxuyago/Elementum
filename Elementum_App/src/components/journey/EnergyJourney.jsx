@@ -21,8 +21,8 @@ import './energy.css';
 import '../shared/paperPage.css';
 import './relationMark.css';
 
-const EL_NAME = { metal: 'Metal', wood: 'Wood', fire: 'Fire', earth: 'Earth', water: 'Water' };
-const HAN = { metal: '金', wood: '木', fire: '火', earth: '土', water: '水' };
+const EL_NAME = Object.fromEntries(['metal', 'wood', 'fire', 'earth', 'water'].map((k) => [k, elName(k)]));
+const HAN = Object.fromEntries(['metal', 'wood', 'fire', 'earth', 'water'].map((k) => [k, elHan(k)]));
 export const PAIR_ART = (stemPy, el) => `/concept-arts/pairs/pair_${stemPy}_${el}.png`;   // the GO-2 path (PM_02), per stem (owner 2026-11-05)
 export const FN_ART = (fnKey) => (fnKey ? `/concept-arts/sections/fn_${fnKey}.png` : null);   // painted 2026-11-29 (DP-ART1 A)
 export const PERSONA_ART = (god) => `/concept-arts/personas/${encodeURIComponent(god)}.png`;
@@ -36,12 +36,12 @@ export function ArtSlot({ src, className = '', alt = '', fallback = null }) {
 }
 
 const poleOf = (r) => (r.isCore ? 'cond' : (r.role === 'friction' || r.coreExcess) ? 'fric' : (r.role === 'catalyst' || r.role === 'ally' || r.coreCatalyst) ? 'cat' : 'cond');
-const stateWord = (r, condition) => (r.isCore ? condition : condition === 'Balanced' ? 'Keep' : (r.role === 'friction' || r.coreExcess) ? 'Release' : 'Grow');
+const stateWord = (r, condition) => (r.isCore ? condition : condition === 'Balanced' ? roleWord('keep') : (r.role === 'friction' || r.coreExcess) ? roleWord('release') : roleWord('grow'));
 const firstSentence = (t) => ((t || '').match(/[^.!?]+[.!?]+/) || [t || ''])[0].trim();
 
 function StatePill({ r, condition, Use, it = false }) {
   const k = poleOf(r);
-  const word = k === 'fric' ? `Release${it ? ' it' : ''}` : k === 'cat' ? `Grow${it ? ' it' : ''}` : r.isCore ? condition : 'Keep';
+  const word = k === 'fric' ? roleWord('release', it) : k === 'cat' ? roleWord('grow', it) : r.isCore ? condition : roleWord('keep');
   const icon = k === 'fric' ? 'ar-down' : k === 'cat' ? 'ar-up' : r.isCore ? (condition === 'Overfueled' ? 'ic-charged' : condition === 'Underfueled' ? 'ic-receptive' : 'ic-balanced') : 'ic-balanced';
   return <span className={`role-pill ${k}`}><Use id={icon} />{word}</span>;
 }
@@ -62,7 +62,7 @@ export function NameRung({ s, r, towers, art, artTodo = null, strip = null, Use,
           <b>{s.elName}<span className="ej-han">{HAN[s.el]}</span></b>
         </div>
       </div>
-      <p className="ej-nfn">{s.elName} is your {s.fnLabel} energy.</p>
+      <p className="ej-nfn">{relationParts(s.elName, s.fnLabel)} energy.</p>
       <div className="ej-nline">
         <span>{r.head}</span>
         {image ? <span className="ej-cyc">· {image}</span> : null}
@@ -134,7 +134,7 @@ export function TeaserCard({ ey, title, text, children, onOpen, Use, id }) {
 
 // ── the domain map: eight glyphs, this energy's lit ──
 export function DomainMap({ dm, el, Use, DOM }) {
-  const ALL = ['Wealth', 'Family', 'Career', 'Social', 'Health', 'Love', 'Mind', 'Growth'];
+  const ALL = ['Wealth', 'Family', 'Career', 'Social', 'Health', 'Love', 'Mind', 'Growth'].map(domainName);
   const lit = new Set((dm?.pages || []).filter((p) => p.seats.some((s) => s.el === el)).map((p) => p.domain));
   return (
     <div className="ej-dmap" aria-label={`Domains ${EL_NAME[el]} rules: ${[...lit].join(', ') || 'none seated'}`}>
@@ -244,12 +244,12 @@ export function FunctionTile({ s, m, MetricBars, Use, onOpen, pill = null, tease
   const rows = s.fnReading?.ledger || [];
   const words = (rows.length ? rows.map((row) => row.word) : (r.adj || [])).slice(0, 3);
   return (
-    <div role="button" tabIndex={0} className="cardstock ej-tile ej-tile-fn" onClick={onOpen} onKeyDown={tileKey(onOpen)} aria-label={`${s.elName} is your ${s.fnLabel}. Read what it means in you`}>
+    <div role="button" tabIndex={0} className="cardstock ej-tile ej-tile-fn" onClick={onOpen} onKeyDown={tileKey(onOpen)} aria-label={`${relationText(s.elName, s.fnLabel)}. Read what it means in you`}>
       {/* FNI1 (owner 2026-12-03): the function is introduced here, so its emblem stands beside the eyebrow and the heading */}
       <span className="fni-intro ej-fni">
         <FnMark fnKey={s.fnKey} size="emblem" Use={Use} />
         <span className="ej-trow"><span className="ej-ey">The function</span><span className="readcirc" aria-hidden="true"><Use id="ico-arrow-r" /></span></span>
-        <b className="ej-tfn">{s.elName} is your {s.fnLabel}.</b>
+        <b className="ej-tfn">{relationParts(s.elName, s.fnLabel)}.</b>
       </span>
       {words.length ? <span className="ej-twords">{words.map((w) => <i key={w}>{w}</i>)}</span> : null}
       {MetricBars && s.fnReading?.metrics ? <MetricBars m={s.fnReading.metrics} /> : null}
@@ -322,7 +322,7 @@ export function EnergyMeasure({ s, m, MetricBars, onKeyword }) {
       {at ? (
         <div className="ink-rows ej-mdir" role="list" aria-label={`What your chart asks of ${s.elName}`}>
           <div className="ink-row style" role="listitem" aria-label={cl.dir === 'grow' ? 'Grow this energy' : cl.dir === 'release' ? 'Release this energy' : 'Keep this energy as it is'}>
-            <span className="ink-lab el-metric-lab">Your chart asks</span><ThreadEnds at={at} ends={['Release', 'Grow']} />
+            <span className="ink-lab el-metric-lab">Your chart asks</span><ThreadEnds at={at} ends={[roleWord('release'), roleWord('grow')]} />
           </div>
         </div>
       ) : null}
@@ -363,7 +363,7 @@ export function EnergyLadder({ s, m, condition, dm, art, Use, InkDot, DOM, Metri
       {/* ③ THE FUNCTION · a card into its page */}
       {s.verdict ? (
         <TeaserCard id="fn" ey="The function" Use={Use} onOpen={onFunction}
-          title={<><Use id={`fn-${s.fnKey}`} className={`el-fnicon ${friction ? 'friction' : 'catalyst'}`} />{s.elName} is your {s.fnLabel}.</>}
+          title={<><Use id={`fn-${s.fnKey}`} className={`el-fnicon ${friction ? 'friction' : 'catalyst'}`} />{relationParts(s.elName, s.fnLabel)}.</>}
           text={s.verdict} />
       ) : null}
 
@@ -377,7 +377,7 @@ export function EnergyLadder({ s, m, condition, dm, art, Use, InkDot, DOM, Metri
               <StatePill r={r} condition={condition} Use={Use} />
               <span className="serifline el-charverdict">{cl.verdict}</span>
               <span className="el-chardir" aria-label={cl.dir === 'grow' ? 'Grow this energy' : cl.dir === 'release' ? 'Release this energy' : 'Keep this energy as it is'}>
-                <span className="el-chardir-lab">Release</span><span className="el-chardir-track"><i /></span><span className="el-chardir-lab">Grow</span>
+                <span className="el-chardir-lab">{roleWord('release')}</span><span className="el-chardir-track"><i /></span><span className="el-chardir-lab">{roleWord('grow')}</span>
               </span>
             </div>
           ) : null}
@@ -457,3 +457,4 @@ export function EnergyLadder({ s, m, condition, dm, art, Use, InkDot, DOM, Metri
     </>
   );
 }
+import { elName, elHan, domainName, roleWord, relationParts, relationText } from './journeyWords.js';

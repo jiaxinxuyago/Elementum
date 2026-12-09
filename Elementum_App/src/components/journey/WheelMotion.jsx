@@ -66,7 +66,7 @@ export function wheelLayout(m, g, view) {
   return out;
 }
 
-const VERB = { friction: 'Release', catalyst: 'Grow', balanced: 'Keep' };
+const VERB = { friction: roleWord('release'), catalyst: roleWord('grow'), balanced: roleWord('keep') };
 const pt = (deg, rad) => [WCX + rad * Math.sin((deg * Math.PI) / 180), WCY - rad * Math.cos((deg * Math.PI) / 180)];
 const arcPath = (a0, a1, rad) => { const [x0, y0] = pt(a0, rad); const [x1, y1] = pt(a1, rad); return `M${x0.toFixed(1)} ${y0.toFixed(1)} A${rad} ${rad} 0 ${a1 - a0 > 180 ? 1 : 0} 1 ${x1.toFixed(1)} ${y1.toFixed(1)}`; };
 
@@ -180,10 +180,10 @@ function Dot({ r, target, order, row, focus, dim, still, onTap, fnNoun, Use, Dis
       {r.isCore
         ? <span className={`pip who wm-${row.pole}`}><Disc /><i className="wm-verb">{VERB[row.pole]}</i></span>
         : row.pole === 'friction'
-          ? <span className="pip down"><Use id="ar-down" /><i className="wm-verb">Release</i></span>
+          ? <span className="pip down"><Use id="ar-down" /><i className="wm-verb">{VERB.friction}</i></span>
           : row.pole === 'balanced'
-            ? <span className="pip who"><i className="wm-verb">Keep</i></span>
-            : <span className={`pip up${r.major ? ' major' : ''}`}><Use id="ar-up" /><i className="wm-verb">Grow</i></span>}
+            ? <span className="pip who"><i className="wm-verb">{VERB.balanced}</i></span>
+            : <span className={`pip up${r.major ? ' major' : ''}`}><Use id="ar-up" /><i className="wm-verb">{VERB.catalyst}</i></span>}
       <span className="fnlab">{fnNoun(r)}</span>
       <span className={`mg-rv ${row.pole}`}>{row.relLabel}</span>
     </motion.button>
@@ -270,3 +270,4 @@ export function WheelFocus({ fromRef, ...wheel }) {
     </div>
   );
 }
+import { roleWord } from './journeyWords.js';

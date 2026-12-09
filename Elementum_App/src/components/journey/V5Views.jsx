@@ -93,11 +93,11 @@ export function AlbumHub({ m, g, depth, positions, hourUnknown, sealSrc, condIco
         <div className="cardstock v5-asktop">
           <span className="v5-ey">What does my chart ask for?</span>
           {g.balanced ? (
-            <div className="v5-rx"><span className="v5-rxg"><span className="v5-rxl keep">Keep</span><span className="v5-askrow">{m.els.map((r) => <AskDot key={r.el} el={r.el} g={g} onEnergy={onEnergy} Use={Use} />)}</span></span></div>
+            <div className="v5-rx"><span className="v5-rxg"><span className="v5-rxl keep">{roleWord('keep')}</span><span className="v5-askrow">{m.els.map((r) => <AskDot key={r.el} el={r.el} g={g} onEnergy={onEnergy} Use={Use} />)}</span></span></div>
           ) : (
             <div className="v5-rx">
-              <span className="v5-rxg"><span className="v5-rxl fric"><Use id="ar-down" />Release</span><span className="v5-askrow">{g.ease.map((el) => <AskDot key={el} el={el} g={g} onEnergy={onEnergy} Use={Use} />)}</span></span>
-              <span className="v5-rxg"><span className="v5-rxl cat"><Use id="ar-up" />Grow</span><span className="v5-askrow">{g.seek.map((el) => <AskDot key={el} el={el} g={g} onEnergy={onEnergy} Use={Use} need={g.type?.need?.el === el} />)}</span></span>
+              <span className="v5-rxg"><span className="v5-rxl fric"><Use id="ar-down" />{roleWord('release')}</span><span className="v5-askrow">{g.ease.map((el) => <AskDot key={el} el={el} g={g} onEnergy={onEnergy} Use={Use} />)}</span></span>
+              <span className="v5-rxg"><span className="v5-rxl cat"><Use id="ar-up" />{roleWord('grow')}</span><span className="v5-askrow">{g.seek.map((el) => <AskDot key={el} el={el} g={g} onEnergy={onEnergy} Use={Use} need={g.type?.need?.el === el} />)}</span></span>
             </div>
           )}
         </div>
@@ -118,7 +118,7 @@ export function AlbumHub({ m, g, depth, positions, hourUnknown, sealSrc, condIco
             <span className="v5-ey">Start here</span>
             <span className="v5-center"><InkDot el={first.el} size={54} Use={Use} /></span>
             <b className="v5-cl sm">{first.head}</b>
-            <span className={`role-pill ${first.pole === 'friction' ? 'fric' : 'cat'}`}><Use id={first.pole === 'friction' ? 'ar-down' : 'ar-up'} />{first.pole === 'friction' ? 'Release it' : 'Grow it'}</span>
+            <span className={`role-pill ${first.pole === 'friction' ? 'fric' : 'cat'}`}><Use id={first.pole === 'friction' ? 'ar-down' : 'ar-up'} />{roleWord(first.pole === 'friction' ? 'release' : 'grow', true)}</span>
           </button>
         ) : (
           <div className="v5-bt"><span className="v5-ey">Start here</span><span className="v5-ft">{g.rx}</span></div>
@@ -128,8 +128,8 @@ export function AlbumHub({ m, g, depth, positions, hourUnknown, sealSrc, condIco
           <div className="v5-bt wide v5-asks">
             <span className="v5-ey">What does my chart ask for?</span>
             <div className="v5-rx">
-              <span className="v5-rxg"><span className="v5-rxl fric"><Use id="ar-down" />Release</span>{g.ease.map((el) => <button type="button" key={el} className="v5-rxb" onClick={() => onEnergy(el)} aria-label={`${g.rows[el].name}: open its sheet`}><InkDot el={el} size={30} Use={Use} /></button>)}</span>
-              <span className="v5-rxg"><span className="v5-rxl cat"><Use id="ar-up" />Grow</span>{g.seek.map((el) => (typeOn && g.type?.need?.el === el
+              <span className="v5-rxg"><span className="v5-rxl fric"><Use id="ar-down" />{roleWord('release')}</span>{g.ease.map((el) => <button type="button" key={el} className="v5-rxb" onClick={() => onEnergy(el)} aria-label={`${g.rows[el].name}: open its sheet`}><InkDot el={el} size={30} Use={Use} /></button>)}</span>
+              <span className="v5-rxg"><span className="v5-rxl cat"><Use id="ar-up" />{roleWord('grow')}</span>{g.seek.map((el) => (typeOn && g.type?.need?.el === el
                 // N3 A (2026-10-27): the Needs chip is the door to the needed energy; its dot here is marked, not a second door
                 ? <span key={el} className="v5-rxb need" aria-label={`${g.rows[el].name}: the energy you need`}><InkDot el={el} size={30} Use={Use} /><small>Need</small></span>
                 : <button type="button" key={el} className="v5-rxb" onClick={() => onEnergy(el)} aria-label={`${g.rows[el].name}: open its sheet`}><InkDot el={el} size={30} Use={Use} /></button>))}</span>
@@ -161,7 +161,7 @@ export function AlbumHub({ m, g, depth, positions, hourUnknown, sealSrc, condIco
           <button type="button" className="v5-bt wide tall art" onClick={() => onOpen('domains')}>
             <span className="v5-art" style={{ backgroundImage: `url('${SECTION_ART.domains}')` }} />{stamp('domains')}
             <span className="v5-ey">Your domains</span>
-            <b className="v5-cl">{tie ? `${top[0].domain} and ${top[1].domain} carry the most weight in your life` : `${top[0]?.domain} carries the most weight in your life`}</b>
+            <b className="v5-cl">{(tie ? frame('code.DomainsViews.claim', 'pair', { first: `${top[0].domain}`, second: `${top[1].domain}` }) : frame('code.DomainsViews.claim', 'single', { domain: `${top[0]?.domain}` })).replace(/\.$/, '')}</b>
             <span className="v5-doms">{dm.pages.map((p) => <span key={p.domain} className={top.includes(p) ? 'hv' : ''}><Use id={DOM[p.domain] || 'dom-career'} />{p.domain}</span>)}</span>
             <span className="v5-ft">{mins.domains ? `${mins.domains} min` : ''}<span className="readcirc sm"><Use id="ico-arrow-r" /></span></span>
           </button>
@@ -170,7 +170,7 @@ export function AlbumHub({ m, g, depth, positions, hourUnknown, sealSrc, condIco
           <button type="button" className="v5-bt wide tall art" onClick={() => onOpen('chapters')}>
             <span className="v5-art" style={{ backgroundImage: `url('${SECTION_ART.chapters}')` }} />{stamp('chapters')}
             <span className="v5-ey">Your life chapters</span>
-            <b className="v5-cl">You are in your {chapName}{L.current ? ` · ${/^[AEIOU]/.test(L.current.persona) ? 'an' : 'a'} ${L.current.persona} decade` : ''}</b>
+            <b className="v5-cl">{nodes(frame('code.JourneyStage.v5Next'), { chapter: chapName })}{L.current ? ` · ${/^[AEIOU]/.test(L.current.persona) ? 'an' : 'a'} ${L.current.persona} decade` : ''}</b>
             <span className="v5-life"><LifeLine positions={positions} age={L.age} hourUnknown={hourUnknown} /></span>
             <span className="v5-ft">{mins.chapters ? `${mins.chapters} min` : ''}<span className="readcirc sm"><Use id="ico-arrow-r" /></span></span>
           </button>
@@ -199,7 +199,7 @@ export function AlbumHub({ m, g, depth, positions, hourUnknown, sealSrc, condIco
 
 // ── "How am I running?" opens on the balance (R11) ─────────────────
 export function Balance({ m, g, sealSrc, fnNoun, Use }) {
-  const adds = m.els.filter((r) => ['Body', 'Mind'].includes(fnNoun(r)));
+  const adds = m.els.filter((r) => [fnName('body'), fnName('mind')].includes(fnNoun(r)));
   const spends = m.els.filter((r) => !adds.includes(r));
   const over = g.condition === 'Overfueled'; const under = g.condition === 'Underfueled';
   const tone = (side) => (over ? (side === 'adds' ? 'fric' : 'cat') : under ? (side === 'adds' ? 'cat' : 'fric') : 'cond');
@@ -252,7 +252,7 @@ export function AcrossChart({ name, L, today, Use, onChapters, onToday }) {
   const cap = (s) => (s ? s.charAt(0).toUpperCase() + s.slice(1).toLowerCase() : s);
   const dec = L?.strip ? L.strip.filter((s) => cap(s.el) === name) : [];
   const t = today || {};
-  const hits = [['day', 'Today', t.day], ['month', 'This month', t.month], ['year', 'This year', t.year]].filter(([, , e]) => e && cap(e) === name);
+  const hits = [['day', frame('code.V5Views.AcrossChart', 'period_day'), t.day], ['month', frame('code.V5Views.AcrossChart', 'period_month'), t.month], ['year', frame('code.V5Views.AcrossChart', 'period_year'), t.year]].filter(([, , e]) => e && cap(e) === name);
   if (!dec.length && !hits.length) return null;
   return (
     <div className="cardstock el-tease v5-across">
@@ -264,17 +264,18 @@ export function AcrossChart({ name, L, today, Use, onChapters, onToday }) {
               and the line under it says "from age". The live wording is unchanged. */}
           <span className={`v5-aval${DP2 ? ' aged' : ''}`}>{DP2 ? <em className="v5-aage">Age</em> : null}{L.strip.map((s) => <span key={s.startAge} className={cap(s.el) === name ? 'on' : ''}><InkDot el={s.el.toLowerCase()} size={cap(s.el) === name ? 26 : 18} Use={Use} /><small>{s.startAge}</small></span>)}</span>
           <span className="v5-anote">{DP2
-            ? (dec.length === 1 ? `Your ten years from age ${dec[0].startAge} carry ${name}.` : `Your decades from ages ${dec.map((d) => d.startAge).join(', ').replace(/, ([^,]*)$/, ' and $1')} carry ${name}.`)
-            : (dec.length === 1 ? `Your decade from ${dec[0].startAge} carries ${name}.` : `Your decades from ${dec.map((d) => d.startAge).join(', ').replace(/, ([^,]*)$/, ' and $1')} carry ${name}.`)}</span>
+            ? (dec.length === 1 ? frame('code.V5Views.AcrossChart', 'decade_one_aged', { age: dec[0].startAge, element: name }) : frame('code.V5Views.AcrossChart', 'decade_many_aged', { ages: dec.map((d) => d.startAge).join(', ').replace(/, ([^,]*)$/, ' and $1'), element: name }))
+            : (dec.length === 1 ? frame('code.V5Views.AcrossChart', 'decade_one', { age: dec[0].startAge, element: name }) : frame('code.V5Views.AcrossChart', 'decade_many', { ages: dec.map((d) => d.startAge).join(', ').replace(/, ([^,]*)$/, ' and $1'), element: name }))}</span>
         </button>
       ) : null}
       {hits.length ? (
         <button type="button" className="v5-arow" onClick={onToday}>
           <span className="v5-alab">When it returns</span>
-          <span className="v5-anote">{hits.map(([, l]) => l).join(', ').replace(/, ([^,]*)$/, ' and $1')} {hits.length > 1 ? 'carry' : 'carries'} {name}. Open your Almanac.</span>
+          <span className="v5-anote">{loose(nodes(frame('code.V5Views.AcrossChart', hits.length > 1 ? 'returns_many' : 'returns_one'), { periods: hits.map(([, l]) => l).join(', ').replace(/, ([^,]*)$/, ' and $1'), element: name }))}</span>
         </button>
       ) : null}
     </div>
   );
 }
 
+import { fnName, roleWord, nodes, frame, loose } from './journeyWords.js';

@@ -146,10 +146,10 @@ const WHEEL_VIEW_KEY = 'elm.wheelView';
 const readWheelView = () => { try { return localStorage.getItem(WHEEL_VIEW_KEY) || 'do'; } catch { return 'do'; } };
 // the words note's new words (R3), shown with the sections
 const DEPTH_WORDS = {
-  seat: { label: 'Seat', tint: 't-core', pill: 'core', icon: null, body: 'Your chart has seven seats, a stem and a branch at each of four gates (the day stem is you). One of ten characters sits in each seat, and the seat says where in your life that character works.' },
-  gate: { label: 'Gate', tint: 't-core', pill: 'core', icon: null, body: 'Each of your four gates is a stretch of your life: the Year Gate to fifteen, the Month Gate from sixteen to thirty-four, the Day Gate from thirty-five to forty-seven, the Hour Gate from forty-eight on.' },
-  decade: { label: 'Decade', tint: 't-core', pill: 'core', icon: null, body: 'Every ten years a new character runs underneath your life, set by your birth month. Some decades help your chart and some weigh on it, and each one colours the chapter it falls in.' },
-  star: { label: 'Star', tint: 't-core', pill: 'core', icon: null, body: 'The symbolic stars are an older, lighter layer of the reading. Each one colours the gate it sits in, and some arrive with a decade or a year.' },
+  seat: { label: 'Seat', tint: 't-core', pill: 'core', icon: null, body: frame('code.journeyData.words_sheet', 'seat') },
+  gate: { label: 'Gate', tint: 't-core', pill: 'core', icon: null, body: frame('code.journeyData.words_sheet', 'gate') },
+  decade: { label: 'Decade', tint: 't-core', pill: 'core', icon: null, body: frame('code.journeyData.words_sheet', 'decade') },
+  star: { label: 'Star', tint: 't-core', pill: 'core', icon: null, body: frame('code.journeyData.words_sheet', 'star') },
 };
 
 export default function JourneyStage({ reveal = false, openCore = false, openEl = null, openSection = null, hub = null, onOpenRoute, onOpenGuidance, onDone, onOpenDayMaster, onOpenCodex, onDiscoverHour, onBirthChart, onOpenToday, onOpenCompat }) {
@@ -515,8 +515,8 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
       <span className="el-mveqs" aria-hidden="true">=</span>
       {m.condition === 'Balanced'
         ? <span className="role-pill cond"><Use id="ic-balanced" />Balanced</span>
-        : s.roleKind === 'down' ? <span className="role-pill fric"><Use id="ar-down" />Release</span>
-        : s.roleKind === 'up' ? <span className="role-pill cat"><Use id="ar-up" />Grow</span>
+        : s.roleKind === 'down' ? <span className="role-pill fric"><Use id="ar-down" />{roleWord('release')}</span>
+        : s.roleKind === 'up' ? <span className="role-pill cat"><Use id="ar-up" />{roleWord('grow')}</span>
         : <span className="role-pill cond"><Use id={m.condition === 'Overfueled' ? 'ic-charged' : 'ic-receptive'} />{m.condition}</span>}
     </>
   );
@@ -559,7 +559,7 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
         </span>
         {mechVizFor(s)}
         {cover && s.fnLabel && (
-          <span className="serifline el-artclaim">{s.elName} is your {s.fnLabel}.</span>
+          <span className="serifline el-artclaim">{relationParts(s.elName, s.fnLabel)}.</span>
         )}
         {cover && m.byEl[s.el].adj?.length ? (
           <span className="wd-adj el-artchips">{m.byEl[s.el].adj.map((a) => <span key={a} className={`wd-adjchip${(m.byEl[s.el].role === 'friction' || m.byEl[s.el].coreExcess) ? ' down' : ''}`}>{a}</span>)}</span>
@@ -595,8 +595,8 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
   // V5: each section's own headline, used on the Next card that hands one section to the next
   const v5Top = depth ? depth.dm.pages.filter((p) => p.seats.length).slice(0, 2) : [];
   const v5Next = depth ? {
-    domains: v5Top.length === 2 && v5Top[0].seats.length === v5Top[1].seats.length ? `${v5Top[0].domain} and ${v5Top[1].domain} carry the most weight in your life` : `${v5Top[0]?.domain} carries the most weight in your life`,
-    chapters: `You are in your ${depth.chapters.chapters.find((c) => c.key === depth.chapters.gateNow)?.name.replace(/^The /, '') || ''}`,
+    domains: (v5Top.length === 2 && v5Top[0].seats.length === v5Top[1].seats.length ? frame('code.DomainsViews.claim', 'pair', { first: `${v5Top[0].domain}`, second: `${v5Top[1].domain}` }) : frame('code.DomainsViews.claim', 'single', { domain: `${v5Top[0]?.domain}` })).replace(/\.$/, ''),
+    chapters: frame('code.JourneyStage.v5Next', '-', { chapter: `${depth.chapters.chapters.find((c) => c.key === depth.chapters.gateNow)?.name.replace(/^The /, '') || ''}` }),
     stars: depth.stars.claim.text,
     blueprint: depth.blueprint.title.replace(/ · .*/, ''),
   } : {};
@@ -838,7 +838,7 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
                   <div className={`cardstock manual-tile${manualOpen ? ' open' : ''}`}>
                     <button className="idg-line" aria-expanded={manualOpen} onClick={() => setManualOpen((v) => !v)}>
                       <Use id={`el-${m.core.el}`} className="idg-el" />
-                      <span className="idg-t"><b>{m.core.name}</b> is your <b>{fnNoun(m.core)}</b> · it runs <span className="role-pill cond" role="button" tabIndex={0} onClick={(e) => { e.stopPropagation(); setFnOpen('cond'); }}><Use id={condIcon} />{m.condition}</span></span>
+                      <span className="idg-t">{relationParts(<b>{m.core.name}</b>, <b>{fnNoun(m.core)}</b>)} · it runs <span className="role-pill cond" role="button" tabIndex={0} onClick={(e) => { e.stopPropagation(); setFnOpen('cond'); }}><Use id={condIcon} />{m.condition}</span></span>
                       <Use id="ico-chev-r" className="idg-chev" />
                     </button>
                     {manualOpen && (
@@ -853,7 +853,7 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
                             {m.seek.map((r) => (
                               <button key={r.el} className={`ik-crow pv-${r.el}`} aria-label={`${r.name} — open its reading`} onClick={() => setDotOpen(r.el)}>
                                 <span className={`ik-chip${r.missing ? ' ghosted' : ''}`}><Use id={`el-${r.el}`} className="elmark" /><span className={`ik-plate a-${r.el}`} /></span>
-                                <span className="crmain"><span className="ik-phrase"><b className="ik-el">{r.name}</b><span className="ik-is">is your</span><b className="ik-rel">{fnNoun(r)}{r.isCore && <span className="man-self">YOURSELF</span>}</b></span><span className="ik-pct">{r.presence}%</span></span>
+                                <span className="crmain"><span className="ik-phrase"><b className="ik-el">{r.name}</b><span className="ik-is">{relationIs()}</span><b className="ik-rel">{fnNoun(r)}{r.isCore && <span className="man-self">YOURSELF</span>}</b></span><span className="ik-pct">{r.presence}%</span></span>
                               </button>
                             ))}
                             <div className="vx-ey man-ey"><span>RELEASE THESE</span><span className="role-pill fric" role="button" tabIndex={0} onClick={() => setFnOpen('fric')}><Use id="ar-down" />Friction</span></div>
@@ -861,7 +861,7 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
                             {m.skip.map((r) => (
                               <button key={r.el} className={`ik-crow pv-${r.el}`} aria-label={`${r.name} — open its reading`} onClick={() => setDotOpen(r.el)}>
                                 <span className={`ik-chip${r.missing ? ' ghosted' : ''}`}><Use id={`el-${r.el}`} className="elmark" /><span className={`ik-plate a-${r.el}`} /></span>
-                                <span className="crmain"><span className="ik-phrase"><b className="ik-el">{r.name}</b><span className="ik-is">is your</span><b className="ik-rel">{fnNoun(r)}{r.isCore && <span className="man-self">YOURSELF</span>}</b></span><span className="ik-pct">{r.presence}%</span></span>
+                                <span className="crmain"><span className="ik-phrase"><b className="ik-el">{r.name}</b><span className="ik-is">{relationIs()}</span><b className="ik-rel">{fnNoun(r)}{r.isCore && <span className="man-self">YOURSELF</span>}</b></span><span className="ik-pct">{r.presence}%</span></span>
                               </button>
                             ))}
                           </>
@@ -974,8 +974,8 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
                   <div className="wn-chips">
                     <button className="role-pill core" onClick={() => setFnOpen('core')}>Core</button>
                     <button className="role-pill cond" onClick={() => setFnOpen('cond')}><Use id={condIcon} />{m.condition}</button>
-                    <button className="role-pill cat" onClick={() => setFnOpen('cat')}><Use id="ar-up" />Grow</button>
-                    <button className="role-pill fric" onClick={() => setFnOpen('fric')}><Use id="ar-down" />Release</button>
+                    <button className="role-pill cat" onClick={() => setFnOpen('cat')}><Use id="ar-up" />{roleWord('grow')}</button>
+                    <button className="role-pill fric" onClick={() => setFnOpen('fric')}><Use id="ar-down" />{roleWord('release')}</button>
                     {depth && ['seat', 'gate', 'decade', 'star'].map((k) => <button key={k} className="role-pill core dp-newword" onClick={() => setFnOpen(k)}>{DEPTH_WORDS[k].label}</button>)}
                   </div>
                 </div>
@@ -1112,7 +1112,7 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
                     <span className="laylab">THE FUNCTION</span>
                     {/* the claim line is THIS section's title (owner 2026-09-02);
                         the function glyph leads it (owner 2026-10-14, step 4) */}
-                    <span className="serifline el-teasetitle el-fntitle"><Use id={`fn-${elScreen.fnKey}`} className={`el-fnicon ${(m.byEl[elScreen.el].role === 'friction' || m.byEl[elScreen.el].coreExcess) ? 'friction' : 'catalyst'}`} />{elScreen.elName} is your {elScreen.fnLabel}.</span>
+                    <span className="serifline el-teasetitle el-fntitle"><Use id={`fn-${elScreen.fnKey}`} className={`el-fnicon ${(m.byEl[elScreen.el].role === 'friction' || m.byEl[elScreen.el].coreExcess) ? 'friction' : 'catalyst'}`} />{relationParts(elScreen.elName, elScreen.fnLabel)}.</span>
                     <span className="el-teasep" style={{ marginTop: 2 }}>{elScreen.verdict}</span>
                     {/* the personality keywords close the text block (owner
                         2026-09-02: below the paragraph, like the cover) */}
@@ -1202,7 +1202,7 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
                 )}
                 {/* FP1 A (owner 2026-12-03): the function's reading is a guided run of pages. */}
                 {DP2 && elSec === 'fn' && elScreen.fnReading && merged ? (
-                  <LeafReader key={elScreen.el} id={`fn-${elScreen.el}`} title={`${elScreen.elName} is your ${elScreen.fnLabel}`} track={false} minChars={200} Use={Use} units=".fnp-page">
+                  <LeafReader key={elScreen.el} id={`fn-${elScreen.el}`} title={relationText(elScreen.elName, elScreen.fnLabel)} track={false} minChars={200} Use={Use} units=".fnp-page">
                     <FunctionPages s={elScreen} r={m.byEl[elScreen.el]} pole={merged.rows[elScreen.el].pole} strip={stripArt(dmStem, elScreen.el)} pill={<Pill row={merged.rows[elScreen.el]} it Use={Use} />}
                       tryLine={ladderTry(merged.rows[elScreen.el].fn, merged.rows[elScreen.el].pole, merged.rows[elScreen.el].volume)}
                       onEnergy={(el) => goElement(el)} onDomain={(d) => openDomain(d, 'elsec')} Use={Use} InkDot={InkDot} DOM={DOM} />
@@ -1217,7 +1217,7 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
                         on the element page's tile and in the keyword sheet's
                         band, so the function is learned as a picture before
                         the word. */}
-                    <span className="serifline el-teasetitle el-fntitle"><Use id={`fn-${elScreen.fnKey}`} className={`el-fnicon ${(m.byEl[elScreen.el].role === 'friction' || m.byEl[elScreen.el].coreExcess) ? 'friction' : 'catalyst'}`} />{elScreen.elName} is your {elScreen.fnLabel}.</span>
+                    <span className="serifline el-teasetitle el-fntitle"><Use id={`fn-${elScreen.fnKey}`} className={`el-fnicon ${(m.byEl[elScreen.el].role === 'friction' || m.byEl[elScreen.el].coreExcess) ? 'friction' : 'catalyst'}`} />{relationParts(elScreen.elName, elScreen.fnLabel)}.</span>
                     {/* The verdict no longer opens this page (owner 2026-10-14:
                         "get rid of the opener before the chips"); it stays as
                         the FUNCTION tile's tease on the element page. The
@@ -1275,9 +1275,9 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
                         {/* the direction mark: the bars' own language, one dot on a
                             two-ended track between release and grow */}
                         <span className="el-chardir" aria-label={c.dir === 'grow' ? 'Grow this energy' : c.dir === 'release' ? 'Release this energy' : 'Keep this energy as it is'}>
-                          <span className="el-chardir-lab">Release</span>
+                          <span className="el-chardir-lab">{roleWord('release')}</span>
                           <span className="el-chardir-track"><i /></span>
-                          <span className="el-chardir-lab">Grow</span>
+                          <span className="el-chardir-lab">{roleWord('grow')}</span>
                         </span>
                       </div>
                     ); })()}
@@ -1616,7 +1616,7 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
               <div className="plateimg a-plate-rice" /><div className="eltint" />
               <button className="backrow" aria-label="Back" onClick={() => depthBack(domFrom)}>
                 <span className="bico"><Use id="ico-chev-l" /></span>
-                <span className="bl el-back">{(domFrom === 'element' || domFrom === 'elsec') && elScreen ? `${elScreen.name} · ` : 'YOUR DOMAINS · '}{domView.domain.toUpperCase()}</span>
+                <span className="bl el-back">{domainBack((domFrom === 'element' || domFrom === 'elsec') && elScreen ? `${elScreen.name} · ` : null, domView.domain)}</span>
               </button>
               <div className="scrollwrap"><div className="padv2 dp-pad">
                 {V5_LIVE ? (
@@ -1671,7 +1671,7 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
               <div className="plateimg a-plate-rice" /><div className="eltint" />
               <button className="backrow" aria-label="Back" onClick={() => goScreen(domFrom === 'element' && elScreen ? 'element' : 'catalogue')}>
                 <span className="bico"><Use id="ico-chev-l" /></span>
-                <span className="bl el-back">{domFrom === 'element' && elScreen ? `${elScreen.name} · ` : 'YOUR DOMAINS · '}{domPage.domain.toUpperCase()}</span>
+                <span className="bl el-back">{domainBack(domFrom === 'element' && elScreen ? `${elScreen.name} · ` : null, domPage.domain)}</span>
               </button>
               <div className="scrollwrap"><div className="padv2">
                 <DomainPage page={domPage} dm={dm} positions={allPositions} tier={tier} onUpgrade={openUpgrade} onDiscoverHour={onDiscoverHour} Use={Use} DOM={DOM} />
@@ -1724,7 +1724,7 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
             <div className="wp-band">
               <span className="wp-wm el-fnwm"><Use id={`fn-${kwOpen.fnKey}`} /></span>
               <button className="wp-x" aria-label="Close" onClick={(e) => leaveThen(e.currentTarget.closest('.wordpop'), () => setKwOpen(null))}><Use id="ico-close" /></button>
-              <span className="wp-ey">{kwOpen.elName} is your {kwOpen.fnLabel}</span>
+              <span className="wp-ey">{relationParts(kwOpen.elName, kwOpen.fnLabel)}</span>
               <div className="wp-chipwrap">
                 <span className={`role-pill ${kwOpen.pole === 'friction' ? 'fric' : 'cat'}`}>{kwOpen.word}</span>
               </div>
@@ -1843,12 +1843,12 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
                       <div className="sn-grid" style={{ gridTemplateColumns: `repeat(${els.length}, minmax(0, 1fr))` }}>
                         {grouped ? (
                           <>
-                            <span className="sn-hdr" style={{ gridColumn: `1 / ${nRel + 1}` }}><span className="role-pill fric sn-gpill"><UseX id="ar-down" />Release</span></span>
-                            <span className="sn-hdr" style={{ gridColumn: `${nRel + 1} / ${els.length + 1}` }}><span className="role-pill cat sn-gpill"><UseX id="ar-up" />Grow</span></span>
+                            <span className="sn-hdr" style={{ gridColumn: `1 / ${nRel + 1}` }}><span className="role-pill fric sn-gpill"><UseX id="ar-down" />{roleWord('release')}</span></span>
+                            <span className="sn-hdr" style={{ gridColumn: `${nRel + 1} / ${els.length + 1}` }}><span className="role-pill cat sn-gpill"><UseX id="ar-up" />{roleWord('grow')}</span></span>
                             <span className="sn-sep" style={{ gridColumn: nRel + 1 }} />
                           </>
                         ) : (
-                          <span className="sn-hdr" style={{ gridColumn: `1 / ${els.length + 1}` }}><span className="sn-gl">{merged ? 'Keep' : 'Your five energies'}</span></span>
+                          <span className="sn-hdr" style={{ gridColumn: `1 / ${els.length + 1}` }}><span className="sn-gl">{merged ? roleWord('keep') : 'Your five energies'}</span></span>
                         )}
                         {/* Each cell names its column: the hairline spans both rows in the
                             split column, and auto-placement would skip past it into an
@@ -1897,7 +1897,7 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
                   </div>
                   <div className="tl-cols">
                     <div className="tl-col">
-                      <div className="tl-h seek"><span>Seek</span><span className="sc-pill cat"><Use id="ar-up" />Grow</span></div>
+                      <div className="tl-h seek"><span>Seek</span><span className="sc-pill cat"><Use id="ar-up" />{roleWord('grow')}</span></div>
                       <div className="vrow">
                         {m.seek.map((r) => (
                           <div className="vcol" key={r.el}>
@@ -1911,7 +1911,7 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
                       </div>
                     </div>
                     <div className="tl-col">
-                      <div className="tl-h skip"><span>Skip</span><span className="sc-pill fric"><Use id="ar-down" />Release</span></div>
+                      <div className="tl-h skip"><span>Skip</span><span className="sc-pill fric"><Use id="ar-down" />{roleWord('release')}</span></div>
                       <div className="vrow">
                         {m.skip.map((r) => (
                           <div className="vcol" key={r.el}>
@@ -1957,3 +1957,4 @@ const TtGlyph = () => (
 const XGlyph = () => (
   <svg viewBox="0 0 24 24" fill="#fff"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.153h7.594l5.243 6.932L18.901 1.153Zm-1.293 19.494h2.039L6.486 3.24H4.298L17.608 20.647Z" /></svg>
 );
+import { roleWord, relationParts, relationText, relationIs, frame, domainBack } from './journeyWords.js';
