@@ -5,26 +5,20 @@
 // pianyin_month_branch, batch authored to it). Configurations are NAMED
 // EVENTS: "The Alchemist inside the Month Gate · 偏印在月支". Every
 // reading DECLARES its ruled domains (canonical taxonomy ×8) first.
-// Station truth: by_axis/json/POSITION/*.json.
-// B26 (9 December 2026): the words of the live variables are read from the one
-// content file through the loader (POSITION.domains, POSITION.term, POSITION.term_zh,
-// POSITION.slot_zh, the gate and chapter names, the eight domain names). The keys
-// stay here (owner Q35). The other fields of POSITION_READINGS are tables the map
-// retired (obsolete.json): they stay as they were typed.
+// Station truth: by_axis/json/POSITION/*.json. B26: the words of the live
+// variables are read from the content file (the note at the end of the file).
 // ===================================================================
 import { unit } from './readingContentLoader.js';
-
-// the keys of the four gates, in the order of a life
-const GATE_KEYS = ['year', 'month', 'day', 'hour'];
-const gateWords = (form) => Object.fromEntries(GATE_KEYS.map((g) => [g, unit('code.positions.GATES', g, form)]));
-
-export const GATES = gateWords('name');
+export const GATES = { year: gate('year', 'name'), month: gate('month', 'name'), day: gate('day', 'name'), hour: gate('hour', 'name') };
 export const GATE_ZH = { year: '年柱', month: '月柱', day: '日柱', hour: '时柱' };
 
 // The four life chapters (REA_02 §5e, LOCKED with the POS-D anatomy,
 // owner 2026-08-19): each pillar's era as reading vocabulary — the
 // life_chapter ¶ renders under its chapter name.
-export const CHAPTERS = gateWords('chapter');
+export const CHAPTERS = {
+  year: gate('year', 'chapter'), month: gate('month', 'chapter'),
+  day: gate('day', 'chapter'), hour: gate('hour', 'chapter'),
+};
 
 // The seat significance ranking (REA_02 §5e, LOCKED, owner 2026-08-19):
 // 月支 > 月干 > 日支 > 时支 > 时干 > 年支 > 年干 — lower = deeper. Drives
@@ -35,14 +29,11 @@ export const SLOT_RANK = {
   hour_branch: 4, hour_stem: 5, year_branch: 6, year_stem: 7,
 };
 
-// the eight keys in the canonical order, each printed in the station's word for it (today the same word)
-export const DOMAIN_TAXONOMY = ['Wealth', 'Health', 'Career', 'Love', 'Family', 'Social', 'Mind', 'Growth'].map((d) => unit('code.positions.DOMAIN_TAXONOMY', d));
+export const DOMAIN_TAXONOMY = ['Wealth', 'Health', 'Career', 'Love', 'Family', 'Social', 'Mind', 'Growth'].map(domainName);
 // (the DOMAIN_DEF one-liners were retired the day they were authored —
 // owner 2026-08-19: domain rows tag their source gate instead; the wording
 // is preserved in REA_02 §5e for a future Codex domains chapter)
 
-// the seat's Chinese name is written in each of the ten POSITION files of its seat, the same word in all ten: read from the first
-const slotZh = (id) => unit('POSITION.slot_zh', id, 'bijian');
 export const SLOTS = [
   { id: 'year_stem', gate: 'year', kind: 'stem', zh: slotZh('year_stem') },
   { id: 'year_branch', gate: 'year', kind: 'branch', zh: slotZh('year_branch') },
@@ -53,20 +44,14 @@ export const SLOTS = [
   { id: 'hour_branch', gate: 'hour', kind: 'branch', zh: slotZh('hour_branch') },
 ];
 
-// The 70 seat names, by god and seat. The callers name the god by its persona name (positionTerm) or its Chinese
-// name (positionZh), as before: both are turned into the god's key here.
-const GOD_ID = { 比肩: 'bijian', 劫财: 'jiecai', 食神: 'shishen', 伤官: 'shangguan', 偏财: 'piancai', 正财: 'zhengcai', 七杀: 'qisha', 正官: 'zhengguan', 偏印: 'pianyin', 正印: 'zhengyin' };
-const GOD_OF_PERSONA = Object.fromEntries(Object.keys(GOD_ID).map((zh) => [unit('GOD.persona_name', zh), GOD_ID[zh]]));
-export const positionTerm = (persona, slot) => unit('POSITION.term', `${GOD_OF_PERSONA[persona]}_${slot.id}`);
-export const positionZh = (godHz, slot) => unit('POSITION.term_zh', `${GOD_ID[godHz]}_${slot.id}`);
+export const positionTerm = (persona, slot) =>
+  unit('POSITION.term', `${godOfPersona(persona)}_${slot.id}`);
+export const positionZh = (godHz, slot) => unit('POSITION.term_zh', `${godId(godHz)}_${slot.id}`);
 
 // (the SET_PIECES ×5 one-liners were superseded 2026-08-19 by the
 // TG_PATTERN axis — src/content/tgPatterns.js — which carries each
 // pattern's full cell: line + reading + fused_line, owner directive:
 // the relation patterns are the 精华 and a first-class reading angle)
-
-// the parts of life a seat rules (POSITION.domains): two or three, in the station's order
-const domainsOf = (id) => [1, 2, 3].map((i) => unit('POSITION.domains', id, String(i))).filter((d) => d != null);
 
 // The locked corpus ×70, keyed `${godId}_${slotId}`.
 export const POSITION_READINGS = {
@@ -1141,3 +1126,22 @@ export const POSITION_READINGS = {
     health_line: 'You keep your body on a gentle rhythm of soft exercise and unhurried meals. Your energy holds on the days you keep it and fades when you rush.',
   },
 };
+
+// ── the content file (B26, 9 December 2026) ────────────────────────
+// The words of the map's live variables in this file are read from the one content file through the loader: the
+// gate and chapter names (code.positions.GATES), the eight domain names (code.positions.DOMAIN_TAXONOMY), the seven
+// seat names (POSITION.slot_zh), the 70 seat terms (POSITION.term, POSITION.term_zh) and the domains of each seat
+// (POSITION.domains). Each keeps its line above. The keys stay here (owner Q35). The other fields of
+// POSITION_READINGS are tables the map retired (obsolete.json): they stay as they were typed. The helpers are
+// function declarations, so the tables above can call them while the module loads.
+function gate(key, form) { return unit('code.positions.GATES', key, form); }
+// a domain key printed in the station's word for it (today the same word)
+function domainName(key) { return unit('code.positions.DOMAIN_TAXONOMY', key); }
+// the seat's Chinese name is written in each of the ten POSITION files of its seat, the same word in all ten: read from the first
+function slotZh(id) { return unit('POSITION.slot_zh', id, 'bijian'); }
+// the parts of life a seat rules: two or three, in the station's order
+function domainsOf(id) { return [1, 2, 3].map((i) => unit('POSITION.domains', id, String(i))).filter((d) => d != null); }
+// The callers name the god of a seat by its Chinese name (positionZh) or by its persona name (positionTerm), as
+// before: both are turned into the god's key.
+function godId(zh) { return { 比肩: 'bijian', 劫财: 'jiecai', 食神: 'shishen', 伤官: 'shangguan', 偏财: 'piancai', 正财: 'zhengcai', 七杀: 'qisha', 正官: 'zhengguan', 偏印: 'pianyin', 正印: 'zhengyin' }[zh]; }
+function godOfPersona(persona) { return godId(['比肩', '劫财', '食神', '伤官', '偏财', '正财', '七杀', '正官', '偏印', '正印'].find((zh) => unit('GOD.persona_name', zh) === persona)); }

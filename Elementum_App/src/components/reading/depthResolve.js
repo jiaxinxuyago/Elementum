@@ -349,9 +349,8 @@ export function resolveBlueprint(chart, positions, opts = {}) {
 // ── Domains, By position (B4 A) ─────────────────────────────────────
 /** A domain page from resolveDomains, re-cut By position: How you are, then each ruling seat in gate order with the gap row, plus the Advisor tabs. */
 export function resolveDomainView(page, chart, content, opts = {}) {
-  // (the words come from the content file: `content` stays for the callers and is not read)
   const c = context(chart, opts); const { age, birthYear, nowYear, luck, cur } = c; const d = page.domain;
-  const SM = (form, values) => one('code.depthResolve.seat_meta', form, values); const DI = 'code.depthResolve.domain_intro';
+  const SM = (form, values) => one('code.depthResolve.seat_meta', form, values); const DI = 'code.depthResolve.domain_intro'; // (`content` stays for the callers and is not read: the words come from the content file)
   const gateNow = gateOfAge(age);
   const blocks = [];
   for (const p of page.seats) {

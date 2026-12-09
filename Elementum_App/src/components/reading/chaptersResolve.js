@@ -207,7 +207,6 @@ export function resolveEnergyChapters(chart, positions, opts = {}) {
   const lived = cur ? Array.from({ length: Math.max(0, yearNow - cur.startYear) }, (_, i) => { const yr = cur.startYear + i; const HS = '甲乙丙丁戊己庚辛壬癸'; const EB = '子丑寅卯辰巳午未申酉戌亥'; const st = HS[(((yr - 4) % 10) + 10) % 10]; return { year: yr, el: STEM_ELEM[st], step: liftOf(ctx, energyMix(st, EB[(((yr - 4) % 12) + 12) % 12])).step }; }) : [];
 
   const chNow = chapters.find((c) => c.key === gateNow);
-  // the claim: the chapter, then the energy it carries and the decade, each where the reader has one
   const claim = words('code.chaptersResolve.claim', 'one', chNow?.energy ? (cur ? 'carrying_decade' : 'carrying') : cur ? 'decade' : 'plain', NONE, { values: { chapter: CHAPTER[gateNow], el: chNow?.energy?.el, an: cur ? an(cur.el) : null, decade_el: cur?.el } });
   return {
     energy: true, age, birthYear, nowYear, gateNow,

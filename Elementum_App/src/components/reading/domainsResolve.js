@@ -15,23 +15,18 @@
 //                            decade's character matches a seat's
 // Ages come from the gates (Year to 15, Month 16–34, Day 35–47, Hour 48
 // on); calendar years from the decades. Authored text carries neither:
-// the labels built here do (Q8). Pure: the same function feeds the app,
-// the audit kit and the review pages.
-// B26 (9 December 2026): the words are read from the one content file
-// (stationUnits.js, by station key), not from the content a caller passes.
-// The `content` argument stays for the callers and is not read.
+// the labels built here do (Q8). Pure. B26 (9 December 2026): the words come from the one content file, by station
+// key (stationUnits.js) and through the loader. The `content` argument stays for the callers and is not read.
 // ===================================================================
-
-import { SLOT_RANK, CHAPTERS, GATES, DOMAIN_TAXONOMY } from '../../content/positions.js';
 import { unit as words } from '../../content/readingContentLoader.js';
-import { stationWords, seatDomain } from './stationUnits.js';
+import { SLOT_RANK, CHAPTERS, GATES, DOMAIN_TAXONOMY } from '../../content/positions.js';
 import { TG_PERSONA } from '../../content/index.js';
 import { TG_PATTERNS } from '../../content/tgPatterns.js';
 import { periodOf } from '../../engine/almanac/index.js';
 import { structureOf, pairingContext, pairingHolds, ruleStrength } from '../../engine/depth/index.js';
 import { BLUEPRINT_RULES_LIVE, DOM7_LIVE } from '../../liveFlags.js';
 import { IS_DEV_TOOLS } from '../../devtools.js';
-
+import { stationWords, seatDomain } from './stationUnits.js';
 // the Blueprint state rules and the pairing conditions (R1 A, R2 A): the dev site until the owner has seen the sample
 export const DEPTH_RULES_V2 = BLUEPRINT_RULES_LIVE || IS_DEV_TOOLS;
 // DOM-7 A (owner 2026-12-01): the dev site first (DOM7_LIVE in liveFlags.js). A node tool has no build flag, so ELM_DOM7=1 turns
@@ -53,10 +48,7 @@ export const RULING = { 比肩: ['Family', 'Growth', 'Social'], 劫财: ['Wealth
 // the domains an Hour Gate seat can rule (both hour slots, all ten gods) — the closed-hour note shows only on these
 const HOUR_DOMAINS = new Set(['Family', 'Growth', 'Health', 'Mind', 'Wealth', 'Career', 'Social']);
 const OWN = Object.fromEntries(['Wealth', 'Family', 'Career', 'Social', 'Mind', 'Growth', 'Health', 'Love'].map((d) => [d, words('code.domainsResolve.OWN', d)]));
-// a line of tpl_domains by its key
-const tpl = (key) => stationWords(`TEMPLATED tpl_domains · ${key}`);
 
-const NONE = '-';
 const gateIdx = (age) => (age < 16 ? 0 : age < 35 ? 1 : age < 48 ? 2 : 3);
 const persona = (god) => TG_PERSONA[god] || god;
 const bare = (p) => p.replace(/^The /, '');
@@ -102,7 +94,8 @@ export function resolveDomains(chart, positions, content, opts = {}) {
   const pctx = rulesV2 ? pairingContext(chart, positions, { structure: structureOf(chart, { strength: ruleStrength(chart), hourUnknown }).key }) : null;
   const cur = gateIdx(age);
   const yearAt = (a) => (birthYear == null ? null : birthYear + a);
-  const unit = (p, d) => seatDomain(p.id, d);
+  // a seat's lines for a part of life, and a line of tpl_domains, each read from the content file by its station key
+  const unit = (p, d) => seatDomain(p.id, d); const tpl = (key) => stationWords(`TEMPLATED tpl_domains · ${key}`);
   const present = new Set(positions.map((p) => p.god));
   const luck = (chart?.luckPillars || []).map((l) => ({ god: l.stemTenGod?.zh, el: String(l.element || '').toLowerCase(), startAge: l.startAge, endAge: l.endAge ?? l.startAge + 9, startYear: l.startYear, endYear: l.endYear ?? l.startYear + 9 }));
 
@@ -187,8 +180,7 @@ export function resolveDomains(chart, positions, content, opts = {}) {
     // the notes in plain words, no gate or seat inside a sentence (re-audit MINOR, owner AU-1 to AU-16 A, 2026-11-29)
     // re-score rule 6, person first (owner 2026-12-02; RD-003): the notes are station keys (tpl_domains domain_note.*), one
     // ahead line per domain for both conditions and a Love line under and from 35; today's text where a key is missing
-    // the note the code built before the keys (code.domainsResolve.notes, a station key since B26 S3)
-    const built = (form) => words('code.domainsResolve.notes', 'one', form, NONE, { values: { own: OWN[d] } });
+    const built = (form) => words('code.domainsResolve.notes', 'one', form, '-', { values: { own: OWN[d] } }); // the note the code built before the keys
     const aheadNote = (form) => tpl(`domain_note.ahead.${d}`) || built(form);
     if (!laterSeat && seats.length && age < 48 && !(hourUnknown && HOUR_DOMAINS.has(d))) notes.push(aheadNote('later_none'));
     if (d === 'Love') notes.push(tpl(`domain_note.love.${age < 35 ? 'before35' : 'from35'}`) || built(age < 35 ? 'love_before35' : 'love_from35'));
