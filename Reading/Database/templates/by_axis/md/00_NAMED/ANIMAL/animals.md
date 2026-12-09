@@ -16,15 +16,18 @@
 
 | Key | Words |
 |---|---|
-| `name.Rat` · read-only: still shown from Elementum_App/src/engine/almanac/yearSign.js, Elementum_App/src/components/dashboard/almanac/AlmanacViews.jsx, editable once its screen reads the content file | Rat |
-| `name.Ox` · read-only: still shown from Elementum_App/src/engine/almanac/yearSign.js, Elementum_App/src/components/dashboard/almanac/AlmanacViews.jsx, editable once its screen reads the content file | Ox |
-| `name.Tiger` · read-only: still shown from Elementum_App/src/engine/almanac/yearSign.js, Elementum_App/src/components/dashboard/almanac/AlmanacViews.jsx, editable once its screen reads the content file | Tiger |
-| `name.Rabbit` · read-only: still shown from Elementum_App/src/engine/almanac/yearSign.js, Elementum_App/src/components/dashboard/almanac/AlmanacViews.jsx, editable once its screen reads the content file | Rabbit |
-| `name.Dragon` · read-only: still shown from Elementum_App/src/engine/almanac/yearSign.js, Elementum_App/src/components/dashboard/almanac/AlmanacViews.jsx, editable once its screen reads the content file | Dragon |
-| `name.Snake` · read-only: still shown from Elementum_App/src/engine/almanac/yearSign.js, Elementum_App/src/components/dashboard/almanac/AlmanacViews.jsx, editable once its screen reads the content file | Snake |
-| `name.Horse` · read-only: still shown from Elementum_App/src/engine/almanac/yearSign.js, Elementum_App/src/components/dashboard/almanac/AlmanacViews.jsx, editable once its screen reads the content file | Horse |
-| `name.Goat` · read-only: still shown from Elementum_App/src/engine/almanac/yearSign.js, Elementum_App/src/components/dashboard/almanac/AlmanacViews.jsx, editable once its screen reads the content file | Goat |
-| `name.Monkey` · read-only: still shown from Elementum_App/src/engine/almanac/yearSign.js, Elementum_App/src/components/dashboard/almanac/AlmanacViews.jsx, editable once its screen reads the content file | Monkey |
-| `name.Rooster` · read-only: still shown from Elementum_App/src/engine/almanac/yearSign.js, Elementum_App/src/components/dashboard/almanac/AlmanacViews.jsx, editable once its screen reads the content file | Rooster |
-| `name.Dog` · read-only: still shown from Elementum_App/src/engine/almanac/yearSign.js, Elementum_App/src/components/dashboard/almanac/AlmanacViews.jsx, editable once its screen reads the content file | Dog |
-| `name.Pig` · read-only: still shown from Elementum_App/src/engine/almanac/yearSign.js, Elementum_App/src/components/dashboard/almanac/AlmanacViews.jsx, editable once its screen reads the content file | Pig |
+| `name.Rat` | Rat |
+| `name.Ox` | Ox |
+| `name.Tiger` | Tiger |
+| `name.Rabbit` | Rabbit |
+| `name.Dragon` | Dragon |
+| `name.Snake` | Snake |
+| `name.Horse` | Horse |
+| `name.Goat` | Goat |
+| `name.Monkey` | Monkey |
+| `name.Rooster` | Rooster |
+| `name.Dog` | Dog |
+| `name.Pig` | Pig |
+| `name.frame.year` | The {element} {animal} year |
+| `name.frame.animal` | The {animal} |
+| `name.frame.unwritten` | The reading for the {element} {animal} year is being written. |

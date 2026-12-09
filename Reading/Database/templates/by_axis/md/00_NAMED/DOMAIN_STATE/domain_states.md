@@ -16,7 +16,10 @@
 
 | Key | Words |
 |---|---|
-| `cue.quiet` · read-only: still shown from Elementum_App/src/components/dashboard/almanac/AlmanacViews.jsx, Elementum_App/src/components/journey/DepthViews.jsx, Elementum_App/src/components/dashboard/almanac/AlmanacYearB2.jsx, Elementum_App/src/components/dashboard/almanac/AlmanacMonthB1.jsx, editable once its screen reads the content file | Quiet |
-| `cue.open` · read-only: still shown from Elementum_App/src/components/dashboard/almanac/AlmanacViews.jsx, Elementum_App/src/components/journey/DepthViews.jsx, Elementum_App/src/components/dashboard/almanac/AlmanacYearB2.jsx, Elementum_App/src/components/dashboard/almanac/AlmanacMonthB1.jsx, editable once its screen reads the content file | Open |
-| `cue.tested` · read-only: still shown from Elementum_App/src/components/dashboard/almanac/AlmanacViews.jsx, Elementum_App/src/components/journey/DepthViews.jsx, Elementum_App/src/components/dashboard/almanac/AlmanacYearB2.jsx, Elementum_App/src/components/dashboard/almanac/AlmanacMonthB1.jsx, editable once its screen reads the content file | Tested |
-| `cue.mixed` · read-only: still shown from Elementum_App/src/components/dashboard/almanac/AlmanacViews.jsx, Elementum_App/src/components/journey/DepthViews.jsx, Elementum_App/src/components/dashboard/almanac/AlmanacYearB2.jsx, Elementum_App/src/components/dashboard/almanac/AlmanacMonthB1.jsx, editable once its screen reads the content file | Mixed |
+| `cue.quiet` · read-only: still shown from Elementum_App/src/components/journey/DepthViews.jsx, editable once its screen reads the content file | Quiet |
+| `cue.open` · read-only: still shown from Elementum_App/src/components/journey/DepthViews.jsx, editable once its screen reads the content file | Open |
+| `cue.tested` · read-only: still shown from Elementum_App/src/components/journey/DepthViews.jsx, editable once its screen reads the content file | Tested |
+| `cue.mixed` · read-only: still shown from Elementum_App/src/components/journey/DepthViews.jsx, editable once its screen reads the content file | Mixed |
+| `cue.label.part` · read-only: still shown from Elementum_App/src/components/journey/DepthViews.jsx, editable once its screen reads the content file | {domain}: {cue}, weight {n} of 3 |
+| `cue.label.bare` · read-only: still shown from Elementum_App/src/components/journey/DepthViews.jsx, editable once its screen reads the content file | {cue}, weight {n} of 3 |
+| `cue.label.read` · read-only: still shown from Elementum_App/src/components/journey/DepthViews.jsx, editable once its screen reads the content file | . Read it |

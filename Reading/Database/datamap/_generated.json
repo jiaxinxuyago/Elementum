@@ -6,24 +6,24 @@
     "station_text": "An output that repeats text read from the station is written by a normal run, skipped by --check and not counted in writers below.",
     "quoted_reasons": "The reasons of the obsolete rows are quoted from the station as written. They are data and are not held to the prose rules."
   },
-  "hash": "900e7892f94e7e695794f5f003c6faf27b7814e0c604756ff22a055866de27d1",
+  "hash": "009e417fd2349268a0d4084fbce9f879353abdf13e4768980b8f30aba44fbe4d",
   "source": {
-    "axes.json": "5251ea892e73005937805c356216f48d38db0a5956fe16f10ea83639d3eda5f5",
-    "variables.json": "8c62fcbec21830d0b32768e2fd9459461491812d633db01304c936c92559bc44",
-    "pages.json": "28c9868a0edc0bb0d39847caa12f917ca865b14e9f013e3b2ff83e3ff18aa0ea",
+    "axes.json": "289048d620247a0e9975d9259a22aecffa7a5c4835fc77470faa91dd1e854d0f",
+    "variables.json": "52038dd318ec1700d85571992cb9a4f5098a8349437c82c35a7db51d1a117dd3",
+    "pages.json": "32afff436ade6faba45492cc5fd146f5265d2a73b0254235da8c1370dcc40fd0",
     "obsolete.json": "e67165b35de2c448c66e2a79f809c2d1c41ddcb699823304c4990060a254fb2d"
   },
   "totals": {
     "axes": 133,
-    "variables": 359,
+    "variables": 360,
     "keys": 14,
     "pages": 139,
     "fields": 1077,
-    "bindings": 1662,
+    "bindings": 1664,
     "obsolete": 273
   },
   "binary": {
-    "Reading/Database/REA_03_generation_schema.xlsx": "d66a7547fc2c35dcd1427945a0cf899055e57bdf97cc4854271df37b01f83db5"
+    "Reading/Database/REA_03_generation_schema.xlsx": "824d135a823a3a75302ce3be8365621971ba4214e2d8be0cbe0a2097710d9150"
   },
   "writers": {
     "docs": [
@@ -38,9 +38,9 @@
       "Elementum_App/src/components/dev/dataVarMap.generated.json"
     ],
     "station": {
-      "files": 804,
+      "files": 805,
       "folders": {
-        "Reading/Database/templates/by_axis/json": 472,
+        "Reading/Database/templates/by_axis/json": 473,
         "Reading/Database/templates/by_axis/md": 113,
         "Reading/Database/templates/by_variable": 1,
         "Reading/Database/templates/by_variable/json": 109,

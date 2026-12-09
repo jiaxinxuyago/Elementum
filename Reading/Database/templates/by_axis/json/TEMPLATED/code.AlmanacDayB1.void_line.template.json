@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.AlmanacDayB1.void_line, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:2bfe7d8b82690c533b1266c6ae4a175496446e23070a2ca4c195ef9870d0747a",
-  "seal_parts": "31962febdc78feeda914cf0fbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc2e8d31b0fab9a31723042d06e8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0a06f81d374d511c332b6fa9d7a3c203d6991490fa0e7015e8b84b2d65363e8a067f9d43ee0c7aa2276d7497a897e4d6c12ec5c5a33a56233186dc78372ea94e11150aa4eb5196c27c48518baeb1e99b130272c9eb7f79a9aebbf71b128993eb0b6f70c7b07e9dd03",
+  "seal": "sha256:28966f60cbab732b8d61a240816a2ca1b5f51bd0618dfb3462ab919826b4550b",
+  "seal_parts": "31962febdc78feeda914cf0fbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc2e8d31b0fab9a31723042d06e8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0a06f81d374d511c332b6fa9d7a3c203d6991490fa0e7015e8b84b2d65363e8a067f9d43ee0c7aa2276d7497a897e4d6c12ec5c5a33a56233186dc783c48518baeb1e99b130272c9eb7f79a9aebbf71b128993eb0b6f70c7b07e9dd03",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -47,12 +47,7 @@
     "source": {
       "kind": "station",
       "path": "TEMPLATED/tpl_almanac.json",
-      "key": "candidates.void_line",
-      "also": [
-        "components/dashboard/almanac/AlmanacDayB1.jsx:251 voidRow (the day page. The app reads this code copy until its B26 batch switches the screen.)",
-        "components/dashboard/almanac/AlmanacViews.jsx:294 (the day reading, Void row)",
-        "components/dashboard/almanac/AlmanacViews.jsx:403 (the day reading, Void row)"
-      ]
+      "key": "candidates.void_line"
     }
   },
   "slot_states": {

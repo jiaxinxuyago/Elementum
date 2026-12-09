@@ -24,9 +24,7 @@
           "kind": "station",
           "path": "FAMILY/*.json",
           "key": "candidates.function_label",
-          "also": [
-            "engine/almanac/index.js:37 FN_OF_FAMILY (what the Almanac reads)"
-          ]
+          "also": []
         },
         "flags": [
           "AXIS_CHANGED"
@@ -34,7 +32,7 @@
         "flag_note": {
           "AXIS_CHANGED": "FAMILY: REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces. The code keys them five ways (K2_FUNCTIONS, FAMILY_FN, RELATION_LABELS, FN_OF_FAMILY, the chartDepth FAMILY map) and every page of the new design draws them as the five functions."
         },
-        "notes": "One id for the name of a function wherever a page prints it. content/k2.js K2_FUNCTIONS reads the five labels from the content file (B26 G1, 9 December 2026). The same five words also sit in journeyData.js FAMILY_FN, in engine/almanac/index.js FN_OF_FAMILY and as the keys of content/metrics.js FUNCTION_METRICS.",
+        "notes": "One id for the name of a function wherever a page prints it. content/k2.js K2_FUNCTIONS reads the five labels from the content file (B26 G1, 9 December 2026). The same five words also sit in journeyData.js FAMILY_FN, in engine/almanac/index.js FN_OF_FAMILY and as the keys of content/metrics.js FUNCTION_METRICS. B26 G3 (9 December 2026): the Almanac pages print a function name through the content file (almanacWords.js fnWord). The engine keeps the name as its key (engine_keys). B26 W1 (9 December 2026, the merge of wave 1): with G1, G2 and G3 in one stack no code place is left in source.also, so the lock base went with the last place and the words are editable in the md twin.",
         "pages": [
           "revelation.story.energy",
           "revelation.story.model",

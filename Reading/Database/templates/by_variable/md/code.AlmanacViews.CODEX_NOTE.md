@@ -11,29 +11,29 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Variable | `code.AlmanacViews.CODEX_NOTE` |
 | Name | Topic line of the Codex door behind a reading |
 | Type | text.vocab |
-| Axis and count | CODEX_ENTRY × 8 (4 to write) |
+| Axis and count | CODEX_ENTRY × 8 (3 to write) |
 | Axis | `CODEX_ENTRY`: The entries of the Codex (primitive) |
-| To write | 4 of 8 members. Left out: four entries no Almanac page names. Four are named here. |
+| To write | 3 of 8 members. Left out: three entries no Almanac page names. Five are named here. |
 | Forms | 1 |
 | Alternates | 1 |
-| Units | 4. Units 4, not 8: four of the eight Codex entries are named here. Three can show on a day, two on a month. |
-| Written | 4 |
+| Units | 7. Units 7: five of the eight Codex entries are named on an Almanac page (three can show on a day, two on a month, one on the year, one on the day condition page), and the two words of the door itself, which no entry keys (door.label, door.fallback). |
+| Written | 7 |
 | Missing | 0 |
 | Status | live |
-| Lives today | station: `00_NAMED/CODEX_ENTRY/codex.json`, key `almanac_note`. Also in: components/dashboard/almanac/AlmanacViews.jsx:331 CODEX_NOTE (The app reads this code copy until its B26 batch switches the screen.). components/dashboard/almanac/AlmanacViews.jsx:572 (Decades and years, typed in the Codex door of a reading). components/dashboard/almanac/AlmanacYearB2.jsx:146 (Decades and years, typed in the Codex door of the year). components/dashboard/tabs/CompatB1.jsx:342 (Clashes and combinations, typed in the Codex door of the pair page) |
+| Lives today | station: `00_NAMED/CODEX_ENTRY/codex.json`, key `almanac_note`. Also in: components/dashboard/tabs/CompatB1.jsx:342 (Clashes and combinations, typed in the Codex door of the pair page). components/journey/DepthViews.jsx:59 (door.label: the label of the Codex door, typed at the door of the Blueprint) |
 | New since the Beta 1 design | yes: the old map did not hold it |
 | Flags | `SPECIAL_FAMILY`: CODEX_ENTRY: A fixed list of entries that can grow, not a class of archetypes. |
-| Notes | Units 4, not 8: four of the eight Codex entries are named here. Three can show on a day, two on a month. The condition page and the pair page print a fixed topic in a literal. To write: 4 of 8. Left out: four entries no Almanac page names. Four are named here. B26 S6 (8 December 2026): the words moved into the station file beside the card of CODEX_ENTRY (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/dashboard/almanac/AlmanacViews.jsx, CODEX_NOTE. |
+| Notes | Units 4, not 8: four of the eight Codex entries are named here. Three can show on a day, two on a month. The condition page and the pair page print a fixed topic in a literal. To write: 4 of 8. Left out: four entries no Almanac page names. Four are named here. B26 S6 (8 December 2026): the words moved into the station file beside the card of CODEX_ENTRY (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/dashboard/almanac/AlmanacViews.jsx, CODEX_NOTE. B26 G3 (9 December 2026): the Almanac pages read the note from the content file (almanacWords.js codexNote). The pair page still holds its copy. B26 G3 (9 December 2026), the J list: the fifth door note (The Council, the ten gods, typed at the door of the day condition page) and the two words of the door itself (door.label, door.fallback), read from AlmanacDayB1.jsx and AlmanacViews.jsx by script, are in the station under candidates.almanac_note. The Almanac pages read them from the content file. The pair page and the Blueprint still type the door label. |
 
 ## Fields that draw it
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `almanac.day.sits.behind`: Codex door: the topic it names - code.AlmanacViews.CODEX_NOTE - CODEX_ENTRY × 8 (4 to write) (text.vocab, from free, SPECIAL_FAMILY)
-- `almanac.month.sits.behind`: Codex door: the topic it names - code.AlmanacViews.CODEX_NOTE - CODEX_ENTRY × 8 (4 to write) (text.vocab, from free, SPECIAL_FAMILY)
+- `almanac.day.sits.behind`: Codex door: the topic it names - code.AlmanacViews.CODEX_NOTE - CODEX_ENTRY × 8 (3 to write) (text.vocab, from free, SPECIAL_FAMILY)
+- `almanac.month.sits.behind`: Codex door: the topic it names - code.AlmanacViews.CODEX_NOTE - CODEX_ENTRY × 8 (3 to write) (text.vocab, from free, SPECIAL_FAMILY)
 
 ## Members of CODEX_ENTRY × 8
 
 Members: `What is BaZi?`, `Day Master`, `The Five Elements`, `The Council`, `Life Chapters`, `Clashes & Combinations`, `Void & Empty Branch`, `Yin / Yang Polarity`.
 
-Written: 4 of 4 units. The content is not station text, so it is not listed here. See "Lives today" above.
+Written: 7 of 7 units. The content is not station text, so it is not listed here. See "Lives today" above.

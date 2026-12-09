@@ -30,7 +30,7 @@
 | `day_relation.avoid[0]` | Pushing your conclusion through a system that has not made room for it |
 | `day_relation.avoid[1]` | Reading genuine pressure as a personal attack |
 | `day_relation.avoid[2]` | Committing under stress to something reversible later |
-| `function_label` · read-only: still shown from Elementum_App/src/engine/almanac/index.js, editable once its screen reads the content file | Order |
+| `function_label` | Order |
 | `relation_mark` · read-only: still shown from Elementum_App/src/components/journey/EnergyJourney.jsx, editable once its screen reads the content file | {El} shapes you |
 | `fn_word` | structure and pressure |
 | `family_noun` | what you answer to |

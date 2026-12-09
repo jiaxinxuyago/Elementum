@@ -14,7 +14,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Count | 5 |
 | Members | `Weighs on you`, `Leans against you`, `Even`, `Leans with you`, `Lifts you` |
 | Basis | How a period's mix of elements sits with the chart's 喜忌, in five steps from weighs on you to lifts you. |
-| Proof of the count | src/components/dashboard/almanac/almanacResolve.js · LIFT_WORD:35. engine/almanac/index.js liftOf returns step 0 to 4. Engine: calendar run: 5 of 5 steps met for a day and for a month |
+| Proof of the count | src/components/dashboard/almanac/almanacResolve.js · LIFT_STEP (the five members as keys, B26 G3: the words are read from the content file). engine/almanac/index.js liftOf returns step 0 to 4. Engine: calendar run: 5 of 5 steps met for a day and for a month |
 | Station folder | none of its own. The content stays where it lives today |
 | Named in | `Reading/Documents/REA_01_Archetype_System.md`, the table under the taxonomy (owner, 2026-12-05) |
 | Folder of its templates | `by_axis/json/00_NAMED/LIFT/` |
@@ -27,7 +27,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 | Variable | Name | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Lives today | Pages that draw it |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| [`code.almanacResolve.LIFT_WORD`](../../../../by_variable/md/code.almanacResolve.LIFT_WORD.md) | The word of a lift step (Weighs on you to Lifts you) | text.vocab | LIFT × 5 | 1 | 1 | 5 | 5 | 0 | live | station: `00_NAMED/LIFT/lifts.json`, key `word`. Also in: components/dashboard/almanac/almanacResolve.js:35 LIFT_WORD (The app reads this code copy until its B26 batch switches the screen.) | guidance.chapters.chapter, almanac.day, almanac.day.sits.open, almanac.month, almanac.month.sits.open, almanac.year and 1 more |
+| [`code.almanacResolve.LIFT_WORD`](../../../../by_variable/md/code.almanacResolve.LIFT_WORD.md) | The word of a lift step (Weighs on you to Lifts you) | text.vocab | LIFT × 5 | 1 | 1 | 5 | 5 | 0 | live | station: `00_NAMED/LIFT/lifts.json`, key `word` | guidance.chapters.chapter, almanac.day, almanac.day.sits.open, almanac.month, almanac.month.sits.open, almanac.year and 1 more |
 
 ## New since the Beta 1 design (1)
 

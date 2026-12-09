@@ -27,7 +27,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 | Variable | Name | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Lives today | Pages that draw it |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| [`code.yearSign.YEAR_ANIMAL`](../../../../by_variable/md/code.yearSign.YEAR_ANIMAL.md) | Name of the year animal (Rat to Pig) | text.vocab | ANIMAL × 12 | 1 | 1 | 12 | 12 | 0 | live | station: `00_NAMED/ANIMAL/animals.json`, key `name`. Also in: engine/almanac/yearSign.js:19 YEAR_ANIMAL (the twelve names by the branch of the year. The app reads this code copy until its B26 batch switches the screen.). components/dashboard/almanac/AlmanacViews.jsx:302 YEAR_ANIMAL (a second copy of the twelve names, handed to the year page in its kit) | almanac.year |
+| [`code.yearSign.YEAR_ANIMAL`](../../../../by_variable/md/code.yearSign.YEAR_ANIMAL.md) | Name of the year animal (Rat to Pig) | text.vocab | ANIMAL × 12 | 1 | 1 | 15 | 15 | 0 | live | station: `00_NAMED/ANIMAL/animals.json`, key `name` | almanac.year |
 
 ## New since the Beta 1 design (1)
 
@@ -45,7 +45,7 @@ One file for each variable whose axis has its folder here. A template holds a sl
 
 | Template | Variable | Axis | Slots | Pointed at | Worked out | To write | Unreachable |
 |---|---|---|---|---|---|---|---|
-| [`code.yearSign.YEAR_ANIMAL.template.json`](code.yearSign.YEAR_ANIMAL.template.json) | [`code.yearSign.YEAR_ANIMAL`](../../../../by_variable/md/code.yearSign.YEAR_ANIMAL.md) | `ANIMAL` | 12 | 12 | 0 | 0 | 0 |
+| [`code.yearSign.YEAR_ANIMAL.template.json`](code.yearSign.YEAR_ANIMAL.template.json) | [`code.yearSign.YEAR_ANIMAL`](../../../../by_variable/md/code.yearSign.YEAR_ANIMAL.md) | `ANIMAL` | 15 | 15 | 0 | 0 | 0 |
 
 ## Where this card goes next
 

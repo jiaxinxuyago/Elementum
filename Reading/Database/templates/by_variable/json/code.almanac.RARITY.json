@@ -22,11 +22,7 @@
     "source": {
       "kind": "station",
       "path": "00_NAMED/LEAD_KIND/lead_kinds.json",
-      "key": "candidates.rarity",
-      "also": [
-        "engine/almanac/index.js:47 RARITY (a phrase for each lead of a day, a month and a year, lines 48 to 50. The app reads this code copy until its B26 batch switches the screen.)",
-        "engine/almanac/index.js:54 RARITY_EXACT (the two phrases of the exact return of a pillar, a month and a year)"
-      ]
+      "key": "candidates.rarity"
     },
     "flags": [
       "SPECIAL_FAMILY"
@@ -34,7 +30,7 @@
     "flag_note": {
       "SPECIAL_FAMILY": "LEAD_KIND: Computed from a period against the chart."
     },
-    "notes": "Units as counted: 27. RARITY holds 25 phrases (11 for a day, 7 for a month, 7 for a year, 7 of them distinct) and RARITY_EXACT holds 2 more for an exact return of the pillar. A quiet period has none. To write: 11 of 12. Left out: quiet. A quiet period has no phrase. B26 S8 (8 December 2026): the words moved into the station file beside the card of LEAD_KIND (owner Q34), read from the code by script, never retyped. Forms: day, month and year (PERIOD). The two phrases of RARITY_EXACT sit under punish as exact.month and exact.year: the exact return of a pillar is led as a punish, and the engine keeps the choice. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: engine: engine/almanac/index.js, RARITY and RARITY_EXACT. Round 4 check (9 December 2026): one rule for a written word no reader reaches, as for the rank word need of code.depthResolve.need_label. rarity.repeat.month, rarity.repeat.year, rarity.void.month, rarity.void.year are marked out of reach (written_unreachable_cells). The words stay in the station and in the content file, which lists them under out_of_reach.",
+    "notes": "Units as counted: 27. RARITY holds 25 phrases (11 for a day, 7 for a month, 7 for a year, 7 of them distinct) and RARITY_EXACT holds 2 more for an exact return of the pillar. A quiet period has none. To write: 11 of 12. Left out: quiet. A quiet period has no phrase. B26 S8 (8 December 2026): the words moved into the station file beside the card of LEAD_KIND (owner Q34), read from the code by script, never retyped. Forms: day, month and year (PERIOD). The two phrases of RARITY_EXACT sit under punish as exact.month and exact.year: the exact return of a pillar is led as a punish, and the engine keeps the choice. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: engine: engine/almanac/index.js, RARITY and RARITY_EXACT. Round 4 check (9 December 2026): one rule for a written word no reader reaches, as for the rank word need of code.depthResolve.need_label. rarity.repeat.month, rarity.repeat.year, rarity.void.month, rarity.void.year are marked out of reach (written_unreachable_cells). The words stay in the station and in the content file, which lists them under out_of_reach. B26 G3 (9 December 2026): engine/almanac/index.js builds RARITY and RARITY_EXACT from the content file (the lead kinds stay in the engine as keys, RARITY_LEADS). No code copy is left, so the lock is off.",
     "pages": [
       "almanac.day.sits.work.land",
       "almanac.month.sits.work.land"

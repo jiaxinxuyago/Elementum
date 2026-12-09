@@ -2,7 +2,7 @@
 
 > **A generated companion of [REA_03](REA_03_Reading_Generation_Schema.md), the data variable map.** This file is written whole by `Elementum_App/tools/build-data-var-map.mjs` from `Reading/Database/datamap/pages.json`. Never edit it: change the source and run the tool. REA_03 holds the law, the flags, the totals, the axis catalogue, the variables, the obsolete list and the index of these pages (M5). The pages are a file of their own so that each document stays small enough for github.com to render.
 
-<!-- Made from Reading/Database/datamap/ (source hash 900e7892f94e). -->
+<!-- Made from Reading/Database/datamap/ (source hash 009e417fd234). -->
 
 139 pages and 1,077 fields, by area, then in the order of the source. A page id names a page template, not a numbered page: a reading whose page count changes with the chart is one template for each kind of page.
 
@@ -2176,7 +2176,7 @@ Note: The closing section of the Day reading at every tier: the Advisor door "Ho
 | Field - Var - Axis × Count | Type | From | Marks |
 |---|---|---|---|
 | Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Free |   |
-| Codex door: the topic it names - code.AlmanacViews.CODEX_NOTE - CODEX_ENTRY × 8 (4 to write) | text.vocab | Free | SPECIAL_FAMILY |
+| Codex door: the topic it names - code.AlmanacViews.CODEX_NOTE - CODEX_ENTRY × 8 (3 to write) | text.vocab | Free | SPECIAL_FAMILY |
 
 Fixed, the same for every reader: 12 interface labels, 4 icons, 1 picture, 0 marks.
 
@@ -2328,6 +2328,7 @@ Note: The second page the Advisor door adds: where the day lands on the four gat
 | Landing map: ink dot of each gate - derived.birth_chart - no axis | derived | Advisor | singleton | the branch of each gate |
 | Landing map: the reader's age on the gate they live in - derived.age - no axis | derived | Advisor |   |   |
 | Landing clause - code.almanacResolve.landing_clause - TEMPLATED × 1 | text.template | Advisor |   |   |
+| Landing clause - code.almanacResolve.who - TEMPLATED × 1 | text.template | Advisor |   | slot: whose energy lands, by the period of the page |
 | Landing clause - code.chaptersResolve.LAND_VERB - EVENT_KIND × 6 | text.vocab | Advisor | SPECIAL_FAMILY | the verb of the landing kind |
 | Landing clause - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Advisor |   | slots: the two elements |
 | Landing clause - code.positions.GATES - GATE × 4 | text.vocab | Advisor |   | slots: the gate name and what the gate stands for |
@@ -2482,7 +2483,7 @@ Note: Two sections on one page: "Days to plan around this month" (Seeker and Adv
 | Days to plan around this month: headline of the day - tpl_almanac · TEMPLATED · head.energy - FAMILY·PERIOD·POLE × 13 | text.reading | Seeker | SPECIAL_FAMILY | first half: head.energy.{function}.{grow, release or even}, with the element name set in |
 | Days to plan around this month: headline of the day - tpl_almanac · TEMPLATED · head.lead - PERIOD_LEAD × 37 (36 to write) | text.reading | Seeker | SPECIAL_FAMILY | second half, after ", and": head.land.{kind}.{gate}, head.mark.{mark}, head.star.{star}, head.return, head.turned or head.void. A quiet period has none |
 | Days to plan around this month: headline of the day - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Seeker |   | slot {el}: the element of the period |
-| Codex door: the topic it names - code.AlmanacViews.CODEX_NOTE - CODEX_ENTRY × 8 (4 to write) | text.vocab | Free | SPECIAL_FAMILY |   |
+| Codex door: the topic it names - code.AlmanacViews.CODEX_NOTE - CODEX_ENTRY × 8 (3 to write) | text.vocab | Free | SPECIAL_FAMILY |   |
 
 Fixed, the same for every reader: 13 interface labels, 4 icons, 1 picture, 0 marks.
 
@@ -2583,6 +2584,7 @@ Note: The second page the Advisor door adds: where the month lands on the four g
 | Landing map: ink dot of each gate - derived.birth_chart - no axis | derived | Advisor | singleton | the branch of each gate |
 | Landing map: the reader's age on the gate they live in - derived.age - no axis | derived | Advisor |   |   |
 | Landing clause - code.almanacResolve.landing_clause - TEMPLATED × 1 | text.template | Advisor |   |   |
+| Landing clause - code.almanacResolve.who - TEMPLATED × 1 | text.template | Advisor |   | slot: whose energy lands, by the period of the page |
 | Landing clause - code.chaptersResolve.LAND_VERB - EVENT_KIND × 6 | text.vocab | Advisor | SPECIAL_FAMILY | the verb of the landing kind |
 | Landing clause - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Advisor |   | slots: the two elements |
 | Landing clause - code.positions.GATES - GATE × 4 | text.vocab | Advisor |   | slots: the gate name and what the gate stands for |

@@ -401,23 +401,29 @@
 | `units["TEMPLATED tpl_almanac · rule.mind.release"]` | Use your Mind to decide once, then stop reviewing. |
 | `units["TEMPLATED tpl_almanac · rule.order.grow"]` | Use your Order to set one deadline and keep it. |
 | `units["TEMPLATED tpl_almanac · rule.order.release"]` | Use your Order on the rules that matter, and let the rest go. |
-| `condition_head.top_low` · read-only: still shown from Elementum_App/src/components/dashboard/almanac/AlmanacDayB1.jsx, editable once its screen reads the content file | {top} runs highest, {low} lowest |
-| `condition_head.even` · read-only: still shown from Elementum_App/src/components/dashboard/almanac/AlmanacDayB1.jsx, editable once its screen reads the content file | Even on every measure |
-| `landing_clause` · read-only: still shown from Elementum_App/src/components/dashboard/almanac/almanacResolve.js, editable once its screen reads the content file | {Period} {ground} {verb} the {seat} in your {gate}, which stands for {life}. |
-| `also_touched.also` · read-only: still shown from Elementum_App/src/components/dashboard/almanac/AlmanacViews.jsx, Elementum_App/src/components/dashboard/almanac/AlmanacMonthB1.jsx, Elementum_App/src/components/dashboard/almanac/AlmanacYearB2.jsx, editable once its screen reads the content file | Also touched: {names}. |
-| `also_touched.quiet` · read-only: still shown from Elementum_App/src/components/dashboard/almanac/AlmanacViews.jsx, Elementum_App/src/components/dashboard/almanac/AlmanacMonthB1.jsx, Elementum_App/src/components/dashboard/almanac/AlmanacYearB2.jsx, editable once its screen reads the content file | Quiet: {names}. |
-| `also_touched.all_quiet` · read-only: still shown from Elementum_App/src/components/dashboard/almanac/AlmanacViews.jsx, Elementum_App/src/components/dashboard/almanac/AlmanacMonthB1.jsx, Elementum_App/src/components/dashboard/almanac/AlmanacYearB2.jsx, editable once its screen reads the content file | All eight parts of your life are quiet {when}. |
-| `land_head.pair` · read-only: still shown from Elementum_App/src/components/dashboard/almanac/AlmanacMonthB1.jsx, editable once its screen reads the content file | {first} and {second} carry the most weight |
-| `land_head.one` · read-only: still shown from Elementum_App/src/components/dashboard/almanac/AlmanacMonthB1.jsx, editable once its screen reads the content file | {part} carries the most weight |
-| `land_head.none` · read-only: still shown from Elementum_App/src/components/dashboard/almanac/AlmanacMonthB1.jsx, editable once its screen reads the content file | A quiet month in every part |
-| `season_month.brings` · read-only: still shown from Elementum_App/src/components/dashboard/almanac/AlmanacViews.jsx, editable once its screen reads the content file | {elements}. This month brings it. |
-| `season_month.trace` · read-only: still shown from Elementum_App/src/components/dashboard/almanac/AlmanacViews.jsx, editable once its screen reads the content file | {elements}. This month holds a trace. |
-| `season_month.none` · read-only: still shown from Elementum_App/src/components/dashboard/almanac/AlmanacViews.jsx, editable once its screen reads the content file | {elements}. This month brings none. |
-| `void_line` · read-only: still shown from Elementum_App/src/components/dashboard/almanac/AlmanacDayB1.jsx, Elementum_App/src/components/dashboard/almanac/AlmanacViews.jsx, editable once its screen reads the content file | A Void day: what starts today arrives late or light. |
-| `ahead.year` · read-only: still shown from Elementum_App/src/components/dashboard/almanac/almanacResolve.js, editable once its screen reads the content file | {A} {element} year begins |
-| `ahead.gate` · read-only: still shown from Elementum_App/src/components/dashboard/almanac/almanacResolve.js, editable once its screen reads the content file | Your {gate} opens, at {age} |
-| `ahead.decade` · read-only: still shown from Elementum_App/src/components/dashboard/almanac/almanacResolve.js, editable once its screen reads the content file | A new decade, at {age} |
-| `lock_whole_year` · read-only: still shown from Elementum_App/src/components/dashboard/almanac/AlmanacYearB2.jsx, Elementum_App/src/components/dashboard/almanac/AlmanacViews.jsx, editable once its screen reads the content file | The whole of {year}, with its turning points and its two signs, opens with Advisor. |
+| `condition_head.top_low` | {top} runs highest, {low} lowest |
+| `condition_head.even` | Even on every measure |
+| `landing_clause` | {Period} {ground} {verb} the {seat} in your {gate}, which stands for {life}. |
+| `also_touched.also` | Also touched: {names}. |
+| `also_touched.quiet` | Quiet: {names}. |
+| `also_touched.all_quiet` | All eight parts of your life are quiet {when}. |
+| `also_touched.when.day` | today |
+| `also_touched.when.month` | this month |
+| `also_touched.when.year` | this year |
+| `land_head.pair` | {first} and {second} carry the most weight |
+| `land_head.one` | {part} carries the most weight |
+| `land_head.none` | A quiet month in every part |
+| `land_head.aria_tail` | . Read each part |
+| `season_month.brings` | {elements}. This month brings it. |
+| `season_month.trace` | {elements}. This month holds a trace. |
+| `season_month.none` | {elements}. This month brings none. |
+| `void_line` | A Void day: what starts today arrives late or light. |
+| `ahead.year` | {A} {element} year begins |
+| `ahead.gate` | Your {gate} opens, at {age} |
+| `ahead.decade` | A new decade, at {age} |
+| `ahead.article.an` | An |
+| `ahead.article.a` | A |
+| `lock_whole_year` | The whole of {year}, with its turning points and its two signs, opens with Advisor. |
 | `month_line["比肩"].Family.helping` · to write |  |
 | `month_line["比肩"].Family.heavy` · to write |  |
 | `month_line["比肩"].Social.helping` · to write |  |
@@ -546,6 +552,9 @@
 | `month_portrait.order.need[1]` · to write |  |
 | `month_portrait.order.heavy[0]` · to write |  |
 | `month_portrait.order.heavy[1]` · to write |  |
+| `landing_period.day` | The day's |
+| `landing_period.month` | The month's |
+| `landing_period.year` | The year's |
 
 ## To write (128 empty marked rows, never shown to a reader)
 

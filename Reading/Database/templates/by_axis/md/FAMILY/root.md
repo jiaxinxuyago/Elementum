@@ -30,7 +30,7 @@
 | `day_relation.avoid[0]` | Over-preparing as a way of delaying the move |
 | `day_relation.avoid[1]` | Leaning on comfort past the point it serves you |
 | `day_relation.avoid[2]` | Forcing a decision the day would rather let settle |
-| `function_label` · read-only: still shown from Elementum_App/src/engine/almanac/index.js, editable once its screen reads the content file | Mind |
+| `function_label` | Mind |
 | `relation_mark` · read-only: still shown from Elementum_App/src/components/journey/EnergyJourney.jsx, editable once its screen reads the content file | {El} feeds you |
 | `fn_word` | thinking and support |
 | `family_noun` | what you think |

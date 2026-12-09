@@ -19,10 +19,10 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Written | 10 |
 | Missing | 0 |
 | Status | live |
-| Lives today | station: `00_NAMED/LEVEL/levels.json`, key `stand`. Also in: components/journey/MetricBars.jsx:67 (trait and style. The app reads this code copy until its B26 batch switches the screen.). components/dashboard/almanac/AlmanacDayB1.jsx:194 stand (trait and style). components/dashboard/tabs/CompatB1.jsx:72 stand (trait. A thread is said with WHERE) |
+| Lives today | station: `00_NAMED/LEVEL/levels.json`, key `stand`. Also in: components/journey/MetricBars.jsx:67 (trait and style. The app reads this code copy until its B26 batch switches the screen.). components/dashboard/tabs/CompatB1.jsx:72 stand (trait. A thread is said with WHERE) |
 | New since the Beta 1 design | yes: the old map did not hold it |
 | Flags | `SPECIAL_FAMILY`: LEVEL: A computed outcome: the level a measure takes for this chart, this day or this pair. |
-| Notes | A sentence built from the level or the end a thread leans to. The same sentence pattern is typed in three files. B26 S6 (8 December 2026): the words moved into the station file beside the card of LEVEL (owner Q34), read from the code by script, never retyped. Forms 2 (PART), units 10. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/journey/MetricBars.jsx, the stand line. |
+| Notes | A sentence built from the level or the end a thread leans to. The same sentence pattern is typed in three files. B26 S6 (8 December 2026): the words moved into the station file beside the card of LEVEL (owner Q34), read from the code by script, never retyped. Forms 2 (PART), units 10. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/journey/MetricBars.jsx, the stand line. B26 G3 (9 December 2026): the day page reads the words from the content file (almanacWords.js standWord). The energy page and the pair page still hold their copies. |
 
 ## Fields that draw it
 

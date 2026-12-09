@@ -16,30 +16,30 @@
 
 | Key | Words |
 |---|---|
-| `rarity.clash.day` · read-only: still shown from Elementum_App/src/engine/almanac/index.js, editable once its screen reads the content file | every 12 days |
-| `rarity.clash.month` · read-only: still shown from Elementum_App/src/engine/almanac/index.js, editable once its screen reads the content file | once a year |
-| `rarity.clash.year` · read-only: still shown from Elementum_App/src/engine/almanac/index.js, editable once its screen reads the content file | once in 12 years |
-| `rarity.punish.day` · read-only: still shown from Elementum_App/src/engine/almanac/index.js, editable once its screen reads the content file | every 12 days |
-| `rarity.punish.month` · read-only: still shown from Elementum_App/src/engine/almanac/index.js, editable once its screen reads the content file | once a year |
-| `rarity.punish.year` · read-only: still shown from Elementum_App/src/engine/almanac/index.js, editable once its screen reads the content file | once in 12 years |
-| `rarity.punish.exact.month` · read-only: still shown from Elementum_App/src/engine/almanac/index.js, editable once its screen reads the content file | once in 5 years |
-| `rarity.punish.exact.year` · read-only: still shown from Elementum_App/src/engine/almanac/index.js, editable once its screen reads the content file | once in 60 years |
-| `rarity.harm.day` · read-only: still shown from Elementum_App/src/engine/almanac/index.js, editable once its screen reads the content file | every 12 days |
-| `rarity.harm.month` · read-only: still shown from Elementum_App/src/engine/almanac/index.js, editable once its screen reads the content file | once a year |
-| `rarity.harm.year` · read-only: still shown from Elementum_App/src/engine/almanac/index.js, editable once its screen reads the content file | once in 12 years |
-| `rarity.bind.day` · read-only: still shown from Elementum_App/src/engine/almanac/index.js, editable once its screen reads the content file | every 12 days |
-| `rarity.bind.month` · read-only: still shown from Elementum_App/src/engine/almanac/index.js, editable once its screen reads the content file | once a year |
-| `rarity.bind.year` · read-only: still shown from Elementum_App/src/engine/almanac/index.js, editable once its screen reads the content file | once in 12 years |
-| `rarity.frame.day` · read-only: still shown from Elementum_App/src/engine/almanac/index.js, editable once its screen reads the content file | every 12 days |
-| `rarity.frame.month` · read-only: still shown from Elementum_App/src/engine/almanac/index.js, editable once its screen reads the content file | once a year |
-| `rarity.frame.year` · read-only: still shown from Elementum_App/src/engine/almanac/index.js, editable once its screen reads the content file | once in 12 years |
-| `rarity.repeat.day` · read-only: still shown from Elementum_App/src/engine/almanac/index.js, editable once its screen reads the content file | every 12 days |
-| `rarity.repeat.month` · read-only: still shown from Elementum_App/src/engine/almanac/index.js, editable once its screen reads the content file | once a year |
-| `rarity.repeat.year` · read-only: still shown from Elementum_App/src/engine/almanac/index.js, editable once its screen reads the content file | once in 12 years |
-| `rarity.star.day` · read-only: still shown from Elementum_App/src/engine/almanac/index.js, editable once its screen reads the content file | every 12 days |
-| `rarity.void.day` · read-only: still shown from Elementum_App/src/engine/almanac/index.js, editable once its screen reads the content file | 2 days in 12 |
-| `rarity.void.month` · read-only: still shown from Elementum_App/src/engine/almanac/index.js, editable once its screen reads the content file | once a year |
-| `rarity.void.year` · read-only: still shown from Elementum_App/src/engine/almanac/index.js, editable once its screen reads the content file | once in 12 years |
-| `rarity.return.day` · read-only: still shown from Elementum_App/src/engine/almanac/index.js, editable once its screen reads the content file | 6 days a year |
-| `rarity.turned.day` · read-only: still shown from Elementum_App/src/engine/almanac/index.js, editable once its screen reads the content file | 6 days a year |
-| `rarity.mark.day` · read-only: still shown from Elementum_App/src/engine/almanac/index.js, editable once its screen reads the content file | once a year |
+| `rarity.clash.day` | every 12 days |
+| `rarity.clash.month` | once a year |
+| `rarity.clash.year` | once in 12 years |
+| `rarity.punish.day` | every 12 days |
+| `rarity.punish.month` | once a year |
+| `rarity.punish.year` | once in 12 years |
+| `rarity.punish.exact.month` | once in 5 years |
+| `rarity.punish.exact.year` | once in 60 years |
+| `rarity.harm.day` | every 12 days |
+| `rarity.harm.month` | once a year |
+| `rarity.harm.year` | once in 12 years |
+| `rarity.bind.day` | every 12 days |
+| `rarity.bind.month` | once a year |
+| `rarity.bind.year` | once in 12 years |
+| `rarity.frame.day` | every 12 days |
+| `rarity.frame.month` | once a year |
+| `rarity.frame.year` | once in 12 years |
+| `rarity.repeat.day` | every 12 days |
+| `rarity.repeat.month` | once a year |
+| `rarity.repeat.year` | once in 12 years |
+| `rarity.star.day` | every 12 days |
+| `rarity.void.day` | 2 days in 12 |
+| `rarity.void.month` | once a year |
+| `rarity.void.year` | once in 12 years |
+| `rarity.return.day` | 6 days a year |
+| `rarity.turned.day` | 6 days a year |
+| `rarity.mark.day` | once a year |

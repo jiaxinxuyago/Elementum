@@ -14,7 +14,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Count | 4 |
 | Members | `quiet`, `open`, `tested`, `mixed` |
 | Basis | What a day, a month or a year does to one of the eight parts of life: nothing (quiet), a helping touch (open), a hard touch (tested), or both at once (mixed). The engine sums the period's energy, its landings and its star days on each part and reads the sign of the sum. |
-| Proof of the count | src/engine/almanac/index.js · readPeriod:230 (r.dir). The words are CUE in components/dashboard/almanac/AlmanacViews.jsx:171 |
+| Proof of the count | src/engine/almanac/index.js · readPeriod:230 (r.dir). The four states as keys: CUE_STATES in components/dashboard/almanac/almanacWords.js (B26 G3: the words are read from the content file) |
 | Station folder | none of its own. The content stays where it lives today |
 | Named in | `Reading/Documents/REA_01_Archetype_System.md`, the table under the taxonomy (owner, 2026-12-05) |
 | Folder of its templates | `by_axis/json/00_NAMED/DOMAIN_STATE/` |
@@ -27,7 +27,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 | Variable | Name | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Lives today | Pages that draw it |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| [`code.AlmanacViews.CUE`](../../../../by_variable/md/code.AlmanacViews.CUE.md) | Word of a part of life in a period (Quiet, Open, Tested, Mixed) | text.vocab | DOMAIN_STATE × 4 | 1 | 1 | 4 | 4 | 0 | live | station: `00_NAMED/DOMAIN_STATE/domain_states.json`, key `cue`. Also in: components/dashboard/almanac/AlmanacViews.jsx:174 CUE (the four words. The app reads this code copy until its B26 batch switches the screen.). components/journey/DepthViews.jsx:218 YEAR_CUE (its own copy of the four words, read by a domain page). components/dashboard/almanac/AlmanacYearB2.jsx:53 (the word of quiet, typed for a part that is not lit). components/dashboard/almanac/AlmanacYearB2.jsx:54 (the word of quiet, typed for a part that is not lit). components/dashboard/almanac/AlmanacYearB2.jsx:67 (the word of quiet, typed for a part that is not lit). components/dashboard/almanac/AlmanacYearB2.jsx:70 (the word of quiet, typed for a part that is not lit). components/dashboard/almanac/AlmanacMonthB1.jsx:51 (the word of quiet, typed for a part that is not lit). components/dashboard/almanac/AlmanacMonthB1.jsx:54 (the word of quiet, typed for a part that is not lit) | guidance.domain.open, almanac.day.sits.lands, almanac.month, almanac.month.lands.domains, almanac.month.lands.open, almanac.year and 2 more |
+| [`code.AlmanacViews.CUE`](../../../../by_variable/md/code.AlmanacViews.CUE.md) | Word of a part of life in a period (Quiet, Open, Tested, Mixed) | text.vocab | DOMAIN_STATE × 4 | 1 | 1 | 7 | 7 | 0 | live | station: `00_NAMED/DOMAIN_STATE/domain_states.json`, key `cue`. Also in: components/journey/DepthViews.jsx:218 YEAR_CUE (its own copy of the four words, read by a domain page) | guidance.domain.open, almanac.day.sits.lands, almanac.month, almanac.month.lands.domains, almanac.month.lands.open, almanac.year and 2 more |
 
 ## New since the Beta 1 design (1)
 
@@ -45,7 +45,7 @@ One file for each variable whose axis has its folder here. A template holds a sl
 
 | Template | Variable | Axis | Slots | Pointed at | Worked out | To write | Unreachable |
 |---|---|---|---|---|---|---|---|
-| [`code.AlmanacViews.CUE.template.json`](code.AlmanacViews.CUE.template.json) | [`code.AlmanacViews.CUE`](../../../../by_variable/md/code.AlmanacViews.CUE.md) | `DOMAIN_STATE` | 4 | 4 | 0 | 0 | 0 |
+| [`code.AlmanacViews.CUE.template.json`](code.AlmanacViews.CUE.template.json) | [`code.AlmanacViews.CUE`](../../../../by_variable/md/code.AlmanacViews.CUE.md) | `DOMAIN_STATE` | 7 | 7 | 0 | 0 | 0 |
 
 ## Where this card goes next
 

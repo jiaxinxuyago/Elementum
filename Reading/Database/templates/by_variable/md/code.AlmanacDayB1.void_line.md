@@ -19,10 +19,10 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Written | 1 |
 | Missing | 0 |
 | Status | live |
-| Lives today | station: `TEMPLATED/tpl_almanac.json`, key `void_line`. Also in: components/dashboard/almanac/AlmanacDayB1.jsx:251 voidRow (the day page. The app reads this code copy until its B26 batch switches the screen.). components/dashboard/almanac/AlmanacViews.jsx:294 (the day reading, Void row). components/dashboard/almanac/AlmanacViews.jsx:403 (the day reading, Void row) |
+| Lives today | station: `TEMPLATED/tpl_almanac.json`, key `void_line` |
 | New since the Beta 1 design | yes: the old map did not hold it |
 | Flags | `AXIS_CHANGED`: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. |
-| Notes | One line, shown on a Void day only. The station holds the Void lead line as tpl_almanac · TEMPLATED · land (land.void). This second line is written in JSX. B26 S4 (8 December 2026): the words moved into the station, read from the code: 1 unit, in TEMPLATED/tpl_almanac.json candidates.void_line, a key of its own beside units. Every code place that still holds them: source.also. The app still reads the code there until the B26 batch of its screen switches it to the content file, so the words are locked in the station (read-only in the md twin, lock_base). The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/dashboard/almanac/AlmanacDayB1.jsx (voidRow). |
+| Notes | One line, shown on a Void day only. The station holds the Void lead line as tpl_almanac · TEMPLATED · land (land.void). This second line is written in JSX. B26 S4 (8 December 2026): the words moved into the station, read from the code: 1 unit, in TEMPLATED/tpl_almanac.json candidates.void_line, a key of its own beside units. Every code place that still holds them: source.also. The app still reads the code there until the B26 batch of its screen switches it to the content file, so the words are locked in the station (read-only in the md twin, lock_base). The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/dashboard/almanac/AlmanacDayB1.jsx (voidRow). B26 G3 (9 December 2026): the Almanac pages read the words from the content file (almanacWords.js). No code copy is left, so the lock is off. |
 
 ## Fields that draw it
 

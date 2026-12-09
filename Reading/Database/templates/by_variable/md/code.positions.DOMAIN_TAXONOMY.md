@@ -19,10 +19,10 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Written | 8 |
 | Missing | 0 |
 | Status | live |
-| Lives today | station: `00_NAMED/DOMAIN/domains.json`, key `name`. Also in: engine/almanac/index.js:29 DOMAINS (the same eight names, what the Almanac reads). components/journey/EnergyJourney.jsx:137 ALL (the same eight names, the list the energy page prints its row of domains from) |
+| Lives today | station: `00_NAMED/DOMAIN/domains.json`, key `name`. Also in: components/journey/EnergyJourney.jsx:137 ALL (the same eight names, the list the energy page prints its row of domains from) |
 | New since the Beta 1 design | yes: the old map did not hold it |
 | Flags | `AXIS_CHANGED`: DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D). |
-| Notes | The eight names are held in two tables. B26 S7 (8 December 2026): the words moved into the station file beside the card of DOMAIN (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: content/positions.js, DOMAIN_TAXONOMY. B26 G2 (9 December 2026): positions.js reads the content file through the loader, so its place has left source.also. Code places in other files are left, so the lock stays until their batches switch them. |
+| Notes | The eight names are held in two tables. B26 S7 (8 December 2026): the words moved into the station file beside the card of DOMAIN (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: content/positions.js, DOMAIN_TAXONOMY. B26 G2 (9 December 2026): positions.js reads the content file through the loader, so its place has left source.also. Code places in other files are left, so the lock stays until their batches switch them. B26 G3 (9 December 2026): the Almanac pages print the name of a part of life through the content file (almanacWords.js domainWord). The engine keeps the name as its key (engine_keys). |
 
 ## Fields that draw it
 

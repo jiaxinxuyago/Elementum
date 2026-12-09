@@ -4,7 +4,7 @@
 
 Written and missing are the map's own count. See `Reading/Database/datamap/README.md` for the day it was taken and how to recount.
 
-The map holds 359 variables. 62 sit in a pivot file the twin tool writes from the station (105 pivot files, one a station key). Each of those files carries a block "In the data variable map". The other 297 have a record file written from the map: the map's record, the fields that draw it and one row for each member of its axis.
+The map holds 360 variables. 62 sit in a pivot file the twin tool writes from the station (105 pivot files, one a station key). Each of those files carries a block "In the data variable map". The other 298 have a record file written from the map: the map's record, the fields that draw it and one row for each member of its axis.
 
 The columns "Variable" and "Axis and count" give `[Var] - [AXIS] × [Count]`. Each file lists the fields that draw the variable, as `[UI Field] - [Var] - [AXIS] × [Count]`.
 
@@ -237,10 +237,10 @@ The columns "Variable" and "Axis and count" give `[Var] - [AXIS] × [Count]`. Ea
 | `code.dayMetrics.labels` | Name of a day measure (Drive, Mood, Stamina, Intimacy, Instinct vs Intellect) and the two ends of the thread | DAY_MEASURE × 5 | 7 | 7 | 0 | live | NEW_AXIS, SPECIAL_FAMILY | [md](md/code.dayMetrics.labels.md) · [json](json/code.dayMetrics.labels.json) | map record |
 | `code.compatMetrics.labels` | Name of a pair measure (Chemistry, Comfort, Trust, Growth, Lasting, Who gives, Who leads) and the two ends of a thread | PAIR_MEASURE × 7 | 11 | 11 | 0 | live | NEW_AXIS, SPECIAL_FAMILY | [md](md/code.compatMetrics.labels.md) · [json](json/code.compatMetrics.labels.json) | map record |
 | `code.almanac.RARITY` | How often a lead comes round (every 12 days, once a year, once in 12 years) | LEAD_KIND × 12 (11 to write) | 23 | 23 | 0 | live | SPECIAL_FAMILY | [md](md/code.almanac.RARITY.md) · [json](json/code.almanac.RARITY.json) | map record |
-| `code.AlmanacViews.CODEX_NOTE` | Topic line of the Codex door behind a reading | CODEX_ENTRY × 8 (4 to write) | 4 | 4 | 0 | live | SPECIAL_FAMILY | [md](md/code.AlmanacViews.CODEX_NOTE.md) · [json](json/code.AlmanacViews.CODEX_NOTE.json) | map record |
+| `code.AlmanacViews.CODEX_NOTE` | Topic line of the Codex door behind a reading | CODEX_ENTRY × 8 (3 to write) | 7 | 7 | 0 | live | SPECIAL_FAMILY | [md](md/code.AlmanacViews.CODEX_NOTE.md) · [json](json/code.AlmanacViews.CODEX_NOTE.json) | map record |
 | `code.CompatB1.TIE` | The tie between two Day Masters in words and as a sign (You feed them 生, They shape you 克, You match 比) | PAIR_RELATION × 5 | 10 | 10 | 0 | live | SPECIAL_FAMILY | [md](md/code.CompatB1.TIE.md) · [json](json/code.CompatB1.TIE.json) | map record |
-| `code.yearSign.YEAR_ANIMAL` | Name of the year animal (Rat to Pig) | ANIMAL × 12 | 12 | 12 | 0 | live | SPECIAL_FAMILY | [md](md/code.yearSign.YEAR_ANIMAL.md) · [json](json/code.yearSign.YEAR_ANIMAL.json) | map record |
-| `code.AlmanacViews.CUE` | Word of a part of life in a period (Quiet, Open, Tested, Mixed) | DOMAIN_STATE × 4 | 4 | 4 | 0 | live | SPECIAL_FAMILY | [md](md/code.AlmanacViews.CUE.md) · [json](json/code.AlmanacViews.CUE.json) | map record |
+| `code.yearSign.YEAR_ANIMAL` | Name of the year animal (Rat to Pig) | ANIMAL × 12 | 15 | 15 | 0 | live | SPECIAL_FAMILY | [md](md/code.yearSign.YEAR_ANIMAL.md) · [json](json/code.yearSign.YEAR_ANIMAL.json) | map record |
+| `code.AlmanacViews.CUE` | Word of a part of life in a period (Quiet, Open, Tested, Mixed) | DOMAIN_STATE × 4 | 7 | 7 | 0 | live | SPECIAL_FAMILY | [md](md/code.AlmanacViews.CUE.md) · [json](json/code.AlmanacViews.CUE.json) | map record |
 | `code.yearReactions.REACTION_ID` | Classical name of a year reaction, printed small beside its heading (食神制杀) | YEAR_REACTION × 14 (13 to write) | 13 | 13 | 0 | live | SPECIAL_FAMILY | [md](md/code.yearReactions.REACTION_ID.md) · [json](json/code.yearReactions.REACTION_ID.json) | map record |
 | `code.almanac.BOND_KIND` | Classical name of a landing, printed small beside its heading (六冲, 半合) | EVENT_KIND × 6 | 8 | 8 | 0 | live | SPECIAL_FAMILY | [md](md/code.almanac.BOND_KIND.md) · [json](json/code.almanac.BOND_KIND.json) | map record |
 | `code.heluo.GRID` | Chinese name of a hexagram (同人, 大过) | HEXAGRAM × 64 | 64 | 64 | 0 | live | SPECIAL_FAMILY | [md](md/code.heluo.GRID.md) · [json](json/code.heluo.GRID.json) | map record |
@@ -248,7 +248,7 @@ The columns "Variable" and "Axis and count" give `[Var] - [AXIS] × [Count]`. Ea
 | `code.ChartResonanceScreen.HOURS` | The twelve branch hours of the hour finder (sign, animal, clock window) | BRANCH × 12 | 36 | 36 | 0 | live |   | [md](md/code.ChartResonanceScreen.HOURS.md) · [json](json/code.ChartResonanceScreen.HOURS.json) | map record |
 | `code.ChartResonanceScreen.ROUNDS` | The three questions of the hour finder and their four answers each | TEMPLATED × 1 | 15 | 15 | 0 | live | AXIS_CHANGED | [md](md/code.ChartResonanceScreen.ROUNDS.md) · [json](json/code.ChartResonanceScreen.ROUNDS.json) | map record with station text |
 
-## Sentence patterns: `text.template` (68)
+## Sentence patterns: `text.template` (69)
 
 | Variable | Name | Axis and count | Units | Written | Missing | Status | Flags | File | Kind of file |
 |---|---|---|---|---|---|---|---|---|---|
@@ -313,11 +313,12 @@ The columns "Variable" and "Axis and count" give `[Var] - [AXIS] × [Count]`. Ea
 | `code.AlmanacDayB1.condition_head` | Headline of the day condition (which measure runs highest and which lowest) | TEMPLATED × 1 | 2 | 2 | 0 | live | AXIS_CHANGED | [md](md/code.AlmanacDayB1.condition_head.md) · [json](json/code.AlmanacDayB1.condition_head.json) | map record with station text |
 | `code.CompatB1.measuresHead` | Headline of the pair measures (who gives, who leads, which measure runs highest) | TEMPLATED × 1 | 8 | 8 | 0 | live | AXIS_CHANGED | [md](md/code.CompatB1.measuresHead.md) · [json](json/code.CompatB1.measuresHead.json) | map record with station text |
 | `code.almanacResolve.landing_clause` | Landing clause of a period (the sentence frame) | TEMPLATED × 1 | 1 | 1 | 0 | live | AXIS_CHANGED | [md](md/code.almanacResolve.landing_clause.md) · [json](json/code.almanacResolve.landing_clause.json) | map record with station text |
+| `code.almanacResolve.who` | Whose energy lands (The day's, The month's, The year's) | TEMPLATED × 1 | 3 | 3 | 0 | live | AXIS_CHANGED | [md](md/code.almanacResolve.who.md) · [json](json/code.almanacResolve.who.json) | map record with station text |
 | `code.AlmanacViews.energy_row` | Energy row of a period (the element, the element under it, the function, and what the reader does with it) | POLE × 3 | 5 | 5 | 0 | live |   | [md](md/code.AlmanacViews.energy_row.md) · [json](json/code.AlmanacViews.energy_row.json) | map record |
-| `code.AlmanacViews.also_touched` | The line that names the other parts of life (Also touched, Quiet) | TEMPLATED × 1 | 3 | 3 | 0 | live | AXIS_CHANGED | [md](md/code.AlmanacViews.also_touched.md) · [json](json/code.AlmanacViews.also_touched.json) | map record with station text |
-| `code.AlmanacMonthB1.landHead` | Headline of where the month lands (the one or two parts of life that carry the most weight) | TEMPLATED × 1 | 3 | 3 | 0 | live | AXIS_CHANGED | [md](md/code.AlmanacMonthB1.landHead.md) · [json](json/code.AlmanacMonthB1.landHead.json) | map record with station text |
+| `code.AlmanacViews.also_touched` | The line that names the other parts of life (Also touched, Quiet) | TEMPLATED × 1 | 6 | 6 | 0 | live | AXIS_CHANGED | [md](md/code.AlmanacViews.also_touched.md) · [json](json/code.AlmanacViews.also_touched.json) | map record with station text |
+| `code.AlmanacMonthB1.landHead` | Headline of where the month lands (the one or two parts of life that carry the most weight) | TEMPLATED × 1 | 4 | 4 | 0 | live | AXIS_CHANGED | [md](md/code.AlmanacMonthB1.landHead.md) · [json](json/code.AlmanacMonthB1.landHead.json) | map record with station text |
 | `code.AlmanacViews.season_month_line` | Birth season line of a month (which elements the season asks for, and whether the month brings them) | TEMPLATED × 1 | 3 | 3 | 0 | live | AXIS_CHANGED | [md](md/code.AlmanacViews.season_month_line.md) · [json](json/code.AlmanacViews.season_month_line.json) | map record with station text |
-| `code.almanacResolve.ahead` | What lies ahead in the decade box (a new year, a gate that opens, a new decade) | TEMPLATED × 1 | 3 | 3 | 0 | live | AXIS_CHANGED | [md](md/code.almanacResolve.ahead.md) · [json](json/code.almanacResolve.ahead.json) | map record with station text |
+| `code.almanacResolve.ahead` | What lies ahead in the decade box (a new year, a gate that opens, a new decade) | TEMPLATED × 1 | 5 | 5 | 0 | live | AXIS_CHANGED | [md](md/code.almanacResolve.ahead.md) · [json](json/code.almanacResolve.ahead.json) | map record with station text |
 | `code.AlmanacYearB2.lock_whole_year` | Lock line with the year name (the whole year opens with Advisor) | TEMPLATED × 1 | 1 | 1 | 0 | live | AXIS_CHANGED | [md](md/code.AlmanacYearB2.lock_whole_year.md) · [json](json/code.AlmanacYearB2.lock_whole_year.json) | map record with station text |
 | `code.ChartResonanceScreen.result_templates` | Result page patterns of the hour finder (the runner chip, the add button) | TEMPLATED × 1 | 2 | 2 | 0 | live | AXIS_CHANGED | [md](md/code.ChartResonanceScreen.result_templates.md) · [json](json/code.ChartResonanceScreen.result_templates.json) | map record with station text |
 

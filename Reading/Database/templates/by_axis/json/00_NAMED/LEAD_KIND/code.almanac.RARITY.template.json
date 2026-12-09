@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.almanac.RARITY, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:ca5bc29a261249fada3b5da0f5601e9ca374f1c9678fb0d2f5d51a87f4798c5a",
-  "seal_parts": "543d6394dc78feed617bc520baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccd10de6bbf91cef210957973fe8248ad1fc6ad3ebba43ae5d8f5a38ce5ebd9930db707158f9d4ce1844ee78081dffc05ff685b30e687ad6db7a3c203d6991490f396da811a5c01759bd29e56167f9d43e814cb65d76fda9f0661354bb12ec5c5a6c7403f2c2e2383daff5ddf93d394ea9c48518ba0d831b7b4456a9e2024cb4d9b7f79a9aebbf71b175b04712b6f70c7b098377ab71564dfab9bc0a849a9e0c3680223f460fa683b1204ad266a6bc0cd57da6992ef99b3a652d975979e59dd31a1f8596c037ee8c2808678dc03ee6dc704c388c2cb0584dd35b12026ceb431cc5dd81b30682ee1d74941371bcbac01d012c150291c6f291e0068577f6cc8eb9646efb98f50633d6553753f4716c1164bb",
+  "seal": "sha256:bad61c0f9ae9f706461d0d78abf9a17ff3227cd640a97e3c218163dddd2286cf",
+  "seal_parts": "543d6394dc78feed617bc520baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccd10de6bbf91cef210957973fe8248ad1fc6ad3ebba43ae5d8f5a38ce5ebd9930db707158f9d4ce1844ee78081dffc05ff685b30e687ad6db7a3c203d6991490f396da811a5c01759bd29e56167f9d43e814cb65d76fda9f0661354bb12ec5c5a6c7403f2c2e2383dc48518ba0d831b7b4456a9e2024cb4d9b7f79a9aebbf71b175b04712b6f70c7b098377ab71564dfab9bc0a849a9e0c3680223f460fa683b1204ad266a6bc0cd57da6992ef99b3a652d975979e59dd31a1f8596c037ee8c2808678dc03ee6dc704c388c2cb0584dd35b12026ceb431cc5dd81b30682ee1d74941371bcbac01d012c150291c6f291e0068577f6cc8eb9646efb98f50633d6553753f4716c1164bb",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -51,11 +51,7 @@
     "source": {
       "kind": "station",
       "path": "00_NAMED/LEAD_KIND/lead_kinds.json",
-      "key": "candidates.rarity",
-      "also": [
-        "engine/almanac/index.js:47 RARITY (a phrase for each lead of a day, a month and a year, lines 48 to 50. The app reads this code copy until its B26 batch switches the screen.)",
-        "engine/almanac/index.js:54 RARITY_EXACT (the two phrases of the exact return of a pillar, a month and a year)"
-      ]
+      "key": "candidates.rarity"
     }
   },
   "slot_states": {

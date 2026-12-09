@@ -29,7 +29,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | [`tpl_year · hex`](../../../../by_variable/md/tpl_year.hex.md) | Your own sign for the year (hexagram and line) | text.reading | HEXAGRAM × 64 | 7 | 1 | 448 | 448 | 0 | live | station: `TEMPLATED/tpl_year.json`, key `units["hex.1"] and its family` | almanac.year.energy.signs |
 | [`tpl_year · hexname`](../../../../by_variable/md/tpl_year.hexname.md) | Name of your own sign | text.vocab | HEXAGRAM × 64 | 1 | 1 | 64 | 64 | 0 | live | station: `TEMPLATED/tpl_year.json`, key `units["hexname.1"] and its family` | almanac.year.energy.open, almanac.year.energy.signs |
-| [`code.heluo.GRID`](../../../../by_variable/md/code.heluo.GRID.md) | Chinese name of a hexagram (同人, 大过) | text.vocab | HEXAGRAM × 64 | 1 | 1 | 64 | 64 | 0 | live | station: `00_NAMED/HEXAGRAM/hexagrams.json`, key `name_zh`. Also in: engine/almanac/heluo.js:40 GRID (the 64 names with their King Wen numbers, lines 41 to 48. The app reads this code copy until its B26 batch switches the screen.). engine/almanac/yearReactions.js:94 WORLD (the name of the world sign of each entered year, 9 of the 64) | almanac.year.energy.signs |
+| [`code.heluo.GRID`](../../../../by_variable/md/code.heluo.GRID.md) | Chinese name of a hexagram (同人, 大过) | text.vocab | HEXAGRAM × 64 | 1 | 1 | 64 | 64 | 0 | live | station: `00_NAMED/HEXAGRAM/hexagrams.json`, key `name_zh` | almanac.year.energy.signs |
 
 ### Metrics (1)
 

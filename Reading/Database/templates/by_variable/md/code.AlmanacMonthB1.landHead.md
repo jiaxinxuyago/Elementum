@@ -13,16 +13,16 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Type | text.template |
 | Axis and count | TEMPLATED × 1 |
 | Axis | `TEMPLATED`: Written once (primitive) |
-| Forms | 3 (`PART`) |
+| Forms | 4 (`PART`) |
 | Alternates | 1 |
-| Units | 3 |
-| Written | 3 |
+| Units | 4 |
+| Written | 4 |
 | Missing | 0 |
 | Status | live |
-| Lives today | station: `TEMPLATED/tpl_almanac.json`, key `land_head`. Also in: components/dashboard/almanac/AlmanacMonthB1.jsx:86 landHead (pair, one, none. The app reads this code copy until its B26 batch switches the screen.) |
+| Lives today | station: `TEMPLATED/tpl_almanac.json`, key `land_head` |
 | New since the Beta 1 design | yes: the old map did not hold it |
 | Flags | `AXIS_CHANGED`: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. |
-| Notes | Slots: one or two names of parts of life, out of the six the month measures (SIX, line 39). B26 S4 (8 December 2026): the words moved into the station, read from the code: 3 units, each a form (none, one, pair), in TEMPLATED/tpl_almanac.json candidates.land_head, a key of its own beside units. Every code place that still holds them: source.also. The app still reads the code there until the B26 batch of its screen switches it to the content file, so the words are locked in the station (read-only in the md twin, lock_base). The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/dashboard/almanac/AlmanacMonthB1.jsx (landHead). |
+| Notes | Slots: one or two names of parts of life, out of the six the month measures (SIX, line 39). B26 S4 (8 December 2026): the words moved into the station, read from the code: 3 units, each a form (none, one, pair), in TEMPLATED/tpl_almanac.json candidates.land_head, a key of its own beside units. Every code place that still holds them: source.also. The app still reads the code there until the B26 batch of its screen switches it to the content file, so the words are locked in the station (read-only in the md twin, lock_base). The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/dashboard/almanac/AlmanacMonthB1.jsx (landHead). B26 G3 (9 December 2026): the Almanac pages read the words from the content file (almanacWords.js). No code copy is left, so the lock is off. B26 G3 (9 December 2026), the J list: the tail of the month tile label (aria_tail), read from AlmanacMonthB1.jsx by script, is in the station under candidates.land_head.aria_tail. The page reads it from the content file. |
 
 ## Fields that draw it
 

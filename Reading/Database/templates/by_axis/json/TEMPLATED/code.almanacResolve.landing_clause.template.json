@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.almanacResolve.landing_clause, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:b087b1228291f27bfa2597d5bcfe78b91f62f620340cf23339891435a607f977",
-  "seal_parts": "1c54207bdc78feed71e38ac7baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc17db29f73f6df2844adc7ed6e8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0a06f81d374d511c332b6fa9d7a3c203d6991490fa0e7015e8b84b2d65363e8a067f9d43ee0c7aa2276d7497a9e4a1cf912ec5c5a33a56233ff508bf27f81c38dc48518baeb1e99b130272c9eb7f79a9aebbf71b128993eb0b6f70c7baa25a31c",
+  "seal": "sha256:2b758d39726321c4042de5678b1b846ba837e38f23b0a7d656c0c64a3872a971",
+  "seal_parts": "1c54207bdc78feed71e38ac7baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc17db29f73f6df2844adc7ed6e8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0a06f81d374d511c332b6fa9d7a3c203d6991490fa0e7015e8b84b2d65363e8a067f9d43ee0c7aa2276d7497a9e4a1cf912ec5c5a33a56233ff508bf2c48518baeb1e99b130272c9eb7f79a9aebbf71b128993eb0b6f70c7baa25a31c",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -47,10 +47,7 @@
     "source": {
       "kind": "station",
       "path": "TEMPLATED/tpl_almanac.json",
-      "key": "candidates.landing_clause",
-      "also": [
-        "components/dashboard/almanac/almanacResolve.js:88 clause (landing: the one frame. The app reads this code copy until its B26 batch switches the screen.)"
-      ]
+      "key": "candidates.landing_clause"
     }
   },
   "slot_states": {

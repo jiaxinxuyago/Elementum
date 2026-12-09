@@ -30,7 +30,7 @@
 | `day_relation.avoid[0]` | Over-polishing past the point of diminishing return |
 | `day_relation.avoid[1]` | Withholding output until it is "perfect" |
 | `day_relation.avoid[2]` | Spending the energy on critique instead of creation |
-| `function_label` · read-only: still shown from Elementum_App/src/engine/almanac/index.js, editable once its screen reads the content file | Expression |
+| `function_label` | Expression |
 | `relation_mark` · read-only: still shown from Elementum_App/src/components/journey/EnergyJourney.jsx, editable once its screen reads the content file | You feed {El} |
 | `fn_word` | your voice and what you make |
 | `family_noun` | what you make |

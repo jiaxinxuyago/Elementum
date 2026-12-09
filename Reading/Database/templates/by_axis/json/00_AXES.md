@@ -256,7 +256,7 @@ A new axis with no folder has its card under `00_NEW_AXES/`, in one of three fol
 | 115 | `PART` | The parts of one reading | 0 | form | named, no folder | 0 |   | no card |
 | 116 | `TIER` | The three tiers | 3 | form | named, no folder | 0 |   | no card |
 | 117 | `ALTERNATE` | Alternates a, b and c | 3 | alternate | named, no folder | 0 |   | no card |
-| 118 | `TEMPLATED` | Written once | 1 | primitive | EXISTS | 75 | AXIS_CHANGED | [TEMPLATED/](TEMPLATED/README.md) |
+| 118 | `TEMPLATED` | Written once | 1 | primitive | EXISTS | 76 | AXIS_CHANGED | [TEMPLATED/](TEMPLATED/README.md) |
 | 119 | `CHART` | The whole chart | 1 | primitive | NAMED in REA_01 | 7 |   | [00_NAMED/CHART/](00_NAMED/CHART/README.md) |
 | 120 | `PAIR` | The pair of charts | 1 | pair | NAMED in REA_01 | 2 | SPECIAL_FAMILY | [00_NAMED/PAIR/](00_NAMED/PAIR/README.md) |
 | 121 | `NONE` | No class | 0 | primitive | named, no folder | 12 |   | no card |
@@ -405,7 +405,7 @@ Every variable has one placeholder template, a JSON file named after the variabl
 | 79 | `MEET_KIND` | computed | `00_NAMED/MEET_KIND/` | listed (4) | 4 | 4 | 16 | 16 | 0 | 0 | 0 |
 | 80 | `TURN_KIND` | computed | `00_NEW_AXES/3_PART_ONLY/TURN_KIND/` | listed (3) | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 81 | `TURN_KIND_POLE` | computed | `00_NAMED/TURN_KIND_POLE/` | listed (9) | 2 | 2 | 18 | 18 | 0 | 0 | 0 |
-| 82 | `DOMAIN_STATE` | computed | `00_NAMED/DOMAIN_STATE/` | listed (4) | 1 | 1 | 4 | 4 | 0 | 0 | 0 |
+| 82 | `DOMAIN_STATE` | computed | `00_NAMED/DOMAIN_STATE/` | listed (4) | 1 | 1 | 7 | 7 | 0 | 0 | 0 |
 | 83 | `EVENT_KIND` | computed | `00_NAMED/EVENT_KIND/` | listed (6) | 2 | 2 | 18 | 14 | 0 | 0 | 4 |
 | 84 | `EVENT_KIND_GATE` | computed | `00_NAMED/EVENT_KIND_GATE/` | listed (24) | 6 | 6 | 288 | 189 | 0 | 0 | 99 |
 | 85 | `LANDING` | computed | `00_NAMED/LANDING/` | listed (25) | 2 | 2 | 125 | 75 | 0 | 50 | 0 |
@@ -425,7 +425,7 @@ Every variable has one placeholder template, a JSON file named after the variabl
 | 99 | `PAIR_MEASURE_BAND` | pair | `00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE_BAND/` | listed (21) | 1 | 1 | 21 | 0 | 0 | 21 | 0 |
 | 100 | `DOMAIN_MEASURE_BAND` | computed | `00_NEW_AXES/1_TO_WRITE/DOMAIN_MEASURE_BAND/` | listed (9) | 1 | 1 | 9 | 0 | 0 | 9 | 0 |
 | 101 | `JIAZI` | calendar | `00_NEW_AXES/1_TO_WRITE/JIAZI/` | listed (60) | 5 | 5 | 360 | 8 | 120 | 62 | 0 |
-| 102 | `ANIMAL` | calendar | `00_NAMED/ANIMAL/` | listed (12) | 1 | 1 | 12 | 12 | 0 | 0 | 0 |
+| 102 | `ANIMAL` | calendar | `00_NAMED/ANIMAL/` | listed (12) | 1 | 1 | 15 | 15 | 0 | 0 | 0 |
 | 103 | `WORLD_YEAR` | calendar | `00_NEW_AXES/1_TO_WRITE/WORLD_YEAR/` | listed (9) | 5 | 5 | 207 | 33 | 9 | 22 | 0 |
 | 104 | `SOLAR_TERM` | calendar | `00_NEW_AXES/3_PART_ONLY/SOLAR_TERM/` | listed (12) | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 105 | `PERIOD` | calendar | `00_NAMED/PERIOD/` | listed (3) | 2 | 2 | 6 | 0 | 6 | 0 | 0 |
@@ -441,19 +441,19 @@ Every variable has one placeholder template, a JSON file named after the variabl
 | 115 | `PART` | form | none: a form, not a class | not listed: named on each variable | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 116 | `TIER` | form | none: a form, not a class | listed (3) | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 117 | `ALTERNATE` | alternate | none: an alternate, not a class | listed (3) | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 118 | `TEMPLATED` | primitive | `TEMPLATED/` | listed (1) | 75 | 75 | 211 | 211 | 0 | 0 | 0 |
+| 118 | `TEMPLATED` | primitive | `TEMPLATED/` | listed (1) | 76 | 76 | 220 | 220 | 0 | 0 | 0 |
 | 119 | `CHART` | primitive | `00_NAMED/CHART/` | listed (1) | 7 | 7 | 8 | 0 | 8 | 0 | 0 |
 | 120 | `PAIR` | pair | `00_NAMED/PAIR/` | listed (1) | 2 | 2 | 2 | 0 | 2 | 0 | 0 |
 | 121 | `NONE` | primitive | none: no axis. Its 12 templates are in `00_NO_AXIS/`, which is not an axis folder | no members: it ranges over no class | 12 | 12 | 12 | 0 | 12 | 0 | 0 |
-| 122 | `CODEX_ENTRY` | primitive | `00_NAMED/CODEX_ENTRY/` | listed (8) | 3 | 3 | 64 | 54 | 0 | 0 | 10 |
+| 122 | `CODEX_ENTRY` | primitive | `00_NAMED/CODEX_ENTRY/` | listed (8) | 3 | 3 | 66 | 57 | 0 | 0 | 9 |
 
 | Total | Axes | Templates | Slots | Pointed at | Worked out | To write | Unreachable |
 |---|---|---|---|---|---|---|---|
-| Every live axis | 122 | 359 | 11,424 | 8,927 | 756 | 596 | 832 |
+| Every live axis | 122 | 360 | 11,441 | 8,945 | 756 | 596 | 831 |
 
-## 8. Every template (359)
+## 8. Every template (360)
 
-One row a variable, in the order of the map. 359 templates list their slots by member. 0 list them by station key, because the keys of the station do not spell the members of the axis (the last column says so).
+One row a variable, in the order of the map. 360 templates list their slots by member. 0 list them by station key, because the keys of the station do not spell the members of the axis (the last column says so).
 
 | Variable | Type | Axis | Template | Slots | Pointed at | Worked out | To write | Unreachable | Slots listed |
 |---|---|---|---|---|---|---|---|---|---|
@@ -784,14 +784,15 @@ One row a variable, in the order of the map. 359 templates list their slots by m
 | `code.dayMetrics.labels` | text.vocab | `DAY_MEASURE` | [code.dayMetrics.labels.template.json](00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/code.dayMetrics.labels.template.json) | 11 | 7 | 0 | 0 | 4 | by member |
 | `code.compatMetrics.labels` | text.vocab | `PAIR_MEASURE` | [code.compatMetrics.labels.template.json](00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/code.compatMetrics.labels.template.json) | 16 | 11 | 0 | 0 | 5 | by member |
 | `code.almanac.RARITY` | text.vocab | `LEAD_KIND` | [code.almanac.RARITY.template.json](00_NAMED/LEAD_KIND/code.almanac.RARITY.template.json) | 38 | 27 | 0 | 0 | 11 | by member |
-| `code.AlmanacViews.CODEX_NOTE` | text.vocab | `CODEX_ENTRY` | [code.AlmanacViews.CODEX_NOTE.template.json](00_NAMED/CODEX_ENTRY/code.AlmanacViews.CODEX_NOTE.template.json) | 8 | 4 | 0 | 0 | 4 | by member |
+| `code.AlmanacViews.CODEX_NOTE` | text.vocab | `CODEX_ENTRY` | [code.AlmanacViews.CODEX_NOTE.template.json](00_NAMED/CODEX_ENTRY/code.AlmanacViews.CODEX_NOTE.template.json) | 10 | 7 | 0 | 0 | 3 | by member |
 | `code.CompatB1.TIE` | text.vocab | `PAIR_RELATION` | [code.CompatB1.TIE.template.json](00_NAMED/PAIR_RELATION/code.CompatB1.TIE.template.json) | 10 | 10 | 0 | 0 | 0 | by member |
 | `code.AlmanacDayB1.condition_head` | text.template | `TEMPLATED` | [code.AlmanacDayB1.condition_head.template.json](TEMPLATED/code.AlmanacDayB1.condition_head.template.json) | 2 | 2 | 0 | 0 | 0 | by member |
 | `code.CompatB1.measuresHead` | text.template | `TEMPLATED` | [code.CompatB1.measuresHead.template.json](TEMPLATED/code.CompatB1.measuresHead.template.json) | 8 | 8 | 0 | 0 | 0 | by member |
 | `code.almanacResolve.landing_clause` | text.template | `TEMPLATED` | [code.almanacResolve.landing_clause.template.json](TEMPLATED/code.almanacResolve.landing_clause.template.json) | 1 | 1 | 0 | 0 | 0 | by member |
+| `code.almanacResolve.who` | text.template | `TEMPLATED` | [code.almanacResolve.who.template.json](TEMPLATED/code.almanacResolve.who.template.json) | 3 | 3 | 0 | 0 | 0 | by member |
 | `code.AlmanacViews.energy_row` | text.template | `POLE` | [code.AlmanacViews.energy_row.template.json](00_NAMED/POLE/code.AlmanacViews.energy_row.template.json) | 5 | 5 | 0 | 0 | 0 | by member |
-| `code.AlmanacViews.also_touched` | text.template | `TEMPLATED` | [code.AlmanacViews.also_touched.template.json](TEMPLATED/code.AlmanacViews.also_touched.template.json) | 3 | 3 | 0 | 0 | 0 | by member |
-| `code.AlmanacMonthB1.landHead` | text.template | `TEMPLATED` | [code.AlmanacMonthB1.landHead.template.json](TEMPLATED/code.AlmanacMonthB1.landHead.template.json) | 3 | 3 | 0 | 0 | 0 | by member |
+| `code.AlmanacViews.also_touched` | text.template | `TEMPLATED` | [code.AlmanacViews.also_touched.template.json](TEMPLATED/code.AlmanacViews.also_touched.template.json) | 6 | 6 | 0 | 0 | 0 | by member |
+| `code.AlmanacMonthB1.landHead` | text.template | `TEMPLATED` | [code.AlmanacMonthB1.landHead.template.json](TEMPLATED/code.AlmanacMonthB1.landHead.template.json) | 4 | 4 | 0 | 0 | 0 | by member |
 | `code.AlmanacViews.season_month_line` | text.template | `TEMPLATED` | [code.AlmanacViews.season_month_line.template.json](TEMPLATED/code.AlmanacViews.season_month_line.template.json) | 3 | 3 | 0 | 0 | 0 | by member |
 | `code.AlmanacDayB1.void_line` | text.reading | `TEMPLATED` | [code.AlmanacDayB1.void_line.template.json](TEMPLATED/code.AlmanacDayB1.void_line.template.json) | 1 | 1 | 0 | 0 | 0 | by member |
 | `metric.period_landing.gates` | metric | `GATE` | [metric.period_landing.gates.template.json](00_NAMED/GATE/metric.period_landing.gates.template.json) | 4 | 0 | 4 | 0 | 0 | by member |
@@ -801,12 +802,12 @@ One row a variable, in the order of the map. 359 templates list their slots by m
 | `derived.circle_seat` | derived | `NONE` | [derived.circle_seat.template.json](00_NO_AXIS/derived.circle_seat.template.json) | 1 | 0 | 1 | 0 | 0 | no axis |
 | `metric.pair_relation.tie` | metric | `PAIR` | [metric.pair_relation.tie.template.json](00_NAMED/PAIR/metric.pair_relation.tie.template.json) | 1 | 0 | 1 | 0 | 0 | by member |
 | `derived.year_name` | derived | `JIAZI` | [derived.year_name.template.json](00_NEW_AXES/1_TO_WRITE/JIAZI/derived.year_name.template.json) | 60 | 0 | 60 | 0 | 0 | by member |
-| `code.yearSign.YEAR_ANIMAL` | text.vocab | `ANIMAL` | [code.yearSign.YEAR_ANIMAL.template.json](00_NAMED/ANIMAL/code.yearSign.YEAR_ANIMAL.template.json) | 12 | 12 | 0 | 0 | 0 | by member |
-| `code.AlmanacViews.CUE` | text.vocab | `DOMAIN_STATE` | [code.AlmanacViews.CUE.template.json](00_NAMED/DOMAIN_STATE/code.AlmanacViews.CUE.template.json) | 4 | 4 | 0 | 0 | 0 | by member |
+| `code.yearSign.YEAR_ANIMAL` | text.vocab | `ANIMAL` | [code.yearSign.YEAR_ANIMAL.template.json](00_NAMED/ANIMAL/code.yearSign.YEAR_ANIMAL.template.json) | 15 | 15 | 0 | 0 | 0 | by member |
+| `code.AlmanacViews.CUE` | text.vocab | `DOMAIN_STATE` | [code.AlmanacViews.CUE.template.json](00_NAMED/DOMAIN_STATE/code.AlmanacViews.CUE.template.json) | 7 | 7 | 0 | 0 | 0 | by member |
 | `code.yearReactions.REACTION_ID` | text.vocab | `YEAR_REACTION` | [code.yearReactions.REACTION_ID.template.json](00_NAMED/YEAR_REACTION/code.yearReactions.REACTION_ID.template.json) | 14 | 13 | 0 | 0 | 1 | by member |
 | `code.almanac.BOND_KIND` | text.vocab | `EVENT_KIND` | [code.almanac.BOND_KIND.template.json](00_NAMED/EVENT_KIND/code.almanac.BOND_KIND.template.json) | 12 | 8 | 0 | 0 | 4 | by member |
 | `code.heluo.GRID` | text.vocab | `HEXAGRAM` | [code.heluo.GRID.template.json](00_NAMED/HEXAGRAM/code.heluo.GRID.template.json) | 64 | 64 | 0 | 0 | 0 | by member |
-| `code.almanacResolve.ahead` | text.template | `TEMPLATED` | [code.almanacResolve.ahead.template.json](TEMPLATED/code.almanacResolve.ahead.template.json) | 3 | 3 | 0 | 0 | 0 | by member |
+| `code.almanacResolve.ahead` | text.template | `TEMPLATED` | [code.almanacResolve.ahead.template.json](TEMPLATED/code.almanacResolve.ahead.template.json) | 5 | 5 | 0 | 0 | 0 | by member |
 | `code.AlmanacYearB2.lock_whole_year` | text.template | `TEMPLATED` | [code.AlmanacYearB2.lock_whole_year.template.json](TEMPLATED/code.AlmanacYearB2.lock_whole_year.template.json) | 1 | 1 | 0 | 0 | 0 | by member |
 | `code.ProfileScreen.energy_current` | text.vocab | `POLARITY` | [code.ProfileScreen.energy_current.template.json](00_NAMED/POLARITY/code.ProfileScreen.energy_current.template.json) | 2 | 2 | 0 | 0 | 0 | by member |
 | `derived.true_solar_time` | derived | `NONE` | [derived.true_solar_time.template.json](00_NO_AXIS/derived.true_solar_time.template.json) | 1 | 0 | 1 | 0 | 0 | no axis |
@@ -823,13 +824,13 @@ The slots are counted from the templates. The numbers of the map are summed from
 
 | What | The templates | The map | How they meet |
 |---|---|---|---|
-| Templates | 359 | 359 variables | One template a variable. |
-| Slots pointed at | 8,927 | 8,595 written and 332 written and out of reach: 8,927 | Equal. |
+| Templates | 360 | 360 variables | One template a variable. |
+| Slots pointed at | 8,945 | 8,613 written and 332 written and out of reach: 8,945 | Equal. |
 | Slots to write | 596 | 412 units missing: 328 on chart classes (the number REA_03 prints) and 84 on the 7 variables keyed by a year (JIAZI, WORLD_YEAR), where one year is due each year (the member due next only, owner Q36: 313 more units missing are not due yet). And 184 units of the year sign due next on the 12 variables written again for each year sign, 戊申 (92 units on 6 variables) and the lived form of 丙午 (92 units on 6 variables). 596 in all | Equal. |
 | Slots worked out | 756 | 489 units of 26 metrics, never written. 17 derived facts, which have no units | 489 slots of metrics, one a unit. 267 slots of derived facts, one a member, or one for a fact with no axis. |
 | Slots not due yet | 313 | 313 units missing on members that are not the member due next (member_due_next, owner Q36) | Equal. |
-| Slots unreachable | 832 | not a number of the map | The cells of members by forms by alternates for which no line is due. They are the cells cut under `units`, less the lines the station writes for them all the same, which are pointed at and marked out of reach. For text held in code they are the cells the map names under `cells_with_no_line`. |
-| Every slot | 11,424 | 10,885 cells (members by forms by alternates, summed) | More slots than cells: a line written again for each year sign has a slot for each sign written and for the sign due next, a cell that holds several lines has a slot for each, and a fact with no axis has one slot. |
+| Slots unreachable | 831 | not a number of the map | The cells of members by forms by alternates for which no line is due. They are the cells cut under `units`, less the lines the station writes for them all the same, which are pointed at and marked out of reach. For text held in code they are the cells the map names under `cells_with_no_line`. |
+| Every slot | 11,441 | 10,894 cells (members by forms by alternates, summed) | More slots than cells: a line written again for each year sign has a slot for each sign written and for the sign due next, a cell that holds several lines has a slot for each, and a fact with no axis has one slot. |
 
 No variable differs.
 

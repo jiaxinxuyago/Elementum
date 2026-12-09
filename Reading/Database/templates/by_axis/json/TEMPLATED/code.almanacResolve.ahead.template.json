@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.almanacResolve.ahead, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:108308237bac9cb7905af2d7e35a6a96619ff2a19a0766c1665ec14615bcf945",
-  "seal_parts": "deaad5abdc78feed23600abfbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc2f364f529715fa374adc7ed6e8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0f9d4ce189e8961ced5a3cbd74232d87d91a13ed07a3c203d6991490ff519c4c8d57d6d42a2d5f16267f9d43ee0c7aa2276d7497a44156d6112ec5c5a33a56233bb9556c0dcae8026cb4caeb06aa86064c48518ba8c92a7811b108ef6b7f79a9aebbf71b128993eb0b6f70c7bfdda36dc446c75f34a92f743",
+  "seal": "sha256:77389e65a0b0065c54bf8f08061d700fe153891fb8d7d7ff0cd288e5dc5d206f",
+  "seal_parts": "deaad5abdc78feed23600abfbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc2f364f529715fa374adc7ed6e8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0dea312c89e8961ced5a3cbd74232d87d91a13ed0998c8e7dc24f37157a3c203d6991490f6f3f7fe9b3d5ca7c8cb0365667f9d43ee0c7aa2276d7497a44156d6112ec5c5a33a56233bb9556c0c48518ba39de8287d5e165b0b7f79a9aebbf71b128993eb0b6f70c7bfdda36dc446c75f34a92f7439e0614572ce8047b",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -26,12 +26,14 @@
     "folder": "Reading/Database/templates/by_axis/json/TEMPLATED/"
   },
   "forms": {
-    "count": 3,
+    "count": 5,
     "axis": "PART",
     "names": [
       "part 1",
       "part 2",
-      "part 3"
+      "part 3",
+      "part 4",
+      "part 5"
     ]
   },
   "alternates": {
@@ -39,9 +41,9 @@
     "names": []
   },
   "numbers_of_the_map": {
-    "cells": 3,
-    "units": 3,
-    "written": 3,
+    "cells": 5,
+    "units": 5,
+    "written": 5,
     "to_write": 0,
     "written_and_out_of_reach": 0,
     "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
@@ -51,20 +53,15 @@
     "source": {
       "kind": "station",
       "path": "TEMPLATED/tpl_almanac.json",
-      "key": "candidates.ahead",
-      "also": [
-        "components/dashboard/almanac/almanacResolve.js:189 ahead (resolveAlmanac: year. The app reads this code copy until its B26 batch switches the screen.)",
-        "components/dashboard/almanac/almanacResolve.js:191 ahead (gate)",
-        "components/dashboard/almanac/almanacResolve.js:192 ahead (decade)"
-      ]
+      "key": "candidates.ahead"
     }
   },
   "slot_states": {
     "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
   },
   "slot_count": {
-    "slots": 3,
-    "pointer": 3,
+    "slots": 5,
+    "pointer": 5,
     "computed": 0,
     "to_write": 0,
     "unreachable": 0
@@ -73,6 +70,8 @@
   "slots": [
     {"slot":"ahead.year","member":"one","form":"year","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.ahead.year"}},
     {"slot":"ahead.gate","member":"one","form":"gate","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.ahead.gate"}},
-    {"slot":"ahead.decade","member":"one","form":"decade","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.ahead.decade"}}
+    {"slot":"ahead.decade","member":"one","form":"decade","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.ahead.decade"}},
+    {"slot":"ahead.article.an","member":"one","form":"article.an","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.ahead.article.an"}},
+    {"slot":"ahead.article.a","member":"one","form":"article.a","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.ahead.article.a"}}
   ]
 }

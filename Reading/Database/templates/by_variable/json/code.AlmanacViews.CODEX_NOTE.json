@@ -7,15 +7,15 @@
     "name": "Topic line of the Codex door behind a reading",
     "axis": "CODEX_ENTRY",
     "count": 8,
-    "shown_as": "CODEX_ENTRY × 8 (4 to write)",
-    "to_write": 4,
-    "to_write_note": "Left out: four entries no Almanac page names. Four are named here.",
+    "shown_as": "CODEX_ENTRY × 8 (3 to write)",
+    "to_write": 3,
+    "to_write_note": "Left out: three entries no Almanac page names. Five are named here.",
     "forms": 1,
     "form_axis": null,
     "alternates": 1,
-    "units": 4,
-    "units_reason": "Units 4, not 8: four of the eight Codex entries are named here. Three can show on a day, two on a month.",
-    "written": 4,
+    "units": 7,
+    "units_reason": "Units 7: five of the eight Codex entries are named on an Almanac page (three can show on a day, two on a month, one on the year, one on the day condition page), and the two words of the door itself, which no entry keys (door.label, door.fallback).",
+    "written": 7,
     "missing": 0,
     "status": "live",
     "source": {
@@ -23,10 +23,8 @@
       "path": "00_NAMED/CODEX_ENTRY/codex.json",
       "key": "candidates.almanac_note",
       "also": [
-        "components/dashboard/almanac/AlmanacViews.jsx:331 CODEX_NOTE (The app reads this code copy until its B26 batch switches the screen.)",
-        "components/dashboard/almanac/AlmanacViews.jsx:572 (Decades and years, typed in the Codex door of a reading)",
-        "components/dashboard/almanac/AlmanacYearB2.jsx:146 (Decades and years, typed in the Codex door of the year)",
-        "components/dashboard/tabs/CompatB1.jsx:342 (Clashes and combinations, typed in the Codex door of the pair page)"
+        "components/dashboard/tabs/CompatB1.jsx:342 (Clashes and combinations, typed in the Codex door of the pair page)",
+        "components/journey/DepthViews.jsx:59 (door.label: the label of the Codex door, typed at the door of the Blueprint)"
       ]
     },
     "flags": [
@@ -35,7 +33,7 @@
     "flag_note": {
       "SPECIAL_FAMILY": "CODEX_ENTRY: A fixed list of entries that can grow, not a class of archetypes."
     },
-    "notes": "Units 4, not 8: four of the eight Codex entries are named here. Three can show on a day, two on a month. The condition page and the pair page print a fixed topic in a literal. To write: 4 of 8. Left out: four entries no Almanac page names. Four are named here. B26 S6 (8 December 2026): the words moved into the station file beside the card of CODEX_ENTRY (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/dashboard/almanac/AlmanacViews.jsx, CODEX_NOTE.",
+    "notes": "Units 4, not 8: four of the eight Codex entries are named here. Three can show on a day, two on a month. The condition page and the pair page print a fixed topic in a literal. To write: 4 of 8. Left out: four entries no Almanac page names. Four are named here. B26 S6 (8 December 2026): the words moved into the station file beside the card of CODEX_ENTRY (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/dashboard/almanac/AlmanacViews.jsx, CODEX_NOTE. B26 G3 (9 December 2026): the Almanac pages read the note from the content file (almanacWords.js codexNote). The pair page still holds its copy. B26 G3 (9 December 2026), the J list: the fifth door note (The Council, the ten gods, typed at the door of the day condition page) and the two words of the door itself (door.label, door.fallback), read from AlmanacDayB1.jsx and AlmanacViews.jsx by script, are in the station under candidates.almanac_note. The Almanac pages read them from the content file. The pair page and the Blueprint still type the door label.",
     "pages": [
       "almanac.day.sits.behind",
       "almanac.month.sits.behind"
@@ -46,7 +44,7 @@
     {
       "page": "almanac.day.sits.behind",
       "field": "Codex door: the topic it names",
-      "shown": "Codex door: the topic it names - code.AlmanacViews.CODEX_NOTE - CODEX_ENTRY × 8 (4 to write)",
+      "shown": "Codex door: the topic it names - code.AlmanacViews.CODEX_NOTE - CODEX_ENTRY × 8 (3 to write)",
       "type": "text.vocab",
       "from": "free",
       "flags": [
@@ -56,7 +54,7 @@
     {
       "page": "almanac.month.sits.behind",
       "field": "Codex door: the topic it names",
-      "shown": "Codex door: the topic it names - code.AlmanacViews.CODEX_NOTE - CODEX_ENTRY × 8 (4 to write)",
+      "shown": "Codex door: the topic it names - code.AlmanacViews.CODEX_NOTE - CODEX_ENTRY × 8 (3 to write)",
       "type": "text.vocab",
       "from": "free",
       "flags": [

@@ -16,14 +16,14 @@
 
 | Key | Words |
 |---|---|
-| `name.Wealth` · read-only: still shown from Elementum_App/src/engine/almanac/index.js, Elementum_App/src/components/journey/EnergyJourney.jsx, editable once its screen reads the content file | Wealth |
-| `name.Health` · read-only: still shown from Elementum_App/src/engine/almanac/index.js, Elementum_App/src/components/journey/EnergyJourney.jsx, editable once its screen reads the content file | Health |
-| `name.Career` · read-only: still shown from Elementum_App/src/engine/almanac/index.js, Elementum_App/src/components/journey/EnergyJourney.jsx, editable once its screen reads the content file | Career |
-| `name.Love` · read-only: still shown from Elementum_App/src/engine/almanac/index.js, Elementum_App/src/components/journey/EnergyJourney.jsx, editable once its screen reads the content file | Love |
-| `name.Family` · read-only: still shown from Elementum_App/src/engine/almanac/index.js, Elementum_App/src/components/journey/EnergyJourney.jsx, editable once its screen reads the content file | Family |
-| `name.Social` · read-only: still shown from Elementum_App/src/engine/almanac/index.js, Elementum_App/src/components/journey/EnergyJourney.jsx, editable once its screen reads the content file | Social |
-| `name.Mind` · read-only: still shown from Elementum_App/src/engine/almanac/index.js, Elementum_App/src/components/journey/EnergyJourney.jsx, editable once its screen reads the content file | Mind |
-| `name.Growth` · read-only: still shown from Elementum_App/src/engine/almanac/index.js, Elementum_App/src/components/journey/EnergyJourney.jsx, editable once its screen reads the content file | Growth |
+| `name.Wealth` · read-only: still shown from Elementum_App/src/components/journey/EnergyJourney.jsx, editable once its screen reads the content file | Wealth |
+| `name.Health` · read-only: still shown from Elementum_App/src/components/journey/EnergyJourney.jsx, editable once its screen reads the content file | Health |
+| `name.Career` · read-only: still shown from Elementum_App/src/components/journey/EnergyJourney.jsx, editable once its screen reads the content file | Career |
+| `name.Love` · read-only: still shown from Elementum_App/src/components/journey/EnergyJourney.jsx, editable once its screen reads the content file | Love |
+| `name.Family` · read-only: still shown from Elementum_App/src/components/journey/EnergyJourney.jsx, editable once its screen reads the content file | Family |
+| `name.Social` · read-only: still shown from Elementum_App/src/components/journey/EnergyJourney.jsx, editable once its screen reads the content file | Social |
+| `name.Mind` · read-only: still shown from Elementum_App/src/components/journey/EnergyJourney.jsx, editable once its screen reads the content file | Mind |
+| `name.Growth` · read-only: still shown from Elementum_App/src/components/journey/EnergyJourney.jsx, editable once its screen reads the content file | Growth |
 | `own.Wealth` | your money |
 | `own.Family` | your family |
 | `own.Career` | your work |

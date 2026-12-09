@@ -16,17 +16,17 @@
 
 | Key | Words |
 |---|---|
-| `land_verb.clash` · read-only: still shown from Elementum_App/src/components/dashboard/almanac/almanacResolve.js, editable once its screen reads the content file | Strikes |
-| `land_verb.punish` · read-only: still shown from Elementum_App/src/components/dashboard/almanac/almanacResolve.js, editable once its screen reads the content file | Grinds against |
-| `land_verb.harm` · read-only: still shown from Elementum_App/src/components/dashboard/almanac/almanacResolve.js, editable once its screen reads the content file | Wears at |
-| `land_verb.bind` · read-only: still shown from Elementum_App/src/components/dashboard/almanac/almanacResolve.js, editable once its screen reads the content file | Ties into |
-| `land_verb.frame` · read-only: still shown from Elementum_App/src/components/dashboard/almanac/almanacResolve.js, editable once its screen reads the content file | Joins |
-| `land_verb.repeat` · read-only: still shown from Elementum_App/src/components/dashboard/almanac/almanacResolve.js, editable once its screen reads the content file | Repeats |
-| `sign_zh.clash["六冲"]` · read-only: still shown from Elementum_App/src/engine/depth/chartDepth.js, Elementum_App/src/engine/almanac/index.js, editable once its screen reads the content file | 六冲 |
-| `sign_zh.punish["刑"]` · read-only: still shown from Elementum_App/src/engine/depth/chartDepth.js, Elementum_App/src/engine/almanac/index.js, editable once its screen reads the content file | 刑 |
-| `sign_zh.punish["伏吟"]` · read-only: still shown from Elementum_App/src/engine/depth/chartDepth.js, Elementum_App/src/engine/almanac/index.js, editable once its screen reads the content file | 伏吟 |
-| `sign_zh.harm["六害"]` · read-only: still shown from Elementum_App/src/engine/depth/chartDepth.js, Elementum_App/src/engine/almanac/index.js, editable once its screen reads the content file | 六害 |
-| `sign_zh.bind["六合"]` · read-only: still shown from Elementum_App/src/engine/depth/chartDepth.js, Elementum_App/src/engine/almanac/index.js, editable once its screen reads the content file | 六合 |
-| `sign_zh.frame["半合"]` · read-only: still shown from Elementum_App/src/engine/depth/chartDepth.js, Elementum_App/src/engine/almanac/index.js, editable once its screen reads the content file | 半合 |
-| `sign_zh.frame["三合"]` · read-only: still shown from Elementum_App/src/engine/depth/chartDepth.js, Elementum_App/src/engine/almanac/index.js, editable once its screen reads the content file | 三合 |
-| `sign_zh.repeat["自刑"]` · read-only: still shown from Elementum_App/src/engine/depth/chartDepth.js, Elementum_App/src/engine/almanac/index.js, editable once its screen reads the content file | 自刑 |
+| `land_verb.clash` | Strikes |
+| `land_verb.punish` | Grinds against |
+| `land_verb.harm` | Wears at |
+| `land_verb.bind` | Ties into |
+| `land_verb.frame` | Joins |
+| `land_verb.repeat` | Repeats |
+| `sign_zh.clash["六冲"]` | 六冲 |
+| `sign_zh.punish["刑"]` | 刑 |
+| `sign_zh.punish["伏吟"]` | 伏吟 |
+| `sign_zh.harm["六害"]` | 六害 |
+| `sign_zh.bind["六合"]` | 六合 |
+| `sign_zh.frame["半合"]` | 半合 |
+| `sign_zh.frame["三合"]` | 三合 |
+| `sign_zh.repeat["自刑"]` | 自刑 |

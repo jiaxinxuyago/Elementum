@@ -1,14 +1,14 @@
 {
   "note": "Written by Elementum_App/tools/build-data-var-map.mjs on every plain run (and by tools/qa-data-var-map.mjs --write). Its --check fails when the part of this file that comes from the source (source_hash, and each variable with its status and what the map says) is not the source of today, and warns when only what the station and the code hold has moved since. Never hand-edit.",
-  "source_hash": "900e7892f94e7e695794f5f003c6faf27b7814e0c604756ff22a055866de27d1",
+  "source_hash": "009e417fd2349268a0d4084fbce9f879353abdf13e4768980b8f30aba44fbe4d",
   "totals": {
-    "station_variables": 293,
-    "counted": 293,
-    "agree": 293,
+    "station_variables": 294,
+    "counted": 294,
+    "agree": 294,
     "differ": 0,
     "unclaimed_families": 0,
     "retired_sets_unclaimed": 0,
-    "cited_lines": 1228,
+    "cited_lines": 1183,
     "cited_lines_stale": 0,
     "cited_files_missing": 0,
     "cited_lines_moved": 0,
@@ -3084,11 +3084,11 @@
       "variable": "code.AlmanacViews.CODEX_NOTE",
       "status": "live",
       "map_says": {
-        "written": 4,
+        "written": 7,
         "unreachable": 0,
-        "units": 4
+        "units": 7
       },
-      "station_holds": 4,
+      "station_holds": 7,
       "state": "agrees"
     },
     {
@@ -3136,6 +3136,17 @@
       "state": "agrees"
     },
     {
+      "variable": "code.almanacResolve.who",
+      "status": "live",
+      "map_says": {
+        "written": 3,
+        "unreachable": 0,
+        "units": 3
+      },
+      "station_holds": 3,
+      "state": "agrees"
+    },
+    {
       "variable": "code.AlmanacViews.energy_row",
       "status": "live",
       "map_says": {
@@ -3150,22 +3161,22 @@
       "variable": "code.AlmanacViews.also_touched",
       "status": "live",
       "map_says": {
-        "written": 3,
+        "written": 6,
         "unreachable": 0,
-        "units": 3
+        "units": 6
       },
-      "station_holds": 3,
+      "station_holds": 6,
       "state": "agrees"
     },
     {
       "variable": "code.AlmanacMonthB1.landHead",
       "status": "live",
       "map_says": {
-        "written": 3,
+        "written": 4,
         "unreachable": 0,
-        "units": 3
+        "units": 4
       },
-      "station_holds": 3,
+      "station_holds": 4,
       "state": "agrees"
     },
     {
@@ -3194,22 +3205,22 @@
       "variable": "code.yearSign.YEAR_ANIMAL",
       "status": "live",
       "map_says": {
-        "written": 12,
+        "written": 15,
         "unreachable": 0,
-        "units": 12
+        "units": 15
       },
-      "station_holds": 12,
+      "station_holds": 15,
       "state": "agrees"
     },
     {
       "variable": "code.AlmanacViews.CUE",
       "status": "live",
       "map_says": {
-        "written": 4,
+        "written": 7,
         "unreachable": 0,
-        "units": 4
+        "units": 7
       },
-      "station_holds": 4,
+      "station_holds": 7,
       "state": "agrees"
     },
     {
@@ -3249,11 +3260,11 @@
       "variable": "code.almanacResolve.ahead",
       "status": "live",
       "map_says": {
-        "written": 3,
+        "written": 5,
         "unreachable": 0,
-        "units": 3
+        "units": 5
       },
-      "station_holds": 3,
+      "station_holds": 5,
       "state": "agrees"
     },
     {
@@ -3326,7 +3337,7 @@
   "unclaimed": [],
   "retired_unclaimed": [],
   "cited_lines": {
-    "cited": 1228,
+    "cited": 1183,
     "stale": [],
     "missing": [],
     "moved": []

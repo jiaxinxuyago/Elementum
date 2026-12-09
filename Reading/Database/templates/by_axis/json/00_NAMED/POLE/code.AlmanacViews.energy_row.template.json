@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.AlmanacViews.energy_row, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:42eb4fae7c4b9ec9a24bc9da5dd8dbc66e31020ff6ea0f5dcbf28f3e1a2181d7",
-  "seal_parts": "30c2db40dc78feedeefd8bdebaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccde313db47d8655e74adc7ed6e8248ad1590b36eec2285d393dae6e022250fed96492af0737c85f1fa06f81d374d511c332b6fa9d7a3c203d6991490ff519c4c8b3d5ca7c8cb0365667f9d43ee0c7aa220609883ebe49ae9e12ec5c5a7a2f21f058a9667726e9b161b005d154e51b2c6b3482647caebbd984d03512bac48518ba39de8287d5e165b0b7f79a9aebbf71b128993eb0b6f70c7b01a77d068255c2a6a22036a1a8913c479e6121f7",
+  "seal": "sha256:e118d6b46f1b6537a9984af0c8e67ae272fb94ba42d2d694f988203258bbd464",
+  "seal_parts": "30c2db40dc78feedeefd8bdebaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccde313db47d8655e74adc7ed6e8248ad1590b36eec2285d393dae6e022250fed96492af0737c85f1fa06f81d374d511c332b6fa9d7a3c203d6991490ff519c4c8b3d5ca7c8cb0365667f9d43ee0c7aa220609883ebe49ae9e12ec5c5a7a2f21f058a96677c48518ba39de8287d5e165b0b7f79a9aebbf71b128993eb0b6f70c7b01a77d068255c2a6a22036a1a8913c479e6121f7",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -50,15 +50,7 @@
     "source": {
       "kind": "station",
       "path": "00_NAMED/POLE/poles.json",
-      "key": "candidates.energy_row",
-      "also": [
-        "components/dashboard/almanac/AlmanacViews.jsx:279 (grow, release and keep, in the energy card. The app reads this code copy until its B26 batch switches the screen.)",
-        "components/dashboard/almanac/AlmanacViews.jsx:382 (grow, release and keep, in the Workings)",
-        "components/dashboard/almanac/AlmanacViews.jsx:279 (row.over, in the energy card)",
-        "components/dashboard/almanac/AlmanacViews.jsx:382 (row.over, in the Workings)",
-        "components/dashboard/almanac/AlmanacViews.jsx:280 (row.under, in the energy card)",
-        "components/dashboard/almanac/AlmanacViews.jsx:383 (row.under, in the Workings)"
-      ]
+      "key": "candidates.energy_row"
     }
   },
   "slot_states": {

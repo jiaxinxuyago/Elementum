@@ -18,11 +18,7 @@
     "source": {
       "kind": "station",
       "path": "TEMPLATED/tpl_almanac.json",
-      "key": "candidates.season_month",
-      "also": [
-        "components/dashboard/almanac/AlmanacViews.jsx:391 (Workings, the season card: brings, trace, none. The app reads this code copy until its B26 batch switches the screen.)",
-        "components/dashboard/almanac/AlmanacViews.jsx:483 (AlmanacMonthOld, the season card of the older month page, the page the live site draws while DP2 is off: brings, trace, none)"
-      ]
+      "key": "candidates.season_month"
     },
     "flags": [
       "AXIS_CHANGED"
@@ -30,7 +26,7 @@
     "flag_note": {
       "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
     },
-    "notes": "Slots: element names of the stems the birth season asks for first. B26 S4 (8 December 2026): the words moved into the station, read from the code: 3 units, each a form (brings, none, trace), in TEMPLATED/tpl_almanac.json candidates.season_month, a key of its own beside units. Every code place that still holds them: source.also. The app still reads the code there until the B26 batch of its screen switches it to the content file, so the words are locked in the station (read-only in the md twin, lock_base). The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/dashboard/almanac/AlmanacViews.jsx (Workings · the season card). R3 mend (8 December 2026): AlmanacViews.jsx:483 added to source.also, the same line on the older month page.",
+    "notes": "Slots: element names of the stems the birth season asks for first. B26 S4 (8 December 2026): the words moved into the station, read from the code: 3 units, each a form (brings, none, trace), in TEMPLATED/tpl_almanac.json candidates.season_month, a key of its own beside units. Every code place that still holds them: source.also. The app still reads the code there until the B26 batch of its screen switches it to the content file, so the words are locked in the station (read-only in the md twin, lock_base). The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/dashboard/almanac/AlmanacViews.jsx (Workings · the season card). R3 mend (8 December 2026): AlmanacViews.jsx:483 added to source.also, the same line on the older month page. B26 G3 (9 December 2026): the Almanac pages read the words from the content file (almanacWords.js). No code copy is left, so the lock is off.",
     "pages": [
       "almanac.month.sits.work.five"
     ],

@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.MetricBars.stand_words, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:20bafd19a92b57462719f2cafb85aae546015ba87dfd769e8bd3ee8f5629632c",
-  "seal_parts": "91b4feb8dc78feeded786fa4baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc6a347f3c890726d44adc7ed6e8248ad1c00518eacab4f07b7bc08fe1226d3f4e17983b2ed2ca98509e8961ced5a3cbd74232d87d7a3c203d6991490f6d2f5819a978982824c88a8b67f9d43ee0c7aa2276d7497a2f01ce2312ec5c5aa5b8c6603a59ded8cbf5b6b4d3c65993eecc7f09c48518bac75a0861d5359fd0b7f79a9aebbf71b128993eb0b6f70c7bd09b360f95cf3badb1594ddddcaa6e57e0b6036106cae9a958afa550887cdaa643134aa7d708d30a",
+  "seal": "sha256:e53d535334875785fbaeb2e0d41d7915ff07a122cdfc68c60f857f2329bc23cc",
+  "seal_parts": "91b4feb8dc78feeded786fa4baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc6a347f3c890726d44adc7ed6e8248ad1c00518eacab4f07b7bc08fe1226d3f4e17983b2ed2ca98509e8961ced5a3cbd74232d87d7a3c203d6991490f6d2f5819a978982824c88a8b67f9d43ee0c7aa2276d7497a2f01ce2312ec5c5aa5b8c6603a59ded8cbf5b6b4e2d8fd17c48518bac75a0861d5359fd0b7f79a9aebbf71b128993eb0b6f70c7bd09b360f95cf3badb1594ddddcaa6e57e0b6036106cae9a958afa550887cdaa643134aa7d708d30a",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -53,7 +53,6 @@
       "key": "candidates.stand",
       "also": [
         "components/journey/MetricBars.jsx:67 (trait and style. The app reads this code copy until its B26 batch switches the screen.)",
-        "components/dashboard/almanac/AlmanacDayB1.jsx:194 stand (trait and style)",
         "components/dashboard/tabs/CompatB1.jsx:72 stand (trait. A thread is said with WHERE)"
       ]
     }

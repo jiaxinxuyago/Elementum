@@ -16,16 +16,16 @@
 
 | Key | Words |
 |---|---|
-| `name_zh.yangren_qisha` · read-only: still shown from Elementum_App/src/engine/almanac/yearReactions.js, editable once its screen reads the content file | 羊刃驾杀 |
-| `name_zh.shishen_qisha` · read-only: still shown from Elementum_App/src/engine/almanac/yearReactions.js, editable once its screen reads the content file | 食神制杀 |
-| `name_zh.sha_yin` · read-only: still shown from Elementum_App/src/engine/almanac/yearReactions.js, editable once its screen reads the content file | 杀印相生 |
-| `name_zh.guansha` · read-only: still shown from Elementum_App/src/engine/almanac/yearReactions.js, editable once its screen reads the content file | 官杀混杂 |
-| `name_zh.cai_guansha` · read-only: still shown from Elementum_App/src/engine/almanac/yearReactions.js, editable once its screen reads the content file | 财生官杀 |
-| `name_zh.shangguan_guan` · read-only: still shown from Elementum_App/src/engine/almanac/yearReactions.js, editable once its screen reads the content file | 伤官见官 |
-| `name_zh.guan_yin` · read-only: still shown from Elementum_App/src/engine/almanac/yearReactions.js, editable once its screen reads the content file | 官印相生 |
-| `name_zh.xiao_shi` · read-only: still shown from Elementum_App/src/engine/almanac/yearReactions.js, editable once its screen reads the content file | 枭神夺食 |
-| `name_zh.shishang_cai` · read-only: still shown from Elementum_App/src/engine/almanac/yearReactions.js, editable once its screen reads the content file | 食伤生财 |
-| `name_zh.shangguan_yin` · read-only: still shown from Elementum_App/src/engine/almanac/yearReactions.js, editable once its screen reads the content file | 伤官配印 |
-| `name_zh.bijie_cai` · read-only: still shown from Elementum_App/src/engine/almanac/yearReactions.js, editable once its screen reads the content file | 比劫夺财 |
-| `name_zh.cai_yin` · read-only: still shown from Elementum_App/src/engine/almanac/yearReactions.js, editable once its screen reads the content file | 财坏印 |
-| `name_zh.bijie_bang` · read-only: still shown from Elementum_App/src/engine/almanac/yearReactions.js, editable once its screen reads the content file | 比劫帮身 |
+| `name_zh.yangren_qisha` | 羊刃驾杀 |
+| `name_zh.shishen_qisha` | 食神制杀 |
+| `name_zh.sha_yin` | 杀印相生 |
+| `name_zh.guansha` | 官杀混杂 |
+| `name_zh.cai_guansha` | 财生官杀 |
+| `name_zh.shangguan_guan` | 伤官见官 |
+| `name_zh.guan_yin` | 官印相生 |
+| `name_zh.xiao_shi` | 枭神夺食 |
+| `name_zh.shishang_cai` | 食伤生财 |
+| `name_zh.shangguan_yin` | 伤官配印 |
+| `name_zh.bijie_cai` | 比劫夺财 |
+| `name_zh.cai_yin` | 财坏印 |
+| `name_zh.bijie_bang` | 比劫帮身 |

@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.yearSign.YEAR_ANIMAL, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:a9c6d9a6c2edfa583ffa79d812f406998454b0759264f020bf97597f4a5e4b7c",
-  "seal_parts": "7189caf8dc78feed2f380a66baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc8383c72f59dbd38c0957973fe8248ad172e85f5b8649da0600669cea5ebd9930d7e962b8a06f81d374d511c332b6fa9d7a3c203d6991490fdc6c576b5e42bdb042393b7067f9d43ee0c7aa2276d7497a916845f612ec5c5aba1593d2f0f8c640ee16f1cb1e5475d4c48518ba11c26f43b1ef3d1db7f79a9aebbf71b128993eb0b6f70c7b9cbd098cafaf0f86bcc4409634c94a847664bbab771d2e1fd325041c1d7337c629c65e9cfcf88e3437419d4b6f5bd23a",
+  "seal": "sha256:61660b7a63f4e56bbe919d8c58009c5b7c2eadd8a50067322ff0c082a323d2ac",
+  "seal_parts": "7189caf8dc78feed2f380a66baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc8383c72f59dbd38c0957973fe8248ad172e85f5b8649da0600669cea5ebd9930d7e962b81787fb85a06f81d374d511c332b6fa9d7a3c203d6991490fdc6c576b09f8e6212ef55fc467f9d43ee0c7aa22a3d7c3d6916845f612ec5c5aba1593d2f0f8c640c48518ba47ba5ee3187c7068b7f79a9aebbf71b128993eb0b6f70c7b9cbd098cafaf0f86bcc4409634c94a847664bbab771d2e1fd325041c1d7337c629c65e9cfcf88e3437419d4b6f5bd23a5f520203478e7aa9ca58429f",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -25,6 +25,9 @@
     "count": 12,
     "folder": "Reading/Database/templates/by_axis/json/00_NAMED/ANIMAL/"
   },
+  "members_beside_axis": {
+    "frame": "The frames around the animal of a year: the name of the year, the title of the zodiac tile, and the line of a year whose reading is not written. The same for every animal."
+  },
   "forms": {
     "count": 1,
     "axis": null,
@@ -36,30 +39,26 @@
   },
   "numbers_of_the_map": {
     "cells": 12,
-    "units": 12,
-    "written": 12,
+    "units": 15,
+    "written": 15,
     "to_write": 0,
     "written_and_out_of_reach": 0,
-    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04. Why units are not the plain product: Units 15: one name an animal (12), and the three frames around it, which no animal keys (frame.year, frame.animal, frame.unwritten). 3 of the lines sit on a member beside the axis (frame): no member of ANIMAL keys them. The map names each and why (members_beside_axis)."
   },
   "content_lives_today": {
     "words": "The station file Reading/Database/templates/by_axis/json/00_NAMED/ANIMAL/animals.json, key candidates.name.",
     "source": {
       "kind": "station",
       "path": "00_NAMED/ANIMAL/animals.json",
-      "key": "candidates.name",
-      "also": [
-        "engine/almanac/yearSign.js:19 YEAR_ANIMAL (the twelve names by the branch of the year. The app reads this code copy until its B26 batch switches the screen.)",
-        "components/dashboard/almanac/AlmanacViews.jsx:302 YEAR_ANIMAL (a second copy of the twelve names, handed to the year page in its kit)"
-      ]
+      "key": "candidates.name"
     }
   },
   "slot_states": {
     "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
   },
   "slot_count": {
-    "slots": 12,
-    "pointer": 12,
+    "slots": 15,
+    "pointer": 15,
     "computed": 0,
     "to_write": 0,
     "unreachable": 0
@@ -77,6 +76,9 @@
     {"slot":"name.Monkey","member":"Monkey","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/ANIMAL/animals.json","key":"candidates.name.Monkey"}},
     {"slot":"name.Rooster","member":"Rooster","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/ANIMAL/animals.json","key":"candidates.name.Rooster"}},
     {"slot":"name.Dog","member":"Dog","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/ANIMAL/animals.json","key":"candidates.name.Dog"}},
-    {"slot":"name.Pig","member":"Pig","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/ANIMAL/animals.json","key":"candidates.name.Pig"}}
+    {"slot":"name.Pig","member":"Pig","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/ANIMAL/animals.json","key":"candidates.name.Pig"}},
+    {"slot":"name.frame.year","member":"frame","form":"year","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/ANIMAL/animals.json","key":"candidates.name.frame.year"}},
+    {"slot":"name.frame.animal","member":"frame","form":"animal","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/ANIMAL/animals.json","key":"candidates.name.frame.animal"}},
+    {"slot":"name.frame.unwritten","member":"frame","form":"unwritten","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/ANIMAL/animals.json","key":"candidates.name.frame.unwritten"}}
   ]
 }
