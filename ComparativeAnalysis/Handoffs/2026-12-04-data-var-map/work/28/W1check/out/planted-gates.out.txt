@@ -1,0 +1,4 @@
+✗ Elementum_App/src/content/reading-content.eager.json is not the slice the station gives today. Never edit it by hand: run node tools/build-reading-content.mjs
+build-reading-content --check on the planted checkout: exit 1
+✓ qa-reading-content: the reader gives the file's own words (8733 units of 283 variables through unit(), 233 out of reach, the early slice's 60 units equal the whole file's, a miss is null and reported). 29 checks.
+qa-reading-content on the planted checkout: exit 0
