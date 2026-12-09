@@ -28,7 +28,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `guidance.domain.open`: Intro: how many seats rule it and where - code.depthResolve.domain_intro - TEMPLATED × 1 (text.template, from free, NOT_IN_STATION)
+- `guidance.domain.open`: Intro: how many seats rule it and where - code.depthResolve.domain_intro - TEMPLATED × 1 (text.template, from free)
 
 ## Members of TEMPLATED × 1
 

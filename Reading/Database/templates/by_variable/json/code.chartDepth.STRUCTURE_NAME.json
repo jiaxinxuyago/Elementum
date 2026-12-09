@@ -42,9 +42,7 @@
       "type": "text.vocab",
       "from": "free",
       "singleton": true,
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.hub",
@@ -53,9 +51,7 @@
       "type": "text.vocab",
       "from": "free",
       "singleton": true,
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.hub",
@@ -65,9 +61,7 @@
       "from": "free",
       "singleton": true,
       "when": "Blueprint: \"A {name} structure\"",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.stars.close",
@@ -75,9 +69,7 @@
       "shown": "Next card: headline of Your energy blueprint - code.chartDepth.STRUCTURE_NAME - STRUCTURE × 11",
       "type": "text.vocab",
       "from": "free",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.stars.years",
@@ -85,9 +77,7 @@
       "shown": "Next card: headline of Your energy blueprint - code.chartDepth.STRUCTURE_NAME - STRUCTURE × 11",
       "type": "text.vocab",
       "from": "advisor",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     }
   ],
   "axis": {

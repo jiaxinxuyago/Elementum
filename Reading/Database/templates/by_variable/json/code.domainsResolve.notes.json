@@ -48,9 +48,7 @@
       "type": "text.template",
       "from": "free",
       "when": "the notes still built in code (the birth hour not known, and the fallbacks)",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.domain.locked",
@@ -59,9 +57,7 @@
       "type": "text.template",
       "from": "free",
       "when": "the notes still built in code (the birth hour not known, and the fallbacks)",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.domain.seats",
@@ -70,9 +66,7 @@
       "type": "text.template",
       "from": "seeker",
       "when": "the notes still built in code (the birth hour not known, and the fallbacks)",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     }
   ],
   "axis": {

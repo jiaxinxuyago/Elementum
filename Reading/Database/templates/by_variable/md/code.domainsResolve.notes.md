@@ -28,9 +28,9 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `guidance.domain.how`: Closing note - code.domainsResolve.notes - TEMPLATED × 1 (text.template, from free, NOT_IN_STATION). When: the notes still built in code (the birth hour not known, and the fallbacks)
-- `guidance.domain.locked`: Closing note - code.domainsResolve.notes - TEMPLATED × 1 (text.template, from free, NOT_IN_STATION). When: the notes still built in code (the birth hour not known, and the fallbacks)
-- `guidance.domain.seats`: Closing note - code.domainsResolve.notes - TEMPLATED × 1 (text.template, from seeker, NOT_IN_STATION). When: the notes still built in code (the birth hour not known, and the fallbacks)
+- `guidance.domain.how`: Closing note - code.domainsResolve.notes - TEMPLATED × 1 (text.template, from free). When: the notes still built in code (the birth hour not known, and the fallbacks)
+- `guidance.domain.locked`: Closing note - code.domainsResolve.notes - TEMPLATED × 1 (text.template, from free). When: the notes still built in code (the birth hour not known, and the fallbacks)
+- `guidance.domain.seats`: Closing note - code.domainsResolve.notes - TEMPLATED × 1 (text.template, from seeker). When: the notes still built in code (the birth hour not known, and the fallbacks)
 
 ## Members of TEMPLATED × 1
 

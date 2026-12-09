@@ -28,8 +28,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `compat.fit.open`: Tie mark: caption (the sign and the sentence) - code.CompatB1.TIE - PAIR_RELATION × 5 (text.vocab, from free, SPECIAL_FAMILY, NOT_IN_STATION)
-- `compat.reveal`: Tile "How you two fit": tie mark: caption (the sign and the sentence) - code.CompatB1.TIE - PAIR_RELATION × 5 (text.vocab, from free, SPECIAL_FAMILY, NOT_IN_STATION)
+- `compat.fit.open`: Tie mark: caption (the sign and the sentence) - code.CompatB1.TIE - PAIR_RELATION × 5 (text.vocab, from free, SPECIAL_FAMILY)
+- `compat.reveal`: Tile "How you two fit": tie mark: caption (the sign and the sentence) - code.CompatB1.TIE - PAIR_RELATION × 5 (text.vocab, from free, SPECIAL_FAMILY)
 
 ## Members of PAIR_RELATION × 5
 

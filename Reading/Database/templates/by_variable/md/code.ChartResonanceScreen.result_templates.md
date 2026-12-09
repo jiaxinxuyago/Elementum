@@ -28,8 +28,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `profile.hour.result`: Runner chips - code.ChartResonanceScreen.result_templates - TEMPLATED × 1 (text.template, from free, NOT_IN_STATION)
-- `profile.hour.result`: Add this hour button - code.ChartResonanceScreen.result_templates - TEMPLATED × 1 (text.template, from free, NOT_IN_STATION)
+- `profile.hour.result`: Runner chips - code.ChartResonanceScreen.result_templates - TEMPLATED × 1 (text.template, from free)
+- `profile.hour.result`: Add this hour button - code.ChartResonanceScreen.result_templates - TEMPLATED × 1 (text.template, from free)
 
 ## Members of TEMPLATED × 1
 

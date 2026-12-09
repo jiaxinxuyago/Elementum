@@ -28,20 +28,20 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `guidance.domain.decade`: Back row: the domain name - code.DepthViews.domain_frames - TEMPLATED × 1 (text.template, from advisor, NOT_IN_STATION)
-- `guidance.domain.decade`: Empty tab line - code.DepthViews.domain_frames - TEMPLATED × 1 (text.template, from advisor, NOT_IN_STATION)
-- `guidance.domain.how`: Back row: the domain name - code.DepthViews.domain_frames - TEMPLATED × 1 (text.template, from free, NOT_IN_STATION)
-- `guidance.domain.how`: Door to Life Chapters - code.DepthViews.domain_frames - TEMPLATED × 1 (text.template, from free, NOT_IN_STATION)
-- `guidance.domain.locked`: Back row: the domain name - code.DepthViews.domain_frames - TEMPLATED × 1 (text.template, from free, NOT_IN_STATION)
-- `guidance.domain.locked`: Lock line - code.DepthViews.domain_frames - TEMPLATED × 1 (text.template, from free, NOT_IN_STATION)
-- `guidance.domain.locked`: Door to Life Chapters - code.DepthViews.domain_frames - TEMPLATED × 1 (text.template, from free, NOT_IN_STATION)
-- `guidance.domain.open`: Back row: the domain name - code.DepthViews.domain_frames - TEMPLATED × 1 (text.template, from free, NOT_IN_STATION)
-- `guidance.domain.open`: Eyebrow: the domain name - code.DepthViews.domain_frames - TEMPLATED × 1 (text.template, from free, NOT_IN_STATION)
-- `guidance.domain.seats`: Back row: the domain name - code.DepthViews.domain_frames - TEMPLATED × 1 (text.template, from seeker, NOT_IN_STATION)
-- `guidance.domain.seats`: Door to Life Chapters - code.DepthViews.domain_frames - TEMPLATED × 1 (text.template, from seeker, NOT_IN_STATION)
-- `guidance.domain.year`: Back row: the domain name - code.DepthViews.domain_frames - TEMPLATED × 1 (text.template, from advisor, NOT_IN_STATION)
-- `guidance.domain.year`: Empty tab line - code.DepthViews.domain_frames - TEMPLATED × 1 (text.template, from advisor, NOT_IN_STATION)
-- `guidance.domains`: Scroll: read button - code.DepthViews.domain_frames - TEMPLATED × 1 (text.template, from free, NOT_IN_STATION)
+- `guidance.domain.decade`: Back row: the domain name - code.DepthViews.domain_frames - TEMPLATED × 1 (text.template, from advisor)
+- `guidance.domain.decade`: Empty tab line - code.DepthViews.domain_frames - TEMPLATED × 1 (text.template, from advisor)
+- `guidance.domain.how`: Back row: the domain name - code.DepthViews.domain_frames - TEMPLATED × 1 (text.template, from free)
+- `guidance.domain.how`: Door to Life Chapters - code.DepthViews.domain_frames - TEMPLATED × 1 (text.template, from free)
+- `guidance.domain.locked`: Back row: the domain name - code.DepthViews.domain_frames - TEMPLATED × 1 (text.template, from free)
+- `guidance.domain.locked`: Lock line - code.DepthViews.domain_frames - TEMPLATED × 1 (text.template, from free)
+- `guidance.domain.locked`: Door to Life Chapters - code.DepthViews.domain_frames - TEMPLATED × 1 (text.template, from free)
+- `guidance.domain.open`: Back row: the domain name - code.DepthViews.domain_frames - TEMPLATED × 1 (text.template, from free)
+- `guidance.domain.open`: Eyebrow: the domain name - code.DepthViews.domain_frames - TEMPLATED × 1 (text.template, from free)
+- `guidance.domain.seats`: Back row: the domain name - code.DepthViews.domain_frames - TEMPLATED × 1 (text.template, from seeker)
+- `guidance.domain.seats`: Door to Life Chapters - code.DepthViews.domain_frames - TEMPLATED × 1 (text.template, from seeker)
+- `guidance.domain.year`: Back row: the domain name - code.DepthViews.domain_frames - TEMPLATED × 1 (text.template, from advisor)
+- `guidance.domain.year`: Empty tab line - code.DepthViews.domain_frames - TEMPLATED × 1 (text.template, from advisor)
+- `guidance.domains`: Scroll: read button - code.DepthViews.domain_frames - TEMPLATED × 1 (text.template, from free)
 
 ## Members of TEMPLATED × 1
 

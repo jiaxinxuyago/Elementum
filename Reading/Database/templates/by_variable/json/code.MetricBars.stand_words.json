@@ -47,8 +47,7 @@
       "type": "text.template",
       "from": "free",
       "flags": [
-        "SPECIAL_FAMILY",
-        "NOT_IN_STATION"
+        "SPECIAL_FAMILY"
       ]
     },
     {
@@ -58,8 +57,7 @@
       "type": "text.template",
       "from": "free",
       "flags": [
-        "SPECIAL_FAMILY",
-        "NOT_IN_STATION"
+        "SPECIAL_FAMILY"
       ]
     },
     {
@@ -70,8 +68,7 @@
       "from": "free",
       "when": "a level: \"{level} of 5\"",
       "flags": [
-        "SPECIAL_FAMILY",
-        "NOT_IN_STATION"
+        "SPECIAL_FAMILY"
       ]
     }
   ],

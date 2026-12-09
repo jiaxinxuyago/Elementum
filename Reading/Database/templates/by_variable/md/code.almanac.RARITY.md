@@ -29,8 +29,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `almanac.day.sits.work.land`: How often this lead comes round - code.almanac.RARITY - LEAD_KIND × 12 (11 to write) (text.vocab, from advisor, SPECIAL_FAMILY, NOT_IN_STATION)
-- `almanac.month.sits.work.land`: How often this lead comes round - code.almanac.RARITY - LEAD_KIND × 12 (11 to write) (text.vocab, from advisor, SPECIAL_FAMILY, NOT_IN_STATION)
+- `almanac.day.sits.work.land`: How often this lead comes round - code.almanac.RARITY - LEAD_KIND × 12 (11 to write) (text.vocab, from advisor, SPECIAL_FAMILY)
+- `almanac.month.sits.work.land`: How often this lead comes round - code.almanac.RARITY - LEAD_KIND × 12 (11 to write) (text.vocab, from advisor, SPECIAL_FAMILY)
 
 ## Members of LEAD_KIND × 12
 

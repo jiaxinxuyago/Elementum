@@ -29,8 +29,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `almanac.day.sits.behind`: Codex door: the topic it names - code.AlmanacViews.CODEX_NOTE - CODEX_ENTRY × 8 (4 to write) (text.vocab, from free, SPECIAL_FAMILY, NOT_IN_STATION)
-- `almanac.month.sits.behind`: Codex door: the topic it names - code.AlmanacViews.CODEX_NOTE - CODEX_ENTRY × 8 (4 to write) (text.vocab, from free, SPECIAL_FAMILY, NOT_IN_STATION)
+- `almanac.day.sits.behind`: Codex door: the topic it names - code.AlmanacViews.CODEX_NOTE - CODEX_ENTRY × 8 (4 to write) (text.vocab, from free, SPECIAL_FAMILY)
+- `almanac.month.sits.behind`: Codex door: the topic it names - code.AlmanacViews.CODEX_NOTE - CODEX_ENTRY × 8 (4 to write) (text.vocab, from free, SPECIAL_FAMILY)
 
 ## Members of CODEX_ENTRY × 8
 

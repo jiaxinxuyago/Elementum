@@ -28,7 +28,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `compat.meas.measure`: Measure: where the two stand, in words - code.CompatB1.WHERE - THREAD_STAND × 5 (text.vocab, from free, SPECIAL_FAMILY, NOT_IN_STATION). When: a thread: You, clearly to Them, clearly
+- `compat.meas.measure`: Measure: where the two stand, in words - code.CompatB1.WHERE - THREAD_STAND × 5 (text.vocab, from free, SPECIAL_FAMILY). When: a thread: You, clearly to Them, clearly
 
 ## Members of THREAD_STAND × 5
 

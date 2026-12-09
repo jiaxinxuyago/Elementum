@@ -45,8 +45,7 @@
       "from": "free",
       "when": "a thread: You, clearly to Them, clearly",
       "flags": [
-        "SPECIAL_FAMILY",
-        "NOT_IN_STATION"
+        "SPECIAL_FAMILY"
       ]
     }
   ],

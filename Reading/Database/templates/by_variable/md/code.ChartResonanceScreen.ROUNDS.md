@@ -28,8 +28,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `profile.hour.question`: Question - code.ChartResonanceScreen.ROUNDS - TEMPLATED × 1 (text.vocab, from free, NOT_IN_STATION)
-- `profile.hour.question`: Answer options - code.ChartResonanceScreen.ROUNDS - TEMPLATED × 1 (text.vocab, from free, NOT_IN_STATION)
+- `profile.hour.question`: Question - code.ChartResonanceScreen.ROUNDS - TEMPLATED × 1 (text.vocab, from free)
+- `profile.hour.question`: Answer options - code.ChartResonanceScreen.ROUNDS - TEMPLATED × 1 (text.vocab, from free)
 
 ## Members of TEMPLATED × 1
 

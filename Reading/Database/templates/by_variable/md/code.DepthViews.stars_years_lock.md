@@ -28,7 +28,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `guidance.stars.close`: Lock line of the guests your years bring - code.DepthViews.stars_years_lock - TEMPLATED × 1 (text.template, from free, NOT_IN_STATION)
+- `guidance.stars.close`: Lock line of the guests your years bring - code.DepthViews.stars_years_lock - TEMPLATED × 1 (text.template, from free)
 
 ## Members of TEMPLATED × 1
 

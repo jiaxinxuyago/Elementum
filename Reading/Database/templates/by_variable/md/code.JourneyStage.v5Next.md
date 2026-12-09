@@ -28,8 +28,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `guidance.domains`: Next card: headline of Your life chapters - code.JourneyStage.v5Next - TEMPLATED × 1 (text.template, from free, NOT_IN_STATION)
-- `guidance.hub`: Scene headline - code.JourneyStage.v5Next - TEMPLATED × 1 (text.teaser, from free, singleton, NOT_IN_STATION). When: Life Chapters: You are in your {chapter}
+- `guidance.domains`: Next card: headline of Your life chapters - code.JourneyStage.v5Next - TEMPLATED × 1 (text.template, from free)
+- `guidance.hub`: Scene headline - code.JourneyStage.v5Next - TEMPLATED × 1 (text.teaser, from free, singleton). When: Life Chapters: You are in your {chapter}
 
 ## Members of TEMPLATED × 1
 

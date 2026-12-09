@@ -49,8 +49,7 @@
       "from": "free",
       "flags": [
         "NEW_AXIS",
-        "SPECIAL_FAMILY",
-        "NOT_IN_STATION"
+        "SPECIAL_FAMILY"
       ]
     },
     {
@@ -62,8 +61,7 @@
       "when": "slots: the measure that runs highest and the one that runs lowest",
       "flags": [
         "NEW_AXIS",
-        "SPECIAL_FAMILY",
-        "NOT_IN_STATION"
+        "SPECIAL_FAMILY"
       ]
     },
     {
@@ -75,8 +73,7 @@
       "when": "slots: the measure that runs highest and the one that runs lowest",
       "flags": [
         "NEW_AXIS",
-        "SPECIAL_FAMILY",
-        "NOT_IN_STATION"
+        "SPECIAL_FAMILY"
       ]
     }
   ],

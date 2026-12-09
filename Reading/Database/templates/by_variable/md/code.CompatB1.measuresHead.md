@@ -28,8 +28,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `compat.meas.open`: Headline of the measures - code.CompatB1.measuresHead - TEMPLATED × 1 (text.template, from free, NOT_IN_STATION)
-- `compat.reveal`: Tile "How you two measure": headline - code.CompatB1.measuresHead - TEMPLATED × 1 (text.template, from free, NOT_IN_STATION)
+- `compat.meas.open`: Headline of the measures - code.CompatB1.measuresHead - TEMPLATED × 1 (text.template, from free)
+- `compat.reveal`: Tile "How you two measure": headline - code.CompatB1.measuresHead - TEMPLATED × 1 (text.template, from free)
 
 ## Members of TEMPLATED × 1
 

@@ -38,9 +38,7 @@
       "shown": "Found hour: branch character - code.ChartResonanceScreen.HOURS - BRANCH × 12",
       "type": "text.vocab",
       "from": "free",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "profile.hour.result",
@@ -48,9 +46,7 @@
       "shown": "Found hour: clock window - code.ChartResonanceScreen.HOURS - BRANCH × 12",
       "type": "text.vocab",
       "from": "free",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "profile.hour.result",
@@ -58,9 +54,7 @@
       "shown": "Runner chips - code.ChartResonanceScreen.HOURS - BRANCH × 12",
       "type": "text.vocab",
       "from": "free",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     }
   ],
   "axis": {

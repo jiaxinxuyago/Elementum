@@ -43,9 +43,7 @@
       "shown": "Intro: how many seats rule it and where - code.depthResolve.domain_intro - TEMPLATED × 1",
       "type": "text.template",
       "from": "free",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     }
   ],
   "axis": {

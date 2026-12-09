@@ -38,9 +38,7 @@
       "shown": "Ties figure: sign of each tie - code.BlueprintFigures.TIE_ZH - BOND × 6",
       "type": "text.vocab",
       "from": "advisor",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     }
   ],
   "axis": {

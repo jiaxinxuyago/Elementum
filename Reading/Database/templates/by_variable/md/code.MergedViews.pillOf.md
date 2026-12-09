@@ -28,12 +28,12 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `reading.catalogue`: Wheel node: role word - code.MergedViews.pillOf - POLE × 3 (text.vocab, from free, singleton, NOT_IN_STATION)
-- `reading.daymaster.five`: Energy row: role pill - code.MergedViews.pillOf - POLE × 3 (text.vocab, from free, singleton, NOT_IN_STATION)
-- `reading.energy`: Function tile: role pill - code.MergedViews.pillOf - POLE × 3 (text.vocab, from free, singleton, NOT_IN_STATION)
-- `reading.energy.fn.remedy`: Head: role pill - code.MergedViews.pillOf - POLE × 3 (text.vocab, from free, singleton, NOT_IN_STATION)
-- `reading.energy.fn.where`: Head: role pill - code.MergedViews.pillOf - POLE × 3 (text.vocab, from free, singleton, NOT_IN_STATION)
-- `reading.sheet`: Sheet head: role pill - code.MergedViews.pillOf - POLE × 3 (text.vocab, from free, singleton, NOT_IN_STATION)
+- `reading.catalogue`: Wheel node: role word - code.MergedViews.pillOf - POLE × 3 (text.vocab, from free, singleton)
+- `reading.daymaster.five`: Energy row: role pill - code.MergedViews.pillOf - POLE × 3 (text.vocab, from free, singleton)
+- `reading.energy`: Function tile: role pill - code.MergedViews.pillOf - POLE × 3 (text.vocab, from free, singleton)
+- `reading.energy.fn.remedy`: Head: role pill - code.MergedViews.pillOf - POLE × 3 (text.vocab, from free, singleton)
+- `reading.energy.fn.where`: Head: role pill - code.MergedViews.pillOf - POLE × 3 (text.vocab, from free, singleton)
+- `reading.sheet`: Sheet head: role pill - code.MergedViews.pillOf - POLE × 3 (text.vocab, from free, singleton)
 
 ## Members of POLE × 3
 

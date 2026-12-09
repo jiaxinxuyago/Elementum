@@ -43,9 +43,7 @@
             "type": "text.reading",
             "from": "advisor",
             "when": "the reading of each element's lead persona",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           }
         ]
       }

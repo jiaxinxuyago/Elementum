@@ -28,7 +28,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `reading.wordsheet`: Body: the fixed words - code.journeyData.words_sheet - TEMPLATED × 1 (text.reading, from free, NOT_IN_STATION)
+- `reading.wordsheet`: Body: the fixed words - code.journeyData.words_sheet - TEMPLATED × 1 (text.reading, from free)
 
 ## Members of TEMPLATED × 1
 

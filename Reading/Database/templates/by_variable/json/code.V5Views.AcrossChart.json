@@ -45,9 +45,7 @@
       "shown": "When it comes and when it returns: note line - code.V5Views.AcrossChart - TEMPLATED × 1",
       "type": "text.template",
       "from": "free",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     }
   ],
   "axis": {

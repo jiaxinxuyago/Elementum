@@ -28,7 +28,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `guidance.blueprint.structure`: What protects it - code.depthResolve.rescue_label - TEMPLATED × 1 (text.template, from advisor, NOT_IN_STATION)
+- `guidance.blueprint.structure`: What protects it - code.depthResolve.rescue_label - TEMPLATED × 1 (text.template, from advisor)
 
 ## Members of TEMPLATED × 1
 

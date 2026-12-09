@@ -28,7 +28,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `guidance.blueprint.pairings`: Ties figure: sign of each tie - code.BlueprintFigures.TIE_ZH - BOND × 6 (text.vocab, from advisor, NOT_IN_STATION)
+- `guidance.blueprint.pairings`: Ties figure: sign of each tie - code.BlueprintFigures.TIE_ZH - BOND × 6 (text.vocab, from advisor)
 
 ## Members of BOND × 6
 

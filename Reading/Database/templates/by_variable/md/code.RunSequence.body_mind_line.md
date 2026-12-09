@@ -28,7 +28,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `reading.dm.run`: Codex: which element is Body and which is Mind - code.RunSequence.body_mind_line - TEMPLATED × 1 (text.template, from free, NOT_IN_STATION)
+- `reading.dm.run`: Codex: which element is Body and which is Mind - code.RunSequence.body_mind_line - TEMPLATED × 1 (text.template, from free)
 
 ## Members of TEMPLATED × 1
 

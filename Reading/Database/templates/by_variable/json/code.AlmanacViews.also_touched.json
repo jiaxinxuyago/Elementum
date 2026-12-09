@@ -47,9 +47,7 @@
       "shown": "The other parts of life, named in a line - code.AlmanacViews.also_touched - TEMPLATED × 1",
       "type": "text.template",
       "from": "seeker",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "almanac.month.lands.domains",
@@ -57,9 +55,7 @@
       "shown": "The other parts of life, named in a line - code.AlmanacViews.also_touched - TEMPLATED × 1",
       "type": "text.template",
       "from": "seeker",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "almanac.year.measures.open",
@@ -68,9 +64,7 @@
       "type": "text.template",
       "from": "seeker",
       "when": "the year page holds its own copy of the two frames, Quiet first: AlmanacYearB2.jsx:315",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     }
   ],
   "axis": {

@@ -28,14 +28,14 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `guidance.domain.open`: Measures: This year cue - code.AlmanacViews.CUE - DOMAIN_STATE × 4 (text.vocab, from free, SPECIAL_FAMILY, NOT_IN_STATION)
-- `almanac.day.sits.lands`: Top two parts of life: cue word - code.AlmanacViews.CUE - DOMAIN_STATE × 4 (text.vocab, from seeker, SPECIAL_FAMILY, NOT_IN_STATION)
-- `almanac.month`: Tile "Where it lands": cue word - code.AlmanacViews.CUE - DOMAIN_STATE × 4 (text.vocab, from free, SPECIAL_FAMILY, NOT_IN_STATION)
-- `almanac.month.lands.domains`: Part of life: cue word - code.AlmanacViews.CUE - DOMAIN_STATE × 4 (text.vocab, from seeker, SPECIAL_FAMILY, NOT_IN_STATION)
-- `almanac.month.lands.open`: Six parts of life: cue word - code.AlmanacViews.CUE - DOMAIN_STATE × 4 (text.vocab, from free, SPECIAL_FAMILY, NOT_IN_STATION)
-- `almanac.year`: Measures tile: state word - code.AlmanacViews.CUE - DOMAIN_STATE × 4 (text.vocab, from free, SPECIAL_FAMILY, NOT_IN_STATION)
-- `almanac.year.measures.domain`: State word of the part - code.AlmanacViews.CUE - DOMAIN_STATE × 4 (text.vocab, from seeker, SPECIAL_FAMILY, NOT_IN_STATION)
-- `almanac.year.measures.open`: Six strokes: state word - code.AlmanacViews.CUE - DOMAIN_STATE × 4 (text.vocab, from free, SPECIAL_FAMILY, NOT_IN_STATION)
+- `guidance.domain.open`: Measures: This year cue - code.AlmanacViews.CUE - DOMAIN_STATE × 4 (text.vocab, from free, SPECIAL_FAMILY)
+- `almanac.day.sits.lands`: Top two parts of life: cue word - code.AlmanacViews.CUE - DOMAIN_STATE × 4 (text.vocab, from seeker, SPECIAL_FAMILY)
+- `almanac.month`: Tile "Where it lands": cue word - code.AlmanacViews.CUE - DOMAIN_STATE × 4 (text.vocab, from free, SPECIAL_FAMILY)
+- `almanac.month.lands.domains`: Part of life: cue word - code.AlmanacViews.CUE - DOMAIN_STATE × 4 (text.vocab, from seeker, SPECIAL_FAMILY)
+- `almanac.month.lands.open`: Six parts of life: cue word - code.AlmanacViews.CUE - DOMAIN_STATE × 4 (text.vocab, from free, SPECIAL_FAMILY)
+- `almanac.year`: Measures tile: state word - code.AlmanacViews.CUE - DOMAIN_STATE × 4 (text.vocab, from free, SPECIAL_FAMILY)
+- `almanac.year.measures.domain`: State word of the part - code.AlmanacViews.CUE - DOMAIN_STATE × 4 (text.vocab, from seeker, SPECIAL_FAMILY)
+- `almanac.year.measures.open`: Six strokes: state word - code.AlmanacViews.CUE - DOMAIN_STATE × 4 (text.vocab, from free, SPECIAL_FAMILY)
 
 ## Members of DOMAIN_STATE × 4
 

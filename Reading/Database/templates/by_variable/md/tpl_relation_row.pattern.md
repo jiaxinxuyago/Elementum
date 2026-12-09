@@ -28,14 +28,14 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `revelation.story.energy`: Function line - tpl_relation_row · pattern - TEMPLATED × 1 (text.template, from free, NOT_IN_STATION)
-- `reading.dm.energies`: Energy row: headline - tpl_relation_row · pattern - TEMPLATED × 1 (text.template, from free, NOT_IN_STATION)
-- `reading.energy`: Function tile: function line - tpl_relation_row · pattern - TEMPLATED × 1 (text.template, from free, singleton, NOT_IN_STATION)
-- `reading.energy.fn.open`: Title - tpl_relation_row · pattern - TEMPLATED × 1 (text.template, from free, singleton, NOT_IN_STATION)
-- `reading.sheet`: Sheet head: function line - tpl_relation_row · pattern - TEMPLATED × 1 (text.template, from free, NOT_IN_STATION)
-- `almanac.year`: Energy tile: function line - tpl_relation_row · pattern - TEMPLATED × 1 (text.template, from free, NOT_IN_STATION)
-- `almanac.year.unwritten`: Function line - tpl_relation_row · pattern - TEMPLATED × 1 (text.template, from free, NOT_IN_STATION)
-- `almanac.year.energy.open`: Function line - tpl_relation_row · pattern - TEMPLATED × 1 (text.template, from free, NOT_IN_STATION)
+- `revelation.story.energy`: Function line - tpl_relation_row · pattern - TEMPLATED × 1 (text.template, from free)
+- `reading.dm.energies`: Energy row: headline - tpl_relation_row · pattern - TEMPLATED × 1 (text.template, from free)
+- `reading.energy`: Function tile: function line - tpl_relation_row · pattern - TEMPLATED × 1 (text.template, from free, singleton)
+- `reading.energy.fn.open`: Title - tpl_relation_row · pattern - TEMPLATED × 1 (text.template, from free, singleton)
+- `reading.sheet`: Sheet head: function line - tpl_relation_row · pattern - TEMPLATED × 1 (text.template, from free)
+- `almanac.year`: Energy tile: function line - tpl_relation_row · pattern - TEMPLATED × 1 (text.template, from free)
+- `almanac.year.unwritten`: Function line - tpl_relation_row · pattern - TEMPLATED × 1 (text.template, from free)
+- `almanac.year.energy.open`: Function line - tpl_relation_row · pattern - TEMPLATED × 1 (text.template, from free)
 
 ## Members of TEMPLATED × 1
 

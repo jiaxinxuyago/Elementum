@@ -43,9 +43,7 @@
       "type": "text.vocab",
       "from": "advisor",
       "when": "fills the slot {when}",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     }
   ],
   "axis": {

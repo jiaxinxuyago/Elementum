@@ -28,8 +28,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `guidance.blueprint.season`: Season need: label - code.depthResolve.need_label - SHOWN × 3 (text.template, from advisor, SPECIAL_FAMILY, NOT_IN_STATION)
-- `guidance.blueprint.season`: Season figure: rank and state under each seal - code.depthResolve.need_label - SHOWN × 3 (text.vocab, from advisor, SPECIAL_FAMILY, NOT_IN_STATION)
+- `guidance.blueprint.season`: Season need: label - code.depthResolve.need_label - SHOWN × 3 (text.template, from advisor, SPECIAL_FAMILY)
+- `guidance.blueprint.season`: Season figure: rank and state under each seal - code.depthResolve.need_label - SHOWN × 3 (text.vocab, from advisor, SPECIAL_FAMILY)
 
 ## Members of SHOWN × 3
 

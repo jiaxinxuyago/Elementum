@@ -44,9 +44,7 @@
       "shown": "Codex: which element is Body and which is Mind - code.RunSequence.body_mind_line - TEMPLATED × 1",
       "type": "text.template",
       "from": "free",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     }
   ],
   "axis": {

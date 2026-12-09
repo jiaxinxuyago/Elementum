@@ -52,9 +52,7 @@
         "free",
         "seeker"
       ],
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.chapters.years",
@@ -62,9 +60,7 @@
       "shown": "Year card: arriving stars - code.stars.STARS - STAR × 19",
       "type": "text.vocab",
       "from": "advisor",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.hub",
@@ -73,9 +69,7 @@
       "type": "text.vocab",
       "from": "free",
       "singleton": true,
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.stars.guests",
@@ -84,9 +78,7 @@
       "type": "text.vocab",
       "from": "free",
       "singleton": true,
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.stars.open",
@@ -95,9 +87,7 @@
       "type": "text.vocab",
       "from": "free",
       "singleton": true,
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.stars.years",
@@ -105,9 +95,7 @@
       "shown": "Year guest: name and Chinese name - code.stars.STARS - STAR × 19",
       "type": "text.vocab",
       "from": "advisor",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "almanac.year.zodiac.stars",
@@ -115,9 +103,7 @@
       "shown": "Star heading: Chinese name - code.stars.STARS - STAR × 19",
       "type": "text.vocab",
       "from": "seeker",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     }
   ],
   "axis": {

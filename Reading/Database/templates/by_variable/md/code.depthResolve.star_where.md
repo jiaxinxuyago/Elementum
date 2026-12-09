@@ -28,8 +28,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `guidance.stars.guests`: Guest: where it sits or when it comes - code.depthResolve.star_where - TEMPLATED × 1 (text.template, from free, singleton, NOT_IN_STATION)
-- `guidance.stars.guests`: Guest reading: gate label - code.depthResolve.star_where - TEMPLATED × 1 (text.template, from seeker, NOT_IN_STATION)
+- `guidance.stars.guests`: Guest: where it sits or when it comes - code.depthResolve.star_where - TEMPLATED × 1 (text.template, from free, singleton)
+- `guidance.stars.guests`: Guest reading: gate label - code.depthResolve.star_where - TEMPLATED × 1 (text.template, from seeker)
 
 ## Members of TEMPLATED × 1
 

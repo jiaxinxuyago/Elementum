@@ -47,8 +47,7 @@
       "from": "advisor",
       "when": "slot: the tie between the day's branch and a branch of the chart (dayMetrics.js keeps its own copy of the seven words, line 65)",
       "flags": [
-        "SPECIAL_FAMILY",
-        "NOT_IN_STATION"
+        "SPECIAL_FAMILY"
       ]
     },
     {
@@ -59,8 +58,7 @@
       "from": "advisor",
       "when": "slot: the tie between the day's branch and a branch of the chart (dayMetrics.js keeps its own copy of the seven words, line 65)",
       "flags": [
-        "SPECIAL_FAMILY",
-        "NOT_IN_STATION"
+        "SPECIAL_FAMILY"
       ]
     },
     {
@@ -75,8 +73,7 @@
       ],
       "when": "slot: the tie between two branches",
       "flags": [
-        "SPECIAL_FAMILY",
-        "NOT_IN_STATION"
+        "SPECIAL_FAMILY"
       ]
     }
   ],

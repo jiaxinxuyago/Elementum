@@ -28,8 +28,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `almanac.day.cond.why.1`: Facts each measure was read from - code.dayMetrics.STAGE_EN - LIFE_STAGE × 12 (text.vocab, from advisor, NOT_IN_STATION). When: slot: the stage of the Day Master on the day's branch
-- `almanac.day.cond.why.2`: Facts each measure was read from - code.dayMetrics.STAGE_EN - LIFE_STAGE × 12 (text.vocab, from advisor, NOT_IN_STATION). When: slot: the stage of the Day Master on the day's branch
+- `almanac.day.cond.why.1`: Facts each measure was read from - code.dayMetrics.STAGE_EN - LIFE_STAGE × 12 (text.vocab, from advisor). When: slot: the stage of the Day Master on the day's branch
+- `almanac.day.cond.why.2`: Facts each measure was read from - code.dayMetrics.STAGE_EN - LIFE_STAGE × 12 (text.vocab, from advisor). When: slot: the stage of the Day Master on the day's branch
 
 ## Members of LIFE_STAGE × 12
 

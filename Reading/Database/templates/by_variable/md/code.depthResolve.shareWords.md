@@ -28,7 +28,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `guidance.blueprint.runs`: Strongest energies line - code.depthResolve.shareWords - TEMPLATED × 1 (text.vocab, from advisor, NOT_IN_STATION). When: fills the slot {share}
+- `guidance.blueprint.runs`: Strongest energies line - code.depthResolve.shareWords - TEMPLATED × 1 (text.vocab, from advisor). When: fills the slot {share}
 
 ## Members of TEMPLATED × 1
 

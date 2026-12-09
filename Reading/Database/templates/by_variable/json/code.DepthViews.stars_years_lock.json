@@ -43,9 +43,7 @@
       "shown": "Lock line of the guests your years bring - code.DepthViews.stars_years_lock - TEMPLATED × 1",
       "type": "text.template",
       "from": "free",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     }
   ],
   "axis": {

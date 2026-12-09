@@ -91,9 +91,7 @@
       "type": "text.vocab",
       "from": "free",
       "singleton": true,
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "reading.daymaster.five",
@@ -102,9 +100,7 @@
       "type": "text.vocab",
       "from": "free",
       "singleton": true,
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "reading.energy",
@@ -113,9 +109,7 @@
       "type": "text.vocab",
       "from": "free",
       "singleton": true,
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "reading.energy.fn.remedy",
@@ -124,9 +118,7 @@
       "type": "text.vocab",
       "from": "free",
       "singleton": true,
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "reading.energy.fn.where",
@@ -135,9 +127,7 @@
       "type": "text.vocab",
       "from": "free",
       "singleton": true,
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "reading.sheet",
@@ -146,9 +136,7 @@
       "type": "text.vocab",
       "from": "free",
       "singleton": true,
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     }
   ],
   "axis": {

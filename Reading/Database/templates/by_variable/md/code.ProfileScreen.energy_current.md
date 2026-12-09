@@ -28,7 +28,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `profile`: Birth data: energy current - code.ProfileScreen.energy_current - POLARITY × 2 (text.vocab, from free, singleton, NOT_IN_STATION)
+- `profile`: Birth data: energy current - code.ProfileScreen.energy_current - POLARITY × 2 (text.vocab, from free, singleton)
 
 ## Members of POLARITY × 2
 

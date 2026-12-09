@@ -49,9 +49,7 @@
       "shown": "Body: the fixed words - code.journeyData.words_sheet - TEMPLATED × 1",
       "type": "text.reading",
       "from": "free",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     }
   ],
   "axis": {

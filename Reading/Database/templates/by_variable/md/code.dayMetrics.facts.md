@@ -28,8 +28,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `almanac.day.cond.why.1`: Facts each measure was read from - code.dayMetrics.facts - DAY_MEASURE × 5 (text.template, from advisor, NEW_AXIS, SPECIAL_FAMILY, COUNT_UNPROVEN, NOT_IN_STATION)
-- `almanac.day.cond.why.2`: Facts each measure was read from - code.dayMetrics.facts - DAY_MEASURE × 5 (text.template, from advisor, NEW_AXIS, SPECIAL_FAMILY, COUNT_UNPROVEN, NOT_IN_STATION)
+- `almanac.day.cond.why.1`: Facts each measure was read from - code.dayMetrics.facts - DAY_MEASURE × 5 (text.template, from advisor, NEW_AXIS, SPECIAL_FAMILY, COUNT_UNPROVEN)
+- `almanac.day.cond.why.2`: Facts each measure was read from - code.dayMetrics.facts - DAY_MEASURE × 5 (text.template, from advisor, NEW_AXIS, SPECIAL_FAMILY, COUNT_UNPROVEN)
 
 ## Members of DAY_MEASURE × 5
 

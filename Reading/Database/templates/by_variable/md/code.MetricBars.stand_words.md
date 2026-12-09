@@ -28,9 +28,9 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `reading.energy.fn.measures`: Measure: where you stand, in words - code.MetricBars.stand_words - LEVEL × 5 (text.template, from free, SPECIAL_FAMILY, NOT_IN_STATION)
-- `almanac.day.cond.measures`: Measure: where it stands, in words - code.MetricBars.stand_words - LEVEL × 5 (text.template, from free, SPECIAL_FAMILY, NOT_IN_STATION)
-- `compat.meas.measure`: Measure: where the two stand, in words - code.MetricBars.stand_words - LEVEL × 5 (text.template, from free, SPECIAL_FAMILY, NOT_IN_STATION). When: a level: "{level} of 5"
+- `reading.energy.fn.measures`: Measure: where you stand, in words - code.MetricBars.stand_words - LEVEL × 5 (text.template, from free, SPECIAL_FAMILY)
+- `almanac.day.cond.measures`: Measure: where it stands, in words - code.MetricBars.stand_words - LEVEL × 5 (text.template, from free, SPECIAL_FAMILY)
+- `compat.meas.measure`: Measure: where the two stand, in words - code.MetricBars.stand_words - LEVEL × 5 (text.template, from free, SPECIAL_FAMILY). When: a level: "{level} of 5"
 
 ## Members of LEVEL × 5
 

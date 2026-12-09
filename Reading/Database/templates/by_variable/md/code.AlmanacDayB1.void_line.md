@@ -28,7 +28,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `almanac.day.sits.open`: Void day line - code.AlmanacDayB1.void_line - TEMPLATED × 1 (text.reading, from free, NOT_IN_STATION)
+- `almanac.day.sits.open`: Void day line - code.AlmanacDayB1.void_line - TEMPLATED × 1 (text.reading, from free)
 
 ## Members of TEMPLATED × 1
 

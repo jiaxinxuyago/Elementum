@@ -47,9 +47,7 @@
             "type": "text.reading",
             "from": "advisor",
             "when": "today's guidance: label, tone, narrative, do and avoid, by what today's stem is to the Day Master",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           }
         ]
       }

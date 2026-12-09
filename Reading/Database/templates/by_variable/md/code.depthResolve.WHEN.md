@@ -28,7 +28,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `guidance.blueprint.structure`: What protects it - code.depthResolve.WHEN - TEMPLATED × 1 (text.vocab, from advisor, NOT_IN_STATION). When: fills the slot {when}
+- `guidance.blueprint.structure`: What protects it - code.depthResolve.WHEN - TEMPLATED × 1 (text.vocab, from advisor). When: fills the slot {when}
 
 ## Members of TEMPLATED × 1
 

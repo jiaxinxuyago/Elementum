@@ -28,7 +28,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `reading.energy.own.why`: When it comes and when it returns: note line - code.V5Views.AcrossChart - TEMPLATED × 1 (text.template, from free, NOT_IN_STATION)
+- `reading.energy.own.why`: When it comes and when it returns: note line - code.V5Views.AcrossChart - TEMPLATED × 1 (text.template, from free)
 
 ## Members of TEMPLATED × 1
 

@@ -28,8 +28,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `guidance.chapters.decade`: Seek: which decade brings it - code.chaptersResolve.brings - TEMPLATED × 1 (text.template, from seeker, NOT_IN_STATION)
-- `guidance.chapters.sections`: Seek: which decade brings it - code.chaptersResolve.brings - TEMPLATED × 1 (text.template, from seeker, NOT_IN_STATION)
+- `guidance.chapters.decade`: Seek: which decade brings it - code.chaptersResolve.brings - TEMPLATED × 1 (text.template, from seeker)
+- `guidance.chapters.sections`: Seek: which decade brings it - code.chaptersResolve.brings - TEMPLATED × 1 (text.template, from seeker)
 
 ## Members of TEMPLATED × 1
 

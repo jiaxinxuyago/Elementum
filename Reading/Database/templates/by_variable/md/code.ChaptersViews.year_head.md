@@ -28,10 +28,10 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `guidance.chapters.decade`: Year card: head - code.ChaptersViews.year_head - TEMPLATED × 1 (text.template, from advisor, NOT_IN_STATION)
-- `guidance.chapters.decade`: Year card: new decade line - code.ChaptersViews.year_head - TEMPLATED × 1 (text.template, from advisor, NOT_IN_STATION)
-- `guidance.chapters.years`: Year card: head - code.ChaptersViews.year_head - TEMPLATED × 1 (text.template, from advisor, NOT_IN_STATION)
-- `guidance.chapters.years`: Year card: new decade line - code.ChaptersViews.year_head - TEMPLATED × 1 (text.template, from advisor, NOT_IN_STATION)
+- `guidance.chapters.decade`: Year card: head - code.ChaptersViews.year_head - TEMPLATED × 1 (text.template, from advisor)
+- `guidance.chapters.decade`: Year card: new decade line - code.ChaptersViews.year_head - TEMPLATED × 1 (text.template, from advisor)
+- `guidance.chapters.years`: Year card: head - code.ChaptersViews.year_head - TEMPLATED × 1 (text.template, from advisor)
+- `guidance.chapters.years`: Year card: new decade line - code.ChaptersViews.year_head - TEMPLATED × 1 (text.template, from advisor)
 
 ## Members of TEMPLATED × 1
 

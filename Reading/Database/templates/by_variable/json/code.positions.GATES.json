@@ -73,9 +73,7 @@
       "shown": "Bond: label - code.positions.GATES - GATE × 4",
       "type": "text.vocab",
       "from": "advisor",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.chapters.board",
@@ -84,9 +82,7 @@
       "type": "text.vocab",
       "from": "free",
       "when": "the age span of the chapter",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.chapters.chapter",
@@ -94,9 +90,7 @@
       "shown": "Chapter name - code.positions.GATES - GATE × 4",
       "type": "text.vocab",
       "from": "free",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.chapters.chapter",
@@ -105,9 +99,7 @@
       "type": "text.vocab",
       "from": "free",
       "when": "the age span of the chapter",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.chapters.decade",
@@ -116,9 +108,7 @@
       "type": "text.vocab",
       "from": "free",
       "when": "the age span of the chapter",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.chapters.decade",
@@ -131,9 +121,7 @@
         "seeker"
       ],
       "when": "the gate name",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.chapters.gap",
@@ -141,9 +129,7 @@
       "shown": "Chapter name - code.positions.GATES - GATE × 4",
       "type": "text.vocab",
       "from": "free",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.chapters.gap",
@@ -152,9 +138,7 @@
       "type": "text.vocab",
       "from": "free",
       "when": "the age span of the chapter",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.chapters.open",
@@ -164,9 +148,7 @@
       "from": "free",
       "singleton": true,
       "when": "the chapter name",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.chapters.sections",
@@ -175,9 +157,7 @@
       "type": "text.vocab",
       "from": "seeker",
       "when": "the age span of the chapter",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.chapters.years",
@@ -186,9 +166,7 @@
       "type": "text.vocab",
       "from": "advisor",
       "when": "the age span of the chapter",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.chapters.years",
@@ -197,9 +175,7 @@
       "type": "text.vocab",
       "from": "advisor",
       "when": "the gate name",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.domain.how",
@@ -208,9 +184,7 @@
       "type": "text.vocab",
       "from": "seeker",
       "when": "two seats in one gate: the gate name",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.domain.how",
@@ -219,9 +193,7 @@
       "type": "text.vocab",
       "from": "seeker",
       "when": "the chapter name",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.domain.locked",
@@ -230,9 +202,7 @@
       "type": "text.vocab",
       "from": "free",
       "when": "two seats in one gate: the gate name",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.domain.locked",
@@ -241,9 +211,7 @@
       "type": "text.vocab",
       "from": "free",
       "when": "the chapter name",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.domain.open",
@@ -252,9 +220,7 @@
       "type": "text.vocab",
       "from": "free",
       "when": "the chapter names",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.domain.seats",
@@ -263,9 +229,7 @@
       "type": "text.vocab",
       "from": "seeker",
       "when": "two seats in one gate: the gate name",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.domain.seats",
@@ -274,9 +238,7 @@
       "type": "text.vocab",
       "from": "seeker",
       "when": "the chapter name",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.domains",
@@ -285,9 +247,7 @@
       "type": "text.vocab",
       "from": "free",
       "when": "the chapter name",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.hub",
@@ -296,9 +256,7 @@
       "type": "text.vocab",
       "from": "free",
       "singleton": true,
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.hub",
@@ -308,9 +266,7 @@
       "from": "free",
       "singleton": true,
       "when": "Life Chapters: the chapter name",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.stars.guests",
@@ -320,9 +276,7 @@
       "from": "free",
       "singleton": true,
       "when": "the gate and chapter names",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.stars.guests",
@@ -334,9 +288,7 @@
         "free"
       ],
       "when": "the gate and chapter names",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "almanac.day.sits.work.land",
@@ -345,9 +297,7 @@
       "type": "text.vocab",
       "from": "advisor",
       "when": "slots: the gate name and what the gate stands for",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "almanac.month.sits.work.land",
@@ -356,9 +306,7 @@
       "type": "text.vocab",
       "from": "advisor",
       "when": "slots: the gate name and what the gate stands for",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "almanac.year.zodiac.months",
@@ -366,9 +314,7 @@
       "shown": "What lies ahead: line - code.positions.GATES - GATE × 4",
       "type": "text.vocab",
       "from": "advisor",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "profile.chart",
@@ -378,9 +324,7 @@
       "from": "free",
       "singleton": true,
       "when": "the gate name the code joins in",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     }
   ],
   "axis": {

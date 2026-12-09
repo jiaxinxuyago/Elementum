@@ -28,7 +28,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `almanac.month.sits.work.five`: Birth season line - code.AlmanacViews.season_month_line - TEMPLATED × 1 (text.template, from advisor, NOT_IN_STATION)
+- `almanac.month.sits.work.five`: Birth season line - code.AlmanacViews.season_month_line - TEMPLATED × 1 (text.template, from advisor)
 
 ## Members of TEMPLATED × 1
 

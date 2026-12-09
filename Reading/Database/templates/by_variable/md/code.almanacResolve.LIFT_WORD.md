@@ -28,13 +28,13 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `guidance.chapters.chapter`: Chapter lift: arrows and word - code.almanacResolve.LIFT_WORD - LIFT × 5 (text.vocab, from free, singleton, SPECIAL_FAMILY, NOT_IN_STATION)
-- `almanac.day`: Tile "How it sits with you": the lift in words - code.almanacResolve.LIFT_WORD - LIFT × 5 (text.vocab, from free, SPECIAL_FAMILY, NOT_IN_STATION)
-- `almanac.day.sits.open`: Weighs to lifts thread: the lift in words - code.almanacResolve.LIFT_WORD - LIFT × 5 (text.vocab, from free, SPECIAL_FAMILY, NOT_IN_STATION)
-- `almanac.month`: Tile "How it sits with you": the lift in words - code.almanacResolve.LIFT_WORD - LIFT × 5 (text.vocab, from free, SPECIAL_FAMILY, NOT_IN_STATION)
-- `almanac.month.sits.open`: Weighs to lifts thread: the lift in words - code.almanacResolve.LIFT_WORD - LIFT × 5 (text.vocab, from free, SPECIAL_FAMILY, NOT_IN_STATION)
-- `almanac.year`: Energy tile: lift word - code.almanacResolve.LIFT_WORD - LIFT × 5 (text.vocab, from free, SPECIAL_FAMILY, NOT_IN_STATION)
-- `almanac.year.energy.portrait`: Lift word - code.almanacResolve.LIFT_WORD - LIFT × 5 (text.vocab, from free, SPECIAL_FAMILY, NOT_IN_STATION)
+- `guidance.chapters.chapter`: Chapter lift: arrows and word - code.almanacResolve.LIFT_WORD - LIFT × 5 (text.vocab, from free, singleton, SPECIAL_FAMILY)
+- `almanac.day`: Tile "How it sits with you": the lift in words - code.almanacResolve.LIFT_WORD - LIFT × 5 (text.vocab, from free, SPECIAL_FAMILY)
+- `almanac.day.sits.open`: Weighs to lifts thread: the lift in words - code.almanacResolve.LIFT_WORD - LIFT × 5 (text.vocab, from free, SPECIAL_FAMILY)
+- `almanac.month`: Tile "How it sits with you": the lift in words - code.almanacResolve.LIFT_WORD - LIFT × 5 (text.vocab, from free, SPECIAL_FAMILY)
+- `almanac.month.sits.open`: Weighs to lifts thread: the lift in words - code.almanacResolve.LIFT_WORD - LIFT × 5 (text.vocab, from free, SPECIAL_FAMILY)
+- `almanac.year`: Energy tile: lift word - code.almanacResolve.LIFT_WORD - LIFT × 5 (text.vocab, from free, SPECIAL_FAMILY)
+- `almanac.year.energy.portrait`: Lift word - code.almanacResolve.LIFT_WORD - LIFT × 5 (text.vocab, from free, SPECIAL_FAMILY)
 
 ## Members of LIFT × 5
 

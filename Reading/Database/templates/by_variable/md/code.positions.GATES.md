@@ -28,34 +28,34 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `guidance.blueprint.pairings`: Bond: label - code.positions.GATES - GATE × 4 (text.vocab, from advisor, NOT_IN_STATION)
-- `guidance.chapters.board`: Chapter name and age span (running head) - code.positions.GATES - GATE × 4 (text.vocab, from free, NOT_IN_STATION). When: the age span of the chapter
-- `guidance.chapters.chapter`: Chapter name - code.positions.GATES - GATE × 4 (text.vocab, from free, NOT_IN_STATION)
-- `guidance.chapters.chapter`: Chapter age span and status - code.positions.GATES - GATE × 4 (text.vocab, from free, NOT_IN_STATION). When: the age span of the chapter
-- `guidance.chapters.decade`: Chapter name and age span (running head) - code.positions.GATES - GATE × 4 (text.vocab, from free, NOT_IN_STATION). When: the age span of the chapter
-- `guidance.chapters.decade`: Year card: landing label - code.positions.GATES - GATE × 4 (text.vocab, from advisor, NOT_IN_STATION). When: the gate name
-- `guidance.chapters.gap`: Chapter name - code.positions.GATES - GATE × 4 (text.vocab, from free, NOT_IN_STATION)
-- `guidance.chapters.gap`: Chapter age span and status - code.positions.GATES - GATE × 4 (text.vocab, from free, NOT_IN_STATION). When: the age span of the chapter
-- `guidance.chapters.open`: Claim headline - code.positions.GATES - GATE × 4 (text.vocab, from free, singleton, NOT_IN_STATION). When: the chapter name
-- `guidance.chapters.sections`: Chapter name and age span (running head) - code.positions.GATES - GATE × 4 (text.vocab, from seeker, NOT_IN_STATION). When: the age span of the chapter
-- `guidance.chapters.years`: Chapter name and age span (running head) - code.positions.GATES - GATE × 4 (text.vocab, from advisor, NOT_IN_STATION). When: the age span of the chapter
-- `guidance.chapters.years`: Year card: landing label - code.positions.GATES - GATE × 4 (text.vocab, from advisor, NOT_IN_STATION). When: the gate name
-- `guidance.domain.how`: Seat: name - code.positions.GATES - GATE × 4 (text.vocab, from seeker, NOT_IN_STATION). When: two seats in one gate: the gate name
-- `guidance.domain.how`: Seat: chapter, ages and tense - code.positions.GATES - GATE × 4 (text.vocab, from seeker, NOT_IN_STATION). When: the chapter name
-- `guidance.domain.locked`: Seat list: name - code.positions.GATES - GATE × 4 (text.vocab, from free, NOT_IN_STATION). When: two seats in one gate: the gate name
-- `guidance.domain.locked`: Seat list: chapter, ages and tense - code.positions.GATES - GATE × 4 (text.vocab, from free, NOT_IN_STATION). When: the chapter name
-- `guidance.domain.open`: Intro: how many seats rule it and where - code.positions.GATES - GATE × 4 (text.vocab, from free, NOT_IN_STATION). When: the chapter names
-- `guidance.domain.seats`: Seat: name - code.positions.GATES - GATE × 4 (text.vocab, from seeker, NOT_IN_STATION). When: two seats in one gate: the gate name
-- `guidance.domain.seats`: Seat: chapter, ages and tense - code.positions.GATES - GATE × 4 (text.vocab, from seeker, NOT_IN_STATION). When: the chapter name
-- `guidance.domains`: Next card: headline of Your life chapters - code.positions.GATES - GATE × 4 (text.vocab, from free, NOT_IN_STATION). When: the chapter name
-- `guidance.hub`: Life Chapters scene: the chapter you are in - code.positions.GATES - GATE × 4 (text.vocab, from free, singleton, NOT_IN_STATION)
-- `guidance.hub`: Scene headline - code.positions.GATES - GATE × 4 (text.vocab, from free, singleton, NOT_IN_STATION). When: Life Chapters: the chapter name
-- `guidance.stars.guests`: Guest: where it sits or when it comes - code.positions.GATES - GATE × 4 (text.vocab, from free, singleton, NOT_IN_STATION). When: the gate and chapter names
-- `guidance.stars.guests`: Guest reading: gate label - code.positions.GATES - GATE × 4 (text.vocab, from seeker, NOT_IN_STATION). When: the gate and chapter names
-- `almanac.day.sits.work.land`: Landing clause - code.positions.GATES - GATE × 4 (text.vocab, from advisor, NOT_IN_STATION). When: slots: the gate name and what the gate stands for
-- `almanac.month.sits.work.land`: Landing clause - code.positions.GATES - GATE × 4 (text.vocab, from advisor, NOT_IN_STATION). When: slots: the gate name and what the gate stands for
-- `almanac.year.zodiac.months`: What lies ahead: line - code.positions.GATES - GATE × 4 (text.vocab, from advisor, NOT_IN_STATION)
-- `profile.chart`: Seat row: seat name - code.positions.GATES - GATE × 4 (text.vocab, from free, singleton, NOT_IN_STATION). When: the gate name the code joins in
+- `guidance.blueprint.pairings`: Bond: label - code.positions.GATES - GATE × 4 (text.vocab, from advisor)
+- `guidance.chapters.board`: Chapter name and age span (running head) - code.positions.GATES - GATE × 4 (text.vocab, from free). When: the age span of the chapter
+- `guidance.chapters.chapter`: Chapter name - code.positions.GATES - GATE × 4 (text.vocab, from free)
+- `guidance.chapters.chapter`: Chapter age span and status - code.positions.GATES - GATE × 4 (text.vocab, from free). When: the age span of the chapter
+- `guidance.chapters.decade`: Chapter name and age span (running head) - code.positions.GATES - GATE × 4 (text.vocab, from free). When: the age span of the chapter
+- `guidance.chapters.decade`: Year card: landing label - code.positions.GATES - GATE × 4 (text.vocab, from advisor). When: the gate name
+- `guidance.chapters.gap`: Chapter name - code.positions.GATES - GATE × 4 (text.vocab, from free)
+- `guidance.chapters.gap`: Chapter age span and status - code.positions.GATES - GATE × 4 (text.vocab, from free). When: the age span of the chapter
+- `guidance.chapters.open`: Claim headline - code.positions.GATES - GATE × 4 (text.vocab, from free, singleton). When: the chapter name
+- `guidance.chapters.sections`: Chapter name and age span (running head) - code.positions.GATES - GATE × 4 (text.vocab, from seeker). When: the age span of the chapter
+- `guidance.chapters.years`: Chapter name and age span (running head) - code.positions.GATES - GATE × 4 (text.vocab, from advisor). When: the age span of the chapter
+- `guidance.chapters.years`: Year card: landing label - code.positions.GATES - GATE × 4 (text.vocab, from advisor). When: the gate name
+- `guidance.domain.how`: Seat: name - code.positions.GATES - GATE × 4 (text.vocab, from seeker). When: two seats in one gate: the gate name
+- `guidance.domain.how`: Seat: chapter, ages and tense - code.positions.GATES - GATE × 4 (text.vocab, from seeker). When: the chapter name
+- `guidance.domain.locked`: Seat list: name - code.positions.GATES - GATE × 4 (text.vocab, from free). When: two seats in one gate: the gate name
+- `guidance.domain.locked`: Seat list: chapter, ages and tense - code.positions.GATES - GATE × 4 (text.vocab, from free). When: the chapter name
+- `guidance.domain.open`: Intro: how many seats rule it and where - code.positions.GATES - GATE × 4 (text.vocab, from free). When: the chapter names
+- `guidance.domain.seats`: Seat: name - code.positions.GATES - GATE × 4 (text.vocab, from seeker). When: two seats in one gate: the gate name
+- `guidance.domain.seats`: Seat: chapter, ages and tense - code.positions.GATES - GATE × 4 (text.vocab, from seeker). When: the chapter name
+- `guidance.domains`: Next card: headline of Your life chapters - code.positions.GATES - GATE × 4 (text.vocab, from free). When: the chapter name
+- `guidance.hub`: Life Chapters scene: the chapter you are in - code.positions.GATES - GATE × 4 (text.vocab, from free, singleton)
+- `guidance.hub`: Scene headline - code.positions.GATES - GATE × 4 (text.vocab, from free, singleton). When: Life Chapters: the chapter name
+- `guidance.stars.guests`: Guest: where it sits or when it comes - code.positions.GATES - GATE × 4 (text.vocab, from free, singleton). When: the gate and chapter names
+- `guidance.stars.guests`: Guest reading: gate label - code.positions.GATES - GATE × 4 (text.vocab, from seeker). When: the gate and chapter names
+- `almanac.day.sits.work.land`: Landing clause - code.positions.GATES - GATE × 4 (text.vocab, from advisor). When: slots: the gate name and what the gate stands for
+- `almanac.month.sits.work.land`: Landing clause - code.positions.GATES - GATE × 4 (text.vocab, from advisor). When: slots: the gate name and what the gate stands for
+- `almanac.year.zodiac.months`: What lies ahead: line - code.positions.GATES - GATE × 4 (text.vocab, from advisor)
+- `profile.chart`: Seat row: seat name - code.positions.GATES - GATE × 4 (text.vocab, from free, singleton). When: the gate name the code joins in
 
 ## Members of GATE × 4
 

@@ -103,9 +103,7 @@
       "type": "text.teaser",
       "from": "free",
       "when": "the cta form: \"Who completes your chart?\"",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "compat.door",
@@ -115,9 +113,7 @@
       "from": "free",
       "singleton": true,
       "when": "the head form, or the balanced form for a chart that needs no element",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     }
   ],
   "axis": {

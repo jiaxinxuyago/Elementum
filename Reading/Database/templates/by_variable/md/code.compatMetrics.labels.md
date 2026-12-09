@@ -28,9 +28,9 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `compat.meas.measure`: Measure: name - code.compatMetrics.labels - PAIR_MEASURE × 7 (text.vocab, from free, NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION)
-- `compat.meas.open`: Headline of the measures - code.compatMetrics.labels - PAIR_MEASURE × 7 (text.vocab, from free, NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION). When: slots: the measure that runs highest and the one that runs lowest
-- `compat.reveal`: Tile "How you two measure": headline - code.compatMetrics.labels - PAIR_MEASURE × 7 (text.vocab, from free, NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION). When: slots: the measure that runs highest and the one that runs lowest
+- `compat.meas.measure`: Measure: name - code.compatMetrics.labels - PAIR_MEASURE × 7 (text.vocab, from free, NEW_AXIS, SPECIAL_FAMILY)
+- `compat.meas.open`: Headline of the measures - code.compatMetrics.labels - PAIR_MEASURE × 7 (text.vocab, from free, NEW_AXIS, SPECIAL_FAMILY). When: slots: the measure that runs highest and the one that runs lowest
+- `compat.reveal`: Tile "How you two measure": headline - code.compatMetrics.labels - PAIR_MEASURE × 7 (text.vocab, from free, NEW_AXIS, SPECIAL_FAMILY). When: slots: the measure that runs highest and the one that runs lowest
 
 ## Members of PAIR_MEASURE × 7
 

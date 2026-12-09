@@ -436,6 +436,10 @@ export function loadMap(opts = {}) {
         if (e.axis !== v.axis || e.count !== v.count || (e.per || null) !== (v.per || null)) fail('a field binding differs from its variable', `${w}: ${e.var} ${e.axis} × ${e.count} against ${v.axis} × ${v.count}`)
         else if (e.count !== AX[e.axis].count) fail('count differs from axis count', `field ${w}: ${e.var}`)
         for (const x of v.flags) if (x !== 'AXIS_CHANGED' && !(e.flags || []).includes(x)) fail('binding flags', `${w}: ${e.var} does not carry ${x}`)
+        // NOT_IN_STATION says the words live in code and have no station file. A binding never carries it once the
+        // source of its variable is the station, whatever the field's flag_note says (round 4 check, should fix 4):
+        // the page bindings and the records cannot drift apart again.
+        if ((e.flags || []).includes('NOT_IN_STATION') && v.source && v.source.kind === 'station') fail('binding flags', `${w}: ${e.var} carries NOT_IN_STATION, and the source of ${e.var} is the station. Take the flag off the binding (and off the field when no other binding carries it)`)
         for (const x of e.flags || []) {
           if (!FIELD_FLAGS.includes(x)) fail('binding flags', `${w}: ${e.var} carries ${x}, which a field never does`)
           // A binding carries the flags of its variable and no other, unless the field's flag_note names the extra one and says why.

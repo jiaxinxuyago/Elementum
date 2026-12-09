@@ -43,9 +43,7 @@
       "shown": "Runner chips - code.ChartResonanceScreen.result_templates - TEMPLATED × 1",
       "type": "text.template",
       "from": "free",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "profile.hour.result",
@@ -53,9 +51,7 @@
       "shown": "Add this hour button - code.ChartResonanceScreen.result_templates - TEMPLATED × 1",
       "type": "text.template",
       "from": "free",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     }
   ],
   "axis": {

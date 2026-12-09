@@ -29,7 +29,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `almanac.year.energy.reactions`: Reaction heading: classical name - code.yearReactions.REACTION_ID - YEAR_REACTION × 14 (13 to write) (text.vocab, from seeker, SPECIAL_FAMILY, NOT_IN_STATION)
+- `almanac.year.energy.reactions`: Reaction heading: classical name - code.yearReactions.REACTION_ID - YEAR_REACTION × 14 (13 to write) (text.vocab, from seeker, SPECIAL_FAMILY)
 
 ## Members of YEAR_REACTION × 14
 

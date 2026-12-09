@@ -47,9 +47,7 @@
             "from": "free",
             "singleton": true,
             "when": "the character beside the name",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.energy",
@@ -59,9 +57,7 @@
             "from": "free",
             "singleton": true,
             "when": "the character beside the name",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           }
         ]
       }

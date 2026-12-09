@@ -43,9 +43,7 @@
       "shown": "Tile \"Where it lands\": headline - code.AlmanacMonthB1.landHead - TEMPLATED × 1",
       "type": "text.template",
       "from": "free",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "almanac.month.lands.open",
@@ -53,9 +51,7 @@
       "shown": "Headline of where the month lands - code.AlmanacMonthB1.landHead - TEMPLATED × 1",
       "type": "text.template",
       "from": "free",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     }
   ],
   "axis": {

@@ -44,8 +44,7 @@
       "type": "text.vocab",
       "from": "free",
       "flags": [
-        "SPECIAL_FAMILY",
-        "NOT_IN_STATION"
+        "SPECIAL_FAMILY"
       ]
     }
   ],

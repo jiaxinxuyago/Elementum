@@ -63,9 +63,7 @@
       "shown": "Back row: the domain name - code.DepthViews.domain_frames - TEMPLATED × 1",
       "type": "text.template",
       "from": "advisor",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.domain.decade",
@@ -73,9 +71,7 @@
       "shown": "Empty tab line - code.DepthViews.domain_frames - TEMPLATED × 1",
       "type": "text.template",
       "from": "advisor",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.domain.how",
@@ -83,9 +79,7 @@
       "shown": "Back row: the domain name - code.DepthViews.domain_frames - TEMPLATED × 1",
       "type": "text.template",
       "from": "free",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.domain.how",
@@ -93,9 +87,7 @@
       "shown": "Door to Life Chapters - code.DepthViews.domain_frames - TEMPLATED × 1",
       "type": "text.template",
       "from": "free",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.domain.locked",
@@ -103,9 +95,7 @@
       "shown": "Back row: the domain name - code.DepthViews.domain_frames - TEMPLATED × 1",
       "type": "text.template",
       "from": "free",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.domain.locked",
@@ -113,9 +103,7 @@
       "shown": "Lock line - code.DepthViews.domain_frames - TEMPLATED × 1",
       "type": "text.template",
       "from": "free",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.domain.locked",
@@ -123,9 +111,7 @@
       "shown": "Door to Life Chapters - code.DepthViews.domain_frames - TEMPLATED × 1",
       "type": "text.template",
       "from": "free",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.domain.open",
@@ -133,9 +119,7 @@
       "shown": "Back row: the domain name - code.DepthViews.domain_frames - TEMPLATED × 1",
       "type": "text.template",
       "from": "free",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.domain.open",
@@ -143,9 +127,7 @@
       "shown": "Eyebrow: the domain name - code.DepthViews.domain_frames - TEMPLATED × 1",
       "type": "text.template",
       "from": "free",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.domain.seats",
@@ -153,9 +135,7 @@
       "shown": "Back row: the domain name - code.DepthViews.domain_frames - TEMPLATED × 1",
       "type": "text.template",
       "from": "seeker",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.domain.seats",
@@ -163,9 +143,7 @@
       "shown": "Door to Life Chapters - code.DepthViews.domain_frames - TEMPLATED × 1",
       "type": "text.template",
       "from": "seeker",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.domain.year",
@@ -173,9 +151,7 @@
       "shown": "Back row: the domain name - code.DepthViews.domain_frames - TEMPLATED × 1",
       "type": "text.template",
       "from": "advisor",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.domain.year",
@@ -183,9 +159,7 @@
       "shown": "Empty tab line - code.DepthViews.domain_frames - TEMPLATED × 1",
       "type": "text.template",
       "from": "advisor",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.domains",
@@ -193,9 +167,7 @@
       "shown": "Scroll: read button - code.DepthViews.domain_frames - TEMPLATED × 1",
       "type": "text.template",
       "from": "free",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     }
   ],
   "axis": {

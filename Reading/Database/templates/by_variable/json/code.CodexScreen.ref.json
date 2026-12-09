@@ -55,8 +55,7 @@
       "from": "free",
       "singleton": true,
       "flags": [
-        "SPECIAL_FAMILY",
-        "NOT_IN_STATION"
+        "SPECIAL_FAMILY"
       ]
     },
     {
@@ -67,8 +66,7 @@
       "from": "free",
       "singleton": true,
       "flags": [
-        "SPECIAL_FAMILY",
-        "NOT_IN_STATION"
+        "SPECIAL_FAMILY"
       ]
     }
   ],

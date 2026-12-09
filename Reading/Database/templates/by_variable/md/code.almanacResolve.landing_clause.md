@@ -28,8 +28,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `almanac.day.sits.work.land`: Landing clause - code.almanacResolve.landing_clause - TEMPLATED × 1 (text.template, from advisor, NOT_IN_STATION)
-- `almanac.month.sits.work.land`: Landing clause - code.almanacResolve.landing_clause - TEMPLATED × 1 (text.template, from advisor, NOT_IN_STATION)
+- `almanac.day.sits.work.land`: Landing clause - code.almanacResolve.landing_clause - TEMPLATED × 1 (text.template, from advisor)
+- `almanac.month.sits.work.land`: Landing clause - code.almanacResolve.landing_clause - TEMPLATED × 1 (text.template, from advisor)
 
 ## Members of TEMPLATED × 1
 

@@ -28,9 +28,9 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `almanac.day.sits.lands`: The other parts of life, named in a line - code.AlmanacViews.also_touched - TEMPLATED × 1 (text.template, from seeker, NOT_IN_STATION)
-- `almanac.month.lands.domains`: The other parts of life, named in a line - code.AlmanacViews.also_touched - TEMPLATED × 1 (text.template, from seeker, NOT_IN_STATION)
-- `almanac.year.measures.open`: Quiet and also touched line - code.AlmanacViews.also_touched - TEMPLATED × 1 (text.template, from seeker, NOT_IN_STATION). When: the year page holds its own copy of the two frames, Quiet first: AlmanacYearB2.jsx:315
+- `almanac.day.sits.lands`: The other parts of life, named in a line - code.AlmanacViews.also_touched - TEMPLATED × 1 (text.template, from seeker)
+- `almanac.month.lands.domains`: The other parts of life, named in a line - code.AlmanacViews.also_touched - TEMPLATED × 1 (text.template, from seeker)
+- `almanac.year.measures.open`: Quiet and also touched line - code.AlmanacViews.also_touched - TEMPLATED × 1 (text.template, from seeker). When: the year page holds its own copy of the two frames, Quiet first: AlmanacYearB2.jsx:315
 
 ## Members of TEMPLATED × 1
 

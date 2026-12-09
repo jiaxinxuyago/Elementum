@@ -61,9 +61,7 @@
       "type": "text.vocab",
       "from": "free",
       "when": "fills the one or two parts of life",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.chapters.board",
@@ -72,9 +70,7 @@
       "type": "text.vocab",
       "from": "free",
       "all_shown": true,
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.domain.decade",
@@ -83,9 +79,7 @@
       "type": "text.vocab",
       "from": "advisor",
       "when": "fills the slot {domain}",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.domain.decade",
@@ -94,9 +88,7 @@
       "type": "text.vocab",
       "from": "advisor",
       "when": "fills the slot {domain}",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.domain.how",
@@ -105,9 +97,7 @@
       "type": "text.vocab",
       "from": "free",
       "when": "fills the slot {domain}",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.domain.how",
@@ -116,9 +106,7 @@
       "type": "text.vocab",
       "from": "free",
       "when": "fills the slot {domain}",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.domain.how",
@@ -127,9 +115,7 @@
       "type": "text.vocab",
       "from": "free",
       "when": "fills the slot {domain}",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.domain.locked",
@@ -138,9 +124,7 @@
       "type": "text.vocab",
       "from": "free",
       "when": "fills the slot {domain}",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.domain.locked",
@@ -149,9 +133,7 @@
       "type": "text.vocab",
       "from": "free",
       "when": "fills the slot {domain}",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.domain.locked",
@@ -160,9 +142,7 @@
       "type": "text.vocab",
       "from": "free",
       "when": "fills the slot {domain}",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.domain.locked",
@@ -171,9 +151,7 @@
       "type": "text.vocab",
       "from": "free",
       "when": "fills the slot {domain}",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.domain.open",
@@ -182,9 +160,7 @@
       "type": "text.vocab",
       "from": "free",
       "when": "fills the slot {domain}",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.domain.open",
@@ -193,9 +169,7 @@
       "type": "text.vocab",
       "from": "free",
       "when": "fills the slot {domain}",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.domain.open",
@@ -204,9 +178,7 @@
       "type": "text.vocab",
       "from": "free",
       "when": "fills the slot {domain}",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.domain.seats",
@@ -215,9 +187,7 @@
       "type": "text.vocab",
       "from": "seeker",
       "when": "fills the slot {domain}",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.domain.seats",
@@ -226,9 +196,7 @@
       "type": "text.vocab",
       "from": "seeker",
       "when": "fills the slot {domain}",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.domain.seats",
@@ -237,9 +205,7 @@
       "type": "text.vocab",
       "from": "seeker",
       "when": "fills the slot {domain}",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.domain.seats",
@@ -248,9 +214,7 @@
       "type": "text.vocab",
       "from": "seeker",
       "when": "fills the slot {domain}",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.domain.year",
@@ -259,9 +223,7 @@
       "type": "text.vocab",
       "from": "advisor",
       "when": "fills the slot {domain}",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.domain.year",
@@ -270,9 +232,7 @@
       "type": "text.vocab",
       "from": "advisor",
       "when": "fills the slot {domain}",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.domains",
@@ -280,9 +240,7 @@
       "shown": "Scroll: domain name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8",
       "type": "text.vocab",
       "from": "free",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.domains",
@@ -291,9 +249,7 @@
       "type": "text.vocab",
       "from": "free",
       "when": "fills the slot {domain}",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.hub",
@@ -303,9 +259,7 @@
       "from": "free",
       "singleton": true,
       "when": "Domains: the one or two domain names",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "almanac.day.sits.lands",
@@ -313,9 +267,7 @@
       "shown": "Top two parts of life: name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8",
       "type": "text.vocab",
       "from": "seeker",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "almanac.day.sits.lands",
@@ -324,9 +276,7 @@
       "type": "text.vocab",
       "from": "seeker",
       "when": "slots: the names of the parts of life",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "almanac.month",
@@ -335,9 +285,7 @@
       "type": "text.vocab",
       "from": "free",
       "when": "slots: the one or two parts of life that carry the most weight",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "almanac.month",
@@ -345,9 +293,7 @@
       "shown": "Tile \"Where it lands\": name of each part of life - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8",
       "type": "text.vocab",
       "from": "free",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "almanac.month.lands.domains",
@@ -355,9 +301,7 @@
       "shown": "Part of life: name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8",
       "type": "text.vocab",
       "from": "seeker",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "almanac.month.lands.domains",
@@ -366,9 +310,7 @@
       "type": "text.vocab",
       "from": "seeker",
       "when": "slots: the names of the parts of life",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "almanac.month.lands.open",
@@ -377,9 +319,7 @@
       "type": "text.vocab",
       "from": "free",
       "when": "slots: the one or two parts of life that carry the most weight",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "almanac.month.lands.open",
@@ -387,9 +327,7 @@
       "shown": "Six parts of life: name of each part of life - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8",
       "type": "text.vocab",
       "from": "free",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "almanac.year",
@@ -397,9 +335,7 @@
       "shown": "Measures tile: part of life name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8",
       "type": "text.vocab",
       "from": "free",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "almanac.year.measures.domain",
@@ -407,9 +343,7 @@
       "shown": "Part guide: parts of life - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8",
       "type": "text.vocab",
       "from": "seeker",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "almanac.year.measures.open",
@@ -417,9 +351,7 @@
       "shown": "Six strokes: part of life name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8",
       "type": "text.vocab",
       "from": "free",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "almanac.year.measures.open",
@@ -427,9 +359,7 @@
       "shown": "Other parts list: part of life name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8",
       "type": "text.vocab",
       "from": "seeker",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "almanac.year.measures.open",
@@ -437,9 +367,7 @@
       "shown": "Quiet and also touched line - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8",
       "type": "text.vocab",
       "from": "seeker",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     }
   ],
   "axis": {

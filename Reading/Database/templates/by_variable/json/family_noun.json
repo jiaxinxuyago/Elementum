@@ -47,9 +47,7 @@
             "type": "text.vocab",
             "from": "advisor",
             "when": "fills the slots {a_noun} and {b_noun}",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           }
         ]
       }

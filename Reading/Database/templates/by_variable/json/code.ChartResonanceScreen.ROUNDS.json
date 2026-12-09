@@ -42,9 +42,7 @@
       "shown": "Question - code.ChartResonanceScreen.ROUNDS - TEMPLATED × 1",
       "type": "text.vocab",
       "from": "free",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "profile.hour.question",
@@ -52,9 +50,7 @@
       "shown": "Answer options - code.ChartResonanceScreen.ROUNDS - TEMPLATED × 1",
       "type": "text.vocab",
       "from": "free",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     }
   ],
   "axis": {

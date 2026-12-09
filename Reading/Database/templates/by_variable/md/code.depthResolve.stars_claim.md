@@ -28,12 +28,12 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `guidance.chapters.chapter`: Next card: headline of Your stars - code.depthResolve.stars_claim - TEMPLATED × 1 (text.template, from seeker, NOT_IN_STATION)
-- `guidance.chapters.close`: Next card: headline of Your stars - code.depthResolve.stars_claim - TEMPLATED × 1 (text.template, from free, NOT_IN_STATION)
-- `guidance.chapters.decade`: Next card: headline of Your stars - code.depthResolve.stars_claim - TEMPLATED × 1 (text.template, from free, NOT_IN_STATION)
-- `guidance.chapters.gap`: Next card: headline of Your stars - code.depthResolve.stars_claim - TEMPLATED × 1 (text.template, from seeker, NOT_IN_STATION)
-- `guidance.hub`: Scene headline - code.depthResolve.stars_claim - TEMPLATED × 1 (text.template, from free, singleton, NOT_IN_STATION). When: Stars
-- `guidance.stars.open`: Claim headline - code.depthResolve.stars_claim - TEMPLATED × 1 (text.template, from free, singleton, NOT_IN_STATION)
+- `guidance.chapters.chapter`: Next card: headline of Your stars - code.depthResolve.stars_claim - TEMPLATED × 1 (text.template, from seeker)
+- `guidance.chapters.close`: Next card: headline of Your stars - code.depthResolve.stars_claim - TEMPLATED × 1 (text.template, from free)
+- `guidance.chapters.decade`: Next card: headline of Your stars - code.depthResolve.stars_claim - TEMPLATED × 1 (text.template, from free)
+- `guidance.chapters.gap`: Next card: headline of Your stars - code.depthResolve.stars_claim - TEMPLATED × 1 (text.template, from seeker)
+- `guidance.hub`: Scene headline - code.depthResolve.stars_claim - TEMPLATED × 1 (text.template, from free, singleton). When: Stars
+- `guidance.stars.open`: Claim headline - code.depthResolve.stars_claim - TEMPLATED × 1 (text.template, from free, singleton)
 
 ## Members of TEMPLATED × 1
 

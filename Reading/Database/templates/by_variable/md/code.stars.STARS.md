@@ -28,13 +28,13 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `guidance.chapters.decade`: Year card: arriving stars - code.stars.STARS - STAR × 19 (text.vocab, from advisor, NOT_IN_STATION)
-- `guidance.chapters.years`: Year card: arriving stars - code.stars.STARS - STAR × 19 (text.vocab, from advisor, NOT_IN_STATION)
-- `guidance.hub`: Stars scene: first guests and how many more - code.stars.STARS - STAR × 19 (text.vocab, from free, singleton, NOT_IN_STATION)
-- `guidance.stars.guests`: Guest: name and Chinese name - code.stars.STARS - STAR × 19 (text.vocab, from free, singleton, NOT_IN_STATION)
-- `guidance.stars.open`: Who is here: star names - code.stars.STARS - STAR × 19 (text.vocab, from free, singleton, NOT_IN_STATION)
-- `guidance.stars.years`: Year guest: name and Chinese name - code.stars.STARS - STAR × 19 (text.vocab, from advisor, NOT_IN_STATION)
-- `almanac.year.zodiac.stars`: Star heading: Chinese name - code.stars.STARS - STAR × 19 (text.vocab, from seeker, NOT_IN_STATION)
+- `guidance.chapters.decade`: Year card: arriving stars - code.stars.STARS - STAR × 19 (text.vocab, from advisor)
+- `guidance.chapters.years`: Year card: arriving stars - code.stars.STARS - STAR × 19 (text.vocab, from advisor)
+- `guidance.hub`: Stars scene: first guests and how many more - code.stars.STARS - STAR × 19 (text.vocab, from free, singleton)
+- `guidance.stars.guests`: Guest: name and Chinese name - code.stars.STARS - STAR × 19 (text.vocab, from free, singleton)
+- `guidance.stars.open`: Who is here: star names - code.stars.STARS - STAR × 19 (text.vocab, from free, singleton)
+- `guidance.stars.years`: Year guest: name and Chinese name - code.stars.STARS - STAR × 19 (text.vocab, from advisor)
+- `almanac.year.zodiac.stars`: Star heading: Chinese name - code.stars.STARS - STAR × 19 (text.vocab, from seeker)
 
 ## Members of STAR × 19
 

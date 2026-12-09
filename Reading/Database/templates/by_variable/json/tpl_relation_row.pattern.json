@@ -72,9 +72,7 @@
       "shown": "Function line - tpl_relation_row · pattern - TEMPLATED × 1",
       "type": "text.template",
       "from": "free",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "reading.dm.energies",
@@ -82,9 +80,7 @@
       "shown": "Energy row: headline - tpl_relation_row · pattern - TEMPLATED × 1",
       "type": "text.template",
       "from": "free",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "reading.energy",
@@ -93,9 +89,7 @@
       "type": "text.template",
       "from": "free",
       "singleton": true,
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "reading.energy.fn.open",
@@ -104,9 +98,7 @@
       "type": "text.template",
       "from": "free",
       "singleton": true,
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "reading.sheet",
@@ -114,9 +106,7 @@
       "shown": "Sheet head: function line - tpl_relation_row · pattern - TEMPLATED × 1",
       "type": "text.template",
       "from": "free",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "almanac.year",
@@ -124,9 +114,7 @@
       "shown": "Energy tile: function line - tpl_relation_row · pattern - TEMPLATED × 1",
       "type": "text.template",
       "from": "free",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "almanac.year.unwritten",
@@ -134,9 +122,7 @@
       "shown": "Function line - tpl_relation_row · pattern - TEMPLATED × 1",
       "type": "text.template",
       "from": "free",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "almanac.year.energy.open",
@@ -144,9 +130,7 @@
       "shown": "Function line - tpl_relation_row · pattern - TEMPLATED × 1",
       "type": "text.template",
       "from": "free",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     }
   ],
   "axis": {

@@ -28,8 +28,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `almanac.day`: Tile "Your condition": headline - code.AlmanacDayB1.condition_head - TEMPLATED × 1 (text.template, from free, NOT_IN_STATION)
-- `almanac.day.cond.open`: Headline of the condition - code.AlmanacDayB1.condition_head - TEMPLATED × 1 (text.template, from free, NOT_IN_STATION)
+- `almanac.day`: Tile "Your condition": headline - code.AlmanacDayB1.condition_head - TEMPLATED × 1 (text.template, from free)
+- `almanac.day.cond.open`: Headline of the condition - code.AlmanacDayB1.condition_head - TEMPLATED × 1 (text.template, from free)
 
 ## Members of TEMPLATED × 1
 

@@ -45,9 +45,7 @@
       "shown": "Next card: headline of Your life chapters - code.JourneyStage.v5Next - TEMPLATED × 1",
       "type": "text.template",
       "from": "free",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.hub",
@@ -57,9 +55,7 @@
       "from": "free",
       "singleton": true,
       "when": "Life Chapters: You are in your {chapter}",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     }
   ],
   "axis": {

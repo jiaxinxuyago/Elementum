@@ -28,10 +28,10 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `almanac.day.sits.work.energy`: Energy rows: element names - code.AlmanacViews.energy_row - POLE × 3 (text.template, from advisor, NOT_IN_STATION)
-- `almanac.day.sits.work.energy`: Energy rows: function and what the reader does with it - code.AlmanacViews.energy_row - POLE × 3 (text.template, from advisor, NOT_IN_STATION)
-- `almanac.month.sits.work.energy`: Energy rows: element names - code.AlmanacViews.energy_row - POLE × 3 (text.template, from advisor, NOT_IN_STATION)
-- `almanac.month.sits.work.energy`: Energy rows: function and what the reader does with it - code.AlmanacViews.energy_row - POLE × 3 (text.template, from advisor, NOT_IN_STATION)
+- `almanac.day.sits.work.energy`: Energy rows: element names - code.AlmanacViews.energy_row - POLE × 3 (text.template, from advisor)
+- `almanac.day.sits.work.energy`: Energy rows: function and what the reader does with it - code.AlmanacViews.energy_row - POLE × 3 (text.template, from advisor)
+- `almanac.month.sits.work.energy`: Energy rows: element names - code.AlmanacViews.energy_row - POLE × 3 (text.template, from advisor)
+- `almanac.month.sits.work.energy`: Energy rows: function and what the reader does with it - code.AlmanacViews.energy_row - POLE × 3 (text.template, from advisor)
 
 ## Members of POLE × 3
 

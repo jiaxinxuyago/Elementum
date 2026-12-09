@@ -47,9 +47,7 @@
       "shown": "Next card: headline of Your stars - code.depthResolve.stars_claim - TEMPLATED × 1",
       "type": "text.template",
       "from": "seeker",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.chapters.close",
@@ -57,9 +55,7 @@
       "shown": "Next card: headline of Your stars - code.depthResolve.stars_claim - TEMPLATED × 1",
       "type": "text.template",
       "from": "free",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.chapters.decade",
@@ -67,9 +63,7 @@
       "shown": "Next card: headline of Your stars - code.depthResolve.stars_claim - TEMPLATED × 1",
       "type": "text.template",
       "from": "free",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.chapters.gap",
@@ -77,9 +71,7 @@
       "shown": "Next card: headline of Your stars - code.depthResolve.stars_claim - TEMPLATED × 1",
       "type": "text.template",
       "from": "seeker",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.hub",
@@ -89,9 +81,7 @@
       "from": "free",
       "singleton": true,
       "when": "Stars",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.stars.open",
@@ -100,9 +90,7 @@
       "type": "text.template",
       "from": "free",
       "singleton": true,
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     }
   ],
   "axis": {

@@ -44,9 +44,7 @@
       "shown": "Void day line - code.AlmanacDayB1.void_line - TEMPLATED × 1",
       "type": "text.reading",
       "from": "free",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     }
   ],
   "axis": {

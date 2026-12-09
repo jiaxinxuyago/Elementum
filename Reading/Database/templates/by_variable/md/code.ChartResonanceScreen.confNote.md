@@ -28,7 +28,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `profile.hour.result`: Confidence line - code.ChartResonanceScreen.confNote - TEMPLATED × 1 (text.reading, from free, NOT_IN_STATION)
+- `profile.hour.result`: Confidence line - code.ChartResonanceScreen.confNote - TEMPLATED × 1 (text.reading, from free)
 
 ## Members of TEMPLATED × 1
 

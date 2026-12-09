@@ -47,9 +47,7 @@
         "free",
         "seeker"
       ],
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.chapters.decade",
@@ -61,9 +59,7 @@
         "free",
         "seeker"
       ],
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.chapters.years",
@@ -71,9 +67,7 @@
       "shown": "Year card: head - code.ChaptersViews.year_head - TEMPLATED × 1",
       "type": "text.template",
       "from": "advisor",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.chapters.years",
@@ -81,9 +75,7 @@
       "shown": "Year card: new decade line - code.ChaptersViews.year_head - TEMPLATED × 1",
       "type": "text.template",
       "from": "advisor",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     }
   ],
   "axis": {

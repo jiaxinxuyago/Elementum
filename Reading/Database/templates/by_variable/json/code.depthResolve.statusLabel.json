@@ -38,9 +38,7 @@
       "shown": "Structure state - code.depthResolve.statusLabel - STRUCTURE_STATUS × 3",
       "type": "text.reading",
       "from": "advisor",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     }
   ],
   "axis": {

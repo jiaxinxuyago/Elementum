@@ -28,9 +28,9 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `almanac.day.cond.why.1`: Facts each measure was read from - code.compatMetrics.TIE_WORD - TIE × 7 (text.vocab, from advisor, SPECIAL_FAMILY, NOT_IN_STATION). When: slot: the tie between the day's branch and a branch of the chart (dayMetrics.js keeps its own copy of the seven words, line 65)
-- `almanac.day.cond.why.2`: Facts each measure was read from - code.compatMetrics.TIE_WORD - TIE × 7 (text.vocab, from advisor, SPECIAL_FAMILY, NOT_IN_STATION). When: slot: the tie between the day's branch and a branch of the chart (dayMetrics.js keeps its own copy of the seven words, line 65)
-- `compat.meas.behind`: Facts each measure was read from - code.compatMetrics.TIE_WORD - TIE × 7 (text.vocab, from advisor, SPECIAL_FAMILY, NOT_IN_STATION). When: slot: the tie between two branches
+- `almanac.day.cond.why.1`: Facts each measure was read from - code.compatMetrics.TIE_WORD - TIE × 7 (text.vocab, from advisor, SPECIAL_FAMILY). When: slot: the tie between the day's branch and a branch of the chart (dayMetrics.js keeps its own copy of the seven words, line 65)
+- `almanac.day.cond.why.2`: Facts each measure was read from - code.compatMetrics.TIE_WORD - TIE × 7 (text.vocab, from advisor, SPECIAL_FAMILY). When: slot: the tie between the day's branch and a branch of the chart (dayMetrics.js keeps its own copy of the seven words, line 65)
+- `compat.meas.behind`: Facts each measure was read from - code.compatMetrics.TIE_WORD - TIE × 7 (text.vocab, from advisor, SPECIAL_FAMILY). When: slot: the tie between two branches
 
 ## Members of TIE × 7
 

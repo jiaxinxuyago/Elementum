@@ -1,13 +1,13 @@
 # REA_03 · Reading Generation Schema: the data variable map
 
 <!-- GENERATED:datamap:headline START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 9ed69bcc475c). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 8ab306865531). Do not edit between the marks. -->
 
 - **Axes:** 133, of which 122 live and 11 obsolete. Each has its count, basis and proof in [M3](#m3).
 - **Variables:** 359 on 139 pages and 1,077 fields. By type: reading text 138, vocabulary 84, sentence patterns 68, teaser text 3, icons 10, pictures 13, metrics 26, derived facts 17.
 - **Units to write:** 328 on chart classes, on 11 planned variables. 7,877 are written. A year adds the lines of one year sign: 210 units. The signs due next: 戊申 (92 units on 6 variables) and the lived form of 丙午 (92 units on 6 variables). In all 184 units on 12 variables, each with an empty slot in the placeholder template of its variable.
 - **New axes:** 25 in two tiers. 11 have content still to write and 14 are parts or sets of outcomes. Every written axis now has a name and a home in REA_01. 76 classes that were new on 2026-12-04 are named there since 2026-12-05, in the table under the taxonomy.
-- **Flags:** [M1 · Flags for the owner](#m1) gathers every flagged item, work to plan first. Special families: 67 axes, 116 variables, 223 fields. Text not in the station: 0 variables, 315 fields. 78 obsolete rows have no door.
+- **Flags:** [M1 · Flags for the owner](#m1) gathers every flagged item, work to plan first. Special families: 67 axes, 116 variables, 223 fields. Text not in the station: 0 variables, 0 fields. 78 obsolete rows have no door.
 
 <!-- GENERATED:datamap:headline END -->
 
@@ -88,7 +88,7 @@ Everything between two marks is written by `Elementum_App/tools/build-data-var-m
 ## M1 · Flags for the owner
 
 <!-- GENERATED:datamap:flags START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 9ed69bcc475c). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 8ab306865531). Do not edit between the marks. -->
 
 The map holds 133 axes, 359 variables, 139 pages and 1,077 fields. 25 axes are new: 11 have content still to write and 14 are parts or sets of outcomes. Every written axis now has a name and a home in REA_01. 76 classes that were new on 2026-12-04 are named there since 2026-12-05, in the table under the taxonomy. 223 fields home to a special family (67 axes, 116 variables). The totals of every flag, each in its unit, are in M2 under "Flags, counted".
 
@@ -100,7 +100,7 @@ Read in this order. Part 1 is the work to plan. Parts 2 and 3 need a name and a 
 | `SPECIAL_FAMILY` | axis, variable, field | The home is not a plain archetype family: a class of the calendar, of two charts at once, of a computed outcome, or a set that grows. |
 | `COUNT_UNPROVEN` | axis, variable, field | A count that could not be proven from the code. |
 | `AXIS_CHANGED` | axis, variable | The older map gives this axis another count or name than the code does. |
-| `NOT_IN_STATION` | variable, field | Text a reader sees that lives in code and has no station file. A variable B26 moved into the station carries it no more: its source.also and its lock say the app still reads the code. A page field keeps it while its page draws the words from code. |
+| `NOT_IN_STATION` | variable, field | Text a reader sees that lives in code and has no station file. A variable B26 moved into the station carries it no more: its source.also and its lock say the app still reads the code. A page field carries it only while its variable has no station source: the map fails on a binding that carries it once the source of its variable is the station. |
 | `NO_DOOR` | obsolete row | Written content that no page of the new design opens. |
 
 When an axis stops being new. `NEW_AXIS` is set by hand in `axes.json` and no tool takes it off. The axis cards the tool writes into the station and the list at the end of REA_01 name every new axis, and neither is its home. An axis stops being new when the owner rules its home (a folder of its own with content in the station, or a row in the taxonomy of REA_01), the home is created, and the flag and `new_axis_tier` are taken off the axis in `axes.json` by hand, with the flag on its variables and fields. Then run the tool.
@@ -355,7 +355,7 @@ The largest, by units: `code.archetypeSource.STEM_CARD_DATA` 307, `code.archetyp
 
 #### NOT_IN_STATION
 
-0 variables are text a reader sees (or the Mentor is sent) that lives in code and has no station file, or whose station twin no code reads. They fill 315 fields. 0 units. The rule since 2026-11-29 is that every line a reader sees comes from the station. The map records where each lives and moves nothing. A variable B26 moved into the station (its id starts with code., or its record names the batch in switched_from_code) carries the flag no more, as its words are in the station: while the app still reads the code, its source.also names the code files and the md twin holds its words locked (lock_base). A page field keeps the flag while its page draws the words from code.
+0 variables are text a reader sees (or the Mentor is sent) that lives in code and has no station file, or whose station twin no code reads. They fill 0 fields. 0 units. The rule since 2026-11-29 is that every line a reader sees comes from the station. The map records where each lives and moves nothing. A variable B26 moved into the station (its id starts with code., or its record names the batch in switched_from_code) carries the flag no more, as its words are in the station: while the app still reads the code, its source.also names the code files and the md twin holds its words locked (lock_base). A page field follows its variable: the map fails on a binding that carries the flag once the source of its variable is the station.
 
 None.
 
@@ -473,7 +473,7 @@ One entry a family: the pages, and on each page the fields that draw it.
 ## M2 · Totals
 
 <!-- GENERATED:datamap:totals START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 9ed69bcc475c). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 8ab306865531). Do not edit between the marks. -->
 
 | What | Count | Split |
 |---|---|---|
@@ -535,7 +535,7 @@ One unit for each number, and the same numbers in this document, in the workbook
 | `COUNT_UNPROVEN` | 0 axes, 0 variables, 4 fields | 4 |
 | `AXIS_CHANGED` | 10 axes, 120 variables |   |
 | `NO_DOOR` | 78 obsolete rows |   |
-| `NOT_IN_STATION` | 0 variables, 315 fields | 457 |
+| `NOT_IN_STATION` | 0 variables, 0 fields | 0 |
 
 ### Pages and fields by area
 
@@ -559,7 +559,7 @@ One unit for each number, and the same numbers in this document, in the workbook
 ## M3 · The axis family catalogue (was §1)
 
 <!-- GENERATED:datamap:axes START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 9ed69bcc475c). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 8ab306865531). Do not edit between the marks. -->
 
 133 axes: 122 live and 11 obsolete. An axis family is a class of archetypes: the smallest set of chart facts a field's content differs by. Its count is the number of variants that must exist. A compound is shown with `·` between its parts, and its id joins them with `_`.
 
@@ -1039,7 +1039,7 @@ In taxonomy order. A class of up to thirty members is listed whole. A larger cla
 ## M4 · The variables (was §3 to §6)
 
 <!-- GENERATED:datamap:variables START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 9ed69bcc475c). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 8ab306865531). Do not edit between the marks. -->
 
 359 variables: one table a type, sorted by axis in the order of the catalogue. Dormant variables have a table of their own at the end, and 14 keys that hold no content follow them.
 
@@ -1630,7 +1630,7 @@ These never change with the chart, so they are not variables. A page counts them
 ## M5 · The pages: index (was §9)
 
 <!-- GENERATED:datamap:pageindex START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 9ed69bcc475c). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 8ab306865531). Do not edit between the marks. -->
 
 139 pages and 1,077 fields. The tables of every page, one row a field in the form `[UI Field] - [Var] - [AXIS] × [Count]`, are in the generated companion [REA_03A](REA_03A_Data_Variable_Map_Pages.md). They are a file of their own so that each document stays small enough for github.com to render. This index lists every page by area, then in the order of the source. A page id names a page template, not a numbered page: a reading whose page count changes with the chart is one template for each kind of page.
 
@@ -1783,7 +1783,7 @@ These never change with the chart, so they are not variables. A page counts them
 ## M6 · Obsolete (was §8)
 
 <!-- GENERATED:datamap:obsolete START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 9ed69bcc475c). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 8ab306865531). Do not edit between the marks. -->
 
 273 rows: what the app holds and the new design does not use. Nothing here is deleted: the content stays where the row says it lives. Grouped by status. Reasons are quoted from the station as written. Nothing in this list is authored further until the owner rules on it.
 

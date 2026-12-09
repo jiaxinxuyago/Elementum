@@ -28,8 +28,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `almanac.month`: Tile "Where it lands": headline - code.AlmanacMonthB1.landHead - TEMPLATED × 1 (text.template, from free, NOT_IN_STATION)
-- `almanac.month.lands.open`: Headline of where the month lands - code.AlmanacMonthB1.landHead - TEMPLATED × 1 (text.template, from free, NOT_IN_STATION)
+- `almanac.month`: Tile "Where it lands": headline - code.AlmanacMonthB1.landHead - TEMPLATED × 1 (text.template, from free)
+- `almanac.month.lands.open`: Headline of where the month lands - code.AlmanacMonthB1.landHead - TEMPLATED × 1 (text.template, from free)
 
 ## Members of TEMPLATED × 1
 

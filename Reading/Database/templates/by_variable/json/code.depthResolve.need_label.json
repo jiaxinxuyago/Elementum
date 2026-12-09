@@ -49,8 +49,7 @@
       "type": "text.template",
       "from": "advisor",
       "flags": [
-        "SPECIAL_FAMILY",
-        "NOT_IN_STATION"
+        "SPECIAL_FAMILY"
       ]
     },
     {
@@ -60,8 +59,7 @@
       "type": "text.vocab",
       "from": "advisor",
       "flags": [
-        "SPECIAL_FAMILY",
-        "NOT_IN_STATION"
+        "SPECIAL_FAMILY"
       ]
     }
   ],

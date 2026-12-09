@@ -28,10 +28,10 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `guidance.chapters.decade`: Year card: landing label - code.chaptersResolve.LAND_VERB - EVENT_KIND × 6 (text.vocab, from advisor, SPECIAL_FAMILY, NOT_IN_STATION)
-- `guidance.chapters.years`: Year card: landing label - code.chaptersResolve.LAND_VERB - EVENT_KIND × 6 (text.vocab, from advisor, SPECIAL_FAMILY, NOT_IN_STATION)
-- `almanac.day.sits.work.land`: Landing clause - code.chaptersResolve.LAND_VERB - EVENT_KIND × 6 (text.vocab, from advisor, SPECIAL_FAMILY, NOT_IN_STATION). When: the verb of the landing kind
-- `almanac.month.sits.work.land`: Landing clause - code.chaptersResolve.LAND_VERB - EVENT_KIND × 6 (text.vocab, from advisor, SPECIAL_FAMILY, NOT_IN_STATION). When: the verb of the landing kind
+- `guidance.chapters.decade`: Year card: landing label - code.chaptersResolve.LAND_VERB - EVENT_KIND × 6 (text.vocab, from advisor, SPECIAL_FAMILY)
+- `guidance.chapters.years`: Year card: landing label - code.chaptersResolve.LAND_VERB - EVENT_KIND × 6 (text.vocab, from advisor, SPECIAL_FAMILY)
+- `almanac.day.sits.work.land`: Landing clause - code.chaptersResolve.LAND_VERB - EVENT_KIND × 6 (text.vocab, from advisor, SPECIAL_FAMILY). When: the verb of the landing kind
+- `almanac.month.sits.work.land`: Landing clause - code.chaptersResolve.LAND_VERB - EVENT_KIND × 6 (text.vocab, from advisor, SPECIAL_FAMILY). When: the verb of the landing kind
 
 ## Members of EVENT_KIND × 6
 

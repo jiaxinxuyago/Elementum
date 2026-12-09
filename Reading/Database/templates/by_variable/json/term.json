@@ -51,9 +51,7 @@
             "type": "text.vocab",
             "from": "seeker",
             "when": "one seat in the gate",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "guidance.domain.locked",
@@ -62,9 +60,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "one seat in the gate",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "guidance.domain.seats",
@@ -73,9 +69,7 @@
             "type": "text.vocab",
             "from": "seeker",
             "when": "one seat in the gate",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "profile.chart",
@@ -84,9 +78,7 @@
             "type": "text.vocab",
             "from": "free",
             "singleton": true,
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           }
         ]
       },

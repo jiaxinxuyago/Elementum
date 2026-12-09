@@ -35,8 +35,8 @@ Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 - `reading.daymaster.type`: Door: who completes your chart - tpl_type · circle - TEMPLATED × 1 (text.template, from free)
 - `reading.dm.type`: Circle line - tpl_type · circle - TEMPLATED × 1 (text.template, from free)
 - `reading.dm.type`: Door: who completes your chart - tpl_type · circle - TEMPLATED × 1 (text.template, from free)
-- `compat.door`: Door headline - tpl_type · circle - TEMPLATED × 1 (text.teaser, from free, NOT_IN_STATION). When: the cta form: "Who completes your chart?"
-- `compat.door`: Add tile: who the reader's chart looks for - tpl_type · circle - TEMPLATED × 1 (text.template, from free, singleton, NOT_IN_STATION). When: the head form, or the balanced form for a chart that needs no element
+- `compat.door`: Door headline - tpl_type · circle - TEMPLATED × 1 (text.teaser, from free). When: the cta form: "Who completes your chart?"
+- `compat.door`: Add tile: who the reader's chart looks for - tpl_type · circle - TEMPLATED × 1 (text.template, from free, singleton). When: the head form, or the balanced form for a chart that needs no element
 
 ## Members of TEMPLATED × 1
 

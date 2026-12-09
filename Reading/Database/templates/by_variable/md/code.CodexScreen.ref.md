@@ -29,8 +29,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `codex.entry`: In your chart line - code.CodexScreen.ref - CODEX_ENTRY × 8 (7 to write) (text.template, from free, singleton, SPECIAL_FAMILY, NOT_IN_STATION)
-- `codex.hub`: In your chart line - code.CodexScreen.ref - CODEX_ENTRY × 8 (7 to write) (text.template, from free, singleton, SPECIAL_FAMILY, NOT_IN_STATION)
+- `codex.entry`: In your chart line - code.CodexScreen.ref - CODEX_ENTRY × 8 (7 to write) (text.template, from free, singleton, SPECIAL_FAMILY)
+- `codex.hub`: In your chart line - code.CodexScreen.ref - CODEX_ENTRY × 8 (7 to write) (text.template, from free, singleton, SPECIAL_FAMILY)
 
 ## Members of CODEX_ENTRY × 8
 

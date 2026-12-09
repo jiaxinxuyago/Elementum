@@ -28,7 +28,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `guidance.chapters.open`: Claim headline - code.chaptersResolve.claim - TEMPLATED × 1 (text.template, from free, singleton, NOT_IN_STATION)
+- `guidance.chapters.open`: Claim headline - code.chaptersResolve.claim - TEMPLATED × 1 (text.template, from free, singleton)
 
 ## Members of TEMPLATED × 1
 

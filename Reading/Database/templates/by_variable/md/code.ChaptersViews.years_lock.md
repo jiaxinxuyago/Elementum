@@ -28,9 +28,9 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `guidance.chapters.board`: Lock line of the years - code.ChaptersViews.years_lock - TEMPLATED × 1 (text.template, from free, NOT_IN_STATION)
-- `guidance.chapters.decade`: Lock line of the years - code.ChaptersViews.years_lock - TEMPLATED × 1 (text.template, from free, NOT_IN_STATION)
-- `guidance.chapters.sections`: Lock line of the years - code.ChaptersViews.years_lock - TEMPLATED × 1 (text.template, from seeker, NOT_IN_STATION)
+- `guidance.chapters.board`: Lock line of the years - code.ChaptersViews.years_lock - TEMPLATED × 1 (text.template, from free)
+- `guidance.chapters.decade`: Lock line of the years - code.ChaptersViews.years_lock - TEMPLATED × 1 (text.template, from free)
+- `guidance.chapters.sections`: Lock line of the years - code.ChaptersViews.years_lock - TEMPLATED × 1 (text.template, from seeker)
 
 ## Members of TEMPLATED × 1
 

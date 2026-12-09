@@ -106,9 +106,7 @@
             "shown": "Five energies: element name - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
             "type": "text.vocab",
             "from": "free",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "revelation.story.energy",
@@ -116,9 +114,7 @@
             "shown": "Energy kicker: element and its function - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
             "type": "text.vocab",
             "from": "free",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "revelation.story.energy",
@@ -127,9 +123,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "fills the slot for the element",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "revelation.story.model",
@@ -137,9 +131,7 @@
             "shown": "Energy row: element and its function - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
             "type": "text.vocab",
             "from": "free",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "revelation.story.rx",
@@ -148,9 +140,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "fills {El}, the energy to grow first",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "revelation.story.rx",
@@ -159,9 +149,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "fills {El}",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "revelation.story.who",
@@ -169,9 +157,7 @@
             "shown": "Core energy kicker - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
             "type": "text.vocab",
             "from": "free",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.catalogue",
@@ -181,9 +167,7 @@
             "from": "free",
             "singleton": true,
             "when": "fills {El} inside the needs clause",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.catalogue",
@@ -192,9 +176,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "fills {El}",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.daymaster.five",
@@ -202,9 +184,7 @@
             "shown": "Energy row: element and its function - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
             "type": "text.vocab",
             "from": "free",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.daymaster.sign",
@@ -212,9 +192,7 @@
             "shown": "Core energy kicker - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
             "type": "text.vocab",
             "from": "free",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.daymaster.type",
@@ -223,9 +201,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "fills {El}",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.daymaster.type",
@@ -234,9 +210,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "fills {El}",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.dm.core",
@@ -245,9 +219,7 @@
             "type": "text.vocab",
             "from": "free",
             "singleton": true,
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.dm.core",
@@ -256,9 +228,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "fills {El}",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.dm.energies",
@@ -267,9 +237,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "fills {El}",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.dm.energies",
@@ -278,9 +246,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "fills {ease} and {seek}, lists of element names",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.dm.energies",
@@ -289,9 +255,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "fills the element",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.dm.run",
@@ -300,9 +264,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "fills {Core}",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.dm.run",
@@ -311,9 +273,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "fills both slots",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.dm.run",
@@ -322,9 +282,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "fills {Core} inside the reason",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.dm.run",
@@ -333,9 +291,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "fills {MonthEl} and {Core}",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.dm.type",
@@ -344,9 +300,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "fills {El}",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.dm.type",
@@ -355,9 +309,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "fills {El}",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.energy",
@@ -365,9 +317,7 @@
             "shown": "Back row: element name - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
             "type": "text.vocab",
             "from": "free",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.energy",
@@ -375,9 +325,7 @@
             "shown": "Pager: the energy before and the energy after - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
             "type": "text.vocab",
             "from": "free",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.energy",
@@ -386,9 +334,7 @@
             "type": "text.vocab",
             "from": "free",
             "singleton": true,
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.energy",
@@ -397,9 +343,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "fills {El}",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.energy",
@@ -408,9 +352,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "fills the element",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.energy",
@@ -420,9 +362,7 @@
             "from": "free",
             "singleton": true,
             "when": "fills the element",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.energy.fn.keywords",
@@ -430,9 +370,7 @@
             "shown": "Back row: element name - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
             "type": "text.vocab",
             "from": "free",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.energy.fn.measures",
@@ -440,9 +378,7 @@
             "shown": "Back row: element name - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
             "type": "text.vocab",
             "from": "free",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.energy.fn.open",
@@ -450,9 +386,7 @@
             "shown": "Back row: element name - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
             "type": "text.vocab",
             "from": "free",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.energy.fn.open",
@@ -462,9 +396,7 @@
             "from": "free",
             "singleton": true,
             "when": "fills the element",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.energy.fn.remedy",
@@ -472,9 +404,7 @@
             "shown": "Back row: element name - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
             "type": "text.vocab",
             "from": "free",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.energy.fn.where",
@@ -482,9 +412,7 @@
             "shown": "Back row: element name - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
             "type": "text.vocab",
             "from": "free",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.energy.own.hold",
@@ -492,9 +420,7 @@
             "shown": "Back row: element name - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
             "type": "text.vocab",
             "from": "free",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.energy.own.nature",
@@ -502,9 +428,7 @@
             "shown": "Back row: element name - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
             "type": "text.vocab",
             "from": "free",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.energy.own.nature",
@@ -512,9 +436,7 @@
             "shown": "Nature card: eyebrow - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
             "type": "text.vocab",
             "from": "free",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.energy.own.nature",
@@ -523,9 +445,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "fills {El}",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.energy.own.nature",
@@ -534,9 +454,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "fills the element",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.energy.own.why",
@@ -544,9 +462,7 @@
             "shown": "Back row: element name - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
             "type": "text.vocab",
             "from": "free",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.energy.own.why",
@@ -555,9 +471,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "fills the element",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.energy.own.why",
@@ -565,9 +479,7 @@
             "shown": "Across your chart: heading - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
             "type": "text.vocab",
             "from": "free",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.energy.own.why",
@@ -576,9 +488,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "fills the element",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.share",
@@ -587,9 +497,7 @@
             "type": "text.vocab",
             "from": "free",
             "singleton": true,
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.sheet",
@@ -598,9 +506,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "fills {El}",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.sheet",
@@ -609,9 +515,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "fills the element",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.sheet",
@@ -620,9 +524,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "fills the element",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "guidance.blueprint.runs",
@@ -631,9 +533,7 @@
             "type": "text.vocab",
             "from": "advisor",
             "all_shown": true,
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "guidance.blueprint.runs",
@@ -642,9 +542,7 @@
             "type": "text.vocab",
             "from": "advisor",
             "when": "fills the slots {a} and {b}",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "guidance.blueprint.season",
@@ -653,9 +551,7 @@
             "type": "text.vocab",
             "from": "advisor",
             "when": "fills the slot {element}",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "guidance.blueprint.structure",
@@ -664,9 +560,7 @@
             "type": "text.vocab",
             "from": "advisor",
             "when": "fills the slot {element}",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "guidance.chapters.board",
@@ -677,9 +571,7 @@
             "locked_for": [
               "free"
             ],
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "guidance.chapters.board",
@@ -691,9 +583,7 @@
               "free"
             ],
             "when": "fills the slot for {el}",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "guidance.chapters.board",
@@ -705,9 +595,7 @@
               "free"
             ],
             "when": "fills the slot for {el} and {g}",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "guidance.chapters.board",
@@ -719,9 +607,7 @@
               "free"
             ],
             "when": "fills the slot for {el}",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "guidance.chapters.board",
@@ -730,9 +616,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "fills the slot for the element",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "guidance.chapters.board",
@@ -744,9 +628,7 @@
               "free"
             ],
             "when": "fills the slot for {el}",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "guidance.chapters.board",
@@ -755,9 +637,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "fills the slot for the year's element",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "guidance.chapters.chapter",
@@ -766,9 +646,7 @@
             "type": "text.vocab",
             "from": "free",
             "singleton": true,
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "guidance.chapters.chapter",
@@ -779,9 +657,7 @@
             "locked_for": [
               "free"
             ],
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "guidance.chapters.chapter",
@@ -793,9 +669,7 @@
               "free"
             ],
             "when": "fills the slot for {el}",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "guidance.chapters.chapter",
@@ -807,9 +681,7 @@
               "free"
             ],
             "when": "fills the slot for {el} and {g}",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "guidance.chapters.chapter",
@@ -821,9 +693,7 @@
               "free"
             ],
             "when": "fills the slot for {el}",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "guidance.chapters.chapter",
@@ -832,9 +702,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "fills the slot for the element",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "guidance.chapters.decade",
@@ -847,9 +715,7 @@
               "seeker"
             ],
             "when": "fills the slot for the year's element",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "guidance.chapters.decade",
@@ -862,9 +728,7 @@
               "seeker"
             ],
             "when": "fills the slot for the new decade's element",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "guidance.chapters.decade",
@@ -876,9 +740,7 @@
               "free"
             ],
             "when": "fills the slot for {el}",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "guidance.chapters.decade",
@@ -890,9 +752,7 @@
               "free"
             ],
             "when": "fills the slot for {el}",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "guidance.chapters.decade",
@@ -904,9 +764,7 @@
               "free"
             ],
             "when": "fills the slot for {el}",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "guidance.chapters.decade",
@@ -915,9 +773,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "fills the slot for the year's element",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "guidance.chapters.decade",
@@ -930,9 +786,7 @@
               "seeker"
             ],
             "when": "fills the slot for {el}",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "guidance.chapters.decade",
@@ -944,9 +798,7 @@
               "free"
             ],
             "singleton": true,
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "guidance.chapters.decade",
@@ -958,9 +810,7 @@
               "free"
             ],
             "when": "fills the slot for the element",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "guidance.chapters.decade",
@@ -969,9 +819,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "fills the slot for the element",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "guidance.chapters.decade",
@@ -983,9 +831,7 @@
               "free"
             ],
             "when": "fills the slot for {el}",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "guidance.chapters.decade",
@@ -997,9 +843,7 @@
               "free"
             ],
             "when": "fills the slot for {el} and {g}",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "guidance.chapters.decade",
@@ -1010,9 +854,7 @@
             "locked_for": [
               "free"
             ],
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "guidance.chapters.gap",
@@ -1021,9 +863,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "fills the slot for the element",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "guidance.chapters.gap",
@@ -1035,9 +875,7 @@
               "free"
             ],
             "when": "fills the slot for {el}",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "guidance.chapters.open",
@@ -1047,9 +885,7 @@
             "from": "free",
             "singleton": true,
             "when": "fills the slot for the chapter's and the decade's element",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "guidance.chapters.open",
@@ -1058,9 +894,7 @@
             "type": "text.vocab",
             "from": "free",
             "singleton": true,
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "guidance.chapters.sections",
@@ -1069,9 +903,7 @@
             "type": "text.vocab",
             "from": "seeker",
             "when": "fills the slot for {el}",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "guidance.chapters.sections",
@@ -1080,9 +912,7 @@
             "type": "text.vocab",
             "from": "seeker",
             "when": "fills the slot for the year's element",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "guidance.chapters.sections",
@@ -1091,9 +921,7 @@
             "type": "text.vocab",
             "from": "seeker",
             "when": "fills the slot for {el}",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "guidance.chapters.sections",
@@ -1102,9 +930,7 @@
             "type": "text.vocab",
             "from": "seeker",
             "singleton": true,
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "guidance.chapters.sections",
@@ -1113,9 +939,7 @@
             "type": "text.vocab",
             "from": "seeker",
             "when": "fills the slot for the element",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "guidance.chapters.sections",
@@ -1123,9 +947,7 @@
             "shown": "Underneath heading of the chapter - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
             "type": "text.vocab",
             "from": "seeker",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "guidance.chapters.sections",
@@ -1134,9 +956,7 @@
             "type": "text.vocab",
             "from": "seeker",
             "when": "fills the slot for {el}",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "guidance.chapters.sections",
@@ -1145,9 +965,7 @@
             "type": "text.vocab",
             "from": "seeker",
             "when": "fills the slot for {el} and {g}",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "guidance.chapters.years",
@@ -1156,9 +974,7 @@
             "type": "text.vocab",
             "from": "advisor",
             "when": "fills the slot for the year's element",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "guidance.chapters.years",
@@ -1167,9 +983,7 @@
             "type": "text.vocab",
             "from": "advisor",
             "when": "fills the slot for the new decade's element",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "guidance.chapters.years",
@@ -1178,9 +992,7 @@
             "type": "text.vocab",
             "from": "advisor",
             "when": "fills the slot for {el}",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "codex.entry",
@@ -1190,9 +1002,7 @@
             "from": "free",
             "singleton": true,
             "when": "the element names",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "codex.hub",
@@ -1202,9 +1012,7 @@
             "from": "free",
             "singleton": true,
             "when": "the element names",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "almanac.day",
@@ -1213,9 +1021,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "the element of the day's stem",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "almanac.day",
@@ -1224,9 +1030,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "slot {el}: the element of the period",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "almanac.day.cond.open",
@@ -1235,9 +1039,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "the element of the day's stem",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "almanac.day.cond.why.1",
@@ -1246,9 +1048,7 @@
             "type": "text.vocab",
             "from": "advisor",
             "when": "slot: the Day Master's element",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "almanac.day.cond.why.2",
@@ -1257,9 +1057,7 @@
             "type": "text.vocab",
             "from": "advisor",
             "when": "slot: the Day Master's element",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "almanac.day.sits.lands",
@@ -1268,9 +1066,7 @@
             "type": "text.vocab",
             "from": "seeker",
             "when": "the element of the day's stem",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "almanac.day.sits.open",
@@ -1279,9 +1075,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "the element of the day's stem",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "almanac.day.sits.week",
@@ -1290,9 +1084,7 @@
             "type": "text.vocab",
             "from": "seeker",
             "when": "the element of the day's stem",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "almanac.day.sits.week",
@@ -1304,9 +1096,7 @@
               "seeker"
             ],
             "when": "slot {el}: the element of the period",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "almanac.day.sits.work.energy",
@@ -1315,9 +1105,7 @@
             "type": "text.vocab",
             "from": "advisor",
             "when": "slots: the element of the stem and of the branch",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "almanac.day.sits.work.energy",
@@ -1326,9 +1114,7 @@
             "type": "text.vocab",
             "from": "advisor",
             "when": "slot {el}",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "almanac.day.sits.work.energy",
@@ -1337,9 +1123,7 @@
             "type": "text.vocab",
             "from": "advisor",
             "when": "slots {g} and {e}",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "almanac.day.sits.work.land",
@@ -1348,9 +1132,7 @@
             "type": "text.vocab",
             "from": "advisor",
             "when": "slots: the two elements",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "almanac.hub",
@@ -1359,9 +1141,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "the element of the day's stem",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "almanac.hub",
@@ -1370,9 +1150,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "slot {el}: the element of the period",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "almanac.hub",
@@ -1381,9 +1159,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "slot {el}: the element of the period",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "almanac.hub",
@@ -1392,9 +1168,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "the element of the year's stem",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "almanac.hub",
@@ -1403,9 +1177,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "slot {el}: the element of the period",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "almanac.month",
@@ -1414,9 +1186,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "the element of the month's stem",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "almanac.month",
@@ -1425,9 +1195,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "slot {el}: the element of the period",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "almanac.month.lands.open",
@@ -1436,9 +1204,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "the element of the month's stem",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "almanac.month.sits.behind",
@@ -1447,9 +1213,7 @@
             "type": "text.vocab",
             "from": "seeker",
             "when": "the element of the month's stem",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "almanac.month.sits.behind",
@@ -1458,9 +1222,7 @@
             "type": "text.vocab",
             "from": "seeker",
             "when": "slot {el}: the element of the period",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "almanac.month.sits.open",
@@ -1469,9 +1231,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "the element of the month's stem",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "almanac.month.sits.work.energy",
@@ -1480,9 +1240,7 @@
             "type": "text.vocab",
             "from": "advisor",
             "when": "slots: the element of the stem and of the branch",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "almanac.month.sits.work.energy",
@@ -1491,9 +1249,7 @@
             "type": "text.vocab",
             "from": "advisor",
             "when": "slot {el}",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "almanac.month.sits.work.energy",
@@ -1502,9 +1258,7 @@
             "type": "text.vocab",
             "from": "advisor",
             "when": "slots {g} and {e}",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "almanac.month.sits.work.five",
@@ -1513,9 +1267,7 @@
             "type": "text.vocab",
             "from": "advisor",
             "when": "slots: the elements asked for",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "almanac.month.sits.work.land",
@@ -1524,9 +1276,7 @@
             "type": "text.vocab",
             "from": "advisor",
             "when": "slots: the two elements",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "almanac.year",
@@ -1534,9 +1284,7 @@
             "shown": "Energy tile: function line - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
             "type": "text.vocab",
             "from": "free",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "almanac.year.unwritten",
@@ -1544,9 +1292,7 @@
             "shown": "Function line - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
             "type": "text.vocab",
             "from": "free",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "almanac.year.energy.open",
@@ -1554,9 +1300,7 @@
             "shown": "Function line - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
             "type": "text.vocab",
             "from": "free",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "almanac.year.energy.portrait",
@@ -1565,9 +1309,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "the slots {dm} and {top}",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "almanac.year.zodiac.months",
@@ -1575,9 +1317,7 @@
             "shown": "What lies ahead: line - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
             "type": "text.vocab",
             "from": "advisor",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "compat.door",
@@ -1587,9 +1327,7 @@
             "from": "free",
             "singleton": true,
             "when": "slot {El}: the element the chart needs",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "compat.fit.open",
@@ -1598,9 +1336,7 @@
             "type": "text.template",
             "from": "free",
             "when": "the elements of the two Day Masters",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "compat.fit.reading",
@@ -1609,9 +1345,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "slots {You} and {They}: the two elements",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "compat.meas.open",
@@ -1620,9 +1354,7 @@
             "type": "text.template",
             "from": "free",
             "when": "the elements of the two Day Masters",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "compat.reveal",
@@ -1631,9 +1363,7 @@
             "type": "text.template",
             "from": "free",
             "when": "the elements of the two Day Masters",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           }
         ]
       }

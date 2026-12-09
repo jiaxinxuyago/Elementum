@@ -28,10 +28,10 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `almanac.day`: Tile "Your condition": headline - code.dayMetrics.labels - DAY_MEASURE × 5 (text.vocab, from free, NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION). When: slots: the measure that runs highest and the one that runs lowest
-- `almanac.day.cond.measures`: Measure: name - code.dayMetrics.labels - DAY_MEASURE × 5 (text.vocab, from free, NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION)
-- `almanac.day.cond.measures`: Measure: where it stands, in words - code.dayMetrics.labels - DAY_MEASURE × 5 (text.vocab, from free, NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION). When: slot: the end the thread leans to
-- `almanac.day.cond.open`: Headline of the condition - code.dayMetrics.labels - DAY_MEASURE × 5 (text.vocab, from free, NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION). When: slots: the measure that runs highest and the one that runs lowest
+- `almanac.day`: Tile "Your condition": headline - code.dayMetrics.labels - DAY_MEASURE × 5 (text.vocab, from free, NEW_AXIS, SPECIAL_FAMILY). When: slots: the measure that runs highest and the one that runs lowest
+- `almanac.day.cond.measures`: Measure: name - code.dayMetrics.labels - DAY_MEASURE × 5 (text.vocab, from free, NEW_AXIS, SPECIAL_FAMILY)
+- `almanac.day.cond.measures`: Measure: where it stands, in words - code.dayMetrics.labels - DAY_MEASURE × 5 (text.vocab, from free, NEW_AXIS, SPECIAL_FAMILY). When: slot: the end the thread leans to
+- `almanac.day.cond.open`: Headline of the condition - code.dayMetrics.labels - DAY_MEASURE × 5 (text.vocab, from free, NEW_AXIS, SPECIAL_FAMILY). When: slots: the measure that runs highest and the one that runs lowest
 
 ## Members of DAY_MEASURE × 5
 

@@ -41,9 +41,7 @@
       "shown": "Bond: label - code.depthResolve.bond_label - BOND × 6",
       "type": "text.template",
       "from": "advisor",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     }
   ],
   "axis": {

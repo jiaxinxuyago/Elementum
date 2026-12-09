@@ -51,8 +51,7 @@
       "type": "text.vocab",
       "from": "seeker",
       "flags": [
-        "SPECIAL_FAMILY",
-        "NOT_IN_STATION"
+        "SPECIAL_FAMILY"
       ]
     }
   ],

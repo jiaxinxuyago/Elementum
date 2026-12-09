@@ -57,8 +57,7 @@
       "flags": [
         "NEW_AXIS",
         "SPECIAL_FAMILY",
-        "COUNT_UNPROVEN",
-        "NOT_IN_STATION"
+        "COUNT_UNPROVEN"
       ]
     },
     {
@@ -70,8 +69,7 @@
       "flags": [
         "NEW_AXIS",
         "SPECIAL_FAMILY",
-        "COUNT_UNPROVEN",
-        "NOT_IN_STATION"
+        "COUNT_UNPROVEN"
       ]
     }
   ],

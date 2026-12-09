@@ -28,8 +28,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `compat.meas.behind`: Facts each measure was read from - code.compatMetrics.facts - PAIR_MEASURE × 7 (text.template, from advisor, NEW_AXIS, SPECIAL_FAMILY, COUNT_UNPROVEN, NOT_IN_STATION)
-- `compat.meas.measure`: Measure: its line - code.compatMetrics.facts - PAIR_MEASURE × 7 (text.reading, from free, NEW_AXIS, SPECIAL_FAMILY, COUNT_UNPROVEN, NOT_IN_STATION). When: today: the first fact of the measure that speaks of the two lives and not of the system (plainFact, CompatB1.jsx:90). A level only
+- `compat.meas.behind`: Facts each measure was read from - code.compatMetrics.facts - PAIR_MEASURE × 7 (text.template, from advisor, NEW_AXIS, SPECIAL_FAMILY, COUNT_UNPROVEN)
+- `compat.meas.measure`: Measure: its line - code.compatMetrics.facts - PAIR_MEASURE × 7 (text.reading, from free, NEW_AXIS, SPECIAL_FAMILY, COUNT_UNPROVEN). When: today: the first fact of the measure that speaks of the two lives and not of the system (plainFact, CompatB1.jsx:90). A level only
 
 ## Members of PAIR_MEASURE × 7
 

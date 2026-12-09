@@ -28,7 +28,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `guidance.blueprint.structure`: Structure state - code.depthResolve.statusLabel - STRUCTURE_STATUS × 3 (text.reading, from advisor, NOT_IN_STATION)
+- `guidance.blueprint.structure`: Structure state - code.depthResolve.statusLabel - STRUCTURE_STATUS × 3 (text.reading, from advisor)
 
 ## Members of STRUCTURE_STATUS × 3
 

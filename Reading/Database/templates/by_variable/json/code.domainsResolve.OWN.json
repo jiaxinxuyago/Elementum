@@ -44,9 +44,7 @@
       "shown": "Closing note - code.domainsResolve.OWN - DOMAIN × 8",
       "type": "text.vocab",
       "from": "free",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.domain.locked",
@@ -54,9 +52,7 @@
       "shown": "Closing note - code.domainsResolve.OWN - DOMAIN × 8",
       "type": "text.vocab",
       "from": "free",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.domain.seats",
@@ -64,9 +60,7 @@
       "shown": "Closing note - code.domainsResolve.OWN - DOMAIN × 8",
       "type": "text.vocab",
       "from": "seeker",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     }
   ],
   "axis": {

@@ -45,9 +45,7 @@
       "shown": "Decade label - code.chaptersResolve.decade_label - TEMPLATED × 1",
       "type": "text.template",
       "from": "free",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.chapters.chapter",
@@ -55,9 +53,7 @@
       "shown": "Decade label - code.chaptersResolve.decade_label - TEMPLATED × 1",
       "type": "text.template",
       "from": "free",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.chapters.decade",
@@ -65,9 +61,7 @@
       "shown": "Decade label - code.chaptersResolve.decade_label - TEMPLATED × 1",
       "type": "text.template",
       "from": "free",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.chapters.gap",
@@ -75,9 +69,7 @@
       "shown": "Decade label - code.chaptersResolve.decade_label - TEMPLATED × 1",
       "type": "text.template",
       "from": "free",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     }
   ],
   "axis": {

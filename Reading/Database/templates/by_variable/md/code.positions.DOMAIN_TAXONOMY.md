@@ -28,42 +28,42 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `reading.dm.type`: Next card: claim of the Domains reading - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from free, NOT_IN_STATION). When: fills the one or two parts of life
-- `guidance.chapters.board`: Where it lands board: part-of-life names - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from free, all shown, NOT_IN_STATION)
-- `guidance.domain.decade`: Back row: the domain name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from advisor, NOT_IN_STATION). When: fills the slot {domain}
-- `guidance.domain.decade`: Empty tab line - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from advisor, NOT_IN_STATION). When: fills the slot {domain}
-- `guidance.domain.how`: Back row: the domain name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from free, NOT_IN_STATION). When: fills the slot {domain}
-- `guidance.domain.how`: Seats heading - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from free, NOT_IN_STATION). When: fills the slot {domain}
-- `guidance.domain.how`: Door to Life Chapters - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from free, NOT_IN_STATION). When: fills the slot {domain}
-- `guidance.domain.locked`: Back row: the domain name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from free, NOT_IN_STATION). When: fills the slot {domain}
-- `guidance.domain.locked`: Lock line - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from free, NOT_IN_STATION). When: fills the slot {domain}
-- `guidance.domain.locked`: Seats heading - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from free, NOT_IN_STATION). When: fills the slot {domain}
-- `guidance.domain.locked`: Door to Life Chapters - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from free, NOT_IN_STATION). When: fills the slot {domain}
-- `guidance.domain.open`: Back row: the domain name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from free, NOT_IN_STATION). When: fills the slot {domain}
-- `guidance.domain.open`: Eyebrow: the domain name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from free, NOT_IN_STATION). When: fills the slot {domain}
-- `guidance.domain.open`: Intro: how many seats rule it and where - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from free, NOT_IN_STATION). When: fills the slot {domain}
-- `guidance.domain.seats`: Back row: the domain name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from seeker, NOT_IN_STATION). When: fills the slot {domain}
-- `guidance.domain.seats`: Seats heading - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from seeker, NOT_IN_STATION). When: fills the slot {domain}
-- `guidance.domain.seats`: Gap row - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from seeker, NOT_IN_STATION). When: fills the slot {domain}
-- `guidance.domain.seats`: Door to Life Chapters - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from seeker, NOT_IN_STATION). When: fills the slot {domain}
-- `guidance.domain.year`: Back row: the domain name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from advisor, NOT_IN_STATION). When: fills the slot {domain}
-- `guidance.domain.year`: Empty tab line - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from advisor, NOT_IN_STATION). When: fills the slot {domain}
-- `guidance.domains`: Scroll: domain name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from free, NOT_IN_STATION)
-- `guidance.domains`: Scroll: read button - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from free, NOT_IN_STATION). When: fills the slot {domain}
-- `guidance.hub`: Scene headline - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from free, singleton, NOT_IN_STATION). When: Domains: the one or two domain names
-- `almanac.day.sits.lands`: Top two parts of life: name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from seeker, NOT_IN_STATION)
-- `almanac.day.sits.lands`: The other parts of life, named in a line - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from seeker, NOT_IN_STATION). When: slots: the names of the parts of life
-- `almanac.month`: Tile "Where it lands": headline - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from free, NOT_IN_STATION). When: slots: the one or two parts of life that carry the most weight
-- `almanac.month`: Tile "Where it lands": name of each part of life - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from free, NOT_IN_STATION)
-- `almanac.month.lands.domains`: Part of life: name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from seeker, NOT_IN_STATION)
-- `almanac.month.lands.domains`: The other parts of life, named in a line - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from seeker, NOT_IN_STATION). When: slots: the names of the parts of life
-- `almanac.month.lands.open`: Headline of where the month lands - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from free, NOT_IN_STATION). When: slots: the one or two parts of life that carry the most weight
-- `almanac.month.lands.open`: Six parts of life: name of each part of life - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from free, NOT_IN_STATION)
-- `almanac.year`: Measures tile: part of life name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from free, NOT_IN_STATION)
-- `almanac.year.measures.domain`: Part guide: parts of life - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from seeker, NOT_IN_STATION)
-- `almanac.year.measures.open`: Six strokes: part of life name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from free, NOT_IN_STATION)
-- `almanac.year.measures.open`: Other parts list: part of life name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from seeker, NOT_IN_STATION)
-- `almanac.year.measures.open`: Quiet and also touched line - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from seeker, NOT_IN_STATION)
+- `reading.dm.type`: Next card: claim of the Domains reading - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from free). When: fills the one or two parts of life
+- `guidance.chapters.board`: Where it lands board: part-of-life names - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from free, all shown)
+- `guidance.domain.decade`: Back row: the domain name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from advisor). When: fills the slot {domain}
+- `guidance.domain.decade`: Empty tab line - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from advisor). When: fills the slot {domain}
+- `guidance.domain.how`: Back row: the domain name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from free). When: fills the slot {domain}
+- `guidance.domain.how`: Seats heading - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from free). When: fills the slot {domain}
+- `guidance.domain.how`: Door to Life Chapters - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from free). When: fills the slot {domain}
+- `guidance.domain.locked`: Back row: the domain name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from free). When: fills the slot {domain}
+- `guidance.domain.locked`: Lock line - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from free). When: fills the slot {domain}
+- `guidance.domain.locked`: Seats heading - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from free). When: fills the slot {domain}
+- `guidance.domain.locked`: Door to Life Chapters - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from free). When: fills the slot {domain}
+- `guidance.domain.open`: Back row: the domain name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from free). When: fills the slot {domain}
+- `guidance.domain.open`: Eyebrow: the domain name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from free). When: fills the slot {domain}
+- `guidance.domain.open`: Intro: how many seats rule it and where - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from free). When: fills the slot {domain}
+- `guidance.domain.seats`: Back row: the domain name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from seeker). When: fills the slot {domain}
+- `guidance.domain.seats`: Seats heading - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from seeker). When: fills the slot {domain}
+- `guidance.domain.seats`: Gap row - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from seeker). When: fills the slot {domain}
+- `guidance.domain.seats`: Door to Life Chapters - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from seeker). When: fills the slot {domain}
+- `guidance.domain.year`: Back row: the domain name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from advisor). When: fills the slot {domain}
+- `guidance.domain.year`: Empty tab line - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from advisor). When: fills the slot {domain}
+- `guidance.domains`: Scroll: domain name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from free)
+- `guidance.domains`: Scroll: read button - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from free). When: fills the slot {domain}
+- `guidance.hub`: Scene headline - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from free, singleton). When: Domains: the one or two domain names
+- `almanac.day.sits.lands`: Top two parts of life: name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from seeker)
+- `almanac.day.sits.lands`: The other parts of life, named in a line - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from seeker). When: slots: the names of the parts of life
+- `almanac.month`: Tile "Where it lands": headline - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from free). When: slots: the one or two parts of life that carry the most weight
+- `almanac.month`: Tile "Where it lands": name of each part of life - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from free)
+- `almanac.month.lands.domains`: Part of life: name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from seeker)
+- `almanac.month.lands.domains`: The other parts of life, named in a line - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from seeker). When: slots: the names of the parts of life
+- `almanac.month.lands.open`: Headline of where the month lands - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from free). When: slots: the one or two parts of life that carry the most weight
+- `almanac.month.lands.open`: Six parts of life: name of each part of life - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from free)
+- `almanac.year`: Measures tile: part of life name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from free)
+- `almanac.year.measures.domain`: Part guide: parts of life - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from seeker)
+- `almanac.year.measures.open`: Six strokes: part of life name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from free)
+- `almanac.year.measures.open`: Other parts list: part of life name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from seeker)
+- `almanac.year.measures.open`: Quiet and also touched line - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 (text.vocab, from seeker)
 
 ## Members of DOMAIN × 8
 

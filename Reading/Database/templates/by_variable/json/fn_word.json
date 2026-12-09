@@ -47,9 +47,7 @@
             "type": "text.vocab",
             "from": "free",
             "singleton": true,
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           }
         ]
       }

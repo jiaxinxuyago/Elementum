@@ -77,9 +77,7 @@
             "shown": "Energy kicker: element and its function - code.k2.K2_FUNCTIONS - FAMILY × 5",
             "type": "text.vocab",
             "from": "free",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "revelation.story.energy",
@@ -88,9 +86,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "fills the slot for the function",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "revelation.story.model",
@@ -98,9 +94,7 @@
             "shown": "Energy row: element and its function - code.k2.K2_FUNCTIONS - FAMILY × 5",
             "type": "text.vocab",
             "from": "free",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "revelation.story.rx",
@@ -110,9 +104,7 @@
             "from": "free",
             "singleton": true,
             "when": "fills {Fn}, the function the chart holds most of",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "revelation.story.rx",
@@ -121,9 +113,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "fills {Mode}",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.catalogue",
@@ -133,9 +123,7 @@
             "from": "free",
             "singleton": true,
             "when": "fills {Fn}, the function the chart holds most of",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.catalogue",
@@ -144,9 +132,7 @@
             "type": "text.vocab",
             "from": "free",
             "singleton": true,
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.catalogue",
@@ -155,9 +141,7 @@
             "type": "text.vocab",
             "from": "free",
             "singleton": true,
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.daymaster.five",
@@ -165,9 +149,7 @@
             "shown": "Energy row: element and its function - code.k2.K2_FUNCTIONS - FAMILY × 5",
             "type": "text.vocab",
             "from": "free",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.daymaster.type",
@@ -177,9 +159,7 @@
             "from": "free",
             "singleton": true,
             "when": "fills {Fn}",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.daymaster.type",
@@ -188,9 +168,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "fills {Mode}",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.daymaster.type",
@@ -199,9 +177,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "fills {Fn}",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.dm.energies",
@@ -210,9 +186,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "when the condition has no reading: the function names of the rows",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.dm.energies",
@@ -221,9 +195,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "fills {Function}",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.dm.energies",
@@ -232,9 +204,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "fills the function",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.dm.run",
@@ -242,9 +212,7 @@
             "shown": "Gauge: function names of each side - code.k2.K2_FUNCTIONS - FAMILY × 5",
             "type": "text.vocab",
             "from": "free",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.dm.type",
@@ -254,9 +222,7 @@
             "from": "free",
             "singleton": true,
             "when": "fills {Fn}",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.dm.type",
@@ -265,9 +231,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "fills {Mode}",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.dm.type",
@@ -276,9 +240,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "fills {Fn}",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.energy",
@@ -288,9 +250,7 @@
             "from": "free",
             "singleton": true,
             "when": "fills the function",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.energy.fn.measures",
@@ -298,9 +258,7 @@
             "shown": "Heading: the function name - code.k2.K2_FUNCTIONS - FAMILY × 5",
             "type": "text.vocab",
             "from": "free",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.energy.fn.open",
@@ -310,9 +268,7 @@
             "from": "free",
             "singleton": true,
             "when": "fills the function",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.energy.own.why",
@@ -321,9 +277,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "fills the function",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.share",
@@ -332,9 +286,7 @@
             "type": "text.vocab",
             "from": "free",
             "singleton": true,
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.sheet",
@@ -343,9 +295,7 @@
             "type": "text.vocab",
             "from": "free",
             "singleton": true,
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.sheet",
@@ -354,9 +304,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "fills the function",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.sheet",
@@ -365,9 +313,7 @@
             "type": "text.vocab",
             "from": "free",
             "singleton": true,
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "reading.sheet",
@@ -375,9 +321,7 @@
             "shown": "Button: read the function's energy - code.k2.K2_FUNCTIONS - FAMILY × 5",
             "type": "text.vocab",
             "from": "free",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "guidance.chapters.board",
@@ -388,9 +332,7 @@
             "locked_for": [
               "free"
             ],
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "guidance.chapters.board",
@@ -398,9 +340,7 @@
             "shown": "Decade label - code.k2.K2_FUNCTIONS - FAMILY × 5",
             "type": "text.vocab",
             "from": "free",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "guidance.chapters.chapter",
@@ -409,9 +349,7 @@
             "type": "text.vocab",
             "from": "free",
             "singleton": true,
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "guidance.chapters.chapter",
@@ -422,9 +360,7 @@
             "locked_for": [
               "free"
             ],
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "guidance.chapters.chapter",
@@ -432,9 +368,7 @@
             "shown": "Decade label - code.k2.K2_FUNCTIONS - FAMILY × 5",
             "type": "text.vocab",
             "from": "free",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "guidance.chapters.decade",
@@ -446,9 +380,7 @@
               "free",
               "seeker"
             ],
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "guidance.chapters.decade",
@@ -460,9 +392,7 @@
               "free"
             ],
             "singleton": true,
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "guidance.chapters.decade",
@@ -470,9 +400,7 @@
             "shown": "Decade label - code.k2.K2_FUNCTIONS - FAMILY × 5",
             "type": "text.vocab",
             "from": "free",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "guidance.chapters.gap",
@@ -480,9 +408,7 @@
             "shown": "Decade label - code.k2.K2_FUNCTIONS - FAMILY × 5",
             "type": "text.vocab",
             "from": "free",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "guidance.chapters.sections",
@@ -491,9 +417,7 @@
             "type": "text.vocab",
             "from": "seeker",
             "singleton": true,
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "guidance.chapters.sections",
@@ -501,9 +425,7 @@
             "shown": "Underneath heading of the chapter - code.k2.K2_FUNCTIONS - FAMILY × 5",
             "type": "text.vocab",
             "from": "seeker",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "guidance.chapters.years",
@@ -511,9 +433,7 @@
             "shown": "Year card: function - code.k2.K2_FUNCTIONS - FAMILY × 5",
             "type": "text.vocab",
             "from": "advisor",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "almanac.day",
@@ -522,9 +442,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "the last word: the function the period stem belongs to",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "almanac.day.sits.open",
@@ -533,9 +451,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "slot {fn}: the function of the period's energy",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "almanac.day.sits.work.energy",
@@ -544,9 +460,7 @@
             "type": "text.vocab",
             "from": "advisor",
             "when": "slot: the function the element is to the Day Master",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "almanac.hub",
@@ -555,9 +469,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "the last word: the function the period stem belongs to",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "almanac.hub",
@@ -566,9 +478,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "the last word: the function the period stem belongs to",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "almanac.hub",
@@ -577,9 +487,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "the last word: the function the period stem belongs to",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "almanac.month",
@@ -588,9 +496,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "the last word: the function the period stem belongs to",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "almanac.month.sits.open",
@@ -599,9 +505,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "slot {fn}: the function of the period's energy",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "almanac.month.sits.work.energy",
@@ -610,9 +514,7 @@
             "type": "text.vocab",
             "from": "advisor",
             "when": "slot: the function the element is to the Day Master",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "almanac.year",
@@ -620,9 +522,7 @@
             "shown": "Energy tile: function line - code.k2.K2_FUNCTIONS - FAMILY × 5",
             "type": "text.vocab",
             "from": "free",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "almanac.year",
@@ -631,9 +531,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "the third word: the function of the year stem",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "almanac.year.unwritten",
@@ -641,9 +539,7 @@
             "shown": "Function line - code.k2.K2_FUNCTIONS - FAMILY × 5",
             "type": "text.vocab",
             "from": "free",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "almanac.year.energy.open",
@@ -651,9 +547,7 @@
             "shown": "Function line - code.k2.K2_FUNCTIONS - FAMILY × 5",
             "type": "text.vocab",
             "from": "free",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           },
           {
             "page": "almanac.year.energy.open",
@@ -662,9 +556,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "the third word: the function of the year stem",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           }
         ]
       }

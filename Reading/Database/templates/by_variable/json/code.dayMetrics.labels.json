@@ -50,8 +50,7 @@
       "when": "slots: the measure that runs highest and the one that runs lowest",
       "flags": [
         "NEW_AXIS",
-        "SPECIAL_FAMILY",
-        "NOT_IN_STATION"
+        "SPECIAL_FAMILY"
       ]
     },
     {
@@ -62,8 +61,7 @@
       "from": "free",
       "flags": [
         "NEW_AXIS",
-        "SPECIAL_FAMILY",
-        "NOT_IN_STATION"
+        "SPECIAL_FAMILY"
       ]
     },
     {
@@ -75,8 +73,7 @@
       "when": "slot: the end the thread leans to",
       "flags": [
         "NEW_AXIS",
-        "SPECIAL_FAMILY",
-        "NOT_IN_STATION"
+        "SPECIAL_FAMILY"
       ]
     },
     {
@@ -88,8 +85,7 @@
       "when": "slots: the measure that runs highest and the one that runs lowest",
       "flags": [
         "NEW_AXIS",
-        "SPECIAL_FAMILY",
-        "NOT_IN_STATION"
+        "SPECIAL_FAMILY"
       ]
     }
   ],

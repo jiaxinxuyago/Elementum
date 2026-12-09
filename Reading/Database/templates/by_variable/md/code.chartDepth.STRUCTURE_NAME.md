@@ -28,11 +28,11 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `guidance.blueprint.open`: Structure name - code.chartDepth.STRUCTURE_NAME - STRUCTURE × 11 (text.vocab, from free, singleton, NOT_IN_STATION)
-- `guidance.hub`: Blueprint scene: structure name in Chinese - code.chartDepth.STRUCTURE_NAME - STRUCTURE × 11 (text.vocab, from free, singleton, NOT_IN_STATION)
-- `guidance.hub`: Scene headline - code.chartDepth.STRUCTURE_NAME - STRUCTURE × 11 (text.vocab, from free, singleton, NOT_IN_STATION). When: Blueprint: "A {name} structure"
-- `guidance.stars.close`: Next card: headline of Your energy blueprint - code.chartDepth.STRUCTURE_NAME - STRUCTURE × 11 (text.vocab, from free, NOT_IN_STATION)
-- `guidance.stars.years`: Next card: headline of Your energy blueprint - code.chartDepth.STRUCTURE_NAME - STRUCTURE × 11 (text.vocab, from advisor, NOT_IN_STATION)
+- `guidance.blueprint.open`: Structure name - code.chartDepth.STRUCTURE_NAME - STRUCTURE × 11 (text.vocab, from free, singleton)
+- `guidance.hub`: Blueprint scene: structure name in Chinese - code.chartDepth.STRUCTURE_NAME - STRUCTURE × 11 (text.vocab, from free, singleton)
+- `guidance.hub`: Scene headline - code.chartDepth.STRUCTURE_NAME - STRUCTURE × 11 (text.vocab, from free, singleton). When: Blueprint: "A {name} structure"
+- `guidance.stars.close`: Next card: headline of Your energy blueprint - code.chartDepth.STRUCTURE_NAME - STRUCTURE × 11 (text.vocab, from free)
+- `guidance.stars.years`: Next card: headline of Your energy blueprint - code.chartDepth.STRUCTURE_NAME - STRUCTURE × 11 (text.vocab, from advisor)
 
 ## Members of STRUCTURE × 11
 

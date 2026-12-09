@@ -43,9 +43,7 @@
             "type": "text.vocab",
             "from": "advisor",
             "when": "today's best hours, by today's element",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           }
         ]
       }

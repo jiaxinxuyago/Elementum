@@ -28,9 +28,9 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `guidance.domain.how`: Closing note - code.domainsResolve.OWN - DOMAIN × 8 (text.vocab, from free, NOT_IN_STATION)
-- `guidance.domain.locked`: Closing note - code.domainsResolve.OWN - DOMAIN × 8 (text.vocab, from free, NOT_IN_STATION)
-- `guidance.domain.seats`: Closing note - code.domainsResolve.OWN - DOMAIN × 8 (text.vocab, from seeker, NOT_IN_STATION)
+- `guidance.domain.how`: Closing note - code.domainsResolve.OWN - DOMAIN × 8 (text.vocab, from free)
+- `guidance.domain.locked`: Closing note - code.domainsResolve.OWN - DOMAIN × 8 (text.vocab, from free)
+- `guidance.domain.seats`: Closing note - code.domainsResolve.OWN - DOMAIN × 8 (text.vocab, from seeker)
 
 ## Members of DOMAIN × 8
 

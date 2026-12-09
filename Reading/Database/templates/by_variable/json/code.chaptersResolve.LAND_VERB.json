@@ -51,8 +51,7 @@
         "seeker"
       ],
       "flags": [
-        "SPECIAL_FAMILY",
-        "NOT_IN_STATION"
+        "SPECIAL_FAMILY"
       ]
     },
     {
@@ -62,8 +61,7 @@
       "type": "text.vocab",
       "from": "advisor",
       "flags": [
-        "SPECIAL_FAMILY",
-        "NOT_IN_STATION"
+        "SPECIAL_FAMILY"
       ]
     },
     {
@@ -74,8 +72,7 @@
       "from": "advisor",
       "when": "the verb of the landing kind",
       "flags": [
-        "SPECIAL_FAMILY",
-        "NOT_IN_STATION"
+        "SPECIAL_FAMILY"
       ]
     },
     {
@@ -86,8 +83,7 @@
       "from": "advisor",
       "when": "the verb of the landing kind",
       "flags": [
-        "SPECIAL_FAMILY",
-        "NOT_IN_STATION"
+        "SPECIAL_FAMILY"
       ]
     }
   ],

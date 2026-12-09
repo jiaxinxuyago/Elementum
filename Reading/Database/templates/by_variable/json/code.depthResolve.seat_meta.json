@@ -46,9 +46,7 @@
       "shown": "Seat: chapter, ages and tense - code.depthResolve.seat_meta - TEMPLATED × 1",
       "type": "text.template",
       "from": "seeker",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.domain.locked",
@@ -56,9 +54,7 @@
       "shown": "Seat list: chapter, ages and tense - code.depthResolve.seat_meta - TEMPLATED × 1",
       "type": "text.template",
       "from": "free",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.domain.seats",
@@ -66,9 +62,7 @@
       "shown": "Seat: chapter, ages and tense - code.depthResolve.seat_meta - TEMPLATED × 1",
       "type": "text.template",
       "from": "seeker",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
+      "flags": []
     }
   ],
   "axis": {

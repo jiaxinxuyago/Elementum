@@ -28,10 +28,10 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `guidance.chapters.board`: Decade label - code.chaptersResolve.decade_label - TEMPLATED × 1 (text.template, from free, NOT_IN_STATION)
-- `guidance.chapters.chapter`: Decade label - code.chaptersResolve.decade_label - TEMPLATED × 1 (text.template, from free, NOT_IN_STATION)
-- `guidance.chapters.decade`: Decade label - code.chaptersResolve.decade_label - TEMPLATED × 1 (text.template, from free, NOT_IN_STATION)
-- `guidance.chapters.gap`: Decade label - code.chaptersResolve.decade_label - TEMPLATED × 1 (text.template, from free, NOT_IN_STATION)
+- `guidance.chapters.board`: Decade label - code.chaptersResolve.decade_label - TEMPLATED × 1 (text.template, from free)
+- `guidance.chapters.chapter`: Decade label - code.chaptersResolve.decade_label - TEMPLATED × 1 (text.template, from free)
+- `guidance.chapters.decade`: Decade label - code.chaptersResolve.decade_label - TEMPLATED × 1 (text.template, from free)
+- `guidance.chapters.gap`: Decade label - code.chaptersResolve.decade_label - TEMPLATED × 1 (text.template, from free)
 
 ## Members of TEMPLATED × 1
 

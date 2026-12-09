@@ -28,8 +28,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `guidance.domain.locked`: Seat list: name - code.depthResolve.gap_label - TEMPLATED × 1 (text.template, from free, NOT_IN_STATION). When: a gap row: its label only
-- `guidance.domain.seats`: Gap row - code.depthResolve.gap_label - TEMPLATED × 1 (text.reading, from seeker, NOT_IN_STATION)
+- `guidance.domain.locked`: Seat list: name - code.depthResolve.gap_label - TEMPLATED × 1 (text.template, from free). When: a gap row: its label only
+- `guidance.domain.seats`: Gap row - code.depthResolve.gap_label - TEMPLATED × 1 (text.reading, from seeker)
 
 ## Members of TEMPLATED × 1
 

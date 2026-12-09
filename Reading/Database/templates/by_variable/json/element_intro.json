@@ -43,9 +43,7 @@
             "type": "text.reading",
             "from": "advisor",
             "when": "the Day Master's element intro",
-            "flags": [
-              "NOT_IN_STATION"
-            ]
+            "flags": []
           }
         ]
       }

@@ -28,12 +28,12 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `codex.entry`: Entry title and sign - code.CodexScreen.ENTRIES - CODEX_ENTRY × 8 (text.reading, from free, all shown, SPECIAL_FAMILY, NOT_IN_STATION)
-- `codex.entry`: Entry definition - code.CodexScreen.ENTRIES - CODEX_ENTRY × 8 (text.reading, from free, SPECIAL_FAMILY, NOT_IN_STATION)
-- `codex.entry`: Entry explanation - code.CodexScreen.ENTRIES - CODEX_ENTRY × 8 (text.reading, from free, SPECIAL_FAMILY, NOT_IN_STATION)
-- `codex.hub`: Entry title and sign - code.CodexScreen.ENTRIES - CODEX_ENTRY × 8 (text.reading, from free, all shown, SPECIAL_FAMILY, NOT_IN_STATION)
-- `codex.hub`: Entry definition - code.CodexScreen.ENTRIES - CODEX_ENTRY × 8 (text.reading, from free, SPECIAL_FAMILY, NOT_IN_STATION)
-- `codex.hub`: Entry explanation - code.CodexScreen.ENTRIES - CODEX_ENTRY × 8 (text.reading, from free, SPECIAL_FAMILY, NOT_IN_STATION)
+- `codex.entry`: Entry title and sign - code.CodexScreen.ENTRIES - CODEX_ENTRY × 8 (text.reading, from free, all shown, SPECIAL_FAMILY)
+- `codex.entry`: Entry definition - code.CodexScreen.ENTRIES - CODEX_ENTRY × 8 (text.reading, from free, SPECIAL_FAMILY)
+- `codex.entry`: Entry explanation - code.CodexScreen.ENTRIES - CODEX_ENTRY × 8 (text.reading, from free, SPECIAL_FAMILY)
+- `codex.hub`: Entry title and sign - code.CodexScreen.ENTRIES - CODEX_ENTRY × 8 (text.reading, from free, all shown, SPECIAL_FAMILY)
+- `codex.hub`: Entry definition - code.CodexScreen.ENTRIES - CODEX_ENTRY × 8 (text.reading, from free, SPECIAL_FAMILY)
+- `codex.hub`: Entry explanation - code.CodexScreen.ENTRIES - CODEX_ENTRY × 8 (text.reading, from free, SPECIAL_FAMILY)
 
 ## Members of CODEX_ENTRY × 8
 

@@ -28,7 +28,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `almanac.year`: Zodiac tile: the animal of the year - code.yearSign.YEAR_ANIMAL - ANIMAL × 12 (text.vocab, from free, SPECIAL_FAMILY, NOT_IN_STATION)
+- `almanac.year`: Zodiac tile: the animal of the year - code.yearSign.YEAR_ANIMAL - ANIMAL × 12 (text.vocab, from free, SPECIAL_FAMILY)
 
 ## Members of ANIMAL × 12
 

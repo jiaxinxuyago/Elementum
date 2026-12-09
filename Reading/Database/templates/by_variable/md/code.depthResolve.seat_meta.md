@@ -28,9 +28,9 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `guidance.domain.how`: Seat: chapter, ages and tense - code.depthResolve.seat_meta - TEMPLATED × 1 (text.template, from seeker, NOT_IN_STATION)
-- `guidance.domain.locked`: Seat list: chapter, ages and tense - code.depthResolve.seat_meta - TEMPLATED × 1 (text.template, from free, NOT_IN_STATION)
-- `guidance.domain.seats`: Seat: chapter, ages and tense - code.depthResolve.seat_meta - TEMPLATED × 1 (text.template, from seeker, NOT_IN_STATION)
+- `guidance.domain.how`: Seat: chapter, ages and tense - code.depthResolve.seat_meta - TEMPLATED × 1 (text.template, from seeker)
+- `guidance.domain.locked`: Seat list: chapter, ages and tense - code.depthResolve.seat_meta - TEMPLATED × 1 (text.template, from free)
+- `guidance.domain.seats`: Seat: chapter, ages and tense - code.depthResolve.seat_meta - TEMPLATED × 1 (text.template, from seeker)
 
 ## Members of TEMPLATED × 1
 

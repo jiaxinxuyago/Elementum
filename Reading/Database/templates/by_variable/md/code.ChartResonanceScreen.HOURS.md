@@ -28,9 +28,9 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `profile.hour.result`: Found hour: branch character - code.ChartResonanceScreen.HOURS - BRANCH × 12 (text.vocab, from free, NOT_IN_STATION)
-- `profile.hour.result`: Found hour: clock window - code.ChartResonanceScreen.HOURS - BRANCH × 12 (text.vocab, from free, NOT_IN_STATION)
-- `profile.hour.result`: Runner chips - code.ChartResonanceScreen.HOURS - BRANCH × 12 (text.vocab, from free, NOT_IN_STATION)
+- `profile.hour.result`: Found hour: branch character - code.ChartResonanceScreen.HOURS - BRANCH × 12 (text.vocab, from free)
+- `profile.hour.result`: Found hour: clock window - code.ChartResonanceScreen.HOURS - BRANCH × 12 (text.vocab, from free)
+- `profile.hour.result`: Runner chips - code.ChartResonanceScreen.HOURS - BRANCH × 12 (text.vocab, from free)
 
 ## Members of BRANCH × 12
 

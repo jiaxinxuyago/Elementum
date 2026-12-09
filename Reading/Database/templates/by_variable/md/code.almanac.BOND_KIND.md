@@ -28,7 +28,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `almanac.year.measures.domain`: Landing heading: classical name - code.almanac.BOND_KIND - EVENT_KIND × 6 (text.vocab, from seeker, SPECIAL_FAMILY, NOT_IN_STATION)
+- `almanac.year.measures.domain`: Landing heading: classical name - code.almanac.BOND_KIND - EVENT_KIND × 6 (text.vocab, from seeker, SPECIAL_FAMILY)
 
 ## Members of EVENT_KIND × 6
 
