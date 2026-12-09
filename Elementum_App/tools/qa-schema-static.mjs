@@ -768,6 +768,10 @@ function textFault(reSrc, file, pageId) {
     const other = [...IDX.texts].find(([, list]) => list.some((x) => squash(x).length <= LABEL && re.test(flat(x))));
     if (hit(allTexts())) { allow('elsewhere', `${pageId}: /${alt}/ is not in ${file || 'the file of the page'}, a label of ${other ? other[0] : 'the source'} reads so`); continue; }
     if (hit(station())) { allow('elsewhere', `${pageId}: /${alt}/ is not in ${file || 'the file of the page'}, a line of the station's JSON reads so`); continue; }
+    // A frame of the station with its fill-ins ({n} of {N}, read through the loader since B26 G4): a run of the regex must lie over the fixed
+    // words beside a fill-in, as over the fixed words beside a value in code (overSlot above).
+    const overFrame = (run) => { const want = wordsOf(run); return station().some((x) => /\{[^{}]+\}/.test(x) && x.split(/\{[^{}]+\}/).some((c) => { const have = wordsOf(c); const at = want.findIndex((_, i) => have.every((h, k) => want[i + k] === h)); return have.length > 0 && at >= 0 && (at === 0 || at + have.length === want.length); })); };
+    if (runs.length && runs.every(overFrame)) { allow('slot', `${pageId}: /${alt}/ lies over the fixed words beside a fill-in of a frame of the station`); continue; }
     if (!runs.length) { allow('pieces', `/${alt}/ holds no plain words to look for`); continue; }
     return `the words /${alt}/ are in no string of the source or the station`;
   }
