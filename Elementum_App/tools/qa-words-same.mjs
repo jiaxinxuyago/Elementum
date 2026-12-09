@@ -47,14 +47,22 @@
 //   Exit 1 on any difference, and when a run holds a screen read too early (the loading screen, a held navigation).
 //
 // sizes     the start-up load of a dist (index.html's script, its modulepreloads, its stylesheets, and every chunk the
-//           entry imports statically), the content chunks (content-*, reading-content-*), raw and gzip, and the
-//           guard: the start-up load names no reading-content chunk. Exit 1 when it does.
+//           entry imports statically), the content chunks (content-*, reading-content-*, readingCore-*), raw and gzip,
+//           and the guards of the one content file (work/21/PLAN.md sections 3 and 4). Exit 1 when:
+//           · the dist bundles the content file (src/content/reading-content.json, known by its digest) and no chunk
+//             named reading-content holds it, or another chunk holds it too (9 December 2026: a module of the
+//             `content` chunk that read the loader pulled the whole file into `content`, and no check saw it);
+//           · the start-up load holds the content file or names a reading-content chunk;
+//           · the start-up load is over START_UP_LIMIT_KB (900 KB raw. It was 803 KB on 9 December 2026);
+//           · a file the service worker precaches (sw.js) is over 2 MiB (the plan keeps every file under it).
+//           · no chunk named reading-content exists: the dist bundles the content file nowhere. Only a build in which
+//             no screen reads the loader yet (main and L0 on 9 December 2026) may pass that, with --no-content-yet.
 //
 //   node tools/qa-words-same.mjs capture --dist <dist> --out <dir> [--port 5280] [--cases all|quick|<id,id>]
 //        [--tiers free,seeker,advisor] [--routes <id,id>] [--depth 1] [--deep quick|all|none|<id,id>]
 //        [--shots quick|all|none] [--par 3] [--label x]
 //   node tools/qa-words-same.mjs compare <dirA> <dirB> [--control <dirC>] [--vars <id,id>] [--pages <id,id>]
-//   node tools/qa-words-same.mjs sizes <dist>
+//   node tools/qa-words-same.mjs sizes <dist> [--no-content-yet]
 //   (--base <url> in place of --dist walks a server already running. --cases quick: four cases.)
 // The usual proof of a batch, on one machine: capture main twice (A and C) and the batch once (B), for the live
 // and the dev build each, then compare A B --control C. The baseline of 65e06e30 (work/23/baseline/, for B31) is a
@@ -80,7 +88,7 @@ for (let i = 0; i < rest.length; i++) { if (rest[i].startsWith('--')) { const k 
 const list = (v) => (typeof v === 'string' ? v.split(',').map((s) => s.trim()).filter(Boolean) : null);
 const USAGE = 'usage: node tools/qa-words-same.mjs capture --dist <dist> --out <dir> [--port 5280] [--cases all|quick|<id,...>] [--tiers free,seeker,advisor] [--routes <id,...>] [--depth 1] [--deep quick|all|none|<id,...>] [--shots quick|all|none] [--par 3] [--label x]\n'
   + '       node tools/qa-words-same.mjs compare <dirA> <dirB> [--control <dirC>] [--vars <id,...>] [--pages <id,...>]\n'
-  + '       node tools/qa-words-same.mjs sizes <dist>';
+  + '       node tools/qa-words-same.mjs sizes <dist> [--no-content-yet]';
 
 // ── the cases: invented births only (never the real birth the rules name) ──
 const BASE_BIRTH = { hourWindow: null, hourUnknown: false, location: 'Beijing', polarity: null, notifyOn: true, notifyHour: 8, notifyMinute: 0, notifyMeridiem: 'AM' };
@@ -618,6 +626,10 @@ async function compare() {
 }
 
 // ── sizes ──────────────────────────────────────────────────────────
+// the limit of the start-up load (KB raw): 803 KB on 9 December 2026, with a margin for the shell's own growth. The
+// fault it is here for took it to 3,148 KB.
+const START_UP_LIMIT_KB = 900;
+const PRECACHE_LINE = 2 * 1024 * 1024;
 function sizes() {
   const dist = pos[0]; if (!dist) { console.log(USAGE); process.exit(2); }
   const html = fs.readFileSync(path.join(dist, 'index.html'), 'utf8');
@@ -637,10 +649,40 @@ function sizes() {
   console.log(`start-up load (index.html, its scripts, modulepreloads, stylesheets and their static imports): ${eager.size} files, ${kb(raw)} raw, ${kb(gz)} gzip`);
   for (const f of [...eager].sort()) { const [r, g] = sz(f); console.log(`    ${f} ${kb(r)} (${kb(g)} gzip)`); }
   const assets = fs.readdirSync(path.join(dist, 'assets'));
-  for (const f of assets.filter((x) => /^(content|reading-content)-.*\.js$/.test(x)).sort()) { const [r, g] = sz(`assets/${f}`); console.log(`content chunk ${f}: ${kb(r)} raw, ${kb(g)} gzip`); }
-  const bad = [...eager].filter((f) => /reading-content/.test(f));
-  if (bad.length) { console.log(`✗ the start-up load names a reading-content chunk: ${bad.join(', ')}`); process.exit(1); }
-  console.log('✓ the start-up load names no reading-content chunk');
+  for (const f of assets.filter((x) => /^(content|reading-content|readingCore)-.*\.js$/.test(x)).sort()) { const [r, g] = sz(`assets/${f}`); console.log(`content chunk ${f}: ${kb(r)} raw, ${kb(g)} gzip`); }
+  const fails = [];
+  // 1. where the one content file rides: known by its digest (the early slice has another)
+  const digest = (() => { try { return String(JSON.parse(fs.readFileSync(path.join(APP, 'src', 'content', 'reading-content.json'), 'utf8')).digest || '').replace(/^sha256:/, ''); } catch { return ''; } })();
+  if (!digest) fails.push('src/content/reading-content.json or its digest could not be read: the place of the content file is not checked');
+  const holders = digest ? assets.filter((x) => x.endsWith('.js') && fs.readFileSync(path.join(dist, 'assets', x), 'utf8').includes(digest)) : [];
+  const named = assets.filter((x) => /^reading-content-.*\.js$/.test(x));
+  if (digest && !holders.length) {
+    console.log(`the content file (digest ${digest.slice(0, 12)}) is bundled in no chunk: no screen of this build reads the loader`);
+    if (!opt['no-content-yet']) fails.push('no chunk named reading-content: this build bundles the content file nowhere (pass --no-content-yet only for a build in which no screen reads the loader yet)');
+    if (named.length) fails.push(`a chunk is named reading-content (${named.join(', ')}) and does not hold the content file`);
+  } else if (digest) {
+    console.log(`the content file (digest ${digest.slice(0, 12)}) rides in: ${holders.join(', ')}`);
+    const stray = holders.filter((x) => !named.includes(x));
+    if (!named.length) fails.push(`no chunk named reading-content: the content file was pulled into ${holders.join(', ')} (vite.config.js, the reading-content group)`);
+    else if (stray.length) fails.push(`the content file also rides outside its chunk, in ${stray.join(', ')}`);
+    if (holders.filter((x) => named.includes(x)).length > 1) fails.push(`more than one chunk named reading-content holds the content file: ${named.join(', ')}`);
+  }
+  // 2. the start-up load: no content file, no reading-content chunk, under the limit
+  const early = [...eager].filter((f) => /reading-content/.test(f) || holders.includes(path.posix.basename(f)));
+  if (early.length) fails.push(`the start-up load holds the content file or names a reading-content chunk: ${early.join(', ')}`);
+  console.log(`start-up load ${kb(raw)} raw against the limit of ${START_UP_LIMIT_KB} KB`);
+  if (raw > START_UP_LIMIT_KB * 1024) fails.push(`the start-up load is ${kb(raw)} raw, over the limit of ${START_UP_LIMIT_KB} KB (it was 803 KB on 9 December 2026). If the shell grew for a reason, raise START_UP_LIMIT_KB in this tool on purpose`);
+  // 3. no precached file over 2 MiB
+  const swf = path.join(dist, 'sw.js');
+  const pre = fs.existsSync(swf) ? [...new Set([...fs.readFileSync(swf, 'utf8').matchAll(/url:\s*["']([^"']+)["']/g)].map((m) => m[1]))].filter((u) => fs.existsSync(path.join(dist, u))) : null;
+  if (!pre || !pre.length) fails.push('no precache list was read from sw.js: the 2 MiB line is not checked');
+  else {
+    const big = pre.map((u) => [u, fs.statSync(path.join(dist, u)).size]).sort((x, y) => y[1] - x[1]);
+    console.log(`precached by the service worker: ${pre.length} files, the largest ${big[0][0]} ${kb(big[0][1])} (the line is ${kb(PRECACHE_LINE)}, 2 MiB)`);
+    for (const [u, n] of big.filter(([, n]) => n > PRECACHE_LINE)) fails.push(`${u} is ${kb(n)}, over 2 MiB: split it (work/21/PLAN.md section 4)`);
+  }
+  if (fails.length) { for (const f of fails) console.log(`✗ ${f}`); process.exit(1); }
+  console.log(holders.length ? '✓ the content file rides alone in its reading-content chunk, off the start-up load, and every precached file is under 2 MiB' : '✓ the start-up load is under its limit and every precached file is under 2 MiB (--no-content-yet: the content file is not bundled)');
 }
 
 if (cmd === 'capture') await capture();

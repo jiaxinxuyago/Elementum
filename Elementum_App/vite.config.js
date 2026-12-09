@@ -127,13 +127,22 @@ export default defineConfig(({ command }) => ({
   build: {
     rollupOptions: {
       output: {
-        manualChunks(id) {
-          // The one content file (B26 L0, work/21/PLAN.md section 3) goes alone into a chunk named reading-content:
-          // fetched once, with the app core, and precached. Its early slice (reading-content.eager.json) is not matched:
-          // it rides with the first screens that read it.
-          if (/[\\/]src[\\/]content[\\/]reading-content\.json(\?.*)?$/.test(id)) return 'reading-content';
-          if (/[\\/]src[\\/]content[\\/](k2|archetypeSource|domains|positions|pairs|depthChaptersEnergy|depth|depthStars|almanac|dmPools)\.js$/.test(id)) return 'content';
-          return undefined;
+        // Three groups, the higher priority first (B26 G1, 9 December 2026). A group takes its modules and what they
+        // import, unless a group of higher priority holds it. So a data module of `content` that reads the loader does
+        // not pull the content file, the loader or the core into its own chunk (with one manualChunks function it did:
+        // the content file joined `content`, and the first screens, which read the core, loaded all of it).
+        codeSplitting: {
+          groups: [
+            // The core of the two doors (readingContentCore.js, about 1 KB): the first screens read it through the early
+            // slice, so it stays out of the two large chunks below. Its chunk is named readingCore, not reading-content,
+            // so the size guard (tools/qa-words-same.mjs sizes) still means the whole file when it names that chunk.
+            { name: 'readingCore', test: /[\\/]src[\\/]content[\\/]readingContentCore\.js$/, priority: 30 },
+            // The one content file (B26 L0, work/21/PLAN.md section 3) goes with its loader into a chunk named
+            // reading-content: fetched once, with the app core, and precached. Its early slice
+            // (reading-content.eager.json) is not matched: it rides with the first screens that read it.
+            { name: 'reading-content', test: /[\\/]src[\\/]content[\\/](reading-content\.json|readingContentLoader\.js)(\?.*)?$/, priority: 20 },
+            { name: 'content', test: /[\\/]src[\\/]content[\\/](k2|archetypeSource|domains|positions|pairs|depthChaptersEnergy|depth|depthStars|almanac|dmPools)\.js$/, priority: 10 },
+          ],
         },
       },
     },
