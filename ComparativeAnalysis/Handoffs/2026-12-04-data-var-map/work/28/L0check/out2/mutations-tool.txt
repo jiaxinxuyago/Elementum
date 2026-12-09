@@ -1,0 +1,19 @@
+mA the control holds the screen, B need not read what it reads -> self test exit 1, 1 red: the control differs from A in a clock line only, B in the reading wo
+mB a screen the control lacks is noise -> self test exit 1, 1 red: A reads The Oak, B reads The Elm, the control never met the screen: 
+mC a route asked for and not walked is no fault -> self test exit 1, 2 red: compare: both runs asked for compat-reveal and hold no screen of it: | check: the same run is not a sound capture: exit 1
+mD a kept job of another dist is read back -> self test exit 1, 1 red: the dist rebuilt into the same folder (one byte moved): the kept job
+mE two runs with nothing in common pass -> self test exit 1, 1 red: compare of two runs with no screen in common: exit 1
+mE2 a run with no screen is no fault -> self test exit 0, 0 red  <-- NO TEST HOLDS THIS
+mF sizes: a file not found is no failure -> self test exit 0, 0 red  <-- NO TEST HOLDS THIS
+mF2 sizes: an empty start-up load is no failure -> self test exit 0, 0 red  <-- NO TEST HOLDS THIS
+mG runs of different capture logic pass -> self test exit 1, 1 red: compare of runs of different capture logic: exit 1
+mH a screen only in B is noise whenever the control holds it -> self test exit 1, 1 red: B holds a screen A and the control lack: exit 1
+mI a kept job of other routes is read back -> self test exit 1, 1 red: a job walked with other routes is walked again
+mJ a walk that stopped is no fault -> self test exit 1, 1 red: check: a run whose walk of a route stopped: exit 1 and the route nam
+mK a kept job with no record is read back -> self test exit 1, 1 red: a job with no record is walked again (a missing record never means s
+mL a kept job of another capture logic is read back -> self test exit 1, 1 red: a job of another capture logic is walked again
+mM a screen only in A is noise whatever the control holds -> self test exit 1, 1 red: B lost a screen the control holds: exit 1 and the screen named
+mN the never list is the old one (substring, first 60 characters) -> self test exit 0, 0 red  <-- NO TEST HOLDS THIS
+mO placeholders and values are not read -> self test exit 0, 0 red  <-- NO TEST HOLDS THIS
+mP sessionStorage is not cleared -> self test exit 0, 0 red  <-- NO TEST HOLDS THIS
+mQ a job with a stopped route: capture exit code not set -> self test exit 0, 0 red  <-- NO TEST HOLDS THIS

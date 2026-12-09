@@ -1,0 +1,11 @@
+the stack 8cb8ac27, main 362311b5, L0 c5ebc96f
+resolver outputs of 27 cases (DP2 false) -> resolvers.main.live.json (9760839 bytes). Calls that threw: none
+resolver outputs of 27 cases (DP2 true) -> resolvers.main.dev.json (9740129 bytes). Calls that threw: none
+resolver outputs of 27 cases (DP2 false) -> resolvers.w1.live.json (9760839 bytes). Calls that threw: none
+resolver outputs of 27 cases (DP2 true) -> resolvers.w1.dev.json (9740129 bytes). Calls that threw: none
+resolvers live: main and the stack byte for byte the same (9760839 bytes)
+resolvers dev: main and the stack byte for byte the same (9740129 bytes)
+da798dcb946efdf4672323879ac1277ded506963  resolvers.main.dev.json
+419479fcdc7f2a98e9fdab1041e4e6d2ba4b3475  resolvers.main.live.json
+da798dcb946efdf4672323879ac1277ded506963  resolvers.w1.dev.json
+419479fcdc7f2a98e9fdab1041e4e6d2ba4b3475  resolvers.w1.live.json

@@ -1,0 +1,28 @@
+
+L0
+  values: 207 found nowhere in the stack. Held by the base and taken out by another side: {"G2":180,"G1":27}. Not explained: 0
+  mdWords: 234 found nowhere in the stack. Held by the base and taken out by another side: {"G1":40,"G2":194}. Not explained: 0
+  jsonWords: 309 found nowhere in the stack. Held by the base and taken out by another side: {"G2":266,"G1":43}. Not explained: 0
+
+G1
+  values: 222 found nowhere in the stack. Held by the base and taken out by another side: {"G2":180,"L0":42}. Not explained: 0
+  mdWords: 227 found nowhere in the stack. Held by the base and taken out by another side: {"G2":194,"L0":33}. Not explained: 0
+  jsonWords: 303 found nowhere in the stack. Held by the base and taken out by another side: {"G2":266,"L0":37}. Not explained: 0
+
+G2
+  values: 69 found nowhere in the stack. Held by the base and taken out by another side: {"L0":42,"G1":27}. Not explained: 0
+  mdWords: 73 found nowhere in the stack. Held by the base and taken out by another side: {"G1":40,"L0":33}. Not explained: 0
+  jsonWords: 80 found nowhere in the stack. Held by the base and taken out by another side: {"L0":37,"G1":43}. Not explained: 0
+
+The station files proper (by_axis/json, every .json that is not a template): 285 in the stack.
+  against base: 285 files there, 218 byte for byte the same, 67 differ, 0 of theirs not in the stack, 0 only in the stack
+    by folder: 00_NEW_AXES/1_TO_WRITE/DAY_MEASURE 1, 00_NEW_AXES/1_TO_WRITE/DAY_MEASURE_BAND 1, 00_NEW_AXES/1_TO_WRITE/DOMAIN_MEASURE 1, 00_NEW_AXES/1_TO_WRITE/DOMAIN_MEASURE_BAND 1, 00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE 1, 00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE_BAND 1, ELEMENT_GOD 50, FAMILY 5, FUNCTION_METRICS 5, TEMPLATED 1
+  against L0: 285 files there, 280 byte for byte the same, 5 differ, 0 of theirs not in the stack, 0 only in the stack
+    by folder: FAMILY 5
+  against G1: 285 files there, 223 byte for byte the same, 62 differ, 0 of theirs not in the stack, 0 only in the stack
+    by folder: 00_NEW_AXES/1_TO_WRITE/DAY_MEASURE 1, 00_NEW_AXES/1_TO_WRITE/DAY_MEASURE_BAND 1, 00_NEW_AXES/1_TO_WRITE/DOMAIN_MEASURE 1, 00_NEW_AXES/1_TO_WRITE/DOMAIN_MEASURE_BAND 1, 00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE 1, 00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE_BAND 1, ELEMENT_GOD 50, FUNCTION_METRICS 5, TEMPLATED 1
+  against G2: 285 files there, 218 byte for byte the same, 67 differ, 0 of theirs not in the stack, 0 only in the stack
+    by folder: 00_NEW_AXES/1_TO_WRITE/DAY_MEASURE 1, 00_NEW_AXES/1_TO_WRITE/DAY_MEASURE_BAND 1, 00_NEW_AXES/1_TO_WRITE/DOMAIN_MEASURE 1, 00_NEW_AXES/1_TO_WRITE/DOMAIN_MEASURE_BAND 1, 00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE 1, 00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE_BAND 1, ELEMENT_GOD 50, FAMILY 5, FUNCTION_METRICS 5, TEMPLATED 1
+  each station file of the stack is byte for byte the file of: L0=G1=G2 (218), L0 (62), G1 (5)
+
+RESULT: every value and word a side holds and the stack does not was held by the base and taken out by another side. No station file lost.

@@ -1,0 +1,6 @@
+  LOCK: code.almanacResolve.LIFT_WORD holds a lock_base and no code place in source.also ([])
+  LOCK: code.k2.K2_FUNCTIONS holds a lock_base and no code place in source.also ([])
+  LOCK: code.archetypeSchema.ELEMENTS holds a lock_base and no code place in source.also ([])
+  LOCK: code.chaptersResolve.LAND_VERB holds a lock_base and no code place in source.also ([])
+fields one side changed (theirs taken): 7. Lists merged: 0. Texts joined: 0. Settled by --hand: 0. Not settled: 0
+written: Reading/Database/datamap/variables.json

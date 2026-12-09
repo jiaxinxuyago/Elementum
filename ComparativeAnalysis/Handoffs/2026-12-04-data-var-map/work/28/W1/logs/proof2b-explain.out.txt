@@ -1,28 +1,40 @@
 
 L0
-  values: 207 found nowhere in the stack. Held by the base and taken out by another side: {"G2":180,"G1":27}. Not explained: 0
-  mdWords: 234 found nowhere in the stack. Held by the base and taken out by another side: {"G1":40,"G2":194}. Not explained: 0
-  jsonWords: 309 found nowhere in the stack. Held by the base and taken out by another side: {"G2":266,"G1":43}. Not explained: 0
+  values: 337 found nowhere in the stack as they stand. Held by the base and taken out by another side: {"G3":130,"G2":165,"G2+G3":15,"G1":24,"G1+G3":3}. On a second look: {}. Not explained: 0
+  mdWords: 396 found nowhere in the stack as they stand. Held by the base and taken out by another side: {"G3":155,"G1+G3":4,"G2":193,"G2+G3":1,"G1":36}. On a second look: {"a word with other punctuation beside it (the word is in the stack)":6,"a number (a count)":1}. Not explained: 0
+  jsonWords: 520 found nowhere in the stack as they stand. Held by the base and taken out by another side: {"G3":209,"G2":250,"G2+G3":15,"G1":40,"G1+G3":2}. On a second look: {"a word with other punctuation beside it (the word is in the stack)":4}. Not explained: 0
 
 G1
-  values: 222 found nowhere in the stack. Held by the base and taken out by another side: {"G2":180,"L0":42}. Not explained: 0
-  mdWords: 227 found nowhere in the stack. Held by the base and taken out by another side: {"G2":194,"L0":33}. Not explained: 0
-  jsonWords: 303 found nowhere in the stack. Held by the base and taken out by another side: {"G2":266,"L0":37}. Not explained: 0
+  values: 355 found nowhere in the stack as they stand. Held by the base and taken out by another side: {"G3":130,"G2":165,"G2+G3":15,"L0":42}. On a second look: {"a hash (the seal of a placeholder template)":2,"a text of a merged map record (every sentence is in the stack, or another side took it out)":1}. Not explained: 0
+  mdWords: 392 found nowhere in the stack as they stand. Held by the base and taken out by another side: {"G3":155,"G2":193,"L0":32,"G2+G3":1,"L0+G3":1}. On a second look: {"a number (a count)":4,"a word with other punctuation beside it (the word is in the stack)":6}. Not explained: 0
+  jsonWords: 518 found nowhere in the stack as they stand. Held by the base and taken out by another side: {"G3":209,"G2":250,"G2+G3":15,"L0":37}. On a second look: {"a word with other punctuation beside it (the word is in the stack)":5,"a hash (the seal of a placeholder template)":2}. Not explained: 0
 
 G2
-  values: 69 found nowhere in the stack. Held by the base and taken out by another side: {"L0":42,"G1":27}. Not explained: 0
-  mdWords: 73 found nowhere in the stack. Held by the base and taken out by another side: {"G1":40,"L0":33}. Not explained: 0
-  jsonWords: 80 found nowhere in the stack. Held by the base and taken out by another side: {"L0":37,"G1":43}. Not explained: 0
+  values: 214 found nowhere in the stack as they stand. Held by the base and taken out by another side: {"G3":130,"L0":42,"G1":24,"G1+G3":3}. On a second look: {"a hash (the seal of a placeholder template)":10,"a text of a merged map record (every sentence is in the stack, or another side took it out)":5}. Not explained: 0
+  mdWords: 234 found nowhere in the stack as they stand. Held by the base and taken out by another side: {"G3":155,"G1+G3":4,"L0":32,"G1":36,"L0+G3":1}. On a second look: {"a word with other punctuation beside it (the word is in the stack)":6}. Not explained: 0
+  jsonWords: 302 found nowhere in the stack as they stand. Held by the base and taken out by another side: {"G3":209,"L0":37,"G1":40,"G1+G3":2}. On a second look: {"a hash (the seal of a placeholder template)":10,"a word with other punctuation beside it (the word is in the stack)":4}. Not explained: 0
+
+G3
+  values: 249 found nowhere in the stack as they stand. Held by the base and taken out by another side: {"G2":165,"L0":42,"G1":24}. On a second look: {"a hash (the seal of a placeholder template)":12,"a text of a merged map record (every sentence is in the stack, or another side took it out)":6}. Not explained: 0
+  mdWords: 272 found nowhere in the stack as they stand. Held by the base and taken out by another side: {"G2":193,"L0":32,"G1":36}. On a second look: {"a number (a count)":4,"a word with other punctuation beside it (the word is in the stack)":7}. Not explained: 0
+  jsonWords: 344 found nowhere in the stack as they stand. Held by the base and taken out by another side: {"G2":250,"L0":37,"G1":40}. On a second look: {"a hash (the seal of a placeholder template)":12,"a word with other punctuation beside it (the word is in the stack)":5}. Not explained: 0
 
 The station files proper (by_axis/json, every .json that is not a template): 285 in the stack.
-  against base: 285 files there, 218 byte for byte the same, 67 differ, 0 of theirs not in the stack, 0 only in the stack
+  against base: 285 files there, 215 byte for byte the same, 70 differ, 0 of theirs not in the stack, 0 only in the stack
+    by folder: 00_NAMED/ANIMAL 1, 00_NAMED/CODEX_ENTRY 1, 00_NAMED/DOMAIN_STATE 1, 00_NEW_AXES/1_TO_WRITE/DAY_MEASURE 1, 00_NEW_AXES/1_TO_WRITE/DAY_MEASURE_BAND 1, 00_NEW_AXES/1_TO_WRITE/DOMAIN_MEASURE 1, 00_NEW_AXES/1_TO_WRITE/DOMAIN_MEASURE_BAND 1, 00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE 1, 00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE_BAND 1, ELEMENT_GOD 50, FAMILY 5, FUNCTION_METRICS 5, TEMPLATED 1
+  against L0: 285 files there, 276 byte for byte the same, 9 differ, 0 of theirs not in the stack, 0 only in the stack
+    by folder: 00_NAMED/ANIMAL 1, 00_NAMED/CODEX_ENTRY 1, 00_NAMED/DOMAIN_STATE 1, FAMILY 5, TEMPLATED 1
+  against G1: 285 files there, 220 byte for byte the same, 65 differ, 0 of theirs not in the stack, 0 only in the stack
+    by folder: 00_NAMED/ANIMAL 1, 00_NAMED/CODEX_ENTRY 1, 00_NAMED/DOMAIN_STATE 1, 00_NEW_AXES/1_TO_WRITE/DAY_MEASURE 1, 00_NEW_AXES/1_TO_WRITE/DAY_MEASURE_BAND 1, 00_NEW_AXES/1_TO_WRITE/DOMAIN_MEASURE 1, 00_NEW_AXES/1_TO_WRITE/DOMAIN_MEASURE_BAND 1, 00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE 1, 00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE_BAND 1, ELEMENT_GOD 50, FUNCTION_METRICS 5, TEMPLATED 1
+  against G2: 285 files there, 215 byte for byte the same, 70 differ, 0 of theirs not in the stack, 0 only in the stack
+    by folder: 00_NAMED/ANIMAL 1, 00_NAMED/CODEX_ENTRY 1, 00_NAMED/DOMAIN_STATE 1, 00_NEW_AXES/1_TO_WRITE/DAY_MEASURE 1, 00_NEW_AXES/1_TO_WRITE/DAY_MEASURE_BAND 1, 00_NEW_AXES/1_TO_WRITE/DOMAIN_MEASURE 1, 00_NEW_AXES/1_TO_WRITE/DOMAIN_MEASURE_BAND 1, 00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE 1, 00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE_BAND 1, ELEMENT_GOD 50, FAMILY 5, FUNCTION_METRICS 5, TEMPLATED 1
+  against G3: 285 files there, 218 byte for byte the same, 67 differ, 0 of theirs not in the stack, 0 only in the stack
     by folder: 00_NEW_AXES/1_TO_WRITE/DAY_MEASURE 1, 00_NEW_AXES/1_TO_WRITE/DAY_MEASURE_BAND 1, 00_NEW_AXES/1_TO_WRITE/DOMAIN_MEASURE 1, 00_NEW_AXES/1_TO_WRITE/DOMAIN_MEASURE_BAND 1, 00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE 1, 00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE_BAND 1, ELEMENT_GOD 50, FAMILY 5, FUNCTION_METRICS 5, TEMPLATED 1
-  against L0: 285 files there, 280 byte for byte the same, 5 differ, 0 of theirs not in the stack, 0 only in the stack
-    by folder: FAMILY 5
-  against G1: 285 files there, 223 byte for byte the same, 62 differ, 0 of theirs not in the stack, 0 only in the stack
-    by folder: 00_NEW_AXES/1_TO_WRITE/DAY_MEASURE 1, 00_NEW_AXES/1_TO_WRITE/DAY_MEASURE_BAND 1, 00_NEW_AXES/1_TO_WRITE/DOMAIN_MEASURE 1, 00_NEW_AXES/1_TO_WRITE/DOMAIN_MEASURE_BAND 1, 00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE 1, 00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE_BAND 1, ELEMENT_GOD 50, FUNCTION_METRICS 5, TEMPLATED 1
-  against G2: 285 files there, 218 byte for byte the same, 67 differ, 0 of theirs not in the stack, 0 only in the stack
-    by folder: 00_NEW_AXES/1_TO_WRITE/DAY_MEASURE 1, 00_NEW_AXES/1_TO_WRITE/DAY_MEASURE_BAND 1, 00_NEW_AXES/1_TO_WRITE/DOMAIN_MEASURE 1, 00_NEW_AXES/1_TO_WRITE/DOMAIN_MEASURE_BAND 1, 00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE 1, 00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE_BAND 1, ELEMENT_GOD 50, FAMILY 5, FUNCTION_METRICS 5, TEMPLATED 1
-  each station file of the stack is byte for byte the file of: L0=G1=G2 (218), L0 (62), G1 (5)
+    tpl_almanac.json, merged by meaning: 2320 leaves of L0, 0 not in the stack's file
+    tpl_almanac.json, merged by meaning: 2046 leaves of G1, 0 not in the stack's file
+    tpl_almanac.json, merged by meaning: 2046 leaves of G2, 0 not in the stack's file
+    tpl_almanac.json, merged by meaning: 2092 leaves of G3, 0 not in the stack's file
+    tpl_almanac.json: 2366 leaves in the stack's file, 0 that no side holds
+  each station file of the stack is byte for byte the file of: G3 (3), L0=G1=G2=G3 (215), L0 (61), G1 (5), merged by meaning (1)
 
 RESULT: every value and word a side holds and the stack does not was held by the base and taken out by another side. No station file lost.

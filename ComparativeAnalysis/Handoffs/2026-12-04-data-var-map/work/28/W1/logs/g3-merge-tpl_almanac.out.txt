@@ -1,0 +1,8 @@
+  object both added keys to: .candidates: ours month_line, day_portrait, month_portrait. Theirs landing_period
+  list both added rows to: .$provenance: base 8 rows, ours adds 3, theirs adds 4, merged 15
+  leaves of ours: 2320. In the merged file at the same key path with the same value (or changed since the base by the other side): 2320. A row of a list at another index, the value there: 0. NOT in the merged file: 0
+  leaves of theirs: 2092. In the merged file at the same key path with the same value (or changed since the base by the other side): 2061. A row of a list at another index, the value there: 31. NOT in the merged file: 0
+  leaves of the merged file: 2366 (base 2046, ours 2320, theirs 2092). Leaves no side holds: 0
+  string leaves (words and notes): base 2044, ours 2190, theirs 2090, merged 2236 (ours + theirs - base = 2236)
+  ours is written back byte for byte by this layout: true
+written: Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json

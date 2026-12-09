@@ -1,22 +1,150 @@
 
 L0
-  JSON: 1046 files, 235815 leaves. In the stack with the same value: 235324. Changed since the base by another side, whose value the stack holds: {"G2":306,"G1":185}. NOT IN THE STACK: 0.
-  md and html: 937 files, 73295 distinct lines. In the stack's file: 72505. Lines of the base another side rewrote or took out: {"G1":178,"G2":612}. NOT IN THE STACK: 0.
-  tool records (hashes, not words): 1625 rows, 1281 the same in the stack, 344 other.
+  JSON: 1046 files, 235815 leaves. In the stack with the same value: 235052. Changed since the base by another side, whose value the stack holds: {"G3":270,"G2":275,"G1":180}. A row of a list at another index: 8. NOT IN THE STACK: 30.
+  md and html: 937 files, 73295 distinct lines. In the stack's file: 72184. Lines of the base another side rewrote or took out: {"G3":320,"G1":178,"G2":612}. NOT IN THE STACK: 1.
+  tool records (hashes, not words): 1625 rows, 1213 the same in the stack, 412 other.
+  named, by file (13 files):
+    4  Reading/Database/templates/by_axis/json/00_NAMED/DOMAIN/code.positions.DOMAIN_TAXONOMY.template.json
+    3  Reading/Database/templates/by_axis/json/00_NAMED/EVENT_KIND/code.chaptersResolve.LAND_VERB.template.json
+    2  Reading/Database/templates/by_axis/json/00_NAMED/GATE/code.positions.GATES.template.json
+    3  Reading/Database/templates/by_axis/json/00_NAMED/LIFT/code.almanacResolve.LIFT_WORD.template.json
+    3  Reading/Database/templates/by_axis/json/ELEMENT/code.archetypeSchema.ELEMENTS.template.json
+    3  Reading/Database/templates/by_axis/json/FAMILY/code.k2.K2_FUNCTIONS.template.json
+    1  Reading/Database/templates/by_variable/00_INDEX.md
+    2  Reading/Database/templates/by_variable/json/code.almanacResolve.LIFT_WORD.json
+    2  Reading/Database/templates/by_variable/json/code.chaptersResolve.LAND_VERB.json
+    3  Reading/Database/templates/by_variable/json/code.positions.DOMAIN_TAXONOMY.json
+    1  Reading/Database/templates/by_variable/json/code.positions.GATES.json
+    2  Reading/Database/templates/by_variable/json/function_label.json
+    2  Reading/Database/templates/by_variable/json/name.json
 
 G1
-  JSON: 1046 files, 234911 leaves. In the stack with the same value: 234078. Changed since the base by another side, whose value the stack holds: {"G2":306,"L0":527}. NOT IN THE STACK: 0.
-  md and html: 937 files, 73315 distinct lines. In the stack's file: 72071. Lines of the base another side rewrote or took out: {"L0":632,"G2":612}. NOT IN THE STACK: 0.
-  tool records (hashes, not words): 1625 rows, 1150 the same in the stack, 475 other.
+  JSON: 1046 files, 234911 leaves. In the stack with the same value: 233801. Changed since the base by another side, whose value the stack holds: {"G3":270,"G2":275,"L0":527}. A row of a list at another index: 8. NOT IN THE STACK: 30.
+  md and html: 937 files, 73315 distinct lines. In the stack's file: 71737. Lines of the base another side rewrote or took out: {"L0":632,"G3":320,"G2":612}. NOT IN THE STACK: 14.
+  tool records (hashes, not words): 1625 rows, 1080 the same in the stack, 545 other.
+  named, by file (22 files):
+    3  Reading/Database/templates/by_axis/json/00_AXES.md
+    4  Reading/Database/templates/by_axis/json/00_NAMED/DOMAIN/code.positions.DOMAIN_TAXONOMY.template.json
+    3  Reading/Database/templates/by_axis/json/00_NAMED/EVENT_KIND/code.chaptersResolve.LAND_VERB.template.json
+    2  Reading/Database/templates/by_axis/json/00_NAMED/GATE/code.positions.GATES.template.json
+    3  Reading/Database/templates/by_axis/json/00_NAMED/LIFT/code.almanacResolve.LIFT_WORD.template.json
+    3  Reading/Database/templates/by_axis/json/ELEMENT/code.archetypeSchema.ELEMENTS.template.json
+    1  Reading/Database/templates/by_axis/json/FAMILY/README.md
+    3  Reading/Database/templates/by_axis/json/FAMILY/code.k2.K2_FUNCTIONS.template.json
+    3  Reading/Database/templates/by_axis/md/00_AXES.md
+    1  Reading/Database/templates/by_axis/md/FAMILY/README.md
+    1  Reading/Database/templates/by_axis/md/FAMILY/core.md
+    1  Reading/Database/templates/by_axis/md/FAMILY/drive.md
+    1  Reading/Database/templates/by_axis/md/FAMILY/duty.md
+    1  Reading/Database/templates/by_axis/md/FAMILY/root.md
+    1  Reading/Database/templates/by_axis/md/FAMILY/voice.md
+    2  Reading/Database/templates/by_variable/json/code.almanacResolve.LIFT_WORD.json
+    2  Reading/Database/templates/by_variable/json/code.chaptersResolve.LAND_VERB.json
+    3  Reading/Database/templates/by_variable/json/code.positions.DOMAIN_TAXONOMY.json
+    1  Reading/Database/templates/by_variable/json/code.positions.GATES.json
+    2  Reading/Database/templates/by_variable/json/function_label.json
+    2  Reading/Database/templates/by_variable/json/name.json
+    1  Reading/Database/templates/by_variable/md/function_label.md
 
 G2
-  JSON: 1046 files, 234720 leaves. In the stack with the same value: 234008. Changed since the base by another side, whose value the stack holds: {"L0":527,"G1":185}. NOT IN THE STACK: 0.
-  md and html: 937 files, 73307 distinct lines. In the stack's file: 72497. Lines of the base another side rewrote or took out: {"L0":632,"G1":178}. NOT IN THE STACK: 0.
-  tool records (hashes, not words): 1625 rows, 1377 the same in the stack, 248 other.
+  JSON: 1046 files, 234720 leaves. In the stack with the same value: 233705. Changed since the base by another side, whose value the stack holds: {"G3":270,"L0":527,"G1":180}. A row of a list at another index: 8. NOT IN THE STACK: 30.
+  md and html: 937 files, 73307 distinct lines. In the stack's file: 72094. Lines of the base another side rewrote or took out: {"L0":632,"G3":320,"G1":178}. NOT IN THE STACK: 83.
+  tool records (hashes, not words): 1625 rows, 1279 the same in the stack, 346 other.
+  named, by file (36 files):
+    1  Reading/Database/templates/by_axis/json/00_NAMED/DOMAIN/README.md
+    3  Reading/Database/templates/by_axis/json/00_NAMED/DOMAIN/code.positions.DOMAIN_TAXONOMY.template.json
+    1  Reading/Database/templates/by_axis/json/00_NAMED/EVENT_KIND/README.md
+    3  Reading/Database/templates/by_axis/json/00_NAMED/EVENT_KIND/code.chaptersResolve.LAND_VERB.template.json
+    1  Reading/Database/templates/by_axis/json/00_NAMED/GATE/README.md
+    3  Reading/Database/templates/by_axis/json/00_NAMED/GATE/code.positions.GATES.template.json
+    1  Reading/Database/templates/by_axis/json/00_NAMED/LIFT/README.md
+    3  Reading/Database/templates/by_axis/json/00_NAMED/LIFT/code.almanacResolve.LIFT_WORD.template.json
+    1  Reading/Database/templates/by_axis/json/ELEMENT/README.md
+    3  Reading/Database/templates/by_axis/json/ELEMENT/code.archetypeSchema.ELEMENTS.template.json
+    3  Reading/Database/templates/by_axis/json/FAMILY/code.k2.K2_FUNCTIONS.template.json
+    1  Reading/Database/templates/by_axis/md/00_NAMED/DOMAIN/README.md
+    8  Reading/Database/templates/by_axis/md/00_NAMED/DOMAIN/domains.md
+    1  Reading/Database/templates/by_axis/md/00_NAMED/EVENT_KIND/README.md
+    6  Reading/Database/templates/by_axis/md/00_NAMED/EVENT_KIND/event_kinds.md
+    1  Reading/Database/templates/by_axis/md/00_NAMED/GATE/README.md
+    40  Reading/Database/templates/by_axis/md/00_NAMED/GATE/gates.md
+    1  Reading/Database/templates/by_axis/md/00_NAMED/LIFT/README.md
+    5  Reading/Database/templates/by_axis/md/00_NAMED/LIFT/lifts.md
+    1  Reading/Database/templates/by_axis/md/ELEMENT/README.md
+    1  Reading/Database/templates/by_axis/md/ELEMENT/earth.md
+    1  Reading/Database/templates/by_axis/md/ELEMENT/fire.md
+    1  Reading/Database/templates/by_axis/md/ELEMENT/metal.md
+    1  Reading/Database/templates/by_axis/md/ELEMENT/water.md
+    1  Reading/Database/templates/by_axis/md/ELEMENT/wood.md
+    2  Reading/Database/templates/by_variable/json/code.almanacResolve.LIFT_WORD.json
+    2  Reading/Database/templates/by_variable/json/code.chaptersResolve.LAND_VERB.json
+    2  Reading/Database/templates/by_variable/json/code.positions.DOMAIN_TAXONOMY.json
+    2  Reading/Database/templates/by_variable/json/code.positions.GATES.json
+    2  Reading/Database/templates/by_variable/json/function_label.json
+    2  Reading/Database/templates/by_variable/json/name.json
+    2  Reading/Database/templates/by_variable/md/code.almanacResolve.LIFT_WORD.md
+    2  Reading/Database/templates/by_variable/md/code.chaptersResolve.LAND_VERB.md
+    2  Reading/Database/templates/by_variable/md/code.positions.DOMAIN_TAXONOMY.md
+    2  Reading/Database/templates/by_variable/md/code.positions.GATES.md
+    1  Reading/Database/templates/by_variable/md/name.md
 
-Across the whole tree. The stack: 53534 distinct JSON values, 52093 distinct words in md and html, 66526 distinct words in JSON text.
-  L0: 53602 distinct JSON values, 207 not in the stack. 52288 distinct words in md and html, 234 not in the stack. 66659 distinct words in JSON text, 309 not in the stack.
-  G1: 53306 distinct JSON values, 222 not in the stack. 51886 distinct words in md and html, 227 not in the stack. 66285 distinct words in JSON text, 303 not in the stack.
-  G2: 53229 distinct JSON values, 69 not in the stack. 51741 distinct words in md and html, 73 not in the stack. 66133 distinct words in JSON text, 80 not in the stack.
+G3
+  JSON: 1048 files, 235040 leaves. In the stack with the same value: 234001. Changed since the base by another side, whose value the stack holds: {"G2":255,"L0":527,"G1":178}. A row of a list at another index: 47. NOT IN THE STACK: 32.
+  md and html: 938 files, 73362 distinct lines. In the stack's file: 71940. Lines of the base another side rewrote or took out: {"L0":631,"G1":164,"G2":529}. NOT IN THE STACK: 98.
+  tool records (hashes, not words): 1627 rows, 1117 the same in the stack, 510 other.
+  named, by file (47 files):
+    3  Reading/Database/templates/by_axis/json/00_AXES.md
+    1  Reading/Database/templates/by_axis/json/00_NAMED/DOMAIN/README.md
+    3  Reading/Database/templates/by_axis/json/00_NAMED/DOMAIN/code.positions.DOMAIN_TAXONOMY.template.json
+    1  Reading/Database/templates/by_axis/json/00_NAMED/EVENT_KIND/README.md
+    3  Reading/Database/templates/by_axis/json/00_NAMED/EVENT_KIND/code.chaptersResolve.LAND_VERB.template.json
+    1  Reading/Database/templates/by_axis/json/00_NAMED/GATE/README.md
+    4  Reading/Database/templates/by_axis/json/00_NAMED/GATE/code.positions.GATES.template.json
+    1  Reading/Database/templates/by_axis/json/00_NAMED/LIFT/README.md
+    3  Reading/Database/templates/by_axis/json/00_NAMED/LIFT/code.almanacResolve.LIFT_WORD.template.json
+    1  Reading/Database/templates/by_axis/json/ELEMENT/README.md
+    3  Reading/Database/templates/by_axis/json/ELEMENT/code.archetypeSchema.ELEMENTS.template.json
+    1  Reading/Database/templates/by_axis/json/FAMILY/README.md
+    3  Reading/Database/templates/by_axis/json/FAMILY/code.k2.K2_FUNCTIONS.template.json
+    3  Reading/Database/templates/by_axis/md/00_AXES.md
+    1  Reading/Database/templates/by_axis/md/00_NAMED/DOMAIN/README.md
+    8  Reading/Database/templates/by_axis/md/00_NAMED/DOMAIN/domains.md
+    1  Reading/Database/templates/by_axis/md/00_NAMED/EVENT_KIND/README.md
+    6  Reading/Database/templates/by_axis/md/00_NAMED/EVENT_KIND/event_kinds.md
+    1  Reading/Database/templates/by_axis/md/00_NAMED/GATE/README.md
+    40  Reading/Database/templates/by_axis/md/00_NAMED/GATE/gates.md
+    1  Reading/Database/templates/by_axis/md/00_NAMED/LIFT/README.md
+    5  Reading/Database/templates/by_axis/md/00_NAMED/LIFT/lifts.md
+    1  Reading/Database/templates/by_axis/md/ELEMENT/README.md
+    1  Reading/Database/templates/by_axis/md/ELEMENT/earth.md
+    1  Reading/Database/templates/by_axis/md/ELEMENT/fire.md
+    1  Reading/Database/templates/by_axis/md/ELEMENT/metal.md
+    1  Reading/Database/templates/by_axis/md/ELEMENT/water.md
+    1  Reading/Database/templates/by_axis/md/ELEMENT/wood.md
+    1  Reading/Database/templates/by_axis/md/FAMILY/README.md
+    1  Reading/Database/templates/by_axis/md/FAMILY/core.md
+    1  Reading/Database/templates/by_axis/md/FAMILY/drive.md
+    1  Reading/Database/templates/by_axis/md/FAMILY/duty.md
+    1  Reading/Database/templates/by_axis/md/FAMILY/root.md
+    1  Reading/Database/templates/by_axis/md/FAMILY/voice.md
+    1  Reading/Database/templates/by_variable/00_INDEX.md
+    2  Reading/Database/templates/by_variable/json/code.almanacResolve.LIFT_WORD.json
+    2  Reading/Database/templates/by_variable/json/code.chaptersResolve.LAND_VERB.json
+    2  Reading/Database/templates/by_variable/json/code.positions.DOMAIN_TAXONOMY.json
+    3  Reading/Database/templates/by_variable/json/code.positions.GATES.json
+    2  Reading/Database/templates/by_variable/json/function_label.json
+    2  Reading/Database/templates/by_variable/json/name.json
+    2  Reading/Database/templates/by_variable/md/code.almanacResolve.LIFT_WORD.md
+    2  Reading/Database/templates/by_variable/md/code.chaptersResolve.LAND_VERB.md
+    2  Reading/Database/templates/by_variable/md/code.positions.DOMAIN_TAXONOMY.md
+    2  Reading/Database/templates/by_variable/md/code.positions.GATES.md
+    1  Reading/Database/templates/by_variable/md/function_label.md
+    1  Reading/Database/templates/by_variable/md/name.md
 
-RESULT: no word of a side is missing from the stack
+Across the whole tree. The stack: 53574 distinct JSON values, 52049 distinct words in md and html, 66560 distinct words in JSON text.
+  L0: 53602 distinct JSON values, 337 not in the stack. 52288 distinct words in md and html, 396 not in the stack. 66659 distinct words in JSON text, 520 not in the stack.
+  G1: 53306 distinct JSON values, 355 not in the stack. 51886 distinct words in md and html, 392 not in the stack. 66285 distinct words in JSON text, 518 not in the stack.
+  G2: 53229 distinct JSON values, 214 not in the stack. 51741 distinct words in md and html, 234 not in the stack. 66133 distinct words in JSON text, 302 not in the stack.
+  G3: 53342 distinct JSON values, 249 not in the stack. 51868 distinct words in md and html, 272 not in the stack. 66308 distinct words in JSON text, 344 not in the stack.
+
+RESULT: named leaves or lines to read (see the list)

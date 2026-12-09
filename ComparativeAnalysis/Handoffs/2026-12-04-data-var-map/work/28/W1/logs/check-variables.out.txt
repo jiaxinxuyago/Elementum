@@ -1,0 +1,14 @@
+  list changed by ae47ed88 and ad3d16be: variables.json code.almanacResolve.LIFT_WORD source.also: base 2, ae47ed88 1, ad3d16be 1, wanted 0, the stack 0
+  text changed by ae47ed88 and ad3d16be: variables.json code.almanacResolve.LIFT_WORD notes: every side's addition is in the stack, and nothing else: yes
+  list changed by ae47ed88 and ad3d16be: variables.json code.positions.GATES source.also: base 18, ae47ed88 11, ad3d16be 17, wanted 10, the stack 10
+  text changed by ae47ed88 and ad3d16be: variables.json code.positions.GATES notes: every side's addition is in the stack, and nothing else: yes
+  list changed by bf635048 and ad3d16be: variables.json code.k2.K2_FUNCTIONS source.also: base 2, bf635048 1, ad3d16be 1, wanted 0, the stack 0
+  text changed by bf635048 and ad3d16be: variables.json code.k2.K2_FUNCTIONS notes: every side's addition is in the stack, and nothing else: yes
+  list changed by ae47ed88 and ad3d16be: variables.json code.archetypeSchema.ELEMENTS source.also: base 3, ae47ed88 1, ad3d16be 2, wanted 0, the stack 0
+  text changed by ae47ed88 and ad3d16be: variables.json code.archetypeSchema.ELEMENTS notes: every side's addition is in the stack, and nothing else: yes
+  list changed by ae47ed88 and ad3d16be: variables.json code.archetypeSchema.ELEMENTS engine_keys: base 0, ae47ed88 1, ad3d16be 1, wanted 2, the stack 2
+  list changed by ae47ed88 and ad3d16be: variables.json code.positions.DOMAIN_TAXONOMY source.also: base 3, ae47ed88 2, ad3d16be 2, wanted 1, the stack 1
+  text changed by ae47ed88 and ad3d16be: variables.json code.positions.DOMAIN_TAXONOMY notes: every side's addition is in the stack, and nothing else: yes
+  list changed by ae47ed88 and ad3d16be: variables.json code.chaptersResolve.LAND_VERB source.also: base 2, ae47ed88 1, ad3d16be 1, wanted 0, the stack 0
+  text changed by ae47ed88 and ad3d16be: variables.json code.chaptersResolve.LAND_VERB notes: every side's addition is in the stack, and nothing else: yes
+33962 fields checked in 3 files. Changed by one side (or by sides that agree): 882. Lists two sides or more changed: 7. Texts two sides or more changed: 6. The merger's own changes (lock_base leaves gone, the sentence in four notes, one cited line): 26. Not as wanted: 0

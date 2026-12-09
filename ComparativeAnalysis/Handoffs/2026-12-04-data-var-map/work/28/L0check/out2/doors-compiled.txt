@@ -1,0 +1,7 @@
+# how the two doors compile (a scratch probe in chkL0/l0b, restored after: k2.js reads the loader with a miss, WelcomeScreen reads the early slice with a miss)
+## live build, the end of the reading-content chunk
+`order.even`,`-`,`-`],[`丙午`,`mind.even`,`-`,`-`],[`丙午`,`order.even`,`-`,`-`]]}},n=!1,r=new Set,i=e(t,{onMiss:n?e=>{let t=[e.variable,e.sign,e.member,e.form,e.alternate].join(` > `);r.has(t)||(r.add(t),console.error(`[reading content] the whole file: no unit at ${t}. Pass { missing } or { optional: true } to unit() if the line is not there for every member.`))}:void 0}).unit;export{i as t};
+chunks that hold the miss message: index-CNjFoUkB.js reading-content-Cq-Dd84H.js 
+## dev build, the end of the reading-content chunk
+`order.even`,`-`,`-`],[`丙午`,`mind.even`,`-`,`-`],[`丙午`,`order.even`,`-`,`-`]]}},n=!0,r=new Set,i=e(t,{onMiss:n?e=>{let t=[e.variable,e.sign,e.member,e.form,e.alternate].join(` > `);r.has(t)||(r.add(t),console.error(`[reading content] the whole file: no unit at ${t}. Pass { missing } or { optional: true } to unit() if the line is not there for every member.`))}:void 0}).unit;export{i as t};
+chunks that hold the miss message: index-DqOqW-Ud.js reading-content-BosS1Gzp.js 

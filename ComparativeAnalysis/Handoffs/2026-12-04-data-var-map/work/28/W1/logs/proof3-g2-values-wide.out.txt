@@ -1,0 +1,16 @@
+the stack 8cb8ac27, main 362311b5, L0 c5ebc96f
+600 cases (plain), 16 parts each -> hash600-main-plain.json
+600 cases (plain), 16 parts each -> hash600-w1-plain.json
+mode plain: 600 cases, 9600 parts compared, 0 differ
+PASS
+compare plain exit 0
+600 cases (unwritten), 16 parts each -> hash600-main-unwritten.json
+600 cases (unwritten), 16 parts each -> hash600-w1-unwritten.json
+mode unwritten: 600 cases, 9600 parts compared, 0 differ
+PASS
+compare unwritten exit 0
+3000 cases (plain), 16 parts each -> hash3000-main.json
+3000 cases (plain), 16 parts each -> hash3000-w1.json
+mode plain: 3000 cases, 48000 parts compared, 0 differ
+PASS
+compare 3000 exit 0

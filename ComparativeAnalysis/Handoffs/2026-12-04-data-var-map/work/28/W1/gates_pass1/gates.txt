@@ -1,0 +1,25 @@
+The gates on scratchpad/wtW1 at c864ae5831c504680cc99ec99d9e4c1c1d86fdaa (c864ae58), one step after another (scripts/run_gates.sh). Exit codes:
+  eslint 0
+  npmcheck 0
+  map1 0
+  twins 0
+  map3 0
+  map4 0
+  content 0
+  md 0
+  lock 0
+  engine 0
+  pushcopy 0
+  npmbuild 0
+  distcopy 0
+  sizes 0
+finished Wed Dec  9 07:34:04 UTC 2026
+git status after npm run check: 0 changed files. After all the gates: 0 changed files
+eslint: ✖ 91 problems (0 errors, 91 warnings)
+map step 1:   wrote 0, unchanged 1419. Writers: docs 3, xlsx 1, dev 1, station 1412
+map step 3:   wrote 0, unchanged 1419. Writers: docs 3, xlsx 1, dev 1, station 1412
+content: reading-content.json and its early slice are current (8715 units of 282 variables, 1.70 MB, 1.46 MB compact; early slice 60 units, 7.9 KB).
+md: The md twins agree with the station: 284 twins, 8635 editable words, the sync base is current, every generated file is as a tool wrote it, and every copy in code of a word written from an md twin that can be read at its place holds it.
+lock: Every locked word is as moved from code (617 words).
+live markers (DevBar, data-devbar, dataVarMap) in scratchpad/W1/dist_w1_live (the npm run build dist, moved there): 0 files of 334
+sizes (no flag): ✓ the content file rides alone in its reading-content chunk, off the start-up load, and every precached file is under 2 MiB

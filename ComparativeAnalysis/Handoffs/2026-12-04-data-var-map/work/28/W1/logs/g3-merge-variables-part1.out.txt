@@ -1,0 +1,49 @@
+  list:  variables/code.almanacResolve.LIFT_WORD source also: base 2, ours 1, theirs 1, merged 0
+      out (theirs): components/dashboard/almanac/almanacResolve.js:35 LIFT_WORD (The app reads this code copy until its B26 batch 
+      out (ours): components/reading/chaptersResolve.js:30 LIFT_WORD (the same five words, read by Life Chapters)
+  text, both added to the end:  variables/code.almanacResolve.LIFT_WORD notes
+      ours adds:    B26 G2 (9 December 2026): chaptersResolve.js reads the content file through the loader, so its place has left source.also. Code places in other files are left, so the lock stays until their batches switch them.
+      theirs adds:  B26 G3 (9 December 2026): almanacResolve.js reads the word from the content file (liftWord). Its list LIFT_STEP holds the five members as keys. Life Chapters still reads its own copy.
+  list:  variables/code.positions.GATES source also: base 18, ours 11, theirs 17, merged 10
+      out (ours): content/positions.js:12 GATES (name. The app reads this code copy until its B26 batch switches the screen.)
+      out (ours): components/reading/chaptersResolve.js:27 GATE_NAME (name, the same four words)
+      out (ours): content/positions.js:18 CHAPTERS (chapter)
+      out (ours): components/reading/chaptersResolve.js:26 CHAPTER (chapter_short)
+      out (ours): components/reading/depthResolve.js:34 CHAPTER (chapter_short, the same four words)
+      out (theirs): engine/almanac/index.js:32 GATE_LIFE (life)
+      out (ours): components/reading/depthResolve.js:54 GATE_LIFE (life_draft)
+      out (ours): components/reading/domainsResolve.js:45 GATE_SPAN (age_span)
+  text, both added to the end:  variables/code.positions.GATES notes
+      ours adds:    B26 G2 (9 December 2026): positions.js, chaptersResolve.js, depthResolve.js, domainsResolve.js read the content file through the loader, so its 7 places have left source.also. Code places in other files are left, so the lock stays until their batches switch them.
+      theirs adds:  B26 G3 (9 December 2026): engine/almanac/index.js builds GATE_LIFE (the form life) from the content file. The other code places still hold their copies.
+  list:  variables/code.k2.K2_FUNCTIONS source also: base 2, ours 1, theirs 1, merged 0
+      out (ours): content/k2.js:33 K2_FUNCTIONS[].label (The app reads this code copy until its B26 batch switches the screen.)
+      out (theirs): engine/almanac/index.js:37 FN_OF_FAMILY (what the Almanac reads)
+  list:  variables/code.archetypeSchema.ELEMENTS source also: base 3, ours 1, theirs 2, merged 0
+      out (ours): contract/archetypeSchema.js:52 ELEMENTS (the five names are keys of the contract and the engine, which keep th
+      out (ours): components/journey/journeyData.js:29 EL_NAME (what the reading pages print)
+      out (theirs): engine/calculator.js:32 STEM_ELEM (what the Almanac reads)
+  text, both added to the end:  variables/code.archetypeSchema.ELEMENTS notes
+      ours adds:    B26 G2 (9 December 2026): journeyData.js reads the content file through the loader, so its place has left source.also. B26 G2 (9 December 2026): the list in contract/archetypeSchema.js is a list of keys that no screen prints, so its place moved from source.also to engine_keys (owner Q35), and the f
+      theirs adds:  B26 G3 (9 December 2026): the Almanac pages print an element name through the content file (almanacWords.js elWord). The engine keeps the name as its key (engine_keys).
+  list:  variables/code.archetypeSchema.ELEMENTS engine_keys: base 0, ours 1, theirs 1, merged 2
+      in (ours): contract/archetypeSchema.js:52 ELEMENTS (the list of the five names in the contract of the archetype fields. A
+      in (theirs): engine/calculator.js:32 STEM_ELEM (the element of each stem. The engine keys an element by its name (the chart
+  list:  variables/code.positions.DOMAIN_TAXONOMY source also: base 3, ours 2, theirs 2, merged 1
+      out (ours): content/positions.js:32 DOMAIN_TAXONOMY (the eight names. The app reads this code copy until its B26 batch swi
+      out (theirs): engine/almanac/index.js:29 DOMAINS (the same eight names, what the Almanac reads)
+  text, both added to the end:  variables/code.positions.DOMAIN_TAXONOMY notes
+      ours adds:    B26 G2 (9 December 2026): positions.js reads the content file through the loader, so its place has left source.also. Code places in other files are left, so the lock stays until their batches switch them.
+      theirs adds:  B26 G3 (9 December 2026): the Almanac pages print the name of a part of life through the content file (almanacWords.js domainWord). The engine keeps the name as its key (engine_keys).
+  list:  variables/code.chaptersResolve.LAND_VERB source also: base 2, ours 1, theirs 1, merged 0
+      out (ours): components/reading/chaptersResolve.js:34 LAND_VERB (the six verbs with a capital, set before "your {gate name}
+      out (theirs): components/dashboard/almanac/almanacResolve.js:32 VERB (the same six verbs with a small first letter, set into
+  text, both added to the end:  variables/code.chaptersResolve.LAND_VERB notes
+      ours adds:    B26 G2 (9 December 2026): chaptersResolve.js reads the content file through the loader, so its place has left source.also. Code places in other files are left, so the lock stays until their batches switch them.
+      theirs adds:  B26 G3 (9 December 2026): almanacResolve.js reads the verb from the content file and sets its first letter small (landVerb). Life Chapters still reads its own copy.
+  LOCK: code.almanacResolve.LIFT_WORD holds a lock_base and no code place in source.also ([])
+  LOCK: code.k2.K2_FUNCTIONS holds a lock_base and no code place in source.also ([])
+  LOCK: code.archetypeSchema.ELEMENTS holds a lock_base and no code place in source.also ([])
+  LOCK: code.chaptersResolve.LAND_VERB holds a lock_base and no code place in source.also ([])
+fields one side changed (theirs taken): 18. Lists merged: 7. Texts joined: 5. Settled by --hand: 1. Not settled: 0
+written: Reading/Database/datamap/variables.json

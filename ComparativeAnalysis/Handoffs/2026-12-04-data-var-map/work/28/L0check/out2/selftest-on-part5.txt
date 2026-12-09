@@ -1,0 +1,23 @@
+# the self test of part 6 run on the tool of part 5 (9b167f8a)
+M1. with a control, a real difference stands
+  ✗ A reads The Oak, B reads The Elm, the control never met the screen: exit 1 and the screen named
+  ✗ the control differs from A in a clock line only, B in the reading word: exit 1
+  ✗ B reads what the control reads (a clock line): set aside, exit 0, and printed by name with the three reads
+  ✗ B lost a screen and the control lost it too: set aside, and printed by name
+  ✓ B lost a screen the control holds: exit 1 and the screen named
+  ✓ B holds a screen A and the control lack: exit 1
+M2. a route asked for and not walked is no silent pass
+  ✗ compare: both runs asked for compat-reveal and hold no screen of it: exit 1 and the route named
+  ✗ check: the same run is not a sound capture: exit 1
+  ✗ check: a run whose walk of a route stopped: exit 1 and the route named
+  ✗ check: a start this build cannot have is named NOT WALKED and is no failure
+M3. a kept job is read back only when its record matches
+  ✗ the tool has --dry (the plan of a capture with no browser): without it a kept job cannot be held to anything
+S5. an empty or broken run does not pass
+  ✗ compare of two runs with no screen: exit 1
+  ✗ compare of two runs with no screen in common: exit 1
+  ✗ compare of runs of different capture logic: exit 1
+  ✗ and two sound runs with the same words pass, the last line naming the scope
+S6. sizes does not pass a dist whose files it cannot find
+  ✗ index.html names a script under another path: exit 1 and the file named
+✗ qa-words-same selftest: 14 of 16 tests failed (tool l0b/Elementum_App/tools/qa-words-same.part5.mjs)

@@ -1,0 +1,133 @@
+# compare of the mended tool on hand made runs (chkL0/syn2, no browser). Lines of the summary that say nothing here are cut.
+=== 1. Oak against Elm, the control never met the screen
+A A1: 3 screens, dist digest aaaaaaaaaaaa, capture logic 6, tool not reco
+B B1: 3 screens, dist digest bbbbbbbbbbbb, capture logic 6, tool not reco
+control C1: 2 screens, dist digest aaaaaaaaaaaa, capture logic 6, tool not reco
+control: text differs from A on 0 screens
+text: 3 screens in both, 2 the same byte for byte, 1 differ; 0 only in A, 0 only in B
+  set aside as the walk's own noise (the control holds the screen and B reads what the control reads, or the control lacks the screen B lacks): 0 that differ, 0 only in A, 0 only in B. Left as differences: 1, 0, 0
+  text differs:
+    c08|free|app-reading|button:Your Day Master#0: A "Your Day Master\nThe Oak" B "Your Day Master\nThe Elm" control has no such screen
+✗ 1 text differences (1 screens differ, 0 only in A, 0 only in B)
+✗ not the same, or not proved, on the scope walked (c08 as free, 2 routes, 3 screens)
+exit 1
+=== 2. the control differs from A in a clock line only, B in the reading word
+A A2: 3 screens, dist digest aaaaaaaaaaaa, capture logic 6, tool not reco
+B B2: 3 screens, dist digest bbbbbbbbbbbb, capture logic 6, tool not reco
+control C2: 3 screens, dist digest aaaaaaaaaaaa, capture logic 6, tool not reco
+control: text differs from A on 1 screens
+text: 3 screens in both, 2 the same byte for byte, 1 differ; 0 only in A, 0 only in B
+  set aside as the walk's own noise (the control holds the screen and B reads what the control reads, or the control lacks the screen B lacks): 0 that differ, 0 only in A, 0 only in B. Left as differences: 1, 0, 0
+  text differs:
+    c08|free|app-reading|button:Your Day Master#0: A "10:01\nYour Day Master\nThe Oak" B "10:01\nYour Day Master\nThe Elm" control "10:02\nYour Day Master\nThe Oak"
+✗ 1 text differences (1 screens differ, 0 only in A, 0 only in B)
+✗ not the same, or not proved, on the scope walked (c08 as free, 2 routes, 3 screens)
+exit 1
+=== 3. two runs that walked nothing
+A A3: 0 screens, dist digest aaaaaaaaaaaa, capture logic 6, tool not reco
+B B3: 0 screens, dist digest bbbbbbbbbbbb, capture logic 6, tool not reco
+text: 0 screens in both, 0 the same byte for byte, 0 differ; 0 only in A, 0 only in B
+✗ A: c08|free|app-reading: asked for and not walked (0 screens)
+✗ A: c08|free|app-today: asked for and not walked (0 screens)
+✗ A: the run holds no screen
+✗ B: c08|free|app-reading: asked for and not walked (0 screens)
+✗ B: c08|free|app-today: asked for and not walked (0 screens)
+✗ B: the run holds no screen
+✗ no screen is in both runs: nothing was held against anything
+✗ not the same, or not proved, on the scope walked (c08 as free, 2 routes, 0 screens)
+exit 1
+=== 4. B lost a screen A holds, the control lost it too (the director's choice)
+A A4: 3 screens, dist digest aaaaaaaaaaaa, capture logic 6, tool not reco
+B B4: 2 screens, dist digest bbbbbbbbbbbb, capture logic 6, tool not reco
+control C4: 2 screens, dist digest aaaaaaaaaaaa, capture logic 6, tool not reco
+control: text differs from A on 0 screens
+text: 2 screens in both, 2 the same byte for byte, 0 differ; 1 only in A, 0 only in B
+  set aside as the walk's own noise (the control holds the screen and B reads what the control reads, or the control lacks the screen B lacks): 0 that differ, 1 only in A, 0 only in B. Left as differences: 0, 0, 0
+  each screen set aside, with the three reads (read them: a word that comes and goes is a finding):
+    c08|free|app-reading|button:Your Day Master#0: A "Your Day Master\nThe Oak" B has no such screen control has no such screen
+✓ the same words on the scope walked, and on nothing else: c08 as free, 2 routes, 2 screens
+exit 0
+=== 5. the control is a second walk of B's bytes
+A A5: 3 screens, dist digest aaaaaaaaaaaa, capture logic 6, tool not reco
+B B5: 3 screens, dist digest bbbbbbbbbbbb, capture logic 6, tool not reco
+control C5: 3 screens, dist digest bbbbbbbbbbbb, capture logic 6, tool not reco
+⚠ the control is not a walk of A's bytes (another dist digest): it is no measure of the walk's own noise
+control: text differs from A on 1 screens
+text: 3 screens in both, 2 the same byte for byte, 1 differ; 0 only in A, 0 only in B
+  set aside as the walk's own noise (the control holds the screen and B reads what the control reads, or the control lacks the screen B lacks): 1 that differ, 0 only in A, 0 only in B. Left as differences: 0, 0, 0
+  each screen set aside, with the three reads (read them: a word that comes and goes is a finding):
+    c08|free|app-reading|button:Your Day Master#0: A "Your Day Master\nThe Oak" B "Your Day Master\nThe Elm" control "Your Day Master\nThe Elm"
+✓ the same words on the scope walked, and on nothing else: c08 as free, 2 routes, 3 screens
+exit 0
+=== 5b. the folder of B given as the control too
+A A5: 3 screens, dist digest aaaaaaaaaaaa, capture logic 6, tool not reco
+B B5: 3 screens, dist digest bbbbbbbbbbbb, capture logic 6, tool not reco
+control B5: 3 screens, dist digest bbbbbbbbbbbb, capture logic 6, tool not reco
+⚠ the control is not a walk of A's bytes (another dist digest): it is no measure of the walk's own noise
+control: text differs from A on 1 screens
+text: 3 screens in both, 2 the same byte for byte, 1 differ; 0 only in A, 0 only in B
+  set aside as the walk's own noise (the control holds the screen and B reads what the control reads, or the control lacks the screen B lacks): 1 that differ, 0 only in A, 0 only in B. Left as differences: 0, 0, 0
+  each screen set aside, with the three reads (read them: a word that comes and goes is a finding):
+    c08|free|app-reading|button:Your Day Master#0: A "Your Day Master\nThe Oak" B "Your Day Master\nThe Elm" control "Your Day Master\nThe Elm"
+✓ the same words on the scope walked, and on nothing else: c08 as free, 2 routes, 3 screens
+exit 0
+=== 6. the control was walked with a smaller cap, B lost the deep screen
+A A6: 3 screens, dist digest aaaaaaaaaaaa, capture logic 6, tool not reco
+B B6: 2 screens, dist digest bbbbbbbbbbbb, capture logic 6, tool not reco
+control C6: 2 screens, dist digest aaaaaaaaaaaa, capture logic 6, tool not reco
+⚠ control was walked with another scope than A (cases, tiers, routes, depth, deep or the cap)
+control: text differs from A on 0 screens
+text: 2 screens in both, 2 the same byte for byte, 0 differ; 1 only in A, 0 only in B
+  set aside as the walk's own noise (the control holds the screen and B reads what the control reads, or the control lacks the screen B lacks): 0 that differ, 1 only in A, 0 only in B. Left as differences: 0, 0, 0
+  each screen set aside, with the three reads (read them: a word that comes and goes is a finding):
+    c08|free|app-reading|button:Your Day Master#0: A "Your Day Master\nThe Oak" B has no such screen control has no such screen
+✓ the same words on the scope walked, and on nothing else: c08 as free, 2 routes, 2 screens
+exit 0
+=== 7. A holds no record of its capture logic, B is logic 6
+A A7: 3 screens, dist digest not recorded, capture logic not recorded, tool not reco
+B B7: 3 screens, dist digest bbbbbbbbbbbb, capture logic 6, tool not reco
+⚠ a run holds no record of its capture logic (a capture of an older tool): the walks may tap and wait another way
+text: 3 screens in both, 3 the same byte for byte, 0 differ; 0 only in A, 0 only in B
+  A: no record of the taps the cap left untried (a capture of an older tool: read its log.txt)
+✓ the same words on the scope walked, and on nothing else: c08 as free, 2 routes, 3 screens
+exit 0
+=== 8. B asked for app-today and holds no screen of it
+A A8: 3 screens, dist digest aaaaaaaaaaaa, capture logic 6, tool not reco
+B B8: 2 screens, dist digest bbbbbbbbbbbb, capture logic 6, tool not reco
+text: 2 screens in both, 2 the same byte for byte, 0 differ; 1 only in A, 0 only in B
+  only in A:
+    c08|free|app-today|: A "TODAY" B has no such screen
+✗ B: c08|free|app-today: asked for and not walked (0 screens)
+✗ 1 text differences (0 screens differ, 1 only in A, 0 only in B)
+✗ not the same, or not proved, on the scope walked (c08 as free, 2 routes, 2 screens)
+exit 1
+=== 9. both runs lack a route both asked for
+A A9: 1 screens, dist digest aaaaaaaaaaaa, capture logic 6, tool not reco
+B B9: 1 screens, dist digest bbbbbbbbbbbb, capture logic 6, tool not reco
+text: 1 screens in both, 1 the same byte for byte, 0 differ; 0 only in A, 0 only in B
+✗ A: c08|free|app-today: asked for and not walked (0 screens)
+✗ B: c08|free|app-today: asked for and not walked (0 screens)
+✗ not the same, or not proved, on the scope walked (c08 as free, 2 routes, 1 screens)
+exit 1
+=== 10. the control holds no dist digest and reads what B reads
+A A10: 3 screens, dist digest aaaaaaaaaaaa, capture logic 6, tool not reco
+B B10: 3 screens, dist digest bbbbbbbbbbbb, capture logic 6, tool not reco
+control C10: 3 screens, dist digest not recorded, capture logic 6, tool not reco
+control: text differs from A on 1 screens
+text: 3 screens in both, 2 the same byte for byte, 1 differ; 0 only in A, 0 only in B
+  set aside as the walk's own noise (the control holds the screen and B reads what the control reads, or the control lacks the screen B lacks): 1 that differ, 0 only in A, 0 only in B. Left as differences: 0, 0, 0
+  each screen set aside, with the three reads (read them: a word that comes and goes is a finding):
+    c08|free|app-reading|button:Your Day Master#0: A "Your Day Master\nThe Oak" B "Your Day Master\nThe Elm" control "Your Day Master\nThe Elm"
+✓ the same words on the scope walked, and on nothing else: c08 as free, 2 routes, 3 screens
+exit 0
+=== check on the run of case 8
+B8: 2 screens, dist digest bbbbbbbbbbbb, capture logic 6, tool not reco
+  cases c08; tiers free; 2 routes; read back 0 jobs, walked 0
+✗ c08|free|app-today: asked for and not walked (0 screens)
+✗ not a sound capture
+exit 1
+=== pixels: B differs from A in a block of 20 by 10 at x 100, y 200 on one screen, and in 2 pixels far apart on another where the control differs in 9 elsewhere
+pixels (read, not gated: work/28/MERGE.md): 3 screenshots compared, 1 identical, 1 within the control's noise, 1 over it
+  pixels over the control, the largest first:
+    c08|free|app-reading|button:One#0: 200 pixels differ (0.06% of the frame), box x 100 to 119, y 200 to 209 (20 by 10), control 0
+✓ the same words on the scope walked, and on nothing else: c08 as free, 1 routes, 3 screens. 1 screenshots differ in pixels: read the table above

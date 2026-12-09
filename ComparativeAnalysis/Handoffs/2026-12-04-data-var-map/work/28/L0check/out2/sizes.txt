@@ -1,0 +1,27 @@
+# sizes of the mended tool
+## the dist of the first check whose index.html names files under /app/ (none is found)
+start-up load (index.html, its scripts, modulepreloads, stylesheets and their static imports): 0 files, 0.00 KB raw, 0.00 KB gzip
+content chunk content-Cvgr7CXw.js: 30.43 KB raw, 12.13 KB gzip
+content chunk content-DGkXVvuK.js: 1260.01 KB raw, 356.07 KB gzip
+content chunk reading-content-Cw8YCrPF.js: 1427.08 KB raw, 404.36 KB gzip
+content chunk readingCore-Bvwbrl8n.js: 1.30 KB raw, 0.70 KB gzip
+the content file (digest c6a933479605) rides in: reading-content-Cw8YCrPF.js
+start-up load 0.00 KB raw against the limit of 900 KB
+cold open on an app route (the start-up load, then the app core and its static imports): 22 files, 4198.70 KB raw, 1191.59 KB gzip. The app core's own part: 22 files, 4198.70 KB raw, 1191.59 KB gzip
+⚠ the app core's part is 1191.59 KB gzip: the 30 s watchdog of App.jsx (CHUNK_WATCHDOG_MS) is sized for about 730 KB gzip. Not a failure: look at the watchdog while both content chunks ride here
+precached by the service worker: 52 files, the largest assets/reading-content-Cw8YCrPF.js 1427.08 KB (the line is 2048.00 KB, 2 MiB)
+✗ the start-up load is empty: no file index.html names was found in the dist
+✗ 8 files named by index.html or imported by a chunk are not in the dist: app/assets/index-DQdkziH8.js, app/assets/rolldown-runtime-BYbx6iT9.js, app/assets/engine-DIDbJtVB.js, app/assets/readingCore-Bvwbrl8n.js, app/assets/reading-content-Cw8YCrPF.js …. The loads above are not whole
+exit 1
+## a good live build with one chunk of the start-up load removed
+✗ 1 files named by index.html or imported by a chunk are not in the dist: assets/tokens-BJCox1Nd.js. The loads above are not whole
+exit 1
+## a good live build with a chunk outside the start-up load and the app core removed (CodexScreen): not seen, as designed
+✓ the start-up load is under its limit and every precached file is under 2 MiB (--no-content-yet: the content file is not bundled)
+exit 0
+## the five scratch builds of the first check (s1 good, s2 to s5 each a fault), no flag and with --no-content-yet
+s1: no flag exit 0, with the flag exit 0, 0 red lines, the app core's own part: 17 files, 3448.18 KB raw, 961.37 KB gzip
+s2: no flag exit 1, with the flag exit 1, 4 red lines, the app core's own part: 15 files, 760.99 KB raw, 200.82 KB gzip
+s3: no flag exit 1, with the flag exit 1, 2 red lines, the app core's own part: 16 files, 2020.99 KB raw, 556.91 KB gzip
+s4: no flag exit 1, with the flag exit 1, 2 red lines, the app core's own part: 17 files, 3438.82 KB raw, 959.85 KB gzip
+s5: no flag exit 1, with the flag exit 1, 2 red lines, the app core's own part: 16 files, 3449.35 KB raw, 961.48 KB gzip

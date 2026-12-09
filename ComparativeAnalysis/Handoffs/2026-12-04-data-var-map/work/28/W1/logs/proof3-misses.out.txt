@@ -1,0 +1,136 @@
+the stack 8cb8ac27, main 362311b5, L0 c5ebc96f
+dumped 72 exports of 15 modules to /dev/null (0 bytes)
+resolver outputs of 27 cases (DP2 false) -> /dev/null (0 bytes). Calls that threw: none
+resolver outputs of 27 cases (DP2 true) -> /dev/null (0 bytes). Calls that threw: none
+117 cases, 6 modules -> miss.values.json (86969550 bytes)
+PASS: 0 differences
+miss.exports.txt: 306 misses written, 0 other lines on stderr
+miss.resolvers.live.txt: 551 misses written, 0 other lines on stderr
+miss.resolvers.dev.txt: 551 misses written, 0 other lines on stderr
+miss.values.txt: 580 misses written, 0 other lines on stderr
+miss.g3values.txt: 4393 misses written, 0 other lines on stderr
+distinct addresses over the runs: 4919
+by door and variable:
+    277   the whole file: ELEMENT_PAIR.carry_yin
+     29   the whole file: ELEMENT_PAIR.mechanism_yin
+     10   the whole file: GOD.adj_catalyst
+     10   the whole file: GOD.adj_friction
+    180   the whole file: POSITION.domain_climb
+     50   the whole file: POSITION.domains
+    106   the whole file: tpl_almanac · ENERGY · day
+    106   the whole file: tpl_almanac · ENERGY · month
+    125   the whole file: tpl_almanac · ENERGY · year
+    240   the whole file: tpl_almanac · GOD · favours
+     16   the whole file: tpl_almanac · STAR · day
+      1   the whole file: tpl_almanac · TEMPLATED · echo
+     11   the whole file: tpl_almanac · TEMPLATED · favours_land
+      1   the whole file: tpl_almanac · TEMPLATED · ground
+      9   the whole file: tpl_almanac · TEMPLATED · head.energy
+     28   the whole file: tpl_almanac · TEMPLATED · head.lead
+     26   the whole file: tpl_almanac · TEMPLATED · land
+      1   the whole file: tpl_almanac · TEMPLATED · mark
+      1   the whole file: tpl_almanac · TEMPLATED · pillar
+      8   the whole file: tpl_almanac · TEMPLATED · rule
+    116   the whole file: tpl_chapters · ENERGY · year
+      1   the whole file: tpl_chapters · TEMPLATED · ground
+    143   the whole file: tpl_chapters · TEMPLATED · land
+     60   the whole file: tpl_depth · GOD · year_domain
+     12   the whole file: tpl_depth · STRUCTURE · status
+      5   the whole file: tpl_depth · TEMPLATED · bond
+     34   the whole file: tpl_depth · TEMPLATED · year_bond
+      2   the whole file: tpl_domains · domain_gaps
+    130   the whole file: tpl_year · animal
+     14   the whole file: tpl_year · closing
+     60   the whole file: tpl_year · domain
+    202   the whole file: tpl_year · feel
+     80   the whole file: tpl_year · hex
+      2   the whole file: tpl_year · hexname
+     11   the whole file: tpl_year · land
+    155   the whole file: tpl_year · lived.animal
+     17   the whole file: tpl_year · lived.closing
+     60   the whole file: tpl_year · lived.domain
+    221   the whole file: tpl_year · lived.feel
+    528   the whole file: tpl_year · lived.hex
+      1   the whole file: tpl_year · lived.hex.none
+     66   the whole file: tpl_year · lived.hexname
+     11   the whole file: tpl_year · lived.land
+      1   the whole file: tpl_year · lived.lunar
+    221   the whole file: tpl_year · lived.makeup
+    221   the whole file: tpl_year · lived.mantra
+      1   the whole file: tpl_year · lived.meet
+    166   the whole file: tpl_year · lived.react
+    105   the whole file: tpl_year · lived.seasons
+      7   the whole file: tpl_year · lived.star
+     15   the whole file: tpl_year · lived.tease
+      5   the whole file: tpl_year · lived.title.animal
+      9   the whole file: tpl_year · lived.title.domain
+      1   the whole file: tpl_year · lived.title.hex
+      1   the whole file: tpl_year · lived.title.hexline
+      5   the whole file: tpl_year · lived.title.land
+      1   the whole file: tpl_year · lived.title.makeup
+      1   the whole file: tpl_year · lived.title.meet
+     94   the whole file: tpl_year · lived.title.react
+     17   the whole file: tpl_year · lived.title.star
+      5   the whole file: tpl_year · lived.title.world
+      7   the whole file: tpl_year · lived.turn
+     45   the whole file: tpl_year · lived.world
+      4   the whole file: tpl_year · lived.worldname
+      1   the whole file: tpl_year · lunar
+    202   the whole file: tpl_year · makeup
+    202   the whole file: tpl_year · mantra
+      1   the whole file: tpl_year · meet
+    166   the whole file: tpl_year · react
+     90   the whole file: tpl_year · seasons
+      7   the whole file: tpl_year · star
+     11   the whole file: tpl_year · tease
+      2   the whole file: tpl_year · title.animal
+      1   the whole file: tpl_year · title.domain
+      1   the whole file: tpl_year · title.land
+      1   the whole file: tpl_year · title.meet
+     83   the whole file: tpl_year · title.react
+      7   the whole file: tpl_year · title.star
+      1   the whole file: tpl_year · title.world
+      7   the whole file: tpl_year · turn
+     35   the whole file: tpl_year · world
+      3   the whole file: tpl_year · worldname
+the first 40:
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_土.catalyst > clause > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_土.catalyst > remedy > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_土.friction > clause > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_土_excess > clause > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_土_excess > remedy > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_土_thin > clause > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_土_thin > remedy > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_土_unrooted > clause > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_土_unrooted > remedy > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_木.catalyst > clause > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_木.catalyst > remedy > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_木.friction > clause > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_木.friction > remedy > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_木_excess > clause > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_木_excess > remedy > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_木_missing > clause > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_木_missing > remedy > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_木_spared > clause > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_木_spared > remedy > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_木_thin > clause > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_木_thin > remedy > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_木_wide > clause > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_木_wide > remedy > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_水.catalyst > clause > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_水.catalyst > remedy > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_水.friction > clause > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_水.friction > remedy > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_水_excess > clause > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_水_excess > remedy > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_水_missing > clause > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_水_missing > remedy > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_水_spared > clause > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_水_spared > remedy > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_水_thin > clause > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_水_thin > remedy > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_水_wide > clause > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_水_wide > remedy > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_火.catalyst > remedy > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_火.friction > clause > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_火.friction > remedy > -

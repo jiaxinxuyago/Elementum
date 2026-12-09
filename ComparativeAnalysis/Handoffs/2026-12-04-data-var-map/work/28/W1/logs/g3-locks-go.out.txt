@@ -1,0 +1,6 @@
+  code.almanacResolve.LIFT_WORD: lock_base out (5 words: 00_NAMED/LIFT/lifts.json · word.Even, 00_NAMED/LIFT/lifts.json · word["Leans against you"], 00_NAMED/LIFT/lifts.json · word["Leans with you"], 00_NAMED/LIFT/lifts.json · word["Lifts you"], 00_NAMED/LIFT/lifts.json · word["Weighs on you"]). source.also []
+  code.k2.K2_FUNCTIONS: lock_base out (5 words: FAMILY/core.json · function_label, FAMILY/drive.json · function_label, FAMILY/duty.json · function_label, FAMILY/root.json · function_label, FAMILY/voice.json · function_label). source.also []
+  code.archetypeSchema.ELEMENTS: lock_base out (5 words: ELEMENT/earth.json · name, ELEMENT/fire.json · name, ELEMENT/metal.json · name, ELEMENT/water.json · name, ELEMENT/wood.json · name). source.also []
+  code.chaptersResolve.LAND_VERB: lock_base out (6 words: 00_NAMED/EVENT_KIND/event_kinds.json · land_verb.bind, 00_NAMED/EVENT_KIND/event_kinds.json · land_verb.clash, 00_NAMED/EVENT_KIND/event_kinds.json · land_verb.frame, 00_NAMED/EVENT_KIND/event_kinds.json · land_verb.harm, 00_NAMED/EVENT_KIND/event_kinds.json · land_verb.punish, 00_NAMED/EVENT_KIND/event_kinds.json · land_verb.repeat). source.also []
+4 records, 21 words
+written

@@ -1,0 +1,34 @@
+# check (no browser) on the builder's small walks of part 6 (scratchpad/L0b/p6)
+## small_dev
+L0b/p6/small_dev: 81 screens, dist digest 3888ffeaf091, capture logic 6, tool 0411bdd6
+  cases c08; tiers free; 5 routes; read back 1 jobs, walked 0
+  no route walk met the cap of 120 screens
+  never tapped (they leave the app, pay, sign out, delete, share or save): 0 labels
+  map pages with a test: 139, met by a screen: 21, met by none: 118 (the tests describe the dev design: on a live build most are not met)
+      not met: (list cut)
+✓ a whole and sound capture: every route asked holds a screen, no walk stopped, no screen read too early
+exit 0
+## small_live
+L0b/p6/small_live: 39 screens, dist digest 640965071eef, capture logic 6, tool 79d131ed
+  cases c08; tiers free; 5 routes; read back 0 jobs, walked 1
+  no route walk met the cap of 120 screens
+  never tapped (they leave the app, pay, sign out, delete, share or save): 0 labels
+  NOT WALKED on this build: upgrade-welcome (it is reached by the dev hook window.__welcomeSeeker alone, which the live build does not carry)
+  map pages with a test: 139, met by a screen: 3, met by none: 136 (the tests describe the dev design: on a live build most are not met)
+      not met: (list cut)
+✓ a whole and sound capture: every route asked holds a screen, no walk stopped, no screen read too early
+exit 0
+## reading_dev
+L0b/p6/reading_dev: 120 screens, dist digest 3888ffeaf091, capture logic 6, tool 0411bdd6
+  cases c08; tiers free; 1 routes; read back 0 jobs, walked 1
+  the cap of 120 screens cut 1 route walks: 159 taps of the second level left untried (raise it with --max-states: each tap left is one screen or more, about 1.7 s each)
+      c08|free|app-reading: 159 taps left untried
+  never tapped (they leave the app, pay, sign out, delete, share or save): 5 labels: "Copy link", "Save image", "Share to Instagram", "Share to TikTok", "Share to X"
+  so the share card's status lines ("Rendering your card…", "Image saved …", the failure line) are read on no screen: they come and go by their own clock
+  NOT WALKED, not asked for: compat-reveal
+  NOT WALKED, not asked for: dm-change-note
+  NOT WALKED, not asked for: upgrade-welcome
+  map pages with a test: 139, met by a screen: 19, met by none: 120 (the tests describe the dev design: on a live build most are not met)
+      not met: (list cut)
+✓ a whole and sound capture: every route asked holds a screen, no walk stopped, no screen read too early
+exit 0

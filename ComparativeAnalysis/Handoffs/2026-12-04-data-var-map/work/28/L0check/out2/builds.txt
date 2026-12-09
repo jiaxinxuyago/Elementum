@@ -1,0 +1,22 @@
+# builds of c5ebc96f (chkL0/l0b) against origin/main f93882a9 (chkL0/main2), 9 December 2026, one at a time
+live: 334 files in L0, 334 in main, 0 differ by sha1
+dev: 338 files in L0, 338 in main, 0 differ by sha1
+against the builds of part 5 from the first check: live 0 differ, dev 0 differ
+live marker DevBar: 0 files
+live marker data-devbar: 0 files
+live marker dataVarMap: 0 files
+live marker reading-content: 0 files
+l0-live build (npm run build, with its postbuild where the tree has one): rc=0
+main-live build (npm run build, with its postbuild where the tree has one): rc=0
+l0-dev build (npm run build, with its postbuild where the tree has one): rc=0
+main-dev build (npm run build, with its postbuild where the tree has one): rc=0
+## the end of L0's live build log (postbuild: sizes)
+    assets/content-CtxU0xxu.js 1260.01 KB (356.07 KB gzip)
+    assets/appCore-ByEfMqv1.js 311.14 KB (83.71 KB gzip)
+    assets/appCore-Br9Tkr-L.css 204.09 KB (35.62 KB gzip)
+    assets/AlmanacViews-DsfTosOn.js 57.23 KB (16.17 KB gzip)
+    assets/readingResolve-AryQpbWp.js 40.17 KB (14.80 KB gzip)
+    assets/content-o4s3FYcx.js 30.43 KB (12.13 KB gzip)
+precached by the service worker: 50 files, the largest assets/content-CtxU0xxu.js 1260.01 KB (the line is 2048.00 KB, 2 MiB)
+✓ the start-up load is under its limit and every precached file is under 2 MiB (--no-content-yet: the content file is not bundled)
+rc=0

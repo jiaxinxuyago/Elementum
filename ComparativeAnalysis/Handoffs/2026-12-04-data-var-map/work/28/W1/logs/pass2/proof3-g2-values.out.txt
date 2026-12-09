@@ -1,0 +1,10 @@
+the stack 2578c560, main 362311b5, L0 c5ebc96f
+117 cases, 6 modules -> values.main.json (86969550 bytes)
+117 cases, 6 modules -> values.w1.json (86969550 bytes)
+same    tables > glossary (60 leaves)
+cases: 117. Leaves compared: 1439844. Station keys the charts reached: 1857 (0 read a draft line).
+whole dumps byte for byte the same: true
+PASS: 0 differences
+compare exit 0
+c814780fc002f55e2eb533e3ad876ac47833b35a  values.main.json
+c814780fc002f55e2eb533e3ad876ac47833b35a  values.w1.json

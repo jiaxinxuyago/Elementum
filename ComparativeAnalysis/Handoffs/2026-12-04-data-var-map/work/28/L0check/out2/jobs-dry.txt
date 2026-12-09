@@ -1,0 +1,27 @@
+# kept jobs and the dry plan (no browser). The kept job chkL0/m3out/jobs/c08__free.json was written by hand with the record the tool asks for on my live build (digest 640965071eef), and with a route whose walk stopped.
+## the same dist: read back (the job holds a stopped route and is read back all the same)
+dist d2-l0-live (digest 640965071eef, 334 files), capture logic 6
+1 cases and tiers read back, 0 to walk:
+  c08 free: read back from jobs/ (1 screens, walked 2026-12-09T07:00:00Z)
+## main's own live build in another folder (the same bytes): read back
+dist d2-main-live (digest 640965071eef, 334 files), capture logic 6
+1 cases and tiers read back, 0 to walk:
+  c08 free: read back from jobs/ (1 screens, walked 2026-12-09T07:00:00Z)
+## the dev build (other bytes)
+dist d2-l0-dev (digest 3888ffeaf091, 338 files), capture logic 6
+0 cases and tiers read back, 1 to walk:
+  c08 free: walked again, the kept job is not read back: it was walked on another dist (digest 640965071eef, this dist 3888ffeaf091)
+## a copy of the live build with one byte added to one file
+dist d2-live-1byte (digest 9b008678010c, 334 files), capture logic 6
+0 cases and tiers read back, 1 to walk:
+  c08 free: walked again, the kept job is not read back: it was walked on another dist (digest 640965071eef, this dist 9b008678010c)
+## other routes
+0 cases and tiers read back, 1 to walk:
+  c08 free: walked again, the kept job is not read back: it was walked with other routes (2 then, 1 now)
+## another cap
+0 cases and tiers read back, 1 to walk:
+  c08 free: walked again, the kept job is not read back: it was walked with another max states (120, now 300)
+## a running server in place of a dist
+dist none: the server at http://127.0.0.1:9/, capture logic 6
+0 cases and tiers read back, 1 to walk:
+  c08 free: walked again, the kept job is not read back: this capture walks a running server (--base): no digest of a dist to hold it against

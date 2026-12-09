@@ -1,0 +1,223 @@
+tpl_hour_chip · pattern: 1 words, shown from 1 code files, 1 places
+    components/reading/ReadingPillarChartCard.jsx:116 (div.hour-chip, the sentence in JSX. The app reads this code
+tpl_relation_row · pattern: 1 words, shown from 7 code files, 21 places
+    components/journey/LadderViews.jsx:125 (with a full stop. The app reads this code copy until its B26 batch swi
+    components/journey/RunSequence.jsx:93 (in the aria-label, then ". Open its page")
+    components/journey/RunSequence.jsx:97 (the function as FnText)
+    components/journey/EnergyJourney.jsx:65 (with " energy.")
+    components/journey/EnergyJourney.jsx:247 (in the aria-label, then ". Read what it means in you")
+    components/journey/EnergyJourney.jsx:252 (with a full stop)
+    components/journey/EnergyJourney.jsx:366 (with a full stop)
+    components/journey/FunctionReading.jsx:37 (with a full stop)
+    components/journey/MergedViews.jsx:382 (the function as FnText in focus)
+    components/journey/MergedViews.jsx:567 (with " energy.")
+    components/journey/MergedViews.jsx:578 (with " energy.")
+    components/reading/ReadingDayMasterCard.jsx:35 (in the aria-label, then ", open its reading")
+    components/reading/ReadingDayMasterCard.jsx:40 (the names in bold)
+    components/journey/JourneyStage.jsx:562 (with a full stop, the older design)
+    components/journey/JourneyStage.jsx:841 (the names in bold, then the condition pill, the older design)
+    components/journey/JourneyStage.jsx:856 (the names in bold, the words in span.ik-is, the grow rows of the olde
+    components/journey/JourneyStage.jsx:864 (the names in bold, the words in span.ik-is, the release rows of the o
+    components/journey/JourneyStage.jsx:1115 (with a full stop, the older design)
+    components/journey/JourneyStage.jsx:1205 (the LeafReader title, the older design)
+    components/journey/JourneyStage.jsx:1220 (with a full stop, the older design)
+    components/journey/JourneyStage.jsx:1727 (the older design)
+code.CodexScreen.ENTRIES: 40 words, shown from 1 code files, 1 places
+    components/dashboard/CodexScreen.jsx:29 ENTRIES (title, hanzi, def and body of each entry. The app reads this 
+code.journeyData.words_sheet: 9 words, shown from 1 code files, 1 places
+    components/journey/JourneyStage.jsx:148 DEPTH_WORDS (seat, gate, decade, star, shown with the depth sections)
+code.dayMetrics.STAGE_EN: 12 words, shown from 1 code files, 1 places
+    engine/dayMetrics.js:60 STAGE_EN (The app reads this code copy until its B26 batch switches the screen.)
+code.dayMetrics.facts: 34 words, shown from 1 code files, 9 places
+    engine/dayMetrics.js:64 SEAT (Day and Month in tie_day and tie_month. The app reads this code copy until its B
+    engine/dayMetrics.js:89 tieFact (tie_day, tie_month)
+    engine/dayMetrics.js:108 liftFact (lift_grows, lift_weighs, lift_even)
+    engine/dayMetrics.js:109 godFact (god, and the head of god_rests, god_draws, god_leaves, god_measured, god_qui
+    engine/dayMetrics.js:113 driveFacts (drive)
+    engine/dayMetrics.js:118 moodFacts (mood)
+    engine/dayMetrics.js:124 staminaFacts (stamina)
+    engine/dayMetrics.js:131 closeFacts (closeness)
+    engine/dayMetrics.js:146 mindFacts (mind)
+code.compatMetrics.facts: 35 words, shown from 1 code files, 9 places
+    engine/compatMetrics.js:65 SEAT (Year, Month and Day in tie_year, tie_month and tie_day. The app reads this co
+    engine/compatMetrics.js:80 tieFact (tie_year, tie_month, tie_day)
+    engine/compatMetrics.js:112 easeFacts (comfort)
+    engine/compatMetrics.js:117 teamFacts (growth)
+    engine/compatMetrics.js:123 sparkFacts (chemistry)
+    engine/compatMetrics.js:127 closeFacts (trust)
+    engine/compatMetrics.js:136 stayFacts (lasting)
+    engine/compatMetrics.js:162 facts (gives)
+    engine/compatMetrics.js:152 leadFacts (leads)
+code.CompatB1.WHERE: 5 words, shown from 1 code files, 2 places
+    components/dashboard/tabs/CompatB1.jsx:71 WHERE (The app reads this code copy until its B26 batch switches the
+    components/dashboard/tabs/CompatB1.jsx:72 stand (WHERE[b.level], and Even for a level it does not hold)
+code.compatMetrics.TIE_WORD: 14 words, shown from 2 code files, 2 places
+    engine/compatMetrics.js:79 TIE_WORD (word, read by the pair facts. The app reads this code copy until its B26 
+    engine/dayMetrics.js:65 TIE_WORD (verb, read by the day facts)
+code.MetricBars.stand_words: 10 words, shown from 2 code files, 2 places
+    components/journey/MetricBars.jsx:67 (trait and style. The app reads this code copy until its B26 batch switch
+    components/dashboard/tabs/CompatB1.jsx:72 stand (trait. A thread is said with WHERE)
+code.chartDepth.STRUCTURE_NAME: 22 words, shown from 1 code files, 1 places
+    engine/depth/chartDepth.js:35 STRUCTURE_NAME (zh and en of the eleven structures. The app reads this code copy
+code.stars.STARS: 38 words, shown from 1 code files, 4 places
+    engine/depth/stars.js:27 STARS (en and zh of 17 stars. The app reads this code copy until its B26 batch switch
+    engine/depth/stars.js:66 DAY_PILLAR_STARS (kuigang)
+    engine/depth/stars.js:104 kongwang (starsOf: the zh and en of the Empty Seat typed again where the engine buil
+    engine/depth/stars.js:115 kongwang (arrivingStars: the zh and en of the Empty Seat typed again where the engin
+code.positions.GATES: 40 words, shown from 5 code files, 10 places
+    engine/depth/chartDepth.js:25 GATE_OF (name, the same four words)
+    components/journey/DomainsViews.jsx:23 GATE_NAME (name, the same four words)
+    components/journey/DepthViews.jsx:26 GATE_NAME (chapter_word)
+    components/journey/GuidanceHub.jsx:47 (chapter_word, the same four words in the strip of the four chapters)
+    components/journey/GuidanceHub.jsx:40 (chapter_word, the four words in the regular expression that reads the w
+    components/journey/ChaptersViews.jsx:145 (chapter_word, the four words in the regular expression that reads th
+    components/journey/ChaptersViews.jsx:208 (chapter_word, the four words in the regular expression that reads th
+    components/journey/DepthViews.jsx:27 GATE_AGES (age_span_dash)
+    components/journey/DepthViews.jsx:29 GATE_AGES_WORDED (age_span_worded)
+    components/journey/ChaptersViews.jsx:211 AGE_SPAN (age_span_head)
+code.MergedViews.pillOf: 6 words, shown from 9 code files, 43 places
+    components/journey/MergedViews.jsx:227 pillOf (word and button. The app reads this code copy until its B26 bat
+    components/journey/WheelMotion.jsx:69 VERB (word, the same three words for the wheel)
+    components/journey/BlueprintFigures.jsx:161 (word: Grow)
+    components/journey/BlueprintFigures.jsx:162 (word: Release)
+    components/journey/ChaptersViews.jsx:253 (word: Grow)
+    components/journey/EnergyJourney.jsx:39 (word: Keep, Release, Grow)
+    components/journey/EnergyJourney.jsx:44 (word: Release, Grow, Keep. button: Release it, Grow it)
+    components/journey/EnergyJourney.jsx:325 (word: Release, Grow)
+    components/journey/EnergyJourney.jsx:380 (word: Release, Grow)
+    components/journey/JourneyStage.jsx:518 (word: Release)
+    components/journey/JourneyStage.jsx:519 (word: Grow)
+    components/journey/JourneyStage.jsx:977 (word: Grow)
+    components/journey/JourneyStage.jsx:978 (word: Release)
+    components/journey/JourneyStage.jsx:1278 (word: Release)
+    components/journey/JourneyStage.jsx:1280 (word: Grow)
+    components/journey/JourneyStage.jsx:1846 (word: Release)
+    components/journey/JourneyStage.jsx:1847 (word: Grow)
+    components/journey/JourneyStage.jsx:1851 (word: Keep)
+    components/journey/JourneyStage.jsx:1900 (word: Grow)
+    components/journey/JourneyStage.jsx:1914 (word: Release)
+    components/journey/MergedViews.jsx:228 (word: Grow, Keep. button: Grow it)
+    components/journey/MergedViews.jsx:331 (word: Release)
+    components/journey/MergedViews.jsx:333 (word: Grow)
+    components/journey/MergedViews.jsx:470 (word: Grow)
+    components/journey/MergedViews.jsx:471 (word: Release)
+    components/journey/MergedViews.jsx:532 (word: Release, Grow, Keep)
+    components/journey/MergedViews.jsx:534 (word: Keep)
+    components/journey/MergedViews.jsx:535 (word: Release, Grow)
+    components/journey/RunSequence.jsx:282 (word: Grow)
+    components/journey/RunSequence.jsx:295 (word: Release)
+    components/journey/V5Views.jsx:96 (word: Keep)
+    components/journey/V5Views.jsx:99 (word: Release)
+    components/journey/V5Views.jsx:100 (word: Grow)
+    components/journey/V5Views.jsx:121 (button: Release it, Grow it)
+    components/journey/V5Views.jsx:131 (word: Release)
+    components/journey/V5Views.jsx:132 (word: Grow)
+    components/journey/WheelMotion.jsx:183 (word: Release)
+    components/journey/WheelMotion.jsx:185 (word: Keep)
+    components/journey/WheelMotion.jsx:186 (word: Grow)
+    components/reading/ReadingDayMasterCard.jsx:27 (word: Release)
+    components/reading/ReadingDayMasterCard.jsx:28 (word: Grow)
+    components/reading/ReadingDayMasterCard.jsx:140 (word: Grow)
+    components/reading/ReadingDayMasterCard.jsx:141 (word: Release)
+code.journeyData.EL_HZ: 5 words, shown from 2 code files, 2 places
+    components/journey/EnergyJourney.jsx:25 HAN
+    components/journey/RunSequence.jsx:73 HAN
+code.RunSequence.body_mind_line: 1 words, shown from 3 code files, 3 places
+    components/journey/RunSequence.jsx:246 (RunSequence, the Codex box: the two names in bold. The app reads this 
+    components/journey/MergedViews.jsx:444 (RunPage, p.mg-you: the two names in bold)
+    components/reading/ReadingDayMasterCard.jsx:121 (ConditionReading, p.cr-you: the two names in bold)
+code.DomainsViews.claim: 3 words, shown from 4 code files, 4 places
+    components/journey/DomainsViews.jsx:72 claim (hubClaim: single, pair, even. The app reads this code copy until
+    components/journey/DepthViews.jsx:117 (single and pair in JSX, no full stop, the names in bold)
+    components/journey/V5Views.jsx:164 (single and pair, no full stop)
+    components/journey/JourneyStage.jsx:598 domains (v5Next.domains: single and pair, no full stop)
+code.EnergyJourney.RelationMark: 5 words, shown from 1 code files, 1 places
+    components/journey/EnergyJourney.jsx:193 said (the caption, and the core form at line 189. A mark between two 
+code.V5Views.AcrossChart: 9 words, shown from 1 code files, 4 places
+    components/journey/V5Views.jsx:268 (AcrossChart: decade_one, decade_many, the live build. The app reads this c
+    components/journey/V5Views.jsx:267 (AcrossChart: decade_one_aged, decade_many_aged, under DP2)
+    components/journey/V5Views.jsx:274 (AcrossChart: returns_one, returns_many)
+    components/journey/V5Views.jsx:255 hits (AcrossChart: period_day, period_month, period_year)
+code.positions.DOMAIN_TAXONOMY: 8 words, shown from 1 code files, 1 places
+    components/journey/EnergyJourney.jsx:137 ALL (the same eight names, the list the energy page prints its row of
+code.depthResolve.need_label: 14 words, shown from 1 code files, 3 places
+    components/journey/BlueprintFigures.jsx:136 STATE_WORD (figure)
+    components/journey/BlueprintFigures.jsx:140 rank (the five rank words, the same)
+    components/journey/BlueprintFigures.jsx:149 (absent: known_gates and chart)
+code.BlueprintFigures.TIE_ZH: 6 words, shown from 1 code files, 1 places
+    components/journey/BlueprintFigures.jsx:27 TIE_ZH (the six signs. The app reads this code copy until its B26 b
+code.ChaptersViews.year_head: 3 words, shown from 1 code files, 1 places
+    components/journey/ChaptersViews.jsx YearCard
+code.ChaptersViews.years_lock: 1 words, shown from 1 code files, 2 places
+    components/journey/ChaptersViews.jsx ChaptersPaper lock
+    components/journey/ChaptersViews.jsx EnergyChaptersPage lock
+code.DepthViews.seatHead: 3 words, shown from 1 code files, 2 places
+    components/journey/DepthViews.jsx:236 seatHead (DomainPaper: one, many, none. The app reads this code copy unt
+    components/journey/DepthViews.jsx:307 (DomainReadingCards, the live page: one, many, in JSX)
+code.DepthViews.domain_frames: 11 words, shown from 2 code files, 16 places
+    components/journey/DepthViews.jsx:268 (DomainPaper: eyebrow. The app reads this code copy until its B26 batch 
+    components/journey/DepthViews.jsx:240 Door (DomainPaper: door)
+    components/journey/DepthViews.jsx:258 Lock (DomainPaper: seats_lock)
+    components/journey/DepthViews.jsx:281 lockPage (DomainPaper: decade_lock and decade_none)
+    components/journey/DepthViews.jsx:282 lockPage (DomainPaper: year_lock and year_none)
+    components/journey/DepthViews.jsx:182 (DomainScrolls: read)
+    components/journey/DepthViews.jsx:293 (DomainReadingCards, the live page: eyebrow_caps)
+    components/journey/DepthViews.jsx:315 (DomainReadingCards: seat_lock)
+    components/journey/DepthViews.jsx:318 Lock (DomainReadingCards: seats_lock)
+    components/journey/DepthViews.jsx:322 (DomainReadingCards: door, with " ›" after it)
+    components/journey/DepthViews.jsx:327 (DomainReadingCards: decade_none)
+    components/journey/DepthViews.jsx:329 Lock (DomainReadingCards: decade_lock)
+    components/journey/DepthViews.jsx:333 (DomainReadingCards: year_none)
+    components/journey/DepthViews.jsx:335 Lock (DomainReadingCards: year_lock)
+    components/journey/JourneyStage.jsx:1619 (back, the domain view)
+    components/journey/JourneyStage.jsx:1674 (back, the domain page)
+code.JourneyStage.v5Next: 1 words, shown from 3 code files, 3 places
+    components/journey/JourneyStage.jsx:599 chapters (v5Next.chapters. The app reads this code copy until its B26 
+    components/journey/V5Views.jsx:173 (the chapters tile: the same words in JSX, the decade after them)
+    components/journey/DepthViews.jsx:135 (the chapters line: the same words in JSX, the chapter name in bold, the
+code.DepthViews.stars_years_lock: 1 words, shown from 1 code files, 2 places
+    components/journey/DepthViews.jsx:403 Lock (StarsPaper. The app reads this code copy until its B26 batch switc
+    components/journey/DepthViews.jsx:456 Lock (the cards view)
+code.CodexScreen.ref: 10 words, shown from 1 code files, 8 places
+    components/dashboard/CodexScreen.jsx:29 ENTRIES (ref, one function an entry builds its line. The app reads thi
+    components/dashboard/CodexScreen.jsx:39 (What is BaZi?)
+    components/dashboard/CodexScreen.jsx:52 (Day Master: band and no_band)
+    components/dashboard/CodexScreen.jsx:66 (The Five Elements: dominant and no_dominant)
+    components/dashboard/CodexScreen.jsx:79 (The Council)
+    components/dashboard/CodexScreen.jsx:91 (Life Chapters)
+    components/dashboard/CodexScreen.jsx:103 (Clashes & Combinations: many and one)
+    components/dashboard/CodexScreen.jsx:124 (Yin / Yang Polarity)
+code.dayMetrics.labels: 7 words, shown from 1 code files, 1 places
+    engine/dayMetrics.js:152 bars (the label of each measure, and the ends of mind at line 157. The app reads this
+code.compatMetrics.labels: 11 words, shown from 1 code files, 1 places
+    engine/compatMetrics.js:156 bars (the label of each measure, and the ends of gives and leads at lines 162 and 
+code.AlmanacViews.CODEX_NOTE: 7 words, shown from 2 code files, 2 places
+    components/dashboard/tabs/CompatB1.jsx:342 (Clashes and combinations, typed in the Codex door of the pair page
+    components/journey/DepthViews.jsx:59 (door.label: the label of the Codex door, typed at the door of the Bluepr
+code.CompatB1.TIE: 10 words, shown from 1 code files, 1 places
+    components/dashboard/tabs/CompatB1.jsx:94 TIE (said and zh of the five relations, lines 95 to 99. The app read
+code.CompatB1.measuresHead: 8 words, shown from 1 code files, 3 places
+    components/dashboard/tabs/CompatB1.jsx:78 measuresHead (highest, top_low, even, even_between. The app reads th
+    components/dashboard/tabs/CompatB1.jsx:74 FORM (the give more and lead words of you_give, they_give, you_lead,
+    components/dashboard/tabs/CompatB1.jsx:75 say (the You and They words of you_give, they_give, you_lead, they_l
+code.AlmanacViews.CUE: 7 words, shown from 1 code files, 1 places
+    components/journey/DepthViews.jsx:218 YEAR_CUE (its own copy of the four words, read by a domain page)
+code.ProfileScreen.energy_current: 2 words, shown from 4 code files, 7 places
+    components/dashboard/tabs/ProfileScreen.jsx:64 energyCurrent (the two values, chosen by the polarity of the Da
+    components/onboarding/OnboardingSteps.jsx:923 (Forward / Yang, the same word typed as the label of a choice of
+    components/onboarding/OnboardingSteps.jsx:924 (Inward / Yin, the same word typed as the label of a choice of t
+    components/dashboard/CompatFriendSteps.jsx:260 (Forward / Yang, the same word typed as the label of a choice o
+    components/dashboard/CompatFriendSteps.jsx:261 (Inward / Yin, the same word typed as the label of a choice of 
+    components/dashboard/CompatFriendB1.jsx:267 (Forward / Yang, the same word typed as the label of a choice of t
+    components/dashboard/CompatFriendB1.jsx:268 (Inward / Yin, the same word typed as the label of a choice of the
+code.ChartResonanceScreen.HOURS: 36 words, shown from 1 code files, 1 places
+    components/dashboard/ChartResonanceScreen.jsx:21 HOURS (br, animal and win of the twelve rows, lines 22 to 33.
+code.ChartResonanceScreen.ROUNDS: 15 words, shown from 1 code files, 1 places
+    components/dashboard/ChartResonanceScreen.jsx:37 ROUNDS (q and opts[].t: every question and answer. The tags s
+code.ChartResonanceScreen.confNote: 3 words, shown from 1 code files, 1 places
+    components/dashboard/ChartResonanceScreen.jsx:136 confNote (high, moderate, approximate. The app reads this co
+code.ChartResonanceScreen.result_templates: 2 words, shown from 1 code files, 2 places
+    components/dashboard/ChartResonanceScreen.jsx:161 (the runner chip: runner. The app reads this code copy until
+    components/dashboard/ChartResonanceScreen.jsx:165 (the add button: add)
+
+40 records hold a lock, 456 words. Records with a place in a file wave 1 changed: 0

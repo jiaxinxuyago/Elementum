@@ -1,0 +1,34 @@
+
+L0: 31 named by proof 2
+    12  a seal of a placeholder template (a hash, no word)
+    14  list entry of the base another side took out
+     1  a count line (the same words, other numbers)
+     4  a view of a merged record (a page the map tool writes from variables.json)
+     0  NOT EXPLAINED
+
+G1: 44 named by proof 2
+     6  a count line (the same words, other numbers)
+    12  a seal of a placeholder template (a hash, no word)
+    13  list entry of the base another side took out
+     8  a view of a merged record (a page the map tool writes from variables.json)
+     5  md row, the same key and word (the lock note differs)
+     0  NOT EXPLAINED
+
+G2: 113 named by proof 2
+    19  a view of a merged record (a page the map tool writes from variables.json)
+    12  a seal of a placeholder template (a hash, no word)
+    13  list entry of the base another side took out
+    64  md row, the same key and word (the lock note differs)
+     5  text joined (the stack holds this side's addition)
+     0  NOT EXPLAINED
+
+G3: 130 named by proof 2
+     7  a count line (the same words, other numbers)
+    22  a view of a merged record (a page the map tool writes from variables.json)
+    12  a seal of a placeholder template (a hash, no word)
+    14  list entry of the base another side took out
+    69  md row, the same key and word (the lock note differs)
+     6  text joined (the stack holds this side's addition)
+     0  NOT EXPLAINED
+
+RESULT: everything proof 2 named is a view of a merged record or a count. No word is missing.

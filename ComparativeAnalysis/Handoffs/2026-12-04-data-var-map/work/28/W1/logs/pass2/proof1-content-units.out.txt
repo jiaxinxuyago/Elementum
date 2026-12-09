@@ -1,0 +1,40 @@
+
+Elementum_App/src/content/reading-content.json
+  stack HEAD: 8715 units of 282 variables, counts {"variables":282,"units":8715,"out_of_reach":233}, sha256:fc9c27917215e0bbfd56340c5e5e00bd89ca0402ee806c81595639d9cfb27426
+  L0 c5ebc96f: 8710 units of 282 variables, sha256:c6a933479605dfdd9854d2ec18a4b1cc5823a879a1c4a1196812307e2bc179f2
+    in the stack with the same words: 8710 of 8710. Missing from the stack: 0. Other words in the stack: 0.
+    units the stack holds and L0 does not: 5 (code.dailyGuidance.RELATIONS: 5)
+    out of reach marks: 233 in L0, 233 in the stack, 0 of L0's not in the stack, 0 only in the stack
+    the whole file byte for byte the same as the stack's: no
+  G1 bf635048: 8715 units of 282 variables, sha256:fc9c27917215e0bbfd56340c5e5e00bd89ca0402ee806c81595639d9cfb27426
+    in the stack with the same words: 8715 of 8715. Missing from the stack: 0. Other words in the stack: 0.
+    units the stack holds and G1 does not: 0
+    out of reach marks: 233 in G1, 233 in the stack, 0 of G1's not in the stack, 0 only in the stack
+    the whole file byte for byte the same as the stack's: yes
+  G2 ae47ed88: 8710 units of 282 variables, sha256:c6a933479605dfdd9854d2ec18a4b1cc5823a879a1c4a1196812307e2bc179f2
+    in the stack with the same words: 8710 of 8710. Missing from the stack: 0. Other words in the stack: 0.
+    units the stack holds and G2 does not: 5 (code.dailyGuidance.RELATIONS: 5)
+    out of reach marks: 233 in G2, 233 in the stack, 0 of G2's not in the stack, 0 only in the stack
+    the whole file byte for byte the same as the stack's: no
+  the union of the batches' files: 8715 units. Units of the stack not in it: 0. Units with other words than the union: 0.
+
+Elementum_App/src/content/reading-content.eager.json
+  stack HEAD: 60 units of 3 variables, counts {"variables":3,"units":60,"out_of_reach":0}, sha256:ab76e91e8c755cb744d664cba7f5f8abf114240c041cf7d2fa363d576a20b220
+  L0 c5ebc96f: 10 units of 1 variables, sha256:8b8d1e74de5dc572359614d3616ca5ffb7a7e6b4181dcad9d5083e5253e0a4e1
+    in the stack with the same words: 10 of 10. Missing from the stack: 0. Other words in the stack: 0.
+    units the stack holds and L0 does not: 50 (tpl_compat · pairs: 45, tpl_compat · teaser: 5)
+    out of reach marks: 0 in L0, 0 in the stack, 0 of L0's not in the stack, 0 only in the stack
+    the whole file byte for byte the same as the stack's: no
+  G1 bf635048: 60 units of 3 variables, sha256:ab76e91e8c755cb744d664cba7f5f8abf114240c041cf7d2fa363d576a20b220
+    in the stack with the same words: 60 of 60. Missing from the stack: 0. Other words in the stack: 0.
+    units the stack holds and G1 does not: 0
+    out of reach marks: 0 in G1, 0 in the stack, 0 of G1's not in the stack, 0 only in the stack
+    the whole file byte for byte the same as the stack's: yes
+  G2 ae47ed88: 10 units of 1 variables, sha256:8b8d1e74de5dc572359614d3616ca5ffb7a7e6b4181dcad9d5083e5253e0a4e1
+    in the stack with the same words: 10 of 10. Missing from the stack: 0. Other words in the stack: 0.
+    units the stack holds and G2 does not: 50 (tpl_compat · pairs: 45, tpl_compat · teaser: 5)
+    out of reach marks: 0 in G2, 0 in the stack, 0 of G2's not in the stack, 0 only in the stack
+    the whole file byte for byte the same as the stack's: no
+  the union of the batches' files: 60 units. Units of the stack not in it: 0. Units with other words than the union: 0.
+
+RESULT: every unit of each batch is in the stack with the same words

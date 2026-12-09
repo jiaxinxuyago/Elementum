@@ -1,4 +1,4 @@
-The gates on scratchpad/wtW1 at c864ae5831c504680cc99ec99d9e4c1c1d86fdaa (c864ae58), one step after another (scripts/run_gates.sh). Exit codes:
+The gates on scratchpad/wtW1 at 8cb8ac27a95e1c7012e3fe70bc45d0c716fcdcf1, one step after another (scripts/run_gates.sh). Exit codes:
   eslint 0
   npmcheck 0
   map1 0
@@ -13,13 +13,24 @@ The gates on scratchpad/wtW1 at c864ae5831c504680cc99ec99d9e4c1c1d86fdaa (c864ae
   npmbuild 0
   distcopy 0
   sizes 0
-finished Wed Dec  9 07:34:04 UTC 2026
+  npmbuilddev 0
+  distcopydev 0
+  sizesdev 0
+finished Wed Dec  9 07:57:59 UTC 2026
 git status after npm run check: 0 changed files. After all the gates: 0 changed files
 eslint: ✖ 91 problems (0 errors, 91 warnings)
-map step 1:   wrote 0, unchanged 1419. Writers: docs 3, xlsx 1, dev 1, station 1412
-map step 3:   wrote 0, unchanged 1419. Writers: docs 3, xlsx 1, dev 1, station 1412
-content: reading-content.json and its early slice are current (8715 units of 282 variables, 1.70 MB, 1.46 MB compact; early slice 60 units, 7.9 KB).
-md: The md twins agree with the station: 284 twins, 8635 editable words, the sync base is current, every generated file is as a tool wrote it, and every copy in code of a word written from an md twin that can be read at its place holds it.
-lock: Every locked word is as moved from code (617 words).
-live markers (DevBar, data-devbar, dataVarMap) in scratchpad/W1/dist_w1_live (the npm run build dist, moved there): 0 files of 334
-sizes (no flag): ✓ the content file rides alone in its reading-content chunk, off the start-up load, and every precached file is under 2 MiB
+npm run check, last line: ✓ qa-words-same selftest: 22 tests pass
+map step 1:   wrote 0, unchanged 1422. Writers: docs 3, xlsx 1, dev 1, station 1415
+map step 3:   wrote 0, unchanged 1422. Writers: docs 3, xlsx 1, dev 1, station 1415
+content: reading-content.json and its early slice are current (8733 units of 283 variables, 1.70 MB, 1.46 MB compact; early slice 60 units, 7.9 KB).
+md: The md twins agree with the station: 284 twins, 8814 editable words, the sync base is current, every generated file is as a tool wrote it, and every copy in code of a word written from an md twin that can be read at its place holds it.
+lock: Every locked word is as moved from code (456 words).
+npm run build (live), the postbuild's last line: ✓ the content file rides alone in its reading-content chunk, off the start-up load, and every precached file is under 2 MiB
+npm run build (VITE_DEVTOOLS=1), the postbuild's last line: ✓ the content file rides alone in its reading-content chunk, off the start-up load, and every precached file is under 2 MiB
+live markers (DevBar, data-devbar, dataVarMap) in scratchpad/W1/dist_w1_live: 0 files of 334. In dist_w1_dev (the dev build holds them): 3 of 338
+sizes live: start-up load (index.html, its scripts, modulepreloads, stylesheets and their static imports): 6 files, 806.58 KB raw, 242.52 KB gzip
+  cold open on an app route (the start-up load, then the app core and its static imports): 22 files, 3492.77 KB raw, 991.72 KB gzip. The app core's own part: 16 files, 2686.18 KB raw, 749.20 KB gzip
+  ✓ the content file rides alone in its reading-content chunk, off the start-up load, and every precached file is under 2 MiB
+sizes dev: start-up load (index.html, its scripts, modulepreloads, stylesheets and their static imports): 6 files, 807.25 KB raw, 242.72 KB gzip
+  cold open on an app route (the start-up load, then the app core and its static imports): 22 files, 3595.17 KB raw, 1021.68 KB gzip. The app core's own part: 16 files, 2787.92 KB raw, 778.96 KB gzip
+  ✓ the content file rides alone in its reading-content chunk, off the start-up load, and every precached file is under 2 MiB

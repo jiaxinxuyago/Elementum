@@ -1,0 +1,63 @@
+the stack 2578c560, main 362311b5, L0 c5ebc96f
+dumped 72 exports of 15 modules to /dev/null (0 bytes)
+resolver outputs of 27 cases (DP2 false) -> /dev/null (0 bytes). Calls that threw: none
+resolver outputs of 27 cases (DP2 true) -> /dev/null (0 bytes). Calls that threw: none
+117 cases, 6 modules -> miss.values.json (86969550 bytes)
+miss.exports.txt: 306 misses written, 0 other lines on stderr
+miss.resolvers.live.txt: 551 misses written, 0 other lines on stderr
+miss.resolvers.dev.txt: 551 misses written, 0 other lines on stderr
+miss.values.txt: 580 misses written, 0 other lines on stderr
+distinct addresses over the four runs: 580
+by door and variable:
+    277   the whole file: ELEMENT_PAIR.carry_yin
+     29   the whole file: ELEMENT_PAIR.mechanism_yin
+     10   the whole file: GOD.adj_catalyst
+     10   the whole file: GOD.adj_friction
+    180   the whole file: POSITION.domain_climb
+     50   the whole file: POSITION.domains
+      1   the whole file: tpl_chapters · TEMPLATED · ground
+      4   the whole file: tpl_chapters · TEMPLATED · land
+     12   the whole file: tpl_depth · STRUCTURE · status
+      5   the whole file: tpl_depth · TEMPLATED · bond
+      2   the whole file: tpl_domains · domain_gaps
+the first 40:
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_土.catalyst > clause > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_土.catalyst > remedy > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_土.friction > clause > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_土_excess > clause > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_土_excess > remedy > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_土_thin > clause > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_土_thin > remedy > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_土_unrooted > clause > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_土_unrooted > remedy > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_木.catalyst > clause > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_木.catalyst > remedy > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_木.friction > clause > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_木.friction > remedy > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_木_excess > clause > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_木_excess > remedy > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_木_missing > clause > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_木_missing > remedy > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_木_spared > clause > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_木_spared > remedy > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_木_thin > clause > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_木_thin > remedy > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_木_wide > clause > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_木_wide > remedy > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_水.catalyst > clause > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_水.catalyst > remedy > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_水.friction > clause > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_水.friction > remedy > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_水_excess > clause > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_水_excess > remedy > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_水_missing > clause > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_水_missing > remedy > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_水_spared > clause > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_水_spared > remedy > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_水_thin > clause > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_水_thin > remedy > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_水_wide > clause > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_水_wide > remedy > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_火.catalyst > remedy > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_火.friction > clause > -
+[reading content] the whole file: no unit at ELEMENT_PAIR.carry_yin > - > 土_火.friction > remedy > -
