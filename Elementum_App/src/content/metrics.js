@@ -4,11 +4,11 @@
 // Three bars per function on the energy page: two trait bars (one per god of
 // the family, the height from that god's share of the chart) and one style
 // bar (two plain ends, no better end, tilted by the energy's balance against
-// the core). The words live in the station
-// (Reading/Database/templates/by_axis/json/FUNCTION_METRICS/) and are
-// transcribed here deliberately (REA_05 §1.3); the levels are computed by
-// src/engine/functionMetrics.js. Edit the station, then this file; the
-// transcription checker (tools/export-reading-templates.mjs) audits them.
+// the core). The words of the bars live in the station
+// (Reading/Database/templates/by_axis/json/FUNCTION_METRICS/) and are read
+// from the content file through the loader (B26 R1, 9 December 2026): this
+// file holds the keys, the gods and the scale, and no word of a bar. The
+// levels are computed by src/engine/functionMetrics.js. Edit the station.
 // No gloss lines (owner 2026-10-15: no level glosses, static bars; the
 // seventy-five drafts are retired in the station, never rendered). Each bar
 // keeps its fixed ask line, the metric defined in one question, backlogged
@@ -50,175 +50,49 @@ export const FUNCTION_METRIC_SCALE = {
   }
 };
 
+import { unit } from './readingContentLoader.js';
+
+// The words of a bar (FUNCTION_METRICS.bars), addressed `${Function}.${bar key}` with the forms label, persona, ask,
+// ends.1 and ends.2. The element note of a function is no variable of the map (no page draws it) and stays here.
+const need = (member, form) => {
+  const words = unit('FUNCTION_METRICS.bars', member, form);
+  if (words == null) throw new Error(`reading content: no unit at FUNCTION_METRICS.bars > ${member} > ${form}`);
+  return words;
+};
+// a trait bar: one god of the family
+const trait = (fn, key, god) => ({ key, label: need(`${fn}.${key}`, 'label'), god, persona: need(`${fn}.${key}`, 'persona'), ask: need(`${fn}.${key}`, 'ask') });
+// the style bar: two plain ends, no better end
+const style = (fn, key) => ({ key, label: need(`${fn}.${key}`, 'label'), style: true, ends: [need(`${fn}.${key}`, 'ends.1'), need(`${fn}.${key}`, 'ends.2')], ask: need(`${fn}.${key}`, 'ask') });
+
 export const FUNCTION_METRICS = {
-  "Body": {
-    "function": "body",
-    "gods": [
-      "比肩",
-      "劫财"
-    ],
-    "element_note": "the core element itself; the style bar reads the core band",
-    "bars": [
-      {
-        "key": "independence",
-        "label": "Independence",
-        "god": "比肩",
-        "persona": "The Twin",
-        "ask": "how much you handle on your own"
-      },
-      {
-        "key": "competitiveness",
-        "label": "Competitiveness",
-        "god": "劫财",
-        "persona": "The Rival",
-        "ask": "how much a rival sharpens you"
-      },
-      {
-        "key": "solo_team",
-        "label": "Solo · Team",
-        "style": true,
-        "ends": [
-          "Team",
-          "Solo"
-        ],
-        "ask": "whether your strength runs best alone or beside people"
-      }
-    ]
+  Body: {
+    function: 'body',
+    gods: ['比肩', '劫财'],
+    element_note: "the core element itself; the style bar reads the core band",
+    bars: [trait('Body', 'independence', '比肩'), trait('Body', 'competitiveness', '劫财'), style('Body', 'solo_team')],
   },
-  "Mind": {
-    "function": "mind",
-    "gods": [
-      "偏印",
-      "正印"
-    ],
-    "element_note": "the feeder element; the style bar reads its volume",
-    "bars": [
-      {
-        "key": "intuition",
-        "label": "Intuition",
-        "god": "偏印",
-        "persona": "The Alchemist",
-        "ask": "how much you learn by your own route"
-      },
-      {
-        "key": "stability",
-        "label": "Stability",
-        "god": "正印",
-        "persona": "The Sage",
-        "ask": "how much solid ground you need before you move"
-      },
-      {
-        "key": "instinct_research",
-        "label": "Instinct · Research",
-        "style": true,
-        "ends": [
-          "Instinct",
-          "Research"
-        ],
-        "ask": "whether you act on what you sense or read up first"
-      }
-    ]
+  Mind: {
+    function: 'mind',
+    gods: ['偏印', '正印'],
+    element_note: "the feeder element; the style bar reads its volume",
+    bars: [trait('Mind', 'intuition', '偏印'), trait('Mind', 'stability', '正印'), style('Mind', 'instinct_research')],
   },
-  "Expression": {
-    "function": "expression",
-    "gods": [
-      "食神",
-      "伤官"
-    ],
-    "element_note": "the fed element; the style bar reads its volume",
-    "bars": [
-      {
-        "key": "warmth",
-        "label": "Warmth",
-        "god": "食神",
-        "persona": "The Artisan",
-        "ask": "how much of you comes out as care"
-      },
-      {
-        "key": "creativity",
-        "label": "Creativity",
-        "god": "伤官",
-        "persona": "The Virtuoso",
-        "ask": "how much of you comes out as the new idea or the sharp line"
-      },
-      {
-        "key": "reserved_expressive",
-        "label": "Reserved · Expressive",
-        "style": true,
-        "ends": [
-          "Reserved",
-          "Expressive"
-        ],
-        "ask": "how much of what is inside shows on the outside"
-      }
-    ]
+  Expression: {
+    function: 'expression',
+    gods: ['食神', '伤官'],
+    element_note: "the fed element; the style bar reads its volume",
+    bars: [trait('Expression', 'warmth', '食神'), trait('Expression', 'creativity', '伤官'), style('Expression', 'reserved_expressive')],
   },
-  "Action": {
-    "function": "action",
-    "gods": [
-      "偏财",
-      "正财"
-    ],
-    "element_note": "the tamed element; the style bar reads its volume",
-    "bars": [
-      {
-        "key": "ambition",
-        "label": "Ambition",
-        "god": "偏财",
-        "persona": "The Horizon",
-        "ask": "how much you reach for the next opening"
-      },
-      {
-        "key": "discipline",
-        "label": "Discipline",
-        "god": "正财",
-        "persona": "The Steward",
-        "ask": "how much you keep what you build"
-      },
-      {
-        "key": "focused_multitasking",
-        "label": "Focused · Multitasking",
-        "style": true,
-        "ends": [
-          "Focused",
-          "Multitasking"
-        ],
-        "ask": "one thing at a time or several in motion"
-      }
-    ]
+  Action: {
+    function: 'action',
+    gods: ['偏财', '正财'],
+    element_note: "the tamed element; the style bar reads its volume",
+    bars: [trait('Action', 'ambition', '偏财'), trait('Action', 'discipline', '正财'), style('Action', 'focused_multitasking')],
   },
-  "Order": {
-    "function": "order",
-    "gods": [
-      "七杀",
-      "正官"
-    ],
-    "element_note": "the tamer element; the style bar reads its volume",
-    "bars": [
-      {
-        "key": "leadership",
-        "label": "Leadership",
-        "god": "七杀",
-        "persona": "The General",
-        "ask": "how much pressure you take on and hand out"
-      },
-      {
-        "key": "responsibility",
-        "label": "Responsibility",
-        "god": "正官",
-        "persona": "The Magistrate",
-        "ask": "how much you answer to the rules you accepted"
-      },
-      {
-        "key": "flexible_structured",
-        "label": "Flexible · Structured",
-        "style": true,
-        "ends": [
-          "Flexible",
-          "Structured"
-        ],
-        "ask": "how much structure you want around you"
-      }
-    ]
-  }
+  Order: {
+    function: 'order',
+    gods: ['七杀', '正官'],
+    element_note: "the tamer element; the style bar reads its volume",
+    bars: [trait('Order', 'leadership', '七杀'), trait('Order', 'responsibility', '正官'), style('Order', 'flexible_structured')],
+  },
 };

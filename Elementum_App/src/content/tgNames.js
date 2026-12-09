@@ -11,6 +11,8 @@
 // 伤官 The Virtuoso (was Edge), 正官 The Magistrate (was Arbiter).
 // ===================================================================
 
+import { unit } from './readingContentLoader.js';
+
 // REA_02 §2 mandatory definition lines (V-class carved vocabulary). The
 // deflines carry NO dash: the clause that once followed an em dash now
 // follows a comma (owner ruling D8, 2026-09-20).
@@ -28,17 +30,12 @@ export const TG_DEFLINE = {
   '正印': 'Nourishment that deepens without redirecting, the root that holds',
 };
 
-export const TG_PERSONA = {
-  '比肩': 'The Twin',
-  '劫财': 'The Rival',
-  '食神': 'The Artisan',
-  '伤官': 'The Virtuoso',
-  '偏财': 'The Horizon',
-  '正财': 'The Steward',
-  '七杀': 'The General',
-  '正官': 'The Magistrate',
-  '偏印': 'The Alchemist',
-  '正印': 'The Sage',
-};
+// The ten persona names (GOD.persona_name) are read from the content file through the loader (B26 R1,
+// 9 December 2026). The order of the ten is kept. TG_DEFLINE above is no variable of the map and stays.
+export const TG_PERSONA = Object.fromEntries(['比肩', '劫财', '食神', '伤官', '偏财', '正财', '七杀', '正官', '偏印', '正印'].map((god) => {
+  const name = unit('GOD.persona_name', god);
+  if (name == null) throw new Error(`reading content: no unit at GOD.persona_name > ${god}`);
+  return [god, name];
+}));
 
 export const tgPersona = (zh) => TG_PERSONA[zh] || '';
