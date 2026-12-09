@@ -1,0 +1,10 @@
+status before: 0
+eslint exit 0 | ✖ 91 problems (0 errors, 91 warnings)   0 errors and 1 warning potentially fixable with the `--fix` option.   | status 0
+map step 1 exit 0 |   wrote 0, unchanged 1419. Writers: docs 3, xlsx 1, dev 1, station 1412   documents: REA_03_Reading_Generation_Schema.md 419 KB, REA_01_Archetype_System.md 34 KB, REA_03A_Data_Variable_Map_Pages.md 280 KB (limit 450 KB each)  | status 0
+twins exit 0 | ✓ 299 variable records (json + md), the map block in 103 pivots and 00_INDEX.md in /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/wtR4m/Reading/Database/templates/by_variable ✓ 359 placeholder templates, one for each variable, in the folder of its axis under /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/wtR
+map step 3 exit 0 |   wrote 0, unchanged 1419. Writers: docs 3, xlsx 1, dev 1, station 1412   documents: REA_03_Reading_Generation_Schema.md 419 KB, REA_01_Archetype_System.md 34 KB, REA_03A_Data_Variable_Map_Pages.md 280 KB (limit 450 KB each)  | status 0
+map --check exit 0 |   815 generated files agree with the source. Writers: docs 3, xlsx 1, dev 1, station 1412   604 files that repeat station text were not compared (the twin tool writes them again on its next run)  | status 0
+content --check exit 0 | reading-content.json is current (8710 units of 282 variables, 1.70 MB).  | status 0
+sync --check exit 0 | The md twins agree with the station: 284 twins, 7819 editable words, the sync base is current, every generated file is as a tool wrote it, and every copy in code of a word written from an md twin that can be read at its place holds it.  | status 0
+npm run check exit 0 | status 0
+DONE

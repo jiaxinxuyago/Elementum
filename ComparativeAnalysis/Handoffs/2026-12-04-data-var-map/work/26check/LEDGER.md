@@ -50,3 +50,4 @@
 - words.mjs on ac776212: 53,791 checks, 0 differences, 307 of 307. lockBase --check 1,100 words.
 - Builds: live and dev of 059eee7f and ac776212 all exit 0. Live 334 files, diff -rq empty, no dev markers. Dev: with hashes put aside only the dev map data (20 records, 94 pages for the flag) and sw.js differ.
 - Gates on ac776212 (wtR4m): eslint 0 errors 91 warnings, map wrote 0, twins 0, map wrote 0, map --check 0, content --check current (8,710 units), sync --check 0. npm run check running.
+- `npm run check` on ac776212: exit 0, tree clean (out/recheck/gates.txt). "Re-check of the mends" appended to CHECK.md: PASS WITH NOTES. Worktrees wtR4m, wtR4m0, wtR4mx removed (each clean). Done.

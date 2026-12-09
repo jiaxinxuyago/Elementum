@@ -167,3 +167,34 @@ On wtR4cx, with a snapshot of every leaf of the 285 station files before and aft
 ### 6. Rebase
 
 origin/main is 2a8f664c (notes only past 1a7dd45a). The six commits rebase onto it cleanly (head c5e0fcc0 in my scratch worktree). The result differs from 27885547 only in 29 note files. On it: map `--check` 0, the content check current, sync `--check` 0, `lockBase --check` 0.
+
+## Re-check of the mends (head ac776212 on origin/main 059eee7f)
+
+**Result: PASS WITH NOTES.** The five mends hold. No must fix. Two small notes.
+
+Checked 9 December in three worktrees of my own (wtR4m, wtR4m0, wtR4mx), since removed. Evidence: `out/recheck/`, `scripts/plant_recheck.mjs`.
+
+- **Range-diff.** The six commits checked above are unchanged (all `=`). Seven mend commits follow.
+- **Words.** `words.mjs` on ac776212: 53,791 checks, 0 differences, 307 of 307 units. Against 27885547 the content file holds every variable, address and word the same. Only `out_of_reach` changed (229 to 233).
+- **Mend 1.** `code.MergedViews.pillOf` lists journeyData.js:853, 854, 859 and 860 (52 places now). "Keep the mix." is on S7's J list.
+- **Mend 2.** The loader checks `engine_keys`. My two plants fail and are named (the number 42, a file that does not exist). So do three more: a place under both lists, a place moved off its line, an empty list. Every tool stops and the content file stays as it was.
+- **Mend 3.** The four rarity cells are out of reach, with the reason and its four engine lines on the record.
+  - `unit()` still returns each of the four by its address.
+  - `isOutOfReach()` is true for the four and false for the day phrases of the same members.
+  - `members()` still lists repeat and void. That is right: it leaves out only a member all of whose units are out of reach, and each of these keeps its day phrase. A reader of the content file asks `isOutOfReach()` for a cell.
+- **Mend 4.** In `pages.json` the bindings with the flag went from 457 to 0 and the fields from 315 to 0.
+  - No page differs in anything but this flag and its note.
+  - No binding of a variable that is not station-sourced lost the flag. None carries it now: 19 code-sourced variables are left and none is a text type.
+  - REA_03 line 358 reads "0 variables ... They fill 0 fields. 0 units." I counted the variables, the fields and the units from the two source files. The sentence is true.
+  - Plant: the flag put back on one binding of `pillOf`. The map fails and names the page, the field and the variable.
+- **Mend 5.** A beside word with no line (T8), `energy_row` at 9 units (T9) and `need_label` one unit too high all fail.
+  - The map tool says it in one plain sentence: the record, the word or the two counts, and what to do.
+  - The content tool and `lockBase.mjs` exit 1 with a Node trace. The fault is named clearly enough to act on: the line that starts "Error:" is the same plain sentence. It sits under a 300 character line of tool source and above the stack lines, so a reader who is not a programmer meets noise first. The twin tool and the sync wrap the same sentence in their own message.
+- **The app.** Under `src` only the content file and the dev map copy differ from 059eee7f. Live dist: 334 files, byte for byte 059eee7f's, no DevBar, data-devbar or dataVarMap. Dev build, chunk hashes put aside: only the dev map data (the 20 records, and 94 pages for the flag) and `sw.js` differ.
+- **Gates on ac776212.** eslint 0 errors and 91 warnings. The four map steps: wrote 0, twins exit 0, wrote 0, `--check` 0. Content check current (8,710 units of 282 variables). Sync check 0. `lockBase --check` 1,100 words. `npm run check` exit 0, writing nothing.
+- **Rebase.** origin/main is 059eee7f, the stack's own base.
+
+Notes:
+
+1. On a mend 5 fault, the content tool and `lockBase.mjs` could catch the error and print the sentence alone, as the map tool does.
+2. Two page notes of the Codex in `pages.json` still say in prose that every string of the Codex has no station file (ruling 12, NOT_IN_STATION). Round 3 moved the entries to `codex.json`. The sentence is stale.
