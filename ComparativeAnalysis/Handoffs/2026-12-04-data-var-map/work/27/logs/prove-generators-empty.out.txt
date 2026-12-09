@@ -1,0 +1,46 @@
+station files B32 touched: 62
+== Every mode, each from the committed tree (beb01648)
+  node tools/build-almanac-content.mjs: exit 0, 0 files of the tree changed. 62 files, 62 byte for byte the same, 2817 leaves of the B32 keys, rows and provenance compared, 0 differences
+  node tools/build-almanac-content.mjs --check: exit 0, 0 files of the tree changed. 62 files, 62 byte for byte the same, 2817 leaves of the B32 keys, rows and provenance compared, 0 differences
+  node tools/build-almanac-content.mjs --adopt: exit 0, 1 files of the tree changed [Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json]. 62 files, 61 byte for byte the same, 2817 leaves of the B32 keys, rows and provenance compared, 0 differences
+  node tools/build-chapters-content.mjs: exit 0, 0 files of the tree changed. 62 files, 62 byte for byte the same, 2817 leaves of the B32 keys, rows and provenance compared, 0 differences
+  node tools/build-chapters-content.mjs --check: exit 0, 0 files of the tree changed. 62 files, 62 byte for byte the same, 2817 leaves of the B32 keys, rows and provenance compared, 0 differences
+  node tools/build-chapters-content.mjs --adopt: exit 1, 0 files of the tree changed. 62 files, 62 byte for byte the same, 2817 leaves of the B32 keys, rows and provenance compared, 0 differences
+  node tools/build-chapters-content.mjs --all: exit 0, 0 files of the tree changed. 62 files, 62 byte for byte the same, 2817 leaves of the B32 keys, rows and provenance compared, 0 differences
+  node tools/build-chapters-content.mjs --fix: exit 1, 0 files of the tree changed. 62 files, 62 byte for byte the same, 2817 leaves of the B32 keys, rows and provenance compared, 0 differences
+  node tools/build-chapters-content.mjs --polish: exit 1, 0 files of the tree changed. 62 files, 62 byte for byte the same, 2817 leaves of the B32 keys, rows and provenance compared, 0 differences
+  node tools/build-chapters-content.mjs --retire: exit 0, 0 files of the tree changed. 62 files, 62 byte for byte the same, 2817 leaves of the B32 keys, rows and provenance compared, 0 differences
+  node tools/build-chapters-content.mjs --why: exit 0, 0 files of the tree changed. 62 files, 62 byte for byte the same, 2817 leaves of the B32 keys, rows and provenance compared, 0 differences
+  node tools/build-depth-content.mjs: exit 0, 0 files of the tree changed. 62 files, 62 byte for byte the same, 2817 leaves of the B32 keys, rows and provenance compared, 0 differences
+  node tools/build-depth-content.mjs --check: exit 0, 0 files of the tree changed. 62 files, 62 byte for byte the same, 2817 leaves of the B32 keys, rows and provenance compared, 0 differences
+  node tools/build-depth-content.mjs --adopt: exit 1, 0 files of the tree changed. 62 files, 62 byte for byte the same, 2817 leaves of the B32 keys, rows and provenance compared, 0 differences
+  node tools/build-domains-content.mjs: exit 0, 0 files of the tree changed. 62 files, 62 byte for byte the same, 2817 leaves of the B32 keys, rows and provenance compared, 0 differences
+  node tools/build-domains-content.mjs --check: exit 0, 0 files of the tree changed. 62 files, 62 byte for byte the same, 2817 leaves of the B32 keys, rows and provenance compared, 0 differences
+  node tools/build-stars-content.mjs: exit 0, 0 files of the tree changed. 62 files, 62 byte for byte the same, 2817 leaves of the B32 keys, rows and provenance compared, 0 differences
+  node tools/build-stars-content.mjs --check: exit 0, 0 files of the tree changed. 62 files, 62 byte for byte the same, 2817 leaves of the B32 keys, rows and provenance compared, 0 differences
+  node tools/build-stars-content.mjs --adopt: exit 1, 0 files of the tree changed. 62 files, 62 byte for byte the same, 2817 leaves of the B32 keys, rows and provenance compared, 0 differences
+  node tools/build-stars-content.mjs --all: exit 0, 0 files of the tree changed. 62 files, 62 byte for byte the same, 2817 leaves of the B32 keys, rows and provenance compared, 0 differences
+  node tools/build-stars-content.mjs --why: exit 0, 0 files of the tree changed. 62 files, 62 byte for byte the same, 2817 leaves of the B32 keys, rows and provenance compared, 0 differences
+  node tools/build-year-content.mjs: exit 0, 0 files of the tree changed. 62 files, 62 byte for byte the same, 2817 leaves of the B32 keys, rows and provenance compared, 0 differences
+  node tools/build-year-content.mjs --check: exit 0, 0 files of the tree changed. 62 files, 62 byte for byte the same, 2817 leaves of the B32 keys, rows and provenance compared, 0 differences
+  node tools/build-year-content.mjs --adopt: exit 0, 0 files of the tree changed. 62 files, 62 byte for byte the same, 2817 leaves of the B32 keys, rows and provenance compared, 0 differences
+  node tools/build-year-content.mjs --gate: exit 1, 0 files of the tree changed. 62 files, 62 byte for byte the same, 2817 leaves of the B32 keys, rows and provenance compared, 0 differences
+  node tools/build-dm-pools.mjs: exit 0, 0 files of the tree changed. 62 files, 62 byte for byte the same, 2817 leaves of the B32 keys, rows and provenance compared, 0 differences
+  node tools/build-dm-pools.mjs --check: exit 0, 0 files of the tree changed. 62 files, 62 byte for byte the same, 2817 leaves of the B32 keys, rows and provenance compared, 0 differences
+  node tools/build-push-copy.mjs: exit 0, 0 files of the tree changed. 62 files, 62 byte for byte the same, 2817 leaves of the B32 keys, rows and provenance compared, 0 differences
+  node tools/export-reading-templates.mjs: exit 0, 0 files of the tree changed. 62 files, 62 byte for byte the same, 2817 leaves of the B32 keys, rows and provenance compared, 0 differences
+  node tools/export-reading-templates.mjs --check: exit 0, 0 files of the tree changed. 62 files, 62 byte for byte the same, 2817 leaves of the B32 keys, rows and provenance compared, 0 differences
+  node tools/qa-domains-gate.mjs --au: exit 0, 0 files of the tree changed. 62 files, 62 byte for byte the same, 2817 leaves of the B32 keys, rows and provenance compared, 0 differences
+  node tools/datamap/members.mjs: exit 0, 0 files of the tree changed. 62 files, 62 byte for byte the same, 2817 leaves of the B32 keys, rows and provenance compared, 0 differences
+  node tools/build-reading-content.mjs: exit 0, 0 files of the tree changed. 62 files, 62 byte for byte the same, 2817 leaves of the B32 keys, rows and provenance compared, 0 differences
+  node tools/build-reading-content.mjs --check: exit 0, 0 files of the tree changed. 62 files, 62 byte for byte the same, 2817 leaves of the B32 keys, rows and provenance compared, 0 differences
+  node tools/datamap/lockBase.mjs --check: exit 0, 0 files of the tree changed. 62 files, 62 byte for byte the same, 2817 leaves of the B32 keys, rows and provenance compared, 0 differences
+  node tools/build-data-var-map.mjs: exit 0, 0 files of the tree changed. 62 files, 62 byte for byte the same, 2817 leaves of the B32 keys, rows and provenance compared, 0 differences
+  node tools/build-data-var-map.mjs --check: exit 0, 0 files of the tree changed. 62 files, 62 byte for byte the same, 2817 leaves of the B32 keys, rows and provenance compared, 0 differences
+  node tools/build-template-twins.mjs: exit 0, 0 files of the tree changed. 62 files, 62 byte for byte the same, 2817 leaves of the B32 keys, rows and provenance compared, 0 differences
+  node tools/build-template-twins.mjs --restore: exit 0, 0 files of the tree changed. 62 files, 62 byte for byte the same, 2817 leaves of the B32 keys, rows and provenance compared, 0 differences
+  node tools/sync-md-to-station.mjs --dry: exit 0, 0 files of the tree changed. 62 files, 62 byte for byte the same, 2817 leaves of the B32 keys, rows and provenance compared, 0 differences
+  node tools/sync-md-to-station.mjs --check: exit 0, 0 files of the tree changed. 62 files, 62 byte for byte the same, 2817 leaves of the B32 keys, rows and provenance compared, 0 differences
+  node tools/sync-md-to-station.mjs: exit 0, 0 files of the tree changed. 62 files, 62 byte for byte the same, 2817 leaves of the B32 keys, rows and provenance compared, 0 differences
+  not run: export-reading-templates.mjs --harvest (the rules forbid it). It rebuilds the station from code and would write over every key the station alone holds, as on main.
+sh: 0: getcwd() failed: No such file or directory
