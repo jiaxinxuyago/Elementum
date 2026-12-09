@@ -1,0 +1,15 @@
+# B26 G2 progress ledger (R6, R7, R8, R9)
+
+Builder of G2. Worktree scratchpad/wtG2 from 29903c08. Ports 5330 to 5349. Scratch: scratchpad/G2.
+
+- 03:06 UTC 9 December: read the brief, the rules, RESUME, BACKLOG from the owner's focus, PLAN, DESIGN, work/20 SUMMARY, work/23 PROGRESS. Worktree made, node_modules linked.
+- 03:55 UTC: read the six app files and every map record that cites them (scratchpad/G2/dump.txt, addr.txt, slots.json: every station slot with its pointer and its address, made by scratchpad/G2/slots.mjs). A second worktree scratchpad/wtG2m at 29903c08 is main for the compares (never edited). (A worktree was first made by mistake at /home/user/elementum/wtG2m by a relative path, removed at once with `git worktree remove`, nothing else touched.)
+- Decisions:
+  - The resolvers keep their station keys in the page models (key, src). One new file src/components/reading/stationUnits.js turns a station key into the map address and reads the loader (no index in the content file). It also holds the one seam the golden check needs: withUnwritten(test, fn), since qa-depth-golden deletes keys from the old modules to prove the fallbacks, and the loader is frozen.
+  - domainsResolve and resolveDomainView ignore the content they are passed and read the loader (PLAN R8, R9). qa-depth-golden.mjs needs four lines changed for its "keys missing" cases (withUnwritten in place of deleting keys from the old modules).
+  - contract/archetypeSchema.js ELEMENTS is a list of keys of the contract, printed by no screen: by Q35 it stays, and its place moves from source.also to engine_keys. No code change in that file.
+  - Other records cite lines of my files: code.MergedViews.pillOf (nine places in journeyData.js, switched here) and code.almanac.BOND_KIND (engine_keys with line numbers in chaptersResolve.js and depthResolve.js, checked by load.mjs). I keep those lines at their line numbers so G3's record is not touched.
+  - The door and face of each gift and shadow are not words and are not in the content file. They are one order for all ten stems (checked), kept as a table of keys in journeyData.js.
+- 04:40 UTC: R6 (positions.js) and R7 (journeyData.js) switched by script (scratchpad/G2/edit_positions.mjs, edit_journey.mjs: lines cut, expressions put in, no word typed). Local commits in wtG2 (code only, the map records follow). New file src/components/reading/stationUnits.js written (not committed yet).
+- Values proof tools: scripts/dump-values.mjs <Elementum_App> <out.json> (117 invented cases: the 27 of the proof tool read from its source, 90 more of every age, each with the app's rules, the dev rules on and off, fixed clock) and scripts/compare-values.mjs <main.json> <batch.json>. Main dump: scratchpad/G2/values-main.json (repeatable: two runs byte for byte the same). After R6 and R7: 1,439,844 leaves, 0 differences, the two dumps byte for byte the same.
+  RESUME: rerun `node scripts/dump-values.mjs scratchpad/wtG2/Elementum_App scratchpad/G2/values-b.json` then compare (30 seconds each).
