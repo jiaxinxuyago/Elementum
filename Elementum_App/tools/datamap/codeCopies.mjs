@@ -67,11 +67,20 @@ export function copiesOf(id, root = REPO) {
   // inside it, in the module build-almanac-content.mjs writes). Only a code place its record names itself counts.
   const planned = (recordOf(id, root) || {}).status === 'planned';
   const fromAudit = !planned && av && ['A', 'B'].includes(av.cls) && Array.isArray(av.app) ? av : null;
-  if (fromAudit) for (const x of fromAudit.app) { const [file, ...rest] = String(x).split(' '); add({ file: `Elementum_App/${file.replace(/[:,].*$/, '')}`, table: rest.join(' ').replace(/[,;].*$/, '').trim() }); }
+  // A class A row names a generated module, written by its generator. B26 G6 (9 December 2026) deleted the seven
+  // modules and their generators: the app reads those words from the content file, so a module that is gone is no copy.
+  let fromAuditAdded = 0;
+  if (fromAudit) for (const x of fromAudit.app) {
+    const [file, ...rest] = String(x).split(' '); const p = { file: `Elementum_App/${file.replace(/[:,].*$/, '')}`, table: rest.join(' ').replace(/[,;].*$/, '').trim() };
+    if (fromAudit.cls === 'A' && !fs.existsSync(path.join(root, p.file))) continue;
+    add(p); fromAuditAdded++;
+  }
   const r = recordOf(id, root);
   if (r && r.source && r.source.kind === 'station' && Array.isArray(r.source.also)) for (const x of r.source.also) { const p = placeOfAlso(x); if (p) add(p); }
   if (!files.length) return null;
-  return { cls: fromAudit ? fromAudit.cls : 'B', generator: (fromAudit && fromAudit.generator) || null, files };
+  const audited = fromAudit && (fromAudit.cls !== 'A' || fromAuditAdded) ? fromAudit : null;
+  const generator = audited && audited.generator && fs.existsSync(path.join(root, 'Elementum_App', audited.generator)) ? audited.generator : null;
+  return { cls: audited ? audited.cls : 'B', generator, files };
 }
 // The names a member file goes by: its key, its file name, its canonical name, and the member of its axis it is,
 // with that member's other spellings, each also capitalised, in lower case and with _ for a space.
