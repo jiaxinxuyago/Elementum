@@ -39,7 +39,7 @@ const an = (w) => (/^[AEIOU]/.test(w) ? 'an' : 'a');
 function unit(keys, draft, fill = {}) {
   const list = [].concat(keys); const key = list.find((k) => stationWords(k) != null) || list[0];
   const raw = stationWords(key);
-  const put = (t) => String(t).replace(/\{el\}/g, fill.el || '').replace(/\{e\}/g, fill.el || '').replace(/\{g\}/g, fill.g || '');
+  const put = (t) => String(t).replace(/\{el\}/g, elw(fill.el) || '').replace(/\{e\}/g, elw(fill.el) || '').replace(/\{g\}/g, elw(fill.g) || '');
   return raw != null ? { key, text: put(raw), draft: false } : { key, text: put(draft), draft: true };
 }
 // the ground line by the relation and the direction of the energy above it (audit M3 A); the older keys stand in until written
@@ -59,9 +59,9 @@ function readEnergy(ctx, stem, branch, gate) {
   if (gate) w[GATE_DOMAIN[gate]] += 1;
   const gEl = STEM_ELEM[under];
   return {
-    el, fn: FN_OF_FAMILY[getTenGod(ctx.dm, top)?.family] || 'Body', dir: dir(el), state: energyState(ctx, el),
+    el, fn: FN_OF_FAMILY[getTenGod(ctx.dm, top)?.family] || fnLabel('body'), dir: dir(el), state: energyState(ctx, el),
     lift: (() => { const l = liftOf(ctx, energyMix(top, branch)); return { ...l, word: LIFT_WORD[l.step] }; })(),
-    ground: stem ? { el: gEl, fn: FN_OF_FAMILY[getTenGod(ctx.dm, under)?.family] || 'Body', dir: dir(gEl), rel: groundRelation(el, gEl) } : null,
+    ground: stem ? { el: gEl, fn: FN_OF_FAMILY[getTenGod(ctx.dm, under)?.family] || fnLabel('body'), dir: dir(gEl), rel: groundRelation(el, gEl) } : null,
     weights: w,
   };
 }
@@ -135,7 +135,7 @@ export function resolveEnergyChapters(chart, positions, opts = {}) {
       if (dt === 'now' && minor) keys = [`ENERGY ${l.fn.toLowerCase()} · decade.${l.dir}.early.now`, ...keys];
       const d = { el: l.el, fn: l.fn, dir: l.dir, lift: l.lift, startAge: l.startAge, startYear: l.startYear, endYear: l.endYear, tense: dt,
         // ages, not calendar years: the decade turns near a birthday, so a year span would end before the reader leaves it (re-audit)
-        label: words('code.chaptersResolve.decade_label', 'one', dt === 'now' ? 'now' : 'line', NONE, { values: { an: an(l.el), An: an(l.el).replace(/^a/, 'A'), el: l.el, start_age: l.startAge, end_age: l.endAge, start_year: l.startYear } }),
+        label: words('code.chaptersResolve.decade_label', 'one', dt === 'now' ? 'now' : 'line', NONE, { values: { an: an(elw(l.el)), An: an(elw(l.el)).replace(/^a/, 'A'), el: elw(l.el), start_age: l.startAge, end_age: l.endAge, start_year: l.startYear } }),
         ...unit(keys, dDecade(l, early ? 'early' : dt), { el: l.el, g: l.ground?.el }) };
       if (dt === 'now') {
         d.groundEl = l.ground?.el;
@@ -160,7 +160,7 @@ export function resolveEnergyChapters(chart, positions, opts = {}) {
       const brings = first ? luck.find((l) => l.el === first && decTense(l) !== 'lived') : null;
       out.manual = { ...unit(`ENERGY ${e.fn.toLowerCase()} · chapter_manual.${e.dir}`, `This chapter works for you when its ${e.fn} is put to use, and you feel the difference.`, fill),
         seek: seekEls.slice(0, 2).map((el) => ({ el, fn: ctx.fn[el] })),
-        brings: first ? words('code.chaptersResolve.brings', 'one', brings ? (decTense(brings) === 'now' ? 'now' : 'coming') : 'none', NONE, { values: { el: first, year: brings?.startYear } }) : null };
+        brings: first ? words('code.chaptersResolve.brings', 'one', brings ? (decTense(brings) === 'now' ? 'now' : 'coming') : 'none', NONE, { values: { el: elw(first), year: brings?.startYear } }) : null };
     }
     return out;
   });
@@ -207,13 +207,15 @@ export function resolveEnergyChapters(chart, positions, opts = {}) {
   const lived = cur ? Array.from({ length: Math.max(0, yearNow - cur.startYear) }, (_, i) => { const yr = cur.startYear + i; const HS = '甲乙丙丁戊己庚辛壬癸'; const EB = '子丑寅卯辰巳午未申酉戌亥'; const st = HS[(((yr - 4) % 10) + 10) % 10]; return { year: yr, el: STEM_ELEM[st], step: liftOf(ctx, energyMix(st, EB[(((yr - 4) % 12) + 12) % 12])).step }; }) : [];
 
   const chNow = chapters.find((c) => c.key === gateNow);
-  const claim = words('code.chaptersResolve.claim', 'one', chNow?.energy ? (cur ? 'carrying_decade' : 'carrying') : cur ? 'decade' : 'plain', NONE, { values: { chapter: CHAPTER[gateNow], el: chNow?.energy?.el, an: cur ? an(cur.el) : null, decade_el: cur?.el } });
+  const claim = words('code.chaptersResolve.claim', 'one', chNow?.energy ? (cur ? 'carrying_decade' : 'carrying') : cur ? 'decade' : 'plain', NONE, { values: { chapter: CHAPTER[gateNow], el: elw(chNow?.energy?.el), an: cur ? an(elw(cur.el)) : null, decade_el: elw(cur?.el) } });
   return {
     energy: true, age, birthYear, nowYear, gateNow,
     claim: { key: 'TEMPLATED tpl_chapters · claim', text: claim, draft: false },
     // the catalogue beat reads `current.persona` as the decade's name
-    current: cur ? { el: cur.el, persona: cur.el, startYear: cur.startYear, endYear: cur.endYear } : null,
-    strip: luck.filter((l) => l.startAge <= decMax).map((l) => ({ startAge: l.startAge, startYear: l.startYear, el: l.el, persona: l.el, step: l.lift.step, pole: l.lift.step >= 2 ? 'helping' : 'heavy', now: l === cur })),
+    current: cur ? { el: cur.el, persona: elw(cur.el), startYear: cur.startYear, endYear: cur.endYear } : null,
+    strip: luck.filter((l) => l.startAge <= decMax).map((l) => ({ startAge: l.startAge, startYear: l.startYear, el: l.el, persona: elw(l.el), step: l.lift.step, pole: l.lift.step >= 2 ? 'helping' : 'heavy', now: l === cur })),
     chapters, years, lived, fnWord: FN_WORD,
   };
 }
+// the word of an element the engine keys by its name (owner Q35: the key stays, the page prints the station's word)
+function elw(k) { return k ? (words('code.archetypeSchema.ELEMENTS', String(k).toLowerCase()) ?? k) : k; }

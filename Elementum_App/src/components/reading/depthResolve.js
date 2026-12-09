@@ -24,12 +24,12 @@ import { GATES } from '../../content/positions.js';
 import { readerAge, decadePole, RULING, GATE_ORDER, GATE_START, GATE_SPAN, DEC_MIN, DEC_MAX, DEPTH_RULES_V2, DOM7, childhoodDecade, MINOR_AGE, ROMANCE_GUESTS } from './domainsResolve.js';
 import { pairingContext, pairingHolds, STATE_PAIRING, stateHoldsPairing, ruleStrength } from '../../engine/depth/index.js';
 import { structureOf, branchBonds, godProfile, flowYears, starsOf, arrivingStars, voidOf, seasonOf, STRUCTURE_NAME } from '../../engine/depth/index.js';
-import { relationOf } from '../../engine/index.js';
+import { relationOf, STEM_ELEM } from '../../engine/index.js';
 // Life Chapters, energy first (owner 2026-10-21, L1–L10 A, live): its own resolver; the round-1 path retired (A4)
 import { resolveEnergyChapters } from './chaptersResolve.js';
 
 const GOD_ID = { 比肩: 'bijian', 劫财: 'jiecai', 食神: 'shishen', 伤官: 'shangguan', 偏财: 'piancai', 正财: 'zhengcai', 七杀: 'qisha', 正官: 'zhengguan', 偏印: 'pianyin', 正印: 'zhengyin' };
-const STEM_EL = { 甲: 'Wood', 乙: 'Wood', 丙: 'Fire', 丁: 'Fire', 戊: 'Earth', 己: 'Earth', 庚: 'Metal', 辛: 'Metal', 壬: 'Water', 癸: 'Water' };
+const STEM_EL = STEM_ELEM; const elWord = (k) => (k ? words('code.archetypeSchema.ELEMENTS', String(k).toLowerCase()) ?? k : k); // the engine's key of a stem's element, and its word
 const PINYIN = { 甲: 'jia', 乙: 'yi', 丙: 'bing', 丁: 'ding', 戊: 'wu', 己: 'ji', 庚: 'geng', 辛: 'xin', 壬: 'ren', 癸: 'gui', 子: 'zi', 丑: 'chou', 寅: 'yin', 卯: 'mao', 辰: 'chen', 巳: 'si', 午: 'wu', 未: 'wei', 申: 'shen', 酉: 'you', 戌: 'xu', 亥: 'hai' };
 export const CHAPTER = Object.fromEntries(GATE_ORDER.map((g) => [g, words('code.positions.GATES', g, 'chapter_short')]));
 const GATE_END = { year: 15, month: 34, day: 47, hour: 120 };
@@ -288,13 +288,13 @@ export function resolveBlueprint(chart, positions, opts = {}) {
     // plain missing line (the missing.open versions repeated the caveat and tied a habit to the unknown hour; retired).
     return { god: g.god, label: tag, ...unit(`GOD ${GOD_ID[g.god]} · missing`, `No ${persona(g.god)} sits in your chart, and its ${GLOSS[g.god]} reaches you only from outside.`) };
   });
-  const seasonReading = season ? unit(`SEASON ${PINYIN[dm]}.${PINYIN[season.month]} · reading`, `You were born in ${SEASON_PHRASE[season.month]}, and your season asks for ${season.asks.filter((a) => a.rank === 'primary').map((a) => STEM_EL[a.stem]).filter((x, i, arr) => arr.indexOf(x) === i).join(' first and ')}${season.asks.filter((a) => a.rank === 'primary').length > 1 ? ' second' : ''}.`) : null;
+  const seasonReading = season ? unit(`SEASON ${PINYIN[dm]}.${PINYIN[season.month]} · reading`, `You were born in ${SEASON_PHRASE[season.month]}, and your season asks for ${season.asks.filter((a) => a.rank === 'primary').map((a) => elWord(STEM_EL[a.stem])).filter((x, i, arr) => arr.indexOf(x) === i).join(' first and ')}${season.asks.filter((a) => a.rank === 'primary').length > 1 ? ' second' : ''}.`) : null;
   // AU-14 A (owner 2026-11-29, under I1 A): when the season warns against the very character the structure is built on,
   // one line joins the two statements on the page
   // DOM-7 A (B-002, RB-007): not when the season asks for the avoided stem's element through another stem (辛 in 子 avoids
   // 癸 and asks 壬), since the line names the whole element
   const warned = season ? season.avoid.find((a) => a.god === sGod && !(dom7 && season.asks.some((x) => STEM_EL[x.stem] === STEM_EL[a.stem]))) : null;
-  const bridge = warned ? fill('TEMPLATED tpl_depth · bridge.season_structure', { element: STEM_EL[warned.stem] }, `Your chart is built on ${STEM_EL[warned.stem]}, and your season asks for less of it.`) : null;
+  const bridge = warned ? fill('TEMPLATED tpl_depth · bridge.season_structure', { element: elWord(STEM_EL[warned.stem]) }, `Your chart is built on ${elWord(STEM_EL[warned.stem])}, and your season asks for less of it.`) : null;
   const NL = 'code.depthResolve.need_label'; const STATE_WORD = Object.fromEntries(['shown', 'rooted', 'hidden'].map((st) => [st, words(NL, st, 'word')]));
   const primaryOrder = (season?.asks || []).filter((a) => a.rank === 'primary').map((a) => a.stem);
   const needs = (season?.asks || []).filter((a) => a.state !== 'absent').map((a) => ({
