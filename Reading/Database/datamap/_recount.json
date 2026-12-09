@@ -1,14 +1,14 @@
 {
   "note": "Written by Elementum_App/tools/build-data-var-map.mjs on every plain run (and by tools/qa-data-var-map.mjs --write). Its --check fails when the part of this file that comes from the source (source_hash, and each variable with its status and what the map says) is not the source of today, and warns when only what the station and the code hold has moved since. Never hand-edit.",
-  "source_hash": "11ac3ba36a43bf87dd3b4469f70fb35ba1ac764ef0053cf6d0a7212d5b2c4287",
+  "source_hash": "643e3344c842eb3b659826546503411c9e4323610e9922d34ba9089864c83748",
   "totals": {
-    "station_variables": 307,
-    "counted": 307,
-    "agree": 307,
+    "station_variables": 308,
+    "counted": 308,
+    "agree": 308,
     "differ": 0,
     "unclaimed_families": 0,
     "retired_sets_unclaimed": 0,
-    "cited_lines": 1060,
+    "cited_lines": 1065,
     "cited_lines_stale": 0,
     "cited_files_missing": 0,
     "cited_lines_moved": 0,
@@ -2578,11 +2578,11 @@
       "variable": "code.MetricBars.stand_words",
       "status": "live",
       "map_says": {
-        "written": 14,
+        "written": 16,
         "unreachable": 0,
-        "units": 14
+        "units": 16
       },
-      "station_holds": 14,
+      "station_holds": 16,
       "state": "agrees"
     },
     {
@@ -3001,6 +3001,17 @@
         "units": 3
       },
       "station_holds": 3,
+      "state": "agrees"
+    },
+    {
+      "variable": "code.DepthViews.NUMW",
+      "status": "live",
+      "map_says": {
+        "written": 11,
+        "unreachable": 0,
+        "units": 11
+      },
+      "station_holds": 11,
       "state": "agrees"
     },
     {
@@ -3480,7 +3491,7 @@
   "unclaimed": [],
   "retired_unclaimed": [],
   "cited_lines": {
-    "cited": 1060,
+    "cited": 1065,
     "stale": [],
     "missing": [],
     "moved": []

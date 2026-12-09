@@ -13,7 +13,7 @@ export default function MetricBars({ m }) {
   if (!m || !m.bars?.length) return null;
   // DV0 A (owner 2026-12-02, dev only): a brush stroke for how much, a bead on a thread for a place between two ends
   if (DP2) return (
-    <div className="el-metrics el-measure ink-rows" role="list" aria-label={`${m.functionLabel || m.function || 'Function'} metrics`}>
+    <div className="el-metrics el-measure ink-rows" role="list" aria-label={S('frame', 'aria.list', { label: String(m.functionLabel || m.function || S('frame', 'aria.list_fallback')) })}>
       {m.bars.map((b) => (b.kind === 'style' ? (
         <div key={b.key} className="ink-row style" role="listitem" aria-label={S('frame', 'aria.step', { label: b.label, n: b.level })}>
           <span className="ink-lab el-metric-lab">{b.label}</span><ThreadEnds at={b.level} ends={b.ends} />
@@ -26,7 +26,7 @@ export default function MetricBars({ m }) {
     </div>
   );
   return (
-    <div className="el-metrics el-measure" role="list" aria-label={`${m.functionLabel} metrics`}>
+    <div className="el-metrics el-measure" role="list" aria-label={S('frame', 'aria.list', { label: String(m.functionLabel) })}>
       {m.bars.map((b) => {
         const cls = `el-metric${b.kind === 'style' ? ' style' : m.pole === 'friction' ? ' down' : ''}`;
         return (

@@ -119,6 +119,17 @@
 | `frames.decade_none` | No decade in your reading window rules your {domain}. |
 | `frames.year_lock` | Your {domain} year by year opens with Advisor. |
 | `frames.year_none` | No year left in this decade touches your {domain} directly. |
+| `number_words["0"]` | No |
+| `number_words["1"]` | One |
+| `number_words["2"]` | Two |
+| `number_words["3"]` | Three |
+| `number_words["4"]` | Four |
+| `number_words["5"]` | Five |
+| `number_words["6"]` | Six |
+| `number_words["7"]` | Seven |
+| `number_words["8"]` | Eight |
+| `number_words["9"]` | Nine |
+| `number_words["10"]` | Ten |
 
 ## Ore (retired words, read-only)
 

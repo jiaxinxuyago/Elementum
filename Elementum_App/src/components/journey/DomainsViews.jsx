@@ -22,7 +22,7 @@ import { SectionArt } from './inkArt.jsx';
 const GATES = ['year', 'month', 'day', 'hour'];
 const GATE_NAME = Object.fromEntries(GATE_KEYS.map((g) => [g, gateWord(g, 'name')]));
 const KEY = () => GATE_KEYS.map((g) => devUnit('code.DomainsViews.life_key', g)); // dev only words: read when the hub is drawn
-const NUM = ['no', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven'];
+const NUM = Array.from({ length: 8 }, (_, i) => { const w = unit('code.DepthViews.NUMW', 'one', String(i)); return i ? w : w.toLowerCase(); }); // B26 G6 S3: the number words, the word for 0 in lower case
 const STEP_HEAD = { Wealth: 'With money', Family: 'With your family', Career: 'At work', Social: 'With friends', Health: 'With your body', Love: 'In love', Mind: 'In your thinking', Growth: 'As you grow' };
 const list = (xs) => (xs.length < 2 ? xs.join('') : `${xs.slice(0, -1).join(', ')} and ${xs[xs.length - 1]}`);
 const agePos = (a) => (a < 16 ? (a / 16) * 25 : a < 35 ? 25 + ((a - 16) / 19) * 25 : a < 48 ? 50 + ((a - 35) / 13) * 25 : 75 + Math.min(1, (a - 48) / 30) * 25);
@@ -196,4 +196,4 @@ export function DomainPage({ page, dm, positions, tier, onUpgrade, onDiscoverHou
     </div>
   );
 }
-import { GATE_KEYS, gateWord, frame } from './journeyWords.js'; const CL = 'code.DomainsViews.claim'; import { unit as devUnit } from '../../content/readingContentDev.js';
+import { GATE_KEYS, gateWord, frame, unit } from './journeyWords.js'; const CL = 'code.DomainsViews.claim'; import { unit as devUnit } from '../../content/readingContentDev.js';

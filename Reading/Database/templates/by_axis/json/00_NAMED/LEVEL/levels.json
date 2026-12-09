@@ -36,7 +36,9 @@
       "frame": {
         "aria": {
           "step": "{label}: step {n} of 5",
-          "level": "{label}: level {n} of 5"
+          "level": "{label}: level {n} of 5",
+          "list": "{label} metrics",
+          "list_fallback": "Function"
         },
         "deep": {
           "head": "HOW YOUR {FN} MEASURES",
@@ -79,6 +81,19 @@
         "second": "the second end"
       },
       "note": "frame: the words around the measures, the same for every level. aria.step and aria.level: what a screen reader reads on a thread and on a level ({label} the name of the measure, {n} its step or level, MetricBars.jsx and the pair page CompatB1.jsx). deep.head: the head of the measures read one at a time ({FN} the function, in capitals). deep.or: the name of a thread there, its two ends joined."
+    },
+    {
+      "field": "stand.frame.aria",
+      "variable": "code.MetricBars.stand_words",
+      "forms": [
+        "list",
+        "list_fallback"
+      ],
+      "adopted_from": "app code, the words as the app held them at commit fa5213fc (9 December 2026): components/journey/MetricBars.jsx:29, :16",
+      "date": "2026-12-09",
+      "ruling": "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 G6, the check of G6 (S3): words still typed in code. Read from the code by work/30/G6/scripts/g6words.mjs, never retyped.",
+      "batch": "B26 G6",
+      "note": "aria.list: what a screen reader reads on the list of a function's measures. {label} is the function's name. aria.list_fallback: the {label} of aria.list when the measures name no function."
     }
   ]
 }

@@ -4,7 +4,7 @@
 
 Written and missing are the map's own count. See `Reading/Database/datamap/README.md` for the day it was taken and how to recount.
 
-**Existing axis.** This folder is the station home of the class. Its 86 variables all sit in the files of this folder. The station files are the place to edit. This card is the map of what the folder holds.
+**Existing axis.** This folder is the station home of the class. Its 87 variables all sit in the files of this folder. The station files are the place to edit. This card is the map of what the folder holds.
 
 |   |   |
 |---|---|
@@ -21,9 +21,9 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Flags | `AXIS_CHANGED`: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. |
 | Note | The folder TEMPLATED also holds the unit families of the Almanac, Life Chapters, Stars, the Blueprint, Domains and the year. Each of those is keyed by its own axis in this catalogue. |
 
-## Variables homed here (86)
+## Variables homed here (87)
 
-### Text (86)
+### Text (87)
 
 | Variable | Name | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Lives today | Pages that draw it |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -87,6 +87,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | [`code.chaptersResolve.brings`](../../../by_variable/md/code.chaptersResolve.brings.md) | Which decade brings the energy the chart seeks | text.template | TEMPLATED × 1 | 3 | 1 | 3 | 3 | 0 | live | this folder: `TEMPLATED/tpl_chapters.json`, key `brings` | guidance.chapters.decade, guidance.chapters.sections |
 | [`code.depthResolve.domain_intro`](../../../by_variable/md/code.depthResolve.domain_intro.md) | Intro of a domain page: how many seats rule it and where they sit | text.template | TEMPLATED × 1 | 9 | 1 | 9 | 9 | 0 | live | this folder: `TEMPLATED/tpl_domains.json`, key `domain_intro` | guidance.domain.open |
 | [`code.DepthViews.seatHead`](../../../by_variable/md/code.DepthViews.seatHead.md) | Heading over the seats of a domain | text.template | TEMPLATED × 1 | 3 | 1 | 3 | 3 | 0 | live | this folder: `TEMPLATED/tpl_domains.json`, key `seat_head` | guidance.domain.how, guidance.domain.locked, guidance.domain.seats |
+| [`code.DepthViews.NUMW`](../../../by_variable/md/code.DepthViews.NUMW.md) | The number word of a count of seats (No, One to Ten) | text.vocab | TEMPLATED × 1 | 11 | 1 | 11 | 11 | 0 | live | this folder: `TEMPLATED/tpl_domains.json`, key `number_words` | guidance.domain.how, guidance.domain.locked, guidance.domain.seats |
 | [`code.depthResolve.seat_meta`](../../../by_variable/md/code.depthResolve.seat_meta.md) | Line under a seat's name: its chapter, ages and tense | text.template | TEMPLATED × 1 | 6 | 1 | 6 | 6 | 0 | live | this folder: `TEMPLATED/tpl_domains.json`, key `seat_meta` | guidance.domain.how, guidance.domain.locked, guidance.domain.seats |
 | [`code.depthResolve.gap_label`](../../../by_variable/md/code.depthResolve.gap_label.md) | Label of a gap row: the reader's chapter holds no seat for this domain | text.template | TEMPLATED × 1 | 1 | 1 | 1 | 1 | 0 | live | this folder: `TEMPLATED/tpl_domains.json`, key `gap_label` | guidance.domain.locked, guidance.domain.seats |
 | [`code.depthResolve.period_label`](../../../by_variable/md/code.depthResolve.period_label.md) | Heading of a decade or a year on a domain's Advisor tabs | text.template | TEMPLATED × 1 | 3 | 1 | 3 | 3 | 0 | live | this folder: `TEMPLATED/tpl_domains.json`, key `period_label` | guidance.domain.decade, guidance.domain.year |
@@ -114,7 +115,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | [`code.ChartResonanceScreen.confNote`](../../../by_variable/md/code.ChartResonanceScreen.confNote.md) | How sure the hour finder is (three lines) | text.reading | TEMPLATED × 1 | 3 | 1 | 3 | 3 | 0 | live | this folder: `TEMPLATED/tpl_hour_finder.json`, key `conf_note` | profile.hour.result |
 | [`code.ChartResonanceScreen.result_templates`](../../../by_variable/md/code.ChartResonanceScreen.result_templates.md) | Result page patterns of the hour finder (the eyebrow, the title of the found hour, the runner chip, the add button) | text.template | TEMPLATED × 1 | 4 | 1 | 4 | 4 | 0 | live | this folder: `TEMPLATED/tpl_hour_finder.json`, key `result` | profile.hour.result |
 
-## New since the Beta 1 design (80)
+## New since the Beta 1 design (81)
 
 No table of the old map (REA_03 as it stood before the Beta 1 design, kept in the archive copy) names these variables.
 
@@ -172,6 +173,7 @@ No table of the old map (REA_03 as it stood before the Beta 1 design, kept in th
 - [`code.chaptersResolve.brings`](../../../by_variable/md/code.chaptersResolve.brings.md) (text.template, live): Which decade brings the energy the chart seeks
 - [`code.depthResolve.domain_intro`](../../../by_variable/md/code.depthResolve.domain_intro.md) (text.template, live): Intro of a domain page: how many seats rule it and where they sit
 - [`code.DepthViews.seatHead`](../../../by_variable/md/code.DepthViews.seatHead.md) (text.template, live): Heading over the seats of a domain
+- [`code.DepthViews.NUMW`](../../../by_variable/md/code.DepthViews.NUMW.md) (text.vocab, live): The number word of a count of seats (No, One to Ten)
 - [`code.depthResolve.seat_meta`](../../../by_variable/md/code.depthResolve.seat_meta.md) (text.template, live): Line under a seat's name: its chapter, ages and tense
 - [`code.depthResolve.gap_label`](../../../by_variable/md/code.depthResolve.gap_label.md) (text.template, live): Label of a gap row: the reader's chapter holds no seat for this domain
 - [`code.depthResolve.period_label`](../../../by_variable/md/code.depthResolve.period_label.md) (text.template, live): Heading of a decade or a year on a domain's Advisor tabs
@@ -416,7 +418,7 @@ A field that only steers a lookup. It is not content and nobody writes for it.
 
 A retired row names a set of retired lines (a key under `__ore`), not the files that hold it. The files of this folder that hold each of the 26 sets are listed in [`00_ORE_FILES.md`](00_ORE_FILES.md). That list is read from the station.
 
-## Placeholder templates in this folder (86)
+## Placeholder templates in this folder (87)
 
 One file for each variable whose axis has its folder here. A template holds a slot for every member, form and alternate, and no reading words: a slot points at the place its line lives today, or is empty and waits for a writer. The reading code does not read these files yet. How a template works is in `Reading/Database/README.md`.
 
@@ -482,6 +484,7 @@ One file for each variable whose axis has its folder here. A template holds a sl
 | [`code.chaptersResolve.brings.template.json`](code.chaptersResolve.brings.template.json) | [`code.chaptersResolve.brings`](../../../by_variable/md/code.chaptersResolve.brings.md) | `TEMPLATED` | 3 | 3 | 0 | 0 | 0 |
 | [`code.depthResolve.domain_intro.template.json`](code.depthResolve.domain_intro.template.json) | [`code.depthResolve.domain_intro`](../../../by_variable/md/code.depthResolve.domain_intro.md) | `TEMPLATED` | 9 | 9 | 0 | 0 | 0 |
 | [`code.DepthViews.seatHead.template.json`](code.DepthViews.seatHead.template.json) | [`code.DepthViews.seatHead`](../../../by_variable/md/code.DepthViews.seatHead.md) | `TEMPLATED` | 3 | 3 | 0 | 0 | 0 |
+| [`code.DepthViews.NUMW.template.json`](code.DepthViews.NUMW.template.json) | [`code.DepthViews.NUMW`](../../../by_variable/md/code.DepthViews.NUMW.md) | `TEMPLATED` | 11 | 11 | 0 | 0 | 0 |
 | [`code.depthResolve.seat_meta.template.json`](code.depthResolve.seat_meta.template.json) | [`code.depthResolve.seat_meta`](../../../by_variable/md/code.depthResolve.seat_meta.md) | `TEMPLATED` | 6 | 6 | 0 | 0 | 0 |
 | [`code.depthResolve.gap_label.template.json`](code.depthResolve.gap_label.template.json) | [`code.depthResolve.gap_label`](../../../by_variable/md/code.depthResolve.gap_label.md) | `TEMPLATED` | 1 | 1 | 0 | 0 | 0 |
 | [`code.depthResolve.period_label.template.json`](code.depthResolve.period_label.template.json) | [`code.depthResolve.period_label`](../../../by_variable/md/code.depthResolve.period_label.md) | `TEMPLATED` | 3 | 3 | 0 | 0 | 0 |

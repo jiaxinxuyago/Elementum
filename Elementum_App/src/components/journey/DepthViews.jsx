@@ -28,7 +28,7 @@ const GATE_AGES = Object.fromEntries(GATE_KEYS.map((g) => [g, gateWord(g, 'age_s
 // LCV2 (owner 2026-12-03, dev only): on paper a bare number that stands for an age reads as an age
 const GATE_AGES_WORDED = Object.fromEntries(GATE_KEYS.map((g) => [g, gateWord(g, 'age_span_worded')]));
 const GATE_ORDER = ['year', 'month', 'day', 'hour'];
-const NUMW = ['No', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten'];
+const NUMW = Array.from({ length: 11 }, (_, i) => unit('code.DepthViews.NUMW', 'one', String(i))); // B26 G6 S3: the number words of a count of seats, from the content file
 const isSeeker = (t) => t === 'seeker' || t === 'advisor';
 
 /** A unit's text, with the dev tag when it is still a draft (B3). */

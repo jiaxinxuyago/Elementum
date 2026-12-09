@@ -28,5 +28,7 @@
 | `stand["5"].style` | Leans {end} |
 | `stand.frame.aria.step` | {label}: step {n} of 5 |
 | `stand.frame.aria.level` | {label}: level {n} of 5 |
+| `stand.frame.aria.list` | {label} metrics |
+| `stand.frame.aria.list_fallback` | Function |
 | `stand.frame.deep.head` | HOW YOUR {FN} MEASURES |
 | `stand.frame.deep.or` | {first} or {second} |

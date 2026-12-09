@@ -4,7 +4,7 @@
 
 Written and missing are the map's own count. See `Reading/Database/datamap/README.md` for the day it was taken and how to recount.
 
-The map holds 373 variables. 62 sit in a pivot file the twin tool writes from the station (105 pivot files, one a station key). Each of those files carries a block "In the data variable map". The other 311 have a record file written from the map: the map's record, the fields that draw it and one row for each member of its axis.
+The map holds 374 variables. 62 sit in a pivot file the twin tool writes from the station (105 pivot files, one a station key). Each of those files carries a block "In the data variable map". The other 312 have a record file written from the map: the map's record, the fields that draw it and one row for each member of its axis.
 
 The columns "Variable" and "Axis and count" give `[Var] - [AXIS] × [Count]`. Each file lists the fields that draw the variable, as `[UI Field] - [Var] - [AXIS] × [Count]`.
 
@@ -159,7 +159,7 @@ The columns "Variable" and "Axis and count" give `[Var] - [AXIS] × [Count]`. Ea
 | `code.AlmanacDayB1.void_line` | Void day line | TEMPLATED × 1 | 1 | 1 | 0 | live | AXIS_CHANGED | [md](md/code.AlmanacDayB1.void_line.md) · [json](json/code.AlmanacDayB1.void_line.json) | map record with station text |
 | `code.ChartResonanceScreen.confNote` | How sure the hour finder is (three lines) | TEMPLATED × 1 | 3 | 3 | 0 | live | AXIS_CHANGED | [md](md/code.ChartResonanceScreen.confNote.md) · [json](json/code.ChartResonanceScreen.confNote.json) | map record with station text |
 
-## Vocabulary: `text.vocab` (92)
+## Vocabulary: `text.vocab` (93)
 
 | Variable | Name | Axis and count | Units | Written | Missing | Status | Flags | File | Kind of file |
 |---|---|---|---|---|---|---|---|---|---|
@@ -236,6 +236,7 @@ The columns "Variable" and "Axis and count" give `[Var] - [AXIS] × [Count]`. Ea
 | `code.BlueprintFigures.TIE_WORD` | Verb of a tie on the ties figure (binds, joins, clashes, punishes, harms, repeats) | BOND × 6 | 6 | 6 | 0 | live |   | [md](md/code.BlueprintFigures.TIE_WORD.md) · [json](json/code.BlueprintFigures.TIE_WORD.json) | map record |
 | `code.chaptersResolve.FN_WORD` | A function in a few plain words (your own energy, thinking and support, ...) | FAMILY × 5 | 5 | 5 | 0 | live | AXIS_CHANGED | [md](md/fn_word.md) · [json](json/fn_word.json) | station pivot with a map block |
 | `code.chaptersResolve.LAND_VERB` | Verb of a year's landing on a gate (Strikes, Grinds against, Wears at, Ties into, Joins, Repeats) | EVENT_KIND × 6 | 6 | 6 | 0 | live | SPECIAL_FAMILY | [md](md/code.chaptersResolve.LAND_VERB.md) · [json](json/code.chaptersResolve.LAND_VERB.json) | map record |
+| `code.DepthViews.NUMW` | The number word of a count of seats (No, One to Ten) | TEMPLATED × 1 | 11 | 11 | 0 | live | AXIS_CHANGED | [md](md/code.DepthViews.NUMW.md) · [json](json/code.DepthViews.NUMW.json) | map record with station text |
 | `code.domainsResolve.OWN` | A part of life in the reader's words (your money, your work, your body, ...) | DOMAIN × 8 | 8 | 8 | 0 | live | AXIS_CHANGED | [md](md/code.domainsResolve.OWN.md) · [json](json/code.domainsResolve.OWN.json) | map record |
 | `code.DepthViews.stars_seeker_lock` | Seeker lock lines of the stars (the page, a guest card) | TEMPLATED × 1 | 2 | 2 | 0 | live | AXIS_CHANGED | [md](md/code.DepthViews.stars_seeker_lock.md) · [json](json/code.DepthViews.stars_seeker_lock.json) | map record with station text |
 | `code.dailyGuidance.ELEMENT_HOURS` | Best hours of a day by its element, sent to the Mentor | ELEMENT × 5 | 30 | 30 | 0 | live |   | [md](md/best_hours.md) · [json](json/best_hours.json) | station pivot with a map block |
@@ -291,7 +292,7 @@ The columns "Variable" and "Axis and count" give `[Var] - [AXIS] × [Count]`. Ea
 | `tpl_year · makeup` | The year against your makeup | FAMILY·ENERGY_STATE × 17, each year sign | 17 | 34 over 2 year signs | one sign a year (2 of 60 written. 戊申 is due next: 17 to write) | live | NEW_AXIS, SPECIAL_FAMILY | [md](md/tpl_year.makeup.md) · [json](json/tpl_year.makeup.json) | map record with station text |
 | `code.dayMetrics.facts` | The facts behind a day measure (Advisor) | DAY_MEASURE × 5 | 34 | 34 | 0 | live | NEW_AXIS, SPECIAL_FAMILY | [md](md/code.dayMetrics.facts.md) · [json](json/code.dayMetrics.facts.json) | map record |
 | `code.compatMetrics.facts` | The facts behind a pair measure | PAIR_MEASURE × 7 | 43 | 43 | 0 | live | NEW_AXIS, SPECIAL_FAMILY | [md](md/code.compatMetrics.facts.md) · [json](json/code.compatMetrics.facts.json) | map record |
-| `code.MetricBars.stand_words` | The stand of a measure in words (N of 5, Leans X, Between the two) | LEVEL × 5 | 14 | 14 | 0 | live | SPECIAL_FAMILY | [md](md/code.MetricBars.stand_words.md) · [json](json/code.MetricBars.stand_words.json) | map record |
+| `code.MetricBars.stand_words` | The stand of a measure in words (N of 5, Leans X, Between the two) | LEVEL × 5 | 16 | 16 | 0 | live | SPECIAL_FAMILY | [md](md/code.MetricBars.stand_words.md) · [json](json/code.MetricBars.stand_words.json) | map record |
 | `code.depthResolve.blueprint_title` | Title of the Blueprint: the structure's name with its article and its Chinese name | TEMPLATED × 1 | 1 | 1 | 0 | live | AXIS_CHANGED | [md](md/code.depthResolve.blueprint_title.md) · [json](json/code.depthResolve.blueprint_title.json) | map record with station text |
 | `code.depthResolve.stars_claim` | Claim line of the Stars page | TEMPLATED × 1 | 4 | 4 | 0 | live | AXIS_CHANGED | [md](md/code.depthResolve.stars_claim.md) · [json](json/code.depthResolve.stars_claim.json) | map record with station text |
 | `code.chaptersResolve.claim` | Claim line of Life Chapters | TEMPLATED × 1 | 4 | 4 | 0 | live | AXIS_CHANGED | [md](md/code.chaptersResolve.claim.md) · [json](json/code.chaptersResolve.claim.json) | map record with station text |

@@ -1,0 +1,89 @@
+{
+  "$template": "code.DepthViews.NUMW",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable code.DepthViews.NUMW, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:b4f0d06339b64d938c3dea35e9f043d8ca6f2aa7674e36421673f8b9d8d989e6",
+  "seal_parts": "9641cea4dc78feedaa4d2735baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc4b89dfaf1f10c5f90957973fe8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0def17fc59e8961ced5a3cbd74232d87d91a13ed0998c8e7dc24f3715ab1d0bb5c10c3923eb690060c76fc1a70eac9c7c92750d857a3c203d6991490f44dec185bcaf70373a3bbbd667f9d43ee0c7aa2276d7497a533355bc12ec5c5a1d3e22ad0662f8b9c48518baf42e529b0900ff45b7f79a9aebbf71b128993eb0b6f70c7b924b089cbe4bf64db749996e5544d823270a9da26f9f018123df89a0dee54c5f32e9d442ae9946d1edad6056",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "code.DepthViews.NUMW",
+    "name": "The number word of a count of seats (No, One to Ten)",
+    "type": "text.vocab",
+    "status": "live"
+  },
+  "axis": {
+    "id": "TEMPLATED",
+    "display": "TEMPLATED",
+    "name": "Written once",
+    "count": 1,
+    "folder": "Reading/Database/templates/by_axis/json/TEMPLATED/"
+  },
+  "forms": {
+    "count": 11,
+    "axis": "PART",
+    "names": [
+      "part 1",
+      "part 2",
+      "part 3",
+      "part 4",
+      "part 5",
+      "part 6",
+      "part 7",
+      "part 8",
+      "part 9",
+      "part 10",
+      "part 11"
+    ]
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 11,
+    "units": 11,
+    "written": 11,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
+  },
+  "content_lives_today": {
+    "words": "The station file Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json, key candidates.number_words.",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_domains.json",
+      "key": "candidates.number_words"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
+  },
+  "slot_count": {
+    "slots": 11,
+    "pointer": 11,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 0
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"number_words[\"0\"]","member":"one","form":"0","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json","key":"candidates.number_words[\"0\"]"}},
+    {"slot":"number_words[\"1\"]","member":"one","form":"1","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json","key":"candidates.number_words[\"1\"]"}},
+    {"slot":"number_words[\"2\"]","member":"one","form":"2","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json","key":"candidates.number_words[\"2\"]"}},
+    {"slot":"number_words[\"3\"]","member":"one","form":"3","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json","key":"candidates.number_words[\"3\"]"}},
+    {"slot":"number_words[\"4\"]","member":"one","form":"4","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json","key":"candidates.number_words[\"4\"]"}},
+    {"slot":"number_words[\"5\"]","member":"one","form":"5","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json","key":"candidates.number_words[\"5\"]"}},
+    {"slot":"number_words[\"6\"]","member":"one","form":"6","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json","key":"candidates.number_words[\"6\"]"}},
+    {"slot":"number_words[\"7\"]","member":"one","form":"7","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json","key":"candidates.number_words[\"7\"]"}},
+    {"slot":"number_words[\"8\"]","member":"one","form":"8","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json","key":"candidates.number_words[\"8\"]"}},
+    {"slot":"number_words[\"9\"]","member":"one","form":"9","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json","key":"candidates.number_words[\"9\"]"}},
+    {"slot":"number_words[\"10\"]","member":"one","form":"10","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json","key":"candidates.number_words[\"10\"]"}}
+  ]
+}

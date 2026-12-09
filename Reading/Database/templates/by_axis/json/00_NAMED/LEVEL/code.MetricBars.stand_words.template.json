@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.MetricBars.stand_words, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:d73150d88140a93b701f298519aa8d819b48f0f2e3013e083696d61e7e36282a",
-  "seal_parts": "91b4feb8dc78feeded786fa4baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc6a347f3c890726d44adc7ed6e8248ad1c00518eacab4f07b7bc08fe1226d3f4e17983b2ecf746a2bd2ca98509e8961ced5a3cbd74232d87d7a3c203d6991490f6d2f5819dece449e771942b767f9d43ee0c7aa227ab8c54a2f01ce2312ec5c5aa5b8c6603a59ded8c48518ba34ddd5525b023bfeb7f79a9aebbf71b128993eb0b6f70c7bd09b360f95cf3badb1594ddddcaa6e57e0b6036106cae9a958afa550887cdaa643134aa7d708d30a2e0dcc809b53690f64f5ab8d1ae6b378",
+  "seal": "sha256:3b04883e7cf6d4e19650ff08a714f6d4eaab46806d0b6e7e2c287071dc55c4ad",
+  "seal_parts": "91b4feb8dc78feeded786fa4baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc6a347f3c890726d44adc7ed6e8248ad1c00518eacab4f07b7bc08fe1226d3f4e17983b2ecf746a2bd2ca98509e8961ced5a3cbd74232d87d7a3c203d6991490f6d2f58195813f3b49571ec3a67f9d43ee0c7aa22104de7bf2f01ce2312ec5c5aa5b8c6603a59ded8c48518bace6f535ad04acfc7b7f79a9aebbf71b128993eb0b6f70c7bd09b360f95cf3badb1594ddddcaa6e57e0b6036106cae9a958afa550887cdaa643134aa7d708d30a2e0dcc809b53690f5a72a52454c9e0cf64f5ab8d1ae6b378",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -42,11 +42,11 @@
   },
   "numbers_of_the_map": {
     "cells": 10,
-    "units": 14,
-    "written": 14,
+    "units": 16,
+    "written": 16,
     "to_write": 0,
     "written_and_out_of_reach": 0,
-    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04. Why units are not the plain product: 14: two words a level (trait and style, 10), and the four frames around the measures, which no level keys (frame: aria.step, aria.level, deep.head, deep.or). 4 of the lines sit on a member beside the axis (frame): no member of LEVEL keys them. The map names each and why (members_beside_axis)."
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04. Why units are not the plain product: 16: two words a level (trait and style, 10), and the six frames around the measures, which no level keys (frame: aria.step, aria.level, aria.list, aria.list_fallback, deep.head, deep.or). 6 of the lines sit on a member beside the axis (frame): no member of LEVEL keys them. The map names each and why (members_beside_axis)."
   },
   "content_lives_today": {
     "words": "The station file Reading/Database/templates/by_axis/json/00_NAMED/LEVEL/levels.json, key candidates.stand.",
@@ -60,8 +60,8 @@
     "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
   },
   "slot_count": {
-    "slots": 14,
-    "pointer": 14,
+    "slots": 16,
+    "pointer": 16,
     "computed": 0,
     "to_write": 0,
     "unreachable": 0
@@ -80,6 +80,8 @@
     {"slot":"stand[\"5\"].style","member":"5","form":"style","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/LEVEL/levels.json","key":"candidates.stand[\"5\"].style"}},
     {"slot":"stand.frame.aria.step","member":"frame","form":"aria.step","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/LEVEL/levels.json","key":"candidates.stand.frame.aria.step"}},
     {"slot":"stand.frame.aria.level","member":"frame","form":"aria.level","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/LEVEL/levels.json","key":"candidates.stand.frame.aria.level"}},
+    {"slot":"stand.frame.aria.list","member":"frame","form":"aria.list","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/LEVEL/levels.json","key":"candidates.stand.frame.aria.list"}},
+    {"slot":"stand.frame.aria.list_fallback","member":"frame","form":"aria.list_fallback","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/LEVEL/levels.json","key":"candidates.stand.frame.aria.list_fallback"}},
     {"slot":"stand.frame.deep.head","member":"frame","form":"deep.head","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/LEVEL/levels.json","key":"candidates.stand.frame.deep.head"}},
     {"slot":"stand.frame.deep.or","member":"frame","form":"deep.or","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/LEVEL/levels.json","key":"candidates.stand.frame.deep.or"}}
   ]

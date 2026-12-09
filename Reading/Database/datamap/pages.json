@@ -17380,6 +17380,14 @@
               "count": 8,
               "flags": [],
               "when": "fills the slot {domain}"
+            },
+            {
+              "var": "code.DepthViews.NUMW",
+              "type": "text.vocab",
+              "axis": "TEMPLATED",
+              "count": 1,
+              "flags": [],
+              "when": "fills {number} (the count of seats, in lower case)"
             }
           ],
           "type": "text.template",
@@ -17755,6 +17763,14 @@
               "count": 8,
               "flags": [],
               "when": "fills the slot {domain}"
+            },
+            {
+              "var": "code.DepthViews.NUMW",
+              "type": "text.vocab",
+              "axis": "TEMPLATED",
+              "count": 1,
+              "flags": [],
+              "when": "fills {number} (the count of seats, in lower case)"
             }
           ],
           "type": "text.template",
@@ -18505,6 +18521,14 @@
               "count": 8,
               "flags": [],
               "when": "fills the slot {domain}"
+            },
+            {
+              "var": "code.DepthViews.NUMW",
+              "type": "text.vocab",
+              "axis": "TEMPLATED",
+              "count": 1,
+              "flags": [],
+              "when": "fills {number} (the count of seats, in lower case)"
             }
           ],
           "type": "text.template",

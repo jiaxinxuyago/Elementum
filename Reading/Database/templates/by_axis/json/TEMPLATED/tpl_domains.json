@@ -309,6 +309,19 @@
       "decade_none": "No decade in your reading window rules your {domain}.",
       "year_lock": "Your {domain} year by year opens with Advisor.",
       "year_none": "No year left in this decade touches your {domain} directly."
+    },
+    "number_words": {
+      "0": "No",
+      "1": "One",
+      "2": "Two",
+      "3": "Three",
+      "4": "Four",
+      "5": "Five",
+      "6": "Six",
+      "7": "Seven",
+      "8": "Eight",
+      "9": "Nine",
+      "10": "Ten"
     }
   },
   "$provenance": [
@@ -1293,6 +1306,28 @@
         "names": "the part of life"
       },
       "note": "rule_each, rule_one: how many seats rule the heaviest parts (each of them) or part (it). hang_many, hang_one: the parts one seat rules. none_many, none_one: the parts no seat in sight rules."
+    },
+    {
+      "field": "number_words",
+      "variable": "code.DepthViews.NUMW",
+      "forms": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "adopted_from": "app code, the words as the app held them at commit fa5213fc (9 December 2026): components/journey/DepthViews.jsx:31",
+      "date": "2026-12-09",
+      "ruling": "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 G6, the check of G6 (S3): words still typed in code. Read from the code by work/30/G6/scripts/g6words.mjs, never retyped.",
+      "batch": "B26 G6",
+      "note": "The number word of a count of seats, 0 to 10, as DepthViews.jsx NUMW typed it (capital first). The seat head takes it in lower case. DomainsViews.jsx NUM typed the same words to 7, with \"no\" in lower case."
     }
   ]
 }

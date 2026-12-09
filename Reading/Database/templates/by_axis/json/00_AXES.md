@@ -256,7 +256,7 @@ A new axis with no folder has its card under `00_NEW_AXES/`, in one of three fol
 | 115 | `PART` | The parts of one reading | 0 | form | named, no folder | 0 |   | no card |
 | 116 | `TIER` | The three tiers | 3 | form | named, no folder | 0 |   | no card |
 | 117 | `ALTERNATE` | Alternates a, b and c | 3 | alternate | named, no folder | 0 |   | no card |
-| 118 | `TEMPLATED` | Written once | 1 | primitive | EXISTS | 86 | AXIS_CHANGED | [TEMPLATED/](TEMPLATED/README.md) |
+| 118 | `TEMPLATED` | Written once | 1 | primitive | EXISTS | 87 | AXIS_CHANGED | [TEMPLATED/](TEMPLATED/README.md) |
 | 119 | `CHART` | The whole chart | 1 | primitive | NAMED in REA_01 | 7 |   | [00_NAMED/CHART/](00_NAMED/CHART/README.md) |
 | 120 | `PAIR` | The pair of charts | 1 | pair | NAMED in REA_01 | 2 | SPECIAL_FAMILY | [00_NAMED/PAIR/](00_NAMED/PAIR/README.md) |
 | 121 | `NONE` | No class | 0 | primitive | named, no folder | 12 |   | no card |
@@ -376,7 +376,7 @@ Every variable has one placeholder template, a JSON file named after the variabl
 | 50 | `FAMILY_GATE_DIRECTION` | compound | `00_NAMED/FAMILY_GATE_DIRECTION/` | listed (40) | 1 | 1 | 160 | 110 | 0 | 0 | 50 |
 | 51 | `FAMILY_DOMAIN_DIRECTION` | compound | `00_NAMED/FAMILY_DOMAIN_DIRECTION/` | listed (80) | 2 | 2 | 160 | 160 | 0 | 0 | 0 |
 | 52 | `CONDITION_FAMILY` | compound | `00_NAMED/CONDITION_FAMILY/` | listed (12) | 1 | 1 | 12 | 12 | 0 | 0 | 0 |
-| 53 | `LEVEL` | computed | `00_NAMED/LEVEL/` | listed (5) | 1 | 1 | 14 | 14 | 0 | 0 | 0 |
+| 53 | `LEVEL` | computed | `00_NAMED/LEVEL/` | listed (5) | 1 | 1 | 16 | 16 | 0 | 0 | 0 |
 | 54 | `LEVEL_BAND` | computed | `00_NEW_AXES/3_PART_ONLY/LEVEL_BAND/` | listed (3) | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 55 | `THREAD_STAND` | computed | `00_NAMED/THREAD_STAND/` | listed (5) | 1 | 1 | 5 | 5 | 0 | 0 | 0 |
 | 56 | `LIFT` | computed | `00_NAMED/LIFT/` | listed (5) | 1 | 1 | 5 | 5 | 0 | 0 | 0 |
@@ -441,7 +441,7 @@ Every variable has one placeholder template, a JSON file named after the variabl
 | 115 | `PART` | form | none: a form, not a class | not listed: named on each variable | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 116 | `TIER` | form | none: a form, not a class | listed (3) | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 117 | `ALTERNATE` | alternate | none: an alternate, not a class | listed (3) | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 118 | `TEMPLATED` | primitive | `TEMPLATED/` | listed (1) | 86 | 86 | 252 | 252 | 0 | 0 | 0 |
+| 118 | `TEMPLATED` | primitive | `TEMPLATED/` | listed (1) | 87 | 87 | 263 | 263 | 0 | 0 | 0 |
 | 119 | `CHART` | primitive | `00_NAMED/CHART/` | listed (1) | 7 | 7 | 8 | 0 | 8 | 0 | 0 |
 | 120 | `PAIR` | pair | `00_NAMED/PAIR/` | listed (1) | 2 | 2 | 2 | 0 | 2 | 0 | 0 |
 | 121 | `NONE` | primitive | none: no axis. Its 12 templates are in `00_NO_AXIS/`, which is not an axis folder | no members: it ranges over no class | 12 | 12 | 12 | 0 | 12 | 0 | 0 |
@@ -449,11 +449,11 @@ Every variable has one placeholder template, a JSON file named after the variabl
 
 | Total | Axes | Templates | Slots | Pointed at | Worked out | To write | Unreachable |
 |---|---|---|---|---|---|---|---|
-| Every live axis | 122 | 373 | 11,502 | 9,006 | 756 | 596 | 831 |
+| Every live axis | 122 | 374 | 11,515 | 9,019 | 756 | 596 | 831 |
 
-## 8. Every template (373)
+## 8. Every template (374)
 
-One row a variable, in the order of the map. 373 templates list their slots by member. 0 list them by station key, because the keys of the station do not spell the members of the axis (the last column says so).
+One row a variable, in the order of the map. 374 templates list their slots by member. 0 list them by station key, because the keys of the station do not spell the members of the axis (the last column says so).
 
 | Variable | Type | Axis | Template | Slots | Pointed at | Worked out | To write | Unreachable | Slots listed |
 |---|---|---|---|---|---|---|---|---|---|
@@ -725,7 +725,7 @@ One row a variable, in the order of the map. 373 templates list their slots by m
 | `code.CompatB1.WHERE` | text.vocab | `THREAD_STAND` | [code.CompatB1.WHERE.template.json](00_NAMED/THREAD_STAND/code.CompatB1.WHERE.template.json) | 5 | 5 | 0 | 0 | 0 | by member |
 | `code.almanacResolve.LIFT_WORD` | text.vocab | `LIFT` | [code.almanacResolve.LIFT_WORD.template.json](00_NAMED/LIFT/code.almanacResolve.LIFT_WORD.template.json) | 5 | 5 | 0 | 0 | 0 | by member |
 | `code.compatMetrics.TIE_WORD` | text.vocab | `TIE` | [code.compatMetrics.TIE_WORD.template.json](00_NAMED/TIE/code.compatMetrics.TIE_WORD.template.json) | 14 | 14 | 0 | 0 | 0 | by member |
-| `code.MetricBars.stand_words` | text.template | `LEVEL` | [code.MetricBars.stand_words.template.json](00_NAMED/LEVEL/code.MetricBars.stand_words.template.json) | 14 | 14 | 0 | 0 | 0 | by member |
+| `code.MetricBars.stand_words` | text.template | `LEVEL` | [code.MetricBars.stand_words.template.json](00_NAMED/LEVEL/code.MetricBars.stand_words.template.json) | 16 | 16 | 0 | 0 | 0 | by member |
 | `code.chartDepth.STRUCTURE_NAME` | text.vocab | `STRUCTURE` | [code.chartDepth.STRUCTURE_NAME.template.json](00_NAMED/STRUCTURE/code.chartDepth.STRUCTURE_NAME.template.json) | 22 | 22 | 0 | 0 | 0 | by member |
 | `code.depthResolve.blueprint_title` | text.template | `TEMPLATED` | [code.depthResolve.blueprint_title.template.json](TEMPLATED/code.depthResolve.blueprint_title.template.json) | 1 | 1 | 0 | 0 | 0 | by member |
 | `code.stars.STARS` | text.vocab | `STAR` | [code.stars.STARS.template.json](00_NAMED/STAR/code.stars.STARS.template.json) | 38 | 38 | 0 | 0 | 0 | by member |
@@ -776,6 +776,7 @@ One row a variable, in the order of the map. 373 templates list their slots by m
 | `metric.chapter_board.weight` | metric | `DOMAIN` | [metric.chapter_board.weight.template.json](00_NAMED/DOMAIN/metric.chapter_board.weight.template.json) | 8 | 0 | 8 | 0 | 0 | by member |
 | `code.depthResolve.domain_intro` | text.template | `TEMPLATED` | [code.depthResolve.domain_intro.template.json](TEMPLATED/code.depthResolve.domain_intro.template.json) | 9 | 9 | 0 | 0 | 0 | by member |
 | `code.DepthViews.seatHead` | text.template | `TEMPLATED` | [code.DepthViews.seatHead.template.json](TEMPLATED/code.DepthViews.seatHead.template.json) | 3 | 3 | 0 | 0 | 0 | by member |
+| `code.DepthViews.NUMW` | text.vocab | `TEMPLATED` | [code.DepthViews.NUMW.template.json](TEMPLATED/code.DepthViews.NUMW.template.json) | 11 | 11 | 0 | 0 | 0 | by member |
 | `code.depthResolve.seat_meta` | text.template | `TEMPLATED` | [code.depthResolve.seat_meta.template.json](TEMPLATED/code.depthResolve.seat_meta.template.json) | 6 | 6 | 0 | 0 | 0 | by member |
 | `code.depthResolve.gap_label` | text.template | `TEMPLATED` | [code.depthResolve.gap_label.template.json](TEMPLATED/code.depthResolve.gap_label.template.json) | 1 | 1 | 0 | 0 | 0 | by member |
 | `code.depthResolve.period_label` | text.template | `TEMPLATED` | [code.depthResolve.period_label.template.json](TEMPLATED/code.depthResolve.period_label.template.json) | 3 | 3 | 0 | 0 | 0 | by member |
@@ -837,13 +838,13 @@ The slots are counted from the templates. The numbers of the map are summed from
 
 | What | The templates | The map | How they meet |
 |---|---|---|---|
-| Templates | 373 | 373 variables | One template a variable. |
-| Slots pointed at | 9,006 | 8,674 written and 332 written and out of reach: 9,006 | Equal. |
+| Templates | 374 | 374 variables | One template a variable. |
+| Slots pointed at | 9,019 | 8,687 written and 332 written and out of reach: 9,019 | Equal. |
 | Slots to write | 596 | 412 units missing: 328 on chart classes (the number REA_03 prints) and 84 on the 7 variables keyed by a year (JIAZI, WORLD_YEAR), where one year is due each year (the member due next only, owner Q36: 313 more units missing are not due yet). And 184 units of the year sign due next on the 12 variables written again for each year sign, 戊申 (92 units on 6 variables) and the lived form of 丙午 (92 units on 6 variables). 596 in all | Equal. |
 | Slots worked out | 756 | 489 units of 26 metrics, never written. 17 derived facts, which have no units | 489 slots of metrics, one a unit. 267 slots of derived facts, one a member, or one for a fact with no axis. |
 | Slots not due yet | 313 | 313 units missing on members that are not the member due next (member_due_next, owner Q36) | Equal. |
 | Slots unreachable | 831 | not a number of the map | The cells of members by forms by alternates for which no line is due. They are the cells cut under `units`, less the lines the station writes for them all the same, which are pointed at and marked out of reach. For text held in code they are the cells the map names under `cells_with_no_line`. |
-| Every slot | 11,502 | 10,940 cells (members by forms by alternates, summed) | More slots than cells: a line written again for each year sign has a slot for each sign written and for the sign due next, a cell that holds several lines has a slot for each, and a fact with no axis has one slot. |
+| Every slot | 11,515 | 10,951 cells (members by forms by alternates, summed) | More slots than cells: a line written again for each year sign has a slot for each sign written and for the sign due next, a cell that holds several lines has a slot for each, and a fact with no axis has one slot. |
 
 No variable differs.
 

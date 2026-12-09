@@ -9900,8 +9900,8 @@
       "forms": 2,
       "form_axis": "PART",
       "alternates": 1,
-      "units": 14,
-      "written": 14,
+      "units": 16,
+      "written": 16,
       "status": "live",
       "source": {
         "kind": "station",
@@ -9919,11 +9919,11 @@
       "flag_note": {
         "SPECIAL_FAMILY": "LEVEL: A computed outcome: the level a measure takes for this chart, this day or this pair."
       },
-      "notes": "A sentence built from the level or the end a thread leans to. The same sentence pattern is typed in three files. B26 S6 (8 December 2026): the words moved into the station file beside the card of LEVEL (owner Q34), read from the code by script, never retyped. Forms 2 (PART), units 10. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/journey/MetricBars.jsx, the stand line. B26 G3 (9 December 2026): the day page reads the words from the content file (almanacWords.js standWord). The energy page and the pair page still hold their copies. B26 G4 (9 December 2026): MetricBars.jsx and the pair page of the design pass (CompatB1.jsx, through the dev door) read the words of a level from the content file. The J list: the words around the measures (the label a screen reader reads on a thread and on a level, the head of the measures read one at a time, the words that join the two ends of a thread: MetricBars.jsx:18, 22, 36, 62, 66, and the same label of a level at CompatB1.jsx:157), read from the code by script, are in the station under candidates.stand.frame, a member beside the axis. No code copy is left, so the lock is off. B26 G6 (9 December 2026): the frame aria.level is read also by JourneyStage.jsx:1375 and :1417 (the dots of an edge) and DepthViews.jsx:223 (the weight row of a star), through journeyWords.js levelAria. Those three places typed the same frame (S6, the J list). The aria labels they print are the same for every label and level (work/30/G6, level-aria-proof). B26 G6 S2 (the check of G6): AlmanacDayB1.jsx:211 (the day measures of the dev design) typed it too and reads it now through the same levelAria (almanacWords.js re-exports it), 132 cases, 0 differ.",
+      "notes": "A sentence built from the level or the end a thread leans to. The same sentence pattern is typed in three files. B26 S6 (8 December 2026): the words moved into the station file beside the card of LEVEL (owner Q34), read from the code by script, never retyped. Forms 2 (PART), units 10. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/journey/MetricBars.jsx, the stand line. B26 G3 (9 December 2026): the day page reads the words from the content file (almanacWords.js standWord). The energy page and the pair page still hold their copies. B26 G4 (9 December 2026): MetricBars.jsx and the pair page of the design pass (CompatB1.jsx, through the dev door) read the words of a level from the content file. The J list: the words around the measures (the label a screen reader reads on a thread and on a level, the head of the measures read one at a time, the words that join the two ends of a thread: MetricBars.jsx:18, 22, 36, 62, 66, and the same label of a level at CompatB1.jsx:157), read from the code by script, are in the station under candidates.stand.frame, a member beside the axis. No code copy is left, so the lock is off. B26 G6 (9 December 2026): the frame aria.level is read also by JourneyStage.jsx:1375 and :1417 (the dots of an edge) and DepthViews.jsx:223 (the weight row of a star), through journeyWords.js levelAria. Those three places typed the same frame (S6, the J list). The aria labels they print are the same for every label and level (work/30/G6, level-aria-proof). B26 G6 S2 (the check of G6): AlmanacDayB1.jsx:211 (the day measures of the dev design) typed it too and reads it now through the same levelAria (almanacWords.js re-exports it), 132 cases, 0 differ. B26 G6 S3 (the check of G6): the list label of the measures, \"{label} metrics\", and its fallback \"Function\" (MetricBars.jsx:16, :29) were typed in code and counted by no variable. Read from the code by script (work/30/G6/scripts/g6words.mjs), never retyped, into candidates.stand.frame (aria.list, aria.list_fallback). MetricBars.jsx reads them now.",
       "members_beside_axis": {
         "frame": "The words around the measures, the same for every level: what a screen reader reads on a thread and on a level (aria.step, aria.level), the head of the measures read one at a time (deep.head), and the two ends of a thread joined (deep.or)."
       },
-      "units_reason": "14: two words a level (trait and style, 10), and the four frames around the measures, which no level keys (frame: aria.step, aria.level, deep.head, deep.or)."
+      "units_reason": "16: two words a level (trait and style, 10), and the six frames around the measures, which no level keys (frame: aria.step, aria.level, aria.list, aria.list_fallback, deep.head, deep.or)."
     },
     {
       "id": "code.chartDepth.STRUCTURE_NAME",
@@ -11871,6 +11871,38 @@
       "notes": "Slots: a number word and the domain name. B26 S3 (8 December 2026): the words moved into the station, read from the code: 3 units, each a form (many, none, one). Every code place that still holds them: source.also. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/journey/DepthViews.jsx (DomainPaper · seatHead). B26 G5 (9 December 2026): the screens of J1 and J2 read these words from the content file (the last code places left source.also), so the lock came off.",
       "proof": "DepthViews.jsx:236: \"The seat that rules your {domain}\", \"The {two|three|...} seats that rule your {domain}\", or \"Your {domain}\" when no seat rules it.",
       "proposed_by": "2P2"
+    },
+    {
+      "id": "code.DepthViews.NUMW",
+      "type": "text.vocab",
+      "name": "The number word of a count of seats (No, One to Ten)",
+      "axis": "TEMPLATED",
+      "count": 1,
+      "shown_as": "TEMPLATED × 1",
+      "forms": 11,
+      "form_axis": "PART",
+      "alternates": 1,
+      "units": 11,
+      "written": 11,
+      "status": "live",
+      "source": {
+        "kind": "station",
+        "path": "TEMPLATED/tpl_domains.json",
+        "key": "candidates.number_words"
+      },
+      "pages": [
+        "guidance.domain.how",
+        "guidance.domain.locked",
+        "guidance.domain.seats"
+      ],
+      "flags": [
+        "AXIS_CHANGED"
+      ],
+      "flag_note": {
+        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
+      },
+      "notes": "B26 G6 S3 (9 December 2026, the check of G6): the number words were typed in code and counted by no variable (G5, CLEANUP: DepthViews.jsx:31 NUMW, the {number} of code.DepthViews.seatHead, and DomainsViews.jsx:25 NUM, the {number} of code.DomainsViews.claim). Read from the code by script (work/30/G6/scripts/g6words.mjs), never retyped: 11 units, each a form (0 to 10), in TEMPLATED/tpl_domains.json candidates.number_words. DepthViews.jsx reads them and the seat head takes the word in lower case. DomainsViews.jsx (drawn on neither site) reads the same words to 7, with the word for 0 in lower case, as its NUM typed it. No code copy is left.",
+      "proof": "DepthViews.jsx:236 and :307 fill {number} of the seat head with the word for the count of seats, in lower case. DomainsViews.jsx:74 fills {number} of the claim with it."
     },
     {
       "id": "code.depthResolve.seat_meta",

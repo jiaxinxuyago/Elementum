@@ -2,7 +2,7 @@
 
 > **A generated companion of [REA_03](REA_03_Reading_Generation_Schema.md), the data variable map.** This file is written whole by `Elementum_App/tools/build-data-var-map.mjs` from `Reading/Database/datamap/pages.json`. Never edit it: change the source and run the tool. REA_03 holds the law, the flags, the totals, the axis catalogue, the variables, the obsolete list and the index of these pages (M5). The pages are a file of their own so that each document stays small enough for github.com to render.
 
-<!-- Made from Reading/Database/datamap/ (source hash 11ac3ba36a43). -->
+<!-- Made from Reading/Database/datamap/ (source hash 643e3344c842). -->
 
 139 pages and 1,083 fields, by area, then in the order of the source. A page id names a page template, not a numbered page: a reading whose page count changes with the chart is one template for each kind of page.
 
@@ -1674,6 +1674,7 @@ Note: The first page of the By position tab: how the reader is in this domain, t
 | How you are: pairing line - TG_PATTERN.fused_line - TG_PAIRING × 9 | text.reading | Free |   | both gods of the pairing sit in one gate: added after the line |
 | Seats heading - code.DepthViews.seatHead - TEMPLATED × 1 | text.template | Free |   |   |
 | Seats heading - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Free |   | fills the slot {domain} |
+| Seats heading - code.DepthViews.NUMW - TEMPLATED × 1 | text.vocab | Free |   | fills {number} (the count of seats, in lower case) |
 | Life line: your age on the four chapters - derived.age - no axis | derived | Free | singleton |   |
 | Life line: seat dots, lit for this domain - image.dot_sign - ELEMENT × 5 | image | Free | singleton |   |
 | Life line: seat dots, lit for this domain - derived.birth_chart - no axis | derived | Free | singleton | which seats each gate holds |
@@ -1710,6 +1711,7 @@ Note: Free: the seats as a list of names under the life line, then the Seeker lo
 | Lock line - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Free |   | fills the slot {domain} |
 | Seats heading - code.DepthViews.seatHead - TEMPLATED × 1 | text.template | Free |   |   |
 | Seats heading - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Free |   | fills the slot {domain} |
+| Seats heading - code.DepthViews.NUMW - TEMPLATED × 1 | text.vocab | Free |   | fills {number} (the count of seats, in lower case) |
 | Life line: your age on the four chapters - derived.age - no axis | derived | Free | singleton |   |
 | Life line: seat dots, lit for this domain - image.dot_sign - ELEMENT × 5 | image | Free | singleton |   |
 | Life line: seat dots, lit for this domain - derived.birth_chart - no axis | derived | Free | singleton | which seats each gate holds |
@@ -1774,6 +1776,7 @@ Note: Seeker and Advisor: a page the seats run on to, two seats to a page.
 | Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Seeker |   |   |
 | Seats heading - code.DepthViews.seatHead - TEMPLATED × 1 | text.template | Seeker |   |   |
 | Seats heading - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Seeker |   | fills the slot {domain} |
+| Seats heading - code.DepthViews.NUMW - TEMPLATED × 1 | text.vocab | Seeker |   | fills {number} (the count of seats, in lower case) |
 | Seat: name - POSITION.term - GOD·POSITION × 70 | text.vocab | Seeker |   | one seat in the gate |
 | Seat: name - GOD.persona_name - GOD × 10 | text.vocab | Seeker |   | two seats in one gate: both personas named |
 | Seat: name - code.positions.GATES - GATE × 4 | text.vocab | Seeker |   | two seats in one gate: the gate name |
