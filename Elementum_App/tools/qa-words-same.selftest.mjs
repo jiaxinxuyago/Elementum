@@ -1,0 +1,129 @@
+// ===================================================================
+// ELEMENTUM · qa-words-same.selftest — the proof tool held to its own rules, with no browser (B26 L0 part 6)
+// ===================================================================
+// Hand made runs in a temp folder, the tool run on them, its exit code and its words read. Each test names the
+// finding of the check of L0 it holds (work/28/L0check/CHECK.md): M1 the control forgave a real difference, M2 a
+// route not walked was silent, M3 a kept job was read back with no check, S5 an empty run passed, S6 sizes passed
+// a dist whose files were not found. In npm run check.
+//   node tools/qa-words-same.selftest.mjs
+//   QWS_TOOL=<path to another qa-words-same.mjs> node tools/qa-words-same.selftest.mjs   (to hold an older tool)
+// ===================================================================
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import crypto from 'node:crypto';
+import { spawnSync } from 'node:child_process';
+import { fileURLToPath } from 'node:url';
+
+const HERE = path.dirname(fileURLToPath(import.meta.url));
+const TOOL = path.resolve(process.env.QWS_TOOL || path.join(HERE, 'qa-words-same.mjs'));
+const SRC = fs.readFileSync(TOOL, 'utf8');
+const TMP = fs.mkdtempSync(path.join(os.tmpdir(), 'qws-selftest-'));
+const sha = (s) => crypto.createHash('sha1').update(s).digest('hex');
+const run = (...args) => { const r = spawnSync(process.execPath, [TOOL, ...args], { cwd: path.dirname(path.dirname(TOOL)), encoding: 'utf8' }); return { code: r.status, out: `${r.stdout || ''}${r.stderr || ''}` }; };
+let n = 0; let bad = 0;
+const test = (name, ok, r) => { n++; if (ok) { console.log(`  ✓ ${name}`); return; } bad++; console.log(`  ✗ ${name}${r ? `\n      exit ${r.code}\n${r.out.split('\n').slice(0, 14).map((l) => `      | ${l}`).join('\n')}` : ''}`); };
+
+// a hand made run: screens by key, and the meta of a capture
+const KEY = 'c08|free|app-reading|';
+const scr = (key, text, extra = {}) => { const [c, t, r, steps] = key.split('|'); return [key, { case: c, tier: t, root: r, steps: steps ? steps.split(' > ') : [], depth: 0, route: r, leaf: null, screen: null, sheet: null, pages: [], text, labels: '', sig: sha(text), ...extra }]; };
+const mk = (name, screens, meta = {}) => { const d = path.join(TMP, name); fs.mkdirSync(d, { recursive: true }); fs.writeFileSync(path.join(d, 'screens.json'), JSON.stringify(Object.fromEntries(screens))); fs.writeFileSync(path.join(d, 'meta.json'), JSON.stringify({ tool: 'hand made', logic: 6, cases: ['c08'], tiers: ['free'], routes: ['app-reading'], depth: 1, deep: ['c08'], max_states: 120, untried_at_cap: {}, never_tapped: [], ...meta })); return d; };
+const OAK = 'YOUR READING\nYOU ARE\nThe Oak\nat 10:00'; const ELM = OAK.replace('Oak', 'Elm'); const OAK2 = OAK.replace('10:00', '10:01');
+const START = scr('c08|free|app-today|', 'TODAY'); const TWO = { routes: ['app-today', 'app-reading'] };
+
+console.log('M1. with a control, a real difference stands');
+{
+  const A = mk('m1a/A', [START, scr(KEY, OAK)], TWO); const B = mk('m1a/B', [START, scr(KEY, ELM)], TWO); const C = mk('m1a/C', [START], { routes: ['app-today'] });
+  const r = run('compare', A, B, '--control', C);
+  test('A reads The Oak, B reads The Elm, the control never met the screen: exit 1 and the screen named', r.code === 1 && /text differs:[\s\S]*c08\|free\|app-reading\|/.test(r.out) && !/✓ the same words/.test(r.out), r);
+}
+{
+  const A = mk('m1b/A', [scr(KEY, OAK)]); const B = mk('m1b/B', [scr(KEY, ELM)]); const C = mk('m1b/C', [scr(KEY, OAK2)]);
+  const r = run('compare', A, B, '--control', C);
+  test('the control differs from A in a clock line only, B in the reading word: exit 1', r.code === 1 && /text differs:[\s\S]*The Elm/.test(r.out), r);
+}
+{
+  const A = mk('m1c/A', [scr(KEY, OAK)]); const B = mk('m1c/B', [scr(KEY, OAK2)]); const C = mk('m1c/C', [scr(KEY, OAK2)]);
+  const r = run('compare', A, B, '--control', C);
+  test('B reads what the control reads (a clock line): set aside, exit 0, and printed by name with the three reads', r.code === 0 && /set aside[\s\S]*c08\|free\|app-reading\|: A "[^\n]*10:00[^\n]*B "[^\n]*10:01[^\n]*control "[^\n]*10:01/.test(r.out), r);
+}
+{
+  const X = scr('c08|free|app-reading|button:More#0', 'MORE');
+  const A = mk('m1d/A', [scr(KEY, OAK), X]); const B = mk('m1d/B', [scr(KEY, OAK)]); const C = mk('m1d/C', [scr(KEY, OAK)]); const C2 = mk('m1d/C2', [scr(KEY, OAK), X]);
+  let r = run('compare', A, B, '--control', C);
+  test('B lost a screen and the control lost it too: set aside, and printed by name', r.code === 0 && /set aside[\s\S]*c08\|free\|app-reading\|button:More#0: A "MORE" B has no such screen control has no such screen/.test(r.out), r);
+  r = run('compare', A, B, '--control', C2);
+  test('B lost a screen the control holds: exit 1 and the screen named', r.code === 1 && /only in A:[\s\S]*button:More#0/.test(r.out), r);
+  r = run('compare', B, A, '--control', C);
+  test('B holds a screen A and the control lack: exit 1', r.code === 1 && /only in B:[\s\S]*button:More#0/.test(r.out), r);
+}
+
+console.log('M2. a route asked for and not walked is no silent pass');
+{
+  const meta = { routes: ['app-reading', 'compat-reveal'] };
+  const A = mk('m2a/A', [scr(KEY, OAK)], meta); const B = mk('m2a/B', [scr(KEY, OAK)], meta);
+  let r = run('compare', A, B);
+  test('compare: both runs asked for compat-reveal and hold no screen of it: exit 1 and the route named', r.code === 1 && /c08\|free\|compat-reveal: asked for and not walked/.test(r.out), r);
+  r = run('check', A);
+  test('check: the same run is not a sound capture: exit 1', r.code === 1 && /compat-reveal: asked for and not walked/.test(r.out), r);
+  const D = mk('m2a/D', [scr(KEY, OAK)], { stopped: [{ job: 'c08|free|app-reading', why: 'Error: page crashed' }] });
+  r = run('check', D);
+  test('check: a run whose walk of a route stopped: exit 1 and the route named', r.code === 1 && /c08\|free\|app-reading: the walk stopped: Error: page crashed/.test(r.out), r);
+  const E = mk('m2a/E', [scr(KEY, OAK)], { routes: ['app-reading', 'upgrade-welcome'], not_reachable: [{ route: 'upgrade-welcome', why: 'a dev hook' }] });
+  r = run('check', E);
+  test('check: a start this build cannot have is named NOT WALKED and is no failure', r.code === 0 && /NOT WALKED on this build: upgrade-welcome/.test(r.out), r);
+}
+
+console.log('M3. a kept job is read back only when its record matches');
+if (!/opt\.dry/.test(SRC)) test('the tool has --dry (the plan of a capture with no browser): without it a kept job cannot be held to anything', false);
+else {
+  const dist = path.join(TMP, 'm3/dist'); fs.mkdirSync(path.join(dist, 'assets'), { recursive: true }); fs.writeFileSync(path.join(dist, 'index.html'), '<html>one</html>'); fs.writeFileSync(path.join(dist, 'assets', 'a.js'), 'export const a = 1;');
+  const out = path.join(TMP, 'm3/out'); const args = ['capture', '--dist', dist, '--out', out, '--cases', 'c08', '--tiers', 'free', '--routes', 'app-today,app-day', '--dry'];
+  let r = run(...args);
+  const m = /a job of c08 free is read back when its record is (\{.*\})/.exec(r.out);
+  test('--dry starts no browser, says what will be walked and the record a kept job needs', r.code === 0 && /c08 free: walked \(no kept job\)/.test(r.out) && Boolean(m) && /no browser started/.test(r.out), r);
+  if (m) {
+    const want = JSON.parse(m[1]); const jf = path.join(out, 'jobs', 'c08__free.json'); fs.mkdirSync(path.dirname(jf), { recursive: true });
+    const job = (record) => fs.writeFileSync(jf, JSON.stringify({ ...(record ? { record } : {}), screens: Object.fromEntries([scr('c08|free|app-today|', 'TODAY'), scr('c08|free|app-day|', 'DAY')]), info: {}, log: [], timeouts: 0 }));
+    job(want); r = run(...args);
+    test('a job with the record of this dist, this scope and this logic is read back', /c08 free: read back from jobs\//.test(r.out) && /1 cases and tiers read back, 0 to walk/.test(r.out), r);
+    job(null); r = run(...args);
+    test('a job with no record is walked again (a missing record never means safe)', /c08 free: walked again[^\n]*holds no record/.test(r.out) && /0 cases and tiers read back, 1 to walk/.test(r.out), r);
+    job({ ...want, logic: want.logic - 1 }); r = run(...args);
+    test('a job of another capture logic is walked again', /c08 free: walked again[^\n]*capture logic/.test(r.out), r);
+    job(want); r = run(...args.map((x) => (x === 'app-today,app-day' ? 'app-today,app-day,app-month' : x)));
+    test('a job walked with other routes is walked again', /c08 free: walked again[^\n]*other routes/.test(r.out), r);
+    r = run(...args, '--max-states', '200');
+    test('a job walked with another cap is walked again', /c08 free: walked again[^\n]*max states/.test(r.out), r);
+    fs.writeFileSync(path.join(dist, 'assets', 'a.js'), 'export const a = 2;'); r = run(...args);
+    test('the dist rebuilt into the same folder (one byte moved): the kept job is walked again', /c08 free: walked again[^\n]*another dist/.test(r.out) && /0 cases and tiers read back, 1 to walk/.test(r.out), r);
+  }
+}
+
+console.log('S5. an empty or broken run does not pass');
+{
+  const A = mk('s5/A', []); const B = mk('s5/B', []);
+  let r = run('compare', A, B);
+  test('compare of two runs with no screen: exit 1', r.code === 1 && !/✓ the same words/.test(r.out), r);
+  const C = mk('s5/C', [scr(KEY, OAK)], { routes: ['app-reading'] }); const D = mk('s5/D', [scr('c13|free|app-reading|', OAK)], { cases: ['c13'] });
+  r = run('compare', C, D);
+  test('compare of two runs with no screen in common: exit 1', r.code === 1, r);
+  const L5 = mk('s5/L5', [scr(KEY, OAK)], { logic: 5 }); r = run('compare', C, L5);
+  test('compare of runs of different capture logic: exit 1', r.code === 1 && /different capture logic/.test(r.out), r);
+  r = run('compare', C, mk('s5/C2', [scr(KEY, OAK)]));
+  test('and two sound runs with the same words pass, the last line naming the scope', r.code === 0 && /✓ the same words on the scope walked, and on nothing else: c08 as free, 1 routes, 1 screens/.test(r.out), r);
+}
+
+console.log('S6. sizes does not pass a dist whose files it cannot find');
+{
+  const dist = path.join(TMP, 's6/dist'); fs.mkdirSync(path.join(dist, 'assets'), { recursive: true });
+  fs.writeFileSync(path.join(dist, 'index.html'), '<script type="module" crossorigin src="/app/assets/index-x.js"></script>');
+  fs.writeFileSync(path.join(dist, 'assets', 'index-x.js'), 'console.log(1)'); fs.writeFileSync(path.join(dist, 'assets', 'appCore-x.js'), 'console.log(2)');
+  fs.writeFileSync(path.join(dist, 'sw.js'), 'self.x=[{url:"assets/index-x.js",revision:null}]');
+  const r = run('sizes', dist, '--no-content-yet');
+  test('index.html names a script under another path: exit 1 and the file named', r.code === 1 && /not in the dist|start-up load is empty/.test(r.out), r);
+}
+
+fs.rmSync(TMP, { recursive: true, force: true });
+console.log(bad ? `✗ qa-words-same selftest: ${bad} of ${n} tests failed (tool ${TOOL})` : `✓ qa-words-same selftest: ${n} tests pass`);
+process.exit(bad ? 1 : 0);

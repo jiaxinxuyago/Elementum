@@ -31,5 +31,11 @@ import { createReadingContent } from './readingContentCore.js';
 
 export { NONE, fill, createReadingContent } from './readingContentCore.js';
 
-export const readingContent = createReadingContent(CONTENT);
+// A miss is loud in dev builds (vite dev, and the VITE_DEVTOOLS=1 build of the dev link): the address is written to the
+// console once. The live build passes nothing, and a tool run by node has no import.meta.env. See readingContentCore.js.
+const DEV_BUILD = Boolean(import.meta.env && (import.meta.env.DEV || import.meta.env.VITE_DEVTOOLS === '1'));
+const said = new Set();
+const onMiss = DEV_BUILD ? (a) => { const k = [a.variable, a.sign, a.member, a.form, a.alternate].join(' > '); if (said.has(k)) return; said.add(k); console.error(`[reading content] the whole file: no unit at ${k}. Pass { missing } or { optional: true } to unit() if the line is not there for every member.`); } : undefined;
+
+export const readingContent = createReadingContent(CONTENT, { onMiss });
 export const unit = readingContent.unit;

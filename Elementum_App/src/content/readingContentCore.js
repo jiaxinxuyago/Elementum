@@ -6,7 +6,7 @@
 //   readingContentLoader.js   the whole file (reading-content.json), in a chunk of its own that loads with the app core
 //   readingContentEager.js    the short early slice (reading-content.eager.json) for the screens that load first
 // A native app's JS runtime reuses it as it is. The address and the fill-ins are described in readingContentLoader.js.
-// Moved here unchanged from readingContentLoader.js, which re-exports it.
+// Moved here from readingContentLoader.js, which re-exports it. Part 6 added onMiss (below).
 // ===================================================================
 export const NONE = '-';
 
@@ -25,7 +25,13 @@ const freeze = (o) => {
 };
 const own = (o, k) => o != null && typeof o === 'object' && Object.prototype.hasOwnProperty.call(o, k);
 
-export function createReadingContent(data) {
+// A miss: unit() gives null when nothing stands at the address, as before. A caller that prints unit() straight into a
+// screen then shows an empty place where the old code showed a word. So the maker of a reader can pass
+// { onMiss(address) }: it is called for every miss the caller did not say it expects. A caller says so with the
+// `missing` option (it then also says what a fill-in with no value becomes) or with { optional: true } (a line that is
+// there for some members only). The two web doors pass an onMiss that writes to the console in dev builds
+// (readingContentLoader.js, readingContentEager.js). tools/qa-reading-content.mjs holds all of this in npm run check.
+export function createReadingContent(data, { onMiss } = {}) {
   if (!data || typeof data !== 'object' || !data.variables) throw new Error('reading content: not a reading-content file');
   const vars = freeze(data.variables);
   const off = new Map(Object.entries(data.out_of_reach || {}).map(([id, list]) => [id, new Set(list.map((a) => JSON.stringify(a)))]));
@@ -48,10 +54,13 @@ export function createReadingContent(data) {
       return Object.keys(m).filter((x) => outOfReach || !Object.entries(m[x]).every(([f, alts]) => Object.keys(alts).every((a) => isOut(variable, x, f, a, sign)))).sort();
     },
     isOutOfReach: (variable, member, form = NONE, alternate = NONE, { sign = NONE } = {}) => isOut(variable, member, form, alternate, sign),
-    unit(variable, member, form = NONE, alternate = NONE, { sign = NONE, values, missing } = {}) {
+    unit(variable, member, form = NONE, alternate = NONE, { sign = NONE, values, missing, optional } = {}) {
       const m = ofSign(variable, sign);
       const words = own(m, member) && own(m[member], form) && own(m[member][form], alternate) ? m[member][form][alternate] : undefined;
-      if (typeof words !== 'string') return null;
+      if (typeof words !== 'string') {
+        if (onMiss && missing === undefined && !optional) onMiss({ variable, member, form, alternate, sign });
+        return null;
+      }
       return values ? fill(words, values, { missing }) : words;
     },
     fill,
