@@ -1,4 +1,4 @@
-== 0. The tool rule alone (7619f2bf) on the round 3 stack: the map tool writes nothing
+== 0. The tool rule alone (35fac327) on the round 3 stack: the map tool writes nothing
 $ node tools/build-data-var-map.mjs
   exit 0
   |   wrote 0, unchanged 1419. Writers: docs 3, xlsx 1, dev 1, station 1412
@@ -7,7 +7,7 @@ $ node tools/build-data-var-map.mjs --check
 $ node tools/build-reading-content.mjs --check
   exit 0
   git status of the worktree after 0: 0 files changed
-== A. Modes that must not change a station word (27885547)
+== A. Modes that must not change a station word (ac776212)
 $ node tools/build-template-twins.mjs
   exit 0
   the 7 station files: byte for byte the same
@@ -97,38 +97,38 @@ $ node tools/build-reading-content.mjs
   the 7 station files: byte for byte the same
 $ node tools/sync-md-to-station.mjs
   exit 0
-  | wrote by_axis/json/00_NAMED/DOMAIN/domains.json own.Wealth (code.domainsResolve.OWN): "your money" -> "your money, edited". The old word is kept at __ore.retired_2026-12-08_md_edit["own.Wealth"].
-  | wrote by_axis/json/00_NAMED/SHOWN/shown.json need_label.rank.first (code.depthResolve.need_label): "first need" -> "first need, edited". The old word is kept at __ore.retired_2026-12-08_md_edit["need_label.rank.first"].
-  | wrote by_axis/json/00_NAMED/SHOWN/shown.json need_label.absent.chart (code.depthResolve.need_label): "not in your chart" -> "not in your chart, edited". The old word is kept at __ore.retired_2026-12-08_md_edit["need_label.absent.chart"].
+  | wrote by_axis/json/00_NAMED/DOMAIN/domains.json own.Wealth (code.domainsResolve.OWN): "your money" -> "your money, edited". The old word is kept at __ore.retired_2026-12-09_md_edit["own.Wealth"].
+  | wrote by_axis/json/00_NAMED/SHOWN/shown.json need_label.rank.first (code.depthResolve.need_label): "first need" -> "first need, edited". The old word is kept at __ore.retired_2026-12-09_md_edit["need_label.rank.first"].
+  | wrote by_axis/json/00_NAMED/SHOWN/shown.json need_label.absent.chart (code.depthResolve.need_label): "not in your chart" -> "not in your chart, edited". The old word is kept at __ore.retired_2026-12-09_md_edit["need_label.absent.chart"].
   |   wrote 12, unchanged 1407. Writers: docs 3, xlsx 1, dev 1, station 1412
   |   wrote 0, unchanged 1419. Writers: docs 3, xlsx 1, dev 1, station 1412
   | wrote Elementum_App/src/content/reading-content.json (8710 units of 282 variables, 1.70 MB; 0 units with no member, 0 addressed by their slot name)
   the 7 station files: DIFFER
   changed 00_NAMED/DOMAIN/domains.json /candidates/own/Wealth: "your money" -> "your money, edited"
-  added 00_NAMED/DOMAIN/domains.json /candidates/__ore/retired_2026-12-08_md_edit/own.Wealth "your money"
-  added 00_NAMED/DOMAIN/domains.json /$provenance/2/date "2026-12-08"
+  added 00_NAMED/DOMAIN/domains.json /candidates/__ore/retired_2026-12-09_md_edit/own.Wealth "your money"
+  added 00_NAMED/DOMAIN/domains.json /$provenance/2/date "2026-12-09"
   added 00_NAMED/DOMAIN/domains.json /$provenance/2/field "candidates.own.Wealth"
   added 00_NAMED/DOMAIN/domains.json /$provenance/2/ruling "Owner Q37 (7 December 2026, \"Edit md, sync to JSON\"): the owner replaced the word in th
   added 00_NAMED/DOMAIN/domains.json /$provenance/2/md "Reading/Database/templates/by_axis/md/00_NAMED/DOMAIN/domains.md"
-  added 00_NAMED/DOMAIN/domains.json /$provenance/2/older_words_to "candidates.__ore.retired_2026-12-08_md_edit[\"own.Wealth\"]"
+  added 00_NAMED/DOMAIN/domains.json /$provenance/2/older_words_to "candidates.__ore.retired_2026-12-09_md_edit[\"own.Wealth\"]"
   changed 00_NAMED/SHOWN/shown.json /candidates/need_label/rank/first: "first need" -> "first need, edited"
   changed 00_NAMED/SHOWN/shown.json /candidates/need_label/absent/chart: "not in your chart" -> "not in your chart, edited"
-  added 00_NAMED/SHOWN/shown.json /candidates/__ore/retired_2026-12-08_md_edit/need_label.rank.first "first need"
-  added 00_NAMED/SHOWN/shown.json /candidates/__ore/retired_2026-12-08_md_edit/need_label.absent.chart "not in your chart"
-  added 00_NAMED/SHOWN/shown.json /$provenance/1/date "2026-12-08"
+  added 00_NAMED/SHOWN/shown.json /candidates/__ore/retired_2026-12-09_md_edit/need_label.rank.first "first need"
+  added 00_NAMED/SHOWN/shown.json /candidates/__ore/retired_2026-12-09_md_edit/need_label.absent.chart "not in your chart"
+  added 00_NAMED/SHOWN/shown.json /$provenance/1/date "2026-12-09"
   added 00_NAMED/SHOWN/shown.json /$provenance/1/field "candidates.need_label.rank.first"
   added 00_NAMED/SHOWN/shown.json /$provenance/1/ruling "Owner Q37 (7 December 2026, \"Edit md, sync to JSON\"): the owner replaced the word in th
   added 00_NAMED/SHOWN/shown.json /$provenance/1/md "Reading/Database/templates/by_axis/md/00_NAMED/SHOWN/shown.md"
-  added 00_NAMED/SHOWN/shown.json /$provenance/1/older_words_to "candidates.__ore.retired_2026-12-08_md_edit[\"need_label.rank.first\"]"
-  added 00_NAMED/SHOWN/shown.json /$provenance/2/date "2026-12-08"
+  added 00_NAMED/SHOWN/shown.json /$provenance/1/older_words_to "candidates.__ore.retired_2026-12-09_md_edit[\"need_label.rank.first\"]"
+  added 00_NAMED/SHOWN/shown.json /$provenance/2/date "2026-12-09"
   added 00_NAMED/SHOWN/shown.json /$provenance/2/field "candidates.need_label.absent.chart"
   added 00_NAMED/SHOWN/shown.json /$provenance/2/ruling "Owner Q37 (7 December 2026, \"Edit md, sync to JSON\"): the owner replaced the word in th
   added 00_NAMED/SHOWN/shown.json /$provenance/2/md "Reading/Database/templates/by_axis/md/00_NAMED/SHOWN/shown.md"
-  added 00_NAMED/SHOWN/shown.json /$provenance/2/older_words_to "candidates.__ore.retired_2026-12-08_md_edit[\"need_label.absent.chart\"]"
+  added 00_NAMED/SHOWN/shown.json /$provenance/2/older_words_to "candidates.__ore.retired_2026-12-09_md_edit[\"need_label.absent.chart\"]"
   leaves compared: 277, differences: 21
   station: rank.first = "first need, edited" | absent.chart = "not in your chart, edited" | own.Wealth = "your money, edited" | name.Wealth = "Wealth"
   content: rank.first = "first need, edited" | absent.chart = "not in your chart, edited" | own.Wealth = "your money, edited" | out of reach: [["-","rank","need","-"]]
-  keys of candidates of shown.json: need_label, __ore | of need_label: hidden, rooted, shown, rank, absent, frame | retired: {"retired_2026-12-08_md_edit":{"need_label.rank.first":"first need","need_label.absent.chart":"not in your chart"}}
+  keys of candidates of shown.json: need_label, __ore | of need_label: hidden, rooted, shown, rank, absent, frame | retired: {"retired_2026-12-09_md_edit":{"need_label.rank.first":"first need","need_label.absent.chart":"not in your chart"}}
   keys of candidates of domains.json: name, own, __ore | $provenance rows: 3
 $ node tools/sync-md-to-station.mjs --check
   exit 0
@@ -146,32 +146,32 @@ $ node tools/sync-md-to-station.mjs
   the 7 station files: byte for byte the same
 $ node tools/sync-md-to-station.mjs --keep md 00_NAMED/DOMAIN/domains.md own.Career
   exit 0
-  | wrote by_axis/json/00_NAMED/DOMAIN/domains.json own.Career (code.domainsResolve.OWN): "your work, JSON side" -> "your work, md side". The old word is kept at __ore.retired_2026-12-08_md_edit["own.Career"].
+  | wrote by_axis/json/00_NAMED/DOMAIN/domains.json own.Career (code.domainsResolve.OWN): "your work, JSON side" -> "your work, md side". The old word is kept at __ore.retired_2026-12-09_md_edit["own.Career"].
   |   wrote 9, unchanged 1410. Writers: docs 3, xlsx 1, dev 1, station 1412
   |   wrote 0, unchanged 1419. Writers: docs 3, xlsx 1, dev 1, station 1412
   | wrote Elementum_App/src/content/reading-content.json (8710 units of 282 variables, 1.70 MB; 0 units with no member, 0 addressed by their slot name)
   the 7 station files: DIFFER
   changed 00_NAMED/DOMAIN/domains.json /candidates/own/Career: "your work, JSON side" -> "your work, md side"
-  added 00_NAMED/DOMAIN/domains.json /candidates/__ore/retired_2026-12-08_md_edit/own.Career "your work, JSON side"
-  added 00_NAMED/DOMAIN/domains.json /$provenance/3/date "2026-12-08"
+  added 00_NAMED/DOMAIN/domains.json /candidates/__ore/retired_2026-12-09_md_edit/own.Career "your work, JSON side"
+  added 00_NAMED/DOMAIN/domains.json /$provenance/3/date "2026-12-09"
   added 00_NAMED/DOMAIN/domains.json /$provenance/3/field "candidates.own.Career"
   added 00_NAMED/DOMAIN/domains.json /$provenance/3/ruling "Owner Q37 (7 December 2026, \"Edit md, sync to JSON\"): the owner replaced the word in th
   added 00_NAMED/DOMAIN/domains.json /$provenance/3/md "Reading/Database/templates/by_axis/md/00_NAMED/DOMAIN/domains.md"
-  added 00_NAMED/DOMAIN/domains.json /$provenance/3/older_words_to "candidates.__ore.retired_2026-12-08_md_edit[\"own.Career\"]"
+  added 00_NAMED/DOMAIN/domains.json /$provenance/3/older_words_to "candidates.__ore.retired_2026-12-09_md_edit[\"own.Career\"]"
   leaves compared: 295, differences: 7
 $ node tools/sync-md-to-station.mjs --keep json 00_NAMED/DOMAIN/domains.md own.Health
   exit 0
-  | kept the JSON word at by_axis/json/00_NAMED/DOMAIN/domains.json own.Health (code.domainsResolve.OWN). The md word "your body, md side" is kept at __ore.retired_2026-12-08_md_edit["md: own.Health"].
+  | kept the JSON word at by_axis/json/00_NAMED/DOMAIN/domains.json own.Health (code.domainsResolve.OWN). The md word "your body, md side" is kept at __ore.retired_2026-12-09_md_edit["md: own.Health"].
   | put the JSON word back into by_axis/md/00_NAMED/DOMAIN/domains.md line 33, own.Health.
   |   wrote 9, unchanged 1410. Writers: docs 3, xlsx 1, dev 1, station 1412
   |   wrote 0, unchanged 1419. Writers: docs 3, xlsx 1, dev 1, station 1412
   the 7 station files: DIFFER
-  added 00_NAMED/DOMAIN/domains.json /candidates/__ore/retired_2026-12-08_md_edit/md: own.Health "your body, md side"
-  added 00_NAMED/DOMAIN/domains.json /$provenance/4/date "2026-12-08"
+  added 00_NAMED/DOMAIN/domains.json /candidates/__ore/retired_2026-12-09_md_edit/md: own.Health "your body, md side"
+  added 00_NAMED/DOMAIN/domains.json /$provenance/4/date "2026-12-09"
   added 00_NAMED/DOMAIN/domains.json /$provenance/4/field "candidates.own.Health"
   added 00_NAMED/DOMAIN/domains.json /$provenance/4/ruling "Owner Q37: the owner kept the JSON word with --keep json, and tools/sync-md-to-station.mj
   added 00_NAMED/DOMAIN/domains.json /$provenance/4/md "Reading/Database/templates/by_axis/md/00_NAMED/DOMAIN/domains.md"
-  added 00_NAMED/DOMAIN/domains.json /$provenance/4/md_word_to "candidates.__ore.retired_2026-12-08_md_edit[\"md: own.Health\"]"
+  added 00_NAMED/DOMAIN/domains.json /$provenance/4/md_word_to "candidates.__ore.retired_2026-12-09_md_edit[\"md: own.Health\"]"
   leaves compared: 301, differences: 6
 $ node tools/sync-md-to-station.mjs --check
   exit 0
@@ -185,9 +185,9 @@ $ node tools/sync-md-to-station.mjs --check
 $ node tools/qa-data-var-map.mjs
   exit 0
   |   No warning of the recount.
-  obsolete row:       1 "lives_in": "00_NAMED/DOMAIN/*.json · __ore.retired_2026-12-08_md_edit"
-  obsolete row:       1 "lives_in": "00_NAMED/SHOWN/*.json · __ore.retired_2026-12-08_md_edit"
-== G. The guards of the tool rule, each on a fresh tree of 27885547
+  obsolete row:       1 "lives_in": "00_NAMED/DOMAIN/*.json · __ore.retired_2026-12-09_md_edit"
+  obsolete row:       1 "lives_in": "00_NAMED/SHOWN/*.json · __ore.retired_2026-12-09_md_edit"
+== G. The guards of the tool rule, each on a fresh tree of ac776212
 $ node tools/build-data-var-map.mjs
   exit 1
   |   members_beside_axis: 1

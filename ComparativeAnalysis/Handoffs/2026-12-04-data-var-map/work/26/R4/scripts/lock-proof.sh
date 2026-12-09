@@ -54,12 +54,12 @@ run node tools/build-template-twins.mjs; run node tools/build-data-var-map.mjs -
 run node tools/build-reading-content.mjs --check; run node tools/datamap/lockBase.mjs --check
 echo "  files changed by 3a: $(git -C $W status --short | awk '{print $2}' | sed 's#.*/##' | tr '\n' ' ' | cut -c1-400)"; station
 git -C $W checkout -q -- . ; git -C $W clean -fdq -- Reading Elementum_App/src
-echo "  3b. every place of code.almanac.BOND_KIND moved from source.also to engine_keys, lock_base left: the map fails, so engine_keys holds no lock"
-edit Reading/Database/datamap/variables.json "v=V['code.almanac.BOND_KIND']; v['engine_keys']=v['engine_keys']+v['source']['also']; v['source']['also']=[]"
+echo "  3b. every place of code.almanac.BOND_KIND moved from source.also to engine_keys (each given its key word as its name), lock_base left: the map fails, so engine_keys holds no lock"
+edit Reading/Database/datamap/variables.json "import re; v=V['code.almanac.BOND_KIND']; v['engine_keys']=v['engine_keys']+[re.sub(r'^(\S+) \(([^, ]+), ', r'\1 \2 (', a) for a in v['source']['also']]; v['source']['also']=[]"
 LINES_SHOWN=2 run node tools/build-data-var-map.mjs --check
 git -C $W checkout -q -- .
 echo "  3c. the same, and lock_base taken out too: the lock is off, and the words of sign_zh are editable in the md"
-edit Reading/Database/datamap/variables.json "v=V['code.almanac.BOND_KIND']; v['engine_keys']=v['engine_keys']+v['source']['also']; del v['source']['also']; del v['lock_base']"
+edit Reading/Database/datamap/variables.json "import re; v=V['code.almanac.BOND_KIND']; v['engine_keys']=v['engine_keys']+[re.sub(r'^(\S+) \(([^, ]+), ', r'\1 \2 (', a) for a in v['source']['also']]; del v['source']['also']; del v['lock_base']"
 run node tools/build-data-var-map.mjs; run node tools/build-template-twins.mjs; run node tools/build-data-var-map.mjs --check
 echo "  read-only rows in event_kinds.md: $(grep -c 'read-only: still shown' $W/$M/00_NAMED/EVENT_KIND/event_kinds.md) (the six of land_verb, which keep their lock)"
 git -C $W checkout -q -- . ; git -C $W clean -fdq -- Reading Elementum_App/src

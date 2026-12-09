@@ -111,6 +111,8 @@ Found by the proof, and kept:
 - `components/journey/EnergyJourney.jsx:325`: "Your chart asks", the label of the thread whose ends are Release and Grow.
 - `engine/calculator.js:689 to 692` PATTERNS: the names of three older patterns (one of them 正官格) with English names and descriptions of their own. Not a copy of the structure names.
 - `components/journey/journeyData.js:223`: "Keep", the remedy verb of the Balanced condition, in a table of its own. Not listed as a place of the role word.
+- `components/journey/journeyData.js:855, 857` (characterLine): "Keep the mix.", the line of an energy when the chart is balanced. It is not the keep word of the pill and is counted nowhere. Added after the round 4 check (should fix 1), which also moved lines 853, 854, 859 and 860 ("Release it.", "Grow it.") into `source.also` of `code.MergedViews.pillOf`.
+- `components/reading/depthResolve.js:339`: the article and the " · " of the Blueprint title. Added after the round 4 check (its notes).
 
 ## Not done, or weak
 

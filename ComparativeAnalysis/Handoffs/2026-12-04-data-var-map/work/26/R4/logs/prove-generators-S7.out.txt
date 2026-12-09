@@ -1,4 +1,4 @@
-== The generators and the export check, every mode, each from the committed tree (27885547): the 7 files stay as they are
+== The generators and the export check, every mode, each from the committed tree (ac776212): the 7 files stay as they are
   node tools/build-almanac-content.mjs: exit 0, 0 files of the tree changed, the 7 files the same
   node tools/build-almanac-content.mjs --check: exit 0, 0 files of the tree changed, the 7 files the same
   node tools/build-almanac-content.mjs --adopt: exit 0, 1 files of the tree changed [Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json], the 7 files the same

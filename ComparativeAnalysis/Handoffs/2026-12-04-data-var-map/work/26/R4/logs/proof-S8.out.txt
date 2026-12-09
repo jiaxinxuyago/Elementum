@@ -10,12 +10,14 @@
   182 units of the 10 variables in the file, 182 the code gives: the same set.
   by variable: chaptersResolve.LAND_VERB 6, almanac.BOND_KIND 8, almanac.RARITY 27, CompatB1.TIE 10, yearSign.YEAR_ANIMAL 12, AlmanacViews.CUE 4, yearReactions.REACTION_ID 13, heluo.GRID 64, ProfileScreen.energy_current 2, ChartResonanceScreen.HOURS 36.
   (stack) 10 added variables are not of S8: code.AlmanacViews.energy_row, code.BlueprintFigures.TIE_ZH, code.MergedViews.pillOf, code.chartDepth.STRUCTURE_NAME, code.depthResolve.bond_label, code.depthResolve.need_label, code.depthResolve.statusLabel, code.domainsResolve.OWN, code.positions.DOMAIN_TAXONOMY, code.positions.GATES
-  (stack) out_of_reach differs from the base
+  (stack) out_of_reach of the other variables differs from the base
   (stack) the file grew by 307 units, not 182
-  base (origin/main, the round 3 stack): 8403 units of 262 variables, 0 changed. Now 8710 units of 282 variables: added 20 variables, 307 units. out_of_reach equal: false.
+  base (origin/main, the round 3 stack): 8403 units of 262 variables, 0 changed. Now 8710 units of 282 variables: added 20 variables, 307 units. out_of_reach of the other variables equal: false. Of S8: almanac.RARITY repeat month, repeat year, void month, void year.
   main (origin/main): 8403 units of 262 variables, 0 changed.
-3. Elementum_App against origin/main: 4 files differ (Elementum_App/src/components/dev/dataVarMap.generated.json, Elementum_App/src/content/reading-content.json, Elementum_App/tools/datamap/load.mjs, Elementum_App/tools/datamap/templates.mjs). Other than the content file and the dev map copy: 2. Uncommitted under Elementum_App: 0.
+3. Elementum_App against origin/main: 6 files differ (Elementum_App/src/components/dev/dataVarMap.generated.json, Elementum_App/src/content/reading-content.json, Elementum_App/tools/datamap/docs.mjs, Elementum_App/tools/datamap/load.mjs, Elementum_App/tools/datamap/stationViews.mjs, Elementum_App/tools/datamap/templates.mjs). Other than the content file and the dev map copy: 4. Uncommitted under Elementum_App: 0.
+  (stack) Elementum_App/tools/datamap/docs.mjs differs from the base
   (stack) Elementum_App/tools/datamap/load.mjs differs from the base
+  (stack) Elementum_App/tools/datamap/stationViews.mjs differs from the base
   (stack) Elementum_App/tools/datamap/templates.mjs differs from the base
   (stack) the record of code.chartDepth.STRUCTURE_NAME changed
   (stack) the record of code.positions.GATES changed
@@ -27,5 +29,5 @@
   (stack) the record of code.BlueprintFigures.TIE_ZH changed
   (stack) the record of code.domainsResolve.OWN changed
   (stack) the record of code.AlmanacViews.energy_row changed
-4. The ten records: the station is the source, NOT_IN_STATION off, units and written as the code gives, the lock base holds 182 words, 45 code places under source.also and 13 under engine_keys each name a line that holds a word of the variable (and the name given), none under both, and the lock reads the files of source.also only. Every other field the map counts by is unchanged. Other records changed: 10.
-PASS: 182 units of 10 variables equal the code (179 table comparisons, 130738 words given by the engine on 208 invented charts), the base and main unchanged. On a merged stack: 15 lines above are another batch's and are for the union check.
+4. The ten records: the station is the source, NOT_IN_STATION off, units and written as the code gives, the lock base holds 182 words, 45 code places under source.also and 13 under engine_keys each name a line that holds a word of the variable (and the name given), none under both, and the lock reads the files of source.also only. Every other field the map counts by is unchanged. The 4 rarity phrases the record marks out of reach (repeat month, repeat year, void month, void year) are the 4 no reading gave, and the content file lists them under out_of_reach. Other records changed: 10.
+PASS: 182 units of 10 variables equal the code (179 table comparisons, 130738 words given by the engine on 208 invented charts), the base and main unchanged. On a merged stack: 17 lines above are another batch's and are for the union check.

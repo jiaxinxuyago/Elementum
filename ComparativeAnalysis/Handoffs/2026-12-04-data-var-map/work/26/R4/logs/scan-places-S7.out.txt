@@ -4,7 +4,7 @@
 ## code.positions.GATES (36 fragments, 18 places listed): 1 lines outside source.also
   "Rising" [month.chapter_word]: 1
      expected (a hexagram name): content/year.js:617  "hexname.46": "Rising",
-## code.MergedViews.pillOf (5 fragments, 48 places listed): 3 lines outside source.also
+## code.MergedViews.pillOf (5 fragments, 52 places listed): 3 lines outside source.also
   "Grow" [grow.word]: 1
      expected (a comment): components/journey/ChaptersViews.jsx:207  // the Codex (`codex`, handed over by DepthViews). F14 (owner Q16, 2026-12-04): the pill here reads "Grow". The older page above (EnergyChaptersPage, 
   "Keep" [keep.button]: 1

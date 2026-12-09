@@ -309,7 +309,8 @@ for (const id of ids) if (JSON.stringify(base.variables[id]) !== JSON.stringify(
 const added = Object.keys(content.variables).filter((id) => !(id in base.variables));
 const mine = added.filter((id) => IDS.includes(id)); const others = added.filter((id) => !IDS.includes(id));
 if (mine.length !== IDS.length) fail(`not every one of the 10 variables was added: ${mine.join(', ')}`);
-const offNow = Object.fromEntries(Object.entries(content.out_of_reach || {}).filter(([id]) => !IDS.includes(id)));
+// (on a merged stack, --stack, a variable another batch added is not the base's: its cells out of reach are for the union check. R4, 9 December)
+const offNow = Object.fromEntries(Object.entries(content.out_of_reach || {}).filter(([id]) => !IDS.includes(id) && (!process.argv.includes('--stack') || id in base.variables)));
 if (JSON.stringify(base.out_of_reach) !== JSON.stringify(offNow)) fail('out_of_reach of the base variables differs');
 say(`  base (${BASE}): ${base.counts.units} units of ${ids.length} variables, ${changed} changed. Now ${content.counts.units} units of ${content.counts.variables} variables: added ${added.length} variables${others.length ? ` (${others.length} not of this batch: ${others.join(', ')})` : ''}, ${content.counts.units - base.counts.units} units. out_of_reach of the base variables equal: ${JSON.stringify(base.out_of_reach) === JSON.stringify(offNow)}.`);
 if (!process.argv.includes('--stack') && (others.length || content.counts.units - base.counts.units !== expected.size)) fail('the file holds new units that are not of this batch (pass --stack on a merged stack)');

@@ -1,4 +1,4 @@
-scratch worktree of 27885547
+scratch worktree of ac776212
 == 1. An md edit of one locked word of each batch: refused and named
   edits in the md: gates.md 1 (S7, gate.year.name), animals.md 1 (S8, name.Rat)
 $ node tools/sync-md-to-station.mjs
@@ -76,7 +76,7 @@ $ node tools/datamap/lockBase.mjs --check
   exit 0
   files changed by 3a: dataVarMap.generated.json REA_03_generation_schema.xlsx _generated.json _recount.json variables.json REA_01_Archetype_System.md REA_03A_Data_Variable_Map_Pages.md REA_03_Reading_Generation_Schema.md 
   station JSON changed: 0 files. Content file: unchanged
-  3b. every place of code.almanac.BOND_KIND moved from source.also to engine_keys, lock_base left: the map fails, so engine_keys holds no lock
+  3b. every place of code.almanac.BOND_KIND moved from source.also to engine_keys (each given its key word as its name), lock_base left: the map fails, so engine_keys holds no lock
 $ node tools/build-data-var-map.mjs --check
   exit 1
   |   a lock base with no lock: 1

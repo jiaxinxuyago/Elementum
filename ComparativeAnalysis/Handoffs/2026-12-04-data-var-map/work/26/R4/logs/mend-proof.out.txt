@@ -1,0 +1,106 @@
+scratch worktree of ac776212
+== The clean head
+  $ node tools/build-data-var-map.mjs --check: exit 0
+== Mend 2. engine_keys is checked by the loader
+-- the checker's plant: engine_keys is the number 42 (code.almanac.BOND_KIND)
+  $ node tools/build-data-var-map.mjs --check: exit 1
+    |   engine_keys: 1
+  $ node tools/build-data-var-map.mjs: exit 1
+    |   engine_keys: 1
+  $ node tools/build-reading-content.mjs --check: exit 1
+    |   engine_keys: 1
+  $ node tools/sync-md-to-station.mjs --check: exit 1
+  $ node tools/datamap/lockBase.mjs --check: exit 1
+    |   engine_keys: 1
+  files changed but the plant: 0. Content file: unchanged
+-- the checker's plant: a place in a file that does not exist (code.yearReactions.REACTION_ID)
+  $ node tools/build-data-var-map.mjs --check: exit 1
+    |   engine_keys: 1
+    |     code.yearReactions.REACTION_ID: no file Elementum_App/src/engine/almanac/nofile.js
+  $ node tools/build-data-var-map.mjs: exit 1
+    |   engine_keys: 1
+  $ node tools/build-reading-content.mjs --check: exit 1
+    |   engine_keys: 1
+  $ node tools/sync-md-to-station.mjs --check: exit 1
+  $ node tools/datamap/lockBase.mjs --check: exit 1
+    |   engine_keys: 1
+  files changed but the plant: 0. Content file: unchanged
+-- a name that is not on its line (BOND_PRI at chaptersResolve.js:31, which holds BOND_KIND)
+  $ node tools/build-data-var-map.mjs --check: exit 1
+    |   engine_keys: 1
+    |     code.almanac.BOND_KIND: components/reading/chaptersResolve.js:31 does not hold BOND_PRI
+  files changed but the plant: 0. Content file: unchanged
+-- a line past the end of its file
+  $ node tools/build-data-var-map.mjs --check: exit 1
+    |   engine_keys: 1
+    |     code.almanac.BOND_KIND: engine/depth/season.js:99999 does not hold 三合
+  files changed but the plant: 0. Content file: unchanged
+-- a place under engine_keys and under source.also (index.js:196)
+  $ node tools/build-data-var-map.mjs --check: exit 1
+    |   engine_keys: 1
+    |     code.almanac.BOND_KIND: engine/almanac/index.js:196 is under engine_keys and under source.also
+  files changed but the plant: 0. Content file: unchanged
+-- a place listed twice
+  $ node tools/build-data-var-map.mjs --check: exit 1
+    |   engine_keys: 1
+    |     code.almanac.BOND_KIND: engine/almanac/index.js:41 is listed twice
+  files changed but the plant: 0. Content file: unchanged
+-- an entry with no name
+  $ node tools/build-data-var-map.mjs --check: exit 1
+    |   engine_keys: 1
+  files changed but the plant: 0. Content file: unchanged
+-- an empty list
+  $ node tools/build-data-var-map.mjs --check: exit 1
+    |   engine_keys: 1
+  files changed but the plant: 0. Content file: unchanged
+-- the field on a record whose source is not the station
+    record: metric.function_measure.level engine
+  $ node tools/build-data-var-map.mjs --check: exit 1
+    |   engine_keys: 1
+  files changed but the plant: 0. Content file: unchanged
+== Mend 4. A page binding cannot carry NOT_IN_STATION when its variable is station-sourced
+-- the flag put back on one binding of code.yearSign.YEAR_ANIMAL, with the field's flag and its note
+    page: almanac.year | field: Zodiac tile: the animal of the year
+  $ node tools/build-data-var-map.mjs --check: exit 1
+    |   binding flags: 1
+    |     almanac.year · Zodiac tile: the animal of the year: code.yearSign.YEAR_ANIMAL carries NOT_IN_STATION, and the source of code.yearSign.YEAR_ANIMAL is the station. Take the flag off the binding (and off the field when no other binding carries it)
+  $ node tools/build-data-var-map.mjs: exit 1
+    |   binding flags: 1
+  $ node tools/build-reading-content.mjs --check: exit 1
+    |   binding flags: 1
+  $ node tools/sync-md-to-station.mjs --check: exit 1
+  $ node tools/datamap/lockBase.mjs --check: exit 1
+    |   binding flags: 1
+  files changed but the plant: 0. Content file: unchanged
+== Mend 5. members_beside_axis is held to the station
+-- the checker's T8: a beside word that no station line uses (code.depthResolve.need_label, ghost)
+  $ node tools/build-data-var-map.mjs --check: exit 1
+    |   The placeholder templates could not be made: a record of the map and the station do not agree (code.depthResolve.need_label: members_beside_axis names "ghost", and no line of the station sits on it (no key under candidates.need_label starts with ghost). Take the word out of the record, or give the line its key.) Mend the record or the station, then run the tool again.
+  $ node tools/build-data-var-map.mjs: exit 1
+    |   The placeholder templates could not be made: a record of the map and the station do not agree (code.depthResolve.need_label: members_beside_axis names "ghost", and no line of the station sits on it (no key under candidates.need_label starts with ghost). Take the word out of the record, or give the line its key.) Mend the record or the station, then run the tool again.
+  $ node tools/build-reading-content.mjs --check: exit 1
+    |   if (!frozen) for (const w of Object.keys(beside)) if (!placed.some((p) => p.member === w)) throw new Error(`${v.id}: members_beside_axis names "${w}", and no line of the station sits on it (no key under ${(v.source && v.source.key) || 'its key'} starts with ${w}). Take the word out of the record, or give the line its key.`)
+  $ node tools/sync-md-to-station.mjs --check: exit 1
+    | ✗ The data variable map could not be read, so a reading word cannot be told from a setting. Nothing was checked (code.depthResolve.need_label: members_beside_axis names "ghost", and no line of the station sits on it (no key under candidates.need_label starts with ghost). Take the word out of the record, or give the line its key.). Run node tools/build-data-var-map.mjs --check and mend the map.
+  $ node tools/datamap/lockBase.mjs --check: exit 1
+    |   if (!frozen) for (const w of Object.keys(beside)) if (!placed.some((p) => p.member === w)) throw new Error(`${v.id}: members_beside_axis names "${w}", and no line of the station sits on it (no key under ${(v.source && v.source.key) || 'its key'} starts with ${w}). Take the word out of the record, or give the line its key.`)
+  files changed but the plant: 0. Content file: unchanged
+-- the checker's T9: energy_row units raised to 9 (the station holds 5)
+  $ node tools/build-data-var-map.mjs --check: exit 1
+    |   The placeholder templates could not be made: a record of the map and the station do not agree (code.AlmanacViews.energy_row: the map counts 9 written lines (written 9, out of reach 0) and the station holds 5. A record with members_beside_axis is held to the station's count: set units and written to what the station holds, or write the 4 missing lines.) Mend the record or the station, then run the tool again.
+  $ node tools/build-data-var-map.mjs: exit 1
+    |   The placeholder templates could not be made: a record of the map and the station do not agree (code.AlmanacViews.energy_row: the map counts 9 written lines (written 9, out of reach 0) and the station holds 5. A record with members_beside_axis is held to the station's count: set units and written to what the station holds, or write the 4 missing lines.) Mend the record or the station, then run the tool again.
+  $ node tools/build-reading-content.mjs --check: exit 1
+    |   if (!frozen && Object.keys(beside).length && missing > 0) throw new Error(`${v.id}: the map counts ${v.written + (v.written_unreachable || 0)} written lines (written ${v.written}, out of reach ${v.written_unreachable || 0}) and the station holds ${counted.length}. A record with members_beside_axis is held to the station's count: set units and written to what the station holds, or write the ${missing} missing ${miss
+  $ node tools/sync-md-to-station.mjs --check: exit 1
+    | ✗ The data variable map could not be read, so a reading word cannot be told from a setting. Nothing was checked (code.AlmanacViews.energy_row: the map counts 9 written lines (written 9, out of reach 0) and the station holds 5. A record with members_beside_axis is held to the station's count: set units and written to what the station holds, or write the 4 missing lines.). Run node tools/build-data-var-map.mjs --chec
+  $ node tools/datamap/lockBase.mjs --check: exit 1
+    |   if (!frozen && Object.keys(beside).length && missing > 0) throw new Error(`${v.id}: the map counts ${v.written + (v.written_unreachable || 0)} written lines (written ${v.written}, out of reach ${v.written_unreachable || 0}) and the station holds ${counted.length}. A record with members_beside_axis is held to the station's count: set units and written to what the station holds, or write the ${missing} missing ${miss
+  files changed but the plant: 0. Content file: unchanged
+-- the same on the other record: need_label written raised by 1 (the station holds 14)
+  $ node tools/build-data-var-map.mjs --check: exit 1
+    |   The placeholder templates could not be made: a record of the map and the station do not agree (code.depthResolve.need_label: the map counts 15 written lines (written 14, out of reach 1) and the station holds 14. A record with members_beside_axis is held to the station's count: set units and written to what the station holds, or write the 1 missing line.) Mend the record or the station, then run the tool again.
+  files changed but the plant: 0. Content file: unchanged
+== The clean head again
+  $ node tools/build-data-var-map.mjs --check: exit 0
+  $ node tools/build-reading-content.mjs --check: exit 0

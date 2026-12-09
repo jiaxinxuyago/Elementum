@@ -74,3 +74,61 @@ One locked word of each batch, on a scratch worktree of 27885547:
 - S7's two tools-proof scripts are not executable files. I ran them with `bash`. The first try of my runner stopped on that and wrote nothing.
 - The by-hand lists for the J batches stay in `work/26/S7/SUMMARY.md` and `work/26/S8/SUMMARY.md`. They were not merged into one list.
 - Dists kept in the scratchpad: R4-dist, R4-dist-main, R4-distdev, R4-distdev-main.
+
+## The round 4 check's mends (work/26check/CHECK.md, PASS WITH NOTES), 9 December
+
+Should fix 1 to 5, as local commits on top of the stack. The stack was rebased onto origin/main 059eee7f, which adds notes only past 1a7dd45a. Not pushed. Hashes now:
+
+| What | Commit |
+|---|---|
+| S7 | 35fac327, bf0c5536, 293e6375 |
+| S8 | 31d69436, 0e205a2e, d06cae36 |
+| Mend 2, the loader checks `engine_keys` | 3396d884 |
+| Mend 5, `members_beside_axis` held to the station | 231476cd, f6cec105 |
+| Mend 4, the page bindings | e4eecdf3 |
+| Mend 1, four places of the pill's button words | 71af7e9c |
+| Mend 3, four rarity phrases out of reach | db1c0bf9, ac776212 (head) |
+
+After every commit `scripts/steps.sh` ran: the map tool, the twin tool, the map tool twice (the second writes 0), its `--check`, the content tool and its `--check`, the lock check, the sync check, all exit 0. It compares every unit of every variable of the content file before and after: unchanged each time.
+
+1. **`code.MergedViews.pillOf`.** `journeyData.js:853, 854, 859, 860` are under `source.also` (52 places now). `scripts/mend13-records.mjs` finds them in `characterLine` by the button word with a full stop and stops unless it finds four. "Keep the mix." (lines 855, 857) is on S7's J list, with the article and the " · " of the Blueprint title (depthResolve.js:339) from the check's notes.
+2. **`engine_keys` is checked by the loader** (`load.mjs`), as `members_beside_axis` is: a list of `<file under src>:<line> <name> (<why>)` on a record whose source is the station, the file there, the name on that line, no place twice, none under both `engine_keys` and `source.also`.
+   - Seven of the 13 entries named no table. Each now takes the key word of its line as its name (`scripts/mend2-keys.mjs`). The 13 places are the same.
+3. **One rule for a written word no reader reaches.** `code.almanac.RARITY`: `rarity.repeat.month`, `repeat.year`, `void.month`, `void.year` are under `written_unreachable_cells`, as S7 marked "need". Units 23 in reach, 4 written out of reach. The reason is in `units_reason` with the lines engine/almanac/index.js:43, 183, 207, 221.
+   - The words stay in the station and in the content file. `out_of_reach` goes from 229 to 233.
+   - S8's proof now ties the mark to the engine: the four phrases the record marks are the four no reading gave in its run.
+4. **The page bindings.** `scripts/mend4-pages.mjs` took `NOT_IN_STATION` off 457 bindings of 86 variables on 94 pages, all rounds. 315 fields carry it no more. 0 bindings keep it. Nothing else of `pages.json` changed (the union check makes main's file again with the flag off and compares).
+   - The loader fails on a binding that carries the flag while the source of its variable is the station.
+   - `Reading/Documents/REA_03_Reading_Generation_Schema.md:358` now reads: "0 variables are text a reader sees (or the Mentor is sent) that lives in code and has no station file, or whose station twin no code reads. They fill 0 fields. 0 units." Its last sentence says the new rule (`docs.mjs`).
+5. **`members_beside_axis`** (`templates.mjs`): a beside word that no station line uses fails and is named. For a record that carries the field, the map's count ahead of the station's fails. `stationViews.mjs` now says a record and the station do not agree, where it used to say a station file could not be read.
+
+### Proved by plants (`scripts/mend-proof.sh`, `logs/mend-proof.out.txt`, on ac776212)
+
+13 plants on a scratch worktree, one hand edit each. After each one `build-data-var-map.mjs --check` exits 1 and names it, no other file changes, the content file is unchanged.
+
+- Mend 2: the checker's two (`engine_keys` set to 42, a place in a file that does not exist), and a name not on its line, a line past the end of its file, a place under both lists, a place twice, an entry with no name, an empty list, the field on a record whose source is not the station.
+- Mend 4: the flag put back on one binding of `code.yearSign.YEAR_ANIMAL`, with the field's flag and note.
+- Mend 5: the checker's T8 (the beside word ghost) and T9 (`energy_row` at 9 units, the station holds 5), and `need_label` counted one above the station.
+- For the checker's four and the binding, the map tool, the content check, the sync check and the lock check each exit 1 too.
+
+### Proofs and gates on ac776212
+
+- S8 proof `--stack`: PASS, 182 of 182 (`logs/proof-S8.out.txt`). S7 proof `--stack`: PASS, 125 of 125 (`logs/proof-S7.out.txt`). Union: PASS (`logs/union.out.txt`): main's 8,403 units unchanged, 8,710 units of 282 variables, no word of a unit differs from the batch heads, 3 of the 20 records differ from their batch heads by their mend only, `pages.json` is main's with the flag off.
+- Places scans as before: S7 35 expected and 0 not expected, S8 45 read.
+- Tools proofs: S8 A 10 of 10, A2 30 of 30, B to F as before. S7's two give the same output as S7's own runs, but for the date and the counts of the content file.
+- Lock proof (`logs/lock-proof.out.txt`): md and JSON edits of one word a batch refused and named, as before. Its part 3 moves the places of BOND_KIND with their key words as names, since a place with no name now fails.
+- The four map steps: wrote 0, `--check` exit 0. Content check current. Lock check: 1,100 words. Sync check: 284 twins agree. Recount: no warning.
+- `npm run check`: exit 0, tree clean. eslint 0 errors, 91 warnings (`logs/npm-check.log`).
+- Live build: exit 0, 334 files, byte for byte main's (`logs/dist-diff.txt` empty, sha lists equal). Main's `Elementum_App` has not changed since 1a7dd45a, the commit its two dists were built from.
+- Dev build compare (`logs/dev-dist-compare.txt`): 336 of 338 files the same. The dev map data (the 20 records, the totals and the pages) and `sw.js` (the revision of index.html) differ.
+
+### Not done, or weak, after the mends
+
+- When the template tool throws for mend 5, the content tool and `lockBase.mjs` stop with exit 1 and a raw error trace. I did not touch `build-reading-content.mjs` (L0 changes it) or `lockBase.mjs`. The map tool and the sync word it plainly.
+- My first wording of the reason in mend 3 cited `index.js:43`, which the recount read as another file and warned. ac776212 cites the full path. The recount gives no warning now.
+- A run of my background proofs was stopped by me to restart on the final head. It left a half-made scratch folder that made S7's tools proof fail to start once. Cleared, and run again in full.
+- I changed one line of S7's `proof.mjs` (with `--stack`, another batch's out-of-reach cells go to the union) and S8's `proof.mjs` (the count with words out of reach, names under `engine_keys`).
+- Two page notes of `pages.json` still say the Codex strings have no station file (lines 20502, 20687). They are prose of the pages, not flags. Not changed.
+- `obsolete.json` carries `NOT_IN_STATION` on 8 obsolete rows. They are rows that left the map, not bindings. Not changed.
+- The datamap README names `members_beside_axis`. It does not name `engine_keys` yet.
+- Should fix 6 (the plan and the three screens of the current) is the coordinator's.

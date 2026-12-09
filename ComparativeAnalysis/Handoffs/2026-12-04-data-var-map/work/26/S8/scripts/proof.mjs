@@ -193,9 +193,12 @@ for (const id of baseIds) if (JSON.stringify(base.variables[id]) !== JSON.string
 const added = Object.keys(content.variables).filter((id) => !(id in base.variables));
 if (IDS.some((id) => !added.includes(id))) fail('a variable of S8 was in the base already');
 if (JSON.stringify(added.sort()) !== JSON.stringify([...IDS].sort())) failAlone(`${added.length - IDS.length} added variables are not of S8: ${added.filter((id) => !IDS.includes(id)).join(', ')}`);
-if (JSON.stringify(base.out_of_reach) !== JSON.stringify(content.out_of_reach)) failAlone('out_of_reach differs from the base');
+// out of reach: the base's, and the cells of S8's own records the map names (the four rarity phrases no month or year leads with)
+const offNow = { ...content.out_of_reach }; const offMine = {};
+for (const id of IDS) if (id in offNow) { offMine[id] = offNow[id]; delete offNow[id]; }
+if (JSON.stringify(base.out_of_reach) !== JSON.stringify(offNow)) failAlone('out_of_reach of the other variables differs from the base');
 if (content.counts.units - base.counts.units !== expected.size) failAlone(`the file grew by ${content.counts.units - base.counts.units} units, not ${expected.size}`);
-say(`  base (${BASE}, the round 3 stack): ${base.counts.units} units of ${baseIds.length} variables, ${changed} changed. Now ${content.counts.units} units of ${content.counts.variables} variables: added ${added.length} variables, ${content.counts.units - base.counts.units} units. out_of_reach equal: ${JSON.stringify(base.out_of_reach) === JSON.stringify(content.out_of_reach)}.`);
+say(`  base (${BASE}, the round 3 stack): ${base.counts.units} units of ${baseIds.length} variables, ${changed} changed. Now ${content.counts.units} units of ${content.counts.variables} variables: added ${added.length} variables, ${content.counts.units - base.counts.units} units. out_of_reach of the other variables equal: ${JSON.stringify(base.out_of_reach) === JSON.stringify(offNow)}. Of S8: ${Object.entries(offMine).map(([id, l]) => `${id.replace('code.', '')} ${l.map((c) => c.filter((x) => x !== '-').join(' ')).join(', ')}`).join(' | ') || 'none'}.`);
 const main = show(MAIN); let mainChanged = 0;
 for (const id of Object.keys(main.variables)) if (JSON.stringify(main.variables[id]) !== JSON.stringify(content.variables[id])) { mainChanged++; fail(`${id} changed against main`); }
 say(`  main (${MAIN}): ${main.counts.units} units of ${Object.keys(main.variables).length} variables, ${mainChanged} changed.`);
@@ -210,7 +213,7 @@ for (const f of other) failAlone(`${f} differs from the base`);
 // ======== 4. the ten records
 const vars = JSON.parse(fs.readFileSync(path.join(root, 'Reading/Database/datamap/variables.json'), 'utf8')).variables;
 const baseVars = JSON.parse(execFileSync('git', ['-C', root, 'show', `${BASE}:Reading/Database/datamap/variables.json`], { encoding: 'utf8', maxBuffer: 1 << 27 })).variables;
-let places = 0; let keyPlaces = 0; let locked = 0; let otherRecords = 0;
+let places = 0; let keyPlaces = 0; let locked = 0; let otherRecords = 0; let outOfReachSaid = '';
 const { shownFromCode } = await import(path.join(root, 'Elementum_App/tools/datamap/load.mjs'));
 for (const v of vars) {
   const b = baseVars.find((x) => x.id === v.id);
@@ -218,10 +221,22 @@ for (const v of vars) {
   if (v.source.kind !== 'station' || !v.source.path.startsWith('00_NAMED/') || !/^candidates\.\w+$/.test(v.source.key)) fail(`${v.id}: source`);
   if (v.flags.includes('NOT_IN_STATION') || (v.flag_note || {}).NOT_IN_STATION) fail(`${v.id}: NOT_IN_STATION`);
   const mine = [...expected.keys()].filter((k) => k.startsWith(`${v.id} > `)).length;
-  if (v.units !== mine || v.written !== mine) fail(`${v.id}: units ${v.units}, written ${v.written}, the code gives ${mine}`);
+  const off = v.written_unreachable || 0;
+  if (v.units + off !== mine || v.written !== v.units) fail(`${v.id}: units ${v.units}, written ${v.written}, out of reach ${off}, the code gives ${mine}`);
+  // a word marked out of reach is one the engine never gave in the run of 1b, and the file lists it under out_of_reach
+  if (v.id === V.rarity) {
+    const marked = (v.written_unreachable_cells || []).map((c) => c.replace(/^rarity\./, '').split('.').join(' ')).sort();
+    if (JSON.stringify(marked) !== JSON.stringify([...rarityNotMet].sort())) fail(`rarity: marked out of reach ${marked.join(', ') || 'none'}, never given by the engine ${rarityNotMet.join(', ') || 'none'}`);
+    const listed = (content.out_of_reach[v.id] || []).map((c) => `${c[1]} ${c[2]}`).sort();
+    if (JSON.stringify(listed) !== JSON.stringify(marked)) fail(`rarity: the content file lists ${listed.join(', ') || 'none'} out of reach`);
+    outOfReachSaid = `The ${marked.length} rarity phrases the record marks out of reach (${marked.join(', ')}) are the ${rarityNotMet.length} no reading gave, and the content file lists them under out_of_reach.`;
+  } else if (off || (content.out_of_reach[v.id] || []).length) fail(`${v.id}: a word out of reach`);
   if (Object.keys(v.lock_base || {}).length !== mine) fail(`${v.id}: lock base ${Object.keys(v.lock_base || {}).length} of ${mine}`);
   locked += Object.keys(v.lock_base || {}).length;
-  for (const k of ['id', 'type', 'axis', 'count', 'forms', 'form_axis', 'alternates', 'units', 'written', 'status', 'pages', 'cells_with_no_line', 'units_reason', 'proof', 'name']) if (JSON.stringify(b[k]) !== JSON.stringify(v[k])) fail(`${v.id}: ${k} changed`);
+  for (const k of ['id', 'type', 'axis', 'count', 'forms', 'form_axis', 'alternates', 'status', 'pages', 'cells_with_no_line', 'proof', 'name']) if (JSON.stringify(b[k]) !== JSON.stringify(v[k])) fail(`${v.id}: ${k} changed`);
+  // the count of the base is the count of today: the units in reach and the written words out of reach
+  if (b.units !== v.units + off || b.written !== v.written + off) fail(`${v.id}: the base counted ${b.units} units, now ${v.units} and ${off} out of reach`);
+  if (!off && JSON.stringify(b.units_reason) !== JSON.stringify(v.units_reason)) fail(`${v.id}: units_reason changed`);
   // the lock waits on the files of source.also only: a file named only under engine_keys is not among them
   const lockFiles = shownFromCode(v); const alsoFiles = new Set(v.source.also.map((a) => `Elementum_App/src/${a.split(':')[0]}`));
   if (JSON.stringify([...lockFiles].sort()) !== JSON.stringify([...alsoFiles].sort())) fail(`${v.id}: the lock reads ${lockFiles.join(', ')}, source.also names ${[...alsoFiles].join(', ')}`);
@@ -230,17 +245,18 @@ for (const v of vars) {
   if ('engine_keys' in b) fail(`${v.id}: the base held engine_keys already`);
   for (const a of [...v.source.also, ...(v.engine_keys || [])]) {
     if (v.source.also.includes(a)) places++; else keyPlaces++;
-    const m = /^([\w./-]+\.(?:jsx|js)):(\d+)(?: ([A-Za-z_$][\w$]*))? \((.*)\)$/.exec(a);
+    const m = /^([\w./-]+\.(?:jsx|js)):(\d+)(?: ([^\s(]\S*))? \((.*)\)$/.exec(a);
     if (!m) { fail(`${v.id}: cannot read ${a}`); continue; }
     const l = text(m[1]).split('\n')[Number(m[2]) - 1] || '';
-    if (m[3] && !new RegExp(`\\b${m[3]}\\b`).test(l)) fail(`${v.id}: ${m[1]}:${m[2]} does not hold ${m[3]}`);
+    if (m[3] && !(/^[A-Za-z_$][\w$]*$/.test(m[3]) ? new RegExp(`\\b${m[3]}\\b`).test(l) : l.includes(m[3]))) fail(`${v.id}: ${m[1]}:${m[2]} does not hold ${m[3]}`);
+    if (!v.source.also.includes(a) && !m[3]) fail(`${v.id}: ${m[1]}:${m[2]} under engine_keys has no name`);
     // a place holds at least one word of the variable, in the case the code writes it
     const words = [...expected.entries()].filter(([k]) => k.startsWith(`${v.id} > `)).map(([, w]) => w);
     const block = text(m[1]).split('\n').slice(Number(m[2]) - 1, Number(m[2]) + 12).join('\n');
     if (!words.some((w) => l.includes(w) || l.includes(w.toLowerCase()) || (m[3] && block.includes(w)))) fail(`${v.id}: ${m[1]}:${m[2]} holds none of its words`);
   }
 }
-say(`4. The ten records: the station is the source, NOT_IN_STATION off, units and written as the code gives, the lock base holds ${locked} words, ${places} code places under source.also and ${keyPlaces} under engine_keys each name a line that holds a word of the variable (and the name given), none under both, and the lock reads the files of source.also only. Every other field the map counts by is unchanged. Other records changed: ${otherRecords}.`);
+say(`4. The ten records: the station is the source, NOT_IN_STATION off, units and written as the code gives, the lock base holds ${locked} words, ${places} code places under source.also and ${keyPlaces} under engine_keys each name a line that holds a word of the variable (and the name given), none under both, and the lock reads the files of source.also only. Every other field the map counts by is unchanged. ${outOfReachSaid} Other records changed: ${otherRecords}.`);
 
 say(bad ? `FAIL: ${bad} problems` : `PASS: ${expected.size} units of 10 variables equal the code (${n.tables} table comparisons, ${n.run} words given by the engine on ${charts} invented charts), the base and main unchanged.${STACK ? ` On a merged stack: ${alone} lines above are another batch's and are for the union check.` : ''}`);
 fs.writeFileSync(path.join(path.dirname(new URL(import.meta.url).pathname), process.env.PROOF_OUT || (STACK ? 'proof-stack.out.txt' : 'proof.out.txt')), out.join('\n') + '\n');

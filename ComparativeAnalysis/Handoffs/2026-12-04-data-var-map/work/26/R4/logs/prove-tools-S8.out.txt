@@ -1,4 +1,4 @@
-scratch worktree of 27885547
+scratch worktree of ac776212
 == A. The map tools, the twin tool, the content tool and the sync: no mode changes a station word
 $ node tools/build-template-twins.mjs
   exit 0
@@ -150,28 +150,28 @@ $ node tools/build-reading-content.mjs
   the 9 station files: byte for byte the same
 $ node tools/sync-md-to-station.mjs
   exit 0
-  | wrote by_axis/json/00_NAMED/EVENT_KIND/event_kinds.json sign_zh.frame["半合"] (code.almanac.BOND_KIND): "半合" -> "半合局". The old word is kept at __ore.retired_2026-12-08_md_edit["sign_zh.frame[\"半合\"]"].
-  | wrote by_axis/json/00_NAMED/HEXAGRAM/hexagrams.json name_zh["13"] (code.heluo.GRID): "同人" -> "同人卦". The old word is kept at __ore.retired_2026-12-08_md_edit["name_zh[\"13\"]"].
+  | wrote by_axis/json/00_NAMED/EVENT_KIND/event_kinds.json sign_zh.frame["半合"] (code.almanac.BOND_KIND): "半合" -> "半合局". The old word is kept at __ore.retired_2026-12-09_md_edit["sign_zh.frame[\"半合\"]"].
+  | wrote by_axis/json/00_NAMED/HEXAGRAM/hexagrams.json name_zh["13"] (code.heluo.GRID): "同人" -> "同人卦". The old word is kept at __ore.retired_2026-12-09_md_edit["name_zh[\"13\"]"].
   the 9 station files: DIFFER
   changed 00_NAMED/EVENT_KIND/event_kinds.json /candidates/sign_zh/frame/半合: "半合" -> "半合局"
-  added 00_NAMED/EVENT_KIND/event_kinds.json /candidates/__ore/retired_2026-12-08_md_edit/sign_zh.frame["半合"] "半合"
-  added 00_NAMED/EVENT_KIND/event_kinds.json /$provenance/2/date "2026-12-08"
+  added 00_NAMED/EVENT_KIND/event_kinds.json /candidates/__ore/retired_2026-12-09_md_edit/sign_zh.frame["半合"] "半合"
+  added 00_NAMED/EVENT_KIND/event_kinds.json /$provenance/2/date "2026-12-09"
   added 00_NAMED/EVENT_KIND/event_kinds.json /$provenance/2/field "candidates.sign_zh.frame[\"半合\"]"
   added 00_NAMED/EVENT_KIND/event_kinds.json /$provenance/2/ruling "Owner Q37 (7 December 2026, \"Edit md, sync to JSON\"): the owner replaced the 
   added 00_NAMED/EVENT_KIND/event_kinds.json /$provenance/2/md "Reading/Database/templates/by_axis/md/00_NAMED/EVENT_KIND/event_kinds.md"
-  added 00_NAMED/EVENT_KIND/event_kinds.json /$provenance/2/older_words_to "candidates.__ore.retired_2026-12-08_md_edit[\"sign_zh.frame[\\\"半合\\\"]\"]"
+  added 00_NAMED/EVENT_KIND/event_kinds.json /$provenance/2/older_words_to "candidates.__ore.retired_2026-12-09_md_edit[\"sign_zh.frame[\\\"半合\\\"]\"]"
   changed 00_NAMED/HEXAGRAM/hexagrams.json /candidates/name_zh/13: "同人" -> "同人卦"
-  added 00_NAMED/HEXAGRAM/hexagrams.json /candidates/__ore/retired_2026-12-08_md_edit/name_zh["13"] "同人"
-  added 00_NAMED/HEXAGRAM/hexagrams.json /$provenance/1/date "2026-12-08"
+  added 00_NAMED/HEXAGRAM/hexagrams.json /candidates/__ore/retired_2026-12-09_md_edit/name_zh["13"] "同人"
+  added 00_NAMED/HEXAGRAM/hexagrams.json /$provenance/1/date "2026-12-09"
   added 00_NAMED/HEXAGRAM/hexagrams.json /$provenance/1/field "candidates.name_zh[\"13\"]"
   added 00_NAMED/HEXAGRAM/hexagrams.json /$provenance/1/ruling "Owner Q37 (7 December 2026, \"Edit md, sync to JSON\"): the owner replaced the 
   added 00_NAMED/HEXAGRAM/hexagrams.json /$provenance/1/md "Reading/Database/templates/by_axis/md/00_NAMED/HEXAGRAM/hexagrams.md"
-  added 00_NAMED/HEXAGRAM/hexagrams.json /$provenance/1/older_words_to "candidates.__ore.retired_2026-12-08_md_edit[\"name_zh[\\\"13\\\"]\"]"
+  added 00_NAMED/HEXAGRAM/hexagrams.json /$provenance/1/older_words_to "candidates.__ore.retired_2026-12-09_md_edit[\"name_zh[\\\"13\\\"]\"]"
   leaves compared: 342, differences: 14
   station: sign_zh.frame = {"半合":"半合局","三合":"三合"} | name_zh.13 = "同人卦"
   content: frame 半合 = "半合局" | hexagram 13 = "同人卦"
   event_kinds.json keys of candidates: land_verb, sign_zh, __ore | land_verb: Strikes, Grinds against, Wears at, Ties into, Joins, Repeats | $provenance rows: 3
-  hexagrams.json: names 64 | __ore: {"retired_2026-12-08_md_edit":{"name_zh[\"13\"]":"同人"}}
+  hexagrams.json: names 64 | __ore: {"retired_2026-12-09_md_edit":{"name_zh[\"13\"]":"同人"}}
   content file units: 8710 variables: 282
 $ node tools/sync-md-to-station.mjs --check
   exit 0
@@ -187,27 +187,27 @@ $ node tools/sync-md-to-station.mjs
   the 9 station files: byte for byte the same
 $ node tools/sync-md-to-station.mjs --keep md 00_NAMED/HEXAGRAM/hexagrams.md name_zh["64"]
   exit 0
-  | wrote by_axis/json/00_NAMED/HEXAGRAM/hexagrams.json name_zh["64"] (code.heluo.GRID): "未济, JSON side" -> "未济, md side". The old word is kept at __ore.retired_2026-12-08_md_edit["name_zh[\"64\"]"].
+  | wrote by_axis/json/00_NAMED/HEXAGRAM/hexagrams.json name_zh["64"] (code.heluo.GRID): "未济, JSON side" -> "未济, md side". The old word is kept at __ore.retired_2026-12-09_md_edit["name_zh[\"64\"]"].
   the 9 station files: DIFFER
   changed 00_NAMED/HEXAGRAM/hexagrams.json /candidates/name_zh/64: "未济, JSON side" -> "未济, md side"
-  added 00_NAMED/HEXAGRAM/hexagrams.json /candidates/__ore/retired_2026-12-08_md_edit/name_zh["64"] "未济, JSON side"
-  added 00_NAMED/HEXAGRAM/hexagrams.json /$provenance/2/date "2026-12-08"
+  added 00_NAMED/HEXAGRAM/hexagrams.json /candidates/__ore/retired_2026-12-09_md_edit/name_zh["64"] "未济, JSON side"
+  added 00_NAMED/HEXAGRAM/hexagrams.json /$provenance/2/date "2026-12-09"
   added 00_NAMED/HEXAGRAM/hexagrams.json /$provenance/2/field "candidates.name_zh[\"64\"]"
   added 00_NAMED/HEXAGRAM/hexagrams.json /$provenance/2/ruling "Owner Q37 (7 December 2026, \"Edit md, sync to JSON\"): the owner replaced the 
   added 00_NAMED/HEXAGRAM/hexagrams.json /$provenance/2/md "Reading/Database/templates/by_axis/md/00_NAMED/HEXAGRAM/hexagrams.md"
-  added 00_NAMED/HEXAGRAM/hexagrams.json /$provenance/2/older_words_to "candidates.__ore.retired_2026-12-08_md_edit[\"name_zh[\\\"64\\\"]\"]"
+  added 00_NAMED/HEXAGRAM/hexagrams.json /$provenance/2/older_words_to "candidates.__ore.retired_2026-12-09_md_edit[\"name_zh[\\\"64\\\"]\"]"
   leaves compared: 354, differences: 7
 $ node tools/sync-md-to-station.mjs --keep json 00_NAMED/EVENT_KIND/event_kinds.md sign_zh.clash["六冲"]
   exit 0
-  | kept the JSON word at by_axis/json/00_NAMED/EVENT_KIND/event_kinds.json sign_zh.clash["六冲"] (code.almanac.BOND_KIND). The md word "六冲, md side" is kept at __ore.retired_2026-12-08_md_edit["md: sign_zh.clash[\"六冲\"]"].
+  | kept the JSON word at by_axis/json/00_NAMED/EVENT_KIND/event_kinds.json sign_zh.clash["六冲"] (code.almanac.BOND_KIND). The md word "六冲, md side" is kept at __ore.retired_2026-12-09_md_edit["md: sign_zh.clash[\"六冲\"]"].
   | put the JSON word back into by_axis/md/00_NAMED/EVENT_KIND/event_kinds.md line 25, sign_zh.clash["六冲"].
   the 9 station files: DIFFER
-  added 00_NAMED/EVENT_KIND/event_kinds.json /candidates/__ore/retired_2026-12-08_md_edit/md: sign_zh.clash["六冲"] "六冲, md side"
-  added 00_NAMED/EVENT_KIND/event_kinds.json /$provenance/3/date "2026-12-08"
+  added 00_NAMED/EVENT_KIND/event_kinds.json /candidates/__ore/retired_2026-12-09_md_edit/md: sign_zh.clash["六冲"] "六冲, md side"
+  added 00_NAMED/EVENT_KIND/event_kinds.json /$provenance/3/date "2026-12-09"
   added 00_NAMED/EVENT_KIND/event_kinds.json /$provenance/3/field "candidates.sign_zh.clash[\"六冲\"]"
   added 00_NAMED/EVENT_KIND/event_kinds.json /$provenance/3/ruling "Owner Q37: the owner kept the JSON word with --keep json, and tools/sync-md-to-
   added 00_NAMED/EVENT_KIND/event_kinds.json /$provenance/3/md "Reading/Database/templates/by_axis/md/00_NAMED/EVENT_KIND/event_kinds.md"
-  added 00_NAMED/EVENT_KIND/event_kinds.json /$provenance/3/md_word_to "candidates.__ore.retired_2026-12-08_md_edit[\"md: sign_zh.clash[\\\"六冲\\\"]\"]"
+  added 00_NAMED/EVENT_KIND/event_kinds.json /$provenance/3/md_word_to "candidates.__ore.retired_2026-12-09_md_edit[\"md: sign_zh.clash[\\\"六冲\\\"]\"]"
   leaves compared: 360, differences: 6
 $ node tools/sync-md-to-station.mjs --check
   exit 0
@@ -222,32 +222,32 @@ $ node tools/sync-md-to-station.mjs --check
   event_kinds.json and hexagrams.json, every leaf after D and E against A:
   changed 00_NAMED/EVENT_KIND/event_kinds.json /candidates/sign_zh/clash/六冲: "六冲" -> "六冲, JSON side"
   changed 00_NAMED/EVENT_KIND/event_kinds.json /candidates/sign_zh/frame/半合: "半合" -> "半合局"
-  added 00_NAMED/EVENT_KIND/event_kinds.json /candidates/__ore/retired_2026-12-08_md_edit/sign_zh.frame["半合"] "半合"
-  added 00_NAMED/EVENT_KIND/event_kinds.json /candidates/__ore/retired_2026-12-08_md_edit/md: sign_zh.clash["六冲"] "六冲, md side"
-  added 00_NAMED/EVENT_KIND/event_kinds.json /$provenance/2/date "2026-12-08"
+  added 00_NAMED/EVENT_KIND/event_kinds.json /candidates/__ore/retired_2026-12-09_md_edit/sign_zh.frame["半合"] "半合"
+  added 00_NAMED/EVENT_KIND/event_kinds.json /candidates/__ore/retired_2026-12-09_md_edit/md: sign_zh.clash["六冲"] "六冲, md side"
+  added 00_NAMED/EVENT_KIND/event_kinds.json /$provenance/2/date "2026-12-09"
   added 00_NAMED/EVENT_KIND/event_kinds.json /$provenance/2/field "candidates.sign_zh.frame[\"半合\"]"
   added 00_NAMED/EVENT_KIND/event_kinds.json /$provenance/2/ruling "Owner Q37 (7 December 2026, \"Edit md, sync to JSON\"): the owner replaced the 
   added 00_NAMED/EVENT_KIND/event_kinds.json /$provenance/2/md "Reading/Database/templates/by_axis/md/00_NAMED/EVENT_KIND/event_kinds.md"
-  added 00_NAMED/EVENT_KIND/event_kinds.json /$provenance/2/older_words_to "candidates.__ore.retired_2026-12-08_md_edit[\"sign_zh.frame[\\\"半合\\\"]\"]"
-  added 00_NAMED/EVENT_KIND/event_kinds.json /$provenance/3/date "2026-12-08"
+  added 00_NAMED/EVENT_KIND/event_kinds.json /$provenance/2/older_words_to "candidates.__ore.retired_2026-12-09_md_edit[\"sign_zh.frame[\\\"半合\\\"]\"]"
+  added 00_NAMED/EVENT_KIND/event_kinds.json /$provenance/3/date "2026-12-09"
   added 00_NAMED/EVENT_KIND/event_kinds.json /$provenance/3/field "candidates.sign_zh.clash[\"六冲\"]"
   added 00_NAMED/EVENT_KIND/event_kinds.json /$provenance/3/ruling "Owner Q37: the owner kept the JSON word with --keep json, and tools/sync-md-to-
   added 00_NAMED/EVENT_KIND/event_kinds.json /$provenance/3/md "Reading/Database/templates/by_axis/md/00_NAMED/EVENT_KIND/event_kinds.md"
-  added 00_NAMED/EVENT_KIND/event_kinds.json /$provenance/3/md_word_to "candidates.__ore.retired_2026-12-08_md_edit[\"md: sign_zh.clash[\\\"六冲\\\"]\"]"
+  added 00_NAMED/EVENT_KIND/event_kinds.json /$provenance/3/md_word_to "candidates.__ore.retired_2026-12-09_md_edit[\"md: sign_zh.clash[\\\"六冲\\\"]\"]"
   changed 00_NAMED/HEXAGRAM/hexagrams.json /candidates/name_zh/13: "同人" -> "同人卦"
   changed 00_NAMED/HEXAGRAM/hexagrams.json /candidates/name_zh/64: "未济" -> "未济, md side"
-  added 00_NAMED/HEXAGRAM/hexagrams.json /candidates/__ore/retired_2026-12-08_md_edit/name_zh["13"] "同人"
-  added 00_NAMED/HEXAGRAM/hexagrams.json /candidates/__ore/retired_2026-12-08_md_edit/name_zh["64"] "未济, JSON side"
-  added 00_NAMED/HEXAGRAM/hexagrams.json /$provenance/1/date "2026-12-08"
+  added 00_NAMED/HEXAGRAM/hexagrams.json /candidates/__ore/retired_2026-12-09_md_edit/name_zh["13"] "同人"
+  added 00_NAMED/HEXAGRAM/hexagrams.json /candidates/__ore/retired_2026-12-09_md_edit/name_zh["64"] "未济, JSON side"
+  added 00_NAMED/HEXAGRAM/hexagrams.json /$provenance/1/date "2026-12-09"
   added 00_NAMED/HEXAGRAM/hexagrams.json /$provenance/1/field "candidates.name_zh[\"13\"]"
   added 00_NAMED/HEXAGRAM/hexagrams.json /$provenance/1/ruling "Owner Q37 (7 December 2026, \"Edit md, sync to JSON\"): the owner replaced the 
   added 00_NAMED/HEXAGRAM/hexagrams.json /$provenance/1/md "Reading/Database/templates/by_axis/md/00_NAMED/HEXAGRAM/hexagrams.md"
-  added 00_NAMED/HEXAGRAM/hexagrams.json /$provenance/1/older_words_to "candidates.__ore.retired_2026-12-08_md_edit[\"name_zh[\\\"13\\\"]\"]"
-  added 00_NAMED/HEXAGRAM/hexagrams.json /$provenance/2/date "2026-12-08"
+  added 00_NAMED/HEXAGRAM/hexagrams.json /$provenance/1/older_words_to "candidates.__ore.retired_2026-12-09_md_edit[\"name_zh[\\\"13\\\"]\"]"
+  added 00_NAMED/HEXAGRAM/hexagrams.json /$provenance/2/date "2026-12-09"
   added 00_NAMED/HEXAGRAM/hexagrams.json /$provenance/2/field "candidates.name_zh[\"64\"]"
   added 00_NAMED/HEXAGRAM/hexagrams.json /$provenance/2/ruling "Owner Q37 (7 December 2026, \"Edit md, sync to JSON\"): the owner replaced the 
   added 00_NAMED/HEXAGRAM/hexagrams.json /$provenance/2/md "Reading/Database/templates/by_axis/md/00_NAMED/HEXAGRAM/hexagrams.md"
-  added 00_NAMED/HEXAGRAM/hexagrams.json /$provenance/2/older_words_to "candidates.__ore.retired_2026-12-08_md_edit[\"name_zh[\\\"64\\\"]\"]"
+  added 00_NAMED/HEXAGRAM/hexagrams.json /$provenance/2/older_words_to "candidates.__ore.retired_2026-12-09_md_edit[\"name_zh[\\\"64\\\"]\"]"
   leaves compared: 342, differences: 28
 == F. After the sync: the map and its recount
 $ node tools/build-data-var-map.mjs --check
@@ -255,5 +255,5 @@ $ node tools/build-data-var-map.mjs --check
 $ node tools/qa-data-var-map.mjs
   exit 0
   |   No warning of the recount.
-  obsolete row: "lives_in": "00_NAMED/EVENT_KIND/*.json · __ore.retired_2026-12-08_md_edit"
-  obsolete row: "lives_in": "00_NAMED/HEXAGRAM/*.json · __ore.retired_2026-12-08_md_edit"
+  obsolete row: "lives_in": "00_NAMED/EVENT_KIND/*.json · __ore.retired_2026-12-09_md_edit"
+  obsolete row: "lives_in": "00_NAMED/HEXAGRAM/*.json · __ore.retired_2026-12-09_md_edit"
