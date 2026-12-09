@@ -62,7 +62,11 @@ export function copiesOf(id, root = REPO) {
   };
   const a = auditOf(root);
   const av = a && a.get(id);
-  const fromAudit = av && ['A', 'B'].includes(av.cls) && Array.isArray(av.app) ? av : null;
+  // A planned variable has no copy in code: no screen draws it, and its place in the station is a key no generator
+  // copies (B32: the planned families of tpl_almanac sit beside `units`, where the audit of 7 December expected them
+  // inside it, in the module build-almanac-content.mjs writes). Only a code place its record names itself counts.
+  const planned = (recordOf(id, root) || {}).status === 'planned';
+  const fromAudit = !planned && av && ['A', 'B'].includes(av.cls) && Array.isArray(av.app) ? av : null;
   if (fromAudit) for (const x of fromAudit.app) { const [file, ...rest] = String(x).split(' '); add({ file: `Elementum_App/${file.replace(/[:,].*$/, '')}`, table: rest.join(' ').replace(/[,;].*$/, '').trim() }); }
   const r = recordOf(id, root);
   if (r && r.source && r.source.kind === 'station' && Array.isArray(r.source.also)) for (const x of r.source.also) { const p = placeOfAlso(x); if (p) add(p); }
