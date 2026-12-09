@@ -824,7 +824,7 @@ The slots are counted from the templates. The numbers of the map are summed from
 | What | The templates | The map | How they meet |
 |---|---|---|---|
 | Templates | 359 | 359 variables | One template a variable. |
-| Slots pointed at | 8,922 | 8,594 written and 328 written and out of reach: 8,922 | Equal. |
+| Slots pointed at | 8,922 | 8,590 written and 332 written and out of reach: 8,922 | Equal. |
 | Slots to write | 596 | 412 units missing: 328 on chart classes (the number REA_03 prints) and 84 on the 7 variables keyed by a year (JIAZI, WORLD_YEAR), where one year is due each year (the member due next only, owner Q36: 313 more units missing are not due yet). And 184 units of the year sign due next on the 12 variables written again for each year sign, 戊申 (92 units on 6 variables) and the lived form of 丙午 (92 units on 6 variables). 596 in all | Equal. |
 | Slots worked out | 756 | 489 units of 26 metrics, never written. 17 derived facts, which have no units | 489 slots of metrics, one a unit. 267 slots of derived facts, one a member, or one for a fact with no axis. |
 | Slots not due yet | 313 | 313 units missing on members that are not the member due next (member_due_next, owner Q36) | Equal. |

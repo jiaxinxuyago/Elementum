@@ -1,11 +1,11 @@
 # REA_03 · Reading Generation Schema: the data variable map
 
 <!-- GENERATED:datamap:headline START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 14cba0759b9b). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash d665956904dd). Do not edit between the marks. -->
 
 - **Axes:** 133, of which 122 live and 11 obsolete. Each has its count, basis and proof in [M3](#m3).
 - **Variables:** 359 on 139 pages and 1,077 fields. By type: reading text 138, vocabulary 84, sentence patterns 68, teaser text 3, icons 10, pictures 13, metrics 26, derived facts 17.
-- **Units to write:** 328 on chart classes, on 11 planned variables. 7,877 are written. A year adds the lines of one year sign: 210 units. The signs due next: 戊申 (92 units on 6 variables) and the lived form of 丙午 (92 units on 6 variables). In all 184 units on 12 variables, each with an empty slot in the placeholder template of its variable.
+- **Units to write:** 328 on chart classes, on 11 planned variables. 7,873 are written. A year adds the lines of one year sign: 210 units. The signs due next: 戊申 (92 units on 6 variables) and the lived form of 丙午 (92 units on 6 variables). In all 184 units on 12 variables, each with an empty slot in the placeholder template of its variable.
 - **New axes:** 25 in two tiers. 11 have content still to write and 14 are parts or sets of outcomes. Every written axis now has a name and a home in REA_01. 76 classes that were new on 2026-12-04 are named there since 2026-12-05, in the table under the taxonomy.
 - **Flags:** [M1 · Flags for the owner](#m1) gathers every flagged item, work to plan first. Special families: 67 axes, 116 variables, 223 fields. Text not in the station: 0 variables, 0 fields. 78 obsolete rows have no door.
 
@@ -88,7 +88,7 @@ Everything between two marks is written by `Elementum_App/tools/build-data-var-m
 ## M1 · Flags for the owner
 
 <!-- GENERATED:datamap:flags START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 14cba0759b9b). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash d665956904dd). Do not edit between the marks. -->
 
 The map holds 133 axes, 359 variables, 139 pages and 1,077 fields. 25 axes are new: 11 have content still to write and 14 are parts or sets of outcomes. Every written axis now has a name and a home in REA_01. 76 classes that were new on 2026-12-04 are named there since 2026-12-05, in the table under the taxonomy. 223 fields home to a special family (67 axes, 116 variables). The totals of every flag, each in its unit, are in M2 under "Flags, counted".
 
@@ -394,7 +394,7 @@ No variable carries it.
 | `tpl_year · title.domain` | `DOMAIN × 8 (7 to write)` | 7 | Left out: Love. No god rules it. |
 | `tpl_year · title.star` | `STAR × 19 (18 to write)` | 18 | Left out: 魁罡, which never arrives with a year. |
 | `code.CodexScreen.ref` | `CODEX_ENTRY × 8 (7 to write)` | 10 | Left out: the Void entry, which has no line. |
-| `code.almanac.RARITY` | `LEAD_KIND × 12 (11 to write)` | 27 | Left out: quiet. A quiet period has no phrase. |
+| `code.almanac.RARITY` | `LEAD_KIND × 12 (11 to write)` | 23 | Left out: quiet. A quiet period has no phrase. |
 | `code.AlmanacViews.CODEX_NOTE` | `CODEX_ENTRY × 8 (4 to write)` | 4 | Left out: four entries no Almanac page names. Four are named here. |
 | `code.yearReactions.REACTION_ID` | `YEAR_REACTION × 14 (13 to write)` | 13 | Left out: feeds_heavy, the year that feeds an energy already too strong. It has no classical name. |
 
@@ -473,7 +473,7 @@ One entry a family: the pages, and on each page the fields that draw it.
 ## M2 · Totals
 
 <!-- GENERATED:datamap:totals START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 14cba0759b9b). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash d665956904dd). Do not edit between the marks. -->
 
 | What | Count | Split |
 |---|---|---|
@@ -490,14 +490,14 @@ Units of chart classes are what must exist once: Units = Written + Missing on ev
 | Type | Variables | Live | Partial | Planned | Dormant | Units | Written | Missing | Never written | Dormant units | Need of one year | Written over the years | Of the sign due next |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | `text.reading` | 138 | 123 | 2 | 11 | 2 | 6,499 | 6,171 | 328 | 0 | 23 | 170 | 235 | 150 |
-| `text.vocab` | 84 | 76 | 3 | 0 | 5 | 1,152 | 1,152 | 0 | 0 | 389 | 3 | 6 | 0 |
+| `text.vocab` | 84 | 76 | 3 | 0 | 5 | 1,148 | 1,148 | 0 | 0 | 389 | 3 | 6 | 0 |
 | `text.template` | 68 | 66 | 0 | 0 | 2 | 313 | 313 | 0 | 0 | 8 | 34 | 51 | 34 |
 | `text.teaser` | 3 | 2 | 1 | 0 | 0 | 30 | 30 | 0 | 0 | 0 | 2 | 4 | 0 |
 | `icon` | 10 | 10 | 0 | 0 | 0 | 50 | 50 | 0 | 0 | 0 | 0 | 0 | 0 |
 | `image` | 13 | 12 | 1 | 0 | 0 | 161 | 161 | 0 | 0 | 0 | 1 | 1 | 0 |
 | `metric` | 26 | 26 | 0 | 0 | 0 | 0 | 0 | 0 | 480 | 0 | 0 | 0 | 0 |
 | `derived` | 17 | 17 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| **all** | 359 | 332 | 7 | 11 | 9 | 8,205 | 7,877 | 328 | 480 | 420 | 210 | 297 | 184 |
+| **all** | 359 | 332 | 7 | 11 | 9 | 8,201 | 7,873 | 328 | 480 | 420 | 210 | 297 | 184 |
 
 **Planned and not written:** 11 variables, 328 units. CBR-1 A: `MEASURES.function_line` 75. CBR-1 A: `MEASURES.day_line` 30. CBR-1 A: `MEASURES.pair_line` 21. CBR-1 A: `MEASURES.domain_line` 9. CBR-1 A: `MEASURES.day_ask` 5. CBR-1 A: `MEASURES.pair_ask` 7. CBR-1 A: `MEASURES.domain_ask` 3. CBR-2 A: `tpl_almanac · GOD · month_line` 60. CBR-3 A: `ELEMENT_GOD.edge_latent` 50. UX7 A: `tpl_almanac · ENERGY · day_portrait` 34. UX7 A: `tpl_almanac · ENERGY · month_portrait` 34.
 
@@ -559,7 +559,7 @@ One unit for each number, and the same numbers in this document, in the workbook
 ## M3 · The axis family catalogue (was §1)
 
 <!-- GENERATED:datamap:axes START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 14cba0759b9b). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash d665956904dd). Do not edit between the marks. -->
 
 133 axes: 122 live and 11 obsolete. An axis family is a class of archetypes: the smallest set of chart facts a field's content differs by. Its count is the number of variants that must exist. A compound is shown with `·` between its parts, and its id joins them with `_`.
 
@@ -1039,7 +1039,7 @@ In taxonomy order. A class of up to thirty members is listed whole. A larger cla
 ## M4 · The variables (was §3 to §6)
 
 <!-- GENERATED:datamap:variables START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 14cba0759b9b). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash d665956904dd). Do not edit between the marks. -->
 
 359 variables: one table a type, sorted by axis in the order of the catalogue. Dormant variables have a table of their own at the end, and 14 keys that hold no content follow them.
 
@@ -1246,7 +1246,7 @@ A short written label that changes with an axis: a name, a keyword, a term.
 | `code.AlmanacViews.CUE` | Word of a part of life in a period (Quiet, Open, Tested, Mixed) | `DOMAIN_STATE × 4` | 4 of 4 | live | station · 00_NAMED/DOMAIN_STATE/domain_states.json · candidates.cue (and 8 more homes, listed below) | SPECIAL_FAMILY |
 | `code.chaptersResolve.LAND_VERB` | Verb of a year's landing on a gate (Strikes, Grinds against, Wears at, Ties into, Joins, Repeats) | `EVENT_KIND × 6` | 6 of 6 | live | station · 00_NAMED/EVENT_KIND/event_kinds.json · candidates.land_verb (and 2 more homes, listed below) | SPECIAL_FAMILY |
 | `code.almanac.BOND_KIND` | Classical name of a landing, printed small beside its heading (六冲, 半合) | `EVENT_KIND × 6` | 8 of 8 (2 forms) | live | station · 00_NAMED/EVENT_KIND/event_kinds.json · candidates.sign_zh (and 8 more homes, listed below) | SPECIAL_FAMILY |
-| `code.almanac.RARITY` | How often a lead comes round (every 12 days, once a year, once in 12 years) | `LEAD_KIND × 12 (11 to write)` | 27 of 27 (3 forms by PERIOD) | live | station · 00_NAMED/LEAD_KIND/lead_kinds.json · candidates.rarity (and 2 more homes, listed below) | SPECIAL_FAMILY |
+| `code.almanac.RARITY` | How often a lead comes round (every 12 days, once a year, once in 12 years) | `LEAD_KIND × 12 (11 to write)` | 23 of 23 (3 forms by PERIOD) | live | station · 00_NAMED/LEAD_KIND/lead_kinds.json · candidates.rarity (and 2 more homes, listed below) | SPECIAL_FAMILY |
 | `code.compatMetrics.TIE_WORD` | The word of a tie between two branches (word), and its verb (verb) | `TIE × 7` | 14 of 14 (2 forms) | live | station · 00_NAMED/TIE/ties.json · candidates.tie (and 2 more homes, listed below) | SPECIAL_FAMILY |
 | `FUNCTION_METRICS.bars` | The measures of a function (name, ask line, persona, ends) | `FUNCTION_MEASURE × 15` | 50 of 50 (4 forms) | live | station · FUNCTION_METRICS/\*.json · candidates.bars |   |
 | `code.dayMetrics.labels` | Name of a day measure (Drive, Mood, Stamina, Intimacy, Instinct vs Intellect) and the two ends of the thread | `DAY_MEASURE × 5` | 7 of 7 (2 forms) | live | station · 00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json · candidates.labels (and 1 more home, listed below) | NEW_AXIS, SPECIAL_FAMILY |
@@ -1630,7 +1630,7 @@ These never change with the chart, so they are not variables. A page counts them
 ## M5 · The pages: index (was §9)
 
 <!-- GENERATED:datamap:pageindex START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 14cba0759b9b). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash d665956904dd). Do not edit between the marks. -->
 
 139 pages and 1,077 fields. The tables of every page, one row a field in the form `[UI Field] - [Var] - [AXIS] × [Count]`, are in the generated companion [REA_03A](REA_03A_Data_Variable_Map_Pages.md). They are a file of their own so that each document stays small enough for github.com to render. This index lists every page by area, then in the order of the source. A page id names a page template, not a numbered page: a reading whose page count changes with the chart is one template for each kind of page.
 
@@ -1783,7 +1783,7 @@ These never change with the chart, so they are not variables. A page counts them
 ## M6 · Obsolete (was §8)
 
 <!-- GENERATED:datamap:obsolete START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 14cba0759b9b). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash d665956904dd). Do not edit between the marks. -->
 
 273 rows: what the app holds and the new design does not use. Nothing here is deleted: the content stays where the row says it lives. Grouped by status. Reasons are quoted from the station as written. Nothing in this list is authored further until the owner rules on it.
 

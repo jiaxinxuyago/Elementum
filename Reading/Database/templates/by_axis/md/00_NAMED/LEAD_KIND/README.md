@@ -28,7 +28,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 | Variable | Name | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Lives today | Pages that draw it |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| [`code.almanac.RARITY`](../../../../by_variable/md/code.almanac.RARITY.md) | How often a lead comes round (every 12 days, once a year, once in 12 years) | text.vocab | LEAD_KIND × 12 (11 to write) | 3 | 1 | 27 | 27 | 0 | live | station: `00_NAMED/LEAD_KIND/lead_kinds.json`, key `rarity`. Also in: engine/almanac/index.js:47 RARITY (a phrase for each lead of a day, a month and a year, lines 48 to 50. The app reads this code copy until its B26 batch switches the screen.). engine/almanac/index.js:54 RARITY_EXACT (the two phrases of the exact return of a pillar, a month and a year) | almanac.day.sits.work.land, almanac.month.sits.work.land |
+| [`code.almanac.RARITY`](../../../../by_variable/md/code.almanac.RARITY.md) | How often a lead comes round (every 12 days, once a year, once in 12 years) | text.vocab | LEAD_KIND × 12 (11 to write) | 3 | 1 | 23 | 23 | 0 | live | station: `00_NAMED/LEAD_KIND/lead_kinds.json`, key `rarity`. Also in: engine/almanac/index.js:47 RARITY (a phrase for each lead of a day, a month and a year, lines 48 to 50. The app reads this code copy until its B26 batch switches the screen.). engine/almanac/index.js:54 RARITY_EXACT (the two phrases of the exact return of a pillar, a month and a year) | almanac.day.sits.work.land, almanac.month.sits.work.land |
 
 ## New since the Beta 1 design (1)
 

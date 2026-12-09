@@ -4,7 +4,7 @@
  "counts": {
   "variables": 282,
   "units": 8710,
-  "out_of_reach": 229
+  "out_of_reach": 233
  },
  "digest": "sha256:c6a933479605dfdd9854d2ec18a4b1cc5823a879a1c4a1196812307e2bc179f2",
  "variables": {
@@ -35535,6 +35535,32 @@
     "-",
     "金_金.friction",
     "clause",
+    "-"
+   ]
+  ],
+  "code.almanac.RARITY": [
+   [
+    "-",
+    "repeat",
+    "month",
+    "-"
+   ],
+   [
+    "-",
+    "repeat",
+    "year",
+    "-"
+   ],
+   [
+    "-",
+    "void",
+    "month",
+    "-"
+   ],
+   [
+    "-",
+    "void",
+    "year",
     "-"
    ]
   ],
