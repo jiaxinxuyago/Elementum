@@ -9870,14 +9870,7 @@
       "flag_note": {
         "SPECIAL_FAMILY": "LIFT: A computed outcome of a period read against the chart."
       },
-      "notes": "chaptersResolve.js holds the same five words. The five words are typed in two files. B26 S6 (8 December 2026): the words moved into the station file beside the card of LIFT (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/dashboard/almanac/almanacResolve.js, LIFT_WORD. B26 G2 (9 December 2026): chaptersResolve.js reads the content file through the loader, so its place has left source.also. Code places in other files are left, so the lock stays until their batches switch them. B26 G3 (9 December 2026): almanacResolve.js reads the word from the content file (liftWord). Its list LIFT_STEP holds the five members as keys. Life Chapters still reads its own copy.",
-      "lock_base": {
-        "00_NAMED/LIFT/lifts.json · word.Even": "8c29bf34483d",
-        "00_NAMED/LIFT/lifts.json · word[\"Leans against you\"]": "e8d12e68ca89",
-        "00_NAMED/LIFT/lifts.json · word[\"Leans with you\"]": "f9aa81e92b41",
-        "00_NAMED/LIFT/lifts.json · word[\"Lifts you\"]": "2747aa7d31d9",
-        "00_NAMED/LIFT/lifts.json · word[\"Weighs on you\"]": "2eb10637657a"
-      },
+      "notes": "chaptersResolve.js holds the same five words. The five words are typed in two files. B26 S6 (8 December 2026): the words moved into the station file beside the card of LIFT (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/dashboard/almanac/almanacResolve.js, LIFT_WORD. B26 G2 (9 December 2026): chaptersResolve.js reads the content file through the loader, so its place has left source.also. Code places in other files are left, so the lock stays until their batches switch them. B26 G3 (9 December 2026): almanacResolve.js reads the word from the content file (liftWord). Its list LIFT_STEP holds the five members as keys. Life Chapters still reads its own copy. B26 W1 (9 December 2026, the merge of wave 1): with G1, G2 and G3 in one stack no code place is left in source.also, so the lock base went with the last place and the words are editable in the md twin.",
       "engine_keys": [
         "components/dashboard/almanac/almanacResolve.js:80 LIFT_STEP (the five members of the LIFT axis in the order of the lift: the address of each word in the content file. A key of the resolver, never printed from here. By owner Q35 it stays in code.)"
       ]
@@ -10483,16 +10476,9 @@
       "flag_note": {
         "AXIS_CHANGED": "FAMILY: REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces. The code keys them five ways (K2_FUNCTIONS, FAMILY_FN, RELATION_LABELS, FN_OF_FAMILY, the chartDepth FAMILY map) and every page of the new design draws them as the five functions."
       },
-      "notes": "One id for the name of a function wherever a page prints it. content/k2.js K2_FUNCTIONS reads the five labels from the content file (B26 G1, 9 December 2026). The same five words also sit in journeyData.js FAMILY_FN, in engine/almanac/index.js FN_OF_FAMILY and as the keys of content/metrics.js FUNCTION_METRICS. B26 G3 (9 December 2026): the Almanac pages print a function name through the content file (almanacWords.js fnWord). The engine keeps the name as its key (engine_keys).",
+      "notes": "One id for the name of a function wherever a page prints it. content/k2.js K2_FUNCTIONS reads the five labels from the content file (B26 G1, 9 December 2026). The same five words also sit in journeyData.js FAMILY_FN, in engine/almanac/index.js FN_OF_FAMILY and as the keys of content/metrics.js FUNCTION_METRICS. B26 G3 (9 December 2026): the Almanac pages print a function name through the content file (almanacWords.js fnWord). The engine keeps the name as its key (engine_keys). B26 W1 (9 December 2026, the merge of wave 1): with G1, G2 and G3 in one stack no code place is left in source.also, so the lock base went with the last place and the words are editable in the md twin.",
       "proof": "content/k2.js:69 K2_FUNCTIONS holds the five keys and reads their labels from the content file. journeyData.js:788 fnLabelFor reads the label by the pair cell's function.primary and falls back to FAMILY_FN (journeyData.js:38), which holds the same five words.",
       "proposed_by": "2P1",
-      "lock_base": {
-        "FAMILY/core.json · function_label": "6ccaa6415b5e",
-        "FAMILY/drive.json · function_label": "64cff1319d2f",
-        "FAMILY/duty.json · function_label": "6be090825c99",
-        "FAMILY/root.json · function_label": "a765af77a8a7",
-        "FAMILY/voice.json · function_label": "c67415bcff32"
-      },
       "engine_keys": [
         "engine/almanac/index.js:39 FN_OF_FAMILY (the five function names by family. The engine keys a function by its name (the station key of a unit, the push code). A key of the engine: the Almanac prints the station word found by it (almanacWords.js fnWord). By owner Q35 it stays in code.)"
       ]
@@ -11196,20 +11182,13 @@
       ],
       "flags": [],
       "flag_note": {},
-      "notes": "One id for the name of an element wherever a page prints it. Builder 1 binds the same id. The same five words are spelled in several files (journeyData.js EL_NAME, BlueprintFigures.jsx NAME, depthResolve.js STEM_EL). The five names are held in three tables. B26 G2 (9 December 2026): journeyData.js reads the content file through the loader, so its place has left source.also. B26 G2 (9 December 2026): the list in contract/archetypeSchema.js is a list of keys that no screen prints, so its place moved from source.also to engine_keys (owner Q35), and the file is unchanged. Code places in other files are left, so the lock stays until their batches switch them. B26 G3 (9 December 2026): the Almanac pages print an element name through the content file (almanacWords.js elWord). The engine keeps the name as its key (engine_keys).",
+      "notes": "One id for the name of an element wherever a page prints it. Builder 1 binds the same id. The same five words are spelled in several files (journeyData.js EL_NAME, BlueprintFigures.jsx NAME, depthResolve.js STEM_EL). The five names are held in three tables. B26 G2 (9 December 2026): journeyData.js reads the content file through the loader, so its place has left source.also. B26 G2 (9 December 2026): the list in contract/archetypeSchema.js is a list of keys that no screen prints, so its place moved from source.also to engine_keys (owner Q35), and the file is unchanged. Code places in other files are left, so the lock stays until their batches switch them. B26 G3 (9 December 2026): the Almanac pages print an element name through the content file (almanacWords.js elWord). The engine keeps the name as its key (engine_keys). B26 W1 (9 December 2026, the merge of wave 1): with G1, G2 and G3 in one stack no code place is left in source.also, so the lock base went with the last place and the words are editable in the md twin.",
       "proof": "contract/archetypeSchema.js:52 ELEMENTS and engine/almanac/index.js:29 ELEMENTS hold the five names. BlueprintFigures.jsx:23 NAME prints them under the share figure. The chart carries the same words as the keys of chart.elements.",
       "proposed_by": "2P2",
       "engine_keys": [
         "contract/archetypeSchema.js:52 ELEMENTS (the list of the five names in the contract of the archetype fields. A key of the contract, printed by no screen from here. By owner Q35 it stays in code.)",
         "engine/calculator.js:32 STEM_ELEM (the element of each stem. The engine keys an element by its name (the chart, the mix, the colours). A key of the engine: the Almanac prints the station word found by it (almanacWords.js elWord). By owner Q35 it stays in code.)"
-      ],
-      "lock_base": {
-        "ELEMENT/earth.json · name": "b7c9b5ccd3e3",
-        "ELEMENT/fire.json · name": "c141faa80e43",
-        "ELEMENT/metal.json · name": "ecf783a585cb",
-        "ELEMENT/water.json · name": "7ca7dea90680",
-        "ELEMENT/wood.json · name": "731140284eac"
-      }
+      ]
     },
     {
       "id": "code.positions.DOMAIN_TAXONOMY",
@@ -11794,17 +11773,9 @@
       "flag_note": {
         "SPECIAL_FAMILY": "EVENT_KIND: Computed from a period's branch against the chart."
       },
-      "notes": "Slot: the gate name (code.positions.GATES). The six verbs are typed in two tables, one with a capital and one without. B26 S8 (8 December 2026): the words moved into the station file beside the card of EVENT_KIND (owner Q34), read from the code by script, never retyped. The second table holds the word in lower case: a reader of the station takes the word and lowers it. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/reading/chaptersResolve.js, LAND_VERB. B26 G2 (9 December 2026): chaptersResolve.js reads the content file through the loader, so its place has left source.also. Code places in other files are left, so the lock stays until their batches switch them. B26 G3 (9 December 2026): almanacResolve.js reads the verb from the content file and sets its first letter small (landVerb). Life Chapters still reads its own copy.",
+      "notes": "Slot: the gate name (code.positions.GATES). The six verbs are typed in two tables, one with a capital and one without. B26 S8 (8 December 2026): the words moved into the station file beside the card of EVENT_KIND (owner Q34), read from the code by script, never retyped. The second table holds the word in lower case: a reader of the station takes the word and lowers it. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/reading/chaptersResolve.js, LAND_VERB. B26 G2 (9 December 2026): chaptersResolve.js reads the content file through the loader, so its place has left source.also. Code places in other files are left, so the lock stays until their batches switch them. B26 G3 (9 December 2026): almanacResolve.js reads the verb from the content file and sets its first letter small (landVerb). Life Chapters still reads its own copy. B26 W1 (9 December 2026, the merge of wave 1): with G1, G2 and G3 in one stack no code place is left in source.also, so the lock base went with the last place and the words are editable in the md twin.",
       "proof": "chaptersResolve.js:34 LAND_VERB has six entries, one a kind of landing. Line 189 builds the label \"{verb} your {gate name}\".",
-      "proposed_by": "2P2",
-      "lock_base": {
-        "00_NAMED/EVENT_KIND/event_kinds.json · land_verb.bind": "6a0de88276df",
-        "00_NAMED/EVENT_KIND/event_kinds.json · land_verb.clash": "2b70b28d87cd",
-        "00_NAMED/EVENT_KIND/event_kinds.json · land_verb.frame": "49da3b2728bc",
-        "00_NAMED/EVENT_KIND/event_kinds.json · land_verb.harm": "33392949b84d",
-        "00_NAMED/EVENT_KIND/event_kinds.json · land_verb.punish": "b7f1e8c82be4",
-        "00_NAMED/EVENT_KIND/event_kinds.json · land_verb.repeat": "92ee0233f013"
-      }
+      "proposed_by": "2P2"
     },
     {
       "id": "code.chaptersResolve.brings",
