@@ -4,7 +4,10 @@
 // Hand made runs in a temp folder, the tool run on them, its exit code and its words read. Each test names the
 // finding of the check of L0 it holds (work/28/L0check/CHECK.md): M1 the control forgave a real difference, M2 a
 // route not walked was silent, M3 a kept job was read back with no check, S5 an empty run passed, S6 sizes passed
-// a dist whose files were not found. In npm run check.
+// a dist whose files were not found. And of its second check (CHECK2.md): a control that is no second walk of A's
+// bytes or of another scope is refused, the screens set aside are counted on the last line, a run with no record of
+// its capture logic is refused, CAPTURE_LOGIC is pinned to the sha1 of the walk code, a job with a route that stopped
+// or did not open is not read back. In npm run check.
 //   node tools/qa-words-same.selftest.mjs
 //   QWS_TOOL=<path to another qa-words-same.mjs> node tools/qa-words-same.selftest.mjs   (to hold an older tool)
 // ===================================================================
@@ -27,15 +30,18 @@ const test = (name, ok, r) => { n++; if (ok) { console.log(`  ✓ ${name}`); ret
 // a hand made run: screens by key, and the meta of a capture
 const KEY = 'c08|free|app-reading|';
 const scr = (key, text, extra = {}) => { const [c, t, r, steps] = key.split('|'); return [key, { case: c, tier: t, root: r, steps: steps ? steps.split(' > ') : [], depth: 0, route: r, leaf: null, screen: null, sheet: null, pages: [], text, labels: '', sig: sha(text), ...extra }]; };
-const mk = (name, screens, meta = {}) => { const d = path.join(TMP, name); fs.mkdirSync(d, { recursive: true }); fs.writeFileSync(path.join(d, 'screens.json'), JSON.stringify(Object.fromEntries(screens))); fs.writeFileSync(path.join(d, 'meta.json'), JSON.stringify({ tool: 'hand made', logic: 6, cases: ['c08'], tiers: ['free'], routes: ['app-reading'], depth: 1, deep: ['c08'], max_states: 120, untried_at_cap: {}, never_tapped: [], ...meta })); return d; };
+// (a folder named B is a walk of the batch's bytes, any other of main's: a control must be a second walk of A's bytes)
+const LOGIC = Number((/const CAPTURE_LOGIC = (\d+);/.exec(SRC) || [])[1]);
+const mk = (name, screens, meta = {}) => { const d = path.join(TMP, name); fs.mkdirSync(d, { recursive: true }); fs.writeFileSync(path.join(d, 'screens.json'), JSON.stringify(Object.fromEntries(screens))); const m = { tool: 'hand made', logic: LOGIC || 6, dist_digest: /\/B\d*$/.test(name) ? 'b'.repeat(40) : 'a'.repeat(40), cases: ['c08'], tiers: ['free'], routes: ['app-reading'], depth: 1, deep: ['c08'], max_states: 120, untried_at_cap: {}, never_tapped: [], ...meta }; for (const k of Object.keys(m)) if (m[k] === undefined) delete m[k]; fs.writeFileSync(path.join(d, 'meta.json'), JSON.stringify(m)); return d; };
 const OAK = 'YOUR READING\nYOU ARE\nThe Oak\nat 10:00'; const ELM = OAK.replace('Oak', 'Elm'); const OAK2 = OAK.replace('10:00', '10:01');
 const START = scr('c08|free|app-today|', 'TODAY'); const TWO = { routes: ['app-today', 'app-reading'] };
 
 console.log('M1. with a control, a real difference stands');
 {
-  const A = mk('m1a/A', [START, scr(KEY, OAK)], TWO); const B = mk('m1a/B', [START, scr(KEY, ELM)], TWO); const C = mk('m1a/C', [START], { routes: ['app-today'] });
+  const DEEP = 'c08|free|app-reading|button:Open#0';
+  const A = mk('m1a/A', [START, scr(KEY, 'READING'), scr(DEEP, OAK)], TWO); const B = mk('m1a/B', [START, scr(KEY, 'READING'), scr(DEEP, ELM)], TWO); const C = mk('m1a/C', [START, scr(KEY, 'READING')], TWO);
   const r = run('compare', A, B, '--control', C);
-  test('A reads The Oak, B reads The Elm, the control never met the screen: exit 1 and the screen named', r.code === 1 && /text differs:[\s\S]*c08\|free\|app-reading\|/.test(r.out) && !/✓ the same words/.test(r.out), r);
+  test('A reads The Oak, B reads The Elm, the control never met the screen: exit 1 and the screen named', r.code === 1 && /text differs:[\s\S]*c08\|free\|app-reading\|button:Open#0/.test(r.out) && !/✓/.test(r.out), r);
 }
 {
   const A = mk('m1b/A', [scr(KEY, OAK)]); const B = mk('m1b/B', [scr(KEY, ELM)]); const C = mk('m1b/C', [scr(KEY, OAK2)]);
@@ -46,6 +52,7 @@ console.log('M1. with a control, a real difference stands');
   const A = mk('m1c/A', [scr(KEY, OAK)]); const B = mk('m1c/B', [scr(KEY, OAK2)]); const C = mk('m1c/C', [scr(KEY, OAK2)]);
   const r = run('compare', A, B, '--control', C);
   test('B reads what the control reads (a clock line): set aside, exit 0, and printed by name with the three reads', r.code === 0 && /set aside[\s\S]*c08\|free\|app-reading\|: A "[^\n]*10:00[^\n]*B "[^\n]*10:01[^\n]*control "[^\n]*10:01/.test(r.out), r);
+  test('and the last line is no bare tick: it counts the screen set aside and says to read it', /✓ BUT READ: 1 screens set aside as the walk's own noise \(1 that differ, 0 only in A, 0 only in B\)/.test(r.out) && !/\n✓ the same words/.test(r.out), r);
 }
 {
   const X = scr('c08|free|app-reading|button:More#0', 'MORE');
@@ -95,9 +102,74 @@ else {
     test('a job walked with other routes is walked again', /c08 free: walked again[^\n]*other routes/.test(r.out), r);
     r = run(...args, '--max-states', '200');
     test('a job walked with another cap is walked again', /c08 free: walked again[^\n]*max states/.test(r.out), r);
+    // CHECK2 6: a job with a route that stopped or did not open is no finished walk
+    const jobWith = (info) => fs.writeFileSync(jf, JSON.stringify({ record: want, screens: Object.fromEntries([scr('c08|free|app-today|', 'TODAY')]), info, log: [], timeouts: 0 }));
+    jobWith({ 'c08|free|app-day': { screens: 0, untried: 0, never: [], not_opened: 'it does not show "DAY"' } }); r = run(...args);
+    test('a kept job with a route that did not open is walked again', /c08 free: walked again[^\n]*not a finished walk[^\n]*app-day did not open/.test(r.out) && /0 cases and tiers read back, 1 to walk/.test(r.out), r);
+    jobWith({ 'c08|free|app-day': { screens: 3, untried: 0, never: [], stopped: 'Error: page crashed' } }); r = run(...args);
+    test('a kept job with a route whose walk stopped is walked again', /c08 free: walked again[^\n]*not a finished walk[^\n]*app-day stopped/.test(r.out), r);
+    // CHECK2 5: the plan names the tool that walked a job
+    fs.writeFileSync(jf, JSON.stringify({ record: { ...want, tool_sha1: 'f'.repeat(40), taken: '2026-12-09T00:00:00.000Z' }, screens: Object.fromEntries([scr('c08|free|app-today|', 'TODAY'), scr('c08|free|app-day|', 'DAY')]), info: {}, log: [], timeouts: 0 })); r = run(...args);
+    test('a job walked by another tool of the same capture logic is read back, and the plan names that tool', /c08 free: read back from jobs\/[^\n]*by the tool ffffffff, NOT this tool/.test(r.out), r);
+    job(want);
     fs.writeFileSync(path.join(dist, 'assets', 'a.js'), 'export const a = 2;'); r = run(...args);
     test('the dist rebuilt into the same folder (one byte moved): the kept job is walked again', /c08 free: walked again[^\n]*another dist/.test(r.out) && /0 cases and tiers read back, 1 to walk/.test(r.out), r);
   }
+}
+
+console.log('CHECK2 1 and 2. a control that is no second walk of A\'s bytes with A\'s scope is refused');
+{
+  const A = mk('c1/A', [scr(KEY, OAK)]); const B = mk('c1/B', [scr(KEY, ELM)]);
+  let r = run('compare', A, B, '--control', mk('c1/B2', [scr(KEY, ELM)]));
+  test('the control is a walk of B\'s bytes: refused, Oak against Elm stands, exit 1', r.code === 1 && /the control is refused[^\n]*other bytes than A/.test(r.out) && /text differs:[\s\S]*The Elm/.test(r.out) && !/✓/.test(r.out), r);
+  r = run('compare', A, B, '--control', B);
+  test('the folder of B given as the control: refused, exit 1', r.code === 1 && /the control is refused/.test(r.out) && !/✓/.test(r.out), r);
+  r = run('compare', A, B, '--control', mk('c1/C0', [scr(KEY, ELM)], { dist_digest: undefined }));
+  test('a control with no digest of its dist: refused, exit 1', r.code === 1 && /the control is refused[^\n]*holds no digest/.test(r.out) && !/✓/.test(r.out), r);
+  r = run('compare', A, mk('c1/A2', [scr(KEY, OAK)]), '--control', A);
+  test('the folder of A given as the control: refused even when the words agree', r.code === 1 && /the control is refused[^\n]*folder of A itself/.test(r.out), r);
+  const X = scr('c08|free|app-reading|button:More#0', 'MORE');
+  const A3 = mk('c2/A', [scr(KEY, OAK), X]); const B3 = mk('c2/B', [scr(KEY, OAK)]);
+  r = run('compare', A3, B3, '--control', mk('c2/C', [scr(KEY, OAK)], { max_states: 1 }));
+  test('a control walked with a smaller cap lacks the screen B lost: refused, the lost screen stands, exit 1', r.code === 1 && /the control is refused[^\n]*another scope/.test(r.out) && /only in A:[\s\S]*button:More#0/.test(r.out), r);
+  r = run('compare', A3, B3, '--control', mk('c2/C2', [scr(KEY, OAK)], { routes: ['app-reading', 'app-today'] }));
+  test('a control walked with other routes: refused, exit 1', r.code === 1 && /the control is refused[^\n]*another scope/.test(r.out), r);
+  r = run('compare', A3, B3, '--control', mk('c2/C3', [scr(KEY, OAK)]));
+  test('a true control (A\'s bytes, A\'s scope) that lost the screen too: set aside, exit 0, counted on the last line', r.code === 0 && /✓ BUT READ: 1 screens set aside[^\n]*0 that differ, 1 only in A, 0 only in B/.test(r.out), r);
+}
+
+console.log('CHECK2 4. a run with no record of its capture logic is not held against another');
+{
+  const A = mk('c4/A', [scr(KEY, OAK)]); const O = mk('c4/O', [scr(KEY, OAK)], { logic: undefined });
+  let r = run('compare', A, O);
+  test('the words agree, one run holds no record of its capture logic: exit 1', r.code === 1 && /holds no record of the capture logic/.test(r.out) && !/✓/.test(r.out), r);
+  r = run('compare', A, O, '--allow-no-record');
+  test('--allow-no-record holds it, with a loud line and a last line that says it is no proof', r.code === 0 && /⚠⚠ --allow-no-record[^\n]*NO RECORD/.test(r.out) && /✓[^\n]*--allow-no-record: NOT a proof/.test(r.out), r);
+}
+
+console.log('CHECK2 5. CAPTURE_LOGIC is held to the code that walks');
+{
+  // The sha1 of the walk code (the text between the tool's "walk code" marks) for each capture logic number. When the
+  // walk code changes: bump CAPTURE_LOGIC in the tool, and add the new number with the new sha1 here. Never change
+  // the sha1 of a number that has walked.
+  const PINS = { 6: 'e8c64dbd519d7b23a8975a21d288e5dea13f28e5' };
+  const parts = [...SRC.matchAll(/^ *\/\/ ── walk code: begin[^\n]*\n([\s\S]*?)^ *\/\/ ── walk code: end ──\n/gm)].map((m) => m[1]);
+  const got = parts.length ? crypto.createHash('sha1').update(parts.join('')).digest('hex') : null;
+  test('the tool marks its walk code (four parts: the cases, the starts, the page library, the walking functions of capture)', parts.length === 4 && /const CASES = /.test(parts[0]) && /const SCRIPTED = /.test(parts[1]) && /const PAGE_LIB = /.test(parts[2]) && /async function walkRoute/.test(parts[3]) && /async function settle/.test(parts[3]));
+  test(`CAPTURE_LOGIC ${LOGIC} is pinned, and the walk code has the sha1 pinned for it (${String(got).slice(0, 12)})`, Boolean(PINS[LOGIC]) && got === PINS[LOGIC], { code: '-', out: PINS[LOGIC] ? `the walk code changed (sha1 ${got}) and CAPTURE_LOGIC is still ${LOGIC}.\nBump CAPTURE_LOGIC in tools/qa-words-same.mjs and pin the new number with this sha1 in PINS of the self test.\nKept jobs of the old walk are then walked again, as they must be.` : `CAPTURE_LOGIC ${LOGIC} has no pin: add it to PINS with the sha1 ${got}` });
+  // the taps never made (S4), held by its own words: the list and its rule are read from the walk code
+  const never = (() => { try { const a = /const NEVER = (\/.*\/i);/.exec(SRC)[1]; const b = /const never = (\(full\) => .*);/.exec(SRC)[1]; return new Function(`const NEVER = ${a}; return ${b};`)(); } catch { return null; } })();
+  if (!never) test('the never list can be read from the tool', false);
+  else {
+    const yes = ['Sign out', 'Delete my account', 'Send reset link', 'Send the email again', 'Continue to checkout', 'Share to TikTok', 'Copy link', 'Save image', 'Restore purchase', '$9.99 a month', 'Founding pass · ¥68'];
+    const no = ['Continue', 'Your life chapters', 'Payment and plans', 'The reset of a season begins here, and the old order gives way to it', 'x'.repeat(30) + ' send ' + 'x'.repeat(30), 'Resend', 'Forgetful by nature'];
+    test(`the never list keeps these labels from a tap: ${yes.join(', ')}`, yes.every((x) => never(x)), { code: '-', out: `tapped: ${yes.filter((x) => !never(x)).join(', ')}` });
+    test('and not a label that holds such a word inside another word, a reading line longer than a button, or a plain button', no.every((x) => !never(x)), { code: '-', out: `never tapped: ${no.filter((x) => never(x)).join(', ')}` });
+    test('known and left: a line of 60 characters at most that holds such a word is still never tapped (the capture names it in its log)', never('The reset of a season begins here'));
+  }
+  // placeholders, field values and the clearing of sessionStorage are read in a page: they stand in the walk code,
+  // so the pin above turns red when any of them is taken out with no bump
+  test('placeholders, field values and the clearing of sessionStorage stand in the walk code the pin holds', /\[placeholder\]/.test(parts[2] || '') && /labels\.push\(`value=/.test(parts[2] || '') && /sessionStorage\.clear\(\)/.test(parts[3] || ''));
 }
 
 console.log('S5. an empty or broken run does not pass');
@@ -108,7 +180,7 @@ console.log('S5. an empty or broken run does not pass');
   const C = mk('s5/C', [scr(KEY, OAK)], { routes: ['app-reading'] }); const D = mk('s5/D', [scr('c13|free|app-reading|', OAK)], { cases: ['c13'] });
   r = run('compare', C, D);
   test('compare of two runs with no screen in common: exit 1', r.code === 1, r);
-  const L5 = mk('s5/L5', [scr(KEY, OAK)], { logic: 5 }); r = run('compare', C, L5);
+  const L5 = mk('s5/L5', [scr(KEY, OAK)], { logic: (LOGIC || 6) - 1 }); r = run('compare', C, L5);
   test('compare of runs of different capture logic: exit 1', r.code === 1 && /different capture logic/.test(r.out), r);
   r = run('compare', C, mk('s5/C2', [scr(KEY, OAK)]));
   test('and two sound runs with the same words pass, the last line naming the scope', r.code === 0 && /✓ the same words on the scope walked, and on nothing else: c08 as free, 1 routes, 1 screens/.test(r.out), r);

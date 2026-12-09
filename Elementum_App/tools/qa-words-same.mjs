@@ -30,9 +30,11 @@
 //   · a route asked for that cannot be opened, a walk that stops on an error and a screen read too early each
 //     end the capture with exit 1 and are named in meta.json and on the last lines.
 //   · jobs: each case and tier is kept in <out>/jobs/ with a record of what it was walked on (the capture logic
-//     version CAPTURE_LOGIC, the digest of the dist, the routes, the depth, the cap). The same command run again
-//     reads a job back only when every part of the record matches, and says which jobs it read back and which it
-//     walked. A job with no record is walked again. --dry prints that plan and starts no browser.
+//     version CAPTURE_LOGIC, the digest of the dist, the routes, the depth, the cap, the sha1 of the tool that
+//     walked). The same command run again reads a job back only when every part of the record matches, and says
+//     which jobs it read back (and which tool walked each) and which it walked. A job with no record is walked
+//     again. A job with a route that stopped or did not open is not kept, and one kept by an older tool is not
+//     read back: the same command walks it again. --dry prints that plan and starts no browser.
 //   · at each screen: the visible text of the page, every aria-label, alt, title and placeholder on screen, the
 //     value a field holds, the address, the
 //     reader (data-leaf), the pages of the map whose test (pages.json signal.test) the screen meets, and a
@@ -52,9 +54,12 @@
 //     fails too. With --control C (a second walk of A's bytes) a difference is set aside as the walk's own noise
 //     only when the control holds that screen AND B reads on it what the control reads. A screen only in one run
 //     is set aside only when the control shows the presence B shows. Every screen set aside is printed by name
-//     with the three reads. Every other difference stands.
+//     with the three reads and counted on the last line, which then is no bare tick. Every other difference
+//     stands. The control must be a second walk of A's bytes (the same dist digest) with A's scope: any other
+//     control is refused and the compare fails.
 //   · a run that is not sound fails the compare: a route asked for that holds no screen, a walk that stopped, a
-//     screen read too early, runs of different capture logic, two runs with no screen in common.
+//     screen read too early, runs of different capture logic, a run with no record of its capture logic (unless
+//     --allow-no-record, which says on the last line that it is no proof), two runs with no screen in common.
 //   · pixels are read, not gated (work/28/MERGE.md): each screenshot of B against A's, the count of pixels that
 //     differ, the share of the frame and the box that holds them, the largest first (--lines <n>|all).
 //   · always printed for each run: the dist digest and capture logic, the taps the cap left untried by route, the
@@ -85,6 +90,7 @@
 //        [--tiers free,seeker,advisor] [--routes <id,id>] [--depth 1] [--deep quick|all|none|<id,id>]
 //        [--shots quick|all|none] [--max-states 120] [--par 2] [--label x] [--dry]
 //   node tools/qa-words-same.mjs compare <dirA> <dirB> [--control <dirC>] [--vars <id,id>] [--pages <id,id>] [--lines <n>|all]
+//        [--allow-no-record]
 //   node tools/qa-words-same.mjs check <dir>
 //   node tools/qa-words-same.mjs sizes <dist> [--no-content-yet]
 //   (--base <url> in place of --dist walks a server already running: its jobs are never read back. --cases quick:
@@ -114,10 +120,11 @@ const pos = []; const opt = {};
 for (let i = 0; i < rest.length; i++) { if (rest[i].startsWith('--')) { const k = rest[i].slice(2); const v = rest[i + 1] && !rest[i + 1].startsWith('--') ? rest[++i] : true; opt[k] = v; } else pos.push(rest[i]); }
 const list = (v) => (typeof v === 'string' ? v.split(',').map((s) => s.trim()).filter(Boolean) : null);
 const USAGE = 'usage: node tools/qa-words-same.mjs capture --dist <dist> --out <dir> [--port 5280] [--cases all|quick|<id,...>] [--tiers free,seeker,advisor] [--routes <id,...>] [--depth 1] [--deep quick|all|none|<id,...>] [--shots quick|all|none] [--max-states 120] [--par 2] [--label x] [--dry]\n'
-  + '       node tools/qa-words-same.mjs compare <dirA> <dirB> [--control <dirC>] [--vars <id,...>] [--pages <id,...>] [--lines <n>|all]\n'
+  + '       node tools/qa-words-same.mjs compare <dirA> <dirB> [--control <dirC>] [--vars <id,...>] [--pages <id,...>] [--lines <n>|all] [--allow-no-record]\n'
   + '       node tools/qa-words-same.mjs check <dir>\n'
   + '       node tools/qa-words-same.mjs sizes <dist> [--no-content-yet]';
 
+// ── walk code: begin (hashed by the self test against CAPTURE_LOGIC) ──
 // ── the cases: invented births only (never the real birth the rules name) ──
 const BASE_BIRTH = { hourWindow: null, hourUnknown: false, location: 'Beijing', polarity: null, notifyOn: true, notifyHour: 8, notifyMinute: 0, notifyMeridiem: 'AM' };
 const DAY = '2026-12-07';
@@ -153,11 +160,16 @@ const CASES = [
 ].map(([id, birth, day = DAY]) => ({ id, birth: { ...BASE_BIRTH, ...birth }, day }));
 const QUICK = ['c08', 'c13', 'nohour', 'y丁未'];
 const TIERS = ['free', 'seeker', 'advisor'];
+// ── walk code: end ──
 
 // ── the capture logic version ──
 // BUMP THIS BY HAND whenever a change makes a walk meet, tap, wait for or read anything another way (the taps never
 // made, the waits, what is read into a screen, the scripted starts, the cap). A kept job (jobs/) is read back only
 // when its record holds this number, the digest of the dist it was walked on and the scope it was walked with.
+// A forgotten bump does not pass: the code that walks stands between the two "walk code" marks (the cases, the
+// starts, the page library, and the walking functions of capture), and tools/qa-words-same.selftest.mjs holds its
+// sha1 against this number. When that code changes, npm run check is red until the number is bumped and the new
+// sha1 pinned there. The keeping of jobs, compare, check and sizes stand outside the marks.
 // 6: part 6 (placeholders and input values read, the never list on whole labels, sessionStorage cleared, scripted
 //    starts for the dev friend flow, the Day Master change note and the Welcome to Seeker screen).
 const CAPTURE_LOGIC = 6;
@@ -180,6 +192,7 @@ const wordsIn = (S, k) => { const r = S[k]; const f = r && r.same_as ? S[r.same_
 const heldNav = (S, k) => { const r = S[k]; if (!r) return false; if (r.held) return true; if (!r.left_route || !(r.steps || []).length) return false; const w = wordsIn(S, k); return w != null && w === wordsIn(S, `${r.case}|${r.tier}|${r.root}|${r.steps.slice(0, -1).join(' > ')}`); };
 // the screens of a set that were read too early (on the loading screen, or with a navigation still held)
 const tooEarly = (S) => Object.keys(S).filter((k) => midLoad(S[k]) || heldNav(S, k));
+// ── walk code: begin (hashed by the self test against CAPTURE_LOGIC) ──
 const ONE_CASE = new Set(['app-codex', 'compat-friends']);
 // Starts that are no route of their own. Each opens `route`, then:
 //   loop      taps tried in order until the address leaves the route (the friend's birth steps with their defaults: the
@@ -202,6 +215,7 @@ const FIRST_RUN = new Set(['welcome', 'step1', 'step2', 'step3', 'step4', 'step4
 // the routes one case at one tier walks, of the routes asked (the first-run routes read no chart and no tier: the first
 // case at the first tier walks them. The Codex and the friend's birth steps read no chart: the first case walks them)
 const routesOfJob = (routes, ci, ti) => routes.filter((r) => (FIRST_RUN.has(r) ? ci === 0 && ti === 0 : ONE_CASE.has(r) ? ci === 0 : true));
+// ── walk code: end ──
 
 // ── the map: pages and the variables on them ──
 const DATAMAP = path.join(ROOT, 'Reading', 'Database', 'datamap');
@@ -234,6 +248,7 @@ function serve(dir, port) {
   });
 }
 
+// ── walk code: begin (hashed by the self test against CAPTURE_LOGIC) ──
 // ── in the page ─────────────────────────────────────────────────────
 // Seen as a reader sees it: rendered, not in a screen that is not the active one, not a probe the readers measure with.
 const PAGE_LIB = (FALLBACK_WORDS) => {
@@ -347,6 +362,8 @@ const PAGE_LIB = (FALLBACK_WORDS) => {
   document.addEventListener('DOMContentLoaded', () => { const st = document.createElement('style'); st.textContent = '[data-devbar]{display:none!important}'; document.head.appendChild(st); });
 };
 
+// ── walk code: end ──
+
 // ── capture ────────────────────────────────────────────────────────
 // the scope of a capture, from its flags
 function scopeOf() {
@@ -364,6 +381,8 @@ function scopeOf() {
 }
 // What a kept job must have been walked with to be read back: this capture logic, these bytes, this scope.
 const jobRecord = (sc, dist, c, tier, rs) => ({ logic: CAPTURE_LOGIC, dist: dist ? dist.digest : null, case: c.id, tier, day: c.day, birth: sha(JSON.stringify(c.birth)), routes: rs, depth: sc.deep.has(c.id) ? sc.depth + 1 : sc.depth, max_states: sc.maxStates, shots: sc.shotCases.has(c.id) });
+// the routes of a job that did not open or whose walk stopped, in words: such a job is no finished walk
+const brokenRoutes = (info) => Object.entries(info || {}).filter(([, v]) => v && (v.stopped || v.not_opened)).map(([k, v]) => `${k} ${v.stopped ? `stopped (${v.stopped})` : `did not open (${v.not_opened})`}`);
 // why a kept job cannot be read back (null: it can)
 function whyNotReadBack(j, want) {
   const r = j && j.record;
@@ -375,6 +394,8 @@ function whyNotReadBack(j, want) {
   if (JSON.stringify(r.routes) !== JSON.stringify(want.routes)) return `it was walked with other routes (${(r.routes || []).length} then, ${want.routes.length} now)`;
   const early = tooEarly(j.screens || {}).length;
   if (early) return `it holds ${early} screens read too early`;
+  const broken = brokenRoutes(j.info);
+  if (broken.length) return `it is not a finished walk: ${broken.join('. ')}`;
   return null;
 }
 // What is wrong with a walked capture, from its screens and its meta (the end of a capture, compare and check use it):
@@ -382,8 +403,10 @@ function whyNotReadBack(j, want) {
 function faultsOf(screens, meta) {
   const out = [];
   const n = {}; for (const k of Object.keys(screens)) { const [c, t, r] = k.split('|'); n[`${c}|${t}|${r}`] = (n[`${c}|${t}|${r}`] || 0) + 1; }
-  const absent = new Set((meta.not_reachable || []).map((x) => x.route));
-  (meta.cases || []).forEach((c, ci) => (meta.tiers || []).forEach((t, ti) => { for (const r of routesOfJob(meta.routes || [], ci, ti)) if (!n[`${c}|${t}|${r}`] && !absent.has(r)) out.push(`${c}|${t}|${r}: asked for and not walked (0 screens)`); }));
+  // a start a build cannot have (an optional scripted start), for the jobs that met it absent (every job, where a
+  // capture of part 6 did not record which)
+  const absent = (c, t, r) => (meta.not_reachable || []).some((x) => x.route === r && (!x.jobs || x.jobs.includes(`${c}|${t}`)));
+  (meta.cases || []).forEach((c, ci) => (meta.tiers || []).forEach((t, ti) => { for (const r of routesOfJob(meta.routes || [], ci, ti)) if (!n[`${c}|${t}|${r}`] && !absent(c, t, r)) out.push(`${c}|${t}|${r}: asked for and not walked (0 screens)`); }));
   for (const s of meta.stopped || []) out.push(`${s.job}: the walk stopped: ${s.why}`);
   const early = tooEarly(screens); if (early.length) out.push(`${early.length} screens read too early (the app still showed its loading screen, or a navigation was still held). First: ${early[0]}`);
   if (!Object.keys(screens).length) out.push('the run holds no screen');
@@ -405,6 +428,7 @@ async function capture() {
   const screens = {}; const log = []; const t0 = Date.now(); const info = {};
   const say = (s) => { log.push(s); if (opt.verbose) console.log(s); };
   let timeouts = 0; let done = 0; let total = 0; const readBack = []; const walked = []; const plan = [];
+  const THIS_TOOL = sha(fs.readFileSync(fileURLToPath(import.meta.url))); const walkedBy = {};   // tool sha1 -> the jobs it walked
   for (let i = jobs.length - 1; i >= 0; i--) {
     const [c, tier, rs] = jobs[i]; const f = jobFile(c, tier); const name = `${c.id} ${tier}`;
     if (opt.dry) plan.unshift(`      a job of ${name} is read back when its record is ${JSON.stringify(jobRecord(sc, dist, c, tier, rs))}`);
@@ -412,11 +436,12 @@ async function capture() {
     let j = null; try { j = JSON.parse(fs.readFileSync(f, 'utf8')); } catch { /* not JSON: walked again */ }
     const why = j ? whyNotReadBack(j, jobRecord(sc, dist, c, tier, rs)) : 'its file is not JSON';
     if (why) { plan.unshift(`  ${name}: walked again, the kept job is not read back: ${why}`); continue; }
-    plan.unshift(`  ${name}: read back from jobs/ (${Object.keys(j.screens).length} screens, walked ${j.record.taken || 'at a time not recorded'})`);
+    const by = j.record.tool_sha1 || 'not recorded'; (walkedBy[by] ||= []).unshift(name);
+    plan.unshift(`  ${name}: read back from jobs/ (${Object.keys(j.screens).length} screens, walked ${j.record.taken || 'at a time not recorded'} by the tool ${by.slice(0, 8)}${by === THIS_TOOL ? '' : `, NOT this tool (${THIS_TOOL.slice(0, 8)}): the same capture logic ${CAPTURE_LOGIC}, which the self test holds to the walk code`})`);
     Object.assign(screens, j.screens); log.push(...(j.log || [])); timeouts += j.timeouts || 0; Object.assign(info, j.info || {});
     jobs.splice(i, 1); readBack.unshift(name); done++; total += Object.keys(j.screens).length;
   }
-  console.log(`dist ${opt.dist ? `${path.resolve(opt.dist)} (digest ${dist.digest.slice(0, 12)}, ${dist.files} files)` : `none: the server at ${opt.base}`}, capture logic ${CAPTURE_LOGIC}`);
+  console.log(`dist ${opt.dist ? `${path.resolve(opt.dist)} (digest ${dist.digest.slice(0, 12)}, ${dist.files} files)` : `none: the server at ${opt.base}`}, capture logic ${CAPTURE_LOGIC}, this tool ${THIS_TOOL.slice(0, 8)}`);
   console.log(`${readBack.length} cases and tiers read back, ${jobs.length} to walk:`); for (const l of plan) console.log(l);
   for (const l of plan) log.push(`plan:${l}`);
   if (opt.dry) { console.log('--dry: nothing walked, no browser started'); return; }
@@ -429,6 +454,7 @@ async function capture() {
   const par = Math.min(2, Number(opt.par) || 2);   // two pages at most: the machine's rule (work/RULES_FOR_BUILDERS.md)
   const browser = await launchBrowser({ args: ['--no-sandbox', '--font-render-hinting=none', '--disable-lcd-text'] });
 
+  // ── walk code: begin (hashed by the self test against CAPTURE_LOGIC) ──
   async function context(c, tier) {
     const signedIn = tier !== 'free';
     const UID = '00000000-0000-4000-8000-0000000000b6';
@@ -653,6 +679,7 @@ async function capture() {
     if (errs.length) { say(`${pre}: page errors: ${[...new Set(errs)].join(' | ')}`); errs.length = 0; }
     return n;
   }
+  // ── walk code: end ──
 
   await Promise.all(Array.from({ length: par }, async () => {
     while (jobs.length) {
@@ -667,8 +694,12 @@ async function capture() {
         const places = new Set();
         for (const r of rs) await walkRoute(P, c, tier, r, seen, places, errs);
         const bad = tooEarly(Object.fromEntries(mine())).length;
-        // kept in jobs/ with the record of what it was walked on, unless a screen was read too early
-        if (!bad) fs.writeFileSync(jobFile(c, tier), JSON.stringify({ record: { ...jobRecord(sc, dist, c, tier, rs), tool_sha1: sha(fs.readFileSync(fileURLToPath(import.meta.url))), taken: new Date().toISOString() }, screens: Object.fromEntries(mine()), info: Object.fromEntries(Object.entries(info).filter(([k]) => k.startsWith(own))), log: log.filter((l) => l.startsWith(own)), timeouts: tmo.get(page) || 0 }));
+        const ownInfo = Object.fromEntries(Object.entries(info).filter(([k]) => k.startsWith(own)));
+        // Kept in jobs/ with the record of what it was walked on, unless a screen was read too early. A job with a
+        // route that stopped or did not open is no finished walk: it is not kept, so the same command walks it again.
+        const broken = brokenRoutes(ownInfo);
+        if (broken.length) { try { fs.rmSync(jobFile(c, tier), { force: true }); } catch { /* none kept */ } console.log(`  ✗ ${c.id} ${tier}: not kept in jobs/ (${broken.length} routes stopped or did not open): the same command walks it again`); }
+        else if (!bad) fs.writeFileSync(jobFile(c, tier), JSON.stringify({ record: { ...jobRecord(sc, dist, c, tier, rs), tool_sha1: THIS_TOOL, taken: new Date().toISOString() }, screens: Object.fromEntries(mine()), info: ownInfo, log: log.filter((l) => l.startsWith(own)), timeouts: tmo.get(page) || 0 }));
         await ctx.close();
         if (!bad) break;
         if (turn === 1) {
@@ -678,7 +709,7 @@ async function capture() {
           for (let i = log.length - 1; i >= 0; i--) if (log[i].startsWith(own)) log.splice(i, 1);
         } else console.log(`  ✗ ${c.id} ${tier}: ${bad} screens read too early in two walks, not kept in jobs/`);
       }
-      total += mine().length; done++; walked.push(`${c.id} ${tier}`);
+      total += mine().length; done++; walked.push(`${c.id} ${tier}`); (walkedBy[THIS_TOOL] ||= []).push(`${c.id} ${tier}`);
       console.log(`  ${c.id} ${tier}: ${done} of ${cases.length * tiers.length} walked, ${total} screens, ${Math.round((Date.now() - t0) / 1000)} s`);
     }
   }));
@@ -687,12 +718,13 @@ async function capture() {
   // what became of each route
   const of = (f) => Object.entries(info).filter(([, v]) => f(v));
   const meta = {
-    tool: 'tools/qa-words-same.mjs', tool_sha1: sha(fs.readFileSync(fileURLToPath(import.meta.url))), logic: CAPTURE_LOGIC, label: opt.label || null,
+    // tool_sha1: the tool that WALKED the jobs ('mixed' when more than one did: walked_by names each). written_by: this tool.
+    tool: 'tools/qa-words-same.mjs', tool_sha1: Object.keys(walkedBy).length === 1 ? Object.keys(walkedBy)[0] : Object.keys(walkedBy).length ? 'mixed' : THIS_TOOL, walked_by: walkedBy, written_by: THIS_TOOL, logic: CAPTURE_LOGIC, label: opt.label || null,
     dist: opt.dist ? path.resolve(opt.dist) : null, dist_digest: dist ? dist.digest : null, base,
     cases: cases.map((c) => c.id), tiers, routes, depth, deep: [...deep], shots: [...shotCases], max_states: maxStates,
     read_back: readBack, walked, screens: Object.keys(screens).length, read_too_early: tooEarly(screens).length,
     not_opened: of((v) => v.not_opened).map(([k, v]) => ({ job: k, why: v.not_opened })),
-    not_reachable: [...new Set(of((v) => v.absent).map(([k]) => k.split('|')[2]))].map((r) => ({ route: r, why: SCRIPTED[r].optional })),
+    not_reachable: [...new Set(of((v) => v.absent).map(([k]) => k.split('|')[2]))].map((r) => ({ route: r, why: SCRIPTED[r].optional, jobs: of((v) => v.absent).filter(([k]) => k.split('|')[2] === r).map(([k]) => k.split('|').slice(0, 2).join('|')) })),
     stopped: of((v) => v.stopped).map(([k, v]) => ({ job: k, why: v.stopped })),
     untried_at_cap: Object.fromEntries(of((v) => v.untried).map(([k, v]) => [k, v.untried])),
     never_tapped: [...new Set(Object.values(info).flatMap((v) => v.never || []))].sort(),
@@ -740,20 +772,36 @@ const loadRun = (d) => { const f = path.join(d, 'screens.json'); const screens =
 async function compare() {
   const [a, b] = pos; if (!a || !b) { console.log(USAGE); process.exit(2); }
   const RA = loadRun(a); const RB = loadRun(b); const RC = opt.control ? loadRun(opt.control) : null;
-  const A = { ...RA.screens }; const B = { ...RB.screens }; const C = RC ? { ...RC.screens } : null;
-  const FULL = new Map([[A, RA.screens], [B, RB.screens], ...(C ? [[C, RC.screens]] : [])]);   // a screen met again points at its first meeting, kept whole
   const ma = RA.meta; const mb = RB.meta;
   const lines = []; const fails = [];
+  const scope = (m) => JSON.stringify([m.cases, m.tiers, m.routes, m.depth, m.deep, m.max_states]);
+  // The control is a measure of the walk's own noise only when it is a second walk of A's bytes with A's scope. A
+  // walk of other bytes (B's own folder, a walk of B's build), a control with no digest, and a control of another
+  // scope (fewer routes, another cap: it lacks screens for that reason alone) are refused: the compare fails, and
+  // nothing is set aside on their word.
+  let controlRefused = null;
+  if (RC) {
+    if (!RC.meta.dist_digest || !ma.dist_digest) controlRefused = `${!RC.meta.dist_digest ? 'the control' : 'A'} holds no digest of the dist it was walked on, so the control cannot be shown to be a second walk of A's bytes`;
+    else if (RC.meta.dist_digest !== ma.dist_digest) controlRefused = `the control was walked on other bytes than A (dist digest ${RC.meta.dist_digest.slice(0, 12)}, A ${ma.dist_digest.slice(0, 12)}${RC.meta.dist_digest === mb.dist_digest ? ': they are B\'s bytes' : ''})`;
+    else if (scope(RC.meta) !== scope(ma)) controlRefused = 'the control was walked with another scope than A (cases, tiers, routes, depth, deep or the cap), so a screen it lacks says nothing';
+    else if (path.resolve(opt.control) === path.resolve(a) || path.resolve(opt.control) === path.resolve(b)) controlRefused = `the control is the folder of ${path.resolve(opt.control) === path.resolve(a) ? 'A' : 'B'} itself, not a second walk`;
+    if (controlRefused) fails.push(`the control is refused, nothing is set aside as noise: ${controlRefused}`);
+  }
+  const A = { ...RA.screens }; const B = { ...RB.screens }; const C = RC && !controlRefused ? { ...RC.screens } : null;
+  const FULL = new Map([[A, RA.screens], [B, RB.screens], ...(C ? [[C, RC.screens]] : [])]);   // a screen met again points at its first meeting, kept whole
   const maxLines = opt.lines === 'all' ? Infinity : Number(opt.lines) || 30;
   // what each run was walked on, and with what
   for (const [n, R] of [['A', RA], ['B', RB], ['control', RC]]) if (R) lines.push(`${n} ${R.dir}: ${Object.keys(R.screens).length} screens, dist digest ${R.meta.dist_digest ? R.meta.dist_digest.slice(0, 12) : 'not recorded'}, capture logic ${R.meta.logic ?? 'not recorded'}, tool ${String(R.meta.tool_sha1 || 'not recorded').slice(0, 8)}${R.meta.label ? `, "${R.meta.label}"` : ''}`);
+  // A run with no record of its capture logic (a capture of a tool before part 6) is not held against another: a
+  // missing record never means safe. --allow-no-record holds it all the same, and says so on the last line too.
   const logics = [RA, RB, RC].filter(Boolean).map((R) => R.meta.logic);
-  if (logics.some((l) => l == null)) lines.push('⚠ a run holds no record of its capture logic (a capture of an older tool): the walks may tap and wait another way');
+  const noRecord = [['A', RA], ['B', RB], ['control', RC]].filter(([, R]) => R && R.meta.logic == null).map(([n]) => n);
+  if (noRecord.length && !opt['allow-no-record']) fails.push(`${noRecord.join(' and ')} ${noRecord.length > 1 ? 'hold' : 'holds'} no record of the capture logic (a capture of an older tool): the walks may tap, wait and read another way. Walk it again, or pass --allow-no-record and read every line`);
+  else if (noRecord.length) lines.push(`⚠⚠ --allow-no-record: ${noRecord.join(' and ')} ${noRecord.length > 1 ? 'hold' : 'holds'} NO RECORD of the capture logic. This compare proves nothing by its exit code: the walks may tap, wait and read another way.`);
   else if (new Set(logics).size > 1) fails.push(`the runs were walked with different capture logic (${logics.join(', ')}): they do not meet the same screens`);
-  if (RC && RC.meta.dist_digest && RA.meta.dist_digest && RC.meta.dist_digest !== RA.meta.dist_digest) lines.push('⚠ the control is not a walk of A\'s bytes (another dist digest): it is no measure of the walk\'s own noise');
-  // runs of another scope (cases, tiers, routes, depth) do not meet the same screens: say so first
-  const scope = (m) => JSON.stringify([m.cases, m.tiers, m.routes, m.depth, m.deep, m.max_states]);
-  for (const [n, R] of [['B', RB], ['control', RC]]) if (R && scope(R.meta) !== scope(ma)) lines.push(`⚠ ${n} was walked with another scope than A (cases, tiers, routes, depth, deep or the cap)`);
+  for (const [n, R] of [['A', RA], ['B', RB], ['control', RC]]) if (R && R.meta.tool_sha1 === 'mixed') lines.push(`  ${n} was walked by more than one tool of the same capture logic: ${Object.entries(R.meta.walked_by || {}).map(([t, j]) => `${t.slice(0, 8)} (${j.length} jobs)`).join(', ')}`);
+  // B of another scope (cases, tiers, routes, depth) does not meet the same screens: say so first
+  if (scope(mb) !== scope(ma)) lines.push('⚠ B was walked with another scope than A (cases, tiers, routes, depth, deep or the cap): only what both walked is held against each other');
   // Only the cases, tiers and routes both runs walked are held against each other (a quick run against the full
   // baseline compares the quick cases). A case keeps its own screens whatever other cases a run walks.
   const both2 = (x, y) => (x && y ? new Set(x.filter((v) => y.includes(v))) : null);
@@ -791,7 +839,7 @@ async function compare() {
     return { n, box: n ? `box x ${x0} to ${x1}, y ${y0} to ${y1} (${x1 - x0 + 1} by ${y1 - y0 + 1})` : '' };
   };
   const same = (da, fa, db, fb) => fs.readFileSync(path.join(da, 'shots', fa)).equals(fs.readFileSync(path.join(db, 'shots', fb)));
-  const pix = { compared: 0, identical: 0, within: 0, over: [] };
+  const pix = { compared: 0, identical: 0, none: 0, within: 0, over: [] };
   if (sharp) {
     for (const k of both) {
       const sa = A[k].shot; const sb = B[k].shot; if (!sa || !sb) continue;
@@ -800,7 +848,9 @@ async function compare() {
       if (same(a, sa, b, sb)) { pix.identical++; continue; }
       const d = await px(a, sa, b, sb);
       const noise = C && C[k]?.shot && fs.existsSync(path.join(opt.control, 'shots', C[k].shot)) ? (same(a, sa, opt.control, C[k].shot) ? 0 : (await px(a, sa, opt.control, C[k].shot)).n) : 0;
-      if (d.n <= noise) pix.within++; else pix.over.push([d.n, `${k}: ${d.n} pixels differ (${(100 * d.n / (390 * 844)).toFixed(2)}% of the frame), ${d.box}, control ${noise}`]);
+      if (!d.n) { pix.none++; continue; }
+      if (d.n <= noise) pix.within++;
+      pix.over.push([d.n, `${k}: ${d.n} pixels differ (${(100 * d.n / (390 * 844)).toFixed(2)}% of the frame), ${d.box}${C ? `, the control differs from A by ${noise} on this screen` : ''}`]);
     }
     pix.over.sort((p, q) => q[0] - p[0]);
   }
@@ -811,13 +861,14 @@ async function compare() {
   // the page's words, then its labels (they are kept apart by a NUL in the files)
   const disp = (w) => (w == null ? null : w.endsWith('\u0000') ? w.slice(0, -1) : w.replace('\u0000', '\n[labels]\n'));
   const three = (k) => { const x = disp(words(A, k)); const y = disp(words(B, k)); const z = C ? disp(words(C, k)) : null; const cut = around(x ?? y ?? '', y ?? x ?? ''); return `    ${k}: A ${x == null ? 'has no such screen' : cut(x)} B ${y == null ? 'has no such screen' : cut(y)}${C ? ` control ${z == null ? 'has no such screen' : cut(z)}` : ''}`; };
+  const aside = noiseDiff.length + noiseOnlyA.length + noiseOnlyB.length;
   if (C) {
     lines.push(`  set aside as the walk's own noise (the control holds the screen and B reads what the control reads, or the control lacks the screen B lacks): ${noiseDiff.length} that differ, ${noiseOnlyA.length} only in A, ${noiseOnlyB.length} only in B. Left as differences: ${textDiff.length}, ${onlyA.length}, ${onlyB.length}`);
     const all = [...noiseDiff, ...noiseOnlyA, ...noiseOnlyB]; if (all.length) { lines.push('  each screen set aside, with the three reads (read them: a word that comes and goes is a finding):'); for (const k of all) lines.push(three(k)); }
   }
   show('text differs', textDiff, three); show('only in A', onlyA, three); show('only in B', onlyB, three);
-  lines.push(`pixels (read, not gated: work/28/MERGE.md): ${pix.compared} screenshots compared, ${pix.identical} identical, ${pix.within} within the control's noise, ${pix.over.length} over it${pix.missing ? `, ${pix.missing} with a file missing` : ''}${sharp ? '' : ' (sharp is missing: no pixel compare)'}`);
-  show('pixels over the control, the largest first', pix.over, (s) => `    ${s[1]}`);
+  lines.push(`pixels (read, not gated: work/28/MERGE.md): ${pix.compared} screenshots compared, ${pix.identical} the same file, ${pix.none} more with no pixel over the threshold, ${pix.over.length} with pixels that differ${C ? ` (${pix.within} of them by no more pixels than the control differs from A on that screen, which may be in another place)` : ''}${pix.missing ? `, ${pix.missing} with a file missing` : ''}${sharp ? '' : ' (sharp is missing: no pixel compare)'}`);
+  show('screenshots that differ, the largest first', pix.over, (s) => `    ${s[1]}`);
   // what each run walked and did not walk: the cap, the taps never made, the starts not walked, the map's pages
   for (const [n, R] of [['A', RA], ['B', RB], ['control', RC]]) if (R) lines.push(...summaryOf(R.screens, R.meta, n));
   // the pages that draw a batch's variables
@@ -836,7 +887,10 @@ async function compare() {
   if (diffs) fails.push(`${diffs} text differences (${textDiff.length} screens differ, ${onlyA.length} only in A, ${onlyB.length} only in B)`);
   for (const f of fails) lines.push(`✗ ${f}`);
   const sc = `${[...(inCases || ma.cases || [])].join(', ') || 'cases not recorded'} as ${[...(inTiers || ma.tiers || [])].join(', ') || 'tiers not recorded'}, ${inRoutes ? inRoutes.size : (ma.routes || []).length} routes, ${both.length} screens`;
-  lines.push(fails.length ? `✗ not the same, or not proved, on the scope walked (${sc})` : `✓ the same words on the scope walked, and on nothing else: ${sc}${pix.over.length ? `. ${pix.over.length} screenshots differ in pixels: read the table above` : ''}`);
+  const tail = `${pix.over.length ? `. ${pix.over.length} screenshots differ in pixels: read the table above` : ''}${noRecord.length ? '. --allow-no-record: NOT a proof, a run holds no record of its capture logic' : ''}`;
+  lines.push(fails.length ? `✗ not the same, or not proved, on the scope walked (${sc})${aside ? `. ${aside} more screens were set aside as noise` : ''}`
+    : aside ? `✓ BUT READ: ${aside} screens set aside as the walk's own noise (${noiseDiff.length} that differ, ${noiseOnlyA.length} only in A, ${noiseOnlyB.length} only in B), each printed above with the three reads. They are not proved the same: read each, and walk the job of a screen only in A once more. The other words are the same on the scope walked, and on nothing else: ${sc}${tail}`
+      : `✓ the same words on the scope walked, and on nothing else: ${sc}${tail}`);
   console.log(lines.join('\n'));
   process.exit(fails.length ? 1 : 0);
 }
@@ -924,7 +978,7 @@ function sizes() {
   if (raw > START_UP_LIMIT_KB * 1024) fails.push(`the start-up load is ${kb(raw)} raw, over the limit of ${START_UP_LIMIT_KB} KB (it was 803 KB on 9 December 2026). If the shell grew for a reason, raise START_UP_LIMIT_KB in this tool on purpose`);
   // 3. the cold open on an app route: the start-up load and the app core with all it imports statically
   const core = assets.filter((x) => /^appCore-.*\.(js|css)$/.test(x)).map((x) => `assets/${x}`);
-  if (!core.length) fails.push('no appCore chunk in the dist (App.jsx loadAppCore): the cold open load was not measured');
+  if (!core.length) console.log('⚠ no appCore chunk in the dist (App.jsx loadAppCore): the cold open load was not measured. Not a failure: this measure only ever warns');
   else {
     const cold = closure([...eager, ...core]); const [cr, cg] = sum(cold); const only = [...cold].filter((f) => !eager.has(f)); const [or, og] = sum(only);
     console.log(`cold open on an app route (the start-up load, then the app core and its static imports): ${cold.size} files, ${kb(cr)} raw, ${kb(cg)} gzip. The app core's own part: ${only.length} files, ${kb(or)} raw, ${kb(og)} gzip`);
