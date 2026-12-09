@@ -1139,8 +1139,8 @@ function gate(key, form) { return unit('code.positions.GATES', key, form); }
 function domainName(key) { return unit('code.positions.DOMAIN_TAXONOMY', key); }
 // the seat's Chinese name is written in each of the ten POSITION files of its seat, the same word in all ten: read from the first
 function slotZh(id) { return unit('POSITION.slot_zh', id, 'bijian'); }
-// the parts of life a seat rules: two or three, in the station's order
-function domainsOf(id) { return [1, 2, 3].map((i) => unit('POSITION.domains', id, String(i))).filter((d) => d != null); }
+// the parts of life a seat rules: two or three, in the station's order (a seat with two has no third: an expected miss, { optional: true })
+function domainsOf(id) { return [1, 2, 3].map((i) => unit('POSITION.domains', id, String(i), '-', { optional: true })).filter((d) => d != null); }
 // The callers name the god of a seat by its Chinese name (positionZh) or by its persona name (positionTerm), as
 // before: both are turned into the god's key.
 function godId(zh) { return { 比肩: 'bijian', 劫财: 'jiecai', 食神: 'shishen', 伤官: 'shangguan', 偏财: 'piancai', 正财: 'zhengcai', 七杀: 'qisha', 正官: 'zhengguan', 偏印: 'pianyin', 正印: 'zhengyin' }[zh]; }

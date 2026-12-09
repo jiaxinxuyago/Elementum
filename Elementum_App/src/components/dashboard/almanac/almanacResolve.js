@@ -25,17 +25,17 @@ import {
 // ── the words ─────────────────────────────────────────────────────
 // The resolver names a unit by its station key (`ENERGY body · day.grow.a`, `TEMPLATED tpl_almanac · rule.even`). Each
 // function below turns that key into the address the data variable map gives the unit (variable, member, form,
-// alternate) and reads it from the content file. Null where the station holds no words.
+// alternate) and reads it from the content file. Null where the station holds no words: the resolver then takes its draft line, so these reads say a miss is expected (probe: { optional: true }).
 const GOD_ZH = Object.fromEntries(Object.entries(GOD_ID).map(([zh, id]) => [id, zh]));
-const TPL = 'TEMPLATED tpl_almanac · ';
+const TPL = 'TEMPLATED tpl_almanac · '; const probe = (variable, member, form, alternate) => words(variable, member, form, alternate, { optional: true });
 /** A unit of TEMPLATED/tpl_almanac.json. */
 export function almanacWords(key) {
   let m;
-  if ((m = /^ENERGY ([a-z]+) · (day|month|year)\.([a-z_]+)(?:\.([ab]))?$/.exec(key))) return words(`tpl_almanac · ENERGY · ${m[2]}`, `${m[1]}.${m[3]}`, '-', m[4] || '-');
-  if ((m = /^GOD ([a-z]+) · favours\.(day|month)\.([A-Za-z]+)\.(helping|heavy)$/.exec(key))) return GOD_ZH[m[1]] ? words('tpl_almanac · GOD · favours', `${GOD_ZH[m[1]]}.${m[3]}.${m[4]}`, m[2]) : null;
-  if ((m = /^STAR ([a-z]+) · day$/.exec(key))) return words('tpl_almanac · STAR · day', m[1]);
+  if ((m = /^ENERGY ([a-z]+) · (day|month|year)\.([a-z_]+)(?:\.([ab]))?$/.exec(key))) return probe(`tpl_almanac · ENERGY · ${m[2]}`, `${m[1]}.${m[3]}`, '-', m[4] || '-');
+  if ((m = /^GOD ([a-z]+) · favours\.(day|month)\.([A-Za-z]+)\.(helping|heavy)$/.exec(key))) return GOD_ZH[m[1]] ? probe('tpl_almanac · GOD · favours', `${GOD_ZH[m[1]]}.${m[3]}.${m[4]}`, m[2]) : null;
+  if ((m = /^STAR ([a-z]+) · day$/.exec(key))) return probe('tpl_almanac · STAR · day', m[1]);
   if (!key.startsWith(TPL)) return null;
-  const p = key.slice(TPL.length).split('.'); const n = p.length; const at = (family, member, form = '-') => words(`tpl_almanac · TEMPLATED · ${family}`, member, form);
+  const p = key.slice(TPL.length).split('.'); const n = p.length; const at = (family, member, form = '-') => probe(`tpl_almanac · TEMPLATED · ${family}`, member, form);
   switch (p[0]) {
     case 'head':
       if (p[1] === 'energy') return n === 4 ? at('head.energy', `${p[2]}.${p[3]}`) : null;
@@ -54,15 +54,15 @@ export function almanacWords(key) {
 /** A year line of Life Chapters (TEMPLATED/tpl_chapters.json): the year's energy line and its landing, with the child line (.early). */
 export function chapterWords(key) {
   let m;
-  if ((m = /^ENERGY ([a-z]+) · year\.([a-z_]+?)(\.b)?(\.early)?$/.exec(key))) return words('tpl_chapters · ENERGY · year', `${m[1]}.${m[2]}`, m[4] ? (m[3] ? 'b.early' : 'early') : '-', m[3] && !m[4] ? 'b' : '-');
-  if ((m = /^TEMPLATED tpl_almanac · land\.year\.([a-z]+)\.([a-z]+)(?:\.(early|late))?(\.b)?$/.exec(key))) return words('tpl_chapters · TEMPLATED · land', `${m[1]}_${m[2]}`, m[3] ? `year.${m[3]}` : 'year', m[4] ? 'b' : '-');
+  if ((m = /^ENERGY ([a-z]+) · year\.([a-z_]+?)(\.b)?(\.early)?$/.exec(key))) return probe('tpl_chapters · ENERGY · year', `${m[1]}.${m[2]}`, m[4] ? (m[3] ? 'b.early' : 'early') : '-', m[3] && !m[4] ? 'b' : '-');
+  if ((m = /^TEMPLATED tpl_almanac · land\.year\.([a-z]+)\.([a-z]+)(?:\.(early|late))?(\.b)?$/.exec(key))) return probe('tpl_chapters · TEMPLATED · land', `${m[1]}_${m[2]}`, m[3] ? `year.${m[3]}` : 'year', m[4] ? 'b' : '-');
   return null;
 }
 /** A unit of the Blueprint the year page borrows (TEMPLATED/tpl_depth.json): the year's bond and the year's line for a part of life. */
 export function depthWords(key) {
   let m;
-  if ((m = /^TEMPLATED tpl_depth · year_bond\.([a-z]+)\.([a-z]+)$/.exec(key))) return words('tpl_depth · TEMPLATED · year_bond', `${m[1]}_${m[2]}`);
-  if ((m = /^GOD ([a-z]+) · year_domain\.([A-Za-z]+)$/.exec(key))) return GOD_ZH[m[1]] ? words('tpl_depth · GOD · year_domain', `${GOD_ZH[m[1]]}.${m[2]}`) : null;
+  if ((m = /^TEMPLATED tpl_depth · year_bond\.([a-z]+)\.([a-z]+)$/.exec(key))) return probe('tpl_depth · TEMPLATED · year_bond', `${m[1]}_${m[2]}`);
+  if ((m = /^GOD ([a-z]+) · year_domain\.([A-Za-z]+)$/.exec(key))) return GOD_ZH[m[1]] ? probe('tpl_depth · GOD · year_domain', `${GOD_ZH[m[1]]}.${m[2]}`) : null;
   return null;
 }
 const unit = (key, draft) => { const t = almanacWords(key); return t ? { key, text: t, draft: false } : { key, text: draft, draft: true }; };

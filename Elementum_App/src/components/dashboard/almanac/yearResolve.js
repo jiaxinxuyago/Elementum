@@ -28,14 +28,14 @@ const isStrong = (chart) => { const s = String(chart?.dayMaster?.strength || '')
 // ── the year's words ────────────────────────────────────────────────
 // The resolver names a unit by its station key (`feel.丙午.body.grow`, `lived.title.turn`). yearWords turns that key
 // into the address the data variable map gives the unit (the variable `tpl_year · <family>`, the member, the form, and
-// the year sign as a step of its own) and reads it from the content file. Null where the station holds no words.
+// the year sign as a step of its own) and reads it from the content file. Null where the station holds no words (a state or a year not written: an expected miss, { optional: true }).
 // baziYear is the 立春 year of the sign: the world's lines are kept by calendar year.
 const GOD_ZH = Object.fromEntries(Object.entries(GOD_ID).map(([zh, id]) => [id, zh]));
 const KEEP = (s) => (s === 'even' ? 'keep' : s);
 const TITLE_ONE = new Set(['feel', 'makeup', 'mantra', 'seasons', 'turn', 'hex', 'hexline']);
 export function yearWords(key, baziYear = null) {
   const lived = key.startsWith('lived.'); const p = (lived ? key.slice(6) : key).split('.'); const n = p.length;
-  const at = (family, member, form = '-', sign = '-') => unit(`tpl_year · ${lived ? 'lived.' : ''}${family}`, member, form, '-', { sign });
+  const at = (family, member, form = '-', sign = '-') => unit(`tpl_year · ${lived ? 'lived.' : ''}${family}`, member, form, '-', { sign, optional: true });
   switch (p[0]) {
     case 'feel': case 'makeup': case 'mantra': case 'seasons': return n === 4 ? at(p[0], `${p[2]}.${p[3]}`, '-', p[1]) : null;
     case 'animal': return n === 4 ? at('animal', `${p[2]}_${p[3]}`, '-', p[1]) : n === 3 ? at('animal', p[2], '-', p[1]) : null;

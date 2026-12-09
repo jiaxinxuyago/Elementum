@@ -28,10 +28,10 @@ const need = (variable, member, form = '-') => {
   return words;
 };
 // One block of a cell: [key in the cell, form in the content file], in the order the cell lists them.
-// A form the station does not hold is left out, and a block that holds none is no block (null).
+// A form the station does not hold is left out, and a block that holds none is no block (null). Only the two Yin variables are read here, and most cells hold no Yin words: the read says the miss is expected ({ optional: true }).
 const block = (variable, member, forms) => {
   const out = {};
-  for (const [key, form] of forms) { const words = unit(variable, member, form); if (words != null) out[key] = words; }
+  for (const [key, form] of forms) { const words = unit(variable, member, form, '-', { optional: true }); if (words != null) out[key] = words; }
   return Object.keys(out).length ? out : null;
 };
 const MECHANISM = [['classic', 'classic'], ['base', 'base'], ['catalyst_turn', 'catalyst.turn'], ['friction_turn', 'friction.turn']];

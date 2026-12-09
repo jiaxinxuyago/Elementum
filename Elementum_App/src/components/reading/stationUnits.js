@@ -144,10 +144,10 @@ export function withUnwritten(test, fn) {
   try { return fn(); } finally { unwritten = was; }
 }
 
-/** The words the station holds for a station key, or null. */
+/** The words the station holds for a station key, or null. The resolvers ask for keys the station may not hold (they then take their draft line), so the read says a miss is expected ({ optional: true }). */
 export function stationWords(key) {
   if (unwritten && unwritten(key)) return null;
-  for (const a of stationAddresses(key)) { const w = unit(...a); if (w != null) return w; }
+  for (const a of stationAddresses(key)) { const w = unit(a[0], a[1], a[2], a[3], { optional: true }); if (w != null) return w; }
   return null;
 }
 

@@ -1080,8 +1080,8 @@ function el(key) { return unit('code.archetypeSchema.ELEMENTS', key); }
 function han(key) { return unit('code.journeyData.EL_HZ', key); }
 function fnWord(key) { return unit('code.k2.K2_FUNCTIONS', key); }
 function cr(condition, form) { return unit('CONDITION.reading', condition, form); }
-// a list the station writes as items 1, 2, 3 …: its items in order
-function adj(variable, god) { const out = []; for (let i = 1; ; i++) { const w = unit(variable, god, String(i)); if (w == null) return out; out.push(w); } }
+// a list the station writes as items 1, 2, 3 …: its items in order (the read past the last item is an expected miss: { optional: true })
+function adj(variable, god) { const out = []; for (let i = 1; ; i++) { const w = unit(variable, god, String(i), '-', { optional: true }); if (w == null) return out; out.push(w); } }
 // a line of a TEMPLATED family (its member is `one`), its fill-ins filled
 function frame(variable, form, values) { return unit(variable, 'one', form, '-', values ? { values } : undefined); }
 function sheet(form, values) { return frame('code.journeyData.words_sheet', form, values); }
