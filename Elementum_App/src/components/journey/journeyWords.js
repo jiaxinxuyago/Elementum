@@ -90,4 +90,8 @@ export const seatHeadParts = (form, values) => {
  *  of the domains, then the domain in capitals. */
 export const domainBack = (prefix, domain) => (prefix != null ? [prefix, domain.toUpperCase()] : nodes(frame('code.DepthViews.domain_frames', 'back'), { DOMAIN: domain.toUpperCase() }));
 
+/** The aria label of a level of five (B26 G6, the frame of code.MetricBars.stand_words): "{label}: level {n} of 5".
+ *  Both values are passed as text, as the template literal it replaces turned them. */
+export const levelAria = (label, n) => unit('code.MetricBars.stand_words', 'frame', 'aria.level', NONE, { values: { label: String(label), n: String(n) } });
+
 export { fill, unit };

@@ -220,7 +220,7 @@ function DomainMeasure({ x, domain }) {
   if (!x) return null;
   return (
     <div className="dp-measure" role="list" aria-label={`${domain} in measures`}>
-      <div className="ink-row three" role="listitem" aria-label={`Weight: level ${x.weight} of 5`}><span className="ink-lab dp-mlab">Weight</span><BrushLevel level={x.weight} /><em className="dp-mcue">{x.seats === 0 ? 'no seat' : `${x.seats} ${x.seats === 1 ? 'seat' : 'seats'}`}</em></div>
+      <div className="ink-row three" role="listitem" aria-label={levelAria('Weight', x.weight)}><span className="ink-lab dp-mlab">Weight</span><BrushLevel level={x.weight} /><em className="dp-mcue">{x.seats === 0 ? 'no seat' : `${x.seats} ${x.seats === 1 ? 'seat' : 'seats'}`}</em></div>
       {x.year ? <div className="ink-row three" role="listitem" aria-label={unit('code.AlmanacViews.CUE', 'label', 'year', '-', { values: { cue: YEAR_CUE[x.year.dir], n: x.year.lvl } })}><span className="ink-lab dp-mlab">This year</span><BrushLevel level={x.year.lvl} max={3} tone={x.year.dir} /><em className="dp-mcue">{YEAR_CUE[x.year.dir]}</em></div> : null}
       {x.effort ? <div className="ink-row three style" role="listitem" aria-label={`How it comes: nearer ${x.effort < 3 ? 'easily' : x.effort > 3 ? 'with effort' : 'neither'}`}><span className="ink-lab dp-mlab">How it comes</span><ThreadEnds at={x.effort} ends={['Easily', 'With effort']} /><em className="dp-mcue" /></div> : null}
     </div>
@@ -629,4 +629,4 @@ export function BlueprintPage({ B, tier, onUpgrade, seek, ease, Use, art = null,
     </>
   );
 }
-import { GATE_KEYS, gateWord, codexDoorLabel, claimParts, nodes, frame, cueWord, withTail, unit, seatHeadParts } from './journeyWords.js';
+import { GATE_KEYS, gateWord, codexDoorLabel, claimParts, nodes, frame, cueWord, withTail, unit, seatHeadParts, levelAria } from './journeyWords.js';

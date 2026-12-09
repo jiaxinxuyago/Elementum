@@ -1372,7 +1372,7 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
                                   <span className="serifline el-remedytitle xl">{elScreen.elName}</span>
                                   <span className="el-remedyname">the {elScreen.fnLabel} energy</span>
                                 </span>
-                                {b && <span className="el-edge-dots head" aria-label={`${b.label}: level ${b.level} of 5`}>{[1, 2, 3, 4, 5].map((i) => <i key={i} className={i <= b.level ? 'on' : ''} />)}</span>}
+                                {b && <span className="el-edge-dots head" aria-label={levelAria(b.label, b.level)}>{[1, 2, 3, 4, 5].map((i) => <i key={i} className={i <= b.level ? 'on' : ''} />)}</span>}
                               </span>
                             ); })()}
                             {edge.items ? (
@@ -1414,7 +1414,7 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
                             {edge.talents.map((t) => { const b = bars.find((x) => x.key === t.metric); return (
                               <li key={t.label} className="el-edge-talent">
                                 <span className="el-edge-ic" aria-hidden="true"><Use id="ico-spark" /></span>
-                                <span className="el-edge-body"><span className="el-edge-head"><b className="el-edge-label">{t.label}</b>{b && <span className="el-edge-dots" aria-label={`${b.label}: level ${b.level} of 5`}>{[1, 2, 3, 4, 5].map((i) => <i key={i} className={i <= b.level ? 'on' : ''} />)}<span className="el-edge-bar">{b.label}</span></span>}</span><span className="el-edge-line">{t.line}</span></span>
+                                <span className="el-edge-body"><span className="el-edge-head"><b className="el-edge-label">{t.label}</b>{b && <span className="el-edge-dots" aria-label={levelAria(b.label, b.level)}>{[1, 2, 3, 4, 5].map((i) => <i key={i} className={i <= b.level ? 'on' : ''} />)}<span className="el-edge-bar">{b.label}</span></span>}</span><span className="el-edge-line">{t.line}</span></span>
                               </li>); })}
                           </ul>
                           <span className="el-edge-sub">Where it pays</span>
@@ -1957,4 +1957,4 @@ const TtGlyph = () => (
 const XGlyph = () => (
   <svg viewBox="0 0 24 24" fill="#fff"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.153h7.594l5.243 6.932L18.901 1.153Zm-1.293 19.494h2.039L6.486 3.24H4.298L17.608 20.647Z" /></svg>
 );
-import { roleWord, relationParts, relationText, relationIs, frame, domainBack } from './journeyWords.js';
+import { roleWord, relationParts, relationText, relationIs, frame, domainBack, levelAria } from './journeyWords.js';
