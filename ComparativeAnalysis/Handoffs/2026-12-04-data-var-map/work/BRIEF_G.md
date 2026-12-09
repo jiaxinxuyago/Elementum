@@ -31,10 +31,29 @@ For every variable of its small batches, the app stops reading a copy and reads 
 ## Working
 - Worktree in the scratchpad from the commit the director names. Link node_modules as the rules say. Ports: the range the director gives you.
 - Other G batches run beside you on other app files. Touch only the files of your small batches. `variables.json` is shared: edit only your own variables' records. Generated files are rebuilt by the tools, never hand-merged.
-- A QA baseline capture is using this machine's CPU for some hours. Captures are slow: keep your proof runs to the pages your variables are drawn on.
+- Captures are slow and the machine has two browser slots for everyone: keep your screen runs to the pages your variables are drawn on, and read the wave note below before any capture.
 - Keep `PROGRESS.md` in your notes folder often (Bash heredocs): the container restarts. Say in it how every long script is resumed.
 - Minor notes (wording of a message, a tidy-up, something outside your files): do not mend them. Append one line each to `work/CLEANUP.md` (file, line, what). Must-fix faults in your own batch you mend.
 - Freeze as local commits, one per small batch where it makes sense. Do not push, do not deploy. Report in under 250 words: variables switched, files changed, locks taken off, the proof numbers, bundle sizes, and anything that did not fit.
 
 ## Wave 1 note (G1, G2, G3)
 L0 is not on main yet: its three commits end at `29903c08` (worktree `scratchpad/wt23b`, on main `8f806eee`), its own proof is running and its check follows. Build your worktree from `29903c08`. When L0 lands on main (possibly with small mends) the director will tell you to rebase. `work/23/SUMMARY.md` may not exist yet: read the header of `Elementum_App/tools/qa-words-same.mjs` and the last part of `work/23/PROGRESS.md` for the proof tool's usage, its safe parallelism and how its runs are resumed. Do not touch `scratchpad/wt23b`, `scratchpad/L0`, `scratchpad/L0b` or `work/23/baseline/`.
+
+## Wave 2 note (G4, G5), 9 December
+
+Wave 1 is one frozen stack, not on main yet: `scratchpad/wtP7`, head 6416a8e6 (L0 parts 1 to 7, G1, G2, G3, the mends S1, S2, S4, T2). Its gate walk is running. Build your worktree from 6416a8e6. Never work in `wtP7`, `wtW1`, `wt23b`, `wt23cap`, `scratchpad/W1`, `scratchpad/L0`, `scratchpad/L0b`. When wave 1 lands on main the director tells you to rebase (the same commits, moved).
+
+Read also: `work/28/W1/SUMMARY.md`, `work/28/W1check/CHECK.md` and `CHECK2.md` (what the checker of wave 1 looked for: it will look for the same in yours), the end of `work/23/SUMMARY.md` (parts 6 and 7 of the proof tool, the two parts of the content file, the dev door), `Reading/Database/datamap/README.md` (the marks `dev_only` and `dev_only_units`).
+
+What wave 1 learned, binding for you:
+- The content file has two parts. A unit that only dev (DP2) code reads is marked in the map and read through `src/content/readingContentDev.js`. A unit a live screen reads is never marked. The live build must ship no word that main's live build does not hold: proof 7, strict. If your batch moves a word that only the dev build prints, it goes to the dev part.
+- A probe for a unit that may be unwritten passes `{ optional: true }`. A dev build of your head writes 0 "no unit at" lines at load and over your value runs: count them and say the number.
+- An edited line keeps its number where you can (the map cites lines). Where a cited line moves, move the cite (the recount must print no warning).
+- When the last code place of a variable goes, its lock goes. When a typed copy is still printed anywhere, the lock stays and the place is in `source.also`: search the whole of `src` for each word you unlock, not only your own files.
+- Do not touch `vite.config.js`, the loader files, `tools/qa-words-same.mjs` or `tools/build-reading-content.mjs` unless your SUMMARY says why in its first lines. If the early screens (the start-up load) need one of your units, it joins the list EAGER: say so.
+- The start-up load must stay under 900 KB raw and the app core's part of the cold open under 730 KB gzip on the live build (`sizes`, run by `postbuild`, prints both). Wave 1 stands at 806.58 KB and 627.48 KB. Your batch should make the old `content` chunk smaller: give the numbers.
+
+Screens in wave 2:
+- The gate for the push is one walk of the merged wave 2 stack by the director, as in wave 1. Your own screen proof is small: the routes your variables are drawn on, case c08, three tiers, live and dev, your build against the wave 1 stack's build (`scratchpad/W1/dist_w3_live`, `dist_w3_dev`: the words must be the same as wave 1's, which the gate walk holds against main), plus the planted break.
+- NO browser run until the director says the slots are open (the gate walk of wave 1 owns both). Then every browser run goes through `bash scratchpad/capture-slot.sh`, `--par 2` at most, one capture at a time, with the tool of your own worktree (part 7, capture logic 6). Run `check <dir>` on each capture, read a compare by its text line and its list, never by its exit code alone, and name every screen set aside.
+- Until then do everything else: the switch, the map, the value proofs (1, 4), the gates (6), proofs 7 and 8, both builds kept in your scratch folder with the sha1 of each tree.
