@@ -1,8 +1,8 @@
 ⚠ B was walked with another scope than A (cases, tiers, routes, depth, deep or the cap)
   the runs start from other cases (c01, c08): the first-run routes, the Codex and the friend's steps are left out
   held against each other: the 4 cases both runs walked (c08, c13, nohour, y丁未)
-A /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/G3/cap/A_live (543 screens)
-B /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/G3/cap/C_live (541 screens)
+A scratchpad/G3/cap/A_live (543 screens)
+B scratchpad/G3/cap/C_live (541 screens)
 text: 541 screens in both, 538 the same byte for byte, 3 differ; 2 only in A, 0 only in B
 pixels: 541 screenshots compared, 458 identical, 57 within the control's noise, 26 over it
   text differs:

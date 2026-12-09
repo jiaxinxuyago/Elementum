@@ -1,14 +1,15 @@
 # B26 L0: the loading rails and the proof tool (summary, 9 December 2026)
 
-Frozen in `scratchpad/wt23b` as five local commits on origin/main df1da2a0 (B32 landed, notes only after it). Not pushed. The gates and proofs below were run on the same five parts at 89a9b502 (head 3c5bd04d then): no file outside the notes differs between the two (`git diff 3c5bd04d 9189dd6a` is empty outside ComparativeAnalysis).
+Frozen in `scratchpad/wt23b` as six local commits on origin/main f93882a9, head c5ebc96f. Not pushed. (The gates ran on the same six parts at 362311b5, head 3dac6f2f then: no file outside the notes differs between the two.) Parts 1 to 5 were checked on 9 December (`work/28/L0check/CHECK.md`): the rails, the chunk rule, the size guard and both builds passed, the proof tool failed. Part 6 mends the tool. The gates below were run on the six parts.
 
 | Part | Commit | What |
 |---|---|---|
-| 1 | 2ee9a1c8 | The loading rails: the content file in a chunk of its own, the early slice `reading-content.eager.json` (the ten archetype names), `readingContentCore.js` and `readingContentEager.js`, the size guard and the slice in `build-reading-content.mjs`, the eslint guard for the first-paint files. |
-| 2 | 463e2c0a | `tools/qa-words-same.mjs`: capture, compare, sizes. |
-| 3 | 2ebfcddc | The tool reads no screen too early on a loaded machine. |
-| 4 | 947d77a6 | G1's chunk rule in `vite.config.js`, and `sizes` sees a content file pulled into another chunk. |
-| 5 | 9189dd6a | The tool never taps a share of the card, and a scroll is a change. |
+| 1 | 4580e898 | The loading rails: the content file in a chunk of its own, the early slice `reading-content.eager.json` (the ten archetype names), `readingContentCore.js` and `readingContentEager.js`, the size guard and the slice in `build-reading-content.mjs`, the eslint guard for the first-paint files. |
+| 2 | 145d9d94 | `tools/qa-words-same.mjs`: capture, compare, sizes. |
+| 3 | d729ea3a | The tool reads no screen too early on a loaded machine. |
+| 4 | 2df9a979 | G1's chunk rule in `vite.config.js`, and `sizes` sees a content file pulled into another chunk. |
+| 5 | 9b167f8a | The tool never taps a share of the card, and a scroll is a change. |
+| 6 | c5ebc96f | The proof tool after its check: M1 to M3, S1 to S7, the pixel box. Two new tools in `npm run check`, `sizes` after every `npm run build`. |
 
 The ledger of every step is `PROGRESS.md`. Evidence files are named below.
 
@@ -16,7 +17,7 @@ The ledger of every step is `PROGRESS.md`. Evidence files are named below.
 
 Nothing. No screen reads the loader or the early slice yet.
 
-- Live build of 3c5bd04d against main's own build: 334 files, 0 differ. Dev build: 338 files, 0 differ (`gates-final.log`).
+- Live build of the six parts against main's own build: 334 files, 0 differ. Dev build: 338 files, 0 differ (`gates-final.log`). Part 6 changes `readingContentCore.js` and the two doors, which no screen imports yet.
 - Live markers DevBar, data-devbar, dataVarMap, reading-content: 0 files each.
 
 ## Sizes
@@ -32,9 +33,9 @@ Nothing. No screen reads the loader or the early slice yet.
 - Generated files were rebuilt by the tools, never merged by hand: map step 1 wrote 0, twin tool, map step 3 wrote 0, `--check` exit 0, `build-reading-content.mjs` wrote the file and the slice with no change in git.
 - `vite.config.js` is G1's file byte for byte (`output.codeSplitting.groups`: readingCore 30, reading-content 20, content 10).
 
-## Gates on 3c5bd04d (`gates-final.log`)
+## Gates on the six parts (`gates-final.log`)
 
-Four map steps (the third writes 0), `build-reading-content.mjs --check`, `sync-md-to-station.mjs --check`, eslint 0 errors and 91 warnings, `npm run check` exit 0, `npm run build` exit 0, worktree clean after the tools, `sizes --no-content-yet` green on both builds.
+Four map steps (the third writes 0), `build-reading-content.mjs --check`, `sync-md-to-station.mjs --check`, eslint 0 errors and 91 warnings, `npm run check` exit 0 (now with the loader test and the tool's own tests at its end), `npm run build` exit 0 (now followed by `sizes`), worktree clean after the tools, `sizes --no-content-yet` green on both builds.
 
 The rails' own proofs, run again on the rebased tree (`scripts/rails-proofs-rebased.out.txt`): the slice holds exactly the ten names the first screens show, a word changed in the slice by hand fails `--check`, a missing slice fails it, the guard warns at a lowered line, the eslint guard stops a first-paint file that imports the loader.
 
@@ -46,6 +47,46 @@ Under the old `manualChunks` function, a module of the `content` chunk that impo
 - New rule: `reading-content-*.js` 1,427 KiB alone, start-up load 805 KiB, green.
 
 `sizes` now fails when the content file (known by its digest) rides outside a chunk named reading-content, when no such chunk exists, when the start-up load holds the content file or passes 900 KiB raw, and when a precached file passes 2 MiB. A build in which no screen reads the loader (main and L0 today) passes only with `--no-content-yet`. Every batch from R1 on runs `sizes` with no flag.
+
+## Part 6: what each finding of the check became
+
+All in `tools/qa-words-same.mjs` unless a file is named. Tests with no browser: `tools/qa-words-same.selftest.mjs`, 22 tests, all pass on part 6, 14 of 16 fail on the tool of part 5 (`gates-final.log`).
+
+| Finding | What it became |
+|---|---|
+| M1 | With `--control` a difference is set aside only when the control holds the screen and B reads what the control reads. A screen in one run only is set aside only when the control shows the presence B shows. Each screen set aside is printed by name with the three reads. "The Oak" against "The Elm" ends red in both of the checker's cases. |
+| M2 | A route asked for and not walked, and a walk that stops, end the capture with exit 1, named in `meta.json` (`not_opened`, `stopped`) and on the last lines. `compare` and the new `check <dir>` fail on a route with 0 screens. `compat-reveal` opens on the dev build: 21 screens, the pages `compat.reveal`, `compat.fit.*`, `compat.meas.*` met. |
+| M3 | A job file holds a record: `CAPTURE_LOGIC` (6, bumped by hand), the digest of the dist (every file and its sha1), the case, its day and birth, the tier, the routes, the depth, the cap. It is read back only when all match. A job with no record is walked again. The capture says which jobs it read back and which it walked, and why. `capture --dry` prints that plan with no browser. |
+| S1 | The taps the cap left untried are counted for each route and tier and printed by the capture, `compare` and `check`. The cap stays at 120: see the cost below. |
+| S2 | Printed for every run, always: the map pages with a test, how many a screen met, and the list no screen met. Two new starts: `dm-change-note` (the note seeded as the store seeds it, on both builds) and `upgrade-welcome` (the Welcome to Seeker screen, which reads the archetype name. A dev hook is its only door, so the live build cannot walk it and every summary says NOT WALKED). The last line names the scope. |
+| S3 | `placeholder` and the value of a field are read into the labels. |
+| S4 | Each label the never list keeps from a tap is logged once a route and listed in the summary. The list matches whole words in a label of 60 characters at most, so a card whose reading line holds "reset" or "send" is opened. When a share button is among them the summary says the share card's status lines are read on no screen. |
+| S5 | `compare` fails on two runs with no screen, with no screen in common, or of different capture logic. A capture with a stopped route exits 1. |
+| S6 | `sizes` fails when a file `index.html` names or a chunk imports is not in the dist, and when the start-up load is empty. It runs after every `npm run build` (`postbuild` in `package.json`, with `--no-content-yet`): the build gate. It prints the cold open load of the app core. |
+| S7 | `tools/qa-reading-content.mjs`, in `npm run check`: all 8,710 units come back through `unit()`, the 233 out of reach units, eight kinds of miss, the fill-ins, the early slice against the whole file, frozen content. 29 checks. `readingContentCore.js` takes `onMiss`: the two doors write a miss to the console in dev builds unless the caller passed `missing` or `{ optional: true }`. |
+| Pixels | `compare` prints, for each screenshot that differs, the pixels, the share of the frame and the box that holds them, the largest first. `--lines <n>` or `--lines all`. Pixels are read, not gated (`work/28/MERGE.md`). |
+| Notes | sessionStorage is cleared with localStorage. A wait that ran out is marked on its screen (`wait_ran_out`). `compare` prints each run's tool and capture logic. `--par` is two at most. |
+
+The cold open load (the start-up load, then the app core and all it imports statically), from `sizes`:
+
+| Build | App core's part, gzip | Whole cold open, gzip |
+|---|---|---|
+| main and L0, live | 556.89 KB | 796.97 KB |
+| main and L0, dev | 709.05 KB | 949.38 KB |
+| G1's stack, live (`scratchpad/G1/dist_g1_live`) | 842.88 KB | 1,085.23 KB |
+| G1's stack, dev | 995.02 KB | 1,237.57 KB |
+
+The watchdog of `App.jsx` (30 s) is sized by its comment for about 730 KB gzip. `sizes` warns over that and does not fail.
+
+The small walk that shows the tool still walks (through the slot, `scratchpad/L0b/p6/`): dev, c08 Free, five routes: 81 screens in 163 s, exit 0. The same command again: the job read back, 0 s. `app-reading` on dev: 120 screens in 264 s, 159 taps left at the cap, five labels never tapped. Live: 39 screens in 71 s, `upgrade-welcome` named not walked.
+
+Left as it was:
+
+- The cap of 120. On the dev walk of c08 as Free it leaves 663 second level taps untried on three routes. Each is one screen or more at about 2 s: at least 22 minutes more for one tier of one build, on a walk of about 30. Raise it for a batch with `--max-states`.
+- The never list still keeps a short card line such as "Forget the plan" from a tap. It is now named in the log.
+- A dynamic `import()` of the loader in a first screen is seen by `sizes` alone, not by eslint.
+- The one-shot timers of 1.4 to 3.3 s that the checker names as a source of pixel noise are still not waited for.
+- `work/RULES_FOR_BUILDERS.md` does not yet name `sizes` among the gates. `npm run build` now runs it.
 
 ## Part 5: two more holes under heavy load
 
@@ -84,37 +125,41 @@ Planted break (`scripts/planted-word.out.txt`): one word changed in a scratch li
 
 ## What is weak or not done
 
-- The pixel rule. Two walks of the same bytes differ in pixels on about 6% of screenshots, up to 0.6% of the frame (live 103 of 1,628, dev 57 of 937). The tool's rule (a screen passes when it differs no more than its own control) calls those over, and the next batch would meet the same on other screens. It needs a line for each route (the control's largest difference there) or a budget. Not changed in L0, so the baseline keeps one version of the capture code. A ruling is needed.
+- The dev proof of part 5 did not walk `compat-reveal`, though this summary said every route: the check found it. Part 6 opens it. The whole c08 proof was not walked again with the tool of part 6: the merged stack of wave 1 is walked whole with it.
+
+- The pixel rule. Two walks of the same bytes differ in pixels on about 6% of screenshots, up to 0.6% of the frame (live 103 of 1,628, dev 57 of 937). The tool's rule (a screen passes when it differs no more than its own control) calls those over, and the next batch would meet the same on other screens. Ruled in `work/28/MERGE.md`: pixels are read, not gated. Part 6 prints the box of each difference.
 - The baseline's third pass stands at 0 of 81 on each build: the 4 live and 3 dev jobs walked before part 5 were set aside (`scratchpad/L0b/baseline3_old_tool/`), so the whole baseline has the capture code of part 5. The pinned worktree `scratchpad/wt23cap` stands at 3c5bd04d. The director starts it with `scratchpad/L0b/run_baseline3.sh 2`. Its closing (scan, index, README) is a later step.
 - The live proof was walked with the tool of part 3. Part 5 only takes taps away and waits longer.
 - Nine waits for a still screen ran out at 9 s in each live walk (the same nine in both). Their screens are read as they stood.
 
 ## How to use the tool (for every later batch)
 
-**The only way to run a capture** is through the machine's slot wrapper, with `--par 2` at most, one capture after another:
+**The only way to run a capture** is through the machine's slot wrapper, one capture after another. The tool holds `--par` to two.
 
-    bash <scratchpad>/capture-slot.sh node tools/qa-words-same.mjs capture --dist <dist> --out <dir> --cases c08 --par 2 [--routes <id,id>] [--port <free port>] [--label "..."]
+    bash <scratchpad>/capture-slot.sh node tools/qa-words-same.mjs capture --dist <dist> --out <dir> --cases c08 [--tiers free] [--routes <id,id>] [--port <free port>] [--label "..."]
 
 Never start a capture, Playwright or Chromium any other way. The container ran out of memory on 9 December with about 150 browser processes of several agents.
 
 A batch's proof, for the live build and the dev build each:
 
-    capture main's build      -> A
+    capture main's build       -> A
     capture main's build again -> C   (the control)
-    capture the batch's build -> B
-    node tools/qa-words-same.mjs compare A B --control C [--vars <variable ids>]
-    node tools/qa-words-same.mjs sizes <the batch's dist>          (no flag once a screen reads the loader)
+    capture the batch's build  -> B
+    node tools/qa-words-same.mjs compare A B --control C [--vars <variable ids>] [--lines all]
+    node tools/qa-words-same.mjs check <dir>           (a kept capture, no browser: whole and sound or not)
+    node tools/qa-words-same.mjs capture ... --dry     (what would be read back and what walked, no browser)
+    npm run build                                      (runs sizes after the build)
+    node tools/qa-words-same.mjs sizes <dist>          (no flag once a screen reads the loader, from the worktree the dist was built in)
 
-Rules that keep the proof sound:
+How to read it:
 
-- A, B and C take the same `--cases`, `--tiers`, `--routes` and depth. A run with fewer routes meets screens the full run had already met elsewhere, and the keys no longer match.
-- Run from a worktree whose tool does not change while a capture runs. Every capture can be run again with the same command: finished cases and tiers are read back from `jobs/`.
-- Exit 0 of a capture means no screen was read too early. Exit 1 names the jobs: run the same command again.
-- `--vars` lists the pages that draw the batch's variables and how many screens of each run met them. A page no screen met is not proved.
-- Text is the gate: every screen the same byte for byte, none in one run only. Read the pixel lines with the note above.
+- Exit 0 of a capture: every route asked was walked, no walk stopped, no screen was read too early. Exit 1 names what was wrong on the last lines.
+- Exit 0 of `compare`: the same words on the scope the last line names, and on nothing else. Read the lines above it: the taps the cap left untried, the labels never tapped, the starts not walked, the map pages no screen met.
+- A screen set aside as noise is printed with the three reads. Read them. A word that comes and goes is a finding.
+- A, B and C take the same `--cases`, `--tiers`, `--routes` and depth, and the same tool.
+- A kept job is read back only for the same dist, scope and capture logic. A rebuilt dist is walked again by itself.
+- Whoever changes how the walk taps, waits or reads bumps `CAPTURE_LOGIC` in the tool.
 
-What it costs: about 0.5 screens a second for one page. c08 at one tier is 490 to 640 screens on live (16 minutes) and 800 to 940 on dev (27 to 30 minutes). c08 at three tiers at `--par 2`: about 30 minutes on live and 45 on dev for one capture. A, B and C for both builds: about 3.5 hours of slot time. Cut it with `--routes` to the routes the batch touches, the same list for A, B and C.
+What a walk costs with the tool of part 6: about 0.5 screens a second for one page (dev 81 screens in 163 s, 120 in 264 s. Live 39 in 71 s). c08 at one tier is about 650 screens on live (about 22 minutes) and about 960 on dev (about 32 minutes). c08 at three tiers at two pages: about 35 minutes on live and 50 on dev for one capture. A, B and C for both builds: about 4 hours of slot time. Cut it with `--routes` to the routes the batch touches, the same list for A, B and C.
 
-Kept walks of main's bytes: `scratchpad/L0b/proof/main_dev5` and `l0_dev5` (dev, c08 Free, the tool of part 5), `main_live` and `l0_live` (live, c08 at three tiers, the tool of part 3). A batch walks its own A and C with the tool of part 5: the taps differ from part 3's.
-
-Parallelism: the tool itself reads the same words at load average 21 to 25. The limit is the machine's memory, not the tool: two slots, two pages each.
+The walks kept from parts 3 and 5 (`scratchpad/L0b/proof/`) hold no record and another capture logic: the tool of part 6 does not hold them against a new walk.

@@ -1,5 +1,5 @@
-A /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/G3/cap/A_live (3003 screens)
-B /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/G3/cap/B_live (3004 screens)
+A scratchpad/G3/cap/A_live (3003 screens)
+B scratchpad/G3/cap/B_live (3004 screens)
 text: 3003 screens in both, 3002 the same byte for byte, 1 differ; 0 only in A, 1 only in B
 pixels: 543 screenshots compared, 328 identical, 41 within the control's noise, 174 over it
   text differs:

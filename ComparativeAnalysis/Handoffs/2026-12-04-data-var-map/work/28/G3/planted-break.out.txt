@@ -1,0 +1,306 @@
+A cap/A_live
+B cap/P_live
+control cap/C_live
+jobs (case and tier) in both: 12 (c08, c13, nohour, y丁未)
+screens of A in those jobs: 543, of B: 543. Same text and labels: 296. Differ: 196. Only in A: 51. Only in B: 51
+  differs: c08|advisor|app-today|button:Today · Mon 7 DecWood steadies you, and a new month beginsLi#0 · the control equals A here: B alone differs
+  differs: c08|advisor|app-today|button:Open 7 Dec#0 · the control equals A here: B alone differs
+  differs: c08|advisor|app-today|button:Open 8 Dec#0 · the control equals A here: B alone differs
+  differs: c08|advisor|app-today|button:Open 9 Dec#0 · the control equals A here: B alone differs
+  differs: c08|advisor|app-today|button:Open 10 Dec#0 · the control equals A here: B alone differs
+  differs: c08|advisor|app-today|button:Open 11 Dec#0 · the control equals A here: B alone differs
+  differs: c08|advisor|app-today|button:Open 12 Dec#0 · the control equals A here: B alone differs
+  differs: c08|advisor|app-today|button:Open 13 Dec#0 · the control equals A here: B alone differs
+  differs: c08|advisor|app-today|button:This monthMetal presses on you, and someone younger pulls aw#0 · the control equals A here: B alone differs
+  differs: c08|advisor|app-today|button:This yearFire draws on your reserves, and home shifts↓ weigh#0 · the control equals A here: B alone differs
+  differs: c08|advisor|app-day| · the control equals A here: B alone differs
+  differs: c08|advisor|app-day|button:Read it all as one page#0 · the control equals A here: B alone differs
+  differs: c08|advisor|app-day|next > next > next > next > next > button:Read it all as one page#0 · the control equals A here: B alone differs
+  differs: c08|advisor|app-month| · the control equals A here: B alone differs
+  differs: c08|advisor|app-month|button:Read it all as one page#0 · the control equals A here: B alone differs
+  differs: c08|advisor|app-month|next > next > next > next > next > button:Read it all as one page#0 · the control equals A here: B alone differs
+  differs: c08|advisor|app-year| · the control equals A here: B alone differs
+  differs: c08|advisor|app-year|button:Read it all as one page#0 · the control equals A here: B alone differs
+  differs: c08|advisor|app-year|next > next > next > next > button:Read it all as one page#0 · the control equals A here: B alone differs
+  differs: c08|free|app-today|button:Today · Mon 7 DecWood steadies you, and a new month beginsLi#0 · the control equals A here: B alone differs
+  differs: c08|free|app-today|button:This monthMetal presses on you, and someone younger pulls aw#0 · the control equals A here: B alone differs
+  differs: c08|free|app-day| · the control equals A here: B alone differs
+  differs: c08|free|app-day|button:Open with Seeker#0 · the control equals A here: B alone differs
+  differs: c08|free|app-day|button:Open with Seeker#0 > button:Open with Seeker#0 · the control equals A here: B alone differs
+  differs: c08|free|app-day|button:Open with Seeker#0 > button:Close#0 · the control equals A here: B alone differs
+  differs: c08|free|app-day|button:Open with Seeker#0 > button:Become a Founding member#0 · the control equals A here: B alone differs
+  differs: c08|free|app-day|button:Open with Seeker#0 > button:Not now#0 · the control equals A here: B alone differs
+  differs: c08|free|app-month| · the control equals A here: B alone differs
+  differs: c08|free|app-month|button:Open with Seeker#0 · the control equals A here: B alone differs
+  differs: c08|free|app-month|button:Open with Seeker#0 > button:Open with Seeker#0 · the control equals A here: B alone differs
+  differs: c08|free|app-month|button:Open with Seeker#0 > button:Close#0 · the control equals A here: B alone differs
+  differs: c08|free|app-month|button:Open with Seeker#0 > button:Become a Founding member#0 · the control equals A here: B alone differs
+  differs: c08|free|app-month|button:Open with Seeker#0 > button:Not now#0 · the control equals A here: B alone differs
+  differs: c08|seeker|app-today|button:Today · Mon 7 DecWood steadies you, and a new month beginsLi#0 · the control equals A here: B alone differs
+  differs: c08|seeker|app-today|button:Open 7 Dec#0 · the control equals A here: B alone differs
+  differs: c08|seeker|app-today|button:Open 8 Dec#0 · the control equals A here: B alone differs
+  differs: c08|seeker|app-today|button:Open 9 Dec#0 · the control equals A here: B alone differs
+  differs: c08|seeker|app-today|button:Open 10 Dec#0 · the control equals A here: B alone differs
+  differs: c08|seeker|app-today|button:Open 11 Dec#0 · the control equals A here: B alone differs
+  differs: c08|seeker|app-today|button:Open 12 Dec#0 · the control equals A here: B alone differs
+  differs: c08|seeker|app-today|button:Open 13 Dec#0 · the control equals A here: B alone differs
+  differs: c08|seeker|app-today|button:This monthMetal presses on you, and someone younger pulls aw#0 · the control equals A here: B alone differs
+  differs: c08|seeker|app-day| · the control equals A here: B alone differs
+  differs: c08|seeker|app-day|button:Read it all as one page#0 · the control equals A here: B alone differs
+  differs: c08|seeker|app-day|next > next > next > next > next > button:Read it all as one page#0 · the control equals A here: B alone differs
+  differs: c08|seeker|app-day|next > next > next > next > next > button:Open with Advisor#0 > button:Read it all as one page#0 · the control equals A here: B alone differs
+  differs: c08|seeker|app-month| · the control equals A here: B alone differs
+  differs: c08|seeker|app-month|button:Read it all as one page#0 · the control equals A here: B alone differs
+  differs: c08|seeker|app-month|next > next > next > next > next > button:Read it all as one page#0 · the control equals A here: B alone differs
+  differs: c13|advisor|app-today|button:Today · Mon 7 DecWood widens your reach, and a new month beg#0 · the control equals A here: B alone differs
+  differs: c13|advisor|app-today|button:Open 7 Dec#0 · the control equals A here: B alone differs
+  differs: c13|advisor|app-today|button:Open 8 Dec#0 · the control equals A here: B alone differs
+  differs: c13|advisor|app-today|button:Open 9 Dec#0 · the control equals A here: B alone differs
+  differs: c13|advisor|app-today|button:Open 10 Dec#0 · the control equals A here: B alone differs
+  differs: c13|advisor|app-today|button:Open 11 Dec#0 · the control equals A here: B alone differs
+  differs: c13|advisor|app-today|button:Open 12 Dec#0 · the control equals A here: B alone differs
+  differs: c13|advisor|app-today|button:Open 13 Dec#0 · the control equals A here: B alone differs
+  differs: c13|advisor|app-today|button:This monthMetal makes you dig in, and a family quarrel retur#0 · the control equals A here: B alone differs
+  differs: c13|advisor|app-today|button:This yearFire sharpens you, and a small word at home stings↑#0 · the control equals A here: B alone differs
+  differs: c13|advisor|app-day| · the control equals A here: B alone differs
+  differs: c13|advisor|app-day|button:Read it all as one page#0 · the control equals A here: B alone differs
+  differs: c13|advisor|app-day|next > next > next > next > next > button:Read it all as one page#0 · the control equals A here: B alone differs
+  differs: c13|advisor|app-month| · the control equals A here: B alone differs
+  differs: c13|advisor|app-month|button:Read it all as one page#0 · the control equals A here: B alone differs
+  differs: c13|advisor|app-month|next > next > next > next > next > button:Read it all as one page#0 · the control equals A here: B alone differs
+  differs: c13|advisor|app-year| · the control equals A here: B alone differs
+  differs: c13|advisor|app-year|button:Read it all as one page#0 · the control equals A here: B alone differs
+  differs: c13|advisor|app-year|next > next > next > next > button:Read it all as one page#0 · the control equals A here: B alone differs
+  differs: c13|free|app-today|button:Today · Mon 7 DecWood widens your reach, and a new month beg#0 · the control equals A here: B alone differs
+  differs: c13|free|app-today|button:This monthMetal makes you dig in, and a family quarrel retur#0 · the control equals A here: B alone differs
+  differs: c13|free|app-day| · the control equals A here: B alone differs
+  differs: c13|free|app-day|button:Open with Seeker#0 · the control equals A here: B alone differs
+  differs: c13|free|app-day|button:Open with Seeker#0 > button:Open with Seeker#0 · the control equals A here: B alone differs
+  differs: c13|free|app-day|button:Open with Seeker#0 > button:Close#0 · the control equals A here: B alone differs
+  differs: c13|free|app-day|button:Open with Seeker#0 > button:Become a Founding member#0 · the control equals A here: B alone differs
+  differs: c13|free|app-day|button:Open with Seeker#0 > button:Not now#0 · the control equals A here: B alone differs
+  differs: c13|free|app-month| · the control equals A here: B alone differs
+  differs: c13|free|app-month|button:Open with Seeker#0 · the control equals A here: B alone differs
+  differs: c13|free|app-month|button:Open with Seeker#0 > button:Open with Seeker#0 · the control equals A here: B alone differs
+  differs: c13|free|app-month|button:Open with Seeker#0 > button:Close#0 · the control equals A here: B alone differs
+  differs: c13|free|app-month|button:Open with Seeker#0 > button:Become a Founding member#0 · the control equals A here: B alone differs
+  differs: c13|free|app-month|button:Open with Seeker#0 > button:Not now#0 · the control equals A here: B alone differs
+  differs: c13|seeker|app-today|button:Today · Mon 7 DecWood widens your reach, and a new month beg#0 · the control equals A here: B alone differs
+  differs: c13|seeker|app-today|button:Open 7 Dec#0 · the control equals A here: B alone differs
+  differs: c13|seeker|app-today|button:Open 8 Dec#0 · the control equals A here: B alone differs
+  differs: c13|seeker|app-today|button:Open 9 Dec#0 · the control equals A here: B alone differs
+  differs: c13|seeker|app-today|button:Open 10 Dec#0 · the control equals A here: B alone differs
+  differs: c13|seeker|app-today|button:Open 11 Dec#0 · the control equals A here: B alone differs
+  differs: c13|seeker|app-today|button:Open 12 Dec#0 · the control equals A here: B alone differs
+  differs: c13|seeker|app-today|button:Open 13 Dec#0 · the control equals A here: B alone differs
+  differs: c13|seeker|app-today|button:This monthMetal makes you dig in, and a family quarrel retur#0 · the control equals A here: B alone differs
+  differs: c13|seeker|app-day| · the control equals A here: B alone differs
+  differs: c13|seeker|app-day|button:Read it all as one page#0 · the control equals A here: B alone differs
+  differs: c13|seeker|app-day|next > next > next > next > next > button:Read it all as one page#0 · the control equals A here: B alone differs
+  differs: c13|seeker|app-day|next > next > next > next > next > button:Open with Advisor#0 > button:Read it all as one page#0 · the control equals A here: B alone differs
+  differs: c13|seeker|app-month| · the control equals A here: B alone differs
+  differs: c13|seeker|app-month|button:Read it all as one page#0 · the control equals A here: B alone differs
+  differs: c13|seeker|app-month|next > next > next > next > next > button:Read it all as one page#0 · the control equals A here: B alone differs
+  differs: nohour|advisor|app-today|button:Today · Mon 7 DecWood presses on you, and a new month begins#0 · the control equals A here: B alone differs
+  differs: nohour|advisor|app-today|button:Open 7 Dec#0 · the control equals A here: B alone differs
+  differs: nohour|advisor|app-today|button:Open 8 Dec#0 · the control equals A here: B alone differs
+  differs: nohour|advisor|app-today|button:Open 9 Dec#0 · the control equals A here: B alone differs
+  differs: nohour|advisor|app-today|button:Open 10 Dec#0 · the control equals A here: B alone differs
+  differs: nohour|advisor|app-today|button:Open 11 Dec#0 · the control equals A here: B alone differs
+  differs: nohour|advisor|app-today|button:Open 12 Dec#0 · the control equals A here: B alone differs
+  differs: nohour|advisor|app-today|button:Open 13 Dec#0 · the control equals A here: B alone differs
+  differs: nohour|advisor|app-today|button:This monthMetal draws on your reserves, and your family gath#0 · the control equals A here: B alone differs
+  differs: nohour|advisor|app-today|button:This yearFire feeds your thinking, and work pushes back↑ lif#0 · the control equals A here: B alone differs
+  differs: nohour|advisor|app-day| · the control equals A here: B alone differs
+  differs: nohour|advisor|app-day|button:Read it all as one page#0 · the control equals A here: B alone differs
+  differs: nohour|advisor|app-day|next > next > next > next > next > button:Read it all as one page#0 · the control equals A here: B alone differs
+  differs: nohour|advisor|app-month| · the control equals A here: B alone differs
+  differs: nohour|advisor|app-month|button:Read it all as one page#0 · the control equals A here: B alone differs
+  differs: nohour|advisor|app-month|next > next > next > next > next > button:Read it all as one page#0 · the control equals A here: B alone differs
+  differs: nohour|advisor|app-year| · the control equals A here: B alone differs
+  differs: nohour|advisor|app-year|button:Read it all as one page#0 · the control equals A here: B alone differs
+  differs: nohour|advisor|app-year|next > next > next > next > button:Read it all as one page#0 · the control equals A here: B alone differs
+  differs: nohour|free|app-today|button:Today · Mon 7 DecWood presses on you, and a new month begins#0 · the control equals A here: B alone differs
+  differs: nohour|free|app-today|button:This monthMetal draws on your reserves, and your family gath#0 · the control equals A here: B alone differs
+  differs: nohour|free|app-day| · the control equals A here: B alone differs
+  differs: nohour|free|app-day|button:Open with Seeker#0 · the control equals A here: B alone differs
+  differs: nohour|free|app-day|button:Open with Seeker#0 > button:Open with Seeker#0 · the control equals A here: B alone differs
+  differs: nohour|free|app-day|button:Open with Seeker#0 > button:Close#0 · the control equals A here: B alone differs
+  differs: nohour|free|app-day|button:Open with Seeker#0 > button:Become a Founding member#0 · the control equals A here: B alone differs
+  differs: nohour|free|app-day|button:Open with Seeker#0 > button:Not now#0 · the control equals A here: B alone differs
+  differs: nohour|free|app-month| · the control equals A here: B alone differs
+  differs: nohour|free|app-month|button:Open with Seeker#0 · the control equals A here: B alone differs
+  differs: nohour|free|app-month|button:Open with Seeker#0 > button:Open with Seeker#0 · the control equals A here: B alone differs
+  differs: nohour|free|app-month|button:Open with Seeker#0 > button:Close#0 · the control equals A here: B alone differs
+  differs: nohour|free|app-month|button:Open with Seeker#0 > button:Become a Founding member#0 · the control equals A here: B alone differs
+  differs: nohour|free|app-month|button:Open with Seeker#0 > button:Not now#0 · the control equals A here: B alone differs
+  differs: nohour|seeker|app-today|button:Today · Mon 7 DecWood presses on you, and a new month begins#0 · the control equals A here: B alone differs
+  differs: nohour|seeker|app-today|button:Open 7 Dec#0 · the control equals A here: B alone differs
+  differs: nohour|seeker|app-today|button:Open 8 Dec#0 · the control equals A here: B alone differs
+  differs: nohour|seeker|app-today|button:Open 9 Dec#0 · the control equals A here: B alone differs
+  differs: nohour|seeker|app-today|button:Open 10 Dec#0 · the control equals A here: B alone differs
+  differs: nohour|seeker|app-today|button:Open 11 Dec#0 · the control equals A here: B alone differs
+  differs: nohour|seeker|app-today|button:Open 12 Dec#0 · the control equals A here: B alone differs
+  differs: nohour|seeker|app-today|button:Open 13 Dec#0 · the control equals A here: B alone differs
+  differs: nohour|seeker|app-today|button:This monthMetal draws on your reserves, and your family gath#0 · the control equals A here: B alone differs
+  differs: nohour|seeker|app-day| · the control equals A here: B alone differs
+  differs: nohour|seeker|app-day|button:Read it all as one page#0 · the control equals A here: B alone differs
+  differs: nohour|seeker|app-day|next > next > next > next > next > button:Read it all as one page#0 · the control equals A here: B alone differs
+  differs: nohour|seeker|app-day|next > next > next > next > next > button:Open with Advisor#0 > button:Read it all as one page#0 · the control equals A here: B alone differs
+  differs: nohour|seeker|app-month| · the control differs from both
+  differs: nohour|seeker|app-month|button:Read it all as one page#0 · the control equals A here: B alone differs
+  differs: nohour|seeker|app-month|next > next > next > next > next > button:Read it all as one page#0 · the control equals A here: B alone differs
+  differs: y丁未|advisor|app-today|button:Today · Wed 16 JunFire draws on your reserves, and home draw#0 · the control equals A here: B alone differs
+  differs: y丁未|advisor|app-today|button:Open 14 Jun#0 · the control equals A here: B alone differs
+  differs: y丁未|advisor|app-today|button:Open 15 Jun#0 · the control equals A here: B alone differs
+  differs: y丁未|advisor|app-today|button:Open 16 Jun#0 · the control equals A here: B alone differs
+  differs: y丁未|advisor|app-today|button:Open 17 Jun#0 · the control equals A here: B alone differs
+  differs: y丁未|advisor|app-today|button:Open 18 Jun#0 · the control equals A here: B alone differs
+  differs: y丁未|advisor|app-today|button:Open 19 Jun#0 · the control equals A here: B alone differs
+  differs: y丁未|advisor|app-today|button:Open 20 Jun#0 · the control equals A here: B alone differs
+  differs: y丁未|advisor|app-today|button:This monthFire draws on your reserves, and a work alliance t#0 · the control equals A here: B alone differs
+  differs: y丁未|advisor|app-today|button:This yearFire draws on your reserves, and a family plan come#0 · the control equals A here: B alone differs
+  differs: y丁未|advisor|app-day| · the control equals A here: B alone differs
+  differs: y丁未|advisor|app-day|button:Read it all as one page#0 · the control equals A here: B alone differs
+  differs: y丁未|advisor|app-day|next > next > next > next > next > button:Read it all as one page#0 · the control equals A here: B alone differs
+  differs: y丁未|advisor|app-month| · the control equals A here: B alone differs
+  differs: y丁未|advisor|app-month|button:Read it all as one page#0 · the control equals A here: B alone differs
+  differs: y丁未|advisor|app-month|next > next > next > next > next > button:Read it all as one page#0 · the control equals A here: B alone differs
+  differs: y丁未|advisor|app-year| · the control equals A here: B alone differs
+  differs: y丁未|advisor|app-year|button:Read it all as one page#0 · the control equals A here: B alone differs
+  differs: y丁未|advisor|app-year|next > next > next > next > button:Read it all as one page#0 · the control equals A here: B alone differs
+  differs: y丁未|free|app-today|button:Today · Wed 16 JunFire draws on your reserves, and home draw#0 · the control equals A here: B alone differs
+  differs: y丁未|free|app-today|button:This monthFire draws on your reserves, and a work alliance t#0 · the control equals A here: B alone differs
+  differs: y丁未|free|app-day| · the control equals A here: B alone differs
+  differs: y丁未|free|app-day|button:Open with Seeker#0 · the control equals A here: B alone differs
+  differs: y丁未|free|app-day|button:Open with Seeker#0 > button:Open with Seeker#0 · the control equals A here: B alone differs
+  differs: y丁未|free|app-day|button:Open with Seeker#0 > button:Close#0 · the control equals A here: B alone differs
+  differs: y丁未|free|app-day|button:Open with Seeker#0 > button:Become a Founding member#0 · the control equals A here: B alone differs
+  differs: y丁未|free|app-day|button:Open with Seeker#0 > button:Not now#0 · the control equals A here: B alone differs
+  differs: y丁未|free|app-month| · the control equals A here: B alone differs
+  differs: y丁未|free|app-month|button:Open with Seeker#0 · the control equals A here: B alone differs
+  differs: y丁未|free|app-month|button:Open with Seeker#0 > button:Open with Seeker#0 · the control equals A here: B alone differs
+  differs: y丁未|free|app-month|button:Open with Seeker#0 > button:Close#0 · the control equals A here: B alone differs
+  differs: y丁未|free|app-month|button:Open with Seeker#0 > button:Become a Founding member#0 · the control equals A here: B alone differs
+  differs: y丁未|free|app-month|button:Open with Seeker#0 > button:Not now#0 · the control equals A here: B alone differs
+  differs: y丁未|seeker|app-today|button:Today · Wed 16 JunFire draws on your reserves, and home draw#0 · the control equals A here: B alone differs
+  differs: y丁未|seeker|app-today|button:Open 14 Jun#0 · the control equals A here: B alone differs
+  differs: y丁未|seeker|app-today|button:Open 15 Jun#0 · the control equals A here: B alone differs
+  differs: y丁未|seeker|app-today|button:Open 16 Jun#0 · the control equals A here: B alone differs
+  differs: y丁未|seeker|app-today|button:Open 17 Jun#0 · the control equals A here: B alone differs
+  differs: y丁未|seeker|app-today|button:Open 18 Jun#0 · the control equals A here: B alone differs
+  differs: y丁未|seeker|app-today|button:Open 19 Jun#0 · the control equals A here: B alone differs
+  differs: y丁未|seeker|app-today|button:Open 20 Jun#0 · the control equals A here: B alone differs
+  differs: y丁未|seeker|app-today|button:This monthFire draws on your reserves, and a work alliance t#0 · the control equals A here: B alone differs
+  differs: y丁未|seeker|app-day| · the control equals A here: B alone differs
+  differs: y丁未|seeker|app-day|button:Read it all as one page#0 · the control equals A here: B alone differs
+  differs: y丁未|seeker|app-day|next > next > next > next > next > button:Read it all as one page#0 · the control equals A here: B alone differs
+  differs: y丁未|seeker|app-day|next > next > next > next > next > button:Open with Advisor#0 > button:Read it all as one page#0 · the control equals A here: B alone differs
+  differs: y丁未|seeker|app-month| · the control differs from both
+  differs: y丁未|seeker|app-month|button:Read it all as one page#0 · the control equals A here: B alone differs
+  differs: y丁未|seeker|app-month|next > next > next > next > next > button:Read it all as one page#0 · the control equals A here: B alone differs
+  only in A: c08|advisor|app-day|div:What today carriesWood, over Wood Body · you grow it↓ weighs#0 · the control holds it: B alone lacks it
+  only in A: c08|advisor|app-day|next > next > next > next > next > div:What today carriesWood, over Wood Body · you grow it↓ weighs#0 · the control holds it: B alone lacks it
+  only in A: c08|advisor|app-month|div:What the month carriesMetal Order · you release itWater unde#0 · the control holds it: B alone lacks it
+  only in A: c08|advisor|app-month|next > next > next > next > next > div:What the month carriesMetal Order · you release itWater unde#0 · the control holds it: B alone lacks it
+  only in A: c08|advisor|app-year|div:What the year carriesFire, over Fire Expression · you releas#0 · the control holds it: B alone lacks it
+  only in A: c08|advisor|app-year|next > next > next > next > div:What the year carriesFire, over Fire Expression · you releas#0 · the control holds it: B alone lacks it
+  only in A: c08|seeker|app-day|div:What today carriesWood, over Wood Body · you grow it↓ weighs#0 · the control holds it: B alone lacks it
+  only in A: c08|seeker|app-day|next > next > next > next > next > div:What today carriesWood, over Wood Body · you grow it↓ weighs#0 · the control holds it: B alone lacks it
+  only in A: c08|seeker|app-day|next > next > next > next > next > button:Open with Advisor#0 > div:What today carriesWood, over Wood Body · you grow it↓ weighs#0 · the control holds it: B alone lacks it
+  only in A: c08|seeker|app-day|next > next > next > next > next > button:Open with Advisor#0 > div:What today carriesWood, over Wood Body · you grow it↓ weighs#0 > next · the control holds it: B alone lacks it
+  only in A: c08|seeker|app-month|div:What the month carriesMetal Order · you release itWater unde#0 · the control holds it: B alone lacks it
+  only in A: c08|seeker|app-month|next > next > next > next > next > div:What the month carriesMetal Order · you release itWater unde#0 · the control holds it: B alone lacks it
+  only in A: c13|advisor|app-day|div:What today carriesWood, over Wood Action · you grow it↓ weig#0 · the control holds it: B alone lacks it
+  only in A: c13|advisor|app-day|next > next > next > next > next > div:What today carriesWood, over Wood Action · you grow it↓ weig#0 · the control holds it: B alone lacks it
+  only in A: c13|advisor|app-month|div:What the month carriesMetal Body · you release itWater under#0 · the control holds it: B alone lacks it
+  only in A: c13|advisor|app-month|next > next > next > next > next > div:What the month carriesMetal Body · you release itWater under#0 · the control holds it: B alone lacks it
+  only in A: c13|advisor|app-year|div:What the year carriesFire, over Fire Order · you grow it↓ we#0 · the control holds it: B alone lacks it
+  only in A: c13|advisor|app-year|next > next > next > next > div:What the year carriesFire, over Fire Order · you grow it↓ we#0 · the control holds it: B alone lacks it
+  only in A: c13|seeker|app-day|div:What today carriesWood, over Wood Action · you grow it↓ weig#0 · the control holds it: B alone lacks it
+  only in A: c13|seeker|app-day|next > next > next > next > next > div:What today carriesWood, over Wood Action · you grow it↓ weig#0 · the control holds it: B alone lacks it
+  only in A: c13|seeker|app-day|next > next > next > next > next > button:Open with Advisor#0 > div:What today carriesWood, over Wood Action · you grow it↓ weig#0 · the control holds it: B alone lacks it
+  only in A: c13|seeker|app-day|next > next > next > next > next > button:Open with Advisor#0 > div:What today carriesWood, over Wood Action · you grow it↓ weig#0 > next · the control holds it: B alone lacks it
+  only in A: c13|seeker|app-month|div:What the month carriesMetal Body · you release itWater under#0 · the control holds it: B alone lacks it
+  only in A: c13|seeker|app-month|div:What the month carriesMetal Body · you release itWater under#0 > next · the control holds it: B alone lacks it
+  only in A: c13|seeker|app-month|next > next > next > next > next > div:What the month carriesMetal Body · you release itWater under#0 · the control holds it: B alone lacks it
+  only in A: nohour|advisor|app-day|div:What today carriesWood, over Wood Order · you release it↓ we#0 · the control holds it: B alone lacks it
+  only in A: nohour|advisor|app-day|next > next > next > next > next > div:What today carriesWood, over Wood Order · you release it↓ we#0 · the control holds it: B alone lacks it
+  only in A: nohour|advisor|app-month|div:What the month carriesMetal Expression · you release itWater#0 · the control holds it: B alone lacks it
+  only in A: nohour|advisor|app-month|next > next > next > next > next > div:What the month carriesMetal Expression · you release itWater#0 · the control holds it: B alone lacks it
+  only in A: nohour|advisor|app-year|div:What the year carriesFire, over Fire Mind · you grow it↓ wei#0 · the control holds it: B alone lacks it
+  only in A: nohour|advisor|app-year|next > next > next > next > div:What the year carriesFire, over Fire Mind · you grow it↓ wei#0 · the control holds it: B alone lacks it
+  only in A: nohour|seeker|app-day|div:What today carriesWood, over Wood Order · you release it↓ we#0 · the control holds it: B alone lacks it
+  only in A: nohour|seeker|app-day|next > next > next > next > next > div:What today carriesWood, over Wood Order · you release it↓ we#0 · the control holds it: B alone lacks it
+  only in A: nohour|seeker|app-day|next > next > next > next > next > button:Open with Advisor#0 > div:What today carriesWood, over Wood Order · you release it↓ we#0 · the control holds it: B alone lacks it
+  only in A: nohour|seeker|app-day|next > next > next > next > next > button:Open with Advisor#0 > div:What today carriesWood, over Wood Order · you release it↓ we#0 > next · the control holds it: B alone lacks it
+  only in A: nohour|seeker|app-month|div:What the month carriesMetal Expression · you release itWater#0 · the control holds it: B alone lacks it
+  only in A: nohour|seeker|app-month|div:What the month carriesMetal Expression · you release itWater#0 > next · the control lacks it too
+  only in A: nohour|seeker|app-month|next > next > next > next > next > div:What the month carriesMetal Expression · you release itWater#0 · the control holds it: B alone lacks it
+  only in A: y丁未|advisor|app-day|div:What today carriesFire Expression · you release itWood under#0 · the control holds it: B alone lacks it
+  only in A: y丁未|advisor|app-day|next > next > next > next > next > div:What today carriesFire Expression · you release itWood under#0 · the control holds it: B alone lacks it
+  only in A: y丁未|advisor|app-month|div:What the month carriesFire, over Fire Expression · you relea#0 · the control holds it: B alone lacks it
+  only in A: y丁未|advisor|app-month|next > next > next > next > next > div:What the month carriesFire, over Fire Expression · you relea#0 · the control holds it: B alone lacks it
+  only in A: y丁未|advisor|app-year|div:What the year carriesFire Expression · you release itEarth u#0 · the control holds it: B alone lacks it
+  only in A: y丁未|advisor|app-year|next > next > next > next > div:What the year carriesFire Expression · you release itEarth u#0 · the control holds it: B alone lacks it
+  only in A: y丁未|seeker|app-day|div:What today carriesFire Expression · you release itWood under#0 · the control holds it: B alone lacks it
+  only in A: y丁未|seeker|app-day|next > next > next > next > next > div:What today carriesFire Expression · you release itWood under#0 · the control holds it: B alone lacks it
+  only in A: y丁未|seeker|app-day|next > next > next > next > next > button:Open with Advisor#0 > div:What today carriesFire Expression · you release itWood under#0 · the control holds it: B alone lacks it
+  only in A: y丁未|seeker|app-day|next > next > next > next > next > button:Open with Advisor#0 > div:What today carriesFire Expression · you release itWood under#0 > next · the control holds it: B alone lacks it
+  only in A: y丁未|seeker|app-month|div:What the month carriesFire, over Fire Expression · you relea#0 · the control holds it: B alone lacks it
+  only in A: y丁未|seeker|app-month|div:What the month carriesFire, over Fire Expression · you relea#0 > next · the control lacks it too
+  only in A: y丁未|seeker|app-month|next > next > next > next > next > div:What the month carriesFire, over Fire Expression · you relea#0 · the control holds it: B alone lacks it
+  only in B: c08|advisor|app-day|div:What today carriesWood, over Wood Body · you now grow it↓ we#0 · the control lacks it: B alone holds it
+  only in B: c08|advisor|app-day|next > next > next > next > next > div:What today carriesWood, over Wood Body · you now grow it↓ we#0 · the control lacks it: B alone holds it
+  only in B: c08|advisor|app-month|div:What the month carriesMetal Order · you now release itWater #0 · the control lacks it: B alone holds it
+  only in B: c08|advisor|app-month|next > next > next > next > next > div:What the month carriesMetal Order · you now release itWater #0 · the control lacks it: B alone holds it
+  only in B: c08|advisor|app-year|div:What the year carriesFire, over Fire Expression · you now re#0 · the control lacks it: B alone holds it
+  only in B: c08|advisor|app-year|next > next > next > next > div:What the year carriesFire, over Fire Expression · you now re#0 · the control lacks it: B alone holds it
+  only in B: c08|seeker|app-day|div:What today carriesWood, over Wood Body · you now grow it↓ we#0 · the control lacks it: B alone holds it
+  only in B: c08|seeker|app-day|next > next > next > next > next > div:What today carriesWood, over Wood Body · you now grow it↓ we#0 · the control lacks it: B alone holds it
+  only in B: c08|seeker|app-day|next > next > next > next > next > button:Open with Advisor#0 > div:What today carriesWood, over Wood Body · you now grow it↓ we#0 · the control lacks it: B alone holds it
+  only in B: c08|seeker|app-day|next > next > next > next > next > button:Open with Advisor#0 > div:What today carriesWood, over Wood Body · you now grow it↓ we#0 > next · the control lacks it: B alone holds it
+  only in B: c08|seeker|app-month|div:What the month carriesMetal Order · you now release itWater #0 · the control lacks it: B alone holds it
+  only in B: c08|seeker|app-month|next > next > next > next > next > div:What the month carriesMetal Order · you now release itWater #0 · the control lacks it: B alone holds it
+  only in B: c13|advisor|app-day|div:What today carriesWood, over Wood Action · you now grow it↓ #0 · the control lacks it: B alone holds it
+  only in B: c13|advisor|app-day|next > next > next > next > next > div:What today carriesWood, over Wood Action · you now grow it↓ #0 · the control lacks it: B alone holds it
+  only in B: c13|advisor|app-month|div:What the month carriesMetal Body · you now release itWater u#0 · the control lacks it: B alone holds it
+  only in B: c13|advisor|app-month|next > next > next > next > next > div:What the month carriesMetal Body · you now release itWater u#0 · the control lacks it: B alone holds it
+  only in B: c13|advisor|app-year|div:What the year carriesFire, over Fire Order · you now grow it#0 · the control lacks it: B alone holds it
+  only in B: c13|advisor|app-year|next > next > next > next > div:What the year carriesFire, over Fire Order · you now grow it#0 · the control lacks it: B alone holds it
+  only in B: c13|seeker|app-day|div:What today carriesWood, over Wood Action · you now grow it↓ #0 · the control lacks it: B alone holds it
+  only in B: c13|seeker|app-day|next > next > next > next > next > div:What today carriesWood, over Wood Action · you now grow it↓ #0 · the control lacks it: B alone holds it
+  only in B: c13|seeker|app-day|next > next > next > next > next > button:Open with Advisor#0 > div:What today carriesWood, over Wood Action · you now grow it↓ #0 · the control lacks it: B alone holds it
+  only in B: c13|seeker|app-day|next > next > next > next > next > button:Open with Advisor#0 > div:What today carriesWood, over Wood Action · you now grow it↓ #0 > next · the control lacks it: B alone holds it
+  only in B: c13|seeker|app-month|div:What the month carriesMetal Body · you now release itWater u#0 · the control lacks it: B alone holds it
+  only in B: c13|seeker|app-month|div:What the month carriesMetal Body · you now release itWater u#0 > next · the control lacks it: B alone holds it
+  only in B: c13|seeker|app-month|next > next > next > next > next > div:What the month carriesMetal Body · you now release itWater u#0 · the control lacks it: B alone holds it
+  only in B: nohour|advisor|app-day|div:What today carriesWood, over Wood Order · you now release it#0 · the control lacks it: B alone holds it
+  only in B: nohour|advisor|app-day|next > next > next > next > next > div:What today carriesWood, over Wood Order · you now release it#0 · the control lacks it: B alone holds it
+  only in B: nohour|advisor|app-month|div:What the month carriesMetal Expression · you now release itW#0 · the control lacks it: B alone holds it
+  only in B: nohour|advisor|app-month|next > next > next > next > next > div:What the month carriesMetal Expression · you now release itW#0 · the control lacks it: B alone holds it
+  only in B: nohour|advisor|app-year|div:What the year carriesFire, over Fire Mind · you now grow it↓#0 · the control lacks it: B alone holds it
+  only in B: nohour|advisor|app-year|next > next > next > next > div:What the year carriesFire, over Fire Mind · you now grow it↓#0 · the control lacks it: B alone holds it
+  only in B: nohour|seeker|app-day|div:What today carriesWood, over Wood Order · you now release it#0 · the control lacks it: B alone holds it
+  only in B: nohour|seeker|app-day|next > next > next > next > next > div:What today carriesWood, over Wood Order · you now release it#0 · the control lacks it: B alone holds it
+  only in B: nohour|seeker|app-day|next > next > next > next > next > button:Open with Advisor#0 > div:What today carriesWood, over Wood Order · you now release it#0 · the control lacks it: B alone holds it
+  only in B: nohour|seeker|app-day|next > next > next > next > next > button:Open with Advisor#0 > div:What today carriesWood, over Wood Order · you now release it#0 > next · the control lacks it: B alone holds it
+  only in B: nohour|seeker|app-month|div:What the month carriesMetal Expression · you now release itW#0 · the control lacks it: B alone holds it
+  only in B: nohour|seeker|app-month|div:What the month carriesMetal Expression · you now release itW#0 > next · the control lacks it: B alone holds it
+  only in B: nohour|seeker|app-month|next > next > next > next > next > div:What the month carriesMetal Expression · you now release itW#0 · the control lacks it: B alone holds it
+  only in B: y丁未|advisor|app-day|div:What today carriesFire Expression · you now release itWood u#0 · the control lacks it: B alone holds it
+  only in B: y丁未|advisor|app-day|next > next > next > next > next > div:What today carriesFire Expression · you now release itWood u#0 · the control lacks it: B alone holds it
+  only in B: y丁未|advisor|app-month|div:What the month carriesFire, over Fire Expression · you now r#0 · the control lacks it: B alone holds it
+  only in B: y丁未|advisor|app-month|next > next > next > next > next > div:What the month carriesFire, over Fire Expression · you now r#0 · the control lacks it: B alone holds it
+  only in B: y丁未|advisor|app-year|div:What the year carriesFire Expression · you now release itEar#0 · the control lacks it: B alone holds it
+  only in B: y丁未|advisor|app-year|next > next > next > next > div:What the year carriesFire Expression · you now release itEar#0 · the control lacks it: B alone holds it
+  only in B: y丁未|seeker|app-day|div:What today carriesFire Expression · you now release itWood u#0 · the control lacks it: B alone holds it
+  only in B: y丁未|seeker|app-day|next > next > next > next > next > div:What today carriesFire Expression · you now release itWood u#0 · the control lacks it: B alone holds it
+  only in B: y丁未|seeker|app-day|next > next > next > next > next > button:Open with Advisor#0 > div:What today carriesFire Expression · you now release itWood u#0 · the control lacks it: B alone holds it
+  only in B: y丁未|seeker|app-day|next > next > next > next > next > button:Open with Advisor#0 > div:What today carriesFire Expression · you now release itWood u#0 > next · the control lacks it: B alone holds it
+  only in B: y丁未|seeker|app-month|div:What the month carriesFire, over Fire Expression · you now r#0 · the control lacks it: B alone holds it
+  only in B: y丁未|seeker|app-month|div:What the month carriesFire, over Fire Expression · you now r#0 > next · the control lacks it: B alone holds it
+  only in B: y丁未|seeker|app-month|next > next > next > next > next > div:What the month carriesFire, over Fire Expression · you now r#0 · the control lacks it: B alone holds it
+the lines of c08|free|app-day| that differ:
+    base: "BODY · YOU GROW IT"
+    planted: "BODY · YOU NOW GROW IT"
