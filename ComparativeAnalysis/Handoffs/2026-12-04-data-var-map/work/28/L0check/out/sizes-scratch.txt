@@ -1,0 +1,73 @@
+# scratch builds of the checker (chkL0/scr at 9189dd6a, never committed, see scripts/scr-run.sh), sizes with no flag and with --no-content-yet
+## s1 new rule, k2.js reads the loader, WelcomeScreen reads the early slice
+start-up load (index.html, its scripts, modulepreloads, stylesheets and their static imports): 7 files, 805.24 KB raw, 241.44 KB gzip
+content chunk content-D2NPT7A4.js: 1260.12 KB raw, 356.18 KB gzip
+content chunk content-DHqnGIP6.js: 30.43 KB raw, 12.13 KB gzip
+content chunk reading-content-C96tUZhx.js: 1427.08 KB raw, 404.36 KB gzip
+content chunk readingCore-DqxYS-tQ.js: 1.30 KB raw, 0.70 KB gzip
+the content file (digest c6a933479605) rides in: reading-content-C96tUZhx.js
+start-up load 805.24 KB raw against the limit of 900 KB
+precached by the service worker: 52 files, the largest assets/reading-content-C96tUZhx.js 1427.08 KB (the line is 2048.00 KB, 2 MiB)
+✓ the content file rides alone in its reading-content chunk, off the start-up load, and every precached file is under 2 MiB
+exit 0
+with --no-content-yet: exit 0
+## s2 the old manualChunks function, the same two probes
+start-up load (index.html, its scripts, modulepreloads, stylesheets and their static imports): 7 files, 3492.14 KB raw, 1001.37 KB gzip
+content chunk content-BZylk1T_.js: 2688.38 KB raw, 760.66 KB gzip
+content chunk content-DI5pLE--.js: 30.43 KB raw, 12.13 KB gzip
+the content file (digest c6a933479605) rides in: content-BZylk1T_.js
+start-up load 3492.14 KB raw against the limit of 900 KB
+precached by the service worker: 50 files, the largest assets/content-BZylk1T_.js 2688.38 KB (the line is 2048.00 KB, 2 MiB)
+✗ no chunk named reading-content: the content file was pulled into content-BZylk1T_.js (vite.config.js, the reading-content group)
+✗ the start-up load holds the content file or names a reading-content chunk: assets/content-BZylk1T_.js
+✗ the start-up load is 3492.14 KB raw, over the limit of 900 KB (it was 803 KB on 9 December 2026). If the shell grew for a reason, raise START_UP_LIMIT_KB in this tool on purpose
+✗ assets/content-BZylk1T_.js is 2688.38 KB, over 2 MiB: split it (work/21/PLAN.md section 4)
+exit 1
+with --no-content-yet: exit 1
+## s3 new rule, WelcomeScreen reads the loader itself
+start-up load (index.html, its scripts, modulepreloads, stylesheets and their static imports): 8 files, 2231.21 KB raw, 645.19 KB gzip
+content chunk content-Cvgr7CXw.js: 30.43 KB raw, 12.13 KB gzip
+content chunk content-DGkXVvuK.js: 1260.01 KB raw, 356.07 KB gzip
+content chunk reading-content-Cw8YCrPF.js: 1427.08 KB raw, 404.36 KB gzip
+content chunk readingCore-Bvwbrl8n.js: 1.30 KB raw, 0.70 KB gzip
+the content file (digest c6a933479605) rides in: reading-content-Cw8YCrPF.js
+start-up load 2231.21 KB raw against the limit of 900 KB
+precached by the service worker: 52 files, the largest assets/reading-content-Cw8YCrPF.js 1427.08 KB (the line is 2048.00 KB, 2 MiB)
+✗ the start-up load holds the content file or names a reading-content chunk: assets/reading-content-Cw8YCrPF.js
+✗ the start-up load is 2231.21 KB raw, over the limit of 900 KB (it was 803 KB on 9 December 2026). If the shell grew for a reason, raise START_UP_LIMIT_KB in this tool on purpose
+exit 1
+with --no-content-yet: exit 1
+## s4 new rule, k2.js reads the JSON by a named import
+start-up load (index.html, its scripts, modulepreloads, stylesheets and their static imports): 6 files, 802.81 KB raw, 240.09 KB gzip
+content chunk content-D2W49SPU.js: 30.43 KB raw, 12.13 KB gzip
+content chunk content-DbJy90OG.js: 1260.12 KB raw, 356.17 KB gzip
+content chunk reading-content-C03WsnKm.js: 1417.72 KB raw, 402.84 KB gzip
+the content file (digest c6a933479605) is bundled in no chunk: no screen of this build reads the loader
+start-up load 802.81 KB raw against the limit of 900 KB
+precached by the service worker: 51 files, the largest assets/reading-content-C03WsnKm.js 1417.72 KB (the line is 2048.00 KB, 2 MiB)
+✗ no chunk named reading-content: this build bundles the content file nowhere (pass --no-content-yet only for a build in which no screen reads the loader yet)
+✗ a chunk is named reading-content (reading-content-C03WsnKm.js) and does not hold the content file
+exit 1
+with --no-content-yet: exit 1
+## s5 old function, k2.js reads the loader, no first screen reads the slice
+start-up load (index.html, its scripts, modulepreloads, stylesheets and their static imports): 6 files, 802.71 KB raw, 240.09 KB gzip
+content chunk content-BKm4fbx3.js: 2688.38 KB raw, 760.66 KB gzip
+content chunk content-DBdWBOaD.js: 30.43 KB raw, 12.13 KB gzip
+the content file (digest c6a933479605) rides in: content-BKm4fbx3.js
+start-up load 802.71 KB raw against the limit of 900 KB
+precached by the service worker: 50 files, the largest assets/content-BKm4fbx3.js 2688.38 KB (the line is 2048.00 KB, 2 MiB)
+✗ no chunk named reading-content: the content file was pulled into content-BKm4fbx3.js (vite.config.js, the reading-content group)
+✗ assets/content-BKm4fbx3.js is 2688.38 KB, over 2 MiB: split it (work/21/PLAN.md section 4)
+exit 1
+with --no-content-yet: exit 1
+## s3 again with index.html pointing at /app/assets (no file of it resolves)
+start-up load (index.html, its scripts, modulepreloads, stylesheets and their static imports): 0 files, 0.00 KB raw, 0.00 KB gzip
+content chunk content-Cvgr7CXw.js: 30.43 KB raw, 12.13 KB gzip
+content chunk content-DGkXVvuK.js: 1260.01 KB raw, 356.07 KB gzip
+content chunk reading-content-Cw8YCrPF.js: 1427.08 KB raw, 404.36 KB gzip
+content chunk readingCore-Bvwbrl8n.js: 1.30 KB raw, 0.70 KB gzip
+the content file (digest c6a933479605) rides in: reading-content-Cw8YCrPF.js
+start-up load 0.00 KB raw against the limit of 900 KB
+precached by the service worker: 52 files, the largest assets/reading-content-Cw8YCrPF.js 1427.08 KB (the line is 2048.00 KB, 2 MiB)
+✓ the content file rides alone in its reading-content chunk, off the start-up load, and every precached file is under 2 MiB
+exit 0

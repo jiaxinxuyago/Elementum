@@ -1,0 +1,39 @@
+# gates on 9189dd6a, run one after another in chkL0/l0
+eslint: ✖ 91 problems (0 errors, 91 warnings) rc=0
+## map1
+✓ data variable map · 133 axes, 359 variables, 139 pages, 1077 fields, 273 obsolete rows · hash 8126e819a015
+  wrote 0, unchanged 1419. Writers: docs 3, xlsx 1, dev 1, station 1412
+  documents: REA_03_Reading_Generation_Schema.md 420 KB, REA_01_Archetype_System.md 34 KB, REA_03A_Data_Variable_Map_Pages.md 280 KB (limit 450 KB each)
+rc=0
+## twins
+✓ 109 axis cards (13 station folders, 24 new axes, 72 classes named in REA_01) and 00_AXES.md in Reading/Database/templates/by_axis/json, copied to by_axis/md
+✓ 297 variable records (json + md), the map block in 105 pivots and 00_INDEX.md in Reading/Database/templates/by_variable
+✓ 359 placeholder templates, one for each variable, in the folder of its axis under Reading/Database/templates/by_axis/json
+rc=0
+## map3
+✓ data variable map · 133 axes, 359 variables, 139 pages, 1077 fields, 273 obsolete rows · hash 8126e819a015
+  wrote 0, unchanged 1419. Writers: docs 3, xlsx 1, dev 1, station 1412
+  documents: REA_03_Reading_Generation_Schema.md 420 KB, REA_01_Archetype_System.md 34 KB, REA_03A_Data_Variable_Map_Pages.md 280 KB (limit 450 KB each)
+rc=0
+## mapcheck
+✓ data variable map · 133 axes, 359 variables, 139 pages, 1077 fields, 273 obsolete rows · hash 8126e819a015
+  811 generated files agree with the source. Writers: docs 3, xlsx 1, dev 1, station 1412
+  608 files that repeat station text were not compared (the twin tool writes them again on its next run)
+rc=0
+## content-check
+reading-content.json and its early slice are current (8710 units of 282 variables, 1.70 MB, 1.46 MB compact; early slice 10 units, 1.4 KB).
+rc=0
+## md-check
+The md twins agree with the station: 284 twins, 8147 editable words, the sync base is current, every generated file is as a tool wrote it, and every copy in code of a word written from an md twin that can be read at its place holds it.
+rc=0
+## git status after the map steps and the two checks (empty = clean)
+## npm run check: rc=0, 491 lines, ✖ 91 problems (0 errors, 91 warnings)
+## git status after npm run check (empty = clean)
+## sizes on my live build, no flag
+start-up load 802.71 KB raw against the limit of 900 KB
+precached by the service worker: 50 files, the largest assets/content-CtxU0xxu.js 1260.01 KB (the line is 2048.00 KB, 2 MiB)
+✗ no chunk named reading-content: this build bundles the content file nowhere (pass --no-content-yet only for a build in which no screen reads the loader yet)
+exit 1
+## sizes --no-content-yet, live then dev
+✓ the start-up load is under its limit and every precached file is under 2 MiB (--no-content-yet: the content file is not bundled)
+✓ the start-up load is under its limit and every precached file is under 2 MiB (--no-content-yet: the content file is not bundled)

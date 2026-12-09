@@ -1,0 +1,12 @@
+# builds of 9189dd6a (my worktree chkL0/l0) against origin/main d2ad3bfb (chkL0/main), 9 December 2026
+live: 334 files in L0, 334 in main, 0 sha1 lines differ
+dev (VITE_DEVTOOLS=1): 338 files in L0, 338 in main, 0 sha1 lines differ
+live marker DevBar: 0 files
+live marker data-devbar: 0 files
+live marker dataVarMap: 0 files
+live marker reading-content: 0 files
+the dists the builder walked against my builds: live 0 differ, dev 0 differ
+l0-live-build: rc=0
+main-live-build: rc=0
+l0-dev-build: rc=0
+main-dev-build: rc=0

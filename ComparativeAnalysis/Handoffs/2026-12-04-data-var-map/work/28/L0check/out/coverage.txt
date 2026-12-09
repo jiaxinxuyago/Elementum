@@ -1,0 +1,247 @@
+# the kept walks of the builder (scratchpad/L0b/proof): screens per route (all/with own text), map pages met, special screens, taps tried on the capped routes
+== main_live 1628 screens; 911 with own text; 717 same_as; 114 left_route
+   app-codex          advisor 10/9 free 10/9 seeker 10/9
+   app-compat         advisor 2/2 free 2/2 seeker 2/2
+   app-consultant     advisor 4/3 free 4/3 seeker 4/3
+   app-day            advisor 18/13 free 8/4 seeker 21/12
+   app-daymaster      advisor 120/76 free 120/68 seeker 120/68
+   app-draw           advisor 8/6 free 3/2 seeker 8/6
+   app-guidance       advisor 4/4 free 10/7 seeker 10/7
+   app-manual         advisor 8/2 free 8/2 seeker 8/2
+   app-month          advisor 12/7 free 8/4 seeker 12/7
+   app-pillars        advisor 3/1 free 3/1 seeker 3/1
+   app-profile        advisor 5/3 free 15/6 seeker 5/3
+   app-reading        advisor 120/76 free 120/68 seeker 120/68
+   app-selfreport     advisor 3/1 free 3/1 seeker 3/1
+   app-today          advisor 12/12 free 5/5 seeker 12/12
+   app-year           advisor 11/6 free 8/4 seeker 8/4
+   chart-resonance    advisor 3/2 free 3/2 seeker 3/2
+   compat-friends     advisor 25/4 free 25/4 seeker 25/4
+   compat-reveal      advisor 2/1 free 8/4 seeker 2/1
+   loading            advisor 0/0 free 1/1 seeker 0/0
+   reveal             advisor 120/78 free 120/75 seeker 120/75
+   step1              advisor 0/0 free 24/4 seeker 0/0
+   step2              advisor 0/0 free 17/3 seeker 0/0
+   step3              advisor 0/0 free 20/4 seeker 0/0
+   step4              advisor 0/0 free 25/6 seeker 0/0
+   step4a             advisor 0/0 free 10/3 seeker 0/0
+   step5              advisor 0/0 free 3/2 seeker 0/0
+   step6              advisor 0/0 free 6/2 seeker 0/0
+   step6a             advisor 0/0 free 6/3 seeker 0/0
+   step7              advisor 0/0 free 6/4 seeker 0/0
+   step7a             advisor 0/0 free 29/6 seeker 0/0
+   welcome            advisor 0/0 free 12/9 seeker 0/0
+   pages with a test: 139 met: 34 not met: 105
+   NOT MET: revelation.story.cond, revelation.story.energy, revelation.story.model, revelation.story.rx, reading.dm.condition, reading.dm.core, reading.dm.energies, reading.dm.line, reading.dm.nature, reading.dm.run, reading.dm.type, reading.dm.who, reading.energy, reading.energy.fn.keywords, reading.energy.fn.measures, reading.energy.fn.open, reading.energy.fn.remedy, reading.energy.fn.where, reading.energy.own.hold, reading.energy.own.nature, reading.energy.own.why, reading.sheet, guidance.blueprint.open, guidance.blueprint.pairings, guidance.blueprint.runs, guidance.blueprint.season, guidance.blueprint.seen, guidance.blueprint.structure, guidance.blueprint.unseen, guidance.chapters.board, guidance.chapters.chapter, guidance.chapters.close, guidance.chapters.decade, guidance.chapters.gap, guidance.chapters.open, guidance.chapters.sections, guidance.chapters.years, guidance.domain.decade, guidance.domain.how, guidance.domain.locked, guidance.domain.open, guidance.domain.seats, guidance.domain.year, guidance.domains, guidance.hub, guidance.stars.close, guidance.stars.guests, guidance.stars.open, guidance.stars.years, almanac.day, almanac.day.cond.behind, almanac.day.cond.measures, almanac.day.cond.open, almanac.day.cond.why.1, almanac.day.cond.why.2, almanac.day.sits.behind, almanac.day.sits.lands, almanac.day.sits.open, almanac.day.sits.week, almanac.day.sits.work.energy, almanac.day.sits.work.five, almanac.day.sits.work.land, almanac.hub, almanac.month, almanac.month.lands.domains, almanac.month.lands.open, almanac.month.sits.behind, almanac.month.sits.open, almanac.month.sits.work.energy, almanac.month.sits.work.five, almanac.month.sits.work.land, almanac.year, almanac.year.unwritten, almanac.year.energy.close, almanac.year.energy.open, almanac.year.energy.portrait, almanac.year.energy.reactions, almanac.year.energy.signs, almanac.year.measures.domain, almanac.year.measures.open, almanac.year.zodiac.animal, almanac.year.zodiac.months, almanac.year.zodiac.open, almanac.year.zodiac.stars, almanac.year.zodiac.meetings, almanac.year.zodiac.turns, compat.add.current, compat.add.date, compat.add.gender, compat.add.hour, compat.add.hourwindow, compat.add.leave, compat.add.name, compat.door, compat.fit.open, compat.fit.reading, compat.meas.behind, compat.meas.measure, compat.meas.open, compat.reveal, profile.hour.result, profile.recovery, upgrade.ceremony, upgrade.welcome, app.error
+== l0_live 1628 screens; 911 with own text; 717 same_as; 114 left_route
+   app-codex          advisor 10/9 free 10/9 seeker 10/9
+   app-compat         advisor 2/2 free 2/2 seeker 2/2
+   app-consultant     advisor 4/3 free 4/3 seeker 4/3
+   app-day            advisor 18/13 free 8/4 seeker 21/12
+   app-daymaster      advisor 120/76 free 120/68 seeker 120/68
+   app-draw           advisor 8/6 free 3/2 seeker 8/6
+   app-guidance       advisor 4/4 free 10/7 seeker 10/7
+   app-manual         advisor 8/2 free 8/2 seeker 8/2
+   app-month          advisor 12/7 free 8/4 seeker 12/7
+   app-pillars        advisor 3/1 free 3/1 seeker 3/1
+   app-profile        advisor 5/3 free 15/6 seeker 5/3
+   app-reading        advisor 120/76 free 120/68 seeker 120/68
+   app-selfreport     advisor 3/1 free 3/1 seeker 3/1
+   app-today          advisor 12/12 free 5/5 seeker 12/12
+   app-year           advisor 11/6 free 8/4 seeker 8/4
+   chart-resonance    advisor 3/2 free 3/2 seeker 3/2
+   compat-friends     advisor 25/4 free 25/4 seeker 25/4
+   compat-reveal      advisor 2/1 free 8/4 seeker 2/1
+   loading            advisor 0/0 free 1/1 seeker 0/0
+   reveal             advisor 120/78 free 120/75 seeker 120/75
+   step1              advisor 0/0 free 24/4 seeker 0/0
+   step2              advisor 0/0 free 17/3 seeker 0/0
+   step3              advisor 0/0 free 20/4 seeker 0/0
+   step4              advisor 0/0 free 25/6 seeker 0/0
+   step4a             advisor 0/0 free 10/3 seeker 0/0
+   step5              advisor 0/0 free 3/2 seeker 0/0
+   step6              advisor 0/0 free 6/2 seeker 0/0
+   step6a             advisor 0/0 free 6/3 seeker 0/0
+   step7              advisor 0/0 free 6/4 seeker 0/0
+   step7a             advisor 0/0 free 29/6 seeker 0/0
+   welcome            advisor 0/0 free 12/9 seeker 0/0
+   pages with a test: 139 met: 34 not met: 105
+== main_dev5 937 screens; 539 with own text; 398 same_as; 61 left_route
+   app-codex          free 10/9
+   app-compat         free 2/2
+   app-consultant     free 4/3
+   app-day            free 21/12
+   app-daymaster      free 120/94
+   app-draw           free 107/68
+   app-guidance       free 107/71
+   app-manual         free 8/2
+   app-month          free 14/8
+   app-pillars        free 4/2
+   app-profile        free 15/6
+   app-reading        free 120/73
+   app-selfreport     free 3/1
+   app-today          free 5/5
+   app-year           free 62/29
+   chart-resonance    free 3/2
+   compat-friends     free 53/8
+   loading            free 1/1
+   reveal             free 120/97
+   step1              free 24/4
+   step2              free 17/3
+   step3              free 20/4
+   step4              free 25/6
+   step4a             free 10/3
+   step5              free 3/2
+   step6              free 6/2
+   step6a             free 6/3
+   step7              free 6/4
+   step7a             free 29/6
+   welcome            free 12/9
+   pages with a test: 139 met: 76 not met: 63
+   NOT MET: revelation.story.cond, revelation.story.energy, revelation.story.model, revelation.story.rx, reading.daymaster.claims, reading.daymaster.edge, reading.daymaster.five, reading.daymaster.head, reading.daymaster.run, reading.daymaster.sign, reading.daymaster.type, reading.energy.fn.keywords, reading.energy.fn.measures, reading.energy.fn.open, reading.energy.fn.remedy, reading.energy.fn.where, reading.energy.own.hold, reading.energy.own.nature, reading.energy.own.why, guidance.blueprint.pairings, guidance.blueprint.runs, guidance.blueprint.season, guidance.blueprint.seen, guidance.blueprint.structure, guidance.blueprint.unseen, guidance.chapters.close, guidance.chapters.gap, guidance.chapters.sections, guidance.chapters.years, guidance.domain.decade, guidance.domain.seats, guidance.domain.year, guidance.stars.years, almanac.day.cond.why.1, almanac.day.cond.why.2, almanac.day.sits.lands, almanac.day.sits.week, almanac.day.sits.work.energy, almanac.day.sits.work.five, almanac.day.sits.work.land, almanac.month.lands.domains, almanac.month.sits.work.energy, almanac.month.sits.work.five, almanac.month.sits.work.land, almanac.year.unwritten, almanac.year.measures.domain, almanac.year.zodiac.months, almanac.year.zodiac.meetings, almanac.year.zodiac.turns, compat.add.current, compat.add.gender, compat.add.hourwindow, compat.fit.open, compat.fit.reading, compat.meas.behind, compat.meas.measure, compat.meas.open, compat.reveal, profile.hour.result, profile.recovery, upgrade.ceremony, upgrade.welcome, app.error
+== l0_dev5 937 screens; 539 with own text; 398 same_as; 61 left_route
+   app-codex          free 10/9
+   app-compat         free 2/2
+   app-consultant     free 4/3
+   app-day            free 21/12
+   app-daymaster      free 120/94
+   app-draw           free 107/68
+   app-guidance       free 107/71
+   app-manual         free 8/2
+   app-month          free 14/8
+   app-pillars        free 4/2
+   app-profile        free 15/6
+   app-reading        free 120/73
+   app-selfreport     free 3/1
+   app-today          free 5/5
+   app-year           free 62/29
+   chart-resonance    free 3/2
+   compat-friends     free 53/8
+   loading            free 1/1
+   reveal             free 120/97
+   step1              free 24/4
+   step2              free 17/3
+   step3              free 20/4
+   step4              free 25/6
+   step4a             free 10/3
+   step5              free 3/2
+   step6              free 6/2
+   step6a             free 6/3
+   step7              free 6/4
+   step7a             free 29/6
+   welcome            free 12/9
+   pages with a test: 139 met: 76 not met: 63
+== planted_live 642 screens; 318 with own text; 324 same_as; 49 left_route
+   app-codex          free 10/9
+   app-compat         free 2/2
+   app-consultant     free 4/3
+   app-day            free 8/4
+   app-daymaster      free 120/68
+   app-draw           free 3/2
+   app-guidance       free 10/7
+   app-manual         free 8/2
+   app-month          free 8/4
+   app-pillars        free 3/1
+   app-profile        free 15/6
+   app-reading        free 120/68
+   app-selfreport     free 3/1
+   app-today          free 5/5
+   app-year           free 8/4
+   chart-resonance    free 3/2
+   compat-friends     free 25/4
+   compat-reveal      free 8/4
+   loading            free 1/1
+   reveal             free 120/75
+   step1              free 24/4
+   step2              free 17/3
+   step3              free 20/4
+   step4              free 25/6
+   step4a             free 10/3
+   step5              free 3/2
+   step6              free 6/2
+   step6a             free 6/3
+   step7              free 6/4
+   step7a             free 29/6
+   welcome            free 12/9
+   pages with a test: 139 met: 34 not met: 105
+== main_live 1628
+   Your Day Master is now           0 screens
+   A more exact reading             0 screens
+   The Candle                       4 screens
+   The Rain                         254 screens
+   hour unknown                     0 screens
+   Ask anything about your path     0 screens
+   Start typing a city              0 screens
+   Their name                       0 screens
+   Rendering your card              0 screens
+   Image saved                      0 screens
+   Founding                         25 screens
+   Seeker                           77 screens
+   Unlock                           8 screens
+   \$                               35 screens
+   Sign in                          12 screens
+   Email                            0 screens
+   Password                         0 screens
+   Install                          0 screens
+   Welcome to                       0 screens
+   welcome start text: "The Oak\nThe Vine\nThe Sun\nThe Candle\nThe Mountain\nThe Field\nThe Blade\nThe Jewel\nThe Ocean\nThe Rain\nELEMENTUM\n\nTen signs. Five energies.\nWhich one are you?\n\nOPEN YOUR READING\n→\nHave an account?\nSign in\nStart a new chart·Terms·Privacy\n"
+   reveal advisor: 120 records, first taps tried 32, second-level taps tried 32, max depth 2
+   reveal free: 120 records, first taps tried 32, second-level taps tried 41, max depth 2
+   reveal seeker: 120 records, first taps tried 32, second-level taps tried 41, max depth 2
+   app-reading advisor: 120 records, first taps tried 32, second-level taps tried 46, max depth 2
+   app-reading free: 120 records, first taps tried 32, second-level taps tried 55, max depth 2
+   app-reading seeker: 120 records, first taps tried 32, second-level taps tried 55, max depth 2
+   app-daymaster advisor: 120 records, first taps tried 32, second-level taps tried 46, max depth 2
+   app-daymaster free: 120 records, first taps tried 32, second-level taps tried 55, max depth 2
+   app-daymaster seeker: 120 records, first taps tried 32, second-level taps tried 55, max depth 2
+== main_dev5 937
+   Your Day Master is now           0 screens
+   A more exact reading             0 screens
+   The Candle                       4 screens
+   The Rain                         178 screens
+   hour unknown                     0 screens
+   Ask anything about your path     0 screens
+   Start typing a city              0 screens
+   Their name                       2 screens
+   Rendering your card              0 screens
+   Image saved                      0 screens
+   Founding                         73 screens
+   Seeker                           143 screens
+   Unlock                           10 screens
+   \$                               78 screens
+   Sign in                          10 screens
+   Email                            0 screens
+   Password                         0 screens
+   Install                          0 screens
+   Welcome to                       0 screens
+   welcome start text: "The Oak\nThe Vine\nThe Sun\nThe Candle\nThe Mountain\nThe Field\nThe Blade\nThe Jewel\nThe Ocean\nThe Rain\nELEMENTUM\n\nTen signs. Five energies.\nWhich one are you?\n\nOPEN YOUR READING\n→\nHave an account?\nSign in\nStart a new chart·Terms·Privacy\n"
+   reveal free: 120 records, first taps tried 29, second-level taps tried 37, max depth 2
+   app-reading free: 120 records, first taps tried 26, second-level taps tried 75, max depth 2
+   app-daymaster free: 120 records, first taps tried 29, second-level taps tried 46, max depth 2
+== main_dev_2t 1738
+   Your Day Master is now           0 screens
+   A more exact reading             0 screens
+   The Candle                       4 screens
+   The Rain                         352 screens
+   hour unknown                     0 screens
+   Ask anything about your path     0 screens
+   Start typing a city              0 screens
+   Their name                       4 screens
+   Rendering your card              4 screens
+   Image saved                      0 screens
+   Founding                         121 screens
+   Seeker                           191 screens
+   Unlock                           10 screens
+   \$                               127 screens
+   Sign in                          10 screens
+   Email                            0 screens
+   Password                         0 screens
+   Install                          0 screens
+   Welcome to                       0 screens
+   welcome start text: "The Oak\nThe Vine\nThe Sun\nThe Candle\nThe Mountain\nThe Field\nThe Blade\nThe Jewel\nThe Ocean\nThe Rain\nELEMENTUM\n\nTen signs. Five energies.\nWhich one are you?\n\nOPEN YOUR READING\n→\nHave an account?\nSign in\nStart a new chart·Terms·Privacy\n"
+   reveal free: 120 records, first taps tried 29, second-level taps tried 37, max depth 2
+   reveal seeker: 120 records, first taps tried 29, second-level taps tried 25, max depth 2
+   app-reading free: 120 records, first taps tried 26, second-level taps tried 75, max depth 2
+   app-reading seeker: 120 records, first taps tried 26, second-level taps tried 75, max depth 2
+   app-daymaster free: 120 records, first taps tried 29, second-level taps tried 46, max depth 2
+   app-daymaster seeker: 120 records, first taps tried 29, second-level taps tried 32, max depth 2

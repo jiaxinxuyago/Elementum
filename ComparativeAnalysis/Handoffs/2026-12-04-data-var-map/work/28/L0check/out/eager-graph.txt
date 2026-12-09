@@ -1,0 +1,5 @@
+static graph of main.jsx: 61 files, 57 js/jsx
+in the graph and NOT matched by EAGER_FILES: 0
+content/ files in the graph: src/content/compatContent.js
+non js in graph: site.config.json, src/components/reading/reading.css, src/styles/global.css, src/styles/motion.css
+matched by EAGER_FILES and not in the graph: 6 src/content/readingContentCore.js, src/content/readingContentEager.js, src/icons/obsolete/readingIconsV1.js, src/infra/sentry.js, src/lib/cardExport.js, src/lib/fontEmbed.js

@@ -1,0 +1,35 @@
+# compare on hand made runs (chkL0/syn), no browser. A and B differ in one reading word on c08|free|app-reading|
+## 1. the control never met that screen
+A A1 (2 screens)
+B B1 (2 screens)
+control C1 (1 screens): text differs from A on 0
+text: 2 screens in both, 1 the same byte for byte, 1 differ; 0 only in A, 0 only in B
+  of those, the walk's own noise (the same in the control): 1 that differ, 0 only in A, 0 only in B. Left as differences: 0, 0, 0
+pixels: 0 screenshots compared, 0 identical, 0 within the control's noise, 0 over it
+✓ the same words and the same screens
+exit 0
+## 2. the control differs from A on that screen in a clock line only
+A A2 (1 screens)
+B B2 (1 screens)
+control C2 (1 screens): text differs from A on 1
+text: 1 screens in both, 0 the same byte for byte, 1 differ; 0 only in A, 0 only in B
+  of those, the walk's own noise (the same in the control): 1 that differ, 0 only in A, 0 only in B. Left as differences: 0, 0, 0
+pixels: 0 screenshots compared, 0 identical, 0 within the control's noise, 0 over it
+✓ the same words and the same screens
+exit 0
+## 3. two runs that walked nothing
+A A3 (0 screens)
+B B3 (0 screens)
+text: 0 screens in both, 0 the same byte for byte, 0 differ; 0 only in A, 0 only in B
+pixels: 0 screenshots compared, 0 identical, 0 within the control's noise, 0 over it
+✓ the same words and the same screens
+exit 0
+## 4. B lost a screen A holds, and the control lost it too
+A A4 (2 screens)
+B B4 (1 screens)
+control C4 (1 screens): text differs from A on 0
+text: 1 screens in both, 1 the same byte for byte, 0 differ; 1 only in A, 0 only in B
+  of those, the walk's own noise (the same in the control): 0 that differ, 1 only in A, 0 only in B. Left as differences: 0, 0, 0
+pixels: 0 screenshots compared, 0 identical, 0 within the control's noise, 0 over it
+✓ the same words and the same screens
+exit 0

@@ -1,0 +1,19 @@
+The Almanac month route alone, case c08 as Seeker, --par 1, no screenshots: main's live dist and G1's live dist, three walks each, one after another in one slot (scripts/run_month.sh).
+main_1: 12 screens. First screen: reader on (1 of 6 · 1 min), 578 characters
+g1_1: 12 screens. First screen: reader on (1 of 6 · 1 min), 578 characters
+main_2: 12 screens. First screen: reader on (1 of 6 · 1 min), 578 characters
+g1_2: 12 screens. First screen: reader on (1 of 6 · 1 min), 578 characters
+main_3: 12 screens. First screen: reader on (1 of 6 · 1 min), 578 characters
+g1_3: 12 screens. First screen: reader on (1 of 6 · 1 min), 578 characters
+--- compare main_1 g1_1
+text: 12 screens in both, 12 the same byte for byte, 0 differ; 0 only in A, 0 only in B
+✓ the same words and the same screens
+--- compare main_2 g1_2
+text: 12 screens in both, 12 the same byte for byte, 0 differ; 0 only in A, 0 only in B
+✓ the same words and the same screens
+--- compare main_3 g1_3
+text: 12 screens in both, 12 the same byte for byte, 0 differ; 0 only in A, 0 only in B
+✓ the same words and the same screens
+--- compare main_1 main_2 (main against itself)
+text: 12 screens in both, 12 the same byte for byte, 0 differ; 0 only in A, 0 only in B
+✓ the same words and the same screens
