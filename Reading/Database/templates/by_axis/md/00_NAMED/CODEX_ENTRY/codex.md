@@ -68,10 +68,10 @@
 | `ref["Yin / Yang Polarity"]` | Your Day Master is {polarity} {element}. |
 | `ref.polarity.yin` | Yin |
 | `ref.polarity.yang` | Yang |
-| `almanac_note["The Five Elements"]` · read-only: still shown from Elementum_App/src/components/dashboard/tabs/CompatB1.jsx, Elementum_App/src/components/journey/DepthViews.jsx, editable once its screen reads the content file | The five elements |
-| `almanac_note["Life Chapters"]` · read-only: still shown from Elementum_App/src/components/dashboard/tabs/CompatB1.jsx, Elementum_App/src/components/journey/DepthViews.jsx, editable once its screen reads the content file | Decades and years |
-| `almanac_note["Clashes & Combinations"]` · read-only: still shown from Elementum_App/src/components/dashboard/tabs/CompatB1.jsx, Elementum_App/src/components/journey/DepthViews.jsx, editable once its screen reads the content file | Clashes and combinations |
-| `almanac_note["Void & Empty Branch"]` · read-only: still shown from Elementum_App/src/components/dashboard/tabs/CompatB1.jsx, Elementum_App/src/components/journey/DepthViews.jsx, editable once its screen reads the content file | Void days |
-| `almanac_note["The Council"]` · read-only: still shown from Elementum_App/src/components/dashboard/tabs/CompatB1.jsx, Elementum_App/src/components/journey/DepthViews.jsx, editable once its screen reads the content file | The ten gods |
-| `almanac_note.door.label` · read-only: still shown from Elementum_App/src/components/dashboard/tabs/CompatB1.jsx, Elementum_App/src/components/journey/DepthViews.jsx, editable once its screen reads the content file | The terms, in the Codex |
-| `almanac_note.door.fallback` · read-only: still shown from Elementum_App/src/components/dashboard/tabs/CompatB1.jsx, Elementum_App/src/components/journey/DepthViews.jsx, editable once its screen reads the content file | How a chart is read |
+| `almanac_note["The Five Elements"]` · read-only: still shown from Elementum_App/src/components/journey/DepthViews.jsx, editable once its screen reads the content file | The five elements |
+| `almanac_note["Life Chapters"]` · read-only: still shown from Elementum_App/src/components/journey/DepthViews.jsx, editable once its screen reads the content file | Decades and years |
+| `almanac_note["Clashes & Combinations"]` · read-only: still shown from Elementum_App/src/components/journey/DepthViews.jsx, editable once its screen reads the content file | Clashes and combinations |
+| `almanac_note["Void & Empty Branch"]` · read-only: still shown from Elementum_App/src/components/journey/DepthViews.jsx, editable once its screen reads the content file | Void days |
+| `almanac_note["The Council"]` · read-only: still shown from Elementum_App/src/components/journey/DepthViews.jsx, editable once its screen reads the content file | The ten gods |
+| `almanac_note.door.label` · read-only: still shown from Elementum_App/src/components/journey/DepthViews.jsx, editable once its screen reads the content file | The terms, in the Codex |
+| `almanac_note.door.fallback` · read-only: still shown from Elementum_App/src/components/journey/DepthViews.jsx, editable once its screen reads the content file | How a chart is read |

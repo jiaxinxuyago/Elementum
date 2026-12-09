@@ -16,13 +16,13 @@
 
 | Key | Words |
 |---|---|
-| `tie.same.said` · read-only: still shown from Elementum_App/src/components/dashboard/tabs/CompatB1.jsx, editable once its screen reads the content file | You match |
-| `tie.same.sign` · read-only: still shown from Elementum_App/src/components/dashboard/tabs/CompatB1.jsx, editable once its screen reads the content file | 比 |
-| `tie["you-generate"].said` · read-only: still shown from Elementum_App/src/components/dashboard/tabs/CompatB1.jsx, editable once its screen reads the content file | You feed them |
-| `tie["you-generate"].sign` · read-only: still shown from Elementum_App/src/components/dashboard/tabs/CompatB1.jsx, editable once its screen reads the content file | 生 |
-| `tie["they-generate"].said` · read-only: still shown from Elementum_App/src/components/dashboard/tabs/CompatB1.jsx, editable once its screen reads the content file | They feed you |
-| `tie["they-generate"].sign` · read-only: still shown from Elementum_App/src/components/dashboard/tabs/CompatB1.jsx, editable once its screen reads the content file | 生 |
-| `tie["you-control"].said` · read-only: still shown from Elementum_App/src/components/dashboard/tabs/CompatB1.jsx, editable once its screen reads the content file | You shape them |
-| `tie["you-control"].sign` · read-only: still shown from Elementum_App/src/components/dashboard/tabs/CompatB1.jsx, editable once its screen reads the content file | 克 |
-| `tie["they-control"].said` · read-only: still shown from Elementum_App/src/components/dashboard/tabs/CompatB1.jsx, editable once its screen reads the content file | They shape you |
-| `tie["they-control"].sign` · read-only: still shown from Elementum_App/src/components/dashboard/tabs/CompatB1.jsx, editable once its screen reads the content file | 克 |
+| `tie.same.said` | You match |
+| `tie.same.sign` | 比 |
+| `tie["you-generate"].said` | You feed them |
+| `tie["you-generate"].sign` | 生 |
+| `tie["they-generate"].said` | They feed you |
+| `tie["they-generate"].sign` | 生 |
+| `tie["you-control"].said` | You shape them |
+| `tie["you-control"].sign` | 克 |
+| `tie["they-control"].said` | They shape you |
+| `tie["they-control"].sign` | 克 |

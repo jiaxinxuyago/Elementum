@@ -5155,10 +5155,7 @@
       "source": {
         "kind": "station",
         "path": "TEMPLATED/tpl_type.json",
-        "key": "candidates.circle",
-        "also": [
-          "components/dashboard/tabs/CompatB1.jsx:206 (the cta form typed as a literal, the headline of the compatibility door)"
-        ]
+        "key": "candidates.circle"
       },
       "pages": [
         "revelation.story.rx",
@@ -5173,7 +5170,7 @@
       "flag_note": {
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
-      "notes": "Slots: Bond, El, Fuel. The cta form is also typed as a literal on the compatibility door, which does not read the station.",
+      "notes": "Slots: Bond, El, Fuel. The cta form is also typed as a literal on the compatibility door, which does not read the station. B26 G4 (9 December 2026): CompatB1.jsx reads the headline of the door (the cta form) from the content file through the dev door, and breaks it after its second word as before (cta).",
       "read": "yes",
       "reader": [
         "dashboard/tabs/CompatB1.jsx",
@@ -9710,11 +9707,7 @@
       "source": {
         "kind": "station",
         "path": "00_NAMED/THREAD_STAND/thread_stands.json",
-        "key": "candidates.where",
-        "also": [
-          "components/dashboard/tabs/CompatB1.jsx:71 WHERE (The app reads this code copy until its B26 batch switches the screen.)",
-          "components/dashboard/tabs/CompatB1.jsx:72 stand (WHERE[b.level], and Even for a level it does not hold)"
-        ]
+        "key": "candidates.where"
       },
       "pages": [
         "compat.meas.measure"
@@ -9725,15 +9718,11 @@
       "flag_note": {
         "SPECIAL_FAMILY": "THREAD_STAND: A computed outcome: where a thread measure stands."
       },
-      "notes": "B26 S6 (8 December 2026): the words moved into the station file beside the card of THREAD_STAND (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/dashboard/tabs/CompatB1.jsx, WHERE.",
-      "lock_base": {
-        "00_NAMED/THREAD_STAND/thread_stands.json · where.Even": "8c29bf34483d",
-        "00_NAMED/THREAD_STAND/thread_stands.json · where[\"Them, a little\"]": "1d68aca9d3c1",
-        "00_NAMED/THREAD_STAND/thread_stands.json · where[\"Them, clearly\"]": "a4d044ab9804",
-        "00_NAMED/THREAD_STAND/thread_stands.json · where[\"You, a little\"]": "04302aeddf3d",
-        "00_NAMED/THREAD_STAND/thread_stands.json · where[\"You, clearly\"]": "f39c43c121f7"
-      },
-      "dev_only": "The words of the compatibility page of the design pass (CompatB1.jsx). The live build drops that page. No code reads the unit yet: its screen batch reads it through the dev part."
+      "notes": "B26 S6 (8 December 2026): the words moved into the station file beside the card of THREAD_STAND (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/dashboard/tabs/CompatB1.jsx, WHERE. B26 G4 (9 December 2026): CompatB1.jsx reads the words of a stand from the content file through the dev door (stand), by the member WHERE names for the level. No code copy is left, so the lock is off.",
+      "dev_only": "The words of the compatibility page of the design pass (CompatB1.jsx). The live build drops that page. components/dashboard/tabs/CompatB1.jsx (the pair page of the design pass) reads it through the dev part (B26 G4).",
+      "engine_keys": [
+        "components/dashboard/tabs/CompatB1.jsx:71 WHERE (the stand of each level of a thread, 1 to 5: the member of THREAD_STAND, the address of its words in the content file, and what the count test of the axis reads. A key of the page, never printed from here. By owner Q35 it stays in code.)"
+      ]
     },
     {
       "id": "code.almanacResolve.LIFT_WORD",
@@ -9818,17 +9807,13 @@
       "forms": 2,
       "form_axis": "PART",
       "alternates": 1,
-      "units": 10,
-      "written": 10,
+      "units": 14,
+      "written": 14,
       "status": "live",
       "source": {
         "kind": "station",
         "path": "00_NAMED/LEVEL/levels.json",
-        "key": "candidates.stand",
-        "also": [
-          "components/journey/MetricBars.jsx:67 (trait and style. The app reads this code copy until its B26 batch switches the screen.)",
-          "components/dashboard/tabs/CompatB1.jsx:72 stand (trait. A thread is said with WHERE)"
-        ]
+        "key": "candidates.stand"
       },
       "pages": [
         "reading.energy.fn.measures",
@@ -9841,19 +9826,11 @@
       "flag_note": {
         "SPECIAL_FAMILY": "LEVEL: A computed outcome: the level a measure takes for this chart, this day or this pair."
       },
-      "notes": "A sentence built from the level or the end a thread leans to. The same sentence pattern is typed in three files. B26 S6 (8 December 2026): the words moved into the station file beside the card of LEVEL (owner Q34), read from the code by script, never retyped. Forms 2 (PART), units 10. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/journey/MetricBars.jsx, the stand line. B26 G3 (9 December 2026): the day page reads the words from the content file (almanacWords.js standWord). The energy page and the pair page still hold their copies.",
-      "lock_base": {
-        "00_NAMED/LEVEL/levels.json · stand[\"1\"].style": "49da97e7dc99",
-        "00_NAMED/LEVEL/levels.json · stand[\"1\"].trait": "8187c53ac345",
-        "00_NAMED/LEVEL/levels.json · stand[\"2\"].style": "49da97e7dc99",
-        "00_NAMED/LEVEL/levels.json · stand[\"2\"].trait": "54eb3f0c82cb",
-        "00_NAMED/LEVEL/levels.json · stand[\"3\"].style": "ee9efbe6df82",
-        "00_NAMED/LEVEL/levels.json · stand[\"3\"].trait": "9da56ae67d09",
-        "00_NAMED/LEVEL/levels.json · stand[\"4\"].style": "49da97e7dc99",
-        "00_NAMED/LEVEL/levels.json · stand[\"4\"].trait": "e3e471df3bbf",
-        "00_NAMED/LEVEL/levels.json · stand[\"5\"].style": "49da97e7dc99",
-        "00_NAMED/LEVEL/levels.json · stand[\"5\"].trait": "9a291199fb15"
-      }
+      "notes": "A sentence built from the level or the end a thread leans to. The same sentence pattern is typed in three files. B26 S6 (8 December 2026): the words moved into the station file beside the card of LEVEL (owner Q34), read from the code by script, never retyped. Forms 2 (PART), units 10. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/journey/MetricBars.jsx, the stand line. B26 G3 (9 December 2026): the day page reads the words from the content file (almanacWords.js standWord). The energy page and the pair page still hold their copies. B26 G4 (9 December 2026): MetricBars.jsx and the pair page of the design pass (CompatB1.jsx, through the dev door) read the words of a level from the content file. The J list: the words around the measures (the label a screen reader reads on a thread and on a level, the head of the measures read one at a time, the words that join the two ends of a thread: MetricBars.jsx:18, 22, 36, 62, 66, and the same label of a level at CompatB1.jsx:157), read from the code by script, are in the station under candidates.stand.frame, a member beside the axis. No code copy is left, so the lock is off.",
+      "members_beside_axis": {
+        "frame": "The words around the measures, the same for every level: what a screen reader reads on a thread and on a level (aria.step, aria.level), the head of the measures read one at a time (deep.head), and the two ends of a thread joined (deep.or)."
+      },
+      "units_reason": "14: two words a level (trait and style, 10), and the four frames around the measures, which no level keys (frame: aria.step, aria.level, deep.head, deep.or)."
     },
     {
       "id": "code.chartDepth.STRUCTURE_NAME",
@@ -12457,7 +12434,6 @@
         "path": "00_NAMED/CODEX_ENTRY/codex.json",
         "key": "candidates.almanac_note",
         "also": [
-          "components/dashboard/tabs/CompatB1.jsx:342 (Clashes and combinations, typed in the Codex door of the pair page)",
           "components/journey/DepthViews.jsx:59 (door.label: the label of the Codex door, typed at the door of the Blueprint)"
         ]
       },
@@ -12471,7 +12447,7 @@
       "flag_note": {
         "SPECIAL_FAMILY": "CODEX_ENTRY: A fixed list of entries that can grow, not a class of archetypes."
       },
-      "notes": "Units 4, not 8: four of the eight Codex entries are named here. Three can show on a day, two on a month. The condition page and the pair page print a fixed topic in a literal. To write: 4 of 8. Left out: four entries no Almanac page names. Four are named here. B26 S6 (8 December 2026): the words moved into the station file beside the card of CODEX_ENTRY (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/dashboard/almanac/AlmanacViews.jsx, CODEX_NOTE. B26 G3 (9 December 2026): the Almanac pages read the note from the content file (almanacWords.js codexNote). The pair page still holds its copy. B26 G3 (9 December 2026), the J list: the fifth door note (The Council, the ten gods, typed at the door of the day condition page) and the two words of the door itself (door.label, door.fallback), read from AlmanacDayB1.jsx and AlmanacViews.jsx by script, are in the station under candidates.almanac_note. The Almanac pages read them from the content file. The pair page and the Blueprint still type the door label.",
+      "notes": "Units 4, not 8: four of the eight Codex entries are named here. Three can show on a day, two on a month. The condition page and the pair page print a fixed topic in a literal. To write: 4 of 8. Left out: four entries no Almanac page names. Four are named here. B26 S6 (8 December 2026): the words moved into the station file beside the card of CODEX_ENTRY (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/dashboard/almanac/AlmanacViews.jsx, CODEX_NOTE. B26 G3 (9 December 2026): the Almanac pages read the note from the content file (almanacWords.js codexNote). The pair page still holds its copy. B26 G3 (9 December 2026), the J list: the fifth door note (The Council, the ten gods, typed at the door of the day condition page) and the two words of the door itself (door.label, door.fallback), read from AlmanacDayB1.jsx and AlmanacViews.jsx by script, are in the station under candidates.almanac_note. The Almanac pages read them from the content file. The pair page and the Blueprint still type the door label. B26 G4 (9 December 2026): the pair page of the design pass (CompatB1.jsx) reads the door label and the note of Clashes & Combinations from the content file through the dev door. The Blueprint still types the door label (DepthViews.jsx), so the lock stays.",
       "proof": "almanacWords.js:68 CODEX_ENTRY names the Codex entry of each key a door opens, and codexNote reads its note from the content file. Behind (AlmanacViews.jsx) prints the one for the key the page hands it: a Void day gives voidbranch, a period with a landing gives clashescombos, any other gives fiveelements (AlmanacDayB1.jsx, AlmanacMonthB1.jsx). The year door opens luckcycles, the door of the day condition page tengods.",
       "proposed_by": "2P3",
       "lock_base": {
@@ -12506,10 +12482,7 @@
       "source": {
         "kind": "station",
         "path": "00_NAMED/PAIR_RELATION/pair_relations.json",
-        "key": "candidates.tie",
-        "also": [
-          "components/dashboard/tabs/CompatB1.jsx:94 TIE (said and zh of the five relations, lines 95 to 99. The app reads this code copy until its B26 batch switches the screen.)"
-        ]
+        "key": "candidates.tie"
       },
       "pages": [
         "compat.fit.open",
@@ -12521,22 +12494,13 @@
       "flag_note": {
         "SPECIAL_FAMILY": "PAIR_RELATION: Its home is two charts at once (ruling 8)."
       },
-      "notes": "Two forms a relation: the sentence and the sign. B26 S8 (8 December 2026): the words moved into the station file beside the card of PAIR_RELATION (owner Q34), read from the code by script, never retyped. Forms: said (the sentence) and sign (the sign, zh in the code). Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/dashboard/tabs/CompatB1.jsx, TIE.",
+      "notes": "Two forms a relation: the sentence and the sign. B26 S8 (8 December 2026): the words moved into the station file beside the card of PAIR_RELATION (owner Q34), read from the code by script, never retyped. Forms: said (the sentence) and sign (the sign, zh in the code). Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/dashboard/tabs/CompatB1.jsx, TIE. B26 G4 (9 December 2026): CompatB1.jsx reads the sign and the words of the tie from the content file through the dev door, inside PairMark, by the relation. No code copy is left, so the lock is off.",
       "proof": "CompatB1.jsx:94 TIE holds, for each of the five relations, the sentence said under the mark and its Chinese sign. PairMark prints both in span.rm-cap (lines 121 and 137). The relation comes from computeCompatibility, engine/compatibility.js:42 to 47.",
       "proposed_by": "2P3",
-      "lock_base": {
-        "00_NAMED/PAIR_RELATION/pair_relations.json · tie.same.said": "36b7835da870",
-        "00_NAMED/PAIR_RELATION/pair_relations.json · tie.same.sign": "ab158a8483c3",
-        "00_NAMED/PAIR_RELATION/pair_relations.json · tie[\"they-control\"].said": "882fd3a25d46",
-        "00_NAMED/PAIR_RELATION/pair_relations.json · tie[\"they-control\"].sign": "747bf31c6621",
-        "00_NAMED/PAIR_RELATION/pair_relations.json · tie[\"they-generate\"].said": "f048df03854e",
-        "00_NAMED/PAIR_RELATION/pair_relations.json · tie[\"they-generate\"].sign": "c5921e8441bc",
-        "00_NAMED/PAIR_RELATION/pair_relations.json · tie[\"you-control\"].said": "9c565ffd968d",
-        "00_NAMED/PAIR_RELATION/pair_relations.json · tie[\"you-control\"].sign": "747bf31c6621",
-        "00_NAMED/PAIR_RELATION/pair_relations.json · tie[\"you-generate\"].said": "36bb85ecd10e",
-        "00_NAMED/PAIR_RELATION/pair_relations.json · tie[\"you-generate\"].sign": "c5921e8441bc"
-      },
-      "dev_only": "The words of the compatibility page of the design pass (CompatB1.jsx). The live build drops that page. No code reads the unit yet: its screen batch reads it through the dev part."
+      "dev_only": "The words of the compatibility page of the design pass (CompatB1.jsx). The live build drops that page. components/dashboard/tabs/CompatB1.jsx (the pair page of the design pass) reads it through the dev part (B26 G4).",
+      "engine_keys": [
+        "components/dashboard/tabs/CompatB1.jsx:94 TIE (the five relations of the tie, each with the side that acts and its verb (feeds, shapes, matches), lines 95 to 99: the member of PAIR_RELATION, the address of the sign and the words in the content file. Keys of the page, never printed from here. By owner Q35 it stays in code.)"
+      ]
     },
     {
       "id": "code.AlmanacDayB1.condition_head",
@@ -12587,12 +12551,7 @@
       "source": {
         "kind": "station",
         "path": "TEMPLATED/tpl_compat.json",
-        "key": "candidates.measures_head",
-        "also": [
-          "components/dashboard/tabs/CompatB1.jsx:78 measuresHead (highest, top_low, even, even_between. The app reads this code copy until its B26 batch switches the screen.)",
-          "components/dashboard/tabs/CompatB1.jsx:74 FORM (the give more and lead words of you_give, they_give, you_lead, they_lead)",
-          "components/dashboard/tabs/CompatB1.jsx:75 say (the You and They words of you_give, they_give, you_lead, they_lead)"
-        ]
+        "key": "candidates.measures_head"
       },
       "pages": [
         "compat.meas.open",
@@ -12604,20 +12563,13 @@
       "flag_note": {
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
-      "notes": "Slots: pair measure names (code.compatMetrics.labels). Six frames, picked by how the two threads lean. B26 S4 (8 December 2026): the words moved into the station, read from the code: 8 units, each a form (even, even_between, highest, they_give, they_lead, top_low, you_give, you_lead), in TEMPLATED/tpl_compat.json candidates.measures_head, a key of its own beside units. Every code place that still holds them: source.also. The app still reads the code there until the B26 batch of its screen switches it to the content file, so the words are locked in the station (read-only in the md twin, lock_base). The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/dashboard/tabs/CompatB1.jsx (measuresHead, say, FORM).",
+      "notes": "Slots: pair measure names (code.compatMetrics.labels). Six frames, picked by how the two threads lean. B26 S4 (8 December 2026): the words moved into the station, read from the code: 8 units, each a form (even, even_between, highest, they_give, they_lead, top_low, you_give, you_lead), in TEMPLATED/tpl_compat.json candidates.measures_head, a key of its own beside units. Every code place that still holds them: source.also. The app still reads the code there until the B26 batch of its screen switches it to the content file, so the words are locked in the station (read-only in the md twin, lock_base). The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/dashboard/tabs/CompatB1.jsx (measuresHead, say, FORM). B26 G4 (9 December 2026): CompatB1.jsx reads every frame of the headline from the content file through the dev door (head, say) and fills it. No code copy is left, so the lock is off.",
       "proof": "CompatB1.jsx:74 to 88: \"You give more.\" or \"They give more.\", \"You lead.\" or \"They lead.\", \"{label} runs highest.\", \"{top} runs highest, {low} lowest\", \"Even on every measure\", \"Even between you\".",
       "proposed_by": "2P3",
-      "lock_base": {
-        "TEMPLATED/tpl_compat.json · measures_head.even": "9b67ee2cc9cf",
-        "TEMPLATED/tpl_compat.json · measures_head.even_between": "e73fc2d6dd9b",
-        "TEMPLATED/tpl_compat.json · measures_head.highest": "f65ccb637072",
-        "TEMPLATED/tpl_compat.json · measures_head.they_give": "f40aa7b277d5",
-        "TEMPLATED/tpl_compat.json · measures_head.they_lead": "e58515a80cbc",
-        "TEMPLATED/tpl_compat.json · measures_head.top_low": "4ddcae216b7e",
-        "TEMPLATED/tpl_compat.json · measures_head.you_give": "f8b89ef3181e",
-        "TEMPLATED/tpl_compat.json · measures_head.you_lead": "0020587b9e19"
-      },
-      "dev_only": "The words of the compatibility page of the design pass (CompatB1.jsx). The live build drops that page. No code reads the unit yet: its screen batch reads it through the dev part."
+      "dev_only": "The words of the compatibility page of the design pass (CompatB1.jsx). The live build drops that page. components/dashboard/tabs/CompatB1.jsx (the pair page of the design pass) reads it through the dev part (B26 G4).",
+      "engine_keys": [
+        "components/dashboard/tabs/CompatB1.jsx:74 FORM (the two threads the headline can say (give, lead): the part of the name of the frames you_give, they_give, you_lead, they_lead. A key of the page, never printed from here. By owner Q35 it stays in code.)"
+      ]
     },
     {
       "id": "code.almanacResolve.landing_clause",

@@ -1,6 +1,6 @@
 {
   "note": "Written by Elementum_App/tools/build-data-var-map.mjs on every plain run (and by tools/qa-data-var-map.mjs --write). Its --check fails when the part of this file that comes from the source (source_hash, and each variable with its status and what the map says) is not the source of today, and warns when only what the station and the code hold has moved since. Never hand-edit.",
-  "source_hash": "901a5f6493c840fcdc473b49732bd89bee970e857b3b6839ffca6a0b02a2721d",
+  "source_hash": "56c4849a1c688338055d55d4aa8f935bff9568a3561e9c9b3d3127bfa47e2102",
   "totals": {
     "station_variables": 295,
     "counted": 295,
@@ -8,7 +8,7 @@
     "differ": 0,
     "unclaimed_families": 0,
     "retired_sets_unclaimed": 0,
-    "cited_lines": 1156,
+    "cited_lines": 1151,
     "cited_lines_stale": 0,
     "cited_files_missing": 0,
     "cited_lines_moved": 2,
@@ -2534,11 +2534,11 @@
       "variable": "code.MetricBars.stand_words",
       "status": "live",
       "map_says": {
-        "written": 10,
+        "written": 14,
         "unreachable": 0,
-        "units": 10
+        "units": 14
       },
-      "station_holds": 10,
+      "station_holds": 14,
       "state": "agrees"
     },
     {
@@ -3348,7 +3348,7 @@
   "unclaimed": [],
   "retired_unclaimed": [],
   "cited_lines": {
-    "cited": 1156,
+    "cited": 1151,
     "stale": [],
     "missing": [],
     "moved": [

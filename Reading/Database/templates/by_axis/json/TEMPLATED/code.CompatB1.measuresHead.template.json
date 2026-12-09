@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.CompatB1.measuresHead, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:18f196cf5cf2afb3597d5eb3b46960807df72a7963db3d08e4aef414d852a558",
-  "seal_parts": "5e5854eedc78feedb23eda49baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccfcca29b08339b2cb4adc7ed6e8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f047c6aeea9e8961ced5a3cbd74232d87d91a13ed0998c8e7dc24f3715ab1d0bb5c10c3923eb6900607a3c203d6991490f3efab8616dcc872824b039d867f9d43ee0c7aa2276d7497ac1c9911212ec5c5a54f4e5dc6015bd41f8d4ffae8c1cf996779dffa6c48518ba46b83df0f94c7ffab7f79a9aebbf71b128993eb0b6f70c7b5edfe071883331ff00d4c1b166660dbbfa16423c57e9a45ee54e1c0423c7f56c",
+  "seal": "sha256:f24556903c6ebf4ba4ad2ab5d58eebb50c3620a285f9df96694fa0298d755adc",
+  "seal_parts": "5e5854eedc78feedb23eda49baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccfcca29b08339b2cb4adc7ed6e8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f047c6aeea9e8961ced5a3cbd74232d87d91a13ed0998c8e7dc24f3715ab1d0bb5c10c3923eb6900607a3c203d6991490f3efab8616dcc872824b039d867f9d43ee0c7aa2276d7497ac1c9911212ec5c5a54f4e5dc6015bd41c48518ba46b83df0f94c7ffab7f79a9aebbf71b128993eb0b6f70c7b5edfe071883331ff00d4c1b166660dbbfa16423c57e9a45ee54e1c0423c7f56c",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -56,12 +56,7 @@
     "source": {
       "kind": "station",
       "path": "TEMPLATED/tpl_compat.json",
-      "key": "candidates.measures_head",
-      "also": [
-        "components/dashboard/tabs/CompatB1.jsx:78 measuresHead (highest, top_low, even, even_between. The app reads this code copy until its B26 batch switches the screen.)",
-        "components/dashboard/tabs/CompatB1.jsx:74 FORM (the give more and lead words of you_give, they_give, you_lead, they_lead)",
-        "components/dashboard/tabs/CompatB1.jsx:75 say (the You and They words of you_give, they_give, you_lead, they_lead)"
-      ]
+      "key": "candidates.measures_head"
     }
   },
   "slot_states": {

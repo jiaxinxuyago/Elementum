@@ -19,10 +19,10 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Written | 3 |
 | Missing | 0 |
 | Status | live |
-| Lives today | station: `TEMPLATED/tpl_type.json`, key `circle`. Also in: components/dashboard/tabs/CompatB1.jsx:206 (the cta form typed as a literal, the headline of the compatibility door) |
+| Lives today | station: `TEMPLATED/tpl_type.json`, key `circle` |
 | New since the Beta 1 design | yes: the old map did not hold it |
 | Flags | `AXIS_CHANGED`: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. |
-| Notes | Slots: Bond, El, Fuel. The cta form is also typed as a literal on the compatibility door, which does not read the station. |
+| Notes | Slots: Bond, El, Fuel. The cta form is also typed as a literal on the compatibility door, which does not read the station. B26 G4 (9 December 2026): CompatB1.jsx reads the headline of the door (the cta form) from the content file through the dev door, and breaks it after its second word as before (cta). |
 
 ## Fields that draw it
 

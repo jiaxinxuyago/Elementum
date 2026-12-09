@@ -16,8 +16,8 @@
 
 | Key | Words |
 |---|---|
-| `where["You, clearly"]` · read-only: still shown from Elementum_App/src/components/dashboard/tabs/CompatB1.jsx, editable once its screen reads the content file | You, clearly |
-| `where["You, a little"]` · read-only: still shown from Elementum_App/src/components/dashboard/tabs/CompatB1.jsx, editable once its screen reads the content file | You, a little |
-| `where.Even` · read-only: still shown from Elementum_App/src/components/dashboard/tabs/CompatB1.jsx, editable once its screen reads the content file | Even |
-| `where["Them, a little"]` · read-only: still shown from Elementum_App/src/components/dashboard/tabs/CompatB1.jsx, editable once its screen reads the content file | Them, a little |
-| `where["Them, clearly"]` · read-only: still shown from Elementum_App/src/components/dashboard/tabs/CompatB1.jsx, editable once its screen reads the content file | Them, clearly |
+| `where["You, clearly"]` | You, clearly |
+| `where["You, a little"]` | You, a little |
+| `where.Even` | Even |
+| `where["Them, a little"]` | Them, a little |
+| `where["Them, clearly"]` | Them, clearly |

@@ -18,12 +18,7 @@
     "source": {
       "kind": "station",
       "path": "TEMPLATED/tpl_compat.json",
-      "key": "candidates.measures_head",
-      "also": [
-        "components/dashboard/tabs/CompatB1.jsx:78 measuresHead (highest, top_low, even, even_between. The app reads this code copy until its B26 batch switches the screen.)",
-        "components/dashboard/tabs/CompatB1.jsx:74 FORM (the give more and lead words of you_give, they_give, you_lead, they_lead)",
-        "components/dashboard/tabs/CompatB1.jsx:75 say (the You and They words of you_give, they_give, you_lead, they_lead)"
-      ]
+      "key": "candidates.measures_head"
     },
     "flags": [
       "AXIS_CHANGED"
@@ -31,7 +26,7 @@
     "flag_note": {
       "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
     },
-    "notes": "Slots: pair measure names (code.compatMetrics.labels). Six frames, picked by how the two threads lean. B26 S4 (8 December 2026): the words moved into the station, read from the code: 8 units, each a form (even, even_between, highest, they_give, they_lead, top_low, you_give, you_lead), in TEMPLATED/tpl_compat.json candidates.measures_head, a key of its own beside units. Every code place that still holds them: source.also. The app still reads the code there until the B26 batch of its screen switches it to the content file, so the words are locked in the station (read-only in the md twin, lock_base). The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/dashboard/tabs/CompatB1.jsx (measuresHead, say, FORM).",
+    "notes": "Slots: pair measure names (code.compatMetrics.labels). Six frames, picked by how the two threads lean. B26 S4 (8 December 2026): the words moved into the station, read from the code: 8 units, each a form (even, even_between, highest, they_give, they_lead, top_low, you_give, you_lead), in TEMPLATED/tpl_compat.json candidates.measures_head, a key of its own beside units. Every code place that still holds them: source.also. The app still reads the code there until the B26 batch of its screen switches it to the content file, so the words are locked in the station (read-only in the md twin, lock_base). The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/dashboard/tabs/CompatB1.jsx (measuresHead, say, FORM). B26 G4 (9 December 2026): CompatB1.jsx reads every frame of the headline from the content file through the dev door (head, say) and fills it. No code copy is left, so the lock is off.",
     "pages": [
       "compat.meas.open",
       "compat.reveal"

@@ -376,7 +376,7 @@ Every variable has one placeholder template, a JSON file named after the variabl
 | 50 | `FAMILY_GATE_DIRECTION` | compound | `00_NAMED/FAMILY_GATE_DIRECTION/` | listed (40) | 1 | 1 | 160 | 110 | 0 | 0 | 50 |
 | 51 | `FAMILY_DOMAIN_DIRECTION` | compound | `00_NAMED/FAMILY_DOMAIN_DIRECTION/` | listed (80) | 2 | 2 | 160 | 160 | 0 | 0 | 0 |
 | 52 | `CONDITION_FAMILY` | compound | `00_NAMED/CONDITION_FAMILY/` | listed (12) | 1 | 1 | 12 | 12 | 0 | 0 | 0 |
-| 53 | `LEVEL` | computed | `00_NAMED/LEVEL/` | listed (5) | 1 | 1 | 10 | 10 | 0 | 0 | 0 |
+| 53 | `LEVEL` | computed | `00_NAMED/LEVEL/` | listed (5) | 1 | 1 | 14 | 14 | 0 | 0 | 0 |
 | 54 | `LEVEL_BAND` | computed | `00_NEW_AXES/3_PART_ONLY/LEVEL_BAND/` | listed (3) | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 55 | `THREAD_STAND` | computed | `00_NAMED/THREAD_STAND/` | listed (5) | 1 | 1 | 5 | 5 | 0 | 0 | 0 |
 | 56 | `LIFT` | computed | `00_NAMED/LIFT/` | listed (5) | 1 | 1 | 5 | 5 | 0 | 0 | 0 |
@@ -449,7 +449,7 @@ Every variable has one placeholder template, a JSON file named after the variabl
 
 | Total | Axes | Templates | Slots | Pointed at | Worked out | To write | Unreachable |
 |---|---|---|---|---|---|---|---|
-| Every live axis | 122 | 361 | 11,458 | 8,962 | 756 | 596 | 831 |
+| Every live axis | 122 | 361 | 11,462 | 8,966 | 756 | 596 | 831 |
 
 ## 8. Every template (361)
 
@@ -721,7 +721,7 @@ One row a variable, in the order of the map. 361 templates list their slots by m
 | `code.CompatB1.WHERE` | text.vocab | `THREAD_STAND` | [code.CompatB1.WHERE.template.json](00_NAMED/THREAD_STAND/code.CompatB1.WHERE.template.json) | 5 | 5 | 0 | 0 | 0 | by member |
 | `code.almanacResolve.LIFT_WORD` | text.vocab | `LIFT` | [code.almanacResolve.LIFT_WORD.template.json](00_NAMED/LIFT/code.almanacResolve.LIFT_WORD.template.json) | 5 | 5 | 0 | 0 | 0 | by member |
 | `code.compatMetrics.TIE_WORD` | text.vocab | `TIE` | [code.compatMetrics.TIE_WORD.template.json](00_NAMED/TIE/code.compatMetrics.TIE_WORD.template.json) | 14 | 14 | 0 | 0 | 0 | by member |
-| `code.MetricBars.stand_words` | text.template | `LEVEL` | [code.MetricBars.stand_words.template.json](00_NAMED/LEVEL/code.MetricBars.stand_words.template.json) | 10 | 10 | 0 | 0 | 0 | by member |
+| `code.MetricBars.stand_words` | text.template | `LEVEL` | [code.MetricBars.stand_words.template.json](00_NAMED/LEVEL/code.MetricBars.stand_words.template.json) | 14 | 14 | 0 | 0 | 0 | by member |
 | `code.chartDepth.STRUCTURE_NAME` | text.vocab | `STRUCTURE` | [code.chartDepth.STRUCTURE_NAME.template.json](00_NAMED/STRUCTURE/code.chartDepth.STRUCTURE_NAME.template.json) | 22 | 22 | 0 | 0 | 0 | by member |
 | `code.stars.STARS` | text.vocab | `STAR` | [code.stars.STARS.template.json](00_NAMED/STAR/code.stars.STARS.template.json) | 38 | 38 | 0 | 0 | 0 | by member |
 | `code.positions.GATES` | text.vocab | `GATE` | [code.positions.GATES.template.json](00_NAMED/GATE/code.positions.GATES.template.json) | 40 | 40 | 0 | 0 | 0 | by member |
@@ -826,12 +826,12 @@ The slots are counted from the templates. The numbers of the map are summed from
 | What | The templates | The map | How they meet |
 |---|---|---|---|
 | Templates | 361 | 361 variables | One template a variable. |
-| Slots pointed at | 8,962 | 8,630 written and 332 written and out of reach: 8,962 | Equal. |
+| Slots pointed at | 8,966 | 8,634 written and 332 written and out of reach: 8,966 | Equal. |
 | Slots to write | 596 | 412 units missing: 328 on chart classes (the number REA_03 prints) and 84 on the 7 variables keyed by a year (JIAZI, WORLD_YEAR), where one year is due each year (the member due next only, owner Q36: 313 more units missing are not due yet). And 184 units of the year sign due next on the 12 variables written again for each year sign, 戊申 (92 units on 6 variables) and the lived form of 丙午 (92 units on 6 variables). 596 in all | Equal. |
 | Slots worked out | 756 | 489 units of 26 metrics, never written. 17 derived facts, which have no units | 489 slots of metrics, one a unit. 267 slots of derived facts, one a member, or one for a fact with no axis. |
 | Slots not due yet | 313 | 313 units missing on members that are not the member due next (member_due_next, owner Q36) | Equal. |
 | Slots unreachable | 831 | not a number of the map | The cells of members by forms by alternates for which no line is due. They are the cells cut under `units`, less the lines the station writes for them all the same, which are pointed at and marked out of reach. For text held in code they are the cells the map names under `cells_with_no_line`. |
-| Every slot | 11,458 | 10,901 cells (members by forms by alternates, summed) | More slots than cells: a line written again for each year sign has a slot for each sign written and for the sign due next, a cell that holds several lines has a slot for each, and a fact with no axis has one slot. |
+| Every slot | 11,462 | 10,901 cells (members by forms by alternates, summed) | More slots than cells: a line written again for each year sign has a slot for each sign written and for the sign due next, a cell that holds several lines has a slot for each, and a fact with no axis has one slot. |
 
 No variable differs.
 

@@ -28,7 +28,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Variable | Name | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Lives today | Pages that draw it |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | [`tpl_compat · teaser`](../../../../by_variable/md/tpl_compat.teaser.md) | Pair teaser | text.teaser | PAIR_RELATION × 5 | 1 | 1 | 5 | 5 | 0 | live | station: `TEMPLATED/tpl_compat.json`, key `teaser` | compat.fit.reading |
-| [`code.CompatB1.TIE`](../../../../by_variable/md/code.CompatB1.TIE.md) | The tie between two Day Masters in words and as a sign (You feed them 生, They shape you 克, You match 比) | text.vocab | PAIR_RELATION × 5 | 2 | 1 | 10 | 10 | 0 | live | station: `00_NAMED/PAIR_RELATION/pair_relations.json`, key `tie`. Also in: components/dashboard/tabs/CompatB1.jsx:94 TIE (said and zh of the five relations, lines 95 to 99. The app reads this code copy until its B26 batch switches the screen.) | compat.fit.open, compat.reveal |
+| [`code.CompatB1.TIE`](../../../../by_variable/md/code.CompatB1.TIE.md) | The tie between two Day Masters in words and as a sign (You feed them 生, They shape you 克, You match 比) | text.vocab | PAIR_RELATION × 5 | 2 | 1 | 10 | 10 | 0 | live | station: `00_NAMED/PAIR_RELATION/pair_relations.json`, key `tie` | compat.fit.open, compat.reveal |
 
 ## New since the Beta 1 design (2)
 

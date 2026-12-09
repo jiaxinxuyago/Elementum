@@ -15,14 +15,14 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Axis | `LEVEL`: The five levels of a measure (computed) |
 | Forms | 2 (`PART`) |
 | Alternates | 1 |
-| Units | 10 |
-| Written | 10 |
+| Units | 14. 14: two words a level (trait and style, 10), and the four frames around the measures, which no level keys (frame: aria.step, aria.level, deep.head, deep.or). |
+| Written | 14 |
 | Missing | 0 |
 | Status | live |
-| Lives today | station: `00_NAMED/LEVEL/levels.json`, key `stand`. Also in: components/journey/MetricBars.jsx:67 (trait and style. The app reads this code copy until its B26 batch switches the screen.). components/dashboard/tabs/CompatB1.jsx:72 stand (trait. A thread is said with WHERE) |
+| Lives today | station: `00_NAMED/LEVEL/levels.json`, key `stand` |
 | New since the Beta 1 design | yes: the old map did not hold it |
 | Flags | `SPECIAL_FAMILY`: LEVEL: A computed outcome: the level a measure takes for this chart, this day or this pair. |
-| Notes | A sentence built from the level or the end a thread leans to. The same sentence pattern is typed in three files. B26 S6 (8 December 2026): the words moved into the station file beside the card of LEVEL (owner Q34), read from the code by script, never retyped. Forms 2 (PART), units 10. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/journey/MetricBars.jsx, the stand line. B26 G3 (9 December 2026): the day page reads the words from the content file (almanacWords.js standWord). The energy page and the pair page still hold their copies. |
+| Notes | A sentence built from the level or the end a thread leans to. The same sentence pattern is typed in three files. B26 S6 (8 December 2026): the words moved into the station file beside the card of LEVEL (owner Q34), read from the code by script, never retyped. Forms 2 (PART), units 10. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/journey/MetricBars.jsx, the stand line. B26 G3 (9 December 2026): the day page reads the words from the content file (almanacWords.js standWord). The energy page and the pair page still hold their copies. B26 G4 (9 December 2026): MetricBars.jsx and the pair page of the design pass (CompatB1.jsx, through the dev door) read the words of a level from the content file. The J list: the words around the measures (the label a screen reader reads on a thread and on a level, the head of the measures read one at a time, the words that join the two ends of a thread: MetricBars.jsx:18, 22, 36, 62, 66, and the same label of a level at CompatB1.jsx:157), read from the code by script, are in the station under candidates.stand.frame, a member beside the axis. No code copy is left, so the lock is off. |
 
 ## Fields that draw it
 

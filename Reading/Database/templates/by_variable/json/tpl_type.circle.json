@@ -18,10 +18,7 @@
     "source": {
       "kind": "station",
       "path": "TEMPLATED/tpl_type.json",
-      "key": "candidates.circle",
-      "also": [
-        "components/dashboard/tabs/CompatB1.jsx:206 (the cta form typed as a literal, the headline of the compatibility door)"
-      ]
+      "key": "candidates.circle"
     },
     "flags": [
       "AXIS_CHANGED"
@@ -29,7 +26,7 @@
     "flag_note": {
       "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
     },
-    "notes": "Slots: Bond, El, Fuel. The cta form is also typed as a literal on the compatibility door, which does not read the station.",
+    "notes": "Slots: Bond, El, Fuel. The cta form is also typed as a literal on the compatibility door, which does not read the station. B26 G4 (9 December 2026): CompatB1.jsx reads the headline of the door (the cta form) from the content file through the dev door, and breaks it after its second word as before (cta).",
     "pages": [
       "revelation.story.rx",
       "reading.catalogue",

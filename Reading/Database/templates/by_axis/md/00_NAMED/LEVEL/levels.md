@@ -16,13 +16,17 @@
 
 | Key | Words |
 |---|---|
-| `stand["1"].trait` · read-only: still shown from Elementum_App/src/components/journey/MetricBars.jsx, Elementum_App/src/components/dashboard/tabs/CompatB1.jsx, editable once its screen reads the content file | 1 of 5 |
-| `stand["1"].style` · read-only: still shown from Elementum_App/src/components/journey/MetricBars.jsx, Elementum_App/src/components/dashboard/tabs/CompatB1.jsx, editable once its screen reads the content file | Leans {end} |
-| `stand["2"].trait` · read-only: still shown from Elementum_App/src/components/journey/MetricBars.jsx, Elementum_App/src/components/dashboard/tabs/CompatB1.jsx, editable once its screen reads the content file | 2 of 5 |
-| `stand["2"].style` · read-only: still shown from Elementum_App/src/components/journey/MetricBars.jsx, Elementum_App/src/components/dashboard/tabs/CompatB1.jsx, editable once its screen reads the content file | Leans {end} |
-| `stand["3"].trait` · read-only: still shown from Elementum_App/src/components/journey/MetricBars.jsx, Elementum_App/src/components/dashboard/tabs/CompatB1.jsx, editable once its screen reads the content file | 3 of 5 |
-| `stand["3"].style` · read-only: still shown from Elementum_App/src/components/journey/MetricBars.jsx, Elementum_App/src/components/dashboard/tabs/CompatB1.jsx, editable once its screen reads the content file | Between the two |
-| `stand["4"].trait` · read-only: still shown from Elementum_App/src/components/journey/MetricBars.jsx, Elementum_App/src/components/dashboard/tabs/CompatB1.jsx, editable once its screen reads the content file | 4 of 5 |
-| `stand["4"].style` · read-only: still shown from Elementum_App/src/components/journey/MetricBars.jsx, Elementum_App/src/components/dashboard/tabs/CompatB1.jsx, editable once its screen reads the content file | Leans {end} |
-| `stand["5"].trait` · read-only: still shown from Elementum_App/src/components/journey/MetricBars.jsx, Elementum_App/src/components/dashboard/tabs/CompatB1.jsx, editable once its screen reads the content file | 5 of 5 |
-| `stand["5"].style` · read-only: still shown from Elementum_App/src/components/journey/MetricBars.jsx, Elementum_App/src/components/dashboard/tabs/CompatB1.jsx, editable once its screen reads the content file | Leans {end} |
+| `stand["1"].trait` | 1 of 5 |
+| `stand["1"].style` | Leans {end} |
+| `stand["2"].trait` | 2 of 5 |
+| `stand["2"].style` | Leans {end} |
+| `stand["3"].trait` | 3 of 5 |
+| `stand["3"].style` | Between the two |
+| `stand["4"].trait` | 4 of 5 |
+| `stand["4"].style` | Leans {end} |
+| `stand["5"].trait` | 5 of 5 |
+| `stand["5"].style` | Leans {end} |
+| `stand.frame.aria.step` | {label}: step {n} of 5 |
+| `stand.frame.aria.level` | {label}: level {n} of 5 |
+| `stand.frame.deep.head` | HOW YOUR {FN} MEASURES |
+| `stand.frame.deep.or` | {first} or {second} |

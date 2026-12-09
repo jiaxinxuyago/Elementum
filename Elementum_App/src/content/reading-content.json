@@ -3,15 +3,15 @@
  "format": "elementum.reading-content/4",
  "counts": {
   "variables": 284,
-  "units": 8750,
+  "units": 8754,
   "out_of_reach": 233
  },
- "digest": "sha256:78ce9ab6e60afefb31f6af0bc62701dc875899e4bcfeef71e463a3a4a68c218d",
+ "digest": "sha256:1e41a2ba74dabf0a42d0e1513bf74f5742f3356ec6367955fc9008ac8b30d9ec",
  "held": {
   "variables": 218,
-  "units": 7425,
+  "units": 7429,
   "out_of_reach": 193,
-  "digest": "sha256:8cab18dfd7391cbb5b92bb665926052d09e16db67cae51f3926517cd3f3d7abf"
+  "digest": "sha256:f48d837b169cff34ecd850818c6694a68c50e702285ca8561d3bbacd4702e4a2"
  },
  "parts": {
   "dev": {
@@ -17241,6 +17241,20 @@
      },
      "trait": {
       "-": "5 of 5"
+     }
+    },
+    "frame": {
+     "aria.level": {
+      "-": "{label}: level {n} of 5"
+     },
+     "aria.step": {
+      "-": "{label}: step {n} of 5"
+     },
+     "deep.head": {
+      "-": "HOW YOUR {FN} MEASURES"
+     },
+     "deep.or": {
+      "-": "{first} or {second}"
      }
     }
    }

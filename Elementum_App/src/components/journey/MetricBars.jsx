@@ -1,6 +1,6 @@
 import { DP2 } from '../../designPass.js';
 import { BrushLevel, ThreadEnds } from '../shared/InkMarks.jsx';
-import { FUNCTION_METRICS } from '../../content/metrics.js';
+import { FUNCTION_METRICS } from '../../content/metrics.js'; import { unit } from '../../content/readingContentLoader.js'; import { fillParts } from '../shared/fillParts.js';
 // THE FUNCTION METRICS (owner 2026-10-14; REA_19): three bars between the
 // definition and the chips, computed by the engine (functionMetrics.js), the
 // labels from the station. A trait bar fills its level in segments; the
@@ -15,11 +15,11 @@ export default function MetricBars({ m }) {
   if (DP2) return (
     <div className="el-metrics el-measure ink-rows" role="list" aria-label={`${m.functionLabel || m.function || 'Function'} metrics`}>
       {m.bars.map((b) => (b.kind === 'style' ? (
-        <div key={b.key} className="ink-row style" role="listitem" aria-label={`${b.label}: step ${b.level} of 5`}>
+        <div key={b.key} className="ink-row style" role="listitem" aria-label={S('frame', 'aria.step', { label: b.label, n: b.level })}>
           <span className="ink-lab el-metric-lab">{b.label}</span><ThreadEnds at={b.level} ends={b.ends} />
         </div>
       ) : (
-        <div key={b.key} className="ink-row" role="listitem" aria-label={`${b.label}: level ${b.level} of 5`}>
+        <div key={b.key} className="ink-row" role="listitem" aria-label={S('frame', 'aria.level', { label: b.label, n: b.level })}>
           <span className="ink-lab el-metric-lab">{b.label}</span><BrushLevel level={b.level} tone={m.pole === 'friction' ? 'down' : 'ink'} />
         </div>
       )))}
@@ -33,7 +33,7 @@ export default function MetricBars({ m }) {
           <div key={b.key} className={cls} role="listitem">
             <span className="el-metric-row">
               <span className="el-metric-lab">{b.label}</span>
-              <span className="el-metric-track" aria-label={`${b.label}: level ${b.level} of 5`}>
+              <span className="el-metric-track" aria-label={S('frame', 'aria.level', { label: b.label, n: b.level })}>
                 {[1, 2, 3, 4, 5].map((i) => (
                   <span key={i} className={`el-metric-seg${b.kind === 'style' ? (i === b.level ? ' mark' : '') : (i <= b.level ? ' on' : '')}`} />
                 ))}
@@ -48,7 +48,7 @@ export default function MetricBars({ m }) {
     </div>
   );
 }
-
+const S = (member, form, values) => unit('code.MetricBars.stand_words', member, form, '-', values ? { values } : undefined);   // B26 G4: the words of a level and around the measures, from the content file
 // EP2 (owner 2026-12-03, dev only): the measures read one at a time on the function's own page. Each carries the
 // station's ask line (the measure said in one question) and where the reader stands. The written line for each
 // level is with the content side (the seventy-five drafts retired in the station on 2026-10-15).
@@ -59,12 +59,12 @@ export function MeasureDeep({ mt, fnLabel }) {
   const ask = (key) => spec.find((b) => b.key === key)?.ask || '';
   return (
     <div className="ej-mdeep">
-      <span className="laylab">HOW YOUR {String(fnLabel || mt.functionLabel || '').toUpperCase()} MEASURES</span>
+      <span className="laylab">{fillParts(S('frame', 'deep.head'), { FN: String(fnLabel || mt.functionLabel || '').toUpperCase() })}</span>
       {mt.bars.map((b) => (
         <div key={b.key} className="ej-mrow">
           <span className="ej-mhead">
-            <b>{b.kind === 'style' ? b.ends.join(' or ') : b.label}</b>
-            <small>{b.kind === 'style' ? (b.level < 3 ? `Leans ${b.ends[0]}` : b.level > 3 ? `Leans ${b.ends[1]}` : 'Between the two') : `${b.level} of 5`}</small>
+            <b>{b.kind === 'style' ? S('frame', 'deep.or', { first: b.ends[0], second: b.ends[1] }) : b.label}</b>
+            <small>{b.kind === 'style' ? S(String(b.level), 'style', { end: b.ends[b.level < 3 ? 0 : 1] }) : S(String(b.level), 'trait')}</small>
           </span>
           {ask(b.key) ? <span className="ej-mask">{capFirst(ask(b.key))}</span> : null}
           {b.kind === 'style' ? <ThreadEnds at={b.level} ends={b.ends} /> : <BrushLevel level={b.level} tone={mt.pole === 'friction' ? 'down' : 'ink'} />}

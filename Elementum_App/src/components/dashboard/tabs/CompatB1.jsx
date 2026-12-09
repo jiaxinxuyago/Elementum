@@ -56,7 +56,7 @@ import { LeafReader } from '../../journey/V5Reader.jsx';
 import { CmIcon } from './compatMeasureIcons.jsx';
 import { useCircle, seatOf, CircleSeats } from './CompatCircle.jsx';
 import '../../journey/relationMark.css';
-import { viewTurn } from '../../shared/viewTurn.js';
+import { viewTurn } from '../../shared/viewTurn.js'; import { unit as dev } from '../../../content/readingContentDev.js';   // B26 G4: this page is the design pass's only, so its words come through the door of the dev part, read inside functions only
 
 const tileKey = (fn) => (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); fn(); } };
 // MMR-3 A (owner 2026-12-03): the ring's number is computed from the five measures (engine/compatMetrics.js ringNumber),
@@ -68,22 +68,22 @@ const Use = ({ id }) => <Icon id={id} size={15} color="currentColor" />;
 // CM3 (owner 2026-12-03, ruled): "Chemistry, Comfort, Trust, Growth, Lasting, plus who gives and who leads". Five
 // levels and two threads between the two people, all from engine/compatMetrics.js `bars`. The same seven drive the
 // reveal's tile and the reading.
-const WHERE = ['', 'You, clearly', 'You, a little', 'Even', 'Them, a little', 'Them, clearly'];
-const stand = (b) => (b.kind === 'style' ? (WHERE[b.level] || 'Even') : `${b.level} of 5`);
+const WHERE = ['', 'You, clearly', 'You, a little', 'Even', 'Them, a little', 'Them, clearly'];   // the stand of each level of a thread: the member of THREAD_STAND (a key, Q35), its words read from the content file
+const stand = (b) => (b.kind === 'style' ? dev('code.CompatB1.WHERE', WHERE[b.level] || 'Even') : dev('code.MetricBars.stand_words', String(b.level), 'trait'));
 // a thread said in plain words, for the headline: "You give more." "They lead."
-const FORM = { gives: 'give more', leads: 'lead' };
-const say = (b) => `${b.level < 3 ? 'You' : 'They'} ${FORM[b.key]}.`;
+const FORM = { gives: 'give', leads: 'lead' };   // the two threads the headline can say (keys of the frames you_give, they_give, you_lead, they_lead)
+const head = (form, values) => dev('code.CompatB1.measuresHead', 'one', form, '-', values ? { values } : undefined); const say = (b) => head(`${b.level < 3 ? 'you' : 'they'}_${FORM[b.key]}`);
 // the headline of the measures, from the data and in plain words. The two threads when they lean ("You give more.
 // They lead."), one thread and the highest level when only one leans, and the highest and lowest level when neither does.
 function measuresHead(bars) {
   const levels = bars.filter((b) => b.kind !== 'style');
   const lean = bars.filter((b) => b.kind === 'style' && FORM[b.key] && b.level !== 3);
-  if (!levels.length) return lean.length ? lean.map(say).join(' ') : 'Even between you';
+  if (!levels.length) return lean.length ? lean.map(say).join(' ') : head('even_between');
   const top = levels.reduce((x, b) => (b.level > x.level ? b : x), levels[0]);
   const low = levels.reduce((x, b) => (b.level < x.level ? b : x), levels[0]);
   if (lean.length >= 2) return lean.slice(0, 2).map(say).join(' ');
-  if (lean.length === 1) return `${say(lean[0])} ${top.label} runs highest.`;
-  return top.level === low.level ? 'Even on every measure' : `${top.label} runs highest, ${low.label} lowest`;
+  if (lean.length === 1) return `${say(lean[0])} ${head('highest', { label: top.label })}`;
+  return top.level === low.level ? head('even') : head('top_low', { top: top.label, low: low.label });
 }
 // a fact reads on the page only when it speaks of the two lives and not of the system (UX-R1). The rest is Advisor's.
 const SYSTEM = /branch|stem|element|polarit|seats?\b|peach|sign\b/i;
@@ -92,14 +92,14 @@ const plainFact = (b) => (b.facts || []).find((f) => !SYSTEM.test(f)) || null;
 // ── the tie between the two Day Masters: the bleed and the cut ──
 // The one who acts stands on the left. Feeding runs its colour across. Shaping takes a crescent.
 const TIE = {
-  'you-generate': { left: 'user', verb: 'feeds', zh: '生', said: 'You feed them' },
-  'they-generate': { left: 'other', verb: 'feeds', zh: '生', said: 'They feed you' },
-  'you-control': { left: 'user', verb: 'shapes', zh: '克', said: 'You shape them' },
-  'they-control': { left: 'other', verb: 'shapes', zh: '克', said: 'They shape you' },
-  same: { left: 'user', verb: 'matches', zh: '比', said: 'You match' },
+  'you-generate': { left: 'user', verb: 'feeds' },   // the keys of the tie (Q35). Its sign and its words are read from the content file by the relation
+  'they-generate': { left: 'other', verb: 'feeds' },
+  'you-control': { left: 'user', verb: 'shapes' },
+  'they-control': { left: 'other', verb: 'shapes' },
+  same: { left: 'user', verb: 'matches' },
 };
 export function PairMark({ r, size = 'md', labels = true }) {
-  const t = TIE[r.relation] || TIE.same;
+  const rel = TIE[r.relation] ? r.relation : 'same'; const t = TIE[rel]; const said = dev('code.CompatB1.TIE', rel, 'said'); const zh = dev('code.CompatB1.TIE', rel, 'sign');
   // the numbers are the relation mark's own (RelationMark in journey/EnergyJourney.jsx), so the two read as one mark
   const k = size === 'sm' ? 30 : size === 'lg' ? 64 : 46;
   const a = t.left === 'user' ? r.user : r.other; const b = t.left === 'user' ? r.other : r.user;
@@ -112,19 +112,19 @@ export function PairMark({ r, size = 'md', labels = true }) {
   if (t.verb === 'matches') {
     const near = Math.round(k * 0.08);
     return (
-      <span className={`rm rmB rm-${size} same`} role="img" aria-label={t.said} style={{ '--rm-k': `${k}px` }}>
+      <span className={`rm rmB rm-${size} same`} role="img" aria-label={said} style={{ '--rm-k': `${k}px` }}>
         <span className="rmB-pair" style={{ height: k }}>
           <span className="rm-breath">{sign(a)}</span>
           <span className="rm-breath" style={{ marginLeft: near }}>{sign(b)}</span>
         </span>
         {whoRow(2 * k + near)}
-        <span className="rm-cap"><b aria-hidden="true">{t.zh}</b><em>{t.said}</em></span>
+        <span className="rm-cap"><b aria-hidden="true">{zh}</b><em>{said}</em></span>
       </span>
     );
   }
   const feeds = t.verb === 'feeds';
   return (
-    <span className={`rm rmB rm-${size} ${feeds ? 'feeds' : 'shapes'} by-${String(a.element).toLowerCase()}`} role="img" aria-label={t.said} style={{ '--rm-k': `${k}px` }}>
+    <span className={`rm rmB rm-${size} ${feeds ? 'feeds' : 'shapes'} by-${String(a.element).toLowerCase()}`} role="img" aria-label={said} style={{ '--rm-k': `${k}px` }}>
       <span className="rmB-pair" style={{ height: k }}>
         {feeds ? <i className="rmB-bleed" style={{ left: k * 0.3, width: k * 1.55 + gap, height: k * 0.7 }} /> : null}
         <span className="rmB-a">{sign(a)}</span>
@@ -134,7 +134,7 @@ export function PairMark({ r, size = 'md', labels = true }) {
         </span>
       </span>
       {whoRow(feeds ? 2 * k + gap : 2 * k - ov)}
-      <span className="rm-cap"><b aria-hidden="true">{t.zh}</b><em>{t.said}</em></span>
+      <span className="rm-cap"><b aria-hidden="true">{zh}</b><em>{said}</em></span>
     </span>
   );
 }
@@ -154,7 +154,7 @@ function PairBars({ bars }) {
           </span>
         </div>
       ) : (
-        <div key={b.key} className="ink-row" role="listitem" aria-label={`${b.label}: level ${b.level} of 5`}>
+        <div key={b.key} className="ink-row" role="listitem" aria-label={dev('code.MetricBars.stand_words', 'frame', 'aria.level', '-', { values: { label: b.label, n: b.level } })}>
           <span className="ink-lab"><CmIcon k={b.key} />{b.label}</span><BrushLevel level={b.level} />
         </div>
       )))}
@@ -174,7 +174,7 @@ function Lock({ what, cta, onUnlock }) {
     </div>
   );
 }
-const Go = () => <span className="cmp-go" aria-hidden="true"><Icon id="ico-arrow-r" size={14} color="currentColor" /></span>;
+const Go = () => <span className="cmp-go" aria-hidden="true"><Icon id="ico-arrow-r" size={14} color="currentColor" /></span>; const cta = () => { const w = String(dev('tpl_type · circle', 'one', 'cta') ?? '').split(' '); return [w.slice(0, 2).join(' '), w.slice(2).join(' ')]; };   // the door's headline, broken after its second word as before
 
 export default function CompatB1({ result, tier, onAdd, onUnlock, onUpgradeAdvisor, onOpenCodex }) {
   const r = result;
@@ -203,7 +203,7 @@ export default function CompatB1({ result, tier, onAdd, onUnlock, onUpgradeAdvis
         <div className="cmp-hero" aria-hidden="true" />
         <div className="cmp-doorhead">
           <span className="cmp-ey line">Your Circle</span>
-          <h1>Who completes<br />your chart?</h1>
+          <h1>{cta()[0]}<br />{cta()[1]}</h1>
         </div>
         {r ? (
           <div role="button" tabIndex={0} className="cmp-tile cmp-person" onClick={() => open('reveal')} onKeyDown={tileKey(() => open('reveal'))} aria-label={`${r.name}, ${r.other.archetype}. ${ringOf(r)} percent. Open the reading of the two of you`}>
@@ -339,7 +339,7 @@ export default function CompatB1({ result, tier, onAdd, onUnlock, onUpgradeAdvis
               {onOpenCodex ? (
                 <button type="button" className="cmp-row door" onClick={() => onOpenCodex('clashescombos')}>
                   <span className="cmp-seal" aria-hidden="true">典</span>
-                  <span className="cmp-rowtxt"><b>The terms, in the Codex</b><small>Clashes and combinations</small></span>
+                  <span className="cmp-rowtxt"><b>{dev('code.AlmanacViews.CODEX_NOTE', 'door', 'label')}</b><small>{dev('code.AlmanacViews.CODEX_NOTE', 'Clashes & Combinations')}</small></span>
                   <span className="cmp-rowgo" aria-hidden="true"><Icon id="ico-arrow-r" size={14} color="currentColor" /></span>
                 </button>
               ) : null}
