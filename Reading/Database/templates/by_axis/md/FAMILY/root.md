@@ -30,7 +30,7 @@
 | `day_relation.avoid[0]` | Over-preparing as a way of delaying the move |
 | `day_relation.avoid[1]` | Leaning on comfort past the point it serves you |
 | `day_relation.avoid[2]` | Forcing a decision the day would rather let settle |
-| `function_label` · read-only: still shown from Elementum_App/src/components/journey/FnMark.jsx, Elementum_App/src/components/reading/ReadingDayMasterCard.jsx, editable once its screen reads the content file | Mind |
+| `function_label` · read-only: still shown from Elementum_App/src/components/reading/ReadingDayMasterCard.jsx, editable once its screen reads the content file | Mind |
 | `relation_mark` | {El} feeds you |
 | `fn_word` | thinking and support |
 | `family_noun` | what you think |

@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.MergedViews.pillOf, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:52320d8c7e0761f33984374937ece405fb5fff9313614a5f2f89630297624171",
-  "seal_parts": "45128026dc78feed6dea11a5baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccbc3fce70d58ec53c0957973fe8248ad1590b36eec2285d393dae6e022250fed96492af07d2ca98509e8961ced5a3cbd74232d87d7a3c203d6991490ffa52db1f95af02a5d2808a2067f9d43ee0c7aa2276d7497a92631a1812ec5c5a7a2f21f02e3af34cb0e77e2caa68b8112340407b22d94e40c48518ba76d0955f2284d0beb7f79a9aebbf71b128993eb0b6f70c7b8dcca04128ed509791868217ed316670e1c9b9d880a42e68",
+  "seal": "sha256:e643881ccc4db9dde58e941bbe181308f9879348d3668e2e24be4f2c7433cb04",
+  "seal_parts": "45128026dc78feed6dea11a5baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccbc3fce70d58ec53c0957973fe8248ad1590b36eec2285d393dae6e022250fed96492af07f9d4ce189e8961ced5a3cbd74232d87d91a13ed07a3c203d6991490f3b0e5616f7e669bfaef569a267f9d43ee0c7aa2276d7497a92631a1812ec5c5a7a2f21f02e3af34cc48518ba9eafc1ac740105ecb7f79a9aebbf71b128993eb0b6f70c7b8dcca04128ed5097a88ab97d91868217ed31667089c93f43e1c9b9d880a42e68554d0740",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -26,11 +26,12 @@
     "folder": "Reading/Database/templates/by_axis/json/00_NAMED/POLE/"
   },
   "forms": {
-    "count": 2,
+    "count": 3,
     "axis": "PART",
     "names": [
       "part 1",
-      "part 2"
+      "part 2",
+      "part 3"
     ]
   },
   "alternates": {
@@ -38,9 +39,9 @@
     "names": []
   },
   "numbers_of_the_map": {
-    "cells": 6,
-    "units": 6,
-    "written": 6,
+    "cells": 9,
+    "units": 9,
+    "written": 9,
     "to_write": 0,
     "written_and_out_of_reach": 0,
     "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
@@ -50,21 +51,15 @@
     "source": {
       "kind": "station",
       "path": "00_NAMED/POLE/poles.json",
-      "key": "candidates.pill",
-      "also": [
-        "components/reading/ReadingDayMasterCard.jsx:27 (word: Release)",
-        "components/reading/ReadingDayMasterCard.jsx:28 (word: Grow)",
-        "components/reading/ReadingDayMasterCard.jsx:140 (word: Grow)",
-        "components/reading/ReadingDayMasterCard.jsx:141 (word: Release)"
-      ]
+      "key": "candidates.pill"
     }
   },
   "slot_states": {
     "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
   },
   "slot_count": {
-    "slots": 6,
-    "pointer": 6,
+    "slots": 9,
+    "pointer": 9,
     "computed": 0,
     "to_write": 0,
     "unreachable": 0
@@ -73,9 +68,12 @@
   "slots": [
     {"slot":"pill.grow.word","member":"grow","form":"word","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/POLE/poles.json","key":"candidates.pill.grow.word"}},
     {"slot":"pill.grow.button","member":"grow","form":"button","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/POLE/poles.json","key":"candidates.pill.grow.button"}},
+    {"slot":"pill.grow.group","member":"grow","form":"group","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/POLE/poles.json","key":"candidates.pill.grow.group"}},
     {"slot":"pill.release.word","member":"release","form":"word","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/POLE/poles.json","key":"candidates.pill.release.word"}},
     {"slot":"pill.release.button","member":"release","form":"button","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/POLE/poles.json","key":"candidates.pill.release.button"}},
+    {"slot":"pill.release.group","member":"release","form":"group","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/POLE/poles.json","key":"candidates.pill.release.group"}},
     {"slot":"pill.keep.word","member":"keep","form":"word","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/POLE/poles.json","key":"candidates.pill.keep.word"}},
-    {"slot":"pill.keep.button","member":"keep","form":"button","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/POLE/poles.json","key":"candidates.pill.keep.button"}}
+    {"slot":"pill.keep.button","member":"keep","form":"button","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/POLE/poles.json","key":"candidates.pill.keep.button"}},
+    {"slot":"pill.keep.group","member":"keep","form":"group","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/POLE/poles.json","key":"candidates.pill.keep.group"}}
   ]
 }

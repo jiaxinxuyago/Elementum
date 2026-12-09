@@ -15,15 +15,18 @@
     "pill": {
       "grow": {
         "word": "Grow",
-        "button": "Grow it"
+        "button": "Grow it",
+        "group": "Grow these"
       },
       "release": {
         "word": "Release",
-        "button": "Release it"
+        "button": "Release it",
+        "group": "Release these"
       },
       "keep": {
         "word": "Keep",
-        "button": "Keep"
+        "button": "Keep",
+        "group": "Keep the mix"
       }
     },
     "energy_row": {
@@ -58,6 +61,18 @@
         "gel": "the element under it (the ground)"
       },
       "note": "grow, release, keep: what the reader does with the energy, by its sign (above 0 grow, below 0 release, 0 keep). row.over: the head of the row when the ground matches the energy. row.under: the head of the second row, the ground, when it does not match. The code keeps the glue: the head with no ground is the element alone, and the line under the head is the function, \" · \" and the phrase. The row is typed twice in AlmanacViews.jsx (the energy card and the Workings), the same words."
+    },
+    {
+      "field": "pill",
+      "variable": "code.MergedViews.pillOf",
+      "forms": [
+        "group"
+      ],
+      "note": "group: the title over a group of energies on the Day Master page (ReadingDayMasterCard.jsx GROUP), one for each pole.",
+      "adopted_from": "app code, the words as the app held them at commit 072a4c2f (9 December 2026): components/reading/ReadingDayMasterCard.jsx:27 to 29",
+      "date": "2026-12-09",
+      "ruling": "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 G6, the check of G6 (S3): the J list words of ReadingDayMasterCard.jsx (G5). Read from the code by work/30/G6/scripts/g6words2.mjs, never retyped.",
+      "batch": "B26 G6"
     }
   ]
 }

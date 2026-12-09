@@ -14,7 +14,7 @@
 // ===================================================================
 
 import { useState } from 'react';
-import { JOURNEY_DEFS } from '../journey/journeyDefs.js';
+import { JOURNEY_DEFS } from '../journey/journeyDefs.js'; import { roleWord, relationText, relationParts, frame, nodes, unit } from '../journey/journeyWords.js';
 
 // The energy pages' glyph set (element, function, domain, arrows), so the
 // rows wear the same marks as the pages they open.
@@ -24,20 +24,20 @@ const Use = ({ id, className }) => (
 const DOM = { Wealth: 'dom-wealth', Career: 'dom-career', Health: 'dom-health', Love: 'dom-love', Family: 'dom-family', Social: 'dom-social', Mind: 'dom-mind', Growth: 'dom-growth' };
 const COND_ICON = { Overfueled: 'ic-charged', Underfueled: 'ic-receptive', Balanced: 'ic-balanced' };
 const GROUP = {
-  friction: { pill: 'fric', icon: 'ar-down', label: 'Release', title: 'Release these' },
-  catalyst: { pill: 'cat', icon: 'ar-up', label: 'Grow', title: 'Grow these' },
-  balanced: { pill: 'cond', icon: 'ic-balanced', label: 'Balanced', title: 'Keep the mix' },
+  friction: { pill: 'fric', icon: 'ar-down', label: roleWord('release'), title: unit('code.MergedViews.pillOf', 'release', 'group') }, // B26 G6 S3: the pole words from the content file
+  catalyst: { pill: 'cat', icon: 'ar-up', label: roleWord('grow'), title: unit('code.MergedViews.pillOf', 'grow', 'group') },
+  balanced: { pill: 'cond', icon: 'ic-balanced', label: 'Balanced', title: unit('code.MergedViews.pillOf', 'keep', 'group') },
 };
 
 function EnergyRow({ row, first, onOpen }) {
   const open = () => onOpen?.(row.el);
   return (
-    <div className={`dx-row ${row.pole} dk-${row.el}`} role="button" tabIndex={0} aria-label={`${row.name} is your ${row.fn}, open its reading`}
+    <div className={`dx-row ${row.pole} dk-${row.el}`} role="button" tabIndex={0} aria-label={`${relationText(row.name, row.fn)}${frame('tpl_relation_row · aria_tail', 'open_reading')}`}
       onClick={open} onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } }}>
       <div className="dx-head">
         <span className="dx-chip"><Use id={`el-${row.el}`} /></span>
         <span className="dx-title">
-          <span className="dx-claim"><b>{row.name}</b> is your <b>{row.fn}</b><Use id={`fn-${row.fnKey}`} className="dx-fnicon" /></span>
+          <span className="dx-claim">{relationParts(<b>{row.name}</b>, <b>{row.fn}</b>)}<Use id={`fn-${row.fnKey}`} className="dx-fnicon" /></span>
           {row.isCore || first ? (
             <span className="dx-tags">
               {row.isCore ? <span className="dx-tag you">Yourself</span> : null}
@@ -118,7 +118,7 @@ function ConditionReading({ dx }) {
           {run.mind ? (
             <div className="cr-sec">
               <span className="cr-lab">On your chart</span>
-              <p className="cr-you">For you, Body is <b>{run.body}</b> and Mind is <b>{run.mind}</b>.</p>
+              <p className="cr-you">{nodes(frame('code.RunSequence.body_mind_line'), { body: <b>{run.body}</b>, mind: <b>{run.mind}</b> })}</p>
             </div>
           ) : null}
           <div className="cr-sec">
@@ -137,8 +137,8 @@ function ConditionReading({ dx }) {
             <p className="cr-helps">{R.helps}</p>
             {R.grow ? (
               <div className="cr-hrows">
-                <span className="dx-pill cat"><Use id="ar-up" />Grow</span><span>{R.grow}</span>
-                <span className="dx-pill fric"><Use id="ar-down" />Release</span><span>{R.release}</span>
+                <span className="dx-pill cat"><Use id="ar-up" />{roleWord('grow')}</span><span>{R.grow}</span>
+                <span className="dx-pill fric"><Use id="ar-down" />{roleWord('release')}</span><span>{R.release}</span>
               </div>
             ) : null}
           </div>

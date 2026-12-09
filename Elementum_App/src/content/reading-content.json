@@ -3,15 +3,15 @@
  "format": "elementum.reading-content/4",
  "counts": {
   "variables": 297,
-  "units": 8807,
+  "units": 8811,
   "out_of_reach": 233
  },
- "digest": "sha256:c5404c02736e2e5d4ce67ea946eb616d7d356e8c7b9d17ed8a275c614a6d12ef",
+ "digest": "sha256:4ac9036c902774726b0d866b05147f3d578499a1f985fb52e16b024b256ecf87",
  "held": {
   "variables": 230,
-  "units": 7472,
+  "units": 7476,
   "out_of_reach": 193,
-  "digest": "sha256:2a156cf4d2bf8f88d34469198c44a3ff29520b50dff3c3ffb79c5033ae70d06e"
+  "digest": "sha256:cc24993c52d387ec3df8a67d5178dff3d2ba8e1af140fa81139f08152c445dc3"
  },
  "parts": {
   "dev": {
@@ -17339,6 +17339,9 @@
      "button": {
       "-": "Grow it"
      },
+     "group": {
+      "-": "Grow these"
+     },
      "word": {
       "-": "Grow"
      }
@@ -17347,6 +17350,9 @@
      "button": {
       "-": "Keep"
      },
+     "group": {
+      "-": "Keep the mix"
+     },
      "word": {
       "-": "Keep"
      }
@@ -17354,6 +17360,9 @@
     "release": {
      "button": {
       "-": "Release it"
+     },
+     "group": {
+      "-": "Release these"
      },
      "word": {
       "-": "Release"
@@ -27917,6 +27926,9 @@
     "one": {
      "open_page": {
       "-": ". Open its page"
+     },
+     "open_reading": {
+      "-": ", open its reading"
      },
      "read_meaning": {
       "-": ". Read what it means in you"

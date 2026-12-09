@@ -26,7 +26,7 @@
 | `words_sheet.gate` | Each of your four gates is a stretch of your life: the Year Gate to fifteen, the Month Gate from sixteen to thirty-four, the Day Gate from thirty-five to forty-seven, the Hour Gate from forty-eight on. |
 | `words_sheet.decade` | Every ten years a new character runs underneath your life, set by your birth month. Some decades help your chart and some weigh on it, and each one colours the chapter it falls in. |
 | `words_sheet.star` | The symbolic stars are an older, lighter layer of the reading. Each one colours the gate it sits in, and some arrive with a decade or a year. |
-| `body_mind_line` · read-only: still shown from Elementum_App/src/components/reading/ReadingDayMasterCard.jsx, editable once its screen reads the content file | For you, Body is {body} and Mind is {mind}. |
+| `body_mind_line` | For you, Body is {body} and Mind is {mind}. |
 | `mech_title.core` | The energy that is you |
 | `mech_title.other` | Why {element} is your {function} |
 | `across_chart.decade_one` | Your decade from {age} carries {element}. |

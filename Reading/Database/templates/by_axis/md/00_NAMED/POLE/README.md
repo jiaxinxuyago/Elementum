@@ -31,7 +31,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | [`tpl_year · closing`](../../../../by_variable/md/tpl_year.closing.md) | Year closing line | text.reading | POLE × 3, each year sign | 1 | 1 | 3 | 6 over 2 year signs | one sign a year (2 of 60 written. 戊申 is due next: 3 to write) | live | station: `TEMPLATED/tpl_year.json`, key `units["closing.丁未.even"] and its family` | almanac.year.energy.close |
 | [`tpl_year · lived.closing`](../../../../by_variable/md/tpl_year.lived.closing.md) | Year closing line, lived form | text.reading | POLE × 3, each year sign | 1 | 1 | 3 | 3 over 1 year sign | one sign a year (1 of 60 written. 丙午 is due next: 3 to write) | live | station: `TEMPLATED/tpl_year.json`, key `units["lived.closing.乙巳.even"] and its family` | almanac.year.energy.close |
-| [`code.MergedViews.pillOf`](../../../../by_variable/md/code.MergedViews.pillOf.md) | Role word of an energy (Grow, Release, Keep), alone and on a button | text.vocab | POLE × 3 | 2 | 1 | 6 | 6 | 0 | live | station: `00_NAMED/POLE/poles.json`, key `pill`. Also in: components/reading/ReadingDayMasterCard.jsx:27 (word: Release). components/reading/ReadingDayMasterCard.jsx:28 (word: Grow). components/reading/ReadingDayMasterCard.jsx:140 (word: Grow). components/reading/ReadingDayMasterCard.jsx:141 (word: Release) | reading.catalogue, reading.daymaster.five, reading.energy, reading.energy.fn.remedy, reading.energy.fn.where, reading.sheet |
+| [`code.MergedViews.pillOf`](../../../../by_variable/md/code.MergedViews.pillOf.md) | Role word of an energy (Grow, Release, Keep), alone and on a button | text.vocab | POLE × 3 | 3 | 1 | 9 | 9 | 0 | live | station: `00_NAMED/POLE/poles.json`, key `pill` | reading.catalogue, reading.daymaster.five, reading.energy, reading.energy.fn.remedy, reading.energy.fn.where, reading.sheet |
 | [`code.AlmanacViews.energy_row`](../../../../by_variable/md/code.AlmanacViews.energy_row.md) | Energy row of a period (the element, the element under it, the function, and what the reader does with it) | text.template | POLE × 3 | 1 | 1 | 5 | 5 | 0 | live | station: `00_NAMED/POLE/poles.json`, key `energy_row` | almanac.day.sits.work.energy, almanac.month.sits.work.energy |
 
 ## New since the Beta 1 design (4)
@@ -55,7 +55,7 @@ One file for each variable whose axis has its folder here. A template holds a sl
 |---|---|---|---|---|---|---|---|
 | [`tpl_year.closing.template.json`](tpl_year.closing.template.json) | [`tpl_year · closing`](../../../../by_variable/md/tpl_year.closing.md) | `POLE` | 9 | 6 | 0 | 3 | 0 |
 | [`tpl_year.lived.closing.template.json`](tpl_year.lived.closing.template.json) | [`tpl_year · lived.closing`](../../../../by_variable/md/tpl_year.lived.closing.md) | `POLE` | 6 | 3 | 0 | 3 | 0 |
-| [`code.MergedViews.pillOf.template.json`](code.MergedViews.pillOf.template.json) | [`code.MergedViews.pillOf`](../../../../by_variable/md/code.MergedViews.pillOf.md) | `POLE` | 6 | 6 | 0 | 0 | 0 |
+| [`code.MergedViews.pillOf.template.json`](code.MergedViews.pillOf.template.json) | [`code.MergedViews.pillOf`](../../../../by_variable/md/code.MergedViews.pillOf.md) | `POLE` | 9 | 9 | 0 | 0 | 0 |
 | [`code.AlmanacViews.energy_row.template.json`](code.AlmanacViews.energy_row.template.json) | [`code.AlmanacViews.energy_row`](../../../../by_variable/md/code.AlmanacViews.energy_row.md) | `POLE` | 5 | 5 | 0 | 0 | 0 |
 
 ## Where this card goes next

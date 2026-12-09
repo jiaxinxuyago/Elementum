@@ -17,10 +17,10 @@
 // the reading icons (src/icons/readingIcons.js), drawn from the page's own
 // sprite by id through the `Use` the page already has.
 // ===================================================================
-import './fnMark.css';
+import './fnMark.css'; import { unit } from '../../content/readingContentLoader.js';
 
-const FN_KEY = { Body: 'body', Mind: 'mind', Expression: 'expression', Action: 'action', Order: 'order' };
-const FN_SPLIT = /\b(Body|Mind|Expression|Action|Order)\b/;
+const FN_KEY = Object.fromEntries(['body', 'mind', 'expression', 'action', 'order'].map((k) => [unit('code.k2.K2_FUNCTIONS', k), k])); // B26 G6 S3: the printed name of each key, from the content file
+const FN_SPLIT = new RegExp(`\\b(${Object.keys(FN_KEY).map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')})\\b`);
 
 /** One function's icon at one of the three sizes. */
 export function FnMark({ fnKey, size = 'inline', Use }) {

@@ -19,7 +19,8 @@
     },
     "aria_tail": {
       "open_page": ". Open its page",
-      "read_meaning": ". Read what it means in you"
+      "read_meaning": ". Read what it means in you",
+      "open_reading": ", open its reading"
     }
   },
   "$provenance": [
@@ -41,6 +42,18 @@
       "ruling": "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 batch G5 (work/21/PLAN.md section 10: the words of the J lists). Read from the code by work/29/G5/scripts/jwords.mjs, never retyped.",
       "batch": "B26 G5",
       "note": "open_page: what the label of an energy row adds after the relation sentence (the row opens the energy page). read_meaning: what the label of the function tile adds after the relation sentence."
+    },
+    {
+      "field": "aria_tail",
+      "variable": "tpl_relation_row · aria_tail",
+      "forms": [
+        "open_reading"
+      ],
+      "note": "open_reading: what a screen reader reads after the relation row of an energy on the Day Master page.",
+      "adopted_from": "app code, the words as the app held them at commit 072a4c2f (9 December 2026): components/reading/ReadingDayMasterCard.jsx:35",
+      "date": "2026-12-09",
+      "ruling": "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 G6, the check of G6 (S3): the J list words of ReadingDayMasterCard.jsx (G5). Read from the code by work/30/G6/scripts/g6words2.mjs, never retyped.",
+      "batch": "B26 G6"
     }
   ]
 }

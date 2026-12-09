@@ -1,11 +1,11 @@
 # REA_03 · Reading Generation Schema: the data variable map
 
 <!-- GENERATED:datamap:headline START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 643e3344c842). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash a5af2f4f28f8). Do not edit between the marks. -->
 
 - **Axes:** 133, of which 122 live and 11 obsolete. Each has its count, basis and proof in [M3](#m3).
 - **Variables:** 374 on 139 pages and 1,083 fields. By type: reading text 138, vocabulary 93, sentence patterns 74, teaser text 3, icons 10, pictures 13, metrics 26, derived facts 17.
-- **Units to write:** 328 on chart classes, on 11 planned variables. 7,966 are written. A year adds the lines of one year sign: 210 units. The signs due next: 戊申 (92 units on 6 variables) and the lived form of 丙午 (92 units on 6 variables). In all 184 units on 12 variables, each with an empty slot in the placeholder template of its variable.
+- **Units to write:** 328 on chart classes, on 11 planned variables. 7,970 are written. A year adds the lines of one year sign: 210 units. The signs due next: 戊申 (92 units on 6 variables) and the lived form of 丙午 (92 units on 6 variables). In all 184 units on 12 variables, each with an empty slot in the placeholder template of its variable.
 - **New axes:** 25 in two tiers. 11 have content still to write and 14 are parts or sets of outcomes. Every written axis now has a name and a home in REA_01. 76 classes that were new on 2026-12-04 are named there since 2026-12-05, in the table under the taxonomy.
 - **Flags:** [M1 · Flags for the owner](#m1) gathers every flagged item, work to plan first. Special families: 67 axes, 116 variables, 223 fields. Text not in the station: 0 variables, 0 fields. 78 obsolete rows have no door.
 
@@ -88,7 +88,7 @@ Everything between two marks is written by `Elementum_App/tools/build-data-var-m
 ## M1 · Flags for the owner
 
 <!-- GENERATED:datamap:flags START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 643e3344c842). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash a5af2f4f28f8). Do not edit between the marks. -->
 
 The map holds 133 axes, 374 variables, 139 pages and 1,083 fields. 25 axes are new: 11 have content still to write and 14 are parts or sets of outcomes. Every written axis now has a name and a home in REA_01. 76 classes that were new on 2026-12-04 are named there since 2026-12-05, in the table under the taxonomy. 223 fields home to a special family (67 axes, 116 variables). The totals of every flag, each in its unit, are in M2 under "Flags, counted".
 
@@ -473,7 +473,7 @@ One entry a family: the pages, and on each page the fields that draw it.
 ## M2 · Totals
 
 <!-- GENERATED:datamap:totals START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 643e3344c842). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash a5af2f4f28f8). Do not edit between the marks. -->
 
 | What | Count | Split |
 |---|---|---|
@@ -490,14 +490,14 @@ Units of chart classes are what must exist once: Units = Written + Missing on ev
 | Type | Variables | Live | Partial | Planned | Dormant | Units | Written | Missing | Never written | Dormant units | Need of one year | Written over the years | Of the sign due next |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | `text.reading` | 138 | 123 | 2 | 11 | 2 | 6,504 | 6,176 | 328 | 0 | 23 | 170 | 235 | 150 |
-| `text.vocab` | 93 | 84 | 3 | 0 | 6 | 1,187 | 1,187 | 0 | 0 | 393 | 3 | 6 | 0 |
+| `text.vocab` | 93 | 84 | 3 | 0 | 6 | 1,191 | 1,191 | 0 | 0 | 393 | 3 | 6 | 0 |
 | `text.template` | 74 | 72 | 0 | 0 | 2 | 362 | 362 | 0 | 0 | 8 | 34 | 51 | 34 |
 | `text.teaser` | 3 | 2 | 1 | 0 | 0 | 30 | 30 | 0 | 0 | 0 | 2 | 4 | 0 |
 | `icon` | 10 | 10 | 0 | 0 | 0 | 50 | 50 | 0 | 0 | 0 | 0 | 0 | 0 |
 | `image` | 13 | 12 | 1 | 0 | 0 | 161 | 161 | 0 | 0 | 0 | 1 | 1 | 0 |
 | `metric` | 26 | 26 | 0 | 0 | 0 | 0 | 0 | 0 | 480 | 0 | 0 | 0 | 0 |
 | `derived` | 17 | 17 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| **all** | 374 | 346 | 7 | 11 | 10 | 8,294 | 7,966 | 328 | 480 | 424 | 210 | 297 | 184 |
+| **all** | 374 | 346 | 7 | 11 | 10 | 8,298 | 7,970 | 328 | 480 | 424 | 210 | 297 | 184 |
 
 **Planned and not written:** 11 variables, 328 units. CBR-1 A: `MEASURES.function_line` 75. CBR-1 A: `MEASURES.day_line` 30. CBR-1 A: `MEASURES.pair_line` 21. CBR-1 A: `MEASURES.domain_line` 9. CBR-1 A: `MEASURES.day_ask` 5. CBR-1 A: `MEASURES.pair_ask` 7. CBR-1 A: `MEASURES.domain_ask` 3. CBR-2 A: `tpl_almanac · GOD · month_line` 60. CBR-3 A: `ELEMENT_GOD.edge_latent` 50. UX7 A: `tpl_almanac · ENERGY · day_portrait` 34. UX7 A: `tpl_almanac · ENERGY · month_portrait` 34.
 
@@ -559,7 +559,7 @@ One unit for each number, and the same numbers in this document, in the workbook
 ## M3 · The axis family catalogue (was §1)
 
 <!-- GENERATED:datamap:axes START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 643e3344c842). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash a5af2f4f28f8). Do not edit between the marks. -->
 
 133 axes: 122 live and 11 obsolete. An axis family is a class of archetypes: the smallest set of chart facts a field's content differs by. Its count is the number of variants that must exist. A compound is shown with `·` between its parts, and its id joins them with `_`.
 
@@ -1039,7 +1039,7 @@ In taxonomy order. A class of up to thirty members is listed whole. A larger cla
 ## M4 · The variables (was §3 to §6)
 
 <!-- GENERATED:datamap:variables START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 643e3344c842). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash a5af2f4f28f8). Do not edit between the marks. -->
 
 374 variables: one table a type, sorted by axis in the order of the catalogue. Dormant variables have a table of their own at the end, and 14 keys that hold no content follow them.
 
@@ -1209,13 +1209,13 @@ A short written label that changes with an axis: a name, a keyword, a term.
 | `tpl_ladder · mode_plain` | Mode in plain words | `FAMILY × 5` | 5 of 5 | live | station · TEMPLATED/tpl_ladder.json · candidates.mode_plain | AXIS_CHANGED |
 | `tpl_ladder · need_phrase` | Need phrase | `FAMILY × 5` | 5 of 5 | live | station · TEMPLATED/tpl_ladder.json · candidates.need_phrase | AXIS_CHANGED |
 | `tpl_type · mode` | Mode of the type line | `FAMILY × 5` | 5 of 5 | live | station · TEMPLATED/tpl_type.json · candidates.mode | AXIS_CHANGED |
-| `code.k2.K2_FUNCTIONS` | Function name (Body, Mind, Expression, Action, Order) | `FAMILY × 5` | 5 of 5 | live | station · FAMILY/\*.json · candidates.function_label (and 3 more homes, listed below) | AXIS_CHANGED |
+| `code.k2.K2_FUNCTIONS` | Function name (Body, Mind, Expression, Action, Order) | `FAMILY × 5` | 5 of 5 | live | station · FAMILY/\*.json · candidates.function_label (and 1 more home, listed below) | AXIS_CHANGED |
 | `code.chaptersResolve.FN_WORD` | A function in a few plain words (your own energy, thinking and support, ...) | `FAMILY × 5` | 5 of 5 | live | station · FAMILY/\*.json · candidates.fn_word | AXIS_CHANGED |
 | `code.depthResolve.FAMILY_NOUN` | What an element is to the reader, as a noun phrase (what you earn, what you think, your own strength, what you make, what you answer to) | `FAMILY × 5` | 5 of 5 | live | station · FAMILY/\*.json · candidates.family_noun | AXIS_CHANGED |
 | `CONDITION.term` | Condition name | `CONDITION × 3` | 3 of 3 | live | station · CONDITION/\*.json · candidates.term | AXIS_CHANGED |
 | `CONDITION.fold_verdict` | Condition fold label | `CONDITION × 3` | 3 of 3 | live | station · CONDITION/\*.json · candidates.fold_verdict | AXIS_CHANGED |
 | `REMEDY.term` | Remedy name (Channel, Refill) | `REMEDY × 2` | 2 of 2 | live | station · CONDITION/{channel,refill}.json · candidates.term | AXIS_CHANGED |
-| `code.MergedViews.pillOf` | Role word of an energy (Grow, Release, Keep), alone and on a button | `POLE × 3` | 6 of 6 (2 forms) | live | station · 00_NAMED/POLE/poles.json · candidates.pill (and 4 more homes, listed below) |   |
+| `code.MergedViews.pillOf` | Role word of an energy (Grow, Release, Keep), alone and on a button | `POLE × 3` | 9 of 9 (3 forms) | live | station · 00_NAMED/POLE/poles.json · candidates.pill |   |
 | `POSITION.slot_zh` | Seat in Chinese (年干 and the like) | `POSITION × 7` | 70 of 70 (10 forms by GOD) | live | station · POSITION/\*.json · candidates.slot_zh |   |
 | `tpl_year · title.land` | Title of a landing section | `GATE × 4` | 4 of 4 | live | station · TEMPLATED/tpl_year.json · candidates.units["title.land.day"] and its family |   |
 | `code.BlueprintFigures.CAP` | Caption of each gate on the gates figure (Year, Month, Day, Hour) | `GATE × 4` | 4 of 4 | live | station · 00_NAMED/GATE/gates.json · candidates.cap |   |
@@ -1259,7 +1259,7 @@ A short written label that changes with an axis: a name, a keyword, a term.
 | `tpl_year · worldname` | Name of the world's sign | `WORLD_YEAR × 9` | 2 of 9 | partial | station · TEMPLATED/tpl_year.json · candidates.units["worldname.丁未"] and its family | NEW_AXIS, SPECIAL_FAMILY |
 | `code.CompatB1.TIE` | The tie between two Day Masters in words and as a sign (You feed them 生, They shape you 克, You match 比) | `PAIR_RELATION × 5` | 10 of 10 (2 forms) | live | station · 00_NAMED/PAIR_RELATION/pair_relations.json · candidates.tie | SPECIAL_FAMILY |
 | `code.EnergyJourney.chart_asks` | Label of the thread of grow and release (Your chart asks) | `TEMPLATED × 1` | 1 of 1 | live | station · TEMPLATED/tpl_journey.json · candidates.chart_asks | AXIS_CHANGED |
-| `tpl_relation_row · aria_tail` | What the label of a relation row adds after the sentence (. Open its page, . Read what it means in you) | `TEMPLATED × 1` | 2 of 2 (2 forms) | live | station · TEMPLATED/tpl_relation_row.json · candidates.aria_tail | AXIS_CHANGED |
+| `tpl_relation_row · aria_tail` | What the label of a relation row adds after the sentence (. Open its page, . Read what it means in you) | `TEMPLATED × 1` | 3 of 3 (3 forms) | live | station · TEMPLATED/tpl_relation_row.json · candidates.aria_tail | AXIS_CHANGED |
 | `tpl_year · lived.title.feel` | Title: feel, lived form | `TEMPLATED × 1` | 1 of 1 | live | station · TEMPLATED/tpl_year.json · candidates.units["lived.title.feel"] and its family | AXIS_CHANGED |
 | `tpl_year · lived.title.mantra` | Title: mantra, lived form | `TEMPLATED × 1` | 1 of 1 | live | station · TEMPLATED/tpl_year.json · candidates.units["lived.title.mantra"] and its family | AXIS_CHANGED |
 | `tpl_year · lived.title.seasons` | Title: seasons, lived form | `TEMPLATED × 1` | 1 of 1 | live | station · TEMPLATED/tpl_year.json · candidates.units["lived.title.seasons"] and its family | AXIS_CHANGED |
@@ -1316,7 +1316,7 @@ A sentence written once, whose slots fill from other variables.
 | `tpl_depth · TEMPLATED · strongest` | Strongest energies line (one element, or two) | `TEMPLATED × 1` | 2 of 2 (2 forms) | live | station · TEMPLATED/tpl_depth.json · candidates.units["TEMPLATED tpl_depth · strongest.one"] and its family | AXIS_CHANGED |
 | `tpl_hour_chip · pattern` | Hour chip line (cast without your hour) | `TEMPLATED × 1` | 1 of 1 | live | station · TEMPLATED/tpl_hour_chip.json · candidates.pattern | AXIS_CHANGED |
 | `tpl_ladder · need_pattern` | ladder: need pattern | `TEMPLATED × 1` | 1 of 1 | live | station · TEMPLATED/tpl_ladder.json · candidates.need_pattern | AXIS_CHANGED |
-| `tpl_relation_row · pattern` | Relation sentence (an element is your function) | `TEMPLATED × 1` | 1 of 1 | live | station · TEMPLATED/tpl_relation_row.json · candidates.pattern (and 2 more homes, listed below) | AXIS_CHANGED |
+| `tpl_relation_row · pattern` | Relation sentence (an element is your function) | `TEMPLATED × 1` | 1 of 1 | live | station · TEMPLATED/tpl_relation_row.json · candidates.pattern (and 1 more home, listed below) | AXIS_CHANGED |
 | `tpl_rx_ribbon · pattern` | rx ribbon: pattern | `TEMPLATED × 1` | 1 of 1 | live | station · TEMPLATED/tpl_rx_ribbon.json · candidates.pattern | AXIS_CHANGED |
 | `tpl_rx_ribbon · clauses` | rx ribbon: clauses | `TEMPLATED × 1` | 2 of 2 (2 forms) | live | station · TEMPLATED/tpl_rx_ribbon.json · candidates.clauses | AXIS_CHANGED |
 | `tpl_type · name` | type: name | `TEMPLATED × 1` | 1 of 1 | live | station · TEMPLATED/tpl_type.json · candidates.name | AXIS_CHANGED |
@@ -1325,7 +1325,7 @@ A sentence written once, whose slots fill from other variables.
 | `code.depthResolve.blueprint_title` | Title of the Blueprint: the structure's name with its article and its Chinese name | `TEMPLATED × 1` | 1 of 1 | live | station · TEMPLATED/tpl_depth.json · candidates.blueprint_title | AXIS_CHANGED |
 | `code.depthResolve.stars_claim` | Claim line of the Stars page | `TEMPLATED × 1` | 4 of 4 (4 forms) | live | station · TEMPLATED/tpl_depth.json · candidates.stars_claim | AXIS_CHANGED |
 | `code.chaptersResolve.claim` | Claim line of Life Chapters | `TEMPLATED × 1` | 4 of 4 (4 forms) | live | station · TEMPLATED/tpl_chapters.json · candidates.claim | AXIS_CHANGED |
-| `code.RunSequence.body_mind_line` | Codex line: which element is your Body and which is your Mind | `TEMPLATED × 1` | 1 of 1 | live | station · TEMPLATED/tpl_journey.json · candidates.body_mind_line (and 1 more home, listed below) | AXIS_CHANGED |
+| `code.RunSequence.body_mind_line` | Codex line: which element is your Body and which is your Mind | `TEMPLATED × 1` | 1 of 1 | live | station · TEMPLATED/tpl_journey.json · candidates.body_mind_line | AXIS_CHANGED |
 | `code.DomainsViews.claim` | Claim line of the Domains reading (which parts of life carry the most weight) | `TEMPLATED × 1` | 9 of 9 (9 forms) | live | station · TEMPLATED/tpl_domains.json · candidates.claim | AXIS_CHANGED |
 | `code.EnergyJourney.relation_words` | The relation mark between two energies that are not the core, and the label of the core mark | `TEMPLATED × 1` | 4 of 4 (4 forms) | live | station · TEMPLATED/tpl_journey.json · candidates.relation_words | AXIS_CHANGED |
 | `code.journeyData.mechTitle` | Heading of the mechanism (Why Wood is your Mind, or The energy that is you) | `TEMPLATED × 1` | 2 of 2 (2 forms) | live | station · TEMPLATED/tpl_journey.json · candidates.mech_title | AXIS_CHANGED |
@@ -1499,19 +1499,17 @@ A push line is sent as a notification and no page draws it. A Mentor context var
 | `derived.mentor_reply` | The Mentor's answer, written by the model when the reader asks | `no axis` | the Mentor is sent it |
 | `code.dailyGuidance.ELEMENT_HOURS` | Best hours of a day by its element, sent to the Mentor | `ELEMENT × 5` | the Mentor is sent it |
 
-### Words typed in more than one place · 9 variables
+### Words typed in more than one place · 7 variables
 
 The map holds one variable for one set of words, whatever the number of copies (ruling 48). The other homes of the same words are listed here. A change made in one home does not reach the others.
 
 | Variable | First home | Other homes |
 |---|---|---|
-| `tpl_relation_row · pattern` | station · TEMPLATED/tpl_relation_row.json · candidates.pattern | components/reading/ReadingDayMasterCard.jsx:35 (in the aria-label, then ", open its reading"). components/reading/ReadingDayMasterCard.jsx:40 (the names in bold) |
+| `tpl_relation_row · pattern` | station · TEMPLATED/tpl_relation_row.json · candidates.pattern | components/journey/journeyData.js:692 (the pattern typed as the prefix that cuts the claim clause off a function reading: an edit of the pattern changes what it cuts.) |
 | `image.dot_sign` | asset · /concept-arts/dots/dotf-{el}.png · InkDot · journey/inkDot.jsx | components/journey/journey.css:71 (the five plates embedded as data URIs for the wheel nodes) |
 | `code.positions.GATES` | station · 00_NAMED/GATE/gates.json · candidates.gate | engine/depth/chartDepth.js:25 GATE_OF (name, the same four words) |
-| `code.k2.K2_FUNCTIONS` | station · FAMILY/\*.json · candidates.function_label | components/journey/FnMark.jsx:22 FN_KEY (the five names typed as keys: the function a printed name stands for.). components/journey/FnMark.jsx:23 FN_SPLIT (the five names typed in the pattern a printed line is split on, to lead each name with its icon.). components/reading/ReadingDayMasterCard.jsx:88 (the five names typed in the label of the balance read to a screen reader.) |
-| `code.MergedViews.pillOf` | station · 00_NAMED/POLE/poles.json · candidates.pill | components/reading/ReadingDayMasterCard.jsx:27 (word: Release). components/reading/ReadingDayMasterCard.jsx:28 (word: Grow). components/reading/ReadingDayMasterCard.jsx:140 (word: Grow). components/reading/ReadingDayMasterCard.jsx:141 (word: Release) |
+| `code.k2.K2_FUNCTIONS` | station · FAMILY/\*.json · candidates.function_label | components/reading/ReadingDayMasterCard.jsx:88 (the five names typed in the label of the balance read to a screen reader.) |
 | `code.journeyData.EL_HZ` | station · ELEMENT/\*.json · candidates.han | components/dashboard/ElementalDrawScreen.jsx:24 ELEMENT_HANZI (the five signs typed, printed as the glyph of the deck, lines 107 and 116. The Daily Draw: no B26 batch owns the file.) |
-| `code.RunSequence.body_mind_line` | station · TEMPLATED/tpl_journey.json · candidates.body_mind_line | components/reading/ReadingDayMasterCard.jsx:121 (ConditionReading, p.cr-you: the two names in bold) |
 | `code.archetypeSchema.ELEMENTS` | station · ELEMENT/\*.json · candidates.name | components/dashboard/CodexScreen.jsx:26 ELEMENT_ORDER (the five names typed as keys and printed: the count line of a period, line 64, prints each name with its count. J4, G4.). components/dashboard/ElementalDrawScreen.jsx:25 ELEMENTS (the five names typed, printed as the labels of the deck buttons, line 90. The Daily Draw: no B26 batch owns the file.) |
 | `code.positions.DOMAIN_TAXONOMY` | station · 00_NAMED/DOMAIN/domains.json · candidates.name | components/reading/domainsResolve.js:47 RULING (the eight names typed as keys: the ruling domains of each god, which give a seat its domains). components/reading/domainsResolve.js:102 DOMAIN_TAXONOMY (each page is built for a name of the list and matched against the seat domains by that name, then printed as it is: domain: d at :192, drawn by DepthViews.jsx) |
 
@@ -1561,7 +1559,7 @@ These never change with the chart, so they are not variables. A page counts them
 ## M5 · The pages: index (was §9)
 
 <!-- GENERATED:datamap:pageindex START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 643e3344c842). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash a5af2f4f28f8). Do not edit between the marks. -->
 
 139 pages and 1,083 fields. The tables of every page, one row a field in the form `[UI Field] - [Var] - [AXIS] × [Count]`, are in the generated companion [REA_03A](REA_03A_Data_Variable_Map_Pages.md). They are a file of their own so that each document stays small enough for github.com to render. This index lists every page by area, then in the order of the source. A page id names a page template, not a numbered page: a reading whose page count changes with the chart is one template for each kind of page.
 
@@ -1714,7 +1712,7 @@ These never change with the chart, so they are not variables. A page counts them
 ## M6 · Obsolete (was §8)
 
 <!-- GENERATED:datamap:obsolete START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 643e3344c842). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash a5af2f4f28f8). Do not edit between the marks. -->
 
 274 rows: what the app holds and the new design does not use. Nothing here is deleted: the content stays where the row says it lives. Grouped by status. Reasons are quoted from the station as written. Nothing in this list is authored further until the owner rules on it.
 

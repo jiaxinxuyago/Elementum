@@ -16,12 +16,15 @@
 
 | Key | Words |
 |---|---|
-| `pill.grow.word` · read-only: still shown from Elementum_App/src/components/reading/ReadingDayMasterCard.jsx, editable once its screen reads the content file | Grow |
-| `pill.grow.button` · read-only: still shown from Elementum_App/src/components/reading/ReadingDayMasterCard.jsx, editable once its screen reads the content file | Grow it |
-| `pill.release.word` · read-only: still shown from Elementum_App/src/components/reading/ReadingDayMasterCard.jsx, editable once its screen reads the content file | Release |
-| `pill.release.button` · read-only: still shown from Elementum_App/src/components/reading/ReadingDayMasterCard.jsx, editable once its screen reads the content file | Release it |
-| `pill.keep.word` · read-only: still shown from Elementum_App/src/components/reading/ReadingDayMasterCard.jsx, editable once its screen reads the content file | Keep |
-| `pill.keep.button` · read-only: still shown from Elementum_App/src/components/reading/ReadingDayMasterCard.jsx, editable once its screen reads the content file | Keep |
+| `pill.grow.word` | Grow |
+| `pill.grow.button` | Grow it |
+| `pill.grow.group` | Grow these |
+| `pill.release.word` | Release |
+| `pill.release.button` | Release it |
+| `pill.release.group` | Release these |
+| `pill.keep.word` | Keep |
+| `pill.keep.button` | Keep |
+| `pill.keep.group` | Keep the mix |
 | `energy_row.grow` | you grow it |
 | `energy_row.release` | you release it |
 | `energy_row.keep` | you hold it even |

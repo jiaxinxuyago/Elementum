@@ -6,10 +6,10 @@
     "station_text": "An output that repeats text read from the station is written by a normal run, skipped by --check and not counted in writers below.",
     "quoted_reasons": "The reasons of the obsolete rows are quoted from the station as written. They are data and are not held to the prose rules."
   },
-  "hash": "643e3344c842eb3b659826546503411c9e4323610e9922d34ba9089864c83748",
+  "hash": "a5af2f4f28f8bf881ea108c4c99682a3bff906f6440411e6aa6fa2165d1aae6c",
   "source": {
     "axes.json": "3668f7025fa526b9f44efb17c1cf0fd78ce2061bfd7bf166327e6752f729221b",
-    "variables.json": "9e590ec4a914d1c57c8a71ba9da61d77867e90ec508858db1ee5f5c7ecba1ac2",
+    "variables.json": "440c7974438335ea019ec77667c51e3a6c66a4fb4e670d02cca1ac8f7240fe98",
     "pages.json": "382f22351882d054405a60ee86bfdae2b5f509280a5e1d47e5d65234ebbbd2ea",
     "obsolete.json": "8d190f9e9ca45abe9a310db102e573e2dc4e40cb2c41013020abacb2fac5c413"
   },
@@ -23,7 +23,7 @@
     "obsolete": 274
   },
   "binary": {
-    "Reading/Database/REA_03_generation_schema.xlsx": "6dad0da074030c8616ed4f70ece97b232a014f805a491841d649d17a2e1dd0a0"
+    "Reading/Database/REA_03_generation_schema.xlsx": "48583d9727f9d540ab16ffe752f8cb7b85cf733f5c5ece779db237f0d4a04c05"
   },
   "writers": {
     "docs": [

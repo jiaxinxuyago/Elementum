@@ -17,9 +17,10 @@
 
 | Key | Words |
 |---|---|
-| `pattern` · read-only: still shown from Elementum_App/src/components/reading/ReadingDayMasterCard.jsx, editable once its screen reads the content file | {El} is your {Fn} |
+| `pattern` · read-only: still shown from Elementum_App/src/components/journey/journeyData.js, editable once its screen reads the content file | {El} is your {Fn} |
 | `aria_tail.open_page` | . Open its page |
 | `aria_tail.read_meaning` | . Read what it means in you |
+| `aria_tail.open_reading` | , open its reading |
 
 ## Ore (retired words, read-only)
 
