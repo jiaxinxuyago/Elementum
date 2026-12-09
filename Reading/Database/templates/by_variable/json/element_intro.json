@@ -23,10 +23,7 @@
         "source": {
           "kind": "station",
           "path": "STEM/*.json",
-          "key": "candidates.element_intro",
-          "also": [
-            "content/archetypeSource.js:37 STEM_CARD_DATA[].identity.elementIntro (sent to the Mentor by components/dashboard/consultantPayload.js:148. The station's older copy in __ore.elementIntro stays. The app reads this code copy until its B26 batch switches the screen.)"
-          ]
+          "key": "candidates.element_intro"
         },
         "flags": [],
         "flag_note": {},

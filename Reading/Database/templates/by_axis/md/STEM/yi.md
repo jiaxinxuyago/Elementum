@@ -126,8 +126,8 @@
 | `ladder.behaviour` | You change the route without changing where you're headed. |
 | `ladder.contrast` | People read you as easygoing. Inside, you are working three routes at once. |
 | `ladder.self_nature` | Wood is your own element: the green that climbs. |
-| `element_intro.punch` · read-only: still shown from Elementum_App/src/content/archetypeSource.js, editable once its screen reads the content file | The Vine is Yin Wood — growth that bends around every obstacle. |
-| `element_intro.expand` · read-only: still shown from Elementum_App/src/content/archetypeSource.js, editable once its screen reads the content file | Supple and quietly relentless, it carries the intelligence of something that reaches its destination by routes no one thought to watch. |
+| `element_intro.punch` | The Vine is Yin Wood — growth that bends around every obstacle. |
+| `element_intro.expand` | Supple and quietly relentless, it carries the intelligence of something that reaches its destination by routes no one thought to watch. |
 
 ## Ore (retired words, read-only)
 

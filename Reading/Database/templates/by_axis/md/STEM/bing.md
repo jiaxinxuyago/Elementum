@@ -126,8 +126,8 @@
 | `ladder.behaviour` | You notice who is left out and pull them in. |
 | `ladder.contrast` | People see someone with warmth to spare. Inside, you are rarely the one anyone checks on. |
 | `ladder.self_nature` | Fire is your own element: the sunlight itself. |
-| `element_intro.punch` · read-only: still shown from Elementum_App/src/content/archetypeSource.js, editable once its screen reads the content file | The Sun is Yang Fire — the broadcasting blaze that lights everything at once. |
-| `element_intro.expand` · read-only: still shown from Elementum_App/src/content/archetypeSource.js, editable once its screen reads the content file | Radiant and indiscriminate, it warms whatever it reaches, making the world around a person feel briefly more possible than before. |
+| `element_intro.punch` | The Sun is Yang Fire — the broadcasting blaze that lights everything at once. |
+| `element_intro.expand` | Radiant and indiscriminate, it warms whatever it reaches, making the world around a person feel briefly more possible than before. |
 
 ## Ore (retired words, read-only)
 

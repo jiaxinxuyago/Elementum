@@ -13,20 +13,17 @@
         "axis": "FAMILY",
         "count": 5,
         "shown_as": "FAMILY × 5",
-        "forms": 8,
+        "forms": 9,
         "form_axis": "PART",
         "alternates": 1,
-        "units": 40,
-        "written": 40,
+        "units": 45,
+        "written": 45,
         "missing": 0,
         "status": "live",
         "source": {
           "kind": "station",
           "path": "FAMILY/*.json",
-          "key": "candidates.day_relation",
-          "also": [
-            "content/dailyGuidance.js:42 RELATIONS (the narrative is a function of the Day Master element and the day element, held in the station with the fill-ins {dm} and {today}. The tone tag stays in code. The app reads this code copy until its B26 batch switches the screen.)"
-          ]
+          "key": "candidates.day_relation"
         },
         "flags": [
           "AXIS_CHANGED"
@@ -34,7 +31,7 @@
         "flag_note": {
           "AXIS_CHANGED": "FAMILY: REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces. The code keys them five ways (K2_FUNCTIONS, FAMILY_FN, RELATION_LABELS, FN_OF_FAMILY, the chartDepth FAMILY map) and every page of the new design draws them as the five functions."
         },
-        "notes": "Units as counted by work/1b: 35 lines and 5 labels (label, tone, narrative, do this, avoid, for each of five relations of the day stem to the Day Master). Sent to the Mentor by consultantPayload.js:102 and never drawn (ruling 16).",
+        "notes": "Units: 45, nine for each of the five relations of the day stem to the Day Master (a label, a tone tag, a narrative, three lines to do, three to avoid). The tone tag joined the station on 9 December 2026 (B26 G1): until then it was typed in code and counted nowhere. Sent to the Mentor by consultantPayload.js:102 and never drawn (ruling 16). content/dailyGuidance.js reads all of it from the content file.",
         "pages": [
           "guidance.mentor"
         ],
@@ -61,6 +58,7 @@
         "canonical_name": "Core",
         "value": {
           "label": "A day that mirrors you",
+          "tone": "companion",
           "narrative": "Today carries {today} energy, the same current that runs through your {dm} nature. The day doesn't press you and doesn't feed you. It matches you. Days like this are quietly free: whatever you start runs on your own terms, because the weather isn't pushing either way.",
           "doThis": [
             "Act on your own initiative — the day backs your instinct",
@@ -80,6 +78,7 @@
         "canonical_name": "Root",
         "value": {
           "label": "A day that supports you",
+          "tone": "nourishment",
           "narrative": "Today's {today} energy is the one that feeds your {dm} nature, the current your chart draws strength from. Days like this restore more than they demand. Learn, consolidate, let a decision settle before you act on it. What takes root today tends to hold.",
           "doThis": [
             "Learn something that deepens what you already do",
@@ -99,6 +98,7 @@
         "canonical_name": "Drive",
         "value": {
           "label": "A day to act",
+          "tone": "acquisition",
           "narrative": "Today's {today} energy is the one your {dm} nature directs, the material your chart likes to work. Days like this reward the move more than the plan. The read is already done, so make the ask, close the open thing, and let the follow-through carry it.",
           "doThis": [
             "Make the ask — the timing favors a direct approach",
@@ -118,6 +118,7 @@
         "canonical_name": "Voice",
         "value": {
           "label": "A day to express",
+          "tone": "expression",
           "narrative": "Today runs on {today}, the channel your {dm} nature empties through. Days like this favor finishing over judging. The standard you usually hold over other people's work wants to go into your own hands today. Make first. Assess later.",
           "doThis": [
             "Make the thing — ship work that has been waiting",
@@ -137,6 +138,7 @@
         "canonical_name": "Duty",
         "value": {
           "label": "A day that presses",
+          "tone": "pressure",
           "narrative": "Today's {today} energy is the one that disciplines your chart, and it's live. The pressure isn't personal, it's structural. It selects for what holds. Work on the thing that's being measured, and leave the unmeasured for a softer day.",
           "doThis": [
             "Meet the standard head-on — structure rewards it today",

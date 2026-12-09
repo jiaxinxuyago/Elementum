@@ -1,6 +1,6 @@
 {
   "note": "Written by Elementum_App/tools/build-data-var-map.mjs on every plain run (and by tools/qa-data-var-map.mjs --write). Its --check fails when the part of this file that comes from the source (source_hash, and each variable with its status and what the map says) is not the source of today, and warns when only what the station and the code hold has moved since. Never hand-edit.",
-  "source_hash": "8126e819a015a95e310ff4d2b39d9b0b72050673e4f0cb22ab5694cc1bc19bdf",
+  "source_hash": "a01610931a3914cf34e4a88a67f2996a3939975160ef3589419e5cb1a86ea5f5",
   "totals": {
     "station_variables": 293,
     "counted": 293,
@@ -8,7 +8,7 @@
     "differ": 0,
     "unclaimed_families": 0,
     "retired_sets_unclaimed": 0,
-    "cited_lines": 1300,
+    "cited_lines": 1290,
     "cited_lines_stale": 0,
     "cited_files_missing": 0,
     "cited_lines_moved": 0,
@@ -2600,11 +2600,11 @@
       "variable": "code.dailyGuidance.RELATIONS",
       "status": "live",
       "map_says": {
-        "written": 40,
+        "written": 45,
         "unreachable": 0,
-        "units": 40
+        "units": 45
       },
-      "station_holds": 40,
+      "station_holds": 45,
       "state": "agrees"
     },
     {
@@ -3326,7 +3326,7 @@
   "unclaimed": [],
   "retired_unclaimed": [],
   "cited_lines": {
-    "cited": 1300,
+    "cited": 1290,
     "stale": [],
     "missing": [],
     "moved": []

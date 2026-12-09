@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable STEM.dm_claims, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:607f4344192c58aa1e1202711daca873dd34dc24b296ba2f28f42ef3b27f143d",
-  "seal_parts": "4a526653dc78feedbe04b822baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc839df094fe37048a23042d06e8248ad1ab20731680524da61b5df785112f7521a7dd4851d2ca98509e8961ced5a3cbd74232d87d7a3c203d6991490fe2ba3e223d5af0b64802fdee67f9d43ee0c7aa2276d7497a30ee4bca12ec5c5aa5e6ce5228d12dcff36fef89c48518bab48638ee8b5b8b65b7f79a9aebbf71b128993eb0b6f70c7b3eb0e2ce4fdf07acb4c1455b8a1fe22cbf40cff27300f63af6d269dc6c772eab5241161bb88e4565e1777e9e102b3df7f6ce3a614bfd05e2f23bcac61103df19fa412a4098199e4bd24b8435c8830c47",
+  "seal": "sha256:3d241078a2abe334bf54b2782056ddc0bf888f68c6b9ba5d1366cf73c6ea1b9c",
+  "seal_parts": "4a526653dc78feedbe04b822baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc839df094fe37048a23042d06e8248ad1ab20731680524da61b5df785112f7521a7dd4851d2ca98509e8961ced5a3cbd74232d87d7a3c203d6991490fe2ba3e223d5af0b64802fdee67f9d43ee0c7aa2276d7497a30ee4bca12ec5c5aa5e6ce5228d12dcfc48518bab48638ee8b5b8b65b7f79a9aebbf71b128993eb0b6f70c7b3eb0e2ce4fdf07acb4c1455b8a1fe22cbf40cff27300f63af6d269dc6c772eab5241161bb88e4565e1777e9e102b3df7f6ce3a614bfd05e2f23bcac61103df19fa412a4098199e4bd24b8435c8830c47",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -50,10 +50,7 @@
     "source": {
       "kind": "station",
       "path": "STEM/*.json",
-      "key": "candidates.dm_claims",
-      "also": [
-        "content/reading/readingContent.js:14 DM_READING (a code copy the Mentor is sent, components/dashboard/consultantPayload.js:149)"
-      ]
+      "key": "candidates.dm_claims"
     }
   },
   "slot_states": {

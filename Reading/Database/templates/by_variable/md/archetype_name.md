@@ -66,7 +66,7 @@ Fields that draw `STEM.archetype_name`, each as `[UI Field] - [Var] - [AXIS] × 
 - `compat.reveal`: Them: archetype name - STEM.archetype_name - STEM × 10 (text.vocab, from free)
 - `upgrade.welcome`: Welcome line: Day Master name - STEM.archetype_name - STEM × 10 (text.template, from free)
 
-Note: Two code copies of the ten names exist. A name changed in the station does not reach the welcome screen or the upgrade welcome.
+Note: The welcome screen and the upgrade welcome read the ten names from the early slice of the content file (src/content/readingContentEager.js), every other page from the content file through content/archetypeSource.js. A name changed in the station reaches all of them (B26 G1, 9 December 2026).
 
 <!-- GENERATED:datamap:variable END -->
 

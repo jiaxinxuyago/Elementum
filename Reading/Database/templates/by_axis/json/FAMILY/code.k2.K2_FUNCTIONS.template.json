@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.k2.K2_FUNCTIONS, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:b2d54f109aec847fecba93b7a1425b882406416594e41c3987d4d86f31a31f94",
-  "seal_parts": "6cdb1bbedc78feed2756fe06baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc637d6bb62d2bea7c0957973fe8248ad1d2c354c76398c9e5d0e3e3a5226d3f4ef2a98218a06f81d374d511c332b6fa9d7a3c203d6991490f6f3f7fe9b3d5ca7c8cb0365667f9d43ee0c7aa2276d7497a0678f8a012ec5c5a1270c464bf14625c35fe3969f8d189cdc48518ba39de8287d5e165b0b7f79a9aebbf71b128993eb0b6f70c7bdb1e3a8b9c3e5754fe8f91dc167912e98a865dc5",
+  "seal": "sha256:be8b75fa41185c1086dc94e442935af2f49f55b8eeac4f3bdaeb93065c748d4a",
+  "seal_parts": "6cdb1bbedc78feed2756fe06baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc637d6bb62d2bea7c0957973fe8248ad1d2c354c76398c9e5d0e3e3a5226d3f4ef2a98218a06f81d374d511c332b6fa9d7a3c203d6991490f6f3f7fe9b3d5ca7c8cb0365667f9d43ee0c7aa2276d7497a0678f8a012ec5c5a1270c464bf14625ce99ceabec48518ba39de8287d5e165b0b7f79a9aebbf71b128993eb0b6f70c7bdb1e3a8b9c3e5754fe8f91dc167912e98a865dc5",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -49,7 +49,6 @@
       "path": "FAMILY/*.json",
       "key": "candidates.function_label",
       "also": [
-        "content/k2.js:33 K2_FUNCTIONS[].label (The app reads this code copy until its B26 batch switches the screen.)",
         "engine/almanac/index.js:37 FN_OF_FAMILY (what the Almanac reads)"
       ]
     }

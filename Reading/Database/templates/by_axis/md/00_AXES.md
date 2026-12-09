@@ -329,7 +329,7 @@ Every variable has one placeholder template, a JSON file named after the variabl
 | 3 | `STEM` | primitive | `STEM/` | listed (10) | 17 | 17 | 543 | 533 | 10 | 0 | 0 |
 | 4 | `BRANCH` | primitive | `00_NAMED/BRANCH/` | listed (12) | 1 | 1 | 36 | 36 | 0 | 0 | 0 |
 | 5 | `GOD` | primitive | `GOD/` | listed (10) | 6 | 6 | 140 | 140 | 0 | 0 | 0 |
-| 6 | `FAMILY` | primitive | `FAMILY/` | listed (5) | 14 | 14 | 115 | 112 | 0 | 0 | 3 |
+| 6 | `FAMILY` | primitive | `FAMILY/` | listed (5) | 14 | 14 | 120 | 117 | 0 | 0 | 3 |
 | 7 | `CONDITION` | primitive | `CONDITION/` | listed (3) | 10 | 10 | 90 | 88 | 0 | 0 | 2 |
 | 8 | `REMEDY` | primitive | `CONDITION/` | listed (2) | 2 | 2 | 4 | 4 | 0 | 0 | 0 |
 | 9 | `STRENGTH` | primitive | `00_NEW_AXES/3_PART_ONLY/STRENGTH/` | listed (2) | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -449,7 +449,7 @@ Every variable has one placeholder template, a JSON file named after the variabl
 
 | Total | Axes | Templates | Slots | Pointed at | Worked out | To write | Unreachable |
 |---|---|---|---|---|---|---|---|
-| Every live axis | 122 | 359 | 11,419 | 8,922 | 756 | 596 | 832 |
+| Every live axis | 122 | 359 | 11,424 | 8,927 | 756 | 596 | 832 |
 
 ## 8. Every template (359)
 
@@ -727,7 +727,7 @@ One row a variable, in the order of the map. 359 templates list their slots by m
 | `code.positions.GATES` | text.vocab | `GATE` | [code.positions.GATES.template.json](00_NAMED/GATE/code.positions.GATES.template.json) | 40 | 40 | 0 | 0 | 0 | by member |
 | `code.depthResolve.stars_claim` | text.template | `TEMPLATED` | [code.depthResolve.stars_claim.template.json](TEMPLATED/code.depthResolve.stars_claim.template.json) | 4 | 4 | 0 | 0 | 0 | by member |
 | `code.chaptersResolve.claim` | text.template | `TEMPLATED` | [code.chaptersResolve.claim.template.json](TEMPLATED/code.chaptersResolve.claim.template.json) | 4 | 4 | 0 | 0 | 0 | by member |
-| `code.dailyGuidance.RELATIONS` | text.reading | `FAMILY` | [code.dailyGuidance.RELATIONS.template.json](FAMILY/code.dailyGuidance.RELATIONS.template.json) | 40 | 40 | 0 | 0 | 0 | by member |
+| `code.dailyGuidance.RELATIONS` | text.reading | `FAMILY` | [code.dailyGuidance.RELATIONS.template.json](FAMILY/code.dailyGuidance.RELATIONS.template.json) | 45 | 45 | 0 | 0 | 0 | by member |
 | `code.facesContent.PERSONA_READING` | text.reading | `GOD` | [code.facesContent.PERSONA_READING.template.json](GOD/code.facesContent.PERSONA_READING.template.json) | 50 | 50 | 0 | 0 | 0 | by member |
 | `code.archetypeSource.STEM_CARD_DATA.elementIntro` | text.reading | `STEM` | [code.archetypeSource.STEM_CARD_DATA.elementIntro.template.json](STEM/code.archetypeSource.STEM_CARD_DATA.elementIntro.template.json) | 20 | 20 | 0 | 0 | 0 | by member |
 | `derived.reader_input` | derived | `NONE` | [derived.reader_input.template.json](00_NO_AXIS/derived.reader_input.template.json) | 1 | 0 | 1 | 0 | 0 | no axis |
@@ -824,12 +824,12 @@ The slots are counted from the templates. The numbers of the map are summed from
 | What | The templates | The map | How they meet |
 |---|---|---|---|
 | Templates | 359 | 359 variables | One template a variable. |
-| Slots pointed at | 8,922 | 8,590 written and 332 written and out of reach: 8,922 | Equal. |
+| Slots pointed at | 8,927 | 8,595 written and 332 written and out of reach: 8,927 | Equal. |
 | Slots to write | 596 | 412 units missing: 328 on chart classes (the number REA_03 prints) and 84 on the 7 variables keyed by a year (JIAZI, WORLD_YEAR), where one year is due each year (the member due next only, owner Q36: 313 more units missing are not due yet). And 184 units of the year sign due next on the 12 variables written again for each year sign, 戊申 (92 units on 6 variables) and the lived form of 丙午 (92 units on 6 variables). 596 in all | Equal. |
 | Slots worked out | 756 | 489 units of 26 metrics, never written. 17 derived facts, which have no units | 489 slots of metrics, one a unit. 267 slots of derived facts, one a member, or one for a fact with no axis. |
 | Slots not due yet | 313 | 313 units missing on members that are not the member due next (member_due_next, owner Q36) | Equal. |
 | Slots unreachable | 832 | not a number of the map | The cells of members by forms by alternates for which no line is due. They are the cells cut under `units`, less the lines the station writes for them all the same, which are pointed at and marked out of reach. For text held in code they are the cells the map names under `cells_with_no_line`. |
-| Every slot | 11,419 | 10,880 cells (members by forms by alternates, summed) | More slots than cells: a line written again for each year sign has a slot for each sign written and for the sign due next, a cell that holds several lines has a slot for each, and a fact with no axis has one slot. |
+| Every slot | 11,424 | 10,885 cells (members by forms by alternates, summed) | More slots than cells: a line written again for each year sign has a slot for each sign written and for the sign due next, a cell that holds several lines has a slot for each, and a fact with no axis has one slot. |
 
 No variable differs.
 

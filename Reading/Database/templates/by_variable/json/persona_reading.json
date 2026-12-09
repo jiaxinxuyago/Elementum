@@ -23,10 +23,7 @@
         "source": {
           "kind": "station",
           "path": "GOD/*.json",
-          "key": "candidates.persona_reading",
-          "also": [
-            "content/reading/facesContent.js:73 PERSONA_READING (The app reads this code copy until its B26 batch switches the screen.)"
-          ]
+          "key": "candidates.persona_reading"
         },
         "flags": [],
         "flag_note": {},

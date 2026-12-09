@@ -126,8 +126,8 @@
 | `ladder.behaviour` | You know a friend is upset from one text. |
 | `ladder.contrast` | People see someone gentle and easy to be with. Inside, you are holding feelings that aren't yours. |
 | `ladder.self_nature` | Water is your own element: the rain itself. |
-| `element_intro.punch` · read-only: still shown from Elementum_App/src/content/archetypeSource.js, editable once its screen reads the content file | The Rain is Yin Water — pervasive moisture that seeps into everything. |
-| `element_intro.expand` · read-only: still shown from Elementum_App/src/content/archetypeSource.js, editable once its screen reads the content file | Permeable and quietly knowing, it senses what is true before it is spoken, absorbing the emotional weather of whatever it falls through. |
+| `element_intro.punch` | The Rain is Yin Water — pervasive moisture that seeps into everything. |
+| `element_intro.expand` | Permeable and quietly knowing, it senses what is true before it is spoken, absorbing the emotional weather of whatever it falls through. |
 
 ## Ore (retired words, read-only)
 

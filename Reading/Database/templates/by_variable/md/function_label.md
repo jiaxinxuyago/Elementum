@@ -72,7 +72,7 @@ Fields that draw `code.k2.K2_FUNCTIONS`, each as `[UI Field] - [Var] - [AXIS] ×
 - `almanac.year.energy.open`: Function line - code.k2.K2_FUNCTIONS - FAMILY × 5 (text.vocab, from free)
 - `almanac.year.energy.open`: Three keywords - code.k2.K2_FUNCTIONS - FAMILY × 5 (text.vocab, from free). When: the third word: the function of the year stem
 
-Note: One id for the name of a function wherever a page prints it. The same five words also sit in journeyData.js FAMILY_FN and as the keys of content/metrics.js FUNCTION_METRICS. The five function names are held in two tables.
+Note: One id for the name of a function wherever a page prints it. content/k2.js K2_FUNCTIONS reads the five labels from the content file (B26 G1, 9 December 2026). The same five words also sit in journeyData.js FAMILY_FN, in engine/almanac/index.js FN_OF_FAMILY and as the keys of content/metrics.js FUNCTION_METRICS.
 
 <!-- GENERATED:datamap:variable END -->
 

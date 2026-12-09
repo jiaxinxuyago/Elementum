@@ -20,9 +20,9 @@
 | `energy_tile_tag` · read-only | Radiance · the rising heat |
 | `han` · read-only: still shown from Elementum_App/src/components/journey/journeyData.js, Elementum_App/src/components/journey/EnergyJourney.jsx, Elementum_App/src/components/journey/RunSequence.jsx, editable once its screen reads the content file | 火 |
 | `name` · read-only: still shown from Elementum_App/src/contract/archetypeSchema.js, Elementum_App/src/components/journey/journeyData.js, Elementum_App/src/engine/calculator.js, editable once its screen reads the content file | Fire |
-| `best_hours[0].time` · read-only: still shown from Elementum_App/src/content/dailyGuidance.js, editable once its screen reads the content file | 7–9 AM |
-| `best_hours[0].line` · read-only: still shown from Elementum_App/src/content/dailyGuidance.js, editable once its screen reads the content file | Planning window |
-| `best_hours[1].time` · read-only: still shown from Elementum_App/src/content/dailyGuidance.js, editable once its screen reads the content file | 11 AM–1 PM |
-| `best_hours[1].line` · read-only: still shown from Elementum_App/src/content/dailyGuidance.js, editable once its screen reads the content file | Peak Fire — act boldly |
-| `best_hours[2].time` · read-only: still shown from Elementum_App/src/content/dailyGuidance.js, editable once its screen reads the content file | 9–11 PM |
-| `best_hours[2].line` · read-only: still shown from Elementum_App/src/content/dailyGuidance.js, editable once its screen reads the content file | Wind down, integrate |
+| `best_hours[0].time` | 7–9 AM |
+| `best_hours[0].line` | Planning window |
+| `best_hours[1].time` | 11 AM–1 PM |
+| `best_hours[1].line` | Peak Fire — act boldly |
+| `best_hours[2].time` | 9–11 PM |
+| `best_hours[2].line` | Wind down, integrate |

@@ -40,11 +40,11 @@
 | `family_element.appetite` · read-only | challenge, pressure, and the trials that forge you |
 | `family_element.notAlone` · read-only | not control alone, but everything that tests you and steadies you |
 | `gloss` · read-only: still shown from Elementum_App/src/components/reading/depthResolve.js, editable once its screen reads the content file | pressure that forges |
-| `persona_reading.ledeTail` · read-only: still shown from Elementum_App/src/content/reading/facesContent.js, editable once its screen reads the content file | the one who is forged by trials they would never have chosen |
-| `persona_reading.r[0]` · read-only: still shown from Elementum_App/src/content/reading/facesContent.js, editable once its screen reads the content file | Pressure doesn’t ask your permission. It arrives — the deadline, the rival, the situation with no soft option — and something in you meets it head-on rather than flinching. You don’t go looking for the fight, but you don’t lose your nerve when it finds you. |
-| `persona_reading.r[1]` · read-only: still shown from Elementum_App/src/content/reading/facesContent.js, editable once its screen reads the content file | This is what forges you. The trials you’d never have picked are exactly the ones that made you sharp, decisive, hard to intimidate. The danger is that a nature built for pressure can start manufacturing it — turning force on situations, and people, that only needed a lighter hand. |
-| `persona_reading.pull` · read-only: still shown from Elementum_App/src/content/reading/facesContent.js, editable once its screen reads the content file | You’re sharpened by the trials you would never have chosen. |
-| `persona_reading.x` · read-only: still shown from Elementum_App/src/content/reading/facesContent.js, editable once its screen reads the content file | Point it at the hard, worthy thing — the challenge that genuinely needs someone who won’t blink. Ease off where force has become a habit, and a steadier touch would carry the room. |
+| `persona_reading.ledeTail` | the one who is forged by trials they would never have chosen |
+| `persona_reading.r[0]` | Pressure doesn’t ask your permission. It arrives — the deadline, the rival, the situation with no soft option — and something in you meets it head-on rather than flinching. You don’t go looking for the fight, but you don’t lose your nerve when it finds you. |
+| `persona_reading.r[1]` | This is what forges you. The trials you’d never have picked are exactly the ones that made you sharp, decisive, hard to intimidate. The danger is that a nature built for pressure can start manufacturing it — turning force on situations, and people, that only needed a lighter hand. |
+| `persona_reading.pull` | You’re sharpened by the trials you would never have chosen. |
+| `persona_reading.x` | Point it at the hard, worthy thing — the challenge that genuinely needs someone who won’t blink. Ease off where force has become a habit, and a steadier touch would carry the room. |
 | `ruling_domains[0]` · read-only | Career |
 | `ruling_domains[1]` · read-only | Health |
 | `ruling_domains[2]` · read-only | Growth |

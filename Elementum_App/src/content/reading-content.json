@@ -3,10 +3,10 @@
  "format": "elementum.reading-content/3",
  "counts": {
   "variables": 282,
-  "units": 8710,
+  "units": 8715,
   "out_of_reach": 233
  },
- "digest": "sha256:c6a933479605dfdd9854d2ec18a4b1cc5823a879a1c4a1196812307e2bc179f2",
+ "digest": "sha256:fc9c27917215e0bbfd56340c5e5e00bd89ca0402ee806c81595639d9cfb27426",
  "variables": {
   "CONDITION.appr_tail": {
    "-": {
@@ -18244,6 +18244,9 @@
      },
      "narrative": {
       "-": "Today's {today} energy is the one your {dm} nature directs, the material your chart likes to work. Days like this reward the move more than the plan. The read is already done, so make the ask, close the open thing, and let the follow-through carry it."
+     },
+     "tone": {
+      "-": "acquisition"
      }
     },
     "body": {
@@ -18270,6 +18273,9 @@
      },
      "narrative": {
       "-": "Today carries {today} energy, the same current that runs through your {dm} nature. The day doesn't press you and doesn't feed you. It matches you. Days like this are quietly free: whatever you start runs on your own terms, because the weather isn't pushing either way."
+     },
+     "tone": {
+      "-": "companion"
      }
     },
     "expression": {
@@ -18296,6 +18302,9 @@
      },
      "narrative": {
       "-": "Today runs on {today}, the channel your {dm} nature empties through. Days like this favor finishing over judging. The standard you usually hold over other people's work wants to go into your own hands today. Make first. Assess later."
+     },
+     "tone": {
+      "-": "expression"
      }
     },
     "mind": {
@@ -18322,6 +18331,9 @@
      },
      "narrative": {
       "-": "Today's {today} energy is the one that feeds your {dm} nature, the current your chart draws strength from. Days like this restore more than they demand. Learn, consolidate, let a decision settle before you act on it. What takes root today tends to hold."
+     },
+     "tone": {
+      "-": "nourishment"
      }
     },
     "order": {
@@ -18348,6 +18360,9 @@
      },
      "narrative": {
       "-": "Today's {today} energy is the one that disciplines your chart, and it's live. The pressure isn't personal, it's structural. It selects for what holds. Work on the thing that's being measured, and leave the unmeasured for a softer day."
+     },
+     "tone": {
+      "-": "pressure"
      }
     }
    }

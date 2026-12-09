@@ -23,15 +23,11 @@
         "source": {
           "kind": "station",
           "path": "STEM/*.json",
-          "key": "candidates.archetype_name",
-          "also": [
-            "components/onboarding/WelcomeScreen.jsx:19 WELCOME_PLATES (a code copy the welcome screen reads)",
-            "components/dashboard/UpgradeModal.jsx:31 ARCHETYPE_NAMES (a code copy the upgrade welcome reads)"
-          ]
+          "key": "candidates.archetype_name"
         },
         "flags": [],
         "flag_note": {},
-        "notes": "Two code copies of the ten names exist. A name changed in the station does not reach the welcome screen or the upgrade welcome.",
+        "notes": "The welcome screen and the upgrade welcome read the ten names from the early slice of the content file (src/content/readingContentEager.js), every other page from the content file through content/archetypeSource.js. A name changed in the station reaches all of them (B26 G1, 9 December 2026).",
         "pages": [
           "firstrun.welcome",
           "revelation.naming",

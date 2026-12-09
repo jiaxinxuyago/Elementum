@@ -126,8 +126,8 @@
 | `ladder.behaviour` | You notice what someone needs before they ask. |
 | `ladder.contrast` | People see someone easy and calm. Inside, you are keeping track of everyone's needs, yours last. |
 | `ladder.self_nature` | Earth is your own element: the soil that grows things. |
-| `element_intro.punch` · read-only: still shown from Elementum_App/src/content/archetypeSource.js, editable once its screen reads the content file | The Field is Yin Earth — soil that grows whatever it is given. |
-| `element_intro.expand` · read-only: still shown from Elementum_App/src/content/archetypeSource.js, editable once its screen reads the content file | Receptive and quietly generous, it creates the conditions for others to grow into themselves, and asks no credit for the growth. |
+| `element_intro.punch` | The Field is Yin Earth — soil that grows whatever it is given. |
+| `element_intro.expand` | Receptive and quietly generous, it creates the conditions for others to grow into themselves, and asks no credit for the growth. |
 
 ## Ore (retired words, read-only)
 

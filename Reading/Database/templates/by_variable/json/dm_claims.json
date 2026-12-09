@@ -23,10 +23,7 @@
         "source": {
           "kind": "station",
           "path": "STEM/*.json",
-          "key": "candidates.dm_claims",
-          "also": [
-            "content/reading/readingContent.js:14 DM_READING (a code copy the Mentor is sent, components/dashboard/consultantPayload.js:149)"
-          ]
+          "key": "candidates.dm_claims"
         },
         "flags": [],
         "flag_note": {},

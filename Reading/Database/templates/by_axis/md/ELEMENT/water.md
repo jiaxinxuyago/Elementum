@@ -20,9 +20,9 @@
 | `energy_tile_tag` · read-only | Flow · the descent |
 | `han` · read-only: still shown from Elementum_App/src/components/journey/journeyData.js, Elementum_App/src/components/journey/EnergyJourney.jsx, Elementum_App/src/components/journey/RunSequence.jsx, editable once its screen reads the content file | 水 |
 | `name` · read-only: still shown from Elementum_App/src/contract/archetypeSchema.js, Elementum_App/src/components/journey/journeyData.js, Elementum_App/src/engine/calculator.js, editable once its screen reads the content file | Water |
-| `best_hours[0].time` · read-only: still shown from Elementum_App/src/content/dailyGuidance.js, editable once its screen reads the content file | 5–7 AM |
-| `best_hours[0].line` · read-only: still shown from Elementum_App/src/content/dailyGuidance.js, editable once its screen reads the content file | Quiet planning |
-| `best_hours[1].time` · read-only: still shown from Elementum_App/src/content/dailyGuidance.js, editable once its screen reads the content file | 9–11 PM |
-| `best_hours[1].line` · read-only: still shown from Elementum_App/src/content/dailyGuidance.js, editable once its screen reads the content file | Peak flow — reflect and connect |
-| `best_hours[2].time` · read-only: still shown from Elementum_App/src/content/dailyGuidance.js, editable once its screen reads the content file | 11 PM–1 AM |
-| `best_hours[2].line` · read-only: still shown from Elementum_App/src/content/dailyGuidance.js, editable once its screen reads the content file | Deep rest — let it move |
+| `best_hours[0].time` | 5–7 AM |
+| `best_hours[0].line` | Quiet planning |
+| `best_hours[1].time` | 9–11 PM |
+| `best_hours[1].line` | Peak flow — reflect and connect |
+| `best_hours[2].time` | 11 PM–1 AM |
+| `best_hours[2].line` | Deep rest — let it move |

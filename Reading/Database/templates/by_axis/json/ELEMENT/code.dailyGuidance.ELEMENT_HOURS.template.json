@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.dailyGuidance.ELEMENT_HOURS, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:4e2ac7faf0fe197e83419175ad1f2db4f3cef81236e512124ac00a39e21bfc1a",
-  "seal_parts": "4f4ef119dc78feed39873e10baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc60cca3a5f00f21d20957973fe8248ad11ff71bc99928ffc90f069c4c226d3f4ece7fb5c33f5aa8ae9e8961ced5a3cbd74232d87d91a13ed0998c8e7dc24f3715ab1d0bb57a3c203d6991490f3db0880b31a942bb6bb0b4ab67f9d43ee0c7aa2276d7497a814478db12ec5c5a8cd2f83e310370bce413107dc48518ba0540d56a3331ff58b7f79a9aebbf71b128993eb0b6f70c7bc22dd13127e218d89e8b4c2265e1899749c9e0b581727a0d5dba6d4d46132f8f327ea97556cdb42fbc3321d5b299ec4273d7d3bc546186995a5677d7ca9d20a27540deb12b67ef67432753e0b0feb7e4915ebadda4f4a86793e4e854cc345269a43f9dba0fa78423cf32d5cc0040c8b1a853507d7a84571f",
+  "seal": "sha256:6074478789e7c040b886340e4d8c77113363898d42e614497a41074a5333e167",
+  "seal_parts": "4f4ef119dc78feed39873e10baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc60cca3a5f00f21d20957973fe8248ad11ff71bc99928ffc90f069c4c226d3f4ece7fb5c33f5aa8ae9e8961ced5a3cbd74232d87d91a13ed0998c8e7dc24f3715ab1d0bb57a3c203d6991490f3db0880b31a942bb6bb0b4ab67f9d43ee0c7aa2276d7497a814478db12ec5c5a8cd2f83e310370bcc48518ba0540d56a3331ff58b7f79a9aebbf71b128993eb0b6f70c7bc22dd13127e218d89e8b4c2265e1899749c9e0b581727a0d5dba6d4d46132f8f327ea97556cdb42fbc3321d5b299ec4273d7d3bc546186995a5677d7ca9d20a27540deb12b67ef67432753e0b0feb7e4915ebadda4f4a86793e4e854cc345269a43f9dba0fa78423cf32d5cc0040c8b1a853507d7a84571f",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -54,10 +54,7 @@
     "source": {
       "kind": "station",
       "path": "ELEMENT/*.json",
-      "key": "candidates.best_hours",
-      "also": [
-        "content/dailyGuidance.js:141 ELEMENT_HOURS (The app reads this code copy until its B26 batch switches the screen.)"
-      ]
+      "key": "candidates.best_hours"
     }
   },
   "slot_states": {

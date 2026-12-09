@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.facesContent.PERSONA_READING, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:b7ef78143327f1d28e16f6dd260ebe9b74b2ef430a21fe47cc9bca9b85ef4683",
-  "seal_parts": "13025a27dc78feed4fec8179baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cca11647ca8f75d50b23042d06e8248ad1c16095c3d9687209fdd04674112f7521792a26c6dea312c89e8961ced5a3cbd74232d87d91a13ed0998c8e7dc24f37157a3c203d6991490fa783971589cb83d5fc8083bf67f9d43ee0c7aa2276d7497aa803a5c612ec5c5a96906e2c301e6922cc24b032c48518bae728f27cea4c02afb7f79a9aebbf71b128993eb0b6f70c7bae0aecdb97406f6fae9df9b39303343ab0c43a69e22ce86b23511b8846d0f521342dbea33ae4fd7547d4323180b285f63324dc96857e318c2081612a393a0be8601ea18c139dcf4d6ac67dd90f47245f9967bd3632034b225004cc83e976bf039dfa9392075fbd201ca865818d7bc4b0493ef3092426056e88c43552e0cac81ba9e81165998d79d888db4b4655cbb21f2a344972ceb08a6855bce7b2cc67308d83c430ba9e667fdc2ed3e15c23b7a7b037fdff79840a733e15e28fb1007e8e16e2013eb1d4133efa",
+  "seal": "sha256:59e24746cc07ef5d4fc009796a634afeba6f550fcadec1124c015353df9538c9",
+  "seal_parts": "13025a27dc78feed4fec8179baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cca11647ca8f75d50b23042d06e8248ad1c16095c3d9687209fdd04674112f7521792a26c6dea312c89e8961ced5a3cbd74232d87d91a13ed0998c8e7dc24f37157a3c203d6991490fa783971589cb83d5fc8083bf67f9d43ee0c7aa2276d7497aa803a5c612ec5c5a96906e2c301e6922c48518bae728f27cea4c02afb7f79a9aebbf71b128993eb0b6f70c7bae0aecdb97406f6fae9df9b39303343ab0c43a69e22ce86b23511b8846d0f521342dbea33ae4fd7547d4323180b285f63324dc96857e318c2081612a393a0be8601ea18c139dcf4d6ac67dd90f47245f9967bd3632034b225004cc83e976bf039dfa9392075fbd201ca865818d7bc4b0493ef3092426056e88c43552e0cac81ba9e81165998d79d888db4b4655cbb21f2a344972ceb08a6855bce7b2cc67308d83c430ba9e667fdc2ed3e15c23b7a7b037fdff79840a733e15e28fb1007e8e16e2013eb1d4133efa",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -53,10 +53,7 @@
     "source": {
       "kind": "station",
       "path": "GOD/*.json",
-      "key": "candidates.persona_reading",
-      "also": [
-        "content/reading/facesContent.js:73 PERSONA_READING (The app reads this code copy until its B26 batch switches the screen.)"
-      ]
+      "key": "candidates.persona_reading"
     }
   },
   "slot_states": {

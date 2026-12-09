@@ -126,8 +126,8 @@
 | `ladder.behaviour` | You lose interest once you've understood how something works. |
 | `ladder.contrast` | People see someone calm on the surface. Inside, there is a whole current they don't see. |
 | `ladder.self_nature` | Water is your own element: the open sea itself. |
-| `element_intro.punch` · read-only: still shown from Elementum_App/src/content/archetypeSource.js, editable once its screen reads the content file | The Ocean is Yang Water — vast deep that holds more than it shows. |
-| `element_intro.expand` · read-only: still shown from Elementum_App/src/content/archetypeSource.js, editable once its screen reads the content file | Expansive and unannounced, it processes at a depth most rooms cannot follow, moving currents of intelligence beneath an unremarkable surface. |
+| `element_intro.punch` | The Ocean is Yang Water — vast deep that holds more than it shows. |
+| `element_intro.expand` | Expansive and unannounced, it processes at a depth most rooms cannot follow, moving currents of intelligence beneath an unremarkable surface. |
 
 ## Ore (retired words, read-only)
 

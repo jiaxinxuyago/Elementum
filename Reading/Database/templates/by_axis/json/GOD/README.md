@@ -32,7 +32,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | [`GOD.adj_friction`](../../../by_variable/md/adj_friction.md) | Three trait words of a god, to release (fallback) | text.vocab | GOD × 10 | 3 | 1 | 30 | 30 | 0 | dormant | this folder: `GOD/*.json`, key `adj_friction` | no page |
 | [`tpl_depth · GOD · missing`](../../../by_variable/md/tpl_depth.GOD.missing.md) | Missing god line | text.reading | GOD × 10 | 1 | 1 | 10 | 10 | 0 | live | station: `TEMPLATED/tpl_depth.json`, key `units["GOD bijian · missing"] and its family` | guidance.blueprint.runs |
 | [`code.depthResolve.GLOSS`](../../../by_variable/md/gloss.md) | Short gloss of a god, printed inside reading lines | text.vocab | GOD × 10 | 1 | 1 | 10 | 10 | 0 | dormant | this folder: `GOD/*.json`, key `gloss`. Also in: components/reading/depthResolve.js:43 GLOSS (The app reads this code copy until its B26 batch switches the screen.) | no page |
-| [`code.facesContent.PERSONA_READING`](../../../by_variable/md/persona_reading.md) | Persona reading sent to the Mentor | text.reading | GOD × 10 | 5 | 1 | 50 | 50 | 0 | live | this folder: `GOD/*.json`, key `persona_reading`. Also in: content/reading/facesContent.js:73 PERSONA_READING (The app reads this code copy until its B26 batch switches the screen.) | guidance.mentor |
+| [`code.facesContent.PERSONA_READING`](../../../by_variable/md/persona_reading.md) | Persona reading sent to the Mentor | text.reading | GOD × 10 | 5 | 1 | 50 | 50 | 0 | live | this folder: `GOD/*.json`, key `persona_reading` | guidance.mentor |
 
 ## New since the Beta 1 design (2)
 

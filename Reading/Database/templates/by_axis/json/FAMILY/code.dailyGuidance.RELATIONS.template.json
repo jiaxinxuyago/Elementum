@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.dailyGuidance.RELATIONS, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:9adb19e07e374086f833801b155f11f79b210d1722d5a8654bf08df7c757a97d",
-  "seal_parts": "23259ffcdc78feedfa41c732baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc0673bad3cd99860523042d06e8248ad1d2c354c76398c9e5d0e3e3a5226d3f4ef2a9821847c6aeea9e8961ced5a3cbd74232d87d91a13ed0998c8e7dc24f3715ab1d0bb5c10c3923eb6900607a3c203d6991490f2af3b9b4bb4cca3f5482dc7f67f9d43ee0c7aa2276d7497a75c9cee812ec5c5a1270c46452fd87345d6f963ac48518bab260cc2a5885d5a2b7f79a9aebbf71b128993eb0b6f70c7b74c78f697da05c5d73dae46c4dba5c2441f065be09087c8e35dbde781654244b3d3626106bc7e4e23e141aec37d720b4f01bd607ac09471fef97f8ef8e824eb19e400eeee65483b88b613cb4ad0177c1bee0dd78ecce11b1fb8ff2f20eda873be79c05820b9aca216a5121ff9ebf5ccdac37e89632c776c6f25fa439b34132787ddae46772db623f6ba20ad87cfd2dc6cc488f461eceb2e2cd3b6f116bfaa896",
+  "seal": "sha256:8464949ce08ddf5170ddbb13a3e80b7ec7502802dc5e2e4f1f16ccb945fb27cc",
+  "seal_parts": "23259ffcdc78feedfa41c732baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc0673bad3cd99860523042d06e8248ad1d2c354c76398c9e5d0e3e3a5226d3f4ef2a98218cc099b859e8961ced5a3cbd74232d87d91a13ed0998c8e7dc24f3715ab1d0bb5c10c3923eb690060c76fc1a77a3c203d6991490f317732b629c08d116a38328b67f9d43ee0c7aa2276d7497a75c9cee812ec5c5a1270c46452fd8734c48518bad3f7a022811b2445b7f79a9aebbf71b128993eb0b6f70c7b74c78f69b00d01b47da05c5d73dae46c4dba5c2441f065be09087c8e35dbde781654244b3d3626100846a12d6bc7e4e23e141aec37d720b4f01bd607ac09471fef97f8ef8e824eb19e400eeec5fbb429e65483b88b613cb4ad0177c1bee0dd78ecce11b1fb8ff2f20eda873be79c0582e28cceca0b9aca216a5121ff9ebf5ccdac37e89632c776c6f25fa439b34132787ddae46725ca015372db623f6ba20ad87cfd2dc6cc488f461eceb2e2cd3b6f116bfaa896",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -26,7 +26,7 @@
     "folder": "Reading/Database/templates/by_axis/json/FAMILY/"
   },
   "forms": {
-    "count": 8,
+    "count": 9,
     "axis": "PART",
     "names": [
       "part 1",
@@ -36,7 +36,8 @@
       "part 5",
       "part 6",
       "part 7",
-      "part 8"
+      "part 8",
+      "part 9"
     ]
   },
   "alternates": {
@@ -44,9 +45,9 @@
     "names": []
   },
   "numbers_of_the_map": {
-    "cells": 40,
-    "units": 40,
-    "written": 40,
+    "cells": 45,
+    "units": 45,
+    "written": 45,
     "to_write": 0,
     "written_and_out_of_reach": 0,
     "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
@@ -56,18 +57,15 @@
     "source": {
       "kind": "station",
       "path": "FAMILY/*.json",
-      "key": "candidates.day_relation",
-      "also": [
-        "content/dailyGuidance.js:42 RELATIONS (the narrative is a function of the Day Master element and the day element, held in the station with the fill-ins {dm} and {today}. The tone tag stays in code. The app reads this code copy until its B26 batch switches the screen.)"
-      ]
+      "key": "candidates.day_relation"
     }
   },
   "slot_states": {
     "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
   },
   "slot_count": {
-    "slots": 40,
-    "pointer": 40,
+    "slots": 45,
+    "pointer": 45,
     "computed": 0,
     "to_write": 0,
     "unreachable": 0
@@ -75,6 +73,7 @@
   "slots_listed": "by member",
   "slots": [
     {"slot":"core · day_relation.label","member":"body","form":"label","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FAMILY/core.json","key":"candidates.day_relation.label"}},
+    {"slot":"core · day_relation.tone","member":"body","form":"tone","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FAMILY/core.json","key":"candidates.day_relation.tone"}},
     {"slot":"core · day_relation.narrative","member":"body","form":"narrative","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FAMILY/core.json","key":"candidates.day_relation.narrative"}},
     {"slot":"core · day_relation.doThis[0]","member":"body","form":"doThis.1","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FAMILY/core.json","key":"candidates.day_relation.doThis[0]"}},
     {"slot":"core · day_relation.doThis[1]","member":"body","form":"doThis.2","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FAMILY/core.json","key":"candidates.day_relation.doThis[1]"}},
@@ -83,6 +82,7 @@
     {"slot":"core · day_relation.avoid[1]","member":"body","form":"avoid.2","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FAMILY/core.json","key":"candidates.day_relation.avoid[1]"}},
     {"slot":"core · day_relation.avoid[2]","member":"body","form":"avoid.3","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FAMILY/core.json","key":"candidates.day_relation.avoid[2]"}},
     {"slot":"root · day_relation.label","member":"mind","form":"label","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FAMILY/root.json","key":"candidates.day_relation.label"}},
+    {"slot":"root · day_relation.tone","member":"mind","form":"tone","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FAMILY/root.json","key":"candidates.day_relation.tone"}},
     {"slot":"root · day_relation.narrative","member":"mind","form":"narrative","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FAMILY/root.json","key":"candidates.day_relation.narrative"}},
     {"slot":"root · day_relation.doThis[0]","member":"mind","form":"doThis.1","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FAMILY/root.json","key":"candidates.day_relation.doThis[0]"}},
     {"slot":"root · day_relation.doThis[1]","member":"mind","form":"doThis.2","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FAMILY/root.json","key":"candidates.day_relation.doThis[1]"}},
@@ -91,6 +91,7 @@
     {"slot":"root · day_relation.avoid[1]","member":"mind","form":"avoid.2","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FAMILY/root.json","key":"candidates.day_relation.avoid[1]"}},
     {"slot":"root · day_relation.avoid[2]","member":"mind","form":"avoid.3","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FAMILY/root.json","key":"candidates.day_relation.avoid[2]"}},
     {"slot":"voice · day_relation.label","member":"expression","form":"label","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FAMILY/voice.json","key":"candidates.day_relation.label"}},
+    {"slot":"voice · day_relation.tone","member":"expression","form":"tone","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FAMILY/voice.json","key":"candidates.day_relation.tone"}},
     {"slot":"voice · day_relation.narrative","member":"expression","form":"narrative","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FAMILY/voice.json","key":"candidates.day_relation.narrative"}},
     {"slot":"voice · day_relation.doThis[0]","member":"expression","form":"doThis.1","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FAMILY/voice.json","key":"candidates.day_relation.doThis[0]"}},
     {"slot":"voice · day_relation.doThis[1]","member":"expression","form":"doThis.2","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FAMILY/voice.json","key":"candidates.day_relation.doThis[1]"}},
@@ -99,6 +100,7 @@
     {"slot":"voice · day_relation.avoid[1]","member":"expression","form":"avoid.2","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FAMILY/voice.json","key":"candidates.day_relation.avoid[1]"}},
     {"slot":"voice · day_relation.avoid[2]","member":"expression","form":"avoid.3","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FAMILY/voice.json","key":"candidates.day_relation.avoid[2]"}},
     {"slot":"drive · day_relation.label","member":"action","form":"label","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FAMILY/drive.json","key":"candidates.day_relation.label"}},
+    {"slot":"drive · day_relation.tone","member":"action","form":"tone","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FAMILY/drive.json","key":"candidates.day_relation.tone"}},
     {"slot":"drive · day_relation.narrative","member":"action","form":"narrative","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FAMILY/drive.json","key":"candidates.day_relation.narrative"}},
     {"slot":"drive · day_relation.doThis[0]","member":"action","form":"doThis.1","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FAMILY/drive.json","key":"candidates.day_relation.doThis[0]"}},
     {"slot":"drive · day_relation.doThis[1]","member":"action","form":"doThis.2","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FAMILY/drive.json","key":"candidates.day_relation.doThis[1]"}},
@@ -107,6 +109,7 @@
     {"slot":"drive · day_relation.avoid[1]","member":"action","form":"avoid.2","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FAMILY/drive.json","key":"candidates.day_relation.avoid[1]"}},
     {"slot":"drive · day_relation.avoid[2]","member":"action","form":"avoid.3","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FAMILY/drive.json","key":"candidates.day_relation.avoid[2]"}},
     {"slot":"duty · day_relation.label","member":"order","form":"label","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FAMILY/duty.json","key":"candidates.day_relation.label"}},
+    {"slot":"duty · day_relation.tone","member":"order","form":"tone","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FAMILY/duty.json","key":"candidates.day_relation.tone"}},
     {"slot":"duty · day_relation.narrative","member":"order","form":"narrative","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FAMILY/duty.json","key":"candidates.day_relation.narrative"}},
     {"slot":"duty · day_relation.doThis[0]","member":"order","form":"doThis.1","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FAMILY/duty.json","key":"candidates.day_relation.doThis[0]"}},
     {"slot":"duty · day_relation.doThis[1]","member":"order","form":"doThis.2","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FAMILY/duty.json","key":"candidates.day_relation.doThis[1]"}},

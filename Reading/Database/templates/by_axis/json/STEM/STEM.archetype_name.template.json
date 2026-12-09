@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable STEM.archetype_name, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:62225ce4b0cfa5330a1d22061781480d8a528f31db69fc4bc6a28e3226cade84",
-  "seal_parts": "98a935c9dc78feeda51c78f6baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc5830b9bfaf9df73a0957973fe8248ad1ab20731680524da61b5df785112f7521a7dd4851a06f81d374d511c332b6fa9d7a3c203d6991490f6d2f5819a978982824c88a8b67f9d43ee0c7aa2276d7497aa77f5aa512ec5c5aa5e6ce5255bc7ecd2a1cc23232f046adc48518bac75a0861d5359fd0b7f79a9aebbf71b128993eb0b6f70c7b5d7a8a788014e9c1a9e7e76bb9c20339c25c999f3b7989f2266a26bf1d86e57e49eb54cf3c51f752",
+  "seal": "sha256:3cfa6697e8373f0c01138a34dda23cee84a2e7fae78625a6e6c94532c3cfd0d7",
+  "seal_parts": "98a935c9dc78feeda51c78f6baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc5830b9bfaf9df73a0957973fe8248ad1ab20731680524da61b5df785112f7521a7dd4851a06f81d374d511c332b6fa9d7a3c203d6991490f6d2f5819a978982824c88a8b67f9d43ee0c7aa2276d7497aa77f5aa512ec5c5aa5e6ce5255bc7ecdc48518bac75a0861d5359fd0b7f79a9aebbf71b128993eb0b6f70c7b5d7a8a788014e9c1a9e7e76bb9c20339c25c999f3b7989f2266a26bf1d86e57e49eb54cf3c51f752",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -47,11 +47,7 @@
     "source": {
       "kind": "station",
       "path": "STEM/*.json",
-      "key": "candidates.archetype_name",
-      "also": [
-        "components/onboarding/WelcomeScreen.jsx:19 WELCOME_PLATES (a code copy the welcome screen reads)",
-        "components/dashboard/UpgradeModal.jsx:31 ARCHETYPE_NAMES (a code copy the upgrade welcome reads)"
-      ]
+      "key": "candidates.archetype_name"
     }
   },
   "slot_states": {

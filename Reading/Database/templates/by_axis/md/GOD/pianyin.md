@@ -40,11 +40,11 @@
 | `family_element.appetite` · read-only | insight, the oblique, and understanding that transmutes |
 | `family_element.notAlone` · read-only | not comfort alone, but everything that feeds and restores you |
 | `gloss` · read-only: still shown from Elementum_App/src/components/reading/depthResolve.js, editable once its screen reads the content file | strange knowledge |
-| `persona_reading.ledeTail` · read-only: still shown from Elementum_App/src/content/reading/facesContent.js, editable once its screen reads the content file | the one who turns the strange and the unwanted into understanding |
-| `persona_reading.r[0]` · read-only: still shown from Elementum_App/src/content/reading/facesContent.js, editable once its screen reads the content file | You feed on the oblique. Insight arrives for you sideways — from the odd source, the dropped remark, the thing everyone else stepped over — and you have a knack for turning raw, unpromising material into sense. Understanding rarely comes on cue; it comes when it comes, and it’s usually worth the wait. |
-| `persona_reading.r[1]` · read-only: still shown from Elementum_App/src/content/reading/facesContent.js, editable once its screen reads the content file | This is the ground your edge is forged on. It makes you original and quietly self-sufficient — though the same inward turn can tip into over-thinking, or into feeding yourself so privately that nothing gets out. |
-| `persona_reading.pull` · read-only: still shown from Elementum_App/src/content/reading/facesContent.js, editable once its screen reads the content file | You make meaning from what others discard — and sometimes forget to share it. |
-| `persona_reading.x` · read-only: still shown from Elementum_App/src/content/reading/facesContent.js, editable once its screen reads the content file | Give it strange problems and let it wander; that’s where it earns its keep. Then set a deadline, because insight this good is wasted if it never leaves your head. |
+| `persona_reading.ledeTail` | the one who turns the strange and the unwanted into understanding |
+| `persona_reading.r[0]` | You feed on the oblique. Insight arrives for you sideways — from the odd source, the dropped remark, the thing everyone else stepped over — and you have a knack for turning raw, unpromising material into sense. Understanding rarely comes on cue; it comes when it comes, and it’s usually worth the wait. |
+| `persona_reading.r[1]` | This is the ground your edge is forged on. It makes you original and quietly self-sufficient — though the same inward turn can tip into over-thinking, or into feeding yourself so privately that nothing gets out. |
+| `persona_reading.pull` | You make meaning from what others discard — and sometimes forget to share it. |
+| `persona_reading.x` | Give it strange problems and let it wander; that’s where it earns its keep. Then set a deadline, because insight this good is wasted if it never leaves your head. |
 | `ruling_domains[0]` · read-only | Mind |
 | `ruling_domains[1]` · read-only | Growth |
 | `ruling_domains[2]` · read-only | Career |

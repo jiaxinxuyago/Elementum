@@ -20,9 +20,9 @@
 | `energy_tile_tag` · read-only | Refinement · the edge |
 | `han` · read-only: still shown from Elementum_App/src/components/journey/journeyData.js, Elementum_App/src/components/journey/EnergyJourney.jsx, Elementum_App/src/components/journey/RunSequence.jsx, editable once its screen reads the content file | 金 |
 | `name` · read-only: still shown from Elementum_App/src/contract/archetypeSchema.js, Elementum_App/src/components/journey/journeyData.js, Elementum_App/src/engine/calculator.js, editable once its screen reads the content file | Metal |
-| `best_hours[0].time` · read-only: still shown from Elementum_App/src/content/dailyGuidance.js, editable once its screen reads the content file | 5–7 AM |
-| `best_hours[0].line` · read-only: still shown from Elementum_App/src/content/dailyGuidance.js, editable once its screen reads the content file | Sharpest clarity — decide |
-| `best_hours[1].time` · read-only: still shown from Elementum_App/src/content/dailyGuidance.js, editable once its screen reads the content file | 3–5 PM |
-| `best_hours[1].line` · read-only: still shown from Elementum_App/src/content/dailyGuidance.js, editable once its screen reads the content file | Peak precision — execute |
-| `best_hours[2].time` · read-only: still shown from Elementum_App/src/content/dailyGuidance.js, editable once its screen reads the content file | 9–11 PM |
-| `best_hours[2].line` · read-only: still shown from Elementum_App/src/content/dailyGuidance.js, editable once its screen reads the content file | Refine, then rest |
+| `best_hours[0].time` | 5–7 AM |
+| `best_hours[0].line` | Sharpest clarity — decide |
+| `best_hours[1].time` | 3–5 PM |
+| `best_hours[1].line` | Peak precision — execute |
+| `best_hours[2].time` | 9–11 PM |
+| `best_hours[2].line` | Refine, then rest |

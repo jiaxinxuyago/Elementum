@@ -126,8 +126,8 @@
 | `ladder.behaviour` | You remember the small thing someone told you months ago. |
 | `ladder.contrast` | People see someone quiet and contained. Inside, you are burning steadily for the few things you love. |
 | `ladder.self_nature` | Fire is your own element: the flame you keep. |
-| `element_intro.punch` · read-only: still shown from Elementum_App/src/content/archetypeSource.js, editable once its screen reads the content file | The Candle is Yin Fire — the single flame that illuminates one thing completely. |
-| `element_intro.expand` · read-only: still shown from Elementum_App/src/content/archetypeSource.js, editable once its screen reads the content file | Precise and intimate, it gives whatever it attends the rare experience of being fully seen, and leaves all else in shadow. |
+| `element_intro.punch` | The Candle is Yin Fire — the single flame that illuminates one thing completely. |
+| `element_intro.expand` | Precise and intimate, it gives whatever it attends the rare experience of being fully seen, and leaves all else in shadow. |
 
 ## Ore (retired words, read-only)
 
