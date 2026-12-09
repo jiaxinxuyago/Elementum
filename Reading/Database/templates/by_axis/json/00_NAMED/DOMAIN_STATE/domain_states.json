@@ -16,7 +16,12 @@
       "quiet": "Quiet",
       "open": "Open",
       "tested": "Tested",
-      "mixed": "Mixed"
+      "mixed": "Mixed",
+      "label": {
+        "part": "{domain}: {cue}, weight {n} of 3",
+        "bare": "{cue}, weight {n} of 3",
+        "read": ". Read it"
+      }
     }
   },
   "$provenance": [
@@ -28,6 +33,25 @@
       "ruling": "owner Q31, Q33 and Q34 (7 December 2026): every reading word has its station JSON as the one source, and a class with no station folder keeps its station JSON beside its card in its 00_ folder. Owner Q35: where a word is also a key of the engine, the station holds the word and the engine keeps the key. B26 batch S8 (work/21/PLAN.md). Read from the code by work/26/S8/scripts/write-station.mjs (spec.mjs), never retyped.",
       "batch": "B26 S8",
       "note": "CUE[direction of the part]. DepthViews.jsx holds its own copy (YEAR_CUE), and the month and year pages type the word of quiet for a part that is not lit. The Almanac also prints the word in lower case in a draft row (AlmanacViews.jsx, dev site only)."
+    },
+    {
+      "field": "cue",
+      "variable": "code.AlmanacViews.CUE",
+      "forms": [
+        "label.part",
+        "label.bare",
+        "label.read"
+      ],
+      "adopted_from": "app code, the words as the app held them at commit 29903c08 (9 December 2026): components/dashboard/almanac/AlmanacViews.jsx:187 · components/dashboard/almanac/AlmanacYearB2.jsx:53 · components/dashboard/almanac/AlmanacYearB2.jsx:67",
+      "date": "2026-12-09",
+      "ruling": "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 batch G3 (work/21/PLAN.md section 10: the words of the J lists). Read from the code by work/28/G3/scripts/jwords.mjs, never retyped.",
+      "batch": "B26 G3",
+      "fills": {
+        "domain": "the name of the part of life",
+        "cue": "the cue word of its state",
+        "n": "its weight, 1 to 3"
+      },
+      "note": "label.part: the label a screen reader reads on the stroke of a part of life. label.bare: the same label on a page that already names the part. label.read: added to the label of a stroke that opens its page."
     }
   ]
 }

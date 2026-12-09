@@ -24,7 +24,12 @@
       "Monkey": "Monkey",
       "Rooster": "Rooster",
       "Dog": "Dog",
-      "Pig": "Pig"
+      "Pig": "Pig",
+      "frame": {
+        "year": "The {element} {animal} year",
+        "animal": "The {animal}",
+        "unwritten": "The reading for the {element} {animal} year is being written."
+      }
     }
   },
   "$provenance": [
@@ -36,6 +41,24 @@
       "ruling": "owner Q31, Q33 and Q34 (7 December 2026): every reading word has its station JSON as the one source, and a class with no station folder keeps its station JSON beside its card in its 00_ folder. Owner Q35: where a word is also a key of the engine, the station holds the word and the engine keeps the key. B26 batch S8 (work/21/PLAN.md). Read from the code by work/26/S8/scripts/write-station.mjs (spec.mjs), never retyped.",
       "batch": "B26 S8",
       "note": "YEAR_ANIMAL[branch of the year], in the order of the twelve branches (子 Rat, 丑 Ox, 寅 Tiger, 卯 Rabbit, 辰 Dragon, 巳 Snake, 午 Horse, 未 Goat, 申 Monkey, 酉 Rooster, 戌 Dog, 亥 Pig). The member is the animal as the map spells it, and the engine keeps the branch as its key (owner Q35). The animal is the sign of the year, never of the reader."
+    },
+    {
+      "field": "name",
+      "variable": "code.yearSign.YEAR_ANIMAL",
+      "forms": [
+        "frame.year",
+        "frame.animal",
+        "frame.unwritten"
+      ],
+      "adopted_from": "app code, the words as the app held them at commit 29903c08 (9 December 2026): components/dashboard/almanac/yearResolve.js:73 · components/dashboard/almanac/AlmanacYearB2.jsx:180 · components/dashboard/almanac/AlmanacYearB2.jsx:346",
+      "date": "2026-12-09",
+      "ruling": "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 batch G3 (work/21/PLAN.md section 10: the words of the J lists). Read from the code by work/28/G3/scripts/jwords.mjs, never retyped.",
+      "batch": "B26 G3",
+      "fills": {
+        "element": "the element of the year",
+        "animal": "the animal of the year"
+      },
+      "note": "frame.year: the name of a year (yearResolve.js, twice, and the page of a year not yet written, AlmanacYearB2.jsx). frame.animal: the title of the zodiac tile when the year has no title of its own (three places in AlmanacYearB2.jsx). frame.unwritten: the one line of a year whose reading is not written yet."
     }
   ]
 }

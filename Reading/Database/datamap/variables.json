@@ -12667,28 +12667,28 @@
       "name": "Topic line of the Codex door behind a reading",
       "axis": "CODEX_ENTRY",
       "count": 8,
-      "to_write": 4,
-      "to_write_note": "Left out: four entries no Almanac page names. Four are named here.",
-      "shown_as": "CODEX_ENTRY × 8 (4 to write)",
+      "to_write": 3,
+      "to_write_note": "Left out: three entries no Almanac page names. Five are named here.",
+      "shown_as": "CODEX_ENTRY × 8 (3 to write)",
       "forms": 1,
       "form_axis": null,
       "alternates": 1,
-      "units": 4,
-      "units_reason": "Units 4, not 8: four of the eight Codex entries are named here. Three can show on a day, two on a month.",
+      "units": 7,
+      "units_reason": "Units 7: five of the eight Codex entries are named on an Almanac page (three can show on a day, two on a month, one on the year, one on the day condition page), and the two words of the door itself, which no entry keys (door.label, door.fallback).",
       "cells_with_no_line": [
         "What is BaZi?",
         "Day Master",
-        "The Council",
         "Yin / Yang Polarity"
       ],
-      "written": 4,
+      "written": 7,
       "status": "live",
       "source": {
         "kind": "station",
         "path": "00_NAMED/CODEX_ENTRY/codex.json",
         "key": "candidates.almanac_note",
         "also": [
-          "components/dashboard/tabs/CompatB1.jsx:342 (Clashes and combinations, typed in the Codex door of the pair page)"
+          "components/dashboard/tabs/CompatB1.jsx:342 (Clashes and combinations, typed in the Codex door of the pair page)",
+          "components/journey/DepthViews.jsx:59 (door.label: the label of the Codex door, typed at the door of the Blueprint)"
         ]
       },
       "pages": [
@@ -12701,14 +12701,20 @@
       "flag_note": {
         "SPECIAL_FAMILY": "CODEX_ENTRY: A fixed list of entries that can grow, not a class of archetypes."
       },
-      "notes": "Units 4, not 8: four of the eight Codex entries are named here. Three can show on a day, two on a month. The condition page and the pair page print a fixed topic in a literal. To write: 4 of 8. Left out: four entries no Almanac page names. Four are named here. B26 S6 (8 December 2026): the words moved into the station file beside the card of CODEX_ENTRY (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/dashboard/almanac/AlmanacViews.jsx, CODEX_NOTE. B26 G3 (9 December 2026): the Almanac pages read the note from the content file (almanacWords.js codexNote). The pair page still holds its copy.",
+      "notes": "Units 4, not 8: four of the eight Codex entries are named here. Three can show on a day, two on a month. The condition page and the pair page print a fixed topic in a literal. To write: 4 of 8. Left out: four entries no Almanac page names. Four are named here. B26 S6 (8 December 2026): the words moved into the station file beside the card of CODEX_ENTRY (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/dashboard/almanac/AlmanacViews.jsx, CODEX_NOTE. B26 G3 (9 December 2026): the Almanac pages read the note from the content file (almanacWords.js codexNote). The pair page still holds its copy. B26 G3 (9 December 2026), the J list: the fifth door note (The Council, the ten gods, typed at the door of the day condition page) and the two words of the door itself (door.label, door.fallback), read from AlmanacDayB1.jsx and AlmanacViews.jsx by script, are in the station under candidates.almanac_note. The Almanac pages read them from the content file. The pair page and the Blueprint still type the door label.",
       "proof": "AlmanacViews.jsx:331 CODEX_NOTE holds four topics. Behind (line 366) prints the one for the key the page hands it: a Void day gives voidbranch, a period with a landing gives clashescombos, any other gives fiveelements (AlmanacDayB1.jsx:250, AlmanacMonthB1.jsx:113).",
       "proposed_by": "2P3",
       "lock_base": {
+        "00_NAMED/CODEX_ENTRY/codex.json · almanac_note.door.fallback": "f4954262aa24",
+        "00_NAMED/CODEX_ENTRY/codex.json · almanac_note.door.label": "ee6a3a53d121",
         "00_NAMED/CODEX_ENTRY/codex.json · almanac_note[\"Clashes & Combinations\"]": "e76f05c8bc5e",
         "00_NAMED/CODEX_ENTRY/codex.json · almanac_note[\"Life Chapters\"]": "ce739f0ff8e2",
+        "00_NAMED/CODEX_ENTRY/codex.json · almanac_note[\"The Council\"]": "8d57e983f6af",
         "00_NAMED/CODEX_ENTRY/codex.json · almanac_note[\"The Five Elements\"]": "4241e4cd387d",
         "00_NAMED/CODEX_ENTRY/codex.json · almanac_note[\"Void & Empty Branch\"]": "7f98fd5409e1"
+      },
+      "members_beside_axis": {
+        "door": "The words of the Codex door itself: its label and the note of a door whose entry has no note. The same for every entry."
       }
     },
     {
@@ -12870,6 +12876,38 @@
       "proposed_by": "2P3"
     },
     {
+      "id": "code.almanacResolve.who",
+      "type": "text.template",
+      "name": "Whose energy lands (The day's, The month's, The year's)",
+      "axis": "TEMPLATED",
+      "count": 1,
+      "shown_as": "TEMPLATED × 1",
+      "forms": 3,
+      "form_axis": "PART",
+      "alternates": 1,
+      "units": 3,
+      "written": 3,
+      "status": "live",
+      "source": {
+        "kind": "station",
+        "path": "TEMPLATED/tpl_almanac.json",
+        "key": "candidates.landing_period"
+      },
+      "pages": [
+        "almanac.day.sits.work.land",
+        "almanac.month.sits.work.land"
+      ],
+      "flags": [
+        "AXIS_CHANGED"
+      ],
+      "flag_note": {
+        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
+      },
+      "notes": "Three words, one a period: the {Period} of the landing clause (code.almanacResolve.landing_clause). B26 G3 (9 December 2026), the J list: found by the S4 check as words the map never counted. Read from almanacResolve.js (landing, who) by script, never retyped: 3 units, each a form (day, month, year), in TEMPLATED/tpl_almanac.json candidates.landing_period, a key of its own beside units. The resolver reads them from the content file, so no code copy is left and the words are not locked.",
+      "proof": "almanacResolve.js landing(): the frame of landing_clause takes {Period} from the word of the page's period. AlmanacViews.jsx Workings and LandingCard print the clause.",
+      "proposed_by": "G3"
+    },
+    {
       "id": "code.AlmanacViews.energy_row",
       "type": "text.template",
       "name": "Energy row of a period (the element, the element under it, the function, and what the reader does with it)",
@@ -12908,11 +12946,11 @@
       "axis": "TEMPLATED",
       "count": 1,
       "shown_as": "TEMPLATED × 1",
-      "forms": 3,
+      "forms": 6,
       "form_axis": "PART",
       "alternates": 1,
-      "units": 3,
-      "written": 3,
+      "units": 6,
+      "written": 6,
       "status": "live",
       "source": {
         "kind": "station",
@@ -12930,7 +12968,7 @@
       "flag_note": {
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
-      "notes": "Slots: names of parts of life (code.positions.DOMAIN_TAXONOMY). The census matched one row of it to tpl_year · title.domain, which is wrong (QA2 note 1). The frame Also touched and Quiet is typed in three files. B26 S4 (8 December 2026): the words moved into the station, read from the code: 3 units, each a form (all_quiet, also, quiet), in TEMPLATED/tpl_almanac.json candidates.also_touched, a key of its own beside units. Every code place that still holds them: source.also. The app still reads the code there until the B26 batch of its screen switches it to the content file, so the words are locked in the station (read-only in the md twin, lock_base). The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/dashboard/almanac/AlmanacViews.jsx (TopAreas · p.al-also), and components/dashboard/almanac/AlmanacMonthB1.jsx:141, components/dashboard/almanac/AlmanacYearB2.jsx:315. B26 G3 (9 December 2026): the Almanac pages read the words from the content file (almanacWords.js). No code copy is left, so the lock is off.",
+      "notes": "Slots: names of parts of life (code.positions.DOMAIN_TAXONOMY). The census matched one row of it to tpl_year · title.domain, which is wrong (QA2 note 1). The frame Also touched and Quiet is typed in three files. B26 S4 (8 December 2026): the words moved into the station, read from the code: 3 units, each a form (all_quiet, also, quiet), in TEMPLATED/tpl_almanac.json candidates.also_touched, a key of its own beside units. Every code place that still holds them: source.also. The app still reads the code there until the B26 batch of its screen switches it to the content file, so the words are locked in the station (read-only in the md twin, lock_base). The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/dashboard/almanac/AlmanacViews.jsx (TopAreas · p.al-also), and components/dashboard/almanac/AlmanacMonthB1.jsx:141, components/dashboard/almanac/AlmanacYearB2.jsx:315. B26 G3 (9 December 2026): the Almanac pages read the words from the content file (almanacWords.js). No code copy is left, so the lock is off. B26 G3 (9 December 2026), the J list: the three words for the period that fill {when} (today, this month, this year), read from WHO in AlmanacViews.jsx by script, are in the station under candidates.also_touched.when. The pages read them from the content file.",
       "proof": "AlmanacViews.jsx:348: \"Also touched: {names}. \" and \"Quiet: {names}.\". Line 339: \"All eight parts of your life are quiet {today}.\" AlmanacMonthB1.jsx:141 holds the same two frames for the month (p.amb-rest).",
       "proposed_by": "2P3"
     },
@@ -12941,11 +12979,11 @@
       "axis": "TEMPLATED",
       "count": 1,
       "shown_as": "TEMPLATED × 1",
-      "forms": 3,
+      "forms": 4,
       "form_axis": "PART",
       "alternates": 1,
-      "units": 3,
-      "written": 3,
+      "units": 4,
+      "written": 4,
       "status": "live",
       "source": {
         "kind": "station",
@@ -12962,7 +13000,7 @@
       "flag_note": {
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
-      "notes": "Slots: one or two names of parts of life, out of the six the month measures (SIX, line 39). B26 S4 (8 December 2026): the words moved into the station, read from the code: 3 units, each a form (none, one, pair), in TEMPLATED/tpl_almanac.json candidates.land_head, a key of its own beside units. Every code place that still holds them: source.also. The app still reads the code there until the B26 batch of its screen switches it to the content file, so the words are locked in the station (read-only in the md twin, lock_base). The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/dashboard/almanac/AlmanacMonthB1.jsx (landHead). B26 G3 (9 December 2026): the Almanac pages read the words from the content file (almanacWords.js). No code copy is left, so the lock is off.",
+      "notes": "Slots: one or two names of parts of life, out of the six the month measures (SIX, line 39). B26 S4 (8 December 2026): the words moved into the station, read from the code: 3 units, each a form (none, one, pair), in TEMPLATED/tpl_almanac.json candidates.land_head, a key of its own beside units. Every code place that still holds them: source.also. The app still reads the code there until the B26 batch of its screen switches it to the content file, so the words are locked in the station (read-only in the md twin, lock_base). The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/dashboard/almanac/AlmanacMonthB1.jsx (landHead). B26 G3 (9 December 2026): the Almanac pages read the words from the content file (almanacWords.js). No code copy is left, so the lock is off. B26 G3 (9 December 2026), the J list: the tail of the month tile label (aria_tail), read from AlmanacMonthB1.jsx by script, is in the station under candidates.land_head.aria_tail. The page reads it from the content file.",
       "proof": "AlmanacMonthB1.jsx:86: \"{A} and {B} carry the most weight\", \"{A} carries the most weight\", or \"A quiet month in every part\".",
       "proposed_by": "2P3"
     },
@@ -13282,8 +13320,8 @@
       "forms": 1,
       "form_axis": null,
       "alternates": 1,
-      "units": 12,
-      "written": 12,
+      "units": 15,
+      "written": 15,
       "status": "live",
       "source": {
         "kind": "station",
@@ -13299,12 +13337,16 @@
       "flag_note": {
         "SPECIAL_FAMILY": "ANIMAL: A calendar sign of the year, not of the chart."
       },
-      "notes": "The animal is the sign of the year, never of the reader (BIZ_07 pillar 1). The hour finder holds its own copy of the twelve names for the twelve hours (code.ChartResonanceScreen.HOURS). The twelve names are held in two tables. B26 S8 (8 December 2026): the words moved into the station file beside the card of ANIMAL (owner Q34), read from the code by script, never retyped. The member is the animal, and the engine keeps the branch of the year as its key (owner Q35). Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: engine/almanac/yearSign.js, YEAR_ANIMAL. B26 G3 (9 December 2026): engine/almanac/yearSign.js builds YEAR_ANIMAL (the word a page prints) from the content file, by YEAR_ANIMAL_KEY. AlmanacViews.jsx holds no copy any more. No code copy is left, so the lock is off.",
+      "notes": "The animal is the sign of the year, never of the reader (BIZ_07 pillar 1). The hour finder holds its own copy of the twelve names for the twelve hours (code.ChartResonanceScreen.HOURS). The twelve names are held in two tables. B26 S8 (8 December 2026): the words moved into the station file beside the card of ANIMAL (owner Q34), read from the code by script, never retyped. The member is the animal, and the engine keeps the branch of the year as its key (owner Q35). Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: engine/almanac/yearSign.js, YEAR_ANIMAL. B26 G3 (9 December 2026): engine/almanac/yearSign.js builds YEAR_ANIMAL (the word a page prints) from the content file, by YEAR_ANIMAL_KEY. AlmanacViews.jsx holds no copy any more. No code copy is left, so the lock is off. B26 G3 (9 December 2026), the J list: the three frames around the animal (frame.year, frame.animal, frame.unwritten), read from yearResolve.js and AlmanacYearB2.jsx by script, are in the station under candidates.name.frame. The resolver and the year page read them from the content file.",
       "proof": "engine/almanac/yearSign.js:19 YEAR_ANIMAL holds twelve names keyed by the year branch. AlmanacViews.jsx:299 holds a second copy, handed to the year page in its kit. AlmanacYearB2.jsx:179 prints `The zodiac · the {S.animal}`.",
       "proposed_by": "2P4",
       "engine_keys": [
         "engine/almanac/yearSign.js:24 YEAR_ANIMAL_KEY (the member of the ANIMAL axis for each year branch: the address of the word in the content file, and the name the painting of the year is filed under. A key of the engine, never printed from here. By owner Q35 it stays in code.)"
-      ]
+      ],
+      "members_beside_axis": {
+        "frame": "The frames around the animal of a year: the name of the year, the title of the zodiac tile, and the line of a year whose reading is not written. The same for every animal."
+      },
+      "units_reason": "Units 15: one name an animal (12), and the three frames around it, which no animal keys (frame.year, frame.animal, frame.unwritten)."
     },
     {
       "id": "code.AlmanacViews.CUE",
@@ -13316,8 +13358,8 @@
       "forms": 1,
       "form_axis": null,
       "alternates": 1,
-      "units": 4,
-      "written": 4,
+      "units": 7,
+      "written": 7,
       "status": "live",
       "source": {
         "kind": "station",
@@ -13343,15 +13385,22 @@
       "flag_note": {
         "SPECIAL_FAMILY": "DOMAIN_STATE: Computed from a period against the chart."
       },
-      "notes": "Four words for the four outcomes of metric.parts_of_life.level. The axis DOMAIN_STATE × 4 is not in the base: builder 2P3 proposes it (vars_needed_3.json, axes_needed) and binds this same id on the day and month pages. The four words are typed in two files. B26 S8 (8 December 2026): the words moved into the station file beside the card of DOMAIN_STATE (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/dashboard/almanac/AlmanacViews.jsx, CUE. B26 G3 (9 December 2026): the Almanac pages read the four words from the content file (almanacWords.js CUE). A domain page still holds its copy.",
+      "notes": "Four words for the four outcomes of metric.parts_of_life.level. The axis DOMAIN_STATE × 4 is not in the base: builder 2P3 proposes it (vars_needed_3.json, axes_needed) and binds this same id on the day and month pages. The four words are typed in two files. B26 S8 (8 December 2026): the words moved into the station file beside the card of DOMAIN_STATE (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/dashboard/almanac/AlmanacViews.jsx, CUE. B26 G3 (9 December 2026): the Almanac pages read the four words from the content file (almanacWords.js CUE). A domain page still holds its copy. B26 G3 (9 December 2026), the J list: the three frames of the label a screen reader reads on a stroke (label.part, label.bare, label.read), read from AlmanacViews.jsx and AlmanacYearB2.jsx by script, are in the station under candidates.cue.label. The Almanac pages read them from the content file.",
       "proof": "AlmanacViews.jsx:174 CUE = { quiet, open, tested, mixed }. AlmanacYearB2.jsx:54 and :70 print CUE[r.dir], or the word Quiet when the part is not lit. The direction comes from readPeriod().domains[d].dir (engine/almanac/index.js). The day and month pages print the same four words (Domains and TopAreas in AlmanacViews.jsx).",
       "proposed_by": "2P4",
       "lock_base": {
+        "00_NAMED/DOMAIN_STATE/domain_states.json · cue.label.bare": "ce31b51abccc",
+        "00_NAMED/DOMAIN_STATE/domain_states.json · cue.label.part": "1e8578e5bb54",
+        "00_NAMED/DOMAIN_STATE/domain_states.json · cue.label.read": "1158bc29030d",
         "00_NAMED/DOMAIN_STATE/domain_states.json · cue.mixed": "f340b6d6edef",
         "00_NAMED/DOMAIN_STATE/domain_states.json · cue.open": "ed077f3d8125",
         "00_NAMED/DOMAIN_STATE/domain_states.json · cue.quiet": "c0ebb7d6b693",
         "00_NAMED/DOMAIN_STATE/domain_states.json · cue.tested": "acf9e3728459"
-      }
+      },
+      "members_beside_axis": {
+        "label": "The frames of the label a screen reader reads on the stroke of a part of life: the part with its cue and weight, the cue and weight alone, and the words added when the stroke opens a page. The same for every state."
+      },
+      "units_reason": "Units 7: one word a state (4), and the three frames of the stroke label, which no state keys (label.part, label.bare, label.read)."
     },
     {
       "id": "code.yearReactions.REACTION_ID",
@@ -13503,11 +13552,11 @@
       "axis": "TEMPLATED",
       "count": 1,
       "shown_as": "TEMPLATED × 1",
-      "forms": 3,
+      "forms": 5,
       "form_axis": "PART",
       "alternates": 1,
-      "units": 3,
-      "written": 3,
+      "units": 5,
+      "written": 5,
       "status": "live",
       "source": {
         "kind": "station",
@@ -13523,7 +13572,7 @@
       "flag_note": {
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
-      "notes": "Three patterns. Slots: the element name of next year, the gate name (code.positions.GATES), an age. B26 S4 (8 December 2026): the words moved into the station, read from the code: 3 units, each a form (decade, gate, year), in TEMPLATED/tpl_almanac.json candidates.ahead, a key of its own beside units. Every code place that still holds them: source.also. The app still reads the code there until the B26 batch of its screen switches it to the content file, so the words are locked in the station (read-only in the md twin, lock_base). The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/dashboard/almanac/almanacResolve.js (resolveAlmanac: ahead). B26 G3 (9 December 2026): almanacResolve.js reads the three frames from the content file and fills them. No code copy is left, so the lock is off.",
+      "notes": "Three patterns. Slots: the element name of next year, the gate name (code.positions.GATES), an age. B26 S4 (8 December 2026): the words moved into the station, read from the code: 3 units, each a form (decade, gate, year), in TEMPLATED/tpl_almanac.json candidates.ahead, a key of its own beside units. Every code place that still holds them: source.also. The app still reads the code there until the B26 batch of its screen switches it to the content file, so the words are locked in the station (read-only in the md twin, lock_base). The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/dashboard/almanac/almanacResolve.js (resolveAlmanac: ahead). B26 G3 (9 December 2026): almanacResolve.js reads the three frames from the content file and fills them. No code copy is left, so the lock is off. B26 G3 (9 December 2026), the J list: the two articles that fill {A} (A, An), read from almanacResolve.js by script, are in the station under candidates.ahead.article. The resolver reads them from the content file.",
       "proof": "almanacResolve.js:187 `A {el} year begins`, :189 `Your {Gate} opens, at {age}`, :190 `A new decade, at {age}`. AlmanacYearB2.jsx:268 prints up to three rows.",
       "proposed_by": "2P4"
     },

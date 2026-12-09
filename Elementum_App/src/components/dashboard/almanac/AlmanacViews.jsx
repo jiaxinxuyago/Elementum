@@ -25,7 +25,7 @@ import { hexOf } from '../../../engine/almanac/heluo.js';
 import { STEM_ELEM } from '../../../engine/index.js';
 import { yearPlan, resolveYear } from './yearResolve.js';
 import { YEAR_ANIMAL, YEAR_ANIMAL_KEY } from '../../../engine/almanac/yearSign.js';
-import { elWord, fnWord, domainWord, CUE, energyDoes, energyHead, energyUnder, seasonMonthLine, alsoTouched, quietParts, allQuiet, voidLine, lockWholeYear, codexNote } from './almanacWords.js';
+import { elWord, fnWord, domainWord, CUE, energyDoes, energyHead, energyUnder, seasonMonthLine, alsoTouched, quietParts, allQuiet, whenWord, voidLine, lockWholeYear, codexNote, codexDoorLabel, cueLabel } from './almanacWords.js';
 import AlmanacYearB2 from './AlmanacYearB2.jsx';
 import AlmanacDayB1 from './AlmanacDayB1.jsx';
 import AlmanacMonthB1 from './AlmanacMonthB1.jsx';
@@ -185,7 +185,7 @@ function Domains({ rows, hor, bare = false }) {
     return (
       <>
         <div className="al-bars" role="list">{rows.map((r) => (
-          <div className={`al-bar d-${r.dir}`} key={r.domain} role="listitem" aria-label={`${domainWord(r.domain)}: ${CUE[r.dir]}, weight ${r.lvl} of 3`}>
+          <div className={`al-bar d-${r.dir}`} key={r.domain} role="listitem" aria-label={cueLabel(r)}>
             <Use id={DOMI[r.domain]} /><b>{domainWord(r.domain)}</b>
             <BrushLevel level={r.lvl} max={3} tone={r.dir} ticks={false} />
             <em>{CUE[r.dir]}</em>
@@ -329,7 +329,6 @@ function Hero({ el, sign, eyebrow, head, art = null, m = null }) {
 // R1 the reading about the person first, nothing that explains the system · R2 at most two data marks in view ·
 // R3 one page, one job, and a reason to go on · R5 the technical reading is not thrown away: the general part is a
 // door to the Codex, the part read from this chart is the Advisor layer, locked with a line for the other tiers.
-const WHO = { day: 'today', month: 'this month', year: 'this year' };
 function Advice({ m }) {
   if (!m.rule?.text) return null;
   return (
@@ -340,11 +339,11 @@ function Advice({ m }) {
 function TopAreas({ rows, hor, bare = false }) {
   const lit = rows.filter((r) => r.lvl >= 1 && !r.held).sort((a, b) => b.lvl - a.lvl);
   const top = lit.slice(0, 2); const rest = lit.slice(2); const quiet = rows.filter((r) => r.lvl < 1);
-  if (!top.length) return <p className="al-also">{allQuiet(WHO[hor])}</p>;
+  if (!top.length) return <p className="al-also">{allQuiet(hor)}</p>;
   return (
     <>
       <div className="al-top2">{top.map((r) => (
-        <div className={`al-area d-${r.dir}`} key={r.domain} role="group" aria-label={`${domainWord(r.domain)}: ${CUE[r.dir]}, weight ${r.lvl} of 3`}>
+        <div className={`al-area d-${r.dir}`} key={r.domain} role="group" aria-label={cueLabel(r)}>
           <div className="al-areahead"><Use id={DOMI[r.domain]} /><b>{domainWord(r.domain)}</b><em>{CUE[r.dir]}</em></div>
           <BrushLevel level={r.lvl} max={3} tone={r.dir} ticks={false} />
           {bare ? null : r.line ? <T u={r.line} /> : r.fav && !r.fav.draft ? <p className="al-t al-favline"><b>{r.fav.lean}</b> over {r.fav.over}</p> : null}
@@ -361,13 +360,13 @@ function Behind({ hor, tier, open, onToggle, onOpenCodex, codexKey = 'fiveelemen
       <div className="al-l"><span>Behind this reading</span></div>
       <button type="button" className="al-door" aria-expanded={adv ? open : undefined} onClick={() => (adv ? onToggle() : openUpgrade?.('Advisor'))}>
         <span className="al-doorseal" aria-hidden="true">解</span>
-        <span className="al-doortxt"><b>How {WHO[hor]} was read from your chart</b><small>The gates it touches, the energy under it and what it adds to your five energies{adv ? '' : '. With Advisor'}</small></span>
+        <span className="al-doortxt"><b>How {whenWord(hor)} was read from your chart</b><small>The gates it touches, the energy under it and what it adds to your five energies{adv ? '' : '. With Advisor'}</small></span>
         <span className={`al-doorgo${adv && open ? ' open' : ''}`} aria-hidden="true"><Use id={adv ? 'ico-chev-r' : 'ico-lock'} /></span>
       </button>
       {onOpenCodex ? (
         <button type="button" className="al-door" onClick={() => onOpenCodex(codexKey)}>
           <span className="al-doorseal" aria-hidden="true">典</span>
-          <span className="al-doortxt"><b>The terms, in the Codex</b><small>{codexNote(codexKey) || 'How a chart is read'}</small></span>
+          <span className="al-doortxt"><b>{codexDoorLabel()}</b><small>{codexNote(codexKey)}</small></span>
           <span className="al-doorgo" aria-hidden="true"><Use id="ico-arrow-r" /></span>
         </button>
       ) : null}
@@ -570,7 +569,7 @@ function AlmanacYearB1({ onBack, onOpenCodex }) {
           <BeadCount k={m.decade.yearOf} n={10} />
           <div className="al-list">{m.ahead.map((a) => <div key={a.when} className="al-li"><span className="d">{a.when.length > 4 ? fmt(a.when) : a.when}</span>{a.el ? <Dot el={a.el} size={22} /> : <Use id="dom-love" />}<span>{a.text}</span></div>)}</div></div> : null}
         {onOpenCodex ? <div className="al-card al-behind"><div className="al-l"><span>Behind this reading</span></div>
-          <button type="button" className="al-door" onClick={() => onOpenCodex('luckcycles')}><span className="al-doorseal" aria-hidden="true">典</span><span className="al-doortxt"><b>The terms, in the Codex</b><small>{codexNote('luckcycles')}</small></span><span className="al-doorgo" aria-hidden="true"><Use id="ico-arrow-r" /></span></button></div> : null}
+          <button type="button" className="al-door" onClick={() => onOpenCodex('luckcycles')}><span className="al-doorseal" aria-hidden="true">典</span><span className="al-doortxt"><b>{codexDoorLabel()}</b><small>{codexNote('luckcycles')}</small></span><span className="al-doorgo" aria-hidden="true"><Use id="ico-arrow-r" /></span></button></div> : null}
       </Leaves>
     </main>
   );

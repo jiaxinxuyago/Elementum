@@ -12,7 +12,7 @@
 //       own: { zh, name, text, lineTitle, lineText } | { none, text }, teaseSeeker, teaseAdvisor, missing }
 // ===================================================================
 import { unit } from '../../../content/readingContentLoader.js';
-import { elWord, bondWord, reactionWord } from './almanacWords.js';
+import { elWord, bondWord, reactionWord, yearNameOf } from './almanacWords.js';
 import { buildEnergyChart, getTenGod } from '../../../engine/index.js';
 import { arrivingStars } from '../../../engine/depth/index.js';
 import { almanacContext, periodOf, readPeriod, RULING, GOD_ID, GATE_DOMAIN, KIND } from '../../../engine/almanac/index.js';
@@ -106,7 +106,7 @@ export function resolveYear(chart, opts = {}) {
   // the lunar year's line (owner YR3 A): the 立春 date the reading runs on, and the Lunar New Year beside it
   const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
   const longDate = (iso, withYear) => `${Number(iso.slice(8))} ${MONTHS[Number(iso.slice(5, 7)) - 1]}${withYear ? ` ${iso.slice(0, 4)}` : ''}`;
-  const yearName = `The ${elWord(sign.element)} ${sign.animal} year`;
+  const yearName = yearNameOf(sign.element, sign.animal);
   const lunarUnit = sign.lunarNewYear ? u(`lunar.${sign.lunarNewYear < sign.start ? 'before' : 'after'}`) : null;
   const lunar = lunarUnit ? lunarUnit.replace('{name}', yearName).replace('{start}', longDate(sign.start, true)).replace('{lny}', longDate(sign.lunarNewYear, false)) : null;
 

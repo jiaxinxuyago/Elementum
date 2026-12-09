@@ -108,7 +108,12 @@
       "The Five Elements": "The five elements",
       "Life Chapters": "Decades and years",
       "Clashes & Combinations": "Clashes and combinations",
-      "Void & Empty Branch": "Void days"
+      "Void & Empty Branch": "Void days",
+      "The Council": "The ten gods",
+      "door": {
+        "label": "The terms, in the Codex",
+        "fallback": "How a chart is read"
+      }
     }
   },
   "$provenance": [
@@ -158,6 +163,20 @@
       "ruling": "owner Q31, Q33 and Q34 (7 December 2026): every reading word has its station JSON as the one source, and a class with no station folder keeps its station JSON beside its card in its 00_ folder. B26 batch S6 (work/21/PLAN.md). Read from the code by work/25/S6/scripts/write-station.mjs (spec.mjs), never retyped.",
       "batch": "B26 S6",
       "note": "Keyed by the Codex entry (CODEX_NOTE keys it by the entry key: clashescombos, voidbranch, fiveelements, luckcycles)."
+    },
+    {
+      "field": "almanac_note",
+      "variable": "code.AlmanacViews.CODEX_NOTE",
+      "forms": [
+        "The Council",
+        "door.label",
+        "door.fallback"
+      ],
+      "adopted_from": "app code, the words as the app held them at commit 29903c08 (9 December 2026): components/dashboard/almanac/AlmanacDayB1.jsx:333 · components/dashboard/almanac/AlmanacViews.jsx:369",
+      "date": "2026-12-09",
+      "ruling": "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 batch G3 (work/21/PLAN.md section 10: the words of the J lists). Read from the code by work/28/G3/scripts/jwords.mjs, never retyped.",
+      "batch": "B26 G3",
+      "note": "The Council: the note of the Codex door on the day condition page (AlmanacDayB1.jsx), which opens the entry of the ten gods. door.label: the label of the Codex door. The Almanac pages print it (AlmanacViews.jsx, AlmanacYearB2.jsx, AlmanacDayB1.jsx). The pair page and the Blueprint still hold their own copy. door.fallback: the note of a door whose Codex key has no note of its own."
     }
   ]
 }

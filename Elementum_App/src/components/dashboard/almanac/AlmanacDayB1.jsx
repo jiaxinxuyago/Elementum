@@ -37,7 +37,7 @@ import { LeafReader } from '../../journey/V5Reader.jsx';
 import '../../shared/paperPage.css';
 import './almanacDayB1.css';
 import { viewTurn } from '../../shared/viewTurn.js';
-import { elWord, voidLine, conditionHead, standWord } from './almanacWords.js';
+import { elWord, voidLine, conditionHead, standWord, codexNote, codexDoorLabel } from './almanacWords.js';
 
 // ── LS1, LS2, LS3 (owner 2026-12-03, dev only): the Almanac's readings, page by page, with guidance ──
 // "identity the long scroll reading pages in our app and avoid scroll down to new sections ... apply a different
@@ -331,7 +331,7 @@ export default function AlmanacDayB1({ onBack, onOpenCodex, kit }) {
           {onOpenCodex ? (
             <button type="button" className="al-door" onClick={() => onOpenCodex('tengods')}>
               <span className="al-doorseal" aria-hidden="true">典</span>
-              <span className="al-doortxt"><b>The terms, in the Codex</b><small>The ten gods</small></span>
+              <span className="al-doortxt"><b>{codexDoorLabel()}</b><small>{codexNote('tengods')}</small></span>
               <span className="al-doorgo" aria-hidden="true"><Use id="ico-arrow-r" /></span>
             </button>
           ) : null}

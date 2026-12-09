@@ -34,7 +34,7 @@ import '../../shared/paperPage.css';
 import './almanacDayB1.css';
 import './almanacMonthB1.css';
 import { viewTurn } from '../../shared/viewTurn.js';
-import { elWord, domainWord, alsoTouched, quietParts, landHead as landHeadLine } from './almanacWords.js';
+import { elWord, domainWord, alsoTouched, quietParts, landHead as landHeadLine, landTail, cueLabel } from './almanacWords.js';
 
 // the six parts of life the year measures (owner YC2). Growth and Social are read on the page when the month has a line for them.
 const SIX = ['Career', 'Wealth', 'Love', 'Family', 'Health', 'Mind'];
@@ -48,7 +48,7 @@ function SixBars({ rows, Use, DOMI, CUE }) {
   return (
     <div className="amb-bars" role="list" aria-label="Six parts of your life this month">
       {rows.map((r) => (
-        <div key={r.domain} className={`amb-bar d-${lit(r) ? r.dir : 'quiet'}`} role="listitem" aria-label={`${domainWord(r.domain)}: ${lit(r) ? `${CUE[r.dir]}, weight ${r.lvl} of 3` : CUE.quiet}`}>
+        <div key={r.domain} className={`amb-bar d-${lit(r) ? r.dir : 'quiet'}`} role="listitem" aria-label={lit(r) ? cueLabel(r) : `${domainWord(r.domain)}: ${CUE.quiet}`}>
           <span className="amb-barlab"><Use id={DOMI[r.domain]} />{domainWord(r.domain)}</span>
           <BrushLevel level={lit(r) ? r.lvl : 0} max={3} tone={lit(r) ? r.dir : 'ink'} ticks={false} />
           <em>{lit(r) ? CUE[r.dir] : CUE.quiet}</em>
@@ -132,7 +132,7 @@ export default function AlmanacMonthB1({ onBack, onOpenCodex, kit }) {
         <div className="paper-data"><SixBars rows={six} Use={Use} DOMI={DOMI} CUE={CUE} /></div>
       </> },
       ...(seeker ? parts.map((r, i) => ({ key: `part-${r.domain}`, start: i === 0, node: (
-        <div className={`amb-part d-${r.dir}`} role="group" aria-label={`${domainWord(r.domain)}: ${CUE[r.dir]}, weight ${r.lvl} of 3`}>
+        <div className={`amb-part d-${r.dir}`} role="group" aria-label={cueLabel(r)}>
           <div className="amb-parthead"><h2 className="paper-h2"><Use id={DOMI[r.domain]} />{domainWord(r.domain)}</h2><small>{CUE[r.dir]}</small></div>
           <BrushLevel level={r.lvl} max={3} tone={r.dir} ticks={false} />
           {r.line?.text ? <T u={r.line} className="paper-p" /> : <p className="paper-p amb-pair"><b>{r.fav.lean}</b> over {r.fav.over}</p>}
@@ -160,7 +160,7 @@ export default function AlmanacMonthB1({ onBack, onOpenCodex, kit }) {
         <ThreadEnds at={m.lift.step + 1} ends={['Weighs', 'Lifts']} tone="ink" wash />
         {tease ? <span className="adb-tline">{tease}{L.body.draft ? <span className="al-draft">draft</span> : null}</span> : null}
       </div>
-      <div role="button" tabIndex={0} className="adb-tile adb-tile-cond amb-tile-lands" onClick={() => open('lands')} onKeyDown={tileKey(() => open('lands'))} aria-label={`Where this month lands in your life. ${landHead}. Read each part`}>
+      <div role="button" tabIndex={0} className="adb-tile adb-tile-cond amb-tile-lands" onClick={() => open('lands')} onKeyDown={tileKey(() => open('lands'))} aria-label={`Where this month lands in your life. ${landHead}${landTail()}`}>
         <span className="adb-trow"><span className="adb-ey">Where this month lands</span><span className="adb-go" aria-hidden="true"><Use id="ico-arrow-r" /></span></span>
         <b className="adb-thead sm">{landHead}</b>
         <SixBars rows={six} Use={Use} DOMI={DOMI} CUE={CUE} />

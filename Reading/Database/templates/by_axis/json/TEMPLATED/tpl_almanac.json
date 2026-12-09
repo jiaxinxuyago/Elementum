@@ -792,12 +792,18 @@
     "also_touched": {
       "also": "Also touched: {names}.",
       "quiet": "Quiet: {names}.",
-      "all_quiet": "All eight parts of your life are quiet {when}."
+      "all_quiet": "All eight parts of your life are quiet {when}.",
+      "when": {
+        "day": "today",
+        "month": "this month",
+        "year": "this year"
+      }
     },
     "land_head": {
       "pair": "{first} and {second} carry the most weight",
       "one": "{part} carries the most weight",
-      "none": "A quiet month in every part"
+      "none": "A quiet month in every part",
+      "aria_tail": ". Read each part"
     },
     "season_month": {
       "brings": "{elements}. This month brings it.",
@@ -808,7 +814,11 @@
     "ahead": {
       "year": "{A} {element} year begins",
       "gate": "Your {gate} opens, at {age}",
-      "decade": "A new decade, at {age}"
+      "decade": "A new decade, at {age}",
+      "article": {
+        "an": "An",
+        "a": "A"
+      }
     },
     "lock_whole_year": "The whole of {year}, with its turning points and its two signs, opens with Advisor.",
     "month_line": {
@@ -1112,6 +1122,11 @@
           null
         ]
       }
+    },
+    "landing_period": {
+      "day": "The day's",
+      "month": "The month's",
+      "year": "The year's"
     }
   },
   "__ore": {
@@ -2825,6 +2840,59 @@
       "ruling": "owner Q32 and Q37 (7 December 2026): every archetype with no words yet has an empty entry marked to write, and the reading words are edited in the md twin. B32: each row marked to write has a station key of its own.",
       "batch": "B32",
       "note": "An empty place, not content: every leaf under this key holds null, and each is named by the `key` of its row under __to_write. No word was written, copied or generated. A line typed into its row of the md twin and synced lands at the key (tools/sync-md-to-station.mjs)."
+    },
+    {
+      "field": "also_touched",
+      "variable": "code.AlmanacViews.also_touched",
+      "forms": [
+        "when.day",
+        "when.month",
+        "when.year"
+      ],
+      "adopted_from": "app code, the words as the app held them at commit 29903c08 (9 December 2026): components/dashboard/almanac/AlmanacViews.jsx:330",
+      "date": "2026-12-09",
+      "ruling": "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 batch G3 (work/21/PLAN.md section 10: the words of the J lists). Read from the code by work/28/G3/scripts/jwords.mjs, never retyped.",
+      "batch": "B26 G3",
+      "note": "when: the word for the period, the {when} of all_quiet (WHO, AlmanacViews.jsx). The door \"How {when} was read from your chart\" prints the same word. when: the word for the period, the {when} of all_quiet (WHO, AlmanacViews.jsx). The door \"How {when} was read from your chart\" prints the same word. when: the word for the period, the {when} of all_quiet (WHO, AlmanacViews.jsx). The door \"How {when} was read from your chart\" prints the same word."
+    },
+    {
+      "field": "landing_period",
+      "variable": "code.almanacResolve.who",
+      "forms": [
+        "day",
+        "month",
+        "year"
+      ],
+      "adopted_from": "app code, the words as the app held them at commit 29903c08 (9 December 2026): components/dashboard/almanac/almanacResolve.js:85",
+      "date": "2026-12-09",
+      "ruling": "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 batch G3 (work/21/PLAN.md section 10: the words of the J lists). Read from the code by work/28/G3/scripts/jwords.mjs, never retyped.",
+      "batch": "B26 G3",
+      "note": "Whose ground energy lands: the {Period} of landing_clause, by the period of the page. Whose ground energy lands: the {Period} of landing_clause, by the period of the page. Whose ground energy lands: the {Period} of landing_clause, by the period of the page."
+    },
+    {
+      "field": "ahead",
+      "variable": "code.almanacResolve.ahead",
+      "forms": [
+        "article.an",
+        "article.a"
+      ],
+      "adopted_from": "app code, the words as the app held them at commit 29903c08 (9 December 2026): components/dashboard/almanac/almanacResolve.js:189",
+      "date": "2026-12-09",
+      "ruling": "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 batch G3 (work/21/PLAN.md section 10: the words of the J lists). Read from the code by work/28/G3/scripts/jwords.mjs, never retyped.",
+      "batch": "B26 G3",
+      "note": "article: the {A} of year, An before an element name that opens with a vowel, else A."
+    },
+    {
+      "field": "land_head",
+      "variable": "code.AlmanacMonthB1.landHead",
+      "forms": [
+        "aria_tail"
+      ],
+      "adopted_from": "app code, the words as the app held them at commit 29903c08 (9 December 2026): components/dashboard/almanac/AlmanacMonthB1.jsx:163",
+      "date": "2026-12-09",
+      "ruling": "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 batch G3 (work/21/PLAN.md section 10: the words of the J lists). Read from the code by work/28/G3/scripts/jwords.mjs, never retyped.",
+      "batch": "B26 G3",
+      "note": "aria_tail: what the label of the month tile says after the head (read by a screen reader only)."
     }
   ]
 }

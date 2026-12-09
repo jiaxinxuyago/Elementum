@@ -23632,6 +23632,14 @@
               "flags": []
             },
             {
+              "var": "code.almanacResolve.who",
+              "type": "text.template",
+              "axis": "TEMPLATED",
+              "count": 1,
+              "flags": [],
+              "when": "slot: whose energy lands, by the period of the page"
+            },
+            {
               "var": "code.chaptersResolve.LAND_VERB",
               "type": "text.vocab",
               "axis": "EVENT_KIND",
@@ -26345,6 +26353,14 @@
               "axis": "TEMPLATED",
               "count": 1,
               "flags": []
+            },
+            {
+              "var": "code.almanacResolve.who",
+              "type": "text.template",
+              "axis": "TEMPLATED",
+              "count": 1,
+              "flags": [],
+              "when": "slot: whose energy lands, by the period of the page"
             },
             {
               "var": "code.chaptersResolve.LAND_VERB",

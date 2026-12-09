@@ -128,7 +128,7 @@ function groundLine(r) {
   return { ...u, text: u.text.replace(/\{g\}/g, elWord(e.gel)).replace(/\{e\}/g, elWord(e.el)) };
 }
 function landing(ctx, r, hor) {
-  const L = r.lead; const who = { day: "The day's", month: "The month's", year: "The year's" }[hor];
+  const L = r.lead; const who = words('code.almanacResolve.who', 'one', hor);
   if (L.gate) {
     const seat = ctx.gates[L.gate];
     const clause = words('code.almanacResolve.landing_clause', 'one', '-', '-', { values: { Period: who, ground: elWord(r.energy.gel), verb: landVerb(L.kind), seat: elWord(seat.el), gate: GATES[L.gate], life: GATE_LIFE[L.gate] } });
@@ -234,7 +234,7 @@ export function resolveAlmanac(chart, opts = {}) {
   const nextYear = readPeriod(ctx, periodOf('year', (() => { const t = atNoon(p.end); t.setDate(t.getDate() + 1); return isoDay(t); })()));
   const aheadLine = (form, values) => words('code.almanacResolve.ahead', 'one', form, '-', { values });
   const nextEl = elWord(nextYear.energy.el);
-  ahead.push({ when: nextYear.period.start, el: nextYear.energy.el, text: aheadLine('year', { A: /^[AEIOU]/.test(nextEl) ? 'An' : 'A', element: nextEl }) });
+  ahead.push({ when: nextYear.period.start, el: nextYear.energy.el, text: aheadLine('year', { A: aheadLine(/^[AEIOU]/.test(nextEl) ? 'article.an' : 'article.a'), element: nextEl }) });
   // every gate still ahead, the Month Gate at 16 included (owner ALM-9 A, 2026-12-01)
   for (const g of [['month', 16], ['day', 35], ['hour', 48]]) if (ctx.birthYear && r.age < g[1]) ahead.push({ when: String(ctx.birthYear + g[1]), gate: g[0], text: aheadLine('gate', { gate: GATES[g[0]], age: g[1] }) });
   const nextDec = ctx.luck.find((l) => l.startYear > p.baziYear); if (nextDec) ahead.push({ when: String(nextDec.startYear), el: STEM_ELEM[nextDec.stem], text: aheadLine('decade', { age: nextDec.startAge }) });

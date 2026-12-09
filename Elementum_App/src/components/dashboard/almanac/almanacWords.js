@@ -37,12 +37,16 @@ export const seasonMonthLine = (slots) => frame('code.AlmanacViews.season_month_
 /** The line that names the other parts of life. */
 export const alsoTouched = (names) => frame('code.AlmanacViews.also_touched', 'also', { names: names.map(domainWord).join(', ') });
 export const quietParts = (names) => frame('code.AlmanacViews.also_touched', 'quiet', { names: names.map(domainWord).join(', ') });
-export const allQuiet = (when) => frame('code.AlmanacViews.also_touched', 'all_quiet', { when });
+/** The word for a period inside a line: today, this month, this year. */
+export const whenWord = (hor) => unit('code.AlmanacViews.also_touched', 'one', `when.${hor}`);
+export const allQuiet = (hor) => frame('code.AlmanacViews.also_touched', 'all_quiet', { when: whenWord(hor) });
 /** The Void day line. */
 export const voidLine = () => frame('code.AlmanacDayB1.void_line', '-');
 /** The head of the day's condition: the measure that runs highest and the one lowest, or even. */
 export const conditionHead = (top, low) => (top.level === low.level ? frame('code.AlmanacDayB1.condition_head', 'even') : frame('code.AlmanacDayB1.condition_head', 'top_low', { top: top.label, low: low.label }));
 /** The head of where a month lands: its two heaviest parts, one, or none. */
+/** What the label of the month tile says after the head. */
+export const landTail = () => frame('code.AlmanacMonthB1.landHead', 'aria_tail');
 export const landHead = (lead) => (lead.length === 2 ? frame('code.AlmanacMonthB1.landHead', 'pair', { first: domainWord(lead[0]), second: domainWord(lead[1]) }) : lead.length === 1 ? frame('code.AlmanacMonthB1.landHead', 'one', { part: domainWord(lead[0]) }) : frame('code.AlmanacMonthB1.landHead', 'none'));
 /** The Advisor lock of the year page. `year` is the year's name as it stands inside a sentence. */
 export const lockWholeYear = (year) => frame('code.AlmanacYearB2.lock_whole_year', '-', { year });
@@ -51,7 +55,18 @@ export const relationRow = (el, fn) => frame('tpl_relation_row · pattern', '-',
 /** Where a day measure stands: a level of five, or the end a style leans to. */
 export const standWord = (b) => unit('code.MetricBars.stand_words', String(b.level), b.kind === 'style' ? 'style' : 'trait', '-', { values: { end: b.kind === 'style' ? (b.level < 3 ? b.ends[0] : b.ends[1]) : undefined } });
 /** The note under the Codex door of an Almanac page, by the Codex key the door opens. The map's member is the Codex entry. */
-const CODEX_ENTRY = { clashescombos: 'Clashes & Combinations', voidbranch: 'Void & Empty Branch', fiveelements: 'The Five Elements', luckcycles: 'Life Chapters' };
-export const codexNote = (key) => (CODEX_ENTRY[key] ? unit('code.AlmanacViews.CODEX_NOTE', CODEX_ENTRY[key]) : null);
+const CODEX_ENTRY = { clashescombos: 'Clashes & Combinations', voidbranch: 'Void & Empty Branch', fiveelements: 'The Five Elements', luckcycles: 'Life Chapters', tengods: 'The Council' };
+export const codexNote = (key) => (CODEX_ENTRY[key] ? unit('code.AlmanacViews.CODEX_NOTE', CODEX_ENTRY[key]) : null) ?? unit('code.AlmanacViews.CODEX_NOTE', 'door', 'fallback');
+/** The label of the Codex door. */
+export const codexDoorLabel = () => unit('code.AlmanacViews.CODEX_NOTE', 'door', 'label');
+/** The label a screen reader reads on the stroke of a part of life: with the part's name, or the cue and weight alone. */
+export const cueLabel = (r, named = true) => unit('code.AlmanacViews.CUE', 'label', named ? 'part' : 'bare', '-', { values: { domain: domainWord(r.domain), cue: CUE[r.dir], n: r.lvl } });
+/** What the label adds when the stroke opens a page. */
+export const cueReadTail = () => unit('code.AlmanacViews.CUE', 'label', 'read');
+/** The frames around the animal of a year: the year's name, the title of the zodiac tile, the line of a year not yet written. */
+const animalFrame = (form, element, animal) => unit('code.yearSign.YEAR_ANIMAL', 'frame', form, '-', { values: { element: elWord(element), animal } });
+export const yearNameOf = (element, animal) => animalFrame('year', element, animal);
+export const theAnimal = (animal) => animalFrame('animal', undefined, animal);
+export const yearUnwritten = (element, animal) => animalFrame('unwritten', element, animal);
 
 export { fill };
