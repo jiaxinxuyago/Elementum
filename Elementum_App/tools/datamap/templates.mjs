@@ -379,6 +379,9 @@ function slotsOf(v, axis, ctx, frozen = null) {
     if (!hit || !hit.member) unsorted++
     placed.push({ l, sign, member: hit ? hit.member : null, heads: hit ? hit.heads : null, words: withItems(rest, l.items).join('.'), residue: withItems(hit ? hit.rest : rest, l.items).join('.') })
   }
+  // A word the record names beside the axis must be used: a station line sits on it (round 4 check, should fix 5).
+  // A beside word with no line is a slip of the record, or a station key renamed away from it, and nothing else names it.
+  if (!frozen) for (const w of Object.keys(beside)) if (!placed.some((p) => p.member === w)) throw new Error(`${v.id}: members_beside_axis names "${w}", and no line of the station sits on it (no key under ${(v.source && v.source.key) || 'its key'} starts with ${w}). Take the word out of the record, or give the line its key.`)
   // a key that heads several members: the one member among them with no line of its own reads it
   for (const p of placed) {
     if (p.member || !p.heads) continue
@@ -414,6 +417,9 @@ function slotsOf(v, axis, ctx, frozen = null) {
   // and on the cells with no line. Where every cell with no line is such a line, each is an empty slot that says
   // why. Where some cells are cut as well, the map cannot tell which is which, and each row says how many.
   const missing = open ? 0 : Math.max(0, v.written + (v.written_unreachable || 0) - counted.length)
+  // A record that names members beside the axis has no product of cells to hold its count to (the loader lets its units
+  // pass the product), so its count is held to the station: the map may not count a line the station does not hold.
+  if (!frozen && Object.keys(beside).length && missing > 0) throw new Error(`${v.id}: the map counts ${v.written + (v.written_unreachable || 0)} written lines (written ${v.written}, out of reach ${v.written_unreachable || 0}) and the station holds ${counted.length}. A record with members_beside_axis is held to the station's count: set units and written to what the station holds, or write the ${missing} missing ${missing === 1 ? 'line' : 'lines'}.`)
   const missingWhy = 'The map counts this line as written, and the station does not hold it. The line was deleted or renamed in the station, or the map is ahead of the station.'
   const amongWhy = (w) => `${missing} ${missing === 1 ? 'line' : 'lines'} the map counts as written ${missing === 1 ? 'is' : 'are'} not in the station, among the cells with no line of this variable. The map does not name which. ${w}`
 
