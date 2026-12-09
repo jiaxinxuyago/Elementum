@@ -2,7 +2,7 @@
 
 > **A generated companion of [REA_03](REA_03_Reading_Generation_Schema.md), the data variable map.** This file is written whole by `Elementum_App/tools/build-data-var-map.mjs` from `Reading/Database/datamap/pages.json`. Never edit it: change the source and run the tool. REA_03 holds the law, the flags, the totals, the axis catalogue, the variables, the obsolete list and the index of these pages (M5). The pages are a file of their own so that each document stays small enough for github.com to render.
 
-<!-- Made from Reading/Database/datamap/ (source hash 8dbf7c839e08). -->
+<!-- Made from Reading/Database/datamap/ (source hash b585bcb2169d). -->
 
 139 pages and 1,083 fields, by area, then in the order of the source. A page id names a page template, not a numbered page: a reading whose page count changes with the chart is one template for each kind of page.
 
@@ -1035,7 +1035,7 @@ Reading page · Free, Seeker, Advisor · 11 fields · component `EnergyPages`.
 | When it comes and when it returns: note line - derived.age - no axis | derived | Free |   | fills the start ages |
 | When it comes and when it returns: note line - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Free |   | fills the element |
 
-Fixed, the same for every reader: 7 interface labels, 2 icons, 1 picture, 0 marks.
+Fixed, the same for every reader: 3 interface labels, 2 icons, 1 picture, 0 marks.
 
 <a id="reading-share"></a>
 
@@ -1257,7 +1257,7 @@ Reading page · Advisor · 6 fields · component `BlueprintPage`.
 | Seen: persona label - GOD.persona_name - GOD × 10 | text.vocab | Advisor |   |   |
 | Seen: line - tpl_depth · GOD · seen - GOD·SEEN_KIND × 20 | text.reading | Advisor |   |   |
 
-Fixed, the same for every reader: 13 interface labels, 2 icons, 1 picture, 0 marks.
+Fixed, the same for every reader: 7 interface labels, 2 icons, 1 picture, 0 marks.
 
 <a id="guidance-blueprint-structure"></a>
 
@@ -1288,7 +1288,7 @@ Reading page · Advisor · 8 fields · component `BlueprintPage`.
 | What protects it - code.depthResolve.WHEN - TEMPLATED × 1 | text.vocab | Advisor |   | fills the slot {when} |
 | What protects it - GOD.persona_name - GOD × 10 | text.vocab | Advisor |   | fills the slot for a persona |
 
-Fixed, the same for every reader: 16 interface labels, 2 icons, 1 picture, 0 marks.
+Fixed, the same for every reader: 10 interface labels, 2 icons, 1 picture, 0 marks.
 
 <a id="guidance-blueprint-unseen"></a>
 
@@ -1309,7 +1309,7 @@ Reading page · Advisor · 7 fields · component `BlueprintPage`.
 | Unseen: line - tpl_depth · GOD · seen - GOD·SEEN_KIND × 20 | text.reading | Advisor |   |   |
 | Seen and unseen closing line - tpl_depth · TEMPLATED · seen - TEMPLATED × 1 | text.reading | Advisor |   |   |
 
-Fixed, the same for every reader: 13 interface labels, 2 icons, 1 picture, 0 marks.
+Fixed, the same for every reader: 7 interface labels, 2 icons, 1 picture, 0 marks.
 
 <a id="guidance-chapters-board"></a>
 
@@ -1932,7 +1932,7 @@ Note: Free and Seeker: the last page when the locks do not fit under the last gu
 | Next card: headline of Your energy blueprint - code.chartDepth.STRUCTURE_NAME - STRUCTURE × 11 | text.vocab | Free |   |   |
 | Next card: headline of Your energy blueprint - code.depthResolve.blueprint_title - TEMPLATED × 1 | text.template | Free |   | the frame of the title: the article and the dot before the Chinese name |
 
-Fixed, the same for every reader: 9 interface labels, 3 icons, 2 pictures, 0 marks.
+Fixed, the same for every reader: 8 interface labels, 3 icons, 2 pictures, 0 marks.
 
 <a id="guidance-stars-guests"></a>
 
@@ -3429,7 +3429,7 @@ Note: Ruling 25: the eight fields the census read as labels are data. The result
 | Add this hour button - code.ChartResonanceScreen.result_templates - TEMPLATED × 1 | text.template | Free |   |
 | Eyebrow - code.ChartResonanceScreen.result_templates - TEMPLATED × 1 | text.template | Free |   |
 
-Fixed, the same for every reader: 3 interface labels, 1 icon, 0 pictures, 0 marks.
+Fixed, the same for every reader: 1 interface label, 1 icon, 0 pictures, 0 marks.
 
 <a id="profile-recovery"></a>
 

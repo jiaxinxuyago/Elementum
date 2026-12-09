@@ -10162,11 +10162,7 @@
       "fixed": {
         "labels": [
           "The mechanism",
-          "When it comes",
-          "When it returns",
-          "Age",
           "The end of this section",
-          "ACROSS YOUR CHART",
           "· THE ENERGY"
         ],
         "icons": [
@@ -12569,14 +12565,8 @@
           "YOUR READING · ENERGY BLUEPRINT",
           "GUIDANCE · ENERGY BLUEPRINT",
           "3 · Seen",
-          "Year",
-          "Month",
-          "Day",
-          "Hour",
-          "in plain view",
           "?",
           "you",
-          "inside",
           "In plain view.",
           "Tap to go on"
         ],
@@ -12889,15 +12879,9 @@
           "YOUR READING · ENERGY BLUEPRINT",
           "GUIDANCE · ENERGY BLUEPRINT",
           "1 · Your structure",
-          "Year",
-          "Month",
-          "Day",
-          "Hour",
-          "in plain view",
           "?",
           "shows here",
           "you",
-          "inside",
           "strongest seat",
           "Hidden in your strongest seat",
           "why · the revealed-stem rule",
@@ -13112,14 +13096,8 @@
           "YOUR READING · ENERGY BLUEPRINT",
           "GUIDANCE · ENERGY BLUEPRINT",
           "3 · Unseen",
-          "Year",
-          "Month",
-          "Day",
-          "Hour",
-          "in plain view",
           "?",
           "you",
-          "inside",
           "Inside.",
           "Tap to go on"
         ],
@@ -19927,7 +19905,6 @@
         "labels": [
           "YOUR READING · STARS",
           "GUIDANCE · STARS",
-          "Every guest’s reading, and the guests your decades bring, open with Seeker.",
           "Open with Advisor",
           "Open with Seeker",
           "典",
@@ -35307,9 +35284,7 @@
       ],
       "fixed": {
         "labels": [
-          "Back",
-          "also resonant · {branch} {clock window}",
-          "Add this hour to my chart →"
+          "Back"
         ],
         "icons": [
           "ico-chev-l"
