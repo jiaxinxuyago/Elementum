@@ -42,7 +42,7 @@ import { MERGE_V1 } from './mergeFlag.js';
 import { resolveDayMasterReading } from '../reading/readingResolve.js';
 import { resolvePositions } from '../reading/positionsResolve.js';
 import { resolveDomains } from '../reading/domainsResolve.js';
-import { DOMAINS_CONTENT } from '../../content/domains.js';
+const DOMAINS_CONTENT = null; // the two domain resolvers read the content file and not this argument (B26 G2), so content/domains.js is no longer imported (B26 G5, PLAN J1)
 import { DomainsHub, DomainPage, DomainTiles } from './DomainsViews.jsx';
 import GuidanceHub from './GuidanceHub.jsx';
 import { DepthBeats, DomainsHubPage, DomainReadingPage, ChaptersPage, StarsPage, BlueprintPage } from './DepthViews.jsx';
