@@ -1,0 +1,19 @@
+head 37779ec779c6963d22bc94f499f22019343c0a18 09:06:29
+eslint exit 0 :  ✖ 91 problems (0 errors, 91 warnings)   0 errors and 1 warning potentially fixable with the `--fix` option.  
+npm run check exit 0 09:09:38
+status after check: 0 lines
+map step 1 exit 0 :   wrote 0, unchanged 1422. Writers: docs 3, xlsx 1, dev 1, station 1415   documents: REA_03_Reading_Generation_Schema.md 399 KB, REA_01_Archetype_System.md 34 KB, REA_03A_Data_Variable_Map_Pages.md 280 KB (limit 450 KB each) 
+twin exit 0 : ✓ 298 variable records (json + md), the map block in 105 pivots and 00_INDEX.md in /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/chkW1/p7/Reading/Database/templates/by_variable ✓ 360 placeholder templates, one for each variable, in the folder of its axis under /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/chkW1/p7/Reading/Database/templates/by_axis/json 
+map step 3 exit 0 :   wrote 0, unchanged 1422. Writers: docs 3, xlsx 1, dev 1, station 1415   documents: REA_03_Reading_Generation_Schema.md 399 KB, REA_01_Archetype_System.md 34 KB, REA_03A_Data_Variable_Map_Pages.md 280 KB (limit 450 KB each) 
+map --check exit 0 :   812 generated files agree with the source. Writers: docs 3, xlsx 1, dev 1, station 1415   610 files that repeat station text were not compared (the twin tool writes them again on its next run) 
+content --check exit 0 : reading-content.json, its dev only part and its early slice are current (8733 units of 283 variables in two files: 7409 units in reading-content.json (1.26 MB, 1.06 MB compact), 1324 dev only units of 69 variables in reading-content.dev.json (0.40 MB compact); early slice 60 units, 7.9 KB). 
+md --check exit 0 : The md twins agree with the station: 284 twins, 8804 editable words, the sync base is current, every generated file is as a tool wrote it, and every copy in code of a word written from an md twin that can be read at its place holds it. 
+lock --check exit 0 : Every locked word is as moved from code (466 words). 
+status after map steps: 0 lines
+npm run build (live) exit 0 09:09:57
+dev markers in live dist: 0 files of 334
+live dist against W1/dist_w2_live: 0 diff lines, 334 files
+npm run build (dev) exit 0 09:10:01
+dev dist against W1/dist_w2_dev: 0 diff lines, 339 files
+status at the end: 0 lines
+done 09:10:01

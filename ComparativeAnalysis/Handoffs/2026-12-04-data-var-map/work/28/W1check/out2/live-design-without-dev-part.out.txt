@@ -1,0 +1,16 @@
+main 08cbdb88, L0 c5ebc96f, the mend 37779ec7. The mend's modules are loaded with the dev only part NOT joined (as the live build stands).
+== G1 exports
+dumped 72 exports of 15 modules to ex.main.json (908832 bytes)
+dumped 72 exports of 15 modules to ex.p7.json (908832 bytes)
+72 exports of 15 modules: 72 deep-equal to main, 0 differ
+== G1 resolvers, the live design (DP2 off)
+resolver outputs of 27 cases (DP2 false) -> rs.main.json (9760839 bytes). Calls that threw: none
+resolver outputs of 27 cases (DP2 false) -> rs.p7.json (9760839 bytes). Calls that threw: none
+byte for byte main's
+== G2 values (117 cases)
+117 cases, 6 modules -> v.l0.json (86969550 bytes)
+117 cases, 6 modules -> v.p7.json (86969550 bytes)
+cases: 117. Leaves compared: 1439844. Station keys the charts reached: 1857 (0 read a draft line).
+whole dumps byte for byte the same: true
+PASS: 0 differences
+== G3 values (the year reading is dev only: its lines must differ here, and nothing else)

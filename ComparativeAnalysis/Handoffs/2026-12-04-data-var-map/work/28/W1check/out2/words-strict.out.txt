@@ -1,0 +1,50 @@
+main's live dist: 33 code files parsed, 17457 strings, 2271 templates and rows of pieces
+
+reading-content.json: 7409 units. exact 7130, absent 164, template 76, parts 33, inside 5, inside a longer word 1
+     70  absent | POSITION.term
+     70  absent | POSITION.term_zh
+      3  absent | code.AlmanacViews.season_month_line
+      2  absent | code.CodexScreen.ref
+      2  absent | code.DepthViews.seatHead
+      2  absent | code.DomainsViews.claim
+      6  absent | code.compatMetrics.facts
+      4  absent | code.depthResolve.domain_intro
+      4  absent | code.depthResolve.stars_claim
+      1  absent | tpl_hour_chip · pattern
+      1  inside a longer word | code.AlmanacViews.CUE
+      1  parts | code.AlmanacViews.energy_row
+      1  parts | code.ChaptersViews.year_head
+      4  parts | code.CodexScreen.ref
+      1  parts | code.DepthViews.domain_frames
+      4  parts | code.EnergyJourney.RelationMark
+      2  parts | code.V5Views.AcrossChart
+      4  parts | code.chaptersResolve.claim
+      1  parts | code.chaptersResolve.decade_label
+      1  parts | code.compatMetrics.facts
+      4  parts | code.depthResolve.bond_label
+      3  parts | code.depthResolve.domain_intro
+      1  parts | code.depthResolve.period_label
+      1  parts | code.depthResolve.seat_meta
+      3  parts | code.depthResolve.star_where
+      2  parts | code.journeyData.words_sheet
+
+reading-content.dev.json: 1324 units. absent 1272, exact 25, inside 20, inside a longer word 5, template 2
+      5  exact | code.CompatB1.TIE
+      1  exact | code.CompatB1.WHERE
+      1  exact | code.dayMetrics.labels
+      9  exact | code.yearReactions.REACTION_ID
+      4  exact | tpl_year · hexname
+      5  exact | tpl_year · title.domain
+      1  inside a longer word | code.dayMetrics.STAGE_EN
+      2  inside a longer word | code.dayMetrics.labels
+      2  inside a longer word | tpl_year · hexname
+      2  inside | code.CompatB1.TIE
+      2  inside | code.dayMetrics.STAGE_EN
+      1  inside | code.dayMetrics.facts
+      1  inside | code.yearReactions.REACTION_ID
+      9  inside | tpl_year · hexname
+      2  inside | tpl_year · title.domain
+      1  inside | tpl_year · title.land
+      1  inside | tpl_year · title.star
+      1  inside | tpl_year · title.world
+      2  template | code.AlmanacMonthB1.landHead

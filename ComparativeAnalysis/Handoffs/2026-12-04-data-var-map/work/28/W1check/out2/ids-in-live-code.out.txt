@@ -1,0 +1,39 @@
+the dev part: 69 variables. Named by the live dist's code: 2 (2 units). Named by no code of it: 67 (1322 units)
+    NAMED  code.AlmanacViews.CODEX_NOTE (1 units): AlmanacViews
+    NAMED  code.yearSign.YEAR_ANIMAL (1 units): yearSign
+the live part: 217 variables. Named by the live dist's code: 184 (6861 units). Named by no code of it: 33 (548 units)
+  not named by the live code (no reader the live build kept):
+      140  STEM.gifts
+      140  STEM.shadows
+        6  code.BlueprintFigures.TIE_ZH
+        3  code.ChaptersViews.year_head
+        1  code.ChaptersViews.years_lock
+       36  code.ChartResonanceScreen.HOURS
+       15  code.ChartResonanceScreen.ROUNDS
+        3  code.ChartResonanceScreen.confNote
+        2  code.ChartResonanceScreen.result_templates
+       40  code.CodexScreen.ENTRIES
+       10  code.CodexScreen.ref
+       11  code.DepthViews.domain_frames
+        3  code.DepthViews.seatHead
+        1  code.DepthViews.stars_years_lock
+        2  code.DomainsViews.claim
+        5  code.EnergyJourney.RelationMark
+        1  code.JourneyStage.v5Next
+       10  code.MetricBars.stand_words
+        2  code.ProfileScreen.energy_current
+        1  code.RunSequence.body_mind_line
+        9  code.V5Views.AcrossChart
+        8  code.almanac.BOND_KIND
+       22  code.chartDepth.STRUCTURE_NAME
+       14  code.compatMetrics.TIE_WORD
+       35  code.compatMetrics.facts
+       11  code.compatMetrics.labels
+        4  tpl_almanac · PUSH · clash
+        5  tpl_almanac · PUSH · mark
+        4  tpl_almanac · PUSH · punish
+        1  tpl_almanac · PUSH · return
+        1  tpl_almanac · PUSH · turned
+        1  tpl_hour_chip · pattern
+        1  tpl_relation_row · pattern
+template starts read from the source: STEM. | tpl_almanac · ENERGY ·  | tpl_almanac · TEMPLATED ·  | tpl_depth · GOD ·  | tpl_depth · TEMPLATED ·  | tpl_domains ·  | tpl_ladder ·  | tpl_year · 
