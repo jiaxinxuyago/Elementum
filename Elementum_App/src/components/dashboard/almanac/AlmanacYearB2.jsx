@@ -41,10 +41,11 @@ import '../../shared/paperPage.css';
 import './almanacYearB2.css';
 import { viewTurn } from '../../shared/viewTurn.js';
 import { unit } from '../../../content/readingContentLoader.js';
-import { elWord, fnWord, domainWord, alsoTouched, quietParts, lockWholeYear, codexNote, codexDoorLabel, cueLabel, cueReadTail, yearNameOf, theAnimal, yearUnwritten } from './almanacWords.js';
+import { fillParts, yearNameParts, elWord, fnWord, domainWord, alsoTouched, quietParts, lockWholeYear, codexNote, codexDoorLabel, cueLabel, cueReadTail, theAnimal, yearUnwritten } from './almanacWords.js';
 
 // "{El} is your {Fn}", the relation row: the station's sentence (tpl_relation_row · pattern), read from the content file
-const relationRow = (el, fn) => unit('tpl_relation_row · pattern', 'one', '-', '-', { values: { El: elWord(el), Fn: fnWord(fn) } });
+// (as pieces: the element, the words between, the function, one text node each as the typed JSX gave)
+const relationRow = (el, fn) => fillParts(unit('tpl_relation_row · pattern', 'one'), { El: elWord(el), Fn: fnWord(fn) });
 
 // the six parts of life the owner named (YC2). Growth and Social are read on the page when the year has words for them.
 const SIX = ['Career', 'Wealth', 'Love', 'Family', 'Health', 'Mind'];
@@ -346,8 +347,8 @@ function YearUnwritten({ kit, sign, m, art, tabs, which, onPick, onLocked, onBac
         <div className="alp-sec">
           {art.src ? <img className="paper-art yc-art" src={art.src} alt="" /> : null}
           <span className="paper-ey">{fmt(sign.start)} {sign.start.slice(0, 4)} to {fmt(sign.end)} {sign.end.slice(0, 4)}</span>
-          <h1 className="paper-h">{yearNameOf(sign.element, sign.animal)}</h1>
-          <span className="yc-pfn"><Dot el={sign.element} size={30} />{m ? relationRow(m.energy.el, m.energy.fn) : null}</span>
+          <h1 className="paper-h">{yearNameParts(sign.element, sign.animal)}</h1>
+          <span className="yc-pfn"><Dot el={sign.element} size={30} />{m ? relationRow(m.energy.el, m.energy.fn).join('') : null}</span>
           <p className="paper-p">{yearUnwritten(sign.element, sign.animal)}</p>
         </div>
       </section>

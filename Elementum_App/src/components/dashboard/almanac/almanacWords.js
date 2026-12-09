@@ -27,21 +27,31 @@ export const cueWord = (dir) => unit('code.AlmanacViews.CUE', String(dir ?? ''))
 const CUE_STATES = ['quiet', 'open', 'tested', 'mixed'];
 export const CUE = Object.freeze(Object.fromEntries(CUE_STATES.map((d) => [d, cueWord(d)])));
 
+// A filled line as the pieces a page prints one after another: the words between the fill-ins, and each value. React
+// makes one text node of each piece, as the JSX did when the sentence was typed in it with its values between braces.
+// The browser shapes each text node on its own, so the same pieces give the same pixels.
+export const fillParts = (text, values = {}) => String(text ?? '').split(/(\{[^{}]+\})/).map((s) => { const m = /^\{([^{}]+)\}$/.exec(s); return m && values[m[1]] != null ? String(values[m[1]]) : s; }).filter((s) => s !== '');
+const headAndRest = (parts) => (parts.length > 1 ? [parts[0], parts.slice(1).join('')] : parts);
+
 /** A frame of TEMPLATED/tpl_almanac.json that is a key of its own beside the units, filled. */
 const frame = (variable, form, values) => unit(variable, 'one', form, '-', values ? { values } : undefined);
 
 /** The energy row: what the reader does with the energy, the head over a matching ground, the ground row. */
 export const energyDoes = (sign) => unit('code.AlmanacViews.energy_row', sign > 0 ? 'grow' : sign < 0 ? 'release' : 'keep');
-export const energyHead = (e) => (e.ground === 'matches' ? unit('code.AlmanacViews.energy_row', 'row', 'over', '-', { values: { el: elWord(e.el), gel: elWord(e.gel) } }) : elWord(e.el));
-export const energyUnder = (e) => unit('code.AlmanacViews.energy_row', 'row', 'under', '-', { values: { gel: elWord(e.gel) } });
-/** The season card of a month: its elements, then whether the month brings them. */
-export const seasonMonthLine = (slots) => frame('code.AlmanacViews.season_month_line', slots.some((x) => x.state === 'met') ? 'brings' : slots.some((x) => x.state === 'trace') ? 'trace' : 'none', { elements: slots.map((x) => elWord(x.el)).join(' and ') });
+// Both heads come back as pieces (the element, then the rest of the line), to be printed as children of one tag.
+export const energyHead = (e) => (e.ground === 'matches' ? headAndRest(fillParts(unit('code.AlmanacViews.energy_row', 'row', 'over'), { el: elWord(e.el), gel: elWord(e.gel) })) : [elWord(e.el)]);
+export const energyUnder = (e) => headAndRest(fillParts(unit('code.AlmanacViews.energy_row', 'row', 'under'), { gel: elWord(e.gel) }));
+/** The season card of a month: its elements, then whether the month brings them. As pieces: the elements, the full stop with its space, the sentence. */
+export const seasonMonthLine = (slots) => {
+  const [names, rest = ''] = headAndRest(fillParts(unit('code.AlmanacViews.season_month_line', 'one', slots.some((x) => x.state === 'met') ? 'brings' : slots.some((x) => x.state === 'trace') ? 'trace' : 'none'), { elements: slots.map((x) => elWord(x.el)).join(' and ') }));
+  return (rest.startsWith('. ') ? [names, '. ', rest.slice(2)] : [names, rest]).filter((s) => s !== '');
+};
 /** The line that names the other parts of life. */
 export const alsoTouched = (names) => frame('code.AlmanacViews.also_touched', 'also', { names: names.map(domainWord).join(', ') });
 export const quietParts = (names) => frame('code.AlmanacViews.also_touched', 'quiet', { names: names.map(domainWord).join(', ') });
 /** The word for a period inside a line: today, this month, this year. */
 export const whenWord = (hor) => unit('code.AlmanacViews.also_touched', 'one', `when.${hor}`);
-export const allQuiet = (hor) => frame('code.AlmanacViews.also_touched', 'all_quiet', { when: whenWord(hor) });
+export const allQuiet = (hor) => fillParts(unit('code.AlmanacViews.also_touched', 'one', 'all_quiet'), { when: whenWord(hor) });
 /** The Void day line. */
 export const voidLine = () => frame('code.AlmanacDayB1.void_line', '-');
 /** The head of the day's condition: the measure that runs highest and the one lowest, or even. */
@@ -67,6 +77,8 @@ export const cueReadTail = () => unit('code.AlmanacViews.CUE', 'label', 'read');
 const animalFrame = (form, element, animal) => unit('code.yearSign.YEAR_ANIMAL', 'frame', form, '-', { values: { element: elWord(element), animal } });
 export const yearNameOf = (element, animal) => animalFrame('year', element, animal);
 export const theAnimal = (animal) => animalFrame('animal', undefined, animal);
-export const yearUnwritten = (element, animal) => animalFrame('unwritten', element, animal);
+// the two lines of a year not yet written, as pieces (the page prints them as children of one tag)
+export const yearNameParts = (element, animal) => fillParts(unit('code.yearSign.YEAR_ANIMAL', 'frame', 'year'), { element: elWord(element), animal });
+export const yearUnwritten = (element, animal) => fillParts(unit('code.yearSign.YEAR_ANIMAL', 'frame', 'unwritten'), { element: elWord(element), animal });
 
 export { fill };
