@@ -364,6 +364,19 @@ if (refused.length) {
   }
   console.log('  What to do: put the line back as the twin wrote it. A | inside a word is written \\|, and a line break <br>, so that the row stays one row of two cells. A row is never added or removed through the md. Or, if the typed text is not needed, run node tools/build-template-twins.mjs --restore: it keeps a copy of the twin under Reading/Database/_archive/md_restored/ and writes it again from the JSON.');
 }
+// a word of a planned variable (B32): said plainly, each time one is written. It is kept in the station and left out of
+// the content file (tools/build-reading-content.mjs) until the variable's status in the map is live.
+{
+  let planned = new Set();
+  try { planned = new Set(JSON.parse(fs.readFileSync(VARIABLES, 'utf8')).variables.filter((v) => v.status === 'planned').map((v) => v.id)); } catch { /* the map is judged by its own check */ }
+  const idOf = (a) => (a.variable && a.variable.id) || (ix.variableAt(a.it.json, a.key) || {}).id;
+  const ofPlanned = [...filled.map((f) => ({ it: f.it, key: f.key, id: f.variable })), ...applied.filter((a) => a.kind !== 'md to ore').map((a) => ({ it: a.it, key: a.key, id: idOf(a) }))].filter((x) => planned.has(x.id));
+  if (ofPlanned.length) {
+    console.log(`! ${ofPlanned.length} ${ofPlanned.length === 1 ? 'word belongs' : 'words belong'} to a planned variable. ${ofPlanned.length === 1 ? 'It is' : 'They are'} ${DRY ? 'to be ' : ''}kept in the station and ${ofPlanned.length === 1 ? 'its' : 'their'} md twin, and left out of the content file: no screen draws a planned variable, so the app does not show ${ofPlanned.length === 1 ? 'it' : 'them'} yet. ${ofPlanned.length === 1 ? 'It reaches' : 'They reach'} the app when the status of the variable in the map (Reading/Database/datamap/variables.json) becomes live, which whoever builds its screen does:`);
+    for (const x of ofPlanned.slice(0, 40)) console.log(`    ${x.it.rel} ${x.key} (${x.id})`);
+    if (ofPlanned.length > 40) console.log(`    and ${ofPlanned.length - 40} more`);
+  }
+}
 for (const k of keep.keys()) if (!kept.has(k)) console.log(`! --keep ${keep.get(k)} ${k.replace('|', ' ')}: no clash at this twin and key, nothing done.`);
 for (const { it, r } of mdBack) console.log(`${DRY ? 'would put' : 'put'} the JSON word back into by_axis/md/${it.rel} line ${r.line}, ${r.key}.`);
 // the words with a copy in code: named, with each file (until B26 the app reads the copy)

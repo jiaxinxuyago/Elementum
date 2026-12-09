@@ -12,7 +12,11 @@
 // (Reading/Database/templates/by_axis/json). For every text variable it builds the
 // map's slots from the map and the station of today (tools/datamap/templates.mjs,
 // the code that writes the placeholder templates) and follows every slot that
-// points at the station. What it leaves out: __ore, provenance and every field
+// points at the station. A planned variable is left out whole, whatever the station
+// holds for it (B32, the director's ruling of 9 December 2026): the file holds the
+// words the app shows, and a planned variable's words stay in the station and its md
+// twin until its status in the map becomes live, the act of whoever builds its screen.
+// What else it leaves out: __ore, provenance and every field
 // around candidates, the marked slots of __to_write, drafts typed in a placeholder
 // template, words held only in code, numbers, icons and pictures.
 //
@@ -71,10 +75,15 @@ export function buildContent({ root = ROOT } = {}) {
     return docs.get(file);
   };
   const variables = {};
-  const stats = { units: 0, no_member: [], by_slot_name: [], out_of_reach: 0 };
+  const stats = { units: 0, no_member: [], by_slot_name: [], out_of_reach: 0, planned_left_out: 0 };
   const outOfReach = {};
+  const planned = new Set(map.variables.filter((v) => v.status === 'planned').map((v) => v.id));
   for (const f of files) {
     if (!TEXT_TYPES.includes(f.type)) continue;
+    // A planned variable stays out of the file whatever the station holds for it (B32, ruled 9 December 2026): the
+    // owner writes its lines in the md twin, one at a time, and no screen draws it. Its words come in when its record
+    // in variables.json is made live, the act of whoever builds its screen. Partial and dormant variables stay in.
+    if (planned.has(f.variable)) { stats.planned_left_out += (JSON.parse(f.content).slots || []).filter((s) => s.state === 'pointer' && s.at && s.at.kind === 'station').length; continue; }
     const t = JSON.parse(f.content);
     const alts = (t.alternates && t.alternates.names) || [];
     const rows = [];
@@ -158,7 +167,7 @@ if (isMain) {
     console.log(`  ${CONTENT_FILE} was not ${process.argv.includes('--check') ? 'checked further' : 'written'}.`);
     process.exit(1);
   }
-  const say = `${content.counts.units} units of ${content.counts.variables} variables, ${(Buffer.byteLength(text) / 1e6).toFixed(2)} MB`;
+  const say = `${content.counts.units} units of ${content.counts.variables} variables, ${(Buffer.byteLength(text) / 1e6).toFixed(2)} MB${stats.planned_left_out ? `, ${stats.planned_left_out} written ${stats.planned_left_out === 1 ? 'line' : 'lines'} of planned variables left out` : ''}`;
   // a unit the map gives no member, or no cell of its own: the address is no longer clean. The unit is kept in the
   // file, every such unit is named, and the run and --check end with exit 1 (B29: the address stays clean).
   let unclean = 0;

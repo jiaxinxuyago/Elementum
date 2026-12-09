@@ -500,7 +500,7 @@ function recordFile(v, c, st) {
       if (station) {
         L.push(`### Station rows (${num(station.rows.length)})`, '', `The rows of this family in ${tick(`TEMPLATED/${station.file}.json`)}, by station key. This page is a read-only view: the rows are edited in the md twin of that file, [${tick(`TEMPLATED/${station.file}.md`)}](../../by_axis/md/TEMPLATED/${encodeURI(station.file)}.md), and synced with ${tick('node tools/sync-md-to-station.mjs')} (owner Q37).`, '')
         if (station.rows.length) L.push(...table(['Station key', 'Text'], station.rows.map((r) => [tick(r.key), esc(r.text)])), '')
-      } else if (v.status === 'planned' && v.written > 0) L.push(`Written so far: ${num(v.written)} of ${num(v.units)} units, in the station file ("Lives today" above). The other ${num(v.units - v.written)} are to be written, each in its row marked to write of the md twin.`, '')
+      } else if (v.status === 'planned' && v.written > 0) L.push(`Written so far: ${num(v.written)} of ${num(v.units)} units, in the station file ("Lives today" above). They stay out of the content file until the variable is live. The other ${num(v.units - v.written)} are to be written, each in its row marked to write of the md twin.`, '')
       else if (v.status === 'planned') L.push(`Nothing is written yet. All ${num(v.units)} units are to be written.`, '')
       else if (v.type === 'metric') L.push('The engine computes it for each member. Nothing is written.', '')
       else if (v.type === 'derived') L.push('It is worked out from the chart. Nothing is written.', '')
