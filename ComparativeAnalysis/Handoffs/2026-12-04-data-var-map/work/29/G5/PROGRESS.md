@@ -80,3 +80,4 @@ RESUME: if the j1 run is cut, run `bash scratchpad/G5/ssr/run4.sh j1` again (wri
   (7,438 live, 1,335 dev). Content, md, lock checks 0, qa-reading-content 42 checks. Locked words 466 -> 385.
   NOT committed yet. Static render j3 running (scratchpad/G5/ssr/j3.out.txt). RESUME: rerun run4.sh j3 if cut.
 - 18:55 J words committed d69845fb, cites mended (recount no warning). Next: gates and builds.
+RESUME: gates running: bash scratchpad/G5/gates/gates.sh (writes G5/gates/gates.txt, then dists G5/dist_g5_live and dist_g5_dev)
