@@ -16,8 +16,8 @@ import { resolveEnergyChapters } from '../src/components/reading/chaptersResolve
 import { withUnwritten } from '../src/components/reading/stationUnits.js';
 import { resolveStars, resolveBlueprint, resolveDomainView } from '../src/components/reading/depthResolve.js';
 import { resolveDomains } from '../src/components/reading/domainsResolve.js';
-import { DOMAINS_CONTENT } from '../src/content/domains.js';
-import { DEPTH_UNITS } from '../src/content/depth.js';
+import { readingContent } from '../src/content/readingContentLoader.js'; // B26 G6: the generated modules depth.js and domains.js are gone
+import { stationWords } from '../src/components/reading/stationUnits.js';
 import { structureOf, branchBonds, godProfile, flowYears, starsOf, arrivingStars, voidOf, seasonOf } from '../src/engine/depth/index.js';
 
 const CHARTS = {
@@ -265,12 +265,12 @@ const reader = (birth, hu = false) => {
   { const { chart } = reader({ year: 1982, month: 12, day: 14, hour: 10, gender: 'male' }); const se = seasonOf(chart, {});
     eq('R4-16 1982-12-14', 'season needs in order', `${chart.pillars.day.stem}${se.month} ${se.asks.map((a) => `${a.stem}:${a.rank}:${a.state}`).join(' ')}`, '辛子 丙:primary:rooted 壬:primary:shown 戊:secondary:rooted 甲:secondary:absent'); }
   // every past version is a unit the resolver can reach: 15 for the dated lines that end at the Month or Day Gate, 4 for the undated Year and Month lines
-  eq('DOM-6', 'past versions written', String(Object.keys(DEPTH_UNITS).filter((k) => /· bond\.\w+\.(year_month|year_day|month_day|year_month_day)\.lived_past$/.test(k)).length), '19');
+  eq('DOM-6', 'past versions written', String(Object.entries(readingContent.units('tpl_depth · TEMPLATED · bond') || {}).filter(([m, forms]) => /_(year_month|year_day|month_day|year_month_day)$/.test(m) && 'lived.past' in forms).length), '19');
 }
 { // The Domains corrective batch (2026-12-04), re-score rule 6 (person first, owner 2026-12-02; RD-003): the Domains notes are
   // station keys (tpl_domains domain_note.ahead.<Domain>, domain_note.love.before35 / from35), read through resolveDomainView;
   // a missing key reads the note built in code before
-  const notes = (birth, content = DOMAINS_CONTENT) => { const { chart, opts } = reader(birth); return resolveDomains(chart, resolvePositions(chart, false), content, opts).pages
+  const notes = (birth, content = null) => { const { chart, opts } = reader(birth); return resolveDomains(chart, resolvePositions(chart, false), content, opts).pages
     .map((p) => `${p.domain}: ${resolveDomainView(p, chart, content, opts).notes.join(' / ')}`).filter((x) => !x.endsWith(': ')).join(' | '); };
   const golden = { year: 1995, month: 4, day: 29, hour: 18, gender: 'male' }; // aged 31
   eq('DOM corrective golden', 'notes at 31', notes(golden), 'Career: From here your work moves with the rest of your life. | Health: From here your body follows the habits you keep. | Love: What you look for in love is already part of you, and it grows clearer with the years. | Mind: From here your mind follows the questions your life puts to you. | Growth: From here you grow through the choices you make, one year at a time.');
@@ -279,7 +279,7 @@ const reader = (birth, hu = false) => {
   // Domains final pass (2026-12-04), item 7: domain_note.ahead.Love is in the station and carried to the app. No chart reaches
   // it today: Love is ruled by the Day branch seat alone, which is a later seat for every reader under 48, and from 48 the
   // Love page takes love.from35 (domainsResolve.js). These pin both facts, so a change that makes the note reachable is seen.
-  eq('DOM final pass', 'ahead.Love carried', DOMAINS_CONTENT.notes?.ahead?.Love || '', 'From here your love life follows what you learn about yourself.');
+  eq('DOM final pass', 'ahead.Love carried', stationWords('TEMPLATED tpl_domains · domain_note.ahead.Love') || '', 'From here your love life follows what you learn about yourself.');
   eq('DOM final pass golden', 'Love notes at 31', notes(golden).split(' | ').filter((x) => x.startsWith('Love:')).join(''), 'Love: What you look for in love is already part of you, and it grows clearer with the years.');
 }
 { // DM-1 A step 1: below the rungs the energy page follows the amount. R = THE REMEDY, E = THE EDGE, - = held back; * = a state line shows.
@@ -308,8 +308,8 @@ const reader = (birth, hu = false) => {
 { // item 1 (D-001, RD-005): two seats in one gate. D074 (己 born 戌, Wealth): How you are reads the Rival inside the Month
   // Gate, and the joined block read the Steward's beat on the month stem ("counted on regular money") beside it
   const { chart, opts } = reader({ year: 1993, month: 11, day: 4, hour: 21, gender: 'female' });
-  const page = resolveDomains(chart, resolvePositions(chart, false), DOMAINS_CONTENT, opts).pages.find((p) => p.domain === 'Wealth');
-  const joined = (dom7) => resolveDomainView(page, chart, DOMAINS_CONTENT, { ...opts, dom7 }).blocks.filter((b) => b.count > 1).map((b) => b.src).join(' ');
+  const page = resolveDomains(chart, resolvePositions(chart, false), null, opts).pages.find((p) => p.domain === 'Wealth');
+  const joined = (dom7) => resolveDomainView(page, chart, null, { ...opts, dom7 }).blocks.filter((b) => b.count > 1).map((b) => b.src).join(' ');
   eq('DOM-7.1 D074', 'how you are', page.howSrc, 'POSITION jiecai_month_branch · domain_climb.Wealth.recognition');
   eq('DOM-7.1 D074', 'joined block, switch off', joined(false), 'POSITION zhengcai_month_stem · domain_climb.Wealth.lived');
   eq('DOM-7.1 D074', 'joined block, switch on', joined(true), 'POSITION jiecai_month_branch · domain_climb.Wealth.lived');

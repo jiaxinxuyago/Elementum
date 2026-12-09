@@ -42,7 +42,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { loadMap, MapError } from './datamap/load.mjs'
-import { recount, report, writeRecount, StationError } from './datamap/recount.mjs'
+import { recount, report, writeRecount, StationError, readStation } from './datamap/recount.mjs'
 import { compare as compareMembers, compareNoLine, ENGINE_ONLY } from './datamap/members.mjs'
 import { templateWarnings, BEHIND_CURE, PARKED_CURE } from './datamap/templates.mjs'
 
@@ -61,17 +61,11 @@ import { TG_PATTERNS } from '../src/content/tgPatterns.js'
 import { STEM_VARIANTS } from '../src/content/stemVariants.js'
 import { PAIR_CELLS } from '../src/content/pairs.js'
 import { SEASON_TABLE } from '../src/engine/depth/seasonTable.js'
-import { STAR_UNITS } from '../src/content/depthStars.js'
-import { DEPTH_UNITS } from '../src/content/depth.js'
-import { DOMAINS_CONTENT } from '../src/content/domains.js'
 import { decadePole } from '../src/components/reading/domainsResolve.js'
-import { ALMANAC_UNITS } from '../src/content/almanac.js'
-import { ENERGY_CHAPTER_UNITS } from '../src/content/depthChaptersEnergy.js'
 import { NOW_LINE, TYPE_LINE, CODEX_TESTS } from '../src/content/mergedReading.js'
 import { traitLevel, bandOf } from '../src/engine/functionMetrics.js'
 import { FUNCTION_METRICS } from '../src/content/metrics.js'
 import { REACTION_ID } from '../src/engine/almanac/yearReactions.js'
-import { YEAR_UNITS } from '../src/content/year.js'
 import { READING_ICONS } from '../src/icons/readingIcons.js'
 import { dayMetrics } from '../src/engine/dayMetrics.js'
 import { compatMetrics } from '../src/engine/compatMetrics.js'
@@ -83,6 +77,19 @@ import { CHAPTER_ELEMENT, DOMAIN_ELEMENT } from '../src/content/selfReportConten
 import { DRAW_DECKS } from '../src/content/elementalDraw.js'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
+// The unit tables of the station, keyed by station key, read where they are written: TEMPLATED/<file>.json
+// candidates.units (B26 G6, 9 December 2026: the generated modules that copied them into src/content are gone, and
+// the content file keeps each unit by the map's address, not by its key). A station file that is not JSON leaves the
+// tables empty here, and the recount below names the file and fails the check.
+let STATION_TEMPLATED = {}
+try { STATION_TEMPLATED = readStation().templated } catch (e) { if (!(e instanceof StationError)) throw e }
+const unitsOf = (file) => (STATION_TEMPLATED[file] && STATION_TEMPLATED[file].units) || {}
+const STAR_UNITS = unitsOf('tpl_stars')
+const DEPTH_UNITS = unitsOf('tpl_depth')
+const ALMANAC_UNITS = unitsOf('tpl_almanac')
+const ENERGY_CHAPTER_UNITS = unitsOf('tpl_chapters')
+const YEAR_UNITS = unitsOf('tpl_year')
+const DOMAIN_GAPS = ((STATION_TEMPLATED.tpl_domains || {}).templates || {}).domain_gaps || {}
 const SRC = path.resolve(__dirname, '../src')
 const PUBLIC = path.resolve(__dirname, '../public')
 const args = process.argv.slice(2)
@@ -152,14 +159,14 @@ const PROOFS = {
   DAY_MEASURE: ['run', 'engine/dayMetrics.js dayMetrics on the reference chart, its bars', () => dayMetrics(REF(), { date: new Date(Date.UTC(2026, 11, 4, 4)), birthDate: '1995-04-29' }).bars.length],
   PAIR_MEASURE: ['run', 'engine/compatMetrics.js compatMetrics on two reference charts, its bars', () => compatMetrics(REF(), REF2()).bars.length],
   CODEX_ENTRY: ['text', 'components/dashboard/CodexScreen.jsx ENTRIES', () => literal('components/dashboard/CodexScreen.jsx', 'ENTRIES').length],
-  STRENGTH: ['keys', 'content/year.js YEAR_UNITS, react.<reaction>.<function>.<strength>', () => keyParts(YEAR_UNITS, /^react\.[^.]+\.[^.]+\.([^.]+)/)],
-  STRUCTURE_STATUS: ['keys', 'content/depth.js DEPTH_UNITS, STRUCTURE <id> · status.<status>', () => keyParts(DEPTH_UNITS, /^STRUCTURE \S+ · status\.([^.]+)/)],
+  STRENGTH: ['keys', 'TEMPLATED/tpl_year.json units, react.<reaction>.<function>.<strength>', () => keyParts(YEAR_UNITS, /^react\.[^.]+\.[^.]+\.([^.]+)/)],
+  STRUCTURE_STATUS: ['keys', 'TEMPLATED/tpl_depth.json units, STRUCTURE <id> · status.<status>', () => keyParts(DEPTH_UNITS, /^STRUCTURE \S+ · status\.([^.]+)/)],
   // computed
-  ENERGY_STATE: ['keys', 'content/almanac.js ALMANAC_UNITS, ENERGY <function> · day.<state>', () => keyParts(ALMANAC_UNITS, /^ENERGY \S+ · day\.([^.]+)/)],
+  ENERGY_STATE: ['keys', 'TEMPLATED/tpl_almanac.json units, ENERGY <function> · day.<state>', () => keyParts(ALMANAC_UNITS, /^ENERGY \S+ · day\.([^.]+)/)],
   PERIOD_SIDE: ['run', 'components/reading/domainsResolve.js decadePole over every role and condition', () => { const out = new Set(); for (const role of ['core', 'catalyst', 'friction', 'ally', 'missing', undefined]) for (const c of Object.values(CONDITION)) out.add(decadePole('Wood', { Wood: role }, c)); return out.size }],
   DOMAIN_STATE: ['text', 'components/dashboard/almanac/almanacWords.js CUE_STATES', () => literal('components/dashboard/almanac/almanacWords.js', 'CUE_STATES').length],
   LANDING: ['list', 'engine/almanac/index.js KIND by content/positions.js GATES, and none', () => keysOf(KIND).length * keysOf(GATES).length + 1],
-  PILLAR_ECHO: ['keys', 'content/almanac.js ALMANAC_UNITS, tpl_almanac · pillar.<echo>', () => keyParts(ALMANAC_UNITS, / · pillar\.([^.]+)/)],
+  PILLAR_ECHO: ['keys', 'TEMPLATED/tpl_almanac.json units, tpl_almanac · pillar.<echo>', () => keyParts(ALMANAC_UNITS, / · pillar\.([^.]+)/)],
   LEVEL: ['run', 'engine/functionMetrics.js traitLevel over 0 to 100 percent', () => rangeSet(0, 100, 0.5, traitLevel)],
   LEVEL_BAND: ['run', 'engine/functionMetrics.js bandOf over the five levels', () => distinct([1, 2, 3, 4, 5].map(bandOf))],
   THREAD_STAND: ['text', 'components/dashboard/tabs/CompatB1.jsx WHERE, the stands that are named', () => literal('components/dashboard/tabs/CompatB1.jsx', 'WHERE').filter(Boolean).length],
@@ -170,19 +177,19 @@ const PROOFS = {
   BRIDGE: ['list', 'content/ladder.js LADDER.bridge', () => keysOf(LADDER.bridge).length],
   STRENGTH_TEST_OUTCOME: ['list', 'content/mergedReading.js CODEX_TESTS.reason', () => keysOf(CODEX_TESTS.reason).length],
   TEST_RESULT: ['list', 'content/mergedReading.js CODEX_TESTS.season', () => keysOf(CODEX_TESTS.season).length],
-  STRUCTURE_RULE: ['keys', 'content/depth.js DEPTH_UNITS, structure_rule.<rule>', () => keyParts(DEPTH_UNITS, /structure_rule\.([^.]+)/)],
-  BREAKER: ['keys', 'content/depth.js DEPTH_UNITS, STRUCTURE <id> · status.<status>.<breaker>', () => keyParts(DEPTH_UNITS, /^STRUCTURE \S+ · status\.[^.]+\.([^.]+)/)],
-  BREAKER_DETAIL: ['keys', 'content/depth.js DEPTH_UNITS, STRUCTURE <id> · status.<status>.<breaker>.<detail>', () => keyParts(DEPTH_UNITS, /^STRUCTURE \S+ · status\.[^.]+\.[^.]+\.([^.]+)/)],
-  SHOWN: ['keys', 'content/depth.js DEPTH_UNITS, GOD <id> · season_need.<shown>', () => keyParts(DEPTH_UNITS, /^GOD \S+ · season_need\.([^.]+)/)],
-  SEEN_KIND: ['keys', 'content/depth.js DEPTH_UNITS, GOD <id> · seen.<kind>', () => keyParts(DEPTH_UNITS, /^GOD \S+ · seen\.([^.]+)/)],
+  STRUCTURE_RULE: ['keys', 'TEMPLATED/tpl_depth.json units, structure_rule.<rule>', () => keyParts(DEPTH_UNITS, /structure_rule\.([^.]+)/)],
+  BREAKER: ['keys', 'TEMPLATED/tpl_depth.json units, STRUCTURE <id> · status.<status>.<breaker>', () => keyParts(DEPTH_UNITS, /^STRUCTURE \S+ · status\.[^.]+\.([^.]+)/)],
+  BREAKER_DETAIL: ['keys', 'TEMPLATED/tpl_depth.json units, STRUCTURE <id> · status.<status>.<breaker>.<detail>', () => keyParts(DEPTH_UNITS, /^STRUCTURE \S+ · status\.[^.]+\.[^.]+\.([^.]+)/)],
+  SHOWN: ['keys', 'TEMPLATED/tpl_depth.json units, GOD <id> · season_need.<shown>', () => keyParts(DEPTH_UNITS, /^GOD \S+ · season_need\.([^.]+)/)],
+  SEEN_KIND: ['keys', 'TEMPLATED/tpl_depth.json units, GOD <id> · seen.<kind>', () => keyParts(DEPTH_UNITS, /^GOD \S+ · seen\.([^.]+)/)],
   // bond.none_hard.nohour (Domains final pass, 2026-12-04) is the no-hour version of bond.none_hard, not a bond with a gate set
-  GATE_SET: ['keys', 'content/depth.js DEPTH_UNITS, bond.<bond>.<gates>', () => keyParts(DEPTH_UNITS, / · bond\.(?!none_hard\.)[^.]+\.([^.]+)/)],
-  BOND_GATE_SET: ['keys', 'content/depth.js DEPTH_UNITS, the distinct bond.<bond>.<gates>', () => keyParts(DEPTH_UNITS, / · bond\.(?!none_hard\.)([^.]+\.[^.]+)/)],
+  GATE_SET: ['keys', 'TEMPLATED/tpl_depth.json units, bond.<bond>.<gates>', () => keyParts(DEPTH_UNITS, / · bond\.(?!none_hard\.)[^.]+\.([^.]+)/)],
+  BOND_GATE_SET: ['keys', 'TEMPLATED/tpl_depth.json units, the distinct bond.<bond>.<gates>', () => keyParts(DEPTH_UNITS, / · bond\.(?!none_hard\.)([^.]+\.[^.]+)/)],
   YEAR_REACTION: ['list', 'engine/almanac/yearReactions.js REACTION_ID, its distinct values', () => distinct(Object.values(REACTION_ID))],
-  YEAR_REACTION_FAMILY: ['keys', 'content/year.js YEAR_UNITS, the distinct react.<reaction>.<function>', () => keyParts(YEAR_UNITS, /^react\.([^.]+\.[^.]+)/)],
-  MEET_KIND: ['keys', 'content/year.js YEAR_UNITS, meet.<kind>', () => keyParts(YEAR_UNITS, /^meet\.([^.]+)/)],
-  TURN_KIND: ['keys', 'content/year.js YEAR_UNITS, turn.<kind>', () => keyParts(YEAR_UNITS, /^turn\.([^.]+)/)],
-  TURN_KIND_POLE: ['keys', 'content/year.js YEAR_UNITS, the distinct turn.<kind>.<pole>', () => keyParts(YEAR_UNITS, /^turn\.([^.]+\.[^.]+)/)],
+  YEAR_REACTION_FAMILY: ['keys', 'TEMPLATED/tpl_year.json units, the distinct react.<reaction>.<function>', () => keyParts(YEAR_UNITS, /^react\.([^.]+\.[^.]+)/)],
+  MEET_KIND: ['keys', 'TEMPLATED/tpl_year.json units, meet.<kind>', () => keyParts(YEAR_UNITS, /^meet\.([^.]+)/)],
+  TURN_KIND: ['keys', 'TEMPLATED/tpl_year.json units, turn.<kind>', () => keyParts(YEAR_UNITS, /^turn\.([^.]+)/)],
+  TURN_KIND_POLE: ['keys', 'TEMPLATED/tpl_year.json units, the distinct turn.<kind>.<pole>', () => keyParts(YEAR_UNITS, /^turn\.([^.]+\.[^.]+)/)],
   EVENT_KIND: ['list', 'engine/almanac/index.js KIND', () => keysOf(KIND).length],
   LEAD_KIND: ['list', 'engine/almanac/index.js RARITY.day', () => keysOf(RARITY.day).length],
   MARK: ['text', 'engine/almanac/index.js MARK_SCORE', () => keysOf(literal('engine/almanac/index.js', 'MARK_SCORE')).length],
@@ -200,15 +207,15 @@ const PROOFS = {
   WORLD_YEAR: ['text', 'engine/almanac/yearReactions.js WORLD', () => keysOf(literal('engine/almanac/yearReactions.js', 'WORLD')).length],
   SOLAR_TERM: ['list', 'engine/almanac/solarTerms.js TERM_NAMES', () => TERM_NAMES.length],
   PERIOD: ['list', 'engine/almanac/index.js RARITY', () => keysOf(RARITY).length],
-  STAR_ARRIVAL_PERIOD: ['keys', 'content/depthStars.js STAR_UNITS, STAR <id> · arriving.<period>', () => keyParts(STAR_UNITS, /^STAR \S+ · arriving\.([^.]+)/)],
-  LUNAR_SIDE: ['keys', 'content/year.js YEAR_UNITS, lunar.<side>', () => keyParts(YEAR_UNITS, /^lunar\.([^.]+)/)],
+  STAR_ARRIVAL_PERIOD: ['keys', 'TEMPLATED/tpl_stars.json units, STAR <id> · arriving.<period>', () => keyParts(STAR_UNITS, /^STAR \S+ · arriving\.([^.]+)/)],
+  LUNAR_SIDE: ['keys', 'TEMPLATED/tpl_year.json units, lunar.<side>', () => keyParts(YEAR_UNITS, /^lunar\.([^.]+)/)],
   // forms
   TENSE: ['run', 'components/reading/depthResolve.js gateTense over every gate and age', () => { const out = new Set(); for (const g of keysOf(GATES)) for (let a = 0; a < 100; a++) out.add(gateTense(g, a)); return out.size }],
-  HEXAGRAM_LINE: ['keys', 'content/year.js YEAR_UNITS, hex.<n>.<line>', () => keyParts(YEAR_UNITS, /^hex\.\d+\.([^.]+)/)],
-  WORLD_PART: ['keys', 'content/year.js YEAR_UNITS, world.<sign>.<part>', () => keyParts(YEAR_UNITS, /^world\.[^.]+\.([^.]+)/)],
+  HEXAGRAM_LINE: ['keys', 'TEMPLATED/tpl_year.json units, hex.<n>.<line>', () => keyParts(YEAR_UNITS, /^hex\.\d+\.([^.]+)/)],
+  WORLD_PART: ['keys', 'TEMPLATED/tpl_year.json units, world.<sign>.<part>', () => keyParts(YEAR_UNITS, /^world\.[^.]+\.([^.]+)/)],
   TIER: ['list', 'infra/pricing.js TIERS', () => TIERS.length],
   // a and b are the two versions of a day line of the Almanac. c is the third version of a ground line of Life Chapters (2026-12-04)
-  ALTERNATE: ['keys', 'content/almanac.js ALMANAC_UNITS, ENERGY <function> · day.<state>.<a or b>, and content/depthChaptersEnergy.js ENERGY_CHAPTER_UNITS, ground.<relation>.<direction>.<b or c>', () => { const out = new Set(); for (const k of Object.keys(ALMANAC_UNITS)) { const m = /^ENERGY \S+ · day\.[^.]+\.([^.]+)$/.exec(k); if (m) out.add(m[1]) } for (const k of Object.keys(ENERGY_CHAPTER_UNITS)) { const m = / · ground\.[^.]+\.[^.]+(?:\.lived)?\.([a-z])$/.exec(k); if (m) out.add(m[1]) } return out.size }],
+  ALTERNATE: ['keys', 'TEMPLATED/tpl_almanac.json units, ENERGY <function> · day.<state>.<a or b>, and TEMPLATED/tpl_chapters.json units, ground.<relation>.<direction>.<b or c>', () => { const out = new Set(); for (const k of Object.keys(ALMANAC_UNITS)) { const m = /^ENERGY \S+ · day\.[^.]+\.([^.]+)$/.exec(k); if (m) out.add(m[1]) } for (const k of Object.keys(ENERGY_CHAPTER_UNITS)) { const m = / · ground\.[^.]+\.[^.]+(?:\.lived)?\.([a-z])$/.exec(k); if (m) out.add(m[1]) } return out.size }],
   // compounds with a table of their own (a count under the product is proven here, not by the product)
   STEM_BAND: ['list', 'content/stemVariants.js STEM_VARIANTS', () => keysOf(STEM_VARIANTS).length],
   ELEMENT_GOD: ['list', 'content/k2.js K2_CELLS', () => keysOf(K2_CELLS).length],
@@ -222,8 +229,8 @@ const PROOFS = {
   GOD_DOMAIN: ['list', 'engine/almanac/index.js RULING, every part of life a god rules', () => Object.values(RULING).reduce((n, l) => n + l.length, 0)],
   GOD_POSITION_DOMAIN: ['list', 'content/positions.js POSITION_READINGS, every domain reading', () => Object.values(POSITION_READINGS).reduce((n, c) => n + keysOf(c.domain_readings || {}).length, 0)],
   TG_PAIRING_DOMAIN: ['list', 'content/tgPatterns.js TG_PATTERNS, every target', () => TG_PATTERNS.reduce((n, p) => n + p.targets.length, 0)],
-  STAR_GATE: ['keys', 'content/depthStars.js STAR_UNITS, the distinct STAR <id> · reading.<gate>', () => keyParts(STAR_UNITS, /^STAR (\S+) · reading\.([^.]+)/, (m) => `${m[1]}.${m[2]}`)],
-  DOMAIN_GATE: ['list', 'content/domains.js DOMAINS_CONTENT.gaps, every cell', () => sumKeys(DOMAINS_CONTENT.gaps)],
+  STAR_GATE: ['keys', 'TEMPLATED/tpl_stars.json units, the distinct STAR <id> · reading.<gate>', () => keyParts(STAR_UNITS, /^STAR (\S+) · reading\.([^.]+)/, (m) => `${m[1]}.${m[2]}`)],
+  DOMAIN_GATE: ['list', 'TEMPLATED/tpl_domains.json domain_gaps, every cell', () => sumKeys(DOMAIN_GAPS)],
   FAMILY_VOLUME: ['list', 'content/ladder.js LADDER.in_you, every cell', () => sumKeys(LADDER.in_you)],
   FAMILY_LEVEL_BAND: ['list', 'content/ladder.js LADDER.notice, every cell', () => sumKeys(LADDER.notice)],
   FAMILY_POLE: ['list', 'content/ladder.js LADDER.try, every cell', () => sumKeys(LADDER.try)],
@@ -237,7 +244,7 @@ const PROOFS = {
   SELF_REPORT_CHAPTER_ELEMENT: ['list', 'content/selfReportContent.js CHAPTER_ELEMENT, every cell', () => sumKeys(CHAPTER_ELEMENT)],
   SELF_REPORT_DOMAIN_ELEMENT: ['list', 'content/selfReportContent.js DOMAIN_ELEMENT, every cell', () => sumKeys(DOMAIN_ELEMENT)],
   DRAW_DECK: ['list', 'content/elementalDraw.js DRAW_DECKS', () => keysOf(DRAW_DECKS).length],
-  SEASON_JOB: ['keys', 'content/depth.js DEPTH_UNITS, season_job.<job>', () => keyParts(DEPTH_UNITS, / · season_job\.([^.]+)/)],
+  SEASON_JOB: ['keys', 'TEMPLATED/tpl_depth.json units, season_job.<job>', () => keyParts(DEPTH_UNITS, / · season_job\.([^.]+)/)],
 }
 
 // ---- why an axis has no proof here

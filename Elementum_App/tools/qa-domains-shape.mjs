@@ -14,7 +14,7 @@ import { STEM_CARD_DATA } from '../src/content/index.js';
 import { resolvePositions } from '../src/components/reading/positionsResolve.js';
 import { resolveDomains } from '../src/components/reading/domainsResolve.js';
 import { resolveDomainView, resolveBlueprint } from '../src/components/reading/depthResolve.js';
-import { DOMAINS_CONTENT } from '../src/content/domains.js';
+const DOMAINS_CONTENT = null; // B26 G6: the two domain resolvers read the content file, not this argument (domains.js is gone)
 
 const argv = process.argv.slice(2); const N = Number(argv[argv.indexOf('--n') + 1]) || 200;
 let s = 20261114; const rnd = () => ((s = (s * 1103515245 + 12345) % 2147483648) / 2147483648);

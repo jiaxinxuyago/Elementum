@@ -9,10 +9,10 @@
 // ===================================================================
 import { calculateBaziChart } from '../src/engine/calculator.js';
 import { resolveYear } from '../src/components/dashboard/almanac/yearResolve.js';
-import { YEAR_UNITS } from '../src/content/year.js';
+import { fileURLToPath } from 'node:url'; import { readContentFiles } from './lib/readingContentFiles.mjs'; // B26 G6: the generated module year.js is gone
 
 // the reader's own sign is checked from the day its units are in the station
-const HEX = Object.keys(YEAR_UNITS).some((k) => k.startsWith('hexname.'));
+const HEX = Boolean(readContentFiles(fileURLToPath(new URL('..', import.meta.url))).whole.variables['tpl_year · hexname']);
 
 const YEARS = ['2026-06-15', '2027-06-15']; // one local date inside each written year
 if (process.argv.includes('--show')) {

@@ -25,7 +25,7 @@ import { resolvePositions } from '../src/components/reading/positionsResolve.js'
 import { resolveDomains, DEPTH_RULES_V2 } from '../src/components/reading/domainsResolve.js';
 import { resolveDomainView, resolveBlueprint, resolveChapters, resolveStars } from '../src/components/reading/depthResolve.js';
 import { resolveAlmanac } from '../src/components/dashboard/almanac/almanacResolve.js';
-import { DOMAINS_CONTENT } from '../src/content/domains.js';
+const DOMAINS_CONTENT = null; // B26 G6: the two domain resolvers read the content file, not this argument (domains.js is gone)
 import { buildMergedModel } from '../src/components/journey/journeyData.js';
 import { LADDER, STEM_LADDER, LADDER_NOTICE_BAND, ladderTry } from '../src/content/ladder.js';
 

@@ -56,7 +56,7 @@ const { compatMetrics, ringNumber, RING_BASE, RING_STEP } = await import('../src
 const { resolvePositions } = await import('../src/components/reading/positionsResolve.js');
 const { resolveDomains } = await import('../src/components/reading/domainsResolve.js');
 const { resolveDomainView } = await import('../src/components/reading/depthResolve.js');
-const { DOMAINS_CONTENT } = await import('../src/content/domains.js');
+const DOMAINS_CONTENT = null; // B26 G6: the two domain resolvers read the content file, not this argument (domains.js is gone)
 
 const N = 600;          // seeded charts for REACH
 const GOLD_CHARTS = 40; // the first of them are the golden charts

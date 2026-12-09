@@ -38,6 +38,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { loadMap, MapError, SOURCE_DIR } from './load.mjs'
+import { readStation } from './recount.mjs'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const SRC = path.resolve(__dirname, '../../src')
@@ -48,13 +49,15 @@ let LIB = null
 async function lib() {
   if (LIB) return LIB
   const A = SRC + '/'
-  const [k2, pos, ladder, pairs, season, almanac, tg, stars, depth, domains, merged, year] = await Promise.all([
+  const [k2, pos, ladder, pairs, season, almanac, tg, merged] = await Promise.all([
     import(A + 'content/k2.js'), import(A + 'content/positions.js'), import(A + 'content/ladder.js'), import(A + 'content/pairs.js'),
     import(A + 'engine/depth/seasonTable.js'), import(A + 'engine/almanac/index.js'), import(A + 'content/tgPatterns.js'),
-    import(A + 'content/depthStars.js'), import(A + 'content/depth.js'), import(A + 'content/domains.js'),
-    import(A + 'content/mergedReading.js'), import(A + 'content/year.js'),
+    import(A + 'content/mergedReading.js'),
   ])
-  LIB = { K2_CELLS: k2.K2_CELLS, POSITION_READINGS: pos.POSITION_READINGS, LADDER: ladder.LADDER, PAIR_CELLS: pairs.PAIR_CELLS, SEASON_TABLE: season.SEASON_TABLE, RULING: almanac.RULING, GOD_ID: almanac.GOD_ID, TG_PATTERNS: tg.TG_PATTERNS, STAR_UNITS: stars.STAR_UNITS, DEPTH_UNITS: depth.DEPTH_UNITS, DOMAINS_CONTENT: domains.DOMAINS_CONTENT, NOW_LINE: merged.NOW_LINE, YEAR_UNITS: year.YEAR_UNITS }
+  // The unit tables of the station, keyed by station key, read where they are written (TEMPLATED/<file>.json): the
+  // generated modules that copied them into src/content are gone (B26 G6, 9 December 2026).
+  const st = readStation().templated
+  LIB = { K2_CELLS: k2.K2_CELLS, POSITION_READINGS: pos.POSITION_READINGS, LADDER: ladder.LADDER, PAIR_CELLS: pairs.PAIR_CELLS, SEASON_TABLE: season.SEASON_TABLE, RULING: almanac.RULING, GOD_ID: almanac.GOD_ID, TG_PATTERNS: tg.TG_PATTERNS, STAR_UNITS: st.tpl_stars.units, DEPTH_UNITS: st.tpl_depth.units, DOMAIN_GAPS: st.tpl_domains.templates.domain_gaps, NOW_LINE: merged.NOW_LINE, YEAR_UNITS: st.tpl_year.units }
   return LIB
 }
 
@@ -101,15 +104,15 @@ export const ENUMERATED = {
     const domains = membersOf(map, 'DOMAIN')
     return L.TG_PATTERNS.flatMap((p) => byOrder(p.targets, [domains], (d) => [d]).map((d) => `${p.key}_${d}`))
   }],
-  STAR_GATE: ['content/depthStars.js STAR_UNITS, the distinct STAR <star> · reading.<gate>', (map, L) => byOrder(distinct(Object.keys(L.STAR_UNITS).map((k) => /^STAR (\S+) · reading\.([^.]+)/.exec(k)).filter(Boolean).map((m) => `${m[1]}_${m[2]}`)), [membersOf(map, 'STAR'), membersOf(map, 'GATE')], (c) => c.split('_'))],
-  DOMAIN_GATE: ['content/domains.js DOMAINS_CONTENT.gaps, every cell', (map, L) => byOrder(Object.entries(L.DOMAINS_CONTENT.gaps).flatMap(([d, row]) => Object.keys(row).map((g) => `${d}_${g}`)), [membersOf(map, 'DOMAIN'), membersOf(map, 'GATE')], (c) => c.split('_'))],
+  STAR_GATE: ['TEMPLATED/tpl_stars.json units, the distinct STAR <star> · reading.<gate>', (map, L) => byOrder(distinct(Object.keys(L.STAR_UNITS).map((k) => /^STAR (\S+) · reading\.([^.]+)/.exec(k)).filter(Boolean).map((m) => `${m[1]}_${m[2]}`)), [membersOf(map, 'STAR'), membersOf(map, 'GATE')], (c) => c.split('_'))],
+  DOMAIN_GATE: ['TEMPLATED/tpl_domains.json domain_gaps, every cell', (map, L) => byOrder(Object.entries(L.DOMAIN_GAPS).flatMap(([d, row]) => Object.keys(row).map((g) => `${d}_${g}`)), [membersOf(map, 'DOMAIN'), membersOf(map, 'GATE')], (c) => c.split('_'))],
   FAMILY_GATE_DIRECTION: ['the product of FAMILY, GATE and DIRECTION', (map) => product([membersOf(map, 'FAMILY'), membersOf(map, 'GATE'), membersOf(map, 'DIRECTION')])],
   FAMILY_DOMAIN_DIRECTION: ['the product of FAMILY, DOMAIN and DIRECTION', (map) => product([membersOf(map, 'FAMILY'), membersOf(map, 'DOMAIN'), membersOf(map, 'DIRECTION')])],
   CONDITION_FAMILY: ['content/mergedReading.js NOW_LINE.fn_clause, every cell', (map, L) => byOrder(Object.entries(L.NOW_LINE.fn_clause).flatMap(([c, row]) => Object.keys(row).map((f) => `${c}_${f}`)), [membersOf(map, 'CONDITION'), membersOf(map, 'FAMILY')], (c) => c.split('_'))],
   FAMILY_PERIOD_POLE: ['the product of FAMILY and the three signs of a period (grow, release, even), less Mind and Order even. The slow engine test proves the cells', (map) => product([membersOf(map, 'FAMILY'), ['grow', 'release', 'even']], '.').filter((c) => !NEVER_EVEN.some((f) => c === `${f}.even`))],
-  BOND_GATE_SET: ['content/depth.js DEPTH_UNITS, the distinct bond.<bond>.<gates>', (map, L) => byOrder(distinct(Object.keys(L.DEPTH_UNITS).map((k) => / · bond\.(?!none_hard\.)([^.]+)\.([^.]+)/.exec(k)).filter(Boolean).map((m) => `${m[1]}_${m[2]}`)), [membersOf(map, 'BOND'), membersOf(map, 'GATE_SET')], (c) => { const i = c.indexOf('_'); return [c.slice(0, i), c.slice(i + 1)] })],
-  YEAR_REACTION_FAMILY: ['content/year.js YEAR_UNITS, the distinct react.<reaction>.<function>', (map, L) => byOrder(distinct(Object.keys(L.YEAR_UNITS).map((k) => /^react\.([^.]+\.[^.]+)/.exec(k)).filter(Boolean).map((m) => m[1])), [membersOf(map, 'YEAR_REACTION')], (c) => [c.split('.')[0]])],
-  YEAR_REACTION_FAMILY_STRENGTH: ['content/year.js YEAR_UNITS, every react.<reaction>.<function>.<strength>, less the two cells of one strength. The slow engine test proves the cells', (map, L) => byOrder(distinct(Object.keys(L.YEAR_UNITS).map((k) => /^react\.([^.]+\.[^.]+\.[^.]+)$/.exec(k)).filter(Boolean).map((m) => m[1])).filter((c) => !REACTION_ONE_STRENGTH.includes(c)), [membersOf(map, 'YEAR_REACTION'), null, membersOf(map, 'STRENGTH')], (c) => c.split('.'))],
+  BOND_GATE_SET: ['TEMPLATED/tpl_depth.json units, the distinct bond.<bond>.<gates>', (map, L) => byOrder(distinct(Object.keys(L.DEPTH_UNITS).map((k) => / · bond\.(?!none_hard\.)([^.]+)\.([^.]+)/.exec(k)).filter(Boolean).map((m) => `${m[1]}_${m[2]}`)), [membersOf(map, 'BOND'), membersOf(map, 'GATE_SET')], (c) => { const i = c.indexOf('_'); return [c.slice(0, i), c.slice(i + 1)] })],
+  YEAR_REACTION_FAMILY: ['TEMPLATED/tpl_year.json units, the distinct react.<reaction>.<function>', (map, L) => byOrder(distinct(Object.keys(L.YEAR_UNITS).map((k) => /^react\.([^.]+\.[^.]+)/.exec(k)).filter(Boolean).map((m) => m[1])), [membersOf(map, 'YEAR_REACTION')], (c) => [c.split('.')[0]])],
+  YEAR_REACTION_FAMILY_STRENGTH: ['TEMPLATED/tpl_year.json units, every react.<reaction>.<function>.<strength>, less the two cells of one strength. The slow engine test proves the cells', (map, L) => byOrder(distinct(Object.keys(L.YEAR_UNITS).map((k) => /^react\.([^.]+\.[^.]+\.[^.]+)$/.exec(k)).filter(Boolean).map((m) => m[1])).filter((c) => !REACTION_ONE_STRENGTH.includes(c)), [membersOf(map, 'YEAR_REACTION'), null, membersOf(map, 'STRENGTH')], (c) => c.split('.'))],
   LANDING: ['the 24 cells of EVENT_KIND_GATE, and none', (map) => [...membersOf(map, 'EVENT_KIND_GATE'), 'none']],
   PERIOD_LEAD: ['the leads of a period: a landing on a gate (EVENT_KIND by GATE), a mark that can lead, a star day that can lead, and return, turned, void and quiet. The slow engine test proves the cells', (map) => {
     const out = []
