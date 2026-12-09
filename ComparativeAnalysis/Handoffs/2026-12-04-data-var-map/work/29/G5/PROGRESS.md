@@ -56,3 +56,18 @@ SSR server, scratchpad/G5/ssr) of each changed exported component with fixed pro
 ## Log
 - 16:40 read everything, plan written. vite ssrLoadModule works for JSX (scratchpad/G5/t/ssr-try.mjs).
 RESUME: nothing long running.
+- 16:55 J1 edits applied (not committed yet): journeyWords.js new, 8 J1 files (scripts scratchpad/G5/edits/j1_*.py,
+  each keeps every line at its number, one import line added at the end). eslint 0 errors, journey warnings unchanged (22).
+- Static render harness: scratchpad/G5/ssr/render.mjs (vite SSR, JourneyStage with its first state set from outside:
+  68 states x 3 tiers, both designs), cmp.mjs, run4.sh <tag> (base wtG5base and head, live and dev). c08: 204 of 204 the
+  same on both designs. A planted Z in roleWord made 204 of 204 differ. Disk is nearly full (2.7 GB free): the harness
+  writes hashes only (FULL=<regex> for markup).
+RESUME: if the j1 run is cut, run `bash scratchpad/G5/ssr/run4.sh j1` again (writes scratchpad/G5/ssr/j1/).
+- 17:00 J1 committed. Static render j1: 5,508 of 5,508 the same, live and dev (scratchpad/G5/ssr/j1.out.txt).
+- 17:35 J2 committed. The harness now uses renderToString (text node separators seen) and a hash that forgives a
+  split only inside the live seat head. j2 (J1+J2): dev 8,019 of 8,019 the same, live 6,801 the same, 1,218 split
+  otherwise only inside DepthViews.jsx:307 (scratchpad/G5/ssr/j2.out.txt and the live rerun). J1's own run used
+  renderToStaticMarkup (text only); the j2 run covers J1 with the stricter render.
+- Next: phase 3, the resolver copies (depthResolve.js:32, chaptersResolve.js element prints and 'Body'), value proof
+  with G2's dump-values/compare-values against wtW1l0.
+- 17:50 resolver copies committed. G2 values 1,439,844 leaves 0 differences (work/29/G5/values-r3.out.txt). Next: J words.

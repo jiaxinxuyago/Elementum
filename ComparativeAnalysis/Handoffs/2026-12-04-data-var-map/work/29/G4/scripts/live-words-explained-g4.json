@@ -1,0 +1,516 @@
+{
+ "about": "The units of the content file that main's live code holds neither as one string nor as one template with the same typed parts, because main's code builds the line from smaller pieces. live-words-in-main.mjs passes such a unit ONLY through this list. The unit's variable and its 'member > form' must be named here (`every_member`: the form alone). Every string of `pieces` must be a string of main's parsed live code or stand inside one on word edges, and the unit's typed text must be written by those pieces alone, end to end, with a value at each fill-in. Where `shape` is given, each of its groups is a value: a string of main's live code to the character, or a number. `main` is the file and line of main at 362311b5 (9 December 2026) and `how` is the expression there. Keep it small and exact: one entry for one line of main and the forms it writes, never a wildcard over the content file. A unit that is neither held nor named here fails the test, and so does an entry whose pieces main's live code does not hold. G4 (9 December 2026) adds one entry, the last: the two ends of a thread joined.",
+ "entries": [
+  {
+   "variable": "POSITION.term",
+   "every_member": true,
+   "shape": "^(.+) (?:at|inside) the (.+)$",
+   "forms": [
+    "-"
+   ],
+   "main": "src/content/positions.js:47 positionTerm",
+   "how": "`${persona} ${slot.kind === 'stem' ? 'at' : 'inside'} the ${GATES[slot.gate]}`: the persona's name, at or inside, the gate's name. The two names are values (the groups of the shape)",
+   "pieces": [
+    " ",
+    "at",
+    "inside",
+    " the "
+   ]
+  },
+  {
+   "variable": "POSITION.term_zh",
+   "every_member": true,
+   "shape": "^(.+)在(.+)$",
+   "forms": [
+    "-"
+   ],
+   "main": "src/content/positions.js:49 positionZh",
+   "how": "`${godHz}在${slot.zh}`: the god's name, 在, the seat's name. The two names are values (the groups of the shape)",
+   "pieces": [
+    "在"
+   ]
+  },
+  {
+   "variable": "code.compatMetrics.facts",
+   "forms": [
+    "comfort > tie_year",
+    "growth > tie_month",
+    "trust > tie_day"
+   ],
+   "main": "src/engine/compatMetrics.js:80 tieFact",
+   "how": "`Your ${SEAT[seat]} branches ${TIE_WORD[...]}`: the seat's name is a value of the table SEAT, so \"Your Year branches\" is never typed whole",
+   "pieces": [
+    "Your ",
+    "Year",
+    "Month",
+    "Day",
+    " branches "
+   ]
+  },
+  {
+   "variable": "code.compatMetrics.facts",
+   "forms": [
+    "lasting > clashes_many",
+    "lasting > clashes_one",
+    "lasting > joins_many",
+    "lasting > joins_one"
+   ],
+   "main": "src/engine/compatMetrics.js:136 stayFacts",
+   "how": "`${NUM[n]} of your ${nSeats} seats ${n === 1 ? 'joins' : 'join'}` and the same for clashes: the verb is chosen by the count",
+   "pieces": [
+    " of your ",
+    " seats ",
+    "joins",
+    "join",
+    "clashes",
+    "clash"
+   ]
+  },
+  {
+   "variable": "code.depthResolve.bond_label",
+   "forms": [
+    "bind > line",
+    "clash > line",
+    "frame > line",
+    "harm > line",
+    "punish > line"
+   ],
+   "main": "src/components/reading/depthResolve.js:330",
+   "how": "`${later gate} ${verb} ${earlier gate} · ${branches}${type sign}`: a frame of values and the bond's sign (合, 冲, 害, 刑, none for a frame), with no typed word of its own",
+   "pieces": [
+    " ",
+    " · ",
+    "合",
+    "冲",
+    "害",
+    "刑"
+   ]
+  },
+  {
+   "variable": "code.depthResolve.stars_claim",
+   "forms": [
+    "one > many",
+    "one > many_helper",
+    "one > single",
+    "one > single_helper"
+   ],
+   "main": "src/components/reading/depthResolve.js:182",
+   "how": "`${count} ${pl(n, 'guest sits', 'guests sit')} in your chart${helper ? ', and a helper is on the way' : ''}.`",
+   "pieces": [
+    " ",
+    "guest sits",
+    "guests sit",
+    " in your chart",
+    ", and a helper is on the way",
+    "."
+   ]
+  },
+  {
+   "variable": "code.depthResolve.domain_intro",
+   "forms": [
+    "one > sits_one",
+    "one > sits_both",
+    "one > sits_all"
+   ],
+   "main": "src/components/reading/depthResolve.js:393",
+   "how": "`${n === 1 ? 'It sits' : n === 2 ? 'Both sit' : `All ${...} sit`} in your ${chapter}.`",
+   "pieces": [
+    "It sits",
+    "Both sit",
+    "All ",
+    " sit",
+    " in your ",
+    "."
+   ]
+  },
+  {
+   "variable": "code.depthResolve.domain_intro",
+   "forms": [
+    "one > split_first_many",
+    "one > split_first_one",
+    "one > split_next"
+   ],
+   "main": "src/components/reading/depthResolve.js:394",
+   "how": "`${number} ${i === 0 ? pl(k, 'sits', 'sit') + ' ' : ''}in your ${chapter}`: the verb is set for the first chapter only",
+   "pieces": [
+    " ",
+    "sits",
+    "sit",
+    "in your "
+   ]
+  },
+  {
+   "variable": "code.depthResolve.domain_intro",
+   "forms": [
+    "one > rules_many",
+    "one > rules_one"
+   ],
+   "main": "src/components/reading/depthResolve.js:395",
+   "how": "`${NUMW[n]} ${pl(n, 'seat rules', 'seats rule')} ${d} in your chart. ${where}`: the sentence before the one that says where",
+   "pieces": [
+    " ",
+    "seat rules",
+    "seats rule",
+    " in your chart."
+   ]
+  },
+  {
+   "variable": "code.depthResolve.period_label",
+   "forms": [
+    "one > decade_now"
+   ],
+   "main": "src/components/reading/depthResolve.js:93 decLabel",
+   "how": "`${A} ${persona} decade · ${start} to ${end}` and, at line 399, `${l === cur ? ' · now' : ''}` after it",
+   "pieces": [
+    " ",
+    " decade · ",
+    " to ",
+    " · now"
+   ]
+  },
+  {
+   "variable": "code.depthResolve.seat_meta",
+   "forms": [
+    "one > from_year"
+   ],
+   "main": "src/components/reading/depthResolve.js:362",
+   "how": "`from ${GATE_START[gate]}${birthYear == null ? '' : ` · ${birthYear + GATE_START[gate]}`}`",
+   "pieces": [
+    "from ",
+    " · "
+   ]
+  },
+  {
+   "variable": "code.depthResolve.star_where",
+   "forms": [
+    "one > decades"
+   ],
+   "main": "src/components/reading/depthResolve.js:162",
+   "how": "`With your ${personas} ${pl(n, 'decade', 'decades')}, ${start} to ${end}`",
+   "pieces": [
+    "With your ",
+    " ",
+    "decade",
+    "decades",
+    ", ",
+    " to "
+   ]
+  },
+  {
+   "variable": "code.depthResolve.star_where",
+   "forms": [
+    "one > gate_from",
+    "one > gate_now"
+   ],
+   "main": "src/components/reading/depthResolve.js:106 gateWhere",
+   "how": "`${GATES[g]} · ${CHAPTER[g]}${t === 'now' ? ' · now' : ` · from ${year}`}`",
+   "pieces": [
+    " · ",
+    " · now",
+    " · from "
+   ]
+  },
+  {
+   "variable": "code.journeyData.words_sheet",
+   "forms": [
+    "one > cond",
+    "one > cond_balanced"
+   ],
+   "main": "src/components/journey/journeyData.js:270",
+   "how": "`So ${verb} it: ${tail}` (line 270) or `Nothing to force; ${FOLD_VERDICT.Balanced}` (line 273), set after the definition line with a space",
+   "pieces": [
+    " ",
+    "So ",
+    " it: ",
+    "Nothing to force; "
+   ]
+  },
+  {
+   "variable": "code.CodexScreen.ref",
+   "forms": [
+    "Clashes & Combinations > one",
+    "Clashes & Combinations > many"
+   ],
+   "main": "src/components/dashboard/CodexScreen.jsx:103",
+   "how": "`Your chart has ${n} active ${n === 1 ? 'pattern' : 'patterns'} between its branches.`",
+   "pieces": [
+    "Your chart has ",
+    " active ",
+    "pattern",
+    "patterns",
+    " between its branches."
+   ]
+  },
+  {
+   "variable": "code.CodexScreen.ref",
+   "forms": [
+    "Day Master > band",
+    "Day Master > no_band"
+   ],
+   "main": "src/components/dashboard/CodexScreen.jsx:52",
+   "how": "`Yours is ${stem} — ${Yin or Yang} ${element}${band ? `, ${band}` : ''}.`",
+   "pieces": [
+    "Yours is ",
+    " — ",
+    " ",
+    ", ",
+    "."
+   ]
+  },
+  {
+   "variable": "code.CodexScreen.ref",
+   "forms": [
+    "The Five Elements > dominant",
+    "The Five Elements > no_dominant"
+   ],
+   "main": "src/components/dashboard/CodexScreen.jsx:66",
+   "how": "`Your distribution: ${counts}${dom ? ` — ${dom} dominant.` : '.'}`",
+   "pieces": [
+    "Your distribution: ",
+    " — ",
+    " dominant.",
+    "."
+   ]
+  },
+  {
+   "variable": "code.DepthViews.seatHead",
+   "forms": [
+    "one > one",
+    "one > many"
+   ],
+   "main": "src/components/journey/DepthViews.jsx:236",
+   "how": "`The ${seatCount === 1 ? 'seat that rules' : `${number} seats that rule`} your ${v.domain}`",
+   "pieces": [
+    "The ",
+    "seat that rules",
+    " seats that rule",
+    " your "
+   ]
+  },
+  {
+   "variable": "code.DepthViews.domain_frames",
+   "forms": [
+    "one > back"
+   ],
+   "main": "src/components/journey/JourneyStage.jsx:1619",
+   "how": "'YOUR DOMAINS · ' then the domain in capitals, two JSX pieces (also line 1674)",
+   "pieces": [
+    "YOUR DOMAINS · "
+   ]
+  },
+  {
+   "variable": "code.DepthViews.domain_frames",
+   "forms": [
+    "one > eyebrow",
+    "one > eyebrow_caps",
+    "one > read"
+   ],
+   "main": "src/components/journey/DepthViews.jsx:268",
+   "how": "\"The domains · \" then the domain (line 268), \"THE DOMAINS · \" then the domain in capitals (line 293), \"Read \" then the domain (line 182): each a JSX text with an icon before or after it, so main's row of pieces is longer than the line",
+   "pieces": [
+    "The domains · ",
+    "THE DOMAINS · ",
+    "Read "
+   ]
+  },
+  {
+   "variable": "tpl_hour_chip · pattern",
+   "forms": [
+    "one > -"
+   ],
+   "main": "src/components/reading/ReadingPillarChartCard.jsx:116",
+   "how": "\"Cast without your hour. Close, not exact. \" then a span that holds \"Discover it →\": one line in two JSX pieces",
+   "pieces": [
+    "Cast without your hour. Close, not exact. ",
+    "Discover it →"
+   ]
+  },
+  {
+   "variable": "code.AlmanacViews.energy_row",
+   "forms": [
+    "row > over"
+   ],
+   "main": "src/components/dashboard/almanac/AlmanacViews.jsx:279",
+   "how": "`{e.el}{e.ground === 'matches' ? `, over ${e.gel}` : ''}` (also line 382): the element, then the template",
+   "pieces": [
+    ", over "
+   ]
+  },
+  {
+   "variable": "code.AlmanacViews.season_month_line",
+   "forms": [
+    "one > brings",
+    "one > none",
+    "one > trace"
+   ],
+   "main": "src/components/dashboard/almanac/AlmanacViews.jsx:391",
+   "how": "the names joined, \". \", then one of three typed sentences chosen by the month's state (also line 483): JSX pieces",
+   "pieces": [
+    ". ",
+    "This month brings it.",
+    "This month holds a trace.",
+    "This month brings none."
+   ]
+  },
+  {
+   "variable": "code.AlmanacViews.CUE",
+   "forms": [
+    "label > bare"
+   ],
+   "main": "src/components/dashboard/almanac/AlmanacViews.jsx:187",
+   "how": "`${r.domain}: ${CUE[r.dir]}, weight ${r.lvl} of 3` (also line 346): the label starts with the part of life, so main's template is longer than the line",
+   "pieces": [
+    ", weight ",
+    " of 3"
+   ]
+  },
+  {
+   "variable": "code.AlmanacViews.also_touched",
+   "forms": [
+    "one > also"
+   ],
+   "main": "src/components/dashboard/almanac/AlmanacViews.jsx:351",
+   "how": "`Also touched: ${names}. ` with a space after the stop, since the quiet parts follow",
+   "pieces": [
+    "Also touched: ",
+    "."
+   ]
+  },
+  {
+   "variable": "code.ChaptersViews.year_head",
+   "forms": [
+    "one > now"
+   ],
+   "main": "src/components/journey/ChaptersViews.jsx:116",
+   "how": "`{y.status === 'now' ? 'now · ' : ''}{y.fn}`: two JSX pieces",
+   "pieces": [
+    "now · "
+   ]
+  },
+  {
+   "variable": "code.DomainsViews.claim",
+   "forms": [
+    "one > pair",
+    "one > single"
+   ],
+   "main": "src/components/journey/V5Views.jsx:164",
+   "how": "`${a} and ${b} carry the most weight in your life` or `${a} carries the most weight in your life` (also JourneyStage.jsx:598 and, in JSX, DepthViews.jsx:117). Main's live lines end with no full stop. The unit's full stop is the one of DomainsViews.jsx:72, a line main's live build drops: the words are main's live words, the stop is not",
+   "pieces": [
+    " and ",
+    " carry the most weight in your life",
+    " carries the most weight in your life",
+    "."
+   ]
+  },
+  {
+   "variable": "code.EnergyJourney.RelationMark",
+   "forms": [
+    "action > -",
+    "expression > -",
+    "mind > -",
+    "order > -"
+   ],
+   "main": "src/components/journey/EnergyJourney.jsx:193",
+   "how": "`You ${feeds ? 'feed' : 'shape'} ${El}` or `${El} ${feeds ? 'feeds' : 'shapes'} ${b === coreEl ? 'you' : El}`",
+   "pieces": [
+    "You ",
+    "feed",
+    "shape",
+    " ",
+    "feeds",
+    "shapes",
+    "you"
+   ]
+  },
+  {
+   "variable": "code.MetricBars.stand_words",
+   "shape": "^([1-5]) of 5$",
+   "forms": [
+    "1 > trait",
+    "2 > trait",
+    "3 > trait",
+    "4 > trait",
+    "5 > trait"
+   ],
+   "main": "src/components/journey/MetricBars.jsx:67",
+   "how": "`${b.level} of 5`: the level is a number main's code prints (the group of the shape)",
+   "pieces": [
+    " of 5"
+   ]
+  },
+  {
+   "variable": "code.V5Views.AcrossChart",
+   "forms": [
+    "one > returns_many",
+    "one > returns_one"
+   ],
+   "main": "src/components/journey/V5Views.jsx:274",
+   "how": "the periods, a space, 'carry' or 'carries' by their count, a space, the element, \". Open your Almanac.\": JSX pieces",
+   "pieces": [
+    " ",
+    "carry",
+    "carries",
+    ". Open your Almanac."
+   ]
+  },
+  {
+   "variable": "code.chaptersResolve.claim",
+   "forms": [
+    "one > carrying",
+    "one > carrying_decade",
+    "one > decade",
+    "one > plain"
+   ],
+   "main": "src/components/reading/chaptersResolve.js:210",
+   "how": "`You are in your ${chapter}${energy ? `, carrying ${el}` : ''}${cur ? `, in ${an} ${el} decade` : ''}.`",
+   "pieces": [
+    "You are in your ",
+    ", carrying ",
+    ", in ",
+    " ",
+    " decade",
+    "."
+   ]
+  },
+  {
+   "variable": "code.chaptersResolve.decade_label",
+   "forms": [
+    "one > now",
+    "one > line"
+   ],
+   "main": "src/components/reading/chaptersResolve.js:138",
+   "how": "`${dt === 'now' ? 'Now · ' : ''}${An} ${el} decade · ages ${start} to ${end} · from ${year}`",
+   "pieces": [
+    "Now · ",
+    " ",
+    " decade · ages ",
+    " to ",
+    " · from "
+   ]
+  },
+  {
+   "variable": "code.yearSign.YEAR_ANIMAL",
+   "forms": [
+    "frame > year"
+   ],
+   "main": "src/components/dashboard/almanac/yearResolve.js:73",
+   "how": "`The ${sign.element} ${sign.animal} year` (also line 78)",
+   "pieces": [
+    "The ",
+    " ",
+    " year"
+   ]
+  },
+  {
+   "variable": "code.MetricBars.stand_words",
+   "forms": [
+    "frame > deep.or"
+   ],
+   "main": "src/components/journey/MetricBars.jsx:66",
+   "how": "b.ends.join(\" or \"): the two ends of the thread (values) joined by the typed \" or \"",
+   "pieces": [
+    " or "
+   ]
+  }
+ ]
+}

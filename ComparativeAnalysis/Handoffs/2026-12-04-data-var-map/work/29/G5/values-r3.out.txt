@@ -1,0 +1,13 @@
+117 cases, 6 modules -> values.main.json (86969550 bytes)
+117 cases, 6 modules -> values.g5.json (86969550 bytes)
+total 169876
+drwxr-xr-x 2 root root     4096 Dec  9 17:10 .
+drwxr-xr-x 6 root root     4096 Dec  9 17:10 ..
+-rw-r--r-- 1 root root      114 Dec  9 17:11 r3.out.txt
+-rw-r--r-- 1 root root 86969550 Dec  9 17:10 values.g5.json
+-rw-r--r-- 1 root root 86969550 Dec  9 17:10 values.main.json
+same    tables > glossary (60 leaves)
+cases: 117. Leaves compared: 1439844. Station keys the charts reached: 1857 (0 read a draft line).
+whole dumps byte for byte the same: true
+PASS: 0 differences
+compare exit 0
