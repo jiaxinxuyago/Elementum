@@ -50,8 +50,6 @@ export const landTail = () => frame('code.AlmanacMonthB1.landHead', 'aria_tail')
 export const landHead = (lead) => (lead.length === 2 ? frame('code.AlmanacMonthB1.landHead', 'pair', { first: domainWord(lead[0]), second: domainWord(lead[1]) }) : lead.length === 1 ? frame('code.AlmanacMonthB1.landHead', 'one', { part: domainWord(lead[0]) }) : frame('code.AlmanacMonthB1.landHead', 'none'));
 /** The Advisor lock of the year page. `year` is the year's name as it stands inside a sentence. */
 export const lockWholeYear = (year) => frame('code.AlmanacYearB2.lock_whole_year', '-', { year });
-/** "{El} is your {Fn}", the relation row. */
-export const relationRow = (el, fn) => frame('tpl_relation_row · pattern', '-', { El: elWord(el), Fn: fnWord(fn) });
 /** Where a day measure stands: a level of five, or the end a style leans to. */
 export const standWord = (b) => unit('code.MetricBars.stand_words', String(b.level), b.kind === 'style' ? 'style' : 'trait', '-', { values: { end: b.kind === 'style' ? (b.level < 3 ? b.ends[0] : b.ends[1]) : undefined } });
 /** The note under the Codex door of an Almanac page, by the Codex key the door opens. The map's member is the Codex entry. */

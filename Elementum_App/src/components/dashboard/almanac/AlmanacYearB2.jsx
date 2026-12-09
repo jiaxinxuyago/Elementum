@@ -40,7 +40,11 @@ import { PagedReading } from './AlmanacDayB1.jsx';
 import '../../shared/paperPage.css';
 import './almanacYearB2.css';
 import { viewTurn } from '../../shared/viewTurn.js';
-import { elWord, domainWord, alsoTouched, quietParts, lockWholeYear, relationRow, codexNote, codexDoorLabel, cueLabel, cueReadTail, yearNameOf, theAnimal, yearUnwritten } from './almanacWords.js';
+import { unit } from '../../../content/readingContentLoader.js';
+import { elWord, fnWord, domainWord, alsoTouched, quietParts, lockWholeYear, codexNote, codexDoorLabel, cueLabel, cueReadTail, yearNameOf, theAnimal, yearUnwritten } from './almanacWords.js';
+
+// "{El} is your {Fn}", the relation row: the station's sentence (tpl_relation_row · pattern), read from the content file
+const relationRow = (el, fn) => unit('tpl_relation_row · pattern', 'one', '-', '-', { values: { El: elWord(el), Fn: fnWord(fn) } });
 
 // the six parts of life the owner named (YC2). Growth and Social are read on the page when the year has words for them.
 const SIX = ['Career', 'Wealth', 'Love', 'Family', 'Health', 'Mind'];
