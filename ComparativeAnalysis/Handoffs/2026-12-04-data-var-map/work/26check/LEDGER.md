@@ -37,3 +37,4 @@
 - Dev map data of the two dev builds: 20 of 359 records differ (the round's), totals differ only in the NOT_IN_STATION count (20 to 0), axes and pages the same. pages.json still flags 457 bindings of 86 variables NOT_IN_STATION, all 86 now station-sourced, and REA_03 reads "0 variables ... They fill 315 fields" (315 unchanged since before round 2).
 - CHECK.md written: PASS WITH NOTES, no must fix, six should fix (pillOf four places, engine_keys unchecked, one rule for unreachable words, the page bindings' flag, two gaps of members_beside_axis, the plan's J4 files).
 - Worktrees wtR4c, wtR4c0, wtR4cr removed (each clean). wtR4cx to remove once out/plant.txt is complete.
+- out/plant.txt complete (clean, T1 to T11, the same outcomes as the first run). wtR4cx removed (clean). All four of my worktrees are gone. Left in the scratchpad: r4c/ (four dist copies, snapshots) and r4c_logs/. Done.
