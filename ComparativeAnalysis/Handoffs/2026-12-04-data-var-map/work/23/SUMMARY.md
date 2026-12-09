@@ -48,6 +48,18 @@ Under the old `manualChunks` function, a module of the `content` chunk that impo
 
 `sizes` now fails when the content file (known by its digest) rides outside a chunk named reading-content, when no such chunk exists, when the start-up load holds the content file or passes 900 KiB raw, and when a precached file passes 2 MiB. A build in which no screen reads the loader (main and L0 today) passes only with `--no-content-yet`. Every batch from R1 on runs `sizes` with no flag.
 
+## After the second check of the mend: T2 and T1 (9 December)
+
+Worktree `scratchpad/wtP7`. Head 6416a8e6, one commit on 37779ec7. Not pushed. The section below is the state before it.
+
+- **T2, in the tree.** `code.AlmanacViews.CUE > label > read` (". Read it") is marked in `dev_only_units` and read through the dev door (`almanacWords.js:84` cueReadTail). The parts now hold 7,408 units (`reading-content.json`) and 1,325 units of 70 variables (`reading-content.dev.json`). The digest of the whole is unchanged.
+- **The word test is strict.** `work/28/W1/scripts/live-words-in-main.mjs` parses main's live dist (acorn, the checker's parse). A unit is held as a string of main's code to the character, as one template with the same typed parts, or through the list. `live-words-explained.json` has 33 entries of 26 variables. Each names main's file and line and the pieces of that line. Each piece must be in main's parsed code and the pieces must write the unit end to end.
+- **What the strict test found.** On the build before T2: 7,130 strings, 67 templates, 211 on the list, 1 not held, ". Read it". No other unit is unexplained. 48 units that the loose test passed by letters are now held through the list alone, each a line main's live code builds. One judgement: `code.DomainsViews.claim > one > pair` and `> single` end with a full stop that main's live lines do not have (the stop is of `DomainsViews.jsx:72`, a line main's live build drops).
+- **T1, in the kit.** `proof3-on.sh` runs the value proofs once more with the dev part withheld (`register-no-dev-part.mjs`, `no-dev-part-hook.mjs`, `g3-by-function.mjs --withheld`) and writes `proof3-withheld.out.txt`. `work/BRIEF_G.md` has proofs 7 and 8. The console line on the dev link is not added: it needs a hook in `readingContentCore.js`, which rides in the live start-up load.
+- **On 6416a8e6** (`gates-w3.log`, `proofs-w3/`): every gate passes, every value proof is 0 differences against main, the withheld run passes (0 of 9,225 outputs of the live design differ, the year reading gives nothing as it must), the strict word test is 7,130 strings, 67 templates, 211 on the list, 0 not held, 0 dev only. Live sizes: cold open 870.54 KB gzip, app core part 627.48.
+- **Kept builds:** `scratchpad/W1/dist_w3_live` (334 files, sha1 d0803d7d74fdb3d3443e8d91f62733422584a852), `scratchpad/W1/dist_w3_dev` (339 files, sha1 92a52c3af4bf3cb8ee28493c3496031d90dfe66b).
+- **`dist_w3_live` against `dist_w2_live`** (`scripts/dist-diff-normal.mjs`, `proofs-w3/dist-w2-w3-live.out.txt`): 31 files differ by bytes. With the hash taken out of every name, one file differs in content, the `reading-content` chunk (one unit fewer). 28 other chunks, `index.html` and `sw.js` differ only in the hashes they name. `sw.js` also lists its files in another order.
+
 ## After the check of the merged stack: the dev only part, and three notes (9 December)
 
 Worktree `scratchpad/wtP7`, on part 7 (6388ec45). Head 37779ec7. Not pushed.

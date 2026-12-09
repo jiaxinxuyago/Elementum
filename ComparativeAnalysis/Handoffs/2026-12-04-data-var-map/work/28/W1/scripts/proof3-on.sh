@@ -35,6 +35,21 @@ fi
   echo "distinct addresses over the runs: $(cat miss.*.txt | grep '^\[reading content\]' | sed 's/\. Pass .*//' | sort -u | wc -l)"
   echo "by door and variable:"; cat miss.*.txt | grep '^\[reading content\]' | sed 's/\. Pass .*//' | sort -u | sed -E 's/^\[reading content\] (the [a-z ]+): no unit at ([^>]+) > .*/  \1: \2/' | sort | uniq -c
   echo "the first 40:"; cat miss.*.txt | grep '^\[reading content\]' | sed 's/\. Pass .*//' | sort -u | head -40; } > $L/proof3-misses.out.txt 2>&1
+# The same proofs with the dev only part WITHHELD (the second check of the mend, T1, 9 December 2026). The door of the dev
+# part joins it into the loader's one reader, so on the dev link and in node a live reachable function that read a dev
+# only unit would get its word, and on elementum.life a blank. register-no-dev-part.mjs stands the head as the live
+# build stands it (the door joins nothing): G1's exports, G1's resolvers on the live design, G2's values and the Almanac's
+# resolver must still equal main. Only resolveYear, the dev only year reading, may differ (it gives nothing), and must.
+if [ -f $H/Elementum_App/src/content/readingContentDev.js ]; then
+  N="--import $P/register-no-dev-part.mjs"
+  { echo "$head. The head's modules are loaded with the dev only part NOT joined (as the live build stands)."
+    echo "== G1 exports"; node $N $G1/dump-exports.mjs $H exports.nodev.json | tail -1; node $G1/compare-exports.mjs exports.main.json exports.nodev.json | tail -1; echo "compare exit ${PIPESTATUS[0]}"
+    echo "== G1 resolvers, the live design"; node $N $G1/resolvers.mjs $H resolvers.nodev.live.json 2>&1 | tail -1; cmp resolvers.main.live.json resolvers.nodev.live.json && echo "resolvers live: byte for byte main's"; echo "cmp exit $?"
+    echo "== G2 values (117 cases)"; node $N $G2/dump-values.mjs $H/Elementum_App values.nodev.json 2>&1 | tail -1; node $G2/compare-values.mjs values.main.json values.nodev.json 2>&1 | tail -3; echo "compare exit ${PIPESTATUS[0]}"; rm -f values.nodev.json
+    echo "== the Almanac by function (27 invented charts, 53 days)"; node $N $P/g3-by-function.mjs $S/wtW1l0 $H --withheld 2>&1 | cut -c1-260; echo "by function exit ${PIPESTATUS[0]}"
+    echo "== the same with the part joined (as the dev build stands)"; node $P/g3-by-function.mjs $S/wtW1l0 $H 2>&1 | tail -2 | cut -c1-260; echo "by function exit ${PIPESTATUS[0]}"
+  } > $L/proof3-withheld.out.txt 2>&1
+fi
 # the frames of the Almanac by values (the checker's proof, in the kit since 9 December 2026)
 { echo "$head"; node $P/frames.mjs $H 2>&1 | tail -14; echo "frames exit ${PIPESTATUS[0]}"; } > $L/proof3-frames.out.txt 2>&1
 date -u > $X/finished

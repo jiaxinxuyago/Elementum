@@ -1,0 +1,16 @@
+/tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/W1/dist_w2_dev: 339 files. /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/W1/dist_w3_dev: 339 files.
+files whose name changed (the hash in it): 32. Files only in the first: 1 assets/dataVarMap.generated-CRV5uw7H.json. Only in the second: 1 assets/dataVarMap.generated-DSP8Z6ob.json
+the same after the hashes are taken out: 334. STILL DIFFERENT: 4
+  sw.js: the precache list holds 54 and 54 files, the same files once the hashes are out. The text differs in the order of the list and in the short names the minifier gave (3645 and 3645 characters)
+  assets/AlmanacViews.js: assets/AlmanacViews-ICGhuRTs.js (126108 bytes) | assets/AlmanacViews-D3KG-TFs.js (126107 bytes)
+      the first: "e,s as ce,t as le}from\"./journeyDefs.js\";import{_ as R,a as ue,c as z,f as B,h as V,i as de,n as H,o as fe,p as pe,r as me,s as U,t as he,v as ge}from\"./almanac.js\";import{o as _e}from\"./depth.js\";import{t as ve}from\"./reading-dev.js\";import{a as ye,i as be,n "
+      the second: "e,s as ce,t as le}from\"./journeyDefs.js\";import{_ as R,a as z,c as B,f as ue,h as V,i as de,n as H,o as fe,p as pe,r as me,s as U,t as he,v as ge}from\"./almanac.js\";import{o as _e}from\"./depth.js\";import{t as ve}from\"./reading-dev.js\";import{a as ye,i as be,n "
+  assets/reading-content.js: assets/reading-content-BLqFMFv5.js (1063125 bytes) | assets/reading-content-DYB7TaJj.js (1063100 bytes)
+      the first: "01a48aaf07b3a38392071bc631b37`,held:{variables:217,units:7409,out_of_reach:193,digest:`sha256:7981d4ca88432988f3c9e19a04362d7fe99a9f1e9bf9cf4950f8785df7c732c5`},parts:{dev:{file:`reading-content.dev.json`,dev_only:!0,variables:69,units:1324,out_of_reach:40,dig"
+      the second: "01a48aaf07b3a38392071bc631b37`,held:{variables:217,units:7408,out_of_reach:193,digest:`sha256:3e7c7ebecf3a1cd148dd1f300832d069b040bb307a296260db7547a730fe9dd0`},parts:{dev:{file:`reading-content.dev.json`,dev_only:!0,variables:70,units:1325,out_of_reach:40,dig"
+  assets/reading-dev.js: assets/reading-dev-Dn083kId.js (400573 bytes) | assets/reading-dev-Dl52EPF9.js (400640 bytes)
+      the first: "ading-content/4`,part:`dev`,dev_only:!0,mark:`dev-only-part:83c84d3ba9164b1ecebd2ba7af05a763e217dcb51a3f14d8e542f8922b682983`,counts:{variables:69,units:1324,out_of_reach:40},digest:`sha256:fecad2e68918e012863a6f9cfe9248dc08cec94e70b89633c81be68ff3d450e5`,vari"
+      the second: "ading-content/4`,part:`dev`,dev_only:!0,mark:`dev-only-part:59f243ac2960b8737ce87eb72b796755d006cbd9dda402143616804247fef2ed`,counts:{variables:70,units:1325,out_of_reach:40},digest:`sha256:40276bdc5872802b4a91e62784f3d09c1ade0591017f8a41e752882f69ba98ac`,vari"
+  assets/schemaPage.js: assets/schemaPage-ByIgEiJH.js (12207 bytes) | assets/schemaPage-CjMXmKiE.js (12207 bytes)
+      the first: "\"./rolldown-runtime.js\";var t=`/assets/dataVarMap.generated-CRV5uw7H.json`,n=e({OBSOLETE_PATH:()=>r,TYPE_GROUP:()=>D,axisShown:("
+      the second: "\"./rolldown-runtime.js\";var t=`/assets/dataVarMap.generated-DSP8Z6ob.json`,n=e({OBSOLETE_PATH:()=>r,TYPE_GROUP:()=>D,axisShown:("

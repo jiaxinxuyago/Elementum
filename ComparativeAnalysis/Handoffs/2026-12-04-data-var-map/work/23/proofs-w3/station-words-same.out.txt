@@ -1,0 +1,7 @@
+Reading/Database/templates: 0 files differ between 37779ec7 and HEAD
+differences by kind: {}
+NAMED (no known kind): 0
+exit 0
+Reading/Database/templates: 22 files differ between 8cb8ac27 and HEAD
+differences by kind: {"seal":32,"record":28,"lock note":10,"count line":2}
+NAMED (no known kind): 0

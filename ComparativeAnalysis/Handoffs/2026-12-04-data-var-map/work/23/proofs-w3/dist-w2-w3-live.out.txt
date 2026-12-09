@@ -1,0 +1,7 @@
+/tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/W1/dist_w2_live: 334 files. /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/W1/dist_w3_live: 334 files.
+files whose name changed (the hash in it): 29. Files only in the first: 0. Only in the second: 0
+the same after the hashes are taken out: 333. STILL DIFFERENT: 1
+  sw.js: the precache list holds 52 and 52 files, the same files once the hashes are out. The text differs in the order of the list and in the short names the minifier gave (3558 and 3558 characters)
+  assets/reading-content.js: assets/reading-content-DvBzSDqJ.js (1063125 bytes) | assets/reading-content-CoVI4aSQ.js (1063100 bytes)
+      the first: "01a48aaf07b3a38392071bc631b37`,held:{variables:217,units:7409,out_of_reach:193,digest:`sha256:7981d4ca88432988f3c9e19a04362d7fe99a9f1e9bf9cf4950f8785df7c732c5`},parts:{dev:{file:`reading-content.dev.json`,dev_only:!0,variables:69,units:1324,out_of_reach:40,dig"
+      the second: "01a48aaf07b3a38392071bc631b37`,held:{variables:217,units:7408,out_of_reach:193,digest:`sha256:3e7c7ebecf3a1cd148dd1f300832d069b040bb307a296260db7547a730fe9dd0`},parts:{dev:{file:`reading-content.dev.json`,dev_only:!0,variables:70,units:1325,out_of_reach:40,dig"

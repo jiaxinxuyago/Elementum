@@ -1,0 +1,24 @@
+start-up load (index.html, its scripts, modulepreloads, stylesheets and their static imports): 6 files, 808.90 KB raw, 243.31 KB gzip
+    assets/index-ChCxiSB0.js 750.99 KB (230.61 KB gzip)
+    assets/index-DYcoDnC9.css 53.37 KB (10.39 KB gzip)
+    assets/readingCore-CsWI-Qeo.js 3.00 KB (1.32 KB gzip)
+    assets/rolldown-runtime-BYbx6iT9.js 0.81 KB (0.46 KB gzip)
+    assets/tokens-BJCox1Nd.js 0.60 KB (0.40 KB gzip)
+    registerSW.js 0.13 KB (0.12 KB gzip)
+content chunk content-BIWl7GEB.js: 537.48 KB raw, 158.83 KB gzip
+content chunk content-DeuzUQbm.js: 15.84 KB raw, 7.01 KB gzip
+content chunk reading-content-DYB7TaJj.js: 1038.19 KB raw, 283.02 KB gzip
+content chunk readingCore-CsWI-Qeo.js: 3.00 KB raw, 1.32 KB gzip
+the content file (digest d961fb5eee14) rides in: reading-content-DYB7TaJj.js
+start-up load 808.90 KB raw against the limit of 900 KB
+cold open on an app route (the start-up load, then the app core and its static imports): 23 files, 3598.49 KB raw, 1024.39 KB gzip. The app core's own part: 17 files, 2789.59 KB raw, 781.08 KB gzip
+    assets/reading-content-DYB7TaJj.js 1038.19 KB (283.02 KB gzip)
+    assets/content-BIWl7GEB.js 537.48 KB (158.83 KB gzip)
+    assets/reading-dev-Dl52EPF9.js 391.25 KB (123.74 KB gzip)
+    assets/appCore-BrvdfIIu.js 332.86 KB (89.22 KB gzip)
+    assets/appCore-Br9Tkr-L.css 204.09 KB (35.62 KB gzip)
+    assets/AlmanacViews-D3KG-TFs.js 123.26 KB (34.41 KB gzip)
+⚠ the app core's part is 781.08 KB gzip: the 30 s watchdog of App.jsx (CHUNK_WATCHDOG_MS) is sized for about 730 KB gzip. Not a failure: look at the watchdog while both content chunks ride here
+a dev dist (it has a DevBar chunk). The dev only part "dev" (1325 units) rides in: reading-dev-Dl52EPF9.js (391.25 KB raw, 123.74 KB gzip). In the app core's static imports: yes
+precached by the service worker: 52 files, the largest assets/reading-content-DYB7TaJj.js 1038.19 KB (the line is 2048.00 KB, 2 MiB)
+✓ the content file rides alone in its reading-content chunk, off the start-up load, and every precached file is under 2 MiB

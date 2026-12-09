@@ -1,0 +1,37 @@
+the head 6416a8e6, main 362311b5, L0 c5ebc96f. The head's modules are loaded with the dev only part NOT joined (as the live build stands).
+== G1 exports
+dumped 72 exports of 15 modules to exports.nodev.json (908832 bytes)
+72 exports of 15 modules: 72 deep-equal to main, 0 differ
+compare exit 0
+== G1 resolvers, the live design
+resolver outputs of 27 cases (DP2 false) -> resolvers.nodev.live.json (9760839 bytes). Calls that threw: none
+resolvers live: byte for byte main's
+cmp exit 0
+== G2 values (117 cases)
+117 cases, 6 modules -> values.nodev.json (86969550 bytes)
+cases: 117. Leaves compared: 1439844. Station keys the charts reached: 1857 (0 read a draft line).
+whole dumps byte for byte the same: true
+PASS: 0 differences
+compare exit 0
+== the Almanac by function (27 invented charts, 53 days)
+      0 of  1431 differ  resolveAlmanac day
+      0 of  1431 differ  resolveAlmanac hub
+      0 of  1431 differ  resolveAlmanac month
+      0 of  1431 differ  resolveAlmanac year
+    891 of  1431 differ  resolveYear (the year reading, dev only)
+          the first: main {"sign":{"baziYear":2026,"start":"2026-02-04","end":"2027-02-03","stem":"丙","branch":"午"," | the tree null
+    459 of  1431 differ  resolveYear (the year reading, dev only), lived
+          the first: main {"sign":{"baziYear":2025,"start":"2025-02-03","end":"2026-02-03","stem":"乙","branch":"巳"," | the tree null
+      0 of  1431 differ  yearSign
+      0 of  1431 differ  almanacPushCodes
+      0 of   486 differ  yearPlan
+      0 of    23 differ  worldSign
+      0 of    64 differ  hexOf
+      0 of    66 differ  linesOf
+12087 outputs, 1350 differ
+PASS with the dev only part withheld: every function of the live design is main's (0 of 9225 differ), and the dev only year reading gives nothing (1350 differ, as it must)
+by function exit 0
+== the same with the part joined (as the dev build stands)
+12087 outputs, 0 differ
+PASS: 0 differ
+by function exit 0

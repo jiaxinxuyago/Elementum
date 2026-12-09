@@ -1,0 +1,23 @@
+start-up load (index.html, its scripts, modulepreloads, stylesheets and their static imports): 6 files, 808.14 KB raw, 243.05 KB gzip
+    assets/index-CXhHW6M3.js 750.28 KB (230.37 KB gzip)
+    assets/index-DYcoDnC9.css 53.37 KB (10.39 KB gzip)
+    assets/readingCore-BiX_BgNQ.js 2.95 KB (1.30 KB gzip)
+    assets/rolldown-runtime-BYbx6iT9.js 0.81 KB (0.46 KB gzip)
+    assets/tokens-BJCox1Nd.js 0.60 KB (0.40 KB gzip)
+    registerSW.js 0.13 KB (0.12 KB gzip)
+content chunk content-BphcfIYI.js: 537.48 KB raw, 158.83 KB gzip
+content chunk content-Dn_RJ5kY.js: 15.84 KB raw, 7.01 KB gzip
+content chunk reading-content-CoVI4aSQ.js: 1038.19 KB raw, 283.02 KB gzip
+content chunk readingCore-BiX_BgNQ.js: 2.95 KB raw, 1.30 KB gzip
+the content file (digest d961fb5eee14) rides in: reading-content-CoVI4aSQ.js
+start-up load 808.14 KB raw against the limit of 900 KB
+cold open on an app route (the start-up load, then the app core and its static imports): 22 files, 3104.45 KB raw, 870.54 KB gzip. The app core's own part: 16 files, 2296.31 KB raw, 627.48 KB gzip
+    assets/reading-content-CoVI4aSQ.js 1038.19 KB (283.02 KB gzip)
+    assets/content-BphcfIYI.js 537.48 KB (158.83 KB gzip)
+    assets/appCore-BsSzoa-8.js 303.55 KB (80.81 KB gzip)
+    assets/appCore-Br9Tkr-L.css 204.09 KB (35.62 KB gzip)
+    assets/AlmanacViews-D-iWsnts.js 60.19 KB (17.18 KB gzip)
+    assets/readingResolve-CEylTdJR.js 29.55 KB (10.68 KB gzip)
+a live dist (no DevBar chunk). The dev only part "dev" (1325 units, reading-content.dev.json): the file is in no chunk, 0 of its 1018 units of 40 letters or more are in the dist as words
+precached by the service worker: 50 files, the largest assets/reading-content-CoVI4aSQ.js 1038.19 KB (the line is 2048.00 KB, 2 MiB)
+✓ the content file rides alone in its reading-content chunk, off the start-up load, and every precached file is under 2 MiB

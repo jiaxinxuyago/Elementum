@@ -1,0 +1,14 @@
+the head 6416a8e6, main 362311b5, L0 c5ebc96f
+== against the stack before G3 (w1-pass2 2578c560)
+1. the J list words: 18 read back with unit(), 0 differ from the code's words
+2. content file: main 8715 units of 282 variables, batch 8733 of 283. Changed 0, removed 0, added 18 (not of the J list: 0). out_of_reach the same: true
+3. workers/push/almanacCopy.js: main 7edf06b01971bb1da48c18e03d8f70781a118ff5, batch 7edf06b01971bb1da48c18e03d8f70781a118ff5, the same: true
+PASS
+jproof exit 0
+== against main's content file (L0 head: it must name the 5 units of G1 and nothing else)
+1. the J list words: 18 read back with unit(), 0 differ from the code's words
+2. content file: main 8710 units of 282 variables, batch 8733 of 283. Changed 0, removed 0, added 23 (not of the J list: 5). out_of_reach the same: true
+3. workers/push/almanacCopy.js: main 7edf06b01971bb1da48c18e03d8f70781a118ff5, batch 7edf06b01971bb1da48c18e03d8f70781a118ff5, the same: true
+FAIL
+jproof exit 1
+workers/push/almanacCopy.js sha1: main 7edf06b01971bb1da48c18e03d8f70781a118ff5, the stack 7edf06b01971bb1da48c18e03d8f70781a118ff5
