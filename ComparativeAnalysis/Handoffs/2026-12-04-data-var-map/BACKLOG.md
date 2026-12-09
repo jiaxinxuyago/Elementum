@@ -425,3 +425,14 @@ The owner, 03:03 UTC, 9 December, verbatim: "Why this database restructure is ta
 Pushed in five commits ending `6ceacb57`, after its check (PASS WITH NOTES, `work/27check/CHECK.md`) and the mend of its three should fix. All 537 rows marked to write can be written from the md. A planned variable's words stay in the station and out of the content file until it is made live. The content tool never drops a unit the committed file holds unless the run names it (`--drop`). Gates on the pushed head pass (the last rebase before the push took in notes only). Both deploys succeeded, and elementum.life shows no dev bar, hook or map request. Under Q42 the mend was not sent back for a re-check: the wave 1 checker reads it with its own work.
 
 04:21 UTC, 9 December: B32 landed, see above. Wave 1: G1 (8 commits), G2 (7), G3 (4) and L0 (4 parts on main, final gates pass) have their code committed and are in their screen walks. G1 found the capture limiter unfair (a chain of captures kept its slot, G1 waited from 03:53 with no screen walked): the director made it a first-come ticket queue.
+
+The owner asked, 9 December, verbatim: "Is the database file: one json and structured md files axis by axis, vars by vars have been built?" The director: yes, on main. One content file (8,710 units of 282 variables, check current), 284 station JSON and md pairs in 16 axis folders (8,147 editable words, md check agrees), one JSON and md page for each of 402 variables. Not finished: the app does not read the content file yet (wave 1 in its proof), 233 units out of reach, 537 slots to write. Not confirmed file by file: that the 360 `.template.json` cards have their readable page in `by_variable/md/`.
+
+The owner, 9 December, verbatim: "keep going, and after a final QA sweep, retire the temp folders with 00_ before them" (Q43).
+
+- The folders: `by_axis/{json,md}/00_NAMED/` (73 named sets), `00_NEW_AXES/{1_TO_WRITE,3_PART_ONLY}/`, `00_NO_AXIS/`.
+- The director's reading, to be confirmed by the owner before the move: these folders hold source words the app will read (Q34 put station files there), so retiring them means no folder is left with `00_` before its name and every station file and card in them moves to a plain axis folder of its own name (`00_NAMED/STAR/` becomes `STAR/`, and so on), with the map, the content file, the md twins and the by_variable pages following by tool. No word is deleted. `00_AXES.md` (the index page) is a file, not a folder.
+- When: after B31's QA sweep passes, as its own batch (B33), then one more content check and screen compare, because every station path changes.
+- This settles judgement call 50 (the choice of `00_NAMED/`): the holding folders go.
+
+| B33 | Retire the `00_` holding folders (Q43): move every station file and card under `00_NAMED/`, `00_NEW_AXES/`, `00_NO_AXIS/` to plain axis folders, by tool, no word lost, after B31 | waits for B31 |
