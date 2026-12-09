@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.ChartResonanceScreen.ROUNDS, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:d0424d59ae6724c571462e31279017c69b371234b93061c9d21f145a263286df",
-  "seal_parts": "19e8f014dc78feed05c461e7baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccaf2882d2733428420957973fe8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0131793c19e8961ced5a3cbd74232d87d91a13ed0998c8e7dc24f3715ab1d0bb5c10c3923eb690060c76fc1a70eac9c7c92750d857b3843c4ea5312566639acc3d9fac0847a3c203d6991490f40f180d009f8e6212ef55fc467f9d43ee0c7aa2276d7497a28a8440912ec5c5ae50e92be791ec2795e3e32d1c48518ba47ba5ee3187c7068b7f79a9aebbf71b128993eb0b6f70c7bab6e6d0c48d4b2c7872e4d8b777cb65383b1ce96f05e993844326e95cea071856a6fc22a1e0cef5041d9db427bde9a3edf85824ef33e7fd31c0fb3eb",
+  "seal": "sha256:8ebbb8e9270c230e98896d70752c9c2ba7af15681c1cea334fb9b208b2e843e6",
+  "seal_parts": "19e8f014dc78feed05c461e7baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccaf2882d2733428420957973fe8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0131793c19e8961ced5a3cbd74232d87d91a13ed0998c8e7dc24f3715ab1d0bb5c10c3923eb690060c76fc1a70eac9c7c92750d857b3843c4ea5312566639acc3d9fac0847a3c203d6991490f40f180d009f8e6212ef55fc467f9d43ee0c7aa2276d7497a28a8440912ec5c5ae50e92be791ec279c48518ba47ba5ee3187c7068b7f79a9aebbf71b128993eb0b6f70c7bab6e6d0c48d4b2c7872e4d8b777cb65383b1ce96f05e993844326e95cea071856a6fc22a1e0cef5041d9db427bde9a3edf85824ef33e7fd31c0fb3eb",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -63,10 +63,7 @@
     "source": {
       "kind": "station",
       "path": "TEMPLATED/tpl_hour_finder.json",
-      "key": "candidates.rounds",
-      "also": [
-        "components/dashboard/ChartResonanceScreen.jsx:37 ROUNDS (q and opts[].t: every question and answer. The tags stay in code. The app reads this code copy until its B26 batch switches the screen.)"
-      ]
+      "key": "candidates.rounds"
     }
   },
   "slot_states": {

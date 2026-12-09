@@ -34740,14 +34740,91 @@
         },
         "how": "route chart-resonance, phase intro: the eyebrow reads `Chart Resonance`."
       },
-      "fields": [],
+      "fields": [
+        {
+          "field": "Eyebrow",
+          "vars": [
+            {
+              "var": "code.ChartResonanceScreen.intro",
+              "type": "text.template",
+              "axis": "TEMPLATED",
+              "count": 1,
+              "flags": []
+            }
+          ],
+          "type": "text.template",
+          "from": "free",
+          "locked_for": [],
+          "singleton": false,
+          "sel": "div.el-shell > div.el-frame > div~16/400 > div~10/500",
+          "flags": [],
+          "flag_note": {},
+          "note": "The eyebrow of the opening page (intro.eyebrow)."
+        },
+        {
+          "field": "Title",
+          "vars": [
+            {
+              "var": "code.ChartResonanceScreen.intro",
+              "type": "text.template",
+              "axis": "TEMPLATED",
+              "count": 1,
+              "flags": []
+            }
+          ],
+          "type": "text.template",
+          "from": "free",
+          "locked_for": [],
+          "singleton": false,
+          "sel": "div.el-shell > div.el-frame > div~16/400 > h1~28/400",
+          "flags": [],
+          "flag_note": {},
+          "note": "The title of the opening page (intro.title)."
+        },
+        {
+          "field": "Opening paragraph",
+          "vars": [
+            {
+              "var": "code.ChartResonanceScreen.intro",
+              "type": "text.template",
+              "axis": "TEMPLATED",
+              "count": 1,
+              "flags": []
+            }
+          ],
+          "type": "text.template",
+          "from": "free",
+          "locked_for": [],
+          "singleton": false,
+          "sel": "div.el-shell > div.el-frame > div~16/400 > p~15/400",
+          "flags": [],
+          "flag_note": {},
+          "note": "The paragraph of the opening page (intro.body), one text node."
+        },
+        {
+          "field": "Begin button",
+          "vars": [
+            {
+              "var": "code.ChartResonanceScreen.intro",
+              "type": "text.template",
+              "axis": "TEMPLATED",
+              "count": 1,
+              "flags": []
+            }
+          ],
+          "type": "text.template",
+          "from": "free",
+          "locked_for": [],
+          "singleton": false,
+          "sel": "div.el-shell > div.el-frame > div~16/400 > button~15/500",
+          "flags": [],
+          "flag_note": {},
+          "note": "The button that starts the rounds (intro.begin)."
+        }
+      ],
       "fixed": {
         "labels": [
-          "Back",
-          "Chart Resonance",
-          "Discover your birth hour",
-          "Begin →",
-          "Traditional readers recover an unknown birth hour by resonance — matching a person to the temperament of each 时辰 (two-hour period). A few honest answers narrow twelve possibilities to one. Take about two minutes."
+          "Back"
         ],
         "icons": [
           "ico-chev-l"
@@ -34755,7 +34832,7 @@
         "images": [],
         "marks": []
       },
-      "note": "No data field. Every string is an interface label."
+      "note": "Four fields of the hour finder's own words (code.ChartResonanceScreen.intro, B26 G4). Back is an interface label."
     },
     {
       "id": "profile.hour.question",
@@ -34831,12 +34908,31 @@
           "flags": [],
           "flag_note": {},
           "note": "×4 buttons, by the step."
+        },
+        {
+          "field": "Round count",
+          "vars": [
+            {
+              "var": "code.ChartResonanceScreen.intro",
+              "type": "text.template",
+              "axis": "TEMPLATED",
+              "count": 1,
+              "flags": []
+            }
+          ],
+          "type": "text.template",
+          "from": "free",
+          "locked_for": [],
+          "singleton": false,
+          "sel": "div.el-shell > div.el-frame > div~16/400 > div~11/400",
+          "flags": [],
+          "flag_note": {},
+          "note": "The line over each question: {n} of {N} (intro.count)."
         }
       ],
       "fixed": {
         "labels": [
-          "Back",
-          "{k} of 3"
+          "Back"
         ],
         "icons": [
           "ico-chev-l"
@@ -34903,6 +34999,13 @@
               "axis": "BRANCH",
               "count": 12,
               "flags": []
+            },
+            {
+              "var": "code.ChartResonanceScreen.result_templates",
+              "type": "text.template",
+              "axis": "TEMPLATED",
+              "count": 1,
+              "flags": []
             }
           ],
           "type": "text.vocab",
@@ -34912,7 +35015,7 @@
           "sel": "div.el-shell > div.el-frame > div~16/400 > div~26/400",
           "flags": [],
           "flag_note": {},
-          "note": "The title of the result, under the branch character (ChartResonanceScreen.jsx:148). No animal names the hour of the reader (ruling Q9 of 4 December), so the line `The {Animal} Hour` and the small clock line under it are not drawn."
+          "note": "The title of the result, under the branch character (ChartResonanceScreen.jsx:148). No animal names the hour of the reader (ruling Q9 of 4 December), so the line `The {Animal} Hour` and the small clock line under it are not drawn. Where the design pass is off (elementum.life) the line is the title of the found hour, The {animal} Hour (result.hour_title)."
         },
         {
           "field": "Confidence line",
@@ -34980,12 +35083,31 @@
           "flags": [],
           "flag_note": {},
           "note": "The mark (~) shows unless the outcome is high."
+        },
+        {
+          "field": "Eyebrow",
+          "vars": [
+            {
+              "var": "code.ChartResonanceScreen.result_templates",
+              "type": "text.template",
+              "axis": "TEMPLATED",
+              "count": 1,
+              "flags": []
+            }
+          ],
+          "type": "text.template",
+          "from": "free",
+          "locked_for": [],
+          "singleton": false,
+          "sel": "div.el-shell > div.el-frame > div~16/400 > div~10/500",
+          "flags": [],
+          "flag_note": {},
+          "note": "Over the found hour (result.eyebrow)."
         }
       ],
       "fixed": {
         "labels": [
           "Back",
-          "Your hour resonates with",
           "also resonant · {branch} {clock window}",
           "Add this hour to my chart →"
         ],

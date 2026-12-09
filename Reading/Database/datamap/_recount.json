@@ -1,14 +1,14 @@
 {
   "note": "Written by Elementum_App/tools/build-data-var-map.mjs on every plain run (and by tools/qa-data-var-map.mjs --write). Its --check fails when the part of this file that comes from the source (source_hash, and each variable with its status and what the map says) is not the source of today, and warns when only what the station and the code hold has moved since. Never hand-edit.",
-  "source_hash": "da4c9c9cf14d441f190084efba2e4b952e4412bf163e590e89bdf84f46287166",
+  "source_hash": "c6a33234e7706f5cdf3d3b3a9f39f1be6c4108837cc3162a20bc076446eb3096",
   "totals": {
-    "station_variables": 294,
-    "counted": 294,
-    "agree": 294,
+    "station_variables": 295,
+    "counted": 295,
+    "agree": 295,
     "differ": 0,
     "unclaimed_families": 0,
     "retired_sets_unclaimed": 0,
-    "cited_lines": 1174,
+    "cited_lines": 1170,
     "cited_lines_stale": 0,
     "cited_files_missing": 0,
     "cited_lines_moved": 2,
@@ -3312,6 +3312,17 @@
       "state": "agrees"
     },
     {
+      "variable": "code.ChartResonanceScreen.intro",
+      "status": "live",
+      "map_says": {
+        "written": 5,
+        "unreachable": 0,
+        "units": 5
+      },
+      "station_holds": 5,
+      "state": "agrees"
+    },
+    {
       "variable": "code.ChartResonanceScreen.confNote",
       "status": "live",
       "map_says": {
@@ -3326,18 +3337,18 @@
       "variable": "code.ChartResonanceScreen.result_templates",
       "status": "live",
       "map_says": {
-        "written": 2,
+        "written": 4,
         "unreachable": 0,
-        "units": 2
+        "units": 4
       },
-      "station_holds": 2,
+      "station_holds": 4,
       "state": "agrees"
     }
   ],
   "unclaimed": [],
   "retired_unclaimed": [],
   "cited_lines": {
-    "cited": 1174,
+    "cited": 1170,
     "stale": [],
     "missing": [],
     "moved": [

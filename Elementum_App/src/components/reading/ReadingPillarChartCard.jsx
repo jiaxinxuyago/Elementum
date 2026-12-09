@@ -7,7 +7,7 @@
 // folded in as a section, and the hour-unset chip → hour discovery.
 // CJK glyphs are intended here (the character chart Part 1 deferred).
 // ===================================================================
-
+import { unit } from '../../content/readingContentLoader.js';
 // A named position row (REA_02 §5e) — the INDEX form: term + 汉字 + the
 // declared domains. The full readings live on each energy's reading page
 // (owner 2026-08-19), so nothing unfolds here.
@@ -59,7 +59,7 @@ function Pillar({ col }) {
     </div>
   );
 }
-
+const hourChip = () => { const t = unit('tpl_hour_chip · pattern', 'one') ?? ''; const i = t.lastIndexOf('. ') + 2; return [t.slice(0, i), t.slice(i)]; };   // the chip's sentence, then its last sentence (the link). B26 G4
 export default function ReadingPillarChartCard({ pillars, energies, positions = [], patterns, hourUnknown, onBack, onDiscoverHour, onOpenChapters, onOpenCodex }) {
   return (
     <div className="reading-fill">
@@ -113,7 +113,7 @@ export default function ReadingPillarChartCard({ pillars, energies, positions = 
         </div>
 
         {hourUnknown && (
-          <div className="hour-chip">Cast without your hour. Close, not exact. <span className="go" style={{ cursor: 'pointer' }} onClick={onDiscoverHour}>Discover it →</span></div>
+          <div className="hour-chip">{hourChip()[0]}<span className="go" style={{ cursor: 'pointer' }} onClick={onDiscoverHour}>{hourChip()[1]}</span></div>
         )}
         {/* F1 (owner Q2, 2026-12-04): on the design pass the line opens the Codex at the entry that explains a pillar.
             Without a handler (elementum.life) it stays the plain line it was. */}

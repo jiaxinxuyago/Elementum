@@ -256,7 +256,7 @@ A new axis with no folder has its card under `00_NEW_AXES/`, in one of three fol
 | 115 | `PART` | The parts of one reading | 0 | form | named, no folder | 0 |   | no card |
 | 116 | `TIER` | The three tiers | 3 | form | named, no folder | 0 |   | no card |
 | 117 | `ALTERNATE` | Alternates a, b and c | 3 | alternate | named, no folder | 0 |   | no card |
-| 118 | `TEMPLATED` | Written once | 1 | primitive | EXISTS | 76 | AXIS_CHANGED | [TEMPLATED/](TEMPLATED/README.md) |
+| 118 | `TEMPLATED` | Written once | 1 | primitive | EXISTS | 77 | AXIS_CHANGED | [TEMPLATED/](TEMPLATED/README.md) |
 | 119 | `CHART` | The whole chart | 1 | primitive | NAMED in REA_01 | 7 |   | [00_NAMED/CHART/](00_NAMED/CHART/README.md) |
 | 120 | `PAIR` | The pair of charts | 1 | pair | NAMED in REA_01 | 2 | SPECIAL_FAMILY | [00_NAMED/PAIR/](00_NAMED/PAIR/README.md) |
 | 121 | `NONE` | No class | 0 | primitive | named, no folder | 12 |   | no card |
@@ -441,7 +441,7 @@ Every variable has one placeholder template, a JSON file named after the variabl
 | 115 | `PART` | form | none: a form, not a class | not listed: named on each variable | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 116 | `TIER` | form | none: a form, not a class | listed (3) | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 117 | `ALTERNATE` | alternate | none: an alternate, not a class | listed (3) | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 118 | `TEMPLATED` | primitive | `TEMPLATED/` | listed (1) | 76 | 76 | 220 | 220 | 0 | 0 | 0 |
+| 118 | `TEMPLATED` | primitive | `TEMPLATED/` | listed (1) | 77 | 77 | 227 | 227 | 0 | 0 | 0 |
 | 119 | `CHART` | primitive | `00_NAMED/CHART/` | listed (1) | 7 | 7 | 8 | 0 | 8 | 0 | 0 |
 | 120 | `PAIR` | pair | `00_NAMED/PAIR/` | listed (1) | 2 | 2 | 2 | 0 | 2 | 0 | 0 |
 | 121 | `NONE` | primitive | none: no axis. Its 12 templates are in `00_NO_AXIS/`, which is not an axis folder | no members: it ranges over no class | 12 | 12 | 12 | 0 | 12 | 0 | 0 |
@@ -449,11 +449,11 @@ Every variable has one placeholder template, a JSON file named after the variabl
 
 | Total | Axes | Templates | Slots | Pointed at | Worked out | To write | Unreachable |
 |---|---|---|---|---|---|---|---|
-| Every live axis | 122 | 360 | 11,449 | 8,953 | 756 | 596 | 831 |
+| Every live axis | 122 | 361 | 11,456 | 8,960 | 756 | 596 | 831 |
 
-## 8. Every template (360)
+## 8. Every template (361)
 
-One row a variable, in the order of the map. 360 templates list their slots by member. 0 list them by station key, because the keys of the station do not spell the members of the axis (the last column says so).
+One row a variable, in the order of the map. 361 templates list their slots by member. 0 list them by station key, because the keys of the station do not spell the members of the axis (the last column says so).
 
 | Variable | Type | Axis | Template | Slots | Pointed at | Worked out | To write | Unreachable | Slots listed |
 |---|---|---|---|---|---|---|---|---|---|
@@ -814,8 +814,9 @@ One row a variable, in the order of the map. 360 templates list their slots by m
 | `derived.account_email` | derived | `NONE` | [derived.account_email.template.json](00_NO_AXIS/derived.account_email.template.json) | 1 | 0 | 1 | 0 | 0 | no axis |
 | `code.ChartResonanceScreen.HOURS` | text.vocab | `BRANCH` | [code.ChartResonanceScreen.HOURS.template.json](00_NAMED/BRANCH/code.ChartResonanceScreen.HOURS.template.json) | 36 | 36 | 0 | 0 | 0 | by member |
 | `code.ChartResonanceScreen.ROUNDS` | text.vocab | `TEMPLATED` | [code.ChartResonanceScreen.ROUNDS.template.json](TEMPLATED/code.ChartResonanceScreen.ROUNDS.template.json) | 15 | 15 | 0 | 0 | 0 | by member |
+| `code.ChartResonanceScreen.intro` | text.template | `TEMPLATED` | [code.ChartResonanceScreen.intro.template.json](TEMPLATED/code.ChartResonanceScreen.intro.template.json) | 5 | 5 | 0 | 0 | 0 | by member |
 | `code.ChartResonanceScreen.confNote` | text.reading | `TEMPLATED` | [code.ChartResonanceScreen.confNote.template.json](TEMPLATED/code.ChartResonanceScreen.confNote.template.json) | 3 | 3 | 0 | 0 | 0 | by member |
-| `code.ChartResonanceScreen.result_templates` | text.template | `TEMPLATED` | [code.ChartResonanceScreen.result_templates.template.json](TEMPLATED/code.ChartResonanceScreen.result_templates.template.json) | 2 | 2 | 0 | 0 | 0 | by member |
+| `code.ChartResonanceScreen.result_templates` | text.template | `TEMPLATED` | [code.ChartResonanceScreen.result_templates.template.json](TEMPLATED/code.ChartResonanceScreen.result_templates.template.json) | 4 | 4 | 0 | 0 | 0 | by member |
 | `derived.element_colour` | derived | `ELEMENT` | [derived.element_colour.template.json](ELEMENT/derived.element_colour.template.json) | 5 | 0 | 5 | 0 | 0 | by member |
 
 ## 9. The sums of the slots against the numbers of the map
@@ -824,13 +825,13 @@ The slots are counted from the templates. The numbers of the map are summed from
 
 | What | The templates | The map | How they meet |
 |---|---|---|---|
-| Templates | 360 | 360 variables | One template a variable. |
-| Slots pointed at | 8,953 | 8,621 written and 332 written and out of reach: 8,953 | Equal. |
+| Templates | 361 | 361 variables | One template a variable. |
+| Slots pointed at | 8,960 | 8,628 written and 332 written and out of reach: 8,960 | Equal. |
 | Slots to write | 596 | 412 units missing: 328 on chart classes (the number REA_03 prints) and 84 on the 7 variables keyed by a year (JIAZI, WORLD_YEAR), where one year is due each year (the member due next only, owner Q36: 313 more units missing are not due yet). And 184 units of the year sign due next on the 12 variables written again for each year sign, 戊申 (92 units on 6 variables) and the lived form of 丙午 (92 units on 6 variables). 596 in all | Equal. |
 | Slots worked out | 756 | 489 units of 26 metrics, never written. 17 derived facts, which have no units | 489 slots of metrics, one a unit. 267 slots of derived facts, one a member, or one for a fact with no axis. |
 | Slots not due yet | 313 | 313 units missing on members that are not the member due next (member_due_next, owner Q36) | Equal. |
 | Slots unreachable | 831 | not a number of the map | The cells of members by forms by alternates for which no line is due. They are the cells cut under `units`, less the lines the station writes for them all the same, which are pointed at and marked out of reach. For text held in code they are the cells the map names under `cells_with_no_line`. |
-| Every slot | 11,449 | 10,894 cells (members by forms by alternates, summed) | More slots than cells: a line written again for each year sign has a slot for each sign written and for the sign due next, a cell that holds several lines has a slot for each, and a fact with no axis has one slot. |
+| Every slot | 11,456 | 10,901 cells (members by forms by alternates, summed) | More slots than cells: a line written again for each year sign has a slot for each sign written and for the sign due next, a cell that holds several lines has a slot for each, and a fact with no axis has one slot. |
 
 No variable differs.
 

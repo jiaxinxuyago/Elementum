@@ -3912,10 +3912,7 @@
       "source": {
         "kind": "station",
         "path": "TEMPLATED/tpl_hour_chip.json",
-        "key": "candidates.pattern",
-        "also": [
-          "components/reading/ReadingPillarChartCard.jsx:116 (div.hour-chip, the sentence in JSX. The app reads this code copy until its B26 batch switches the screen.)"
-        ]
+        "key": "candidates.pattern"
       },
       "pages": [
         "profile.chart"
@@ -3926,14 +3923,11 @@
       "flag_note": {
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
-      "notes": "Ruling 21: the sentence is drawn from JSX. The station twin TEMPLATED/tpl_hour_chip.json holds it in older words that no code reads, and it is the home the code must come to read. The twin is not obsolete. B26 S4 (8 December 2026): the station, which holds the live words since B28 part 5, is the source. No station word changed. Every code place that still holds them: source.also. The app still reads the code there until the B26 batch of its screen switches it to the content file, so the words are locked in the station (read-only in the md twin, lock_base). The code before the switch: components/reading/ReadingPillarChartCard.jsx (line 116).",
+      "notes": "Ruling 21: the sentence is drawn from JSX. The station twin TEMPLATED/tpl_hour_chip.json holds it in older words that no code reads, and it is the home the code must come to read. The twin is not obsolete. B26 S4 (8 December 2026): the station, which holds the live words since B28 part 5, is the source. No station word changed. Every code place that still holds them: source.also. The app still reads the code there until the B26 batch of its screen switches it to the content file, so the words are locked in the station (read-only in the md twin, lock_base). The code before the switch: components/reading/ReadingPillarChartCard.jsx (line 116). B26 G4 (9 December 2026): ReadingPillarChartCard.jsx reads the sentence from the content file and prints it as before: its last sentence (the link) in the span (hourChip). No code copy is left, so the lock is off.",
       "read": "yes",
       "reader": [],
       "station_units": 1,
-      "switched_from_code": "B26 S4 (8 December 2026)",
-      "lock_base": {
-        "TEMPLATED/tpl_hour_chip.json · pattern": "20495aece169"
-      }
+      "switched_from_code": "B26 S4 (8 December 2026)"
     },
     {
       "id": "tpl_ladder · naming_footnote",
@@ -13573,57 +13567,19 @@
       "source": {
         "kind": "station",
         "path": "00_NAMED/BRANCH/branches.json",
-        "key": "candidates.hour",
-        "also": [
-          "components/dashboard/ChartResonanceScreen.jsx:21 HOURS (br, animal and win of the twelve rows, lines 22 to 33. The app reads this code copy until its B26 batch switches the screen.)"
-        ]
+        "key": "candidates.hour"
       },
       "pages": [
         "profile.hour.result"
       ],
       "flags": [],
       "flag_note": {},
-      "notes": "Three parts a branch hour: the character, the animal name, the clock window. 36 units. The animal names repeat code.yearSign.YEAR_ANIMAL, here as the names of the twelve double-hours. The new design does not print the animal (ruling Q9 of 4 December): the hour reads by its character and its clock window. The twelve names stay in the table for the older version. B26 S8 (8 December 2026): the words moved into the station file beside the card of BRANCH (owner Q34), read from the code by script, never retyped. Forms: sign (br in the code), animal and window (win). Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/dashboard/ChartResonanceScreen.jsx, HOURS.",
+      "notes": "Three parts a branch hour: the character, the animal name, the clock window. 36 units. The animal names repeat code.yearSign.YEAR_ANIMAL, here as the names of the twelve double-hours. The new design does not print the animal (ruling Q9 of 4 December): the hour reads by its character and its clock window. The twelve names stay in the table for the older version. B26 S8 (8 December 2026): the words moved into the station file beside the card of BRANCH (owner Q34), read from the code by script, never retyped. Forms: sign (br in the code), animal and window (win). Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/dashboard/ChartResonanceScreen.jsx, HOURS. B26 G4 (9 December 2026): ChartResonanceScreen.jsx reads the sign, the animal and the clock window of each hour from the content file (H, by the branch). The page prints the sign read from the station (top.sign, h.sign). No code copy is left, so the lock is off.",
       "proof": "ChartResonanceScreen.jsx:21 to 34 HOURS holds twelve rows: branch, animal, window, and the tags the answers score. The result page prints top.br (:146) and top.win as its title (:148). The runner chips print h.br and h.win (:161). The animal column is printed only where the design pass is off (:148, :150 and :161).",
       "proposed_by": "2P4",
-      "lock_base": {
-        "00_NAMED/BRANCH/branches.json · hour[\"丑\"].animal": "0cd7b8ca1535",
-        "00_NAMED/BRANCH/branches.json · hour[\"丑\"].sign": "025de7b314cf",
-        "00_NAMED/BRANCH/branches.json · hour[\"丑\"].window": "fe08cf290144",
-        "00_NAMED/BRANCH/branches.json · hour[\"亥\"].animal": "69243f2eec87",
-        "00_NAMED/BRANCH/branches.json · hour[\"亥\"].sign": "b8b4d9a7ca0b",
-        "00_NAMED/BRANCH/branches.json · hour[\"亥\"].window": "2915d61c3ee6",
-        "00_NAMED/BRANCH/branches.json · hour[\"午\"].animal": "edc513403366",
-        "00_NAMED/BRANCH/branches.json · hour[\"午\"].sign": "577e4b04bc84",
-        "00_NAMED/BRANCH/branches.json · hour[\"午\"].window": "99ebed106939",
-        "00_NAMED/BRANCH/branches.json · hour[\"卯\"].animal": "4ea93dfb214b",
-        "00_NAMED/BRANCH/branches.json · hour[\"卯\"].sign": "2f19526ceef7",
-        "00_NAMED/BRANCH/branches.json · hour[\"卯\"].window": "e54672260be0",
-        "00_NAMED/BRANCH/branches.json · hour[\"子\"].animal": "d606ae3e2f4a",
-        "00_NAMED/BRANCH/branches.json · hour[\"子\"].sign": "a6b71dae843e",
-        "00_NAMED/BRANCH/branches.json · hour[\"子\"].window": "9a052c61b3d7",
-        "00_NAMED/BRANCH/branches.json · hour[\"寅\"].animal": "410f76d01d8a",
-        "00_NAMED/BRANCH/branches.json · hour[\"寅\"].sign": "e6fff25ec9c0",
-        "00_NAMED/BRANCH/branches.json · hour[\"寅\"].window": "1eaba2df5402",
-        "00_NAMED/BRANCH/branches.json · hour[\"巳\"].animal": "aaa73ac77213",
-        "00_NAMED/BRANCH/branches.json · hour[\"巳\"].sign": "0a15957bf9ab",
-        "00_NAMED/BRANCH/branches.json · hour[\"巳\"].window": "d6738078615b",
-        "00_NAMED/BRANCH/branches.json · hour[\"戌\"].animal": "0eb129bf9459",
-        "00_NAMED/BRANCH/branches.json · hour[\"戌\"].sign": "05e3f0061b52",
-        "00_NAMED/BRANCH/branches.json · hour[\"戌\"].window": "a189a75e61ff",
-        "00_NAMED/BRANCH/branches.json · hour[\"未\"].animal": "ac68bd931568",
-        "00_NAMED/BRANCH/branches.json · hour[\"未\"].sign": "084700c83146",
-        "00_NAMED/BRANCH/branches.json · hour[\"未\"].window": "d59bfdcc5066",
-        "00_NAMED/BRANCH/branches.json · hour[\"申\"].animal": "bfbd4b7b5252",
-        "00_NAMED/BRANCH/branches.json · hour[\"申\"].sign": "7de7745eeffd",
-        "00_NAMED/BRANCH/branches.json · hour[\"申\"].window": "0dcc7ecf47cd",
-        "00_NAMED/BRANCH/branches.json · hour[\"辰\"].animal": "bbe963c645f0",
-        "00_NAMED/BRANCH/branches.json · hour[\"辰\"].sign": "2dafa1780f6e",
-        "00_NAMED/BRANCH/branches.json · hour[\"辰\"].window": "af4a39545eb9",
-        "00_NAMED/BRANCH/branches.json · hour[\"酉\"].animal": "6ee0bf793e8a",
-        "00_NAMED/BRANCH/branches.json · hour[\"酉\"].sign": "1989fd7167aa",
-        "00_NAMED/BRANCH/branches.json · hour[\"酉\"].window": "3beead292add"
-      }
+      "engine_keys": [
+        "components/dashboard/ChartResonanceScreen.jsx:21 HOURS (the twelve branches of the rows (br), lines 22 to 33, with the representative hour and the tags the answers score: the member of the BRANCH axis, the address of the sign, the animal and the clock window in the content file. Keys of the hour finder, never printed from here. By owner Q35 it stays in code.)"
+      ]
     },
     {
       "id": "code.ChartResonanceScreen.ROUNDS",
@@ -13641,10 +13597,7 @@
       "source": {
         "kind": "station",
         "path": "TEMPLATED/tpl_hour_finder.json",
-        "key": "candidates.rounds",
-        "also": [
-          "components/dashboard/ChartResonanceScreen.jsx:37 ROUNDS (q and opts[].t: every question and answer. The tags stay in code. The app reads this code copy until its B26 batch switches the screen.)"
-        ]
+        "key": "candidates.rounds"
       },
       "pages": [
         "profile.hour.question"
@@ -13655,26 +13608,41 @@
       "flag_note": {
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
-      "notes": "15 units: 3 questions and 12 answers. Each answer carries tags that score the twelve hours. The census matched the answer Warmth to a function measure name. It is an answer option (QA2 note 1). B26 S5 (8 December 2026): the words moved into the new station file TEMPLATED/tpl_hour_finder.json, key candidates.rounds, read from the code: 15 units (1.question, 1.answers.1, 1.answers.2, 1.answers.3, 1.answers.4, 2.question, 2.answers.1, 2.answers.2, 2.answers.3, 2.answers.4, 3.question, 3.answers.1, 3.answers.2, 3.answers.3, 3.answers.4). The app still reads its code copy until the B26 batch of its file switches the screen: every code place that still holds the words is under source.also, and the words are locked in the md until then. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/dashboard/ChartResonanceScreen.jsx (ROUNDS).",
+      "notes": "15 units: 3 questions and 12 answers. Each answer carries tags that score the twelve hours. The census matched the answer Warmth to a function measure name. It is an answer option (QA2 note 1). B26 S5 (8 December 2026): the words moved into the new station file TEMPLATED/tpl_hour_finder.json, key candidates.rounds, read from the code: 15 units (1.question, 1.answers.1, 1.answers.2, 1.answers.3, 1.answers.4, 2.question, 2.answers.1, 2.answers.2, 2.answers.3, 2.answers.4, 3.question, 3.answers.1, 3.answers.2, 3.answers.3, 3.answers.4). The app still reads its code copy until the B26 batch of its file switches the screen: every code place that still holds the words is under source.also, and the words are locked in the md until then. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/dashboard/ChartResonanceScreen.jsx (ROUNDS). B26 G4 (9 December 2026): ChartResonanceScreen.jsx reads every question and answer from the content file (R, by the round and the answer). The tags each answer scores stay in code. No code copy is left, so the lock is off.",
       "proof": "ChartResonanceScreen.jsx:37 to 56 ROUNDS: three questions, four options each. Drawn at :120 (the question) and :127 (the options). The same for every reader: the page changes with the step, not with the chart.",
-      "proposed_by": "2P4",
-      "lock_base": {
-        "TEMPLATED/tpl_hour_finder.json · rounds[0].answers[0]": "c06b05f83b21",
-        "TEMPLATED/tpl_hour_finder.json · rounds[0].answers[1]": "952997ad3105",
-        "TEMPLATED/tpl_hour_finder.json · rounds[0].answers[2]": "d922f1d0bf76",
-        "TEMPLATED/tpl_hour_finder.json · rounds[0].answers[3]": "99ad60f7dc4c",
-        "TEMPLATED/tpl_hour_finder.json · rounds[0].question": "e2eb5fb16da8",
-        "TEMPLATED/tpl_hour_finder.json · rounds[1].answers[0]": "12116197b7f7",
-        "TEMPLATED/tpl_hour_finder.json · rounds[1].answers[1]": "ad5c984ce5e7",
-        "TEMPLATED/tpl_hour_finder.json · rounds[1].answers[2]": "c1e377d2ca44",
-        "TEMPLATED/tpl_hour_finder.json · rounds[1].answers[3]": "7c226217ff0c",
-        "TEMPLATED/tpl_hour_finder.json · rounds[1].question": "92ce84aa581c",
-        "TEMPLATED/tpl_hour_finder.json · rounds[2].answers[0]": "0502c257fbfd",
-        "TEMPLATED/tpl_hour_finder.json · rounds[2].answers[1]": "c587c2601ccf",
-        "TEMPLATED/tpl_hour_finder.json · rounds[2].answers[2]": "f9bab88715f8",
-        "TEMPLATED/tpl_hour_finder.json · rounds[2].answers[3]": "b5d65f0ae389",
-        "TEMPLATED/tpl_hour_finder.json · rounds[2].question": "c79d76d7f111"
-      }
+      "proposed_by": "2P4"
+    },
+    {
+      "id": "code.ChartResonanceScreen.intro",
+      "type": "text.template",
+      "name": "The hour finder's own words (its opening page, and the count over each question)",
+      "axis": "TEMPLATED",
+      "count": 1,
+      "shown_as": "TEMPLATED × 1",
+      "forms": 5,
+      "form_axis": "PART",
+      "alternates": 1,
+      "units": 5,
+      "written": 5,
+      "status": "live",
+      "source": {
+        "kind": "station",
+        "path": "TEMPLATED/tpl_hour_finder.json",
+        "key": "candidates.intro"
+      },
+      "pages": [
+        "profile.hour.intro",
+        "profile.hour.question"
+      ],
+      "flags": [
+        "AXIS_CHANGED"
+      ],
+      "flag_note": {
+        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
+      },
+      "notes": "Five forms: the eyebrow, the title, the paragraph and the button of the opening page (eyebrow, title, body, begin), and the line over each question (count: {n} of {N}). B26 G4 (9 December 2026), the J list (work/25/S5/SUMMARY.md): words the map had held as fixed labels of the two pages. Read from ChartResonanceScreen.jsx by script (work/29/G4/scripts/g4words.mjs), never retyped: 5 units in TEMPLATED/tpl_hour_finder.json candidates.intro. The page reads them from the content file, so no code copy is left and the words are not locked.",
+      "proof": "ChartResonanceScreen.jsx:99 to 107 prints the eyebrow, the title, the paragraph and the button of the opening page (intro). :118 prints the count over each question, filled with the number of the round and the number of rounds.",
+      "proposed_by": "G4"
     },
     {
       "id": "code.ChartResonanceScreen.confNote",
@@ -13692,10 +13660,7 @@
       "source": {
         "kind": "station",
         "path": "TEMPLATED/tpl_hour_finder.json",
-        "key": "candidates.conf_note",
-        "also": [
-          "components/dashboard/ChartResonanceScreen.jsx:136 confNote (high, moderate, approximate. The app reads this code copy until its B26 batch switches the screen.)"
-        ]
+        "key": "candidates.conf_note"
       },
       "pages": [
         "profile.hour.result"
@@ -13706,36 +13671,27 @@
       "flag_note": {
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
-      "notes": "Three forms of one line. The outcome is a fact of the answers, not of the chart, so it is not an archetype class. See disputes_4.md, judgement calls. Three forms by how far the best hour leads the second (ruling 35). B26 S5 (8 December 2026): the words moved into the new station file TEMPLATED/tpl_hour_finder.json, key candidates.conf_note, read from the code: 3 units (high, moderate, approximate). The app still reads its code copy until the B26 batch of its file switches the screen: every code place that still holds the words is under source.also, and the words are locked in the md until then. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/dashboard/ChartResonanceScreen.jsx (line 136 to 140: confNote).",
+      "notes": "Three forms of one line. The outcome is a fact of the answers, not of the chart, so it is not an archetype class. See disputes_4.md, judgement calls. Three forms by how far the best hour leads the second (ruling 35). B26 S5 (8 December 2026): the words moved into the new station file TEMPLATED/tpl_hour_finder.json, key candidates.conf_note, read from the code: 3 units (high, moderate, approximate). The app still reads its code copy until the B26 batch of its file switches the screen: every code place that still holds the words is under source.also, and the words are locked in the md until then. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/dashboard/ChartResonanceScreen.jsx (line 136 to 140: confNote). B26 G4 (9 December 2026): ChartResonanceScreen.jsx reads the line from the content file by the outcome (high, moderate, approximate). No code copy is left, so the lock is off.",
       "proof": "ChartResonanceScreen.jsx:136 to 140 holds three lines keyed high, moderate, approximate. resolve() (:58) sets the key from the margin between the two best scores.",
-      "proposed_by": "2P4",
-      "lock_base": {
-        "TEMPLATED/tpl_hour_finder.json · conf_note.approximate": "d52d78b9b034",
-        "TEMPLATED/tpl_hour_finder.json · conf_note.high": "ca5f7acc8d2e",
-        "TEMPLATED/tpl_hour_finder.json · conf_note.moderate": "7afeb56a1147"
-      }
+      "proposed_by": "2P4"
     },
     {
       "id": "code.ChartResonanceScreen.result_templates",
       "type": "text.template",
-      "name": "Result page patterns of the hour finder (the runner chip, the add button)",
+      "name": "Result page patterns of the hour finder (the eyebrow, the title of the found hour, the runner chip, the add button)",
       "axis": "TEMPLATED",
       "count": 1,
       "shown_as": "TEMPLATED × 1",
-      "forms": 2,
+      "forms": 4,
       "form_axis": "PART",
       "alternates": 1,
-      "units": 2,
-      "written": 2,
+      "units": 4,
+      "written": 4,
       "status": "live",
       "source": {
         "kind": "station",
         "path": "TEMPLATED/tpl_hour_finder.json",
-        "key": "candidates.result",
-        "also": [
-          "components/dashboard/ChartResonanceScreen.jsx:161 (the runner chip: runner. The app reads this code copy until its B26 batch switches the screen.)",
-          "components/dashboard/ChartResonanceScreen.jsx:165 (the add button: add)"
-        ]
+        "key": "candidates.result"
       },
       "pages": [
         "profile.hour.result"
@@ -13746,13 +13702,9 @@
       "flag_note": {
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
-      "notes": "Slots: the branch character and clock window of a runner hour. The mark (~) by the outcome. B26 S5 (8 December 2026): the words moved into the new station file TEMPLATED/tpl_hour_finder.json, key candidates.result, read from the code: 2 units (runner, add). The app still reads its code copy until the B26 batch of its file switches the screen: every code place that still holds the words is under source.also, and the words are locked in the md until then. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/dashboard/ChartResonanceScreen.jsx (line 161 and 165).",
+      "notes": "Slots: the branch character and clock window of a runner hour. The mark (~) by the outcome. B26 S5 (8 December 2026): the words moved into the new station file TEMPLATED/tpl_hour_finder.json, key candidates.result, read from the code: 2 units (runner, add). The app still reads its code copy until the B26 batch of its file switches the screen: every code place that still holds the words is under source.also, and the words are locked in the md until then. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/dashboard/ChartResonanceScreen.jsx (line 161 and 165). B26 G4 (9 December 2026): ChartResonanceScreen.jsx reads the runner chip and the add button from the content file and fills them, printed as the same pieces as before (fillParts). The mark (~) stays in code. The J list: the eyebrow of the result page (eyebrow) and the title of the found hour that elementum.life prints (hour_title: The {animal} Hour), read from the code by script, are in the station under candidates.result. No code copy is left, so the lock is off.",
       "proof": "ChartResonanceScreen.jsx:161 `also resonant · {branch} {clock window}` (two chips) and :165 `Add this hour to my chart {(~)} →`, where (~) shows unless the outcome is high.",
-      "proposed_by": "2P4",
-      "lock_base": {
-        "TEMPLATED/tpl_hour_finder.json · result.add": "9daeb304c3d3",
-        "TEMPLATED/tpl_hour_finder.json · result.runner": "32c61b749234"
-      }
+      "proposed_by": "2P4"
     },
     {
       "id": "derived.element_colour",

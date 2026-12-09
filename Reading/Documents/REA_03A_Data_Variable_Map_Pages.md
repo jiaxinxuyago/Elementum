@@ -2,9 +2,9 @@
 
 > **A generated companion of [REA_03](REA_03_Reading_Generation_Schema.md), the data variable map.** This file is written whole by `Elementum_App/tools/build-data-var-map.mjs` from `Reading/Database/datamap/pages.json`. Never edit it: change the source and run the tool. REA_03 holds the law, the flags, the totals, the axis catalogue, the variables, the obsolete list and the index of these pages (M5). The pages are a file of their own so that each document stays small enough for github.com to render.
 
-<!-- Made from Reading/Database/datamap/ (source hash da4c9c9cf14d). -->
+<!-- Made from Reading/Database/datamap/ (source hash c6a33234e770). -->
 
-139 pages and 1,077 fields, by area, then in the order of the source. A page id names a page template, not a numbered page: a reading whose page count changes with the chart is one template for each kind of page.
+139 pages and 1,083 fields, by area, then in the order of the source. A page id names a page template, not a numbered page: a reading whose page count changes with the chart is one template for each kind of page.
 
 How to read a table. The first column is the display form `[UI Field] - [Var] - [AXIS] × [Count]`, one row for each variable a field can draw. `(n to write)` means the variable is read for fewer members than its axis holds. `, each year sign` means the line is written again for every year. `no axis` is a derived number or date. A field with more than one row draws them together or picks between them. Where it picks, the last column says when. **From** is the lowest tier that sees the field, and a tier after "locked for" sees a lock in its place. **Marks** holds the flags of the variable, "singleton" for the reader's own persistent chart data drawn once, and "all shown" for a set every reader sees whole. A catalogue or an art page lists its singletons first. A field that one tier sees and the same tier meets locked has its reason under the table. The types, the flags and the axes are explained in REA_03.
 
@@ -3292,7 +3292,7 @@ Note: A catalogue: the two seats and the number, the name of the bond, then two 
 
 Fixed, the same for every reader: 11 interface labels, 7 icons, 1 picture, 1 mark.
 
-## Profile · 7 pages, 24 fields
+## Profile · 7 pages, 30 fields
 
 <a id="profile"></a>
 
@@ -3358,32 +3358,38 @@ Fixed, the same for every reader: 16 interface labels, 1 icon, 1 picture, 0 mark
 
 ### `profile.hour.intro` · Finding your hour: intro
 
-Flow page · Free, Seeker, Advisor · 0 fields · component `ChartResonanceScreen`.
+Flow page · Free, Seeker, Advisor · 4 fields · component `ChartResonanceScreen`.
 
-Note: No data field. Every string is an interface label.
+Note: Four fields of the hour finder's own words (code.ChartResonanceScreen.intro, B26 G4). Back is an interface label.
 
-No data field: every item on this page is fixed.
+| Field - Var - Axis × Count | Type | From | Marks |
+|---|---|---|---|
+| Eyebrow - code.ChartResonanceScreen.intro - TEMPLATED × 1 | text.template | Free |   |
+| Title - code.ChartResonanceScreen.intro - TEMPLATED × 1 | text.template | Free |   |
+| Opening paragraph - code.ChartResonanceScreen.intro - TEMPLATED × 1 | text.template | Free |   |
+| Begin button - code.ChartResonanceScreen.intro - TEMPLATED × 1 | text.template | Free |   |
 
-Fixed, the same for every reader: 5 interface labels, 1 icon, 0 pictures, 0 marks.
+Fixed, the same for every reader: 1 interface label, 1 icon, 0 pictures, 0 marks.
 
 <a id="profile-hour-question"></a>
 
 ### `profile.hour.question` · Finding your hour: question
 
-Flow page · Free, Seeker, Advisor · 2 fields · component `ChartResonanceScreen`.
+Flow page · Free, Seeker, Advisor · 3 fields · component `ChartResonanceScreen`.
 
 | Field - Var - Axis × Count | Type | From | Marks |
 |---|---|---|---|
 | Question - code.ChartResonanceScreen.ROUNDS - TEMPLATED × 1 | text.vocab | Free |   |
 | Answer options - code.ChartResonanceScreen.ROUNDS - TEMPLATED × 1 | text.vocab | Free |   |
+| Round count - code.ChartResonanceScreen.intro - TEMPLATED × 1 | text.template | Free |   |
 
-Fixed, the same for every reader: 2 interface labels, 1 icon, 0 pictures, 0 marks.
+Fixed, the same for every reader: 1 interface label, 1 icon, 0 pictures, 0 marks.
 
 <a id="profile-hour-result"></a>
 
 ### `profile.hour.result` · Finding your hour: result
 
-Flow page · Free, Seeker, Advisor · 5 fields · component `ChartResonanceScreen`.
+Flow page · Free, Seeker, Advisor · 6 fields · component `ChartResonanceScreen`.
 
 Note: Ruling 25: the eight fields the census read as labels are data. The result ranges over BRANCH 12.
 
@@ -3391,12 +3397,14 @@ Note: Ruling 25: the eight fields the census read as labels are data. The result
 |---|---|---|---|
 | Found hour: branch character - code.ChartResonanceScreen.HOURS - BRANCH × 12 | text.vocab | Free |   |
 | Found hour: clock window - code.ChartResonanceScreen.HOURS - BRANCH × 12 | text.vocab | Free |   |
+| Found hour: clock window - code.ChartResonanceScreen.result_templates - TEMPLATED × 1 | text.template | Free |   |
 | Confidence line - code.ChartResonanceScreen.confNote - TEMPLATED × 1 | text.reading | Free |   |
 | Runner chips - code.ChartResonanceScreen.result_templates - TEMPLATED × 1 | text.template | Free |   |
 | Runner chips - code.ChartResonanceScreen.HOURS - BRANCH × 12 | text.vocab | Free |   |
 | Add this hour button - code.ChartResonanceScreen.result_templates - TEMPLATED × 1 | text.template | Free |   |
+| Eyebrow - code.ChartResonanceScreen.result_templates - TEMPLATED × 1 | text.template | Free |   |
 
-Fixed, the same for every reader: 4 interface labels, 1 icon, 0 pictures, 0 marks.
+Fixed, the same for every reader: 3 interface labels, 1 icon, 0 pictures, 0 marks.
 
 <a id="profile-recovery"></a>
 

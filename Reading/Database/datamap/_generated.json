@@ -6,24 +6,24 @@
     "station_text": "An output that repeats text read from the station is written by a normal run, skipped by --check and not counted in writers below.",
     "quoted_reasons": "The reasons of the obsolete rows are quoted from the station as written. They are data and are not held to the prose rules."
   },
-  "hash": "da4c9c9cf14d441f190084efba2e4b952e4412bf163e590e89bdf84f46287166",
+  "hash": "c6a33234e7706f5cdf3d3b3a9f39f1be6c4108837cc3162a20bc076446eb3096",
   "source": {
     "axes.json": "3468eb02cfc512fb9477ebefe07d7c5e4768c9b286950fe11ee1811c93eb9585",
-    "variables.json": "b12e8808d0f99c2d66de47437ad31ee1d17a1cce9425b9b112c23be1611ca088",
-    "pages.json": "32afff436ade6faba45492cc5fd146f5265d2a73b0254235da8c1370dcc40fd0",
+    "variables.json": "dd6d8021ef88373df2cd3b3fad92ddc4d36d417c594fc3eead6dc36e29e0221a",
+    "pages.json": "cc387979b37d318a6f472c09f76a3631d60270f692bb742bd42c2376baea7287",
     "obsolete.json": "e67165b35de2c448c66e2a79f809c2d1c41ddcb699823304c4990060a254fb2d"
   },
   "totals": {
     "axes": 133,
-    "variables": 360,
+    "variables": 361,
     "keys": 14,
     "pages": 139,
-    "fields": 1077,
-    "bindings": 1664,
+    "fields": 1083,
+    "bindings": 1671,
     "obsolete": 273
   },
   "binary": {
-    "Reading/Database/REA_03_generation_schema.xlsx": "a9a23c8d941981620f71e53d8cdab89b693b1167389d1757532dcd20219598ab"
+    "Reading/Database/REA_03_generation_schema.xlsx": "b7b999f61b9d53a53c5e326e224420aa69e9fe004276766108bfd3b9af5bf387"
   },
   "writers": {
     "docs": [
@@ -38,9 +38,9 @@
       "Elementum_App/src/components/dev/dataVarMap.generated.json"
     ],
     "station": {
-      "files": 805,
+      "files": 806,
       "folders": {
-        "Reading/Database/templates/by_axis/json": 473,
+        "Reading/Database/templates/by_axis/json": 474,
         "Reading/Database/templates/by_axis/md": 113,
         "Reading/Database/templates/by_variable": 1,
         "Reading/Database/templates/by_variable/json": 109,

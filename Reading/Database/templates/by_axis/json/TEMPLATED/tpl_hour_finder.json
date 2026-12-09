@@ -46,7 +46,16 @@
     },
     "result": {
       "runner": "also resonant · {branch} {hour}",
-      "add": "Add this hour to my chart {mark} →"
+      "add": "Add this hour to my chart {mark} →",
+      "eyebrow": "Your hour resonates with",
+      "hour_title": "The {animal} Hour"
+    },
+    "intro": {
+      "eyebrow": "Chart Resonance",
+      "title": "Discover your birth hour",
+      "body": "Traditional readers recover an unknown birth hour by resonance — matching a person to the temperament of each 时辰 (two-hour period). A few honest answers narrow twelve possibilities to one. Take about two minutes.",
+      "begin": "Begin →",
+      "count": "{n} of {N}"
     }
   },
   "$provenance": [
@@ -83,6 +92,42 @@
         "mark": "\"(~)\" unless the outcome is high, else nothing"
       },
       "note": "runner: the chip of each of the next two hours. add: the button. Under DP2 {hour} is the clock window, on the live build the animal name."
+    },
+    {
+      "field": "intro",
+      "variable": "code.ChartResonanceScreen.intro",
+      "forms": [
+        "eyebrow",
+        "title",
+        "body",
+        "begin",
+        "count"
+      ],
+      "adopted_from": "app code, the words as the app held them at commit 6416a8e6 (9 December 2026): components/dashboard/ChartResonanceScreen.jsx:99 · components/dashboard/ChartResonanceScreen.jsx:100 · components/dashboard/ChartResonanceScreen.jsx:102 · components/dashboard/ChartResonanceScreen.jsx:107 · components/dashboard/ChartResonanceScreen.jsx:118",
+      "date": "2026-12-09",
+      "ruling": "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 batch G4 (work/21/PLAN.md section 10: the words of the J lists). Read from the code by work/29/G4/scripts/g4words.mjs, never retyped.",
+      "batch": "B26 G4",
+      "fills": {
+        "n": "the number of the round, 1 to 3",
+        "N": "the number of rounds"
+      },
+      "note": "intro: the hour finder's own words. eyebrow, title, body and begin are the opening page (intro), count the line over each question (rounds), filled with the number of the round and the number of rounds."
+    },
+    {
+      "field": "result",
+      "variable": "code.ChartResonanceScreen.result_templates",
+      "forms": [
+        "eyebrow",
+        "hour_title"
+      ],
+      "adopted_from": "app code, the words as the app held them at commit 6416a8e6 (9 December 2026): components/dashboard/ChartResonanceScreen.jsx:144 · components/dashboard/ChartResonanceScreen.jsx:148",
+      "date": "2026-12-09",
+      "ruling": "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 batch G4 (work/21/PLAN.md section 10: the words of the J lists). Read from the code by work/29/G4/scripts/g4words.mjs, never retyped.",
+      "batch": "B26 G4",
+      "fills": {
+        "animal": "the animal of the found hour"
+      },
+      "note": "eyebrow: over the found hour. hour_title: the title of the found hour on elementum.life (the design pass prints the clock window there)."
     }
   ]
 }

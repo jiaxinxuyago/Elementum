@@ -17,7 +17,7 @@
 
 | Key | Words |
 |---|---|
-| `pattern` · read-only: still shown from Elementum_App/src/components/reading/ReadingPillarChartCard.jsx, editable once its screen reads the content file | Cast without your hour. Close, not exact. Discover it → |
+| `pattern` | Cast without your hour. Close, not exact. Discover it → |
 
 ## Ore (retired words, read-only)
 

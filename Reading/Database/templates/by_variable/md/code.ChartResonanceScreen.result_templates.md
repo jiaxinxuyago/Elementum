@@ -9,27 +9,29 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 |   |   |
 |---|---|
 | Variable | `code.ChartResonanceScreen.result_templates` |
-| Name | Result page patterns of the hour finder (the runner chip, the add button) |
+| Name | Result page patterns of the hour finder (the eyebrow, the title of the found hour, the runner chip, the add button) |
 | Type | text.template |
 | Axis and count | TEMPLATED × 1 |
 | Axis | `TEMPLATED`: Written once (primitive) |
-| Forms | 2 (`PART`) |
+| Forms | 4 (`PART`) |
 | Alternates | 1 |
-| Units | 2 |
-| Written | 2 |
+| Units | 4 |
+| Written | 4 |
 | Missing | 0 |
 | Status | live |
-| Lives today | station: `TEMPLATED/tpl_hour_finder.json`, key `result`. Also in: components/dashboard/ChartResonanceScreen.jsx:161 (the runner chip: runner. The app reads this code copy until its B26 batch switches the screen.). components/dashboard/ChartResonanceScreen.jsx:165 (the add button: add) |
+| Lives today | station: `TEMPLATED/tpl_hour_finder.json`, key `result` |
 | New since the Beta 1 design | yes: the old map did not hold it |
 | Flags | `AXIS_CHANGED`: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. |
-| Notes | Slots: the branch character and clock window of a runner hour. The mark (~) by the outcome. B26 S5 (8 December 2026): the words moved into the new station file TEMPLATED/tpl_hour_finder.json, key candidates.result, read from the code: 2 units (runner, add). The app still reads its code copy until the B26 batch of its file switches the screen: every code place that still holds the words is under source.also, and the words are locked in the md until then. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/dashboard/ChartResonanceScreen.jsx (line 161 and 165). |
+| Notes | Slots: the branch character and clock window of a runner hour. The mark (~) by the outcome. B26 S5 (8 December 2026): the words moved into the new station file TEMPLATED/tpl_hour_finder.json, key candidates.result, read from the code: 2 units (runner, add). The app still reads its code copy until the B26 batch of its file switches the screen: every code place that still holds the words is under source.also, and the words are locked in the md until then. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/dashboard/ChartResonanceScreen.jsx (line 161 and 165). B26 G4 (9 December 2026): ChartResonanceScreen.jsx reads the runner chip and the add button from the content file and fills them, printed as the same pieces as before (fillParts). The mark (~) stays in code. The J list: the eyebrow of the result page (eyebrow) and the title of the found hour that elementum.life prints (hour_title: The {animal} Hour), read from the code by script, are in the station under candidates.result. No code copy is left, so the lock is off. |
 
 ## Fields that draw it
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
+- `profile.hour.result`: Found hour: clock window - code.ChartResonanceScreen.result_templates - TEMPLATED × 1 (text.template, from free)
 - `profile.hour.result`: Runner chips - code.ChartResonanceScreen.result_templates - TEMPLATED × 1 (text.template, from free)
 - `profile.hour.result`: Add this hour button - code.ChartResonanceScreen.result_templates - TEMPLATED × 1 (text.template, from free)
+- `profile.hour.result`: Eyebrow - code.ChartResonanceScreen.result_templates - TEMPLATED × 1 (text.template, from free)
 
 ## Members of TEMPLATED × 1
 

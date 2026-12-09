@@ -4,7 +4,7 @@
 
 Written and missing are the map's own count. See `Reading/Database/datamap/README.md` for the day it was taken and how to recount.
 
-**Existing axis.** This folder is the station home of the class. Its 76 variables all sit in the files of this folder. The station files are the place to edit. This card is the map of what the folder holds.
+**Existing axis.** This folder is the station home of the class. Its 77 variables all sit in the files of this folder. The station files are the place to edit. This card is the map of what the folder holds.
 
 |   |   |
 |---|---|
@@ -21,9 +21,9 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Flags | `AXIS_CHANGED`: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. |
 | Note | The folder TEMPLATED also holds the unit families of the Almanac, Life Chapters, Stars, the Blueprint, Domains and the year. Each of those is keyed by its own axis in this catalogue. |
 
-## Variables homed here (76)
+## Variables homed here (77)
 
-### Text (76)
+### Text (77)
 
 | Variable | Name | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Lives today | Pages that draw it |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -38,7 +38,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | [`tpl_depth · TEMPLATED · seat`](../../../by_variable/md/tpl_depth.TEMPLATED.seat.md) | Heavy decade bow (a seat line gives way to the decade) | text.reading | TEMPLATED × 1 | 1 | 1 | 1 | 1 | 0 | live | this folder: `TEMPLATED/tpl_depth.json`, key `units["TEMPLATED tpl_depth · seat.heavy_decade"] and its family` | guidance.domain.how, guidance.domain.seats |
 | [`tpl_depth · TEMPLATED · seen`](../../../by_variable/md/tpl_depth.TEMPLATED.seen.md) | Seen and unseen closing line | text.reading | TEMPLATED × 1 | 1 | 1 | 1 | 1 | 0 | live | this folder: `TEMPLATED/tpl_depth.json`, key `units["TEMPLATED tpl_depth · seen.close"] and its family` | guidance.blueprint.unseen |
 | [`tpl_depth · TEMPLATED · strongest`](../../../by_variable/md/tpl_depth.TEMPLATED.strongest.md) | Strongest energies line (one element, or two) | text.template | TEMPLATED × 1 | 2 | 1 | 2 | 2 | 0 | live | this folder: `TEMPLATED/tpl_depth.json`, key `units["TEMPLATED tpl_depth · strongest.one"] and its family` | guidance.blueprint.runs |
-| [`tpl_hour_chip · pattern`](../../../by_variable/md/tpl_hour_chip.pattern.md) | Hour chip line (cast without your hour) | text.template | TEMPLATED × 1 | 1 | 1 | 1 | 1 | 0 | live | this folder: `TEMPLATED/tpl_hour_chip.json`, key `pattern`. Also in: components/reading/ReadingPillarChartCard.jsx:116 (div.hour-chip, the sentence in JSX. The app reads this code copy until its B26 batch switches the screen.) | profile.chart |
+| [`tpl_hour_chip · pattern`](../../../by_variable/md/tpl_hour_chip.pattern.md) | Hour chip line (cast without your hour) | text.template | TEMPLATED × 1 | 1 | 1 | 1 | 1 | 0 | live | this folder: `TEMPLATED/tpl_hour_chip.json`, key `pattern` | profile.chart |
 | [`tpl_ladder · naming_footnote`](../../../by_variable/md/tpl_ladder.naming_footnote.md) | ladder: naming footnote | text.reading | TEMPLATED × 1 | 1 | 1 | 1 | 1 | 0 | live | this folder: `TEMPLATED/tpl_ladder.json`, key `naming_footnote` | revelation.naming, reading.daymaster.head, reading.dm.line |
 | [`tpl_ladder · model_heading`](../../../by_variable/md/tpl_ladder.model_heading.md) | ladder: model heading | text.reading | TEMPLATED × 1 | 1 | 1 | 1 | 1 | 0 | live | this folder: `TEMPLATED/tpl_ladder.json`, key `model_heading` | revelation.story.model, reading.daymaster.five |
 | [`tpl_ladder · model_close`](../../../by_variable/md/tpl_ladder.model_close.md) | ladder: model close | text.reading | TEMPLATED × 1 | 1 | 1 | 1 | 1 | 0 | live | this folder: `TEMPLATED/tpl_ladder.json`, key `model_close` | revelation.story.model |
@@ -100,11 +100,12 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | [`code.AlmanacDayB1.void_line`](../../../by_variable/md/code.AlmanacDayB1.void_line.md) | Void day line | text.reading | TEMPLATED × 1 | 1 | 1 | 1 | 1 | 0 | live | this folder: `TEMPLATED/tpl_almanac.json`, key `void_line` | almanac.day.sits.open |
 | [`code.almanacResolve.ahead`](../../../by_variable/md/code.almanacResolve.ahead.md) | What lies ahead in the decade box (a new year, a gate that opens, a new decade) | text.template | TEMPLATED × 1 | 5 | 1 | 5 | 5 | 0 | live | this folder: `TEMPLATED/tpl_almanac.json`, key `ahead` | almanac.year.zodiac.months |
 | [`code.AlmanacYearB2.lock_whole_year`](../../../by_variable/md/code.AlmanacYearB2.lock_whole_year.md) | Lock line with the year name (the whole year opens with Advisor) | text.template | TEMPLATED × 1 | 1 | 1 | 1 | 1 | 0 | live | this folder: `TEMPLATED/tpl_almanac.json`, key `lock_whole_year` | almanac.year.energy.reactions, almanac.year.measures.open, almanac.year.zodiac.stars |
-| [`code.ChartResonanceScreen.ROUNDS`](../../../by_variable/md/code.ChartResonanceScreen.ROUNDS.md) | The three questions of the hour finder and their four answers each | text.vocab | TEMPLATED × 1 | 15 | 1 | 15 | 15 | 0 | live | this folder: `TEMPLATED/tpl_hour_finder.json`, key `rounds`. Also in: components/dashboard/ChartResonanceScreen.jsx:37 ROUNDS (q and opts[].t: every question and answer. The tags stay in code. The app reads this code copy until its B26 batch switches the screen.) | profile.hour.question |
-| [`code.ChartResonanceScreen.confNote`](../../../by_variable/md/code.ChartResonanceScreen.confNote.md) | How sure the hour finder is (three lines) | text.reading | TEMPLATED × 1 | 3 | 1 | 3 | 3 | 0 | live | this folder: `TEMPLATED/tpl_hour_finder.json`, key `conf_note`. Also in: components/dashboard/ChartResonanceScreen.jsx:136 confNote (high, moderate, approximate. The app reads this code copy until its B26 batch switches the screen.) | profile.hour.result |
-| [`code.ChartResonanceScreen.result_templates`](../../../by_variable/md/code.ChartResonanceScreen.result_templates.md) | Result page patterns of the hour finder (the runner chip, the add button) | text.template | TEMPLATED × 1 | 2 | 1 | 2 | 2 | 0 | live | this folder: `TEMPLATED/tpl_hour_finder.json`, key `result`. Also in: components/dashboard/ChartResonanceScreen.jsx:161 (the runner chip: runner. The app reads this code copy until its B26 batch switches the screen.). components/dashboard/ChartResonanceScreen.jsx:165 (the add button: add) | profile.hour.result |
+| [`code.ChartResonanceScreen.ROUNDS`](../../../by_variable/md/code.ChartResonanceScreen.ROUNDS.md) | The three questions of the hour finder and their four answers each | text.vocab | TEMPLATED × 1 | 15 | 1 | 15 | 15 | 0 | live | this folder: `TEMPLATED/tpl_hour_finder.json`, key `rounds` | profile.hour.question |
+| [`code.ChartResonanceScreen.intro`](../../../by_variable/md/code.ChartResonanceScreen.intro.md) | The hour finder's own words (its opening page, and the count over each question) | text.template | TEMPLATED × 1 | 5 | 1 | 5 | 5 | 0 | live | this folder: `TEMPLATED/tpl_hour_finder.json`, key `intro` | profile.hour.intro, profile.hour.question |
+| [`code.ChartResonanceScreen.confNote`](../../../by_variable/md/code.ChartResonanceScreen.confNote.md) | How sure the hour finder is (three lines) | text.reading | TEMPLATED × 1 | 3 | 1 | 3 | 3 | 0 | live | this folder: `TEMPLATED/tpl_hour_finder.json`, key `conf_note` | profile.hour.result |
+| [`code.ChartResonanceScreen.result_templates`](../../../by_variable/md/code.ChartResonanceScreen.result_templates.md) | Result page patterns of the hour finder (the eyebrow, the title of the found hour, the runner chip, the add button) | text.template | TEMPLATED × 1 | 4 | 1 | 4 | 4 | 0 | live | this folder: `TEMPLATED/tpl_hour_finder.json`, key `result` | profile.hour.result |
 
-## New since the Beta 1 design (71)
+## New since the Beta 1 design (72)
 
 No table of the old map (REA_03 as it stood before the Beta 1 design, kept in the archive copy) names these variables.
 
@@ -177,8 +178,9 @@ No table of the old map (REA_03 as it stood before the Beta 1 design, kept in th
 - [`code.almanacResolve.ahead`](../../../by_variable/md/code.almanacResolve.ahead.md) (text.template, live): What lies ahead in the decade box (a new year, a gate that opens, a new decade)
 - [`code.AlmanacYearB2.lock_whole_year`](../../../by_variable/md/code.AlmanacYearB2.lock_whole_year.md) (text.template, live): Lock line with the year name (the whole year opens with Advisor)
 - [`code.ChartResonanceScreen.ROUNDS`](../../../by_variable/md/code.ChartResonanceScreen.ROUNDS.md) (text.vocab, live): The three questions of the hour finder and their four answers each
+- [`code.ChartResonanceScreen.intro`](../../../by_variable/md/code.ChartResonanceScreen.intro.md) (text.template, live): The hour finder's own words (its opening page, and the count over each question)
 - [`code.ChartResonanceScreen.confNote`](../../../by_variable/md/code.ChartResonanceScreen.confNote.md) (text.reading, live): How sure the hour finder is (three lines)
-- [`code.ChartResonanceScreen.result_templates`](../../../by_variable/md/code.ChartResonanceScreen.result_templates.md) (text.template, live): Result page patterns of the hour finder (the runner chip, the add button)
+- [`code.ChartResonanceScreen.result_templates`](../../../by_variable/md/code.ChartResonanceScreen.result_templates.md) (text.template, live): Result page patterns of the hour finder (the eyebrow, the title of the found hour, the runner chip, the add button)
 
 ## Obsolete here (59)
 
@@ -397,7 +399,7 @@ A field that only steers a lookup. It is not content and nobody writes for it.
 
 A retired row names a set of retired lines (a key under `__ore`), not the files that hold it. The files of this folder that hold each of the 26 sets are listed in [`00_ORE_FILES.md`](00_ORE_FILES.md). That list is read from the station.
 
-## Placeholder templates in this folder (76)
+## Placeholder templates in this folder (77)
 
 One file for each variable whose axis has its folder here. A template holds a slot for every member, form and alternate, and no reading words: a slot points at the place its line lives today, or is empty and waits for a writer. The reading code does not read these files yet. How a template works is in `Reading/Database/README.md`.
 
@@ -477,5 +479,6 @@ One file for each variable whose axis has its folder here. A template holds a sl
 | [`code.almanacResolve.ahead.template.json`](code.almanacResolve.ahead.template.json) | [`code.almanacResolve.ahead`](../../../by_variable/md/code.almanacResolve.ahead.md) | `TEMPLATED` | 5 | 5 | 0 | 0 | 0 |
 | [`code.AlmanacYearB2.lock_whole_year.template.json`](code.AlmanacYearB2.lock_whole_year.template.json) | [`code.AlmanacYearB2.lock_whole_year`](../../../by_variable/md/code.AlmanacYearB2.lock_whole_year.md) | `TEMPLATED` | 1 | 1 | 0 | 0 | 0 |
 | [`code.ChartResonanceScreen.ROUNDS.template.json`](code.ChartResonanceScreen.ROUNDS.template.json) | [`code.ChartResonanceScreen.ROUNDS`](../../../by_variable/md/code.ChartResonanceScreen.ROUNDS.md) | `TEMPLATED` | 15 | 15 | 0 | 0 | 0 |
+| [`code.ChartResonanceScreen.intro.template.json`](code.ChartResonanceScreen.intro.template.json) | [`code.ChartResonanceScreen.intro`](../../../by_variable/md/code.ChartResonanceScreen.intro.md) | `TEMPLATED` | 5 | 5 | 0 | 0 | 0 |
 | [`code.ChartResonanceScreen.confNote.template.json`](code.ChartResonanceScreen.confNote.template.json) | [`code.ChartResonanceScreen.confNote`](../../../by_variable/md/code.ChartResonanceScreen.confNote.md) | `TEMPLATED` | 3 | 3 | 0 | 0 | 0 |
-| [`code.ChartResonanceScreen.result_templates.template.json`](code.ChartResonanceScreen.result_templates.template.json) | [`code.ChartResonanceScreen.result_templates`](../../../by_variable/md/code.ChartResonanceScreen.result_templates.md) | `TEMPLATED` | 2 | 2 | 0 | 0 | 0 |
+| [`code.ChartResonanceScreen.result_templates.template.json`](code.ChartResonanceScreen.result_templates.template.json) | [`code.ChartResonanceScreen.result_templates`](../../../by_variable/md/code.ChartResonanceScreen.result_templates.md) | `TEMPLATED` | 4 | 4 | 0 | 0 | 0 |

@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.ChartResonanceScreen.result_templates, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:9608a3368d01f3cec170d66a71e882945326044150a99703687c2eb68225332b",
-  "seal_parts": "d8143f50dc78feed7ee4d31bbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc03bcb5d01c28101a4adc7ed6e8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0d2ca98509e8961ced5a3cbd74232d87d7a3c203d6991490f554fa0ec2f66c31f584a5e0a67f9d43ee0c7aa2276d7497af887d9b112ec5c5ae50e92be1ff8351c6f32019016b61ab4c48518baa1450097735ff1dab7f79a9aebbf71b128993eb0b6f70c7b77ba42a3563635a7",
+  "seal": "sha256:7320e4a1b1f5559edc4e7557ef134105e6b3e6a4cb5d3ccea303a6a922c9d770",
+  "seal_parts": "d8143f50dc78feed7ee4d31bbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc03bcb5d07b2514e24adc7ed6e8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0f1907f919e8961ced5a3cbd74232d87d91a13ed0998c8e7d7a3c203d6991490f6842c3e6203102e76462ded067f9d43ee0c7aa2276d7497af887d9b112ec5c5ae50e92be1ff8351cc48518ba220516833cebd752b7f79a9aebbf71b128993eb0b6f70c7b77ba42a3563635a7cf7379f61cfb0dab",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -14,7 +14,7 @@
   },
   "variable": {
     "id": "code.ChartResonanceScreen.result_templates",
-    "name": "Result page patterns of the hour finder (the runner chip, the add button)",
+    "name": "Result page patterns of the hour finder (the eyebrow, the title of the found hour, the runner chip, the add button)",
     "type": "text.template",
     "status": "live"
   },
@@ -26,11 +26,13 @@
     "folder": "Reading/Database/templates/by_axis/json/TEMPLATED/"
   },
   "forms": {
-    "count": 2,
+    "count": 4,
     "axis": "PART",
     "names": [
       "part 1",
-      "part 2"
+      "part 2",
+      "part 3",
+      "part 4"
     ]
   },
   "alternates": {
@@ -38,9 +40,9 @@
     "names": []
   },
   "numbers_of_the_map": {
-    "cells": 2,
-    "units": 2,
-    "written": 2,
+    "cells": 4,
+    "units": 4,
+    "written": 4,
     "to_write": 0,
     "written_and_out_of_reach": 0,
     "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
@@ -50,19 +52,15 @@
     "source": {
       "kind": "station",
       "path": "TEMPLATED/tpl_hour_finder.json",
-      "key": "candidates.result",
-      "also": [
-        "components/dashboard/ChartResonanceScreen.jsx:161 (the runner chip: runner. The app reads this code copy until its B26 batch switches the screen.)",
-        "components/dashboard/ChartResonanceScreen.jsx:165 (the add button: add)"
-      ]
+      "key": "candidates.result"
     }
   },
   "slot_states": {
     "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
   },
   "slot_count": {
-    "slots": 2,
-    "pointer": 2,
+    "slots": 4,
+    "pointer": 4,
     "computed": 0,
     "to_write": 0,
     "unreachable": 0
@@ -70,6 +68,8 @@
   "slots_listed": "by member",
   "slots": [
     {"slot":"result.runner","member":"one","form":"runner","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_hour_finder.json","key":"candidates.result.runner"}},
-    {"slot":"result.add","member":"one","form":"add","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_hour_finder.json","key":"candidates.result.add"}}
+    {"slot":"result.add","member":"one","form":"add","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_hour_finder.json","key":"candidates.result.add"}},
+    {"slot":"result.eyebrow","member":"one","form":"eyebrow","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_hour_finder.json","key":"candidates.result.eyebrow"}},
+    {"slot":"result.hour_title","member":"one","form":"hour_title","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_hour_finder.json","key":"candidates.result.hour_title"}}
   ]
 }

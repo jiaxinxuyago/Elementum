@@ -4,25 +4,21 @@
   "map": {
     "id": "code.ChartResonanceScreen.result_templates",
     "type": "text.template",
-    "name": "Result page patterns of the hour finder (the runner chip, the add button)",
+    "name": "Result page patterns of the hour finder (the eyebrow, the title of the found hour, the runner chip, the add button)",
     "axis": "TEMPLATED",
     "count": 1,
     "shown_as": "TEMPLATED × 1",
-    "forms": 2,
+    "forms": 4,
     "form_axis": "PART",
     "alternates": 1,
-    "units": 2,
-    "written": 2,
+    "units": 4,
+    "written": 4,
     "missing": 0,
     "status": "live",
     "source": {
       "kind": "station",
       "path": "TEMPLATED/tpl_hour_finder.json",
-      "key": "candidates.result",
-      "also": [
-        "components/dashboard/ChartResonanceScreen.jsx:161 (the runner chip: runner. The app reads this code copy until its B26 batch switches the screen.)",
-        "components/dashboard/ChartResonanceScreen.jsx:165 (the add button: add)"
-      ]
+      "key": "candidates.result"
     },
     "flags": [
       "AXIS_CHANGED"
@@ -30,13 +26,21 @@
     "flag_note": {
       "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
     },
-    "notes": "Slots: the branch character and clock window of a runner hour. The mark (~) by the outcome. B26 S5 (8 December 2026): the words moved into the new station file TEMPLATED/tpl_hour_finder.json, key candidates.result, read from the code: 2 units (runner, add). The app still reads its code copy until the B26 batch of its file switches the screen: every code place that still holds the words is under source.also, and the words are locked in the md until then. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/dashboard/ChartResonanceScreen.jsx (line 161 and 165).",
+    "notes": "Slots: the branch character and clock window of a runner hour. The mark (~) by the outcome. B26 S5 (8 December 2026): the words moved into the new station file TEMPLATED/tpl_hour_finder.json, key candidates.result, read from the code: 2 units (runner, add). The app still reads its code copy until the B26 batch of its file switches the screen: every code place that still holds the words is under source.also, and the words are locked in the md until then. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/dashboard/ChartResonanceScreen.jsx (line 161 and 165). B26 G4 (9 December 2026): ChartResonanceScreen.jsx reads the runner chip and the add button from the content file and fills them, printed as the same pieces as before (fillParts). The mark (~) stays in code. The J list: the eyebrow of the result page (eyebrow) and the title of the found hour that elementum.life prints (hour_title: The {animal} Hour), read from the code by script, are in the station under candidates.result. No code copy is left, so the lock is off.",
     "pages": [
       "profile.hour.result"
     ],
     "new_since_beta1": true
   },
   "fields": [
+    {
+      "page": "profile.hour.result",
+      "field": "Found hour: clock window",
+      "shown": "Found hour: clock window - code.ChartResonanceScreen.result_templates - TEMPLATED × 1",
+      "type": "text.template",
+      "from": "free",
+      "flags": []
+    },
     {
       "page": "profile.hour.result",
       "field": "Runner chips",
@@ -49,6 +53,14 @@
       "page": "profile.hour.result",
       "field": "Add this hour button",
       "shown": "Add this hour button - code.ChartResonanceScreen.result_templates - TEMPLATED × 1",
+      "type": "text.template",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "profile.hour.result",
+      "field": "Eyebrow",
+      "shown": "Eyebrow - code.ChartResonanceScreen.result_templates - TEMPLATED × 1",
       "type": "text.template",
       "from": "free",
       "flags": []

@@ -4,7 +4,7 @@
 
 Written and missing are the map's own count. See `Reading/Database/datamap/README.md` for the day it was taken and how to recount.
 
-The map holds 360 variables. 62 sit in a pivot file the twin tool writes from the station (105 pivot files, one a station key). Each of those files carries a block "In the data variable map". The other 298 have a record file written from the map: the map's record, the fields that draw it and one row for each member of its axis.
+The map holds 361 variables. 62 sit in a pivot file the twin tool writes from the station (105 pivot files, one a station key). Each of those files carries a block "In the data variable map". The other 299 have a record file written from the map: the map's record, the fields that draw it and one row for each member of its axis.
 
 The columns "Variable" and "Axis and count" give `[Var] - [AXIS] × [Count]`. Each file lists the fields that draw the variable, as `[UI Field] - [Var] - [AXIS] × [Count]`.
 
@@ -248,7 +248,7 @@ The columns "Variable" and "Axis and count" give `[Var] - [AXIS] × [Count]`. Ea
 | `code.ChartResonanceScreen.HOURS` | The twelve branch hours of the hour finder (sign, animal, clock window) | BRANCH × 12 | 36 | 36 | 0 | live |   | [md](md/code.ChartResonanceScreen.HOURS.md) · [json](json/code.ChartResonanceScreen.HOURS.json) | map record |
 | `code.ChartResonanceScreen.ROUNDS` | The three questions of the hour finder and their four answers each | TEMPLATED × 1 | 15 | 15 | 0 | live | AXIS_CHANGED | [md](md/code.ChartResonanceScreen.ROUNDS.md) · [json](json/code.ChartResonanceScreen.ROUNDS.json) | map record with station text |
 
-## Sentence patterns: `text.template` (69)
+## Sentence patterns: `text.template` (70)
 
 | Variable | Name | Axis and count | Units | Written | Missing | Status | Flags | File | Kind of file |
 |---|---|---|---|---|---|---|---|---|---|
@@ -320,7 +320,8 @@ The columns "Variable" and "Axis and count" give `[Var] - [AXIS] × [Count]`. Ea
 | `code.AlmanacViews.season_month_line` | Birth season line of a month (which elements the season asks for, and whether the month brings them) | TEMPLATED × 1 | 3 | 3 | 0 | live | AXIS_CHANGED | [md](md/code.AlmanacViews.season_month_line.md) · [json](json/code.AlmanacViews.season_month_line.json) | map record with station text |
 | `code.almanacResolve.ahead` | What lies ahead in the decade box (a new year, a gate that opens, a new decade) | TEMPLATED × 1 | 5 | 5 | 0 | live | AXIS_CHANGED | [md](md/code.almanacResolve.ahead.md) · [json](json/code.almanacResolve.ahead.json) | map record with station text |
 | `code.AlmanacYearB2.lock_whole_year` | Lock line with the year name (the whole year opens with Advisor) | TEMPLATED × 1 | 1 | 1 | 0 | live | AXIS_CHANGED | [md](md/code.AlmanacYearB2.lock_whole_year.md) · [json](json/code.AlmanacYearB2.lock_whole_year.json) | map record with station text |
-| `code.ChartResonanceScreen.result_templates` | Result page patterns of the hour finder (the runner chip, the add button) | TEMPLATED × 1 | 2 | 2 | 0 | live | AXIS_CHANGED | [md](md/code.ChartResonanceScreen.result_templates.md) · [json](json/code.ChartResonanceScreen.result_templates.json) | map record with station text |
+| `code.ChartResonanceScreen.intro` | The hour finder's own words (its opening page, and the count over each question) | TEMPLATED × 1 | 5 | 5 | 0 | live | AXIS_CHANGED | [md](md/code.ChartResonanceScreen.intro.md) · [json](json/code.ChartResonanceScreen.intro.json) | map record with station text |
+| `code.ChartResonanceScreen.result_templates` | Result page patterns of the hour finder (the eyebrow, the title of the found hour, the runner chip, the add button) | TEMPLATED × 1 | 4 | 4 | 0 | live | AXIS_CHANGED | [md](md/code.ChartResonanceScreen.result_templates.md) · [json](json/code.ChartResonanceScreen.result_templates.json) | map record with station text |
 
 ## Metrics: `metric` (26)
 

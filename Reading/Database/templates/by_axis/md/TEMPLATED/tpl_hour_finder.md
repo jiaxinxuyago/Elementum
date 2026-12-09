@@ -17,23 +17,30 @@
 
 | Key | Words |
 |---|---|
-| `rounds[0].question` · read-only: still shown from Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx, editable once its screen reads the content file | When does your energy naturally rise? |
-| `rounds[0].answers[0]` · read-only: still shown from Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx, editable once its screen reads the content file | Before the world wakes, in stillness |
-| `rounds[0].answers[1]` · read-only: still shown from Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx, editable once its screen reads the content file | As the day begins, fresh and climbing |
-| `rounds[0].answers[2]` · read-only: still shown from Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx, editable once its screen reads the content file | At the height of day, full and bright |
-| `rounds[0].answers[3]` · read-only: still shown from Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx, editable once its screen reads the content file | As things wind down, in the quiet after |
-| `rounds[1].question` · read-only: still shown from Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx, editable once its screen reads the content file | How do you meet a new situation? |
-| `rounds[1].answers[0]` · read-only: still shown from Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx, editable once its screen reads the content file | I watch and read it first |
-| `rounds[1].answers[1]` · read-only: still shown from Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx, editable once its screen reads the content file | I move in boldly |
-| `rounds[1].answers[2]` · read-only: still shown from Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx, editable once its screen reads the content file | I find the gentle way in |
-| `rounds[1].answers[3]` · read-only: still shown from Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx, editable once its screen reads the content file | I look for the clever angle |
-| `rounds[2].question` · read-only: still shown from Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx, editable once its screen reads the content file | What do people most rely on you for? |
-| `rounds[2].answers[0]` · read-only: still shown from Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx, editable once its screen reads the content file | Steadiness |
-| `rounds[2].answers[1]` · read-only: still shown from Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx, editable once its screen reads the content file | Vision |
-| `rounds[2].answers[2]` · read-only: still shown from Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx, editable once its screen reads the content file | Warmth |
-| `rounds[2].answers[3]` · read-only: still shown from Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx, editable once its screen reads the content file | Precision |
-| `conf_note.high` · read-only: still shown from Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx, editable once its screen reads the content file | A clear resonance. Your hour reads with confidence. |
-| `conf_note.moderate` · read-only: still shown from Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx, editable once its screen reads the content file | A strong resonance, with a close second. Your hour stem will carry a ~ until confirmed. |
-| `conf_note.approximate` · read-only: still shown from Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx, editable once its screen reads the content file | Two periods resonate nearly equally. We’ll use the closest, marked ~ as approximate. |
-| `result.runner` · read-only: still shown from Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx, editable once its screen reads the content file | also resonant · {branch} {hour} |
-| `result.add` · read-only: still shown from Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx, editable once its screen reads the content file | Add this hour to my chart {mark} → |
+| `rounds[0].question` | When does your energy naturally rise? |
+| `rounds[0].answers[0]` | Before the world wakes, in stillness |
+| `rounds[0].answers[1]` | As the day begins, fresh and climbing |
+| `rounds[0].answers[2]` | At the height of day, full and bright |
+| `rounds[0].answers[3]` | As things wind down, in the quiet after |
+| `rounds[1].question` | How do you meet a new situation? |
+| `rounds[1].answers[0]` | I watch and read it first |
+| `rounds[1].answers[1]` | I move in boldly |
+| `rounds[1].answers[2]` | I find the gentle way in |
+| `rounds[1].answers[3]` | I look for the clever angle |
+| `rounds[2].question` | What do people most rely on you for? |
+| `rounds[2].answers[0]` | Steadiness |
+| `rounds[2].answers[1]` | Vision |
+| `rounds[2].answers[2]` | Warmth |
+| `rounds[2].answers[3]` | Precision |
+| `conf_note.high` | A clear resonance. Your hour reads with confidence. |
+| `conf_note.moderate` | A strong resonance, with a close second. Your hour stem will carry a ~ until confirmed. |
+| `conf_note.approximate` | Two periods resonate nearly equally. We’ll use the closest, marked ~ as approximate. |
+| `result.runner` | also resonant · {branch} {hour} |
+| `result.add` | Add this hour to my chart {mark} → |
+| `result.eyebrow` | Your hour resonates with |
+| `result.hour_title` | The {animal} Hour |
+| `intro.eyebrow` | Chart Resonance |
+| `intro.title` | Discover your birth hour |
+| `intro.body` | Traditional readers recover an unknown birth hour by resonance — matching a person to the temperament of each 时辰 (two-hour period). A few honest answers narrow twelve possibilities to one. Take about two minutes. |
+| `intro.begin` | Begin → |
+| `intro.count` | {n} of {N} |

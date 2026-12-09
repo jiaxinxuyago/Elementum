@@ -1,11 +1,11 @@
 # REA_03 · Reading Generation Schema: the data variable map
 
 <!-- GENERATED:datamap:headline START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash da4c9c9cf14d). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash c6a33234e770). Do not edit between the marks. -->
 
 - **Axes:** 133, of which 122 live and 11 obsolete. Each has its count, basis and proof in [M3](#m3).
-- **Variables:** 360 on 139 pages and 1,077 fields. By type: reading text 138, vocabulary 84, sentence patterns 69, teaser text 3, icons 10, pictures 13, metrics 26, derived facts 17.
-- **Units to write:** 328 on chart classes, on 11 planned variables. 7,904 are written. A year adds the lines of one year sign: 210 units. The signs due next: 戊申 (92 units on 6 variables) and the lived form of 丙午 (92 units on 6 variables). In all 184 units on 12 variables, each with an empty slot in the placeholder template of its variable.
+- **Variables:** 361 on 139 pages and 1,083 fields. By type: reading text 138, vocabulary 84, sentence patterns 70, teaser text 3, icons 10, pictures 13, metrics 26, derived facts 17.
+- **Units to write:** 328 on chart classes, on 11 planned variables. 7,911 are written. A year adds the lines of one year sign: 210 units. The signs due next: 戊申 (92 units on 6 variables) and the lived form of 丙午 (92 units on 6 variables). In all 184 units on 12 variables, each with an empty slot in the placeholder template of its variable.
 - **New axes:** 25 in two tiers. 11 have content still to write and 14 are parts or sets of outcomes. Every written axis now has a name and a home in REA_01. 76 classes that were new on 2026-12-04 are named there since 2026-12-05, in the table under the taxonomy.
 - **Flags:** [M1 · Flags for the owner](#m1) gathers every flagged item, work to plan first. Special families: 67 axes, 116 variables, 223 fields. Text not in the station: 0 variables, 0 fields. 78 obsolete rows have no door.
 
@@ -88,9 +88,9 @@ Everything between two marks is written by `Elementum_App/tools/build-data-var-m
 ## M1 · Flags for the owner
 
 <!-- GENERATED:datamap:flags START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash da4c9c9cf14d). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash c6a33234e770). Do not edit between the marks. -->
 
-The map holds 133 axes, 360 variables, 139 pages and 1,077 fields. 25 axes are new: 11 have content still to write and 14 are parts or sets of outcomes. Every written axis now has a name and a home in REA_01. 76 classes that were new on 2026-12-04 are named there since 2026-12-05, in the table under the taxonomy. 223 fields home to a special family (67 axes, 116 variables). The totals of every flag, each in its unit, are in M2 under "Flags, counted".
+The map holds 133 axes, 361 variables, 139 pages and 1,083 fields. 25 axes are new: 11 have content still to write and 14 are parts or sets of outcomes. Every written axis now has a name and a home in REA_01. 76 classes that were new on 2026-12-04 are named there since 2026-12-05, in the table under the taxonomy. 223 fields home to a special family (67 axes, 116 variables). The totals of every flag, each in its unit, are in M2 under "Flags, counted".
 
 Read in this order. Part 1 is the work to plan. Parts 2 and 3 need a name and a home and no writing. Part 4 lists the fields whose home is not a plain archetype family. Part 5 holds the other flags. Part 6 points at the judgement calls and at the defects met on the way.
 
@@ -342,7 +342,7 @@ An axis whose count or name in the older map (REA_01, the REA_03 of before 2026-
 - `DOMAIN × 8` (live): The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D). Variables: 12.
 - `TG_PAIRING × 9` (live): REA_01 and the folder call it TG·PATTERN ×9. The contract file gives tgPattern ×5, which is a different and obsolete class (CHART_PATTERN). The map names this one TG_PAIRING (ruling D). Variables: 4.
 - `GOD·POSITION × 70` (live): REA_03 section 1 gives POSITION ×7. The folder POSITION holds 70 files, god by seat. The map names the compound GOD_POSITION and keeps POSITION for the seven seats (ruling 1). Variables: 3.
-- `TEMPLATED × 1` (live): REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. Variables: 76.
+- `TEMPLATED × 1` (live): REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. Variables: 77.
 - `STEM·BAND·PATTERN × 150` (obsolete): REA_01 and REA_03 still name STEM·BAND·PATTERN ×150. The folder is held and empty, no pattern grain is left in code and nothing reads it (ruling 13). Variables: 0.
 - `CHART_PATTERN × 5` (obsolete): The contract file calls it tgPattern ×5. No content is keyed by it. It is not TG_PAIRING. Variables: 0.
 - `SCHEMA_LIFE_DOMAIN × 4` (obsolete): The contract file gives lifeDomain 4. The engine has DOMAIN 8. Variables: 0.
@@ -473,14 +473,14 @@ One entry a family: the pages, and on each page the fields that draw it.
 ## M2 · Totals
 
 <!-- GENERATED:datamap:totals START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash da4c9c9cf14d). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash c6a33234e770). Do not edit between the marks. -->
 
 | What | Count | Split |
 |---|---|---|
 | Axes | 133 | By kind: primitive 37, computed 46, compound 29, pair 7, calendar 8, form 5, alternate 1. By status: live 122, obsolete 11. New: 25 (to write 11, part only 14) |
-| Variables | 360 | By status: live 333, partial 7, planned 11, dormant 9. And 14 keys that steer a lookup and hold no content |
+| Variables | 361 | By status: live 334, partial 7, planned 11, dormant 9. And 14 keys that steer a lookup and hold no content |
 | Pages | 139 | By area: firstrun 12, revelation 6, reading 28, guidance 28, codex 2, almanac 37, compat 14, profile 7, upgrade 3, app 2. By kind: art 6, flow 20, reading 93, catalogue 11, utility 9. Read from code and not walked: 8 |
-| Fields | 1,077 | 1,664 bindings to variables. By type: text.reading 169, text.vocab 216, text.template 128, text.teaser 19, icon 98, image 148, metric 85, derived 214. Singleton 242, shown whole 9 |
+| Fields | 1,083 | 1,671 bindings to variables. By type: text.reading 169, text.vocab 216, text.template 134, text.teaser 19, icon 98, image 148, metric 85, derived 214. Singleton 242, shown whole 9 |
 | Obsolete rows | 273 | written_no_page 63, old_design_only 20, parked_by_ruling 4, retired_ore 128, held_empty 8, axis_obsolete 12, icon_unused 30, image_unused 8 |
 
 ### Variables by type and status, and their units
@@ -491,13 +491,13 @@ Units of chart classes are what must exist once: Units = Written + Missing on ev
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | `text.reading` | 138 | 123 | 2 | 11 | 2 | 6,504 | 6,176 | 328 | 0 | 23 | 170 | 235 | 150 |
 | `text.vocab` | 84 | 76 | 3 | 0 | 5 | 1,157 | 1,157 | 0 | 0 | 389 | 3 | 6 | 0 |
-| `text.template` | 69 | 67 | 0 | 0 | 2 | 330 | 330 | 0 | 0 | 8 | 34 | 51 | 34 |
+| `text.template` | 70 | 68 | 0 | 0 | 2 | 337 | 337 | 0 | 0 | 8 | 34 | 51 | 34 |
 | `text.teaser` | 3 | 2 | 1 | 0 | 0 | 30 | 30 | 0 | 0 | 0 | 2 | 4 | 0 |
 | `icon` | 10 | 10 | 0 | 0 | 0 | 50 | 50 | 0 | 0 | 0 | 0 | 0 | 0 |
 | `image` | 13 | 12 | 1 | 0 | 0 | 161 | 161 | 0 | 0 | 0 | 1 | 1 | 0 |
 | `metric` | 26 | 26 | 0 | 0 | 0 | 0 | 0 | 0 | 480 | 0 | 0 | 0 | 0 |
 | `derived` | 17 | 17 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| **all** | 360 | 333 | 7 | 11 | 9 | 8,232 | 7,904 | 328 | 480 | 420 | 210 | 297 | 184 |
+| **all** | 361 | 334 | 7 | 11 | 9 | 8,239 | 7,911 | 328 | 480 | 420 | 210 | 297 | 184 |
 
 **Planned and not written:** 11 variables, 328 units. CBR-1 A: `MEASURES.function_line` 75. CBR-1 A: `MEASURES.day_line` 30. CBR-1 A: `MEASURES.pair_line` 21. CBR-1 A: `MEASURES.domain_line` 9. CBR-1 A: `MEASURES.day_ask` 5. CBR-1 A: `MEASURES.pair_ask` 7. CBR-1 A: `MEASURES.domain_ask` 3. CBR-2 A: `tpl_almanac · GOD · month_line` 60. CBR-3 A: `ELEMENT_GOD.edge_latent` 50. UX7 A: `tpl_almanac · ENERGY · day_portrait` 34. UX7 A: `tpl_almanac · ENERGY · month_portrait` 34.
 
@@ -533,7 +533,7 @@ One unit for each number, and the same numbers in this document, in the workbook
 | `NEW_AXIS` | 25 axes, 41 variables, 84 fields (axes: 11 to write, 14 part only) | 94 |
 | `SPECIAL_FAMILY` | 67 axes, 116 variables, 223 fields | 284 |
 | `COUNT_UNPROVEN` | 0 axes, 0 variables, 4 fields | 4 |
-| `AXIS_CHANGED` | 10 axes, 121 variables |   |
+| `AXIS_CHANGED` | 10 axes, 122 variables |   |
 | `NO_DOOR` | 78 obsolete rows |   |
 | `NOT_IN_STATION` | 0 variables, 0 fields | 0 |
 
@@ -548,7 +548,7 @@ One unit for each number, and the same numbers in this document, in the workbook
 | Codex | 2 | 8 | 16 |
 | Almanac | 37 | 278 | 470 |
 | Compatibility | 14 | 107 | 122 |
-| Profile | 7 | 24 | 29 |
+| Profile | 7 | 30 | 36 |
 | Upgrade | 3 | 7 | 7 |
 | App shell | 2 | 0 | 0 |
 
@@ -559,7 +559,7 @@ One unit for each number, and the same numbers in this document, in the workbook
 ## M3 · The axis family catalogue (was §1)
 
 <!-- GENERATED:datamap:axes START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash da4c9c9cf14d). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash c6a33234e770). Do not edit between the marks. -->
 
 133 axes: 122 live and 11 obsolete. An axis family is a class of archetypes: the smallest set of chart facts a field's content differs by. Its count is the number of variants that must exist. A compound is shown with `·` between its parts, and its id joins them with `_`.
 
@@ -599,7 +599,7 @@ Three tables follow: the catalogue by kind, then the basis and the proof of ever
 | `FUNCTION_MEASURE` | The fifteen function measures | 15 | FAMILY | `FUNCTION_METRICS` | 2 | 22 |   |
 | `DAY_MEASURE` | The five day measures | 5 |   |   | 5 | 13 | NEW_AXIS (to write), SPECIAL_FAMILY |
 | `DOMAIN_MEASURE` | The three measures of a part of life | 3 | DOMAIN |   | 2 | 4 | NEW_AXIS (to write), SPECIAL_FAMILY |
-| `TEMPLATED` | Written once | 1 |   | `TEMPLATED` | 76 | 166 | AXIS_CHANGED |
+| `TEMPLATED` | Written once | 1 |   | `TEMPLATED` | 77 | 173 | AXIS_CHANGED |
 | `CHART` | The whole chart | 1 |   |   | 7 | 19 |   |
 | `NONE` | No class | 0 |   |   | 12 | 240 |   |
 | `CODEX_ENTRY` | The entries of the Codex | 8 |   |   | 3 | 10 | SPECIAL_FAMILY |
@@ -1039,9 +1039,9 @@ In taxonomy order. A class of up to thirty members is listed whole. A larger cla
 ## M4 · The variables (was §3 to §6)
 
 <!-- GENERATED:datamap:variables START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash da4c9c9cf14d). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash c6a33234e770). Do not edit between the marks. -->
 
-360 variables: one table a type, sorted by axis in the order of the catalogue. Dormant variables have a table of their own at the end, and 14 keys that hold no content follow them.
+361 variables: one table a type, sorted by axis in the order of the catalogue. Dormant variables have a table of their own at the end, and 14 keys that hold no content follow them.
 
 How to read a row. **Axis × count** is the number of archetypes that each need their own content. **Units** is written of needed: the count times the forms a variant holds (a tense, a part, a tier) times its alternates (a and b versions of a line). A source that starts with `station` is under `Reading/Database/templates/by_axis/json/`, one that starts with `code` or `engine` is under `Elementum_App/src/`, and an `asset` is under `Elementum_App/public/`.
 
@@ -1185,7 +1185,7 @@ Written text of a reading page.
 | `tpl_year · hex.none` | Own sign: the line for a reader with no birth hour | `TEMPLATED × 1` | 1 of 1 | live | station · TEMPLATED/tpl_year.json · candidates.units["hex.none"] | AXIS_CHANGED |
 | `code.journeyData.words_sheet` | The words on this page (the words sheet of the Reading tab) | `TEMPLATED × 1` | 9 of 9 (9 forms) | live | station · TEMPLATED/tpl_journey.json · candidates.words_sheet (and 1 more home, listed below) | AXIS_CHANGED |
 | `code.AlmanacDayB1.void_line` | Void day line | `TEMPLATED × 1` | 1 of 1 | live | station · TEMPLATED/tpl_almanac.json · candidates.void_line | AXIS_CHANGED |
-| `code.ChartResonanceScreen.confNote` | How sure the hour finder is (three lines) | `TEMPLATED × 1` | 3 of 3 (3 forms) | live | station · TEMPLATED/tpl_hour_finder.json · candidates.conf_note (and 1 more home, listed below) | AXIS_CHANGED |
+| `code.ChartResonanceScreen.confNote` | How sure the hour finder is (three lines) | `TEMPLATED × 1` | 3 of 3 (3 forms) | live | station · TEMPLATED/tpl_hour_finder.json · candidates.conf_note | AXIS_CHANGED |
 | `code.CodexScreen.ENTRIES` | Codex entry (title, sign, body) | `CODEX_ENTRY × 8` | 40 of 40 (5 forms) | live | station · 00_NAMED/CODEX_ENTRY/codex.json · candidates.entries (and 1 more home, listed below) | SPECIAL_FAMILY |
 
 ### Vocabulary · `text.vocab` · 79 variables
@@ -1201,7 +1201,7 @@ A short written label that changes with an axis: a name, a keyword, a term.
 | `code.ProfileScreen.energy_current` | Energy current of the Day Master (Inward / Yin, Forward / Yang) | `POLARITY × 2` | 2 of 2 | live | station · 00_NAMED/POLARITY/polarities.json · candidates.energy_current (and 7 more homes, listed below) |   |
 | `STEM.archetype_name` | Day Master archetype name | `STEM × 10` | 10 of 10 | live | station · STEM/\*.json · candidates.archetype_name |   |
 | `STEM.stem_keywords` | Three keywords of the Day Master | `STEM × 10` | 30 of 30 (3 forms) | live | station · STEM/\*.json · candidates.stem_keywords |   |
-| `code.ChartResonanceScreen.HOURS` | The twelve branch hours of the hour finder (sign, animal, clock window) | `BRANCH × 12` | 36 of 36 (3 forms) | live | station · 00_NAMED/BRANCH/branches.json · candidates.hour (and 1 more home, listed below) |   |
+| `code.ChartResonanceScreen.HOURS` | The twelve branch hours of the hour finder (sign, animal, clock window) | `BRANCH × 12` | 36 of 36 (3 forms) | live | station · 00_NAMED/BRANCH/branches.json · candidates.hour |   |
 | `GOD.persona_name` | Persona name of a god | `GOD × 10` | 10 of 10 | live | station · GOD/\*.json · candidates.persona_name |   |
 | `tpl_cycle_line · relation_labels` | Relation label (what an element is to you) | `FAMILY × 5` | 5 of 5 | live | station · TEMPLATED/tpl_cycle_line.json · candidates.relation_labels | AXIS_CHANGED |
 | `tpl_ladder · function_plain` | Function in plain words | `FAMILY × 5` | 5 of 5 | live | station · TEMPLATED/tpl_ladder.json · candidates.function_plain | AXIS_CHANGED |
@@ -1271,10 +1271,10 @@ A short written label that changes with an axis: a name, a keyword, a term.
 | `tpl_year · title.world` | Titles of the ten parts of the world's sign | `TEMPLATED × 1` | 10 of 10 (10 forms by WORLD_PART) | live | station · TEMPLATED/tpl_year.json · candidates.units["title.world.asks"] and its family | AXIS_CHANGED |
 | `code.depthResolve.shareWords` | A share of the chart in words (nearly half, more than half, two thirds, three quarters) | `TEMPLATED × 1` | 4 of 4 (4 forms) | live | station · TEMPLATED/tpl_depth.json · candidates.share | AXIS_CHANGED |
 | `code.depthResolve.WHEN` | When the decades bring what protects a structure (this decade, your next decade, a later decade, ...) | `TEMPLATED × 1` | 7 of 7 (7 forms) | live | station · TEMPLATED/tpl_depth.json · candidates.when | AXIS_CHANGED |
-| `code.ChartResonanceScreen.ROUNDS` | The three questions of the hour finder and their four answers each | `TEMPLATED × 1` | 15 of 15 (15 forms) | live | station · TEMPLATED/tpl_hour_finder.json · candidates.rounds (and 1 more home, listed below) | AXIS_CHANGED |
+| `code.ChartResonanceScreen.ROUNDS` | The three questions of the hour finder and their four answers each | `TEMPLATED × 1` | 15 of 15 (15 forms) | live | station · TEMPLATED/tpl_hour_finder.json · candidates.rounds | AXIS_CHANGED |
 | `code.AlmanacViews.CODEX_NOTE` | Topic line of the Codex door behind a reading | `CODEX_ENTRY × 8 (3 to write)` | 7 of 7 | live | station · 00_NAMED/CODEX_ENTRY/codex.json · candidates.almanac_note (and 2 more homes, listed below) | SPECIAL_FAMILY |
 
-### Sentence patterns · `text.template` · 67 variables
+### Sentence patterns · `text.template` · 68 variables
 
 A sentence written once, whose slots fill from other variables.
 
@@ -1306,7 +1306,7 @@ A sentence written once, whose slots fill from other variables.
 | `tpl_almanac · PUSH · turned` | Push line, your day turns over | `TEMPLATED × 1` | 1 of 1 | live | station · TEMPLATED/tpl_almanac.json · candidates.units["PUSH · turned"] and its family | AXIS_CHANGED, surface: push |
 | `tpl_codex_tests · score` | codex tests: score | `TEMPLATED × 1` | 1 of 1 | live | station · TEMPLATED/tpl_codex_tests.json · candidates.score | AXIS_CHANGED |
 | `tpl_depth · TEMPLATED · strongest` | Strongest energies line (one element, or two) | `TEMPLATED × 1` | 2 of 2 (2 forms) | live | station · TEMPLATED/tpl_depth.json · candidates.units["TEMPLATED tpl_depth · strongest.one"] and its family | AXIS_CHANGED |
-| `tpl_hour_chip · pattern` | Hour chip line (cast without your hour) | `TEMPLATED × 1` | 1 of 1 | live | station · TEMPLATED/tpl_hour_chip.json · candidates.pattern (and 1 more home, listed below) | AXIS_CHANGED |
+| `tpl_hour_chip · pattern` | Hour chip line (cast without your hour) | `TEMPLATED × 1` | 1 of 1 | live | station · TEMPLATED/tpl_hour_chip.json · candidates.pattern | AXIS_CHANGED |
 | `tpl_ladder · need_pattern` | ladder: need pattern | `TEMPLATED × 1` | 1 of 1 | live | station · TEMPLATED/tpl_ladder.json · candidates.need_pattern | AXIS_CHANGED |
 | `tpl_relation_row · pattern` | Relation sentence (an element is your function) | `TEMPLATED × 1` | 1 of 1 | live | station · TEMPLATED/tpl_relation_row.json · candidates.pattern (and 21 more homes, listed below) | AXIS_CHANGED |
 | `tpl_rx_ribbon · pattern` | rx ribbon: pattern | `TEMPLATED × 1` | 1 of 1 | live | station · TEMPLATED/tpl_rx_ribbon.json · candidates.pattern | AXIS_CHANGED |
@@ -1345,7 +1345,8 @@ A sentence written once, whose slots fill from other variables.
 | `code.AlmanacViews.season_month_line` | Birth season line of a month (which elements the season asks for, and whether the month brings them) | `TEMPLATED × 1` | 3 of 3 (3 forms) | live | station · TEMPLATED/tpl_almanac.json · candidates.season_month | AXIS_CHANGED |
 | `code.almanacResolve.ahead` | What lies ahead in the decade box (a new year, a gate that opens, a new decade) | `TEMPLATED × 1` | 5 of 5 (5 forms) | live | station · TEMPLATED/tpl_almanac.json · candidates.ahead | AXIS_CHANGED |
 | `code.AlmanacYearB2.lock_whole_year` | Lock line with the year name (the whole year opens with Advisor) | `TEMPLATED × 1` | 1 of 1 | live | station · TEMPLATED/tpl_almanac.json · candidates.lock_whole_year | AXIS_CHANGED |
-| `code.ChartResonanceScreen.result_templates` | Result page patterns of the hour finder (the runner chip, the add button) | `TEMPLATED × 1` | 2 of 2 (2 forms) | live | station · TEMPLATED/tpl_hour_finder.json · candidates.result (and 2 more homes, listed below) | AXIS_CHANGED |
+| `code.ChartResonanceScreen.intro` | The hour finder's own words (its opening page, and the count over each question) | `TEMPLATED × 1` | 5 of 5 (5 forms) | live | station · TEMPLATED/tpl_hour_finder.json · candidates.intro | AXIS_CHANGED |
+| `code.ChartResonanceScreen.result_templates` | Result page patterns of the hour finder (the eyebrow, the title of the found hour, the runner chip, the add button) | `TEMPLATED × 1` | 4 of 4 (4 forms) | live | station · TEMPLATED/tpl_hour_finder.json · candidates.result | AXIS_CHANGED |
 | `code.CodexScreen.ref` | Codex entry: the line "In your chart" | `CODEX_ENTRY × 8 (7 to write)` | 10 of 10 (2 forms) | live | station · 00_NAMED/CODEX_ENTRY/codex.json · candidates.ref (and 8 more homes, listed below) | SPECIAL_FAMILY |
 
 ### Teaser text · `text.teaser` · 3 variables
@@ -1485,13 +1486,12 @@ A push line is sent as a notification and no page draws it. A Mentor context var
 | `derived.mentor_reply` | The Mentor's answer, written by the model when the reader asks | `no axis` | the Mentor is sent it |
 | `code.dailyGuidance.ELEMENT_HOURS` | Best hours of a day by its element, sent to the Mentor | `ELEMENT × 5` | the Mentor is sent it |
 
-### Words typed in more than one place · 36 variables
+### Words typed in more than one place · 31 variables
 
 The map holds one variable for one set of words, whatever the number of copies (ruling 48). The other homes of the same words are listed here. A change made in one home does not reach the others.
 
 | Variable | First home | Other homes |
 |---|---|---|
-| `tpl_hour_chip · pattern` | station · TEMPLATED/tpl_hour_chip.json · candidates.pattern | components/reading/ReadingPillarChartCard.jsx:116 (div.hour-chip, the sentence in JSX. The app reads this code copy until its B26 batch switches the screen.) |
 | `tpl_relation_row · pattern` | station · TEMPLATED/tpl_relation_row.json · candidates.pattern | components/journey/LadderViews.jsx:125 (with a full stop. The app reads this code copy until its B26 batch switches the screen.). components/journey/RunSequence.jsx:93 (in the aria-label, then ". Open its page"). components/journey/RunSequence.jsx:97 (the function as FnText). components/journey/EnergyJourney.jsx:65 (with " energy."). components/journey/EnergyJourney.jsx:247 (in the aria-label, then ". Read what it means in you"). components/journey/EnergyJourney.jsx:252 (with a full stop). components/journey/EnergyJourney.jsx:366 (with a full stop). components/journey/FunctionReading.jsx:37 (with a full stop). components/journey/MergedViews.jsx:382 (the function as FnText in focus). components/journey/MergedViews.jsx:567 (with " energy."). components/journey/MergedViews.jsx:578 (with " energy."). components/reading/ReadingDayMasterCard.jsx:35 (in the aria-label, then ", open its reading"). components/reading/ReadingDayMasterCard.jsx:40 (the names in bold). components/journey/JourneyStage.jsx:562 (with a full stop, the older design). components/journey/JourneyStage.jsx:841 (the names in bold, then the condition pill, the older design). components/journey/JourneyStage.jsx:856 (the names in bold, the words in span.ik-is, the grow rows of the older design). components/journey/JourneyStage.jsx:864 (the names in bold, the words in span.ik-is, the release rows of the older design). components/journey/JourneyStage.jsx:1115 (with a full stop, the older design). components/journey/JourneyStage.jsx:1205 (the LeafReader title, the older design). components/journey/JourneyStage.jsx:1220 (with a full stop, the older design). components/journey/JourneyStage.jsx:1727 (the older design) |
 | `tpl_type · circle` | station · TEMPLATED/tpl_type.json · candidates.circle | components/dashboard/tabs/CompatB1.jsx:206 (the cta form typed as a literal, the headline of the compatibility door) |
 | `image.dot_sign` | asset · /concept-arts/dots/dotf-{el}.png · InkDot · journey/inkDot.jsx | components/journey/journey.css:71 (the five plates embedded as data URIs for the wheel nodes) |
@@ -1523,10 +1523,6 @@ The map holds one variable for one set of words, whatever the number of copies (
 | `code.CompatB1.measuresHead` | station · TEMPLATED/tpl_compat.json · candidates.measures_head | components/dashboard/tabs/CompatB1.jsx:78 measuresHead (highest, top_low, even, even_between. The app reads this code copy until its B26 batch switches the screen.). components/dashboard/tabs/CompatB1.jsx:74 FORM (the give more and lead words of you_give, they_give, you_lead, they_lead). components/dashboard/tabs/CompatB1.jsx:75 say (the You and They words of you_give, they_give, you_lead, they_lead) |
 | `code.AlmanacViews.CUE` | station · 00_NAMED/DOMAIN_STATE/domain_states.json · candidates.cue | components/journey/DepthViews.jsx:218 YEAR_CUE (its own copy of the four words, read by a domain page) |
 | `code.ProfileScreen.energy_current` | station · 00_NAMED/POLARITY/polarities.json · candidates.energy_current | components/dashboard/tabs/ProfileScreen.jsx:64 energyCurrent (the two values, chosen by the polarity of the Day Master. The app reads this code copy until its B26 batch switches the screen.). components/onboarding/OnboardingSteps.jsx:923 (Forward / Yang, the same word typed as the label of a choice of the current. A fixed label of its page in the map). components/onboarding/OnboardingSteps.jsx:924 (Inward / Yin, the same word typed as the label of a choice of the current. A fixed label of its page in the map). components/dashboard/CompatFriendSteps.jsx:260 (Forward / Yang, the same word typed as the label of a choice of the current. A fixed label of its page in the map). components/dashboard/CompatFriendSteps.jsx:261 (Inward / Yin, the same word typed as the label of a choice of the current. A fixed label of its page in the map). components/dashboard/CompatFriendB1.jsx:267 (Forward / Yang, the same word typed as the label of a choice of the current. A fixed label of its page in the map). components/dashboard/CompatFriendB1.jsx:268 (Inward / Yin, the same word typed as the label of a choice of the current. A fixed label of its page in the map) |
-| `code.ChartResonanceScreen.HOURS` | station · 00_NAMED/BRANCH/branches.json · candidates.hour | components/dashboard/ChartResonanceScreen.jsx:21 HOURS (br, animal and win of the twelve rows, lines 22 to 33. The app reads this code copy until its B26 batch switches the screen.) |
-| `code.ChartResonanceScreen.ROUNDS` | station · TEMPLATED/tpl_hour_finder.json · candidates.rounds | components/dashboard/ChartResonanceScreen.jsx:37 ROUNDS (q and opts[].t: every question and answer. The tags stay in code. The app reads this code copy until its B26 batch switches the screen.) |
-| `code.ChartResonanceScreen.confNote` | station · TEMPLATED/tpl_hour_finder.json · candidates.conf_note | components/dashboard/ChartResonanceScreen.jsx:136 confNote (high, moderate, approximate. The app reads this code copy until its B26 batch switches the screen.) |
-| `code.ChartResonanceScreen.result_templates` | station · TEMPLATED/tpl_hour_finder.json · candidates.result | components/dashboard/ChartResonanceScreen.jsx:161 (the runner chip: runner. The app reads this code copy until its B26 batch switches the screen.). components/dashboard/ChartResonanceScreen.jsx:165 (the add button: add) |
 
 ### Keys, not content · 14 keys
 
@@ -1574,9 +1570,9 @@ These never change with the chart, so they are not variables. A page counts them
 ## M5 · The pages: index (was §9)
 
 <!-- GENERATED:datamap:pageindex START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash da4c9c9cf14d). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash c6a33234e770). Do not edit between the marks. -->
 
-139 pages and 1,077 fields. The tables of every page, one row a field in the form `[UI Field] - [Var] - [AXIS] × [Count]`, are in the generated companion [REA_03A](REA_03A_Data_Variable_Map_Pages.md). They are a file of their own so that each document stays small enough for github.com to render. This index lists every page by area, then in the order of the source. A page id names a page template, not a numbered page: a reading whose page count changes with the chart is one template for each kind of page.
+139 pages and 1,083 fields. The tables of every page, one row a field in the form `[UI Field] - [Var] - [AXIS] × [Count]`, are in the generated companion [REA_03A](REA_03A_Data_Variable_Map_Pages.md). They are a file of their own so that each document stays small enough for github.com to render. This index lists every page by area, then in the order of the source. A page id names a page template, not a numbered page: a reading whose page count changes with the chart is one template for each kind of page.
 
 | Area | Page | Name | Kind | Tiers | Fields | Bindings |
 |---|---|---|---|---|---|---|
@@ -1710,9 +1706,9 @@ These never change with the chart, so they are not variables. A page counts them
 | Profile | [`profile`](REA_03A_Data_Variable_Map_Pages.md#profile) | Profile and settings | utility | Free, Seeker, Advisor | 5 | 6 |
 | Profile | [`profile.auth`](REA_03A_Data_Variable_Map_Pages.md#profile-auth) | Sign in or create an account | utility | Free, Seeker, Advisor | 1 | 1 |
 | Profile | [`profile.chart`](REA_03A_Data_Variable_Map_Pages.md#profile-chart) | The birth chart (four pillars) | reading | Free, Seeker, Advisor | 11 | 14 |
-| Profile | [`profile.hour.intro`](REA_03A_Data_Variable_Map_Pages.md#profile-hour-intro) | Finding your hour: intro | flow | Free, Seeker, Advisor | 0 | 0 |
-| Profile | [`profile.hour.question`](REA_03A_Data_Variable_Map_Pages.md#profile-hour-question) | Finding your hour: question | flow | Free, Seeker, Advisor | 2 | 2 |
-| Profile | [`profile.hour.result`](REA_03A_Data_Variable_Map_Pages.md#profile-hour-result) | Finding your hour: result | flow | Free, Seeker, Advisor | 5 | 6 |
+| Profile | [`profile.hour.intro`](REA_03A_Data_Variable_Map_Pages.md#profile-hour-intro) | Finding your hour: intro | flow | Free, Seeker, Advisor | 4 | 4 |
+| Profile | [`profile.hour.question`](REA_03A_Data_Variable_Map_Pages.md#profile-hour-question) | Finding your hour: question | flow | Free, Seeker, Advisor | 3 | 3 |
+| Profile | [`profile.hour.result`](REA_03A_Data_Variable_Map_Pages.md#profile-hour-result) | Finding your hour: result | flow | Free, Seeker, Advisor | 6 | 8 |
 | Profile | [`profile.recovery`](REA_03A_Data_Variable_Map_Pages.md#profile-recovery) | The password recovery sheet (from code, not walked) | utility | Free, Seeker, Advisor | 0 | 0 |
 | Upgrade | [`upgrade.ceremony`](REA_03A_Data_Variable_Map_Pages.md#upgrade-ceremony) | The purchase ceremony (from code, not walked) | art | Free, Seeker, Advisor | 2 | 2 |
 | Upgrade | [`upgrade.sheet`](REA_03A_Data_Variable_Map_Pages.md#upgrade-sheet) | The upgrade sheet | utility | Free, Seeker, Advisor | 2 | 2 |
@@ -1727,7 +1723,7 @@ These never change with the chart, so they are not variables. A page counts them
 ## M6 · Obsolete (was §8)
 
 <!-- GENERATED:datamap:obsolete START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash da4c9c9cf14d). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash c6a33234e770). Do not edit between the marks. -->
 
 273 rows: what the app holds and the new design does not use. Nothing here is deleted: the content stays where the row says it lives. Grouped by status. Reasons are quoted from the station as written. Nothing in this list is authored further until the owner rules on it.
 

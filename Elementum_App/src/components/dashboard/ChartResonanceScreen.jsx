@@ -9,7 +9,7 @@
 // Entry: Profile "Discover your birth hour →" (unknown-hour charts).
 // ===================================================================
 
-import { useState } from 'react';
+import { useState } from 'react'; import { unit } from '../../content/readingContentLoader.js'; import { fillParts } from '../shared/fillParts.js';
 import {
   useChart, resolveLongitudeForCalc, resolveUtcOffsetForCalc, resolveLocationName, resolveGenderForCalc,
 } from '../../store/chartContext.jsx';
@@ -17,44 +17,44 @@ import { calculateBaziChart } from '../../engine/index.js';
 import { Icon } from '../shared/icons';
 import { ink, inkSoft, inkLight, bronzeDark, silk, paperHair, cardstockBg } from '../../styles/tokens';
 import { DP2 } from '../../designPass.js';   // F7 (owner Q9, 2026-12-04: "Sign and clock, no animal"): on the design pass no animal names the reader's hour, and the clock title draws lining figures (the face's own 1 reads as a letter). elementum.life keeps the animal
-// 12 时辰 — branch · animal · clock window · representative hour · tags.
+const H = (br, form) => unit('code.ChartResonanceScreen.HOURS', br, form);   // 12 时辰: the branch (a key, Q35) · its sign, animal and clock window, read from the content file (B26 G4) · representative hour · tags
 const HOURS = [
-  { br: '子', animal: 'Rat',     win: '11pm–1am', h: 0,  tags: ['night', 'still', 'inward'] },
-  { br: '丑', animal: 'Ox',      win: '1–3am',    h: 2,  tags: ['night', 'patient', 'enduring'] },
-  { br: '寅', animal: 'Tiger',   win: '3–5am',    h: 4,  tags: ['predawn', 'bold', 'pioneering'] },
-  { br: '卯', animal: 'Rabbit',  win: '5–7am',    h: 6,  tags: ['dawn', 'gentle', 'fresh'] },
-  { br: '辰', animal: 'Dragon',  win: '7–9am',    h: 8,  tags: ['morning', 'ambitious', 'expansive'] },
-  { br: '巳', animal: 'Snake',   win: '9–11am',   h: 10, tags: ['morning', 'perceptive', 'strategic'] },
-  { br: '午', animal: 'Horse',   win: '11am–1pm', h: 12, tags: ['midday', 'radiant', 'outward'] },
-  { br: '未', animal: 'Goat',    win: '1–3pm',    h: 14, tags: ['afternoon', 'warm', 'accommodating'] },
-  { br: '申', animal: 'Monkey',  win: '3–5pm',    h: 16, tags: ['afternoon', 'clever', 'inventive'] },
-  { br: '酉', animal: 'Rooster', win: '5–7pm',    h: 18, tags: ['dusk', 'precise', 'exacting'] },
-  { br: '戌', animal: 'Dog',     win: '7–9pm',    h: 20, tags: ['evening', 'loyal', 'guarded'] },
-  { br: '亥', animal: 'Pig',     win: '9–11pm',   h: 22, tags: ['evening', 'generous', 'easeful'] },
+  { br: '子', sign: H('子', 'sign'), animal: H('子', 'animal'), win: H('子', 'window'), h: 0, tags: ['night', 'still', 'inward'] },
+  { br: '丑', sign: H('丑', 'sign'), animal: H('丑', 'animal'), win: H('丑', 'window'), h: 2, tags: ['night', 'patient', 'enduring'] },
+  { br: '寅', sign: H('寅', 'sign'), animal: H('寅', 'animal'), win: H('寅', 'window'), h: 4, tags: ['predawn', 'bold', 'pioneering'] },
+  { br: '卯', sign: H('卯', 'sign'), animal: H('卯', 'animal'), win: H('卯', 'window'), h: 6, tags: ['dawn', 'gentle', 'fresh'] },
+  { br: '辰', sign: H('辰', 'sign'), animal: H('辰', 'animal'), win: H('辰', 'window'), h: 8, tags: ['morning', 'ambitious', 'expansive'] },
+  { br: '巳', sign: H('巳', 'sign'), animal: H('巳', 'animal'), win: H('巳', 'window'), h: 10, tags: ['morning', 'perceptive', 'strategic'] },
+  { br: '午', sign: H('午', 'sign'), animal: H('午', 'animal'), win: H('午', 'window'), h: 12, tags: ['midday', 'radiant', 'outward'] },
+  { br: '未', sign: H('未', 'sign'), animal: H('未', 'animal'), win: H('未', 'window'), h: 14, tags: ['afternoon', 'warm', 'accommodating'] },
+  { br: '申', sign: H('申', 'sign'), animal: H('申', 'animal'), win: H('申', 'window'), h: 16, tags: ['afternoon', 'clever', 'inventive'] },
+  { br: '酉', sign: H('酉', 'sign'), animal: H('酉', 'animal'), win: H('酉', 'window'), h: 18, tags: ['dusk', 'precise', 'exacting'] },
+  { br: '戌', sign: H('戌', 'sign'), animal: H('戌', 'animal'), win: H('戌', 'window'), h: 20, tags: ['evening', 'loyal', 'guarded'] },
+  { br: '亥', sign: H('亥', 'sign'), animal: H('亥', 'animal'), win: H('亥', 'window'), h: 22, tags: ['evening', 'generous', 'easeful'] },
 ];
 
-// 3 rounds of resonance prompts; each option carries tags that score HOURS.
+const R = (n, form) => unit('code.ChartResonanceScreen.ROUNDS', 'one', `${n}.${form}`);   // 3 rounds of resonance prompts, the words read from the content file (B26 G4). Each option carries tags that score HOURS
 const ROUNDS = [
-  { q: 'When does your energy naturally rise?', opts: [
-    { t: 'Before the world wakes, in stillness', tags: ['night', 'predawn', 'still'] },
-    { t: 'As the day begins, fresh and climbing', tags: ['dawn', 'morning', 'fresh'] },
-    { t: 'At the height of day, full and bright', tags: ['midday', 'radiant', 'outward'] },
-    { t: 'As things wind down, in the quiet after', tags: ['dusk', 'evening', 'still'] },
+  { q: R(1, 'question'), opts: [
+    { t: R(1, 'answers.1'), tags: ['night', 'predawn', 'still'] },
+    { t: R(1, 'answers.2'), tags: ['dawn', 'morning', 'fresh'] },
+    { t: R(1, 'answers.3'), tags: ['midday', 'radiant', 'outward'] },
+    { t: R(1, 'answers.4'), tags: ['dusk', 'evening', 'still'] },
   ] },
-  { q: 'How do you meet a new situation?', opts: [
-    { t: 'I watch and read it first', tags: ['perceptive', 'strategic', 'guarded'] },
-    { t: 'I move in boldly', tags: ['bold', 'pioneering', 'ambitious', 'radiant'] },
-    { t: 'I find the gentle way in', tags: ['gentle', 'warm', 'accommodating', 'easeful'] },
-    { t: 'I look for the clever angle', tags: ['clever', 'inventive', 'precise', 'exacting'] },
+  { q: R(2, 'question'), opts: [
+    { t: R(2, 'answers.1'), tags: ['perceptive', 'strategic', 'guarded'] },
+    { t: R(2, 'answers.2'), tags: ['bold', 'pioneering', 'ambitious', 'radiant'] },
+    { t: R(2, 'answers.3'), tags: ['gentle', 'warm', 'accommodating', 'easeful'] },
+    { t: R(2, 'answers.4'), tags: ['clever', 'inventive', 'precise', 'exacting'] },
   ] },
-  { q: 'What do people most rely on you for?', opts: [
-    { t: 'Steadiness', tags: ['patient', 'enduring', 'loyal'] },
-    { t: 'Vision', tags: ['pioneering', 'ambitious', 'expansive'] },
-    { t: 'Warmth', tags: ['warm', 'generous', 'easeful'] },
-    { t: 'Precision', tags: ['precise', 'exacting', 'strategic', 'perceptive'] },
+  { q: R(3, 'question'), opts: [
+    { t: R(3, 'answers.1'), tags: ['patient', 'enduring', 'loyal'] },
+    { t: R(3, 'answers.2'), tags: ['pioneering', 'ambitious', 'expansive'] },
+    { t: R(3, 'answers.3'), tags: ['warm', 'generous', 'easeful'] },
+    { t: R(3, 'answers.4'), tags: ['precise', 'exacting', 'strategic', 'perceptive'] },
   ] },
 ];
-
+const intro = (form) => unit('code.ChartResonanceScreen.intro', 'one', form); const said = (form) => unit('code.ChartResonanceScreen.result_templates', 'one', form);
 function resolve(picks) {
   const chosen = picks.flatMap((i, r) => ROUNDS[r].opts[i]?.tags || []);
   const scored = HOURS.map((hr) => ({ hr, score: hr.tags.filter((t) => chosen.includes(t)).length }));
@@ -96,15 +96,15 @@ export default function ChartResonanceScreen({ onBack, onDone }) {
   if (phase === 'intro') {
     return (
       <Shell onBack={onBack}>
-        <Eyebrow>Chart Resonance</Eyebrow>
-        <Title>Discover your birth hour</Title>
+        <Eyebrow>{intro('eyebrow')}</Eyebrow>
+        <Title>{intro('title')}</Title>
         <p style={pStyle}>
-          Traditional readers recover an unknown birth hour by resonance —
-          matching a person to the temperament of each 时辰 (two-hour period).
-          A few honest answers narrow twelve possibilities to one. Take about
-          two minutes.
+          {intro('body')}
+          {/* one text node, as JSX made it of the four typed lines it held here before (B26 G4):
+              the paragraph is TEMPLATED/tpl_hour_finder.json intro.body, read from the content file
+          */}
         </p>
-        <button type="button" onClick={() => setPhase('rounds')} style={cta}>Begin →</button>
+        <button type="button" onClick={() => setPhase('rounds')} style={cta}>{intro('begin')}</button>
       </Shell>
     );
   }
@@ -115,7 +115,7 @@ export default function ChartResonanceScreen({ onBack, onDone }) {
     return (
       <Shell k={`r${round}`} onBack={() => round === 0 ? setPhase('intro') : (setRound(round - 1), setPicks(picks.slice(0, -1)))}>
         <div style={{ fontFamily: "'EB Garamond', Georgia, serif", fontSize: 11, color: inkLight, letterSpacing: 1, marginBottom: 14 }}>
-          {round + 1} of {ROUNDS.length}
+          {fillParts(intro('count'), { n: round + 1, N: ROUNDS.length })}
         </div>
         <Title>{r.q}</Title>
         <div style={{ display: 'flex', flexDirection: 'column', gap: 10, marginTop: 18 }}>
@@ -133,19 +133,19 @@ export default function ChartResonanceScreen({ onBack, onDone }) {
 
   // ── result ──
   const top = result.top;
-  const confNote = {
-    high: 'A clear resonance. Your hour reads with confidence.',
-    moderate: 'A strong resonance, with a close second. Your hour stem will carry a ~ until confirmed.',
-    approximate: 'Two periods resonate nearly equally. We’ll use the closest, marked ~ as approximate.',
-  }[result.confidence];
+  const confNote = unit(
+    'code.ChartResonanceScreen.confNote',
+    'one',
+    result.confidence,   // high, moderate or approximate
+  );
 
   return (
     <Shell k="result" onBack={onBack}>
-      <Eyebrow>Your hour resonates with</Eyebrow>
+      <Eyebrow>{said('eyebrow')}</Eyebrow>
       <div style={{ textAlign: 'center', margin: '8px 0 16px' }}>
-        <div style={{ fontFamily: "'Noto Serif SC', serif", fontSize: 56, color: bronzeDark, lineHeight: 1 }}>{top.br}</div>
+        <div style={{ fontFamily: "'Noto Serif SC', serif", fontSize: 56, color: bronzeDark, lineHeight: 1 }}>{top.sign}</div>
         <div style={{ fontFamily: "'Cormorant Garamond', Georgia, serif", fontSize: 26, color: ink, marginTop: 6, ...(DP2 ? { fontVariantNumeric: 'lining-nums' } : null) }}>
-          {DP2 ? top.win : <>The {top.animal} Hour</>}
+          {DP2 ? top.win : <>{fillParts(said('hour_title'), { animal: top.animal })}</>}
         </div>
         {DP2 ? null : <div style={{ fontFamily: "'EB Garamond', Georgia, serif", fontSize: 13, color: inkLight, marginTop: 2 }}>{top.win}</div>}
       </div>
@@ -158,11 +158,11 @@ export default function ChartResonanceScreen({ onBack, onDone }) {
           <span key={h.br} style={{
             fontFamily: "'EB Garamond', Georgia, serif", fontSize: 11.5, color: inkLight,
             border: `1px solid ${paperHair}`, borderRadius: 999, padding: '4px 10px',
-          }}>also resonant · {h.br} {DP2 ? h.win : h.animal}</span>
+          }}>{fillParts(said('runner'), { branch: h.sign, hour: DP2 ? h.win : h.animal })}</span>
         ))}
       </div>
       <button type="button" onClick={apply} style={cta}>
-        Add this hour to my chart {result.confidence !== 'high' ? '(~)' : ''} →
+        {fillParts(said('add'), { mark: result.confidence !== 'high' ? '(~)' : '' })}
       </button>
     </Shell>
   );
