@@ -1,0 +1,65 @@
+== the station as it is, 600 cases
+155 of 199 units printed by some case. Not printed by any case: 44
+  code.depthResolve.missing_label > one > no_decade: "no decade of yours brings it"
+  code.depthResolve.need_label > absent > chart: "not in your chart"
+  code.depthResolve.need_label > absent > known_gates: "not in your known gates"
+  code.depthResolve.need_label > rank > third: "third need"
+  code.depthResolve.bond_label > bind > verb: "Binds with"
+  code.depthResolve.bond_label > harm > verb: "Harms"
+  code.depthResolve.bond_label > punish > verb: "Punishes"
+  code.depthResolve.domain_intro > one > sits_all: "All {number} sit in your {chapter}."
+  code.depthResolve.shareWords > one > under_50: "nearly half"
+  code.depthResolve.WHEN > one > now_later: "this decade and a later one"
+  code.domainsResolve.notes > one > all_open: "All four of your chapters have opened, so {own} moves with your decades from he
+  code.domainsResolve.notes > one > later_none: "Nothing in your later chapters rules {own}, so your decades set its course from
+  code.domainsResolve.notes > one > love_before35: "Love has no decade of its own, and you read it from your Home Chapter alone."
+  code.domainsResolve.notes > one > love_from35: "Love has no decade of its own, and the pattern of your Home Chapter is the one 
+  code.journeyData.words_sheet > one > decade: "Every ten years a new character runs underneath your life, set by your birth mo
+  code.journeyData.words_sheet > one > gate: "Each of your four gates is a stretch of your life: the Year Gate to fifteen, th
+  code.journeyData.words_sheet > one > seat: "Your chart has seven seats, a stem and a branch at each of four gates (the day 
+  code.journeyData.words_sheet > one > star: "The symbolic stars are an older, lighter layer of the reading. Each one colours
+  code.depthResolve.GLOSS > 七杀 > -: "pressure that forges"
+  code.depthResolve.GLOSS > 偏印 > -: "strange knowledge"
+  code.depthResolve.GLOSS > 偏财 > -: "range and side doors"
+  code.depthResolve.GLOSS > 劫财 > -: "appetite for a contest"
+  code.depthResolve.GLOSS > 正印 > -: "shelter and learning"
+  code.depthResolve.GLOSS > 正官 > -: "rules and duty"
+  code.depthResolve.GLOSS > 食神 > -: "ease and appetite"
+  code.depthResolve.STAR_GLOSS > guasu > -: "Long stretches of your own company."
+  code.depthResolve.STAR_GLOSS > guchen > -: "A need for time alone inside closeness."
+  code.depthResolve.STAR_GLOSS > hongluan > -: "Attraction and romance run high."
+  code.depthResolve.STAR_GLOSS > huagai > -: "A solitary mind drawn to art and depth."
+  code.depthResolve.STAR_GLOSS > jiangxing > -: "People follow your lead."
+  code.depthResolve.STAR_GLOSS > jiesha > -: "A quick nerve for seizing a chance."
+  code.depthResolve.STAR_GLOSS > jinyu > -: "Comfort and a gentle manner."
+  code.depthResolve.STAR_GLOSS > kongwang > -: "Effort here lands late or light."
+  code.depthResolve.STAR_GLOSS > kuigang > -: "A fierce, decisive mind."
+  code.depthResolve.STAR_GLOSS > lu > -: "A livelihood you make yourself."
+  code.depthResolve.STAR_GLOSS > taohua > -: "Charm that draws people in."
+  code.depthResolve.STAR_GLOSS > tiande > -: "Trouble passes you more lightly than most."
+  code.depthResolve.STAR_GLOSS > tianxi > -: "Celebrations gather around you."
+  code.depthResolve.STAR_GLOSS > tianyi > -: "Help from people with standing."
+  code.depthResolve.STAR_GLOSS > wangshen > -: "A mind that thinks further than it shows."
+  code.depthResolve.STAR_GLOSS > wenchang > -: "Words and study come easily."
+  code.depthResolve.STAR_GLOSS > yangren > -: "A hard, protective will."
+  code.depthResolve.STAR_GLOSS > yima > -: "Movement, travel and change of place."
+  code.depthResolve.STAR_GLOSS > yuede > -: "Effort turns trouble into gain."
+
+== every unit read as unwritten, 600 cases (the draft lines and fallbacks)
+183 of 199 units printed by some case. Not printed by any case: 16
+  code.depthResolve.missing_label > one > no_decade: "no decade of yours brings it"
+  code.depthResolve.need_label > absent > chart: "not in your chart"
+  code.depthResolve.need_label > absent > known_gates: "not in your known gates"
+  code.depthResolve.need_label > rank > third: "third need"
+  code.depthResolve.bond_label > bind > verb: "Binds with"
+  code.depthResolve.bond_label > harm > verb: "Harms"
+  code.depthResolve.bond_label > punish > verb: "Punishes"
+  code.depthResolve.domain_intro > one > sits_all: "All {number} sit in your {chapter}."
+  code.depthResolve.gap_label > one > -: "{chapter} · {age} to now · no {domain} seat."
+  code.depthResolve.period_label > one > decade_now: "{A} {persona} decade · {start} to {end} · now"
+  code.depthResolve.shareWords > one > under_50: "nearly half"
+  code.depthResolve.WHEN > one > now_later: "this decade and a later one"
+  code.journeyData.words_sheet > one > decade: "Every ten years a new character runs underneath your life, set by your birth mo
+  code.journeyData.words_sheet > one > gate: "Each of your four gates is a stretch of your life: the Year Gate to fifteen, th
+  code.journeyData.words_sheet > one > seat: "Your chart has seven seats, a stem and a branch at each of four gates (the day 
+  code.journeyData.words_sheet > one > star: "The symbolic stars are an older, lighter layer of the reading. Each one colours

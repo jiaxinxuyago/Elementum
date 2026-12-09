@@ -1,0 +1,7 @@
+== head e78916d7 B26 G2: the switched files keep every line at its number
+-- node tools/build-data-var-map.mjs: exit 0
+✓ data variable map · 133 axes, 359 variables, 139 pages, 1077 fields, 273 obsolete rows · hash 1b3e72595d21
+  wrote 0, unchanged 1419. Writers: docs 3, xlsx 1, dev 1, station 1412
+-- node tools/build-template-twins.mjs: exit 0
+✓ 299 variable records (json + md), the map block in 103 pivots and 00_INDEX.md in /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/wtG2/Reading/Database/templates/by_variable
+✓ 359 placeholder templates, one for each variable, in the folder of its axis under /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/wtG2/Reading/Database/templates/by_axis/json

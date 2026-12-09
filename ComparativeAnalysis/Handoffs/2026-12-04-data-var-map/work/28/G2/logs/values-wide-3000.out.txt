@@ -1,0 +1,16 @@
+3000 cases (plain), 16 parts each -> G2/hash3000-main.json
+3000 cases (plain), 16 parts each -> G2/hash3000-b.json
+mode plain: 3000 cases, 48000 parts compared, 0 differ
+PASS
+exit 0
+140 of 150 units printed by some case. Not printed by any case: 10
+  code.depthResolve.missing_label > one > no_decade: "no decade of yours brings it"
+  code.depthResolve.need_label > absent > chart: "not in your chart"
+  code.depthResolve.need_label > absent > known_gates: "not in your known gates"
+  code.depthResolve.need_label > rank > third: "third need"
+  code.depthResolve.bond_label > bind > verb: "Binds with"
+  code.depthResolve.bond_label > harm > verb: "Harms"
+  code.depthResolve.bond_label > punish > verb: "Punishes"
+  code.depthResolve.domain_intro > one > sits_all: "All {number} sit in your {chapter}."
+  code.depthResolve.shareWords > one > under_50: "nearly half"
+  code.depthResolve.WHEN > one > now_later: "this decade and a later one"

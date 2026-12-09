@@ -1,0 +1,7 @@
+eslint: exit 0
+npmcheck: exit 0
+status: exit 0
+engine: exit 0
+npmbuild: exit 0
+git status after npm run check: [] (empty: it wrote nothing)
+head: e78916d7 B26 G2: the switched files keep every line at its number

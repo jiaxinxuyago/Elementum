@@ -9,6 +9,3 @@
 2. src/engine/calculator.js: 23 exports of main, 23 deep-equal, gone 0
 2. src/components/dashboard/almanac/almanacResolve.js: 3 exports of main, 3 deep-equal, gone 0, new: almanacWords, chapterWords, depthWords
 2. src/components/dashboard/almanac/yearResolve.js: 2 exports of main, 2 deep-equal, gone 0, new: yearWords
-3. resolvers and engine year functions: 12114 outputs compared on 27 invented charts and 53 days, 0 differ
-PASS: 0 differences
-exit 0
