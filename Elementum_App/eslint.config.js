@@ -28,7 +28,7 @@ const BARRELS = {
 
 // The whole reading content, which no screen that loads first may import (B26 L0).
 const WHOLE_CONTENT = {
-  group: ['**/readingContentLoader', '**/readingContentLoader.js', '**/reading-content.json'],
+  group: ['**/readingContentLoader', '**/readingContentLoader.js', '**/reading-content.json', '**/readingContentDev', '**/readingContentDev.js', '**/reading-content.dev.json'],
   message:
     'A screen that loads first must not pull the whole reading content into the first paint. ' +
     'Read src/content/readingContentEager.js (the early slice, built by tools/build-reading-content.mjs, list EAGER).',

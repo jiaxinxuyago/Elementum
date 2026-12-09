@@ -8,6 +8,11 @@
 // This file holds no words: the strings below are variable ids, members and forms of the data variable map.
 // ===================================================================
 import { unit, fill } from '../../../content/readingContentLoader.js';
+// A unit the data variable map marks dev only (only a page of the design pass draws it) is read through the door of
+// the dev only part. Only a helper that no page of the live build calls may read through it (reactionWord,
+// conditionHead, landTail, landHead, lockWholeYear, codexNoteDev, yearUnwritten): the live build then holds neither
+// the helper nor the part. See src/content/readingContentDev.js.
+import { unit as devUnit } from '../../../content/readingContentDev.js';
 
 const lc = (s) => String(s ?? '').toLowerCase();
 
@@ -20,7 +25,7 @@ export const domainWord = (k) => unit('code.positions.DOMAIN_TAXONOMY', String(k
 /** The classical name of a bond, by its kind and the engine's name for it (六合, 伏吟, …). */
 export const bondWord = (kind, type) => unit('code.almanac.BOND_KIND', String(kind ?? ''), String(type ?? '')) ?? type;
 /** The classical name of a year reaction, by the engine's id for it ('shishen_qisha.officer' → 食神制杀). */
-export const reactionWord = (id, name) => unit('code.yearReactions.REACTION_ID', String(id ?? '').split('.')[0]) ?? name;
+export const reactionWord = (id, name) => devUnit('code.yearReactions.REACTION_ID', String(id ?? '').split('.')[0]) ?? name;
 /** The cue of a part of life on a period: quiet, open, tested, mixed. */
 export const cueWord = (dir) => unit('code.AlmanacViews.CUE', String(dir ?? ''));
 // the four states of a part of life on a period, as the engine names them (readPeriod, r.dir): the members of DOMAIN_STATE
@@ -35,6 +40,8 @@ const headAndRest = (parts) => (parts.length > 1 ? [parts[0], parts.slice(1).joi
 
 /** A frame of TEMPLATED/tpl_almanac.json that is a key of its own beside the units, filled. */
 const frame = (variable, form, values) => unit(variable, 'one', form, '-', values ? { values } : undefined);
+/** The same for a frame the map marks dev only. */
+const devFrame = (variable, form, values) => devUnit(variable, 'one', form, '-', values ? { values } : undefined);
 
 /** The energy row: what the reader does with the energy, the head over a matching ground, the ground row. */
 export const energyDoes = (sign) => unit('code.AlmanacViews.energy_row', sign > 0 ? 'grow' : sign < 0 ? 'release' : 'keep');
@@ -55,18 +62,20 @@ export const allQuiet = (hor) => fillParts(unit('code.AlmanacViews.also_touched'
 /** The Void day line. */
 export const voidLine = () => frame('code.AlmanacDayB1.void_line', '-');
 /** The head of the day's condition: the measure that runs highest and the one lowest, or even. */
-export const conditionHead = (top, low) => (top.level === low.level ? frame('code.AlmanacDayB1.condition_head', 'even') : frame('code.AlmanacDayB1.condition_head', 'top_low', { top: top.label, low: low.label }));
+export const conditionHead = (top, low) => (top.level === low.level ? devFrame('code.AlmanacDayB1.condition_head', 'even') : devFrame('code.AlmanacDayB1.condition_head', 'top_low', { top: top.label, low: low.label }));
 /** What the label of the month tile says after the head. */
-export const landTail = () => frame('code.AlmanacMonthB1.landHead', 'aria_tail');
+export const landTail = () => devFrame('code.AlmanacMonthB1.landHead', 'aria_tail');
 /** The head of where a month lands: its two heaviest parts, one, or none. */
-export const landHead = (lead) => (lead.length === 2 ? frame('code.AlmanacMonthB1.landHead', 'pair', { first: domainWord(lead[0]), second: domainWord(lead[1]) }) : lead.length === 1 ? frame('code.AlmanacMonthB1.landHead', 'one', { part: domainWord(lead[0]) }) : frame('code.AlmanacMonthB1.landHead', 'none'));
+export const landHead = (lead) => (lead.length === 2 ? devFrame('code.AlmanacMonthB1.landHead', 'pair', { first: domainWord(lead[0]), second: domainWord(lead[1]) }) : lead.length === 1 ? devFrame('code.AlmanacMonthB1.landHead', 'one', { part: domainWord(lead[0]) }) : devFrame('code.AlmanacMonthB1.landHead', 'none'));
 /** The Advisor lock of the year page. `year` is the year's name as it stands inside a sentence. */
-export const lockWholeYear = (year) => frame('code.AlmanacYearB2.lock_whole_year', '-', { year });
+export const lockWholeYear = (year) => devFrame('code.AlmanacYearB2.lock_whole_year', '-', { year });
 /** Where a day measure stands: a level of five, or the end a style leans to. */
 export const standWord = (b) => unit('code.MetricBars.stand_words', String(b.level), b.kind === 'style' ? 'style' : 'trait', '-', { values: { end: b.kind === 'style' ? (b.level < 3 ? b.ends[0] : b.ends[1]) : undefined } });
 /** The note under the Codex door of an Almanac page, by the Codex key the door opens. The map's member is the Codex entry. */
 const CODEX_ENTRY = { clashescombos: 'Clashes & Combinations', voidbranch: 'Void & Empty Branch', fiveelements: 'The Five Elements', luckcycles: 'Life Chapters', tengods: 'The Council' };
 export const codexNote = (key) => (CODEX_ENTRY[key] ? unit('code.AlmanacViews.CODEX_NOTE', CODEX_ENTRY[key]) : null) ?? unit('code.AlmanacViews.CODEX_NOTE', 'door', 'fallback');
+/** The same for the day page of the design pass, whose door opens the ten gods: that note is a dev only unit. */
+export const codexNoteDev = (key) => (CODEX_ENTRY[key] ? devUnit('code.AlmanacViews.CODEX_NOTE', CODEX_ENTRY[key]) : null) ?? devUnit('code.AlmanacViews.CODEX_NOTE', 'door', 'fallback');
 /** The label of the Codex door. */
 export const codexDoorLabel = () => unit('code.AlmanacViews.CODEX_NOTE', 'door', 'label');
 /** The label a screen reader reads on the stroke of a part of life: with the part's name, or the cue and weight alone. */
@@ -79,6 +88,6 @@ export const yearNameOf = (element, animal) => animalFrame('year', element, anim
 export const theAnimal = (animal) => animalFrame('animal', undefined, animal);
 // the two lines of a year not yet written, as pieces (the page prints them as children of one tag)
 export const yearNameParts = (element, animal) => fillParts(unit('code.yearSign.YEAR_ANIMAL', 'frame', 'year'), { element: elWord(element), animal });
-export const yearUnwritten = (element, animal) => fillParts(unit('code.yearSign.YEAR_ANIMAL', 'frame', 'unwritten'), { element: elWord(element), animal });
+export const yearUnwritten = (element, animal) => fillParts(devUnit('code.yearSign.YEAR_ANIMAL', 'frame', 'unwritten'), { element: elWord(element), animal });
 
 export { fill };

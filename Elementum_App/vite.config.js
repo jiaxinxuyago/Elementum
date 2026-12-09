@@ -141,6 +141,11 @@ export default defineConfig(({ command }) => ({
             // reading-content: fetched once, with the app core, and precached. Its early slice
             // (reading-content.eager.json) is not matched: it rides with the first screens that read it.
             { name: 'reading-content', test: /[\\/]src[\\/]content[\\/](reading-content\.json|readingContentLoader\.js)(\?.*)?$/, priority: 20 },
+            // The dev only part of the content file (9 December 2026): a chunk of its own, named reading-dev. Only the
+            // file is matched, not its door (readingContentDev.js, a few bytes that ride with whoever reads through it):
+            // a build that reaches no reader of the design pass drops the file, and then there is no such chunk at all
+            // (the live build: tools/qa-words-same.mjs sizes holds it to that).
+            { name: 'reading-dev', test: /[\\/]src[\\/]content[\\/]reading-content\.dev\.json(\?.*)?$/, priority: 15 },
             { name: 'content', test: /[\\/]src[\\/]content[\\/](k2|archetypeSource|domains|positions|pairs|depthChaptersEnergy|depth|depthStars|almanac|dmPools)\.js$/, priority: 10 },
           ],
         },

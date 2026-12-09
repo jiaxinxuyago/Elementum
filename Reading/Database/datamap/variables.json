@@ -5236,7 +5236,8 @@
         "journey/DepthViews.jsx (StarsPage)"
       ],
       "station_units": 50,
-      "engine": "Engine: 42 of 50 written units drawn in the main and young runs"
+      "engine": "Engine: 42 of 50 written units drawn in the main and young runs",
+      "dev_only": "The year reading: only the design pass draws it (yearResolve.js, behind DP2). The live build drops the reader, and elementum.life does not show the year reading yet."
     },
     {
       "id": "tpl_year · closing",
@@ -5280,7 +5281,8 @@
         "dashboard/almanac/AlmanacYearB2.jsx"
       ],
       "station_units": 6,
-      "engine": "Engine: 6 of 6 written units drawn in the main and young runs"
+      "engine": "Engine: 6 of 6 written units drawn in the main and young runs",
+      "dev_only": "The year reading: only the design pass draws it (yearResolve.js, behind DP2). The live build drops the reader, and elementum.life does not show the year reading yet."
     },
     {
       "id": "tpl_year · domain",
@@ -5311,7 +5313,8 @@
         "dashboard/almanac/AlmanacYearB2.jsx"
       ],
       "station_units": 30,
-      "engine": "Engine: 30 of 30 written units drawn in the main and young runs"
+      "engine": "Engine: 30 of 30 written units drawn in the main and young runs",
+      "dev_only": "The year reading: only the design pass draws it (yearResolve.js, behind DP2). The live build drops the reader, and elementum.life does not show the year reading yet."
     },
     {
       "id": "tpl_year · feel",
@@ -5360,7 +5363,8 @@
         "journey/DepthViews.jsx + DomainsViews.jsx"
       ],
       "station_units": 38,
-      "engine": "Engine: 34 of 38 written units drawn in the main and young runs"
+      "engine": "Engine: 34 of 38 written units drawn in the main and young runs",
+      "dev_only": "The year reading: only the design pass draws it (yearResolve.js, behind DP2). The live build drops the reader, and elementum.life does not show the year reading yet."
     },
     {
       "id": "tpl_year · hex",
@@ -5398,7 +5402,8 @@
         "journey/MergedViews.jsx (sheet)"
       ],
       "station_units": 449,
-      "engine": "Engine: 449 of 449 written units drawn in the main and young runs"
+      "engine": "Engine: 449 of 449 written units drawn in the main and young runs",
+      "dev_only": "The year reading: only the design pass draws it (yearResolve.js, behind DP2). The live build drops the reader, and elementum.life does not show the year reading yet."
     },
     {
       "id": "tpl_year · hex.none",
@@ -5435,7 +5440,8 @@
         "journey/DepthViews.jsx (StarsPage)",
         "journey/FunctionReading.jsx",
         "journey/MergedViews.jsx (sheet)"
-      ]
+      ],
+      "dev_only": "The year reading: only the design pass draws it (yearResolve.js, behind DP2). The live build drops the reader, and elementum.life does not show the year reading yet."
     },
     {
       "id": "tpl_year · hexname",
@@ -5471,7 +5477,8 @@
         "dashboard/almanac/AlmanacYearB2.jsx"
       ],
       "station_units": 64,
-      "engine": "Engine: 64 of 64 written units drawn in the main and young runs"
+      "engine": "Engine: 64 of 64 written units drawn in the main and young runs",
+      "dev_only": "The year reading: only the design pass draws it (yearResolve.js, behind DP2). The live build drops the reader, and elementum.life does not show the year reading yet."
     },
     {
       "id": "tpl_year · land",
@@ -5508,7 +5515,8 @@
         "dashboard/almanac/AlmanacYearB2.jsx"
       ],
       "station_units": 24,
-      "engine": "Engine: 24 of 24 written units drawn in the main and young runs"
+      "engine": "Engine: 24 of 24 written units drawn in the main and young runs",
+      "dev_only": "The year reading: only the design pass draws it (yearResolve.js, behind DP2). The live build drops the reader, and elementum.life does not show the year reading yet."
     },
     {
       "id": "tpl_year · lived.animal",
@@ -5568,7 +5576,8 @@
         "dashboard/almanac/AlmanacYearB2.jsx"
       ],
       "station_units": 25,
-      "engine": "Engine: 13 of 25 written units drawn in the main and young runs"
+      "engine": "Engine: 13 of 25 written units drawn in the main and young runs",
+      "dev_only": "The year reading: only the design pass draws it (yearResolve.js, behind DP2). The live build drops the reader, and elementum.life does not show the year reading yet."
     },
     {
       "id": "tpl_year · lived.closing",
@@ -5612,7 +5621,8 @@
         "journey/ChaptersViews.jsx"
       ],
       "station_units": 3,
-      "engine": "Engine: 3 of 3 written units drawn in the main and young runs"
+      "engine": "Engine: 3 of 3 written units drawn in the main and young runs",
+      "dev_only": "The year reading: only the design pass draws it (yearResolve.js, behind DP2). The live build drops the reader, and elementum.life does not show the year reading yet."
     },
     {
       "id": "tpl_year · lived.domain",
@@ -5644,7 +5654,8 @@
         "journey/FunctionReading.jsx"
       ],
       "station_units": 30,
-      "engine": "Engine: 30 of 30 written units drawn in the main and young runs"
+      "engine": "Engine: 30 of 30 written units drawn in the main and young runs",
+      "dev_only": "The year reading: only the design pass draws it (yearResolve.js, behind DP2). The live build drops the reader, and elementum.life does not show the year reading yet."
     },
     {
       "id": "tpl_year · lived.feel",
@@ -5690,7 +5701,8 @@
         "dashboard/almanac/AlmanacYearB2.jsx"
       ],
       "station_units": 19,
-      "engine": "Engine: 17 of 19 written units drawn in the main and young runs"
+      "engine": "Engine: 17 of 19 written units drawn in the main and young runs",
+      "dev_only": "The year reading: only the design pass draws it (yearResolve.js, behind DP2). The live build drops the reader, and elementum.life does not show the year reading yet."
     },
     {
       "id": "tpl_year · lived.land",
@@ -5725,7 +5737,8 @@
         "dashboard/almanac/AlmanacYearB2.jsx"
       ],
       "station_units": 24,
-      "engine": "Engine: 12 of 24 written units drawn in the main and young runs"
+      "engine": "Engine: 12 of 24 written units drawn in the main and young runs",
+      "dev_only": "The year reading: only the design pass draws it (yearResolve.js, behind DP2). The live build drops the reader, and elementum.life does not show the year reading yet."
     },
     {
       "id": "tpl_year · lived.lunar",
@@ -5760,7 +5773,8 @@
         "dashboard/almanac/AlmanacYearB2.jsx"
       ],
       "station_units": 2,
-      "engine": "Engine: 1 of 2 written units drawn in the main and young runs"
+      "engine": "Engine: 1 of 2 written units drawn in the main and young runs",
+      "dev_only": "The year reading: only the design pass draws it (yearResolve.js, behind DP2). The live build drops the reader, and elementum.life does not show the year reading yet."
     },
     {
       "id": "tpl_year · lived.makeup",
@@ -5806,7 +5820,8 @@
         "dashboard/almanac/AlmanacYearB2.jsx"
       ],
       "station_units": 19,
-      "engine": "Engine: 17 of 19 written units drawn in the main and young runs"
+      "engine": "Engine: 17 of 19 written units drawn in the main and young runs",
+      "dev_only": "The year reading: only the design pass draws it (yearResolve.js, behind DP2). The live build drops the reader, and elementum.life does not show the year reading yet."
     },
     {
       "id": "tpl_year · lived.mantra",
@@ -5852,7 +5867,8 @@
         "dashboard/almanac/AlmanacYearB2.jsx"
       ],
       "station_units": 19,
-      "engine": "Engine: 17 of 19 written units drawn in the main and young runs"
+      "engine": "Engine: 17 of 19 written units drawn in the main and young runs",
+      "dev_only": "The year reading: only the design pass draws it (yearResolve.js, behind DP2). The live build drops the reader, and elementum.life does not show the year reading yet."
     },
     {
       "id": "tpl_year · lived.meet",
@@ -5887,7 +5903,8 @@
         "dashboard/almanac/AlmanacYearB2.jsx"
       ],
       "station_units": 4,
-      "engine": "Engine: 4 of 4 written units drawn in the main and young runs"
+      "engine": "Engine: 4 of 4 written units drawn in the main and young runs",
+      "dev_only": "The year reading: only the design pass draws it (yearResolve.js, behind DP2). The live build drops the reader, and elementum.life does not show the year reading yet."
     },
     {
       "id": "tpl_year · lived.react",
@@ -5923,7 +5940,8 @@
         "dashboard/almanac/AlmanacYearB2.jsx"
       ],
       "station_units": 44,
-      "engine": "Engine: 41 of 44 written units drawn in the main and young runs"
+      "engine": "Engine: 41 of 44 written units drawn in the main and young runs",
+      "dev_only": "The year reading: only the design pass draws it (yearResolve.js, behind DP2). The live build drops the reader, and elementum.life does not show the year reading yet."
     },
     {
       "id": "tpl_year · lived.seasons",
@@ -5967,7 +5985,8 @@
         "dashboard/almanac/AlmanacYearB2.jsx"
       ],
       "station_units": 15,
-      "engine": "Engine: 13 of 15 written units drawn in the main and young runs"
+      "engine": "Engine: 13 of 15 written units drawn in the main and young runs",
+      "dev_only": "The year reading: only the design pass draws it (yearResolve.js, behind DP2). The live build drops the reader, and elementum.life does not show the year reading yet."
     },
     {
       "id": "tpl_year · lived.star",
@@ -6002,7 +6021,8 @@
         "dashboard/almanac/AlmanacYearB2.jsx"
       ],
       "station_units": 19,
-      "engine": "Engine: 12 of 19 written units drawn in the main and young runs"
+      "engine": "Engine: 12 of 19 written units drawn in the main and young runs",
+      "dev_only": "The year reading: only the design pass draws it (yearResolve.js, behind DP2). The live build drops the reader, and elementum.life does not show the year reading yet."
     },
     {
       "id": "tpl_year · lived.title.feel",
@@ -6038,7 +6058,8 @@
         "dashboard/almanac/AlmanacYearB2.jsx"
       ],
       "station_units": 1,
-      "engine": "Engine: 1 of 1 written units drawn in the main and young runs"
+      "engine": "Engine: 1 of 1 written units drawn in the main and young runs",
+      "dev_only": "The year reading: only the design pass draws it (yearResolve.js, behind DP2). The live build drops the reader, and elementum.life does not show the year reading yet."
     },
     {
       "id": "tpl_year · lived.title.mantra",
@@ -6074,7 +6095,8 @@
         "dashboard/almanac/AlmanacYearB2.jsx"
       ],
       "station_units": 1,
-      "engine": "Engine: 1 of 1 written units drawn in the main and young runs"
+      "engine": "Engine: 1 of 1 written units drawn in the main and young runs",
+      "dev_only": "The year reading: only the design pass draws it (yearResolve.js, behind DP2). The live build drops the reader, and elementum.life does not show the year reading yet."
     },
     {
       "id": "tpl_year · lived.title.meet",
@@ -6110,7 +6132,8 @@
         "dashboard/almanac/AlmanacYearB2.jsx"
       ],
       "station_units": 4,
-      "engine": "Engine: 4 of 4 written units drawn in the main and young runs"
+      "engine": "Engine: 4 of 4 written units drawn in the main and young runs",
+      "dev_only": "The year reading: only the design pass draws it (yearResolve.js, behind DP2). The live build drops the reader, and elementum.life does not show the year reading yet."
     },
     {
       "id": "tpl_year · lived.title.react",
@@ -6149,7 +6172,8 @@
         "dashboard/almanac/AlmanacYearB2.jsx"
       ],
       "station_units": 11,
-      "engine": "Engine: 11 of 11 written units drawn in the main and young runs"
+      "engine": "Engine: 11 of 11 written units drawn in the main and young runs",
+      "dev_only": "The year reading: only the design pass draws it (yearResolve.js, behind DP2). The live build drops the reader, and elementum.life does not show the year reading yet."
     },
     {
       "id": "tpl_year · lived.title.seasons",
@@ -6185,7 +6209,8 @@
         "dashboard/almanac/AlmanacYearB2.jsx"
       ],
       "station_units": 1,
-      "engine": "Engine: 1 of 1 written units drawn in the main and young runs"
+      "engine": "Engine: 1 of 1 written units drawn in the main and young runs",
+      "dev_only": "The year reading: only the design pass draws it (yearResolve.js, behind DP2). The live build drops the reader, and elementum.life does not show the year reading yet."
     },
     {
       "id": "tpl_year · lived.title.star",
@@ -6221,7 +6246,8 @@
         "dashboard/almanac/AlmanacYearB2.jsx"
       ],
       "station_units": 9,
-      "engine": "Engine: 6 of 9 written units drawn in the main and young runs"
+      "engine": "Engine: 6 of 9 written units drawn in the main and young runs",
+      "dev_only": "The year reading: only the design pass draws it (yearResolve.js, behind DP2). The live build drops the reader, and elementum.life does not show the year reading yet."
     },
     {
       "id": "tpl_year · lived.title.turn",
@@ -6256,7 +6282,8 @@
         "dashboard/almanac/AlmanacYearB2.jsx"
       ],
       "station_units": 1,
-      "engine": "Engine: 1 of 1 written units drawn in the main and young runs"
+      "engine": "Engine: 1 of 1 written units drawn in the main and young runs",
+      "dev_only": "The year reading: only the design pass draws it (yearResolve.js, behind DP2). The live build drops the reader, and elementum.life does not show the year reading yet."
     },
     {
       "id": "tpl_year · lived.title.world",
@@ -6291,7 +6318,8 @@
         "dashboard/almanac/AlmanacYearB2.jsx"
       ],
       "station_units": 6,
-      "engine": "Engine: 6 of 6 written units drawn in the main and young runs"
+      "engine": "Engine: 6 of 6 written units drawn in the main and young runs",
+      "dev_only": "The year reading: only the design pass draws it (yearResolve.js, behind DP2). The live build drops the reader, and elementum.life does not show the year reading yet."
     },
     {
       "id": "tpl_year · lived.turn",
@@ -6326,7 +6354,8 @@
         "dashboard/almanac/AlmanacYearB2.jsx"
       ],
       "station_units": 9,
-      "engine": "Engine: 9 of 9 written units drawn in the main and young runs"
+      "engine": "Engine: 9 of 9 written units drawn in the main and young runs",
+      "dev_only": "The year reading: only the design pass draws it (yearResolve.js, behind DP2). The live build drops the reader, and elementum.life does not show the year reading yet."
     },
     {
       "id": "tpl_year · lived.world",
@@ -6365,7 +6394,8 @@
       ],
       "station_units": 10,
       "engine": "Engine: 10 of 10 written units drawn in the main and young runs",
-      "ruling": "ruling 24"
+      "ruling": "ruling 24",
+      "dev_only": "The year reading: only the design pass draws it (yearResolve.js, behind DP2). The live build drops the reader, and elementum.life does not show the year reading yet."
     },
     {
       "id": "tpl_year · lived.worldname",
@@ -6403,7 +6433,8 @@
       "reader": [],
       "station_units": 1,
       "engine": "Engine: 1 of 1 written units drawn in the main and young runs",
-      "ruling": "ruling 24"
+      "ruling": "ruling 24",
+      "dev_only": "The year reading: only the design pass draws it (yearResolve.js, behind DP2). The live build drops the reader, and elementum.life does not show the year reading yet."
     },
     {
       "id": "tpl_year · lunar",
@@ -6438,7 +6469,8 @@
         "dashboard/almanac/AlmanacYearB2.jsx"
       ],
       "station_units": 2,
-      "engine": "Engine: 1 of 2 written units drawn in the main and young runs"
+      "engine": "Engine: 1 of 2 written units drawn in the main and young runs",
+      "dev_only": "The year reading: only the design pass draws it (yearResolve.js, behind DP2). The live build drops the reader, and elementum.life does not show the year reading yet."
     },
     {
       "id": "tpl_year · makeup",
@@ -6486,7 +6518,8 @@
         "journey/ChaptersViews.jsx"
       ],
       "station_units": 38,
-      "engine": "Engine: 34 of 38 written units drawn in the main and young runs"
+      "engine": "Engine: 34 of 38 written units drawn in the main and young runs",
+      "dev_only": "The year reading: only the design pass draws it (yearResolve.js, behind DP2). The live build drops the reader, and elementum.life does not show the year reading yet."
     },
     {
       "id": "tpl_year · mantra",
@@ -6534,7 +6567,8 @@
         "journey/DepthViews.jsx + DomainsViews.jsx"
       ],
       "station_units": 38,
-      "engine": "Engine: 34 of 38 written units drawn in the main and young runs"
+      "engine": "Engine: 34 of 38 written units drawn in the main and young runs",
+      "dev_only": "The year reading: only the design pass draws it (yearResolve.js, behind DP2). The live build drops the reader, and elementum.life does not show the year reading yet."
     },
     {
       "id": "tpl_year · meet",
@@ -6569,7 +6603,8 @@
         "dashboard/almanac/AlmanacYearB2.jsx"
       ],
       "station_units": 4,
-      "engine": "Engine: 4 of 4 written units drawn in the main and young runs"
+      "engine": "Engine: 4 of 4 written units drawn in the main and young runs",
+      "dev_only": "The year reading: only the design pass draws it (yearResolve.js, behind DP2). The live build drops the reader, and elementum.life does not show the year reading yet."
     },
     {
       "id": "tpl_year · react",
@@ -6605,7 +6640,8 @@
         "dashboard/almanac/AlmanacYearB2.jsx"
       ],
       "station_units": 44,
-      "engine": "Engine: 42 of 44 written units drawn in the main and young runs"
+      "engine": "Engine: 42 of 44 written units drawn in the main and young runs",
+      "dev_only": "The year reading: only the design pass draws it (yearResolve.js, behind DP2). The live build drops the reader, and elementum.life does not show the year reading yet."
     },
     {
       "id": "tpl_year · seasons",
@@ -6650,7 +6686,8 @@
         "dashboard/almanac/AlmanacYearB2.jsx"
       ],
       "station_units": 30,
-      "engine": "Engine: 26 of 30 written units drawn in the main and young runs"
+      "engine": "Engine: 26 of 30 written units drawn in the main and young runs",
+      "dev_only": "The year reading: only the design pass draws it (yearResolve.js, behind DP2). The live build drops the reader, and elementum.life does not show the year reading yet."
     },
     {
       "id": "tpl_year · star",
@@ -6685,7 +6722,8 @@
         "dashboard/almanac/AlmanacYearB2.jsx"
       ],
       "station_units": 19,
-      "engine": "Engine: 14 of 19 written units drawn in the main and young runs"
+      "engine": "Engine: 14 of 19 written units drawn in the main and young runs",
+      "dev_only": "The year reading: only the design pass draws it (yearResolve.js, behind DP2). The live build drops the reader, and elementum.life does not show the year reading yet."
     },
     {
       "id": "tpl_year · tease",
@@ -6725,7 +6763,8 @@
       ],
       "station_units": 4,
       "engine": "Engine: 4 of 4 written units drawn in the main and young runs",
-      "ruling": "ruling 24"
+      "ruling": "ruling 24",
+      "dev_only": "The year reading: only the design pass draws it (yearResolve.js, behind DP2). The live build drops the reader, and elementum.life does not show the year reading yet."
     },
     {
       "id": "tpl_year · title.animal",
@@ -6769,7 +6808,8 @@
       ],
       "station_units": 3,
       "engine": "Engine: 3 of 3 written units drawn in the main and young runs",
-      "ruling": "ruling 24"
+      "ruling": "ruling 24",
+      "dev_only": "The year reading: only the design pass draws it (yearResolve.js, behind DP2). The live build drops the reader, and elementum.life does not show the year reading yet."
     },
     {
       "id": "tpl_year · title.domain",
@@ -6808,7 +6848,8 @@
         "dashboard/almanac/AlmanacYearB2.jsx"
       ],
       "station_units": 8,
-      "engine": "Engine: 7 of 8 written units drawn in the main and young runs"
+      "engine": "Engine: 7 of 8 written units drawn in the main and young runs",
+      "dev_only": "The year reading: only the design pass draws it (yearResolve.js, behind DP2). The live build drops the reader, and elementum.life does not show the year reading yet."
     },
     {
       "id": "tpl_year · title.feel",
@@ -6844,7 +6885,8 @@
         "dashboard/almanac/AlmanacYearB2.jsx"
       ],
       "station_units": 1,
-      "engine": "Engine: 1 of 1 written units drawn in the main and young runs"
+      "engine": "Engine: 1 of 1 written units drawn in the main and young runs",
+      "dev_only": "The year reading: only the design pass draws it (yearResolve.js, behind DP2). The live build drops the reader, and elementum.life does not show the year reading yet."
     },
     {
       "id": "tpl_year · title.hex",
@@ -6880,7 +6922,8 @@
         "dashboard/almanac/AlmanacYearB2.jsx"
       ],
       "station_units": 1,
-      "engine": "Engine: 1 of 1 written units drawn in the main and young runs"
+      "engine": "Engine: 1 of 1 written units drawn in the main and young runs",
+      "dev_only": "The year reading: only the design pass draws it (yearResolve.js, behind DP2). The live build drops the reader, and elementum.life does not show the year reading yet."
     },
     {
       "id": "tpl_year · title.hexline",
@@ -6915,7 +6958,8 @@
         "dashboard/almanac/AlmanacYearB2.jsx"
       ],
       "station_units": 1,
-      "engine": "Engine: 1 of 1 written units drawn in the main and young runs"
+      "engine": "Engine: 1 of 1 written units drawn in the main and young runs",
+      "dev_only": "The year reading: only the design pass draws it (yearResolve.js, behind DP2). The live build drops the reader, and elementum.life does not show the year reading yet."
     },
     {
       "id": "tpl_year · title.land",
@@ -6946,7 +6990,8 @@
         "dashboard/almanac/AlmanacYearB2.jsx"
       ],
       "station_units": 4,
-      "engine": "Engine: 4 of 4 written units drawn in the main and young runs"
+      "engine": "Engine: 4 of 4 written units drawn in the main and young runs",
+      "dev_only": "The year reading: only the design pass draws it (yearResolve.js, behind DP2). The live build drops the reader, and elementum.life does not show the year reading yet."
     },
     {
       "id": "tpl_year · title.makeup",
@@ -6982,7 +7027,8 @@
         "dashboard/almanac/AlmanacYearB2.jsx"
       ],
       "station_units": 1,
-      "engine": "Engine: 1 of 1 written units drawn in the main and young runs"
+      "engine": "Engine: 1 of 1 written units drawn in the main and young runs",
+      "dev_only": "The year reading: only the design pass draws it (yearResolve.js, behind DP2). The live build drops the reader, and elementum.life does not show the year reading yet."
     },
     {
       "id": "tpl_year · title.mantra",
@@ -7018,7 +7064,8 @@
         "dashboard/almanac/AlmanacYearB2.jsx"
       ],
       "station_units": 1,
-      "engine": "Engine: 1 of 1 written units drawn in the main and young runs"
+      "engine": "Engine: 1 of 1 written units drawn in the main and young runs",
+      "dev_only": "The year reading: only the design pass draws it (yearResolve.js, behind DP2). The live build drops the reader, and elementum.life does not show the year reading yet."
     },
     {
       "id": "tpl_year · title.meet",
@@ -7052,7 +7099,8 @@
       "read": "reader_exists_not_drawn",
       "reader": [],
       "station_units": 4,
-      "engine": "Engine: 4 of 4 written units drawn in the main and young runs"
+      "engine": "Engine: 4 of 4 written units drawn in the main and young runs",
+      "dev_only": "The year reading: only the design pass draws it (yearResolve.js, behind DP2). The live build drops the reader, and elementum.life does not show the year reading yet."
     },
     {
       "id": "tpl_year · title.react",
@@ -7088,7 +7136,8 @@
         "dashboard/almanac/AlmanacYearB2.jsx"
       ],
       "station_units": 22,
-      "engine": "Engine: 22 of 22 written units drawn in the main and young runs"
+      "engine": "Engine: 22 of 22 written units drawn in the main and young runs",
+      "dev_only": "The year reading: only the design pass draws it (yearResolve.js, behind DP2). The live build drops the reader, and elementum.life does not show the year reading yet."
     },
     {
       "id": "tpl_year · title.seasons",
@@ -7124,7 +7173,8 @@
         "dashboard/almanac/AlmanacYearB2.jsx"
       ],
       "station_units": 1,
-      "engine": "Engine: 1 of 1 written units drawn in the main and young runs"
+      "engine": "Engine: 1 of 1 written units drawn in the main and young runs",
+      "dev_only": "The year reading: only the design pass draws it (yearResolve.js, behind DP2). The live build drops the reader, and elementum.life does not show the year reading yet."
     },
     {
       "id": "tpl_year · title.star",
@@ -7161,7 +7211,8 @@
         "journey/DepthViews.jsx (StarsPage)"
       ],
       "station_units": 19,
-      "engine": "Engine: 17 of 19 written units drawn in the main and young runs"
+      "engine": "Engine: 17 of 19 written units drawn in the main and young runs",
+      "dev_only": "The year reading: only the design pass draws it (yearResolve.js, behind DP2). The live build drops the reader, and elementum.life does not show the year reading yet."
     },
     {
       "id": "tpl_year · title.turn",
@@ -7196,7 +7247,8 @@
         "dashboard/almanac/AlmanacYearB2.jsx"
       ],
       "station_units": 1,
-      "engine": "Engine: 1 of 1 written units drawn in the main and young runs"
+      "engine": "Engine: 1 of 1 written units drawn in the main and young runs",
+      "dev_only": "The year reading: only the design pass draws it (yearResolve.js, behind DP2). The live build drops the reader, and elementum.life does not show the year reading yet."
     },
     {
       "id": "tpl_year · title.world",
@@ -7231,7 +7283,8 @@
         "dashboard/almanac/AlmanacYearB2.jsx"
       ],
       "station_units": 10,
-      "engine": "Engine: 10 of 10 written units drawn in the main and young runs"
+      "engine": "Engine: 10 of 10 written units drawn in the main and young runs",
+      "dev_only": "The year reading: only the design pass draws it (yearResolve.js, behind DP2). The live build drops the reader, and elementum.life does not show the year reading yet."
     },
     {
       "id": "tpl_year · turn",
@@ -7266,7 +7319,8 @@
         "dashboard/almanac/AlmanacYearB2.jsx"
       ],
       "station_units": 9,
-      "engine": "Engine: 9 of 9 written units drawn in the main and young runs"
+      "engine": "Engine: 9 of 9 written units drawn in the main and young runs",
+      "dev_only": "The year reading: only the design pass draws it (yearResolve.js, behind DP2). The live build drops the reader, and elementum.life does not show the year reading yet."
     },
     {
       "id": "tpl_year · world",
@@ -7306,7 +7360,8 @@
       ],
       "station_units": 20,
       "engine": "Engine: 20 of 20 written units drawn in the main and young runs",
-      "ruling": "ruling 24"
+      "ruling": "ruling 24",
+      "dev_only": "The year reading: only the design pass draws it (yearResolve.js, behind DP2). The live build drops the reader, and elementum.life does not show the year reading yet."
     },
     {
       "id": "tpl_year · worldname",
@@ -7344,7 +7399,8 @@
       "reader": [],
       "station_units": 2,
       "engine": "Engine: 2 of 2 written units drawn in the main and young runs",
-      "ruling": "ruling 24"
+      "ruling": "ruling 24",
+      "dev_only": "The year reading: only the design pass draws it (yearResolve.js, behind DP2). The live build drops the reader, and elementum.life does not show the year reading yet."
     },
     {
       "id": "metric.function_measure.level",
@@ -9633,7 +9689,8 @@
         "00_NAMED/LIFE_STAGE/life_stages.json · name_en[\"胎\"]": "a104852673b0",
         "00_NAMED/LIFE_STAGE/life_stages.json · name_en[\"衰\"]": "5d22b78816fc",
         "00_NAMED/LIFE_STAGE/life_stages.json · name_en[\"长生\"]": "d3b849503813"
-      }
+      },
+      "dev_only": "The words of the day measures (engine dayMetrics, drawn by the day page of the design pass). The live build drops them. No code reads the unit yet: its batch reads it through the dev part."
     },
     {
       "id": "code.dayMetrics.facts",
@@ -9713,7 +9770,8 @@
         "00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json · facts.stamina.tie_day": "2361ff2a8c9e",
         "00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json · facts.stamina.tie_month": "ef495c71ed43",
         "00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json · facts.stamina.virtue": "c51a79e74973"
-      }
+      },
+      "dev_only": "The words of the day measures (engine dayMetrics, drawn by the day page of the design pass). The live build drops them. No code reads the unit yet: its batch reads it through the dev part."
     },
     {
       "id": "code.compatMetrics.facts",
@@ -9834,7 +9892,8 @@
         "00_NAMED/THREAD_STAND/thread_stands.json · where[\"Them, clearly\"]": "a4d044ab9804",
         "00_NAMED/THREAD_STAND/thread_stands.json · where[\"You, a little\"]": "04302aeddf3d",
         "00_NAMED/THREAD_STAND/thread_stands.json · where[\"You, clearly\"]": "f39c43c121f7"
-      }
+      },
+      "dev_only": "The words of the compatibility page of the design pass (CompatB1.jsx). The live build drops that page. No code reads the unit yet: its screen batch reads it through the dev part."
     },
     {
       "id": "code.almanacResolve.LIFT_WORD",
@@ -10827,6 +10886,9 @@
         "TEMPLATED/tpl_domains.json · claim.even": "10559681094e",
         "TEMPLATED/tpl_domains.json · claim.pair": "caf3c6d4f897",
         "TEMPLATED/tpl_domains.json · claim.single": "2f8201e20f7c"
+      },
+      "dev_only_units": {
+        "one > even": "\"Your life is spread evenly across its domains.\": main's live build does not hold the line (DomainsViews.jsx:72 on main, dropped with the design pass). No code reads the unit yet: its screen batch reads it through the dev part."
       }
     },
     {
@@ -12516,7 +12578,8 @@
         "00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json · labels.mind.label": "ce603b90e6b7",
         "00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json · labels.mood.label": "780fe43f6e8b",
         "00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json · labels.stamina.label": "cc350ea33939"
-      }
+      },
+      "dev_only": "The words of the day measures (engine dayMetrics, drawn by the day page of the design pass). The live build drops them. No code reads the unit yet: its batch reads it through the dev part."
     },
     {
       "id": "code.compatMetrics.labels",
@@ -12686,6 +12749,9 @@
       },
       "members_beside_axis": {
         "door": "The words of the Codex door itself: its label and the note of a door whose entry has no note. The same for every entry."
+      },
+      "dev_only_units": {
+        "The Council > -": "\"The ten gods\": only the day page of the design pass asks for it (AlmanacDayB1.jsx, through almanacWords.js codexNoteDev). The other notes are drawn on the live build."
       }
     },
     {
@@ -12733,7 +12799,8 @@
         "00_NAMED/PAIR_RELATION/pair_relations.json · tie[\"you-control\"].sign": "747bf31c6621",
         "00_NAMED/PAIR_RELATION/pair_relations.json · tie[\"you-generate\"].said": "36bb85ecd10e",
         "00_NAMED/PAIR_RELATION/pair_relations.json · tie[\"you-generate\"].sign": "c5921e8441bc"
-      }
+      },
+      "dev_only": "The words of the compatibility page of the design pass (CompatB1.jsx). The live build drops that page. No code reads the unit yet: its screen batch reads it through the dev part."
     },
     {
       "id": "code.AlmanacDayB1.condition_head",
@@ -12765,7 +12832,8 @@
       },
       "notes": "Slots: two day measure names (code.dayMetrics.labels). Two frames. B26 S4 (8 December 2026): the words moved into the station, read from the code: 2 units, each a form (even, top_low), in TEMPLATED/tpl_almanac.json candidates.condition_head, a key of its own beside units. Every code place that still holds them: source.also. The app still reads the code there until the B26 batch of its screen switches it to the content file, so the words are locked in the station (read-only in the md twin, lock_base). The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/dashboard/almanac/AlmanacDayB1.jsx (the headline of the condition tile and page). B26 G3 (9 December 2026): the Almanac pages read the words from the content file (almanacWords.js). No code copy is left, so the lock is off.",
       "proof": "AlmanacDayB1.jsx:311 and 371: \"{top.label} runs highest, {low.label} lowest\", or \"Even on every measure\" when the four levels are equal.",
-      "proposed_by": "2P3"
+      "proposed_by": "2P3",
+      "dev_only": "The head of the day page of the design pass (AlmanacDayB1.jsx, through almanacWords.js conditionHead). The live build drops that page."
     },
     {
       "id": "code.CompatB1.measuresHead",
@@ -12812,7 +12880,8 @@
         "TEMPLATED/tpl_compat.json · measures_head.top_low": "4ddcae216b7e",
         "TEMPLATED/tpl_compat.json · measures_head.you_give": "f8b89ef3181e",
         "TEMPLATED/tpl_compat.json · measures_head.you_lead": "0020587b9e19"
-      }
+      },
+      "dev_only": "The words of the compatibility page of the design pass (CompatB1.jsx). The live build drops that page. No code reads the unit yet: its screen batch reads it through the dev part."
     },
     {
       "id": "code.almanacResolve.landing_clause",
@@ -12973,7 +13042,8 @@
       },
       "notes": "Slots: one or two names of parts of life, out of the six the month measures (SIX, line 39). B26 S4 (8 December 2026): the words moved into the station, read from the code: 3 units, each a form (none, one, pair), in TEMPLATED/tpl_almanac.json candidates.land_head, a key of its own beside units. Every code place that still holds them: source.also. The app still reads the code there until the B26 batch of its screen switches it to the content file, so the words are locked in the station (read-only in the md twin, lock_base). The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/dashboard/almanac/AlmanacMonthB1.jsx (landHead). B26 G3 (9 December 2026): the Almanac pages read the words from the content file (almanacWords.js). No code copy is left, so the lock is off. B26 G3 (9 December 2026), the J list: the tail of the month tile label (aria_tail), read from AlmanacMonthB1.jsx by script, is in the station under candidates.land_head.aria_tail. The page reads it from the content file.",
       "proof": "AlmanacMonthB1.jsx:86: \"{A} and {B} carry the most weight\", \"{A} carries the most weight\", or \"A quiet month in every part\".",
-      "proposed_by": "2P3"
+      "proposed_by": "2P3",
+      "dev_only": "The head and the label of \"where this month lands\" on the month page of the design pass (AlmanacMonthB1.jsx, through almanacWords.js landHead and landTail). The live build drops that page."
     },
     {
       "id": "code.AlmanacViews.season_month_line",
@@ -13317,7 +13387,10 @@
       "members_beside_axis": {
         "frame": "The frames around the animal of a year: the name of the year, the title of the zodiac tile, and the line of a year whose reading is not written. The same for every animal."
       },
-      "units_reason": "Units 15: one name an animal (12), and the three frames around it, which no animal keys (frame.year, frame.animal, frame.unwritten)."
+      "units_reason": "Units 15: one name an animal (12), and the three frames around it, which no animal keys (frame.year, frame.animal, frame.unwritten).",
+      "dev_only_units": {
+        "frame > unwritten": "The line of a year whose reading is not written: only the year page of the design pass draws it (AlmanacYearB2.jsx, through almanacWords.js yearUnwritten). The names and the two other frames are drawn on the live build."
+      }
     },
     {
       "id": "code.AlmanacViews.CUE",
@@ -13423,7 +13496,8 @@
         "engine/almanac/yearReactions.js:48 比劫夺财 (the name the engine gives a reaction. A key of the engine (REACTION_ID turns it into the id): the year page prints the station word found by the id (almanacWords.js reactionWord). By owner Q35 it stays in code.)",
         "engine/almanac/yearReactions.js:64 羊刃驾杀 (the name the engine gives a reaction. A key of the engine (REACTION_ID turns it into the id): the year page prints the station word found by the id (almanacWords.js reactionWord). By owner Q35 it stays in code.)",
         "engine/almanac/yearReactions.js:70 比劫帮身 (the name the engine gives a reaction. A key of the engine (REACTION_ID turns it into the id): the year page prints the station word found by the id (almanacWords.js reactionWord). By owner Q35 it stays in code.)"
-      ]
+      ],
+      "dev_only": "The names of the year reactions as the year reading prints them (yearResolve.js, through almanacWords.js reactionWord). The live build drops the year reading."
     },
     {
       "id": "code.almanac.BOND_KIND",
@@ -13578,7 +13652,8 @@
       },
       "notes": "One pattern. Slot: the year name (derived.year_name). Ruling 25 names it as data. B26 S3 (8 December 2026): the year voice gate refused this line (build-year-content.mjs --gate: unknown family \"lock\", slot {year} not allowed), so it does not go into tpl_year. By the fallback of work/21/PLAN.md S3 it goes to tpl_almanac in batch S4. B26 S4 (8 December 2026): the words moved into the station, read from the code: 1 unit, in TEMPLATED/tpl_almanac.json candidates.lock_whole_year, a key of its own beside units. Every code place that still holds them: source.also. The app still reads the code there until the B26 batch of its screen switches it to the content file, so the words are locked in the station (read-only in the md twin, lock_base). The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/dashboard/almanac/AlmanacYearB2.jsx (line 140). R3 mend (8 December 2026): AlmanacViews.jsx:557 added to source.also, the same sentence in AlmanacYearB1. B26 G3 (9 December 2026): the Almanac pages read the words from the content file (almanacWords.js). No code copy is left, so the lock is off.",
       "proof": "AlmanacYearB2.jsx:140: `The whole of the {year name}, with its turning points and its two signs, opens with Advisor.` Shown to a Seeker on the year after, which Seeker reads as a portrait only (yearResolve.js:102).",
-      "proposed_by": "2P4"
+      "proposed_by": "2P4",
+      "dev_only": "The Advisor lock of the year page of the design pass (AlmanacYearB2.jsx, through almanacWords.js lockWholeYear). The live build drops that page."
     },
     {
       "id": "code.ProfileScreen.energy_current",

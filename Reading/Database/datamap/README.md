@@ -59,6 +59,24 @@ The first command checks the source and writes every output. The second rebuilds
 
 4. Check: `node tools/build-data-var-map.mjs --check` writes nothing and fails when a generated file differs from what the source gives. It is part of `npm run check`. It does not compare the files that repeat station text (the by-variable records of a `TEMPLATED` family and the 91 pivots), so a change of words in the station never turns the check red. The twin tool writes those again on its next run. It does compare the placeholder templates, each with what the map asks of it for the station keys the file itself points at. So a station key that another session adds, removes or renames never fails the check: the template is then behind the station, which is a warning with the cure in one line, and exit 0.
 
+## Dev only words: `dev_only` and `dev_only_units`
+
+The owner's rule: elementum.life stays the older version for everything. A word that only the design pass draws (DP2: the year reading, the pages named B1 and B2, the day measures) must not be fetchable from the live site before its page is released. The content file is therefore kept in two files, and the map says which unit goes where.
+
+- `"dev_only": "<why>"` on a variable: every unit of it is dev only. The line says which page of the design pass draws it.
+- `"dev_only_units": { "<member> > <form>": "<why>" }` on a variable that both builds draw: the units named are dev only, the others are not. The name is the unit's member and form as the content file spells them. A name that matches no unit stops the content tool.
+
+What the mark does. `tools/build-reading-content.mjs` writes a marked unit to `src/content/reading-content.dev.json` and every other unit to `src/content/reading-content.json`. No unit sits in both. The app reads the dev only file through one door, `src/content/readingContentDev.js`, and only code the live build drops may read through that door. So the live build holds no marked unit: `tools/qa-words-same.mjs sizes`, run after every `npm run build`, fails a live build that does. The address of a unit and `unit()` are the same through either door.
+
+The mark is a record, not a guess from a build. Set it when a word is moved into the station for a page that only the design pass draws.
+
+The day a page is released on elementum.life, for each variable (or unit) it draws:
+
+1. Take `dev_only` (or the unit's line in `dev_only_units`) off the record.
+2. From `Elementum_App`: `node tools/build-reading-content.mjs`. The units move to `reading-content.json`. Nothing is dropped, so no `--drop` is asked for.
+3. At the call sites that read those units, import `unit` from `readingContentLoader.js` again, not from `readingContentDev.js`.
+4. Run the map steps and `npm run check`, then `npm run build`: `sizes` must stay green.
+
 ## The upkeep tools
 
 | Tool | What it does | When to run it |

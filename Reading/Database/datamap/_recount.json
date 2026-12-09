@@ -1,6 +1,6 @@
 {
   "note": "Written by Elementum_App/tools/build-data-var-map.mjs on every plain run (and by tools/qa-data-var-map.mjs --write). Its --check fails when the part of this file that comes from the source (source_hash, and each variable with its status and what the map says) is not the source of today, and warns when only what the station and the code hold has moved since. Never hand-edit.",
-  "source_hash": "009e417fd2349268a0d4084fbce9f879353abdf13e4768980b8f30aba44fbe4d",
+  "source_hash": "7c97778e24a09a324737dd50c39328d238bcb8e00bac4a6cf3eadb5f30c07e3a",
   "totals": {
     "station_variables": 294,
     "counted": 294,
@@ -11,7 +11,7 @@
     "cited_lines": 1183,
     "cited_lines_stale": 0,
     "cited_files_missing": 0,
-    "cited_lines_moved": 0,
+    "cited_lines_moved": 2,
     "new_axes_with_station_files": 6
   },
   "variables": [
@@ -3340,7 +3340,22 @@
     "cited": 1183,
     "stale": [],
     "missing": [],
-    "moved": []
+    "moved": [
+      {
+        "where": "variable code.AlmanacViews.CODEX_NOTE",
+        "cites": "almanacWords.js:68",
+        "name": "CODEX_ENTRY",
+        "file": "src/components/dashboard/almanac/almanacWords.js",
+        "now": 75
+      },
+      {
+        "where": "variable code.AlmanacViews.CUE",
+        "cites": "almanacWords.js:28",
+        "name": "CUE",
+        "file": "src/components/dashboard/almanac/almanacWords.js",
+        "now": 33
+      }
+    ]
   },
   "new_axis_with_station_files": [
     {

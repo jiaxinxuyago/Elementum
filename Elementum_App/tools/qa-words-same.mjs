@@ -81,6 +81,10 @@
 //           · no chunk named reading-content exists: the dist bundles the content file nowhere. Only a build in which
 //             no screen reads the loader yet (main and L0 on 9 December 2026) may pass that, with --no-content-yet.
 //           · a file index.html names, or a chunk imports, is not in the dist, or the start-up load is empty.
+//           · a LIVE dist (one with no DevBar chunk) holds a unit of a dev only part of the content file: the part's
+//             file in a chunk, or the words of one of its units of 40 letters or more. The map marks those units
+//             (dev_only, dev_only_units), and only code the live build drops reads them (readingContentDev.js).
+//             In a dev dist the part must ride in a chunk of its own, off the start-up load.
 //           It also prints the cold open load of an app route (the start-up load, then the app core chunk and all it
 //           imports statically), raw and gzip, and warns when the app core's part passes what the 30 s watchdog of
 //           App.jsx is sized for. It runs after every `npm run build` (package.json postbuild, with
@@ -985,8 +989,36 @@ function sizes() {
     for (const f of only.map((x) => [x, sz(x)]).sort((p, q) => q[1][0] - p[1][0]).slice(0, 6)) console.log(`    ${f[0]} ${kb(f[1][0])} (${kb(f[1][1])} gzip)`);
     if (og > COLD_OPEN_SIZED_FOR_KB_GZIP * 1024) console.log(`⚠ the app core's part is ${kb(og)} gzip: the 30 s watchdog of App.jsx (CHUNK_WATCHDOG_MS) is sized for about ${COLD_OPEN_SIZED_FOR_KB_GZIP} KB gzip. Not a failure: look at the watchdog while both content chunks ride here`);
   }
+  // 4. The dev only parts of the content file (the owner: elementum.life stays the older version for everything). The
+  //    data variable map marks the units only the design pass draws, the content tool writes them to a part of their
+  //    own, and only code the live build drops imports it. A LIVE dist (no DevBar chunk) must hold no unit of such a
+  //    part: not the file (known by its mark), and not the words of a unit of 40 letters or more. A dev dist carries
+  //    the part in a chunk of its own, named after it, off the start-up load.
+  const letters = (t) => t.replace(/\\u([0-9a-fA-F]{4})/g, (m, h) => String.fromCharCode(parseInt(h, 16))).replace(/\\[ntr]/g, ' ').normalize('NFC').replace(/[^\p{L}\p{N}]+/gu, '');
+  const devBuild = assets.some((x) => /^DevBar-.*\.js$/.test(x));
+  const partsOf = (() => { try { const m = JSON.parse(fs.readFileSync(path.join(APP, 'src', 'content', 'reading-content.json'), 'utf8')); return Object.entries(m.parts || {}).map(([name, p]) => ({ name, ...p, data: JSON.parse(fs.readFileSync(path.join(APP, 'src', 'content', p.file), 'utf8')) })); } catch (e) { fails.push(`the parts of the content file could not be read (${String(e.message).slice(0, 80)}): the dev only words are not checked`); return []; } })();
+  const jsFiles = assets.filter((x) => x.endsWith('.js')); const jsText = Object.fromEntries(jsFiles.map((x) => [x, fs.readFileSync(path.join(dist, 'assets', x), 'utf8')]));
+  for (const p of partsOf.filter((x) => x.dev_only)) {
+    const hold = jsFiles.filter((x) => p.data.mark && jsText[x].includes(p.data.mark));
+    if (!p.data.mark) fails.push(`the dev only part "${p.name}" has no mark: build it again (node tools/build-reading-content.mjs)`);
+    if (!devBuild) {
+      // a live dist: none of it
+      const all = letters(Object.values(jsText).join('|') + '|' + html); const found = []; let n = 0;
+      for (const signs of Object.values(p.data.variables)) for (const members of Object.values(signs)) for (const forms of Object.values(members)) for (const alts of Object.values(forms)) for (const w of Object.values(alts)) { const L = letters(w); if (L.length >= 40) { n++; if (all.includes(L)) found.push(w); } }
+      console.log(`a live dist (no DevBar chunk). The dev only part "${p.name}" (${p.units} units, ${p.file}): ${hold.length ? `IN ${hold.join(', ')}` : 'the file is in no chunk'}, ${found.length} of its ${n} units of 40 letters or more are in the dist as words`);
+      if (hold.length) fails.push(`the live dist holds the dev only part "${p.name}" in ${hold.join(', ')}: a function the live build reaches reads through src/content/readingContentDev.js. A dev only unit is read there only by code the live build drops`);
+      if (found.length) fails.push(`the live dist holds the words of ${found.length} dev only units, the first: ${JSON.stringify(found[0].slice(0, 70))}`);
+    } else {
+      const eagerHold = [...eager].filter((x) => hold.includes(path.posix.basename(x)));
+      const coreSet = core.length ? closure(core) : new Set(); const inCore = hold.some((x) => coreSet.has(`assets/${x}`));
+      console.log(`a dev dist (it has a DevBar chunk). The dev only part "${p.name}" (${p.units} units) rides in: ${hold.join(', ') || 'no chunk'}${hold.length ? ` (${hold.map((x) => kb(sz(`assets/${x}`)[0])).join(', ')} raw, ${hold.map((x) => kb(sz(`assets/${x}`)[1])).join(', ')} gzip). In the app core's static imports: ${inCore ? 'yes' : 'no'}` : ''}`);
+      if (eagerHold.length) fails.push(`the start-up load holds the dev only part "${p.name}": ${eagerHold.join(', ')}`);
+      if (hold.length > 1) fails.push(`the dev only part "${p.name}" rides in more than one chunk: ${hold.join(', ')}`);
+      if (hold.some((x) => !new RegExp(`^reading-${p.name}-`).test(x))) fails.push(`the dev only part "${p.name}" rides in ${hold.join(', ')}, not in a chunk of its own named reading-${p.name} (vite.config.js)`);
+    }
+  }
   if (lost.size) fails.push(`${lost.size} files named by index.html or imported by a chunk are not in the dist: ${[...lost].slice(0, 5).join(', ')}${lost.size > 5 ? ' …' : ''}. The loads above are not whole`);
-  // 4. no precached file over 2 MiB
+  // 5. no precached file over 2 MiB
   const swf = path.join(dist, 'sw.js');
   const pre = fs.existsSync(swf) ? [...new Set([...fs.readFileSync(swf, 'utf8').matchAll(/url:\s*["']([^"']+)["']/g)].map((m) => m[1]))].filter((u) => fs.existsSync(path.join(dist, u))) : null;
   if (!pre || !pre.length) fails.push('no precache list was read from sw.js: the 2 MiB line is not checked');

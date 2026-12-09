@@ -2,8 +2,8 @@
 // ELEMENTUM · yearResolve — the year reading's page model (REA_20)
 // ===================================================================
 // Joins the engine's reading of a year for one chart to the station's
-// words, tier by tier. The words are read from the content file
-// (src/content/reading-content.json) at the map's address (B26 G3). One topic, one titled paragraph
+// words, tier by tier. The words are read from the content file's dev only part
+// (src/content/reading-content.dev.json) at the map's address (B26 G3). One topic, one titled paragraph
 // (owner 2026-12-02): every section is { id, title, mark?, text, key }.
 // A unit that is not written leaves its section out and is listed in
 // `missing`, so a year whose words are not written yet returns null.
@@ -11,7 +11,9 @@
 //     { sign, name, lunar, mantraTitle, mantra, closing, free: [section], seeker: [section], turns, world: { zh, name, lines, parts: [section] },
 //       own: { zh, name, text, lineTitle, lineText } | { none, text }, teaseSeeker, teaseAdvisor, missing }
 // ===================================================================
-import { unit } from '../../../content/readingContentLoader.js';
+// The year reading's words are dev only units (the map marks every `tpl_year` variable dev_only): they are read
+// through the door of the dev only part, which a build holds only when this resolver is reached.
+import { unit } from '../../../content/readingContentDev.js';
 import { elWord, bondWord, reactionWord, yearNameOf } from './almanacWords.js';
 import { buildEnergyChart, getTenGod } from '../../../engine/index.js';
 import { arrivingStars } from '../../../engine/depth/index.js';

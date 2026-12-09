@@ -7,7 +7,8 @@
 // a dist whose files were not found. And of its second check (CHECK2.md): a control that is no second walk of A's
 // bytes or of another scope is refused, the screens set aside are counted on the last line, a run with no record of
 // its capture logic is refused, CAPTURE_LOGIC is pinned to the sha1 of the walk code, a job with a route that stopped
-// or did not open is not read back. In npm run check.
+// or did not open is not read back. And of the dev only part of the content file (9 December): sizes fails a live
+// dist that holds a unit the map marks dev only. In npm run check.
 //   node tools/qa-words-same.selftest.mjs
 //   QWS_TOOL=<path to another qa-words-same.mjs> node tools/qa-words-same.selftest.mjs   (to hold an older tool)
 // ===================================================================
@@ -194,6 +195,28 @@ console.log('S6. sizes does not pass a dist whose files it cannot find');
   fs.writeFileSync(path.join(dist, 'sw.js'), 'self.x=[{url:"assets/index-x.js",revision:null}]');
   const r = run('sizes', dist, '--no-content-yet');
   test('index.html names a script under another path: exit 1 and the file named', r.code === 1 && /not in the dist|start-up load is empty/.test(r.out), r);
+}
+
+console.log('The dev only part. sizes fails a live dist that holds a unit the map marks dev only');
+{
+  // the dev only part of the tree the tool stands in, and a hand made live dist (no DevBar chunk) with and without it
+  const devFile = path.join(path.dirname(path.dirname(TOOL)), 'src', 'content', 'reading-content.dev.json');
+  let dev = null; try { dev = JSON.parse(fs.readFileSync(devFile, 'utf8')); } catch { /* an older tree */ }
+  if (!dev) test('the tree holds src/content/reading-content.dev.json (the dev only part of the content file)', false);
+  else {
+    const long = (() => { for (const signs of Object.values(dev.variables)) for (const members of Object.values(signs)) for (const forms of Object.values(members)) for (const alts of Object.values(forms)) for (const w of Object.values(alts)) if (w.replace(/[^\p{L}]/gu, '').length >= 60 && !/[{}`\\]/.test(w)) return w; return null; })();
+    const mkDist = (name, extra) => { const d = path.join(TMP, name); fs.mkdirSync(path.join(d, 'assets'), { recursive: true }); fs.writeFileSync(path.join(d, 'index.html'), '<script type="module" crossorigin src="/assets/index-x.js"></script>'); fs.writeFileSync(path.join(d, 'assets', 'index-x.js'), 'console.log(1)'); fs.writeFileSync(path.join(d, 'assets', 'appCore-x.js'), 'console.log(2)'); fs.writeFileSync(path.join(d, 'sw.js'), 'self.x=[{url:"assets/index-x.js",revision:null}]'); for (const [n, t] of Object.entries(extra)) fs.writeFileSync(path.join(d, 'assets', n), t); return d; };
+    let r = run('sizes', mkDist('dp/clean', {}), '--no-content-yet');
+    test('a live dist with no dev only unit: the gate says so and does not fail on it', /a live dist \(no DevBar chunk\)[^\n]*the file is in no chunk, 0 of its/.test(r.out) && !/holds the dev only part|holds the words of/.test(r.out), r);
+    r = run('sizes', mkDist('dp/file', { 'lazy-x.js': `var e={mark:"${dev.mark}"}` }), '--no-content-yet');
+    test('a live dist with the dev only file in a chunk: exit 1 and the chunk named', r.code === 1 && /the live dist holds the dev only part "dev" in lazy-x\.js/.test(r.out), r);
+    r = run('sizes', mkDist('dp/words', { 'lazy-x.js': `var t=\`${long}\`` }), '--no-content-yet');
+    test('a live dist with the words of one dev only unit typed in a chunk: exit 1', Boolean(long) && r.code === 1 && /the live dist holds the words of 1 dev only units/.test(r.out), r);
+    r = run('sizes', mkDist('dp/devbuild', { 'DevBar-x.js': 'console.log(3)', 'reading-dev-x.js': `var e={mark:"${dev.mark}"}` }), '--no-content-yet');
+    test('a dev dist (it has a DevBar chunk) may hold it, in a chunk of its own named reading-dev', /a dev dist[^\n]*rides in: reading-dev-x\.js/.test(r.out) && !/holds the dev only part|not in a chunk of its own/.test(r.out), r);
+    r = run('sizes', mkDist('dp/devwrong', { 'DevBar-x.js': 'console.log(3)', 'content-x.js': `var e={mark:"${dev.mark}"}` }), '--no-content-yet');
+    test('a dev dist that holds it in another chunk: exit 1', r.code === 1 && /not in a chunk of its own named reading-dev/.test(r.out), r);
+  }
 }
 
 fs.rmSync(TMP, { recursive: true, force: true });
