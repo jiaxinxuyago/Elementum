@@ -14,7 +14,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Count | 64 |
 | Members | `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8`, `9`, `10`, `11`, `12`, `13`, `14`, `15`, `16`, `17`, `18`, `19`, `20`, `21`, `22`, `23`, `24`, `25`, `26`, `27`, `28`, `29`, `30`, `31`, `32`, `33`, `34`, `35`, `36`, `37`, `38`, `39`, `40`, `41`, `42`, `43`, `44`, `45`, `46`, `47`, `48`, `49`, `50`, `51`, `52`, `53`, `54`, `55`, `56`, `57`, `58`, `59`, `60`, `61`, `62`, `63`, `64` |
 | Basis | 六十四卦: eight trigrams squared. The year reading gives the reader one hexagram a year by 河洛理数, worked from the chart and the year, with one of its six lines. |
-| Proof of the count | src/engine/almanac/heluo.js · GRID:40. 8 trigrams (TRI) squared. Each has 6 lines: 384 line units |
+| Proof of the count | src/engine/almanac/heluo.js · GRID:43. 8 trigrams (TRI) squared. Each has 6 lines: 384 line units |
 | Station folder | none of its own. The content stays where it lives today |
 | Named in | `Reading/Documents/REA_01_Archetype_System.md`, the table under the taxonomy (owner, 2026-12-05) |
 | Folder of its templates | `by_axis/json/00_NAMED/HEXAGRAM/` |

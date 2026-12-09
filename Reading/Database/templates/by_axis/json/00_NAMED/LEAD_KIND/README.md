@@ -14,7 +14,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Count | 12 |
 | Members | `clash`, `punish`, `harm`, `bind`, `frame`, `repeat`, `star`, `void`, `return`, `turned`, `mark`, `quiet` |
 | Basis | What leads a day: one of the six landings, a star day, a Void day (空亡), the day pillar returning (伏吟) or turned over (反吟), a calendar mark, or nothing. |
-| Proof of the count | src/engine/almanac/index.js · RARITY:47. 12 for a day. A month or a year takes 8 of them (clash, punish, harm, bind, frame, repeat, void, quiet). Engine: calendar run: 12 of 12 met for a day, 6 for a month and for a year (the five landings that can lead, and quiet) |
+| Proof of the count | src/engine/almanac/index.js · RARITY:56. 12 for a day. A month or a year takes 8 of them (clash, punish, harm, bind, frame, repeat, void, quiet). Engine: calendar run: 12 of 12 met for a day, 6 for a month and for a year (the five landings that can lead, and quiet) |
 | Station folder | none of its own. The content stays where it lives today |
 | Named in | `Reading/Documents/REA_01_Archetype_System.md`, the table under the taxonomy (owner, 2026-12-05) |
 | Folder of its templates | `by_axis/json/00_NAMED/LEAD_KIND/` |

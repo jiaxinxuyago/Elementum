@@ -1200,7 +1200,7 @@
       "of": [],
       "unreachable": null,
       "basis": "六十四卦: eight trigrams squared. The year reading gives the reader one hexagram a year by 河洛理数, worked from the chart and the year, with one of its six lines.",
-      "count_source": "src/engine/almanac/heluo.js · GRID:40. 8 trigrams (TRI) squared. Each has 6 lines: 384 line units",
+      "count_source": "src/engine/almanac/heluo.js · GRID:43. 8 trigrams (TRI) squared. Each has 6 lines: 384 line units",
       "station_folder": null,
       "status": "live",
       "flags": [
@@ -4870,7 +4870,7 @@
       "of": [],
       "unreachable": null,
       "basis": "What leads a day: one of the six landings, a star day, a Void day (空亡), the day pillar returning (伏吟) or turned over (反吟), a calendar mark, or nothing.",
-      "count_source": "src/engine/almanac/index.js · RARITY:47. 12 for a day. A month or a year takes 8 of them (clash, punish, harm, bind, frame, repeat, void, quiet). Engine: calendar run: 12 of 12 met for a day, 6 for a month and for a year (the five landings that can lead, and quiet)",
+      "count_source": "src/engine/almanac/index.js · RARITY:56. 12 for a day. A month or a year takes 8 of them (clash, punish, harm, bind, frame, repeat, void, quiet). Engine: calendar run: 12 of 12 met for a day, 6 for a month and for a year (the five landings that can lead, and quiet)",
       "station_folder": null,
       "status": "live",
       "flags": [
@@ -5737,7 +5737,7 @@
       "of": [],
       "unreachable": null,
       "basis": "生肖: the twelve animals name the twelve branches of a year. A year's animal is its branch.",
-      "count_source": "src/engine/almanac/yearSign.js · YEAR_ANIMAL:19. Engine: calendar run: 12 of 12 met over 2024 to 2035",
+      "count_source": "src/engine/almanac/yearSign.js · YEAR_ANIMAL:25. Engine: calendar run: 12 of 12 met over 2024 to 2035",
       "station_folder": null,
       "status": "live",
       "flags": [
@@ -5887,7 +5887,7 @@
       "of": [],
       "unreachable": null,
       "basis": "The three horizons of the Almanac. Life Chapters and Stars add the decade (大运) in their own keys.",
-      "count_source": "src/engine/almanac/index.js · RARITY:47. resolveAlmanac takes four kinds (day, hub, month, year): the hub is a view over the three. Life Chapters and Stars add decade as a fourth period in their keys",
+      "count_source": "src/engine/almanac/index.js · RARITY:56. resolveAlmanac takes four kinds (day, hub, month, year): the hub is a view over the three. Life Chapters and Stars add decade as a fourth period in their keys",
       "station_folder": null,
       "status": "live",
       "flags": [

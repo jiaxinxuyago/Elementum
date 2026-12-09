@@ -1,7 +1,7 @@
 # REA_03 · Reading Generation Schema: the data variable map
 
 <!-- GENERATED:datamap:headline START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 7b45e934125c). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 8dbf7c839e08). Do not edit between the marks. -->
 
 - **Axes:** 133, of which 122 live and 11 obsolete. Each has its count, basis and proof in [M3](#m3).
 - **Variables:** 373 on 139 pages and 1,083 fields. By type: reading text 138, vocabulary 92, sentence patterns 74, teaser text 3, icons 10, pictures 13, metrics 26, derived facts 17.
@@ -88,7 +88,7 @@ Everything between two marks is written by `Elementum_App/tools/build-data-var-m
 ## M1 · Flags for the owner
 
 <!-- GENERATED:datamap:flags START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 7b45e934125c). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 8dbf7c839e08). Do not edit between the marks. -->
 
 The map holds 133 axes, 373 variables, 139 pages and 1,083 fields. 25 axes are new: 11 have content still to write and 14 are parts or sets of outcomes. Every written axis now has a name and a home in REA_01. 76 classes that were new on 2026-12-04 are named there since 2026-12-05, in the table under the taxonomy. 223 fields home to a special family (67 axes, 116 variables). The totals of every flag, each in its unit, are in M2 under "Flags, counted".
 
@@ -473,7 +473,7 @@ One entry a family: the pages, and on each page the fields that draw it.
 ## M2 · Totals
 
 <!-- GENERATED:datamap:totals START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 7b45e934125c). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 8dbf7c839e08). Do not edit between the marks. -->
 
 | What | Count | Split |
 |---|---|---|
@@ -559,7 +559,7 @@ One unit for each number, and the same numbers in this document, in the workbook
 ## M3 · The axis family catalogue (was §1)
 
 <!-- GENERATED:datamap:axes START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 7b45e934125c). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 8dbf7c839e08). Do not edit between the marks. -->
 
 133 axes: 122 live and 11 obsolete. An axis family is a class of archetypes: the smallest set of chart facts a field's content differs by. Its count is the number of variants that must exist. A compound is shown with `·` between its parts, and its id joins them with `_`.
 
@@ -783,7 +783,7 @@ The basis is the BaZi reason the class exists and why its count is what it is. T
 | `TG_PAIRING × 9` | Nine named pairings of gods from the classics: 食神制杀, 伤官配印, 枭神夺食, 伤官见官, 杀印相生, 比劫夺财, 食伤生财, 财官相生, 官印相生. Each holds only under its classical condition. | src/content/tgPatterns.js · TG_PATTERNS:20. engine/depth/pairings.js PAIRING_RULES keys: 9 |
 | `LIFE_STAGE × 12` | 十二长生: the twelve stages a stem passes through across the twelve branches, from 长生 to 养. | src/engine/dayMetrics.js · STAGES:55 |
 | `TRIGRAM × 8` | 八卦: the eight trigrams. Two of them stacked make a hexagram. | src/engine/almanac/heluo.js · TRI:30 |
-| `HEXAGRAM × 64` | 六十四卦: eight trigrams squared. The year reading gives the reader one hexagram a year by 河洛理数, worked from the chart and the year, with one of its six lines. | src/engine/almanac/heluo.js · GRID:40. 8 trigrams (TRI) squared. Each has 6 lines: 384 line units |
+| `HEXAGRAM × 64` | 六十四卦: eight trigrams squared. The year reading gives the reader one hexagram a year by 河洛理数, worked from the chart and the year, with one of its six lines. | src/engine/almanac/heluo.js · GRID:43. 8 trigrams (TRI) squared. Each has 6 lines: 384 line units |
 | `STEM·BAND × 30` | 日主 by 身强弱: each of the ten Day Masters in each of the three conditions. | src/content/stemVariants.js · STEM_VARIANTS:18 |
 | `ELEMENT·GOD × 50` | 十神 by 日主五行: the element a god takes is fixed by the Day Master's element, so each god is written once for each of the five. | src/content/k2.js · K2_CELLS:77 |
 | `ELEMENT·PAIR × 25` | 生克 between two of the five elements: the Day Master's element against an energy's element, in order. Twenty relations and the five same pairs. | src/content/pairs.js · PAIR_CELLS:20. mergedReading.js PAIR_HEAD 25, PAIR_HEAD_YIN 25 |
@@ -843,7 +843,7 @@ The basis is the BaZi reason the class exists and why its count is what it is. T
 | `EVENT_KIND × 6` | The ways a passing branch meets a branch of the chart: 六冲 clash, 刑 punish, 六害 harm, 六合 bind, 三合 and 半合 frame, 自刑 repeat. | src/engine/almanac/index.js · KIND:43. BOND_KIND maps 7 classical bonds onto the 6: {"六合":"bind","六冲":"clash","刑":"punish","六害":"harm","半合":"frame","三合":"frame","自刑":"repeat"} |
 | `EVENT_KIND·GATE × 24` | A landing read by the gate it lands on: a clash on the Month Gate shakes work, on the Day Gate home. | src/engine/almanac/index.js · readPeriod:178. Engine: calendar run: 24 of 24 met as the lead of a day. A month or a year leads with 20 (a repeat scores under the lead line) and lands all 24 |
 | `LANDING × 25` | How a period lands on a chart: the landing that leads it and the gate it lands on, or no landing. The year's animal reads by it. | src/engine/almanac/index.js · readPeriod:178. Engine: calendar run, 20,448 charts over the sixty years 2024 to 2083: a year leads with 21 of the 25 at most (a repeat scores under the lead line), and with 13 to 21 by sign, since each branch has landings another outranks (a Snake year leads with 13). 1,180 sign by landing cells met of 1,500 |
-| `LEAD_KIND × 12` | What leads a day: one of the six landings, a star day, a Void day (空亡), the day pillar returning (伏吟) or turned over (反吟), a calendar mark, or nothing. | src/engine/almanac/index.js · RARITY:47. 12 for a day. A month or a year takes 8 of them (clash, punish, harm, bind, frame, repeat, void, quiet). Engine: calendar run: 12 of 12 met for a day, 6 for a month and for a year (the five landings that can lead, and quiet) |
+| `LEAD_KIND × 12` | What leads a day: one of the six landings, a star day, a Void day (空亡), the day pillar returning (伏吟) or turned over (反吟), a calendar mark, or nothing. | src/engine/almanac/index.js · RARITY:56. 12 for a day. A month or a year takes 8 of them (clash, punish, harm, bind, frame, repeat, void, quiet). Engine: calendar run: 12 of 12 met for a day, 6 for a month and for a year (the five landings that can lead, and quiet) |
 | `PILLAR_ECHO × 2` | 伏吟 and 反吟: a day whose pillar is the reader's own day pillar again, or its opposite in both stem and branch. Two of the twelve leads of a day, and the only two that read the pillar line. | components/dashboard/almanac/almanacResolve.js · landing:96 reads pillar.return or pillar.turned. The station holds the two units (TEMPLATED/tpl_almanac.json). The other ten leads read other variables |
 | `PERIOD_LEAD × 37` | Every lead a day can take: 24 landings by gate, four marks, five star days, return, turned, Void, and a quiet day. Cells cut: a new decade never leads (the birthday mark of the same day comes first), and 文昌, 红鸾 score under the lead line. | src/engine/almanac/index.js · readPeriod:178. Engine: main and calendar runs: 37 met |
 | `MARK × 5` | The dated turns of a reader's calendar: a new 立春 year, a new solar month, the birthday, a new gate, a new decade (大运). | src/engine/almanac/index.js · MARK_SCORE:46. Engine: main and calendar runs: 4 of 5 lead a day. A new decade falls on the birthday and the birthday mark leads |
@@ -859,10 +859,10 @@ The basis is the BaZi reason the class exists and why its count is what it is. T
 | `PAIR_MEASURE·BAND × 21` | The grain of a written line for a pair measure: five level measures by low, middle, high, and two threads by their three stands. | src/engine/compatMetrics.js · compatMetrics:97. Engine: main run: 35 of 35 measure by level cells met, so all 21 bands |
 | `DOMAIN_MEASURE·BAND × 9` | The grain of a written line for a measure of a part of life: three measures by three bands. | src/components/journey/JourneyStage.jsx · domMeasure:605. Engine: main run: weight met at 1 to 5, how it comes at 1 to 5 and not shown |
 | `JIAZI × 60` | 六十甲子: stems and branches step together, so a year, a month, a day or an hour carries one of sixty signs. The year reading is written once a year sign. Cells cut: 60 cut of 120: a yang stem pairs with a yang branch only. | src/engine/calculator.js · HS:28. no list constant in code. The count is lcm(10, 12) = 60. VARY_CARDINALITY.annualPillar = 60. tpl_year holds written units for these year signs: (丁未, 丙午, 乙巳). Engine: dense run: 60 of 60 met as day, month, year and hour signs. calendar run: the sixty years 2024 to 2083 carry each sign once |
-| `ANIMAL × 12` | 生肖: the twelve animals name the twelve branches of a year. A year's animal is its branch. | src/engine/almanac/yearSign.js · YEAR_ANIMAL:19. Engine: calendar run: 12 of 12 met over 2024 to 2035 |
+| `ANIMAL × 12` | 生肖: the twelve animals name the twelve branches of a year. A year's animal is its branch. | src/engine/almanac/yearSign.js · YEAR_ANIMAL:25. Engine: calendar run: 12 of 12 met over 2024 to 2035 |
 | `WORLD_YEAR × 9` | The world's hexagram for a year, entered by hand for 2024 to 2032. One a year. | src/engine/almanac/yearReactions.js · WORLD:94 |
 | `SOLAR_TERM × 12` | 节: the twelve solar terms that open the twelve months of the 立春 year, 小寒 to 大雪. | src/engine/almanac/solarTerms.js · TERM_NAMES:5 |
-| `PERIOD × 3` | The three horizons of the Almanac. Life Chapters and Stars add the decade (大运) in their own keys. | src/engine/almanac/index.js · RARITY:47. resolveAlmanac takes four kinds (day, hub, month, year): the hub is a view over the three. Life Chapters and Stars add decade as a fourth period in their keys |
+| `PERIOD × 3` | The three horizons of the Almanac. Life Chapters and Stars add the decade (大运) in their own keys. | src/engine/almanac/index.js · RARITY:56. resolveAlmanac takes four kinds (day, hub, month, year): the hub is a view over the three. Life Chapters and Stars add decade as a fourth period in their keys |
 | `TIME_SPAN × 5` | The five spans a pillar is set against the chart for: a gate's own pillar (a life chapter, 四柱), a decade (大运), a year (流年), a month (流月) and a day (流日). The lift of each is measured the same way. | components/reading/chaptersResolve.js · liftOf at lines 63 (chapter), 85 (decade), 173 and 193 (year). components/dashboard/almanac/almanacResolve.js reads it for a day, a month and a year. PERIOD (day, month, year) is the Almanac's own set and is a part of this one |
 | `STAR_ARRIVAL_PERIOD × 2` | A star not in the chart can arrive with a decade (大运) or with a year (流年). | TEMPLATED/tpl_stars.json · candidates.units. read from the keys STAR \<id> · arriving.\<decade\|year> |
 | `LUNAR_SIDE × 2` | The reading year runs from 立春. The Lunar New Year falls before it in some years and after it in others, and the page says which. | src/components/dashboard/almanac/yearResolve.js · lunarUnit:74. yearResolve.js builds lunar.before or lunar.after. Engine: calendar run: both sides met over 2024 to 2035 |
@@ -1039,7 +1039,7 @@ In taxonomy order. A class of up to thirty members is listed whole. A larger cla
 ## M4 · The variables (was §3 to §6)
 
 <!-- GENERATED:datamap:variables START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 7b45e934125c). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 8dbf7c839e08). Do not edit between the marks. -->
 
 373 variables: one table a type, sorted by axis in the order of the catalogue. Dormant variables have a table of their own at the end, and 14 keys that hold no content follow them.
 
@@ -1560,7 +1560,7 @@ These never change with the chart, so they are not variables. A page counts them
 ## M5 · The pages: index (was §9)
 
 <!-- GENERATED:datamap:pageindex START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 7b45e934125c). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 8dbf7c839e08). Do not edit between the marks. -->
 
 139 pages and 1,083 fields. The tables of every page, one row a field in the form `[UI Field] - [Var] - [AXIS] × [Count]`, are in the generated companion [REA_03A](REA_03A_Data_Variable_Map_Pages.md). They are a file of their own so that each document stays small enough for github.com to render. This index lists every page by area, then in the order of the source. A page id names a page template, not a numbered page: a reading whose page count changes with the chart is one template for each kind of page.
 
@@ -1713,7 +1713,7 @@ These never change with the chart, so they are not variables. A page counts them
 ## M6 · Obsolete (was §8)
 
 <!-- GENERATED:datamap:obsolete START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 7b45e934125c). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 8dbf7c839e08). Do not edit between the marks. -->
 
 273 rows: what the app holds and the new design does not use. Nothing here is deleted: the content stays where the row says it lives. Grouped by status. Reasons are quoted from the station as written. Nothing in this list is authored further until the owner rules on it.
 

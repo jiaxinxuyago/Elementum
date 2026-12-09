@@ -14,7 +14,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Count | 12 |
 | Members | `Rat`, `Ox`, `Tiger`, `Rabbit`, `Dragon`, `Snake`, `Horse`, `Goat`, `Monkey`, `Rooster`, `Dog`, `Pig` |
 | Basis | 生肖: the twelve animals name the twelve branches of a year. A year's animal is its branch. |
-| Proof of the count | src/engine/almanac/yearSign.js · YEAR_ANIMAL:19. Engine: calendar run: 12 of 12 met over 2024 to 2035 |
+| Proof of the count | src/engine/almanac/yearSign.js · YEAR_ANIMAL:25. Engine: calendar run: 12 of 12 met over 2024 to 2035 |
 | Station folder | none of its own. The content stays where it lives today |
 | Named in | `Reading/Documents/REA_01_Archetype_System.md`, the table under the taxonomy (owner, 2026-12-05) |
 | Folder of its templates | `by_axis/json/00_NAMED/ANIMAL/` |
