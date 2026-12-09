@@ -19,7 +19,7 @@
 | `energy_tile_hook` · read-only | Your core — precision before intention. |
 | `energy_tile_tag` · read-only | Refinement · the edge |
 | `han` · read-only: still shown from Elementum_App/src/components/journey/EnergyJourney.jsx, Elementum_App/src/components/journey/RunSequence.jsx, editable once its screen reads the content file | 金 |
-| `name` | Metal |
+| `name` · read-only: still shown from Elementum_App/src/components/reading/depthResolve.js, Elementum_App/src/components/reading/chaptersResolve.js, Elementum_App/src/components/journey/BlueprintFigures.jsx, Elementum_App/src/components/journey/EnergyJourney.jsx, editable once its screen reads the content file | Metal |
 | `best_hours[0].time` | 5–7 AM |
 | `best_hours[0].line` | Sharpest clarity — decide |
 | `best_hours[1].time` | 3–5 PM |

@@ -30,7 +30,7 @@
 | `day_relation.avoid[0]` | Competing for recognition you do not actually need |
 | `day_relation.avoid[1]` | Mistaking agreement for understanding |
 | `day_relation.avoid[2]` | Going it alone when help is genuinely on offer |
-| `function_label` | Body |
+| `function_label` · read-only: still shown from Elementum_App/src/components/reading/chaptersResolve.js, Elementum_App/src/components/journey/ChaptersViews.jsx, Elementum_App/src/components/journey/FnMark.jsx, Elementum_App/src/components/journey/RunSequence.jsx, Elementum_App/src/components/journey/V5Views.jsx, Elementum_App/src/components/reading/ReadingDayMasterCard.jsx, editable once its screen reads the content file | Body |
 | `relation_mark` · read-only: still shown from Elementum_App/src/components/journey/EnergyJourney.jsx, editable once its screen reads the content file | your own energy |
 | `fn_word` | your own energy |
 | `family_noun` | your own strength |

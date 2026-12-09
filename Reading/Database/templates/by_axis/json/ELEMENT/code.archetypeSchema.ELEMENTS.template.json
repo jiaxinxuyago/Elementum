@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.archetypeSchema.ELEMENTS, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:87d7a050b22d48a99f0adbd1bdf4497356254cec246eef20dae0edd0c57f6133",
-  "seal_parts": "800ecf05dc78feed3663d7d5baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc17353bf46b4e59700957973fe8248ad11ff71bc99928ffc90f069c4c226d3f4ece7fb5c3a06f81d374d511c332b6fa9d7a3c203d6991490f6f3f7fe9b3d5ca7c8cb0365667f9d43ee0c7aa2276d7497ada5d103812ec5c5a8cd2f83ef0f8c640a2f34835c48518ba39de8287d5e165b0b7f79a9aebbf71b128993eb0b6f70c7b12797484243c21f8fe08365d9e7b8ed67df86764",
+  "seal": "sha256:6df2d48689055feb903fad91e620470aa14b227021f24b6f474f77c534fcde15",
+  "seal_parts": "800ecf05dc78feed3663d7d5baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc17353bf46b4e59700957973fe8248ad11ff71bc99928ffc90f069c4c226d3f4ece7fb5c3a06f81d374d511c332b6fa9d7a3c203d6991490f6f3f7fe9b3d5ca7c8cb0365667f9d43ee0c7aa2276d7497ada5d103812ec5c5a8cd2f83ef0f8c64000bfe5023c37ee9ca9024880658b23e4c48518ba39de8287d5e165b0b7f79a9aebbf71b128993eb0b6f70c7b12797484243c21f8fe08365d9e7b8ed67df86764",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -48,7 +48,12 @@
       "kind": "station",
       "path": "ELEMENT/*.json",
       "key": "candidates.name",
-      "also": []
+      "also": [
+        "components/reading/depthResolve.js:32 STEM_EL (the five names typed by stem. The Blueprint prints them: line 297 fills {element} of the bridge line with one, and line 291 sets them in a draft line.)",
+        "components/reading/chaptersResolve.js:54 STEM_ELEM (the engine's name of an element is set as the word of a Life Chapters energy, here and at line 60. ChaptersViews.jsx prints it at lines 153 and 233.)",
+        "components/journey/BlueprintFigures.jsx:23 NAME (the five names typed by element key. Printed under the share figure, lines 123 and 128.)",
+        "components/journey/EnergyJourney.jsx:24 EL_NAME (the five names typed by element key. The energy page prints them, lines 100 to 164.)"
+      ]
     }
   },
   "slot_states": {

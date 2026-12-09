@@ -30,7 +30,7 @@
 | `day_relation.avoid[0]` | Over-polishing past the point of diminishing return |
 | `day_relation.avoid[1]` | Withholding output until it is "perfect" |
 | `day_relation.avoid[2]` | Spending the energy on critique instead of creation |
-| `function_label` | Expression |
+| `function_label` · read-only: still shown from Elementum_App/src/components/reading/chaptersResolve.js, Elementum_App/src/components/journey/ChaptersViews.jsx, Elementum_App/src/components/journey/FnMark.jsx, Elementum_App/src/components/journey/RunSequence.jsx, Elementum_App/src/components/journey/V5Views.jsx, Elementum_App/src/components/reading/ReadingDayMasterCard.jsx, editable once its screen reads the content file | Expression |
 | `relation_mark` · read-only: still shown from Elementum_App/src/components/journey/EnergyJourney.jsx, editable once its screen reads the content file | You feed {El} |
 | `fn_word` | your voice and what you make |
 | `family_noun` | what you make |
