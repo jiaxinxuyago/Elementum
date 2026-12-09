@@ -1,7 +1,11 @@
-// RETIRED 2026-12-09 (B26 G6). Kept for reference, not run. Every table it compared is now read from the one content file
-// (src/content/reading-content.json, built by tools/build-reading-content.mjs, whose --check guards drift), and two of
-// the modules it imports (src/content/dmPools.js, almanac.js) are gone. Its paths are no longer right from this folder.
-// Never run --harvest.
+// B26 G6 (9 December 2026, the check's S1): back in tools/ and in npm run check. Many tables it compares now read the
+// one content file, and those compare equal by construction. Others are still typed in code (positions.js
+// POSITION_READINGS, k2.js, tgNames.js, facesContent.js, tgPatterns.js, elementalDraw.js, selfReportContent.js,
+// metrics.js, mergedReading.js, cycles.js and more): for them this check is the guard that a station edit of a word the
+// app still types fails npm run check (OWED) until the code is brought in step. The two tables of generated modules
+// B26 G6 deleted (dmPools.js: STEM gifts, shadows, door_note, energy_faces, and almanac.js: tpl_almanac units) are no
+// longer compared here: no code types them, the app reads them from the content file, and build-reading-content.mjs
+// --check holds the file to the station. Never run --harvest.
 // ===================================================================
 // ELEMENTUM · station ↔ code transcription checker (+ bootstrap harvester)
 // ===================================================================
@@ -54,7 +58,7 @@ const tgp = await import('../src/content/tgPatterns.js');
 const jd = await import('../src/components/journey/journeyData.js');
 // the merged "Your reading" fields (owner 2026-10-18: "map all fields")
 const mr = await import('../src/content/mergedReading.js');
-const pools = await import('../src/content/dmPools.js');
+// (dmPools.js, the Day Master pools, was deleted by B26 G6: the pools are read from the content file)
 const ladder = await import('../src/content/ladder.js');
 
 // ── taxonomy keys ──────────────────────────────────────────────────
@@ -177,12 +181,8 @@ for (const s of STEMS) {
     yourNature_desc: card.yourNature?.desc ?? null,
     dm_overview: card.identity?.overview ?? null,
     who: mr.STEM_WHO[s.hz] ?? null,
-    // gifts / shadows / door_note: revived 2026-10-27 for the Day Master page
-    // (src/content/dmPools.js, transcribed by tools/build-dm-pools.mjs)
-    gifts: pools.DM_POOLS[s.hz]?.gifts ?? null,
-    shadows: pools.DM_POOLS[s.hz]?.shadows ?? null,
-    door_note: pools.DM_POOLS[s.hz]?.door_note ?? null,
-    energy_faces: pools.DM_POOLS[s.hz]?.energy_faces ?? null,
+    // gifts, shadows, door_note, energy_faces: no longer compared (B26 G6, the generated dmPools.js is gone, the app
+    // reads them from the content file)
     // the explanation ladder's stem lines (owner 2026-11-13; src/content/ladder.js)
     ladder: ladder.STEM_LADDER[s.hz] ?? null,
     __ore: {
@@ -436,10 +436,9 @@ T('tpl_section_teasers', 'LIVE (curation v6, owner 2026-08-19) — ONE conclusiv
   balanced_lines: { core: 'In your chart it holds its measure.', other: 'In your chart it runs balanced: nothing to force.' },
   dom_unseated: '{El} holds no seat in your pillars. It reaches you through the hidden stems, felt more than placed.',
 });
-// Your Almanac (EVT-1, owner rounds 1–4): every unit of the Today tab, keyed by
-// its unit key; transcribed by tools/build-almanac-content.mjs.
-const alm = await import('../src/content/almanac.js');
-T('tpl_almanac', 'DEV 2026-10-21 · Your Almanac, dev site only (ALMANAC_LIVE false, owner L1 A)', 'per kind, see the handoff BRIEF', { units: alm.ALMANAC_UNITS });
+// Your Almanac (EVT-1): no longer compared (B26 G6, the generated almanac.js is gone, the app reads tpl_almanac from the
+// content file).
+(order.TEMPLATED ||= []).push('tpl_almanac'); // its place in _ORDER.json, as before
 
 // ── FUNCTION_METRICS ×5 (owner 2026-10-14; REA_19): the three bars per
 // function, the trait labels and gloss lines; the levels are computed by

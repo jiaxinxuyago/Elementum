@@ -1,5 +1,5 @@
 // ELEMENTUM · the Elemental Draw's decks (station: TEMPLATED/tpl_elemental_draw; moved out of the screen 2026-11-29, owner ST1 A, ST2 A).
-// One deck per day element, two question and answer pairs each. The export check keeps this file and the station in sync.
+// One deck per day element, two question and answer pairs each. tools/export-reading-templates.mjs --check (npm run check) holds it to the station.
 // Deck name + question pool per element (DES_04 deck-name mapping).
 export const DRAW_DECKS = {
   Wood:  { name: 'Growth & Vision', questions: [
