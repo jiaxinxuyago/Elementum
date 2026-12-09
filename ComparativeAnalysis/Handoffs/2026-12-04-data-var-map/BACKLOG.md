@@ -590,3 +590,12 @@ The QA baseline was paused at 7 of 81 live jobs (17:40) so G4 and G5 walk side b
 - Kept on: the ELEMENTS, EL_HZ and GATES locks (screens print engine keys as words).
 - Proofs: render 8,019/8,019, proof 7 exit 0, proof 8 0 of 1,439,840 values differ beside the two export keys changed on purpose. Gates green. Sizes unchanged.
 - Sent back: rebase onto the mended wave 2 head 25538569, gates and proofs again, a file-by-file live dist diff against the walked wave 2 build.
+
+### 2026-12-09: the check of G6: PASS WITH NOTES (`work/30/G6check/CHECK.md`)
+
+- Holds: all 4,469 strings of the seven deleted modules stand in the station. No importer left. almanacCopy.js byte for byte (7edf06b0). Year voice gate unchanged. levelAria 0 of 343 differ. Live dist: only appCore, readingResolve and sw.js differ from wave 2's, each explained. Self test 47/47. Gates green.
+- S1 (should fix, ruled to mend first): retiring `export-reading-templates --check` removed the guard for tables still typed in code (POSITION_READINGS, elementalDraw.js, selfReportContent.js, cycles.js and others). Two planted station edits passed `npm run check`. G6 restores the guard (the old check for those tables, or locks with code places), proved by the planted edits.
+- S2: `AlmanacDayB1.jsx:211` (dev only) types "{label}: level {n} of 5" with no code place or lock.
+- S3: mechanical cleanup items passed up instead of done (NUMW/NUM, MetricBars labels, ReadingDayMasterCard and FnMark list words), STEM_EL and wave 2 check notes 2, 3, 6 not accounted for. PATTERNS gets a lock or a reason.
+- G6's screen walk is held until the mends land. S1 goes back to the checker after the mend, the others need no re-check.
+- Wave 2 dev walk: 2,614 of 2,616 the same. The 2 are the friend-form date wheels. Rewalks queued.
