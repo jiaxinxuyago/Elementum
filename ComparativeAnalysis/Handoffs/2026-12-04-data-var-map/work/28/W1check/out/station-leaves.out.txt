@@ -1,0 +1,469 @@
+644 files in both, 573 byte for byte the same
+      7  added · placeholder template · forms
+      3  added · placeholder template · members_beside_axis
+    136  added · placeholder template · slots
+     87  added · station file · $provenance
+     23  added · station file · candidates
+     35  changed · placeholder template · content_lives_today
+      4  changed · placeholder template · forms
+     21  changed · placeholder template · numbers_of_the_map
+     62  changed · placeholder template · seal
+     62  changed · placeholder template · seal_parts
+     15  changed · placeholder template · slot_count
+    142  changed · placeholder template · slots
+      1  file only in the stack: TEMPLATED/code.almanacResolve.who.template.json
+    152  removed · placeholder template · content_lives_today
+      2  removed · placeholder template · slots
+
+station files (not placeholder templates), every leaf that moved:
+  + 00_NAMED/ANIMAL/animals.json :: candidates > name > frame > year = "The {element} {animal} year"
+  + 00_NAMED/ANIMAL/animals.json :: candidates > name > frame > animal = "The {animal}"
+  + 00_NAMED/ANIMAL/animals.json :: candidates > name > frame > unwritten = "The reading for the {element} {animal} year is being written."
+  + 00_NAMED/ANIMAL/animals.json :: $provenance > 1 > field = "name"
+  + 00_NAMED/ANIMAL/animals.json :: $provenance > 1 > variable = "code.yearSign.YEAR_ANIMAL"
+  + 00_NAMED/ANIMAL/animals.json :: $provenance > 1 > forms > 0 = "frame.year"
+  + 00_NAMED/ANIMAL/animals.json :: $provenance > 1 > forms > 1 = "frame.animal"
+  + 00_NAMED/ANIMAL/animals.json :: $provenance > 1 > forms > 2 = "frame.unwritten"
+  + 00_NAMED/ANIMAL/animals.json :: $provenance > 1 > adopted_from = "app code, the words as the app held them at commit 29903c08 (9 December 2026): components/dashboard/almanac/y
+  + 00_NAMED/ANIMAL/animals.json :: $provenance > 1 > date = "2026-12-09"
+  + 00_NAMED/ANIMAL/animals.json :: $provenance > 1 > ruling = "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 batch G3 
+  + 00_NAMED/ANIMAL/animals.json :: $provenance > 1 > batch = "B26 G3"
+  + 00_NAMED/ANIMAL/animals.json :: $provenance > 1 > fills > element = "the element of the year"
+  + 00_NAMED/ANIMAL/animals.json :: $provenance > 1 > fills > animal = "the animal of the year"
+  + 00_NAMED/ANIMAL/animals.json :: $provenance > 1 > note = "frame.year: the name of a year (yearResolve.js, twice, and the page of a year not yet written, AlmanacYearB2.
+  ~ 00_NAMED/ANIMAL/code.yearSign.YEAR_ANIMAL.template.json :: seal: "sha256:a9c6d9a6c2edfa583ffa79d812f406998454b0759264f020bf97597f4a5e4b7c" -> "sha256:61660b7a63f4e56bbe919d8c58009c5b7c2eadd8a50067322ff0c082a323d2ac"
+  ~ 00_NAMED/ANIMAL/code.yearSign.YEAR_ANIMAL.template.json :: seal_parts: "7189caf8dc78feed2f380a66baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc8383c72f59dbd38c0 -> "7189caf8dc78feed2f380a66baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc8383c72f59dbd38c0
+  ~ 00_NAMED/ANIMAL/code.yearSign.YEAR_ANIMAL.template.json :: numbers_of_the_map > units: 12 -> 15
+  ~ 00_NAMED/ANIMAL/code.yearSign.YEAR_ANIMAL.template.json :: numbers_of_the_map > written: 12 -> 15
+  ~ 00_NAMED/ANIMAL/code.yearSign.YEAR_ANIMAL.template.json :: numbers_of_the_map > note: "cells is members by forms by alternates. units is what must exist. written and to_write a -> "cells is members by forms by alternates. units is what must exist. written and to_write a
+  ~ 00_NAMED/ANIMAL/code.yearSign.YEAR_ANIMAL.template.json :: slot_count > slots: 12 -> 15
+  ~ 00_NAMED/ANIMAL/code.yearSign.YEAR_ANIMAL.template.json :: slot_count > pointer: 12 -> 15
+  ~ 00_NAMED/BOND/code.depthResolve.bond_label.template.json :: seal: "sha256:47d6ddc875c391df00e49b715f78c1ab552259dc01229d7ba3dd2b9ad4c0bc0b" -> "sha256:27c44eb0c898bc9485effd31692f1669141b4c73c9ee7486aef83e51ac3fdb3a"
+  ~ 00_NAMED/BOND/code.depthResolve.bond_label.template.json :: seal_parts: "044252dddc78feed5dfd87f6baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc37fd804276cc27174 -> "044252dddc78feed5dfd87f6baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc37fd804276cc27174
+  ~ 00_NAMED/CODEX_ENTRY/code.AlmanacViews.CODEX_NOTE.template.json :: seal: "sha256:d888f8acf9ce389d96fba915132ce3f91b8d3a8d180e3fe5c787caba569723ba" -> "sha256:77ef1f93ddc1484957b9921e472d415f4be4675eef6ff23661f9301ef8be1756"
+  ~ 00_NAMED/CODEX_ENTRY/code.AlmanacViews.CODEX_NOTE.template.json :: seal_parts: "442943c3dc78feed236e68ecbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc16070591fefec0690 -> "442943c3dc78feed236e68ecbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc16070591fefec0690
+  ~ 00_NAMED/CODEX_ENTRY/code.AlmanacViews.CODEX_NOTE.template.json :: numbers_of_the_map > units: 4 -> 7
+  ~ 00_NAMED/CODEX_ENTRY/code.AlmanacViews.CODEX_NOTE.template.json :: numbers_of_the_map > written: 4 -> 7
+  ~ 00_NAMED/CODEX_ENTRY/code.AlmanacViews.CODEX_NOTE.template.json :: numbers_of_the_map > note: "cells is members by forms by alternates. units is what must exist. written and to_write a -> "cells is members by forms by alternates. units is what must exist. written and to_write a
+  ~ 00_NAMED/CODEX_ENTRY/code.AlmanacViews.CODEX_NOTE.template.json :: content_lives_today > source > also > 0: "components/dashboard/almanac/AlmanacViews.jsx:331 CODEX_NOTE (The app reads this code cop -> "components/dashboard/tabs/CompatB1.jsx:342 (Clashes and combinations, typed in the Codex 
+  ~ 00_NAMED/CODEX_ENTRY/code.AlmanacViews.CODEX_NOTE.template.json :: content_lives_today > source > also > 1: "components/dashboard/almanac/AlmanacViews.jsx:572 (Decades and years, typed in the Codex  -> "components/journey/DepthViews.jsx:59 (door.label: the label of the Codex door, typed at t
+  ~ 00_NAMED/CODEX_ENTRY/code.AlmanacViews.CODEX_NOTE.template.json :: slot_count > slots: 8 -> 10
+  ~ 00_NAMED/CODEX_ENTRY/code.AlmanacViews.CODEX_NOTE.template.json :: slot_count > pointer: 4 -> 7
+  ~ 00_NAMED/CODEX_ENTRY/code.AlmanacViews.CODEX_NOTE.template.json :: slot_count > unreachable: 4 -> 3
+  ~ 00_NAMED/CODEX_ENTRY/code.AlmanacViews.CODEX_NOTE.template.json :: slots > 0 > why: "Not written for this member. Left out: four entries no Almanac page names. Four are named -> "Not written for this member. Left out: three entries no Almanac page names. Five are name
+  ~ 00_NAMED/CODEX_ENTRY/code.AlmanacViews.CODEX_NOTE.template.json :: slots > 1 > why: "Not written for this member. Left out: four entries no Almanac page names. Four are named -> "Not written for this member. Left out: three entries no Almanac page names. Five are name
+  ~ 00_NAMED/CODEX_ENTRY/code.AlmanacViews.CODEX_NOTE.template.json :: slots > 3 > slot: "The Council · no line" -> "almanac_note[\"The Council\"]"
+  ~ 00_NAMED/CODEX_ENTRY/code.AlmanacViews.CODEX_NOTE.template.json :: slots > 3 > state: "unreachable" -> "pointer"
+  ~ 00_NAMED/CODEX_ENTRY/code.AlmanacViews.CODEX_NOTE.template.json :: slots > 7 > why: "Not written for this member. Left out: four entries no Almanac page names. Four are named -> "Not written for this member. Left out: three entries no Almanac page names. Five are name
+  + 00_NAMED/CODEX_ENTRY/codex.json :: candidates > almanac_note > The Council = "The ten gods"
+  + 00_NAMED/CODEX_ENTRY/codex.json :: candidates > almanac_note > door > label = "The terms, in the Codex"
+  + 00_NAMED/CODEX_ENTRY/codex.json :: candidates > almanac_note > door > fallback = "How a chart is read"
+  + 00_NAMED/CODEX_ENTRY/codex.json :: $provenance > 3 > field = "almanac_note"
+  + 00_NAMED/CODEX_ENTRY/codex.json :: $provenance > 3 > variable = "code.AlmanacViews.CODEX_NOTE"
+  + 00_NAMED/CODEX_ENTRY/codex.json :: $provenance > 3 > forms > 0 = "The Council"
+  + 00_NAMED/CODEX_ENTRY/codex.json :: $provenance > 3 > forms > 1 = "door.label"
+  + 00_NAMED/CODEX_ENTRY/codex.json :: $provenance > 3 > forms > 2 = "door.fallback"
+  + 00_NAMED/CODEX_ENTRY/codex.json :: $provenance > 3 > adopted_from = "app code, the words as the app held them at commit 29903c08 (9 December 2026): components/dashboard/almanac/A
+  + 00_NAMED/CODEX_ENTRY/codex.json :: $provenance > 3 > date = "2026-12-09"
+  + 00_NAMED/CODEX_ENTRY/codex.json :: $provenance > 3 > ruling = "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 batch G3 
+  + 00_NAMED/CODEX_ENTRY/codex.json :: $provenance > 3 > batch = "B26 G3"
+  + 00_NAMED/CODEX_ENTRY/codex.json :: $provenance > 3 > note = "The Council: the note of the Codex door on the day condition page (AlmanacDayB1.jsx), which opens the entry o
+  ~ 00_NAMED/DOMAIN/code.domainsResolve.OWN.template.json :: seal: "sha256:d4e0c73e7082aec40653f3745d498320d3350db1b5cdbb4ba3716ca87d4db17a" -> "sha256:509aebc3208c3f4869f479928986a4caa7e37616096fd36d56e09fd11f90aa1e"
+  ~ 00_NAMED/DOMAIN/code.domainsResolve.OWN.template.json :: seal_parts: "92c0d622dc78feed38a2a9cabaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc002a9f4342f48e690 -> "92c0d622dc78feed38a2a9cabaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc002a9f4342f48e690
+  ~ 00_NAMED/DOMAIN/code.positions.DOMAIN_TAXONOMY.template.json :: seal: "sha256:493d0baf1e158da2dafb68bb638e5bc4cd1ea5a7038691a1f49c02c3c4f516a2" -> "sha256:2039f798d8694b545fc00706e5b688fb1c89347ecdfa2761a841bb64eeb95231"
+  ~ 00_NAMED/DOMAIN/code.positions.DOMAIN_TAXONOMY.template.json :: seal_parts: "0d3f870adc78feed22f3126fbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc6a397d5f1305a1b00 -> "0d3f870adc78feed22f3126fbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc6a397d5f1305a1b00
+  ~ 00_NAMED/DOMAIN/code.positions.DOMAIN_TAXONOMY.template.json :: content_lives_today > source > also > 0: "content/positions.js:32 DOMAIN_TAXONOMY (the eight names. The app reads this code copy un -> "components/journey/EnergyJourney.jsx:137 ALL (the same eight names, the list the energy p
+  ~ 00_NAMED/DOMAIN_STATE/code.AlmanacViews.CUE.template.json :: seal: "sha256:55425c2c6d98c654c95b078ecb35dc4fb8647e300e99ef764e5fa72148fe97dc" -> "sha256:a602231e45591342ce1eb781e59a6f0715880840f45bd21152210f55de44277f"
+  ~ 00_NAMED/DOMAIN_STATE/code.AlmanacViews.CUE.template.json :: seal_parts: "38b2b41edc78feed0081eea7baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc339671a95d0edcdd0 -> "38b2b41edc78feed0081eea7baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc339671a95d0edcdd0
+  ~ 00_NAMED/DOMAIN_STATE/code.AlmanacViews.CUE.template.json :: numbers_of_the_map > units: 4 -> 7
+  ~ 00_NAMED/DOMAIN_STATE/code.AlmanacViews.CUE.template.json :: numbers_of_the_map > written: 4 -> 7
+  ~ 00_NAMED/DOMAIN_STATE/code.AlmanacViews.CUE.template.json :: numbers_of_the_map > note: "cells is members by forms by alternates. units is what must exist. written and to_write a -> "cells is members by forms by alternates. units is what must exist. written and to_write a
+  ~ 00_NAMED/DOMAIN_STATE/code.AlmanacViews.CUE.template.json :: content_lives_today > source > also > 0: "components/dashboard/almanac/AlmanacViews.jsx:174 CUE (the four words. The app reads this -> "components/journey/DepthViews.jsx:218 YEAR_CUE (its own copy of the four words, read by a
+  ~ 00_NAMED/DOMAIN_STATE/code.AlmanacViews.CUE.template.json :: slot_count > slots: 4 -> 7
+  ~ 00_NAMED/DOMAIN_STATE/code.AlmanacViews.CUE.template.json :: slot_count > pointer: 4 -> 7
+  + 00_NAMED/DOMAIN_STATE/domain_states.json :: candidates > cue > label > part = "{domain}: {cue}, weight {n} of 3"
+  + 00_NAMED/DOMAIN_STATE/domain_states.json :: candidates > cue > label > bare = "{cue}, weight {n} of 3"
+  + 00_NAMED/DOMAIN_STATE/domain_states.json :: candidates > cue > label > read = ". Read it"
+  + 00_NAMED/DOMAIN_STATE/domain_states.json :: $provenance > 1 > field = "cue"
+  + 00_NAMED/DOMAIN_STATE/domain_states.json :: $provenance > 1 > variable = "code.AlmanacViews.CUE"
+  + 00_NAMED/DOMAIN_STATE/domain_states.json :: $provenance > 1 > forms > 0 = "label.part"
+  + 00_NAMED/DOMAIN_STATE/domain_states.json :: $provenance > 1 > forms > 1 = "label.bare"
+  + 00_NAMED/DOMAIN_STATE/domain_states.json :: $provenance > 1 > forms > 2 = "label.read"
+  + 00_NAMED/DOMAIN_STATE/domain_states.json :: $provenance > 1 > adopted_from = "app code, the words as the app held them at commit 29903c08 (9 December 2026): components/dashboard/almanac/A
+  + 00_NAMED/DOMAIN_STATE/domain_states.json :: $provenance > 1 > date = "2026-12-09"
+  + 00_NAMED/DOMAIN_STATE/domain_states.json :: $provenance > 1 > ruling = "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 batch G3 
+  + 00_NAMED/DOMAIN_STATE/domain_states.json :: $provenance > 1 > batch = "B26 G3"
+  + 00_NAMED/DOMAIN_STATE/domain_states.json :: $provenance > 1 > fills > domain = "the name of the part of life"
+  + 00_NAMED/DOMAIN_STATE/domain_states.json :: $provenance > 1 > fills > cue = "the cue word of its state"
+  + 00_NAMED/DOMAIN_STATE/domain_states.json :: $provenance > 1 > fills > n = "its weight, 1 to 3"
+  + 00_NAMED/DOMAIN_STATE/domain_states.json :: $provenance > 1 > note = "label.part: the label a screen reader reads on the stroke of a part of life. label.bare: the same label on a 
+  ~ 00_NAMED/EVENT_KIND/code.almanac.BOND_KIND.template.json :: seal: "sha256:5c1d266669181a3ca7df35c2a89bb99c489ac2cc776f19d5a4f27d4e41da5cb0" -> "sha256:642d1c7401e48421dc49e2eb90263bfe7da4b7dd6326a35281c4b17e8508f267"
+  ~ 00_NAMED/EVENT_KIND/code.almanac.BOND_KIND.template.json :: seal_parts: "0afd59ffdc78feed94f08b78baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc641eb4b5e44530620 -> "0afd59ffdc78feed94f08b78baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc641eb4b5e44530620
+  ~ 00_NAMED/EVENT_KIND/code.chaptersResolve.LAND_VERB.template.json :: seal: "sha256:a9e953b9fbdc2379fc10df5424de88f6d7eeca8d42164f1eeaf40cd19e95bfc9" -> "sha256:695c637368f1627707757b6d528513203f804d3f9962a6b1c6256855fc4885f1"
+  ~ 00_NAMED/EVENT_KIND/code.chaptersResolve.LAND_VERB.template.json :: seal_parts: "823bf311dc78feed03dbefe7baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccc6ccc3ba29f85e7e0 -> "823bf311dc78feed03dbefe7baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccc6ccc3ba29f85e7e0
+  ~ 00_NAMED/GATE/code.positions.GATES.template.json :: seal: "sha256:530a80f9de12f9ed08b0a2751c9afd40a0b7e9803fbe6fdfc6699ce1c220a274" -> "sha256:aa87debae87ac4656e0e96cd3c14e8bdd0ba52db309ee9434d57a91b1ec213bc"
+  ~ 00_NAMED/GATE/code.positions.GATES.template.json :: seal_parts: "61db1073dc78feed7324442fbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc1541a7edbe8361fa0 -> "61db1073dc78feed7324442fbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc1541a7edbe8361fa0
+  ~ 00_NAMED/GATE/code.positions.GATES.template.json :: content_lives_today > source > also > 0: "content/positions.js:12 GATES (name. The app reads this code copy until its B26 batch swi -> "engine/depth/chartDepth.js:25 GATE_OF (name, the same four words)"
+  ~ 00_NAMED/GATE/code.positions.GATES.template.json :: content_lives_today > source > also > 1: "engine/depth/chartDepth.js:25 GATE_OF (name, the same four words)" -> "components/journey/DomainsViews.jsx:23 GATE_NAME (name, the same four words)"
+  ~ 00_NAMED/GATE/code.positions.GATES.template.json :: content_lives_today > source > also > 2: "components/reading/chaptersResolve.js:27 GATE_NAME (name, the same four words)" -> "components/journey/DepthViews.jsx:26 GATE_NAME (chapter_word)"
+  ~ 00_NAMED/GATE/code.positions.GATES.template.json :: content_lives_today > source > also > 3: "components/journey/DomainsViews.jsx:23 GATE_NAME (name, the same four words)" -> "components/journey/GuidanceHub.jsx:47 (chapter_word, the same four words in the strip of 
+  ~ 00_NAMED/GATE/code.positions.GATES.template.json :: content_lives_today > source > also > 4: "content/positions.js:18 CHAPTERS (chapter)" -> "components/journey/GuidanceHub.jsx:40 (chapter_word, the four words in the regular expres
+  ~ 00_NAMED/GATE/code.positions.GATES.template.json :: content_lives_today > source > also > 5: "components/reading/chaptersResolve.js:26 CHAPTER (chapter_short)" -> "components/journey/ChaptersViews.jsx:145 (chapter_word, the four words in the regular exp
+  ~ 00_NAMED/GATE/code.positions.GATES.template.json :: content_lives_today > source > also > 6: "components/reading/depthResolve.js:34 CHAPTER (chapter_short, the same four words)" -> "components/journey/ChaptersViews.jsx:208 (chapter_word, the four words in the regular exp
+  ~ 00_NAMED/GATE/code.positions.GATES.template.json :: content_lives_today > source > also > 7: "components/journey/DepthViews.jsx:26 GATE_NAME (chapter_word)" -> "components/journey/DepthViews.jsx:27 GATE_AGES (age_span_dash)"
+  ~ 00_NAMED/GATE/code.positions.GATES.template.json :: content_lives_today > source > also > 8: "components/journey/GuidanceHub.jsx:47 (chapter_word, the same four words in the strip of  -> "components/journey/DepthViews.jsx:29 GATE_AGES_WORDED (age_span_worded)"
+  ~ 00_NAMED/GATE/code.positions.GATES.template.json :: content_lives_today > source > also > 9: "components/journey/GuidanceHub.jsx:40 (chapter_word, the four words in the regular expres -> "components/journey/ChaptersViews.jsx:211 AGE_SPAN (age_span_head)"
+  ~ 00_NAMED/HEXAGRAM/code.heluo.GRID.template.json :: seal: "sha256:4f8cbb8b554ced6098137d062a836b24c90f2c7a702ec5c1db499918dc2db5a0" -> "sha256:ff50398ab101b857f5271398c4ad36ccb444dedcea18269508fe8fe7650bb5da"
+  ~ 00_NAMED/HEXAGRAM/code.heluo.GRID.template.json :: seal_parts: "780ff988dc78feedfdf48608baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc7c53f3b70be0abdf0 -> "780ff988dc78feedfdf48608baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc7c53f3b70be0abdf0
+  ~ 00_NAMED/LEAD_KIND/code.almanac.RARITY.template.json :: seal: "sha256:ca5bc29a261249fada3b5da0f5601e9ca374f1c9678fb0d2f5d51a87f4798c5a" -> "sha256:bad61c0f9ae9f706461d0d78abf9a17ff3227cd640a97e3c218163dddd2286cf"
+  ~ 00_NAMED/LEAD_KIND/code.almanac.RARITY.template.json :: seal_parts: "543d6394dc78feed617bc520baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccd10de6bbf91cef210 -> "543d6394dc78feed617bc520baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccd10de6bbf91cef210
+  ~ 00_NAMED/LEVEL/code.MetricBars.stand_words.template.json :: seal: "sha256:20bafd19a92b57462719f2cafb85aae546015ba87dfd769e8bd3ee8f5629632c" -> "sha256:e53d535334875785fbaeb2e0d41d7915ff07a122cdfc68c60f857f2329bc23cc"
+  ~ 00_NAMED/LEVEL/code.MetricBars.stand_words.template.json :: seal_parts: "91b4feb8dc78feeded786fa4baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc6a347f3c890726d44 -> "91b4feb8dc78feeded786fa4baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc6a347f3c890726d44
+  ~ 00_NAMED/LEVEL/code.MetricBars.stand_words.template.json :: content_lives_today > source > also > 1: "components/dashboard/almanac/AlmanacDayB1.jsx:194 stand (trait and style)" -> "components/dashboard/tabs/CompatB1.jsx:72 stand (trait. A thread is said with WHERE)"
+  ~ 00_NAMED/LIFT/code.almanacResolve.LIFT_WORD.template.json :: seal: "sha256:ff35c4bba6c679d7b1f9d566dc41cdff4339b1b137396e2ceb7da64d831cc9ef" -> "sha256:82efbdfd5be13b2abb154eb18c957a5a48ebfded1f0fede5801f981f319e8013"
+  ~ 00_NAMED/LIFT/code.almanacResolve.LIFT_WORD.template.json :: seal_parts: "a6724903dc78feeda5bbc68ebaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc85c382171a43ba250 -> "a6724903dc78feeda5bbc68ebaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc85c382171a43ba250
+  ~ 00_NAMED/POLE/code.AlmanacViews.energy_row.template.json :: seal: "sha256:42eb4fae7c4b9ec9a24bc9da5dd8dbc66e31020ff6ea0f5dcbf28f3e1a2181d7" -> "sha256:e118d6b46f1b6537a9984af0c8e67ae272fb94ba42d2d694f988203258bbd464"
+  ~ 00_NAMED/POLE/code.AlmanacViews.energy_row.template.json :: seal_parts: "30c2db40dc78feedeefd8bdebaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccde313db47d8655e74 -> "30c2db40dc78feedeefd8bdebaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccde313db47d8655e74
+  ~ 00_NAMED/POLE/code.MergedViews.pillOf.template.json :: seal: "sha256:13f5be9183e4c4dda9715906dc2a274cdeef59a66a67cb17bab92ae91c3b321e" -> "sha256:964f998c1e8eed3d54d19e0687a9bef4bc0c2c5f0420352694e94b753d3b2eb7"
+  ~ 00_NAMED/POLE/code.MergedViews.pillOf.template.json :: seal_parts: "45128026dc78feed6dea11a5baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccbc3fce70d58ec53c0 -> "45128026dc78feed6dea11a5baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccbc3fce70d58ec53c0
+  ~ 00_NAMED/POLE/code.MergedViews.pillOf.template.json :: content_lives_today > source > also > 39: "components/journey/journeyData.js:280 (word: Grow)" -> "components/reading/ReadingDayMasterCard.jsx:27 (word: Release)"
+  ~ 00_NAMED/POLE/code.MergedViews.pillOf.template.json :: content_lives_today > source > also > 40: "components/journey/journeyData.js:281 (word: Release)" -> "components/reading/ReadingDayMasterCard.jsx:28 (word: Grow)"
+  ~ 00_NAMED/POLE/code.MergedViews.pillOf.template.json :: content_lives_today > source > also > 41: "components/journey/journeyData.js:510 (word: Release)" -> "components/reading/ReadingDayMasterCard.jsx:140 (word: Grow)"
+  ~ 00_NAMED/POLE/code.MergedViews.pillOf.template.json :: content_lives_today > source > also > 42: "components/journey/journeyData.js:511 (word: Grow)" -> "components/reading/ReadingDayMasterCard.jsx:141 (word: Release)"
+  ~ 00_NAMED/SHOWN/code.depthResolve.need_label.template.json :: seal: "sha256:ff97b6302d1bd71608a7396353b75bbe87ffc61fd81e4633da556f888d506528" -> "sha256:c78c0bd366e2e18be40543d10efcebf1913ce9b817b62c4aff8bf7f353b98c90"
+  ~ 00_NAMED/SHOWN/code.depthResolve.need_label.template.json :: seal_parts: "8d759c1cdc78feed3e55c2bebaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccf9491c34aab7e71e4 -> "8d759c1cdc78feed3e55c2bebaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccf9491c34aab7e71e4
+  ~ 00_NAMED/SHOWN/code.depthResolve.need_label.template.json :: content_lives_today > source > also > 0: "components/reading/depthResolve.js:298 STATE_WORD (word. The app reads this code copy unt -> "components/journey/BlueprintFigures.jsx:136 STATE_WORD (figure)"
+  ~ 00_NAMED/SHOWN/code.depthResolve.need_label.template.json :: content_lives_today > source > also > 1: "components/reading/depthResolve.js:301 (frame, and the five rank words)" -> "components/journey/BlueprintFigures.jsx:140 rank (the five rank words, the same)"
+  ~ 00_NAMED/SHOWN/code.depthResolve.need_label.template.json :: content_lives_today > source > also > 2: "components/journey/BlueprintFigures.jsx:136 STATE_WORD (figure)" -> "components/journey/BlueprintFigures.jsx:149 (absent: known_gates and chart)"
+  ~ 00_NAMED/STAR/code.depthResolve.STAR_GLOSS.template.json :: seal: "sha256:a39c95c0fc5d2d47987c669161e42b257976addc28904dc046fd19b69b2f069c" -> "sha256:5a18115dafd22d1a09778e90f947ac420536545b00a2ecaf3811cf0f82737a78"
+  ~ 00_NAMED/STAR/code.depthResolve.STAR_GLOSS.template.json :: seal_parts: "937e2ec7dc78feed85053a46baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccbff957e1150a6c260 -> "937e2ec7dc78feed85053a46baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccbff957e1150a6c260
+  ~ 00_NAMED/STAR/code.stars.STARS.template.json :: seal: "sha256:a3a0570b4e145b66f1eb26425196a2149e15e0ccdfcd8a6d4a59c67e03a7197d" -> "sha256:03107306cffb2255cac7dc25350957005b624b56dd67ebb160f3c3919d9bb5da"
+  ~ 00_NAMED/STAR/code.stars.STARS.template.json :: seal_parts: "31990d82dc78feed3682ca2abaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc7246637bb024eec70 -> "31990d82dc78feed3682ca2abaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc7246637bb024eec70
+  ~ 00_NAMED/STRUCTURE_STATUS/code.depthResolve.statusLabel.template.json :: seal: "sha256:f7e0507b6205a4a9043aacab83741306000f9dc418a31ffc8f2d39634a375c93" -> "sha256:5743ce9dca6231945c2a45455e50e658ad7cd94de99e0d0ced822c834044c653"
+  ~ 00_NAMED/STRUCTURE_STATUS/code.depthResolve.statusLabel.template.json :: seal_parts: "37991f30dc78feed65390acbbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc94e2f005c429158a0 -> "37991f30dc78feed65390acbbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc94e2f005c429158a0
+  ~ 00_NAMED/YEAR_REACTION/code.yearReactions.REACTION_ID.template.json :: seal: "sha256:c94d5d33e9ec9e2a6bd9967adfe6a4e29d2c1901c7a36c3705d71bcd69d20cc2" -> "sha256:1779ec83a1a4fc7105507ac3d1daff607297e1c83f744d416ddffa499e13c725"
+  ~ 00_NAMED/YEAR_REACTION/code.yearReactions.REACTION_ID.template.json :: seal_parts: "f3008692dc78feed99a2a695baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccfbf5c4a161f4a44d0 -> "f3008692dc78feed99a2a695baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccfbf5c4a161f4a44d0
+  ~ ELEMENT/code.archetypeSchema.ELEMENTS.template.json :: seal: "sha256:3b968645423a74117530e4610dd82681a388f75f2983a61c02d00d32e26cd7ca" -> "sha256:87d7a050b22d48a99f0adbd1bdf4497356254cec246eef20dae0edd0c57f6133"
+  ~ ELEMENT/code.archetypeSchema.ELEMENTS.template.json :: seal_parts: "800ecf05dc78feed3663d7d5baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc17353bf46b4e59700 -> "800ecf05dc78feed3663d7d5baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc17353bf46b4e59700
+  ~ ELEMENT/code.dailyGuidance.ELEMENT_HOURS.template.json :: seal: "sha256:4e2ac7faf0fe197e83419175ad1f2db4f3cef81236e512124ac00a39e21bfc1a" -> "sha256:6074478789e7c040b886340e4d8c77113363898d42e614497a41074a5333e167"
+  ~ ELEMENT/code.dailyGuidance.ELEMENT_HOURS.template.json :: seal_parts: "4f4ef119dc78feed39873e10baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc60cca3a5f00f21d20 -> "4f4ef119dc78feed39873e10baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc60cca3a5f00f21d20
+  ~ ELEMENT/code.journeyData.EL_HZ.template.json :: seal: "sha256:56c2d6fcee7838120bf71f5cf86c875d8e4d81ec98e781b970e832916499daf2" -> "sha256:6ff10c1858720e6ac85d25b0a1412ee596dd3c0ed55c50bc851c8ddc7e5f57ce"
+  ~ ELEMENT/code.journeyData.EL_HZ.template.json :: seal_parts: "e114d319dc78feed183d6c78baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cce4c0fee27c8b347a0 -> "e114d319dc78feed183d6c78baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cce4c0fee27c8b347a0
+  ~ ELEMENT/code.journeyData.EL_HZ.template.json :: content_lives_today > source > also > 0: "components/journey/journeyData.js:30 EL_HZ (The app reads this code copy until its B26 ba -> "components/journey/EnergyJourney.jsx:25 HAN"
+  ~ ELEMENT/code.journeyData.EL_HZ.template.json :: content_lives_today > source > also > 1: "components/journey/EnergyJourney.jsx:25 HAN" -> "components/journey/RunSequence.jsx:73 HAN"
+  ~ FAMILY/code.chaptersResolve.FN_WORD.template.json :: seal: "sha256:9774cc03c0455525afe2ab4b2a9bb7e5ccef9aed62079b57127e2185ffa4d06a" -> "sha256:f26546ce548f720129bbfe372372135a21872f4d5ba76e51f527fac54f3f5420"
+  ~ FAMILY/code.chaptersResolve.FN_WORD.template.json :: seal_parts: "e29f21e1dc78feed511cbde0baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc9d16590eae99b3b80 -> "e29f21e1dc78feed511cbde0baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc9d16590eae99b3b80
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: seal: "sha256:9adb19e07e374086f833801b155f11f79b210d1722d5a8654bf08df7c757a97d" -> "sha256:8464949ce08ddf5170ddbb13a3e80b7ec7502802dc5e2e4f1f16ccb945fb27cc"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: seal_parts: "23259ffcdc78feedfa41c732baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc0673bad3cd9986052 -> "23259ffcdc78feedfa41c732baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc0673bad3cd9986052
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: forms > count: 8 -> 9
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: numbers_of_the_map > cells: 40 -> 45
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: numbers_of_the_map > units: 40 -> 45
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: numbers_of_the_map > written: 40 -> 45
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slot_count > slots: 40 -> 45
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slot_count > pointer: 40 -> 45
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 1 > slot: "core · day_relation.narrative" -> "core · day_relation.tone"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 1 > form: "narrative" -> "tone"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 1 > at > key: "candidates.day_relation.narrative" -> "candidates.day_relation.tone"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 2 > slot: "core · day_relation.doThis[0]" -> "core · day_relation.narrative"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 2 > form: "doThis.1" -> "narrative"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 2 > at > key: "candidates.day_relation.doThis[0]" -> "candidates.day_relation.narrative"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 3 > slot: "core · day_relation.doThis[1]" -> "core · day_relation.doThis[0]"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 3 > form: "doThis.2" -> "doThis.1"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 3 > at > key: "candidates.day_relation.doThis[1]" -> "candidates.day_relation.doThis[0]"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 4 > slot: "core · day_relation.doThis[2]" -> "core · day_relation.doThis[1]"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 4 > form: "doThis.3" -> "doThis.2"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 4 > at > key: "candidates.day_relation.doThis[2]" -> "candidates.day_relation.doThis[1]"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 5 > slot: "core · day_relation.avoid[0]" -> "core · day_relation.doThis[2]"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 5 > form: "avoid.1" -> "doThis.3"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 5 > at > key: "candidates.day_relation.avoid[0]" -> "candidates.day_relation.doThis[2]"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 6 > slot: "core · day_relation.avoid[1]" -> "core · day_relation.avoid[0]"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 6 > form: "avoid.2" -> "avoid.1"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 6 > at > key: "candidates.day_relation.avoid[1]" -> "candidates.day_relation.avoid[0]"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 7 > slot: "core · day_relation.avoid[2]" -> "core · day_relation.avoid[1]"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 7 > form: "avoid.3" -> "avoid.2"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 7 > at > key: "candidates.day_relation.avoid[2]" -> "candidates.day_relation.avoid[1]"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 8 > slot: "root · day_relation.label" -> "core · day_relation.avoid[2]"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 8 > member: "mind" -> "body"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 8 > form: "label" -> "avoid.3"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 8 > at > file: "Reading/Database/templates/by_axis/json/FAMILY/root.json" -> "Reading/Database/templates/by_axis/json/FAMILY/core.json"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 8 > at > key: "candidates.day_relation.label" -> "candidates.day_relation.avoid[2]"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 9 > slot: "root · day_relation.narrative" -> "root · day_relation.label"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 9 > form: "narrative" -> "label"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 9 > at > key: "candidates.day_relation.narrative" -> "candidates.day_relation.label"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 10 > slot: "root · day_relation.doThis[0]" -> "root · day_relation.tone"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 10 > form: "doThis.1" -> "tone"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 10 > at > key: "candidates.day_relation.doThis[0]" -> "candidates.day_relation.tone"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 11 > slot: "root · day_relation.doThis[1]" -> "root · day_relation.narrative"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 11 > form: "doThis.2" -> "narrative"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 11 > at > key: "candidates.day_relation.doThis[1]" -> "candidates.day_relation.narrative"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 12 > slot: "root · day_relation.doThis[2]" -> "root · day_relation.doThis[0]"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 12 > form: "doThis.3" -> "doThis.1"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 12 > at > key: "candidates.day_relation.doThis[2]" -> "candidates.day_relation.doThis[0]"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 13 > slot: "root · day_relation.avoid[0]" -> "root · day_relation.doThis[1]"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 13 > form: "avoid.1" -> "doThis.2"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 13 > at > key: "candidates.day_relation.avoid[0]" -> "candidates.day_relation.doThis[1]"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 14 > slot: "root · day_relation.avoid[1]" -> "root · day_relation.doThis[2]"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 14 > form: "avoid.2" -> "doThis.3"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 14 > at > key: "candidates.day_relation.avoid[1]" -> "candidates.day_relation.doThis[2]"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 15 > slot: "root · day_relation.avoid[2]" -> "root · day_relation.avoid[0]"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 15 > form: "avoid.3" -> "avoid.1"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 15 > at > key: "candidates.day_relation.avoid[2]" -> "candidates.day_relation.avoid[0]"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 16 > slot: "voice · day_relation.label" -> "root · day_relation.avoid[1]"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 16 > member: "expression" -> "mind"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 16 > form: "label" -> "avoid.2"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 16 > at > file: "Reading/Database/templates/by_axis/json/FAMILY/voice.json" -> "Reading/Database/templates/by_axis/json/FAMILY/root.json"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 16 > at > key: "candidates.day_relation.label" -> "candidates.day_relation.avoid[1]"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 17 > slot: "voice · day_relation.narrative" -> "root · day_relation.avoid[2]"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 17 > member: "expression" -> "mind"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 17 > form: "narrative" -> "avoid.3"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 17 > at > file: "Reading/Database/templates/by_axis/json/FAMILY/voice.json" -> "Reading/Database/templates/by_axis/json/FAMILY/root.json"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 17 > at > key: "candidates.day_relation.narrative" -> "candidates.day_relation.avoid[2]"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 18 > slot: "voice · day_relation.doThis[0]" -> "voice · day_relation.label"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 18 > form: "doThis.1" -> "label"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 18 > at > key: "candidates.day_relation.doThis[0]" -> "candidates.day_relation.label"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 19 > slot: "voice · day_relation.doThis[1]" -> "voice · day_relation.tone"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 19 > form: "doThis.2" -> "tone"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 19 > at > key: "candidates.day_relation.doThis[1]" -> "candidates.day_relation.tone"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 20 > slot: "voice · day_relation.doThis[2]" -> "voice · day_relation.narrative"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 20 > form: "doThis.3" -> "narrative"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 20 > at > key: "candidates.day_relation.doThis[2]" -> "candidates.day_relation.narrative"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 21 > slot: "voice · day_relation.avoid[0]" -> "voice · day_relation.doThis[0]"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 21 > form: "avoid.1" -> "doThis.1"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 21 > at > key: "candidates.day_relation.avoid[0]" -> "candidates.day_relation.doThis[0]"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 22 > slot: "voice · day_relation.avoid[1]" -> "voice · day_relation.doThis[1]"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 22 > form: "avoid.2" -> "doThis.2"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 22 > at > key: "candidates.day_relation.avoid[1]" -> "candidates.day_relation.doThis[1]"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 23 > slot: "voice · day_relation.avoid[2]" -> "voice · day_relation.doThis[2]"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 23 > form: "avoid.3" -> "doThis.3"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 23 > at > key: "candidates.day_relation.avoid[2]" -> "candidates.day_relation.doThis[2]"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 24 > slot: "drive · day_relation.label" -> "voice · day_relation.avoid[0]"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 24 > member: "action" -> "expression"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 24 > form: "label" -> "avoid.1"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 24 > at > file: "Reading/Database/templates/by_axis/json/FAMILY/drive.json" -> "Reading/Database/templates/by_axis/json/FAMILY/voice.json"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 24 > at > key: "candidates.day_relation.label" -> "candidates.day_relation.avoid[0]"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 25 > slot: "drive · day_relation.narrative" -> "voice · day_relation.avoid[1]"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 25 > member: "action" -> "expression"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 25 > form: "narrative" -> "avoid.2"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 25 > at > file: "Reading/Database/templates/by_axis/json/FAMILY/drive.json" -> "Reading/Database/templates/by_axis/json/FAMILY/voice.json"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 25 > at > key: "candidates.day_relation.narrative" -> "candidates.day_relation.avoid[1]"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 26 > slot: "drive · day_relation.doThis[0]" -> "voice · day_relation.avoid[2]"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 26 > member: "action" -> "expression"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 26 > form: "doThis.1" -> "avoid.3"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 26 > at > file: "Reading/Database/templates/by_axis/json/FAMILY/drive.json" -> "Reading/Database/templates/by_axis/json/FAMILY/voice.json"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 26 > at > key: "candidates.day_relation.doThis[0]" -> "candidates.day_relation.avoid[2]"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 27 > slot: "drive · day_relation.doThis[1]" -> "drive · day_relation.label"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 27 > form: "doThis.2" -> "label"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 27 > at > key: "candidates.day_relation.doThis[1]" -> "candidates.day_relation.label"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 28 > slot: "drive · day_relation.doThis[2]" -> "drive · day_relation.tone"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 28 > form: "doThis.3" -> "tone"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 28 > at > key: "candidates.day_relation.doThis[2]" -> "candidates.day_relation.tone"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 29 > slot: "drive · day_relation.avoid[0]" -> "drive · day_relation.narrative"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 29 > form: "avoid.1" -> "narrative"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 29 > at > key: "candidates.day_relation.avoid[0]" -> "candidates.day_relation.narrative"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 30 > slot: "drive · day_relation.avoid[1]" -> "drive · day_relation.doThis[0]"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 30 > form: "avoid.2" -> "doThis.1"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 30 > at > key: "candidates.day_relation.avoid[1]" -> "candidates.day_relation.doThis[0]"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 31 > slot: "drive · day_relation.avoid[2]" -> "drive · day_relation.doThis[1]"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 31 > form: "avoid.3" -> "doThis.2"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 31 > at > key: "candidates.day_relation.avoid[2]" -> "candidates.day_relation.doThis[1]"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 32 > slot: "duty · day_relation.label" -> "drive · day_relation.doThis[2]"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 32 > member: "order" -> "action"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 32 > form: "label" -> "doThis.3"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 32 > at > file: "Reading/Database/templates/by_axis/json/FAMILY/duty.json" -> "Reading/Database/templates/by_axis/json/FAMILY/drive.json"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 32 > at > key: "candidates.day_relation.label" -> "candidates.day_relation.doThis[2]"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 33 > slot: "duty · day_relation.narrative" -> "drive · day_relation.avoid[0]"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 33 > member: "order" -> "action"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 33 > form: "narrative" -> "avoid.1"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 33 > at > file: "Reading/Database/templates/by_axis/json/FAMILY/duty.json" -> "Reading/Database/templates/by_axis/json/FAMILY/drive.json"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 33 > at > key: "candidates.day_relation.narrative" -> "candidates.day_relation.avoid[0]"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 34 > slot: "duty · day_relation.doThis[0]" -> "drive · day_relation.avoid[1]"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 34 > member: "order" -> "action"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 34 > form: "doThis.1" -> "avoid.2"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 34 > at > file: "Reading/Database/templates/by_axis/json/FAMILY/duty.json" -> "Reading/Database/templates/by_axis/json/FAMILY/drive.json"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 34 > at > key: "candidates.day_relation.doThis[0]" -> "candidates.day_relation.avoid[1]"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 35 > slot: "duty · day_relation.doThis[1]" -> "drive · day_relation.avoid[2]"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 35 > member: "order" -> "action"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 35 > form: "doThis.2" -> "avoid.3"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 35 > at > file: "Reading/Database/templates/by_axis/json/FAMILY/duty.json" -> "Reading/Database/templates/by_axis/json/FAMILY/drive.json"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 35 > at > key: "candidates.day_relation.doThis[1]" -> "candidates.day_relation.avoid[2]"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 36 > slot: "duty · day_relation.doThis[2]" -> "duty · day_relation.label"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 36 > form: "doThis.3" -> "label"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 36 > at > key: "candidates.day_relation.doThis[2]" -> "candidates.day_relation.label"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 37 > slot: "duty · day_relation.avoid[0]" -> "duty · day_relation.tone"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 37 > form: "avoid.1" -> "tone"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 37 > at > key: "candidates.day_relation.avoid[0]" -> "candidates.day_relation.tone"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 38 > slot: "duty · day_relation.avoid[1]" -> "duty · day_relation.narrative"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 38 > form: "avoid.2" -> "narrative"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 38 > at > key: "candidates.day_relation.avoid[1]" -> "candidates.day_relation.narrative"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 39 > slot: "duty · day_relation.avoid[2]" -> "duty · day_relation.doThis[0]"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 39 > form: "avoid.3" -> "doThis.1"
+  ~ FAMILY/code.dailyGuidance.RELATIONS.template.json :: slots > 39 > at > key: "candidates.day_relation.avoid[2]" -> "candidates.day_relation.doThis[0]"
+  ~ FAMILY/code.depthResolve.FAMILY_NOUN.template.json :: seal: "sha256:2106d154c52e248462c140b4a69db92a67a511e00b1ad00bd4d659dc07680f1d" -> "sha256:a1cfdd5f176292bf2f16e51a31012b918a72609d50361675effa6870ae094271"
+  ~ FAMILY/code.depthResolve.FAMILY_NOUN.template.json :: seal_parts: "a1d34a3fdc78feed8455ac17baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc539b8a9136ab9d8c0 -> "a1d34a3fdc78feed8455ac17baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc539b8a9136ab9d8c0
+  ~ FAMILY/code.journeyData.REL_HEAD_FALLBACK.template.json :: seal: "sha256:78cd336363fc4387868acad63f8724a3637f3b940f845e4af4b3c7f8f5954628" -> "sha256:84756fea4a83de01447b47f1be4ef64da12fe1c77efd64aacfdd4ded49b56e39"
+  ~ FAMILY/code.journeyData.REL_HEAD_FALLBACK.template.json :: seal_parts: "4dad8a6cdc78feed8df839c0baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc5594f3f290af1e7e4 -> "4dad8a6cdc78feed8df839c0baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc5594f3f290af1e7e4
+  ~ FAMILY/code.k2.K2_FUNCTIONS.template.json :: seal: "sha256:b2d54f109aec847fecba93b7a1425b882406416594e41c3987d4d86f31a31f94" -> "sha256:b4900e6fb984601206ffb47785b1bdc059524aab3557e33f0cc3760a4709d43d"
+  ~ FAMILY/code.k2.K2_FUNCTIONS.template.json :: seal_parts: "6cdb1bbedc78feed2756fe06baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc637d6bb62d2bea7c0 -> "6cdb1bbedc78feed2756fe06baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc637d6bb62d2bea7c0
+  + FAMILY/core.json :: candidates > day_relation > tone = "companion"
+  + FAMILY/core.json :: $provenance > 7 > field = "candidates.day_relation.tone"
+  + FAMILY/core.json :: $provenance > 7 > date = "2026-12-09"
+  + FAMILY/core.json :: $provenance > 7 > ruling = "Owner Q31 and Q33 (7 December 2026) and Q42 (9 December 2026), B26 batch G1 (R4): the station holds the tone 
+  + FAMILY/drive.json :: candidates > day_relation > tone = "acquisition"
+  + FAMILY/drive.json :: $provenance > 7 > field = "candidates.day_relation.tone"
+  + FAMILY/drive.json :: $provenance > 7 > date = "2026-12-09"
+  + FAMILY/drive.json :: $provenance > 7 > ruling = "Owner Q31 and Q33 (7 December 2026) and Q42 (9 December 2026), B26 batch G1 (R4): the station holds the tone 
+  + FAMILY/duty.json :: candidates > day_relation > tone = "pressure"
+  + FAMILY/duty.json :: $provenance > 7 > field = "candidates.day_relation.tone"
+  + FAMILY/duty.json :: $provenance > 7 > date = "2026-12-09"
+  + FAMILY/duty.json :: $provenance > 7 > ruling = "Owner Q31 and Q33 (7 December 2026) and Q42 (9 December 2026), B26 batch G1 (R4): the station holds the tone 
+  + FAMILY/root.json :: candidates > day_relation > tone = "nourishment"
+  + FAMILY/root.json :: $provenance > 7 > field = "candidates.day_relation.tone"
+  + FAMILY/root.json :: $provenance > 7 > date = "2026-12-09"
+  + FAMILY/root.json :: $provenance > 7 > ruling = "Owner Q31 and Q33 (7 December 2026) and Q42 (9 December 2026), B26 batch G1 (R4): the station holds the tone 
+  + FAMILY/voice.json :: candidates > day_relation > tone = "expression"
+  + FAMILY/voice.json :: $provenance > 7 > field = "candidates.day_relation.tone"
+  + FAMILY/voice.json :: $provenance > 7 > date = "2026-12-09"
+  + FAMILY/voice.json :: $provenance > 7 > ruling = "Owner Q31 and Q33 (7 December 2026) and Q42 (9 December 2026), B26 batch G1 (R4): the station holds the tone 
+  ~ GOD/code.depthResolve.GLOSS.template.json :: seal: "sha256:8adb2d8062ae030e7f81c73e55f433294d11a6742300f1751846e26e38d2a7c8" -> "sha256:7b527f92bcb0f55d4f495553fd7df180efda88e6a9811de629e05979eadb2750"
+  ~ GOD/code.depthResolve.GLOSS.template.json :: seal_parts: "de38b113dc78feed702d9430baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccb5301c069f5d38aa0 -> "de38b113dc78feed702d9430baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccb5301c069f5d38aa0
+  ~ GOD/code.facesContent.PERSONA_READING.template.json :: seal: "sha256:b7ef78143327f1d28e16f6dd260ebe9b74b2ef430a21fe47cc9bca9b85ef4683" -> "sha256:59e24746cc07ef5d4fc009796a634afeba6f550fcadec1124c015353df9538c9"
+  ~ GOD/code.facesContent.PERSONA_READING.template.json :: seal_parts: "13025a27dc78feed4fec8179baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cca11647ca8f75d50b2 -> "13025a27dc78feed4fec8179baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cca11647ca8f75d50b2
+  ~ POSITION/POSITION.slot_zh.template.json :: seal: "sha256:891c69143b984cb337d587a45ef719b3e6b8070b6ccb84117683ff0994e5cc62" -> "sha256:e3e78099c0bf12cdd15a8478420206a9fa84662040d3f6a99d59233c63507b0e"
+  ~ POSITION/POSITION.slot_zh.template.json :: seal_parts: "fbc4dfa6dc78feedd25f3d50baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cceffa22dcad047cd30 -> "fbc4dfa6dc78feedd25f3d50baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cceffa22dcad047cd30
+  ~ POSITION/POSITION.term.template.json :: seal: "sha256:2cb465338bc55829b438ed09793b524548eca401270d8607c59c71845d43284d" -> "sha256:9a5676944fbe7deeced1ee6b057923c7ae810c2bd48d227386b522eeaa112669"
+  ~ POSITION/POSITION.term.template.json :: seal_parts: "bef45c76dc78feede275eb89baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccd76dee9899757e110 -> "bef45c76dc78feede275eb89baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccd76dee9899757e110
+  ~ POSITION/POSITION.term_zh.template.json :: seal: "sha256:80314a959128b85711ed862d537aee53bcee39d7f2b8489a34df1203ee9b7ddd" -> "sha256:1debc12c47632e636ba944a2d903da30f13db22d8f6e41a529ce12e56b41070c"
+  ~ POSITION/POSITION.term_zh.template.json :: seal_parts: "a239fe6edc78feed00805e89baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccf6669eec60c31c1e0 -> "a239fe6edc78feed00805e89baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccf6669eec60c31c1e0
+  ~ STEM/STEM.archetype_name.template.json :: seal: "sha256:62225ce4b0cfa5330a1d22061781480d8a528f31db69fc4bc6a28e3226cade84" -> "sha256:3cfa6697e8373f0c01138a34dda23cee84a2e7fae78625a6e6c94532c3cfd0d7"
+  ~ STEM/STEM.archetype_name.template.json :: seal_parts: "98a935c9dc78feeda51c78f6baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc5830b9bfaf9df73a0 -> "98a935c9dc78feeda51c78f6baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc5830b9bfaf9df73a0
+  ~ STEM/STEM.dm_claims.template.json :: seal: "sha256:607f4344192c58aa1e1202711daca873dd34dc24b296ba2f28f42ef3b27f143d" -> "sha256:3d241078a2abe334bf54b2782056ddc0bf888f68c6b9ba5d1366cf73c6ea1b9c"
+  ~ STEM/STEM.dm_claims.template.json :: seal_parts: "4a526653dc78feedbe04b822baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc839df094fe37048a2 -> "4a526653dc78feedbe04b822baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc839df094fe37048a2
+  ~ STEM/STEM.dm_mechanism.template.json :: seal: "sha256:11e9a0e330f477eed87fc519a961b0b7f91536458fe1ca9d6abe8ec437ac03b4" -> "sha256:c3eed104c75e4707be75285ffe95a73fd7126e7d17f6b65753d38c6acc575458"
+  ~ STEM/STEM.dm_mechanism.template.json :: seal_parts: "f484960bdc78feed583fd85bbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc6d1ebf0038e896fc2 -> "f484960bdc78feed583fd85bbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc6d1ebf0038e896fc2
+  ~ STEM/code.archetypeSource.STEM_CARD_DATA.elementIntro.template.json :: seal: "sha256:4668967a1730a8a3ca15f48e09fc94dee283c111220d5e6bb743d113691bf8ec" -> "sha256:8c3da107874c5bb06ce3457d4380230439bfa8fde9c762592f9ea2bce212f6d5"
+  ~ STEM/code.archetypeSource.STEM_CARD_DATA.elementIntro.template.json :: seal_parts: "b5eed8ebdc78feed898ca629baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc1c1e2c44463a2c3a2 -> "b5eed8ebdc78feed898ca629baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc1c1e2c44463a2c3a2
+  ~ TEMPLATED/code.AlmanacDayB1.condition_head.template.json :: seal: "sha256:e0e57f8579bc8e3c07fcd52e9caa8c9ab464b8e3bac29f7d309fbbb9ddfe926d" -> "sha256:5c6825d39c271dbea11b55a81dbd67e1fb1b8c67fcbc6a4466924111e979334a"
+  ~ TEMPLATED/code.AlmanacDayB1.condition_head.template.json :: seal_parts: "d8b1c477dc78feed665d692cbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc949f7f2d8eeba3b64 -> "d8b1c477dc78feed665d692cbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc949f7f2d8eeba3b64
+  ~ TEMPLATED/code.AlmanacDayB1.void_line.template.json :: seal: "sha256:2bfe7d8b82690c533b1266c6ae4a175496446e23070a2ca4c195ef9870d0747a" -> "sha256:28966f60cbab732b8d61a240816a2ca1b5f51bd0618dfb3462ab919826b4550b"
+  ~ TEMPLATED/code.AlmanacDayB1.void_line.template.json :: seal_parts: "31962febdc78feeda914cf0fbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc2e8d31b0fab9a3172 -> "31962febdc78feeda914cf0fbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc2e8d31b0fab9a3172
+  ~ TEMPLATED/code.AlmanacMonthB1.landHead.template.json :: seal: "sha256:00f38132f48fff4dbdc43c806cbbd8bbeeb8b03da1e63ec10e776aab6058606f" -> "sha256:d6d1b80ce190a0fbfc31eaf6504bfbf13fc14a14717f09369a1d46fa58cbfe47"
+  ~ TEMPLATED/code.AlmanacMonthB1.landHead.template.json :: seal_parts: "30ebb008dc78feed7ba3aed6baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc0154b8a95d0b43574 -> "30ebb008dc78feed7ba3aed6baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc0154b8a95d0b43574
+  ~ TEMPLATED/code.AlmanacMonthB1.landHead.template.json :: forms > count: 3 -> 4
+  ~ TEMPLATED/code.AlmanacMonthB1.landHead.template.json :: numbers_of_the_map > cells: 3 -> 4
+  ~ TEMPLATED/code.AlmanacMonthB1.landHead.template.json :: numbers_of_the_map > units: 3 -> 4
+  ~ TEMPLATED/code.AlmanacMonthB1.landHead.template.json :: numbers_of_the_map > written: 3 -> 4
+  ~ TEMPLATED/code.AlmanacMonthB1.landHead.template.json :: slot_count > slots: 3 -> 4
+  ~ TEMPLATED/code.AlmanacMonthB1.landHead.template.json :: slot_count > pointer: 3 -> 4
+  ~ TEMPLATED/code.AlmanacViews.also_touched.template.json :: seal: "sha256:3baa88b2741cd933e45e7cb515955a505be4c720ac497ce0c4e29bdfda72d2dc" -> "sha256:71fac7ca8384283020a54044f3757597e68fbd0f706c711938a980f26213e54b"
+  ~ TEMPLATED/code.AlmanacViews.also_touched.template.json :: seal_parts: "f51f80b2dc78feed78f5a1f2baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc72ec3a1627f031c64 -> "f51f80b2dc78feed78f5a1f2baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc72ec3a1627f031c64
+  ~ TEMPLATED/code.AlmanacViews.also_touched.template.json :: forms > count: 3 -> 6
+  ~ TEMPLATED/code.AlmanacViews.also_touched.template.json :: numbers_of_the_map > cells: 3 -> 6
+  ~ TEMPLATED/code.AlmanacViews.also_touched.template.json :: numbers_of_the_map > units: 3 -> 6
+  ~ TEMPLATED/code.AlmanacViews.also_touched.template.json :: numbers_of_the_map > written: 3 -> 6
+  ~ TEMPLATED/code.AlmanacViews.also_touched.template.json :: slot_count > slots: 3 -> 6
+  ~ TEMPLATED/code.AlmanacViews.also_touched.template.json :: slot_count > pointer: 3 -> 6
+  ~ TEMPLATED/code.AlmanacViews.season_month_line.template.json :: seal: "sha256:830118a4f0abc19b44a9aa47d05feba75c5178d639407cd835a36a53af35d1ab" -> "sha256:20ad93789434d82297a672c4932b9009a3da207034bc529397be6da1fde7fe90"
+  ~ TEMPLATED/code.AlmanacViews.season_month_line.template.json :: seal_parts: "9e038be8dc78feed2b0779bdbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc9352c6530c59a8f44 -> "9e038be8dc78feed2b0779bdbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc9352c6530c59a8f44
+  ~ TEMPLATED/code.AlmanacYearB2.lock_whole_year.template.json :: seal: "sha256:40680b717c76bcb89ea406363c06f584effb96f242f67a906b9b4e43d3d4df5d" -> "sha256:a2be7b71bdc4d9c67f4d87136c1715ea74965e345bb848daf64ba491bfbcccd4"
+  ~ TEMPLATED/code.AlmanacYearB2.lock_whole_year.template.json :: seal_parts: "451afe99dc78feedbd7fd9fdbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc8371de979b3168c74 -> "451afe99dc78feedbd7fd9fdbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc8371de979b3168c74
+  ~ TEMPLATED/code.almanacResolve.ahead.template.json :: seal: "sha256:108308237bac9cb7905af2d7e35a6a96619ff2a19a0766c1665ec14615bcf945" -> "sha256:77389e65a0b0065c54bf8f08061d700fe153891fb8d7d7ff0cd288e5dc5d206f"
+  ~ TEMPLATED/code.almanacResolve.ahead.template.json :: seal_parts: "deaad5abdc78feed23600abfbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc2f364f529715fa374 -> "deaad5abdc78feed23600abfbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc2f364f529715fa374
+  ~ TEMPLATED/code.almanacResolve.ahead.template.json :: forms > count: 3 -> 5
+  ~ TEMPLATED/code.almanacResolve.ahead.template.json :: numbers_of_the_map > cells: 3 -> 5
+  ~ TEMPLATED/code.almanacResolve.ahead.template.json :: numbers_of_the_map > units: 3 -> 5
+  ~ TEMPLATED/code.almanacResolve.ahead.template.json :: numbers_of_the_map > written: 3 -> 5
+  ~ TEMPLATED/code.almanacResolve.ahead.template.json :: slot_count > slots: 3 -> 5
+  ~ TEMPLATED/code.almanacResolve.ahead.template.json :: slot_count > pointer: 3 -> 5
+  ~ TEMPLATED/code.almanacResolve.landing_clause.template.json :: seal: "sha256:b087b1228291f27bfa2597d5bcfe78b91f62f620340cf23339891435a607f977" -> "sha256:2b758d39726321c4042de5678b1b846ba837e38f23b0a7d656c0c64a3872a971"
+  ~ TEMPLATED/code.almanacResolve.landing_clause.template.json :: seal_parts: "1c54207bdc78feed71e38ac7baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc17db29f73f6df2844 -> "1c54207bdc78feed71e38ac7baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc17db29f73f6df2844
+  ~ TEMPLATED/code.chaptersResolve.brings.template.json :: seal: "sha256:f6c107738465513af9a34abbd13134a0c26edc17adfd02c102e669bed9ba1333" -> "sha256:aeb9cebbee3cebd0b0b9dfcec7bbc8fa2fc045e9d59b155ebb728abd59bb3cf0"
+  ~ TEMPLATED/code.chaptersResolve.brings.template.json :: seal_parts: "6ed2c92cdc78feedb9563fecbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc355e7042ce5c14854 -> "6ed2c92cdc78feedb9563fecbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc355e7042ce5c14854
+  ~ TEMPLATED/code.chaptersResolve.claim.template.json :: seal: "sha256:313e39ed2962a8128a7952672aa81990686a88c9200840b08926a38a2149ce81" -> "sha256:c28163557fb9a680964a7f91a539030126ef2c5b1ef4ac37061dd962f7fdfa30"
+  ~ TEMPLATED/code.chaptersResolve.claim.template.json :: seal_parts: "d2f432fddc78feedc5083eb8baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc74455fd71364edef4 -> "d2f432fddc78feedc5083eb8baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc74455fd71364edef4
+  ~ TEMPLATED/code.chaptersResolve.decade_label.template.json :: seal: "sha256:848bd426a5337034f6d4ed4042ebb73c612ba5767a7ed0dc2a7ee097ea86d333" -> "sha256:d4b327db3b1e7093adf1951b4d8ad246711cdc9ca8efc55e4eab447dbf734a86"
+  ~ TEMPLATED/code.chaptersResolve.decade_label.template.json :: seal_parts: "0be3d951dc78feed6abeeb6fbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc953652b243c765474 -> "0be3d951dc78feed6abeeb6fbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc953652b243c765474
+  ~ TEMPLATED/code.depthResolve.WHEN.template.json :: seal: "sha256:e6ea6f986cfe486f20b3f19d784d83ccaf33d953242a6524047dbb0674140c08" -> "sha256:586c0d13d7b20b189135baf91c653042a17d647837e94fd62b0e5c34dda9548b"
+  ~ TEMPLATED/code.depthResolve.WHEN.template.json :: seal_parts: "3b791d1edc78feed84fe1346baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc2fdf19413d25c75c0 -> "3b791d1edc78feed84fe1346baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc2fdf19413d25c75c0
+  ~ TEMPLATED/code.depthResolve.domain_intro.template.json :: seal: "sha256:978a1c307fa208798bed331faf33bff56d80a144903c86c905c1e5539946a89e" -> "sha256:2a82720f1739c67ab8771e7a8187206ab3377ad230dfea28d8c803659470311f"
+  ~ TEMPLATED/code.depthResolve.domain_intro.template.json :: seal_parts: "175dc909dc78feedfd4e8550baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cce9285c39f35ae56a4 -> "175dc909dc78feedfd4e8550baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cce9285c39f35ae56a4
+  ~ TEMPLATED/code.depthResolve.gap_label.template.json :: seal: "sha256:5b9ba7feefd3808303be3082ee664e6d75632eb7b5dd2c47232ac7b92130a0ed" -> "sha256:321988840a6d053464543329d6c5241ebda86300fdcb2eb35e7948c8517c258e"
+  ~ TEMPLATED/code.depthResolve.gap_label.template.json :: seal_parts: "40348e3ddc78feede75fe1b6baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cce4f3c97e3dee57634 -> "40348e3ddc78feede75fe1b6baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cce4f3c97e3dee57634
+  ~ TEMPLATED/code.depthResolve.missing_label.template.json :: seal: "sha256:759ea59d38a89f2cae3684e169fc65bcc3dbbde8741813278fed299e37b8c45c" -> "sha256:3f2396247c90b0af8e71f34b28c2b2a6a654c19090dc4d699816627a0006c86a"
+  ~ TEMPLATED/code.depthResolve.missing_label.template.json :: seal_parts: "be324f2edc78feed0e14f2dfbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc4651dfade20639354 -> "be324f2edc78feed0e14f2dfbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc4651dfade20639354
+  ~ TEMPLATED/code.depthResolve.period_label.template.json :: seal: "sha256:c5bffa8fc61cdfd7575ac08a8006a7f6690ede1d639e119107ebb60d25626fbe" -> "sha256:8ca41a94465b7ab3f902a6c938422b51c4241c35f113fa97c86323bd9c544197"
+  ~ TEMPLATED/code.depthResolve.period_label.template.json :: seal_parts: "d2385e8adc78feed5269c687baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cca4403f1ca463c5d94 -> "d2385e8adc78feed5269c687baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cca4403f1ca463c5d94
+  ~ TEMPLATED/code.depthResolve.rescue_label.template.json :: seal: "sha256:733eed94bfd5d6e75b7f1f1eaa959e5c1165ec9adf5d8d229cf470aeaa5361e6" -> "sha256:650ba4a29656336fd6223d11fc13d39832e5bdcf35a1d059057785cbbd1fec96"
+  ~ TEMPLATED/code.depthResolve.rescue_label.template.json :: seal_parts: "fdb35d5ddc78feed7da8b828baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccf17c45f843a2a6d54 -> "fdb35d5ddc78feed7da8b828baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccf17c45f843a2a6d54
+  ~ TEMPLATED/code.depthResolve.seat_meta.template.json :: seal: "sha256:875e8af503eaa1f05ab94028542b7668fef7471f2a1c9ef9812dd36b10604130" -> "sha256:e090d92c428cab0136221d7fb522b59d1b2ccebb581d643e418618d9e0aa1e48"
+  ~ TEMPLATED/code.depthResolve.seat_meta.template.json :: seal_parts: "8932a345dc78feed1c415f24baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc7b626997182288004 -> "8932a345dc78feed1c415f24baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc7b626997182288004
+  ~ TEMPLATED/code.depthResolve.shareWords.template.json :: seal: "sha256:1c3bd2a34b0db80250e0e01195239f17e71ce6be973aba3f4258cbb80398e767" -> "sha256:945c4e35b1a60c0b93f8846470501c74d1a24c4986f76d91c88b62e52fb2646a"
+  ~ TEMPLATED/code.depthResolve.shareWords.template.json :: seal_parts: "71296541dc78feed14f8bc63baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc5d7cdc8a1189f7dc0 -> "71296541dc78feed14f8bc63baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc5d7cdc8a1189f7dc0
+  ~ TEMPLATED/code.depthResolve.star_where.template.json :: seal: "sha256:8d258dd7726254d6ad41b7dbb9cd0d78285f958c0dc89a7e6a3280692fd278e8" -> "sha256:900ba04b1d81c3ad02cfafa04de2c24ea7d118bdeaab7c37c8624885f3e7ccb7"
+  ~ TEMPLATED/code.depthResolve.star_where.template.json :: seal_parts: "71493f04dc78feedee0b9f29baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cccbe212bdb578cf144 -> "71493f04dc78feedee0b9f29baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cccbe212bdb578cf144
+  ~ TEMPLATED/code.depthResolve.stars_claim.template.json :: seal: "sha256:c9340f6b81e7e02ccaa5d23f9f6bfa480bf584d98acd2900de9518e408ee719c" -> "sha256:0f2d796f1927a9e6149fbc60db75c15f077909205b6b6e6f554649561fa62df4"
+  ~ TEMPLATED/code.depthResolve.stars_claim.template.json :: seal_parts: "1c4d97c8dc78feed8fb5c31bbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccd7edeb825f7113b64 -> "1c4d97c8dc78feed8fb5c31bbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccd7edeb825f7113b64
+  ~ TEMPLATED/code.domainsResolve.notes.template.json :: seal: "sha256:bb5a8ea88aa0daeee412273f328453cfb7f87239d77d841ebbc9d826f5aef667" -> "sha256:6caa0e367183a68f2a5b58193343600aaadccc154954152c65312b36b239f168"
+  ~ TEMPLATED/code.domainsResolve.notes.template.json :: seal_parts: "968b47c5dc78feed26d88988baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc5b85fda331f8f7fd4 -> "968b47c5dc78feed26d88988baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc5b85fda331f8f7fd4
+  ~ TEMPLATED/code.journeyData.mechTitle.template.json :: seal: "sha256:32e29adad4d54ca4f4579a029cbfef8837152c7a9e831db9c1db3b73753fe6dc" -> "sha256:104cde3109be059cf8c38ecf0d6f595f8705275a0b15beb7586b7d548d03f4f1"
+  ~ TEMPLATED/code.journeyData.mechTitle.template.json :: seal_parts: "4d5ada02dc78feede29bc673baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cca70a341fb395c6e14 -> "4d5ada02dc78feede29bc673baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cca70a341fb395c6e14
+  ~ TEMPLATED/code.journeyData.words_sheet.template.json :: seal: "sha256:c9ed95c2027d0af986f66414fc7dc2765704fbb7e4a7eade92e906d82e044b18" -> "sha256:e827bd29cb391c3bd998c16e64f09dc6c743470f0ba7e4a61f3026461a1a4451"
+  ~ TEMPLATED/code.journeyData.words_sheet.template.json :: seal_parts: "113d6952dc78feed1afda921baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccaeec3cfd37a106022 -> "113d6952dc78feed1afda921baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccaeec3cfd37a106022
+  ~ TEMPLATED/code.journeyData.words_sheet.template.json :: content_lives_today > source > also > 0: "components/journey/journeyData.js:260 W_CORE (buildGlossary: core. The app reads this cod -> "components/journey/JourneyStage.jsx:148 DEPTH_WORDS (seat, gate, decade, star, shown with
+  + TEMPLATED/tpl_almanac.json :: candidates > also_touched > when > day = "today"
+  + TEMPLATED/tpl_almanac.json :: candidates > also_touched > when > month = "this month"
+  + TEMPLATED/tpl_almanac.json :: candidates > also_touched > when > year = "this year"
+  + TEMPLATED/tpl_almanac.json :: candidates > land_head > aria_tail = ". Read each part"
+  + TEMPLATED/tpl_almanac.json :: candidates > ahead > article > an = "An"
+  + TEMPLATED/tpl_almanac.json :: candidates > ahead > article > a = "A"
+  + TEMPLATED/tpl_almanac.json :: candidates > landing_period > day = "The day's"
+  + TEMPLATED/tpl_almanac.json :: candidates > landing_period > month = "The month's"
+  + TEMPLATED/tpl_almanac.json :: candidates > landing_period > year = "The year's"
+  + TEMPLATED/tpl_almanac.json :: $provenance > 11 > field = "also_touched"
+  + TEMPLATED/tpl_almanac.json :: $provenance > 11 > variable = "code.AlmanacViews.also_touched"
+  + TEMPLATED/tpl_almanac.json :: $provenance > 11 > forms > 0 = "when.day"
+  + TEMPLATED/tpl_almanac.json :: $provenance > 11 > forms > 1 = "when.month"
+  + TEMPLATED/tpl_almanac.json :: $provenance > 11 > forms > 2 = "when.year"
+  + TEMPLATED/tpl_almanac.json :: $provenance > 11 > adopted_from = "app code, the words as the app held them at commit 29903c08 (9 December 2026): components/dashboard/almanac/A
+  + TEMPLATED/tpl_almanac.json :: $provenance > 11 > date = "2026-12-09"
+  + TEMPLATED/tpl_almanac.json :: $provenance > 11 > ruling = "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 batch G3 
+  + TEMPLATED/tpl_almanac.json :: $provenance > 11 > batch = "B26 G3"
+  + TEMPLATED/tpl_almanac.json :: $provenance > 11 > note = "when: the word for the period, the {when} of all_quiet (WHO, AlmanacViews.jsx). The door \"How {when} was rea
+  + TEMPLATED/tpl_almanac.json :: $provenance > 12 > field = "landing_period"
+  + TEMPLATED/tpl_almanac.json :: $provenance > 12 > variable = "code.almanacResolve.who"
+  + TEMPLATED/tpl_almanac.json :: $provenance > 12 > forms > 0 = "day"
+  + TEMPLATED/tpl_almanac.json :: $provenance > 12 > forms > 1 = "month"
+  + TEMPLATED/tpl_almanac.json :: $provenance > 12 > forms > 2 = "year"
+  + TEMPLATED/tpl_almanac.json :: $provenance > 12 > adopted_from = "app code, the words as the app held them at commit 29903c08 (9 December 2026): components/dashboard/almanac/a
+  + TEMPLATED/tpl_almanac.json :: $provenance > 12 > date = "2026-12-09"
+  + TEMPLATED/tpl_almanac.json :: $provenance > 12 > ruling = "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 batch G3 
+  + TEMPLATED/tpl_almanac.json :: $provenance > 12 > batch = "B26 G3"
+  + TEMPLATED/tpl_almanac.json :: $provenance > 12 > note = "Whose ground energy lands: the {Period} of landing_clause, by the period of the page. Whose ground energy lan
+  + TEMPLATED/tpl_almanac.json :: $provenance > 13 > field = "ahead"
+  + TEMPLATED/tpl_almanac.json :: $provenance > 13 > variable = "code.almanacResolve.ahead"
+  + TEMPLATED/tpl_almanac.json :: $provenance > 13 > forms > 0 = "article.an"
+  + TEMPLATED/tpl_almanac.json :: $provenance > 13 > forms > 1 = "article.a"
+  + TEMPLATED/tpl_almanac.json :: $provenance > 13 > adopted_from = "app code, the words as the app held them at commit 29903c08 (9 December 2026): components/dashboard/almanac/a
+  + TEMPLATED/tpl_almanac.json :: $provenance > 13 > date = "2026-12-09"
+  + TEMPLATED/tpl_almanac.json :: $provenance > 13 > ruling = "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 batch G3 
+  + TEMPLATED/tpl_almanac.json :: $provenance > 13 > batch = "B26 G3"
+  + TEMPLATED/tpl_almanac.json :: $provenance > 13 > note = "article: the {A} of year, An before an element name that opens with a vowel, else A."
+  + TEMPLATED/tpl_almanac.json :: $provenance > 14 > field = "land_head"
+  + TEMPLATED/tpl_almanac.json :: $provenance > 14 > variable = "code.AlmanacMonthB1.landHead"
+  + TEMPLATED/tpl_almanac.json :: $provenance > 14 > forms > 0 = "aria_tail"
+  + TEMPLATED/tpl_almanac.json :: $provenance > 14 > adopted_from = "app code, the words as the app held them at commit 29903c08 (9 December 2026): components/dashboard/almanac/A
+  + TEMPLATED/tpl_almanac.json :: $provenance > 14 > date = "2026-12-09"
+  + TEMPLATED/tpl_almanac.json :: $provenance > 14 > ruling = "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 batch G3 
+  + TEMPLATED/tpl_almanac.json :: $provenance > 14 > batch = "B26 G3"
+  + TEMPLATED/tpl_almanac.json :: $provenance > 14 > note = "aria_tail: what the label of the month tile says after the head (read by a screen reader only)."
+  ~ TEMPLATED/tpl_relation_row.pattern.template.json :: seal: "sha256:8a9e440f5ed106249da072b0e42b550d808ee1fc605ac14f4e40a4fea63c43cc" -> "sha256:1560e0cbf400c681b10c160899e88ba4178818a4c6e60bf275f466a241bfe6f4"
+  ~ TEMPLATED/tpl_relation_row.pattern.template.json :: seal_parts: "04711df3dc78feed6ac3aac9baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc13e7a2e35983aa4e4 -> "04711df3dc78feed6ac3aac9baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc13e7a2e35983aa4e4
+  ~ TEMPLATED/tpl_relation_row.pattern.template.json :: content_lives_today > source > also > 11: "components/dashboard/almanac/AlmanacYearB2.jsx:171" -> "components/reading/ReadingDayMasterCard.jsx:35 (in the aria-label, then \", open its read
+  ~ TEMPLATED/tpl_relation_row.pattern.template.json :: content_lives_today > source > also > 12: "components/dashboard/almanac/AlmanacYearB2.jsx:216" -> "components/reading/ReadingDayMasterCard.jsx:40 (the names in bold)"
+  ~ TEMPLATED/tpl_relation_row.pattern.template.json :: content_lives_today > source > also > 13: "components/dashboard/almanac/AlmanacYearB2.jsx:345" -> "components/journey/JourneyStage.jsx:562 (with a full stop, the older design)"
+  ~ TEMPLATED/tpl_relation_row.pattern.template.json :: content_lives_today > source > also > 14: "components/reading/ReadingDayMasterCard.jsx:35 (in the aria-label, then \", open its read -> "components/journey/JourneyStage.jsx:841 (the names in bold, then the condition pill, the 
+  ~ TEMPLATED/tpl_relation_row.pattern.template.json :: content_lives_today > source > also > 15: "components/reading/ReadingDayMasterCard.jsx:40 (the names in bold)" -> "components/journey/JourneyStage.jsx:856 (the names in bold, the words in span.ik-is, the 
+  ~ TEMPLATED/tpl_relation_row.pattern.template.json :: content_lives_today > source > also > 16: "components/journey/JourneyStage.jsx:562 (with a full stop, the older design)" -> "components/journey/JourneyStage.jsx:864 (the names in bold, the words in span.ik-is, the 
+  ~ TEMPLATED/tpl_relation_row.pattern.template.json :: content_lives_today > source > also > 17: "components/journey/JourneyStage.jsx:841 (the names in bold, then the condition pill, the  -> "components/journey/JourneyStage.jsx:1115 (with a full stop, the older design)"
+  ~ TEMPLATED/tpl_relation_row.pattern.template.json :: content_lives_today > source > also > 18: "components/journey/JourneyStage.jsx:856 (the names in bold, the words in span.ik-is, the  -> "components/journey/JourneyStage.jsx:1205 (the LeafReader title, the older design)"
+  ~ TEMPLATED/tpl_relation_row.pattern.template.json :: content_lives_today > source > also > 19: "components/journey/JourneyStage.jsx:864 (the names in bold, the words in span.ik-is, the  -> "components/journey/JourneyStage.jsx:1220 (with a full stop, the older design)"
+  ~ TEMPLATED/tpl_relation_row.pattern.template.json :: content_lives_today > source > also > 20: "components/journey/JourneyStage.jsx:1115 (with a full stop, the older design)" -> "components/journey/JourneyStage.jsx:1727 (the older design)"

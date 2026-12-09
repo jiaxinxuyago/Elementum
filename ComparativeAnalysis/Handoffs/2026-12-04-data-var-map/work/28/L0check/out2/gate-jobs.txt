@@ -1,0 +1,29 @@
+# the tool of c5ebc96f: sha1 2ea77e41854b
+== W1/gate/A_dev/jobs/c08__seeker.json | tool 2ea77e41854b logic 6 dist 3888ffeaf091 routes 21 cap 120 taken 2026-12-09T08:11:17.255Z
+   screens 823 | scripted starts: {'compat-reveal': 20, 'dm-change-note': 1, 'upgrade-welcome': 1}
+   not opened: {} | absent on this build: [] | stopped: {}
+   untried at the cap: {'reveal': 268, 'app-guidance': 11, 'app-reading': 159, 'app-daymaster': 258, 'app-draw': 11} sum 707
+   never tapped: 8 ['Copy link', 'Current plan◆Seeker · $9.99/mo', 'Dev · Reset & Start Over', 'Save image', 'Share to Instagram', 'Share to TikTok', 'Share to X', 'Sign Out']
+   compat pages met: ['compat.add.date', 'compat.add.hour', 'compat.add.leave', 'compat.add.name', 'compat.door', 'compat.fit.open', 'compat.fit.reading', 'compat.meas.behind', 'compat.meas.measure', 'compat.meas.open', 'compat.reveal']
+    c08|seeker|dm-change-note| | "Your Day Master is now The Oak\n\nWe now read your birth by th" ... "Your chart read The Vine before. Y"
+    c08|seeker|upgrade-welcome| | "Welcome back, The Oak.\nYour full reading is now open.\n✓\nFull" ... 
+   placeholders and values read: {'placeholder=Your biggest focus in the next 6 months (optional)': 1, 'placeholder=Ask anything about your path…': 1, 'placeholder=Their name': 2, 'placeholder=Start typing a city, e.g. London': 1, 'value=Beijing': 1}
+   waits that ran out, marked on their screens: 0
+== W1/gate/A_live/jobs/c08__free.json | tool 2ea77e41854b logic 6 dist 640965071eef routes 33 cap 120 taken 2026-12-09T08:05:01.202Z
+   screens 643 | scripted starts: {'compat-reveal': 8, 'dm-change-note': 1, 'upgrade-welcome': 0}
+   not opened: {} | absent on this build: ['c08|free|upgrade-welcome'] | stopped: {}
+   untried at the cap: {'reveal': 236, 'app-reading': 218, 'app-daymaster': 218} sum 672
+   never tapped: 8 ['Continue to checkout', 'Copy link', 'Current plan◦Free · $0', 'Save image', 'Send reset link', 'Share to Instagram', 'Share to TikTok', 'Share to X']
+   compat pages met: []
+    c08|free|dm-change-note| | "Your Day Master is now The Oak\n\nWe now read your birth by th" ... "Your chart read The Vine before. Y"
+   placeholders and values read: {'placeholder=Email': 11, 'placeholder=Password': 10, 'placeholder=Start typing a city, e.g. London': 5, 'value=Beijing': 5, 'placeholder=Your biggest focus in the next 6 months (optional)': 1, 'placeholder=Sign in (Profile tab) to consult…': 1}
+   waits that ran out, marked on their screens: 3
+== W1/gate/A_live/jobs/c08__seeker.json | tool 2ea77e41854b logic 6 dist 640965071eef routes 21 cap 120 taken 2026-12-09T08:10:15.724Z
+   screens 497 | scripted starts: {'compat-reveal': 2, 'dm-change-note': 1, 'upgrade-welcome': 0}
+   not opened: {} | absent on this build: ['c08|seeker|upgrade-welcome'] | stopped: {}
+   untried at the cap: {'reveal': 236, 'app-reading': 218, 'app-daymaster': 218} sum 672
+   never tapped: 8 ["Checkout didn't open? Reopen it →", 'Copy link', 'Current plan◆Seeker · $9.99/mo', 'Save image', 'Share to Instagram', 'Share to TikTok', 'Share to X', 'Sign Out']
+   compat pages met: []
+    c08|seeker|dm-change-note| | "Your Day Master is now The Oak\n\nWe now read your birth by th" ... "Your chart read The Vine before. Y"
+   placeholders and values read: {'placeholder=Your biggest focus in the next 6 months (optional)': 1, 'placeholder=Ask anything about your path…': 1, 'placeholder=Start typing a city, e.g. London': 1, 'value=Beijing': 1}
+   waits that ran out, marked on their screens: 3

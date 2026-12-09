@@ -17,3 +17,4 @@ mN the never list is the old one (substring, first 60 characters) -> self test e
 mO placeholders and values are not read -> self test exit 0, 0 red  <-- NO TEST HOLDS THIS
 mP sessionStorage is not cleared -> self test exit 0, 0 red  <-- NO TEST HOLDS THIS
 mQ a job with a stopped route: capture exit code not set -> self test exit 0, 0 red  <-- NO TEST HOLDS THIS
+both guards of S6 taken out together: the self test goes red (the test 'index.html names a script under another path')

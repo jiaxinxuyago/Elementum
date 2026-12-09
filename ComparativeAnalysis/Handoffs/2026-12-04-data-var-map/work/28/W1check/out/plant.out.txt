@@ -1,0 +1,18 @@
+G1 pairs.js: ELEMENT_PAIR.carry > - > 土_土.catalyst > clause > -
+    "the ground under you is shallow, and every load goes straight through to your knees" -> "the ground under you is shallowish, and every load goes straight through to your knees"
+G1 compatContent.js (early slice): tpl_compat · pairs > - > Metal×Metal > archetype > -
+    "The Mirror" -> "The Looking Glass"
+G1 UpgradeModal.jsx, WelcomeScreen.jsx, archetypeSource.js: STEM.archetype_name > - > 丁 > - > -
+    "The Candle" -> "The Taper"
+G1 dailyGuidance.js (a tone unit): code.dailyGuidance.RELATIONS > - > action > tone > -
+    "acquisition" -> "acquisition (planted)"
+G2 positions.js: POSITION.term > - > bijian_day_branch > - > -
+    "The Twin inside the Day Gate" -> "The Double inside the Day Gate"
+G2 depthResolve.js: tpl_depth · GOD · year_domain > - > 七杀.Career > - > -
+    "Tested by a hard task or a deadline, you hold up better this year than anyone expects." -> "Tested by a hard task or a due date, you hold up better this year than anyone expects."
+G3 almanacResolve.js: tpl_almanac · ENERGY · day > - > action.even > - > a
+    "{el} brings Action, a share of work that suits your chart. You put in a normal day's effor" -> "{el} brings Action, a share of work that suits your chart. You put in a usual day's effort"
+G3 yearResolve.js: tpl_year · feel > 丁未 > action.even > - > -
+    "Work and reward keep an honest pace in the Fire Goat year. What you put in comes back in f" -> "Work and reward keep an fair pace in the Fire Goat year. What you put in comes back in fai"
+G3 almanacWords.js (a J word): code.AlmanacViews.also_touched > - > one > when.day > -
+    "today" -> "this day"

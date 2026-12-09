@@ -1,0 +1,127 @@
+main bb667309, L0 c5ebc96f, head 8cb8ac27, planted: 2 files changed on 8cb8ac27
+== G1 exports
+dumped 72 exports of 15 modules to exports.main.json (908832 bytes)
+dumped 72 exports of 15 modules to exports.w1.json (908832 bytes)
+dumped 72 exports of 15 modules to exports.mut.json (908848 bytes)
+72 exports of 15 modules: 72 deep-equal to main, 0 differ
+head: exit 0
+✗ content/pairs.js PAIR_CELLS.土_土.carry.catalyst.clause: main "the ground under you is shallow, and every load goes straight through to your knees" | batch "the ground under you is shallowish, and every load goes straight through to your knees"
+✗ content/compatContent.js COMPAT_PAIR_TEXT.Metal×Metal.archetype: main "The Mirror" | batch "The Looking Glass"
+✗ content/dailyGuidance.js RELATIONS.wealth.tone: main "acquisition" | batch "acquisition (planted)"
+✗ content/archetypeSource.js STEM_CARD_DATA.丁.identity.archetypeName: main "The Candle" | batch "The Taper"
+✗ content/index.js STEM_CARD_DATA.丁.identity.archetypeName: main "The Candle" | batch "The Taper"
+72 exports of 15 modules: 67 deep-equal to main, 5 differ
+planted: exit 1
+== G1 resolvers (live design, then dev design)
+resolver outputs of 27 cases (DP2 false) -> resolvers.main.live.json (9760839 bytes). Calls that threw: none
+resolver outputs of 27 cases (DP2 true) -> resolvers.main.dev.json (9740129 bytes). Calls that threw: none
+resolver outputs of 27 cases (DP2 false) -> resolvers.w1.live.json (9760839 bytes). Calls that threw: none
+resolver outputs of 27 cases (DP2 true) -> resolvers.w1.dev.json (9740129 bytes). Calls that threw: none
+resolver outputs of 27 cases (DP2 false) -> resolvers.mut.live.json (9761514 bytes). Calls that threw: none
+resolver outputs of 27 cases (DP2 true) -> resolvers.mut.dev.json (9740808 bytes). Calls that threw: none
+head live: byte for byte main's
+planted live: differs (caught)
+head dev: byte for byte main's
+planted dev: differs (caught)
+== G2 values (117 cases)
+117 cases, 6 modules -> values.l0.json (86969550 bytes)
+117 cases, 6 modules -> values.w1.json (86969550 bytes)
+117 cases, 6 modules -> values.mut.json (86970075 bytes)
+cases: 117. Leaves compared: 1439844. Station keys the charts reached: 1857 (0 read a draft line).
+whole dumps byte for byte the same: true
+PASS: 0 differences
+head: exit 0
+DIFFER  tables > positionTerm (140 leaves)
+cases: 117. Leaves compared: 1439844. Station keys the charts reached: 1857 (0 read a draft line).
+whole dumps byte for byte the same: false
+
+675 DIFFERENCES
+  tables > positionTerm > 比肩_day_branch > 0: main "The Twin inside the Day Gate" | batch "The Double inside the Day Gate"
+  cases > c01 > merged > type > circle > fuel > 1 > archetype: main "The Candle" | batch "The Taper"
+  cases > c01 > merged > type > circle > head: main "Suns and Candles carry the Fire you need" | batch "Suns and Tapers carry the Fire you need"
+  cases > c03 > merged > type > circle > bond > archetype: main "The Candle" | batch "The Taper"
+  cases > c03 > depth > app > views > 2 > byYear > 1 > text: main "Tested by a hard task or a deadline, you hold up better this year than anyone expects." | batch "Tested by a hard task or a due date, you hold up better this year than anyone expects."
+  cases > c03 > depth > rules on > views > 2 > byYear > 1 > text: main "Tested by a hard task or a deadline, you hold up better this year than anyone expects." | batch "Tested by a hard task or a due date, you hold up better this year than anyone expects."
+  cases > c03 > depth > rules off > views > 2 > byYear > 1 > text: main "Tested by a hard task or a deadline, you hold up better this year than anyone expects." | batch "Tested by a hard task or a due date, you hold up better this year than anyone expects."
+  cases > c05 > merged > type > circle > bond > archetype: main "The Candle" | batch "The Taper"
+  cases > c05 > depth > app > views > 3 > byYear > 1 > text: main "Tested by a hard task or a deadline, you hold up better this year than anyone expects." | batch "Tested by a hard task or a due date, you hold up better this year than anyone expects."
+  cases > c05 > depth > rules on > views > 3 > byYear > 1 > text: main "Tested by a hard task or a deadline, you hold up better this year than anyone expects." | batch "Tested by a hard task or a due date, you hold up better this year than anyone expects."
+  cases > c05 > depth > rules off > views > 3 > byYear > 1 > text: main "Tested by a hard task or a deadline, you hold up better this year than anyone expects." | batch "Tested by a hard task or a due date, you hold up better this year than anyone expects."
+  cases > c07 > depth > app > views > 3 > byYear > 0 > text: main "Tested by a hard task or a deadline, you hold up better this year than anyone expects." | batch "Tested by a hard task or a due date, you hold up better this year than anyone expects."
+  cases > c07 > depth > rules on > views > 3 > byYear > 0 > text: main "Tested by a hard task or a deadline, you hold up better this year than anyone expects." | batch "Tested by a hard task or a due date, you hold up better this year than anyone expects."
+  cases > c07 > depth > rules off > views > 3 > byYear > 0 > text: main "Tested by a hard task or a deadline, you hold up better this year than anyone expects." | batch "Tested by a hard task or a due date, you hold up better this year than anyone expects."
+  cases > c09 > depth > app > views > 0 > byYear > 0 > text: main "Tested by a hard task or a deadline, you hold up better this year than anyone expects." | batch "Tested by a hard task or a due date, you hold up better this year than anyone expects."
+  cases > c09 > depth > rules on > views > 0 > byYear > 0 > text: main "Tested by a hard task or a deadline, you hold up better this year than anyone expects." | batch "Tested by a hard task or a due date, you hold up better this year than anyone expects."
+  cases > c09 > depth > rules off > views > 0 > byYear > 0 > text: main "Tested by a hard task or a deadline, you hold up better this year than anyone expects." | batch "Tested by a hard task or a due date, you hold up better this year than anyone expects."
+  cases > c10 > depth > app > views > 2 > byYear > 4 > text: main "Tested by a hard task or a deadline, you hold up better this year than anyone expects." | batch "Tested by a hard task or a due date, you hold up better this year than anyone expects."
+  cases > c10 > depth > rules on > views > 2 > byYear > 4 > text: main "Tested by a hard task or a deadline, you hold up better this year than anyone expects." | batch "Tested by a hard task or a due date, you hold up better this year than anyone expects."
+  cases > c10 > depth > rules off > views > 2 > byYear > 4 > text: main "Tested by a hard task or a deadline, you hold up better this year than anyone expects." | batch "Tested by a hard task or a due date, you hold up better this year than anyone expects."
+  cases > c12 > merged > type > circle > fuel > 1 > archetype: main "The Candle" | batch "The Taper"
+  cases > c12 > merged > type > circle > head: main "Suns and Candles carry the Fire you need" | batch "Suns and Tapers carry the Fire you need"
+  cases > c13 > merged > type > circle > fuel > 1 > archetype: main "The Candle" | batch "The Taper"
+  cases > c13 > merged > type > circle > head: main "Suns and Candles carry the Fire you need" | batch "Suns and Tapers carry the Fire you need"
+  cases > c13 > depth > app > views > 0 > byYear > 1 > text: main "Tested by a hard task or a deadline, you hold up better this year than anyone expects." | batch "Tested by a hard task or a due date, you hold up better this year than anyone expects."
+planted: exit 1
+== G2 keys
+every key that can be named: 72539 (1463 the old modules hold, 71076 they do not). Keys that share a unit: 0.
+checks: 74815. differences: 0
+PASS
+head: exit 0
+depth and stars keys: 821 (19 obsolete, held by no variable, read as nothing). Life Chapters keys: 607, and 24 of the Almanac's it can read. Domains words: 822.
+every key that can be named: 72539 (1463 the old modules hold, 71076 they do not). Keys that share a unit: 0.
+checks: 74815. differences: 2
+  depth: GOD qisha · year_domain.Career: main "Tested by a hard task or a deadline, you hold up better this year than anyone expects." | loader "Tested by a hard task or a due date, you hold up better this year than anyone expects."
+  every key that can be named: GOD qisha · year_domain.Career: main "Tested by a hard task or a deadline, you hold up better this year than anyone expects." | loader "Tested by a hard task or a due date, you hold up better this year than anyone expects."
+planted: exit 1
+== G3 values
+2. src/components/dashboard/almanac/almanacResolve.js: 3 exports of main, 3 deep-equal, gone 0, new: almanacWords, chapterWords, depthWords
+2. src/components/dashboard/almanac/yearResolve.js: 2 exports of main, 2 deep-equal, gone 0, new: yearWords
+3. resolvers and engine year functions: 12114 outputs compared on 27 invented charts and 53 days, 0 differ
+PASS: 0 differences
+head: exit 0
+  ✗ almanac ENERGY action · day.even.a: old "{el} brings Action, a share of work that suits your chart. You put in a normal day's effort, and what you earn keeps pace with it." new "{el} brings Action, a share of work that suits your chart. You put in a usual day's effort, and what you earn keeps pace with it."
+1a. tpl_almanac units: 1615 keys asked (the 369 written ones the pages read and every key the resolver's templates can build), 1 differ. PUSH units (the worker's, never asked by the resolver): 15
+1b. tpl_chapters year lines and landings: 402 keys asked, 0 differ
+  ✗ depth GOD qisha · year_domain.Career: old "Tested by a hard task or a deadline, you hold up better this year than anyone expects." new "Tested by a hard task or a due date, you hold up better this year than anyone expects."
+1c. tpl_depth year bond and year domain: 139 keys asked, 1 differ
+  ✗ year feel.丁未.action.even: old "Work and reward keep an honest pace in the Fire Goat year. What you put in comes back in fair measure, with no windfall and no drought, and your days fill with the plain business of managing what you have, paying what is due, and wanting things at a size you can carry. Now and then you itch for more. A walk after supper settles it, and you come home glad of what is yours." new
+1d. tpl_year units: 4553 keys asked (all 1225 written ones and every key the resolver's templates can build, present and lived), 1 differ
+  ✗ c01 resolveAlmanac year 2025-01-03: differs
+  ✗ c01 resolveAlmanac year 2025-01-26: differs
+  ✗ c02 resolveAlmanac year 2025-06-16: differs
+  ✗ c02 resolveAlmanac year 2025-02-18: differs
+  ✗ c02 resolveAlmanac year 2025-03-13: differs
+  ✗ c02 resolveAlmanac year 2025-04-05: differs
+  ✗ c02 resolveAlmanac year 2025-04-28: differs
+  ✗ c02 resolveAlmanac year 2025-05-21: differs
+  ✗ c02 resolveAlmanac year 2025-06-13: differs
+  ✗ c02 resolveAlmanac year 2025-07-06: differs
+  ✗ c02 resolveAlmanac year 2025-07-29: differs
+  ✗ c02 resolveAlmanac year 2025-08-21: differs
+  ✗ c02 resolveAlmanac year 2025-09-13: differs
+  ✗ c02 resolveAlmanac year 2025-10-06: differs
+  ✗ c02 resolveAlmanac year 2025-10-29: differs
+  ✗ c02 resolveAlmanac year 2025-11-21: differs
+  ✗ c02 resolveAlmanac year 2025-12-14: differs
+  ✗ c02 resolveAlmanac year 2026-01-06: differs
+  ✗ c02 resolveAlmanac year 2026-01-29: differs
+  ✗ c03 resolveAlmanac year 2028-02-04: differs
+  ✗ c04 resolveAlmanac year 2025-06-16: differs
+  ✗ c04 resolveAlmanac year 2025-02-18: differs
+  ✗ c04 resolveAlmanac year 2025-03-13: differs
+  ✗ c04 resolveAlmanac year 2025-04-05: differs
+  ✗ c04 resolveAlmanac year 2025-04-28: differs
+  ✗ c04 resolveAlmanac year 2025-05-21: differs
+  ✗ c04 resolveAlmanac year 2025-06-13: differs
+  ✗ c04 resolveAlmanac year 2025-07-06: differs
+  ✗ c04 resolveAlmanac year 2025-07-29: differs
+  ✗ c04 resolveAlmanac year 2025-08-21: differs
+  ✗ c04 resolveAlmanac year 2025-09-13: differs
+  ✗ c04 resolveAlmanac year 2025-10-06: differs
+  ✗ c04 resolveAlmanac year 2025-10-29: differs
+planted: exit 1
+== the checker's frames proof (almanacWords.js against main's typed JSX)
+  ✗ whenWord day: main "today" | stack "this day"
+  ✗ allQuiet day: main ["All eight parts of your life are quiet ","today","."] | stack ["All eight parts of your life are quiet ","this day","."]
+772 frames asked, 79 differ from the expression main typed
+done 08:12:20

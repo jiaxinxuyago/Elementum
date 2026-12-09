@@ -1,0 +1,31 @@
+content/pairs.js: 1 exports, functions: none
+content/metrics.js: 2 exports, functions: none
+content/tgNames.js: 3 exports, functions: tgPersona/1
+content/tgPatterns.js: 1 exports, functions: none
+content/stemVariants.js: 1 exports, functions: none
+content/compatContent.js: 2 exports, functions: none
+content/mergedReading.js: 11 exports, functions: none
+content/ladder.js: 5 exports, functions: ladderTry/3
+content/k2.js: 5 exports, functions: none
+content/reading/readingContent.js: 3 exports, functions: none
+content/reading/facesContent.js: 6 exports, functions: none
+content/dailyGuidance.js: 2 exports, functions: getDailyGuidance/1
+content/archetypeSource.js: 2 exports, functions: none
+content/index.js: 15 exports, functions: archetypeKeyFor/2, composeSelfReport/2, coverageFor/1, coverageSummary/1, getDailyGuidance/1, resolveArchetype/3, resolveBlock/2, resolveText/2, tgPersona/1, variantKeys/1, walkSchema/2
+content/reading/index.js: 13 exports, functions: none
+content/positions.js: 9 exports, functions: positionTerm/2, positionZh/2
+components/journey/journeyData.js: 33 exports, functions: buildDiagnosisModel/1, buildElementScreen/2, buildGlossary/1, buildJourneyModel/1, buildMergedModel/2, characterLine/2, clashes/2, coreElOf/1, edgeOf/1, fnKeyFor/2, fnLabelFor/2, mergeCarry/2, pickBlendRows/5, remedyOf/1
+components/reading/depthResolve.js: 6 exports, functions: gateTense/2, resolveBlueprint/2, resolveChapters/2, resolveDomainView/3, resolveStars/1
+components/reading/chaptersResolve.js: 1 exports, functions: resolveEnergyChapters/2
+components/reading/domainsResolve.js: 15 exports, functions: childhoodDecade/2, decadePole/3, readerAge/2, resolveDomains/3
+   a Map or Set the dump reads as empty: ADULT_DOMAINS
+   a Map or Set the dump reads as empty: ROMANCE_GUESTS
+components/reading/stationUnits.js: 4 exports, functions: seatDomain/2, stationAddresses/1, stationWords/1, withUnwritten/2
+components/dashboard/almanac/almanacResolve.js: 6 exports, functions: almanacPushCodes/1, almanacWords/1, chapterWords/1, depthWords/1, resolveAlmanac/1
+components/dashboard/almanac/yearResolve.js: 3 exports, functions: resolveYear/1, yearPlan/2, yearWords/1
+components/dashboard/almanac/almanacWords.js: 31 exports, functions: allQuiet/1, alsoTouched/1, bondWord/2, codexDoorLabel/0, codexNote/1, conditionHead/2, cueLabel/1, cueReadTail/0, cueWord/1, domainWord/1, elWord/1, energyDoes/1, energyHead/1, energyUnder/1, fill/1, fillParts/1, fnWord/1, landHead/1, landTail/0, lockWholeYear/1, quietParts/1, reactionWord/2, seasonMonthLine/1, standWord/1, theAnimal/1, voidLine/0, whenWord/1, yearNameOf/2, yearNameParts/2, yearUnwritten/2
+engine/almanac/index.js: 21 exports, functions: almanacContext/1, energyMix/2, energyState/2, groundRelation/2, isoDay/1, leadsFor/3, liftOf/2, periodOf/2, pushSchedule/2, readPeriod/2
+engine/almanac/yearSign.js: 4 exports, functions: birthBaziYear/1, yearSign/1
+engine/almanac/heluo.js: 7 exports, functions: hexName/1, hexOf/1, linesOf/1, natal/2, periods/1, yearHexagram/3, yuanOf/1
+engine/almanac/yearReactions.js: 4 exports, functions: reactions/2, turningPoints/2, worldSign/1
+odd things: 2
