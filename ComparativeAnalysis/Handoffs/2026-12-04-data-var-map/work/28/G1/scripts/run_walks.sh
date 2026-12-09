@@ -16,9 +16,11 @@ cap() { name=$1; dist=$2; port=$3; label=$4; shift 4; grep -q "^$name exit 0" $P
 cap ref_reveal $S/G1/dist_g1_live 5312 "B26 G1 live build, c08 free, the revelation only (the reference of the planted break)" --tiers free --routes reveal
 cap planted_reveal $S/G1/dist_planted_live 5313 "B26 G1 with one planted word (tpl_ladder model_heading), live build, c08 free, the revelation only" --tiers free --routes reveal
 cap B_live $S/G1/dist_g1_live 5310 "B26 G1 (wtG1 on 29903c08, eight commits) live build, c08"
-seed main_live A_live; cap A_live $S/L0b/dist_main_live 5314 "main 8f806eee live build, c08 (free and seeker are L0's own jobs read back, advisor walked by G1)"
+seed main_live A_live; cap A_live $S/L0b/dist_main_live 5314 "main 8f806eee live build, c08 (L0's own jobs read back)"
+seed l0_live C_live; cap C_live $S/L0b/dist_l0_live 5316 "the control: L0's build (byte for byte main's) live, c08 (L0's own jobs read back)"
+# the month page as Seeker, six short walks in one slot (run_month.sh)
+[ -f $P/month.done ] || { bash $SLOT bash $S/G1/run_month.sh; echo $? > $P/month.done; }
 cap B_dev $S/G1/dist_g1_dev 5311 "B26 G1 (wtG1 on 29903c08, eight commits) dev build VITE_DEVTOOLS=1, c08"
-seed main_dev A_dev; cap A_dev $S/L0b/dist_main_dev 5315 "main 8f806eee dev build VITE_DEVTOOLS=1, c08 (free and seeker are L0's own jobs read back, advisor walked by G1)"
-seed l0_live C_live; cap C_live $S/L0b/dist_l0_live 5316 "the control: L0's build (byte for byte main's) live, c08 (free and seeker are L0's own jobs read back, advisor walked by G1)"
-seed l0_dev C_dev; cap C_dev $S/L0b/dist_l0_dev 5317 "the control: L0's build (byte for byte main's) dev, c08 (free and seeker are L0's own jobs read back, advisor walked by G1)"
+seed main_dev A_dev; cap A_dev $S/L0b/dist_main_dev 5315 "main 8f806eee dev build VITE_DEVTOOLS=1, c08 (free and seeker are L0's own jobs read back, advisor walked by G1 unless L0 has it)"
+seed l0_dev C_dev; cap C_dev $S/L0b/dist_l0_dev 5317 "the control: L0's build (byte for byte main's) dev, c08 (free and seeker are L0's own jobs read back, advisor walked by G1 unless L0 has it)"
 date -u > $P/walks.finished

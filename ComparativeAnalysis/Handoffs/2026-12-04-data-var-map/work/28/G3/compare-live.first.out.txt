@@ -1,0 +1,42 @@
+A /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/G3/cap/A_live (3003 screens)
+B /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/G3/cap/B_live (3004 screens)
+text: 3003 screens in both, 3002 the same byte for byte, 1 differ; 0 only in A, 1 only in B
+pixels: 543 screenshots compared, 328 identical, 41 within the control's noise, 174 over it
+  text differs:
+    c08|seeker|app-month|: A " on you, and someone younger pulls away\n1 of 6 · 1 min\nRead it all as one page\nW" B " on you, and someone younger pulls away\nWHAT THE MONTH CARRIES\nMetal\nORDER · YOU"
+  only in B:
+    c08|seeker|app-month|div:What the month carriesMetal Order · you release itWater unde#0 > next
+  pixels over the control:
+    c08|advisor|app-day|: 64 pixels differ, control 0
+    c08|advisor|app-day|button:Read it all as one page#0: 64 pixels differ, control 0
+    c08|advisor|app-day|div:What today carriesWood, over Wood Body · you grow it↓ weighs#0: 64 pixels differ, control 0
+    c08|advisor|app-day|next > next > next > next > next > button:Read it all as one page#0: 64 pixels differ, control 0
+    c08|advisor|app-month|button:Read it all as one page#0: 269 pixels differ, control 0
+    c08|advisor|app-month|next > next: 13 pixels differ, control 0
+    c08|advisor|app-today|button:Open 10 Dec#0: 64 pixels differ, control 0
+    c08|advisor|app-today|button:Open 11 Dec#0: 64 pixels differ, control 0
+    c08|advisor|app-today|button:Open 12 Dec#0: 64 pixels differ, control 0
+    c08|advisor|app-today|button:Open 13 Dec#0: 64 pixels differ, control 0
+    c08|advisor|app-today|button:Open 7 Dec#0: 64 pixels differ, control 0
+    c08|advisor|app-today|button:Open 8 Dec#0: 64 pixels differ, control 0
+    c08|advisor|app-today|button:Open 9 Dec#0: 64 pixels differ, control 0
+    c08|advisor|app-today|button:This monthMetal presses on you, and someone younger pulls aw#0: 265 pixels differ, control 0
+    c08|advisor|app-today|button:This yearFire draws on your reserves, and home shifts↓ weigh#0: 20 pixels differ, control 0
+    c08|advisor|app-today|button:Today · Mon 7 DecWood steadies you, and a new month beginsLi#0: 64 pixels differ, control 0
+    c08|advisor|app-year|: 20 pixels differ, control 0
+    c08|advisor|app-year|button:Read it all as one page#0: 20 pixels differ, control 0
+    c08|advisor|app-year|div:What the year carriesFire, over Fire Expression · you releas#0: 20 pixels differ, control 0
+    c08|advisor|app-year|next > next > next > next > button:Read it all as one page#0: 20 pixels differ, control 0
+    c08|free|app-day|: 64 pixels differ, control 0
+    c08|free|app-day|button:Open with Seeker#0 > button:Close#0: 64 pixels differ, control 0
+    c08|free|app-day|button:Open with Seeker#0 > button:Not now#0: 64 pixels differ, control 0
+    c08|free|app-month|button:Open with Seeker#0 > button:Almanac · Month#0: 31 pixels differ, control 0
+    c08|free|app-today|button:This monthMetal presses on you, and someone younger pulls aw#0: 265 pixels differ, control 0
+    c08|free|app-today|button:Today · Mon 7 DecWood steadies you, and a new month beginsLi#0: 64 pixels differ, control 0
+    c08|seeker|app-day|: 64 pixels differ, control 0
+    c08|seeker|app-day|button:Read it all as one page#0: 64 pixels differ, control 0
+    c08|seeker|app-day|div:What today carriesWood, over Wood Body · you grow it↓ weighs#0: 64 pixels differ, control 0
+    c08|seeker|app-day|next > next > next > next > next > button:Read it all as one page#0: 64 pixels differ, control 0
+    and 144 more
+✗ 176 differences
+exit 1

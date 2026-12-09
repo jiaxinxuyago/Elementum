@@ -1,6 +1,6 @@
 #!/bin/bash
 # The baseline of main before B26 (for B31), third pass: all 81 cases and tiers of each build with the final tool
-# (tools/qa-words-same.mjs sha1 2130e66f, commit 29903c08), run from the worktree scratchpad/wt23cap, which is pinned at
+# (tools/qa-words-same.mjs sha1 1767df47, commit 3c5bd04d: L0 part 5), run from the worktree scratchpad/wt23cap, which is pinned at
 # that commit and never rebased. The dists are scratchpad/L0/dist_main_{live,dev} (built from a4866519, the app code of 65e06e30).
 # The live build, then the dev build, one after the other, each through the machine's slot wrapper (2 browser slots for
 # the whole machine, the director, 9 December), with --par 2 at most.

@@ -1,0 +1,132 @@
+A /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/L0b/proof/main_live (1628 screens)
+B /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/G2/proof/B_live (1629 screens)
+control /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/L0b/proof/l0_live (1628 screens): text differs from A on 0
+text: 1628 screens in both, 1626 the same byte for byte, 2 differ; 0 only in A, 1 only in B
+  of those, the walk's own noise (the same in the control): 0 that differ, 0 only in A, 0 only in B. Left as differences: 2, 0, 1
+pixels: 1628 screenshots compared, 1246 identical, 336 within the control's noise, 46 over it
+  text differs:
+    c08|seeker|app-month|: A " on you, and someone younger pulls away\n1 of 6 · 1 min\nRead it all as one page\nW" B " on you, and someone younger pulls away\nWHAT THE MONTH CARRIES\nMetal\nORDER · YOU"
+    c08|seeker|compat-friends|button:next#0: A "hey carry\nfrom those who came before.”\n\n1999\n1998\n1997\n1996\n1995\n1994\n1993\n1992\n" B "hey carry\nfrom those who came before.”\n\n2000\n1999\n1998\n1997\n1996\n1995\n1994\n1993\n"
+  only in B:
+    c08|seeker|app-month|div:What the month carriesMetal Order · you release itWater unde#0 > next
+  pixels over the control:
+    c08|advisor|app-daymaster|button:ArchetypeThe Oak#0 > next > next > next > next > next > next > button:Who completes your chart?#0: 278 pixels differ, control 0
+    c08|advisor|app-daymaster|button:ModeOrderMetal 64%#0: 374 pixels differ, control 0
+    c08|advisor|app-daymaster|button:ModeOrderMetal 64%#0 > button:Earth: open its sheet#0: 3 pixels differ, control 0
+    c08|advisor|app-daymaster|button:ModeOrderMetal 64%#0 > button:Release#0: 41 pixels differ, control 0
+    c08|advisor|app-daymaster|button:ModeOrderMetal 64%#0 > button:Underfueled#0: 42 pixels differ, control 0
+    c08|advisor|app-manual|button:Health#0: 157 pixels differ, control 0
+    c08|advisor|app-manual|button:Relationships#0: 157 pixels differ, control 0
+    c08|advisor|app-month|div:What the month carriesMetal Order · you release itWater unde#0: 265 pixels differ, control 0
+    c08|advisor|app-reading|button:ModeOrderMetal 64%#0 > button:What they do to you#0: 374 pixels differ, control 0
+    c08|advisor|app-reading|button:Wood: open its sheet#0: 381 pixels differ, control 0
+    c08|advisor|compat-friends|button:Continue→#0: 5 pixels differ, control 0
+    c08|advisor|compat-friends|button:next#0: 12 pixels differ, control 0
+    c08|advisor|reveal|button:Decade#0: 24 pixels differ, control 0
+    c08|advisor|reveal|button:ModeOrderMetal 64%#0 > button:Wood, 1 percent, your core, and its relation with your core#0: 237 pixels differ, control 0
+    c08|free|app-daymaster|button:Fire: open its sheet#0: 397 pixels differ, control 0
+    c08|free|app-daymaster|button:ModeOrderMetal 64%#0 > button:Gate#0: 40 pixels differ, control 0
+    c08|free|app-manual|: 157 pixels differ, control 0
+    c08|free|app-profile|button:Sign In / Create Account#0 > button:Create account#0: 1808 pixels differ, control 1742
+    c08|free|app-reading|button:ModeOrderMetal 64%#0 > button:Earth, 2 percent, friction, and its relation with your core#0: 3 pixels differ, control 0
+    c08|free|app-reading|button:ModeOrderMetal 64%#0 > button:Fire, 11 percent, friction, and its relation with your core#0: 3 pixels differ, control 0
+    c08|free|app-reading|button:ModeOrderMetal 64%#0 > button:Fire: open its sheet#0: 3 pixels differ, control 0
+    c08|free|app-reading|button:ModeOrderMetal 64%#0 > button:Gate#0: 40 pixels differ, control 0
+    c08|free|app-reading|button:RunUnderfueled2 of 7#0 > next > next > next > next > next > next > div:How am I running?UnderfueledAdds to youMind 22% · Body 1%Spe#0: 36 pixels differ, control 0
+    c08|free|app-year|button:Open with Advisor#0 > button:Become a Founding member#0: 27 pixels differ, control 0
+    c08|free|compat-friends|div:1984#0: 13 pixels differ, control 0
+    c08|free|compat-reveal|button:Unlock the full reading with Seeker#0 > button:Compare someone else#0: 38 pixels differ, control 0
+    c08|free|reveal|button:ArchetypeThe Oak#0 > next > next > next > next > next > next > button:Read it all as one page#0: 237 pixels differ, control 0
+    c08|free|reveal|button:By amount#0: 237 pixels differ, control 0
+    c08|free|reveal|button:ModeOrderMetal 64%#0 > button:Your starsFive guests sit in your chart, and a helper is on #0: 237 pixels differ, control 0
+    c08|free|step4a|button:Early morning3 am – 7 am寅·卯#0: 111 pixels differ, control 0
+    and 16 more
+coverage: 86 pages draw the variables asked; A met 11, B met 11
+    almanac.day: A 0 screens, B 0
+    almanac.day.cond.open: A 0 screens, B 0
+    almanac.day.cond.why.1: A 0 screens, B 0
+    almanac.day.cond.why.2: A 0 screens, B 0
+    almanac.day.sits.lands: A 0 screens, B 0
+    almanac.day.sits.open: A 0 screens, B 0
+    almanac.day.sits.week: A 0 screens, B 0
+    almanac.day.sits.work.energy: A 0 screens, B 0
+    almanac.day.sits.work.land: A 0 screens, B 0
+    almanac.hub: A 0 screens, B 0
+    almanac.month: A 0 screens, B 0
+    almanac.month.lands.domains: A 0 screens, B 0
+    almanac.month.lands.open: A 0 screens, B 0
+    almanac.month.sits.behind: A 0 screens, B 0
+    almanac.month.sits.open: A 0 screens, B 0
+    almanac.month.sits.work.energy: A 0 screens, B 0
+    almanac.month.sits.work.five: A 0 screens, B 0
+    almanac.month.sits.work.land: A 0 screens, B 0
+    almanac.year: A 0 screens, B 0
+    almanac.year.energy.open: A 0 screens, B 0
+    almanac.year.energy.portrait: A 0 screens, B 0
+    almanac.year.measures.domain: A 0 screens, B 0
+    almanac.year.measures.open: A 0 screens, B 0
+    almanac.year.unwritten: A 0 screens, B 0
+    almanac.year.zodiac.months: A 0 screens, B 0
+    almanac.year.zodiac.stars: A 0 screens, B 0
+    codex.entry: A 29 screens, B 29
+    codex.hub: A 32 screens, B 32
+    compat.door: A 0 screens, B 0
+    compat.fit.open: A 0 screens, B 0
+    compat.fit.reading: A 0 screens, B 0
+    compat.meas.open: A 0 screens, B 0
+    compat.reveal: A 0 screens, B 0
+    guidance.blueprint.open: A 0 screens, B 0
+    guidance.blueprint.pairings: A 0 screens, B 0
+    guidance.blueprint.runs: A 0 screens, B 0
+    guidance.blueprint.season: A 0 screens, B 0
+    guidance.blueprint.seen: A 0 screens, B 0
+    guidance.blueprint.structure: A 0 screens, B 0
+    guidance.blueprint.unseen: A 0 screens, B 0
+    guidance.chapters.board: A 0 screens, B 0
+    guidance.chapters.chapter: A 0 screens, B 0
+    guidance.chapters.close: A 0 screens, B 0
+    guidance.chapters.decade: A 0 screens, B 0
+    guidance.chapters.gap: A 0 screens, B 0
+    guidance.chapters.open: A 0 screens, B 0
+    guidance.chapters.sections: A 0 screens, B 0
+    guidance.chapters.years: A 0 screens, B 0
+    guidance.domain.decade: A 0 screens, B 0
+    guidance.domain.how: A 0 screens, B 0
+    guidance.domain.locked: A 0 screens, B 0
+    guidance.domain.open: A 0 screens, B 0
+    guidance.domain.seats: A 0 screens, B 0
+    guidance.domain.year: A 0 screens, B 0
+    guidance.domains: A 0 screens, B 0
+    guidance.hub: A 0 screens, B 0
+    guidance.stars.guests: A 0 screens, B 0
+    guidance.stars.open: A 0 screens, B 0
+    guidance.stars.years: A 0 screens, B 0
+    profile.chart: A 31 screens, B 31
+    reading.catalogue: A 229 screens, B 229
+    reading.daymaster.five: A 18 screens, B 18
+    reading.daymaster.sign: A 18 screens, B 18
+    reading.daymaster.type: A 18 screens, B 18
+    reading.dm.condition: A 0 screens, B 0
+    reading.dm.core: A 0 screens, B 0
+    reading.dm.energies: A 0 screens, B 0
+    reading.dm.run: A 0 screens, B 0
+    reading.dm.type: A 0 screens, B 0
+    reading.energy: A 0 screens, B 0
+    reading.energy.fn.keywords: A 0 screens, B 0
+    reading.energy.fn.measures: A 0 screens, B 0
+    reading.energy.fn.open: A 0 screens, B 0
+    reading.energy.fn.remedy: A 0 screens, B 0
+    reading.energy.fn.where: A 0 screens, B 0
+    reading.energy.own.hold: A 0 screens, B 0
+    reading.energy.own.nature: A 0 screens, B 0
+    reading.energy.own.why: A 0 screens, B 0
+    reading.share: A 22 screens, B 22
+    reading.sheet: A 0 screens, B 0
+    reading.wordsheet: A 132 screens, B 132
+    revelation.naming: A 297 screens, B 297
+    revelation.story.energy: A 0 screens, B 0
+    revelation.story.model: A 0 screens, B 0
+    revelation.story.rx: A 0 screens, B 0
+    revelation.story.who: A 63 screens, B 63
+✗ 49 differences
+compare exit 1

@@ -1,0 +1,39 @@
+A /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/L0b/proof/main_live (1628 screens)
+B /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/L0b/proof/l0_live (1628 screens)
+control /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/G2/proof/B_live (1629 screens): text differs from A on 2
+text: 1628 screens in both, 1628 the same byte for byte, 0 differ; 0 only in A, 0 only in B
+  of those, the walk's own noise (the same in the control): 0 that differ, 0 only in A, 0 only in B. Left as differences: 0, 0, 0
+pixels: 1628 screenshots compared, 1245 identical, 336 within the control's noise, 47 over it
+  pixels over the control:
+    c08|advisor|app-daymaster|button:By amount#0: 484 pixels differ, control 0
+    c08|advisor|app-daymaster|button:RunUnderfueled2 of 7#0 > button:Read it all as one page#0: 333 pixels differ, control 0
+    c08|advisor|app-month|next > next > next > next > next > button:Read it all as one page#0: 269 pixels differ, control 0
+    c08|advisor|app-reading|button:ModeOrderMetal 64%#0 > button:Your seal: how am I running?#0: 144 pixels differ, control 0
+    c08|advisor|app-reading|button:Your life chaptersYou are in your Late Chapter · a Water dec#0: 102 pixels differ, control 0
+    c08|advisor|app-reading|button:Your life chaptersYou are in your Late Chapter · a Water dec#0 > next: 5 pixels differ, control 0
+    c08|advisor|app-reading|button:Your life chaptersYou are in your Late Chapter · a Water dec#0 > next > next: 138 pixels differ, control 0
+    c08|advisor|app-reading|button:Your life chaptersYou are in your Late Chapter · a Water dec#0 > next > next > next: 110 pixels differ, control 0
+    c08|advisor|app-reading|button:Your life chaptersYou are in your Late Chapter · a Water dec#0 > next > next > next > next: 83 pixels differ, control 0
+    c08|advisor|app-reading|button:Your life chaptersYou are in your Late Chapter · a Water dec#0 > next > next > next > next > next: 30 pixels differ, control 0
+    c08|advisor|app-reading|button:Your life chaptersYou are in your Late Chapter · a Water dec#0 > next > next > next > next > next > next: 15 pixels differ, control 0
+    c08|advisor|reveal|button:ArchetypeThe Oak#0 > button:Continue to your energies: swipe up or tap#0: 861 pixels differ, control 0
+    c08|advisor|reveal|button:ArchetypeThe Oak#0 > button:Continue to your energies: swipe up or tap#0 > next: 861 pixels differ, control 0
+    c08|advisor|reveal|button:ArchetypeThe Oak#0 > button:Continue to your energies: swipe up or tap#0 > next > next: 861 pixels differ, control 0
+    c08|advisor|reveal|button:ArchetypeThe Oak#0 > button:Continue to your energies: swipe up or tap#0 > next > next > next: 861 pixels differ, control 0
+    c08|advisor|reveal|button:ArchetypeThe Oak#0 > button:Continue to your energies: swipe up or tap#0 > next > next > next > next: 861 pixels differ, control 0
+    c08|advisor|reveal|button:ArchetypeThe Oak#0 > button:Continue to your energies: swipe up or tap#0 > next > next > next > next > next: 861 pixels differ, control 0
+    c08|advisor|reveal|button:ArchetypeThe Oak#0 > button:Continue to your energies: swipe up or tap#0 > next > next > next > next > next > next: 861 pixels differ, control 0
+    c08|advisor|reveal|button:ModeOrderMetal 64%#0 > button:Metal: open its sheet#0: 237 pixels differ, control 0
+    c08|free|app-codex|: 192 pixels differ, control 0
+    c08|free|app-daymaster|button:Decade#0: 297 pixels differ, control 0
+    c08|free|app-daymaster|button:ModeOrderMetal 64%#0 > div:What does my chart ask for?ReleaseGrowNeed#0: 374 pixels differ, control 0
+    c08|free|app-reading|button:ModeOrderMetal 64%#0 > button:Share your identity card#0: 78 pixels differ, control 0
+    c08|free|app-reading|button:NeedsWaterMind 22%#0 > button:Metal, 64 percent, friction, and its relation with your core#0: 374 pixels differ, control 0
+    c08|free|app-year|button:Open with Advisor#0 > button:Open with Advisor#0: 55 pixels differ, control 0
+    c08|free|chart-resonance|: 24 pixels differ, control 0
+    c08|free|compat-friends|div:1996#0: 13 pixels differ, control 0
+    c08|free|reveal|button:ArchetypeThe Oak#0 > next > next > next > next > next > next > button:Continue to your energies: swipe up or tap#0: 861 pixels differ, control 0
+    c08|free|reveal|button:Birth chart ›#0: 44 pixels differ, control 0
+    c08|free|reveal|button:ModeOrderMetal 64%#0 > button:Your domainsFamily carries the most weight in your lifeFamil#0: 237 pixels differ, control 0
+    and 17 more
+✗ 47 differences

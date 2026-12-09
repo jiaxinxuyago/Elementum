@@ -1,0 +1,22 @@
+A G1/proof/ref_reveal (120 screens)
+B G1/proof/planted_reveal (120 screens)
+text: 120 screens in both, 116 the same byte for byte, 4 differ; 0 only in A, 0 only in B
+pixels: 120 screenshots compared, 97 identical, 13 within the control's noise, 10 over it
+  text differs:
+    c08|free|reveal|button:ArchetypeThe Oak#0 > button:Continue to your energies: swipe up or tap#0 > next > next > next: A "e page\nTHROUGH YOUR FIVE ENERGIES\n\nEveryone holds all five elements. In you, eac" B "e page\nTHROUGH YOUR FIVE ENERGIES\n\nEverybody holds all five elements. In you, ea"
+    c08|free|reveal|button:ArchetypeThe Oak#0 > button:Read it all as one page#0: A "yway.\n\nTHROUGH YOUR FIVE ENERGIES\n\nEveryone holds all five elements. In you, eac" B "yway.\n\nTHROUGH YOUR FIVE ENERGIES\n\nEverybody holds all five elements. In you, ea"
+    c08|free|reveal|button:ArchetypeThe Oak#0 > next > next > next: A "e page\nTHROUGH YOUR FIVE ENERGIES\n\nEveryone holds all five elements. In you, eac" B "e page\nTHROUGH YOUR FIVE ENERGIES\n\nEverybody holds all five elements. In you, ea"
+    c08|free|reveal|button:ArchetypeThe Oak#0 > next > next > next > next > next > next > button:Read it all as one page#0: A "yway.\n\nTHROUGH YOUR FIVE ENERGIES\n\nEveryone holds all five elements. In you, eac" B "yway.\n\nTHROUGH YOUR FIVE ENERGIES\n\nEverybody holds all five elements. In you, ea"
+  pixels over the control:
+    c08|free|reveal|button:ArchetypeThe Oak#0 > next > next > next > next > next > next > div:Your Day MasterThe OakYang Wood, the tall tree that grows to#0: 237 pixels differ, control 0
+    c08|free|reveal|button:ModeOrderMetal 64%#0: 237 pixels differ, control 0
+    c08|free|reveal|button:ModeOrderMetal 64%#0 > button:NeedsWaterMind 22%#0: 237 pixels differ, control 0
+    c08|free|reveal|button:ModeOrderMetal 64%#0 > button:Your blueprintA Magistrate structure · 正官格Advisor#0: 237 pixels differ, control 0
+    c08|free|reveal|button:Your life chaptersYou are in your Late Chapter · a Water dec#0: 237 pixels differ, control 0
+    c08|free|reveal|button:Your life chaptersYou are in your Late Chapter · a Water dec#0 > next: 237 pixels differ, control 0
+    c08|free|reveal|button:Your life chaptersYou are in your Late Chapter · a Water dec#0 > next > next: 237 pixels differ, control 0
+    c08|free|reveal|button:Your life chaptersYou are in your Late Chapter · a Water dec#0 > next > next > next: 237 pixels differ, control 0
+    c08|free|reveal|button:Your life chaptersYou are in your Late Chapter · a Water dec#0 > next > next > next > next: 237 pixels differ, control 0
+    c08|free|reveal|button:Your life chaptersYou are in your Late Chapter · a Water dec#0 > next > next > next > next > next: 237 pixels differ, control 0
+✗ 14 differences
+compare planted exit 1 (1 is the pass: the break is named)

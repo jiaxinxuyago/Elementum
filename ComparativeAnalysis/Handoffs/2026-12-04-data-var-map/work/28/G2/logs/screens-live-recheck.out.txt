@@ -1,0 +1,5 @@
+The batch live build walked again (c08, seeker, app-month and compat-friends), read against the first walk of main (L0b/proof/main_live), screen by screen:
+  screens of the second walk: 37 | also in the walk of main: 37 | the same text and labels: 37 | differ: 0 | not met by the walk of main: 0
+  c08|seeker|app-month|: second walk of the batch == main: true | == the second walk of main: true | first walk of the batch == main: false
+  c08|seeker|compat-friends|button:next#0: second walk of the batch == main: true | == the second walk of main: true | first walk of the batch == main: false
+  the screen only in the first walk of the batch ( c08|seeker|app-month|div:What the month carriesMetal Order · you release itWater unde#0 > next ) is in its second walk: false
