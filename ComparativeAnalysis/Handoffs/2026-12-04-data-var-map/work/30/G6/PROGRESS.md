@@ -1,6 +1,6 @@
 # G6 progress
 
-RESUME: head 02042042. Mechanical items done (see list below). Next: GATE_ZH, the G3 items (stars zh, EnergyManual page, CODEX door), then the word items, then gates and builds.
+RESUME: gates passed (scratchpad/G6/gates/gates.txt). Proofs running: bash work/30/G6/scripts/proofs.sh (done when scratchpad/G6/vp/finished exists). Then SUMMARY.
 
 - 9 Dec: worktree made at b3de6e95. Scratch folder scratchpad/G6.
 
@@ -22,3 +22,4 @@ RESUME: head 02042042. Mechanical items done (see list below). Next: GATE_ZH, th
 - Cite sweep ca1bb192 (free text line cites, 39 fields). Next: map free text items (K2_FUNCTIONS notes, joined notes, BOND_KIND why, axes count_source lines GRID:40 etc, pages.json fixed labels).
 - Map free text, one commit each: e0ef5de3 (count source lines GRID, YEAR_ANIMAL, RARITY), e37f07ca (25 fixed labels that are variables), 3c03580d (BOND_KIND why :330), add99625 (K2_FUNCTIONS FAMILY_FN), 02042042 (joined notes in the past).
 - 2a8032c1 GATE_ZH retired to gates.json __ore (script work/30/G6/scripts/retire-gate-zh.mjs). 0534c94d three level aria labels read code.MetricBars.stand_words (proof 312 cases 0 differ). Found: GATE_OF (chartDepth.js:25) is read by no file, but ChaptersViews.jsx:148, 227 and domainsResolve.js:144 type gate names in sentences not in source.also: switching GATE_OF alone would wrongly take the GATES lock off. Listed for the director.
+- POOL_DOORS check committed. ElementalDraw and Codex element switch tried and reverted: DayPage.jsx:62, :122 (and other screens) print engine element keys as words, never listed in source.also, so the ELEMENTS lock must stay. Listed for the director.
