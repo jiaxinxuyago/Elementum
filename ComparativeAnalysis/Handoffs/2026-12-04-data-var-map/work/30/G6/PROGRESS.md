@@ -1,6 +1,6 @@
 # G6 progress
 
-RESUME: S1, S2, S3 mends committed (05227f04, fa5213fc, 072a4c2f, dc14c335 and the notes commit). Gates then proofs running (gates.sh, proofs.sh). Then render-dm, dist diff, SUMMARY.
+RESUME: done. The check's mends committed, head e1bce9aa, gates and proofs pass, SUMMARY updated. Waiting for the director.
 
 - 9 Dec: worktree made at b3de6e95. Scratch folder scratchpad/G6.
 
@@ -25,3 +25,4 @@ RESUME: S1, S2, S3 mends committed (05227f04, fa5213fc, 072a4c2f, dc14c335 and t
 - POOL_DOORS check committed. ElementalDraw and Codex element switch tried and reverted: DayPage.jsx:62, :122 (and other screens) print engine element keys as words, never listed in source.also, so the ELEMENTS lock must stay. Listed for the director.
 - Gates on 25c627f9 all pass (logs/gates.txt). Proofs: render 8,019 live and dev 0 differ, proof 7 exit 0, proof 8 as M2 (two export keys on purpose, 0 of 1,439,840 leaves with them aside), proof 5 planted breaks named. Dists kept at scratchpad/G6/dist_g6_live and dist_g6_dev. Base tree scratchpad/G6/wtBase kept for the checker.
 - Rebased onto 25538569 (head e3241b1e): 9 stops in generated files only, rewritten by tools. Gates, render, proof 7, proof 8 pass again. Live dist tree f73965aa (unchanged), dev 95aec217. Dist diff in SUMMARY.
+- Check mends: S1 05227f04, S2 fa5213fc, S3 072a4c2f, dc14c335, e1bce9aa. Gates, renders, proof 7, proof 8 pass on e1bce9aa. Live dist 80b25f19, dev 9d6b67a2.

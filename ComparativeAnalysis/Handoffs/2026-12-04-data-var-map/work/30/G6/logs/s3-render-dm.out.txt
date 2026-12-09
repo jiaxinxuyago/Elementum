@@ -1,8 +1,6 @@
 live: 523 renders, 0 threw, 0 distinct console lines
-live: 523 renders, 0 threw, 1 distinct console lines
-
+      at loadA
 renders: 523 and 523: the same 523, the same text with the text nodes split otherwise 0 (of them 0 only inside the seat head of the live domain page, DepthViews.jsx:307), different 0, only in A 0, only in B 0, threw 0
 dev: 523 renders, 0 threw, 0 distinct console lines
-dev: 523 renders, 0 threw, 1 distinct console lines
-
+      at loadA
 renders: 523 and 523: the same 523, the same text with the text nodes split otherwise 0 (of them 0 only inside the seat head of the live domain page, DepthViews.jsx:307), different 0, only in A 0, only in B 0, threw 0

@@ -599,3 +599,11 @@ The QA baseline was paused at 7 of 81 live jobs (17:40) so G4 and G5 walk side b
 - S3: mechanical cleanup items passed up instead of done (NUMW/NUM, MetricBars labels, ReadingDayMasterCard and FnMark list words), STEM_EL and wave 2 check notes 2, 3, 6 not accounted for. PATTERNS gets a lock or a reason.
 - G6's screen walk is held until the mends land. S1 goes back to the checker after the mend, the others need no re-check.
 - Wave 2 dev walk: 2,614 of 2,616 the same. The 2 are the friend-form date wheels. Rewalks queued.
+
+### 2026-12-09: G6 mends done (head e1bce9aa)
+
+- S1: export-reading-templates --check back in npm run check (less the two deleted modules' comparisons). 33 of 33 planted words fail it, and the checker's two plants make npm run check exit 1.
+- S2: AlmanacDayB1.jsx:211 reads the station frame (132 cases, 0 differ).
+- S3: NUMW (new variable code.DepthViews.NUMW), MetricBars labels, ReadingDayMasterCard and FnMark words, wave 2 note 2. STEM_EL was already done. Locks off: pillOf, body_mind_line. tpl_relation_row stays on (copy at journeyData.js:692). PATTERNS: read by nothing, no station word, listed for the owner.
+- Dists live 80b25f19, dev 9d6b67a2. 7 of 335 live files differ from wave 2's, each explained, printed text proved the same.
+- The checker re-checks S1. G6's walk queued behind the Social domain page rewalk of wave 2.

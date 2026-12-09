@@ -1,4 +1,4 @@
-the head e3241b1e, main 362311b5, L0 c5ebc96f
+the head e1bce9aa, main 362311b5, L0 c5ebc96f
 600 cases (plain), 16 parts each -> hash600-main-plain.json
 600 cases (plain), 16 parts each -> hash600-w1-plain.json
 mode plain: 600 cases, 9600 parts compared, 0 differ

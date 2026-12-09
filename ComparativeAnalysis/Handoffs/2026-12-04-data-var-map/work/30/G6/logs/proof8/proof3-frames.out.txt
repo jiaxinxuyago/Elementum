@@ -1,4 +1,4 @@
-the head e3241b1e, main 362311b5, L0 c5ebc96f
+the head e1bce9aa, main 362311b5, L0 c5ebc96f
 718 frames asked over inputs a page can hand them, 0 differ from the expression main typed
 79 stray inputs no page can hand them, 77 give other words than main's expression (main prints the raw value, the stack prints nothing or keeps the fill-in). The first of them:
   stray stand style 0: main "Leans inward" | stack null
