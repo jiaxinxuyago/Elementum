@@ -87,8 +87,8 @@
 //             In a dev dist the part must ride in a chunk of its own, off the start-up load.
 //           It also prints the cold open load of an app route (the start-up load, then the app core chunk and all it
 //           imports statically), raw and gzip, and warns when the app core's part passes what the 30 s watchdog of
-//           App.jsx is sized for. It runs after every `npm run build` (package.json postbuild, with
-//           --no-content-yet): a build that breaks a guard ends with exit 1.
+//           App.jsx is sized for. It runs after every `npm run build` (package.json postbuild, with no flag since
+//           the screens read the loader): a build that breaks a guard ends with exit 1.
 //
 //   node tools/qa-words-same.mjs capture --dist <dist> --out <dir> [--port 5280] [--cases all|quick|<id,id>]
 //        [--tiers free,seeker,advisor] [--routes <id,id>] [--depth 1] [--deep quick|all|none|<id,id>]
