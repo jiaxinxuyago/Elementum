@@ -44,7 +44,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
-import { twinTargets, twinOf, compareTwin, pivotNames, readBase, baseEntryOf, baseText, parseBaseEntry, wordHash, norm, firstWords, repoRel, encodeWord, isEditableWord, editableIndex, stepsOfKey, BASE_FILE, REPO, LOCKED_ROW } from './datamap/stationMd.mjs';
+import { handFilled, twinTargets, twinOf, compareTwin, pivotNames, readBase, baseEntryOf, baseText, parseBaseEntry, wordHash, norm, firstWords, repoRel, encodeWord, isEditableWord, editableIndex, stepsOfKey, BASE_FILE, REPO, LOCKED_ROW } from './datamap/stationMd.mjs';
 import { driftLine, DRIFT_HEAD } from './datamap/lockBase.mjs';
 import { readWritten, filesUnder, hashOf, heldLines, RECORDS, HELD_WHAT_TO_DO, TEMPLATES, WRITTEN_FILE } from './datamap/written.mjs';
 import { copiesOf, missingCopies, copyLine } from './datamap/codeCopies.mjs';
@@ -91,6 +91,12 @@ const items = twinTargets().map((x) => {
   const cmp = cur === null ? null : compareTwin(cur, tw, base && base.twins[x.rel]);
   return { ...x, text, t, tw, cur, cmp };
 });
+
+// The rows marked to write whose key already holds a line, written in the station JSON by hand (the B32 check, should
+// fix 1). The row, the count of the map and the to-write totals are stale. --check fails and names each. The sync
+// finishes the act: the row leaves __to_write, the line is counted, and $provenance says it was written by hand.
+const byHand = items.flatMap((it) => handFilled(it.t).map((h) => ({ it, ...h })));
+const handLine = (h) => `by_axis/json/${h.it.rel.replace(/\.md$/, '.json')} ${h.key} (${h.x.variable}, the row marked to write ${h.x.slot}): "${firstWords(h.word)}"`;
 
 // The rows of a twin edited while the app still shows their words from code (B26): each named with its code files.
 const lockedEdits = (it) => (it.cmp && it.cmp.readOnly ? it.cmp.readOnly : []).map((l) => [l, LOCKED_ROW.exec(l.text)]).filter(([, m]) => m)
@@ -147,7 +153,11 @@ if (CHECK) {
   if (unverified.length) { console.log(`! ${unverified.length} ${unverified.length === 1 ? 'copy' : 'copies'} in code of a word written from an md twin cannot be verified: the place the audit or the map (source.also) names was not found. Not counted as written. The director reads ${unverified.length === 1 ? 'it' : 'each'} by hand:`); for (const m of unverified) console.log(copyLine(m)); }
   if (foreign.length) { console.log(`! ${foreign.length} ${foreign.length === 1 ? 'file' : 'files'} under by_axis/md or by_variable ${foreign.length === 1 ? 'was' : 'were'} not written by a tool (a note: no tool writes or removes ${foreign.length === 1 ? 'it' : 'them'}):`); for (const r of foreign) console.log(`    ${r.replace(`${TEMPLATES}/`, '')}`); }
   const drift = ix.drift || [];
-  if (written && !words.length && !other.length && baseOk && !changedPages.length && !missing.length && !unrecorded.length && !copies.length && !drift.length) { console.log(`The md twins agree with the station: ${items.length} twins, ${items.reduce((n, it) => n + it.tw.words.size, 0)} editable words, the sync base is current, every generated file is as a tool wrote it${args.includes('--no-code') ? '' : ', and every copy in code of a word written from an md twin that can be read at its place holds it'}.`); process.exit(0); }
+  if (byHand.length) {
+    console.log(`✗ ${byHand.length} ${byHand.length === 1 ? 'row marked to write names a key that' : 'rows marked to write name keys that'} already ${byHand.length === 1 ? 'holds' : 'hold'} a line, written in the station JSON by hand. The row, the count of the map and the to-write totals are stale. Run ${SYNC} in Elementum_App: it takes ${byHand.length === 1 ? 'the row' : 'each row'} off __to_write, counts the line in datamap/variables.json and records in $provenance that it was written in the JSON by hand:`);
+    for (const h of byHand) console.log(`  ${handLine(h)}`);
+  }
+  if (written && !words.length && !other.length && baseOk && !changedPages.length && !missing.length && !unrecorded.length && !copies.length && !drift.length && !byHand.length) { console.log(`The md twins agree with the station: ${items.length} twins, ${items.reduce((n, it) => n + it.tw.words.size, 0)} editable words, the sync base is current, every generated file is as a tool wrote it${args.includes('--no-code') ? '' : ', and every copy in code of a word written from an md twin that can be read at its place holds it'}.`); process.exit(0); }
   if (words.length) {
     console.log(`✗ ${words.length} ${words.length === 1 ? 'word differs' : 'words differ'} between an md twin and its station JSON. Run ${SYNC} in Elementum_App: it writes an md edit into the JSON, brings the md up to a JSON edit, and stops on a word changed on both sides.`);
     for (const l of words) console.log(l);
@@ -190,6 +200,20 @@ const filled = []; // rows marked to write that the owner wrote
 const emptied = []; // rows the sync does not take: an emptied word, a line the table cannot hold
 const mdBack = []; // clashes settled for the JSON word: the md row is written back to it
 const kept = new Set();
+// a line written by hand at the key of a row marked to write: the row leaves, the line is counted (see byHand above)
+for (const h of byHand) {
+  const { it } = h;
+  if (it.handLay === undefined) it.handLay = layoutOf(it.text);
+  if (!it.handLay.exact) { if (!refused.some((x) => x.it === it)) refused.push({ it, lines: [{ line: 0, text: `the station file ${repoRel(it.json)} is not in the layout the tool writes back byte for byte, so the row marked to write ${h.x.slot} is not taken off. Take it off by hand.` }] }); continue; }
+  const t = it.t;
+  if (t.$provenance !== undefined && !Array.isArray(t.$provenance)) throw new Error(`${repoRel(it.json)}: $provenance is not a list`);
+  const slots = t.__to_write.slots;
+  slots.splice(slots.indexOf(h.x), 1);
+  if (!slots.length) delete t.__to_write;
+  (t.$provenance ||= []).push({ date: day, field: `candidates${h.key.startsWith('[') ? '' : '.'}${h.key}`, ruling: 'Owners Q32 and Q37 (7 December 2026): this line was written in the station JSON by hand, at the key of a row marked to write, and tools/sync-md-to-station.mjs took the row off __to_write and counted the line', written_by: 'by hand, in the station JSON', to_write: { variable: h.x.variable, slot: h.x.slot, ...(h.x.year_sign ? { year_sign: h.x.year_sign } : {}) } });
+  filled.push({ it, key: h.key, to: h.word, variable: h.x.variable, slot: h.x.slot, year_sign: h.x.year_sign || null, byHand: true });
+  it.handTouched = true;
+}
 for (const it of items) {
   if (!it.cmp || it.cmp.same) continue;
   if (it.cmp.readOnly) { refused.push({ it, lines: it.cmp.readOnly }); continue; }
@@ -263,6 +287,8 @@ for (const it of items) {
   it.out = lay.write(t);
   changedFiles.push(it);
 }
+// a file whose only change is a row taken off for a line written by hand
+for (const it of items) if (it.handTouched && !changedFiles.includes(it)) { it.out = it.handLay.write(it.t); changedFiles.push(it); }
 
 // ---- the map's count of the lines written, for each row marked to write that was filled ----------------
 // A variable written again for each year sign counts the lines of the sign due next (per_next_sign_written). Any other
@@ -340,7 +366,8 @@ for (const a of applied) {
   else if (a.kind === 'key back') console.log(`${DRY ? 'would put back' : 'put back'} ${where}, which the JSON had removed: "${firstWords(a.to)}".`);
   else console.log(`${DRY ? 'would write' : 'wrote'} ${where}: "${firstWords(a.from)}" -> "${firstWords(a.to)}". The old word is kept at __ore.${SET}${JSON.stringify([a.oreKey])}.`);
 }
-for (const f of filled) console.log(`${DRY ? 'would write' : 'wrote'} by_axis/json/${f.it.rel.replace(/\.md$/, '.json')} ${f.key} (${f.variable}, the row marked to write ${f.slot}): "${firstWords(f.to)}". The row leaves __to_write.`);
+for (const f of filled.filter((x) => !x.byHand)) console.log(`${DRY ? 'would write' : 'wrote'} by_axis/json/${f.it.rel.replace(/\.md$/, '.json')} ${f.key} (${f.variable}, the row marked to write ${f.slot}): "${firstWords(f.to)}". The row leaves __to_write.`);
+for (const f of filled.filter((x) => x.byHand)) console.log(`${DRY ? 'would take' : 'took'} the row marked to write ${f.slot} (${f.variable}) off by_axis/json/${f.it.rel.replace(/\.md$/, '.json')}: its key ${f.key} already holds a line, written in the station JSON by hand: "${firstWords(f.to)}". The line ${DRY ? 'would be' : 'is'} counted in datamap/variables.json, and $provenance says it was written by hand.`);
 if (emptied.length) {
   console.log(`✗ ${emptied.length} ${emptied.length === 1 ? 'row was' : 'rows were'} not synced:`);
   for (const { it, r, why } of emptied) console.log(`    by_axis/md/${it.rel} line ${r.line}, ${r.key}: ${why}. The JSON keeps ${r.json ? `"${firstWords(r.json)}"` : 'the row as it was'}. Put the cell back, or write the line you want.`);
@@ -427,7 +454,7 @@ if (obsoleteOut) put(OBSOLETE, obsoleteOut);
 // later revert typed by the owner is an edit, whatever the twin tool does next.
 {
   const b = readBase();
-  const done = [...applied.map((a) => ({ it: a.it, r: a.row, word: a.kind === 'md to ore' ? (a.to === undefined ? a.from : a.to) : a.to })), ...filled.map((f) => ({ it: f.it, r: f.row, word: f.to }))];
+  const done = [...applied.map((a) => ({ it: a.it, r: a.row, word: a.kind === 'md to ore' ? (a.to === undefined ? a.from : a.to) : a.to })), ...filled.filter((f) => f.row).map((f) => ({ it: f.it, r: f.row, word: f.to }))];
   let n = 0;
   for (const { it, r, word } of done) {
     const e = parseBaseEntry(b && b.twins[it.rel]);

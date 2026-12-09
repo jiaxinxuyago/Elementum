@@ -132,9 +132,15 @@ export function keyedPlace(t, x) {
   if (!steps.length || steps[0] === '__ore' || `candidates${steps.map((k) => (typeof k === 'number' ? `[${k}]` : IDENT.test(k) ? `.${k}` : `[${JSON.stringify(k)}]`)).join('')}` !== x.key) return { why: `its key is not an address the tool can read: ${x.key}` };
   let at = t.candidates;
   for (const k of steps) { if (!hasOwn(at, k)) return { why: `its key ${x.key} is not in the station file, so the line has no place: put the key back, holding null` }; at = at[k]; }
+  if (isEditableWord(at)) return { why: HAND_WHY(x.key), filled: { steps, key: addressOf(steps), word: at } };
   if (at !== null) return { why: `its key ${x.key} already holds a value, so the row is not to write: take the row away, or the value` };
   return { steps, key: addressOf(steps) };
 }
+// A row marked to write whose key already holds a line: the line was written in the station JSON by hand, not through
+// the md. The row, the map's count and the to-write totals are stale until the sync finishes the act (it takes the row
+// off, counts the line and says so in $provenance). npm run check fails until then (the B32 check, should fix 1).
+const HAND_WHY = (key) => `its key ${key} already holds a line, written in the station JSON by hand: run ${SYNC_CMD}, which takes this row off, counts the line in the map and records it`;
+export const handFilled = (t) => (t && t.__to_write && Array.isArray(t.__to_write.slots) ? t.__to_write.slots : []).map((x) => ({ x, place: toWritePlace(t, x) })).filter((r) => r.place.filled).map((r) => ({ x: r.x, ...r.place.filled }));
 export function toWritePlace(t, x) {
   if (!x || x.state !== 'empty') return { why: (x && x.why) || `marked ${x && x.state}` };
   if (x.key !== undefined) return keyedPlace(t, x);
@@ -160,6 +166,8 @@ export function toWritePlace(t, x) {
       break;
     }
   }
+  // the line of the row is in the station already, written by hand in the JSON: the row is stale (see handFilled)
+  if (target && target in units && isEditableWord(units[target])) return { why: HAND_WHY(`candidates.${addressOf(['units', target])}`), filled: { steps: ['units', target], key: addressOf(['units', target]), word: units[target] } };
   if (!target || target in units) return { why: NO_PLACE };
   return { steps: ['units', target], key: addressOf(['units', target]) };
 }

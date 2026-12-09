@@ -33,8 +33,17 @@
 //   (B29). Should a slot ever lack one, the tool still keeps the unit (member '-', or the slot's name as its
 //   form), names it, and ends with exit 1, in --check too, so the address stays clean. Keys sorted at every level. Design: work/19/DESIGN.md, work/20/.
 //
-//   node tools/build-reading-content.mjs           write the file
-//   node tools/build-reading-content.mjs --check   write nothing, exit 1 and name each unit that drifts
+// A rebuild never drops a unit the file on disk holds (the B32 check, should fix 2). A unit leaves when its key is
+// taken out of the station, when the map's address of its cell changes, or when its variable is set to planned,
+// which can be a slip of one word in variables.json. So the run stops, writes nothing, and names each variable and
+// how many of its units would go, unless the run names the variable: --drop "<variable id>" (repeatable). A unit
+// whose words changed, and a unit added, need no flag: an edit of a station word, or a word replaced through the md
+// sync (the old word goes to __ore, which is never in the file), leaves every address where it was.
+//
+//   node tools/build-reading-content.mjs                        write the file
+//   node tools/build-reading-content.mjs --check                write nothing, exit 1 and name each unit that drifts
+//   node tools/build-reading-content.mjs --drop "<variable id>" write the file, and let the units of that variable
+//                                                               that the station no longer gives leave it
 // ===================================================================
 import fs from 'node:fs';
 import path from 'node:path';
@@ -120,7 +129,7 @@ export function buildContent({ root = ROOT } = {}) {
   const digest = 'sha256:' + crypto.createHash('sha256').update(JSON.stringify(body)).digest('hex');
   const off = Object.fromEntries(Object.keys(outOfReach).sort().map((id) => [id, outOfReach[id].sort((a, b) => (JSON.stringify(a) < JSON.stringify(b) ? -1 : 1))]));
   const content = { about: ABOUT, format: FORMAT, counts: { variables: Object.keys(body).length, units: stats.units, out_of_reach: stats.out_of_reach }, digest, variables: body, out_of_reach: off };
-  return { content, text: JSON.stringify(content, null, 1) + '\n', stats, drift: lockDrift(map, files, root) };
+  return { content, text: JSON.stringify(content, null, 1) + '\n', stats, drift: lockDrift(map, files, root), planned, known: new Set(map.variables.map((v) => v.id)) };
 }
 
 // every unit of the file as [address, words]
@@ -150,6 +159,21 @@ export function driftOf(diskText, want) {
   for (const k of was) if (!now.has(k)) lines.push(`  marked out of reach in the file, not in the map: ${k}`)
   return { broken: false, lines };
 }
+
+// The units the file on disk holds that the build of today does not give: Map(variable id -> [address]).
+export function droppedOf(diskVariables, wantVariables) {
+  const want = new Set([...unitsOf(wantVariables)].map(([k]) => k));
+  const out = new Map();
+  for (const [id, signs] of Object.entries(diskVariables || {})) {
+    for (const [k] of unitsOf({ [id]: signs })) if (!want.has(k)) (out.get(id) || out.set(id, []).get(id)).push(k);
+  }
+  return out;
+}
+const unitCount = (v) => [...unitsOf({ x: v })].length;
+// why the units of a variable would go, in words
+const dropWhy = (id, built) => (built.planned.has(id) ? 'its status in the map is planned, and a planned variable stays out of the file. If that is a slip, set its status back in Reading/Database/datamap/variables.json'
+  : !built.known.has(id) ? 'the map holds no variable of this id any more'
+    : 'the station gives no line at these addresses today: a key was taken out or renamed, or the map names the cell another way');
 
 const isMain = process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
 if (isMain) {
@@ -187,7 +211,42 @@ if (isMain) {
     for (const l of d.lines.slice(0, 60)) console.log(l);
     if (d.lines.length > 60) console.log(`  and ${d.lines.length - 60} more`);
     if (!d.broken && !d.lines.length) console.log('  every unit agrees: the header, the order of keys or the layout differs');
+    // the units a rebuild would drop: it stops on them unless the run names each variable
+    let gone = new Map();
+    try { gone = droppedOf(JSON.parse(cur).variables, content.variables); } catch { /* not JSON: said above */ }
+    if (gone.size) {
+      const n = [...gone.values()].reduce((a, l) => a + l.length, 0);
+      console.log(`  ${n} ${n === 1 ? 'unit' : 'units'} of ${gone.size} ${gone.size === 1 ? 'variable' : 'variables'} would leave the file. A rebuild stops on ${n === 1 ? 'it' : 'them'}, and writes nothing, unless the run names each variable with --drop:`);
+      for (const [id, l] of gone) console.log(`    ${id}: ${l.length} ${l.length === 1 ? 'unit' : 'units'}. ${dropWhy(id, built)}.`);
+    }
     process.exit(1);
+  }
+  // A rebuild never drops a unit the file on disk holds, unless the run names its variable with --drop.
+  const argv = process.argv.slice(2);
+  const drop = new Set();
+  for (let i = argv.indexOf('--drop'); i >= 0; i = argv.indexOf('--drop', i + 1)) {
+    if (!argv[i + 1] || argv[i + 1].startsWith('--')) { console.log('✗ --drop takes the id of a variable, as the content file spells it: --drop "tpl_year · world"'); process.exit(1); }
+    drop.add(argv[i + 1]);
+  }
+  let disk = null;
+  if (fs.existsSync(OUT)) { try { disk = JSON.parse(fs.readFileSync(OUT, 'utf8')); } catch { disk = null; } }
+  const gone = disk ? droppedOf(disk.variables, content.variables) : new Map();
+  const stopped = [...gone].filter(([id]) => !drop.has(id));
+  if (stopped.length) {
+    const n = stopped.reduce((a, [, l]) => a + l.length, 0);
+    console.log(`✗ build-reading-content: this rebuild would drop ${n} ${n === 1 ? 'unit' : 'units'} of ${stopped.length} ${stopped.length === 1 ? 'variable' : 'variables'} that ${CONTENT_FILE} holds today. Nothing was written.`);
+    for (const [id, l] of stopped) {
+      const all = unitCount(disk.variables[id]);
+      console.log(`  ${id}: ${l.length} of its ${all} ${all === 1 ? 'unit' : 'units'} would go${l.length === all ? ' (the whole variable)' : ''}. Why: ${dropWhy(id, built)}.`);
+      for (const k of l.slice(0, 3)) console.log(`      ${k}`);
+      if (l.length > 3) console.log(`      and ${l.length - 3} more`);
+    }
+    console.log(`  A unit leaves the file only when the run names its variable. If ${n === 1 ? 'this unit is' : 'these units are'} meant to go, run: node tools/build-reading-content.mjs ${stopped.map(([id]) => `--drop ${JSON.stringify(id)}`).join(' ')}`);
+    process.exit(1);
+  }
+  for (const id of drop) {
+    const l = gone.get(id);
+    console.log(l ? `dropped ${l.length} ${l.length === 1 ? 'unit' : 'units'} of ${id}, named with --drop. Why ${l.length === 1 ? 'it' : 'they'} left: ${dropWhy(id, built)}.` : `! --drop ${JSON.stringify(id)}: no unit of this variable leaves the file in this run, nothing dropped.`);
   }
   fs.writeFileSync(OUT, text);
   console.log(`wrote ${CONTENT_FILE} (${say}; ${stats.no_member.length} units with no member, ${stats.by_slot_name.length} addressed by their slot name)`);
