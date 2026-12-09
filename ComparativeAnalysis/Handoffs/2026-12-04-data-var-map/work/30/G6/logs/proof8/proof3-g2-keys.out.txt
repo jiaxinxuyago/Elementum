@@ -1,4 +1,4 @@
-the head 25c627f9, main 362311b5, L0 c5ebc96f
+the head e3241b1e, main 362311b5, L0 c5ebc96f
 depth and stars keys: 821 (19 obsolete, held by no variable, read as nothing). Life Chapters keys: 607, and 24 of the Almanac's it can read. Domains words: 822.
 every key that can be named: 72539 (1463 the old modules hold, 71076 they do not). Keys that share a unit: 0.
 checks: 74815. differences: 0

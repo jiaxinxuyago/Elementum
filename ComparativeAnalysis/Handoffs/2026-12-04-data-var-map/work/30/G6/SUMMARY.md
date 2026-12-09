@@ -1,6 +1,6 @@
 # G6: T (the six generators and their seven modules retired) and the cleanup list
 
-The builder of G6, 9 December 2026. Worktree `scratchpad/wtG6`, head `25c627f9`, 19 local commits on `b3de6e95` (the wave 2 stack). Not pushed, nothing deployed, no browser run. Notes, scripts and logs in this folder (`scripts/`, `logs/`, `proof8scripts/`). Base tree for the proofs: `scratchpad/G6/wtBase` (b3de6e95). Not touched: wtM2, wtM2chk, wt23cap, the main folder's code, `vite.config.js`. The loader files and the proof tool were edited only where the cleanup list names the change, each in its own commit (the loader headers, the sizes guard, the proof tool header).
+The builder of G6, 9 December 2026. Worktree `scratchpad/wtG6`, head `e3241b1e`, 19 local commits on `25538569` (the wave 2 stack with its two mends, rebased from `b3de6e95` at the director's word, see the end). The hashes in the table below are those before the rebase, in the same order. Not pushed, nothing deployed, no browser run. Notes, scripts and logs in this folder (`scripts/`, `logs/`, `proof8scripts/`). Base tree for the proofs: `scratchpad/G6/wtBase` (b3de6e95). Not touched: wtM2, wtM2chk, wt23cap, the main folder's code, `vite.config.js`. The loader files and the proof tool were edited only where the cleanup list names the change, each in its own commit (the loader headers, the sizes guard, the proof tool header).
 
 ## The commits, oldest first
 
@@ -82,3 +82,47 @@ Dev: start-up 812.01 KB raw, app core's part 736.99 KB gzip (the warning over 73
 ## Screens
 
 Not run: no slot. The walk the brief names: c08, three tiers, every route, live and dev, against the main walk the director names. The aria labels of the edge dots (energy pages) and the weight row (stars page) are unchanged by proof, and only the walk reads aria labels on a screen.
+
+## The rebase onto 25538569 (the director, 9 December)
+
+`git rebase --onto 25538569 b3de6e95`, with `scripts/rebase-regen.sh` run after each commit (the four map steps and the content tool, the commit amended when a generated file changed) and `scripts/rebase-resolve.sh` at each stop (a generated file took the commit's side, then the tools wrote it again). 9 stops, all in generated files (dataVarMap.generated.json, the workbook, _generated.json, _recount.json, _written_files.json, REA_01, REA_03, REA_03A). No hand kept file conflicted. The diff of my commits to variables.json, pages.json, axes.json and obsolete.json is line for line the one before the rebase. code.positions.DOMAIN_TAXONOMY keeps its lock (source.also and lock_base as f0aa4cc6 put them, my commits do not touch that record), and the CODEX_NOTE notes are 25538569's. The code, tools and workers are those of 25c627f9.
+
+Gates on e3241b1e (`logs/gates.txt`): eslint 0 errors 90 warnings, map step 1 wrote 0, no recount warning, twins 0, step 3 wrote 0, `--check` 0, content, md and lock checks 0 (71 locked words, the 8 of DOMAIN_TAXONOMY back), `npm run check` 0, tree clean, `datamap:engine --quick` 0, almanacCopy.js 7edf06b0, both builds 0 with strict sizes, 0 live files with DevBar, data-devbar or dataVarMap. Sizes as above.
+
+- Live dist `scratchpad/G6/dist_g6_live`: 335 files, tree sha1 f73965aaca2334cc74e29e0adf6a5ce1d3e86561 (the same as before the rebase: the mends change no app file).
+- Dev dist `scratchpad/G6/dist_g6_dev`: 340 files, tree sha1 95aec217c3496ca322f65b1a15c67568411b84bf.
+
+## The new live dist against the walked wave 2 live build, file by file
+
+`scripts/dist-compare.mjs scratchpad/G6/dist_g6_live scratchpad/M2/dist_m2w_live` (`logs/dist-live.txt`): 335 and 335 files, 332 the same byte for byte once the content hash in each file name is put aside, 3 differ, none only on one side. Inside each (`scripts/chunk-diff.mjs`, the minifier's short names put aside):
+
+| File | Size, G6 and wave 2 | What differs | Commit | Printed text |
+|---|---|---|---|---|
+| assets/appCore-*.js | 313,517 and 313,422 bytes | journeyWords.js levelAria (one function that reads code.MetricBars.stand_words frame > aria.level), and its three calls: the two aria labels of an edge's dots in JourneyStage.jsx (:1375, :1417) and the aria label of a star's weight row in DepthViews.jsx (:223), where the template literal `${label}: level ${n} of 5` stood. The visible "Weight" stays typed | 4a8de777 (0534c94d before the rebase) | the same: the aria text is the same to the character for every label and level (312 cases incl. null, NaN, braces). The visible text of the page does not change: 8,019 of 8,019 renders the same, live and dev |
+| assets/readingResolve-*.js | 30,273 and 30,249 bytes | journeyData.js: the seven door keys of dmPool become a module constant, `POOL_DOORS = Object.freeze([...])`, read by dmPool. Keys, not words, and the same seven. The rest is the minifier's renaming | e3241b1e (25c627f9 before the rebase) | the same: G2's values 0 of 1,439,840 leaves differ, the render 0 of 8,019 |
+| sw.js | 4,027 and 4,027 bytes | the precache list names the new hashes of the chunks (the same 335 files), the revision of index.html, and the workbox loader's local names | follows the two above | not a page |
+
+No other file differs. The chunks that held the deleted modules: none, their last importers left in waves 1 and 2, so no chunk changes for T. The dev dist (`logs/dist-dev.txt`): the same three, and dataVarMap.generated.json (the map's copy for the dev bar, written by the map tool after the map edits).
+
+The 25 fixed labels (ffe43565, e37f07ca before the rebase): pages.json only, no app file. On every page the printed text is the same to the character: the build does not read pages.json, and the dist files of those pages are byte for byte the wave 2 build's.
+
+| Page | Labels taken from fixed.labels | Printed text changed |
+|---|---|---|
+| profile.hour.result | "also resonant · {branch} {clock window}", "Add this hour to my chart →" | no, not by one character |
+| reading.energy.own.why | When it comes, When it returns, Age, ACROSS YOUR CHART | no, not by one character |
+| guidance.blueprint.seen | Year, Month, Day, Hour, in plain view, inside | no, not by one character |
+| guidance.blueprint.structure | Year, Month, Day, Hour, in plain view, inside | no, not by one character |
+| guidance.blueprint.unseen | Year, Month, Day, Hour, in plain view, inside | no, not by one character |
+| guidance.stars.close | the Seeker lock sentence | no, not by one character |
+
+The three aria labels (4a8de777, 0534c94d before the rebase):
+
+| Place | Page | Aria text changed |
+|---|---|---|
+| JourneyStage.jsx:1375, the dots of an edge (head) | the energy pages of the older design | no, not by one character |
+| JourneyStage.jsx:1417, the dots of an edge (row) | the energy pages of the older design | no, not by one character |
+| DepthViews.jsx:223, "Weight: level n of 5" | the stars page, a star's rows | no, not by one character |
+
+Proof: `scripts/level-aria-proof.mjs`, 312 cases, 0 differ (`logs/level-aria-proof.out.txt`), and a planted "of five" turns all 312 red (`logs/proof5.out.txt`). The render compares text, not aria labels, so the walk is what reads them on a screen.
+
+Proofs on e3241b1e, again (no browser): G5 render 8,019 of 8,019 live and 8,019 of 8,019 dev, 0 differ, 0 threw (base 25538569, `scratchpad/G6/wtBase`). Proof 7 exit 0 (7,167 strings, 78 templates, 214 on the list, 0 not held, no dev only unit ships). Proof 8 (`logs/proof8/`): G1 exports 72 of 72 and resolvers live and dev byte for byte, G2 keys 0 of 74,815, wide 0 of 48,000, G3 values 0 of 12,114, the live design with the dev part withheld 0 of 9,225, frames 0 of 718, misses 0. G2 values name only the two export keys changed on purpose, and with them put aside 0 of 1,439,840 leaves differ, joined and withheld (`logs/g2-values-keys-aside.out.txt`). jproof FAIL by its own rule, as on M2.

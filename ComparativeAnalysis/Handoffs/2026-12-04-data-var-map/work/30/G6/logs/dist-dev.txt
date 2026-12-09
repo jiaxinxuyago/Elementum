@@ -1,6 +1,6 @@
 /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/G6/dist_g6_dev: 340 files. /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/M2/dist_m2w_dev: 340 files.
 same once hashes are put aside: 336. differ: 4. only in A: 0. only in B: 0.
-  differs   assets/appCore.js: assets/appCore-Cr9Llh37.js 343800 bytes | assets/appCore-2JmPIC8V.js 343705 bytes
-  differs   assets/dataVarMap.generated.json: assets/dataVarMap.generated-DfYl1R-2.json 943466 bytes | assets/dataVarMap.generated-BfcZmHlo.json 943296 bytes
-  differs   assets/readingResolve.js: assets/readingResolve-ClEWPXmV.js 30361 bytes | assets/readingResolve-Dq4Y2sXw.js 30336 bytes
+  differs   assets/appCore.js: assets/appCore-Bt1NQzli.js 343800 bytes | assets/appCore-2JmPIC8V.js 343705 bytes
+  differs   assets/dataVarMap.generated.json: assets/dataVarMap.generated-p_InADba.json 944091 bytes | assets/dataVarMap.generated-BfcZmHlo.json 943296 bytes
+  differs   assets/readingResolve.js: assets/readingResolve-SC4jhwpA.js 30361 bytes | assets/readingResolve-Dq4Y2sXw.js 30336 bytes
   differs   sw.js: sw.js 4114 bytes | sw.js 4114 bytes
