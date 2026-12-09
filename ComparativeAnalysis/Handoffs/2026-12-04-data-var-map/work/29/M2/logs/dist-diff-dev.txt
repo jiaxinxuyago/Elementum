@@ -1,0 +1,32 @@
+  names a renamed file only: index.html -> index.html
+  names a renamed file only: assets/AIConsultantScreen-CR-nyUnw.js -> assets/AIConsultantScreen-DLOmFWt6.js
+  names a renamed file only: assets/AlmanacViews-DkxZ6zGI.js -> assets/AlmanacViews-CTflaVLs.js
+  names a renamed file only: assets/BackBar-Hdhadnq4.js -> assets/BackBar-7do9SrWf.js
+  names a renamed file only: assets/ChartResonanceScreen-_O_rTRRr.js -> assets/ChartResonanceScreen-Bcwau7VS.js
+  names a renamed file only: assets/CodexScreen-1bXhGCIh.js -> assets/CodexScreen-rFfcp7zv.js
+  names a renamed file only: assets/CompatFriendFlow-BlVpgkS9.js -> assets/CompatFriendFlow-DyEeKHco.js
+  names a renamed file only: assets/DayPage-CQR14Mgg.js -> assets/DayPage-CPHgBbbL.js
+  names a renamed file only: assets/DevBar-rE261qI5.js -> assets/DevBar-B-KAJxCO.js
+  names a renamed file only: assets/ElementalDrawScreen-Cz1K6g5X.js -> assets/ElementalDrawScreen-5X1kBubM.js
+  names a renamed file only: assets/EnergyManualScreen-Cir1Zb0f.js -> assets/EnergyManualScreen-DWw-JM58.js
+  names a renamed file only: assets/HorizonHeader-C5RTYyQz.js -> assets/HorizonHeader-BcKoZZrh.js
+  names a renamed file only: assets/MonthPage-BiWeREOv.js -> assets/MonthPage-BqSdUb-c.js
+  names a renamed file only: assets/ReadingDayMasterScreen-BaGsZArp.js -> assets/ReadingDayMasterScreen-ClE6B4XY.js
+  names a renamed file only: assets/ReadingPillarChartScreen-2wYXmU0g.js -> assets/ReadingPillarChartScreen-BnGs1cQj.js
+  names a renamed file only: assets/SelfReportScreen-DstnZNfh.js -> assets/SelfReportScreen-BHKtxEnE.js
+  names a renamed file only: assets/YearPage-BAyvbw0a.js -> assets/YearPage-Ddut3tp1.js
+  names a renamed file only: assets/almanac-BeOiaVBq.js -> assets/almanac-D17ZpDOn.js
+  names a renamed file only: assets/appCore-2JmPIC8V.js -> assets/appCore-DSWtSt3n.js
+  names a renamed file only: assets/content-AsT2-wwS.js -> assets/content-CxsTafyt.js
+  names a renamed file only: assets/depth-C_37bcdl.js -> assets/depth-D4EDqyzI.js
+  names a renamed file only: assets/index-NzXSL6Jn.js -> assets/index-B4YuXa0G.js
+  names a renamed file only: assets/journeyDefs-wx2Plqpn.js -> assets/journeyDefs-C4h6aMoG.js
+  names a renamed file only: assets/paperPage-M-3nVxjY.js -> assets/paperPage-C7ng2xB7.js
+  names a renamed file only: assets/pillars-DXH4lYCB.js -> assets/pillars-rZL8ahW5.js
+  names a renamed file only: assets/readingResolve-Dq4Y2sXw.js -> assets/readingResolve-CGZq93ey.js
+  names a renamed file only: assets/schemaPage-Dxjzhg83.js -> assets/schemaPage-kBdogGR6.js
+  names a renamed file only: assets/useReading-BuoEagXw.js -> assets/useReading-BzsQGFgh.js
+  names a renamed file only: assets/yearSign-Fu7_LVMD.js -> assets/yearSign-YhjmgqL1.js
+340 old, 340 new. The same bytes and name: 309. Differ only in the hashed names they hold (or carry): 29. Own bytes changed: 2. Unpaired: 0
+  OWN BYTES sw.js -> sw.js (4492 -> 4492 bytes)
+  OWN BYTES assets/dataVarMap.generated-BfcZmHlo.json -> assets/dataVarMap.generated-1KWqvVZH.json (943296 -> 943921 bytes)

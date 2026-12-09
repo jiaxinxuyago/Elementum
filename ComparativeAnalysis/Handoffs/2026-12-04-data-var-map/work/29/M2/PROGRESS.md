@@ -38,3 +38,7 @@ RESUME: gates running: setsid nohup bash work/29/M2/scripts/gates.sh (logs scrat
 RESUME: proof 8 running: setsid nohup bash work/28/W1/scripts/proof3-on.sh scratchpad/wtM2 work/29/M2/proof8 scratchpad/M2/proof3. Done when scratchpad/M2/proof3/finished exists. Run it again if cut.
 - 20:35 UTC proof 8 done (proof8/): all 0 differ, the withheld resolvers differ in dayMetrics only, as G4's own proof 8 (dev only). SUMMARY.md written. Reported to the director.
 RESUME: nothing running. Waiting for the director (gate walk, the checker).
+- Mends after the check (work/29/M2check/CHECK.md): f0aa4cc6 S1, the lock of DOMAIN_TAXONOMY back as main held it (domainsResolve.js:47 and :102 in source.also, lock base by lockBase.mjs --write, equal to main's). Then the CODEX_NOTE notes say once that the lock came off (commit after it). Map steps green after each.
+RESUME: gates running: setsid nohup bash work/29/M2/scripts/gates2.sh (logs scratchpad/M2/gates2, builds dist_m2w2_*). Never touch dist_m2w_* (the gate walk). Done when scratchpad/M2/gates2/finished exists.
+- 20:55 UTC mends done, head 25538569. Gates green (logs/gates2.txt). Live dist byte for byte, dev differs only in dataVarMap.generated and what names it (logs/dist-diff-dev.txt). SUMMARY.md has a section. Reported.
+RESUME: nothing running.

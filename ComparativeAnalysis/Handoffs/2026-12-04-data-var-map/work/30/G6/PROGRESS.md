@@ -1,6 +1,6 @@
 # G6 progress
 
-RESUME: head 5b12ffbf. Cleanup list in progress (done: B30 item). Test tree scratchpad/G6/wtTest (remove at the end with git worktree remove). Next: members_beside_axis trace, then the rest.
+RESUME: head see git log. Cleanup mechanical items in progress. Done: B30, members_beside_axis trace, 1 units, loader headers, sizes guard, proof tool header. Next: map free text items (variables.json notes, axes cites, pages.json fixed labels), then the word items.
 
 - 9 Dec: worktree made at b3de6e95. Scratch folder scratchpad/G6.
 
@@ -18,3 +18,5 @@ RESUME: head 5b12ffbf. Cleanup list in progress (done: B30 item). Test tree scra
 - npm run check on 553bc144: exit 0, tree clean (G6/logs/t3-npmcheck.log).
 - T4 65f221b2: codeCopies.mjs skipped the deleted modules (found by a sync run in scratchpad/G6/wtTest: an md edit of STEM.gifts named dmPools.js as a copy).
 - Cleanup B30 5b12ffbf: sync no longer blames the owner when the base has no row, capital letter.
+- Cleanup commits: 291fcbd1 (template fault plain line), c311e400 (1 unit), 8dba8104 (loader headers), 37dc0ccf (sizes guard content chunk, selftest 47), then the proof tool header.
+- Cite sweep ca1bb192 (free text line cites, 39 fields). Next: map free text items (K2_FUNCTIONS notes, joined notes, BOND_KIND why, axes count_source lines GRID:40 etc, pages.json fixed labels).

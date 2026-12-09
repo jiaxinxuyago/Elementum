@@ -69,3 +69,13 @@ Dev build: start-up 812.01 KB raw, app core's part 736.96 KB gzip (`sizes` warns
 
 - No screen walk: the director's gate walk.
 - The G4 sentence in CODEX_NOTE's notes ("the lock stays") now reads before the merger's sentence that says it went. Both kept, every word.
+
+## The mends after the check (work/29/M2check/CHECK.md)
+
+New head `25538569`, two commits on b3de6e95.
+- f0aa4cc6 (S1): the lock of code.positions.DOMAIN_TAXONOMY is back as main held it. `domainsResolve.js:47` (RULING) and `:102` (the pages built and matched by name) in `source.also`, one sentence in notes (`scripts/s1-domain-lock.mjs`), the lock base by `lockBase.mjs --write`: 8 words, equal to origin/main's. No app code change. Locked words 63 to 71. Editable words in the md twins 9,267 to 9,259.
+- 25538569: the notes of code.AlmanacViews.CODEX_NOTE say once that the lock came off on the stack because no typed copy is left (`scripts/codex-note-notes.mjs`). Notes text only.
+- Map steps after each (step 3 wrote 0, `--check` 0), the content tool changed nothing, md and lock checks 0.
+- Gates on 25538569 (`logs/gates2.txt`): eslint 0 errors 91 warnings, `npm run check` exit 0, tree clean, both builds exit 0 with strict `sizes`, 0 dev markers in the live dist.
+- Builds `scratchpad/M2/dist_m2w2_live` (335 files, tree sha1 1b65c1ad7e04a56f6a93532090cea75aa5440a34, the same as dist_m2w_live) and `dist_m2w2_dev` (340 files, bf8bbbc54f30da4eb113837e6f687b1871c24e9a).
+- File by file (`scripts/dist-diff.mjs`, `logs/dist-diff-*.txt`): live 335 of 335 the same bytes and names. Dev: 309 the same. 1 file's own bytes changed: `dataVarMap.generated` (the map data the DevBar bundles, 943,296 to 943,921 bytes). 28 chunks and index.html differ only in the hashed names they carry or hold (the cascade from that file's new hash). sw.js differs in the precache revision of index.html and the letter of one minified local name.
