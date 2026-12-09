@@ -18,14 +18,11 @@
     "source": {
       "kind": "station",
       "path": "00_NAMED/STRUCTURE/structures.json",
-      "key": "candidates.name",
-      "also": [
-        "engine/depth/chartDepth.js:35 STRUCTURE_NAME (zh and en of the eleven structures. The app reads this code copy until its B26 batch switches the screen.)"
-      ]
+      "key": "candidates.name"
     },
     "flags": [],
     "flag_note": {},
-    "notes": "Two of the eleven share the English name Rival structure. B26 S7 (8 December 2026): the words moved into the station file beside the card of STRUCTURE (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: engine/depth/chartDepth.js, STRUCTURE_NAME.",
+    "notes": "Two of the eleven share the English name Rival structure. B26 S7 (8 December 2026): the words moved into the station file beside the card of STRUCTURE (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: engine/depth/chartDepth.js, STRUCTURE_NAME. B26 G4 (9 December 2026): engine/depth/chartDepth.js builds STRUCTURE_NAME (the same export, the same shape) from the content file by its eleven keys. No code copy is left, so the lock is off.",
     "pages": [
       "guidance.blueprint.open",
       "guidance.hub",

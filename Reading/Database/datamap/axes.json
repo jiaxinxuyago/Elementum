@@ -5139,7 +5139,7 @@
       "of": [],
       "unreachable": null,
       "basis": "How two people's branches of the same pillar stand: 六合 bind, 三合 join, 六冲 clash, 刑 punish, 六害 harm, 自刑 repeat, or the same branch.",
-      "count_source": "src/engine/compatMetrics.js · TIE_WORD:79. Engine: main run: 7 of 7 met",
+      "count_source": "src/engine/compatMetrics.js · TIE_KINDS:79. Engine: main run: 7 of 7 met",
       "station_folder": null,
       "status": "live",
       "flags": [

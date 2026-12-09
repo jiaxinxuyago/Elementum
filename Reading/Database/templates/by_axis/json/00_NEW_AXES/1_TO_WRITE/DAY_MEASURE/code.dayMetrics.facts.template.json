@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.dayMetrics.facts, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:111b644fd81df9ec2612b0e39c20c596256720cba9a38ab960920e37e06e25d3",
-  "seal_parts": "5cfba779dc78feed06c1de36baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccf596c8be9df503f14adc7ed6e8248ad164faa1016be7aba79b2fdac4226d3f4efb9e649b47c6aeea9e8961ced5a3cbd74232d87d91a13ed0998c8e7dc24f3715ab1d0bb5c10c3923eb6900607a3c203d6991490f2af3b9b4054b8a532d82f6db67f9d43ee0c7aa2221b44ec080f08f2212ec5c5a784ae248d249f0d5fa35e15b71a8435ad50eb1be07d5419ce78d376772c67d2591ce1f961e98d9785eef2be4c48518ba0d831b7bb260cc2a494936aeb7f79a9aebbf71b1f0362359b6f70c7b13eae045faf8fc3d7cc49353d83b52a90390a5fbdfe524a0b2a802026f29a5f14b449c50f885ef40968dc265835a905b206312d156dc7edecdee3a609478dd17bed2fe95bc051ca15b2a27fa274fea24774d27d415a0951e834338f26f97d4da5c08a5644c06898c680c212b4ec4a120657b6ba76ab5ad6a6b8cfa986282433fd1c665d855c9fc04678e5bb28dc876d1b63bd4c8",
+  "seal": "sha256:89f5233f61328814eeb1a262cac8dd6110a200668262f8b470c4c900d7c94ffa",
+  "seal_parts": "5cfba779dc78feed06c1de36baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccf596c8be9df503f14adc7ed6e8248ad164faa1016be7aba79b2fdac4226d3f4efb9e649b47c6aeea9e8961ced5a3cbd74232d87d91a13ed0998c8e7dc24f3715ab1d0bb5c10c3923eb6900607a3c203d6991490f2af3b9b4054b8a532d82f6db67f9d43ee0c7aa2221b44ec080f08f2212ec5c5a784ae248d249f0d5c48518ba0d831b7bb260cc2a494936aeb7f79a9aebbf71b1f0362359b6f70c7b13eae045faf8fc3d7cc49353d83b52a90390a5fbdfe524a0b2a802026f29a5f14b449c50f885ef40968dc265835a905b206312d156dc7edecdee3a609478dd17bed2fe95bc051ca15b2a27fa274fea24774d27d415a0951e834338f26f97d4da5c08a5644c06898c680c212b4ec4a120657b6ba76ab5ad6a6b8cfa986282433fd1c665d855c9fc04678e5bb28dc876d1b63bd4c8",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -56,18 +56,7 @@
     "source": {
       "kind": "station",
       "path": "00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json",
-      "key": "candidates.facts",
-      "also": [
-        "engine/dayMetrics.js:64 SEAT (Day and Month in tie_day and tie_month. The app reads this code copy until its B26 batch switches the screen.)",
-        "engine/dayMetrics.js:89 tieFact (tie_day, tie_month)",
-        "engine/dayMetrics.js:108 liftFact (lift_grows, lift_weighs, lift_even)",
-        "engine/dayMetrics.js:109 godFact (god, and the head of god_rests, god_draws, god_leaves, god_measured, god_quick)",
-        "engine/dayMetrics.js:113 driveFacts (drive)",
-        "engine/dayMetrics.js:118 moodFacts (mood)",
-        "engine/dayMetrics.js:124 staminaFacts (stamina)",
-        "engine/dayMetrics.js:131 closeFacts (closeness)",
-        "engine/dayMetrics.js:146 mindFacts (mind)"
-      ]
+      "key": "candidates.facts"
     }
   },
   "slot_states": {

@@ -18,11 +18,7 @@
     "source": {
       "kind": "station",
       "path": "00_NAMED/TIE/ties.json",
-      "key": "candidates.tie",
-      "also": [
-        "engine/compatMetrics.js:79 TIE_WORD (word, read by the pair facts. The app reads this code copy until its B26 batch switches the screen.)",
-        "engine/dayMetrics.js:65 TIE_WORD (verb, read by the day facts)"
-      ]
+      "key": "candidates.tie"
     },
     "flags": [
       "SPECIAL_FAMILY"
@@ -30,7 +26,7 @@
     "flag_note": {
       "SPECIAL_FAMILY": "TIE: Its home is two charts at once."
     },
-    "notes": "The seven ties are typed in two tables. B26 S6 (8 December 2026): the words moved into the station file beside the card of TIE (owner Q34), read from the code by script, never retyped. Forms 2 (PART), units 14. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: engine/compatMetrics.js, TIE_WORD.",
+    "notes": "The seven ties are typed in two tables. B26 S6 (8 December 2026): the words moved into the station file beside the card of TIE (owner Q34), read from the code by script, never retyped. Forms 2 (PART), units 14. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: engine/compatMetrics.js, TIE_WORD. B26 G4 (9 December 2026): engine/compatMetrics.js reads the word of a tie from the content file, through its early slice (list EAGER). B26 G4 (9 December 2026): engine/dayMetrics.js reads the verb of a tie from the content file (through the dev door, the joined reader, inside dayMetrics()). No code copy is left, so the lock is off. BlueprintFigures.jsx TIE_WORD is another table (keyed by bond kind), not this variable.",
     "pages": [
       "almanac.day.cond.why.1",
       "almanac.day.cond.why.2",

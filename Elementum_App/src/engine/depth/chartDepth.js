@@ -18,7 +18,7 @@
 //                    same god it touches, its branch's bonds with the gates.
 // ===================================================================
 
-import { getTenGod, HIDDEN_STEMS } from '../calculator.js';
+import { getTenGod, HIDDEN_STEMS } from '../calculator.js'; import { unit } from '../../content/readingContentLoader.js';
 
 const HS = '甲乙丙丁戊己庚辛壬癸'.split('');
 const EB = '子丑寅卯辰巳午未申酉戌亥'.split('');
@@ -32,11 +32,11 @@ const REN = { 甲: '卯', 丙: '午', 戊: '午', 庚: '酉', 壬: '子' };
 // the four store branches (杂气 months)
 const STORE = ['辰', '戌', '丑', '未'];
 
-export const STRUCTURE_NAME = {
-  正官: ['正官格', 'Magistrate structure'], 七杀: ['七杀格', 'General structure'], 正财: ['正财格', 'Steward structure'], 偏财: ['偏财格', 'Horizon structure'],
-  正印: ['正印格', 'Sage structure'], 偏印: ['偏印格', 'Alchemist structure'], 食神: ['食神格', 'Artisan structure'], 伤官: ['伤官格', 'Virtuoso structure'],
-  建禄: ['建禄格', 'Self-made structure'], 月刃: ['月刃格', 'Rival structure'], 月劫: ['月劫格', 'Rival structure'],
-};
+export const STRUCTURE_NAME = Object.fromEntries([   // the eleven keys stay here (owner Q35). Each name, zh and en, is read from the content file (B26 G4)
+  '正官', '七杀', '正财', '偏财',
+  '正印', '偏印', '食神', '伤官',
+  '建禄', '月刃', '月劫',
+].map((k) => [k, [unit('code.chartDepth.STRUCTURE_NAME', k, 'zh'), unit('code.chartDepth.STRUCTURE_NAME', k, 'en')]]));
 const FAMILY = { 比肩: 'self', 劫财: 'self', 食神: 'output', 伤官: 'output', 偏财: 'wealth', 正财: 'wealth', 七杀: 'officer', 正官: 'officer', 偏印: 'seal', 正印: 'seal' };
 
 function seatsOf(chart, hourUnknown) {

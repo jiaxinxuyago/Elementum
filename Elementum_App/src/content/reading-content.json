@@ -3,15 +3,15 @@
  "format": "elementum.reading-content/4",
  "counts": {
   "variables": 283,
-  "units": 8733,
+  "units": 8741,
   "out_of_reach": 233
  },
- "digest": "sha256:d961fb5eee14d9dd2e05ed86b6a2c57169401a48aaf07b3a38392071bc631b37",
+ "digest": "sha256:52c26b75680c7413ec2a794bbedc4b6885abf979932ca1dbbe441f325773883c",
  "held": {
   "variables": 217,
-  "units": 7408,
+  "units": 7416,
   "out_of_reach": 193,
-  "digest": "sha256:3e7c7ebecf3a1cd148dd1f300832d069b040bb307a296260db7547a730fe9dd0"
+  "digest": "sha256:52e4c0798db481035ac089cf53f30e373508bbdc77e4f55739f008018dd4f0e6"
  },
  "parts": {
   "dev": {
@@ -17945,6 +17945,30 @@
      },
      "more_even_one": {
       "-": "Together your charts are more even than one of them alone"
+     },
+     "number.1": {
+      "-": "One"
+     },
+     "number.2": {
+      "-": "Two"
+     },
+     "number.3": {
+      "-": "Three"
+     },
+     "number.4": {
+      "-": "Four"
+     },
+     "seats.1": {
+      "-": "one"
+     },
+     "seats.2": {
+      "-": "two"
+     },
+     "seats.3": {
+      "-": "three"
+     },
+     "seats.4": {
+      "-": "four"
      },
      "seats_alone": {
       "-": "Your seats leave each other alone"

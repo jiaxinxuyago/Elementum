@@ -30,7 +30,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Variable | Name | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Lives today | Pages that draw it |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | [`tpl_depth · STRUCTURE · reading`](../../../../by_variable/md/tpl_depth.STRUCTURE.reading.md) | Structure reading (格局) | text.reading | STRUCTURE × 11 | 1 | 1 | 11 | 11 | 0 | live | station: `TEMPLATED/tpl_depth.json`, key `units["STRUCTURE jianlu_ge · reading"] and its family` | guidance.blueprint.open |
-| [`code.chartDepth.STRUCTURE_NAME`](../../../../by_variable/md/code.chartDepth.STRUCTURE_NAME.md) | Name of a structure (Chinese and English) | text.vocab | STRUCTURE × 11 | 2 | 1 | 22 | 22 | 0 | live | station: `00_NAMED/STRUCTURE/structures.json`, key `name`. Also in: engine/depth/chartDepth.js:35 STRUCTURE_NAME (zh and en of the eleven structures. The app reads this code copy until its B26 batch switches the screen.) | guidance.blueprint.open, guidance.hub, guidance.stars.close, guidance.stars.years |
+| [`code.chartDepth.STRUCTURE_NAME`](../../../../by_variable/md/code.chartDepth.STRUCTURE_NAME.md) | Name of a structure (Chinese and English) | text.vocab | STRUCTURE × 11 | 2 | 1 | 22 | 22 | 0 | live | station: `00_NAMED/STRUCTURE/structures.json`, key `name` | guidance.blueprint.open, guidance.hub, guidance.stars.close, guidance.stars.years |
 
 ## New since the Beta 1 design (2)
 

@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.stars.STARS, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:03107306cffb2255cac7dc25350957005b624b56dd67ebb160f3c3919d9bb5da",
-  "seal_parts": "31990d82dc78feed3682ca2abaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc7246637bb024eec70957973fe8248ad1adaab5b7267e510b49c813e66d25a022e242bb58d2ca98509e8961ced5a3cbd74232d87d7a3c203d6991490f50dcd52858a0a78fc83d0b7d67f9d43ee0c7aa2276d7497a3f9ae60e12ec5c5a6b46053ff0f8c64027c5985b09eff23ddf702332cb842baec48518ba4456a9e2c8ee2fc0b7f79a9aebbf71b128993eb0b6f70c7be72b44878b255b2c30ea5249ddc4225750d1c05fc21690b04cda23266df01ab3806324f00ca13dbf03a686cf91939e24b1bcdc2977e622300907dd620afa59788b54d65c07942c2d81bf7f8ec69668118fa63c9339dce5f6ff104a72ff5d71335a84439c24aa0d283ca81974fa550f77ca767e35901601cc675229962d9a935b76d9e70020add900dd81ce7ddff873a6208bb5e924d5dcc2",
+  "seal": "sha256:335c7b6169898ccfaf4cc9fed12b2efee112d5cba6d15c9a5592c21d5a76179f",
+  "seal_parts": "31990d82dc78feed3682ca2abaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc7246637bb024eec70957973fe8248ad1adaab5b7267e510b49c813e66d25a022e242bb58d2ca98509e8961ced5a3cbd74232d87d7a3c203d6991490f50dcd52858a0a78fc83d0b7d67f9d43ee0c7aa2276d7497a3f9ae60e12ec5c5a6b46053ff0f8c640c48518ba4456a9e2c8ee2fc0b7f79a9aebbf71b128993eb0b6f70c7be72b44878b255b2c30ea5249ddc4225750d1c05fc21690b04cda23266df01ab3806324f00ca13dbf03a686cf91939e24b1bcdc2977e622300907dd620afa59788b54d65c07942c2d81bf7f8ec69668118fa63c9339dce5f6ff104a72ff5d71335a84439c24aa0d283ca81974fa550f77ca767e35901601cc675229962d9a935b76d9e70020add900dd81ce7ddff873a6208bb5e924d5dcc2",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -50,13 +50,7 @@
     "source": {
       "kind": "station",
       "path": "00_NAMED/STAR/stars.json",
-      "key": "candidates.name",
-      "also": [
-        "engine/depth/stars.js:27 STARS (en and zh of 17 stars. The app reads this code copy until its B26 batch switches the screen.)",
-        "engine/depth/stars.js:66 DAY_PILLAR_STARS (kuigang)",
-        "engine/depth/stars.js:104 kongwang (starsOf: the zh and en of the Empty Seat typed again where the engine builds the star of a chart)",
-        "engine/depth/stars.js:115 kongwang (arrivingStars: the zh and en of the Empty Seat typed again where the engine builds an arriving star)"
-      ]
+      "key": "candidates.name"
     }
   },
   "slot_states": {

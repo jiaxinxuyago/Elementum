@@ -418,7 +418,7 @@ Every variable has one placeholder template, a JSON file named after the variabl
 | 92 | `TIE` | pair | `00_NAMED/TIE/` | listed (7) | 1 | 1 | 14 | 14 | 0 | 0 | 0 |
 | 93 | `FUNCTION_MEASURE` | primitive | `FUNCTION_METRICS/` | listed (15) | 2 | 2 | 75 | 50 | 15 | 0 | 10 |
 | 94 | `DAY_MEASURE` | primitive | `00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/` | listed (5) | 5 | 5 | 66 | 46 | 5 | 5 | 10 |
-| 95 | `PAIR_MEASURE` | pair | `00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/` | listed (7) | 5 | 5 | 93 | 53 | 7 | 7 | 26 |
+| 95 | `PAIR_MEASURE` | pair | `00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/` | listed (7) | 5 | 5 | 101 | 61 | 7 | 7 | 26 |
 | 96 | `DOMAIN_MEASURE` | primitive | `00_NEW_AXES/1_TO_WRITE/DOMAIN_MEASURE/` | listed (3) | 2 | 2 | 6 | 0 | 3 | 3 | 0 |
 | 97 | `FUNCTION_MEASURE_BAND` | computed | `00_NEW_AXES/1_TO_WRITE/FUNCTION_MEASURE_BAND/` | listed (75) | 1 | 1 | 75 | 0 | 0 | 75 | 0 |
 | 98 | `DAY_MEASURE_BAND` | computed | `00_NEW_AXES/1_TO_WRITE/DAY_MEASURE_BAND/` | listed (15) | 1 | 1 | 30 | 0 | 0 | 30 | 0 |
@@ -449,7 +449,7 @@ Every variable has one placeholder template, a JSON file named after the variabl
 
 | Total | Axes | Templates | Slots | Pointed at | Worked out | To write | Unreachable |
 |---|---|---|---|---|---|---|---|
-| Every live axis | 122 | 360 | 11,441 | 8,945 | 756 | 596 | 831 |
+| Every live axis | 122 | 360 | 11,449 | 8,953 | 756 | 596 | 831 |
 
 ## 8. Every template (360)
 
@@ -717,7 +717,7 @@ One row a variable, in the order of the map. 360 templates list their slots by m
 | `code.depthResolve.STAR_GLOSS` | text.vocab | `STAR` | [code.depthResolve.STAR_GLOSS.template.json](00_NAMED/STAR/code.depthResolve.STAR_GLOSS.template.json) | 19 | 19 | 0 | 0 | 0 | by member |
 | `code.dayMetrics.STAGE_EN` | text.vocab | `LIFE_STAGE` | [code.dayMetrics.STAGE_EN.template.json](00_NAMED/LIFE_STAGE/code.dayMetrics.STAGE_EN.template.json) | 12 | 12 | 0 | 0 | 0 | by member |
 | `code.dayMetrics.facts` | text.template | `DAY_MEASURE` | [code.dayMetrics.facts.template.json](00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/code.dayMetrics.facts.template.json) | 40 | 34 | 0 | 0 | 6 | by member |
-| `code.compatMetrics.facts` | text.template | `PAIR_MEASURE` | [code.compatMetrics.facts.template.json](00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/code.compatMetrics.facts.template.json) | 56 | 35 | 0 | 0 | 21 | by member |
+| `code.compatMetrics.facts` | text.template | `PAIR_MEASURE` | [code.compatMetrics.facts.template.json](00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/code.compatMetrics.facts.template.json) | 64 | 43 | 0 | 0 | 21 | by member |
 | `code.CompatB1.WHERE` | text.vocab | `THREAD_STAND` | [code.CompatB1.WHERE.template.json](00_NAMED/THREAD_STAND/code.CompatB1.WHERE.template.json) | 5 | 5 | 0 | 0 | 0 | by member |
 | `code.almanacResolve.LIFT_WORD` | text.vocab | `LIFT` | [code.almanacResolve.LIFT_WORD.template.json](00_NAMED/LIFT/code.almanacResolve.LIFT_WORD.template.json) | 5 | 5 | 0 | 0 | 0 | by member |
 | `code.compatMetrics.TIE_WORD` | text.vocab | `TIE` | [code.compatMetrics.TIE_WORD.template.json](00_NAMED/TIE/code.compatMetrics.TIE_WORD.template.json) | 14 | 14 | 0 | 0 | 0 | by member |
@@ -825,12 +825,12 @@ The slots are counted from the templates. The numbers of the map are summed from
 | What | The templates | The map | How they meet |
 |---|---|---|---|
 | Templates | 360 | 360 variables | One template a variable. |
-| Slots pointed at | 8,945 | 8,613 written and 332 written and out of reach: 8,945 | Equal. |
+| Slots pointed at | 8,953 | 8,621 written and 332 written and out of reach: 8,953 | Equal. |
 | Slots to write | 596 | 412 units missing: 328 on chart classes (the number REA_03 prints) and 84 on the 7 variables keyed by a year (JIAZI, WORLD_YEAR), where one year is due each year (the member due next only, owner Q36: 313 more units missing are not due yet). And 184 units of the year sign due next on the 12 variables written again for each year sign, 戊申 (92 units on 6 variables) and the lived form of 丙午 (92 units on 6 variables). 596 in all | Equal. |
 | Slots worked out | 756 | 489 units of 26 metrics, never written. 17 derived facts, which have no units | 489 slots of metrics, one a unit. 267 slots of derived facts, one a member, or one for a fact with no axis. |
 | Slots not due yet | 313 | 313 units missing on members that are not the member due next (member_due_next, owner Q36) | Equal. |
 | Slots unreachable | 831 | not a number of the map | The cells of members by forms by alternates for which no line is due. They are the cells cut under `units`, less the lines the station writes for them all the same, which are pointed at and marked out of reach. For text held in code they are the cells the map names under `cells_with_no_line`. |
-| Every slot | 11,441 | 10,894 cells (members by forms by alternates, summed) | More slots than cells: a line written again for each year sign has a slot for each sign written and for the sign due next, a cell that holds several lines has a slot for each, and a fact with no axis has one slot. |
+| Every slot | 11,449 | 10,894 cells (members by forms by alternates, summed) | More slots than cells: a line written again for each year sign has a slot for each sign written and for the sign due next, a cell that holds several lines has a slot for each, and a fact with no axis has one slot. |
 
 No variable differs.
 

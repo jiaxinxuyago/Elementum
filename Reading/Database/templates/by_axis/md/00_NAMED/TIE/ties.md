@@ -16,17 +16,17 @@
 
 | Key | Words |
 |---|---|
-| `tie.bind.word` · read-only: still shown from Elementum_App/src/engine/compatMetrics.js, Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | bind |
-| `tie.bind.verb` · read-only: still shown from Elementum_App/src/engine/compatMetrics.js, Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | binds |
-| `tie.join.word` · read-only: still shown from Elementum_App/src/engine/compatMetrics.js, Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | join |
-| `tie.join.verb` · read-only: still shown from Elementum_App/src/engine/compatMetrics.js, Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | joins |
-| `tie.clash.word` · read-only: still shown from Elementum_App/src/engine/compatMetrics.js, Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | clash |
-| `tie.clash.verb` · read-only: still shown from Elementum_App/src/engine/compatMetrics.js, Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | clashes |
-| `tie.punish.word` · read-only: still shown from Elementum_App/src/engine/compatMetrics.js, Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | punish each other |
-| `tie.punish.verb` · read-only: still shown from Elementum_App/src/engine/compatMetrics.js, Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | punishes |
-| `tie.harm.word` · read-only: still shown from Elementum_App/src/engine/compatMetrics.js, Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | harm each other |
-| `tie.harm.verb` · read-only: still shown from Elementum_App/src/engine/compatMetrics.js, Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | harms |
-| `tie.repeat.word` · read-only: still shown from Elementum_App/src/engine/compatMetrics.js, Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | repeat |
-| `tie.repeat.verb` · read-only: still shown from Elementum_App/src/engine/compatMetrics.js, Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | repeats |
-| `tie.same.word` · read-only: still shown from Elementum_App/src/engine/compatMetrics.js, Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | match |
-| `tie.same.verb` · read-only: still shown from Elementum_App/src/engine/compatMetrics.js, Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | matches |
+| `tie.bind.word` | bind |
+| `tie.bind.verb` | binds |
+| `tie.join.word` | join |
+| `tie.join.verb` | joins |
+| `tie.clash.word` | clash |
+| `tie.clash.verb` | clashes |
+| `tie.punish.word` | punish each other |
+| `tie.punish.verb` | punishes |
+| `tie.harm.word` | harm each other |
+| `tie.harm.verb` | harms |
+| `tie.repeat.word` | repeat |
+| `tie.repeat.verb` | repeats |
+| `tie.same.word` | match |
+| `tie.same.verb` | matches |

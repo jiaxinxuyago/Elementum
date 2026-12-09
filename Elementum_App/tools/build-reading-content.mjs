@@ -73,8 +73,10 @@ const OUT = path.join(ROOT, CONTENT_FILE);
 export const EAGER_FILE = 'Elementum_App/src/content/reading-content.eager.json';
 const EAGER_OUT = path.join(ROOT, EAGER_FILE);
 // the variables the screens that load first read: the ten archetype names (Welcome, UpgradeModal, DayMasterChangeNote), and the
-// compatibility result's words (src/content/compatContent.js, which the engine imports and the engine loads with the first screens)
-export const EAGER = ['STEM.archetype_name', 'tpl_compat · pairs', 'tpl_compat · teaser'];
+// compatibility result's words (src/content/compatContent.js, which the engine imports and the engine loads with the first screens),
+// and (B26 G4) the words of the pair measures (src/engine/compatMetrics.js, in the engine barrel App.jsx imports) and the two words of the
+// energy current (the choice of the onboarding, src/components/onboarding/OnboardingSteps.jsx)
+export const EAGER = ['STEM.archetype_name', 'tpl_compat · pairs', 'tpl_compat · teaser', 'code.compatMetrics.facts', 'code.compatMetrics.labels', 'code.compatMetrics.TIE_WORD', 'code.ProfileScreen.energy_current'];
 const SIZE_GUARD = 1.8e6;
 // The dev only part (the director, 9 December 2026: elementum.life stays the older version for everything). A unit the
 // data variable map marks dev only is written to a file of its own, which only the code of the design pass imports

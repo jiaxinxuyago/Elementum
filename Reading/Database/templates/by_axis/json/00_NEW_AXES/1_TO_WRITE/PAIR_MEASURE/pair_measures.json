@@ -49,7 +49,19 @@
         "seats_alone": "Your seats leave each other alone",
         "more_even_both": "Together your charts are more even than either alone",
         "more_even_one": "Together your charts are more even than one of them alone",
-        "lean_same": "Together your charts lean the same way"
+        "lean_same": "Together your charts lean the same way",
+        "number": [
+          "One",
+          "Two",
+          "Three",
+          "Four"
+        ],
+        "seats": [
+          "one",
+          "two",
+          "three",
+          "four"
+        ]
       },
       "gives": {
         "even": "Each chart carries about as much for the other",
@@ -201,6 +213,25 @@
       "ruling": "owner Q32 and Q37 (7 December 2026): every archetype with no words yet has an empty entry marked to write, and the reading words are edited in the md twin. B32: each row marked to write has a station key of its own.",
       "batch": "B32",
       "note": "An empty place, not content: every leaf under this key holds null, and each is named by the `key` of its row under __to_write. No word was written, copied or generated. A line typed into its row of the md twin and synced lands at the key (tools/sync-md-to-station.mjs)."
+    },
+    {
+      "field": "facts.lasting",
+      "variable": "code.compatMetrics.facts",
+      "forms": [
+        "number.1",
+        "number.2",
+        "number.3",
+        "number.4",
+        "seats.1",
+        "seats.2",
+        "seats.3",
+        "seats.4"
+      ],
+      "adopted_from": "app code, the words as the app held them at commit 6416a8e6 (9 December 2026): engine/compatMetrics.js:135",
+      "date": "2026-12-09",
+      "ruling": "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 batch G4 (work/21/PLAN.md section 10: the words of the J lists). Read from the code by work/29/G4/scripts/g4words.mjs, never retyped.",
+      "batch": "B26 G4",
+      "note": "number: the count of seats that join or clash, as a word with a capital, the {Number} of joins_one, joins_many, clashes_one and clashes_many (NUM). seats: the count of seats read, the {seats} of the same frames (nSeats: three, or four when both hours are known). A list, item n is the word of n. number: the count of seats that join or clash, as a word with a capital, the {Number} of joins_one, joins_many, clashes_one and clashes_many (NUM). seats: the count of seats read, the {seats} of the same frames (nSeats: three, or four when both hours are known). A list, item n is the word of n. number: the count of seats that join or clash, as a word with a capital, the {Number} of joins_one, joins_many, clashes_one and clashes_many (NUM). seats: the count of seats read, the {seats} of the same frames (nSeats: three, or four when both hours are known). A list, item n is the word of n. number: the count of seats that join or clash, as a word with a capital, the {Number} of joins_one, joins_many, clashes_one and clashes_many (NUM). seats: the count of seats read, the {seats} of the same frames (nSeats: three, or four when both hours are known). A list, item n is the word of n."
     }
   ]
 }

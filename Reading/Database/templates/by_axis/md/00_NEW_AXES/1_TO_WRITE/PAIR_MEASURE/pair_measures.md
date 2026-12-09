@@ -16,52 +16,60 @@
 
 | Key | Words |
 |---|---|
-| `facts.chemistry.stems_pair` · read-only: still shown from Elementum_App/src/engine/compatMetrics.js, editable once its screen reads the content file | Your Day stems pair ({your_stem}{their_stem}) |
-| `facts.chemistry.element_checks` · read-only: still shown from Elementum_App/src/engine/compatMetrics.js, editable once its screen reads the content file | One element checks the other |
-| `facts.chemistry.polarity_opposite` · read-only: still shown from Elementum_App/src/engine/compatMetrics.js, editable once its screen reads the content file | Your polarities are opposite |
-| `facts.chemistry.peach` · read-only: still shown from Elementum_App/src/engine/compatMetrics.js, editable once its screen reads the content file | A Peach Blossom branch sits between you |
-| `facts.chemistry.same_sign` · read-only: still shown from Elementum_App/src/engine/compatMetrics.js, editable once its screen reads the content file | You are the same sign |
-| `facts.comfort.same_element` · read-only: still shown from Elementum_App/src/engine/compatMetrics.js, editable once its screen reads the content file | You are the same element |
-| `facts.comfort.element_feeds` · read-only: still shown from Elementum_App/src/engine/compatMetrics.js, editable once its screen reads the content file | One element feeds the other |
-| `facts.comfort.element_checks` · read-only: still shown from Elementum_App/src/engine/compatMetrics.js, editable once its screen reads the content file | One element checks the other |
-| `facts.comfort.tie_year` · read-only: still shown from Elementum_App/src/engine/compatMetrics.js, editable once its screen reads the content file | Your Year branches {tie} |
-| `facts.comfort.same_polarity` · read-only: still shown from Elementum_App/src/engine/compatMetrics.js, editable once its screen reads the content file | You share a polarity |
-| `facts.trust.tie_day` · read-only: still shown from Elementum_App/src/engine/compatMetrics.js, editable once its screen reads the content file | Your Day branches {tie} |
-| `facts.trust.day_alone` · read-only: still shown from Elementum_App/src/engine/compatMetrics.js, editable once its screen reads the content file | Your Day branches leave each other alone |
-| `facts.trust.stems_pair` · read-only: still shown from Elementum_App/src/engine/compatMetrics.js, editable once its screen reads the content file | Your Day stems pair |
-| `facts.trust.carries` · read-only: still shown from Elementum_App/src/engine/compatMetrics.js, editable once its screen reads the content file | Each chart carries what the other grows on |
-| `facts.growth.carries` · read-only: still shown from Elementum_App/src/engine/compatMetrics.js, editable once its screen reads the content file | Each chart carries what the other grows on |
-| `facts.growth.carries_some` · read-only: still shown from Elementum_App/src/engine/compatMetrics.js, editable once its screen reads the content file | Each chart carries some of what the other grows on |
-| `facts.growth.carries_little` · read-only: still shown from Elementum_App/src/engine/compatMetrics.js, editable once its screen reads the content file | Neither chart carries much of what the other grows on |
-| `facts.growth.tie_month` · read-only: still shown from Elementum_App/src/engine/compatMetrics.js, editable once its screen reads the content file | Your Month branches {tie} |
-| `facts.growth.element_feeds` · read-only: still shown from Elementum_App/src/engine/compatMetrics.js, editable once its screen reads the content file | One element feeds the other |
-| `facts.lasting.joins_one` · read-only: still shown from Elementum_App/src/engine/compatMetrics.js, editable once its screen reads the content file | {Number} of your {seats} seats joins |
-| `facts.lasting.joins_many` · read-only: still shown from Elementum_App/src/engine/compatMetrics.js, editable once its screen reads the content file | {Number} of your {seats} seats join |
-| `facts.lasting.clashes_one` · read-only: still shown from Elementum_App/src/engine/compatMetrics.js, editable once its screen reads the content file | {Number} of your {seats} seats clashes |
-| `facts.lasting.clashes_many` · read-only: still shown from Elementum_App/src/engine/compatMetrics.js, editable once its screen reads the content file | {Number} of your {seats} seats clash |
-| `facts.lasting.seats_alone` · read-only: still shown from Elementum_App/src/engine/compatMetrics.js, editable once its screen reads the content file | Your seats leave each other alone |
-| `facts.lasting.more_even_both` · read-only: still shown from Elementum_App/src/engine/compatMetrics.js, editable once its screen reads the content file | Together your charts are more even than either alone |
-| `facts.lasting.more_even_one` · read-only: still shown from Elementum_App/src/engine/compatMetrics.js, editable once its screen reads the content file | Together your charts are more even than one of them alone |
-| `facts.lasting.lean_same` · read-only: still shown from Elementum_App/src/engine/compatMetrics.js, editable once its screen reads the content file | Together your charts lean the same way |
-| `facts.gives.even` · read-only: still shown from Elementum_App/src/engine/compatMetrics.js, editable once its screen reads the content file | Each chart carries about as much for the other |
-| `facts.gives.you_carry` · read-only: still shown from Elementum_App/src/engine/compatMetrics.js, editable once its screen reads the content file | Your chart carries more of what theirs grows on |
-| `facts.gives.they_carry` · read-only: still shown from Elementum_App/src/engine/compatMetrics.js, editable once its screen reads the content file | Their chart carries more of what yours grows on |
-| `facts.leads.you_check` · read-only: still shown from Elementum_App/src/engine/compatMetrics.js, editable once its screen reads the content file | Your element checks theirs |
-| `facts.leads.they_check` · read-only: still shown from Elementum_App/src/engine/compatMetrics.js, editable once its screen reads the content file | Their element checks yours |
-| `facts.leads.fuel` · read-only: still shown from Elementum_App/src/engine/compatMetrics.js, editable once its screen reads the content file | Your own element and the one that feeds it are {your_share} percent of your chart and {their_share} percent of theirs |
-| `facts.leads.you_yang` · read-only: still shown from Elementum_App/src/engine/compatMetrics.js, editable once its screen reads the content file | You are the yang sign, they are the yin |
-| `facts.leads.they_yang` · read-only: still shown from Elementum_App/src/engine/compatMetrics.js, editable once its screen reads the content file | They are the yang sign, you are the yin |
-| `labels.chemistry.label` · read-only: still shown from Elementum_App/src/engine/compatMetrics.js, editable once its screen reads the content file | Chemistry |
-| `labels.comfort.label` · read-only: still shown from Elementum_App/src/engine/compatMetrics.js, editable once its screen reads the content file | Comfort |
-| `labels.trust.label` · read-only: still shown from Elementum_App/src/engine/compatMetrics.js, editable once its screen reads the content file | Trust |
-| `labels.growth.label` · read-only: still shown from Elementum_App/src/engine/compatMetrics.js, editable once its screen reads the content file | Growth |
-| `labels.lasting.label` · read-only: still shown from Elementum_App/src/engine/compatMetrics.js, editable once its screen reads the content file | Lasting |
-| `labels.gives.label` · read-only: still shown from Elementum_App/src/engine/compatMetrics.js, editable once its screen reads the content file | Who gives |
-| `labels.gives.ends[0]` · read-only: still shown from Elementum_App/src/engine/compatMetrics.js, editable once its screen reads the content file | You |
-| `labels.gives.ends[1]` · read-only: still shown from Elementum_App/src/engine/compatMetrics.js, editable once its screen reads the content file | Them |
-| `labels.leads.label` · read-only: still shown from Elementum_App/src/engine/compatMetrics.js, editable once its screen reads the content file | Who leads |
-| `labels.leads.ends[0]` · read-only: still shown from Elementum_App/src/engine/compatMetrics.js, editable once its screen reads the content file | You |
-| `labels.leads.ends[1]` · read-only: still shown from Elementum_App/src/engine/compatMetrics.js, editable once its screen reads the content file | Them |
+| `facts.chemistry.stems_pair` | Your Day stems pair ({your_stem}{their_stem}) |
+| `facts.chemistry.element_checks` | One element checks the other |
+| `facts.chemistry.polarity_opposite` | Your polarities are opposite |
+| `facts.chemistry.peach` | A Peach Blossom branch sits between you |
+| `facts.chemistry.same_sign` | You are the same sign |
+| `facts.comfort.same_element` | You are the same element |
+| `facts.comfort.element_feeds` | One element feeds the other |
+| `facts.comfort.element_checks` | One element checks the other |
+| `facts.comfort.tie_year` | Your Year branches {tie} |
+| `facts.comfort.same_polarity` | You share a polarity |
+| `facts.trust.tie_day` | Your Day branches {tie} |
+| `facts.trust.day_alone` | Your Day branches leave each other alone |
+| `facts.trust.stems_pair` | Your Day stems pair |
+| `facts.trust.carries` | Each chart carries what the other grows on |
+| `facts.growth.carries` | Each chart carries what the other grows on |
+| `facts.growth.carries_some` | Each chart carries some of what the other grows on |
+| `facts.growth.carries_little` | Neither chart carries much of what the other grows on |
+| `facts.growth.tie_month` | Your Month branches {tie} |
+| `facts.growth.element_feeds` | One element feeds the other |
+| `facts.lasting.joins_one` | {Number} of your {seats} seats joins |
+| `facts.lasting.joins_many` | {Number} of your {seats} seats join |
+| `facts.lasting.clashes_one` | {Number} of your {seats} seats clashes |
+| `facts.lasting.clashes_many` | {Number} of your {seats} seats clash |
+| `facts.lasting.seats_alone` | Your seats leave each other alone |
+| `facts.lasting.more_even_both` | Together your charts are more even than either alone |
+| `facts.lasting.more_even_one` | Together your charts are more even than one of them alone |
+| `facts.lasting.lean_same` | Together your charts lean the same way |
+| `facts.lasting.number[0]` | One |
+| `facts.lasting.number[1]` | Two |
+| `facts.lasting.number[2]` | Three |
+| `facts.lasting.number[3]` | Four |
+| `facts.lasting.seats[0]` | one |
+| `facts.lasting.seats[1]` | two |
+| `facts.lasting.seats[2]` | three |
+| `facts.lasting.seats[3]` | four |
+| `facts.gives.even` | Each chart carries about as much for the other |
+| `facts.gives.you_carry` | Your chart carries more of what theirs grows on |
+| `facts.gives.they_carry` | Their chart carries more of what yours grows on |
+| `facts.leads.you_check` | Your element checks theirs |
+| `facts.leads.they_check` | Their element checks yours |
+| `facts.leads.fuel` | Your own element and the one that feeds it are {your_share} percent of your chart and {their_share} percent of theirs |
+| `facts.leads.you_yang` | You are the yang sign, they are the yin |
+| `facts.leads.they_yang` | They are the yang sign, you are the yin |
+| `labels.chemistry.label` | Chemistry |
+| `labels.comfort.label` | Comfort |
+| `labels.trust.label` | Trust |
+| `labels.growth.label` | Growth |
+| `labels.lasting.label` | Lasting |
+| `labels.gives.label` | Who gives |
+| `labels.gives.ends[0]` | You |
+| `labels.gives.ends[1]` | Them |
+| `labels.leads.label` | Who leads |
+| `labels.leads.ends[0]` | You |
+| `labels.leads.ends[1]` | Them |
 | `ask.chemistry` · to write |  |
 | `ask.comfort` · to write |  |
 | `ask.trust` · to write |  |

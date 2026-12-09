@@ -9664,10 +9664,7 @@
       "source": {
         "kind": "station",
         "path": "00_NAMED/LIFE_STAGE/life_stages.json",
-        "key": "candidates.name_en",
-        "also": [
-          "engine/dayMetrics.js:60 STAGE_EN (The app reads this code copy until its B26 batch switches the screen.)"
-        ]
+        "key": "candidates.name_en"
       },
       "pages": [
         "almanac.day.cond.why.1",
@@ -9675,22 +9672,8 @@
       ],
       "flags": [],
       "flag_note": {},
-      "notes": "B26 S6 (8 December 2026): the words moved into the station file beside the card of LIFE_STAGE (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: engine/dayMetrics.js, STAGE_EN.",
-      "lock_base": {
-        "00_NAMED/LIFE_STAGE/life_stages.json · name_en[\"临官\"]": "1d261f14a35c",
-        "00_NAMED/LIFE_STAGE/life_stages.json · name_en[\"养\"]": "6252af12866f",
-        "00_NAMED/LIFE_STAGE/life_stages.json · name_en[\"冠带\"]": "8775daf9e950",
-        "00_NAMED/LIFE_STAGE/life_stages.json · name_en[\"墓\"]": "ea2ae9ef29ce",
-        "00_NAMED/LIFE_STAGE/life_stages.json · name_en[\"帝旺\"]": "0367cf9b523d",
-        "00_NAMED/LIFE_STAGE/life_stages.json · name_en[\"死\"]": "2705d83fa7bc",
-        "00_NAMED/LIFE_STAGE/life_stages.json · name_en[\"沐浴\"]": "80e24a3fb227",
-        "00_NAMED/LIFE_STAGE/life_stages.json · name_en[\"病\"]": "875c895f8869",
-        "00_NAMED/LIFE_STAGE/life_stages.json · name_en[\"绝\"]": "117b48570e01",
-        "00_NAMED/LIFE_STAGE/life_stages.json · name_en[\"胎\"]": "a104852673b0",
-        "00_NAMED/LIFE_STAGE/life_stages.json · name_en[\"衰\"]": "5d22b78816fc",
-        "00_NAMED/LIFE_STAGE/life_stages.json · name_en[\"长生\"]": "d3b849503813"
-      },
-      "dev_only": "The words of the day measures (engine dayMetrics, drawn by the day page of the design pass). The live build drops them. No code reads the unit yet: its batch reads it through the dev part."
+      "notes": "B26 S6 (8 December 2026): the words moved into the station file beside the card of LIFE_STAGE (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: engine/dayMetrics.js, STAGE_EN. B26 G4 (9 December 2026): engine/dayMetrics.js reads it from the content file through the door of the dev only part (readingContentDev.js), inside dayMetrics() only: its one reader in the app is the day page of the design pass (AlmanacDayB1.jsx), which the live build drops, so the live build holds neither the call nor the part. The twelve stages stay in the engine as keys (STAGES, STAGE_V). No code copy is left, so the lock is off.",
+      "dev_only": "The words of the day measures (engine dayMetrics, drawn by the day page of the design pass). The live build drops them. engine/dayMetrics.js (dayMetrics) reads it through the dev part (B26 G4)."
     },
     {
       "id": "code.dayMetrics.facts",
@@ -9709,18 +9692,7 @@
       "source": {
         "kind": "station",
         "path": "00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json",
-        "key": "candidates.facts",
-        "also": [
-          "engine/dayMetrics.js:64 SEAT (Day and Month in tie_day and tie_month. The app reads this code copy until its B26 batch switches the screen.)",
-          "engine/dayMetrics.js:89 tieFact (tie_day, tie_month)",
-          "engine/dayMetrics.js:108 liftFact (lift_grows, lift_weighs, lift_even)",
-          "engine/dayMetrics.js:109 godFact (god, and the head of god_rests, god_draws, god_leaves, god_measured, god_quick)",
-          "engine/dayMetrics.js:113 driveFacts (drive)",
-          "engine/dayMetrics.js:118 moodFacts (mood)",
-          "engine/dayMetrics.js:124 staminaFacts (stamina)",
-          "engine/dayMetrics.js:131 closeFacts (closeness)",
-          "engine/dayMetrics.js:146 mindFacts (mind)"
-        ]
+        "key": "candidates.facts"
       },
       "pages": [
         "almanac.day.cond.why.1",
@@ -9734,44 +9706,8 @@
         "NEW_AXIS": "DAY_MEASURE: No folder in the station and no name in REA_01. To write: 1 of its 5 variables wait for content a ruling asks for (CBR-1 A).",
         "SPECIAL_FAMILY": "DAY_MEASURE: A measure of a day against the chart, not a standing class of the chart."
       },
-      "notes": "Units 142: the audit of 2026-12-03 counted 142 distinct sentences over 2,000 days. Sentence frames filled from the day and the chart. Not recounted here. B26 S6 (8 December 2026): the words moved into the station file beside the card of DAY_MEASURE (owner Q34), read from the code by script, never retyped. Forms 8 (PART), units 34, see units_reason. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: engine/dayMetrics.js, dayMetrics · bars[].facts.",
-      "lock_base": {
-        "00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json · facts.closeness.day_alone": "f835a77b5b90",
-        "00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json · facts.closeness.god": "596448232eb4",
-        "00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json · facts.closeness.peach": "8b1d69629edd",
-        "00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json · facts.closeness.phoenix": "189e9de1d2c6",
-        "00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json · facts.closeness.stem_pairs": "6a2222a0914f",
-        "00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json · facts.closeness.tie_day": "2361ff2a8c9e",
-        "00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json · facts.drive.day_clash": "a60e57e1c1c7",
-        "00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json · facts.drive.lift_even": "cdc13e914c38",
-        "00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json · facts.drive.lift_grows": "6a7ec844b107",
-        "00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json · facts.drive.lift_weighs": "5757fc9c39a2",
-        "00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json · facts.drive.stage": "5dab593769b9",
-        "00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json · facts.drive.void": "e4fe2e73953a",
-        "00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json · facts.mind.god_measured": "6623847eb69e",
-        "00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json · facts.mind.god_quick": "63f178e9dc60",
-        "00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json · facts.mind.lean_measured": "2c8ea8c4af7f",
-        "00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json · facts.mind.lean_quick": "6a7721921867",
-        "00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json · facts.mind.scholar": "63342ee36c43",
-        "00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json · facts.mind.under_measured": "ebf094d839fa",
-        "00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json · facts.mind.under_mixed": "df1bde6d1f3f",
-        "00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json · facts.mind.under_quick": "f9d3e5c1ef89",
-        "00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json · facts.mood.god": "596448232eb4",
-        "00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json · facts.mood.noble": "85b6afdc80e0",
-        "00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json · facts.mood.stem_clashes": "d20f5415f326",
-        "00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json · facts.mood.stem_pairs": "6a2222a0914f",
-        "00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json · facts.mood.tie_day": "2361ff2a8c9e",
-        "00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json · facts.mood.tie_month": "ef495c71ed43",
-        "00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json · facts.stamina.day_calm": "3b95e4b51806",
-        "00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json · facts.stamina.god_draws": "5834f7d251dc",
-        "00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json · facts.stamina.god_leaves": "6d7a6b6009f4",
-        "00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json · facts.stamina.god_rests": "543b5552b106",
-        "00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json · facts.stamina.stage": "5dab593769b9",
-        "00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json · facts.stamina.tie_day": "2361ff2a8c9e",
-        "00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json · facts.stamina.tie_month": "ef495c71ed43",
-        "00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json · facts.stamina.virtue": "c51a79e74973"
-      },
-      "dev_only": "The words of the day measures (engine dayMetrics, drawn by the day page of the design pass). The live build drops them. No code reads the unit yet: its batch reads it through the dev part."
+      "notes": "Units 142: the audit of 2026-12-03 counted 142 distinct sentences over 2,000 days. Sentence frames filled from the day and the chart. Not recounted here. B26 S6 (8 December 2026): the words moved into the station file beside the card of DAY_MEASURE (owner Q34), read from the code by script, never retyped. Forms 8 (PART), units 34, see units_reason. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: engine/dayMetrics.js, dayMetrics · bars[].facts. B26 G4 (9 December 2026): engine/dayMetrics.js reads it from the content file through the door of the dev only part (readingContentDev.js), inside dayMetrics() only: its one reader in the app is the day page of the design pass (AlmanacDayB1.jsx), which the live build drops, so the live build holds neither the call nor the part. The engine keeps which frames a day shows, their order and their fill-ins. No code copy is left, so the lock is off.",
+      "dev_only": "The words of the day measures (engine dayMetrics, drawn by the day page of the design pass). The live build drops them. engine/dayMetrics.js (dayMetrics) reads it through the dev part (B26 G4)."
     },
     {
       "id": "code.compatMetrics.facts",
@@ -9783,25 +9719,14 @@
       "forms": 8,
       "form_axis": "PART",
       "alternates": 1,
-      "units": 35,
-      "units_reason": "35 frames of 56 cells: the station holds the sentence frames with their fill-ins, not the 53 sentences the audit of 2026-12-03 counted over 1,797 pairs. Chemistry 5, Comfort 5, Trust 4, Growth 5, Lasting 8, Who gives 3, Who leads 5.",
-      "written": 35,
+      "units": 43,
+      "units_reason": "43: 35 frames of 56 cells (the station holds the sentence frames with their fill-ins, not the 53 sentences the audit of 2026-12-03 counted over 1,797 pairs: Chemistry 5, Comfort 5, Trust 4, Growth 5, Lasting 8, Who gives 3, Who leads 5), and the 8 number words of the lasting frames (number.1 to 4, seats.1 to 4).",
+      "written": 43,
       "status": "live",
       "source": {
         "kind": "station",
         "path": "00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json",
-        "key": "candidates.facts",
-        "also": [
-          "engine/compatMetrics.js:65 SEAT (Year, Month and Day in tie_year, tie_month and tie_day. The app reads this code copy until its B26 batch switches the screen.)",
-          "engine/compatMetrics.js:80 tieFact (tie_year, tie_month, tie_day)",
-          "engine/compatMetrics.js:112 easeFacts (comfort)",
-          "engine/compatMetrics.js:117 teamFacts (growth)",
-          "engine/compatMetrics.js:123 sparkFacts (chemistry)",
-          "engine/compatMetrics.js:127 closeFacts (trust)",
-          "engine/compatMetrics.js:136 stayFacts (lasting)",
-          "engine/compatMetrics.js:162 facts (gives)",
-          "engine/compatMetrics.js:152 leadFacts (leads)"
-        ]
+        "key": "candidates.facts"
       },
       "pages": [
         "compat.meas.behind",
@@ -9815,44 +9740,7 @@
         "NEW_AXIS": "PAIR_MEASURE: No folder in the station and no name in REA_01. To write: 1 of its 5 variables wait for content a ruling asks for (CBR-1 A).",
         "SPECIAL_FAMILY": "PAIR_MEASURE: Its home is two charts at once."
       },
-      "notes": "Units 53: the audit of 2026-12-03 counted 53 distinct sentences over 1,797 pairs. Not recounted here. B26 S6 (8 December 2026): the words moved into the station file beside the card of PAIR_MEASURE (owner Q34), read from the code by script, never retyped. Forms 8 (PART), units 35, see units_reason. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: engine/compatMetrics.js, compatMetrics · bars[].facts.",
-      "lock_base": {
-        "00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json · facts.chemistry.element_checks": "ff95cb319262",
-        "00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json · facts.chemistry.peach": "4eb984f178e2",
-        "00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json · facts.chemistry.polarity_opposite": "4462d6e98a8b",
-        "00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json · facts.chemistry.same_sign": "af84eae2ae3d",
-        "00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json · facts.chemistry.stems_pair": "56e3ba052592",
-        "00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json · facts.comfort.element_checks": "ff95cb319262",
-        "00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json · facts.comfort.element_feeds": "f241785f78f3",
-        "00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json · facts.comfort.same_element": "265a23bff58d",
-        "00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json · facts.comfort.same_polarity": "ada003d2e15c",
-        "00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json · facts.comfort.tie_year": "aee79174aa1f",
-        "00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json · facts.gives.even": "a2422958dc52",
-        "00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json · facts.gives.they_carry": "945105d8aa02",
-        "00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json · facts.gives.you_carry": "e7507acc4369",
-        "00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json · facts.growth.carries": "5a7bace76e53",
-        "00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json · facts.growth.carries_little": "188c9e36fd2d",
-        "00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json · facts.growth.carries_some": "ae50fca13004",
-        "00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json · facts.growth.element_feeds": "f241785f78f3",
-        "00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json · facts.growth.tie_month": "c42a3f3cf718",
-        "00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json · facts.lasting.clashes_many": "cf12d07d2c23",
-        "00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json · facts.lasting.clashes_one": "95e04f5cc2ce",
-        "00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json · facts.lasting.joins_many": "36aa42c379f4",
-        "00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json · facts.lasting.joins_one": "ccb237667cd4",
-        "00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json · facts.lasting.lean_same": "23b31e382257",
-        "00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json · facts.lasting.more_even_both": "db279864cf3f",
-        "00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json · facts.lasting.more_even_one": "b728005b626d",
-        "00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json · facts.lasting.seats_alone": "15ad979b3523",
-        "00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json · facts.leads.fuel": "7b01e6659e0e",
-        "00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json · facts.leads.they_check": "f861244810a9",
-        "00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json · facts.leads.they_yang": "b2034dc20ccc",
-        "00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json · facts.leads.you_check": "765c252c7cc5",
-        "00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json · facts.leads.you_yang": "15dc001106d9",
-        "00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json · facts.trust.carries": "5a7bace76e53",
-        "00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json · facts.trust.day_alone": "b122409c1247",
-        "00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json · facts.trust.stems_pair": "8f931c2fa1ea",
-        "00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json · facts.trust.tie_day": "1cf6714078bd"
-      }
+      "notes": "Units 53: the audit of 2026-12-03 counted 53 distinct sentences over 1,797 pairs. Not recounted here. B26 S6 (8 December 2026): the words moved into the station file beside the card of PAIR_MEASURE (owner Q34), read from the code by script, never retyped. Forms 8 (PART), units 35, see units_reason. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: engine/compatMetrics.js, compatMetrics · bars[].facts. B26 G4 (9 December 2026): engine/compatMetrics.js reads every frame from the content file, through its early slice (the engine barrel loads with the first screens, so the variable is on the list EAGER of tools/build-reading-content.mjs), and fills it. The J list: the number words that fill {Number} and {seats} of the lasting frames (NUM and nSeats, compatMetrics.js:135), read from the code by script, are in the station under candidates.facts.lasting.number and seats (8 units, forms number.1 to number.4 and seats.1 to seats.4). No code copy is left, so the lock is off."
     },
     {
       "id": "code.CompatB1.WHERE",
@@ -9950,11 +9838,7 @@
       "source": {
         "kind": "station",
         "path": "00_NAMED/TIE/ties.json",
-        "key": "candidates.tie",
-        "also": [
-          "engine/compatMetrics.js:79 TIE_WORD (word, read by the pair facts. The app reads this code copy until its B26 batch switches the screen.)",
-          "engine/dayMetrics.js:65 TIE_WORD (verb, read by the day facts)"
-        ]
+        "key": "candidates.tie"
       },
       "pages": [
         "almanac.day.cond.why.1",
@@ -9967,23 +9851,10 @@
       "flag_note": {
         "SPECIAL_FAMILY": "TIE: Its home is two charts at once."
       },
-      "notes": "The seven ties are typed in two tables. B26 S6 (8 December 2026): the words moved into the station file beside the card of TIE (owner Q34), read from the code by script, never retyped. Forms 2 (PART), units 14. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: engine/compatMetrics.js, TIE_WORD.",
-      "lock_base": {
-        "00_NAMED/TIE/ties.json · tie.bind.verb": "94a15200e11b",
-        "00_NAMED/TIE/ties.json · tie.bind.word": "f08dd851c430",
-        "00_NAMED/TIE/ties.json · tie.clash.verb": "1ed4bb89135c",
-        "00_NAMED/TIE/ties.json · tie.clash.word": "15a5a49734b7",
-        "00_NAMED/TIE/ties.json · tie.harm.verb": "c578ea2d711d",
-        "00_NAMED/TIE/ties.json · tie.harm.word": "58685bbb14ed",
-        "00_NAMED/TIE/ties.json · tie.join.verb": "8bd0c8c86654",
-        "00_NAMED/TIE/ties.json · tie.join.word": "58393216032b",
-        "00_NAMED/TIE/ties.json · tie.punish.verb": "191c03356271",
-        "00_NAMED/TIE/ties.json · tie.punish.word": "744d831062a4",
-        "00_NAMED/TIE/ties.json · tie.repeat.verb": "2d62ab6de83b",
-        "00_NAMED/TIE/ties.json · tie.repeat.word": "25e2b6b10652",
-        "00_NAMED/TIE/ties.json · tie.same.verb": "a54084383e3c",
-        "00_NAMED/TIE/ties.json · tie.same.word": "4945a70fa7f9"
-      }
+      "notes": "The seven ties are typed in two tables. B26 S6 (8 December 2026): the words moved into the station file beside the card of TIE (owner Q34), read from the code by script, never retyped. Forms 2 (PART), units 14. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: engine/compatMetrics.js, TIE_WORD. B26 G4 (9 December 2026): engine/compatMetrics.js reads the word of a tie from the content file, through its early slice (list EAGER). B26 G4 (9 December 2026): engine/dayMetrics.js reads the verb of a tie from the content file (through the dev door, the joined reader, inside dayMetrics()). No code copy is left, so the lock is off. BlueprintFigures.jsx TIE_WORD is another table (keyed by bond kind), not this variable.",
+      "engine_keys": [
+        "engine/compatMetrics.js:79 TIE_KINDS (the seven kinds of a tie branchTie gives: the member of the TIE axis, the address of the word and the verb in the content file, and what the count test of the axis reads. A key of the engine, never printed from here. By owner Q35 it stays in code.)"
+      ]
     },
     {
       "id": "code.MetricBars.stand_words",
@@ -10048,10 +9919,7 @@
       "source": {
         "kind": "station",
         "path": "00_NAMED/STRUCTURE/structures.json",
-        "key": "candidates.name",
-        "also": [
-          "engine/depth/chartDepth.js:35 STRUCTURE_NAME (zh and en of the eleven structures. The app reads this code copy until its B26 batch switches the screen.)"
-        ]
+        "key": "candidates.name"
       },
       "pages": [
         "guidance.blueprint.open",
@@ -10061,31 +9929,10 @@
       ],
       "flags": [],
       "flag_note": {},
-      "notes": "Two of the eleven share the English name Rival structure. B26 S7 (8 December 2026): the words moved into the station file beside the card of STRUCTURE (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: engine/depth/chartDepth.js, STRUCTURE_NAME.",
-      "lock_base": {
-        "00_NAMED/STRUCTURE/structures.json · name[\"七杀\"].en": "e3e9c9a1ae3a",
-        "00_NAMED/STRUCTURE/structures.json · name[\"七杀\"].zh": "7663e556228c",
-        "00_NAMED/STRUCTURE/structures.json · name[\"伤官\"].en": "e786ff2a340c",
-        "00_NAMED/STRUCTURE/structures.json · name[\"伤官\"].zh": "14b0df087f8f",
-        "00_NAMED/STRUCTURE/structures.json · name[\"偏印\"].en": "e9792854f12c",
-        "00_NAMED/STRUCTURE/structures.json · name[\"偏印\"].zh": "e1ddc5f09b60",
-        "00_NAMED/STRUCTURE/structures.json · name[\"偏财\"].en": "24aba557969f",
-        "00_NAMED/STRUCTURE/structures.json · name[\"偏财\"].zh": "05e45da6a33b",
-        "00_NAMED/STRUCTURE/structures.json · name[\"建禄\"].en": "452a3e07a11d",
-        "00_NAMED/STRUCTURE/structures.json · name[\"建禄\"].zh": "3830d63dbe1b",
-        "00_NAMED/STRUCTURE/structures.json · name[\"月刃\"].en": "4ffd2a4c36b8",
-        "00_NAMED/STRUCTURE/structures.json · name[\"月刃\"].zh": "ea1c6afc11ee",
-        "00_NAMED/STRUCTURE/structures.json · name[\"月劫\"].en": "4ffd2a4c36b8",
-        "00_NAMED/STRUCTURE/structures.json · name[\"月劫\"].zh": "2dbebb064a28",
-        "00_NAMED/STRUCTURE/structures.json · name[\"正印\"].en": "8df69e378426",
-        "00_NAMED/STRUCTURE/structures.json · name[\"正印\"].zh": "3823cf5abc11",
-        "00_NAMED/STRUCTURE/structures.json · name[\"正官\"].en": "0610032c26f6",
-        "00_NAMED/STRUCTURE/structures.json · name[\"正官\"].zh": "c2e2af71ffec",
-        "00_NAMED/STRUCTURE/structures.json · name[\"正财\"].en": "62dd92f1731a",
-        "00_NAMED/STRUCTURE/structures.json · name[\"正财\"].zh": "87cffcd2158b",
-        "00_NAMED/STRUCTURE/structures.json · name[\"食神\"].en": "c0cb83162190",
-        "00_NAMED/STRUCTURE/structures.json · name[\"食神\"].zh": "8e3b57327e4c"
-      }
+      "notes": "Two of the eleven share the English name Rival structure. B26 S7 (8 December 2026): the words moved into the station file beside the card of STRUCTURE (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: engine/depth/chartDepth.js, STRUCTURE_NAME. B26 G4 (9 December 2026): engine/depth/chartDepth.js builds STRUCTURE_NAME (the same export, the same shape) from the content file by its eleven keys. No code copy is left, so the lock is off.",
+      "engine_keys": [
+        "engine/depth/chartDepth.js:35 STRUCTURE_NAME (the eleven keys of the structures (正官 to 月劫), lines 36 to 38: the member of the STRUCTURE axis, the address of the two names in the content file. A key of the engine, never printed from here. By owner Q35 it stays in code.)"
+      ]
     },
     {
       "id": "code.stars.STARS",
@@ -10103,13 +9950,7 @@
       "source": {
         "kind": "station",
         "path": "00_NAMED/STAR/stars.json",
-        "key": "candidates.name",
-        "also": [
-          "engine/depth/stars.js:27 STARS (en and zh of 17 stars. The app reads this code copy until its B26 batch switches the screen.)",
-          "engine/depth/stars.js:66 DAY_PILLAR_STARS (kuigang)",
-          "engine/depth/stars.js:104 kongwang (starsOf: the zh and en of the Empty Seat typed again where the engine builds the star of a chart)",
-          "engine/depth/stars.js:115 kongwang (arrivingStars: the zh and en of the Empty Seat typed again where the engine builds an arriving star)"
-        ]
+        "key": "candidates.name"
       },
       "pages": [
         "guidance.chapters.decade",
@@ -10122,47 +9963,10 @@
       ],
       "flags": [],
       "flag_note": {},
-      "notes": "B26 S6 (8 December 2026): the words moved into the station file beside the card of STAR (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: engine/depth/stars.js, STARS[].en, STARS[].zh, DAY_PILLAR_STARS, and STAR_NAME in depthResolve.js. R3 mend (8 December 2026): engine/depth/stars.js:104 and 115 added to source.also, the Empty Seat typed again where the engine builds the star. B26 G2 (9 December 2026): depthResolve.js reads the content file through the loader, so its place has left source.also. Code places in other files are left, so the lock stays until their batches switch them.",
-      "lock_base": {
-        "00_NAMED/STAR/stars.json · name.guasu.en": "8d98faf8f6d0",
-        "00_NAMED/STAR/stars.json · name.guasu.zh": "9e41246775a0",
-        "00_NAMED/STAR/stars.json · name.guchen.en": "31940204bae1",
-        "00_NAMED/STAR/stars.json · name.guchen.zh": "49b26239ba96",
-        "00_NAMED/STAR/stars.json · name.hongluan.en": "825279588e84",
-        "00_NAMED/STAR/stars.json · name.hongluan.zh": "ff53fed8dc4c",
-        "00_NAMED/STAR/stars.json · name.huagai.en": "aa810d7b8eee",
-        "00_NAMED/STAR/stars.json · name.huagai.zh": "2bad316ad145",
-        "00_NAMED/STAR/stars.json · name.jiangxing.en": "3c8cff991b83",
-        "00_NAMED/STAR/stars.json · name.jiangxing.zh": "8835496fe227",
-        "00_NAMED/STAR/stars.json · name.jiesha.en": "a58c9822c772",
-        "00_NAMED/STAR/stars.json · name.jiesha.zh": "4033255660d7",
-        "00_NAMED/STAR/stars.json · name.jinyu.en": "269dbd68e0ff",
-        "00_NAMED/STAR/stars.json · name.jinyu.zh": "20b8c5ed01b9",
-        "00_NAMED/STAR/stars.json · name.kongwang.en": "e84504fbf5c6",
-        "00_NAMED/STAR/stars.json · name.kongwang.zh": "d30af9306f31",
-        "00_NAMED/STAR/stars.json · name.kuigang.en": "88a1bf2b66a9",
-        "00_NAMED/STAR/stars.json · name.kuigang.zh": "6c714c6e993b",
-        "00_NAMED/STAR/stars.json · name.lu.en": "a11414fd619e",
-        "00_NAMED/STAR/stars.json · name.lu.zh": "001c3c68a711",
-        "00_NAMED/STAR/stars.json · name.taohua.en": "e98240755a0b",
-        "00_NAMED/STAR/stars.json · name.taohua.zh": "f5c627b7d0bf",
-        "00_NAMED/STAR/stars.json · name.tiande.en": "d675885b774d",
-        "00_NAMED/STAR/stars.json · name.tiande.zh": "06c6f73dd33d",
-        "00_NAMED/STAR/stars.json · name.tianxi.en": "4064e016f626",
-        "00_NAMED/STAR/stars.json · name.tianxi.zh": "24796c8f4507",
-        "00_NAMED/STAR/stars.json · name.tianyi.en": "f3ff4899f106",
-        "00_NAMED/STAR/stars.json · name.tianyi.zh": "635e2544ad8e",
-        "00_NAMED/STAR/stars.json · name.wangshen.en": "c32ff9894a26",
-        "00_NAMED/STAR/stars.json · name.wangshen.zh": "db8912dd8fdc",
-        "00_NAMED/STAR/stars.json · name.wenchang.en": "0b28bdf3d0be",
-        "00_NAMED/STAR/stars.json · name.wenchang.zh": "df4e4d8acb0b",
-        "00_NAMED/STAR/stars.json · name.yangren.en": "19c780cd5829",
-        "00_NAMED/STAR/stars.json · name.yangren.zh": "74accd3600e5",
-        "00_NAMED/STAR/stars.json · name.yima.en": "80c02033ac15",
-        "00_NAMED/STAR/stars.json · name.yima.zh": "051706db3bf7",
-        "00_NAMED/STAR/stars.json · name.yuede.en": "aa9e0c2ca660",
-        "00_NAMED/STAR/stars.json · name.yuede.zh": "aa047436a683"
-      }
+      "notes": "B26 S6 (8 December 2026): the words moved into the station file beside the card of STAR (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: engine/depth/stars.js, STARS[].en, STARS[].zh, DAY_PILLAR_STARS, and STAR_NAME in depthResolve.js. R3 mend (8 December 2026): engine/depth/stars.js:104 and 115 added to source.also, the Empty Seat typed again where the engine builds the star. B26 G2 (9 December 2026): depthResolve.js reads the content file through the loader, so its place has left source.also. Code places in other files are left, so the lock stays until their batches switch them. B26 G4 (9 December 2026): engine/depth/stars.js builds STARS and DAY_PILLAR_STARS with the two names of each star read from the content file by its id, and the Empty Seat of starsOf and arrivingStars the same way. No code copy is left, so the lock is off.",
+      "engine_keys": [
+        "engine/depth/stars.js:27 STARS (the id of each star (tianyi to guasu, and kuigang, kongwang below): the member of the STAR axis, the address of its two names in the content file. The kind, the base and the rules of each star stay with it. A key of the engine, never printed from here. By owner Q35 it stays in code.)"
+      ]
     },
     {
       "id": "code.positions.GATES",
@@ -12576,10 +12380,7 @@
       "source": {
         "kind": "station",
         "path": "00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json",
-        "key": "candidates.labels",
-        "also": [
-          "engine/dayMetrics.js:152 bars (the label of each measure, and the ends of mind at line 157. The app reads this code copy until its B26 batch switches the screen.)"
-        ]
+        "key": "candidates.labels"
       },
       "pages": [
         "almanac.day",
@@ -12594,19 +12395,10 @@
         "NEW_AXIS": "DAY_MEASURE: No folder in the station and no name in REA_01. To write: 1 of its 5 variables wait for content a ruling asks for (CBR-1 A).",
         "SPECIAL_FAMILY": "DAY_MEASURE: A measure of a day against the chart, not a standing class of the chart."
       },
-      "notes": "Units as counted: 5 names and the 2 ends of the one thread. Owner ruling AD4 named the five. B26 S6 (8 December 2026): the words moved into the station file beside the card of DAY_MEASURE (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: engine: engine/dayMetrics.js, dayMetrics · bars[].label and ends.",
+      "notes": "Units as counted: 5 names and the 2 ends of the one thread. Owner ruling AD4 named the five. B26 S6 (8 December 2026): the words moved into the station file beside the card of DAY_MEASURE (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: engine: engine/dayMetrics.js, dayMetrics · bars[].label and ends. B26 G4 (9 December 2026): engine/dayMetrics.js reads it from the content file through the door of the dev only part (readingContentDev.js), inside dayMetrics() only: its one reader in the app is the day page of the design pass (AlmanacDayB1.jsx), which the live build drops, so the live build holds neither the call nor the part. The keys of the five measures stay in the engine. No code copy is left, so the lock is off.",
       "proof": "engine/dayMetrics.js:153 to 157 writes the five labels and the ends Instinct and Intellect. AlmanacDayB1.jsx:316 prints the label over each measure and line 311 sets two of them into the headline.",
       "proposed_by": "2P3",
-      "lock_base": {
-        "00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json · labels.closeness.label": "9f520a5fc689",
-        "00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json · labels.drive.label": "6312b4b9baf1",
-        "00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json · labels.mind.ends[0]": "f363b62f7885",
-        "00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json · labels.mind.ends[1]": "add761913729",
-        "00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json · labels.mind.label": "ce603b90e6b7",
-        "00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json · labels.mood.label": "780fe43f6e8b",
-        "00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json · labels.stamina.label": "cc350ea33939"
-      },
-      "dev_only": "The words of the day measures (engine dayMetrics, drawn by the day page of the design pass). The live build drops them. No code reads the unit yet: its batch reads it through the dev part."
+      "dev_only": "The words of the day measures (engine dayMetrics, drawn by the day page of the design pass). The live build drops them. engine/dayMetrics.js (dayMetrics) reads it through the dev part (B26 G4)."
     },
     {
       "id": "code.compatMetrics.labels",
@@ -12632,10 +12424,7 @@
       "source": {
         "kind": "station",
         "path": "00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json",
-        "key": "candidates.labels",
-        "also": [
-          "engine/compatMetrics.js:156 bars (the label of each measure, and the ends of gives and leads at lines 162 and 163. The app reads this code copy until its B26 batch switches the screen.)"
-        ]
+        "key": "candidates.labels"
       },
       "pages": [
         "compat.meas.measure",
@@ -12650,22 +12439,9 @@
         "NEW_AXIS": "PAIR_MEASURE: No folder in the station and no name in REA_01. To write: 1 of its 5 variables wait for content a ruling asks for (CBR-1 A).",
         "SPECIAL_FAMILY": "PAIR_MEASURE: Its home is two charts at once."
       },
-      "notes": "Units as counted: 7 names and the 2 ends of a thread. Owner ruling CM3 named the seven. B26 S6 (8 December 2026): the words moved into the station file beside the card of PAIR_MEASURE (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: engine: engine/compatMetrics.js, compatMetrics · bars[].label and ends.",
+      "notes": "Units as counted: 7 names and the 2 ends of a thread. Owner ruling CM3 named the seven. B26 S6 (8 December 2026): the words moved into the station file beside the card of PAIR_MEASURE (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: engine: engine/compatMetrics.js, compatMetrics · bars[].label and ends. B26 G4 (9 December 2026): engine/compatMetrics.js reads the label and the two ends of each measure from the content file, through its early slice (list EAGER). No code copy is left, so the lock is off.",
       "proof": "engine/compatMetrics.js:157 to 163 writes the seven labels and the ends You and Them. CompatB1.jsx:307 prints a label over each measure and measuresHead (line 78) sets one or two into the headline.",
-      "proposed_by": "2P3",
-      "lock_base": {
-        "00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json · labels.chemistry.label": "ab2cc833ed40",
-        "00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json · labels.comfort.label": "040d4645676f",
-        "00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json · labels.gives.ends[0]": "08b041935798",
-        "00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json · labels.gives.ends[1]": "7c59e39a8ee3",
-        "00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json · labels.gives.label": "a1b3d612d333",
-        "00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json · labels.growth.label": "66b06e996553",
-        "00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json · labels.lasting.label": "8ae9fd679480",
-        "00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json · labels.leads.ends[0]": "08b041935798",
-        "00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json · labels.leads.ends[1]": "7c59e39a8ee3",
-        "00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json · labels.leads.label": "dbd2ec0ae5c2",
-        "00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json · labels.trust.label": "ade9248e0132"
-      }
+      "proposed_by": "2P3"
     },
     {
       "id": "code.almanac.RARITY",

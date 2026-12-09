@@ -48,7 +48,7 @@
 // A birth hour that is unknown on either side leaves the Hour seat out.
 // Pure: takes two engine charts, returns plain data.
 // ===================================================================
-import { buildEnergyChart } from './buildEnergyChart.js';
+import { buildEnergyChart } from './buildEnergyChart.js'; import { unit } from '../content/readingContentEager.js';
 
 const GEN = { Wood: 'Fire', Fire: 'Earth', Earth: 'Metal', Metal: 'Water', Water: 'Wood' };
 const CTL = { Wood: 'Earth', Fire: 'Metal', Earth: 'Water', Metal: 'Wood', Water: 'Fire' };
@@ -62,7 +62,7 @@ const SANHE = [['申', '子', '辰'], ['亥', '卯', '未'], ['寅', '午', '戌
 // 桃花: read from a person's Day or Year branch, by its trio
 const PEACH = { 申: '酉', 子: '酉', 辰: '酉', 寅: '卯', 午: '卯', 戌: '卯', 巳: '午', 酉: '午', 丑: '午', 亥: '子', 卯: '子', 未: '子' };
 const pairIn = (list, a, b) => list.some(([x, y]) => (x === a && y === b) || (x === b && y === a));
-const SEAT = { year: 'Year', month: 'Month', day: 'Day', hour: 'Hour' };
+const F = (m, form, values) => unit('code.compatMetrics.facts', m, form, '-', values ? { values } : undefined); const L = (m, form) => unit('code.compatMetrics.labels', m, form);   // B26 G4: the words of the measures are read from the content file, its early slice (this file loads with the first screens). Keys, rules and order stay here (Q35)
 
 /** How two branches stand: a value (joins above zero, pulls below) and the kinds found. */
 export function branchTie(a, b) {
@@ -76,8 +76,8 @@ export function branchTie(a, b) {
   if (a === b) { if (SELF_XING.includes(a)) kinds.push('repeat'); else { kinds.push('same'); v += 0.5; } }
   return { v, kinds };
 }
-const TIE_WORD = { bind: 'bind', join: 'join', clash: 'clash', punish: 'punish each other', harm: 'harm each other', repeat: 'repeat', same: 'match' };
-const tieFact = (seat, t) => (t.kinds.length ? `Your ${SEAT[seat]} branches ${TIE_WORD[t.kinds.find((k) => ['clash', 'bind'].includes(k)) || t.kinds[0]]}` : null);
+const TIE_KINDS = ['bind', 'join', 'clash', 'punish', 'harm', 'repeat', 'same']; const tieWord = (kind) => (TIE_KINDS.includes(kind) ? unit('code.compatMetrics.TIE_WORD', kind, 'word') : null);   // the seven kinds branchTie gives (keys, Q35)
+const tieFact = (m, seat, t) => (t.kinds.length ? F(m, `tie_${seat}`, { tie: tieWord(t.kinds.find((k) => ['clash', 'bind'].includes(k)) || t.kinds[0]) }) : null);
 
 const level = (raw, steps) => (raw >= steps[3] ? 5 : raw >= steps[2] ? 4 : raw >= steps[1] ? 3 : raw >= steps[0] ? 2 : 1);
 
@@ -109,22 +109,22 @@ export function compatMetrics(user, other, { hourUnknownUser = false, hourUnknow
   const mutual = (toU.feeds + toO.feeds) / 2;
 
   // Comfort (drafted as Ease)
-  const easeFacts = [same ? 'You are the same element' : feeds ? 'One element feeds the other' : 'One element checks the other', tieFact('year', tie.year), samePol ? 'You share a polarity' : null];
+  const easeFacts = [same ? F('comfort', 'same_element') : feeds ? F('comfort', 'element_feeds') : F('comfort', 'element_checks'), tieFact('comfort', 'year', tie.year), samePol ? F('comfort', 'same_polarity') : null];
   const ease = (same ? 1.5 : feeds ? 2 : 0) + tie.year.v * 0.75 + (samePol ? 0.5 : 0);
 
   // Growth (drafted as Teamwork)
   const supplyPts = mutual >= 55 ? 3 : mutual >= 45 ? 2.5 : mutual >= 35 ? 2 : mutual >= 25 ? 1 : mutual >= 15 ? 0.5 : 0;
-  const teamFacts = [mutual >= 35 ? 'Each chart carries what the other grows on' : mutual >= 25 ? 'Each chart carries some of what the other grows on' : 'Neither chart carries much of what the other grows on', tieFact('month', tie.month), feeds ? 'One element feeds the other' : null];
+  const teamFacts = [mutual >= 35 ? F('growth', 'carries') : mutual >= 25 ? F('growth', 'carries_some') : F('growth', 'carries_little'), tieFact('growth', 'month', tie.month), feeds ? F('growth', 'element_feeds') : null];
   const team = supplyPts + tie.month.v * 0.75 + (feeds ? 0.5 : 0);
 
   // Chemistry (drafted as Spark)
   const peachU = [PEACH[U.day.branch], PEACH[U.year.branch]]; const peachO = [PEACH[O.day.branch], PEACH[O.year.branch]];
   const peach = (peachU.includes(O.day.branch) || peachU.includes(O.year.branch) ? 1 : 0) + (peachO.includes(U.day.branch) || peachO.includes(U.year.branch) ? 1 : 0);
-  const sparkFacts = [combine ? `Your Day stems pair (${U.day.stem}${O.day.stem})` : checks ? 'One element checks the other' : null, samePol ? null : 'Your polarities are opposite', peach ? 'A Peach Blossom branch sits between you' : null, same && samePol ? 'You are the same sign' : null];
+  const sparkFacts = [combine ? F('chemistry', 'stems_pair', { your_stem: U.day.stem, their_stem: O.day.stem }) : checks ? F('chemistry', 'element_checks') : null, samePol ? null : F('chemistry', 'polarity_opposite'), peach ? F('chemistry', 'peach') : null, same && samePol ? F('chemistry', 'same_sign') : null];
   const spark = (combine ? 3 : checks ? 1.5 : 0) + (samePol ? 0 : 1) + Math.min(1.5, peach) - (same && samePol ? 0.5 : 0);
 
   // Trust (drafted as Closeness)
-  const closeFacts = [tieFact('day', tie.day) || 'Your Day branches leave each other alone', combine ? 'Your Day stems pair' : null, mutual >= 45 ? 'Each chart carries what the other grows on' : null];
+  const closeFacts = [tieFact('trust', 'day', tie.day) || F('trust', 'day_alone'), combine ? F('trust', 'stems_pair') : null, mutual >= 45 ? F('trust', 'carries') : null];
   const close = 1.5 + (tie.day.v > 0 ? tie.day.v + 1 : tie.day.v) + (combine ? 1 : 0) + (mutual >= 45 ? 0.5 : 0);
 
   // Lasting (drafted as Staying power)
@@ -132,8 +132,8 @@ export function compatMetrics(user, other, { hourUnknownUser = false, hourUnknow
   const pU = Object.fromEntries(ecU.energies.map((e) => [e.el, e.presence])); const pO = Object.fromEntries(ecO.energies.map((e) => [e.el, e.presence]));
   const both = Object.fromEntries(Object.keys(pU).map((k) => [k, (pU[k] + (pO[k] || 0)) / 2]));
   const evener = (spread(both) < spread(pU) ? 1 : 0) + (spread(both) < spread(pO) ? 1 : 0);
-  const NUM = ['', 'One', 'Two', 'Three', 'Four']; const nSeats = ['', 'one', 'two', 'three', 'four'][seats.length];
-  const stayFacts = [joins && !clashes ? `${NUM[joins]} of your ${nSeats} seats ${joins === 1 ? 'joins' : 'join'}` : clashes ? `${NUM[clashes]} of your ${nSeats} seats ${clashes === 1 ? 'clashes' : 'clash'}` : 'Your seats leave each other alone', evener === 2 ? 'Together your charts are more even than either alone' : evener === 1 ? 'Together your charts are more even than one of them alone' : 'Together your charts lean the same way'];
+  const NUM = (n) => F('lasting', `number.${n}`); const nSeats = F('lasting', `seats.${seats.length}`);
+  const stayFacts = [joins && !clashes ? F('lasting', joins === 1 ? 'joins_one' : 'joins_many', { Number: NUM(joins), seats: nSeats }) : clashes ? F('lasting', clashes === 1 ? 'clashes_one' : 'clashes_many', { Number: NUM(clashes), seats: nSeats }) : F('lasting', 'seats_alone'), evener === 2 ? F('lasting', 'more_even_both') : evener === 1 ? F('lasting', 'more_even_one') : F('lasting', 'lean_same')];
   const stay = 1.5 + sum * 0.5 + evener * 0.75 - (clashes >= 2 ? 1 : 0);
 
   // Who gives (a thread between the two, no better end)
@@ -149,18 +149,18 @@ export function compatMetrics(user, other, { hourUnknownUser = false, hourUnknow
   const yangU = /yang/i.test(String(user.dayMaster.polarity)); const yangO = /yang/i.test(String(other.dayMaster.polarity));
   const lead = (youCheck ? 14 : theyCheck ? -14 : 0) + (fuelU - fuelO) * 0.5 + (yangU === yangO ? 0 : yangU ? 3 : -3);   // yours less theirs
   const leads = lead >= LEAD_STEPS[1] ? 1 : lead >= LEAD_STEPS[0] ? 2 : lead > -LEAD_STEPS[0] ? 3 : lead > -LEAD_STEPS[1] ? 4 : 5;
-  const leadFacts = [youCheck ? 'Your element checks theirs' : theyCheck ? 'Their element checks yours' : null,
-    `Your own element and the one that feeds it are ${fuelU} percent of your chart and ${fuelO} percent of theirs`,
-    yangU === yangO ? null : yangU ? 'You are the yang sign, they are the yin' : 'They are the yang sign, you are the yin'];
+  const leadFacts = [youCheck ? F('leads', 'you_check') : theyCheck ? F('leads', 'they_check') : null,
+    F('leads', 'fuel', { your_share: fuelU, their_share: fuelO }),
+    yangU === yangO ? null : yangU ? F('leads', 'you_yang') : F('leads', 'they_yang')];
 
   const bars = [
-      bar('chemistry', 'Chemistry', spark, [0.5, 1.5, 2.5, 3.5], sparkFacts),
-      bar('comfort', 'Comfort', ease, [0, 1, 2, 3], easeFacts),
-      bar('trust', 'Trust', close, [0.5, 1.5, 3, 4], closeFacts),
-      bar('growth', 'Growth', team, [0.5, 1.5, 2.5, 3.5], teamFacts),
-      bar('lasting', 'Lasting', stay, [0.5, 1.5, 3, 4], stayFacts),
-      { key: 'gives', label: 'Who gives', kind: 'style', level: gives, ends: ['You', 'Them'], facts: [gives === 3 ? 'Each chart carries about as much for the other' : gives < 3 ? 'Your chart carries more of what theirs grows on' : 'Their chart carries more of what yours grows on'] },
-      { key: 'leads', label: 'Who leads', kind: 'style', level: leads, ends: ['You', 'Them'], facts: leadFacts.filter(Boolean) },
+      bar('chemistry', L('chemistry', 'label'), spark, [0.5, 1.5, 2.5, 3.5], sparkFacts),
+      bar('comfort', L('comfort', 'label'), ease, [0, 1, 2, 3], easeFacts),
+      bar('trust', L('trust', 'label'), close, [0.5, 1.5, 3, 4], closeFacts),
+      bar('growth', L('growth', 'label'), team, [0.5, 1.5, 2.5, 3.5], teamFacts),
+      bar('lasting', L('lasting', 'label'), stay, [0.5, 1.5, 3, 4], stayFacts),
+      { key: 'gives', label: L('gives', 'label'), kind: 'style', level: gives, ends: [L('gives', 'ends.1'), L('gives', 'ends.2')], facts: [gives === 3 ? F('gives', 'even') : gives < 3 ? F('gives', 'you_carry') : F('gives', 'they_carry')] },
+      { key: 'leads', label: L('leads', 'label'), kind: 'style', level: leads, ends: [L('leads', 'ends.1'), L('leads', 'ends.2')], facts: leadFacts.filter(Boolean) },
   ];
   return { hourUsed, bars, number: ringNumber(bars) };
 }

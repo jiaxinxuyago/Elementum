@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.chartDepth.STRUCTURE_NAME, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:6ddd8f68afa132d77f1831b57cc188756fb7dbf198c0b869d8f7918671c9ce6b",
-  "seal_parts": "e9a00812dc78feed9c6cbd1fbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccb1c14553e813e0c40957973fe8248ad13a3dd3b66e7adf9a845b01f7867716d7ece5f625d2ca98509e8961ced5a3cbd74232d87d7a3c203d6991490f4703900a9cfa00cf887da1c667f9d43ee0c7aa2276d7497a764ec59512ec5c5a99b8b6f9f0f8c640058ddb4bc48518ba64b6237151cb5aabb7f79a9aebbf71b128993eb0b6f70c7b5d72f3393ae7f470659ee8c979298d49a15751f346ed3773e14f69c391ba5579259be226ab86c26adbfc598f18f2c2cdb03b26433d726ab3c6d9220edf8b02c6dda0fe5b716912286acd8affa5952fd27b427955108e22b3",
+  "seal": "sha256:2a2fbfb6156b6cbbe8bc7bf3e33a0984939733f7bf9b370193b7927402341c0a",
+  "seal_parts": "e9a00812dc78feed9c6cbd1fbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccb1c14553e813e0c40957973fe8248ad13a3dd3b66e7adf9a845b01f7867716d7ece5f625d2ca98509e8961ced5a3cbd74232d87d7a3c203d6991490f4703900a9cfa00cf887da1c667f9d43ee0c7aa2276d7497a764ec59512ec5c5a99b8b6f9f0f8c640c48518ba64b6237151cb5aabb7f79a9aebbf71b128993eb0b6f70c7b5d72f3393ae7f470659ee8c979298d49a15751f346ed3773e14f69c391ba5579259be226ab86c26adbfc598f18f2c2cdb03b26433d726ab3c6d9220edf8b02c6dda0fe5b716912286acd8affa5952fd27b427955108e22b3",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -50,10 +50,7 @@
     "source": {
       "kind": "station",
       "path": "00_NAMED/STRUCTURE/structures.json",
-      "key": "candidates.name",
-      "also": [
-        "engine/depth/chartDepth.js:35 STRUCTURE_NAME (zh and en of the eleven structures. The app reads this code copy until its B26 batch switches the screen.)"
-      ]
+      "key": "candidates.name"
     }
   },
   "slot_states": {

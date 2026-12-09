@@ -190,7 +190,7 @@ const PROOFS = {
   DAY_SIGN: ['list', 'icons/readingIcons.js READING_ICONS, the ids that start with sign-', () => keysOf(READING_ICONS).filter((k) => k.startsWith('sign-')).length],
   FUNCTION_MEASURE_BAND: ['list', 'content/metrics.js FUNCTION_METRICS: a trait by the bands of bandOf and the two sides, a style thread by its bands (ruling 9)', () => { const bands = distinct([1, 2, 3, 4, 5].map(bandOf)); const sides = distinct(Object.values(LADDER_TRY_POLE).filter((x) => x !== 'keep')); return bars().filter((b) => !b.style).length * bands * sides + bars().filter((b) => b.style).length * bands }],
   // pair
-  TIE: ['text', 'engine/compatMetrics.js TIE_WORD', () => keysOf(literal('engine/compatMetrics.js', 'TIE_WORD')).length],
+  TIE: ['text', 'engine/compatMetrics.js TIE_KINDS', () => literal('engine/compatMetrics.js', 'TIE_KINDS').length],
   ELEMENT_PAIR_UNORDERED: ['list', 'content/compatContent.js COMPAT_PAIR_TEXT', () => keysOf(COMPAT_PAIR_TEXT).length],
   PAIR_RELATION: ['list', 'content/compatContent.js COMPAT_TEASER', () => keysOf(COMPAT_TEASER).length],
   COMPAT_ART: ['files', 'public/concept-arts/sections/compat_*.png', () => filesLike('concept-arts/sections', /^compat_.+\.png$/)],

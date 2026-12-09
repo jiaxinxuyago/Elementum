@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.compatMetrics.labels, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:63b3e181548fa0a68ec0f2ec1f330f41ad7fe49d94856bcf1b2ab55a40b7886e",
-  "seal_parts": "3750431edc78feed606f036ebaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cce13713e554e7fef30957973fe8248ad14fc19c9f9362cee84a82ccb282a17ee0766e5d74d2ca98509e8961ced5a3cbd74232d87d7a3c203d6991490fe273e288bcaf70373a3bbbd667f9d43ee0c7aa22173b612a96bad81312ec5c5ab5f6a05a383cf17d2cd3f491c48518ba0d831b7bce6f535a0900ff45b7f79a9aebbf71b11d68d11fb6f70c7b58fef809fbff475054af4d940eddeaba1778b9f2eb783f8fd0e327a3bc58632b49baadcb95187d81bf50d8d1f8c6b4c1d6c53d6528f2c433207586a50dceabad",
+  "seal": "sha256:a2448d6283e2772f8f48728c50d00a73d8f96f3c1f0d317e91da764b8b2fa18d",
+  "seal_parts": "3750431edc78feed606f036ebaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cce13713e554e7fef30957973fe8248ad14fc19c9f9362cee84a82ccb282a17ee0766e5d74d2ca98509e8961ced5a3cbd74232d87d7a3c203d6991490fe273e288bcaf70373a3bbbd667f9d43ee0c7aa22173b612a96bad81312ec5c5ab5f6a05a383cf17dc48518ba0d831b7bce6f535a0900ff45b7f79a9aebbf71b11d68d11fb6f70c7b58fef809fbff475054af4d940eddeaba1778b9f2eb783f8fd0e327a3bc58632b49baadcb95187d81bf50d8d1f8c6b4c1d6c53d6528f2c433207586a50dceabad",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -50,10 +50,7 @@
     "source": {
       "kind": "station",
       "path": "00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json",
-      "key": "candidates.labels",
-      "also": [
-        "engine/compatMetrics.js:156 bars (the label of each measure, and the ends of gives and leads at lines 162 and 163. The app reads this code copy until its B26 batch switches the screen.)"
-      ]
+      "key": "candidates.labels"
     }
   },
   "slot_states": {

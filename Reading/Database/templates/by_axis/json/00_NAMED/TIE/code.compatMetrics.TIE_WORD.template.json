@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.compatMetrics.TIE_WORD, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:f0e7a5d3a1f1c3e88b4f0c3401e0706785bb67d9f8afbf78a3f3fb3c21482cc2",
-  "seal_parts": "025b893ddc78feedd985f714baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc8cfecd037ee3d5340957973fe8248ad1cf3623ba4138a3effeb2675e82a17ee004f3f10bd2ca98509e8961ced5a3cbd74232d87d7a3c203d6991490fe273e288dece449e771942b767f9d43ee0c7aa2276d7497a8b2b149e12ec5c5a99037e14c6eac7ff1d801540bba30c11c48518ba34ddd5525b023bfeb7f79a9aebbf71b128993eb0b6f70c7bb7f0e071df8fa9139c0021afc252ee581fe8b7a89aa07d441f2d0a5abf9a44cd3058feea4ce1580d765f8f41d60c4a0d4ebcb2b9c3738f21",
+  "seal": "sha256:c3de4a73ad612da87b0de0bce7e0bc2bf3807226572f9f029467058dd0d13c2e",
+  "seal_parts": "025b893ddc78feedd985f714baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc8cfecd037ee3d5340957973fe8248ad1cf3623ba4138a3effeb2675e82a17ee004f3f10bd2ca98509e8961ced5a3cbd74232d87d7a3c203d6991490fe273e288dece449e771942b767f9d43ee0c7aa2276d7497a8b2b149e12ec5c5a99037e14c6eac7ffc48518ba34ddd5525b023bfeb7f79a9aebbf71b128993eb0b6f70c7bb7f0e071df8fa9139c0021afc252ee581fe8b7a89aa07d441f2d0a5abf9a44cd3058feea4ce1580d765f8f41d60c4a0d4ebcb2b9c3738f21",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -50,11 +50,7 @@
     "source": {
       "kind": "station",
       "path": "00_NAMED/TIE/ties.json",
-      "key": "candidates.tie",
-      "also": [
-        "engine/compatMetrics.js:79 TIE_WORD (word, read by the pair facts. The app reads this code copy until its B26 batch switches the screen.)",
-        "engine/dayMetrics.js:65 TIE_WORD (verb, read by the day facts)"
-      ]
+      "key": "candidates.tie"
     }
   },
   "slot_states": {

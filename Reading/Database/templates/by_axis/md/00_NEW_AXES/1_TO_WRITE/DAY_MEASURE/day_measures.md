@@ -16,47 +16,47 @@
 
 | Key | Words |
 |---|---|
-| `facts.drive.stage` · read-only: still shown from Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | Your {element} is {stage_en} on today's branch ({stage}) |
-| `facts.drive.lift_grows` · read-only: still shown from Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | Today's energies are ones your chart grows on |
-| `facts.drive.lift_weighs` · read-only: still shown from Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | Today's energies are ones your chart is weighed by |
-| `facts.drive.lift_even` · read-only: still shown from Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | Today's energies sit even with your chart |
-| `facts.drive.day_clash` · read-only: still shown from Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | Today's branch clashes your Day branch |
-| `facts.drive.void` · read-only: still shown from Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | The day falls in your Void |
-| `facts.mood.god` · read-only: still shown from Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | Today's stem is {god_en} to you ({god}) |
-| `facts.mood.tie_day` · read-only: still shown from Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | Today's branch {tie} your Day branch |
-| `facts.mood.tie_month` · read-only: still shown from Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | Today's branch {tie} your Month branch |
-| `facts.mood.stem_pairs` · read-only: still shown from Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | Today's stem pairs with your Day stem ({stem}{dm}) |
-| `facts.mood.stem_clashes` · read-only: still shown from Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | Today's stem clashes your Day stem ({stem}{dm}) |
-| `facts.mood.noble` · read-only: still shown from Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | A Noble star arrives |
-| `facts.stamina.tie_day` · read-only: still shown from Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | Today's branch {tie} your Day branch |
-| `facts.stamina.tie_month` · read-only: still shown from Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | Today's branch {tie} your Month branch |
-| `facts.stamina.day_calm` · read-only: still shown from Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | Nothing strikes your Day branch, the seat of the body |
-| `facts.stamina.god_rests` · read-only: still shown from Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | Today's stem is {god_en} to you ({god}), which rests a chart that runs {condition} |
-| `facts.stamina.god_draws` · read-only: still shown from Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | Today's stem is {god_en} to you ({god}), which draws on a chart that runs {condition} |
-| `facts.stamina.god_leaves` · read-only: still shown from Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | Today's stem is {god_en} to you ({god}), which leaves alone a chart that runs {condition} |
-| `facts.stamina.stage` · read-only: still shown from Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | Your {element} is {stage_en} on today's branch ({stage}) |
-| `facts.stamina.virtue` · read-only: still shown from Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | A Virtue star arrives |
-| `facts.closeness.tie_day` · read-only: still shown from Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | Today's branch {tie} your Day branch |
-| `facts.closeness.day_alone` · read-only: still shown from Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | Today's branch leaves your Day branch, the partner's seat, alone |
-| `facts.closeness.stem_pairs` · read-only: still shown from Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | Today's stem pairs with your Day stem ({stem}{dm}) |
-| `facts.closeness.peach` · read-only: still shown from Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | Your Peach Blossom branch arrives |
-| `facts.closeness.phoenix` · read-only: still shown from Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | The Red Phoenix star arrives |
-| `facts.closeness.god` · read-only: still shown from Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | Today's stem is {god_en} to you ({god}) |
-| `facts.mind.god_measured` · read-only: still shown from Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | Today's stem is {god_en} to you ({god}), one of the measured gods |
-| `facts.mind.god_quick` · read-only: still shown from Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | Today's stem is {god_en} to you ({god}), one of the quick gods |
-| `facts.mind.under_measured` · read-only: still shown from Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | The stems inside today's branch are measured ones |
-| `facts.mind.under_quick` · read-only: still shown from Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | The stems inside today's branch are quick ones |
-| `facts.mind.under_mixed` · read-only: still shown from Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | The stems inside today's branch are mixed |
-| `facts.mind.lean_measured` · read-only: still shown from Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | Your own chart leans to the measured gods |
-| `facts.mind.lean_quick` · read-only: still shown from Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | Your own chart leans to the quick gods |
-| `facts.mind.scholar` · read-only: still shown from Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | The Scholar star arrives |
-| `labels.drive.label` · read-only: still shown from Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | Drive |
-| `labels.mood.label` · read-only: still shown from Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | Mood |
-| `labels.stamina.label` · read-only: still shown from Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | Stamina |
-| `labels.closeness.label` · read-only: still shown from Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | Intimacy |
-| `labels.mind.label` · read-only: still shown from Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | Instinct vs Intellect |
-| `labels.mind.ends[0]` · read-only: still shown from Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | Instinct |
-| `labels.mind.ends[1]` · read-only: still shown from Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | Intellect |
+| `facts.drive.stage` | Your {element} is {stage_en} on today's branch ({stage}) |
+| `facts.drive.lift_grows` | Today's energies are ones your chart grows on |
+| `facts.drive.lift_weighs` | Today's energies are ones your chart is weighed by |
+| `facts.drive.lift_even` | Today's energies sit even with your chart |
+| `facts.drive.day_clash` | Today's branch clashes your Day branch |
+| `facts.drive.void` | The day falls in your Void |
+| `facts.mood.god` | Today's stem is {god_en} to you ({god}) |
+| `facts.mood.tie_day` | Today's branch {tie} your Day branch |
+| `facts.mood.tie_month` | Today's branch {tie} your Month branch |
+| `facts.mood.stem_pairs` | Today's stem pairs with your Day stem ({stem}{dm}) |
+| `facts.mood.stem_clashes` | Today's stem clashes your Day stem ({stem}{dm}) |
+| `facts.mood.noble` | A Noble star arrives |
+| `facts.stamina.tie_day` | Today's branch {tie} your Day branch |
+| `facts.stamina.tie_month` | Today's branch {tie} your Month branch |
+| `facts.stamina.day_calm` | Nothing strikes your Day branch, the seat of the body |
+| `facts.stamina.god_rests` | Today's stem is {god_en} to you ({god}), which rests a chart that runs {condition} |
+| `facts.stamina.god_draws` | Today's stem is {god_en} to you ({god}), which draws on a chart that runs {condition} |
+| `facts.stamina.god_leaves` | Today's stem is {god_en} to you ({god}), which leaves alone a chart that runs {condition} |
+| `facts.stamina.stage` | Your {element} is {stage_en} on today's branch ({stage}) |
+| `facts.stamina.virtue` | A Virtue star arrives |
+| `facts.closeness.tie_day` | Today's branch {tie} your Day branch |
+| `facts.closeness.day_alone` | Today's branch leaves your Day branch, the partner's seat, alone |
+| `facts.closeness.stem_pairs` | Today's stem pairs with your Day stem ({stem}{dm}) |
+| `facts.closeness.peach` | Your Peach Blossom branch arrives |
+| `facts.closeness.phoenix` | The Red Phoenix star arrives |
+| `facts.closeness.god` | Today's stem is {god_en} to you ({god}) |
+| `facts.mind.god_measured` | Today's stem is {god_en} to you ({god}), one of the measured gods |
+| `facts.mind.god_quick` | Today's stem is {god_en} to you ({god}), one of the quick gods |
+| `facts.mind.under_measured` | The stems inside today's branch are measured ones |
+| `facts.mind.under_quick` | The stems inside today's branch are quick ones |
+| `facts.mind.under_mixed` | The stems inside today's branch are mixed |
+| `facts.mind.lean_measured` | Your own chart leans to the measured gods |
+| `facts.mind.lean_quick` | Your own chart leans to the quick gods |
+| `facts.mind.scholar` | The Scholar star arrives |
+| `labels.drive.label` | Drive |
+| `labels.mood.label` | Mood |
+| `labels.stamina.label` | Stamina |
+| `labels.closeness.label` | Intimacy |
+| `labels.mind.label` | Instinct vs Intellect |
+| `labels.mind.ends[0]` | Instinct |
+| `labels.mind.ends[1]` | Intellect |
 | `ask.drive` · to write |  |
 | `ask.mood` · to write |  |
 | `ask.stamina` · to write |  |

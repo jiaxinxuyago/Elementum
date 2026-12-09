@@ -16,15 +16,15 @@
 
 | Key | Words |
 |---|---|
-| `name_en["长生"]` · read-only: still shown from Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | newly born |
-| `name_en["沐浴"]` · read-only: still shown from Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | unsettled |
-| `name_en["冠带"]` · read-only: still shown from Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | coming of age |
-| `name_en["临官"]` · read-only: still shown from Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | in office |
-| `name_en["帝旺"]` · read-only: still shown from Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | at its peak |
-| `name_en["衰"]` · read-only: still shown from Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | easing |
-| `name_en["病"]` · read-only: still shown from Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | ailing |
-| `name_en["死"]` · read-only: still shown from Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | spent |
-| `name_en["墓"]` · read-only: still shown from Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | stored away |
-| `name_en["绝"]` · read-only: still shown from Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | cut off |
-| `name_en["胎"]` · read-only: still shown from Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | conceived |
-| `name_en["养"]` · read-only: still shown from Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | nursed |
+| `name_en["长生"]` | newly born |
+| `name_en["沐浴"]` | unsettled |
+| `name_en["冠带"]` | coming of age |
+| `name_en["临官"]` | in office |
+| `name_en["帝旺"]` | at its peak |
+| `name_en["衰"]` | easing |
+| `name_en["病"]` | ailing |
+| `name_en["死"]` | spent |
+| `name_en["墓"]` | stored away |
+| `name_en["绝"]` | cut off |
+| `name_en["胎"]` | conceived |
+| `name_en["养"]` | nursed |

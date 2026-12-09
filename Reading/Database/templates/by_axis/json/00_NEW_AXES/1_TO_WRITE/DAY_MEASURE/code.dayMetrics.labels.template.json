@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.dayMetrics.labels, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:915d31ff5734528e245e940d8b00ed21eb06c4696c4f91b04b00e5de6c6ba7bf",
-  "seal_parts": "c933c002dc78feedb48e43d3baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc59603c0f777fd4bd0957973fe8248ad164faa1016be7aba79b2fdac4226d3f4efb9e649bd2ca98509e8961ced5a3cbd74232d87d7a3c203d6991490f6d2f58195a7b2f04c6e38d3467f9d43ee0c7aa22f3f31a71d74b4f6512ec5c5a784ae248383cf17d35282559c48518ba0d831b7bf42e529b4b0144a1b7f79a9aebbf71b15b41fe74b6f70c7bd88afcc4893ef49e69335f77a460a6542ef22ab07e69fde659c29d7b630db62783176fea7434a37f86a0c215",
+  "seal": "sha256:c3dcd2ab94956de0b71eef020f4fc4d209a80181f8456739f94dc61fb52ab36c",
+  "seal_parts": "c933c002dc78feedb48e43d3baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc59603c0f777fd4bd0957973fe8248ad164faa1016be7aba79b2fdac4226d3f4efb9e649bd2ca98509e8961ced5a3cbd74232d87d7a3c203d6991490f6d2f58195a7b2f04c6e38d3467f9d43ee0c7aa22f3f31a71d74b4f6512ec5c5a784ae248383cf17dc48518ba0d831b7bf42e529b4b0144a1b7f79a9aebbf71b15b41fe74b6f70c7bd88afcc4893ef49e69335f77a460a6542ef22ab07e69fde659c29d7b630db62783176fea7434a37f86a0c215",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -50,10 +50,7 @@
     "source": {
       "kind": "station",
       "path": "00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json",
-      "key": "candidates.labels",
-      "also": [
-        "engine/dayMetrics.js:152 bars (the label of each measure, and the ends of mind at line 157. The app reads this code copy until its B26 batch switches the screen.)"
-      ]
+      "key": "candidates.labels"
     }
   },
   "slot_states": {

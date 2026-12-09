@@ -49,7 +49,7 @@
 import { STEM_ELEM, HIDDEN_STEMS, getTenGod } from './calculator.js';
 import { almanacContext, periodOf, readPeriod } from './almanac/index.js';
 import { branchTie } from './compatMetrics.js';
-import { FUNCTION_METRICS } from '../content/metrics.js';
+import { FUNCTION_METRICS } from '../content/metrics.js'; import { unit } from '../content/readingContentDev.js';
 
 const EB = ['子', '丑', '寅', '卯', '辰', '巳', '午', '未', '申', '酉', '戌', '亥'];
 const STAGES = ['长生', '沐浴', '冠带', '临官', '帝旺', '衰', '病', '死', '墓', '绝', '胎', '养'];
@@ -57,12 +57,12 @@ const BORN_AT = { 甲: '亥', 丙: '寅', 戊: '寅', 庚: '巳', 壬: '申', �
 const YANG = '甲丙戊庚壬';
 // how much life each stage holds, about a middle of zero
 const STAGE_V = { 帝旺: 2, 临官: 1.75, 冠带: 1.25, 长生: 1.25, 沐浴: 0.25, 养: 0.25, 衰: 0, 胎: -0.25, 病: -0.75, 墓: -0.75, 死: -1.5, 绝: -1.75 };
-const STAGE_EN = { 长生: 'newly born', 沐浴: 'unsettled', 冠带: 'coming of age', 临官: 'in office', 帝旺: 'at its peak', 衰: 'easing', 病: 'ailing', 死: 'spent', 墓: 'stored away', 绝: 'cut off', 胎: 'conceived', 养: 'nursed' };
+const stageEn = (stage) => unit('code.dayMetrics.STAGE_EN', stage);   // B26 G4: every word of a day measure is read from the content file, its dev only part (only the day page of the design pass draws them). Keys, rules and order stay here (Q35)
 const WUHE = [['甲', '己'], ['乙', '庚'], ['丙', '辛'], ['丁', '壬'], ['戊', '癸']];
 const STEM_CLASH = { 甲: '庚', 乙: '辛', 丙: '壬', 丁: '癸', 庚: '甲', 辛: '乙', 壬: '丙', 癸: '丁' };
 const pairIn = (list, a, b) => list.some(([x, y]) => (x === a && y === b) || (x === b && y === a));
-const SEAT = { year: 'Year', month: 'Month', day: 'Day' };
-const TIE_WORD = { bind: 'binds', join: 'joins', clash: 'clashes', punish: 'punishes', harm: 'harms', repeat: 'repeats', same: 'matches' };
+const F = (m, form, values) => unit('code.dayMetrics.facts', m, form, '-', values ? { values } : undefined); const L = (m, form) => unit('code.dayMetrics.labels', m, form);
+const tieVerb = (kind) => unit('code.compatMetrics.TIE_WORD', kind, 'verb');
 // the app's own name for each god (the station's FUNCTION_METRICS axis), lower-cased for a sentence
 const GOD_EN = Object.fromEntries(Object.values(FUNCTION_METRICS).flatMap((f) => f.bars.filter((b) => b.god).map((b) => [b.god, b.persona.replace(/^The /, 'the ')])));
 
@@ -86,7 +86,7 @@ const CLOSE_GOD = { 正财: 0.5, 正官: 0.5, 偏财: 0.3, 七杀: 0.3, 食神: 
 const MIND_SIDE = { 正印: 1, 食神: 1, 正官: 1, 正财: 1, 比肩: 1, 偏印: -1, 伤官: -1, 七杀: -1, 偏财: -1, 劫财: -1 };
 
 const step = (raw, t) => (raw >= t[3] ? 5 : raw >= t[2] ? 4 : raw >= t[1] ? 3 : raw >= t[0] ? 2 : 1);
-const tieFact = (seat, t) => (t.kinds.length ? `Today's branch ${TIE_WORD[t.kinds.find((k) => ['clash', 'bind'].includes(k)) || t.kinds[0]]} your ${SEAT[seat]} branch` : null);
+const tieFact = (m, seat, t) => (t.kinds.length ? F(m, `tie_${seat}`, { tie: tieVerb(t.kinds.find((k) => ['clash', 'bind'].includes(k)) || t.kinds[0]) }) : null);
 
 /**
  * dayMetrics(chart, { date, hourUnknown, birthDate })
@@ -105,31 +105,31 @@ export function dayMetrics(chart, { date, hourUnknown = false, birthDate = null 
   const combine = pairIn(WUHE, stem, dm); const stemClash = STEM_CLASH[stem] === dm;
   const stars = new Set(r.stars || []);
   const lift = r.lift.value;
-  const liftFact = lift >= 0.3 ? "Today's energies are ones your chart grows on" : lift <= -0.3 ? "Today's energies are ones your chart is weighed by" : "Today's energies sit even with your chart";
-  const godFact = `Today's stem is ${GOD_EN[god] || god} to you (${god})`;
+  const liftFact = lift >= 0.3 ? F('drive', 'lift_grows') : lift <= -0.3 ? F('drive', 'lift_weighs') : F('drive', 'lift_even');
+  const godFact = (m, form = 'god', more = {}) => F(m, form, { god_en: GOD_EN[god] || god, god, ...more });
 
   // 1 · Drive
   const drive = sv * 0.8 + lift * 1.0 - (has('day', 'clash') ? 0.5 : 0) - (r.isVoid ? 0.5 : 0);
-  const driveFacts = [`Your ${dmEl} is ${STAGE_EN[stage]} on today's branch (${stage})`, liftFact, has('day', 'clash') ? "Today's branch clashes your Day branch" : null, r.isVoid ? 'The day falls in your Void' : null];
+  const driveFacts = [F('drive', 'stage', { element: dmEl, stage_en: stageEn(stage), stage }), liftFact, has('day', 'clash') ? F('drive', 'day_clash') : null, r.isVoid ? F('drive', 'void') : null];
 
   // 2 · Mood
   const mood = tie.day.v * 0.6 + tie.month.v * 0.3 + tie.year.v * 0.15 + (MOOD_GOD[god] || 0) + (combine ? 0.5 : 0) - (stemClash ? 0.5 : 0)
     + (stars.has('tianyi') ? 0.4 : 0) + (stars.has('tiande') || stars.has('yuede') ? 0.3 : 0) + lift * 0.4;
-  const moodFacts = [godFact, tieFact('day', tie.day), tieFact('month', tie.month), combine ? `Today's stem pairs with your Day stem (${stem}${dm})` : stemClash ? `Today's stem clashes your Day stem (${stem}${dm})` : null, stars.has('tianyi') ? 'A Noble star arrives' : null];
+  const moodFacts = [godFact('mood'), tieFact('mood', 'day', tie.day), tieFact('mood', 'month', tie.month), combine ? F('mood', 'stem_pairs', { stem, dm }) : stemClash ? F('mood', 'stem_clashes', { stem, dm }) : null, stars.has('tianyi') ? F('mood', 'noble') : null];
 
   // 3 · Stamina
   const bodyGod = (BODY_GOD[ctx.condition] || BODY_GOD.Balanced)[god] || 0;
   const strain = (has('day', 'clash') ? 1.2 : 0) + (has('day', 'punish') ? 0.8 : 0) + (has('day', 'harm') ? 0.5 : 0) + (has('day', 'repeat') ? 0.3 : 0) + (has('month', 'clash') ? 0.4 : 0);
   const stamina = sv * 0.5 + bodyGod - strain + (stars.has('tiande') || stars.has('yuede') ? 0.5 : 0) - (r.isVoid ? 0.3 : 0);
-  const staminaFacts = [strain ? tieFact('day', tie.day) || tieFact('month', tie.month) : 'Nothing strikes your Day branch, the seat of the body',
-    `${godFact}, which ${bodyGod > 0 ? 'rests' : bodyGod < 0 ? 'draws on' : 'leaves alone'} a chart that runs ${ctx.condition}`,
-    `Your ${dmEl} is ${STAGE_EN[stage]} on today's branch (${stage})`, stars.has('tiande') || stars.has('yuede') ? 'A Virtue star arrives' : null];
+  const staminaFacts = [strain ? tieFact('stamina', 'day', tie.day) || tieFact('stamina', 'month', tie.month) : F('stamina', 'day_calm'),
+    godFact('stamina', bodyGod > 0 ? 'god_rests' : bodyGod < 0 ? 'god_draws' : 'god_leaves', { condition: ctx.condition }),
+    F('stamina', 'stage', { element: dmEl, stage_en: stageEn(stage), stage }), stars.has('tiande') || stars.has('yuede') ? F('stamina', 'virtue') : null];
 
   // 4 · Closeness
   const seat = (has('day', 'bind') ? 2 : 0) + (has('day', 'join') ? 1 : 0) + (has('day', 'same') ? 0.3 : 0) - (has('day', 'clash') ? 2 : 0) - (has('day', 'punish') ? 1 : 0) - (has('day', 'harm') ? 1.3 : 0) - (has('day', 'repeat') ? 0.4 : 0);
   const close = seat + (combine ? 1.5 : 0) - (stemClash ? 0.5 : 0) + (stars.has('taohua') ? 1 : 0) + (stars.has('hongluan') ? 0.8 : 0) + (CLOSE_GOD[god] || 0);
-  const closeFacts = [tieFact('day', tie.day) || "Today's branch leaves your Day branch, the partner's seat, alone", combine ? `Today's stem pairs with your Day stem (${stem}${dm})` : null,
-    stars.has('taohua') ? 'Your Peach Blossom branch arrives' : null, stars.has('hongluan') ? 'The Red Phoenix star arrives' : null, godFact];
+  const closeFacts = [tieFact('closeness', 'day', tie.day) || F('closeness', 'day_alone'), combine ? F('closeness', 'stem_pairs', { stem, dm }) : null,
+    stars.has('taohua') ? F('closeness', 'peach') : null, stars.has('hongluan') ? F('closeness', 'phoenix') : null, godFact('closeness')];
 
   // 5 · Instinct · Intellect (two plain ends)
   const hs = HIDDEN_STEMS[branch] || []; const tot = hs.reduce((a, h) => a + h.w, 0) || 1;
@@ -143,18 +143,18 @@ export function dayMetrics(chart, { date, hourUnknown = false, birthDate = null 
   const lean = nw ? nat / nw : 0;
   const mindRaw = (MIND_SIDE[god] || 0) * 1.0 + under * 0.8 + lean * 0.4 + (stars.has('wenchang') ? 0.5 : 0);
   const mind = mindRaw <= -1.2 ? 1 : mindRaw <= -0.4 ? 2 : mindRaw < 0.4 ? 3 : mindRaw < 1.2 ? 4 : 5;
-  const mindFacts = [`${godFact}, one of the ${MIND_SIDE[god] > 0 ? 'measured' : 'quick'} gods`, under > 0.2 ? "The stems inside today's branch are measured ones" : under < -0.2 ? "The stems inside today's branch are quick ones" : "The stems inside today's branch are mixed",
-    lean > 0.15 ? 'Your own chart leans to the measured gods' : lean < -0.15 ? 'Your own chart leans to the quick gods' : null, stars.has('wenchang') ? 'The Scholar star arrives' : null];
+  const mindFacts = [godFact('mind', MIND_SIDE[god] > 0 ? 'god_measured' : 'god_quick'), under > 0.2 ? F('mind', 'under_measured') : under < -0.2 ? F('mind', 'under_quick') : F('mind', 'under_mixed'),
+    lean > 0.15 ? F('mind', 'lean_measured') : lean < -0.15 ? F('mind', 'lean_quick') : null, stars.has('wenchang') ? F('mind', 'scholar') : null];
 
   const bar = (key, label, raw, t, facts) => ({ key, label, kind: 'trait', level: step(raw, t), raw: Math.round(raw * 100) / 100, facts: facts.filter(Boolean) });
   return {
     date: period.start, stem, branch, stage,
     bars: [
-      bar('drive', 'Drive', drive, [-1.5, -0.6, 0.45, 1.5], driveFacts),
-      bar('mood', 'Mood', mood, [-1.3, -0.45, 0.45, 1.4], moodFacts),
-      bar('stamina', 'Stamina', stamina, [-1.3, -0.5, 0.35, 1.1], staminaFacts),
-      bar('closeness', 'Intimacy', close, [-1.5, -0.3, 0.75, 1.5], closeFacts),
-      { key: 'mind', label: 'Instinct vs Intellect', kind: 'style', level: mind, raw: Math.round(mindRaw * 100) / 100, ends: ['Instinct', 'Intellect'], facts: mindFacts.filter(Boolean) },
+      bar('drive', L('drive', 'label'), drive, [-1.5, -0.6, 0.45, 1.5], driveFacts),
+      bar('mood', L('mood', 'label'), mood, [-1.3, -0.45, 0.45, 1.4], moodFacts),
+      bar('stamina', L('stamina', 'label'), stamina, [-1.3, -0.5, 0.35, 1.1], staminaFacts),
+      bar('closeness', L('closeness', 'label'), close, [-1.5, -0.3, 0.75, 1.5], closeFacts),
+      { key: 'mind', label: L('mind', 'label'), kind: 'style', level: mind, raw: Math.round(mindRaw * 100) / 100, ends: [L('mind', 'ends.1'), L('mind', 'ends.2')], facts: mindFacts.filter(Boolean) },
     ],
   };
 }

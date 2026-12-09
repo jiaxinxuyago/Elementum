@@ -35,41 +35,41 @@
 | `gloss.guasu` | Long stretches of your own company. |
 | `gloss.kuigang` | A fierce, decisive mind. |
 | `gloss.kongwang` | Effort here lands late or light. |
-| `name.tianyi.en` · read-only: still shown from Elementum_App/src/engine/depth/stars.js, editable once its screen reads the content file | the Noble Helper |
-| `name.tianyi.zh` · read-only: still shown from Elementum_App/src/engine/depth/stars.js, editable once its screen reads the content file | 天乙贵人 |
-| `name.wenchang.en` · read-only: still shown from Elementum_App/src/engine/depth/stars.js, editable once its screen reads the content file | the Bright Scholar |
-| `name.wenchang.zh` · read-only: still shown from Elementum_App/src/engine/depth/stars.js, editable once its screen reads the content file | 文昌 |
-| `name.tiande.en` · read-only: still shown from Elementum_App/src/engine/depth/stars.js, editable once its screen reads the content file | the Heavenly Guardian |
-| `name.tiande.zh` · read-only: still shown from Elementum_App/src/engine/depth/stars.js, editable once its screen reads the content file | 天德贵人 |
-| `name.yuede.en` · read-only: still shown from Elementum_App/src/engine/depth/stars.js, editable once its screen reads the content file | the Moon Mender |
-| `name.yuede.zh` · read-only: still shown from Elementum_App/src/engine/depth/stars.js, editable once its screen reads the content file | 月德贵人 |
-| `name.lu.en` · read-only: still shown from Elementum_App/src/engine/depth/stars.js, editable once its screen reads the content file | the Rice Planter |
-| `name.lu.zh` · read-only: still shown from Elementum_App/src/engine/depth/stars.js, editable once its screen reads the content file | 禄神 |
-| `name.jinyu.en` · read-only: still shown from Elementum_App/src/engine/depth/stars.js, editable once its screen reads the content file | the Golden Courtier |
-| `name.jinyu.zh` · read-only: still shown from Elementum_App/src/engine/depth/stars.js, editable once its screen reads the content file | 金舆 |
-| `name.jiangxing.en` · read-only: still shown from Elementum_App/src/engine/depth/stars.js, editable once its screen reads the content file | the Banner Captain |
-| `name.jiangxing.zh` · read-only: still shown from Elementum_App/src/engine/depth/stars.js, editable once its screen reads the content file | 将星 |
-| `name.hongluan.en` · read-only: still shown from Elementum_App/src/engine/depth/stars.js, editable once its screen reads the content file | the Red Matchmaker |
-| `name.hongluan.zh` · read-only: still shown from Elementum_App/src/engine/depth/stars.js, editable once its screen reads the content file | 红鸾 |
-| `name.tianxi.en` · read-only: still shown from Elementum_App/src/engine/depth/stars.js, editable once its screen reads the content file | the Joyful Herald |
-| `name.tianxi.zh` · read-only: still shown from Elementum_App/src/engine/depth/stars.js, editable once its screen reads the content file | 天喜 |
-| `name.huagai.en` · read-only: still shown from Elementum_App/src/engine/depth/stars.js, editable once its screen reads the content file | the Temple Poet |
-| `name.huagai.zh` · read-only: still shown from Elementum_App/src/engine/depth/stars.js, editable once its screen reads the content file | 华盖 |
-| `name.yima.en` · read-only: still shown from Elementum_App/src/engine/depth/stars.js, editable once its screen reads the content file | the Post Rider |
-| `name.yima.zh` · read-only: still shown from Elementum_App/src/engine/depth/stars.js, editable once its screen reads the content file | 驿马 |
-| `name.taohua.en` · read-only: still shown from Elementum_App/src/engine/depth/stars.js, editable once its screen reads the content file | the Blossom Charmer |
-| `name.taohua.zh` · read-only: still shown from Elementum_App/src/engine/depth/stars.js, editable once its screen reads the content file | 桃花 |
-| `name.yangren.en` · read-only: still shown from Elementum_App/src/engine/depth/stars.js, editable once its screen reads the content file | the Ram Warrior |
-| `name.yangren.zh` · read-only: still shown from Elementum_App/src/engine/depth/stars.js, editable once its screen reads the content file | 羊刃 |
-| `name.jiesha.en` · read-only: still shown from Elementum_App/src/engine/depth/stars.js, editable once its screen reads the content file | the Swift Hunter |
-| `name.jiesha.zh` · read-only: still shown from Elementum_App/src/engine/depth/stars.js, editable once its screen reads the content file | 劫煞 |
-| `name.wangshen.en` · read-only: still shown from Elementum_App/src/engine/depth/stars.js, editable once its screen reads the content file | the Masked Actor |
-| `name.wangshen.zh` · read-only: still shown from Elementum_App/src/engine/depth/stars.js, editable once its screen reads the content file | 亡神 |
-| `name.guchen.en` · read-only: still shown from Elementum_App/src/engine/depth/stars.js, editable once its screen reads the content file | the Lone Watcher |
-| `name.guchen.zh` · read-only: still shown from Elementum_App/src/engine/depth/stars.js, editable once its screen reads the content file | 孤辰 |
-| `name.guasu.en` · read-only: still shown from Elementum_App/src/engine/depth/stars.js, editable once its screen reads the content file | the Quiet Hermit |
-| `name.guasu.zh` · read-only: still shown from Elementum_App/src/engine/depth/stars.js, editable once its screen reads the content file | 寡宿 |
-| `name.kuigang.en` · read-only: still shown from Elementum_App/src/engine/depth/stars.js, editable once its screen reads the content file | the Thunder Champion |
-| `name.kuigang.zh` · read-only: still shown from Elementum_App/src/engine/depth/stars.js, editable once its screen reads the content file | 魁罡 |
-| `name.kongwang.en` · read-only: still shown from Elementum_App/src/engine/depth/stars.js, editable once its screen reads the content file | the Empty Seat |
-| `name.kongwang.zh` · read-only: still shown from Elementum_App/src/engine/depth/stars.js, editable once its screen reads the content file | 空亡 |
+| `name.tianyi.en` | the Noble Helper |
+| `name.tianyi.zh` | 天乙贵人 |
+| `name.wenchang.en` | the Bright Scholar |
+| `name.wenchang.zh` | 文昌 |
+| `name.tiande.en` | the Heavenly Guardian |
+| `name.tiande.zh` | 天德贵人 |
+| `name.yuede.en` | the Moon Mender |
+| `name.yuede.zh` | 月德贵人 |
+| `name.lu.en` | the Rice Planter |
+| `name.lu.zh` | 禄神 |
+| `name.jinyu.en` | the Golden Courtier |
+| `name.jinyu.zh` | 金舆 |
+| `name.jiangxing.en` | the Banner Captain |
+| `name.jiangxing.zh` | 将星 |
+| `name.hongluan.en` | the Red Matchmaker |
+| `name.hongluan.zh` | 红鸾 |
+| `name.tianxi.en` | the Joyful Herald |
+| `name.tianxi.zh` | 天喜 |
+| `name.huagai.en` | the Temple Poet |
+| `name.huagai.zh` | 华盖 |
+| `name.yima.en` | the Post Rider |
+| `name.yima.zh` | 驿马 |
+| `name.taohua.en` | the Blossom Charmer |
+| `name.taohua.zh` | 桃花 |
+| `name.yangren.en` | the Ram Warrior |
+| `name.yangren.zh` | 羊刃 |
+| `name.jiesha.en` | the Swift Hunter |
+| `name.jiesha.zh` | 劫煞 |
+| `name.wangshen.en` | the Masked Actor |
+| `name.wangshen.zh` | 亡神 |
+| `name.guchen.en` | the Lone Watcher |
+| `name.guchen.zh` | 孤辰 |
+| `name.guasu.en` | the Quiet Hermit |
+| `name.guasu.zh` | 寡宿 |
+| `name.kuigang.en` | the Thunder Champion |
+| `name.kuigang.zh` | 魁罡 |
+| `name.kongwang.en` | the Empty Seat |
+| `name.kongwang.zh` | 空亡 |
