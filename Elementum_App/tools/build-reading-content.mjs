@@ -250,6 +250,8 @@ const dropWhy = (id, built) => (built.planned.has(id) ? 'its status in the map i
   : !built.known.has(id) ? 'the map holds no variable of this id any more'
     : 'the station gives no line at these addresses today: a key was taken out or renamed, or the map names the cell another way');
 
+// "1 unit", "2 units" (the round 2 check, CLEANUP: the write line said "1 units")
+const plural = (n, what) => `${n} ${n === 1 ? what : `${what}s`}`;
 const isMain = process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
 if (isMain) {
   let built;
@@ -269,7 +271,7 @@ if (isMain) {
   let early;
   try { early = eagerOf(content); } catch (e) { console.log(`✗ build-reading-content: ${e.message}`); process.exit(1); }
   const compact = Buffer.byteLength(JSON.stringify(main));
-  const say = `${content.counts.units} units of ${content.counts.variables} variables in two files: ${main.held.units} units in reading-content.json (${(Buffer.byteLength(text) / 1e6).toFixed(2)} MB, ${(compact / 1e6).toFixed(2)} MB compact), ${devFile.counts.units} dev only units of ${devFile.counts.variables} variables in reading-content.dev.json (${(Buffer.byteLength(JSON.stringify(devFile)) / 1e6).toFixed(2)} MB compact); early slice ${early.eager.counts.units} units, ${(Buffer.byteLength(early.text) / 1e3).toFixed(1)} KB${stats.planned_left_out ? `, ${stats.planned_left_out} written ${stats.planned_left_out === 1 ? 'line' : 'lines'} of planned variables left out` : ''}`;
+  const say = `${plural(content.counts.units, 'unit')} of ${plural(content.counts.variables, 'variable')} in two files: ${plural(main.held.units, 'unit')} in reading-content.json (${(Buffer.byteLength(text) / 1e6).toFixed(2)} MB, ${(compact / 1e6).toFixed(2)} MB compact), ${plural(devFile.counts.units, 'dev only unit')} of ${plural(devFile.counts.variables, 'variable')} in reading-content.dev.json (${(Buffer.byteLength(JSON.stringify(devFile)) / 1e6).toFixed(2)} MB compact); early slice ${plural(early.eager.counts.units, 'unit')}, ${(Buffer.byteLength(early.text) / 1e3).toFixed(1)} KB${stats.planned_left_out ? `, ${stats.planned_left_out} written ${stats.planned_left_out === 1 ? 'line' : 'lines'} of planned variables left out` : ''}`;
   if (compact > SIZE_GUARD) console.log(`⚠ the content file is ${(compact / 1e6).toFixed(2)} MB compact, past the guard of ${SIZE_GUARD / 1e6} MB: split it further (work/21/PLAN.md section 4)`);
   // a unit the map gives no member, or no cell of its own: the address is no longer clean. The unit is kept in the
   // file, every such unit is named, and the run and --check end with exit 1 (B29: the address stays clean).
@@ -343,6 +345,6 @@ if (isMain) {
   fs.writeFileSync(OUT, text);
   fs.writeFileSync(DEV_OUT, devText);
   fs.writeFileSync(EAGER_OUT, early.text);
-  console.log(`wrote ${CONTENT_FILE}, ${DEV_FILE} and ${EAGER_FILE} (${say}; ${stats.no_member.length} units with no member, ${stats.by_slot_name.length} addressed by their slot name)`);
+  console.log(`wrote ${CONTENT_FILE}, ${DEV_FILE} and ${EAGER_FILE} (${say}; ${plural(stats.no_member.length, 'unit')} with no member, ${stats.by_slot_name.length} addressed by their slot name)`);
   process.exit(unclean ? 1 : 0);
 }
