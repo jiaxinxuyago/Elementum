@@ -16,7 +16,7 @@
 // A unit no reader reaches (a cell the axis does not list) stays in the file, as the app ships it today. The file
 // marks it in one place (out_of_reach). members() leaves such members out unless { outOfReach: true }, and
 // unit() still returns its words when asked by its address. isOutOfReach() tells.
-// Nothing imports this module yet: no screen reads through it until B26. The screens that load first never import it
+// Since B26 (G1 to G5) the screens past the first ones read their reading words through it. The first ones never import it
 // (they would pull the whole file into the first paint): they read readingContentEager.js (eslint.config.js guards it).
 // createReadingContent and fill live in readingContentCore.js (imports nothing), re-exported here as before.
 //

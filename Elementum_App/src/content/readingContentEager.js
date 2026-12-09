@@ -7,8 +7,8 @@
 // tool (tools/build-reading-content.mjs, its list EAGER) from the same station, and checked by the same --check,
 // which also proves every word of the slice equal to the whole file's. Never edited by hand.
 // The same address as readingContentLoader.js: unit(variable, member, form, alternate, { sign, values, missing }).
-// Today the slice holds STEM.archetype_name, the ten archetype names. Nothing imports this module yet (R5 switches
-// WelcomeScreen and UpgradeModal to it).
+// The slice holds the variables of the list EAGER (the ten archetype names, the compatibility words, the pair measures,
+// the energy current). Read by WelcomeScreen, UpgradeModal, OnboardingSteps, compatContent.js and compatMetrics.js.
 // ===================================================================
 import EAGER from './reading-content.eager.json' with { type: 'json' };
 import { createReadingContent } from './readingContentCore.js';
