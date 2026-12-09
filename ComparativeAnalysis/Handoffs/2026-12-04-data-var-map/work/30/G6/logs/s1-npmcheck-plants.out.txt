@@ -1,0 +1,12 @@
+== plant draw in Reading/Database/templates/by_axis/json/TEMPLATED/tpl_elemental_draw.json (1 places):  1 file changed, 1 insertion(+), 1 deletion(-)
+twin tool exit 0
+content tool exit 0
+npm run check exit 1
+OWED     TEMPLATED/tpl_elemental_draw.json :: decks
+✗ 1 transcription(s) owed between the station and live code (248 files audited) — station is the editing surface; resolve by transcribing to src/content (or fixing an unintended station edit)
+== plant pos in Reading/Database/templates/by_axis/json/POSITION/bijian_day_branch.json (1 places):  1 file changed, 1 insertion(+), 1 deletion(-)
+twin tool exit 0
+content tool exit 0
+npm run check exit 1
+OWED     POSITION/bijian_day_branch.json :: defline
+✗ 1 transcription(s) owed between the station and live code (248 files audited) — station is the editing surface; resolve by transcribing to src/content (or fixing an unintended station edit)

@@ -1,5 +1,9 @@
 /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/G6/dist_g6_live: 335 files. /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/M2/dist_m2w_live: 335 files.
-same once hashes are put aside: 332. differ: 3. only in A: 0. only in B: 0.
-  differs   assets/appCore.js: assets/appCore-DY7d3qTf.js 313517 bytes | assets/appCore-HbXvoZ3-.js 313422 bytes
-  differs   assets/readingResolve.js: assets/readingResolve-DDaXGIHP.js 30273 bytes | assets/readingResolve-B3PJi651.js 30249 bytes
+same once hashes are put aside: 328. differ: 7. only in A: 0. only in B: 0.
+  differs   assets/AlmanacViews.js: assets/AlmanacViews-DQTBsBV9.js 61540 bytes | assets/AlmanacViews-B5cNp7wj.js 61540 bytes
+  differs   assets/ReadingDayMasterScreen.js: assets/ReadingDayMasterScreen-B0h1gW-K.js 12219 bytes | assets/ReadingDayMasterScreen-B_E73Q3N.js 12009 bytes
+  differs   assets/appCore.js: assets/appCore-Ce5runbZ.js 312231 bytes | assets/appCore-HbXvoZ3-.js 313422 bytes
+  differs   assets/journeyDefs.js: assets/journeyDefs-K20TiKda.js 19865 bytes | assets/journeyDefs-CJBPsFg_.js 17902 bytes
+  differs   assets/reading-content.js: assets/reading-content-h3EF2KC4.js 1065993 bytes | assets/reading-content-MlRwRKcZ.js 1065567 bytes
+  differs   assets/readingResolve.js: assets/readingResolve-Be0RVMmX.js 30273 bytes | assets/readingResolve-B3PJi651.js 30249 bytes
   differs   sw.js: sw.js 4027 bytes | sw.js 4027 bytes

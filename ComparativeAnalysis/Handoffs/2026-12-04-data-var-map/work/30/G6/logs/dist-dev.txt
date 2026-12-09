@@ -1,6 +1,10 @@
 /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/G6/dist_g6_dev: 340 files. /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/M2/dist_m2w_dev: 340 files.
-same once hashes are put aside: 336. differ: 4. only in A: 0. only in B: 0.
-  differs   assets/appCore.js: assets/appCore-Bt1NQzli.js 343800 bytes | assets/appCore-2JmPIC8V.js 343705 bytes
-  differs   assets/dataVarMap.generated.json: assets/dataVarMap.generated-p_InADba.json 944091 bytes | assets/dataVarMap.generated-BfcZmHlo.json 943296 bytes
-  differs   assets/readingResolve.js: assets/readingResolve-SC4jhwpA.js 30361 bytes | assets/readingResolve-Dq4Y2sXw.js 30336 bytes
+same once hashes are put aside: 332. differ: 8. only in A: 0. only in B: 0.
+  differs   assets/AlmanacViews.js: assets/AlmanacViews-Dn-Pj4qt.js 125742 bytes | assets/AlmanacViews-DkxZ6zGI.js 125743 bytes
+  differs   assets/ReadingDayMasterScreen.js: assets/ReadingDayMasterScreen-CY3ck5Ky.js 12226 bytes | assets/ReadingDayMasterScreen-BaGsZArp.js 12021 bytes
+  differs   assets/appCore.js: assets/appCore-wWQvMtiF.js 342506 bytes | assets/appCore-2JmPIC8V.js 343705 bytes
+  differs   assets/dataVarMap.generated.json: assets/dataVarMap.generated-BiiY3MBI.json 947389 bytes | assets/dataVarMap.generated-BfcZmHlo.json 943296 bytes
+  differs   assets/journeyDefs.js: assets/journeyDefs-DAosPtKK.js 20584 bytes | assets/journeyDefs-wx2Plqpn.js 18619 bytes
+  differs   assets/reading-content.js: assets/reading-content-DN0DOPx4.js 1065993 bytes | assets/reading-content-DAfCIWbC.js 1065567 bytes
+  differs   assets/readingResolve.js: assets/readingResolve-Bnpleuxv.js 30361 bytes | assets/readingResolve-Dq4Y2sXw.js 30336 bytes
   differs   sw.js: sw.js 4114 bytes | sw.js 4114 bytes

@@ -1,6 +1,6 @@
 # G6 progress
 
-RESUME: done. Rebased onto 25538569, head e3241b1e, gates and proofs pass, SUMMARY has the rebase and the dist diff. Waiting for the director (screens when a slot opens).
+RESUME: S1, S2, S3 mends committed (05227f04, fa5213fc, 072a4c2f, dc14c335 and the notes commit). Gates then proofs running (gates.sh, proofs.sh). Then render-dm, dist diff, SUMMARY.
 
 - 9 Dec: worktree made at b3de6e95. Scratch folder scratchpad/G6.
 

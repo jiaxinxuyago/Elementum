@@ -1,0 +1,13 @@
+same  DepthViews.jsx NUMW, 11 words ["No","One","Two","Three","Four","Five","Six","Seven","Eight","Nine","Ten"]
+same  DomainsViews.jsx NUM, 8 words ["no","One","Two","Three","Four","Five","Six","Seven"]
+same  seat head number 1
+same  seat head number 2
+same  seat head number 3
+same  seat head number 4
+same  seat head number 5
+same  seat head number 6
+same  seat head number 7
+same  seat head number 8
+same  seat head number 9
+same  seat head number 10
+same  MetricBars.jsx:16 and :29 list labels, 88 cases, 0 differ
