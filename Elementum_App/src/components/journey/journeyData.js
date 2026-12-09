@@ -19,15 +19,21 @@ import { FEEDS, TAMES, CYCLE_IMAGE_LINES } from '../../content/cycles.js';
 import { K2_CELLS, K2_FUNCTIONS, GOD_DOMAINS, GOD_FN, GOD_RULING_DOMAINS } from '../../content/k2.js';
 import { STEM_WHO, RUN_LINES, PAIR_HEAD, PAIR_STORY, PAIR_HEAD_YIN, PAIR_STORY_YIN, NOW_LINE, RX_RIBBON, RELATION_LABELS, CODEX_TESTS, TYPE_LINE } from '../../content/mergedReading.js';
 import { PAIR_CELLS } from '../../content/pairs.js';
-import { DM_POOLS } from '../../content/dmPools.js';
+import { unit } from '../../content/readingContentLoader.js';
 import { FACE_CARD, ENERGY_TILE } from '../../content/reading/index.js';
 import { functionMetrics } from '../../engine/functionMetrics.js';
 import { DP2 } from '../../designPass.js';
 import { IS_DEV_TOOLS } from '../../devtools.js';
 
 // ── element basics ─────────────────────────────────────────────────
-export const EL_NAME = { metal: 'Metal', earth: 'Earth', wood: 'Wood', water: 'Water', fire: 'Fire' };
-export const EL_HZ = { metal: '金', earth: '土', wood: '木', water: '水', fire: '火' };
+// B26 (9 December 2026): the words of the map's live variables in this file are read from the one content file
+// through the loader. The keys stay here (owner Q35). The tables the map retired stay as they were typed.
+const NONE = '-';
+// a list written in the station as items 1, 2, 3 …: its items in order (`form` gives the form of item i)
+const listOf = (variable, member, form = (i) => String(i)) => { const out = []; for (let i = 1; ; i++) { const w = unit(variable, member, form(i)); if (w == null) return out; out.push(w); } };
+const EL_KEYS = ['metal', 'earth', 'wood', 'water', 'fire'];
+export const EL_NAME = Object.fromEntries(EL_KEYS.map((e) => [e, unit('code.archetypeSchema.ELEMENTS', e)]));
+export const EL_HZ = Object.fromEntries(EL_KEYS.map((e) => [e, unit('code.journeyData.EL_HZ', e)]));
 
 // ── REA_02 locked vocabulary ───────────────────────────────────────
 // §5b relation nouns (LOCKED 2026-07-16)
@@ -36,7 +42,8 @@ export const EL_HZ = { metal: '金', earth: '土', wood: '木', water: '水', fi
 // Preserved as Codex ore only — nothing may render them.
 export const RELATION_NOUN = { self: 'Core', resource: 'Root', wealth: 'Drive', output: 'Voice', officer: 'Duty' };
 // The family → §5f function noun map — THE live vocabulary (bijection).
-export const FAMILY_FN = { self: 'Body', resource: 'Mind', output: 'Expression', wealth: 'Action', officer: 'Order' };
+const fnLabelOf = (key) => unit('code.k2.K2_FUNCTIONS', key);
+export const FAMILY_FN = { self: fnLabelOf('body'), resource: fnLabelOf('mind'), output: fnLabelOf('expression'), wealth: fnLabelOf('action'), officer: fnLabelOf('order') };
 
 // §5b-ii shadow nouns (LOCKED 2026-08-14) — the same force in excess. The
 // relation noun is the CATALYST-form vocabulary; FRICTION advice surfaces
@@ -121,14 +128,15 @@ export function pickBlendRows(lead, minor, nMinor, leadGod, minorGod) {
   return lead.map((row) => ({ ...row, god: leadGod }));
 }
 
-export const CONDITION = { concentrated: 'Overfueled', balanced: 'Balanced', open: 'Underfueled' };
-export const APPROACH = { concentrated: 'Channel', balanced: null, open: 'Refill' };
+export const CONDITION = { concentrated: unit('CONDITION.term', 'Overfueled'), balanced: unit('CONDITION.term', 'Balanced'), open: unit('CONDITION.term', 'Underfueled') };
+export const APPROACH = { concentrated: unit('REMEDY.term', 'Channel'), balanced: null, open: unit('REMEDY.term', 'Refill') };
 
 // §5c definition lines (mandatory on first surfacing)
 export const DEFLINE = {
-  Overfueled: 'You take in more energy than you use, so the extra needs somewhere to go. This is how your chart is built. It is not a passing mood.',
-  Balanced: 'What you take in and what you use stay about even. The other two conditions work toward this one.',
-  Underfueled: 'You use more energy than you take in, so your chart asks for the right kind of support. This is how you are built. It is not a passing mood.',
+  Overfueled: unit('CONDITION.defline', 'Overfueled'),
+  Balanced: unit('CONDITION.defline', 'Balanced'),
+  Underfueled: unit('CONDITION.defline', 'Underfueled'),
+  // the two remedy lines are no variable of the map (REMEDY.defline is retired: no screen looks a remedy up here)
   Channel: 'Give your extra strength somewhere to go. Aim it at something instead of storing it. The two lists below show where it goes.',
   Refill: 'Take in what feeds you. Support is what you run on, and leaning on it is not a weakness. The two lists below show where it comes from.',
 };
@@ -143,89 +151,19 @@ export const DEFLINE = {
 // `reading`. The mechanism says "season or roots", never an amount: the
 // band comes from the three tests, and on ~1 chart in 5 Body + Mind hold
 // under half the amount on an Overfueled chart.
-export const CONDITION_READING = {
-  Overfueled: {
+// Each reading is built from the station's units of CONDITION.reading. `status` is a mark of the code, not a word.
+const conditionReading = (c) => {
+  const u = (form) => unit('CONDITION.reading', c, form);
+  // a part's items in order (a scene is two lines: its heading, then its sentence)
+  const list = (part) => listOf('CONDITION.reading', c, (i) => `${part}.${i}${part === 'scenes' ? '.1' : ''}`);
+  return {
     status: 'ruled',
-    mech: [
-      'Two of your five energies add to you. Body is more of your own element, and Mind is the element that feeds it.',
-      'In your chart these two have your birth season or your roots behind them. Your core takes in more than a day can spend.',
-      'The other three spend you. Expression lets your energy out, Action puts it to work, and Order gives it a shape. They are the outlets your surplus is looking for.',
-    ],
-    gifts: [
-      'You carry a heavy load without asking for help.',
-      'You stay steady under pressure, and you recover fast.',
-      'You trust your own judgement and act on it.',
-    ],
-    costs: [
-      'You grow restless when nothing asks much of you.',
-      'You feel sure you are right, and criticism lands hard.',
-      'You hold other people to your own pace and standard.',
-    ],
-    scenes: [
-      ['At work', 'A hard deadline brings you alive. An easy month leaves you rebuilding things that were never broken.'],
-      ['At rest', 'A free weekend fills with projects by Saturday noon. Doing nothing feels heavier to you than doing too much.'],
-      ['With people', 'A friend asks for advice, and you hand over the whole plan. You find it hard when they take only half of it.'],
-    ],
-    verb: 'Channel',
-    helps: 'Give your extra force a place to go. Aim it, and do not store it.',
-    grow: 'Expression, Action and Order',
-    release: 'Body and Mind',
-  },
-  Underfueled: {
-    status: 'ruled',
-    mech: [
-      'Three of your five energies spend you. Expression lets your energy out, Action puts it to work, and Order gives it a shape.',
-      'In your chart these three have your birth season or your roots behind them. Your core spends more than it takes in.',
-      'The other two add to you. Body is more of your own element, and Mind is the element that feeds it. They are the intake your chart is asking for.',
-    ],
-    gifts: [
-      'You read people quickly and adjust to them.',
-      'You make a little go a long way.',
-      'You work well beside others, and you share credit easily.',
-    ],
-    costs: [
-      'You doubt yourself, even when the work is good.',
-      'You start strong and run out before the finish.',
-      'You give out more than you take in, and you tire without noticing.',
-    ],
-    scenes: [
-      ['At work', 'You say yes to the extra project. Then you carry it alone in your evenings.'],
-      ['At rest', 'A quiet morning with nobody asking for anything feels like a treat. For you it is fuel.'],
-      ['With people', 'The right mentor or friend changes everything for you. With their backing you finish what you start.'],
-    ],
-    verb: 'Refill',
-    helps: 'Take in what feeds you. Intake is your engine, not a crutch.',
-    grow: 'Body and Mind',
-    release: 'Expression, Action and Order',
-  },
-  Balanced: {
-    status: 'ruled',
-    mech: [
-      'Body and Mind add to you. Expression, Action and Order spend you.',
-      'In your chart neither side has the stronger claim on your season and your roots. Your core takes in about what it spends.',
-      'The classics treat this as the condition the other two work toward. None of your energies needs to grow or be released.',
-    ],
-    gifts: [
-      'You fit many settings without losing yourself.',
-      'You recover quickly after a hard stretch.',
-      'You push hard or hold back, as the moment asks.',
-    ],
-    costs: [
-      'Nothing pushes you to your limit, and you need your own reasons to go further.',
-      'A hard year tips you more than it tips others.',
-      'You weigh both sides for a long time before you choose.',
-    ],
-    scenes: [
-      ['At work', 'You lead a project or support one, and both feel natural.'],
-      ['At rest', 'A busy week and a quiet week both suit you, as long as neither runs too long.'],
-      ['With people', 'Friends bring you their problems, because you take neither side too fast.'],
-    ],
-    verb: 'Keep',
-    helps: 'Intake and burn hold each other. Protect the equilibrium.',
-    grow: null,
-    release: null,
-  },
+    mech: list('mech'), gifts: list('gifts'), costs: list('costs'),
+    scenes: list('scenes').map((head, i) => [head, u(`scenes.${i + 1}.2`)]),
+    verb: u('verb'), helps: u('helps'), grow: u('grow'), release: u('release'),
+  };
 };
+export const CONDITION_READING = { Overfueled: conditionReading('Overfueled'), Underfueled: conditionReading('Underfueled'), Balanced: conditionReading('Balanced') };
 
 // ── Round 2 (2026-07-23) ───────────────────────────────────────────
 // Family one-liners (locked wording). Retired from the dot card by the
@@ -241,52 +179,42 @@ export const FAMILY_LINE = {
 
 // §4b adjective chips (v3 register), role-conditioned: catalyst-pole for
 // catalyst-side elements, friction-pole for friction-side (incl. core excess).
-export const ADJ_CATALYST = {
-  '比肩': ['Self-reliant', 'Steady', 'Unshakeable'], '劫财': ['Bold', 'Fired-up', 'Fearless'],
-  '食神': ['Effortless', 'Warm', 'Generous'], '伤官': ['Dazzling', 'Unruly', 'Rule-breaking'],
-  '偏财': ['Resourceful', 'Venturing', 'Magnetic'], '正财': ['Reliable', 'Compounding', 'Loyal'],
-  '七杀': ['Decisive', 'Cool-headed', 'Battle-ready'], '正官': ['Principled', 'Trusted', 'Fair'],
-  '偏印': ['Intuitive', 'Penetrating', 'Inventive'], '正印': ['Patient', 'Sheltering', 'Recharging'],
-};
-export const ADJ_FRICTION = {
-  '比肩': ['Walled-off', 'Solitary', 'Immovable'], '劫财': ['Combative', 'Envious', 'Reckless'],
-  '食神': ['Coasting', 'Indulgent', 'Unchallenged'], '伤官': ['Rebellious', 'Over-exposed', 'Biting'],
-  '偏财': ['Restless', 'Overextended', 'Ungrounded'], '正财': ['Clenched', 'Risk-averse', 'Unyielding'],
-  '七杀': ['Punishing', 'Bossy', 'Burned-out'], '正官': ['Conforming', 'Over-dutiful', 'Unbending'],
-  '偏印': ['Aloof', 'Overthinking', 'Shut-off'], '正印': ['Passive', 'Over-protected', 'Inert'],
-};
+const GOD_KEYS = ['比肩', '劫财', '食神', '伤官', '偏财', '正财', '七杀', '正官', '偏印', '正印'];
+export const ADJ_CATALYST = Object.fromEntries(GOD_KEYS.map((g) => [g, listOf('GOD.adj_catalyst', g)]));
+export const ADJ_FRICTION = Object.fromEntries(GOD_KEYS.map((g) => [g, listOf('GOD.adj_friction', g)]));
 
 // Glossary sheet definitions (A2 — locked W map, verbatim; cond varies by chart)
-const W_CORE = 'The energy you were cast with — your day master, the fixed center every other energy is read against. It doesn’t change; it’s the you the whole chart orbits.';
+const WORDS_SHEET = 'code.journeyData.words_sheet';
+const W_CORE = unit(WORDS_SHEET, 'one', 'core');
 // One role pair, one action pair (owner 2026-10-18, REA_02 §5c): Catalyst / Friction
 // name the role, Grow / Release name the act (Keep on a Balanced chart).
-const W_CAT = 'The energy your chart runs short on. Feed it and the whole system moves easier — these are the energies to grow.';
-const W_FRIC = 'The energy already carrying weight. Add more and it jams the works — these are the energies to release.';
+const W_CAT = unit(WORDS_SHEET, 'one', 'cat');
+const W_FRIC = unit(WORDS_SHEET, 'one', 'fric');
 // Condition glossary body = the §5c definition (DEFLINE) + its remedy clause,
 // composed from the canonical sources so no line is restated: Channel/Refill
 // from APPR_LINE, the balanced verdict from FOLD_VERDICT.
 function condGlossaryBody(cond) {
-  const remedy = cond === 'Overfueled'
-    ? `So ${APPR_LINE.Channel.verb.toLowerCase()} it: ${APPR_LINE.Channel.tail}`
-    : cond === 'Underfueled'
-      ? `So ${APPR_LINE.Refill.verb.toLowerCase()} it: ${APPR_LINE.Refill.tail}`
-      : `Nothing to force; ${FOLD_VERDICT.Balanced}`;
-  return `${DEFLINE[cond]} ${remedy}`;
+  const appr = cond === 'Overfueled' ? APPR_LINE.Channel : cond === 'Underfueled' ? APPR_LINE.Refill : null;
+  return appr
+    ? unit(WORDS_SHEET, 'one', 'cond', NONE, { values: { defline: DEFLINE[cond], remedy: appr.verb.toLowerCase(), tail: appr.tail } })
+    : unit(WORDS_SHEET, 'one', 'cond_balanced', NONE, { values: { defline: DEFLINE[cond], balanced_line: FOLD_VERDICT.Balanced } });
 }
+// the role word of an energy (Grow, Release, Keep), alone and on a button
+const PILL = 'code.MergedViews.pillOf';
 export function buildGlossary(model) {
   return {
     core: { label: 'Core', tint: 't-core', pill: 'core', icon: null, body: W_CORE },
     cond: { label: model.condition, tint: 't-cond', pill: 'cond', icon: 'cond', body: condGlossaryBody(model.condition) },
-    cat: { label: 'Grow', tint: 't-cat', pill: 'cat', icon: 'ar-up', body: W_CAT },
-    fric: { label: 'Release', tint: 't-fric', pill: 'fric', icon: 'ar-down', body: W_FRIC },
+    cat: { label: unit(PILL, 'grow', 'word'), tint: 't-cat', pill: 'cat', icon: 'ar-up', body: W_CAT },
+    fric: { label: unit(PILL, 'release', 'word'), tint: 't-fric', pill: 'fric', icon: 'ar-down', body: W_FRIC },
   };
 }
 
 // §5c collapsed-tile verdict set (approach-implying, LOCKED)
 export const FOLD_VERDICT = {
-  Overfueled: 'channel the surplus.',
-  Balanced: 'keep the mix.',
-  Underfueled: 'refill the tank.',
+  Overfueled: unit('CONDITION.fold_verdict', 'Overfueled'),
+  Balanced: unit('CONDITION.fold_verdict', 'Balanced'),
+  Underfueled: unit('CONDITION.fold_verdict', 'Underfueled'),
 };
 
 // Inscription clause 2/3 tails (§5c copy templates)
@@ -296,8 +224,8 @@ export const COND_TAIL = {
   Underfueled: 'it burns more than it takes in.',
 };
 export const APPR_LINE = {
-  Channel: { verb: 'Channel', tail: 'aim the surplus, don’t add to it.' },
-  Refill: { verb: 'Refill', tail: 'take in what feeds you.' },
+  Channel: { verb: unit('REMEDY.term', 'Channel'), tail: unit('CONDITION.appr_tail', 'Channel') },
+  Refill: { verb: unit('REMEDY.term', 'Refill'), tail: unit('CONDITION.appr_tail', 'Refill') },
 };
 
 // ── carry poles (valence × volume, owner 2026-09-16) ───────────────
@@ -507,9 +435,9 @@ export function buildJourneyModel({ chart, ec, identity, card }) {
     }
     r.chips = [];
     if (r.isCore) r.chips.push({ k: 'core', label: 'Core' });
-    if (r.role === 'friction' || r.coreExcess) r.chips.push({ k: 'fric', label: 'Release' });
-    if ((r.role === 'catalyst' || r.role === 'ally' || r.coreCatalyst) && !r.isCore) r.chips.push({ k: 'cat', label: 'Grow', major: r.major });
-    if (r.isCore && r.coreCatalyst) r.chips.push({ k: 'cat', label: 'Grow', major: false });
+    if (r.role === 'friction' || r.coreExcess) r.chips.push({ k: 'fric', label: unit(PILL, 'release', 'word') });
+    if ((r.role === 'catalyst' || r.role === 'ally' || r.coreCatalyst) && !r.isCore) r.chips.push({ k: 'cat', label: unit(PILL, 'grow', 'word'), major: r.major });
+    if (r.isCore && r.coreCatalyst) r.chips.push({ k: 'cat', label: unit(PILL, 'grow', 'word'), major: false });
   });
 
   // SEEK / SKIP panels (§5c LOCKED headers; Balanced collapses both)
@@ -655,7 +583,7 @@ export function buildElementScreen(model, el) {
     // Consolidated card title (owner 2026-09-01): the FUNCTION noun, never
     // the seat noun ("Why Wood is your Action") — the seat noun is taught
     // inside the corpus paragraphs, not in titles.
-    mechTitle: r.isCore ? 'The energy that is you' : `Why ${r.name} is your ${fnLabel}`,
+    mechTitle: r.isCore ? unit('code.journeyData.mechTitle', 'one', 'core') : unit('code.journeyData.mechTitle', 'one', 'other', NONE, { values: { element: r.name, function: fnLabel } }),
     // THE FUNCTION (§5f): merged into the mechanism detail (owner 2026-09-01).
     fn,
     fnLabel,
@@ -849,15 +777,17 @@ export function edgeOf(r) {
 export function characterLine(r, condition) {
   // Two verbs only (owner 2026-10-16): grow and release, the dial's own words,
   // so the verdict, the dial and the last section's kicker say the same thing.
+  // the verdict is the button word of the role with a full stop
+  const verdictOf = (role) => `${unit(PILL, role, 'button')}.`;
   if (r.isCore) {
-    return condition === 'Overfueled' ? { pole: 'cond', verdict: 'Release it.', dir: 'release', verb: 'release' }
-      : condition === 'Underfueled' ? { pole: 'cond', verdict: 'Grow it.', dir: 'grow', verb: 'grow' }
+    return condition === 'Overfueled' ? { pole: 'cond', verdict: verdictOf('release'), dir: 'release', verb: 'release' }
+      : condition === 'Underfueled' ? { pole: 'cond', verdict: verdictOf('grow'), dir: 'grow', verb: 'grow' }
         : { pole: 'cond', verdict: 'Keep the mix.', dir: 'keep', verb: 'keep' };
   }
   if (condition === 'Balanced') return { pole: 'cond', verdict: 'Keep the mix.', dir: 'keep', verb: 'keep' };
   const friction = r.role === 'friction' || r.coreExcess;
-  if (friction) return { pole: 'friction', verdict: 'Release it.', dir: 'release', verb: 'release' };
-  return { pole: 'catalyst', verdict: 'Grow it.', dir: 'grow', verb: 'grow' };
+  if (friction) return { pole: 'friction', verdict: verdictOf('release'), dir: 'release', verb: 'release' };
+  return { pole: 'catalyst', verdict: verdictOf('grow'), dir: 'grow', verb: 'grow' };
 }
 
 // The volumes a friction must reach to be overgrown (owner R3, 2026-09-16).
@@ -946,8 +876,19 @@ export function buildDiagnosisModel(m) {
 // journey fields); a cell not yet written falls back to a plain line built
 // from the chart (heads), or is left out (stories, now lines).
 const FAM_REL = { self: 'own', resource: 'feeds', officer: 'tames', output: 'you_feed', wealth: 'you_tame' };
-const REL_HEAD_FALLBACK = { own: '{El} strengthens {the archetype}', feeds: '{El} feeds {the archetype}', tames: '{El} shapes {the archetype}', you_feed: '{El} draws from {the archetype}', you_tame: '{El} is shaped by {the archetype}' };
+// the plain head of a relation, by the function the energy runs (the station keys it by FAMILY)
+const relHead = (fn) => unit('code.journeyData.REL_HEAD_FALLBACK', fn);
+const REL_HEAD_FALLBACK = { own: relHead('body'), feeds: relHead('mind'), tames: relHead('order'), you_feed: relHead('expression'), you_tame: relHead('action') };
 const YIN_STEMS = '乙丁己辛癸';
+// The Day Master pools (STEM.gifts, STEM.shadows): seven faces a stem, in the station's order, the same for all ten
+// stems (REA_02 §5h): the door (the function) of each, Body and Mind doubled, their second face the big one (a
+// gift's wide, a shadow's excess). The door and the face are keys of the code. The phrase and the line are the station's.
+const POOL_DOORS = ['body', 'body', 'mind', 'mind', 'expression', 'action', 'order'];
+const dmPool = (stem, kind) => POOL_DOORS.map((door, i) => ({
+  phrase: unit(`STEM.${kind}`, stem, `${i + 1}.phrase`), door,
+  face: POOL_DOORS[i - 1] === door ? (kind === 'shadows' ? 'excess' : 'wide') : 'echo',
+  desc: unit(`STEM.${kind}`, stem, `${i + 1}.desc`),
+})).filter((x) => x.phrase != null);
 // the type's circle: each stem's element, and its classical bond (天干五合)
 const STEM_EL = { 甲: 'wood', 乙: 'wood', 丙: 'fire', 丁: 'fire', 戊: 'earth', 己: 'earth', 庚: 'metal', 辛: 'metal', 壬: 'water', 癸: 'water' };
 const STEM_BOND = { 甲: '己', 己: '甲', 乙: '庚', 庚: '乙', 丙: '辛', 辛: '丙', 丁: '壬', 壬: '丁', 戊: '癸', 癸: '戊' };
@@ -1050,14 +991,14 @@ export function buildMergedModel(m, chart) {
   // (Body, Mind) an abundant or dominant energy takes the big face (gifts'
   // wide, shadows' excess), else the echo (the retired selector's law, R1/R2).
   const BIG = new Set(['abundant', 'dominant']);
-  const pool = DM_POOLS[m.stem] || {};
   const faces = order.map((r) => {
     const row = rows[r.el]; const kind = row.pole === 'friction' ? 'shadows' : 'gifts';
-    const atDoor = (pool[kind] || []).filter((x) => x.door === row.fnKey);
+    const atDoor = dmPool(m.stem, kind).filter((x) => x.door === row.fnKey);
     const big = kind === 'shadows' ? 'excess' : 'wide';
     const pick = (BIG.has(row.volume) && atDoor.find((x) => x.face === big)) || atDoor.find((x) => x.face === 'echo') || atDoor[0];
     // the five energies as an abstract reading (W1–W3 A): the stem's own cell when written
-    const cell = pool.energy_faces?.[row.fnKey]?.[row.pole === 'friction' ? 'friction' : 'catalyst'] || null;
+    // (the station holds no energy_faces cell today: STEM.energy_faces is retired in the map, so no cell is read)
+    const cell = null;
     return pick || cell ? { el: r.el, name: row.name, fn: row.fn, pole: row.pole, kind, presence: row.presence, phrase: pick?.phrase, desc: pick?.desc, cell } : null;
   }).filter(Boolean);
   return {
