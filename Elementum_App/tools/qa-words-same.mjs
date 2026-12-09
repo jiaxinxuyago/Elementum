@@ -75,7 +75,7 @@
 //           · the dist bundles the content file (src/content/reading-content.json, known by its digest) and no chunk
 //             named reading-content holds it, or another chunk holds it too (9 December 2026: a module of the
 //             `content` chunk that read the loader pulled the whole file into `content`, and no check saw it);
-//           · the start-up load holds the content file or names a reading-content chunk;
+//           · the start-up load holds the content file or names a reading-content chunk, or a chunk named content;
 //           · the start-up load is over START_UP_LIMIT_KB (900 KB raw. It was 803 KB on 9 December 2026);
 //           · a file the service worker precaches (sw.js) is over 2 MiB (the plan keeps every file under it).
 //           · no chunk named reading-content exists: the dist bundles the content file nowhere. Only a build in which
@@ -978,6 +978,10 @@ function sizes() {
   // 2. the start-up load: no content file, no reading-content chunk, under the limit
   const early = [...eager].filter((f) => /reading-content/.test(f) || holders.includes(path.posix.basename(f)));
   if (early.length) fails.push(`the start-up load holds the content file or names a reading-content chunk: ${early.join(', ')}`);
+  // the old content chunk (vite.config.js, the content group) loads with the app core, never at start: with L0's first
+  // chunk rule the content file joined it and the whole of it loaded at start while the guard above stayed green (G1)
+  const oldContent = [...eager].filter((f) => /^content-.*\.js$/.test(path.posix.basename(f)));
+  if (oldContent.length) fails.push(`the start-up load holds a chunk named content: ${oldContent.join(', ')}. It loads with the app core (vite.config.js, the content group), never with the first screens`);
   console.log(`start-up load ${kb(raw)} raw against the limit of ${START_UP_LIMIT_KB} KB`);
   if (raw > START_UP_LIMIT_KB * 1024) fails.push(`the start-up load is ${kb(raw)} raw, over the limit of ${START_UP_LIMIT_KB} KB (it was 803 KB on 9 December 2026). If the shell grew for a reason, raise START_UP_LIMIT_KB in this tool on purpose`);
   // 3. the cold open on an app route: the start-up load and the app core with all it imports statically

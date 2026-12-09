@@ -197,6 +197,16 @@ console.log('S6. sizes does not pass a dist whose files it cannot find');
   test('index.html names a script under another path: exit 1 and the file named', r.code === 1 && /not in the dist|start-up load is empty/.test(r.out), r);
 }
 
+console.log('G1. sizes fails a start-up load that holds a chunk named content');
+{
+  const dist = path.join(TMP, 'g1/dist'); fs.mkdirSync(path.join(dist, 'assets'), { recursive: true });
+  fs.writeFileSync(path.join(dist, 'index.html'), '<script type="module" crossorigin src="/assets/index-x.js"></script>');
+  fs.writeFileSync(path.join(dist, 'assets', 'index-x.js'), 'import"./content-x.js";console.log(1)'); fs.writeFileSync(path.join(dist, 'assets', 'content-x.js'), 'console.log(2)');
+  fs.writeFileSync(path.join(dist, 'sw.js'), 'self.x=[{url:"assets/index-x.js",revision:null}]');
+  const r = run('sizes', dist, '--no-content-yet');
+  test('the first screens import the content chunk statically: exit 1 and the chunk named', r.code === 1 && /the start-up load holds a chunk named content: assets\/content-x\.js/.test(r.out), r);
+}
+
 console.log('The dev only part. sizes fails a live dist that holds a unit the map marks dev only');
 {
   // the dev only part of the tree the tool stands in, and a hand made live dist (no DevBar chunk) with and without it
