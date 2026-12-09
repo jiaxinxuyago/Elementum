@@ -485,3 +485,18 @@ Generated modules deleted in T: `src/content/almanac.js`, `depth.js`, `depthChap
 - J4 also switches `OnboardingSteps.jsx`, `CompatFriendSteps.jsx` and `CompatFriendB1.jsx`: each prints the two words of `energy_current` ("Forward / Yang", "Inward / Yin") as choice labels. Its lock waits on them (round 4 check, should fix 6).
 - Every J batch also moves the words listed under "For the J batches" in `work/24/R2/SUMMARY.md` and in the SUMMARY.md of S4, S5, S6, S7 and S8: words found only in code that the map never counted. Each gets a variable in the map, a station key, and its screen reads the content file.
 - `lock_whole_year` moved from S3 to S4 (the year voice gate refused it in tpl_year).
+
+## 11. The faster rewiring (owner Q42, 9 December 2026)
+
+The 18 small batches left are run as six larger ones by app area. No two share an app file (the small batches never did).
+
+| G batch | Small batches | Area | Wave |
+|---|---|---|---|
+| G1 | R1, R2, R3, R4, R5 | Reading content modules: the whole station copies, mergedReading, ladder, k2, the Day Master reading, faces, daily guidance, archetypeSource and the two early name copies | 1 |
+| G2 | R6, R7, R8, R9 | Positions and the element contract, journeyData, depthResolve, chaptersResolve, domainsResolve | 1 |
+| G3 | R10, R11, E1, J3 | The Almanac whole: almanacResolve, yearResolve, the engine's Almanac tables, the Almanac screens | 1 |
+| G4 | E2, J4 | Engine tables of metrics and depth, and Compatibility, Codex, profile, hour finder, chart card, onboarding and the friend forms | 2 |
+| G5 | J1, J2 | Reading screens and Guidance screens (after G2) | 2 |
+| G6 | T, and `work/CLEANUP.md` | Retire the six generators and their modules, then the saved minor notes | 3 |
+
+One checker a wave, on the merged stack. Then B31, the full QA sweep against the baseline, and the deletions (owner Q39, Q40).
