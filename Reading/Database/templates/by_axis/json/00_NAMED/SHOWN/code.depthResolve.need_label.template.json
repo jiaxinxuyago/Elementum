@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.depthResolve.need_label, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:c78c0bd366e2e18be40543d10efcebf1913ce9b817b62c4aff8bf7f353b98c90",
-  "seal_parts": "8d759c1cdc78feed3e55c2bebaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccf9491c34aab7e71e4adc7ed6e8248ad100a559f8fed26891b5b2e4ee2250fed9e490047eb5e0eaf3278e6a4849c964ded2ca98509e8961ced5a3cbd74232d87d7a3c203d6991490ffa52db1f434449b562f2096767f9d43e83a68af48519d79de512c58312ec5c5af18a83bac3f96ac111b09f916aa4b919b7af9d23c48518ba34ddd5525b023bfeb7f79a9aebbf71b128993eb0b6f70c7bb15bd2b7885aeaab02046cf8546efbf2b7041666c83a3b917ddc2837320c8cb8913f9997ac07ad0202029bcdc6baafce1c5671eb4b39d0c6",
+  "seal": "sha256:7c3d0122538a06bdf3ccb7fbb641fbc926b403c5cdafc753e7d9bcfbae25dd65",
+  "seal_parts": "8d759c1cdc78feed3e55c2bebaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccf9491c34aab7e71e4adc7ed6e8248ad100a559f8fed26891b5b2e4ee2250fed9e490047eb5e0eaf3278e6a4849c964ded2ca98509e8961ced5a3cbd74232d87d7a3c203d6991490ffa52db1f434449b562f2096767f9d43e83a68af48519d79de512c58312ec5c5af18a83bac3f96ac1c48518ba34ddd5525b023bfeb7f79a9aebbf71b128993eb0b6f70c7bb15bd2b7885aeaab02046cf8546efbf2b7041666c83a3b917ddc2837320c8cb8913f9997ac07ad0202029bcdc6baafce1c5671eb4b39d0c6",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -55,12 +55,7 @@
     "source": {
       "kind": "station",
       "path": "00_NAMED/SHOWN/shown.json",
-      "key": "candidates.need_label",
-      "also": [
-        "components/journey/BlueprintFigures.jsx:136 STATE_WORD (figure)",
-        "components/journey/BlueprintFigures.jsx:140 rank (the five rank words, the same)",
-        "components/journey/BlueprintFigures.jsx:149 (absent: known_gates and chart)"
-      ]
+      "key": "candidates.need_label"
     }
   },
   "slot_states": {

@@ -27,7 +27,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 | Variable | Name | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Lives today | Pages that draw it |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| [`code.AlmanacViews.CUE`](../../../../by_variable/md/code.AlmanacViews.CUE.md) | Word of a part of life in a period (Quiet, Open, Tested, Mixed) | text.vocab | DOMAIN_STATE × 4 | 1 | 1 | 7 | 7 | 0 | live | station: `00_NAMED/DOMAIN_STATE/domain_states.json`, key `cue`. Also in: components/journey/DepthViews.jsx:218 YEAR_CUE (its own copy of the four words, read by a domain page) | guidance.domain.open, almanac.day.sits.lands, almanac.month, almanac.month.lands.domains, almanac.month.lands.open, almanac.year and 2 more |
+| [`code.AlmanacViews.CUE`](../../../../by_variable/md/code.AlmanacViews.CUE.md) | Word of a part of life in a period (Quiet, Open, Tested, Mixed) | text.vocab | DOMAIN_STATE × 4 | 1 | 1 | 8 | 8 | 0 | live | station: `00_NAMED/DOMAIN_STATE/domain_states.json`, key `cue` | guidance.domain.open, almanac.day.sits.lands, almanac.month, almanac.month.lands.domains, almanac.month.lands.open, almanac.year and 2 more |
 
 ## New since the Beta 1 design (1)
 
@@ -45,7 +45,7 @@ One file for each variable whose axis has its folder here. A template holds a sl
 
 | Template | Variable | Axis | Slots | Pointed at | Worked out | To write | Unreachable |
 |---|---|---|---|---|---|---|---|
-| [`code.AlmanacViews.CUE.template.json`](code.AlmanacViews.CUE.template.json) | [`code.AlmanacViews.CUE`](../../../../by_variable/md/code.AlmanacViews.CUE.md) | `DOMAIN_STATE` | 7 | 7 | 0 | 0 | 0 |
+| [`code.AlmanacViews.CUE.template.json`](code.AlmanacViews.CUE.template.json) | [`code.AlmanacViews.CUE`](../../../../by_variable/md/code.AlmanacViews.CUE.md) | `DOMAIN_STATE` | 8 | 8 | 0 | 0 | 0 |
 
 ## Where this card goes next
 

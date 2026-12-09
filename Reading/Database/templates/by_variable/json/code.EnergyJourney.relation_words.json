@@ -1,0 +1,77 @@
+{
+  "$variable": "code.EnergyJourney.relation_words",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "code.EnergyJourney.relation_words",
+    "type": "text.template",
+    "name": "The relation mark between two energies that are not the core, and the label of the core mark",
+    "axis": "TEMPLATED",
+    "count": 1,
+    "shown_as": "TEMPLATED × 1",
+    "forms": 4,
+    "form_axis": "PART",
+    "alternates": 1,
+    "units": 4,
+    "written": 4,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_journey.json",
+      "key": "candidates.relation_words"
+    },
+    "flags": [
+      "AXIS_CHANGED"
+    ],
+    "flag_note": {
+      "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
+    },
+    "notes": "B26 G5 (9 December 2026), the J list: found by the S batches as words the map never counted. Read from the code by script (work/29/G5/scripts/jwords.mjs), never retyped: 4 units, each a form, in TEMPLATED/tpl_journey.json candidates.relation_words. EnergyJourney.jsx RelationMark reads them from the content file.",
+    "pages": [
+      "reading.energy",
+      "reading.energy.own.nature",
+      "reading.sheet"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "reading.energy",
+      "field": "Energy tile: caption of the mark",
+      "shown": "Energy tile: caption of the mark - code.EnergyJourney.relation_words - TEMPLATED × 1",
+      "type": "text.template",
+      "from": "free",
+      "when": "the caption and label of a mark between two energies neither of which is the core (feeds, shapes), and the label of the core mark (own, own_none)",
+      "flags": []
+    },
+    {
+      "page": "reading.energy.own.nature",
+      "field": "Nature card: caption of the mark",
+      "shown": "Nature card: caption of the mark - code.EnergyJourney.relation_words - TEMPLATED × 1",
+      "type": "text.template",
+      "from": "free",
+      "when": "the caption and label of a mark between two energies neither of which is the core (feeds, shapes), and the label of the core mark (own, own_none)",
+      "flags": []
+    },
+    {
+      "page": "reading.sheet",
+      "field": "Card: caption of the mark",
+      "shown": "Card: caption of the mark - code.EnergyJourney.relation_words - TEMPLATED × 1",
+      "type": "text.template",
+      "from": "free",
+      "when": "the caption and label of a mark between two energies neither of which is the core (feeds, shapes), and the label of the core mark (own, own_none)",
+      "flags": []
+    }
+  ],
+  "axis": {
+    "id": "TEMPLATED",
+    "display": "TEMPLATED",
+    "name": "Written once",
+    "kind": "primitive",
+    "count": 1,
+    "members": [
+      "one"
+    ]
+  },
+  "station_rows": []
+}

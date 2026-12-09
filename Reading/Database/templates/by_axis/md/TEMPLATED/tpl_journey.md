@@ -17,25 +17,36 @@
 
 | Key | Words |
 |---|---|
-| `words_sheet.core` · read-only: still shown from Elementum_App/src/components/journey/JourneyStage.jsx, editable once its screen reads the content file | The energy you were cast with — your day master, the fixed center every other energy is read against. It doesn’t change; it’s the you the whole chart orbits. |
-| `words_sheet.cond` · read-only: still shown from Elementum_App/src/components/journey/JourneyStage.jsx, editable once its screen reads the content file | {defline} So {remedy} it: {tail} |
-| `words_sheet.cond_balanced` · read-only: still shown from Elementum_App/src/components/journey/JourneyStage.jsx, editable once its screen reads the content file | {defline} Nothing to force; {balanced_line} |
-| `words_sheet.cat` · read-only: still shown from Elementum_App/src/components/journey/JourneyStage.jsx, editable once its screen reads the content file | The energy your chart runs short on. Feed it and the whole system moves easier — these are the energies to grow. |
-| `words_sheet.fric` · read-only: still shown from Elementum_App/src/components/journey/JourneyStage.jsx, editable once its screen reads the content file | The energy already carrying weight. Add more and it jams the works — these are the energies to release. |
-| `words_sheet.seat` · read-only: still shown from Elementum_App/src/components/journey/JourneyStage.jsx, editable once its screen reads the content file | Your chart has seven seats, a stem and a branch at each of four gates (the day stem is you). One of ten characters sits in each seat, and the seat says where in your life that character works. |
-| `words_sheet.gate` · read-only: still shown from Elementum_App/src/components/journey/JourneyStage.jsx, editable once its screen reads the content file | Each of your four gates is a stretch of your life: the Year Gate to fifteen, the Month Gate from sixteen to thirty-four, the Day Gate from thirty-five to forty-seven, the Hour Gate from forty-eight on. |
-| `words_sheet.decade` · read-only: still shown from Elementum_App/src/components/journey/JourneyStage.jsx, editable once its screen reads the content file | Every ten years a new character runs underneath your life, set by your birth month. Some decades help your chart and some weigh on it, and each one colours the chapter it falls in. |
-| `words_sheet.star` · read-only: still shown from Elementum_App/src/components/journey/JourneyStage.jsx, editable once its screen reads the content file | The symbolic stars are an older, lighter layer of the reading. Each one colours the gate it sits in, and some arrive with a decade or a year. |
-| `body_mind_line` · read-only: still shown from Elementum_App/src/components/journey/RunSequence.jsx, Elementum_App/src/components/journey/MergedViews.jsx, Elementum_App/src/components/reading/ReadingDayMasterCard.jsx, editable once its screen reads the content file | For you, Body is {body} and Mind is {mind}. |
+| `words_sheet.core` | The energy you were cast with — your day master, the fixed center every other energy is read against. It doesn’t change; it’s the you the whole chart orbits. |
+| `words_sheet.cond` | {defline} So {remedy} it: {tail} |
+| `words_sheet.cond_balanced` | {defline} Nothing to force; {balanced_line} |
+| `words_sheet.cat` | The energy your chart runs short on. Feed it and the whole system moves easier — these are the energies to grow. |
+| `words_sheet.fric` | The energy already carrying weight. Add more and it jams the works — these are the energies to release. |
+| `words_sheet.seat` | Your chart has seven seats, a stem and a branch at each of four gates (the day stem is you). One of ten characters sits in each seat, and the seat says where in your life that character works. |
+| `words_sheet.gate` | Each of your four gates is a stretch of your life: the Year Gate to fifteen, the Month Gate from sixteen to thirty-four, the Day Gate from thirty-five to forty-seven, the Hour Gate from forty-eight on. |
+| `words_sheet.decade` | Every ten years a new character runs underneath your life, set by your birth month. Some decades help your chart and some weigh on it, and each one colours the chapter it falls in. |
+| `words_sheet.star` | The symbolic stars are an older, lighter layer of the reading. Each one colours the gate it sits in, and some arrive with a decade or a year. |
+| `body_mind_line` · read-only: still shown from Elementum_App/src/components/reading/ReadingDayMasterCard.jsx, editable once its screen reads the content file | For you, Body is {body} and Mind is {mind}. |
 | `mech_title.core` | The energy that is you |
 | `mech_title.other` | Why {element} is your {function} |
-| `across_chart.decade_one` · read-only: still shown from Elementum_App/src/components/journey/V5Views.jsx, editable once its screen reads the content file | Your decade from {age} carries {element}. |
-| `across_chart.decade_many` · read-only: still shown from Elementum_App/src/components/journey/V5Views.jsx, editable once its screen reads the content file | Your decades from {ages} carry {element}. |
-| `across_chart.decade_one_aged` · read-only: still shown from Elementum_App/src/components/journey/V5Views.jsx, editable once its screen reads the content file | Your ten years from age {age} carry {element}. |
-| `across_chart.decade_many_aged` · read-only: still shown from Elementum_App/src/components/journey/V5Views.jsx, editable once its screen reads the content file | Your decades from ages {ages} carry {element}. |
-| `across_chart.returns_one` · read-only: still shown from Elementum_App/src/components/journey/V5Views.jsx, editable once its screen reads the content file | {periods} carries {element}. Open your Almanac. |
-| `across_chart.returns_many` · read-only: still shown from Elementum_App/src/components/journey/V5Views.jsx, editable once its screen reads the content file | {periods} carry {element}. Open your Almanac. |
-| `across_chart.period_day` · read-only: still shown from Elementum_App/src/components/journey/V5Views.jsx, editable once its screen reads the content file | Today |
-| `across_chart.period_month` · read-only: still shown from Elementum_App/src/components/journey/V5Views.jsx, editable once its screen reads the content file | This month |
-| `across_chart.period_year` · read-only: still shown from Elementum_App/src/components/journey/V5Views.jsx, editable once its screen reads the content file | This year |
-| `next_chapters` · read-only: still shown from Elementum_App/src/components/journey/JourneyStage.jsx, Elementum_App/src/components/journey/V5Views.jsx, Elementum_App/src/components/journey/DepthViews.jsx, editable once its screen reads the content file | You are in your {chapter} |
+| `across_chart.decade_one` | Your decade from {age} carries {element}. |
+| `across_chart.decade_many` | Your decades from {ages} carry {element}. |
+| `across_chart.decade_one_aged` | Your ten years from age {age} carry {element}. |
+| `across_chart.decade_many_aged` | Your decades from ages {ages} carry {element}. |
+| `across_chart.returns_one` | {periods} carries {element}. Open your Almanac. |
+| `across_chart.returns_many` | {periods} carry {element}. Open your Almanac. |
+| `across_chart.period_day` | Today |
+| `across_chart.period_month` | This month |
+| `across_chart.period_year` | This year |
+| `across_chart.head` | {NAME} ACROSS YOUR CHART |
+| `across_chart.comes` | When it comes |
+| `across_chart.age` | Age |
+| `across_chart.returns` | When it returns |
+| `next_chapters` | You are in your {chapter} |
+| `relation_words.feeds` | {El} feeds {El2} |
+| `relation_words.shapes` | {El} shapes {El2} |
+| `relation_words.own` | {El} is your own energy |
+| `relation_words.own_none` | This energy |
+| `next_decade` · read-only | `" · {an} {persona} decade"` |
+| `chart_asks` | Your chart asks |
+| `keep_line` | Keep the mix. |

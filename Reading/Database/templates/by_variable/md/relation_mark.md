@@ -21,7 +21,7 @@ Fields that draw `code.EnergyJourney.RelationMark`, each as `[UI Field] - [Var] 
 - `reading.energy.own.nature`: Nature card: caption of the mark - code.EnergyJourney.RelationMark - FAMILY × 5 (text.template, from free)
 - `reading.sheet`: Card: caption of the mark - code.EnergyJourney.RelationMark - FAMILY × 5 (text.template, from free)
 
-Note: Five forms, one a relation. Slot: one element name. The census note that names tpl_cycle_line relation_labels as its source is not what the code reads (disputes_1.md).
+Note: Five forms, one a relation. Slot: one element name. The census note that names tpl_cycle_line relation_labels as its source is not what the code reads (disputes_1.md). B26 G5 (9 December 2026): the screens of J1 and J2 read these words from the content file (the last code places left source.also), so the lock came off.
 
 <!-- GENERATED:datamap:variable END -->
 

@@ -18,8 +18,8 @@
 |---|---|
 | `energy_tile_hook` · read-only | The ground that feeds your edge. |
 | `energy_tile_tag` · read-only | Stability · the centre |
-| `han` · read-only: still shown from Elementum_App/src/components/journey/EnergyJourney.jsx, Elementum_App/src/components/journey/RunSequence.jsx, editable once its screen reads the content file | 土 |
-| `name` · read-only: still shown from Elementum_App/src/components/reading/depthResolve.js, Elementum_App/src/components/reading/chaptersResolve.js, Elementum_App/src/components/journey/BlueprintFigures.jsx, Elementum_App/src/components/journey/EnergyJourney.jsx, editable once its screen reads the content file | Earth |
+| `han` · read-only: still shown from Elementum_App/src/components/dashboard/ElementalDrawScreen.jsx, editable once its screen reads the content file | 土 |
+| `name` · read-only: still shown from Elementum_App/src/components/dashboard/CodexScreen.jsx, Elementum_App/src/components/dashboard/ElementalDrawScreen.jsx, editable once its screen reads the content file | Earth |
 | `best_hours[0].time` | 7–9 AM |
 | `best_hours[0].line` | Ground the day |
 | `best_hours[1].time` | 1–3 PM |

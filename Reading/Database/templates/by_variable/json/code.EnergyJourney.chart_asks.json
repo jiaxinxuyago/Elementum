@@ -1,0 +1,57 @@
+{
+  "$variable": "code.EnergyJourney.chart_asks",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "code.EnergyJourney.chart_asks",
+    "type": "text.vocab",
+    "name": "Label of the thread of grow and release (Your chart asks)",
+    "axis": "TEMPLATED",
+    "count": 1,
+    "shown_as": "TEMPLATED × 1",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 1,
+    "written": 1,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_journey.json",
+      "key": "candidates.chart_asks"
+    },
+    "flags": [
+      "AXIS_CHANGED"
+    ],
+    "flag_note": {
+      "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
+    },
+    "notes": "B26 G5 (9 December 2026), the J list: found by the S batches as words the map never counted. Read from the code by script (work/29/G5/scripts/jwords.mjs), never retyped: 1 unit in TEMPLATED/tpl_journey.json candidates.chart_asks. EnergyJourney.jsx reads it from the content file. Its two ends are code.MergedViews.pillOf.",
+    "pages": [
+      "reading.energy"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "reading.energy",
+      "field": "Function tile: the two ends of the thread",
+      "shown": "Function tile: the two ends of the thread - code.EnergyJourney.chart_asks - TEMPLATED × 1",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "the label of the thread whose two ends are the role words, on the energy page",
+      "flags": []
+    }
+  ],
+  "axis": {
+    "id": "TEMPLATED",
+    "display": "TEMPLATED",
+    "name": "Written once",
+    "kind": "primitive",
+    "count": 1,
+    "members": [
+      "one"
+    ]
+  },
+  "station_rows": []
+}

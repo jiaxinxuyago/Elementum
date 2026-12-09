@@ -29,9 +29,15 @@
 | `label.frame.line` | {later} {verb} {earlier} · {branches} |
 | `label.selfpunish.verb` | Repeats |
 | `label.selfpunish.line` | {earlier} and {later} share {branch} · 自刑 |
-| `sign_zh.bind` · read-only: still shown from Elementum_App/src/components/journey/BlueprintFigures.jsx, editable once its screen reads the content file | 合 |
-| `sign_zh.clash` · read-only: still shown from Elementum_App/src/components/journey/BlueprintFigures.jsx, editable once its screen reads the content file | 冲 |
-| `sign_zh.punish` · read-only: still shown from Elementum_App/src/components/journey/BlueprintFigures.jsx, editable once its screen reads the content file | 刑 |
-| `sign_zh.harm` · read-only: still shown from Elementum_App/src/components/journey/BlueprintFigures.jsx, editable once its screen reads the content file | 害 |
-| `sign_zh.frame` · read-only: still shown from Elementum_App/src/components/journey/BlueprintFigures.jsx, editable once its screen reads the content file | 合 |
-| `sign_zh.selfpunish` · read-only: still shown from Elementum_App/src/components/journey/BlueprintFigures.jsx, editable once its screen reads the content file | 刑 |
+| `sign_zh.bind` | 合 |
+| `sign_zh.clash` | 冲 |
+| `sign_zh.punish` | 刑 |
+| `sign_zh.harm` | 害 |
+| `sign_zh.frame` | 合 |
+| `sign_zh.selfpunish` | 刑 |
+| `tie_word.bind` | binds |
+| `tie_word.frame` | joins |
+| `tie_word.clash` | clashes |
+| `tie_word.punish` | punishes |
+| `tie_word.harm` | harms |
+| `tie_word.selfpunish` | repeats |

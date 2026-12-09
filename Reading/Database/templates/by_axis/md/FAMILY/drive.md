@@ -30,7 +30,7 @@
 | `day_relation.avoid[0]` | Spreading effort across too many targets |
 | `day_relation.avoid[1]` | Acquiring for its own sake rather than purpose |
 | `day_relation.avoid[2]` | Letting opportunity sit while you re-evaluate |
-| `function_label` · read-only: still shown from Elementum_App/src/components/reading/chaptersResolve.js, Elementum_App/src/components/journey/ChaptersViews.jsx, Elementum_App/src/components/journey/FnMark.jsx, Elementum_App/src/components/journey/RunSequence.jsx, Elementum_App/src/components/journey/V5Views.jsx, Elementum_App/src/components/reading/ReadingDayMasterCard.jsx, editable once its screen reads the content file | Action |
-| `relation_mark` · read-only: still shown from Elementum_App/src/components/journey/EnergyJourney.jsx, editable once its screen reads the content file | You shape {El} |
+| `function_label` · read-only: still shown from Elementum_App/src/components/journey/FnMark.jsx, Elementum_App/src/components/reading/ReadingDayMasterCard.jsx, editable once its screen reads the content file | Action |
+| `relation_mark` | You shape {El} |
 | `fn_word` | reach and resources |
 | `family_noun` | what you earn |

@@ -16,17 +16,17 @@
 
 | Key | Words |
 |---|---|
-| `need_label.hidden.word` · read-only: still shown from Elementum_App/src/components/journey/BlueprintFigures.jsx, editable once its screen reads the content file | hidden deep |
-| `need_label.hidden.figure` · read-only: still shown from Elementum_App/src/components/journey/BlueprintFigures.jsx, editable once its screen reads the content file | hidden deep |
-| `need_label.rooted.word` · read-only: still shown from Elementum_App/src/components/journey/BlueprintFigures.jsx, editable once its screen reads the content file | inside a branch, not on show |
-| `need_label.rooted.figure` · read-only: still shown from Elementum_App/src/components/journey/BlueprintFigures.jsx, editable once its screen reads the content file | inside |
-| `need_label.shown.word` · read-only: still shown from Elementum_App/src/components/journey/BlueprintFigures.jsx, editable once its screen reads the content file | on show |
-| `need_label.shown.figure` · read-only: still shown from Elementum_App/src/components/journey/BlueprintFigures.jsx, editable once its screen reads the content file | on show |
-| `need_label.rank.first` · read-only: still shown from Elementum_App/src/components/journey/BlueprintFigures.jsx, editable once its screen reads the content file | first need |
-| `need_label.rank.second` · read-only: still shown from Elementum_App/src/components/journey/BlueprintFigures.jsx, editable once its screen reads the content file | second need |
-| `need_label.rank.third` · read-only: still shown from Elementum_App/src/components/journey/BlueprintFigures.jsx, editable once its screen reads the content file | third need |
-| `need_label.rank.need` · read-only: still shown from Elementum_App/src/components/journey/BlueprintFigures.jsx, editable once its screen reads the content file | need |
-| `need_label.rank.support` · read-only: still shown from Elementum_App/src/components/journey/BlueprintFigures.jsx, editable once its screen reads the content file | support |
-| `need_label.absent.chart` · read-only: still shown from Elementum_App/src/components/journey/BlueprintFigures.jsx, editable once its screen reads the content file | not in your chart |
-| `need_label.absent.known_gates` · read-only: still shown from Elementum_App/src/components/journey/BlueprintFigures.jsx, editable once its screen reads the content file | not in your known gates |
-| `need_label.frame` · read-only: still shown from Elementum_App/src/components/journey/BlueprintFigures.jsx, editable once its screen reads the content file | {rank} · {stem}, the {persona} · {state} |
+| `need_label.hidden.word` | hidden deep |
+| `need_label.hidden.figure` | hidden deep |
+| `need_label.rooted.word` | inside a branch, not on show |
+| `need_label.rooted.figure` | inside |
+| `need_label.shown.word` | on show |
+| `need_label.shown.figure` | on show |
+| `need_label.rank.first` | first need |
+| `need_label.rank.second` | second need |
+| `need_label.rank.third` | third need |
+| `need_label.rank.need` | need |
+| `need_label.rank.support` | support |
+| `need_label.absent.chart` | not in your chart |
+| `need_label.absent.known_gates` | not in your known gates |
+| `need_label.frame` | {rank} · {stem}, the {persona} · {state} |

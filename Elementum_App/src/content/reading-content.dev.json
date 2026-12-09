@@ -3,13 +3,13 @@
  "format": "elementum.reading-content/4",
  "part": "dev",
  "dev_only": true,
- "mark": "dev-only-part:59f243ac2960b8737ce87eb72b796755d006cbd9dda402143616804247fef2ed",
+ "mark": "dev-only-part:0ebf5c32583dc9f2fb0c781190c10c64fe8190c7feed0d7bacfb633ed65eae6b",
  "counts": {
-  "variables": 70,
-  "units": 1325,
+  "variables": 71,
+  "units": 1335,
   "out_of_reach": 40
  },
- "digest": "sha256:40276bdc5872802b4a91e62784f3d09c1ade0591017f8a41e752882f69ba98ac",
+ "digest": "sha256:a671e1293e5ced8cf5077a0b851fb9072b2f8b56fdef5f4cd279bfa4aea53b12",
  "variables": {
   "code.AlmanacDayB1.condition_head": {
    "-": {
@@ -176,6 +176,48 @@
     "one": {
      "even": {
       "-": "Your life is spread evenly across its domains."
+     },
+     "hang_many": {
+      "-": "{names} hang on one seat apiece."
+     },
+     "hang_one": {
+      "-": "{names} hangs on one seat."
+     },
+     "none_many": {
+      "-": "{names} have no ruler you can see yet."
+     },
+     "none_one": {
+      "-": "{names} has no ruler you can see yet."
+     },
+     "rule_each": {
+      "-": "{number} seats rule each of them."
+     },
+     "rule_one": {
+      "-": "{number} seats rule it."
+     }
+    }
+   }
+  },
+  "code.DomainsViews.life_key": {
+   "-": {
+    "day": {
+     "-": {
+      "-": "home years"
+     }
+    },
+    "hour": {
+     "-": {
+      "-": "late life"
+     }
+    },
+    "month": {
+     "-": {
+      "-": "working prime"
+     }
+    },
+    "year": {
+     "-": {
+      "-": "childhood"
      }
     }
    }

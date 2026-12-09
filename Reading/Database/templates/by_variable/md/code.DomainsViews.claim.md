@@ -13,16 +13,16 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Type | text.template |
 | Axis and count | TEMPLATED × 1 |
 | Axis | `TEMPLATED`: Written once (primitive) |
-| Forms | 3 (`PART`) |
+| Forms | 9 (`PART`) |
 | Alternates | 1 |
-| Units | 3 |
-| Written | 3 |
+| Units | 9 |
+| Written | 9 |
 | Missing | 0 |
 | Status | live |
-| Lives today | station: `TEMPLATED/tpl_domains.json`, key `claim`. Also in: components/journey/DomainsViews.jsx:72 claim (hubClaim: single, pair, even. The app reads this code copy until its B26 batch switches the screen.). components/journey/DepthViews.jsx:117 (single and pair in JSX, no full stop, the names in bold). components/journey/V5Views.jsx:164 (single and pair, no full stop). components/journey/JourneyStage.jsx:598 domains (v5Next.domains: single and pair, no full stop) |
+| Lives today | station: `TEMPLATED/tpl_domains.json`, key `claim` |
 | New since the Beta 1 design | yes: the old map did not hold it |
 | Flags | `AXIS_CHANGED`: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. |
-| Notes | Slots: one or two names of parts of life (DOMAIN 8). Three sentence forms: one part, two parts, and spread evenly. The sentence is typed in four files. B26 S3 (8 December 2026): the words moved into the station, read from the code: 3 units, each a form (even, pair, single). Every code place that still holds them: source.also. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/journey/DomainsViews.jsx (claim, line 72), and components/journey/DepthViews.jsx:117, and components/journey/V5Views.jsx:164, and components/journey/JourneyStage.jsx:596 (v5Next.domains). |
+| Notes | Slots: one or two names of parts of life (DOMAIN 8). Three sentence forms: one part, two parts, and spread evenly. The sentence is typed in four files. B26 S3 (8 December 2026): the words moved into the station, read from the code: 3 units, each a form (even, pair, single). Every code place that still holds them: source.also. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/journey/DomainsViews.jsx (claim, line 72), and components/journey/DepthViews.jsx:117, and components/journey/V5Views.jsx:164, and components/journey/JourneyStage.jsx:596 (v5Next.domains). B26 G5 (9 December 2026), the J list: the six sentences of the hub's sub line (rule_each, rule_one, hang_many, hang_one, none_many, none_one), read from DomainsViews.jsx:74 to 76 by script, are in the station under candidates.claim, dev only. {number} is a number word of DomainsViews.jsx NUM, {names} the parts joined in code. B26 G5 (9 December 2026): the screens of J1 and J2 read these words from the content file (the last code places left source.also), so the lock came off. |
 
 ## Fields that draw it
 

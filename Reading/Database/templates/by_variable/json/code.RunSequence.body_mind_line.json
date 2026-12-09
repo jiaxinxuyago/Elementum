@@ -20,8 +20,6 @@
       "path": "TEMPLATED/tpl_journey.json",
       "key": "candidates.body_mind_line",
       "also": [
-        "components/journey/RunSequence.jsx:246 (RunSequence, the Codex box: the two names in bold. The app reads this code copy until its B26 batch switches the screen.)",
-        "components/journey/MergedViews.jsx:444 (RunPage, p.mg-you: the two names in bold)",
         "components/reading/ReadingDayMasterCard.jsx:121 (ConditionReading, p.cr-you: the two names in bold)"
       ]
     },

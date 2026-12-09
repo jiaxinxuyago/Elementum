@@ -18,25 +18,7 @@
     "source": {
       "kind": "station",
       "path": "TEMPLATED/tpl_domains.json",
-      "key": "candidates.frames",
-      "also": [
-        "components/journey/DepthViews.jsx:268 (DomainPaper: eyebrow. The app reads this code copy until its B26 batch switches the screen.)",
-        "components/journey/DepthViews.jsx:240 Door (DomainPaper: door)",
-        "components/journey/DepthViews.jsx:258 Lock (DomainPaper: seats_lock)",
-        "components/journey/DepthViews.jsx:281 lockPage (DomainPaper: decade_lock and decade_none)",
-        "components/journey/DepthViews.jsx:282 lockPage (DomainPaper: year_lock and year_none)",
-        "components/journey/DepthViews.jsx:182 (DomainScrolls: read)",
-        "components/journey/DepthViews.jsx:293 (DomainReadingCards, the live page: eyebrow_caps)",
-        "components/journey/DepthViews.jsx:315 (DomainReadingCards: seat_lock)",
-        "components/journey/DepthViews.jsx:318 Lock (DomainReadingCards: seats_lock)",
-        "components/journey/DepthViews.jsx:322 (DomainReadingCards: door, with \" ›\" after it)",
-        "components/journey/DepthViews.jsx:327 (DomainReadingCards: decade_none)",
-        "components/journey/DepthViews.jsx:329 Lock (DomainReadingCards: decade_lock)",
-        "components/journey/DepthViews.jsx:333 (DomainReadingCards: year_none)",
-        "components/journey/DepthViews.jsx:335 Lock (DomainReadingCards: year_lock)",
-        "components/journey/JourneyStage.jsx:1619 (back, the domain view)",
-        "components/journey/JourneyStage.jsx:1674 (back, the domain page)"
-      ]
+      "key": "candidates.frames"
     },
     "flags": [
       "AXIS_CHANGED"
@@ -44,7 +26,7 @@
     "flag_note": {
       "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
     },
-    "notes": "Nine interface sentences with one slot, the domain name. They vary with the page's domain only. B26 S3 (8 December 2026): the words moved into the station, read from the code: 11 units, each a form (back, decade_lock, decade_none, door, eyebrow, eyebrow_caps, read, seat_lock, seats_lock, year_lock, year_none). Every code place that still holds them: source.also. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/journey/DepthViews.jsx (DomainPaper).",
+    "notes": "Nine interface sentences with one slot, the domain name. They vary with the page's domain only. B26 S3 (8 December 2026): the words moved into the station, read from the code: 11 units, each a form (back, decade_lock, decade_none, door, eyebrow, eyebrow_caps, read, seat_lock, seats_lock, year_lock, year_none). Every code place that still holds them: source.also. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/journey/DepthViews.jsx (DomainPaper). B26 G5 (9 December 2026): the screens of J1 and J2 read these words from the content file (the last code places left source.also), so the lock came off.",
     "pages": [
       "guidance.domain.decade",
       "guidance.domain.how",

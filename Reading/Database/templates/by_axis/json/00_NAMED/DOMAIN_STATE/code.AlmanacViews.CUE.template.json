@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.AlmanacViews.CUE, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:a602231e45591342ce1eb781e59a6f0715880840f45bd21152210f55de44277f",
-  "seal_parts": "38b2b41edc78feed0081eea7baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc339671a95d0edcdd0957973fe8248ad1c54aee0bd6c8d51df043ed0ac4685b8b6bec553a6e15db32a06f81d374d511c332b6fa9d7a3c203d6991490f6842c3e65a7b2f04c6e38d3467f9d43ee0c7aa22cd45ffd6c72eeb7c12ec5c5ae2993607a253c66f7d8bd6bdc48518ba3e8a1a514b0144a1b7f79a9aebbf71b128993eb0b6f70c7bbc101ed3d9adc5ac71af0b02bc5e6654a66398ec65c03e1c9972788a",
+  "seal": "sha256:b49b4e01074da6b259c4145022237e21c7a1e84cdb0a5baa8fac0af967dd91fa",
+  "seal_parts": "38b2b41edc78feed0081eea7baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc339671a95d0edcdd0957973fe8248ad1c54aee0bd6c8d51df043ed0ac4685b8b6bec553a6e15db32a06f81d374d511c332b6fa9d7a3c203d6991490f6842c3e66dcc872824b039d867f9d43ee0c7aa2237fed557c72eeb7c12ec5c5ae2993607a253c66fc48518ba46b83df0f94c7ffab7f79a9aebbf71b128993eb0b6f70c7bbc101ed3d9adc5ac71af0b02bc5e6654a66398ec65c03e1c9972788af897076f",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -39,29 +39,26 @@
   },
   "numbers_of_the_map": {
     "cells": 4,
-    "units": 7,
-    "written": 7,
+    "units": 8,
+    "written": 8,
     "to_write": 0,
     "written_and_out_of_reach": 0,
-    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04. Why units are not the plain product: Units 7: one word a state (4), and the three frames of the stroke label, which no state keys (label.part, label.bare, label.read). 3 of the lines sit on a member beside the axis (label): no member of DOMAIN_STATE keys them. The map names each and why (members_beside_axis)."
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04. Why units are not the plain product: Units 8: one word a state (4), and the four frames of the stroke label, which no state keys (label.part, label.bare, label.read, label.year). 4 of the lines sit on a member beside the axis (label): no member of DOMAIN_STATE keys them. The map names each and why (members_beside_axis)."
   },
   "content_lives_today": {
     "words": "The station file Reading/Database/templates/by_axis/json/00_NAMED/DOMAIN_STATE/domain_states.json, key candidates.cue.",
     "source": {
       "kind": "station",
       "path": "00_NAMED/DOMAIN_STATE/domain_states.json",
-      "key": "candidates.cue",
-      "also": [
-        "components/journey/DepthViews.jsx:218 YEAR_CUE (its own copy of the four words, read by a domain page)"
-      ]
+      "key": "candidates.cue"
     }
   },
   "slot_states": {
     "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
   },
   "slot_count": {
-    "slots": 7,
-    "pointer": 7,
+    "slots": 8,
+    "pointer": 8,
     "computed": 0,
     "to_write": 0,
     "unreachable": 0
@@ -74,6 +71,7 @@
     {"slot":"cue.mixed","member":"mixed","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/DOMAIN_STATE/domain_states.json","key":"candidates.cue.mixed"}},
     {"slot":"cue.label.part","member":"label","form":"part","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/DOMAIN_STATE/domain_states.json","key":"candidates.cue.label.part"}},
     {"slot":"cue.label.bare","member":"label","form":"bare","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/DOMAIN_STATE/domain_states.json","key":"candidates.cue.label.bare"}},
-    {"slot":"cue.label.read","member":"label","form":"read","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/DOMAIN_STATE/domain_states.json","key":"candidates.cue.label.read"}}
+    {"slot":"cue.label.read","member":"label","form":"read","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/DOMAIN_STATE/domain_states.json","key":"candidates.cue.label.read"}},
+    {"slot":"cue.label.year","member":"label","form":"year","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/00_NAMED/DOMAIN_STATE/domain_states.json","key":"candidates.cue.label.year"}}
   ]
 }

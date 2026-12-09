@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.DomainsViews.claim, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:5b4bd6145e60a4fa3142b105270bbca834d252c3372bb750845980e04a670d39",
-  "seal_parts": "d8cbfc37dc78feed7073e70bbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc3c263d068a86415f4adc7ed6e8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0f9d4ce189e8961ced5a3cbd74232d87d91a13ed07a3c203d6991490ff519c4c8d57d6d42a2d5f16267f9d43ee0c7aa2276d7497a16c0930a12ec5c5a1d3e22ad4216b99c81c8d9c56db12d769727f2431e0f8817c48518ba8c92a7811b108ef6b7f79a9aebbf71b128993eb0b6f70c7b51b59788f9ba626384c7af1e",
+  "seal": "sha256:700e0dcdeaacd8c1f09fe24bbfd30ab886501c02feea671e4afcd95653ab7d68",
+  "seal_parts": "d8cbfc37dc78feed7073e70bbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc3c263d068a86415f4adc7ed6e8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0cc099b859e8961ced5a3cbd74232d87d91a13ed0998c8e7dc24f3715ab1d0bb5c10c3923eb690060c76fc1a77a3c203d6991490f3b0e5616f7e669bfaef569a267f9d43ee0c7aa2276d7497a16c0930a12ec5c5a1d3e22ad4216b99cc48518ba9eafc1ac740105ecb7f79a9aebbf71b128993eb0b6f70c7b51b59788f9ba626384c7af1e629082efc944d2c0214792f9900b69bd54708bd6db20b34a",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -26,12 +26,18 @@
     "folder": "Reading/Database/templates/by_axis/json/TEMPLATED/"
   },
   "forms": {
-    "count": 3,
+    "count": 9,
     "axis": "PART",
     "names": [
       "part 1",
       "part 2",
-      "part 3"
+      "part 3",
+      "part 4",
+      "part 5",
+      "part 6",
+      "part 7",
+      "part 8",
+      "part 9"
     ]
   },
   "alternates": {
@@ -39,9 +45,9 @@
     "names": []
   },
   "numbers_of_the_map": {
-    "cells": 3,
-    "units": 3,
-    "written": 3,
+    "cells": 9,
+    "units": 9,
+    "written": 9,
     "to_write": 0,
     "written_and_out_of_reach": 0,
     "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
@@ -51,21 +57,15 @@
     "source": {
       "kind": "station",
       "path": "TEMPLATED/tpl_domains.json",
-      "key": "candidates.claim",
-      "also": [
-        "components/journey/DomainsViews.jsx:72 claim (hubClaim: single, pair, even. The app reads this code copy until its B26 batch switches the screen.)",
-        "components/journey/DepthViews.jsx:117 (single and pair in JSX, no full stop, the names in bold)",
-        "components/journey/V5Views.jsx:164 (single and pair, no full stop)",
-        "components/journey/JourneyStage.jsx:598 domains (v5Next.domains: single and pair, no full stop)"
-      ]
+      "key": "candidates.claim"
     }
   },
   "slot_states": {
     "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
   },
   "slot_count": {
-    "slots": 3,
-    "pointer": 3,
+    "slots": 9,
+    "pointer": 9,
     "computed": 0,
     "to_write": 0,
     "unreachable": 0
@@ -74,6 +74,12 @@
   "slots": [
     {"slot":"claim.single","member":"one","form":"single","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json","key":"candidates.claim.single"}},
     {"slot":"claim.pair","member":"one","form":"pair","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json","key":"candidates.claim.pair"}},
-    {"slot":"claim.even","member":"one","form":"even","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json","key":"candidates.claim.even"}}
+    {"slot":"claim.even","member":"one","form":"even","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json","key":"candidates.claim.even"}},
+    {"slot":"claim.rule_each","member":"one","form":"rule_each","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json","key":"candidates.claim.rule_each"}},
+    {"slot":"claim.rule_one","member":"one","form":"rule_one","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json","key":"candidates.claim.rule_one"}},
+    {"slot":"claim.hang_many","member":"one","form":"hang_many","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json","key":"candidates.claim.hang_many"}},
+    {"slot":"claim.hang_one","member":"one","form":"hang_one","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json","key":"candidates.claim.hang_one"}},
+    {"slot":"claim.none_many","member":"one","form":"none_many","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json","key":"candidates.claim.none_many"}},
+    {"slot":"claim.none_one","member":"one","form":"none_one","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json","key":"candidates.claim.none_one"}}
   ]
 }

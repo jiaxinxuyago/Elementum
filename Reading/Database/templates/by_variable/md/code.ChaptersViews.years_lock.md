@@ -19,10 +19,10 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Written | 1 |
 | Missing | 0 |
 | Status | live |
-| Lives today | station: `TEMPLATED/tpl_chapters.json`, key `years_lock`. Also in: components/journey/ChaptersViews.jsx ChaptersPaper lock. components/journey/ChaptersViews.jsx EnergyChaptersPage lock |
+| Lives today | station: `TEMPLATED/tpl_chapters.json`, key `years_lock` |
 | New since the Beta 1 design | yes: the old map did not hold it |
 | Flags | `AXIS_CHANGED`: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. |
-| Notes | Station since 2026-12-08 (B26 S2): TEMPLATED/tpl_chapters.json candidates.years_lock. One sentence, the lock shown to Free and Seeker in place of the year cards. The app builds the same words in code (source.also) until batch J2 of B26 reads them from the content file. |
+| Notes | Station since 2026-12-08 (B26 S2): TEMPLATED/tpl_chapters.json candidates.years_lock. One sentence, the lock shown to Free and Seeker in place of the year cards. The app builds the same words in code (source.also) until batch J2 of B26 reads them from the content file. B26 G5 (9 December 2026): the screens of J1 and J2 read these words from the content file (the last code places left source.also), so the lock came off. |
 
 ## Fields that draw it
 

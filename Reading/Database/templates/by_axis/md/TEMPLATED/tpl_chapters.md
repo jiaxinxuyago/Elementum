@@ -629,13 +629,14 @@
 | `claim.carrying_decade` | You are in your {chapter}, carrying {el}, in {an} {decade_el} decade. |
 | `decade_label.line` | {An} {el} decade · ages {start_age} to {end_age} · from {start_year} |
 | `decade_label.now` | Now · {an} {el} decade · ages {start_age} to {end_age} · from {start_year} |
-| `year_head.head` · read-only: still shown from Elementum_App/src/components/journey/ChaptersViews.jsx, editable once its screen reads the content file | {year}, {an} {el} year |
-| `year_head.now` · read-only: still shown from Elementum_App/src/components/journey/ChaptersViews.jsx, editable once its screen reads the content file | now · {fn} |
-| `year_head.new_decade` · read-only: still shown from Elementum_App/src/components/journey/ChaptersViews.jsx, editable once its screen reads the content file | A new decade begins · {el} |
-| `years_lock` · read-only: still shown from Elementum_App/src/components/journey/ChaptersViews.jsx, editable once its screen reads the content file | {year}, {an} {el} year: what it brings you, and each year to {last_year}. |
+| `year_head.head` | {year}, {an} {el} year |
+| `year_head.now` | now · {fn} |
+| `year_head.new_decade` | A new decade begins · {el} |
+| `years_lock` | {year}, {an} {el} year: what it brings you, and each year to {last_year}. |
 | `brings.now` | {el} is in the decade you are in now |
 | `brings.coming` | {el} arrives with your decade from {year} |
 | `brings.none` | No decade of yours brings {el} |
+| `land_label` | {verb} your {gate} |
 
 ## Ore (retired words, read-only)
 

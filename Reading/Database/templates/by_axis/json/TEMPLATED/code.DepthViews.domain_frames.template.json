@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.DepthViews.domain_frames, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:88f1fee3a958b4b609ae8f3dd4aebd5943bb77b8198fc8a0e4482152aeaf5da2",
-  "seal_parts": "d8ac6624dc78feedc21ed0c8baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccc20b24937807d3564adc7ed6e8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0def17fc59e8961ced5a3cbd74232d87d91a13ed0998c8e7dc24f3715ab1d0bb5c10c3923eb690060c76fc1a70eac9c7c92750d857a3c203d6991490f44dec185bcaf70373a3bbbd667f9d43ee0c7aa2276d7497a74b7d12812ec5c5a1d3e22ad497d16cca007b442174942bec7b0dba222fdf0acb0cad2574591da990c1ecc5e5c7885e6e900a8cae4a52fab982ac7cd634614a7e0c784b127b816752c94a08b0b02eb48c48518baf42e529b0900ff45b7f79a9aebbf71b128993eb0b6f70c7b8eca759e9f142310db9ec4d130e5f8313f37815193adebe51c1c741ab71f844bced7705163c97e5c9b40cd2b",
+  "seal": "sha256:b024542f412943fe1eef5c9b8f66e77cb8c259392586f01566460e3554f4d6d6",
+  "seal_parts": "d8ac6624dc78feedc21ed0c8baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccc20b24937807d3564adc7ed6e8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0def17fc59e8961ced5a3cbd74232d87d91a13ed0998c8e7dc24f3715ab1d0bb5c10c3923eb690060c76fc1a70eac9c7c92750d857a3c203d6991490f44dec185bcaf70373a3bbbd667f9d43ee0c7aa2276d7497a74b7d12812ec5c5a1d3e22ad497d16ccc48518baf42e529b0900ff45b7f79a9aebbf71b128993eb0b6f70c7b8eca759e9f142310db9ec4d130e5f8313f37815193adebe51c1c741ab71f844bced7705163c97e5c9b40cd2b",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -59,25 +59,7 @@
     "source": {
       "kind": "station",
       "path": "TEMPLATED/tpl_domains.json",
-      "key": "candidates.frames",
-      "also": [
-        "components/journey/DepthViews.jsx:268 (DomainPaper: eyebrow. The app reads this code copy until its B26 batch switches the screen.)",
-        "components/journey/DepthViews.jsx:240 Door (DomainPaper: door)",
-        "components/journey/DepthViews.jsx:258 Lock (DomainPaper: seats_lock)",
-        "components/journey/DepthViews.jsx:281 lockPage (DomainPaper: decade_lock and decade_none)",
-        "components/journey/DepthViews.jsx:282 lockPage (DomainPaper: year_lock and year_none)",
-        "components/journey/DepthViews.jsx:182 (DomainScrolls: read)",
-        "components/journey/DepthViews.jsx:293 (DomainReadingCards, the live page: eyebrow_caps)",
-        "components/journey/DepthViews.jsx:315 (DomainReadingCards: seat_lock)",
-        "components/journey/DepthViews.jsx:318 Lock (DomainReadingCards: seats_lock)",
-        "components/journey/DepthViews.jsx:322 (DomainReadingCards: door, with \" ›\" after it)",
-        "components/journey/DepthViews.jsx:327 (DomainReadingCards: decade_none)",
-        "components/journey/DepthViews.jsx:329 Lock (DomainReadingCards: decade_lock)",
-        "components/journey/DepthViews.jsx:333 (DomainReadingCards: year_none)",
-        "components/journey/DepthViews.jsx:335 Lock (DomainReadingCards: year_lock)",
-        "components/journey/JourneyStage.jsx:1619 (back, the domain view)",
-        "components/journey/JourneyStage.jsx:1674 (back, the domain page)"
-      ]
+      "key": "candidates.frames"
     }
   },
   "slot_states": {

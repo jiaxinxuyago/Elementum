@@ -1,17 +1,17 @@
 {
   "note": "Written by Elementum_App/tools/build-data-var-map.mjs on every plain run (and by tools/qa-data-var-map.mjs --write). Its --check fails when the part of this file that comes from the source (source_hash, and each variable with its status and what the map says) is not the source of today, and warns when only what the station and the code hold has moved since. Never hand-edit.",
-  "source_hash": "56c4849a1c688338055d55d4aa8f935bff9568a3561e9c9b3d3127bfa47e2102",
+  "source_hash": "fcb13e2492475f98052613b88aca79ea3a8e3d4e0ce4a7357bd7b2dd5c1a995e",
   "totals": {
-    "station_variables": 295,
-    "counted": 295,
-    "agree": 295,
+    "station_variables": 307,
+    "counted": 307,
+    "agree": 307,
     "differ": 0,
     "unclaimed_families": 0,
     "retired_sets_unclaimed": 0,
-    "cited_lines": 1151,
+    "cited_lines": 1055,
     "cited_lines_stale": 0,
     "cited_files_missing": 0,
-    "cited_lines_moved": 2,
+    "cited_lines_moved": 0,
     "new_axes_with_station_files": 6
   },
   "variables": [
@@ -255,6 +255,17 @@
         "units": 50
       },
       "station_holds": 50,
+      "state": "agrees"
+    },
+    {
+      "variable": "code.EnergyJourney.chart_asks",
+      "status": "live",
+      "map_says": {
+        "written": 1,
+        "unreachable": 0,
+        "units": 1
+      },
+      "station_holds": 1,
       "state": "agrees"
     },
     {
@@ -1468,6 +1479,17 @@
       "state": "agrees"
     },
     {
+      "variable": "tpl_relation_row · aria_tail",
+      "status": "live",
+      "map_says": {
+        "written": 2,
+        "unreachable": 0,
+        "units": 2
+      },
+      "station_holds": 2,
+      "state": "agrees"
+    },
+    {
       "variable": "tpl_rx_ribbon · pattern",
       "status": "live",
       "map_says": {
@@ -2300,6 +2322,28 @@
       "state": "agrees"
     },
     {
+      "variable": "code.BlueprintFigures.row_label",
+      "status": "live",
+      "map_says": {
+        "written": 2,
+        "unreachable": 0,
+        "units": 2
+      },
+      "station_holds": 2,
+      "state": "agrees"
+    },
+    {
+      "variable": "code.BlueprintFigures.CAP",
+      "status": "live",
+      "map_says": {
+        "written": 4,
+        "unreachable": 0,
+        "units": 4
+      },
+      "station_holds": 4,
+      "state": "agrees"
+    },
+    {
       "variable": "MEASURES.function_line",
       "status": "planned",
       "map_says": {
@@ -2553,6 +2597,17 @@
       "state": "agrees"
     },
     {
+      "variable": "code.depthResolve.blueprint_title",
+      "status": "live",
+      "map_says": {
+        "written": 1,
+        "unreachable": 0,
+        "units": 1
+      },
+      "station_holds": 1,
+      "state": "agrees"
+    },
+    {
       "variable": "code.stars.STARS",
       "status": "live",
       "map_says": {
@@ -2572,6 +2627,17 @@
         "units": 40
       },
       "station_holds": 40,
+      "state": "agrees"
+    },
+    {
+      "variable": "code.DomainsViews.life_key",
+      "status": "dormant",
+      "map_says": {
+        "written": 4,
+        "unreachable": 0,
+        "units": 4
+      },
+      "station_holds": 4,
       "state": "agrees"
     },
     {
@@ -2652,6 +2718,17 @@
       "state": "agrees"
     },
     {
+      "variable": "code.journeyData.keep_line",
+      "status": "live",
+      "map_says": {
+        "written": 1,
+        "unreachable": 0,
+        "units": 1
+      },
+      "station_holds": 1,
+      "state": "agrees"
+    },
+    {
       "variable": "code.journeyData.EL_HZ",
       "status": "live",
       "map_says": {
@@ -2677,11 +2754,11 @@
       "variable": "code.DomainsViews.claim",
       "status": "live",
       "map_says": {
-        "written": 3,
+        "written": 9,
         "unreachable": 0,
-        "units": 3
+        "units": 9
       },
-      "station_holds": 3,
+      "station_holds": 9,
       "state": "agrees"
     },
     {
@@ -2693,6 +2770,17 @@
         "units": 5
       },
       "station_holds": 5,
+      "state": "agrees"
+    },
+    {
+      "variable": "code.EnergyJourney.relation_words",
+      "status": "live",
+      "map_says": {
+        "written": 4,
+        "unreachable": 0,
+        "units": 4
+      },
+      "station_holds": 4,
       "state": "agrees"
     },
     {
@@ -2710,11 +2798,11 @@
       "variable": "code.V5Views.AcrossChart",
       "status": "live",
       "map_says": {
-        "written": 9,
+        "written": 13,
         "unreachable": 0,
-        "units": 9
+        "units": 13
       },
-      "station_holds": 9,
+      "station_holds": 13,
       "state": "agrees"
     },
     {
@@ -2806,6 +2894,17 @@
       "state": "agrees"
     },
     {
+      "variable": "code.BlueprintFigures.TIE_WORD",
+      "status": "live",
+      "map_says": {
+        "written": 6,
+        "unreachable": 0,
+        "units": 6
+      },
+      "station_holds": 6,
+      "state": "agrees"
+    },
+    {
       "variable": "code.chaptersResolve.FN_WORD",
       "status": "live",
       "map_says": {
@@ -2858,6 +2957,17 @@
         "units": 6
       },
       "station_holds": 6,
+      "state": "agrees"
+    },
+    {
+      "variable": "code.chaptersResolve.land_label",
+      "status": "live",
+      "map_says": {
+        "written": 1,
+        "unreachable": 0,
+        "units": 1
+      },
+      "station_holds": 1,
       "state": "agrees"
     },
     {
@@ -2971,6 +3081,17 @@
       "state": "agrees"
     },
     {
+      "variable": "code.JourneyStage.decade_clause",
+      "status": "live",
+      "map_says": {
+        "written": 1,
+        "unreachable": 0,
+        "units": 1
+      },
+      "station_holds": 1,
+      "state": "agrees"
+    },
+    {
       "variable": "code.depthResolve.star_where",
       "status": "live",
       "map_says": {
@@ -2990,6 +3111,17 @@
         "units": 1
       },
       "station_holds": 1,
+      "state": "agrees"
+    },
+    {
+      "variable": "code.DepthViews.stars_seeker_lock",
+      "status": "live",
+      "map_says": {
+        "written": 2,
+        "unreachable": 0,
+        "units": 2
+      },
+      "station_holds": 2,
       "state": "agrees"
     },
     {
@@ -3216,11 +3348,11 @@
       "variable": "code.AlmanacViews.CUE",
       "status": "live",
       "map_says": {
-        "written": 7,
+        "written": 8,
         "unreachable": 0,
-        "units": 7
+        "units": 8
       },
-      "station_holds": 7,
+      "station_holds": 8,
       "state": "agrees"
     },
     {
@@ -3348,25 +3480,10 @@
   "unclaimed": [],
   "retired_unclaimed": [],
   "cited_lines": {
-    "cited": 1151,
+    "cited": 1055,
     "stale": [],
     "missing": [],
-    "moved": [
-      {
-        "where": "variable code.AlmanacViews.CODEX_NOTE",
-        "cites": "almanacWords.js:68",
-        "name": "CODEX_ENTRY",
-        "file": "src/components/dashboard/almanac/almanacWords.js",
-        "now": 75
-      },
-      {
-        "where": "variable code.AlmanacViews.CUE",
-        "cites": "almanacWords.js:28",
-        "name": "CUE",
-        "file": "src/components/dashboard/almanac/almanacWords.js",
-        "now": 33
-      }
-    ]
+    "moved": []
   },
   "new_axis_with_station_files": [
     {

@@ -15,14 +15,14 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Axis | `DOMAIN_STATE`: How a period touches a part of life (computed) |
 | Forms | 1 |
 | Alternates | 1 |
-| Units | 7. Units 7: one word a state (4), and the three frames of the stroke label, which no state keys (label.part, label.bare, label.read). |
-| Written | 7 |
+| Units | 8. Units 8: one word a state (4), and the four frames of the stroke label, which no state keys (label.part, label.bare, label.read, label.year). |
+| Written | 8 |
 | Missing | 0 |
 | Status | live |
-| Lives today | station: `00_NAMED/DOMAIN_STATE/domain_states.json`, key `cue`. Also in: components/journey/DepthViews.jsx:218 YEAR_CUE (its own copy of the four words, read by a domain page) |
+| Lives today | station: `00_NAMED/DOMAIN_STATE/domain_states.json`, key `cue` |
 | New since the Beta 1 design | yes: the old map did not hold it |
 | Flags | `SPECIAL_FAMILY`: DOMAIN_STATE: Computed from a period against the chart. |
-| Notes | Four words for the four outcomes of metric.parts_of_life.level. The axis DOMAIN_STATE × 4 is not in the base: builder 2P3 proposes it (vars_needed_3.json, axes_needed) and binds this same id on the day and month pages. The four words are typed in two files. B26 S8 (8 December 2026): the words moved into the station file beside the card of DOMAIN_STATE (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/dashboard/almanac/AlmanacViews.jsx, CUE. B26 G3 (9 December 2026): the Almanac pages read the four words from the content file (almanacWords.js CUE). A domain page still holds its copy. B26 G3 (9 December 2026), the J list: the three frames of the label a screen reader reads on a stroke (label.part, label.bare, label.read), read from AlmanacViews.jsx and AlmanacYearB2.jsx by script, are in the station under candidates.cue.label. The Almanac pages read them from the content file. |
+| Notes | Four words for the four outcomes of metric.parts_of_life.level. The axis DOMAIN_STATE × 4 is not in the base: builder 2P3 proposes it (vars_needed_3.json, axes_needed) and binds this same id on the day and month pages. The four words are typed in two files. B26 S8 (8 December 2026): the words moved into the station file beside the card of DOMAIN_STATE (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/dashboard/almanac/AlmanacViews.jsx, CUE. B26 G3 (9 December 2026): the Almanac pages read the four words from the content file (almanacWords.js CUE). A domain page still holds its copy. B26 G3 (9 December 2026), the J list: the three frames of the label a screen reader reads on a stroke (label.part, label.bare, label.read), read from AlmanacViews.jsx and AlmanacYearB2.jsx by script, are in the station under candidates.cue.label. The Almanac pages read them from the content file. B26 G5 (9 December 2026), the J list: the label of the year row of a domain's measures (label.year, "This year: {cue}, weight {n} of 3"), read from DepthViews.jsx:224 by script, is in the station under candidates.cue.label. DepthViews.jsx reads it from the content file. B26 G5 (9 December 2026): the screens of J1 and J2 read these words from the content file (the last code places left source.also), so the lock came off. |
 
 ## Fields that draw it
 

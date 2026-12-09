@@ -22,9 +22,9 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Flags | none |
 | Part of | `STAR_GATE`, `DOMAIN_GATE`, `FAMILY_GATE_DIRECTION`, `EVENT_KIND_GATE`, `PERIOD_LEAD` |
 
-## Variables homed here (7)
+## Variables homed here (9)
 
-### Text (5)
+### Text (7)
 
 | Variable | Name | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Lives today | Pages that draw it |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -32,7 +32,9 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | [`tpl_almanac · PUSH · punish`](../../../../by_variable/md/tpl_almanac.PUSH.punish.md) | Push line, a punish day | text.template | GATE × 4 | 1 | 1 | 4 | 4 | 0 | live | station: `TEMPLATED/tpl_almanac.json`, key `units["PUSH · punish.day"] and its family` | no page (surface: push) |
 | [`tpl_almanac · TEMPLATED · echo`](../../../../by_variable/md/tpl_almanac.TEMPLATED.echo.md) | Echo line (the month presses the same gate) | text.reading | GATE × 4 | 1 | 1 | 4 | 4 | 0 | live | station: `TEMPLATED/tpl_almanac.json`, key `units["TEMPLATED tpl_almanac · echo.day"] and its family` | almanac.day.sits.open |
 | [`tpl_year · title.land`](../../../../by_variable/md/tpl_year.title.land.md) | Title of a landing section | text.vocab | GATE × 4 | 1 | 1 | 4 | 4 | 0 | live | station: `TEMPLATED/tpl_year.json`, key `units["title.land.day"] and its family` | almanac.year.measures.domain |
-| [`code.positions.GATES`](../../../../by_variable/md/code.positions.GATES.md) | Words of a gate: its name, the name of its chapter, its part of life and its ages, in every spelling the app prints | text.vocab | GATE × 4 | 10 | 1 | 40 | 40 | 0 | live | station: `00_NAMED/GATE/gates.json`, key `gate`. Also in: engine/depth/chartDepth.js:25 GATE_OF (name, the same four words). components/journey/DomainsViews.jsx:23 GATE_NAME (name, the same four words). components/journey/DepthViews.jsx:26 GATE_NAME (chapter_word). components/journey/GuidanceHub.jsx:47 (chapter_word, the same four words in the strip of the four chapters). components/journey/GuidanceHub.jsx:40 (chapter_word, the four words in the regular expression that reads the word out of a chapter name, and Rising when the name holds none). components/journey/ChaptersViews.jsx:145 (chapter_word, the four words in the regular expression that reads the word out of a chapter name). components/journey/ChaptersViews.jsx:208 (chapter_word, the four words in the regular expression that reads the word out of a chapter name). components/journey/DepthViews.jsx:27 GATE_AGES (age_span_dash). components/journey/DepthViews.jsx:29 GATE_AGES_WORDED (age_span_worded). components/journey/ChaptersViews.jsx:211 AGE_SPAN (age_span_head) | guidance.blueprint.pairings, guidance.chapters.board, guidance.chapters.chapter, guidance.chapters.decade, guidance.chapters.gap, guidance.chapters.open and 13 more |
+| [`code.BlueprintFigures.CAP`](../../../../by_variable/md/code.BlueprintFigures.CAP.md) | Caption of each gate on the gates figure (Year, Month, Day, Hour) | text.vocab | GATE × 4 | 1 | 1 | 4 | 4 | 0 | live | station: `00_NAMED/GATE/gates.json`, key `cap` | guidance.blueprint.pairings, guidance.blueprint.seen, guidance.blueprint.structure, guidance.blueprint.unseen |
+| [`code.positions.GATES`](../../../../by_variable/md/code.positions.GATES.md) | Words of a gate: its name, the name of its chapter, its part of life and its ages, in every spelling the app prints | text.vocab | GATE × 4 | 10 | 1 | 40 | 40 | 0 | live | station: `00_NAMED/GATE/gates.json`, key `gate`. Also in: engine/depth/chartDepth.js:25 GATE_OF (name, the same four words) | guidance.blueprint.pairings, guidance.chapters.board, guidance.chapters.chapter, guidance.chapters.decade, guidance.chapters.gap, guidance.chapters.open and 13 more |
+| [`code.DomainsViews.life_key`](../../../../by_variable/md/code.DomainsViews.life_key.md) | The stretch of life of each gate under the older life line (childhood, working prime, home years, late life) | text.vocab | GATE × 4 | 1 | 1 | 4 | 4 | 0 | dormant | station: `00_NAMED/GATE/gates.json`, key `life_key` | no page |
 
 ### Metrics (1)
 
@@ -46,7 +48,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | [`image.life_chapter`](../../../../by_variable/md/image.life_chapter.md) | Life chapter painting | image | GATE × 4 | 1 | 1 | 4 | 4 | 0 | live | picture files: `public/concept-arts/sections/chapter_{gate}.png` | guidance.chapters.chapter, guidance.chapters.gap, guidance.hub |
 
-## New since the Beta 1 design (7)
+## New since the Beta 1 design (9)
 
 No table of the old map (REA_03 as it stood before the Beta 1 design, kept in the archive copy) names these variables.
 
@@ -54,15 +56,17 @@ No table of the old map (REA_03 as it stood before the Beta 1 design, kept in th
 - [`tpl_almanac · PUSH · punish`](../../../../by_variable/md/tpl_almanac.PUSH.punish.md) (text.template, live): Push line, a punish day
 - [`tpl_almanac · TEMPLATED · echo`](../../../../by_variable/md/tpl_almanac.TEMPLATED.echo.md) (text.reading, live): Echo line (the month presses the same gate)
 - [`tpl_year · title.land`](../../../../by_variable/md/tpl_year.title.land.md) (text.vocab, live): Title of a landing section
+- [`code.BlueprintFigures.CAP`](../../../../by_variable/md/code.BlueprintFigures.CAP.md) (text.vocab, live): Caption of each gate on the gates figure (Year, Month, Day, Hour)
 - [`image.life_chapter`](../../../../by_variable/md/image.life_chapter.md) (image, live): Life chapter painting
 - [`code.positions.GATES`](../../../../by_variable/md/code.positions.GATES.md) (text.vocab, live): Words of a gate: its name, the name of its chapter, its part of life and its ages, in every spelling the app prints
+- [`code.DomainsViews.life_key`](../../../../by_variable/md/code.DomainsViews.life_key.md) (text.vocab, dormant): The stretch of life of each gate under the older life line (childhood, working prime, home years, late life)
 - [`metric.period_landing.gates`](../../../../by_variable/md/metric.period_landing.gates.md) (metric, live): Where a period lands on the four gates (a line and a sign to each gate it touches)
 
 ## Obsolete here (0)
 
 None.
 
-## Placeholder templates in this folder (7)
+## Placeholder templates in this folder (9)
 
 One file for each variable whose axis has its folder here. A template holds a slot for every member, form and alternate, and no reading words: a slot points at the place its line lives today, or is empty and waits for a writer. The reading code does not read these files yet. How a template works is in `Reading/Database/README.md`.
 
@@ -72,8 +76,10 @@ One file for each variable whose axis has its folder here. A template holds a sl
 | [`tpl_almanac.PUSH.punish.template.json`](tpl_almanac.PUSH.punish.template.json) | [`tpl_almanac · PUSH · punish`](../../../../by_variable/md/tpl_almanac.PUSH.punish.md) | `GATE` | 4 | 4 | 0 | 0 | 0 |
 | [`tpl_almanac.TEMPLATED.echo.template.json`](tpl_almanac.TEMPLATED.echo.template.json) | [`tpl_almanac · TEMPLATED · echo`](../../../../by_variable/md/tpl_almanac.TEMPLATED.echo.md) | `GATE` | 4 | 4 | 0 | 0 | 0 |
 | [`tpl_year.title.land.template.json`](tpl_year.title.land.template.json) | [`tpl_year · title.land`](../../../../by_variable/md/tpl_year.title.land.md) | `GATE` | 4 | 4 | 0 | 0 | 0 |
+| [`code.BlueprintFigures.CAP.template.json`](code.BlueprintFigures.CAP.template.json) | [`code.BlueprintFigures.CAP`](../../../../by_variable/md/code.BlueprintFigures.CAP.md) | `GATE` | 4 | 4 | 0 | 0 | 0 |
 | [`image.life_chapter.template.json`](image.life_chapter.template.json) | [`image.life_chapter`](../../../../by_variable/md/image.life_chapter.md) | `GATE` | 4 | 4 | 0 | 0 | 0 |
 | [`code.positions.GATES.template.json`](code.positions.GATES.template.json) | [`code.positions.GATES`](../../../../by_variable/md/code.positions.GATES.md) | `GATE` | 40 | 40 | 0 | 0 | 0 |
+| [`code.DomainsViews.life_key.template.json`](code.DomainsViews.life_key.template.json) | [`code.DomainsViews.life_key`](../../../../by_variable/md/code.DomainsViews.life_key.md) | `GATE` | 4 | 4 | 0 | 0 | 0 |
 | [`metric.period_landing.gates.template.json`](metric.period_landing.gates.template.json) | [`metric.period_landing.gates`](../../../../by_variable/md/metric.period_landing.gates.md) | `GATE` | 4 | 0 | 4 | 0 | 0 |
 
 ## Where this card goes next

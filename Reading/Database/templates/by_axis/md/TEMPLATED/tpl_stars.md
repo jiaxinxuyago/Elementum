@@ -308,7 +308,9 @@
 | `star_where.gate_from` | {gate} · {chapter} · from {year} |
 | `star_where.decade` | With your {persona} decade, {start} to {end} |
 | `star_where.decades` | With your {personas} decades, {start} to {end} |
-| `years_lock` · read-only: still shown from Elementum_App/src/components/journey/DepthViews.jsx, editable once its screen reads the content file | The guests your years bring, from {first} to {last}, open with Advisor. |
+| `years_lock` | The guests your years bring, from {first} to {last}, open with Advisor. |
+| `seeker_lock.page` | Every guest’s reading, and the guests your decades bring, open with Seeker. |
+| `seeker_lock.card` | Its full reading opens with Seeker. |
 
 ## Ore (retired words, read-only)
 

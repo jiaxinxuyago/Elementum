@@ -2,7 +2,7 @@
 
 > **A generated companion of [REA_03](REA_03_Reading_Generation_Schema.md), the data variable map.** This file is written whole by `Elementum_App/tools/build-data-var-map.mjs` from `Reading/Database/datamap/pages.json`. Never edit it: change the source and run the tool. REA_03 holds the law, the flags, the totals, the axis catalogue, the variables, the obsolete list and the index of these pages (M5). The pages are a file of their own so that each document stays small enough for github.com to render.
 
-<!-- Made from Reading/Database/datamap/ (source hash 56c4849a1c68). -->
+<!-- Made from Reading/Database/datamap/ (source hash fcb13e249247). -->
 
 139 pages and 1,083 fields, by area, then in the order of the source. A page id names a page template, not a numbered page: a reading whose page count changes with the chart is one template for each kind of page.
 
@@ -625,6 +625,7 @@ Note: This page belongs to the guided Day Master reading, behind the seal in the
 | Energy row: ink dot - image.dot_sign - ELEMENT × 5 | image | Free | singleton |   |
 | Energy row: element mark on the dot - icon.el - ELEMENT × 5 | icon | Free | singleton |   |
 | Energy row: headline - tpl_relation_row · pattern - TEMPLATED × 1 | text.template | Free |   |   |
+| Energy row: headline - tpl_relation_row · aria_tail - TEMPLATED × 1 | text.vocab | Free |   | the tail of the label a screen reader reads on the row (read only by a screen reader) |
 | Energy row: headline - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Free |   | fills the element |
 | Energy row: headline - code.k2.K2_FUNCTIONS - FAMILY × 5 | text.vocab | Free |   | fills the function |
 | Energy row: function mark in the headline - icon.fn - FAMILY × 5 | icon | Free |   |   |
@@ -792,7 +793,7 @@ Fixed, the same for every reader: 2 interface labels, 2 icons, 1 picture, 0 mark
 
 Catalogue page · Free, Seeker, Advisor · 24 fields · component `EnergyTile, FunctionTile`.
 
-**Singletons: the reader's own persistent data (11 fields, 16 rows).**
+**Singletons: the reader's own persistent data (11 fields, 18 rows).**
 
 | Field - Var - Axis × Count | Type | From | Marks | When |
 |---|---|---|---|---|
@@ -807,13 +808,15 @@ Catalogue page · Free, Seeker, Advisor · 24 fields · component `EnergyTile, F
 | Energy tile: element mark on that dot - icon.el - ELEMENT × 5 | icon | Free |   |   |
 | Function tile: function emblem - icon.fn - FAMILY × 5 | icon | Free |   |   |
 | Function tile: function line - tpl_relation_row · pattern - TEMPLATED × 1 | text.template | Free |   |   |
+| Function tile: function line - tpl_relation_row · aria_tail - TEMPLATED × 1 | text.vocab | Free |   | the tail of the label a screen reader reads on the row (read only by a screen reader) |
 | Function tile: function line - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Free |   | fills the element |
 | Function tile: function line - code.k2.K2_FUNCTIONS - FAMILY × 5 | text.vocab | Free |   | fills the function |
 | Function tile: role pill - code.MergedViews.pillOf - POLE × 3 | text.vocab | Free |   |   |
+| Function tile: role pill - code.journeyData.keep_line - TEMPLATED × 1 | text.vocab | Free |   | the line of the energy's character on a Balanced chart |
 | Function tile: role pill - icon.ar - DIRECTION × 2 | icon | Free |   | the arrow up or down |
 | Function tile: role pill - icon.ic-condition - CONDITION × 3 | icon | Free |   | the Keep pill of a Balanced chart draws ic-balanced |
 
-**Every other field (13 fields, 20 rows).**
+**Every other field (13 fields, 22 rows).**
 
 | Field - Var - Axis × Count | Type | From | Marks | When |
 |---|---|---|---|---|
@@ -827,12 +830,14 @@ Catalogue page · Free, Seeker, Advisor · 24 fields · component `EnergyTile, F
 | Energy tile: nature line - tpl_ladder · nature_pair - ELEMENT_PAIR_OTHER × 20 | text.teaser | Free |   | an energy that is not the core, by the core element and this element |
 | Energy tile: nature line - STEM.ladder - STEM × 10 | text.reading | Free |   | the core's own row, self_nature |
 | Energy tile: caption of the mark - code.EnergyJourney.RelationMark - FAMILY × 5 | text.template | Free |   |   |
+| Energy tile: caption of the mark - code.EnergyJourney.relation_words - TEMPLATED × 1 | text.template | Free |   | the caption and label of a mark between two energies neither of which is the core (feeds, shapes), and the label of the core mark (own, own_none) |
 | Energy tile: caption of the mark - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Free |   | fills the element |
 | Function tile: three words - ELEMENT_GOD.fn_reading - ELEMENT·GOD·DIRECTION × 100 | text.vocab | Free |   | the ledger words of the lead god's cell at the energy's pole. Two gods under 60% each blend their ledgers |
 | Function tile: measure name - FUNCTION_METRICS.bars - FUNCTION_MEASURE × 15 | text.vocab | Free |   |   |
 | Function tile: level mark - metric.function_measure.level - FUNCTION_MEASURE × 15 | metric | Free |   |   |
 | Function tile: thread and bead - metric.function_measure.level - FUNCTION_MEASURE × 15 | metric | Free |   |   |
 | Function tile: the two ends of the thread - FUNCTION_METRICS.bars - FUNCTION_MEASURE × 15 | text.vocab | Free |   |   |
+| Function tile: the two ends of the thread - code.EnergyJourney.chart_asks - TEMPLATED × 1 | text.vocab | Free |   | the label of the thread whose two ends are the role words, on the energy page |
 | Function tile: teaser line - ELEMENT_PAIR.function - ELEMENT·PAIR × 25 | text.teaser | Free |   | an energy to release that the chart holds enough of: the opening beat of its advice, "Seek {Element}, the {Function} energy." |
 | Function tile: teaser line - tpl_ladder · try - FAMILY·POLE × 15 | text.reading | Free |   | else the last sentence of the step, by function and role |
 | Function tile: teaser line - tpl_ladder · try_bridged - FAMILY·BRIDGE × 10 | text.reading | Free | SPECIAL_FAMILY | else the last sentence of the bridged step |
@@ -997,6 +1002,7 @@ Reading page · Free, Seeker, Advisor · 11 fields · component `EnergyPages`.
 | Nature card: the energy's ink dot in the mark - image.dot_sign - ELEMENT × 5 | image | Free | singleton |   |
 | Nature card: element mark on that dot - icon.el - ELEMENT × 5 | icon | Free | singleton |   |
 | Nature card: caption of the mark - code.EnergyJourney.RelationMark - FAMILY × 5 | text.template | Free |   |   |
+| Nature card: caption of the mark - code.EnergyJourney.relation_words - TEMPLATED × 1 | text.template | Free |   | the caption and label of a mark between two energies neither of which is the core (feeds, shapes), and the label of the core mark (own, own_none) |
 | Nature card: caption of the mark - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Free |   | fills the element |
 | Nature line - tpl_ladder · nature_pair - ELEMENT_PAIR_OTHER × 20 | text.reading | Free |   | an energy that is not the core, by the core element and this element |
 | Nature line - STEM.ladder - STEM × 10 | text.reading | Free |   | the core's own row, self_nature |
@@ -1102,6 +1108,7 @@ Reading page · Free, Seeker, Advisor · 24 fields · component `EnergySheet`.
 | Card: the energy's ink dot in the mark - image.dot_sign - ELEMENT × 5 | image | Free | singleton |   |
 | Card: element mark on that dot - icon.el - ELEMENT × 5 | icon | Free | singleton |   |
 | Card: caption of the mark - code.EnergyJourney.RelationMark - FAMILY × 5 | text.template | Free |   |   |
+| Card: caption of the mark - code.EnergyJourney.relation_words - TEMPLATED × 1 | text.template | Free |   | the caption and label of a mark between two energies neither of which is the core (feeds, shapes), and the label of the core mark (own, own_none) |
 | Card: caption of the mark - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Free |   | fills the element |
 | Card: function mark - icon.fn - FAMILY × 5 | icon | Free | singleton |   |
 | Card: function name - code.k2.K2_FUNCTIONS - FAMILY × 5 | text.vocab | Free | singleton |   |
@@ -1138,12 +1145,13 @@ Fixed, the same for every reader: 12 interface labels, 5 icons, 0 pictures, 0 ma
 
 Reading page · Free, Seeker, Advisor · 4 fields · component `BlueprintPage`.
 
-| Field - Var - Axis × Count | Type | From | Marks |
-|---|---|---|---|
-| Opening painting - image.dm_painting - STEM × 10 | image | Free | singleton |
-| Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Advisor |   |
-| Structure name - code.chartDepth.STRUCTURE_NAME - STRUCTURE × 11 | text.vocab | Free | singleton |
-| Structure reading - tpl_depth · STRUCTURE · reading - STRUCTURE × 11 | text.reading | Advisor, locked for Free and Seeker |   |
+| Field - Var - Axis × Count | Type | From | Marks | When |
+|---|---|---|---|---|
+| Opening painting - image.dm_painting - STEM × 10 | image | Free | singleton |   |
+| Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Advisor |   |   |
+| Structure name - code.chartDepth.STRUCTURE_NAME - STRUCTURE × 11 | text.vocab | Free | singleton |   |
+| Structure name - code.depthResolve.blueprint_title - TEMPLATED × 1 | text.template | Free | singleton | the frame of the title: the article and the dot before the Chinese name |
+| Structure reading - tpl_depth · STRUCTURE · reading - STRUCTURE × 11 | text.reading | Advisor, locked for Free and Seeker |   |   |
 
 Fixed, the same for every reader: 20 interface labels, 4 icons, 1 picture, 0 marks.
 
@@ -1157,7 +1165,9 @@ Reading page · Advisor · 10 fields · component `BlueprintPage`.
 |---|---|---|---|---|
 | Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Advisor |   |   |
 | Ties figure: a line for each bond between gates - metric.blueprint_figures.marks - CHART × 1 | metric | Advisor |   |   |
+| Ties figure: a line for each bond between gates - code.BlueprintFigures.CAP - GATE × 4 | text.vocab | Advisor |   | the caption of each gate column (over the stems, or under the branches on the ties figure) |
 | Ties figure: sign of each tie - code.BlueprintFigures.TIE_ZH - BOND × 6 | text.vocab | Advisor |   |   |
+| Ties figure: sign of each tie - code.BlueprintFigures.TIE_WORD - BOND × 6 | text.vocab | Advisor |   | the title over the sign of each tie |
 | Ties figure: element ink dots - image.dot_sign - ELEMENT × 5 | image | Advisor | singleton |   |
 | Ties figure: element ink dots - icon.el - ELEMENT × 5 | icon | Advisor | singleton |   |
 | Ties figure: branch signs - derived.birth_chart - no axis | derived | Advisor | singleton |   |
@@ -1235,15 +1245,17 @@ Fixed, the same for every reader: 9 interface labels, 4 icons, 1 picture, 0 mark
 
 Reading page · Advisor · 6 fields · component `BlueprintPage`.
 
-| Field - Var - Axis × Count | Type | From | Marks |
-|---|---|---|---|
-| Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Advisor |   |
-| Gates figure: which cells are lit and marked - metric.blueprint_figures.marks - CHART × 1 | metric | Advisor |   |
-| Gates figure: element ink dots - image.dot_sign - ELEMENT × 5 | image | Advisor | singleton |
-| Gates figure: element ink dots - icon.el - ELEMENT × 5 | icon | Advisor | singleton |
-| Gates figure: stem and branch signs - derived.birth_chart - no axis | derived | Advisor | singleton |
-| Seen: persona label - GOD.persona_name - GOD × 10 | text.vocab | Advisor |   |
-| Seen: line - tpl_depth · GOD · seen - GOD·SEEN_KIND × 20 | text.reading | Advisor |   |
+| Field - Var - Axis × Count | Type | From | Marks | When |
+|---|---|---|---|---|
+| Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Advisor |   |   |
+| Gates figure: which cells are lit and marked - metric.blueprint_figures.marks - CHART × 1 | metric | Advisor |   |   |
+| Gates figure: which cells are lit and marked - code.BlueprintFigures.row_label - TEMPLATED × 1 | text.vocab | Advisor |   | the labels of the row of stems and the row of branches |
+| Gates figure: which cells are lit and marked - code.BlueprintFigures.CAP - GATE × 4 | text.vocab | Advisor |   | the caption of each gate column (over the stems, or under the branches on the ties figure) |
+| Gates figure: element ink dots - image.dot_sign - ELEMENT × 5 | image | Advisor | singleton |   |
+| Gates figure: element ink dots - icon.el - ELEMENT × 5 | icon | Advisor | singleton |   |
+| Gates figure: stem and branch signs - derived.birth_chart - no axis | derived | Advisor | singleton |   |
+| Seen: persona label - GOD.persona_name - GOD × 10 | text.vocab | Advisor |   |   |
+| Seen: line - tpl_depth · GOD · seen - GOD·SEEN_KIND × 20 | text.reading | Advisor |   |   |
 
 Fixed, the same for every reader: 13 interface labels, 2 icons, 1 picture, 0 marks.
 
@@ -1257,6 +1269,8 @@ Reading page · Advisor · 8 fields · component `BlueprintPage`.
 |---|---|---|---|---|
 | Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Advisor |   |   |
 | Gates figure: which cells are lit and marked - metric.blueprint_figures.marks - CHART × 1 | metric | Advisor |   |   |
+| Gates figure: which cells are lit and marked - code.BlueprintFigures.row_label - TEMPLATED × 1 | text.vocab | Advisor |   | the labels of the row of stems and the row of branches |
+| Gates figure: which cells are lit and marked - code.BlueprintFigures.CAP - GATE × 4 | text.vocab | Advisor |   | the caption of each gate column (over the stems, or under the branches on the ties figure) |
 | Gates figure: element ink dots - image.dot_sign - ELEMENT × 5 | image | Advisor | singleton |   |
 | Gates figure: element ink dots - icon.el - ELEMENT × 5 | icon | Advisor | singleton |   |
 | Gates figure: stem and branch signs - derived.birth_chart - no axis | derived | Advisor | singleton |   |
@@ -1282,16 +1296,18 @@ Fixed, the same for every reader: 16 interface labels, 2 icons, 1 picture, 0 mar
 
 Reading page · Advisor · 7 fields · component `BlueprintPage`.
 
-| Field - Var - Axis × Count | Type | From | Marks |
-|---|---|---|---|
-| Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Advisor |   |
-| Gates figure: which cells are lit and marked - metric.blueprint_figures.marks - CHART × 1 | metric | Advisor |   |
-| Gates figure: element ink dots - image.dot_sign - ELEMENT × 5 | image | Advisor | singleton |
-| Gates figure: element ink dots - icon.el - ELEMENT × 5 | icon | Advisor | singleton |
-| Gates figure: stem and branch signs - derived.birth_chart - no axis | derived | Advisor | singleton |
-| Unseen: persona label - GOD.persona_name - GOD × 10 | text.vocab | Advisor |   |
-| Unseen: line - tpl_depth · GOD · seen - GOD·SEEN_KIND × 20 | text.reading | Advisor |   |
-| Seen and unseen closing line - tpl_depth · TEMPLATED · seen - TEMPLATED × 1 | text.reading | Advisor |   |
+| Field - Var - Axis × Count | Type | From | Marks | When |
+|---|---|---|---|---|
+| Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Advisor |   |   |
+| Gates figure: which cells are lit and marked - metric.blueprint_figures.marks - CHART × 1 | metric | Advisor |   |   |
+| Gates figure: which cells are lit and marked - code.BlueprintFigures.row_label - TEMPLATED × 1 | text.vocab | Advisor |   | the labels of the row of stems and the row of branches |
+| Gates figure: which cells are lit and marked - code.BlueprintFigures.CAP - GATE × 4 | text.vocab | Advisor |   | the caption of each gate column (over the stems, or under the branches on the ties figure) |
+| Gates figure: element ink dots - image.dot_sign - ELEMENT × 5 | image | Advisor | singleton |   |
+| Gates figure: element ink dots - icon.el - ELEMENT × 5 | icon | Advisor | singleton |   |
+| Gates figure: stem and branch signs - derived.birth_chart - no axis | derived | Advisor | singleton |   |
+| Unseen: persona label - GOD.persona_name - GOD × 10 | text.vocab | Advisor |   |   |
+| Unseen: line - tpl_depth · GOD · seen - GOD·SEEN_KIND × 20 | text.reading | Advisor |   |   |
+| Seen and unseen closing line - tpl_depth · TEMPLATED · seen - TEMPLATED × 1 | text.reading | Advisor |   |   |
 
 Fixed, the same for every reader: 13 interface labels, 2 icons, 1 picture, 0 marks.
 
@@ -1446,6 +1462,7 @@ Note: FitPages (paperFit.jsx) lays the chapters into pages that fit the screen, 
 | Year card: energy line - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Advisor, locked for Free and Seeker |   | fills the slot for {el} |
 | Year card: landing line - tpl_chapters · TEMPLATED · land - EVENT_KIND·GATE × 24 | text.reading | Advisor, locked for Free and Seeker | SPECIAL_FAMILY |   |
 | Year card: landing label - code.chaptersResolve.LAND_VERB - EVENT_KIND × 6 | text.vocab | Advisor, locked for Free and Seeker | SPECIAL_FAMILY |   |
+| Year card: landing label - code.chaptersResolve.land_label - TEMPLATED × 1 | text.template | Advisor, locked for Free and Seeker |   | the frame of the landing label |
 | Year card: landing label - code.positions.GATES - GATE × 4 | text.vocab | Advisor, locked for Free and Seeker |   | the gate name |
 | Seek: element and function - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Seeker, locked for Free | singleton |   |
 | Seek: element and function - code.k2.K2_FUNCTIONS - FAMILY × 5 | text.vocab | Seeker, locked for Free | singleton |   |
@@ -1606,6 +1623,7 @@ Note: FitPages (paperFit.jsx) lays the chapters into pages that fit the screen, 
 | Years of this decade: ink dot - icon.el - ELEMENT × 5 | icon | Advisor |   |   |
 | Years of this decade: lift arrows - metric.lift.step - TIME_SPAN × 5 | metric | Advisor | SPECIAL_FAMILY |   |
 | Year card: landing label - code.chaptersResolve.LAND_VERB - EVENT_KIND × 6 | text.vocab | Advisor | SPECIAL_FAMILY |   |
+| Year card: landing label - code.chaptersResolve.land_label - TEMPLATED × 1 | text.template | Advisor |   | the frame of the landing label |
 | Year card: landing label - code.positions.GATES - GATE × 4 | text.vocab | Advisor |   | the gate name |
 | Year card: energy line - tpl_chapters · ENERGY · year - FAMILY·ENERGY_STATE × 17 | text.reading | Advisor | NEW_AXIS, SPECIAL_FAMILY |   |
 | Year card: energy line - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Advisor |   | fills the slot for {el} |
@@ -1818,7 +1836,7 @@ Note: A catalogue: eight painted scrolls side by side, one in view at a time. Th
 | Scroll: seat pips - derived.birth_chart - no axis | derived | Free |   | the seats that rule this domain |
 | Scroll: seat pips - derived.element_colour - ELEMENT × 5 | derived | Free |   | each pip in its seat's element colour |
 
-**Every other field (6 fields, 8 rows).**
+**Every other field (6 fields, 9 rows).**
 
 | Field - Var - Axis × Count | Type | From | Marks | When |
 |---|---|---|---|---|
@@ -1829,6 +1847,7 @@ Note: A catalogue: eight painted scrolls side by side, one in view at a time. Th
 | Scroll: read button - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Free |   | fills the slot {domain} |
 | Index of the eight domains - icon.dom - DOMAIN × 8 | icon | Free |   |   |
 | Next card: headline of Your life chapters - code.JourneyStage.v5Next - TEMPLATED × 1 | text.template | Free |   |   |
+| Next card: headline of Your life chapters - code.JourneyStage.decade_clause - TEMPLATED × 1 | text.template | Free |   | the decade after the chapter, where the line names it (the album tile, the older beats) |
 | Next card: headline of Your life chapters - code.positions.GATES - GATE × 4 | text.vocab | Free |   | the chapter name |
 
 Fixed, the same for every reader: 14 interface labels, 2 icons, 2 pictures, 0 marks.
@@ -1841,7 +1860,7 @@ Catalogue page · Free, Seeker, Advisor · 8 fields · component `GuidanceHub`.
 
 Note: A catalogue: the handscroll with four scenes (Domains, Life Chapters, Stars, Blueprint), and the desk under it with the Mentor and the Codex. The Mentor row shows a lock and "Advisor" to Free and Seeker.
 
-**Singletons: the reader's own persistent data (8 fields, 17 rows).**
+**Singletons: the reader's own persistent data (8 fields, 20 rows).**
 
 | Field - Var - Axis × Count | Type | From | Marks | When |
 |---|---|---|---|---|
@@ -1850,6 +1869,7 @@ Note: A catalogue: the handscroll with four scenes (Domains, Life Chapters, Star
 | Scene painting - image.star_family - STAR_FAMILY × 8 | image | Free | SPECIAL_FAMILY | Stars: the painting of the first guest's family |
 | Scene painting - image.dm_painting - STEM × 10 | image | Free |   | Blueprint: the Day Master's first painting |
 | Blueprint scene: structure name in Chinese - code.chartDepth.STRUCTURE_NAME - STRUCTURE × 11 | text.vocab | Free |   |   |
+| Blueprint scene: structure name in Chinese - code.depthResolve.blueprint_title - TEMPLATED × 1 | text.template | Free |   | the frame of the title: the article and the dot before the Chinese name |
 | Day Master seal - image.stem_seal - STEM × 10 | image | Free |   |   |
 | Stars scene: first guests and how many more - code.stars.STARS - STAR × 19 | text.vocab | Free |   |   |
 | Stars scene: first guests and how many more - metric.star_count.number - CHART × 1 | metric | Free |   | "and {n} more" |
@@ -1857,11 +1877,13 @@ Note: A catalogue: the handscroll with four scenes (Domains, Life Chapters, Star
 | Domains scene: marks of the heaviest domains - icon.dom - DOMAIN × 8 | icon | Free |   |   |
 | Life Chapters scene: the chapter you are in - code.positions.GATES - GATE × 4 | text.vocab | Free |   |   |
 | Scene headline - code.JourneyStage.v5Next - TEMPLATED × 1 | text.teaser | Free |   | Life Chapters: You are in your {chapter} |
+| Scene headline - code.JourneyStage.decade_clause - TEMPLATED × 1 | text.template | Free |   | the decade after the chapter, where the line names it (the album tile, the older beats) |
 | Scene headline - code.DomainsViews.claim - TEMPLATED × 1 | text.template | Free |   | Domains: which parts of life carry the most weight |
 | Scene headline - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Free |   | Domains: the one or two domain names |
 | Scene headline - code.positions.GATES - GATE × 4 | text.vocab | Free |   | Life Chapters: the chapter name |
 | Scene headline - code.depthResolve.stars_claim - TEMPLATED × 1 | text.template | Free |   | Stars |
 | Scene headline - code.chartDepth.STRUCTURE_NAME - STRUCTURE × 11 | text.vocab | Free |   | Blueprint: "A {name} structure" |
+| Scene headline - code.depthResolve.blueprint_title - TEMPLATED × 1 | text.template | Free |   | the frame of the title: the article and the dot before the Chinese name |
 
 Fixed, the same for every reader: 24 interface labels, 4 icons, 3 pictures, 0 marks.
 
@@ -1905,8 +1927,10 @@ Note: Free and Seeker: the last page when the locks do not fit under the last gu
 |---|---|---|---|---|
 | Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Free |   |   |
 | Lock line of the guests your years bring - code.DepthViews.stars_years_lock - TEMPLATED × 1 | text.template | Free |   |   |
+| Lock line of the guests your years bring - code.DepthViews.stars_seeker_lock - TEMPLATED × 1 | text.vocab | Free |   | the Seeker lock of the page, and the lock line on a guest card |
 | Lock line of the guests your years bring - derived.date - no axis | derived | Free |   | the first and the last year |
 | Next card: headline of Your energy blueprint - code.chartDepth.STRUCTURE_NAME - STRUCTURE × 11 | text.vocab | Free |   |   |
+| Next card: headline of Your energy blueprint - code.depthResolve.blueprint_title - TEMPLATED × 1 | text.template | Free |   | the frame of the title: the article and the dot before the Chinese name |
 
 Fixed, the same for every reader: 9 interface labels, 3 icons, 2 pictures, 0 marks.
 
@@ -1963,13 +1987,14 @@ Reading page · Advisor · 5 fields · component `StarsPage`.
 
 Note: Advisor: the guests this year and the next four bring.
 
-| Field - Var - Axis × Count | Type | From | Marks |
-|---|---|---|---|
-| Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Advisor |   |
-| Year guest: the years it visits - derived.date - no axis | derived | Advisor |   |
-| Year guest: name and Chinese name - code.stars.STARS - STAR × 19 | text.vocab | Advisor |   |
-| Year guest: reading - tpl_stars · STAR · arriving - STAR × 19 (18 to write) | text.reading | Advisor |   |
-| Next card: headline of Your energy blueprint - code.chartDepth.STRUCTURE_NAME - STRUCTURE × 11 | text.vocab | Advisor |   |
+| Field - Var - Axis × Count | Type | From | Marks | When |
+|---|---|---|---|---|
+| Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Advisor |   |   |
+| Year guest: the years it visits - derived.date - no axis | derived | Advisor |   |   |
+| Year guest: name and Chinese name - code.stars.STARS - STAR × 19 | text.vocab | Advisor |   |   |
+| Year guest: reading - tpl_stars · STAR · arriving - STAR × 19 (18 to write) | text.reading | Advisor |   |   |
+| Next card: headline of Your energy blueprint - code.chartDepth.STRUCTURE_NAME - STRUCTURE × 11 | text.vocab | Advisor |   |   |
+| Next card: headline of Your energy blueprint - code.depthResolve.blueprint_title - TEMPLATED × 1 | text.template | Advisor |   | the frame of the title: the article and the dot before the Chinese name |
 
 Fixed, the same for every reader: 8 interface labels, 3 icons, 2 pictures, 0 marks.
 

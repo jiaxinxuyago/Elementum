@@ -29,7 +29,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | [`code.CodexScreen.ENTRIES`](../../../../by_variable/md/code.CodexScreen.ENTRIES.md) | Codex entry (title, sign, body) | text.reading | CODEX_ENTRY × 8 | 5 | 1 | 40 | 40 | 0 | live | station: `00_NAMED/CODEX_ENTRY/codex.json`, key `entries` | codex.entry, codex.hub |
 | [`code.CodexScreen.ref`](../../../../by_variable/md/code.CodexScreen.ref.md) | Codex entry: the line "In your chart" | text.template | CODEX_ENTRY × 8 (7 to write) | 2 | 1 | 12 | 12 | 0 | live | station: `00_NAMED/CODEX_ENTRY/codex.json`, key `ref` | codex.entry, codex.hub |
-| [`code.AlmanacViews.CODEX_NOTE`](../../../../by_variable/md/code.AlmanacViews.CODEX_NOTE.md) | Topic line of the Codex door behind a reading | text.vocab | CODEX_ENTRY × 8 (3 to write) | 1 | 1 | 7 | 7 | 0 | live | station: `00_NAMED/CODEX_ENTRY/codex.json`, key `almanac_note`. Also in: components/journey/DepthViews.jsx:59 (door.label: the label of the Codex door, typed at the door of the Blueprint) | almanac.day.sits.behind, almanac.month.sits.behind |
+| [`code.AlmanacViews.CODEX_NOTE`](../../../../by_variable/md/code.AlmanacViews.CODEX_NOTE.md) | Topic line of the Codex door behind a reading | text.vocab | CODEX_ENTRY × 8 (3 to write) | 1 | 1 | 7 | 7 | 0 | live | station: `00_NAMED/CODEX_ENTRY/codex.json`, key `almanac_note` | almanac.day.sits.behind, almanac.month.sits.behind |
 
 ## New since the Beta 1 design (3)
 

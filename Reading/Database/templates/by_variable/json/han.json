@@ -25,13 +25,12 @@
           "path": "ELEMENT/*.json",
           "key": "candidates.han",
           "also": [
-            "components/journey/EnergyJourney.jsx:25 HAN",
-            "components/journey/RunSequence.jsx:73 HAN"
+            "components/dashboard/ElementalDrawScreen.jsx:24 ELEMENT_HANZI (the five signs typed, printed as the glyph of the deck, lines 107 and 116. The Daily Draw: no B26 batch owns the file.)"
           ]
         },
         "flags": [],
         "flag_note": {},
-        "notes": "One id for the character of an element wherever a page prints it. The five characters are typed in three tables. The two pages that draw them read their own copies (HAN), not this table. B26 G2 (9 December 2026): journeyData.js reads the content file through the loader, so its place has left source.also. Code places in other files are left, so the lock stays until their batches switch them.",
+        "notes": "One id for the character of an element wherever a page prints it. The five characters are typed in three tables. The two pages that draw them read their own copies (HAN), not this table. B26 G2 (9 December 2026): journeyData.js reads the content file through the loader, so its place has left source.also. Code places in other files are left, so the lock stays until their batches switch them. B26 G5 (9 December 2026): the J1 and J2 screens and the resolvers read these words from the content file, and their places left source.also. A search of the whole of src (work/29/G5/scripts/copies-left.mjs) found the printed copies now in source.also, outside the G5 files, so the lock stays.",
         "pages": [
           "reading.dm.core",
           "reading.energy"

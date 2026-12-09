@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.DepthViews.seatHead, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:b68d44b7bfe82d996fc37b7d9ad013fe3ad0ec100b6e5b6a7d7d3c8cdab7a12a",
-  "seal_parts": "bc845142dc78feed703fda3cbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc04203edb928954c84adc7ed6e8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0f9d4ce189e8961ced5a3cbd74232d87d91a13ed07a3c203d6991490ff519c4c8d57d6d42a2d5f16267f9d43ee0c7aa2276d7497ac6333a3d12ec5c5a1d3e22ada53b7e735d18f63924d76d91c48518ba8c92a7811b108ef6b7f79a9aebbf71b128993eb0b6f70c7b81edeff5b7c08357db64802e",
+  "seal": "sha256:b8a974773ed8b5c3ae270a467a6d1847377740c79b9217face0e44761d92ba7d",
+  "seal_parts": "bc845142dc78feed703fda3cbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc04203edb928954c84adc7ed6e8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0f9d4ce189e8961ced5a3cbd74232d87d91a13ed07a3c203d6991490ff519c4c8d57d6d42a2d5f16267f9d43ee0c7aa2276d7497ac6333a3d12ec5c5a1d3e22ada53b7e73c48518ba8c92a7811b108ef6b7f79a9aebbf71b128993eb0b6f70c7b81edeff5b7c08357db64802e",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -51,11 +51,7 @@
     "source": {
       "kind": "station",
       "path": "TEMPLATED/tpl_domains.json",
-      "key": "candidates.seat_head",
-      "also": [
-        "components/journey/DepthViews.jsx:236 seatHead (DomainPaper: one, many, none. The app reads this code copy until its B26 batch switches the screen.)",
-        "components/journey/DepthViews.jsx:307 (DomainReadingCards, the live page: one, many, in JSX)"
-      ]
+      "key": "candidates.seat_head"
     }
   },
   "slot_states": {

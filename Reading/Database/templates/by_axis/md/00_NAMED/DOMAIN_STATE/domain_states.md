@@ -16,10 +16,11 @@
 
 | Key | Words |
 |---|---|
-| `cue.quiet` · read-only: still shown from Elementum_App/src/components/journey/DepthViews.jsx, editable once its screen reads the content file | Quiet |
-| `cue.open` · read-only: still shown from Elementum_App/src/components/journey/DepthViews.jsx, editable once its screen reads the content file | Open |
-| `cue.tested` · read-only: still shown from Elementum_App/src/components/journey/DepthViews.jsx, editable once its screen reads the content file | Tested |
-| `cue.mixed` · read-only: still shown from Elementum_App/src/components/journey/DepthViews.jsx, editable once its screen reads the content file | Mixed |
-| `cue.label.part` · read-only: still shown from Elementum_App/src/components/journey/DepthViews.jsx, editable once its screen reads the content file | {domain}: {cue}, weight {n} of 3 |
-| `cue.label.bare` · read-only: still shown from Elementum_App/src/components/journey/DepthViews.jsx, editable once its screen reads the content file | {cue}, weight {n} of 3 |
-| `cue.label.read` · read-only: still shown from Elementum_App/src/components/journey/DepthViews.jsx, editable once its screen reads the content file | . Read it |
+| `cue.quiet` | Quiet |
+| `cue.open` | Open |
+| `cue.tested` | Tested |
+| `cue.mixed` | Mixed |
+| `cue.label.part` | {domain}: {cue}, weight {n} of 3 |
+| `cue.label.bare` | {cue}, weight {n} of 3 |
+| `cue.label.read` | . Read it |
+| `cue.label.year` | This year: {cue}, weight {n} of 3 |

@@ -23,10 +23,7 @@
         "source": {
           "kind": "station",
           "path": "FAMILY/*.json",
-          "key": "candidates.relation_mark",
-          "also": [
-            "components/journey/EnergyJourney.jsx:193 said (the caption, and the core form at line 189. A mark between two energies that are not the core keeps its words in JSX. The app reads this code copy until its B26 batch switches the screen.)"
-          ]
+          "key": "candidates.relation_mark"
         },
         "flags": [
           "AXIS_CHANGED"
@@ -34,7 +31,7 @@
         "flag_note": {
           "AXIS_CHANGED": "FAMILY: REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces. The code keys them five ways (K2_FUNCTIONS, FAMILY_FN, RELATION_LABELS, FN_OF_FAMILY, the chartDepth FAMILY map) and every page of the new design draws them as the five functions."
         },
-        "notes": "Five forms, one a relation. Slot: one element name. The census note that names tpl_cycle_line relation_labels as its source is not what the code reads (disputes_1.md).",
+        "notes": "Five forms, one a relation. Slot: one element name. The census note that names tpl_cycle_line relation_labels as its source is not what the code reads (disputes_1.md). B26 G5 (9 December 2026): the screens of J1 and J2 read these words from the content file (the last code places left source.also), so the lock came off.",
         "pages": [
           "reading.energy",
           "reading.energy.own.nature",

@@ -574,6 +574,9 @@
 | `when.now_later` | this decade and a later one |
 | `when.next_later` | your next decade and later ones |
 | `when.now_next_later` | this decade and the ones after it |
+| `figure_rows.stems` | in plain view |
+| `figure_rows.branches` | inside |
+| `blueprint_title` | {An} {name} · {zh} |
 
 ## Ore (retired words, read-only)
 

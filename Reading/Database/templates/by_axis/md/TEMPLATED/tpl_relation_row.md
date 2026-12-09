@@ -17,7 +17,9 @@
 
 | Key | Words |
 |---|---|
-| `pattern` · read-only: still shown from Elementum_App/src/components/journey/LadderViews.jsx, Elementum_App/src/components/journey/RunSequence.jsx, Elementum_App/src/components/journey/EnergyJourney.jsx, Elementum_App/src/components/journey/FunctionReading.jsx, Elementum_App/src/components/journey/MergedViews.jsx, Elementum_App/src/components/reading/ReadingDayMasterCard.jsx, Elementum_App/src/components/journey/JourneyStage.jsx, editable once its screen reads the content file | {El} is your {Fn} |
+| `pattern` · read-only: still shown from Elementum_App/src/components/reading/ReadingDayMasterCard.jsx, editable once its screen reads the content file | {El} is your {Fn} |
+| `aria_tail.open_page` | . Open its page |
+| `aria_tail.read_meaning` | . Read what it means in you |
 
 ## Ore (retired words, read-only)
 

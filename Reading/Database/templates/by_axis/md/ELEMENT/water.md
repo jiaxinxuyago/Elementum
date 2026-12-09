@@ -18,8 +18,8 @@
 |---|---|
 | `energy_tile_hook` · read-only | Where your edge learns to flow. |
 | `energy_tile_tag` · read-only | Flow · the descent |
-| `han` · read-only: still shown from Elementum_App/src/components/journey/EnergyJourney.jsx, Elementum_App/src/components/journey/RunSequence.jsx, editable once its screen reads the content file | 水 |
-| `name` · read-only: still shown from Elementum_App/src/components/reading/depthResolve.js, Elementum_App/src/components/reading/chaptersResolve.js, Elementum_App/src/components/journey/BlueprintFigures.jsx, Elementum_App/src/components/journey/EnergyJourney.jsx, editable once its screen reads the content file | Water |
+| `han` · read-only: still shown from Elementum_App/src/components/dashboard/ElementalDrawScreen.jsx, editable once its screen reads the content file | 水 |
+| `name` · read-only: still shown from Elementum_App/src/components/dashboard/CodexScreen.jsx, Elementum_App/src/components/dashboard/ElementalDrawScreen.jsx, editable once its screen reads the content file | Water |
 | `best_hours[0].time` | 5–7 AM |
 | `best_hours[0].line` | Quiet planning |
 | `best_hours[1].time` | 9–11 PM |

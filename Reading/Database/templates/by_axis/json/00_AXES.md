@@ -44,14 +44,14 @@ A new axis with no folder has its card under `00_NEW_AXES/`, in one of three fol
 | `POLE` Grow, release, keep | 3 | primitive | NAMED in REA_01 | 4 | `TEMPLATED/tpl_year.json`, `00_NAMED/POLE/poles.json` | [00_NAMED/POLE/](00_NAMED/POLE/README.md) |
 | `DIRECTION` Grow or release | 2 | primitive | NAMED in REA_01 | 1 | the icon set | [00_NAMED/DIRECTION/](00_NAMED/DIRECTION/README.md) |
 | `VOLUME` How much of an energy | 5 | primitive | NAMED in REA_01 | 1 | `TEMPLATED/tpl_now_line.json` | [00_NAMED/VOLUME/](00_NAMED/VOLUME/README.md) |
-| `GATE` The four gates (life chapters) | 4 | primitive | NAMED in REA_01 | 7 | `TEMPLATED/tpl_almanac.json`, `TEMPLATED/tpl_year.json`, picture files, `00_NAMED/GATE/gates.json`, the engine (computed) | [00_NAMED/GATE/](00_NAMED/GATE/README.md) |
+| `GATE` The four gates (life chapters) | 4 | primitive | NAMED in REA_01 | 9 | `TEMPLATED/tpl_almanac.json`, `TEMPLATED/tpl_year.json`, `00_NAMED/GATE/gates.json`, picture files, the engine (computed) | [00_NAMED/GATE/](00_NAMED/GATE/README.md) |
 | `DOMAIN` The eight parts of life | 8 | primitive | NAMED in REA_01 | 12 | `TEMPLATED/tpl_domains.json`, `TEMPLATED/tpl_year.json`, the engine (computed), the icon set, picture files, `00_NAMED/DOMAIN/domains.json`, code | [00_NAMED/DOMAIN/](00_NAMED/DOMAIN/README.md) |
 | `STAR` The nineteen stars | 19 | primitive | NAMED in REA_01 | 8 | `TEMPLATED/tpl_stars.json`, `TEMPLATED/tpl_year.json`, `00_NAMED/STAR/stars.json` | [00_NAMED/STAR/](00_NAMED/STAR/README.md) |
 | `STAR_KIND` Helping and testing stars | 2 | primitive | NAMED in REA_01 | 1 | `TEMPLATED/tpl_stars.json` | [00_NAMED/STAR_KIND/](00_NAMED/STAR_KIND/README.md) |
 | `STAR_FAMILY` The painting families of the stars | 8 | primitive | NAMED in REA_01 | 1 | picture files | [00_NAMED/STAR_FAMILY/](00_NAMED/STAR_FAMILY/README.md) |
 | `STRUCTURE` The eleven structures | 11 | primitive | NAMED in REA_01 | 2 | `TEMPLATED/tpl_depth.json`, `00_NAMED/STRUCTURE/structures.json` | [00_NAMED/STRUCTURE/](00_NAMED/STRUCTURE/README.md) |
 | `STRUCTURE_STATUS` Formed, strained, broken | 3 | primitive | NAMED in REA_01 | 1 | `00_NAMED/STRUCTURE_STATUS/structure_status.json` | [00_NAMED/STRUCTURE_STATUS/](00_NAMED/STRUCTURE_STATUS/README.md) |
-| `BOND` The bonds between branches | 6 | primitive | NAMED in REA_01 | 2 | `00_NAMED/BOND/bonds.json` | [00_NAMED/BOND/](00_NAMED/BOND/README.md) |
+| `BOND` The bonds between branches | 6 | primitive | NAMED in REA_01 | 3 | `00_NAMED/BOND/bonds.json` | [00_NAMED/BOND/](00_NAMED/BOND/README.md) |
 | `LIFE_STAGE` The twelve life stages | 12 | primitive | NAMED in REA_01 | 1 | `00_NAMED/LIFE_STAGE/life_stages.json` | [00_NAMED/LIFE_STAGE/](00_NAMED/LIFE_STAGE/README.md) |
 | `HEXAGRAM` The sixty-four hexagrams | 64 | computed | NAMED in REA_01 | 4 | `TEMPLATED/tpl_year.json`, the engine (computed), `00_NAMED/HEXAGRAM/hexagrams.json` | [00_NAMED/HEXAGRAM/](00_NAMED/HEXAGRAM/README.md) |
 | `ELEMENT_PAIR_OTHER` Two different elements, in order | 20 | compound | NAMED in REA_01 | 1 | `TEMPLATED/tpl_ladder.json` | [00_NAMED/ELEMENT_PAIR_OTHER/](00_NAMED/ELEMENT_PAIR_OTHER/README.md) |
@@ -153,14 +153,14 @@ A new axis with no folder has its card under `00_NEW_AXES/`, in one of three fol
 | 12 | `ROLE` | The role of an energy | 5 | primitive | NEW, part or set | 0 |   | [00_NEW_AXES/3_PART_ONLY/ROLE/](00_NEW_AXES/3_PART_ONLY/ROLE/README.md) |
 | 13 | `VOLUME` | How much of an energy | 5 | primitive | NAMED in REA_01 | 1 |   | [00_NAMED/VOLUME/](00_NAMED/VOLUME/README.md) |
 | 14 | `POSITION` | The seven seats | 7 | primitive | EXISTS, held in POSITION | 1 |   | [POSITION/](POSITION/README.md) |
-| 15 | `GATE` | The four gates (life chapters) | 4 | primitive | NAMED in REA_01 | 7 |   | [00_NAMED/GATE/](00_NAMED/GATE/README.md) |
+| 15 | `GATE` | The four gates (life chapters) | 4 | primitive | NAMED in REA_01 | 9 |   | [00_NAMED/GATE/](00_NAMED/GATE/README.md) |
 | 16 | `DOMAIN` | The eight parts of life | 8 | primitive | NAMED in REA_01 | 12 | AXIS_CHANGED | [00_NAMED/DOMAIN/](00_NAMED/DOMAIN/README.md) |
 | 17 | `STAR` | The nineteen stars | 19 | primitive | NAMED in REA_01 | 8 |   | [00_NAMED/STAR/](00_NAMED/STAR/README.md) |
 | 18 | `STAR_KIND` | Helping and testing stars | 2 | primitive | NAMED in REA_01 | 1 |   | [00_NAMED/STAR_KIND/](00_NAMED/STAR_KIND/README.md) |
 | 19 | `STAR_FAMILY` | The painting families of the stars | 8 | primitive | NAMED in REA_01 | 1 | SPECIAL_FAMILY | [00_NAMED/STAR_FAMILY/](00_NAMED/STAR_FAMILY/README.md) |
 | 20 | `STRUCTURE` | The eleven structures | 11 | primitive | NAMED in REA_01 | 2 |   | [00_NAMED/STRUCTURE/](00_NAMED/STRUCTURE/README.md) |
 | 21 | `STRUCTURE_STATUS` | Formed, strained, broken | 3 | primitive | NAMED in REA_01 | 1 |   | [00_NAMED/STRUCTURE_STATUS/](00_NAMED/STRUCTURE_STATUS/README.md) |
-| 22 | `BOND` | The bonds between branches | 6 | primitive | NAMED in REA_01 | 2 |   | [00_NAMED/BOND/](00_NAMED/BOND/README.md) |
+| 22 | `BOND` | The bonds between branches | 6 | primitive | NAMED in REA_01 | 3 |   | [00_NAMED/BOND/](00_NAMED/BOND/README.md) |
 | 23 | `TG_PAIRING` | The nine pairings of gods | 9 | primitive | EXISTS | 4 | AXIS_CHANGED | [TG_PATTERN/](TG_PATTERN/README.md) |
 | 24 | `LIFE_STAGE` | The twelve life stages | 12 | primitive | NAMED in REA_01 | 1 |   | [00_NAMED/LIFE_STAGE/](00_NAMED/LIFE_STAGE/README.md) |
 | 25 | `TRIGRAM` | The eight trigrams | 8 | primitive | NEW, part or set | 0 |   | [00_NEW_AXES/3_PART_ONLY/TRIGRAM/](00_NEW_AXES/3_PART_ONLY/TRIGRAM/README.md) |
@@ -256,7 +256,7 @@ A new axis with no folder has its card under `00_NEW_AXES/`, in one of three fol
 | 115 | `PART` | The parts of one reading | 0 | form | named, no folder | 0 |   | no card |
 | 116 | `TIER` | The three tiers | 3 | form | named, no folder | 0 |   | no card |
 | 117 | `ALTERNATE` | Alternates a, b and c | 3 | alternate | named, no folder | 0 |   | no card |
-| 118 | `TEMPLATED` | Written once | 1 | primitive | EXISTS | 77 | AXIS_CHANGED | [TEMPLATED/](TEMPLATED/README.md) |
+| 118 | `TEMPLATED` | Written once | 1 | primitive | EXISTS | 86 | AXIS_CHANGED | [TEMPLATED/](TEMPLATED/README.md) |
 | 119 | `CHART` | The whole chart | 1 | primitive | NAMED in REA_01 | 7 |   | [00_NAMED/CHART/](00_NAMED/CHART/README.md) |
 | 120 | `PAIR` | The pair of charts | 1 | pair | NAMED in REA_01 | 2 | SPECIAL_FAMILY | [00_NAMED/PAIR/](00_NAMED/PAIR/README.md) |
 | 121 | `NONE` | No class | 0 | primitive | named, no folder | 12 |   | no card |
@@ -338,14 +338,14 @@ Every variable has one placeholder template, a JSON file named after the variabl
 | 12 | `ROLE` | primitive | `00_NEW_AXES/3_PART_ONLY/ROLE/` | listed (5) | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 13 | `VOLUME` | primitive | `00_NAMED/VOLUME/` | listed (5) | 1 | 1 | 5 | 5 | 0 | 0 | 0 |
 | 14 | `POSITION` | primitive | `POSITION/` | listed (7) | 1 | 1 | 70 | 70 | 0 | 0 | 0 |
-| 15 | `GATE` | primitive | `00_NAMED/GATE/` | listed (4) | 7 | 7 | 64 | 60 | 4 | 0 | 0 |
+| 15 | `GATE` | primitive | `00_NAMED/GATE/` | listed (4) | 9 | 9 | 72 | 68 | 4 | 0 | 0 |
 | 16 | `DOMAIN` | primitive | `00_NAMED/DOMAIN/` | listed (8) | 12 | 12 | 112 | 74 | 16 | 0 | 22 |
 | 17 | `STAR` | primitive | `00_NAMED/STAR/` | listed (19) | 8 | 8 | 228 | 214 | 0 | 0 | 14 |
 | 18 | `STAR_KIND` | primitive | `00_NAMED/STAR_KIND/` | listed (2) | 1 | 1 | 4 | 4 | 0 | 0 | 0 |
 | 19 | `STAR_FAMILY` | primitive | `00_NAMED/STAR_FAMILY/` | listed (8) | 1 | 1 | 8 | 8 | 0 | 0 | 0 |
 | 20 | `STRUCTURE` | primitive | `00_NAMED/STRUCTURE/` | listed (11) | 2 | 2 | 33 | 33 | 0 | 0 | 0 |
 | 21 | `STRUCTURE_STATUS` | primitive | `00_NAMED/STRUCTURE_STATUS/` | listed (3) | 1 | 1 | 3 | 3 | 0 | 0 | 0 |
-| 22 | `BOND` | primitive | `00_NAMED/BOND/` | listed (6) | 2 | 2 | 24 | 19 | 0 | 0 | 5 |
+| 22 | `BOND` | primitive | `00_NAMED/BOND/` | listed (6) | 3 | 3 | 30 | 25 | 0 | 0 | 5 |
 | 23 | `TG_PAIRING` | primitive | `TG_PATTERN/` | listed (9) | 4 | 4 | 36 | 36 | 0 | 0 | 0 |
 | 24 | `LIFE_STAGE` | primitive | `00_NAMED/LIFE_STAGE/` | listed (12) | 1 | 1 | 12 | 12 | 0 | 0 | 0 |
 | 25 | `TRIGRAM` | primitive | `00_NEW_AXES/3_PART_ONLY/TRIGRAM/` | listed (8) | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -405,7 +405,7 @@ Every variable has one placeholder template, a JSON file named after the variabl
 | 79 | `MEET_KIND` | computed | `00_NAMED/MEET_KIND/` | listed (4) | 4 | 4 | 16 | 16 | 0 | 0 | 0 |
 | 80 | `TURN_KIND` | computed | `00_NEW_AXES/3_PART_ONLY/TURN_KIND/` | listed (3) | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 81 | `TURN_KIND_POLE` | computed | `00_NAMED/TURN_KIND_POLE/` | listed (9) | 2 | 2 | 18 | 18 | 0 | 0 | 0 |
-| 82 | `DOMAIN_STATE` | computed | `00_NAMED/DOMAIN_STATE/` | listed (4) | 1 | 1 | 7 | 7 | 0 | 0 | 0 |
+| 82 | `DOMAIN_STATE` | computed | `00_NAMED/DOMAIN_STATE/` | listed (4) | 1 | 1 | 8 | 8 | 0 | 0 | 0 |
 | 83 | `EVENT_KIND` | computed | `00_NAMED/EVENT_KIND/` | listed (6) | 2 | 2 | 18 | 14 | 0 | 0 | 4 |
 | 84 | `EVENT_KIND_GATE` | computed | `00_NAMED/EVENT_KIND_GATE/` | listed (24) | 6 | 6 | 288 | 189 | 0 | 0 | 99 |
 | 85 | `LANDING` | computed | `00_NAMED/LANDING/` | listed (25) | 2 | 2 | 125 | 75 | 0 | 50 | 0 |
@@ -441,7 +441,7 @@ Every variable has one placeholder template, a JSON file named after the variabl
 | 115 | `PART` | form | none: a form, not a class | not listed: named on each variable | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 116 | `TIER` | form | none: a form, not a class | listed (3) | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 117 | `ALTERNATE` | alternate | none: an alternate, not a class | listed (3) | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 118 | `TEMPLATED` | primitive | `TEMPLATED/` | listed (1) | 77 | 77 | 227 | 227 | 0 | 0 | 0 |
+| 118 | `TEMPLATED` | primitive | `TEMPLATED/` | listed (1) | 86 | 86 | 252 | 252 | 0 | 0 | 0 |
 | 119 | `CHART` | primitive | `00_NAMED/CHART/` | listed (1) | 7 | 7 | 8 | 0 | 8 | 0 | 0 |
 | 120 | `PAIR` | pair | `00_NAMED/PAIR/` | listed (1) | 2 | 2 | 2 | 0 | 2 | 0 | 0 |
 | 121 | `NONE` | primitive | none: no axis. Its 12 templates are in `00_NO_AXIS/`, which is not an axis folder | no members: it ranges over no class | 12 | 12 | 12 | 0 | 12 | 0 | 0 |
@@ -449,11 +449,11 @@ Every variable has one placeholder template, a JSON file named after the variabl
 
 | Total | Axes | Templates | Slots | Pointed at | Worked out | To write | Unreachable |
 |---|---|---|---|---|---|---|---|
-| Every live axis | 122 | 361 | 11,462 | 8,966 | 756 | 596 | 831 |
+| Every live axis | 122 | 373 | 11,502 | 9,006 | 756 | 596 | 831 |
 
-## 8. Every template (361)
+## 8. Every template (373)
 
-One row a variable, in the order of the map. 361 templates list their slots by member. 0 list them by station key, because the keys of the station do not spell the members of the axis (the last column says so).
+One row a variable, in the order of the map. 373 templates list their slots by member. 0 list them by station key, because the keys of the station do not spell the members of the axis (the last column says so).
 
 | Variable | Type | Axis | Template | Slots | Pointed at | Worked out | To write | Unreachable | Slots listed |
 |---|---|---|---|---|---|---|---|---|---|
@@ -479,6 +479,7 @@ One row a variable, in the order of the map. 361 templates list their slots by m
 | `ELEMENT_PAIR.story` | text.reading | `ELEMENT_PAIR` | [ELEMENT_PAIR.story.template.json](ELEMENT_PAIR/ELEMENT_PAIR.story.template.json) | 25 | 25 | 0 | 0 | 0 | by member |
 | `ELEMENT_PAIR.story_yin` | text.reading | `ELEMENT_PAIR` | [ELEMENT_PAIR.story_yin.template.json](ELEMENT_PAIR/ELEMENT_PAIR.story_yin.template.json) | 25 | 25 | 0 | 0 | 0 | by member |
 | `FUNCTION_METRICS.bars` | text.vocab | `FUNCTION_MEASURE` | [FUNCTION_METRICS.bars.template.json](FUNCTION_METRICS/FUNCTION_METRICS.bars.template.json) | 60 | 50 | 0 | 0 | 10 | by member |
+| `code.EnergyJourney.chart_asks` | text.vocab | `TEMPLATED` | [code.EnergyJourney.chart_asks.template.json](TEMPLATED/code.EnergyJourney.chart_asks.template.json) | 1 | 1 | 0 | 0 | 0 | by member |
 | `GOD.persona_name` | text.vocab | `GOD` | [GOD.persona_name.template.json](GOD/GOD.persona_name.template.json) | 10 | 10 | 0 | 0 | 0 | by member |
 | `GOD.adj_catalyst` | text.vocab | `GOD` | [GOD.adj_catalyst.template.json](GOD/GOD.adj_catalyst.template.json) | 30 | 30 | 0 | 0 | 0 | by member |
 | `GOD.adj_friction` | text.vocab | `GOD` | [GOD.adj_friction.template.json](GOD/GOD.adj_friction.template.json) | 30 | 30 | 0 | 0 | 0 | by member |
@@ -589,6 +590,7 @@ One row a variable, in the order of the map. 361 templates list their slots by m
 | `tpl_now_line · core` | text.reading | `CONDITION` | [tpl_now_line.core.template.json](CONDITION/tpl_now_line.core.template.json) | 3 | 3 | 0 | 0 | 0 | by member |
 | `tpl_now_line · volume_clause` | text.reading | `VOLUME` | [tpl_now_line.volume_clause.template.json](00_NAMED/VOLUME/tpl_now_line.volume_clause.template.json) | 5 | 5 | 0 | 0 | 0 | by member |
 | `tpl_relation_row · pattern` | text.template | `TEMPLATED` | [tpl_relation_row.pattern.template.json](TEMPLATED/tpl_relation_row.pattern.template.json) | 1 | 1 | 0 | 0 | 0 | by member |
+| `tpl_relation_row · aria_tail` | text.vocab | `TEMPLATED` | [tpl_relation_row.aria_tail.template.json](TEMPLATED/tpl_relation_row.aria_tail.template.json) | 2 | 2 | 0 | 0 | 0 | by member |
 | `tpl_rx_ribbon · pattern` | text.template | `TEMPLATED` | [tpl_rx_ribbon.pattern.template.json](TEMPLATED/tpl_rx_ribbon.pattern.template.json) | 1 | 1 | 0 | 0 | 0 | by member |
 | `tpl_rx_ribbon · clauses` | text.template | `TEMPLATED` | [tpl_rx_ribbon.clauses.template.json](TEMPLATED/tpl_rx_ribbon.clauses.template.json) | 2 | 2 | 0 | 0 | 0 | by member |
 | `tpl_stars · STAR · arriving` | text.reading | `STAR` | [tpl_stars.STAR.arriving.template.json](00_NAMED/STAR/tpl_stars.STAR.arriving.template.json) | 57 | 54 | 0 | 0 | 3 | by member |
@@ -674,6 +676,8 @@ One row a variable, in the order of the map. 361 templates list their slots by m
 | `metric.star_count.number` | metric | `CHART` | [metric.star_count.number.template.json](00_NAMED/CHART/metric.star_count.number.template.json) | 1 | 0 | 1 | 0 | 0 | by member |
 | `metric.decade_strip.position` | metric | `CHART` | [metric.decade_strip.position.template.json](00_NAMED/CHART/metric.decade_strip.position.template.json) | 1 | 0 | 1 | 0 | 0 | by member |
 | `metric.blueprint_figures.marks` | metric | `CHART` | [metric.blueprint_figures.marks.template.json](00_NAMED/CHART/metric.blueprint_figures.marks.template.json) | 1 | 0 | 1 | 0 | 0 | by member |
+| `code.BlueprintFigures.row_label` | text.vocab | `TEMPLATED` | [code.BlueprintFigures.row_label.template.json](TEMPLATED/code.BlueprintFigures.row_label.template.json) | 2 | 2 | 0 | 0 | 0 | by member |
+| `code.BlueprintFigures.CAP` | text.vocab | `GATE` | [code.BlueprintFigures.CAP.template.json](00_NAMED/GATE/code.BlueprintFigures.CAP.template.json) | 4 | 4 | 0 | 0 | 0 | by member |
 | `metric.year_hexagram.reader` | metric | `HEXAGRAM` | [metric.year_hexagram.reader.template.json](00_NAMED/HEXAGRAM/metric.year_hexagram.reader.template.json) | 384 | 0 | 384 | 0 | 0 | by member |
 | `metric.year_hexagram.world` | metric | `WORLD_YEAR` | [metric.year_hexagram.world.template.json](00_NEW_AXES/1_TO_WRITE/WORLD_YEAR/metric.year_hexagram.world.template.json) | 9 | 0 | 9 | 0 | 0 | by member |
 | `derived.birth_chart` | derived | `NONE` | [derived.birth_chart.template.json](00_NO_AXIS/derived.birth_chart.template.json) | 1 | 0 | 1 | 0 | 0 | no axis |
@@ -723,8 +727,10 @@ One row a variable, in the order of the map. 361 templates list their slots by m
 | `code.compatMetrics.TIE_WORD` | text.vocab | `TIE` | [code.compatMetrics.TIE_WORD.template.json](00_NAMED/TIE/code.compatMetrics.TIE_WORD.template.json) | 14 | 14 | 0 | 0 | 0 | by member |
 | `code.MetricBars.stand_words` | text.template | `LEVEL` | [code.MetricBars.stand_words.template.json](00_NAMED/LEVEL/code.MetricBars.stand_words.template.json) | 14 | 14 | 0 | 0 | 0 | by member |
 | `code.chartDepth.STRUCTURE_NAME` | text.vocab | `STRUCTURE` | [code.chartDepth.STRUCTURE_NAME.template.json](00_NAMED/STRUCTURE/code.chartDepth.STRUCTURE_NAME.template.json) | 22 | 22 | 0 | 0 | 0 | by member |
+| `code.depthResolve.blueprint_title` | text.template | `TEMPLATED` | [code.depthResolve.blueprint_title.template.json](TEMPLATED/code.depthResolve.blueprint_title.template.json) | 1 | 1 | 0 | 0 | 0 | by member |
 | `code.stars.STARS` | text.vocab | `STAR` | [code.stars.STARS.template.json](00_NAMED/STAR/code.stars.STARS.template.json) | 38 | 38 | 0 | 0 | 0 | by member |
 | `code.positions.GATES` | text.vocab | `GATE` | [code.positions.GATES.template.json](00_NAMED/GATE/code.positions.GATES.template.json) | 40 | 40 | 0 | 0 | 0 | by member |
+| `code.DomainsViews.life_key` | text.vocab | `GATE` | [code.DomainsViews.life_key.template.json](00_NAMED/GATE/code.DomainsViews.life_key.template.json) | 4 | 4 | 0 | 0 | 0 | by member |
 | `code.depthResolve.stars_claim` | text.template | `TEMPLATED` | [code.depthResolve.stars_claim.template.json](TEMPLATED/code.depthResolve.stars_claim.template.json) | 4 | 4 | 0 | 0 | 0 | by member |
 | `code.chaptersResolve.claim` | text.template | `TEMPLATED` | [code.chaptersResolve.claim.template.json](TEMPLATED/code.chaptersResolve.claim.template.json) | 4 | 4 | 0 | 0 | 0 | by member |
 | `code.dailyGuidance.RELATIONS` | text.reading | `FAMILY` | [code.dailyGuidance.RELATIONS.template.json](FAMILY/code.dailyGuidance.RELATIONS.template.json) | 45 | 45 | 0 | 0 | 0 | by member |
@@ -737,14 +743,16 @@ One row a variable, in the order of the map. 361 templates list their slots by m
 | `derived.dm_name` | derived | `STEM` | [derived.dm_name.template.json](STEM/derived.dm_name.template.json) | 10 | 0 | 10 | 0 | 0 | by member |
 | `derived.dm_strength_tests` | derived | `NONE` | [derived.dm_strength_tests.template.json](00_NO_AXIS/derived.dm_strength_tests.template.json) | 1 | 0 | 1 | 0 | 0 | no axis |
 | `code.MergedViews.pillOf` | text.vocab | `POLE` | [code.MergedViews.pillOf.template.json](00_NAMED/POLE/code.MergedViews.pillOf.template.json) | 6 | 6 | 0 | 0 | 0 | by member |
+| `code.journeyData.keep_line` | text.vocab | `TEMPLATED` | [code.journeyData.keep_line.template.json](TEMPLATED/code.journeyData.keep_line.template.json) | 1 | 1 | 0 | 0 | 0 | by member |
 | `code.journeyData.EL_HZ` | text.vocab | `ELEMENT` | [code.journeyData.EL_HZ.template.json](ELEMENT/code.journeyData.EL_HZ.template.json) | 5 | 5 | 0 | 0 | 0 | by member |
 | `metric.intake_spend.percent` | metric | `CHART` | [metric.intake_spend.percent.template.json](00_NAMED/CHART/metric.intake_spend.percent.template.json) | 2 | 0 | 2 | 0 | 0 | by member |
 | `code.RunSequence.body_mind_line` | text.template | `TEMPLATED` | [code.RunSequence.body_mind_line.template.json](TEMPLATED/code.RunSequence.body_mind_line.template.json) | 1 | 1 | 0 | 0 | 0 | by member |
-| `code.DomainsViews.claim` | text.template | `TEMPLATED` | [code.DomainsViews.claim.template.json](TEMPLATED/code.DomainsViews.claim.template.json) | 3 | 3 | 0 | 0 | 0 | by member |
+| `code.DomainsViews.claim` | text.template | `TEMPLATED` | [code.DomainsViews.claim.template.json](TEMPLATED/code.DomainsViews.claim.template.json) | 9 | 9 | 0 | 0 | 0 | by member |
 | `metric.relation.family` | metric | `ELEMENT` | [metric.relation.family.template.json](ELEMENT/metric.relation.family.template.json) | 5 | 0 | 5 | 0 | 0 | by member |
 | `code.EnergyJourney.RelationMark` | text.template | `FAMILY` | [code.EnergyJourney.RelationMark.template.json](FAMILY/code.EnergyJourney.RelationMark.template.json) | 5 | 5 | 0 | 0 | 0 | by member |
+| `code.EnergyJourney.relation_words` | text.template | `TEMPLATED` | [code.EnergyJourney.relation_words.template.json](TEMPLATED/code.EnergyJourney.relation_words.template.json) | 4 | 4 | 0 | 0 | 0 | by member |
 | `code.journeyData.mechTitle` | text.template | `TEMPLATED` | [code.journeyData.mechTitle.template.json](TEMPLATED/code.journeyData.mechTitle.template.json) | 2 | 2 | 0 | 0 | 0 | by member |
-| `code.V5Views.AcrossChart` | text.template | `TEMPLATED` | [code.V5Views.AcrossChart.template.json](TEMPLATED/code.V5Views.AcrossChart.template.json) | 9 | 9 | 0 | 0 | 0 | by member |
+| `code.V5Views.AcrossChart` | text.template | `TEMPLATED` | [code.V5Views.AcrossChart.template.json](TEMPLATED/code.V5Views.AcrossChart.template.json) | 13 | 13 | 0 | 0 | 0 | by member |
 | `derived.reader_progress` | derived | `NONE` | [derived.reader_progress.template.json](00_NO_AXIS/derived.reader_progress.template.json) | 1 | 0 | 1 | 0 | 0 | no axis |
 | `code.archetypeSchema.ELEMENTS` | text.vocab | `ELEMENT` | [code.archetypeSchema.ELEMENTS.template.json](ELEMENT/code.archetypeSchema.ELEMENTS.template.json) | 5 | 5 | 0 | 0 | 0 | by member |
 | `code.positions.DOMAIN_TAXONOMY` | text.vocab | `DOMAIN` | [code.positions.DOMAIN_TAXONOMY.template.json](00_NAMED/DOMAIN/code.positions.DOMAIN_TAXONOMY.template.json) | 8 | 8 | 0 | 0 | 0 | by member |
@@ -755,6 +763,7 @@ One row a variable, in the order of the map. 361 templates list their slots by m
 | `derived.season_cell` | derived | `STEM_MONTH` | [derived.season_cell.template.json](00_NAMED/STEM_MONTH/derived.season_cell.template.json) | 120 | 0 | 120 | 0 | 0 | by member |
 | `code.depthResolve.bond_label` | text.template | `BOND` | [code.depthResolve.bond_label.template.json](00_NAMED/BOND/code.depthResolve.bond_label.template.json) | 18 | 13 | 0 | 0 | 5 | by member |
 | `code.BlueprintFigures.TIE_ZH` | text.vocab | `BOND` | [code.BlueprintFigures.TIE_ZH.template.json](00_NAMED/BOND/code.BlueprintFigures.TIE_ZH.template.json) | 6 | 6 | 0 | 0 | 0 | by member |
+| `code.BlueprintFigures.TIE_WORD` | text.vocab | `BOND` | [code.BlueprintFigures.TIE_WORD.template.json](00_NAMED/BOND/code.BlueprintFigures.TIE_WORD.template.json) | 6 | 6 | 0 | 0 | 0 | by member |
 | `derived.age` | derived | `NONE` | [derived.age.template.json](00_NO_AXIS/derived.age.template.json) | 1 | 0 | 1 | 0 | 0 | no axis |
 | `derived.date` | derived | `NONE` | [derived.date.template.json](00_NO_AXIS/derived.date.template.json) | 1 | 0 | 1 | 0 | 0 | no axis |
 | `code.chaptersResolve.FN_WORD` | text.vocab | `FAMILY` | [code.chaptersResolve.FN_WORD.template.json](FAMILY/code.chaptersResolve.FN_WORD.template.json) | 5 | 5 | 0 | 0 | 0 | by member |
@@ -762,6 +771,7 @@ One row a variable, in the order of the map. 361 templates list their slots by m
 | `code.ChaptersViews.year_head` | text.template | `TEMPLATED` | [code.ChaptersViews.year_head.template.json](TEMPLATED/code.ChaptersViews.year_head.template.json) | 3 | 3 | 0 | 0 | 0 | by member |
 | `code.ChaptersViews.years_lock` | text.template | `TEMPLATED` | [code.ChaptersViews.years_lock.template.json](TEMPLATED/code.ChaptersViews.years_lock.template.json) | 1 | 1 | 0 | 0 | 0 | by member |
 | `code.chaptersResolve.LAND_VERB` | text.vocab | `EVENT_KIND` | [code.chaptersResolve.LAND_VERB.template.json](00_NAMED/EVENT_KIND/code.chaptersResolve.LAND_VERB.template.json) | 6 | 6 | 0 | 0 | 0 | by member |
+| `code.chaptersResolve.land_label` | text.template | `TEMPLATED` | [code.chaptersResolve.land_label.template.json](TEMPLATED/code.chaptersResolve.land_label.template.json) | 1 | 1 | 0 | 0 | 0 | by member |
 | `code.chaptersResolve.brings` | text.template | `TEMPLATED` | [code.chaptersResolve.brings.template.json](TEMPLATED/code.chaptersResolve.brings.template.json) | 3 | 3 | 0 | 0 | 0 | by member |
 | `metric.chapter_board.weight` | metric | `DOMAIN` | [metric.chapter_board.weight.template.json](00_NAMED/DOMAIN/metric.chapter_board.weight.template.json) | 8 | 0 | 8 | 0 | 0 | by member |
 | `code.depthResolve.domain_intro` | text.template | `TEMPLATED` | [code.depthResolve.domain_intro.template.json](TEMPLATED/code.depthResolve.domain_intro.template.json) | 9 | 9 | 0 | 0 | 0 | by member |
@@ -773,8 +783,10 @@ One row a variable, in the order of the map. 361 templates list their slots by m
 | `code.domainsResolve.OWN` | text.vocab | `DOMAIN` | [code.domainsResolve.OWN.template.json](00_NAMED/DOMAIN/code.domainsResolve.OWN.template.json) | 8 | 8 | 0 | 0 | 0 | by member |
 | `code.DepthViews.domain_frames` | text.template | `TEMPLATED` | [code.DepthViews.domain_frames.template.json](TEMPLATED/code.DepthViews.domain_frames.template.json) | 11 | 11 | 0 | 0 | 0 | by member |
 | `code.JourneyStage.v5Next` | text.template | `TEMPLATED` | [code.JourneyStage.v5Next.template.json](TEMPLATED/code.JourneyStage.v5Next.template.json) | 1 | 1 | 0 | 0 | 0 | by member |
+| `code.JourneyStage.decade_clause` | text.template | `TEMPLATED` | [code.JourneyStage.decade_clause.template.json](TEMPLATED/code.JourneyStage.decade_clause.template.json) | 1 | 1 | 0 | 0 | 0 | by member |
 | `code.depthResolve.star_where` | text.template | `TEMPLATED` | [code.depthResolve.star_where.template.json](TEMPLATED/code.depthResolve.star_where.template.json) | 5 | 5 | 0 | 0 | 0 | by member |
 | `code.DepthViews.stars_years_lock` | text.template | `TEMPLATED` | [code.DepthViews.stars_years_lock.template.json](TEMPLATED/code.DepthViews.stars_years_lock.template.json) | 1 | 1 | 0 | 0 | 0 | by member |
+| `code.DepthViews.stars_seeker_lock` | text.vocab | `TEMPLATED` | [code.DepthViews.stars_seeker_lock.template.json](TEMPLATED/code.DepthViews.stars_seeker_lock.template.json) | 2 | 2 | 0 | 0 | 0 | by member |
 | `derived.mentor_reply` | derived | `NONE` | [derived.mentor_reply.template.json](00_NO_AXIS/derived.mentor_reply.template.json) | 1 | 0 | 1 | 0 | 0 | no axis |
 | `code.dailyGuidance.ELEMENT_HOURS` | text.vocab | `ELEMENT` | [code.dailyGuidance.ELEMENT_HOURS.template.json](ELEMENT/code.dailyGuidance.ELEMENT_HOURS.template.json) | 30 | 30 | 0 | 0 | 0 | by member |
 | `code.CodexScreen.ref` | text.template | `CODEX_ENTRY` | [code.CodexScreen.ref.template.json](00_NAMED/CODEX_ENTRY/code.CodexScreen.ref.template.json) | 18 | 12 | 0 | 0 | 6 | by member |
@@ -803,7 +815,7 @@ One row a variable, in the order of the map. 361 templates list their slots by m
 | `metric.pair_relation.tie` | metric | `PAIR` | [metric.pair_relation.tie.template.json](00_NAMED/PAIR/metric.pair_relation.tie.template.json) | 1 | 0 | 1 | 0 | 0 | by member |
 | `derived.year_name` | derived | `JIAZI` | [derived.year_name.template.json](00_NEW_AXES/1_TO_WRITE/JIAZI/derived.year_name.template.json) | 60 | 0 | 60 | 0 | 0 | by member |
 | `code.yearSign.YEAR_ANIMAL` | text.vocab | `ANIMAL` | [code.yearSign.YEAR_ANIMAL.template.json](00_NAMED/ANIMAL/code.yearSign.YEAR_ANIMAL.template.json) | 15 | 15 | 0 | 0 | 0 | by member |
-| `code.AlmanacViews.CUE` | text.vocab | `DOMAIN_STATE` | [code.AlmanacViews.CUE.template.json](00_NAMED/DOMAIN_STATE/code.AlmanacViews.CUE.template.json) | 7 | 7 | 0 | 0 | 0 | by member |
+| `code.AlmanacViews.CUE` | text.vocab | `DOMAIN_STATE` | [code.AlmanacViews.CUE.template.json](00_NAMED/DOMAIN_STATE/code.AlmanacViews.CUE.template.json) | 8 | 8 | 0 | 0 | 0 | by member |
 | `code.yearReactions.REACTION_ID` | text.vocab | `YEAR_REACTION` | [code.yearReactions.REACTION_ID.template.json](00_NAMED/YEAR_REACTION/code.yearReactions.REACTION_ID.template.json) | 14 | 13 | 0 | 0 | 1 | by member |
 | `code.almanac.BOND_KIND` | text.vocab | `EVENT_KIND` | [code.almanac.BOND_KIND.template.json](00_NAMED/EVENT_KIND/code.almanac.BOND_KIND.template.json) | 12 | 8 | 0 | 0 | 4 | by member |
 | `code.heluo.GRID` | text.vocab | `HEXAGRAM` | [code.heluo.GRID.template.json](00_NAMED/HEXAGRAM/code.heluo.GRID.template.json) | 64 | 64 | 0 | 0 | 0 | by member |
@@ -825,13 +837,13 @@ The slots are counted from the templates. The numbers of the map are summed from
 
 | What | The templates | The map | How they meet |
 |---|---|---|---|
-| Templates | 361 | 361 variables | One template a variable. |
-| Slots pointed at | 8,966 | 8,634 written and 332 written and out of reach: 8,966 | Equal. |
+| Templates | 373 | 373 variables | One template a variable. |
+| Slots pointed at | 9,006 | 8,674 written and 332 written and out of reach: 9,006 | Equal. |
 | Slots to write | 596 | 412 units missing: 328 on chart classes (the number REA_03 prints) and 84 on the 7 variables keyed by a year (JIAZI, WORLD_YEAR), where one year is due each year (the member due next only, owner Q36: 313 more units missing are not due yet). And 184 units of the year sign due next on the 12 variables written again for each year sign, 戊申 (92 units on 6 variables) and the lived form of 丙午 (92 units on 6 variables). 596 in all | Equal. |
 | Slots worked out | 756 | 489 units of 26 metrics, never written. 17 derived facts, which have no units | 489 slots of metrics, one a unit. 267 slots of derived facts, one a member, or one for a fact with no axis. |
 | Slots not due yet | 313 | 313 units missing on members that are not the member due next (member_due_next, owner Q36) | Equal. |
 | Slots unreachable | 831 | not a number of the map | The cells of members by forms by alternates for which no line is due. They are the cells cut under `units`, less the lines the station writes for them all the same, which are pointed at and marked out of reach. For text held in code they are the cells the map names under `cells_with_no_line`. |
-| Every slot | 11,462 | 10,901 cells (members by forms by alternates, summed) | More slots than cells: a line written again for each year sign has a slot for each sign written and for the sign due next, a cell that holds several lines has a slot for each, and a fact with no axis has one slot. |
+| Every slot | 11,502 | 10,940 cells (members by forms by alternates, summed) | More slots than cells: a line written again for each year sign has a slot for each sign written and for the sign due next, a cell that holds several lines has a slot for each, and a fact with no axis has one slot. |
 
 No variable differs.
 
