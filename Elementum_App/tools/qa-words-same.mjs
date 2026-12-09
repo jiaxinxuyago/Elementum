@@ -20,12 +20,13 @@
 //     last card of its reader the taps are tried again one level deeper for the cases of --deep (default: the
 //     four quick cases). Every screen met is kept once (a screen met again is listed as the same screen). A tap
 //     that opens another route is kept and not walked further (that route is walked from its own start). Taps
-//     that leave the app, pay, sign out or delete are never made.
+//     that leave the app, pay, sign out, delete, or share or save an image are never made (the share card's status
+//     line comes and goes by its own clock: no two walks read it the same).
 //   · at each screen: the visible text of the page, every aria-label, alt and title on screen, the address, the
 //     reader (data-leaf), the pages of the map whose test (pages.json signal.test) the screen meets, and a
 //     screenshot of the 390 x 844 frame for the cases of --shots.
 //   · a screen is read when it holds still, on a loaded machine too (9 December 2026: two passes of the baseline were
-//     taken beside other work and read screens too early). Still means: nothing on the page changed for 350 ms, no
+//     taken beside other work and read screens too early). Still means: nothing on the page changed or scrolled for 350 ms, no
 //     animation running, every picture in, no request in flight (the ones this tool answers too), no one-shot timer
 //     of the page of up to a second waiting, the page's own time has passed (beats of a timer of the page and idle
 //     turns of its main thread, not the wall clock alone), the app's loading screen (App.jsx ScreenFallback) is not
@@ -219,7 +220,7 @@ const PAGE_LIB = (FALLBACK_WORDS) => {
     return { text, labels: labels.join('\n') };
   };
   // the tap targets on screen, each named by what a reader reads on it, and its turn among targets of that name
-  const NEVER = /sign ?out|log ?out|delete|erase|reset|remove|forget|restore purchase|manage subscription|cancel (my|your|subscription)|checkout|\$|¥|€|£|pay |buy |purchase|send|share link|copy link|download|save image|install|email|mailto|edit birth|change birth|new reading|start over/i;
+  const NEVER = /sign ?out|log ?out|delete|erase|reset|remove|forget|restore purchase|manage subscription|cancel (my|your|subscription)|checkout|\$|¥|€|£|pay |buy |purchase|send|share link|share to |copy link|download|save image|install|email|mailto|edit birth|change birth|new reading|start over/i;
   const targets = () => {
     const out = []; const n = new Map();
     const all = document.querySelectorAll('button, [role="button"], a[href], [onclick], summary, label, [tabindex="0"], div, span, li, section, figure, img, svg');
@@ -286,6 +287,9 @@ const PAGE_LIB = (FALLBACK_WORDS) => {
   // (the dev bar of the dev build keeps changing on its own: its changes are not the page's)
   const watch = () => new MutationObserver((list) => { if (list.some((m) => !(m.target.closest ? m.target : m.target.parentElement)?.closest?.('[data-devbar]'))) { window.__qwsChanged = performance.now(); window.__qwsBeatAt = window.__qwsBeat; window.__qwsIdleAt = window.__qwsIdle; } }).observe(document.documentElement, { subtree: true, childList: true, characterData: true, attributes: true });
   if (document.documentElement) watch(); else document.addEventListener('readystatechange', watch, { once: true });
+  // a scroll is a change too: a wheel picker still turning after its button, a page still gliding to its place
+  const scrolled = (e) => { const t = e.target && e.target.closest ? e.target : null; if (t && t.closest('[data-devbar]')) return; window.__qwsChanged = performance.now(); window.__qwsBeatAt = window.__qwsBeat; window.__qwsIdleAt = window.__qwsIdle; };
+  document.addEventListener('scroll', scrolled, { capture: true, passive: true });
   // the dev bar of the dev build is no part of the app a reader sees: kept off the screenshots
   document.addEventListener('DOMContentLoaded', () => { const st = document.createElement('style'); st.textContent = '[data-devbar]{display:none!important}'; document.head.appendChild(st); });
 };
