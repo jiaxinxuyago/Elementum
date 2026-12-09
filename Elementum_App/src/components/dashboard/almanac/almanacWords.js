@@ -90,4 +90,6 @@ export const theAnimal = (animal) => animalFrame('animal', undefined, animal);
 export const yearNameParts = (element, animal) => fillParts(unit('code.yearSign.YEAR_ANIMAL', 'frame', 'year'), { element: elWord(element), animal });
 export const yearUnwritten = (element, animal) => fillParts(devUnit('code.yearSign.YEAR_ANIMAL', 'frame', 'unwritten'), { element: elWord(element), animal });
 
+/** The aria label of a level of five, journeyWords.js levelAria (B26 G6, the check's S2): one helper for the frame. */
+export { levelAria } from '../../journey/journeyWords.js';
 export { fill };

@@ -37,7 +37,7 @@ import { LeafReader } from '../../journey/V5Reader.jsx';
 import '../../shared/paperPage.css';
 import './almanacDayB1.css';
 import { viewTurn } from '../../shared/viewTurn.js';
-import { elWord, voidLine, conditionHead, standWord, codexNoteDev, codexDoorLabel } from './almanacWords.js';
+import { elWord, voidLine, conditionHead, standWord, codexNoteDev, codexDoorLabel, levelAria } from './almanacWords.js';
 
 // ── LS1, LS2, LS3 (owner 2026-12-03, dev only): the Almanac's readings, page by page, with guidance ──
 // "identity the long scroll reading pages in our app and avoid scroll down to new sections ... apply a different
@@ -208,7 +208,7 @@ function DayBars({ bars, Use }) {
           <span className="adb-mic" aria-hidden="true"><Use id={DM_ICON[b.key]} /></span><ThreadEnds at={b.level} ends={b.ends} />
         </div>
       ) : (
-        <div key={b.key} className="ink-row" role="listitem" aria-label={`${b.label}: level ${b.level} of 5`}>
+        <div key={b.key} className="ink-row" role="listitem" aria-label={levelAria(b.label, b.level)}>
           <span className="ink-lab"><Use id={DM_ICON[b.key]} />{b.label}</span><BrushLevel level={b.level} />
         </div>
       )))}
