@@ -24,6 +24,8 @@ import { isoDay, ELEMENTS, KIND, periodOf } from '../../../engine/almanac/index.
 import { hexOf } from '../../../engine/almanac/heluo.js';
 import { STEM_ELEM } from '../../../engine/index.js';
 import { yearPlan, resolveYear } from './yearResolve.js';
+import { YEAR_ANIMAL, YEAR_ANIMAL_KEY } from '../../../engine/almanac/yearSign.js';
+import { elWord, fnWord, domainWord, CUE, energyDoes, energyHead, energyUnder, seasonMonthLine, alsoTouched, quietParts, allQuiet, voidLine, lockWholeYear, codexNote } from './almanacWords.js';
 import AlmanacYearB2 from './AlmanacYearB2.jsx';
 import AlmanacDayB1 from './AlmanacDayB1.jsx';
 import AlmanacMonthB1 from './AlmanacMonthB1.jsx';
@@ -171,7 +173,6 @@ function Ring({ lvl, dir }) {
       return <path key={i} d={`M${x0} ${y0} A19 19 0 0 1 ${x1} ${y1}`} fill="none" stroke={i < lvl ? c : '#e3d8c2'} strokeWidth="3" strokeLinecap="round" />; })}</svg>
   );
 }
-const CUE = { quiet: 'Quiet', open: 'Open', tested: 'Tested', mixed: 'Mixed' };
 function Domains({ rows, hor, bare = false }) {
   // elementum.life never shows an unwritten line; the dev site shows it tagged
   const written = (r) => IS_DEV_TOOLS || (r.line ? !r.line.draft : !!(r.fav && !r.fav.draft));
@@ -184,8 +185,8 @@ function Domains({ rows, hor, bare = false }) {
     return (
       <>
         <div className="al-bars" role="list">{rows.map((r) => (
-          <div className={`al-bar d-${r.dir}`} key={r.domain} role="listitem" aria-label={`${r.domain}: ${CUE[r.dir]}, weight ${r.lvl} of 3`}>
-            <Use id={DOMI[r.domain]} /><b>{r.domain}</b>
+          <div className={`al-bar d-${r.dir}`} key={r.domain} role="listitem" aria-label={`${domainWord(r.domain)}: ${CUE[r.dir]}, weight ${r.lvl} of 3`}>
+            <Use id={DOMI[r.domain]} /><b>{domainWord(r.domain)}</b>
             <BrushLevel level={r.lvl} max={3} tone={r.dir} ticks={false} />
             <em>{CUE[r.dir]}</em>
           </div>))}</div>
@@ -204,14 +205,14 @@ function Domains({ rows, hor, bare = false }) {
   return (
     <>
       <div className="al-doms">{rows.map((r) => (
-        <div className="al-dom" key={r.domain}><div className="al-ring"><Ring lvl={r.lvl} dir={r.dir} /><Use id={DOMI[r.domain]} style={{ position: 'absolute', left: 12, top: 12, width: 20, height: 20, color: r.lvl ? 'var(--ink)' : 'var(--inkl)' }} /></div><b>{r.domain}</b><span>{CUE[r.dir]}</span></div>
+        <div className="al-dom" key={r.domain}><div className="al-ring"><Ring lvl={r.lvl} dir={r.dir} /><Use id={DOMI[r.domain]} style={{ position: 'absolute', left: 12, top: 12, width: 20, height: 20, color: r.lvl ? 'var(--ink)' : 'var(--inkl)' }} /></div><b>{domainWord(r.domain)}</b><span>{CUE[r.dir]}</span></div>
       ))}</div>
       {lit.length ? <div style={{ borderTop: '1px solid var(--hair)', paddingTop: 6 }}>
         <div className="al-l"><span>What the {hor} favours</span></div>
         {lit.map((r) => (
           <div className="al-fav" key={r.domain}><Use id={DOMI[r.domain]} />
             {r.line ? <T u={r.line} /> : r.fav && !r.fav.draft ? <div className="p"><span className="lean">{r.fav.lean}</span><span className="over">over</span><span className="not">{r.fav.over}</span></div>
-              : <div className="p"><span className="lean" style={{ color: 'var(--inkl)' }}>{r.domain} · {CUE[r.dir].toLowerCase()}</span><span className="al-draft">pair to write</span></div>}
+              : <div className="p"><span className="lean" style={{ color: 'var(--inkl)' }}>{domainWord(r.domain)} · {CUE[r.dir].toLowerCase()}</span><span className="al-draft">pair to write</span></div>}
           </div>))}
       </div> : null}
     </>
@@ -276,8 +277,8 @@ function EnergyCard({ m, who, strip = false }) {
   return (
     <div className="al-card">
       <div className="al-l"><span>What {who} carries</span><Loud n={m.loud} /></div>
-      <div className="al-row"><Dot el={e.el} size={48} sign={e.sign} /><div className="al-fx"><b>{e.el}{e.ground === 'matches' ? `, over ${e.gel}` : ''}</b><span><Use id={FNI[e.fn]} /> {e.fn} · {e.sign > 0 ? 'you grow it' : e.sign < 0 ? 'you release it' : 'you hold it even'}</span></div></div>
-      {e.ground !== 'matches' ? <div className="al-row" style={{ paddingLeft: 8 }}><Dot el={e.gel} size={34} sign={e.signGround} /><div className="al-fx"><b style={{ fontSize: 15 }}>{e.gel} underneath</b><span><Use id={FNI[e.fnGround]} /> {e.fnGround}</span></div></div> : null}
+      <div className="al-row"><Dot el={e.el} size={48} sign={e.sign} /><div className="al-fx"><b>{energyHead(e)}</b><span><Use id={FNI[e.fn]} /> {fnWord(e.fn)} · {energyDoes(e.sign)}</span></div></div>
+      {e.ground !== 'matches' ? <div className="al-row" style={{ paddingLeft: 8 }}><Dot el={e.gel} size={34} sign={e.signGround} /><div className="al-fx"><b style={{ fontSize: 15 }}>{energyUnder(e)}</b><span><Use id={FNI[e.fnGround]} /> {fnWord(e.fnGround)}</span></div></div> : null}
       <MixBar mix={m.mix} />
       <Meter lift={m.lift} />
       {art ? <div className="al-natrow"><div className="al-nattext"><T u={m.line} /><T u={m.ground} /></div><SectionArt src={art} shape="strip" /></div> : <><T u={m.line} /><T u={m.ground} /></>}
@@ -291,15 +292,16 @@ function LandingCard({ m, who }) {
     <div className="al-card">
       <div className="al-l"><span>Where it lands</span><span className="r">{m.rarity}</span></div>
       {DP2 ? <LandMap gel={m.energy.gel} bonds={m.bonds} gates={m.gates} live={m.live} age={m.age} who={who} /> : <GateMap gel={m.energy.gel} bonds={m.bonds} gates={m.gates} live={m.live} age={m.age} who={who} />}
-      {m.isVoid ? <div className="al-row" style={{ gap: 8 }}><Sign kind="void" size={18} /><span className="al-t" style={{ fontSize: 13 }}>A Void day: what starts today arrives late or light.</span></div> : null}
+      {m.isVoid ? <div className="al-row" style={{ gap: 8 }}><Sign kind="void" size={18} /><span className="al-t" style={{ fontSize: 13 }}>{voidLine()}</span></div> : null}
       {L.clause ? <p className="al-t">{L.clause}</p> : null}
       <T u={L.body} />
       <T u={L.echo} />
     </div>
   );
 }
-// the twelve animals of the year's branch (the year's own sign, never the reader's identity: BIZ_07 pillar 1)
-const YEAR_ANIMAL = { 子: 'Rat', 丑: 'Ox', 寅: 'Tiger', 卯: 'Rabbit', 辰: 'Dragon', 巳: 'Snake', 午: 'Horse', 未: 'Goat', 申: 'Monkey', 酉: 'Rooster', 戌: 'Dog', 亥: 'Pig' };
+// the twelve animals of the year's branch (the year's own sign, never the reader's identity: BIZ_07 pillar 1) come from
+// the engine (yearSign.js): YEAR_ANIMAL is the word a page prints, read from the content file, YEAR_ANIMAL_KEY the key
+// the year's painting is filed under.
 // the year's painting: its animal in its element's season when that one is painted, the element's season until then
 function YearArt({ el, animal }) {
   const a = useArtSrc(animal ? sectionArt('yearsign', `${el}_${animal}`) : null, sectionArt('year', el));
@@ -328,7 +330,6 @@ function Hero({ el, sign, eyebrow, head, art = null, m = null }) {
 // R3 one page, one job, and a reason to go on · R5 the technical reading is not thrown away: the general part is a
 // door to the Codex, the part read from this chart is the Advisor layer, locked with a line for the other tiers.
 const WHO = { day: 'today', month: 'this month', year: 'this year' };
-const CODEX_NOTE = { clashescombos: 'Clashes and combinations', voidbranch: 'Void days', fiveelements: 'The five elements', luckcycles: 'Decades and years' };
 function Advice({ m }) {
   if (!m.rule?.text) return null;
   return (
@@ -339,16 +340,16 @@ function Advice({ m }) {
 function TopAreas({ rows, hor, bare = false }) {
   const lit = rows.filter((r) => r.lvl >= 1 && !r.held).sort((a, b) => b.lvl - a.lvl);
   const top = lit.slice(0, 2); const rest = lit.slice(2); const quiet = rows.filter((r) => r.lvl < 1);
-  if (!top.length) return <p className="al-also">All eight parts of your life are quiet {WHO[hor]}.</p>;
+  if (!top.length) return <p className="al-also">{allQuiet(WHO[hor])}</p>;
   return (
     <>
       <div className="al-top2">{top.map((r) => (
-        <div className={`al-area d-${r.dir}`} key={r.domain} role="group" aria-label={`${r.domain}: ${CUE[r.dir]}, weight ${r.lvl} of 3`}>
-          <div className="al-areahead"><Use id={DOMI[r.domain]} /><b>{r.domain}</b><em>{CUE[r.dir]}</em></div>
+        <div className={`al-area d-${r.dir}`} key={r.domain} role="group" aria-label={`${domainWord(r.domain)}: ${CUE[r.dir]}, weight ${r.lvl} of 3`}>
+          <div className="al-areahead"><Use id={DOMI[r.domain]} /><b>{domainWord(r.domain)}</b><em>{CUE[r.dir]}</em></div>
           <BrushLevel level={r.lvl} max={3} tone={r.dir} ticks={false} />
           {bare ? null : r.line ? <T u={r.line} /> : r.fav && !r.fav.draft ? <p className="al-t al-favline"><b>{r.fav.lean}</b> over {r.fav.over}</p> : null}
         </div>))}</div>
-      {rest.length || quiet.length ? <p className="al-also">{rest.length ? `Also touched: ${rest.map((r) => r.domain).join(', ')}. ` : ''}{quiet.length ? `Quiet: ${quiet.map((r) => r.domain).join(', ')}.` : ''}</p> : null}
+      {rest.length || quiet.length ? <p className="al-also">{rest.length ? `${alsoTouched(rest.map((r) => r.domain))} ` : ''}{quiet.length ? quietParts(quiet.map((r) => r.domain)) : ''}</p> : null}
     </>
   );
 }
@@ -366,7 +367,7 @@ function Behind({ hor, tier, open, onToggle, onOpenCodex, codexKey = 'fiveelemen
       {onOpenCodex ? (
         <button type="button" className="al-door" onClick={() => onOpenCodex(codexKey)}>
           <span className="al-doorseal" aria-hidden="true">典</span>
-          <span className="al-doortxt"><b>The terms, in the Codex</b><small>{CODEX_NOTE[codexKey] || 'How a chart is read'}</small></span>
+          <span className="al-doortxt"><b>The terms, in the Codex</b><small>{codexNote(codexKey) || 'How a chart is read'}</small></span>
           <span className="al-doorgo" aria-hidden="true"><Use id="ico-arrow-r" /></span>
         </button>
       ) : null}
@@ -379,8 +380,8 @@ function Workings({ m, who, what, season = false }) {
   return (
     <>
       <div className="al-card al-work"><div className="al-l"><span>The energy {who} carries</span><Loud n={m.loud} /></div>
-        <div className="al-row"><Dot el={e.el} size={44} sign={e.sign} /><div className="al-fx"><b>{e.el}{e.ground === 'matches' ? `, over ${e.gel}` : ''}</b><span><Use id={FNI[e.fn]} /> {e.fn} · {e.sign > 0 ? 'you grow it' : e.sign < 0 ? 'you release it' : 'you hold it even'}</span></div></div>
-        {e.ground !== 'matches' ? <div className="al-row" style={{ paddingLeft: 8 }}><Dot el={e.gel} size={32} sign={e.signGround} /><div className="al-fx"><b style={{ fontSize: 15 }}>{e.gel} underneath</b><span><Use id={FNI[e.fnGround]} /> {e.fnGround}</span></div></div> : null}
+        <div className="al-row"><Dot el={e.el} size={44} sign={e.sign} /><div className="al-fx"><b>{energyHead(e)}</b><span><Use id={FNI[e.fn]} /> {fnWord(e.fn)} · {energyDoes(e.sign)}</span></div></div>
+        {e.ground !== 'matches' ? <div className="al-row" style={{ paddingLeft: 8 }}><Dot el={e.gel} size={32} sign={e.signGround} /><div className="al-fx"><b style={{ fontSize: 15 }}>{energyUnder(e)}</b><span><Use id={FNI[e.fnGround]} /> {fnWord(e.fnGround)}</span></div></div> : null}
         <T u={m.line} /><T u={m.ground} /></div>
       <div className="al-card al-work"><div className="al-l"><span>Where it lands</span><span className="r">{m.rarity}</span></div>
         <LandMap gel={e.gel} bonds={m.bonds} gates={m.gates} live={m.live} age={m.age} who={who} />
@@ -388,7 +389,7 @@ function Workings({ m, who, what, season = false }) {
       <div className="al-card al-work"><div className="al-l"><span>Your five energies {what}</span></div><ChartToday c={m.chartToday} what={what} /></div>
       {season && m.season ? <div className="al-card al-work"><div className="al-l"><span>What your birth season asks for</span></div>
         <div className="al-slots">{m.season.map((x) => <span key={x.stem} className={`al-slot wash s-${x.state}`} style={{ color: `var(--${x.el})`, background: x.state === 'met' ? `var(--w${x.el})` : x.state === 'trace' ? `linear-gradient(to top, var(--w${x.el}) 25%, transparent 25%)` : undefined }}><Use id={`el-${x.el.toLowerCase()}`} /></span>)}
-          <span className="al-t" style={{ fontSize: 13 }}>{m.season.map((x) => x.el).join(' and ')}. {m.season.some((x) => x.state === 'met') ? 'This month brings it.' : m.season.some((x) => x.state === 'trace') ? 'This month holds a trace.' : 'This month brings none.'}</span></div></div> : null}
+          <span className="al-t" style={{ fontSize: 13 }}>{seasonMonthLine(m.season)}</span></div></div> : null}
     </>
   );
 }
@@ -400,7 +401,7 @@ function DayFlow({ m, date, setDate, tier, onOpenCodex }) {
       <div className="al-card al-glance">
         <Meter lift={m.lift} />
         <T u={L.body} /><T u={L.echo} />
-        {m.isVoid ? <div className="al-row" style={{ gap: 8 }}><Sign kind="void" size={18} /><span className="al-t" style={{ fontSize: 13 }}>A Void day: what starts today arrives late or light.</span></div> : null}
+        {m.isVoid ? <div className="al-row" style={{ gap: 8 }}><Sign kind="void" size={18} /><span className="al-t" style={{ fontSize: 13 }}>{voidLine()}</span></div> : null}
         <Advice m={m} />
       </div>
       {seeker ? <>
@@ -442,7 +443,7 @@ function AlmanacDayOld({ onBack, onOpenCodex }) {
   return (
     <main className="al"><Sprite />
       <Back label="Almanac · Day" onBack={onBack} />
-      <Hero el={m.energy.el} sign={m.energy.sign} m={m} eyebrow={`${WDL[t.getDay()]} ${fmt(date)} · ${/^[AEIOU]/.test(m.energy.el) ? 'an' : 'a'} ${m.energy.el} day`} head={m.head} />
+      <Hero el={m.energy.el} sign={m.energy.sign} m={m} eyebrow={`${WDL[t.getDay()]} ${fmt(date)} · ${/^[AEIOU]/.test(elWord(m.energy.el)) ? 'an' : 'a'} ${elWord(m.energy.el)} day`} head={m.head} />
       {DP2 ? <DayFlow m={m} date={date} setDate={setDate} tier={tier} onOpenCodex={onOpenCodex} /> : null}
       {DP2 ? null : <Leaves id="almanac-day" title="Today">
       <EnergyCard m={m} who="today" strip />
@@ -472,7 +473,7 @@ function AlmanacMonthOld({ onBack, onOpenCodex }) {
   return (
     <main className="al"><Sprite />
       <Back label="Almanac · Month" onBack={onBack} />
-      <Hero el={m.energy.el} sign={m.energy.sign} m={m} eyebrow={`${fmt(p.start)} to ${fmt(p.end)} · an ${m.energy.el} month`.replace(/an ([^AEIOU])/, 'a $1')} head={m.head} />
+      <Hero el={m.energy.el} sign={m.energy.sign} m={m} eyebrow={`${fmt(p.start)} to ${fmt(p.end)} · an ${elWord(m.energy.el)} month`.replace(/an ([^AEIOU])/, 'a $1')} head={m.head} />
       {DP2 ? <MonthFlow m={m} tier={tier} onOpenCodex={onOpenCodex} /> : null}
       {DP2 ? null : <Leaves id="almanac-month" title="This month">
       <EnergyCard m={m} who="the month" strip />
@@ -480,7 +481,7 @@ function AlmanacMonthOld({ onBack, onOpenCodex }) {
         <LandingCard m={m} who="this month" />
         {m.season ? <div className="al-card"><div className="al-l"><span>What your birth season asks for</span></div>
           <div className="al-slots">{m.season.map((s) => <span key={s.stem} className={`al-slot${DP2 ? ` wash s-${s.state}` : ''}`} style={{ color: `var(--${s.el})`, borderStyle: DP2 ? undefined : s.state === 'none' ? 'dashed' : 'solid', background: s.state === 'met' ? `var(--w${s.el})` : s.state === 'trace' ? `linear-gradient(to top, var(--w${s.el}) 25%, transparent 25%)` : undefined }}><Use id={`el-${s.el.toLowerCase()}`} /></span>)}
-            <span className="al-t" style={{ fontSize: 13 }}>{m.season.map((s) => s.el).join(' and ')}. {m.season.some((s) => s.state === 'met') ? 'This month brings it.' : m.season.some((s) => s.state === 'trace') ? 'This month holds a trace.' : 'This month brings none.'}</span></div></div> : null}
+            <span className="al-t" style={{ fontSize: 13 }}>{seasonMonthLine(m.season)}</span></div></div> : null}
         <div className="al-card"><div className="al-l"><span>{DP2 ? 'Your month in eight measures' : 'Your domains'}</span>{DP2 ? <span className="r">longer bar, more weight</span> : null}</div><Domains rows={m.domains} hor="month" /></div>
         <div className="al-card"><div className="al-l"><span>Your chart this month</span></div><ChartToday c={m.chartToday} what="the month" /></div>
         {/* Beta 1 (owner 2026-12-02): "a calendar view of the month reading is not necessary, we only need an
@@ -529,7 +530,7 @@ function AlmanacYearB1({ onBack, onOpenCodex }) {
   const y = React.useMemo(() => { if (!chart) return null; try { return resolveYear(chart, { date: item.date, birthDate: bd, hourUnknown: isHourUnknown(birthData), lived: item.lived }); } catch (err) { console.warn('[year]', err); return null; } }, [chart, item.date, item.lived, bd, birthData]);
   const m = useModel('year', item.date);
   // the three years of the switch, named by the year's own element and animal (never the reader's)
-  const tabs = React.useMemo(() => { const yr = Number(periodOf('year', today).start.slice(0, 4)); return [['before', `${yr - 1}-07-01`], ['now', today], ['after', `${yr + 1}-07-01`]].map(([w, d]) => { const p = periodOf('year', d); const inPlan = plan.some((x) => x.which === w); return { which: w, label: `${STEM_ELEM[p.stem]} ${YEAR_ANIMAL[p.branch]}`, locked: inPlan ? null : tier === 'free' ? 'Seeker' : null, wait: !inPlan && tier !== 'free' }; }); }, [today, plan, tier]);
+  const tabs = React.useMemo(() => { const yr = Number(periodOf('year', today).start.slice(0, 4)); return [['before', `${yr - 1}-07-01`], ['now', today], ['after', `${yr + 1}-07-01`]].map(([w, d]) => { const p = periodOf('year', d); const inPlan = plan.some((x) => x.which === w); return { which: w, label: `${elWord(STEM_ELEM[p.stem])} ${YEAR_ANIMAL[p.branch]}`, locked: inPlan ? null : tier === 'free' ? 'Seeker' : null, wait: !inPlan && tier !== 'free' }; }); }, [today, plan, tier]);
   if (!y || !m) return <AlmanacYearOld onBack={onBack} />;
   const depth = item.depth; const full = depth === 'seeker' || depth === 'advisor'; const adv = depth === 'advisor';
   const S = y.sign; const sec = (x) => <div className="al-card yr-sec" key={x.key || x.id}><h3>{x.title}{x.mark ? <span className="yr-mark">{x.mark}</span> : null}</h3><p className="al-t">{x.text}</p></div>;
@@ -538,7 +539,7 @@ function AlmanacYearB1({ onBack, onOpenCodex }) {
       <Back label="Almanac · Year" onBack={onBack} />
       <YearSwitch items={tabs} which={item.which} onPick={setWhich} onLocked={(it) => openUpgrade?.(it.locked)} />
       <div className="al-hero dp-open yr-hero">
-        <YearArt el={S.element} animal={S.animal} />
+        <YearArt el={S.element} animal={YEAR_ANIMAL_KEY[S.branch]} />
         <div className="al-herorow"><Dot el={S.element} size={56} /><div style={{ minWidth: 0 }}>
           <div className="e">{fmt(S.start)} {S.start.slice(0, 4)} to {fmt(S.end)} {S.end.slice(0, 4)}</div>
           <h1>{y.name}</h1><Words m={m} /></div></div>
@@ -554,7 +555,7 @@ function AlmanacYearB1({ onBack, onOpenCodex }) {
         {y.free.slice(1).map(sec)}
         {y.closing ? <div className="al-card yr-close"><p>{y.closing}</p></div> : null}
         {!full && y.teaseSeeker && tier === 'free' ? <div className="al-card al-lock yr-tease"><h3>The rest of your year</h3><p className="al-t">{y.teaseSeeker}</p><button type="button" onClick={() => openUpgrade?.('Seeker')}>Open with Seeker</button></div> : null}
-        {!full && tier !== 'free' ? <Lock tier="Advisor" what={`The whole of ${String(y.name).replace(/^The /, 'the ')}, with its turning points and its two signs, opens with Advisor.`} /> : null}
+        {!full && tier !== 'free' ? <Lock tier="Advisor" what={lockWholeYear(String(y.name).replace(/^The /, 'the '))} /> : null}
         {full ? y.seeker.map(sec) : null}
         {full && y.turns?.items?.length ? <div className="al-card yr-sec"><h3>{y.turns.title}</h3>
           <div className="yr-turns">{y.turns.items.map((t) => <div key={t.start} className="yr-turn"><span className="d">{fmt(t.start)}<i>to {fmt(t.end)}</i></span><p className="al-t">{t.text}</p></div>)}</div></div> : null}
@@ -569,7 +570,7 @@ function AlmanacYearB1({ onBack, onOpenCodex }) {
           <BeadCount k={m.decade.yearOf} n={10} />
           <div className="al-list">{m.ahead.map((a) => <div key={a.when} className="al-li"><span className="d">{a.when.length > 4 ? fmt(a.when) : a.when}</span>{a.el ? <Dot el={a.el} size={22} /> : <Use id="dom-love" />}<span>{a.text}</span></div>)}</div></div> : null}
         {onOpenCodex ? <div className="al-card al-behind"><div className="al-l"><span>Behind this reading</span></div>
-          <button type="button" className="al-door" onClick={() => onOpenCodex('luckcycles')}><span className="al-doorseal" aria-hidden="true">典</span><span className="al-doortxt"><b>The terms, in the Codex</b><small>Decades and years</small></span><span className="al-doorgo" aria-hidden="true"><Use id="ico-arrow-r" /></span></button></div> : null}
+          <button type="button" className="al-door" onClick={() => onOpenCodex('luckcycles')}><span className="al-doorseal" aria-hidden="true">典</span><span className="al-doortxt"><b>The terms, in the Codex</b><small>{codexNote('luckcycles')}</small></span><span className="al-doorgo" aria-hidden="true"><Use id="ico-arrow-r" /></span></button></div> : null}
       </Leaves>
     </main>
   );
@@ -578,7 +579,7 @@ function AlmanacYearB1({ onBack, onOpenCodex }) {
 // pieces as a kit, so the two files do not import each other. A year whose words are not written falls back to the page before.
 // __DP_BUILD__ (vite.config.js) is a literal false in a build that cannot show the pass, so that build drops these
 // pages and the year's words (content/year.js, 381 KB) instead of shipping what no reader can open (PERF-1).
-const YEAR_KIT = { Use, Sprite, Dot, Back, Leaves, Words, Meter, YearArt, Hexagram, YearSwitch, Lock, Ribbon, useModel, Fallback: AlmanacYearB1, YEAR_ANIMAL, HEX_LINES, fmt, DOMI, CUE };
+const YEAR_KIT = { Use, Sprite, Dot, Back, Leaves, Words, Meter, YearArt, Hexagram, YearSwitch, Lock, Ribbon, useModel, Fallback: AlmanacYearB1, YEAR_ANIMAL, YEAR_ANIMAL_KEY, HEX_LINES, fmt, DOMI, CUE };
 export function AlmanacYear(props) { return DP_DOOR && DP2 ? <AlmanacYearB2 {...props} kit={YEAR_KIT} /> : <AlmanacYearOld {...props} />; }
 function AlmanacYearOld({ onBack }) {
   const { tier } = useChart(); const m = useModel('year', isoDay(new Date()));
@@ -588,7 +589,7 @@ function AlmanacYearOld({ onBack }) {
     <main className="al"><Sprite />
       <Back label="Almanac · Year" onBack={onBack} />
       {/* Beta 1 (owner ENG2 A, 2026-12-02): the year is named by its element and its zodiac animal, and its painting shows both */}
-      <Hero el={m.energy.el} sign={m.energy.sign} m={m} eyebrow={`${DP2 && YEAR_ANIMAL[m.branch || p.branch] ? `The ${m.energy.el} ${YEAR_ANIMAL[m.branch || p.branch]} year · ` : ''}${fmt(p.start)} ${p.start.slice(0, 4)} to ${fmt(p.end)} ${p.end.slice(0, 4)}`} head={m.head} art={DP2 ? <YearArt el={m.energy.el} animal={YEAR_ANIMAL[m.branch || p.branch]} /> : null} />
+      <Hero el={m.energy.el} sign={m.energy.sign} m={m} eyebrow={`${DP2 && YEAR_ANIMAL[m.branch || p.branch] ? `The ${elWord(m.energy.el)} ${YEAR_ANIMAL[m.branch || p.branch]} year · ` : ''}${fmt(p.start)} ${p.start.slice(0, 4)} to ${fmt(p.end)} ${p.end.slice(0, 4)}`} head={m.head} art={DP2 ? <YearArt el={m.energy.el} animal={YEAR_ANIMAL_KEY[m.branch || p.branch]} /> : null} />
       {DP2 ? null : <SectionArt kind="year" name={m.energy.el} shape="band" />}
       <Leaves id="almanac-year" title="This year">
       {tier === 'advisor' ? <>
@@ -617,7 +618,7 @@ function usePushSchedule() {
 }
 
 // PR1 and AH1 (owner 2026-12-03, dev only): the hub as four tiles with one picture collection (AlmanacHubB1.jsx)
-const HUB_KIT = { Use, Sprite, Dot, Words, useModel, usePushSchedule, fmt, WDL, YEAR_ANIMAL };
+const HUB_KIT = { Use, Sprite, Dot, Words, useModel, usePushSchedule, fmt, WDL, YEAR_ANIMAL, YEAR_ANIMAL_KEY };
 export function AlmanacHub(props) { return DP_DOOR && DP2 ? <AlmanacHubB1 {...props} kit={HUB_KIT} /> : <AlmanacHubOld {...props} />; }
 function AlmanacHubOld({ onOpen }) {
   usePushSchedule();

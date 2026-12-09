@@ -21,6 +21,8 @@
 //     (an assumption: no source read covers ages past the twelfth line)
 // ===================================================================
 
+import { unit } from '../../content/readingContentLoader.js';
+
 const STEM_N = { 甲: 6, 乙: 2, 丙: 8, 丁: 7, 戊: 1, 己: 9, 庚: 3, 辛: 4, 壬: 6, 癸: 2 };
 const BRANCH_N = { 亥: [1, 6], 子: [1, 6], 寅: [3, 8], 卯: [3, 8], 巳: [2, 7], 午: [2, 7], 申: [4, 9], 酉: [4, 9], 辰: [5, 10], 戌: [5, 10], 丑: [5, 10], 未: [5, 10] };
 const YANG_STEM = new Set(['甲', '丙', '戊', '庚', '壬']);
@@ -35,28 +37,31 @@ const FIVE = [['艮', '艮', '坤', '坤'], ['艮', '坤', '坤', '艮'], ['离'
 /** 上元 0, 中元 1, 下元 2. 1864 opens an 上元 (the text's anchors: 1504 上元, 1444 下元). */
 export const yuanOf = (baziYear) => ((Math.floor((baziYear - 1864) / 60) % 3) + 3) % 3;
 
-// the sixty-four hexagrams: HEX[upper][lower] = [King Wen number, name]
+// the sixty-four hexagrams: GRID[upper][lower] = the King Wen number. The name of each is the station's word
+// (code.heluo.GRID, by its number), read from the content file (B26 G3). The trigram names are the engine's keys.
 const ORDER = ['乾', '兑', '离', '震', '巽', '坎', '艮', '坤'];
 const GRID = {
-  乾: [[1, '乾'], [10, '履'], [13, '同人'], [25, '无妄'], [44, '姤'], [6, '讼'], [33, '遁'], [12, '否']],
-  兑: [[43, '夬'], [58, '兑'], [49, '革'], [17, '随'], [28, '大过'], [47, '困'], [31, '咸'], [45, '萃']],
-  离: [[14, '大有'], [38, '睽'], [30, '离'], [21, '噬嗑'], [50, '鼎'], [64, '未济'], [56, '旅'], [35, '晋']],
-  震: [[34, '大壮'], [54, '归妹'], [55, '丰'], [51, '震'], [32, '恒'], [40, '解'], [62, '小过'], [16, '豫']],
-  巽: [[9, '小畜'], [61, '中孚'], [37, '家人'], [42, '益'], [57, '巽'], [59, '涣'], [53, '渐'], [20, '观']],
-  坎: [[5, '需'], [60, '节'], [63, '既济'], [3, '屯'], [48, '井'], [29, '坎'], [39, '蹇'], [8, '比']],
-  艮: [[26, '大畜'], [41, '损'], [22, '贲'], [27, '颐'], [18, '蛊'], [4, '蒙'], [52, '艮'], [23, '剥']],
-  坤: [[11, '泰'], [19, '临'], [36, '明夷'], [24, '复'], [46, '升'], [7, '师'], [15, '谦'], [2, '坤']],
+  乾: [1, 10, 13, 25, 44, 6, 33, 12],
+  兑: [43, 58, 49, 17, 28, 47, 31, 45],
+  离: [14, 38, 30, 21, 50, 64, 56, 35],
+  震: [34, 54, 55, 51, 32, 40, 62, 16],
+  巽: [9, 61, 37, 42, 57, 59, 53, 20],
+  坎: [5, 60, 63, 3, 48, 29, 39, 8],
+  艮: [26, 41, 22, 27, 18, 4, 52, 23],
+  坤: [11, 19, 36, 24, 46, 7, 15, 2],
 };
+/** The name of a hexagram by its King Wen number, or null. */
+export const hexName = (number) => unit('code.heluo.GRID', String(number));
 /** { number, zh, upper, lower, lines } for a six-line array */
 export function hexOf(lines) {
   const lower = TRI_OF[lines.slice(0, 3).join('')]; const upper = TRI_OF[lines.slice(3).join('')];
-  const [number, zh] = GRID[upper][ORDER.indexOf(lower)];
-  return { number, zh, upper, lower, lines: [...lines] };
+  const number = GRID[upper][ORDER.indexOf(lower)];
+  return { number, zh: hexName(number), upper, lower, lines: [...lines] };
 }
 
 /** The six lines (bottom to top, 1 = yang) of a hexagram by its King Wen number, or null. */
 export function linesOf(number) {
-  for (const upper of ORDER) { const i = GRID[upper].findIndex(([n]) => n === number); if (i >= 0) return [...TRI[ORDER[i]], ...TRI[upper]]; }
+  for (const upper of ORDER) { const i = GRID[upper].findIndex((n) => n === number); if (i >= 0) return [...TRI[ORDER[i]], ...TRI[upper]]; }
   return null;
 }
 

@@ -5,7 +5,8 @@
 // the year's name (element and animal), its dates with the Lunar New Year,
 // what the animal carries, the year's meetings with the reader's own
 // pillars, and the reader's hexagram for the year. No reading words here:
-// they are station units, joined by the resolver. The rule is REA_20.
+// they are station units, joined by the resolver. The animal's name is read
+// from the content file. The rule is REA_20.
 //
 // The animal is the year's sign. Nothing here names an animal for the
 // reader (owner YR2 A, pillar 1).
@@ -15,8 +16,13 @@ import { periodOf } from './index.js';
 import { lunarNewYear } from './lunarNewYear.js';
 import { natal, yearHexagram } from './heluo.js';
 import { reactions, worldSign } from './yearReactions.js';
+import { unit } from '../../content/readingContentLoader.js';
 
-export const YEAR_ANIMAL = { 子: 'Rat', 丑: 'Ox', 寅: 'Tiger', 卯: 'Rabbit', 辰: 'Dragon', 巳: 'Snake', 午: 'Horse', 未: 'Goat', 申: 'Monkey', 酉: 'Rooster', 戌: 'Dog', 亥: 'Pig' };
+// the animal of each year branch, by the member the map names it (the ANIMAL axis). A key (owner Q35): the year's
+// painting is filed under it. The word a page prints is the station's (code.yearSign.YEAR_ANIMAL), read from the content
+// file (B26 G3).
+export const YEAR_ANIMAL_KEY = { 子: 'Rat', 丑: 'Ox', 寅: 'Tiger', 卯: 'Rabbit', 辰: 'Dragon', 巳: 'Snake', 午: 'Horse', 未: 'Goat', 申: 'Monkey', 酉: 'Rooster', 戌: 'Dog', 亥: 'Pig' };
+export const YEAR_ANIMAL = Object.fromEntries(Object.entries(YEAR_ANIMAL_KEY).map(([branch, key]) => [branch, unit('code.yearSign.YEAR_ANIMAL', key) ?? key]));
 const CLASH = (a, b) => (EB.indexOf(a) - EB.indexOf(b) + 12) % 12 === 6;
 const OPPOSED = (a, b) => { const d = (HS.indexOf(a) - HS.indexOf(b) + 10) % 10; return d === 4 || d === 6; }; // one stem controls the other, same polarity
 

@@ -37,6 +37,7 @@ import { LeafReader } from '../../journey/V5Reader.jsx';
 import '../../shared/paperPage.css';
 import './almanacDayB1.css';
 import { viewTurn } from '../../shared/viewTurn.js';
+import { elWord, voidLine, conditionHead, standWord } from './almanacWords.js';
 
 // ── LS1, LS2, LS3 (owner 2026-12-03, dev only): the Almanac's readings, page by page, with guidance ──
 // "identity the long scroll reading pages in our app and avoid scroll down to new sections ... apply a different
@@ -191,7 +192,7 @@ export function PagedReading({ id, title, sections, next = null, Use, packKey = 
 const firstSentence = (t) => (String(t || '').match(/[^.!?]+[.!?]+/) || [''])[0].trim();
 // a line past its opening sentence: the half that speaks of the reader's day
 const pastFirst = (t) => { const s = String(t || '').match(/[^.!?]+[.!?]+/g) || []; return s.length > 1 ? s.slice(1).join(' ').trim() : ''; };
-const stand = (b) => (b.kind === 'style' ? (b.level < 3 ? `Leans ${b.ends[0]}` : b.level > 3 ? `Leans ${b.ends[1]}` : 'Between the two') : `${b.level} of 5`);
+const stand = standWord;
 // the part of life whose written pair a measure borrows, where the day has one
 const BORROW = { stamina: 'Health', closeness: 'Love', mind: 'Mind' };
 const tileKey = (fn) => (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); fn(); } };
@@ -239,7 +240,7 @@ export default function AlmanacDayB1({ onBack, onOpenCodex, kit }) {
   if (!m) return <main className="al"><Back label="Almanac · Day" onBack={onBack} /></main>;
   const t = atNoon(date); const seeker = isSeeker(tier); const adv = tier === 'advisor'; const L = m.landing;
   const isToday = date === today; const when = isToday ? 'today' : 'this day';
-  const eyebrow = `${WDL[t.getDay()]} ${fmt(date)} · ${/^[AEIOU]/.test(m.energy.el) ? 'an' : 'a'} ${m.energy.el} day`;
+  const eyebrow = `${WDL[t.getDay()]} ${fmt(date)} · ${/^[AEIOU]/.test(elWord(m.energy.el)) ? 'an' : 'a'} ${elWord(m.energy.el)} day`;
   // MO2: the catalogue and a reading melt into each other. Before, one cut to the other and the page built from bare paper.
   const open = (v) => { const f = () => { setWork(false); setWhy(false); setView(v); }; if (!viewTurn('open', f)) f(); };
   const pick = (d) => { setDate(d); open('cat'); };
@@ -248,7 +249,7 @@ export default function AlmanacDayB1({ onBack, onOpenCodex, kit }) {
   const top = levels.reduce((a, b) => (b.level > a.level ? b : a), levels[0]);
   const low = levels.reduce((a, b) => (b.level < a.level ? b : a), levels[0]);
   const codexKey = m.isVoid ? 'voidbranch' : m.bonds.length ? 'clashescombos' : 'fiveelements';
-  const voidRow = m.isVoid ? <div className="al-row" style={{ gap: 8 }}><Sign kind="void" size={18} /><span className="al-t" style={{ fontSize: 13 }}>A Void day: what starts today arrives late or light.</span></div> : null;
+  const voidRow = m.isVoid ? <div className="al-row" style={{ gap: 8 }}><Sign kind="void" size={18} /><span className="al-t" style={{ fontSize: 13 }}>{voidLine()}</span></div> : null;
 
   // ── reading 1: how the day sits with you, page by page (LS1) ──
   // the reading and its advice · where it lands · the week and the days ahead · behind the reading
@@ -308,7 +309,7 @@ export default function AlmanacDayB1({ onBack, onOpenCodex, kit }) {
       { key: 'panel', node: <>
         <span className="paper-ey">{eyebrow}</span>
         <h1 className="paper-h">Your condition {when}</h1>
-        {top && low ? <p className="paper-lead">{top.level === low.level ? 'Even on every measure' : `${top.label} runs highest, ${low.label} lowest`}</p> : null}
+        {top && low ? <p className="paper-lead">{conditionHead(top, low)}</p> : null}
         <div className="paper-data"><DayBars bars={bars} Use={Use} /></div>
       </> },
       ...bars.map((b, i) => ({ key: `m-${b.key}`, start: i === 0, node: (
@@ -368,7 +369,7 @@ export default function AlmanacDayB1({ onBack, onOpenCodex, kit }) {
       {bars.length ? (
         <div role="button" tabIndex={0} className="adb-tile adb-tile-cond" onClick={() => open('cond')} onKeyDown={tileKey(() => open('cond'))} aria-label={`Your condition ${when}. Read each measure`}>
           <span className="adb-trow"><span className="adb-ey">Your condition {when}</span><span className="adb-go" aria-hidden="true"><Use id="ico-arrow-r" /></span></span>
-          <b className="adb-thead sm">{top.level === low.level ? 'Even on every measure' : `${top.label} runs highest, ${low.label} lowest`}</b>
+          <b className="adb-thead sm">{conditionHead(top, low)}</b>
           <DayBars bars={bars} Use={Use} />
         </div>
       ) : null}

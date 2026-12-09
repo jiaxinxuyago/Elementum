@@ -34,6 +34,7 @@ import '../../shared/paperPage.css';
 import './almanacDayB1.css';
 import './almanacMonthB1.css';
 import { viewTurn } from '../../shared/viewTurn.js';
+import { elWord, domainWord, alsoTouched, quietParts, landHead as landHeadLine } from './almanacWords.js';
 
 // the six parts of life the year measures (owner YC2). Growth and Social are read on the page when the month has a line for them.
 const SIX = ['Career', 'Wealth', 'Love', 'Family', 'Health', 'Mind'];
@@ -41,17 +42,16 @@ const lit = (r) => !!r && r.lvl >= 1 && !r.held;
 const byWeight = (a, b) => (lit(b) ? b.lvl : 0) - (lit(a) ? a.lvl : 0);
 const firstSentence = (t) => (String(t || '').match(/[^.!?]+[.!?]+/) || [''])[0].trim();
 const tileKey = (fn) => (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); fn(); } };
-const listJoin = (a) => (a.length > 1 ? `${a.slice(0, -1).join(', ')} and ${a[a.length - 1]}` : a[0] || '');
 
 // six strokes in one panel: the parts the month touches in ink at their weight, the quiet ones as the pale wash
 function SixBars({ rows, Use, DOMI, CUE }) {
   return (
     <div className="amb-bars" role="list" aria-label="Six parts of your life this month">
       {rows.map((r) => (
-        <div key={r.domain} className={`amb-bar d-${lit(r) ? r.dir : 'quiet'}`} role="listitem" aria-label={`${r.domain}: ${lit(r) ? `${CUE[r.dir]}, weight ${r.lvl} of 3` : 'Quiet'}`}>
-          <span className="amb-barlab"><Use id={DOMI[r.domain]} />{r.domain}</span>
+        <div key={r.domain} className={`amb-bar d-${lit(r) ? r.dir : 'quiet'}`} role="listitem" aria-label={`${domainWord(r.domain)}: ${lit(r) ? `${CUE[r.dir]}, weight ${r.lvl} of 3` : CUE.quiet}`}>
+          <span className="amb-barlab"><Use id={DOMI[r.domain]} />{domainWord(r.domain)}</span>
           <BrushLevel level={lit(r) ? r.lvl : 0} max={3} tone={lit(r) ? r.dir : 'ink'} ticks={false} />
-          <em>{lit(r) ? CUE[r.dir] : 'Quiet'}</em>
+          <em>{lit(r) ? CUE[r.dir] : CUE.quiet}</em>
         </div>
       ))}
     </div>
@@ -71,7 +71,7 @@ export default function AlmanacMonthB1({ onBack, onOpenCodex, kit }) {
 
   if (!m) return <main className="al"><Back label="Almanac · Month" onBack={onBack} /></main>;
   const p = m.period; const seeker = isSeeker(tier); const adv = tier === 'advisor'; const L = m.landing;
-  const eyebrow = `${fmt(p.start)} to ${fmt(p.end)} · ${/^[AEIOU]/.test(m.energy.el) ? 'an' : 'a'} ${m.energy.el} month`;
+  const eyebrow = `${fmt(p.start)} to ${fmt(p.end)} · ${/^[AEIOU]/.test(elWord(m.energy.el)) ? 'an' : 'a'} ${elWord(m.energy.el)} month`;
   const open = (v) => { const f = () => { setWork(false); setView(v); }; if (!viewTurn('open', f)) f(); };   // MO2: melts, as the day does
   const row = Object.fromEntries(m.domains.map((r) => [r.domain, r]));
   const six = SIX.map((d) => row[d]).filter(Boolean).sort((a, b) => byWeight(a, b) || SIX.indexOf(a.domain) - SIX.indexOf(b.domain));
@@ -83,7 +83,7 @@ export default function AlmanacMonthB1({ onBack, onOpenCodex, kit }) {
   const also = six.filter((r) => lit(r) && !read.has(r.domain)).map((r) => r.domain);
   const quiet = six.filter((r) => !lit(r)).map((r) => r.domain);
   const lead = six.filter(lit).slice(0, 2).map((r) => r.domain);
-  const landHead = lead.length ? `${listJoin(lead)} ${lead.length > 1 ? 'carry' : 'carries'} the most weight` : 'A quiet month in every part';
+  const landHead = landHeadLine(lead);
   const art = periodArt('month', m.energy.el);
 
   // ── reading 1: how the month sits with you, page by page (LS1) ──
@@ -132,13 +132,13 @@ export default function AlmanacMonthB1({ onBack, onOpenCodex, kit }) {
         <div className="paper-data"><SixBars rows={six} Use={Use} DOMI={DOMI} CUE={CUE} /></div>
       </> },
       ...(seeker ? parts.map((r, i) => ({ key: `part-${r.domain}`, start: i === 0, node: (
-        <div className={`amb-part d-${r.dir}`} role="group" aria-label={`${r.domain}: ${CUE[r.dir]}, weight ${r.lvl} of 3`}>
-          <div className="amb-parthead"><h2 className="paper-h2"><Use id={DOMI[r.domain]} />{r.domain}</h2><small>{CUE[r.dir]}</small></div>
+        <div className={`amb-part d-${r.dir}`} role="group" aria-label={`${domainWord(r.domain)}: ${CUE[r.dir]}, weight ${r.lvl} of 3`}>
+          <div className="amb-parthead"><h2 className="paper-h2"><Use id={DOMI[r.domain]} />{domainWord(r.domain)}</h2><small>{CUE[r.dir]}</small></div>
           <BrushLevel level={r.lvl} max={3} tone={r.dir} ticks={false} />
           {r.line?.text ? <T u={r.line} className="paper-p" /> : <p className="paper-p amb-pair"><b>{r.fav.lean}</b> over {r.fav.over}</p>}
         </div>
       ) })) : [{ key: 'lock-seeker', node: <Lock tier="Seeker" what="What the month asks of each part it touches opens with Seeker." /> }]),
-      seeker && (also.length || quiet.length) ? { key: 'rest', glue: true, node: <p className="paper-p amb-rest">{also.length ? `Also touched: ${also.join(', ')}. ` : ''}{quiet.length ? `Quiet: ${quiet.join(', ')}.` : ''}</p> } : null,
+      seeker && (also.length || quiet.length) ? { key: 'rest', glue: true, node: <p className="paper-p amb-rest">{also.length ? `${alsoTouched(also)} ` : ''}{quiet.length ? quietParts(quiet) : ''}</p> } : null,
     ];
     return (
       <main className="al adb amb adb-page" ref={ref}><Sprite />

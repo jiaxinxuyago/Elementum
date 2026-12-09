@@ -24,12 +24,14 @@ import { buildEnergyChart } from '../buildEnergyChart.js';
 import { branchBonds } from '../depth/chartDepth.js';
 import { arrivingStars } from '../depth/stars.js';
 import { termInstant, TERM_NAMES } from './solarTerms.js';
+import { unit } from '../../content/readingContentLoader.js';
 
 export const ELEMENTS = ['Wood', 'Fire', 'Earth', 'Metal', 'Water'];
 export const DOMAINS = ['Career', 'Wealth', 'Love', 'Family', 'Social', 'Health', 'Mind', 'Growth'];
 const GATE_KEYS = ['year', 'month', 'day', 'hour'];
-// the gate's part of life, and the domain a landing there weighs (G7 A: the Hour Gate is Family)
-export const GATE_LIFE = { year: 'your first home', month: 'your work', day: 'your home and partner', hour: 'the people after you' };
+// the gate's part of life, and the domain a landing there weighs (G7 A: the Hour Gate is Family). The words of the part
+// of life are the station's (code.positions.GATES, form life), read from the content file (B26 G3).
+export const GATE_LIFE = Object.fromEntries(GATE_KEYS.map((g) => [g, unit('code.positions.GATES', g, 'life')]));
 export const GATE_DOMAIN = { year: 'Family', month: 'Career', day: 'Love', hour: 'Family' };
 // the god's three ruling domains (REA_02 §5e) — mirrors domainsResolve RULING
 export const RULING = { 比肩: ['Family', 'Growth', 'Social'], 劫财: ['Wealth', 'Social', 'Career'], 食神: ['Health', 'Family', 'Career'], 伤官: ['Mind', 'Career', 'Social'], 偏财: ['Wealth', 'Family', 'Social'], 正财: ['Wealth', 'Family', 'Career'], 七杀: ['Career', 'Health', 'Growth'], 正官: ['Family', 'Social', 'Career'], 偏印: ['Mind', 'Growth', 'Career'], 正印: ['Family', 'Mind', 'Health'] };
@@ -44,14 +46,17 @@ export const KIND = { clash: [60, 3, -1], punish: [55, 3, -1], harm: [35, 2, -1]
 // day star signs (E5 A: folded into domains, no names on the page)
 export const STAR_DAY = { tianyi: ['Social', 45], kongwang: [null, 40], taohua: ['Love', 32], yima: ['Growth', 32], tiande: ['Health', 30], yuede: ['Health', 30], wenchang: ['Mind', 25], hongluan: ['Love', 25] };
 const MARK_SCORE = { year: 100, month: 80, birthday: 100, gate: 100, decade: 100 };
-export const RARITY = {
-  day: { clash: 'every 12 days', punish: 'every 12 days', harm: 'every 12 days', bind: 'every 12 days', frame: 'every 12 days', repeat: 'every 12 days', star: 'every 12 days', void: '2 days in 12', return: '6 days a year', turned: '6 days a year', mark: 'once a year', quiet: '' },
-  month: { clash: 'once a year', punish: 'once a year', harm: 'once a year', bind: 'once a year', frame: 'once a year', repeat: 'once a year', void: 'once a year', quiet: '' },
-  year: { clash: 'once in 12 years', punish: 'once in 12 years', harm: 'once in 12 years', bind: 'once in 12 years', frame: 'once in 12 years', repeat: 'once in 12 years', void: 'once in 12 years', quiet: '' },
+// how often each lead comes round, for a day, a month and a year. The phrases are the station's (code.almanac.RARITY),
+// read from the content file (B26 G3). The leads of each period are the engine's keys. A quiet period has no phrase.
+const RARITY_LEADS = {
+  day: ['clash', 'punish', 'harm', 'bind', 'frame', 'repeat', 'star', 'void', 'return', 'turned', 'mark'],
+  month: ['clash', 'punish', 'harm', 'bind', 'frame', 'repeat', 'void'],
+  year: ['clash', 'punish', 'harm', 'bind', 'frame', 'repeat', 'void'],
 };
+export const RARITY = Object.fromEntries(Object.entries(RARITY_LEADS).map(([hor, leads]) => [hor, { ...Object.fromEntries(leads.map((k) => [k, unit('code.almanac.RARITY', k, hor)])), quiet: '' }]));
 // an exact pillar repeat (伏吟, stem and branch) comes round with the sixty-pillar cycle, not the twelve branches
 // (owner ALM-9 A, 2026-12-01): sixty years for a year, sixty months for a month
-const RARITY_EXACT = { month: 'once in 5 years', year: 'once in 60 years' };
+const RARITY_EXACT = { month: unit('code.almanac.RARITY', 'punish', 'exact.month'), year: unit('code.almanac.RARITY', 'punish', 'exact.year') };
 const STEM_CLASH = { 甲: '庚', 乙: '辛', 丙: '壬', 丁: '癸', 庚: '甲', 辛: '乙', 壬: '丙', 癸: '丁' };
 const BRANCH_CLASH = { 子: '午', 午: '子', 丑: '未', 未: '丑', 寅: '申', 申: '寅', 卯: '酉', 酉: '卯', 辰: '戌', 戌: '辰', 巳: '亥', 亥: '巳' };
 

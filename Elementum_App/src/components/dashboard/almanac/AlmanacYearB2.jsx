@@ -40,6 +40,7 @@ import { PagedReading } from './AlmanacDayB1.jsx';
 import '../../shared/paperPage.css';
 import './almanacYearB2.css';
 import { viewTurn } from '../../shared/viewTurn.js';
+import { elWord, domainWord, alsoTouched, quietParts, lockWholeYear, relationRow, codexNote } from './almanacWords.js';
 
 // the six parts of life the owner named (YC2). Growth and Social are read on the page when the year has words for them.
 const SIX = ['Career', 'Wealth', 'Love', 'Family', 'Health', 'Mind'];
@@ -50,8 +51,8 @@ const key = (fn) => (e) => { if (e.key === 'Enter' || e.key === ' ') { e.prevent
 function PartBar({ r, kit }) {
   const on = lit(r);
   return (
-    <span className={`yc-partbar d-${on ? r.dir : 'quiet'}`} role="img" aria-label={on ? `${kit.CUE[r.dir]}, weight ${r.lvl} of 3` : 'Quiet'}>
-      <BrushLevel level={on ? r.lvl : 0} max={3} tone={on ? r.dir : 'ink'} ticks={false} /><em>{on ? kit.CUE[r.dir] : 'Quiet'}</em>
+    <span className={`yc-partbar d-${on ? r.dir : 'quiet'}`} role="img" aria-label={on ? `${kit.CUE[r.dir]}, weight ${r.lvl} of 3` : kit.CUE.quiet}>
+      <BrushLevel level={on ? r.lvl : 0} max={3} tone={on ? r.dir : 'ink'} ticks={false} /><em>{on ? kit.CUE[r.dir] : kit.CUE.quiet}</em>
     </span>
   );
 }
@@ -64,10 +65,10 @@ function SixBars({ rows, kit, lived, onPick = null, has = null }) {
       {rows.map((r) => {
         const go = !!onPick && !!has && has.has(r.domain); const Row = go ? 'button' : 'div';
         return (
-          <Row key={r.domain} {...(go ? { type: 'button', onClick: (e) => onPick(r.domain, e.currentTarget) } : {})} className={`yc-bar d-${lit(r) ? r.dir : 'quiet'}${go ? ' go' : ''}`} role="listitem" aria-label={`${r.domain}: ${lit(r) ? `${CUE[r.dir]}, weight ${r.lvl} of 3` : 'Quiet'}${go ? '. Read it' : ''}`}>
-            <span className="yc-barlab"><Use id={DOMI[r.domain]} />{r.domain}</span>
+          <Row key={r.domain} {...(go ? { type: 'button', onClick: (e) => onPick(r.domain, e.currentTarget) } : {})} className={`yc-bar d-${lit(r) ? r.dir : 'quiet'}${go ? ' go' : ''}`} role="listitem" aria-label={`${domainWord(r.domain)}: ${lit(r) ? `${CUE[r.dir]}, weight ${r.lvl} of 3` : CUE.quiet}${go ? '. Read it' : ''}`}>
+            <span className="yc-barlab"><Use id={DOMI[r.domain]} />{domainWord(r.domain)}</span>
             <BrushLevel level={lit(r) ? r.lvl : 0} max={3} tone={lit(r) ? r.dir : 'ink'} ticks={false} />
-            <em>{lit(r) ? CUE[r.dir] : 'Quiet'}</em>
+            <em>{lit(r) ? CUE[r.dir] : CUE.quiet}</em>
             {onPick ? <span className="yc-bargo" aria-hidden="true">{go ? <Use id="ico-chev-r" /> : null}</span> : null}
           </Row>
         );
@@ -77,7 +78,7 @@ function SixBars({ rows, kit, lived, onPick = null, has = null }) {
 }
 
 export default function AlmanacYearB2({ onBack, onOpenCodex, kit }) {
-  const { Use, Sprite, Dot, Back, Words, Meter, YearArt, Hexagram, YearSwitch, Ribbon, useModel, YEAR_ANIMAL, HEX_LINES, fmt } = kit;
+  const { Use, Sprite, Dot, Back, Words, Meter, YearArt, Hexagram, YearSwitch, Ribbon, useModel, YEAR_ANIMAL, YEAR_ANIMAL_KEY, HEX_LINES, fmt } = kit;
   const { tier, chart, birthData } = useChart(); const { openUpgrade } = useUpgrade();
   const today = isoDay(new Date());
   const [which, setWhich] = React.useState('now');
@@ -88,7 +89,7 @@ export default function AlmanacYearB2({ onBack, onOpenCodex, kit }) {
   const y = React.useMemo(() => { if (!chart) return null; try { return resolveYear(chart, { date: item.date, birthDate: bd, hourUnknown: isHourUnknown(birthData), lived: item.lived }); } catch (err) { console.warn('[year]', err); return false; } }, [chart, item.date, item.lived, bd, birthData]);   // null: the year has no reading. false: reading it failed
   const m = useModel('year', item.date);
   // the three years of the switch, named by the year's own element and animal (never the reader's)
-  const tabs = React.useMemo(() => { const yr = Number(periodOf('year', today).start.slice(0, 4)); return [['before', `${yr - 1}-07-01`], ['now', today], ['after', `${yr + 1}-07-01`]].map(([w, d]) => { const p = periodOf('year', d); const inPlan = plan.some((x) => x.which === w); return { which: w, label: `${STEM_ELEM[p.stem]} ${YEAR_ANIMAL[p.branch]}`, locked: inPlan ? null : tier === 'free' ? 'Seeker' : null, wait: !inPlan && tier !== 'free' }; }); }, [today, plan, tier, YEAR_ANIMAL]);
+  const tabs = React.useMemo(() => { const yr = Number(periodOf('year', today).start.slice(0, 4)); return [['before', `${yr - 1}-07-01`], ['now', today], ['after', `${yr + 1}-07-01`]].map(([w, d]) => { const p = periodOf('year', d); const inPlan = plan.some((x) => x.which === w); return { which: w, label: `${elWord(STEM_ELEM[p.stem])} ${YEAR_ANIMAL[p.branch]}`, locked: inPlan ? null : tier === 'free' ? 'Seeker' : null, wait: !inPlan && tier !== 'free' }; }); }, [today, plan, tier, YEAR_ANIMAL]);
   // every page opens at its top
   const top = React.useRef(null);
   React.useEffect(() => {
@@ -97,7 +98,7 @@ export default function AlmanacYearB2({ onBack, onOpenCodex, kit }) {
     if (typeof window !== 'undefined' && window.scrollY) window.scrollTo(0, 0);
   }, [page, which]);
   // the year's painting for the zodiac page: its animal in its element's season when that one is painted, the element's season until then
-  const bare = React.useMemo(() => yearBare(item.date, YEAR_ANIMAL), [item.date, YEAR_ANIMAL]); const signOf = y ? y.sign : bare; const art = useArtSrc(sectionArt('yearsign', `${signOf.element}_${signOf.animal}`), sectionArt('year', signOf.element));
+  const bare = React.useMemo(() => yearBare(item.date, YEAR_ANIMAL), [item.date, YEAR_ANIMAL]); const signOf = y ? y.sign : bare; const art = useArtSrc(sectionArt('yearsign', `${signOf.element}_${YEAR_ANIMAL_KEY[signOf.branch]}`), sectionArt('year', signOf.element));
   if (!y || !m) return y === null ? <YearUnwritten kit={kit} sign={signOf} m={m} art={art} tabs={tabs} which={item.which} onPick={setWhich} onLocked={(it) => openUpgrade?.(it.locked)} onBack={onBack} top={top} /> : <main className="al"><Back label="Almanac · Year" onBack={onBack} /></main>;   // F6: the line that the reading is being written shows only for a year with no reading. A failed model shows the Back row alone, as the other Almanac pages do
 
   const depth = item.depth; const full = depth === 'seeker' || depth === 'advisor'; const adv = depth === 'advisor';
@@ -137,13 +138,13 @@ export default function AlmanacYearB2({ onBack, onOpenCodex, kit }) {
     </div>
   );
   const tease = !full && tier === 'free' && y.teaseSeeker ? lockLine('Seeker', y.teaseSeeker, 'The rest of your year')
-    : !full && tier !== 'free' ? lockLine('Advisor', `The whole of ${String(y.name).replace(/^The /, 'the ')}, with its turning points and its two signs, opens with Advisor.`) : null;
+    : !full && tier !== 'free' ? lockLine('Advisor', lockWholeYear(String(y.name).replace(/^The /, 'the '))) : null;
   // a sign with its name is a group of marks, so it may stand in the one box a paper page allows
   const signBox = (lines, mark, small, name, zh) => <div className="paper-data yr-signrow"><Hexagram lines={lines} mark={mark} /><div><small>{small}</small><b>{name}<span>{zh}</span></b></div></div>;
   const codex = onOpenCodex ? (
     <button type="button" className="yc-codex" onClick={() => onOpenCodex('luckcycles')}>
       <span className="al-doorseal" aria-hidden="true">典</span>
-      <span className="yc-codextxt"><b>The terms, in the Codex</b><small>Decades and years</small></span>
+      <span className="yc-codextxt"><b>The terms, in the Codex</b><small>{codexNote('luckcycles')}</small></span>
       <Use id="ico-arrow-r" />
     </button>
   ) : null;
@@ -168,13 +169,13 @@ export default function AlmanacYearB2({ onBack, onOpenCodex, kit }) {
         <span className="yc-tbody">
           <span className="yc-ey">{lived ? 'That year’s energy' : 'The year’s energy'}</span>
           <b className="yc-tyear">{y.name}</b>
-          <span className="yc-tfn"><Dot el={S.element} size={28} /><span className="yc-thead">{e.el} is your {e.fn}</span></span>
+          <span className="yc-tfn"><Dot el={S.element} size={28} /><span className="yc-thead">{relationRow(e.el, e.fn)}</span></span>
           <Words m={m} />
           <span className="yc-tmark"><Meter lift={m.lift} />{goMark}</span>
         </span>
       </div>
       <div role="button" tabIndex={0} className="yc-tile yc-tile-zodiac" onClick={go('zodiac')} onKeyDown={key(go('zodiac'))} aria-label={`The zodiac. ${free.animal?.title || `The ${S.animal}`}`}>
-        <span className="yc-thumb"><YearArt el={S.element} animal={S.animal} /></span>
+        <span className="yc-thumb"><YearArt el={S.element} animal={YEAR_ANIMAL_KEY[S.branch]} /></span>
         <span className="yc-tbody">
           <span className="yc-ey">The zodiac · the {S.animal}</span>
           <span className="yc-thead lg">{free.animal?.title || `The ${S.animal}`}</span>
@@ -213,7 +214,7 @@ export default function AlmanacYearB2({ onBack, onOpenCodex, kit }) {
           {strip ? <img className="paper-strip" src={strip} alt="" /> : null}
           <span className="paper-ey">{span}</span>
           <h1 className="paper-h">{y.name}</h1>
-          <span className="yc-pfn"><Dot el={S.element} size={30} />{e.el} is your {e.fn}</span>
+          <span className="yc-pfn"><Dot el={S.element} size={30} />{relationRow(e.el, e.fn)}</span>
           <Words m={m} />
           <span className="paper-clear" />
         </div>
@@ -287,7 +288,7 @@ export default function AlmanacYearB2({ onBack, onOpenCodex, kit }) {
   const hasPage = new Set(full ? [...parts.map((x) => x.id.slice(7)), ...strayLands.map((x) => nameOf(x.domain))] : []);
   const alsoLeft = also.filter((d) => !hasPage.has(d));   // touched, with no words of its own this year
   // the pages run in the order the contents lists them: the six strokes from the heaviest down, then the parts beside them
-  const order = [...six.map((r) => r.domain), ...extra].map((d) => d.toLowerCase());
+  const order = [...six.map((r) => r.domain), ...extra].map((d) => String(domainWord(d)).toLowerCase());
   const rank = (x) => { const i = order.indexOf(String(x.part || '').toLowerCase()); return i < 0 ? order.length : i; };
   const partPages = (full ? [
     ...parts.flatMap((x) => { const d = x.id.slice(7); return [
@@ -295,11 +296,11 @@ export default function AlmanacYearB2({ onBack, onOpenCodex, kit }) {
         {x.r ? <PartBar r={x.r} kit={kit} /> : null}
         <h2 className="paper-h2 yc-h2">{x.title}{x.mark ? <span className="yc-mark">{x.mark}</span> : null}</h2>
         <p className="paper-p">{x.text}</p>
-      </>, { part: d, label: x.title }),
-      ...landOf(d).map((l) => sec(l.id, topic(l), { part: d, label: l.title })),
+      </>, { part: domainWord(d), label: x.title }),
+      ...landOf(d).map((l) => sec(l.id, topic(l), { part: domainWord(d), label: l.title })),
     ]; }),
     // a landing whose part has no reading of its own this year still opens under that part's stroke
-    ...strayLands.map((l, i, all) => { const d = nameOf(l.domain); const head = all.findIndex((q) => nameOf(q.domain) === d) === i; return sec(head ? pageKey(d) : l.id, <>{head && row[d] ? <PartBar r={row[d]} kit={kit} /> : null}{topic(l)}</>, { part: d, label: l.title }); }),
+    ...strayLands.map((l, i, all) => { const d = nameOf(l.domain); const head = all.findIndex((q) => nameOf(q.domain) === d) === i; return sec(head ? pageKey(d) : l.id, <>{head && row[d] ? <PartBar r={row[d]} kit={kit} /> : null}{topic(l)}</>, { part: domainWord(d), label: l.title }); }),
   ] : []).filter(Boolean).sort((a, b) => rank(a) - rank(b));
   const mSections = [
     sec('open', ({ jump }) => <>
@@ -310,9 +311,9 @@ export default function AlmanacYearB2({ onBack, onOpenCodex, kit }) {
         <SixBars rows={six} kit={kit} lived={lived} onPick={full ? (d, el) => jump(pageKey(d), el) : null} has={hasPage} />
       </div>
       {extra.length ? <ol className="alp-toc yc-extra">{extra.map((d) => (
-        <li key={d}><button type="button" className="alp-tocrow" onClick={(ev) => jump(pageKey(d), ev.currentTarget)}><span className="n" aria-hidden="true"><Use id={kit.DOMI[d] || 'dom-growth'} /></span><span className="t"><b>{d}</b></span><Use id="ico-chev-r" /></button></li>
+        <li key={d}><button type="button" className="alp-tocrow" onClick={(ev) => jump(pageKey(d), ev.currentTarget)}><span className="n" aria-hidden="true"><Use id={kit.DOMI[d] || 'dom-growth'} /></span><span className="t"><b>{domainWord(d)}</b></span><Use id="ico-chev-r" /></button></li>
       ))}</ol> : null}
-      {full && (quiet.length || alsoLeft.length) ? <p className="paper-p yc-rest">{quiet.length ? `Quiet: ${quiet.join(', ')}.` : ''}{alsoLeft.length ? ` Also touched: ${alsoLeft.join(', ')}.` : ''}</p> : null}
+      {full && (quiet.length || alsoLeft.length) ? <p className="paper-p yc-rest">{quiet.length ? quietParts(quiet) : ''}{alsoLeft.length ? ` ${alsoTouched(alsoLeft)}` : ''}</p> : null}
       {tease}
     </>),
     ...partPages,
@@ -330,7 +331,7 @@ export default function AlmanacYearB2({ onBack, onOpenCodex, kit }) {
 // of the reading. The older year layouts are not reached from here. It is added at the foot of the file so that no
 // line above moves. This file draws only where the design pass is on (AlmanacYear, AlmanacViews.jsx).
 // A year's sign with no reading to give it: the element of its stem and the animal of its branch, as the switch names it.
-const yearBare = (date, YEAR_ANIMAL) => { const p = periodOf('year', date); return { element: STEM_ELEM[p.stem], animal: YEAR_ANIMAL[p.branch], start: p.start, end: p.end }; };
+const yearBare = (date, YEAR_ANIMAL) => { const p = periodOf('year', date); return { element: STEM_ELEM[p.stem], animal: YEAR_ANIMAL[p.branch], branch: p.branch, start: p.start, end: p.end }; };
 function YearUnwritten({ kit, sign, m, art, tabs, which, onPick, onLocked, onBack, top }) {
   const { Sprite, Dot, Back, YearSwitch, fmt } = kit;
   return (
@@ -341,9 +342,9 @@ function YearUnwritten({ kit, sign, m, art, tabs, which, onPick, onLocked, onBac
         <div className="alp-sec">
           {art.src ? <img className="paper-art yc-art" src={art.src} alt="" /> : null}
           <span className="paper-ey">{fmt(sign.start)} {sign.start.slice(0, 4)} to {fmt(sign.end)} {sign.end.slice(0, 4)}</span>
-          <h1 className="paper-h">The {sign.element} {sign.animal} year</h1>
-          <span className="yc-pfn"><Dot el={sign.element} size={30} />{m ? `${m.energy.el} is your ${m.energy.fn}` : null}</span>
-          <p className="paper-p">The reading for the {sign.element} {sign.animal} year is being written.</p>
+          <h1 className="paper-h">The {elWord(sign.element)} {sign.animal} year</h1>
+          <span className="yc-pfn"><Dot el={sign.element} size={30} />{m ? relationRow(m.energy.el, m.energy.fn) : null}</span>
+          <p className="paper-p">The reading for the {elWord(sign.element)} {sign.animal} year is being written.</p>
         </div>
       </section>
     </main>
