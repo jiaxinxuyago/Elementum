@@ -24,6 +24,15 @@
 //   · at each screen: the visible text of the page, every aria-label, alt and title on screen, the address, the
 //     reader (data-leaf), the pages of the map whose test (pages.json signal.test) the screen meets, and a
 //     screenshot of the 390 x 844 frame for the cases of --shots.
+//   · a screen is read when it holds still, on a loaded machine too (9 December 2026: two passes of the baseline were
+//     taken beside other work and read screens too early). Still means: nothing on the page changed for 350 ms, no
+//     animation running, every picture in, no request in flight (the ones this tool answers too), no one-shot timer
+//     of the page of up to a second waiting, the page's own time has passed (beats of a timer of the page and idle
+//     turns of its main thread, not the wall clock alone), the app's loading screen (App.jsx ScreenFallback) is not
+//     on, and after a tap that changed the address the words have changed too (the app holds the old screen until
+//     the new route's chunk is in). A screen read too early all the same is marked, its case and tier are walked a
+//     second time, and if it is still there the job is not kept and the capture ends with exit 1. A kept job that
+//     holds one (a capture of an older tool) is walked again when it is read back.
 //
 // compare   A against B, keyed by case, tier, route and the taps that reached the screen:
 //   · text: every screen must hold the same text and labels, byte for byte. A screen in one run and not the other
@@ -35,7 +44,7 @@
 //     variables, their pages from variables.json and the screens of each run that meet each page's test. A page
 //     no screen met is named, so a batch knows what the walk did not reach. Every screen is compared whatever the
 //     list: no word may move anywhere.
-//   Exit 1 on any difference.
+//   Exit 1 on any difference, and when a run holds a screen read too early (the loading screen, a held navigation).
 //
 // sizes     the start-up load of a dist (index.html's script, its modulepreloads, its stylesheets, and every chunk the
 //           entry imports statically), the content chunks (content-*, reading-content-*), raw and gzip, and the
@@ -112,6 +121,20 @@ const TIERS = ['free', 'seeker', 'advisor'];
 // ── the routes: App.jsx FLOW ──
 const APP_SRC = fs.readFileSync(path.join(APP, 'src', 'App.jsx'), 'utf8');
 const FLOW_ROUTES = [...((APP_SRC.match(/const FLOW = \[([\s\S]*?)\n\]/) || [])[1] || '').replace(/\/\/[^\n]*/g, '').matchAll(/'([a-z0-9-]+)'/g)].map((m) => m[1]);
+// The app's own loading screen (App.jsx ScreenFallback): it shows while a lazy screen's chunk is fetched AND while it is
+// parsed, after its request has ended. A screen that shows it is not still, and is never kept as a screen of the app.
+// Its words are read from the source, so the guard follows them.
+const FALLBACK = ((APP_SRC.match(/function ScreenFallback\(\)[\s\S]*?<span[^>]*>\s*([^<{]+?)\s*<\/span>/) || [])[1] || '').trim();
+if (!FALLBACK) { console.log('✗ qa-words-same: the words of ScreenFallback were not found in src/App.jsx (the loading screen the walk must wait out)'); process.exit(2); }
+const FALLBACK_LINE = new RegExp(`(^|\\n)\\s*${FALLBACK.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\s*(\\n|$)`, 'i');
+const midLoad = (r) => Boolean(r && (r.loading || (typeof r.text === 'string' && FALLBACK_LINE.test(r.text))));
+// A tap that opens another route sets the address at once and holds the screen as it was until the route's chunk is in
+// (App.jsx setScreen, a transition). A screen kept after such a tap with the words of the screen before the tap was read
+// while the navigation was still held: it is no screen of the app either.
+const wordsIn = (S, k) => { const r = S[k]; const f = r && r.same_as ? S[r.same_as] : r; return f && typeof f.text === 'string' ? `${f.text}\u0000${f.labels}` : null; };
+const heldNav = (S, k) => { const r = S[k]; if (!r) return false; if (r.held) return true; if (!r.left_route || !(r.steps || []).length) return false; const w = wordsIn(S, k); return w != null && w === wordsIn(S, `${r.case}|${r.tier}|${r.root}|${r.steps.slice(0, -1).join(' > ')}`); };
+// the screens of a set that were read too early (on the loading screen, or with a navigation still held)
+const tooEarly = (S) => Object.keys(S).filter((k) => midLoad(S[k]) || heldNav(S, k));
 const ONE_CASE = new Set(['app-codex', 'compat-friends']);
 // A start that is no route of its own: a reader's friend, entered through the friend's birth steps with their
 // defaults (the year 2000 wheel as it opens), then the compatibility reveal walked as a route.
@@ -144,7 +167,7 @@ function serve(dir, port) {
 
 // ── in the page ─────────────────────────────────────────────────────
 // Seen as a reader sees it: rendered, not in a screen that is not the active one, not a probe the readers measure with.
-const PAGE_LIB = () => {
+const PAGE_LIB = (FALLBACK_WORDS) => {
   const off = '.jscreen:not(.active), [data-lf-off], .fit-probe, [data-devbar]';
   const V = (e) => { if (!e || e.closest(off)) return false; const r = e.getBoundingClientRect(); return r.width > 0.5 && r.height > 0.5 && (!e.checkVisibility || e.checkVisibility({ opacityProperty: false, visibilityProperty: true })); };
   const T = (e) => (e ? (e.textContent || '').replace(/\s+/g, ' ').trim() : '');
@@ -231,11 +254,29 @@ const PAGE_LIB = () => {
   const sheet = () => { const d = [...document.querySelectorAll('[role="dialog"], .mg-sheetwrap.wm-on, .wordpop.open, [data-phase]')].filter(V).map((e) => e.getAttribute('aria-label') || e.dataset.phase || e.className.split(' ')[0]); return d.join('+') || null; };
   const next = () => { const b = [...document.querySelectorAll('button[aria-label="Next card"]')].filter((x) => V(x) && !x.disabled); const e = b[b.length - 1]; if (!e) return false; e.click(); return true; };
   const hasNext = () => [...document.querySelectorAll('button[aria-label="Next card"]')].some((x) => V(x) && !x.disabled);
-  window.__qws = { words, targets, tap, tapText, next, hasNext, route, leaf, screen, sheet, meets };
+  // the app's loading screen is on (ScreenFallback: a lone span of its words, whatever the case it is drawn in)
+  const loading = () => { const w = String(FALLBACK_WORDS || '').toLowerCase(); return Boolean(w) && [...document.querySelectorAll('span')].some((e) => !e.childElementCount && (e.textContent || '').trim().toLowerCase() === w && V(e)); };
+  window.__qws = { words, targets, tap, tapText, next, hasNext, route, leaf, screen, sheet, meets, loading };
   // the last time anything on the page changed (settle waits for a quiet page)
   window.__qwsChanged = performance.now();
+  // The page's own time since the last change. On a loaded machine a page can go without the processor for longer than
+  // the quiet wait: by the wall clock nothing changed, yet its timers and its renderer had no turn. So a still screen
+  // also needs beats of a timer of the page itself (25 ms each) and idle turns of its main thread since the last change.
+  window.__qwsBeat = 0; window.__qwsBeatAt = 0; window.__qwsIdle = 0; window.__qwsIdleAt = 0;
+  setInterval(() => { window.__qwsBeat++; }, 25);
+  // The one-shot timers of the page of up to a second that have not fired yet: the screen is about to change (the
+  // minutes left on the Reading catalogue are set 400 ms after it mounts, React holds a commit back). A still screen has
+  // none waiting. Longer timers (a status line that goes after two seconds) are not waited for: the screen is read
+  // with the line on it, as a reader first sees it.
+  const ST = window.setTimeout.bind(window); const CT = window.clearTimeout.bind(window); const CI = window.clearInterval.bind(window); const short = new Set();
+  window.setTimeout = (fn, ms, ...a) => { if (typeof fn !== 'function' || !(Number(ms || 0) <= 1000)) return ST(fn, ms, ...a); const id = ST((...x) => { short.delete(id); return fn(...x); }, ms, ...a); short.add(id); return id; };
+  window.clearTimeout = (id) => { short.delete(id); return CT(id); };
+  window.clearInterval = (id) => { short.delete(id); return CI(id); };
+  window.__qwsTimers = () => short.size;
+  const idle = (d) => { if (!d || !d.didTimeout) window.__qwsIdle++; window.requestIdleCallback(idle); };
+  if (window.requestIdleCallback) window.requestIdleCallback(idle);
   // (the dev bar of the dev build keeps changing on its own: its changes are not the page's)
-  const watch = () => new MutationObserver((list) => { if (list.some((m) => !(m.target.closest ? m.target : m.target.parentElement)?.closest?.('[data-devbar]'))) window.__qwsChanged = performance.now(); }).observe(document.documentElement, { subtree: true, childList: true, characterData: true, attributes: true });
+  const watch = () => new MutationObserver((list) => { if (list.some((m) => !(m.target.closest ? m.target : m.target.parentElement)?.closest?.('[data-devbar]'))) { window.__qwsChanged = performance.now(); window.__qwsBeatAt = window.__qwsBeat; window.__qwsIdleAt = window.__qwsIdle; } }).observe(document.documentElement, { subtree: true, childList: true, characterData: true, attributes: true });
   if (document.documentElement) watch(); else document.addEventListener('readystatechange', watch, { once: true });
   // the dev bar of the dev build is no part of the app a reader sees: kept off the screenshots
   document.addEventListener('DOMContentLoaded', () => { const st = document.createElement('style'); st.textContent = '[data-devbar]{display:none!important}'; document.head.appendChild(st); });
@@ -285,7 +326,7 @@ async function capture() {
       // Math.random, seeded: the same draws in every run of one build
       let x = 0x9e3779b9; Math.random = () => { x |= 0; x = (x + 0x6d2b79f5) | 0; let t = Math.imul(x ^ (x >>> 15), 1 | x); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
     }, [seed, c.day]);
-    await ctx.addInitScript(PAGE_LIB);
+    await ctx.addInitScript(PAGE_LIB, FALLBACK);
     await ctx.route((u) => !/^https?:\/\/(127\.0\.0\.1|localhost)[:/]/.test(String(u)), async (route) => {
       const url = route.request().url();
       if (/supabase\.co\/rest\/v1\/entitlements/.test(url)) return route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(signedIn ? [{ user_id: UID, tier, has_founding: false, has_self_report: false }] : []) });
@@ -298,21 +339,32 @@ async function capture() {
   }
 
   // wait for the screen to hold still: nothing on the page changed for 350 ms (a MutationObserver of PAGE_LIB),
-  // no animation running, every picture in
+  // no animation running, every picture in, no request in flight, no short timer of the page waiting, the page's own
+  // time (below), and the app's loading screen (ScreenFallback) not on. While the loading screen is on, the wait is held open, to 45 s: a chunk that has arrived
+  // is still parsed for a while on a loaded machine, with nothing in flight and nothing changing.
   let timeouts = 0; const tmo = new WeakMap(); const inflight = new WeakMap();
-  // the requests of a page to the app's own server not yet answered
-  const track = (page) => { inflight.set(page, 0); const mine = (r) => /^https?:\/\/(127\.0\.0\.1|localhost)[:/]/.test(r.url()); page.on('request', (r) => { if (mine(r)) inflight.set(page, inflight.get(page) + 1); }); for (const ev of ['requestfinished', 'requestfailed']) page.on(ev, (r) => { if (mine(r)) inflight.set(page, Math.max(0, inflight.get(page) - 1)); }); };
+  // the requests of a page not yet answered: to the app's own server, and the ones this tool answers in its place (the
+  // account, the tier): on a loaded machine the answer itself takes a while. The fonts of the open network are left out.
+  const track = (page) => { inflight.set(page, 0); const mine = (r) => /^https?:/.test(r.url()) && !/^https?:\/\/fonts\.(googleapis|gstatic)\.com\//.test(r.url()); page.on('request', (r) => { if (mine(r)) inflight.set(page, inflight.get(page) + 1); }); for (const ev of ['requestfinished', 'requestfailed']) page.on(ev, (r) => { if (mine(r)) inflight.set(page, Math.max(0, inflight.get(page) - 1)); }); };
   async function settle(page) {
-    const end = Date.now() + 9000; let still = false;
+    let end = Date.now() + 9000; const hard = Date.now() + 45000; let still = false; let timersAt = null;
     await sleep(90);
     while (Date.now() < end) {
       const st = await page.evaluate(() => {
         const busy = document.getAnimations().filter((a) => a.playState === 'running' && a.effect?.getComputedTiming?.().iterations !== Infinity).length
           + [...document.images].filter((i) => i.getClientRects().length && !i.complete).length;
-        return { quiet: performance.now() - (window.__qwsChanged || 0), busy, ready: !!window.__qws && !!document.body };
+        return { quiet: performance.now() - (window.__qwsChanged || 0), busy, ready: !!window.__qws && !!document.body, loading: !!window.__qws && window.__qws.loading(), beats: (window.__qwsBeat || 0) - (window.__qwsBeatAt || 0), idles: window.requestIdleCallback ? (window.__qwsIdle || 0) - (window.__qwsIdleAt || 0) : 9, beat: window.__qwsBeat || 0, timers: window.__qwsTimers ? window.__qwsTimers() : 0 };
       }).catch(() => null);
       // a lazy screen still on its way (its chunk in flight, the Suspense fallback on screen) is not still
-      if (st && st.ready && !st.busy && st.quiet >= 350 && !(inflight.get(page) > 0)) { still = true; break; }
+      // the page's own time: ten beats of its timer since the last change, and its main thread idle twice (or forty beats)
+      const calm = st && st.beats >= 10 && (st.idles >= 2 || st.beats >= 40);
+      if (st && st.ready && !st.busy && !st.loading && calm && st.quiet >= 350 && !(inflight.get(page) > 0)) {
+        // a short timer of the page still waiting: not still yet. Not held longer than sixty beats (a second and a half
+        // of the page's own time): each such timer fires within a second, and a chain of them must not stop the walk.
+        if (!st.timers) { still = true; break; }
+        if (timersAt == null) timersAt = st.beat; else if (st.beat - timersAt >= 60) { still = true; break; }
+      } else timersAt = null;
+      if (st && st.loading) end = Math.min(hard, Math.max(end, Date.now() + 9000));
       await sleep(st && !st.busy ? Math.max(40, 360 - st.quiet) : 90);
     }
     if (!still) { timeouts++; tmo.set(page, (tmo.get(page) || 0) + 1); }
@@ -321,9 +373,11 @@ async function capture() {
 
   async function record(P, key, meta) {
     const w = await P.page.evaluate(() => window.__qws.words());
-    const at = await P.page.evaluate((tests) => ({ route: window.__qws.route(), leaf: window.__qws.leaf(), screen: window.__qws.screen(), sheet: window.__qws.sheet(), pages: tests.filter(([, t]) => { try { return window.__qws.meets(t); } catch { return false; } }).map(([id]) => id) }), TESTS);
+    const at = await P.page.evaluate((tests) => ({ route: window.__qws.route(), leaf: window.__qws.leaf(), screen: window.__qws.screen(), sheet: window.__qws.sheet(), loading: window.__qws.loading(), pages: tests.filter(([, t]) => { try { return window.__qws.meets(t); } catch { return false; } }).map(([id]) => id) }), TESTS);
     const sig = sha(`${at.route}\u0000${at.screen}\u0000${at.leaf}\u0000${w.text}\u0000${w.labels}`);
     const rec = { ...meta, ...at, text: w.text, labels: w.labels, sig };
+    if (P.held) { rec.held = true; say(`${key}: read with the navigation still held (the address changed, the words did not)`); }
+    if (!rec.loading) delete rec.loading; else say(`${key}: read while the app still showed its loading screen ("${FALLBACK}")`);
     if (P.shots) {
       await sleep(120);
       const buf = await P.page.screenshot({ animations: 'disabled', caret: 'hide' });
@@ -337,7 +391,7 @@ async function capture() {
   // screen as it was), then the start's own taps
   async function open(P, root) {
     const sc = SCRIPTED[root];
-    await P.page.goto('about:blank').catch(() => {}); inflight.set(P.page, 0);
+    await P.page.goto('about:blank').catch(() => {}); inflight.set(P.page, 0); P.held = false;
     await P.page.goto(`${base}#/${sc ? sc.route : root}`, { waitUntil: 'load' }).catch(() => {});
     await P.page.waitForFunction(() => !!window.__qws, null, { timeout: 15000 }).catch(() => {});
     await settle(P.page);
@@ -347,13 +401,27 @@ async function capture() {
   // one tap: 'next' (the reader's next card), 'text:<re>' (the first button whose words match), or a target of targets()
   async function step(P, s) {
     let ok = false;
+    const sight = () => P.page.evaluate(() => { const w = window.__qws.words(); return { route: window.__qws.route().split('?')[0], words: `${w.text}\u0000${w.labels}` }; }).catch(() => null);
+    const before = await sight();
     // a screen still arriving may not show the target yet: look again, three times
     for (let t = 0; t < 4 && !ok; t++) {
       if (t) { await sleep(700); await settle(P.page); }
       ok = await P.page.evaluate((k) => (k === 'next' ? window.__qws.next() : k.startsWith('text:') ? window.__qws.tapText(k.slice(5)) : window.__qws.tap(k)), s).catch(() => false);
     }
-    if (ok) await settle(P.page);
-    return ok;
+    if (!ok) return false;
+    await settle(P.page);
+    // the address changed and the words did not: the navigation is still held (see heldNav). Wait for the words, to 30 s.
+    P.held = false;
+    if (before) {
+      const end = Date.now() + 30000;
+      for (;;) {
+        const now = await sight();
+        P.held = Boolean(now && now.route !== before.route && now.words === before.words);
+        if (!P.held || Date.now() > end) break;
+        await sleep(300); await settle(P.page);
+      }
+    }
+    return true;
   }
   // replay the taps of a path from the start; false when a tap is no longer there
   async function replay(P, root, steps) {
@@ -394,7 +462,7 @@ async function capture() {
           if (k === 0) opened = d === 0 || fresh;
           if (d < depth && (k === 0 ? opened : opened && !more)) for (const t of await page.evaluate(() => window.__qws.targets())) queue.push([...chain, t]);
           if (!more) break;
-          await page.evaluate(() => window.__qws.next()); await settle(page);
+          await page.evaluate(() => window.__qws.next()); await settle(page); P.held = false;
           chain = [...chain, 'next'];
         }
       }
@@ -416,32 +484,48 @@ async function capture() {
   for (let i = jobs.length - 1; i >= 0; i--) {
     const [c, tier] = jobs[i]; const f = jobFile(c, tier);
     if (!fs.existsSync(f)) continue;
-    const j = JSON.parse(fs.readFileSync(f, 'utf8')); Object.assign(screens, j.screens); log.push(...j.log); timeouts += j.timeouts || 0;
+    const j = JSON.parse(fs.readFileSync(f, 'utf8'));
+    // a job kept with a screen read too early (a run of the tool before it waited these out) is walked again
+    if (tooEarly(j.screens).length) { console.log(`  ${c.id} ${tier}: kept with ${tooEarly(j.screens).length} screens read too early (the loading screen, a navigation still held), walked again`); continue; }
+    Object.assign(screens, j.screens); log.push(...j.log); timeouts += j.timeouts || 0;
     jobs.splice(i, 1); resumed++; done++; total += Object.keys(j.screens).length;
   }
   if (resumed) console.log(`  ${resumed} cases and tiers read back from ${JOBS}`);
   await Promise.all(Array.from({ length: par }, async () => {
     while (jobs.length) {
       const [c, tier, rs] = jobs.shift();
-      const logAt = log.length;
-      const ctx = await context(c, tier); const page = await ctx.newPage(); track(page);
-      const errs = []; page.on('pageerror', (e) => errs.push(String(e).slice(0, 160)));
-      const P = { ctx, page, shots: shotCases.has(c.id) };
-      const seen = new Map();   // sig -> key
-      const places = new Set();
-      for (const r of rs) total += await walkRoute(P, c, tier, r, seen, places, errs);
       const own = `${c.id}|${tier}|`;
-      fs.writeFileSync(jobFile(c, tier), JSON.stringify({ screens: Object.fromEntries(Object.entries(screens).filter(([k]) => k.startsWith(own))), log: log.slice(logAt).filter((l) => l.startsWith(own)), timeouts: tmo.get(page) || 0 }));
-      await ctx.close(); done++;
+      const mine = () => Object.entries(screens).filter(([k]) => k.startsWith(own));
+      for (let turn = 1; turn <= 2; turn++) {
+        const ctx = await context(c, tier); const page = await ctx.newPage(); track(page);
+        const errs = []; page.on('pageerror', (e) => errs.push(String(e).slice(0, 160)));
+        const P = { ctx, page, shots: shotCases.has(c.id) };
+        const seen = new Map();   // sig -> key
+        const places = new Set();
+        for (const r of rs) await walkRoute(P, c, tier, r, seen, places, errs);
+        const bad = tooEarly(Object.fromEntries(mine())).length;
+        if (!bad) fs.writeFileSync(jobFile(c, tier), JSON.stringify({ screens: Object.fromEntries(mine()), log: log.filter((l) => l.startsWith(own)), timeouts: tmo.get(page) || 0 }));
+        await ctx.close();
+        if (!bad) break;
+        if (turn === 1) {
+          // walked again from nothing: its screens and notes of the first turn are dropped
+          console.log(`  ${c.id} ${tier}: ${bad} screens read too early, walked again`);
+          for (const [k] of mine()) delete screens[k];
+          for (let i = log.length - 1; i >= 0; i--) if (log[i].startsWith(own)) log.splice(i, 1);
+        } else console.log(`  ✗ ${c.id} ${tier}: ${bad} screens read too early in two walks, not kept in jobs/`);
+      }
+      total += mine().length; done++;
       console.log(`  ${c.id} ${tier}: ${done} of ${cases.length * tiers.length} walked, ${total} screens, ${Math.round((Date.now() - t0) / 1000)} s`);
     }
   }));
   await browser.close(); if (server) server.close();
   if (timeouts) say(`${timeouts} waits for a still screen ran out at 9 s (the screen kept changing): their screens are read as they stood`);
-  const meta = { tool: 'tools/qa-words-same.mjs', label: opt.label || null, dist: opt.dist ? path.resolve(opt.dist) : null, base, cases: cases.map((c) => c.id), tiers, routes, depth, deep: [...deep], shots: [...shotCases], max_states: maxStates, resumed, screens: Object.keys(screens).length, seconds: Math.round((Date.now() - t0) / 1000), taken: new Date().toISOString() };
+  const mid = tooEarly(screens);
+  const meta = { tool: 'tools/qa-words-same.mjs', tool_sha1: sha(fs.readFileSync(fileURLToPath(import.meta.url))), read_too_early: mid.length, label: opt.label || null, dist: opt.dist ? path.resolve(opt.dist) : null, base, cases: cases.map((c) => c.id), tiers, routes, depth, deep: [...deep], shots: [...shotCases], max_states: maxStates, resumed, screens: Object.keys(screens).length, seconds: Math.round((Date.now() - t0) / 1000), taken: new Date().toISOString() };
   fs.writeFileSync(path.join(out, 'meta.json'), JSON.stringify(meta, null, 1) + '\n');
   fs.writeFileSync(path.join(out, 'screens.json'), JSON.stringify(Object.fromEntries(Object.keys(screens).sort().map((k) => [k, screens[k]])), null, 0) + '\n');
   fs.writeFileSync(path.join(out, 'log.txt'), log.join('\n') + '\n');
+  if (mid.length) { console.log(`✗ ${mid.length} screens were read too early (the app still showed its loading screen "${FALLBACK}", or a navigation was still held): the capture is not sound. Run the same command again (their jobs are walked again).`); for (const k of mid.slice(0, 20)) console.log(`    ${k}`); process.exitCode = 1; }
   console.log(`captured ${meta.screens} screens of ${cases.length} cases x ${tiers.length} tiers in ${meta.seconds} s (${log.length} notes in log.txt) -> ${out}`);
 }
 
@@ -524,7 +608,10 @@ async function compare() {
     lines.push(`coverage: ${want.size} pages draw the variables asked; A met ${ma.size}, B met ${mb.size}`);
     for (const p of [...want].sort()) lines.push(`    ${p}: A ${ma.get(p) || 0} screens, B ${mb.get(p) || 0}`);
   }
-  const fail = textDiff.length + onlyA.length + onlyB.length + pix.over.length;
+  // a run that holds a screen read too early proves nothing about that route
+  let midN = 0;
+  for (const [n, S0] of [['A', A], ['B', B], ['control', C]]) { if (!S0) continue; const m = tooEarly(FULL.get(S0)); if (m.length) { midN += m.length; lines.push(`✗ ${n} holds ${m.length} screens read too early (the app still showed its loading screen "${FALLBACK}", or a navigation was still held): capture it again. First: ${m[0]}`); } }
+  const fail = textDiff.length + onlyA.length + onlyB.length + pix.over.length + midN;
   lines.push(fail ? `✗ ${fail} differences` : '✓ the same words and the same screens');
   console.log(lines.join('\n'));
   process.exit(fail ? 1 : 0);
