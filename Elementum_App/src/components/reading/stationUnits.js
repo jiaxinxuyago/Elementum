@@ -1,5 +1,5 @@
 // ===================================================================
-// ELEMENTUM · stationUnits — a station key read through the content file (B26 G2, 9 December 2026)
+// ELEMENTUM · stationUnits: a station key read through the content file (B26 G2, 9 December 2026)
 // ===================================================================
 // The reading resolvers (depthResolve.js, chaptersResolve.js, domainsResolve.js) name a unit by its station key
 // ("STAR tianyi · reading.day.now") and keep that key in their page models. The words come from the one content
