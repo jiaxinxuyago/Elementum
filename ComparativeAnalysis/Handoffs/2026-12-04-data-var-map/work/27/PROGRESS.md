@@ -42,3 +42,7 @@ Worktree: scratchpad/wt27, from origin/main 8f806eee.
 - [x] logs/proof-p5-planned-out.log (scripts/p5-planned-out.sh, flip.mjs): A to G pass. Planned words out, live flip brings 84 units in at the right address, flip back gives main's file to the byte.
 - [x] Gates on f3ed3566 (logs/gates.log): all pass, live dist byte for byte main's (705df19e).
 - [x] logs/prove-generators-head.out.txt on f3ed3566: 42 of 42 modes, 0 differences. Frozen at f3ed3566, nothing uncommitted, not pushed.
+
+## After the check (PASS WITH NOTES, three should fix, work/27check/CHECK.md): one more commit
+- Rebased onto 9822f395 (notes only).
+- To do: (1) a key named by a to-write row that holds a word: md check fails and names it, the sync finishes the act (row off, count, provenance "by hand in the station JSON"). (2) content tool: a rebuild never drops a unit the file on disk holds unless --drop <variable id>. (3) READMEs: what going live takes.
