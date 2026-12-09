@@ -1280,11 +1280,7 @@
       "source": {
         "kind": "station",
         "path": "STEM/*.json",
-        "key": "candidates.archetype_name",
-        "also": [
-          "components/onboarding/WelcomeScreen.jsx:19 WELCOME_PLATES (a code copy the welcome screen reads)",
-          "components/dashboard/UpgradeModal.jsx:31 ARCHETYPE_NAMES (a code copy the upgrade welcome reads)"
-        ]
+        "key": "candidates.archetype_name"
       },
       "pages": [
         "firstrun.welcome",
@@ -1321,7 +1317,7 @@
       ],
       "flags": [],
       "flag_note": {},
-      "notes": "Two code copies of the ten names exist. A name changed in the station does not reach the welcome screen or the upgrade welcome.",
+      "notes": "The welcome screen and the upgrade welcome read the ten names from the early slice of the content file (src/content/readingContentEager.js), every other page from the content file through content/archetypeSource.js. A name changed in the station reaches all of them (B26 G1, 9 December 2026).",
       "read": "yes",
       "reader": []
     },
@@ -1438,10 +1434,7 @@
       "source": {
         "kind": "station",
         "path": "STEM/*.json",
-        "key": "candidates.dm_claims",
-        "also": [
-          "content/reading/readingContent.js:14 DM_READING (a code copy the Mentor is sent, components/dashboard/consultantPayload.js:149)"
-        ]
+        "key": "candidates.dm_claims"
       },
       "pages": [
         "revelation.story.who",
@@ -1477,10 +1470,7 @@
       "source": {
         "kind": "station",
         "path": "STEM/*.json",
-        "key": "candidates.dm_mechanism",
-        "also": [
-          "content/reading/readingContent.js:14 DM_READING (a code copy the Mentor is sent, components/dashboard/consultantPayload.js:149)"
-        ]
+        "key": "candidates.dm_mechanism"
       },
       "pages": [
         "reading.daymaster.edge",
@@ -10607,19 +10597,16 @@
       "axis": "FAMILY",
       "count": 5,
       "shown_as": "FAMILY × 5",
-      "forms": 8,
+      "forms": 9,
       "form_axis": "PART",
       "alternates": 1,
-      "units": 40,
-      "written": 40,
+      "units": 45,
+      "written": 45,
       "status": "live",
       "source": {
         "kind": "station",
         "path": "FAMILY/*.json",
-        "key": "candidates.day_relation",
-        "also": [
-          "content/dailyGuidance.js:42 RELATIONS (the narrative is a function of the Day Master element and the day element, held in the station with the fill-ins {dm} and {today}. The tone tag stays in code. The app reads this code copy until its B26 batch switches the screen.)"
-        ]
+        "key": "candidates.day_relation"
       },
       "pages": [
         "guidance.mentor"
@@ -10630,49 +10617,7 @@
       "flag_note": {
         "AXIS_CHANGED": "FAMILY: REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces. The code keys them five ways (K2_FUNCTIONS, FAMILY_FN, RELATION_LABELS, FN_OF_FAMILY, the chartDepth FAMILY map) and every page of the new design draws them as the five functions."
       },
-      "notes": "Units as counted by work/1b: 35 lines and 5 labels (label, tone, narrative, do this, avoid, for each of five relations of the day stem to the Day Master). Sent to the Mentor by consultantPayload.js:102 and never drawn (ruling 16).",
-      "lock_base": {
-        "FAMILY/core.json · day_relation.avoid[0]": "66e2dd5373cd",
-        "FAMILY/core.json · day_relation.avoid[1]": "f063443efa58",
-        "FAMILY/core.json · day_relation.avoid[2]": "b10cd2498021",
-        "FAMILY/core.json · day_relation.doThis[0]": "74563eb4d628",
-        "FAMILY/core.json · day_relation.doThis[1]": "a0d389e58108",
-        "FAMILY/core.json · day_relation.doThis[2]": "d949f5ef5194",
-        "FAMILY/core.json · day_relation.label": "2ec33b789572",
-        "FAMILY/core.json · day_relation.narrative": "5654656f3001",
-        "FAMILY/drive.json · day_relation.avoid[0]": "340c0eaaf480",
-        "FAMILY/drive.json · day_relation.avoid[1]": "988092020194",
-        "FAMILY/drive.json · day_relation.avoid[2]": "791281a38974",
-        "FAMILY/drive.json · day_relation.doThis[0]": "8c079b4f13b8",
-        "FAMILY/drive.json · day_relation.doThis[1]": "1d465ac4aafd",
-        "FAMILY/drive.json · day_relation.doThis[2]": "a2f8420d0cd8",
-        "FAMILY/drive.json · day_relation.label": "44182cd2312b",
-        "FAMILY/drive.json · day_relation.narrative": "23e920245646",
-        "FAMILY/duty.json · day_relation.avoid[0]": "1b09cce89dc5",
-        "FAMILY/duty.json · day_relation.avoid[1]": "12459a7dbd40",
-        "FAMILY/duty.json · day_relation.avoid[2]": "e1fd1011422b",
-        "FAMILY/duty.json · day_relation.doThis[0]": "f9cbd0375486",
-        "FAMILY/duty.json · day_relation.doThis[1]": "0ff33572aa4e",
-        "FAMILY/duty.json · day_relation.doThis[2]": "0cb561e72027",
-        "FAMILY/duty.json · day_relation.label": "67991e90457e",
-        "FAMILY/duty.json · day_relation.narrative": "c46388113560",
-        "FAMILY/root.json · day_relation.avoid[0]": "d40475fc1ed5",
-        "FAMILY/root.json · day_relation.avoid[1]": "82a4ff84ed23",
-        "FAMILY/root.json · day_relation.avoid[2]": "de65fbdb3e73",
-        "FAMILY/root.json · day_relation.doThis[0]": "c54a74b8e1af",
-        "FAMILY/root.json · day_relation.doThis[1]": "681b1ed8e300",
-        "FAMILY/root.json · day_relation.doThis[2]": "0a385be6fa0a",
-        "FAMILY/root.json · day_relation.label": "1a71972c7cf6",
-        "FAMILY/root.json · day_relation.narrative": "ffb7e0ac4aed",
-        "FAMILY/voice.json · day_relation.avoid[0]": "16bc833c1065",
-        "FAMILY/voice.json · day_relation.avoid[1]": "57e12c712fee",
-        "FAMILY/voice.json · day_relation.avoid[2]": "c44c5eaaba91",
-        "FAMILY/voice.json · day_relation.doThis[0]": "e9fa36818bda",
-        "FAMILY/voice.json · day_relation.doThis[1]": "1956fadaabfb",
-        "FAMILY/voice.json · day_relation.doThis[2]": "38dc104cd7a0",
-        "FAMILY/voice.json · day_relation.label": "9d99ddcc9ad4",
-        "FAMILY/voice.json · day_relation.narrative": "7b83a21beb03"
-      }
+      "notes": "Units: 45, nine for each of the five relations of the day stem to the Day Master (a label, a tone tag, a narrative, three lines to do, three to avoid). The tone tag joined the station on 9 December 2026 (B26 G1): until then it was typed in code and counted nowhere. Sent to the Mentor by consultantPayload.js:102 and never drawn (ruling 16). content/dailyGuidance.js reads all of it from the content file."
     },
     {
       "id": "code.facesContent.PERSONA_READING",
@@ -10690,69 +10635,14 @@
       "source": {
         "kind": "station",
         "path": "GOD/*.json",
-        "key": "candidates.persona_reading",
-        "also": [
-          "content/reading/facesContent.js:73 PERSONA_READING (The app reads this code copy until its B26 batch switches the screen.)"
-        ]
+        "key": "candidates.persona_reading"
       },
       "pages": [
         "guidance.mentor"
       ],
       "flags": [],
       "flag_note": {},
-      "notes": "Lede tail, r, pull and x lines for each god, 50 units. Sent to the Mentor by consultantPayload.js:155 and never drawn (ruling 16).",
-      "lock_base": {
-        "GOD/bijian.json · persona_reading.ledeTail": "e21eac800c0e",
-        "GOD/bijian.json · persona_reading.pull": "895669902970",
-        "GOD/bijian.json · persona_reading.r[0]": "bb81e6028f10",
-        "GOD/bijian.json · persona_reading.r[1]": "8747718a8ae5",
-        "GOD/bijian.json · persona_reading.x": "f0ef7c4b56f8",
-        "GOD/jiecai.json · persona_reading.ledeTail": "ba3341173ee1",
-        "GOD/jiecai.json · persona_reading.pull": "9df98ff4528e",
-        "GOD/jiecai.json · persona_reading.r[0]": "1db7aa71aeb3",
-        "GOD/jiecai.json · persona_reading.r[1]": "7b369673b0a6",
-        "GOD/jiecai.json · persona_reading.x": "c5ed13c764d2",
-        "GOD/piancai.json · persona_reading.ledeTail": "f9d2a8f3fec3",
-        "GOD/piancai.json · persona_reading.pull": "69dc1be19198",
-        "GOD/piancai.json · persona_reading.r[0]": "6bcaffa0cd7f",
-        "GOD/piancai.json · persona_reading.r[1]": "f3d15d346167",
-        "GOD/piancai.json · persona_reading.x": "f19797de1708",
-        "GOD/pianyin.json · persona_reading.ledeTail": "f3f469d7cc0f",
-        "GOD/pianyin.json · persona_reading.pull": "bfcc7de03497",
-        "GOD/pianyin.json · persona_reading.r[0]": "f87f7a37b3a0",
-        "GOD/pianyin.json · persona_reading.r[1]": "06a6c83a7c25",
-        "GOD/pianyin.json · persona_reading.x": "dbd28d2702a7",
-        "GOD/qisha.json · persona_reading.ledeTail": "54eb9b65841a",
-        "GOD/qisha.json · persona_reading.pull": "9291222bcf7a",
-        "GOD/qisha.json · persona_reading.r[0]": "57016e8e0554",
-        "GOD/qisha.json · persona_reading.r[1]": "3545e5e6aec1",
-        "GOD/qisha.json · persona_reading.x": "272f87b95fe9",
-        "GOD/shangguan.json · persona_reading.ledeTail": "bddf2283338e",
-        "GOD/shangguan.json · persona_reading.pull": "560e59d0b7c8",
-        "GOD/shangguan.json · persona_reading.r[0]": "5d1828404e9a",
-        "GOD/shangguan.json · persona_reading.r[1]": "654f129c5ca5",
-        "GOD/shangguan.json · persona_reading.x": "ef9ca4cdf076",
-        "GOD/shishen.json · persona_reading.ledeTail": "4e08e99188f7",
-        "GOD/shishen.json · persona_reading.pull": "3fc81cd1cfae",
-        "GOD/shishen.json · persona_reading.r[0]": "aa9281387b3a",
-        "GOD/shishen.json · persona_reading.r[1]": "59520c31c58e",
-        "GOD/shishen.json · persona_reading.x": "0925da6d79d8",
-        "GOD/zhengcai.json · persona_reading.ledeTail": "c3b51d6349b7",
-        "GOD/zhengcai.json · persona_reading.pull": "8036f49fbd61",
-        "GOD/zhengcai.json · persona_reading.r[0]": "7ac8216047f8",
-        "GOD/zhengcai.json · persona_reading.r[1]": "3f0348326572",
-        "GOD/zhengcai.json · persona_reading.x": "bea393b48a84",
-        "GOD/zhengguan.json · persona_reading.ledeTail": "20a27722bcfd",
-        "GOD/zhengguan.json · persona_reading.pull": "f48a8f8965c0",
-        "GOD/zhengguan.json · persona_reading.r[0]": "9c1829b880bc",
-        "GOD/zhengguan.json · persona_reading.r[1]": "7a56d4a9f771",
-        "GOD/zhengguan.json · persona_reading.x": "2445539d8de8",
-        "GOD/zhengyin.json · persona_reading.ledeTail": "f874a993c653",
-        "GOD/zhengyin.json · persona_reading.pull": "36a415b67051",
-        "GOD/zhengyin.json · persona_reading.r[0]": "3d9794fa5584",
-        "GOD/zhengyin.json · persona_reading.r[1]": "adef850546c5",
-        "GOD/zhengyin.json · persona_reading.x": "0f5235e0ae63"
-      }
+      "notes": "Lede tail, r, pull and x lines for each god, 50 units. Sent to the Mentor by consultantPayload.js:155 and never drawn (ruling 16)."
     },
     {
       "id": "code.archetypeSource.STEM_CARD_DATA.elementIntro",
@@ -10770,39 +10660,14 @@
       "source": {
         "kind": "station",
         "path": "STEM/*.json",
-        "key": "candidates.element_intro",
-        "also": [
-          "content/archetypeSource.js:37 STEM_CARD_DATA[].identity.elementIntro (sent to the Mentor by components/dashboard/consultantPayload.js:148. The station's older copy in __ore.elementIntro stays. The app reads this code copy until its B26 batch switches the screen.)"
-        ]
+        "key": "candidates.element_intro"
       },
       "pages": [
         "guidance.mentor"
       ],
       "flags": [],
       "flag_note": {},
-      "notes": "A punch line and an expand line for each Day Master. Sent to the Mentor in authoredVoice by consultantPayload.js:148 and never drawn (ruling F). The station holds it only as retired content (STEM/*.json __ore.elementIntro). The other legacy fields of the table are in the obsolete list.",
-      "lock_base": {
-        "STEM/bing.json · element_intro.expand": "001f25012af8",
-        "STEM/bing.json · element_intro.punch": "f12f0f255472",
-        "STEM/ding.json · element_intro.expand": "e6c8040ad92b",
-        "STEM/ding.json · element_intro.punch": "3a80101dcd73",
-        "STEM/geng.json · element_intro.expand": "b118b6c61e64",
-        "STEM/geng.json · element_intro.punch": "8ba1ad1ca73c",
-        "STEM/gui.json · element_intro.expand": "73a0e97d8c68",
-        "STEM/gui.json · element_intro.punch": "f3e1c7ef35f2",
-        "STEM/ji.json · element_intro.expand": "76bc4c49534b",
-        "STEM/ji.json · element_intro.punch": "7bec19da38b4",
-        "STEM/jia.json · element_intro.expand": "5f44c65137d1",
-        "STEM/jia.json · element_intro.punch": "7650eed71101",
-        "STEM/ren.json · element_intro.expand": "1ed7124907b3",
-        "STEM/ren.json · element_intro.punch": "ba022ff2a67e",
-        "STEM/wu.json · element_intro.expand": "b24e67a3ca2c",
-        "STEM/wu.json · element_intro.punch": "afe58b3e286c",
-        "STEM/xin.json · element_intro.expand": "ba993b4c6482",
-        "STEM/xin.json · element_intro.punch": "584855fb476a",
-        "STEM/yi.json · element_intro.expand": "dd2cb0f4377a",
-        "STEM/yi.json · element_intro.punch": "cc94ca1b306e"
-      }
+      "notes": "A punch line and an expand line for each Day Master. Sent to the Mentor in authoredVoice by consultantPayload.js:148 and never drawn (ruling F). The station holds it only as retired content (STEM/*.json __ore.elementIntro). The other legacy fields of the table are in the obsolete list."
     },
     {
       "id": "derived.reader_input",
@@ -10893,7 +10758,6 @@
         "path": "FAMILY/*.json",
         "key": "candidates.function_label",
         "also": [
-          "content/k2.js:33 K2_FUNCTIONS[].label (The app reads this code copy until its B26 batch switches the screen.)",
           "engine/almanac/index.js:37 FN_OF_FAMILY (what the Almanac reads)"
         ]
       },
@@ -10936,7 +10800,7 @@
       "flag_note": {
         "AXIS_CHANGED": "FAMILY: REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces. The code keys them five ways (K2_FUNCTIONS, FAMILY_FN, RELATION_LABELS, FN_OF_FAMILY, the chartDepth FAMILY map) and every page of the new design draws them as the five functions."
       },
-      "notes": "One id for the name of a function wherever a page prints it. The same five words also sit in journeyData.js FAMILY_FN and as the keys of content/metrics.js FUNCTION_METRICS. The five function names are held in two tables.",
+      "notes": "One id for the name of a function wherever a page prints it. content/k2.js K2_FUNCTIONS reads the five labels from the content file (B26 G1, 9 December 2026). The same five words also sit in journeyData.js FAMILY_FN, in engine/almanac/index.js FN_OF_FAMILY and as the keys of content/metrics.js FUNCTION_METRICS.",
       "proof": "content/k2.js:33 K2_FUNCTIONS holds the five keys with their labels. journeyData.js:788 fnLabelFor reads the label by the pair cell's function.primary and falls back to FAMILY_FN (journeyData.js:38), which holds the same five words.",
       "proposed_by": "2P1",
       "lock_base": {
@@ -12956,10 +12820,7 @@
       "source": {
         "kind": "station",
         "path": "ELEMENT/*.json",
-        "key": "candidates.best_hours",
-        "also": [
-          "content/dailyGuidance.js:141 ELEMENT_HOURS (The app reads this code copy until its B26 batch switches the screen.)"
-        ]
+        "key": "candidates.best_hours"
       },
       "pages": [
         "guidance.mentor"
@@ -12968,39 +12829,7 @@
       "flag_note": {},
       "notes": "Mentor context under ruling 16: sent to the model and never drawn. 30 units: three windows an element, a time and a line each. Sent to the Mentor as bestHours (components/dashboard/consultantPayload.js:106) and never drawn.",
       "proof": "content/dailyGuidance.js:141 ELEMENT_HOURS holds three windows for each of five elements, a time and a line each. getDailyGuidance returns them as bestHours (line 174) and consultantPayload.js:106 sends bestHours to the Mentor. No page draws them.",
-      "proposed_by": "2P2",
-      "lock_base": {
-        "ELEMENT/earth.json · best_hours[0].line": "7a47a8253675",
-        "ELEMENT/earth.json · best_hours[0].time": "5bb20b1f5eca",
-        "ELEMENT/earth.json · best_hours[1].line": "1ba9205c479b",
-        "ELEMENT/earth.json · best_hours[1].time": "5d29aef504a0",
-        "ELEMENT/earth.json · best_hours[2].line": "944ae8d1d0ff",
-        "ELEMENT/earth.json · best_hours[2].time": "8f390206ac6e",
-        "ELEMENT/fire.json · best_hours[0].line": "169fcbf73f0f",
-        "ELEMENT/fire.json · best_hours[0].time": "5bb20b1f5eca",
-        "ELEMENT/fire.json · best_hours[1].line": "c94a0cef690e",
-        "ELEMENT/fire.json · best_hours[1].time": "00fc2076275c",
-        "ELEMENT/fire.json · best_hours[2].line": "1ae22261b244",
-        "ELEMENT/fire.json · best_hours[2].time": "dc3310c52240",
-        "ELEMENT/metal.json · best_hours[0].line": "3c6072bbe908",
-        "ELEMENT/metal.json · best_hours[0].time": "f25b5e7421e5",
-        "ELEMENT/metal.json · best_hours[1].line": "6a1effe56c88",
-        "ELEMENT/metal.json · best_hours[1].time": "e9674969661a",
-        "ELEMENT/metal.json · best_hours[2].line": "0f828895834d",
-        "ELEMENT/metal.json · best_hours[2].time": "dc3310c52240",
-        "ELEMENT/water.json · best_hours[0].line": "621c55f0e720",
-        "ELEMENT/water.json · best_hours[0].time": "f25b5e7421e5",
-        "ELEMENT/water.json · best_hours[1].line": "c74db56d0edc",
-        "ELEMENT/water.json · best_hours[1].time": "dc3310c52240",
-        "ELEMENT/water.json · best_hours[2].line": "ef79ca162af8",
-        "ELEMENT/water.json · best_hours[2].time": "fd727256e708",
-        "ELEMENT/wood.json · best_hours[0].line": "8dc036a8f37c",
-        "ELEMENT/wood.json · best_hours[0].time": "f25b5e7421e5",
-        "ELEMENT/wood.json · best_hours[1].line": "0239b7040a8b",
-        "ELEMENT/wood.json · best_hours[1].time": "00fc2076275c",
-        "ELEMENT/wood.json · best_hours[2].line": "d7a0ad005ff7",
-        "ELEMENT/wood.json · best_hours[2].time": "8f390206ac6e"
-      }
+      "proposed_by": "2P2"
     },
     {
       "id": "code.CodexScreen.ref",
