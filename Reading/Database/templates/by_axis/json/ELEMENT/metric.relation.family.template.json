@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable metric.relation.family, with nothing to write: the engine or the app works the value out. It gives the variable one file in the folder of its axis, and each slot says where the value comes from.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:6fb05b66542c82f85d233aacedec315e8489618209a7f709ef01951f709ba146",
-  "seal_parts": "7208bff1dc78feed55392b9cbaca5990494b8e2aeef802ee1c756de382c0726e2f38ce1ca8c6d0a762079bac997b997ce8248ad11ff71bc99928ffc90f069c4c226d3f4ece7fb5c3a06f81d374d511c332b6fa9d7a3c203d6991490f6f3f7fe9b3d5ca7ca5073a4e67f9d43ee0c7aa2276d7497a4d829552885b670c4f4d0e12498a0d48d1bab1e939de8287a6a1400bf82fb506ebbf71b128993eb0b6f70c7ba1b5fc2d4740e671dc7042250ae56e7a710c959d",
+  "seal": "sha256:cc32bccaa08480f0973968f05e96a9b96c835347bb541e5fae42ffa693157112",
+  "seal_parts": "7208bff1dc78feed55392b9cbaca5990494b8e2aeef802ee1c756de382c0726e2f38ce1ca8c6d0a762079bac997b997ce8248ad11ff71bc99928ffc90f069c4c226d3f4ece7fb5c3a06f81d374d511c332b6fa9d7a3c203d6991490f6f3f7fe9b3d5ca7ca5073a4e67f9d43ee0c7aa2276d7497a9ade979d885b670c4f4d0e128b77f405d1bab1e939de8287a6a1400bf82fb506ebbf71b128993eb0b6f70c7bf385da51851da93c0da2dbda4ccfc01e324e9873",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "Nothing to write.",
@@ -43,11 +43,11 @@
     "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
   },
   "content_lives_today": {
-    "words": "Code: Elementum_App/src/components/journey/journeyData.js, buildElementScreen · edge (lines 603 to 607).",
+    "words": "Code: Elementum_App/src/components/journey/journeyData.js, buildElementScreen · edge (lines 604 to 608).",
     "source": {
       "kind": "code",
       "path": "components/journey/journeyData.js",
-      "key": "buildElementScreen · edge (lines 603 to 607)"
+      "key": "buildElementScreen · edge (lines 604 to 608)"
     }
   },
   "slot_states": {
@@ -62,10 +62,10 @@
   },
   "slots_listed": "by member",
   "slots": [
-    {"slot":"wood","member":"wood","state":"computed","at":{"kind":"code","file":"Elementum_App/src/components/journey/journeyData.js","key":"buildElementScreen · edge (lines 603 to 607)","entry":"wood"}},
-    {"slot":"fire","member":"fire","state":"computed","at":{"kind":"code","file":"Elementum_App/src/components/journey/journeyData.js","key":"buildElementScreen · edge (lines 603 to 607)","entry":"fire"}},
-    {"slot":"earth","member":"earth","state":"computed","at":{"kind":"code","file":"Elementum_App/src/components/journey/journeyData.js","key":"buildElementScreen · edge (lines 603 to 607)","entry":"earth"}},
-    {"slot":"metal","member":"metal","state":"computed","at":{"kind":"code","file":"Elementum_App/src/components/journey/journeyData.js","key":"buildElementScreen · edge (lines 603 to 607)","entry":"metal"}},
-    {"slot":"water","member":"water","state":"computed","at":{"kind":"code","file":"Elementum_App/src/components/journey/journeyData.js","key":"buildElementScreen · edge (lines 603 to 607)","entry":"water"}}
+    {"slot":"wood","member":"wood","state":"computed","at":{"kind":"code","file":"Elementum_App/src/components/journey/journeyData.js","key":"buildElementScreen · edge (lines 604 to 608)","entry":"wood"}},
+    {"slot":"fire","member":"fire","state":"computed","at":{"kind":"code","file":"Elementum_App/src/components/journey/journeyData.js","key":"buildElementScreen · edge (lines 604 to 608)","entry":"fire"}},
+    {"slot":"earth","member":"earth","state":"computed","at":{"kind":"code","file":"Elementum_App/src/components/journey/journeyData.js","key":"buildElementScreen · edge (lines 604 to 608)","entry":"earth"}},
+    {"slot":"metal","member":"metal","state":"computed","at":{"kind":"code","file":"Elementum_App/src/components/journey/journeyData.js","key":"buildElementScreen · edge (lines 604 to 608)","entry":"metal"}},
+    {"slot":"water","member":"water","state":"computed","at":{"kind":"code","file":"Elementum_App/src/components/journey/journeyData.js","key":"buildElementScreen · edge (lines 604 to 608)","entry":"water"}}
   ]
 }

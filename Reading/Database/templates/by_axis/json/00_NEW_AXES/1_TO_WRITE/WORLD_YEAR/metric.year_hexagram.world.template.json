@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable metric.year_hexagram.world, with nothing to write: the engine or the app works the value out. It gives the variable one file in the folder of its axis, and each slot says where the value comes from.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:5bc0c60d30e2541aedee78880f549b5eecd8986b36023fd1a656247d0404d705",
-  "seal_parts": "1c8e9c1fdc78feedfe697574baca5990494b8e2aeef802ee1c756de382c0726e2f38ce1c945a47cf2992202a997b997ce8248ad1333a02ae2b6f285c86d78a66514396b6d5d64d91a06f81d374d511c332b6fa9d7a3c203d6991490f3b0e5616f7e669bfa5073a4e67f9d43ee0c7aa2276d7497af172880e885b670cec20f4eb93d7fa8ed1bab1e99eafc1aca6a1400b56d6f9a6ebbf71b128993eb0b6f70c7b466f32d5ac47ddb5e26b9a827833d8a1787414b5a0d04be2cc1ed8ca155b280447d798c3",
+  "seal": "sha256:60b468aa914d08248cc3bd24dfca1dfb466fb12f9fb2e03d919d45fb69eed0e9",
+  "seal_parts": "1c8e9c1fdc78feedfe697574baca5990494b8e2aeef802ee1c756de382c0726e2f38ce1c945a47cf2992202a997b997ce8248ad1333a02ae2b6f285c86d78a66514396b6d5d64d91a06f81d374d511c332b6fa9d7a3c203d6991490f3b0e5616f7e669bfa5073a4e67f9d43ee0c7aa2276d7497a872e2e8a885b670cec20f4eb1a00508dd1bab1e99eafc1aca6a1400b56d6f9a6ebbf71b128993eb0b6f70c7b2544af20e200c60b5a5142f2d0c78d5fd75cecaf35e9b0e65f7942de95c5291f37ea7505",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "Nothing to write.",
@@ -43,11 +43,11 @@
     "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
   },
   "content_lives_today": {
-    "words": "Code: Elementum_App/src/engine/almanac/yearReactions.js, WORLD (line 94).",
+    "words": "Code: Elementum_App/src/engine/almanac/yearReactions.js, WORLD (line 95).",
     "source": {
       "kind": "code",
       "path": "engine/almanac/yearReactions.js",
-      "key": "WORLD (line 94)"
+      "key": "WORLD (line 95)"
     }
   },
   "slot_states": {
@@ -62,14 +62,14 @@
   },
   "slots_listed": "by member",
   "slots": [
-    {"slot":"2024","member":"2024","state":"computed","at":{"kind":"code","file":"Elementum_App/src/engine/almanac/yearReactions.js","key":"WORLD (line 94)","entry":"2024"}},
-    {"slot":"2025","member":"2025","state":"computed","at":{"kind":"code","file":"Elementum_App/src/engine/almanac/yearReactions.js","key":"WORLD (line 94)","entry":"2025"}},
-    {"slot":"2026","member":"2026","state":"computed","at":{"kind":"code","file":"Elementum_App/src/engine/almanac/yearReactions.js","key":"WORLD (line 94)","entry":"2026"}},
-    {"slot":"2027","member":"2027","state":"computed","at":{"kind":"code","file":"Elementum_App/src/engine/almanac/yearReactions.js","key":"WORLD (line 94)","entry":"2027"}},
-    {"slot":"2028","member":"2028","state":"computed","at":{"kind":"code","file":"Elementum_App/src/engine/almanac/yearReactions.js","key":"WORLD (line 94)","entry":"2028"}},
-    {"slot":"2029","member":"2029","state":"computed","at":{"kind":"code","file":"Elementum_App/src/engine/almanac/yearReactions.js","key":"WORLD (line 94)","entry":"2029"}},
-    {"slot":"2030","member":"2030","state":"computed","at":{"kind":"code","file":"Elementum_App/src/engine/almanac/yearReactions.js","key":"WORLD (line 94)","entry":"2030"}},
-    {"slot":"2031","member":"2031","state":"computed","at":{"kind":"code","file":"Elementum_App/src/engine/almanac/yearReactions.js","key":"WORLD (line 94)","entry":"2031"}},
-    {"slot":"2032","member":"2032","state":"computed","at":{"kind":"code","file":"Elementum_App/src/engine/almanac/yearReactions.js","key":"WORLD (line 94)","entry":"2032"}}
+    {"slot":"2024","member":"2024","state":"computed","at":{"kind":"code","file":"Elementum_App/src/engine/almanac/yearReactions.js","key":"WORLD (line 95)","entry":"2024"}},
+    {"slot":"2025","member":"2025","state":"computed","at":{"kind":"code","file":"Elementum_App/src/engine/almanac/yearReactions.js","key":"WORLD (line 95)","entry":"2025"}},
+    {"slot":"2026","member":"2026","state":"computed","at":{"kind":"code","file":"Elementum_App/src/engine/almanac/yearReactions.js","key":"WORLD (line 95)","entry":"2026"}},
+    {"slot":"2027","member":"2027","state":"computed","at":{"kind":"code","file":"Elementum_App/src/engine/almanac/yearReactions.js","key":"WORLD (line 95)","entry":"2027"}},
+    {"slot":"2028","member":"2028","state":"computed","at":{"kind":"code","file":"Elementum_App/src/engine/almanac/yearReactions.js","key":"WORLD (line 95)","entry":"2028"}},
+    {"slot":"2029","member":"2029","state":"computed","at":{"kind":"code","file":"Elementum_App/src/engine/almanac/yearReactions.js","key":"WORLD (line 95)","entry":"2029"}},
+    {"slot":"2030","member":"2030","state":"computed","at":{"kind":"code","file":"Elementum_App/src/engine/almanac/yearReactions.js","key":"WORLD (line 95)","entry":"2030"}},
+    {"slot":"2031","member":"2031","state":"computed","at":{"kind":"code","file":"Elementum_App/src/engine/almanac/yearReactions.js","key":"WORLD (line 95)","entry":"2031"}},
+    {"slot":"2032","member":"2032","state":"computed","at":{"kind":"code","file":"Elementum_App/src/engine/almanac/yearReactions.js","key":"WORLD (line 95)","entry":"2032"}}
   ]
 }

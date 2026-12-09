@@ -41,7 +41,7 @@
       "shown": "Facts each measure was read from - code.compatMetrics.TIE_WORD - TIE × 7",
       "type": "text.vocab",
       "from": "advisor",
-      "when": "slot: the tie between the day's branch and a branch of the chart (dayMetrics.js keeps its own copy of the seven words, line 65)",
+      "when": "slot: the tie between the day's branch and a branch of the chart (dayMetrics.js reads the same seven words from code.compatMetrics.TIE_WORD since B26 G4, line 65)",
       "flags": [
         "SPECIAL_FAMILY"
       ]
@@ -52,7 +52,7 @@
       "shown": "Facts each measure was read from - code.compatMetrics.TIE_WORD - TIE × 7",
       "type": "text.vocab",
       "from": "advisor",
-      "when": "slot: the tie between the day's branch and a branch of the chart (dayMetrics.js keeps its own copy of the seven words, line 65)",
+      "when": "slot: the tie between the day's branch and a branch of the chart (dayMetrics.js reads the same seven words from code.compatMetrics.TIE_WORD since B26 G4, line 65)",
       "flags": [
         "SPECIAL_FAMILY"
       ]

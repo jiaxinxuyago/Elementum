@@ -22,7 +22,7 @@
         "test": {
           "hash": "loading"
         },
-        "how": "route loading (the screen state of App.jsx, FLOW line 260). __goto('loading')"
+        "how": "route loading (the screen state of App.jsx, FLOW line 309). __goto('loading')"
       },
       "fields": [
         {
@@ -82,7 +82,7 @@
         "test": {
           "hash": "step1"
         },
-        "how": "route step1 (App.jsx FLOW line 249 to 260). __goto('step1')"
+        "how": "route step1 (App.jsx FLOW line 299 to 309). __goto('step1')"
       },
       "fields": [
         {
@@ -153,7 +153,7 @@
         "test": {
           "hash": "step2"
         },
-        "how": "route step2 (App.jsx FLOW line 249 to 260). __goto('step2')"
+        "how": "route step2 (App.jsx FLOW line 299 to 309). __goto('step2')"
       },
       "fields": [
         {
@@ -225,7 +225,7 @@
         "test": {
           "hash": "step3"
         },
-        "how": "route step3 (App.jsx FLOW line 249 to 260). __goto('step3')"
+        "how": "route step3 (App.jsx FLOW line 299 to 309). __goto('step3')"
       },
       "fields": [
         {
@@ -297,7 +297,7 @@
         "test": {
           "hash": "step4"
         },
-        "how": "route step4 (App.jsx FLOW line 249 to 260). __goto('step4')"
+        "how": "route step4 (App.jsx FLOW line 299 to 309). __goto('step4')"
       },
       "fields": [
         {
@@ -371,7 +371,7 @@
         "test": {
           "hash": "step4a"
         },
-        "how": "route step4a (App.jsx FLOW line 249 to 260). __goto('step4a')"
+        "how": "route step4a (App.jsx FLOW line 299 to 309). __goto('step4a')"
       },
       "fields": [
         {
@@ -393,7 +393,7 @@
           "sel": "div.el-shell > div.el-frame > svg",
           "flags": [],
           "flag_note": {},
-          "note": "Six fixed tiles, each with the sign of its element: late night water, early morning and morning wood, midday fire, afternoon metal, evening earth (OnboardingSteps.jsx:281 to 288, ElementSign at line 321). The same for every reader. Not picked by the chart."
+          "note": "Six fixed tiles, each with the sign of its element: late night water, early morning and morning wood, midday fire, afternoon metal, evening earth (OnboardingSteps.jsx:290 to 297, ElementSign at line 330). The same for every reader. Not picked by the chart."
         }
       ],
       "fixed": {
@@ -459,7 +459,7 @@
         "test": {
           "hash": "step5"
         },
-        "how": "route step5 (App.jsx FLOW line 249 to 260). __goto('step5')"
+        "how": "route step5 (App.jsx FLOW line 299 to 309). __goto('step5')"
       },
       "fields": [
         {
@@ -548,7 +548,7 @@
         "test": {
           "hash": "step6"
         },
-        "how": "route step6 (App.jsx FLOW line 249 to 260). __goto('step6')"
+        "how": "route step6 (App.jsx FLOW line 299 to 309). __goto('step6')"
       },
       "fields": [],
       "fixed": {
@@ -594,7 +594,7 @@
         "test": {
           "hash": "step6a"
         },
-        "how": "route step6a (App.jsx FLOW line 249 to 260). __goto('step6a')"
+        "how": "route step6a (App.jsx FLOW line 299 to 309). __goto('step6a')"
       },
       "fields": [],
       "fixed": {
@@ -641,7 +641,7 @@
         "test": {
           "hash": "step7"
         },
-        "how": "route step7 (App.jsx FLOW line 249 to 260). __goto('step7')"
+        "how": "route step7 (App.jsx FLOW line 299 to 309). __goto('step7')"
       },
       "fields": [],
       "fixed": {
@@ -690,7 +690,7 @@
         "test": {
           "hash": "step7a"
         },
-        "how": "route step7a (App.jsx FLOW line 249 to 260). __goto('step7a')"
+        "how": "route step7a (App.jsx FLOW line 299 to 309). __goto('step7a')"
       },
       "fields": [
         {
@@ -759,7 +759,7 @@
         "test": {
           "hash": "welcome"
         },
-        "how": "route welcome (App.jsx line 528). The block div.welcome-tagline holds the plates"
+        "how": "route welcome (App.jsx line 634). The block div.welcome-tagline holds the plates"
       },
       "fields": [
         {
@@ -781,7 +781,7 @@
           "sel": "div.el-shell > div.el-frame > div.welcome-tagline > img~16/400",
           "flags": [],
           "flag_note": {},
-          "note": "All ten plates cross-fade for every reader (WelcomeScreen.jsx WelcomePlates, line 20). Not picked by the chart."
+          "note": "All ten plates cross-fade for every reader (WelcomeScreen.jsx WelcomePlates, line 24). Not picked by the chart."
         },
         {
           "field": "Day Master name under the plate",
@@ -802,7 +802,7 @@
           "sel": "div.el-shell > div.el-frame > div.welcome-tagline > span~21/600",
           "flags": [],
           "flag_note": {},
-          "note": "The ten names are typed again in WelcomeScreen.jsx WELCOME_PLATES (line 19), a code copy of the station names. All ten show in turn for every reader."
+          "note": "The ten names are typed again in WelcomeScreen.jsx WELCOME_PLATES (line 23), a code copy of the station names. All ten show in turn for every reader."
         }
       ],
       "fixed": {
@@ -21037,7 +21037,7 @@
           "flag_note": {
             "SPECIAL_FAMILY": "FAMILY_PERIOD_POLE: Computed for a period, not a standing class of the chart. PERIOD_LEAD: Computed from a day against the chart."
           },
-          "note": "headline() in almanacResolve.js:47 joins two units of TEMPLATED/tpl_almanac.json with \", and\" (line 57). The census gave ELEMENT_PAIR.head on some rows of this slot, which is wrong (QA2 note 1). The base holds both halves as one variable keyed by the lead: the first half is keyed by FAMILY·POLE (see disputes_3.md)."
+          "note": "headline() in almanacResolve.js:93 joins two units of TEMPLATED/tpl_almanac.json with \", and\" (line 103). The census gave ELEMENT_PAIR.head on some rows of this slot, which is wrong (QA2 note 1). The base holds both halves as one variable keyed by the lead: the first half is keyed by FAMILY·POLE (see disputes_3.md)."
         },
         {
           "field": "Header: three keywords",
@@ -22052,7 +22052,7 @@
               "flags": [
                 "SPECIAL_FAMILY"
               ],
-              "when": "slot: the tie between the day's branch and a branch of the chart (dayMetrics.js keeps its own copy of the seven words, line 65)"
+              "when": "slot: the tie between the day's branch and a branch of the chart (dayMetrics.js reads the same seven words from code.compatMetrics.TIE_WORD since B26 G4, line 65)"
             },
             {
               "var": "code.archetypeSchema.ELEMENTS",
@@ -22193,7 +22193,7 @@
               "flags": [
                 "SPECIAL_FAMILY"
               ],
-              "when": "slot: the tie between the day's branch and a branch of the chart (dayMetrics.js keeps its own copy of the seven words, line 65)"
+              "when": "slot: the tie between the day's branch and a branch of the chart (dayMetrics.js reads the same seven words from code.compatMetrics.TIE_WORD since B26 G4, line 65)"
             },
             {
               "var": "code.archetypeSchema.ELEMENTS",
@@ -23052,7 +23052,7 @@
           "flag_note": {
             "SPECIAL_FAMILY": "DAY_SIGN: Keyed by a day's computed lead."
           },
-          "note": "×7: Sign in AlmanacViews.jsx:51, id sign-{kind} from signOf (line 49), drawn when the day's loudness is 2 or more. A return, a turned day and a mark draw sign-repeat. The census recorded it as a mark (QA2 note 7)."
+          "note": "×7: Sign in AlmanacViews.jsx:56, id sign-{kind} from signOf (line 54), drawn when the day's loudness is 2 or more. A return, a turned day and a mark draw sign-repeat. The census recorded it as a mark (QA2 note 7)."
         },
         {
           "field": "Days to plan around: date",
@@ -23150,7 +23150,7 @@
           "flag_note": {
             "SPECIAL_FAMILY": "FAMILY_PERIOD_POLE: Computed for a period, not a standing class of the chart. PERIOD_LEAD: Computed from a day against the chart."
           },
-          "note": "×up to 6 rows. headline() in almanacResolve.js:47 joins two units of TEMPLATED/tpl_almanac.json with \", and\" (line 57). The census gave ELEMENT_PAIR.head on some rows of this slot, which is wrong (QA2 note 1). The base holds both halves as one variable keyed by the lead: the first half is keyed by FAMILY·POLE (see disputes_3.md)."
+          "note": "×up to 6 rows. headline() in almanacResolve.js:93 joins two units of TEMPLATED/tpl_almanac.json with \", and\" (line 103). The census gave ELEMENT_PAIR.head on some rows of this slot, which is wrong (QA2 note 1). The base holds both halves as one variable keyed by the lead: the first half is keyed by FAMILY·POLE (see disputes_3.md)."
         }
       ],
       "fixed": {
@@ -24047,7 +24047,7 @@
           "flag_note": {
             "SPECIAL_FAMILY": "FAMILY_PERIOD_POLE: Computed for a period, not a standing class of the chart. PERIOD_LEAD: Computed from a day against the chart."
           },
-          "note": "headline() in almanacResolve.js:47 joins two units of TEMPLATED/tpl_almanac.json with \", and\" (line 57). The census gave ELEMENT_PAIR.head on some rows of this slot, which is wrong (QA2 note 1). The base holds both halves as one variable keyed by the lead: the first half is keyed by FAMILY·POLE (see disputes_3.md)."
+          "note": "headline() in almanacResolve.js:93 joins two units of TEMPLATED/tpl_almanac.json with \", and\" (line 103). The census gave ELEMENT_PAIR.head on some rows of this slot, which is wrong (QA2 note 1). The base holds both halves as one variable keyed by the lead: the first half is keyed by FAMILY·POLE (see disputes_3.md)."
         },
         {
           "field": "Day tile: three keywords",
@@ -24202,7 +24202,7 @@
           "flag_note": {
             "SPECIAL_FAMILY": "FAMILY_PERIOD_POLE: Computed for a period, not a standing class of the chart. PERIOD_LEAD: Computed from a day against the chart."
           },
-          "note": "headline() in almanacResolve.js:47 joins two units of TEMPLATED/tpl_almanac.json with \", and\" (line 57). The census gave ELEMENT_PAIR.head on some rows of this slot, which is wrong (QA2 note 1). The base holds both halves as one variable keyed by the lead: the first half is keyed by FAMILY·POLE (see disputes_3.md)."
+          "note": "headline() in almanacResolve.js:93 joins two units of TEMPLATED/tpl_almanac.json with \", and\" (line 103). The census gave ELEMENT_PAIR.head on some rows of this slot, which is wrong (QA2 note 1). The base holds both halves as one variable keyed by the lead: the first half is keyed by FAMILY·POLE (see disputes_3.md)."
         },
         {
           "field": "Month tile: three keywords",
@@ -24376,7 +24376,7 @@
           "flag_note": {
             "SPECIAL_FAMILY": "FAMILY_PERIOD_POLE: Computed for a period, not a standing class of the chart. PERIOD_LEAD: Computed from a day against the chart."
           },
-          "note": "headline() in almanacResolve.js:47 joins two units of TEMPLATED/tpl_almanac.json with \", and\" (line 57). The census gave ELEMENT_PAIR.head on some rows of this slot, which is wrong (QA2 note 1). The base holds both halves as one variable keyed by the lead: the first half is keyed by FAMILY·POLE (see disputes_3.md). The year's tile reads the same head units as a day and a month."
+          "note": "headline() in almanacResolve.js:93 joins two units of TEMPLATED/tpl_almanac.json with \", and\" (line 103). The census gave ELEMENT_PAIR.head on some rows of this slot, which is wrong (QA2 note 1). The base holds both halves as one variable keyed by the lead: the first half is keyed by FAMILY·POLE (see disputes_3.md). The year's tile reads the same head units as a day and a month."
         },
         {
           "field": "Year tile: three keywords",
@@ -24656,7 +24656,7 @@
           "flag_note": {
             "SPECIAL_FAMILY": "FAMILY_PERIOD_POLE: Computed for a period, not a standing class of the chart. PERIOD_LEAD: Computed from a day against the chart."
           },
-          "note": "headline() in almanacResolve.js:47 joins two units of TEMPLATED/tpl_almanac.json with \", and\" (line 57). The census gave ELEMENT_PAIR.head on some rows of this slot, which is wrong (QA2 note 1). The base holds both halves as one variable keyed by the lead: the first half is keyed by FAMILY·POLE (see disputes_3.md)."
+          "note": "headline() in almanacResolve.js:93 joins two units of TEMPLATED/tpl_almanac.json with \", and\" (line 103). The census gave ELEMENT_PAIR.head on some rows of this slot, which is wrong (QA2 note 1). The base holds both halves as one variable keyed by the lead: the first half is keyed by FAMILY·POLE (see disputes_3.md)."
         },
         {
           "field": "Header: three keywords",
@@ -25533,7 +25533,7 @@
           "flag_note": {
             "SPECIAL_FAMILY": "FAMILY_PERIOD_POLE: Computed for a period, not a standing class of the chart. PERIOD_LEAD: Computed from a day against the chart."
           },
-          "note": "×up to 5 rows. headline() in almanacResolve.js:47 joins two units of TEMPLATED/tpl_almanac.json with \", and\" (line 57). The census gave ELEMENT_PAIR.head on some rows of this slot, which is wrong (QA2 note 1). The base holds both halves as one variable keyed by the lead: the first half is keyed by FAMILY·POLE (see disputes_3.md)."
+          "note": "×up to 5 rows. headline() in almanacResolve.js:93 joins two units of TEMPLATED/tpl_almanac.json with \", and\" (line 103). The census gave ELEMENT_PAIR.head on some rows of this slot, which is wrong (QA2 note 1). The base holds both halves as one variable keyed by the lead: the first half is keyed by FAMILY·POLE (see disputes_3.md)."
         },
         {
           "field": "Codex door: the topic it names",

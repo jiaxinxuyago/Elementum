@@ -46,7 +46,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 | Variable | Name | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Lives today | Pages that draw it |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| [`metric.year_hexagram.world`](../../../../../by_variable/md/metric.year_hexagram.world.md) | The world's sign of the year: a hexagram | metric | WORLD_YEAR × 9 | 1 | 1 | 9 | computed |   | live | code: `src/engine/almanac/yearReactions.js`, WORLD (line 94) | almanac.year.energy.signs |
+| [`metric.year_hexagram.world`](../../../../../by_variable/md/metric.year_hexagram.world.md) | The world's sign of the year: a hexagram | metric | WORLD_YEAR × 9 | 1 | 1 | 9 | computed |   | live | code: `src/engine/almanac/yearReactions.js`, WORLD (line 95) | almanac.year.energy.signs |
 
 ## New since the Beta 1 design (5)
 

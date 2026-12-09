@@ -2,7 +2,7 @@
 
 > **A generated companion of [REA_03](REA_03_Reading_Generation_Schema.md), the data variable map.** This file is written whole by `Elementum_App/tools/build-data-var-map.mjs` from `Reading/Database/datamap/pages.json`. Never edit it: change the source and run the tool. REA_03 holds the law, the flags, the totals, the axis catalogue, the variables, the obsolete list and the index of these pages (M5). The pages are a file of their own so that each document stays small enough for github.com to render.
 
-<!-- Made from Reading/Database/datamap/ (source hash e4cbc80c1b99). -->
+<!-- Made from Reading/Database/datamap/ (source hash 7b45e934125c). -->
 
 139 pages and 1,083 fields, by area, then in the order of the source. A page id names a page template, not a numbered page: a reading whose page count changes with the chart is one template for each kind of page.
 
@@ -2166,7 +2166,7 @@ Note: The page the Advisor door adds: for each of the five measures, its name an
 | Facts each measure was read from - code.dayMetrics.facts - DAY_MEASURE × 5 | text.template | Advisor | NEW_AXIS, SPECIAL_FAMILY, COUNT_UNPROVEN |   |
 | Facts each measure was read from - code.dayMetrics.STAGE_EN - LIFE_STAGE × 12 | text.vocab | Advisor |   | slot: the stage of the Day Master on the day's branch |
 | Facts each measure was read from - FUNCTION_METRICS.bars - FUNCTION_MEASURE × 15 | text.vocab | Advisor |   | slot: the persona of the day's god (bars[].persona, through GOD_EN) |
-| Facts each measure was read from - code.compatMetrics.TIE_WORD - TIE × 7 | text.vocab | Advisor | SPECIAL_FAMILY | slot: the tie between the day's branch and a branch of the chart (dayMetrics.js keeps its own copy of the seven words, line 65) |
+| Facts each measure was read from - code.compatMetrics.TIE_WORD - TIE × 7 | text.vocab | Advisor | SPECIAL_FAMILY | slot: the tie between the day's branch and a branch of the chart (dayMetrics.js reads the same seven words from code.compatMetrics.TIE_WORD since B26 G4, line 65) |
 | Facts each measure was read from - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Advisor |   | slot: the Day Master's element |
 
 Fixed, the same for every reader: 8 interface labels, 7 icons, 1 picture, 0 marks.
@@ -2185,7 +2185,7 @@ Note: The second page of the same list, drawn when five measures do not fit one 
 | Facts each measure was read from - code.dayMetrics.facts - DAY_MEASURE × 5 | text.template | Advisor | NEW_AXIS, SPECIAL_FAMILY, COUNT_UNPROVEN |   |
 | Facts each measure was read from - code.dayMetrics.STAGE_EN - LIFE_STAGE × 12 | text.vocab | Advisor |   | slot: the stage of the Day Master on the day's branch |
 | Facts each measure was read from - FUNCTION_METRICS.bars - FUNCTION_MEASURE × 15 | text.vocab | Advisor |   | slot: the persona of the day's god (bars[].persona, through GOD_EN) |
-| Facts each measure was read from - code.compatMetrics.TIE_WORD - TIE × 7 | text.vocab | Advisor | SPECIAL_FAMILY | slot: the tie between the day's branch and a branch of the chart (dayMetrics.js keeps its own copy of the seven words, line 65) |
+| Facts each measure was read from - code.compatMetrics.TIE_WORD - TIE × 7 | text.vocab | Advisor | SPECIAL_FAMILY | slot: the tie between the day's branch and a branch of the chart (dayMetrics.js reads the same seven words from code.compatMetrics.TIE_WORD since B26 G4, line 65) |
 | Facts each measure was read from - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Advisor |   | slot: the Day Master's element |
 
 Fixed, the same for every reader: 3 interface labels, 3 icons, 1 picture, 0 marks.

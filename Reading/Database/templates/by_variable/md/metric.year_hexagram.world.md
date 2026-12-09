@@ -19,7 +19,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Written | computed |
 | Status | live |
 | Outcomes | `HEXAGRAM` × 64 |
-| Lives today | code: `src/engine/almanac/yearReactions.js`, WORLD (line 94) |
+| Lives today | code: `src/engine/almanac/yearReactions.js`, WORLD (line 95) |
 | New since the Beta 1 design | yes: the old map did not hold it |
 | Flags | `NEW_AXIS`: WORLD_YEAR: No folder in the station and no name in REA_01. To write: 4 of its 5 variables wait for content a ruling asks for (ruling 24).<br>`SPECIAL_FAMILY`: WORLD_YEAR: A calendar class that grows: one entry a year, nine entered. |
 | Notes | Entered by hand for the nine years 2024 to 2032, the same for every reader. The table ends in 2032. |

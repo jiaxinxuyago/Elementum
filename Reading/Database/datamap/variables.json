@@ -8292,7 +8292,7 @@
       "source": {
         "kind": "code",
         "path": "engine/almanac/yearReactions.js",
-        "key": "WORLD (line 94)"
+        "key": "WORLD (line 95)"
       },
       "outcomes": {
         "axis": "HEXAGRAM",
@@ -10352,7 +10352,7 @@
       "flags": [],
       "flag_note": {},
       "notes": "From an outside place search. Never written.",
-      "proof": "components/onboarding/OnboardingSteps.jsx:498 calls searchCities(q, {count: 5}) and line 678 joins admin1 and country with a middle dot.",
+      "proof": "components/onboarding/OnboardingSteps.jsx:509 calls searchCities(q, {count: 5}) and line 689 joins admin1 and country with a middle dot.",
       "proposed_by": "2P1"
     },
     {
@@ -10780,7 +10780,7 @@
       "source": {
         "kind": "code",
         "path": "components/journey/journeyData.js",
-        "key": "buildElementScreen · edge (lines 603 to 607)"
+        "key": "buildElementScreen · edge (lines 604 to 608)"
       },
       "outcomes": {
         "axis": "FAMILY",
@@ -11323,7 +11323,7 @@
         "SPECIAL_FAMILY": "SHOWN: A computed state."
       },
       "notes": "Units 10: five rank words, three state words and the two absent lines of the figure. Slots: the stem asked for and its persona name (GOD.persona_name). B26 S7 (8 December 2026): the words moved into the station file beside the card of SHOWN (owner Q34), read from the code by script, never retyped. Forms 2 (PART), units 13 (the map counted forms 4, units 10): each spelling the code types is a unit of its own, see units_reason. Members beside the axis: rank, absent, frame (members_beside_axis). Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/reading/depthResolve.js, resolveBlueprint · needs[].label, STATE_WORD. B26 G2 (9 December 2026): depthResolve.js reads the content file through the loader, so its 2 places have left source.also. Code places in other files are left, so the lock stays until their batches switch them. B26 G5 (9 December 2026): the screens of J1 and J2 read these words from the content file (the last code places left source.also), so the lock came off.",
-      "proof": "depthResolve.js:298 STATE_WORD has three states (shown, rooted, hidden) and line 290 builds \"{first need|second need|third need|need|support} · {stem}, the {persona} · {state word}\". BlueprintFigures.jsx:136 to 149 prints the same rank and a short state word under each stem seal, and \"not in your chart\" or \"not in your known gates\" for an absent stem.",
+      "proof": "depthResolve.js:298 STATE_WORD has three states (shown, rooted, hidden) and line 301 builds \"{first need|second need|third need|need|support} · {stem}, the {persona} · {state word}\". BlueprintFigures.jsx:136 to 149 prints the same rank and a short state word under each stem seal, and \"not in your chart\" or \"not in your known gates\" for an absent stem.",
       "proposed_by": "2P2",
       "members_beside_axis": {
         "rank": "The rank of a need (first need, second need, third need, need, support): the same five words whatever the state.",
@@ -11541,7 +11541,7 @@
       "flags": [],
       "flag_note": {},
       "notes": "A free number. One id for a year or a date wherever a page prints one.",
-      "proof": "chaptersResolve.js:105 fromYear = birthYear + the chapter's start age, line 135 \"from {startYear}\" of a decade, line 172 the six years from this one on, line 193 the lived years of the decade.",
+      "proof": "chaptersResolve.js:105 fromYear = birthYear + the chapter's start age, line 138 \"from {startYear}\" of a decade, line 182 the six years from this one on, line 207 the lived years of the decade.",
       "proposed_by": "2P2"
     },
     {
@@ -12456,7 +12456,7 @@
         "SPECIAL_FAMILY": "DAY_MEASURE: A measure of a day against the chart, not a standing class of the chart."
       },
       "notes": "Units as counted: 5 names and the 2 ends of the one thread. Owner ruling AD4 named the five. B26 S6 (8 December 2026): the words moved into the station file beside the card of DAY_MEASURE (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: engine: engine/dayMetrics.js, dayMetrics · bars[].label and ends. B26 G4 (9 December 2026): engine/dayMetrics.js reads it from the content file through the door of the dev only part (readingContentDev.js), inside dayMetrics() only: its one reader in the app is the day page of the design pass (AlmanacDayB1.jsx), which the live build drops, so the live build holds neither the call nor the part. The keys of the five measures stay in the engine. No code copy is left, so the lock is off.",
-      "proof": "engine/dayMetrics.js:153 to 157 writes the five labels and the ends Instinct and Intellect. AlmanacDayB1.jsx:316 prints the label over each measure and line 311 sets two of them into the headline.",
+      "proof": "engine/dayMetrics.js:153 to 157 reads the five labels (from the content file since B26 G4) and the ends Instinct and Intellect. AlmanacDayB1.jsx:317 prints the label over each measure and line 312 sets two of them into the headline.",
       "proposed_by": "2P3",
       "dev_only": "The words of the day measures (engine dayMetrics, drawn by the day page of the design pass). The live build drops them. engine/dayMetrics.js (dayMetrics) reads it through the dev part (B26 G4)."
     },

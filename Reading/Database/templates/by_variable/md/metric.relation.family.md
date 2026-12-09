@@ -19,7 +19,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Written | computed |
 | Status | live |
 | Outcomes | `FAMILY` × 5 |
-| Lives today | code: `src/components/journey/journeyData.js`, buildElementScreen · edge (lines 603 to 607) |
+| Lives today | code: `src/components/journey/journeyData.js`, buildElementScreen · edge (lines 604 to 608) |
 | New since the Beta 1 design | yes: the old map did not hold it |
 | Flags | none |
 | Notes | A measure family the inventory missed. One mark an energy. Its outcome is the energy's relation to the Day Master, the same class as FAMILY seen from the Day Master (ruling 3). |
