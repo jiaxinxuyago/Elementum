@@ -20,7 +20,7 @@
 | `shadow_noun` · read-only | Bubble |
 | `family_line` · read-only | This energy is you. It is your identity and how you stand among equals. |
 | `family_key` · read-only | self |
-| `rel_head_fallback` · read-only: still shown from Elementum_App/src/components/journey/journeyData.js, editable once its screen reads the content file | {El} strengthens {the archetype} |
+| `rel_head_fallback` | {El} strengthens {the archetype} |
 | `day_relation.label` | A day that mirrors you |
 | `day_relation.tone` | companion |
 | `day_relation.narrative` | Today carries {today} energy, the same current that runs through your {dm} nature. The day doesn't press you and doesn't feed you. It matches you. Days like this are quietly free: whatever you start runs on your own terms, because the weather isn't pushing either way. |
@@ -32,5 +32,5 @@
 | `day_relation.avoid[2]` | Going it alone when help is genuinely on offer |
 | `function_label` · read-only: still shown from Elementum_App/src/engine/almanac/index.js, editable once its screen reads the content file | Body |
 | `relation_mark` · read-only: still shown from Elementum_App/src/components/journey/EnergyJourney.jsx, editable once its screen reads the content file | your own energy |
-| `fn_word` · read-only: still shown from Elementum_App/src/components/reading/chaptersResolve.js, editable once its screen reads the content file | your own energy |
-| `family_noun` · read-only: still shown from Elementum_App/src/components/reading/depthResolve.js, editable once its screen reads the content file | your own strength |
+| `fn_word` | your own energy |
+| `family_noun` | your own strength |

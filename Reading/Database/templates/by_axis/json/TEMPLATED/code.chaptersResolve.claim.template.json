@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.chaptersResolve.claim, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:313e39ed2962a8128a7952672aa81990686a88c9200840b08926a38a2149ce81",
-  "seal_parts": "d2f432fddc78feedc5083eb8baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc74455fd71364edef4adc7ed6e8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0f1907f919e8961ced5a3cbd74232d87d91a13ed0998c8e7d7a3c203d6991490f6842c3e6203102e76462ded067f9d43ee0c7aa2276d7497a01bc5bf912ec5c5ac854c5f44216b99ca094ff60c48518ba220516833cebd752b7f79a9aebbf71b128993eb0b6f70c7b0f692918cee26cfd5eed3773cc5d3416",
+  "seal": "sha256:c28163557fb9a680964a7f91a539030126ef2c5b1ef4ac37061dd962f7fdfa30",
+  "seal_parts": "d2f432fddc78feedc5083eb8baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc74455fd71364edef4adc7ed6e8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0f1907f919e8961ced5a3cbd74232d87d91a13ed0998c8e7d7a3c203d6991490f6842c3e6203102e76462ded067f9d43ee0c7aa2276d7497a01bc5bf912ec5c5ac854c5f44216b99cc48518ba220516833cebd752b7f79a9aebbf71b128993eb0b6f70c7b0f692918cee26cfd5eed3773cc5d3416",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -52,10 +52,7 @@
     "source": {
       "kind": "station",
       "path": "TEMPLATED/tpl_chapters.json",
-      "key": "candidates.claim",
-      "also": [
-        "components/reading/chaptersResolve.js resolveEnergyChapters claim (labelled \"TEMPLATED tpl_chapters · claim\")"
-      ]
+      "key": "candidates.claim"
     }
   },
   "slot_states": {

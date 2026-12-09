@@ -20,7 +20,7 @@
 | `shadow_noun` · read-only | Echo |
 | `family_line` · read-only | This is what you put out. It is your expression, your talent and your voice. |
 | `family_key` · read-only | output |
-| `rel_head_fallback` · read-only: still shown from Elementum_App/src/components/journey/journeyData.js, editable once its screen reads the content file | {El} draws from {the archetype} |
+| `rel_head_fallback` | {El} draws from {the archetype} |
 | `day_relation.label` | A day to express |
 | `day_relation.tone` | expression |
 | `day_relation.narrative` | Today runs on {today}, the channel your {dm} nature empties through. Days like this favor finishing over judging. The standard you usually hold over other people's work wants to go into your own hands today. Make first. Assess later. |
@@ -32,5 +32,5 @@
 | `day_relation.avoid[2]` | Spending the energy on critique instead of creation |
 | `function_label` · read-only: still shown from Elementum_App/src/engine/almanac/index.js, editable once its screen reads the content file | Expression |
 | `relation_mark` · read-only: still shown from Elementum_App/src/components/journey/EnergyJourney.jsx, editable once its screen reads the content file | You feed {El} |
-| `fn_word` · read-only: still shown from Elementum_App/src/components/reading/chaptersResolve.js, editable once its screen reads the content file | your voice and what you make |
-| `family_noun` · read-only: still shown from Elementum_App/src/components/reading/depthResolve.js, editable once its screen reads the content file | what you make |
+| `fn_word` | your voice and what you make |
+| `family_noun` | what you make |

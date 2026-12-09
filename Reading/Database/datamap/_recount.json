@@ -1,6 +1,6 @@
 {
   "note": "Written by Elementum_App/tools/build-data-var-map.mjs on every plain run (and by tools/qa-data-var-map.mjs --write). Its --check fails when the part of this file that comes from the source (source_hash, and each variable with its status and what the map says) is not the source of today, and warns when only what the station and the code hold has moved since. Never hand-edit.",
-  "source_hash": "a01610931a3914cf34e4a88a67f2996a3939975160ef3589419e5cb1a86ea5f5",
+  "source_hash": "900e7892f94e7e695794f5f003c6faf27b7814e0c604756ff22a055866de27d1",
   "totals": {
     "station_variables": 293,
     "counted": 293,
@@ -8,7 +8,7 @@
     "differ": 0,
     "unclaimed_families": 0,
     "retired_sets_unclaimed": 0,
-    "cited_lines": 1290,
+    "cited_lines": 1228,
     "cited_lines_stale": 0,
     "cited_files_missing": 0,
     "cited_lines_moved": 0,
@@ -3326,7 +3326,7 @@
   "unclaimed": [],
   "retired_unclaimed": [],
   "cited_lines": {
-    "cited": 1290,
+    "cited": 1228,
     "stale": [],
     "missing": [],
     "moved": []

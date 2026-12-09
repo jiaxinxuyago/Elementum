@@ -19,7 +19,7 @@ Fields that draw `code.journeyData.REL_HEAD_FALLBACK`, each as `[UI Field] - [Va
 
 - none today: dormant, it waits behind ELEMENT_PAIR.head and ELEMENT_PAIR.head_yin: all 25 pairs have both
 
-Note: Five patterns, one a tie of the energy to the Day Master. Slots: the element name and the archetype name. Dormant: it cannot show today and nobody needs to write for it. It waits behind ELEMENT_PAIR.head and ELEMENT_PAIR.head_yin: all 25 pairs have both.
+Note: Five patterns, one a tie of the energy to the Day Master. Slots: the element name and the archetype name. Dormant: it cannot show today and nobody needs to write for it. It waits behind ELEMENT_PAIR.head and ELEMENT_PAIR.head_yin: all 25 pairs have both. B26 G2 (9 December 2026): journeyData.js reads the content file through the loader, so its place has left source.also. No code place is left, so the lock is off and the words can be edited in the md twin.
 
 <!-- GENERATED:datamap:variable END -->
 

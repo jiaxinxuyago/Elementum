@@ -20,7 +20,7 @@ Fields that draw `code.journeyData.EL_HZ`, each as `[UI Field] - [Var] - [AXIS] 
 - `reading.dm.core`: Core energy: element name and character - code.journeyData.EL_HZ - ELEMENT × 5 (text.vocab, from free). When: the character beside the name
 - `reading.energy`: Energy tile: element name and character - code.journeyData.EL_HZ - ELEMENT × 5 (text.vocab, from free). When: the character beside the name
 
-Note: One id for the character of an element wherever a page prints it. The five characters are typed in three tables. The two pages that draw them read their own copies (HAN), not this table.
+Note: One id for the character of an element wherever a page prints it. The five characters are typed in three tables. The two pages that draw them read their own copies (HAN), not this table. B26 G2 (9 December 2026): journeyData.js reads the content file through the loader, so its place has left source.also. Code places in other files are left, so the lock stays until their batches switch them.
 
 <!-- GENERATED:datamap:variable END -->
 

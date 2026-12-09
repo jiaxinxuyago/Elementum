@@ -23,11 +23,7 @@
         "source": {
           "kind": "station",
           "path": "POSITION/*.json",
-          "key": "candidates.term_zh",
-          "also": [
-            "content/positions.js:49 positionZh (builds the 70 names from the god and SLOTS[].zh. The app reads this code copy until its B26 batch switches the screen.)",
-            "components/reading/positionsResolve.js:60 positionZh (the call that names each seat of the chart)"
-          ]
+          "key": "candidates.term_zh"
         },
         "flags": [
           "AXIS_CHANGED"
@@ -35,7 +31,7 @@
         "flag_note": {
           "AXIS_CHANGED": "GOD_POSITION: REA_03 section 1 gives POSITION ×7. The folder POSITION holds 70 files, god by seat. The map names the compound GOD_POSITION and keeps POSITION for the seven seats (ruling 1)."
         },
-        "notes": "Built in code from the god and the seat. The station twin is not obsolete. B26 S4 (8 December 2026): the station, which holds the live words since B28 part 5, is the source. No station word changed. Every code place that still holds them: source.also. The app still reads the code there until the B26 batch of its screen switches it to the content file, so the words are locked in the station (read-only in the md twin, lock_base). The code before the switch: content/positions.js (positionZh (line 49), called at components/reading/positionsResolve.js:60).",
+        "notes": "Built in code from the god and the seat. The station twin is not obsolete. B26 S4 (8 December 2026): the station, which holds the live words since B28 part 5, is the source. No station word changed. Every code place that still holds them: source.also. The app still reads the code there until the B26 batch of its screen switches it to the content file, so the words are locked in the station (read-only in the md twin, lock_base). The code before the switch: content/positions.js (positionZh (line 49), called at components/reading/positionsResolve.js:60). B26 G2 (9 December 2026): positions.js, positionsResolve.js read the content file through the loader, so its 2 places have left source.also. No code place is left, so the lock is off and the words can be edited in the md twin.",
         "pages": [
           "profile.chart"
         ],

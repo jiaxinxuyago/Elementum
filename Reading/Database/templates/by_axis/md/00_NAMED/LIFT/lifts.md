@@ -16,8 +16,8 @@
 
 | Key | Words |
 |---|---|
-| `word["Weighs on you"]` · read-only: still shown from Elementum_App/src/components/dashboard/almanac/almanacResolve.js, Elementum_App/src/components/reading/chaptersResolve.js, editable once its screen reads the content file | Weighs on you |
-| `word["Leans against you"]` · read-only: still shown from Elementum_App/src/components/dashboard/almanac/almanacResolve.js, Elementum_App/src/components/reading/chaptersResolve.js, editable once its screen reads the content file | Leans against you |
-| `word.Even` · read-only: still shown from Elementum_App/src/components/dashboard/almanac/almanacResolve.js, Elementum_App/src/components/reading/chaptersResolve.js, editable once its screen reads the content file | Even |
-| `word["Leans with you"]` · read-only: still shown from Elementum_App/src/components/dashboard/almanac/almanacResolve.js, Elementum_App/src/components/reading/chaptersResolve.js, editable once its screen reads the content file | Leans with you |
-| `word["Lifts you"]` · read-only: still shown from Elementum_App/src/components/dashboard/almanac/almanacResolve.js, Elementum_App/src/components/reading/chaptersResolve.js, editable once its screen reads the content file | Lifts you |
+| `word["Weighs on you"]` · read-only: still shown from Elementum_App/src/components/dashboard/almanac/almanacResolve.js, editable once its screen reads the content file | Weighs on you |
+| `word["Leans against you"]` · read-only: still shown from Elementum_App/src/components/dashboard/almanac/almanacResolve.js, editable once its screen reads the content file | Leans against you |
+| `word.Even` · read-only: still shown from Elementum_App/src/components/dashboard/almanac/almanacResolve.js, editable once its screen reads the content file | Even |
+| `word["Leans with you"]` · read-only: still shown from Elementum_App/src/components/dashboard/almanac/almanacResolve.js, editable once its screen reads the content file | Leans with you |
+| `word["Lifts you"]` · read-only: still shown from Elementum_App/src/components/dashboard/almanac/almanacResolve.js, editable once its screen reads the content file | Lifts you |

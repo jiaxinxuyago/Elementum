@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.chaptersResolve.decade_label, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:848bd426a5337034f6d4ed4042ebb73c612ba5767a7ed0dc2a7ee097ea86d333",
-  "seal_parts": "0be3d951dc78feed6abeeb6fbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc953652b243c765474adc7ed6e8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0d2ca98509e8961ced5a3cbd74232d87d7a3c203d6991490f554fa0ec2f66c31f584a5e0a67f9d43ee0c7aa2276d7497a8d2a391912ec5c5ac854c5f47d27ac39da914910c48518baa1450097735ff1dab7f79a9aebbf71b128993eb0b6f70c7b12c505d2b8759b2e",
+  "seal": "sha256:d4b327db3b1e7093adf1951b4d8ad246711cdc9ca8efc55e4eab447dbf734a86",
+  "seal_parts": "0be3d951dc78feed6abeeb6fbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc953652b243c765474adc7ed6e8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0d2ca98509e8961ced5a3cbd74232d87d7a3c203d6991490f554fa0ec2f66c31f584a5e0a67f9d43ee0c7aa2276d7497a8d2a391912ec5c5ac854c5f47d27ac39c48518baa1450097735ff1dab7f79a9aebbf71b128993eb0b6f70c7b12c505d2b8759b2e",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -50,10 +50,7 @@
     "source": {
       "kind": "station",
       "path": "TEMPLATED/tpl_chapters.json",
-      "key": "candidates.decade_label",
-      "also": [
-        "components/reading/chaptersResolve.js decades[].label"
-      ]
+      "key": "candidates.decade_label"
     }
   },
   "slot_states": {

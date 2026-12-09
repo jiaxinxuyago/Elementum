@@ -25,14 +25,12 @@
           "path": "ELEMENT/*.json",
           "key": "candidates.name",
           "also": [
-            "contract/archetypeSchema.js:52 ELEMENTS (the five names are keys of the contract and the engine, which keep them. Owner Q35: the station holds the words. The app reads this code copy until its B26 batch switches the screen.)",
-            "components/journey/journeyData.js:29 EL_NAME (what the reading pages print)",
             "engine/calculator.js:32 STEM_ELEM (what the Almanac reads)"
           ]
         },
         "flags": [],
         "flag_note": {},
-        "notes": "One id for the name of an element wherever a page prints it. Builder 1 binds the same id. The same five words are spelled in several files (journeyData.js EL_NAME, BlueprintFigures.jsx NAME, depthResolve.js STEM_EL). The five names are held in three tables.",
+        "notes": "One id for the name of an element wherever a page prints it. Builder 1 binds the same id. The same five words are spelled in several files (journeyData.js EL_NAME, BlueprintFigures.jsx NAME, depthResolve.js STEM_EL). The five names are held in three tables. B26 G2 (9 December 2026): journeyData.js reads the content file through the loader, so its place has left source.also. B26 G2 (9 December 2026): the list in contract/archetypeSchema.js is a list of keys that no screen prints, so its place moved from source.also to engine_keys (owner Q35), and the file is unchanged. Code places in other files are left, so the lock stays until their batches switch them.",
         "pages": [
           "revelation.naming",
           "revelation.story.energy",

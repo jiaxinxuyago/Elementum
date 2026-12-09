@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.depthResolve.GLOSS, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:8adb2d8062ae030e7f81c73e55f433294d11a6742300f1751846e26e38d2a7c8",
-  "seal_parts": "de38b113dc78feed702d9430baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccb5301c069f5d38aa0957973f625ee3a4c16095c3d9687209fdd04674112f7521792a26c6a06f81d374d511c332b6fa9d7a3c203d6991490f6d2f5819a978982824c88a8b67f9d43ee0c7aa2276d7497aa1f7426512ec5c5a96906e2c70898fe4bebf57d9c48518bac75a0861d5359fd0b7f79a9aebbf71b128993eb0b6f70c7bfbf34c605c2bfdc3064af74bd768600ae53fc7a46f5568c71ad04fb4fce4ea96f081eb550cddd5a3",
+  "seal": "sha256:7b527f92bcb0f55d4f495553fd7df180efda88e6a9811de629e05979eadb2750",
+  "seal_parts": "de38b113dc78feed702d9430baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccb5301c069f5d38aa0957973f625ee3a4c16095c3d9687209fdd04674112f7521792a26c6a06f81d374d511c332b6fa9d7a3c203d6991490f6d2f5819a978982824c88a8b67f9d43ee0c7aa2276d7497aa1f7426512ec5c5a96906e2c70898fe4c48518bac75a0861d5359fd0b7f79a9aebbf71b128993eb0b6f70c7bfbf34c605c2bfdc3064af74bd768600ae53fc7a46f5568c71ad04fb4fce4ea96f081eb550cddd5a3",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -47,10 +47,7 @@
     "source": {
       "kind": "station",
       "path": "GOD/*.json",
-      "key": "candidates.gloss",
-      "also": [
-        "components/reading/depthResolve.js:43 GLOSS (The app reads this code copy until its B26 batch switches the screen.)"
-      ]
+      "key": "candidates.gloss"
     }
   },
   "slot_states": {

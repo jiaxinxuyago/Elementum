@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.journeyData.mechTitle, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:32e29adad4d54ca4f4579a029cbfef8837152c7a9e831db9c1db3b73753fe6dc",
-  "seal_parts": "4d5ada02dc78feede29bc673baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cca70a341fb395c6e14adc7ed6e8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0d2ca98509e8961ced5a3cbd74232d87d7a3c203d6991490f554fa0ec2f66c31f584a5e0a67f9d43ee0c7aa2276d7497af7090c1012ec5c5a4907dec77e5aab8eadf64408c48518baa1450097735ff1dab7f79a9aebbf71b128993eb0b6f70c7bae68665288c70f22",
+  "seal": "sha256:104cde3109be059cf8c38ecf0d6f595f8705275a0b15beb7586b7d548d03f4f1",
+  "seal_parts": "4d5ada02dc78feede29bc673baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cca70a341fb395c6e14adc7ed6e8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0d2ca98509e8961ced5a3cbd74232d87d7a3c203d6991490f554fa0ec2f66c31f584a5e0a67f9d43ee0c7aa2276d7497af7090c1012ec5c5a4907dec77e5aab8ec48518baa1450097735ff1dab7f79a9aebbf71b128993eb0b6f70c7bae68665288c70f22",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -50,10 +50,7 @@
     "source": {
       "kind": "station",
       "path": "TEMPLATED/tpl_journey.json",
-      "key": "candidates.mech_title",
-      "also": [
-        "components/journey/journeyData.js:658 mechTitle (buildElementScreen: core, other. The app reads this code copy until its B26 batch switches the screen.)"
-      ]
+      "key": "candidates.mech_title"
     }
   },
   "slot_states": {

@@ -17,10 +17,10 @@
 
 | Key | Words |
 |---|---|
-| `term` · read-only: still shown from Elementum_App/src/content/positions.js, Elementum_App/src/components/reading/positionsResolve.js, editable once its screen reads the content file | The Artisan inside the Hour Gate |
-| `term_zh` · read-only: still shown from Elementum_App/src/content/positions.js, Elementum_App/src/components/reading/positionsResolve.js, editable once its screen reads the content file | 食神在时支 |
+| `term` | The Artisan inside the Hour Gate |
+| `term_zh` | 食神在时支 |
 | `gate` · read-only | Hour Gate |
-| `slot_zh` · read-only: still shown from Elementum_App/src/content/positions.js, Elementum_App/src/components/reading/positionsResolve.js, editable once its screen reads the content file | 时支 |
+| `slot_zh` | 时支 |
 | `slot_kind` · read-only | branch |
 | `domains[0]` | Family |
 | `domains[1]` | Health |

@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.positions.DOMAIN_TAXONOMY, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:493d0baf1e158da2dafb68bb638e5bc4cd1ea5a7038691a1f49c02c3c4f516a2",
-  "seal_parts": "0d3f870adc78feed22f3126fbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc6a397d5f1305a1b00957973fe8248ad1f4d1fcdb5f11cbee8bd74524d9fecc86489b0f3aa06f81d374d511c332b6fa9d7a3c203d6991490f3efab8616dcc872824b039d867f9d43ee0c7aa2276d7497a388e6c1412ec5c5ab1ddc746f0f8c640f493af4f378f5a4b5aae1200c48518ba46b83df0f94c7ffab7f79a9aebbf71b128993eb0b6f70c7b3140801dacbfbe3adec1cd7e85c5b72045386ca371c569781553f1318713cceb",
+  "seal": "sha256:56429587e0d4ed8e140854109106408c64a8f0c35d5fa0085188cba812fc12d6",
+  "seal_parts": "0d3f870adc78feed22f3126fbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc6a397d5f1305a1b00957973fe8248ad1f4d1fcdb5f11cbee8bd74524d9fecc86489b0f3aa06f81d374d511c332b6fa9d7a3c203d6991490f3efab8616dcc872824b039d867f9d43ee0c7aa2276d7497a388e6c1412ec5c5ab1ddc746f0f8c640dc33d557bfe23e7fc48518ba46b83df0f94c7ffab7f79a9aebbf71b128993eb0b6f70c7b3140801dacbfbe3adec1cd7e85c5b72045386ca371c569781553f1318713cceb",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -49,7 +49,6 @@
       "path": "00_NAMED/DOMAIN/domains.json",
       "key": "candidates.name",
       "also": [
-        "content/positions.js:32 DOMAIN_TAXONOMY (the eight names. The app reads this code copy until its B26 batch switches the screen.)",
         "engine/almanac/index.js:29 DOMAINS (the same eight names, what the Almanac reads)",
         "components/journey/EnergyJourney.jsx:137 ALL (the same eight names, the list the energy page prints its row of domains from)"
       ]

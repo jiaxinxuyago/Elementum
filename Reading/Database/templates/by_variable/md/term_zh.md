@@ -19,7 +19,7 @@ Fields that draw `POSITION.term_zh`, each as `[UI Field] - [Var] - [AXIS] × [Co
 
 - `profile.chart`: Seat row: seat name in Chinese - POSITION.term_zh - GOD·POSITION × 70 (text.vocab, from free)
 
-Note: Built in code from the god and the seat. The station twin is not obsolete. B26 S4 (8 December 2026): the station, which holds the live words since B28 part 5, is the source. No station word changed. Every code place that still holds them: source.also. The app still reads the code there until the B26 batch of its screen switches it to the content file, so the words are locked in the station (read-only in the md twin, lock_base). The code before the switch: content/positions.js (positionZh (line 49), called at components/reading/positionsResolve.js:60).
+Note: Built in code from the god and the seat. The station twin is not obsolete. B26 S4 (8 December 2026): the station, which holds the live words since B28 part 5, is the source. No station word changed. Every code place that still holds them: source.also. The app still reads the code there until the B26 batch of its screen switches it to the content file, so the words are locked in the station (read-only in the md twin, lock_base). The code before the switch: content/positions.js (positionZh (line 49), called at components/reading/positionsResolve.js:60). B26 G2 (9 December 2026): positions.js, positionsResolve.js read the content file through the loader, so its 2 places have left source.also. No code place is left, so the lock is off and the words can be edited in the md twin.
 
 <!-- GENERATED:datamap:variable END -->
 

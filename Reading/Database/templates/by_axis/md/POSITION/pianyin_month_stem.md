@@ -17,10 +17,10 @@
 
 | Key | Words |
 |---|---|
-| `term` · read-only: still shown from Elementum_App/src/content/positions.js, Elementum_App/src/components/reading/positionsResolve.js, editable once its screen reads the content file | The Alchemist at the Month Gate |
-| `term_zh` · read-only: still shown from Elementum_App/src/content/positions.js, Elementum_App/src/components/reading/positionsResolve.js, editable once its screen reads the content file | 偏印在月干 |
+| `term` | The Alchemist at the Month Gate |
+| `term_zh` | 偏印在月干 |
 | `gate` · read-only | Month Gate |
-| `slot_zh` · read-only: still shown from Elementum_App/src/content/positions.js, Elementum_App/src/components/reading/positionsResolve.js, editable once its screen reads the content file | 月干 |
+| `slot_zh` | 月干 |
 | `slot_kind` · read-only | stem |
 | `domains[0]` | Career |
 | `domains[1]` | Mind |

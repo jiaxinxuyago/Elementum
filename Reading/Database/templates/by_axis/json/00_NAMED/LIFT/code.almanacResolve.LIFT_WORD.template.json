@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.almanacResolve.LIFT_WORD, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:ff35c4bba6c679d7b1f9d566dc41cdff4339b1b137396e2ceb7da64d831cc9ef",
-  "seal_parts": "a6724903dc78feeda5bbc68ebaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc85c382171a43ba250957973fe8248ad10d366d1d12cc16c596ccbbbe226d3f4e1e5b2001a06f81d374d511c332b6fa9d7a3c203d6991490f6f3f7fe9b3d5ca7c8cb0365667f9d43ee0c7aa2276d7497a25ca7b6212ec5c5ac592fb7f161b41f5d004f64d7c9f9650c48518ba39de8287d5e165b0b7f79a9aebbf71b128993eb0b6f70c7b7f58bb661ef1a1d0485f552b4d0cdc1d7f82c5eb",
+  "seal": "sha256:8ce1953a121eada1b3855487830d90870c1fe1903dd646c6c10ef76aee5c3ed8",
+  "seal_parts": "a6724903dc78feeda5bbc68ebaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc85c382171a43ba250957973fe8248ad10d366d1d12cc16c596ccbbbe226d3f4e1e5b2001a06f81d374d511c332b6fa9d7a3c203d6991490f6f3f7fe9b3d5ca7c8cb0365667f9d43ee0c7aa2276d7497a25ca7b6212ec5c5ac592fb7f161b41f5d004f64dc48518ba39de8287d5e165b0b7f79a9aebbf71b128993eb0b6f70c7b7f58bb661ef1a1d0485f552b4d0cdc1d7f82c5eb",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -49,8 +49,7 @@
       "path": "00_NAMED/LIFT/lifts.json",
       "key": "candidates.word",
       "also": [
-        "components/dashboard/almanac/almanacResolve.js:35 LIFT_WORD (The app reads this code copy until its B26 batch switches the screen.)",
-        "components/reading/chaptersResolve.js:30 LIFT_WORD (the same five words, read by Life Chapters)"
+        "components/dashboard/almanac/almanacResolve.js:35 LIFT_WORD (The app reads this code copy until its B26 batch switches the screen.)"
       ]
     }
   },

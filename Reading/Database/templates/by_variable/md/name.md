@@ -153,7 +153,7 @@ Fields that draw `code.archetypeSchema.ELEMENTS`, each as `[UI Field] - [Var] - 
 - `compat.meas.open`: Eyebrow: the two of you and the two elements - code.archetypeSchema.ELEMENTS - ELEMENT × 5 (text.template, from free). When: the elements of the two Day Masters
 - `compat.reveal`: Bond: the two elements - code.archetypeSchema.ELEMENTS - ELEMENT × 5 (text.template, from free). When: the elements of the two Day Masters
 
-Note: One id for the name of an element wherever a page prints it. Builder 1 binds the same id. The same five words are spelled in several files (journeyData.js EL_NAME, BlueprintFigures.jsx NAME, depthResolve.js STEM_EL). The five names are held in three tables.
+Note: One id for the name of an element wherever a page prints it. Builder 1 binds the same id. The same five words are spelled in several files (journeyData.js EL_NAME, BlueprintFigures.jsx NAME, depthResolve.js STEM_EL). The five names are held in three tables. B26 G2 (9 December 2026): journeyData.js reads the content file through the loader, so its place has left source.also. B26 G2 (9 December 2026): the list in contract/archetypeSchema.js is a list of keys that no screen prints, so its place moved from source.also to engine_keys (owner Q35), and the file is unchanged. Code places in other files are left, so the lock stays until their batches switch them.
 
 <!-- GENERATED:datamap:variable END -->
 

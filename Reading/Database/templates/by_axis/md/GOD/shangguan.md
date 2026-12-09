@@ -39,7 +39,7 @@
 | `family_clause` · read-only | how you meet and remake the world |
 | `family_element.appetite` · read-only | brilliance, invention, and expression that bends the rules |
 | `family_element.notAlone` · read-only | not talent alone, but everything you shape and send outward |
-| `gloss` · read-only: still shown from Elementum_App/src/components/reading/depthResolve.js, editable once its screen reads the content file | sharp voice |
+| `gloss` | sharp voice |
 | `persona_reading.ledeTail` | the one who dazzles precisely by refusing the given form |
 | `persona_reading.r[0]` | You shine when you break the mold. Talent, for you, isn’t quiet competence — it’s the flourish, the unexpected move, the answer no one asked for that turns out to be right. You’d rather be brilliant than correct, and often you’re both. |
 | `persona_reading.r[1]` | That spark wins rooms and moves work forward in leaps. It also unsettles the people whose job is to keep order — the same brilliance that impresses can read as defiance, and the friction is real. |

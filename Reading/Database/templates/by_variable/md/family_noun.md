@@ -19,6 +19,8 @@ Fields that draw `code.depthResolve.FAMILY_NOUN`, each as `[UI Field] - [Var] - 
 
 - `guidance.blueprint.runs`: Strongest energies line - code.depthResolve.FAMILY_NOUN - FAMILY × 5 (text.vocab, from advisor). When: fills the slots {a_noun} and {b_noun}
 
+Note:  B26 G2 (9 December 2026): depthResolve.js reads the content file through the loader, so its place has left source.also. No code place is left, so the lock is off and the words can be edited in the md twin.
+
 <!-- GENERATED:datamap:variable END -->
 
 ## FAMILY (×5)

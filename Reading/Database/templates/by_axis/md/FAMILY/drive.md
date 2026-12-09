@@ -20,7 +20,7 @@
 | `shadow_noun` · read-only | Grind |
 | `family_line` · read-only | This is what you reach for and hold. It is your reward, your ambition and what you want. |
 | `family_key` · read-only | wealth |
-| `rel_head_fallback` · read-only: still shown from Elementum_App/src/components/journey/journeyData.js, editable once its screen reads the content file | {El} is shaped by {the archetype} |
+| `rel_head_fallback` | {El} is shaped by {the archetype} |
 | `day_relation.label` | A day to act |
 | `day_relation.tone` | acquisition |
 | `day_relation.narrative` | Today's {today} energy is the one your {dm} nature directs, the material your chart likes to work. Days like this reward the move more than the plan. The read is already done, so make the ask, close the open thing, and let the follow-through carry it. |
@@ -32,5 +32,5 @@
 | `day_relation.avoid[2]` | Letting opportunity sit while you re-evaluate |
 | `function_label` · read-only: still shown from Elementum_App/src/engine/almanac/index.js, editable once its screen reads the content file | Action |
 | `relation_mark` · read-only: still shown from Elementum_App/src/components/journey/EnergyJourney.jsx, editable once its screen reads the content file | You shape {El} |
-| `fn_word` · read-only: still shown from Elementum_App/src/components/reading/chaptersResolve.js, editable once its screen reads the content file | reach and resources |
-| `family_noun` · read-only: still shown from Elementum_App/src/components/reading/depthResolve.js, editable once its screen reads the content file | what you earn |
+| `fn_word` | reach and resources |
+| `family_noun` | what you earn |

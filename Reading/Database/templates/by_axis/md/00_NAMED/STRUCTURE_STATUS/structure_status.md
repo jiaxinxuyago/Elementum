@@ -16,6 +16,6 @@
 
 | Key | Words |
 |---|---|
-| `label.formed` · read-only: still shown from Elementum_App/src/components/reading/depthResolve.js, editable once its screen reads the content file | Formed. |
-| `label.strained` · read-only: still shown from Elementum_App/src/components/reading/depthResolve.js, editable once its screen reads the content file | Formed, under strain. |
-| `label.broken` · read-only: still shown from Elementum_App/src/components/reading/depthResolve.js, editable once its screen reads the content file | Broken. |
+| `label.formed` | Formed. |
+| `label.strained` | Formed, under strain. |
+| `label.broken` | Broken. |

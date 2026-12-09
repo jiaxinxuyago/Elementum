@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.depthResolve.period_label, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:c5bffa8fc61cdfd7575ac08a8006a7f6690ede1d639e119107ebb60d25626fbe",
-  "seal_parts": "d2385e8adc78feed5269c687baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cca4403f1ca463c5d94adc7ed6e8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0f9d4ce189e8961ced5a3cbd74232d87d91a13ed07a3c203d6991490ff519c4c8d57d6d42a2d5f16267f9d43ee0c7aa2276d7497a7289effc12ec5c5a1d3e22ad558d76c2a6f60df4883a3f4863811127c48518ba8c92a7811b108ef6b7f79a9aebbf71b128993eb0b6f70c7bcbbd2e8b583b35379f7c876f",
+  "seal": "sha256:8ca41a94465b7ab3f902a6c938422b51c4241c35f113fa97c86323bd9c544197",
+  "seal_parts": "d2385e8adc78feed5269c687baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cca4403f1ca463c5d94adc7ed6e8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0f9d4ce189e8961ced5a3cbd74232d87d91a13ed07a3c203d6991490ff519c4c8d57d6d42a2d5f16267f9d43ee0c7aa2276d7497a7289effc12ec5c5a1d3e22ad558d76c2c48518ba8c92a7811b108ef6b7f79a9aebbf71b128993eb0b6f70c7bcbbd2e8b583b35379f7c876f",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -51,12 +51,7 @@
     "source": {
       "kind": "station",
       "path": "TEMPLATED/tpl_domains.json",
-      "key": "candidates.period_label",
-      "also": [
-        "components/reading/depthResolve.js:93 decLabel (decade. The app reads this code copy until its B26 batch switches the screen.)",
-        "components/reading/depthResolve.js:399 label (byDecade: decade_now)",
-        "components/reading/depthResolve.js:402 label (byYear: year)"
-      ]
+      "key": "candidates.period_label"
     }
   },
   "slot_states": {

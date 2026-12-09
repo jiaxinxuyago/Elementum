@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.depthResolve.WHEN, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:e6ea6f986cfe486f20b3f19d784d83ccaf33d953242a6524047dbb0674140c08",
-  "seal_parts": "3b791d1edc78feed84fe1346baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc2fdf19413d25c75c0957973fe8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f089846c559e8961ced5a3cbd74232d87d91a13ed0998c8e7dc24f3715ab1d0bb5c10c39237a3c203d6991490f13e8d1f75a7b2f04c6e38d3467f9d43ee0c7aa2276d7497ae14f8c6612ec5c5a2a8055e072450330d349677ec48518ba3e8a1a514b0144a1b7f79a9aebbf71b128993eb0b6f70c7b7baa14b399582b3655f51dfdb411e24309adba5119bc7bdde94aabfd",
+  "seal": "sha256:586c0d13d7b20b189135baf91c653042a17d647837e94fd62b0e5c34dda9548b",
+  "seal_parts": "3b791d1edc78feed84fe1346baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc2fdf19413d25c75c0957973fe8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f089846c559e8961ced5a3cbd74232d87d91a13ed0998c8e7dc24f3715ab1d0bb5c10c39237a3c203d6991490f13e8d1f75a7b2f04c6e38d3467f9d43ee0c7aa2276d7497ae14f8c6612ec5c5a2a8055e072450330c48518ba3e8a1a514b0144a1b7f79a9aebbf71b128993eb0b6f70c7b7baa14b399582b3655f51dfdb411e24309adba5119bc7bdde94aabfd",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -55,10 +55,7 @@
     "source": {
       "kind": "station",
       "path": "TEMPLATED/tpl_depth.json",
-      "key": "candidates.when",
-      "also": [
-        "components/reading/depthResolve.js WHEN"
-      ]
+      "key": "candidates.when"
     }
   },
   "slot_states": {

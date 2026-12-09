@@ -623,19 +623,19 @@
 | `units["TEMPLATED tpl_chapters · ground.resists.grow.c"]` | You earn that help a step at a time, because the {g} underneath keeps pushing back at the {e}. |
 | `units["TEMPLATED tpl_chapters · ground.feeds.release.c"]` | You find the strain rising again whenever you set it down, as the {g} underneath feeds the {e} without a pause. |
 | `units["TEMPLATED tpl_almanac · land.year.frame.year.early.b"]` | You see your family gather round one shared plan this year, then pick a way to help that suits you. |
-| `claim.plain` · read-only: still shown from Elementum_App/src/components/reading/chaptersResolve.js, editable once its screen reads the content file | You are in your {chapter}. |
-| `claim.carrying` · read-only: still shown from Elementum_App/src/components/reading/chaptersResolve.js, editable once its screen reads the content file | You are in your {chapter}, carrying {el}. |
-| `claim.decade` · read-only: still shown from Elementum_App/src/components/reading/chaptersResolve.js, editable once its screen reads the content file | You are in your {chapter}, in {an} {decade_el} decade. |
-| `claim.carrying_decade` · read-only: still shown from Elementum_App/src/components/reading/chaptersResolve.js, editable once its screen reads the content file | You are in your {chapter}, carrying {el}, in {an} {decade_el} decade. |
-| `decade_label.line` · read-only: still shown from Elementum_App/src/components/reading/chaptersResolve.js, editable once its screen reads the content file | {An} {el} decade · ages {start_age} to {end_age} · from {start_year} |
-| `decade_label.now` · read-only: still shown from Elementum_App/src/components/reading/chaptersResolve.js, editable once its screen reads the content file | Now · {an} {el} decade · ages {start_age} to {end_age} · from {start_year} |
+| `claim.plain` | You are in your {chapter}. |
+| `claim.carrying` | You are in your {chapter}, carrying {el}. |
+| `claim.decade` | You are in your {chapter}, in {an} {decade_el} decade. |
+| `claim.carrying_decade` | You are in your {chapter}, carrying {el}, in {an} {decade_el} decade. |
+| `decade_label.line` | {An} {el} decade · ages {start_age} to {end_age} · from {start_year} |
+| `decade_label.now` | Now · {an} {el} decade · ages {start_age} to {end_age} · from {start_year} |
 | `year_head.head` · read-only: still shown from Elementum_App/src/components/journey/ChaptersViews.jsx, editable once its screen reads the content file | {year}, {an} {el} year |
 | `year_head.now` · read-only: still shown from Elementum_App/src/components/journey/ChaptersViews.jsx, editable once its screen reads the content file | now · {fn} |
 | `year_head.new_decade` · read-only: still shown from Elementum_App/src/components/journey/ChaptersViews.jsx, editable once its screen reads the content file | A new decade begins · {el} |
 | `years_lock` · read-only: still shown from Elementum_App/src/components/journey/ChaptersViews.jsx, editable once its screen reads the content file | {year}, {an} {el} year: what it brings you, and each year to {last_year}. |
-| `brings.now` · read-only: still shown from Elementum_App/src/components/reading/chaptersResolve.js, editable once its screen reads the content file | {el} is in the decade you are in now |
-| `brings.coming` · read-only: still shown from Elementum_App/src/components/reading/chaptersResolve.js, editable once its screen reads the content file | {el} arrives with your decade from {year} |
-| `brings.none` · read-only: still shown from Elementum_App/src/components/reading/chaptersResolve.js, editable once its screen reads the content file | No decade of yours brings {el} |
+| `brings.now` | {el} is in the decade you are in now |
+| `brings.coming` | {el} arrives with your decade from {year} |
+| `brings.none` | No decade of yours brings {el} |
 
 ## Ore (retired words, read-only)
 

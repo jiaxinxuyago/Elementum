@@ -18,8 +18,8 @@
 |---|---|
 | `energy_tile_hook` · read-only | The forge you borrow, never own. |
 | `energy_tile_tag` · read-only | Radiance · the rising heat |
-| `han` · read-only: still shown from Elementum_App/src/components/journey/journeyData.js, Elementum_App/src/components/journey/EnergyJourney.jsx, Elementum_App/src/components/journey/RunSequence.jsx, editable once its screen reads the content file | 火 |
-| `name` · read-only: still shown from Elementum_App/src/contract/archetypeSchema.js, Elementum_App/src/components/journey/journeyData.js, Elementum_App/src/engine/calculator.js, editable once its screen reads the content file | Fire |
+| `han` · read-only: still shown from Elementum_App/src/components/journey/EnergyJourney.jsx, Elementum_App/src/components/journey/RunSequence.jsx, editable once its screen reads the content file | 火 |
+| `name` · read-only: still shown from Elementum_App/src/engine/calculator.js, editable once its screen reads the content file | Fire |
 | `best_hours[0].time` | 7–9 AM |
 | `best_hours[0].line` | Planning window |
 | `best_hours[1].time` | 11 AM–1 PM |

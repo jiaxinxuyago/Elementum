@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.depthResolve.bond_label, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:47d6ddc875c391df00e49b715f78c1ab552259dc01229d7ba3dd2b9ad4c0bc0b",
-  "seal_parts": "044252dddc78feed5dfd87f6baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc37fd804276cc27174adc7ed6e8248ad1f72bdfa3f112f248a338c4d6fe549d1cb5b7302ef9d4ce189e8961ced5a3cbd74232d87d91a13ed07a3c203d6991490f862ab45f434449b562f2096767f9d43ee0c7aa22fa7c29a59b25e1a412ec5c5a0908ee09804c2dc38b181dc7296ef76c7d2e864bc48518ba0d831b7b063b5b9d64610f7cb7f79a9aebbf71b11d68d11fb6f70c7bd73615fdaf67ef7f6b3df87dae79d7a05a7067ebf8f70e58772fc0e10f6ebbe8c86884e6442b180c85e0d59037a5f01a6e1f76f99b62dbfc7d965d592dd92e1de93e9b0a036df8cc",
+  "seal": "sha256:27c44eb0c898bc9485effd31692f1669141b4c73c9ee7486aef83e51ac3fdb3a",
+  "seal_parts": "044252dddc78feed5dfd87f6baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc37fd804276cc27174adc7ed6e8248ad1f72bdfa3f112f248a338c4d6fe549d1cb5b7302ef9d4ce189e8961ced5a3cbd74232d87d91a13ed07a3c203d6991490f862ab45f434449b562f2096767f9d43ee0c7aa22fa7c29a59b25e1a412ec5c5a0908ee09804c2dc3c48518ba0d831b7b063b5b9d64610f7cb7f79a9aebbf71b11d68d11fb6f70c7bd73615fdaf67ef7f6b3df87dae79d7a05a7067ebf8f70e58772fc0e10f6ebbe8c86884e6442b180c85e0d59037a5f01a6e1f76f99b62dbfc7d965d592dd92e1de93e9b0a036df8cc",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -51,12 +51,7 @@
     "source": {
       "kind": "station",
       "path": "00_NAMED/BOND/bonds.json",
-      "key": "candidates.label",
-      "also": [
-        "components/reading/depthResolve.js:56 BOND_LABEL (verb. The app reads this code copy until its B26 batch switches the screen.)",
-        "components/reading/depthResolve.js:330 label (line)",
-        "components/reading/depthResolve.js:331 lab (trio)"
-      ]
+      "key": "candidates.label"
     }
   },
   "slot_states": {

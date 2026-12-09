@@ -19,10 +19,10 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Written | 3 |
 | Missing | 0 |
 | Status | live |
-| Lives today | station: `TEMPLATED/tpl_domains.json`, key `period_label`. Also in: components/reading/depthResolve.js:93 decLabel (decade. The app reads this code copy until its B26 batch switches the screen.). components/reading/depthResolve.js:399 label (byDecade: decade_now). components/reading/depthResolve.js:402 label (byYear: year) |
+| Lives today | station: `TEMPLATED/tpl_domains.json`, key `period_label` |
 | New since the Beta 1 design | yes: the old map did not hold it |
 | Flags | `AXIS_CHANGED`: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. |
-| Notes | Two shapes. Slots: the persona name (GOD.persona_name) and the years. B26 S3 (8 December 2026): the words moved into the station, read from the code: 3 units, each a form (decade, decade_now, year). Every code place that still holds them: source.also. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/reading/depthResolve.js (decLabel, resolveDomainView · byYear label). |
+| Notes | Two shapes. Slots: the persona name (GOD.persona_name) and the years. B26 S3 (8 December 2026): the words moved into the station, read from the code: 3 units, each a form (decade, decade_now, year). Every code place that still holds them: source.also. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/reading/depthResolve.js (decLabel, resolveDomainView · byYear label). B26 G2 (9 December 2026): depthResolve.js reads the content file through the loader, so its 3 places have left source.also. No code place is left, so the lock is off and the words can be edited in the md twin. |
 
 ## Fields that draw it
 

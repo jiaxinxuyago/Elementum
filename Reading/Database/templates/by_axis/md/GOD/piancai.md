@@ -39,7 +39,7 @@
 | `family_clause` · read-only | everything you treat as worth having and keeping |
 | `family_element.appetite` · read-only | value, growth, and the things worth having |
 | `family_element.notAlone` · read-only | not money alone, but everything you treat as worth acquiring and tending |
-| `gloss` · read-only: still shown from Elementum_App/src/components/reading/depthResolve.js, editable once its screen reads the content file | range and side doors |
+| `gloss` | range and side doors |
 | `persona_reading.ledeTail` | the one that reaches for what isn’t here yet |
 | `persona_reading.r[0]` | You read value as movement. Opportunity registers at a distance — the deal forming, the door about to open — and you’re pulled toward it more than toward what’s already in hand. Windfall energizes you; routine quietly bores you. |
 | `persona_reading.r[1]` | Money and chance feel alive in your hands, and you’re generous with both when the mood is good. The catch is the reach itself: always leaning toward the next thing can mean the last good thing slips away uncounted. |

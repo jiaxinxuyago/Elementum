@@ -19,10 +19,10 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Written | 1 |
 | Missing | 0 |
 | Status | live |
-| Lives today | station: `TEMPLATED/tpl_domains.json`, key `gap_label`. Also in: components/reading/depthResolve.js:387 label (resolveDomainView, the gap block. The app reads this code copy until its B26 batch switches the screen.) |
+| Lives today | station: `TEMPLATED/tpl_domains.json`, key `gap_label` |
 | New since the Beta 1 design | yes: the old map did not hold it |
 | Flags | `AXIS_CHANGED`: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. |
-| Notes | Slots: the chapter name, its start age, the domain name. B26 S3 (8 December 2026): the words moved into the station, read from the code: 1 unit. Every code place that still holds them: source.also. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/reading/depthResolve.js (resolveDomainView · gap label). |
+| Notes | Slots: the chapter name, its start age, the domain name. B26 S3 (8 December 2026): the words moved into the station, read from the code: 1 unit. Every code place that still holds them: source.also. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/reading/depthResolve.js (resolveDomainView · gap label). B26 G2 (9 December 2026): depthResolve.js reads the content file through the loader, so its place has left source.also. No code place is left, so the lock is off and the words can be edited in the md twin. |
 
 ## Fields that draw it
 

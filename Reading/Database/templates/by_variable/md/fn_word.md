@@ -19,6 +19,8 @@ Fields that draw `code.chaptersResolve.FN_WORD`, each as `[UI Field] - [Var] - [
 
 - `guidance.chapters.chapter`: Chapter energy: function line - code.chaptersResolve.FN_WORD - FAMILY × 5 (text.vocab, from free)
 
+Note:  B26 G2 (9 December 2026): chaptersResolve.js reads the content file through the loader, so its place has left source.also. No code place is left, so the lock is off and the words can be edited in the md twin.
+
 <!-- GENERATED:datamap:variable END -->
 
 ## FAMILY (×5)

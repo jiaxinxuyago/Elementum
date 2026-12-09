@@ -39,7 +39,7 @@
 | `family_clause` · read-only | the self the other four energies turn around |
 | `family_element.appetite` · read-only | identity, autonomy, and the standard you hold yourself to |
 | `family_element.notAlone` · read-only | not pride alone, but the self the other four energies turn around |
-| `gloss` · read-only: still shown from Elementum_App/src/components/reading/depthResolve.js, editable once its screen reads the content file | self-reliance |
+| `gloss` | self-reliance |
 | `persona_reading.ledeTail` | the one who stands on their own ground and answers to their own measure |
 | `persona_reading.r[0]` | You keep your own counsel. Before you weigh what anyone else thinks, there’s a standard already set inside you — and that’s the one you actually answer to. It makes you steady when a room wobbles, and hard to move once you’ve decided. |
 | `persona_reading.r[1]` | Independence like this is a quiet kind of strength: you don’t need permission to begin, and you rarely need rescue to finish. The cost is that the same wall that keeps you upright can keep others out. |

@@ -28,8 +28,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 | Variable | Name | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Lives today | Pages that draw it |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| [`POSITION.term`](../../../by_variable/md/term.md) | Seat name (the god at the gate) | text.vocab | GOD·POSITION × 70 | 1 | 1 | 70 | 70 | 0 | live | this folder: `POSITION/*.json`, key `term`. Also in: content/positions.js:47 positionTerm (builds the 70 names from the persona name of the god and the gate name. The app reads this code copy until its B26 batch switches the screen.). components/reading/positionsResolve.js:59 positionTerm (the call that names each seat of the chart) | guidance.domain.how, guidance.domain.locked, guidance.domain.seats, profile.chart |
-| [`POSITION.term_zh`](../../../by_variable/md/term_zh.md) | Seat name in Chinese | text.vocab | GOD·POSITION × 70 | 1 | 1 | 70 | 70 | 0 | live | this folder: `POSITION/*.json`, key `term_zh`. Also in: content/positions.js:49 positionZh (builds the 70 names from the god and SLOTS[].zh. The app reads this code copy until its B26 batch switches the screen.). components/reading/positionsResolve.js:60 positionZh (the call that names each seat of the chart) | profile.chart |
+| [`POSITION.term`](../../../by_variable/md/term.md) | Seat name (the god at the gate) | text.vocab | GOD·POSITION × 70 | 1 | 1 | 70 | 70 | 0 | live | this folder: `POSITION/*.json`, key `term` | guidance.domain.how, guidance.domain.locked, guidance.domain.seats, profile.chart |
+| [`POSITION.term_zh`](../../../by_variable/md/term_zh.md) | Seat name in Chinese | text.vocab | GOD·POSITION × 70 | 1 | 1 | 70 | 70 | 0 | live | this folder: `POSITION/*.json`, key `term_zh` | profile.chart |
 | [`POSITION.domains`](../../../by_variable/md/domains.md) | The parts of life a seat rules | text.vocab | GOD·POSITION × 70 | 3 | 1 | 160 | 160 | 0 | live | this folder: `POSITION/*.json`, key `domains` | profile.chart |
 
 ## New since the Beta 1 design (0)
@@ -87,7 +87,7 @@ The files of this folder also hold the content of 2 other classes. Each is an ax
 
 | Variable | Name | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Lives today | Pages that draw it |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| [`POSITION.slot_zh`](../../../by_variable/md/slot_zh.md) | Seat in Chinese (年干 and the like) | text.vocab | POSITION × 7 | 10 | 1 | 70 | 70 | 0 | live | this folder: `POSITION/*.json`, key `slot_zh`. Also in: content/positions.js:37 SLOTS[].zh (the seven seat names. The app reads this code copy until its B26 batch switches the screen.). components/reading/positionsResolve.js:55 slotZh (each seat of the chart takes slot.zh) | profile.chart |
+| [`POSITION.slot_zh`](../../../by_variable/md/slot_zh.md) | Seat in Chinese (年干 and the like) | text.vocab | POSITION × 7 | 10 | 1 | 70 | 70 | 0 | live | this folder: `POSITION/*.json`, key `slot_zh` | profile.chart |
 
 #### New since the Beta 1 design (1)
 

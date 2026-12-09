@@ -19,10 +19,10 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Written | 8 |
 | Missing | 0 |
 | Status | live |
-| Lives today | station: `00_NAMED/DOMAIN/domains.json`, key `own`. Also in: components/reading/domainsResolve.js:50 OWN (the eight phrases. The app reads this code copy until its B26 batch switches the screen.) |
+| Lives today | station: `00_NAMED/DOMAIN/domains.json`, key `own` |
 | New since the Beta 1 design | yes: the old map did not hold it |
 | Flags | `AXIS_CHANGED`: DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D). |
-| Notes | B26 S7 (8 December 2026): the words moved into the station file beside the card of DOMAIN (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/reading/domainsResolve.js, OWN. |
+| Notes | B26 S7 (8 December 2026): the words moved into the station file beside the card of DOMAIN (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/reading/domainsResolve.js, OWN. B26 G2 (9 December 2026): domainsResolve.js reads the content file through the loader, so its place has left source.also. No code place is left, so the lock is off and the words can be edited in the md twin. |
 
 ## Fields that draw it
 

@@ -19,10 +19,10 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Written | 2 |
 | Missing | 0 |
 | Status | live |
-| Lives today | station: `TEMPLATED/tpl_journey.json`, key `mech_title`. Also in: components/journey/journeyData.js:658 mechTitle (buildElementScreen: core, other. The app reads this code copy until its B26 batch switches the screen.) |
+| Lives today | station: `TEMPLATED/tpl_journey.json`, key `mech_title` |
 | New since the Beta 1 design | yes: the old map did not hold it |
 | Flags | `AXIS_CHANGED`: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. |
-| Notes | Two forms: the core, and any other energy. Slots: an element name and a function name. B26 S5 (8 December 2026): the words moved into the new station file TEMPLATED/tpl_journey.json, key candidates.mech_title, read from the code: 2 units (core, other). The app still reads its code copy until the B26 batch of its file switches the screen: every code place that still holds the words is under source.also, and the words are locked in the md until then. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/journey/journeyData.js (buildElementScreen · mechTitle (line 657)). |
+| Notes | Two forms: the core, and any other energy. Slots: an element name and a function name. B26 S5 (8 December 2026): the words moved into the new station file TEMPLATED/tpl_journey.json, key candidates.mech_title, read from the code: 2 units (core, other). The app still reads its code copy until the B26 batch of its file switches the screen: every code place that still holds the words is under source.also, and the words are locked in the md until then. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/journey/journeyData.js (buildElementScreen · mechTitle (line 657)). B26 G2 (9 December 2026): journeyData.js reads the content file through the loader, so its place has left source.also. No code place is left, so the lock is off and the words can be edited in the md twin. |
 
 ## Fields that draw it
 

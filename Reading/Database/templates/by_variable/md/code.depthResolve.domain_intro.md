@@ -19,10 +19,10 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Written | 9 |
 | Missing | 0 |
 | Status | live |
-| Lives today | station: `TEMPLATED/tpl_domains.json`, key `domain_intro`. Also in: components/reading/depthResolve.js:395 intro (resolveDomainView: rules_one, rules_many, rules_none. The app reads this code copy until its B26 batch switches the screen.). components/reading/depthResolve.js:393 where (resolveDomainView: sits_one, sits_both, sits_all, split_first_one, split_first_many, split_next) |
+| Lives today | station: `TEMPLATED/tpl_domains.json`, key `domain_intro` |
 | New since the Beta 1 design | yes: the old map did not hold it |
 | Flags | `AXIS_CHANGED`: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. |
-| Notes | Three sentence shapes. Slots: a number word, the domain name and the chapter names (code.positions.GATES). B26 S3 (8 December 2026): the words moved into the station, read from the code: 9 units, each a form (rules_many, rules_none, rules_one, sits_all, sits_both, sits_one, split_first_many, split_first_one, split_next). Every code place that still holds them: source.also. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/reading/depthResolve.js (resolveDomainView · intro). |
+| Notes | Three sentence shapes. Slots: a number word, the domain name and the chapter names (code.positions.GATES). B26 S3 (8 December 2026): the words moved into the station, read from the code: 9 units, each a form (rules_many, rules_none, rules_one, sits_all, sits_both, sits_one, split_first_many, split_first_one, split_next). Every code place that still holds them: source.also. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/reading/depthResolve.js (resolveDomainView · intro). B26 G2 (9 December 2026): depthResolve.js reads the content file through the loader, so its 2 places have left source.also. No code place is left, so the lock is off and the words can be edited in the md twin. |
 
 ## Fields that draw it
 

@@ -16,12 +16,12 @@
 
 | Key | Words |
 |---|---|
-| `land_verb.clash` · read-only: still shown from Elementum_App/src/components/reading/chaptersResolve.js, Elementum_App/src/components/dashboard/almanac/almanacResolve.js, editable once its screen reads the content file | Strikes |
-| `land_verb.punish` · read-only: still shown from Elementum_App/src/components/reading/chaptersResolve.js, Elementum_App/src/components/dashboard/almanac/almanacResolve.js, editable once its screen reads the content file | Grinds against |
-| `land_verb.harm` · read-only: still shown from Elementum_App/src/components/reading/chaptersResolve.js, Elementum_App/src/components/dashboard/almanac/almanacResolve.js, editable once its screen reads the content file | Wears at |
-| `land_verb.bind` · read-only: still shown from Elementum_App/src/components/reading/chaptersResolve.js, Elementum_App/src/components/dashboard/almanac/almanacResolve.js, editable once its screen reads the content file | Ties into |
-| `land_verb.frame` · read-only: still shown from Elementum_App/src/components/reading/chaptersResolve.js, Elementum_App/src/components/dashboard/almanac/almanacResolve.js, editable once its screen reads the content file | Joins |
-| `land_verb.repeat` · read-only: still shown from Elementum_App/src/components/reading/chaptersResolve.js, Elementum_App/src/components/dashboard/almanac/almanacResolve.js, editable once its screen reads the content file | Repeats |
+| `land_verb.clash` · read-only: still shown from Elementum_App/src/components/dashboard/almanac/almanacResolve.js, editable once its screen reads the content file | Strikes |
+| `land_verb.punish` · read-only: still shown from Elementum_App/src/components/dashboard/almanac/almanacResolve.js, editable once its screen reads the content file | Grinds against |
+| `land_verb.harm` · read-only: still shown from Elementum_App/src/components/dashboard/almanac/almanacResolve.js, editable once its screen reads the content file | Wears at |
+| `land_verb.bind` · read-only: still shown from Elementum_App/src/components/dashboard/almanac/almanacResolve.js, editable once its screen reads the content file | Ties into |
+| `land_verb.frame` · read-only: still shown from Elementum_App/src/components/dashboard/almanac/almanacResolve.js, editable once its screen reads the content file | Joins |
+| `land_verb.repeat` · read-only: still shown from Elementum_App/src/components/dashboard/almanac/almanacResolve.js, editable once its screen reads the content file | Repeats |
 | `sign_zh.clash["六冲"]` · read-only: still shown from Elementum_App/src/engine/depth/chartDepth.js, Elementum_App/src/engine/almanac/index.js, editable once its screen reads the content file | 六冲 |
 | `sign_zh.punish["刑"]` · read-only: still shown from Elementum_App/src/engine/depth/chartDepth.js, Elementum_App/src/engine/almanac/index.js, editable once its screen reads the content file | 刑 |
 | `sign_zh.punish["伏吟"]` · read-only: still shown from Elementum_App/src/engine/depth/chartDepth.js, Elementum_App/src/engine/almanac/index.js, editable once its screen reads the content file | 伏吟 |

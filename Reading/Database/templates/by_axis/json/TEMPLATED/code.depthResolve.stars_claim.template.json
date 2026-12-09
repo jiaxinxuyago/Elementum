@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.depthResolve.stars_claim, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:c9340f6b81e7e02ccaa5d23f9f6bfa480bf584d98acd2900de9518e408ee719c",
-  "seal_parts": "1c4d97c8dc78feed8fb5c31bbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccd7edeb825f7113b64adc7ed6e8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0f1907f919e8961ced5a3cbd74232d87d91a13ed0998c8e7d7a3c203d6991490f6842c3e6203102e76462ded067f9d43ee0c7aa2276d7497ad5ecf81b12ec5c5a2a8055e04799f8443f891241c48518ba220516833cebd752b7f79a9aebbf71b128993eb0b6f70c7b81ad61fd5f4bb42f011253fbf11a2bc1",
+  "seal": "sha256:0f2d796f1927a9e6149fbc60db75c15f077909205b6b6e6f554649561fa62df4",
+  "seal_parts": "1c4d97c8dc78feed8fb5c31bbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccd7edeb825f7113b64adc7ed6e8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0f1907f919e8961ced5a3cbd74232d87d91a13ed0998c8e7d7a3c203d6991490f6842c3e6203102e76462ded067f9d43ee0c7aa2276d7497ad5ecf81b12ec5c5a2a8055e04799f844c48518ba220516833cebd752b7f79a9aebbf71b128993eb0b6f70c7b81ad61fd5f4bb42f011253fbf11a2bc1",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -52,10 +52,7 @@
     "source": {
       "kind": "station",
       "path": "TEMPLATED/tpl_depth.json",
-      "key": "candidates.stars_claim",
-      "also": [
-        "components/reading/depthResolve.js resolveStars claim (labelled \"TEMPLATED tpl_depth · stars.claim\")"
-      ]
+      "key": "candidates.stars_claim"
     }
   },
   "slot_states": {

@@ -18,13 +18,7 @@
     "source": {
       "kind": "station",
       "path": "TEMPLATED/tpl_domains.json",
-      "key": "candidates.notes",
-      "also": [
-        "components/reading/domainsResolve.js:185 notes (resolveDomains: later_none. The app reads this code copy until its B26 batch switches the screen.)",
-        "components/reading/domainsResolve.js:186 notes (love_before35, love_from35)",
-        "components/reading/domainsResolve.js:187 notes (later_none, all_open)",
-        "components/reading/domainsResolve.js:188 notes (hour_with_seats, hour_no_seat)"
-      ]
+      "key": "candidates.notes"
     },
     "flags": [
       "AXIS_CHANGED"
@@ -32,7 +26,7 @@
     "flag_note": {
       "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
     },
-    "notes": "Slot {own}: the domain in the reader's words (code.domainsResolve.OWN). B26 S3 (8 December 2026): the words moved into the station, read from the code: 6 units, each a form (all_open, hour_no_seat, hour_with_seats, later_none, love_before35, love_from35). Every code place that still holds them: source.also. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/reading/domainsResolve.js (resolveDomains · notes).",
+    "notes": "Slot {own}: the domain in the reader's words (code.domainsResolve.OWN). B26 S3 (8 December 2026): the words moved into the station, read from the code: 6 units, each a form (all_open, hour_no_seat, hour_with_seats, later_none, love_before35, love_from35). Every code place that still holds them: source.also. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/reading/domainsResolve.js (resolveDomains · notes). B26 G2 (9 December 2026): domainsResolve.js reads the content file through the loader, so its 4 places have left source.also. No code place is left, so the lock is off and the words can be edited in the md twin.",
     "pages": [
       "guidance.domain.how",
       "guidance.domain.locked",

@@ -39,7 +39,7 @@
 | `family_clause` · read-only | the structure you answer to and grow into |
 | `family_element.appetite` · read-only | challenge, pressure, and the trials that forge you |
 | `family_element.notAlone` · read-only | not control alone, but everything that tests you and steadies you |
-| `gloss` · read-only: still shown from Elementum_App/src/components/reading/depthResolve.js, editable once its screen reads the content file | pressure that forges |
+| `gloss` | pressure that forges |
 | `persona_reading.ledeTail` | the one who is forged by trials they would never have chosen |
 | `persona_reading.r[0]` | Pressure doesn’t ask your permission. It arrives — the deadline, the rival, the situation with no soft option — and something in you meets it head-on rather than flinching. You don’t go looking for the fight, but you don’t lose your nerve when it finds you. |
 | `persona_reading.r[1]` | This is what forges you. The trials you’d never have picked are exactly the ones that made you sharp, decisive, hard to intimidate. The danger is that a nature built for pressure can start manufacturing it — turning force on situations, and people, that only needed a lighter hand. |

@@ -20,7 +20,7 @@
 | `shadow_noun` · read-only | Cage |
 | `family_line` · read-only | This is what feeds and backs you. It is the support and learning you run on. |
 | `family_key` · read-only | resource |
-| `rel_head_fallback` · read-only: still shown from Elementum_App/src/components/journey/journeyData.js, editable once its screen reads the content file | {El} feeds {the archetype} |
+| `rel_head_fallback` | {El} feeds {the archetype} |
 | `day_relation.label` | A day that supports you |
 | `day_relation.tone` | nourishment |
 | `day_relation.narrative` | Today's {today} energy is the one that feeds your {dm} nature, the current your chart draws strength from. Days like this restore more than they demand. Learn, consolidate, let a decision settle before you act on it. What takes root today tends to hold. |
@@ -32,5 +32,5 @@
 | `day_relation.avoid[2]` | Forcing a decision the day would rather let settle |
 | `function_label` · read-only: still shown from Elementum_App/src/engine/almanac/index.js, editable once its screen reads the content file | Mind |
 | `relation_mark` · read-only: still shown from Elementum_App/src/components/journey/EnergyJourney.jsx, editable once its screen reads the content file | {El} feeds you |
-| `fn_word` · read-only: still shown from Elementum_App/src/components/reading/chaptersResolve.js, editable once its screen reads the content file | thinking and support |
-| `family_noun` · read-only: still shown from Elementum_App/src/components/reading/depthResolve.js, editable once its screen reads the content file | what you think |
+| `fn_word` | thinking and support |
+| `family_noun` | what you think |

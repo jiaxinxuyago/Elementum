@@ -39,7 +39,7 @@
 | `family_clause` · read-only | the ground you’re built on |
 | `family_element.appetite` · read-only | insight, the oblique, and understanding that transmutes |
 | `family_element.notAlone` · read-only | not comfort alone, but everything that feeds and restores you |
-| `gloss` · read-only: still shown from Elementum_App/src/components/reading/depthResolve.js, editable once its screen reads the content file | strange knowledge |
+| `gloss` | strange knowledge |
 | `persona_reading.ledeTail` | the one who turns the strange and the unwanted into understanding |
 | `persona_reading.r[0]` | You feed on the oblique. Insight arrives for you sideways — from the odd source, the dropped remark, the thing everyone else stepped over — and you have a knack for turning raw, unpromising material into sense. Understanding rarely comes on cue; it comes when it comes, and it’s usually worth the wait. |
 | `persona_reading.r[1]` | This is the ground your edge is forged on. It makes you original and quietly self-sufficient — though the same inward turn can tip into over-thinking, or into feeding yourself so privately that nothing gets out. |

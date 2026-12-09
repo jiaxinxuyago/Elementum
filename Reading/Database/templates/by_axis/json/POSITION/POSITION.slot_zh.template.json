@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable POSITION.slot_zh, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:891c69143b984cb337d587a45ef719b3e6b8070b6ccb84117683ff0994e5cc62",
-  "seal_parts": "fbc4dfa6dc78feedd25f3d50baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cceffa22dcad047cd30957973fe8248ad181f4dc90d9502948e99cb5db82a17ee019ebcdc7bec3da191cddc52228a0c52d7fa61a03cbef715a2c82bfe2d512c8241ce66ec1833668a44df41fbbc1b64a1ba1867fce7a3c203d6991490f91bc764e3707154d7343e3f667f9d43ee0c7aa2276d7497a3cf0a65f12ec5c5a20fccec35dfa1667e96a79e9d33c25dbc48518baea50b8a4b076a5feb7f79a9aebbf71b128993eb0b6f70c7ba299118fad65a4d7154454c4300194a52a900a62411c616b1139afe8c64db6cbbc959b6726f26b946a7ec84a5aa670c2d44f27823fd6f0a557ad9e945a955c86ef441e8c3993f075e1ce53271431a0fa0a9af224309401ae3917744d2e0f8fb1aab7db336e90f74daddd22c0ceee3baa6c8c063d8c02f0079847cbdc8797a0896e470989584092ef15b811662504eaa262e68ffb0656d88953e482570da70e94bf147bcd20b28f9be877674655f72bbcd87f9b174caaffa5453e2de96815e31094689777d6b0e5b1c97768c19e62523a1b9127d1ad0bc42c3ca7bdb631aed5dece390f41544e153840fd71447c13b7ae0f538917f6738a9751798b72811a7563150f3e2ef369f24f764b7c87969ee499970a214d400faace",
+  "seal": "sha256:e3e78099c0bf12cdd15a8478420206a9fa84662040d3f6a99d59233c63507b0e",
+  "seal_parts": "fbc4dfa6dc78feedd25f3d50baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cceffa22dcad047cd30957973fe8248ad181f4dc90d9502948e99cb5db82a17ee019ebcdc7bec3da191cddc52228a0c52d7fa61a03cbef715a2c82bfe2d512c8241ce66ec1833668a44df41fbbc1b64a1ba1867fce7a3c203d6991490f91bc764e3707154d7343e3f667f9d43ee0c7aa2276d7497a3cf0a65f12ec5c5a20fccec35dfa1667c48518baea50b8a4b076a5feb7f79a9aebbf71b128993eb0b6f70c7ba299118fad65a4d7154454c4300194a52a900a62411c616b1139afe8c64db6cbbc959b6726f26b946a7ec84a5aa670c2d44f27823fd6f0a557ad9e945a955c86ef441e8c3993f075e1ce53271431a0fa0a9af224309401ae3917744d2e0f8fb1aab7db336e90f74daddd22c0ceee3baa6c8c063d8c02f0079847cbdc8797a0896e470989584092ef15b811662504eaa262e68ffb0656d88953e482570da70e94bf147bcd20b28f9be877674655f72bbcd87f9b174caaffa5453e2de96815e31094689777d6b0e5b1c97768c19e62523a1b9127d1ad0bc42c3ca7bdb631aed5dece390f41544e153840fd71447c13b7ae0f538917f6738a9751798b72811a7563150f3e2ef369f24f764b7c87969ee499970a214d400faace",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -58,11 +58,7 @@
     "source": {
       "kind": "station",
       "path": "POSITION/*.json",
-      "key": "candidates.slot_zh",
-      "also": [
-        "content/positions.js:37 SLOTS[].zh (the seven seat names. The app reads this code copy until its B26 batch switches the screen.)",
-        "components/reading/positionsResolve.js:55 slotZh (each seat of the chart takes slot.zh)"
-      ]
+      "key": "candidates.slot_zh"
     }
   },
   "slot_states": {

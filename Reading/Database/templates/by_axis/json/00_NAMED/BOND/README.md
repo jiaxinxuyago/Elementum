@@ -28,7 +28,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 | Variable | Name | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Lives today | Pages that draw it |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| [`code.depthResolve.bond_label`](../../../../by_variable/md/code.depthResolve.bond_label.md) | Label of a bond between gates | text.template | BOND × 6 | 3 | 1 | 13 | 13 | 0 | live | station: `00_NAMED/BOND/bonds.json`, key `label`. Also in: components/reading/depthResolve.js:56 BOND_LABEL (verb. The app reads this code copy until its B26 batch switches the screen.). components/reading/depthResolve.js:330 label (line). components/reading/depthResolve.js:331 lab (trio) | guidance.blueprint.pairings |
+| [`code.depthResolve.bond_label`](../../../../by_variable/md/code.depthResolve.bond_label.md) | Label of a bond between gates | text.template | BOND × 6 | 3 | 1 | 13 | 13 | 0 | live | station: `00_NAMED/BOND/bonds.json`, key `label` | guidance.blueprint.pairings |
 | [`code.BlueprintFigures.TIE_ZH`](../../../../by_variable/md/code.BlueprintFigures.TIE_ZH.md) | Sign of a tie on the gates figure (合, 冲, 刑, 害) | text.vocab | BOND × 6 | 1 | 1 | 6 | 6 | 0 | live | station: `00_NAMED/BOND/bonds.json`, key `sign_zh`. Also in: components/journey/BlueprintFigures.jsx:27 TIE_ZH (the six signs. The app reads this code copy until its B26 batch switches the screen.) | guidance.blueprint.pairings |
 
 ## New since the Beta 1 design (2)

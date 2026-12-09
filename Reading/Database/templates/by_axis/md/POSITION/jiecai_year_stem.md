@@ -17,10 +17,10 @@
 
 | Key | Words |
 |---|---|
-| `term` · read-only: still shown from Elementum_App/src/content/positions.js, Elementum_App/src/components/reading/positionsResolve.js, editable once its screen reads the content file | The Rival at the Year Gate |
-| `term_zh` · read-only: still shown from Elementum_App/src/content/positions.js, Elementum_App/src/components/reading/positionsResolve.js, editable once its screen reads the content file | 劫财在年干 |
+| `term` | The Rival at the Year Gate |
+| `term_zh` | 劫财在年干 |
 | `gate` · read-only | Year Gate |
-| `slot_zh` · read-only: still shown from Elementum_App/src/content/positions.js, Elementum_App/src/components/reading/positionsResolve.js, editable once its screen reads the content file | 年干 |
+| `slot_zh` | 年干 |
 | `slot_kind` · read-only | stem |
 | `domains[0]` | Wealth |
 | `domains[1]` | Social |

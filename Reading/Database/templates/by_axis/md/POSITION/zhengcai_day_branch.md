@@ -17,10 +17,10 @@
 
 | Key | Words |
 |---|---|
-| `term` · read-only: still shown from Elementum_App/src/content/positions.js, Elementum_App/src/components/reading/positionsResolve.js, editable once its screen reads the content file | The Steward inside the Day Gate |
-| `term_zh` · read-only: still shown from Elementum_App/src/content/positions.js, Elementum_App/src/components/reading/positionsResolve.js, editable once its screen reads the content file | 正财在日支 |
+| `term` | The Steward inside the Day Gate |
+| `term_zh` | 正财在日支 |
 | `gate` · read-only | Day Gate |
-| `slot_zh` · read-only: still shown from Elementum_App/src/content/positions.js, Elementum_App/src/components/reading/positionsResolve.js, editable once its screen reads the content file | 日支 |
+| `slot_zh` | 日支 |
 | `slot_kind` · read-only | branch |
 | `domains[0]` | Love |
 | `domains[1]` | Family |

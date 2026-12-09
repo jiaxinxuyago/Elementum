@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.journeyData.EL_HZ, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:56c2d6fcee7838120bf71f5cf86c875d8e4d81ec98e781b970e832916499daf2",
-  "seal_parts": "e114d319dc78feed183d6c78baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cce4c0fee27c8b347a0957973fe8248ad11ff71bc99928ffc90f069c4c226d3f4ece7fb5c3a06f81d374d511c332b6fa9d7a3c203d6991490f6f3f7fe9b3d5ca7c8cb0365667f9d43ee0c7aa2276d7497a008b086e12ec5c5a8cd2f83eae347ab8b1a1228f24fd9aa1668ef180c48518ba39de8287d5e165b0b7f79a9aebbf71b128993eb0b6f70c7bf5e346ab15316ed82ade4abb80f1a806fa2b9154",
+  "seal": "sha256:6ff10c1858720e6ac85d25b0a1412ee596dd3c0ed55c50bc851c8ddc7e5f57ce",
+  "seal_parts": "e114d319dc78feed183d6c78baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cce4c0fee27c8b347a0957973fe8248ad11ff71bc99928ffc90f069c4c226d3f4ece7fb5c3a06f81d374d511c332b6fa9d7a3c203d6991490f6f3f7fe9b3d5ca7c8cb0365667f9d43ee0c7aa2276d7497a008b086e12ec5c5a8cd2f83eae347ab8d25a70ee91f648b0c48518ba39de8287d5e165b0b7f79a9aebbf71b128993eb0b6f70c7bf5e346ab15316ed82ade4abb80f1a806fa2b9154",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -49,7 +49,6 @@
       "path": "ELEMENT/*.json",
       "key": "candidates.han",
       "also": [
-        "components/journey/journeyData.js:30 EL_HZ (The app reads this code copy until its B26 batch switches the screen.)",
         "components/journey/EnergyJourney.jsx:25 HAN",
         "components/journey/RunSequence.jsx:73 HAN"
       ]

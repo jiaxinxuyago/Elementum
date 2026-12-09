@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.journeyData.words_sheet, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:c9ed95c2027d0af986f66414fc7dc2765704fbb7e4a7eade92e906d82e044b18",
-  "seal_parts": "113d6952dc78feed1afda921baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccaeec3cfd37a1060223042d06e8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0cc099b859e8961ced5a3cbd74232d87d91a13ed0998c8e7dc24f3715ab1d0bb5c10c3923eb690060c76fc1a77a3c203d6991490f3b0e5616f7e669bfaef569a267f9d43ee0c7aa2276d7497abe22afb612ec5c5a4907dec79aaa36c81e10a790398d25983d027062d7bfea1500c5c86098ca54a3ff43c8b3c6ec64c3c48518ba9eafc1ac740105ecb7f79a9aebbf71b128993eb0b6f70c7be1c61c6becc7ccc3d938cec92d1e81f8c1ece0ce2715b471c30e1d7b225aaff2b5160bd7",
+  "seal": "sha256:e827bd29cb391c3bd998c16e64f09dc6c743470f0ba7e4a61f3026461a1a4451",
+  "seal_parts": "113d6952dc78feed1afda921baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccaeec3cfd37a1060223042d06e8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0cc099b859e8961ced5a3cbd74232d87d91a13ed0998c8e7dc24f3715ab1d0bb5c10c3923eb690060c76fc1a77a3c203d6991490f3b0e5616f7e669bfaef569a267f9d43ee0c7aa2276d7497abe22afb612ec5c5a4907dec79aaa36c87e451390c48518ba9eafc1ac740105ecb7f79a9aebbf71b128993eb0b6f70c7be1c61c6becc7ccc3d938cec92d1e81f8c1ece0ce2715b471c30e1d7b225aaff2b5160bd7",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -59,13 +59,6 @@
       "path": "TEMPLATED/tpl_journey.json",
       "key": "candidates.words_sheet",
       "also": [
-        "components/journey/journeyData.js:260 W_CORE (buildGlossary: core. The app reads this code copy until its B26 batch switches the screen.)",
-        "components/journey/journeyData.js:263 W_CAT (buildGlossary: cat, the word Grow)",
-        "components/journey/journeyData.js:264 W_FRIC (buildGlossary: fric, the word Release)",
-        "components/journey/journeyData.js:270 (condGlossaryBody: cond, the Channel clause)",
-        "components/journey/journeyData.js:272 (condGlossaryBody: cond, the Refill clause)",
-        "components/journey/journeyData.js:273 (condGlossaryBody: cond_balanced)",
-        "components/journey/journeyData.js:274 (condGlossaryBody: cond and cond_balanced, the definition line and the clause joined by a space)",
         "components/journey/JourneyStage.jsx:148 DEPTH_WORDS (seat, gate, decade, star, shown with the depth sections)"
       ]
     }

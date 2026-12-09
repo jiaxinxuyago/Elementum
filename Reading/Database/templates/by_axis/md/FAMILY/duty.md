@@ -20,7 +20,7 @@
 | `shadow_noun` · read-only | Weight |
 | `family_line` · read-only | This is what tests and shapes you. It is the pressure and the duties you answer to. |
 | `family_key` · read-only | officer |
-| `rel_head_fallback` · read-only: still shown from Elementum_App/src/components/journey/journeyData.js, editable once its screen reads the content file | {El} shapes {the archetype} |
+| `rel_head_fallback` | {El} shapes {the archetype} |
 | `day_relation.label` | A day that presses |
 | `day_relation.tone` | pressure |
 | `day_relation.narrative` | Today's {today} energy is the one that disciplines your chart, and it's live. The pressure isn't personal, it's structural. It selects for what holds. Work on the thing that's being measured, and leave the unmeasured for a softer day. |
@@ -32,5 +32,5 @@
 | `day_relation.avoid[2]` | Committing under stress to something reversible later |
 | `function_label` · read-only: still shown from Elementum_App/src/engine/almanac/index.js, editable once its screen reads the content file | Order |
 | `relation_mark` · read-only: still shown from Elementum_App/src/components/journey/EnergyJourney.jsx, editable once its screen reads the content file | {El} shapes you |
-| `fn_word` · read-only: still shown from Elementum_App/src/components/reading/chaptersResolve.js, editable once its screen reads the content file | structure and pressure |
-| `family_noun` · read-only: still shown from Elementum_App/src/components/reading/depthResolve.js, editable once its screen reads the content file | what you answer to |
+| `fn_word` | structure and pressure |
+| `family_noun` | what you answer to |

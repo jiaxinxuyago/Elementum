@@ -25,14 +25,13 @@
           "path": "ELEMENT/*.json",
           "key": "candidates.han",
           "also": [
-            "components/journey/journeyData.js:30 EL_HZ (The app reads this code copy until its B26 batch switches the screen.)",
             "components/journey/EnergyJourney.jsx:25 HAN",
             "components/journey/RunSequence.jsx:73 HAN"
           ]
         },
         "flags": [],
         "flag_note": {},
-        "notes": "One id for the character of an element wherever a page prints it. The five characters are typed in three tables. The two pages that draw them read their own copies (HAN), not this table.",
+        "notes": "One id for the character of an element wherever a page prints it. The five characters are typed in three tables. The two pages that draw them read their own copies (HAN), not this table. B26 G2 (9 December 2026): journeyData.js reads the content file through the loader, so its place has left source.also. Code places in other files are left, so the lock stays until their batches switch them.",
         "pages": [
           "reading.dm.core",
           "reading.energy"

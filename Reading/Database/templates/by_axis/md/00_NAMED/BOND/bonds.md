@@ -16,19 +16,19 @@
 
 | Key | Words |
 |---|---|
-| `label.bind.verb` · read-only: still shown from Elementum_App/src/components/reading/depthResolve.js, editable once its screen reads the content file | Binds with |
-| `label.bind.line` · read-only: still shown from Elementum_App/src/components/reading/depthResolve.js, editable once its screen reads the content file | {later} {verb} {earlier} · {branches}合 |
-| `label.clash.verb` · read-only: still shown from Elementum_App/src/components/reading/depthResolve.js, editable once its screen reads the content file | Clashes with |
-| `label.clash.line` · read-only: still shown from Elementum_App/src/components/reading/depthResolve.js, editable once its screen reads the content file | {later} {verb} {earlier} · {branches}冲 |
-| `label.punish.verb` · read-only: still shown from Elementum_App/src/components/reading/depthResolve.js, editable once its screen reads the content file | Punishes |
-| `label.punish.line` · read-only: still shown from Elementum_App/src/components/reading/depthResolve.js, editable once its screen reads the content file | {later} {verb} {earlier} · {branches}刑 |
-| `label.punish.trio` · read-only: still shown from Elementum_App/src/components/reading/depthResolve.js, editable once its screen reads the content file | {later}, {middle} and {earlier} punish each other · {branches}刑 |
-| `label.harm.verb` · read-only: still shown from Elementum_App/src/components/reading/depthResolve.js, editable once its screen reads the content file | Harms |
-| `label.harm.line` · read-only: still shown from Elementum_App/src/components/reading/depthResolve.js, editable once its screen reads the content file | {later} {verb} {earlier} · {branches}害 |
-| `label.frame.verb` · read-only: still shown from Elementum_App/src/components/reading/depthResolve.js, editable once its screen reads the content file | Joins |
-| `label.frame.line` · read-only: still shown from Elementum_App/src/components/reading/depthResolve.js, editable once its screen reads the content file | {later} {verb} {earlier} · {branches} |
-| `label.selfpunish.verb` · read-only: still shown from Elementum_App/src/components/reading/depthResolve.js, editable once its screen reads the content file | Repeats |
-| `label.selfpunish.line` · read-only: still shown from Elementum_App/src/components/reading/depthResolve.js, editable once its screen reads the content file | {earlier} and {later} share {branch} · 自刑 |
+| `label.bind.verb` | Binds with |
+| `label.bind.line` | {later} {verb} {earlier} · {branches}合 |
+| `label.clash.verb` | Clashes with |
+| `label.clash.line` | {later} {verb} {earlier} · {branches}冲 |
+| `label.punish.verb` | Punishes |
+| `label.punish.line` | {later} {verb} {earlier} · {branches}刑 |
+| `label.punish.trio` | {later}, {middle} and {earlier} punish each other · {branches}刑 |
+| `label.harm.verb` | Harms |
+| `label.harm.line` | {later} {verb} {earlier} · {branches}害 |
+| `label.frame.verb` | Joins |
+| `label.frame.line` | {later} {verb} {earlier} · {branches} |
+| `label.selfpunish.verb` | Repeats |
+| `label.selfpunish.line` | {earlier} and {later} share {branch} · 自刑 |
 | `sign_zh.bind` · read-only: still shown from Elementum_App/src/components/journey/BlueprintFigures.jsx, editable once its screen reads the content file | 合 |
 | `sign_zh.clash` · read-only: still shown from Elementum_App/src/components/journey/BlueprintFigures.jsx, editable once its screen reads the content file | 冲 |
 | `sign_zh.punish` · read-only: still shown from Elementum_App/src/components/journey/BlueprintFigures.jsx, editable once its screen reads the content file | 刑 |

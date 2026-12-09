@@ -18,8 +18,8 @@
 |---|---|
 | `energy_tile_hook` · read-only | What your blade is for. |
 | `energy_tile_tag` · read-only | Growth · the upward push |
-| `han` · read-only: still shown from Elementum_App/src/components/journey/journeyData.js, Elementum_App/src/components/journey/EnergyJourney.jsx, Elementum_App/src/components/journey/RunSequence.jsx, editable once its screen reads the content file | 木 |
-| `name` · read-only: still shown from Elementum_App/src/contract/archetypeSchema.js, Elementum_App/src/components/journey/journeyData.js, Elementum_App/src/engine/calculator.js, editable once its screen reads the content file | Wood |
+| `han` · read-only: still shown from Elementum_App/src/components/journey/EnergyJourney.jsx, Elementum_App/src/components/journey/RunSequence.jsx, editable once its screen reads the content file | 木 |
+| `name` · read-only: still shown from Elementum_App/src/engine/calculator.js, editable once its screen reads the content file | Wood |
 | `best_hours[0].time` | 5–7 AM |
 | `best_hours[0].line` | Rising — plan and set intention |
 | `best_hours[1].time` | 11 AM–1 PM |

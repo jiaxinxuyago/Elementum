@@ -39,7 +39,7 @@
 | `family_clause` · read-only | the structure you answer to and grow into |
 | `family_element.appetite` · read-only | order, duty, and the structure worth answering to |
 | `family_element.notAlone` · read-only | not control alone, but everything that tests you and steadies you |
-| `gloss` · read-only: still shown from Elementum_App/src/components/reading/depthResolve.js, editable once its screen reads the content file | rules and duty |
+| `gloss` | rules and duty |
 | `persona_reading.ledeTail` | the one whose authority earns its weight by being fair |
 | `persona_reading.r[0]` | You hold the line without needing to raise your voice. There’s a sense of proportion in you — of what’s owed, what’s due, what a thing should rightly be — and people trust you with responsibility because you carry it evenly. You’d rather be fair than feared, and it shows. |
 | `persona_reading.r[1]` | This is a discipline to grow into, and mostly you have. The measured authority that steadies a group can, taken too far, harden into rigidity — rules kept because they’re rules, order valued over the living thing it was meant to serve. |
