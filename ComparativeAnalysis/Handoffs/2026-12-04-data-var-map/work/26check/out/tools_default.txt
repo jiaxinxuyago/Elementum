@@ -1,0 +1,8 @@
+almanac: --check exit 0 (almanac.js is current (384 units).) | default exit 0 | tree 0
+chapters: --check exit 0 (depthChaptersEnergy.js in sync (607 units)) | default exit 0 | tree 0
+depth: --check exit 0 (depth.js in sync (534 units)) | default exit 0 | tree 0
+stars: --check exit 0 (depthStars.js in sync (287 units)) | default exit 0 | tree 0
+domains: --check exit 0 (domains.js in sync (70 seats, 10 gods, 9 pairs)) | default exit 0 | tree 0
+year: --check exit 0 (year.js is current (1225 units).) | default exit 0 | tree 0
+dmPools.js is current (10 stems).
+two md twins deleted, twin tool exit 0, tree after 0

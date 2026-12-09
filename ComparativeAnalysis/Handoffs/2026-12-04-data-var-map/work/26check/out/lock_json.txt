@@ -1,0 +1,23 @@
+ok  code.chartDepth.STRUCTURE_NAME | 00_NAMED/STRUCTURE/structures.json · name["月刃"].zh | lockBase --check 1 named | content tool 1 named, file unchanged | content --check 1 named
+ok  code.positions.GATES | 00_NAMED/GATE/gates.json · gate.month.age_span | lockBase --check 1 named | content tool 1 named, file unchanged | content --check 1 named
+ok  code.MergedViews.pillOf | 00_NAMED/POLE/poles.json · pill.keep.word | lockBase --check 1 named | content tool 1 named, file unchanged | content --check 1 named
+ok  code.positions.DOMAIN_TAXONOMY | 00_NAMED/DOMAIN/domains.json · name.Love | lockBase --check 1 named | content tool 1 named, file unchanged | content --check 1 named
+ok  code.depthResolve.statusLabel | 00_NAMED/STRUCTURE_STATUS/structure_status.json · label.formed | lockBase --check 1 named | content tool 1 named, file unchanged | content --check 1 named
+ok  code.depthResolve.need_label | 00_NAMED/SHOWN/shown.json · need_label.rank.second | lockBase --check 1 named | content tool 1 named, file unchanged | content --check 1 named
+ok  code.depthResolve.bond_label | 00_NAMED/BOND/bonds.json · label.harm.line | lockBase --check 1 named | content tool 1 named, file unchanged | content --check 1 named
+ok  code.BlueprintFigures.TIE_ZH | 00_NAMED/BOND/bonds.json · sign_zh.harm | lockBase --check 1 named | content tool 1 named, file unchanged | content --check 1 named
+ok  code.chaptersResolve.LAND_VERB | 00_NAMED/EVENT_KIND/event_kinds.json · land_verb.harm | lockBase --check 1 named | content tool 1 named, file unchanged | content --check 1 named
+ok  code.domainsResolve.OWN | 00_NAMED/DOMAIN/domains.json · own.Love | lockBase --check 1 named | content tool 1 named, file unchanged | content --check 1 named
+ok  code.almanac.RARITY | 00_NAMED/LEAD_KIND/lead_kinds.json · rarity.punish.day | lockBase --check 1 named | content tool 1 named, file unchanged | content --check 1 named
+ok  code.CompatB1.TIE | 00_NAMED/PAIR_RELATION/pair_relations.json · tie["they-generate"].sign | lockBase --check 1 named | content tool 1 named, file unchanged | content --check 1 named
+ok  code.AlmanacViews.energy_row | 00_NAMED/POLE/poles.json · energy_row.release | lockBase --check 1 named | content tool 1 named, file unchanged | content --check 1 named
+ok  code.yearSign.YEAR_ANIMAL | 00_NAMED/ANIMAL/animals.json · name.Pig | lockBase --check 1 named | content tool 1 named, file unchanged | content --check 1 named
+ok  code.AlmanacViews.CUE | 00_NAMED/DOMAIN_STATE/domain_states.json · cue.quiet | lockBase --check 1 named | content tool 1 named, file unchanged | content --check 1 named
+ok  code.yearReactions.REACTION_ID | 00_NAMED/YEAR_REACTION/year_reactions.json · name_zh.sha_yin | lockBase --check 1 named | content tool 1 named, file unchanged | content --check 1 named
+ok  code.almanac.BOND_KIND | 00_NAMED/EVENT_KIND/event_kinds.json · sign_zh.harm["六害"] | lockBase --check 1 named | content tool 1 named, file unchanged | content --check 1 named
+ok  code.heluo.GRID | 00_NAMED/HEXAGRAM/hexagrams.json · name_zh["39"] | lockBase --check 1 named | content tool 1 named, file unchanged | content --check 1 named
+ok  code.ProfileScreen.energy_current | 00_NAMED/POLARITY/polarities.json · energy_current.yin | lockBase --check 1 named | content tool 1 named, file unchanged | content --check 1 named
+ok  code.ChartResonanceScreen.HOURS | 00_NAMED/BRANCH/branches.json · hour["巳"].animal | lockBase --check 1 named | content tool 1 named, file unchanged | content --check 1 named
+20 of 20 records: the hand edit is red in all three and stays out of the content file
+tree after: 0 changed files
+clean head: lockBase --check exit 0 | Every locked word is as moved from code (1100 words).

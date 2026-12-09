@@ -1,0 +1,15 @@
+readings 67200
+month|bind|once a year 5987
+month|clash|once a year 11610
+month|frame|once a year 6594
+month|harm|once a year 5234
+month|punish|once a year 8266
+month|punish|once in 5 years 2143
+month|quiet| 8166
+year|bind|once in 12 years 2399
+year|clash|once in 12 years 4639
+year|frame|once in 12 years 2634
+year|harm|once in 12 years 2117
+year|punish|once in 12 years 3297
+year|punish|once in 60 years 787
+year|quiet| 3327

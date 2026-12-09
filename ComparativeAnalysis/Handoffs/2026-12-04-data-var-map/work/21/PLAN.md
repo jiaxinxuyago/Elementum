@@ -479,3 +479,9 @@ Generated modules deleted in T: `src/content/almanac.js`, `depth.js`, `depthChap
 2. `code.AlmanacYearB2.lock_whole_year` in `tpl_year`: the year voice gate can refuse an interface line. Fallback named in S3.
 3. B29 check should fix S1: 216 units no reader reaches carry their key spelling as member. No batch lists `members()` of those variables for display. R8 uses the rule the check names (path member, else the `|-` member).
 4. The (B) variable `code.archetypeSource.STEM_CARD_DATA.elementIntro` and the other Mentor-only words prove by the Mentor payload, not a screen.
+
+## 10. The director's amendments (9 December 2026)
+
+- J4 also switches `OnboardingSteps.jsx`, `CompatFriendSteps.jsx` and `CompatFriendB1.jsx`: each prints the two words of `energy_current` ("Forward / Yang", "Inward / Yin") as choice labels. Its lock waits on them (round 4 check, should fix 6).
+- Every J batch also moves the words listed under "For the J batches" in `work/24/R2/SUMMARY.md` and in the SUMMARY.md of S4, S5, S6, S7 and S8: words found only in code that the map never counted. Each gets a variable in the map, a station key, and its screen reads the content file.
+- `lock_whole_year` moved from S3 to S4 (the year voice gate refused it in tpl_year).

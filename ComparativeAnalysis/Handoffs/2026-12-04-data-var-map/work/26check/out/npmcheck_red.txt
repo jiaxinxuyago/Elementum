@@ -1,0 +1,7 @@
+## S7 gate life (your first home): npm run check exit 1 | content file unchanged | tree:  M Reading/Database/templates/by_axis/json/00_NAMED/GATE/gates.json 
+143:✗ 1 locked word in the station is not as moved from code (B26 lock). The app still shows the code's words, so the content file keeps them as they were:
+144:  00_NAMED/GATE/gates.json · gate.year.life (code.positions.GATES): the station word "your first house" is not the word that was moved from code. The app still shows this word from Elementum_App/src/content/positions.js, Elementum_App/src/engine/depth/chartDepth.js, Elementum_App/src/components/reading/chaptersResolve.js, Elementum_App/src/components/journey/DomainsViews.jsx, Elementum_App/src/components/reading
+## S8 rarity (once in 60 years): npm run check exit 1 | content file unchanged | tree:  M Reading/Database/templates/by_axis/json/00_NAMED/LEAD_KIND/lead_kinds.json 
+143:✗ 1 locked word in the station is not as moved from code (B26 lock). The app still shows the code's words, so the content file keeps them as they were:
+144:  00_NAMED/LEAD_KIND/lead_kinds.json · rarity.punish.exact.year (code.almanac.RARITY): the station word "once in sixty years" is not the word that was moved from code. The app still shows this word from Elementum_App/src/engine/almanac/index.js. Put the word back as it was moved. It can change once its screen reads the content file (its B26 batch takes the code place out of source.also, and lock_base with it).
+DONE

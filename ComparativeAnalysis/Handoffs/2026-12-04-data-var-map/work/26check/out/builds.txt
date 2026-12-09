@@ -1,0 +1,16 @@
+wtR4c0 live build exit 0
+wtR4c0 dev build exit 0
+wtR4c0 status after builds: 0
+wtR4c live build exit 0
+wtR4c dev build exit 0
+wtR4c status after builds: 0
+DONE
+live: 0 files differ of 334
+dev, chunk hashes put aside:
+files 337 and 337, differing after the hashes are put aside: 2
+assets/dataVarMap.generated-HASH.json
+sw.js
+dev map data: variables that differ: 20 of 359
+code.chartDepth.STRUCTURE_NAME, code.positions.GATES, code.MergedViews.pillOf, code.positions.DOMAIN_TAXONOMY, code.depthResolve.statusLabel, code.depthResolve.need_label, code.depthResolve.bond_label, code.BlueprintFigures.TIE_ZH, code.chaptersResolve.LAND_VERB, code.domainsResolve.OWN, code.almanac.RARITY, code.CompatB1.TIE, code.AlmanacViews.energy_row, code.yearSign.YEAR_ANIMAL, code.AlmanacViews.CUE, code.yearReactions.REACTION_ID, code.almanac.BOND_KIND, code.heluo.GRID, code.ProfileScreen.energy_current, code.ChartResonanceScreen.HOURS
+totals that differ: flags.NOT_IN_STATION.variables 20 -> 0 | flags.NOT_IN_STATION.words 20 variables, 315 fields -> 0 variables, 315 fields
+axes same: true, pages same: true

@@ -1,0 +1,71 @@
+## clean head, nothing planted
+   map 0 | twins 0 | map --check 0 | content 0 | lockBase --check 0
+   wrote Elementum_App/src/content/reading-content.json (8710 units of 282 variables, 1.70 MB; 0 units with no member, 0 addressed by their slot name)
+   content file counts now: {"variables":282,"units":8710,"out_of_reach":229}
+## T1 a wrong member on another record: statusLabel formed spelled formd (lock base renamed with it)
+   map 0 | twins 0 | map --check 0 | content 1 | lockBase --check 0
+   ✗ 3 units with no member in the map. Give the slot a member or a form of its own in the map (tools/datamap/templates.mjs, axes.json aliases): / ✗ 2 units on a cell another unit shares (addressed by its slot name). Give the slot a member or a form of its own in the map (tools/datamap/templates.mjs, axes.json aliases): / wrote Elementum_App/src/content/reading-content.json (8710 units of 282 variables, 1.70 MB; 3 units with no member, 2 addressed by their slot name)
+   content file counts now: {"variables":282,"units":8710,"out_of_reach":229}
+## T2 a wrong axis member on need_label: shown spelled shwn
+   map 0 | twins 0 | map --check 0 | content 1 | lockBase --check 0
+   ✗ 14 units with no member in the map. Give the slot a member or a form of its own in the map (tools/datamap/templates.mjs, axes.json aliases): / ✗ 4 units on a cell another unit shares (addressed by its slot name). Give the slot a member or a form of its own in the map (tools/datamap/templates.mjs, axes.json aliases): / wrote Elementum_App/src/content/reading-content.json (8710 units of 282 variables, 1.70 MB; 14 units with no member, 4 addressed by their slot name)
+   content file counts now: {"variables":282,"units":8710,"out_of_reach":228}
+## T3 a wrong beside member on need_label: rank spelled rnk
+   map 0 | twins 0 | map --check 0 | content 1 | lockBase --check 0
+   ✗ 14 units with no member in the map. Give the slot a member or a form of its own in the map (tools/datamap/templates.mjs, axes.json aliases): / ✗ 6 units on a cell another unit shares (addressed by its slot name). Give the slot a member or a form of its own in the map (tools/datamap/templates.mjs, axes.json aliases): / wrote Elementum_App/src/content/reading-content.json (8710 units of 282 variables, 1.70 MB; 14 units with no member, 6 addressed by their slot name)
+   content file counts now: {"variables":282,"units":8710,"out_of_reach":228}
+## T4 a wrong axis member on energy_row: grow spelled grw
+   map 0 | twins 0 | map --check 0 | content 1 | lockBase --check 0
+   ✗ 5 units with no member in the map. Give the slot a member or a form of its own in the map (tools/datamap/templates.mjs, axes.json aliases): / ✗ 2 units on a cell another unit shares (addressed by its slot name). Give the slot a member or a form of its own in the map (tools/datamap/templates.mjs, axes.json aliases): / wrote Elementum_App/src/content/reading-content.json (8710 units of 282 variables, 1.70 MB; 5 units with no member, 2 addressed by their slot name)
+   content file counts now: {"variables":282,"units":8710,"out_of_reach":229}
+## T5 the same wrong member as T1, and the record made to name it beside the axis
+   map 0 | twins 0 | map --check 0 | content 0 | lockBase --check 0
+   wrote Elementum_App/src/content/reading-content.json (8710 units of 282 variables, 1.70 MB; 0 units with no member, 0 addressed by their slot name)
+   content file counts now: {"variables":282,"units":8710,"out_of_reach":229}
+## T6 a beside word that is a member of the axis (shown)
+   map 1 | twins 1 | map --check 1 | content 1 | lockBase --check 1
+   members_beside_axis: 1 / code.depthResolve.need_label: an object of a word (lower case, not a member of SHOWN) to why, on a record whose source is the station
+   ✗ The data variable map could not be read, so the twin tool cannot tell a reading word from a setting, and wrote nothing (The data variable map failed 1 check in 1 kind:). Run node tools/build-data-var-map.mjs --check and mend the
+   ✗ build-reading-content: The data variable map failed 1 check in 1 kind: / members_beside_axis: 1 / code.depthResolve.need_label: an object of a word (lower case, not a member of SHOWN) to why, on a record whose source is the station
+   content file counts now: {"variables":282,"units":8710,"out_of_reach":229}
+## T7a members_beside_axis empty
+   map 1 | twins 1 | map --check 1 | content 1 | lockBase --check 1
+   members_beside_axis: 1 / code.depthResolve.need_label: an object of a word (lower case, not a member of SHOWN) to why, on a record whose source is the station
+   ✗ The data variable map could not be read, so the twin tool cannot tell a reading word from a setting, and wrote nothing (The data variable map failed 1 check in 1 kind:). Run node tools/build-data-var-map.mjs --check and mend the
+   ✗ build-reading-content: The data variable map failed 1 check in 1 kind: / members_beside_axis: 1 / code.depthResolve.need_label: an object of a word (lower case, not a member of SHOWN) to why, on a record whose source is the station
+   content file counts now: {"variables":282,"units":8710,"out_of_reach":229}
+## T7b a beside word with a capital
+   map 1 | twins 1 | map --check 1 | content 1 | lockBase --check 1
+   members_beside_axis: 1 / code.depthResolve.need_label: an object of a word (lower case, not a member of SHOWN) to why, on a record whose source is the station
+   ✗ The data variable map could not be read, so the twin tool cannot tell a reading word from a setting, and wrote nothing (The data variable map failed 1 check in 1 kind:). Run node tools/build-data-var-map.mjs --check and mend the
+   ✗ build-reading-content: The data variable map failed 1 check in 1 kind: / members_beside_axis: 1 / code.depthResolve.need_label: an object of a word (lower case, not a member of SHOWN) to why, on a record whose source is the station
+   content file counts now: {"variables":282,"units":8710,"out_of_reach":229}
+## T7c members_beside_axis on a record whose source is code
+   map 1 | twins 1 | map --check 1 | content 1 | lockBase --check 1
+   members_beside_axis: 1 / code.CompatB1.TIE: an object of a word (lower case, not a member of PAIR_RELATION) to why, on a record whose source is the station
+   ✗ The data variable map could not be read, so the twin tool cannot tell a reading word from a setting, and wrote nothing (The data variable map failed 1 check in 1 kind:). Run node tools/build-data-var-map.mjs --check and mend the
+   ✗ build-reading-content: The data variable map failed 1 check in 1 kind: / members_beside_axis: 1 / code.CompatB1.TIE: an object of a word (lower case, not a member of PAIR_RELATION) to why, on a record whose source is the station
+   content file counts now: {"variables":282,"units":8710,"out_of_reach":229}
+## T7d a beside word with no why
+   map 1 | twins 1 | map --check 1 | content 1 | lockBase --check 1
+   members_beside_axis: 1 / code.depthResolve.need_label: an object of a word (lower case, not a member of SHOWN) to why, on a record whose source is the station
+   ✗ The data variable map could not be read, so the twin tool cannot tell a reading word from a setting, and wrote nothing (The data variable map failed 1 check in 1 kind:). Run node tools/build-data-var-map.mjs --check and mend the
+   ✗ build-reading-content: The data variable map failed 1 check in 1 kind: / members_beside_axis: 1 / code.depthResolve.need_label: an object of a word (lower case, not a member of SHOWN) to why, on a record whose source is the station
+   content file counts now: {"variables":282,"units":8710,"out_of_reach":229}
+## T8 a beside word that no station line uses
+   map 0 | twins 0 | map --check 0 | content 0 | lockBase --check 0
+   wrote Elementum_App/src/content/reading-content.json (8710 units of 282 variables, 1.70 MB; 0 units with no member, 0 addressed by their slot name)
+   content file counts now: {"variables":282,"units":8710,"out_of_reach":229}
+## T9 energy_row units raised to 9 (the station holds 5)
+   map 0 | twins 0 | map --check 0 | content 0 | lockBase --check 0
+   wrote Elementum_App/src/content/reading-content.json (8710 units of 282 variables, 1.70 MB; 0 units with no member, 0 addressed by their slot name)
+   content file counts now: {"variables":282,"units":8710,"out_of_reach":229}
+## T10 members_beside_axis taken off need_label
+   map 0 | twins 0 | map --check 0 | content 1 | lockBase --check 0
+   ✗ 14 units with no member in the map. Give the slot a member or a form of its own in the map (tools/datamap/templates.mjs, axes.json aliases): / ✗ 6 units on a cell another unit shares (addressed by its slot name). Give the slot a member or a form of its own in the map (tools/datamap/templates.mjs, axes.json aliases): / wrote Elementum_App/src/content/reading-content.json (8710 units of 282 variables, 1.70 MB; 14 units with no member, 6 addressed by their slot name)
+   content file counts now: {"variables":282,"units":8710,"out_of_reach":228}
+## T11 the out of reach mark taken off rank.need
+   map 0 | twins 0 | map --check 0 | content 0 | lockBase --check 0
+   wrote Elementum_App/src/content/reading-content.json (8710 units of 282 variables, 1.70 MB; 0 units with no member, 0 addressed by their slot name)
+   content file counts now: {"variables":282,"units":8710,"out_of_reach":228}
+tree after: 0
