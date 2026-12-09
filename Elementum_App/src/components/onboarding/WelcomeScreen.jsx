@@ -12,11 +12,15 @@ import { INK, INK_SOFT, SILK, BRONZE_DARK, StatusBar } from '../../styles/tokens
 import { useAuth } from '../../store/authContext.jsx';
 import { useChart } from '../../store/chartContext.jsx';
 import AuthModal from '../dashboard/AuthModal.jsx';
+import { unit } from '../../content/readingContentEager.js';
 
 // `onEnterApp` — returning account with a chart already on this device →
 // Loading → the reading catalogue (owner ruling 2026-09-10: no onboarding, no
 // Today detour). `onContinue` — into onboarding (new chart / new device).
-const WELCOME_PLATES = [['jia', 'wood', 'The Oak'], ['yi', 'wood', 'The Vine'], ['bing', 'fire', 'The Sun'], ['ding', 'fire', 'The Candle'], ['wu', 'earth', 'The Mountain'], ['ji', 'earth', 'The Field'], ['geng', 'metal', 'The Blade'], ['xin', 'metal', 'The Jewel'], ['ren', 'water', 'The Ocean'], ['gui', 'water', 'The Rain']];
+// The ten plates: the picture of a stem (its pinyin and element) and the stem whose archetype name is drawn under it.
+// The names (STEM.archetype_name) are read from the early slice of the content file (B26 R5, 9 December 2026): this
+// screen loads first and never imports the whole file.
+const WELCOME_PLATES = [['jia', 'wood', '甲'], ['yi', 'wood', '乙'], ['bing', 'fire', '丙'], ['ding', 'fire', '丁'], ['wu', 'earth', '戊'], ['ji', 'earth', '己'], ['geng', 'metal', '庚'], ['xin', 'metal', '辛'], ['ren', 'water', '壬'], ['gui', 'water', '癸']].map(([py, el, stem]) => [py, el, unit('STEM.archetype_name', stem)]);
 function WelcomePlates() {
   const [i, setI] = useState(0);
   const still = typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;

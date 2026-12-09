@@ -1,9 +1,16 @@
 /**
  * archetypeSource.js — Elementum Engine · Source of Truth
  *
- * The single source of truth for all field names, reading templates, and
- * knowledge-pool content. An identical HTML copy exists as a parallel
- * editing surface — the JS file and the HTML file must always match.
+ * The field names and the legacy card tables. The header once named an
+ * identical HTML copy as a second editing surface: the repository holds no
+ * such file today (B26 R5, 9 December 2026), and the station is the editing
+ * surface. The words of the map's variables are read from the content file
+ * (reading-content.json, built from the station) through the loader: per
+ * stem the archetype name, manifesto, inscription, three keywords, overview,
+ * elementIntro and yourNature.desc, and the name inside archetypeLabel (the
+ * polarity and element before it are facts and stay). The other fields of STEM_CARD_DATA and
+ * all of TG_CARD_DATA are no variables of the map (the Energy Manual, which
+ * no door leads to) and stay typed here.
  *
  * All downstream archetype data files (ElementNature_DATA.js,
  * DomEnergyTg_Data.js) derive their field naming from this file.
@@ -33,6 +40,14 @@
 //               fields in STEM_CARD_DATA and all TG_CARD_DATA fields are flat.
 // ═══════════════════════════════════════════════════════════════════════════
 
+import { unit } from './readingContentLoader.js';
+
+const need = (variable, member, form = '-') => {
+  const words = unit(variable, member, form);
+  if (words == null) throw new Error(`reading content: no unit at ${variable} > ${member} > ${form}`);
+  return words;
+};
+
 // SOURCE: Free + Pro tier · Stem energy and manual fields
 export const STEM_CARD_DATA = {
 
@@ -43,18 +58,18 @@ export const STEM_CARD_DATA = {
     // ═══════════════════════════════════════════════════════════════════
 
     identity: {
-      archetypeName:  `The Oak`,
-      archetypeLabel: `Yang Wood — The Oak`,
+      archetypeName:  need('STEM.archetype_name', '甲'),
+      archetypeLabel: `Yang Wood — ${need('STEM.archetype_name', '甲')}`,
       identityIcon:   `ArchetypeSeal`,   // placeholder — dedicated SVG TBD
-      manifesto:      `Upright, eager, forward · You are the Wood that rises before the path is clear.`,
-      inscription:    `You grow toward a light you can't prove yet, and never stop to rest under it.`,
-      keywords:       [`Driven`, `Upright`, `Pioneering`],
-      overview:       `The Oak is Yang Wood, the first sign in the count of days, the oldest picture of beginning itself. It is the seed that argues with the ground and wins, the trunk that spends a hundred years walking toward the sky. Spring belongs to it, and so does every road that is still mostly promise. Whatever refuses to stay small grows under this sign.`,
+      manifesto:      need('STEM.manifesto', '甲'),
+      inscription:    need('STEM.inscription', '甲'),
+      keywords:       [need('STEM.stem_keywords', '甲', '1'), need('STEM.stem_keywords', '甲', '2'), need('STEM.stem_keywords', '甲', '3')],
+      overview:       need('STEM.dm_overview', '甲'),
 
       // elementIntro — Layer 0 of Elemental Nature page. World-building, third-person (no "you").
       elementIntro: {
-        punch:  `The Oak is the first upward break of Yang Wood through frozen ground.`,
-        expand: `Forceful and unhurried by doubt, it carries the restless certainty of something already growing toward a light it cannot yet name.`,
+        punch:  need('code.archetypeSource.STEM_CARD_DATA.elementIntro', '甲', 'punch'),
+        expand: need('code.archetypeSource.STEM_CARD_DATA.elementIntro', '甲', 'expand'),
       },
       // manifesto renders as two lines, split on the ` · ` separator:
       //   Line 1 (bold thesis)  → "Upright, eager, forward"
@@ -70,7 +85,7 @@ export const STEM_CARD_DATA = {
     chips: ["Visionary", "Initiating", "Growth-driven", "Integrity-bound", "Consolidation-resistant"],
     yourNature: {
       phrase: `The Vanguard General`,  // [INTERNAL — not rendered in UI]
-      desc: `You see where things could go before most people see they could go anywhere, and you start moving while they are still deciding. What you build lasts longer than your attention on it. Halfway through finishing one thing you have already started the next, so you are rarely there to see it done.`,  // [FREE · Your Nature block — Archetype Variants: varies by STEM_Band_tgPattern]
+      desc: need('STEM.yourNature_desc', '甲'),  // [FREE · Your Nature block — Archetype Variants: varies by STEM_Band_tgPattern]
     },
 
     // GIFTS & SHADOWS — band-tagged pools ×5 (REA_16 §3 pool laws); resolveArchetype selects the chart's ×3
@@ -145,18 +160,18 @@ There's also a specific interpersonal cost: people who care about you often feel
     // ═══════════════════════════════════════════════════════════════════
 
     identity: {
-      archetypeName:  `The Vine`,
-      archetypeLabel: `Yin Wood — The Vine`,
+      archetypeName:  need('STEM.archetype_name', '乙'),
+      archetypeLabel: `Yin Wood — ${need('STEM.archetype_name', '乙')}`,
       identityIcon:   `ArchetypeSeal`,   // placeholder — dedicated SVG TBD
-      manifesto:      `Supple, persistent, resourceful · You are the Wood that gets there anyway.`,
-      inscription:    `You find a way around what stops other people, and they call it luck.`,
-      keywords:       [`Adaptable`, `Persistent`, `Resourceful`],
-      overview:       `The Vine is Yin Wood, the green that came second and learned from it. It is the grass and the climbing plant, life that cannot force a door and so finds every window. Late spring is its season, when growth stops charging and starts weaving. On an old stone wall it looks delicate all day, and by year's end the stones have quietly moved.`,
+      manifesto:      need('STEM.manifesto', '乙'),
+      inscription:    need('STEM.inscription', '乙'),
+      keywords:       [need('STEM.stem_keywords', '乙', '1'), need('STEM.stem_keywords', '乙', '2'), need('STEM.stem_keywords', '乙', '3')],
+      overview:       need('STEM.dm_overview', '乙'),
 
       // elementIntro — Layer 0 of Elemental Nature page. World-building, third-person (no "you").
       elementIntro: {
-        punch:  `The Vine is Yin Wood — growth that bends around every obstacle.`,
-        expand: `Supple and quietly relentless, it carries the intelligence of something that reaches its destination by routes no one thought to watch.`,
+        punch:  need('code.archetypeSource.STEM_CARD_DATA.elementIntro', '乙', 'punch'),
+        expand: need('code.archetypeSource.STEM_CARD_DATA.elementIntro', '乙', 'expand'),
       },
       // manifesto renders as two lines, split on the ` · ` separator:
       //   Line 1 (bold thesis)  → "Supple, persistent, resourceful"
@@ -172,7 +187,7 @@ There's also a specific interpersonal cost: people who care about you often feel
     chips: ["Adaptive", "Strategically perceptive", "Resilient", "Destination-fixed", "Coiling intelligence"],
     yourNature: {
       phrase: `The Shadow Diplomat`,  // [INTERNAL — not rendered in UI]
-      desc: `You get where you were going, one way or another, and you make it look easy enough that people miss how hard it was. Your route changes all the time and your goal stays put. People read your flexibility as softness, and you stopped correcting them a long time ago because it helps you.`,  // [FREE · Your Nature block — Archetype Variants: varies by STEM_Band_tgPattern]
+      desc: need('STEM.yourNature_desc', '乙'),  // [FREE · Your Nature block — Archetype Variants: varies by STEM_Band_tgPattern]
     },
 
     // GIFTS & SHADOWS — band-tagged pools ×5 (REA_16 §3 pool laws); resolveArchetype selects the chart's ×3
@@ -245,18 +260,18 @@ There's also a specific interpersonal cost: people who care about you often feel
     // ═══════════════════════════════════════════════════════════════════
 
     identity: {
-      archetypeName:  `The Sun`,
-      archetypeLabel: `Yang Fire — The Sun`,
+      archetypeName:  need('STEM.archetype_name', '丙'),
+      archetypeLabel: `Yang Fire — ${need('STEM.archetype_name', '丙')}`,
       identityIcon:   `ArchetypeSeal`,   // placeholder — dedicated SVG TBD
-      manifesto:      `Warm, open, bright · You are the Fire that gives light before anyone asks.`,
-      inscription:    `You warm whoever stands near you, and run on warmth nobody returns.`,
-      keywords:       [`Warm`, `Radiant`, `Unreserved`],
-      overview:       `The Sun is Yang Fire, the fire that no one lit and no one owns. It keeps high summer and full noon, opening every market and warming every back without asking a single name. The sky itself is its lantern. Everything that grows turns toward it, and on the day it slips behind clouds, the whole village looks up and wonders.`,
+      manifesto:      need('STEM.manifesto', '丙'),
+      inscription:    need('STEM.inscription', '丙'),
+      keywords:       [need('STEM.stem_keywords', '丙', '1'), need('STEM.stem_keywords', '丙', '2'), need('STEM.stem_keywords', '丙', '3')],
+      overview:       need('STEM.dm_overview', '丙'),
 
       // elementIntro — Layer 0 of Elemental Nature page. World-building, third-person (no "you").
       elementIntro: {
-        punch:  `The Sun is Yang Fire — the broadcasting blaze that lights everything at once.`,
-        expand: `Radiant and indiscriminate, it warms whatever it reaches, making the world around a person feel briefly more possible than before.`,
+        punch:  need('code.archetypeSource.STEM_CARD_DATA.elementIntro', '丙', 'punch'),
+        expand: need('code.archetypeSource.STEM_CARD_DATA.elementIntro', '丙', 'expand'),
       },
       // manifesto renders as two lines, split on the ` · ` separator:
       //   Line 1 (bold thesis)  → "Warm, open, bright"
@@ -272,7 +287,7 @@ There's also a specific interpersonal cost: people who care about you often feel
     chips: ["Radiant", "Generative", "Involuntarily warm", "Invisibly depleting", "Trust-creating"],
     yourNature: {
       phrase: `The Court Herald`,  // [INTERNAL — not rendered in UI]
-      desc: `You brighten the day of whoever is near you, and you don't do it on purpose. Your warmth runs from morning to night, and you are the fuel for it. People plan around it the way they plan around daylight, and you forget to ask what it costs you, just as they do.`,  // [FREE · Your Nature block — Archetype Variants: varies by STEM_Band_tgPattern]
+      desc: need('STEM.yourNature_desc', '丙'),  // [FREE · Your Nature block — Archetype Variants: varies by STEM_Band_tgPattern]
     },
 
     // GIFTS & SHADOWS — band-tagged pools ×5 (REA_16 §3 pool laws); resolveArchetype selects the chart's ×3
@@ -345,18 +360,18 @@ There's also a specific interpersonal cost: people who care about you often feel
     // ═══════════════════════════════════════════════════════════════════
 
     identity: {
-      archetypeName:  `The Candle`,
-      archetypeLabel: `Yin Fire — The Candle`,
+      archetypeName:  need('STEM.archetype_name', '丁'),
+      archetypeLabel: `Yin Fire — ${need('STEM.archetype_name', '丁')}`,
       identityIcon:   `ArchetypeSeal`,   // placeholder — dedicated SVG TBD
-      manifesto:      `Focused, intimate, constant · You are the Fire that burns closest, not widest.`,
-      inscription:    `What you turn toward gets all of you, and everything else waits in the dark.`,
-      keywords:       [`Focused`, `Devoted`, `Perceptive`],
-      overview:       `The Candle is Yin Fire, the fire that agreed to be small. It keeps the hours after dark, when the great light has gone home and warmth becomes a personal matter. Lamp light, hearth light, the flame a hand can shelter. In a night window it holds one table, one page, one face, while the dark politely keeps its distance.`,
+      manifesto:      need('STEM.manifesto', '丁'),
+      inscription:    need('STEM.inscription', '丁'),
+      keywords:       [need('STEM.stem_keywords', '丁', '1'), need('STEM.stem_keywords', '丁', '2'), need('STEM.stem_keywords', '丁', '3')],
+      overview:       need('STEM.dm_overview', '丁'),
 
       // elementIntro — Layer 0 of Elemental Nature page. World-building, third-person (no "you").
       elementIntro: {
-        punch:  `The Candle is Yin Fire — the single flame that illuminates one thing completely.`,
-        expand: `Precise and intimate, it gives whatever it attends the rare experience of being fully seen, and leaves all else in shadow.`,
+        punch:  need('code.archetypeSource.STEM_CARD_DATA.elementIntro', '丁', 'punch'),
+        expand: need('code.archetypeSource.STEM_CARD_DATA.elementIntro', '丁', 'expand'),
       },
       // manifesto renders as two lines, split on the ` · ` separator:
       //   Line 1 (bold thesis)  → "Focused, intimate, constant"
@@ -372,7 +387,7 @@ There's also a specific interpersonal cost: people who care about you often feel
     chips: ["Precise", "Intimate", "Selectively warm", "Detail-sensitive", "Flickering under depletion"],
     yourNature: {
       phrase: `The Imperial Examiner`,  // [INTERNAL — not rendered in UI]
-      desc: `You give whatever you turn toward your whole attention, and people who have felt that remember it for years. For many of them it is the closest they come to being truly seen. You keep that attention for a small circle, and you leave a lot of people waiting just outside it.`,  // [FREE · Your Nature block — Archetype Variants: varies by STEM_Band_tgPattern]
+      desc: need('STEM.yourNature_desc', '丁'),  // [FREE · Your Nature block — Archetype Variants: varies by STEM_Band_tgPattern]
     },
 
     // GIFTS & SHADOWS — band-tagged pools ×5 (REA_16 §3 pool laws); resolveArchetype selects the chart's ×3
@@ -447,18 +462,18 @@ There's also an investment asymmetry that accumulates: you give the full quality
     // ═══════════════════════════════════════════════════════════════════
 
     identity: {
-      archetypeName:  `The Mountain`,
-      archetypeLabel: `Yang Earth — The Mountain`,
+      archetypeName:  need('STEM.archetype_name', '戊'),
+      archetypeLabel: `Yang Earth — ${need('STEM.archetype_name', '戊')}`,
       identityIcon:   `ArchetypeSeal`,   // placeholder — dedicated SVG TBD
-      manifesto:      `Steady, solid, unhurried · You are the Earth others use to find their footing.`,
-      inscription:    `You hold what others set down, and nothing has ever offered to hold you.`,
-      keywords:       [`Steady`, `Centered`, `Dependable`],
-      overview:       `The Mountain is Yang Earth, the ground raised up until it touches weather. It was here before the roads and will be here after them, the wall that rivers learn to walk around. Travelers set their course by it and never ask how it is doing. It carries snow on its shoulders and the sky's own weight, and it calls the arrangement fair.`,
+      manifesto:      need('STEM.manifesto', '戊'),
+      inscription:    need('STEM.inscription', '戊'),
+      keywords:       [need('STEM.stem_keywords', '戊', '1'), need('STEM.stem_keywords', '戊', '2'), need('STEM.stem_keywords', '戊', '3')],
+      overview:       need('STEM.dm_overview', '戊'),
 
       // elementIntro — Layer 0 of Elemental Nature page. World-building, third-person (no "you").
       elementIntro: {
-        punch:  `The Mountain is Yang Earth — the settled, load-bearing ground that does not move.`,
-        expand: `Solid and orienting, it is the reference point others find their position by, holding far more than it ever lets show.`,
+        punch:  need('code.archetypeSource.STEM_CARD_DATA.elementIntro', '戊', 'punch'),
+        expand: need('code.archetypeSource.STEM_CARD_DATA.elementIntro', '戊', 'expand'),
       },
       // manifesto renders as two lines, split on the ` · ` separator:
       //   Line 1 (bold thesis)  → "Steady, solid, unhurried"
@@ -474,7 +489,7 @@ There's also an investment asymmetry that accumulates: you give the full quality
     chips: ["Grounding", "Load-bearing", "Change-resistant", "Silently accumulating", "Orientation-providing"],
     yourNature: {
       phrase: `The Mountain Warden`,  // [INTERNAL — not rendered in UI]
-      desc: `You are the one people build their plans on, the way they build on ground they trust without thinking about it. When things shake, you stay steady. You keep what that takes out of sight, so the people leaning on you rarely think to ask how much you are carrying.`,  // [FREE · Your Nature block — Archetype Variants: varies by STEM_Band_tgPattern]
+      desc: need('STEM.yourNature_desc', '戊'),  // [FREE · Your Nature block — Archetype Variants: varies by STEM_Band_tgPattern]
     },
 
     // GIFTS & SHADOWS — band-tagged pools ×5 (REA_16 §3 pool laws); resolveArchetype selects the chart's ×3
@@ -549,18 +564,18 @@ There's also a slow accumulation of unspoken costs. You absorb a great deal with
     // ═══════════════════════════════════════════════════════════════════
 
     identity: {
-      archetypeName:  `The Field`,
-      archetypeLabel: `Yin Earth — The Field`,
+      archetypeName:  need('STEM.archetype_name', '己'),
+      archetypeLabel: `Yin Earth — ${need('STEM.archetype_name', '己')}`,
       identityIcon:   `ArchetypeSeal`,   // placeholder — dedicated SVG TBD
-      manifesto:      `Patient, receptive, quiet · You are the Earth that turns what it holds into growth.`,
-      inscription:    `Everything you tend grows, and the harvest goes home in other people's hands.`,
-      keywords:       [`Nurturing`, `Patient`, `Receptive`],
-      overview:       `The Field is Yin Earth, the ground that lets itself be opened. It keeps late summer, when the year's work ripens and the soil shows what it has been quietly doing all along. It is the tilled dark earth of the family plot, taking seed, rain, even ash, and answering with harvest. All things return to it, and it turns none of them away.`,
+      manifesto:      need('STEM.manifesto', '己'),
+      inscription:    need('STEM.inscription', '己'),
+      keywords:       [need('STEM.stem_keywords', '己', '1'), need('STEM.stem_keywords', '己', '2'), need('STEM.stem_keywords', '己', '3')],
+      overview:       need('STEM.dm_overview', '己'),
 
       // elementIntro — Layer 0 of Elemental Nature page. World-building, third-person (no "you").
       elementIntro: {
-        punch:  `The Field is Yin Earth — soil that grows whatever it is given.`,
-        expand: `Receptive and quietly generous, it creates the conditions for others to grow into themselves, and asks no credit for the growth.`,
+        punch:  need('code.archetypeSource.STEM_CARD_DATA.elementIntro', '己', 'punch'),
+        expand: need('code.archetypeSource.STEM_CARD_DATA.elementIntro', '己', 'expand'),
       },
       // manifesto renders as two lines, split on the ` · ` separator:
       //   Line 1 (bold thesis)  → "Patient, receptive, quiet"
@@ -576,7 +591,7 @@ There's also a slow accumulation of unspoken costs. You absorb a great deal with
     chips: ["Nurturing", "Developmentally attuned", "Invisibly depleting", "Overcultivating", "Responsive"],
     yourNature: {
       phrase: `The Palace Gardener`,  // [INTERNAL — not rendered in UI]
-      desc: `You make the people around you better, mostly by giving them somewhere good to grow. You do it quietly and take little credit. Season after season you give your ground for their growing, and you notice what it has cost you about a season too late.`,  // [FREE · Your Nature block — Archetype Variants: varies by STEM_Band_tgPattern]
+      desc: need('STEM.yourNature_desc', '己'),  // [FREE · Your Nature block — Archetype Variants: varies by STEM_Band_tgPattern]
     },
 
     // GIFTS & SHADOWS — band-tagged pools ×5 (REA_16 §3 pool laws); resolveArchetype selects the chart's ×3
@@ -651,13 +666,13 @@ There's also a slow accumulation of unspoken costs. You absorb a great deal with
     // ═══════════════════════════════════════════════════════════════════
 
     identity: {
-      archetypeName:  `The Blade`,
-      archetypeLabel: `Yang Metal — The Blade`,      // full label used in pills, headers, share cards
+      archetypeName:  need('STEM.archetype_name', '庚'),
+      archetypeLabel: `Yang Metal — ${need('STEM.archetype_name', '庚')}`,      // full label used in pills, headers, share cards
       identityIcon:   `BladeJian`,                   // component key in Engine — 庚-specific sword SVG
-      manifesto:      `Honest, exact, decisive · You are the Metal that cuts things clean.`,
-      inscription:    `You say what others soften, then quietly pay for being the one who did.`,
-      keywords:       [`Direct`, `Decisive`, `Sharp`],
-      overview:       `The Blade is Yang Metal, the metal that has already been through fire. It arrives with autumn, the season that ends what summer started, and it does the harvest's honest arithmetic, deciding what was worth growing. Kept plain and kept sharp, it is drawn once, only for the true thing. Between wars it hangs on the wall and says nothing, which is its own kind of speech.`,
+      manifesto:      need('STEM.manifesto', '庚'),
+      inscription:    need('STEM.inscription', '庚'),
+      keywords:       [need('STEM.stem_keywords', '庚', '1'), need('STEM.stem_keywords', '庚', '2'), need('STEM.stem_keywords', '庚', '3')],
+      overview:       need('STEM.dm_overview', '庚'),
       // manifesto renders as two lines, split on the ` · ` separator:
       //   Line 1 (bold thesis)  → "Honest, exact, decisive"
       //   Line 2 (poetic edge)  → "An edge is never given — it is forged."
@@ -672,8 +687,8 @@ There's also a slow accumulation of unspoken costs. You absorb a great deal with
       // expand: 16–20 words, adjective-rich, describes the vibe/presence of someone carrying this energy.
       // Neither sentence uses "you". Register: game lore / fantasy codex / elemental force description.
       elementIntro: {
-        punch:  `The Blade is the ancient cutting force of Metal.`,
-        expand: `Sharp without announcement, cold without cruelty — it carries in a person the stillness of something that has already decided.`,
+        punch:  need('code.archetypeSource.STEM_CARD_DATA.elementIntro', '庚', 'punch'),
+        expand: need('code.archetypeSource.STEM_CARD_DATA.elementIntro', '庚', 'expand'),
       },
     },
 
@@ -688,7 +703,7 @@ There's also a slow accumulation of unspoken costs. You absorb a great deal with
     // PSYCHCORE — phrase = archetype identity; desc = 2nd person portrait (2–3 sentences, displayed FREE)
     yourNature: {
       phrase: `The Imperial Executioner`,  // [INTERNAL — not rendered in UI]
-      desc: `You put the truth ahead of your own comfort, and usually ahead of your own company. People keep the clarity you hand them and stay careful around the edge it came from. You carry the cost of that yourself, and you have not shown anyone what it comes to.`,  // [FREE · Your Nature block — Archetype Variants: varies by STEM_Band_tgPattern]
+      desc: need('STEM.yourNature_desc', '庚'),  // [FREE · Your Nature block — Archetype Variants: varies by STEM_Band_tgPattern]
     },
 
     // GIFTS & SHADOWS — door-tagged pools ×7 (REA_02 §5h): phrase · door (the §5f function) · desc. Station truth: by_axis/json/STEM/*.json
@@ -859,18 +874,18 @@ The conclusion also becomes load-bearing: once formed, it requires new informati
     // ═══════════════════════════════════════════════════════════════════
 
     identity: {
-      archetypeName:  `The Jewel`,
-      archetypeLabel: `Yin Metal — The Jewel`,
+      archetypeName:  need('STEM.archetype_name', '辛'),
+      archetypeLabel: `Yin Metal — ${need('STEM.archetype_name', '辛')}`,
       identityIcon:   `ArchetypeSeal`,   // placeholder — dedicated SVG TBD
-      manifesto:      `Precise, polished, exacting · You are the Metal that refines until nothing extra remains.`,
-      inscription:    `You hold your work to a standard nobody set, and it never says finished.`,
-      keywords:       [`Refined`, `Discerning`, `Exacting`],
-      overview:       `The Jewel is Yin Metal, the metal that survived refinement and came out beautiful. The last of autumn belongs to it, when everything coarse has been carried off and what remains is finish: the ornament, the needle, the struck coin. Under a patient hand it is cut small and exact, holding more light than its size should allow, and it refuses to call the work done early.`,
+      manifesto:      need('STEM.manifesto', '辛'),
+      inscription:    need('STEM.inscription', '辛'),
+      keywords:       [need('STEM.stem_keywords', '辛', '1'), need('STEM.stem_keywords', '辛', '2'), need('STEM.stem_keywords', '辛', '3')],
+      overview:       need('STEM.dm_overview', '辛'),
 
       // elementIntro — Layer 0 of Elemental Nature page. World-building, third-person (no "you").
       elementIntro: {
-        punch:  `The Jewel is Yin Metal — the refined edge that reveals true worth.`,
-        expand: `Exacting and aesthetically certain, it senses quality the way others sense cold, and is never quite satisfied with what merely passes.`,
+        punch:  need('code.archetypeSource.STEM_CARD_DATA.elementIntro', '辛', 'punch'),
+        expand: need('code.archetypeSource.STEM_CARD_DATA.elementIntro', '辛', 'expand'),
       },
       // manifesto renders as two lines, split on the ` · ` separator:
       //   Line 1 (bold thesis)  → "Precise, polished, exacting"
@@ -886,7 +901,7 @@ The conclusion also becomes load-bearing: once formed, it requires new informati
     chips: ["Discerning", "Aesthetically precise", "Perfectionist", "Exacting", "Distance through refinement"],
     yourNature: {
       phrase: `The Jade Appraiser`,  // [INTERNAL — not rendered in UI]
-      desc: `You tell real quality from almost-right at once, the way some people hear that a note is flat. It makes what you finish worth keeping. Your standard also follows you home and keeps running at night, and it tells you each time that the work is not quite done.`,  // [FREE · Your Nature block — Archetype Variants: varies by STEM_Band_tgPattern]
+      desc: need('STEM.yourNature_desc', '辛'),  // [FREE · Your Nature block — Archetype Variants: varies by STEM_Band_tgPattern]
     },
 
     // GIFTS & SHADOWS — band-tagged pools ×5 (REA_16 §3 pool laws); resolveArchetype selects the chart's ×3
@@ -959,18 +974,18 @@ The conclusion also becomes load-bearing: once formed, it requires new informati
     // ═══════════════════════════════════════════════════════════════════
 
     identity: {
-      archetypeName:  `The Ocean`,
-      archetypeLabel: `Yang Water — The Ocean`,
+      archetypeName:  need('STEM.archetype_name', '壬'),
+      archetypeLabel: `Yang Water — ${need('STEM.archetype_name', '壬')}`,
       identityIcon:   `ArchetypeSeal`,   // placeholder — dedicated SVG TBD
-      manifesto:      `Deep, wide, restless · You are the Water that keeps moving without losing its depth.`,
-      inscription:    `You understand more than you can explain, and live with the distance that leaves.`,
-      keywords:       [`Expansive`, `Fluid`, `Deep`],
-      overview:       `The Ocean is Yang Water, the water that never learned the meaning of far. Early winter is its season, pulling everything down into depth and moving on under a still surface. It is the open sea and the long river, the current that crosses what the eye gives up on. Past the harbor mouth it keeps its own maps.`,
+      manifesto:      need('STEM.manifesto', '壬'),
+      inscription:    need('STEM.inscription', '壬'),
+      keywords:       [need('STEM.stem_keywords', '壬', '1'), need('STEM.stem_keywords', '壬', '2'), need('STEM.stem_keywords', '壬', '3')],
+      overview:       need('STEM.dm_overview', '壬'),
 
       // elementIntro — Layer 0 of Elemental Nature page. World-building, third-person (no "you").
       elementIntro: {
-        punch:  `The Ocean is Yang Water — vast deep that holds more than it shows.`,
-        expand: `Expansive and unannounced, it processes at a depth most rooms cannot follow, moving currents of intelligence beneath an unremarkable surface.`,
+        punch:  need('code.archetypeSource.STEM_CARD_DATA.elementIntro', '壬', 'punch'),
+        expand: need('code.archetypeSource.STEM_CARD_DATA.elementIntro', '壬', 'expand'),
       },
       // manifesto renders as two lines, split on the ` · ` separator:
       //   Line 1 (bold thesis)  → "Deep, wide, restless"
@@ -986,7 +1001,7 @@ The conclusion also becomes load-bearing: once formed, it requires new informati
     chips: ["Expansive", "Systemic", "Depth-witholding", "Untranslatable", "Ambition without edges"],
     yourNature: {
       phrase: `The River Cartographer`,  // [INTERNAL — not rendered in UI]
-      desc: `You think far below the surface while most conversation stays near the shore. What you show is a fraction of what is moving in you, and most of it is hard to put into words. You are not exactly lonely, but you live a long way down from where people usually meet you.`,  // [FREE · Your Nature block — Archetype Variants: varies by STEM_Band_tgPattern]
+      desc: need('STEM.yourNature_desc', '壬'),  // [FREE · Your Nature block — Archetype Variants: varies by STEM_Band_tgPattern]
     },
 
     // GIFTS & SHADOWS — band-tagged pools ×5 (REA_16 §3 pool laws); resolveArchetype selects the chart's ×3
@@ -1061,18 +1076,18 @@ Most exchanges happen at a shallower level than where you operate. This produces
     // ═══════════════════════════════════════════════════════════════════
 
     identity: {
-      archetypeName:  `The Rain`,
-      archetypeLabel: `Yin Water — The Rain`,
+      archetypeName:  need('STEM.archetype_name', '癸'),
+      archetypeLabel: `Yin Water — ${need('STEM.archetype_name', '癸')}`,
       identityIcon:   `ArchetypeSeal`,   // placeholder — dedicated SVG TBD
-      manifesto:      `Perceptive, soft, porous · You are the Water that quietly changes whatever it touches.`,
-      inscription:    `You soak up what everyone around you feels, then wonder which of it is yours.`,
-      keywords:       [`Intuitive`, `Subtle`, `Attuned`],
-      overview:       `The Rain is Yin Water, the last sign in the count, the water that closes the circle so it can begin again. It is rain, dew, and mist, the moisture that arrives everywhere and forces nothing. At winter's end it falls softly on planted fields through the night. By morning it is gone, and everything it touched has quietly agreed to grow.`,
+      manifesto:      need('STEM.manifesto', '癸'),
+      inscription:    need('STEM.inscription', '癸'),
+      keywords:       [need('STEM.stem_keywords', '癸', '1'), need('STEM.stem_keywords', '癸', '2'), need('STEM.stem_keywords', '癸', '3')],
+      overview:       need('STEM.dm_overview', '癸'),
 
       // elementIntro — Layer 0 of Elemental Nature page. World-building, third-person (no "you").
       elementIntro: {
-        punch:  `The Rain is Yin Water — pervasive moisture that seeps into everything.`,
-        expand: `Permeable and quietly knowing, it senses what is true before it is spoken, absorbing the emotional weather of whatever it falls through.`,
+        punch:  need('code.archetypeSource.STEM_CARD_DATA.elementIntro', '癸', 'punch'),
+        expand: need('code.archetypeSource.STEM_CARD_DATA.elementIntro', '癸', 'expand'),
       },
       // manifesto renders as two lines, split on the ` · ` separator:
       //   Line 1 (bold thesis)  → "Perceptive, soft, porous"
@@ -1088,7 +1103,7 @@ Most exchanges happen at a shallower level than where you operate. This produces
     chips: ["Attuned", "Psychically permeable", "Absorbing", "Specifically nourishing", "Lost in own fog"],
     yourNature: {
       phrase: `The Court Oracle`,  // [INTERNAL — not rendered in UI]
-      desc: `You feel what a day is carrying before anyone says so, and you take it in the way ground takes rain. Most of it grows something in you. Some of it was not yours to hold, and you spend a lot of quiet effort working out which is which.`,  // [FREE · Your Nature block — Archetype Variants: varies by STEM_Band_tgPattern]
+      desc: need('STEM.yourNature_desc', '癸'),  // [FREE · Your Nature block — Archetype Variants: varies by STEM_Band_tgPattern]
     },
 
     // GIFTS & SHADOWS — band-tagged pools ×5 (REA_16 §3 pool laws); resolveArchetype selects the chart's ×3
