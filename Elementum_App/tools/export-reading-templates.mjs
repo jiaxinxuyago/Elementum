@@ -365,7 +365,10 @@ const jsxOf = (rel) => fs.readFileSync(path.resolve(__dirname, '../src', rel), '
 // A twin screen that reads the loader counts as in step (B26 L0, work/21/PLAN.md): a screen that imports
 // readingContentLoader.js (or readingContentEager.js) and names the variable's id shows the content file's words,
 // which build-reading-content --check holds to the station. For such a screen the check takes the station's words.
-const readsLoader = (src, id) => /from\s*['"][^'"]*readingContent(?:Loader|Eager)(?:\.js)?['"]/.test(src) && src.includes(id);
+// B26 G5: the journey screens read the loader through journeyWords.js (helpers that name the variable's id). A screen
+// that imports it, and no longer types the sentence itself, counts the same.
+const readsLoader = (src, id) => (/from\s*['"][^'"]*readingContent(?:Loader|Eager)(?:\.js)?['"]/.test(src) && src.includes(id))
+  || (/from\s*['"]\.\/journeyWords(?:\.js)?['"]/.test(src) && !/\{[\w.]+\} is your [{<]/.test(src) && jsxOf('components/journey/journeyWords.js').includes(id));
 const stationWords = (rel, key) => JSON.parse(fs.readFileSync(path.join(OUT, rel), 'utf8')).candidates?.[key] ?? null;
 const hourChipLive = (() => {
   const src = jsxOf('components/reading/ReadingPillarChartCard.jsx');
