@@ -55,6 +55,25 @@ export const relationText = (El, Fn) => frame(RELATION, NONE, { El, Fn });
 /** The words between the element and the function ("is your"), for the rows that set them in a tag of their own. */
 export const relationIs = () => frame(RELATION).split(/\{[^{}]+\}/)[1].trim();
 
+/** Pieces with a tail typed after the last of them, joined to the last piece when it is words (as the JSX had it). */
+export const withTail = (parts, tail) => (typeof parts[parts.length - 1] === 'string' ? [...parts.slice(0, -1), parts[parts.length - 1] + tail] : [...parts, tail]);
+
+/** The claim of the domains ("{first} and {second} carry the most weight in your life."), without its full stop, as
+ *  the album and the in-depth beats print it: form `pair` or `single`, as pieces. */
+export const claimParts = (form, values) => nodes(frame('code.DomainsViews.claim', form).replace(/\.$/, ''), values);
+export const claimText = (form, values) => frame('code.DomainsViews.claim', form, values).replace(/\.$/, '');
+
+/** The four gates in order, and the word of each chapter (Early, Rising, …) as the names of the chapters hold it. */
+export const GATE_KEYS = ['year', 'month', 'day', 'hour'];
+export const chapterWords = () => GATE_KEYS.map((g) => gateWord(g, 'chapter_word'));
+/** The chapter word a chapter's name holds (the first of the four found in it, as a pattern of the four words reads it), or null. */
+export const chapterWordIn = (name) => (String(name).match(new RegExp(chapterWords().map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|'))) || [null])[0];
+
+/** The word of a cue state of a part of life (quiet, open, tested, mixed). */
+export const cueWord = (dir) => unit('code.AlmanacViews.CUE', String(dir ?? ''));
+/** The label of the Codex door. */
+export const codexDoorLabel = () => unit('code.AlmanacViews.CODEX_NOTE', 'door', 'label');
+
 /** The back row of a domain page: the element's own prefix when the page was opened from an energy, else the frame
  *  of the domains, then the domain in capitals. */
 export const domainBack = (prefix, domain) => (prefix != null ? [prefix, domain.toUpperCase()] : nodes(frame('code.DepthViews.domain_frames', 'back'), { DOMAIN: domain.toUpperCase() }));

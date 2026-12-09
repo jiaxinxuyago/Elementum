@@ -23,10 +23,10 @@ import { GatesFigure, ShareFigure, SeasonFigure, SeekEase } from './BlueprintFig
 import { BrushLevel, ThreadEnds } from '../shared/InkMarks.jsx';
 import { FitPages } from './paperFit.jsx';
 
-const GATE_NAME = { year: 'Early', month: 'Rising', day: 'Home', hour: 'Late' };
-const GATE_AGES = { year: 'birth–15', month: '16–34', day: '35–47', hour: '48 on' };
+const GATE_NAME = Object.fromEntries(GATE_KEYS.map((g) => [g, gateWord(g, 'chapter_word')]));
+const GATE_AGES = Object.fromEntries(GATE_KEYS.map((g) => [g, gateWord(g, 'age_span_dash')]));
 // LCV2 (owner 2026-12-03, dev only): on paper a bare number that stands for an age reads as an age
-const GATE_AGES_WORDED = { year: 'birth to 15', month: 'ages 16 to 34', day: 'ages 35 to 47', hour: 'from age 48' };
+const GATE_AGES_WORDED = Object.fromEntries(GATE_KEYS.map((g) => [g, gateWord(g, 'age_span_worded')]));
 const GATE_ORDER = ['year', 'month', 'day', 'hour'];
 const NUMW = ['No', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten'];
 const isSeeker = (t) => t === 'seeker' || t === 'advisor';
@@ -56,7 +56,7 @@ const PU = ({ u }) => <U u={u} className="paper-p" />;
 // plain door to the Codex, where the terms are kept.
 function CodexDoor({ onCodex, Use }) {
   if (!onCodex) return null;
-  return <button type="button" className="dpp-codex" onClick={onCodex}><i aria-hidden="true">典</i><b>The terms, in the Codex</b><Use id="ico-chev-r" /></button>;
+  return <button type="button" className="dpp-codex" onClick={onCodex}><i aria-hidden="true">典</i><b>{codexDoorLabel()}</b><Use id="ico-chev-r" /></button>;
 }
 const PMeta = ({ children }) => <span className="dpp-meta">{children}</span>;
 function Door({ children, onClick, Use }) {
@@ -114,7 +114,7 @@ export function DepthBeats({ d, positions, hourUnknown, Use, DOM, onOpen }) {
         <span className="sec-eyebrow">YOUR DOMAINS</span>
         <div className="cardstock manual-tile dp-tile" role="button" tabIndex={0} onClick={() => onOpen('domains')} onKeyDown={(e) => { if (e.key === 'Enter') onOpen('domains'); }}>
           <div className="idg-line dp-line"><Use id={DOM[top[0]?.domain] || 'dom-career'} className="idg-el" />
-            <span className="idg-t">{tie ? <><b>{top[0].domain}</b> and <b>{top[1].domain}</b> carry the most weight in your life</> : <><b>{top[0]?.domain}</b> carries the most weight in your life</>}</span>
+            <span className="idg-t">{tie ? <>{claimParts('pair', { first: <b>{top[0].domain}</b>, second: <b>{top[1].domain}</b> })}</> : <>{claimParts('single', { domain: <b>{top[0]?.domain}</b> })}</>}</span>
             <Use id="ico-chev-r" className="dp-go" /></div>
           <div className="dp-doms">
             {dm.pages.map((p) => (
@@ -132,7 +132,7 @@ export function DepthBeats({ d, positions, hourUnknown, Use, DOM, onOpen }) {
         <span className="sec-eyebrow">YOUR LIFE CHAPTERS</span>
         <div className="cardstock manual-tile dp-tile" role="button" tabIndex={0} onClick={() => onOpen('chapters')} onKeyDown={(e) => { if (e.key === 'Enter') onOpen('chapters'); }}>
           <div className="idg-line dp-line"><Use id="tab-today" className="idg-el" />
-            <span className="idg-t">You are in your <b>{L.chapters.find((c) => c.key === L.gateNow)?.name.replace(/^The /, '')}</b>{L.current ? <> · {/^[AEIOU]/.test(L.current.persona) ? 'an' : 'a'} <b>{L.current.persona}</b> decade</> : null}</span>
+            <span className="idg-t">{nodes(frame('code.JourneyStage.v5Next'), { chapter: <b>{L.chapters.find((c) => c.key === L.gateNow)?.name.replace(/^The /, '')}</b> })}{L.current ? <> · {/^[AEIOU]/.test(L.current.persona) ? 'an' : 'a'} <b>{L.current.persona}</b> decade</> : null}</span>
             <Use id="ico-chev-r" className="dp-go" /></div>
           <LifeLine positions={positions} age={L.age} hourUnknown={hourUnknown} />
         </div>
@@ -179,7 +179,7 @@ function DomainScrolls({ dm, Use, DOM, onOpen }) {
             <span className="dp-scrollfoot">
               <span className="dp-scrollname"><span className="dp-domring"><Use id={DOM[p.domain]} /></span>{p.domain}<span className="dp-pips">{p.seats.map((s, j) => <i key={j} style={{ background: `var(--${s.el}Deep)` }} />)}</span></span>
               <span className="dp-scrollh">{p.headline || p.count}</span>
-              <span className="dp-scrollgo">Read {p.domain} <Use id="ico-arrow-r" /></span>
+              <span className="dp-scrollgo">{nodes(frame('code.DepthViews.domain_frames', 'read'), { domain: p.domain })} <Use id="ico-arrow-r" /></span>
             </span>
           </button>
         ))}
@@ -215,7 +215,7 @@ export function DomainsHubPage({ dm, Use, DOM, onOpen }) {
 }
 
 // MET (owner 2026-12-02): a domain in three measures, drawn like the energy pages' bars
-const YEAR_CUE = { quiet: 'Quiet', open: 'Open', tested: 'Tested', mixed: 'Mixed' };
+const YEAR_CUE = Object.fromEntries(['quiet', 'open', 'tested', 'mixed'].map((d) => [d, cueWord(d)]));
 function DomainMeasure({ x, domain }) {
   if (!x) return null;
   return (
@@ -233,11 +233,11 @@ function DomainPaper({ v, positions, age, hourUnknown, tier, onUpgrade, onChapte
   const seeker = isSeeker(tier); const adv = tier === 'advisor';
   const shownBlocks = v.blocks.filter((b) => !(b.kind === 'gap' && b.decInGate && adv));
   const seatBlocks = v.blocks.filter((b) => b.kind === 'seat'); const seatCount = seatBlocks.reduce((n, b) => n + (b.count || 1), 0);
-  const seatHead = seatBlocks.length > 0 ? `The ${seatCount === 1 ? 'seat that rules' : `${NUMW[seatCount].toLowerCase()} seats that rule`} your ${v.domain}` : `Your ${v.domain}`;
+  const seatHead = seatBlocks.length > 0 ? frame('code.DepthViews.seatHead', seatCount === 1 ? 'one' : 'many', { number: seatCount === 1 ? undefined : NUMW[seatCount].toLowerCase(), domain: v.domain }) : frame('code.DepthViews.seatHead', 'none', { domain: v.domain });
   const tail = (
     <>
       {v.notes?.map((t) => <p key={t} className="paper-p dpp-note">{t}</p>)}
-      <Door onClick={onChapters} Use={Use}>See your {v.domain} across your Life Chapters</Door>
+      <Door onClick={onChapters} Use={Use}>{nodes(frame('code.DepthViews.domain_frames', 'door'), { domain: v.domain })}</Door>
     </>
   );
   // LS1 (owner 2026-12-03): the reading is laid into pages that fit the screen. Its natural blocks: how the reader
@@ -255,7 +255,7 @@ function DomainPaper({ v, positions, age, hourUnknown, tier, onUpgrade, onChapte
             ? <div key={`g${i}`} className="dpp-seatrow"><b>{b.label}</b></div>
             : <div key={b.seat.id} className="dpp-seatrow"><b>{b.name}</b><PMeta>{b.meta}</PMeta></div>))}
         </div>
-        <Lock what={`Your ${v.domain} seats, what they have already done and what they bring next, open with Seeker.`} onUpgrade={onUpgrade} />
+        <Lock what={frame('code.DepthViews.domain_frames', 'seats_lock', { domain: v.domain })} onUpgrade={onUpgrade} />
       </>
     ) }] : [];
   const passages = (list, render, k) => list.map((x) => ({ key: `${k}${x.label}`, group: k, node: <div className="dpp-seat"><h3 className="paper-h2">{x.label}</h3>{render(x)}</div> }));
@@ -265,7 +265,7 @@ function DomainPaper({ v, positions, age, hourUnknown, tier, onUpgrade, onChapte
     <div className="dpp dpp-domain">
       <div className="paper dpp-page dpp-open">
         <PaperArt src={sectionArt('dom', v.domain)} />
-        <span className="paper-ey"><Use id={DOM[v.domain]} className="dpp-eyic" />The domains · {v.domain}</span>
+        <span className="paper-ey"><Use id={DOM[v.domain]} className="dpp-eyic" />{nodes(frame('code.DepthViews.domain_frames', 'eyebrow'), { domain: v.domain })}</span>
         {v.headline ? <h2 className="paper-h">{v.headline}</h2> : null}
         <p className="paper-p">{v.intro}</p>
         {measure ? <div className="paper-data dpp-measurebox"><DomainMeasure x={measure} domain={v.domain} /></div> : null}
@@ -278,8 +278,8 @@ function DomainPaper({ v, positions, age, hourUnknown, tier, onUpgrade, onChapte
       </div>
       {tab === 0 ? <FitPages blocks={[...how, life, ...seats]} tail={tail} pageClass="paper dpp-page dpp-ruled"
         top={(b, cont) => (b.own ? null : <span className="paper-ey">{cont ? seatHead : 'How you are'}</span>)} /> : null}
-      {tab === 1 ? (adv ? (v.byDecade.length ? <FitPages blocks={passages(v.byDecade, (x) => <p className="paper-p">{x.text}</p>, 'dec')} pageClass="paper dpp-page dpp-ruled" fallback={3} /> : none(`No decade in your reading window rules your ${v.domain}.`)) : lockPage(`Your ${v.domain} decade by decade opens with Advisor.`)) : null}
-      {tab === 2 ? (adv ? (v.byYear.length ? <FitPages blocks={passages(v.byYear, (x) => <PU u={x} />, 'yr')} pageClass="paper dpp-page dpp-ruled" fallback={3} /> : none(`No year left in this decade touches your ${v.domain} directly.`)) : lockPage(`Your ${v.domain} year by year opens with Advisor.`)) : null}
+      {tab === 1 ? (adv ? (v.byDecade.length ? <FitPages blocks={passages(v.byDecade, (x) => <p className="paper-p">{x.text}</p>, 'dec')} pageClass="paper dpp-page dpp-ruled" fallback={3} /> : none(frame('code.DepthViews.domain_frames', 'decade_none', { domain: v.domain }))) : lockPage(frame('code.DepthViews.domain_frames', 'decade_lock', { domain: v.domain }))) : null}
+      {tab === 2 ? (adv ? (v.byYear.length ? <FitPages blocks={passages(v.byYear, (x) => <PU u={x} />, 'yr')} pageClass="paper dpp-page dpp-ruled" fallback={3} /> : none(frame('code.DepthViews.domain_frames', 'year_none', { domain: v.domain }))) : lockPage(frame('code.DepthViews.domain_frames', 'year_lock', { domain: v.domain }))) : null}
     </div>
   );
 }
@@ -290,7 +290,7 @@ function DomainReadingCards({ v, positions, age, hourUnknown, tier, onUpgrade, o
   const seatBlocks = v.blocks.filter((b) => b.kind === 'seat'); const seatCount = seatBlocks.reduce((n, b) => n + (b.count || 1), 0);
   return (
     <>
-      <div className="cardstock dp-head"><SectionArt kind="dom" name={v.domain} shape="band" /><span className="laylab"><Use id={DOM[v.domain]} className="dp-labic" />THE DOMAINS · {v.domain.toUpperCase()}</span>
+      <div className="cardstock dp-head"><SectionArt kind="dom" name={v.domain} shape="band" /><span className="laylab"><Use id={DOM[v.domain]} className="dp-labic" />{nodes(frame('code.DepthViews.domain_frames', 'eyebrow_caps'), { DOMAIN: v.domain.toUpperCase() })}</span>
         {v.headline && <span className="serifline el-teasetitle dp-title">{v.headline}</span>}
         <p className="body2" style={{ margin: '0 0 2px' }}>{v.intro}</p>
         <LifeLine positions={positions} age={age} lit={v.lit} hourUnknown={hourUnknown} large />
@@ -304,7 +304,7 @@ function DomainReadingCards({ v, positions, age, hourUnknown, tier, onUpgrade, o
         <div className="dp-step"><span className="dp-stepey">How you are</span>
           {v.how ? <p className="elpos-domread dp-text">{v.how}</p> : null}
           {v.pattern ? <p className="elpos-domread dp-text">{v.pattern.text}</p> : null}</div>
-        {seatBlocks.length > 0 && <span className="dp-stepey dp-stephead">The {seatCount === 1 ? 'seat that rules' : `${NUMW[seatCount].toLowerCase()} seats that rule`} your {v.domain}</span>}
+        {seatBlocks.length > 0 && <span className="dp-stepey dp-stephead">{nodes(frame('code.DepthViews.seatHead', seatCount === 1 ? 'one' : 'many'), { number: seatCount === 1 ? undefined : NUMW[seatCount].toLowerCase(), domain: v.domain })}</span>}
         {v.blocks.length > 0 && (
           <div className="cardstock dp-seats">
             {v.blocks.filter((b) => !(b.kind === 'gap' && b.decInGate && adv)).map((b, i) => (b.kind === 'gap'
@@ -312,27 +312,27 @@ function DomainReadingCards({ v, positions, age, hourUnknown, tier, onUpgrade, o
               : (
                 <div key={b.seat.id} className="dp-seat">
                   <span className="dp-seatname">{b.name}</span><span className="dp-seatmeta">{b.meta}</span>
-                  {seeker ? (b.text ? <p className="elpos-domread dp-text">{b.text}</p> : null) : <p className="dp-locked">This seat’s {v.domain} reading opens with Seeker.</p>}
+                  {seeker ? (b.text ? <p className="elpos-domread dp-text">{b.text}</p> : null) : <p className="dp-locked">{nodes(frame('code.DepthViews.domain_frames', 'seat_lock'), { domain: v.domain })}</p>}
                 </div>
               )))}
-            {!seeker && <Lock what={`Your ${v.domain} seats, what they have already done and what they bring next, open with Seeker.`} onUpgrade={onUpgrade} />}
+            {!seeker && <Lock what={frame('code.DepthViews.domain_frames', 'seats_lock', { domain: v.domain })} onUpgrade={onUpgrade} />}
           </div>
         )}
         {v.notes?.map((t) => <p key={t} className="body2 el-domlock dp-note">{t}</p>)}
-        <button type="button" className="dp-go2" onClick={onChapters}>See your {v.domain} across your Life Chapters ›</button>
+        <button type="button" className="dp-go2" onClick={onChapters}>{withTail(nodes(frame('code.DepthViews.domain_frames', 'door'), { domain: v.domain }), ' ›')}</button>
       </>)}
       {tab === 1 && (adv ? (
         <div className="cardstock dp-seats">
           {v.byDecade.length ? v.byDecade.map((x) => <div key={x.label} className="dp-seat"><span className="dp-seatmeta">{x.label}</span><p className="elpos-domread dp-text">{x.text}</p></div>)
-            : <p className="body2" style={{ margin: 0 }}>No decade in your reading window rules your {v.domain}.</p>}
+            : <p className="body2" style={{ margin: 0 }}>{nodes(frame('code.DepthViews.domain_frames', 'decade_none'), { domain: v.domain })}</p>}
         </div>
-      ) : <div className="cardstock dp-seats"><Lock tier="Advisor" what={`Your ${v.domain} decade by decade opens with Advisor.`} onUpgrade={onUpgrade} /></div>)}
+      ) : <div className="cardstock dp-seats"><Lock tier="Advisor" what={frame('code.DepthViews.domain_frames', 'decade_lock', { domain: v.domain })} onUpgrade={onUpgrade} /></div>)}
       {tab === 2 && (adv ? (
         <div className="cardstock dp-seats">
           {v.byYear.length ? v.byYear.map((x) => <div key={x.label} className="dp-seat"><span className="dp-seatmeta">{x.label}</span><U u={x} /></div>)
-            : <p className="body2" style={{ margin: 0 }}>No year left in this decade touches your {v.domain} directly.</p>}
+            : <p className="body2" style={{ margin: 0 }}>{nodes(frame('code.DepthViews.domain_frames', 'year_none'), { domain: v.domain })}</p>}
         </div>
-      ) : <div className="cardstock dp-seats"><Lock tier="Advisor" what={`Your ${v.domain} year by year opens with Advisor.`} onUpgrade={onUpgrade} /></div>)}
+      ) : <div className="cardstock dp-seats"><Lock tier="Advisor" what={frame('code.DepthViews.domain_frames', 'year_lock', { domain: v.domain })} onUpgrade={onUpgrade} /></div>)}
     </>
   );
 }
@@ -400,7 +400,7 @@ function StarsPaper({ S, tier, onUpgrade, onCodex, Use }) {
     ...(adv ? yearStars.map((x) => ({ key: `yr${x.id}`, group: 'years', node: <div className="dpp-star"><h3 className="paper-h2">{x.when}</h3><PMeta>{x.en} · {x.zh}</PMeta><PU u={x.reading} /></div> })) : [])];
   const locks = (
     <>
-      {years.length > 0 && !adv ? <Lock tier="Advisor" what={`The guests your years bring, from ${years[0]} to ${years[years.length - 1]}, open with Advisor.`} onUpgrade={onUpgrade} /> : null}
+      {years.length > 0 && !adv ? <Lock tier="Advisor" what={frame('code.DepthViews.stars_years_lock', '-', { first: years[0], last: years[years.length - 1] })} onUpgrade={onUpgrade} /> : null}
       {!seeker ? <Lock what="Every guest’s reading, and the guests your decades bring, open with Seeker." onUpgrade={onUpgrade} /> : null}
     </>
   );
@@ -453,7 +453,7 @@ export function StarsPage({ S, tier, onUpgrade, Use, onCodex = null }) {
               <div><span className="dp-seatmeta">{s.en} · {s.zh}</span><U u={s.reading} /></div></div>
           ))}
         </div>
-      ) : <div className="cardstock dp-seats"><Lock tier="Advisor" what={`The guests your years bring, from ${years[0]} to ${years[years.length - 1]}, open with Advisor.`} onUpgrade={onUpgrade} /></div>)}
+      ) : <div className="cardstock dp-seats"><Lock tier="Advisor" what={frame('code.DepthViews.stars_years_lock', '-', { first: years[0], last: years[years.length - 1] })} onUpgrade={onUpgrade} /></div>)}
       {!seeker && <Lock what="Every guest’s reading, and the guests your decades bring, open with Seeker." onUpgrade={onUpgrade} />}
     </>
   );
@@ -629,3 +629,4 @@ export function BlueprintPage({ B, tier, onUpgrade, seek, ease, Use, art = null,
     </>
   );
 }
+import { GATE_KEYS, gateWord, codexDoorLabel, claimParts, nodes, frame, cueWord, withTail } from './journeyWords.js';

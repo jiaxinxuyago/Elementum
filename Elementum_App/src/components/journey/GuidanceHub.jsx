@@ -37,14 +37,14 @@ export default function GuidanceHub({ depth, lines, stem, archetype, sealSrc, ti
   }, []);
 
   const heavy = depth.dm.pages.filter((p) => p.seats.length).slice(0, 2);
-  const chap = (String(depth.chapters.chapters.find((c) => c.key === depth.chapters.gateNow)?.name || '').match(/Early|Rising|Home|Late/) || ['Rising'])[0];
+  const chap = chapterWordIn(String(depth.chapters.chapters.find((c) => c.key === depth.chapters.gateNow)?.name || '')) ?? gateWord('month', 'chapter_word');
   const S = depth.stars; const guests = [...S.help, ...S.test, ...S.arriving];
   const zh = depth.blueprint.zh || '';
   const lenses = [
     { key: 'domains', seal: '宫', q: 'Where', name: 'Domains', line: lines.domains, art: sectionArt('dom', heavy[0]?.domain || 'career'),
       data: <span className="gh-doms">{heavy.map((p) => <i key={p.domain}><Use id={DOM[p.domain] || 'dom-career'} /></i>)}</span> },
     { key: 'chapters', seal: '运', q: 'When', name: 'Life Chapters', line: lines.chapters, art: sectionArt('chapter', chap),
-      data: <span className="gh-life" aria-hidden="true">{['Early', 'Rising', 'Home', 'Late'].map((n) => <i key={n} className={n === chap ? 'on' : ''}>{n === chap ? n : ''}</i>)}</span> },
+      data: <span className="gh-life" aria-hidden="true">{chapterWords().map((n) => <i key={n} className={n === chap ? 'on' : ''}>{n === chap ? n : ''}</i>)}</span> },
     { key: 'stars', seal: '星', q: 'Who', name: 'Stars', line: lines.stars, art: sectionArt('star', STAR_FAMILY[guests[0]?.id] || 'protectors'),
       data: <span className="gh-guests">{guests.slice(0, 2).map((g) => <i key={g.id}>{String(g.en || '').replace(/^The /, '')}</i>)}{guests.length > 2 ? <i className="more">and {guests.length - 2} more</i> : null}</span> },
     { key: 'blueprint', seal: '局', q: 'Why', name: 'Blueprint', line: lines.blueprint, art: dmArt(stem, 1), pill: 'Advisor',
@@ -116,3 +116,4 @@ export default function GuidanceHub({ depth, lines, stem, archetype, sealSrc, ti
     </div>
   );
 }
+import { chapterWords, chapterWordIn, gateWord } from './journeyWords.js';

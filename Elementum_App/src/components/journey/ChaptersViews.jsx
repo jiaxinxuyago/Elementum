@@ -23,7 +23,7 @@ import { LiftArrows, BeadCount } from '../shared/InkMarks.jsx';
 import { InkDot } from './inkDot.jsx';
 
 const DOMI = { Wealth: 'dom-wealth', Health: 'dom-health', Career: 'dom-career', Love: 'dom-love', Family: 'dom-family', Social: 'dom-social', Mind: 'dom-mind', Growth: 'dom-growth' };
-const FNI = { Body: 'fn-body', Mind: 'fn-mind', Expression: 'fn-expression', Action: 'fn-action', Order: 'fn-order' };
+const FNI = Object.fromEntries(['body', 'mind', 'expression', 'action', 'order'].map((k) => [fnName(k), `fn-${k}`]));
 const LIFT_COL = ['#9e5540', '#c08a6f', '#cdbe9e', '#8fa982', '#587a4d'];
 const isSeeker = (t) => t === 'seeker' || t === 'advisor';
 const an = (w) => (/^[AEIOU]/.test(w) ? 'an' : 'a');
@@ -35,13 +35,13 @@ const an = (w) => (/^[AEIOU]/.test(w) ? 'an' : 'a');
 const INK_PX = { xs: 20, s: 22, m: 30, l: 44 };
 function El({ el, dir, size = 'm', Use, ink = true }) {
   if (DP2 && ink) return (
-    <span className={`lc-ink lc-ink-${size}`} aria-label={el}>
+    <span className={`lc-ink lc-ink-${size}`} aria-label={elName(el)}>
       <InkDot el={el.toLowerCase()} size={INK_PX[size] || 22} Use={Use} />
       {dir ? <span className={`lc-dir ${dir}`}><Use id={dir === 'grow' ? 'ar-up' : 'ar-down'} /></span> : null}
     </span>
   );
   return (
-    <span className={`lc-el lc-${size}`} style={{ '--c': `var(--${el.toLowerCase()}Deep)` }} aria-label={el}>
+    <span className={`lc-el lc-${size}`} style={{ '--c': `var(--${el.toLowerCase()}Deep)` }} aria-label={elName(el)}>
       <Use id={`el-${el.toLowerCase()}`} />
       {dir ? <span className={`lc-dir ${dir}`}><Use id={dir === 'grow' ? 'ar-up' : 'ar-down'} /></span> : null}
     </span>
@@ -112,8 +112,8 @@ const yearPages = (ys) => ys.reduce((o, y, i) => { if (i % 2) o[o.length - 1].pu
 function YearCard({ y, U, Use, onOpenStars }) {
   return (
     <div className={`lc-year${y.status === 'now' ? ' now' : ''}`}>
-      {y.newDecade ? <span className="lc-newdec">A new decade begins · {y.newDecade}</span> : null}
-      <div className="lc-yh"><El el={y.el} dir={y.dir} size="s" Use={Use} /><b>{y.year}, {an(y.el)} {y.el} year</b><small>{y.status === 'now' ? 'now · ' : ''}{y.fn}</small><Lift lift={y.lift} label={false} /></div>
+      {y.newDecade ? <span className="lc-newdec">{nodes(frame('code.ChaptersViews.year_head', 'new_decade'), { el: elName(y.newDecade) })}</span> : null}
+      <div className="lc-yh"><El el={y.el} dir={y.dir} size="s" Use={Use} /><b>{nodes(frame('code.ChaptersViews.year_head', 'head'), { year: y.year, an: an(elName(y.el)), el: elName(y.el) })}</b><small>{y.status === 'now' ? nodes(frame('code.ChaptersViews.year_head', 'now'), { fn: y.fn }) : ['', y.fn]}</small><Lift lift={y.lift} label={false} /></div>
       <U u={y} />
       {y.land ? <><span className="lc-land">{y.land.label}</span><U u={y.land} /></> : null}
       {y.stars.length ? <div className="lc-stars">{y.stars.map((s) => <button type="button" key={s.id} className="dp-star come" onClick={onOpenStars}>{s.en}</button>)}</div> : null}
@@ -138,11 +138,11 @@ export function EnergyChaptersPage({ L, positions, hourUnknown, tier, onUpgrade,
         <span className="serifline el-teasetitle dp-title">{L.claim.text}</span>
         <p className="body2" style={{ margin: '0 0 2px' }}>Your chart has four gates, and each one is a stretch of your life. Each carries an energy, and so does every ten-year decade inside it. Whether your chart grows that energy or releases it sets the tone of those years.</p>
         <LifeLine positions={positions} age={L.age} hourUnknown={hourUnknown} large />
-        <div className="lc-strip">{L.strip.map((s) => <span key={s.startAge} className={`lc-dc s${s.step}${s.now ? ' now' : ''}`}><El el={s.el} size="xs" Use={Use} /><b>{s.startAge}</b>{s.el}</span>)}</div>
+        <div className="lc-strip">{L.strip.map((s) => <span key={s.startAge} className={`lc-dc s${s.step}${s.now ? ' now' : ''}`}><El el={s.el} size="xs" Use={Use} /><b>{s.startAge}</b>{elName(s.el)}</span>)}</div>
         <p className="body2 el-domlock" style={{ margin: '4px 0 0' }}>Each decade is an energy. Green ones lift your chart, rust ones weigh on it.</p></div>
       {L.chapters.map((c) => (
         <div key={c.key} className={`cardstock dp-chap lc-chap${c.status === 'now' ? ' cur' : c.status === 'coming' ? ' fut' : ''}`}>
-          <SectionArt kind="chapter" name={(String(c.name).match(/Early|Rising|Home|Late/) || [''])[0]} shape="band" />
+          <SectionArt kind="chapter" name={chapterWordIn(c.name) ?? ''} shape="band" />
           <div className="dp-chh"><span className="dp-cn">{c.name}</span><span className={`dp-cs${c.status === 'now' ? ' now' : ''}`}>{c.span} · {c.status === 'coming' ? `from ${c.fromYear ?? ''}` : c.status}</span></div>
           {c.closed ? (
             <div className="dp-gaprow">Your Hour Gate is closed. Add your birth hour to read your Late Chapter. <button type="button" className="dp-inline" onClick={onDiscoverHour}>Add your hour ›</button></div>
@@ -150,14 +150,14 @@ export function EnergyChaptersPage({ L, positions, hourUnknown, tier, onUpgrade,
             <div className="lc-ehead">
               <El el={c.energy.el} dir={c.energy.dir} size="l" Use={Use} />
               <div className="lc-eh">
-                <span className="lc-en">{c.energy.el}{c.energy.ground ? <small> over {c.energy.ground.el}</small> : null}</span>
+                <span className="lc-en">{elName(c.energy.el)}{c.energy.ground ? <small> over {elName(c.energy.ground.el)}</small> : null}</span>
                 <span className="lc-ef"><Use id={FNI[c.energy.fn]} />{c.energy.fn} · {L.fnWord[c.energy.fn]} · you {c.energy.dir} it</span>
               </div>
             </div>
             <Lift lift={c.energy.lift} />
             {seeker ? <>
               {full || c.status !== 'coming' ? <><Sec>The energy</Sec><U u={c.energyU} /></> : null}
-              {(full || c.status === 'now') && c.groundU ? <><Sec>Underneath · {c.energy.ground.el}, {c.energy.ground.fn}</Sec><U u={c.groundU} /></> : null}
+              {(full || c.status === 'now') && c.groundU ? <><Sec>Underneath · {elName(c.energy.ground.el)}, {c.energy.ground.fn}</Sec><U u={c.groundU} /></> : null}
             </> : <p className="dp-locked">This chapter’s reading opens with Seeker.</p>}
             {full || c.status === 'now' ? <LandPage name={c.name}>
             <Sec>Where it lands</Sec>
@@ -167,7 +167,7 @@ export function EnergyChaptersPage({ L, positions, hourUnknown, tier, onUpgrade,
             ))}
             {seeker && c.manual ? <>
               <Sec>Working with it</Sec><U u={c.manual} />
-              {c.manual.seek.length ? <div className="lc-seek"><span className="role-pill cat"><Use id="ar-up" />Seek</span>{c.manual.seek.map((s) => <span key={s.el} className="lc-seekel"><El el={s.el} size="s" Use={Use} ink={false} />{s.el}, {s.fn}</span>)}{c.manual.brings ? <span className="lc-brings">{c.manual.brings}</span> : null}</div> : null}
+              {c.manual.seek.length ? <div className="lc-seek"><span className="role-pill cat"><Use id="ar-up" />Seek</span>{c.manual.seek.map((s) => <span key={s.el} className="lc-seekel"><El el={s.el} size="s" Use={Use} ink={false} />{elName(s.el)}, {s.fn}</span>)}{c.manual.brings ? <span className="lc-brings">{c.manual.brings}</span> : null}</div> : null}
             </> : null}
             </LandPage> : null}
           </>)}
@@ -184,7 +184,7 @@ export function EnergyChaptersPage({ L, positions, hourUnknown, tier, onUpgrade,
                 <>
                   <div className="lc-lived">{L.lived.map((y) => <span key={y.year} className={`lc-yc s${y.step}`}><El el={y.el} size="xs" Use={Use} />{y.year}</span>)}</div>
                   {adv ? (DP2 ? yearPages(L.years) : [L.years]).map((grp) => <div key={grp[0]?.year ?? 'y'} className="lc-years">{grp.map((y) => <YearCard key={y.year} y={y} U={U} Use={Use} onOpenStars={onOpenStars} />)}</div>)
-                    : nowYear ? <Lock tier="Advisor" what={`${nowYear.year}, ${an(nowYear.el)} ${nowYear.el} year: what it brings you, and each year to ${L.years[L.years.length - 1].year}.`} onUpgrade={onUpgrade} /> : null}
+                    : nowYear ? <Lock tier="Advisor" what={frame('code.ChaptersViews.years_lock', '-', { year: nowYear.year, an: an(elName(nowYear.el)), el: elName(nowYear.el), last_year: L.years[L.years.length - 1].year })} onUpgrade={onUpgrade} /> : null}
                 </>
               )}
             </div>
@@ -205,10 +205,10 @@ export function EnergyChaptersPage({ L, positions, hourUnknown, tier, onUpgrade,
 // runs on keeps its name over the pages that follow. Nothing is reworded.
 // UX-R1b A: the line that explained the gates and decades is not shown here. The reading closes on the door to
 // the Codex (`codex`, handed over by DepthViews). F14 (owner Q16, 2026-12-04): the pill here reads "Grow". The older page above (EnergyChaptersPage, drawn where the design pass is off) keeps "Seek".
-const CHAP_ART = (c) => (String(c.name).match(/Early|Rising|Home|Late/) || [''])[0];
+const CHAP_ART = (c) => chapterWordIn(c.name) ?? '';
 // LCV2 (owner 2026-12-03, dev only): "the user won't be able to understand these represent age". Every bare number that
 // stands for an age gets its word: the chapter's span here, the decades' age line on the opening page.
-const AGE_SPAN = { year: 'Birth to age 15', month: 'Ages 16 to 34', day: 'Ages 35 to 47', hour: 'From age 48' };
+const AGE_SPAN = Object.fromEntries(GATE_KEYS.map((g) => [g, gateWord(g, 'age_span_head')]));
 const spanOf = (c) => AGE_SPAN[c.key] || c.span;
 export function ChaptersPaper({ L, positions, hourUnknown, tier, onUpgrade, onOpenDomain, onDiscoverHour, onOpenStars, Use, U, Lock, LifeLine, codex = null }) {
   const seeker = isSeeker(tier); const adv = tier === 'advisor';
@@ -230,7 +230,7 @@ export function ChaptersPaper({ L, positions, hourUnknown, tier, onUpgrade, onOp
             <div className="lc-ehead">
               <El el={c.energy.el} dir={c.energy.dir} size="l" Use={Use} />
               <div className="lc-eh">
-                <span className="lc-en">{c.energy.el}{c.energy.ground ? <small> over {c.energy.ground.el}</small> : null}</span>
+                <span className="lc-en">{elName(c.energy.el)}{c.energy.ground ? <small> over {elName(c.energy.ground.el)}</small> : null}</span>
                 <span className="lc-ef"><Use id={FNI[c.energy.fn]} />{c.energy.fn} · {L.fnWord[c.energy.fn]} · you {c.energy.dir} it</span>
               </div>
             </div>
@@ -243,14 +243,14 @@ export function ChaptersPaper({ L, positions, hourUnknown, tier, onUpgrade, onOp
     // the chapter's name and its reading are two blocks: when the chapter needs a second page the break falls between them, not after them
     if (!c.closed && seeker && (full || c.status !== 'coming')) out.push({ key: k('energy'), group: g, c, node: <><Sec>The energy</Sec><U u={c.energyU} /></> });
     if (!c.closed) {
-      if (seeker && open && c.groundU) out.push({ key: k('ground'), group: g, c, node: <><Sec>Underneath · {c.energy.ground.el}, {c.energy.ground.fn}</Sec><U u={c.groundU} /></> });
+      if (seeker && open && c.groundU) out.push({ key: k('ground'), group: g, c, node: <><Sec>Underneath · {elName(c.energy.ground.el)}, {c.energy.ground.fn}</Sec><U u={c.groundU} /></> });
       if (open) {
         out.push({ key: k('land'), group: g, c, node: <><Sec>Where it lands</Sec><Board board={c.board} picks={c.lines.map((x) => x.domain)} onOpenDomain={onOpenDomain} Use={Use} /></> });
         if (seeker) c.lines.forEach((x) => out.push({ key: k(`line${x.domain}`), group: g, c, node: <div className="lc-line"><span className="lc-ring sm"><Use id={DOMI[x.domain]} /></span><U u={x} /></div> }));
         if (seeker && c.manual) out.push({ key: k('manual'), group: g, c, node: (
           <>
             <Sec>Working with it</Sec><U u={c.manual} />
-            {c.manual.seek.length ? <div className="lc-seek"><span className="role-pill cat"><Use id="ar-up" />Grow</span>{c.manual.seek.map((x) => <span key={x.el} className="lc-seekel"><El el={x.el} size="s" Use={Use} ink={false} />{x.el}, {x.fn}</span>)}{c.manual.brings ? <span className="lc-brings">{c.manual.brings}</span> : null}</div> : null}
+            {c.manual.seek.length ? <div className="lc-seek"><span className="role-pill cat"><Use id="ar-up" />{roleWord('grow')}</span>{c.manual.seek.map((x) => <span key={x.el} className="lc-seekel"><El el={x.el} size="s" Use={Use} ink={false} />{elName(x.el)}, {x.fn}</span>)}{c.manual.brings ? <span className="lc-brings">{c.manual.brings}</span> : null}</div> : null}
           </>
         ) });
       }
@@ -275,7 +275,7 @@ export function ChaptersPaper({ L, positions, hourUnknown, tier, onUpgrade, onOp
           <>
             <Sec>The years of this decade</Sec>
             <div className="lc-lived">{L.lived.map((y) => <span key={y.year} className={`lc-yc s${y.step}`}><El el={y.el} size="xs" Use={Use} />{y.year}{y.step === 2 ? null : <LiftArrows step={y.step} size={10} />}</span>)}</div>
-            {!adv && nowYear ? <Lock tier="Advisor" what={`${nowYear.year}, ${an(nowYear.el)} ${nowYear.el} year: what it brings you, and each year to ${L.years[L.years.length - 1].year}.`} onUpgrade={onUpgrade} /> : null}
+            {!adv && nowYear ? <Lock tier="Advisor" what={frame('code.ChaptersViews.years_lock', '-', { year: nowYear.year, an: an(elName(nowYear.el)), el: elName(nowYear.el), last_year: L.years[L.years.length - 1].year })} onUpgrade={onUpgrade} /> : null}
           </>
         ) });
         if (adv) L.years.forEach((y) => out.push({ key: k(`yr${y.year}`), group: g, c, node: <div className="lc-years"><YearCard y={y} U={U} Use={Use} onOpenStars={onOpenStars} /></div> }));
@@ -303,7 +303,7 @@ export function ChaptersPaper({ L, positions, hourUnknown, tier, onUpgrade, onOp
               <El el={x.el} size="s" Use={Use} />
               {x.step === 2 ? <i aria-hidden="true" /> : <LiftArrows step={x.step} size={11} label={allDec.find((d) => d.startAge === x.startAge)?.lift.word} />}
               <b>{x.startAge} to {x.startAge + 9}</b>
-              <small>{x.el}</small>
+              <small>{elName(x.el)}</small>
               {x.now ? <span className="lc-agenow">now, you are {L.age}</span> : null}
             </span>
           ))}
@@ -321,3 +321,4 @@ export function ChaptersPaper({ L, positions, hourUnknown, tier, onUpgrade, onOp
   );
 }
 
+import { GATE_KEYS, gateWord, chapterWordIn, elName, fnName, roleWord, nodes, frame } from './journeyWords.js';

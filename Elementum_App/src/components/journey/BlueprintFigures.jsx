@@ -20,11 +20,11 @@ import StemSeal from '../shared/StemSeal.jsx';
 
 const DOT = (el) => `/concept-arts/dots/dotf-${el}.png`;
 const ORDER = ['wood', 'fire', 'earth', 'metal', 'water'];
-const NAME = { wood: 'Wood', fire: 'Fire', earth: 'Earth', metal: 'Metal', water: 'Water' };
+const NAME = Object.fromEntries(ORDER.map((k) => [k, elName(k)]));
 const CAP = { year: 'Year', month: 'Month', day: 'Day', hour: 'Hour' };
 const GATE_X = { year: 50, month: 150, day: 250, hour: 350 };   // column centres in a 400-wide figure
 const TIE_WORD = { bind: 'binds', frame: 'joins', clash: 'clashes', punish: 'punishes', harm: 'harms', selfpunish: 'repeats' };
-const TIE_ZH = { bind: '合', frame: '合', clash: '冲', punish: '刑', harm: '害', selfpunish: '刑' };
+const TIE_ZH = Object.fromEntries(['bind', 'frame', 'clash', 'punish', 'harm', 'selfpunish'].map((k) => [k, unit('code.BlueprintFigures.TIE_ZH', k)]));
 const SOFT = new Set(['bind', 'frame']);
 const ARC_H = 56;
 
@@ -133,11 +133,11 @@ export function ShareFigure({ shares, top = [], Use }) {
   );
 }
 
-const STATE_WORD = { shown: 'on show', rooted: 'inside', hidden: 'hidden deep' };
+const STATE_WORD = Object.fromEntries(['shown', 'rooted', 'hidden'].map((k) => [k, unit('code.depthResolve.need_label', k, 'figure')]));
 export function SeasonFigure({ col, asks = [], hourUnknown = false, Use }) {
   if (!col || !col.branch || !asks.length) return null;
   const primary = asks.filter((a) => a.rank === 'primary').map((a) => a.stem);
-  const rank = (a) => (a.rank === 'primary' ? (['first need', 'second need', 'third need'][primary.indexOf(a.stem)] || 'need') : 'support');
+  const rank = (a) => (a.rank === 'primary' ? (['first', 'second', 'third'].map((r) => unit('code.depthResolve.need_label', 'rank', r))[primary.indexOf(a.stem)] || unit('code.depthResolve.need_label', 'rank', 'need')) : unit('code.depthResolve.need_label', 'rank', 'support'));
   return (
     <div className="bpf bpf-season" role="img" aria-label={`Your birth month ${col.branch} and the stems its season asks for: ${asks.map((a) => a.stem).join(' ')}`}>
       <span className="bpf-born"><span className="bpf-pair lg"><Dot el={col.branchEl} size={34} Use={Use} /><span className="bpf-glyph">{col.branch}</span></span><small>your birth month asks for</small></span>
@@ -146,7 +146,7 @@ export function SeasonFigure({ col, asks = [], hourUnknown = false, Use }) {
           <span key={a.stem} className={`bpf-ask${a.state === 'absent' ? ' off' : ''}`}>
             <StemSeal stem={a.stem} size={50} />
             <small>{rank(a)}</small>
-            <em>{STATE_WORD[a.state] || (hourUnknown ? 'not in your known gates' : 'not in your chart')}</em>
+            <em>{STATE_WORD[a.state] || unit('code.depthResolve.need_label', 'absent', hourUnknown ? 'known_gates' : 'chart')}</em>
           </span>
         ))}
       </span>
@@ -158,8 +158,9 @@ export function SeekEase({ seek = [], ease = [], Use }) {
   if (!seek.length && !ease.length) return null;
   return (
     <div className="bpf-se">
-      {seek.length ? <span className="bpf-seside"><span className="role-pill cat"><Use id="ar-up" />Grow</span>{seek.map((e) => <Dot key={e} el={e} size={26} Use={Use} />)}</span> : null}
-      {ease.length ? <span className="bpf-seside"><span className="role-pill fric"><Use id="ar-down" />Release</span>{ease.map((e) => <Dot key={e} el={e} size={26} Use={Use} />)}</span> : null}
+      {seek.length ? <span className="bpf-seside"><span className="role-pill cat"><Use id="ar-up" />{roleWord('grow')}</span>{seek.map((e) => <Dot key={e} el={e} size={26} Use={Use} />)}</span> : null}
+      {ease.length ? <span className="bpf-seside"><span className="role-pill fric"><Use id="ar-down" />{roleWord('release')}</span>{ease.map((e) => <Dot key={e} el={e} size={26} Use={Use} />)}</span> : null}
     </div>
   );
 }
+import { elName, roleWord, unit } from './journeyWords.js';

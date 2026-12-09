@@ -20,7 +20,7 @@ import { TG_DEFLINE } from '../../content/index.js';
 import { SectionArt } from './inkArt.jsx';
 
 const GATES = ['year', 'month', 'day', 'hour'];
-const GATE_NAME = { year: 'Year Gate', month: 'Month Gate', day: 'Day Gate', hour: 'Hour Gate' };
+const GATE_NAME = Object.fromEntries(GATE_KEYS.map((g) => [g, gateWord(g, 'name')]));
 const KEY = ['childhood', 'working prime', 'home years', 'late life'];
 const NUM = ['no', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven'];
 const STEP_HEAD = { Wealth: 'With money', Family: 'With your family', Career: 'At work', Social: 'With friends', Health: 'With your body', Love: 'In love', Mind: 'In your thinking', Growth: 'As you grow' };
@@ -69,7 +69,7 @@ function hubClaim(dm) {
   const tops = ps.filter((p) => p.seats.length === max && max > 1).map((p) => p.domain);
   const singles = ps.filter((p) => p.seats.length === 1).map((p) => p.domain);
   const empty = ps.filter((p) => !p.seats.length).map((p) => p.domain);
-  const claim = tops.length >= 2 ? `${list(tops.slice(0, 2))} carry the most weight in your life.` : tops.length ? `${tops[0]} carries the most weight in your life.` : 'Your life is spread evenly across its domains.';
+  const claim = tops.length >= 2 ? frame('code.DomainsViews.claim', 'pair', { first: tops[0], second: tops[1] }) : tops.length ? frame('code.DomainsViews.claim', 'single', { domain: tops[0] }) : devUnit('code.DomainsViews.claim', 'one', 'even');
   const parts = [];
   if (tops.length) parts.push(`${NUM[max] || max} seats rule ${tops.length > 1 ? 'each of them' : 'it'}.`);
   if (singles.length) parts.push(`${list(singles)} ${singles.length > 1 ? 'hang on one seat apiece' : 'hangs on one seat'}.`);
@@ -196,3 +196,4 @@ export function DomainPage({ page, dm, positions, tier, onUpgrade, onDiscoverHou
     </div>
   );
 }
+import { GATE_KEYS, gateWord, frame } from './journeyWords.js'; import { unit as devUnit } from '../../content/readingContentDev.js';
