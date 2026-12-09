@@ -1,0 +1,16 @@
+3746a909 B26 G4 E2: the engine tables of metrics and depth read the content file
+a1234243 B26 G4 J4a: the hour finder and the hour chip read the content file
+595018fd B26 G4 J4b: the Codex reads the content file
+8c8a1c78 B26 G4 J4c: the two words of the energy current read the content file
+9ee1a48b B26 G4 J4d: the measures of a function and the pair page of the design pass read the content file
+8fcffedb B26 G4: the static schema check reads a frame of the station with its fill-ins
+a9848bb1 B26 G5 J1: the Reading screens read their words from the content file
+b8d662f8 B26 G5 J2: the Guidance screens read their words from the content file
+94cf8f4a B26 G5: the resolvers print the station's element and function words (the locked copies the wave 1 check named)
+684447dd B26 G5: the J list words of the Reading and Guidance files move to the station, and the map records follow
+9b42af15 B26 G5: two cited lines of almanacWords.js follow their names (the recount prints no warning)
+8e3a6381 B26 G5 J1: JourneyStage no longer imports content/domains.js
+61c5a47d B26 G5: export-reading-templates.mjs counts a journey screen that reads journeyWords.js as in step
+316295c2 B26 G5 J2: the seat head of the live domain page prints the same text nodes as the typed JSX
+54f6fcfd B26 M2: the lock of code.AlmanacViews.CODEX_NOTE goes with its last code place
+b3de6e95 B26 M2: the generated files after G5, written by their tools

@@ -1,0 +1,8 @@
+map step 1 exit 0:   wrote 131, unchanged 1330. Writers: docs 3, xlsx 1, dev 1, station 1454 
+twins exit 0: 
+map step 3 exit 0:   wrote 0, unchanged 1461. Writers: docs 3, xlsx 1, dev 1, station 1454 
+map check exit 0:   831 generated files agree with the source. Writers: docs 3, xlsx 1, dev 1, station 1454 
+content exit 0: wrote Elementum_App/src/content/reading-content.json, Elementum_App/src/content/reading-content.dev.json and Elementum_App/src/content/reading-content.eager.json (8794 units of 296 variables in two files: 7459 units in reading-content.json (1.26 MB, 1.07 MB compact), 1335 dev only units of 71 variables in reading-content.dev.json (0.40 MB compact); early slice 130 units, 13.0 KB; 0 units with no m
+content check exit 0: 
+md check exit 0: The md twins agree with the station: 284 twins, 9267 editable words, the sync base is current, every generated file is as a tool wrote it, and every copy in code of a word written from an md twin that can be read at its place holds it. 
+lock check exit 0: 

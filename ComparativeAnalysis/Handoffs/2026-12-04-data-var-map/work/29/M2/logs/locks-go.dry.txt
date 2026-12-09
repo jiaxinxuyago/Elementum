@@ -1,0 +1,2 @@
+  code.AlmanacViews.CODEX_NOTE: lock_base out (7 words: 00_NAMED/CODEX_ENTRY/codex.json · almanac_note.door.fallback, 00_NAMED/CODEX_ENTRY/codex.json · almanac_note.door.label, 00_NAMED/CODEX_ENTRY/codex.json · almanac_note["Clashes & Combinations"], 00_NAMED/CODEX_ENTRY/codex.json · almanac_note["Life Chapters"], 00_NAMED/CODEX_ENTRY/codex.json · almanac_note["The Council"], 00_NAMED/CODEX_ENTRY/codex.json · almanac_note["The Five Elements"], 00_NAMED/CODEX_ENTRY/codex.json · almanac_note["Void & Empty Branch"]). source.also []
+1 records, 7 words

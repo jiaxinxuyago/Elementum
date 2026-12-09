@@ -1,0 +1,28 @@
+values.sh head b3de6e95 base 008f0eaa Wed Dec  9 20:05:58 UTC 2026
+== G4 e2values (400 charts)
+
+303762 leaves compared, 0 differ. The two files are byte for byte the same
+exit 0
+jsxproof base live exit 0
+jsxproof head live exit 0
+== G4 jsxproof live
+313 renders, 313 the same markup byte for byte, 0 differ. Renders that threw (either side): 0
+exit 0
+jsxproof base dev exit 0
+jsxproof head dev exit 0
+== G4 jsxproof dev
+313 renders, 313 the same markup byte for byte, 0 differ. Renders that threw (either side): 0
+exit 0
+render base live exit 0
+render head live exit 0
+== G5 render live
+
+renders: 8019 and 8019: the same 8019, the same text with the text nodes split otherwise 0 (of them 0 only inside the seat head of the live domain page, DepthViews.jsx:307), different 0, only in A 0, only in B 0, threw 0
+exit 0
+render base dev exit 0
+render head dev exit 0
+== G5 render dev
+
+renders: 8019 and 8019: the same 8019, the same text with the text nodes split otherwise 0 (of them 0 only inside the seat head of the live domain page, DepthViews.jsx:307), different 0, only in A 0, only in B 0, threw 0
+exit 0
+Wed Dec  9 20:13:45 UTC 2026

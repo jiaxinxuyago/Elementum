@@ -1,0 +1,11 @@
+reading-content.json units: stack 7459, main 7408, G4 7429, G5 7438. Unchanged 7408. Changed by G4 only 21, by G5 only 30, by both the same way 0, clash 0, other 0.
+    g4: code.ChartResonanceScreen.intro 5, code.ChartResonanceScreen.result_templates 2, code.CodexScreen.ref 2, code.MetricBars.stand_words 4, code.compatMetrics.facts 8
+    g5: code.AlmanacViews.CUE 1, code.BlueprintFigures.CAP 4, code.BlueprintFigures.TIE_WORD 6, code.BlueprintFigures.row_label 2, code.DepthViews.stars_seeker_lock 2, code.EnergyJourney.chart_asks 1, code.EnergyJourney.relation_words 4, code.JourneyStage.decade_clause 1, code.V5Views.AcrossChart 4, code.chaptersResolve.land_label 1, code.depthResolve.blueprint_title 1, code.journeyData.keep_line 1, tpl_relation_row · aria_tail 2
+reading-content.json out of reach marks: stack 193, main 193, G4 193, G5 193. Unchanged 193. Changed by G4 only 0, by G5 only 0, by both the same way 0, clash 0, other 0.
+reading-content.dev.json units: stack 1335, main 1325, G4 1325, G5 1335. Unchanged 1325. Changed by G4 only 0, by G5 only 10, by both the same way 0, clash 0, other 0.
+    g5: code.DomainsViews.claim 6, code.DomainsViews.life_key 4
+reading-content.dev.json out of reach marks: stack 40, main 40, G4 40, G5 40. Unchanged 40. Changed by G4 only 0, by G5 only 0, by both the same way 0, clash 0, other 0.
+reading-content.eager.json units: stack 130, main 60, G4 130, G5 60. Unchanged 60. Changed by G4 only 70, by G5 only 0, by both the same way 0, clash 0, other 0.
+    g4: code.compatMetrics.facts 43, code.compatMetrics.labels 11, code.compatMetrics.TIE_WORD 14, code.ProfileScreen.energy_current 2
+reading-content.eager.json out of reach marks: stack 0, main 0, G4 0, G5 0. Unchanged 0. Changed by G4 only 0, by G5 only 0, by both the same way 0, clash 0, other 0.
+RESULT: every unit that differs from main differs as one batch has it, every change of each batch is in the stack

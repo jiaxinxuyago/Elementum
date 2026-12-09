@@ -564,3 +564,13 @@ The QA baseline was paused at 7 of 81 live jobs (17:40) so G4 and G5 walk side b
 
 - Brief: `work/29/MERGE2.md`. G4 and G5 share no app source file. They share generated files and one station (`code.AlmanacViews.CODEX_NOTE` and its md twin), the map records and the REA docs.
 - The QA baseline resumed at 7 of the live jobs, one slot.
+
+### 2026-12-09: wave 2 merged (head b3de6e95 in scratchpad/wtM2, 16 commits on 008f0eaa), check and gate walk started
+
+- Merger report: `work/29/M2/SUMMARY.md`. Two conflicts, both in variables.json on code.AlmanacViews.CODEX_NOTE, both kept. No reading word changed by both sides.
+- Content units against main: live 21 (G4) + 30 (G5), dev 10 (G5), eager 70 (G4), 0 other. 8,794 units.
+- Locks 466 to 63. CODEX_NOTE came off on the stack: each batch kept it for the other's typed copy, and the stack has none left.
+- Values: engine 303,762 leaves 0 differ, SSR 313/313, G5 render 8,019/8,019, proof 7 exit 0, proof 8 0 differ except dayMetrics of G1's resolvers with the dev part withheld (dev-only page, the same line as G4's own proof 8).
+- Gates all green. Dists: live 1b65c1ad7e04, dev 53cc6524cb88. Start-up 811.19 KB, app core 583.33 KB gzip. Dev app core 736.96 KB gzip (warning over 730, not a failure: sent to the checker).
+- Checker: `work/29/M2check/CHECK.md` (running).
+- Gate walk: `scratchpad/M2/run_gate2.sh` (c08 three tiers live and dev, plus the reading routes to 400), out `scratchpad/W1/gate/M2_*`, against `W1/gate/B_*` and `Bc_live`. One slot, beside the baseline.

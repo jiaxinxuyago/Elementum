@@ -1,0 +1,10 @@
+main: 42 records with a lock, 466 words
+G4: 22 records with a lock, 151 words
+G5: 28 records with a lock, 385 words
+stack: 7 records with a lock, 63 words
+offG4 20: tpl_hour_chip · pattern, code.CodexScreen.ENTRIES, code.dayMetrics.STAGE_EN, code.dayMetrics.facts, code.compatMetrics.facts, code.CompatB1.WHERE, code.compatMetrics.TIE_WORD, code.MetricBars.stand_words, code.chartDepth.STRUCTURE_NAME, code.stars.STARS, code.CodexScreen.ref, code.dayMetrics.labels, code.compatMetrics.labels, code.CompatB1.TIE, code.CompatB1.measuresHead, code.ProfileScreen.energy_current, code.ChartResonanceScreen.HOURS, code.ChartResonanceScreen.ROUNDS, code.ChartResonanceScreen.confNote, code.ChartResonanceScreen.result_templates
+offG5 14: code.journeyData.words_sheet, code.DomainsViews.claim, code.EnergyJourney.RelationMark, code.V5Views.AcrossChart, code.positions.DOMAIN_TAXONOMY, code.depthResolve.need_label, code.BlueprintFigures.TIE_ZH, code.ChaptersViews.year_head, code.ChaptersViews.years_lock, code.DepthViews.seatHead, code.DepthViews.domain_frames, code.JourneyStage.v5Next, code.DepthViews.stars_years_lock, code.AlmanacViews.CUE
+offBoth 0: 
+keptBoth 7: tpl_relation_row · pattern, code.positions.GATES, code.k2.K2_FUNCTIONS, code.MergedViews.pillOf, code.journeyData.EL_HZ, code.RunSequence.body_mind_line, code.archetypeSchema.ELEMENTS
+merger 1: code.AlmanacViews.CODEX_NOTE
+other 0: 

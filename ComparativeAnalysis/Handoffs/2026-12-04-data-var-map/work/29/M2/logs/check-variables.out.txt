@@ -1,0 +1,2 @@
+  list changed by a93590a3 and 9cd19836: variables.json code.AlmanacViews.CODEX_NOTE source.also: base 2, a93590a3 1, 9cd19836 1, wanted 0, the stack undefined
+33876 fields checked in 3 files. Changed by one side (or by sides that agree): 1122. Lists two sides or more changed: 1. Texts two sides or more changed: 0. The merger's own changes (lock_base leaves gone, the sentence in one note): 8. Not as wanted: 0

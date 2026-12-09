@@ -1,0 +1,8 @@
+997ffce687b9 origin/main REA_01_Archetype_System.md
+997ffce687b9 a93590a3 REA_01_Archetype_System.md
+997ffce687b9 9cd19836 REA_01_Archetype_System.md
+997ffce687b9 stack REA_01_Archetype_System.md
+0b8146617ffa origin/main REA_03_Reading_Generation_Schema.md
+0b8146617ffa a93590a3 REA_03_Reading_Generation_Schema.md
+0b8146617ffa 9cd19836 REA_03_Reading_Generation_Schema.md
+0b8146617ffa stack REA_03_Reading_Generation_Schema.md
