@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "postbuild": "node tools/qa-words-same.mjs sizes dist --no-content-yet",
+    "postbuild": "node tools/qa-words-same.mjs sizes dist",
     "lint": "eslint .",
     "datamap": "node tools/build-data-var-map.mjs",
     "datamap:engine": "node tools/qa-data-var-map-engine.mjs",
