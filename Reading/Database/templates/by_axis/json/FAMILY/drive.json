@@ -16,6 +16,7 @@
     "rel_head_fallback": "{El} is shaped by {the archetype}",
     "day_relation": {
       "label": "A day to act",
+      "tone": "acquisition",
       "narrative": "Today's {today} energy is the one your {dm} nature directs, the material your chart likes to work. Days like this reward the move more than the plan. The read is already done, so make the ask, close the open thing, and let the follow-through carry it.",
       "doThis": [
         "Make the ask — the timing favors a direct approach",
@@ -74,6 +75,11 @@
       "field": "candidates.family_noun",
       "date": "2026-12-08",
       "ruling": "Owner Q31, Q33 and Q35 (7 December 2026), B26 batch S1: the station holds the words of code.depthResolve.FAMILY_NOUN, copied from Elementum_App/src/components/reading/depthResolve.js FAMILY_NOUN. The app reads that code copy until its B26 batch switches the screen."
+    },
+    {
+      "field": "candidates.day_relation.tone",
+      "date": "2026-12-09",
+      "ruling": "Owner Q31 and Q33 (7 December 2026) and Q42 (9 December 2026), B26 batch G1 (R4): the station holds the tone tag of code.dailyGuidance.RELATIONS, copied by script from Elementum_App/src/content/dailyGuidance.js RELATIONS[].tone as it stood at commit 29903c08. The Mentor is sent it (components/dashboard/consultantPayload.js). From this batch the app reads the whole relation from the content file, the tone with it."
     }
   ]
 }

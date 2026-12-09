@@ -8,81 +8,24 @@
 // element id. Internal classifier vocabulary is never surfaced here.
 // ===================================================================
 
+import { unit } from '../readingContentLoader.js';
+
+const need = (variable, member, form = '-') => {
+  const words = unit(variable, member, form);
+  if (words == null) throw new Error(`reading content: no unit at ${variable} > ${member} > ${form}`);
+  return words;
+};
+
 // ── P4 · Day Master card ──────────────────────────────────────────
 // claim 1 is always the identity inscription (rendered from buildIdentity);
 // these supply claims 2–3 + the "how your edge is built · R+E" layer.
-export const DM_READING = {
-  '庚': {
-    claims: [
-      'Being vague feels worse to you than being wrong.',
-      'People come to you when they need the unsoftened truth.',
-    ],
-    edge: 'Yang Metal tempered by spring wood, strength that grew against resistance, not in its absence.',
-  },
-  '辛': {
-    claims: [
-      'You notice the flaw everyone else has agreed to overlook.',
-      'Precision is how you show care, even when it reads as cool.',
-    ],
-    edge: 'Yin Metal refined under pressure, an edge made keen by polishing, not by force.',
-  },
-  '甲': {
-    claims: [
-      'You would rather stand alone upright than bend to belong.',
-      'People lean on the structure you build without noticing it is yours.',
-    ],
-    edge: 'Yang Wood grown toward light, a spine that rose by reaching, season over season.',
-  },
-  '乙': {
-    claims: [
-      'You bend where others break, and arrive intact.',
-      'You find the one opening in a wall and grow through it.',
-    ],
-    edge: 'Yin Wood that wins by yielding, resilience dressed as softness.',
-  },
-  '丙': {
-    claims: [
-      'You give warmth before you are asked, and rarely count the cost.',
-      'People take their mood from you before you say a word.',
-    ],
-    edge: 'Yang Fire that gives without dimming, radiance steadied by what it warms.',
-  },
-  '丁': {
-    claims: [
-      'You keep a small, exact flame the wind has never found.',
-      'You would rather light one person truly than a crowd dimly.',
-    ],
-    edge: 'Yin Fire kept close, a focused heat that endures by staying contained.',
-  },
-  '戊': {
-    claims: [
-      'You become the ground others stand on without being asked.',
-      'When plans wobble, yours is the version everyone quietly adopts.',
-    ],
-    edge: 'Yang Earth that holds its shape, weight that becomes shelter under load.',
-  },
-  '己': {
-    claims: [
-      'You make things grow by tending, not by forcing.',
-      'People feel steadier after time with you and cannot say why.',
-    ],
-    edge: 'Yin Earth that nourishes quietly, fertile ground that asks for no credit.',
-  },
-  '壬': {
-    claims: [
-      'You see the whole current while others watch the wave.',
-      'You move around obstacles rather than through them, and still arrive first.',
-    ],
-    edge: 'Yang Water that carves by patience, force that wins by not insisting.',
-  },
-  '癸': {
-    claims: [
-      'You feel the mood shift a beat before anyone names it.',
-      'You reach people through the small, quiet door, not the loud one.',
-    ],
-    edge: 'Yin Water that finds every opening, perception that travels where pressure cannot.',
-  },
-};
+// B26 R4 (9 December 2026): the two claims (STEM.dm_claims) and the edge line (STEM.dm_mechanism) of each stem are
+// read from the content file through the loader, the stems in the order the table has always listed them.
+// ENERGY_CONTENT and DM_READING_FALLBACK below are no variables of the map (nothing imports them) and stay typed.
+export const DM_READING = Object.fromEntries(['庚', '辛', '甲', '乙', '丙', '丁', '戊', '己', '壬', '癸'].map((stem) => [stem, {
+  claims: [need('STEM.dm_claims', stem, '1'), need('STEM.dm_claims', stem, '2')],
+  edge: need('STEM.dm_mechanism', stem),
+}]));
 
 // ── P6/P7 · energy reading cards ──────────────────────────────────
 // Keyed by element (the card reads "{Element} in you …"). persona + tail
