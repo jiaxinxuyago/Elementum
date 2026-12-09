@@ -13,7 +13,7 @@ import { buildJourneyModel, buildMergedModel, buildElementScreen } from '../src/
 import { STEM_CARD_DATA } from '../src/content/index.js';
 import { resolvePositions } from '../src/components/reading/positionsResolve.js';
 import { resolveEnergyChapters } from '../src/components/reading/chaptersResolve.js';
-import { ENERGY_CHAPTER_UNITS } from '../src/content/depthChaptersEnergy.js';
+import { withUnwritten } from '../src/components/reading/stationUnits.js';
 import { resolveStars, resolveBlueprint, resolveDomainView } from '../src/components/reading/depthResolve.js';
 import { resolveDomains } from '../src/components/reading/domainsResolve.js';
 import { DOMAINS_CONTENT } from '../src/content/domains.js';
@@ -176,7 +176,7 @@ const reader = (birth, hu = false) => {
   const decs = (L, f = () => true) => L.chapters.flatMap((c) => c.decades || []).filter(f).map((d) => `${d.startAge}:${sk(d)}`).join(' ');
   const grounds = (L) => [...L.chapters.map((c) => (c.groundU ? `${c.key}:${sk(c.groundU).replace('ground.', '')}` : null)), ...L.chapters.flatMap((c) => (c.decades || []).map((d) => (d.ground ? `decade:${sk(d.ground).replace('ground.', '')}` : null)))].filter(Boolean).join(' ');
   const lands = (L) => L.years.map((y) => (y.land ? sk(y.land).replace('land.year.', '') : '-')).join(' ');
-  const without = (re, fn) => { const held = Object.entries(ENERGY_CHAPTER_UNITS).filter(([k]) => re.test(k)); for (const [k] of held) delete ENERGY_CHAPTER_UNITS[k]; try { return fn(); } finally { for (const [k, v] of held) ENERGY_CHAPTER_UNITS[k] = v; } };
+  const without = (re, fn) => withUnwritten((k) => re.test(k), fn); // B26 G2: the resolver reads the content file, so the keys are named unwritten for one call
   const kid = { year: 2012, month: 4, day: 12, hour: 9, gender: 'female' }; // aged 14, in the decade from 13
   // P-3: a reader under sixteen reads the child line for the decade they are in
   eq('LC batch 2012-04-12', 'now decade, under 16', decs(page(kid), (d) => d.tense === 'now'), '13:body · decade.grow.early.now');
@@ -203,7 +203,7 @@ const reader = (birth, hu = false) => {
   // line read before when its key is not written (the keys taken out of the content for one call).
   const page = (birth) => { const { chart, opts } = reader(birth); return resolveEnergyChapters(chart, resolvePositions(chart, false), opts); };
   const sk = (u) => (u ? u.key.replace(/^(ENERGY |TEMPLATED tpl_\w+ · )/, '') : '-');
-  const without = (re, fn) => { const held = Object.entries(ENERGY_CHAPTER_UNITS).filter(([k]) => re.test(k)); for (const [k] of held) delete ENERGY_CHAPTER_UNITS[k]; try { return fn(); } finally { for (const [k, v] of held) ENERGY_CHAPTER_UNITS[k] = v; } };
+  const without = (re, fn) => withUnwritten((k) => re.test(k), fn); // B26 G2: the resolver reads the content file, so the keys are named unwritten for one call
   const kid = { year: 2012, month: 4, day: 12, hour: 9, gender: 'female' }; // aged 14
   const golden = { year: 1995, month: 4, day: 29, hour: 18, gender: 'male' }; // aged 31
   const ys = (L) => L.years.map((y) => sk(y)).join(' ');
@@ -229,7 +229,7 @@ const reader = (birth, hu = false) => {
   // with the fallback when its key is not written (the keys taken out of the content for one call)
   const page = (birth, hu = false) => { const { chart, opts } = reader(birth, hu); return resolveEnergyChapters(chart, resolvePositions(chart, false), opts); };
   const sk = (u) => (u ? u.key.replace(/^(ENERGY |TEMPLATED tpl_\w+ · )/, '') : '-');
-  const without = (re, fn) => { const held = Object.entries(ENERGY_CHAPTER_UNITS).filter(([k]) => re.test(k)); for (const [k] of held) delete ENERGY_CHAPTER_UNITS[k]; try { return fn(); } finally { for (const [k, v] of held) ENERGY_CHAPTER_UNITS[k] = v; } };
+  const without = (re, fn) => withUnwritten((k) => re.test(k), fn); // B26 G2: the resolver reads the content file, so the keys are named unwritten for one call
   // Q4-001: from the reader's 65th year the current decade shows no Career chip, even when it began before 65
   const chips = (L) => { const d = L.chapters.flatMap((c) => c.decades).find((x) => x.tense === 'now'); return `${L.age} ${d.startAge}:${(d.favours || []).map((f) => f.domain).join(',')}`; };
   eq('LC final 1959-11-09', 'decade from 59 at 67', chips(page({ year: 1959, month: 11, day: 9, hour: 21, gender: 'female' })), '67 59:Growth,Social'); // read Career,Growth,Social (L056)
@@ -275,7 +275,7 @@ const reader = (birth, hu = false) => {
   const golden = { year: 1995, month: 4, day: 29, hour: 18, gender: 'male' }; // aged 31
   eq('DOM corrective golden', 'notes at 31', notes(golden), 'Career: From here your work moves with the rest of your life. | Health: From here your body follows the habits you keep. | Love: What you look for in love is already part of you, and it grows clearer with the years. | Mind: From here your mind follows the questions your life puts to you. | Growth: From here you grow through the choices you make, one year at a time.');
   eq('DOM corrective 1960-03-03', 'notes at 66', notes({ year: 1960, month: 3, day: 3, hour: 10, gender: 'female' }), 'Growth: From here you grow through the choices you make, one year at a time. | Love: What you look for in love holds steady through the years. | Mind: From here your mind follows the questions your life puts to you.');
-  eq('DOM corrective golden', 'notes, keys missing', notes(golden, { ...DOMAINS_CONTENT, notes: {} }).split(' | ').slice(0, 1).join(''), 'Career: Nothing in your later chapters rules your work, so your decades set its course from here.');
+  eq('DOM corrective golden', 'notes, keys missing', withUnwritten((k) => /· domain_note\./.test(k), () => notes(golden)).split(' | ').slice(0, 1).join(''), 'Career: Nothing in your later chapters rules your work, so your decades set its course from here.');
   // Domains final pass (2026-12-04), item 7: domain_note.ahead.Love is in the station and carried to the app. No chart reaches
   // it today: Love is ruled by the Day branch seat alone, which is a later seat for every reader under 48, and from 48 the
   // Love page takes love.from35 (domainsResolve.js). These pin both facts, so a change that makes the note reachable is seen.

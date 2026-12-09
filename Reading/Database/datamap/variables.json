@@ -883,11 +883,7 @@
       "source": {
         "kind": "station",
         "path": "POSITION/*.json",
-        "key": "candidates.term",
-        "also": [
-          "content/positions.js:47 positionTerm (builds the 70 names from the persona name of the god and the gate name. The app reads this code copy until its B26 batch switches the screen.)",
-          "components/reading/positionsResolve.js:59 positionTerm (the call that names each seat of the chart)"
-        ]
+        "key": "candidates.term"
       },
       "pages": [
         "guidance.domain.how",
@@ -901,7 +897,7 @@
       "flag_note": {
         "AXIS_CHANGED": "GOD_POSITION: REA_03 section 1 gives POSITION ×7. The folder POSITION holds 70 files, god by seat. The map names the compound GOD_POSITION and keeps POSITION for the seven seats (ruling 1)."
       },
-      "notes": "Built in code: {persona} at the {gate} for a stem seat, {persona} inside the {gate} for a branch seat. Slots: GOD.persona_name and code.positions.GATES. The station twin is not obsolete. B26 S4 (8 December 2026): the station, which holds the live words since B28 part 5, is the source. No station word changed. Every code place that still holds them: source.also. The app still reads the code there until the B26 batch of its screen switches it to the content file, so the words are locked in the station (read-only in the md twin, lock_base). The code before the switch: content/positions.js (positionTerm (line 47), called at components/reading/positionsResolve.js:59).",
+      "notes": "Built in code: {persona} at the {gate} for a stem seat, {persona} inside the {gate} for a branch seat. Slots: GOD.persona_name and code.positions.GATES. The station twin is not obsolete. B26 S4 (8 December 2026): the station, which holds the live words since B28 part 5, is the source. No station word changed. Every code place that still holds them: source.also. The app still reads the code there until the B26 batch of its screen switches it to the content file, so the words are locked in the station (read-only in the md twin, lock_base). The code before the switch: content/positions.js (positionTerm (line 47), called at components/reading/positionsResolve.js:59). B26 G2 (9 December 2026): positions.js, positionsResolve.js read the content file through the loader, so its 2 places have left source.also. No code place is left, so the lock is off and the words can be edited in the md twin.",
       "read": "yes",
       "reader": [
         "journey/ChaptersViews.jsx",
@@ -909,79 +905,7 @@
         "journey/JourneyStage.jsx + MergedViews.jsx",
         "reading/ReadingPillarChartScreen.jsx + ReadingPillarChartCard.jsx"
       ],
-      "switched_from_code": "B26 S4 (8 December 2026)",
-      "lock_base": {
-        "POSITION/bijian_day_branch.json · term": "c27e7c39adcf",
-        "POSITION/bijian_hour_branch.json · term": "696b720db3b3",
-        "POSITION/bijian_hour_stem.json · term": "be117086ab00",
-        "POSITION/bijian_month_branch.json · term": "d22cef411f40",
-        "POSITION/bijian_month_stem.json · term": "ae37027de729",
-        "POSITION/bijian_year_branch.json · term": "735334edf121",
-        "POSITION/bijian_year_stem.json · term": "4fba54ff6719",
-        "POSITION/jiecai_day_branch.json · term": "0dd6962e17f1",
-        "POSITION/jiecai_hour_branch.json · term": "c13d2b0a9e43",
-        "POSITION/jiecai_hour_stem.json · term": "aedd387bef8d",
-        "POSITION/jiecai_month_branch.json · term": "f17e64dee0f3",
-        "POSITION/jiecai_month_stem.json · term": "227bee13baa5",
-        "POSITION/jiecai_year_branch.json · term": "d40dafb3f98b",
-        "POSITION/jiecai_year_stem.json · term": "1a8da19db4ec",
-        "POSITION/piancai_day_branch.json · term": "72ad49401228",
-        "POSITION/piancai_hour_branch.json · term": "bd0efc855a73",
-        "POSITION/piancai_hour_stem.json · term": "bcce06a6cbb5",
-        "POSITION/piancai_month_branch.json · term": "34d4226525f9",
-        "POSITION/piancai_month_stem.json · term": "5f0082e8654a",
-        "POSITION/piancai_year_branch.json · term": "8673ece7fc6f",
-        "POSITION/piancai_year_stem.json · term": "3acb4aec2fbf",
-        "POSITION/pianyin_day_branch.json · term": "e7a11966d6d7",
-        "POSITION/pianyin_hour_branch.json · term": "91134311dd67",
-        "POSITION/pianyin_hour_stem.json · term": "ec6677b74f6d",
-        "POSITION/pianyin_month_branch.json · term": "73776e846e57",
-        "POSITION/pianyin_month_stem.json · term": "358f61293842",
-        "POSITION/pianyin_year_branch.json · term": "e0bbf14a9443",
-        "POSITION/pianyin_year_stem.json · term": "e01e79e796c3",
-        "POSITION/qisha_day_branch.json · term": "510869447d91",
-        "POSITION/qisha_hour_branch.json · term": "91e87ceb0a68",
-        "POSITION/qisha_hour_stem.json · term": "28f4f872e9b5",
-        "POSITION/qisha_month_branch.json · term": "768564fc36d4",
-        "POSITION/qisha_month_stem.json · term": "5a968360c958",
-        "POSITION/qisha_year_branch.json · term": "0f8454c68998",
-        "POSITION/qisha_year_stem.json · term": "c5330a1458db",
-        "POSITION/shangguan_day_branch.json · term": "bcfd6e4ddf7d",
-        "POSITION/shangguan_hour_branch.json · term": "6560cf047d5e",
-        "POSITION/shangguan_hour_stem.json · term": "8e4732cb0808",
-        "POSITION/shangguan_month_branch.json · term": "c77d35a6ed0a",
-        "POSITION/shangguan_month_stem.json · term": "5a8814a78c11",
-        "POSITION/shangguan_year_branch.json · term": "1142bb1bf701",
-        "POSITION/shangguan_year_stem.json · term": "73f635725cd4",
-        "POSITION/shishen_day_branch.json · term": "d0e0a71413ca",
-        "POSITION/shishen_hour_branch.json · term": "5884d6c904b2",
-        "POSITION/shishen_hour_stem.json · term": "ca6cadd5c586",
-        "POSITION/shishen_month_branch.json · term": "86a675fdd3ff",
-        "POSITION/shishen_month_stem.json · term": "8a99b7185b28",
-        "POSITION/shishen_year_branch.json · term": "0318dcb50955",
-        "POSITION/shishen_year_stem.json · term": "e400413b51ee",
-        "POSITION/zhengcai_day_branch.json · term": "352559f36f3b",
-        "POSITION/zhengcai_hour_branch.json · term": "99e787bfab49",
-        "POSITION/zhengcai_hour_stem.json · term": "56951a0cad83",
-        "POSITION/zhengcai_month_branch.json · term": "746445b27fe8",
-        "POSITION/zhengcai_month_stem.json · term": "ab7b6c30d9c6",
-        "POSITION/zhengcai_year_branch.json · term": "80406157b34b",
-        "POSITION/zhengcai_year_stem.json · term": "bf9193c4ed68",
-        "POSITION/zhengguan_day_branch.json · term": "8c096fced0f8",
-        "POSITION/zhengguan_hour_branch.json · term": "cd4477ba958d",
-        "POSITION/zhengguan_hour_stem.json · term": "b52c8bcd4ad9",
-        "POSITION/zhengguan_month_branch.json · term": "04b15a612496",
-        "POSITION/zhengguan_month_stem.json · term": "bd6b276dccf0",
-        "POSITION/zhengguan_year_branch.json · term": "7d7e4a20792f",
-        "POSITION/zhengguan_year_stem.json · term": "fd4ce64dcd2a",
-        "POSITION/zhengyin_day_branch.json · term": "39e289d46c01",
-        "POSITION/zhengyin_hour_branch.json · term": "49b755f67293",
-        "POSITION/zhengyin_hour_stem.json · term": "7935ed1a0104",
-        "POSITION/zhengyin_month_branch.json · term": "a19f7ac596ff",
-        "POSITION/zhengyin_month_stem.json · term": "1dc1e63733b9",
-        "POSITION/zhengyin_year_branch.json · term": "34b19a4b6fa9",
-        "POSITION/zhengyin_year_stem.json · term": "0a76e72a1b88"
-      }
+      "switched_from_code": "B26 S4 (8 December 2026)"
     },
     {
       "id": "POSITION.term_zh",
@@ -999,11 +923,7 @@
       "source": {
         "kind": "station",
         "path": "POSITION/*.json",
-        "key": "candidates.term_zh",
-        "also": [
-          "content/positions.js:49 positionZh (builds the 70 names from the god and SLOTS[].zh. The app reads this code copy until its B26 batch switches the screen.)",
-          "components/reading/positionsResolve.js:60 positionZh (the call that names each seat of the chart)"
-        ]
+        "key": "candidates.term_zh"
       },
       "pages": [
         "profile.chart"
@@ -1014,82 +934,10 @@
       "flag_note": {
         "AXIS_CHANGED": "GOD_POSITION: REA_03 section 1 gives POSITION ×7. The folder POSITION holds 70 files, god by seat. The map names the compound GOD_POSITION and keeps POSITION for the seven seats (ruling 1)."
       },
-      "notes": "Built in code from the god and the seat. The station twin is not obsolete. B26 S4 (8 December 2026): the station, which holds the live words since B28 part 5, is the source. No station word changed. Every code place that still holds them: source.also. The app still reads the code there until the B26 batch of its screen switches it to the content file, so the words are locked in the station (read-only in the md twin, lock_base). The code before the switch: content/positions.js (positionZh (line 49), called at components/reading/positionsResolve.js:60).",
+      "notes": "Built in code from the god and the seat. The station twin is not obsolete. B26 S4 (8 December 2026): the station, which holds the live words since B28 part 5, is the source. No station word changed. Every code place that still holds them: source.also. The app still reads the code there until the B26 batch of its screen switches it to the content file, so the words are locked in the station (read-only in the md twin, lock_base). The code before the switch: content/positions.js (positionZh (line 49), called at components/reading/positionsResolve.js:60). B26 G2 (9 December 2026): positions.js, positionsResolve.js read the content file through the loader, so its 2 places have left source.also. No code place is left, so the lock is off and the words can be edited in the md twin.",
       "read": "yes",
       "reader": [],
-      "switched_from_code": "B26 S4 (8 December 2026)",
-      "lock_base": {
-        "POSITION/bijian_day_branch.json · term_zh": "d2292b251d15",
-        "POSITION/bijian_hour_branch.json · term_zh": "b88ffd7a9d2d",
-        "POSITION/bijian_hour_stem.json · term_zh": "a746755931ab",
-        "POSITION/bijian_month_branch.json · term_zh": "8de1bfedaf0d",
-        "POSITION/bijian_month_stem.json · term_zh": "a33428f58408",
-        "POSITION/bijian_year_branch.json · term_zh": "dbe32e67bee5",
-        "POSITION/bijian_year_stem.json · term_zh": "368bc1574356",
-        "POSITION/jiecai_day_branch.json · term_zh": "059fdc8e15d9",
-        "POSITION/jiecai_hour_branch.json · term_zh": "77457cd39b47",
-        "POSITION/jiecai_hour_stem.json · term_zh": "3afda3c020ad",
-        "POSITION/jiecai_month_branch.json · term_zh": "c75b13bc49b4",
-        "POSITION/jiecai_month_stem.json · term_zh": "e3d0c8afb082",
-        "POSITION/jiecai_year_branch.json · term_zh": "ded184fab55c",
-        "POSITION/jiecai_year_stem.json · term_zh": "6a7409b06cac",
-        "POSITION/piancai_day_branch.json · term_zh": "778e1a162998",
-        "POSITION/piancai_hour_branch.json · term_zh": "f3b05fd0d0d8",
-        "POSITION/piancai_hour_stem.json · term_zh": "fbc1905feef4",
-        "POSITION/piancai_month_branch.json · term_zh": "08fc74e36d5d",
-        "POSITION/piancai_month_stem.json · term_zh": "2c4769c57706",
-        "POSITION/piancai_year_branch.json · term_zh": "6a207dcdf046",
-        "POSITION/piancai_year_stem.json · term_zh": "c4c0a0ec9947",
-        "POSITION/pianyin_day_branch.json · term_zh": "3e983f218246",
-        "POSITION/pianyin_hour_branch.json · term_zh": "d90b354610a8",
-        "POSITION/pianyin_hour_stem.json · term_zh": "d3ef10bd8cf6",
-        "POSITION/pianyin_month_branch.json · term_zh": "2f966d576235",
-        "POSITION/pianyin_month_stem.json · term_zh": "82430c2e4c6c",
-        "POSITION/pianyin_year_branch.json · term_zh": "d01c97c02d0e",
-        "POSITION/pianyin_year_stem.json · term_zh": "d46f43d81b63",
-        "POSITION/qisha_day_branch.json · term_zh": "43dc60b16535",
-        "POSITION/qisha_hour_branch.json · term_zh": "0319c585b81a",
-        "POSITION/qisha_hour_stem.json · term_zh": "51186d4c583e",
-        "POSITION/qisha_month_branch.json · term_zh": "cae35d13f320",
-        "POSITION/qisha_month_stem.json · term_zh": "46ae66184fc5",
-        "POSITION/qisha_year_branch.json · term_zh": "432e1c911595",
-        "POSITION/qisha_year_stem.json · term_zh": "ef3ab47025f1",
-        "POSITION/shangguan_day_branch.json · term_zh": "1e35d5bb9d41",
-        "POSITION/shangguan_hour_branch.json · term_zh": "227bc686beb6",
-        "POSITION/shangguan_hour_stem.json · term_zh": "cc2a0bad21b3",
-        "POSITION/shangguan_month_branch.json · term_zh": "ec00ad53fce4",
-        "POSITION/shangguan_month_stem.json · term_zh": "2edb6a32ecaa",
-        "POSITION/shangguan_year_branch.json · term_zh": "6565a09d68b3",
-        "POSITION/shangguan_year_stem.json · term_zh": "b4842899e61d",
-        "POSITION/shishen_day_branch.json · term_zh": "3f0670583d32",
-        "POSITION/shishen_hour_branch.json · term_zh": "8a4224e143bb",
-        "POSITION/shishen_hour_stem.json · term_zh": "2ef709fa85bf",
-        "POSITION/shishen_month_branch.json · term_zh": "eae023e599c2",
-        "POSITION/shishen_month_stem.json · term_zh": "233e58ac5b46",
-        "POSITION/shishen_year_branch.json · term_zh": "954254ed32d4",
-        "POSITION/shishen_year_stem.json · term_zh": "fc4ea7f9030d",
-        "POSITION/zhengcai_day_branch.json · term_zh": "face5b2698da",
-        "POSITION/zhengcai_hour_branch.json · term_zh": "cbaf9330d32f",
-        "POSITION/zhengcai_hour_stem.json · term_zh": "52f6bdee63bc",
-        "POSITION/zhengcai_month_branch.json · term_zh": "41ea12da3876",
-        "POSITION/zhengcai_month_stem.json · term_zh": "1ce2a20454dd",
-        "POSITION/zhengcai_year_branch.json · term_zh": "f4e2f4bd2fb1",
-        "POSITION/zhengcai_year_stem.json · term_zh": "c267c9787a59",
-        "POSITION/zhengguan_day_branch.json · term_zh": "dedacebbc908",
-        "POSITION/zhengguan_hour_branch.json · term_zh": "08bda2b8a976",
-        "POSITION/zhengguan_hour_stem.json · term_zh": "ed35ea89d54d",
-        "POSITION/zhengguan_month_branch.json · term_zh": "85a05a0d9c0d",
-        "POSITION/zhengguan_month_stem.json · term_zh": "c472dbc9b033",
-        "POSITION/zhengguan_year_branch.json · term_zh": "077b3e3b3a6b",
-        "POSITION/zhengguan_year_stem.json · term_zh": "a6e31c90bf68",
-        "POSITION/zhengyin_day_branch.json · term_zh": "82114c4a7f55",
-        "POSITION/zhengyin_hour_branch.json · term_zh": "71569550adcc",
-        "POSITION/zhengyin_hour_stem.json · term_zh": "fc42653b9195",
-        "POSITION/zhengyin_month_branch.json · term_zh": "19b1bceb7336",
-        "POSITION/zhengyin_month_stem.json · term_zh": "66eff1b201db",
-        "POSITION/zhengyin_year_branch.json · term_zh": "7285ede556bf",
-        "POSITION/zhengyin_year_stem.json · term_zh": "5e00fbfe44bf"
-      }
+      "switched_from_code": "B26 S4 (8 December 2026)"
     },
     {
       "id": "POSITION.slot_zh",
@@ -1107,93 +955,17 @@
       "source": {
         "kind": "station",
         "path": "POSITION/*.json",
-        "key": "candidates.slot_zh",
-        "also": [
-          "content/positions.js:37 SLOTS[].zh (the seven seat names. The app reads this code copy until its B26 batch switches the screen.)",
-          "components/reading/positionsResolve.js:55 slotZh (each seat of the chart takes slot.zh)"
-        ]
+        "key": "candidates.slot_zh"
       },
       "pages": [
         "profile.chart"
       ],
       "flags": [],
       "flag_note": {},
-      "notes": "Seven distinct values, stored once in each of the 70 seat files. Read from the code list SLOTS. The station twin is not obsolete. B26 S4 (8 December 2026): the station, which holds the live words since B28 part 5, is the source. No station word changed. Every code place that still holds them: source.also. The app still reads the code there until the B26 batch of its screen switches it to the content file, so the words are locked in the station (read-only in the md twin, lock_base). The code before the switch: content/positions.js (SLOTS (line 37)). Each of the 70 seat files holds the name of its seat, so the station holds 70 words: the map counts each one, on its seat (the member) and the god of its file (the form, GOD). The seven names are the same in the ten files of a seat.",
+      "notes": "Seven distinct values, stored once in each of the 70 seat files. Read from the code list SLOTS. The station twin is not obsolete. B26 S4 (8 December 2026): the station, which holds the live words since B28 part 5, is the source. No station word changed. Every code place that still holds them: source.also. The app still reads the code there until the B26 batch of its screen switches it to the content file, so the words are locked in the station (read-only in the md twin, lock_base). The code before the switch: content/positions.js (SLOTS (line 37)). Each of the 70 seat files holds the name of its seat, so the station holds 70 words: the map counts each one, on its seat (the member) and the god of its file (the form, GOD). The seven names are the same in the ten files of a seat. B26 G2 (9 December 2026): positions.js, positionsResolve.js read the content file through the loader, so its 2 places have left source.also. No code place is left, so the lock is off and the words can be edited in the md twin.",
       "read": "yes",
       "reader": [],
-      "switched_from_code": "B26 S4 (8 December 2026)",
-      "lock_base": {
-        "POSITION/bijian_day_branch.json · slot_zh": "dc93e99ccc07",
-        "POSITION/bijian_hour_branch.json · slot_zh": "1919531af886",
-        "POSITION/bijian_hour_stem.json · slot_zh": "c10997de2c81",
-        "POSITION/bijian_month_branch.json · slot_zh": "0bae0185350a",
-        "POSITION/bijian_month_stem.json · slot_zh": "eed4b5e76fc5",
-        "POSITION/bijian_year_branch.json · slot_zh": "4c340bca2bdb",
-        "POSITION/bijian_year_stem.json · slot_zh": "1dba9ade2417",
-        "POSITION/jiecai_day_branch.json · slot_zh": "dc93e99ccc07",
-        "POSITION/jiecai_hour_branch.json · slot_zh": "1919531af886",
-        "POSITION/jiecai_hour_stem.json · slot_zh": "c10997de2c81",
-        "POSITION/jiecai_month_branch.json · slot_zh": "0bae0185350a",
-        "POSITION/jiecai_month_stem.json · slot_zh": "eed4b5e76fc5",
-        "POSITION/jiecai_year_branch.json · slot_zh": "4c340bca2bdb",
-        "POSITION/jiecai_year_stem.json · slot_zh": "1dba9ade2417",
-        "POSITION/piancai_day_branch.json · slot_zh": "dc93e99ccc07",
-        "POSITION/piancai_hour_branch.json · slot_zh": "1919531af886",
-        "POSITION/piancai_hour_stem.json · slot_zh": "c10997de2c81",
-        "POSITION/piancai_month_branch.json · slot_zh": "0bae0185350a",
-        "POSITION/piancai_month_stem.json · slot_zh": "eed4b5e76fc5",
-        "POSITION/piancai_year_branch.json · slot_zh": "4c340bca2bdb",
-        "POSITION/piancai_year_stem.json · slot_zh": "1dba9ade2417",
-        "POSITION/pianyin_day_branch.json · slot_zh": "dc93e99ccc07",
-        "POSITION/pianyin_hour_branch.json · slot_zh": "1919531af886",
-        "POSITION/pianyin_hour_stem.json · slot_zh": "c10997de2c81",
-        "POSITION/pianyin_month_branch.json · slot_zh": "0bae0185350a",
-        "POSITION/pianyin_month_stem.json · slot_zh": "eed4b5e76fc5",
-        "POSITION/pianyin_year_branch.json · slot_zh": "4c340bca2bdb",
-        "POSITION/pianyin_year_stem.json · slot_zh": "1dba9ade2417",
-        "POSITION/qisha_day_branch.json · slot_zh": "dc93e99ccc07",
-        "POSITION/qisha_hour_branch.json · slot_zh": "1919531af886",
-        "POSITION/qisha_hour_stem.json · slot_zh": "c10997de2c81",
-        "POSITION/qisha_month_branch.json · slot_zh": "0bae0185350a",
-        "POSITION/qisha_month_stem.json · slot_zh": "eed4b5e76fc5",
-        "POSITION/qisha_year_branch.json · slot_zh": "4c340bca2bdb",
-        "POSITION/qisha_year_stem.json · slot_zh": "1dba9ade2417",
-        "POSITION/shangguan_day_branch.json · slot_zh": "dc93e99ccc07",
-        "POSITION/shangguan_hour_branch.json · slot_zh": "1919531af886",
-        "POSITION/shangguan_hour_stem.json · slot_zh": "c10997de2c81",
-        "POSITION/shangguan_month_branch.json · slot_zh": "0bae0185350a",
-        "POSITION/shangguan_month_stem.json · slot_zh": "eed4b5e76fc5",
-        "POSITION/shangguan_year_branch.json · slot_zh": "4c340bca2bdb",
-        "POSITION/shangguan_year_stem.json · slot_zh": "1dba9ade2417",
-        "POSITION/shishen_day_branch.json · slot_zh": "dc93e99ccc07",
-        "POSITION/shishen_hour_branch.json · slot_zh": "1919531af886",
-        "POSITION/shishen_hour_stem.json · slot_zh": "c10997de2c81",
-        "POSITION/shishen_month_branch.json · slot_zh": "0bae0185350a",
-        "POSITION/shishen_month_stem.json · slot_zh": "eed4b5e76fc5",
-        "POSITION/shishen_year_branch.json · slot_zh": "4c340bca2bdb",
-        "POSITION/shishen_year_stem.json · slot_zh": "1dba9ade2417",
-        "POSITION/zhengcai_day_branch.json · slot_zh": "dc93e99ccc07",
-        "POSITION/zhengcai_hour_branch.json · slot_zh": "1919531af886",
-        "POSITION/zhengcai_hour_stem.json · slot_zh": "c10997de2c81",
-        "POSITION/zhengcai_month_branch.json · slot_zh": "0bae0185350a",
-        "POSITION/zhengcai_month_stem.json · slot_zh": "eed4b5e76fc5",
-        "POSITION/zhengcai_year_branch.json · slot_zh": "4c340bca2bdb",
-        "POSITION/zhengcai_year_stem.json · slot_zh": "1dba9ade2417",
-        "POSITION/zhengguan_day_branch.json · slot_zh": "dc93e99ccc07",
-        "POSITION/zhengguan_hour_branch.json · slot_zh": "1919531af886",
-        "POSITION/zhengguan_hour_stem.json · slot_zh": "c10997de2c81",
-        "POSITION/zhengguan_month_branch.json · slot_zh": "0bae0185350a",
-        "POSITION/zhengguan_month_stem.json · slot_zh": "eed4b5e76fc5",
-        "POSITION/zhengguan_year_branch.json · slot_zh": "4c340bca2bdb",
-        "POSITION/zhengguan_year_stem.json · slot_zh": "1dba9ade2417",
-        "POSITION/zhengyin_day_branch.json · slot_zh": "dc93e99ccc07",
-        "POSITION/zhengyin_hour_branch.json · slot_zh": "1919531af886",
-        "POSITION/zhengyin_hour_stem.json · slot_zh": "c10997de2c81",
-        "POSITION/zhengyin_month_branch.json · slot_zh": "0bae0185350a",
-        "POSITION/zhengyin_month_stem.json · slot_zh": "eed4b5e76fc5",
-        "POSITION/zhengyin_year_branch.json · slot_zh": "4c340bca2bdb",
-        "POSITION/zhengyin_year_stem.json · slot_zh": "1dba9ade2417"
-      }
+      "switched_from_code": "B26 S4 (8 December 2026)"
     },
     {
       "id": "POSITION.domains",
@@ -3273,10 +3045,7 @@
       "source": {
         "kind": "station",
         "path": "FAMILY/*.json",
-        "key": "candidates.rel_head_fallback",
-        "also": [
-          "components/journey/journeyData.js:949 REL_HEAD_FALLBACK (read at line 973. The app reads this code copy until its B26 batch switches the screen.)"
-        ]
+        "key": "candidates.rel_head_fallback"
       },
       "pages": [],
       "flags": [
@@ -3285,15 +3054,8 @@
       "flag_note": {
         "AXIS_CHANGED": "FAMILY: REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces. The code keys them five ways (K2_FUNCTIONS, FAMILY_FN, RELATION_LABELS, FN_OF_FAMILY, the chartDepth FAMILY map) and every page of the new design draws them as the five functions."
       },
-      "notes": "Five patterns, one a tie of the energy to the Day Master. Slots: the element name and the archetype name. Dormant: it cannot show today and nobody needs to write for it. It waits behind ELEMENT_PAIR.head and ELEMENT_PAIR.head_yin: all 25 pairs have both.",
-      "added_by": "merge",
-      "lock_base": {
-        "FAMILY/core.json · rel_head_fallback": "fb5973d47dca",
-        "FAMILY/drive.json · rel_head_fallback": "393e58927f3b",
-        "FAMILY/duty.json · rel_head_fallback": "aefb9f6ee579",
-        "FAMILY/root.json · rel_head_fallback": "96fa6c56545f",
-        "FAMILY/voice.json · rel_head_fallback": "62ce1317bfe0"
-      }
+      "notes": "Five patterns, one a tie of the energy to the Day Master. Slots: the element name and the archetype name. Dormant: it cannot show today and nobody needs to write for it. It waits behind ELEMENT_PAIR.head and ELEMENT_PAIR.head_yin: all 25 pairs have both. B26 G2 (9 December 2026): journeyData.js reads the content file through the loader, so its place has left source.also. No code place is left, so the lock is off and the words can be edited in the md twin.",
+      "added_by": "merge"
     },
     {
       "id": "tpl_depth · GOD · missing",
@@ -9759,13 +9521,6 @@
         "path": "TEMPLATED/tpl_journey.json",
         "key": "candidates.words_sheet",
         "also": [
-          "components/journey/journeyData.js:260 W_CORE (buildGlossary: core. The app reads this code copy until its B26 batch switches the screen.)",
-          "components/journey/journeyData.js:263 W_CAT (buildGlossary: cat, the word Grow)",
-          "components/journey/journeyData.js:264 W_FRIC (buildGlossary: fric, the word Release)",
-          "components/journey/journeyData.js:270 (condGlossaryBody: cond, the Channel clause)",
-          "components/journey/journeyData.js:272 (condGlossaryBody: cond, the Refill clause)",
-          "components/journey/journeyData.js:273 (condGlossaryBody: cond_balanced)",
-          "components/journey/journeyData.js:274 (condGlossaryBody: cond and cond_balanced, the definition line and the clause joined by a space)",
           "components/journey/JourneyStage.jsx:148 DEPTH_WORDS (seat, gate, decade, star, shown with the depth sections)"
         ]
       },
@@ -9778,7 +9533,7 @@
       "flag_note": {
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
-      "notes": "Eight entries: Core, the condition, Grow, Release, Seat, Gate, Decade, Star. The condition entry prints CONDITION.defline and, for Balanced, CONDITION.fold_verdict. B26 S5 (8 December 2026): the words moved into the new station file TEMPLATED/tpl_journey.json, key candidates.words_sheet, read from the code: 9 units (core, cond, cond_balanced, cat, fric, seat, gate, decade, star). The map counted 8: the station holds every form the code types, so 9. The app still reads its code copy until the B26 batch of its file switches the screen: every code place that still holds the words is under source.also, and the words are locked in the md until then. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/journey/journeyData.js (buildGlossary (lines 260 to 283)).",
+      "notes": "Eight entries: Core, the condition, Grow, Release, Seat, Gate, Decade, Star. The condition entry prints CONDITION.defline and, for Balanced, CONDITION.fold_verdict. B26 S5 (8 December 2026): the words moved into the new station file TEMPLATED/tpl_journey.json, key candidates.words_sheet, read from the code: 9 units (core, cond, cond_balanced, cat, fric, seat, gate, decade, star). The map counted 8: the station holds every form the code types, so 9. The app still reads its code copy until the B26 batch of its file switches the screen: every code place that still holds the words is under source.also, and the words are locked in the md until then. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/journey/journeyData.js (buildGlossary (lines 260 to 283)). B26 G2 (9 December 2026): journeyData.js reads the content file through the loader, so its 7 places have left source.also. Code places in other files are left, so the lock stays until their batches switch them.",
       "lock_base": {
         "TEMPLATED/tpl_journey.json · words_sheet.cat": "4ed681eb471a",
         "TEMPLATED/tpl_journey.json · words_sheet.cond": "d21d14114c5a",
@@ -9808,27 +9563,12 @@
       "source": {
         "kind": "station",
         "path": "GOD/*.json",
-        "key": "candidates.gloss",
-        "also": [
-          "components/reading/depthResolve.js:43 GLOSS (The app reads this code copy until its B26 batch switches the screen.)"
-        ]
+        "key": "candidates.gloss"
       },
       "pages": [],
       "flags": [],
       "flag_note": {},
-      "notes": "Ten glosses. Read by the draft lines of the resolvers and by the labels of Domains and the Blueprint. Dormant: it cannot show today and nobody needs to write for it. It waits behind the units of tpl_depth and tpl_domains: each use sits in the draft line of a unit that is written (depthResolve.js:232, 280, 298, 299, 387).",
-      "lock_base": {
-        "GOD/bijian.json · gloss": "ec5a6b27a554",
-        "GOD/jiecai.json · gloss": "4db5131a6c97",
-        "GOD/piancai.json · gloss": "4934bc7bf7bf",
-        "GOD/pianyin.json · gloss": "bd2aed8bf51c",
-        "GOD/qisha.json · gloss": "d785639f5d6a",
-        "GOD/shangguan.json · gloss": "c68ff1223f6a",
-        "GOD/shishen.json · gloss": "2d27703ed06c",
-        "GOD/zhengcai.json · gloss": "68c9a8063a00",
-        "GOD/zhengguan.json · gloss": "aae813e71576",
-        "GOD/zhengyin.json · gloss": "d0da53527eec"
-      }
+      "notes": "Ten glosses. Read by the draft lines of the resolvers and by the labels of Domains and the Blueprint. Dormant: it cannot show today and nobody needs to write for it. It waits behind the units of tpl_depth and tpl_domains: each use sits in the draft line of a unit that is written (depthResolve.js:232, 280, 298, 299, 387). B26 G2 (9 December 2026): depthResolve.js reads the content file through the loader, so its place has left source.also. No code place is left, so the lock is off and the words can be edited in the md twin."
     },
     {
       "id": "code.depthResolve.STAR_GLOSS",
@@ -9847,37 +9587,13 @@
       "source": {
         "kind": "station",
         "path": "00_NAMED/STAR/stars.json",
-        "key": "candidates.gloss",
-        "also": [
-          "components/reading/depthResolve.js:44 STAR_GLOSS (the draft lines of a star unit. The app reads this code copy until its B26 batch switches the screen.)"
-        ]
+        "key": "candidates.gloss"
       },
       "pages": [],
       "flags": [],
       "flag_note": {},
-      "notes": "Nineteen glosses, read only as the draft that stands in for a star unit that is not written (depthResolve.js:126, 131, 153, 173). Dormant: it cannot show today and nobody needs to write for it. It waits behind tpl_stars · STAR · line, reading and arriving: all are written, so no draft line shows. B26 S6 (8 December 2026): the words moved into the station file beside the card of STAR (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/reading/depthResolve.js, STAR_GLOSS (line 44).",
-      "added_by": "merge",
-      "lock_base": {
-        "00_NAMED/STAR/stars.json · gloss.guasu": "4f47b36639d1",
-        "00_NAMED/STAR/stars.json · gloss.guchen": "d79496abef54",
-        "00_NAMED/STAR/stars.json · gloss.hongluan": "99a4cbfa84b2",
-        "00_NAMED/STAR/stars.json · gloss.huagai": "adbf7519a3eb",
-        "00_NAMED/STAR/stars.json · gloss.jiangxing": "ba12d7b90d40",
-        "00_NAMED/STAR/stars.json · gloss.jiesha": "db304705eed9",
-        "00_NAMED/STAR/stars.json · gloss.jinyu": "87a90226a218",
-        "00_NAMED/STAR/stars.json · gloss.kongwang": "197f15d3e0df",
-        "00_NAMED/STAR/stars.json · gloss.kuigang": "780684844f36",
-        "00_NAMED/STAR/stars.json · gloss.lu": "e74158317919",
-        "00_NAMED/STAR/stars.json · gloss.taohua": "7371f66a0856",
-        "00_NAMED/STAR/stars.json · gloss.tiande": "48dfa4e6ecaf",
-        "00_NAMED/STAR/stars.json · gloss.tianxi": "bb8366c07de4",
-        "00_NAMED/STAR/stars.json · gloss.tianyi": "8db62b9493bd",
-        "00_NAMED/STAR/stars.json · gloss.wangshen": "661e6cd6caab",
-        "00_NAMED/STAR/stars.json · gloss.wenchang": "e681f4c549b6",
-        "00_NAMED/STAR/stars.json · gloss.yangren": "83963a9f07a3",
-        "00_NAMED/STAR/stars.json · gloss.yima": "55b556d40225",
-        "00_NAMED/STAR/stars.json · gloss.yuede": "87dd53b853a1"
-      }
+      "notes": "Nineteen glosses, read only as the draft that stands in for a star unit that is not written (depthResolve.js:126, 131, 153, 173). Dormant: it cannot show today and nobody needs to write for it. It waits behind tpl_stars · STAR · line, reading and arriving: all are written, so no draft line shows. B26 S6 (8 December 2026): the words moved into the station file beside the card of STAR (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/reading/depthResolve.js, STAR_GLOSS (line 44). B26 G2 (9 December 2026): depthResolve.js reads the content file through the loader, so its place has left source.also. No code place is left, so the lock is off and the words can be edited in the md twin.",
+      "added_by": "merge"
     },
     {
       "id": "code.dayMetrics.STAGE_EN",
@@ -10141,8 +9857,7 @@
         "path": "00_NAMED/LIFT/lifts.json",
         "key": "candidates.word",
         "also": [
-          "components/dashboard/almanac/almanacResolve.js:35 LIFT_WORD (The app reads this code copy until its B26 batch switches the screen.)",
-          "components/reading/chaptersResolve.js:30 LIFT_WORD (the same five words, read by Life Chapters)"
+          "components/dashboard/almanac/almanacResolve.js:35 LIFT_WORD (The app reads this code copy until its B26 batch switches the screen.)"
         ]
       },
       "pages": [
@@ -10160,7 +9875,7 @@
       "flag_note": {
         "SPECIAL_FAMILY": "LIFT: A computed outcome of a period read against the chart."
       },
-      "notes": "chaptersResolve.js holds the same five words. The five words are typed in two files. B26 S6 (8 December 2026): the words moved into the station file beside the card of LIFT (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/dashboard/almanac/almanacResolve.js, LIFT_WORD.",
+      "notes": "chaptersResolve.js holds the same five words. The five words are typed in two files. B26 S6 (8 December 2026): the words moved into the station file beside the card of LIFT (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/dashboard/almanac/almanacResolve.js, LIFT_WORD. B26 G2 (9 December 2026): chaptersResolve.js reads the content file through the loader, so its place has left source.also. Code places in other files are left, so the lock stays until their batches switch them.",
       "lock_base": {
         "00_NAMED/LIFT/lifts.json · word.Even": "8c29bf34483d",
         "00_NAMED/LIFT/lifts.json · word[\"Leans against you\"]": "e8d12e68ca89",
@@ -10344,8 +10059,7 @@
           "engine/depth/stars.js:27 STARS (en and zh of 17 stars. The app reads this code copy until its B26 batch switches the screen.)",
           "engine/depth/stars.js:66 DAY_PILLAR_STARS (kuigang)",
           "engine/depth/stars.js:104 kongwang (starsOf: the zh and en of the Empty Seat typed again where the engine builds the star of a chart)",
-          "engine/depth/stars.js:115 kongwang (arrivingStars: the zh and en of the Empty Seat typed again where the engine builds an arriving star)",
-          "components/reading/depthResolve.js:53 STAR_NAME (kongwang, the Void)"
+          "engine/depth/stars.js:115 kongwang (arrivingStars: the zh and en of the Empty Seat typed again where the engine builds an arriving star)"
         ]
       },
       "pages": [
@@ -10359,7 +10073,7 @@
       ],
       "flags": [],
       "flag_note": {},
-      "notes": "B26 S6 (8 December 2026): the words moved into the station file beside the card of STAR (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: engine/depth/stars.js, STARS[].en, STARS[].zh, DAY_PILLAR_STARS, and STAR_NAME in depthResolve.js. R3 mend (8 December 2026): engine/depth/stars.js:104 and 115 added to source.also, the Empty Seat typed again where the engine builds the star.",
+      "notes": "B26 S6 (8 December 2026): the words moved into the station file beside the card of STAR (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: engine/depth/stars.js, STARS[].en, STARS[].zh, DAY_PILLAR_STARS, and STAR_NAME in depthResolve.js. R3 mend (8 December 2026): engine/depth/stars.js:104 and 115 added to source.also, the Empty Seat typed again where the engine builds the star. B26 G2 (9 December 2026): depthResolve.js reads the content file through the loader, so its place has left source.also. Code places in other files are left, so the lock stays until their batches switch them.",
       "lock_base": {
         "00_NAMED/STAR/stars.json · name.guasu.en": "8d98faf8f6d0",
         "00_NAMED/STAR/stars.json · name.guasu.zh": "9e41246775a0",
@@ -10419,21 +10133,14 @@
         "path": "00_NAMED/GATE/gates.json",
         "key": "candidates.gate",
         "also": [
-          "content/positions.js:12 GATES (name. The app reads this code copy until its B26 batch switches the screen.)",
           "engine/depth/chartDepth.js:25 GATE_OF (name, the same four words)",
-          "components/reading/chaptersResolve.js:27 GATE_NAME (name, the same four words)",
           "components/journey/DomainsViews.jsx:23 GATE_NAME (name, the same four words)",
-          "content/positions.js:18 CHAPTERS (chapter)",
-          "components/reading/chaptersResolve.js:26 CHAPTER (chapter_short)",
-          "components/reading/depthResolve.js:34 CHAPTER (chapter_short, the same four words)",
           "components/journey/DepthViews.jsx:26 GATE_NAME (chapter_word)",
           "components/journey/GuidanceHub.jsx:47 (chapter_word, the same four words in the strip of the four chapters)",
           "components/journey/GuidanceHub.jsx:40 (chapter_word, the four words in the regular expression that reads the word out of a chapter name, and Rising when the name holds none)",
           "components/journey/ChaptersViews.jsx:145 (chapter_word, the four words in the regular expression that reads the word out of a chapter name)",
           "components/journey/ChaptersViews.jsx:208 (chapter_word, the four words in the regular expression that reads the word out of a chapter name)",
           "engine/almanac/index.js:32 GATE_LIFE (life)",
-          "components/reading/depthResolve.js:54 GATE_LIFE (life_draft)",
-          "components/reading/domainsResolve.js:45 GATE_SPAN (age_span)",
           "components/journey/DepthViews.jsx:27 GATE_AGES (age_span_dash)",
           "components/journey/DepthViews.jsx:29 GATE_AGES_WORDED (age_span_worded)",
           "components/journey/ChaptersViews.jsx:211 AGE_SPAN (age_span_head)"
@@ -10465,7 +10172,7 @@
       ],
       "flags": [],
       "flag_note": {},
-      "notes": "Four forms a gate: gate name, chapter name, part of life, age span. The age span is typed in four spellings and the chapter name in three files. B26 S7 (8 December 2026): the words moved into the station file beside the card of GATE (owner Q34), read from the code by script, never retyped. Forms 10 (PART), units 40 (the map counted forms 4, units 16): each spelling the code types is a unit of its own. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: content/positions.js, GATES, CHAPTERS, and GATE_LIFE in engine/almanac/index.js.",
+      "notes": "Four forms a gate: gate name, chapter name, part of life, age span. The age span is typed in four spellings and the chapter name in three files. B26 S7 (8 December 2026): the words moved into the station file beside the card of GATE (owner Q34), read from the code by script, never retyped. Forms 10 (PART), units 40 (the map counted forms 4, units 16): each spelling the code types is a unit of its own. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: content/positions.js, GATES, CHAPTERS, and GATE_LIFE in engine/almanac/index.js. B26 G2 (9 December 2026): positions.js, chaptersResolve.js, depthResolve.js, domainsResolve.js read the content file through the loader, so its 7 places have left source.also. Code places in other files are left, so the lock stays until their batches switch them.",
       "lock_base": {
         "00_NAMED/GATE/gates.json · gate.day.age_span": "be104af6b5fa",
         "00_NAMED/GATE/gates.json · gate.day.age_span_dash": "dc3a0aac3a39",
@@ -10525,10 +10232,7 @@
       "source": {
         "kind": "station",
         "path": "TEMPLATED/tpl_depth.json",
-        "key": "candidates.stars_claim",
-        "also": [
-          "components/reading/depthResolve.js resolveStars claim (labelled \"TEMPLATED tpl_depth · stars.claim\")"
-        ]
+        "key": "candidates.stars_claim"
       },
       "pages": [
         "guidance.chapters.chapter",
@@ -10544,13 +10248,7 @@
       "flag_note": {
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
-      "notes": "Station since 2026-12-08 (B26 S2): TEMPLATED/tpl_depth.json candidates.stars_claim. Four whole sentences: one guest or many, with or without the helper clause. {Count} is the number word. The app builds the same words in code (source.also) until batch R8 of B26 reads them from the content file. Main run: drawn for every chart.",
-      "lock_base": {
-        "TEMPLATED/tpl_depth.json · stars_claim.many": "e1edd2033b5c",
-        "TEMPLATED/tpl_depth.json · stars_claim.many_helper": "d45e67b0b3a1",
-        "TEMPLATED/tpl_depth.json · stars_claim.single": "757edbdd18d1",
-        "TEMPLATED/tpl_depth.json · stars_claim.single_helper": "376e72c534b9"
-      }
+      "notes": "Station since 2026-12-08 (B26 S2): TEMPLATED/tpl_depth.json candidates.stars_claim. Four whole sentences: one guest or many, with or without the helper clause. {Count} is the number word. The app builds the same words in code (source.also) until batch R8 of B26 reads them from the content file. Main run: drawn for every chart. B26 G2 (9 December 2026): depthResolve.js reads the content file through the loader, so its place has left source.also. No code place is left, so the lock is off and the words can be edited in the md twin."
     },
     {
       "id": "code.chaptersResolve.claim",
@@ -10568,10 +10266,7 @@
       "source": {
         "kind": "station",
         "path": "TEMPLATED/tpl_chapters.json",
-        "key": "candidates.claim",
-        "also": [
-          "components/reading/chaptersResolve.js resolveEnergyChapters claim (labelled \"TEMPLATED tpl_chapters · claim\")"
-        ]
+        "key": "candidates.claim"
       },
       "pages": [
         "guidance.chapters.open"
@@ -10582,13 +10277,7 @@
       "flag_note": {
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
-      "notes": "Station since 2026-12-08 (B26 S2): TEMPLATED/tpl_chapters.json candidates.claim. Four whole sentences: with or without the chapter's energy ({el}) and the decade you are in ({decade_el}, {an} its article). The app builds the same words in code (source.also) until batch R9 of B26 reads them from the content file. Main run: drawn for every chart.",
-      "lock_base": {
-        "TEMPLATED/tpl_chapters.json · claim.carrying": "e39e6ee63b5d",
-        "TEMPLATED/tpl_chapters.json · claim.carrying_decade": "dd39837a7484",
-        "TEMPLATED/tpl_chapters.json · claim.decade": "c8abc894028b",
-        "TEMPLATED/tpl_chapters.json · claim.plain": "9c3bba936206"
-      }
+      "notes": "Station since 2026-12-08 (B26 S2): TEMPLATED/tpl_chapters.json candidates.claim. Four whole sentences: with or without the chapter's energy ({el}) and the decade you are in ({decade_el}, {an} its article). The app builds the same words in code (source.also) until batch R9 of B26 reads them from the content file. Main run: drawn for every chart. B26 G2 (9 December 2026): chaptersResolve.js reads the content file through the loader, so its place has left source.also. No code place is left, so the lock is off and the words can be edited in the md twin."
     },
     {
       "id": "code.dailyGuidance.RELATIONS",
@@ -10977,15 +10666,6 @@
           "components/journey/WheelMotion.jsx:183 (word: Release)",
           "components/journey/WheelMotion.jsx:185 (word: Keep)",
           "components/journey/WheelMotion.jsx:186 (word: Grow)",
-          "components/journey/journeyData.js:280 (word: Grow)",
-          "components/journey/journeyData.js:281 (word: Release)",
-          "components/journey/journeyData.js:510 (word: Release)",
-          "components/journey/journeyData.js:511 (word: Grow)",
-          "components/journey/journeyData.js:512 (word: Grow)",
-          "components/journey/journeyData.js:853 (button: Release it with a full stop, the line of an energy in characterLine. The energy page prints it)",
-          "components/journey/journeyData.js:854 (button: Grow it with a full stop, the line of an energy in characterLine. The energy page prints it)",
-          "components/journey/journeyData.js:859 (button: Release it with a full stop, the line of an energy in characterLine. The energy page prints it)",
-          "components/journey/journeyData.js:860 (button: Grow it with a full stop, the line of an energy in characterLine. The energy page prints it)",
           "components/reading/ReadingDayMasterCard.jsx:27 (word: Release)",
           "components/reading/ReadingDayMasterCard.jsx:28 (word: Grow)",
           "components/reading/ReadingDayMasterCard.jsx:140 (word: Grow)",
@@ -11002,7 +10682,7 @@
       ],
       "flags": [],
       "flag_note": {},
-      "notes": "One id for the role word wherever a page prints it. The mark beside it is icon.ar and the outcome is metric.role.pole. The three words are typed in three files. B26 S7 (8 December 2026): the words moved into the station file beside the card of POLE (owner Q34), read from the code by script, never retyped. Forms 2 (PART), units 6 (the map counted forms 1, units 3): each spelling the code types is a unit of its own. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/journey/MergedViews.jsx, pillOf. Round 4 check (9 December 2026): four more places listed, the button words with a full stop in characterLine of journeyData.js.",
+      "notes": "One id for the role word wherever a page prints it. The mark beside it is icon.ar and the outcome is metric.role.pole. The three words are typed in three files. B26 S7 (8 December 2026): the words moved into the station file beside the card of POLE (owner Q34), read from the code by script, never retyped. Forms 2 (PART), units 6 (the map counted forms 1, units 3): each spelling the code types is a unit of its own. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/journey/MergedViews.jsx, pillOf. Round 4 check (9 December 2026): four more places listed, the button words with a full stop in characterLine of journeyData.js. B26 G2 (9 December 2026): journeyData.js reads the content file through the loader, so its 9 places have left source.also. Code places in other files are left, so the lock stays until their batches switch them.",
       "proof": "MergedViews.jsx:227 pillOf gives Release (pole friction), Grow (pole catalyst) or Keep (a Balanced chart), with \"it\" added on a button. WheelMotion.jsx:69 VERB holds the same three words for the wheel, and JourneyStage.jsx:515 to 518 writes them on the result pill.",
       "proposed_by": "2P1",
       "lock_base": {
@@ -11032,7 +10712,6 @@
         "path": "ELEMENT/*.json",
         "key": "candidates.han",
         "also": [
-          "components/journey/journeyData.js:30 EL_HZ (The app reads this code copy until its B26 batch switches the screen.)",
           "components/journey/EnergyJourney.jsx:25 HAN",
           "components/journey/RunSequence.jsx:73 HAN"
         ]
@@ -11043,7 +10722,7 @@
       ],
       "flags": [],
       "flag_note": {},
-      "notes": "One id for the character of an element wherever a page prints it. The five characters are typed in three tables. The two pages that draw them read their own copies (HAN), not this table.",
+      "notes": "One id for the character of an element wherever a page prints it. The five characters are typed in three tables. The two pages that draw them read their own copies (HAN), not this table. B26 G2 (9 December 2026): journeyData.js reads the content file through the loader, so its place has left source.also. Code places in other files are left, so the lock stays until their batches switch them.",
       "proof": "journeyData.js:30 EL_HZ holds the five characters. RunSequence.jsx:73 HAN holds the same five and prints one beside the core energy's name (line 190).",
       "proposed_by": "2P1",
       "lock_base": {
@@ -11259,10 +10938,7 @@
       "source": {
         "kind": "station",
         "path": "TEMPLATED/tpl_journey.json",
-        "key": "candidates.mech_title",
-        "also": [
-          "components/journey/journeyData.js:658 mechTitle (buildElementScreen: core, other. The app reads this code copy until its B26 batch switches the screen.)"
-        ]
+        "key": "candidates.mech_title"
       },
       "pages": [
         "reading.energy.own.why"
@@ -11273,13 +10949,9 @@
       "flag_note": {
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
-      "notes": "Two forms: the core, and any other energy. Slots: an element name and a function name. B26 S5 (8 December 2026): the words moved into the new station file TEMPLATED/tpl_journey.json, key candidates.mech_title, read from the code: 2 units (core, other). The app still reads its code copy until the B26 batch of its file switches the screen: every code place that still holds the words is under source.also, and the words are locked in the md until then. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/journey/journeyData.js (buildElementScreen · mechTitle (line 657)).",
+      "notes": "Two forms: the core, and any other energy. Slots: an element name and a function name. B26 S5 (8 December 2026): the words moved into the new station file TEMPLATED/tpl_journey.json, key candidates.mech_title, read from the code: 2 units (core, other). The app still reads its code copy until the B26 batch of its file switches the screen: every code place that still holds the words is under source.also, and the words are locked in the md until then. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/journey/journeyData.js (buildElementScreen · mechTitle (line 657)). B26 G2 (9 December 2026): journeyData.js reads the content file through the loader, so its place has left source.also. No code place is left, so the lock is off and the words can be edited in the md twin.",
       "proof": "journeyData.js:657: mechTitle: r.isCore ? 'The energy that is you' : `Why ${r.name} is your ${fnLabel}`.",
-      "proposed_by": "2P1",
-      "lock_base": {
-        "TEMPLATED/tpl_journey.json · mech_title.core": "a563e0455a0f",
-        "TEMPLATED/tpl_journey.json · mech_title.other": "2dbd27b9aa62"
-      }
+      "proposed_by": "2P1"
     },
     {
       "id": "code.V5Views.AcrossChart",
@@ -11459,8 +11131,6 @@
         "path": "ELEMENT/*.json",
         "key": "candidates.name",
         "also": [
-          "contract/archetypeSchema.js:52 ELEMENTS (the five names are keys of the contract and the engine, which keep them. Owner Q35: the station holds the words. The app reads this code copy until its B26 batch switches the screen.)",
-          "components/journey/journeyData.js:29 EL_NAME (what the reading pages print)",
           "engine/calculator.js:32 STEM_ELEM (what the Almanac reads)"
         ]
       },
@@ -11531,9 +11201,12 @@
       ],
       "flags": [],
       "flag_note": {},
-      "notes": "One id for the name of an element wherever a page prints it. Builder 1 binds the same id. The same five words are spelled in several files (journeyData.js EL_NAME, BlueprintFigures.jsx NAME, depthResolve.js STEM_EL). The five names are held in three tables.",
+      "notes": "One id for the name of an element wherever a page prints it. Builder 1 binds the same id. The same five words are spelled in several files (journeyData.js EL_NAME, BlueprintFigures.jsx NAME, depthResolve.js STEM_EL). The five names are held in three tables. B26 G2 (9 December 2026): journeyData.js reads the content file through the loader, so its place has left source.also. B26 G2 (9 December 2026): the list in contract/archetypeSchema.js is a list of keys that no screen prints, so its place moved from source.also to engine_keys (owner Q35), and the file is unchanged. Code places in other files are left, so the lock stays until their batches switch them.",
       "proof": "contract/archetypeSchema.js:52 ELEMENTS and engine/almanac/index.js:28 ELEMENTS hold the five names. BlueprintFigures.jsx:23 NAME prints them under the share figure. The chart carries the same words as the keys of chart.elements.",
       "proposed_by": "2P2",
+      "engine_keys": [
+        "contract/archetypeSchema.js:52 ELEMENTS (the list of the five names in the contract of the archetype fields. A key of the contract, printed by no screen from here. By owner Q35 it stays in code.)"
+      ],
       "lock_base": {
         "ELEMENT/earth.json · name": "b7c9b5ccd3e3",
         "ELEMENT/fire.json · name": "c141faa80e43",
@@ -11560,7 +11233,6 @@
         "path": "00_NAMED/DOMAIN/domains.json",
         "key": "candidates.name",
         "also": [
-          "content/positions.js:32 DOMAIN_TAXONOMY (the eight names. The app reads this code copy until its B26 batch switches the screen.)",
           "engine/almanac/index.js:29 DOMAINS (the same eight names, what the Almanac reads)",
           "components/journey/EnergyJourney.jsx:137 ALL (the same eight names, the list the energy page prints its row of domains from)"
         ]
@@ -11590,7 +11262,7 @@
       "flag_note": {
         "AXIS_CHANGED": "DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D)."
       },
-      "notes": "The eight names are held in two tables. B26 S7 (8 December 2026): the words moved into the station file beside the card of DOMAIN (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: content/positions.js, DOMAIN_TAXONOMY.",
+      "notes": "The eight names are held in two tables. B26 S7 (8 December 2026): the words moved into the station file beside the card of DOMAIN (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: content/positions.js, DOMAIN_TAXONOMY. B26 G2 (9 December 2026): positions.js reads the content file through the loader, so its place has left source.also. Code places in other files are left, so the lock stays until their batches switch them.",
       "proof": "content/positions.js:32 DOMAIN_TAXONOMY and engine/almanac/index.js:29 DOMAINS hold the eight names. A domain page prints page.domain, which is one of them (domainsResolve.js resolveDomains).",
       "proposed_by": "2P2",
       "lock_base": {
@@ -11620,24 +11292,16 @@
       "source": {
         "kind": "station",
         "path": "00_NAMED/STRUCTURE_STATUS/structure_status.json",
-        "key": "candidates.label",
-        "also": [
-          "components/reading/depthResolve.js:240 statusLabel (the three words. The app reads this code copy until its B26 batch switches the screen.)"
-        ]
+        "key": "candidates.label"
       },
       "pages": [
         "guidance.blueprint.structure"
       ],
       "flags": [],
       "flag_note": {},
-      "notes": "B26 S7 (8 December 2026): the words moved into the station file beside the card of STRUCTURE_STATUS (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/reading/depthResolve.js, resolveBlueprint · statusLabel.",
+      "notes": "B26 S7 (8 December 2026): the words moved into the station file beside the card of STRUCTURE_STATUS (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/reading/depthResolve.js, resolveBlueprint · statusLabel. B26 G2 (9 December 2026): depthResolve.js reads the content file through the loader, so its place has left source.also. No code place is left, so the lock is off and the words can be edited in the md twin.",
       "proof": "depthResolve.js:239: { formed: \"Formed.\", strained: \"Formed, under strain.\", broken: \"Broken.\" }[s.status]. Drawn in bold before the state note at DepthViews.jsx:504.",
-      "proposed_by": "2P2",
-      "lock_base": {
-        "00_NAMED/STRUCTURE_STATUS/structure_status.json · label.broken": "a4425fe442ae",
-        "00_NAMED/STRUCTURE_STATUS/structure_status.json · label.formed": "066723426723",
-        "00_NAMED/STRUCTURE_STATUS/structure_status.json · label.strained": "0e62ce408a5a"
-      }
+      "proposed_by": "2P2"
     },
     {
       "id": "code.depthResolve.rescue_label",
@@ -11655,10 +11319,7 @@
       "source": {
         "kind": "station",
         "path": "TEMPLATED/tpl_depth.json",
-        "key": "candidates.rescue_label",
-        "also": [
-          "components/reading/depthResolve.js resolveBlueprint rescue.label"
-        ]
+        "key": "candidates.rescue_label"
       },
       "pages": [
         "guidance.blueprint.structure"
@@ -11669,13 +11330,9 @@
       "flag_note": {
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
-      "notes": "Station since 2026-12-08 (B26 S2): TEMPLATED/tpl_depth.json candidates.rescue_label. Two forms: the label alone, and the words of one decade that brings the protection ({god} is the persona). The code joins the label and each decade with a middle dot. The app builds the same words in code (source.also) until batch R8 of B26 reads them from the content file.",
+      "notes": "Station since 2026-12-08 (B26 S2): TEMPLATED/tpl_depth.json candidates.rescue_label. Two forms: the label alone, and the words of one decade that brings the protection ({god} is the persona). The code joins the label and each decade with a middle dot. The app builds the same words in code (source.also) until batch R8 of B26 reads them from the content file. B26 G2 (9 December 2026): depthResolve.js reads the content file through the loader, so its place has left source.also. No code place is left, so the lock is off and the words can be edited in the md twin.",
       "proof": "depthResolve.js:261: \"what protects it\" alone, or \"what protects it · {persona} decade {start} to {end}\" for each decade that brings it. Drawn by item() at DepthViews.jsx:492.",
-      "proposed_by": "2P2",
-      "lock_base": {
-        "TEMPLATED/tpl_depth.json · rescue_label.decade": "8ed332624dfa",
-        "TEMPLATED/tpl_depth.json · rescue_label.label": "fae7c389e402"
-      }
+      "proposed_by": "2P2"
     },
     {
       "id": "code.depthResolve.missing_label",
@@ -11693,10 +11350,7 @@
       "source": {
         "kind": "station",
         "path": "TEMPLATED/tpl_depth.json",
-        "key": "candidates.missing_label",
-        "also": [
-          "components/reading/depthResolve.js resolveBlueprint missing[].label"
-        ]
+        "key": "candidates.missing_label"
       },
       "pages": [
         "guidance.blueprint.runs"
@@ -11707,18 +11361,9 @@
       "flag_note": {
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
-      "notes": "Station since 2026-12-08 (B26 S2): TEMPLATED/tpl_depth.json candidates.missing_label. Seven clauses, joined by the code with a middle dot: no {god} (or the Hour Gate clause with no birth hour), the season clause, and one of four decade clauses. The app builds the same words in code (source.also) until batch R8 of B26 reads them from the content file.",
+      "notes": "Station since 2026-12-08 (B26 S2): TEMPLATED/tpl_depth.json candidates.missing_label. Seven clauses, joined by the code with a middle dot: no {god} (or the Hour Gate clause with no birth hour), the season clause, and one of four decade clauses. The app builds the same words in code (source.also) until batch R8 of B26 reads them from the content file. B26 G2 (9 December 2026): depthResolve.js reads the content file through the loader, so its place has left source.also. No code place is left, so the lock is off and the words can be edited in the md twin.",
       "proof": "depthResolve.js:276 to 277 join up to three clauses with a middle dot: \"no {persona}\" (or \"not in your three known gates · your Hour Gate could hold it\" with no birth hour), \"your season asks for it too\", and one of four decade clauses (it comes with your decade now, it arrives with your decade, your {persona} decade is lived, no decade of yours brings it).",
-      "proposed_by": "2P2",
-      "lock_base": {
-        "TEMPLATED/tpl_depth.json · missing_label.decade_coming": "4a4899c98fd6",
-        "TEMPLATED/tpl_depth.json · missing_label.decade_lived": "64ce87c9a438",
-        "TEMPLATED/tpl_depth.json · missing_label.decade_now": "70510bc8bf70",
-        "TEMPLATED/tpl_depth.json · missing_label.hour_unknown": "3a2445a1527c",
-        "TEMPLATED/tpl_depth.json · missing_label.no_decade": "608d5e473c13",
-        "TEMPLATED/tpl_depth.json · missing_label.no_god": "e0ef1a17a256",
-        "TEMPLATED/tpl_depth.json · missing_label.season": "1809b155991d"
-      }
+      "proposed_by": "2P2"
     },
     {
       "id": "code.depthResolve.need_label",
@@ -11739,8 +11384,6 @@
         "path": "00_NAMED/SHOWN/shown.json",
         "key": "candidates.need_label",
         "also": [
-          "components/reading/depthResolve.js:298 STATE_WORD (word. The app reads this code copy until its B26 batch switches the screen.)",
-          "components/reading/depthResolve.js:301 (frame, and the five rank words)",
           "components/journey/BlueprintFigures.jsx:136 STATE_WORD (figure)",
           "components/journey/BlueprintFigures.jsx:140 rank (the five rank words, the same)",
           "components/journey/BlueprintFigures.jsx:149 (absent: known_gates and chart)"
@@ -11755,7 +11398,7 @@
       "flag_note": {
         "SPECIAL_FAMILY": "SHOWN: A computed state."
       },
-      "notes": "Units 10: five rank words, three state words and the two absent lines of the figure. Slots: the stem asked for and its persona name (GOD.persona_name). B26 S7 (8 December 2026): the words moved into the station file beside the card of SHOWN (owner Q34), read from the code by script, never retyped. Forms 2 (PART), units 13 (the map counted forms 4, units 10): each spelling the code types is a unit of its own, see units_reason. Members beside the axis: rank, absent, frame (members_beside_axis). Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/reading/depthResolve.js, resolveBlueprint · needs[].label, STATE_WORD.",
+      "notes": "Units 10: five rank words, three state words and the two absent lines of the figure. Slots: the stem asked for and its persona name (GOD.persona_name). B26 S7 (8 December 2026): the words moved into the station file beside the card of SHOWN (owner Q34), read from the code by script, never retyped. Forms 2 (PART), units 13 (the map counted forms 4, units 10): each spelling the code types is a unit of its own, see units_reason. Members beside the axis: rank, absent, frame (members_beside_axis). Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/reading/depthResolve.js, resolveBlueprint · needs[].label, STATE_WORD. B26 G2 (9 December 2026): depthResolve.js reads the content file through the loader, so its 2 places have left source.also. Code places in other files are left, so the lock stays until their batches switch them.",
       "proof": "depthResolve.js:298 STATE_WORD has three states (shown, rooted, hidden) and line 290 builds \"{first need|second need|third need|need|support} · {stem}, the {persona} · {state word}\". BlueprintFigures.jsx:136 to 149 prints the same rank and a short state word under each stem seal, and \"not in your chart\" or \"not in your known gates\" for an absent stem.",
       "proposed_by": "2P2",
       "members_beside_axis": {
@@ -11827,37 +11470,17 @@
       "source": {
         "kind": "station",
         "path": "00_NAMED/BOND/bonds.json",
-        "key": "candidates.label",
-        "also": [
-          "components/reading/depthResolve.js:56 BOND_LABEL (verb. The app reads this code copy until its B26 batch switches the screen.)",
-          "components/reading/depthResolve.js:330 label (line)",
-          "components/reading/depthResolve.js:331 lab (trio)"
-        ]
+        "key": "candidates.label"
       },
       "pages": [
         "guidance.blueprint.pairings"
       ],
       "flags": [],
       "flag_note": {},
-      "notes": "Slots: the gate names (code.positions.GATES) and the branch signs of the chart. B26 S7 (8 December 2026): the words moved into the station file beside the card of BOND (owner Q34), read from the code by script, never retyped. Forms 3 (PART), units 13 (the map counted forms 1, units 6): each spelling the code types is a unit of its own, see units_reason. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/reading/depthResolve.js, resolveBlueprint · bonds[].label, BOND_LABEL.",
+      "notes": "Slots: the gate names (code.positions.GATES) and the branch signs of the chart. B26 S7 (8 December 2026): the words moved into the station file beside the card of BOND (owner Q34), read from the code by script, never retyped. Forms 3 (PART), units 13 (the map counted forms 1, units 6): each spelling the code types is a unit of its own, see units_reason. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/reading/depthResolve.js, resolveBlueprint · bonds[].label, BOND_LABEL. B26 G2 (9 December 2026): depthResolve.js reads the content file through the loader, so its 3 places have left source.also. No code place is left, so the lock is off and the words can be edited in the md twin.",
       "proof": "depthResolve.js:56 BOND_LABEL holds six verbs (Binds with, Clashes with, Punishes, Harms, Joins, Repeats). Lines 318 and 319 build \"{Gate} {verb} {Gate} · {branches}{合|冲|害|刑}\", \"{Gate} and {Gate} share {branch} · 自刑\" and, for a full three-way punishment, \"{Gate}, {Gate} and {Gate} punish each other · {branches}刑\".",
       "proposed_by": "2P2",
-      "units_reason": "13 of 18: a verb and a line for each of the six kinds, and one more line for a punishment of three branches (trio), which joins three or four gates. No other kind has a second line.",
-      "lock_base": {
-        "00_NAMED/BOND/bonds.json · label.bind.line": "03ce145341d8",
-        "00_NAMED/BOND/bonds.json · label.bind.verb": "04179bc39285",
-        "00_NAMED/BOND/bonds.json · label.clash.line": "dcddeba369c2",
-        "00_NAMED/BOND/bonds.json · label.clash.verb": "b81e268e5029",
-        "00_NAMED/BOND/bonds.json · label.frame.line": "13d723ed1367",
-        "00_NAMED/BOND/bonds.json · label.frame.verb": "49da3b2728bc",
-        "00_NAMED/BOND/bonds.json · label.harm.line": "a456917bee9f",
-        "00_NAMED/BOND/bonds.json · label.harm.verb": "6dd62a76e7d5",
-        "00_NAMED/BOND/bonds.json · label.punish.line": "3dfd1330f704",
-        "00_NAMED/BOND/bonds.json · label.punish.trio": "0ae07137e193",
-        "00_NAMED/BOND/bonds.json · label.punish.verb": "e8696cf81165",
-        "00_NAMED/BOND/bonds.json · label.selfpunish.line": "dfec7b5e8376",
-        "00_NAMED/BOND/bonds.json · label.selfpunish.verb": "92ee0233f013"
-      }
+      "units_reason": "13 of 18: a verb and a line for each of the six kinds, and one more line for a punishment of three branches (trio), which joins three or four gates. No other kind has a second line."
     },
     {
       "id": "code.BlueprintFigures.TIE_ZH",
@@ -12013,10 +11636,7 @@
       "source": {
         "kind": "station",
         "path": "FAMILY/*.json",
-        "key": "candidates.fn_word",
-        "also": [
-          "components/reading/chaptersResolve.js:29 FN_WORD (The app reads this code copy until its B26 batch switches the screen.)"
-        ]
+        "key": "candidates.fn_word"
       },
       "pages": [
         "guidance.chapters.chapter"
@@ -12027,16 +11647,9 @@
       "flag_note": {
         "AXIS_CHANGED": "FAMILY: REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces. The code keys them five ways (K2_FUNCTIONS, FAMILY_FN, RELATION_LABELS, FN_OF_FAMILY, the chartDepth FAMILY map) and every page of the new design draws them as the five functions."
       },
-      "notes": "",
+      "notes": " B26 G2 (9 December 2026): chaptersResolve.js reads the content file through the loader, so its place has left source.also. No code place is left, so the lock is off and the words can be edited in the md twin.",
       "proof": "chaptersResolve.js:29 FN_WORD has five entries, one a function. ChaptersViews.jsx:234 prints \"{function} · {FN_WORD} · you {grow|release} it\".",
-      "proposed_by": "2P2",
-      "lock_base": {
-        "FAMILY/core.json · fn_word": "46ef52af0c8e",
-        "FAMILY/drive.json · fn_word": "7616f11dff21",
-        "FAMILY/duty.json · fn_word": "5b2981b16832",
-        "FAMILY/root.json · fn_word": "457430960473",
-        "FAMILY/voice.json · fn_word": "442c17ff2ec5"
-      }
+      "proposed_by": "2P2"
     },
     {
       "id": "code.chaptersResolve.decade_label",
@@ -12054,10 +11667,7 @@
       "source": {
         "kind": "station",
         "path": "TEMPLATED/tpl_chapters.json",
-        "key": "candidates.decade_label",
-        "also": [
-          "components/reading/chaptersResolve.js decades[].label"
-        ]
+        "key": "candidates.decade_label"
       },
       "pages": [
         "guidance.chapters.board",
@@ -12071,13 +11681,9 @@
       "flag_note": {
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
-      "notes": "Station since 2026-12-08 (B26 S2): TEMPLATED/tpl_chapters.json candidates.decade_label. Two forms: the line ({An} the article with a capital), and the line of the decade you are in, which starts with Now. The app builds the same words in code (source.also) until batch R9 of B26 reads them from the content file.",
+      "notes": "Station since 2026-12-08 (B26 S2): TEMPLATED/tpl_chapters.json candidates.decade_label. Two forms: the line ({An} the article with a capital), and the line of the decade you are in, which starts with Now. The app builds the same words in code (source.also) until batch R9 of B26 reads them from the content file. B26 G2 (9 December 2026): chaptersResolve.js reads the content file through the loader, so its place has left source.also. No code place is left, so the lock is off and the words can be edited in the md twin.",
       "proof": "chaptersResolve.js:135: \"{Now · }{A|An} {element} decade · ages {start} to {end} · from {year}\". ChaptersViews.jsx:262 adds \" · {function}\".",
-      "proposed_by": "2P2",
-      "lock_base": {
-        "TEMPLATED/tpl_chapters.json · decade_label.line": "13a0ad3c58bf",
-        "TEMPLATED/tpl_chapters.json · decade_label.now": "6723d44de6fe"
-      }
+      "proposed_by": "2P2"
     },
     {
       "id": "code.ChaptersViews.year_head",
@@ -12177,7 +11783,6 @@
         "path": "00_NAMED/EVENT_KIND/event_kinds.json",
         "key": "candidates.land_verb",
         "also": [
-          "components/reading/chaptersResolve.js:34 LAND_VERB (the six verbs with a capital, set before \"your {gate name}\". The app reads this code copy until its B26 batch switches the screen.)",
           "components/dashboard/almanac/almanacResolve.js:32 VERB (the same six verbs with a small first letter, set into the landing clause)"
         ]
       },
@@ -12193,7 +11798,7 @@
       "flag_note": {
         "SPECIAL_FAMILY": "EVENT_KIND: Computed from a period's branch against the chart."
       },
-      "notes": "Slot: the gate name (code.positions.GATES). The six verbs are typed in two tables, one with a capital and one without. B26 S8 (8 December 2026): the words moved into the station file beside the card of EVENT_KIND (owner Q34), read from the code by script, never retyped. The second table holds the word in lower case: a reader of the station takes the word and lowers it. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/reading/chaptersResolve.js, LAND_VERB.",
+      "notes": "Slot: the gate name (code.positions.GATES). The six verbs are typed in two tables, one with a capital and one without. B26 S8 (8 December 2026): the words moved into the station file beside the card of EVENT_KIND (owner Q34), read from the code by script, never retyped. The second table holds the word in lower case: a reader of the station takes the word and lowers it. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/reading/chaptersResolve.js, LAND_VERB. B26 G2 (9 December 2026): chaptersResolve.js reads the content file through the loader, so its place has left source.also. Code places in other files are left, so the lock stays until their batches switch them.",
       "proof": "chaptersResolve.js:34 LAND_VERB has six entries, one a kind of landing. Line 189 builds the label \"{verb} your {gate name}\".",
       "proposed_by": "2P2",
       "lock_base": {
@@ -12221,10 +11826,7 @@
       "source": {
         "kind": "station",
         "path": "TEMPLATED/tpl_chapters.json",
-        "key": "candidates.brings",
-        "also": [
-          "components/reading/chaptersResolve.js manual.brings"
-        ]
+        "key": "candidates.brings"
       },
       "pages": [
         "guidance.chapters.decade",
@@ -12236,14 +11838,9 @@
       "flag_note": {
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
-      "notes": "Station since 2026-12-08 (B26 S2): TEMPLATED/tpl_chapters.json candidates.brings. Three sentences: the decade you are in brings it, a decade to come brings it from {year}, no decade brings it. The app builds the same words in code (source.also) until batch R9 of B26 reads them from the content file.",
+      "notes": "Station since 2026-12-08 (B26 S2): TEMPLATED/tpl_chapters.json candidates.brings. Three sentences: the decade you are in brings it, a decade to come brings it from {year}, no decade brings it. The app builds the same words in code (source.also) until batch R9 of B26 reads them from the content file. B26 G2 (9 December 2026): chaptersResolve.js reads the content file through the loader, so its place has left source.also. No code place is left, so the lock is off and the words can be edited in the md twin.",
       "proof": "chaptersResolve.js:157: one of \"{element} is in the decade you are in now\", \"{element} arrives with your decade from {year}\", \"No decade of yours brings {element}\".",
-      "proposed_by": "2P2",
-      "lock_base": {
-        "TEMPLATED/tpl_chapters.json · brings.coming": "6c767c472cc7",
-        "TEMPLATED/tpl_chapters.json · brings.none": "78bdd3cd279d",
-        "TEMPLATED/tpl_chapters.json · brings.now": "a5e95cf0318a"
-      }
+      "proposed_by": "2P2"
     },
     {
       "id": "metric.chapter_board.weight",
@@ -12296,11 +11893,7 @@
       "source": {
         "kind": "station",
         "path": "TEMPLATED/tpl_domains.json",
-        "key": "candidates.domain_intro",
-        "also": [
-          "components/reading/depthResolve.js:395 intro (resolveDomainView: rules_one, rules_many, rules_none. The app reads this code copy until its B26 batch switches the screen.)",
-          "components/reading/depthResolve.js:393 where (resolveDomainView: sits_one, sits_both, sits_all, split_first_one, split_first_many, split_next)"
-        ]
+        "key": "candidates.domain_intro"
       },
       "pages": [
         "guidance.domain.open"
@@ -12311,20 +11904,9 @@
       "flag_note": {
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
-      "notes": "Three sentence shapes. Slots: a number word, the domain name and the chapter names (code.positions.GATES). B26 S3 (8 December 2026): the words moved into the station, read from the code: 9 units, each a form (rules_many, rules_none, rules_one, sits_all, sits_both, sits_one, split_first_many, split_first_one, split_next). Every code place that still holds them: source.also. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/reading/depthResolve.js (resolveDomainView · intro).",
+      "notes": "Three sentence shapes. Slots: a number word, the domain name and the chapter names (code.positions.GATES). B26 S3 (8 December 2026): the words moved into the station, read from the code: 9 units, each a form (rules_many, rules_none, rules_one, sits_all, sits_both, sits_one, split_first_many, split_first_one, split_next). Every code place that still holds them: source.also. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/reading/depthResolve.js (resolveDomainView · intro). B26 G2 (9 December 2026): depthResolve.js reads the content file through the loader, so its 2 places have left source.also. No code place is left, so the lock is off and the words can be edited in the md twin.",
       "proof": "depthResolve.js:378 to 380: \"{N} seat rules|seats rule {domain} in your chart. {It sits|Both sit|All N sit} in your {chapter}.\" or one clause a chapter, or \"No seat rules {domain} in your chart, and your decades set its course.\"",
-      "proposed_by": "2P2",
-      "lock_base": {
-        "TEMPLATED/tpl_domains.json · domain_intro.rules_many": "d9819393a175",
-        "TEMPLATED/tpl_domains.json · domain_intro.rules_none": "bddd826b2b40",
-        "TEMPLATED/tpl_domains.json · domain_intro.rules_one": "956205b7017f",
-        "TEMPLATED/tpl_domains.json · domain_intro.sits_all": "8c7a248b1458",
-        "TEMPLATED/tpl_domains.json · domain_intro.sits_both": "16c518b63992",
-        "TEMPLATED/tpl_domains.json · domain_intro.sits_one": "5a6144d18a61",
-        "TEMPLATED/tpl_domains.json · domain_intro.split_first_many": "e231dc887020",
-        "TEMPLATED/tpl_domains.json · domain_intro.split_first_one": "fc02b62c2fb7",
-        "TEMPLATED/tpl_domains.json · domain_intro.split_next": "9b3a5fcf45e7"
-      }
+      "proposed_by": "2P2"
     },
     {
       "id": "code.DepthViews.seatHead",
@@ -12384,12 +11966,7 @@
       "source": {
         "kind": "station",
         "path": "TEMPLATED/tpl_domains.json",
-        "key": "candidates.seat_meta",
-        "also": [
-          "components/reading/depthResolve.js:362 meta (resolveDomainView blocks[].meta: from, from_year, plain_view, tense_now. The app reads this code copy until its B26 batch switches the screen.)",
-          "components/reading/depthResolve.js:78 (gateTense: tense_coming, the tense key shown as a word)",
-          "components/reading/depthResolve.js:79 (gateTense: tense_now and tense_lived, the tense keys shown as words)"
-        ]
+        "key": "candidates.seat_meta"
       },
       "pages": [
         "guidance.domain.how",
@@ -12402,17 +11979,9 @@
       "flag_note": {
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
-      "notes": "Slots: the chapter name (code.positions.GATES), the ages of the gate (GATE_SPAN, domainsResolve.js:43), a year. B26 S3 (8 December 2026): the words moved into the station, read from the code: 6 units, each a form (from, from_year, plain_view, tense_coming, tense_lived, tense_now). Every code place that still holds them: source.also. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/reading/depthResolve.js (resolveDomainView · blocks[].meta).",
+      "notes": "Slots: the chapter name (code.positions.GATES), the ages of the gate (GATE_SPAN, domainsResolve.js:43), a year. B26 S3 (8 December 2026): the words moved into the station, read from the code: 6 units, each a form (from, from_year, plain_view, tense_coming, tense_lived, tense_now). Every code place that still holds them: source.also. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/reading/depthResolve.js (resolveDomainView · blocks[].meta). B26 G2 (9 December 2026): depthResolve.js reads the content file through the loader, so its 3 places have left source.also. No code place is left, so the lock is off and the words can be edited in the md twin.",
       "proof": "depthResolve.js:350: \"{chapter} · {ages, or from {age} · {year}} · in plain view · {lived|now|coming}\", the parts joined by a middle dot. \"in plain view\" shows for a stem seat only.",
-      "proposed_by": "2P2",
-      "lock_base": {
-        "TEMPLATED/tpl_domains.json · seat_meta.from": "96f6637e3ad2",
-        "TEMPLATED/tpl_domains.json · seat_meta.from_year": "77eb62cdc3a7",
-        "TEMPLATED/tpl_domains.json · seat_meta.plain_view": "fe5a6464e247",
-        "TEMPLATED/tpl_domains.json · seat_meta.tense_coming": "ffbfabc54ca8",
-        "TEMPLATED/tpl_domains.json · seat_meta.tense_lived": "f4a048aaa845",
-        "TEMPLATED/tpl_domains.json · seat_meta.tense_now": "ed5eb9a37e2d"
-      }
+      "proposed_by": "2P2"
     },
     {
       "id": "code.depthResolve.gap_label",
@@ -12430,10 +11999,7 @@
       "source": {
         "kind": "station",
         "path": "TEMPLATED/tpl_domains.json",
-        "key": "candidates.gap_label",
-        "also": [
-          "components/reading/depthResolve.js:387 label (resolveDomainView, the gap block. The app reads this code copy until its B26 batch switches the screen.)"
-        ]
+        "key": "candidates.gap_label"
       },
       "pages": [
         "guidance.domain.locked",
@@ -12445,12 +12011,9 @@
       "flag_note": {
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
-      "notes": "Slots: the chapter name, its start age, the domain name. B26 S3 (8 December 2026): the words moved into the station, read from the code: 1 unit. Every code place that still holds them: source.also. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/reading/depthResolve.js (resolveDomainView · gap label).",
+      "notes": "Slots: the chapter name, its start age, the domain name. B26 S3 (8 December 2026): the words moved into the station, read from the code: 1 unit. Every code place that still holds them: source.also. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/reading/depthResolve.js (resolveDomainView · gap label). B26 G2 (9 December 2026): depthResolve.js reads the content file through the loader, so its place has left source.also. No code place is left, so the lock is off and the words can be edited in the md twin.",
       "proof": "depthResolve.js:372: \"{chapter} · {start age} to now · no {domain} seat.\" Drawn in bold before the gap line (DepthViews.jsx:249).",
-      "proposed_by": "2P2",
-      "lock_base": {
-        "TEMPLATED/tpl_domains.json · gap_label": "a5f4cc7aad40"
-      }
+      "proposed_by": "2P2"
     },
     {
       "id": "code.depthResolve.period_label",
@@ -12468,12 +12031,7 @@
       "source": {
         "kind": "station",
         "path": "TEMPLATED/tpl_domains.json",
-        "key": "candidates.period_label",
-        "also": [
-          "components/reading/depthResolve.js:93 decLabel (decade. The app reads this code copy until its B26 batch switches the screen.)",
-          "components/reading/depthResolve.js:399 label (byDecade: decade_now)",
-          "components/reading/depthResolve.js:402 label (byYear: year)"
-        ]
+        "key": "candidates.period_label"
       },
       "pages": [
         "guidance.domain.decade",
@@ -12485,14 +12043,9 @@
       "flag_note": {
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
-      "notes": "Two shapes. Slots: the persona name (GOD.persona_name) and the years. B26 S3 (8 December 2026): the words moved into the station, read from the code: 3 units, each a form (decade, decade_now, year). Every code place that still holds them: source.also. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/reading/depthResolve.js (decLabel, resolveDomainView · byYear label).",
+      "notes": "Two shapes. Slots: the persona name (GOD.persona_name) and the years. B26 S3 (8 December 2026): the words moved into the station, read from the code: 3 units, each a form (decade, decade_now, year). Every code place that still holds them: source.also. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/reading/depthResolve.js (decLabel, resolveDomainView · byYear label). B26 G2 (9 December 2026): depthResolve.js reads the content file through the loader, so its 3 places have left source.also. No code place is left, so the lock is off and the words can be edited in the md twin.",
       "proof": "depthResolve.js:93 decLabel: \"{A|An} {persona} decade · {start} to {end}\", with \" · now\" added at line 384. Line 387: \"{year} · {a|an} {persona} year\".",
-      "proposed_by": "2P2",
-      "lock_base": {
-        "TEMPLATED/tpl_domains.json · period_label.decade": "b8636ca28ad4",
-        "TEMPLATED/tpl_domains.json · period_label.decade_now": "4f676d21b621",
-        "TEMPLATED/tpl_domains.json · period_label.year": "b45fc5501bed"
-      }
+      "proposed_by": "2P2"
     },
     {
       "id": "code.domainsResolve.notes",
@@ -12510,13 +12063,7 @@
       "source": {
         "kind": "station",
         "path": "TEMPLATED/tpl_domains.json",
-        "key": "candidates.notes",
-        "also": [
-          "components/reading/domainsResolve.js:185 notes (resolveDomains: later_none. The app reads this code copy until its B26 batch switches the screen.)",
-          "components/reading/domainsResolve.js:186 notes (love_before35, love_from35)",
-          "components/reading/domainsResolve.js:187 notes (later_none, all_open)",
-          "components/reading/domainsResolve.js:188 notes (hour_with_seats, hour_no_seat)"
-        ]
+        "key": "candidates.notes"
       },
       "pages": [
         "guidance.domain.how",
@@ -12529,17 +12076,9 @@
       "flag_note": {
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
-      "notes": "Slot {own}: the domain in the reader's words (code.domainsResolve.OWN). B26 S3 (8 December 2026): the words moved into the station, read from the code: 6 units, each a form (all_open, hour_no_seat, hour_with_seats, later_none, love_before35, love_from35). Every code place that still holds them: source.also. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/reading/domainsResolve.js (resolveDomains · notes).",
+      "notes": "Slot {own}: the domain in the reader's words (code.domainsResolve.OWN). B26 S3 (8 December 2026): the words moved into the station, read from the code: 6 units, each a form (all_open, hour_no_seat, hour_with_seats, later_none, love_before35, love_from35). Every code place that still holds them: source.also. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/reading/domainsResolve.js (resolveDomains · notes). B26 G2 (9 December 2026): domainsResolve.js reads the content file through the loader, so its 4 places have left source.also. No code place is left, so the lock is off and the words can be edited in the md twin.",
       "proof": "domainsResolve.js:177 to 182 pick from six sentences: nothing in your later chapters rules {own}, the two Love notes (under 35, from 35), all four chapters have opened, and the two notes on a missing birth hour.",
-      "proposed_by": "2P2",
-      "lock_base": {
-        "TEMPLATED/tpl_domains.json · notes.all_open": "c727b8fcee32",
-        "TEMPLATED/tpl_domains.json · notes.hour_no_seat": "8b6705e1e845",
-        "TEMPLATED/tpl_domains.json · notes.hour_with_seats": "139870965766",
-        "TEMPLATED/tpl_domains.json · notes.later_none": "037cffb44cc7",
-        "TEMPLATED/tpl_domains.json · notes.love_before35": "6cfbbcec4dd7",
-        "TEMPLATED/tpl_domains.json · notes.love_from35": "01dd69c712ab"
-      }
+      "proposed_by": "2P2"
     },
     {
       "id": "code.domainsResolve.OWN",
@@ -12557,10 +12096,7 @@
       "source": {
         "kind": "station",
         "path": "00_NAMED/DOMAIN/domains.json",
-        "key": "candidates.own",
-        "also": [
-          "components/reading/domainsResolve.js:50 OWN (the eight phrases. The app reads this code copy until its B26 batch switches the screen.)"
-        ]
+        "key": "candidates.own"
       },
       "pages": [
         "guidance.domain.how",
@@ -12573,19 +12109,9 @@
       "flag_note": {
         "AXIS_CHANGED": "DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D)."
       },
-      "notes": "B26 S7 (8 December 2026): the words moved into the station file beside the card of DOMAIN (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/reading/domainsResolve.js, OWN.",
+      "notes": "B26 S7 (8 December 2026): the words moved into the station file beside the card of DOMAIN (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/reading/domainsResolve.js, OWN. B26 G2 (9 December 2026): domainsResolve.js reads the content file through the loader, so its place has left source.also. No code place is left, so the lock is off and the words can be edited in the md twin.",
       "proof": "domainsResolve.js:50 OWN has eight entries, one a domain. Printed inside the closing notes.",
-      "proposed_by": "2P2",
-      "lock_base": {
-        "00_NAMED/DOMAIN/domains.json · own.Career": "558a584a752f",
-        "00_NAMED/DOMAIN/domains.json · own.Family": "e07aeb609429",
-        "00_NAMED/DOMAIN/domains.json · own.Growth": "7b8cf7ace667",
-        "00_NAMED/DOMAIN/domains.json · own.Health": "5a498c3e4844",
-        "00_NAMED/DOMAIN/domains.json · own.Love": "cd4d25bbd447",
-        "00_NAMED/DOMAIN/domains.json · own.Mind": "23806d1726c5",
-        "00_NAMED/DOMAIN/domains.json · own.Social": "144ee5639835",
-        "00_NAMED/DOMAIN/domains.json · own.Wealth": "9a471a8aa96f"
-      }
+      "proposed_by": "2P2"
     },
     {
       "id": "code.DepthViews.domain_frames",
@@ -12711,13 +12237,7 @@
       "source": {
         "kind": "station",
         "path": "TEMPLATED/tpl_stars.json",
-        "key": "candidates.star_where",
-        "also": [
-          "components/reading/depthResolve.js:106 gateWhere (gate, gate_now, gate_from. The app reads this code copy until its B26 batch switches the screen.)",
-          "components/reading/depthResolve.js:125 where (resolveStars, several gates: the gate names joined by \" · \")",
-          "components/reading/depthResolve.js:152 where (resolveStars arriving: decade)",
-          "components/reading/depthResolve.js:162 where (resolveStars arriving: decades)"
-        ]
+        "key": "candidates.star_where"
       },
       "pages": [
         "guidance.stars.guests"
@@ -12728,16 +12248,9 @@
       "flag_note": {
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
-      "notes": "Two shapes: a star in the chart, a star on its way. Slots: the gate and chapter names (code.positions.GATES), the persona name of a decade (GOD.persona_name), years. B26 S3 (8 December 2026): the words moved into the station, read from the code: 5 units, each a form (decade, decades, gate, gate_from, gate_now). Every code place that still holds them: source.also. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/reading/depthResolve.js (gateWhere, resolveStars · where).",
+      "notes": "Two shapes: a star in the chart, a star on its way. Slots: the gate and chapter names (code.positions.GATES), the persona name of a decade (GOD.persona_name), years. B26 S3 (8 December 2026): the words moved into the station, read from the code: 5 units, each a form (decade, decades, gate, gate_from, gate_now). Every code place that still holds them: source.also. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/reading/depthResolve.js (gateWhere, resolveStars · where). B26 G2 (9 December 2026): depthResolve.js reads the content file through the loader, so its 4 places have left source.also. No code place is left, so the lock is off and the words can be edited in the md twin.",
       "proof": "depthResolve.js:106 gateWhere: \"{gate} · {chapter}\", with \" · now\" or \" · from {year}\". Line 125 joins the gate names with a middle dot when a star sits at several gates. Line 152: \"With your {persona} decade, {start} to {end}\", and line 162 the form for two decades.",
-      "proposed_by": "2P2",
-      "lock_base": {
-        "TEMPLATED/tpl_stars.json · star_where.decade": "1779e37e5546",
-        "TEMPLATED/tpl_stars.json · star_where.decades": "8b8b9730338f",
-        "TEMPLATED/tpl_stars.json · star_where.gate": "deadb4c68bbc",
-        "TEMPLATED/tpl_stars.json · star_where.gate_from": "73dad98a3333",
-        "TEMPLATED/tpl_stars.json · star_where.gate_now": "6c9fca642f61"
-      }
+      "proposed_by": "2P2"
     },
     {
       "id": "code.DepthViews.stars_years_lock",
@@ -12907,10 +12420,7 @@
       "source": {
         "kind": "station",
         "path": "FAMILY/*.json",
-        "key": "candidates.family_noun",
-        "also": [
-          "components/reading/depthResolve.js:60 FAMILY_NOUN (The app reads this code copy until its B26 batch switches the screen.)"
-        ]
+        "key": "candidates.family_noun"
       },
       "pages": [
         "guidance.blueprint.runs"
@@ -12921,16 +12431,9 @@
       "flag_note": {
         "AXIS_CHANGED": "FAMILY: REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces. The code keys them five ways (K2_FUNCTIONS, FAMILY_FN, RELATION_LABELS, FN_OF_FAMILY, the chartDepth FAMILY map) and every page of the new design draws them as the five functions."
       },
-      "notes": "",
+      "notes": " B26 G2 (9 December 2026): depthResolve.js reads the content file through the loader, so its place has left source.also. No code place is left, so the lock is off and the words can be edited in the md twin.",
       "proof": "depthResolve.js:60 FAMILY_NOUN has five entries, one a function. Lines 266 to 269 fill them into the slots {a_noun} and {b_noun} of the strongest line.",
-      "proposed_by": "2P2",
-      "lock_base": {
-        "FAMILY/core.json · family_noun": "b18c6f025361",
-        "FAMILY/drive.json · family_noun": "d90992c5a54b",
-        "FAMILY/duty.json · family_noun": "97841c0fab69",
-        "FAMILY/root.json · family_noun": "9bc9143c0032",
-        "FAMILY/voice.json · family_noun": "238788b3328c"
-      }
+      "proposed_by": "2P2"
     },
     {
       "id": "code.depthResolve.shareWords",
@@ -12948,10 +12451,7 @@
       "source": {
         "kind": "station",
         "path": "TEMPLATED/tpl_depth.json",
-        "key": "candidates.share",
-        "also": [
-          "components/reading/depthResolve.js shareWords"
-        ]
+        "key": "candidates.share"
       },
       "pages": [
         "guidance.blueprint.runs"
@@ -12962,15 +12462,9 @@
       "flag_note": {
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
-      "notes": "Station since 2026-12-08 (B26 S2): TEMPLATED/tpl_depth.json candidates.share. Four phrases by the share of the one or two leading elements: from 0.72, from 0.6, from 0.5, under 0.5. They fill {share} of the strongest line. The app builds the same words in code (source.also) until batch R8 of B26 reads them from the content file.",
+      "notes": "Station since 2026-12-08 (B26 S2): TEMPLATED/tpl_depth.json candidates.share. Four phrases by the share of the one or two leading elements: from 0.72, from 0.6, from 0.5, under 0.5. They fill {share} of the strongest line. The app builds the same words in code (source.also) until batch R8 of B26 reads them from the content file. B26 G2 (9 December 2026): depthResolve.js reads the content file through the loader, so its place has left source.also. No code place is left, so the lock is off and the words can be edited in the md twin.",
       "proof": "depthResolve.js:208: four phrases by the share of the one or two leading elements (under 0.5, from 0.5, from 0.6, from 0.72). Fills the slot {share} of the strongest line.",
-      "proposed_by": "2P2",
-      "lock_base": {
-        "TEMPLATED/tpl_depth.json · share.from_50": "e0aa7d8cd554",
-        "TEMPLATED/tpl_depth.json · share.from_60": "02d30d92da58",
-        "TEMPLATED/tpl_depth.json · share.from_72": "7f7f37df1493",
-        "TEMPLATED/tpl_depth.json · share.under_50": "116004888081"
-      }
+      "proposed_by": "2P2"
     },
     {
       "id": "code.depthResolve.WHEN",
@@ -12988,10 +12482,7 @@
       "source": {
         "kind": "station",
         "path": "TEMPLATED/tpl_depth.json",
-        "key": "candidates.when",
-        "also": [
-          "components/reading/depthResolve.js WHEN"
-        ]
+        "key": "candidates.when"
       },
       "pages": [
         "guidance.blueprint.structure"
@@ -13002,18 +12493,9 @@
       "flag_note": {
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
-      "notes": "Station since 2026-12-08 (B26 S2): TEMPLATED/tpl_depth.json candidates.when. Seven phrases keyed by the decades that bring the protection (now, next, later, as the code keys them, joined by underscores). They fill {when} of the rescue line. The app builds the same words in code (source.also) until batch R8 of B26 reads them from the content file.",
+      "notes": "Station since 2026-12-08 (B26 S2): TEMPLATED/tpl_depth.json candidates.when. Seven phrases keyed by the decades that bring the protection (now, next, later, as the code keys them, joined by underscores). They fill {when} of the rescue line. The app builds the same words in code (source.also) until batch R8 of B26 reads them from the content file. B26 G2 (9 December 2026): depthResolve.js reads the content file through the loader, so its place has left source.also. No code place is left, so the lock is off and the words can be edited in the md twin.",
       "proof": "depthResolve.js:220 WHEN has seven phrases, by which of the decades now, next and later bring the protection. Line 262 fills one into the slot {when} of the rescue line.",
-      "proposed_by": "2P2",
-      "lock_base": {
-        "TEMPLATED/tpl_depth.json · when.later": "f13267a22516",
-        "TEMPLATED/tpl_depth.json · when.next": "0f45bc340dfc",
-        "TEMPLATED/tpl_depth.json · when.next_later": "d3e37ff476e7",
-        "TEMPLATED/tpl_depth.json · when.now": "55f42a1104b8",
-        "TEMPLATED/tpl_depth.json · when.now_later": "8d7a914b51cd",
-        "TEMPLATED/tpl_depth.json · when.now_next": "42ad9be69985",
-        "TEMPLATED/tpl_depth.json · when.now_next_later": "6ffb744699ad"
-      }
+      "proposed_by": "2P2"
     },
     {
       "id": "code.dayMetrics.labels",
