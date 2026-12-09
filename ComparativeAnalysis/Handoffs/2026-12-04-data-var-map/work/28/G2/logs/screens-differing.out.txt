@@ -1,0 +1,54 @@
+== LIVE ==
+A L0b/proof/main_live (1628 screens), B G2/proof/B_live (1629 screens): 1626 the same text and labels, 2 differ, 0 only in A, 1 only in B
+
+  c08|seeker|app-month|
+      main, the line of the first difference:  "1 of 6 · 1 min"
+      batch, the same place:                   "WHAT THE MONTH CARRIES"
+      main's second walk (L0b/proof/l0_live): holds main's words exactly
+      the batch's second walk of these two routes (G2/recheck/R_batch): holds main's words exactly
+
+  c08|seeker|compat-friends|button:next#0
+      main, the line of the first difference:  "1999"
+      batch, the same place:                   "2000"
+      main's second walk (L0b/proof/l0_live): holds main's words exactly
+      the batch's second walk of these two routes (G2/recheck/R_batch): holds main's words exactly
+
+  only in B: c08|seeker|app-month|div:What the month carriesMetal Order · you release itWater unde#0 > next
+
+== DEV ==
+A G2/proof/A_dev (2549 screens), B G2/proof/B_dev (2549 screens): 2542 the same text and labels, 7 differ, 0 only in A, 0 only in B
+
+  c08|advisor|app-reading|button:Share your identity card#0 > button:Share to TikTok#0
+      main, the line of the first difference:  "Rendering your card… [labels] aria-label=The Oak: read your Day Master"
+      batch, the same place:                   "Image saved — post it anywhere [labels] aria-label=The Oak: read your Day Master"
+      main's second walk, free and seeker (L0b/proof/l0_dev_2t): does not hold this screen
+
+  c08|advisor|app-reading|button:Share your identity card#0 > button:Share to X#0
+      main, the line of the first difference:  "Image saved — post it anywhere [labels] aria-label=The Oak: read your Day Master"
+      batch, the same place:                   "Rendering your card… [labels] aria-label=The Oak: read your Day Master"
+      main's second walk, free and seeker (L0b/proof/l0_dev_2t): does not hold this screen
+
+  c08|free|app-daymaster|button:Share your identity card#0 > button:Share to TikTok#0
+      main, the line of the first difference:  "Rendering your card… [labels] aria-label=The Oak: read your Day Master"
+      batch, the same place:                   "Image saved — post it anywhere [labels] aria-label=The Oak: read your Day Master"
+      main's second walk, free and seeker (L0b/proof/l0_dev_2t): holds a third wording: "  [labels] aria-label=The Oak: read your Day Master"
+
+  c08|free|app-reading|button:Share your identity card#0 > button:Share to X#0
+      main, the line of the first difference:  "Rendering your card… [labels] aria-label=The Oak: read your Day Master"
+      batch, the same place:                   "Image saved — post it anywhere [labels] aria-label=The Oak: read your Day Master"
+      main's second walk, free and seeker (L0b/proof/l0_dev_2t): holds main's words exactly
+
+  c08|free|compat-friends|button:Go on without a name#0 > button:next#2
+      main, the line of the first difference:  "2000"
+      batch, the same place:                   "1999"
+      main's second walk, free and seeker (L0b/proof/l0_dev_2t): holds the batch's words exactly
+
+  c08|free|reveal|button:Share your identity card#0 > button:Share to TikTok#0
+      main, the line of the first difference:  "Rendering your card… [labels] aria-label=甲 — The Oak, painted"
+      batch, the same place:                   "Image saved — post it anywhere [labels] aria-label=甲 — The Oak, painted"
+      main's second walk, free and seeker (L0b/proof/l0_dev_2t): holds the batch's words exactly
+
+  c08|seeker|app-reading|button:Share your identity card#0 > button:Share to X#0
+      main, the line of the first difference:  "  [labels] aria-label=The Oak: read your Day Master"
+      batch, the same place:                   "Rendering your card… [labels] aria-label=The Oak: read your Day Master"
+      main's second walk, free and seeker (L0b/proof/l0_dev_2t): holds the batch's words exactly

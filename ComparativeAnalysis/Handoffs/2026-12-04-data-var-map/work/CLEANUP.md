@@ -9,7 +9,7 @@
 - G1: `Elementum_App/tools/qa-words-same.mjs` `sizes`: the guard looks only for a chunk named reading-content in the start-up load. With L0's first chunk rule the content file joined the `content` chunk, the whole of it loaded at start (3,147.79 KB against 802.71 KB) and the guard stayed green. It should also fail when a `content-` chunk is in the start-up load, or when the start-up load passes a size.
 - G1: `Elementum_App/src/content/readingContentLoader.js:20` and `readingContentEager.js:10 to 11`: the headers still say "Nothing imports this module yet". Not edited here because the other G batches read the same files.
 - G2 (work/28/G2): words still typed in the six files G2 switched, each counted by no variable of the map. Not moved by G2 (each needs a variable, a station key and page fields in pages.json):
-  - `Elementum_App/src/components/journey/journeyData.js:785, 787`: "Keep the mix." (characterLine, the verdict of an energy on a Balanced chart). The station holds "keep the mix." with a small k as CONDITION.fold_verdict of Balanced: the two differ by the capital, so they were not joined.
+  - `Elementum_App/src/components/journey/journeyData.js:785, 787`: "Keep the mix." (characterLine, the line of an energy on a Balanced chart). The station holds "keep the mix." with a small k as CONDITION.fold_verdict of Balanced: the two differ by the capital, so they were not joined.
   - `Elementum_App/src/components/reading/chaptersResolve.js:203`: the word "your" between the landing verb and the gate name.
   - `Elementum_App/src/components/reading/depthResolve.js:339`: the article and the middle dot of the Blueprint title.
   - `Elementum_App/src/content/positions.js:22`: GATE_ZH (年柱, 月柱, 日柱, 时柱), exported and read by no file.

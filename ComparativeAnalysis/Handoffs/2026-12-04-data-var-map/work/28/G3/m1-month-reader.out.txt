@@ -1,0 +1,2 @@
+c08 seeker app-month (part 4 walk read the page whole, the base read it as cards): the 91 lines of the page read whole in cap/B1_live, each looked for in the cards of the same page in cap/A_live (12 screens): 0 not found
+nohour seeker app-month (the base read the page whole, the head read it as cards): the 79 lines of the page read whole in cap/A_live, each looked for in the cards of the same page in cap/B_live (12 screens): 0 not found

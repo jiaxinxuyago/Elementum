@@ -1,0 +1,7 @@
+A cap/A_live
+B cap/B_live
+control cap/C_live
+jobs (case and tier) in both: 12 (c08, c13, nohour, y丁未)
+screens of A in those jobs: 543, of B: 542. Same text and labels: 541. Differ: 1. Only in A: 1. Only in B: 0
+  differs: nohour|seeker|app-month| · B EQUALS THE CONTROL here (a second walk of the base reads as B does)
+  only in A: nohour|seeker|app-month|div:What the month carriesMetal Expression · you release itWater#0 > next · the control lacks it too

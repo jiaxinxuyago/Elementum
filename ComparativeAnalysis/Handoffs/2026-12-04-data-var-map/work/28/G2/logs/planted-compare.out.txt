@@ -1,0 +1,11 @@
+A /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/G2/planted/P_batch (120 screens)
+B /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/G2/planted/P_planted (120 screens)
+text: 120 screens in both, 118 the same byte for byte, 2 differ; 0 only in A, 0 only in B
+pixels: 0 screenshots compared, 0 identical, 0 within the control's noise, 0 over it
+  text differs:
+    c08|free|app-daymaster|button:ModeOrderMetal 64%#0 > button:Underfueled#0: A " YOUR READING\nUNDERFUELED\n\nYou use more energy than you take in, so your chart a" B " YOUR READING\nUNDERFUELED\n\nYou use more fuel than you take in, so your chart ask"
+    c08|free|app-daymaster|button:Underfueled#0: A " YOUR READING\nUNDERFUELED\n\nYou use more energy than you take in, so your chart a" B " YOUR READING\nUNDERFUELED\n\nYou use more fuel than you take in, so your chart ask"
+coverage: 1 pages draw the variables asked; A met 1, B met 1
+    reading.wordsheet: A 16 screens, B 16
+✗ 2 differences
+compare exit 1

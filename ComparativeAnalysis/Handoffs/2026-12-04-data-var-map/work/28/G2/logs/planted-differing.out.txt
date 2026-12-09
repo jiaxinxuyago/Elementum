@@ -1,0 +1,9 @@
+A G2/planted/P_batch (120 screens), B G2/planted/P_planted (120 screens): 118 the same text and labels, 2 differ, 0 only in A, 0 only in B
+
+  c08|free|app-daymaster|button:ModeOrderMetal 64%#0 > button:Underfueled#0
+      main, the line of the first difference:  "You use more energy than you take in, so your chart asks for the right kind of support. This is how you are bu"
+      batch, the same place:                   "You use more fuel than you take in, so your chart asks for the right kind of support. This is how you are buil"
+
+  c08|free|app-daymaster|button:Underfueled#0
+      main, the line of the first difference:  "You use more energy than you take in, so your chart asks for the right kind of support. This is how you are bu"
+      batch, the same place:                   "You use more fuel than you take in, so your chart asks for the right kind of support. This is how you are buil"
