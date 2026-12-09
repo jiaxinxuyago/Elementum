@@ -1,0 +1,31 @@
+! Reading/Database/templates/by_axis/md/_sync_base.json is missing or of another version, so an md edit cannot be told from a JSON edit: every word that differs from the JSON is shown as a clash, to settle with --keep md or --keep json.
+wrote by_axis/json/STEM/jia.json gifts[1].phrase (STEM.gifts): "Holds its ground" -> "Holds its ground well". The old word is kept at __ore.retired_2026-12-09_md_edit["gifts[1].phrase"].
+
+> node tools/build-data-var-map.mjs
+✓ data variable map · 133 axes, 373 variables, 139 pages, 1083 fields, 274 obsolete rows · hash 6f752401fa86
+  wrote 12, unchanged 1449. Writers: docs 3, xlsx 1, dev 1, station 1454
+  documents: REA_03_Reading_Generation_Schema.md 382 KB, REA_01_Archetype_System.md 34 KB, REA_03A_Data_Variable_Map_Pages.md 286 KB (limit 450 KB each)
+
+> node tools/build-template-twins.mjs
+✗ 1 md twin holds a change made by hand that is not in the JSON:
+    by_axis/md/STEM/jia.md (the sync base has no row for it, so a difference from the JSON may be a person's)
+      line 0, a read-only part: missing: | `retired_2026-12-09_md_edit.gifts[1].phrase` | Holds its ground |
+  The sync base (Reading/Database/templates/by_axis/md/_sync_base.json) is missing, of another version, or has no row for a twin above, so a word that differs from the JSON cannot be told to be an md edit or a JSON edit. Settle each word with node tools/sync-md-to-station.mjs --keep md|json <twin> <key>, or run this tool with --restore.
+  A word typed in a twin goes into the JSON through the sync: run node tools/sync-md-to-station.mjs (it runs this tool after). A read-only part changed by hand is never written over: put it back as it was, or run this tool with --restore.
+  Nothing was written.
+
+> node tools/build-data-var-map.mjs
+✓ data variable map · 133 axes, 373 variables, 139 pages, 1083 fields, 274 obsolete rows · hash 6f752401fa86
+  wrote 0, unchanged 1461. Writers: docs 3, xlsx 1, dev 1, station 1454
+  documents: REA_03_Reading_Generation_Schema.md 382 KB, REA_01_Archetype_System.md 34 KB, REA_03A_Data_Variable_Map_Pages.md 286 KB (limit 450 KB each)
+
+> node tools/build-data-var-map.mjs --check
+✓ data variable map · 133 axes, 373 variables, 139 pages, 1083 fields, 274 obsolete rows · hash 6f752401fa86
+  831 generated files agree with the source. Writers: docs 3, xlsx 1, dev 1, station 1454
+  630 files that repeat station text were not compared (the twin tool writes them again on its next run)
+
+> node tools/build-reading-content.mjs
+wrote Elementum_App/src/content/reading-content.json, Elementum_App/src/content/reading-content.dev.json and Elementum_App/src/content/reading-content.eager.json (8794 units of 296 variables in two files: 7459 units in reading-content.json (1.26 MB, 1.07 MB compact), 1335 dev only units of 71 variables in reading-content.dev.json (0.40 MB compact); early slice 130 units, 13.0 KB; 0 units with no member, 0 addressed by their slot name)
+
+1 word written and 0 rows marked to write filled, in 1 station file, the set __ore.retired_2026-12-09_md_edit named in datamap/obsolete.json.
+✗ A step ended with exit 1: tools/build-template-twins.mjs. See above.

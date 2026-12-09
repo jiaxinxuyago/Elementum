@@ -1,0 +1,3 @@
+✗ 1 md twin is not what the twin tool writes from the JSON (a read-only part, or a twin missing). Run node tools/sync-md-to-station.mjs: it names a read-only part changed by hand, else it writes the twins again.
+  by_axis/md/STEM/jia.md: line 0, "missing: | `retired_2026-12-09_md_edit.gifts[1].phrase` | Holds its gr…"
+✗ Reading/Database/templates/by_axis/md/_sync_base.json is not the sync base of the station of today. Run node tools/sync-md-to-station.mjs (or node tools/build-template-twins.mjs).

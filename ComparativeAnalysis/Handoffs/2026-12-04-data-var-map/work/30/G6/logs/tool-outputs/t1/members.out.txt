@@ -1,0 +1,31 @@
+  ✓ HEXAGRAM                         64 members, the map holds the same list
+  ✓ ELEMENT_GOD                      50 members, the map holds the same list
+  ✓ GOD_POSITION                     70 members, the map holds the same list
+  ✓ ELEMENT_PAIR_OTHER               20 members, the map holds the same list
+  ✓ ELEMENT_GOD_DIRECTION            100 members, the map holds the same list
+  ✓ ELEMENT_PAIR_CARRY_STATE         115 members, the map holds the same list
+  ✓ STEM_ELEMENT                     50 members, the map holds the same list
+  ✓ STEM_MONTH                       120 members, the map holds the same list
+  ✓ GOD_DOMAIN                       30 members, the map holds the same list
+  ✓ GOD_POSITION_DOMAIN              160 members, the map holds the same list
+  ✓ TG_PAIRING_DOMAIN                18 members, the map holds the same list
+  ✓ STAR_GATE                        68 members, the map holds the same list
+  ✓ DOMAIN_GATE                      21 members, the map holds the same list
+  ✓ FAMILY_GATE_DIRECTION            40 members, the map holds the same list
+  ✓ FAMILY_DOMAIN_DIRECTION          80 members, the map holds the same list
+  ✓ CONDITION_FAMILY                 12 members, the map holds the same list
+  ✓ FAMILY_PERIOD_POLE               13 members, the map holds the same list
+  ✓ BOND_GATE_SET                    41 members, the map holds the same list
+  ✓ YEAR_REACTION_FAMILY             22 members, the map holds the same list
+  ✓ YEAR_REACTION_FAMILY_STRENGTH    42 members, the map holds the same list
+  ✓ LANDING                          25 members, the map holds the same list
+  ✓ PERIOD_LEAD                      37 members, the map holds the same list
+  ✓ STRUCTURE_STATE                  87 members, each made of parts the map holds. The slow engine test proves the list itself
+  ✓ code.almanac.RARITY              11 cells with no line, the map holds the same list
+  ✓ code.dayMetrics.labels           4 cells with no line, the map holds the same list
+  ✓ code.compatMetrics.labels        5 cells with no line, the map holds the same list
+  ✓ code.almanac.BOND_KIND           4 cells with no line, the map holds the same list
+  ✓ code.AlmanacViews.CODEX_NOTE     3 cells with no line, the map holds the same list
+  ✓ code.CodexScreen.ref             1 cell with no line, the map holds the same list
+  ✓ code.yearReactions.REACTION_ID   1 cell with no line, the map holds the same list
+✓ the members of 23 axes are listed and equal the code

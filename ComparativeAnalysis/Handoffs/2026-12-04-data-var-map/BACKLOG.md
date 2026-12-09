@@ -581,3 +581,12 @@ The QA baseline was paused at 7 of 81 live jobs (17:40) so G4 and G5 walk side b
 - Confirmed by the checker: content file changed only by added units, each main's code words. CODEX_NOTE lock off is right. Merge keeps both batches. dayMetrics unreachable on live. Dev app core went down with wave 2 (781.08 to 736.96 KB). Main's dev build already warned.
 - Notes for CLEANUP: `nodes()` keeps a `{token}` on a null value and MetricBars prints nothing outside 1 to 5 (no input reaches either). G5's in-step check in the template tool is loose for screens added later. Proof 7 is valid only against the pre-switch main build (L0b), by design.
 - G6 (wave 3) started on b3de6e95 from `work/30/G6/BRIEF.md`. It rebases when wave 2 lands.
+
+### 2026-12-09: G6 done but the screens (head 25c627f9 on b3de6e95, 19 commits)
+
+- T: the seven generated modules deleted (every string also in the station, checked by script). build-domains-content and build-dm-pools deleted. Four generators and export-reading-templates moved to tools/obsolete with their adopt paths. build-year-content stays live, --check by voice only. build-push-copy reads the content file: almanacCopy.js sha1 7edf06b0 before and after. QA tools read the loader or the station tables. The md check no longer counts the deleted modules as copies.
+- Cleanup: tool messages, the content-chunk guard of sizes, headers, 39 line cites, map notes, 25 fixed labels, GATE_ZH (four words to __ore by script), three level aria labels, a pool-order check.
+- For the owner (listed, not chosen): the draft lines, a gate-name form without "Gate", calculator PATTERNS, "Keep the mix." in two files.
+- Kept on: the ELEMENTS, EL_HZ and GATES locks (screens print engine keys as words).
+- Proofs: render 8,019/8,019, proof 7 exit 0, proof 8 0 of 1,439,840 values differ beside the two export keys changed on purpose. Gates green. Sizes unchanged.
+- Sent back: rebase onto the mended wave 2 head 25538569, gates and proofs again, a file-by-file live dist diff against the walked wave 2 build.

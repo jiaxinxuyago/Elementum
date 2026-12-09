@@ -1,0 +1,3 @@
+proof 5, the planted breaks in scratchpad/G6/wtPlant (a scratch tree of 25c627f9, removed after):
+1. levels.json stand frame aria.level 'of 5' -> 'of five': level-aria-proof 312 of 312 cases differ, exit 1. G5's render (text only) sees no aria label: 0 of 8019 differ. The aria labels are read by the director's walk (qa-words-same reads aria labels).
+2. tpl_almanac head.energy.action.grow 'widens your reach' -> 'widens your whole reach': build-push-copy --check exit 1, it names workers/push/almanacCopy.js.

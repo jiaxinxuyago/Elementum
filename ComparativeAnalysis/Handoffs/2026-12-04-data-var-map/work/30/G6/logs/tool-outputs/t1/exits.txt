@@ -1,0 +1,10 @@
+qa-data-var-map exit 0 2s
+qa-depth-golden exit 0 0s
+qa-year-coverage exit 0 6s
+qa-domains-coverage exit 0 1s
+qa-domains-shape exit 0 1s
+qa-reading-coverage exit 0 46s
+qa-measures-spread exit 0 3s
+qa-almanac-golden exit 0 0s
+7edf06b01971bb1da48c18e03d8f70781a118ff5  workers/push/almanacCopy.js
+done

@@ -1,0 +1,5 @@
+src/content/positions.js: 8 exports in both, 0 differ. Only in the base: GATE_ZH. Only in the head: none.
+src/content/readingContentLoader.js: 5 exports in both, 0 differ. Only in the base: none. Only in the head: none.
+src/content/readingContentEager.js: 2 exports in both, 0 differ. Only in the base: none. Only in the head: none.
+src/components/journey/journeyData.js: 33 exports in both, 0 differ. Only in the base: none. Only in the head: POOL_DOORS.
+src/components/journey/journeyWords.js: 26 exports in both, 0 differ. Only in the base: none. Only in the head: levelAria.

@@ -1,0 +1,12 @@
+117 cases, 6 modules -> values.w1.json (86969547 bytes)
+== joined
+same    tables > glossary (60 leaves)
+cases: 117. Leaves compared: 1439840. Station keys the charts reached: 1857 (0 read a draft line).
+whole dumps byte for byte the same: true
+PASS: 0 differences
+117 cases, 6 modules -> values.nodev.json (86969547 bytes)
+== dev part withheld
+same    tables > glossary (60 leaves)
+cases: 117. Leaves compared: 1439840. Station keys the charts reached: 1857 (0 read a draft line).
+whole dumps byte for byte the same: true
+PASS: 0 differences

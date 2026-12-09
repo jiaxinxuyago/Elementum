@@ -1,0 +1,28 @@
+1203 charts rendered in 42s (0 threw), 6 Almanac dates each, Blueprint rules v2 (live)
+
+ok   Domains · hub card              0 of    9624 lines fail (0.00%)
+ok   Domains · headline              0 of    9624 lines fail (0.00%)
+ok   Domains · How you are           0 of    9624 lines fail (0.00%)
+ok   Domains · seat                  0 of   14510 lines fail (0.00%)
+ok   Domains · gap row               0 of    2706 lines fail (0.00%)
+ok   Domains · By decade             0 of   23563 lines fail (0.00%)
+ok   Domains · page                  0 of   18222 lines fail (0.00%)
+ok   Domains · Blueprint             0 of   24104 lines fail (0.00%)
+ok   Life Chapters                   0 of   41539 lines fail (0.00%)
+ok   Stars                           0 of   29415 lines fail (0.00%)
+ok   Almanac · hub                   0 of   18695 lines fail (0.00%)
+ok   Almanac · day                   0 of   99458 lines fail (0.00%)
+ok   Almanac · month                 0 of   59464 lines fail (0.00%)
+ok   Almanac · year                  0 of   19248 lines fail (0.00%)
+ok   Day Master · stem lines         0 of    8421 lines fail (0.00%)
+ok   Day Master · how you run        0 of    1203 lines fail (0.00%)
+ok   Day Master · energy rows        0 of   30075 lines fail (0.00%)
+ok   Day Master · type               0 of    4759 lines fail (0.00%)
+
+Archetypes reached:
+  day stems 10/10 · season cells 120/120 (fewest 3 charts) · strength bands 5/5 · conditions 3
+  structures 11: Steward structure · 正财格 129 · General structure · 七杀格 128 · Magistrate structure · 正官格 127 · Sage structure · 正印格 127 · Horizon structure · 偏财格 127 · Self-made structure · 建禄格 123 · Virtuoso structure · 伤官格 121 · Artisan structure · 食神格 112 · Alchemist structure · 偏印格 95 · Rival structure · 月劫格 60 · Rival structure · 月刃格 54
+  structure states 23: Steward · Formed. 122 · Sage · Formed. 120 · Horizon · Formed. 113 · Self-made · Formed. 107 · General · Formed. 103 · Virtuoso · Formed. 103 · Rival · Formed. 102 · Artisan · Formed. 102 · Magistrate · Formed. 92 · Alchemist · Formed. 67 · Alchemist · Formed, under strain. 28 · General · Formed, under strain. 24 · Magistrate · Formed, under strain. 23 · Self-made · Formed, under strain. 16 · Horizon · Formed, under strain. 14 · Rival · Formed, under strain. 12 · Magistrate · Broken. 12 · Artisan · Formed, under strain. 10 · Virtuoso · Formed, under strain. 10 · Virtuoso · Broken. 8 · Steward · Formed, under strain. 7 · Sage · Formed, under strain. 7 · General · Broken. 1
+  chapter now: hour 635 · month 237 · year 173 · day 158 · hour known 884 · hour unknown 319
+
+PASS: every line on every section is written, for every chart and date reached.

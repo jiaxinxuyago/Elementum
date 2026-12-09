@@ -1,0 +1,12 @@
+1800 pages (200 charts)
+  seat beats                      0 of 1600 pages close twice or more on ", and you"
+  decade lines                    0 of 1600 pages close twice or more on ", and you"
+  year lines                      0 of 1600 pages close twice or more on ", and you"
+  Blueprint missing and needs     0 of 200 pages close twice or more on ", and you"
+  Blueprint seen                  0 of 200 pages close twice or more on ", and you"
+  Blueprint bonds                 0 of 200 pages close twice or more on ", and you"
+  decade lines restating their period: 0
+  repeated frames beyond two a Blueprint page: 0
+  ", and you" closes per domain page: mean 0.2, max 2
+0 of 1800 pages break R16 (0.0%)
+PASS: R16 holds on 95% of pages or more.

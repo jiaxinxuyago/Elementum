@@ -1,0 +1,216 @@
+#1 axes.json:731 [src/engine/depth/stars.js] cites 27 :: "count_source": "src/engine/depth/stars.js · STARS:27. STARS (line 27) holds 17. DAY_PILLAR_STARS (line 66) a
+     names: count_source@-  STARS@24,27,87,116  DAY_PILLAR_STARS@66,102
+     now 27: export const STARS = [
+#2 axes.json:3967 [src/components/reading/depthResolve.js] cites 210 :: ken of the keys STRUCTURE <id> · status.<status>.<breaker>. depthResolve.js builds it from structureOf’s breaker (BREAKER_ID, line 210). Engine: dense run: 16 of 16 met",
+     names: STRUCTURE@233,251,254  depthResolve@2,43,52,56,60,93  structureOf@26,231  BREAKER_ID@210,248
+     now 210: const BREAKER_ID = { 比劫: 'peers', 官杀混杂: 'mixed', 伤官: 'virtuoso', 七杀: 'general', 偏印: 'alchemist', 正官: 'magistra
+#3 axes.json:5927 [src/components/reading/chaptersResolve.js] cites 63 :: "count_source": "components/reading/chaptersResolve.js · liftOf at lines 63 (chapter), 85 (decade), 173 and 193 (ye
+     names: count_source@-  chaptersResolve@2,29,34,138,163,203  liftOf@22,63,207
+     now 63: lift: (() => { const l = liftOf(ctx, energyMix(top, branch)); return { ...l, word: LIFT_WORD[l.step] }; })(),
+#4 variables.json:931 [src/content/positions.js] cites 47 :: nly in the md twin, lock_base). The code before the switch: content/positions.js (positionTerm (line 47), called at components/reading/position
+     names: lock_base@-  positionTerm@47,1144
+     now 47: export const positionTerm = (persona, slot) =>
+#5 variables.json:968 [src/content/positions.js] cites 49 :: nly in the md twin, lock_base). The code before the switch: content/positions.js (positionZh (line 49), called at components/reading/position
+     names: lock_base@-  positionZh@49,1144
+     now 49: export const positionZh = (godHz, slot) => unit('POSITION.term_zh', `${godId(godHz)}_${slot.id}`);
+#6 variables.json:996 [src/content/positions.js] cites 37 :: nly in the md twin, lock_base). The code before the switch: content/positions.js (SLOTS (line 37)). Each of the 70 seat files holds the
+     names: lock_base@-  SLOTS@37
+     now 37: export const SLOTS = [
+#7 variables.json:3957 [src/components/reading/ReadingPillarChartCard.jsx] cites 116 :: nly in the md twin, lock_base). The code before the switch: components/reading/ReadingPillarChartCard.jsx (line 116). B26 G4 (9 December 2026): ReadingPill
+     names: lock_base@-  ReadingPillarChartCard@2,63  B26@62  ReadingPill@-
+     now 116: <div className="hour-chip">{hourChip()[0]}<span className="go" style={{ cursor: 'pointer' }} onClick={onDiscov
+#8 variables.json:4748 [src/components/journey/LadderViews.jsx] cites 125 :: nly in the md twin, lock_base). The code before the switch: components/journey/LadderViews.jsx (line 125). R3 mend (8 December 2026): JourneySta
+     names: lock_base@-  LadderViews@-  JourneySta@-
+     now 125: <p className="ld-fn">{relationParts(row.name, row.fn)}.</p>
+#9 variables.json:8295 [src/engine/almanac/yearReactions.js] cites 94 :: "key": "WORLD (line 94)"
+     names: WORLD@95,97
+     now 94: // (code.heluo.GRID), read from the content file by heluo.js hexName (B26 G3).
+#10 variables.json:9642 [src/components/journey/journeyData.js] cites 260-283 :: of the key in the station file. The code before the switch: components/journey/journeyData.js (buildGlossary (lines 260 to 283)). B26 G2 (9 December 2026): journeyDat
+     names: journeyData@2,658,855,857,1080,1087  buildGlossary@276  B26@1074  journeyDat@-
+     now 260: const W_CORE = sheet('core');
+#11 variables.json:9690 [src/components/reading/depthResolve.js] cites 44 :: n holds the words locked. The code before the switch: code: components/reading/depthResolve.js, STAR_GLOSS (line 44). B26 G2 (9 December 2026): depthResolv
+     names: depthResolve@2,43,52,56,60,93  STAR_GLOSS@44,52,126,131,153,173  B26@16  depthResolv@-
+     now 44: const STAR_GLOSS = Object.fromEntries([
+#12 variables.json:9956 [src/engine/depth/chartDepth.js] cites 36-38 :: "engine/depth/chartDepth.js:35 STRUCTURE_NAME (the eleven keys of the structures (正官 to 月劫), lines 36 to 38: the member of the STRUCTURE axis, the
+     names: chartDepth@2,39  STRUCTURE_NAME@35,39,112  STRUCTURE@-
+     now 36: '正官', '七杀', '正财', '偏财',
+#13 variables.json:10355 [src/components/onboarding/OnboardingSteps.jsx] cites 678 :: "proof": "components/onboarding/OnboardingSteps.jsx:498 calls searchCities(q, {count: 5}) and line 678 joins admin1 and country with a middle
+     names: OnboardingSteps@-  searchCities@28,509
+     now 678: border: `1px solid ${PAPER_HAIR}`,
+#14 variables.json:10638 [src/components/dashboard/ElementalDrawScreen.jsx] cites 107-116 :: "components/dashboard/ElementalDrawScreen.jsx:24 ELEMENT_HANZI (the five signs typed, printed as the glyph of the deck, lines 107 and 116. The Daily Draw: no B26 batch owns the
+     names: ElementalDrawScreen@4,35  ELEMENT_HANZI@24,107,116  B26@-
+     now 107: <FannedDeck pig={pig} glyph={ELEMENT_HANZI[deck]} />
+#15 variables.json:10648 [src/components/journey/RunSequence.jsx] cites 190 :: proof": "journeyData.js:30 EL_HZ holds the five characters. RunSequence.jsx:73 HAN holds the same five and prints one beside the core energy's name (line 190).",
+     names: journeyData@-  EL_HZ@-  RunSequence@118,246  HAN@73,190
+     now 190: <span className="dmr-corename"><InkDot el={m.core.el} size={44} Use={Use} /><b>{m.core.name}<i className="dmr-
+#16 variables.json:10719 [src/components/journey/RunSequence.jsx] cites 184 :: of the key in the station file. The code before the switch: components/journey/RunSequence.jsx (RunSequence, line 184). R3 mend (8 December 2026): MergedView
+     names: RunSequence@118,246  MergedView@-
+     now 184: 
+#17 variables.json:10754 [src/components/journey/DomainsViews.jsx] cites 72 :: of the key in the station file. The code before the switch: components/journey/DomainsViews.jsx (claim, line 72), and components/journey/DepthViews.jsx
+     names: DomainsViews@2,24,72,199  DepthViews@-
+     now 72: const claim = tops.length >= 2 ? frame('code.DomainsViews.claim', 'pair', { first: tops[0], second: tops[1] })
+#18 variables.json:10783 [src/components/journey/journeyData.js] cites 603-607 :: "key": "buildElementScreen · edge (lines 603 to 607)"
+     names: buildElementScreen@579,871,890,969
+     now 603: const pair = PAIR_CELLS[`${coreHz}_${r.hz}`] || null;
+#19 variables.json:10893 [src/components/journey/journeyData.js] cites 657 :: of the key in the station file. The code before the switch: components/journey/journeyData.js (buildElementScreen · mechTitle (line 657)). B26 G2 (9 December 2026): journeyDat
+     names: journeyData@2,658,855,857,1080,1087  buildElementScreen@579,871,890,969  mechTitle@658  B26@1074  journeyDat@-
+     now 657: // inside the corpus paragraphs, not in titles.
+#20 variables.json:10924 [src/components/journey/V5Views.jsx] cites 251-278 :: of the key in the station file. The code before the switch: components/journey/V5Views.jsx (AcrossChart (lines 251 to 278)). B26 G5 (9 December 2026), the J list
+     names: AcrossChart@17,251,255,259,262,265  B26@-
+     now 251: export function AcrossChart({ name, L, today, Use, onChapters, onToday }) {
+#21 variables.json:11037 [src/components/journey/V5Reader.jsx] cites 143 :: "proof": "V5Reader.jsx:141 draws one dot a page, line 143 prints `${cur + 1} of ${n} · ${min} min
+     names: 
+     now 143: <span>{cards ? `${cur + 1} of ${n} · ${min} min` : `${min} min`}</span>
+#22 variables.json:11059 [src/components/dashboard/ElementalDrawScreen.jsx] cites 90 :: "components/dashboard/ElementalDrawScreen.jsx:25 ELEMENTS (the five names typed, printed as the labels of the deck buttons, line 90. The Daily Draw: no B26 batch owns the
+     names: ElementalDrawScreen@4,35  ELEMENTS@25,81  B26@-
+     now 90: }}>{el}</button>
+#23 variables.json:11312 [src/components/reading/depthResolve.js] cites 290 :: "proof": "depthResolve.js:298 STATE_WORD has three states (shown, rooted, hidden) and line 290 builds \"{first need|second need|third
+     names: depthResolve@2,43,52,56,60,93  STATE_WORD@298,301
+     now 290: });
+#24 variables.json:11530 [src/components/reading/chaptersResolve.js] cites 135 :: "proof": "chaptersResolve.js:105 fromYear = birthYear + the chapter's start age, line 135 \"from {startYear}\" of a decade, line
+     names: chaptersResolve@2,29,34,138,163,203  fromYear@105  birthYear@78,81,82,105,212  startYear@85,136,138,163,178,200
+     now 135: if (dt === 'now' && minor) keys = [`ENERGY ${l.fn.toLowerCase()} · decade.${l.dir}.early.now`, ...keys];
+#25 variables.json:12089 [src/components/journey/JourneyStage.jsx] cites 597 :: of the key in the station file. The code before the switch: components/journey/JourneyStage.jsx (v5Next.chapters (line 597)). B26 G5 (9 December 2026): the screen
+     names: JourneyStage@2,155,599  B26@45
+     now 597: const v5Next = depth ? {
+#26 variables.json:12242 [src/components/dashboard/AIConsultantScreen.jsx] cites 194-219 :: "proof": "AIConsultantScreen.jsx:174 posts the context and the last twelve messages to the model proxy, lines 194 to 219 read the stream, line 264 draws each me
+     names: AIConsultantScreen@2,83
+     now 194: const reader = res.body.getReader();
+#27 variables.json:12445 [src/components/dashboard/almanac/AlmanacDayB1.jsx] cites 311 :: writes the five labels and the ends Instinct and Intellect. AlmanacDayB1.jsx:316 prints the label over each measure and line 311 sets two of them into the headline.",
+     names: AlmanacDayB1@219
+     now 311: <h1 className="paper-h">Your condition {when}</h1>
+#28 variables.json:12489 [src/components/dashboard/tabs/CompatB1.jsx] cites 78 :: 7 to 163 writes the seven labels and the ends You and Them. CompatB1.jsx:307 prints a label over each measure and measuresHead (line 78) sets one or two into the headline.",
+     names: CompatB1@72,75,102,179  measuresHead@75,78,243
+     now 78: function measuresHead(bars) {
+#29 variables.json:12726 [src/components/dashboard/almanac/almanacResolve.js] cites 86 :: of the key in the station file. The code before the switch: components/dashboard/almanac/almanacResolve.js (landing · clause (line 86)). B26 G3 (9 December 2026): almanacRes
+     names: almanacResolve@2,81,131,134,235  B26@8  almanacRes@-
+     now 86: function rolesOf(chart) {
+#30 variables.json:13339 [src/engine/almanac/index.js] cites 196 :: n holds the words locked. The code before the switch: code: engine/almanac/index.js, BOND_KIND keys, and 伏吟 at line 196. B26 G3 (9 December 2026): the year pag
+     names: BOND_KIND@43,193,209  B26@33,50
+     now 196: // branch) leads as a punish at that gate; it replaces any plain repeat the branch alone produced there.
+#31 variables.json:13456 [src/components/dashboard/almanac/AlmanacYearB2.jsx] cites 140 :: of the key in the station file. The code before the switch: components/dashboard/almanac/AlmanacYearB2.jsx (line 140). R3 mend (8 December 2026): AlmanacVie
+     names: AlmanacYearB2@85  AlmanacVie@-
+     now 140: {title ? <h2 className="paper-h2">{title}</h2> : null}
+#32 variables.json:13484 [src/components/dashboard/tabs/ProfileScreen.jsx] cites 64 :: n holds the words locked. The code before the switch: code: components/dashboard/tabs/ProfileScreen.jsx, line 64: energyCurrent. B26 G4 (9 December 2026
+     names: ProfileScreen@2,33,64  energyCurrent@64,121  B26@64
+     now 64: const energyCurrent = unit('code.ProfileScreen.energy_current', chart?.dayMaster?.polarity === 'yin' ? 'yin' :
+#33 variables.json:13504 [src/components/dashboard/tabs/ProfileScreen.jsx] cites 67-74 :: "key": "line 67 to 74: tstStr"
+     names: tstStr@68,74,119
+     now 67: const lon = chart?.meta?.longitude;
+#34 variables.json:13571 [src/components/dashboard/ChartResonanceScreen.jsx] cites 22-33 :: "components/dashboard/ChartResonanceScreen.jsx:21 HOURS (the twelve branches of the rows (br), lines 22 to 33, with the representative hour and the t
+     names: ChartResonanceScreen@2,20,36,57,67,137  HOURS@20,21,36,60
+     now 22: { br: '子', sign: H('子', 'sign'), animal: H('子', 'animal'), win: H('子', 'window'), h: 0, tags: ['night', 'still
+#35 variables.json:13664 [src/components/dashboard/ChartResonanceScreen.jsx] cites 136-140 :: of the key in the station file. The code before the switch: components/dashboard/ChartResonanceScreen.jsx (line 136 to 140: confNote). B26 G4 (9 December 2026): C
+     names: ChartResonanceScreen@2,20,36,57,67,137  confNote@136,137,153  B26@20,36,103
+     now 136: const confNote = unit(
+#36 variables.json:13695 [src/components/dashboard/ChartResonanceScreen.jsx] cites 161-165 :: of the key in the station file. The code before the switch: components/dashboard/ChartResonanceScreen.jsx (line 161 and 165). B26 G4 (9 December 2026): ChartResona
+     names: ChartResonanceScreen@2,20,36,57,67,137  B26@20,36,103  ChartResona@-
+     now 161: }}>{fillParts(said('runner'), { branch: h.sign, hour: DP2 ? h.win : h.animal })}</span>
+#37 pages.json:25 [src/App.jsx] cites 260 :: "how": "route loading (the screen state of App.jsx, FLOW line 260). __goto('loading')"
+     names: FLOW@297,369,540,541,545,578
+     now 260: // Outer shell — dark backdrop, centers phone + dev sidebar.
+#38 pages.json:47 [src/components/LoadingScreen.jsx] cites 42 :: re drawn for every reader and each takes the front in turn (LoadingScreen.jsx ELS, line 42). Not picked by the chart."
+     names: LoadingScreen@53  ELS@42,49,172,188
+     now 42: const ELS = [
+#39 pages.json:85 [src/App.jsx] cites 249-260 :: "how": "route step1 (App.jsx FLOW line 249 to 260). __goto('step1')"
+     names: FLOW@297,369,540,541,545,578
+     now 249: borderRadius: 40,
+#40 pages.json:156 [src/App.jsx] cites 249-260 :: "how": "route step2 (App.jsx FLOW line 249 to 260). __goto('step2')"
+     names: FLOW@297,369,540,541,545,578
+     now 249: borderRadius: 40,
+#41 pages.json:228 [src/App.jsx] cites 249-260 :: "how": "route step3 (App.jsx FLOW line 249 to 260). __goto('step3')"
+     names: FLOW@297,369,540,541,545,578
+     now 249: borderRadius: 40,
+#42 pages.json:300 [src/App.jsx] cites 249-260 :: "how": "route step4 (App.jsx FLOW line 249 to 260). __goto('step4')"
+     names: FLOW@297,369,540,541,545,578
+     now 249: borderRadius: 40,
+#43 pages.json:374 [src/App.jsx] cites 249-260 :: "how": "route step4a (App.jsx FLOW line 249 to 260). __goto('step4a')"
+     names: FLOW@297,369,540,541,545,578
+     now 249: borderRadius: 40,
+#44 pages.json:396 [src/components/onboarding/OnboardingSteps.jsx] cites 321 :: morning wood, midday fire, afternoon metal, evening earth (OnboardingSteps.jsx:281 to 288, ElementSign at line 321). The same for every reader. Not picked
+     names: OnboardingSteps@-  ElementSign@24,330
+     now 321: >
+#45 pages.json:462 [src/App.jsx] cites 249-260 :: "how": "route step5 (App.jsx FLOW line 249 to 260). __goto('step5')"
+     names: FLOW@297,369,540,541,545,578
+     now 249: borderRadius: 40,
+#46 pages.json:551 [src/App.jsx] cites 249-260 :: "how": "route step6 (App.jsx FLOW line 249 to 260). __goto('step6')"
+     names: FLOW@297,369,540,541,545,578
+     now 249: borderRadius: 40,
+#47 pages.json:597 [src/App.jsx] cites 249-260 :: "how": "route step6a (App.jsx FLOW line 249 to 260). __goto('step6a')"
+     names: FLOW@297,369,540,541,545,578
+     now 249: borderRadius: 40,
+#48 pages.json:644 [src/App.jsx] cites 249-260 :: "how": "route step7 (App.jsx FLOW line 249 to 260). __goto('step7')"
+     names: FLOW@297,369,540,541,545,578
+     now 249: borderRadius: 40,
+#49 pages.json:693 [src/App.jsx] cites 249-260 :: "how": "route step7a (App.jsx FLOW line 249 to 260). __goto('step7a')"
+     names: FLOW@297,369,540,541,545,578
+     now 249: borderRadius: 40,
+#50 pages.json:762 [src/App.jsx] cites 528 :: "how": "route welcome (App.jsx line 528). The block div.welcome-tagline holds t
+     names: 
+     now 528: useEffect(() => { prefetchScreens(); prefetchBackgrounds(); }, []);
+#51 pages.json:784 [src/components/onboarding/WelcomeScreen.jsx] cites 20 :: "note": "All ten plates cross-fade for every reader (WelcomeScreen.jsx WelcomePlates, line 20). Not picked by the chart."
+     names: WelcomeScreen@44  WelcomePlates@24,116
+     now 20: // The ten plates: the picture of a stem (its pinyin and element) and the stem whose archetype name is drawn u
+#52 pages.json:805 [src/components/onboarding/WelcomeScreen.jsx] cites 19 :: "note": "The ten names are typed again in WelcomeScreen.jsx WELCOME_PLATES (line 19), a code copy of the station names. All
+     names: WelcomeScreen@44  WELCOME_PLATES@23,29,34
+     now 19: // Today detour). `onContinue` — into onboarding (new chart / new device).
+#53 pages.json:11551 [src/components/journey/BlueprintFigures.jsx] cites 53 :: "note": "GatesFigure mode \"ties\" (BlueprintFigures.jsx:75, Arcs at line 53): the branches only, with an unbroken l
+     names: GatesFigure@10,75  BlueprintFigures@24,26,27,102,104
+     now 53: function Arcs({ arcs, up }) {
+#54 pages.json:17761 [src/components/journey/DepthViews.jsx] cites 281-282 :: e lines with the domain's name: the seats open with Seeker (DepthViews.jsx:258), By decade and By year open with Advisor (lines 281 and 282)."
+     names: DepthViews@2,182,236,240,258,268
+     now 281: {tab === 1 ? (adv ? (v.byDecade.length ? <FitPages blocks={passages(v.byDecade, (x) => <p className="paper-p">
+#55 pages.json:21040 [src/components/dashboard/almanac/almanacResolve.js] cites 57 :: "note": "headline() in almanacResolve.js:47 joins two units of TEMPLATED/tpl_almanac.json with \", and\" (line 57). The census gave ELEMENT_PAIR.head on
+     names: almanacResolve@2,81,131,134,235  TEMPLATED@26,30,31,38,54,58  tpl_almanac@26,30,31,34,35,36  ELEMENT_PAIR@-
+     now 57: if ((m = /^ENERGY ([a-z]+) · year\.([a-z_]+?)(\.b)?(\.early)?$/.exec(key))) return probe('tpl_chapters · ENERG
+#56 pages.json:22055 [src/engine/dayMetrics.js] cites 65 :: the tie between the day's branch and a branch of the chart (dayMetrics.js keeps its own copy of the seven words, line 65)"
+     names: dayMetrics@2,60,64,92,95
+     now 65: const tieVerb = (kind) => unit('code.compatMetrics.TIE_WORD', kind, 'verb');
+#57 pages.json:22196 [src/engine/dayMetrics.js] cites 65 :: the tie between the day's branch and a branch of the chart (dayMetrics.js keeps its own copy of the seven words, line 65)"
+     names: dayMetrics@2,60,64,92,95
+     now 65: const tieVerb = (kind) => unit('code.compatMetrics.TIE_WORD', kind, 'verb');
+#58 pages.json:23055 [src/components/dashboard/almanac/AlmanacViews.jsx] cites 49 :: "note": "×7: Sign in AlmanacViews.jsx:51, id sign-{kind} from signOf (line 49), drawn when the day's loudness is 2 or
+     names: AlmanacViews@2  signOf@54,57
+     now 49: const atNoon = (iso) => { const [y, m, d] = iso.split('-').map(Number); return new Date(y, m - 1, d, 12); };
+#59 pages.json:23153 [src/components/dashboard/almanac/almanacResolve.js] cites 57 :: "note": "×up to 6 rows. headline() in almanacResolve.js:47 joins two units of TEMPLATED/tpl_almanac.json with \", and\" (line 57). The census gave ELEMENT_PAIR.head on
+     names: almanacResolve@2,81,131,134,235  TEMPLATED@26,30,31,38,54,58  tpl_almanac@26,30,31,34,35,36  ELEMENT_PAIR@-
+     now 57: if ((m = /^ENERGY ([a-z]+) · year\.([a-z_]+?)(\.b)?(\.early)?$/.exec(key))) return probe('tpl_chapters · ENERG
+#60 pages.json:24050 [src/components/dashboard/almanac/almanacResolve.js] cites 57 :: "note": "headline() in almanacResolve.js:47 joins two units of TEMPLATED/tpl_almanac.json with \", and\" (line 57). The census gave ELEMENT_PAIR.head on
+     names: almanacResolve@2,81,131,134,235  TEMPLATED@26,30,31,38,54,58  tpl_almanac@26,30,31,34,35,36  ELEMENT_PAIR@-
+     now 57: if ((m = /^ENERGY ([a-z]+) · year\.([a-z_]+?)(\.b)?(\.early)?$/.exec(key))) return probe('tpl_chapters · ENERG
+#61 pages.json:24205 [src/components/dashboard/almanac/almanacResolve.js] cites 57 :: "note": "headline() in almanacResolve.js:47 joins two units of TEMPLATED/tpl_almanac.json with \", and\" (line 57). The census gave ELEMENT_PAIR.head on
+     names: almanacResolve@2,81,131,134,235  TEMPLATED@26,30,31,38,54,58  tpl_almanac@26,30,31,34,35,36  ELEMENT_PAIR@-
+     now 57: if ((m = /^ENERGY ([a-z]+) · year\.([a-z_]+?)(\.b)?(\.early)?$/.exec(key))) return probe('tpl_chapters · ENERG
+#62 pages.json:24379 [src/components/dashboard/almanac/almanacResolve.js] cites 57 :: "note": "headline() in almanacResolve.js:47 joins two units of TEMPLATED/tpl_almanac.json with \", and\" (line 57). The census gave ELEMENT_PAIR.head on
+     names: almanacResolve@2,81,131,134,235  TEMPLATED@26,30,31,38,54,58  tpl_almanac@26,30,31,34,35,36  ELEMENT_PAIR@-
+     now 57: if ((m = /^ENERGY ([a-z]+) · year\.([a-z_]+?)(\.b)?(\.early)?$/.exec(key))) return probe('tpl_chapters · ENERG
+#63 pages.json:24659 [src/components/dashboard/almanac/almanacResolve.js] cites 57 :: "note": "headline() in almanacResolve.js:47 joins two units of TEMPLATED/tpl_almanac.json with \", and\" (line 57). The census gave ELEMENT_PAIR.head on
+     names: almanacResolve@2,81,131,134,235  TEMPLATED@26,30,31,38,54,58  tpl_almanac@26,30,31,34,35,36  ELEMENT_PAIR@-
+     now 57: if ((m = /^ENERGY ([a-z]+) · year\.([a-z_]+?)(\.b)?(\.early)?$/.exec(key))) return probe('tpl_chapters · ENERG
+#64 pages.json:25536 [src/components/dashboard/almanac/almanacResolve.js] cites 57 :: "note": "×up to 5 rows. headline() in almanacResolve.js:47 joins two units of TEMPLATED/tpl_almanac.json with \", and\" (line 57). The census gave ELEMENT_PAIR.head on
+     names: almanacResolve@2,81,131,134,235  TEMPLATED@26,30,31,38,54,58  tpl_almanac@26,30,31,34,35,36  ELEMENT_PAIR@-
+     now 57: if ((m = /^ENERGY ([a-z]+) · year\.([a-z_]+?)(\.b)?(\.early)?$/.exec(key))) return probe('tpl_chapters · ENERG
+#65 obsolete.json:5112 [src/components/journey/JourneyStage.jsx] cites 1461 :: "lives_in": "src/components/journey/JourneyStage.jsx (the block elSec === 'dom', near line 1461) and EnergyJourney.jsx DomainMap and Do
+     names: lives_in@-  JourneyStage@2,155,599  elSec@196,442,445,1162,1167,1172  EnergyJourney@57,1067  DomainMap@57,1473
+     now 1461: </Box>
+#66 obsolete.json:5115 [src/components/journey/JourneyStage.jsx] cites 1067 :: les (EP1) and its doors lead to the parts mech and fn only (JourneyStage.jsx:1053 to 1055. The door openSec('dom') at line 1067 and line 1129 sits in the branch the sw
+     names: EP1@1054,1155  JourneyStage@2,155,599  openSec@488,1056,1057,1074,1098,1111
+     now 1067: boxes and the cards (EnergyJourney.jsx). The previous cards sit
+#67 obsolete.json:5143 [src/components/dashboard/almanac/AlmanacViews.jsx] cites 535-543 :: "lives_in": "src/components/dashboard/almanac/AlmanacViews.jsx · AlmanacYearB1, lines 535 to 543, 550 and 564 to 567 (TopAreas at 336, R
+     names: lives_in@-  AlmanacViews@2  AlmanacYearB1@522,581  TopAreas@339,407,427,436,553
+     now 535: const S = y.sign; const sec = (x) => <div className="al-card yr-sec" key={x.key || x.id}><h3>{x.title}{x.mark 
+#68 obsolete.json:5179 [src/components/dashboard/almanac/AlmanacViews.jsx] cites 532 :: "lives_in": "src/components/dashboard/almanac/AlmanacViews.jsx · AlmanacYearB1, lines 532, 545 to 549, 551 and 555 to 563",
+     names: lives_in@-  AlmanacViews@2  AlmanacYearB1@522,581
+     now 532: const tabs = React.useMemo(() => { const yr = Number(periodOf('year', today).start.slice(0, 4)); return [['bef
+#69 obsolete.json:5236 [src/components/dashboard/almanac/AlmanacViews.jsx] cites 552 :: "lives_in": "src/components/dashboard/almanac/AlmanacViews.jsx · AlmanacYearB1, line 552",
+     names: lives_in@-  AlmanacViews@2  AlmanacYearB1@522,581
+     now 552: </div>
+#70 obsolete.json:5258 [src/components/dashboard/almanac/AlmanacViews.jsx] cites 553 :: "lives_in": "src/components/dashboard/almanac/AlmanacViews.jsx · AlmanacYearB1, lines 553, 554 and 558",
+     names: lives_in@-  AlmanacViews@2  AlmanacYearB1@522,581
+     now 553: <div className="al-card"><div className="al-l"><span>{item.lived ? 'Where that year landed in your life' : 'Wh
+#71 obsolete.json:5280 [src/components/dashboard/almanac/AlmanacViews.jsx] cites 568-569 :: "lives_in": "src/components/dashboard/almanac/AlmanacViews.jsx · AlmanacYearB1, lines 568 to 569",
+     names: lives_in@-  AlmanacViews@2  AlmanacYearB1@522,581
+     now 568: {adv && item.which === 'now' && m.decade ? <div className="al-card"><div className="al-l"><span>Your decade · 
+#72 obsolete.json:5300 [src/components/dashboard/almanac/AlmanacViews.jsx] cites 578-602 :: "lives_in": "src/components/dashboard/almanac/AlmanacViews.jsx · AlmanacYearOld, lines 578 to 602",
+     names: lives_in@-  AlmanacViews@2  AlmanacYearOld@533,582,583
+     now 578: // pieces as a kit, so the two files do not import each other. A year whose words are not written falls back t

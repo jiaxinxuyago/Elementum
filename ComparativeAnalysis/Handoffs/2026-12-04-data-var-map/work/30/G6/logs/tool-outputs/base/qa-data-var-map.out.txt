@@ -1,0 +1,172 @@
+Proven against the code:
+  ✓ ELEMENT × 5                              list     engine/almanac/index.js ELEMENTS (the contract file holds the same five)
+  ✓ POLARITY × 2                             list     engine/calculator.js STEM_YIN, its distinct values
+  ✓ STEM × 10                                list     engine/calculator.js HS
+  ✓ BRANCH × 12                              list     engine/calculator.js EB
+  ✓ GOD × 10                                 list     engine/almanac/index.js GOD_ID
+  ✓ FAMILY × 5                               list     content/k2.js K2_FUNCTIONS
+  ✓ CONDITION × 3                            list     components/journey/journeyData.js CONDITION
+  ✓ REMEDY × 2                               list     components/journey/journeyData.js APPROACH, the terms that are not null
+  ✓ STRENGTH × 2                             keys     content/year.js YEAR_UNITS, react.<reaction>.<function>.<strength>
+  ✓ POLE × 3                                 list     content/ladder.js LADDER_TRY_POLE, its distinct values
+  ✓ DIRECTION × 2                            list     content/ladder.js LADDER_TRY_POLE without keep (ruling 28)
+  ✓ ROLE × 5                                 text     engine/energyRoles.js ROLE_ORDER
+  ✓ VOLUME × 5                               run      engine/energyRoles.js volumeOf over 0 to 100 percent
+  ✓ POSITION × 7                             list     content/positions.js SLOTS
+  ✓ GATE × 4                                 list     content/positions.js GATES
+  ✓ DOMAIN × 8                               list     engine/almanac/index.js DOMAINS
+  ✓ STAR × 19                                list     engine/depth/stars.js STARS and DAY_PILLAR_STARS, and the Void of voidOf
+  ✓ STAR_KIND × 2                            list     engine/depth/stars.js STARS and DAY_PILLAR_STARS, the distinct kind
+  ✓ STAR_FAMILY × 8                          text     components/journey/inkArt.jsx STAR_FAMILY, its distinct values
+  ✓ STRUCTURE × 11                           list     engine/depth/chartDepth.js STRUCTURE_NAME
+  ✓ STRUCTURE_STATUS × 3                     keys     content/depth.js DEPTH_UNITS, STRUCTURE <id> · status.<status>
+  ✓ BOND × 6                                 text     components/reading/depthResolve.js BOND_KEY, its distinct values
+  ✓ TG_PAIRING × 9                           list     content/tgPatterns.js TG_PATTERNS
+  ✓ LIFE_STAGE × 12                          text     engine/dayMetrics.js STAGES
+  ✓ TRIGRAM × 8                              text     engine/almanac/heluo.js TRI
+  ✓ HEXAGRAM × 64                            text     engine/almanac/heluo.js GRID, every cell
+  ✓ STEM·BAND × 30                           list     content/stemVariants.js STEM_VARIANTS
+  ✓ ELEMENT·GOD × 50                         list     content/k2.js K2_CELLS
+  ✓ ELEMENT·PAIR × 25                        list     content/pairs.js PAIR_CELLS
+  ✓ GOD·POSITION × 70                        list     content/positions.js POSITION_READINGS
+  ✓ ELEMENT_PAIR_OTHER × 20                  list     content/ladder.js LADDER.nature_pair, every cell
+  ✓ ELEMENT·GOD·DIRECTION × 100              product  ELEMENT 5 × GOD 10 × DIRECTION 2
+  ✓ ELEMENT·PAIR·CARRY_STATE × 115           list     content/pairs.js PAIR_CELLS, every carry state but the two turns (catalyst, friction)
+  ✓ STEM·ELEMENT × 50                        files    public/concept-arts/pairs/strip_*.png
+  ✓ ELEMENT·POLARITY × 10                    files    public/concept-arts/energy/hero_*.png
+  ✓ STEM·MONTH × 120                         list     engine/depth/seasonTable.js SEASON_TABLE, every cell
+  ✓ GOD·DOMAIN × 30                          list     engine/almanac/index.js RULING, every part of life a god rules
+  ✓ GOD·DOMAIN·PERIOD_SIDE × 60              product  GOD·DOMAIN 30 × PERIOD_SIDE 2
+  ✓ GOD·POSITION·DOMAIN × 160                list     content/positions.js POSITION_READINGS, every domain reading
+  ✓ TG_PAIRING·DOMAIN × 18                   list     content/tgPatterns.js TG_PATTERNS, every target
+  ✓ STAR·GATE × 68                           keys     content/depthStars.js STAR_UNITS, the distinct STAR <id> · reading.<gate>
+  ✓ GOD·SHOWN × 30                           product  GOD 10 × SHOWN 3
+  ✓ GOD·SEEN_KIND × 20                       product  GOD 10 × SEEN_KIND 2
+  ✓ DOMAIN·GATE × 21                         list     content/domains.js DOMAINS_CONTENT.gaps, every cell
+  ✓ FAMILY·VOLUME × 25                       list     content/ladder.js LADDER.in_you, every cell
+  ✓ FAMILY·LEVEL_BAND × 15                   list     content/ladder.js LADDER.notice, every cell
+  ✓ FAMILY·POLE × 15                         list     content/ladder.js LADDER.try, every cell
+  ✓ FAMILY·BRIDGE × 10                       list     content/ladder.js LADDER.try_bridged, every cell
+  ✓ FAMILY·DIRECTION × 10                    product  FAMILY 5 × DIRECTION 2
+  ✓ FAMILY·GATE·DIRECTION × 40               product  FAMILY 5 × GATE 4 × DIRECTION 2
+  ✓ FAMILY·DOMAIN·DIRECTION × 80             product  FAMILY 5 × DOMAIN 8 × DIRECTION 2
+  ✓ CONDITION·FAMILY × 12                    list     content/mergedReading.js NOW_LINE.fn_clause, every cell
+  ✓ LEVEL × 5                                run      engine/functionMetrics.js traitLevel over 0 to 100 percent
+  ✓ LEVEL_BAND × 3                           run      engine/functionMetrics.js bandOf over the five levels
+  ✓ THREAD_STAND × 5                         text     components/dashboard/tabs/CompatB1.jsx WHERE, the stands that are named
+  ✓ LIFT × 5                                 text     components/dashboard/almanac/almanacResolve.js LIFT_STEP
+  ✓ ENERGY_STATE × 7                         keys     content/almanac.js ALMANAC_UNITS, ENERGY <function> · day.<state>
+  ✓ PERIOD_SIDE × 2                          run      components/reading/domainsResolve.js decadePole over every role and condition
+  ✓ GROUND × 5                               run      engine/almanac/index.js groundRelation over every pair of elements
+  ✓ GROUND·DIRECTION × 10                    product  GROUND 5 × DIRECTION 2
+  ✓ CARRY_STATE × 8                          text     components/journey/journeyData.js CARRY_POLES
+  ✓ NEED_STATE × 7                           list     content/mergedReading.js TYPE_LINE.needs
+  ✓ BRIDGE × 2                               list     content/ladder.js LADDER.bridge
+  ✓ STRENGTH_TEST_OUTCOME × 4                list     content/mergedReading.js CODEX_TESTS.reason
+  ✓ TEST_RESULT × 3                          list     content/mergedReading.js CODEX_TESTS.season
+  ✓ STRUCTURE_RULE × 9                       keys     content/depth.js DEPTH_UNITS, structure_rule.<rule>
+  ✓ BREAKER × 16                             keys     content/depth.js DEPTH_UNITS, STRUCTURE <id> · status.<status>.<breaker>
+  ✓ BREAKER_DETAIL × 12                      keys     content/depth.js DEPTH_UNITS, STRUCTURE <id> · status.<status>.<breaker>.<detail>
+  ✓ SHOWN × 3                                keys     content/depth.js DEPTH_UNITS, GOD <id> · season_need.<shown>
+  ✓ SEEN_KIND × 2                            keys     content/depth.js DEPTH_UNITS, GOD <id> · seen.<kind>
+  ✓ GATE_SET × 11                            keys     content/depth.js DEPTH_UNITS, bond.<bond>.<gates>
+  ✓ BOND·GATE_SET × 41                       keys     content/depth.js DEPTH_UNITS, the distinct bond.<bond>.<gates>
+  ✓ YEAR_REACTION × 14                       list     engine/almanac/yearReactions.js REACTION_ID, its distinct values
+  ✓ YEAR_REACTION·FAMILY × 22                keys     content/year.js YEAR_UNITS, the distinct react.<reaction>.<function>
+  ✓ MEET_KIND × 4                            keys     content/year.js YEAR_UNITS, meet.<kind>
+  ✓ TURN_KIND × 3                            keys     content/year.js YEAR_UNITS, turn.<kind>
+  ✓ TURN_KIND·POLE × 9                       keys     content/year.js YEAR_UNITS, the distinct turn.<kind>.<pole>
+  ✓ DOMAIN_STATE × 4                         text     components/dashboard/almanac/almanacWords.js CUE_STATES
+  ✓ EVENT_KIND × 6                           list     engine/almanac/index.js KIND
+  ✓ EVENT_KIND·GATE × 24                     product  EVENT_KIND 6 × GATE 4
+  ✓ LANDING × 25                             list     engine/almanac/index.js KIND by content/positions.js GATES, and none
+  ✓ LEAD_KIND × 12                           list     engine/almanac/index.js RARITY.day
+  ✓ PILLAR_ECHO × 2                          keys     content/almanac.js ALMANAC_UNITS, tpl_almanac · pillar.<echo>
+  ✓ MARK × 5                                 text     engine/almanac/index.js MARK_SCORE
+  ✓ STAR_DAY × 8                             list     engine/almanac/index.js STAR_DAY
+  ✓ DAY_SIGN × 8                             list     icons/readingIcons.js READING_ICONS, the ids that start with sign-
+  ✓ TIE × 7                                  text     engine/compatMetrics.js TIE_KINDS
+  ✓ FUNCTION_MEASURE × 15                    list     content/metrics.js FUNCTION_METRICS, every bar
+  ✓ DAY_MEASURE × 5                          run      engine/dayMetrics.js dayMetrics on the reference chart, its bars
+  ✓ PAIR_MEASURE × 7                         run      engine/compatMetrics.js compatMetrics on two reference charts, its bars
+  ✓ FUNCTION_MEASURE·BAND × 75               list     content/metrics.js FUNCTION_METRICS: a trait by the bands of bandOf and the two sides, a style thread by its bands (ruling 9)
+  ✓ DAY_MEASURE·BAND × 15                    product  DAY_MEASURE 5 × LEVEL_BAND 3
+  ✓ PAIR_MEASURE·BAND × 21                   product  PAIR_MEASURE 7 × LEVEL_BAND 3
+  ✓ JIAZI × 60                               list     engine/calculator.js HS and EB, their least common multiple
+  ✓ ANIMAL × 12                              list     engine/almanac/yearSign.js YEAR_ANIMAL
+  ✓ WORLD_YEAR × 9                           text     engine/almanac/yearReactions.js WORLD
+  ✓ SOLAR_TERM × 12                          list     engine/almanac/solarTerms.js TERM_NAMES
+  ✓ PERIOD × 3                               list     engine/almanac/index.js RARITY
+  ✓ STAR_ARRIVAL_PERIOD × 2                  keys     content/depthStars.js STAR_UNITS, STAR <id> · arriving.<period>
+  ✓ LUNAR_SIDE × 2                           keys     content/year.js YEAR_UNITS, lunar.<side>
+  ✓ ELEMENT_PAIR_UNORDERED × 15              list     content/compatContent.js COMPAT_PAIR_TEXT
+  ✓ PAIR_RELATION × 5                        list     content/compatContent.js COMPAT_TEASER
+  ✓ COMPAT_ART × 11                          files    public/concept-arts/sections/compat_*.png
+  ✓ TENSE × 3                                run      components/reading/depthResolve.js gateTense over every gate and age
+  ✓ HEXAGRAM_LINE × 6                        keys     content/year.js YEAR_UNITS, hex.<n>.<line>
+  ✓ WORLD_PART × 10                          keys     content/year.js YEAR_UNITS, world.<sign>.<part>
+  ✓ TIER × 3                                 list     infra/pricing.js TIERS
+  ✓ ALTERNATE × 3                            keys     content/almanac.js ALMANAC_UNITS, ENERGY <function> · day.<state>.<a or b>, and content/depthChaptersEnergy.js ENERGY_CHAPTER_UNITS, ground.<relation>.<direction>.<b or c>
+  ✓ CODEX_ENTRY × 8                          text     components/dashboard/CodexScreen.jsx ENTRIES
+  ✓ STEM·BAND·PATTERN × 150                  product  STEM 10 × CONDITION 3 × CHART_PATTERN 5
+  ✓ CHART_PATTERN × 5                        list     contract/archetypeSchema.js PATTERNS
+  ✓ SCHEMA_LIFE_DOMAIN × 4                   list     contract/archetypeSchema.js VARY_CARDINALITY.lifeDomain
+  ✓ SELF_REPORT_CHAPTER × 5                  list     content/selfReportContent.js CHAPTER_ELEMENT
+  ✓ SELF_REPORT_DOMAIN × 5                   list     content/selfReportContent.js DOMAIN_ELEMENT
+  ✓ SELF_REPORT_CHAPTER·ELEMENT × 25         list     content/selfReportContent.js CHAPTER_ELEMENT, every cell
+  ✓ SELF_REPORT_DOMAIN·ELEMENT × 25          list     content/selfReportContent.js DOMAIN_ELEMENT, every cell
+  ✓ DRAW_DECK × 5                            list     content/elementalDraw.js DRAW_DECKS
+  ✓ SEASON_JOB × 6                           keys     content/depth.js DEPTH_UNITS, season_job.<job>
+Not proven here (15), with the reason:
+  · FAMILY·ENERGY_STATE × 17                 the cells the engine can reach, under the product. Proven by the slow test, npm run datamap:engine
+  · FAMILY·PERIOD·POLE × 13                  the cells the engine can reach, under the product. Proven by the slow test, npm run datamap:engine
+  · STRUCTURE_STATE × 87                     the states the engine meets over 337,129 charts. Proven by the slow test, npm run datamap:engine
+  · YEAR_REACTION·FAMILY·STRENGTH × 42       the cells the engine can reach, under the product. Proven by the slow test, npm run datamap:engine
+  · PERIOD_LEAD × 37                         the leads the engine meets. Proven by the slow test, npm run datamap:engine
+  · DOMAIN_MEASURE × 3                       read from a function body in a .jsx file (JourneyStage.jsx domMeasure)
+  · DOMAIN_MEASURE·BAND × 9                  a product, and DOMAIN_MEASURE is not proven here
+  · TIME_SPAN × 5                            the spans liftOf is called for, read from two resolvers
+  · PART × 0                                 no count of its own: the number of parts is on each variable
+  · TEMPLATED × 1                            one by definition: text written once for every reader
+  · CHART × 1                                one by definition: one chart a reader (ruling 41)
+  · PAIR × 1                                 one by definition: one pair at a time (ruling 46)
+  · NONE × 0                                 no class: a free number or date
+  · ROLE_STATE × 8                           obsolete. Read from the keys of two retired templates, no constant
+  · PRESENCE × 4                             obsolete. Empty in the station and read by nothing
+✓ data variable map: 118 of 133 axis counts equal the code (list 59, keys 22, run 8, text 14, files 3, product 12). Live axes: 109 of 122. 15 cannot be proven by this test.
+✓ data variable map: the cells with no line of 7 variables of code text equal the code (29 cells).
+  ✓ HEXAGRAM (64)                            the run 1 to 64 (engine/almanac/heluo.js GRID holds 64 cells)
+  ✓ ELEMENT_GOD (50)                         content/k2.js K2_CELLS, its keys
+  ✓ GOD_POSITION (70)                        content/positions.js POSITION_READINGS, its keys
+  ✓ ELEMENT_PAIR_OTHER (20)                  content/ladder.js LADDER.nature_pair, every cell
+  ✓ ELEMENT_GOD_DIRECTION (100)              the product of ELEMENT, GOD and DIRECTION
+  ✓ ELEMENT_PAIR_CARRY_STATE (115)           content/pairs.js PAIR_CELLS, every carry state of every pair but the two turns (catalyst, friction)
+  ✓ STEM_ELEMENT (50)                        public/concept-arts/pairs/strip_<stem>_<element>.png, every file
+  ✓ STEM_MONTH (120)                         engine/depth/seasonTable.js SEASON_TABLE, every cell
+  ✓ GOD_DOMAIN (30)                          engine/almanac/index.js RULING, every part of life a god rules
+  ✓ GOD_POSITION_DOMAIN (160)                content/positions.js POSITION_READINGS, every domain reading of every seat
+  ✓ TG_PAIRING_DOMAIN (18)                   content/tgPatterns.js TG_PATTERNS, every target of every pairing
+  ✓ STAR_GATE (68)                           content/depthStars.js STAR_UNITS, the distinct STAR <star> · reading.<gate>
+  ✓ DOMAIN_GATE (21)                         content/domains.js DOMAINS_CONTENT.gaps, every cell
+  ✓ FAMILY_GATE_DIRECTION (40)               the product of FAMILY, GATE and DIRECTION
+  ✓ FAMILY_DOMAIN_DIRECTION (80)             the product of FAMILY, DOMAIN and DIRECTION
+  ✓ CONDITION_FAMILY (12)                    content/mergedReading.js NOW_LINE.fn_clause, every cell
+  ✓ FAMILY_PERIOD_POLE (13)                  the product of FAMILY and the three signs of a period (grow, release, even), less Mind and Order even. The slow engine test proves the cells
+  ✓ BOND_GATE_SET (41)                       content/depth.js DEPTH_UNITS, the distinct bond.<bond>.<gates>
+  ✓ YEAR_REACTION_FAMILY (22)                content/year.js YEAR_UNITS, the distinct react.<reaction>.<function>
+  ✓ YEAR_REACTION_FAMILY_STRENGTH (42)       content/year.js YEAR_UNITS, every react.<reaction>.<function>.<strength>, less the two cells of one strength. The slow engine test proves the cells
+  ✓ LANDING (25)                             the 24 cells of EVENT_KIND_GATE, and none
+  ✓ PERIOD_LEAD (37)                         the leads of a period: a landing on a gate (EVENT_KIND by GATE), a mark that can lead, a star day that can lead, and return, turned, void and quiet. The slow engine test proves the cells
+✓ data variable map: the members of 22 axes equal the lists made again from the code, member for member. STRUCTURE_STATE: every member is made of parts the map holds, and the slow test (npm run datamap:engine) proves the list. Live axes with a rule and no list: PART.
+
+The recount: 307 of 307 station variables hold the lines the map counts. 0 differ. 0 could not be counted (planned, with no key of their own yet).
+  Every registry key, template and unit family of the station is claimed by a variable, a key or an obsolete row.
+  Code lines cited in the source: 1055. None is past the end of its file, and every line cited with a name of code still holds that name.
+  DAY_MEASURE holds 1 station file beside its card (Reading/Database/templates/by_axis/json/00_NEW_AXES/1_TO_WRITE/DAY_MEASURE), its home by ruling Q34. The twin tool mirrors it.
+  PAIR_MEASURE holds 1 station file beside its card (Reading/Database/templates/by_axis/json/00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE), its home by ruling Q34. The twin tool mirrors it.
+  DOMAIN_MEASURE holds 1 station file beside its card (Reading/Database/templates/by_axis/json/00_NEW_AXES/1_TO_WRITE/DOMAIN_MEASURE), its home by ruling Q34. The twin tool mirrors it.
+  DAY_MEASURE·BAND holds 1 station file beside its card (Reading/Database/templates/by_axis/json/00_NEW_AXES/1_TO_WRITE/DAY_MEASURE_BAND), its home by ruling Q34. The twin tool mirrors it.
+  PAIR_MEASURE·BAND holds 1 station file beside its card (Reading/Database/templates/by_axis/json/00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE_BAND), its home by ruling Q34. The twin tool mirrors it.
+  DOMAIN_MEASURE·BAND holds 1 station file beside its card (Reading/Database/templates/by_axis/json/00_NEW_AXES/1_TO_WRITE/DOMAIN_MEASURE_BAND), its home by ruling Q34. The twin tool mirrors it.
+  Every placeholder template points at the keys the station holds today.
+  No warning of the recount.

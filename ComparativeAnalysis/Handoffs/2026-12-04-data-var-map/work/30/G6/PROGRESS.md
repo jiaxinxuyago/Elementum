@@ -1,6 +1,6 @@
 # G6 progress
 
-RESUME: gates passed (scratchpad/G6/gates/gates.txt). Proofs running: bash work/30/G6/scripts/proofs.sh (done when scratchpad/G6/vp/finished exists). Then SUMMARY.
+RESUME: done. Head 25c627f9, SUMMARY.md written, report sent. Waiting for the director (rebase when wave 2 lands: git rebase --onto origin/main b3de6e95, then rebuild generated files by tool, and the screen walk when a slot opens).
 
 - 9 Dec: worktree made at b3de6e95. Scratch folder scratchpad/G6.
 
@@ -23,3 +23,4 @@ RESUME: gates passed (scratchpad/G6/gates/gates.txt). Proofs running: bash work/
 - Map free text, one commit each: e0ef5de3 (count source lines GRID, YEAR_ANIMAL, RARITY), e37f07ca (25 fixed labels that are variables), 3c03580d (BOND_KIND why :330), add99625 (K2_FUNCTIONS FAMILY_FN), 02042042 (joined notes in the past).
 - 2a8032c1 GATE_ZH retired to gates.json __ore (script work/30/G6/scripts/retire-gate-zh.mjs). 0534c94d three level aria labels read code.MetricBars.stand_words (proof 312 cases 0 differ). Found: GATE_OF (chartDepth.js:25) is read by no file, but ChaptersViews.jsx:148, 227 and domainsResolve.js:144 type gate names in sentences not in source.also: switching GATE_OF alone would wrongly take the GATES lock off. Listed for the director.
 - POOL_DOORS check committed. ElementalDraw and Codex element switch tried and reverted: DayPage.jsx:62, :122 (and other screens) print engine element keys as words, never listed in source.also, so the ELEMENTS lock must stay. Listed for the director.
+- Gates on 25c627f9 all pass (logs/gates.txt). Proofs: render 8,019 live and dev 0 differ, proof 7 exit 0, proof 8 as M2 (two export keys on purpose, 0 of 1,439,840 leaves with them aside), proof 5 planted breaks named. Dists kept at scratchpad/G6/dist_g6_live and dist_g6_dev. Base tree scratchpad/G6/wtBase kept for the checker.

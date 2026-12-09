@@ -1,0 +1,6 @@
+src/content/depthStars.js STAR_UNITS: 287 keys, equal to the station table
+src/content/depth.js DEPTH_UNITS: 534 keys, equal to the station table
+src/content/almanac.js ALMANAC_UNITS: 384 keys, equal to the station table
+src/content/depthChaptersEnergy.js ENERGY_CHAPTER_UNITS: 607 keys, equal to the station table
+src/content/year.js YEAR_UNITS: 1225 keys, equal to the station table
+src/content/domains.js DOMAINS_CONTENT: 7 keys, equal to the station table

@@ -1,0 +1,9 @@
+station json files 1076, distinct strings 55240; content strings 7854
+almanac.js: 384 strings, not in the station 0, not in the content files 0
+depth.js: 534 strings, not in the station 0, not in the content files 19
+depthChaptersEnergy.js: 607 strings, not in the station 0, not in the content files 0
+depthStars.js: 287 strings, not in the station 0, not in the content files 0
+year.js: 1225 strings, not in the station 0, not in the content files 0
+domains.js: 822 strings, not in the station 0, not in the content files 0
+dmPools.js: 610 strings, not in the station 0, not in the content files 140
+every string of the seven modules stands in the station
