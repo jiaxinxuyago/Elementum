@@ -200,7 +200,7 @@ export function resolveEnergyChapters(chart, positions, opts = {}) {
       newDecade: nextDec && y.year === nextDec.startYear ? nextDec.el : null,
       // a reader under sixteen reads the child year line (.early) where one is written (re-score rule 4a, 2026-12-04)
       ...unit([...(minor ? [`${ykey}.early`] : []), ykey], `{el} brings ${e.fn} for a whole year, and you feel it ${e.dir === 'grow' ? 'lift you' : 'weigh on you'}.`, { el: e.el }),
-      land: b ? { kind, gate: b.g, label: `${LAND_VERB[kind]} your ${GATE_NAME[b.g]}`, ...landU } : null,
+      land: b ? { kind, gate: b.g, label: words('code.chaptersResolve.land_label', 'one', NONE, NONE, { values: { verb: LAND_VERB[kind], gate: GATE_NAME[b.g] } }), ...landU } : null,
       stars: arrivingStars(chart, { stem: y.stem, branch: y.branch }, { hourUnknown: ctx.hourUnknown }).filter((s) => !s.natal && s.en && !(under && ROMANCE_GUESTS.has(s.id))).map((s) => ({ id: s.id, en: s.en })),
     };
   });

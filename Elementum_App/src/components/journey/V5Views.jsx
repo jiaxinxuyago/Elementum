@@ -170,7 +170,7 @@ export function AlbumHub({ m, g, depth, positions, hourUnknown, sealSrc, condIco
           <button type="button" className="v5-bt wide tall art" onClick={() => onOpen('chapters')}>
             <span className="v5-art" style={{ backgroundImage: `url('${SECTION_ART.chapters}')` }} />{stamp('chapters')}
             <span className="v5-ey">Your life chapters</span>
-            <b className="v5-cl">{nodes(frame('code.JourneyStage.v5Next'), { chapter: chapName })}{L.current ? ` · ${/^[AEIOU]/.test(L.current.persona) ? 'an' : 'a'} ${L.current.persona} decade` : ''}</b>
+            <b className="v5-cl">{nodes(frame('code.JourneyStage.v5Next'), { chapter: chapName })}{L.current ? frame('code.JourneyStage.decade_clause', '-', { an: /^[AEIOU]/.test(L.current.persona) ? 'an' : 'a', persona: L.current.persona }) : ''}</b>
             <span className="v5-life"><LifeLine positions={positions} age={L.age} hourUnknown={hourUnknown} /></span>
             <span className="v5-ft">{mins.chapters ? `${mins.chapters} min` : ''}<span className="readcirc sm"><Use id="ico-arrow-r" /></span></span>
           </button>
@@ -256,13 +256,13 @@ export function AcrossChart({ name, L, today, Use, onChapters, onToday }) {
   if (!dec.length && !hits.length) return null;
   return (
     <div className="cardstock el-tease v5-across">
-      <span className="laylab">{name.toUpperCase()} ACROSS YOUR CHART</span>
+      <span className="laylab">{nodes(frame('code.V5Views.AcrossChart', 'head'), { NAME: name.toUpperCase() })}</span>
       {dec.length ? (
         <button type="button" className="v5-arow" onClick={onChapters}>
-          <span className="v5-alab">When it comes</span>
+          <span className="v5-alab">{frame('code.V5Views.AcrossChart', 'comes')}</span>
           {/* LCV2 (owner 2026-12-03): "the user won't be able to understand these represent age". Under the switch the row says AGE,
               and the line under it says "from age". The live wording is unchanged. */}
-          <span className={`v5-aval${DP2 ? ' aged' : ''}`}>{DP2 ? <em className="v5-aage">Age</em> : null}{L.strip.map((s) => <span key={s.startAge} className={cap(s.el) === name ? 'on' : ''}><InkDot el={s.el.toLowerCase()} size={cap(s.el) === name ? 26 : 18} Use={Use} /><small>{s.startAge}</small></span>)}</span>
+          <span className={`v5-aval${DP2 ? ' aged' : ''}`}>{DP2 ? <em className="v5-aage">{frame('code.V5Views.AcrossChart', 'age')}</em> : null}{L.strip.map((s) => <span key={s.startAge} className={cap(s.el) === name ? 'on' : ''}><InkDot el={s.el.toLowerCase()} size={cap(s.el) === name ? 26 : 18} Use={Use} /><small>{s.startAge}</small></span>)}</span>
           <span className="v5-anote">{DP2
             ? (dec.length === 1 ? frame('code.V5Views.AcrossChart', 'decade_one_aged', { age: dec[0].startAge, element: name }) : frame('code.V5Views.AcrossChart', 'decade_many_aged', { ages: dec.map((d) => d.startAge).join(', ').replace(/, ([^,]*)$/, ' and $1'), element: name }))
             : (dec.length === 1 ? frame('code.V5Views.AcrossChart', 'decade_one', { age: dec[0].startAge, element: name }) : frame('code.V5Views.AcrossChart', 'decade_many', { ages: dec.map((d) => d.startAge).join(', ').replace(/, ([^,]*)$/, ' and $1'), element: name }))}</span>
@@ -270,7 +270,7 @@ export function AcrossChart({ name, L, today, Use, onChapters, onToday }) {
       ) : null}
       {hits.length ? (
         <button type="button" className="v5-arow" onClick={onToday}>
-          <span className="v5-alab">When it returns</span>
+          <span className="v5-alab">{frame('code.V5Views.AcrossChart', 'returns')}</span>
           <span className="v5-anote">{loose(nodes(frame('code.V5Views.AcrossChart', hits.length > 1 ? 'returns_many' : 'returns_one'), { periods: hits.map(([, l]) => l).join(', ').replace(/, ([^,]*)$/, ' and $1'), element: name }))}</span>
         </button>
       ) : null}

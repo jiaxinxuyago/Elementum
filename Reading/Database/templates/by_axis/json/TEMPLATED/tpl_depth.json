@@ -1283,7 +1283,12 @@
         "units.STRUCTURE shangguan_ge · status.formed.none.seal": "Your talent rests on real study, and your sharp voice carries because you know what you are talking about. You say what others keep quiet about, with the study to prove it.",
         "units.TEMPLATED tpl_depth · bond.harm.year_hour": "You notice a tone or a rule from your childhood rubbing at how you treat the children you raise or train, and smooth it over before it grows."
       }
-    }
+    },
+    "figure_rows": {
+      "stems": "in plain view",
+      "branches": "inside"
+    },
+    "blueprint_title": "{An} {name} · {zh}"
   },
   "$provenance": [
     {
@@ -6195,6 +6200,36 @@
         "Elementum_App/src/components/reading/depthResolve.js shareWords",
         "Elementum_App/src/components/reading/depthResolve.js WHEN"
       ]
+    },
+    {
+      "field": "figure_rows",
+      "variable": "code.BlueprintFigures.row_label",
+      "forms": [
+        "stems",
+        "branches"
+      ],
+      "adopted_from": "app code, the words as the app held them at commit 6416a8e6 (9 December 2026): components/journey/BlueprintFigures.jsx:102 · components/journey/BlueprintFigures.jsx:104",
+      "date": "2026-12-09",
+      "ruling": "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 batch G5 (work/21/PLAN.md section 10: the words of the J lists). Read from the code by work/29/G5/scripts/jwords.mjs, never retyped.",
+      "batch": "B26 G5",
+      "note": "stems, branches: the labels of the two rows of the gates figure."
+    },
+    {
+      "field": "blueprint_title",
+      "variable": "code.depthResolve.blueprint_title",
+      "forms": [
+        "-"
+      ],
+      "adopted_from": "app code, the words as the app held them at commit 6416a8e6 (9 December 2026): components/reading/depthResolve.js:339",
+      "date": "2026-12-09",
+      "ruling": "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 batch G5 (work/21/PLAN.md section 10: the words of the J lists). Read from the code by work/29/G5/scripts/jwords.mjs, never retyped.",
+      "batch": "B26 G5",
+      "fills": {
+        "An": "A or An, by the first letter of the name (chosen in code)",
+        "name": "the name of the structure (code.chartDepth.STRUCTURE_NAME)",
+        "zh": "its Chinese name"
+      },
+      "note": "The title of the Blueprint: the structure's name with its article and its Chinese name."
     }
   ]
 }

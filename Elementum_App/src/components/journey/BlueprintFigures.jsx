@@ -21,9 +21,9 @@ import StemSeal from '../shared/StemSeal.jsx';
 const DOT = (el) => `/concept-arts/dots/dotf-${el}.png`;
 const ORDER = ['wood', 'fire', 'earth', 'metal', 'water'];
 const NAME = Object.fromEntries(ORDER.map((k) => [k, elName(k)]));
-const CAP = { year: 'Year', month: 'Month', day: 'Day', hour: 'Hour' };
+const CAP = Object.fromEntries(['year', 'month', 'day', 'hour'].map((g) => [g, unit('code.BlueprintFigures.CAP', g)]));
 const GATE_X = { year: 50, month: 150, day: 250, hour: 350 };   // column centres in a 400-wide figure
-const TIE_WORD = { bind: 'binds', frame: 'joins', clash: 'clashes', punish: 'punishes', harm: 'harms', selfpunish: 'repeats' };
+const TIE_WORD = Object.fromEntries(['bind', 'frame', 'clash', 'punish', 'harm', 'selfpunish'].map((k) => [k, unit('code.BlueprintFigures.TIE_WORD', k)]));
 const TIE_ZH = Object.fromEntries(['bind', 'frame', 'clash', 'punish', 'harm', 'selfpunish'].map((k) => [k, unit('code.BlueprintFigures.TIE_ZH', k)]));
 const SOFT = new Set(['bind', 'frame']);
 const ARC_H = 56;
@@ -99,9 +99,9 @@ export function GatesFigure({ cols, mode, bonds = [], pick = null, Use }) {
       {ties ? null : <div className="bpf-row bpf-caps">{cols.map((c) => <span key={c.key}>{CAP[c.key]}</span>)}</div>}
       {ties ? <Arcs arcs={arcsOf(bonds, true)} up /> : (
         <>
-          <span className="bpf-rowlab s">in plain view</span>
+          <span className="bpf-rowlab s">{unit('code.BlueprintFigures.row_label', 'one', 'stems')}</span>
           <div className="bpf-row bpf-stems">{cols.map((c) => cell(c, 'stem'))}</div>
-          <span className="bpf-rowlab b">inside</span>
+          <span className="bpf-rowlab b">{unit('code.BlueprintFigures.row_label', 'one', 'branches')}</span>
         </>
       )}
       <div className="bpf-row bpf-branches">{cols.map((c) => cell(c, 'branch'))}</div>

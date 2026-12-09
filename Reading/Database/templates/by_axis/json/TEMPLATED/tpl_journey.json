@@ -38,9 +38,22 @@
       "returns_many": "{periods} carry {element}. Open your Almanac.",
       "period_day": "Today",
       "period_month": "This month",
-      "period_year": "This year"
+      "period_year": "This year",
+      "head": "{NAME} ACROSS YOUR CHART",
+      "comes": "When it comes",
+      "age": "Age",
+      "returns": "When it returns"
     },
-    "next_chapters": "You are in your {chapter}"
+    "next_chapters": "You are in your {chapter}",
+    "relation_words": {
+      "feeds": "{El} feeds {El2}",
+      "shapes": "{El} shapes {El2}",
+      "own": "{El} is your own energy",
+      "own_none": "This energy"
+    },
+    "next_decade": " · {an} {persona} decade",
+    "chart_asks": "Your chart asks",
+    "keep_line": "Keep the mix."
   },
   "$provenance": [
     {
@@ -110,6 +123,83 @@
         "chapter": "the name of the chapter the reader is in, less a leading \"The \" (code.positions.GATES)"
       },
       "note": "JourneyStage.jsx v5Next.chapters. V5Views.jsx:173 and DepthViews.jsx:135 draw the same words in JSX with the chapter name in bold, and add the decade after it."
+    },
+    {
+      "field": "relation_words",
+      "variable": "code.EnergyJourney.relation_words",
+      "forms": [
+        "feeds",
+        "shapes",
+        "own",
+        "own_none"
+      ],
+      "adopted_from": "app code, the words as the app held them at commit 6416a8e6 (9 December 2026): components/journey/EnergyJourney.jsx:193 · components/journey/EnergyJourney.jsx:187",
+      "date": "2026-12-09",
+      "ruling": "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 batch G5 (work/21/PLAN.md section 10: the words of the J lists). Read from the code by work/29/G5/scripts/jwords.mjs, never retyped.",
+      "batch": "B26 G5",
+      "fills": {
+        "El": "the core element",
+        "El2": "the element it acts on (not the core)"
+      },
+      "note": "feeds, shapes: the caption and label of the relation mark between two energies neither of which is the core (RelationMark said, the third case). feeds, shapes: the caption and label of the relation mark between two energies neither of which is the core (RelationMark said, the third case). own: the label a screen reader reads on the core mark. own_none: what stands for {El} in own when the mark knows no element."
+    },
+    {
+      "field": "next_decade",
+      "variable": "code.JourneyStage.decade_clause",
+      "forms": [
+        "-"
+      ],
+      "adopted_from": "app code, the words as the app held them at commit 6416a8e6 (9 December 2026): components/journey/V5Views.jsx:173",
+      "date": "2026-12-09",
+      "ruling": "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 batch G5 (work/21/PLAN.md section 10: the words of the J lists). Read from the code by work/29/G5/scripts/jwords.mjs, never retyped.",
+      "batch": "B26 G5",
+      "fills": {
+        "an": "a or an, by the first letter of the decade's name (chosen in code)",
+        "persona": "the decade's name (its element)"
+      },
+      "note": "The decade after the chapter on the album's Life Chapters tile (V5Views.jsx) and the older beats (DepthViews.jsx, the name in bold)."
+    },
+    {
+      "field": "across_chart",
+      "variable": "code.V5Views.AcrossChart",
+      "forms": [
+        "head",
+        "comes",
+        "age",
+        "returns"
+      ],
+      "adopted_from": "app code, the words as the app held them at commit 6416a8e6 (9 December 2026): components/journey/V5Views.jsx:259 · components/journey/V5Views.jsx:262 · components/journey/V5Views.jsx:265 · components/journey/V5Views.jsx:273",
+      "date": "2026-12-09",
+      "ruling": "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 batch G5 (work/21/PLAN.md section 10: the words of the J lists). Read from the code by work/29/G5/scripts/jwords.mjs, never retyped.",
+      "batch": "B26 G5",
+      "fills": {
+        "NAME": "the element name in capitals"
+      },
+      "note": "head: the heading of the box. comes: the label of the decades row. age: the word over the start ages of the decades row (the design pass only, LCV2). returns: the label of the row of the periods."
+    },
+    {
+      "field": "chart_asks",
+      "variable": "code.EnergyJourney.chart_asks",
+      "forms": [
+        "-"
+      ],
+      "adopted_from": "app code, the words as the app held them at commit 6416a8e6 (9 December 2026): components/journey/EnergyJourney.jsx:325",
+      "date": "2026-12-09",
+      "ruling": "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 batch G5 (work/21/PLAN.md section 10: the words of the J lists). Read from the code by work/29/G5/scripts/jwords.mjs, never retyped.",
+      "batch": "B26 G5",
+      "note": "The label of the thread whose two ends are the role words (Release, Grow) on the energy page."
+    },
+    {
+      "field": "keep_line",
+      "variable": "code.journeyData.keep_line",
+      "forms": [
+        "-"
+      ],
+      "adopted_from": "app code, the words as the app held them at commit 6416a8e6 (9 December 2026): components/journey/journeyData.js:855",
+      "date": "2026-12-09",
+      "ruling": "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 batch G5 (work/21/PLAN.md section 10: the words of the J lists). Read from the code by work/29/G5/scripts/jwords.mjs, never retyped.",
+      "batch": "B26 G5",
+      "note": "The line of an energy on a Balanced chart (journeyData.js characterLine, twice). CONDITION.fold_verdict of Balanced holds \"keep the mix.\" with a small k inside a longer line: another word."
     }
   ]
 }

@@ -5826,7 +5826,11 @@
       "decade": "With your {persona} decade, {start} to {end}",
       "decades": "With your {personas} decades, {start} to {end}"
     },
-    "years_lock": "The guests your years bring, from {first} to {last}, open with Advisor."
+    "years_lock": "The guests your years bring, from {first} to {last}, open with Advisor.",
+    "seeker_lock": {
+      "page": "Every guest’s reading, and the guests your decades bring, open with Seeker.",
+      "card": "Its full reading opens with Seeker."
+    }
   },
   "$provenance": [
     {
@@ -5938,6 +5942,19 @@
         "last": "the last year a guest visits"
       },
       "note": "Shown to Free and Seeker when a year of the next five brings a guest (DepthViews.jsx:403)."
+    },
+    {
+      "field": "seeker_lock",
+      "variable": "code.DepthViews.stars_seeker_lock",
+      "forms": [
+        "page",
+        "card"
+      ],
+      "adopted_from": "app code, the words as the app held them at commit 6416a8e6 (9 December 2026): components/journey/DepthViews.jsx:404 · components/journey/DepthViews.jsx:367",
+      "date": "2026-12-09",
+      "ruling": "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 batch G5 (work/21/PLAN.md section 10: the words of the J lists). Read from the code by work/29/G5/scripts/jwords.mjs, never retyped.",
+      "batch": "B26 G5",
+      "note": "page: the Seeker lock of the stars page (twice in DepthViews.jsx, the paper page and the cards). card: the lock line on a guest's card."
     }
   ]
 }

@@ -251,7 +251,13 @@
     "claim": {
       "single": "{domain} carries the most weight in your life.",
       "pair": "{first} and {second} carry the most weight in your life.",
-      "even": "Your life is spread evenly across its domains."
+      "even": "Your life is spread evenly across its domains.",
+      "rule_each": "{number} seats rule each of them.",
+      "rule_one": "{number} seats rule it.",
+      "hang_many": "{names} hang on one seat apiece.",
+      "hang_one": "{names} hangs on one seat.",
+      "none_many": "{names} have no ruler you can see yet.",
+      "none_one": "{names} has no ruler you can see yet."
     },
     "domain_intro": {
       "rules_one": "{Number} seat rules {domain} in your chart.",
@@ -1266,6 +1272,27 @@
         "DOMAIN": "the domain name in capitals"
       },
       "note": "door: the live page (DepthViews.jsx:322) adds \" ›\" after it. back: JourneyStage.jsx:1619 and :1674. eyebrow_caps and seat_lock are on the live page (DepthViews.jsx:293, :315), found by B26 S3."
+    },
+    {
+      "field": "claim",
+      "variable": "code.DomainsViews.claim",
+      "forms": [
+        "rule_each",
+        "rule_one",
+        "hang_many",
+        "hang_one",
+        "none_many",
+        "none_one"
+      ],
+      "adopted_from": "app code, the words as the app held them at commit 6416a8e6 (9 December 2026): components/journey/DomainsViews.jsx:74 · components/journey/DomainsViews.jsx:75 · components/journey/DomainsViews.jsx:76",
+      "date": "2026-12-09",
+      "ruling": "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 batch G5 (work/21/PLAN.md section 10: the words of the J lists). Read from the code by work/29/G5/scripts/jwords.mjs, never retyped.",
+      "batch": "B26 G5",
+      "fills": {
+        "number": "the number of seats, a number word (DomainsViews.jsx NUM)",
+        "names": "the part of life"
+      },
+      "note": "rule_each, rule_one: how many seats rule the heaviest parts (each of them) or part (it). hang_many, hang_one: the parts one seat rules. none_many, none_one: the parts no seat in sight rules."
     }
   ]
 }

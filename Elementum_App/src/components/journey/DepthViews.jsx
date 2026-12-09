@@ -132,7 +132,7 @@ export function DepthBeats({ d, positions, hourUnknown, Use, DOM, onOpen }) {
         <span className="sec-eyebrow">YOUR LIFE CHAPTERS</span>
         <div className="cardstock manual-tile dp-tile" role="button" tabIndex={0} onClick={() => onOpen('chapters')} onKeyDown={(e) => { if (e.key === 'Enter') onOpen('chapters'); }}>
           <div className="idg-line dp-line"><Use id="tab-today" className="idg-el" />
-            <span className="idg-t">{nodes(frame('code.JourneyStage.v5Next'), { chapter: <b>{L.chapters.find((c) => c.key === L.gateNow)?.name.replace(/^The /, '')}</b> })}{L.current ? <> · {/^[AEIOU]/.test(L.current.persona) ? 'an' : 'a'} <b>{L.current.persona}</b> decade</> : null}</span>
+            <span className="idg-t">{nodes(frame('code.JourneyStage.v5Next'), { chapter: <b>{L.chapters.find((c) => c.key === L.gateNow)?.name.replace(/^The /, '')}</b> })}{L.current ? <>{nodes(frame('code.JourneyStage.decade_clause'), { an: /^[AEIOU]/.test(L.current.persona) ? 'an' : 'a', persona: <b>{L.current.persona}</b> })}</> : null}</span>
             <Use id="ico-chev-r" className="dp-go" /></div>
           <LifeLine positions={positions} age={L.age} hourUnknown={hourUnknown} />
         </div>
@@ -221,7 +221,7 @@ function DomainMeasure({ x, domain }) {
   return (
     <div className="dp-measure" role="list" aria-label={`${domain} in measures`}>
       <div className="ink-row three" role="listitem" aria-label={`Weight: level ${x.weight} of 5`}><span className="ink-lab dp-mlab">Weight</span><BrushLevel level={x.weight} /><em className="dp-mcue">{x.seats === 0 ? 'no seat' : `${x.seats} ${x.seats === 1 ? 'seat' : 'seats'}`}</em></div>
-      {x.year ? <div className="ink-row three" role="listitem" aria-label={`This year: ${YEAR_CUE[x.year.dir]}, weight ${x.year.lvl} of 3`}><span className="ink-lab dp-mlab">This year</span><BrushLevel level={x.year.lvl} max={3} tone={x.year.dir} /><em className="dp-mcue">{YEAR_CUE[x.year.dir]}</em></div> : null}
+      {x.year ? <div className="ink-row three" role="listitem" aria-label={unit('code.AlmanacViews.CUE', 'label', 'year', '-', { values: { cue: YEAR_CUE[x.year.dir], n: x.year.lvl } })}><span className="ink-lab dp-mlab">This year</span><BrushLevel level={x.year.lvl} max={3} tone={x.year.dir} /><em className="dp-mcue">{YEAR_CUE[x.year.dir]}</em></div> : null}
       {x.effort ? <div className="ink-row three style" role="listitem" aria-label={`How it comes: nearer ${x.effort < 3 ? 'easily' : x.effort > 3 ? 'with effort' : 'neither'}`}><span className="ink-lab dp-mlab">How it comes</span><ThreadEnds at={x.effort} ends={['Easily', 'With effort']} /><em className="dp-mcue" /></div> : null}
     </div>
   );
@@ -364,7 +364,7 @@ function StarCard({ s, kind, seeker, art = false }) {
       <span className={`dp-star ${kind === 'help' ? 'gift' : kind}`} style={{ alignSelf: 'flex-start' }}>{s.en}</span><span className="dp-zh">a star · {s.zh}</span>
       <span className="dp-seatmeta">{s.where}</span>
       {shown(s.line) && <U u={s.line} className="dp-one" />}
-      {seeker ? readings.map((r, i) => <div key={i}>{r.label && <span className="dp-seatmeta">{r.label}</span>}<U u={r} />{shown(r.emptyNote) && <U u={r.emptyNote} />}</div>) : <p className="dp-locked">Its full reading opens with Seeker.</p>}
+      {seeker ? readings.map((r, i) => <div key={i}>{r.label && <span className="dp-seatmeta">{r.label}</span>}<U u={r} />{shown(r.emptyNote) && <U u={r.emptyNote} />}</div>) : <p className="dp-locked">{frame('code.DepthViews.stars_seeker_lock', 'card')}</p>}
     </div>
   );
 }
@@ -401,7 +401,7 @@ function StarsPaper({ S, tier, onUpgrade, onCodex, Use }) {
   const locks = (
     <>
       {years.length > 0 && !adv ? <Lock tier="Advisor" what={frame('code.DepthViews.stars_years_lock', '-', { first: years[0], last: years[years.length - 1] })} onUpgrade={onUpgrade} /> : null}
-      {!seeker ? <Lock what="Every guest’s reading, and the guests your decades bring, open with Seeker." onUpgrade={onUpgrade} /> : null}
+      {!seeker ? <Lock what={frame('code.DepthViews.stars_seeker_lock', 'page')} onUpgrade={onUpgrade} /> : null}
     </>
   );
   const hasLocks = (years.length > 0 && !adv) || !seeker;
@@ -454,7 +454,7 @@ export function StarsPage({ S, tier, onUpgrade, Use, onCodex = null }) {
           ))}
         </div>
       ) : <div className="cardstock dp-seats"><Lock tier="Advisor" what={frame('code.DepthViews.stars_years_lock', '-', { first: years[0], last: years[years.length - 1] })} onUpgrade={onUpgrade} /></div>)}
-      {!seeker && <Lock what="Every guest’s reading, and the guests your decades bring, open with Seeker." onUpgrade={onUpgrade} />}
+      {!seeker && <Lock what={frame('code.DepthViews.stars_seeker_lock', 'page')} onUpgrade={onUpgrade} />}
     </>
   );
 }
@@ -629,4 +629,4 @@ export function BlueprintPage({ B, tier, onUpgrade, seek, ease, Use, art = null,
     </>
   );
 }
-import { GATE_KEYS, gateWord, codexDoorLabel, claimParts, nodes, frame, cueWord, withTail } from './journeyWords.js';
+import { GATE_KEYS, gateWord, codexDoorLabel, claimParts, nodes, frame, cueWord, withTail, unit } from './journeyWords.js';

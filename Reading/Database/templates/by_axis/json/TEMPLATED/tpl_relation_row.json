@@ -16,6 +16,10 @@
       "retired_2026-12-07_live_words": {
         "pattern": "{El} is your {Relation}"
       }
+    },
+    "aria_tail": {
+      "open_page": ". Open its page",
+      "read_meaning": ". Read what it means in you"
     }
   },
   "$provenance": [
@@ -24,6 +28,19 @@
       "ruling": "B28 of the data variable map (the director, from the B25 audit of 7 December 2026): the station takes the words the live screen shows, and the older words are kept in __ore",
       "live_words_from": "Elementum_App/src/components/journey/RunSequence.jsx:90, MergedViews.jsx:382, AlmanacYearB2.jsx:171, 216, 345 (the plain form), LadderViews.jsx:125, EnergyJourney.jsx:252, FunctionReading.jsx:37 (with a full stop), EnergyJourney.jsx:65, MergedViews.jsx:567, 578 (with \" energy.\")",
       "older_words_to": "candidates.__ore.retired_2026-12-07_live_words.pattern"
+    },
+    {
+      "field": "aria_tail",
+      "variable": "tpl_relation_row · aria_tail",
+      "forms": [
+        "open_page",
+        "read_meaning"
+      ],
+      "adopted_from": "app code, the words as the app held them at commit 6416a8e6 (9 December 2026): components/journey/RunSequence.jsx:93 · components/journey/EnergyJourney.jsx:247",
+      "date": "2026-12-09",
+      "ruling": "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 batch G5 (work/21/PLAN.md section 10: the words of the J lists). Read from the code by work/29/G5/scripts/jwords.mjs, never retyped.",
+      "batch": "B26 G5",
+      "note": "open_page: what the label of an energy row adds after the relation sentence (the row opens the energy page). read_meaning: what the label of the function tile adds after the relation sentence."
     }
   ]
 }

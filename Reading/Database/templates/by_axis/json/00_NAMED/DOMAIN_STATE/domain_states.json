@@ -20,7 +20,8 @@
       "label": {
         "part": "{domain}: {cue}, weight {n} of 3",
         "bare": "{cue}, weight {n} of 3",
-        "read": ". Read it"
+        "read": ". Read it",
+        "year": "This year: {cue}, weight {n} of 3"
       }
     }
   },
@@ -52,6 +53,22 @@
         "n": "its weight, 1 to 3"
       },
       "note": "label.part: the label a screen reader reads on the stroke of a part of life. label.bare: the same label on a page that already names the part. label.read: added to the label of a stroke that opens its page."
+    },
+    {
+      "field": "cue",
+      "variable": "code.AlmanacViews.CUE",
+      "forms": [
+        "label.year"
+      ],
+      "adopted_from": "app code, the words as the app held them at commit 6416a8e6 (9 December 2026): components/journey/DepthViews.jsx:224",
+      "date": "2026-12-09",
+      "ruling": "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 batch G5 (work/21/PLAN.md section 10: the words of the J lists). Read from the code by work/29/G5/scripts/jwords.mjs, never retyped.",
+      "batch": "B26 G5",
+      "fills": {
+        "cue": "the cue word of the state",
+        "n": "its weight, 1 to 3"
+      },
+      "note": "label.year: the label a screen reader reads on the year row of a domain's measures."
     }
   ]
 }

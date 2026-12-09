@@ -46,6 +46,14 @@
       "harm": "害",
       "frame": "合",
       "selfpunish": "刑"
+    },
+    "tie_word": {
+      "bind": "binds",
+      "frame": "joins",
+      "clash": "clashes",
+      "punish": "punishes",
+      "harm": "harms",
+      "selfpunish": "repeats"
     }
   },
   "$provenance": [
@@ -74,6 +82,23 @@
       "ruling": "owner Q31, Q33 and Q34 (7 December 2026): every reading word has its station JSON as the one source, and a class with no station folder keeps its station JSON beside its card in its 00_ folder. Q35: the engine keeps its keys, the station holds the printed words. B26 batch S7 (work/21/PLAN.md). Read from the code by work/26/S7/scripts/write-station.mjs (spec.mjs), never retyped.",
       "batch": "B26 S7",
       "note": "The classical sign drawn over the line of a tie on the gates figure. Six kinds, four signs: bind and frame share one, punish and selfpunish share one. The keys stay in the code."
+    },
+    {
+      "field": "tie_word",
+      "variable": "code.BlueprintFigures.TIE_WORD",
+      "forms": [
+        "bind",
+        "frame",
+        "clash",
+        "punish",
+        "harm",
+        "selfpunish"
+      ],
+      "adopted_from": "app code, the words as the app held them at commit 6416a8e6 (9 December 2026): components/journey/BlueprintFigures.jsx:26",
+      "date": "2026-12-09",
+      "ruling": "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 batch G5 (work/21/PLAN.md section 10: the words of the J lists). Read from the code by work/29/G5/scripts/jwords.mjs, never retyped.",
+      "batch": "B26 G5",
+      "note": "The verb of a tie, the title over its sign on the ties figure (BlueprintFigures.jsx TIE_WORD). The verb of a tie, the title over its sign on the ties figure (BlueprintFigures.jsx TIE_WORD). The verb of a tie, the title over its sign on the ties figure (BlueprintFigures.jsx TIE_WORD). The verb of a tie, the title over its sign on the ties figure (BlueprintFigures.jsx TIE_WORD). The verb of a tie, the title over its sign on the ties figure (BlueprintFigures.jsx TIE_WORD). The verb of a tie, the title over its sign on the ties figure (BlueprintFigures.jsx TIE_WORD)."
     }
   ]
 }

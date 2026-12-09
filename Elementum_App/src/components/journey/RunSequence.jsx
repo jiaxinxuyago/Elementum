@@ -90,7 +90,7 @@ function PaperImg({ src, className }) {
 // one energy as a row on paper: its sign, what it is in the reader, its share, and the reader's own face through it
 function EnergyRow({ row, face, InkDot, Use, onOpen, down = false, why = false }) {
   return (
-    <button type="button" className={`dmr-en${down ? ' down' : ''}`} onClick={() => onOpen(row.el)} aria-label={`${relationText(row.name, row.fn)}. Open its page`}>
+    <button type="button" className={`dmr-en${down ? ' down' : ''}`} onClick={() => onOpen(row.el)} aria-label={`${relationText(row.name, row.fn)}${frame('tpl_relation_row · aria_tail', 'open_page')}`}>
       <span className="dmr-entop">
         <InkDot el={row.el} size={40} Use={Use} />
         <span className="dmr-enhead">

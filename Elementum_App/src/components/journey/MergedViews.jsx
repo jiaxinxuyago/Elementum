@@ -392,7 +392,7 @@ export function EnergySheet({ row, first, Use, DOM, art = false, artTodo = null,
             {/* owner 2026-12-01: no teaser line here, only the relation, catalyst or friction, and the function */}
             <div className="wm-cardtx">
               {relation ? <div className="wm-eq">{relation}</div> : null}
-              <span className="wm-fn"><FnMark fnKey={row.fnKey} size="mark" Use={Use} /><b>{row.fn}</b><small>{row.isCore ? 'your own energy' : 'its function for you'}</small></span>
+              <span className="wm-fn"><FnMark fnKey={row.fnKey} size="mark" Use={Use} /><b>{row.fn}</b><small>{row.isCore ? markWord('body') : 'its function for you'}</small></span>
             </div>
           </div>
         ) : strip
@@ -628,4 +628,4 @@ export function FirstReading({ m, g, sealSrc, Use, InkDot, onShare, onEnter, sta
     </div>
   );
 }
-import { roleWord, relationParts, nodes, frame } from './journeyWords.js';
+import { roleWord, relationParts, nodes, frame, markWord } from './journeyWords.js';

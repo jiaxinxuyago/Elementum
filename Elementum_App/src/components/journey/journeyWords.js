@@ -74,6 +74,9 @@ export const cueWord = (dir) => unit('code.AlmanacViews.CUE', String(dir ?? ''))
 /** The label of the Codex door. */
 export const codexDoorLabel = () => unit('code.AlmanacViews.CODEX_NOTE', 'door', 'label');
 
+/** A caption of the relation mark, by the family of the energy the core meets (action, body, expression, mind, order). */
+export const markWord = (fam, values) => unit('code.EnergyJourney.RelationMark', fam, NONE, NONE, values ? { values } : undefined);
+
 /** The back row of a domain page: the element's own prefix when the page was opened from an energy, else the frame
  *  of the domains, then the domain in capitals. */
 export const domainBack = (prefix, domain) => (prefix != null ? [prefix, domain.toUpperCase()] : nodes(frame('code.DepthViews.domain_frames', 'back'), { DOMAIN: domain.toUpperCase() }));

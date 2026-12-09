@@ -61,6 +61,18 @@
         "age_span_worded": "from age 48",
         "age_span_head": "From age 48"
       }
+    },
+    "life_key": {
+      "year": "childhood",
+      "month": "working prime",
+      "day": "home years",
+      "hour": "late life"
+    },
+    "cap": {
+      "year": "Year",
+      "month": "Month",
+      "day": "Day",
+      "hour": "Hour"
     }
   },
   "$provenance": [
@@ -72,6 +84,36 @@
       "ruling": "owner Q31, Q33 and Q34 (7 December 2026): every reading word has its station JSON as the one source, and a class with no station folder keeps its station JSON beside its card in its 00_ folder. Q35: the engine keeps its keys, the station holds the printed words. B26 batch S7 (work/21/PLAN.md). Read from the code by work/26/S7/scripts/write-station.mjs (spec.mjs), never retyped.",
       "batch": "B26 S7",
       "note": "Ten forms a gate, one for each spelling the code types. name: the gate (positions.js GATES). chapter: its chapter with The (positions.js CHAPTERS). chapter_short: the chapter with no The (CHAPTER of chaptersResolve.js and depthResolve.js). chapter_word: the one word of the chapter (DepthViews.jsx GATE_NAME, the strip of GuidanceHub.jsx). life: the part of life the gate stands for (engine/almanac/index.js GATE_LIFE). life_draft: the part of life as the draft line of a bond says it (depthResolve.js GATE_LIFE, read only where a bond has no written unit: the same words for the month and the hour, its own for the year and the day). age_span: the ages of the gate in words (domainsResolve.js GATE_SPAN). age_span_dash: the ages with a dash (DepthViews.jsx GATE_AGES). age_span_worded: the ages said as ages (DepthViews.jsx GATE_AGES_WORDED). age_span_head: the ages as a heading (ChaptersViews.jsx AGE_SPAN). The engine keeps the four keys (year, month, day, hour)."
+    },
+    {
+      "field": "life_key",
+      "variable": "code.DomainsViews.life_key",
+      "forms": [
+        "year",
+        "month",
+        "day",
+        "hour"
+      ],
+      "adopted_from": "app code, the words as the app held them at commit 6416a8e6 (9 December 2026): components/journey/DomainsViews.jsx:24",
+      "date": "2026-12-09",
+      "ruling": "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 batch G5 (work/21/PLAN.md section 10: the words of the J lists). Read from the code by work/29/G5/scripts/jwords.mjs, never retyped.",
+      "batch": "B26 G5",
+      "note": "The word of the stretch of life of each gate, under the life line of the older domains hub (DomainsViews.jsx KEY, in gate order). The word of the stretch of life of each gate, under the life line of the older domains hub (DomainsViews.jsx KEY, in gate order). The word of the stretch of life of each gate, under the life line of the older domains hub (DomainsViews.jsx KEY, in gate order). The word of the stretch of life of each gate, under the life line of the older domains hub (DomainsViews.jsx KEY, in gate order)."
+    },
+    {
+      "field": "cap",
+      "variable": "code.BlueprintFigures.CAP",
+      "forms": [
+        "year",
+        "month",
+        "day",
+        "hour"
+      ],
+      "adopted_from": "app code, the words as the app held them at commit 6416a8e6 (9 December 2026): components/journey/BlueprintFigures.jsx:24",
+      "date": "2026-12-09",
+      "ruling": "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 batch G5 (work/21/PLAN.md section 10: the words of the J lists). Read from the code by work/29/G5/scripts/jwords.mjs, never retyped.",
+      "batch": "B26 G5",
+      "note": "The caption of each gate on the gates figure of the Blueprint (BlueprintFigures.jsx CAP). The caption of each gate on the gates figure of the Blueprint (BlueprintFigures.jsx CAP). The caption of each gate on the gates figure of the Blueprint (BlueprintFigures.jsx CAP). The caption of each gate on the gates figure of the Blueprint (BlueprintFigures.jsx CAP)."
     }
   ]
 }

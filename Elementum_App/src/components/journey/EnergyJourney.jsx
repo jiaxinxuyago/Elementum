@@ -184,13 +184,13 @@ export function RelationMark({ a, b, verb, coreEl, sealSrc, size = 'md', Use, In
   useInkDefs();
   const k = size === 'sm' ? 30 : size === 'lg' ? 64 : 46;
   if (core) return (
-    <span className={`rm rm-${size} core`} role="img" aria-label={`${EL_NAME[el] || 'This energy'} is your own energy`}>
+    <span className={`rm rm-${size} core`} role="img" aria-label={frame('code.EnergyJourney.relation_words', 'own', { El: EL_NAME[el] || frame('code.EnergyJourney.relation_words', 'own_none') })}>
       <span className="rm-node you rm-breath"><img src={sealSrc} alt="" style={{ width: k + 8, height: k + 8 }} /></span>
-      <span className="rm-own"><b>主</b><em>your own energy</em></span>
+      <span className="rm-own"><b>主</b><em>{markWord('body')}</em></span>
     </span>
   );
   const feeds = verb === 'feeds';
-  const said = a === coreEl ? `You ${feeds ? 'feed' : 'shape'} ${EL_NAME[b]}` : `${EL_NAME[a]} ${feeds ? 'feeds' : 'shapes'} ${b === coreEl ? 'you' : EL_NAME[b]}`;
+  const said = a === coreEl ? markWord(feeds ? 'expression' : 'action', { El: EL_NAME[b] }) : b === coreEl ? markWord(feeds ? 'mind' : 'order', { El: EL_NAME[a] }) : frame('code.EnergyJourney.relation_words', feeds ? 'feeds' : 'shapes', { El: EL_NAME[a], El2: EL_NAME[b] });
   const sign = (x) => (x === coreEl
     ? <span className="rm-sign you" style={{ width: k, height: k }}><img src={sealSrc} alt="" style={{ width: k + 8, height: k + 8 }} /></span>
     : <span className="rm-sign" style={{ width: k, height: k }}><InkDot el={x} size={k} Use={Use} /></span>);
@@ -244,7 +244,7 @@ export function FunctionTile({ s, m, MetricBars, Use, onOpen, pill = null, tease
   const rows = s.fnReading?.ledger || [];
   const words = (rows.length ? rows.map((row) => row.word) : (r.adj || [])).slice(0, 3);
   return (
-    <div role="button" tabIndex={0} className="cardstock ej-tile ej-tile-fn" onClick={onOpen} onKeyDown={tileKey(onOpen)} aria-label={`${relationText(s.elName, s.fnLabel)}. Read what it means in you`}>
+    <div role="button" tabIndex={0} className="cardstock ej-tile ej-tile-fn" onClick={onOpen} onKeyDown={tileKey(onOpen)} aria-label={`${relationText(s.elName, s.fnLabel)}${frame('tpl_relation_row · aria_tail', 'read_meaning')}`}>
       {/* FNI1 (owner 2026-12-03): the function is introduced here, so its emblem stands beside the eyebrow and the heading */}
       <span className="fni-intro ej-fni">
         <FnMark fnKey={s.fnKey} size="emblem" Use={Use} />
@@ -322,7 +322,7 @@ export function EnergyMeasure({ s, m, MetricBars, onKeyword }) {
       {at ? (
         <div className="ink-rows ej-mdir" role="list" aria-label={`What your chart asks of ${s.elName}`}>
           <div className="ink-row style" role="listitem" aria-label={cl.dir === 'grow' ? 'Grow this energy' : cl.dir === 'release' ? 'Release this energy' : 'Keep this energy as it is'}>
-            <span className="ink-lab el-metric-lab">Your chart asks</span><ThreadEnds at={at} ends={[roleWord('release'), roleWord('grow')]} />
+            <span className="ink-lab el-metric-lab">{frame('code.EnergyJourney.chart_asks')}</span><ThreadEnds at={at} ends={[roleWord('release'), roleWord('grow')]} />
           </div>
         </div>
       ) : null}
@@ -457,4 +457,4 @@ export function EnergyLadder({ s, m, condition, dm, art, Use, InkDot, DOM, Metri
     </>
   );
 }
-import { elName, elHan, domainName, roleWord, relationParts, relationText } from './journeyWords.js';
+import { elName, elHan, domainName, roleWord, relationParts, relationText, markWord, frame } from './journeyWords.js';

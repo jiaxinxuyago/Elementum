@@ -5580,6 +5580,14 @@
               "flags": []
             },
             {
+              "var": "tpl_relation_row · aria_tail",
+              "type": "text.vocab",
+              "axis": "TEMPLATED",
+              "count": 1,
+              "flags": [],
+              "when": "the tail of the label a screen reader reads on the row (read only by a screen reader)"
+            },
+            {
               "var": "code.archetypeSchema.ELEMENTS",
               "type": "text.vocab",
               "axis": "ELEMENT",
@@ -7686,6 +7694,14 @@
               "flags": []
             },
             {
+              "var": "code.EnergyJourney.relation_words",
+              "type": "text.template",
+              "axis": "TEMPLATED",
+              "count": 1,
+              "flags": [],
+              "when": "the caption and label of a mark between two energies neither of which is the core (feeds, shapes), and the label of the core mark (own, own_none)"
+            },
+            {
               "var": "code.archetypeSchema.ELEMENTS",
               "type": "text.vocab",
               "axis": "ELEMENT",
@@ -7732,6 +7748,14 @@
               "axis": "TEMPLATED",
               "count": 1,
               "flags": []
+            },
+            {
+              "var": "tpl_relation_row · aria_tail",
+              "type": "text.vocab",
+              "axis": "TEMPLATED",
+              "count": 1,
+              "flags": [],
+              "when": "the tail of the label a screen reader reads on the row (read only by a screen reader)"
             },
             {
               "var": "code.archetypeSchema.ELEMENTS",
@@ -7849,6 +7873,14 @@
               "axis": "FUNCTION_MEASURE",
               "count": 15,
               "flags": []
+            },
+            {
+              "var": "code.EnergyJourney.chart_asks",
+              "type": "text.vocab",
+              "axis": "TEMPLATED",
+              "count": 1,
+              "flags": [],
+              "when": "the label of the thread whose two ends are the role words, on the energy page"
             }
           ],
           "type": "text.vocab",
@@ -7869,6 +7901,14 @@
               "axis": "POLE",
               "count": 3,
               "flags": []
+            },
+            {
+              "var": "code.journeyData.keep_line",
+              "type": "text.vocab",
+              "axis": "TEMPLATED",
+              "count": 1,
+              "flags": [],
+              "when": "the line of the energy's character on a Balanced chart"
             },
             {
               "var": "icon.ar",
@@ -9751,6 +9791,14 @@
               "flags": []
             },
             {
+              "var": "code.EnergyJourney.relation_words",
+              "type": "text.template",
+              "axis": "TEMPLATED",
+              "count": 1,
+              "flags": [],
+              "when": "the caption and label of a mark between two energies neither of which is the core (feeds, shapes), and the label of the core mark (own, own_none)"
+            },
+            {
               "var": "code.archetypeSchema.ELEMENTS",
               "type": "text.vocab",
               "axis": "ELEMENT",
@@ -10977,6 +11025,14 @@
               "flags": []
             },
             {
+              "var": "code.EnergyJourney.relation_words",
+              "type": "text.template",
+              "axis": "TEMPLATED",
+              "count": 1,
+              "flags": [],
+              "when": "the caption and label of a mark between two energies neither of which is the core (feeds, shapes), and the label of the core mark (own, own_none)"
+            },
+            {
               "var": "code.archetypeSchema.ELEMENTS",
               "type": "text.vocab",
               "axis": "ELEMENT",
@@ -11338,6 +11394,14 @@
               "axis": "STRUCTURE",
               "count": 11,
               "flags": []
+            },
+            {
+              "var": "code.depthResolve.blueprint_title",
+              "type": "text.template",
+              "axis": "TEMPLATED",
+              "count": 1,
+              "flags": [],
+              "when": "the frame of the title: the article and the dot before the Chinese name"
             }
           ],
           "type": "text.vocab",
@@ -11467,6 +11531,14 @@
               "axis": "CHART",
               "count": 1,
               "flags": []
+            },
+            {
+              "var": "code.BlueprintFigures.CAP",
+              "type": "text.vocab",
+              "axis": "GATE",
+              "count": 4,
+              "flags": [],
+              "when": "the caption of each gate column (over the stems, or under the branches on the ties figure)"
             }
           ],
           "type": "metric",
@@ -11487,6 +11559,14 @@
               "axis": "BOND",
               "count": 6,
               "flags": []
+            },
+            {
+              "var": "code.BlueprintFigures.TIE_WORD",
+              "type": "text.vocab",
+              "axis": "BOND",
+              "count": 6,
+              "flags": [],
+              "when": "the title over the sign of each tie"
             }
           ],
           "type": "text.vocab",
@@ -12369,6 +12449,22 @@
               "axis": "CHART",
               "count": 1,
               "flags": []
+            },
+            {
+              "var": "code.BlueprintFigures.row_label",
+              "type": "text.vocab",
+              "axis": "TEMPLATED",
+              "count": 1,
+              "flags": [],
+              "when": "the labels of the row of stems and the row of branches"
+            },
+            {
+              "var": "code.BlueprintFigures.CAP",
+              "type": "text.vocab",
+              "axis": "GATE",
+              "count": 4,
+              "flags": [],
+              "when": "the caption of each gate column (over the stems, or under the branches on the ties figure)"
             }
           ],
           "type": "metric",
@@ -12553,6 +12649,22 @@
               "axis": "CHART",
               "count": 1,
               "flags": []
+            },
+            {
+              "var": "code.BlueprintFigures.row_label",
+              "type": "text.vocab",
+              "axis": "TEMPLATED",
+              "count": 1,
+              "flags": [],
+              "when": "the labels of the row of stems and the row of branches"
+            },
+            {
+              "var": "code.BlueprintFigures.CAP",
+              "type": "text.vocab",
+              "axis": "GATE",
+              "count": 4,
+              "flags": [],
+              "when": "the caption of each gate column (over the stems, or under the branches on the ties figure)"
             }
           ],
           "type": "metric",
@@ -12860,6 +12972,22 @@
               "axis": "CHART",
               "count": 1,
               "flags": []
+            },
+            {
+              "var": "code.BlueprintFigures.row_label",
+              "type": "text.vocab",
+              "axis": "TEMPLATED",
+              "count": 1,
+              "flags": [],
+              "when": "the labels of the row of stems and the row of branches"
+            },
+            {
+              "var": "code.BlueprintFigures.CAP",
+              "type": "text.vocab",
+              "axis": "GATE",
+              "count": 4,
+              "flags": [],
+              "when": "the caption of each gate column (over the stems, or under the branches on the ties figure)"
             }
           ],
           "type": "metric",
@@ -14834,6 +14962,14 @@
               ]
             },
             {
+              "var": "code.chaptersResolve.land_label",
+              "type": "text.template",
+              "axis": "TEMPLATED",
+              "count": 1,
+              "flags": [],
+              "when": "the frame of the landing label"
+            },
+            {
               "var": "code.positions.GATES",
               "type": "text.vocab",
               "axis": "GATE",
@@ -16775,6 +16911,14 @@
               "flags": [
                 "SPECIAL_FAMILY"
               ]
+            },
+            {
+              "var": "code.chaptersResolve.land_label",
+              "type": "text.template",
+              "axis": "TEMPLATED",
+              "count": 1,
+              "flags": [],
+              "when": "the frame of the landing label"
             },
             {
               "var": "code.positions.GATES",
@@ -19032,6 +19176,14 @@
               "flags": []
             },
             {
+              "var": "code.JourneyStage.decade_clause",
+              "type": "text.template",
+              "axis": "TEMPLATED",
+              "count": 1,
+              "flags": [],
+              "when": "the decade after the chapter, where the line names it (the album tile, the older beats)"
+            },
+            {
               "var": "code.positions.GATES",
               "type": "text.vocab",
               "axis": "GATE",
@@ -19196,6 +19348,14 @@
               "axis": "STRUCTURE",
               "count": 11,
               "flags": []
+            },
+            {
+              "var": "code.depthResolve.blueprint_title",
+              "type": "text.template",
+              "axis": "TEMPLATED",
+              "count": 1,
+              "flags": [],
+              "when": "the frame of the title: the article and the dot before the Chinese name"
             }
           ],
           "type": "text.vocab",
@@ -19327,6 +19487,14 @@
               "when": "Life Chapters: You are in your {chapter}"
             },
             {
+              "var": "code.JourneyStage.decade_clause",
+              "type": "text.template",
+              "axis": "TEMPLATED",
+              "count": 1,
+              "flags": [],
+              "when": "the decade after the chapter, where the line names it (the album tile, the older beats)"
+            },
+            {
               "var": "code.DomainsViews.claim",
               "type": "text.template",
               "axis": "TEMPLATED",
@@ -19365,6 +19533,14 @@
               "count": 11,
               "flags": [],
               "when": "Blueprint: \"A {name} structure\""
+            },
+            {
+              "var": "code.depthResolve.blueprint_title",
+              "type": "text.template",
+              "axis": "TEMPLATED",
+              "count": 1,
+              "flags": [],
+              "when": "the frame of the title: the article and the dot before the Chinese name"
             }
           ],
           "type": "text.teaser",
@@ -19693,6 +19869,14 @@
               "flags": []
             },
             {
+              "var": "code.DepthViews.stars_seeker_lock",
+              "type": "text.vocab",
+              "axis": "TEMPLATED",
+              "count": 1,
+              "flags": [],
+              "when": "the Seeker lock of the page, and the lock line on a guest card"
+            },
+            {
               "var": "derived.date",
               "type": "derived",
               "axis": "NONE",
@@ -19719,6 +19903,14 @@
               "axis": "STRUCTURE",
               "count": 11,
               "flags": []
+            },
+            {
+              "var": "code.depthResolve.blueprint_title",
+              "type": "text.template",
+              "axis": "TEMPLATED",
+              "count": 1,
+              "flags": [],
+              "when": "the frame of the title: the article and the dot before the Chinese name"
             }
           ],
           "type": "text.vocab",
@@ -20277,6 +20469,14 @@
               "axis": "STRUCTURE",
               "count": 11,
               "flags": []
+            },
+            {
+              "var": "code.depthResolve.blueprint_title",
+              "type": "text.template",
+              "axis": "TEMPLATED",
+              "count": 1,
+              "flags": [],
+              "when": "the frame of the title: the article and the dot before the Chinese name"
             }
           ],
           "type": "text.vocab",

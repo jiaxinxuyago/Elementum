@@ -852,9 +852,9 @@ export function characterLine(r, condition) {
   if (r.isCore) {
     return condition === 'Overfueled' ? { pole: 'cond', verdict: `${pill('release', 'button')}.`, dir: 'release', verb: 'release' }
       : condition === 'Underfueled' ? { pole: 'cond', verdict: `${pill('grow', 'button')}.`, dir: 'grow', verb: 'grow' }
-        : { pole: 'cond', verdict: 'Keep the mix.', dir: 'keep', verb: 'keep' };
+        : { pole: 'cond', verdict: unit('code.journeyData.keep_line', 'one'), dir: 'keep', verb: 'keep' };
   }
-  if (condition === 'Balanced') return { pole: 'cond', verdict: 'Keep the mix.', dir: 'keep', verb: 'keep' };
+  if (condition === 'Balanced') return { pole: 'cond', verdict: unit('code.journeyData.keep_line', 'one'), dir: 'keep', verb: 'keep' };
   const friction = r.role === 'friction' || r.coreExcess;
   if (friction) return { pole: 'friction', verdict: `${pill('release', 'button')}.`, dir: 'release', verb: 'release' };
   return { pole: 'catalyst', verdict: `${pill('grow', 'button')}.`, dir: 'grow', verb: 'grow' };

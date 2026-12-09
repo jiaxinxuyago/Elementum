@@ -21,7 +21,7 @@ import { SectionArt } from './inkArt.jsx';
 
 const GATES = ['year', 'month', 'day', 'hour'];
 const GATE_NAME = Object.fromEntries(GATE_KEYS.map((g) => [g, gateWord(g, 'name')]));
-const KEY = ['childhood', 'working prime', 'home years', 'late life'];
+const KEY = () => GATE_KEYS.map((g) => devUnit('code.DomainsViews.life_key', g)); // dev only words: read when the hub is drawn
 const NUM = ['no', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven'];
 const STEP_HEAD = { Wealth: 'With money', Family: 'With your family', Career: 'At work', Social: 'With friends', Health: 'With your body', Love: 'In love', Mind: 'In your thinking', Growth: 'As you grow' };
 const list = (xs) => (xs.length < 2 ? xs.join('') : `${xs.slice(0, -1).join(', ')} and ${xs[xs.length - 1]}`);
@@ -58,7 +58,7 @@ export function LifeLine({ age, positions, lit = null, hourUnknown = false }) {
         })}
         <div className="dl-mark" style={{ left: `${agePos(age)}%` }}><span>you · {age}</span></div>
       </div>
-      <div className="dl-key">{KEY.map((k) => <span key={k}>{k}</span>)}</div>
+      <div className="dl-key">{KEY().map((k) => <span key={k}>{k}</span>)}</div>
     </div>
   );
 }
@@ -71,9 +71,9 @@ function hubClaim(dm) {
   const empty = ps.filter((p) => !p.seats.length).map((p) => p.domain);
   const claim = tops.length >= 2 ? frame('code.DomainsViews.claim', 'pair', { first: tops[0], second: tops[1] }) : tops.length ? frame('code.DomainsViews.claim', 'single', { domain: tops[0] }) : devUnit('code.DomainsViews.claim', 'one', 'even');
   const parts = [];
-  if (tops.length) parts.push(`${NUM[max] || max} seats rule ${tops.length > 1 ? 'each of them' : 'it'}.`);
-  if (singles.length) parts.push(`${list(singles)} ${singles.length > 1 ? 'hang on one seat apiece' : 'hangs on one seat'}.`);
-  if (empty.length) parts.push(`${list(empty)} ${empty.length > 1 ? 'have' : 'has'} no ruler you can see yet.`);
+  if (tops.length) parts.push(devUnit(CL, 'one', tops.length > 1 ? 'rule_each' : 'rule_one', '-', { values: { number: NUM[max] || max } }));
+  if (singles.length) parts.push(devUnit(CL, 'one', singles.length > 1 ? 'hang_many' : 'hang_one', '-', { values: { names: list(singles) } }));
+  if (empty.length) parts.push(devUnit(CL, 'one', empty.length > 1 ? 'none_many' : 'none_one', '-', { values: { names: list(empty) } }));
   return { claim, sub: parts.join(' ') };
 }
 
@@ -196,4 +196,4 @@ export function DomainPage({ page, dm, positions, tier, onUpgrade, onDiscoverHou
     </div>
   );
 }
-import { GATE_KEYS, gateWord, frame } from './journeyWords.js'; import { unit as devUnit } from '../../content/readingContentDev.js';
+import { GATE_KEYS, gateWord, frame } from './journeyWords.js'; const CL = 'code.DomainsViews.claim'; import { unit as devUnit } from '../../content/readingContentDev.js';

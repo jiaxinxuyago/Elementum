@@ -336,7 +336,7 @@ export function resolveBlueprint(chart, positions, opts = {}) {
   const noneHard = hard ? null : unit('TEMPLATED tpl_depth · bond.none_hard', 'No clashes, punishments or harms sit between your gates, and you argue with yourself less than most people do.');
   const [zh, en] = STRUCTURE_NAME[s.key] || [s.key, s.key];
   return {
-    title: `${an(en).replace(/^a/, 'A')} ${en} · ${zh}`, zh, en,
+    title: one('code.depthResolve.blueprint_title', NONE, { An: an(en).replace(/^a/, 'A'), name: en, zh }), zh, en,
     structure: { reading, rule: fill(`TEMPLATED tpl_depth · structure_rule.${w.how}`, { element: w.element, count: NUM_LOWER[w.shown] || w.shown, god: P, holder }, ruleText), statusLabel, status: statusUnit, rescue },
     runs: { strongest, missing, season: seasonReading, bridge, needs, seasonCell },
     seen: { plain, inside, close: seenClose },
