@@ -5,3 +5,25 @@
 -- node tools/build-template-twins.mjs: exit 0
 ✓ 299 variable records (json + md), the map block in 103 pivots and 00_INDEX.md in /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/wtG2/Reading/Database/templates/by_variable
 ✓ 359 placeholder templates, one for each variable, in the folder of its axis under /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/wtG2/Reading/Database/templates/by_axis/json
+-- node tools/build-data-var-map.mjs: exit 0
+✓ data variable map · 133 axes, 359 variables, 139 pages, 1077 fields, 273 obsolete rows · hash 1b3e72595d21
+  wrote 0, unchanged 1419. Writers: docs 3, xlsx 1, dev 1, station 1412
+-- node tools/build-data-var-map.mjs --check: exit 0
+✓ data variable map · 133 axes, 359 variables, 139 pages, 1077 fields, 273 obsolete rows · hash 1b3e72595d21
+  815 generated files agree with the source. Writers: docs 3, xlsx 1, dev 1, station 1412
+-- node tools/build-reading-content.mjs --check: exit 0
+reading-content.json and its early slice are current (8710 units of 282 variables, 1.70 MB, 1.46 MB compact; early slice 10 units, 1.4 KB).
+-- node tools/sync-md-to-station.mjs --check: exit 0
+The md twins agree with the station: 284 twins, 8162 editable words, the sync base is current, every generated file is as a tool wrote it, and every copy in code of a word written from an md twin that can be read at its place hold
+-- node tools/datamap/lockBase.mjs --check: exit 0
+Every locked word is as moved from code (757 words).
+-- node tools/build-push-copy.mjs --check: exit 0
+push copy: 15 energy halves, 37 landing halves, 15 bodies
+-- node tools/qa-engine-regression.mjs: exit 0
+✓ engine output matches golden (6 cases, blessed 2026-10-22T02:25:58.595Z)
+-- node tools/qa-depth-golden.mjs: exit 0
+PASS: the in-depth layer matches the round-8 golden values, the S1 structure cases and the R1 state rules.
+-- node tools/qa-almanac-golden.mjs: exit 0
+-- node tools/qa-heluo.mjs: exit 0
+✓ 河洛理数: five classical births, the line periods, five 流年 runs and 12960 charts over 110 years
+-- git status after the steps: []

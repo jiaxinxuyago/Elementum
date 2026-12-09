@@ -1,3 +1,19 @@
-all steps: content 0, engine 0, eslint 0, lock 0, map1 0, map3 0, map4 0, md 0, npmbuild 0, npmcheck 0, twins 0, 
-finished Wed Dec  9 04:04:14 UTC 2026
-git status after the gates: 1 changed files
+The gates on scratchpad/wtG1 at bf635048, one step after another (scripts/run_gates.sh). Exit codes:
+  eslint 0
+  npmcheck 0
+  map1 0
+  twins 0
+  map3 0
+  map4 0
+  content 0
+  md 0
+  lock 0
+  engine 0
+  npmbuild 0
+finished Wed Dec  9 04:12:25 UTC 2026
+git status after the gates: 0 changed files (npm run check and the map steps wrote nothing)
+eslint: ✖ 91 problems (0 errors, 91 warnings)
+map step 1:   wrote 0, unchanged 1419. Writers: docs 3, xlsx 1, dev 1, station 1412
+map step 3:   wrote 0, unchanged 1419. Writers: docs 3, xlsx 1, dev 1, station 1412
+live markers (DevBar, data-devbar, dataVarMap) in the npm run build dist: 0 files
+npm run build dist against scratchpad/G1/dist_g1_live (the dist the walk reads): 0 files differ

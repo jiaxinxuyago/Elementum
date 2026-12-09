@@ -1,0 +1,37 @@
+POSITION.term: 2 places out, 0 left, lock off
+POSITION.term_zh: 2 places out, 0 left, lock off
+POSITION.slot_zh: 2 places out, 0 left, lock off
+code.journeyData.REL_HEAD_FALLBACK: 1 place out, 0 left, lock off
+code.journeyData.words_sheet: 7 places out, 1 left, lock stays
+code.depthResolve.GLOSS: 1 place out, 0 left, lock off
+code.depthResolve.STAR_GLOSS: 1 place out, 0 left, lock off
+code.almanacResolve.LIFT_WORD: 1 place out, 1 left, lock stays
+code.stars.STARS: 1 place out, 4 left, lock stays
+code.positions.GATES: 7 places out, 11 left, lock stays
+code.depthResolve.stars_claim: 1 place out, 0 left, lock off
+code.chaptersResolve.claim: 1 place out, 0 left, lock off
+code.MergedViews.pillOf: 9 places out, 43 left, lock stays
+code.journeyData.EL_HZ: 1 place out, 2 left, lock stays
+code.journeyData.mechTitle: 1 place out, 0 left, lock off
+code.archetypeSchema.ELEMENTS: 1 place out, 1 to engine_keys, 1 left, lock stays
+code.positions.DOMAIN_TAXONOMY: 1 place out, 2 left, lock stays
+code.depthResolve.statusLabel: 1 place out, 0 left, lock off
+code.depthResolve.rescue_label: 1 place out, 0 left, lock off
+code.depthResolve.missing_label: 1 place out, 0 left, lock off
+code.depthResolve.need_label: 2 places out, 3 left, lock stays
+code.depthResolve.bond_label: 3 places out, 0 left, lock off
+code.chaptersResolve.FN_WORD: 1 place out, 0 left, lock off
+code.chaptersResolve.decade_label: 1 place out, 0 left, lock off
+code.chaptersResolve.LAND_VERB: 1 place out, 1 left, lock stays
+code.chaptersResolve.brings: 1 place out, 0 left, lock off
+code.depthResolve.domain_intro: 2 places out, 0 left, lock off
+code.depthResolve.seat_meta: 3 places out, 0 left, lock off
+code.depthResolve.gap_label: 1 place out, 0 left, lock off
+code.depthResolve.period_label: 3 places out, 0 left, lock off
+code.domainsResolve.notes: 4 places out, 0 left, lock off
+code.domainsResolve.OWN: 1 place out, 0 left, lock off
+code.depthResolve.star_where: 4 places out, 0 left, lock off
+code.depthResolve.FAMILY_NOUN: 1 place out, 0 left, lock off
+code.depthResolve.shareWords: 1 place out, 0 left, lock off
+code.depthResolve.WHEN: 1 place out, 0 left, lock off
+36 records, 73 places out, 26 with no lock now

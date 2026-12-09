@@ -423,3 +423,5 @@ The owner, 03:03 UTC, 9 December, verbatim: "Why this database restructure is ta
 ## B32 landed (04:05 UTC, 9 December)
 
 Pushed in five commits ending `6ceacb57`, after its check (PASS WITH NOTES, `work/27check/CHECK.md`) and the mend of its three should fix. All 537 rows marked to write can be written from the md. A planned variable's words stay in the station and out of the content file until it is made live. The content tool never drops a unit the committed file holds unless the run names it (`--drop`). Gates on the pushed head pass (the last rebase before the push took in notes only). Both deploys succeeded, and elementum.life shows no dev bar, hook or map request. Under Q42 the mend was not sent back for a re-check: the wave 1 checker reads it with its own work.
+
+04:21 UTC, 9 December: B32 landed, see above. Wave 1: G1 (8 commits), G2 (7), G3 (4) and L0 (4 parts on main, final gates pass) have their code committed and are in their screen walks. G1 found the capture limiter unfair (a chain of captures kept its slot, G1 waited from 03:53 with no screen walked): the director made it a first-come ticket queue.
