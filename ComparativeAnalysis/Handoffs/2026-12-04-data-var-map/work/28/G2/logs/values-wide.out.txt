@@ -1,0 +1,9 @@
+600 cases (plain), 16 parts each -> G2/hash600-main.json
+600 cases (plain), 16 parts each -> G2/hash600-b.json
+mode plain: 600 cases, 9600 parts compared, 0 differ
+PASS
+600 cases (unwritten), 16 parts each -> G2/hash600-main-unwritten.json
+600 cases (unwritten), 16 parts each -> G2/hash600-b-unwritten.json
+mode unwritten: 600 cases, 9600 parts compared, 0 differ
+PASS
+exit 0

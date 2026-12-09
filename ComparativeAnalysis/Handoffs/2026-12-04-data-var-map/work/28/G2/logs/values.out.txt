@@ -1,0 +1,13 @@
+same    exports > content/positions.js (937 leaves)
+same    exports > contract/archetypeSchema.js (386 leaves)
+same    exports > components/journey/journeyData.js (309 leaves)
+same    exports > components/reading/depthResolve.js (9 leaves)
+same    exports > components/reading/chaptersResolve.js (1 leaves)
+same    exports > components/reading/domainsResolve.js (56 leaves)
+same    tables > positionTerm (140 leaves)
+same    tables > gateTense (32 leaves)
+same    tables > characterLine (48 leaves)
+same    tables > glossary (60 leaves)
+cases: 117. Leaves compared: 1439844. Station keys the charts reached: 1857 (0 read a draft line).
+whole dumps byte for byte the same: true
+PASS: 0 differences

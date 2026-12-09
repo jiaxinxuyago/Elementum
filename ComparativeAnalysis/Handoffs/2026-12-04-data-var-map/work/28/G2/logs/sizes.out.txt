@@ -1,0 +1,33 @@
+== main 29903c08, live build
+start-up load (index.html, its scripts, modulepreloads, stylesheets and their static imports): 6 files, 802.71 KB raw, 240.08 KB gzip
+    assets/engine-DIDbJtVB.js 58.24 KB (26.55 KB gzip)
+    assets/index-DYcoDnC9.css 53.37 KB (10.39 KB gzip)
+    assets/index-ooCt6OvO.js 689.56 KB (202.15 KB gzip)
+    assets/rolldown-runtime-BYbx6iT9.js 0.81 KB (0.46 KB gzip)
+    assets/tokens-BJCox1Nd.js 0.60 KB (0.40 KB gzip)
+    registerSW.js 0.13 KB (0.12 KB gzip)
+content chunk content-CtxU0xxu.js: 1260.01 KB raw, 356.07 KB gzip
+content chunk content-o4s3FYcx.js: 30.43 KB raw, 12.13 KB gzip
+✓ the start-up load names no reading-content chunk
+
+== B26 G2 (e78916d7), live build
+start-up load (index.html, its scripts, modulepreloads, stylesheets and their static imports): 6 files, 802.89 KB raw, 240.11 KB gzip
+    assets/engine-DIDbJtVB.js 58.24 KB (26.55 KB gzip)
+    assets/index-DYcoDnC9.css 53.37 KB (10.39 KB gzip)
+    assets/index-fdRPlFBn.js 689.74 KB (202.17 KB gzip)
+    assets/rolldown-runtime-BYbx6iT9.js 0.81 KB (0.46 KB gzip)
+    assets/tokens-BJCox1Nd.js 0.60 KB (0.40 KB gzip)
+    registerSW.js 0.13 KB (0.12 KB gzip)
+content chunk content-C5AAyRr2.js: 1164.22 KB raw, 330.84 KB gzip
+content chunk content-CrDEtDG7.js: 30.43 KB raw, 12.13 KB gzip
+content chunk reading-content-CJkyBRnD.js: 1427.08 KB raw, 404.36 KB gzip
+✓ the start-up load names no reading-content chunk
+
+DevBar in the G2 live dist: 0 files
+data-devbar in the G2 live dist: 0 files
+dataVarMap in the G2 live dist: 0 files
+chunks of the G2 live dist over 1 MB:
+  1192164 content-C5AAyRr2.js
+  1461328 reading-content-CJkyBRnD.js
+precache (sw.js) names: reading-content-CJkyBRnD.js readingCore-CUddn_41.js 
+index.html modulepreloads: assets/engine-DIDbJtVB.js assets/index-fdRPlFBn.js assets/rolldown-runtime-BYbx6iT9.js assets/tokens-BJCox1Nd.js 

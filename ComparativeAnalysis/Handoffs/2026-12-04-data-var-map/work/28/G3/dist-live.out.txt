@@ -1,0 +1,62 @@
+live dist of the final head (f0af7dc8), markers of dev tooling:
+  DevBar: 0 files
+  data-devbar: 0 files
+  dataVarMap: 0 files
+files: base live 334, batch live 336
+same name and bytes: 306
+only in base:
+< ./assets/AIConsultantScreen-_twL1yvH.js
+< ./assets/AlmanacViews-DsfTosOn.js
+< ./assets/BackBar-BEUg3Jns.js
+< ./assets/ChartResonanceScreen-Cu6xMrfL.js
+< ./assets/CodexScreen-dDhmM8ur.js
+< ./assets/CompatFriendFlow-HUduem9j.js
+< ./assets/DayPage-DsjLAWAt.js
+< ./assets/ElementalDrawScreen-C0ZN2cxy.js
+< ./assets/EnergyManualScreen-CM03bB51.js
+< ./assets/HorizonHeader-CjvyEAmP.js
+< ./assets/MonthPage-B50L6V1r.js
+< ./assets/ReadingDayMasterScreen-Dd4jrlYU.js
+< ./assets/ReadingPillarChartScreen-Df3qYgHJ.js
+< ./assets/SelfReportScreen-BZpxUKWG.js
+< ./assets/YearPage--lsxofL9.js
+< ./assets/almanac-Dsl030Xk.js
+< ./assets/appCore-ByEfMqv1.js
+< ./assets/depth-BneJKylL.js
+< ./assets/index-ooCt6OvO.js
+< ./assets/journeyDefs-oOX3xLY8.js
+< ./assets/paperPage-DJzN6rLQ.js
+< ./assets/pillars-CIOMFhqs.js
+< ./assets/readingResolve-AryQpbWp.js
+< ./assets/sentry-Dzzc6Xvy.js
+< ./assets/useReading-B2_3Pkc3.js
+< ./assets/yearSign-Ca6PeSyN.js
+only in batch:
+> ./assets/AIConsultantScreen-hb3jiS1b.js
+> ./assets/AlmanacViews-DDvZ8VmR.js
+> ./assets/BackBar-DjHg_Gsx.js
+> ./assets/ChartResonanceScreen-rUvbJ6hg.js
+> ./assets/CodexScreen-dP67WPB8.js
+> ./assets/CompatFriendFlow-BVL9o0bG.js
+> ./assets/DayPage-CboFWx69.js
+> ./assets/ElementalDrawScreen-DjUNsvLY.js
+> ./assets/EnergyManualScreen-D2ngapGA.js
+> ./assets/HorizonHeader-FhA9IaEA.js
+> ./assets/MonthPage-BukVSyW2.js
+> ./assets/ReadingDayMasterScreen-BhUYAwIu.js
+> ./assets/ReadingPillarChartScreen-DO7Hvy-q.js
+> ./assets/SelfReportScreen-CBb_wy35.js
+> ./assets/YearPage-B4TSgcXt.js
+> ./assets/almanac-BCH3yMUa.js
+> ./assets/appCore-j2Kr65jm.js
+> ./assets/depth-0GliZr9z.js
+> ./assets/index-DWmzMBQB.js
+> ./assets/journeyDefs-DhoTfTmS.js
+> ./assets/paperPage-B6JJ41-D.js
+> ./assets/pillars-CYw9FYSV.js
+> ./assets/reading-content-BE4oiohH.js
+> ./assets/readingCore-BrMnOweG.js
+> ./assets/readingResolve-Byyl4zGj.js
+> ./assets/sentry-CiFIo8M-.js
+> ./assets/useReading-CeR5eEpW.js
+> ./assets/yearSign-BnguGqtJ.js

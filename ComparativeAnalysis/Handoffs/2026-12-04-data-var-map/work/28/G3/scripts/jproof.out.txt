@@ -1,0 +1,4 @@
+1. the J list words: 18 read back with unit(), 0 differ from the code's words
+2. content file: main 8710 units of 282 variables, batch 8728 of 283. Changed 0, removed 0, added 18 (not of the J list: 0). out_of_reach the same: true
+3. workers/push/almanacCopy.js: main 7edf06b01971bb1da48c18e03d8f70781a118ff5, batch 7edf06b01971bb1da48c18e03d8f70781a118ff5, the same: true
+PASS
