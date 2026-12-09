@@ -1,0 +1,153 @@
+# part 7: the self test (41 tests, no browser) on the part 7 tool, on the part 6 tool, and with faults put back
+## on the part 7 tool (scratchpad/wtP7)
+M1. with a control, a real difference stands
+  ✓ A reads The Oak, B reads The Elm, the control never met the screen: exit 1 and the screen named
+  ✓ the control differs from A in a clock line only, B in the reading word: exit 1
+  ✓ B reads what the control reads (a clock line): set aside, exit 0, and printed by name with the three reads
+  ✓ and the last line is no bare tick: it counts the screen set aside and says to read it
+  ✓ B lost a screen and the control lost it too: set aside, and printed by name
+  ✓ B lost a screen the control holds: exit 1 and the screen named
+  ✓ B holds a screen A and the control lack: exit 1
+M2. a route asked for and not walked is no silent pass
+  ✓ compare: both runs asked for compat-reveal and hold no screen of it: exit 1 and the route named
+  ✓ check: the same run is not a sound capture: exit 1
+  ✓ check: a run whose walk of a route stopped: exit 1 and the route named
+  ✓ check: a start this build cannot have is named NOT WALKED and is no failure
+M3. a kept job is read back only when its record matches
+  ✓ --dry starts no browser, says what will be walked and the record a kept job needs
+  ✓ a job with the record of this dist, this scope and this logic is read back
+  ✓ a job with no record is walked again (a missing record never means safe)
+  ✓ a job of another capture logic is walked again
+  ✓ a job walked with other routes is walked again
+  ✓ a job walked with another cap is walked again
+  ✓ a kept job with a route that did not open is walked again
+  ✓ a kept job with a route whose walk stopped is walked again
+  ✓ a job walked by another tool of the same capture logic is read back, and the plan names that tool
+  ✓ the dist rebuilt into the same folder (one byte moved): the kept job is walked again
+CHECK2 1 and 2. a control that is no second walk of A's bytes with A's scope is refused
+  ✓ the control is a walk of B's bytes: refused, Oak against Elm stands, exit 1
+  ✓ the folder of B given as the control: refused, exit 1
+  ✓ a control with no digest of its dist: refused, exit 1
+  ✓ the folder of A given as the control: refused even when the words agree
+  ✓ a control walked with a smaller cap lacks the screen B lost: refused, the lost screen stands, exit 1
+  ✓ a control walked with other routes: refused, exit 1
+  ✓ a true control (A's bytes, A's scope) that lost the screen too: set aside, exit 0, counted on the last line
+CHECK2 4. a run with no record of its capture logic is not held against another
+  ✓ the words agree, one run holds no record of its capture logic: exit 1
+  ✓ --allow-no-record holds it, with a loud line and a last line that says it is no proof
+CHECK2 5. CAPTURE_LOGIC is held to the code that walks
+  ✓ the tool marks its walk code (four parts: the cases, the starts, the page library, the walking functions of capture)
+  ✓ CAPTURE_LOGIC 6 is pinned, and the walk code has the sha1 pinned for it (e8c64dbd519d)
+  ✓ the never list keeps these labels from a tap: Sign out, Delete my account, Send reset link, Send the email again, Continue to checkout, Share to TikTok, Copy link, Save image, Restore purchase, 
+  ✓ and not a label that holds such a word inside another word, a reading line longer than a button, or a plain button
+  ✓ known and left: a line of 60 characters at most that holds such a word is still never tapped (the capture names it in its log)
+  ✓ placeholders, field values and the clearing of sessionStorage stand in the walk code the pin holds
+S5. an empty or broken run does not pass
+  ✓ compare of two runs with no screen: exit 1
+  ✓ compare of two runs with no screen in common: exit 1
+  ✓ compare of runs of different capture logic: exit 1
+  ✓ and two sound runs with the same words pass, the last line naming the scope
+S6. sizes does not pass a dist whose files it cannot find
+  ✓ index.html names a script under another path: exit 1 and the file named
+✓ qa-words-same selftest: 41 tests pass
+
+## the same tests on the part 6 tool (scratchpad/wtW1, sha1 2ea77e41, read only)
+M1. with a control, a real difference stands
+  ✓ A reads The Oak, B reads The Elm, the control never met the screen: exit 1 and the screen named
+  ✓ the control differs from A in a clock line only, B in the reading word: exit 1
+  ✓ B reads what the control reads (a clock line): set aside, exit 0, and printed by name with the three reads
+  ✗ and the last line is no bare tick: it counts the screen set aside and says to read it
+  ✓ B lost a screen and the control lost it too: set aside, and printed by name
+  ✓ B lost a screen the control holds: exit 1 and the screen named
+  ✓ B holds a screen A and the control lack: exit 1
+M2. a route asked for and not walked is no silent pass
+  ✓ compare: both runs asked for compat-reveal and hold no screen of it: exit 1 and the route named
+  ✓ check: the same run is not a sound capture: exit 1
+  ✓ check: a run whose walk of a route stopped: exit 1 and the route named
+  ✓ check: a start this build cannot have is named NOT WALKED and is no failure
+M3. a kept job is read back only when its record matches
+  ✓ --dry starts no browser, says what will be walked and the record a kept job needs
+  ✓ a job with the record of this dist, this scope and this logic is read back
+  ✓ a job with no record is walked again (a missing record never means safe)
+  ✓ a job of another capture logic is walked again
+  ✓ a job walked with other routes is walked again
+  ✓ a job walked with another cap is walked again
+  ✗ a kept job with a route that did not open is walked again
+  ✗ a kept job with a route whose walk stopped is walked again
+  ✗ a job walked by another tool of the same capture logic is read back, and the plan names that tool
+  ✓ the dist rebuilt into the same folder (one byte moved): the kept job is walked again
+CHECK2 1 and 2. a control that is no second walk of A's bytes with A's scope is refused
+  ✗ the control is a walk of B's bytes: refused, Oak against Elm stands, exit 1
+  ✗ the folder of B given as the control: refused, exit 1
+  ✗ a control with no digest of its dist: refused, exit 1
+  ✗ the folder of A given as the control: refused even when the words agree
+  ✗ a control walked with a smaller cap lacks the screen B lost: refused, the lost screen stands, exit 1
+  ✗ a control walked with other routes: refused, exit 1
+  ✗ a true control (A's bytes, A's scope) that lost the screen too: set aside, exit 0, counted on the last line
+CHECK2 4. a run with no record of its capture logic is not held against another
+  ✗ the words agree, one run holds no record of its capture logic: exit 1
+  ✗ --allow-no-record holds it, with a loud line and a last line that says it is no proof
+CHECK2 5. CAPTURE_LOGIC is held to the code that walks
+  ✗ the tool marks its walk code (four parts: the cases, the starts, the page library, the walking functions of capture)
+  ✗ CAPTURE_LOGIC 6 is pinned, and the walk code has the sha1 pinned for it (null)
+  ✓ the never list keeps these labels from a tap: Sign out, Delete my account, Send reset link, Send the email again, Continue to checkout, Share to TikTok, Copy link, Save image, Restore purchase, 
+  ✓ and not a label that holds such a word inside another word, a reading line longer than a button, or a plain button
+  ✓ known and left: a line of 60 characters at most that holds such a word is still never tapped (the capture names it in its log)
+  ✗ placeholders, field values and the clearing of sessionStorage stand in the walk code the pin holds
+S5. an empty or broken run does not pass
+  ✓ compare of two runs with no screen: exit 1
+  ✓ compare of two runs with no screen in common: exit 1
+  ✓ compare of runs of different capture logic: exit 1
+  ✓ and two sound runs with the same words pass, the last line naming the scope
+S6. sizes does not pass a dist whose files it cannot find
+  ✓ index.html names a script under another path: exit 1 and the file named
+✗ qa-words-same selftest: 16 of 41 tests failed (tool wtW1/Elementum_App/tools/qa-words-same.mjs)
+
+## fault put back: the walk code changed with no bump (the quiet wait 350 to 300 ms)
+  ✗ CAPTURE_LOGIC 6 is pinned, and the walk code has the sha1 pinned for it (658712ec706a)
+✗ qa-words-same selftest: 1 of 41 tests failed (tool wtP7/Elementum_App/tools/qa-words-same.mjs)
+
+## fault put back: sessionStorage no longer cleared
+  ✗ CAPTURE_LOGIC 6 is pinned, and the walk code has the sha1 pinned for it (3ef0b03678ca)
+  ✗ placeholders, field values and the clearing of sessionStorage stand in the walk code the pin holds
+✗ qa-words-same selftest: 2 of 41 tests failed (tool wtP7/Elementum_App/tools/qa-words-same.mjs)
+
+## fault put back: placeholders no longer read
+  ✗ CAPTURE_LOGIC 6 is pinned, and the walk code has the sha1 pinned for it (e2253bc796b8)
+✗ qa-words-same selftest: 1 of 41 tests failed (tool wtP7/Elementum_App/tools/qa-words-same.mjs)
+
+## fault put back: the never list matched inside words again
+  ✗ CAPTURE_LOGIC 6 is pinned, and the walk code has the sha1 pinned for it (69f9982735d1)
+  ✗ the never list keeps these labels from a tap: Sign out, Delete my account, Send reset link, Send the email again, Continue to checkout, Share to TikTok, Copy link, Save image, Restore purchase, 
+  ✗ and not a label that holds such a word inside another word, a reading line longer than a button, or a plain button
+✗ qa-words-same selftest: 3 of 41 tests failed (tool wtP7/Elementum_App/tools/qa-words-same.mjs)
+
+## fault put back: a control of other bytes used again
+  ✗ the control is a walk of B's bytes: refused, Oak against Elm stands, exit 1
+✗ qa-words-same selftest: 1 of 41 tests failed (tool wtP7/Elementum_App/tools/qa-words-same.mjs)
+
+## fault put back: a control of another scope used again
+  ✗ a control walked with a smaller cap lacks the screen B lost: refused, the lost screen stands, exit 1
+  ✗ a control walked with other routes: refused, exit 1
+✗ qa-words-same selftest: 2 of 41 tests failed (tool wtP7/Elementum_App/tools/qa-words-same.mjs)
+
+## fault put back: a control with no digest used again
+  ✗ a control with no digest of its dist: refused, exit 1
+✗ qa-words-same selftest: 1 of 41 tests failed (tool wtP7/Elementum_App/tools/qa-words-same.mjs)
+
+## fault put back: a run with no record held again
+  ✗ the words agree, one run holds no record of its capture logic: exit 1
+✗ qa-words-same selftest: 1 of 41 tests failed (tool wtP7/Elementum_App/tools/qa-words-same.mjs)
+
+## fault put back: a broken job read back again
+  ✗ a kept job with a route that did not open is walked again
+  ✗ a kept job with a route whose walk stopped is walked again
+✗ qa-words-same selftest: 2 of 41 tests failed (tool wtP7/Elementum_App/tools/qa-words-same.mjs)
+
+## fault put back: the last line a bare tick again
+  ✗ and the last line is no bare tick: it counts the screen set aside and says to read it
+  ✗ a true control (A's bytes, A's scope) that lost the screen too: set aside, exit 0, counted on the last line
+✗ qa-words-same selftest: 2 of 41 tests failed (tool wtP7/Elementum_App/tools/qa-words-same.mjs)
+
+## restored
+✓ qa-words-same selftest: 41 tests pass

@@ -1,0 +1,18 @@
+== components/dashboard/almanac/almanacResolve.js
+   gone: 
+   new : almanacWords chapterWords depthWords 
+== components/dashboard/almanac/almanacWords.js
+   gone:  
+   new : CUE allQuiet alsoTouched bondWord codexDoorLabel codexNote conditionHead cueLabel cueReadTail cueWord domainWord elWord energyDoes energyHead energyUnder export fill fillParts fnWord landHead landTail lockWholeYear quietParts reactionWord seasonMonthLine standWord theAnimal voidLine whenWord yearNameOf yearNameParts yearUnwritten { } 
+== components/dashboard/almanac/yearResolve.js
+   gone: 
+   new : yearWords 
+== components/reading/stationUnits.js
+   gone:  
+   new : seatDomain stationAddresses stationWords withUnwritten 
+== engine/almanac/heluo.js
+   gone: 
+   new : hexName 
+== engine/almanac/yearSign.js
+   gone: 
+   new : YEAR_ANIMAL_KEY 

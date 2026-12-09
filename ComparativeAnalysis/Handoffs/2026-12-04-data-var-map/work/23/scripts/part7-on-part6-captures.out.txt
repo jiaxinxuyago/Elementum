@@ -1,0 +1,33 @@
+# the part 7 tool (scratchpad/wtP7, 6388ec45) on captures made by the part 6 tool. Nothing is written by these runs.
+## capture --dry in the gate's own folder (A, live): the jobs walked by part 6 are read back by part 7
+dist L0b/dist_m2_live (digest 640965071eef, 334 files), capture logic 6, this tool 4ff33094
+3 cases and tiers read back, 0 to walk:
+  c08 free: read back from jobs/ (643 screens, walked 2026-12-09T08:05:01.202Z by the tool 2ea77e41, NOT this tool (4ff33094): the same capture logic 6, which the self test holds to the walk code)
+  c08 seeker: read back from jobs/ (497 screens, walked 2026-12-09T08:10:15.724Z by the tool 2ea77e41, NOT this tool (4ff33094): the same capture logic 6, which the self test holds to the walk code)
+  c08 advisor: read back from jobs/ (491 screens, walked 2026-12-09T08:20:15.729Z by the tool 2ea77e41, NOT this tool (4ff33094): the same capture logic 6, which the self test holds to the walk code)
+--dry: nothing walked, no browser started
+## the same for A, dev
+dist L0b/dist_m2_dev (digest 3888ffeaf091, 338 files), capture logic 6, this tool 4ff33094
+2 cases and tiers read back, 1 to walk:
+  c08 free: read back from jobs/ (960 screens, walked 2026-12-09T08:15:11.494Z by the tool 2ea77e41, NOT this tool (4ff33094): the same capture logic 6, which the self test holds to the walk code)
+  c08 seeker: read back from jobs/ (823 screens, walked 2026-12-09T08:11:17.255Z by the tool 2ea77e41, NOT this tool (4ff33094): the same capture logic 6, which the self test holds to the walk code)
+  c08 advisor: walked (no kept job)
+--dry: nothing walked, no browser started
+## check of a small walk of part 6 (scratchpad/L0b/p6/small_dev)
+L0b/p6/small_dev: 81 screens, dist digest 3888ffeaf091, capture logic 6, tool 0411bdd6
+  cases c08; tiers free; 5 routes; read back 1 jobs, walked 0
+  no route walk met the cap of 120 screens
+  never tapped (they leave the app, pay, sign out, delete, share or save): 0 labels
+  map pages with a test: 139, met by a screen: 21, met by none: 118 (the tests describe the dev design: on a live build most are not met)
+✓ a whole and sound capture: every route asked holds a screen, no walk stopped, no screen read too early
+exit 0
+## compare of that walk with a copy of it, and the same folder given as the control (refused)
+A L0b/p6/small_dev: 81 screens, dist digest 3888ffeaf091, capture logic 6, tool 0411bdd6, "part 6 small walk, dev build"
+B L0b/p7copy: 81 screens, dist digest 3888ffeaf091, capture logic 6, tool 0411bdd6, "part 6 small walk, dev build"
+text: 81 screens in both, 81 the same byte for byte, 0 differ; 0 only in A, 0 only in B
+pixels (read, not gated: work/28/MERGE.md): 81 screenshots compared, 81 the same file, 0 more with no pixel over the threshold, 0 with pixels that differ
+✓ the same words on the scope walked, and on nothing else: c08 as free, 5 routes, 81 screens
+exit 0
+✗ the control is refused, nothing is set aside as noise: the control is the folder of B itself, not a second walk
+✗ not the same, or not proved, on the scope walked (c08 as free, 5 routes, 81 screens)
+exit 1

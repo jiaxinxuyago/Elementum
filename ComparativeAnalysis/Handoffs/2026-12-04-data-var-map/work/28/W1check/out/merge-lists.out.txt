@@ -1,0 +1,2 @@
+360 records, 0 whose lists differ between the batches' base 29903c08 and the stack's base c5ebc96f, 0 lists not as the three sides give
+records with a lock base and no code place left: 0. Records with a lock base: 40

@@ -48,6 +48,32 @@ Under the old `manualChunks` function, a module of the `content` chunk that impo
 
 `sizes` now fails when the content file (known by its digest) rides outside a chunk named reading-content, when no such chunk exists, when the start-up load holds the content file or passes 900 KiB raw, and when a precached file passes 2 MiB. A build in which no screen reads the loader (main and L0 today) passes only with `--no-content-yet`. Every batch from R1 on runs `sizes` with no flag.
 
+## Part 7: the six should fix of the second check
+
+In `scratchpad/wtP7`, one commit (6388ec45) on the merged stack of wave 1 (8cb8ac27). Two files: the tool and its self test. No file under `src`. Both builds are the stack's to the byte, the tree hashes are the recorded ones (`gates-part7.log`). `CAPTURE_LOGIC` stays 6: the code that walks is byte for byte part 6's, so the jobs the part 6 tool walked are read back by the part 7 tool (`scripts/part7-on-part6-captures.out.txt`).
+
+| Item | What it became |
+|---|---|
+| 1 | A control is used only when its dist digest is A's, both recorded, and it is not the folder of A or B. Any other control is refused: `compare` fails, says why, and sets nothing aside. |
+| 2 | A control of another scope (cases, tiers, routes, depth, deep, cap) is refused the same way. |
+| 3 | The last line counts the screens set aside, by kind, and then reads "✓ BUT READ: N screens set aside", never a bare tick. |
+| 4 | A run with no record of its capture logic fails `compare`. `--allow-no-record` holds it, with a loud line and "NOT a proof" on the last line. |
+| 5 | The code that walks stands between four marks in the tool (the cases, the starts, the page library, the walking functions of capture). The self test pins its sha1 to `CAPTURE_LOGIC` 6: a change of it with no bump turns `npm run check` red. `meta.json` names the tool that walked (`tool_sha1`, `walked_by`), and the plan names a job walked by another tool. |
+| 6 | A job with a route that stopped or did not open is not kept, and a kept one is not read back: the same command walks it again. |
+| Notes | The never list is tested by its own words (11 labels kept from a tap, 7 not). Placeholders, field values and the clearing of sessionStorage stand in the pinned walk code: taking one out is red. Every screenshot that differs is listed, with the control's count beside it. An app core chunk that is not found warns and no longer fails the build. An optional start absent in a job is absent for that job alone. |
+
+Self test: 41 tests. 16 fail on the part 6 tool. Ten faults put back one at a time each turn it red (`scripts/part7-selftest.out.txt`).
+
+Left: the capture's own exit 1 on a route that will not open is not shown by a run. It needs a browser, and no build at hand has such a route. It stands on `faultsOf`, which the tests hold through `compare` and `check`. Not done because it is under `src`: letting `optional` alone silence a miss in the loader.
+
+The gate's compare with the part 7 tool, on captures the part 6 tool made:
+
+    cd <scratchpad>/wtP7/Elementum_App
+    node tools/qa-words-same.mjs check <A>            (and B, and the control: whole and sound, no browser)
+    node tools/qa-words-same.mjs compare <A> <B> --control <C> --lines all
+
+The control must be a second walk of A's dist (the same bytes, another folder) with the same flags as A. No flag is needed for captures of part 6: they hold capture logic 6 and their digests.
+
 ## Part 6: what each finding of the check became
 
 All in `tools/qa-words-same.mjs` unless a file is named. Tests with no browser: `tools/qa-words-same.selftest.mjs`, 22 tests, all pass on part 6, 14 of 16 fail on the tool of part 5 (`gates-final.log`).
@@ -128,7 +154,7 @@ Planted break (`scripts/planted-word.out.txt`): one word changed in a scratch li
 - The dev proof of part 5 did not walk `compat-reveal`, though this summary said every route: the check found it. Part 6 opens it. The whole c08 proof was not walked again with the tool of part 6: the merged stack of wave 1 is walked whole with it.
 
 - The pixel rule. Two walks of the same bytes differ in pixels on about 6% of screenshots, up to 0.6% of the frame (live 103 of 1,628, dev 57 of 937). The tool's rule (a screen passes when it differs no more than its own control) calls those over, and the next batch would meet the same on other screens. Ruled in `work/28/MERGE.md`: pixels are read, not gated. Part 6 prints the box of each difference.
-- The baseline's third pass stands at 0 of 81 on each build: the 4 live and 3 dev jobs walked before part 5 were set aside (`scratchpad/L0b/baseline3_old_tool/`), so the whole baseline has the capture code of part 5. The pinned worktree `scratchpad/wt23cap` stands at 3c5bd04d. The director starts it with `scratchpad/L0b/run_baseline3.sh 2`. Its closing (scan, index, README) is a later step.
+- The baseline's third pass stands at 0 of 81 on each build. The pinned worktree `scratchpad/wt23cap` stands at part 6 (3dac6f2f, tool sha1 2ea77e41, capture logic 6). The director starts it with `scratchpad/L0b/run_baseline3.sh 2`. Its closing (`check`, the index, the README) is a later step.
 - The live proof was walked with the tool of part 3. Part 5 only takes taps away and waits longer.
 - Nine waits for a still screen ran out at 9 s in each live walk (the same nine in both). Their screens are read as they stood.
 

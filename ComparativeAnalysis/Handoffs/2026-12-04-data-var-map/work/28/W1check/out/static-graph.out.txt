@@ -1,0 +1,7 @@
+static graph of main.jsx: 64 files
+changed by wave 1 and in the start-up graph: components/dashboard/UpgradeModal.jsx, components/onboarding/WelcomeScreen.jsx, content/compatContent.js, content/reading-content.eager.json
+  components/dashboard/UpgradeModal.jsx imports content/readingContentEager.js
+  content/compatContent.js imports content/readingContentEager.js
+  content/readingContentEager.js imports content/reading-content.eager.json, content/readingContentCore.js
+  components/onboarding/WelcomeScreen.jsx imports content/readingContentEager.js
+the whole file in the start-up graph: no

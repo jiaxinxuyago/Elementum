@@ -1,0 +1,83 @@
+== sizes, the stack's live dist (the checker's build, byte for byte W1/dist_w1_live)
+content chunk reading-content-CKOA9uBf.js: 1428.19 KB raw, 404.83 KB gzip
+content chunk readingCore-BsR_vUcg.js: 1.40 KB raw, 0.76 KB gzip
+the content file (digest d961fb5eee14) rides in: reading-content-CKOA9uBf.js
+start-up load 806.58 KB raw against the limit of 900 KB
+cold open on an app route (the start-up load, then the app core and its static imports): 22 files, 3492.77 KB raw, 991.72 KB gzip. The app core's own part: 16 files, 2686.18 KB raw, 749.20 KB gzip
+    assets/reading-content-CKOA9uBf.js 1428.19 KB (404.83 KB gzip)
+    assets/content-Cajuq-mh.js 537.45 KB (158.80 KB gzip)
+    assets/appCore-Cty4jB2Y.js 303.52 KB (80.80 KB gzip)
+    assets/appCore-Br9Tkr-L.css 204.09 KB (35.62 KB gzip)
+    assets/AlmanacViews-CkrWZ8Cu.js 60.14 KB (17.16 KB gzip)
+    assets/readingResolve-DBB4Fknb.js 29.54 KB (10.67 KB gzip)
+⚠ the app core's part is 749.20 KB gzip: the 30 s watchdog of App.jsx (CHUNK_WATCHDOG_MS) is sized for about 730 KB gzip. Not a failure: look at the watchdog while both content chunks ride here
+precached by the service worker: 50 files, the largest assets/reading-content-CKOA9uBf.js 1428.19 KB (the line is 2048.00 KB, 2 MiB)
+✓ the content file rides alone in its reading-content chunk, off the start-up load, and every precached file is under 2 MiB
+
+== sizes, main's live dist (L0b/dist_m2_live), with --no-content-yet
+content chunk content-o4s3FYcx.js: 30.43 KB raw, 12.13 KB gzip
+the content file (digest d961fb5eee14, of the tree at /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/chkW1/w1/Elementum_App) is bundled in no chunk: no screen of this build reads the loader
+start-up load 802.71 KB raw against the limit of 900 KB
+cold open on an app route (the start-up load, then the app core and its static imports): 22 files, 2823.71 KB raw, 796.97 KB gzip. The app core's own part: 16 files, 2020.99 KB raw, 556.89 KB gzip
+    assets/content-CtxU0xxu.js 1260.01 KB (356.07 KB gzip)
+    assets/appCore-ByEfMqv1.js 311.14 KB (83.71 KB gzip)
+    assets/appCore-Br9Tkr-L.css 204.09 KB (35.62 KB gzip)
+    assets/AlmanacViews-DsfTosOn.js 57.23 KB (16.17 KB gzip)
+    assets/readingResolve-AryQpbWp.js 40.17 KB (14.80 KB gzip)
+    assets/content-o4s3FYcx.js 30.43 KB (12.13 KB gzip)
+precached by the service worker: 50 files, the largest assets/content-CtxU0xxu.js 1260.01 KB (the line is 2048.00 KB, 2 MiB)
+✓ the start-up load is under its limit and every precached file is under 2 MiB (--no-content-yet: the content file is not bundled)
+
+== what each lazy chunk waits on beyond the entry (gzip KB). C: a content chunk over 100 KB gzip. R: the reading-content chunk
+entry index-ooCt6OvO.js static index-ooCt6OvO.js tokens-BJCox1Nd.js engine-DIDbJtVB.js rolldown-runtime-BYbx6iT9.js
+entry index-CCv3Tz92.js static index-CCv3Tz92.js tokens-BJCox1Nd.js readingCore-BsR_vUcg.js rolldown-runtime-BYbx6iT9.js
+lazy chunk | main gzip KB beyond entry (big content?) | stack gzip KB (reading-content? big content?)
+AIConsultantScreen                   392.2 C |   592.4 RC
+ChartResonanceScreen                   2.9 - |     2.8 --
+CodexScreen                          374.9 C |   578.4 RC
+CompatFriendFlow                     380.5 C |   583.9 RC
+DayPage                              414.3 C |   618.2 RC
+ElementalDrawScreen                    4.5 - |     4.5 --
+EnergyManualScreen                   385.0 C |   588.3 RC
+MonthPage                            402.7 C |   611.8 RC
+ReadingDayMasterScreen               399.2 C |   596.0 RC
+ReadingPillarChartScreen             392.8 C |   595.9 RC
+SelfReportScreen                     374.7 C |   578.1 RC
+YearPage                             402.1 C |   611.1 RC
+appCore                              523.2 C |   716.6 RC
+content                              369.6 C |   573.0 RC
+sentry                                29.5 - |    29.5 --
+
+== the service worker precache (the files sw.js names, as they stand in the dist)
+dist_m2_live precache entries 50 raw KiB 3522.7 gzip KiB 1234.7 brotli q5 KiB 1174.8
+   assets/content-CtxU0xxu.js 1260.0 357.4
+   assets/index-ooCt6OvO.js 689.6 202.7
+   assets/appCore-ByEfMqv1.js 311.1 84.1
+   assets/appCore-Br9Tkr-L.css 204.1 36.1
+   icons/icon-512.png 160.2 153.4
+   icons/icon-512-maskable.png 139.4 128.8
+skipWaiting true clientsClaim true cleanupOutdatedCaches true
+dist_live precache entries 50 raw KiB 4191.5 gzip KiB 1430.4 brotli q5 KiB 1354.4
+   assets/reading-content-CKOA9uBf.js 1428.2 406.7
+   assets/index-CCv3Tz92.js 750.3 230.9
+   assets/content-Cajuq-mh.js 537.4 159.3
+   assets/appCore-Cty4jB2Y.js 303.5 81.2
+   assets/appCore-Br9Tkr-L.css 204.1 36.1
+   icons/icon-512.png 160.2 153.4
+skipWaiting true clientsClaim true cleanupOutdatedCaches true
+
+== the watchdog
+bytes the 30 s window must carry (the app core part, gzip): main 556.89 KB, stack 749.2 KB, + 192.31 KB, + 34.5%
+a clean line (nothing else on it): trips under 152.1 kbit/s on main and under 204.6 kbit/s on the stack
+  at 1.5 Mbit/s: main 3.0 s, stack 4.1 s
+  at 0.75 Mbit/s: main 6.1 s, stack 8.2 s
+  at 0.5 Mbit/s: main 9.1 s, stack 12.3 s
+  at 0.4 Mbit/s: main 11.4 s, stack 15.3 s
+  at 0.25 Mbit/s: main 18.2 s, stack 24.5 s
+  at 0.2 Mbit/s: main 22.8 s, stack 30.7 s
+  at 0.15 Mbit/s: main 30.4 s, stack 40.9 s
+the comment of App.jsx:182 (730 KB in 12 s at 1.5 Mbit/s): an effective 498 kbit/s. If the 12 s was the wait of main as it is today ( 556.89 KB ): an effective 380 kbit/s
+  by the first reading: stack 12.3 s at 1.5 Mbit/s, trips under 0.62 Mbit/s (main under 0.46 )
+  by the second reading: stack 16.1 s at 1.5 Mbit/s, trips under 0.81 Mbit/s (main under 0.60 )
+a watchdog that keeps main's margin: 40.4 s
+without the year words no live screen reads (121.1 KB gzip of the content file): the app core part would be about 628 KB. After T takes the old content chunk (158.80 KB gzip) out: about 590 KB, and with both about 469 KB
