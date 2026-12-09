@@ -14,7 +14,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Count | 3 |
 | Members | `hidden`, `rooted`, `shown` |
 | Basis | 透 and 藏: a stem the season asks for shows on a stem, is the main stem of a branch, or hides as a lesser stem. |
-| Proof of the count | src/content/depth.js · DEPTH_UNITS:3. read from the keys GOD <id> · season_need.<shown>. No constant |
+| Proof of the count | TEMPLATED/tpl_depth.json · candidates.units. read from the keys GOD <id> · season_need.<shown>. No constant |
 | Station folder | none of its own. The content stays where it lives today |
 | Named in | `Reading/Documents/REA_01_Archetype_System.md`, the table under the taxonomy (owner, 2026-12-05) |
 | Folder of its templates | `by_axis/json/00_NAMED/SHOWN/` |

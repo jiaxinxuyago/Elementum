@@ -319,7 +319,7 @@
         "journeyData.js · POLE_CATALYST",
         "k2.js · GOD_DOMAINS",
         "reading/facesContent.js · FACE_CARD",
-        "year.js · YEAR_UNITS"
+        "year.js · YEAR_UNITS (deleted by B26 G6: those lines are read from tpl_year in the content file)"
       ]
     },
     {
@@ -4405,7 +4405,7 @@
       "count": 6,
       "units": null,
       "words": null,
-      "lives_in": "src/content/depth.js · DEPTH_UNITS:3. read from the keys season_job.<job>.<shown>. No resolver builds these keys today",
+      "lives_in": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json, candidates.units, read from the keys season_job.<job>.<shown> (src/content/depth.js copied them until B26 G6). No resolver builds these keys today",
       "status": "axis_obsolete",
       "retired": null,
       "why": "18 units are written by this set and no resolver builds their keys. main run: 0 of 18 met.",

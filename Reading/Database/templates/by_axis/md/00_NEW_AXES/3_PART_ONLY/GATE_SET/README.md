@@ -14,7 +14,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Count | 11 |
 | Members | `day_hour`, `month_day`, `month_day_hour`, `month_hour`, `year_day`, `year_day_hour`, `year_hour`, `year_month`, `year_month_day`, `year_month_day_hour`, `year_month_hour` |
 | Basis | Which two, three or four gates a bond between branches joins. |
-| Proof of the count | src/content/depth.js · DEPTH_UNITS:3. read from the keys bond.<bond>.<gates> |
+| Proof of the count | TEMPLATED/tpl_depth.json · candidates.units. read from the keys bond.<bond>.<gates> |
 | Station folder | none yet |
 | Folder of its templates | `by_axis/json/00_NEW_AXES/3_PART_ONLY/GATE_SET/` |
 | Status | live |

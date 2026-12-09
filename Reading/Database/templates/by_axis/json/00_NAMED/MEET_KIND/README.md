@@ -14,7 +14,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Count | 4 |
 | Members | `birth_same`, `day_opposed`, `day_same`, `decade_same` |
 | Basis | The year's sign repeats the day pillar (伏吟), opposes it (反吟, 天克地冲), repeats the decade's pillar, or repeats the sign of the birth year. |
-| Proof of the count | src/content/year.js · YEAR_UNITS:3. read from the keys meet.<kind>. engine/almanac/yearSign.js builds them. Engine: main run: 4 of 4 met |
+| Proof of the count | TEMPLATED/tpl_year.json · candidates.units. read from the keys meet.<kind>. engine/almanac/yearSign.js builds them. Engine: main run: 4 of 4 met |
 | Station folder | none of its own. The content stays where it lives today |
 | Named in | `Reading/Documents/REA_01_Archetype_System.md`, the table under the taxonomy (owner, 2026-12-05) |
 | Folder of its templates | `by_axis/json/00_NAMED/MEET_KIND/` |

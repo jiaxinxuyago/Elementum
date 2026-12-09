@@ -14,7 +14,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Count | 9 |
 | Members | `jie`, `lu`, `main`, `middle`, `none`, `own`, `passed`, `ren`, `residual` |
 | Basis | Which rule of 子平真诠 named the structure: 建禄, 月刃, 月劫, the main, middle or residual hidden stem showing on a stem (透), the main stem deciding when none shows, or the Day Master's own element passed over. |
-| Proof of the count | src/content/depth.js · DEPTH_UNITS:3. read from the keys structure_rule.<rule>. Engine: dense run: 9 of 9 met |
+| Proof of the count | TEMPLATED/tpl_depth.json · candidates.units. read from the keys structure_rule.<rule>. Engine: dense run: 9 of 9 met |
 | Station folder | none of its own. The content stays where it lives today |
 | Named in | `Reading/Documents/REA_01_Archetype_System.md`, the table under the taxonomy (owner, 2026-12-05) |
 | Folder of its templates | `by_axis/json/00_NAMED/STRUCTURE_RULE/` |

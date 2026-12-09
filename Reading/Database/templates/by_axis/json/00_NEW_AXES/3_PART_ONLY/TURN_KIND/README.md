@@ -14,7 +14,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Count | 3 |
 | Members | `clash`, `double`, `loud` |
 | Basis | The month that doubles the year's branch, the month that clashes it (冲太岁), and the loudest of the other ten for this chart. |
-| Proof of the count | src/content/year.js · YEAR_UNITS:3. read from the keys turn.<kind>.<pole> |
+| Proof of the count | TEMPLATED/tpl_year.json · candidates.units. read from the keys turn.<kind>.<pole> |
 | Station folder | none yet |
 | Folder of its templates | `by_axis/json/00_NEW_AXES/3_PART_ONLY/TURN_KIND/` |
 | Status | live |

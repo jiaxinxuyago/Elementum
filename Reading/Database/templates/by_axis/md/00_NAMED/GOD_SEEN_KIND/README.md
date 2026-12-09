@@ -15,7 +15,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Made of | `GOD` × 10, `SEEN_KIND` × 2 |
 | Members | `比肩_inside`, `比肩_plain`, `劫财_inside`, `劫财_plain`, `食神_inside`, `食神_plain`, `伤官_inside`, `伤官_plain`, `偏财_inside`, `偏财_plain`, `正财_inside`, `正财_plain`, `七杀_inside`, `七杀_plain`, `正官_inside`, `正官_plain`, `偏印_inside`, `偏印_plain`, `正印_inside`, `正印_plain` |
 | Basis | A god on a stem is what others see. A god held as a branch's main stem is carried inside. |
-| Proof of the count | src/content/depth.js · DEPTH_UNITS:3 |
+| Proof of the count | TEMPLATED/tpl_depth.json · candidates.units |
 | Station folder | none of its own. The content stays where it lives today |
 | Named in | `Reading/Documents/REA_01_Archetype_System.md`, the table under the taxonomy (owner, 2026-12-05) |
 | Folder of its templates | `by_axis/json/00_NAMED/GOD_SEEN_KIND/` |

@@ -15,7 +15,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Made of | `GOD` × 10, `SHOWN` × 3 |
 | Members | `比肩_hidden`, `比肩_rooted`, `比肩_shown`, `劫财_hidden`, `劫财_rooted`, `劫财_shown`, `食神_hidden`, `食神_rooted`, `食神_shown`, `伤官_hidden`, `伤官_rooted`, `伤官_shown`, `偏财_hidden`, `偏财_rooted`, `偏财_shown`, `正财_hidden`, `正财_rooted`, `正财_shown`, `七杀_hidden`, `七杀_rooted`, `七杀_shown`, `正官_hidden`, `正官_rooted`, `正官_shown`, `偏印_hidden`, `偏印_rooted`, `偏印_shown`, `正印_hidden`, `正印_rooted`, `正印_shown` |
 | Basis | 透干: a god the season asks for shows on a stem, is rooted as a branch's main stem, or hides as a lesser stem. |
-| Proof of the count | src/content/depth.js · DEPTH_UNITS:3. Engine: dense run: 30 of 30 cells met (and 10 absent cells, which read no line) |
+| Proof of the count | TEMPLATED/tpl_depth.json · candidates.units. Engine: dense run: 30 of 30 cells met (and 10 absent cells, which read no line) |
 | Station folder | none of its own. The content stays where it lives today |
 | Named in | `Reading/Documents/REA_01_Archetype_System.md`, the table under the taxonomy (owner, 2026-12-05) |
 | Folder of its templates | `by_axis/json/00_NAMED/GOD_SHOWN/` |

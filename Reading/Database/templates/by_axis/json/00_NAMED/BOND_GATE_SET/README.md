@@ -16,7 +16,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Cells cut | 25 cut of 66: a two-branch bond joins two gates, a frame or a three-way punishment joins up to four |
 | Members | `bind_day_hour`, `bind_month_day`, `bind_month_hour`, `bind_year_day`, `bind_year_hour`, `bind_year_month`, `clash_day_hour`, `clash_month_day`, `clash_month_hour`, `clash_year_day`, `clash_year_hour`, `clash_year_month`, `punish_day_hour`, `punish_month_day`, `punish_month_hour`, `punish_year_day`, `punish_year_hour`, `punish_year_month`, `harm_day_hour`, `harm_month_day`, `harm_month_hour`, `harm_year_day`, `harm_year_hour`, `harm_year_month`, `frame_day_hour`, `frame_month_day`, `frame_month_day_hour`, `frame_month_hour`, `frame_year_day`, `frame_year_day_hour`, `frame_year_hour`, `frame_year_month`, `frame_year_month_day`, `frame_year_month_day_hour`, `frame_year_month_hour`, `selfpunish_day_hour`, `selfpunish_month_day`, `selfpunish_month_hour`, `selfpunish_year_day`, `selfpunish_year_hour`, `selfpunish_year_month` |
 | Basis | A bond read by the gates it joins: a clash between the Month and Day Gates sets work against home. |
-| Proof of the count | src/content/depth.js · DEPTH_UNITS:3 |
+| Proof of the count | TEMPLATED/tpl_depth.json · candidates.units |
 | Station folder | none of its own. The content stays where it lives today |
 | Named in | `Reading/Documents/REA_01_Archetype_System.md`, the table under the taxonomy (owner, 2026-12-05) |
 | Folder of its templates | `by_axis/json/00_NAMED/BOND_GATE_SET/` |

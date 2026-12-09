@@ -1,7 +1,7 @@
 # REA_03 · Reading Generation Schema: the data variable map
 
 <!-- GENERATED:datamap:headline START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 08f58a961384). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash e4cbc80c1b99). Do not edit between the marks. -->
 
 - **Axes:** 133, of which 122 live and 11 obsolete. Each has its count, basis and proof in [M3](#m3).
 - **Variables:** 373 on 139 pages and 1,083 fields. By type: reading text 138, vocabulary 92, sentence patterns 74, teaser text 3, icons 10, pictures 13, metrics 26, derived facts 17.
@@ -88,7 +88,7 @@ Everything between two marks is written by `Elementum_App/tools/build-data-var-m
 ## M1 · Flags for the owner
 
 <!-- GENERATED:datamap:flags START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 08f58a961384). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash e4cbc80c1b99). Do not edit between the marks. -->
 
 The map holds 133 axes, 373 variables, 139 pages and 1,083 fields. 25 axes are new: 11 have content still to write and 14 are parts or sets of outcomes. Every written axis now has a name and a home in REA_01. 76 classes that were new on 2026-12-04 are named there since 2026-12-05, in the table under the taxonomy. 223 fields home to a special family (67 axes, 116 variables). The totals of every flag, each in its unit, are in M2 under "Flags, counted".
 
@@ -473,7 +473,7 @@ One entry a family: the pages, and on each page the fields that draw it.
 ## M2 · Totals
 
 <!-- GENERATED:datamap:totals START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 08f58a961384). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash e4cbc80c1b99). Do not edit between the marks. -->
 
 | What | Count | Split |
 |---|---|---|
@@ -559,7 +559,7 @@ One unit for each number, and the same numbers in this document, in the workbook
 ## M3 · The axis family catalogue (was §1)
 
 <!-- GENERATED:datamap:axes START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 08f58a961384). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash e4cbc80c1b99). Do not edit between the marks. -->
 
 133 axes: 122 live and 11 obsolete. An axis family is a class of archetypes: the smallest set of chart facts a field's content differs by. Its count is the number of variants that must exist. A compound is shown with `·` between its parts, and its id joins them with `_`.
 
@@ -798,10 +798,10 @@ The basis is the BaZi reason the class exists and why its count is what it is. T
 | `GOD·DOMAIN·PERIOD_SIDE × 60` | A god's period (a decade, a month, a day) read for one part of life it rules, as a period the chart welcomes or one that weighs on it. | src/components/reading/domainsResolve.js · decadePole:74. Engine: main run: all 120 decade lines met (60 cells in two tenses), and all 120 day and month pairs |
 | `GOD·POSITION·DOMAIN × 160` | A god in a seat speaks to two or three parts of life: those the god rules that the seat can carry. Cells cut: 400 cut of 560: a seat rules two or three of the eight parts of life (POSITION.domains holds 160 names). | src/content/positions.js · POSITION_READINGS:57 |
 | `TG_PAIRING·DOMAIN × 18` | Each classical pairing is filed under the one to three parts of life it bears on (食伤生财 under Wealth). Cells cut: 54 cut of 72: a pairing targets one to three parts of life. | src/content/tgPatterns.js · TG_PATTERNS:20 |
-| `STAR·GATE × 68` | 神煞 by 宫位: a star reads by the pillar it sits in. 天乙 at the Day Gate speaks of the partner, at the Month Gate of work. Cells cut: 8 cut of 76: 魁罡 is read from the day pillar alone, 空亡 never falls on the Day Gate, and 孤辰, 寡宿, 红鸾, 天喜 are read from the year branch and never sit on it. | src/content/depthStars.js · STAR_UNITS:3. Engine: main and young runs: 68 of 68 cells met |
-| `GOD·SHOWN × 30` | 透干: a god the season asks for shows on a stem, is rooted as a branch's main stem, or hides as a lesser stem. | src/content/depth.js · DEPTH_UNITS:3. Engine: dense run: 30 of 30 cells met (and 10 absent cells, which read no line) |
-| `GOD·SEEN_KIND × 20` | A god on a stem is what others see. A god held as a branch's main stem is carried inside. | src/content/depth.js · DEPTH_UNITS:3 |
-| `DOMAIN·GATE × 21` | A part of life with no seat in a gate reads a gap line for that chapter of life. Cells cut: 11 cut of 32: seven parts of life by three gates are written. | src/content/domains.js · DOMAINS_CONTENT:3 |
+| `STAR·GATE × 68` | 神煞 by 宫位: a star reads by the pillar it sits in. 天乙 at the Day Gate speaks of the partner, at the Month Gate of work. Cells cut: 8 cut of 76: 魁罡 is read from the day pillar alone, 空亡 never falls on the Day Gate, and 孤辰, 寡宿, 红鸾, 天喜 are read from the year branch and never sit on it. | TEMPLATED/tpl_stars.json · candidates.units. Engine: main and young runs: 68 of 68 cells met |
+| `GOD·SHOWN × 30` | 透干: a god the season asks for shows on a stem, is rooted as a branch's main stem, or hides as a lesser stem. | TEMPLATED/tpl_depth.json · candidates.units. Engine: dense run: 30 of 30 cells met (and 10 absent cells, which read no line) |
+| `GOD·SEEN_KIND × 20` | A god on a stem is what others see. A god held as a branch's main stem is carried inside. | TEMPLATED/tpl_depth.json · candidates.units |
+| `DOMAIN·GATE × 21` | A part of life with no seat in a gate reads a gap line for that chapter of life. Cells cut: 11 cut of 32: seven parts of life by three gates are written. | TEMPLATED/tpl_domains.json · candidates.domain_gaps |
 | `FAMILY·VOLUME × 25` | Each of the five functions at each of the five amounts the chart can hold of it. | src/content/ladder.js · LADDER:19. Engine: dense run: 25 of 25 cells met |
 | `FAMILY·LEVEL_BAND × 15` | Each function at the three bands the amount folds to: low, middle, high. | src/content/ladder.js · LADDER_NOTICE_BAND:317. Engine: dense run: 15 of 15 cells met |
 | `FAMILY·POLE × 15` | Each function as an energy to grow, to release or to keep. | src/content/ladder.js · LADDER_TRY_POLE:318. Engine: dense run: 15 of 15 cells met (keep in a Balanced chart only) |
@@ -825,19 +825,19 @@ The basis is the BaZi reason the class exists and why its count is what it is. T
 | `BRIDGE × 2` | The two cases where amount and step pull apart: a low amount of an energy to release, a high amount of an energy to grow. | src/content/ladder.js · ladderTry:323 |
 | `STRENGTH_TEST_OUTCOME × 4` | The four ways the 得令 得地 得势 score reads out on the Codex panel. | src/content/mergedReading.js · CODEX_TESTS:209 |
 | `TEST_RESULT × 3` | How one of the three strength tests (得令 season, 得地 root, 得势 allies) comes out: passed, passed because the season is the Day Master's own element, or failed. | src/content/mergedReading.js · CODEX_TESTS:209. Engine: main run: each of the three tests met passed and failed |
-| `STRUCTURE_RULE × 9` | Which rule of 子平真诠 named the structure: 建禄, 月刃, 月劫, the main, middle or residual hidden stem showing on a stem (透), the main stem deciding when none shows, or the Day Master's own element passed over. | src/content/depth.js · DEPTH_UNITS:3. read from the keys structure_rule.\<rule>. Engine: dense run: 9 of 9 met |
-| `BREAKER × 16` | 破格 and 救应: what stands against a structure (官杀混杂, 枭神夺食, 财多身弱 and the like), or none, or cured. | src/content/depth.js · DEPTH_UNITS:3. read from the third token of the keys STRUCTURE \<id> · status.\<status>.\<breaker>. depthResolve.js builds it from structureOf’s breaker (BREAKER_ID, line 210). Engine: dense run: 16 of 16 met |
-| `BREAKER_DETAIL × 12` | The classical route by which a structure stands formed: the helper that completes it or the cure that answers what stood against it. | src/content/depth.js · DEPTH_UNITS:3. read from the keys STRUCTURE \<id> · status.\<status>.\<breaker>.\<detail>. Engine: dense run: 12 of 12 met |
+| `STRUCTURE_RULE × 9` | Which rule of 子平真诠 named the structure: 建禄, 月刃, 月劫, the main, middle or residual hidden stem showing on a stem (透), the main stem deciding when none shows, or the Day Master's own element passed over. | TEMPLATED/tpl_depth.json · candidates.units. read from the keys structure_rule.\<rule>. Engine: dense run: 9 of 9 met |
+| `BREAKER × 16` | 破格 and 救应: what stands against a structure (官杀混杂, 枭神夺食, 财多身弱 and the like), or none, or cured. | TEMPLATED/tpl_depth.json · candidates.units. read from the third token of the keys STRUCTURE \<id> · status.\<status>.\<breaker>. depthResolve.js builds it from structureOf’s breaker (BREAKER_ID, line 210). Engine: dense run: 16 of 16 met |
+| `BREAKER_DETAIL × 12` | The classical route by which a structure stands formed: the helper that completes it or the cure that answers what stood against it. | TEMPLATED/tpl_depth.json · candidates.units. read from the keys STRUCTURE \<id> · status.\<status>.\<breaker>.\<detail>. Engine: dense run: 12 of 12 met |
 | `STRUCTURE_STATE × 87` | 格局成败: each structure with its status, what breaks it, and the path that formed it. The status rides inside the cell, because a breaker fixes whether the structure is strained or broken. Cells cut: the full product is 11 × 3 × 16 × 13. The code allows 88 states and the run met 87. | src/engine/depth/chartDepth.js · stateV2:122. Engine: dense run, 337,129 charts: 87 states met (55 by structure, status and breaker). The code allows one more, a Horizon structure formed with nothing against it and no helper, which was not met. Main run, 42,600 charts: 85 |
-| `SHOWN × 3` | 透 and 藏: a stem the season asks for shows on a stem, is the main stem of a branch, or hides as a lesser stem. | src/content/depth.js · DEPTH_UNITS:3. read from the keys GOD \<id> · season_need.\<shown>. No constant |
-| `SEEN_KIND × 2` | A god on a stem is seen plainly. A god held in a branch is carried inside. | src/content/depth.js · DEPTH_UNITS:3. read from the keys GOD \<id> · seen.\<kind> |
-| `GATE_SET × 11` | Which two, three or four gates a bond between branches joins. | src/content/depth.js · DEPTH_UNITS:3. read from the keys bond.\<bond>.\<gates> |
-| `BOND·GATE_SET × 41` | A bond read by the gates it joins: a clash between the Month and Day Gates sets work against home. Cells cut: 25 cut of 66: a two-branch bond joins two gates, a frame or a three-way punishment joins up to four. | src/content/depth.js · DEPTH_UNITS:3 |
+| `SHOWN × 3` | 透 and 藏: a stem the season asks for shows on a stem, is the main stem of a branch, or hides as a lesser stem. | TEMPLATED/tpl_depth.json · candidates.units. read from the keys GOD \<id> · season_need.\<shown>. No constant |
+| `SEEN_KIND × 2` | A god on a stem is seen plainly. A god held in a branch is carried inside. | TEMPLATED/tpl_depth.json · candidates.units. read from the keys GOD \<id> · seen.\<kind> |
+| `GATE_SET × 11` | Which two, three or four gates a bond between branches joins. | TEMPLATED/tpl_depth.json · candidates.units. read from the keys bond.\<bond>.\<gates> |
+| `BOND·GATE_SET × 41` | A bond read by the gates it joins: a clash between the Month and Day Gates sets work against home. Cells cut: 25 cut of 66: a two-branch bond joins two gates, a frame or a three-way punishment joins up to four. | TEMPLATED/tpl_depth.json · candidates.units |
 | `YEAR_REACTION × 14` | What the year's god does on meeting a god of the chart or of the decade, by the named classical reactions (羊刃驾杀, 食神制杀, 杀印相生, 官杀混杂, 财生官杀, 伤官见官, 官印相生, 枭神夺食, 食伤生财, 伤官配印, 比劫夺财, 财坏印, 比劫帮身), and the year that feeds an energy already too strong. | src/engine/almanac/yearReactions.js · REACTION_ID:37. Engine: main run: 14 of 14 met |
 | `YEAR_REACTION·FAMILY × 22` | A reaction as it reads from the side of the year's god: 食神制杀 reads one way in a 七杀 year and another in a 食神 year. Cells cut: 48 cut of 70: each reaction belongs to one or two functions of the year's god. | src/engine/almanac/yearReactions.js · TABLE:39. Engine: main and calendar runs: 22 of 22 met |
 | `YEAR_REACTION·FAMILY·STRENGTH × 42` | The same reaction read for a strong and for a weak Day Master. Cells cut: 2 cut of 44: 羊刃驾杀 needs a strong Day Master and 比劫帮身 a weak one. | src/engine/almanac/yearReactions.js · reactions:56. Engine: main and calendar runs: 42 met. The station writes 44 |
-| `MEET_KIND × 4` | The year's sign repeats the day pillar (伏吟), opposes it (反吟, 天克地冲), repeats the decade's pillar, or repeats the sign of the birth year. | src/content/year.js · YEAR_UNITS:3. read from the keys meet.\<kind>. engine/almanac/yearSign.js builds them. Engine: main run: 4 of 4 met |
-| `TURN_KIND × 3` | The month that doubles the year's branch, the month that clashes it (冲太岁), and the loudest of the other ten for this chart. | src/content/year.js · YEAR_UNITS:3. read from the keys turn.\<kind>.\<pole> |
+| `MEET_KIND × 4` | The year's sign repeats the day pillar (伏吟), opposes it (反吟, 天克地冲), repeats the decade's pillar, or repeats the sign of the birth year. | TEMPLATED/tpl_year.json · candidates.units. read from the keys meet.\<kind>. engine/almanac/yearSign.js builds them. Engine: main run: 4 of 4 met |
+| `TURN_KIND × 3` | The month that doubles the year's branch, the month that clashes it (冲太岁), and the loudest of the other ten for this chart. | TEMPLATED/tpl_year.json · candidates.units. read from the keys turn.\<kind>.\<pole> |
 | `TURN_KIND·POLE × 9` | Each turning month read by what the chart does with that month's energy. | src/engine/almanac/yearReactions.js · turningPoints:84. Engine: calendar run: 9 of 9 met |
 | `DOMAIN_STATE × 4` | What a day, a month or a year does to one of the eight parts of life: nothing (quiet), a helping touch (open), a hard touch (tested), or both at once (mixed). The engine sums the period's energy, its landings and its star days on each part and reads the sign of the sum. | src/engine/almanac/index.js · readPeriod:230 (r.dir). The four states as keys: CUE_STATES in components/dashboard/almanac/almanacWords.js (B26 G3: the words are read from the content file) |
 | `EVENT_KIND × 6` | The ways a passing branch meets a branch of the chart: 六冲 clash, 刑 punish, 六害 harm, 六合 bind, 三合 and 半合 frame, 自刑 repeat. | src/engine/almanac/index.js · KIND:43. BOND_KIND maps 7 classical bonds onto the 6: {"六合":"bind","六冲":"clash","刑":"punish","六害":"harm","半合":"frame","三合":"frame","自刑":"repeat"} |
@@ -864,14 +864,14 @@ The basis is the BaZi reason the class exists and why its count is what it is. T
 | `SOLAR_TERM × 12` | 节: the twelve solar terms that open the twelve months of the 立春 year, 小寒 to 大雪. | src/engine/almanac/solarTerms.js · TERM_NAMES:5 |
 | `PERIOD × 3` | The three horizons of the Almanac. Life Chapters and Stars add the decade (大运) in their own keys. | src/engine/almanac/index.js · RARITY:47. resolveAlmanac takes four kinds (day, hub, month, year): the hub is a view over the three. Life Chapters and Stars add decade as a fourth period in their keys |
 | `TIME_SPAN × 5` | The five spans a pillar is set against the chart for: a gate's own pillar (a life chapter, 四柱), a decade (大运), a year (流年), a month (流月) and a day (流日). The lift of each is measured the same way. | components/reading/chaptersResolve.js · liftOf at lines 63 (chapter), 85 (decade), 173 and 193 (year). components/dashboard/almanac/almanacResolve.js reads it for a day, a month and a year. PERIOD (day, month, year) is the Almanac's own set and is a part of this one |
-| `STAR_ARRIVAL_PERIOD × 2` | A star not in the chart can arrive with a decade (大运) or with a year (流年). | src/content/depthStars.js · STAR_UNITS:3. read from the keys STAR \<id> · arriving.\<decade\|year> |
+| `STAR_ARRIVAL_PERIOD × 2` | A star not in the chart can arrive with a decade (大运) or with a year (流年). | TEMPLATED/tpl_stars.json · candidates.units. read from the keys STAR \<id> · arriving.\<decade\|year> |
 | `LUNAR_SIDE × 2` | The reading year runs from 立春. The Lunar New Year falls before it in some years and after it in others, and the page says which. | src/components/dashboard/almanac/yearResolve.js · lunarUnit:74. yearResolve.js builds lunar.before or lunar.after. Engine: calendar run: both sides met over 2024 to 2035 |
 | `ELEMENT_PAIR_UNORDERED × 15` | Two people's Day Master elements: the five same pairs and the ten mixed ones. The pair reading is written once a pair (owner ruling CBR-4 A). Cells cut: 10 cut of 25: a pair reads the same in either order. | src/content/compatContent.js · COMPAT_PAIR_TEXT:3. engine/compatibility.js SCORES has the same 15 keys. Engine: main run: 15 of 15 met |
 | `PAIR_RELATION × 5` | 生克 between two Day Masters: the same element, you feed them, they feed you, you check them, they check you. | src/content/compatContent.js · COMPAT_TEASER:81. Engine: main run: 5 of 5 met |
 | `COMPAT_ART × 11` | The painting of a pair: the two Day Master elements are the same (1), one feeds the other (相生, 5), or one checks the other (相克, 5). Cells cut: 14 cut of 25: the five same pairs share one painting, and a feeding or checking pair shares one in either order. | src/components/journey/inkArt.jsx · compatArt:80. 1 + 5 + 5. 11 files on disk. Engine: compatArt run over all 25 ordered pairs: 11 pictures, 11 on disk. main run: 11 met |
 | `TENSE × 3` | A line written for the same archetype at different moments of a life: lived, now, coming. The station also writes ahead, lived_past, early, late and teen for some lines. | src/components/reading/depthResolve.js · gateTense:77 |
-| `HEXAGRAM_LINE × 6` | 六爻: the six lines of a hexagram. A reader meets one line a year, so the six are forms of one hexagram. | src/content/year.js · YEAR_UNITS:3. Engine: main run: 384 of 384 hexagram by line cells met |
-| `WORLD_PART × 10` | The ten fixed parts one world hexagram is read in: its sign, mood, light, ends, work, what gathers, what is heard, the body, what turns, and what it asks. | src/content/year.js · YEAR_UNITS:3 |
+| `HEXAGRAM_LINE × 6` | 六爻: the six lines of a hexagram. A reader meets one line a year, so the six are forms of one hexagram. | TEMPLATED/tpl_year.json · candidates.units. Engine: main run: 384 of 384 hexagram by line cells met |
+| `WORLD_PART × 10` | The ten fixed parts one world hexagram is read in: its sign, mood, light, ends, work, what gathers, what is heard, the body, what turns, and what it asks. | TEMPLATED/tpl_year.json · candidates.units |
 | `PART × 0` | A fixed set of parts one variant is written in (a heading, a body and a step. A phrase and a description). The number of parts is given on each variable as its forms. | no constant: named on each variable |
 | `TIER × 3` | Not a chart class: the three membership tiers. A line written once a tier is a form of the same archetype. | src/infra/pricing.js · TIERS:9 |
 | `ALTERNATE × 3` | Two versions of the same line, so a daily reader does not meet the same sentence twice running. A third version, c, is written where one line is used three times on one page. Not an archetype. | src/components/reading/chaptersResolve.js · nth:170. A line used a second time on a page reads its b version and a third time its c version where one is written. The station holds 4 c lines, all in tpl_chapters · TEMPLATED · ground |
@@ -890,7 +890,7 @@ The basis is the BaZi reason the class exists and why its count is what it is. T
 | `DRAW_DECK × 5` | The Elemental Draw's five decks, one an element. | src/content/elementalDraw.js · DRAW_DECKS:4. retired where the design switch is on (DRAW_ON) |
 | `ROLE_STATE × 8` | The states the older element lines were keyed by: a role joined with an amount. | no constant: read from the keys of tpl_verdict_line · clauses (8) and tpl_element_verdict · clauses (6) |
 | `PRESENCE × 4` | Four frames for how much of an energy is present. Planned in REA_03 and never written. | no constant: Empty in the station and read by nothing (ruling 23). |
-| `SEASON_JOB × 6` | 調候 read as a job: the stem the season asks for warms, cools, moistens, banks, cuts or loosens. | src/content/depth.js · DEPTH_UNITS:3. read from the keys season_job.\<job>.\<shown>. No resolver builds these keys today |
+| `SEASON_JOB × 6` | 調候 read as a job: the stem the season asks for warms, cools, moistens, banks, cuts or loosens. | TEMPLATED/tpl_depth.json · candidates.units. read from the keys season_job.\<job>.\<shown>. No resolver builds these keys today |
 
 ### Members
 
@@ -1039,7 +1039,7 @@ In taxonomy order. A class of up to thirty members is listed whole. A larger cla
 ## M4 · The variables (was §3 to §6)
 
 <!-- GENERATED:datamap:variables START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 08f58a961384). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash e4cbc80c1b99). Do not edit between the marks. -->
 
 373 variables: one table a type, sorted by axis in the order of the catalogue. Dormant variables have a table of their own at the end, and 14 keys that hold no content follow them.
 
@@ -1560,7 +1560,7 @@ These never change with the chart, so they are not variables. A page counts them
 ## M5 · The pages: index (was §9)
 
 <!-- GENERATED:datamap:pageindex START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 08f58a961384). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash e4cbc80c1b99). Do not edit between the marks. -->
 
 139 pages and 1,083 fields. The tables of every page, one row a field in the form `[UI Field] - [Var] - [AXIS] × [Count]`, are in the generated companion [REA_03A](REA_03A_Data_Variable_Map_Pages.md). They are a file of their own so that each document stays small enough for github.com to render. This index lists every page by area, then in the order of the source. A page id names a page template, not a numbered page: a reading whose page count changes with the chart is one template for each kind of page.
 
@@ -1713,7 +1713,7 @@ These never change with the chart, so they are not variables. A page counts them
 ## M6 · Obsolete (was §8)
 
 <!-- GENERATED:datamap:obsolete START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 08f58a961384). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash e4cbc80c1b99). Do not edit between the marks. -->
 
 273 rows: what the app holds and the new design does not use. Nothing here is deleted: the content stays where the row says it lives. Grouped by status. Reasons are quoted from the station as written. Nothing in this list is authored further until the owner rules on it.
 
@@ -2002,7 +2002,7 @@ An axis the older documents or the contract file name, which no content is keyed
 | `axis.DRAW_DECK` | axis | `DRAW_DECK × 5` |   | src/content/elementalDraw.js · DRAW_DECKS:4. retired where the design switch is on (DRAW_ON) | Drawn only where the design switch is off. To be deleted on release. |   |
 | `axis.ROLE_STATE` | axis | `ROLE_STATE × 8` |   | no constant: read from the keys of tpl_verdict_line · clauses (8) and tpl_element_verdict · clauses (6) | Used only by two templates that no page of the new design draws (ruling 23). |   |
 | `axis.PRESENCE` | axis | `PRESENCE × 4` |   | no constant: Empty in the station and read by nothing (ruling 23). | Empty in the station and read by nothing (ruling 23). |   |
-| `axis.SEASON_JOB` | axis | `SEASON_JOB × 6` |   | src/content/depth.js · DEPTH_UNITS:3. read from the keys season_job.\<job>.\<shown>. No resolver builds these keys today | 18 units are written by this set and no resolver builds their keys. main run: 0 of 18 met. |   |
+| `axis.SEASON_JOB` | axis | `SEASON_JOB × 6` |   | Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json, candidates.units, read from the keys season_job.\<job>.\<shown> (src/content/depth.js copied them until B26 G6). No resolver builds these keys today | 18 units are written by this set and no resolver builds their keys. main run: 0 of 18 met. |   |
 | `axis.contract.archetypeSchema` | axis |   |   | Elementum_App/src/contract/archetypeSchema.js | The contract file describes the legacy model: 13 dimensions with no seat, family, element pair, 8 parts of life, star or period, tier names that pricing no longer uses, and the record of the legacy stem card. The generated map replaces it as the source of axes. The file is app code and is left in place (ruling 13). archetypeCoverage.js still reads it. | AXIS_CHANGED |
 
 ### `icon_unused` · 30 rows

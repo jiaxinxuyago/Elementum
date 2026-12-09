@@ -14,7 +14,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Count | 2 |
 | Members | `inside`, `plain` |
 | Basis | A god on a stem is seen plainly. A god held in a branch is carried inside. |
-| Proof of the count | src/content/depth.js · DEPTH_UNITS:3. read from the keys GOD <id> · seen.<kind> |
+| Proof of the count | TEMPLATED/tpl_depth.json · candidates.units. read from the keys GOD <id> · seen.<kind> |
 | Station folder | none yet |
 | Folder of its templates | `by_axis/json/00_NEW_AXES/3_PART_ONLY/SEEN_KIND/` |
 | Status | live |

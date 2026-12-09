@@ -16,7 +16,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Cells cut | 11 cut of 32: seven parts of life by three gates are written |
 | Members | `Career_month`, `Career_day`, `Career_hour`, `Wealth_month`, `Wealth_day`, `Wealth_hour`, `Family_month`, `Family_day`, `Family_hour`, `Social_month`, `Social_day`, `Social_hour`, `Health_month`, `Health_day`, `Health_hour`, `Mind_month`, `Mind_day`, `Mind_hour`, `Growth_month`, `Growth_day`, `Growth_hour` |
 | Basis | A part of life with no seat in a gate reads a gap line for that chapter of life. |
-| Proof of the count | src/content/domains.js · DOMAINS_CONTENT:3 |
+| Proof of the count | TEMPLATED/tpl_domains.json · candidates.domain_gaps |
 | Station folder | none of its own. The content stays where it lives today |
 | Named in | `Reading/Documents/REA_01_Archetype_System.md`, the table under the taxonomy (owner, 2026-12-05) |
 | Folder of its templates | `by_axis/json/00_NAMED/DOMAIN_GATE/` |

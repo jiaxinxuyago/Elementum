@@ -14,7 +14,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Count | 2 |
 | Members | `decade`, `year` |
 | Basis | A star not in the chart can arrive with a decade (大运) or with a year (流年). |
-| Proof of the count | src/content/depthStars.js · STAR_UNITS:3. read from the keys STAR <id> · arriving.<decade\|year> |
+| Proof of the count | TEMPLATED/tpl_stars.json · candidates.units. read from the keys STAR <id> · arriving.<decade\|year> |
 | Station folder | none yet |
 | Folder of its templates | `by_axis/json/00_NEW_AXES/3_PART_ONLY/STAR_ARRIVAL_PERIOD/` |
 | Status | live |

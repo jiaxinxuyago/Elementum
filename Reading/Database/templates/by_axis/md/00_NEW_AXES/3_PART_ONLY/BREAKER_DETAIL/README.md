@@ -14,7 +14,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Count | 12 |
 | Members | `branch`, `drained`, `general`, `guarded`, `jinshui`, `officer`, `output`, `peers`, `seal`, `shielded`, `shuimu`, `wealth` |
 | Basis | The classical route by which a structure stands formed: the helper that completes it or the cure that answers what stood against it. |
-| Proof of the count | src/content/depth.js · DEPTH_UNITS:3. read from the keys STRUCTURE <id> · status.<status>.<breaker>.<detail>. Engine: dense run: 12 of 12 met |
+| Proof of the count | TEMPLATED/tpl_depth.json · candidates.units. read from the keys STRUCTURE <id> · status.<status>.<breaker>.<detail>. Engine: dense run: 12 of 12 met |
 | Station folder | none yet |
 | Folder of its templates | `by_axis/json/00_NEW_AXES/3_PART_ONLY/BREAKER_DETAIL/` |
 | Status | live |

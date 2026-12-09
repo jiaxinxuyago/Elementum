@@ -14,7 +14,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Count | 16 |
 | Members | `alchemist`, `cured`, `drained`, `excess`, `general`, `heavy`, `heavywealth`, `idle`, `magistrate`, `mixed`, `money`, `none`, `peers`, `starved`, `unchecked`, `virtuoso` |
 | Basis | 破格 and 救应: what stands against a structure (官杀混杂, 枭神夺食, 财多身弱 and the like), or none, or cured. |
-| Proof of the count | src/content/depth.js · DEPTH_UNITS:3. read from the third token of the keys STRUCTURE <id> · status.<status>.<breaker>. depthResolve.js builds it from structureOf’s breaker (BREAKER_ID, line 210). Engine: dense run: 16 of 16 met |
+| Proof of the count | TEMPLATED/tpl_depth.json · candidates.units. read from the third token of the keys STRUCTURE <id> · status.<status>.<breaker>. depthResolve.js builds it from structureOf’s breaker (BREAKER_ID, line 210). Engine: dense run: 16 of 16 met |
 | Station folder | none yet |
 | Folder of its templates | `by_axis/json/00_NEW_AXES/3_PART_ONLY/BREAKER/` |
 | Status | live |
