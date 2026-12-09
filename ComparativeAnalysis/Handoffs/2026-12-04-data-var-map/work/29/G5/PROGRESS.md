@@ -1,0 +1,58 @@
+# G5 PROGRESS (J1 Reading screens, J2 Guidance screens)
+
+Second builder of G5 (the first stopped at a usage limit after reading). Worktree scratchpad/wtG5 from 6416a8e6.
+Base worktree for value proofs: scratchpad/wtG5base at 6416a8e6 (never edited). Scratch: scratchpad/G5/.
+My 13 JSX files are byte for byte main's on 6416a8e6 (wave 1 touched none of them), so the base is main for them.
+
+## Plan (9 December)
+
+Files I edit (J1): journey/MergedViews.jsx, WheelMotion.jsx, JourneyStage.jsx, RunSequence.jsx, EnergyJourney.jsx,
+LadderViews.jsx, FunctionReading.jsx, V5Views.jsx. (J2): journey/DepthViews.jsx, DomainsViews.jsx, ChaptersViews.jsx,
+GuidanceHub.jsx, BlueprintFigures.jsx. New: journey/journeyWords.js (helpers that read the loader, hold no words, like
+almanacWords.js of G3). Resolver copies (G2's files, printed words, per the brief): reading/depthResolve.js:32 STEM_EL,
+reading/chaptersResolve.js:54 and :60 (element printed), :62 and :64 ('Body').
+Map: variables.json records of my variables only, pages.json fields of new variables, station keys for the J words
+(by script from the code of the base, never retyped), the generated files by the tools.
+
+Variables switched (22 with places in my files): tpl_relation_row · pattern, code.journeyData.words_sheet,
+code.positions.GATES, code.k2.K2_FUNCTIONS, code.MergedViews.pillOf, code.journeyData.EL_HZ,
+code.RunSequence.body_mind_line, code.DomainsViews.claim, code.EnergyJourney.RelationMark, code.V5Views.AcrossChart,
+code.archetypeSchema.ELEMENTS, code.positions.DOMAIN_TAXONOMY, code.depthResolve.need_label,
+code.BlueprintFigures.TIE_ZH, code.ChaptersViews.year_head, code.ChaptersViews.years_lock, code.DepthViews.seatHead,
+code.DepthViews.domain_frames, code.JourneyStage.v5Next, code.DepthViews.stars_years_lock,
+code.AlmanacViews.CODEX_NOTE (door.label at DepthViews.jsx:59), code.AlmanacViews.CUE (DepthViews.jsx:218).
+Parts: every unit of them is in the live part today but code.DomainsViews.claim one>even (dev part, read through
+readingContentDev.js in DomainsViews.jsx, a file main's live build drops) and the two dev units of CODEX_NOTE and CUE,
+which my files do not read. New J units go to the part proof 7 says (absent from main's live dist = dev_only).
+
+Locks that cannot go (places in files no batch owns, not touched): ReadingDayMasterCard.jsx (relation_row, pillOf,
+body_mind_line, K2_FUNCTIONS), FnMark.jsx (K2_FUNCTIONS); G4's files: chartDepth.js (GATES), CompatB1.jsx (CODEX_NOTE).
+Lock that can go if the whole of src holds no other printed copy: ELEMENTS, and the 15 whose places are all mine.
+
+J words (each a new station key by script, a variable or a form, the screen reads it):
+R2: EnergyJourney RelationMark `said` (El feeds/shapes El2) and the core aria-label; DomainsViews parts sentences;
+DepthViews stars Seeker lock (404, 457) and "Its full reading opens with Seeker." (367).
+S4: aria tails ". Open its page" (RunSequence:93), ". Read what it means in you" (EnergyJourney:247).
+S5: the decade clause " · {a|an} {persona} decade" (V5Views:173, DepthViews:135); AcrossChart labels (259, 262, 265, 273).
+S6: aria-labels "level {n} of 5" (JourneyStage 1375, 1417), "Weight: level {n} of 5" (DepthViews:223);
+TIE_WORD (BlueprintFigures:26); door label DepthViews:59 (already a unit).
+S7: KEY (DomainsViews 24, 61), CAP (BlueprintFigures:24), "in plain view"/"inside" (BlueprintFigures 102, 104),
+"Your chart asks" (EnergyJourney:325).
+S8: "This year: {cue}, weight {n} of 3" (DepthViews:224).
+G2 list: "Keep the mix." (journeyData.js), "your" of the landing label (chaptersResolve.js:203), the Blueprint
+title's article and dot (depthResolve.js:339): taken if they fit. GATE_ZH (read by no file) and the draft lines
+(shown only with a unit missing): left in CLEANUP with the reason.
+Not touched: vite.config.js, the loader files, qa-words-same.mjs, build-reading-content.mjs, any other batch's file,
+ReadingDayMasterCard.jsx and FnMark.jsx (no batch owns them), number word tables NUMW/NUM (fills, noted for CLEANUP).
+
+Order: (1) journeyWords.js and J1 switch, value proof; (2) J2 switch; (3) resolver copies; (4) J words to the
+station and screens; (5) map records, locks, generated files; then gates, proofs 1, 4, 6, 7, 8, both builds kept.
+
+Value proof for JSX: (a) frames: each helper of journeyWords.js over its whole input space against main's typed
+expression (file and line beside each); (b) a static render (react-dom/server renderToStaticMarkup through a vite
+SSR server, scratchpad/G5/ssr) of each changed exported component with fixed props built from the real models
+(journeyData, depthResolve) on the 27 cases of the proof tool, live and dev design, base against head.
+
+## Log
+- 16:40 read everything, plan written. vite ssrLoadModule works for JSX (scratchpad/G5/t/ssr-try.mjs).
+RESUME: nothing long running.

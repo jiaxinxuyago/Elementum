@@ -512,3 +512,12 @@ Accepted by the director, for `work/CLEANUP.md`: two units of `code.DomainsViews
 The stack's side of the gate walk started again from `dist_w3_*` (both chains, `scratchpad/W1/run_gate_B.sh one|two`).
 
 09:55 UTC, 9 December: wave 2 started on the frozen stack of wave 1 (6416a8e6), so it builds while wave 1's gate walk finishes: G4 (E2, J4: the engine tables of metrics and depth, Compatibility, Codex, profile, hour finder, chart card, onboarding, the friend forms) in `scratchpad/wtG4`, notes `work/29/G4/`, and G5 (J1, J2: the Reading and Guidance screens, and the typed copies of the two locked variables the checker named) in `scratchpad/wtG5`, notes `work/29/G5/`. Their brief is `work/BRIEF_G.md` with its wave 2 note (what wave 1 learned: the dev only part, optional probes, the live word test, the withheld part run, no browser run until the slots are open). They rebase when wave 1 lands on main.
+
+16:30 UTC, 9 December: the Fable limit was reached (resets 16 December, 04:00 UTC). The owner switched the session to Opus 5.5 and said "Try again". The two wave 2 builders had stopped after reading only (worktrees clean at 6416a8e6). They were started again on Opus 5.5 from briefs written as files (`work/29/COMMON.md`, `work/29/G4/BRIEF.md`, `work/29/G5/BRIEF.md`), so a stopped builder can be replaced from the file. Commit trailer from now: `Co-Authored-By: Claude Opus 5.5`.
+
+THE GATE WALK OF WAVE 1 (main 's builds against the stack 6416a8e6, part 6 tool, every capture `check` sound, compares in `scratchpad/W1/cmp/`, read with no control):
+- Dev, c08 three tiers: 2,616 of 2,616 screens the same byte for byte.
+- Live, c08 three tiers: 1,627 of 1,631 the same, 4 differ, 1 only in the stack: three year wheels a row apart (onboarding step 1, the friend form twice) and the seeker month page caught before its reader bar (with the one tap that follows from it).
+- Live, the Almanac on the quick cases: 540 of 542, 2 differ, 1 only in main: the same month page the other way round (main's walk caught it, the stack's did not), and c13's chapter sheet read before its content.
+- Live, the reading routes at a cap of 400, Free and Advisor: 2,377 of 2,380, 3 differ: the advisor domain sheet read as "Tap to go on" in one walk and with its content in the other, both directions.
+No reading word differs in any of them. Every differing screen is walked again on both sides (`scratchpad/W1/run_rewalk.sh A|B`) and read by hand before the push.
