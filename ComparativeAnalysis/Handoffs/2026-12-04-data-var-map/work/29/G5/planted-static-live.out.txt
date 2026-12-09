@@ -1,0 +1,61 @@
+  DIFFERS: c08|free|element wood
+  DIFFERS: c08|free|element fire
+  DIFFERS: c08|free|element metal
+  DIFFERS: c08|free|element water
+  DIFFERS: c08|free|elsec wood mech
+  DIFFERS: c08|free|elsec wood fn
+  DIFFERS: c08|free|elsec wood dom
+  DIFFERS: c08|free|elsec fire mech
+  DIFFERS: c08|free|elsec fire fn
+  DIFFERS: c08|free|elsec fire dom
+  DIFFERS: c08|free|elsec metal mech
+  DIFFERS: c08|free|elsec metal fn
+  DIFFERS: c08|free|elsec metal dom
+  DIFFERS: c08|free|elsec water mech
+  DIFFERS: c08|free|elsec water fn
+  DIFFERS: c08|free|elsec water dom
+  DIFFERS: c08|free|keyword wood
+  DIFFERS: c08|free|keyword fire
+  DIFFERS: c08|free|keyword metal
+  DIFFERS: c08|free|keyword water
+  DIFFERS: c08|free|domain Wealth from element
+  DIFFERS: c08|free|domain Health from element
+  DIFFERS: c08|free|domain Career from element
+  DIFFERS: c08|free|domain Love from element
+  DIFFERS: c08|free|domain Family from element
+  DIFFERS: c08|free|domain Social from element
+  DIFFERS: c08|free|domain Mind from element
+  DIFFERS: c08|free|domain Growth from element
+  DIFFERS: c08|seeker|element wood
+  DIFFERS: c08|seeker|element fire
+  DIFFERS: c08|seeker|element metal
+  DIFFERS: c08|seeker|element water
+  DIFFERS: c08|seeker|elsec wood mech
+  DIFFERS: c08|seeker|elsec wood fn
+  DIFFERS: c08|seeker|elsec wood dom
+  DIFFERS: c08|seeker|elsec fire mech
+  DIFFERS: c08|seeker|elsec fire fn
+  DIFFERS: c08|seeker|elsec fire dom
+  DIFFERS: c08|seeker|elsec metal mech
+  DIFFERS: c08|seeker|elsec metal fn
+  DIFFERS: c08|seeker|elsec metal dom
+  DIFFERS: c08|seeker|elsec water mech
+  DIFFERS: c08|seeker|elsec water fn
+  DIFFERS: c08|seeker|elsec water dom
+  DIFFERS: c08|seeker|keyword wood
+  DIFFERS: c08|seeker|keyword fire
+  DIFFERS: c08|seeker|keyword metal
+  DIFFERS: c08|seeker|keyword water
+  DIFFERS: c08|seeker|domain Wealth from element
+  DIFFERS: c08|seeker|domain Health from element
+  DIFFERS: c08|seeker|domain Career from element
+  DIFFERS: c08|seeker|domain Love from element
+  DIFFERS: c08|seeker|domain Family from element
+  DIFFERS: c08|seeker|domain Social from element
+  DIFFERS: c08|seeker|domain Mind from element
+  DIFFERS: c08|seeker|domain Growth from element
+  DIFFERS: c08|advisor|element wood
+  DIFFERS: c08|advisor|element fire
+  DIFFERS: c08|advisor|element metal
+  DIFFERS: c08|advisor|element water
+renders: 297 and 297: the same 213, the same text with the text nodes split otherwise 0 (of them 0 only inside the seat head of the live domain page, DepthViews.jsx:307), different 84, only in A 0, only in B 0, threw 0

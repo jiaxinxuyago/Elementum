@@ -1,0 +1,52 @@
+live: 8019 renders, 0 threw, 0 distinct console lines, 45 s
+dev: 8019 renders, 0 threw, 0 distinct console lines, 128 s
+live: 8019 renders, 0 threw, 0 distinct console lines, 52 s
+dev: 8019 renders, 0 threw, 0 distinct console lines, 132 s
+== live
+  text nodes split otherwise: c01|seeker|domain Social
+  text nodes split otherwise: c01|seeker|domain Mind
+  text nodes split otherwise: c01|seeker|domain Growth
+  text nodes split otherwise: c01|seeker|domain Wealth from element
+  text nodes split otherwise: c01|seeker|domain Health from element
+  text nodes split otherwise: c01|seeker|domain Career from element
+  text nodes split otherwise: c01|seeker|domain Love from element
+  text nodes split otherwise: c01|seeker|domain Family from element
+  text nodes split otherwise: c01|seeker|domain Social from element
+  text nodes split otherwise: c01|seeker|domain Mind from element
+  text nodes split otherwise: c01|seeker|domain Growth from element
+  text nodes split otherwise: c01|advisor|domain Wealth
+  text nodes split otherwise: c01|advisor|domain Health
+  text nodes split otherwise: c01|advisor|domain Career
+  text nodes split otherwise: c01|advisor|domain Love
+  text nodes split otherwise: c01|advisor|domain Family
+  text nodes split otherwise: c01|advisor|domain Social
+  text nodes split otherwise: c01|advisor|domain Mind
+  text nodes split otherwise: c01|advisor|domain Growth
+  text nodes split otherwise: c01|advisor|domain Wealth from element
+  text nodes split otherwise: c01|advisor|domain Health from element
+  text nodes split otherwise: c01|advisor|domain Career from element
+  text nodes split otherwise: c01|advisor|domain Love from element
+  text nodes split otherwise: c01|advisor|domain Family from element
+  text nodes split otherwise: c01|advisor|domain Social from element
+  text nodes split otherwise: c01|advisor|domain Mind from element
+  text nodes split otherwise: c01|advisor|domain Growth from element
+  text nodes split otherwise: c02|free|domain Wealth
+  text nodes split otherwise: c02|free|domain Health
+  text nodes split otherwise: c02|free|domain Career
+  text nodes split otherwise: c02|free|domain Love
+  text nodes split otherwise: c02|free|domain Family
+  text nodes split otherwise: c02|free|domain Social
+  text nodes split otherwise: c02|free|domain Mind
+  text nodes split otherwise: c02|free|domain Growth
+  text nodes split otherwise: c02|free|domain Wealth from element
+  text nodes split otherwise: c02|free|domain Health from element
+  text nodes split otherwise: c02|free|domain Career from element
+  text nodes split otherwise: c02|free|domain Love from element
+renders: 8019 and 8019: the same 6801, the same text with the text nodes split otherwise 1218, different 0, only in A 0, only in B 0, threw 0
+== dev
+
+renders: 8019 and 8019: the same 8019, the same text with the text nodes split otherwise 0, different 0, only in A 0, only in B 0, threw 0
+
+real	6m6.058s
+user	5m59.188s
+sys	0m17.919s

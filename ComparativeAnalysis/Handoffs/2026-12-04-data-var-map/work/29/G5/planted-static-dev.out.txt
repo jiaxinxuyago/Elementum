@@ -1,0 +1,13 @@
+  DIFFERS: c08|free|elsec wood mech
+  DIFFERS: c08|free|elsec fire mech
+  DIFFERS: c08|free|elsec metal mech
+  DIFFERS: c08|free|elsec water mech
+  DIFFERS: c08|seeker|elsec wood mech
+  DIFFERS: c08|seeker|elsec fire mech
+  DIFFERS: c08|seeker|elsec metal mech
+  DIFFERS: c08|seeker|elsec water mech
+  DIFFERS: c08|advisor|elsec wood mech
+  DIFFERS: c08|advisor|elsec fire mech
+  DIFFERS: c08|advisor|elsec metal mech
+  DIFFERS: c08|advisor|elsec water mech
+renders: 297 and 297: the same 285, the same text with the text nodes split otherwise 0 (of them 0 only inside the seat head of the live domain page, DepthViews.jsx:307), different 12, only in A 0, only in B 0, threw 0

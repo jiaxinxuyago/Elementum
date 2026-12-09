@@ -81,3 +81,13 @@ RESUME: if the j1 run is cut, run `bash scratchpad/G5/ssr/run4.sh j1` again (wri
   NOT committed yet. Static render j3 running (scratchpad/G5/ssr/j3.out.txt). RESUME: rerun run4.sh j3 if cut.
 - 18:55 J words committed d69845fb, cites mended (recount no warning). Next: gates and builds.
 RESUME: gates running: bash scratchpad/G5/gates/gates.sh (writes G5/gates/gates.txt, then dists G5/dist_g5_live and dist_g5_dev)
+- 17:40 UTC (the clock times above were rough) JourneyStage no longer imports content/domains.js (commit). Rebased onto
+  origin/main 533dbb9c (wave 1 landed as 13384e5e, the app tree of 6416a8e6): head 6236c8ff, six commits.
+  Gates restarted on the rebased head. RESUME: bash scratchpad/G5/gates/gates.sh
+- 17:55 UTC npm run check said OWED tpl_relation_row (export-reading-templates.mjs reads the JSX): tool taught journeyWords.js, commit 907a37d6. Gates restarted.
+- 17:45 UTC gates all green on 907a37d6, dists kept (G5/dist_g5_live, dist_g5_dev), proof 7 exit 0 (work/29/G5/proof7.out.txt). Proof 8 running: bash work/28/W1/scripts/proof3-on.sh scratchpad/wtG5 work/29/G5/proof3 scratchpad/G5/proof3 (RESUME: run it again).
+- 18:30 UTC everything but the screens is done on 907a37d6: gates, proofs 1, 4, 5 (static), 6, 7, 8, render j4 (same
+  result as j3). SUMMARY.md written. Reported to the director. Waiting for the screen plan (no browser run yet).
+  Routes to walk: reveal, app-reading, app-daymaster, app-guidance, app-decade (c08, three tiers, live and dev, against
+  scratchpad/W1/gate/B_live and B_dev), and the planted break on app-reading.
+RESUME: wait for the director's screen plan.

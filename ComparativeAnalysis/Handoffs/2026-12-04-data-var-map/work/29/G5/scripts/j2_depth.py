@@ -1,0 +1,32 @@
+import sys; sys.path.insert(0, '.'); from ed import apply
+WT = sys.argv[1]; J = WT + '/Elementum_App/src/components/journey/'
+DF = "'code.DepthViews.domain_frames'"
+apply(J + 'DepthViews.jsx', [
+  ("const GATE_NAME = { year: 'Early', month: 'Rising', day: 'Home', hour: 'Late' };", "const GATE_NAME = Object.fromEntries(GATE_KEYS.map((g) => [g, gateWord(g, 'chapter_word')]));"),
+  ("const GATE_AGES = { year: 'birth–15', month: '16–34', day: '35–47', hour: '48 on' };", "const GATE_AGES = Object.fromEntries(GATE_KEYS.map((g) => [g, gateWord(g, 'age_span_dash')]));"),
+  ("const GATE_AGES_WORDED = { year: 'birth to 15', month: 'ages 16 to 34', day: 'ages 35 to 47', hour: 'from age 48' };", "const GATE_AGES_WORDED = Object.fromEntries(GATE_KEYS.map((g) => [g, gateWord(g, 'age_span_worded')]));"),
+  ('<i aria-hidden="true">典</i><b>The terms, in the Codex</b>', '<i aria-hidden="true">典</i><b>{codexDoorLabel()}</b>'),
+  ("{tie ? <><b>{top[0].domain}</b> and <b>{top[1].domain}</b> carry the most weight in your life</> : <><b>{top[0]?.domain}</b> carries the most weight in your life</>}",
+   "{tie ? <>{claimParts('pair', { first: <b>{top[0].domain}</b>, second: <b>{top[1].domain}</b> })}</> : <>{claimParts('single', { domain: <b>{top[0]?.domain}</b> })}</>}"),
+  ("<span className=\"idg-t\">You are in your <b>{L.chapters.find((c) => c.key === L.gateNow)?.name.replace(/^The /, '')}</b>{L.current ?",
+   "<span className=\"idg-t\">{nodes(frame('code.JourneyStage.v5Next'), { chapter: <b>{L.chapters.find((c) => c.key === L.gateNow)?.name.replace(/^The /, '')}</b> })}{L.current ?"),
+  ('<span className="dp-scrollgo">Read {p.domain} <Use id="ico-arrow-r" /></span>', f'<span className="dp-scrollgo">{{nodes(frame({DF}, \'read\'), {{ domain: p.domain }})}} <Use id="ico-arrow-r" /></span>'),
+  ("const YEAR_CUE = { quiet: 'Quiet', open: 'Open', tested: 'Tested', mixed: 'Mixed' };", "const YEAR_CUE = Object.fromEntries(['quiet', 'open', 'tested', 'mixed'].map((d) => [d, cueWord(d)]));"),
+  ("const seatHead = seatBlocks.length > 0 ? `The ${seatCount === 1 ? 'seat that rules' : `${NUMW[seatCount].toLowerCase()} seats that rule`} your ${v.domain}` : `Your ${v.domain}`;",
+   "const seatHead = seatBlocks.length > 0 ? frame('code.DepthViews.seatHead', seatCount === 1 ? 'one' : 'many', { number: seatCount === 1 ? undefined : NUMW[seatCount].toLowerCase(), domain: v.domain }) : frame('code.DepthViews.seatHead', 'none', { domain: v.domain });"),
+  ('<Door onClick={onChapters} Use={Use}>See your {v.domain} across your Life Chapters</Door>', f'<Door onClick={{onChapters}} Use={{Use}}>{{nodes(frame({DF}, \'door\'), {{ domain: v.domain }})}}</Door>'),
+  ("<Lock what={`Your ${v.domain} seats, what they have already done and what they bring next, open with Seeker.`} onUpgrade={onUpgrade} />", f"<Lock what={{frame({DF}, 'seats_lock', {{ domain: v.domain }})}} onUpgrade={{onUpgrade}} />", 2),
+  ('<Use id={DOM[v.domain]} className="dpp-eyic" />The domains · {v.domain}</span>', f'<Use id={{DOM[v.domain]}} className="dpp-eyic" />{{nodes(frame({DF}, \'eyebrow\'), {{ domain: v.domain }})}}</span>'),
+  ("none(`No decade in your reading window rules your ${v.domain}.`)) : lockPage(`Your ${v.domain} decade by decade opens with Advisor.`)", f"none(frame({DF}, 'decade_none', {{ domain: v.domain }}))) : lockPage(frame({DF}, 'decade_lock', {{ domain: v.domain }}))"),
+  ("none(`No year left in this decade touches your ${v.domain} directly.`)) : lockPage(`Your ${v.domain} year by year opens with Advisor.`)", f"none(frame({DF}, 'year_none', {{ domain: v.domain }}))) : lockPage(frame({DF}, 'year_lock', {{ domain: v.domain }}))"),
+  ('<Use id={DOM[v.domain]} className="dp-labic" />THE DOMAINS · {v.domain.toUpperCase()}</span>', f'<Use id={{DOM[v.domain]}} className="dp-labic" />{{nodes(frame({DF}, \'eyebrow_caps\'), {{ DOMAIN: v.domain.toUpperCase() }})}}</span>'),
+  ("{seatBlocks.length > 0 && <span className=\"dp-stepey dp-stephead\">The {seatCount === 1 ? 'seat that rules' : `${NUMW[seatCount].toLowerCase()} seats that rule`} your {v.domain}</span>}",
+   "{seatBlocks.length > 0 && <span className=\"dp-stepey dp-stephead\">{nodes(frame('code.DepthViews.seatHead', seatCount === 1 ? 'one' : 'many'), { number: seatCount === 1 ? undefined : NUMW[seatCount].toLowerCase(), domain: v.domain })}</span>}"),
+  ('<p className="dp-locked">This seat’s {v.domain} reading opens with Seeker.</p>', f'<p className="dp-locked">{{nodes(frame({DF}, \'seat_lock\'), {{ domain: v.domain }})}}</p>'),
+  ('<button type="button" className="dp-go2" onClick={onChapters}>See your {v.domain} across your Life Chapters ›</button>', f'<button type="button" className="dp-go2" onClick={{onChapters}}>{{withTail(nodes(frame({DF}, \'door\'), {{ domain: v.domain }}), \' ›\')}}</button>'),
+  ('<p className="body2" style={{ margin: 0 }}>No decade in your reading window rules your {v.domain}.</p>', f'<p className="body2" style={{{{ margin: 0 }}}}>{{nodes(frame({DF}, \'decade_none\'), {{ domain: v.domain }})}}</p>'),
+  ("<Lock tier=\"Advisor\" what={`Your ${v.domain} decade by decade opens with Advisor.`} onUpgrade={onUpgrade} />", f"<Lock tier=\"Advisor\" what={{frame({DF}, 'decade_lock', {{ domain: v.domain }})}} onUpgrade={{onUpgrade}} />"),
+  ('<p className="body2" style={{ margin: 0 }}>No year left in this decade touches your {v.domain} directly.</p>', f'<p className="body2" style={{{{ margin: 0 }}}}>{{nodes(frame({DF}, \'year_none\'), {{ domain: v.domain }})}}</p>'),
+  ("<Lock tier=\"Advisor\" what={`Your ${v.domain} year by year opens with Advisor.`} onUpgrade={onUpgrade} />", f"<Lock tier=\"Advisor\" what={{frame({DF}, 'year_lock', {{ domain: v.domain }})}} onUpgrade={{onUpgrade}} />"),
+  ("<Lock tier=\"Advisor\" what={`The guests your years bring, from ${years[0]} to ${years[years.length - 1]}, open with Advisor.`} onUpgrade={onUpgrade} />", "<Lock tier=\"Advisor\" what={frame('code.DepthViews.stars_years_lock', '-', { first: years[0], last: years[years.length - 1] })} onUpgrade={onUpgrade} />", 2),
+], imports_line="import { GATE_KEYS, gateWord, codexDoorLabel, claimParts, nodes, frame, cueWord, withTail } from './journeyWords.js';")
