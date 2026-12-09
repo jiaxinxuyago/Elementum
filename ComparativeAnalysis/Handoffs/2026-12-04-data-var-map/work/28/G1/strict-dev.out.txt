@@ -1,0 +1,30 @@
+A G1/pre/A_dev_fs: 1738 screens of the tiers free, seeker (tool 2130e66f, dist L0b/dist_main_dev)
+B G1/pre/B_dev_fs: 1738 screens (tool 2130e66f, dist G1/dist_g1_dev)
+text: 1738 screens in both, 1733 the same byte for byte, 5 differ. 0 only in A, 0 only in B.
+control G1/pre/C_dev_fs: 1738 screens, 8 differ from A in words (main against main)
+  B equals neither A nor the control, and the control differs from A here too: c08|free|app-daymaster|button:Share your identity card#0 > button:Share to X#0
+      A "eld\nMIRROR\nOaks\nELEMENTUM.LIFE\nInstagram\nTikTok\nX\nRendering your card…\u0000aria-label=The Oak: read your Day Master\naria-lab"
+      B "eld\nMIRROR\nOaks\nELEMENTUM.LIFE\nInstagram\nTikTok\nX\nImage saved — post it anywhere\u0000aria-label=The Oak: read your Day Maste"
+      C "eld\nMIRROR\nOaks\nELEMENTUM.LIFE\nInstagram\nTikTok\nX\n \u0000aria-label=The Oak: read your Day Master\naria-label=Wheel view\naria-"
+      173 and 173 lines. Lines of A not in B: 1 ["Rendering your card…\u0000aria-label=The Oak: read your Day Master"]. Lines of B not in A: 1 ["Image saved — post it anywhere\u0000aria-label=The Oak: read your Day Master"].
+  B equals the control (the walk's own): c08|free|compat-friends|button:Go on without a name#0 > button:next#2
+      A "\nJan\nFeb\nMar\nApr\nMay\nJun\nJul\nAug\nSep\nOct\n▲\n▼\nYEAR\n2000\n1999\n1998\n1997\n1996\n1995\n1994\n1993\n1992\n1991\n1990\n1989\n1988\n1987\n"
+      B "\nJan\nFeb\nMar\nApr\nMay\nJun\nJul\nAug\nSep\nOct\n▲\n▼\nYEAR\n1999\n1998\n1997\n1996\n1995\n1994\n1993\n1992\n1991\n1990\n1989\n1988\n1987\n1986\n"
+      72 and 72 lines. Lines of A not in B: 1 ["2000"]. Lines of B not in A: 1 ["1981"].
+  B equals the control (the walk's own): c08|free|reveal|button:Share your identity card#0 > button:Share to TikTok#0
+      A "eld\nMIRROR\nOaks\nELEMENTUM.LIFE\nInstagram\nTikTok\nX\nRendering your card…\u0000aria-label=甲 — The Oak, painted\naria-label=Yang, "
+      B "eld\nMIRROR\nOaks\nELEMENTUM.LIFE\nInstagram\nTikTok\nX\nImage saved — post it anywhere\u0000aria-label=甲 — The Oak, painted\naria-la"
+      192 and 192 lines. Lines of A not in B: 1 ["Rendering your card…\u0000aria-label=甲 — The Oak, painted"]. Lines of B not in A: 1 ["Image saved — post it anywhere\u0000aria-label=甲 — The Oak, painted"].
+  B equals neither A nor the control, and the control differs from A here too: c08|seeker|app-reading|button:Share your identity card#0 > button:Share to TikTok#0
+      A "eld\nMIRROR\nOaks\nELEMENTUM.LIFE\nInstagram\nTikTok\nX\nRendering your card…\u0000aria-label=The Oak: read your Day Master\naria-lab"
+      B "eld\nMIRROR\nOaks\nELEMENTUM.LIFE\nInstagram\nTikTok\nX\nImage saved — post it anywhere\u0000aria-label=The Oak: read your Day Maste"
+      C "eld\nMIRROR\nOaks\nELEMENTUM.LIFE\nInstagram\nTikTok\nX\n \u0000aria-label=The Oak: read your Day Master\naria-label=Wheel view\naria-"
+      136 and 136 lines. Lines of A not in B: 1 ["Rendering your card…\u0000aria-label=The Oak: read your Day Master"]. Lines of B not in A: 1 ["Image saved — post it anywhere\u0000aria-label=The Oak: read your Day Master"].
+  B equals neither A nor the control, and the control differs from A here too: c08|seeker|app-reading|button:Share your identity card#0 > button:Share to X#0
+      A "eld\nMIRROR\nOaks\nELEMENTUM.LIFE\nInstagram\nTikTok\nX\n \u0000aria-label=The Oak: read your Day Master\naria-label=Wheel view\naria-"
+      B "eld\nMIRROR\nOaks\nELEMENTUM.LIFE\nInstagram\nTikTok\nX\nImage saved — post it anywhere\u0000aria-label=The Oak: read your Day Maste"
+      C "eld\nMIRROR\nOaks\nELEMENTUM.LIFE\nInstagram\nTikTok\nX\nRendering your card…\u0000aria-label=The Oak: read your Day Master\naria-lab"
+      136 and 136 lines. Lines of A not in B: 1 [" \u0000aria-label=The Oak: read your Day Master"]. Lines of B not in A: 1 ["Image saved — post it anywhere\u0000aria-label=The Oak: read your Day Master"].
+routes with no screen: A compat-reveal. B compat-reveal.
+routes at the cap of 120 screens in a tier: reveal, app-guidance, app-reading, app-daymaster, app-draw
+Read strictly: 5 screens differ (2 of them hold exactly the control's words, 3 do not), 0 are in one walk only.

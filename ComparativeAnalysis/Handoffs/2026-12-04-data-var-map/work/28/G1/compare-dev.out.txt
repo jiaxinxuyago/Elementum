@@ -1,0 +1,124 @@
+A G1/pre/A_dev_fs (1738 screens)
+B G1/pre/B_dev_fs (1738 screens)
+control G1/pre/C_dev_fs (1738 screens): text differs from A on 8
+text: 1738 screens in both, 1733 the same byte for byte, 5 differ; 0 only in A, 0 only in B
+  of those, the walk's own noise (the same in the control): 5 that differ, 0 only in A, 0 only in B. Left as differences: 0, 0, 0
+pixels: 1738 screenshots compared, 1435 identical, 257 within the control's noise, 46 over it
+  pixels over the control:
+    c08|free|app-daymaster|: 524 pixels differ, control 0
+    c08|free|app-daymaster|button:Share your identity card#0 > button:MirrorOaks#0: 2 pixels differ, control 0
+    c08|free|app-daymaster|button:Share your identity card#0 > button:Share to Instagram#0: 78 pixels differ, control 0
+    c08|free|app-day|div:How today sits with you: Lifts you. Read the day#0 > button:Day · How it sits with you#0: 574 pixels differ, control 0
+    c08|free|app-draw|button:Read Blueprint: A Magistrate structure#0 > button:Open with Advisor#0: 8 pixels differ, control 0
+    c08|free|app-draw|button:Read Domains: Family carries the most weight in your life#0 > button:Back#0: 122 pixels differ, control 0
+    c08|free|app-guidance|button:Read Life Chapters: You are in your Late Chapter#0 > div:Your life chaptersYou are in your Late Chapter, carrying Met#0: 276 pixels differ, control 0
+    c08|free|app-profile|button:Sign In / Create Account#0 > button:Create account#0: 2883 pixels differ, control 60
+    c08|free|app-reading|button:Metal, 64 percent, friction#0 > button:Relations#0: 62 pixels differ, control 0
+    c08|free|app-reading|button:Share your identity card#0 > button:Dominance#0: 78 pixels differ, control 0
+    c08|free|app-reading|button:Share your identity card#0 > button:MirrorOaks#0: 2 pixels differ, control 0
+    c08|free|app-reading|button:The Oak: read your Day Master#0: 563 pixels differ, control 0
+    c08|free|app-reading|button:The Oak: read your Day Master#0 > next: 1028 pixels differ, control 0
+    c08|free|app-reading|button:The Oak: read your Day Master#0 > next > next: 140 pixels differ, control 0
+    c08|free|app-reading|button:The Oak: read your Day Master#0 > next > next > next: 425 pixels differ, control 0
+    c08|free|app-reading|button:The Oak: read your Day Master#0 > next > next > next > next: 111 pixels differ, control 0
+    c08|free|app-reading|button:The Oak: read your Day Master#0 > next > next > next > next > next: 421 pixels differ, control 0
+    c08|free|app-reading|button:The Oak: read your Day Master#0 > next > next > next > next > next > next: 812 pixels differ, control 0
+    c08|free|app-reading|button:The Oak: read your Day Master#0 > next > next > next > next > next > next > next: 430 pixels differ, control 0
+    c08|free|app-reading|button:The Oak: read your Day Master#0 > next > next > next > next > next > next > next > next: 868 pixels differ, control 0
+    c08|free|app-year|div:The measures. Where the year lands in your life#0: 113 pixels differ, control 0
+    c08|free|app-year|div:The zodiac. What the Horse brings#0 > next > next > next > button:Next · The measuresWhere the year lands in your life#0: 113 pixels differ, control 0
+    c08|free|compat-friends|button:Go on without a name#0 > div:1994#0: 35 pixels differ, control 0
+    c08|free|compat-friends|button:Your Circle#0: 448 pixels differ, control 0
+    c08|free|reveal|button:Share your identity card#0 > button:Your seal: how am I running?#0: 237 pixels differ, control 0
+    c08|free|reveal|button:Water, 22 percent, catalyst#0: 237 pixels differ, control 0
+    c08|free|step4a|: 111 pixels differ, control 0
+    c08|free|step7a|div:5#0: 74 pixels differ, control 0
+    c08|free|welcome|button:Have an account?Sign in#0 > button:Sign in#0: 2212 pixels differ, control 671
+    c08|free|welcome|button:Open Your Reading→#0: 861 pixels differ, control 0
+    and 16 more
+coverage: 83 pages draw the variables asked; A met 39, B met 39
+    almanac.day: A 19 screens, B 19
+    almanac.day.cond.why.1: A 0 screens, B 0
+    almanac.day.cond.why.2: A 0 screens, B 0
+    almanac.day.sits.open: A 5 screens, B 5
+    almanac.day.sits.work.energy: A 0 screens, B 0
+    almanac.hub: A 9 screens, B 9
+    almanac.month: A 11 screens, B 11
+    almanac.month.sits.open: A 6 screens, B 6
+    almanac.month.sits.work.energy: A 0 screens, B 0
+    almanac.year: A 27 screens, B 27
+    almanac.year.energy.open: A 5 screens, B 5
+    almanac.year.unwritten: A 0 screens, B 0
+    codex.entry: A 42 screens, B 42
+    codex.hub: A 44 screens, B 44
+    compat.add.current: A 0 screens, B 0
+    compat.add.date: A 94 screens, B 94
+    compat.add.gender: A 0 screens, B 0
+    compat.add.hour: A 2 screens, B 2
+    compat.add.hourwindow: A 0 screens, B 0
+    compat.add.name: A 6 screens, B 6
+    compat.door: A 29 screens, B 29
+    compat.fit.open: A 0 screens, B 0
+    compat.fit.reading: A 0 screens, B 0
+    compat.meas.behind: A 0 screens, B 0
+    compat.meas.measure: A 0 screens, B 0
+    compat.meas.open: A 0 screens, B 0
+    compat.reveal: A 0 screens, B 0
+    firstrun.welcome: A 8 screens, B 8
+    guidance.blueprint.pairings: A 0 screens, B 0
+    guidance.blueprint.runs: A 0 screens, B 0
+    guidance.blueprint.season: A 0 screens, B 0
+    guidance.blueprint.seen: A 0 screens, B 0
+    guidance.blueprint.structure: A 0 screens, B 0
+    guidance.blueprint.unseen: A 0 screens, B 0
+    guidance.chapters.board: A 26 screens, B 26
+    guidance.chapters.chapter: A 72 screens, B 72
+    guidance.chapters.decade: A 44 screens, B 44
+    guidance.chapters.gap: A 0 screens, B 0
+    guidance.chapters.sections: A 10 screens, B 10
+    guidance.chapters.years: A 0 screens, B 0
+    guidance.domain.decade: A 0 screens, B 0
+    guidance.domain.how: A 32 screens, B 32
+    guidance.domain.locked: A 16 screens, B 16
+    guidance.domain.seats: A 22 screens, B 22
+    guidance.domain.year: A 0 screens, B 0
+    guidance.hub: A 72 screens, B 72
+    guidance.mentor: A 6 screens, B 6
+    guidance.stars.guests: A 117 screens, B 117
+    profile.chart: A 22 screens, B 22
+    reading.catalogue: A 31 screens, B 31
+    reading.daymaster.claims: A 0 screens, B 0
+    reading.daymaster.edge: A 0 screens, B 0
+    reading.daymaster.five: A 0 screens, B 0
+    reading.daymaster.head: A 0 screens, B 0
+    reading.daymaster.run: A 0 screens, B 0
+    reading.daymaster.sign: A 0 screens, B 0
+    reading.daymaster.type: A 0 screens, B 0
+    reading.dm.condition: A 8 screens, B 8
+    reading.dm.core: A 8 screens, B 8
+    reading.dm.energies: A 20 screens, B 20
+    reading.dm.line: A 8 screens, B 8
+    reading.dm.nature: A 8 screens, B 8
+    reading.dm.run: A 8 screens, B 8
+    reading.dm.type: A 8 screens, B 8
+    reading.dm.who: A 27 screens, B 27
+    reading.energy: A 2 screens, B 2
+    reading.energy.fn.keywords: A 0 screens, B 0
+    reading.energy.fn.measures: A 0 screens, B 0
+    reading.energy.fn.open: A 0 screens, B 0
+    reading.energy.fn.remedy: A 0 screens, B 0
+    reading.energy.fn.where: A 0 screens, B 0
+    reading.energy.own.hold: A 0 screens, B 0
+    reading.energy.own.nature: A 0 screens, B 0
+    reading.energy.own.why: A 0 screens, B 0
+    reading.share: A 277 screens, B 277
+    reading.sheet: A 175 screens, B 175
+    revelation.naming: A 210 screens, B 210
+    revelation.story.cond: A 0 screens, B 0
+    revelation.story.energy: A 0 screens, B 0
+    revelation.story.model: A 0 screens, B 0
+    revelation.story.rx: A 0 screens, B 0
+    revelation.story.who: A 30 screens, B 30
+    upgrade.welcome: A 0 screens, B 0
+✗ 46 differences
+compare dev exit 1

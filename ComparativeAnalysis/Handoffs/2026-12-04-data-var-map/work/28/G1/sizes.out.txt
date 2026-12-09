@@ -1,0 +1,53 @@
+== main live (L0b/dist_main_live, main 8f806eee)
+start-up load (index.html, its scripts, modulepreloads, stylesheets and their static imports): 6 files, 802.71 KB raw, 240.08 KB gzip
+    assets/engine-DIDbJtVB.js 58.24 KB (26.55 KB gzip)
+    assets/index-DYcoDnC9.css 53.37 KB (10.39 KB gzip)
+    assets/index-ooCt6OvO.js 689.56 KB (202.15 KB gzip)
+    assets/rolldown-runtime-BYbx6iT9.js 0.81 KB (0.46 KB gzip)
+    assets/tokens-BJCox1Nd.js 0.60 KB (0.40 KB gzip)
+    registerSW.js 0.13 KB (0.12 KB gzip)
+content chunk content-CtxU0xxu.js: 1260.01 KB raw, 356.07 KB gzip
+content chunk content-o4s3FYcx.js: 30.43 KB raw, 12.13 KB gzip
+✓ the start-up load names no reading-content chunk
+
+== G1 live (G1/dist_g1_live, byte for byte the npm run build dist of bf635048)
+start-up load (index.html, its scripts, modulepreloads, stylesheets and their static imports): 6 files, 806.23 KB raw, 242.35 KB gzip
+    assets/index-CYJjAbCi.js 750.02 KB (230.26 KB gzip)
+    assets/index-DYcoDnC9.css 53.37 KB (10.39 KB gzip)
+    assets/readingCore-BwxzMSBe.js 1.30 KB (0.71 KB gzip)
+    assets/rolldown-runtime-BYbx6iT9.js 0.81 KB (0.46 KB gzip)
+    assets/tokens-BJCox1Nd.js 0.60 KB (0.40 KB gzip)
+    registerSW.js 0.13 KB (0.12 KB gzip)
+content chunk content-BL4P67gy.js: 15.84 KB raw, 7.00 KB gzip
+content chunk content-DlIenEKP.js: 914.87 KB raw, 253.72 KB gzip
+content chunk reading-content-DH8ucRFi.js: 1427.21 KB raw, 404.39 KB gzip
+✓ the start-up load names no reading-content chunk
+
+== main dev (L0b/dist_main_dev)
+start-up load (index.html, its scripts, modulepreloads, stylesheets and their static imports): 6 files, 803.38 KB raw, 240.32 KB gzip
+    assets/engine--08qaU5L.js 58.26 KB (26.56 KB gzip)
+    assets/index-BwJA3LMF.js 690.21 KB (202.39 KB gzip)
+    assets/index-DYcoDnC9.css 53.37 KB (10.39 KB gzip)
+    assets/rolldown-runtime-BYbx6iT9.js 0.81 KB (0.46 KB gzip)
+    assets/tokens-BJCox1Nd.js 0.60 KB (0.40 KB gzip)
+    registerSW.js 0.13 KB (0.12 KB gzip)
+content chunk content-CcZX4Nga.js: 30.43 KB raw, 12.13 KB gzip
+content chunk content-CtxU0xxu.js: 1260.01 KB raw, 356.07 KB gzip
+✓ the start-up load names no reading-content chunk
+
+== G1 dev (G1/dist_g1_dev)
+start-up load (index.html, its scripts, modulepreloads, stylesheets and their static imports): 6 files, 806.83 KB raw, 242.56 KB gzip
+    assets/index-Cqbugp8C.js 750.62 KB (230.47 KB gzip)
+    assets/index-DYcoDnC9.css 53.37 KB (10.39 KB gzip)
+    assets/readingCore-BwxzMSBe.js 1.30 KB (0.71 KB gzip)
+    assets/rolldown-runtime-BYbx6iT9.js 0.81 KB (0.46 KB gzip)
+    assets/tokens-BJCox1Nd.js 0.60 KB (0.40 KB gzip)
+    registerSW.js 0.13 KB (0.12 KB gzip)
+content chunk content-D0rATHRF.js: 15.84 KB raw, 7.01 KB gzip
+content chunk content-DlIenEKP.js: 914.87 KB raw, 253.72 KB gzip
+content chunk reading-content-DH8ucRFi.js: 1427.21 KB raw, 404.39 KB gzip
+✓ the start-up load names no reading-content chunk
+
+== the service worker's precache
+main live: precache  52 entries (3176.87 KiB)
+G1 live: precache  52 entries (4216.61 KiB)

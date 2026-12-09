@@ -450,3 +450,9 @@ The director's rulings:
 - Noise rule for `--control`: a difference is noise only when the control holds the screen and B's text equals A's or the control's. Every forgiven screen is printed by name.
 
 G2 reported (9 December): frozen at `scratchpad/wtG2` head ae47ed88, eight commits of its own, gates green. Values: 0 differences over 117 cases (1,439,844 leaves) and 3,000 more births. Screens, c08, old tool: live 1,628 with 1,626 the same and the other 2 the same on a second walk, dev 2,549 with 2,542 the same and the 7 named (six share sheet status lines, one year wheel, no reading word). Planted break caught. Not walked: `compat-reveal` on dev, any chart but c08, taps past the 120 cap. The director accepts its three choices: uncounted words stay for `work/CLEANUP.md`, `archetypeSchema.js` unchanged, four lines of `qa-depth-golden.mjs`. Start-up load 802.71 KB to 802.89 KB.
+
+G1 reported (9 December): frozen at `scratchpad/wtG1` head bf635048, eight commits of its own (the first, 30a299ba, is the chunk rule L0 already carries), gates green. 71 variables switched in 15 files, 140 more words unlocked (960 left). Values: 72 of 72 exports byte for byte, resolvers and the Mentor payload on 27 cases byte for byte. Screens, c08, old tool: live 1,627 of 1,628 the same (the seeker month page read before its reader bar came on, identical in three walks of the route alone), dev Free and Seeker 1,733 of 1,738 (four share card status lines, one year wheel). Planted break caught. Not walked: dev Advisor, any chart but c08, `compat-reveal` on dev. Start-up load 802.71 KB to 806.23 KB.
+
+| F19 | For the owner, found by G1: `Elementum_App/workers/llm/index.js:65` calls 丁 "The Ember". The station says "The Candle". No word changed by the director. | open, owner's call |
+
+The merger starts now on G1 and G2 over L0's head 9189dd6a (`work/28/MERGE.md`). G3 and L0's part 6 join when they are frozen.

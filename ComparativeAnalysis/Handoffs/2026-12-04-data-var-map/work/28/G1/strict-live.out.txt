@@ -1,0 +1,12 @@
+A G1/proof/A_live: 1628 screens of the tiers free, seeker, advisor (tool 2130e66f, dist L0b/dist_main_live)
+B G1/proof/B_live: 1629 screens (tool 2130e66f, dist G1/dist_g1_live)
+text: 1628 screens in both, 1627 the same byte for byte, 1 differ. 0 only in A, 1 only in B.
+control G1/proof/C_live: 1628 screens, 0 differ from A in words (main against main)
+  B differs, the control equals A: c08|seeker|app-month|
+      A "al presses on you, and someone younger pulls away\n1 of 6 · 1 min\nRead it all as one page\nWHAT THE MONTH CARRIES\nMetal\nOR"
+      B "al presses on you, and someone younger pulls away\nWHAT THE MONTH CARRIES\nMetal\nORDER · YOU RELEASE IT\nWater underneath\nM"
+      32 and 111 lines. Lines of A not in B: 5. Lines of B not in A: 77.
+  only in B (the control lacks it): c08|seeker|app-month|div:What the month carriesMetal Order · you release itWater unde#0 > next
+routes with no screen: A none. B none.
+routes at the cap of 120 screens in a tier: reveal, app-reading, app-daymaster
+Read strictly: 1 screens differ (0 of them hold exactly the control's words, 1 do not), 1 are in one walk only.

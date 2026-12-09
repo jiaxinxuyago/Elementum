@@ -1,0 +1,219 @@
+Where the screenshots of the dev walks differ (Free and Seeker, case c08).
+
+== main against main (A_dev against C_dev, L0's jobs)
+1738 screens in both, 1730 the same words, 1633 screenshots identical or within the tool's tolerance, 105 apart
+  c08|free|app-codex|button:十神The Council◆ Seeker#0: 192 px in box x 63..210, y 132..765 of 390x844
+  c08|free|app-daymaster|button:Share your identity card#0 > button:BondThe Field#0: 448 px in box x 28..242, y 217..663 of 390x844
+  c08|free|app-daymaster|button:Share your identity card#0 > button:Share to X#0: 471 px in box x 117..272, y 763..774 of 390x844
+  c08|free|app-daymaster|button:Share your identity card#0 > button:Your circleOceans and Rains carry the Water you needFuelOcea#0: 450 px in box x 28..355, y 217..663 of 390x844
+  c08|free|app-daymaster|button:The Oak: read your Day Master#0: 563 px in box x 29..348, y 204..602 of 390x844
+  c08|free|app-daymaster|button:The Oak: read your Day Master#0 > next: 1028 px in box x 34..356, y 162..306 of 390x844
+  c08|free|app-daymaster|button:The Oak: read your Day Master#0 > next > next: 140 px in box x 94..176, y 161..343 of 390x844
+  c08|free|app-daymaster|button:The Oak: read your Day Master#0 > next > next > next: 425 px in box x 27..363, y 157..199 of 390x844
+  c08|free|app-daymaster|button:The Oak: read your Day Master#0 > next > next > next > next: 111 px in box x 25..348, y 136..608 of 390x844
+  c08|free|app-daymaster|button:The Oak: read your Day Master#0 > next > next > next > next > next: 421 px in box x 29..324, y 139..631 of 390x844
+  c08|free|app-daymaster|button:The Oak: read your Day Master#0 > next > next > next > next > next > next: 812 px in box x 26..349, y 158..570 of 390x844
+  c08|free|app-daymaster|button:The Oak: read your Day Master#0 > next > next > next > next > next > next > next: 430 px in box x 58..301, y 154..531 of 390x844
+  c08|free|app-daymaster|button:The Oak: read your Day Master#0 > next > next > next > next > next > next > next > next: 868 px in box x 37..356, y 163..627 of 390x844
+  c08|free|app-daymaster|button:The Oak: read your Day Master#0 > next > next > next > next > next > next > next > next > button:Replay your first reading#0: 861 px in box x 24..355, y 394..776 of 390x844
+  c08|free|app-daymaster|button:Your domainsFamily carries the most weight in your lifeFamil#0: 273 px in box x 26..381, y 115..696 of 390x844
+  c08|free|app-day|: 574 px in box x 46..312, y 111..619 of 390x844
+  c08|free|app-draw|button:Ask your Mentor. Any question, answered from your chart#0 > button:Become a Founding member#0: 35 px in box x 88..224, y 84..466 of 390x844
+  c08|free|app-draw|button:Life Chapters#0: 105 px in box x 25..372, y 73..692 of 390x844
+  c08|free|app-draw|button:Read Domains: Family carries the most weight in your life#0 > button:Mind#0: 233 px in box x 26..306, y 60..696 of 390x844
+  c08|free|app-draw|button:Read Stars: Five guests sit in your chart, and a helper is o#0 > next > next > next > next > next > next > next > button:Back#0: 122 px in box x 25..344, y 73..692 of 390x844
+  c08|free|app-guidance|button:Ask your Mentor. Any question, answered from your chart#0 > button:Blueprint#0: 53 px in box x 26..193, y 73..203 of 390x844
+  c08|free|app-guidance|button:Ask your Mentor. Any question, answered from your chart#0 > button:Domains#0: 53 px in box x 26..193, y 73..203 of 390x844
+  c08|free|app-guidance|button:Read Domains: Family carries the most weight in your life#0 > button:Career#0: 233 px in box x 26..306, y 60..696 of 390x844
+  c08|free|app-guidance|button:Read Domains: Family carries the most weight in your life#0 > button:Love#0: 57354 px in box x 0..389, y 144..544 of 390x844
+  c08|free|app-guidance|button:Unroll#0: 105 px in box x 25..372, y 73..692 of 390x844
+  c08|free|app-month|div:How this month sits with you: Even. Read the month#0: 498 px in box x 41..361, y 332..500 of 390x844
+  c08|free|app-month|div:How this month sits with you: Even. Read the month#0 > next: 136 px in box x 35..269, y 255..393 of 390x844
+  c08|free|app-profile|button:Sign In / Create Account#0 > button:Create account#0: 60 px in box x 159..181, y 610..617 of 390x844
+  c08|free|app-profile|button:Sign In / Create Account#0 > button:Daily reading#0: 47 px in box x 30..236, y 86..467 of 390x844
+  c08|free|app-reading|button:Gate#0: 318 px in box x 115..360, y 145..665 of 390x844
+  c08|free|app-reading|button:Metal, 64 percent, friction#0 > button:Release#0: 60 px in box x 99..249, y 364..738 of 390x844
+  c08|free|app-reading|button:Metal, 64 percent, friction#0 > button:Share your identity card#0: 78 px in box x 78..303, y 316..622 of 390x844
+  c08|free|app-reading|button:Metal, 64 percent, friction#0 > button:Your circleOceans and Rains carry the Water you needFuelOcea#0: 2 px in box x 322..355, y 438..438 of 390x844
+  c08|free|app-reading|button:Seat#0: 318 px in box x 115..360, y 145..665 of 390x844
+  c08|free|app-reading|button:Share your identity card#0 > button:FuelOceans & Rains#0: 2 px in box x 322..355, y 438..438 of 390x844
+  c08|free|app-reading|button:Share your identity card#0 > button:Grow#0: 49 px in box x 125..236, y 507..622 of 390x844
+  c08|free|app-reading|button:Share your identity card#0 > button:Share to Instagram#0: 613 px in box x 117..272, y 763..774 of 390x844
+  c08|free|app-reading|button:Share your identity card#0 > button:Share to X#0: 471 px in box x 117..272, y 763..774 of 390x844
+  c08|free|app-reading|button:Your circleOceans and Rains carry the Water you needFuelOcea#0: 2 px in box x 322..355, y 438..438 of 390x844
+  c08|free|app-selfreport|button:Back to Guidance#0: 122 px in box x 25..344, y 73..692 of 390x844
+  c08|free|app-year|button:Almanac · Year#0: 691 px in box x 39..332, y 90..685 of 390x844
+  c08|free|app-year|button:The year beforeWood SnakeSeeker#0 > div:The zodiac. What the Horse brings#0: 21 px in box x 24..81, y 187..195 of 390x844
+  c08|free|app-year|button:The year beforeWood SnakeSeeker#0 > div:The zodiac. What the Horse brings#0 > next: 21 px in box x 24..81, y 187..195 of 390x844
+  c08|free|app-year|button:The year beforeWood SnakeSeeker#0 > div:The zodiac. What the Horse brings#0 > next > next: 21 px in box x 24..81, y 187..195 of 390x844
+  c08|free|app-year|button:The year beforeWood SnakeSeeker#0 > div:The zodiac. What the Horse brings#0 > next > next > next: 21 px in box x 24..81, y 187..195 of 390x844
+  c08|free|app-year|div:The zodiac. What the Horse brings#0 > button:Fire Horse year · The zodiac#0: 404 px in box x 49..330, y 104..608 of 390x844
+  c08|free|compat-friends|button:Go on without a name#0 > button:next#2: 938 px in box x 27..331, y 244..613 of 390x844
+  c08|free|compat-friends|button:Go on without a name#0 > button:previous#1: 35 px in box x 27..312, y 244..597 of 390x844
+  c08|free|compat-friends|button:Go on without a name#0 > div:10#0: 35 px in box x 27..312, y 244..597 of 390x844
+  c08|free|reveal|button:Fire, 11 percent, friction#0: 237 px in box x 124..329, y 389..534 of 390x844
+  c08|free|reveal|button:Share your identity card#0 > button:Birth chart ›#0: 44 px in box x 68..337, y 59..739 of 390x844
+  c08|free|reveal|button:Share your identity card#0 > button:Release#0: 24 px in box x 99..236, y 364..512 of 390x844
+  c08|free|reveal|button:Star#0: 23 px in box x 129..236, y 507..512 of 390x844
+  c08|free|step1|button:previous#0: 6 px in box x 184..188, y 497..585 of 390x844
+  c08|free|step1|div:1965#0: 6 px in box x 185..187, y 497..585 of 390x844
+  c08|free|step4a|button:Morning7 am – 11 am辰·巳#0: 111 px in box x 83..299, y 237..581 of 390x844
+  c08|free|step4|div:19:00#0: 68 px in box x 185..237, y 244..481 of 390x844
+  c08|free|step6a|div:I’m not sure →#0: 66 px in box x 73..298, y 176..543 of 390x844
+  c08|free|step7a|div:6#0: 74 px in box x 78..298, y 176..547 of 390x844
+  c08|free|step7a|div:PM#0: 74 px in box x 78..298, y 176..547 of 390x844
+  c08|free|welcome|button:Have an account?Sign in#0 > button:Sign in#0: 671 px in box x 137..291, y 567..625 of 390x844
+  c08|seeker|app-codex|button:十神The Council◆ Seeker#0: 192 px in box x 63..210, y 132..765 of 390x844
+  c08|seeker|app-codex|button:日主Day Master#0: 184 px in box x 63..178, y 132..654 of 390x844
+  c08|seeker|app-consultant|button:Back#0: 122 px in box x 25..344, y 73..692 of 390x844
+  c08|seeker|app-daymaster|button:Earth, your Action: open its card#0: 141 px in box x 91..280, y 351..739 of 390x844
+  c08|seeker|app-daymaster|button:Relations#0: 2 px in box x 318..339, y 241..259 of 390x844
+  c08|seeker|app-daymaster|button:Your circleOceans and Rains carry the Water you needFuelOcea#0: 2 px in box x 322..355, y 438..438 of 390x844
+  c08|seeker|app-day|div:How today sits with you: Lifts you. Read the day#0 > next > next > button:Open with Advisor#0: 8 px in box x 45..92, y 192..202 of 390x844
+  c08|seeker|app-draw|button:Read Domains: Family carries the most weight in your life#0 > button:Love#0: 236 px in box x 26..306, y 60..696 of 390x844
+  c08|seeker|app-draw|button:Read Domains: Family carries the most weight in your life#0 > button:Next · Your life chaptersYou are in your Late Chapter#0: 280 px in box x 37..360, y 60..555 of 390x844
+  c08|seeker|app-guidance|button:Ask your Mentor. Any question, answered from your chart#0 > button:Read Domains: Family carries the most weight in your life#0: 137 px in box x 26..301, y 115..203 of 390x844
+  c08|seeker|app-guidance|button:Read Domains: Family carries the most weight in your life#0 > button:Social: People rely on you to keep things steady.#0: 383 px in box x 27..307, y 339..400 of 390x844
+  c08|seeker|app-guidance|button:Read Domains: Family carries the most weight in your life#0 > button:Social: People rely on you to keep things steady.#0 > next > next: 543 px in box x 42..319, y 156..409 of 390x844
+  c08|seeker|app-guidance|button:Read Domains: Family carries the most weight in your life#0 > button:Social: People rely on you to keep things steady.#0 > next > next > next: 413 px in box x 32..304, y 156..387 of 390x844
+  c08|seeker|app-guidance|button:Read Life Chapters: You are in your Late Chapter#0 > next > next > next > next > next > next > next > next > next > next > div:Your life chaptersYou are in your Late Chapter, carrying Met#0: 12 px in box x 76..81, y 60..65 of 390x844
+  c08|seeker|app-guidance|button:Unroll#0: 105 px in box x 25..372, y 73..692 of 390x844
+  c08|seeker|app-manual|button:Relationships#0: 157 px in box x 79..231, y 136..537 of 390x844
+  c08|seeker|app-month|div:How this month sits with you: Even. Read the month#0 > button:Month · How it sits with you#0: 296 px in box x 59..272, y 111..652 of 390x844
+  c08|seeker|app-profile|button:Update →#0: 13 px in box x 166..172, y 508..514 of 390x844
+  c08|seeker|app-reading|button:Metal, 64 percent, friction#0 > button:The Oak: read your Day Master#0: 563 px in box x 29..348, y 204..602 of 390x844
+  c08|seeker|app-reading|button:Metal, 64 percent, friction#0 > button:Your life, read from your chartDomains, Life Chapters, Stars#0: 122 px in box x 25..344, y 73..692 of 390x844
+  c08|seeker|app-reading|button:Share your identity card#0 > button:BondThe Field#0: 2 px in box x 322..355, y 438..438 of 390x844
+  c08|seeker|app-reading|button:Share your identity card#0 > button:Wood, your Body: open its card#0: 78 px in box x 78..303, y 316..622 of 390x844
+  c08|seeker|app-reading|button:Share your identity card#0 > button:Your circleOceans and Rains carry the Water you needFuelOcea#0: 2 px in box x 322..355, y 438..438 of 390x844
+  c08|seeker|app-reading|button:The Oak: read your Day Master#0 > next > next > next > next > next > next > next > next > button:Replay your first reading#0: 861 px in box x 24..355, y 394..776 of 390x844
+  c08|seeker|app-reading|button:Water, 22 percent, catalyst#0 > button:Birth chart ›#0: 44 px in box x 68..337, y 59..739 of 390x844
+  c08|seeker|app-reading|button:Your circleOceans and Rains carry the Water you needFuelOcea#0: 2 px in box x 322..355, y 438..438 of 390x844
+  c08|seeker|app-reading|button:Your life, read from your chartDomains, Life Chapters, Stars#0: 122 px in box x 25..344, y 73..692 of 390x844
+  c08|seeker|app-year|div:The Fire Horse year. Read how the year works on you#0 > button:3The close#0: 565 px in box x 40..337, y 200..328 of 390x844
+  c08|seeker|app-year|div:The zodiac. What the Horse brings#0 > button:1The animal and the seasonsWhat the Horse brings · Your year#0: 384 px in box x 46..250, y 179..204 of 390x844
+  c08|seeker|compat-friends|button:Go on without a name#0 > button:next#1: 35 px in box x 27..312, y 244..597 of 390x844
+  c08|seeker|compat-friends|button:Go on without a name#0 > button:previous#2: 742 px in box x 281..330, y 509..613 of 390x844
+  c08|seeker|compat-friends|button:Go on without a name#0 > div:Feb#0: 35 px in box x 27..312, y 244..597 of 390x844
+  c08|seeker|reveal|button:Grow#0: 23 px in box x 129..236, y 507..512 of 390x844
+  c08|seeker|reveal|button:Metal, 64 percent, friction#0: 237 px in box x 124..329, y 389..534 of 390x844
+  c08|seeker|reveal|button:Share your identity card#0 > button:Share your identity card#0: 237 px in box x 124..329, y 389..534 of 390x844
+  c08|seeker|reveal|button:Share your identity card#0 > button:Your starsFive guests sit in your chart, and a helper is on #0: 237 px in box x 124..329, y 389..534 of 390x844
+  c08|seeker|reveal|button:Share your identity card#0 > button:Your starsFive guests sit in your chart, and a helper is on #0 > next: 237 px in box x 124..329, y 389..534 of 390x844
+  c08|seeker|reveal|button:Share your identity card#0 > button:Your starsFive guests sit in your chart, and a helper is on #0 > next > next: 237 px in box x 124..329, y 389..534 of 390x844
+  c08|seeker|reveal|button:Share your identity card#0 > button:Your starsFive guests sit in your chart, and a helper is on #0 > next > next > next: 237 px in box x 124..329, y 389..534 of 390x844
+  c08|seeker|reveal|button:Share your identity card#0 > button:Your starsFive guests sit in your chart, and a helper is on #0 > next > next > next > next: 237 px in box x 124..329, y 389..534 of 390x844
+  c08|seeker|reveal|button:Share your identity card#0 > button:Your starsFive guests sit in your chart, and a helper is on #0 > next > next > next > next > next: 237 px in box x 124..329, y 389..534 of 390x844
+  c08|seeker|reveal|button:Share your identity card#0 > button:Your starsFive guests sit in your chart, and a helper is on #0 > next > next > next > next > next > next: 237 px in box x 124..329, y 389..534 of 390x844
+  c08|seeker|reveal|button:Share your identity card#0 > button:Your starsFive guests sit in your chart, and a helper is on #0 > next > next > next > next > next > next > next: 237 px in box x 124..329, y 389..534 of 390x844
+  c08|seeker|reveal|button:Share your identity card#0 > button:Your starsFive guests sit in your chart, and a helper is on #0 > next > next > next > next > next > next > next > next: 237 px in box x 124..329, y 389..534 of 390x844
+
+== main against G1 (A_dev against B_dev)
+1738 screens in both, 1733 the same words, 1631 screenshots identical or within the tool's tolerance, 107 apart
+  c08|free|app-daymaster|: 524 px in box x 38..360, y 144..665 of 390x844
+  c08|free|app-daymaster|button:Share your identity card#0 > button:BondThe Field#0: 448 px in box x 28..242, y 217..663 of 390x844
+  c08|free|app-daymaster|button:Share your identity card#0 > button:MirrorOaks#0: 2 px in box x 322..355, y 438..438 of 390x844
+  c08|free|app-daymaster|button:Share your identity card#0 > button:Share to Instagram#0: 78 px in box x 78..303, y 316..622 of 390x844
+  c08|free|app-daymaster|button:Share your identity card#0 > button:Share to X#0: 471 px in box x 117..272, y 763..774 of 390x844
+  c08|free|app-daymaster|button:Share your identity card#0 > button:Your circleOceans and Rains carry the Water you needFuelOcea#0: 2 px in box x 322..355, y 438..438 of 390x844
+  c08|free|app-daymaster|button:The Oak: read your Day Master#0: 563 px in box x 29..348, y 204..602 of 390x844
+  c08|free|app-daymaster|button:The Oak: read your Day Master#0 > next: 1028 px in box x 34..356, y 162..306 of 390x844
+  c08|free|app-daymaster|button:The Oak: read your Day Master#0 > next > next: 140 px in box x 94..176, y 161..343 of 390x844
+  c08|free|app-daymaster|button:The Oak: read your Day Master#0 > next > next > next: 425 px in box x 27..363, y 157..199 of 390x844
+  c08|free|app-daymaster|button:The Oak: read your Day Master#0 > next > next > next > next: 111 px in box x 25..348, y 136..608 of 390x844
+  c08|free|app-daymaster|button:The Oak: read your Day Master#0 > next > next > next > next > next: 421 px in box x 29..324, y 139..631 of 390x844
+  c08|free|app-daymaster|button:The Oak: read your Day Master#0 > next > next > next > next > next > next: 812 px in box x 26..349, y 158..570 of 390x844
+  c08|free|app-daymaster|button:The Oak: read your Day Master#0 > next > next > next > next > next > next > next: 430 px in box x 58..301, y 154..531 of 390x844
+  c08|free|app-daymaster|button:The Oak: read your Day Master#0 > next > next > next > next > next > next > next > next: 868 px in box x 37..356, y 163..627 of 390x844
+  c08|free|app-day|div:How today sits with you: Lifts you. Read the day#0 > button:Day · How it sits with you#0: 574 px in box x 46..312, y 111..619 of 390x844
+  c08|free|app-draw|button:Life Chapters#0: 105 px in box x 25..372, y 73..692 of 390x844
+  c08|free|app-draw|button:Read Blueprint: A Magistrate structure#0 > button:Open with Advisor#0: 8 px in box x 45..92, y 192..202 of 390x844
+  c08|free|app-draw|button:Read Domains: Family carries the most weight in your life#0 > button:Back#0: 122 px in box x 25..344, y 73..692 of 390x844
+  c08|free|app-draw|button:Read Stars: Five guests sit in your chart, and a helper is o#0 > next > next > next > next > next > next > next > button:Back#0: 122 px in box x 25..344, y 73..692 of 390x844
+  c08|free|app-guidance|button:Ask your Mentor. Any question, answered from your chart#0 > button:Blueprint#0: 53 px in box x 26..193, y 73..203 of 390x844
+  c08|free|app-guidance|button:Read Life Chapters: You are in your Late Chapter#0 > div:Your life chaptersYou are in your Late Chapter, carrying Met#0: 276 px in box x 37..360, y 60..428 of 390x844
+  c08|free|app-guidance|button:Unroll#0: 105 px in box x 25..372, y 73..692 of 390x844
+  c08|free|app-month|div:How this month sits with you: Even. Read the month#0: 498 px in box x 41..361, y 332..500 of 390x844
+  c08|free|app-month|div:How this month sits with you: Even. Read the month#0 > next: 136 px in box x 35..269, y 255..393 of 390x844
+  c08|free|app-profile|button:Sign In / Create Account#0 > button:Create account#0: 2883 px in box x 98..296, y 584..650 of 390x844
+  c08|free|app-profile|button:Sign In / Create Account#0 > button:Daily reading#0: 47 px in box x 30..236, y 86..467 of 390x844
+  c08|free|app-reading|button:Gate#0: 318 px in box x 115..360, y 145..665 of 390x844
+  c08|free|app-reading|button:Metal, 64 percent, friction#0 > button:Relations#0: 62 px in box x 94..254, y 544..738 of 390x844
+  c08|free|app-reading|button:Metal, 64 percent, friction#0 > button:Share your identity card#0: 78 px in box x 78..303, y 316..622 of 390x844
+  c08|free|app-reading|button:Share your identity card#0 > button:Dominance#0: 78 px in box x 78..303, y 316..622 of 390x844
+  c08|free|app-reading|button:Share your identity card#0 > button:FuelOceans & Rains#0: 2 px in box x 322..355, y 438..438 of 390x844
+  c08|free|app-reading|button:Share your identity card#0 > button:MirrorOaks#0: 2 px in box x 322..355, y 438..438 of 390x844
+  c08|free|app-reading|button:Share your identity card#0 > button:Share to Instagram#0: 613 px in box x 117..272, y 763..774 of 390x844
+  c08|free|app-reading|button:The Oak: read your Day Master#0: 563 px in box x 29..348, y 204..602 of 390x844
+  c08|free|app-reading|button:The Oak: read your Day Master#0 > next: 1028 px in box x 34..356, y 162..306 of 390x844
+  c08|free|app-reading|button:The Oak: read your Day Master#0 > next > next: 140 px in box x 94..176, y 161..343 of 390x844
+  c08|free|app-reading|button:The Oak: read your Day Master#0 > next > next > next: 425 px in box x 27..363, y 157..199 of 390x844
+  c08|free|app-reading|button:The Oak: read your Day Master#0 > next > next > next > next: 111 px in box x 25..348, y 136..608 of 390x844
+  c08|free|app-reading|button:The Oak: read your Day Master#0 > next > next > next > next > next: 421 px in box x 29..324, y 139..631 of 390x844
+  c08|free|app-reading|button:The Oak: read your Day Master#0 > next > next > next > next > next > next: 812 px in box x 26..349, y 158..570 of 390x844
+  c08|free|app-reading|button:The Oak: read your Day Master#0 > next > next > next > next > next > next > next: 430 px in box x 58..301, y 154..531 of 390x844
+  c08|free|app-reading|button:The Oak: read your Day Master#0 > next > next > next > next > next > next > next > next: 868 px in box x 37..356, y 163..627 of 390x844
+  c08|free|app-selfreport|button:Back to Guidance#0: 122 px in box x 25..344, y 73..692 of 390x844
+  c08|free|app-year|button:The year beforeWood SnakeSeeker#0 > div:The zodiac. What the Horse brings#0: 21 px in box x 24..81, y 187..195 of 390x844
+  c08|free|app-year|button:The year beforeWood SnakeSeeker#0 > div:The zodiac. What the Horse brings#0 > next: 21 px in box x 24..81, y 187..195 of 390x844
+  c08|free|app-year|button:The year beforeWood SnakeSeeker#0 > div:The zodiac. What the Horse brings#0 > next > next: 21 px in box x 24..81, y 187..195 of 390x844
+  c08|free|app-year|button:The year beforeWood SnakeSeeker#0 > div:The zodiac. What the Horse brings#0 > next > next > next: 21 px in box x 24..81, y 187..195 of 390x844
+  c08|free|app-year|div:The measures. Where the year lands in your life#0: 113 px in box x 29..206, y 114..404 of 390x844
+  c08|free|app-year|div:The zodiac. What the Horse brings#0 > next > next > next > button:Next · The measuresWhere the year lands in your life#0: 113 px in box x 29..206, y 114..404 of 390x844
+  c08|free|compat-friends|button:Go on without a name#0 > button:next#2: 911 px in box x 280..331, y 509..613 of 390x844
+  c08|free|compat-friends|button:Go on without a name#0 > button:previous#1: 35 px in box x 27..312, y 244..597 of 390x844
+  c08|free|compat-friends|button:Go on without a name#0 > div:1994#0: 35 px in box x 27..312, y 244..597 of 390x844
+  c08|free|compat-friends|button:Your Circle#0: 448 px in box x 28..242, y 217..663 of 390x844
+  c08|free|reveal|button:Share your identity card#0 > button:Release#0: 24 px in box x 99..236, y 364..512 of 390x844
+  c08|free|reveal|button:Share your identity card#0 > button:Your seal: how am I running?#0: 237 px in box x 124..329, y 389..534 of 390x844
+  c08|free|reveal|button:Star#0: 23 px in box x 129..236, y 507..512 of 390x844
+  c08|free|reveal|button:Water, 22 percent, catalyst#0: 237 px in box x 124..329, y 389..534 of 390x844
+  c08|free|step4a|: 111 px in box x 83..299, y 237..581 of 390x844
+  c08|free|step4|div:19:00#0: 68 px in box x 185..237, y 244..481 of 390x844
+  c08|free|step6a|div:I’m not sure →#0: 66 px in box x 73..298, y 176..543 of 390x844
+  c08|free|step7a|div:5#0: 74 px in box x 78..298, y 176..547 of 390x844
+  c08|free|step7a|div:PM#0: 74 px in box x 78..298, y 176..547 of 390x844
+  c08|free|welcome|button:Have an account?Sign in#0 > button:Sign in#0: 2212 px in box x 98..290, y 559..628 of 390x844
+  c08|free|welcome|button:Open Your Reading→#0: 861 px in box x 55..145, y 309..345 of 390x844
+  c08|seeker|app-codex|button:十神The Council◆ Seeker#0: 192 px in box x 63..210, y 132..765 of 390x844
+  c08|seeker|app-codex|button:日主Day Master#0: 184 px in box x 63..178, y 132..654 of 390x844
+  c08|seeker|app-consultant|: 122 px in box x 38..328, y 136..734 of 390x844
+  c08|seeker|app-daymaster|button:Dominance#0: 524 px in box x 38..360, y 144..665 of 390x844
+  c08|seeker|app-day|div:Your condition today. Read each measure#0 > next > next > div:Monday 7 Dec · a Wood dayYour condition todayDrive runs high#0: 214 px in box x 61..361, y 149..488 of 390x844
+  c08|seeker|app-draw|button:Read Domains: Family carries the most weight in your life#0 > button:Love#0: 236 px in box x 26..306, y 60..696 of 390x844
+  c08|seeker|app-guidance|button:Ask your Mentor. Any question, answered from your chart#0 > button:Read Domains: Family carries the most weight in your life#0: 137 px in box x 26..301, y 115..203 of 390x844
+  c08|seeker|app-guidance|button:Read Domains: Family carries the most weight in your life#0 > button:Next · Your life chaptersYou are in your Late Chapter#0: 280 px in box x 37..360, y 60..555 of 390x844
+  c08|seeker|app-guidance|button:Read Domains: Family carries the most weight in your life#0 > button:Social: People rely on you to keep things steady.#0: 383 px in box x 27..307, y 339..400 of 390x844
+  c08|seeker|app-guidance|button:Read Domains: Family carries the most weight in your life#0 > button:Social: People rely on you to keep things steady.#0 > next > next: 543 px in box x 42..319, y 156..409 of 390x844
+  c08|seeker|app-guidance|button:Read Domains: Family carries the most weight in your life#0 > button:Social: People rely on you to keep things steady.#0 > next > next > next: 413 px in box x 32..304, y 156..387 of 390x844
+  c08|seeker|app-manual|button:Relationships#0: 157 px in box x 79..231, y 136..537 of 390x844
+  c08|seeker|app-month|div:How this month sits with you: Even. Read the month#0 > button:Month · How it sits with you#0: 296 px in box x 59..272, y 111..652 of 390x844
+  c08|seeker|app-profile|button:Update →#0: 13 px in box x 166..172, y 508..514 of 390x844
+  c08|seeker|app-reading|button:Fire, your Expression: open its card#0: 149 px in box x 73..308, y 544..739 of 390x844
+  c08|seeker|app-reading|button:Metal, 64 percent, friction#0 > button:Earth, 2 percent, friction#0: 141 px in box x 91..280, y 351..739 of 390x844
+  c08|seeker|app-reading|button:Metal, 64 percent, friction#0 > button:The Oak: read your Day Master#0: 563 px in box x 29..348, y 204..602 of 390x844
+  c08|seeker|app-reading|button:Metal, 64 percent, friction#0 > button:Your circleOceans and Rains carry the Water you needFuelOcea#0: 2 px in box x 322..355, y 438..438 of 390x844
+  c08|seeker|app-reading|button:Share your identity card#0 > button:Fire, your Expression: open its card#0: 78 px in box x 78..303, y 316..622 of 390x844
+  c08|seeker|app-reading|button:Share your identity card#0 > button:FuelOceans & Rains#0: 2 px in box x 322..355, y 438..438 of 390x844
+  c08|seeker|app-reading|button:Share your identity card#0 > button:Share to Instagram#0: 331 px in box x 140..248, y 763..774 of 390x844
+  c08|seeker|app-reading|button:Share your identity card#0 > button:Your circleOceans and Rains carry the Water you needFuelOcea#0: 2 px in box x 322..355, y 438..438 of 390x844
+  c08|seeker|app-reading|button:The Oak: read your Day Master#0 > next > next > next > next > next > next > next > next > button:Replay your first reading#0: 861 px in box x 24..355, y 394..776 of 390x844
+  c08|seeker|app-reading|button:Water, 22 percent, catalyst#0 > button:Birth chart ›#0: 44 px in box x 68..337, y 59..739 of 390x844
+  c08|seeker|app-year|div:The Fire Horse year. Read how the year works on you#0 > next > next > next > next > next > next > next > button:close#0: 565 px in box x 40..337, y 200..328 of 390x844
+  c08|seeker|app-year|div:The measures. Where the year lands in your life#0 > next > next > next > next > next > button:Love#0: 3 px in box x 47..73, y 213..221 of 390x844
+  c08|seeker|app-year|div:The zodiac. What the Horse brings#0 > button:1The animal and the seasonsWhat the Horse brings · Your year#0: 384 px in box x 46..250, y 179..204 of 390x844
+  c08|seeker|chart-resonance|button:Back#0: 96 px in box x 46..313, y 86..559 of 390x844
+  c08|seeker|compat-friends|button:Go on without a name#0 > div:Aug#0: 35 px in box x 27..312, y 244..597 of 390x844
+  c08|seeker|compat-friends|button:Go on without a name#0 > div:Feb#0: 35 px in box x 27..312, y 244..597 of 390x844
+  c08|seeker|reveal|button:Fire, your Expression: open its card#0: 237 px in box x 124..329, y 389..534 of 390x844
+  c08|seeker|reveal|button:Grow#0: 23 px in box x 129..236, y 507..512 of 390x844
+  c08|seeker|reveal|button:Share your identity card#0 > button:Wood, 1 percent, your core#0: 237 px in box x 124..329, y 389..534 of 390x844
+  c08|seeker|reveal|button:Share your identity card#0 > button:Your starsFive guests sit in your chart, and a helper is on #0: 237 px in box x 124..329, y 389..534 of 390x844
+  c08|seeker|reveal|button:Share your identity card#0 > button:Your starsFive guests sit in your chart, and a helper is on #0 > next: 237 px in box x 124..329, y 389..534 of 390x844
+  c08|seeker|reveal|button:Share your identity card#0 > button:Your starsFive guests sit in your chart, and a helper is on #0 > next > next: 237 px in box x 124..329, y 389..534 of 390x844
+  c08|seeker|reveal|button:Share your identity card#0 > button:Your starsFive guests sit in your chart, and a helper is on #0 > next > next > next: 237 px in box x 124..329, y 389..534 of 390x844
+  c08|seeker|reveal|button:Share your identity card#0 > button:Your starsFive guests sit in your chart, and a helper is on #0 > next > next > next > next: 237 px in box x 124..329, y 389..534 of 390x844
+  c08|seeker|reveal|button:Share your identity card#0 > button:Your starsFive guests sit in your chart, and a helper is on #0 > next > next > next > next > next: 237 px in box x 124..329, y 389..534 of 390x844
+  c08|seeker|reveal|button:Share your identity card#0 > button:Your starsFive guests sit in your chart, and a helper is on #0 > next > next > next > next > next > next: 237 px in box x 124..329, y 389..534 of 390x844
+  c08|seeker|reveal|button:Share your identity card#0 > button:Your starsFive guests sit in your chart, and a helper is on #0 > next > next > next > next > next > next > next: 237 px in box x 124..329, y 389..534 of 390x844
+  c08|seeker|reveal|button:Share your identity card#0 > button:Your starsFive guests sit in your chart, and a helper is on #0 > next > next > next > next > next > next > next > next: 237 px in box x 124..329, y 389..534 of 390x844
