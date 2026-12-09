@@ -53,7 +53,7 @@ console.log(`1a. tpl_almanac units: ${n} keys asked (the ${Object.keys(old.alman
 let f0 = fails; n = 0;
 const chapKeys = new Set([
   ...x(stray(FN), stray(STATE), ['', '.b'], ['', '.early']).map(([f, s, b, e]) => `ENERGY ${f} · year.${s}${b}${e}`),
-  ...x(stray(KIND), stray(GATE), ['', '.early', '.late']).map(([k, g, e]) => `${T}land.year.${k}.${g}${e}`),
+  ...x(stray(KIND), stray(GATE), ['', '.early', '.late'], ['', '.b']).map(([k, g, e, v]) => `${T}land.year.${k}.${g}${e}${v}`),
   ...Object.keys(old.chapters).filter((k) => /^ENERGY [a-z]+ · year\./.test(k) || k.startsWith(`${T}land.year.`)),
 ]);
 for (const k of chapKeys) { n++; const a = old.chapters[k] || null; const b = nr.chapterWords(k) || null; if (a !== b) bad(`chapters ${k}: old ${J(a)} new ${J(b)}`); }

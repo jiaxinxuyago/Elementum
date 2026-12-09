@@ -1,0 +1,28 @@
+  (retired table ENERGY_CONTENT) content/reading/readingContent.js:38 types "The Alchemist" = FUNCTION_METRICS.bars > Mind.intuition > persona
+  (retired table ENERGY_CONTENT) content/reading/readingContent.js:46 types "The General" = FUNCTION_METRICS.bars > Order.leadership > persona
+  (retired table ENERGY_CONTENT) content/reading/readingContent.js:54 types "The Magistrate" = FUNCTION_METRICS.bars > Order.responsibility > persona
+  (retired table TG_CARD_DATA) content/archetypeSource.js:1217 types "The Twin" = FUNCTION_METRICS.bars > Body.independence > persona
+  (retired table TG_CARD_DATA) content/archetypeSource.js:1271 types "The Rival" = FUNCTION_METRICS.bars > Body.competitiveness > persona
+  (retired table TG_CARD_DATA) content/archetypeSource.js:1325 types "The Artisan" = FUNCTION_METRICS.bars > Expression.warmth > persona
+  (retired table TG_CARD_DATA) content/archetypeSource.js:1379 types "The Virtuoso" = FUNCTION_METRICS.bars > Expression.creativity > persona
+  (retired table TG_CARD_DATA) content/archetypeSource.js:1433 types "The Horizon" = FUNCTION_METRICS.bars > Action.ambition > persona
+  (retired table TG_CARD_DATA) content/archetypeSource.js:1489 types "The Steward" = FUNCTION_METRICS.bars > Action.discipline > persona
+  (retired table TG_CARD_DATA) content/archetypeSource.js:1545 types "The General" = FUNCTION_METRICS.bars > Order.leadership > persona
+  (retired table TG_CARD_DATA) content/archetypeSource.js:1601 types "The Magistrate" = FUNCTION_METRICS.bars > Order.responsibility > persona
+  (retired table TG_CARD_DATA) content/archetypeSource.js:1657 types "The Alchemist" = FUNCTION_METRICS.bars > Mind.intuition > persona
+  (retired table TG_CARD_DATA) content/archetypeSource.js:1711 types "The Sage" = FUNCTION_METRICS.bars > Mind.stability > persona
+15 files, 3672 string literals read against the 3361 units of 71 variables.
+Units of two words or more still typed in a live table: 0. In a table the map retired (left as it is): 13.
+One-word strings that equal a unit (keys the code keeps):
+  content/metrics.js: "body", "Body" x3, "independence", "competitiveness", "mind", "Mind" x3, "intuition", "stability", "expression", "Expression" x3, "warmth", "creativity", "action", "Action" x3, "ambition", "discipline", "order", "Order" x3, "leadership", "responsibility"
+  content/tgPatterns.js: "Career" x8, "Health" x2, "Mind" x4, "Growth", "Wealth" x3
+  content/mergedReading.js: "body", "mind" x2, "order" x2, "expression" x2, "action" x2
+  content/ladder.js: "Body" x2, "Mind" x2, "Expression" x2, "Action" x2, "Order" x2, "body"
+  content/k2.js: "body" x3, "mind" x3, "expression" x3, "action" x3, "order" x3, "Family" x6, "Growth" x3, "Social" x5, "Wealth" x4, "Career" x8, "Health" x3, "Mind" x3, "Independence", "Expression", "Order", "Intuition"
+  content/reading/facesContent.js: "Self-made", "Driven", "Competitive", "Nurturing", "Patient", "Intuitive", "Generous", "Steady", "Expansive", "Decisive", "Wealth" x2, "Career" x2, "Health"
+  content/dailyGuidance.js: "body", "expression", "action", "order", "mind"
+  content/archetypeSource.js: "Radiant", "Nurturing", "Discerning", "Exacting", "Expansive", "Attuned", "Consistent", "Competitive", "Sharp", "Generous" x2, "Expressive", "Effortless", "Structured", "Deep"
+exit 0
+
+The same check on main (scratchpad/wtG1base at 29903c08), its count line only:
+Units of two words or more still typed in a live table: 2989. In a table the map retired (left as it is): 13.

@@ -29,3 +29,9 @@ eslint 0 errors (91 warnings on main is the baseline), `npm run check` exit 0, t
 
 ## Report
 Under 300 words, plain: what is done, what is not done or weak, with evidence paths. Say plainly what you could not do.
+
+## The machine (added 9 December, binding)
+The container has 4 cores and 15 GB. It ran out of memory with about 150 browser processes of several agents and restarted. So:
+- Every run that starts a browser (`tools/qa-words-same.mjs capture`, any Playwright or Chromium run) goes through the machine-wide limiter, with `--par 2` at most: `bash /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/capture-slot.sh <command and arguments>`. It waits for one of 2 slots. Run your captures one after another, never side by side.
+- One `npm run build` or `npm run check` of yours at a time.
+- Commit work in progress locally often. A restart loses whatever is running and uncommitted.

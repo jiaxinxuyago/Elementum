@@ -1,0 +1,10 @@
+resolver outputs of 27 cases (DP2 false) -> <scratchpad>/G1/resolvers.main.live.json (9760839 bytes). Calls that threw: none
+resolver outputs of 27 cases (DP2 true) -> <scratchpad>/G1/resolvers.main.dev.json (9740129 bytes). Calls that threw: none
+resolver outputs of 27 cases (DP2 false) -> <scratchpad>/G1/resolvers.g1.live.json (9760839 bytes). Calls that threw: none
+resolver outputs of 27 cases (DP2 true) -> <scratchpad>/G1/resolvers.g1.dev.json (9740129 bytes). Calls that threw: none
+LIVE design (DP2 off): main and G1 byte for byte
+DEV design (DP2 on): main and G1 byte for byte
+da798dcb946efdf4672323879ac1277ded506963  resolvers.g1.dev.json
+419479fcdc7f2a98e9fdab1041e4e6d2ba4b3475  resolvers.g1.live.json
+da798dcb946efdf4672323879ac1277ded506963  resolvers.main.dev.json
+419479fcdc7f2a98e9fdab1041e4e6d2ba4b3475  resolvers.main.live.json
