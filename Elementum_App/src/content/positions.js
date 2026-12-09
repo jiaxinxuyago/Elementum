@@ -10,7 +10,7 @@
 // ===================================================================
 import { unit } from './readingContentLoader.js';
 export const GATES = { year: gate('year', 'name'), month: gate('month', 'name'), day: gate('day', 'name'), hour: gate('hour', 'name') };
-export const GATE_ZH = { year: '年柱', month: '月柱', day: '日柱', hour: '时柱' };
+// GATE_ZH, the four pillar names in Chinese, was read by no file: B26 G6 retired its words to 00_NAMED/GATE/gates.json __ore.
 
 // The four life chapters (REA_02 §5e, LOCKED with the POS-D anatomy,
 // owner 2026-08-19): each pillar's era as reading vocabulary — the

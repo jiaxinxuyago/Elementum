@@ -497,4 +497,4 @@ A station field that only steers a lookup. Nobody writes content for it.
 
 ## Obsolete variables
 
-No file is written for an obsolete variable. The 273 obsolete rows are in `Reading/Database/datamap/obsolete.json` and in the obsolete block of REA_03. Each axis card lists the ones of its class under "Obsolete here".
+No file is written for an obsolete variable. The 274 obsolete rows are in `Reading/Database/datamap/obsolete.json` and in the obsolete block of REA_03. Each axis card lists the ones of its class under "Obsolete here".

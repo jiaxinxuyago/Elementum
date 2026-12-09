@@ -75,6 +75,14 @@
       "hour": "Hour"
     }
   },
+  "__ore": {
+    "retired_2026-12-09_gate_zh": {
+      "year": "年柱",
+      "month": "月柱",
+      "day": "日柱",
+      "hour": "时柱"
+    }
+  },
   "$provenance": [
     {
       "field": "gate",
@@ -114,6 +122,21 @@
       "ruling": "owner Q31 and Q33 (7 December 2026): every reading word has its station JSON as the one source. B26 batch G5 (work/21/PLAN.md section 10: the words of the J lists). Read from the code by work/29/G5/scripts/jwords.mjs, never retyped.",
       "batch": "B26 G5",
       "note": "The caption of each gate on the gates figure of the Blueprint (BlueprintFigures.jsx CAP). The caption of each gate on the gates figure of the Blueprint (BlueprintFigures.jsx CAP). The caption of each gate on the gates figure of the Blueprint (BlueprintFigures.jsx CAP). The caption of each gate on the gates figure of the Blueprint (BlueprintFigures.jsx CAP)."
+    },
+    {
+      "field": "__ore.retired_2026-12-09_gate_zh",
+      "variable": "code.positions.GATES",
+      "forms": [
+        "year",
+        "month",
+        "day",
+        "hour"
+      ],
+      "retired_from": "app code, the words as the app held them at commit 02042042 (9 December 2026): content/positions.js:13 GATE_ZH",
+      "date": "2026-12-09",
+      "ruling": "No word leaves the repo except by retirement to __ore (B26, the owner). GATE_ZH was exported and read by no file, and printed nowhere (B26 G5, work/CLEANUP.md). Read from the module by work/30/G6 scripts/retire-gate-zh.mjs, never retyped.",
+      "batch": "B26 G6",
+      "note": "The four pillar names in Chinese, one for each gate. Kept here, never deleted."
     }
   ]
 }

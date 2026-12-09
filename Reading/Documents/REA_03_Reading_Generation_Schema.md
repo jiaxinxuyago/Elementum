@@ -1,7 +1,7 @@
 # REA_03 · Reading Generation Schema: the data variable map
 
 <!-- GENERATED:datamap:headline START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash c0abdff642d0). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 2c4447d27338). Do not edit between the marks. -->
 
 - **Axes:** 133, of which 122 live and 11 obsolete. Each has its count, basis and proof in [M3](#m3).
 - **Variables:** 373 on 139 pages and 1,083 fields. By type: reading text 138, vocabulary 92, sentence patterns 74, teaser text 3, icons 10, pictures 13, metrics 26, derived facts 17.
@@ -88,7 +88,7 @@ Everything between two marks is written by `Elementum_App/tools/build-data-var-m
 ## M1 · Flags for the owner
 
 <!-- GENERATED:datamap:flags START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash c0abdff642d0). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 2c4447d27338). Do not edit between the marks. -->
 
 The map holds 133 axes, 373 variables, 139 pages and 1,083 fields. 25 axes are new: 11 have content still to write and 14 are parts or sets of outcomes. Every written axis now has a name and a home in REA_01. 76 classes that were new on 2026-12-04 are named there since 2026-12-05, in the table under the taxonomy. 223 fields home to a special family (67 axes, 116 variables). The totals of every flag, each in its unit, are in M2 under "Flags, counted".
 
@@ -473,7 +473,7 @@ One entry a family: the pages, and on each page the fields that draw it.
 ## M2 · Totals
 
 <!-- GENERATED:datamap:totals START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash c0abdff642d0). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 2c4447d27338). Do not edit between the marks. -->
 
 | What | Count | Split |
 |---|---|---|
@@ -481,7 +481,7 @@ One entry a family: the pages, and on each page the fields that draw it.
 | Variables | 373 | By status: live 345, partial 7, planned 11, dormant 10. And 14 keys that steer a lookup and hold no content |
 | Pages | 139 | By area: firstrun 12, revelation 6, reading 28, guidance 28, codex 2, almanac 37, compat 14, profile 7, upgrade 3, app 2. By kind: art 6, flow 20, reading 93, catalogue 11, utility 9. Read from code and not walked: 8 |
 | Fields | 1,083 | 1,696 bindings to variables. By type: text.reading 169, text.vocab 216, text.template 134, text.teaser 19, icon 98, image 148, metric 85, derived 214. Singleton 242, shown whole 9 |
-| Obsolete rows | 273 | written_no_page 63, old_design_only 20, parked_by_ruling 4, retired_ore 128, held_empty 8, axis_obsolete 12, icon_unused 30, image_unused 8 |
+| Obsolete rows | 274 | written_no_page 63, old_design_only 20, parked_by_ruling 4, retired_ore 129, held_empty 8, axis_obsolete 12, icon_unused 30, image_unused 8 |
 
 ### Variables by type and status, and their units
 
@@ -559,7 +559,7 @@ One unit for each number, and the same numbers in this document, in the workbook
 ## M3 · The axis family catalogue (was §1)
 
 <!-- GENERATED:datamap:axes START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash c0abdff642d0). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 2c4447d27338). Do not edit between the marks. -->
 
 133 axes: 122 live and 11 obsolete. An axis family is a class of archetypes: the smallest set of chart facts a field's content differs by. Its count is the number of variants that must exist. A compound is shown with `·` between its parts, and its id joins them with `_`.
 
@@ -1039,7 +1039,7 @@ In taxonomy order. A class of up to thirty members is listed whole. A larger cla
 ## M4 · The variables (was §3 to §6)
 
 <!-- GENERATED:datamap:variables START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash c0abdff642d0). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 2c4447d27338). Do not edit between the marks. -->
 
 373 variables: one table a type, sorted by axis in the order of the catalogue. Dormant variables have a table of their own at the end, and 14 keys that hold no content follow them.
 
@@ -1560,7 +1560,7 @@ These never change with the chart, so they are not variables. A page counts them
 ## M5 · The pages: index (was §9)
 
 <!-- GENERATED:datamap:pageindex START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash c0abdff642d0). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 2c4447d27338). Do not edit between the marks. -->
 
 139 pages and 1,083 fields. The tables of every page, one row a field in the form `[UI Field] - [Var] - [AXIS] × [Count]`, are in the generated companion [REA_03A](REA_03A_Data_Variable_Map_Pages.md). They are a file of their own so that each document stays small enough for github.com to render. This index lists every page by area, then in the order of the source. A page id names a page template, not a numbered page: a reading whose page count changes with the chart is one template for each kind of page.
 
@@ -1713,16 +1713,16 @@ These never change with the chart, so they are not variables. A page counts them
 ## M6 · Obsolete (was §8)
 
 <!-- GENERATED:datamap:obsolete START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash c0abdff642d0). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 2c4447d27338). Do not edit between the marks. -->
 
-273 rows: what the app holds and the new design does not use. Nothing here is deleted: the content stays where the row says it lives. Grouped by status. Reasons are quoted from the station as written. Nothing in this list is authored further until the owner rules on it.
+274 rows: what the app holds and the new design does not use. Nothing here is deleted: the content stays where the row says it lives. Grouped by status. Reasons are quoted from the station as written. Nothing in this list is authored further until the owner rules on it.
 
 | Status | Rows | What it means |
 |---|---|---|
 | `written_no_page` | 63 | Written, and no page of the new design opens it. The content is kept. Each row is a question for the owner: build a door or let it rest. |
 | `old_design_only` | 20 | Drawn only where the design switch is off. To be deleted when the new design is released. |
 | `parked_by_ruling` | 4 | Parked by an owner ruling. The code stays and nothing opens it. |
-| `retired_ore` | 128 | Retired content, kept in the station under `__ore` for reference. |
+| `retired_ore` | 129 | Retired content, kept in the station under `__ore` for reference. |
 | `held_empty` | 8 | A field that is held and holds no text. |
 | `axis_obsolete` | 12 | An axis the older documents or the contract file name, which no content is keyed by today. |
 | `icon_unused` | 30 | An icon no page of the new design draws. |
@@ -1836,7 +1836,7 @@ Parked by an owner ruling. The code stays and nothing opens it.
 | `tpl_self_report · catalyst_close` | variable, text.template | `ELEMENT × 5` | 5 | TEMPLATED/tpl_self_report.json · candidates.catalyst_close | Parked by owner ruling GD14: the Self-Report has no door and its code stays. settled from the code: parked by ruling GD14: the route app-selfreport still opens and the Guidance hub has no door to it The new design no longer sends a Self-Report to the Mentor (ruling Q11 of 4 December, consultantPayload.js:139 and 162). |   |
 | `legacy.selfreport` | page |   |   | src/components/dashboard/SelfReportScreen.jsx and src/content/selfReportContent.js. Station: TEMPLATED/tpl_self_report.json | Parked by owner ruling GD14: the Self-Report has no door in the new design and its code stays (rulings 11 and 22). The new design no longer sends it to the Mentor (ruling Q11 of 4 December, consultantPayload.js:139 and 162). Its screen no longer says it does: the two lines of the purchase step that named the Mentor leave it out (PurchaseGate, SelfReportScreen.jsx). | NO_DOOR |
 
-### `retired_ore` · 128 rows
+### `retired_ore` · 129 rows
 
 Retired content, kept in the station under `__ore` for reference.
 
@@ -1970,6 +1970,7 @@ Retired content, kept in the station under `__ore` for reference.
 | `ore.FUNCTION_METRICS.Expression.retired_gloss` | variable, text.reading | `FUNCTION_MEASURE·BAND × 75` | 15 | FUNCTION_METRICS/Expression.json · retired_gloss | Retired draft of 2026-10-15 (owner: no level lines, static bars). Owner ruling CBR-1 A of 2026-12-03 revives these lines: the five files hold 75, which are the planned variable MEASURES.function_line. Retired 2026-10-15. Replaced by: MEASURES.function_line (planned, CBR-1 A). |
 | `ore.FUNCTION_METRICS.Mind.retired_gloss` | variable, text.reading | `FUNCTION_MEASURE·BAND × 75` | 15 | FUNCTION_METRICS/Mind.json · retired_gloss | Retired draft of 2026-10-15 (owner: no level lines, static bars). Owner ruling CBR-1 A of 2026-12-03 revives these lines: the five files hold 75, which are the planned variable MEASURES.function_line. Retired 2026-10-15. Replaced by: MEASURES.function_line (planned, CBR-1 A). |
 | `ore.FUNCTION_METRICS.Order.retired_gloss` | variable, text.reading | `FUNCTION_MEASURE·BAND × 75` | 15 | FUNCTION_METRICS/Order.json · retired_gloss | Retired draft of 2026-10-15 (owner: no level lines, static bars). Owner ruling CBR-1 A of 2026-12-03 revives these lines: the five files hold 75, which are the planned variable MEASURES.function_line. Retired 2026-10-15. Replaced by: MEASURES.function_line (planned, CBR-1 A). |
+| `ore.GATE.retired_2026-12-09_gate_zh` | variable, text.vocab | `GATE` | 4 | 00_NAMED/GATE/gates.json · \_\_ore.retired_2026-12-09_gate_zh<br>Files: gates.json | B26 G6: content/positions.js GATE_ZH, the four pillar names in Chinese, was exported and read by no file, and printed nowhere (G5, work/CLEANUP.md). Its words stood nowhere else, so they were moved here by script and the export went. Retired 2026-12-09. |
 
 ### `held_empty` · 8 rows
 

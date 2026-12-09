@@ -62,9 +62,13 @@ No table of the old map (REA_03 as it stood before the Beta 1 design, kept in th
 - [`code.DomainsViews.life_key`](../../../../by_variable/md/code.DomainsViews.life_key.md) (text.vocab, dormant): The stretch of life of each gate under the older life line (childhood, working prime, home years, late life)
 - [`metric.period_landing.gates`](../../../../by_variable/md/metric.period_landing.gates.md) (metric, live): Where a period lands on the four gates (a line and a sign to each gate it touches)
 
-## Obsolete here (0)
+## Obsolete here (1)
 
-None.
+Retired keys and fields of this class. Nothing is deleted: the content stays where the row says. The full list is `Reading/Database/datamap/obsolete.json`.
+
+| Id | What | Status | Units | Lives in | Why | Replaced by |
+|---|---|---|---|---|---|---|
+| `ore.GATE.retired_2026-12-09_gate_zh` | variable | retired_ore | 4 | 00_NAMED/GATE/gates.json · __ore.retired_2026-12-09_gate_zh | B26 G6: content/positions.js GATE_ZH, the four pillar names in Chinese, was exported and read by no file, and printed nowhere (G5, work/CLEANUP.md). Its words stood nowhere else, so they were moved here by script and the export went. |   |
 
 ## Placeholder templates in this folder (9)
 

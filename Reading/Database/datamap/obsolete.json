@@ -5315,6 +5315,23 @@
       ],
       "raw_fields": 13,
       "for_the_owner": "Not reached where the design switch is on. It is the year page of elementum.life until the release. Listed for reference."
+    },
+    {
+      "id": "ore.GATE.retired_2026-12-09_gate_zh",
+      "what": "variable",
+      "type": "text.vocab",
+      "axis": "GATE",
+      "count": null,
+      "units": 4,
+      "words": 4,
+      "lives_in": "00_NAMED/GATE/gates.json · __ore.retired_2026-12-09_gate_zh",
+      "file_names": "gates.json",
+      "status": "retired_ore",
+      "retired": "2026-12-09",
+      "why": "B26 G6: content/positions.js GATE_ZH, the four pillar names in Chinese, was exported and read by no file, and printed nowhere (G5, work/CLEANUP.md). Its words stood nowhere else, so they were moved here by script and the export went.",
+      "replaced_by": null,
+      "flags": [],
+      "files": 1
     }
   ]
 }
