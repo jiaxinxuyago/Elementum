@@ -16,7 +16,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | To write | 11 of 12 members. Left out: quiet. A quiet period has no phrase. |
 | Forms | 3 (`PERIOD`) |
 | Alternates | 1 |
-| Units | 23. Units 23 in reach: 21 phrases of RARITY (11 for a day, 5 for a month, 5 for a year) and the 2 of RARITY_EXACT for an exact return of the pillar. A quiet period has none. Four more phrases are written and out of reach: repeat and void of a month and of a year. A repeat scores 20 (index.js:43) times at most 1.3 (:183), under the 30 a lead needs (:221), and the echo that lifts it on a day is for a day only. Void is a signature of a day only (:207). So a month or a year never leads with either, and its phrase is never printed. |
+| Units | 23. Units 23 in reach: 21 phrases of RARITY (11 for a day, 5 for a month, 5 for a year) and the 2 of RARITY_EXACT for an exact return of the pillar. A quiet period has none. Four more phrases are written and out of reach: repeat and void of a month and of a year. A repeat scores 20 (engine/almanac/index.js:43) times at most 1.3 (engine/almanac/index.js:183), under the 30 a lead needs (engine/almanac/index.js:221), and the echo that lifts it on a day is for a day only. Void is a signature of a day only (engine/almanac/index.js:207). So a month or a year never leads with either, and its phrase is never printed. |
 | Written | 23 |
 | Missing | 0 |
 | Status | live |

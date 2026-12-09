@@ -1,6 +1,6 @@
 {
   "note": "Written by Elementum_App/tools/build-data-var-map.mjs on every plain run (and by tools/qa-data-var-map.mjs --write). Its --check fails when the part of this file that comes from the source (source_hash, and each variable with its status and what the map says) is not the source of today, and warns when only what the station and the code hold has moved since. Never hand-edit.",
-  "source_hash": "d665956904dd1770857ad373a7aac55b078dc2b6c08ac06393caff1ced43aaa6",
+  "source_hash": "7c26cb64c3651c4c63d38695099bb7517fc87fa1f111231ac5ba231878da32f5",
   "totals": {
     "station_variables": 293,
     "counted": 285,
@@ -8,8 +8,8 @@
     "differ": 0,
     "unclaimed_families": 0,
     "retired_sets_unclaimed": 0,
-    "cited_lines": 1297,
-    "cited_lines_stale": 1,
+    "cited_lines": 1300,
+    "cited_lines_stale": 0,
     "cited_files_missing": 0,
     "cited_lines_moved": 0,
     "new_axes_with_station_files": 6
@@ -3334,15 +3334,8 @@
   "unclaimed": [],
   "retired_unclaimed": [],
   "cited_lines": {
-    "cited": 1297,
-    "stale": [
-      {
-        "where": "variable code.almanac.RARITY",
-        "cites": "index.js:43",
-        "file": "src/engine/index.js",
-        "lines": 19
-      }
-    ],
+    "cited": 1300,
+    "stale": [],
     "missing": [],
     "moved": []
   },
