@@ -91,6 +91,8 @@ Every variable has one template file, `<variable>.template.json`, in the folder 
 
 `written` in `variables.json` is a count taken on 2026-12-04. So are `per_written`, `per_signs_written` and a status of `partial` or `planned`. Content written after that date does not change them. They stay as they are until someone edits the source. The generated views print the source's numbers, so a card can say 0 written while the station already holds the lines. The recount (the section of that name below) says so on every run of `npm run check`: it names each variable whose lines in the station are not the lines the map counts.
 
+A planned variable may count written lines (B32, 9 December 2026). Each of its empty cells has a key in its station file that holds `null`, and a row marked to write under `__to_write` names that key. A line the owner writes in the md twin lands at the key, and `tools/sync-md-to-station.mjs` adds one to `written`. The status stays `planned`: it says that a ruling asks for the variable and no screen draws it yet, and it changes only when someone edits the source.
+
 To recount one variable by hand, open its record in `variables.json` and read `source`:
 
 - A registry key (`source.path` is `<FOLDER>/*.json`, `source.key` is `candidates.<key>`). Open `templates/by_variable/md/<key>.md`, the pivot of that key, and count the lines of text under the folder's heading. A key that holds one line an archetype counts one for each file that has it. A key that holds a list or named parts counts every line of text in it. An empty value counts nothing.
