@@ -77,6 +77,15 @@ export const codexDoorLabel = () => unit('code.AlmanacViews.CODEX_NOTE', 'door',
 /** A caption of the relation mark, by the family of the energy the core meets (action, body, expression, mind, order). */
 export const markWord = (fam, values) => unit('code.EnergyJourney.RelationMark', fam, NONE, NONE, values ? { values } : undefined);
 
+/** The seat head of the live domain page, as the text nodes the typed JSX made: the first word, the words up to the
+ *  last word, the last word between spaces, then the domain (`The {…} your {domain}` in DepthViews.jsx before B26). The
+ *  pieces are cut by the shape of the station's line, so a polished line keeps its own words. */
+export const seatHeadParts = (form, values) => {
+  const parts = nodes(frame('code.DepthViews.seatHead', form), values); const last = parts[parts.length - 1];
+  const m = /^(\S+ )(.*\S)( \S+ )$/.exec(parts.slice(0, -1).join(''));
+  return m && typeof last === 'string' ? [m[1], m[2], m[3], last] : parts;
+};
+
 /** The back row of a domain page: the element's own prefix when the page was opened from an energy, else the frame
  *  of the domains, then the domain in capitals. */
 export const domainBack = (prefix, domain) => (prefix != null ? [prefix, domain.toUpperCase()] : nodes(frame('code.DepthViews.domain_frames', 'back'), { DOMAIN: domain.toUpperCase() }));

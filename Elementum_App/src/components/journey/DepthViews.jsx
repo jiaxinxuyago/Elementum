@@ -304,7 +304,7 @@ function DomainReadingCards({ v, positions, age, hourUnknown, tier, onUpgrade, o
         <div className="dp-step"><span className="dp-stepey">How you are</span>
           {v.how ? <p className="elpos-domread dp-text">{v.how}</p> : null}
           {v.pattern ? <p className="elpos-domread dp-text">{v.pattern.text}</p> : null}</div>
-        {seatBlocks.length > 0 && <span className="dp-stepey dp-stephead">{nodes(frame('code.DepthViews.seatHead', seatCount === 1 ? 'one' : 'many'), { number: seatCount === 1 ? undefined : NUMW[seatCount].toLowerCase(), domain: v.domain })}</span>}
+        {seatBlocks.length > 0 && <span className="dp-stepey dp-stephead">{seatHeadParts(seatCount === 1 ? 'one' : 'many', { number: seatCount === 1 ? undefined : NUMW[seatCount].toLowerCase(), domain: v.domain })}</span>}
         {v.blocks.length > 0 && (
           <div className="cardstock dp-seats">
             {v.blocks.filter((b) => !(b.kind === 'gap' && b.decInGate && adv)).map((b, i) => (b.kind === 'gap'
@@ -629,4 +629,4 @@ export function BlueprintPage({ B, tier, onUpgrade, seek, ease, Use, art = null,
     </>
   );
 }
-import { GATE_KEYS, gateWord, codexDoorLabel, claimParts, nodes, frame, cueWord, withTail, unit } from './journeyWords.js';
+import { GATE_KEYS, gateWord, codexDoorLabel, claimParts, nodes, frame, cueWord, withTail, unit, seatHeadParts } from './journeyWords.js';
