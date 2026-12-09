@@ -15,11 +15,16 @@
 //                            decade's character matches a seat's
 // Ages come from the gates (Year to 15, Month 16–34, Day 35–47, Hour 48
 // on); calendar years from the decades. Authored text carries neither:
-// the labels built here do (Q8). Pure: content is passed in, so the same
-// function feeds the app, the audit kit and the review pages.
+// the labels built here do (Q8). Pure: the same function feeds the app,
+// the audit kit and the review pages.
+// B26 (9 December 2026): the words are read from the one content file
+// (stationUnits.js, by station key), not from the content a caller passes.
+// The `content` argument stays for the callers and is not read.
 // ===================================================================
 
 import { SLOT_RANK, CHAPTERS, GATES, DOMAIN_TAXONOMY } from '../../content/positions.js';
+import { unit as words } from '../../content/readingContentLoader.js';
+import { stationWords, seatDomain } from './stationUnits.js';
 import { TG_PERSONA } from '../../content/index.js';
 import { TG_PATTERNS } from '../../content/tgPatterns.js';
 import { periodOf } from '../../engine/almanac/index.js';
@@ -42,13 +47,16 @@ export const MINOR_AGE = 16; export const ADULT_DOMAINS = new Set(['Career', 'We
 export const childhoodDecade = (l, d) => ['Career', 'Wealth', 'Love'].includes(d) && (l.startAge + (l.endAge ?? l.startAge + 9)) / 2 < 16;
 export const GATE_ORDER = ['year', 'month', 'day', 'hour'];
 export const GATE_START = { year: 0, month: 16, day: 35, hour: 48 };
-export const GATE_SPAN = { year: 'birth to 15', month: '16 to 34', day: '35 to 47', hour: '48 on' };
+export const GATE_SPAN = Object.fromEntries(GATE_ORDER.map((g) => [g, words('code.positions.GATES', g, 'age_span')]));
 // the god's three ruling domains (REA_02 §5e, owner 2026-10-15) — mirrors k2.js GOD_RULING_DOMAINS
 export const RULING = { 比肩: ['Family', 'Growth', 'Social'], 劫财: ['Wealth', 'Social', 'Career'], 食神: ['Health', 'Family', 'Career'], 伤官: ['Mind', 'Career', 'Social'], 偏财: ['Wealth', 'Family', 'Social'], 正财: ['Wealth', 'Family', 'Career'], 七杀: ['Career', 'Health', 'Growth'], 正官: ['Family', 'Social', 'Career'], 偏印: ['Mind', 'Growth', 'Career'], 正印: ['Family', 'Mind', 'Health'] };
 // the domains an Hour Gate seat can rule (both hour slots, all ten gods) — the closed-hour note shows only on these
 const HOUR_DOMAINS = new Set(['Family', 'Growth', 'Health', 'Mind', 'Wealth', 'Career', 'Social']);
-const OWN = { Wealth: 'your money', Family: 'your family', Career: 'your work', Social: 'your social life', Mind: 'your mind', Growth: 'your growth', Health: 'your body', Love: 'your love life' };
+const OWN = Object.fromEntries(['Wealth', 'Family', 'Career', 'Social', 'Mind', 'Growth', 'Health', 'Love'].map((d) => [d, words('code.domainsResolve.OWN', d)]));
+// a line of tpl_domains by its key
+const tpl = (key) => stationWords(`TEMPLATED tpl_domains · ${key}`);
 
+const NONE = '-';
 const gateIdx = (age) => (age < 16 ? 0 : age < 35 ? 1 : age < 48 ? 2 : 3);
 const persona = (god) => TG_PERSONA[god] || god;
 const bare = (p) => p.replace(/^The /, '');
@@ -83,7 +91,7 @@ export function decadePole(el, roles, condition) {
 /**
  * @param chart      the engine chart (pillars, luckPillars, currentFlowYear)
  * @param positions  resolvePositions(chart, hourUnknown)
- * @param content    { seats, decades, gaps, patterns, unruled } (station shape)
+ * @param content    not read since B26 (the words come from the content file)
  * @param opts       { hourUnknown, roles: {wood:'catalyst'|...}, condition, year }
  */
 export function resolveDomains(chart, positions, content, opts = {}) {
@@ -94,8 +102,7 @@ export function resolveDomains(chart, positions, content, opts = {}) {
   const pctx = rulesV2 ? pairingContext(chart, positions, { structure: structureOf(chart, { strength: ruleStrength(chart), hourUnknown }).key }) : null;
   const cur = gateIdx(age);
   const yearAt = (a) => (birthYear == null ? null : birthYear + a);
-  const S = content?.seats || {}; const D = content?.decades || {};
-  const unit = (p, d) => S[p.id]?.domains?.[d] || null;
+  const unit = (p, d) => seatDomain(p.id, d);
   const present = new Set(positions.map((p) => p.god));
   const luck = (chart?.luckPillars || []).map((l) => ({ god: l.stemTenGod?.zh, el: String(l.element || '').toLowerCase(), startAge: l.startAge, endAge: l.endAge ?? l.startAge + 9, startYear: l.startYear, endYear: l.endYear ?? l.startYear + 9 }));
 
@@ -106,7 +113,7 @@ export function resolveDomains(chart, positions, content, opts = {}) {
     const opened = seats.filter((p) => p.gateKey === 'day' || GATE_START[p.gateKey] <= age);
     // no seat in a gate the reader has reached: How you are waits on the decades (R9 A), the seats show as coming
     // (it switches on with the domain's waiting line; until that is written, the highest seat stands in as before)
-    const waiting = !opened.length && seats.length > 0 && !!content?.waiting?.[d];
+    const waiting = !opened.length && seats.length > 0 && !!tpl(`domain_waiting.${d}`);
     const lead = [...(opened.length || waiting ? opened : seats)].sort((a, b) => SLOT_RANK[a.slot] - SLOT_RANK[b.slot])[0] || null;
     const leadU = lead ? unit(lead, d) : null;
 
@@ -118,12 +125,12 @@ export function resolveDomains(chart, positions, content, opts = {}) {
       if (!a.some((g) => present.has(g)) || !b.some((g) => present.has(g))) continue;
       if (pctx && !pairingHolds(tp.key, pctx)) continue; // the classical condition (R2 A)
       const fused = ['year', 'month', 'hour'].some((gk) => { const at = positions.filter((x) => x.gateKey === gk); return at.some((x) => a.includes(x.god)) && at.some((x) => b.includes(x.god)); });
-      const pc = content?.patterns?.[tp.key];
-      const body = pc?.readings?.[d] || pc?.reading;
-      if (body) pattern = { key: tp.key, src: `TG_PATTERN ${tp.key} · domain_lines.${d}${fused && pc.fused_line ? ' + fused_line' : ''}`, text: fused && pc.fused_line ? `${body} ${pc.fused_line}` : body };
+      const body = stationWords(`TG_PATTERN ${tp.key} · domain_lines.${d}`);
+      const fusedLine = fused ? stationWords(`TG_PATTERN ${tp.key} · fused_line`) : null;
+      if (body) pattern = { key: tp.key, src: `TG_PATTERN ${tp.key} · domain_lines.${d}${fusedLine ? ' + fused_line' : ''}`, text: fusedLine ? `${body} ${fusedLine}` : body };
       break;
     }
-    const how = lead ? (leadU?.recognition || null) : waiting ? (content?.waiting?.[d] || content?.unruled?.[d] || null) : (content?.unruled?.[d] || null);
+    const how = lead ? (leadU?.recognition || null) : waiting ? (tpl(`domain_waiting.${d}`) || tpl(`domain_unruled.${d}`) || null) : (tpl(`domain_unruled.${d}`) || null);
     const howSrc = lead ? `POSITION ${lead.id} · domain_climb.${d}.recognition` : `TEMPLATED tpl_domains · ${waiting ? 'domain_waiting' : 'domain_unruled'}.${d}`;
 
     // decades that rule this domain
@@ -132,7 +139,7 @@ export function resolveDomains(chart, positions, content, opts = {}) {
     const lastPast = ruling.filter((l) => l.endAge < age && l.startAge >= DEC_MIN).slice(-1)[0] || null;
     const nowDec = ruling.find((l) => l.startAge <= age && age <= l.endAge) || null;
     const coming = ruling.filter((l) => l.startAge > age && l.startAge <= DEC_MAX).slice(0, 2);
-    const decText = (l, tense) => D[l.god]?.[d]?.[l.pole]?.[tense] || null;
+    const decText = (l, tense) => stationWords(`GOD ${GOD_ID[l.god]} · decade_lines.${d}.${l.pole}.${tense}`) || null;
     const seatGods = new Set(seats.map((p) => p.god));
 
     // step 2
@@ -151,7 +158,7 @@ export function resolveDomains(chart, positions, content, opts = {}) {
     const curGate = GATE_ORDER[cur];
     const decInGate = ruling.some((l) => l.startAge <= age && l.endAge >= GATE_START[curGate]);
     if (cur > 0 && seats.length && !decInGate && !seats.some((p) => p.gateKey === curGate) && !(curGate === 'hour' && hourUnknown)) {
-      const g = content?.gaps?.[d]?.[curGate];
+      const g = tpl(`domain_gaps.${d}.${curGate}`);
       if (g) past.push({ kind: 'gap', src: `TEMPLATED tpl_domains · domain_gaps.${d}.${curGate}`, order: GATE_START[curGate], label: `${CHAPTERS[curGate]} · ${GATE_START[curGate]} to now · no ${d} seat`, text: g });
     }
     past.sort((a, b) => a.order - b.order);
@@ -180,17 +187,18 @@ export function resolveDomains(chart, positions, content, opts = {}) {
     // the notes in plain words, no gate or seat inside a sentence (re-audit MINOR, owner AU-1 to AU-16 A, 2026-11-29)
     // re-score rule 6, person first (owner 2026-12-02; RD-003): the notes are station keys (tpl_domains domain_note.*), one
     // ahead line per domain for both conditions and a Love line under and from 35; today's text where a key is missing
-    const N = content?.notes || {};
-    const aheadNote = (fallback) => N.ahead?.[d] || fallback;
-    if (!laterSeat && seats.length && age < 48 && !(hourUnknown && HOUR_DOMAINS.has(d))) notes.push(aheadNote(`Nothing in your later chapters rules ${OWN[d]}, so your decades set its course from here.`));
-    if (d === 'Love') notes.push(N.love?.[age < 35 ? 'before35' : 'from35'] || (age < 35 ? 'Love has no decade of its own, and you read it from your Home Chapter alone.' : 'Love has no decade of its own, and the pattern of your Home Chapter is the one your love life keeps.'));
-    else if (!future.length && !notes.length && seats.length) notes.push(aheadNote(age >= 48 ? `All four of your chapters have opened, so ${OWN[d]} moves with your decades from here.` : `Nothing in your later chapters rules ${OWN[d]}, so your decades set its course from here.`));
-    if (hourUnknown && HOUR_DOMAINS.has(d)) notes.push(seats.length ? 'Your Late Chapter opens once you add your birth hour.' : `Your Late Chapter, and what it holds for ${OWN[d]}, opens once you add your birth hour.`);
+    // the note the code built before the keys (code.domainsResolve.notes, a station key since B26 S3)
+    const built = (form) => words('code.domainsResolve.notes', 'one', form, NONE, { values: { own: OWN[d] } });
+    const aheadNote = (form) => tpl(`domain_note.ahead.${d}`) || built(form);
+    if (!laterSeat && seats.length && age < 48 && !(hourUnknown && HOUR_DOMAINS.has(d))) notes.push(aheadNote('later_none'));
+    if (d === 'Love') notes.push(tpl(`domain_note.love.${age < 35 ? 'before35' : 'from35'}`) || built(age < 35 ? 'love_before35' : 'love_from35'));
+    else if (!future.length && !notes.length && seats.length) notes.push(aheadNote(age >= 48 ? 'all_open' : 'later_none'));
+    if (hourUnknown && HOUR_DOMAINS.has(d)) notes.push(built(seats.length ? 'hour_with_seats' : 'hour_no_seat'));
 
     const gates = [...new Set(seats.map((p) => GATES[p.gateKey].replace(' Gate', '')))];
     return {
       domain: d, seats, lead, empty: !seats.length,
-      headline: leadU?.headline || (waiting ? content?.waitingHeadline?.[d] || null : seats.length ? null : content?.unruledHeadline?.[d] || null),
+      headline: leadU?.headline || (waiting ? tpl(`domain_waiting_headline.${d}`) || null : seats.length ? null : tpl(`domain_unruled_headline.${d}`) || null),
       count: seats.length ? `${seats.length} seat${seats.length > 1 ? 's' : ''} · ${gates.join(', ')}` : 'No seat · read from your decades',
       how, howSrc, headlineSrc: lead ? `POSITION ${lead.id} · domain_climb.${d}.headline` : `TEMPLATED tpl_domains · ${waiting ? 'domain_waiting_headline' : 'domain_unruled_headline'}.${d}`, pattern, past, future, notes,
     };

@@ -10,35 +10,35 @@
 // the ground underneath, where it lands (the eight-domain board, then the
 // gate's domain and the two weightiest), working with it (the chapter the
 // reader is in), its decades as energies, and the years from this one on.
-// Units come from content/depthChaptersEnergy.js (the station's tpl_chapters),
-// then content/almanac.js (the shared ground lines); a unit not yet written
-// gets a plain draft line flagged `draft` (B3).
+// Units come from the one content file by their station key (stationUnits.js): the station's tpl_chapters, then
+// Your Almanac's shared ground and year lines. A unit not yet written gets a plain draft line flagged `draft` (B3).
+// B26 (9 December 2026): the labels and words typed here before are read from the content file too. The keys stay.
 // ===================================================================
 
-import { ENERGY_CHAPTER_UNITS as CHAPTER_UNITS } from '../../content/depthChaptersEnergy.js';
-import { ALMANAC_UNITS } from '../../content/almanac.js';
+import { unit as words } from '../../content/readingContentLoader.js';
+import { stationWords } from './stationUnits.js';
 import { STEM_ELEM, HIDDEN_STEMS, getTenGod } from '../../engine/index.js';
 import { flowYears, arrivingStars } from '../../engine/depth/index.js';
 import { almanacContext, energyMix, liftOf, groundRelation, energyState, periodOf, DOMAINS, RULING, GATE_DOMAIN } from '../../engine/almanac/index.js';
 import { readerAge, GATE_ORDER, GATE_START, GATE_SPAN, DEC_MIN, DEC_MAX, MINOR_AGE, ADULT_DOMAINS, ROMANCE_GUESTS } from './domainsResolve.js';
 
 
-const CHAPTER = { year: 'Early Chapter', month: 'Rising Chapter', day: 'Home Chapter', hour: 'Late Chapter' };
-const GATE_NAME = { year: 'Year Gate', month: 'Month Gate', day: 'Day Gate', hour: 'Hour Gate' };
-const FN_OF_FAMILY = { self: 'Body', seal: 'Mind', output: 'Expression', wealth: 'Action', officer: 'Order' };
-const FN_WORD = { Body: 'your own energy', Mind: 'thinking and support', Expression: 'your voice and what you make', Action: 'reach and resources', Order: 'structure and pressure' };
-const LIFT_WORD = ['Weighs on you', 'Leans against you', 'Even', 'Leans with you', 'Lifts you'];
+const gateWords = (form) => Object.fromEntries(GATE_ORDER.map((g) => [g, words('code.positions.GATES', g, form)])); const CHAPTER = gateWords('chapter_short');
+const GATE_NAME = gateWords('name'); const NONE = '-'; const fnLabel = (k) => words('code.k2.K2_FUNCTIONS', k);
+const FN_OF_FAMILY = { self: fnLabel('body'), seal: fnLabel('mind'), output: fnLabel('expression'), wealth: fnLabel('action'), officer: fnLabel('order') };
+const FN_WORD = Object.fromEntries(['body', 'mind', 'expression', 'action', 'order'].map((k) => [fnLabel(k), words('code.chaptersResolve.FN_WORD', k)]));
+const LIFT_WORD = ['Weighs on you', 'Leans against you', 'Even', 'Leans with you', 'Lifts you'].map((step) => words('code.almanacResolve.LIFT_WORD', step)); // the five steps are keyed by their own words
 const BOND_KIND = { 六合: 'bind', 六冲: 'clash', 刑: 'punish', 六害: 'harm', 半合: 'frame', 三合: 'frame', 自刑: 'repeat' };
 const BOND_PRI = { 六冲: 5, 刑: 4, 六害: 3, 六合: 2, 半合: 2, 三合: 2, 自刑: 1 };
 const GATE_RANK = { month: 4, day: 3, hour: 2, year: 1 };
-const LAND_VERB = { clash: 'Strikes', punish: 'Grinds against', harm: 'Wears at', bind: 'Ties into', frame: 'Joins', repeat: 'Repeats' };
+const LAND_VERB = Object.fromEntries(['clash', 'punish', 'harm', 'bind', 'frame', 'repeat'].map((k) => [k, words('code.chaptersResolve.LAND_VERB', k)]));
 const gateOfAge = (a) => (a < 16 ? 'year' : a < 35 ? 'month' : a < 48 ? 'day' : 'hour');
 const an = (w) => (/^[AEIOU]/.test(w) ? 'an' : 'a');
 
 /** A unit by key (or the first written of several keys): the text with the elements filled in, or the draft line standing in for it. */
 function unit(keys, draft, fill = {}) {
-  const list = [].concat(keys); const key = list.find((k) => (CHAPTER_UNITS[k] ?? ALMANAC_UNITS[k]) != null) || list[0];
-  const raw = CHAPTER_UNITS[key] ?? ALMANAC_UNITS[key];
+  const list = [].concat(keys); const key = list.find((k) => stationWords(k) != null) || list[0];
+  const raw = stationWords(key);
   const put = (t) => String(t).replace(/\{el\}/g, fill.el || '').replace(/\{e\}/g, fill.el || '').replace(/\{g\}/g, fill.g || '');
   return raw != null ? { key, text: put(raw), draft: false } : { key, text: put(draft), draft: true };
 }
@@ -102,7 +102,7 @@ export function resolveEnergyChapters(chart, positions, opts = {}) {
     const t = age < GATE_START[g] ? 'coming' : gateOfAge(age) === g ? 'now' : 'lived';
     const closed = ctx.hourUnknown && g === 'hour';
     const p = chart.pillars[g];
-    const base = { key: g, name: `The ${CHAPTER[g]}`, short: CHAPTER[g], span: GATE_SPAN[g], status: t, closed, fromYear: birthYear == null ? null : birthYear + GATE_START[g], seats: positions.filter((x) => x.gateKey === g) };
+    const base = { key: g, name: words('code.positions.GATES', g, 'chapter'), short: CHAPTER[g], span: GATE_SPAN[g], status: t, closed, fromYear: birthYear == null ? null : birthYear + GATE_START[g], seats: positions.filter((x) => x.gateKey === g) };
     const e = closed ? null : readEnergy(ctx, g === 'day' ? null : p.stem, p.branch, g);
     const fill = e ? { el: e.el, g: e.ground?.el } : {};
     let lines = [];
@@ -129,13 +129,13 @@ export function resolveEnergyChapters(chart, positions, opts = {}) {
       // a lived decade that began at 11 to 15 reads its own teen line where one is written (LC-3 A, 2026-12-03); it then
       // takes no a or b from the lived lines. A reader under sixteen reads the child line for the decade they are in (P-3 A).
       const teenK = dt === 'lived' && !early && l.startAge >= 11 && l.startAge < MINOR_AGE ? `ENERGY ${l.fn.toLowerCase()} · decade.${l.dir}.teen.a` : null;
-      const teen = teenK && CHAPTER_UNITS[teenK] != null;
+      const teen = teenK && stationWords(teenK) != null;
       if (dt !== 'now' && !teen) { const vk = keys[0]; variants[vk] = (variants[vk] || 0) + 1; const v = variants[vk] === 1 ? 'a' : 'b'; keys = keys.map((k) => `${k}.${v}`); }
       if (teen) keys = [teenK];
       if (dt === 'now' && minor) keys = [`ENERGY ${l.fn.toLowerCase()} · decade.${l.dir}.early.now`, ...keys];
       const d = { el: l.el, fn: l.fn, dir: l.dir, lift: l.lift, startAge: l.startAge, startYear: l.startYear, endYear: l.endYear, tense: dt,
         // ages, not calendar years: the decade turns near a birthday, so a year span would end before the reader leaves it (re-audit)
-        label: `${dt === 'now' ? 'Now · ' : ''}${an(l.el).replace(/^a/, dt === 'now' ? 'a' : 'A')} ${l.el} decade · ages ${l.startAge} to ${l.endAge} · from ${l.startYear}`,
+        label: words('code.chaptersResolve.decade_label', 'one', dt === 'now' ? 'now' : 'line', NONE, { values: { an: an(l.el), An: an(l.el).replace(/^a/, 'A'), el: l.el, start_age: l.startAge, end_age: l.endAge, start_year: l.startYear } }),
         ...unit(keys, dDecade(l, early ? 'early' : dt), { el: l.el, g: l.ground?.el }) };
       if (dt === 'now') {
         d.groundEl = l.ground?.el;
@@ -160,7 +160,7 @@ export function resolveEnergyChapters(chart, positions, opts = {}) {
       const brings = first ? luck.find((l) => l.el === first && decTense(l) !== 'lived') : null;
       out.manual = { ...unit(`ENERGY ${e.fn.toLowerCase()} · chapter_manual.${e.dir}`, `This chapter works for you when its ${e.fn} is put to use, and you feel the difference.`, fill),
         seek: seekEls.slice(0, 2).map((el) => ({ el, fn: ctx.fn[el] })),
-        brings: first ? (brings ? (decTense(brings) === 'now' ? `${first} is in the decade you are in now` : `${first} arrives with your decade from ${brings.startYear}`) : `No decade of yours brings ${first}`) : null };
+        brings: first ? words('code.chaptersResolve.brings', 'one', brings ? (decTense(brings) === 'now' ? 'now' : 'coming') : 'none', NONE, { values: { el: first, year: brings?.startYear } }) : null };
     }
     return out;
   });
@@ -168,7 +168,7 @@ export function resolveEnergyChapters(chart, positions, opts = {}) {
   // (2026-12-04, Q1-001): the uses are counted in page order (each chapter, then its current decade, then the later
   // chapters), and a third use reads its .c line where one is written; otherwise the base line, as before
   { const seen = {}; const nth = (u, fill) => { if (!u || u.draft) return u; const n = (seen[u.key] = (seen[u.key] || 0) + 1); const v = n === 2 ? 'b' : n === 3 ? 'c' : null;
-      return v && CHAPTER_UNITS[`${u.key}.${v}`] != null ? unit(`${u.key}.${v}`, '', fill) : u; };
+      return v && stationWords(`${u.key}.${v}`) != null ? unit(`${u.key}.${v}`, '', fill) : u; };
     for (const c of chapters) {
       if (c.groundU) c.groundU = nth(c.groundU, { el: c.energy.el, g: c.energy.ground.el });
       for (const d of c.decades) if (d.ground) d.ground = nth(d.ground, { el: d.el, g: d.groundEl });
@@ -190,11 +190,11 @@ export function resolveEnergyChapters(chart, positions, opts = {}) {
     // the landing follows the reader's age today (P-3 is about what a reader under 16 sees; Life Chapters re-score R4-001,
     // R2-002, R3-002): a reader under 16 reads the child line for every year ahead, and no landing where none is written
     const earlyK = minor && b0 ? `TEMPLATED tpl_almanac · land.year.${BOND_KIND[b0.type]}.${b0.g}.early` : null;
-    const b = minor ? (earlyK && CHAPTER_UNITS[earlyK] != null ? b0 : null) : b0;
+    const b = minor ? (earlyK && stationWords(earlyK) != null ? b0 : null) : b0;
     const kind = b ? BOND_KIND[b.type] : null;
     let landU = !b ? null : minor ? unit(earlyK, '') : unit([...(age + (y.year - yearNow) >= LATE_AGE && (b.g === 'year' || b.g === 'month') ? [`TEMPLATED tpl_almanac · land.year.${kind}.${b.g}.late`] : []), `TEMPLATED tpl_almanac · land.year.${kind}.${b.g}`], `This year reaches your ${GATE_NAME[b.g]}, and you feel it there.`);
     // LC-2 A (2026-12-03): the second year card that reads one landing key reads its .b line where one is written
-    if (landU && !landU.draft) { landSeen[landU.key] = (landSeen[landU.key] || 0) + 1; if (landSeen[landU.key] === 2 && CHAPTER_UNITS[`${landU.key}.b`] != null) landU = unit(`${landU.key}.b`, ''); }
+    if (landU && !landU.draft) { landSeen[landU.key] = (landSeen[landU.key] || 0) + 1; if (landSeen[landU.key] === 2 && stationWords(`${landU.key}.b`) != null) landU = unit(`${landU.key}.b`, ''); }
     return {
       year: y.year, el: e.el, fn: e.fn, dir: e.dir, state: stateOf(e), lift: e.lift, status: y.year === yearNow ? 'now' : 'coming',
       newDecade: nextDec && y.year === nextDec.startYear ? nextDec.el : null,
@@ -207,7 +207,8 @@ export function resolveEnergyChapters(chart, positions, opts = {}) {
   const lived = cur ? Array.from({ length: Math.max(0, yearNow - cur.startYear) }, (_, i) => { const yr = cur.startYear + i; const HS = '甲乙丙丁戊己庚辛壬癸'; const EB = '子丑寅卯辰巳午未申酉戌亥'; const st = HS[(((yr - 4) % 10) + 10) % 10]; return { year: yr, el: STEM_ELEM[st], step: liftOf(ctx, energyMix(st, EB[(((yr - 4) % 12) + 12) % 12])).step }; }) : [];
 
   const chNow = chapters.find((c) => c.key === gateNow);
-  const claim = `You are in your ${CHAPTER[gateNow]}${chNow?.energy ? `, carrying ${chNow.energy.el}` : ''}${cur ? `, in ${an(cur.el)} ${cur.el} decade` : ''}.`;
+  // the claim: the chapter, then the energy it carries and the decade, each where the reader has one
+  const claim = words('code.chaptersResolve.claim', 'one', chNow?.energy ? (cur ? 'carrying_decade' : 'carrying') : cur ? 'decade' : 'plain', NONE, { values: { chapter: CHAPTER[gateNow], el: chNow?.energy?.el, an: cur ? an(cur.el) : null, decade_el: cur?.el } });
   return {
     energy: true, age, birthYear, nowYear, gateNow,
     claim: { key: 'TEMPLATED tpl_chapters · claim', text: claim, draft: false },
