@@ -37,7 +37,7 @@ The content file: 8,728 units of 283 variables (main 8,710 of 282). Changed 0, r
 3. Text and pixels: see "Screens" below.
 4. Engine goldens (in `npm run check`): `qa-engine-regression`, `qa-depth-golden`, `qa-almanac-golden`, `qa-heluo`, `qa-year-coverage` pass. `npm run datamap:engine -- --quick` passes.
 5. Planted break: see "Screens" below.
-6. Gates on the head `ad3d16be` (`npm-check.log`): eslint 0 errors and 91 warnings, `npm run check` exit 0 and the tree clean after it, the four map steps (the second run wrote 0, `--check` exit 0, no recount warning), `build-reading-content.mjs --check` current, the md check, the lock check (960 words as moved), `npm run build` exit 0. Live dist: 0 files hold DevBar, data-devbar or dataVarMap (`dist-and-sizes.out.txt`).
+6. Gates on the head `ad3d16be` (`npm-check.log`): eslint 0 errors and 91 warnings, `npm run check` exit 0 and the tree clean after it, the four map steps (the second run wrote 0, `--check` exit 0, no recount warning), `build-reading-content.mjs --check` current, the md check, the lock check (960 words as moved), the live and dev builds of the head exit 0 (`npm run build` itself ran on part 4, exit 0). Live dist: 0 files hold DevBar, data-devbar or dataVarMap (`dist-and-sizes.out.txt`).
 
 ## Screens (tools/qa-words-same.mjs of 29903c08, the four Almanac routes app-today, app-day, app-month, app-year, three tiers)
 
@@ -74,7 +74,7 @@ Not walked: the control on the dev build (C_dev), the head's live build on the 2
 | | Base (29903c08) | G3 |
 |---|---|---|
 | Start-up load, live | 802.71 KB raw, 240.08 KB gzip | 802.86 KB raw, 240.12 KB gzip |
-| Start-up load, dev | 803.38 KB raw, 240.32 KB gzip | 803.52 KB raw, 240.37 KB gzip |
+| Start-up load, dev | 803.38 KB raw, 240.32 KB gzip | 803.52 KB raw, 240.38 KB gzip |
 | Chunk `reading-content` | not loaded by any screen | 1,427.77 KB raw (1,462,033 bytes), 404.59 KB gzip |
 | Chunk `content` (old modules) | 1,260.01 KB raw | 1,260.01 KB raw (the same file) |
 

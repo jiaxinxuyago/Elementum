@@ -1,12 +1,9 @@
-live dist of the final head (b16c6a7e), markers of dev tooling:
+live dist of the head (ad3d16be), markers of dev tooling:
   DevBar: 0 files
   data-devbar: 0 files
   dataVarMap: 0 files
 files: base live 334, batch live 336
 same name and bytes: 306
-only in batch (new names):
-28
-
 == sizes dist_base_live
 start-up load (index.html, its scripts, modulepreloads, stylesheets and their static imports): 6 files, 802.71 KB raw, 240.08 KB gzip
     assets/engine-DIDbJtVB.js 58.24 KB (26.55 KB gzip)
@@ -21,7 +18,7 @@ content chunk content-o4s3FYcx.js: 30.43 KB raw, 12.13 KB gzip
 == sizes dist_b2_live
 start-up load (index.html, its scripts, modulepreloads, stylesheets and their static imports): 6 files, 802.86 KB raw, 240.12 KB gzip
     assets/engine-DIDbJtVB.js 58.24 KB (26.55 KB gzip)
-    assets/index-DWmzMBQB.js 689.71 KB (202.19 KB gzip)
+    assets/index-D44RWpW1.js 689.71 KB (202.19 KB gzip)
     assets/index-DYcoDnC9.css 53.37 KB (10.39 KB gzip)
     assets/rolldown-runtime-BYbx6iT9.js 0.81 KB (0.46 KB gzip)
     assets/tokens-BJCox1Nd.js 0.60 KB (0.40 KB gzip)
@@ -42,9 +39,9 @@ content chunk content-CcZX4Nga.js: 30.43 KB raw, 12.13 KB gzip
 content chunk content-CtxU0xxu.js: 1260.01 KB raw, 356.07 KB gzip
 ✓ the start-up load names no reading-content chunk
 == sizes dist_b2_dev
-start-up load (index.html, its scripts, modulepreloads, stylesheets and their static imports): 6 files, 803.52 KB raw, 240.37 KB gzip
+start-up load (index.html, its scripts, modulepreloads, stylesheets and their static imports): 6 files, 803.52 KB raw, 240.38 KB gzip
     assets/engine--08qaU5L.js 58.26 KB (26.56 KB gzip)
-    assets/index-CEpXeluU.js 690.35 KB (202.43 KB gzip)
+    assets/index-BC7iL40U.js 690.35 KB (202.44 KB gzip)
     assets/index-DYcoDnC9.css 53.37 KB (10.39 KB gzip)
     assets/rolldown-runtime-BYbx6iT9.js 0.81 KB (0.46 KB gzip)
     assets/tokens-BJCox1Nd.js 0.60 KB (0.40 KB gzip)
