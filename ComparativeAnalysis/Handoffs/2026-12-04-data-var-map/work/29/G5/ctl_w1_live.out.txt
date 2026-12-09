@@ -1,0 +1,134 @@
+A /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/W1/gate/A_live: 1631 screens, dist digest 640965071eef, capture logic 6, tool 2ea77e41, "gate A: main (dist_m2_live, byte for byte origin/main) live build, c08 three tiers"
+B /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/W1/gate/B_live: 1632 screens, dist digest e4d307703a26, capture logic 6, tool 2ea77e41, "gate B: the stack 6416a8e6 live build, c08 three tiers"
+text: 1631 screens in both, 1627 the same byte for byte, 4 differ; 0 only in A, 1 only in B
+  text differs:
+    c08|free|step1|button:next#0: A "u carry\nfrom those who came before.”\n\n1980\n1979\n1978\n1977\n1976\n1975\n1974\n1973\n19" B "u carry\nfrom those who came before.”\n\n1979\n1978\n1977\n1976\n1975\n1974\n1973\n1972\n19"
+    c08|seeker|app-month|: A " on you, and someone younger pulls away\n1 of 6 · 1 min\nRead it all as one page\nW" B " on you, and someone younger pulls away\nWHAT THE MONTH CARRIES\nMetal\nORDER · YOU"
+    c08|seeker|compat-friends|button:next#0: A "hey carry\nfrom those who came before.”\n\n1999\n1998\n1997\n1996\n1995\n1994\n1993\n1992\n" B "hey carry\nfrom those who came before.”\n\n2000\n1999\n1998\n1997\n1996\n1995\n1994\n1993\n"
+    c08|seeker|compat-friends|button:previous#0: A " carry\nfrom those who came before.”\n\n2001\n2000\n1999\n1998\n1997\n1996\n1995\n1994\n199" B " carry\nfrom those who came before.”\n\n2000\n1999\n1998\n1997\n1996\n1995\n1994\n1993\n199"
+  only in B:
+    c08|seeker|app-month|div:What the month carriesMetal Order · you release itWater unde#0 > next: A has no such screen B "ing\naria-label=compat\naria-label=profile"
+pixels (read, not gated: work/28/MERGE.md): 1631 screenshots compared, 1351 the same file, 192 more with no pixel over the threshold, 88 with pixels that differ
+  screenshots that differ, the largest first:
+    c08|seeker|app-month|: 71006 pixels differ (21.57% of the frame), box x 18 to 371, y 207 to 767 (354 by 561)
+    c08|free|welcome|button:Have an account?Sign in#0 > button:Sign in#0: 1579 pixels differ (0.48% of the frame), box x 99 to 290, y 559 to 625 (192 by 67)
+    c08|free|step1|button:next#0: 824 pixels differ (0.25% of the frame), box x 170 to 219, y 497 to 601 (50 by 105)
+    c08|free|app-daymaster|button:ModeOrderMetal 64%#0 > button:ArchetypeThe Oak#0: 706 pixels differ (0.21% of the frame), box x 79 to 341, y 327 to 469 (263 by 143)
+    c08|advisor|app-today|button:Open 11 Dec#0: 517 pixels differ (0.16% of the frame), box x 55 to 312, y 111 to 552 (258 by 442)
+    c08|seeker|app-today|button:Open 12 Dec#0: 517 pixels differ (0.16% of the frame), box x 55 to 312, y 111 to 552 (258 by 442)
+    c08|seeker|app-today|button:Open 9 Dec#0: 517 pixels differ (0.16% of the frame), box x 55 to 312, y 111 to 552 (258 by 442)
+    c08|advisor|app-reading|button:ArchetypeThe Oak#0 > button:Back to Your reading#0: 489 pixels differ (0.15% of the frame), box x 38 to 360, y 144 to 708 (323 by 565)
+    c08|free|app-daymaster|div:What does my chart ask for?ReleaseGrowNeed#0: 489 pixels differ (0.15% of the frame), box x 38 to 360, y 144 to 708 (323 by 565)
+    c08|seeker|app-daymaster|button:ArchetypeThe Oak#0 > button:Back to Your reading#0: 489 pixels differ (0.15% of the frame), box x 38 to 360, y 144 to 708 (323 by 565)
+    c08|free|app-reading|button:By amount#0: 484 pixels differ (0.15% of the frame), box x 38 to 360, y 144 to 708 (323 by 565)
+    c08|advisor|app-daymaster|button:ModeOrderMetal 64%#0 > button:NeedsWaterMind 22%#0: 440 pixels differ (0.13% of the frame), box x 100 to 360, y 145 to 738 (261 by 594)
+    c08|free|app-daymaster|button:ModeOrderMetal 64%#0 > button:NeedsWaterMind 22%#0: 440 pixels differ (0.13% of the frame), box x 100 to 360, y 145 to 738 (261 by 594)
+    c08|free|app-daymaster|button:NeedsWaterMind 22%#0 > button:By amount#0: 440 pixels differ (0.13% of the frame), box x 100 to 360, y 145 to 738 (261 by 594)
+    c08|seeker|app-daymaster|button:NeedsWaterMind 22%#0 > button:Water, 22 percent, catalyst, and its relation with your core#0: 440 pixels differ (0.13% of the frame), box x 100 to 360, y 145 to 738 (261 by 594)
+    c08|seeker|app-reading|button:NeedsWaterMind 22%#0 > button:Water, 22 percent, catalyst, and its relation with your core#0: 440 pixels differ (0.13% of the frame), box x 100 to 360, y 145 to 738 (261 by 594)
+    c08|advisor|app-daymaster|button:Earth: open its sheet#0: 387 pixels differ (0.12% of the frame), box x 93 to 360, y 145 to 736 (268 by 592)
+    c08|free|app-daymaster|button:Earth: open its sheet#0: 387 pixels differ (0.12% of the frame), box x 93 to 360, y 145 to 736 (268 by 592)
+    c08|advisor|app-reading|button:Wood: open its sheet#0: 381 pixels differ (0.12% of the frame), box x 103 to 360, y 145 to 738 (258 by 594)
+    c08|advisor|app-daymaster|button:ModeOrderMetal 64%#0: 374 pixels differ (0.11% of the frame), box x 96 to 360, y 145 to 738 (265 by 594)
+    c08|advisor|app-reading|button:ModeOrderMetal 64%#0 > button:What they do to you#0: 374 pixels differ (0.11% of the frame), box x 96 to 360, y 145 to 738 (265 by 594)
+    c08|free|app-daymaster|button:NeedsWaterMind 22%#0 > button:ModeOrderMetal 64%#0: 374 pixels differ (0.11% of the frame), box x 96 to 360, y 145 to 738 (265 by 594)
+    c08|free|app-reading|button:ModeOrderMetal 64%#0: 374 pixels differ (0.11% of the frame), box x 96 to 360, y 145 to 738 (265 by 594)
+    c08|seeker|app-reading|button:ModeOrderMetal 64%#0 > button:By amount#0: 374 pixels differ (0.11% of the frame), box x 96 to 360, y 145 to 738 (265 by 594)
+    c08|seeker|app-year|button:Open with Advisor#0 > button:Close#0: 347 pixels differ (0.11% of the frame), box x 144 to 324, y 118 to 154 (181 by 37)
+    c08|free|app-profile|button:Sign In / Create Account#0 > button:Create account#0: 343 pixels differ (0.10% of the frame), box x 145 to 291, y 593 to 649 (147 by 57)
+    c08|free|app-reading|button:RunUnderfueled2 of 7#0 > button:Read it all as one page#0: 333 pixels differ (0.10% of the frame), box x 60 to 301, y 168 to 662 (242 by 495)
+    c08|advisor|app-daymaster|button:ArchetypeThe Oak#0 > next > next > next > next > next > next > button:Who completes your chart?#0: 278 pixels differ (0.08% of the frame), box x 28 to 206, y 222 to 642 (179 by 421)
+    c08|advisor|app-reading|button:ModeOrderMetal 64%#0 > button:Your circleOceans and Rains carry the Water you needFuelOcea#0: 278 pixels differ (0.08% of the frame), box x 28 to 206, y 222 to 642 (179 by 421)
+    c08|free|app-reading|button:ArchetypeThe Oak#0 > next > next > next > next > next > next > button:Who completes your chart?#0: 278 pixels differ (0.08% of the frame), box x 28 to 206, y 222 to 642 (179 by 421)
+    c08|seeker|app-daymaster|button:ModeOrderMetal 64%#0 > button:Your circleOceans and Rains carry the Water you needFuelOcea#0: 278 pixels differ (0.08% of the frame), box x 28 to 206, y 222 to 642 (179 by 421)
+    c08|advisor|app-month|button:Read it all as one page#0: 269 pixels differ (0.08% of the frame), box x 55 to 272, y 111 to 712 (218 by 602)
+    c08|free|app-selfreport|button:Back to Guidance#0: 246 pixels differ (0.07% of the frame), box x 34 to 269, y 151 to 506 (236 by 356)
+    c08|seeker|app-consultant|button:Back#0: 246 pixels differ (0.07% of the frame), box x 34 to 269, y 151 to 506 (236 by 356)
+    c08|seeker|app-guidance|: 246 pixels differ (0.07% of the frame), box x 34 to 269, y 151 to 506 (236 by 356)
+    c08|advisor|reveal|button:ModeOrderMetal 64%#0 > button:Earth, 2 percent, friction, and its relation with your core#0: 237 pixels differ (0.07% of the frame), box x 124 to 329, y 389 to 534 (206 by 146)
+    c08|advisor|reveal|button:RunUnderfueled2 of 7#0 > button:Read it all as one page#0: 237 pixels differ (0.07% of the frame), box x 124 to 329, y 389 to 534 (206 by 146)
+    c08|advisor|reveal|button:Share your identity card#0: 237 pixels differ (0.07% of the frame), box x 124 to 329, y 389 to 534 (206 by 146)
+    c08|free|reveal|button:ModeOrderMetal 64%#0 > button:RunUnderfueled2 of 7#0: 237 pixels differ (0.07% of the frame), box x 124 to 329, y 389 to 534 (206 by 146)
+    c08|free|reveal|button:ModeOrderMetal 64%#0 > button:What they do to you#0: 237 pixels differ (0.07% of the frame), box x 124 to 329, y 389 to 534 (206 by 146)
+    c08|free|reveal|button:Wood: open its sheet#0: 237 pixels differ (0.07% of the frame), box x 124 to 329, y 389 to 534 (206 by 146)
+    c08|free|reveal|button:Your starsFive guests sit in your chart, and a helper is on #0: 237 pixels differ (0.07% of the frame), box x 124 to 329, y 389 to 534 (206 by 146)
+    c08|free|reveal|button:Your starsFive guests sit in your chart, and a helper is on #0 > next: 237 pixels differ (0.07% of the frame), box x 124 to 329, y 389 to 534 (206 by 146)
+    c08|free|reveal|button:Your starsFive guests sit in your chart, and a helper is on #0 > next > next: 237 pixels differ (0.07% of the frame), box x 124 to 329, y 389 to 534 (206 by 146)
+    c08|free|reveal|button:Your starsFive guests sit in your chart, and a helper is on #0 > next > next > next: 237 pixels differ (0.07% of the frame), box x 124 to 329, y 389 to 534 (206 by 146)
+    c08|free|reveal|button:Your starsFive guests sit in your chart, and a helper is on #0 > next > next > next > next: 237 pixels differ (0.07% of the frame), box x 124 to 329, y 389 to 534 (206 by 146)
+    c08|free|reveal|button:Your starsFive guests sit in your chart, and a helper is on #0 > next > next > next > next > next: 237 pixels differ (0.07% of the frame), box x 124 to 329, y 389 to 534 (206 by 146)
+    c08|free|reveal|button:Your starsFive guests sit in your chart, and a helper is on #0 > next > next > next > next > next > next: 237 pixels differ (0.07% of the frame), box x 124 to 329, y 389 to 534 (206 by 146)
+    c08|free|reveal|button:Your starsFive guests sit in your chart, and a helper is on #0 > next > next > next > next > next > next > next: 237 pixels differ (0.07% of the frame), box x 124 to 329, y 389 to 534 (206 by 146)
+    c08|free|reveal|button:Your starsFive guests sit in your chart, and a helper is on #0 > next > next > next > next > next > next > next > next: 237 pixels differ (0.07% of the frame), box x 124 to 329, y 389 to 534 (206 by 146)
+    c08|free|reveal|button:Your starsFive guests sit in your chart, and a helper is on #0 > next > next > next > next > next > next > next > next > next: 237 pixels differ (0.07% of the frame), box x 124 to 329, y 389 to 534 (206 by 146)
+    c08|seeker|reveal|button:Earth: open its sheet#0: 237 pixels differ (0.07% of the frame), box x 124 to 329, y 389 to 534 (206 by 146)
+    c08|seeker|reveal|button:ModeOrderMetal 64%#0 > button:ArchetypeThe Oak#0: 237 pixels differ (0.07% of the frame), box x 124 to 329, y 389 to 534 (206 by 146)
+    c08|seeker|reveal|button:RunUnderfueled2 of 7#0 > next > next > next > next > next > next > button:Next · Your domainsFamily carries the most weight in your li#0: 237 pixels differ (0.07% of the frame), box x 124 to 329, y 389 to 534 (206 by 146)
+    c08|seeker|reveal|div:What does my chart ask for?ReleaseGrowNeed#0: 237 pixels differ (0.07% of the frame), box x 124 to 329, y 389 to 534 (206 by 146)
+    c08|advisor|app-guidance|button:AI Consultant#0: 202 pixels differ (0.06% of the frame), box x 87 to 320, y 132 to 734 (234 by 603)
+    c08|free|app-consultant|button:Context loaded, tap to view#0: 202 pixels differ (0.06% of the frame), box x 87 to 320, y 132 to 734 (234 by 603)
+    c08|advisor|app-codex|: 192 pixels differ (0.06% of the frame), box x 63 to 210, y 132 to 765 (148 by 634)
+    c08|seeker|app-codex|button:五行The Five Elements#0: 188 pixels differ (0.06% of the frame), box x 63 to 210, y 132 to 708 (148 by 577)
+    c08|seeker|app-reading|button:Your life chaptersYou are in your Late Chapter · a Water dec#0 > next > next > next > next > next: 167 pixels differ (0.05% of the frame), box x 104 to 289, y 403 to 744 (186 by 342)
+    c08|seeker|app-daymaster|button:ModeOrderMetal 64%#0 > button:Your seal: how am I running?#0: 144 pixels differ (0.04% of the frame), box x 60 to 301, y 170 to 394 (242 by 225)
+    c08|seeker|app-reading|button:ModeOrderMetal 64%#0 > button:Your seal: how am I running?#0: 144 pixels differ (0.04% of the frame), box x 60 to 301, y 170 to 394 (242 by 225)
+    c08|seeker|app-reading|button:NeedsWaterMind 22%#0 > button:Your seal: how am I running?#0: 144 pixels differ (0.04% of the frame), box x 60 to 301, y 170 to 394 (242 by 225)
+    c08|seeker|app-reading|button:Your life chaptersYou are in your Late Chapter · a Water dec#0 > next > next: 138 pixels differ (0.04% of the frame), box x 47 to 172, y 309 to 344 (126 by 36)
+    c08|seeker|app-daymaster|button:Your blueprintA Magistrate structure · 正官格Advisor#0: 119 pixels differ (0.04% of the frame), box x 71 to 225, y 60 to 139 (155 by 80)
+    c08|seeker|app-reading|button:Your life chaptersYou are in your Late Chapter · a Water dec#0 > next > next > next: 110 pixels differ (0.03% of the frame), box x 47 to 170, y 309 to 321 (124 by 13)
+    c08|free|welcome|button:Have an account?Sign in#0 > button:Close#0: 106 pixels differ (0.03% of the frame), box x 159 to 295, y 331 to 517 (137 by 187)
+    c08|seeker|app-reading|button:Your life chaptersYou are in your Late Chapter · a Water dec#0: 102 pixels differ (0.03% of the frame), box x 43 to 295, y 186 to 447 (253 by 262)
+    c08|free|welcome|button:Have an account?Sign in#0 > button:Forgot password?#0: 87 pixels differ (0.03% of the frame), box x 27 to 229, y 331 to 609 (203 by 279)
+    c08|seeker|app-reading|button:Your life chaptersYou are in your Late Chapter · a Water dec#0 > next > next > next > next: 83 pixels differ (0.03% of the frame), box x 47 to 157, y 309 to 339 (111 by 31)
+    c08|free|app-day|button:Open with Seeker#0 > button:Become a Founding member#0: 69 pixels differ (0.02% of the frame), box x 42 to 236, y 117 to 466 (195 by 350)
+    c08|free|step2|div:July#0: 68 pixels differ (0.02% of the frame), box x 165 to 249, y 256 to 585 (85 by 330)
+    c08|free|step2|div:June#0: 68 pixels differ (0.02% of the frame), box x 165 to 249, y 256 to 585 (85 by 330)
+    c08|advisor|app-draw|button:Fire#0: 63 pixels differ (0.02% of the frame), box x 72 to 187, y 132 to 524 (116 by 393)
+    c08|advisor|app-daymaster|button:ModeOrderMetal 64%#0 > button:Underfueled#0: 42 pixels differ (0.01% of the frame), box x 129 to 236, y 353 to 738 (108 by 386)
+    c08|free|app-reading|button:ModeOrderMetal 64%#0 > button:Underfueled#0: 42 pixels differ (0.01% of the frame), box x 129 to 236, y 353 to 738 (108 by 386)
+    c08|free|app-reading|button:ModeOrderMetal 64%#0 > button:Seat#0: 40 pixels differ (0.01% of the frame), box x 129 to 236, y 518 to 738 (108 by 221)
+    c08|free|app-day|button:Open with Seeker#0 > button:Almanac · Day#0: 31 pixels differ (0.01% of the frame), box x 24 to 154, y 87 to 195 (131 by 109)
+    c08|seeker|chart-resonance|: 24 pixels differ (0.01% of the frame), box x 103 to 300, y 122 to 133 (198 by 12)
+    c08|advisor|reveal|button:Gate#0: 23 pixels differ (0.01% of the frame), box x 129 to 236, y 518 to 523 (108 by 6)
+    c08|advisor|compat-friends|: 13 pixels differ (0.00% of the frame), box x 182 to 205, y 189 to 552 (24 by 364)
+    c08|advisor|compat-friends|div:1988#0: 13 pixels differ (0.00% of the frame), box x 182 to 205, y 189 to 552 (24 by 364)
+    c08|free|app-profile|button:Sign In / Create Account#0 > button:Update →#0: 13 pixels differ (0.00% of the frame), box x 166 to 172, y 508 to 514 (7 by 7)
+    c08|seeker|compat-friends|div:1997#0: 13 pixels differ (0.00% of the frame), box x 182 to 205, y 189 to 552 (24 by 364)
+    c08|free|app-profile|button:Edit#0: 6 pixels differ (0.00% of the frame), box x 185 to 187, y 497 to 585 (3 by 89)
+    c08|seeker|app-reading|button:Your life chaptersYou are in your Late Chapter · a Water dec#0 > next: 5 pixels differ (0.00% of the frame), box x 47 to 131, y 310 to 339 (85 by 30)
+    c08|free|app-daymaster|button:ModeOrderMetal 64%#0 > button:Earth, 2 percent, friction, and its relation with your core#0: 3 pixels differ (0.00% of the frame), box x 301 to 372, y 381 to 383 (72 by 3)
+    c08|free|app-reading|button:ModeOrderMetal 64%#0 > button:Earth: open its sheet#0: 3 pixels differ (0.00% of the frame), box x 301 to 372, y 381 to 383 (72 by 3)
+  A: the cap of 120 screens cut 9 route walks: 2065 taps of the second level left untried (raise it with --max-states: each tap left is one screen or more, about 1.7 s each)
+      c08|advisor|app-daymaster: 234 taps left untried
+      c08|advisor|app-reading: 234 taps left untried
+      c08|advisor|reveal: 253 taps left untried
+      c08|free|app-daymaster: 218 taps left untried
+      c08|free|app-reading: 218 taps left untried
+      c08|free|reveal: 236 taps left untried
+      c08|seeker|app-daymaster: 218 taps left untried
+      c08|seeker|app-reading: 218 taps left untried
+      c08|seeker|reveal: 236 taps left untried
+  A: never tapped (they leave the app, pay, sign out, delete, share or save): 12 labels: "Checkout didn't open? Reopen it →", "Continue to checkout", "Copy link", "Current plan◆Seeker · $9.99/mo", "Current plan◦Free · $0", "Current plan✦Advisor · $19.99/mo", "Save image", "Send reset link", "Share to Instagram", "Share to TikTok", "Share to X", "Sign Out"
+  A: so the share card's status lines ("Rendering your card…", "Image saved …", the failure line) are read on no screen: they come and go by their own clock
+  A: NOT WALKED on this build: upgrade-welcome (it is reached by the dev hook window.__welcomeSeeker alone, which the live build does not carry)
+  A: 9 screens read after a wait that ran out (marked wait_ran_out)
+  A: map pages with a test: 139, met by a screen: 34, met by none: 105 (the tests describe the dev design: on a live build most are not met)
+      not met: revelation.story.cond, revelation.story.energy, revelation.story.model, revelation.story.rx, reading.dm.condition, reading.dm.core, reading.dm.energies, reading.dm.line, reading.dm.nature, reading.dm.run, reading.dm.type, reading.dm.who, reading.energy, reading.energy.fn.keywords, reading.energy.fn.measures, reading.energy.fn.open, reading.energy.fn.remedy, reading.energy.fn.where, reading.energy.own.hold, reading.energy.own.nature, reading.energy.own.why, reading.sheet, guidance.blueprint.open, guidance.blueprint.pairings, guidance.blueprint.runs, guidance.blueprint.season, guidance.blueprint.seen, guidance.blueprint.structure, guidance.blueprint.unseen, guidance.chapters.board, guidance.chapters.chapter, guidance.chapters.close, guidance.chapters.decade, guidance.chapters.gap, guidance.chapters.open, guidance.chapters.sections, guidance.chapters.years, guidance.domain.decade, guidance.domain.how, guidance.domain.locked, guidance.domain.open, guidance.domain.seats, guidance.domain.year, guidance.domains, guidance.hub, guidance.stars.close, guidance.stars.guests, guidance.stars.open, guidance.stars.years, almanac.day, almanac.day.cond.behind, almanac.day.cond.measures, almanac.day.cond.open, almanac.day.cond.why.1, almanac.day.cond.why.2, almanac.day.sits.behind, almanac.day.sits.lands, almanac.day.sits.open, almanac.day.sits.week, almanac.day.sits.work.energy, almanac.day.sits.work.five, almanac.day.sits.work.land, almanac.hub, almanac.month, almanac.month.lands.domains, almanac.month.lands.open, almanac.month.sits.behind, almanac.month.sits.open, almanac.month.sits.work.energy, almanac.month.sits.work.five, almanac.month.sits.work.land, almanac.year, almanac.year.unwritten, almanac.year.energy.close, almanac.year.energy.open, almanac.year.energy.portrait, almanac.year.energy.reactions, almanac.year.energy.signs, almanac.year.measures.domain, almanac.year.measures.open, almanac.year.zodiac.animal, almanac.year.zodiac.months, almanac.year.zodiac.open, almanac.year.zodiac.stars, almanac.year.zodiac.meetings, almanac.year.zodiac.turns, compat.add.current, compat.add.date, compat.add.gender, compat.add.hour, compat.add.hourwindow, compat.add.leave, compat.add.name, compat.door, compat.fit.open, compat.fit.reading, compat.meas.behind, compat.meas.measure, compat.meas.open, compat.reveal, profile.hour.result, profile.recovery, upgrade.ceremony, upgrade.welcome, app.error
+  B: the cap of 120 screens cut 9 route walks: 2065 taps of the second level left untried (raise it with --max-states: each tap left is one screen or more, about 1.7 s each)
+      c08|advisor|app-daymaster: 234 taps left untried
+      c08|advisor|app-reading: 234 taps left untried
+      c08|advisor|reveal: 253 taps left untried
+      c08|free|app-daymaster: 218 taps left untried
+      c08|free|app-reading: 218 taps left untried
+      c08|free|reveal: 236 taps left untried
+      c08|seeker|app-daymaster: 218 taps left untried
+      c08|seeker|app-reading: 218 taps left untried
+      c08|seeker|reveal: 236 taps left untried
+  B: never tapped (they leave the app, pay, sign out, delete, share or save): 12 labels: "Checkout didn't open? Reopen it →", "Continue to checkout", "Copy link", "Current plan◆Seeker · $9.99/mo", "Current plan◦Free · $0", "Current plan✦Advisor · $19.99/mo", "Save image", "Send reset link", "Share to Instagram", "Share to TikTok", "Share to X", "Sign Out"
+  B: so the share card's status lines ("Rendering your card…", "Image saved …", the failure line) are read on no screen: they come and go by their own clock
+  B: NOT WALKED on this build: upgrade-welcome (it is reached by the dev hook window.__welcomeSeeker alone, which the live build does not carry)
+  B: 9 screens read after a wait that ran out (marked wait_ran_out)
+  B: map pages with a test: 139, met by a screen: 34, met by none: 105 (the tests describe the dev design: on a live build most are not met)
+      not met: revelation.story.cond, revelation.story.energy, revelation.story.model, revelation.story.rx, reading.dm.condition, reading.dm.core, reading.dm.energies, reading.dm.line, reading.dm.nature, reading.dm.run, reading.dm.type, reading.dm.who, reading.energy, reading.energy.fn.keywords, reading.energy.fn.measures, reading.energy.fn.open, reading.energy.fn.remedy, reading.energy.fn.where, reading.energy.own.hold, reading.energy.own.nature, reading.energy.own.why, reading.sheet, guidance.blueprint.open, guidance.blueprint.pairings, guidance.blueprint.runs, guidance.blueprint.season, guidance.blueprint.seen, guidance.blueprint.structure, guidance.blueprint.unseen, guidance.chapters.board, guidance.chapters.chapter, guidance.chapters.close, guidance.chapters.decade, guidance.chapters.gap, guidance.chapters.open, guidance.chapters.sections, guidance.chapters.years, guidance.domain.decade, guidance.domain.how, guidance.domain.locked, guidance.domain.open, guidance.domain.seats, guidance.domain.year, guidance.domains, guidance.hub, guidance.stars.close, guidance.stars.guests, guidance.stars.open, guidance.stars.years, almanac.day, almanac.day.cond.behind, almanac.day.cond.measures, almanac.day.cond.open, almanac.day.cond.why.1, almanac.day.cond.why.2, almanac.day.sits.behind, almanac.day.sits.lands, almanac.day.sits.open, almanac.day.sits.week, almanac.day.sits.work.energy, almanac.day.sits.work.five, almanac.day.sits.work.land, almanac.hub, almanac.month, almanac.month.lands.domains, almanac.month.lands.open, almanac.month.sits.behind, almanac.month.sits.open, almanac.month.sits.work.energy, almanac.month.sits.work.five, almanac.month.sits.work.land, almanac.year, almanac.year.unwritten, almanac.year.energy.close, almanac.year.energy.open, almanac.year.energy.portrait, almanac.year.energy.reactions, almanac.year.energy.signs, almanac.year.measures.domain, almanac.year.measures.open, almanac.year.zodiac.animal, almanac.year.zodiac.months, almanac.year.zodiac.open, almanac.year.zodiac.stars, almanac.year.zodiac.meetings, almanac.year.zodiac.turns, compat.add.current, compat.add.date, compat.add.gender, compat.add.hour, compat.add.hourwindow, compat.add.leave, compat.add.name, compat.door, compat.fit.open, compat.fit.reading, compat.meas.behind, compat.meas.measure, compat.meas.open, compat.reveal, profile.hour.result, profile.recovery, upgrade.ceremony, upgrade.welcome, app.error
+✗ 5 text differences (4 screens differ, 0 only in A, 1 only in B)
+✗ not the same, or not proved, on the scope walked (c08 as free, seeker, advisor, 33 routes, 1631 screens)

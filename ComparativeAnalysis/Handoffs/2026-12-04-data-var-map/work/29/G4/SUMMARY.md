@@ -61,12 +61,18 @@ Dev build: start-up 812.01 KB raw, app core's part 781.34 KB gzip (wave 1 781.08
 
 Console miss lines of a dev build: 0 (the E2 run with the kit's loud doors, and the JSX run in dev mode. The base gives 0 too).
 
-## Screens (not walked: the slots are not open)
+## Rebase and screens (9 December, after wave 1 landed as 13384e5e)
 
-Routes to walk, c08, three tiers, live and dev, against `scratchpad/W1/dist_w3_*`: step6a, app-reading, app-guidance, app-pillars, app-codex, app-profile, chart-resonance, app-compat, compat-friends, compat-reveal, app-day, app-year. Then the planted break.
+Rebased onto origin/main 75c51161 (6416a8e6 to main outside the notes: empty diff). New head a93590a3, commits 87dfaad6 E2, 807d8498 J4a, 620dc8d1 J4b, 09ff15d8 J4c, 0fd3fa78 J4d, a93590a3 tools. Both builds again after the rebase: `diff -r` against `dist_g4_live` and `dist_g4_dev` empty.
+
+Walks with the tool of wtG4 (part 7, capture logic 6), c08, three tiers, every route, `--par 2`, through `capture-slot.sh` (`scratchpad/G4/walk.sh`). Side A is the gate walk of wave 1 (`scratchpad/W1/gate/B_live`, `B_dev`, from `dist_w3_*`, main's builds). Compare with no control, `--lines all` (`scratchpad/G4/walk/cmp_live.txt`, `cmp_dev.txt`). Both captures pass `check`.
+
+- Live: 1,632 screens in both, 1,631 the same, 1 differs, 0 only in one run. The one: `c08|seeker|app-pillars|button:Read your four pillars as your Life Chapters ›#0`. A read the hint screen ("Tap to go on"), B the chapter page after it. Walked again on both sides (c08 seeker app-pillars, shots none, `rewalk.sh`): 3 of 3 the same, both read the hint. The walk's timing, not a word.
+- Dev: 2,616 screens in both, 2,616 the same, 0 only in one run.
+- Pixels, read by work/28/MERGE.md: live 126 screenshots differ (main against wave 1 on the same walks: 88), the largest 0.60% bar the screen above (17.95%, another page in the frame). Dev 206 (main against wave 1: 159), the largest 0.53%. Scattered over the heavy reading pages. The boxes on G4's routes that repeat (the Codex column, the compat-reveal measures tile, the friend form's year wheel) sit in the same place on main against wave 1, where those files did not change: noise. No screen over 1% but the one above.
+- Planted break: intro.title of the hour finder "Discover your birth hour" to "Discover your true hour" in a scratch tree (removed, never committed), live build, c08 free, route chart-resonance, against the head's live build: 1 of 3 screens differs, named `c08|free|chart-resonance|` with the two words (`cmp_plant.txt`).
 
 ## Not done, or weak
 
-- No screen, no pixel, no planted break on screens (proof 2, 3, 5).
 - The hour chip is split before its last sentence by rule (the link), and the door headline of CompatB1 after its second word: a station edit that changes the sentence count or the word count moves the break.
 - Minor notes in `work/CLEANUP.md` (G4 lines).

@@ -1,4 +1,4 @@
-head 907a37d6 Wed Dec  9 17:34:39 UTC 2026
+head 9cd19836 Wed Dec  9 18:02:18 UTC 2026
 eslint exit 0 :   0 errors and 1 warning potentially fixable with the `--fix` option.  
 map step 1 exit 0 : wrote 0
 twin tool exit 0
@@ -12,9 +12,9 @@ tree after the checks: 0 changed files
 datamap:engine --quick exit 0
 build-push-copy --check exit 0, almanacCopy.js sha1 7edf06b01971bb1da48c18e03d8f70781a118ff5, base 7edf06b01971bb1da48c18e03d8f70781a118ff5
 npm run build (live) exit 0
-live dist: 334 files, tree sha1 34106f282933ee15f6d5f516d510affc44b6d194
+live dist: 334 files, tree sha1 21cada89048d7be9cacfa69de4363f97cc6e99f5
 DevBar, data-devbar, dataVarMap in the live dist: 0 files
 VITE_DEVTOOLS=1 npm run build exit 0
-dev dist: 339 files, tree sha1 97bc11f5fb588de2ab893152cf6c5576b9d71c10
+dev dist: 339 files, tree sha1 ca4a4fb1bdb3e91de45b74a0fe14d4a8841a4460
 tree after the builds: 0 changed files
-Wed Dec  9 17:38:47 UTC 2026
+Wed Dec  9 18:05:51 UTC 2026

@@ -539,3 +539,14 @@ G4 reported (9 December, done but its screens): `scratchpad/wtG4`, six commits. 
 G5 reported (9 December, done but its screens): `scratchpad/wtG5` head 907a37d6, seven commits, rebased on main. 22 variables switched (all live but the dev only forms of `DomainsViews.claim`), 12 new J variables (11 live, `life_key` dev only). Units 7,438 live and 1,335 dev, against main 0 changed and 0 removed. 14 locks off (385 left), the others kept because printed copies remain in files no wave 2 batch owns (named). Values: every kit proof 0 differences, 8,019 static renders a design, dev all the same, live the same text but 1,218 renders split into other text nodes at `DepthViews.jsx:307`. The director: mend it as G3 did (it shows as one-word pixel boxes), then walk. Sizes: cold open 870.54 KB to 826.03 KB gzip, app core 627.48 to 582.97, the old `content` chunk 537 KB to 376 KB raw. One tool outside its list: `export-reading-templates.mjs`, 5 lines (its check accepts `journeyWords.js`): for the checker.
 
 The QA baseline was paused at 7 of 81 live jobs (17:40) so G4 and G5 walk side by side. It resumes with the same line when wave 2's walks end.
+
+### 2026-12-09: G4 screen walk passed (head a93590a3 on main 75c51161)
+
+- Rebased with no change to either build (byte for byte `dist_g4_live`, `dist_g4_dev`).
+- Walk: c08, three tiers, every route, against `W1/gate/B_*`, `--lines all`, no control.
+  - Live: 1,632 in both, 1,631 the same, 1 differs, 0 only in one run. The one (`c08|seeker|app-pillars|…Life Chapters ›#0`) is the hint screen read early on one side. Rewalked on both sides: 3 of 3 the same.
+  - Dev: 2,616 of 2,616 the same.
+- Planted break ("Discover your true hour") caught on `c08|free|chart-resonance|`.
+- Pixels, read: live 126 differ (main vs wave 1 gave 88), largest 0.60% apart from the hint screen. Dev 206 (159), largest 0.53%. The boxes that repeat (Codex column, compat measures tile, friend form year wheel) repeat the same way in main vs wave 1. Nothing over 1%.
+- Report: `work/29/G4/SUMMARY.md`. Walks: `scratchpad/G4/walk/`.
+- Disk: the scratch disk hit 99% during G5's walk. I removed 14 worktrees of landed batches and 10 scratch folders from before wave 1 (all landed work, no repo file touched). 24 GB free.

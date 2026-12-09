@@ -91,3 +91,16 @@ RESUME: gates running: bash scratchpad/G5/gates/gates.sh (writes G5/gates/gates.
   Routes to walk: reveal, app-reading, app-daymaster, app-guidance, app-decade (c08, three tiers, live and dev, against
   scratchpad/W1/gate/B_live and B_dev), and the planted break on app-reading.
 RESUME: wait for the director's screen plan.
+- 18:45 UTC mend: DepthViews.jsx:307 same text nodes (seatHeadParts). Commit 9cd19836. RESUME: full render j5 (bash scratchpad/G5/ssr/run4.sh j5), then gates.sh (new dists), proof 7, then the walks per the director's message.
+- 18:07 UTC head 9cd19836: render j5 markup the same 8,019 of 8,019 live and dev (render-j5.out.txt). Gates green, new dists
+  G5/dist_g5_live (334 files, tree sha1 21cada89048d7be9cacfa69de4363f97cc6e99f5), G5/dist_g5_dev (339, ca4a4fb1bdb3e91de45b74a0fe14d4a8841a4460).
+  Proof 7 exit 0. Sizes live: start-up 808.14 KB, cold open 826.11 KB gzip, app core 583.04, old content 376.27 KB raw.
+- Walk started: scratchpad/G5/walk/run_both.sh (B_live then B_dev, ports 5441 5442, through capture-slot.sh).
+RESUME: if the walk is cut: setsid nohup bash scratchpad/G5/walk/run_both.sh > /dev/null 2>&1 &  (jobs read back). Done when G5/walk/both.done exists. Never rebuild the dists while it runs.
+- 18:12 UTC disk at 466 MB free: removed scratchpad/wtG5base (proofs done, the base is origin/main's app tree) and G5/proof3 scratch (logs are in work/29/G5/proof3).
+- 18:15 UTC planted dist built (G5/dist_planted_live, AcrossChart comes 'When it arrives', station reverted, content check current). run_planted.sh waits for both.done then walks P_head and P_planted (c08 free app-reading). RESUME: setsid nohup bash scratchpad/G5/walk/run_planted.sh &
+- 18:50 UTC B_live walked (1,632 screens, check sound). compare W1/gate/B_live against it: text 1,632 of 1,632 the same,
+  0 differ, 0 only in one run (compare_live.out.txt). Pixels 157 differ; read against wave 1's A_live and B_live
+  (ctl_w1_live.out.txt, 88): the same boxes in both, no one-word box repeated; two looked at (next.png, dm.png):
+  raster noise over unchanged lines. Disk at 200 MB: B_live/shots deleted after the read (the outputs kept).
+- 18:57 UTC disk: deleted dist_g5_live (rebuild from 9cd19836 later, check tree sha1 21cada89...) and dist_planted_live; run_planted.sh stopped. After the dev walk: delete B_dev shots after reading, rebuild the two dists, then run_planted.sh.
