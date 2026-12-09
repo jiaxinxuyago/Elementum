@@ -191,8 +191,8 @@ export const NO_LINE = {
     if (/type: '伏吟'/.test(SRC_TEXT('engine/almanac/index.js'))) (names.punish ||= []).push('伏吟')
     return membersOf(map, 'EVENT_KIND').filter((k) => (names[k] || []).length < 2).map((k) => `${k} · part 2`)
   }],
-  'code.AlmanacViews.CODEX_NOTE': ['components/dashboard/almanac/AlmanacViews.jsx CODEX_NOTE: a Codex entry it does not name', async (map) => {
-    const notes = literal('components/dashboard/almanac/AlmanacViews.jsx', 'CODEX_NOTE')
+  'code.AlmanacViews.CODEX_NOTE': ['components/dashboard/almanac/almanacWords.js CODEX_ENTRY (the Codex keys an Almanac door opens, B26 G3): a Codex entry it does not name', async (map) => {
+    const notes = literal('components/dashboard/almanac/almanacWords.js', 'CODEX_ENTRY')
     const named = new Set(codexEntries().filter((e) => e.key in notes).map((e) => e.title))
     return membersOf(map, 'CODEX_ENTRY').filter((t) => !named.has(t))
   }],

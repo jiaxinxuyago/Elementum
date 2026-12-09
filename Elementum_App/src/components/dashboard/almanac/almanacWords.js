@@ -23,7 +23,9 @@ export const bondWord = (kind, type) => unit('code.almanac.BOND_KIND', String(ki
 export const reactionWord = (id, name) => unit('code.yearReactions.REACTION_ID', String(id ?? '').split('.')[0]) ?? name;
 /** The cue of a part of life on a period: quiet, open, tested, mixed. */
 export const cueWord = (dir) => unit('code.AlmanacViews.CUE', String(dir ?? ''));
-export const CUE = Object.freeze(Object.fromEntries(['quiet', 'open', 'tested', 'mixed'].map((d) => [d, cueWord(d)])));
+// the four states of a part of life on a period, as the engine names them (readPeriod, r.dir): the members of DOMAIN_STATE
+const CUE_STATES = ['quiet', 'open', 'tested', 'mixed'];
+export const CUE = Object.freeze(Object.fromEntries(CUE_STATES.map((d) => [d, cueWord(d)])));
 
 /** A frame of TEMPLATED/tpl_almanac.json that is a key of its own beside the units, filled. */
 const frame = (variable, form, values) => unit(variable, 'one', form, '-', values ? { values } : undefined);

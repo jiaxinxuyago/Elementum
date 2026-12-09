@@ -3428,7 +3428,7 @@
       "of": [],
       "unreachable": null,
       "basis": "How a period's mix of elements sits with the chart's 喜忌, in five steps from weighs on you to lifts you.",
-      "count_source": "src/components/dashboard/almanac/almanacResolve.js · LIFT_WORD:35. engine/almanac/index.js liftOf returns step 0 to 4. Engine: calendar run: 5 of 5 steps met for a day and for a month",
+      "count_source": "src/components/dashboard/almanac/almanacResolve.js · LIFT_STEP (the five members as keys, B26 G3: the words are read from the content file). engine/almanac/index.js liftOf returns step 0 to 4. Engine: calendar run: 5 of 5 steps met for a day and for a month",
       "station_folder": null,
       "status": "live",
       "flags": [
@@ -4669,7 +4669,7 @@
       "of": [],
       "unreachable": null,
       "basis": "What a day, a month or a year does to one of the eight parts of life: nothing (quiet), a helping touch (open), a hard touch (tested), or both at once (mixed). The engine sums the period's energy, its landings and its star days on each part and reads the sign of the sum.",
-      "count_source": "src/engine/almanac/index.js · readPeriod:230 (r.dir). The words are CUE in components/dashboard/almanac/AlmanacViews.jsx:171",
+      "count_source": "src/engine/almanac/index.js · readPeriod:230 (r.dir). The four states as keys: CUE_STATES in components/dashboard/almanac/almanacWords.js (B26 G3: the words are read from the content file)",
       "station_folder": null,
       "status": "live",
       "flags": [
