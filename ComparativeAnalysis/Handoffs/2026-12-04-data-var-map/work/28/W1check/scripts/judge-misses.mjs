@@ -1,6 +1,6 @@
 // judge-misses.mjs <main (L0) worktree> <stack worktree> <trace.json> ... : every miss of the traces, judged by script.
 // A miss is traced back to the place main's OLD code read: the station key in hand when unit() missed (the key of
-// main's generated modules), or for the three tables read with no key, the cell of main's typed table. Verdicts:
+// main's generated modules), or for the three tables read with no key, the cell of main's typed table. Judgeds:
 //   nothing on main   main's old module or table holds nothing at that place either: an expected probe
 //   MAIN HOLDS A WORD main's old code holds words there and the stack finds none: a must fix
 //   not judged        no rule here names main's place for it (listed)
@@ -54,25 +54,25 @@ const rows = new Map();
 for (const f of TRACES) { const t = JSON.parse(fs.readFileSync(f, 'utf8')); for (const [k, n] of t.misses) { const [addr, who, key] = k.split('\t'); const id = `${addr}\t${who}\t${key}`; const r = rows.get(id) || { addr, who, key, n: 0, runs: new Set() }; r.n += n; r.runs.add(path.basename(f).replace(/^trace\.|\.json$/g, '')); rows.set(id, r); } }
 const tally = {}; const out = []; const byAddr = new Map();
 for (const r of rows.values()) {
-  let verdict, where, word;
+  let judged, where, word;
   const keyed = r.who && r.key && OLD[r.who] && asked(r.who, r.key, r.addr).includes(r.addr);
   if (keyed) { word = OLD[r.who](r.key); where = `main, the key ${JSON.stringify(r.key)} of ${{ stationWords: 'depth.js, depthStars.js, depthChaptersEnergy.js, almanac.js or domains.js', almanacWords: 'almanac.js', chapterWords: 'depthChaptersEnergy.js', depthWords: 'depth.js', yearWords: 'year.js' }[r.who]}`; }
   else { const d = oldDirect(r.addr); if (d) ({ where, word } = d); }
-  verdict = where === undefined ? 'not judged' : word == null || word === '' ? 'nothing on main' : 'MAIN HOLDS A WORD';
+  judged = where === undefined ? 'not judged' : word == null || word === '' ? 'nothing on main' : 'MAIN HOLDS A WORD';
   // a key main holds can be looked for at two addresses (its own cell, then the Almanac's): a miss at the first is a probe when the key is found at the second
-  if (verdict === 'MAIN HOLDS A WORD' && keyed && r.who !== 'yearWords') { const now = ask[r.who](r.key); if (now === word) verdict = 'nothing at this address, the key is found at its other address with main\'s words'; }
-  const variable = r.addr.split(' > ')[0]; const kk = `${verdict} | ${variable}`; tally[kk] = (tally[kk] || 0) + 1;
-  out.push({ ...r, runs: [...r.runs].join(','), verdict, where, word });
-  const a = byAddr.get(r.addr) || new Set(); a.add(verdict); byAddr.set(r.addr, a);
+  if (judged === 'MAIN HOLDS A WORD' && keyed && r.who !== 'yearWords') { const now = ask[r.who](r.key); if (now === word) judged = 'nothing at this address, the key is found at its other address with main\'s words'; }
+  const variable = r.addr.split(' > ')[0]; const kk = `${judged} | ${variable}`; tally[kk] = (tally[kk] || 0) + 1;
+  out.push({ ...r, runs: [...r.runs].join(','), judged, where, word });
+  const a = byAddr.get(r.addr) || new Set(); a.add(judged); byAddr.set(r.addr, a);
 }
-const count = (v) => out.filter((r) => r.verdict === v).length;
+const count = (v) => out.filter((r) => r.judged === v).length;
 console.log(`${out.length} misses by address and key (${byAddr.size} distinct addresses) in ${TRACES.length} traces`);
-for (const v of [...new Set(out.map((r) => r.verdict))]) console.log(`  ${String(count(v)).padStart(6)}  ${v}`);
-console.log('\nby verdict and variable:'); for (const [k, n] of Object.entries(tally).sort()) console.log(`  ${String(n).padStart(6)}  ${k}`);
-const badOnes = out.filter((r) => r.verdict === 'MAIN HOLDS A WORD' || r.verdict === 'not judged');
-if (badOnes.length) { console.log('\nMAIN HOLDS A WORD, or not judged:'); for (const r of badOnes.slice(0, 80)) console.log(`  [${r.verdict}] ${r.addr}  (asked by ${r.who || 'a direct read'}${r.key ? ` for ${r.key}` : ''}; runs ${r.runs})${r.word ? `  main: ${JSON.stringify(r.word).slice(0, 100)}` : ''}`); }
+for (const v of [...new Set(out.map((r) => r.judged))]) console.log(`  ${String(count(v)).padStart(6)}  ${v}`);
+console.log('\nby judged and variable:'); for (const [k, n] of Object.entries(tally).sort()) console.log(`  ${String(n).padStart(6)}  ${k}`);
+const badOnes = out.filter((r) => r.judged === 'MAIN HOLDS A WORD' || r.judged === 'not judged');
+if (badOnes.length) { console.log('\nMAIN HOLDS A WORD, or not judged:'); for (const r of badOnes.slice(0, 80)) console.log(`  [${r.judged}] ${r.addr}  (asked by ${r.who || 'a direct read'}${r.key ? ` for ${r.key}` : ''}; runs ${r.runs})${r.word ? `  main: ${JSON.stringify(r.word).slice(0, 100)}` : ''}`); }
 // the sample: the first and the middle miss of every variable met by a run of resolvers (not the stray keys of g3keys alone)
 console.log('\nthe sample (two a variable, from runs of pages and tables):');
 const seen = {}; const pool = out.filter((r) => r.runs !== 'g3keys').sort((a, b) => (a.addr < b.addr ? -1 : 1)); const per = {}; for (const r of pool) (per[r.addr.split(' > ')[0]] ||= []).push(r);
-let i = 0; for (const [v, list] of Object.entries(per)) for (const r of [list[0], list[Math.floor(list.length / 2)]].filter((x, j, a) => a.indexOf(x) === j)) { i++; console.log(`  ${String(i).padStart(2)}. ${r.addr}\n      asked ${r.n} times in ${r.runs}. ${r.where}: ${r.word == null ? 'nothing there' : JSON.stringify(r.word).slice(0, 80)}. Verdict: ${r.verdict}`); }
+let i = 0; for (const [v, list] of Object.entries(per)) for (const r of [list[0], list[Math.floor(list.length / 2)]].filter((x, j, a) => a.indexOf(x) === j)) { i++; console.log(`  ${String(i).padStart(2)}. ${r.addr}\n      asked ${r.n} times in ${r.runs}. ${r.where}: ${r.word == null ? 'nothing there' : JSON.stringify(r.word).slice(0, 80)}. Judged: ${r.judged}`); }
 process.exit(count('MAIN HOLDS A WORD') ? 1 : 0);

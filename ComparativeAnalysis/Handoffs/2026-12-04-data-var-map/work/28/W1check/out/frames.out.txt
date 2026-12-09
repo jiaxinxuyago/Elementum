@@ -1,41 +1,10 @@
-  ✗ stand style 0: main "Leans inward" | stack null
-  ✗ stand style 6: main "Leans outward" | stack null
-  ✗ stand style 2.5: main "Leans inward" | stack null
-  ✗ stand style undefined: main "Between the two" | stack null
-  ✗ stand trait 0: main "0 of 5" | stack null
-  ✗ stand trait 6: main "6 of 5" | stack null
-  ✗ stand trait 2.5: main "2.5 of 5" | stack null
-  ✗ stand trait undefined: main "undefined of 5" | stack null
-  ✗ stand undefined 0: main "0 of 5" | stack null
-  ✗ stand undefined 6: main "6 of 5" | stack null
-  ✗ stand undefined 2.5: main "2.5 of 5" | stack null
-  ✗ stand undefined undefined: main "undefined of 5" | stack null
-  ✗ the note of Behind for tengods: main "How a chart is read" | stack "The ten gods"
-  ✗ cueLabel Career zz 0: main "Career: undefined, weight 0 of 3" | stack "Career: {cue}, weight 0 of 3"
-  ✗ cueLabel bare zz 0: main "undefined, weight 0 of 3" | stack "{cue}, weight 0 of 3"
-  ✗ cueLabel Career zz 1: main "Career: undefined, weight 1 of 3" | stack "Career: {cue}, weight 1 of 3"
-  ✗ cueLabel bare zz 1: main "undefined, weight 1 of 3" | stack "{cue}, weight 1 of 3"
-  ✗ cueLabel Career zz 2: main "Career: undefined, weight 2 of 3" | stack "Career: {cue}, weight 2 of 3"
-  ✗ cueLabel bare zz 2: main "undefined, weight 2 of 3" | stack "{cue}, weight 2 of 3"
-  ✗ cueLabel Career zz 3: main "Career: undefined, weight 3 of 3" | stack "Career: {cue}, weight 3 of 3"
-  ✗ cueLabel bare zz 3: main "undefined, weight 3 of 3" | stack "{cue}, weight 3 of 3"
-  ✗ cueLabel Wealth zz 0: main "Wealth: undefined, weight 0 of 3" | stack "Wealth: {cue}, weight 0 of 3"
-  ✗ cueLabel bare zz 0: main "undefined, weight 0 of 3" | stack "{cue}, weight 0 of 3"
-  ✗ cueLabel Wealth zz 1: main "Wealth: undefined, weight 1 of 3" | stack "Wealth: {cue}, weight 1 of 3"
-  ✗ cueLabel bare zz 1: main "undefined, weight 1 of 3" | stack "{cue}, weight 1 of 3"
-  ✗ cueLabel Wealth zz 2: main "Wealth: undefined, weight 2 of 3" | stack "Wealth: {cue}, weight 2 of 3"
-  ✗ cueLabel bare zz 2: main "undefined, weight 2 of 3" | stack "{cue}, weight 2 of 3"
-  ✗ cueLabel Wealth zz 3: main "Wealth: undefined, weight 3 of 3" | stack "Wealth: {cue}, weight 3 of 3"
-  ✗ cueLabel bare zz 3: main "undefined, weight 3 of 3" | stack "{cue}, weight 3 of 3"
-  ✗ cueLabel Love zz 0: main "Love: undefined, weight 0 of 3" | stack "Love: {cue}, weight 0 of 3"
-  ✗ cueLabel bare zz 0: main "undefined, weight 0 of 3" | stack "{cue}, weight 0 of 3"
-  ✗ cueLabel Love zz 1: main "Love: undefined, weight 1 of 3" | stack "Love: {cue}, weight 1 of 3"
-  ✗ cueLabel bare zz 1: main "undefined, weight 1 of 3" | stack "{cue}, weight 1 of 3"
-  ✗ cueLabel Love zz 2: main "Love: undefined, weight 2 of 3" | stack "Love: {cue}, weight 2 of 3"
-  ✗ cueLabel bare zz 2: main "undefined, weight 2 of 3" | stack "{cue}, weight 2 of 3"
-  ✗ cueLabel Love zz 3: main "Love: undefined, weight 3 of 3" | stack "Love: {cue}, weight 3 of 3"
-  ✗ cueLabel bare zz 3: main "undefined, weight 3 of 3" | stack "{cue}, weight 3 of 3"
-  ✗ cueLabel Family zz 0: main "Family: undefined, weight 0 of 3" | stack "Family: {cue}, weight 0 of 3"
-  ✗ cueLabel bare zz 0: main "undefined, weight 0 of 3" | stack "{cue}, weight 0 of 3"
-  ✗ cueLabel Family zz 1: main "Family: undefined, weight 1 of 3" | stack "Family: {cue}, weight 1 of 3"
-772 frames asked, 77 differ from the expression main typed
+718 frames asked over inputs a page can hand them, 0 differ from the expression main typed
+79 stray inputs no page can hand them, 77 give other words than main's expression (main prints the raw value, the stack prints nothing or keeps the fill-in). The first of them:
+  stray stand style 0: main "Leans inward" | stack null
+  stray stand style 6: main "Leans outward" | stack null
+  stray stand style 2.5: main "Leans inward" | stack null
+  stray stand style undefined: main "Between the two" | stack null
+  stray stand trait 0: main "0 of 5" | stack null
+  stray stand trait 6: main "6 of 5" | stack null
+  stray stand trait 2.5: main "2.5 of 5" | stack null
+  stray stand trait undefined: main "undefined of 5" | stack null

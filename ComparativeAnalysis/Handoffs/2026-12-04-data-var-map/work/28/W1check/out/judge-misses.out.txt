@@ -3,7 +3,7 @@
        4  nothing at this address, the key is found at its other address with main's words
        9  not judged
 
-by verdict and variable:
+by judged and variable:
        8  not judged | code.MetricBars.stand_words
        1  not judged | code.archetypeSchema.ELEMENTS
        4  nothing at this address, the key is found at its other address with main's words | tpl_depth · STRUCTURE · status
@@ -103,152 +103,152 @@ MAIN HOLDS A WORD, or not judged:
 
 the sample (two a variable, from runs of pages and tables):
    1. ELEMENT_PAIR.carry_yin > - > 土_土.catalyst > clause > -
-      asked 4 times in exports,resolvers.live,resolvers.dev,values. main pairs.js PAIR_CELLS.土_土.carry_yin.catalyst.clause: nothing there. Verdict: nothing on main
+      asked 4 times in exports,resolvers.live,resolvers.dev,values. main pairs.js PAIR_CELLS.土_土.carry_yin.catalyst.clause: nothing there. Judged: nothing on main
    2. ELEMENT_PAIR.carry_yin > - > 水_木_wide > clause > -
-      asked 4 times in exports,resolvers.live,resolvers.dev,values. main pairs.js PAIR_CELLS.水_木.carry_yin.wide.clause: nothing there. Verdict: nothing on main
+      asked 4 times in exports,resolvers.live,resolvers.dev,values. main pairs.js PAIR_CELLS.水_木.carry_yin.wide.clause: nothing there. Judged: nothing on main
    3. ELEMENT_PAIR.mechanism_yin > - > 土_土 > catalyst.turn > -
-      asked 4 times in exports,resolvers.live,resolvers.dev,values. main pairs.js PAIR_CELLS.土_土.mechanism_yin.catalyst_turn: nothing there. Verdict: nothing on main
+      asked 4 times in exports,resolvers.live,resolvers.dev,values. main pairs.js PAIR_CELLS.土_土.mechanism_yin.catalyst_turn: nothing there. Judged: nothing on main
    4. ELEMENT_PAIR.mechanism_yin > - > 水_火 > base > -
-      asked 4 times in exports,resolvers.live,resolvers.dev,values. main pairs.js PAIR_CELLS.水_火.mechanism_yin.base: nothing there. Verdict: nothing on main
+      asked 4 times in exports,resolvers.live,resolvers.dev,values. main pairs.js PAIR_CELLS.水_火.mechanism_yin.base: nothing there. Judged: nothing on main
    5. GOD.adj_catalyst > - > 七杀 > 4 > -
-      asked 3 times in resolvers.live,resolvers.dev,values. main journeyData.js ADJ_CATALYST.七杀[3]: nothing there. Verdict: nothing on main
+      asked 3 times in resolvers.live,resolvers.dev,values. main journeyData.js ADJ_CATALYST.七杀[3]: nothing there. Judged: nothing on main
    6. GOD.adj_catalyst > - > 正印 > 4 > -
-      asked 3 times in resolvers.live,resolvers.dev,values. main journeyData.js ADJ_CATALYST.正印[3]: nothing there. Verdict: nothing on main
+      asked 3 times in resolvers.live,resolvers.dev,values. main journeyData.js ADJ_CATALYST.正印[3]: nothing there. Judged: nothing on main
    7. GOD.adj_friction > - > 七杀 > 4 > -
-      asked 3 times in resolvers.live,resolvers.dev,values. main journeyData.js ADJ_FRICTION.七杀[3]: nothing there. Verdict: nothing on main
+      asked 3 times in resolvers.live,resolvers.dev,values. main journeyData.js ADJ_FRICTION.七杀[3]: nothing there. Judged: nothing on main
    8. GOD.adj_friction > - > 正印 > 4 > -
-      asked 3 times in resolvers.live,resolvers.dev,values. main journeyData.js ADJ_FRICTION.正印[3]: nothing there. Verdict: nothing on main
+      asked 3 times in resolvers.live,resolvers.dev,values. main journeyData.js ADJ_FRICTION.正印[3]: nothing there. Judged: nothing on main
    9. POSITION.domain_climb > - > bijian_hour_branch_Family > lived.past > -
-      asked 117 times in resolvers.live,resolvers.dev,values. main, the key "POSITION bijian_hour_branch · domain_climb.Family.lived_past" of depth.js, depthStars.js, depthChaptersEnergy.js, almanac.js or domains.js: nothing there. Verdict: nothing on main
+      asked 117 times in resolvers.live,resolvers.dev,values. main, the key "POSITION bijian_hour_branch · domain_climb.Family.lived_past" of depth.js, depthStars.js, depthChaptersEnergy.js, almanac.js or domains.js: nothing there. Judged: nothing on main
   10. POSITION.domain_climb > - > qisha_year_stem_Social > lived.past > -
-      asked 141 times in resolvers.live,resolvers.dev,values. main, the key "POSITION qisha_year_stem · domain_climb.Social.lived_past" of depth.js, depthStars.js, depthChaptersEnergy.js, almanac.js or domains.js: nothing there. Verdict: nothing on main
+      asked 141 times in resolvers.live,resolvers.dev,values. main, the key "POSITION qisha_year_stem · domain_climb.Social.lived_past" of depth.js, depthStars.js, depthChaptersEnergy.js, almanac.js or domains.js: nothing there. Judged: nothing on main
   11. POSITION.domains > - > bijian_day_branch > 3 > -
-      asked 5 times in resolvers.live,resolvers.dev,values,g3res,g3keys. main positions.js POSITION_READINGS.bijian_day_branch.domains[2]: nothing there. Verdict: nothing on main
+      asked 5 times in resolvers.live,resolvers.dev,values,g3res,g3keys. main positions.js POSITION_READINGS.bijian_day_branch.domains[2]: nothing there. Judged: nothing on main
   12. POSITION.domains > - > shangguan_day_branch > 3 > -
-      asked 5 times in resolvers.live,resolvers.dev,values,g3res,g3keys. main positions.js POSITION_READINGS.shangguan_day_branch.domains[2]: nothing there. Verdict: nothing on main
+      asked 5 times in resolvers.live,resolvers.dev,values,g3res,g3keys. main positions.js POSITION_READINGS.shangguan_day_branch.domains[2]: nothing there. Judged: nothing on main
   13. code.MetricBars.stand_words > - > 0 > style > -
-      asked 1 times in frames. undefined: nothing there. Verdict: not judged
+      asked 1 times in frames. undefined: nothing there. Judged: not judged
   14. code.MetricBars.stand_words > - > 6 > style > -
-      asked 1 times in frames. undefined: nothing there. Verdict: not judged
+      asked 1 times in frames. undefined: nothing there. Judged: not judged
   15. code.archetypeSchema.ELEMENTS > - >  > - > -
-      asked 12 times in frames. undefined: nothing there. Verdict: not judged
+      asked 12 times in frames. undefined: nothing there. Judged: not judged
   16. tpl_chapters · TEMPLATED · ground > - > resists_release > - > c
-      asked 6 times in values. main, the key "TEMPLATED tpl_chapters · ground.resists.release.c" of depth.js, depthStars.js, depthChaptersEnergy.js, almanac.js or domains.js: nothing there. Verdict: nothing on main
+      asked 6 times in values. main, the key "TEMPLATED tpl_chapters · ground.resists.release.c" of depth.js, depthStars.js, depthChaptersEnergy.js, almanac.js or domains.js: nothing there. Judged: nothing on main
   17. tpl_chapters · TEMPLATED · land > - > bind_hour > year.early > -
-      asked 6 times in values. main, the key "TEMPLATED tpl_almanac · land.year.bind.hour.early" of depth.js, depthStars.js, depthChaptersEnergy.js, almanac.js or domains.js: nothing there. Verdict: nothing on main
+      asked 6 times in values. main, the key "TEMPLATED tpl_almanac · land.year.bind.hour.early" of depth.js, depthStars.js, depthChaptersEnergy.js, almanac.js or domains.js: nothing there. Judged: nothing on main
   18. tpl_chapters · TEMPLATED · land > - > harm_hour > year.early > -
-      asked 18 times in values. main, the key "TEMPLATED tpl_almanac · land.year.harm.hour.early" of depth.js, depthStars.js, depthChaptersEnergy.js, almanac.js or domains.js: nothing there. Verdict: nothing on main
+      asked 18 times in values. main, the key "TEMPLATED tpl_almanac · land.year.harm.hour.early" of depth.js, depthStars.js, depthChaptersEnergy.js, almanac.js or domains.js: nothing there. Judged: nothing on main
   19. tpl_depth · STRUCTURE · status > - > piancai_ge.strained.none > - > -
-      asked 2 times in values. main, the key "STRUCTURE piancai_ge · status.strained.none" of depth.js, depthStars.js, depthChaptersEnergy.js, almanac.js or domains.js: nothing there. Verdict: nothing on main
+      asked 2 times in values. main, the key "STRUCTURE piancai_ge · status.strained.none" of depth.js, depthStars.js, depthChaptersEnergy.js, almanac.js or domains.js: nothing there. Judged: nothing on main
   20. tpl_depth · STRUCTURE · status > - > 建禄|formed|none|- > - > -
-      asked 28 times in values. main, the key "STRUCTURE jianlu_ge · status.formed.none" of depth.js, depthStars.js, depthChaptersEnergy.js, almanac.js or domains.js: "Your strength has a place to go, a role that pays your effort or a trade that t. Verdict: nothing at this address, the key is found at its other address with main's words
+      asked 28 times in values. main, the key "STRUCTURE jianlu_ge · status.formed.none" of depth.js, depthStars.js, depthChaptersEnergy.js, almanac.js or domains.js: "Your strength has a place to go, a role that pays your effort or a trade that t. Judged: nothing at this address, the key is found at its other address with main's words
   21. tpl_depth · TEMPLATED · bond > - > bind_year_month > coming > -
-      asked 3 times in values. main, the key "TEMPLATED tpl_depth · bond.bind.year_month.coming" of depth.js, depthStars.js, depthChaptersEnergy.js, almanac.js or domains.js: nothing there. Verdict: nothing on main
+      asked 3 times in values. main, the key "TEMPLATED tpl_depth · bond.bind.year_month.coming" of depth.js, depthStars.js, depthChaptersEnergy.js, almanac.js or domains.js: nothing there. Judged: nothing on main
   22. tpl_depth · TEMPLATED · bond > - > harm_year_month > coming > -
-      asked 3 times in values. main, the key "TEMPLATED tpl_depth · bond.harm.year_month.coming" of depth.js, depthStars.js, depthChaptersEnergy.js, almanac.js or domains.js: nothing there. Verdict: nothing on main
+      asked 3 times in values. main, the key "TEMPLATED tpl_depth · bond.harm.year_month.coming" of depth.js, depthStars.js, depthChaptersEnergy.js, almanac.js or domains.js: nothing there. Judged: nothing on main
   23. tpl_depth · TEMPLATED · year_bond > - > bind_hour > - > -
-      asked 5 times in g3res,g3keys. main, the key "TEMPLATED tpl_depth · year_bond.bind.hour" of depth.js: nothing there. Verdict: nothing on main
+      asked 5 times in g3res,g3keys. main, the key "TEMPLATED tpl_depth · year_bond.bind.hour" of depth.js: nothing there. Judged: nothing on main
   24. tpl_depth · TEMPLATED · year_bond > - > harm_hour > - > -
-      asked 107 times in g3res,g3keys. main, the key "TEMPLATED tpl_depth · year_bond.harm.hour" of depth.js: nothing there. Verdict: nothing on main
+      asked 107 times in g3res,g3keys. main, the key "TEMPLATED tpl_depth · year_bond.harm.hour" of depth.js: nothing there. Judged: nothing on main
   25. tpl_domains · domain_gaps > - > Love_hour > - > -
-      asked 336 times in resolvers.live,resolvers.dev,values. main, the key "TEMPLATED tpl_domains · domain_gaps.Love.hour" of depth.js, depthStars.js, depthChaptersEnergy.js, almanac.js or domains.js: nothing there. Verdict: nothing on main
+      asked 336 times in resolvers.live,resolvers.dev,values. main, the key "TEMPLATED tpl_domains · domain_gaps.Love.hour" of depth.js, depthStars.js, depthChaptersEnergy.js, almanac.js or domains.js: nothing there. Judged: nothing on main
   26. tpl_domains · domain_gaps > - > Love_month > - > -
-      asked 154 times in resolvers.live,resolvers.dev,values. main, the key "TEMPLATED tpl_domains · domain_gaps.Love.month" of depth.js, depthStars.js, depthChaptersEnergy.js, almanac.js or domains.js: nothing there. Verdict: nothing on main
+      asked 154 times in resolvers.live,resolvers.dev,values. main, the key "TEMPLATED tpl_domains · domain_gaps.Love.month" of depth.js, depthStars.js, depthChaptersEnergy.js, almanac.js or domains.js: nothing there. Judged: nothing on main
   27. tpl_year · animal > 乙巳 > clash_day > - > -
-      asked 103 times in g3res,g3keys. main, the key "animal.乙巳.clash.day" of year.js: nothing there. Verdict: nothing on main
+      asked 103 times in g3res,g3keys. main, the key "animal.乙巳.clash.day" of year.js: nothing there. Judged: nothing on main
   28. tpl_year · animal > 戊申 > punish_day > - > -
-      asked 7 times in g3res,g3keys. main, the key "animal.戊申.punish.day" of year.js: nothing there. Verdict: nothing on main
+      asked 7 times in g3res,g3keys. main, the key "animal.戊申.punish.day" of year.js: nothing there. Judged: nothing on main
   29. tpl_year · closing > 乙巳 > grow > - > -
-      asked 511 times in g3res,g3keys. main, the key "closing.乙巳.grow" of year.js: nothing there. Verdict: nothing on main
+      asked 511 times in g3res,g3keys. main, the key "closing.乙巳.grow" of year.js: nothing there. Judged: nothing on main
   30. tpl_year · closing > 戊申 > keep > - > -
-      asked 3 times in g3res,g3keys. main, the key "closing.戊申.even" of year.js: nothing there. Verdict: nothing on main
+      asked 3 times in g3res,g3keys. main, the key "closing.戊申.even" of year.js: nothing there. Judged: nothing on main
   31. tpl_year · feel > 乙巳 > action.grow > - > -
-      asked 35 times in g3res,g3keys. main, the key "feel.乙巳.action.grow" of year.js: nothing there. Verdict: nothing on main
+      asked 35 times in g3res,g3keys. main, the key "feel.乙巳.action.grow" of year.js: nothing there. Judged: nothing on main
   32. tpl_year · feel > 戊申 > expression.heavy > - > -
-      asked 9 times in g3res,g3keys. main, the key "feel.戊申.expression.heavy" of year.js: nothing there. Verdict: nothing on main
+      asked 9 times in g3res,g3keys. main, the key "feel.戊申.expression.heavy" of year.js: nothing there. Judged: nothing on main
   33. tpl_year · lived.animal > 丁未 > bind_day > - > -
-      asked 33 times in g3res,g3keys. main, the key "lived.animal.丁未.bind.day" of year.js: nothing there. Verdict: nothing on main
+      asked 33 times in g3res,g3keys. main, the key "lived.animal.丁未.bind.day" of year.js: nothing there. Judged: nothing on main
   34. tpl_year · lived.animal > 戊申 > clash_month > - > -
-      asked 3 times in g3res,g3keys. main, the key "lived.animal.戊申.clash.month" of year.js: nothing there. Verdict: nothing on main
+      asked 3 times in g3res,g3keys. main, the key "lived.animal.戊申.clash.month" of year.js: nothing there. Judged: nothing on main
   35. tpl_year · lived.closing > 丁未 > grow > - > -
-      asked 417 times in g3res,g3keys. main, the key "lived.closing.丁未.grow" of year.js: nothing there. Verdict: nothing on main
+      asked 417 times in g3res,g3keys. main, the key "lived.closing.丁未.grow" of year.js: nothing there. Judged: nothing on main
   36. tpl_year · lived.closing > 戊申 > grow > - > -
-      asked 25 times in g3res,g3keys. main, the key "lived.closing.戊申.grow" of year.js: nothing there. Verdict: nothing on main
+      asked 25 times in g3res,g3keys. main, the key "lived.closing.戊申.grow" of year.js: nothing there. Judged: nothing on main
   37. tpl_year · lived.feel > 丁未 > action.grow > - > -
-      asked 33 times in g3res,g3keys. main, the key "lived.feel.丁未.action.grow" of year.js: nothing there. Verdict: nothing on main
+      asked 33 times in g3res,g3keys. main, the key "lived.feel.丁未.action.grow" of year.js: nothing there. Judged: nothing on main
   38. tpl_year · lived.feel > 戊申 > action.even > - > -
-      asked 3 times in g3res,g3keys. main, the key "lived.feel.戊申.action.even" of year.js: nothing there. Verdict: nothing on main
+      asked 3 times in g3res,g3keys. main, the key "lived.feel.戊申.action.even" of year.js: nothing there. Judged: nothing on main
   39. tpl_year · lived.makeup > 丁未 > action.grow > - > -
-      asked 33 times in g3res,g3keys. main, the key "lived.makeup.丁未.action.grow" of year.js: nothing there. Verdict: nothing on main
+      asked 33 times in g3res,g3keys. main, the key "lived.makeup.丁未.action.grow" of year.js: nothing there. Judged: nothing on main
   40. tpl_year · lived.makeup > 戊申 > action.even > - > -
-      asked 3 times in g3res,g3keys. main, the key "lived.makeup.戊申.action.even" of year.js: nothing there. Verdict: nothing on main
+      asked 3 times in g3res,g3keys. main, the key "lived.makeup.戊申.action.even" of year.js: nothing there. Judged: nothing on main
   41. tpl_year · lived.mantra > 丁未 > action.grow > - > -
-      asked 33 times in g3res,g3keys. main, the key "lived.mantra.丁未.action.grow" of year.js: nothing there. Verdict: nothing on main
+      asked 33 times in g3res,g3keys. main, the key "lived.mantra.丁未.action.grow" of year.js: nothing there. Judged: nothing on main
   42. tpl_year · lived.mantra > 戊申 > action.even > - > -
-      asked 3 times in g3res,g3keys. main, the key "lived.mantra.戊申.action.even" of year.js: nothing there. Verdict: nothing on main
+      asked 3 times in g3res,g3keys. main, the key "lived.mantra.戊申.action.even" of year.js: nothing there. Judged: nothing on main
   43. tpl_year · lived.seasons > 丁未 > action.grow > - > -
-      asked 97 times in g3res,g3keys. main, the key "lived.seasons.丁未.action.grow" of year.js: nothing there. Verdict: nothing on main
+      asked 97 times in g3res,g3keys. main, the key "lived.seasons.丁未.action.grow" of year.js: nothing there. Judged: nothing on main
   44. tpl_year · lived.seasons > 戊申 > action.even > - > -
-      asked 3 times in g3res,g3keys. main, the key "lived.seasons.戊申.action.even" of year.js: nothing there. Verdict: nothing on main
+      asked 3 times in g3res,g3keys. main, the key "lived.seasons.戊申.action.even" of year.js: nothing there. Judged: nothing on main
   45. tpl_year · lived.title.animal > - > 丁未 > - > -
-      asked 865 times in g3res,g3keys. main, the key "lived.title.animal.丁未" of year.js: nothing there. Verdict: nothing on main
+      asked 865 times in g3res,g3keys. main, the key "lived.title.animal.丁未" of year.js: nothing there. Judged: nothing on main
   46. tpl_year · lived.title.animal > - > 乙巳 > - > -
-      asked 919 times in g3res,g3keys. main, the key "lived.title.animal.乙巳" of year.js: nothing there. Verdict: nothing on main
+      asked 919 times in g3res,g3keys. main, the key "lived.title.animal.乙巳" of year.js: nothing there. Judged: nothing on main
   47. tpl_year · lived.title.domain > - > Career > - > -
-      asked 1987 times in g3res,g3keys. main, the key "lived.title.domain.Career" of year.js: nothing there. Verdict: nothing on main
+      asked 1987 times in g3res,g3keys. main, the key "lived.title.domain.Career" of year.js: nothing there. Judged: nothing on main
   48. tpl_year · lived.title.domain > - > Health > - > -
-      asked 879 times in g3res,g3keys. main, the key "lived.title.domain.Health" of year.js: nothing there. Verdict: nothing on main
+      asked 879 times in g3res,g3keys. main, the key "lived.title.domain.Health" of year.js: nothing there. Judged: nothing on main
   49. tpl_year · lived.title.land > - > day > - > -
-      asked 1129 times in g3res,g3keys. main, the key "lived.title.land.day" of year.js: nothing there. Verdict: nothing on main
+      asked 1129 times in g3res,g3keys. main, the key "lived.title.land.day" of year.js: nothing there. Judged: nothing on main
   50. tpl_year · lived.title.land > - > month > - > -
-      asked 1101 times in g3res,g3keys. main, the key "lived.title.land.month" of year.js: nothing there. Verdict: nothing on main
+      asked 1101 times in g3res,g3keys. main, the key "lived.title.land.month" of year.js: nothing there. Judged: nothing on main
   51. tpl_year · lived.title.makeup > - > one > - > -
-      asked 2863 times in g3res,g3keys. main, the key "lived.title.makeup" of year.js: nothing there. Verdict: nothing on main
+      asked 2863 times in g3res,g3keys. main, the key "lived.title.makeup" of year.js: nothing there. Judged: nothing on main
   52. tpl_year · lived.title.react > - > bijie_cai.self > - > -
-      asked 507 times in g3res,g3keys. main, the key "lived.title.react.bijie_cai.self" of year.js: nothing there. Verdict: nothing on main
+      asked 507 times in g3res,g3keys. main, the key "lived.title.react.bijie_cai.self" of year.js: nothing there. Judged: nothing on main
   53. tpl_year · lived.title.react > - > guansha.officer > - > -
-      asked 319 times in g3res,g3keys. main, the key "lived.title.react.guansha.officer" of year.js: nothing there. Verdict: nothing on main
+      asked 319 times in g3res,g3keys. main, the key "lived.title.react.guansha.officer" of year.js: nothing there. Judged: nothing on main
   54. tpl_year · lived.title.star > - > guasu > - > -
-      asked 217 times in g3res,g3keys. main, the key "lived.title.star.guasu" of year.js: nothing there. Verdict: nothing on main
+      asked 217 times in g3res,g3keys. main, the key "lived.title.star.guasu" of year.js: nothing there. Judged: nothing on main
   55. tpl_year · lived.title.star > - > taohua > - > -
-      asked 307 times in g3res,g3keys. main, the key "lived.title.star.taohua" of year.js: nothing there. Verdict: nothing on main
+      asked 307 times in g3res,g3keys. main, the key "lived.title.star.taohua" of year.js: nothing there. Judged: nothing on main
   56. tpl_year · lived.title.world > - > one > body > -
-      asked 2863 times in g3res,g3keys. main, the key "lived.title.world.body" of year.js: nothing there. Verdict: nothing on main
+      asked 2863 times in g3res,g3keys. main, the key "lived.title.world.body" of year.js: nothing there. Judged: nothing on main
   57. tpl_year · lived.title.world > - > one > sign > -
-      asked 2863 times in g3res,g3keys. main, the key "lived.title.world.sign" of year.js: nothing there. Verdict: nothing on main
+      asked 2863 times in g3res,g3keys. main, the key "lived.title.world.sign" of year.js: nothing there. Judged: nothing on main
   58. tpl_year · lived.world > - > 2024 > asks > -
-      asked 109 times in g3res,g3keys. main, the key "lived.world.甲辰.asks" of year.js: nothing there. Verdict: nothing on main
+      asked 109 times in g3res,g3keys. main, the key "lived.world.甲辰.asks" of year.js: nothing there. Judged: nothing on main
   59. tpl_year · lived.world > - > 2027 > asks > -
-      asked 865 times in g3res,g3keys. main, the key "lived.world.丁未.asks" of year.js: nothing there. Verdict: nothing on main
+      asked 865 times in g3res,g3keys. main, the key "lived.world.丁未.asks" of year.js: nothing there. Judged: nothing on main
   60. tpl_year · lived.worldname > - > 2024 > - > -
-      asked 109 times in g3res,g3keys. main, the key "lived.worldname.甲辰" of year.js: nothing there. Verdict: nothing on main
+      asked 109 times in g3res,g3keys. main, the key "lived.worldname.甲辰" of year.js: nothing there. Judged: nothing on main
   61. tpl_year · lived.worldname > - > 2027 > - > -
-      asked 865 times in g3res,g3keys. main, the key "lived.worldname.丁未" of year.js: nothing there. Verdict: nothing on main
+      asked 865 times in g3res,g3keys. main, the key "lived.worldname.丁未" of year.js: nothing there. Judged: nothing on main
   62. tpl_year · makeup > 乙巳 > action.grow > - > -
-      asked 35 times in g3res,g3keys. main, the key "makeup.乙巳.action.grow" of year.js: nothing there. Verdict: nothing on main
+      asked 35 times in g3res,g3keys. main, the key "makeup.乙巳.action.grow" of year.js: nothing there. Judged: nothing on main
   63. tpl_year · makeup > 戊申 > expression.heavy > - > -
-      asked 9 times in g3res,g3keys. main, the key "makeup.戊申.expression.heavy" of year.js: nothing there. Verdict: nothing on main
+      asked 9 times in g3res,g3keys. main, the key "makeup.戊申.expression.heavy" of year.js: nothing there. Judged: nothing on main
   64. tpl_year · mantra > 乙巳 > action.grow > - > -
-      asked 35 times in g3res,g3keys. main, the key "mantra.乙巳.action.grow" of year.js: nothing there. Verdict: nothing on main
+      asked 35 times in g3res,g3keys. main, the key "mantra.乙巳.action.grow" of year.js: nothing there. Judged: nothing on main
   65. tpl_year · mantra > 戊申 > expression.heavy > - > -
-      asked 9 times in g3res,g3keys. main, the key "mantra.戊申.expression.heavy" of year.js: nothing there. Verdict: nothing on main
+      asked 9 times in g3res,g3keys. main, the key "mantra.戊申.expression.heavy" of year.js: nothing there. Judged: nothing on main
   66. tpl_year · seasons > 乙巳 > action.grow > - > -
-      asked 35 times in g3res,g3keys. main, the key "seasons.乙巳.action.grow" of year.js: nothing there. Verdict: nothing on main
+      asked 35 times in g3res,g3keys. main, the key "seasons.乙巳.action.grow" of year.js: nothing there. Judged: nothing on main
   67. tpl_year · seasons > 戊申 > expression.grow > - > -
-      asked 3 times in g3res,g3keys. main, the key "seasons.戊申.expression.grow" of year.js: nothing there. Verdict: nothing on main
+      asked 3 times in g3res,g3keys. main, the key "seasons.戊申.expression.grow" of year.js: nothing there. Judged: nothing on main
   68. tpl_year · tease > - > 乙巳 > advisor > -
-      asked 919 times in g3res,g3keys. main, the key "tease.advisor.乙巳" of year.js: nothing there. Verdict: nothing on main
+      asked 919 times in g3res,g3keys. main, the key "tease.advisor.乙巳" of year.js: nothing there. Judged: nothing on main
   69. tpl_year · tease > - > 戊申 > seeker > -
-      asked 55 times in g3res,g3keys. main, the key "tease.seeker.戊申" of year.js: nothing there. Verdict: nothing on main
+      asked 55 times in g3res,g3keys. main, the key "tease.seeker.戊申" of year.js: nothing there. Judged: nothing on main
   70. tpl_year · title.animal > - > 戊申 > - > -
-      asked 109 times in g3res,g3keys. main, the key "title.animal.戊申" of year.js: nothing there. Verdict: nothing on main
+      asked 109 times in g3res,g3keys. main, the key "title.animal.戊申" of year.js: nothing there. Judged: nothing on main
   71. tpl_year · title.animal > - > 甲辰 > - > -
-      asked 217 times in g3res,g3keys. main, the key "title.animal.甲辰" of year.js: nothing there. Verdict: nothing on main
+      asked 217 times in g3res,g3keys. main, the key "title.animal.甲辰" of year.js: nothing there. Judged: nothing on main
   72. tpl_year · world > - > 2024 > asks > -
-      asked 109 times in g3res,g3keys. main, the key "world.甲辰.asks" of year.js: nothing there. Verdict: nothing on main
+      asked 109 times in g3res,g3keys. main, the key "world.甲辰.asks" of year.js: nothing there. Judged: nothing on main
   73. tpl_year · world > - > 2025 > light > -
-      asked 919 times in g3res,g3keys. main, the key "world.乙巳.light" of year.js: nothing there. Verdict: nothing on main
+      asked 919 times in g3res,g3keys. main, the key "world.乙巳.light" of year.js: nothing there. Judged: nothing on main
   74. tpl_year · worldname > - > 2024 > - > -
-      asked 109 times in g3res,g3keys. main, the key "worldname.甲辰" of year.js: nothing there. Verdict: nothing on main
+      asked 109 times in g3res,g3keys. main, the key "worldname.甲辰" of year.js: nothing there. Judged: nothing on main
   75. tpl_year · worldname > - > 2025 > - > -
-      asked 919 times in g3res,g3keys. main, the key "worldname.乙巳" of year.js: nothing there. Verdict: nothing on main
+      asked 919 times in g3res,g3keys. main, the key "worldname.乙巳" of year.js: nothing there. Judged: nothing on main

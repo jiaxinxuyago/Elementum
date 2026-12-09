@@ -2,3 +2,7 @@
 build-reading-content --check on the planted checkout: exit 1
 ✓ qa-reading-content: the reader gives the file's own words (8733 units of 283 variables through unit(), 233 out of reach, the early slice's 60 units equal the whole file's, a miss is null and reported). 29 checks.
 qa-reading-content on the planted checkout: exit 0
+  ✗ whenWord day: main "today" | stack "this day"
+  ✗ allQuiet day: main ["All eight parts of your life are quiet ","today","."] | stack ["All eight parts of your life are quiet ","this day","."]
+718 frames asked over inputs a page can hand them, 2 differ from the expression main typed
+79 stray inputs no page can hand them, 77 give other words than main's expression (main prints the raw value, the stack prints nothing or keeps the fill-in). The first of them:

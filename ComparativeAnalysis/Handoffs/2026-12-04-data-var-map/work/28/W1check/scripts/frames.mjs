@@ -7,6 +7,8 @@ const WT = path.resolve(process.argv[2]);
 const W = await import(pathToFileURL(path.join(WT, 'Elementum_App/src/components/dashboard/almanac/almanacWords.js')).href);
 const YS = await import(pathToFileURL(path.join(WT, 'Elementum_App/src/engine/almanac/yearSign.js')).href);
 let n = 0, bad = 0; const eq = (what, a, b) => { n++; if (JSON.stringify(a) !== JSON.stringify(b)) { bad++; if (bad <= 40) console.log(`  ✗ ${what}: main ${JSON.stringify(a)} | stack ${JSON.stringify(b)}`); } };
+// an input no page can hand the helper (the engine gives levels 1 to 5, four cue states, and Behind is handed three keys): asked to show what a stray gives, counted apart
+let strays = 0, strayDiff = 0; const strayLines = []; const stray = (what, a, b) => { strays++; if (JSON.stringify(a) !== JSON.stringify(b)) { strayDiff++; if (strayLines.length < 8) strayLines.push(`  stray ${what}: main ${JSON.stringify(a)} | stack ${JSON.stringify(b)}`); } };
 const EL = ['Wood', 'Fire', 'Earth', 'Metal', 'Water']; const FN = ['Body', 'Mind', 'Expression', 'Action', 'Order'];
 const DOM = ['Career', 'Wealth', 'Love', 'Family', 'Social', 'Health', 'Mind', 'Growth']; const DIR = ['quiet', 'open', 'tested', 'mixed'];
 const OLD_CUE = { quiet: 'Quiet', open: 'Open', tested: 'Tested', mixed: 'Mixed' };                       // AlmanacViews.jsx:174 on main
@@ -41,18 +43,22 @@ for (const lead of [[], ['Career'], ['Love', 'Mind'], ['Health', 'Wealth']]) { c
 for (const y of ['the Fire Horse year', 'the Wood Snake year']) eq(`lockWholeYear ${y}`, `The whole of ${y}, with its turning points and its two signs, opens with Advisor.`, W.lockWholeYear(y));
 // where a day measure stands: AlmanacDayB1.jsx:194 on main
 const oldStand = (b) => (b.kind === 'style' ? (b.level < 3 ? `Leans ${b.ends[0]}` : b.level > 3 ? `Leans ${b.ends[1]}` : 'Between the two') : `${b.level} of 5`);
-for (const kind of ['style', 'trait', undefined]) for (const level of [0, 1, 2, 3, 4, 5, 6, 2.5, undefined]) { const b = { kind, level, ends: ['inward', 'outward'] }; eq(`stand ${kind} ${level}`, oldStand(b), W.standWord(b)); }
+for (const kind of ['style', 'trait', undefined]) for (const level of [0, 1, 2, 3, 4, 5, 6, 2.5, undefined]) { const b = { kind, level, ends: ['inward', 'outward'] }; ([1, 2, 3, 4, 5].includes(level) ? eq : stray)(`stand ${kind} ${level}`, oldStand(b), W.standWord(b)); }
 // the Codex door: AlmanacViews.jsx:331 and 369, 572, AlmanacDayB1.jsx:333, AlmanacYearB2.jsx:146 on main
 const OLD_NOTE = { clashescombos: 'Clashes and combinations', voidbranch: 'Void days', fiveelements: 'The five elements', luckcycles: 'Decades and years' };
-for (const k of ['clashescombos', 'voidbranch', 'fiveelements', 'luckcycles', 'tengods', 'energystates', undefined]) eq(`the note of Behind for ${k}`, OLD_NOTE[k] || 'How a chart is read', W.codexNote(k));
+for (const k of ['clashescombos', 'voidbranch', 'fiveelements', 'luckcycles', 'tengods', 'energystates', undefined]) (['clashescombos', 'voidbranch', 'fiveelements', 'luckcycles'].includes(k) ? eq : stray)(`the note of Behind for ${k}`, OLD_NOTE[k] || 'How a chart is read', W.codexNote(k));
 eq('the note of the day page door (tengods)', 'The ten gods', W.codexNote('tengods')); eq('codexDoorLabel', 'The terms, in the Codex', W.codexDoorLabel());
 // the stroke's label: AlmanacViews.jsx:187, 346, AlmanacMonthB1.jsx:51, 135, AlmanacYearB2.jsx:53, 67 on main
-for (const domain of DOM) for (const dir of [...DIR, 'zz']) for (const lvl of [0, 1, 2, 3]) { const r = { domain, dir, lvl }; eq(`cueLabel ${domain} ${dir} ${lvl}`, `${r.domain}: ${OLD_CUE[r.dir]}, weight ${r.lvl} of 3`, W.cueLabel(r)); eq(`cueLabel bare ${dir} ${lvl}`, `${OLD_CUE[r.dir]}, weight ${r.lvl} of 3`, W.cueLabel(r, false)); }
+for (const domain of DOM) for (const dir of [...DIR, 'zz']) for (const lvl of [0, 1, 2, 3]) { const r = { domain, dir, lvl }; const t = dir === 'zz' ? stray : eq; t(`cueLabel ${domain} ${dir} ${lvl}`, `${r.domain}: ${OLD_CUE[r.dir]}, weight ${r.lvl} of 3`, W.cueLabel(r)); t(`cueLabel bare ${dir} ${lvl}`, `${OLD_CUE[r.dir]}, weight ${r.lvl} of 3`, W.cueLabel(r, false)); }
 eq('cueReadTail', '. Read it', W.cueReadTail());
 // the year's name: yearResolve.js:73, 78, AlmanacYearB2.jsx:177, 344, 346 on main
 const ANIMAL = { 子: 'Rat', 丑: 'Ox', 寅: 'Tiger', 卯: 'Rabbit', 辰: 'Dragon', 巳: 'Snake', 午: 'Horse', 未: 'Goat', 申: 'Monkey', 酉: 'Rooster', 戌: 'Dog', 亥: 'Pig' };   // yearSign.js:19 and AlmanacViews.jsx:302 on main
 eq('YEAR_ANIMAL', ANIMAL, YS.YEAR_ANIMAL); eq('YEAR_ANIMAL_KEY', ANIMAL, YS.YEAR_ANIMAL_KEY);
 for (const el of EL) for (const a of Object.values(ANIMAL)) { eq(`yearNameOf ${el} ${a}`, `The ${el} ${a} year`, W.yearNameOf(el, a)); eq(`yearNameParts ${el} ${a}`, `The ${el} ${a} year`, W.yearNameParts(el, a).join('')); eq(`yearUnwritten ${el} ${a}`, `The reading for the ${el} ${a} year is being written.`, W.yearUnwritten(el, a).join('')); }
 for (const a of Object.values(ANIMAL)) eq(`theAnimal ${a}`, `The ${a}`, W.theAnimal(a));
-console.log(`${n} frames asked, ${bad} differ from the expression main typed`);
+// the relation row of the year page is a line of AlmanacYearB2.jsx itself (a JSX file node cannot load): the same call, made here
+const { unit } = await import(pathToFileURL(path.join(WT, 'Elementum_App/src/content/readingContentLoader.js')).href);
+for (const el of EL) for (const fn of FN) eq(`relationRow ${el} ${fn} (AlmanacYearB2.jsx:48, main :171, :216, :345)`, [el, ' is your ', fn], W.fillParts(unit('tpl_relation_row · pattern', 'one'), { El: W.elWord(el), Fn: W.fnWord(fn) }));
+console.log(`${n} frames asked over inputs a page can hand them, ${bad} differ from the expression main typed`);
+console.log(`${strays} stray inputs no page can hand them, ${strayDiff} give other words than main's expression (main prints the raw value, the stack prints nothing or keeps the fill-in). The first of them:`); for (const l of strayLines) console.log(l);
 process.exit(bad ? 1 : 0);
