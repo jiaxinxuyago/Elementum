@@ -35,3 +35,10 @@ Worktree: scratchpad/wt27, from origin/main 8f806eee.
 - [x] SUMMARY.md written. Frozen: wt27 at 910d46f3, three local commits on origin/main 0052803c, nothing uncommitted, not pushed.
 - OPEN, for a ruling: a planned variable's words enter the content file (the content tool takes every pointer whatever the status). Patch ready, not applied: patches/content-leaves-planned-out.patch.
 - Left in place: scratch worktree wt27s at 2beb91bf (all 328 rows filled, with the patch applied uncommitted). Proof only, never push.
+
+## After the ruling (apply the patch, fourth commit)
+- Ruling received: a planned variable's words stay in the station and out of the content file until its status is live. Patch applied in wt27 (uncommitted). To do: the sync's message, README line, proof of the flip on scratch, content file byte for byte main's, rebase, gates, SUMMARY.
+- [x] Fourth commit: the patch, the sync's message, comments, README line, stationViews sentence. Rebased onto 705df19e: e34b7bf3, 5ad9e5db, 758cb5f3, f3ed3566 (head).
+- [x] logs/proof-p5-planned-out.log (scripts/p5-planned-out.sh, flip.mjs): A to G pass. Planned words out, live flip brings 84 units in at the right address, flip back gives main's file to the byte.
+- [x] Gates on f3ed3566 (logs/gates.log): all pass, live dist byte for byte main's (705df19e).
+- [x] logs/prove-generators-head.out.txt on f3ed3566: 42 of 42 modes, 0 differences. Frozen at f3ed3566, nothing uncommitted, not pushed.

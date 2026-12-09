@@ -69,3 +69,29 @@ Main moved once while I worked (8f806eee to 0052803c, notes only). Rebased, no g
 - `MEASURES.function_line`: its 75 drafts stay in `retired_gloss.lines`. The keys follow the map's member (`<bar>.<band>.<side>`), the drafts are keyed `<bar>.<side>.<band>` with catalyst and friction for grow and release. Whoever revives them maps one onto the other.
 - The 209 year rows keep B30's rule (the key is worked out from a written sign, nothing is in `units` until the line is typed). Not changed.
 - The twin's "To write" paragraph still ends "The others wait for a place in the station" where no other row waits. Main's sentence, left as it is.
+
+## After the ruling (9 December): a planned variable's words stay out of the content file
+
+The director's ruling: apply the patch. The content file holds the words the app shows. A planned variable's words stay in the station and its md, and out of the content file, until its status in the map becomes live, which is the act of whoever builds its screen. The section "One thing waits for a ruling" above is closed by this.
+
+Four local commits on origin/main 705df19e (rebased, main moved by notes only), not pushed: e34b7bf3, 5ad9e5db, 758cb5f3 and the head f3ed3566 (the ruling).
+
+What the fourth commit holds:
+
+- `build-reading-content.mjs` leaves out a variable whose status is planned, whatever the station holds for it, and says how many written lines it left out. Partial and dormant variables stay in. `--check` holds the file to the same rule.
+- `sync-md-to-station.mjs` says it plainly each time a word of a planned variable is written, a row filled or a written word polished, in `--dry` too: the word is kept in the station and its md twin, left out of the content file, and reaches the app when the status of the variable in the map becomes live. It names each word.
+- `Reading/Database/templates/README.md`, item 2: one line on this. `stationViews.mjs`: the record of a planned variable with lines written says they stay out until it is live.
+
+Proof on the scratch copy (`scripts/p5-planned-out.sh`, `logs/proof-p5-planned-out.log`):
+
+- A. The tree as built: `--check` exit 0, the content file byte for byte origin/main's (8,710 units of 282 variables).
+- B. One row of a planned variable written from the md: the sync says the sentence above and names the word. The word is at its key, the row left, 536, 536, 536, status planned. The content file is byte for byte main's ("1 written line of planned variables left out"), `--check` and the md check exit 0.
+- C. The same word polished in the md: the sync says it again, the old word goes to `__ore`, the content file is byte for byte main's.
+- D. All 328 rows filled: the content file is byte for byte main's, 328 lines left out, `--check` exit 0.
+- E. `ELEMENT_GOD.edge_latent` and `tpl_almanac · ENERGY · day_portrait` made live in `variables.json`: the four map steps exit 0, the file holds 8,794 units of 284 variables. 50 of 50 and 34 of 34 written lines come back through the app's loader at the map's address (`unit("ELEMENT_GOD.edge_latent", "木_比肩", "-", "-")`, `unit("tpl_almanac · ENERGY · day_portrait", "body.core_over", "1", "-")`). The two variables are the only ones added, 0 removed, 0 changed among the 282.
+- F. Both made planned again: the content file is byte for byte main's.
+- G. The 282 variables in the file are 267 live, 9 dormant and 6 partial. None changed: the file is main's to the byte in A, B, C, D and F.
+
+Gates on f3ed3566, main 705df19e (`logs/gates.log`. The gates before the ruling are in `logs/gates-before-ruling.log`): the four map steps (wrote 0, wrote 0, `--check` exit 0), content check current, md check passes, lock check 1,100 words, no recount warning, 537, 537, 537, eslint 0 errors and 91 warnings, `npm run check` exit 0, `npm run build` exit 0, the live dist byte for byte main's (334 files, `logs/dist-diff.txt` empty, no DevBar, data-devbar or dataVarMap). `logs/prove-generators-head.out.txt`: the 42 tool modes again on f3ed3566, 0 differences in each.
+
+For whoever makes a planned variable live: the map asks for `written` equal to `units`, a page, and for a new axis whose last planned variable it is, the tier of the axis changed in the same edit (the map fails and says so otherwise). `MEASURES.day_ask` and `pair_ask` have no page yet.
