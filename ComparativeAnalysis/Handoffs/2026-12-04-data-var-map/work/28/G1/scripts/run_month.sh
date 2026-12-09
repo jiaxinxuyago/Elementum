@@ -11,3 +11,9 @@ for i in 1 2 3; do
     node tools/qa-words-same.mjs capture --dist $dist --out $S/G1/proof/month/$name --cases c08 --tiers seeker --routes app-month --port 5318 --par 1 --shots none --label "the month page as Seeker, walk $i of ${b%%:*}" >> $S/G1/proof/month/$name.log 2>&1
   done
 done
+# In the same slot, right after (one browser at a time, --par 2): the walk of G1's dev build, so it does not queue
+# again behind the long walks of the other batches. The chain (run_walks.sh) then finds "B_dev exit 0" and skips it.
+if ! grep -q "^B_dev exit 0" $S/G1/proof/B_dev.log 2>/dev/null; then
+  node tools/qa-words-same.mjs capture --dist $S/G1/dist_g1_dev --out $S/G1/proof/B_dev --cases c08 --port 5311 --par 2 --label "B26 G1 (wtG1 on 29903c08, eight commits) dev build VITE_DEVTOOLS=1, c08" >> $S/G1/proof/B_dev.log 2>&1
+  echo "B_dev exit $?" >> $S/G1/proof/B_dev.log
+fi

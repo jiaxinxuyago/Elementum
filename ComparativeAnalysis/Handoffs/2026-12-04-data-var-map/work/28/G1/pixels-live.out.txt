@@ -1,0 +1,219 @@
+Where the screenshots of the live walks differ (scratchpad/G1/pix.mjs: the tool's own tolerance of 16 a channel, then the box the differing pixels sit in). 390 x 844 is 329,160 pixels.
+
+== main against main (A_live against C_live, the same bytes, both walked by L0)
+1628 screens in both, 1628 the same words, 1525 screenshots identical or within the tool's tolerance, 103 apart
+  c08|advisor|app-daymaster|button:By amount#0: 484 px in box x 38..360, y 144..708 of 390x844
+  c08|advisor|app-daymaster|button:ModeOrderMetal 64%#0 > button:Fire: open its sheet#0: 3 px in box x 301..372, y 381..383 of 390x844
+  c08|advisor|app-daymaster|button:RunUnderfueled2 of 7#0 > button:Back to Your reading#0: 489 px in box x 38..360, y 144..708 of 390x844
+  c08|advisor|app-daymaster|button:RunUnderfueled2 of 7#0 > button:Read it all as one page#0: 333 px in box x 60..301, y 168..662 of 390x844
+  c08|advisor|app-month|next > next > next > next > next > button:Read it all as one page#0: 269 px in box x 55..272, y 111..712 of 390x844
+  c08|advisor|app-reading|button:ArchetypeThe Oak#0: 706 px in box x 79..341, y 327..469 of 390x844
+  c08|advisor|app-reading|button:ArchetypeThe Oak#0 > next: 319 px in box x 37..297, y 365..406 of 390x844
+  c08|advisor|app-reading|button:ArchetypeThe Oak#0 > next > next: 263 px in box x 40..221, y 165..273 of 390x844
+  c08|advisor|app-reading|button:ArchetypeThe Oak#0 > next > next > next: 346 px in box x 75..327, y 165..765 of 390x844
+  c08|advisor|app-reading|button:ArchetypeThe Oak#0 > next > next > next > next: 255 px in box x 40..317, y 191..367 of 390x844
+  c08|advisor|app-reading|button:ArchetypeThe Oak#0 > next > next > next > next > next: 14 px in box x 102..105, y 166..170 of 390x844
+  c08|advisor|app-reading|button:ArchetypeThe Oak#0 > next > next > next > next > next > next: 726 px in box x 37..330, y 165..501 of 390x844
+  c08|advisor|app-reading|button:ArchetypeThe Oak#0 > next > next > next > next > next > next > button:Read it all as one page#0: 708 px in box x 37..341, y 325..767 of 390x844
+  c08|advisor|app-reading|button:ModeOrderMetal 64%#0 > button:Earth: open its sheet#0: 3 px in box x 301..372, y 381..383 of 390x844
+  c08|advisor|app-reading|button:ModeOrderMetal 64%#0 > button:Your seal: how am I running?#0: 144 px in box x 60..301, y 170..394 of 390x844
+  c08|advisor|app-reading|button:ModeOrderMetal 64%#0 > button:Your starsFive guests sit in your chart, and a helper is on #0: 150 px in box x 66..317, y 60..196 of 390x844
+  c08|advisor|app-reading|button:Your life chaptersYou are in your Late Chapter · a Water dec#0: 102 px in box x 43..295, y 186..447 of 390x844
+  c08|advisor|app-reading|button:Your life chaptersYou are in your Late Chapter · a Water dec#0 > next: 5 px in box x 47..131, y 310..339 of 390x844
+  c08|advisor|app-reading|button:Your life chaptersYou are in your Late Chapter · a Water dec#0 > next > next: 138 px in box x 47..172, y 309..344 of 390x844
+  c08|advisor|app-reading|button:Your life chaptersYou are in your Late Chapter · a Water dec#0 > next > next > next: 110 px in box x 47..170, y 309..321 of 390x844
+  c08|advisor|app-reading|button:Your life chaptersYou are in your Late Chapter · a Water dec#0 > next > next > next > next: 83 px in box x 47..157, y 309..339 of 390x844
+  c08|advisor|app-reading|button:Your life chaptersYou are in your Late Chapter · a Water dec#0 > next > next > next > next > next: 30 px in box x 151..238, y 403..492 of 390x844
+  c08|advisor|app-reading|button:Your life chaptersYou are in your Late Chapter · a Water dec#0 > next > next > next > next > next > next: 15 px in box x 63..144, y 208..746 of 390x844
+  c08|advisor|app-today|button:This yearFire draws on your reserves, and home shifts↓ weigh#0: 431 px in box x 55..324, y 118..722 of 390x844
+  c08|advisor|reveal|button:ArchetypeThe Oak#0 > button:Continue to your energies: swipe up or tap#0: 861 px in box x 24..355, y 394..776 of 390x844
+  c08|advisor|reveal|button:ArchetypeThe Oak#0 > button:Continue to your energies: swipe up or tap#0 > next: 861 px in box x 24..355, y 394..776 of 390x844
+  c08|advisor|reveal|button:ArchetypeThe Oak#0 > button:Continue to your energies: swipe up or tap#0 > next > next: 861 px in box x 24..355, y 394..776 of 390x844
+  c08|advisor|reveal|button:ArchetypeThe Oak#0 > button:Continue to your energies: swipe up or tap#0 > next > next > next: 861 px in box x 24..355, y 394..776 of 390x844
+  c08|advisor|reveal|button:ArchetypeThe Oak#0 > button:Continue to your energies: swipe up or tap#0 > next > next > next > next: 861 px in box x 24..355, y 394..776 of 390x844
+  c08|advisor|reveal|button:ArchetypeThe Oak#0 > button:Continue to your energies: swipe up or tap#0 > next > next > next > next > next: 861 px in box x 24..355, y 394..776 of 390x844
+  c08|advisor|reveal|button:ArchetypeThe Oak#0 > button:Continue to your energies: swipe up or tap#0 > next > next > next > next > next > next: 861 px in box x 24..355, y 394..776 of 390x844
+  c08|advisor|reveal|button:ModeOrderMetal 64%#0 > button:Metal: open its sheet#0: 237 px in box x 124..329, y 389..534 of 390x844
+  c08|advisor|reveal|button:RunUnderfueled2 of 7#0 > next > next > next > next > next > next > div:How am I running?UnderfueledAdds to youMind 22% · Body 1%Spe#0: 237 px in box x 124..329, y 389..534 of 390x844
+  c08|advisor|reveal|button:Wood, 1 percent, your core, and its relation with your core#0: 237 px in box x 124..329, y 389..534 of 390x844
+  c08|free|app-codex|: 192 px in box x 63..210, y 132..765 of 390x844
+  c08|free|app-codex|button:大运Life Chapters◆ Seeker#0: 192 px in box x 63..210, y 132..765 of 390x844
+  c08|free|app-daymaster|button:ArchetypeThe Oak#0 > next > next > next > next > next > next > button:Read it all as one page#0: 708 px in box x 37..341, y 325..767 of 390x844
+  c08|free|app-daymaster|button:Decade#0: 297 px in box x 66..360, y 145..708 of 390x844
+  c08|free|app-daymaster|button:ModeOrderMetal 64%#0: 374 px in box x 96..360, y 145..738 of 390x844
+  c08|free|app-daymaster|button:ModeOrderMetal 64%#0 > div:What does my chart ask for?ReleaseGrowNeed#0: 374 px in box x 96..360, y 145..738 of 390x844
+  c08|free|app-profile|button:Sign In / Create Account#0 > button:Create account#0: 1742 px in box x 98..292, y 584..650 of 390x844
+  c08|free|app-reading|: 489 px in box x 38..360, y 144..708 of 390x844
+  c08|free|app-reading|button:ArchetypeThe Oak#0 > button:Back to Your reading#0: 489 px in box x 38..360, y 144..708 of 390x844
+  c08|free|app-reading|button:ModeOrderMetal 64%#0 > button:Share your identity card#0: 78 px in box x 78..303, y 316..622 of 390x844
+  c08|free|app-reading|button:ModeOrderMetal 64%#0 > div:What does my chart ask for?ReleaseGrowNeed#0: 374 px in box x 96..360, y 145..738 of 390x844
+  c08|free|app-reading|button:NeedsWaterMind 22%#0 > button:Metal, 64 percent, friction, and its relation with your core#0: 374 px in box x 96..360, y 145..738 of 390x844
+  c08|free|app-reading|button:Your domainsFamily carries the most weight in your lifeFamil#0: 175 px in box x 38..313, y 126..138 of 390x844
+  c08|free|app-today|button:Life chapter · year 7 of 102020 to 2029#0: 102 px in box x 43..295, y 186..447 of 390x844
+  c08|free|app-year|button:Open with Advisor#0 > button:Open with Advisor#0: 55 px in box x 45..277, y 118..202 of 390x844
+  c08|free|chart-resonance|: 24 px in box x 103..300, y 122..133 of 390x844
+  c08|free|compat-friends|div:1990#0: 13 px in box x 182..205, y 189..552 of 390x844
+  c08|free|compat-friends|div:1996#0: 13 px in box x 182..205, y 189..552 of 390x844
+  c08|free|compat-reveal|button:Unlock the full reading with Seeker#0 > button:Unlock the full reading with Seeker#0: 38 px in box x 25..324, y 192..208 of 390x844
+  c08|free|loading|: 861 px in box x 55..145, y 309..345 of 390x844
+  c08|free|reveal|button:ArchetypeThe Oak#0 > next > next > next > next > next > next > button:Continue to your energies: swipe up or tap#0: 861 px in box x 24..355, y 394..776 of 390x844
+  c08|free|reveal|button:Birth chart ›#0: 44 px in box x 68..337, y 59..740 of 390x844
+  c08|free|reveal|button:ModeOrderMetal 64%#0 > button:Your domainsFamily carries the most weight in your lifeFamil#0: 237 px in box x 124..329, y 389..534 of 390x844
+  c08|free|reveal|button:Your domainsFamily carries the most weight in your lifeFamil#0: 237 px in box x 124..329, y 389..534 of 390x844
+  c08|free|step1|div:1972#0: 6 px in box x 185..187, y 497..585 of 390x844
+  c08|free|step2|div:January#0: 68 px in box x 165..249, y 256..585 of 390x844
+  c08|free|step3|button:Continue→#0: 68 px in box x 185..237, y 244..481 of 390x844
+  c08|free|step4a|button:Continue→#0: 13 px in box x 166..172, y 508..514 of 390x844
+  c08|free|step4|div:23:00#0: 68 px in box x 185..237, y 244..481 of 390x844
+  c08|free|step7a|div:20#0: 74 px in box x 78..298, y 176..547 of 390x844
+  c08|free|step7|button:Reveal My Nature#0: 861 px in box x 55..145, y 309..345 of 390x844
+  c08|free|step7|span:Skip for now#0: 867 px in box x 55..268, y 309..417 of 390x844
+  c08|free|welcome|button:Have an account?Sign in#0: 82 px in box x 30..229, y 331..442 of 390x844
+  c08|free|welcome|button:Have an account?Sign in#0 > button:Sign in#0: 1982 px in box x 99..292, y 559..625 of 390x844
+  c08|free|welcome|button:Open Your Reading→#0: 861 px in box x 55..145, y 309..345 of 390x844
+  c08|seeker|app-codex|button:Back#0: 246 px in box x 34..269, y 151..506 of 390x844
+  c08|seeker|app-codex|button:阴阳Yin / Yang Polarity◆ Seeker#0: 192 px in box x 63..210, y 132..765 of 390x844
+  c08|seeker|app-daymaster|button:ArchetypeThe Oak#0 > next > next > next > next > next > next > button:Back to Your reading#0: 489 px in box x 38..360, y 144..708 of 390x844
+  c08|seeker|app-daymaster|button:Birth chart ›#0: 44 px in box x 68..337, y 59..740 of 390x844
+  c08|seeker|app-daymaster|button:Metal, 64 percent, friction, and its relation with your core#0: 374 px in box x 96..360, y 145..738 of 390x844
+  c08|seeker|app-daymaster|button:ModeOrderMetal 64%#0 > button:Your starsFive guests sit in your chart, and a helper is on #0: 150 px in box x 66..317, y 60..196 of 390x844
+  c08|seeker|app-daymaster|button:ModeOrderMetal 64%#0 > div:What does my chart ask for?ReleaseGrowNeed#0: 374 px in box x 96..360, y 145..738 of 390x844
+  c08|seeker|app-guidance|button:BaZi Codex#0: 192 px in box x 63..210, y 132..765 of 390x844
+  c08|seeker|app-month|button:Almanac · Month#0: 340 px in box x 66..314, y 87..764 of 390x844
+  c08|seeker|app-month|next > next > next > next > next > div:What the month carriesMetal Order · you release itWater unde#0: 1 px in box x 249..249, y 239..239 of 390x844
+  c08|seeker|app-reading|button:ModeOrderMetal 64%#0 > button:Earth, 2 percent, friction, and its relation with your core#0: 3 px in box x 301..372, y 381..383 of 390x844
+  c08|seeker|app-reading|button:ModeOrderMetal 64%#0 > button:Fire, 11 percent, friction, and its relation with your core#0: 3 px in box x 301..372, y 381..383 of 390x844
+  c08|seeker|app-reading|button:ModeOrderMetal 64%#0 > button:Release#0: 41 px in box x 99..236, y 364..738 of 390x844
+  c08|seeker|app-reading|button:ModeOrderMetal 64%#0 > button:Wood, 1 percent, your core, and its relation with your core#0: 381 px in box x 103..360, y 145..738 of 390x844
+  c08|seeker|app-reading|button:Release#0: 297 px in box x 66..360, y 145..708 of 390x844
+  c08|seeker|app-reading|button:RunUnderfueled2 of 7#0 > next > next > next > next > next > next > div:How am I running?UnderfueledAdds to youMind 22% · Body 1%Spe#0: 36 px in box x 44..319, y 185..237 of 390x844
+  c08|seeker|app-reading|button:Water, 22 percent, catalyst, and its relation with your core#0: 440 px in box x 100..360, y 145..738 of 390x844
+  c08|seeker|app-today|button:This yearFire draws on your reserves, and home shifts↓ weigh#0: 347 px in box x 144..324, y 118..154 of 390x844
+  c08|seeker|compat-friends|div:1993#0: 13 px in box x 182..205, y 189..552 of 390x844
+  c08|seeker|compat-friends|div:2000#0: 13 px in box x 182..205, y 189..552 of 390x844
+  c08|seeker|reveal|button:ArchetypeThe Oak#0 > next > next > next > next > next > next > button:Replay your first reading#0: 861 px in box x 24..355, y 394..776 of 390x844
+  c08|seeker|reveal|button:ModeOrderMetal 64%#0 > button:Core#0: 23 px in box x 129..236, y 518..523 of 390x844
+  c08|seeker|reveal|button:ModeOrderMetal 64%#0 > button:NeedsWaterMind 22%#0: 237 px in box x 124..329, y 389..534 of 390x844
+  c08|seeker|reveal|button:NeedsWaterMind 22%#0: 237 px in box x 124..329, y 389..534 of 390x844
+  c08|seeker|reveal|button:Your starsFive guests sit in your chart, and a helper is on #0: 237 px in box x 124..329, y 389..534 of 390x844
+  c08|seeker|reveal|button:Your starsFive guests sit in your chart, and a helper is on #0 > next: 237 px in box x 124..329, y 389..534 of 390x844
+  c08|seeker|reveal|button:Your starsFive guests sit in your chart, and a helper is on #0 > next > next: 237 px in box x 124..329, y 389..534 of 390x844
+  c08|seeker|reveal|button:Your starsFive guests sit in your chart, and a helper is on #0 > next > next > next: 237 px in box x 124..329, y 389..534 of 390x844
+  c08|seeker|reveal|button:Your starsFive guests sit in your chart, and a helper is on #0 > next > next > next > next: 237 px in box x 124..329, y 389..534 of 390x844
+  c08|seeker|reveal|button:Your starsFive guests sit in your chart, and a helper is on #0 > next > next > next > next > next: 237 px in box x 124..329, y 389..534 of 390x844
+  c08|seeker|reveal|button:Your starsFive guests sit in your chart, and a helper is on #0 > next > next > next > next > next > next: 237 px in box x 124..329, y 389..534 of 390x844
+  c08|seeker|reveal|button:Your starsFive guests sit in your chart, and a helper is on #0 > next > next > next > next > next > next > next: 237 px in box x 124..329, y 389..534 of 390x844
+  c08|seeker|reveal|button:Your starsFive guests sit in your chart, and a helper is on #0 > next > next > next > next > next > next > next > next: 237 px in box x 124..329, y 389..534 of 390x844
+  c08|seeker|reveal|button:Your starsFive guests sit in your chart, and a helper is on #0 > next > next > next > next > next > next > next > next > next: 237 px in box x 124..329, y 389..534 of 390x844
+
+== main against G1 (A_live against B_live)
+1628 screens in both, 1627 the same words, 1527 screenshots identical or within the tool's tolerance, 101 apart
+  c08|advisor|app-daymaster|button:ArchetypeThe Oak#0: 706 px in box x 79..341, y 327..469 of 390x844
+  c08|advisor|app-daymaster|button:ArchetypeThe Oak#0 > next: 319 px in box x 37..297, y 365..406 of 390x844
+  c08|advisor|app-daymaster|button:ArchetypeThe Oak#0 > next > next: 263 px in box x 40..221, y 165..273 of 390x844
+  c08|advisor|app-daymaster|button:ArchetypeThe Oak#0 > next > next > next: 346 px in box x 75..327, y 165..765 of 390x844
+  c08|advisor|app-daymaster|button:ArchetypeThe Oak#0 > next > next > next > next: 255 px in box x 40..317, y 191..367 of 390x844
+  c08|advisor|app-daymaster|button:ArchetypeThe Oak#0 > next > next > next > next > next: 14 px in box x 102..105, y 166..170 of 390x844
+  c08|advisor|app-daymaster|button:ArchetypeThe Oak#0 > next > next > next > next > next > next: 726 px in box x 37..330, y 165..501 of 390x844
+  c08|advisor|app-daymaster|button:ArchetypeThe Oak#0 > next > next > next > next > next > next > button:Back to Your reading#0: 489 px in box x 38..360, y 144..708 of 390x844
+  c08|advisor|app-daymaster|button:ModeOrderMetal 64%#0 > button:Earth: open its sheet#0: 3 px in box x 301..372, y 381..383 of 390x844
+  c08|advisor|app-daymaster|button:ModeOrderMetal 64%#0 > button:Fire, 11 percent, friction, and its relation with your core#0: 3 px in box x 301..372, y 381..383 of 390x844
+  c08|advisor|app-daymaster|button:ModeOrderMetal 64%#0 > button:Fire: open its sheet#0: 3 px in box x 301..372, y 381..383 of 390x844
+  c08|advisor|app-daymaster|button:ModeOrderMetal 64%#0 > button:Release#0: 41 px in box x 99..236, y 364..738 of 390x844
+  c08|advisor|app-daymaster|button:ModeOrderMetal 64%#0 > button:Your life chaptersYou are in your Late Chapter · a Water dec#0: 102 px in box x 43..295, y 186..447 of 390x844
+  c08|advisor|app-daymaster|button:RunUnderfueled2 of 7#0 > button:Back to Your reading#0: 489 px in box x 38..360, y 144..708 of 390x844
+  c08|advisor|app-draw|button:Draw today's card#0: 78 px in box x 72..168, y 132..240 of 390x844
+  c08|advisor|app-manual|button:Health#0: 157 px in box x 79..231, y 136..537 of 390x844
+  c08|advisor|app-month|div:What the month carriesMetal Order · you release itWater unde#0: 265 px in box x 55..272, y 111..664 of 390x844
+  c08|advisor|app-reading|button:ArchetypeThe Oak#0: 706 px in box x 79..341, y 327..469 of 390x844
+  c08|advisor|app-reading|button:ArchetypeThe Oak#0 > next: 319 px in box x 37..297, y 365..406 of 390x844
+  c08|advisor|app-reading|button:ArchetypeThe Oak#0 > next > next: 263 px in box x 40..221, y 165..273 of 390x844
+  c08|advisor|app-reading|button:ArchetypeThe Oak#0 > next > next > next: 346 px in box x 75..327, y 165..765 of 390x844
+  c08|advisor|app-reading|button:ArchetypeThe Oak#0 > next > next > next > next: 255 px in box x 40..317, y 191..367 of 390x844
+  c08|advisor|app-reading|button:ArchetypeThe Oak#0 > next > next > next > next > next: 14 px in box x 102..105, y 166..170 of 390x844
+  c08|advisor|app-reading|button:ArchetypeThe Oak#0 > next > next > next > next > next > next: 726 px in box x 37..330, y 165..501 of 390x844
+  c08|advisor|app-reading|button:ArchetypeThe Oak#0 > next > next > next > next > next > next > button:Read it all as one page#0: 708 px in box x 37..341, y 325..767 of 390x844
+  c08|advisor|app-reading|button:ModeOrderMetal 64%#0 > button:Earth: open its sheet#0: 3 px in box x 301..372, y 381..383 of 390x844
+  c08|advisor|app-reading|button:ModeOrderMetal 64%#0 > button:What they do to you#0: 374 px in box x 96..360, y 145..738 of 390x844
+  c08|advisor|app-reading|button:ModeOrderMetal 64%#0 > button:Your starsFive guests sit in your chart, and a helper is on #0: 150 px in box x 66..317, y 60..196 of 390x844
+  c08|advisor|app-reading|button:Your circleOceans and Rains carry the Water you needFuelOcea#0: 278 px in box x 28..206, y 222..642 of 390x844
+  c08|advisor|app-today|button:This yearFire draws on your reserves, and home shifts↓ weigh#0: 431 px in box x 55..324, y 118..722 of 390x844
+  c08|advisor|compat-friends|button:Continue→#0: 5 px in box x 193..249, y 189..526 of 390x844
+  c08|advisor|compat-friends|div:1984#0: 13 px in box x 182..205, y 189..552 of 390x844
+  c08|advisor|reveal|button:ModeOrderMetal 64%#0 > div:What does my chart ask for?ReleaseGrowNeed#0: 237 px in box x 124..329, y 389..534 of 390x844
+  c08|advisor|reveal|button:RunUnderfueled2 of 7#0 > next > next > next > next > next > next > div:How am I running?UnderfueledAdds to youMind 22% · Body 1%Spe#0: 237 px in box x 124..329, y 389..534 of 390x844
+  c08|advisor|reveal|button:Star#0: 23 px in box x 129..236, y 507..512 of 390x844
+  c08|advisor|reveal|button:Wood, 1 percent, your core, and its relation with your core#0: 237 px in box x 124..329, y 389..534 of 390x844
+  c08|free|app-daymaster|button:ArchetypeThe Oak#0 > button:Read it all as one page#0: 708 px in box x 37..341, y 325..767 of 390x844
+  c08|free|app-daymaster|button:ArchetypeThe Oak#0 > next > next > next > next > next > next > button:Read it all as one page#0: 708 px in box x 37..341, y 325..767 of 390x844
+  c08|free|app-daymaster|button:Birth chart ›#0: 44 px in box x 68..337, y 59..740 of 390x844
+  c08|free|app-daymaster|button:ModeOrderMetal 64%#0: 374 px in box x 96..360, y 145..738 of 390x844
+  c08|free|app-daymaster|button:ModeOrderMetal 64%#0 > button:Your circleOceans and Rains carry the Water you needFuelOcea#0: 278 px in box x 28..206, y 222..642 of 390x844
+  c08|free|app-guidance|: 246 px in box x 34..269, y 151..506 of 390x844
+  c08|free|app-profile|button:Sign In / Create Account#0 > button:Create account#0: 1941 px in box x 99..291, y 584..650 of 390x844
+  c08|free|app-reading|: 489 px in box x 38..360, y 144..708 of 390x844
+  c08|free|app-reading|button:ArchetypeThe Oak#0 > button:Back to Your reading#0: 489 px in box x 38..360, y 144..708 of 390x844
+  c08|free|app-reading|button:Core#0: 296 px in box x 66..360, y 145..708 of 390x844
+  c08|free|app-reading|button:ModeOrderMetal 64%#0 > button:Fire, 11 percent, friction, and its relation with your core#0: 397 px in box x 85..360, y 145..738 of 390x844
+  c08|free|app-reading|button:ModeOrderMetal 64%#0 > div:What does my chart ask for?ReleaseGrowNeed#0: 374 px in box x 96..360, y 145..738 of 390x844
+  c08|free|app-today|button:Life chapter · year 7 of 102020 to 2029#0: 102 px in box x 43..295, y 186..447 of 390x844
+  c08|free|compat-reveal|button:Unlock the full reading with Seeker#0 > button:Unlock the full reading with Seeker#0: 38 px in box x 25..324, y 192..208 of 390x844
+  c08|free|loading|: 861 px in box x 55..145, y 309..345 of 390x844
+  c08|free|reveal|button:ModeOrderMetal 64%#0 > button:RunUnderfueled2 of 7#0: 237 px in box x 124..329, y 389..534 of 390x844
+  c08|free|reveal|button:Wood: open its sheet#0: 237 px in box x 124..329, y 389..534 of 390x844
+  c08|free|reveal|button:Your domainsFamily carries the most weight in your lifeFamil#0: 237 px in box x 124..329, y 389..534 of 390x844
+  c08|free|step2|div:January#0: 68 px in box x 165..249, y 256..585 of 390x844
+  c08|free|step2|div:March#0: 68 px in box x 165..249, y 256..585 of 390x844
+  c08|free|step3|button:Continue→#0: 68 px in box x 185..237, y 244..481 of 390x844
+  c08|free|step4a|button:Continue→#0: 13 px in box x 166..172, y 508..514 of 390x844
+  c08|free|step4|div:06:00#0: 68 px in box x 185..237, y 244..481 of 390x844
+  c08|free|step5|button:← Back#0: 68 px in box x 185..237, y 244..481 of 390x844
+  c08|free|step7a|button:Reveal My Nature#0: 861 px in box x 55..145, y 309..345 of 390x844
+  c08|free|step7a|div:05#0: 74 px in box x 78..298, y 176..547 of 390x844
+  c08|free|step7a|div:20#0: 74 px in box x 78..298, y 176..547 of 390x844
+  c08|free|step7|button:Reveal My Nature#0: 861 px in box x 55..145, y 309..345 of 390x844
+  c08|free|step7|span:Skip for now#0: 861 px in box x 55..145, y 309..345 of 390x844
+  c08|free|welcome|button:Have an account?Sign in#0: 82 px in box x 30..229, y 331..442 of 390x844
+  c08|free|welcome|button:Have an account?Sign in#0 > button:Have an account?Sign in#0: 82 px in box x 30..229, y 331..442 of 390x844
+  c08|free|welcome|button:Have an account?Sign in#0 > button:Sign in#0: 1062 px in box x 109..291, y 567..625 of 390x844
+  c08|free|welcome|button:Open Your Reading→#0: 861 px in box x 55..145, y 309..345 of 390x844
+  c08|seeker|app-codex|button:阴阳Yin / Yang Polarity◆ Seeker#0: 192 px in box x 63..210, y 132..765 of 390x844
+  c08|seeker|app-daymaster|button:ArchetypeThe Oak#0 > next > next > next > next > next > next > button:Back to Your reading#0: 489 px in box x 38..360, y 144..708 of 390x844
+  c08|seeker|app-daymaster|button:Birth chart ›#0: 44 px in box x 68..337, y 59..740 of 390x844
+  c08|seeker|app-daymaster|button:ModeOrderMetal 64%#0 > button:Share your identity card#0: 78 px in box x 78..303, y 316..622 of 390x844
+  c08|seeker|app-daymaster|button:ModeOrderMetal 64%#0 > button:Your starsFive guests sit in your chart, and a helper is on #0: 150 px in box x 66..317, y 60..196 of 390x844
+  c08|seeker|app-daymaster|button:NeedsWaterMind 22%#0 > button:NeedsWaterMind 22%#0: 440 px in box x 100..360, y 145..738 of 390x844
+  c08|seeker|app-guidance|button:BaZi Codex#0: 192 px in box x 63..210, y 132..765 of 390x844
+  c08|seeker|app-manual|button:Purpose#0: 157 px in box x 79..231, y 136..537 of 390x844
+  c08|seeker|app-month|: 71006 px in box x 18..371, y 207..767 of 390x844
+  c08|seeker|app-month|next > next > next > next > next > button:Read it all as one page#0: 269 px in box x 55..272, y 111..712 of 390x844
+  c08|seeker|app-reading|button:ModeOrderMetal 64%#0 > button:Wood, 1 percent, your core, and its relation with your core#0: 381 px in box x 103..360, y 145..738 of 390x844
+  c08|seeker|app-reading|button:NeedsWaterMind 22%#0 > button:Birth chart ›#0: 44 px in box x 68..337, y 59..740 of 390x844
+  c08|seeker|app-reading|button:Release#0: 297 px in box x 66..360, y 145..708 of 390x844
+  c08|seeker|app-reading|button:RunUnderfueled2 of 7#0 > next > next > next > next > next > next > button:Your structure, in full: the Energy BlueprintAdvisor#0: 119 px in box x 71..225, y 60..139 of 390x844
+  c08|seeker|app-reading|div:What does my chart ask for?ReleaseGrowNeed#0: 489 px in box x 38..360, y 144..708 of 390x844
+  c08|seeker|app-today|button:This yearFire draws on your reserves, and home shifts↓ weigh#0: 347 px in box x 144..324, y 118..154 of 390x844
+  c08|seeker|compat-friends|button:Continue→#0: 5 px in box x 193..249, y 189..526 of 390x844
+  c08|seeker|compat-friends|div:1993#0: 13 px in box x 182..205, y 189..552 of 390x844
+  c08|seeker|reveal|button:Metal, 64 percent, friction, and its relation with your core#0: 237 px in box x 124..329, y 389..534 of 390x844
+  c08|seeker|reveal|button:ModeOrderMetal 64%#0 > button:NeedsWaterMind 22%#0: 237 px in box x 124..329, y 389..534 of 390x844
+  c08|seeker|reveal|button:ModeOrderMetal 64%#0 > button:Seat#0: 23 px in box x 129..236, y 518..523 of 390x844
+  c08|seeker|reveal|button:RunUnderfueled2 of 7#0 > div:How am I running?UnderfueledAdds to youMind 22% · Body 1%Spe#0: 237 px in box x 124..329, y 389..534 of 390x844
+  c08|seeker|reveal|button:Your starsFive guests sit in your chart, and a helper is on #0: 237 px in box x 124..329, y 389..534 of 390x844
+  c08|seeker|reveal|button:Your starsFive guests sit in your chart, and a helper is on #0 > next: 237 px in box x 124..329, y 389..534 of 390x844
+  c08|seeker|reveal|button:Your starsFive guests sit in your chart, and a helper is on #0 > next > next: 237 px in box x 124..329, y 389..534 of 390x844
+  c08|seeker|reveal|button:Your starsFive guests sit in your chart, and a helper is on #0 > next > next > next: 237 px in box x 124..329, y 389..534 of 390x844
+  c08|seeker|reveal|button:Your starsFive guests sit in your chart, and a helper is on #0 > next > next > next > next: 237 px in box x 124..329, y 389..534 of 390x844
+  c08|seeker|reveal|button:Your starsFive guests sit in your chart, and a helper is on #0 > next > next > next > next > next: 237 px in box x 124..329, y 389..534 of 390x844
+  c08|seeker|reveal|button:Your starsFive guests sit in your chart, and a helper is on #0 > next > next > next > next > next > next: 237 px in box x 124..329, y 389..534 of 390x844
+  c08|seeker|reveal|button:Your starsFive guests sit in your chart, and a helper is on #0 > next > next > next > next > next > next > next: 237 px in box x 124..329, y 389..534 of 390x844
+  c08|seeker|reveal|button:Your starsFive guests sit in your chart, and a helper is on #0 > next > next > next > next > next > next > next > next: 237 px in box x 124..329, y 389..534 of 390x844
+  c08|seeker|reveal|button:Your starsFive guests sit in your chart, and a helper is on #0 > next > next > next > next > next > next > next > next > next: 237 px in box x 124..329, y 389..534 of 390x844
+
+== G1's live build walked twice (ref_reveal at 04:22 and B_live at 05:41, the revelation as Free)
+120 screens in both, 120 the same words, 115 screenshots identical or within the tool's tolerance, 5 apart
+  c08|free|reveal|button:ArchetypeThe Oak#0 > next > next > next > next > next > next > div:Your Day MasterThe OakYang Wood, the tall tree that grows to#0: 237 px in box x 124..329, y 389..534 of 390x844
+  c08|free|reveal|button:ModeOrderMetal 64%#0: 237 px in box x 124..329, y 389..534 of 390x844
+  c08|free|reveal|button:ModeOrderMetal 64%#0 > button:RunUnderfueled2 of 7#0: 237 px in box x 124..329, y 389..534 of 390x844
+  c08|free|reveal|button:ModeOrderMetal 64%#0 > button:Your blueprintA Magistrate structure · 正官格Advisor#0: 237 px in box x 124..329, y 389..534 of 390x844
+  c08|free|reveal|button:Wood: open its sheet#0: 237 px in box x 124..329, y 389..534 of 390x844

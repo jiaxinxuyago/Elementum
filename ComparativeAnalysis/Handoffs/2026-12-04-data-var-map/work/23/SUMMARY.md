@@ -1,14 +1,14 @@
 # B26 L0: the loading rails and the proof tool (summary, 9 December 2026)
 
-Frozen in `scratchpad/wt23b` as five local commits on origin/main 89a9b502 (B32 landed, notes after it). Not pushed.
+Frozen in `scratchpad/wt23b` as five local commits on origin/main df1da2a0 (B32 landed, notes only after it). Not pushed. The gates and proofs below were run on the same five parts at 89a9b502 (head 3c5bd04d then): no file outside the notes differs between the two (`git diff 3c5bd04d 9189dd6a` is empty outside ComparativeAnalysis).
 
 | Part | Commit | What |
 |---|---|---|
-| 1 | 6de8a4c6 | The loading rails: the content file in a chunk of its own, the early slice `reading-content.eager.json` (the ten archetype names), `readingContentCore.js` and `readingContentEager.js`, the size guard and the slice in `build-reading-content.mjs`, the eslint guard for the first-paint files. |
-| 2 | 039f0ce4 | `tools/qa-words-same.mjs`: capture, compare, sizes. |
-| 3 | ba7e0506 | The tool reads no screen too early on a loaded machine. |
-| 4 | 83a04573 | G1's chunk rule in `vite.config.js`, and `sizes` sees a content file pulled into another chunk. |
-| 5 | 3c5bd04d | The tool never taps a share of the card, and a scroll is a change. |
+| 1 | 2ee9a1c8 | The loading rails: the content file in a chunk of its own, the early slice `reading-content.eager.json` (the ten archetype names), `readingContentCore.js` and `readingContentEager.js`, the size guard and the slice in `build-reading-content.mjs`, the eslint guard for the first-paint files. |
+| 2 | 463e2c0a | `tools/qa-words-same.mjs`: capture, compare, sizes. |
+| 3 | 2ebfcddc | The tool reads no screen too early on a loaded machine. |
+| 4 | 947d77a6 | G1's chunk rule in `vite.config.js`, and `sizes` sees a content file pulled into another chunk. |
+| 5 | 9189dd6a | The tool never taps a share of the card, and a scroll is a change. |
 
 The ledger of every step is `PROGRESS.md`. Evidence files are named below.
 
@@ -47,6 +47,10 @@ Under the old `manualChunks` function, a module of the `content` chunk that impo
 
 `sizes` now fails when the content file (known by its digest) rides outside a chunk named reading-content, when no such chunk exists, when the start-up load holds the content file or passes 900 KiB raw, and when a precached file passes 2 MiB. A build in which no screen reads the loader (main and L0 today) passes only with `--no-content-yet`. Every batch from R1 on runs `sizes` with no flag.
 
+## Part 5: two more holes under heavy load
+
+Found in L0's own dev proof (above). A tap that shares or saves an image is never made now, since the card's status line comes and goes by its own clock. A scroll anywhere on the page counts as a change, so a wheel picker is read when it has stopped.
+
 ## Part 3: why the tool changed
 
 Two passes of the baseline were taken beside other work and read screens too early. Found by scan and by walking the same jobs again:
@@ -62,20 +66,25 @@ Proof on a loaded machine (load average 21 to 25, nine pages on four cores): six
 
 ## L0's own proof
 
-Scope, cut to finish under the machine's limit of two browser slots: the case c08 at Free, Seeker and Advisor, every route, the deep walk, screenshots. The four quick cases are about 5,700 screens a capture on live and 8,700 on dev, about five hours for four captures at two pages.
+Scope, cut to finish under the machine's limit of two browser slots: the case c08, every route, the deep walk, screenshots. Three tiers on live, Free on dev. The four quick cases are about 5,700 screens a capture on live and 8,700 on dev, about five hours for four captures at two pages.
 
 Live (`proof-live.out.txt`): main's build against L0's, the same bytes, walked with the tool of part 3.
 
 - Text: 1,628 of 1,628 screens the same byte for byte, none in one run only, none read too early.
 - Pixels: 1,245 screenshots the same file, 280 more with no pixel over the threshold, 103 with pixels that differ (most 1,982 pixels, 0.60% of the frame, median 237). The builds are the same bytes, so this is the walk's own pixel noise. The tool's compare exits 1 on it (see the weak points).
 
-DEV_PROOF_PLACEHOLDER
+Dev (`proof-dev.out.txt`): main's own dev build at 89a9b502 against L0's at 3c5bd04d, the same bytes, walked with the tool of part 5, c08 as Free (every route once, the deep walk).
+
+- Text: 937 of 937 screens the same byte for byte, none in one run only, none read too early, no wait ran out.
+- Pixels: 801 screenshots the same file, 79 more with no pixel over the threshold, 57 with pixels that differ (most 563 pixels, 0.17% of the frame).
+
+Before part 5, for the record: the first dev walks (c08 Free and Seeker, the builds of 8f806eee, the tool of part 3, at load average 26 to 33) gave 1,730 of 1,738 screens the same. The 8 that differed on the same bytes were the share card's status line (6) and a year wheel still turning (2). Part 5 closes both.
 
 Planted break (`scripts/planted-word.out.txt`): one word changed in a scratch live build (`archetypeSource.js`, "The Oak" to "The Elm"), walked for c08 Free. Compare exits 1 and names 219 screens (reveal 95, app-reading 58, app-daymaster 58, compat-reveal 6, app-manual 1, app-pillars 1). Each differs only through the planted name.
 
 ## What is weak or not done
 
-- The pixel rule. Two walks of the same bytes differ in pixels on about 6% of screenshots, up to 0.6% of the frame. The tool's rule (a screen passes when it differs no more than its own control) calls those over, and the next batch would meet the same on other screens. It needs a line for each route (the control's largest difference there) or a budget. Not changed in L0, so the baseline keeps one version of the capture code. A ruling is needed.
+- The pixel rule. Two walks of the same bytes differ in pixels on about 6% of screenshots, up to 0.6% of the frame (live 103 of 1,628, dev 57 of 937). The tool's rule (a screen passes when it differs no more than its own control) calls those over, and the next batch would meet the same on other screens. It needs a line for each route (the control's largest difference there) or a budget. Not changed in L0, so the baseline keeps one version of the capture code. A ruling is needed.
 - The baseline's third pass stands at 0 of 81 on each build: the 4 live and 3 dev jobs walked before part 5 were set aside (`scratchpad/L0b/baseline3_old_tool/`), so the whole baseline has the capture code of part 5. The pinned worktree `scratchpad/wt23cap` stands at 3c5bd04d. The director starts it with `scratchpad/L0b/run_baseline3.sh 2`. Its closing (scan, index, README) is a later step.
 - The live proof was walked with the tool of part 3. Part 5 only takes taps away and waits longer.
 - Nine waits for a still screen ran out at 9 s in each live walk (the same nine in both). Their screens are read as they stood.
@@ -106,6 +115,6 @@ Rules that keep the proof sound:
 
 What it costs: about 0.5 screens a second for one page. c08 at one tier is 490 to 640 screens on live (16 minutes) and 800 to 940 on dev (27 to 30 minutes). c08 at three tiers at `--par 2`: about 30 minutes on live and 45 on dev for one capture. A, B and C for both builds: about 3.5 hours of slot time. Cut it with `--routes` to the routes the batch touches, the same list for A, B and C.
 
-Walks of main's live bytes with the tool of part 3 (c08, three tiers, every route): `scratchpad/L0b/proof/main_live` and `l0_live`. A batch walks its own A and C with the tool of part 5: the taps differ.
+Kept walks of main's bytes: `scratchpad/L0b/proof/main_dev5` and `l0_dev5` (dev, c08 Free, the tool of part 5), `main_live` and `l0_live` (live, c08 at three tiers, the tool of part 3). A batch walks its own A and C with the tool of part 5: the taps differ from part 3's.
 
 Parallelism: the tool itself reads the same words at load average 21 to 25. The limit is the machine's memory, not the tool: two slots, two pages each.

@@ -1,0 +1,128 @@
+A G1/proof/A_live (1628 screens)
+B G1/proof/B_live (1629 screens)
+control G1/proof/C_live (1628 screens): text differs from A on 0
+text: 1628 screens in both, 1627 the same byte for byte, 1 differ; 0 only in A, 1 only in B
+  of those, the walk's own noise (the same in the control): 0 that differ, 0 only in A, 0 only in B. Left as differences: 1, 0, 1
+pixels: 1628 screenshots compared, 1248 identical, 332 within the control's noise, 48 over it
+  text differs:
+    c08|seeker|app-month|: A " on you, and someone younger pulls away\n1 of 6 · 1 min\nRead it all as one page\nW" B " on you, and someone younger pulls away\nWHAT THE MONTH CARRIES\nMetal\nORDER · YOU"
+  only in B:
+    c08|seeker|app-month|div:What the month carriesMetal Order · you release itWater unde#0 > next
+  pixels over the control:
+    c08|advisor|app-daymaster|button:ArchetypeThe Oak#0: 706 pixels differ, control 0
+    c08|advisor|app-daymaster|button:ArchetypeThe Oak#0 > next: 319 pixels differ, control 0
+    c08|advisor|app-daymaster|button:ArchetypeThe Oak#0 > next > next: 263 pixels differ, control 0
+    c08|advisor|app-daymaster|button:ArchetypeThe Oak#0 > next > next > next: 346 pixels differ, control 0
+    c08|advisor|app-daymaster|button:ArchetypeThe Oak#0 > next > next > next > next: 255 pixels differ, control 0
+    c08|advisor|app-daymaster|button:ArchetypeThe Oak#0 > next > next > next > next > next: 14 pixels differ, control 0
+    c08|advisor|app-daymaster|button:ArchetypeThe Oak#0 > next > next > next > next > next > next: 726 pixels differ, control 0
+    c08|advisor|app-daymaster|button:ArchetypeThe Oak#0 > next > next > next > next > next > next > button:Back to Your reading#0: 489 pixels differ, control 0
+    c08|advisor|app-daymaster|button:ModeOrderMetal 64%#0 > button:Earth: open its sheet#0: 3 pixels differ, control 0
+    c08|advisor|app-daymaster|button:ModeOrderMetal 64%#0 > button:Fire, 11 percent, friction, and its relation with your core#0: 3 pixels differ, control 0
+    c08|advisor|app-daymaster|button:ModeOrderMetal 64%#0 > button:Release#0: 41 pixels differ, control 0
+    c08|advisor|app-daymaster|button:ModeOrderMetal 64%#0 > button:Your life chaptersYou are in your Late Chapter · a Water dec#0: 102 pixels differ, control 0
+    c08|advisor|app-draw|button:Draw today's card#0: 78 pixels differ, control 0
+    c08|advisor|app-manual|button:Health#0: 157 pixels differ, control 0
+    c08|advisor|app-month|div:What the month carriesMetal Order · you release itWater unde#0: 265 pixels differ, control 0
+    c08|advisor|app-reading|button:ModeOrderMetal 64%#0 > button:What they do to you#0: 374 pixels differ, control 0
+    c08|advisor|app-reading|button:Your circleOceans and Rains carry the Water you needFuelOcea#0: 278 pixels differ, control 0
+    c08|advisor|compat-friends|button:Continue→#0: 5 pixels differ, control 0
+    c08|advisor|compat-friends|div:1984#0: 13 pixels differ, control 0
+    c08|advisor|reveal|button:ModeOrderMetal 64%#0 > div:What does my chart ask for?ReleaseGrowNeed#0: 237 pixels differ, control 0
+    c08|advisor|reveal|button:Star#0: 23 pixels differ, control 0
+    c08|free|app-daymaster|button:ArchetypeThe Oak#0 > button:Read it all as one page#0: 708 pixels differ, control 0
+    c08|free|app-daymaster|button:Birth chart ›#0: 44 pixels differ, control 0
+    c08|free|app-daymaster|button:ModeOrderMetal 64%#0 > button:Your circleOceans and Rains carry the Water you needFuelOcea#0: 278 pixels differ, control 0
+    c08|free|app-guidance|: 246 pixels differ, control 0
+    c08|free|app-profile|button:Sign In / Create Account#0 > button:Create account#0: 1941 pixels differ, control 1742
+    c08|free|app-reading|button:Core#0: 296 pixels differ, control 0
+    c08|free|app-reading|button:ModeOrderMetal 64%#0 > button:Fire, 11 percent, friction, and its relation with your core#0: 397 pixels differ, control 0
+    c08|free|reveal|button:ModeOrderMetal 64%#0 > button:RunUnderfueled2 of 7#0: 237 pixels differ, control 0
+    c08|free|reveal|button:Wood: open its sheet#0: 237 pixels differ, control 0
+    and 18 more
+coverage: 83 pages draw the variables asked; A met 16, B met 16
+    almanac.day: A 0 screens, B 0
+    almanac.day.cond.why.1: A 0 screens, B 0
+    almanac.day.cond.why.2: A 0 screens, B 0
+    almanac.day.sits.open: A 0 screens, B 0
+    almanac.day.sits.work.energy: A 0 screens, B 0
+    almanac.hub: A 0 screens, B 0
+    almanac.month: A 0 screens, B 0
+    almanac.month.sits.open: A 0 screens, B 0
+    almanac.month.sits.work.energy: A 0 screens, B 0
+    almanac.year: A 0 screens, B 0
+    almanac.year.energy.open: A 0 screens, B 0
+    almanac.year.unwritten: A 0 screens, B 0
+    codex.entry: A 29 screens, B 29
+    codex.hub: A 32 screens, B 32
+    compat.add.current: A 0 screens, B 0
+    compat.add.date: A 0 screens, B 0
+    compat.add.gender: A 0 screens, B 0
+    compat.add.hour: A 0 screens, B 0
+    compat.add.hourwindow: A 0 screens, B 0
+    compat.add.name: A 0 screens, B 0
+    compat.door: A 0 screens, B 0
+    compat.fit.open: A 0 screens, B 0
+    compat.fit.reading: A 0 screens, B 0
+    compat.meas.behind: A 0 screens, B 0
+    compat.meas.measure: A 0 screens, B 0
+    compat.meas.open: A 0 screens, B 0
+    compat.reveal: A 0 screens, B 0
+    firstrun.welcome: A 8 screens, B 8
+    guidance.blueprint.pairings: A 0 screens, B 0
+    guidance.blueprint.runs: A 0 screens, B 0
+    guidance.blueprint.season: A 0 screens, B 0
+    guidance.blueprint.seen: A 0 screens, B 0
+    guidance.blueprint.structure: A 0 screens, B 0
+    guidance.blueprint.unseen: A 0 screens, B 0
+    guidance.chapters.board: A 0 screens, B 0
+    guidance.chapters.chapter: A 0 screens, B 0
+    guidance.chapters.decade: A 0 screens, B 0
+    guidance.chapters.gap: A 0 screens, B 0
+    guidance.chapters.sections: A 0 screens, B 0
+    guidance.chapters.years: A 0 screens, B 0
+    guidance.domain.decade: A 0 screens, B 0
+    guidance.domain.how: A 0 screens, B 0
+    guidance.domain.locked: A 0 screens, B 0
+    guidance.domain.seats: A 0 screens, B 0
+    guidance.domain.year: A 0 screens, B 0
+    guidance.hub: A 0 screens, B 0
+    guidance.mentor: A 10 screens, B 10
+    guidance.stars.guests: A 0 screens, B 0
+    profile.chart: A 31 screens, B 31
+    reading.catalogue: A 229 screens, B 229
+    reading.daymaster.claims: A 18 screens, B 18
+    reading.daymaster.edge: A 24 screens, B 24
+    reading.daymaster.five: A 18 screens, B 18
+    reading.daymaster.head: A 36 screens, B 36
+    reading.daymaster.run: A 18 screens, B 18
+    reading.daymaster.sign: A 18 screens, B 18
+    reading.daymaster.type: A 18 screens, B 18
+    reading.dm.condition: A 0 screens, B 0
+    reading.dm.core: A 0 screens, B 0
+    reading.dm.energies: A 0 screens, B 0
+    reading.dm.line: A 0 screens, B 0
+    reading.dm.nature: A 0 screens, B 0
+    reading.dm.run: A 0 screens, B 0
+    reading.dm.type: A 0 screens, B 0
+    reading.dm.who: A 0 screens, B 0
+    reading.energy: A 0 screens, B 0
+    reading.energy.fn.keywords: A 0 screens, B 0
+    reading.energy.fn.measures: A 0 screens, B 0
+    reading.energy.fn.open: A 0 screens, B 0
+    reading.energy.fn.remedy: A 0 screens, B 0
+    reading.energy.fn.where: A 0 screens, B 0
+    reading.energy.own.hold: A 0 screens, B 0
+    reading.energy.own.nature: A 0 screens, B 0
+    reading.energy.own.why: A 0 screens, B 0
+    reading.share: A 22 screens, B 22
+    reading.sheet: A 0 screens, B 0
+    revelation.naming: A 297 screens, B 297
+    revelation.story.cond: A 0 screens, B 0
+    revelation.story.energy: A 0 screens, B 0
+    revelation.story.model: A 0 screens, B 0
+    revelation.story.rx: A 0 screens, B 0
+    revelation.story.who: A 63 screens, B 63
+    upgrade.welcome: A 0 screens, B 0
+✗ 50 differences
+compare live exit 1

@@ -1,0 +1,24 @@
+⚠ B was walked with another scope than A (cases, tiers, routes, depth, deep or the cap)
+⚠ control was walked with another scope than A (cases, tiers, routes, depth, deep or the cap)
+  the runs start from other cases (c01, c08): the first-run routes, the Codex and the friend's steps are left out
+  held against each other: the 4 cases both runs walked (c08, c13, nohour, y丁未)
+A /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/G3/cap/A_live (543 screens)
+B /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/G3/cap/B_live (542 screens)
+control /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/G3/cap/C_live (541 screens): text differs from A on 3
+text: 542 screens in both, 541 the same byte for byte, 1 differ; 1 only in A, 0 only in B
+  of those, the walk's own noise (the same in the control): 1 that differ, 1 only in A, 0 only in B. Left as differences: 0, 0, 0
+pixels: 542 screenshots compared, 453 identical, 78 within the control's noise, 11 over it
+  pixels over the control:
+    c08|seeker|app-month|next > next > next > next > next > button:Almanac · Month#0: 340 pixels differ, control 0
+    c13|advisor|app-today|button:This yearFire sharpens you, and a small word at home stings↑#0: 609 pixels differ, control 0
+    c13|free|app-month|button:Open with Seeker#0 > button:Almanac · Month#0: 31 pixels differ, control 0
+    c13|seeker|app-today|button:Life chapter · year 6 of 102021 to 2030#0: 142 pixels differ, control 0
+    nohour|advisor|app-month|button:Almanac · Month#0: 344 pixels differ, control 0
+    nohour|free|app-month|button:Open with Seeker#0: 114 pixels differ, control 0
+    nohour|seeker|app-today|: 344 pixels differ, control 0
+    y丁未|advisor|app-day|next > next > next > next > next > button:25 JunWood steadies you, and your own day comes round#0: 350 pixels differ, control 0
+    y丁未|free|app-day|button:Open with Seeker#0 > button:Close#0: 478 pixels differ, control 0
+    y丁未|seeker|app-month|div:What the month carriesFire, over Fire Expression · you relea#0 > next: 279 pixels differ, control 0
+    y丁未|seeker|app-today|button:This yearFire draws on your reserves, and a family plan come#0: 352 pixels differ, control 0
+✗ 11 differences
+exit 1

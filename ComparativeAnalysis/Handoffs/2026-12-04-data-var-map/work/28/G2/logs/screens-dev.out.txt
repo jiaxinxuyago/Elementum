@@ -1,0 +1,130 @@
+⚠ control was walked with another scope than A (cases, tiers, routes, depth, deep or the cap)
+A /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/G2/proof/A_dev (2549 screens)
+B /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/G2/proof/B_dev (2549 screens)
+control /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/L0b/proof/l0_dev_2t (1738 screens): text differs from A on 8
+text: 2549 screens in both, 2542 the same byte for byte, 7 differ; 0 only in A, 0 only in B
+  of those, the walk's own noise (the same in the control): 6 that differ, 0 only in A, 0 only in B. Left as differences: 1, 0, 0
+pixels: 2549 screenshots compared, 2127 identical, 291 within the control's noise, 131 over it
+  text differs:
+    c08|free|app-reading|button:Share your identity card#0 > button:Share to X#0: A "\nOaks\nELEMENTUM.LIFE\nInstagram\nTikTok\nX\nRendering your card…\u0000aria-label=The Oak:" B "\nOaks\nELEMENTUM.LIFE\nInstagram\nTikTok\nX\nImage saved — post it anywhere\u0000aria-labe"
+  pixels over the control:
+    c08|advisor|app-codex|button:五行The Five Elements#0: 188 pixels differ, control 0
+    c08|advisor|app-codex|button:阴阳Yin / Yang Polarity◆ Seeker#0: 192 pixels differ, control 0
+    c08|advisor|app-compat|: 448 pixels differ, control 0
+    c08|advisor|app-daymaster|button:The Oak: read your Day Master#0 > div:Your Day MasterThe Oak甲Yang WoodDrivenUprightPioneeringThe O#0: 563 pixels differ, control 0
+    c08|advisor|app-daymaster|button:The Oak: read your Day Master#0 > next > next > next > next > next > next > next > next > button:Who completes your chart?#0: 448 pixels differ, control 0
+    c08|advisor|app-daymaster|button:Your circleOceans and Rains carry the Water you needFuelOcea#0: 2 pixels differ, control 0
+    c08|advisor|app-day|div:Your condition today. Read each measure#0 > next > next > button:典The terms, in the CodexThe ten gods#0: 175 pixels differ, control 0
+    c08|advisor|app-draw|button:Read Domains: Family carries the most weight in your life#0 > button:Mind#0: 233 pixels differ, control 0
+    c08|advisor|app-draw|button:Read Life Chapters: You are in your Late Chapter#0 > button:Show every chapter in full#0: 277 pixels differ, control 0
+    c08|advisor|app-draw|button:Read Life Chapters: You are in your Late Chapter#0 > button:Show every chapter in full#0 > next: 37 pixels differ, control 0
+    c08|advisor|app-draw|button:Read Life Chapters: You are in your Late Chapter#0 > button:Show every chapter in full#0 > next > next: 12 pixels differ, control 0
+    c08|advisor|app-draw|button:Read Life Chapters: You are in your Late Chapter#0 > button:Show every chapter in full#0 > next > next > next: 59 pixels differ, control 0
+    c08|advisor|app-draw|button:Read Life Chapters: You are in your Late Chapter#0 > button:Show every chapter in full#0 > next > next > next > next: 12 pixels differ, control 0
+    c08|advisor|app-draw|button:Read Life Chapters: You are in your Late Chapter#0 > button:Show every chapter in full#0 > next > next > next > next > next: 12 pixels differ, control 0
+    c08|advisor|app-draw|button:Read Life Chapters: You are in your Late Chapter#0 > button:Show every chapter in full#0 > next > next > next > next > next > next: 58 pixels differ, control 0
+    c08|advisor|app-draw|button:Read Life Chapters: You are in your Late Chapter#0 > button:Show every chapter in full#0 > next > next > next > next > next > next > next: 12 pixels differ, control 0
+    c08|advisor|app-draw|button:Read Life Chapters: You are in your Late Chapter#0 > button:Show every chapter in full#0 > next > next > next > next > next > next > next > next: 71 pixels differ, control 0
+    c08|advisor|app-draw|button:Read Life Chapters: You are in your Late Chapter#0 > button:Show every chapter in full#0 > next > next > next > next > next > next > next > next > next: 12 pixels differ, control 0
+    c08|advisor|app-draw|button:Read Life Chapters: You are in your Late Chapter#0 > button:Show every chapter in full#0 > next > next > next > next > next > next > next > next > next > next: 13 pixels differ, control 0
+    c08|advisor|app-draw|button:Read Life Chapters: You are in your Late Chapter#0 > button:Show every chapter in full#0 > next > next > next > next > next > next > next > next > next > next > next: 50 pixels differ, control 0
+    c08|advisor|app-draw|button:Read Life Chapters: You are in your Late Chapter#0 > button:Show every chapter in full#0 > next > next > next > next > next > next > next > next > next > next > next > next: 17 pixels differ, control 0
+    c08|advisor|app-draw|button:Read Life Chapters: You are in your Late Chapter#0 > button:Show every chapter in full#0 > next > next > next > next > next > next > next > next > next > next > next > next > next: 62 pixels differ, control 0
+    c08|advisor|app-draw|button:Read Life Chapters: You are in your Late Chapter#0 > button:Show every chapter in full#0 > next > next > next > next > next > next > next > next > next > next > next > next > next > next: 63 pixels differ, control 0
+    c08|advisor|app-draw|button:Read Life Chapters: You are in your Late Chapter#0 > button:Show every chapter in full#0 > next > next > next > next > next > next > next > next > next > next > next > next > next > next > next: 46 pixels differ, control 0
+    c08|advisor|app-draw|button:Read Life Chapters: You are in your Late Chapter#0 > button:Show every chapter in full#0 > next > next > next > next > next > next > next > next > next > next > next > next > next > next > next > next: 165 pixels differ, control 0
+    c08|advisor|app-draw|button:Read Life Chapters: You are in your Late Chapter#0 > button:Show every chapter in full#0 > next > next > next > next > next > next > next > next > next > next > next > next > next > next > next > next > next: 115 pixels differ, control 0
+    c08|advisor|app-draw|button:Read Life Chapters: You are in your Late Chapter#0 > button:Show every chapter in full#0 > next > next > next > next > next > next > next > next > next > next > next > next > next > next > next > next > next > next: 284 pixels differ, control 0
+    c08|advisor|app-guidance|button:BaZi Codex. The concepts, in plain words#0: 192 pixels differ, control 0
+    c08|advisor|app-guidance|button:Read Blueprint: A Magistrate structure#0 > button:Back#0: 122 pixels differ, control 0
+    c08|advisor|app-guidance|button:Read Blueprint: A Magistrate structure#0 > next > next > next > next > next > next > next > next > next > div:Your energy blueprintA Magistrate structure正官格Your chart is #0: 29 pixels differ, control 0
+    and 101 more
+coverage: 86 pages draw the variables asked; A met 64, B met 64
+    almanac.day: A 25 screens, B 25
+    almanac.day.cond.open: A 6 screens, B 6
+    almanac.day.cond.why.1: A 1 screens, B 1
+    almanac.day.cond.why.2: A 1 screens, B 1
+    almanac.day.sits.lands: A 3 screens, B 3
+    almanac.day.sits.open: A 7 screens, B 7
+    almanac.day.sits.week: A 6 screens, B 6
+    almanac.day.sits.work.energy: A 1 screens, B 1
+    almanac.day.sits.work.land: A 1 screens, B 1
+    almanac.hub: A 13 screens, B 13
+    almanac.month: A 17 screens, B 17
+    almanac.month.lands.domains: A 2 screens, B 2
+    almanac.month.lands.open: A 8 screens, B 8
+    almanac.month.sits.behind: A 7 screens, B 7
+    almanac.month.sits.open: A 9 screens, B 9
+    almanac.month.sits.work.energy: A 1 screens, B 1
+    almanac.month.sits.work.five: A 1 screens, B 1
+    almanac.month.sits.work.land: A 1 screens, B 1
+    almanac.year: A 38 screens, B 38
+    almanac.year.energy.open: A 7 screens, B 7
+    almanac.year.energy.portrait: A 18 screens, B 18
+    almanac.year.measures.domain: A 30 screens, B 30
+    almanac.year.measures.open: A 8 screens, B 8
+    almanac.year.unwritten: A 0 screens, B 0
+    almanac.year.zodiac.months: A 6 screens, B 6
+    almanac.year.zodiac.stars: A 5 screens, B 5
+    codex.entry: A 62 screens, B 62
+    codex.hub: A 65 screens, B 65
+    compat.door: A 42 screens, B 42
+    compat.fit.open: A 0 screens, B 0
+    compat.fit.reading: A 0 screens, B 0
+    compat.meas.open: A 0 screens, B 0
+    compat.reveal: A 0 screens, B 0
+    guidance.blueprint.open: A 29 screens, B 29
+    guidance.blueprint.pairings: A 4 screens, B 4
+    guidance.blueprint.runs: A 8 screens, B 8
+    guidance.blueprint.season: A 8 screens, B 8
+    guidance.blueprint.seen: A 4 screens, B 4
+    guidance.blueprint.structure: A 4 screens, B 4
+    guidance.blueprint.unseen: A 10 screens, B 10
+    guidance.chapters.board: A 39 screens, B 39
+    guidance.chapters.chapter: A 103 screens, B 103
+    guidance.chapters.close: A 14 screens, B 14
+    guidance.chapters.decade: A 67 screens, B 67
+    guidance.chapters.gap: A 0 screens, B 0
+    guidance.chapters.open: A 44 screens, B 44
+    guidance.chapters.sections: A 17 screens, B 17
+    guidance.chapters.years: A 37 screens, B 37
+    guidance.domain.decade: A 0 screens, B 0
+    guidance.domain.how: A 48 screens, B 48
+    guidance.domain.locked: A 16 screens, B 16
+    guidance.domain.open: A 48 screens, B 48
+    guidance.domain.seats: A 42 screens, B 42
+    guidance.domain.year: A 0 screens, B 0
+    guidance.domains: A 70 screens, B 70
+    guidance.hub: A 108 screens, B 108
+    guidance.stars.guests: A 153 screens, B 153
+    guidance.stars.open: A 32 screens, B 32
+    guidance.stars.years: A 10 screens, B 10
+    profile.chart: A 32 screens, B 32
+    reading.catalogue: A 46 screens, B 46
+    reading.daymaster.five: A 0 screens, B 0
+    reading.daymaster.sign: A 0 screens, B 0
+    reading.daymaster.type: A 0 screens, B 0
+    reading.dm.condition: A 12 screens, B 12
+    reading.dm.core: A 12 screens, B 12
+    reading.dm.energies: A 30 screens, B 30
+    reading.dm.run: A 12 screens, B 12
+    reading.dm.type: A 12 screens, B 12
+    reading.energy: A 3 screens, B 3
+    reading.energy.fn.keywords: A 0 screens, B 0
+    reading.energy.fn.measures: A 0 screens, B 0
+    reading.energy.fn.open: A 0 screens, B 0
+    reading.energy.fn.remedy: A 0 screens, B 0
+    reading.energy.fn.where: A 0 screens, B 0
+    reading.energy.own.hold: A 0 screens, B 0
+    reading.energy.own.nature: A 0 screens, B 0
+    reading.energy.own.why: A 0 screens, B 0
+    reading.share: A 383 screens, B 383
+    reading.sheet: A 261 screens, B 261
+    reading.wordsheet: A 142 screens, B 142
+    revelation.naming: A 315 screens, B 315
+    revelation.story.energy: A 0 screens, B 0
+    revelation.story.model: A 0 screens, B 0
+    revelation.story.rx: A 0 screens, B 0
+    revelation.story.who: A 45 screens, B 45
+✗ 132 differences
+compare exit 1

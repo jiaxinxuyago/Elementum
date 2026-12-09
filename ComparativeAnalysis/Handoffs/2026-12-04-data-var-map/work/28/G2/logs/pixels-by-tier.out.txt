@@ -1,0 +1,16 @@
+Screenshots pair by pair, by tier (every pixel counted, no threshold).
+DEV main (A_dev) against the batch (B_dev):
+  advisor: 811 screenshots, 713 the same file, 0 more with the same pixels, 98 with pixels that differ (median 783 px, most 2878 of 329,160)
+  free: 937 screenshots, 736 the same file, 0 more with the same pixels, 201 with pixels that differ (median 23 px, most 13253 of 329,160)
+  seeker: 801 screenshots, 678 the same file, 0 more with the same pixels, 123 with pixels that differ (median 142 px, most 4041 of 329,160)
+DEV main against main, L0's two walks of the same bytes (free and seeker only):
+  free: 937 screenshots, 715 the same file, 0 more with the same pixels, 222 with pixels that differ (median 35 px, most 118107 of 329,160)
+  seeker: 801 screenshots, 699 the same file, 0 more with the same pixels, 102 with pixels that differ (median 115 px, most 3539 of 329,160)
+LIVE main (L0 main_live) against the batch (B_live):
+  advisor: 490 screenshots, 422 the same file, 0 more with the same pixels, 68 with pixels that differ (median 44 px, most 2934 of 329,160)
+  free: 642 screenshots, 448 the same file, 0 more with the same pixels, 194 with pixels that differ (median 18 px, most 13253 of 329,160)
+  seeker: 496 screenshots, 376 the same file, 0 more with the same pixels, 120 with pixels that differ (median 19 px, most 148136 of 329,160)
+LIVE main against main (L0 main_live, l0_live):
+  advisor: 490 screenshots, 421 the same file, 0 more with the same pixels, 69 with pixels that differ (median 76 px, most 3539 of 329,160)
+  free: 642 screenshots, 443 the same file, 0 more with the same pixels, 199 with pixels that differ (median 18 px, most 13586 of 329,160)
+  seeker: 496 screenshots, 381 the same file, 0 more with the same pixels, 115 with pixels that differ (median 19 px, most 3539 of 329,160)

@@ -1,0 +1,119 @@
+# L0's own proof, dev: main's own dev build (wt23m at 89a9b502, dist_m2_dev) against L0's (3c5bd04d, dist_f_dev: byte for byte the same dist), c08 as Free, every route, deep walk, the tool of part 5 (sha1 1767df47)
+## node tools/qa-words-same.mjs compare proof/main_dev5 proof/l0_dev5
+A L0b/proof/main_dev5 (937 screens)
+B L0b/proof/l0_dev5 (937 screens)
+text: 937 screens in both, 937 the same byte for byte, 0 differ; 0 only in A, 0 only in B
+pixels: 937 screenshots compared, 801 identical, 79 within the control's noise, 57 over it
+  pixels over the control:
+    c08|free|app-codex|button:五行The Five Elements#0: 188 pixels differ, control 0
+    c08|free|app-daymaster|button:Share your identity card#0 > button:Close#0: 524 pixels differ, control 0
+    c08|free|app-daymaster|button:Share your identity card#0 > button:Water, your Mind: open its card#0: 78 pixels differ, control 0
+    c08|free|app-daymaster|button:Share your identity card#0 > button:Your circleOceans and Rains carry the Water you needFuelOcea#0: 2 pixels differ, control 0
+    c08|free|app-daymaster|button:The Oak: read your Day Master#0 > div:Your Day MasterThe Oak甲Yang WoodDrivenUprightPioneeringThe O#0: 563 pixels differ, control 0
+    c08|free|app-daymaster|button:Wood, your Body: open its card#0: 83 pixels differ, control 0
+    c08|free|app-day|div:Your condition today. Read each measure#0 > next > next > button:Open with Seeker#0: 21 pixels differ, control 0
+    c08|free|app-draw|button:Ask your Mentor. Any question, answered from your chart#0 > button:Not now#0: 122 pixels differ, control 0
+    c08|free|app-draw|button:Blueprint#0: 178 pixels differ, control 0
+    c08|free|app-draw|button:Read Domains: Family carries the most weight in your life#0 > button:Mind#0: 233 pixels differ, control 0
+    c08|free|app-draw|button:Read Stars: Five guests sit in your chart, and a helper is o#0 > next > next > next > next > next > next > next > button:Open with Seeker#0: 21 pixels differ, control 0
+    c08|free|app-guidance|button:Ask your Mentor. Any question, answered from your chart#0 > button:Ask your Mentor. Any question, answered from your chart#0: 53 pixels differ, control 0
+    c08|free|app-guidance|button:Read Domains: Family carries the most weight in your life#0 > button:Health#0: 308 pixels differ, control 0
+    c08|free|app-guidance|button:Read Stars: Five guests sit in your chart, and a helper is o#0 > next > next > next > next > next > next > next > button:典The terms, in the Codex#0: 177 pixels differ, control 0
+    c08|free|app-guidance|button:Slide the scroll on#0: 105 pixels differ, control 0
+    c08|free|app-month|div:Where this month lands in your life. Career and Family carry#0 > button:Open with Seeker#0: 23 pixels differ, control 0
+    c08|free|app-reading|button:Metal, 64 percent, friction#0 > button:Birth chart ›#0: 44 pixels differ, control 0
+    c08|free|app-reading|button:Metal, 64 percent, friction#0 > button:Release#0: 60 pixels differ, control 0
+    c08|free|app-reading|button:Metal, 64 percent, friction#0 > button:Your circleOceans and Rains carry the Water you needFuelOcea#0: 2 pixels differ, control 0
+    c08|free|app-reading|button:Share your identity card#0 > button:Your circleOceans and Rains carry the Water you needFuelOcea#0: 448 pixels differ, control 0
+    c08|free|app-reading|button:The Oak: read your Day Master#0 > next > next > next > next > next > next > next > next > div:Your Day MasterThe Oak甲Yang WoodDrivenUprightPioneeringThe O#0: 430 pixels differ, control 0
+    c08|free|app-reading|button:Water, 22 percent, catalyst#0 > button:Dominance#0: 87 pixels differ, control 0
+    c08|free|app-reading|button:Water, your Mind: open its card#0: 87 pixels differ, control 0
+    c08|free|app-today|div:This month · 7 Dec to 4 Jan. Metal presses on you, and someo#0: 297 pixels differ, control 0
+    c08|free|app-year|div:The Fire Horse year. Read how the year works on you#0 > div:4 Feb 2026 to 3 Feb 2027The Fire Horse yearFire is your Expr#0: 127 pixels differ, control 0
+    c08|free|app-year|div:The zodiac. What the Horse brings#0 > div:4 Feb 2026 to 3 Feb 2027The Fire Horse yearThe Fire Horse ye#0: 170 pixels differ, control 0
+    c08|free|compat-friends|button:Go on without a name#0 > button:Continue#0: 83 pixels differ, control 0
+    c08|free|compat-friends|button:Go on without a name#0 > button:next#0: 35 pixels differ, control 0
+    c08|free|compat-friends|button:Go on without a name#0 > div:1992#0: 35 pixels differ, control 0
+    c08|free|reveal|button:Share your identity card#0 > button:Your domainsFamily carries the most weight in your lifeFamil#0: 237 pixels differ, control 0
+    and 27 more
+✗ 57 differences
+exit 1
+## the pixel noise of the two walks (scripts/pixel-noise.mjs)
+937 screenshots in both, 801 the same file, 79 with no pixel over the threshold, 57 with pixels that differ
+  pixels that differ on those: most 563 (0.17% of the frame), median 178, least 2
+  by size: over 1000 px 0, 101 to 1000 34, 11 to 100 18, 1 to 10 5
+  by route: reveal 19, app-reading 7, app-daymaster 5, app-draw 4, app-guidance 4, compat-friends 3, app-year 2, step4 2, welcome 2, app-codex 1, app-day 1, app-month 1, app-today 1, step1 1, step2 1, step5 1, step7a 1, step7 1
+    563  c08|free|app-daymaster|button:The Oak: read your Day Master#0 > div:Your Day MasterThe Oak甲Yang WoodDrivenUprightPioneeringThe O#0
+    524  c08|free|app-daymaster|button:Share your identity card#0 > button:Close#0
+    448  c08|free|app-reading|button:Share your identity card#0 > button:Your circleOceans and Rains carry the Water you needFuelOcea#0
+    430  c08|free|app-reading|button:The Oak: read your Day Master#0 > next > next > next > next > next > next > next > next > div:Your Day MasterThe Oak甲Yang WoodDrivenUprightPioneeringThe O#0
+    342  c08|free|welcome|button:Have an account?Sign in#0 > button:Sign in#0
+## notes of the two walks (log.txt)
+main_dev5:
+c08|free|reveal: 258 taps not tried (the cap of 120 screens)
+c08|free|app-reading: 159 taps not tried (the cap of 120 screens)
+c08|free|app-daymaster: 246 taps not tried (the cap of 120 screens)
+c08|free|compat-reveal: could not replay the start
+l0_dev5:
+c08|free|reveal: 258 taps not tried (the cap of 120 screens)
+c08|free|app-reading: 159 taps not tried (the cap of 120 screens)
+c08|free|app-daymaster: 246 taps not tried (the cap of 120 screens)
+c08|free|compat-reveal: could not replay the start
+## meta.json
+ "tool_sha1": "1767df472b5e4afb346e26fbd8298a5cda0104c9",
+ "read_too_early": 0,
+ "screens": 937,
+ "seconds": 1600,
+ "tool_sha1": "1767df472b5e4afb346e26fbd8298a5cda0104c9",
+ "read_too_early": 0,
+ "screens": 937,
+ "seconds": 1626,
+
+# before part 5, for the record: the kept jobs of the first dev walks (builds of 8f806eee, the same bytes for main and L0, tool of part 3, walked at load average 26 to 33), c08 free and seeker
+A L0b/proof/main_dev_2t (1738 screens)
+B L0b/proof/l0_dev_2t (1738 screens)
+text: 1738 screens in both, 1730 the same byte for byte, 8 differ; 0 only in A, 0 only in B
+pixels: 1738 screenshots compared, 1414 identical, 219 within the control's noise, 105 over it
+  text differs:
+    c08|free|app-daymaster|button:Share your identity card#0 > button:Share to TikTok#0: A "\nOaks\nELEMENTUM.LIFE\nInstagram\nTikTok\nX\nRendering your card…\u0000aria-label=The Oak:" B "\nOaks\nELEMENTUM.LIFE\nInstagram\nTikTok\nX\n \u0000aria-label=The Oak: read your Day Mast"
+    c08|free|app-daymaster|button:Share your identity card#0 > button:Share to X#0: A "\nOaks\nELEMENTUM.LIFE\nInstagram\nTikTok\nX\nRendering your card…\u0000aria-label=The Oak:" B "\nOaks\nELEMENTUM.LIFE\nInstagram\nTikTok\nX\n \u0000aria-label=The Oak: read your Day Mast"
+    c08|free|app-reading|button:Share your identity card#0 > button:Share to TikTok#0: A "\nOaks\nELEMENTUM.LIFE\nInstagram\nTikTok\nX\nRendering your card…\u0000aria-label=The Oak:" B "\nOaks\nELEMENTUM.LIFE\nInstagram\nTikTok\nX\nImage saved — post it anywhere\u0000aria-labe"
+    c08|free|compat-friends|button:Go on without a name#0 > button:next#2: A "ar\nApr\nMay\nJun\nJul\nAug\nSep\nOct\n▲\n▼\nYEAR\n2000\n1999\n1998\n1997\n1996\n1995\n1994\n1993\n" B "ar\nApr\nMay\nJun\nJul\nAug\nSep\nOct\n▲\n▼\nYEAR\n1999\n1998\n1997\n1996\n1995\n1994\n1993\n1992\n"
+    c08|free|reveal|button:Share your identity card#0 > button:Share to TikTok#0: A "\nOaks\nELEMENTUM.LIFE\nInstagram\nTikTok\nX\nRendering your card…\u0000aria-label=甲 — The " B "\nOaks\nELEMENTUM.LIFE\nInstagram\nTikTok\nX\nImage saved — post it anywhere\u0000aria-labe"
+    c08|seeker|app-reading|button:Share your identity card#0 > button:Share to TikTok#0: A "\nOaks\nELEMENTUM.LIFE\nInstagram\nTikTok\nX\nRendering your card…\u0000aria-label=The Oak:" B "\nOaks\nELEMENTUM.LIFE\nInstagram\nTikTok\nX\n \u0000aria-label=The Oak: read your Day Mast"
+    c08|seeker|app-reading|button:Share your identity card#0 > button:Share to X#0: A "\nOaks\nELEMENTUM.LIFE\nInstagram\nTikTok\nX\n \u0000aria-label=The Oak: read your Day Mast" B "\nOaks\nELEMENTUM.LIFE\nInstagram\nTikTok\nX\nRendering your card…\u0000aria-label=The Oak:"
+    c08|seeker|compat-friends|button:Go on without a name#0 > button:previous#2: A "Apr\nMay\nJun\nJul\nAug\nSep\nOct\n▲\n▼\nYEAR\n2001\n2000\n1999\n1998\n1997\n1996\n1995\n1994\n199" B "Apr\nMay\nJun\nJul\nAug\nSep\nOct\n▲\n▼\nYEAR\n2000\n1999\n1998\n1997\n1996\n1995\n1994\n1993\n199"
+  pixels over the control:
+    c08|free|app-codex|button:十神The Council◆ Seeker#0: 192 pixels differ, control 0
+    c08|free|app-daymaster|button:Share your identity card#0 > button:BondThe Field#0: 448 pixels differ, control 0
+    c08|free|app-daymaster|button:Share your identity card#0 > button:Share to X#0: 471 pixels differ, control 0
+    c08|free|app-daymaster|button:Share your identity card#0 > button:Your circleOceans and Rains carry the Water you needFuelOcea#0: 450 pixels differ, control 0
+    c08|free|app-daymaster|button:The Oak: read your Day Master#0: 563 pixels differ, control 0
+    c08|free|app-daymaster|button:The Oak: read your Day Master#0 > next: 1028 pixels differ, control 0
+    c08|free|app-daymaster|button:The Oak: read your Day Master#0 > next > next: 140 pixels differ, control 0
+    c08|free|app-daymaster|button:The Oak: read your Day Master#0 > next > next > next: 425 pixels differ, control 0
+    c08|free|app-daymaster|button:The Oak: read your Day Master#0 > next > next > next > next: 111 pixels differ, control 0
+    c08|free|app-daymaster|button:The Oak: read your Day Master#0 > next > next > next > next > next: 421 pixels differ, control 0
+    c08|free|app-daymaster|button:The Oak: read your Day Master#0 > next > next > next > next > next > next: 812 pixels differ, control 0
+    c08|free|app-daymaster|button:The Oak: read your Day Master#0 > next > next > next > next > next > next > next: 430 pixels differ, control 0
+    c08|free|app-daymaster|button:The Oak: read your Day Master#0 > next > next > next > next > next > next > next > next: 868 pixels differ, control 0
+    c08|free|app-daymaster|button:The Oak: read your Day Master#0 > next > next > next > next > next > next > next > next > button:Replay your first reading#0: 861 pixels differ, control 0
+    c08|free|app-daymaster|button:Your domainsFamily carries the most weight in your lifeFamil#0: 273 pixels differ, control 0
+    c08|free|app-day|: 574 pixels differ, control 0
+    c08|free|app-draw|button:Ask your Mentor. Any question, answered from your chart#0 > button:Become a Founding member#0: 35 pixels differ, control 0
+    c08|free|app-draw|button:Life Chapters#0: 105 pixels differ, control 0
+    c08|free|app-draw|button:Read Domains: Family carries the most weight in your life#0 > button:Mind#0: 233 pixels differ, control 0
+    c08|free|app-draw|button:Read Stars: Five guests sit in your chart, and a helper is o#0 > next > next > next > next > next > next > next > button:Back#0: 122 pixels differ, control 0
+    c08|free|app-guidance|button:Ask your Mentor. Any question, answered from your chart#0 > button:Blueprint#0: 53 pixels differ, control 0
+    c08|free|app-guidance|button:Ask your Mentor. Any question, answered from your chart#0 > button:Domains#0: 53 pixels differ, control 0
+    c08|free|app-guidance|button:Read Domains: Family carries the most weight in your life#0 > button:Career#0: 233 pixels differ, control 0
+    c08|free|app-guidance|button:Read Domains: Family carries the most weight in your life#0 > button:Love#0: 57354 pixels differ, control 0
+    c08|free|app-guidance|button:Unroll#0: 105 pixels differ, control 0
+    c08|free|app-month|div:How this month sits with you: Even. Read the month#0: 498 pixels differ, control 0
+    c08|free|app-month|div:How this month sits with you: Even. Read the month#0 > next: 136 pixels differ, control 0
+    c08|free|app-profile|button:Sign In / Create Account#0 > button:Create account#0: 60 pixels differ, control 0
+    c08|free|app-profile|button:Sign In / Create Account#0 > button:Daily reading#0: 47 pixels differ, control 0
+    c08|free|app-reading|button:Gate#0: 318 pixels differ, control 0
+    and 75 more
+✗ 113 differences
+exit 1

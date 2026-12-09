@@ -1,0 +1,43 @@
+⚠ B was walked with another scope than A (cases, tiers, routes, depth, deep or the cap)
+  the runs start from other cases (c01, c08): the first-run routes, the Codex and the friend's steps are left out
+  held against each other: the 4 cases both runs walked (c08, c13, nohour, y丁未)
+A /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/G3/cap/A_live (543 screens)
+B /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/G3/cap/C_live (541 screens)
+text: 541 screens in both, 538 the same byte for byte, 3 differ; 2 only in A, 0 only in B
+pixels: 541 screenshots compared, 458 identical, 57 within the control's noise, 26 over it
+  text differs:
+    nohour|seeker|app-month|: A "reserves, and your family gathers round\nWHAT THE MONTH CARRIES\nMetal\nEXPRESSION " B "reserves, and your family gathers round\n1 of 6 · 1 min\nRead it all as one page\nW"
+    y丁未|seeker|app-month|: A "serves, and a work alliance takes shape\nWHAT THE MONTH CARRIES\nFire, over Fire\nE" B "serves, and a work alliance takes shape\n1 of 6 · 1 min\nRead it all as one page\nW"
+    y丁未|seeker|app-today|button:Life chapter · year 4 of 102024 to 2033#0: A "ft your chart, rust ones weigh on it.\n\nTap to go on\u0000aria-label=Back\ntitle=The Tw" B "ft your chart, rust ones weigh on it.\n\nThe Early Chapter\nBIRTH TO 15 · LIVED\nWoo"
+  only in A:
+    nohour|seeker|app-month|div:What the month carriesMetal Expression · you release itWater#0 > next
+    y丁未|seeker|app-month|div:What the month carriesFire, over Fire Expression · you relea#0 > next
+  pixels over the control:
+    c08|advisor|app-day|next > next > next > next > next > button:Read it all as one page#0: 517 pixels differ, control 0
+    c08|advisor|app-today|button:This monthMetal presses on you, and someone younger pulls aw#0: 265 pixels differ, control 0
+    c08|free|app-day|: 518 pixels differ, control 0
+    c08|free|app-today|button:This monthMetal presses on you, and someone younger pulls aw#0: 265 pixels differ, control 0
+    c08|seeker|app-month|next > next > next > next > next > div:What the month carriesMetal Order · you release itWater unde#0: 1 pixels differ, control 0
+    c13|advisor|app-day|next > next > next > next > next > button:13 DecMetal makes you dig in, and a family plan comes undone#0: 204 pixels differ, control 0
+    c13|advisor|app-day|next > next > next > next > next > button:25 DecWater loosens your tongue, and a family plan comes und#0: 299 pixels differ, control 0
+    c13|free|app-day|button:Open with Seeker#0 > button:Open with Seeker#0: 200 pixels differ, control 0
+    c13|free|app-today|button:Life chapter · year 6 of 102021 to 2030#0: 141 pixels differ, control 0
+    c13|seeker|app-day|next > next > next > next > next > button:Open with Advisor#0 > button:Almanac · Day#0: 18 pixels differ, control 0
+    nohour|advisor|app-month|next > next > next > next > next > div:What the month carriesMetal Expression · you release itWater#0: 415 pixels differ, control 0
+    nohour|advisor|app-today|button:Open 13 Dec#0: 414 pixels differ, control 0
+    nohour|free|app-month|button:Open with Seeker#0 > button:Open with Seeker#0: 114 pixels differ, control 0
+    nohour|free|app-year|: 172 pixels differ, control 0
+    nohour|seeker|app-day|next > next > next > next > next > button:Open with Advisor#0 > div:What today carriesWood, over Wood Order · you release it↓ we#0: 95 pixels differ, control 0
+    nohour|seeker|app-day|next > next > next > next > next > button:Open with Advisor#0 > div:What today carriesWood, over Wood Order · you release it↓ we#0 > next: 95 pixels differ, control 0
+    nohour|seeker|app-month|: 72123 pixels differ, control 0
+    nohour|seeker|app-year|: 172 pixels differ, control 0
+    y丁未|advisor|app-day|button:Almanac · Day#0: 333 pixels differ, control 0
+    y丁未|advisor|app-day|next > next > next > next > next > button:Read it all as one page#0: 477 pixels differ, control 0
+    y丁未|free|app-month|button:Open with Seeker#0: 69 pixels differ, control 0
+    y丁未|free|app-today|button:This monthFire draws on your reserves, and a work alliance t#0: 357 pixels differ, control 0
+    y丁未|seeker|app-month|: 89184 pixels differ, control 0
+    y丁未|seeker|app-month|div:What the month carriesFire, over Fire Expression · you relea#0: 357 pixels differ, control 0
+    y丁未|seeker|app-today|button:Life chapter · year 4 of 102024 to 2033#0: 59089 pixels differ, control 0
+    y丁未|seeker|app-today|button:Open 20 Jun#0: 464 pixels differ, control 0
+✗ 31 differences
+exit 1
