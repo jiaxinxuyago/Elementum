@@ -9,7 +9,7 @@
 import { calculateBaziChart } from '../src/engine/calculator.js';
 import { buildEnergyChart } from '../src/engine/buildEnergyChart.js';
 import fs from 'node:fs';
-import { buildJourneyModel, buildMergedModel, buildElementScreen } from '../src/components/journey/journeyData.js';
+import { buildJourneyModel, buildMergedModel, buildElementScreen, POOL_DOORS } from '../src/components/journey/journeyData.js';
 import { STEM_CARD_DATA } from '../src/content/index.js';
 import { resolvePositions } from '../src/components/reading/positionsResolve.js';
 import { resolveEnergyChapters } from '../src/components/reading/chaptersResolve.js';
@@ -346,6 +346,18 @@ const reader = (birth, hu = false) => {
   const b016 = { year: 1982, month: 1, day: 13, hour: 16, gender: 'male' }; // 辛酉 辛丑 丙申, no hour, 正财 heavywealth, in the Twin decade
   eq('DOM-7.4 B016', 'rescue, switch off', rescue(b016, false, true), 'rescue.seal | what protects it · Sage decade 2035 to 2044 · Alchemist decade 2045 to 2054');
   eq('DOM-7.4 B016', 'rescue, switch on', rescue(b016, true, true), 'rescue.seal | what protects it · Rival decade 2015 to 2024 · Twin decade 2025 to 2034 · Sage decade 2035 to 2044 · Alchemist decade 2045 to 2054');
+}
+{ // B26 G6 (CLEANUP, G2): the door and the face of each Day Master gift and shadow are keys of the code (journeyData.js
+  // POOL_DOORS, one order for all ten stems, the face by the door before it). The station holds them on each item. A
+  // station that reorders a stem's items would pair a phrase with another door: held here, stem by stem.
+  const dir = new URL('../../Reading/Database/templates/by_axis/json/STEM/', import.meta.url);
+  for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.json') && !x.endsWith('.template.json')).sort()) {
+    const c = JSON.parse(fs.readFileSync(new URL(f, dir), 'utf8')).candidates || {};
+    for (const kind of ['gifts', 'shadows']) {
+      const want = POOL_DOORS.map((door, i) => `${door}/${POOL_DOORS[i - 1] === door ? (kind === 'shadows' ? 'excess' : 'wide') : 'echo'}`).join(' ');
+      eq(`POOL ${f}`, `${kind}, door and face in the station's order`, (c[kind] || []).map((x) => `${x.door}/${x.face}`).join(' '), want);
+    }
+  }
 }
 if (fails) { console.log(`\n${fails} mismatch(es).`); process.exit(1); }
 console.log('PASS: the in-depth layer matches the round-8 golden values, the S1 structure cases and the R1 state rules.');

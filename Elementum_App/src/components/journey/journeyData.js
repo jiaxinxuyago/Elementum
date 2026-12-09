@@ -1088,12 +1088,12 @@ function sheet(form, values) { return frame('code.journeyData.words_sheet', form
 // the role word of an energy (Grow, Release, Keep), alone (word) and on a button
 function pill(role, form) { return unit('code.MergedViews.pillOf', role, form); }
 // the plain head of a relation, by the function the energy runs (the station keys it by FAMILY)
-function relHead(fn) { return unit('code.journeyData.REL_HEAD_FALLBACK', fn); }
+function relHead(fn) { return unit('code.journeyData.REL_HEAD_FALLBACK', fn); } export const POOL_DOORS = Object.freeze(['body', 'body', 'mind', 'mind', 'expression', 'action', 'order']);
 // The Day Master pools (STEM.gifts, STEM.shadows): seven faces a stem, in the station's order, the same for all ten
 // stems (REA_02 §5h): the door (the function) of each, Body and Mind doubled, their second face the big one (a
 // gift's wide, a shadow's excess). The door and the face are keys of the code. The phrase and the line are the station's.
 function dmPool(stem, kind) {
-  const doors = ['body', 'body', 'mind', 'mind', 'expression', 'action', 'order'];
+  const doors = POOL_DOORS; // tools/qa-depth-golden.mjs holds the station's order of every stem to this table (B26 G6)
   return doors.map((door, i) => ({
     phrase: unit(`STEM.${kind}`, stem, `${i + 1}.phrase`), door,
     face: doors[i - 1] === door ? (kind === 'shadows' ? 'excess' : 'wide') : 'echo',
