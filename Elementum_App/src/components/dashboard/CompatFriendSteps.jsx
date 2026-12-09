@@ -17,7 +17,7 @@
 // ===================================================================
 
 import { useMemo, useState } from 'react';
-import { DP2 } from '../../designPass.js';
+import { DP2 } from '../../designPass.js'; import { unit } from '../../content/readingContentLoader.js';
 import {
   INK, INK_SOFT, INK_LIGHT, BRONZE_MID,
   PIG_METAL, PIG_WOOD, PIG_WATER, PIG_FIRE, PIG_EARTH,
@@ -257,8 +257,8 @@ export function FriendCurrent({ friend, update, onBack, onContinue }) {
     >
       <div style={{ padding: '0 2px', display: 'flex', flexDirection: 'column', gap: 14 }}>
         <div style={{ display: 'flex', gap: 10 }}>
-          {curBtn('yang', 'Forward / Yang', '↑ Outward')}
-          {curBtn('yin', 'Inward / Yin', '↓ Receptive')}
+          {curBtn('yang', unit('code.ProfileScreen.energy_current', 'yang'), '↑ Outward')}
+          {curBtn('yin', unit('code.ProfileScreen.energy_current', 'yin'), '↓ Receptive')}
         </div>
         <div style={{ marginTop: 4, padding: '12px 14px', borderRadius: 10, border: DP2 ? '1px solid transparent' : '1px dashed rgba(139,115,85,0.35)', background: 'rgba(139,115,85,0.05)', fontFamily: "'EB Garamond', serif", fontSize: 12.5, color: INK_SOFT, lineHeight: 1.55, textAlign: 'center' }}>
           Either choice is structural only. We use it<br />to read 大运, not to name them.

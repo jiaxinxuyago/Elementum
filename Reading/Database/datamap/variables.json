@@ -13410,29 +13410,16 @@
       "source": {
         "kind": "station",
         "path": "00_NAMED/POLARITY/polarities.json",
-        "key": "candidates.energy_current",
-        "also": [
-          "components/dashboard/tabs/ProfileScreen.jsx:64 energyCurrent (the two values, chosen by the polarity of the Day Master. The app reads this code copy until its B26 batch switches the screen.)",
-          "components/onboarding/OnboardingSteps.jsx:923 (Forward / Yang, the same word typed as the label of a choice of the current. A fixed label of its page in the map)",
-          "components/onboarding/OnboardingSteps.jsx:924 (Inward / Yin, the same word typed as the label of a choice of the current. A fixed label of its page in the map)",
-          "components/dashboard/CompatFriendSteps.jsx:260 (Forward / Yang, the same word typed as the label of a choice of the current. A fixed label of its page in the map)",
-          "components/dashboard/CompatFriendSteps.jsx:261 (Inward / Yin, the same word typed as the label of a choice of the current. A fixed label of its page in the map)",
-          "components/dashboard/CompatFriendB1.jsx:267 (Forward / Yang, the same word typed as the label of a choice of the current. A fixed label of its page in the map)",
-          "components/dashboard/CompatFriendB1.jsx:268 (Inward / Yin, the same word typed as the label of a choice of the current. A fixed label of its page in the map)"
-        ]
+        "key": "candidates.energy_current"
       },
       "pages": [
         "profile"
       ],
       "flags": [],
       "flag_note": {},
-      "notes": "Two labels, by the polarity of the Day Master stem. B26 S8 (8 December 2026): the words moved into the station file beside the card of POLARITY (owner Q34), read from the code by script, never retyped. The same two words are typed as the labels of the two choices of the current, where a reader or a friend is entered (the onboarding step and the two friend forms). The map counts those as fixed labels of their pages. They are listed under source.also so that the lock holds until those screens read the station too. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/dashboard/tabs/ProfileScreen.jsx, line 64: energyCurrent.",
+      "notes": "Two labels, by the polarity of the Day Master stem. B26 S8 (8 December 2026): the words moved into the station file beside the card of POLARITY (owner Q34), read from the code by script, never retyped. The same two words are typed as the labels of the two choices of the current, where a reader or a friend is entered (the onboarding step and the two friend forms). The map counts those as fixed labels of their pages. They are listed under source.also so that the lock holds until those screens read the station too. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/dashboard/tabs/ProfileScreen.jsx, line 64: energyCurrent. B26 G4 (9 December 2026): the profile, the step of the energy current in the onboarding and the two friend forms read the two words from the content file by the polarity (yang, yin). The onboarding loads with the first screens, so it reads the early slice: the variable is on the list EAGER of tools/build-reading-content.mjs. The small labels beside the choices (Outward, Receptive) stay fixed labels of their pages. No code copy is left, so the lock is off.",
       "proof": "ProfileScreen.jsx:64: `chart.dayMaster.polarity === \"yin\" ? \"Inward / Yin\" : \"Forward / Yang\"`, drawn at :121 in the Birth Data card.",
-      "proposed_by": "2P4",
-      "lock_base": {
-        "00_NAMED/POLARITY/polarities.json · energy_current.yang": "9375542defbd",
-        "00_NAMED/POLARITY/polarities.json · energy_current.yin": "4a89e0d5a656"
-      }
+      "proposed_by": "2P4"
     },
     {
       "id": "derived.true_solar_time",

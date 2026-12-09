@@ -27,7 +27,7 @@ import {
   paperHair, cardstockBg, withAlpha,
 } from '../../../styles/tokens';
 
-import { IS_DEV_TOOLS } from '../../../devtools.js'; import { DP2 } from '../../../designPass.js';
+import { IS_DEV_TOOLS } from '../../../devtools.js'; import { DP2 } from '../../../designPass.js'; import { unit } from '../../../content/readingContentLoader.js';
 const IS_DEV = IS_DEV_TOOLS;
 
 export default function ProfileScreen() {
@@ -61,7 +61,7 @@ export default function ProfileScreen() {
   const timeStr = birthData?.hourUnknown
     ? 'Unknown'
     : birthData?.hour != null ? `${String(birthData.hour).padStart(2, '0')}:00 (Local)` : '—';
-  const energyCurrent = chart?.dayMaster?.polarity === 'yin' ? 'Inward / Yin' : 'Forward / Yang';
+  const energyCurrent = unit('code.ProfileScreen.energy_current', chart?.dayMaster?.polarity === 'yin' ? 'yin' : 'yang');   // B26 G4: the two words are read from the content file
 
   // True Solar Time — only when longitude shifts it.
   const lon = chart?.meta?.longitude;

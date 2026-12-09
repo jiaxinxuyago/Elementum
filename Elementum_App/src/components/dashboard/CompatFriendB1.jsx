@@ -31,7 +31,7 @@
 // the result where 'Them' already stood. No reading words are written
 // here, and nothing on these pages explains the system (UX-R1).
 // ===================================================================
-import { useMemo, useState } from 'react';
+import { useMemo, useState } from 'react'; import { unit } from '../../content/readingContentLoader.js';
 import {
   useChart,
   resolveHourForCalc, resolveHourUnknownForCalc,
@@ -264,8 +264,8 @@ export default function CompatFriendFlowB1({ onExit, onDone }) {
       help = `Either choice only sets which way ${their} life chapters run.`;
       input = (
         <div className="cfb-grid" role="group" aria-label="Current">
-          <Option on={current === 'yang'} onPick={() => setCurrent('yang')} sub="Outward">Forward / Yang</Option>
-          <Option on={current === 'yin'} onPick={() => setCurrent('yin')} sub="Receptive">Inward / Yin</Option>
+          <Option on={current === 'yang'} onPick={() => setCurrent('yang')} sub="Outward">{unit('code.ProfileScreen.energy_current', 'yang')}</Option>
+          <Option on={current === 'yin'} onPick={() => setCurrent('yin')} sub="Receptive">{unit('code.ProfileScreen.energy_current', 'yin')}</Option>
         </div>
       );
       links = <button type="button" className="cfb-link soft" onClick={() => finish({ polarity: 'yang' })}>I am not sure</button>;

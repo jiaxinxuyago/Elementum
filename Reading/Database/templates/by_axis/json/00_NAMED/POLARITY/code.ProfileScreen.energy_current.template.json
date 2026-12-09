@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable code.ProfileScreen.energy_current, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:6135da55ae03fd5f866fd9c1c39dccb004526119109efd632b0e49316fc9cb4b",
-  "seal_parts": "565f78ebdc78feed2a466362baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccabcded885273cef50957973fe8248ad15daced13a9a11a6370b0e869ec2ba9b47f2c907aa06f81d374d511c332b6fa9d7a3c203d6991490f554fa0ec2f66c31f584a5e0a67f9d43ee0c7aa2276d7497a7278d76a12ec5c5af99105d5c6cf72c5ea7fe2baebc20e91c7d26e90d92f9f672c29a10abe2791886e75c8fdc48518baa1450097735ff1dab7f79a9aebbf71b128993eb0b6f70c7be760f034e1486413",
+  "seal": "sha256:0ae48d8f79967c8daba26b6132fb14c1ad80302bd2ba9480e838534762ed271c",
+  "seal_parts": "565f78ebdc78feed2a466362baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccabcded885273cef50957973fe8248ad15daced13a9a11a6370b0e869ec2ba9b47f2c907aa06f81d374d511c332b6fa9d7a3c203d6991490f554fa0ec2f66c31f584a5e0a67f9d43ee0c7aa2276d7497a7278d76a12ec5c5af99105d5c6cf72c5c48518baa1450097735ff1dab7f79a9aebbf71b128993eb0b6f70c7be760f034e1486413",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
@@ -47,16 +47,7 @@
     "source": {
       "kind": "station",
       "path": "00_NAMED/POLARITY/polarities.json",
-      "key": "candidates.energy_current",
-      "also": [
-        "components/dashboard/tabs/ProfileScreen.jsx:64 energyCurrent (the two values, chosen by the polarity of the Day Master. The app reads this code copy until its B26 batch switches the screen.)",
-        "components/onboarding/OnboardingSteps.jsx:923 (Forward / Yang, the same word typed as the label of a choice of the current. A fixed label of its page in the map)",
-        "components/onboarding/OnboardingSteps.jsx:924 (Inward / Yin, the same word typed as the label of a choice of the current. A fixed label of its page in the map)",
-        "components/dashboard/CompatFriendSteps.jsx:260 (Forward / Yang, the same word typed as the label of a choice of the current. A fixed label of its page in the map)",
-        "components/dashboard/CompatFriendSteps.jsx:261 (Inward / Yin, the same word typed as the label of a choice of the current. A fixed label of its page in the map)",
-        "components/dashboard/CompatFriendB1.jsx:267 (Forward / Yang, the same word typed as the label of a choice of the current. A fixed label of its page in the map)",
-        "components/dashboard/CompatFriendB1.jsx:268 (Inward / Yin, the same word typed as the label of a choice of the current. A fixed label of its page in the map)"
-      ]
+      "key": "candidates.energy_current"
     }
   },
   "slot_states": {

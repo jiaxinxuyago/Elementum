@@ -6,7 +6,7 @@
 // ===================================================================
 
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { DP2 } from '../../designPass.js';
+import { DP2 } from '../../designPass.js'; import { unit } from '../../content/readingContentEager.js';   // the two words of the energy current, from the early slice (this step loads with the first screens). B26 G4
 import {
   INK,
   INK_SOFT,
@@ -920,8 +920,8 @@ export function Step6A_EnergyCurrent({ onBack, onContinue }) {
         }}
       >
         <div style={{ display: 'flex', gap: 10 }}>
-          {curBtn('yang', 'Forward / Yang', '↑ Outward')}
-          {curBtn('yin', 'Inward / Yin', '↓ Receptive')}
+          {curBtn('yang', unit('code.ProfileScreen.energy_current', 'yang'), '↑ Outward')}
+          {curBtn('yin', unit('code.ProfileScreen.energy_current', 'yin'), '↓ Receptive')}
         </div>
         <div
           style={{
