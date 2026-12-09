@@ -62,7 +62,7 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { loadMap, MapError, TEXT_TYPES } from './datamap/load.mjs';
-import { buildTemplates } from './datamap/templates.mjs';
+import { buildTemplates, TemplateError } from './datamap/templates.mjs';
 import { lockDrift, driftLine, DRIFT_HEAD } from './datamap/lockBase.mjs';
 import { readContentFiles } from './lib/readingContentFiles.mjs';
 
@@ -254,7 +254,7 @@ const isMain = process.argv[1] && path.resolve(process.argv[1]) === fileURLToPat
 if (isMain) {
   let built;
   try { built = buildContent(); } catch (e) {
-    if (e instanceof ContentError || e instanceof MapError) { console.log(`✗ build-reading-content: ${e.message}`); process.exit(1); }
+    if (e instanceof ContentError || e instanceof MapError || e instanceof TemplateError) { console.log(`✗ build-reading-content: ${e.message}`); process.exit(1); }
     throw e;
   }
   const { content, text, stats, drift, main, devText, devFile } = built;

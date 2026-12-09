@@ -21,7 +21,7 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { loadMap, MapError, TEXT_TYPES, shownFromCode, REPO_ROOT } from './load.mjs';
-import { buildTemplates } from './templates.mjs';
+import { buildTemplates, TemplateError } from './templates.mjs';
 
 const AXIS_JSON = 'Reading/Database/templates/by_axis/json/';
 export const lockAddress = (file, key) => `${String(file).replace(AXIS_JSON, '')} · ${String(key).replace(/^candidates\.?/, '')}`;
@@ -75,7 +75,8 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   const args = process.argv.slice(2);
   let map;
   try { map = loadMap(); } catch (e) { if (e instanceof MapError) { console.log(e.message); process.exit(1); } throw e; }
-  const { files } = buildTemplates(map, { root: REPO_ROOT });
+  let files;
+  try { ({ files } = buildTemplates(map, { root: REPO_ROOT })); } catch (e) { if (e instanceof TemplateError) { console.log(`✗ lockBase: ${e.message}`); process.exit(1); } throw e; }
   if (args[0] === '--write') {
     const ids = args.slice(1);
     const VARS = path.join(REPO_ROOT, 'Reading/Database/datamap/variables.json');

@@ -59,6 +59,9 @@ import crypto from 'node:crypto'
 import { readStation, claimsOf, linesOfVariable } from './recount.mjs'
 import { dueOfSign, notDueOf, toWriteOf } from './load.mjs'
 
+// A fault of a record that the templates cannot be built past (cells_with_no_line, members_beside_axis): one plain
+// sentence, which every tool prints as it is, never under a trace (the round 4 re-check, CLEANUP).
+export class TemplateError extends Error {}
 export const TEMPLATE_SUFFIX = '.template.json'
 export const isTemplateFile = (name) => String(name).endsWith(TEMPLATE_SUFFIX)
 export const AXIS_JSON = 'Reading/Database/templates/by_axis/json'
@@ -303,7 +306,7 @@ function slotsOf(v, axis, ctx, frozen = null) {
     for (const m of members) forms.forEach((f, fi) => { for (const a of alts) cells.push({ id: uid(cellName(m, f, a)), member: m, form: fi, forms: forms.length }) })
     // The cells that hold no line by design, named on the variable in the map (cells_with_no_line). Each must be a cell.
     const noLine = new Set(v.cells_with_no_line || [])
-    for (const c of noLine) if (!cells.some((x) => x.id === c)) throw new Error(`${v.id}: cells_with_no_line names "${c}", which is not a cell of this variable. Its cells read like "${cells[0] ? cells[0].id : ''}".`)
+    for (const c of noLine) if (!cells.some((x) => x.id === c)) throw new TemplateError(`${v.id}: cells_with_no_line names "${c}", which is not a cell of this variable. Its cells read like "${cells[0] ? cells[0].id : ''}".`)
     const whole = (m) => cells.filter((x) => x.member === m).every((x) => noLine.has(x.id)) // the member has no line at all
     const noLineWords = (m) => `No line by design: ${at.file || at.where}, ${at.key} holds no line for this cell.${whole(m) && v.to_write_note ? ` ${v.to_write_note}` : ''}`
     // The pictures of a family, each named by its real file on disk.
@@ -381,7 +384,7 @@ function slotsOf(v, axis, ctx, frozen = null) {
   }
   // A word the record names beside the axis must be used: a station line sits on it (round 4 check, should fix 5).
   // A beside word with no line is a slip of the record, or a station key renamed away from it, and nothing else names it.
-  if (!frozen) for (const w of Object.keys(beside)) if (!placed.some((p) => p.member === w)) throw new Error(`${v.id}: members_beside_axis names "${w}", and no line of the station sits on it (no key under ${(v.source && v.source.key) || 'its key'} starts with ${w}). Take the word out of the record, or give the line its key.`)
+  if (!frozen) for (const w of Object.keys(beside)) if (!placed.some((p) => p.member === w)) throw new TemplateError(`${v.id}: members_beside_axis names "${w}", and no line of the station sits on it (no key under ${(v.source && v.source.key) || 'its key'} starts with ${w}). Take the word out of the record, or give the line its key.`)
   // a key that heads several members: the one member among them with no line of its own reads it
   for (const p of placed) {
     if (p.member || !p.heads) continue
@@ -419,7 +422,7 @@ function slotsOf(v, axis, ctx, frozen = null) {
   const missing = open ? 0 : Math.max(0, v.written + (v.written_unreachable || 0) - counted.length)
   // A record that names members beside the axis has no product of cells to hold its count to (the loader lets its units
   // pass the product), so its count is held to the station: the map may not count a line the station does not hold.
-  if (!frozen && Object.keys(beside).length && missing > 0) throw new Error(`${v.id}: the map counts ${v.written + (v.written_unreachable || 0)} written lines (written ${v.written}, out of reach ${v.written_unreachable || 0}) and the station holds ${counted.length}. A record with members_beside_axis is held to the station's count: set units and written to what the station holds, or write the ${missing} missing ${missing === 1 ? 'line' : 'lines'}.`)
+  if (!frozen && Object.keys(beside).length && missing > 0) throw new TemplateError(`${v.id}: the map counts ${v.written + (v.written_unreachable || 0)} written lines (written ${v.written}, out of reach ${v.written_unreachable || 0}) and the station holds ${counted.length}. A record with members_beside_axis is held to the station's count: set units and written to what the station holds, or write the ${missing} missing ${missing === 1 ? 'line' : 'lines'}.`)
   const missingWhy = 'The map counts this line as written, and the station does not hold it. The line was deleted or renamed in the station, or the map is ahead of the station.'
   const amongWhy = (w) => `${missing} ${missing === 1 ? 'line' : 'lines'} the map counts as written ${missing === 1 ? 'is' : 'are'} not in the station, among the cells with no line of this variable. The map does not name which. ${w}`
 
