@@ -1,0 +1,140 @@
+## clean head
+   map: exit 0
+   map --check: exit 0
+   twins: exit 0
+   content: exit 0
+   content --check: exit 0
+   lockBase --check: exit 0
+   sync --check: exit 0
+   content file unchanged
+## 2a engine_keys set to 42 on a record
+   map: exit 1
+      | The data variable map failed 1 check in 1 kind:
+      | engine_keys: 1
+      | code.CompatB1.TIE: a list of "<file under Elementum_App/src>:<line> <name> (<why>)" on a record whose source is the station
+   map --check: exit 1
+      | The data variable map failed 1 check in 1 kind:
+      | engine_keys: 1
+      | code.CompatB1.TIE: a list of "<file under Elementum_App/src>:<line> <name> (<why>)" on a record whose source is the station
+   twins: exit 1
+      | ✗ The data variable map could not be read, so the twin tool cannot tell a reading word from a setting, and wrote nothing (The data variable map failed 1 check in 1 kind:). Run node tools/build-data-var-map.mjs --check and mend the map.
+   content: exit 1
+      | ✗ build-reading-content: The data variable map failed 1 check in 1 kind:
+      | engine_keys: 1
+      | code.CompatB1.TIE: a list of "<file under Elementum_App/src>:<line> <name> (<why>)" on a record whose source is the station
+   content --check: exit 1
+      | ✗ build-reading-content: The data variable map failed 1 check in 1 kind:
+      | engine_keys: 1
+      | code.CompatB1.TIE: a list of "<file under Elementum_App/src>:<line> <name> (<why>)" on a record whose source is the station
+   lockBase --check: exit 1
+      | The data variable map failed 1 check in 1 kind:
+      | engine_keys: 1
+      | code.CompatB1.TIE: a list of "<file under Elementum_App/src>:<line> <name> (<why>)" on a record whose source is the station
+   sync --check: exit 1
+      | ✗ The data variable map could not be read, so a reading word cannot be told from a setting. Nothing was checked (The data variable map failed 1 check in 1 kind:). Run node tools/build-data-var-map.mjs --check and mend the map.
+   content file unchanged
+## 2b a place in a file that does not exist
+   map: exit 1
+      | The data variable map failed 1 check in 1 kind:
+      | engine_keys: 1
+      | code.almanac.BOND_KIND: no file Elementum_App/src/engine/nothing/here.js
+   map --check: exit 1
+      | The data variable map failed 1 check in 1 kind:
+      | engine_keys: 1
+      | code.almanac.BOND_KIND: no file Elementum_App/src/engine/nothing/here.js
+   twins: exit 1
+      | ✗ The data variable map could not be read, so the twin tool cannot tell a reading word from a setting, and wrote nothing (The data variable map failed 1 check in 1 kind:). Run node tools/build-data-var-map.mjs --check and mend the map.
+   content: exit 1
+      | ✗ build-reading-content: The data variable map failed 1 check in 1 kind:
+      | engine_keys: 1
+      | code.almanac.BOND_KIND: no file Elementum_App/src/engine/nothing/here.js
+   content --check: exit 1
+      | ✗ build-reading-content: The data variable map failed 1 check in 1 kind:
+      | engine_keys: 1
+      | code.almanac.BOND_KIND: no file Elementum_App/src/engine/nothing/here.js
+   lockBase --check: exit 1
+      | The data variable map failed 1 check in 1 kind:
+      | engine_keys: 1
+      | code.almanac.BOND_KIND: no file Elementum_App/src/engine/nothing/here.js
+   sync --check: exit 1
+      | ✗ The data variable map could not be read, so a reading word cannot be told from a setting. Nothing was checked (The data variable map failed 1 check in 1 kind:). Run node tools/build-data-var-map.mjs --check and mend the map.
+   content file unchanged
+## 2c a place under both lists
+   map: exit 1
+      | The data variable map failed 1 check in 1 kind:
+      | engine_keys: 1
+      | code.almanac.BOND_KIND: engine/depth/chartDepth.js:205 is under engine_keys and under source.also
+   map --check: exit 1
+      | The data variable map failed 1 check in 1 kind:
+      | engine_keys: 1
+      | code.almanac.BOND_KIND: engine/depth/chartDepth.js:205 is under engine_keys and under source.also
+   twins: exit 1
+      | ✗ The data variable map could not be read, so the twin tool cannot tell a reading word from a setting, and wrote nothing (The data variable map failed 1 check in 1 kind:). Run node tools/build-data-var-map.mjs --check and mend the map.
+   content: exit 1
+      | ✗ build-reading-content: The data variable map failed 1 check in 1 kind:
+      | engine_keys: 1
+      | code.almanac.BOND_KIND: engine/depth/chartDepth.js:205 is under engine_keys and under source.also
+   content --check: exit 1
+      | ✗ build-reading-content: The data variable map failed 1 check in 1 kind:
+      | engine_keys: 1
+      | code.almanac.BOND_KIND: engine/depth/chartDepth.js:205 is under engine_keys and under source.also
+   lockBase --check: exit 1
+      | The data variable map failed 1 check in 1 kind:
+      | engine_keys: 1
+      | code.almanac.BOND_KIND: engine/depth/chartDepth.js:205 is under engine_keys and under source.also
+   sync --check: exit 1
+      | ✗ The data variable map could not be read, so a reading word cannot be told from a setting. Nothing was checked (The data variable map failed 1 check in 1 kind:). Run node tools/build-data-var-map.mjs --check and mend the map.
+   content file unchanged
+## 2d a place moved three lines down (the name is not on that line)
+   map: exit 1
+      | The data variable map failed 1 check in 1 kind:
+      | engine_keys: 1
+      | code.almanac.BOND_KIND: engine/almanac/index.js:44 does not hold BOND_KIND
+   map --check: exit 1
+      | The data variable map failed 1 check in 1 kind:
+      | engine_keys: 1
+      | code.almanac.BOND_KIND: engine/almanac/index.js:44 does not hold BOND_KIND
+   twins: exit 1
+      | ✗ The data variable map could not be read, so the twin tool cannot tell a reading word from a setting, and wrote nothing (The data variable map failed 1 check in 1 kind:). Run node tools/build-data-var-map.mjs --check and mend the map.
+   content: exit 1
+      | ✗ build-reading-content: The data variable map failed 1 check in 1 kind:
+      | engine_keys: 1
+      | code.almanac.BOND_KIND: engine/almanac/index.js:44 does not hold BOND_KIND
+   content --check: exit 1
+      | ✗ build-reading-content: The data variable map failed 1 check in 1 kind:
+      | engine_keys: 1
+      | code.almanac.BOND_KIND: engine/almanac/index.js:44 does not hold BOND_KIND
+   lockBase --check: exit 1
+      | The data variable map failed 1 check in 1 kind:
+      | engine_keys: 1
+      | code.almanac.BOND_KIND: engine/almanac/index.js:44 does not hold BOND_KIND
+   sync --check: exit 1
+      | ✗ The data variable map could not be read, so a reading word cannot be told from a setting. Nothing was checked (The data variable map failed 1 check in 1 kind:). Run node tools/build-data-var-map.mjs --check and mend the map.
+   content file unchanged
+## 2e an empty list
+   map: exit 1
+      | The data variable map failed 1 check in 1 kind:
+      | engine_keys: 1
+      | code.yearReactions.REACTION_ID: a list of "<file under Elementum_App/src>:<line> <name> (<why>)" on a record whose source is the station
+   map --check: exit 1
+      | The data variable map failed 1 check in 1 kind:
+      | engine_keys: 1
+      | code.yearReactions.REACTION_ID: a list of "<file under Elementum_App/src>:<line> <name> (<why>)" on a record whose source is the station
+   twins: exit 1
+      | ✗ The data variable map could not be read, so the twin tool cannot tell a reading word from a setting, and wrote nothing (The data variable map failed 1 check in 1 kind:). Run node tools/build-data-var-map.mjs --check and mend the map.
+   content: exit 1
+      | ✗ build-reading-content: The data variable map failed 1 check in 1 kind:
+      | engine_keys: 1
+      | code.yearReactions.REACTION_ID: a list of "<file under Elementum_App/src>:<line> <name> (<why>)" on a record whose source is the station
+   content --check: exit 1
+      | ✗ build-reading-content: The data variable map failed 1 check in 1 kind:
+      | engine_keys: 1
+      | code.yearReactions.REACTION_ID: a list of "<file under Elementum_App/src>:<line> <name> (<why>)" on a record whose source is the station
+   lockBase --check: exit 1
+      | The data variable map failed 1 check in 1 kind:
+      | engine_keys: 1
+      | code.yearReactions.REACTION_ID: a list of "<file under Elementum_App/src>:<line> <name> (<why>)" on a record whose source is the station
+   sync --check: exit 1
+      | ✗ The data variable map could not be read, so a reading word cannot be told from a setting. Nothing was checked (The data variable map failed 1 check in 1 kind:). Run node tools/build-data-var-map.mjs --check and mend the map.
+   content file unchanged
+tree after: 0

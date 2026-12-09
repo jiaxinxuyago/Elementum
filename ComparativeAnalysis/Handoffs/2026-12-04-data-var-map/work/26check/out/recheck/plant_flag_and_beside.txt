@@ -1,0 +1,127 @@
+## 4 the flag put back on one binding of a station-sourced variable (reading.catalogue Wheel node: role word)
+   map: exit 1
+      | The data variable map failed 3 checks in 2 kinds:
+      | binding flags: 2
+      | reading.catalogue · Wheel node: role word: code.MergedViews.pillOf carries NOT_IN_STATION, and the source of code.MergedViews.pillOf is the station. Take the flag off the binding (and off the field when no other binding carries it)
+      | reading.catalogue · Wheel node: role word: code.MergedViews.pillOf carries NOT_IN_STATION, which its variable does not, and the field's flag_note does not name it
+      | field flags are not the union of its bindings: 1
+   map --check: exit 1
+      | The data variable map failed 3 checks in 2 kinds:
+      | binding flags: 2
+      | reading.catalogue · Wheel node: role word: code.MergedViews.pillOf carries NOT_IN_STATION, and the source of code.MergedViews.pillOf is the station. Take the flag off the binding (and off the field when no other binding carries it)
+      | reading.catalogue · Wheel node: role word: code.MergedViews.pillOf carries NOT_IN_STATION, which its variable does not, and the field's flag_note does not name it
+      | field flags are not the union of its bindings: 1
+   twins: exit 1
+      | ✗ The data variable map could not be read, so the twin tool cannot tell a reading word from a setting, and wrote nothing (The data variable map failed 3 checks in 2 kinds:). Run node tools/build-data-var-map.mjs --check and mend the map.
+   content: exit 1
+      | ✗ build-reading-content: The data variable map failed 3 checks in 2 kinds:
+      | binding flags: 2
+      | reading.catalogue · Wheel node: role word: code.MergedViews.pillOf carries NOT_IN_STATION, and the source of code.MergedViews.pillOf is the station. Take the flag off the binding (and off the field when no other binding carries it)
+      | reading.catalogue · Wheel node: role word: code.MergedViews.pillOf carries NOT_IN_STATION, which its variable does not, and the field's flag_note does not name it
+      | field flags are not the union of its bindings: 1
+   content --check: exit 1
+      | ✗ build-reading-content: The data variable map failed 3 checks in 2 kinds:
+      | binding flags: 2
+      | reading.catalogue · Wheel node: role word: code.MergedViews.pillOf carries NOT_IN_STATION, and the source of code.MergedViews.pillOf is the station. Take the flag off the binding (and off the field when no other binding carries it)
+      | reading.catalogue · Wheel node: role word: code.MergedViews.pillOf carries NOT_IN_STATION, which its variable does not, and the field's flag_note does not name it
+      | field flags are not the union of its bindings: 1
+   lockBase --check: exit 1
+      | The data variable map failed 3 checks in 2 kinds:
+      | binding flags: 2
+      | reading.catalogue · Wheel node: role word: code.MergedViews.pillOf carries NOT_IN_STATION, and the source of code.MergedViews.pillOf is the station. Take the flag off the binding (and off the field when no other binding carries it)
+      | reading.catalogue · Wheel node: role word: code.MergedViews.pillOf carries NOT_IN_STATION, which its variable does not, and the field's flag_note does not name it
+      | field flags are not the union of its bindings: 1
+   sync --check: exit 1
+      | ✗ The data variable map could not be read, so a reading word cannot be told from a setting. Nothing was checked (The data variable map failed 3 checks in 2 kinds:). Run node tools/build-data-var-map.mjs --check and mend the map.
+   content file unchanged
+## 5a (T8) a beside word that no station line uses
+   map: exit 1
+      | ✗ data variable map: the writer stationViews.mjs could not make its files and nothing was written.
+      | The placeholder templates could not be made: a record of the map and the station do not agree (code.depthResolve.need_label: members_beside_axis names "ghost", and no line of the station sits on it (no key under candidates.need_label starts with ghost). Take the word out of the record, or give the line its key.) Mend the record 
+   map --check: exit 1
+      | ✗ data variable map: the writer stationViews.mjs could not make its files and nothing was written.
+      | The placeholder templates could not be made: a record of the map and the station do not agree (code.depthResolve.need_label: members_beside_axis names "ghost", and no line of the station sits on it (no key under candidates.need_label starts with ghost). Take the word out of the record, or give the line its key.) Mend the record 
+   twins: exit 1
+      | ✗ The data variable map could not be read, so the twin tool cannot tell a reading word from a setting, and wrote nothing (code.depthResolve.need_label: members_beside_axis names "ghost", and no line of the station sits on it (no key under candidates.need_label starts with ghost). Take the word out of the record, or give the line
+   content: exit 1 (a raw trace of 8 lines)
+      | file:///tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/wtR4mx/Elementum_App/tools/datamap/templates.mjs:384
+      | if (!frozen) for (const w of Object.keys(beside)) if (!placed.some((p) => p.member === w)) throw new Error(`${v.id}: members_beside_axis names "${w}", and no line of the station sits on it (no key under ${(v.source && v.source.key) || 'its key'} starts with ${w}). Take the word out of the record, or give the line its key.`)
+      | ^
+      | Error: code.depthResolve.need_label: members_beside_axis names "ghost", and no line of the station sits on it (no key under candidates.need_label starts with ghost). Take the word out of the record, or give the line its key.
+      | Node.js v22.23.5
+   content --check: exit 1 (a raw trace of 8 lines)
+      | file:///tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/wtR4mx/Elementum_App/tools/datamap/templates.mjs:384
+      | if (!frozen) for (const w of Object.keys(beside)) if (!placed.some((p) => p.member === w)) throw new Error(`${v.id}: members_beside_axis names "${w}", and no line of the station sits on it (no key under ${(v.source && v.source.key) || 'its key'} starts with ${w}). Take the word out of the record, or give the line its key.`)
+      | ^
+      | Error: code.depthResolve.need_label: members_beside_axis names "ghost", and no line of the station sits on it (no key under candidates.need_label starts with ghost). Take the word out of the record, or give the line its key.
+      | Node.js v22.23.5
+   lockBase --check: exit 1 (a raw trace of 7 lines)
+      | file:///tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/wtR4mx/Elementum_App/tools/datamap/templates.mjs:384
+      | if (!frozen) for (const w of Object.keys(beside)) if (!placed.some((p) => p.member === w)) throw new Error(`${v.id}: members_beside_axis names "${w}", and no line of the station sits on it (no key under ${(v.source && v.source.key) || 'its key'} starts with ${w}). Take the word out of the record, or give the line its key.`)
+      | ^
+      | Error: code.depthResolve.need_label: members_beside_axis names "ghost", and no line of the station sits on it (no key under candidates.need_label starts with ghost). Take the word out of the record, or give the line its key.
+      | Node.js v22.23.5
+   sync --check: exit 1
+      | ✗ The data variable map could not be read, so a reading word cannot be told from a setting. Nothing was checked (code.depthResolve.need_label: members_beside_axis names "ghost", and no line of the station sits on it (no key under candidates.need_label starts with ghost). Take the word out of the record, or give the line its key.
+   content file unchanged
+## 5b (T9) energy_row units raised to 9 (the station holds 5)
+   map: exit 1
+      | ✗ data variable map: the writer stationViews.mjs could not make its files and nothing was written.
+      | The placeholder templates could not be made: a record of the map and the station do not agree (code.AlmanacViews.energy_row: the map counts 9 written lines (written 9, out of reach 0) and the station holds 5. A record with members_beside_axis is held to the station's count: set units and written to what the station holds, or wri
+   map --check: exit 1
+      | ✗ data variable map: the writer stationViews.mjs could not make its files and nothing was written.
+      | The placeholder templates could not be made: a record of the map and the station do not agree (code.AlmanacViews.energy_row: the map counts 9 written lines (written 9, out of reach 0) and the station holds 5. A record with members_beside_axis is held to the station's count: set units and written to what the station holds, or wri
+   twins: exit 1
+      | ✗ The data variable map could not be read, so the twin tool cannot tell a reading word from a setting, and wrote nothing (code.AlmanacViews.energy_row: the map counts 9 written lines (written 9, out of reach 0) and the station holds 5. A record with members_beside_axis is held to the station's count: set units and written to wha
+   content: exit 1 (a raw trace of 8 lines)
+      | file:///tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/wtR4mx/Elementum_App/tools/datamap/templates.mjs:422
+      | if (!frozen && Object.keys(beside).length && missing > 0) throw new Error(`${v.id}: the map counts ${v.written + (v.written_unreachable || 0)} written lines (written ${v.written}, out of reach ${v.written_unreachable || 0}) and the station holds ${counted.length}. A record with members_beside_axis is held to the station's count:
+      | ^
+      | Error: code.AlmanacViews.energy_row: the map counts 9 written lines (written 9, out of reach 0) and the station holds 5. A record with members_beside_axis is held to the station's count: set units and written to what the station holds, or write the 4 missing lines.
+      | Node.js v22.23.5
+   content --check: exit 1 (a raw trace of 8 lines)
+      | file:///tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/wtR4mx/Elementum_App/tools/datamap/templates.mjs:422
+      | if (!frozen && Object.keys(beside).length && missing > 0) throw new Error(`${v.id}: the map counts ${v.written + (v.written_unreachable || 0)} written lines (written ${v.written}, out of reach ${v.written_unreachable || 0}) and the station holds ${counted.length}. A record with members_beside_axis is held to the station's count:
+      | ^
+      | Error: code.AlmanacViews.energy_row: the map counts 9 written lines (written 9, out of reach 0) and the station holds 5. A record with members_beside_axis is held to the station's count: set units and written to what the station holds, or write the 4 missing lines.
+      | Node.js v22.23.5
+   lockBase --check: exit 1 (a raw trace of 7 lines)
+      | file:///tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/wtR4mx/Elementum_App/tools/datamap/templates.mjs:422
+      | if (!frozen && Object.keys(beside).length && missing > 0) throw new Error(`${v.id}: the map counts ${v.written + (v.written_unreachable || 0)} written lines (written ${v.written}, out of reach ${v.written_unreachable || 0}) and the station holds ${counted.length}. A record with members_beside_axis is held to the station's count:
+      | ^
+      | Error: code.AlmanacViews.energy_row: the map counts 9 written lines (written 9, out of reach 0) and the station holds 5. A record with members_beside_axis is held to the station's count: set units and written to what the station holds, or write the 4 missing lines.
+      | Node.js v22.23.5
+   sync --check: exit 1
+      | ✗ The data variable map could not be read, so a reading word cannot be told from a setting. Nothing was checked (code.AlmanacViews.energy_row: the map counts 9 written lines (written 9, out of reach 0) and the station holds 5. A record with members_beside_axis is held to the station's count: set units and written to what the sta
+   content file unchanged
+## 5c need_label units raised by one (13 to 14)
+   map: exit 1
+      | ✗ data variable map: the writer stationViews.mjs could not make its files and nothing was written.
+      | The placeholder templates could not be made: a record of the map and the station do not agree (code.depthResolve.need_label: the map counts 15 written lines (written 14, out of reach 1) and the station holds 14. A record with members_beside_axis is held to the station's count: set units and written to what the station holds, or 
+   map --check: exit 1
+      | ✗ data variable map: the writer stationViews.mjs could not make its files and nothing was written.
+      | The placeholder templates could not be made: a record of the map and the station do not agree (code.depthResolve.need_label: the map counts 15 written lines (written 14, out of reach 1) and the station holds 14. A record with members_beside_axis is held to the station's count: set units and written to what the station holds, or 
+   twins: exit 1
+      | ✗ The data variable map could not be read, so the twin tool cannot tell a reading word from a setting, and wrote nothing (code.depthResolve.need_label: the map counts 15 written lines (written 14, out of reach 1) and the station holds 14. A record with members_beside_axis is held to the station's count: set units and written to 
+   content: exit 1 (a raw trace of 8 lines)
+      | file:///tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/wtR4mx/Elementum_App/tools/datamap/templates.mjs:422
+      | if (!frozen && Object.keys(beside).length && missing > 0) throw new Error(`${v.id}: the map counts ${v.written + (v.written_unreachable || 0)} written lines (written ${v.written}, out of reach ${v.written_unreachable || 0}) and the station holds ${counted.length}. A record with members_beside_axis is held to the station's count:
+      | ^
+      | Error: code.depthResolve.need_label: the map counts 15 written lines (written 14, out of reach 1) and the station holds 14. A record with members_beside_axis is held to the station's count: set units and written to what the station holds, or write the 1 missing line.
+      | Node.js v22.23.5
+   content --check: exit 1 (a raw trace of 8 lines)
+      | file:///tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/wtR4mx/Elementum_App/tools/datamap/templates.mjs:422
+      | if (!frozen && Object.keys(beside).length && missing > 0) throw new Error(`${v.id}: the map counts ${v.written + (v.written_unreachable || 0)} written lines (written ${v.written}, out of reach ${v.written_unreachable || 0}) and the station holds ${counted.length}. A record with members_beside_axis is held to the station's count:
+      | ^
+      | Error: code.depthResolve.need_label: the map counts 15 written lines (written 14, out of reach 1) and the station holds 14. A record with members_beside_axis is held to the station's count: set units and written to what the station holds, or write the 1 missing line.
+      | Node.js v22.23.5
+   lockBase --check: exit 1 (a raw trace of 7 lines)
+      | file:///tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/wtR4mx/Elementum_App/tools/datamap/templates.mjs:422
+      | if (!frozen && Object.keys(beside).length && missing > 0) throw new Error(`${v.id}: the map counts ${v.written + (v.written_unreachable || 0)} written lines (written ${v.written}, out of reach ${v.written_unreachable || 0}) and the station holds ${counted.length}. A record with members_beside_axis is held to the station's count:
+      | ^
+      | Error: code.depthResolve.need_label: the map counts 15 written lines (written 14, out of reach 1) and the station holds 14. A record with members_beside_axis is held to the station's count: set units and written to what the station holds, or write the 1 missing line.
+      | Node.js v22.23.5
+   sync --check: exit 1
+      | ✗ The data variable map could not be read, so a reading word cannot be told from a setting. Nothing was checked (code.depthResolve.need_label: the map counts 15 written lines (written 14, out of reach 1) and the station holds 14. A record with members_beside_axis is held to the station's count: set units and written to what the 
+   content file unchanged
+tree after: 0
