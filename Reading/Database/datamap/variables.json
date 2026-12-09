@@ -14276,17 +14276,17 @@
       "proposed_by": "2P4",
       "engine_keys": [
         "engine/almanac/index.js:41 BOND_KIND (a table keyed by the seven names, each with its kind. A key of the engine, never printed from here. By owner Q35 it stays in code.)",
-        "engine/almanac/index.js:188 (六合 in a test of the type of a bond. A key of the engine, never printed from here. By owner Q35 it stays in code.)",
-        "engine/almanac/index.js:223 (伏吟 in a test of the type of a bond. A key of the engine, never printed from here. By owner Q35 it stays in code.)",
+        "engine/almanac/index.js:188 六合 (in a test of the type of a bond. A key of the engine, never printed from here. By owner Q35 it stays in code.)",
+        "engine/almanac/index.js:223 伏吟 (in a test of the type of a bond. A key of the engine, never printed from here. By owner Q35 it stays in code.)",
         "components/reading/chaptersResolve.js:31 BOND_KIND (a table keyed by the names. A key of the engine, never printed from here. By owner Q35 it stays in code.)",
         "components/reading/chaptersResolve.js:32 BOND_PRI (a table keyed by the names. A key of the engine, never printed from here. By owner Q35 it stays in code.)",
         "components/reading/depthResolve.js:55 BOND_KEY (a table keyed by the names. A key of the engine, never printed from here. By owner Q35 it stays in code.)",
         "components/reading/depthResolve.js:188 BOND_RANK (a table keyed by the names. A key of the engine, never printed from here. By owner Q35 it stays in code.)",
-        "components/reading/depthResolve.js:193 (刑 in a test or a bond made by the code. A key of the engine, never printed from here. By owner Q35 it stays in code.)",
-        "components/reading/depthResolve.js:197 (刑 in a test or a bond made by the code. A key of the engine, never printed from here. By owner Q35 it stays in code.)",
-        "components/reading/depthResolve.js:330 (自刑, 六合, 六冲, 六害, 刑 in a test or a bond made by the code. A key of the engine, never printed from here. By owner Q35 it stays in code.)",
-        "components/reading/depthResolve.js:335 (六冲, 刑, 六害, 自刑 in a test or a bond made by the code. A key of the engine, never printed from here. By owner Q35 it stays in code.)",
-        "engine/depth/season.js:41 (三合, 半合 in a test or a bond made by the code. A key of the engine, never printed from here. By owner Q35 it stays in code.)"
+        "components/reading/depthResolve.js:193 刑 (in a test or a bond made by the code. A key of the engine, never printed from here. By owner Q35 it stays in code.)",
+        "components/reading/depthResolve.js:197 刑 (in a test or a bond made by the code. A key of the engine, never printed from here. By owner Q35 it stays in code.)",
+        "components/reading/depthResolve.js:330 自刑 (with 六合, 六冲, 六害, 刑, in a test or a bond made by the code. A key of the engine, never printed from here. By owner Q35 it stays in code.)",
+        "components/reading/depthResolve.js:335 六冲 (with 刑, 六害, 自刑, in a test or a bond made by the code. A key of the engine, never printed from here. By owner Q35 it stays in code.)",
+        "engine/depth/season.js:41 三合 (with 半合, in a test or a bond made by the code. A key of the engine, never printed from here. By owner Q35 it stays in code.)"
       ],
       "lock_base": {
         "00_NAMED/EVENT_KIND/event_kinds.json · sign_zh.bind[\"六合\"]": "c86c8cfb46e9",

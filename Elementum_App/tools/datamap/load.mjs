@@ -63,6 +63,12 @@ export const CARRIED_FLAGS = ['NEW_AXIS', 'SPECIAL_FAMILY', 'COUNT_UNPROVEN', 'A
 // words as they were moved (`lock_base` on the record: station file and key -> a hash of the word). The lock and its
 // base come off together: a record with a lock base and no code place fails the map.
 const CODE_FILE = /^([\w./-]+\.(?:jsx|mjs|js))(?=[:\s,]|$)/
+// the lines of a file under Elementum_App/src, or null when it is not there (read once)
+const SRC_LINES = new Map()
+const srcLines = (file) => {
+  if (!SRC_LINES.has(file)) { let t = null; try { t = fs.readFileSync(path.join(REPO_ROOT, 'Elementum_App/src', file), 'utf8').split('\n') } catch { t = null } SRC_LINES.set(file, t) }
+  return SRC_LINES.get(file)
+}
 export function shownFromCode(v) {
   if (!v || typeof v.id !== 'string' || !(v.id.startsWith('code.') || (typeof v.switched_from_code === 'string' && v.switched_from_code)) || !v.source || v.source.kind !== 'station' || !Array.isArray(v.source.also)) return []
   const files = []
@@ -290,6 +296,33 @@ export function loadMap(opts = {}) {
     }
     ;(varsByAxis[v.axis] ||= []).push(v)
     if (!v.source || !v.source.kind) fail('no source', i)
+    // Engine keys (B26 S8, checked since the round 4 check): the code places where a word of the variable is only a key
+    // of the engine (a table keyed by it, a test on it) and is never printed from there. They are no copies of a display
+    // word (owner Q35), so they sit apart from source.also and hold no lock. A list of `<file under src>:<line> <name>
+    // (<why>)` on a record whose source is the station: the file is there, the name is on that line, and no place is
+    // under both engine_keys and source.also.
+    if ('engine_keys' in v) {
+      const ek = v.engine_keys
+      const shape = 'a list of "<file under Elementum_App/src>:<line> <name> (<why>)" on a record whose source is the station'
+      if (!Array.isArray(ek) || !ek.length || !v.source || v.source.kind !== 'station') fail('engine_keys', `${i}: ${shape}`)
+      else {
+        const also = new Set((Array.isArray(v.source.also) ? v.source.also : []).map((x) => String(x).trim().split(/\s/)[0]))
+        const seen = new Set()
+        for (const x of ek) {
+          const m = typeof x === 'string' ? /^([\w./-]+\.(?:jsx|mjs|js)):(\d+) (\S+) \((.*\S.*)\)$/.exec(x) : null
+          if (!m) { fail('engine_keys', `${i}: ${JSON.stringify(x).slice(0, 80)} is not ${shape}`); continue }
+          const place = `${m[1]}:${m[2]}`
+          if (seen.has(place)) fail('engine_keys', `${i}: ${place} is listed twice`)
+          seen.add(place)
+          if (also.has(place)) fail('engine_keys', `${i}: ${place} is under engine_keys and under source.also`)
+          const lines = srcLines(m[1])
+          if (!lines) { fail('engine_keys', `${i}: no file Elementum_App/src/${m[1]}`); continue }
+          const line = lines[Number(m[2]) - 1]
+          const named = line !== undefined && (/^[A-Za-z_$][\w$]*$/.test(m[3]) ? new RegExp(`(^|[^\\w$])${m[3].replace(/\$/g, '\\$')}([^\\w$]|$)`).test(line) : line.includes(m[3]))
+          if (!named) fail('engine_keys', `${i}: ${place} does not hold ${m[3]}`)
+        }
+      }
+    }
     // Members beside the axis (B26 S7): lines of the variable a reader reaches that no member of its axis keys. An
     // object of word -> why, on a record whose source is the station. No word may read as a member of the axis.
     if ('members_beside_axis' in v) {
