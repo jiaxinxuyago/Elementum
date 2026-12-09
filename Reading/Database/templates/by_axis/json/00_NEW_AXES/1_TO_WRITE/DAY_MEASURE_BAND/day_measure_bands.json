@@ -10,7 +10,70 @@
     "ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/BACKLOG.md (Q32, Q34)"
   ],
   "status_note": "PLANNED · no words yet, never shown",
-  "candidates": {},
+  "candidates": {
+    "line": {
+      "drive=Drive_low": {
+        "a": null,
+        "b": null
+      },
+      "drive=Drive_mid": {
+        "a": null,
+        "b": null
+      },
+      "drive=Drive_high": {
+        "a": null,
+        "b": null
+      },
+      "mood=Mood_low": {
+        "a": null,
+        "b": null
+      },
+      "mood=Mood_mid": {
+        "a": null,
+        "b": null
+      },
+      "mood=Mood_high": {
+        "a": null,
+        "b": null
+      },
+      "stamina=Stamina_low": {
+        "a": null,
+        "b": null
+      },
+      "stamina=Stamina_mid": {
+        "a": null,
+        "b": null
+      },
+      "stamina=Stamina_high": {
+        "a": null,
+        "b": null
+      },
+      "closeness=Intimacy_low": {
+        "a": null,
+        "b": null
+      },
+      "closeness=Intimacy_mid": {
+        "a": null,
+        "b": null
+      },
+      "closeness=Intimacy_high": {
+        "a": null,
+        "b": null
+      },
+      "mind=Instinct vs Intellect_low": {
+        "a": null,
+        "b": null
+      },
+      "mind=Instinct vs Intellect_mid": {
+        "a": null,
+        "b": null
+      },
+      "mind=Instinct vs Intellect_high": {
+        "a": null,
+        "b": null
+      }
+    }
+  },
   "__to_write": {
     "note": "Empty marked slots (owner Q32, 7 December 2026): one row for each unit the data variable map counts that this station file does not hold yet, in the shape of an empty slot of the map's placeholder template. Never shown to a reader: no generator, no content file and no screen reads this area. To write one, put the line in candidates where its variable lives, then take the row away. Year lines carry the sign due next only (owner Q36): the other signs are not due yet, as the map's templates say.",
     "slots": [
@@ -18,6 +81,7 @@
         "variable": "MEASURES.day_line",
         "slot": "drive=Drive_low · a",
         "member": "drive=Drive_low",
+        "key": "candidates.line[\"drive=Drive_low\"].a",
         "state": "empty",
         "value": ""
       },
@@ -25,6 +89,7 @@
         "variable": "MEASURES.day_line",
         "slot": "drive=Drive_low · b",
         "member": "drive=Drive_low",
+        "key": "candidates.line[\"drive=Drive_low\"].b",
         "state": "empty",
         "value": ""
       },
@@ -32,6 +97,7 @@
         "variable": "MEASURES.day_line",
         "slot": "drive=Drive_mid · a",
         "member": "drive=Drive_mid",
+        "key": "candidates.line[\"drive=Drive_mid\"].a",
         "state": "empty",
         "value": ""
       },
@@ -39,6 +105,7 @@
         "variable": "MEASURES.day_line",
         "slot": "drive=Drive_mid · b",
         "member": "drive=Drive_mid",
+        "key": "candidates.line[\"drive=Drive_mid\"].b",
         "state": "empty",
         "value": ""
       },
@@ -46,6 +113,7 @@
         "variable": "MEASURES.day_line",
         "slot": "drive=Drive_high · a",
         "member": "drive=Drive_high",
+        "key": "candidates.line[\"drive=Drive_high\"].a",
         "state": "empty",
         "value": ""
       },
@@ -53,6 +121,7 @@
         "variable": "MEASURES.day_line",
         "slot": "drive=Drive_high · b",
         "member": "drive=Drive_high",
+        "key": "candidates.line[\"drive=Drive_high\"].b",
         "state": "empty",
         "value": ""
       },
@@ -60,6 +129,7 @@
         "variable": "MEASURES.day_line",
         "slot": "mood=Mood_low · a",
         "member": "mood=Mood_low",
+        "key": "candidates.line[\"mood=Mood_low\"].a",
         "state": "empty",
         "value": ""
       },
@@ -67,6 +137,7 @@
         "variable": "MEASURES.day_line",
         "slot": "mood=Mood_low · b",
         "member": "mood=Mood_low",
+        "key": "candidates.line[\"mood=Mood_low\"].b",
         "state": "empty",
         "value": ""
       },
@@ -74,6 +145,7 @@
         "variable": "MEASURES.day_line",
         "slot": "mood=Mood_mid · a",
         "member": "mood=Mood_mid",
+        "key": "candidates.line[\"mood=Mood_mid\"].a",
         "state": "empty",
         "value": ""
       },
@@ -81,6 +153,7 @@
         "variable": "MEASURES.day_line",
         "slot": "mood=Mood_mid · b",
         "member": "mood=Mood_mid",
+        "key": "candidates.line[\"mood=Mood_mid\"].b",
         "state": "empty",
         "value": ""
       },
@@ -88,6 +161,7 @@
         "variable": "MEASURES.day_line",
         "slot": "mood=Mood_high · a",
         "member": "mood=Mood_high",
+        "key": "candidates.line[\"mood=Mood_high\"].a",
         "state": "empty",
         "value": ""
       },
@@ -95,6 +169,7 @@
         "variable": "MEASURES.day_line",
         "slot": "mood=Mood_high · b",
         "member": "mood=Mood_high",
+        "key": "candidates.line[\"mood=Mood_high\"].b",
         "state": "empty",
         "value": ""
       },
@@ -102,6 +177,7 @@
         "variable": "MEASURES.day_line",
         "slot": "stamina=Stamina_low · a",
         "member": "stamina=Stamina_low",
+        "key": "candidates.line[\"stamina=Stamina_low\"].a",
         "state": "empty",
         "value": ""
       },
@@ -109,6 +185,7 @@
         "variable": "MEASURES.day_line",
         "slot": "stamina=Stamina_low · b",
         "member": "stamina=Stamina_low",
+        "key": "candidates.line[\"stamina=Stamina_low\"].b",
         "state": "empty",
         "value": ""
       },
@@ -116,6 +193,7 @@
         "variable": "MEASURES.day_line",
         "slot": "stamina=Stamina_mid · a",
         "member": "stamina=Stamina_mid",
+        "key": "candidates.line[\"stamina=Stamina_mid\"].a",
         "state": "empty",
         "value": ""
       },
@@ -123,6 +201,7 @@
         "variable": "MEASURES.day_line",
         "slot": "stamina=Stamina_mid · b",
         "member": "stamina=Stamina_mid",
+        "key": "candidates.line[\"stamina=Stamina_mid\"].b",
         "state": "empty",
         "value": ""
       },
@@ -130,6 +209,7 @@
         "variable": "MEASURES.day_line",
         "slot": "stamina=Stamina_high · a",
         "member": "stamina=Stamina_high",
+        "key": "candidates.line[\"stamina=Stamina_high\"].a",
         "state": "empty",
         "value": ""
       },
@@ -137,6 +217,7 @@
         "variable": "MEASURES.day_line",
         "slot": "stamina=Stamina_high · b",
         "member": "stamina=Stamina_high",
+        "key": "candidates.line[\"stamina=Stamina_high\"].b",
         "state": "empty",
         "value": ""
       },
@@ -144,6 +225,7 @@
         "variable": "MEASURES.day_line",
         "slot": "closeness=Intimacy_low · a",
         "member": "closeness=Intimacy_low",
+        "key": "candidates.line[\"closeness=Intimacy_low\"].a",
         "state": "empty",
         "value": ""
       },
@@ -151,6 +233,7 @@
         "variable": "MEASURES.day_line",
         "slot": "closeness=Intimacy_low · b",
         "member": "closeness=Intimacy_low",
+        "key": "candidates.line[\"closeness=Intimacy_low\"].b",
         "state": "empty",
         "value": ""
       },
@@ -158,6 +241,7 @@
         "variable": "MEASURES.day_line",
         "slot": "closeness=Intimacy_mid · a",
         "member": "closeness=Intimacy_mid",
+        "key": "candidates.line[\"closeness=Intimacy_mid\"].a",
         "state": "empty",
         "value": ""
       },
@@ -165,6 +249,7 @@
         "variable": "MEASURES.day_line",
         "slot": "closeness=Intimacy_mid · b",
         "member": "closeness=Intimacy_mid",
+        "key": "candidates.line[\"closeness=Intimacy_mid\"].b",
         "state": "empty",
         "value": ""
       },
@@ -172,6 +257,7 @@
         "variable": "MEASURES.day_line",
         "slot": "closeness=Intimacy_high · a",
         "member": "closeness=Intimacy_high",
+        "key": "candidates.line[\"closeness=Intimacy_high\"].a",
         "state": "empty",
         "value": ""
       },
@@ -179,6 +265,7 @@
         "variable": "MEASURES.day_line",
         "slot": "closeness=Intimacy_high · b",
         "member": "closeness=Intimacy_high",
+        "key": "candidates.line[\"closeness=Intimacy_high\"].b",
         "state": "empty",
         "value": ""
       },
@@ -186,6 +273,7 @@
         "variable": "MEASURES.day_line",
         "slot": "mind=Instinct vs Intellect_low · a",
         "member": "mind=Instinct vs Intellect_low",
+        "key": "candidates.line[\"mind=Instinct vs Intellect_low\"].a",
         "state": "empty",
         "value": ""
       },
@@ -193,6 +281,7 @@
         "variable": "MEASURES.day_line",
         "slot": "mind=Instinct vs Intellect_low · b",
         "member": "mind=Instinct vs Intellect_low",
+        "key": "candidates.line[\"mind=Instinct vs Intellect_low\"].b",
         "state": "empty",
         "value": ""
       },
@@ -200,6 +289,7 @@
         "variable": "MEASURES.day_line",
         "slot": "mind=Instinct vs Intellect_mid · a",
         "member": "mind=Instinct vs Intellect_mid",
+        "key": "candidates.line[\"mind=Instinct vs Intellect_mid\"].a",
         "state": "empty",
         "value": ""
       },
@@ -207,6 +297,7 @@
         "variable": "MEASURES.day_line",
         "slot": "mind=Instinct vs Intellect_mid · b",
         "member": "mind=Instinct vs Intellect_mid",
+        "key": "candidates.line[\"mind=Instinct vs Intellect_mid\"].b",
         "state": "empty",
         "value": ""
       },
@@ -214,6 +305,7 @@
         "variable": "MEASURES.day_line",
         "slot": "mind=Instinct vs Intellect_high · a",
         "member": "mind=Instinct vs Intellect_high",
+        "key": "candidates.line[\"mind=Instinct vs Intellect_high\"].a",
         "state": "empty",
         "value": ""
       },
@@ -221,9 +313,20 @@
         "variable": "MEASURES.day_line",
         "slot": "mind=Instinct vs Intellect_high · b",
         "member": "mind=Instinct vs Intellect_high",
+        "key": "candidates.line[\"mind=Instinct vs Intellect_high\"].b",
         "state": "empty",
         "value": ""
       }
     ]
-  }
+  },
+  "$provenance": [
+    {
+      "field": "line",
+      "variable": "MEASURES.day_line",
+      "date": "2026-12-09",
+      "ruling": "owner Q32 and Q37 (7 December 2026): every archetype with no words yet has an empty entry marked to write, and the reading words are edited in the md twin. B32: each row marked to write has a station key of its own.",
+      "batch": "B32",
+      "note": "An empty place, not content: every leaf under this key holds null, and each is named by the `key` of its row under __to_write. No word was written, copied or generated. A line typed into its row of the md twin and synced lands at the key (tools/sync-md-to-station.mjs)."
+    }
+  ]
 }

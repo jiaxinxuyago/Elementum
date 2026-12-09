@@ -26,7 +26,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 | Variable | Status | Units | Written | Missing | Ruling | What it is |
 |---|---|---|---|---|---|---|
-| [`ELEMENT_GOD.edge_latent`](../../../by_variable/md/ELEMENT_GOD.edge_latent.md) | planned | 50 | 0 | 50 | CBR-3 A | Edge lead for an energy to grow that the chart holds thin or absent |
+| [`ELEMENT_GOD.edge_latent`](../../../by_variable/md/edge_latent.md) | planned | 50 | 0 | 50 | CBR-3 A | Edge lead for an energy to grow that the chart holds thin or absent |
 
 ## Variables homed here (2)
 
@@ -35,14 +35,14 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Variable | Name | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Lives today | Pages that draw it |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | [`ELEMENT_GOD.edge`](../../../by_variable/md/edge.md) | The edge of a god (lead, three parts of life, measure) | text.reading | ELEMENT·GOD × 50 | 5 | 1 | 250 | 250 | 0 | live | this folder: `ELEMENT_GOD/*.json`, key `edge` | reading.energy.fn.where |
-| [`ELEMENT_GOD.edge_latent`](../../../by_variable/md/ELEMENT_GOD.edge_latent.md) | Edge lead for an energy to grow that the chart holds thin or absent | text.reading | ELEMENT·GOD × 50 | 1 | 1 | 50 | 0 | 50 | planned | this folder: `ELEMENT_GOD/*.json`, key `edge (a new key, to be written)` | reading.energy.fn.where |
+| [`ELEMENT_GOD.edge_latent`](../../../by_variable/md/edge_latent.md) | Edge lead for an energy to grow that the chart holds thin or absent | text.reading | ELEMENT·GOD × 50 | 1 | 1 | 50 | 0 | 50 | planned | this folder: `ELEMENT_GOD/*.json`, key `edge_latent` | reading.energy.fn.where |
 
 ## New since the Beta 1 design (2)
 
 No table of the old map (REA_03 as it stood before the Beta 1 design, kept in the archive copy) names these variables.
 
 - [`ELEMENT_GOD.edge`](../../../by_variable/md/edge.md) (text.reading, live): The edge of a god (lead, three parts of life, measure)
-- [`ELEMENT_GOD.edge_latent`](../../../by_variable/md/ELEMENT_GOD.edge_latent.md) (text.reading, planned): Edge lead for an energy to grow that the chart holds thin or absent
+- [`ELEMENT_GOD.edge_latent`](../../../by_variable/md/edge_latent.md) (text.reading, planned): Edge lead for an energy to grow that the chart holds thin or absent
 
 ## Obsolete here (11)
 
@@ -129,4 +129,4 @@ One file for each variable whose axis has its folder here. A template holds a sl
 | [`ELEMENT_GOD.adj_chips.template.json`](ELEMENT_GOD.adj_chips.template.json) | [`ELEMENT_GOD.adj_chips`](../../../by_variable/md/adj_chips.md) | `ELEMENT_GOD_DIRECTION` | 300 | 300 | 0 | 0 | 0 |
 | [`ELEMENT_GOD.fn_reading.template.json`](ELEMENT_GOD.fn_reading.template.json) | [`ELEMENT_GOD.fn_reading`](../../../by_variable/md/fn_reading.md) | `ELEMENT_GOD_DIRECTION` | 1,300 | 1,300 | 0 | 0 | 0 |
 | [`ELEMENT_GOD.edge.template.json`](ELEMENT_GOD.edge.template.json) | [`ELEMENT_GOD.edge`](../../../by_variable/md/edge.md) | `ELEMENT_GOD` | 250 | 250 | 0 | 0 | 0 |
-| [`ELEMENT_GOD.edge_latent.template.json`](ELEMENT_GOD.edge_latent.template.json) | [`ELEMENT_GOD.edge_latent`](../../../by_variable/md/ELEMENT_GOD.edge_latent.md) | `ELEMENT_GOD` | 50 | 0 | 0 | 50 | 0 |
+| [`ELEMENT_GOD.edge_latent.template.json`](ELEMENT_GOD.edge_latent.template.json) | [`ELEMENT_GOD.edge_latent`](../../../by_variable/md/edge_latent.md) | `ELEMENT_GOD` | 50 | 0 | 0 | 50 | 0 |

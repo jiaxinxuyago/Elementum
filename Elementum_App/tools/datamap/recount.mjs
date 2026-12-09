@@ -261,7 +261,10 @@ export function claimsOf(map, st) {
     // A variable of a file of units is found by its id, whatever its source.key says: a planned family
     // ("to be written") is counted from the day its first key is in the station.
     const tf = /^TEMPLATED\/([\w.-]+)\.json$/.exec(String(v.source.path || ''))
-    if (tf && st.templated[tf[1]] && st.templated[tf[1]].units && idFamily(v.id, tf[1]) && (!place || place.shape !== 'units')) place = { shape: 'units', file: tf[1], example: null }
+    // But a record that names a key the file holds beside `units` is read at that key (B32: the planned families of
+    // tpl_almanac have their place beside `units`, which a generator copies whole into an app module).
+    const besideUnits = place && place.shape === 'template' && tf && st.templated[tf[1]] && Object.hasOwn(st.templated[tf[1]].templates, place.key)
+    if (tf && st.templated[tf[1]] && st.templated[tf[1]].units && idFamily(v.id, tf[1]) && (!place || place.shape !== 'units') && !besideUnits) place = { shape: 'units', file: tf[1], example: null }
     // A planned variable that names a key another variable holds, or no key at all, has no lines of its own yet.
     const notYet = v.status === 'planned' && (!place || (place.shape !== 'units' && /to be written/.test(String(v.source.key))))
     if (notYet) { placeOf.set(v.id, null); continue }

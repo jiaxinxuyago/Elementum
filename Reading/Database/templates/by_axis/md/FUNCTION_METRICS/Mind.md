@@ -36,25 +36,25 @@
 | `bars[2].ends[0]` | Instinct |
 | `bars[2].ends[1]` | Research |
 | `bars[2].ask` | whether you act on what you sense or read up first |
-| `Mind.intuition.low.grow` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `Mind.intuition.low.release` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `Mind.intuition.mid.grow` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `Mind.intuition.mid.release` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `Mind.intuition.high.grow` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `Mind.intuition.high.release` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `Mind.stability.low.grow` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `Mind.stability.low.release` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `Mind.stability.mid.grow` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `Mind.stability.mid.release` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `Mind.stability.high.grow` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `Mind.stability.high.release` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `Mind.instinct_research.low` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `Mind.instinct_research.mid` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `Mind.instinct_research.high` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `function_line.intuition.low.grow` · to write |  |
+| `function_line.intuition.low.release` · to write |  |
+| `function_line.intuition.mid.grow` · to write |  |
+| `function_line.intuition.mid.release` · to write |  |
+| `function_line.intuition.high.grow` · to write |  |
+| `function_line.intuition.high.release` · to write |  |
+| `function_line.stability.low.grow` · to write |  |
+| `function_line.stability.low.release` · to write |  |
+| `function_line.stability.mid.grow` · to write |  |
+| `function_line.stability.mid.release` · to write |  |
+| `function_line.stability.high.grow` · to write |  |
+| `function_line.stability.high.release` · to write |  |
+| `function_line.instinct_research.low` · to write |  |
+| `function_line.instinct_research.mid` · to write |  |
+| `function_line.instinct_research.high` · to write |  |
 
 ## To write (15 empty marked rows, never shown to a reader)
 
-Read-only list. 0 of these rows can be written now: each is a row marked "to write" in the table above, at the key its line will have. Type the line there and sync. The others wait for a place in the station, and the table says why.
+Read-only list. 15 of these rows can be written now: each is a row marked "to write" in the table above, at the key its line will have. Type the line there and sync. The others wait for a place in the station, and the table says why.
 
 Empty marked slots (owner Q32, 7 December 2026): one row for each unit the data variable map counts that this station file does not hold yet, in the shape of an empty slot of the map's placeholder template. Never shown to a reader: no generator, no content file and no screen reads this area. To write one, put the line in candidates where its variable lives, then take the row away. Year lines carry the sign due next only (owner Q36): the other signs are not due yet, as the map's templates say.
 

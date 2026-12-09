@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable MEASURES.function_line: nothing is written yet, and all 75 slots are empty and wait for a writer. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:090b72d00fd11557e0ce60e733fc6df0074fb8983f801c6b65d69c93cb7aadfa",
-  "seal_parts": "a77d76b1dc78feed420039bfbaca5990494b8e2aeef802eed448f17982c0726e9904f8cccb81c0be0cf2f66723042d06380c3b97e237d94be257e346cd4fec93c9c8a658a1bd30e4a06f81d374d511c332b6fa9d7a3c203d6991490f8bba09526e201378a5073a4e4e090d37e0c7aa2276d7497a0f2dac4112ec5c5a09cae43893e5ae3519cc2e1ec531a142a6a1400bb7f79a9a4a16871528993eb0b6f70c7b9f92567089315104e41088ddfc7737fe1cb8def37457eba3b88dd13e2b16b6a9dbc6b0c07dd78726d1bb0b7b05585df0ef507a827136f1cc1e062448724cc4f36ae9d1b9a879fe81922ec9ebe6467ad6658f7c0ca6c62f4cd310fb2760d5fbe19bfe80c3a6894973b13a3337e7c4b34bb2ce2dba7f1115233fbfcd2022c9aa6bc2919881bbb74eafdd0e4a272a98a7ca5ad2b6c952819fcb57a30d488f6e1f9e5a78dc9b960bbe987c9e0cd24c469de22b8202f75502d6927f8c2deb534df9f26f10fc7a5f3fc712470e216d450fe80b22fa3979d4f03aeb80d1a3e861d3a74c7b9261a01d14d1cfa18f0607e9f07f9c1a139066663df61e1cdb220a45d101cc1f3e7cb4ddec8631b427d12f38d04036677f6aab3ae918bb609a06a309de59c2de4368c231d5b8758619884e",
+  "seal": "sha256:dc03480faa0b39ace39c15cf3599d688942a4102f4dd18cc914c60e5a35e8ccc",
+  "seal_parts": "a77d76b1dc78feed420039bfbaca5990494b8e2aeef802eed448f17982c0726e9904f8cccb81c0be0cf2f66723042d06380c3b97e237d94be257e346cd4fec93c9c8a658a1bd30e4a06f81d374d511c332b6fa9d7a3c203d6991490f8bba09526e201378a5073a4e4e090d37e0c7aa2276d7497ac738926112ec5c5a09cae438df601f2f19cc2e1ec531a142a6a1400bb7f79a9a4a16871528993eb0b6f70c7b9f92567089315104e41088ddfc7737fe1cb8def37457eba3b88dd13e2b16b6a9dbc6b0c07dd78726d1bb0b7b05585df0ef507a827136f1cc1e062448724cc4f36ae9d1b9a879fe81922ec9ebe6467ad6658f7c0ca6c62f4cd310fb2760d5fbe19bfe80c3a6894973b13a3337e7c4b34bb2ce2dba7f1115233fbfcd2022c9aa6bc2919881bbb74eafdd0e4a272a98a7ca5ad2b6c952819fcb57a30d488f6e1f9e5a78dc9b960bbe987c9e0cd24c469de22b8202f75502d6927f8c2deb534df9f26f10fc7a5f3fc712470e216d450fe80b22fa3979d4f03aeb80d1a3e861d3a74c7b9261a01d14d1cfa18f0607e9f07f9c1a139066663df61e1cdb220a45d101cc1f3e7cb4ddec8631b427d12f38d04036677f6aab3ae918bb609a06a309de59c2de4368c231d5b8758619884e",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "Write a line into \"value\" of a slot whose state is empty (75 here). Change nothing else. The tool keeps every value on its next run and the index counts it.",
@@ -43,11 +43,11 @@
     "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
   },
   "content_lives_today": {
-    "words": "The station file Reading/Database/templates/by_axis/json/FUNCTION_METRICS/*.json, key retired_gloss.lines (75 drafts to revive).",
+    "words": "The station file Reading/Database/templates/by_axis/json/FUNCTION_METRICS/*.json, key candidates.function_line.",
     "source": {
       "kind": "station",
       "path": "FUNCTION_METRICS/*.json",
-      "key": "retired_gloss.lines (75 drafts to revive)"
+      "key": "candidates.function_line"
     }
   },
   "slot_states": {

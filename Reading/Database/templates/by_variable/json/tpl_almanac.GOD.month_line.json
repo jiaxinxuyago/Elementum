@@ -19,7 +19,7 @@
     "source": {
       "kind": "station",
       "path": "TEMPLATED/tpl_almanac.json",
-      "key": "to be written (60 new units)"
+      "key": "candidates.month_line"
     },
     "flags": [
       "NEW_AXIS",
@@ -29,7 +29,7 @@
       "NEW_AXIS": "GOD_DOMAIN_PERIOD_SIDE: No folder of its own in the station and no name in REA_01: its content is held today inside the folder GOD (ruling 55). To write: 1 of its 3 variables wait for content a ruling asks for (CBR-2 A).",
       "SPECIAL_FAMILY": "GOD_DOMAIN_PERIOD_SIDE: One of its parts is computed for the period (PERIOD_SIDE)."
     },
-    "notes": "CBR-2 A: the fuller line for a part of life in a month, 10 gods by their 3 parts of life by 2 sides. The slot exists on the month page and shows the short pair (tpl_almanac · GOD · favours) today.",
+    "notes": "CBR-2 A: the fuller line for a part of life in a month, 10 gods by their 3 parts of life by 2 sides. The slot exists on the month page and shows the short pair (tpl_almanac · GOD · favours) today. B32: its place in the station is candidates.month_line (beside units, by god, part of life and side). Every key is there and holds null, an empty place marked to write (owner Q32), and a line is written in the md twin (owner Q37). Nothing is written yet.",
     "pages": [
       "almanac.month.lands.domains"
     ],

@@ -20,10 +20,10 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Missing | 5 |
 | Status | planned |
 | Ruling | CBR-1 A |
-| Lives today | not in the station yet (to be written) |
+| Lives today | station: `00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json`, key `ask` |
 | New since the Beta 1 design | yes: the old map did not hold it |
 | Flags | `NEW_AXIS`: DAY_MEASURE: No folder in the station and no name in REA_01. To write: 1 of its 5 variables wait for content a ruling asks for (CBR-1 A).<br>`SPECIAL_FAMILY`: DAY_MEASURE: A measure of a day against the chart, not a standing class of the chart. |
-| Notes | CBR-1 A: 5 ask lines. No slot is built on the day condition pages. It has no page until one is. |
+| Notes | CBR-1 A: 5 ask lines. No slot is built on the day condition pages. It has no page until one is. B32: its place in the station is candidates.ask (one key a measure). Every key is there and holds null, an empty place marked to write (owner Q32), and a line is written in the md twin (owner Q37). Nothing is written yet. |
 
 ## Fields that draw it
 

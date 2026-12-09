@@ -4,7 +4,7 @@
 
 Written and missing are the map's own count. See `Reading/Database/datamap/README.md` for the day it was taken and how to recount.
 
-The map holds 359 variables. 60 sit in a pivot file the twin tool writes from the station (103 pivot files, one a station key). Each of those files carries a block "In the data variable map". The other 299 have a record file written from the map: the map's record, the fields that draw it and one row for each member of its axis.
+The map holds 359 variables. 62 sit in a pivot file the twin tool writes from the station (105 pivot files, one a station key). Each of those files carries a block "In the data variable map". The other 297 have a record file written from the map: the map's record, the fields that draw it and one row for each member of its axis.
 
 The columns "Variable" and "Axis and count" give `[Var] - [AXIS] × [Count]`. Each file lists the fields that draw the variable, as `[UI Field] - [Var] - [AXIS] × [Count]`.
 
@@ -140,7 +140,7 @@ The columns "Variable" and "Axis and count" give `[Var] - [AXIS] × [Count]`. Ea
 | `tpl_year · star` | Arriving star reading for the year | STAR × 19 (18 to write) | 18 | 18 | 0 | live |   | [md](md/tpl_year.star.md) · [json](json/tpl_year.star.json) | map record with station text |
 | `tpl_year · turn` | Turning month line | TURN_KIND·POLE × 9 | 9 | 9 | 0 | live | SPECIAL_FAMILY | [md](md/tpl_year.turn.md) · [json](json/tpl_year.turn.json) | map record with station text |
 | `tpl_year · world` | The world's sign for the year, in ten parts | WORLD_YEAR × 9 | 90 | 20 | 10 due each year (2 years written) | partial | NEW_AXIS, SPECIAL_FAMILY | [md](md/tpl_year.world.md) · [json](json/tpl_year.world.json) | map record with station text |
-| `MEASURES.function_line` | Function measure line (a line for each band of a measure) | FUNCTION_MEASURE·BAND × 75 | 75 | 0 | 75 | planned | NEW_AXIS, SPECIAL_FAMILY | [md](md/MEASURES.function_line.md) · [json](json/MEASURES.function_line.json) | map record |
+| `MEASURES.function_line` | Function measure line (a line for each band of a measure) | FUNCTION_MEASURE·BAND × 75 | 75 | 0 | 75 | planned | NEW_AXIS, SPECIAL_FAMILY | [md](md/function_line.md) · [json](json/function_line.json) | station pivot with a map block |
 | `MEASURES.day_line` | Day measure line (a line for each band, in two alternates) | DAY_MEASURE·BAND × 15 | 30 | 0 | 30 | planned | NEW_AXIS, SPECIAL_FAMILY | [md](md/MEASURES.day_line.md) · [json](json/MEASURES.day_line.json) | map record |
 | `MEASURES.pair_line` | Pair measure line (a line for each band or stand) | PAIR_MEASURE·BAND × 21 | 21 | 0 | 21 | planned | NEW_AXIS, SPECIAL_FAMILY | [md](md/MEASURES.pair_line.md) · [json](json/MEASURES.pair_line.json) | map record |
 | `MEASURES.domain_line` | Domain measure line (a line for each band) | DOMAIN_MEASURE·BAND × 9 | 9 | 0 | 9 | planned | NEW_AXIS, SPECIAL_FAMILY | [md](md/MEASURES.domain_line.md) · [json](json/MEASURES.domain_line.json) | map record |
@@ -148,7 +148,7 @@ The columns "Variable" and "Axis and count" give `[Var] - [AXIS] × [Count]`. Ea
 | `MEASURES.pair_ask` | Pair measure ask line (what the measure measures) | PAIR_MEASURE × 7 | 7 | 0 | 7 | planned | NEW_AXIS, SPECIAL_FAMILY | [md](md/MEASURES.pair_ask.md) · [json](json/MEASURES.pair_ask.json) | map record |
 | `MEASURES.domain_ask` | Domain measure ask line (what the measure measures) | DOMAIN_MEASURE × 3 | 3 | 0 | 3 | planned | NEW_AXIS, SPECIAL_FAMILY | [md](md/MEASURES.domain_ask.md) · [json](json/MEASURES.domain_ask.json) | map record |
 | `tpl_almanac · GOD · month_line` | Month line for a part of life (the fuller line) | GOD·DOMAIN·PERIOD_SIDE × 60 | 60 | 0 | 60 | planned | NEW_AXIS, SPECIAL_FAMILY | [md](md/tpl_almanac.GOD.month_line.md) · [json](json/tpl_almanac.GOD.month_line.json) | map record |
-| `ELEMENT_GOD.edge_latent` | Edge lead for an energy to grow that the chart holds thin or absent | ELEMENT·GOD × 50 | 50 | 0 | 50 | planned |   | [md](md/ELEMENT_GOD.edge_latent.md) · [json](json/ELEMENT_GOD.edge_latent.json) | map record |
+| `ELEMENT_GOD.edge_latent` | Edge lead for an energy to grow that the chart holds thin or absent | ELEMENT·GOD × 50 | 50 | 0 | 50 | planned |   | [md](md/edge_latent.md) · [json](json/edge_latent.json) | station pivot with a map block |
 | `tpl_almanac · ENERGY · day_portrait` | Free portrait of a day (two paragraphs) | FAMILY·ENERGY_STATE × 17 | 34 | 0 | 34 | planned | NEW_AXIS, SPECIAL_FAMILY | [md](md/tpl_almanac.ENERGY.day_portrait.md) · [json](json/tpl_almanac.ENERGY.day_portrait.json) | map record |
 | `tpl_almanac · ENERGY · month_portrait` | Free portrait of a month (two paragraphs) | FAMILY·ENERGY_STATE × 17 | 34 | 0 | 34 | planned | NEW_AXIS, SPECIAL_FAMILY | [md](md/tpl_almanac.ENERGY.month_portrait.md) · [json](json/tpl_almanac.ENERGY.month_portrait.json) | map record |
 | `code.CodexScreen.ENTRIES` | Codex entry (title, sign, body) | CODEX_ENTRY × 8 | 40 | 40 | 0 | live | SPECIAL_FAMILY | [md](md/code.CodexScreen.ENTRIES.md) · [json](json/code.CodexScreen.ENTRIES.json) | map record |

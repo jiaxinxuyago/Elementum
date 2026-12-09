@@ -20,10 +20,10 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Missing | 34 |
 | Status | planned |
 | Ruling | UX7 A |
-| Lives today | station: `TEMPLATED/tpl_almanac.json`, key `to be written` |
+| Lives today | station: `TEMPLATED/tpl_almanac.json`, key `month_portrait` |
 | New since the Beta 1 design | yes: the old map did not hold it |
 | Flags | `NEW_AXIS`: FAMILY_ENERGY_STATE: No folder in the station and no name in REA_01. To write: 2 of its 12 variables wait for content a ruling asks for (UX7 A).<br>`SPECIAL_FAMILY`: FAMILY_ENERGY_STATE: Keyed by a computed state of a period (ENERGY_STATE). |
-| Notes | UX7 A: a Free portrait of two personal paragraphs. Ruling 30: the grain is the period's energy by its function and its state, 17 cells, two paragraphs each, after the year's Free portrait (feel and makeup). It is the director's proposal and is listed with the judgement calls for the owner. |
+| Notes | UX7 A: a Free portrait of two personal paragraphs. Ruling 30: the grain is the period's energy by its function and its state, 17 cells, two paragraphs each, after the year's Free portrait (feel and makeup). It is the director's proposal and is listed with the judgement calls for the owner. B32: its place in the station is candidates.month_portrait (beside units, by function and state, a list of the two paragraphs). Every key is there and holds null, an empty place marked to write (owner Q32), and a line is written in the md twin (owner Q37). Nothing is written yet. |
 
 ## Fields that draw it
 

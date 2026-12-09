@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable ELEMENT_GOD.edge_latent: nothing is written yet, and all 50 slots are empty and wait for a writer. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:96eb3ed3c157e863e2a6a88ae48ee8a1cd90b41be85f140bd0239b426f00ed7b",
-  "seal_parts": "8f8337d2dc78feed31a16d8dbaca5990494b8e2aeef802ee19df290a82c0726e9904f8cc667123b73891360423042d06380c3b97196d9336762259edee6dc3435d28369aade3beb7a06f81d374d511c332b6fa9d7a3c203d6991490fa783971589cb83d5a5073a4e82b84e64e0c7aa2276d7497ae6d351f812ec5c5a6dd8a29ccaab1b2d19cc2e1ee728f27ca6a1400bb7f79a9a8f87b40828993eb0b6f70c7bb0970b9109a979cad5c74c48c8f77ce1704d15f507a757aa9e0ba971a347ea00e2ff13e29dc4dae7d3f200e45f5408a084cafe526a70ca722260acd16160bc43a9ed9308d7280bc5830a82ba4df4fcb268858f83913ab890f8ec9932a04856ec1d493d41f2fb368dd53869110842e29c01129ec4c1208f535090adcbf6f82047ff8dcfb6c3df512efd9e9b4b939938d191d237d7e0a9841a695ea21fbd56307e47b059919f2ca29c22fb759c29c26d1a1bbc4b029ab535c04706faba96358277a2ccf889386484fe",
+  "seal": "sha256:2f6051555df90bd50cac5f4fa90d4013d473070f5cd7417d2f7fac8d3c47ba83",
+  "seal_parts": "8f8337d2dc78feed31a16d8dbaca5990494b8e2aeef802ee19df290a82c0726e9904f8cc667123b73891360423042d06380c3b97196d9336762259edee6dc3435d28369aade3beb7a06f81d374d511c332b6fa9d7a3c203d6991490fa783971589cb83d5a5073a4e82b84e64e0c7aa2276d7497a0451664412ec5c5a6dd8a29c57bbd75f19cc2e1ee728f27ca6a1400bb7f79a9a8f87b40828993eb0b6f70c7bb0970b9109a979cad5c74c48c8f77ce1704d15f507a757aa9e0ba971a347ea00e2ff13e29dc4dae7d3f200e45f5408a084cafe526a70ca722260acd16160bc43a9ed9308d7280bc5830a82ba4df4fcb268858f83913ab890f8ec9932a04856ec1d493d41f2fb368dd53869110842e29c01129ec4c1208f535090adcbf6f82047ff8dcfb6c3df512efd9e9b4b939938d191d237d7e0a9841a695ea21fbd56307e47b059919f2ca29c22fb759c29c26d1a1bbc4b029ab535c04706faba96358277a2ccf889386484fe",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "Write a line into \"value\" of a slot whose state is empty (50 here). Change nothing else. The tool keeps every value on its next run and the index counts it.",
@@ -43,11 +43,11 @@
     "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
   },
   "content_lives_today": {
-    "words": "The station file Reading/Database/templates/by_axis/json/ELEMENT_GOD/*.json, key candidates.edge (a new key, to be written).",
+    "words": "The station file Reading/Database/templates/by_axis/json/ELEMENT_GOD/*.json, key candidates.edge_latent.",
     "source": {
       "kind": "station",
       "path": "ELEMENT_GOD/*.json",
-      "key": "candidates.edge (a new key, to be written)"
+      "key": "candidates.edge_latent"
     }
   },
   "slot_states": {

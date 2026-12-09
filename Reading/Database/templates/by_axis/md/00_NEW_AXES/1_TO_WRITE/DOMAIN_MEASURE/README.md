@@ -35,7 +35,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 | Variable | Name | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Lives today | Pages that draw it |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| [`MEASURES.domain_ask`](../../../../../by_variable/md/MEASURES.domain_ask.md) | Domain measure ask line (what the measure measures) | text.reading | DOMAIN_MEASURE × 3 | 1 | 1 | 3 | 0 | 3 | planned | not in the station yet (to be written) | guidance.domain.open |
+| [`MEASURES.domain_ask`](../../../../../by_variable/md/MEASURES.domain_ask.md) | Domain measure ask line (what the measure measures) | text.reading | DOMAIN_MEASURE × 3 | 1 | 1 | 3 | 0 | 3 | planned | station: `00_NEW_AXES/1_TO_WRITE/DOMAIN_MEASURE/domain_measures.json`, key `ask` | guidance.domain.open |
 
 ### Metrics (1)
 

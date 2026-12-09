@@ -18,8 +18,8 @@
     "ruling": "CBR-1 A",
     "source": {
       "kind": "station",
-      "path": "(not in the station)",
-      "key": "to be written"
+      "path": "00_NEW_AXES/1_TO_WRITE/DOMAIN_MEASURE/domain_measures.json",
+      "key": "candidates.ask"
     },
     "flags": [
       "NEW_AXIS",
@@ -29,7 +29,7 @@
       "NEW_AXIS": "DOMAIN_MEASURE: No folder in the station and no name in REA_01. To write: 1 of its 2 variables wait for content a ruling asks for (CBR-1 A).",
       "SPECIAL_FAMILY": "DOMAIN_MEASURE: Read from a function body, and one member is a reading of the year in progress."
     },
-    "notes": "CBR-1 A: 3 ask lines.",
+    "notes": "CBR-1 A: 3 ask lines. B32: its place in the station is candidates.ask (one key a measure). Every key is there and holds null, an empty place marked to write (owner Q32), and a line is written in the md twin (owner Q37). Nothing is written yet.",
     "pages": [
       "guidance.domain.open"
     ],

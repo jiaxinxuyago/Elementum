@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable MEASURES.domain_ask: nothing is written yet, and all 3 slots are empty and wait for a writer. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:01f8bbf79a7b19595a9c7f049fa8a7bea8b68da4aa5bd74a4420fea5d5763566",
-  "seal_parts": "b8715e67dc78feedfbd2c2e5baca5990494b8e2aeef802ee18990f3a82c0726e9904f8cc41e6810ca862bc5623042d06380c3b97dfa6c005a7e2b16095e346522250fed9bf7492bba06f81d374d511c332b6fa9d7a3c203d6991490ff519c4c8d57d6d42a5073a4e6e408deee0c7aa2276d7497a992da93212ec5c5a199239d2d941257e19cc2e1e8c92a781a6a1400bb7f79a9a03002ea428993eb0b6f70c7b12cfc1769e07080d9114d879",
+  "seal": "sha256:3590b424831e67e1ef6affd08360f68458740ed7b352bb30c9ecb90962311f2e",
+  "seal_parts": "b8715e67dc78feedfbd2c2e5baca5990494b8e2aeef802ee18990f3a82c0726e9904f8cc41e6810ca862bc5623042d06380c3b97dfa6c005a7e2b16095e346522250fed9bf7492bba06f81d374d511c332b6fa9d7a3c203d6991490ff519c4c8d57d6d42a5073a4e6e408deee0c7aa2276d7497a5083c6a712ec5c5a3850e8ef6285b44d19cc2e1e8c92a781a6a1400bb7f79a9a03002ea428993eb0b6f70c7b12cfc1769e07080d9114d879",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "Write a line into \"value\" of a slot whose state is empty (3 here). Change nothing else. The tool keeps every value on its next run and the index counts it.",
@@ -43,11 +43,11 @@
     "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
   },
   "content_lives_today": {
-    "words": "Not in the station yet (to be written).",
+    "words": "The station file Reading/Database/templates/by_axis/json/00_NEW_AXES/1_TO_WRITE/DOMAIN_MEASURE/domain_measures.json, key candidates.ask.",
     "source": {
       "kind": "station",
-      "path": "(not in the station)",
-      "key": "to be written"
+      "path": "00_NEW_AXES/1_TO_WRITE/DOMAIN_MEASURE/domain_measures.json",
+      "key": "candidates.ask"
     }
   },
   "slot_states": {

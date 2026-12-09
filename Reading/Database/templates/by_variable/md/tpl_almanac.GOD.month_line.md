@@ -20,10 +20,10 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Missing | 60 |
 | Status | planned |
 | Ruling | CBR-2 A |
-| Lives today | station: `TEMPLATED/tpl_almanac.json`, key `to be written (60 new units)` |
+| Lives today | station: `TEMPLATED/tpl_almanac.json`, key `month_line` |
 | New since the Beta 1 design | yes: the old map did not hold it |
 | Flags | `NEW_AXIS`: GOD_DOMAIN_PERIOD_SIDE: No folder of its own in the station and no name in REA_01: its content is held today inside the folder GOD (ruling 55). To write: 1 of its 3 variables wait for content a ruling asks for (CBR-2 A).<br>`SPECIAL_FAMILY`: GOD_DOMAIN_PERIOD_SIDE: One of its parts is computed for the period (PERIOD_SIDE). |
-| Notes | CBR-2 A: the fuller line for a part of life in a month, 10 gods by their 3 parts of life by 2 sides. The slot exists on the month page and shows the short pair (tpl_almanac · GOD · favours) today. |
+| Notes | CBR-2 A: the fuller line for a part of life in a month, 10 gods by their 3 parts of life by 2 sides. The slot exists on the month page and shows the short pair (tpl_almanac · GOD · favours) today. B32: its place in the station is candidates.month_line (beside units, by god, part of life and side). Every key is there and holds null, an empty place marked to write (owner Q32), and a line is written in the md twin (owner Q37). Nothing is written yet. |
 
 ## Fields that draw it
 

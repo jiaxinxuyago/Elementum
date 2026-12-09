@@ -286,7 +286,10 @@ export function loadMap(opts = {}) {
         if (v.written > v.units) fail('units arithmetic', `${i}: written above units`)
         if ((v.status === 'live' || v.status === 'dormant') && v.written !== v.units) fail('units arithmetic', `${i}: ${v.status} and written ${v.written} of ${v.units}`)
         if (v.status === 'partial' && !(v.written >= 0 && v.written < v.units)) fail('units arithmetic', `${i}: partial with nothing missing`)
-        if (v.status === 'planned' && v.written !== 0) fail('units arithmetic', `${i}: planned and written`)
+        // A planned variable may count written lines (B32): each of its empty cells has a station key, and the owner
+        // writes a line there from the md twin (tools/sync-md-to-station.mjs counts it). Planned says that a ruling asks
+        // for the variable and no screen draws it yet. Its status changes by hand, never by a count.
+        if (v.status === 'planned' && !(v.written >= 0)) fail('units arithmetic', `${i}: planned with a written count below 0`)
       }
     }
     // The written lines no reader reaches, named one by one (written_unreachable_cells): as many as written_unreachable.

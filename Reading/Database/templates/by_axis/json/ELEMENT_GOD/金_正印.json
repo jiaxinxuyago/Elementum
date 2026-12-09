@@ -137,7 +137,8 @@
         "Health"
       ],
       "metric": "stability"
-    }
+    },
+    "edge_latent": null
   },
   "$provenance": [
     {
@@ -663,6 +664,14 @@
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
       "replaced": "4 line(s), see __ore.retired_2026-11-29_humanized"
+    },
+    {
+      "field": "edge_latent",
+      "variable": "ELEMENT_GOD.edge_latent",
+      "date": "2026-12-09",
+      "ruling": "owner Q32 and Q37 (7 December 2026): every archetype with no words yet has an empty entry marked to write, and the reading words are edited in the md twin. B32: each row marked to write has a station key of its own.",
+      "batch": "B32",
+      "note": "An empty place, not content: every leaf under this key holds null, and each is named by the `key` of its row under __to_write. No word was written, copied or generated. A line typed into its row of the md twin and synced lands at the key (tools/sync-md-to-station.mjs)."
     }
   ],
   "__ore": {
@@ -680,6 +689,7 @@
         "variable": "ELEMENT_GOD.edge_latent",
         "slot": "金_正印",
         "member": "金_正印",
+        "key": "candidates.edge_latent",
         "state": "empty",
         "value": ""
       }

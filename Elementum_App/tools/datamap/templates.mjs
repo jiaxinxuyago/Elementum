@@ -445,6 +445,13 @@ function slotsOf(v, axis, ctx, frozen = null) {
   const spelled = [...new Set(placed.filter((p) => p.member && !isBeside(p.member)).map((p) => p.residue))].sort()
   const namedCells = placed.length && spelled.length === forms.length * alts.length ? spelled : null
   const planned = !placed.length ? forms.flatMap((f) => alts.map((a) => cellName(f, a))) : null
+  // The cells of a member keep the names they had while nothing was written (B32), once lines are written one at a
+  // time: `drive=Drive_low · b`, `body.core_over · part 2`. It holds where every line of the variable is keyed as its
+  // cell is named: the form as the map names it (a part with no name by its number, as an item of a list is spelled,
+  // B29), then the alternate. So a row marked to write in a station file and its slot here keep the same name.
+  const keyOfCell = (f, a) => [/^(?:part|form) \d+$/.test(f) ? f.replace(/^\D+/, '') : f, a].filter((x) => x !== '').join('.')
+  const cellsByKey = open && !per && placed.length ? new Map(forms.flatMap((f) => alts.map((a) => [keyOfCell(f, a), cellName(f, a)]))) : null
+  const keptNames = cellsByKey && cellsByKey.size === forms.length * alts.length && spelled.every((r) => cellsByKey.has(r)) ? cellsByKey : null
   const signList = per ? writtenSigns : [null]
   const cellsWithNoLine = members.reduce((n, m) => n + Math.max(0, perMember - counted.filter((p) => p.member === m).length), 0)
   const allMissing = missing > 0 && cellsWithNoLine <= missing // every cell with no line is a line the map counts
@@ -467,6 +474,7 @@ function slotsOf(v, axis, ctx, frozen = null) {
     if (!open && !allMissing) { slots.push({ slot: uid(cellName(m, 'no line')), member: m, state: 'unreachable', cells: short, why: missing ? amongWhy(noLineWhy) : noLineWhy }); continue }
     let names
     if (planned) names = planned.map((n) => cellName(m, n))
+    else if (keptNames) names = [...keptNames].filter(([r]) => !mine.some((p) => p.residue === r)).map(([, n]) => cellName(m, n))
     else if (namedCells) names = signList.flatMap((sg) => namedCells.filter((r) => !mine.some((p) => p.residue === r && p.sign === sg)).map((r) => cellName(m, sg, r)))
     if (!names || names.length !== short) names = Array.from({ length: short }, (_, i) => cellName(m, open ? `open ${i + 1}` : `missing line ${i + 1}`))
     // a variable keyed by a year: only the member due next is to write (owner Q36), every other member waits

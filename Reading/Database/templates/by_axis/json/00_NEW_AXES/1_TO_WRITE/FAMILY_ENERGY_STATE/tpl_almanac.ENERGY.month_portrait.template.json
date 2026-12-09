@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable tpl_almanac · ENERGY · month_portrait: nothing is written yet, and all 34 slots are empty and wait for a writer. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:fe7fb8c9528c2072b9ca7523ed084d2b0352a276bedc12b0976caae104ae8347",
-  "seal_parts": "dec11ca9dc78feed226c7e33baca5990494b8e2aeef802eee3a2cf0f82c0726e9904f8ccdc032e1be88c03eb23042d06380c3b972a6803ad0a9e0602f7daff8b01d635023a17e28dd2ca98509e8961ced5a3cbd74232d87d7a3c203d6991490ff8aef318054b8a53a5073a4e045e29a8e0c7aa2276d7497aae65264e12ec5c5a33a56233d941257e19cc2e1e30c347a2a6a1400bb7f79a9a2600b74f28993eb0b6f70c7b175bc2c07c404f14de23f624f782a4c6831ff2d9bdc3420ca98b76edf28aefd35e8c4e60a4dc5ca08fc0287c38629e8ca833d6a0bba4239dc26f810065592719d3a28985e39db01a82aac025cd5fe22f8675014a017ac29b140914799b51d553d3e57a3ec70630be559cdface646091f91c88f29c7b4b62474f26736266968b21f5d974e920c8f5c",
+  "seal": "sha256:6a751b2ffa68e9cbf909524f2950e316614436e5a0d4c828946e737f597ebb7e",
+  "seal_parts": "dec11ca9dc78feed226c7e33baca5990494b8e2aeef802eee3a2cf0f82c0726e9904f8ccdc032e1be88c03eb23042d06380c3b972a6803ad0a9e0602f7daff8b01d635023a17e28dd2ca98509e8961ced5a3cbd74232d87d7a3c203d6991490ff8aef318054b8a53a5073a4e045e29a8e0c7aa2276d7497a973a2ea112ec5c5a33a56233bda61ca719cc2e1e30c347a2a6a1400bb7f79a9a2600b74f28993eb0b6f70c7b175bc2c07c404f14de23f624f782a4c6831ff2d9bdc3420ca98b76edf28aefd35e8c4e60a4dc5ca08fc0287c38629e8ca833d6a0bba4239dc26f810065592719d3a28985e39db01a82aac025cd5fe22f8675014a017ac29b140914799b51d553d3e57a3ec70630be559cdface646091f91c88f29c7b4b62474f26736266968b21f5d974e920c8f5c",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "Write a line into \"value\" of a slot whose state is empty (34 here). Change nothing else. The tool keeps every value on its next run and the index counts it.",
@@ -46,11 +46,11 @@
     "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
   },
   "content_lives_today": {
-    "words": "The station file Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json, key to be written.",
+    "words": "The station file Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json, key candidates.month_portrait.",
     "source": {
       "kind": "station",
       "path": "TEMPLATED/tpl_almanac.json",
-      "key": "to be written"
+      "key": "candidates.month_portrait"
     }
   },
   "slot_states": {

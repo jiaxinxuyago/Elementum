@@ -810,7 +810,309 @@
       "gate": "Your {gate} opens, at {age}",
       "decade": "A new decade, at {age}"
     },
-    "lock_whole_year": "The whole of {year}, with its turning points and its two signs, opens with Advisor."
+    "lock_whole_year": "The whole of {year}, with its turning points and its two signs, opens with Advisor.",
+    "month_line": {
+      "比肩": {
+        "Family": {
+          "helping": null,
+          "heavy": null
+        },
+        "Social": {
+          "helping": null,
+          "heavy": null
+        },
+        "Growth": {
+          "helping": null,
+          "heavy": null
+        }
+      },
+      "劫财": {
+        "Career": {
+          "helping": null,
+          "heavy": null
+        },
+        "Wealth": {
+          "helping": null,
+          "heavy": null
+        },
+        "Social": {
+          "helping": null,
+          "heavy": null
+        }
+      },
+      "食神": {
+        "Career": {
+          "helping": null,
+          "heavy": null
+        },
+        "Family": {
+          "helping": null,
+          "heavy": null
+        },
+        "Health": {
+          "helping": null,
+          "heavy": null
+        }
+      },
+      "伤官": {
+        "Career": {
+          "helping": null,
+          "heavy": null
+        },
+        "Social": {
+          "helping": null,
+          "heavy": null
+        },
+        "Mind": {
+          "helping": null,
+          "heavy": null
+        }
+      },
+      "偏财": {
+        "Wealth": {
+          "helping": null,
+          "heavy": null
+        },
+        "Family": {
+          "helping": null,
+          "heavy": null
+        },
+        "Social": {
+          "helping": null,
+          "heavy": null
+        }
+      },
+      "正财": {
+        "Career": {
+          "helping": null,
+          "heavy": null
+        },
+        "Wealth": {
+          "helping": null,
+          "heavy": null
+        },
+        "Family": {
+          "helping": null,
+          "heavy": null
+        }
+      },
+      "七杀": {
+        "Career": {
+          "helping": null,
+          "heavy": null
+        },
+        "Health": {
+          "helping": null,
+          "heavy": null
+        },
+        "Growth": {
+          "helping": null,
+          "heavy": null
+        }
+      },
+      "正官": {
+        "Career": {
+          "helping": null,
+          "heavy": null
+        },
+        "Family": {
+          "helping": null,
+          "heavy": null
+        },
+        "Social": {
+          "helping": null,
+          "heavy": null
+        }
+      },
+      "偏印": {
+        "Career": {
+          "helping": null,
+          "heavy": null
+        },
+        "Mind": {
+          "helping": null,
+          "heavy": null
+        },
+        "Growth": {
+          "helping": null,
+          "heavy": null
+        }
+      },
+      "正印": {
+        "Family": {
+          "helping": null,
+          "heavy": null
+        },
+        "Health": {
+          "helping": null,
+          "heavy": null
+        },
+        "Mind": {
+          "helping": null,
+          "heavy": null
+        }
+      }
+    },
+    "day_portrait": {
+      "body": {
+        "core_over": [
+          null,
+          null
+        ],
+        "core_under": [
+          null,
+          null
+        ],
+        "core_even": [
+          null,
+          null
+        ]
+      },
+      "mind": {
+        "grow": [
+          null,
+          null
+        ],
+        "need": [
+          null,
+          null
+        ],
+        "heavy": [
+          null,
+          null
+        ]
+      },
+      "expression": {
+        "grow": [
+          null,
+          null
+        ],
+        "need": [
+          null,
+          null
+        ],
+        "heavy": [
+          null,
+          null
+        ],
+        "even": [
+          null,
+          null
+        ]
+      },
+      "action": {
+        "grow": [
+          null,
+          null
+        ],
+        "need": [
+          null,
+          null
+        ],
+        "heavy": [
+          null,
+          null
+        ],
+        "even": [
+          null,
+          null
+        ]
+      },
+      "order": {
+        "grow": [
+          null,
+          null
+        ],
+        "need": [
+          null,
+          null
+        ],
+        "heavy": [
+          null,
+          null
+        ]
+      }
+    },
+    "month_portrait": {
+      "body": {
+        "core_over": [
+          null,
+          null
+        ],
+        "core_under": [
+          null,
+          null
+        ],
+        "core_even": [
+          null,
+          null
+        ]
+      },
+      "mind": {
+        "grow": [
+          null,
+          null
+        ],
+        "need": [
+          null,
+          null
+        ],
+        "heavy": [
+          null,
+          null
+        ]
+      },
+      "expression": {
+        "grow": [
+          null,
+          null
+        ],
+        "need": [
+          null,
+          null
+        ],
+        "heavy": [
+          null,
+          null
+        ],
+        "even": [
+          null,
+          null
+        ]
+      },
+      "action": {
+        "grow": [
+          null,
+          null
+        ],
+        "need": [
+          null,
+          null
+        ],
+        "heavy": [
+          null,
+          null
+        ],
+        "even": [
+          null,
+          null
+        ]
+      },
+      "order": {
+        "grow": [
+          null,
+          null
+        ],
+        "need": [
+          null,
+          null
+        ],
+        "heavy": [
+          null,
+          null
+        ]
+      }
+    }
   },
   "__ore": {
     "retired_2026-10-21_section_audit": {
@@ -1371,6 +1673,7 @@
         "variable": "tpl_almanac · GOD · month_line",
         "slot": "比肩.Family.helping",
         "member": "比肩.Family.helping",
+        "key": "candidates.month_line[\"比肩\"].Family.helping",
         "state": "empty",
         "value": ""
       },
@@ -1378,6 +1681,7 @@
         "variable": "tpl_almanac · GOD · month_line",
         "slot": "比肩.Family.heavy",
         "member": "比肩.Family.heavy",
+        "key": "candidates.month_line[\"比肩\"].Family.heavy",
         "state": "empty",
         "value": ""
       },
@@ -1385,6 +1689,7 @@
         "variable": "tpl_almanac · GOD · month_line",
         "slot": "比肩.Social.helping",
         "member": "比肩.Social.helping",
+        "key": "candidates.month_line[\"比肩\"].Social.helping",
         "state": "empty",
         "value": ""
       },
@@ -1392,6 +1697,7 @@
         "variable": "tpl_almanac · GOD · month_line",
         "slot": "比肩.Social.heavy",
         "member": "比肩.Social.heavy",
+        "key": "candidates.month_line[\"比肩\"].Social.heavy",
         "state": "empty",
         "value": ""
       },
@@ -1399,6 +1705,7 @@
         "variable": "tpl_almanac · GOD · month_line",
         "slot": "比肩.Growth.helping",
         "member": "比肩.Growth.helping",
+        "key": "candidates.month_line[\"比肩\"].Growth.helping",
         "state": "empty",
         "value": ""
       },
@@ -1406,6 +1713,7 @@
         "variable": "tpl_almanac · GOD · month_line",
         "slot": "比肩.Growth.heavy",
         "member": "比肩.Growth.heavy",
+        "key": "candidates.month_line[\"比肩\"].Growth.heavy",
         "state": "empty",
         "value": ""
       },
@@ -1413,6 +1721,7 @@
         "variable": "tpl_almanac · GOD · month_line",
         "slot": "劫财.Career.helping",
         "member": "劫财.Career.helping",
+        "key": "candidates.month_line[\"劫财\"].Career.helping",
         "state": "empty",
         "value": ""
       },
@@ -1420,6 +1729,7 @@
         "variable": "tpl_almanac · GOD · month_line",
         "slot": "劫财.Career.heavy",
         "member": "劫财.Career.heavy",
+        "key": "candidates.month_line[\"劫财\"].Career.heavy",
         "state": "empty",
         "value": ""
       },
@@ -1427,6 +1737,7 @@
         "variable": "tpl_almanac · GOD · month_line",
         "slot": "劫财.Wealth.helping",
         "member": "劫财.Wealth.helping",
+        "key": "candidates.month_line[\"劫财\"].Wealth.helping",
         "state": "empty",
         "value": ""
       },
@@ -1434,6 +1745,7 @@
         "variable": "tpl_almanac · GOD · month_line",
         "slot": "劫财.Wealth.heavy",
         "member": "劫财.Wealth.heavy",
+        "key": "candidates.month_line[\"劫财\"].Wealth.heavy",
         "state": "empty",
         "value": ""
       },
@@ -1441,6 +1753,7 @@
         "variable": "tpl_almanac · GOD · month_line",
         "slot": "劫财.Social.helping",
         "member": "劫财.Social.helping",
+        "key": "candidates.month_line[\"劫财\"].Social.helping",
         "state": "empty",
         "value": ""
       },
@@ -1448,6 +1761,7 @@
         "variable": "tpl_almanac · GOD · month_line",
         "slot": "劫财.Social.heavy",
         "member": "劫财.Social.heavy",
+        "key": "candidates.month_line[\"劫财\"].Social.heavy",
         "state": "empty",
         "value": ""
       },
@@ -1455,6 +1769,7 @@
         "variable": "tpl_almanac · GOD · month_line",
         "slot": "食神.Career.helping",
         "member": "食神.Career.helping",
+        "key": "candidates.month_line[\"食神\"].Career.helping",
         "state": "empty",
         "value": ""
       },
@@ -1462,6 +1777,7 @@
         "variable": "tpl_almanac · GOD · month_line",
         "slot": "食神.Career.heavy",
         "member": "食神.Career.heavy",
+        "key": "candidates.month_line[\"食神\"].Career.heavy",
         "state": "empty",
         "value": ""
       },
@@ -1469,6 +1785,7 @@
         "variable": "tpl_almanac · GOD · month_line",
         "slot": "食神.Family.helping",
         "member": "食神.Family.helping",
+        "key": "candidates.month_line[\"食神\"].Family.helping",
         "state": "empty",
         "value": ""
       },
@@ -1476,6 +1793,7 @@
         "variable": "tpl_almanac · GOD · month_line",
         "slot": "食神.Family.heavy",
         "member": "食神.Family.heavy",
+        "key": "candidates.month_line[\"食神\"].Family.heavy",
         "state": "empty",
         "value": ""
       },
@@ -1483,6 +1801,7 @@
         "variable": "tpl_almanac · GOD · month_line",
         "slot": "食神.Health.helping",
         "member": "食神.Health.helping",
+        "key": "candidates.month_line[\"食神\"].Health.helping",
         "state": "empty",
         "value": ""
       },
@@ -1490,6 +1809,7 @@
         "variable": "tpl_almanac · GOD · month_line",
         "slot": "食神.Health.heavy",
         "member": "食神.Health.heavy",
+        "key": "candidates.month_line[\"食神\"].Health.heavy",
         "state": "empty",
         "value": ""
       },
@@ -1497,6 +1817,7 @@
         "variable": "tpl_almanac · GOD · month_line",
         "slot": "伤官.Career.helping",
         "member": "伤官.Career.helping",
+        "key": "candidates.month_line[\"伤官\"].Career.helping",
         "state": "empty",
         "value": ""
       },
@@ -1504,6 +1825,7 @@
         "variable": "tpl_almanac · GOD · month_line",
         "slot": "伤官.Career.heavy",
         "member": "伤官.Career.heavy",
+        "key": "candidates.month_line[\"伤官\"].Career.heavy",
         "state": "empty",
         "value": ""
       },
@@ -1511,6 +1833,7 @@
         "variable": "tpl_almanac · GOD · month_line",
         "slot": "伤官.Social.helping",
         "member": "伤官.Social.helping",
+        "key": "candidates.month_line[\"伤官\"].Social.helping",
         "state": "empty",
         "value": ""
       },
@@ -1518,6 +1841,7 @@
         "variable": "tpl_almanac · GOD · month_line",
         "slot": "伤官.Social.heavy",
         "member": "伤官.Social.heavy",
+        "key": "candidates.month_line[\"伤官\"].Social.heavy",
         "state": "empty",
         "value": ""
       },
@@ -1525,6 +1849,7 @@
         "variable": "tpl_almanac · GOD · month_line",
         "slot": "伤官.Mind.helping",
         "member": "伤官.Mind.helping",
+        "key": "candidates.month_line[\"伤官\"].Mind.helping",
         "state": "empty",
         "value": ""
       },
@@ -1532,6 +1857,7 @@
         "variable": "tpl_almanac · GOD · month_line",
         "slot": "伤官.Mind.heavy",
         "member": "伤官.Mind.heavy",
+        "key": "candidates.month_line[\"伤官\"].Mind.heavy",
         "state": "empty",
         "value": ""
       },
@@ -1539,6 +1865,7 @@
         "variable": "tpl_almanac · GOD · month_line",
         "slot": "偏财.Wealth.helping",
         "member": "偏财.Wealth.helping",
+        "key": "candidates.month_line[\"偏财\"].Wealth.helping",
         "state": "empty",
         "value": ""
       },
@@ -1546,6 +1873,7 @@
         "variable": "tpl_almanac · GOD · month_line",
         "slot": "偏财.Wealth.heavy",
         "member": "偏财.Wealth.heavy",
+        "key": "candidates.month_line[\"偏财\"].Wealth.heavy",
         "state": "empty",
         "value": ""
       },
@@ -1553,6 +1881,7 @@
         "variable": "tpl_almanac · GOD · month_line",
         "slot": "偏财.Family.helping",
         "member": "偏财.Family.helping",
+        "key": "candidates.month_line[\"偏财\"].Family.helping",
         "state": "empty",
         "value": ""
       },
@@ -1560,6 +1889,7 @@
         "variable": "tpl_almanac · GOD · month_line",
         "slot": "偏财.Family.heavy",
         "member": "偏财.Family.heavy",
+        "key": "candidates.month_line[\"偏财\"].Family.heavy",
         "state": "empty",
         "value": ""
       },
@@ -1567,6 +1897,7 @@
         "variable": "tpl_almanac · GOD · month_line",
         "slot": "偏财.Social.helping",
         "member": "偏财.Social.helping",
+        "key": "candidates.month_line[\"偏财\"].Social.helping",
         "state": "empty",
         "value": ""
       },
@@ -1574,6 +1905,7 @@
         "variable": "tpl_almanac · GOD · month_line",
         "slot": "偏财.Social.heavy",
         "member": "偏财.Social.heavy",
+        "key": "candidates.month_line[\"偏财\"].Social.heavy",
         "state": "empty",
         "value": ""
       },
@@ -1581,6 +1913,7 @@
         "variable": "tpl_almanac · GOD · month_line",
         "slot": "正财.Career.helping",
         "member": "正财.Career.helping",
+        "key": "candidates.month_line[\"正财\"].Career.helping",
         "state": "empty",
         "value": ""
       },
@@ -1588,6 +1921,7 @@
         "variable": "tpl_almanac · GOD · month_line",
         "slot": "正财.Career.heavy",
         "member": "正财.Career.heavy",
+        "key": "candidates.month_line[\"正财\"].Career.heavy",
         "state": "empty",
         "value": ""
       },
@@ -1595,6 +1929,7 @@
         "variable": "tpl_almanac · GOD · month_line",
         "slot": "正财.Wealth.helping",
         "member": "正财.Wealth.helping",
+        "key": "candidates.month_line[\"正财\"].Wealth.helping",
         "state": "empty",
         "value": ""
       },
@@ -1602,6 +1937,7 @@
         "variable": "tpl_almanac · GOD · month_line",
         "slot": "正财.Wealth.heavy",
         "member": "正财.Wealth.heavy",
+        "key": "candidates.month_line[\"正财\"].Wealth.heavy",
         "state": "empty",
         "value": ""
       },
@@ -1609,6 +1945,7 @@
         "variable": "tpl_almanac · GOD · month_line",
         "slot": "正财.Family.helping",
         "member": "正财.Family.helping",
+        "key": "candidates.month_line[\"正财\"].Family.helping",
         "state": "empty",
         "value": ""
       },
@@ -1616,6 +1953,7 @@
         "variable": "tpl_almanac · GOD · month_line",
         "slot": "正财.Family.heavy",
         "member": "正财.Family.heavy",
+        "key": "candidates.month_line[\"正财\"].Family.heavy",
         "state": "empty",
         "value": ""
       },
@@ -1623,6 +1961,7 @@
         "variable": "tpl_almanac · GOD · month_line",
         "slot": "七杀.Career.helping",
         "member": "七杀.Career.helping",
+        "key": "candidates.month_line[\"七杀\"].Career.helping",
         "state": "empty",
         "value": ""
       },
@@ -1630,6 +1969,7 @@
         "variable": "tpl_almanac · GOD · month_line",
         "slot": "七杀.Career.heavy",
         "member": "七杀.Career.heavy",
+        "key": "candidates.month_line[\"七杀\"].Career.heavy",
         "state": "empty",
         "value": ""
       },
@@ -1637,6 +1977,7 @@
         "variable": "tpl_almanac · GOD · month_line",
         "slot": "七杀.Health.helping",
         "member": "七杀.Health.helping",
+        "key": "candidates.month_line[\"七杀\"].Health.helping",
         "state": "empty",
         "value": ""
       },
@@ -1644,6 +1985,7 @@
         "variable": "tpl_almanac · GOD · month_line",
         "slot": "七杀.Health.heavy",
         "member": "七杀.Health.heavy",
+        "key": "candidates.month_line[\"七杀\"].Health.heavy",
         "state": "empty",
         "value": ""
       },
@@ -1651,6 +1993,7 @@
         "variable": "tpl_almanac · GOD · month_line",
         "slot": "七杀.Growth.helping",
         "member": "七杀.Growth.helping",
+        "key": "candidates.month_line[\"七杀\"].Growth.helping",
         "state": "empty",
         "value": ""
       },
@@ -1658,6 +2001,7 @@
         "variable": "tpl_almanac · GOD · month_line",
         "slot": "七杀.Growth.heavy",
         "member": "七杀.Growth.heavy",
+        "key": "candidates.month_line[\"七杀\"].Growth.heavy",
         "state": "empty",
         "value": ""
       },
@@ -1665,6 +2009,7 @@
         "variable": "tpl_almanac · GOD · month_line",
         "slot": "正官.Career.helping",
         "member": "正官.Career.helping",
+        "key": "candidates.month_line[\"正官\"].Career.helping",
         "state": "empty",
         "value": ""
       },
@@ -1672,6 +2017,7 @@
         "variable": "tpl_almanac · GOD · month_line",
         "slot": "正官.Career.heavy",
         "member": "正官.Career.heavy",
+        "key": "candidates.month_line[\"正官\"].Career.heavy",
         "state": "empty",
         "value": ""
       },
@@ -1679,6 +2025,7 @@
         "variable": "tpl_almanac · GOD · month_line",
         "slot": "正官.Family.helping",
         "member": "正官.Family.helping",
+        "key": "candidates.month_line[\"正官\"].Family.helping",
         "state": "empty",
         "value": ""
       },
@@ -1686,6 +2033,7 @@
         "variable": "tpl_almanac · GOD · month_line",
         "slot": "正官.Family.heavy",
         "member": "正官.Family.heavy",
+        "key": "candidates.month_line[\"正官\"].Family.heavy",
         "state": "empty",
         "value": ""
       },
@@ -1693,6 +2041,7 @@
         "variable": "tpl_almanac · GOD · month_line",
         "slot": "正官.Social.helping",
         "member": "正官.Social.helping",
+        "key": "candidates.month_line[\"正官\"].Social.helping",
         "state": "empty",
         "value": ""
       },
@@ -1700,6 +2049,7 @@
         "variable": "tpl_almanac · GOD · month_line",
         "slot": "正官.Social.heavy",
         "member": "正官.Social.heavy",
+        "key": "candidates.month_line[\"正官\"].Social.heavy",
         "state": "empty",
         "value": ""
       },
@@ -1707,6 +2057,7 @@
         "variable": "tpl_almanac · GOD · month_line",
         "slot": "偏印.Career.helping",
         "member": "偏印.Career.helping",
+        "key": "candidates.month_line[\"偏印\"].Career.helping",
         "state": "empty",
         "value": ""
       },
@@ -1714,6 +2065,7 @@
         "variable": "tpl_almanac · GOD · month_line",
         "slot": "偏印.Career.heavy",
         "member": "偏印.Career.heavy",
+        "key": "candidates.month_line[\"偏印\"].Career.heavy",
         "state": "empty",
         "value": ""
       },
@@ -1721,6 +2073,7 @@
         "variable": "tpl_almanac · GOD · month_line",
         "slot": "偏印.Mind.helping",
         "member": "偏印.Mind.helping",
+        "key": "candidates.month_line[\"偏印\"].Mind.helping",
         "state": "empty",
         "value": ""
       },
@@ -1728,6 +2081,7 @@
         "variable": "tpl_almanac · GOD · month_line",
         "slot": "偏印.Mind.heavy",
         "member": "偏印.Mind.heavy",
+        "key": "candidates.month_line[\"偏印\"].Mind.heavy",
         "state": "empty",
         "value": ""
       },
@@ -1735,6 +2089,7 @@
         "variable": "tpl_almanac · GOD · month_line",
         "slot": "偏印.Growth.helping",
         "member": "偏印.Growth.helping",
+        "key": "candidates.month_line[\"偏印\"].Growth.helping",
         "state": "empty",
         "value": ""
       },
@@ -1742,6 +2097,7 @@
         "variable": "tpl_almanac · GOD · month_line",
         "slot": "偏印.Growth.heavy",
         "member": "偏印.Growth.heavy",
+        "key": "candidates.month_line[\"偏印\"].Growth.heavy",
         "state": "empty",
         "value": ""
       },
@@ -1749,6 +2105,7 @@
         "variable": "tpl_almanac · GOD · month_line",
         "slot": "正印.Family.helping",
         "member": "正印.Family.helping",
+        "key": "candidates.month_line[\"正印\"].Family.helping",
         "state": "empty",
         "value": ""
       },
@@ -1756,6 +2113,7 @@
         "variable": "tpl_almanac · GOD · month_line",
         "slot": "正印.Family.heavy",
         "member": "正印.Family.heavy",
+        "key": "candidates.month_line[\"正印\"].Family.heavy",
         "state": "empty",
         "value": ""
       },
@@ -1763,6 +2121,7 @@
         "variable": "tpl_almanac · GOD · month_line",
         "slot": "正印.Health.helping",
         "member": "正印.Health.helping",
+        "key": "candidates.month_line[\"正印\"].Health.helping",
         "state": "empty",
         "value": ""
       },
@@ -1770,6 +2129,7 @@
         "variable": "tpl_almanac · GOD · month_line",
         "slot": "正印.Health.heavy",
         "member": "正印.Health.heavy",
+        "key": "candidates.month_line[\"正印\"].Health.heavy",
         "state": "empty",
         "value": ""
       },
@@ -1777,6 +2137,7 @@
         "variable": "tpl_almanac · GOD · month_line",
         "slot": "正印.Mind.helping",
         "member": "正印.Mind.helping",
+        "key": "candidates.month_line[\"正印\"].Mind.helping",
         "state": "empty",
         "value": ""
       },
@@ -1784,6 +2145,7 @@
         "variable": "tpl_almanac · GOD · month_line",
         "slot": "正印.Mind.heavy",
         "member": "正印.Mind.heavy",
+        "key": "candidates.month_line[\"正印\"].Mind.heavy",
         "state": "empty",
         "value": ""
       },
@@ -1791,6 +2153,7 @@
         "variable": "tpl_almanac · ENERGY · day_portrait",
         "slot": "body.core_over · part 1",
         "member": "body.core_over",
+        "key": "candidates.day_portrait.body.core_over[0]",
         "state": "empty",
         "value": ""
       },
@@ -1798,6 +2161,7 @@
         "variable": "tpl_almanac · ENERGY · day_portrait",
         "slot": "body.core_over · part 2",
         "member": "body.core_over",
+        "key": "candidates.day_portrait.body.core_over[1]",
         "state": "empty",
         "value": ""
       },
@@ -1805,6 +2169,7 @@
         "variable": "tpl_almanac · ENERGY · day_portrait",
         "slot": "body.core_under · part 1",
         "member": "body.core_under",
+        "key": "candidates.day_portrait.body.core_under[0]",
         "state": "empty",
         "value": ""
       },
@@ -1812,6 +2177,7 @@
         "variable": "tpl_almanac · ENERGY · day_portrait",
         "slot": "body.core_under · part 2",
         "member": "body.core_under",
+        "key": "candidates.day_portrait.body.core_under[1]",
         "state": "empty",
         "value": ""
       },
@@ -1819,6 +2185,7 @@
         "variable": "tpl_almanac · ENERGY · day_portrait",
         "slot": "body.core_even · part 1",
         "member": "body.core_even",
+        "key": "candidates.day_portrait.body.core_even[0]",
         "state": "empty",
         "value": ""
       },
@@ -1826,6 +2193,7 @@
         "variable": "tpl_almanac · ENERGY · day_portrait",
         "slot": "body.core_even · part 2",
         "member": "body.core_even",
+        "key": "candidates.day_portrait.body.core_even[1]",
         "state": "empty",
         "value": ""
       },
@@ -1833,6 +2201,7 @@
         "variable": "tpl_almanac · ENERGY · day_portrait",
         "slot": "mind.grow · part 1",
         "member": "mind.grow",
+        "key": "candidates.day_portrait.mind.grow[0]",
         "state": "empty",
         "value": ""
       },
@@ -1840,6 +2209,7 @@
         "variable": "tpl_almanac · ENERGY · day_portrait",
         "slot": "mind.grow · part 2",
         "member": "mind.grow",
+        "key": "candidates.day_portrait.mind.grow[1]",
         "state": "empty",
         "value": ""
       },
@@ -1847,6 +2217,7 @@
         "variable": "tpl_almanac · ENERGY · day_portrait",
         "slot": "mind.need · part 1",
         "member": "mind.need",
+        "key": "candidates.day_portrait.mind.need[0]",
         "state": "empty",
         "value": ""
       },
@@ -1854,6 +2225,7 @@
         "variable": "tpl_almanac · ENERGY · day_portrait",
         "slot": "mind.need · part 2",
         "member": "mind.need",
+        "key": "candidates.day_portrait.mind.need[1]",
         "state": "empty",
         "value": ""
       },
@@ -1861,6 +2233,7 @@
         "variable": "tpl_almanac · ENERGY · day_portrait",
         "slot": "mind.heavy · part 1",
         "member": "mind.heavy",
+        "key": "candidates.day_portrait.mind.heavy[0]",
         "state": "empty",
         "value": ""
       },
@@ -1868,6 +2241,7 @@
         "variable": "tpl_almanac · ENERGY · day_portrait",
         "slot": "mind.heavy · part 2",
         "member": "mind.heavy",
+        "key": "candidates.day_portrait.mind.heavy[1]",
         "state": "empty",
         "value": ""
       },
@@ -1875,6 +2249,7 @@
         "variable": "tpl_almanac · ENERGY · day_portrait",
         "slot": "expression.grow · part 1",
         "member": "expression.grow",
+        "key": "candidates.day_portrait.expression.grow[0]",
         "state": "empty",
         "value": ""
       },
@@ -1882,6 +2257,7 @@
         "variable": "tpl_almanac · ENERGY · day_portrait",
         "slot": "expression.grow · part 2",
         "member": "expression.grow",
+        "key": "candidates.day_portrait.expression.grow[1]",
         "state": "empty",
         "value": ""
       },
@@ -1889,6 +2265,7 @@
         "variable": "tpl_almanac · ENERGY · day_portrait",
         "slot": "expression.need · part 1",
         "member": "expression.need",
+        "key": "candidates.day_portrait.expression.need[0]",
         "state": "empty",
         "value": ""
       },
@@ -1896,6 +2273,7 @@
         "variable": "tpl_almanac · ENERGY · day_portrait",
         "slot": "expression.need · part 2",
         "member": "expression.need",
+        "key": "candidates.day_portrait.expression.need[1]",
         "state": "empty",
         "value": ""
       },
@@ -1903,6 +2281,7 @@
         "variable": "tpl_almanac · ENERGY · day_portrait",
         "slot": "expression.heavy · part 1",
         "member": "expression.heavy",
+        "key": "candidates.day_portrait.expression.heavy[0]",
         "state": "empty",
         "value": ""
       },
@@ -1910,6 +2289,7 @@
         "variable": "tpl_almanac · ENERGY · day_portrait",
         "slot": "expression.heavy · part 2",
         "member": "expression.heavy",
+        "key": "candidates.day_portrait.expression.heavy[1]",
         "state": "empty",
         "value": ""
       },
@@ -1917,6 +2297,7 @@
         "variable": "tpl_almanac · ENERGY · day_portrait",
         "slot": "expression.even · part 1",
         "member": "expression.even",
+        "key": "candidates.day_portrait.expression.even[0]",
         "state": "empty",
         "value": ""
       },
@@ -1924,6 +2305,7 @@
         "variable": "tpl_almanac · ENERGY · day_portrait",
         "slot": "expression.even · part 2",
         "member": "expression.even",
+        "key": "candidates.day_portrait.expression.even[1]",
         "state": "empty",
         "value": ""
       },
@@ -1931,6 +2313,7 @@
         "variable": "tpl_almanac · ENERGY · day_portrait",
         "slot": "action.grow · part 1",
         "member": "action.grow",
+        "key": "candidates.day_portrait.action.grow[0]",
         "state": "empty",
         "value": ""
       },
@@ -1938,6 +2321,7 @@
         "variable": "tpl_almanac · ENERGY · day_portrait",
         "slot": "action.grow · part 2",
         "member": "action.grow",
+        "key": "candidates.day_portrait.action.grow[1]",
         "state": "empty",
         "value": ""
       },
@@ -1945,6 +2329,7 @@
         "variable": "tpl_almanac · ENERGY · day_portrait",
         "slot": "action.need · part 1",
         "member": "action.need",
+        "key": "candidates.day_portrait.action.need[0]",
         "state": "empty",
         "value": ""
       },
@@ -1952,6 +2337,7 @@
         "variable": "tpl_almanac · ENERGY · day_portrait",
         "slot": "action.need · part 2",
         "member": "action.need",
+        "key": "candidates.day_portrait.action.need[1]",
         "state": "empty",
         "value": ""
       },
@@ -1959,6 +2345,7 @@
         "variable": "tpl_almanac · ENERGY · day_portrait",
         "slot": "action.heavy · part 1",
         "member": "action.heavy",
+        "key": "candidates.day_portrait.action.heavy[0]",
         "state": "empty",
         "value": ""
       },
@@ -1966,6 +2353,7 @@
         "variable": "tpl_almanac · ENERGY · day_portrait",
         "slot": "action.heavy · part 2",
         "member": "action.heavy",
+        "key": "candidates.day_portrait.action.heavy[1]",
         "state": "empty",
         "value": ""
       },
@@ -1973,6 +2361,7 @@
         "variable": "tpl_almanac · ENERGY · day_portrait",
         "slot": "action.even · part 1",
         "member": "action.even",
+        "key": "candidates.day_portrait.action.even[0]",
         "state": "empty",
         "value": ""
       },
@@ -1980,6 +2369,7 @@
         "variable": "tpl_almanac · ENERGY · day_portrait",
         "slot": "action.even · part 2",
         "member": "action.even",
+        "key": "candidates.day_portrait.action.even[1]",
         "state": "empty",
         "value": ""
       },
@@ -1987,6 +2377,7 @@
         "variable": "tpl_almanac · ENERGY · day_portrait",
         "slot": "order.grow · part 1",
         "member": "order.grow",
+        "key": "candidates.day_portrait.order.grow[0]",
         "state": "empty",
         "value": ""
       },
@@ -1994,6 +2385,7 @@
         "variable": "tpl_almanac · ENERGY · day_portrait",
         "slot": "order.grow · part 2",
         "member": "order.grow",
+        "key": "candidates.day_portrait.order.grow[1]",
         "state": "empty",
         "value": ""
       },
@@ -2001,6 +2393,7 @@
         "variable": "tpl_almanac · ENERGY · day_portrait",
         "slot": "order.need · part 1",
         "member": "order.need",
+        "key": "candidates.day_portrait.order.need[0]",
         "state": "empty",
         "value": ""
       },
@@ -2008,6 +2401,7 @@
         "variable": "tpl_almanac · ENERGY · day_portrait",
         "slot": "order.need · part 2",
         "member": "order.need",
+        "key": "candidates.day_portrait.order.need[1]",
         "state": "empty",
         "value": ""
       },
@@ -2015,6 +2409,7 @@
         "variable": "tpl_almanac · ENERGY · day_portrait",
         "slot": "order.heavy · part 1",
         "member": "order.heavy",
+        "key": "candidates.day_portrait.order.heavy[0]",
         "state": "empty",
         "value": ""
       },
@@ -2022,6 +2417,7 @@
         "variable": "tpl_almanac · ENERGY · day_portrait",
         "slot": "order.heavy · part 2",
         "member": "order.heavy",
+        "key": "candidates.day_portrait.order.heavy[1]",
         "state": "empty",
         "value": ""
       },
@@ -2029,6 +2425,7 @@
         "variable": "tpl_almanac · ENERGY · month_portrait",
         "slot": "body.core_over · part 1",
         "member": "body.core_over",
+        "key": "candidates.month_portrait.body.core_over[0]",
         "state": "empty",
         "value": ""
       },
@@ -2036,6 +2433,7 @@
         "variable": "tpl_almanac · ENERGY · month_portrait",
         "slot": "body.core_over · part 2",
         "member": "body.core_over",
+        "key": "candidates.month_portrait.body.core_over[1]",
         "state": "empty",
         "value": ""
       },
@@ -2043,6 +2441,7 @@
         "variable": "tpl_almanac · ENERGY · month_portrait",
         "slot": "body.core_under · part 1",
         "member": "body.core_under",
+        "key": "candidates.month_portrait.body.core_under[0]",
         "state": "empty",
         "value": ""
       },
@@ -2050,6 +2449,7 @@
         "variable": "tpl_almanac · ENERGY · month_portrait",
         "slot": "body.core_under · part 2",
         "member": "body.core_under",
+        "key": "candidates.month_portrait.body.core_under[1]",
         "state": "empty",
         "value": ""
       },
@@ -2057,6 +2457,7 @@
         "variable": "tpl_almanac · ENERGY · month_portrait",
         "slot": "body.core_even · part 1",
         "member": "body.core_even",
+        "key": "candidates.month_portrait.body.core_even[0]",
         "state": "empty",
         "value": ""
       },
@@ -2064,6 +2465,7 @@
         "variable": "tpl_almanac · ENERGY · month_portrait",
         "slot": "body.core_even · part 2",
         "member": "body.core_even",
+        "key": "candidates.month_portrait.body.core_even[1]",
         "state": "empty",
         "value": ""
       },
@@ -2071,6 +2473,7 @@
         "variable": "tpl_almanac · ENERGY · month_portrait",
         "slot": "mind.grow · part 1",
         "member": "mind.grow",
+        "key": "candidates.month_portrait.mind.grow[0]",
         "state": "empty",
         "value": ""
       },
@@ -2078,6 +2481,7 @@
         "variable": "tpl_almanac · ENERGY · month_portrait",
         "slot": "mind.grow · part 2",
         "member": "mind.grow",
+        "key": "candidates.month_portrait.mind.grow[1]",
         "state": "empty",
         "value": ""
       },
@@ -2085,6 +2489,7 @@
         "variable": "tpl_almanac · ENERGY · month_portrait",
         "slot": "mind.need · part 1",
         "member": "mind.need",
+        "key": "candidates.month_portrait.mind.need[0]",
         "state": "empty",
         "value": ""
       },
@@ -2092,6 +2497,7 @@
         "variable": "tpl_almanac · ENERGY · month_portrait",
         "slot": "mind.need · part 2",
         "member": "mind.need",
+        "key": "candidates.month_portrait.mind.need[1]",
         "state": "empty",
         "value": ""
       },
@@ -2099,6 +2505,7 @@
         "variable": "tpl_almanac · ENERGY · month_portrait",
         "slot": "mind.heavy · part 1",
         "member": "mind.heavy",
+        "key": "candidates.month_portrait.mind.heavy[0]",
         "state": "empty",
         "value": ""
       },
@@ -2106,6 +2513,7 @@
         "variable": "tpl_almanac · ENERGY · month_portrait",
         "slot": "mind.heavy · part 2",
         "member": "mind.heavy",
+        "key": "candidates.month_portrait.mind.heavy[1]",
         "state": "empty",
         "value": ""
       },
@@ -2113,6 +2521,7 @@
         "variable": "tpl_almanac · ENERGY · month_portrait",
         "slot": "expression.grow · part 1",
         "member": "expression.grow",
+        "key": "candidates.month_portrait.expression.grow[0]",
         "state": "empty",
         "value": ""
       },
@@ -2120,6 +2529,7 @@
         "variable": "tpl_almanac · ENERGY · month_portrait",
         "slot": "expression.grow · part 2",
         "member": "expression.grow",
+        "key": "candidates.month_portrait.expression.grow[1]",
         "state": "empty",
         "value": ""
       },
@@ -2127,6 +2537,7 @@
         "variable": "tpl_almanac · ENERGY · month_portrait",
         "slot": "expression.need · part 1",
         "member": "expression.need",
+        "key": "candidates.month_portrait.expression.need[0]",
         "state": "empty",
         "value": ""
       },
@@ -2134,6 +2545,7 @@
         "variable": "tpl_almanac · ENERGY · month_portrait",
         "slot": "expression.need · part 2",
         "member": "expression.need",
+        "key": "candidates.month_portrait.expression.need[1]",
         "state": "empty",
         "value": ""
       },
@@ -2141,6 +2553,7 @@
         "variable": "tpl_almanac · ENERGY · month_portrait",
         "slot": "expression.heavy · part 1",
         "member": "expression.heavy",
+        "key": "candidates.month_portrait.expression.heavy[0]",
         "state": "empty",
         "value": ""
       },
@@ -2148,6 +2561,7 @@
         "variable": "tpl_almanac · ENERGY · month_portrait",
         "slot": "expression.heavy · part 2",
         "member": "expression.heavy",
+        "key": "candidates.month_portrait.expression.heavy[1]",
         "state": "empty",
         "value": ""
       },
@@ -2155,6 +2569,7 @@
         "variable": "tpl_almanac · ENERGY · month_portrait",
         "slot": "expression.even · part 1",
         "member": "expression.even",
+        "key": "candidates.month_portrait.expression.even[0]",
         "state": "empty",
         "value": ""
       },
@@ -2162,6 +2577,7 @@
         "variable": "tpl_almanac · ENERGY · month_portrait",
         "slot": "expression.even · part 2",
         "member": "expression.even",
+        "key": "candidates.month_portrait.expression.even[1]",
         "state": "empty",
         "value": ""
       },
@@ -2169,6 +2585,7 @@
         "variable": "tpl_almanac · ENERGY · month_portrait",
         "slot": "action.grow · part 1",
         "member": "action.grow",
+        "key": "candidates.month_portrait.action.grow[0]",
         "state": "empty",
         "value": ""
       },
@@ -2176,6 +2593,7 @@
         "variable": "tpl_almanac · ENERGY · month_portrait",
         "slot": "action.grow · part 2",
         "member": "action.grow",
+        "key": "candidates.month_portrait.action.grow[1]",
         "state": "empty",
         "value": ""
       },
@@ -2183,6 +2601,7 @@
         "variable": "tpl_almanac · ENERGY · month_portrait",
         "slot": "action.need · part 1",
         "member": "action.need",
+        "key": "candidates.month_portrait.action.need[0]",
         "state": "empty",
         "value": ""
       },
@@ -2190,6 +2609,7 @@
         "variable": "tpl_almanac · ENERGY · month_portrait",
         "slot": "action.need · part 2",
         "member": "action.need",
+        "key": "candidates.month_portrait.action.need[1]",
         "state": "empty",
         "value": ""
       },
@@ -2197,6 +2617,7 @@
         "variable": "tpl_almanac · ENERGY · month_portrait",
         "slot": "action.heavy · part 1",
         "member": "action.heavy",
+        "key": "candidates.month_portrait.action.heavy[0]",
         "state": "empty",
         "value": ""
       },
@@ -2204,6 +2625,7 @@
         "variable": "tpl_almanac · ENERGY · month_portrait",
         "slot": "action.heavy · part 2",
         "member": "action.heavy",
+        "key": "candidates.month_portrait.action.heavy[1]",
         "state": "empty",
         "value": ""
       },
@@ -2211,6 +2633,7 @@
         "variable": "tpl_almanac · ENERGY · month_portrait",
         "slot": "action.even · part 1",
         "member": "action.even",
+        "key": "candidates.month_portrait.action.even[0]",
         "state": "empty",
         "value": ""
       },
@@ -2218,6 +2641,7 @@
         "variable": "tpl_almanac · ENERGY · month_portrait",
         "slot": "action.even · part 2",
         "member": "action.even",
+        "key": "candidates.month_portrait.action.even[1]",
         "state": "empty",
         "value": ""
       },
@@ -2225,6 +2649,7 @@
         "variable": "tpl_almanac · ENERGY · month_portrait",
         "slot": "order.grow · part 1",
         "member": "order.grow",
+        "key": "candidates.month_portrait.order.grow[0]",
         "state": "empty",
         "value": ""
       },
@@ -2232,6 +2657,7 @@
         "variable": "tpl_almanac · ENERGY · month_portrait",
         "slot": "order.grow · part 2",
         "member": "order.grow",
+        "key": "candidates.month_portrait.order.grow[1]",
         "state": "empty",
         "value": ""
       },
@@ -2239,6 +2665,7 @@
         "variable": "tpl_almanac · ENERGY · month_portrait",
         "slot": "order.need · part 1",
         "member": "order.need",
+        "key": "candidates.month_portrait.order.need[0]",
         "state": "empty",
         "value": ""
       },
@@ -2246,6 +2673,7 @@
         "variable": "tpl_almanac · ENERGY · month_portrait",
         "slot": "order.need · part 2",
         "member": "order.need",
+        "key": "candidates.month_portrait.order.need[1]",
         "state": "empty",
         "value": ""
       },
@@ -2253,6 +2681,7 @@
         "variable": "tpl_almanac · ENERGY · month_portrait",
         "slot": "order.heavy · part 1",
         "member": "order.heavy",
+        "key": "candidates.month_portrait.order.heavy[0]",
         "state": "empty",
         "value": ""
       },
@@ -2260,6 +2689,7 @@
         "variable": "tpl_almanac · ENERGY · month_portrait",
         "slot": "order.heavy · part 2",
         "member": "order.heavy",
+        "key": "candidates.month_portrait.order.heavy[1]",
         "state": "empty",
         "value": ""
       }
@@ -2371,6 +2801,30 @@
         "year": "the year name, with a leading \"The\" made \"the\" (the year name of derived.year_name)"
       },
       "note": "B26 S3 sent this line here: the year voice gate (build-year-content.mjs --gate) refused it in tpl_year (unknown family \"lock\", slot {year} not allowed), so by the fallback of work/21/PLAN.md S3 it lives in tpl_almanac. Shown to a Seeker on a year page, with the button \"Open with Advisor\" (AlmanacYearB2.jsx:136)."
+    },
+    {
+      "field": "month_line",
+      "variable": "tpl_almanac · GOD · month_line",
+      "date": "2026-12-09",
+      "ruling": "owner Q32 and Q37 (7 December 2026): every archetype with no words yet has an empty entry marked to write, and the reading words are edited in the md twin. B32: each row marked to write has a station key of its own.",
+      "batch": "B32",
+      "note": "An empty place, not content: every leaf under this key holds null, and each is named by the `key` of its row under __to_write. No word was written, copied or generated. A line typed into its row of the md twin and synced lands at the key (tools/sync-md-to-station.mjs)."
+    },
+    {
+      "field": "day_portrait",
+      "variable": "tpl_almanac · ENERGY · day_portrait",
+      "date": "2026-12-09",
+      "ruling": "owner Q32 and Q37 (7 December 2026): every archetype with no words yet has an empty entry marked to write, and the reading words are edited in the md twin. B32: each row marked to write has a station key of its own.",
+      "batch": "B32",
+      "note": "An empty place, not content: every leaf under this key holds null, and each is named by the `key` of its row under __to_write. No word was written, copied or generated. A line typed into its row of the md twin and synced lands at the key (tools/sync-md-to-station.mjs)."
+    },
+    {
+      "field": "month_portrait",
+      "variable": "tpl_almanac · ENERGY · month_portrait",
+      "date": "2026-12-09",
+      "ruling": "owner Q32 and Q37 (7 December 2026): every archetype with no words yet has an empty entry marked to write, and the reading words are edited in the md twin. B32: each row marked to write has a station key of its own.",
+      "batch": "B32",
+      "note": "An empty place, not content: every leaf under this key holds null, and each is named by the `key` of its row under __to_write. No word was written, copied or generated. A line typed into its row of the md twin and synced lands at the key (tools/sync-md-to-station.mjs)."
     }
   ]
 }

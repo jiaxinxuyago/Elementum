@@ -54,7 +54,7 @@ These variables are keyed by another axis of the map and their content sits in t
 
 | File | Variable | Type | Axis and count | Units | Written | Missing | Status |
 |---|---|---|---|---|---|---|---|
-| `FUNCTION_METRICS/*.json` | [`MEASURES.function_line`](../../../by_variable/md/MEASURES.function_line.md) | text.reading | FUNCTION_MEASURE·BAND × 75 | 75 | 0 | 75 | planned |
+| `FUNCTION_METRICS/*.json` | [`MEASURES.function_line`](../../../by_variable/md/function_line.md) | text.reading | FUNCTION_MEASURE·BAND × 75 | 75 | 0 | 75 | planned |
 
 ## Obsolete rows of other classes in this folder's files (6)
 

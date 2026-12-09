@@ -418,138 +418,138 @@
 | `ahead.gate` · read-only: still shown from Elementum_App/src/components/dashboard/almanac/almanacResolve.js, editable once its screen reads the content file | Your {gate} opens, at {age} |
 | `ahead.decade` · read-only: still shown from Elementum_App/src/components/dashboard/almanac/almanacResolve.js, editable once its screen reads the content file | A new decade, at {age} |
 | `lock_whole_year` · read-only: still shown from Elementum_App/src/components/dashboard/almanac/AlmanacYearB2.jsx, Elementum_App/src/components/dashboard/almanac/AlmanacViews.jsx, editable once its screen reads the content file | The whole of {year}, with its turning points and its two signs, opens with Advisor. |
-| `比肩.Family.helping` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `比肩.Family.heavy` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `比肩.Social.helping` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `比肩.Social.heavy` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `比肩.Growth.helping` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `比肩.Growth.heavy` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `劫财.Career.helping` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `劫财.Career.heavy` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `劫财.Wealth.helping` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `劫财.Wealth.heavy` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `劫财.Social.helping` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `劫财.Social.heavy` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `食神.Career.helping` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `食神.Career.heavy` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `食神.Family.helping` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `食神.Family.heavy` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `食神.Health.helping` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `食神.Health.heavy` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `伤官.Career.helping` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `伤官.Career.heavy` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `伤官.Social.helping` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `伤官.Social.heavy` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `伤官.Mind.helping` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `伤官.Mind.heavy` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `偏财.Wealth.helping` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `偏财.Wealth.heavy` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `偏财.Family.helping` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `偏财.Family.heavy` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `偏财.Social.helping` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `偏财.Social.heavy` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `正财.Career.helping` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `正财.Career.heavy` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `正财.Wealth.helping` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `正财.Wealth.heavy` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `正财.Family.helping` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `正财.Family.heavy` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `七杀.Career.helping` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `七杀.Career.heavy` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `七杀.Health.helping` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `七杀.Health.heavy` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `七杀.Growth.helping` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `七杀.Growth.heavy` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `正官.Career.helping` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `正官.Career.heavy` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `正官.Family.helping` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `正官.Family.heavy` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `正官.Social.helping` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `正官.Social.heavy` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `偏印.Career.helping` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `偏印.Career.heavy` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `偏印.Mind.helping` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `偏印.Mind.heavy` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `偏印.Growth.helping` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `偏印.Growth.heavy` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `正印.Family.helping` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `正印.Family.heavy` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `正印.Health.helping` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `正印.Health.heavy` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `正印.Mind.helping` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `正印.Mind.heavy` · read-only | (to write, tpl_almanac · GOD · month_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `body.core_over · part 1` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `body.core_over · part 2` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `body.core_under · part 1` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `body.core_under · part 2` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `body.core_even · part 1` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `body.core_even · part 2` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `mind.grow · part 1` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `mind.grow · part 2` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `mind.need · part 1` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `mind.need · part 2` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `mind.heavy · part 1` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `mind.heavy · part 2` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `expression.grow · part 1` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `expression.grow · part 2` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `expression.need · part 1` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `expression.need · part 2` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `expression.heavy · part 1` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `expression.heavy · part 2` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `expression.even · part 1` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `expression.even · part 2` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `action.grow · part 1` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `action.grow · part 2` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `action.need · part 1` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `action.need · part 2` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `action.heavy · part 1` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `action.heavy · part 2` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `action.even · part 1` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `action.even · part 2` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `order.grow · part 1` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `order.grow · part 2` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `order.need · part 1` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `order.need · part 2` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `order.heavy · part 1` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `order.heavy · part 2` · read-only | (to write, tpl_almanac · ENERGY · day_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `body.core_over · part 1` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `body.core_over · part 2` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `body.core_under · part 1` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `body.core_under · part 2` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `body.core_even · part 1` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `body.core_even · part 2` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `mind.grow · part 1` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `mind.grow · part 2` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `mind.need · part 1` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `mind.need · part 2` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `mind.heavy · part 1` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `mind.heavy · part 2` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `expression.grow · part 1` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `expression.grow · part 2` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `expression.need · part 1` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `expression.need · part 2` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `expression.heavy · part 1` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `expression.heavy · part 2` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `expression.even · part 1` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `expression.even · part 2` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `action.grow · part 1` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `action.grow · part 2` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `action.need · part 1` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `action.need · part 2` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `action.heavy · part 1` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `action.heavy · part 2` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `action.even · part 1` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `action.even · part 2` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `order.grow · part 1` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `order.grow · part 2` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `order.need · part 1` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `order.need · part 2` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `order.heavy · part 1` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `order.heavy · part 2` · read-only | (to write, tpl_almanac · ENERGY · month_portrait: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `month_line["比肩"].Family.helping` · to write |  |
+| `month_line["比肩"].Family.heavy` · to write |  |
+| `month_line["比肩"].Social.helping` · to write |  |
+| `month_line["比肩"].Social.heavy` · to write |  |
+| `month_line["比肩"].Growth.helping` · to write |  |
+| `month_line["比肩"].Growth.heavy` · to write |  |
+| `month_line["劫财"].Career.helping` · to write |  |
+| `month_line["劫财"].Career.heavy` · to write |  |
+| `month_line["劫财"].Wealth.helping` · to write |  |
+| `month_line["劫财"].Wealth.heavy` · to write |  |
+| `month_line["劫财"].Social.helping` · to write |  |
+| `month_line["劫财"].Social.heavy` · to write |  |
+| `month_line["食神"].Career.helping` · to write |  |
+| `month_line["食神"].Career.heavy` · to write |  |
+| `month_line["食神"].Family.helping` · to write |  |
+| `month_line["食神"].Family.heavy` · to write |  |
+| `month_line["食神"].Health.helping` · to write |  |
+| `month_line["食神"].Health.heavy` · to write |  |
+| `month_line["伤官"].Career.helping` · to write |  |
+| `month_line["伤官"].Career.heavy` · to write |  |
+| `month_line["伤官"].Social.helping` · to write |  |
+| `month_line["伤官"].Social.heavy` · to write |  |
+| `month_line["伤官"].Mind.helping` · to write |  |
+| `month_line["伤官"].Mind.heavy` · to write |  |
+| `month_line["偏财"].Wealth.helping` · to write |  |
+| `month_line["偏财"].Wealth.heavy` · to write |  |
+| `month_line["偏财"].Family.helping` · to write |  |
+| `month_line["偏财"].Family.heavy` · to write |  |
+| `month_line["偏财"].Social.helping` · to write |  |
+| `month_line["偏财"].Social.heavy` · to write |  |
+| `month_line["正财"].Career.helping` · to write |  |
+| `month_line["正财"].Career.heavy` · to write |  |
+| `month_line["正财"].Wealth.helping` · to write |  |
+| `month_line["正财"].Wealth.heavy` · to write |  |
+| `month_line["正财"].Family.helping` · to write |  |
+| `month_line["正财"].Family.heavy` · to write |  |
+| `month_line["七杀"].Career.helping` · to write |  |
+| `month_line["七杀"].Career.heavy` · to write |  |
+| `month_line["七杀"].Health.helping` · to write |  |
+| `month_line["七杀"].Health.heavy` · to write |  |
+| `month_line["七杀"].Growth.helping` · to write |  |
+| `month_line["七杀"].Growth.heavy` · to write |  |
+| `month_line["正官"].Career.helping` · to write |  |
+| `month_line["正官"].Career.heavy` · to write |  |
+| `month_line["正官"].Family.helping` · to write |  |
+| `month_line["正官"].Family.heavy` · to write |  |
+| `month_line["正官"].Social.helping` · to write |  |
+| `month_line["正官"].Social.heavy` · to write |  |
+| `month_line["偏印"].Career.helping` · to write |  |
+| `month_line["偏印"].Career.heavy` · to write |  |
+| `month_line["偏印"].Mind.helping` · to write |  |
+| `month_line["偏印"].Mind.heavy` · to write |  |
+| `month_line["偏印"].Growth.helping` · to write |  |
+| `month_line["偏印"].Growth.heavy` · to write |  |
+| `month_line["正印"].Family.helping` · to write |  |
+| `month_line["正印"].Family.heavy` · to write |  |
+| `month_line["正印"].Health.helping` · to write |  |
+| `month_line["正印"].Health.heavy` · to write |  |
+| `month_line["正印"].Mind.helping` · to write |  |
+| `month_line["正印"].Mind.heavy` · to write |  |
+| `day_portrait.body.core_over[0]` · to write |  |
+| `day_portrait.body.core_over[1]` · to write |  |
+| `day_portrait.body.core_under[0]` · to write |  |
+| `day_portrait.body.core_under[1]` · to write |  |
+| `day_portrait.body.core_even[0]` · to write |  |
+| `day_portrait.body.core_even[1]` · to write |  |
+| `day_portrait.mind.grow[0]` · to write |  |
+| `day_portrait.mind.grow[1]` · to write |  |
+| `day_portrait.mind.need[0]` · to write |  |
+| `day_portrait.mind.need[1]` · to write |  |
+| `day_portrait.mind.heavy[0]` · to write |  |
+| `day_portrait.mind.heavy[1]` · to write |  |
+| `day_portrait.expression.grow[0]` · to write |  |
+| `day_portrait.expression.grow[1]` · to write |  |
+| `day_portrait.expression.need[0]` · to write |  |
+| `day_portrait.expression.need[1]` · to write |  |
+| `day_portrait.expression.heavy[0]` · to write |  |
+| `day_portrait.expression.heavy[1]` · to write |  |
+| `day_portrait.expression.even[0]` · to write |  |
+| `day_portrait.expression.even[1]` · to write |  |
+| `day_portrait.action.grow[0]` · to write |  |
+| `day_portrait.action.grow[1]` · to write |  |
+| `day_portrait.action.need[0]` · to write |  |
+| `day_portrait.action.need[1]` · to write |  |
+| `day_portrait.action.heavy[0]` · to write |  |
+| `day_portrait.action.heavy[1]` · to write |  |
+| `day_portrait.action.even[0]` · to write |  |
+| `day_portrait.action.even[1]` · to write |  |
+| `day_portrait.order.grow[0]` · to write |  |
+| `day_portrait.order.grow[1]` · to write |  |
+| `day_portrait.order.need[0]` · to write |  |
+| `day_portrait.order.need[1]` · to write |  |
+| `day_portrait.order.heavy[0]` · to write |  |
+| `day_portrait.order.heavy[1]` · to write |  |
+| `month_portrait.body.core_over[0]` · to write |  |
+| `month_portrait.body.core_over[1]` · to write |  |
+| `month_portrait.body.core_under[0]` · to write |  |
+| `month_portrait.body.core_under[1]` · to write |  |
+| `month_portrait.body.core_even[0]` · to write |  |
+| `month_portrait.body.core_even[1]` · to write |  |
+| `month_portrait.mind.grow[0]` · to write |  |
+| `month_portrait.mind.grow[1]` · to write |  |
+| `month_portrait.mind.need[0]` · to write |  |
+| `month_portrait.mind.need[1]` · to write |  |
+| `month_portrait.mind.heavy[0]` · to write |  |
+| `month_portrait.mind.heavy[1]` · to write |  |
+| `month_portrait.expression.grow[0]` · to write |  |
+| `month_portrait.expression.grow[1]` · to write |  |
+| `month_portrait.expression.need[0]` · to write |  |
+| `month_portrait.expression.need[1]` · to write |  |
+| `month_portrait.expression.heavy[0]` · to write |  |
+| `month_portrait.expression.heavy[1]` · to write |  |
+| `month_portrait.expression.even[0]` · to write |  |
+| `month_portrait.expression.even[1]` · to write |  |
+| `month_portrait.action.grow[0]` · to write |  |
+| `month_portrait.action.grow[1]` · to write |  |
+| `month_portrait.action.need[0]` · to write |  |
+| `month_portrait.action.need[1]` · to write |  |
+| `month_portrait.action.heavy[0]` · to write |  |
+| `month_portrait.action.heavy[1]` · to write |  |
+| `month_portrait.action.even[0]` · to write |  |
+| `month_portrait.action.even[1]` · to write |  |
+| `month_portrait.order.grow[0]` · to write |  |
+| `month_portrait.order.grow[1]` · to write |  |
+| `month_portrait.order.need[0]` · to write |  |
+| `month_portrait.order.need[1]` · to write |  |
+| `month_portrait.order.heavy[0]` · to write |  |
+| `month_portrait.order.heavy[1]` · to write |  |
 
 ## To write (128 empty marked rows, never shown to a reader)
 
-Read-only list. 0 of these rows can be written now: each is a row marked "to write" in the table above, at the key its line will have. Type the line there and sync. The others wait for a place in the station, and the table says why.
+Read-only list. 128 of these rows can be written now: each is a row marked "to write" in the table above, at the key its line will have. Type the line there and sync. The others wait for a place in the station, and the table says why.
 
 Empty marked slots (owner Q32, 7 December 2026): one row for each unit the data variable map counts that this station file does not hold yet, in the shape of an empty slot of the map's placeholder template. Never shown to a reader: no generator, no content file and no screen reads this area. To write one, put the line in candidates where its variable lives, then take the row away. Year lines carry the sign due next only (owner Q36): the other signs are not due yet, as the map's templates say.
 

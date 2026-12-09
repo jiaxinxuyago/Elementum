@@ -1,7 +1,7 @@
 # REA_03 · Reading Generation Schema: the data variable map
 
 <!-- GENERATED:datamap:headline START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 7c26cb64c365). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 8126e819a015). Do not edit between the marks. -->
 
 - **Axes:** 133, of which 122 live and 11 obsolete. Each has its count, basis and proof in [M3](#m3).
 - **Variables:** 359 on 139 pages and 1,077 fields. By type: reading text 138, vocabulary 84, sentence patterns 68, teaser text 3, icons 10, pictures 13, metrics 26, derived facts 17.
@@ -88,7 +88,7 @@ Everything between two marks is written by `Elementum_App/tools/build-data-var-m
 ## M1 · Flags for the owner
 
 <!-- GENERATED:datamap:flags START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 7c26cb64c365). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 8126e819a015). Do not edit between the marks. -->
 
 The map holds 133 axes, 359 variables, 139 pages and 1,077 fields. 25 axes are new: 11 have content still to write and 14 are parts or sets of outcomes. Every written axis now has a name and a home in REA_01. 76 classes that were new on 2026-12-04 are named there since 2026-12-05, in the table under the taxonomy. 223 fields home to a special family (67 axes, 116 variables). The totals of every flag, each in its unit, are in M2 under "Flags, counted".
 
@@ -160,7 +160,7 @@ Units to write on chart classes: 328, all on planned variables. The 7 partial va
 - Basis: Five measures of a day for this chart: Drive, Mood, Stamina, Intimacy, and the thread Instinct against Intellect. Read from the day's gods, its 十二长生 stage and its landings.
 - Why special: A measure of a day against the chart, not a standing class of the chart.
 - Complete today (nothing waits to be written or drawn): 4 of its 5 variables: `metric.day_measure.level`, `icon.dm-measure`, `code.dayMetrics.facts`, `code.dayMetrics.labels`.
-- Missing: `MEASURES.day_ask` (planned, CBR-1 A), `DAY_MEASURE × 5`: 5 of 5 units missing. No field yet: CBR-1 A: 5 ask lines. No slot is built on the day condition pages. It has no page until one is.
+- Missing: `MEASURES.day_ask` (planned, CBR-1 A), `DAY_MEASURE × 5`: 5 of 5 units missing. No field yet: CBR-1 A: 5 ask lines. No slot is built on the day condition pages. It has no page until one is. B32: its place in the station is candidates.ask (one key a measure). Every key is there and holds null, an empty place marked to write (owner Q32), and a line is written in the md twin (owner Q37). Nothing is written yet.
 
 #### `PAIR_MEASURE × 7`  (also a special family)
 
@@ -169,7 +169,7 @@ Units to write on chart classes: 328, all on planned variables. The 7 partial va
 - Basis: Seven measures of two charts together: Chemistry, Comfort, Trust, Growth, Lasting, and the threads Who gives and Who leads.
 - Why special: Its home is two charts at once.
 - Complete today (nothing waits to be written or drawn): 4 of its 5 variables: `metric.pair_measure.level`, `icon.cm`, `code.compatMetrics.facts`, `code.compatMetrics.labels`.
-- Missing: `MEASURES.pair_ask` (planned, CBR-1 A), `PAIR_MEASURE × 7`: 7 of 7 units missing. No field yet: CBR-1 A: 7 ask lines. No slot is built on the pair measure pages. It has no page until one is.
+- Missing: `MEASURES.pair_ask` (planned, CBR-1 A), `PAIR_MEASURE × 7`: 7 of 7 units missing. No field yet: CBR-1 A: 7 ask lines. No slot is built on the pair measure pages. It has no page until one is. B32: its place in the station is candidates.ask (one key a measure). Every key is there and holds null, an empty place marked to write (owner Q32), and a line is written in the md twin (owner Q37). Nothing is written yet.
 
 #### `DOMAIN_MEASURE × 3`  (also a special family)
 
@@ -473,7 +473,7 @@ One entry a family: the pages, and on each page the fields that draw it.
 ## M2 · Totals
 
 <!-- GENERATED:datamap:totals START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 7c26cb64c365). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 8126e819a015). Do not edit between the marks. -->
 
 | What | Count | Split |
 |---|---|---|
@@ -559,7 +559,7 @@ One unit for each number, and the same numbers in this document, in the workbook
 ## M3 · The axis family catalogue (was §1)
 
 <!-- GENERATED:datamap:axes START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 7c26cb64c365). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 8126e819a015). Do not edit between the marks. -->
 
 133 axes: 122 live and 11 obsolete. An axis family is a class of archetypes: the smallest set of chart facts a field's content differs by. Its count is the number of variants that must exist. A compound is shown with `·` between its parts, and its id joins them with `_`.
 
@@ -1039,7 +1039,7 @@ In taxonomy order. A class of up to thirty members is listed whole. A larger cla
 ## M4 · The variables (was §3 to §6)
 
 <!-- GENERATED:datamap:variables START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 7c26cb64c365). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 8126e819a015). Do not edit between the marks. -->
 
 359 variables: one table a type, sorted by axis in the order of the catalogue. Dormant variables have a table of their own at the end, and 14 keys that hold no content follow them.
 
@@ -1090,7 +1090,7 @@ Written text of a reading page.
 | `tpl_year · hex` | Your own sign for the year (hexagram and line) | `HEXAGRAM × 64` | 448 of 448 (7 forms by HEXAGRAM_LINE) | live | station · TEMPLATED/tpl_year.json · candidates.units["hex.1"] and its family | SPECIAL_FAMILY |
 | `STEM_BAND.yourNature_desc` | Your nature, by condition | `STEM·BAND × 30` | 30 of 30 | live | station · STEM_BAND/\*.json · candidates.yourNature_desc |   |
 | `ELEMENT_GOD.edge` | The edge of a god (lead, three parts of life, measure) | `ELEMENT·GOD × 50` | 250 of 250 (5 forms) | live | station · ELEMENT_GOD/\*.json · candidates.edge |   |
-| `ELEMENT_GOD.edge_latent` | Edge lead for an energy to grow that the chart holds thin or absent | `ELEMENT·GOD × 50` | 0 of 50 | planned | station · ELEMENT_GOD/\*.json · candidates.edge (a new key, to be written) |   |
+| `ELEMENT_GOD.edge_latent` | Edge lead for an energy to grow that the chart holds thin or absent | `ELEMENT·GOD × 50` | 0 of 50 | planned | station · ELEMENT_GOD/\*.json · candidates.edge_latent |   |
 | `ELEMENT_PAIR.mechanism` | How the energy acts on the Day Master (mechanism) | `ELEMENT·PAIR × 25` | 100 of 100 (4 forms) | live | station · ELEMENT_PAIR/\*.json · candidates.mechanism |   |
 | `ELEMENT_PAIR.function` | What the energy is for (function definition and advice) | `ELEMENT·PAIR × 25` | 175 of 175 (7 forms) | live | station · ELEMENT_PAIR/\*.json · candidates.function |   |
 | `ELEMENT_PAIR.mechanism_yin` | Mechanism, the yin Day Master's own wording | `ELEMENT·PAIR × 25 (19 to write)` | 46 of 46 (3 forms) | live | station · ELEMENT_PAIR/\*.json · candidates.mechanism_yin |   |
@@ -1108,7 +1108,7 @@ Written text of a reading page.
 | `tpl_year · lived.domain` | Year line of a god for a part of life, lived form | `GOD·DOMAIN × 30` | 30 of 30 | live | station · TEMPLATED/tpl_year.json · candidates.units["lived.domain.bijian.Family"] and its family |   |
 | `GOD.decade_lines` | Decade line of a god for a part of life | `GOD·DOMAIN·PERIOD_SIDE × 60` | 120 of 120 (2 forms by TENSE) | live | station · GOD/\*.json · candidates.decade_lines | NEW_AXIS, SPECIAL_FAMILY |
 | `tpl_almanac · GOD · favours` | Part-of-life pair for a day and a month (lean into, ease over) | `GOD·DOMAIN·PERIOD_SIDE × 60` | 120 of 120 (2 forms by PERIOD) | live | station · TEMPLATED/tpl_almanac.json · candidates.units["GOD bijian · favours.day.Family.heavy"] and its family | NEW_AXIS, SPECIAL_FAMILY |
-| `tpl_almanac · GOD · month_line` | Month line for a part of life (the fuller line) | `GOD·DOMAIN·PERIOD_SIDE × 60` | 0 of 60 | planned | station · TEMPLATED/tpl_almanac.json · to be written (60 new units) | NEW_AXIS, SPECIAL_FAMILY |
+| `tpl_almanac · GOD · month_line` | Month line for a part of life (the fuller line) | `GOD·DOMAIN·PERIOD_SIDE × 60` | 0 of 60 | planned | station · TEMPLATED/tpl_almanac.json · candidates.month_line | NEW_AXIS, SPECIAL_FAMILY |
 | `POSITION.domain_climb` | Seat reading for a part of life (headline, recognition, lived, ahead, past) | `GOD·POSITION·DOMAIN × 160` | 620 of 620 (5 forms by TENSE) | live | station · POSITION/\*.json · candidates.domain_climb |   |
 | `TG_PATTERN.domain_lines` | Pairing line for a part of life | `TG_PAIRING·DOMAIN × 18` | 18 of 18 | live | station · TG_PATTERN/\*.json · candidates.domain_lines |   |
 | `tpl_stars · STAR · reading` | Star reading at a gate | `STAR·GATE × 68` | 172 of 172 (3 forms by TENSE) | live | station · TEMPLATED/tpl_stars.json · candidates.units["STAR guasu · reading.day.coming"] and its family |   |
@@ -1133,8 +1133,8 @@ Written text of a reading page.
 | `tpl_year · lived.feel` | How the year felt, lived form | `FAMILY·ENERGY_STATE × 17, each year sign` | 17 a sign. 17 written over 1 sign | live | station · TEMPLATED/tpl_year.json · candidates.units["lived.feel.乙巳.action.even"] and its family | NEW_AXIS, SPECIAL_FAMILY |
 | `tpl_year · lived.mantra` | Year mantra, lived form | `FAMILY·ENERGY_STATE × 17, each year sign` | 17 a sign. 17 written over 1 sign | live | station · TEMPLATED/tpl_year.json · candidates.units["lived.mantra.乙巳.action.even"] and its family | NEW_AXIS, SPECIAL_FAMILY |
 | `tpl_year · mantra` | Year mantra | `FAMILY·ENERGY_STATE × 17, each year sign` | 17 a sign. 34 written over 2 signs | live | station · TEMPLATED/tpl_year.json · candidates.units["mantra.丁未.action.even"] and its family | NEW_AXIS, SPECIAL_FAMILY |
-| `tpl_almanac · ENERGY · day_portrait` | Free portrait of a day (two paragraphs) | `FAMILY·ENERGY_STATE × 17` | 0 of 34 (2 forms) | planned | station · TEMPLATED/tpl_almanac.json · to be written | NEW_AXIS, SPECIAL_FAMILY |
-| `tpl_almanac · ENERGY · month_portrait` | Free portrait of a month (two paragraphs) | `FAMILY·ENERGY_STATE × 17` | 0 of 34 (2 forms) | planned | station · TEMPLATED/tpl_almanac.json · to be written | NEW_AXIS, SPECIAL_FAMILY |
+| `tpl_almanac · ENERGY · day_portrait` | Free portrait of a day (two paragraphs) | `FAMILY·ENERGY_STATE × 17` | 0 of 34 (2 forms) | planned | station · TEMPLATED/tpl_almanac.json · candidates.day_portrait | NEW_AXIS, SPECIAL_FAMILY |
+| `tpl_almanac · ENERGY · month_portrait` | Free portrait of a month (two paragraphs) | `FAMILY·ENERGY_STATE × 17` | 0 of 34 (2 forms) | planned | station · TEMPLATED/tpl_almanac.json · candidates.month_portrait | NEW_AXIS, SPECIAL_FAMILY |
 | `tpl_almanac · TEMPLATED · head.energy` | Period headline, first half: the energy | `FAMILY·PERIOD·POLE × 13` | 13 of 13 | live | station · TEMPLATED/tpl_almanac.json · candidates.units["TEMPLATED tpl_almanac · head.energy.{function}.{grow\|release\|even}"] | SPECIAL_FAMILY |
 | `tpl_year · lived.seasons` | The seasons of the year, lived form | `FAMILY·PERIOD·POLE × 13, each year sign` | 13 a sign. 13 written over 1 sign | live | station · TEMPLATED/tpl_year.json · candidates.units["lived.seasons.乙巳.action.even"] and its family | SPECIAL_FAMILY |
 | `tpl_year · seasons` | The seasons of the year | `FAMILY·PERIOD·POLE × 13, each year sign` | 13 a sign. 26 written over 2 signs | live | station · TEMPLATED/tpl_year.json · candidates.units["seasons.丁未.action.even"] and its family | SPECIAL_FAMILY |
@@ -1160,13 +1160,13 @@ Written text of a reading page.
 | `tpl_almanac · TEMPLATED · head.lead` | Period headline, second half: what leads | `PERIOD_LEAD × 37 (36 to write)` | 36 of 36 | live | station · TEMPLATED/tpl_almanac.json · candidates.units["TEMPLATED tpl_almanac · head.land.{kind}.{gate}"], head.mark.{mark}, head.star.{star}, head.return, head.turned, head.void | SPECIAL_FAMILY |
 | `tpl_almanac · TEMPLATED · mark` | Mark line (a new month, year, birthday, gate) | `MARK × 5 (4 to write)` | 4 of 4 | live | station · TEMPLATED/tpl_almanac.json · candidates.units["TEMPLATED tpl_almanac · mark.birthday"] and its family | SPECIAL_FAMILY |
 | `tpl_almanac · STAR · day` | Star day line | `STAR_DAY × 8 (5 to write)` | 5 of 5 | live | station · TEMPLATED/tpl_almanac.json · candidates.units["STAR taohua · day"] and its family | SPECIAL_FAMILY |
-| `MEASURES.day_ask` | Day measure ask line (what the measure measures) | `DAY_MEASURE × 5` | 0 of 5 | planned | station · (not in the station) · to be written | NEW_AXIS, SPECIAL_FAMILY |
-| `MEASURES.pair_ask` | Pair measure ask line (what the measure measures) | `PAIR_MEASURE × 7` | 0 of 7 | planned | station · (not in the station) · to be written | NEW_AXIS, SPECIAL_FAMILY |
-| `MEASURES.domain_ask` | Domain measure ask line (what the measure measures) | `DOMAIN_MEASURE × 3` | 0 of 3 | planned | station · (not in the station) · to be written | NEW_AXIS, SPECIAL_FAMILY |
-| `MEASURES.function_line` | Function measure line (a line for each band of a measure) | `FUNCTION_MEASURE·BAND × 75` | 0 of 75 | planned | station · FUNCTION_METRICS/\*.json · retired_gloss.lines (75 drafts to revive) | NEW_AXIS, SPECIAL_FAMILY |
-| `MEASURES.day_line` | Day measure line (a line for each band, in two alternates) | `DAY_MEASURE·BAND × 15` | 0 of 30 (2 alternates) | planned | station · (not in the station) · to be written | NEW_AXIS, SPECIAL_FAMILY |
-| `MEASURES.pair_line` | Pair measure line (a line for each band or stand) | `PAIR_MEASURE·BAND × 21` | 0 of 21 | planned | station · (not in the station) · to be written | NEW_AXIS, SPECIAL_FAMILY |
-| `MEASURES.domain_line` | Domain measure line (a line for each band) | `DOMAIN_MEASURE·BAND × 9` | 0 of 9 | planned | station · (not in the station) · to be written | NEW_AXIS, SPECIAL_FAMILY |
+| `MEASURES.day_ask` | Day measure ask line (what the measure measures) | `DAY_MEASURE × 5` | 0 of 5 | planned | station · 00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json · candidates.ask | NEW_AXIS, SPECIAL_FAMILY |
+| `MEASURES.pair_ask` | Pair measure ask line (what the measure measures) | `PAIR_MEASURE × 7` | 0 of 7 | planned | station · 00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json · candidates.ask | NEW_AXIS, SPECIAL_FAMILY |
+| `MEASURES.domain_ask` | Domain measure ask line (what the measure measures) | `DOMAIN_MEASURE × 3` | 0 of 3 | planned | station · 00_NEW_AXES/1_TO_WRITE/DOMAIN_MEASURE/domain_measures.json · candidates.ask | NEW_AXIS, SPECIAL_FAMILY |
+| `MEASURES.function_line` | Function measure line (a line for each band of a measure) | `FUNCTION_MEASURE·BAND × 75` | 0 of 75 | planned | station · FUNCTION_METRICS/\*.json · candidates.function_line | NEW_AXIS, SPECIAL_FAMILY |
+| `MEASURES.day_line` | Day measure line (a line for each band, in two alternates) | `DAY_MEASURE·BAND × 15` | 0 of 30 (2 alternates) | planned | station · 00_NEW_AXES/1_TO_WRITE/DAY_MEASURE_BAND/day_measure_bands.json · candidates.line | NEW_AXIS, SPECIAL_FAMILY |
+| `MEASURES.pair_line` | Pair measure line (a line for each band or stand) | `PAIR_MEASURE·BAND × 21` | 0 of 21 | planned | station · 00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE_BAND/pair_measure_bands.json · candidates.line | NEW_AXIS, SPECIAL_FAMILY |
+| `MEASURES.domain_line` | Domain measure line (a line for each band) | `DOMAIN_MEASURE·BAND × 9` | 0 of 9 | planned | station · 00_NEW_AXES/1_TO_WRITE/DOMAIN_MEASURE_BAND/domain_measure_bands.json · candidates.line | NEW_AXIS, SPECIAL_FAMILY |
 | `tpl_year · lived.world` | The world's sign for the year, lived form | `WORLD_YEAR × 9` | 10 of 90 (10 forms by WORLD_PART) | partial | station · TEMPLATED/tpl_year.json · candidates.units["lived.world.乙巳.asks"] and its family | NEW_AXIS, SPECIAL_FAMILY |
 | `tpl_year · world` | The world's sign for the year, in ten parts | `WORLD_YEAR × 9` | 20 of 90 (10 forms by WORLD_PART) | partial | station · TEMPLATED/tpl_year.json · candidates.units["world.丁未.asks"] and its family | NEW_AXIS, SPECIAL_FAMILY |
 | `tpl_compat · pairs` | Pair reading (archetype, headline, reading) | `ELEMENT_PAIR_UNORDERED × 15` | 45 of 45 (3 forms) | live | station · TEMPLATED/tpl_compat.json · candidates.pairs | SPECIAL_FAMILY |
@@ -1630,7 +1630,7 @@ These never change with the chart, so they are not variables. A page counts them
 ## M5 · The pages: index (was §9)
 
 <!-- GENERATED:datamap:pageindex START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 7c26cb64c365). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 8126e819a015). Do not edit between the marks. -->
 
 139 pages and 1,077 fields. The tables of every page, one row a field in the form `[UI Field] - [Var] - [AXIS] × [Count]`, are in the generated companion [REA_03A](REA_03A_Data_Variable_Map_Pages.md). They are a file of their own so that each document stays small enough for github.com to render. This index lists every page by area, then in the order of the source. A page id names a page template, not a numbered page: a reading whose page count changes with the chart is one template for each kind of page.
 
@@ -1783,7 +1783,7 @@ These never change with the chart, so they are not variables. A page counts them
 ## M6 · Obsolete (was §8)
 
 <!-- GENERATED:datamap:obsolete START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 7c26cb64c365). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 8126e819a015). Do not edit between the marks. -->
 
 273 rows: what the app holds and the new design does not use. Nothing here is deleted: the content stays where the row says it lives. Grouped by status. Reasons are quoted from the station as written. Nothing in this list is authored further until the owner rules on it.
 

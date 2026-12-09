@@ -28,7 +28,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 | Variable | Status | Units | Written | Missing | Ruling | What it is |
 |---|---|---|---|---|---|---|
-| [`MEASURES.function_line`](../../../../../by_variable/md/MEASURES.function_line.md) | planned | 75 | 0 | 75 | CBR-1 A | Function measure line (a line for each band of a measure) |
+| [`MEASURES.function_line`](../../../../../by_variable/md/function_line.md) | planned | 75 | 0 | 75 | CBR-1 A | Function measure line (a line for each band of a measure) |
 
 ## Variables homed here (1)
 
@@ -36,13 +36,13 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 | Variable | Name | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Lives today | Pages that draw it |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| [`MEASURES.function_line`](../../../../../by_variable/md/MEASURES.function_line.md) | Function measure line (a line for each band of a measure) | text.reading | FUNCTION_MEASURE·BAND × 75 | 1 | 1 | 75 | 0 | 75 | planned | station: `FUNCTION_METRICS/*.json`, key `retired_gloss.lines (75 drafts to revive)` | reading.energy.fn.measures |
+| [`MEASURES.function_line`](../../../../../by_variable/md/function_line.md) | Function measure line (a line for each band of a measure) | text.reading | FUNCTION_MEASURE·BAND × 75 | 1 | 1 | 75 | 0 | 75 | planned | station: `FUNCTION_METRICS/*.json`, key `function_line` | reading.energy.fn.measures |
 
 ## New since the Beta 1 design (1)
 
 No table of the old map (REA_03 as it stood before the Beta 1 design, kept in the archive copy) names these variables.
 
-- [`MEASURES.function_line`](../../../../../by_variable/md/MEASURES.function_line.md) (text.reading, planned): Function measure line (a line for each band of a measure)
+- [`MEASURES.function_line`](../../../../../by_variable/md/function_line.md) (text.reading, planned): Function measure line (a line for each band of a measure)
 
 ## Obsolete here (5)
 
@@ -62,7 +62,7 @@ One file for each variable whose axis has its folder here. A template holds a sl
 
 | Template | Variable | Axis | Slots | Pointed at | Worked out | To write | Unreachable |
 |---|---|---|---|---|---|---|---|
-| [`MEASURES.function_line.template.json`](MEASURES.function_line.template.json) | [`MEASURES.function_line`](../../../../../by_variable/md/MEASURES.function_line.md) | `FUNCTION_MEASURE_BAND` | 75 | 0 | 0 | 75 | 0 |
+| [`MEASURES.function_line.template.json`](MEASURES.function_line.template.json) | [`MEASURES.function_line`](../../../../../by_variable/md/function_line.md) | `FUNCTION_MEASURE_BAND` | 75 | 0 | 0 | 75 | 0 |
 
 ## Where this card goes next
 

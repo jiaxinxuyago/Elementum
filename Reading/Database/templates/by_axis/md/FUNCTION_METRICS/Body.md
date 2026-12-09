@@ -36,25 +36,25 @@
 | `bars[2].ends[0]` | Team |
 | `bars[2].ends[1]` | Solo |
 | `bars[2].ask` | whether your strength runs best alone or beside people |
-| `Body.independence.low.grow` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `Body.independence.low.release` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `Body.independence.mid.grow` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `Body.independence.mid.release` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `Body.independence.high.grow` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `Body.independence.high.release` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `Body.competitiveness.low.grow` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `Body.competitiveness.low.release` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `Body.competitiveness.mid.grow` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `Body.competitiveness.mid.release` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `Body.competitiveness.high.grow` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `Body.competitiveness.high.release` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `Body.solo_team.low` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `Body.solo_team.mid` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `Body.solo_team.high` · read-only | (to write, MEASURES.function_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `function_line.independence.low.grow` · to write |  |
+| `function_line.independence.low.release` · to write |  |
+| `function_line.independence.mid.grow` · to write |  |
+| `function_line.independence.mid.release` · to write |  |
+| `function_line.independence.high.grow` · to write |  |
+| `function_line.independence.high.release` · to write |  |
+| `function_line.competitiveness.low.grow` · to write |  |
+| `function_line.competitiveness.low.release` · to write |  |
+| `function_line.competitiveness.mid.grow` · to write |  |
+| `function_line.competitiveness.mid.release` · to write |  |
+| `function_line.competitiveness.high.grow` · to write |  |
+| `function_line.competitiveness.high.release` · to write |  |
+| `function_line.solo_team.low` · to write |  |
+| `function_line.solo_team.mid` · to write |  |
+| `function_line.solo_team.high` · to write |  |
 
 ## To write (15 empty marked rows, never shown to a reader)
 
-Read-only list. 0 of these rows can be written now: each is a row marked "to write" in the table above, at the key its line will have. Type the line there and sync. The others wait for a place in the station, and the table says why.
+Read-only list. 15 of these rows can be written now: each is a row marked "to write" in the table above, at the key its line will have. Type the line there and sync. The others wait for a place in the station, and the table says why.
 
 Empty marked slots (owner Q32, 7 December 2026): one row for each unit the data variable map counts that this station file does not hold yet, in the shape of an empty slot of the map's placeholder template. Never shown to a reader: no generator, no content file and no screen reads this area. To write one, put the line in candidates where its variable lives, then take the row away. Year lines carry the sign due next only (owner Q36): the other signs are not due yet, as the map's templates say.
 

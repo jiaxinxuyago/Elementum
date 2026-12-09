@@ -34,7 +34,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 | Variable | Name | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Lives today | Pages that draw it |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| [`MEASURES.day_line`](../../../../../by_variable/md/MEASURES.day_line.md) | Day measure line (a line for each band, in two alternates) | text.reading | DAY_MEASURE·BAND × 15 | 1 | 2 | 30 | 0 | 30 | planned | not in the station yet (to be written) | almanac.day.cond.measures |
+| [`MEASURES.day_line`](../../../../../by_variable/md/MEASURES.day_line.md) | Day measure line (a line for each band, in two alternates) | text.reading | DAY_MEASURE·BAND × 15 | 1 | 2 | 30 | 0 | 30 | planned | station: `00_NEW_AXES/1_TO_WRITE/DAY_MEASURE_BAND/day_measure_bands.json`, key `line` | almanac.day.cond.measures |
 
 ## New since the Beta 1 design (1)
 

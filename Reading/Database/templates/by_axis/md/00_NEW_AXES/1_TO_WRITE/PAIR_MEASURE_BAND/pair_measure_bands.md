@@ -16,31 +16,31 @@
 
 | Key | Words |
 |---|---|
-| `chemistry=Chemistry_low` · read-only | (to write, MEASURES.pair_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `chemistry=Chemistry_mid` · read-only | (to write, MEASURES.pair_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `chemistry=Chemistry_high` · read-only | (to write, MEASURES.pair_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `comfort=Comfort_low` · read-only | (to write, MEASURES.pair_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `comfort=Comfort_mid` · read-only | (to write, MEASURES.pair_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `comfort=Comfort_high` · read-only | (to write, MEASURES.pair_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `trust=Trust_low` · read-only | (to write, MEASURES.pair_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `trust=Trust_mid` · read-only | (to write, MEASURES.pair_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `trust=Trust_high` · read-only | (to write, MEASURES.pair_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `growth=Growth_low` · read-only | (to write, MEASURES.pair_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `growth=Growth_mid` · read-only | (to write, MEASURES.pair_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `growth=Growth_high` · read-only | (to write, MEASURES.pair_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `lasting=Lasting_low` · read-only | (to write, MEASURES.pair_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `lasting=Lasting_mid` · read-only | (to write, MEASURES.pair_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `lasting=Lasting_high` · read-only | (to write, MEASURES.pair_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `gives=Who gives_low` · read-only | (to write, MEASURES.pair_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `gives=Who gives_mid` · read-only | (to write, MEASURES.pair_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `gives=Who gives_high` · read-only | (to write, MEASURES.pair_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `leads=Who leads_low` · read-only | (to write, MEASURES.pair_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `leads=Who leads_mid` · read-only | (to write, MEASURES.pair_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `leads=Who leads_high` · read-only | (to write, MEASURES.pair_line: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `line["chemistry=Chemistry_low"]` · to write |  |
+| `line["chemistry=Chemistry_mid"]` · to write |  |
+| `line["chemistry=Chemistry_high"]` · to write |  |
+| `line["comfort=Comfort_low"]` · to write |  |
+| `line["comfort=Comfort_mid"]` · to write |  |
+| `line["comfort=Comfort_high"]` · to write |  |
+| `line["trust=Trust_low"]` · to write |  |
+| `line["trust=Trust_mid"]` · to write |  |
+| `line["trust=Trust_high"]` · to write |  |
+| `line["growth=Growth_low"]` · to write |  |
+| `line["growth=Growth_mid"]` · to write |  |
+| `line["growth=Growth_high"]` · to write |  |
+| `line["lasting=Lasting_low"]` · to write |  |
+| `line["lasting=Lasting_mid"]` · to write |  |
+| `line["lasting=Lasting_high"]` · to write |  |
+| `line["gives=Who gives_low"]` · to write |  |
+| `line["gives=Who gives_mid"]` · to write |  |
+| `line["gives=Who gives_high"]` · to write |  |
+| `line["leads=Who leads_low"]` · to write |  |
+| `line["leads=Who leads_mid"]` · to write |  |
+| `line["leads=Who leads_high"]` · to write |  |
 
 ## To write (21 empty marked rows, never shown to a reader)
 
-Read-only list. 0 of these rows can be written now: each is a row marked "to write" in the table above, at the key its line will have. Type the line there and sync. The others wait for a place in the station, and the table says why.
+Read-only list. 21 of these rows can be written now: each is a row marked "to write" in the table above, at the key its line will have. Type the line there and sync. The others wait for a place in the station, and the table says why.
 
 Empty marked slots (owner Q32, 7 December 2026): one row for each unit the data variable map counts that this station file does not hold yet, in the shape of an empty slot of the map's placeholder template. Never shown to a reader: no generator, no content file and no screen reads this area. To write one, put the line in candidates where its variable lives, then take the row away. Year lines carry the sign due next only (owner Q36): the other signs are not due yet, as the map's templates say.
 

@@ -1,10 +1,10 @@
 {
   "note": "Written by Elementum_App/tools/build-data-var-map.mjs on every plain run (and by tools/qa-data-var-map.mjs --write). Its --check fails when the part of this file that comes from the source (source_hash, and each variable with its status and what the map says) is not the source of today, and warns when only what the station and the code hold has moved since. Never hand-edit.",
-  "source_hash": "7c26cb64c3651c4c63d38695099bb7517fc87fa1f111231ac5ba231878da32f5",
+  "source_hash": "8126e819a015a95e310ff4d2b39d9b0b72050673e4f0cb22ab5694cc1bc19bdf",
   "totals": {
     "station_variables": 293,
-    "counted": 285,
-    "agree": 285,
+    "counted": 293,
+    "agree": 293,
     "differ": 0,
     "unclaimed_families": 0,
     "retired_sets_unclaimed": 0,
@@ -2307,9 +2307,8 @@
         "unreachable": 0,
         "units": 75
       },
-      "station_holds": null,
-      "state": "not counted",
-      "why": "planned, and its source names no key of its own yet"
+      "station_holds": 0,
+      "state": "agrees"
     },
     {
       "variable": "MEASURES.day_line",
@@ -2319,9 +2318,8 @@
         "unreachable": 0,
         "units": 30
       },
-      "station_holds": null,
-      "state": "not counted",
-      "why": "planned, and its source names no key of its own yet"
+      "station_holds": 0,
+      "state": "agrees"
     },
     {
       "variable": "MEASURES.pair_line",
@@ -2331,9 +2329,8 @@
         "unreachable": 0,
         "units": 21
       },
-      "station_holds": null,
-      "state": "not counted",
-      "why": "planned, and its source names no key of its own yet"
+      "station_holds": 0,
+      "state": "agrees"
     },
     {
       "variable": "MEASURES.domain_line",
@@ -2343,9 +2340,8 @@
         "unreachable": 0,
         "units": 9
       },
-      "station_holds": null,
-      "state": "not counted",
-      "why": "planned, and its source names no key of its own yet"
+      "station_holds": 0,
+      "state": "agrees"
     },
     {
       "variable": "MEASURES.day_ask",
@@ -2355,9 +2351,8 @@
         "unreachable": 0,
         "units": 5
       },
-      "station_holds": null,
-      "state": "not counted",
-      "why": "planned, and its source names no key of its own yet"
+      "station_holds": 0,
+      "state": "agrees"
     },
     {
       "variable": "MEASURES.pair_ask",
@@ -2367,9 +2362,8 @@
         "unreachable": 0,
         "units": 7
       },
-      "station_holds": null,
-      "state": "not counted",
-      "why": "planned, and its source names no key of its own yet"
+      "station_holds": 0,
+      "state": "agrees"
     },
     {
       "variable": "MEASURES.domain_ask",
@@ -2379,9 +2373,8 @@
         "unreachable": 0,
         "units": 3
       },
-      "station_holds": null,
-      "state": "not counted",
-      "why": "planned, and its source names no key of its own yet"
+      "station_holds": 0,
+      "state": "agrees"
     },
     {
       "variable": "tpl_almanac · GOD · month_line",
@@ -2402,9 +2395,8 @@
         "unreachable": 0,
         "units": 50
       },
-      "station_holds": null,
-      "state": "not counted",
-      "why": "planned, and its source names no key of its own yet"
+      "station_holds": 0,
+      "state": "agrees"
     },
     {
       "variable": "tpl_almanac · ENERGY · day_portrait",

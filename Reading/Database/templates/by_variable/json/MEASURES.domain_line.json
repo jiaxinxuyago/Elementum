@@ -18,8 +18,8 @@
     "ruling": "CBR-1 A",
     "source": {
       "kind": "station",
-      "path": "(not in the station)",
-      "key": "to be written"
+      "path": "00_NEW_AXES/1_TO_WRITE/DOMAIN_MEASURE_BAND/domain_measure_bands.json",
+      "key": "candidates.line"
     },
     "flags": [
       "NEW_AXIS",
@@ -29,7 +29,7 @@
       "NEW_AXIS": "DOMAIN_MEASURE_BAND: No folder in the station and no name in REA_01. To write: 1 of its 1 variable wait for content a ruling asks for (CBR-1 A).",
       "SPECIAL_FAMILY": "DOMAIN_MEASURE_BAND: Keyed by a computed outcome (ruling 9)."
     },
-    "notes": "CBR-1 A: 9 new lines. Today the page shows a cue word built in code.",
+    "notes": "CBR-1 A: 9 new lines. Today the page shows a cue word built in code. B32: its place in the station is candidates.line (one key a member). Every key is there and holds null, an empty place marked to write (owner Q32), and a line is written in the md twin (owner Q37). Nothing is written yet.",
     "pages": [
       "guidance.domain.open"
     ],

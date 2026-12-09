@@ -79,6 +79,13 @@
           "Intellect"
         ]
       }
+    },
+    "ask": {
+      "drive": null,
+      "mood": null,
+      "stamina": null,
+      "closeness": null,
+      "mind": null
     }
   },
   "__to_write": {
@@ -88,6 +95,7 @@
         "variable": "MEASURES.day_ask",
         "slot": "drive",
         "member": "drive",
+        "key": "candidates.ask.drive",
         "state": "empty",
         "value": ""
       },
@@ -95,6 +103,7 @@
         "variable": "MEASURES.day_ask",
         "slot": "mood",
         "member": "mood",
+        "key": "candidates.ask.mood",
         "state": "empty",
         "value": ""
       },
@@ -102,6 +111,7 @@
         "variable": "MEASURES.day_ask",
         "slot": "stamina",
         "member": "stamina",
+        "key": "candidates.ask.stamina",
         "state": "empty",
         "value": ""
       },
@@ -109,6 +119,7 @@
         "variable": "MEASURES.day_ask",
         "slot": "closeness",
         "member": "closeness",
+        "key": "candidates.ask.closeness",
         "state": "empty",
         "value": ""
       },
@@ -116,6 +127,7 @@
         "variable": "MEASURES.day_ask",
         "slot": "mind",
         "member": "mind",
+        "key": "candidates.ask.mind",
         "state": "empty",
         "value": ""
       }
@@ -150,6 +162,14 @@
       "ruling": "owner Q31, Q33 and Q34 (7 December 2026): every reading word has its station JSON as the one source, and a class with no station folder keeps its station JSON beside its card in its 00_ folder. B26 batch S6 (work/21/PLAN.md). Read from the code by work/25/S6/scripts/write-station.mjs (spec.mjs), never retyped.",
       "batch": "B26 S6",
       "note": "label of each measure, and the two ends of the one thread (mind). The keys (drive, closeness, mind) stay in the engine."
+    },
+    {
+      "field": "ask",
+      "variable": "MEASURES.day_ask",
+      "date": "2026-12-09",
+      "ruling": "owner Q32 and Q37 (7 December 2026): every archetype with no words yet has an empty entry marked to write, and the reading words are edited in the md twin. B32: each row marked to write has a station key of its own.",
+      "batch": "B32",
+      "note": "An empty place, not content: every leaf under this key holds null, and each is named by the `key` of its row under __to_write. No word was written, copied or generated. A line typed into its row of the md twin and synced lands at the key (tools/sync-md-to-station.mjs)."
     }
   ]
 }

@@ -4,8 +4,8 @@
   "what_this_is": "A placeholder for the variable MEASURES.day_line: nothing is written yet, and all 30 slots are empty and wait for a writer. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. It holds no reading words.",
   "made": "2026-12-04",
   "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
-  "seal": "sha256:902bb22748b1c3c169a47903920faaa932064ccf59327f8fdf151078392b24c8",
-  "seal_parts": "f5b09106dc78feedd248acd5baca5990494b8e2aeef802ee605aa2f482c0726e9904f8ccddbecdc3eaf438a023042d06380c3b97f5f85b25ddf99b1857228f630d6d9ef8a8c4f88ea06f81d374d511c332b6fa9d52ce6c1b5867d9f4e3fc69403db0880b31a942bba5073a4ea806aed4e0c7aa2276d7497a992da93212ec5c5a199239d2d941257e19cc2e1e0540d56aa6a1400bb7f79a9a8fa974e428993eb0b6f70c7b812a78ae5a326cfd7deae13547abf7f9f558c5fc52d13d401a75c1243f7c3e1ed2c4dbc19500336207b6d9b36bbbc4a7abdcde5c89bec2119dede475711e15bbb9ef30b41cf7326a9ffdbacc246b9d1318e5ab6d2b0e1ff382c49f7e87a34ef292fd577ad2eaf003d1ea4677c9f042f764228f656690988a",
+  "seal": "sha256:b0f1b470c081551bd50cd2d06693e4e0647daa44a7da1f6b131a4e346162b355",
+  "seal_parts": "f5b09106dc78feedd248acd5baca5990494b8e2aeef802ee605aa2f482c0726e9904f8ccddbecdc3eaf438a023042d06380c3b97f5f85b25ddf99b1857228f630d6d9ef8a8c4f88ea06f81d374d511c332b6fa9d52ce6c1b5867d9f4e3fc69403db0880b31a942bba5073a4ea806aed4e0c7aa2276d7497a2379fdfa12ec5c5a283bb2e9a12f2ec519cc2e1e0540d56aa6a1400bb7f79a9a8fa974e428993eb0b6f70c7b812a78ae5a326cfd7deae13547abf7f9f558c5fc52d13d401a75c1243f7c3e1ed2c4dbc19500336207b6d9b36bbbc4a7abdcde5c89bec2119dede475711e15bbb9ef30b41cf7326a9ffdbacc246b9d1318e5ab6d2b0e1ff382c49f7e87a34ef292fd577ad2eaf003d1ea4677c9f042f764228f656690988a",
   "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
   "how_to_use": {
     "writer": "Write a line into \"value\" of a slot whose state is empty (30 here). Change nothing else. The tool keeps every value on its next run and the index counts it.",
@@ -46,11 +46,11 @@
     "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
   },
   "content_lives_today": {
-    "words": "Not in the station yet (to be written).",
+    "words": "The station file Reading/Database/templates/by_axis/json/00_NEW_AXES/1_TO_WRITE/DAY_MEASURE_BAND/day_measure_bands.json, key candidates.line.",
     "source": {
       "kind": "station",
-      "path": "(not in the station)",
-      "key": "to be written"
+      "path": "00_NEW_AXES/1_TO_WRITE/DAY_MEASURE_BAND/day_measure_bands.json",
+      "key": "candidates.line"
     }
   },
   "slot_states": {

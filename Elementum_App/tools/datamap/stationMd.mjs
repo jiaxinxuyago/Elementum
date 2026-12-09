@@ -122,8 +122,22 @@ const keyCell = (key, editable) => `\`${key.replace(/\|/g, '\\|')}\`${editable ?
 const SIGN = /^[甲乙丙丁戊己庚辛壬癸][子丑寅卯辰巳午未申酉戌亥]$/;
 const signOfYear = (y) => '甲乙丙丁戊己庚辛壬癸'[(((y - 4) % 10) + 10) % 10] + '子丑寅卯辰巳午未申酉戌亥'[(((y - 4) % 12) + 12) % 12];
 export const NO_PLACE = 'the station holds no line of its kind to take a key from, so where the line goes waits for a ruling';
+// B32: a row that names its key (`key`, the address as a pointer of the map spells it: candidates.edge_latent) has its
+// place there. The key is in candidates and holds null, the station's word for a value not written: an empty key is a
+// place, not content. A key that is gone, or that holds anything else, is no place, and the row says why.
+const hasOwn = (o, k) => o != null && typeof o === 'object' && Object.prototype.hasOwnProperty.call(o, k);
+export function keyedPlace(t, x) {
+  if (typeof x.key !== 'string' || !/^candidates(?=[.[])/.test(x.key)) return { why: `its key is not an address under candidates: ${JSON.stringify(x.key)}` };
+  const steps = stepsOfKey(x.key.slice('candidates'.length).replace(/^\./, ''));
+  if (!steps.length || steps[0] === '__ore' || `candidates${steps.map((k) => (typeof k === 'number' ? `[${k}]` : IDENT.test(k) ? `.${k}` : `[${JSON.stringify(k)}]`)).join('')}` !== x.key) return { why: `its key is not an address the tool can read: ${x.key}` };
+  let at = t.candidates;
+  for (const k of steps) { if (!hasOwn(at, k)) return { why: `its key ${x.key} is not in the station file, so the line has no place: put the key back, holding null` }; at = at[k]; }
+  if (at !== null) return { why: `its key ${x.key} already holds a value, so the row is not to write: take the row away, or the value` };
+  return { steps, key: addressOf(steps) };
+}
 export function toWritePlace(t, x) {
   if (!x || x.state !== 'empty') return { why: (x && x.why) || `marked ${x && x.state}` };
+  if (x.key !== undefined) return keyedPlace(t, x);
   const units = t.candidates && t.candidates.units;
   const pre = `${t.$archetype} · `;
   if (!units || typeof units !== 'object' || Array.isArray(units) || typeof x.variable !== 'string' || !x.variable.startsWith(pre) || typeof x.slot !== 'string') return { why: NO_PLACE };
@@ -183,12 +197,23 @@ export function twinOf(t, axis, mdRel, editable, locked = null) {
   const words = new Map();
   const toWrite = new Map(); // key -> the row of __to_write a line written there fills
   const marked = t.__to_write && Array.isArray(t.__to_write.slots) ? t.__to_write.slots : [];
+  // the rows marked to write that name a key of their own (B32): each is printed where its key sits in the JSON
+  const placeOf = new Map(marked.map((x) => [x, toWritePlace(t, x)]));
+  const keyed = new Map();
+  for (const x of marked) { const p = placeOf.get(x); if (x.key !== undefined && p.key && !keyed.has(p.key)) keyed.set(p.key, x); }
   if (leaves.length || marked.length) {
     L.push(WORDS_HEAD);
     L.push('');
     L.push('| Key | Words |');
     L.push('|---|---|');
     for (const l of leaves) {
+      const x = keyed.get(l.key);
+      if (x) {
+        words.set(l.key, '');
+        toWrite.set(l.key, { slot: x.slot, variable: x.variable, year_sign: x.year_sign || null, steps: l.steps });
+        L.push(`| \`${l.key.replace(/\|/g, '\\|')}\` · to write |  |`);
+        continue;
+      }
       const lock = locked && isEditableWord(l.value) ? locked.get(l.key) : null;
       const ed = isEditableWord(l.value) && (!editable || editable.has(l.key)) && !lock;
       if (ed) words.set(l.key, l.value);
@@ -198,7 +223,8 @@ export function twinOf(t, axis, mdRel, editable, locked = null) {
     }
     // the rows marked to write: empty, at the key the line will have, or read-only with the reason
     for (const x of marked) {
-      const place = toWritePlace(t, x);
+      const place = placeOf.get(x);
+      if (keyed.get(place.key) === x) continue; // printed above, at its key
       if (place.key && !words.has(place.key)) {
         words.set(place.key, '');
         toWrite.set(place.key, { slot: x.slot, variable: x.variable, year_sign: x.year_sign || null, steps: place.steps });

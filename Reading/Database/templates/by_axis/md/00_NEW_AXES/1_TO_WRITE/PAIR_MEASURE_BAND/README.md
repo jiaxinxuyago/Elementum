@@ -34,7 +34,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 | Variable | Name | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Lives today | Pages that draw it |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| [`MEASURES.pair_line`](../../../../../by_variable/md/MEASURES.pair_line.md) | Pair measure line (a line for each band or stand) | text.reading | PAIR_MEASURE·BAND × 21 | 1 | 1 | 21 | 0 | 21 | planned | not in the station yet (to be written) | compat.meas.measure |
+| [`MEASURES.pair_line`](../../../../../by_variable/md/MEASURES.pair_line.md) | Pair measure line (a line for each band or stand) | text.reading | PAIR_MEASURE·BAND × 21 | 1 | 1 | 21 | 0 | 21 | planned | station: `00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE_BAND/pair_measure_bands.json`, key `line` | compat.meas.measure |
 
 ## New since the Beta 1 design (1)
 

@@ -94,6 +94,15 @@
           "Them"
         ]
       }
+    },
+    "ask": {
+      "chemistry": null,
+      "comfort": null,
+      "trust": null,
+      "growth": null,
+      "lasting": null,
+      "gives": null,
+      "leads": null
     }
   },
   "__to_write": {
@@ -103,6 +112,7 @@
         "variable": "MEASURES.pair_ask",
         "slot": "chemistry",
         "member": "chemistry",
+        "key": "candidates.ask.chemistry",
         "state": "empty",
         "value": ""
       },
@@ -110,6 +120,7 @@
         "variable": "MEASURES.pair_ask",
         "slot": "comfort",
         "member": "comfort",
+        "key": "candidates.ask.comfort",
         "state": "empty",
         "value": ""
       },
@@ -117,6 +128,7 @@
         "variable": "MEASURES.pair_ask",
         "slot": "trust",
         "member": "trust",
+        "key": "candidates.ask.trust",
         "state": "empty",
         "value": ""
       },
@@ -124,6 +136,7 @@
         "variable": "MEASURES.pair_ask",
         "slot": "growth",
         "member": "growth",
+        "key": "candidates.ask.growth",
         "state": "empty",
         "value": ""
       },
@@ -131,6 +144,7 @@
         "variable": "MEASURES.pair_ask",
         "slot": "lasting",
         "member": "lasting",
+        "key": "candidates.ask.lasting",
         "state": "empty",
         "value": ""
       },
@@ -138,6 +152,7 @@
         "variable": "MEASURES.pair_ask",
         "slot": "gives",
         "member": "gives",
+        "key": "candidates.ask.gives",
         "state": "empty",
         "value": ""
       },
@@ -145,6 +160,7 @@
         "variable": "MEASURES.pair_ask",
         "slot": "leads",
         "member": "leads",
+        "key": "candidates.ask.leads",
         "state": "empty",
         "value": ""
       }
@@ -177,6 +193,14 @@
       "ruling": "owner Q31, Q33 and Q34 (7 December 2026): every reading word has its station JSON as the one source, and a class with no station folder keeps its station JSON beside its card in its 00_ folder. B26 batch S6 (work/21/PLAN.md). Read from the code by work/25/S6/scripts/write-station.mjs (spec.mjs), never retyped.",
       "batch": "B26 S6",
       "note": "label of each measure, and the two ends of each thread (gives, leads). The keys stay in the engine."
+    },
+    {
+      "field": "ask",
+      "variable": "MEASURES.pair_ask",
+      "date": "2026-12-09",
+      "ruling": "owner Q32 and Q37 (7 December 2026): every archetype with no words yet has an empty entry marked to write, and the reading words are edited in the md twin. B32: each row marked to write has a station key of its own.",
+      "batch": "B32",
+      "note": "An empty place, not content: every leaf under this key holds null, and each is named by the `key` of its row under __to_write. No word was written, copied or generated. A line typed into its row of the md twin and synced lands at the key (tools/sync-md-to-station.mjs)."
     }
   ]
 }

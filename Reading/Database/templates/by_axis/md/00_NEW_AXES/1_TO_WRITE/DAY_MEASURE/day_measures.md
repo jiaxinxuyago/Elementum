@@ -57,15 +57,15 @@
 | `labels.mind.label` · read-only: still shown from Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | Instinct vs Intellect |
 | `labels.mind.ends[0]` · read-only: still shown from Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | Instinct |
 | `labels.mind.ends[1]` · read-only: still shown from Elementum_App/src/engine/dayMetrics.js, editable once its screen reads the content file | Intellect |
-| `drive` · read-only | (to write, MEASURES.day_ask: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `mood` · read-only | (to write, MEASURES.day_ask: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `stamina` · read-only | (to write, MEASURES.day_ask: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `closeness` · read-only | (to write, MEASURES.day_ask: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
-| `mind` · read-only | (to write, MEASURES.day_ask: the station holds no line of its kind to take a key from, so where the line goes waits for a ruling) |
+| `ask.drive` · to write |  |
+| `ask.mood` · to write |  |
+| `ask.stamina` · to write |  |
+| `ask.closeness` · to write |  |
+| `ask.mind` · to write |  |
 
 ## To write (5 empty marked rows, never shown to a reader)
 
-Read-only list. 0 of these rows can be written now: each is a row marked "to write" in the table above, at the key its line will have. Type the line there and sync. The others wait for a place in the station, and the table says why.
+Read-only list. 5 of these rows can be written now: each is a row marked "to write" in the table above, at the key its line will have. Type the line there and sync. The others wait for a place in the station, and the table says why.
 
 Empty marked slots (owner Q32, 7 December 2026): one row for each unit the data variable map counts that this station file does not hold yet, in the shape of an empty slot of the map's placeholder template. Never shown to a reader: no generator, no content file and no screen reads this area. To write one, put the line in candidates where its variable lives, then take the row away. Year lines carry the sign due next only (owner Q36): the other signs are not due yet, as the map's templates say.
 

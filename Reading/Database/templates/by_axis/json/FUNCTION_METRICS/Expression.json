@@ -76,7 +76,42 @@
         ],
         "ask": "how much of what is inside shows on the outside"
       }
-    ]
+    ],
+    "function_line": {
+      "warmth": {
+        "low": {
+          "grow": null,
+          "release": null
+        },
+        "mid": {
+          "grow": null,
+          "release": null
+        },
+        "high": {
+          "grow": null,
+          "release": null
+        }
+      },
+      "creativity": {
+        "low": {
+          "grow": null,
+          "release": null
+        },
+        "mid": {
+          "grow": null,
+          "release": null
+        },
+        "high": {
+          "grow": null,
+          "release": null
+        }
+      },
+      "reserved_expressive": {
+        "low": null,
+        "mid": null,
+        "high": null
+      }
+    }
   },
   "retired_gloss": {
     "$status": "RETIRED DRAFT 2026-10-15 (owner: no level glosses, static bars). Never ruled, never to render; kept as ore. The metric definitions, one per metric and fixed, are the ask lines in candidates.bars[].ask, backlogged for the glossary (backlog/2026-10-15_metric-definitions.md), not rendered for now.",
@@ -119,6 +154,7 @@
         "variable": "MEASURES.function_line",
         "slot": "Expression.warmth.low.grow",
         "member": "Expression.warmth.low.grow",
+        "key": "candidates.function_line.warmth.low.grow",
         "state": "empty",
         "value": "",
         "why": "Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here."
@@ -127,6 +163,7 @@
         "variable": "MEASURES.function_line",
         "slot": "Expression.warmth.low.release",
         "member": "Expression.warmth.low.release",
+        "key": "candidates.function_line.warmth.low.release",
         "state": "empty",
         "value": "",
         "why": "Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here."
@@ -135,6 +172,7 @@
         "variable": "MEASURES.function_line",
         "slot": "Expression.warmth.mid.grow",
         "member": "Expression.warmth.mid.grow",
+        "key": "candidates.function_line.warmth.mid.grow",
         "state": "empty",
         "value": "",
         "why": "Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here."
@@ -143,6 +181,7 @@
         "variable": "MEASURES.function_line",
         "slot": "Expression.warmth.mid.release",
         "member": "Expression.warmth.mid.release",
+        "key": "candidates.function_line.warmth.mid.release",
         "state": "empty",
         "value": "",
         "why": "Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here."
@@ -151,6 +190,7 @@
         "variable": "MEASURES.function_line",
         "slot": "Expression.warmth.high.grow",
         "member": "Expression.warmth.high.grow",
+        "key": "candidates.function_line.warmth.high.grow",
         "state": "empty",
         "value": "",
         "why": "Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here."
@@ -159,6 +199,7 @@
         "variable": "MEASURES.function_line",
         "slot": "Expression.warmth.high.release",
         "member": "Expression.warmth.high.release",
+        "key": "candidates.function_line.warmth.high.release",
         "state": "empty",
         "value": "",
         "why": "Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here."
@@ -167,6 +208,7 @@
         "variable": "MEASURES.function_line",
         "slot": "Expression.creativity.low.grow",
         "member": "Expression.creativity.low.grow",
+        "key": "candidates.function_line.creativity.low.grow",
         "state": "empty",
         "value": "",
         "why": "Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here."
@@ -175,6 +217,7 @@
         "variable": "MEASURES.function_line",
         "slot": "Expression.creativity.low.release",
         "member": "Expression.creativity.low.release",
+        "key": "candidates.function_line.creativity.low.release",
         "state": "empty",
         "value": "",
         "why": "Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here."
@@ -183,6 +226,7 @@
         "variable": "MEASURES.function_line",
         "slot": "Expression.creativity.mid.grow",
         "member": "Expression.creativity.mid.grow",
+        "key": "candidates.function_line.creativity.mid.grow",
         "state": "empty",
         "value": "",
         "why": "Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here."
@@ -191,6 +235,7 @@
         "variable": "MEASURES.function_line",
         "slot": "Expression.creativity.mid.release",
         "member": "Expression.creativity.mid.release",
+        "key": "candidates.function_line.creativity.mid.release",
         "state": "empty",
         "value": "",
         "why": "Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here."
@@ -199,6 +244,7 @@
         "variable": "MEASURES.function_line",
         "slot": "Expression.creativity.high.grow",
         "member": "Expression.creativity.high.grow",
+        "key": "candidates.function_line.creativity.high.grow",
         "state": "empty",
         "value": "",
         "why": "Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here."
@@ -207,6 +253,7 @@
         "variable": "MEASURES.function_line",
         "slot": "Expression.creativity.high.release",
         "member": "Expression.creativity.high.release",
+        "key": "candidates.function_line.creativity.high.release",
         "state": "empty",
         "value": "",
         "why": "Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here."
@@ -215,6 +262,7 @@
         "variable": "MEASURES.function_line",
         "slot": "Expression.reserved_expressive.low",
         "member": "Expression.reserved_expressive.low",
+        "key": "candidates.function_line.reserved_expressive.low",
         "state": "empty",
         "value": "",
         "why": "Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here."
@@ -223,6 +271,7 @@
         "variable": "MEASURES.function_line",
         "slot": "Expression.reserved_expressive.mid",
         "member": "Expression.reserved_expressive.mid",
+        "key": "candidates.function_line.reserved_expressive.mid",
         "state": "empty",
         "value": "",
         "why": "Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here."
@@ -231,10 +280,21 @@
         "variable": "MEASURES.function_line",
         "slot": "Expression.reserved_expressive.high",
         "member": "Expression.reserved_expressive.high",
+        "key": "candidates.function_line.reserved_expressive.high",
         "state": "empty",
         "value": "",
         "why": "Its draft lies in retired_gloss.lines of this file (owner CBR-1 A revives the 75 drafts). Nothing is copied here."
       }
     ]
-  }
+  },
+  "$provenance": [
+    {
+      "field": "function_line",
+      "variable": "MEASURES.function_line",
+      "date": "2026-12-09",
+      "ruling": "owner Q32 and Q37 (7 December 2026): every archetype with no words yet has an empty entry marked to write, and the reading words are edited in the md twin. B32: each row marked to write has a station key of its own.",
+      "batch": "B32",
+      "note": "An empty place, not content: every leaf under this key holds null, and each is named by the `key` of its row under __to_write. No word was written, copied or generated. A line typed into its row of the md twin and synced lands at the key (tools/sync-md-to-station.mjs)."
+    }
+  ]
 }

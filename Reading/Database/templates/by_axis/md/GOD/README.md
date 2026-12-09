@@ -128,7 +128,7 @@ The files of this folder also hold the content of one other class. Each is an ax
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | [`GOD.decade_lines`](../../../by_variable/md/decade_lines.md) | Decade line of a god for a part of life | text.reading | GOD·DOMAIN·PERIOD_SIDE × 60 | 2 | 1 | 120 | 120 | 0 | live | this folder: `GOD/*.json`, key `decade_lines` | guidance.domain.decade |
 | [`tpl_almanac · GOD · favours`](../../../by_variable/md/tpl_almanac.GOD.favours.md) | Part-of-life pair for a day and a month (lean into, ease over) | text.reading | GOD·DOMAIN·PERIOD_SIDE × 60 | 2 | 1 | 120 | 120 | 0 | live | station: `TEMPLATED/tpl_almanac.json`, key `units["GOD bijian · favours.day.Family.heavy"] and its family` | almanac.day.cond.measures, almanac.day.sits.lands, almanac.month.lands.domains |
-| [`tpl_almanac · GOD · month_line`](../../../by_variable/md/tpl_almanac.GOD.month_line.md) | Month line for a part of life (the fuller line) | text.reading | GOD·DOMAIN·PERIOD_SIDE × 60 | 1 | 1 | 60 | 0 | 60 | planned | station: `TEMPLATED/tpl_almanac.json`, key `to be written (60 new units)` | almanac.month.lands.domains |
+| [`tpl_almanac · GOD · month_line`](../../../by_variable/md/tpl_almanac.GOD.month_line.md) | Month line for a part of life (the fuller line) | text.reading | GOD·DOMAIN·PERIOD_SIDE × 60 | 1 | 1 | 60 | 0 | 60 | planned | station: `TEMPLATED/tpl_almanac.json`, key `month_line` | almanac.month.lands.domains |
 
 #### New since the Beta 1 design (3)
 

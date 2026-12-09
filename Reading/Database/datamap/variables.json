@@ -8469,7 +8469,7 @@
       "source": {
         "kind": "station",
         "path": "FUNCTION_METRICS/*.json",
-        "key": "retired_gloss.lines (75 drafts to revive)"
+        "key": "candidates.function_line"
       },
       "pages": [
         "reading.energy.fn.measures"
@@ -8482,7 +8482,7 @@
         "NEW_AXIS": "FUNCTION_MEASURE_BAND: No folder in the station and no name in REA_01. To write: 1 of its 1 variable wait for content a ruling asks for (CBR-1 A).",
         "SPECIAL_FAMILY": "FUNCTION_MEASURE_BAND: Keyed by a computed outcome (ruling 9)."
       },
-      "notes": "CBR-1 A: a written line for each level of a measure. 75 drafts sit in the station under retired_gloss (10 traits by 2 sides by 3 bands, 5 style threads by 3 stands) and are to be revived, reviewed and gated. Not drawn today: the page shows the bar, its stand and the ask line.",
+      "notes": "CBR-1 A: a written line for each level of a measure. 75 drafts sit in the station under retired_gloss (10 traits by 2 sides by 3 bands, 5 style threads by 3 stands) and are to be revived, reviewed and gated. Not drawn today: the page shows the bar, its stand and the ask line. B32: its place in the station is candidates.function_line (the file of each function holds the key, then the bar, the band and, for a trait, the side). Every key is there and holds null, an empty place marked to write (owner Q32), and a line is written in the md twin (owner Q37). Nothing is written yet.",
       "ruling": "CBR-1 A"
     },
     {
@@ -8500,8 +8500,8 @@
       "status": "planned",
       "source": {
         "kind": "station",
-        "path": "(not in the station)",
-        "key": "to be written"
+        "path": "00_NEW_AXES/1_TO_WRITE/DAY_MEASURE_BAND/day_measure_bands.json",
+        "key": "candidates.line"
       },
       "pages": [
         "almanac.day.cond.measures"
@@ -8514,7 +8514,7 @@
         "NEW_AXIS": "DAY_MEASURE_BAND: No folder in the station and no name in REA_01. To write: 1 of its 1 variable wait for content a ruling asks for (CBR-1 A).",
         "SPECIAL_FAMILY": "DAY_MEASURE_BAND: Keyed by a computed outcome of a day (ruling 9)."
       },
-      "notes": "CBR-1 A: 30 new lines. They wait for the methods tests and the BaZi reader's check of the day rules (MMR-2 A).",
+      "notes": "CBR-1 A: 30 new lines. They wait for the methods tests and the BaZi reader's check of the day rules (MMR-2 A). B32: its place in the station is candidates.line (one key a member, then the alternate a or b). Every key is there and holds null, an empty place marked to write (owner Q32), and a line is written in the md twin (owner Q37). Nothing is written yet.",
       "ruling": "CBR-1 A"
     },
     {
@@ -8532,8 +8532,8 @@
       "status": "planned",
       "source": {
         "kind": "station",
-        "path": "(not in the station)",
-        "key": "to be written"
+        "path": "00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE_BAND/pair_measure_bands.json",
+        "key": "candidates.line"
       },
       "pages": [
         "compat.meas.measure"
@@ -8546,7 +8546,7 @@
         "NEW_AXIS": "PAIR_MEASURE_BAND: No folder in the station and no name in REA_01. To write: 1 of its 1 variable wait for content a ruling asks for (CBR-1 A).",
         "SPECIAL_FAMILY": "PAIR_MEASURE_BAND: Keyed by a computed outcome of two charts (rulings 8 and 9)."
       },
-      "notes": "CBR-1 A: 21 new lines. They wait for the methods tests and the BaZi reader's check of the pair rules (MMR-2 A).",
+      "notes": "CBR-1 A: 21 new lines. They wait for the methods tests and the BaZi reader's check of the pair rules (MMR-2 A). B32: its place in the station is candidates.line (one key a member). Every key is there and holds null, an empty place marked to write (owner Q32), and a line is written in the md twin (owner Q37). Nothing is written yet.",
       "ruling": "CBR-1 A"
     },
     {
@@ -8564,8 +8564,8 @@
       "status": "planned",
       "source": {
         "kind": "station",
-        "path": "(not in the station)",
-        "key": "to be written"
+        "path": "00_NEW_AXES/1_TO_WRITE/DOMAIN_MEASURE_BAND/domain_measure_bands.json",
+        "key": "candidates.line"
       },
       "pages": [
         "guidance.domain.open"
@@ -8578,7 +8578,7 @@
         "NEW_AXIS": "DOMAIN_MEASURE_BAND: No folder in the station and no name in REA_01. To write: 1 of its 1 variable wait for content a ruling asks for (CBR-1 A).",
         "SPECIAL_FAMILY": "DOMAIN_MEASURE_BAND: Keyed by a computed outcome (ruling 9)."
       },
-      "notes": "CBR-1 A: 9 new lines. Today the page shows a cue word built in code.",
+      "notes": "CBR-1 A: 9 new lines. Today the page shows a cue word built in code. B32: its place in the station is candidates.line (one key a member). Every key is there and holds null, an empty place marked to write (owner Q32), and a line is written in the md twin (owner Q37). Nothing is written yet.",
       "ruling": "CBR-1 A"
     },
     {
@@ -8596,8 +8596,8 @@
       "status": "planned",
       "source": {
         "kind": "station",
-        "path": "(not in the station)",
-        "key": "to be written"
+        "path": "00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json",
+        "key": "candidates.ask"
       },
       "pages": [],
       "flags": [
@@ -8608,7 +8608,7 @@
         "NEW_AXIS": "DAY_MEASURE: No folder in the station and no name in REA_01. To write: 1 of its 5 variables wait for content a ruling asks for (CBR-1 A).",
         "SPECIAL_FAMILY": "DAY_MEASURE: A measure of a day against the chart, not a standing class of the chart."
       },
-      "notes": "CBR-1 A: 5 ask lines. No slot is built on the day condition pages. It has no page until one is.",
+      "notes": "CBR-1 A: 5 ask lines. No slot is built on the day condition pages. It has no page until one is. B32: its place in the station is candidates.ask (one key a measure). Every key is there and holds null, an empty place marked to write (owner Q32), and a line is written in the md twin (owner Q37). Nothing is written yet.",
       "ruling": "CBR-1 A"
     },
     {
@@ -8626,8 +8626,8 @@
       "status": "planned",
       "source": {
         "kind": "station",
-        "path": "(not in the station)",
-        "key": "to be written"
+        "path": "00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json",
+        "key": "candidates.ask"
       },
       "pages": [],
       "flags": [
@@ -8638,7 +8638,7 @@
         "NEW_AXIS": "PAIR_MEASURE: No folder in the station and no name in REA_01. To write: 1 of its 5 variables wait for content a ruling asks for (CBR-1 A).",
         "SPECIAL_FAMILY": "PAIR_MEASURE: Its home is two charts at once."
       },
-      "notes": "CBR-1 A: 7 ask lines. No slot is built on the pair measure pages. It has no page until one is.",
+      "notes": "CBR-1 A: 7 ask lines. No slot is built on the pair measure pages. It has no page until one is. B32: its place in the station is candidates.ask (one key a measure). Every key is there and holds null, an empty place marked to write (owner Q32), and a line is written in the md twin (owner Q37). Nothing is written yet.",
       "ruling": "CBR-1 A"
     },
     {
@@ -8656,8 +8656,8 @@
       "status": "planned",
       "source": {
         "kind": "station",
-        "path": "(not in the station)",
-        "key": "to be written"
+        "path": "00_NEW_AXES/1_TO_WRITE/DOMAIN_MEASURE/domain_measures.json",
+        "key": "candidates.ask"
       },
       "pages": [
         "guidance.domain.open"
@@ -8670,7 +8670,7 @@
         "NEW_AXIS": "DOMAIN_MEASURE: No folder in the station and no name in REA_01. To write: 1 of its 2 variables wait for content a ruling asks for (CBR-1 A).",
         "SPECIAL_FAMILY": "DOMAIN_MEASURE: Read from a function body, and one member is a reading of the year in progress."
       },
-      "notes": "CBR-1 A: 3 ask lines.",
+      "notes": "CBR-1 A: 3 ask lines. B32: its place in the station is candidates.ask (one key a measure). Every key is there and holds null, an empty place marked to write (owner Q32), and a line is written in the md twin (owner Q37). Nothing is written yet.",
       "ruling": "CBR-1 A"
     },
     {
@@ -8689,7 +8689,7 @@
       "source": {
         "kind": "station",
         "path": "TEMPLATED/tpl_almanac.json",
-        "key": "to be written (60 new units)"
+        "key": "candidates.month_line"
       },
       "pages": [
         "almanac.month.lands.domains"
@@ -8702,7 +8702,7 @@
         "NEW_AXIS": "GOD_DOMAIN_PERIOD_SIDE: No folder of its own in the station and no name in REA_01: its content is held today inside the folder GOD (ruling 55). To write: 1 of its 3 variables wait for content a ruling asks for (CBR-2 A).",
         "SPECIAL_FAMILY": "GOD_DOMAIN_PERIOD_SIDE: One of its parts is computed for the period (PERIOD_SIDE)."
       },
-      "notes": "CBR-2 A: the fuller line for a part of life in a month, 10 gods by their 3 parts of life by 2 sides. The slot exists on the month page and shows the short pair (tpl_almanac · GOD · favours) today.",
+      "notes": "CBR-2 A: the fuller line for a part of life in a month, 10 gods by their 3 parts of life by 2 sides. The slot exists on the month page and shows the short pair (tpl_almanac · GOD · favours) today. B32: its place in the station is candidates.month_line (beside units, by god, part of life and side). Every key is there and holds null, an empty place marked to write (owner Q32), and a line is written in the md twin (owner Q37). Nothing is written yet.",
       "ruling": "CBR-2 A"
     },
     {
@@ -8721,14 +8721,14 @@
       "source": {
         "kind": "station",
         "path": "ELEMENT_GOD/*.json",
-        "key": "candidates.edge (a new key, to be written)"
+        "key": "candidates.edge_latent"
       },
       "pages": [
         "reading.energy.fn.where"
       ],
       "flags": [],
       "flag_note": {},
-      "notes": "CBR-3 A: 50 leads. Today the edge block is held back for such an energy.",
+      "notes": "CBR-3 A: 50 leads. Today the edge block is held back for such an energy. B32: its place in the station is candidates.edge_latent (the file of each member holds the key). Every key is there and holds null, an empty place marked to write (owner Q32), and a line is written in the md twin (owner Q37). Nothing is written yet.",
       "ruling": "CBR-3 A"
     },
     {
@@ -8747,7 +8747,7 @@
       "source": {
         "kind": "station",
         "path": "TEMPLATED/tpl_almanac.json",
-        "key": "to be written"
+        "key": "candidates.day_portrait"
       },
       "pages": [
         "almanac.day.sits.open"
@@ -8760,7 +8760,7 @@
         "NEW_AXIS": "FAMILY_ENERGY_STATE: No folder in the station and no name in REA_01. To write: 2 of its 12 variables wait for content a ruling asks for (UX7 A).",
         "SPECIAL_FAMILY": "FAMILY_ENERGY_STATE: Keyed by a computed state of a period (ENERGY_STATE)."
       },
-      "notes": "UX7 A: a Free portrait of two personal paragraphs. Ruling 30: the grain is the period's energy by its function and its state, 17 cells, two paragraphs each, after the year's Free portrait (feel and makeup). It is the director's proposal and is listed with the judgement calls for the owner.",
+      "notes": "UX7 A: a Free portrait of two personal paragraphs. Ruling 30: the grain is the period's energy by its function and its state, 17 cells, two paragraphs each, after the year's Free portrait (feel and makeup). It is the director's proposal and is listed with the judgement calls for the owner. B32: its place in the station is candidates.day_portrait (beside units, by function and state, a list of the two paragraphs). Every key is there and holds null, an empty place marked to write (owner Q32), and a line is written in the md twin (owner Q37). Nothing is written yet.",
       "ruling": "UX7 A"
     },
     {
@@ -8779,7 +8779,7 @@
       "source": {
         "kind": "station",
         "path": "TEMPLATED/tpl_almanac.json",
-        "key": "to be written"
+        "key": "candidates.month_portrait"
       },
       "pages": [
         "almanac.month.sits.open"
@@ -8792,7 +8792,7 @@
         "NEW_AXIS": "FAMILY_ENERGY_STATE: No folder in the station and no name in REA_01. To write: 2 of its 12 variables wait for content a ruling asks for (UX7 A).",
         "SPECIAL_FAMILY": "FAMILY_ENERGY_STATE: Keyed by a computed state of a period (ENERGY_STATE)."
       },
-      "notes": "UX7 A: a Free portrait of two personal paragraphs. Ruling 30: the grain is the period's energy by its function and its state, 17 cells, two paragraphs each, after the year's Free portrait (feel and makeup). It is the director's proposal and is listed with the judgement calls for the owner.",
+      "notes": "UX7 A: a Free portrait of two personal paragraphs. Ruling 30: the grain is the period's energy by its function and its state, 17 cells, two paragraphs each, after the year's Free portrait (feel and makeup). It is the director's proposal and is listed with the judgement calls for the owner. B32: its place in the station is candidates.month_portrait (beside units, by function and state, a list of the two paragraphs). Every key is there and holds null, an empty place marked to write (owner Q32), and a line is written in the md twin (owner Q37). Nothing is written yet.",
       "ruling": "UX7 A"
     },
     {

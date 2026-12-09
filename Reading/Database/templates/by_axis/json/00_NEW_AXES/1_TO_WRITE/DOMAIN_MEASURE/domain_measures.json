@@ -10,7 +10,13 @@
     "ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/BACKLOG.md (Q32, Q34)"
   ],
   "status_note": "PLANNED · no words yet, never shown",
-  "candidates": {},
+  "candidates": {
+    "ask": {
+      "weight": null,
+      "year": null,
+      "effort": null
+    }
+  },
   "__to_write": {
     "note": "Empty marked slots (owner Q32, 7 December 2026): one row for each unit the data variable map counts that this station file does not hold yet, in the shape of an empty slot of the map's placeholder template. Never shown to a reader: no generator, no content file and no screen reads this area. To write one, put the line in candidates where its variable lives, then take the row away. Year lines carry the sign due next only (owner Q36): the other signs are not due yet, as the map's templates say.",
     "slots": [
@@ -18,6 +24,7 @@
         "variable": "MEASURES.domain_ask",
         "slot": "weight",
         "member": "weight",
+        "key": "candidates.ask.weight",
         "state": "empty",
         "value": ""
       },
@@ -25,6 +32,7 @@
         "variable": "MEASURES.domain_ask",
         "slot": "year",
         "member": "year",
+        "key": "candidates.ask.year",
         "state": "empty",
         "value": ""
       },
@@ -32,9 +40,20 @@
         "variable": "MEASURES.domain_ask",
         "slot": "effort",
         "member": "effort",
+        "key": "candidates.ask.effort",
         "state": "empty",
         "value": ""
       }
     ]
-  }
+  },
+  "$provenance": [
+    {
+      "field": "ask",
+      "variable": "MEASURES.domain_ask",
+      "date": "2026-12-09",
+      "ruling": "owner Q32 and Q37 (7 December 2026): every archetype with no words yet has an empty entry marked to write, and the reading words are edited in the md twin. B32: each row marked to write has a station key of its own.",
+      "batch": "B32",
+      "note": "An empty place, not content: every leaf under this key holds null, and each is named by the `key` of its row under __to_write. No word was written, copied or generated. A line typed into its row of the md twin and synced lands at the key (tools/sync-md-to-station.mjs)."
+    }
+  ]
 }

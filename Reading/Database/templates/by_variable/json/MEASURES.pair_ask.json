@@ -18,8 +18,8 @@
     "ruling": "CBR-1 A",
     "source": {
       "kind": "station",
-      "path": "(not in the station)",
-      "key": "to be written"
+      "path": "00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json",
+      "key": "candidates.ask"
     },
     "flags": [
       "NEW_AXIS",
@@ -29,7 +29,7 @@
       "NEW_AXIS": "PAIR_MEASURE: No folder in the station and no name in REA_01. To write: 1 of its 5 variables wait for content a ruling asks for (CBR-1 A).",
       "SPECIAL_FAMILY": "PAIR_MEASURE: Its home is two charts at once."
     },
-    "notes": "CBR-1 A: 7 ask lines. No slot is built on the pair measure pages. It has no page until one is.",
+    "notes": "CBR-1 A: 7 ask lines. No slot is built on the pair measure pages. It has no page until one is. B32: its place in the station is candidates.ask (one key a measure). Every key is there and holds null, an empty place marked to write (owner Q32), and a line is written in the md twin (owner Q37). Nothing is written yet.",
     "pages": [],
     "new_since_beta1": true
   },
