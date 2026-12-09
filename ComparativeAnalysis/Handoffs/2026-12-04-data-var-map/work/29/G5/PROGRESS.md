@@ -104,3 +104,4 @@ RESUME: if the walk is cut: setsid nohup bash scratchpad/G5/walk/run_both.sh > /
   (ctl_w1_live.out.txt, 88): the same boxes in both, no one-word box repeated; two looked at (next.png, dm.png):
   raster noise over unchanged lines. Disk at 200 MB: B_live/shots deleted after the read (the outputs kept).
 - 18:57 UTC disk: deleted dist_g5_live (rebuild from 9cd19836 later, check tree sha1 21cada89...) and dist_planted_live; run_planted.sh stopped. After the dev walk: delete B_dev shots after reading, rebuild the two dists, then run_planted.sh.
+- 19:55 UTC B_dev walked: text 2,616 of 2,616 the same. Dists rebuilt (live tree sha1 21cada89, the walked bytes) and planted. run_rest.sh: planted pair, rewalk of app-draw dev (the upgrade modal heading box). RESUME: setsid nohup bash scratchpad/G5/walk/run_rest.sh &
