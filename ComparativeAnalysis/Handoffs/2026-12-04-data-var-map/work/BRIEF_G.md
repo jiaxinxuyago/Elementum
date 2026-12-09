@@ -33,3 +33,6 @@ For every variable of its small batches, the app stops reading a copy and reads 
 - Keep `PROGRESS.md` in your notes folder often (Bash heredocs): the container restarts. Say in it how every long script is resumed.
 - Minor notes (wording of a message, a tidy-up, something outside your files): do not mend them. Append one line each to `work/CLEANUP.md` (file, line, what). Must-fix faults in your own batch you mend.
 - Freeze as local commits, one per small batch where it makes sense. Do not push, do not deploy. Report in under 250 words: variables switched, files changed, locks taken off, the proof numbers, bundle sizes, and anything that did not fit.
+
+## Wave 1 note (G1, G2, G3)
+L0 is not on main yet: its three commits end at `29903c08` (worktree `scratchpad/wt23b`, on main `8f806eee`), its own proof is running and its check follows. Build your worktree from `29903c08`. When L0 lands on main (possibly with small mends) the director will tell you to rebase. `work/23/SUMMARY.md` may not exist yet: read the header of `Elementum_App/tools/qa-words-same.mjs` and the last part of `work/23/PROGRESS.md` for the proof tool's usage, its safe parallelism and how its runs are resumed. Do not touch `scratchpad/wt23b`, `scratchpad/L0`, `scratchpad/L0b` or `work/23/baseline/`.
