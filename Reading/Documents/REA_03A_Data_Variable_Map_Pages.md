@@ -2,7 +2,7 @@
 
 > **A generated companion of [REA_03](REA_03_Reading_Generation_Schema.md), the data variable map.** This file is written whole by `Elementum_App/tools/build-data-var-map.mjs` from `Reading/Database/datamap/pages.json`. Never edit it: change the source and run the tool. REA_03 holds the law, the flags, the totals, the axis catalogue, the variables, the obsolete list and the index of these pages (M5). The pages are a file of their own so that each document stays small enough for github.com to render.
 
-<!-- Made from Reading/Database/datamap/ (source hash 8ab306865531). -->
+<!-- Made from Reading/Database/datamap/ (source hash 14cba0759b9b). -->
 
 139 pages and 1,077 fields, by area, then in the order of the source. A page id names a page template, not a numbered page: a reading whose page count changes with the chart is one template for each kind of page.
 

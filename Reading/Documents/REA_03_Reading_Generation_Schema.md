@@ -1,7 +1,7 @@
 # REA_03 · Reading Generation Schema: the data variable map
 
 <!-- GENERATED:datamap:headline START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 8ab306865531). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 14cba0759b9b). Do not edit between the marks. -->
 
 - **Axes:** 133, of which 122 live and 11 obsolete. Each has its count, basis and proof in [M3](#m3).
 - **Variables:** 359 on 139 pages and 1,077 fields. By type: reading text 138, vocabulary 84, sentence patterns 68, teaser text 3, icons 10, pictures 13, metrics 26, derived facts 17.
@@ -88,7 +88,7 @@ Everything between two marks is written by `Elementum_App/tools/build-data-var-m
 ## M1 · Flags for the owner
 
 <!-- GENERATED:datamap:flags START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 8ab306865531). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 14cba0759b9b). Do not edit between the marks. -->
 
 The map holds 133 axes, 359 variables, 139 pages and 1,077 fields. 25 axes are new: 11 have content still to write and 14 are parts or sets of outcomes. Every written axis now has a name and a home in REA_01. 76 classes that were new on 2026-12-04 are named there since 2026-12-05, in the table under the taxonomy. 223 fields home to a special family (67 axes, 116 variables). The totals of every flag, each in its unit, are in M2 under "Flags, counted".
 
@@ -473,7 +473,7 @@ One entry a family: the pages, and on each page the fields that draw it.
 ## M2 · Totals
 
 <!-- GENERATED:datamap:totals START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 8ab306865531). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 14cba0759b9b). Do not edit between the marks. -->
 
 | What | Count | Split |
 |---|---|---|
@@ -559,7 +559,7 @@ One unit for each number, and the same numbers in this document, in the workbook
 ## M3 · The axis family catalogue (was §1)
 
 <!-- GENERATED:datamap:axes START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 8ab306865531). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 14cba0759b9b). Do not edit between the marks. -->
 
 133 axes: 122 live and 11 obsolete. An axis family is a class of archetypes: the smallest set of chart facts a field's content differs by. Its count is the number of variants that must exist. A compound is shown with `·` between its parts, and its id joins them with `_`.
 
@@ -1039,7 +1039,7 @@ In taxonomy order. A class of up to thirty members is listed whole. A larger cla
 ## M4 · The variables (was §3 to §6)
 
 <!-- GENERATED:datamap:variables START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 8ab306865531). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 14cba0759b9b). Do not edit between the marks. -->
 
 359 variables: one table a type, sorted by axis in the order of the catalogue. Dormant variables have a table of their own at the end, and 14 keys that hold no content follow them.
 
@@ -1215,7 +1215,7 @@ A short written label that changes with an axis: a name, a keyword, a term.
 | `CONDITION.term` | Condition name | `CONDITION × 3` | 3 of 3 | live | station · CONDITION/\*.json · candidates.term | AXIS_CHANGED |
 | `CONDITION.fold_verdict` | Condition fold label | `CONDITION × 3` | 3 of 3 | live | station · CONDITION/\*.json · candidates.fold_verdict | AXIS_CHANGED |
 | `REMEDY.term` | Remedy name (Channel, Refill) | `REMEDY × 2` | 2 of 2 | live | station · CONDITION/{channel,refill}.json · candidates.term | AXIS_CHANGED |
-| `code.MergedViews.pillOf` | Role word of an energy (Grow, Release, Keep), alone and on a button | `POLE × 3` | 6 of 6 (2 forms) | live | station · 00_NAMED/POLE/poles.json · candidates.pill (and 48 more homes, listed below) |   |
+| `code.MergedViews.pillOf` | Role word of an energy (Grow, Release, Keep), alone and on a button | `POLE × 3` | 6 of 6 (2 forms) | live | station · 00_NAMED/POLE/poles.json · candidates.pill (and 52 more homes, listed below) |   |
 | `POSITION.slot_zh` | Seat in Chinese (年干 and the like) | `POSITION × 7` | 70 of 70 (10 forms by GOD) | live | station · POSITION/\*.json · candidates.slot_zh (and 2 more homes, listed below) |   |
 | `tpl_year · title.land` | Title of a landing section | `GATE × 4` | 4 of 4 | live | station · TEMPLATED/tpl_year.json · candidates.units["title.land.day"] and its family |   |
 | `code.positions.GATES` | Words of a gate: its name, the name of its chapter, its part of life and its ages, in every spelling the app prints | `GATE × 4` | 40 of 40 (10 forms) | live | station · 00_NAMED/GATE/gates.json · candidates.gate (and 18 more homes, listed below) |   |
@@ -1521,7 +1521,7 @@ The map holds one variable for one set of words, whatever the number of copies (
 | `code.facesContent.PERSONA_READING` | station · GOD/\*.json · candidates.persona_reading | content/reading/facesContent.js:73 PERSONA_READING (The app reads this code copy until its B26 batch switches the screen.) |
 | `code.archetypeSource.STEM_CARD_DATA.elementIntro` | station · STEM/\*.json · candidates.element_intro | content/archetypeSource.js:37 STEM_CARD_DATA[].identity.elementIntro (sent to the Mentor by components/dashboard/consultantPayload.js:148. The station's older copy in \_\_ore.elementIntro stays. The app reads this code copy until its B26 batch switches the screen.) |
 | `code.k2.K2_FUNCTIONS` | station · FAMILY/\*.json · candidates.function_label | content/k2.js:33 K2_FUNCTIONS[].label (The app reads this code copy until its B26 batch switches the screen.). engine/almanac/index.js:37 FN_OF_FAMILY (what the Almanac reads) |
-| `code.MergedViews.pillOf` | station · 00_NAMED/POLE/poles.json · candidates.pill | components/journey/MergedViews.jsx:227 pillOf (word and button. The app reads this code copy until its B26 batch switches the screen.). components/journey/WheelMotion.jsx:69 VERB (word, the same three words for the wheel). components/journey/BlueprintFigures.jsx:161 (word: Grow). components/journey/BlueprintFigures.jsx:162 (word: Release). components/journey/ChaptersViews.jsx:253 (word: Grow). components/journey/EnergyJourney.jsx:39 (word: Keep, Release, Grow). components/journey/EnergyJourney.jsx:44 (word: Release, Grow, Keep. button: Release it, Grow it). components/journey/EnergyJourney.jsx:325 (word: Release, Grow). components/journey/EnergyJourney.jsx:380 (word: Release, Grow). components/journey/JourneyStage.jsx:518 (word: Release). components/journey/JourneyStage.jsx:519 (word: Grow). components/journey/JourneyStage.jsx:977 (word: Grow). components/journey/JourneyStage.jsx:978 (word: Release). components/journey/JourneyStage.jsx:1278 (word: Release). components/journey/JourneyStage.jsx:1280 (word: Grow). components/journey/JourneyStage.jsx:1846 (word: Release). components/journey/JourneyStage.jsx:1847 (word: Grow). components/journey/JourneyStage.jsx:1851 (word: Keep). components/journey/JourneyStage.jsx:1900 (word: Grow). components/journey/JourneyStage.jsx:1914 (word: Release). components/journey/MergedViews.jsx:228 (word: Grow, Keep. button: Grow it). components/journey/MergedViews.jsx:331 (word: Release). components/journey/MergedViews.jsx:333 (word: Grow). components/journey/MergedViews.jsx:470 (word: Grow). components/journey/MergedViews.jsx:471 (word: Release). components/journey/MergedViews.jsx:532 (word: Release, Grow, Keep). components/journey/MergedViews.jsx:534 (word: Keep). components/journey/MergedViews.jsx:535 (word: Release, Grow). components/journey/RunSequence.jsx:282 (word: Grow). components/journey/RunSequence.jsx:295 (word: Release). components/journey/V5Views.jsx:96 (word: Keep). components/journey/V5Views.jsx:99 (word: Release). components/journey/V5Views.jsx:100 (word: Grow). components/journey/V5Views.jsx:121 (button: Release it, Grow it). components/journey/V5Views.jsx:131 (word: Release). components/journey/V5Views.jsx:132 (word: Grow). components/journey/WheelMotion.jsx:183 (word: Release). components/journey/WheelMotion.jsx:185 (word: Keep). components/journey/WheelMotion.jsx:186 (word: Grow). components/journey/journeyData.js:280 (word: Grow). components/journey/journeyData.js:281 (word: Release). components/journey/journeyData.js:510 (word: Release). components/journey/journeyData.js:511 (word: Grow). components/journey/journeyData.js:512 (word: Grow). components/reading/ReadingDayMasterCard.jsx:27 (word: Release). components/reading/ReadingDayMasterCard.jsx:28 (word: Grow). components/reading/ReadingDayMasterCard.jsx:140 (word: Grow). components/reading/ReadingDayMasterCard.jsx:141 (word: Release) |
+| `code.MergedViews.pillOf` | station · 00_NAMED/POLE/poles.json · candidates.pill | components/journey/MergedViews.jsx:227 pillOf (word and button. The app reads this code copy until its B26 batch switches the screen.). components/journey/WheelMotion.jsx:69 VERB (word, the same three words for the wheel). components/journey/BlueprintFigures.jsx:161 (word: Grow). components/journey/BlueprintFigures.jsx:162 (word: Release). components/journey/ChaptersViews.jsx:253 (word: Grow). components/journey/EnergyJourney.jsx:39 (word: Keep, Release, Grow). components/journey/EnergyJourney.jsx:44 (word: Release, Grow, Keep. button: Release it, Grow it). components/journey/EnergyJourney.jsx:325 (word: Release, Grow). components/journey/EnergyJourney.jsx:380 (word: Release, Grow). components/journey/JourneyStage.jsx:518 (word: Release). components/journey/JourneyStage.jsx:519 (word: Grow). components/journey/JourneyStage.jsx:977 (word: Grow). components/journey/JourneyStage.jsx:978 (word: Release). components/journey/JourneyStage.jsx:1278 (word: Release). components/journey/JourneyStage.jsx:1280 (word: Grow). components/journey/JourneyStage.jsx:1846 (word: Release). components/journey/JourneyStage.jsx:1847 (word: Grow). components/journey/JourneyStage.jsx:1851 (word: Keep). components/journey/JourneyStage.jsx:1900 (word: Grow). components/journey/JourneyStage.jsx:1914 (word: Release). components/journey/MergedViews.jsx:228 (word: Grow, Keep. button: Grow it). components/journey/MergedViews.jsx:331 (word: Release). components/journey/MergedViews.jsx:333 (word: Grow). components/journey/MergedViews.jsx:470 (word: Grow). components/journey/MergedViews.jsx:471 (word: Release). components/journey/MergedViews.jsx:532 (word: Release, Grow, Keep). components/journey/MergedViews.jsx:534 (word: Keep). components/journey/MergedViews.jsx:535 (word: Release, Grow). components/journey/RunSequence.jsx:282 (word: Grow). components/journey/RunSequence.jsx:295 (word: Release). components/journey/V5Views.jsx:96 (word: Keep). components/journey/V5Views.jsx:99 (word: Release). components/journey/V5Views.jsx:100 (word: Grow). components/journey/V5Views.jsx:121 (button: Release it, Grow it). components/journey/V5Views.jsx:131 (word: Release). components/journey/V5Views.jsx:132 (word: Grow). components/journey/WheelMotion.jsx:183 (word: Release). components/journey/WheelMotion.jsx:185 (word: Keep). components/journey/WheelMotion.jsx:186 (word: Grow). components/journey/journeyData.js:280 (word: Grow). components/journey/journeyData.js:281 (word: Release). components/journey/journeyData.js:510 (word: Release). components/journey/journeyData.js:511 (word: Grow). components/journey/journeyData.js:512 (word: Grow). components/journey/journeyData.js:853 (button: Release it with a full stop, the line of an energy in characterLine. The energy page prints it). components/journey/journeyData.js:854 (button: Grow it with a full stop, the line of an energy in characterLine. The energy page prints it). components/journey/journeyData.js:859 (button: Release it with a full stop, the line of an energy in characterLine. The energy page prints it). components/journey/journeyData.js:860 (button: Grow it with a full stop, the line of an energy in characterLine. The energy page prints it). components/reading/ReadingDayMasterCard.jsx:27 (word: Release). components/reading/ReadingDayMasterCard.jsx:28 (word: Grow). components/reading/ReadingDayMasterCard.jsx:140 (word: Grow). components/reading/ReadingDayMasterCard.jsx:141 (word: Release) |
 | `code.journeyData.EL_HZ` | station · ELEMENT/\*.json · candidates.han | components/journey/journeyData.js:30 EL_HZ (The app reads this code copy until its B26 batch switches the screen.). components/journey/EnergyJourney.jsx:25 HAN. components/journey/RunSequence.jsx:73 HAN |
 | `code.RunSequence.body_mind_line` | station · TEMPLATED/tpl_journey.json · candidates.body_mind_line | components/journey/RunSequence.jsx:246 (RunSequence, the Codex box: the two names in bold. The app reads this code copy until its B26 batch switches the screen.). components/journey/MergedViews.jsx:444 (RunPage, p.mg-you: the two names in bold). components/reading/ReadingDayMasterCard.jsx:121 (ConditionReading, p.cr-you: the two names in bold) |
 | `code.DomainsViews.claim` | station · TEMPLATED/tpl_domains.json · candidates.claim | components/journey/DomainsViews.jsx:72 claim (hubClaim: single, pair, even. The app reads this code copy until its B26 batch switches the screen.). components/journey/DepthViews.jsx:117 (single and pair in JSX, no full stop, the names in bold). components/journey/V5Views.jsx:164 (single and pair, no full stop). components/journey/JourneyStage.jsx:598 domains (v5Next.domains: single and pair, no full stop) |
@@ -1630,7 +1630,7 @@ These never change with the chart, so they are not variables. A page counts them
 ## M5 · The pages: index (was §9)
 
 <!-- GENERATED:datamap:pageindex START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 8ab306865531). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 14cba0759b9b). Do not edit between the marks. -->
 
 139 pages and 1,077 fields. The tables of every page, one row a field in the form `[UI Field] - [Var] - [AXIS] × [Count]`, are in the generated companion [REA_03A](REA_03A_Data_Variable_Map_Pages.md). They are a file of their own so that each document stays small enough for github.com to render. This index lists every page by area, then in the order of the source. A page id names a page template, not a numbered page: a reading whose page count changes with the chart is one template for each kind of page.
 
@@ -1783,7 +1783,7 @@ These never change with the chart, so they are not variables. A page counts them
 ## M6 · Obsolete (was §8)
 
 <!-- GENERATED:datamap:obsolete START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 8ab306865531). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 14cba0759b9b). Do not edit between the marks. -->
 
 273 rows: what the app holds and the new design does not use. Nothing here is deleted: the content stays where the row says it lives. Grouped by status. Reasons are quoted from the station as written. Nothing in this list is authored further until the owner rules on it.
 
