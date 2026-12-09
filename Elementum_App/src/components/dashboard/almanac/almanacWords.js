@@ -46,9 +46,9 @@ export const allQuiet = (hor) => frame('code.AlmanacViews.also_touched', 'all_qu
 export const voidLine = () => frame('code.AlmanacDayB1.void_line', '-');
 /** The head of the day's condition: the measure that runs highest and the one lowest, or even. */
 export const conditionHead = (top, low) => (top.level === low.level ? frame('code.AlmanacDayB1.condition_head', 'even') : frame('code.AlmanacDayB1.condition_head', 'top_low', { top: top.label, low: low.label }));
-/** The head of where a month lands: its two heaviest parts, one, or none. */
 /** What the label of the month tile says after the head. */
 export const landTail = () => frame('code.AlmanacMonthB1.landHead', 'aria_tail');
+/** The head of where a month lands: its two heaviest parts, one, or none. */
 export const landHead = (lead) => (lead.length === 2 ? frame('code.AlmanacMonthB1.landHead', 'pair', { first: domainWord(lead[0]), second: domainWord(lead[1]) }) : lead.length === 1 ? frame('code.AlmanacMonthB1.landHead', 'one', { part: domainWord(lead[0]) }) : frame('code.AlmanacMonthB1.landHead', 'none'));
 /** The Advisor lock of the year page. `year` is the year's name as it stands inside a sentence. */
 export const lockWholeYear = (year) => frame('code.AlmanacYearB2.lock_whole_year', '-', { year });
