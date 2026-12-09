@@ -1968,7 +1968,7 @@
           "flag_note": {
             "SPECIAL_FAMILY": "FAMILY_BRIDGE: One of its parts is a computed case (BRIDGE). BRIDGE: A computed case (ruling 23)."
           },
-          "note": "ladderTry(need.fn, catalyst, volume), content/ladder.js:323. Not drawn on a Balanced chart."
+          "note": "ladderTry(need.fn, catalyst, volume), content/ladder.js:90. Not drawn on a Balanced chart."
         },
         {
           "field": "Circle: plates of the Day Masters who carry the needed energy",
@@ -3684,7 +3684,7 @@
           "flag_note": {
             "SPECIAL_FAMILY": "FAMILY_BRIDGE: One of its parts is a computed case (BRIDGE). BRIDGE: A computed case (ruling 23)."
           },
-          "note": "×5 rows. ladderTry (content/ladder.js:323)."
+          "note": "×5 rows. ladderTry (content/ladder.js:90)."
         }
       ],
       "fixed": {
@@ -32272,7 +32272,7 @@
           "flag_note": {
             "SPECIAL_FAMILY": "ELEMENT_PAIR_UNORDERED: Its home is two charts at once (ruling 8)."
           },
-          "note": "r.archetype of the element pair (COMPAT_PAIR_TEXT, content/compatContent.js:3)."
+          "note": "r.archetype of the element pair (COMPAT_PAIR_TEXT, content/compatContent.js:17)."
         },
         {
           "field": "Person tile: the pair's number in the ring",
@@ -35289,7 +35289,7 @@
           "sel": "div.el-shell > div.el-frame > div~28/400",
           "flags": [],
           "flag_note": {},
-          "note": "`Welcome back, {archetype}.` The name is read from a copy of the ten names inside UpgradeModal.jsx:31 (ARCHETYPE_NAMES), kept there so the provider does not load the content file. With no chart it reads `{Element} Day Master`."
+          "note": "`Welcome back, {archetype}.` The name is read from the early slice of the content file (UpgradeModal.jsx:31 ARCHETYPE_NAMES, through src/content/readingContentEager.js), so the provider does not load the whole content file. With no chart it reads `{Element} Day Master`."
         },
         {
           "field": "Screen wash: colour of the Day Master element",

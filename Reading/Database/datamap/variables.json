@@ -10801,7 +10801,7 @@
         "AXIS_CHANGED": "FAMILY: REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces. The code keys them five ways (K2_FUNCTIONS, FAMILY_FN, RELATION_LABELS, FN_OF_FAMILY, the chartDepth FAMILY map) and every page of the new design draws them as the five functions."
       },
       "notes": "One id for the name of a function wherever a page prints it. content/k2.js K2_FUNCTIONS reads the five labels from the content file (B26 G1, 9 December 2026). The same five words also sit in journeyData.js FAMILY_FN, in engine/almanac/index.js FN_OF_FAMILY and as the keys of content/metrics.js FUNCTION_METRICS.",
-      "proof": "content/k2.js:33 K2_FUNCTIONS holds the five keys with their labels. journeyData.js:788 fnLabelFor reads the label by the pair cell's function.primary and falls back to FAMILY_FN (journeyData.js:38), which holds the same five words.",
+      "proof": "content/k2.js:69 K2_FUNCTIONS holds the five keys and reads their labels from the content file. journeyData.js:788 fnLabelFor reads the label by the pair cell's function.primary and falls back to FAMILY_FN (journeyData.js:38), which holds the same five words.",
       "proposed_by": "2P1",
       "lock_base": {
         "FAMILY/core.json · function_label": "6ccaa6415b5e",
@@ -12828,7 +12828,7 @@
       "flags": [],
       "flag_note": {},
       "notes": "Mentor context under ruling 16: sent to the model and never drawn. 30 units: three windows an element, a time and a line each. Sent to the Mentor as bestHours (components/dashboard/consultantPayload.js:106) and never drawn.",
-      "proof": "content/dailyGuidance.js:141 ELEMENT_HOURS holds three windows for each of five elements, a time and a line each. getDailyGuidance returns them as bestHours (line 174) and consultantPayload.js:106 sends bestHours to the Mentor. No page draws them.",
+      "proof": "content/dailyGuidance.js:75 ELEMENT_HOURS reads three windows for each of five elements from the content file, a time and a line each. getDailyGuidance returns them as bestHours and consultantPayload.js:106 sends bestHours to the Mentor. No page draws them.",
       "proposed_by": "2P2"
     },
     {

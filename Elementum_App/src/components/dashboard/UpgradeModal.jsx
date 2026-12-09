@@ -24,12 +24,14 @@ import { useAuth } from '../../store/authContext.jsx';
 import AuthModal, { PURCHASE_INTENT_KEY } from './AuthModal.jsx';
 import { TIER_PRICES, PAYMENT, FOUNDING_PRICE, FOUNDING_GRANTS_TIER } from '../../infra/index.js';
 import { ELEMENT_TO_PIGMENT } from '../../styles/elementPigments.js';
-import { unit } from '../../content/readingContentEager.js';
 // Stem -> archetype name (10 entries), read from the early slice of the content file (STEM.archetype_name, B26 R5,
 // 9 December 2026) so this always-mounted provider does NOT statically import the whole content file or
 // archetypeSource.js (Group E: that content stays out of the eager initial bundle and rides with the lazy
 // reading screens instead).
-export const ARCHETYPE_NAMES = Object.fromEntries(['甲', '乙', '丙', '丁', '戊', '己', '庚', '辛', '壬', '癸'].map((stem) => [stem, unit('STEM.archetype_name', stem)]));
+export const ARCHETYPE_NAMES = Object.fromEntries(
+  ['甲', '乙', '丙', '丁', '戊', '己', '庚', '辛', '壬', '癸'].map((stem) => [stem, unit('STEM.archetype_name', stem)]),
+);
+import { unit } from '../../content/readingContentEager.js';
 import { Icon } from '../shared/icons';
 import StemSeal from '../shared/StemSeal.jsx';
 import { GUIDE } from '../guidance/guideName.js'; import { DP2 } from '../../designPass.js';
