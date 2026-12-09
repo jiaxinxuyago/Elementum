@@ -71,3 +71,12 @@ RESUME: if the j1 run is cut, run `bash scratchpad/G5/ssr/run4.sh j1` again (wri
 - Next: phase 3, the resolver copies (depthResolve.js:32, chaptersResolve.js element prints and 'Body'), value proof
   with G2's dump-values/compare-values against wtW1l0.
 - 17:50 resolver copies committed. G2 values 1,439,844 leaves 0 differences (work/29/G5/values-r3.out.txt). Next: J words.
+- 18:30 J words: work/29/G5/scripts/jwords.mjs (40 words read from wtG5base by pattern into 9 station files,
+  jwords.out.txt), jrecords.py (12 new variables, 3 extended, 25 page bindings), screens read them
+  (scratchpad/G5/edits/jw_screens.py). switch-records.py: 122 code places out of source.also, 16 locks off;
+  copies-left.mjs (search of the whole src) kept 2 locks back on: ELEMENTS (CodexScreen.jsx:26, ElementalDrawScreen.jsx:25)
+  and EL_HZ (ElementalDrawScreen.jsx:24), locks-kept.py. Two more printed copies of RelationMark body found and switched
+  (EnergyJourney.jsx:189, MergedViews.jsx:395). Map steps: 1 ok, twins ok, 3 wrote 0, --check 0. Content: 8,773 units
+  (7,438 live, 1,335 dev). Content, md, lock checks 0, qa-reading-content 42 checks. Locked words 466 -> 385.
+  NOT committed yet. Static render j3 running (scratchpad/G5/ssr/j3.out.txt). RESUME: rerun run4.sh j3 if cut.
+- 18:55 J words committed d69845fb, cites mended (recount no warning). Next: gates and builds.
