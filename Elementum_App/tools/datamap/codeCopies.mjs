@@ -302,7 +302,7 @@ export function missingCopies(items, ix, root = REPO) {
       if (typeof w !== 'string') continue;
       const base = { twin: it.rel, key, variable: v.id, word: w, generator: c.generator };
       if (c.cls === 'A' && c.generator) {
-        if (!generatorOk(c.generator)) out.push({ ...base, file: c.files.map((f) => f.file).join(', '), table: '', state: 'differs', why: `node ${c.generator} --check fails: the module is not what the station gives` });
+        if (!generatorOk(c.generator)) out.push({ ...base, file: c.files.map((f) => f.file).join(', '), table: '', state: 'differs', why: `the module is not what the station gives (node ${c.generator} --check fails)` });
         continue;
       }
       const ids = [...idsOf(it.t, root), typeof steps[steps.length - 1] === 'string' && steps[0] === 'units' ? steps[steps.length - 1] : null].filter((x) => typeof x === 'string' && x);
@@ -316,4 +316,4 @@ export function missingCopies(items, ix, root = REPO) {
   }
   return out;
 }
-export const copyLine = (m) => `  ${m.file}${m.table ? ` (${m.table})` : ''}: ${m.state === 'differs' ? 'does not hold' : 'cannot verify'} the station word of ${m.variable}, by_axis/md/${m.twin} ${m.key}: "${m.word.length > 70 ? `${m.word.slice(0, 70)}…` : m.word}"${m.why ? `. ${m.why}` : ''}. ${m.generator ? `Written by node ${m.generator}.` : 'A copy typed by hand.'}`;
+export const copyLine = (m) => `  ${m.file}${m.table ? ` (${m.table})` : ''}: ${m.state === 'differs' ? 'does not hold' : 'cannot verify'} the station word of ${m.variable}, by_axis/md/${m.twin} ${m.key}: "${m.word.length > 70 ? `${m.word.slice(0, 70)}…` : m.word}"${m.why ? `. ${m.why.charAt(0).toUpperCase()}${m.why.slice(1)}` : ''}. ${m.generator ? `Written by node ${m.generator}.` : 'A copy typed by hand.'}`;

@@ -163,7 +163,7 @@ if (CHECK) {
     for (const l of words) console.log(l);
   }
   if (other.length) {
-    console.log(`✗ ${other.length} md ${other.length === 1 ? 'twin is' : 'twins are'} not what the twin tool writes from the JSON (a read-only part, or a twin missing). Run ${SYNC}: it names a read-only part changed by hand, else it writes the twins again.`);
+    console.log(`✗ ${other.length} md ${other.length === 1 ? 'twin is' : 'twins are'} not what the twin tool writes from the JSON (a read-only part, or a twin missing). Run ${SYNC}: it names a read-only part that differs (changed by hand, or by the JSON when the sync base has no row for the twin), else it writes the twins again.`);
     for (const l of other) console.log(`  ${l}`);
   }
   if (!baseOk) console.log(`✗ ${repoRel(BASE_FILE)} is not the sync base of the station of today. Run ${SYNC} (or node tools/build-template-twins.mjs).`);
@@ -382,14 +382,18 @@ if (clashes.length) {
   console.log(`  To settle one, choose the word to keep: ${SYNC} --keep md <twin> <key> writes the md word into the JSON (the JSON word goes to __ore, or the key comes back if the JSON removed it). ${SYNC} --keep json <twin> <key> keeps the JSON as it is (the md word goes to __ore, with a provenance row, and the md shows the JSON). For example: ${SYNC} --keep md ${clashes[0].it.rel} ${/^[\w.[\]]+$/.test(clashes[0].r.key) ? clashes[0].r.key : `'${clashes[0].r.key}'`}`);
 }
 if (refused.length) {
-  console.log(`✗ ${refused.length} md ${refused.length === 1 ? 'twin has' : 'twins have'} a read-only part changed by hand. Only the Words column of "Reading words (editable)" is synced, so nothing of ${refused.length === 1 ? 'this twin was' : 'these twins was'} written:`);
+  // With no row of the sync base for a twin, a read-only part that differs may be the JSON's change (a row --keep md added
+  // to __ore, a key added), not a person's: said so, never blamed on the owner (the B30 check, CLEANUP).
+  const unsure = refused.filter(({ it }) => it.cmp && it.cmp.noBase);
+  console.log(`✗ ${refused.length} md ${refused.length === 1 ? 'twin has' : 'twins have'} a read-only part ${unsure.length === refused.length ? 'that is not what the twin tool writes from the JSON' : 'changed by hand'}. Only the Words column of "Reading words (editable)" is synced, so nothing of ${refused.length === 1 ? 'this twin was' : 'these twins was'} written:`);
   for (const { it, lines } of refused) {
-    console.log(`    by_axis/md/${it.rel}`);
+    console.log(`    by_axis/md/${it.rel}${it.cmp && it.cmp.noBase ? ' (the sync base has no row for it, so the difference may come from the JSON, not from a person)' : ''}`);
     for (const l of lines.slice(0, 8)) console.log(`      ${l.line ? `line ${l.line}: ` : ''}${firstWords(l.text, 140)}`);
     if (lines.length > 8) console.log(`      and ${lines.length - 8} more lines`);
     for (const x of lockedEdits(it)) console.log(x);
   }
   console.log('  What to do: put the line back as the twin wrote it. A | inside a word is written \\|, and a line break <br>, so that the row stays one row of two cells. A row is never added or removed through the md. Or, if the typed text is not needed, run node tools/build-template-twins.mjs --restore: it keeps a copy of the twin under Reading/Database/_archive/md_restored/ and writes it again from the JSON.');
+  if (unsure.length) console.log(`  With no row of the sync base (${repoRel(BASE_FILE)}), the tool cannot tell a hand change from a change of the JSON (an __ore row written by --keep md, a key added). If nothing was typed in ${unsure.length === 1 ? 'that twin' : 'those twins'}, node tools/build-template-twins.mjs --restore writes ${unsure.length === 1 ? 'it' : 'them'} again from the JSON and keeps a copy.`);
 }
 // a word of a planned variable (B32): said plainly, each time one is written. It is kept in the station and left out of
 // the content file (tools/build-reading-content.mjs) until the variable's status in the map is live.
