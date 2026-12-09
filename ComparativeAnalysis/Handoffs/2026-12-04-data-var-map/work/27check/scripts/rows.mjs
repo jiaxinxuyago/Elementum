@@ -1,0 +1,10 @@
+// every row marked to write in every station file: its fields, its state, and what its key holds
+import fs from 'node:fs'; import path from 'node:path';
+const WT = process.argv[2]; const root = path.join(WT, 'Reading/Database/templates/by_axis/json'); const out = [];
+const toks = (k) => { const o = []; const re = /\.?([A-Za-z_$][\w$]*)|\["((?:[^"\\]|\\.)*)"\]|\[(\d+)\]/g; let m, last = 0; while ((m = re.exec(k))) { if (m.index !== last) return null; last = re.lastIndex; o.push(m[1] ?? (m[2] != null ? JSON.parse(`"${m[2]}"`) : +m[3])); } return last === k.length ? o : null; };
+const walk = (d) => { for (const e of fs.readdirSync(d, { withFileTypes: true })) { const f = path.join(d, e.name); if (e.isDirectory()) walk(f); else if (e.name.endsWith('.json') && !e.name.endsWith('.template.json')) { let doc; try { doc = JSON.parse(fs.readFileSync(f, 'utf8')); } catch { continue; } const tw = doc.__to_write; if (!tw || !Array.isArray(tw.slots)) continue;
+  for (const s of tw.slots) { const row = { file: path.relative(root, f), ...s }; if (typeof s.key === 'string') { const p = toks(s.key.replace(/^candidates\.?/, '')); row._path = p; if (p) { let o = doc.candidates; let ok = true; for (const t of p) { if (o == null || typeof o !== 'object' || !(t in o)) { ok = false; break; } o = o[t]; } row._holds = ok ? (o === null ? 'null' : typeof o === 'string' ? 'string' : typeof o) : 'MISSING'; } else row._holds = 'UNPARSED'; } out.push(row); } } } };
+walk(root); fs.writeFileSync(process.argv[3], JSON.stringify(out, null, 1));
+const c = (f) => { const m = {}; for (const r of out) { const k = f(r); m[k] = (m[k] || 0) + 1; } return m; };
+console.log('rows', out.length, 'in', new Set(out.map((r) => r.file)).size, 'files'); console.log('fields:', JSON.stringify(c((r) => Object.keys(r).filter((k) => !k.startsWith('_') && k !== 'file').join(','))));
+console.log('by variable:', JSON.stringify(c((r) => r.variable))); console.log('key holds:', JSON.stringify(c((r) => r._holds ?? 'no key'))); console.log('states:', JSON.stringify(c((r) => `${r.state || ''}|${r.not_due ? 'not_due' : ''}|${r.out_of_reach ? 'out' : ''}`)));

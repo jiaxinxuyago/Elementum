@@ -1,0 +1,15 @@
+wtB32c0 live build exit 0
+wtB32c0 dev build exit 0
+wtB32c0 status after builds: 0
+wtB32c live build exit 0
+wtB32c dev build exit 0
+wtB32c status after builds: 0
+DONE
+live: diff -rq exit 0, files 334
+live files with DevBar, data-devbar or dataVarMap: 0
+dev, chunk hashes put aside:
+files 337 and 337, differing after the hashes are put aside: 2
+assets/dataVarMap.generated-HASH.json
+sw.js
+dev map data: variables that differ 11: MEASURES.function_line, MEASURES.day_line, MEASURES.pair_line, MEASURES.domain_line, MEASURES.day_ask, MEASURES.pair_ask, MEASURES.domain_ask, tpl_almanac · GOD · month_line, ELEMENT_GOD.edge_latent, tpl_almanac · ENERGY · day_portrait, tpl_almanac · ENERGY · month_portrait
+axes same true, pages same true, totals same true

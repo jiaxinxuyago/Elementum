@@ -1,0 +1,100 @@
+second pass, stopped on 9 December 2026 at 66 of 81 cases and tiers, tool sha1 c056b297 (commit 30f4d9a1)
+c01|advisor|compat-reveal: could not replay the start
+c01|free|compat-reveal: could not replay the start
+c01|seeker|compat-reveal: could not replay the start
+c02|advisor|compat-reveal: could not replay the start
+c02|free|compat-reveal: could not replay the start
+c02|seeker|app-reading: stopped: Error: page.evaluate: Target page, context or browser has been closed
+c02|seeker|app-reading: 1 taps not tried (the cap of 120 screens)
+c02|seeker|app-daymaster: stopped: Error: page.evaluate: Target page, context or browser has been closed
+c02|seeker|app-pillars: stopped: Error: page.evaluate: Target page, context or browser has been closed
+c02|seeker|app-draw: stopped: Error: page.evaluate: Target page, context or browser has been closed
+c02|seeker|app-manual: stopped: Error: page.evaluate: Target page, context or browser has been closed
+c02|seeker|app-selfreport: stopped: Error: page.evaluate: Target page, context or browser has been closed
+c02|seeker|app-consultant: stopped: Error: page.evaluate: Target page, context or browser has been closed
+c02|seeker|app-compat: stopped: Error: page.evaluate: Target page, context or browser has been closed
+c02|seeker|app-profile: stopped: Error: page.evaluate: Target page, context or browser has been closed
+c02|seeker|chart-resonance: stopped: Error: page.evaluate: Target page, context or browser has been closed
+c02|seeker|compat-reveal: could not replay the start
+c03|advisor|compat-reveal: could not replay the start
+c03|free|compat-reveal: could not replay the start
+c03|seeker|compat-reveal: could not replay the start
+c04|advisor|compat-reveal: could not replay the start
+c04|free|compat-reveal: could not replay the start
+c04|seeker|compat-reveal: could not replay the start
+c05|advisor|compat-reveal: could not replay the start
+c05|free|compat-reveal: could not replay the start
+c05|seeker|compat-reveal: could not replay the start
+c06|advisor|compat-reveal: could not replay the start
+c06|free|compat-reveal: could not replay the start
+c06|seeker|compat-reveal: could not replay the start
+c07|advisor|compat-reveal: could not replay the start
+c07|free|compat-reveal: could not replay the start
+c07|seeker|compat-reveal: could not replay the start
+c08|advisor|reveal: 274 taps not tried (the cap of 120 screens)
+c08|advisor|app-reading: 162 taps not tried (the cap of 120 screens)
+c08|advisor|app-daymaster: 270 taps not tried (the cap of 120 screens)
+c08|advisor|compat-reveal: could not replay the start
+c08|free|reveal: 261 taps not tried (the cap of 120 screens)
+c08|free|app-reading: 162 taps not tried (the cap of 120 screens)
+c08|free|app-daymaster: 249 taps not tried (the cap of 120 screens)
+c08|free|compat-reveal: could not replay the start
+c08|seeker|reveal: 271 taps not tried (the cap of 120 screens)
+c08|seeker|app-guidance: 11 taps not tried (the cap of 120 screens)
+c08|seeker|app-reading: 188 taps not tried (the cap of 120 screens)
+c08|seeker|app-daymaster: 261 taps not tried (the cap of 120 screens)
+c08|seeker|app-draw: 11 taps not tried (the cap of 120 screens)
+c08|seeker|compat-reveal: could not replay the start
+c09|advisor|compat-reveal: could not replay the start
+c09|free|compat-reveal: could not replay the start
+c09|seeker|compat-reveal: could not replay the start
+c10|advisor|compat-reveal: could not replay the start
+c10|free|compat-reveal: could not replay the start
+c10|seeker|compat-reveal: could not replay the start
+c11|advisor|compat-reveal: could not replay the start
+c11|free|compat-reveal: could not replay the start
+c11|seeker|compat-reveal: could not replay the start
+c12|advisor|compat-reveal: could not replay the start
+c12|free|compat-reveal: could not replay the start
+c12|seeker|compat-reveal: could not replay the start
+c13|advisor|reveal: 274 taps not tried (the cap of 120 screens)
+c13|advisor|app-reading: 162 taps not tried (the cap of 120 screens)
+c13|advisor|app-daymaster: 269 taps not tried (the cap of 120 screens)
+c13|advisor|compat-reveal: could not replay the start
+c13|free|reveal: 257 taps not tried (the cap of 120 screens)
+c13|free|app-reading: 162 taps not tried (the cap of 120 screens)
+c13|free|app-daymaster: 245 taps not tried (the cap of 120 screens)
+c13|free|compat-reveal: could not replay the start
+c13|seeker|reveal: 264 taps not tried (the cap of 120 screens)
+c13|seeker|app-guidance: 1 taps not tried (the cap of 120 screens)
+c13|seeker|app-reading: 162 taps not tried (the cap of 120 screens)
+c13|seeker|app-daymaster: 252 taps not tried (the cap of 120 screens)
+c13|seeker|app-draw: 1 taps not tried (the cap of 120 screens)
+c13|seeker|compat-reveal: could not replay the start
+c14|advisor|compat-reveal: could not replay the start
+c14|free|compat-reveal: could not replay the start
+c14|seeker|compat-reveal: could not replay the start
+c15|advisor|compat-reveal: could not replay the start
+c15|free|compat-reveal: could not replay the start
+c15|seeker|compat-reveal: could not replay the start
+c16|advisor|compat-reveal: could not replay the start
+c16|free|compat-reveal: could not replay the start
+c16|seeker|compat-reveal: could not replay the start
+c17|advisor|compat-reveal: could not replay the start
+c17|free|compat-reveal: could not replay the start
+c17|seeker|compat-reveal: could not replay the start
+c18|advisor|compat-reveal: could not replay the start
+c18|free|compat-reveal: could not replay the start
+c18|seeker|compat-reveal: could not replay the start
+c19|advisor|compat-reveal: could not replay the start
+c19|free|compat-reveal: could not replay the start
+c19|seeker|compat-reveal: could not replay the start
+c20|advisor|compat-reveal: could not replay the start
+c20|free|compat-reveal: could not replay the start
+c20|seeker|compat-reveal: could not replay the start
+c21|advisor|compat-reveal: could not replay the start
+c21|free|compat-reveal: could not replay the start
+c21|seeker|compat-reveal: could not replay the start
+c22|advisor|compat-reveal: could not replay the start
+c22|free|compat-reveal: could not replay the start
+c22|seeker|compat-reveal: could not replay the start

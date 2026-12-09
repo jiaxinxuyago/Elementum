@@ -1,0 +1,82 @@
+saved 328 keys: 328 null, 0 words
+files 285 leaves 92060
+## almanac --adopt (the real handoff): exit 0 | adopted 378 units into the station from out-1.json, out-2.json, out-3.json, out-4.json, out-5.json, template.j
+TEMPLATED/tpl_almanac.json: +1523 -60 ~428 | strings not found again as a leaf: 0 (not found anywhere: 0)
+changed files 1, strings lost 0
+   the 328 keys: 328 as before, 0 changed
+## almanac default: exit 0 | push copy: 15 energy halves, 37 landing halves, 15 bodies
+changed files 0, strings lost 0
+   the 328 keys: 328 as before, 0 changed
+## almanac --check: exit 0 | almanac.js is current (384 units).
+changed files 0, strings lost 0
+   the 328 keys: 328 as before, 0 changed
+## chapters --adopt: exit 0 | wrote src/content/depthChaptersEnergy.js (607 units)
+TEMPLATED/tpl_chapters.json: +17 -0 ~2 | strings not found again as a leaf: 0 (not found anywhere: 0)
+changed files 1, strings lost 0
+   the 328 keys: 328 as before, 0 changed
+## depth --adopt: exit 0 | wrote src/content/depth.js (534 units)
+TEMPLATED/tpl_depth.json: +8 -0 ~2 | strings not found again as a leaf: 0 (not found anywhere: 0)
+changed files 1, strings lost 0
+   the 328 keys: 328 as before, 0 changed
+## stars --adopt: exit 0 | wrote src/content/depthStars.js (287 units)
+TEMPLATED/tpl_stars.json: +17 -0 ~2 | strings not found again as a leaf: 0 (not found anywhere: 0)
+changed files 1, strings lost 0
+   the 328 keys: 328 as before, 0 changed
+## year --adopt: exit 0 | adopted 0 new or changed units into the station from 2026-12-02_fire-goat_free.json, 2026-12-02_fire-horse_fre
+changed files 0, strings lost 0
+   the 328 keys: 328 as before, 0 changed
+## chapters default: exit 0 | wrote src/content/depthChaptersEnergy.js (607 units)
+changed files 0, strings lost 0
+   the 328 keys: 328 as before, 0 changed
+## chapters --check: exit 0 | depthChaptersEnergy.js in sync (607 units)
+changed files 0, strings lost 0
+   the 328 keys: 328 as before, 0 changed
+## depth default: exit 0 | wrote src/content/depth.js (534 units)
+changed files 0, strings lost 0
+   the 328 keys: 328 as before, 0 changed
+## depth --check: exit 0 | depth.js in sync (534 units)
+changed files 0, strings lost 0
+   the 328 keys: 328 as before, 0 changed
+## stars default: exit 0 | wrote src/content/depthStars.js (287 units)
+changed files 0, strings lost 0
+   the 328 keys: 328 as before, 0 changed
+## stars --check: exit 0 | depthStars.js in sync (287 units)
+changed files 0, strings lost 0
+   the 328 keys: 328 as before, 0 changed
+## domains default: exit 0 | wrote domains.js (70 seats, 10 gods, 9 pairs)
+changed files 0, strings lost 0
+   the 328 keys: 328 as before, 0 changed
+## domains --check: exit 0 | domains.js in sync (70 seats, 10 gods, 9 pairs)
+changed files 0, strings lost 0
+   the 328 keys: 328 as before, 0 changed
+## year default: exit 0 | transcribed 1225 units from the station into src/content/year.js
+changed files 0, strings lost 0
+   the 328 keys: 328 as before, 0 changed
+## year --check: exit 0 | year.js is current (1225 units).
+changed files 0, strings lost 0
+   the 328 keys: 328 as before, 0 changed
+## dm-pools default: exit 0 | dmPools.js written (10 stems).
+changed files 0, strings lost 0
+   the 328 keys: 328 as before, 0 changed
+## push-copy: exit 0 | push copy: 15 energy halves, 37 landing halves, 15 bodies
+changed files 0, strings lost 0
+   the 328 keys: 328 as before, 0 changed
+## export check: exit 0 | ✓ station ↔ live code: every code-mapped field in sync across 248 files (station-only fields not compared 
+changed files 0, strings lost 0
+   the 328 keys: 328 as before, 0 changed
+## twin tool: exit 0 | ✓ 359 placeholder templates, one for each variable, in the folder of its axis under /tmp/claude-0/-home-user
+changed files 0, strings lost 0
+   the 328 keys: 328 as before, 0 changed
+## map tool: exit 0 |   documents: REA_03_Reading_Generation_Schema.md 420 KB, REA_01_Archetype_System.md 34 KB, REA_03A_Data_Variab
+changed files 0, strings lost 0
+   the 328 keys: 328 as before, 0 changed
+## content tool: exit 0 | wrote Elementum_App/src/content/reading-content.json (8710 units of 282 variables, 1.70 MB; 0 units with no me
+changed files 0, strings lost 0
+   the 328 keys: 328 as before, 0 changed
+## md sync, no edit: exit 0 | 0 words written and 0 rows marked to write filled, in 0 station files.
+changed files 0, strings lost 0
+   the 328 keys: 328 as before, 0 changed
+## lockBase --check: exit 0 | Every locked word is as moved from code (1100 words).
+changed files 0, strings lost 0
+   the 328 keys: 328 as before, 0 changed
+tree against the copy: 0 files differ

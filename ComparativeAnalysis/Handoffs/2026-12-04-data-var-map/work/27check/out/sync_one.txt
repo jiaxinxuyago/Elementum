@@ -1,0 +1,11 @@
+wrote by_axis/json/ELEMENT_GOD/土_七杀.json edge_latent (ELEMENT_GOD.edge_latent, the row marked to write 土_七杀): "Checker line 075, typed in the md.". The row leaves __to_write.
+! 1 word belongs to a planned variable. It is kept in the station and its md twin, and left out of the content file: no screen draws a planned variable, so the app does not show it yet. It reaches the app when the status of the variable in the map (Reading/Database/datamap/variables.json) becomes li
+
+
+
+
+
+wrote Elementum_App/src/content/reading-content.json (8710 units of 282 variables, 1.70 MB, 1 written line of planned variables left out; 0 units with no member, 0 addressed by their slot name)
+
+1 row marked to write filled, counted in datamap/variables.json.
+0 words written and 1 row marked to write filled, in 1 station file.

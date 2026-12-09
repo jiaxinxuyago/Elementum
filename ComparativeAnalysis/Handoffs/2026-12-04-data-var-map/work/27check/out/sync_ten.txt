@@ -1,0 +1,20 @@
+wrote by_axis/json/FUNCTION_METRICS/Expression.json function_line.creativity.low.release (MEASURES.function_line, the row marked to write Expression.creativity.low.release): "Checker line 162, typed in the md.". The row leaves __to_write.
+wrote by_axis/json/TEMPLATED/tpl_almanac.json month_line["正财"].Career.helping (tpl_almanac · GOD · month_line, the row marked to write 正财.Career.helping): "Checker line 230, typed in the md.". The row leaves __to_write.
+wrote by_axis/json/TEMPLATED/tpl_almanac.json day_portrait.expression.heavy[1] (tpl_almanac · ENERGY · day_portrait, the row marked to write expression.heavy · part 2): "Checker line 277, typed in the md.". The row leaves __to_write.
+wrote by_axis/json/TEMPLATED/tpl_almanac.json month_portrait.expression.heavy[1] (tpl_almanac · ENERGY · month_portrait, the row marked to write expression.heavy · part 2): "Checker line 311, typed in the md.". The row leaves __to_write.
+wrote by_axis/json/00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json ask.stamina (MEASURES.day_ask, the row marked to write stamina): "Checker line 002, typed in the md.". The row leaves __to_write.
+wrote by_axis/json/00_NEW_AXES/1_TO_WRITE/DAY_MEASURE_BAND/day_measure_bands.json line["stamina=Stamina_mid"].b (MEASURES.day_line, the row marked to write stamina=Stamina_mid · b): "Checker line 020, typed in the md.". The row leaves __to_write.
+wrote by_axis/json/00_NEW_AXES/1_TO_WRITE/DOMAIN_MEASURE/domain_measures.json ask.year (MEASURES.domain_ask, the row marked to write year): "Checker line 036, typed in the md.". The row leaves __to_write.
+wrote by_axis/json/00_NEW_AXES/1_TO_WRITE/DOMAIN_MEASURE_BAND/domain_measure_bands.json line["year=This year_mid"] (MEASURES.domain_line, the row marked to write year=This year_mid): "Checker line 042, typed in the md.". The row leaves __to_write.
+wrote by_axis/json/00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json ask.growth (MEASURES.pair_ask, the row marked to write growth): "Checker line 050, typed in the md.". The row leaves __to_write.
+wrote by_axis/json/00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE_BAND/pair_measure_bands.json line["growth=Growth_mid"] (MEASURES.pair_line, the row marked to write growth=Growth_mid): "Checker line 064, typed in the md.". The row leaves __to_write.
+! 10 words belong to a planned variable. They are kept in the station and their md twin, and left out of the content file: no screen draws a planned variable, so the app does not show them yet. They reach the app when the status of the variable in the map (Reading/Database/datamap/variables.json) be
+
+
+
+
+
+wrote Elementum_App/src/content/reading-content.json (8710 units of 282 variables, 1.70 MB, 11 written lines of planned variables left out; 0 units with no member, 0 addressed by their slot name)
+
+10 rows marked to write filled, counted in datamap/variables.json.
+0 words written and 10 rows marked to write filled, in 8 station files.

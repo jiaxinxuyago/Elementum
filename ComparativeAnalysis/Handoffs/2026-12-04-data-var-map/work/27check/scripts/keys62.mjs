@@ -1,0 +1,6 @@
+// the B32 keys of the 62 station files (every key a row of the head named): save, or compare with a save
+import fs from 'node:fs'; import path from 'node:path';
+const [,, mode, WT, rowsFile, saveFile] = process.argv; const root = path.join(WT, 'Reading/Database/templates/by_axis/json'); const rows = JSON.parse(fs.readFileSync(rowsFile)).filter((r) => r.key);
+const now = {}; for (const r of rows) { const doc = JSON.parse(fs.readFileSync(path.join(root, r.file), 'utf8')); let o = doc.candidates; let ok = true; for (const t of r._path) { if (o == null || typeof o !== 'object' || !(t in o)) { ok = false; break; } o = o[t]; } now[`${r.file} · ${r.key}`] = ok ? o : '<<KEY GONE>>'; }
+if (mode === 'save') { fs.writeFileSync(saveFile, JSON.stringify(now)); const v = Object.values(now); console.log(`saved ${v.length} keys: ${v.filter((x) => x === null).length} null, ${v.filter((x) => typeof x === 'string' && x !== '<<KEY GONE>>').length} words`); }
+else { const was = JSON.parse(fs.readFileSync(saveFile)); const diff = Object.keys(was).filter((k) => JSON.stringify(was[k]) !== JSON.stringify(now[k])); console.log(`   the 328 keys: ${Object.keys(was).length - diff.length} as before, ${diff.length} changed${diff.length ? ': ' + diff.slice(0, 3).map((k) => `${k} ${JSON.stringify(was[k])?.slice(0, 30)} -> ${JSON.stringify(now[k])?.slice(0, 30)}`).join(' ; ') : ''}`); }

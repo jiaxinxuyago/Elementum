@@ -1,0 +1,183 @@
+## status "plannd" (a slip) on a live variable
+   map: exit 1
+      | The data variable map failed 1 check in 1 kind:
+      | variable status: 1
+      | code.CompatB1.TIE: plannd
+   content: exit 1
+      | ✗ build-reading-content: The data variable map failed 1 check in 1 kind:
+      | variable status: 1
+      | code.CompatB1.TIE: plannd
+   content --check: exit 1
+      | ✗ build-reading-content: The data variable map failed 1 check in 1 kind:
+      | variable status: 1
+      | code.CompatB1.TIE: plannd
+   after: station JSON files changed 0 | content file unchanged | 
+## status "Planned" with a capital on a live variable
+   map: exit 1
+      | The data variable map failed 1 check in 1 kind:
+      | variable status: 1
+      | code.CompatB1.TIE: Planned
+   content --check: exit 1
+      | ✗ build-reading-content: The data variable map failed 1 check in 1 kind:
+      | variable status: 1
+      | code.CompatB1.TIE: Planned
+   after: station JSON files changed 0 | content file unchanged | 
+## status planned put on a live, written variable (10 units in the content file)
+   map: exit 0
+   map --check: exit 0
+      | 811 generated files agree with the source. Writers: docs 3, xlsx 1, dev 1, station 1412
+   content --check: exit 1
+      | ✗ Elementum_App/src/content/reading-content.json is not what the station gives today: 10 units drift. Never edit it by hand: run node tools/build-reading-content.mjs
+      | in the file, not in the station: code.CompatB1.TIE > same > said > -: the file has "You match"
+      | in the file, not in the station: code.CompatB1.TIE > same > sign > -: the file has "比"
+      | in the file, not in the station: code.CompatB1.TIE > they-control > said > -: the file has "They shape you"
+   sync --check: exit 0
+      | The md twins agree with the station: 284 twins, 8147 editable words, the sync base is current, every generated file is as a tool wrote it, and every copy in code of a word written from an md twin that can be read at its place holds it.
+   after: station JSON files changed 0 | content file unchanged | 
+## status taken off a live variable
+   map: exit 1
+      | The data variable map failed 1 check in 1 kind:
+      | variable status: 1
+      | code.CompatB1.TIE: undefined
+   content --check: exit 1
+      | ✗ build-reading-content: The data variable map failed 1 check in 1 kind:
+      | variable status: 1
+      | code.CompatB1.TIE: undefined
+   after: station JSON files changed 0 | content file unchanged | 
+tree after: 0
+## a null key set to a word by hand in the JSON, its row left in __to_write
+   sync --check: exit 1
+      | ✗ 1 word differs between an md twin and its station JSON. Run node tools/sync-md-to-station.mjs in Elementum_App: it writes an md edit into the JSON, brings the md up to a JSON edit, and stops on a word changed on both sides.
+      | by_axis/md/ELEMENT_GOD/土_七杀.md line 81, edge_latent: the md has "", the JSON has "Typed in the JSON by hand."
+      | ✗ Reading/Database/templates/by_axis/md/_sync_base.json is not the sync base of the station of today. Run node tools/sync-md-to-station.mjs (or node tools/build-template-twins.mjs).
+   sync: exit 0
+      | wrote Elementum_App/src/content/reading-content.json (8710 units of 282 variables, 1.70 MB, 1 written line of planned variables left out; 0 units with no member, 0 addressed by their slot name)
+      | 0 words written and 0 rows marked to write filled, in 0 station files.
+   twins: exit 0
+   after: station JSON files changed 1 | content file unchanged | the key holds "Typed in the JSON by hand."
+## a null key taken out of the JSON by hand
+   sync --check: exit 1
+      | ✗ 1 word differs between an md twin and its station JSON. Run node tools/sync-md-to-station.mjs in Elementum_App: it writes an md edit into the JSON, brings the md up to a JSON edit, and stops on a word changed on both sides.
+      | by_axis/md/ELEMENT_GOD/土_七杀.md line 81, edge_latent: the md has "", the JSON has no word there
+      | ✗ Reading/Database/templates/by_axis/md/_sync_base.json is not the sync base of the station of today. Run node tools/sync-md-to-station.mjs (or node tools/build-template-twins.mjs).
+   sync: exit 0
+      | wrote Elementum_App/src/content/reading-content.json (8710 units of 282 variables, 1.70 MB; 0 units with no member, 0 addressed by their slot name)
+      | 0 words written and 0 rows marked to write filled, in 0 station files.
+   map --check: exit 0
+      | 811 generated files agree with the source. Writers: docs 3, xlsx 1, dev 1, station 1412
+   after: station JSON files changed 1 | content file unchanged | 
+## a clash: the row typed in the md and the key set by hand in the JSON
+   sync: exit 1
+      | ✗ 1 word was changed in the md and in the JSON since the twin was last written. Nothing was written for it:
+      | by_axis/md/ELEMENT_GOD/土_七杀.md line 81, edge_latent
+      | the md:   "Typed in the md."
+      | the JSON: "Typed in the JSON by hand."
+   after: station JSON files changed 1 | content file unchanged | the key holds "Typed in the JSON by hand." | the md keeps its line true
+## the sync base deleted, and a row typed in the md
+   sync: exit 1
+      | ! Reading/Database/templates/by_axis/md/_sync_base.json is missing or of another version, so an md edit cannot be told from a JSON edit: every word that differs from the JSON is shown as a clash, to settle with --keep md or --keep json.
+      | ✗ 1 word was changed in the md and in the JSON since the twin was last written. Nothing was written for it:
+      | by_axis/md/ELEMENT_GOD/土_七杀.md line 81, edge_latent
+      | the md:   "Typed in the md."
+   after: station JSON files changed 0 | content file unchanged | the key holds null | the md keeps its line true
+## the sync base deleted, nothing typed
+   sync --check: exit 1
+      | ✗ Reading/Database/templates/by_axis/md/_sync_base.json is not the sync base of the station of today. Run node tools/sync-md-to-station.mjs (or node tools/build-template-twins.mjs).
+   sync: exit 0
+      | ! Reading/Database/templates/by_axis/md/_sync_base.json is missing or of another version, so an md edit cannot be told from a JSON edit: every word that differs from the JSON is shown as a clash, to settle with --keep md or --keep json.
+      | wrote Elementum_App/src/content/reading-content.json (8710 units of 282 variables, 1.70 MB; 0 units with no member, 0 addressed by their slot name)
+      | 0 words written and 0 rows marked to write filled, in 0 station files.
+   after: station JSON files changed 0 | content file unchanged | the key holds null | sync base back true
+## only spaces typed in a row marked to write
+   sync --check: exit 1
+      | ✗ 1 md twin is not what the twin tool writes from the JSON (a read-only part, or a twin missing). Run node tools/sync-md-to-station.mjs: it names a read-only part changed by hand, else it writes the twins again.
+      | by_axis/md/ELEMENT_GOD/土_七杀.md
+   sync: exit 0
+      | wrote Elementum_App/src/content/reading-content.json (8710 units of 282 variables, 1.70 MB; 0 units with no member, 0 addressed by their slot name)
+      | 0 words written and 0 rows marked to write filled, in 0 station files.
+   after: station JSON files changed 0 | content file unchanged | the key holds null
+## a line typed into the read-only list under the table
+   sync: exit 1
+      | ✗ 1 md twin has a read-only part changed by hand. Only the Words column of "Reading words (editable)" is synced, so nothing of this twin was written:
+      | by_axis/md/ELEMENT_GOD/土_七杀.md
+      | line 91: | `土_七杀` | ELEMENT_GOD.edge_latent | 土_七杀 | A line typed in the read-only list |  |
+      | missing: | `土_七杀` | ELEMENT_GOD.edge_latent | 土_七杀 | empty |  |
+   after: station JSON files changed 0 | content file unchanged | the key holds null
+## a row added by hand to the md for a year sign that is not due (己酉)
+   sync: exit 1
+      | ✗ 1 md twin has a read-only part changed by hand. Only the Words column of "Reading words (editable)" is synced, so nothing of this twin was written:
+      | by_axis/md/TEMPLATED/tpl_year.md
+      | line 1245: | `units["feel.己酉.body.core_over"]` · to write | (a word) |
+      | What to do: put the line back as the twin wrote it. A | inside a word is written \|, and a line break <br>, so that the row stays one row of two cells. A row is never added or removed through the md. Or, if the typed text is not needed, run node tools/build-template-twins.mjs --restore: it keeps a c
+   after: station JSON files changed 0 | content file unchanged | in the station: false
+tree after: 0
+   (sync after the hand edit: exit 0)
+## after that sync: a word at a key whose row is still marked to write
+   sync --check: exit 0
+      | The md twins agree with the station: 284 twins, 8147 editable words, the sync base is current, every generated file is as a tool wrote it, and every copy in code of a word written from an md twin that can be read at its place holds it.
+   map: exit 0
+   map --check: exit 0
+      | 811 generated files agree with the source. Writers: docs 3, xlsx 1, dev 1, station 1412
+   content --check: exit 0
+      | reading-content.json is current (8710 units of 282 variables, 1.70 MB, 1 written line of planned variables left out).
+   twins: exit 0
+   after: station JSON files changed 1 | content file unchanged | the key holds "Typed in the JSON by hand." | rows marked to write in the file 1 | the record: written 0 of 50 | md rows: | `edge_latent` | Typed in the JSON by hand. | // | `土_七杀` · read-only | (to write, ELEMENT_GOD.edge_latent: its key candidates.edge_latent already holds a value, so the row is not to write: take the  // | `土_七杀` | ELEMENT_GOD.edge_latent | 土_七杀 | empty |  |
+## the cell of a written word emptied in the md (tpl_compat headline)
+   sync: exit 1
+      | ✗ 1 row was not synced:
+      | by_axis/md/TEMPLATED/tpl_compat.md line 21, pairs["Metal×Metal"].headline: a word is never removed through the md. The JSON keeps "Kindred but Exacting". Put the cell back, or write the line you want.
+      | wrote Elementum_App/src/content/reading-content.json (8710 units of 282 variables, 1.70 MB; 0 units with no member, 0 addressed by their slot name)
+      | 0 words written and 0 rows marked to write filled, in 0 station files.
+   sync --check: exit 1
+      | ✗ 1 word differs between an md twin and its station JSON. Run node tools/sync-md-to-station.mjs in Elementum_App: it writes an md edit into the JSON, brings the md up to a JSON edit, and stops on a word changed on both sides.
+      | by_axis/md/TEMPLATED/tpl_compat.md line 21, pairs["Metal×Metal"].headline: the md has "", the JSON has "Kindred but Exacting"
+   after: station JSON files changed 0 | content file unchanged | the word in the JSON: "Kindred but Exacting"
+   (first sync exit 0, the md row now reads: | `edge_latent` | Typed in the md. |)
+## a line written from the md, then its cell emptied again in the md
+   sync: exit 1
+      | ✗ 1 row was not synced:
+      | by_axis/md/ELEMENT_GOD/土_七杀.md line 81, edge_latent: a word is never removed through the md. The JSON keeps "Typed in the md.". Put the cell back, or write the line you want.
+      | wrote Elementum_App/src/content/reading-content.json (8710 units of 282 variables, 1.70 MB, 1 written line of planned variables left out; 0 units with no member, 0 addressed by their slot name)
+      | 0 words written and 0 rows marked to write filled, in 0 station files.
+   sync --check: exit 1
+      | ✗ 1 word differs between an md twin and its station JSON. Run node tools/sync-md-to-station.mjs in Elementum_App: it writes an md edit into the JSON, brings the md up to a JSON edit, and stops on a word changed on both sides.
+      | by_axis/md/ELEMENT_GOD/土_七杀.md line 81, edge_latent: the md has "", the JSON has "Typed in the md."
+   after: station JSON files changed 1 | content file unchanged | the key holds "Typed in the md." | rows of the file 0 | in __ore: {"retired_2026-11-29_humanized":{"k2_functional":"Your order is a fortress code: few gates, hard walls, and zero exceptions after dark.","k2_domain_readings.Pre
+tree after: 0
+## a draft typed into the value of an empty slot of the placeholder template
+   twins: exit 0
+   map: exit 0
+   content --check: exit 0
+      | reading-content.json is current (8710 units of 282 variables, 1.70 MB).
+   sync --check: exit 0
+      | The md twins agree with the station: 284 twins, 8147 editable words, the sync base is current, every generated file is as a tool wrote it, and every copy in code of a word written from an md twin that can be read at its place holds it.
+   after: station JSON files changed 0 | content file unchanged | the draft is kept in the template true | the key holds null
+## the key of a row pointed by hand at a key that holds a word (candidates.edge)
+   sync --check: exit 1
+      | ✗ 1 word differs between an md twin and its station JSON. Run node tools/sync-md-to-station.mjs in Elementum_App: it writes an md edit into the JSON, brings the md up to a JSON edit, and stops on a word changed on both sides.
+      | by_axis/md/ELEMENT_GOD/土_七杀.md line 81, edge_latent: the md has "", the JSON has no word there
+      | ✗ Reading/Database/templates/by_axis/md/_sync_base.json is not the sync base of the station of today. Run node tools/sync-md-to-station.mjs (or node tools/build-template-twins.mjs).
+   sync: exit 0
+      | wrote Elementum_App/src/content/reading-content.json (8710 units of 282 variables, 1.70 MB; 0 units with no member, 0 addressed by their slot name)
+      | 0 words written and 0 rows marked to write filled, in 0 station files.
+   twins: exit 0
+   after: station JSON files changed 1 | content file unchanged | 
+## a year row with no key of its own filled (tpl_year closing.戊申.grow, a live variable)
+   sync: exit 0
+      | wrote by_axis/json/TEMPLATED/tpl_year.json units["closing.戊申.grow"] (tpl_year · closing, the row marked to write closing.戊申.grow): "Checker year line, typed in the md.". The row leaves __to_write.
+      | ! 1 word has a copy in app code, and the app shows the copy until B26:
+      | TEMPLATED/tpl_year.md units["closing.戊申.grow"] (tpl_year · closing): src/content/year.js, written by node tools/build-year-content.mjs
+      | The director writes the copies (they change the live app). npm run check stays red until then, and lists each one.
+   after: station JSON files changed 1 | content file CHANGED | in units "Checker year line, typed in the md." | rows left 208 | in the content file true
+tree after: 0
+   (sync after marking the two rows: exit 0)
+   the row as the twin wrote it: | `土_七杀` · read-only | (to write, ELEMENT_GOD.edge_latent: marked not_due) |
+   the row as the twin wrote it: | `土_伤官` · read-only | (to write, ELEMENT_GOD.edge_latent: marked unreachable) |
+## a row marked not_due and a row marked unreachable, a line typed into each
+   sync: exit 1
+      | ✗ 2 md twins have a read-only part changed by hand. Only the Words column of "Reading words (editable)" is synced, so nothing of these twins was written:
+      | by_axis/md/ELEMENT_GOD/土_七杀.md
+      | line 82: | `土_七杀` · read-only | A line typed where no line is due. |
+      | missing: | `土_七杀` · read-only | (to write, ELEMENT_GOD.edge_latent: marked not_due) |
+   after: station JSON files changed 2 | content file unchanged | the keys hold null and null
+tree after: 0

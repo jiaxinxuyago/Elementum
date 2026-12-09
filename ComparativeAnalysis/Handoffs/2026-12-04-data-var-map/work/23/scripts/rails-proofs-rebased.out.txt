@@ -1,0 +1,25 @@
+# the rails' proofs again on wt23b (L0 on origin/main 8f806eee), 9 December 2026
+## the early slice holds the ten names the first screens show (scripts/early-names.mjs)
+early slice variables: STEM.archetype_name | members: 丁 丙 乙 壬 己 庚 戊 甲 癸 辛
+WelcomeScreen WELCOME_PLATES: 10 names, 10 equal the early slice, 0 differ, 0 stems only in the slice, 0 only in the screen
+UpgradeModal ARCHETYPE_NAMES (DayMasterChangeNote reads it): 10 names, 10 equal the early slice, 0 differ, 0 stems only in the slice, 0 only in the screen
+early slice against the whole file: 10 of 10 equal
+✓ the early slice holds exactly the ten names the first screens show
+exit 0
+## a word changed in the slice by hand
+✗ Elementum_App/src/content/reading-content.eager.json is not the slice the station gives today. Never edit it by hand: run node tools/build-reading-content.mjs
+exit 1
+## the slice removed
+✗ Elementum_App/src/content/reading-content.eager.json is missing. Never edit it by hand: run node tools/build-reading-content.mjs
+exit 1
+## the guard at 1.3 MB (a scratch copy of the tool beside it, removed after)
+⚠ the content file is 1.46 MB compact, past the guard of 1.3 MB: split tpl_year into a file of its own (work/21/PLAN.md section 4)
+reading-content.json and its early slice are current (8710 units of 282 variables, 1.70 MB, 1.46 MB compact; early slice 10 units, 1.4 KB).
+exit 0 (the guard warns, it does not fail)
+## restored
+reading-content.json and its early slice are current (8710 units of 282 variables, 1.70 MB, 1.46 MB compact; early slice 10 units, 1.4 KB).
+exit 0
+## the eslint guard: a first-paint file that imports the loader (a scratch line in WelcomeScreen.jsx, removed after)
+  1:1   error  '../../content/readingContentLoader.js' import is restricted from being used by a pattern. A screen that loads first must not pull the whole reading content into the first paint. Read src/content/readingContentEager.js (the early slice, built by tools/build-reading-content.mjs, list EAGER)  no-restricted-imports
+  1:18  error  '__probe' is defined but never used                                                                                                                                                                                                                                                                 no-unused-vars
+✖ 2 problems (2 errors, 0 warnings)
