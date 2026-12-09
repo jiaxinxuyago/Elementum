@@ -574,3 +574,10 @@ The QA baseline was paused at 7 of 81 live jobs (17:40) so G4 and G5 walk side b
 - Gates all green. Dists: live 1b65c1ad7e04, dev 53cc6524cb88. Start-up 811.19 KB, app core 583.33 KB gzip. Dev app core 736.96 KB gzip (warning over 730, not a failure: sent to the checker).
 - Checker: `work/29/M2check/CHECK.md` (running).
 - Gate walk: `scratchpad/M2/run_gate2.sh` (c08 three tiers live and dev, plus the reading routes to 400), out `scratchpad/W1/gate/M2_*`, against `W1/gate/B_*` and `Bc_live`. One slot, beside the baseline.
+
+### 2026-12-09: the check of wave 2: PASS WITH NOTES (`work/29/M2check/CHECK.md`)
+
+- No must fix. One should fix, S1: G5 took the lock off `code.positions.DOMAIN_TAXONOMY`, but the eight domain names are engine keys (`positions.js:32`, matched in `domainsResolve.js:103` against RULING). An edit in the md twin passes the lock, content and map checks and breaks the domain pages (`qa-domains-coverage` in `npm run check` catches it before a deploy). Ruled: put the lock back as on main (no app change). The merger mends it, with the CODEX_NOTE notes sentence that contradicts itself.
+- Confirmed by the checker: content file changed only by added units, each main's code words. CODEX_NOTE lock off is right. Merge keeps both batches. dayMetrics unreachable on live. Dev app core went down with wave 2 (781.08 to 736.96 KB). Main's dev build already warned.
+- Notes for CLEANUP: `nodes()` keeps a `{token}` on a null value and MetricBars prints nothing outside 1 to 5 (no input reaches either). G5's in-step check in the template tool is loose for screens added later. Proof 7 is valid only against the pre-switch main build (L0b), by design.
+- G6 (wave 3) started on b3de6e95 from `work/30/G6/BRIEF.md`. It rebases when wave 2 lands.

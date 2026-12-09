@@ -1,0 +1,48 @@
+tree /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/wtM2chk/Elementum_App
+live dist /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/M2chk/dist_live (42 files read)
+main's live dist /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/L0b/dist_m2_live: 37 code files parsed, 17577 strings, 1450 templates and rows of pieces
+  reading-content.dev.json: 1335 units, part "dev" (dev only), mark not in the live dist, 0 of its units ship
+  reading-content.eager.json: 130 units, digest a4816e8c8f5b IN the live dist, 130 of its units ship
+  reading-content.json: 7459 units, digest 044b172b1000 IN the live dist, 7459 of its units ship
+units that ship in the live dist: 7459
+  units of a dev only part among them: 0
+  a string of main's live code, to the character: 7167
+  a line with fill-ins, one template of main's live code with the same typed parts: 78
+  built from pieces by main's code, each named in live-words-explained-m2.json with main's file and line, its pieces in main's live code and writing the unit end to end: 214
+      3  code.compatMetrics.facts (src/engine/compatMetrics.js:80 tieFact)
+      4  code.compatMetrics.facts (src/engine/compatMetrics.js:136 stayFacts)
+      70  POSITION.term (src/content/positions.js:47 positionTerm)
+      70  POSITION.term_zh (src/content/positions.js:49 positionZh)
+      1  code.AlmanacViews.CUE (src/components/dashboard/almanac/AlmanacViews.jsx:187)
+      1  code.AlmanacViews.also_touched (src/components/dashboard/almanac/AlmanacViews.jsx:351)
+      1  code.AlmanacViews.energy_row (src/components/dashboard/almanac/AlmanacViews.jsx:279)
+      3  code.AlmanacViews.season_month_line (src/components/dashboard/almanac/AlmanacViews.jsx:391)
+      1  code.ChaptersViews.year_head (src/components/journey/ChaptersViews.jsx:116)
+      2  code.CodexScreen.ref (src/components/dashboard/CodexScreen.jsx:103)
+      2  code.CodexScreen.ref (src/components/dashboard/CodexScreen.jsx:52)
+      2  code.CodexScreen.ref (src/components/dashboard/CodexScreen.jsx:66)
+      1  code.DepthViews.domain_frames (src/components/journey/JourneyStage.jsx:1619)
+      3  code.DepthViews.domain_frames (src/components/journey/DepthViews.jsx:268)
+      2  code.DepthViews.seatHead (src/components/journey/DepthViews.jsx:236)
+      2  code.DomainsViews.claim (src/components/journey/V5Views.jsx:164)
+      4  code.EnergyJourney.RelationMark (src/components/journey/EnergyJourney.jsx:193)
+      2  code.EnergyJourney.relation_words (src/components/journey/EnergyJourney.jsx:193)
+      5  code.MetricBars.stand_words (src/components/journey/MetricBars.jsx:67)
+      1  code.MetricBars.stand_words (src/components/journey/MetricBars.jsx:66)
+      2  code.V5Views.AcrossChart (src/components/journey/V5Views.jsx:274)
+      4  code.chaptersResolve.claim (src/components/reading/chaptersResolve.js:210)
+      2  code.chaptersResolve.decade_label (src/components/reading/chaptersResolve.js:138)
+      5  code.depthResolve.bond_label (src/components/reading/depthResolve.js:330)
+      2  code.depthResolve.domain_intro (src/components/reading/depthResolve.js:395)
+      3  code.depthResolve.domain_intro (src/components/reading/depthResolve.js:393)
+      3  code.depthResolve.domain_intro (src/components/reading/depthResolve.js:394)
+      1  code.depthResolve.period_label (src/components/reading/depthResolve.js:93 decLabel)
+      1  code.depthResolve.seat_meta (src/components/reading/depthResolve.js:362)
+      1  code.depthResolve.star_where (src/components/reading/depthResolve.js:162)
+      2  code.depthResolve.star_where (src/components/reading/depthResolve.js:106 gateWhere)
+      4  code.depthResolve.stars_claim (src/components/reading/depthResolve.js:182)
+      2  code.journeyData.words_sheet (src/components/journey/journeyData.js:270)
+      1  code.yearSign.YEAR_ANIMAL (src/components/dashboard/almanac/yearResolve.js:73)
+      1  tpl_hour_chip · pattern (src/components/reading/ReadingPillarChartCard.jsx:116)
+  NOT held by main's live code and not explained: 0
+✓ every reading word the live dist ships is held by main's live code: 7167 as a string, 78 as a template, 214 as pieces main's code puts together (the list). No unit of a dev only part ships

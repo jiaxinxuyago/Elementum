@@ -1,0 +1,76 @@
+withheld.sh Wed Dec  9 20:40:15 UTC 2026
+render nodev exit 0: nodev door replaced 1 times. live: 8019 renders, 0 threw, 0 distinct console lines, 77 s
+== G5 render live, head with the dev part withheld, against main
+  DIFFERS: c02|free|leaf DomainPage Health
+  DIFFERS: c02|free|leaf DomainPage Mind
+  DIFFERS: c02|free|leaf DomainPage Wealth
+  DIFFERS: c02|free|leaf DomainPage Love
+  DIFFERS: c02|free|leaf DomainPage Social
+  DIFFERS: c02|seeker|leaf DomainsHub
+  DIFFERS: c02|seeker|leaf DomainPage Career
+  DIFFERS: c02|seeker|leaf DomainPage Growth
+  DIFFERS: c02|seeker|leaf DomainPage Family
+  DIFFERS: c02|seeker|leaf DomainPage Health
+  DIFFERS: c02|seeker|leaf DomainPage Mind
+  DIFFERS: c02|seeker|leaf DomainPage Wealth
+  DIFFERS: c02|seeker|leaf DomainPage Love
+  DIFFERS: c02|seeker|leaf DomainPage Social
+  DIFFERS: c02|advisor|leaf DomainsHub
+  DIFFERS: c02|advisor|leaf DomainPage Career
+  DIFFERS: c02|advisor|leaf DomainPage Growth
+  DIFFERS: c02|advisor|leaf DomainPage Family
+  DIFFERS: c02|advisor|leaf DomainPage Health
+  DIFFERS: c02|advisor|leaf DomainPage Mind
+  DIFFERS: c02|advisor|leaf DomainPage Wealth
+  DIFFERS: c02|advisor|leaf DomainPage Love
+  DIFFERS: c02|advisor|leaf DomainPage Social
+  DIFFERS: c03|free|leaf DomainsHub
+  DIFFERS: c03|free|leaf DomainPage Family
+  DIFFERS: c03|free|leaf DomainPage Wealth
+  DIFFERS: c03|free|leaf DomainPage Career
+  DIFFERS: c03|free|leaf DomainPage Social
+  DIFFERS: c03|free|leaf DomainPage Growth
+renders: 8019 and 8019: the same 7290, the same text with the text nodes split otherwise 0 (of them 0 only inside the seat head of the live domain page, DepthViews.jsx:307), different 729, only in A 0, only in B 0, threw 0
+jsxproof nodev exit 0
+== G4 jsxproof live, head withheld, against main
+DIFFERS compatb1 0 free reveal why=false
+   a: …armonious and Energising</b><span class="rm rmB rm-sm feeds by-wood" role="img" aria-label="They feed you" style="--rm-k:30px"><span class="rmB-pair" style="height:30px"><i class="rmB-bleed" style="le
+   b: …armonious and Energising</b><span class="rm rmB rm-sm feeds by-wood" role="img" style="--rm-k:30px"><span class="rmB-pair" style="height:30px"><i class="rmB-bleed" style="left:9px;width:56.5px;height:
+DIFFERS compatb1 0 free fit why=false
+   a: …armonious and Energising</p><span class="rm rmB rm-lg feeds by-wood" role="img" aria-label="They feed you" style="--rm-k:64px"><span class="rmB-pair" style="height:64px"><i class="rmB-bleed" style="le
+   b: …armonious and Energising</p><span class="rm rmB rm-lg feeds by-wood" role="img" style="--rm-k:64px"><span class="rmB-pair" style="height:64px"><i class="rmB-bleed" style="left:19.2px;width:121.2px;hei
+DIFFERS compatb1 0 free meas why=false
+   a: …-> · <!-- -->Fire meets Wood</span><h1 class="paper-h">How you two measure</h1><p class="paper-lead">Growth runs highest, Chemistry lowest</p><div class="paper-data"><div class="cmp-bars ink-rows" rol
+   b: …-> · <!-- -->Fire meets Wood</span><h1 class="paper-h">How you two measure</h1><div class="paper-data"><div class="cmp-bars ink-rows" role="list" aria-label="How the two of you measure"><div class="in
+DIFFERS compatb1 0 seeker reveal why=false
+   a: …armonious and Energising</b><span class="rm rmB rm-sm feeds by-wood" role="img" aria-label="They feed you" style="--rm-k:30px"><span class="rmB-pair" style="height:30px"><i class="rmB-bleed" style="le
+   b: …armonious and Energising</b><span class="rm rmB rm-sm feeds by-wood" role="img" style="--rm-k:30px"><span class="rmB-pair" style="height:30px"><i class="rmB-bleed" style="left:9px;width:56.5px;height:
+DIFFERS compatb1 0 seeker fit why=false
+   a: …armonious and Energising</p><span class="rm rmB rm-lg feeds by-wood" role="img" aria-label="They feed you" style="--rm-k:64px"><span class="rmB-pair" style="height:64px"><i class="rmB-bleed" style="le
+   b: …armonious and Energising</p><span class="rm rmB rm-lg feeds by-wood" role="img" style="--rm-k:64px"><span class="rmB-pair" style="height:64px"><i class="rmB-bleed" style="left:19.2px;width:121.2px;hei
+DIFFERS compatb1 0 seeker meas why=false
+   a: …-> · <!-- -->Fire meets Wood</span><h1 class="paper-h">How you two measure</h1><p class="paper-lead">Growth runs highest, Chemistry lowest</p><div class="paper-data"><div class="cmp-bars ink-rows" rol
+   b: …-> · <!-- -->Fire meets Wood</span><h1 class="paper-h">How you two measure</h1><div class="paper-data"><div class="cmp-bars ink-rows" role="list" aria-label="How the two of you measure"><div class="in
+DIFFERS compatb1 0 advisor reveal why=false
+   a: …armonious and Energising</b><span class="rm rmB rm-sm feeds by-wood" role="img" aria-label="They feed you" style="--rm-k:30px"><span class="rmB-pair" style="height:30px"><i class="rmB-bleed" style="le
+   b: …armonious and Energising</b><span class="rm rmB rm-sm feeds by-wood" role="img" style="--rm-k:30px"><span class="rmB-pair" style="height:30px"><i class="rmB-bleed" style="left:9px;width:56.5px;height:
+DIFFERS compatb1 0 advisor fit why=false
+   a: …armonious and Energising</p><span class="rm rmB rm-lg feeds by-wood" role="img" aria-label="They feed you" style="--rm-k:64px"><span class="rmB-pair" style="height:64px"><i class="rmB-bleed" style="le
+   b: …armonious and Energising</p><span class="rm rmB rm-lg feeds by-wood" role="img" style="--rm-k:64px"><span class="rmB-pair" style="height:64px"><i class="rmB-bleed" style="left:19.2px;width:121.2px;hei
+DIFFERS compatb1 0 advisor meas why=false
+   a: …-> · <!-- -->Fire meets Wood</span><h1 class="paper-h">How you two measure</h1><p class="paper-lead">Growth runs highest, Chemistry lowest</p><div class="paper-data"><div class="cmp-bars ink-rows" rol
+   b: …-> · <!-- -->Fire meets Wood</span><h1 class="paper-h">How you two measure</h1><div class="paper-data"><div class="cmp-bars ink-rows" role="list" aria-label="How the two of you measure"><div class="in
+DIFFERS compatb1 0 advisor meas why=true
+   a: …-> · <!-- -->Fire meets Wood</span><h1 class="paper-h">How you two measure</h1><p class="paper-lead">Growth runs highest, Chemistry lowest</p><div class="paper-data"><div class="cmp-bars ink-rows" rol
+   b: …-> · <!-- -->Fire meets Wood</span><h1 class="paper-h">How you two measure</h1><div class="paper-data"><div class="cmp-bars ink-rows" role="list" aria-label="How the two of you measure"><div class="in
+DIFFERS compatb1 1 free reveal why=false
+   a: …Complementary Opposites</b><span class="rm rmB rm-sm shapes by-wood" role="img" aria-label="They shape you" style="--rm-k:30px"><span class="rmB-pair" style="height:30px"><span class="rmB-a"><span cla
+   b: …Complementary Opposites</b><span class="rm rmB rm-sm shapes by-wood" role="img" style="--rm-k:30px"><span class="rmB-pair" style="height:30px"><span class="rmB-a"><span class="rm-sign you" style="widt
+DIFFERS compatb1 1 free fit why=false
+   a: …Complementary Opposites</p><span class="rm rmB rm-lg shapes by-wood" role="img" aria-label="They shape you" style="--rm-k:64px"><span class="rmB-pair" style="height:64px"><span class="rmB-a"><span cla
+   b: …Complementary Opposites</p><span class="rm rmB rm-lg shapes by-wood" role="img" style="--rm-k:64px"><span class="rmB-pair" style="height:64px"><span class="rmB-a"><span class="rm-sign you" style="widt
+313 renders, 193 the same markup byte for byte, 120 differ. Renders that threw (either side): 0
+exit 1
+== proof 7 against my build of origin/main
+proof 7 exit 1
+Wed Dec  9 20:41:43 UTC 2026

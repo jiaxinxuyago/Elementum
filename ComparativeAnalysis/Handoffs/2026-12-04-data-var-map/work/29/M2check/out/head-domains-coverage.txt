@@ -1,0 +1,15 @@
+203 charts rendered (the three review charts + 200 seeded random)
+
+  0% placeholder  Domains · headline  (0 of 1624 lines)
+  0% placeholder  Domains · How you are  (0 of 1624 lines)
+  0% placeholder  Domains · seat block  (0 of 2559 lines)
+  0% placeholder  Domains · gap row  (0 of 689 lines)
+  0% placeholder  Domains · By year  (0 of 3303 lines)
+  0% placeholder  Blueprint · 1 structure  (0 of 660 lines)
+  0% placeholder  Blueprint · 2 runs on and lacks  (0 of 773 lines)
+  0% placeholder  Blueprint · 2 season  (0 of 552 lines)
+  0% placeholder  Blueprint · 3 seen and unseen  (0 of 1406 lines)
+  0% placeholder  Blueprint · 4 pairings and clashes  (0 of 1025 lines)
+
+0 distinct missing keys.
+PASS: no placeholder line on any Domains surface.

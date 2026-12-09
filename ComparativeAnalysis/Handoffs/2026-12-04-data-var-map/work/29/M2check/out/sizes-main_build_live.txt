@@ -1,0 +1,10 @@
+[2Ktransforming...✓ 935 modules transformed.
+✓ built in 1.66s
+start-up load (index.html, its scripts, modulepreloads, stylesheets and their static imports): 6 files, 808.14 KB raw, 243.05 KB gzip
+content chunk content-BphcfIYI.js: 537.48 KB raw, 158.83 KB gzip
+content chunk content-Dn_RJ5kY.js: 15.84 KB raw, 7.01 KB gzip
+content chunk reading-content-CoVI4aSQ.js: 1038.19 KB raw, 283.02 KB gzip
+content chunk readingCore-BiX_BgNQ.js: 2.95 KB raw, 1.30 KB gzip
+start-up load 808.14 KB raw against the limit of 900 KB
+cold open on an app route (the start-up load, then the app core and its static imports): 22 files, 3104.45 KB raw, 870.54 KB gzip. The app core's own part: 16 files, 2296.31 KB raw, 627.48 KB gzip
+✓ the content file rides alone in its reading-content chunk, off the start-up load, and every precached file is under 2 MiB

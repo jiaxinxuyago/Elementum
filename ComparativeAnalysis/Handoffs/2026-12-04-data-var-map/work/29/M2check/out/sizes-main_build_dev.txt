@@ -1,0 +1,11 @@
+[2Ktransforming...✓ 939 modules transformed.
+✓ built in 1.34s
+start-up load (index.html, its scripts, modulepreloads, stylesheets and their static imports): 6 files, 808.90 KB raw, 243.31 KB gzip
+content chunk content-BIWl7GEB.js: 537.48 KB raw, 158.83 KB gzip
+content chunk content-DeuzUQbm.js: 15.84 KB raw, 7.01 KB gzip
+content chunk reading-content-DYB7TaJj.js: 1038.19 KB raw, 283.02 KB gzip
+content chunk readingCore-CsWI-Qeo.js: 3.00 KB raw, 1.32 KB gzip
+start-up load 808.90 KB raw against the limit of 900 KB
+cold open on an app route (the start-up load, then the app core and its static imports): 23 files, 3598.49 KB raw, 1024.39 KB gzip. The app core's own part: 17 files, 2789.59 KB raw, 781.08 KB gzip
+⚠ the app core's part is 781.08 KB gzip: the 30 s watchdog of App.jsx (CHUNK_WATCHDOG_MS) is sized for about 730 KB gzip. Not a failure: look at the watchdog while both content chunks ride here
+✓ the content file rides alone in its reading-content chunk, off the start-up load, and every precached file is under 2 MiB
