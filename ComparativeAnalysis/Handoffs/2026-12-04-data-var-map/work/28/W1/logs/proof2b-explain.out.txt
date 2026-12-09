@@ -19,10 +19,3 @@ The station files proper (by_axis/json, every .json that is not a template): 285
     by folder: 00_NEW_AXES/1_TO_WRITE/DAY_MEASURE 1, 00_NEW_AXES/1_TO_WRITE/DAY_MEASURE_BAND 1, 00_NEW_AXES/1_TO_WRITE/DOMAIN_MEASURE 1, 00_NEW_AXES/1_TO_WRITE/DOMAIN_MEASURE_BAND 1, 00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE 1, 00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE_BAND 1, ELEMENT_GOD 50, FAMILY 5, FUNCTION_METRICS 5, TEMPLATED 1
   against L0: 285 files there, 280 byte for byte the same, 5 differ, 0 of theirs not in the stack, 0 only in the stack
     by folder: FAMILY 5
-  against G1: 285 files there, 223 byte for byte the same, 62 differ, 0 of theirs not in the stack, 0 only in the stack
-    by folder: 00_NEW_AXES/1_TO_WRITE/DAY_MEASURE 1, 00_NEW_AXES/1_TO_WRITE/DAY_MEASURE_BAND 1, 00_NEW_AXES/1_TO_WRITE/DOMAIN_MEASURE 1, 00_NEW_AXES/1_TO_WRITE/DOMAIN_MEASURE_BAND 1, 00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE 1, 00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE_BAND 1, ELEMENT_GOD 50, FUNCTION_METRICS 5, TEMPLATED 1
-  against G2: 285 files there, 218 byte for byte the same, 67 differ, 0 of theirs not in the stack, 0 only in the stack
-    by folder: 00_NEW_AXES/1_TO_WRITE/DAY_MEASURE 1, 00_NEW_AXES/1_TO_WRITE/DAY_MEASURE_BAND 1, 00_NEW_AXES/1_TO_WRITE/DOMAIN_MEASURE 1, 00_NEW_AXES/1_TO_WRITE/DOMAIN_MEASURE_BAND 1, 00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE 1, 00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE_BAND 1, ELEMENT_GOD 50, FAMILY 5, FUNCTION_METRICS 5, TEMPLATED 1
-  each station file of the stack is byte for byte the file of: L0=G1=G2 (218), L0 (62), G1 (5)
-
-RESULT: every value and word a side holds and the stack does not was held by the base and taken out by another side. No station file lost.

@@ -1,0 +1,22 @@
+
+L0
+  JSON: 1046 files, 235815 leaves. In the stack with the same value: 235324. Changed since the base by another side, whose value the stack holds: {"G2":306,"G1":185}. NOT IN THE STACK: 0.
+  md and html: 937 files, 73295 distinct lines. In the stack's file: 72505. Lines of the base another side rewrote or took out: {"G1":178,"G2":612}. NOT IN THE STACK: 0.
+  tool records (hashes, not words): 1625 rows, 1281 the same in the stack, 344 other.
+
+G1
+  JSON: 1046 files, 234911 leaves. In the stack with the same value: 234078. Changed since the base by another side, whose value the stack holds: {"G2":306,"L0":527}. NOT IN THE STACK: 0.
+  md and html: 937 files, 73315 distinct lines. In the stack's file: 72071. Lines of the base another side rewrote or took out: {"L0":632,"G2":612}. NOT IN THE STACK: 0.
+  tool records (hashes, not words): 1625 rows, 1150 the same in the stack, 475 other.
+
+G2
+  JSON: 1046 files, 234720 leaves. In the stack with the same value: 234008. Changed since the base by another side, whose value the stack holds: {"L0":527,"G1":185}. NOT IN THE STACK: 0.
+  md and html: 937 files, 73307 distinct lines. In the stack's file: 72497. Lines of the base another side rewrote or took out: {"L0":632,"G1":178}. NOT IN THE STACK: 0.
+  tool records (hashes, not words): 1625 rows, 1377 the same in the stack, 248 other.
+
+Across the whole tree. The stack: 53534 distinct JSON values, 52093 distinct words in md and html, 66526 distinct words in JSON text.
+  L0: 53602 distinct JSON values, 207 not in the stack. 52288 distinct words in md and html, 234 not in the stack. 66659 distinct words in JSON text, 309 not in the stack.
+  G1: 53306 distinct JSON values, 222 not in the stack. 51886 distinct words in md and html, 227 not in the stack. 66285 distinct words in JSON text, 303 not in the stack.
+  G2: 53229 distinct JSON values, 69 not in the stack. 51741 distinct words in md and html, 73 not in the stack. 66133 distinct words in JSON text, 80 not in the stack.
+
+RESULT: no word of a side is missing from the stack

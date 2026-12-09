@@ -28,3 +28,10 @@
 
 ## The check
 One checker on the merged stack (not the builders, not the merger). It also reads B32's mend (unchecked) and the chunk rule with the strengthened size guard.
+
+## The gate walk (started 07:43 UTC, 9 December, by the director)
+- Tool: `scratchpad/wt23cap`, part 6, sha1 2ea77e41, capture logic 6.
+- Main's side: `scratchpad/W1/gate/A_live` and `A_dev`, from `scratchpad/L0b/dist_m2_live` and `dist_m2_dev` (byte for byte origin/main's builds, checked by sha1 of the trees). c08, three tiers, every route. Script: `work/28/W1/scripts/run_gateA.sh live|dev` (copy of `scratchpad/W1/run_gateA.sh`). RESUME after a restart: `setsid nohup bash scratchpad/W1/run_gateA.sh live > /dev/null 2>&1 &` and the same with `dev`. Ended when `gate/A_<b>.log` ends with "A_<b> exit N".
+- The stack's side: `gate/B_live`, `gate/B_dev` from `scratchpad/W1/dist_w1_live` and `dist_w1_dev` when the merger has the final head, same scope. Then the Almanac routes on the quick cases, both sides, live.
+- Compare A against B with no control first. Each differing screen is walked again on both sides and read by hand.
+- The baseline of B31 is NOT this walk. It starts when the gate walk ends. Its live dist is byte for byte the dist walked here, so these c08 jobs can be copied into it (the job record holds the dist digest).
