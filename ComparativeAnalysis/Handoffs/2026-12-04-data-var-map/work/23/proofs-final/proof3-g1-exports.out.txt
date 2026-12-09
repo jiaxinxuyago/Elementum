@@ -1,0 +1,8 @@
+the head 37779ec7, main 362311b5, L0 c5ebc96f
+dumped 72 exports of 15 modules to exports.main.json (908832 bytes)
+dumped 72 exports of 15 modules to exports.w1.json (908832 bytes)
+72 exports of 15 modules: 72 deep-equal to main, 0 differ
+compare exit 0
+the two dumps byte for byte the same
+bb2014bf913c6f76bf347b1d4d1db2f88c476965  exports.main.json
+bb2014bf913c6f76bf347b1d4d1db2f88c476965  exports.w1.json

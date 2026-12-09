@@ -1,0 +1,26 @@
+tree /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/wtP7/Elementum_App
+live dist /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/W1/dist_w2_live (41 files read)
+main's live dist /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/L0b/dist_m2_live (41 files read)
+  reading-content.dev.json: 1324 units, part "dev" (dev only), digest fecad2e68918 not in the live dist, 0 of its units ship
+  reading-content.eager.json: 60 units, digest ab76e91e8c75 IN the live dist, 60 of its units ship
+  reading-content.json: 7409 units, digest d961fb5eee14 IN the live dist, 7409 of its units ship
+units that ship in the live dist: 7409
+  in main's live dist word for word: 6927
+  a line with fill-ins, each typed part in main's live dist: 106
+  fewer than 4 letters, cannot be told: 213
+  built from smaller pieces by main's code, each named in live-words-explained.json with main's file and line: 163
+      70  POSITION.term (src/content/positions.js:47 positionTerm)
+      70  POSITION.term_zh (src/content/positions.js:49 positionZh)
+      2  code.CodexScreen.ref (src/components/dashboard/CodexScreen.jsx:103)
+      1  code.DepthViews.seatHead (src/components/journey/DepthViews.jsx:236)
+      2  code.compatMetrics.facts (src/engine/compatMetrics.js:80 tieFact)
+      4  code.compatMetrics.facts (src/engine/compatMetrics.js:136 stayFacts)
+      5  code.depthResolve.bond_label (src/components/reading/depthResolve.js:330)
+      2  code.depthResolve.domain_intro (src/components/reading/depthResolve.js:393)
+      1  code.depthResolve.missing_label (src/components/reading/depthResolve.js:285)
+      1  code.depthResolve.star_where (src/components/reading/depthResolve.js:106 gateWhere)
+      3  code.depthResolve.stars_claim (src/components/reading/depthResolve.js:182)
+      1  code.journeyData.words_sheet (src/components/journey/journeyData.js:270)
+      1  tpl_hour_chip · pattern (src/components/reading/ReadingPillarChartCard.jsx:116)
+  NOT in main's live dist and not explained: 0
+✓ every reading word the live dist ships is in main's live dist, 163 of them as pieces main's code puts together (the list)

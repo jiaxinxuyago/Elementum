@@ -1,0 +1,14 @@
+the head f8137689, main 362311b5, L0 c5ebc96f
+dumped 72 exports of 15 modules to /dev/null (0 bytes)
+resolver outputs of 27 cases (DP2 false) -> /dev/null (0 bytes). Calls that threw: none
+resolver outputs of 27 cases (DP2 true) -> /dev/null (0 bytes). Calls that threw: none
+117 cases, 6 modules -> miss.values.json (86969550 bytes)
+PASS: 0 differences
+miss.exports.txt: 0 misses written, 0 other lines on stderr
+miss.resolvers.live.txt: 0 misses written, 0 other lines on stderr
+miss.resolvers.dev.txt: 0 misses written, 0 other lines on stderr
+miss.values.txt: 0 misses written, 0 other lines on stderr
+miss.g3values.txt: 0 misses written, 0 other lines on stderr
+distinct addresses over the runs: 0
+by door and variable:
+the first 40:

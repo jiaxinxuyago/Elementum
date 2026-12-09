@@ -1,0 +1,24 @@
+start-up load (index.html, its scripts, modulepreloads, stylesheets and their static imports): 6 files, 806.58 KB raw, 242.52 KB gzip
+    assets/index-CCv3Tz92.js 750.28 KB (230.38 KB gzip)
+    assets/index-DYcoDnC9.css 53.37 KB (10.39 KB gzip)
+    assets/readingCore-BsR_vUcg.js 1.40 KB (0.76 KB gzip)
+    assets/rolldown-runtime-BYbx6iT9.js 0.81 KB (0.46 KB gzip)
+    assets/tokens-BJCox1Nd.js 0.60 KB (0.40 KB gzip)
+    registerSW.js 0.13 KB (0.12 KB gzip)
+content chunk content-Cajuq-mh.js: 537.45 KB raw, 158.80 KB gzip
+content chunk content-Db6uNtlJ.js: 15.84 KB raw, 7.00 KB gzip
+content chunk reading-content-CKOA9uBf.js: 1428.19 KB raw, 404.83 KB gzip
+content chunk readingCore-BsR_vUcg.js: 1.40 KB raw, 0.76 KB gzip
+the content file (digest d961fb5eee14) rides in: reading-content-CKOA9uBf.js
+start-up load 806.58 KB raw against the limit of 900 KB
+cold open on an app route (the start-up load, then the app core and its static imports): 22 files, 3492.77 KB raw, 991.72 KB gzip. The app core's own part: 16 files, 2686.18 KB raw, 749.20 KB gzip
+    assets/reading-content-CKOA9uBf.js 1428.19 KB (404.83 KB gzip)
+    assets/content-Cajuq-mh.js 537.45 KB (158.80 KB gzip)
+    assets/appCore-Cty4jB2Y.js 303.52 KB (80.80 KB gzip)
+    assets/appCore-Br9Tkr-L.css 204.09 KB (35.62 KB gzip)
+    assets/AlmanacViews-CkrWZ8Cu.js 60.14 KB (17.16 KB gzip)
+    assets/readingResolve-DBB4Fknb.js 29.54 KB (10.67 KB gzip)
+⚠ the app core's part is 749.20 KB gzip: the 30 s watchdog of App.jsx (CHUNK_WATCHDOG_MS) is sized for about 730 KB gzip. Not a failure: look at the watchdog while both content chunks ride here
+a live dist (no DevBar chunk). The dev only part "dev" (1324 units, reading-content.dev.json): the file is in no chunk, 1018 of its 1018 units of 40 letters or more are in the dist as words
+precached by the service worker: 50 files, the largest assets/reading-content-CKOA9uBf.js 1428.19 KB (the line is 2048.00 KB, 2 MiB)
+✗ the live dist holds the words of 1018 dev only units, the first: "The whole of {year}, with its turning points and its two signs, opens "

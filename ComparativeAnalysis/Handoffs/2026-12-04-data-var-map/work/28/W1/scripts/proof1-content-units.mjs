@@ -7,7 +7,22 @@
 import { execFileSync } from 'node:child_process'
 const [stackRev, ...batches] = process.argv.slice(2)
 const FILES = ['Elementum_App/src/content/reading-content.json', 'Elementum_App/src/content/reading-content.eager.json']
-const read = (rev, f) => JSON.parse(execFileSync('git', ['show', `${rev}:${f}`], { encoding: 'utf8', maxBuffer: 1 << 28 }))
+const show = (rev, f) => JSON.parse(execFileSync('git', ['show', `${rev}:${f}`], { encoding: 'utf8', maxBuffer: 1 << 28 }))
+// The content file is kept in parts since 9 December 2026 (reading-content.json names them under `parts`): a rev that
+// has parts is read whole, the file and its parts joined, so a unit kept in the dev only part is held like any other.
+const read = (rev, f) => {
+  const doc = show(rev, f)
+  for (const p of Object.values(doc.parts || {})) {
+    const part = show(rev, f.replace(/[^/]+$/, p.file))
+    for (const [id, signs] of Object.entries(part.variables)) for (const [g, members] of Object.entries(signs)) for (const [m, forms] of Object.entries(members)) for (const [fm, alts] of Object.entries(forms)) for (const [a, w] of Object.entries(alts)) {
+      const cell = ((((doc.variables[id] ||= {})[g] ||= {})[m] ||= {})[fm] ||= {})
+      if (a in cell) throw new Error(`${rev}: the unit ${id} > ${g} > ${m} > ${fm} > ${a} sits in two parts`)
+      cell[a] = w
+    }
+    for (const [id, l] of Object.entries(part.out_of_reach || {})) (doc.out_of_reach[id] ||= []).push(...l)
+  }
+  return doc
+}
 function* unitsOf(variables) {
   for (const [id, signs] of Object.entries(variables || {})) for (const [g, members] of Object.entries(signs || {})) for (const [m, forms] of Object.entries(members || {})) for (const [f, alts] of Object.entries(forms || {})) for (const [a, w] of Object.entries(alts || {})) yield [JSON.stringify([id, g, m, f, a]), w]
 }

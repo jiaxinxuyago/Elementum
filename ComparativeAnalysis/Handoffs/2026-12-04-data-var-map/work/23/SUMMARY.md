@@ -48,6 +48,72 @@ Under the old `manualChunks` function, a module of the `content` chunk that impo
 
 `sizes` now fails when the content file (known by its digest) rides outside a chunk named reading-content, when no such chunk exists, when the start-up load holds the content file or passes 900 KiB raw, and when a precached file passes 2 MiB. A build in which no screen reads the loader (main and L0 today) passes only with `--no-content-yet`. Every batch from R1 on runs `sizes` with no flag.
 
+## After the check of the merged stack: the dev only part, and three notes (9 December)
+
+Worktree `scratchpad/wtP7`, on part 7 (6388ec45). Head 37779ec7. Not pushed.
+
+| Commit | What |
+|---|---|
+| f40925fc | S2: the content file in two parts, the live build ships no dev only words |
+| e8483cd3 | S4: the six expected probes pass `{ optional: true }` |
+| 37779ec7 | S1: the locks of `code.archetypeSchema.ELEMENTS` and `code.k2.K2_FUNCTIONS` back on |
+| (notes) | S5: `frames.mjs` is in the kit, `work/28/W1/scripts/`. The kit is notes of the main folder, so it has no commit in the worktree |
+
+S3 (the watchdog) is not changed: the live app core's part is 627.48 KB gzip, under the 730 KB it is sized for.
+
+### How the split is wired
+
+- Which units are dev only is recorded in the map, `Reading/Database/datamap/variables.json`: `dev_only` on a variable (66 records: the 56 `tpl_year` templates and 10 code variables), `dev_only_units` on a mixed variable (3 records, by member and form). `Reading/Database/datamap/README.md` says what the marks mean and the four steps that move a word to the live part on release.
+- `tools/build-reading-content.mjs` reads the marks and writes `src/content/reading-content.json` (7,409 units) and `src/content/reading-content.dev.json` (1,324 units of 69 variables, with a mark only that file holds). The digest of the whole is unchanged (d961fb5eee14). No unit sits in two files: the tool, the reader and the tests refuse it.
+- `src/content/readingContentCore.js` has parts (`addPart`, `joinPart`). `src/content/readingContentDev.js` is the only door to the dev part: it imports the JSON and joins it to the loader's reader. `yearResolve.js` and the dev helpers of `almanacWords.js` (and `codexNoteDev` in `AlmanacDayB1.jsx`) read through it. `unit()` and every other caller are as they were.
+- The live build reaches no export of the door, so the dev file is in no chunk. The dev build holds it in a chunk of its own, `reading-dev-*.js` (391.18 KB raw, 123.72 KB gzip), a static import of the AlmanacViews chunk.
+- Node tools read both files through `tools/lib/readingContentFiles.mjs`. A native app bundles both JSON files and calls `createReadingContent(main, { parts: [dev] })`.
+- The gate: `qa-words-same.mjs sizes` (postbuild) fails a live dist that holds the part's mark or the letters of a dev only unit of 40 letters or more. This is also the check that each dev call site is unreachable from the live entry. It is red on the stack's old live build (1,018 units named).
+
+### The two word counts against main's live dist
+
+`work/28/W1/scripts/live-words-in-main.mjs` with `live-words-explained.json` (13 entries of 12 variables, each with main's file and line).
+
+| | Before (8cb8ac27) | After (37779ec7) |
+|---|---|---|
+| units that ship in the live dist | 8,733 | 7,409 |
+| in main's live dist word for word | 6,974 | 6,927 |
+| by the typed parts of a fill-in line | 108 | 106 |
+| under 4 letters, cannot be told | 220 | 213 |
+| built from pieces by main's live code, on the list | 163 (not yet listed) | 163 |
+| dev only, typed (tpl_year 1,199 and 59 of 12 code variables) | 1,258 | 0 |
+| dev only, built from pieces | 10 | 0 |
+| not in main's live dist and not explained | 1,431 | 0 |
+
+### Sizes of the live build
+
+| | main | the stack before | now |
+|---|---|---|---|
+| cold open, whole, KB gzip | 796.97 | 991.72 | 870.54 |
+| the app core's part, KB gzip | 556.89 | 749.20 | 627.48 |
+
+Precache: 50 files, the largest `reading-content-*.js` 1,038.22 KB (the line is 2,048 KB). Start-up load 808.14 KB raw (limit 900). Dev build: the app core's part 781.06 KB gzip, 52 files precached.
+
+### Miss lines of a dev build (S4), counted with no browser
+
+At load 306 before, 0 after. Over the five runs of the kit 6,381 before (4,919 addresses), 0 after. No value changes.
+
+### S1: the typed copies, each read in the source
+
+- `code.archetypeSchema.ELEMENTS`: `depthResolve.js:32` STEM_EL, `chaptersResolve.js:54` (and `:60`: the engine's name set as a Life Chapters word), `BlueprintFigures.jsx:23` NAME, `EnergyJourney.jsx:24` EL_NAME.
+- `code.k2.K2_FUNCTIONS`: `chaptersResolve.js:62` (and `:64`), `ChaptersViews.jsx:26` FNI, `FnMark.jsx:22` FN_KEY and `:23` FN_SPLIT, `RunSequence.jsx:129`, `V5Views.jsx:202`, `ReadingDayMasterCard.jsx:88`.
+- `EnergyJourney.jsx:24`, `RunSequence.jsx:129` and `V5Views.jsx:202` were not in the check's list: found by a search. Lock bases written by `lockBase.mjs --write`: the same ten hashes as before cb50ae6d. The md twins hold 8,804 editable words, 10 fewer.
+- Not judged: older dashboard files that key a list by the five element names (`ElementalDrawScreen.jsx:25`, `CodexScreen.jsx:26`, `YearPage.jsx:76`, `UpgradeModal.jsx:479`, `consultantPayload.js:21`). The lock is on either way.
+
+### Gates and proofs on 37779ec7 (`gates-w2.log`, `proofs-final/`)
+
+- Map steps write 0, map check, content check, md check, lock check: exit 0. eslint 0 errors 91 warnings. `npm run check` exit 0 (loader test 42 checks, self test 46 tests). Both builds exit 0 with strict `sizes`. Tree clean.
+- Kept builds: `scratchpad/W1/dist_w2_live` (334 files, sha1 19db42ca312724a4f898edd1752531456ea648af), `scratchpad/W1/dist_w2_dev` (339 files, sha1 9172dc1a148a2f5bb02e71df0417ad0f1899dd8f). Dev markers in the live build: 0 files.
+- Value proofs, all 0 differences against main (`work/28/W1/scripts/proof3-on.sh <head> <log dir> <scratch dir>`): G1 exports 72 of 72 and byte for byte, resolvers live and dev byte for byte, G2 values 117 cases byte for byte, keys 74,815 checks, wide run 600 plain, 600 unwritten and 3,000, G3 values, jproof against the stack before G3, frames 718 asked.
+- jproof against main prints FAIL as it did for the merger: it names G1's 5 units, which are not of the J list. Expected.
+- Content units: the whole of the head is the stack's 8,733 units, the same digest. Station files: 22 differ from the stack, every difference a seal, a leaf of the record, a lock note or a count line (`scripts/station-words-same.mjs`, 0 named).
+- Kit scripts changed to read the content whole: `W1/scripts/proof1-content-units.mjs`, `G3/scripts/jproof.mjs`. New in the kit: `proof3-on.sh`, `frames.mjs`, `live-words-in-main.mjs`, `live-words-explained.json`.
+
 ## Part 7: the six should fix of the second check
 
 In `scratchpad/wtP7`, one commit (6388ec45) on the merged stack of wave 1 (8cb8ac27). Two files: the tool and its self test. No file under `src`. Both builds are the stack's to the byte, the tree hashes are the recorded ones (`gates-part7.log`). `CAPTURE_LOGIC` stays 6: the code that walks is byte for byte part 6's, so the jobs the part 6 tool walked are read back by the part 7 tool (`scripts/part7-on-part6-captures.out.txt`).

@@ -1,0 +1,69 @@
+tree /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/wtP7/Elementum_App
+live dist /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/W1/dist_w1_live (41 files read)
+main's live dist /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/L0b/dist_m2_live (41 files read)
+  reading-content.dev.json: 1324 units, part "dev" (dev only), digest fecad2e68918 not in the live dist, 1018 of its units ship
+  reading-content.eager.json: 60 units, digest ab76e91e8c75 IN the live dist, 60 of its units ship
+  reading-content.json: 7409 units, digest d961fb5eee14 IN the live dist, 7409 of its units ship
+units that ship in the live dist: 8427
+  in main's live dist word for word: 6927
+  a line with fill-ins, each typed part in main's live dist: 106
+  fewer than 4 letters, cannot be told: 213
+  built from smaller pieces by main's code, each named in live-words-explained.json with main's file and line: 163
+      70  POSITION.term (src/content/positions.js:47 positionTerm)
+      70  POSITION.term_zh (src/content/positions.js:49 positionZh)
+      2  code.CodexScreen.ref (src/components/dashboard/CodexScreen.jsx:103)
+      1  code.DepthViews.seatHead (src/components/journey/DepthViews.jsx:236)
+      2  code.compatMetrics.facts (src/engine/compatMetrics.js:80 tieFact)
+      4  code.compatMetrics.facts (src/engine/compatMetrics.js:136 stayFacts)
+      5  code.depthResolve.bond_label (src/components/reading/depthResolve.js:330)
+      2  code.depthResolve.domain_intro (src/components/reading/depthResolve.js:393)
+      1  code.depthResolve.missing_label (src/components/reading/depthResolve.js:285)
+      1  code.depthResolve.star_where (src/components/reading/depthResolve.js:106 gateWhere)
+      3  code.depthResolve.stars_claim (src/components/reading/depthResolve.js:182)
+      1  code.journeyData.words_sheet (src/components/journey/journeyData.js:270)
+      1  tpl_hour_chip · pattern (src/components/reading/ReadingPillarChartCard.jsx:116)
+  NOT in main's live dist and not explained: 1018
+  by family of variable: tpl_year 1007, code 11
+  by variable (34): tpl_year · hex 448 | tpl_year · animal 50 | tpl_year · lived.react 44 | tpl_year · react 44 | tpl_year · feel 38 | tpl_year · makeup 38 | tpl_year · domain 30 | tpl_year · lived.domain 30 | tpl_year · seasons 30 | tpl_year · lived.animal 25 | tpl_year · land 24 | tpl_year · lived.land 24 | tpl_year · world 20 | tpl_year · lived.feel 19 | tpl_year · lived.makeup 19 | tpl_year · lived.star 19 | tpl_year · star 19 | tpl_year · lived.seasons 15 | tpl_year · mantra 14 | tpl_year · lived.world 10 | code.dayMetrics.facts 9 | tpl_year · lived.turn 9 | tpl_year · turn 9 | tpl_year · lived.mantra 6 | tpl_year · closing 4 | tpl_year · lived.meet 4 | tpl_year · meet 4 | tpl_year · tease 4 | tpl_year · lived.closing 2 | tpl_year · lived.lunar 2 | tpl_year · lunar 2 | code.AlmanacYearB2.lock_whole_year 1 | code.yearSign.YEAR_ANIMAL 1 | tpl_year · hex.none 1
+    code.AlmanacYearB2.lock_whole_year > one > - > - (reading-content.dev.json, its own words are in the dist): "The whole of {year}, with its turning points and its two signs, opens with Advisor."
+    code.dayMetrics.facts > closeness > day_alone > - (reading-content.dev.json, its own words are in the dist): "Today's branch leaves your Day branch, the partner's seat, alone"
+    code.dayMetrics.facts > drive > lift_weighs > - (reading-content.dev.json, its own words are in the dist): "Today's energies are ones your chart is weighed by"
+    code.dayMetrics.facts > mind > god_measured > - (reading-content.dev.json, its own words are in the dist): "Today's stem is {god_en} to you ({god}), one of the measured gods"
+    code.dayMetrics.facts > mind > god_quick > - (reading-content.dev.json, its own words are in the dist): "Today's stem is {god_en} to you ({god}), one of the quick gods"
+    code.dayMetrics.facts > mind > under_measured > - (reading-content.dev.json, its own words are in the dist): "The stems inside today's branch are measured ones"
+    code.dayMetrics.facts > stamina > day_calm > - (reading-content.dev.json, its own words are in the dist): "Nothing strikes your Day branch, the seat of the body"
+    code.dayMetrics.facts > stamina > god_draws > - (reading-content.dev.json, its own words are in the dist): "Today's stem is {god_en} to you ({god}), which draws on a chart that runs {condition}"
+    code.dayMetrics.facts > stamina > god_leaves > - (reading-content.dev.json, its own words are in the dist): "Today's stem is {god_en} to you ({god}), which leaves alone a chart that runs {condition}"
+    code.dayMetrics.facts > stamina > god_rests > - (reading-content.dev.json, its own words are in the dist): "Today's stem is {god_en} to you ({god}), which rests a chart that runs {condition}"
+    code.yearSign.YEAR_ANIMAL > frame > unwritten > - (reading-content.dev.json, its own words are in the dist): "The reading for the {element} {animal} year is being written."
+    tpl_year · animal > sign 丁未 > bind_day > - > - (reading-content.dev.json, its own words are in the dist): "The Goat sleeps pressed against the others for warmth, and it brings that closeness to your own door. The peop"
+    tpl_year · animal > sign 丁未 > bind_hour > - > - (reading-content.dev.json, its own words are in the dist): "The Goat walks at the pace of its youngest. This year the ones who come after you, a child, a student, someone"
+    tpl_year · animal > sign 丁未 > bind_month > - > - (reading-content.dev.json, its own words are in the dist): "The Goat is patient, and it stays where the grass is good. Your work wraps itself around you this year, with p"
+    tpl_year · animal > sign 丁未 > bind_year > - > - (reading-content.dev.json, its own words are in the dist): "The Goat keeps close to the ones it was born among. This year the family you grew up in, or what remains of it"
+    tpl_year · animal > sign 丁未 > clash_day > - > - (reading-content.dev.json, its own words are in the dist): "The Goat meets another on a narrow path and stands facing it for a long while, and that stillness comes home w"
+    tpl_year · animal > sign 丁未 > clash_hour > - > - (reading-content.dev.json, its own words are in the dist): "The Goat teaches its young to climb, and then they choose their own ledge. The ones who come after you, a chil"
+    tpl_year · animal > sign 丁未 > clash_month > - > - (reading-content.dev.json, its own words are in the dist): "The Goat is gentle until it is pushed, and then it simply stops. Your work meets that kind of wall this year, "
+    tpl_year · animal > sign 丁未 > clash_year > - > - (reading-content.dev.json, its own words are in the dist): "The Goat plants its feet and no pushing moves it. Something in the family you grew up in, or what remains of i"
+    tpl_year · animal > sign 丁未 > frame_day > - > - (reading-content.dev.json, its own words are in the dist): "The Goat treats warmth as something shared, like a lamp set in the middle of the table. In your own home the p"
+    tpl_year · animal > sign 丁未 > frame_hour > - > - (reading-content.dev.json, its own words are in the dist): "The Goat looks back down the hill to see who is following. The ones who come after you, a child, a student, so"
+    tpl_year · animal > sign 丁未 > frame_month > - > - (reading-content.dev.json, its own words are in the dist): "The Goat trusts the herd on steep ground. At work a group forms around you this year, slowly, through shared l"
+    tpl_year · animal > sign 丁未 > frame_year > - > - (reading-content.dev.json, its own words are in the dist): "The Goat does its climbing in company, and it gathers what was scattered. The family you grew up in, or what r"
+    tpl_year · animal > sign 丁未 > harm_day > - > - (reading-content.dev.json, its own words are in the dist): "The Goat will stand in the cold beside the herd and never make a sound, and that silence comes in under your r"
+    tpl_year · animal > sign 丁未 > harm_hour > - > - (reading-content.dev.json, its own words are in the dist): "The Goat gives its milk and asks for nothing, and that wears a body down. With the ones who come after you, a "
+    tpl_year · animal > sign 丁未 > harm_month > - > - (reading-content.dev.json, its own words are in the dist): "The Goat is gentle, and gentle things get leaned on. At work a quiet hurt builds this year, in credit that sli"
+    tpl_year · animal > sign 丁未 > harm_year > - > - (reading-content.dev.json, its own words are in the dist): "The Goat goes quiet when it is hurt and keeps grazing. Something in the family you grew up in, or what remains"
+    tpl_year · animal > sign 丁未 > none > - > - (reading-content.dev.json, its own words are in the dist): "The Goat grazes past your gate this year and leaves the latch alone. Nothing at work, at home, or in your fami"
+    tpl_year · animal > sign 丁未 > punish_day > - > - (reading-content.dev.json, its own words are in the dist): "The Goat has one oldest habit, stubbornness, and it settles into your home this year. With the people you live"
+    tpl_year · animal > sign 丁未 > punish_hour > - > - (reading-content.dev.json, its own words are in the dist): "The Goat nudges its young along and gets butted for the trouble. An old strain with the ones who come after yo"
+    tpl_year · animal > sign 丁未 > punish_month > - > - (reading-content.dev.json, its own words are in the dist): "The Goat chews the same ground over and over. At work an old sore point returns this year, a habit of someone'"
+    tpl_year · animal > sign 丁未 > punish_year > - > - (reading-content.dev.json, its own words are in the dist): "The Goat remembers every stone on the hillside, including the ones that tripped it. An old friction in the fam"
+    tpl_year · animal > sign 丁未 > repeat_day > - > - (reading-content.dev.json, its own words are in the dist): "The Goat likes its own corner of the hillside and returns to it every night. At home, whatever is already ther"
+    tpl_year · animal > sign 丁未 > repeat_hour > - > - (reading-content.dev.json, its own words are in the dist): "The Goat sees its own stubborn face in its young. The ones who come after you, a child, a student, someone you"
+    tpl_year · animal > sign 丁未 > repeat_month > - > - (reading-content.dev.json, its own words are in the dist): "The Goat on the hillside today looks like the one from the day before, and your work this year looks like itse"
+    tpl_year · animal > sign 丁未 > repeat_year > - > - (reading-content.dev.json, its own words are in the dist): "The Goat takes the same path up the hill each morning. The family you grew up in, or what remains of it, sound"
+    tpl_year · animal > sign 丙午 > bind_day > - > - (reading-content.dev.json, its own words are in the dist): "Heat moves fast this year. The Horse carries it straight through your front door. The people you live with or "
+    tpl_year · animal > sign 丙午 > bind_hour > - > - (reading-content.dev.json, its own words are in the dist): "The Horse runs toward whatever is still growing. That turns your attention to the ones who come after you, a c"
+    tpl_year · animal > sign 丙午 > bind_month > - > - (reading-content.dev.json, its own words are in the dist): "The Horse has no patience for a half yes. At work it ties you in closer, through a promise, a partner, a team "
+    tpl_year · animal > sign 丙午 > bind_year > - > - (reading-content.dev.json, its own words are in the dist): "The Horse arrives already running and it expects you to keep up. This year it draws you back toward the family"
+    and 978 more (--list all)
+✗ 1018 units ship in the live dist whose words main's live dist does not hold

@@ -1,0 +1,12 @@
+the head 37779ec7, main 362311b5, L0 c5ebc96f
+718 frames asked over inputs a page can hand them, 0 differ from the expression main typed
+79 stray inputs no page can hand them, 77 give other words than main's expression (main prints the raw value, the stack prints nothing or keeps the fill-in). The first of them:
+  stray stand style 0: main "Leans inward" | stack null
+  stray stand style 6: main "Leans outward" | stack null
+  stray stand style 2.5: main "Leans inward" | stack null
+  stray stand style undefined: main "Between the two" | stack null
+  stray stand trait 0: main "0 of 5" | stack null
+  stray stand trait 6: main "6 of 5" | stack null
+  stray stand trait 2.5: main "2.5 of 5" | stack null
+  stray stand trait undefined: main "undefined of 5" | stack null
+frames exit 0

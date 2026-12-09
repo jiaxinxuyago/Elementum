@@ -6,6 +6,10 @@
 import fs from 'node:fs'; import path from 'node:path'; import { pathToFileURL } from 'node:url'; import crypto from 'node:crypto';
 const [BASE, NEW, LIST] = process.argv.slice(2).map((p) => path.resolve(p));
 const { unit } = await import(pathToFileURL(path.join(NEW, 'Elementum_App/src/content/readingContentLoader.js')).href);
+// Since 9 December 2026 the content file is kept in parts: some J words are dev only units, joined by the door of the
+// dev only part (a tree before the parts has no such door).
+if (fs.existsSync(path.join(NEW, 'Elementum_App/src/content/readingContentDev.js'))) await import(pathToFileURL(path.join(NEW, 'Elementum_App/src/content/readingContentDev.js')).href);
+const whole = (root) => { const dir = path.join(root, 'Elementum_App/src/content'); const d = JSON.parse(fs.readFileSync(path.join(dir, 'reading-content.json'), 'utf8')); for (const p of Object.values(d.parts || {})) { const part = JSON.parse(fs.readFileSync(path.join(dir, p.file), 'utf8')); for (const [v, ss] of Object.entries(part.variables)) for (const [s, ms] of Object.entries(ss)) for (const [m, fs_] of Object.entries(ms)) for (const [f, as] of Object.entries(fs_)) for (const [a, w] of Object.entries(as)) ((((d.variables[v] ||= {})[s] ||= {})[m] ||= {})[f] ||= {})[a] = w; for (const [v, l] of Object.entries(part.out_of_reach || {})) (d.out_of_reach[v] ||= []).push(...l); } const sortOff = Object.fromEntries(Object.keys(d.out_of_reach).sort().map((k) => [k, d.out_of_reach[k].sort((x, y) => (JSON.stringify(x) < JSON.stringify(y) ? -1 : 1))])); d.out_of_reach = sortOff; return d; };
 const VAR = { 'also_touched': 'code.AlmanacViews.also_touched', 'landing_period': 'code.almanacResolve.who', 'ahead': 'code.almanacResolve.ahead', 'land_head': 'code.AlmanacMonthB1.landHead', 'almanac_note': 'code.AlmanacViews.CODEX_NOTE', 'cue': 'code.AlmanacViews.CUE', 'name': 'code.yearSign.YEAR_ANIMAL' };
 let bad = 0, n = 0; const added = new Set();
 for (const line of fs.readFileSync(LIST, 'utf8').split('\n')) {
@@ -16,7 +20,7 @@ for (const line of fs.readFileSync(LIST, 'utf8').split('\n')) {
   if (got !== words) { bad++; console.log(`  ✗ ${VAR[keys[0]]} > ${member} > ${form}: ${JSON.stringify(got)} against the code's ${m[3]}`); }
 }
 console.log(`1. the J list words: ${n} read back with unit(), ${bad} differ from the code's words`);
-const leaves = (root) => { const d = JSON.parse(fs.readFileSync(path.join(root, 'Elementum_App/src/content/reading-content.json'), 'utf8')); const out = new Map(); for (const [v, ss] of Object.entries(d.variables)) for (const [s, ms] of Object.entries(ss)) for (const [m, fs_] of Object.entries(ms)) for (const [f, as] of Object.entries(fs_)) for (const [a, w] of Object.entries(as)) out.set(JSON.stringify([v, s, m, f, a]), w); return { out, d }; };
+const leaves = (root) => { const d = whole(root); const out = new Map(); for (const [v, ss] of Object.entries(d.variables)) for (const [s, ms] of Object.entries(ss)) for (const [m, fs_] of Object.entries(ms)) for (const [f, as] of Object.entries(fs_)) for (const [a, w] of Object.entries(as)) out.set(JSON.stringify([v, s, m, f, a]), w); return { out, d }; };
 const A = leaves(BASE), B = leaves(NEW); let changed = 0, removed = 0; const extra = [];
 for (const [k, w] of A.out) { if (!B.out.has(k)) removed++; else if (B.out.get(k) !== w) changed++; }
 for (const k of B.out.keys()) if (!A.out.has(k)) extra.push(k);
