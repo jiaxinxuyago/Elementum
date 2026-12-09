@@ -1,0 +1,58 @@
+
+== G1's live dist (scratchpad/G1/dist_g1_live) against the stack's
+files: G1   334, the stack 334. The same bytes: 305. Differ or in one build only: 29
+file (hash taken out)                         G1   raw KB      gzip  stack raw KB      gzip  raw change
+assets/content.js                                  914.87    254.65        819.02    229.26      -95.84
+assets/appCore.js                                  299.29     80.04        303.52     81.20        4.22
+assets/readingResolve.js                            30.94     11.79         29.54     10.67       -1.41
+assets/AIConsultantScreen.js                        12.45      5.37         12.45      5.37        0.00
+assets/AlmanacViews.js                              57.20     16.23         57.20     16.23        0.00
+assets/BackBar.js                                    0.50      0.37          0.50      0.37        0.00
+assets/ChartResonanceScreen.js                       7.12      2.85          7.12      2.84        0.00
+assets/CodexScreen.js                                9.30      3.98          9.30      3.98        0.00
+assets/CompatFriendFlow.js                          22.87      6.95         22.87      6.95        0.00
+assets/DayPage.js                                    5.53      1.99          5.53      1.99        0.00
+assets/ElementalDrawScreen.js                        7.53      3.15          7.53      3.15        0.00
+assets/EnergyManualScreen.js                         7.37      2.95          7.37      2.95        0.00
+assets/HorizonHeader.js                              3.81      1.38          3.81      1.38        0.00
+assets/MonthPage.js                                  6.14      2.51          6.14      2.51        0.00
+assets/ReadingDayMasterScreen.js                    11.79      3.71         11.79      3.71        0.00
+assets/ReadingPillarChartScreen.js                   5.88      1.87          5.88      1.87        0.00
+assets/SelfReportScreen.js                          12.90      3.72         12.90      3.72        0.00
+assets/YearPage.js                                   4.41      1.89          4.41      1.89        0.00
+assets/almanac.js                                   26.41     10.20         26.41     10.20        0.00
+assets/content.js (2)                               15.84      7.00         15.84      7.01        0.00
+assets/depth.js                                     26.70      5.90         26.70      5.90        0.00
+assets/index.js                                    750.02    230.81        750.02    230.82        0.00
+
+== G2's live dist (scratchpad/G2/dist_b_live_head) against the stack's
+files: G2   336, the stack 334. The same bytes: 302. Differ or in one build only: 35
+file (hash taken out)                         G2   raw KB      gzip  stack raw KB      gzip  raw change
+assets/content.js                                 1164.22    332.05        819.02    229.26     -345.20
+assets/index.js                                    689.74    202.72        750.02    230.82       60.28
+assets/engine.js                                    58.24     26.56             -         -      -58.24
+assets/content.js (2)                               30.43     12.14         15.84      7.01      -14.59
+assets/appCore.js                                  315.46     85.31        303.52     81.20      -11.94
+assets/facesContent.js                              11.82      4.65             -         -      -11.82
+assets/readingResolve.js                            38.82     13.82         29.54     10.67       -9.28
+assets/reading.js                                       -         -          4.98      2.47        4.98
+assets/readingContent.js                             2.17      1.04             -         -       -2.17
+assets/journeyDefs.js                               18.49      5.22         17.51      4.88       -0.98
+assets/reading-content.js                         1427.08    406.24       1427.21    406.28        0.13
+sw.js                                                4.34      1.75          4.23      1.73       -0.11
+assets/AIConsultantScreen.js                        12.52      5.39         12.45      5.37       -0.07
+assets/pillars.js                                    9.28      4.05          9.35      3.75        0.07
+assets/AlmanacViews.js                              57.23     16.23         57.20     16.23       -0.03
+assets/CompatFriendFlow.js                          22.90      6.98         22.87      6.95       -0.03
+assets/useReading.js                                 1.97      1.22          1.94      1.21       -0.03
+assets/ChartResonanceScreen.js                       7.15      2.86          7.12      2.84       -0.03
+assets/MonthPage.js                                  6.17      2.52          6.14      2.51       -0.03
+assets/YearPage.js                                   4.44      1.91          4.41      1.89       -0.03
+assets/almanac.js                                   26.40     10.19         26.41     10.20        0.01
+assets/readingCore.js                                1.30      0.70          1.30      0.71        0.01
+assets/SelfReportScreen.js                          12.90      3.72         12.90      3.72       -0.00
+index.html                                           2.80      1.27          2.81      1.27        0.00
+assets/depth.js                                     26.69      5.90         26.70      5.90        0.00
+assets/yearSign.js                                   1.35      0.89          1.35      0.89       -0.00
+assets/BackBar.js                                    0.50      0.37          0.50      0.37        0.00
+assets/CodexScreen.js                                9.30      3.98          9.30      3.98        0.00

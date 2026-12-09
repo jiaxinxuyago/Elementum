@@ -1,0 +1,125 @@
+⚠ B was walked with another scope than A (cases, tiers, routes, depth, deep or the cap)
+  the runs start from other cases (c01, c08): the first-run routes, the Codex and the friend's steps are left out
+  held against each other: the 4 cases both runs walked (c08, c13, nohour, y丁未)
+A /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/G3/cap/A_dev (1318 screens)
+B /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/G3/cap/B_dev (1318 screens)
+text: 1318 screens in both, 1318 the same byte for byte, 0 differ; 0 only in A, 0 only in B
+pixels: 1318 screenshots compared, 1197 identical, 48 within the control's noise, 73 over it
+  pixels over the control:
+    c08|advisor|app-day|div:Your condition today. Read each measure#0 > button:Day · Your condition#0: 574 pixels differ, control 0
+    c08|advisor|app-today|div:Your life chapter, year 7 of 10, 2020 to 2029#0: 280 pixels differ, control 0
+    c08|advisor|app-year|button:The year afterFire Goat#0: 514 pixels differ, control 0
+    c08|advisor|app-year|div:The Fire Horse year. Read how the year works on you#0 > button:3The close#0: 565 pixels differ, control 0
+    c08|advisor|app-year|div:The measures. Where the year lands in your life#0 > next > next > next > next > next > div:4 Feb 2026 to 3 Feb 2027Where the year lands in your lifeSix#0: 3 pixels differ, control 0
+    c08|free|app-day|div:How today sits with you: Lifts you. Read the day#0 > next > button:Day · How it sits with you#0: 574 pixels differ, control 0
+    c08|free|app-day|div:Your condition today. Read each measure#0 > button:Day · Your condition#0: 574 pixels differ, control 0
+    c08|free|app-year|button:The year beforeWood SnakeSeeker#0 > button:Close#0: 404 pixels differ, control 0
+    c08|free|app-year|button:The year beforeWood SnakeSeeker#0 > button:This yearFire Horse#0: 27 pixels differ, control 0
+    c08|free|app-year|div:The measures. Where the year lands in your life#0 > button:Open with Seeker#0: 22 pixels differ, control 0
+    c08|seeker|app-day|div:How today sits with you: Lifts you. Read the day#0 > next > next > button:Open 10 Dec#0: 417 pixels differ, control 0
+    c08|seeker|app-day|div:How today sits with you: Lifts you. Read the day#0 > next > next > button:Open 13 Dec#0: 236 pixels differ, control 0
+    c08|seeker|app-year|div:The Fire Horse year. Read how the year works on you#0 > button:2The reactionsThe critic at your elbow · Your gift finds its#0: 74 pixels differ, control 0
+    c08|seeker|app-year|div:The Fire Horse year. Read how the year works on you#0 > button:Fire Horse year · The energy#0: 404 pixels differ, control 0
+    c13|advisor|app-month|div:Where this month lands in your life. Love and Career carry t#0 > button:Month · Where it lands#0: 337 pixels differ, control 0
+    c13|advisor|app-month|div:Where this month lands in your life. Love and Career carry t#0 > next > div:7 Dec to 4 Jan · a Metal monthWhere this month lands in your#0: 193 pixels differ, control 0
+    c13|advisor|app-year|div:The measures. Where the year lands in your life#0 > button:Career: Open, weight 2 of 3. Read it#0: 9 pixels differ, control 0
+    c13|advisor|app-year|div:The zodiac. What the Horse brings#0 > button:4Month by monthThe year, month by month · Your decade#0: 57 pixels differ, control 0
+    c13|free|app-day|button:Almanac · Day#0: 933 pixels differ, control 0
+    c13|free|app-day|div:How today sits with you: Lifts you. Read the day#0 > next > button:Open with Seeker#0: 21 pixels differ, control 0
+    c13|free|app-year|button:The year beforeWood SnakeSeeker#0: 27 pixels differ, control 0
+    c13|free|app-year|div:The Fire Horse year. Read how the year works on you#0 > next > next > next > next > next > next > button:close#0: 632 pixels differ, control 0
+    c13|free|app-year|div:The zodiac. What the Horse brings#0 > button:1The animal and the seasonsWhat the Horse brings · Your year#0: 406 pixels differ, control 0
+    c13|seeker|app-day|div:How today sits with you: Lifts you. Read the day#0 > next > next > button:Open 11 Dec#0: 551 pixels differ, control 0
+    c13|seeker|app-month|div:How this month sits with you: Even. Read the month#0 > next > next > button:解How this month was read from your chartThe gates it touches#0: 8 pixels differ, control 0
+    c13|seeker|app-today|div:This month · 7 Dec to 4 Jan. Metal makes you dig in, and a f#0: 337 pixels differ, control 0
+    c13|seeker|app-year|div:The Fire Horse year. Read how the year works on you#0 > div:4 Feb 2026 to 3 Feb 2027The Fire Horse yearFire is your Orde#0: 98 pixels differ, control 0
+    c13|seeker|app-year|div:The measures. Where the year lands in your life#0 > next > next > next > next > button:Family#0: 128 pixels differ, control 0
+    c13|seeker|app-year|div:The zodiac. What the Horse brings#0 > next > next > next > next > next > next > div:4 Feb 2026 to 3 Feb 2027The Fire Horse yearThe Fire Horse ye#0: 272 pixels differ, control 0
+    nohour|advisor|app-month|div:How this month sits with you: Weighs on you. Read the month#0 > next > button:Month · How it sits with you#0: 513 pixels differ, control 0
+    and 43 more
+coverage: 83 pages draw the variables asked; A met 33, B met 33
+    almanac.day: A 100 screens, B 100
+    almanac.day.cond.measures: A 40 screens, B 40
+    almanac.day.cond.open: A 24 screens, B 24
+    almanac.day.cond.why.1: A 4 screens, B 4
+    almanac.day.cond.why.2: A 3 screens, B 3
+    almanac.day.sits.behind: A 20 screens, B 20
+    almanac.day.sits.lands: A 12 screens, B 12
+    almanac.day.sits.open: A 28 screens, B 28
+    almanac.day.sits.week: A 23 screens, B 23
+    almanac.day.sits.work.energy: A 4 screens, B 4
+    almanac.day.sits.work.land: A 4 screens, B 4
+    almanac.hub: A 52 screens, B 52
+    almanac.month: A 68 screens, B 68
+    almanac.month.lands.domains: A 8 screens, B 8
+    almanac.month.lands.open: A 32 screens, B 32
+    almanac.month.sits.behind: A 32 screens, B 32
+    almanac.month.sits.open: A 34 screens, B 34
+    almanac.month.sits.work.energy: A 4 screens, B 4
+    almanac.month.sits.work.five: A 4 screens, B 4
+    almanac.month.sits.work.land: A 4 screens, B 4
+    almanac.year: A 148 screens, B 148
+    almanac.year.energy.open: A 28 screens, B 28
+    almanac.year.energy.portrait: A 72 screens, B 72
+    almanac.year.energy.reactions: A 56 screens, B 56
+    almanac.year.energy.signs: A 81 screens, B 81
+    almanac.year.measures.domain: A 110 screens, B 110
+    almanac.year.measures.open: A 32 screens, B 32
+    almanac.year.unwritten: A 2 screens, B 2
+    almanac.year.zodiac.months: A 24 screens, B 24
+    almanac.year.zodiac.stars: A 38 screens, B 38
+    codex.entry: A 37 screens, B 37
+    codex.hub: A 37 screens, B 37
+    compat.door: A 0 screens, B 0
+    compat.fit.open: A 0 screens, B 0
+    compat.fit.reading: A 0 screens, B 0
+    compat.meas.measure: A 0 screens, B 0
+    compat.meas.open: A 0 screens, B 0
+    compat.reveal: A 0 screens, B 0
+    guidance.blueprint.pairings: A 0 screens, B 0
+    guidance.blueprint.runs: A 0 screens, B 0
+    guidance.blueprint.season: A 0 screens, B 0
+    guidance.blueprint.structure: A 0 screens, B 0
+    guidance.chapters.board: A 0 screens, B 0
+    guidance.chapters.chapter: A 0 screens, B 0
+    guidance.chapters.decade: A 0 screens, B 0
+    guidance.chapters.gap: A 0 screens, B 0
+    guidance.chapters.open: A 12 screens, B 12
+    guidance.chapters.sections: A 0 screens, B 0
+    guidance.chapters.years: A 0 screens, B 0
+    guidance.domain.decade: A 0 screens, B 0
+    guidance.domain.how: A 0 screens, B 0
+    guidance.domain.locked: A 0 screens, B 0
+    guidance.domain.open: A 0 screens, B 0
+    guidance.domain.seats: A 0 screens, B 0
+    guidance.domain.year: A 0 screens, B 0
+    guidance.domains: A 0 screens, B 0
+    guidance.hub: A 0 screens, B 0
+    guidance.stars.guests: A 0 screens, B 0
+    profile.chart: A 0 screens, B 0
+    reading.catalogue: A 0 screens, B 0
+    reading.daymaster.five: A 0 screens, B 0
+    reading.daymaster.sign: A 0 screens, B 0
+    reading.daymaster.type: A 0 screens, B 0
+    reading.dm.core: A 0 screens, B 0
+    reading.dm.energies: A 0 screens, B 0
+    reading.dm.run: A 0 screens, B 0
+    reading.dm.type: A 0 screens, B 0
+    reading.energy: A 0 screens, B 0
+    reading.energy.fn.keywords: A 0 screens, B 0
+    reading.energy.fn.measures: A 0 screens, B 0
+    reading.energy.fn.open: A 0 screens, B 0
+    reading.energy.fn.remedy: A 0 screens, B 0
+    reading.energy.fn.where: A 0 screens, B 0
+    reading.energy.own.hold: A 0 screens, B 0
+    reading.energy.own.nature: A 0 screens, B 0
+    reading.energy.own.why: A 0 screens, B 0
+    reading.share: A 0 screens, B 0
+    reading.sheet: A 0 screens, B 0
+    revelation.naming: A 0 screens, B 0
+    revelation.story.energy: A 0 screens, B 0
+    revelation.story.model: A 0 screens, B 0
+    revelation.story.rx: A 0 screens, B 0
+    revelation.story.who: A 0 screens, B 0
+✗ 73 differences
+exit 1

@@ -1,0 +1,24 @@
+600 cases (plain), 16 parts each -> hash600-main-plain.json
+600 cases (plain), 16 parts each -> hash600-w1-plain.json
+mode plain: 600 cases, 9600 parts compared, 0 differ
+PASS
+compare plain exit 0
+600 cases (unwritten), 16 parts each -> hash600-main-unwritten.json
+600 cases (unwritten), 16 parts each -> hash600-w1-unwritten.json
+mode unwritten: 600 cases, 9600 parts compared, 0 differ
+PASS
+compare unwritten exit 0
+fda9af608477003c69b3749060c68525acf7b8cb  hash600-main-plain.json
+fda9af608477003c69b3749060c68525acf7b8cb  hash600-w1-plain.json
+760094d188a4686d60caba47882e4a36385e0497  hash600-main-unwritten.json
+760094d188a4686d60caba47882e4a36385e0497  hash600-w1-unwritten.json
+fda9af608477003c69b3749060c68525acf7b8cb  /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/G2/hash600-main.json
+760094d188a4686d60caba47882e4a36385e0497  /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/G2/hash600-main-unwritten.json
+3000 cases (plain), 16 parts each -> hash3000-main.json
+3000 cases (plain), 16 parts each -> hash3000-w1.json
+mode plain: 3000 cases, 48000 parts compared, 0 differ
+PASS
+compare 3000 exit 0
+78a0267b80150cf95e8aeee0f6b167cd4b706e64  hash3000-main.json
+78a0267b80150cf95e8aeee0f6b167cd4b706e64  hash3000-w1.json
+78a0267b80150cf95e8aeee0f6b167cd4b706e64  /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/G2/hash3000-main.json

@@ -1,0 +1,4 @@
+A cap/A_dev
+B cap/B_dev
+jobs (case and tier) in both: 42 (c01, c02, c03, c04, c05, c06, c07, c08, c09, c10, c11, c13, nohour, y丁未)
+screens of A in those jobs: 2676, of B: 2676. Same text and labels: 2676. Differ: 0. Only in A: 0. Only in B: 0

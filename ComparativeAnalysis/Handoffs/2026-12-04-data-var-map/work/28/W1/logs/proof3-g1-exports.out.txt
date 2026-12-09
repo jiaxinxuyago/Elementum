@@ -1,0 +1,9 @@
+dumped 72 exports of 15 modules to exports.main.json (908832 bytes)
+dumped 72 exports of 15 modules to exports.w1.json (908832 bytes)
+72 exports of 15 modules: 72 deep-equal to main, 0 differ
+compare exit 0
+the two dumps byte for byte the same
+bb2014bf913c6f76bf347b1d4d1db2f88c476965  exports.main.json
+bb2014bf913c6f76bf347b1d4d1db2f88c476965  exports.w1.json
+bb2014bf913c6f76bf347b1d4d1db2f88c476965  /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/G1/exports.main.json
+bb2014bf913c6f76bf347b1d4d1db2f88c476965  /tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/G1/exports.g1.json
