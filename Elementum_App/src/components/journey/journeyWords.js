@@ -19,7 +19,8 @@ const NONE = '-';
 export function nodes(text, values = {}) {
   return String(text ?? '').split(/(\{[^{}]+\})/).map((s, i) => {
     const m = /^\{([^{}]+)\}$/.exec(s);
-    if (!m || values[m[1]] == null) return s;
+    if (!m || !(m[1] in values)) return s; // a token with no value named stays; a value named but null prints nothing, as the typed JSX did (wave 2 check, note 2)
+    if (values[m[1]] == null) return '';
     const v = values[m[1]];
     return isValidElement(v) ? cloneElement(v, { key: `f${i}` }) : String(v);
   }).filter((s) => s !== '');

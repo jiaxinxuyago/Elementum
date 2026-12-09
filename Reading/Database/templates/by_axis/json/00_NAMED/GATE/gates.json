@@ -132,7 +132,7 @@
         "day",
         "hour"
       ],
-      "retired_from": "app code, the words as the app held them at commit 02042042 (9 December 2026): content/positions.js:13 GATE_ZH",
+      "retired_from": "app code, the words as the app held them at commit e2e70d09 (9 December 2026, 02042042 before the rebase onto 25538569): content/positions.js:13 GATE_ZH",
       "date": "2026-12-09",
       "ruling": "No word leaves the repo except by retirement to __ore (B26, the owner). GATE_ZH was exported and read by no file, and printed nowhere (B26 G5, work/CLEANUP.md). Read from the module by work/30/G6 scripts/retire-gate-zh.mjs, never retyped.",
       "batch": "B26 G6",

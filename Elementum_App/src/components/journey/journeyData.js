@@ -1087,8 +1087,8 @@ function frame(variable, form, values) { return unit(variable, 'one', form, '-',
 function sheet(form, values) { return frame('code.journeyData.words_sheet', form, values); }
 // the role word of an energy (Grow, Release, Keep), alone (word) and on a button
 function pill(role, form) { return unit('code.MergedViews.pillOf', role, form); }
-// the plain head of a relation, by the function the energy runs (the station keys it by FAMILY)
-function relHead(fn) { return unit('code.journeyData.REL_HEAD_FALLBACK', fn); } export const POOL_DOORS = Object.freeze(['body', 'body', 'mind', 'mind', 'expression', 'action', 'order']);
+function relHead(fn) { return unit('code.journeyData.REL_HEAD_FALLBACK', fn); } // the plain head of a relation, by the function the energy runs (the station keys it by FAMILY)
+export const POOL_DOORS = Object.freeze(['body', 'body', 'mind', 'mind', 'expression', 'action', 'order']); // the doors of the Day Master pools (dmPool below), keys
 // The Day Master pools (STEM.gifts, STEM.shadows): seven faces a stem, in the station's order, the same for all ten
 // stems (REA_02 §5h): the door (the function) of each, Body and Mind doubled, their second face the big one (a
 // gift's wide, a shadow's excess). The door and the face are keys of the code. The phrase and the line are the station's.
