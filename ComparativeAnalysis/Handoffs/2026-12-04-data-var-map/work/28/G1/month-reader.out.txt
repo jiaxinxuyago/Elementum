@@ -1,0 +1,18 @@
+L0b/proof/l0_live (main (L0, the same bytes)) advisor: reader on in 1 jobs, not yet on in 0
+L0b/proof/l0_live (main (L0, the same bytes)) seeker: reader on in 1 jobs, not yet on in 0
+L0b/proof/main_live (main) advisor: reader on in 1 jobs, not yet on in 0
+L0b/proof/main_live (main) seeker: reader on in 1 jobs, not yet on in 0
+G1/proof/A_live (main (L0 jobs)) advisor: reader on in 1 jobs, not yet on in 0
+G1/proof/A_live (main (L0 jobs)) seeker: reader on in 1 jobs, not yet on in 0
+G1/proof/B_live (G1) advisor: reader on in 1 jobs, not yet on in 0
+G1/proof/B_live (G1) seeker: reader on in 0 jobs, not yet on in 1 (c08__seeker at 06:06:08)
+G1/proof/C_live (main (L0 jobs)) advisor: reader on in 1 jobs, not yet on in 0
+G1/proof/C_live (main (L0 jobs)) seeker: reader on in 1 jobs, not yet on in 0
+G2/proof/B_live (G2) advisor: reader on in 1 jobs, not yet on in 0
+G2/proof/B_live (G2) seeker: reader on in 0 jobs, not yet on in 1 (c08__seeker at 04:51:16)
+G3/cap/A_live (main) advisor: reader on in 27 jobs, not yet on in 0
+G3/cap/A_live (main) seeker: reader on in 24 jobs, not yet on in 3 (c13__seeker at 03:57:33, nohour__seeker at 04:14:09, y丁未__seeker at 04:20:12)
+G3/cap/B1_live (G3) advisor: reader on in 27 jobs, not yet on in 0
+G3/cap/B1_live (G3) seeker: reader on in 23 jobs, not yet on in 4 (c08__seeker at 05:14:54, c13__seeker at 05:22:04, nohour__seeker at 05:35:34, y丁未__seeker at 05:41:37)
+G3/cap/B_live (G3) advisor: reader on in 4 jobs, not yet on in 0
+G3/cap/B_live (G3) seeker: reader on in 2 jobs, not yet on in 2 (c13__seeker at 06:20:52, y丁未__seeker at 06:25:01)

@@ -436,3 +436,5 @@ The owner, 9 December, verbatim: "keep going, and after a final QA sweep, retire
 - This settles judgement call 50 (the choice of `00_NAMED/`): the holding folders go.
 
 | B33 | Retire the `00_` holding folders (Q43): move every station file and card under `00_NAMED/`, `00_NEW_AXES/`, `00_NO_AXIS/` to plain axis folders, by tool, no word lost, after B31 | waits for B31 |
+
+The owner, 9 December, verbatim: "Yes, move them to plain axis folders, no words deleted" (Q44). The director's reading of Q43 is confirmed: B33 moves every station file and card under the `00_` folders to plain axis folders by tool, deletes no word, and runs after B31's QA sweep.
