@@ -497,3 +497,10 @@ The mend is with L0's builder in `scratchpad/wtP7` (on part 7). The stack's side
 The cold open of the live build, gzip: main 796.97 KB, the stack before the mend 991.72 KB, now 870.54 KB (the app core's part 556.89, 749.20, 627.48: back under the 730 KB the watchdog is sized for, so S3 needs no change on live). The dev build's app core part is 781.06 KB.
 
 Running: the stack's side of the gate walk from the mended builds (`scratchpad/W1/run_gate_B.sh one|two`), main's last walk (the reading routes at the raised cap), and the check of the mend by the stack's checker (`work/28/W1check/CHECK2.md`).
+
+09:25 UTC, 9 December: the check of the mend (`work/28/W1check/CHECK2.md`): PASS WITH NOTES, no must fix. The worst fault is not there: no unit marked dev only is read by a live screen, derived three ways without the marks (the readers all stand behind the DP2 door, main's live dist parsed holds none of the dev words but 52 coincidences, and the value proofs with the dev part withheld equal main). The two files joined are the old file to the unit, the gate is red on the old live dist and green on the new, the dev link's values hold, S4 and S1 agreed. Main's side of the gate walk is whole: four captures, each passes the tool's `check`.
+
+Two should fix, which the checker would leave for wave 2. The director mends both now, because the push should hold no dev only word at all and the cost is a restart of the stack's walks (15 minutes in):
+- T2: one dev only unit is still in the live part (`code.AlmanacViews.CUE`, `label > read`, ". Read it"). The builder's word test passed it by chance. It is marked and its reader moved to the dev door, and the word test becomes strict (a unit is a whole string or template of main's live code, parsed).
+- T1: the kit runs the value proofs once more with the dev part withheld, so a live reader of a dev only unit (a blank on elementum.life, none today) is seen. Both proofs join the list every batch gives in `work/BRIEF_G.md`.
+A small mend after a passed check: no further check, the gate walk reads the new builds (`dist_w3_*`).

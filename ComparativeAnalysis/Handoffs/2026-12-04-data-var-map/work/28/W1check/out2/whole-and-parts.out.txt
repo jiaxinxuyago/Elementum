@@ -1,0 +1,13 @@
+the stack before: 8733 units. The mend: 7409 in reading-content.json and 1324 in reading-content.dev.json, 8733 together. In both files: 0. Lost: 0. Changed: 0. New: 0
+out of reach marks: 233 before, 233 in the two files, the same set: true
+the digest the file names: before d961fb5eee14, now d961fb5eee14, the same: true
+sha256 of the variables: the old file as it stands d961fb5eee14, the two files joined and sorted d961fb5eee14, the old file sorted d961fb5eee14
+the main file names its part: {"dev":{"file":"reading-content.dev.json","dev_only":true,"variables":69,"units":1324,"out_of_reach":40,"digest":"sha256:fecad2e68918e012863a6f9cfe9248dc08cec94e70b89633c81be68ff3d450e5"}}. The part's own digest: fecad2e68918
+a reader of the main file alone: a dev only unit reads null, a live unit "The Candle"
+after addPart: the dev only unit reads "Even on every measure". Parts: dev
+  refused: the same part a second time with another digest (reading content: another part "dev" is joined already)
+  refused: a part whose digest is not the one the file names (reading content: the part "dev" is not the one the file was built with. Build both again: node tools/build-rea)
+  refused: a part that brings a unit the file holds (reading content: the unit STEM.archetype_name > - > 丁 > - > - sits in two parts (the part "dev" brings it agai)
+  refused: a part the file does not name (reading content: the file names no part "other")
+  NOT REFUSED: a part with a changed word and the same digest (the digest is not worked out again by the reader)
+  refused: joinVariables of the node tools with one unit in two trees (reading content: the unit v > - > m > - > - sits in two parts (met again in b))

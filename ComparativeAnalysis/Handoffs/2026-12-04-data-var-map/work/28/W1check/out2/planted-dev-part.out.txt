@@ -1,0 +1,37 @@
+scratch checkout at 37779ec7, nothing committed
+--- 1. one word changed by hand in reading-content.dev.json (code.AlmanacDayB1.condition_head)
+✗ Elementum_App/src/content/reading-content.json is not what the station gives today: 1 unit drifts. Never edit it by hand: run node tools/build-reading-content.mjs
+  the file and the station differ: code.AlmanacDayB1.condition_head > one > even > -: the file "Level on every measure", the station "Even on every measure"
+content --check exit 1
+The md twins agree with the station: 284 twins, 8804 editable words, the sync base is current, every generated file is as a tool wrote it, and every copy in code of a word written from an md twin that can be read at its place holds it.
+md --check exit 0
+✗ 7. the digest of the file is the digest of the whole, and its counts are the whole's: held 7409 + dev 1324, whole 8733
+✗ qa-reading-content: 2 of 42 checks failed
+qa-reading-content exit 1
+station file: Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json
+--- 2. one station word of a dev only unit changed (tpl_year · feel), the content files not built again
+✗ Elementum_App/src/content/reading-content.json is not what the station gives today: 1 unit drifts. Never edit it by hand: run node tools/build-reading-content.mjs
+  the file and the station differ: tpl_year · feel > sign 丁未 > action.even > - > -: the file "Work and reward keep an honest pace in the Fire Goat", the station "Work and reward keep a fair pace in the Fire Goat ye"
+content --check exit 1
+✗ 1 word differs between an md twin and its station JSON. Run node tools/sync-md-to-station.mjs in Elementum_App: it writes an md edit into the JSON, brings the md up to a JSON edit, and stops on a word changed on both sides.
+  by_axis/md/TEMPLATED/tpl_year.md line 106, units["feel.丁未.action.even"]: the md has "Work and reward keep an honest pace in the Fire Goat year. What you pu…", the JSON has "Work and reward keep a fair pace in the Fire Goat year. What you put i…"
+✗ Reading/Database/templates/by_axis/md/_sync_base.json is not the sync base of the station of today. Run node tools/sync-md-to-station.mjs (or node tools/build-template-twins.mjs).
+md --check exit 1
+✓ qa-reading-content: the reader gives the file's own words (8733 units of 283 variables through unit(), 233 out of reach, 7409 units in the file and 1324 in the dev only part, no unit in both, the early slice's 60 units equal the whole file's, a miss is null and reported). 42 checks.
+qa-reading-content exit 0
+--- 3. a dev only variable copied by hand into reading-content.json too (a unit in two files)
+✗ Elementum_App/src/content/reading-content.eager.json and Elementum_App/src/content/reading-content.json differ on tpl_compat · teaser. Never edit it by hand: run node tools/build-reading-content.mjs
+content --check exit 1
+The md twins agree with the station: 284 twins, 8804 editable words, the sync base is current, every generated file is as a tool wrote it, and every copy in code of a word written from an md twin that can be read at its place holds it.
+md --check exit 0
+
+Node.js v22.23.5
+qa-reading-content exit 1
+the door refuses to load: reading content: the unit code.AlmanacDayB1.condition_head > - > one > even > - sits in two parts (the part "dev" brings
+0
+--- on the stack before the mend (8cb8ac27): the same word changed by hand in the one content file
+The md twins agree with the station: 284 twins, 8814 editable words, the sync base is current, every generated file is as a tool wrote it, and every copy in code of a word written from an md twin that
+md --check exit 0
+  the file and the station differ: code.AlmanacDayB1.condition_head > one > even > -: the file "Level on every measure", the station "Even on every measure"
+content --check exit 1
+0

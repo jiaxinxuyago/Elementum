@@ -1,0 +1,6 @@
+fixed addresses named by the live dist's code: {"in the live part":19,"ONLY IN THE DEV PART":0,"in neither (a probe)":2,"member not typed":24}
+  in neither (a probe): code.AlmanacViews.also_touched > also > (a value)   in AlmanacViews
+  in neither (a probe): code.AlmanacViews.also_touched > quiet > (a value)   in AlmanacViews
+  mixed: code.AlmanacViews.CODEX_NOTE > The Council is a dev only member. The live code types that member's name in: AlmanacViews, CodexScreen
+  mixed: code.DomainsViews.claim > one > even is dev only, and the member also holds live forms
+  mixed: code.yearSign.YEAR_ANIMAL > frame > unwritten is dev only, and the member also holds live forms

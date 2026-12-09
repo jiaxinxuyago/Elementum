@@ -14,3 +14,50 @@ cases: 117. Leaves compared: 1439844. Station keys the charts reached: 1857 (0 r
 whole dumps byte for byte the same: true
 PASS: 0 differences
 == G3 values (the year reading is dev only: its lines must differ here, and nothing else)
+exit 1
+1a. tpl_almanac units: 1615 keys asked (the 369 written ones the pages read and every key the resolver's templates can build), 0 differ. PUSH units (the worker's, never asked by the resolver): 15
+1b. tpl_chapters year lines and landings: 402 keys asked, 0 differ
+1c. tpl_depth year bond and year domain: 139 keys asked, 0 differ
+1d. tpl_year units: 4553 keys asked (all 1225 written ones and every key the resolver's templates can build, present and lived), 1225 differ
+2. src/engine/almanac/index.js: 21 exports of main, 21 deep-equal, gone 0
+2. src/engine/almanac/yearSign.js: 3 exports of main, 3 deep-equal, gone 0, new: YEAR_ANIMAL_KEY
+2. src/engine/almanac/yearReactions.js: 4 exports of main, 4 deep-equal, gone 0
+2. src/engine/almanac/heluo.js: 6 exports of main, 6 deep-equal, gone 0, new: hexName
+2. src/engine/calculator.js: 23 exports of main, 23 deep-equal, gone 0
+2. src/components/dashboard/almanac/almanacResolve.js: 3 exports of main, 3 deep-equal, gone 0, new: almanacWords, chapterWords, depthWords
+2. src/components/dashboard/almanac/yearResolve.js: 2 exports of main, 2 deep-equal, gone 0, new: yearWords
+3. resolvers and engine year functions: 12114 outputs compared on 27 invented charts and 53 days, 1350 differ
+FAIL: 2575 differences
+the kinds of line that differ:
+     40 year key
+
+== G3 part 3 by function, the dev only part NOT joined
+      0 of  1431 differ  resolveAlmanac day
+      0 of  1431 differ  resolveAlmanac hub
+      0 of  1431 differ  resolveAlmanac month
+      0 of  1431 differ  resolveAlmanac year
+    891 of  1431 differ  resolveYear (the year reading, dev only)
+          the first: main {"sign":{"baziYear":2026,"start":"2026-02-04","end":"2027-02-03","stem":"丙","branch":"午"," | the tree null
+    459 of  1431 differ  resolveYear (the year reading, dev only), lived
+          the first: main {"sign":{"baziYear":2025,"start":"2025-02-03","end":"2026-02-03","stem":"乙","branch":"巳"," | the tree null
+      0 of  1431 differ  yearSign
+      0 of  1431 differ  almanacPushCodes
+      0 of   486 differ  yearPlan
+      0 of    23 differ  worldSign
+      0 of    64 differ  hexOf
+      0 of    66 differ  linesOf
+12087 outputs, 1350 differ
+== the same with the part joined (as the dev build stands)
+      0 of  1431 differ  resolveAlmanac day
+      0 of  1431 differ  resolveAlmanac hub
+      0 of  1431 differ  resolveAlmanac month
+      0 of  1431 differ  resolveAlmanac year
+      0 of  1431 differ  resolveYear (the year reading, dev only)
+      0 of  1431 differ  resolveYear (the year reading, dev only), lived
+      0 of  1431 differ  yearSign
+      0 of  1431 differ  almanacPushCodes
+      0 of   486 differ  yearPlan
+      0 of    23 differ  worldSign
+      0 of    64 differ  hexOf
+      0 of    66 differ  linesOf
+12087 outputs, 0 differ

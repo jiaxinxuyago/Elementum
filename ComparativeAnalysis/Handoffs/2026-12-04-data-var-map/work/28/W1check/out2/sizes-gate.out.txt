@@ -1,0 +1,22 @@
+== sizes on the stack's old live build (scratchpad/W1/dist_w1_live), run from the mend's tree
+    assets/readingResolve-DBB4Fknb.js 29.54 KB (10.67 KB gzip)
+⚠ the app core's part is 749.20 KB gzip: the 30 s watchdog of App.jsx (CHUNK_WATCHDOG_MS) is sized for about 730 KB gzip. Not a failure: look at the watchdog while both content chunks ride here
+a live dist (no DevBar chunk). The dev only part "dev" (1324 units, reading-content.dev.json): the file is in no chunk, 1018 of its 1018 units of 40 letters or more are in the dist as words
+precached by the service worker: 50 files, the largest assets/reading-content-CKOA9uBf.js 1428.19 KB (the line is 2048.00 KB, 2 MiB)
+✗ the live dist holds the words of 1018 dev only units, the first: "The whole of {year}, with its turning points and its two signs, opens "
+exit 1
+== sizes on scratchpad/W1/dist_w2_live
+a live dist (no DevBar chunk). The dev only part "dev" (1324 units, reading-content.dev.json): the file is in no chunk, 0 of its 1018 units of 40 letters or more are in the dist as words
+precached by the service worker: 50 files, the largest assets/reading-content-DvBzSDqJ.js 1038.22 KB (the line is 2048.00 KB, 2 MiB)
+✓ the content file rides alone in its reading-content chunk, off the start-up load, and every precached file is under 2 MiB
+exit 0
+== sizes on scratchpad/W1/dist_w2_dev
+    assets/appCore-Br9Tkr-L.css 204.09 KB (35.62 KB gzip)
+    assets/AlmanacViews-ICGhuRTs.js 123.26 KB (34.41 KB gzip)
+⚠ the app core's part is 781.06 KB gzip: the 30 s watchdog of App.jsx (CHUNK_WATCHDOG_MS) is sized for about 730 KB gzip. Not a failure: look at the watchdog while both content chunks ride here
+a dev dist (it has a DevBar chunk). The dev only part "dev" (1324 units) rides in: reading-dev-Dn083kId.js (391.18 KB raw, 123.72 KB gzip). In the app core's static imports: yes
+precached by the service worker: 52 files, the largest assets/reading-content-BLqFMFv5.js 1038.22 KB (the line is 2048.00 KB, 2 MiB)
+✓ the content file rides alone in its reading-content chunk, off the start-up load, and every precached file is under 2 MiB
+exit 0
+== the dev part by what the word net of the gate can see
+1324 units: 1018 of 40 letters or more ( 59 of them hold a fill-in, whose name the net counts as letters, so the net cannot find them typed in code), 306 shorter, seen by the mark alone. Units with a fill-in: 76

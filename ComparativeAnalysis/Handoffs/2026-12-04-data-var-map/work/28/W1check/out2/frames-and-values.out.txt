@@ -1,0 +1,40 @@
+== frames.mjs on the mend, the dev part joined (the dev build)
+718 frames asked over inputs a page can hand them, 0 differ from the expression main typed
+79 stray inputs no page can hand them, 77 give other words than main's expression (main prints the raw value, the stack prints nothing or keeps the fill-in). The first of them:
+  stray stand style 0: main "Leans inward" | stack null
+exit 0
+== frames.mjs on the mend, the dev part NOT joined (the live build): the helpers that then give other words
+exit 1
+  ✗ yearUnwritten Fire Rooster: main "The reading for the Fire Rooster year is being written." | stack ""
+  ✗ yearUnwritten Fire Dog: main "The reading for the Fire Dog year is being written." | stack ""
+718 frames asked over inputs a page can hand them, 77 differ from the expression main typed
+      6 conditionHead
+      4 landHead
+      2 lockWholeYear
+      1 the note of the day page door
+      4 the tile label
+     23 yearUnwritten
+  ✗ conditionHead 3/3: main "Even on every measure" | stack null
+  ✗ conditionHead 3/3: main "Even on every measure" | stack null
+  ✗ conditionHead 5/1: main "Stamina runs highest, Focus lowest" | stack null
+  ✗ conditionHead 5/1: main "Mood runs highest, Closeness lowest" | stack null
+  ✗ conditionHead 4/2: main "Stamina runs highest, Focus lowest" | stack null
+  ✗ conditionHead 4/2: main "Mood runs highest, Closeness lowest" | stack null
+  ✗ landHead : main "A quiet month in every part" | stack null
+  ✗ the tile label : main "Where this month lands in your life. A quiet month in every part. Read each part" | stack "Where this month lands in your life. nullnull"
+== G3 values.mjs on the mend, the part joined
+2. src/components/dashboard/almanac/yearResolve.js: 2 exports of main, 2 deep-equal, gone 0, new: yearWords
+3. resolvers and engine year functions: 12114 outputs compared on 27 invented charts and 53 days, 0 differ
+PASS: 0 differences
+== the dev part joined (as the dev build stands), the mend against main
+dumped 72 exports of 15 modules to ex.p7j.json (908832 bytes)
+G1 exports: byte for byte main's
+resolver outputs of 27 cases (DP2 true) -> rsd.main.json (9740129 bytes). Calls that threw: none
+resolver outputs of 27 cases (DP2 true) -> rsd.p7.json (9740129 bytes). Calls that threw: none
+G1 resolvers, dev design: byte for byte main's
+resolver outputs of 27 cases (DP2 false) -> rs.p7j.json (9760839 bytes). Calls that threw: none
+G1 resolvers, live design: byte for byte main's
+117 cases, 6 modules -> v.p7j.json (86969550 bytes)
+G2 values: byte for byte main's
+checks: 74815. differences: 0
+PASS

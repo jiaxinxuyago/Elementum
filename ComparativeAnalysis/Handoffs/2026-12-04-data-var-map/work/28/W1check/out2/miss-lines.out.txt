@@ -1,0 +1,18 @@
+miss lines a dev build would write, counted with the merger's hook on the mend (37779ec7):
+  the modules of G1 loading: 0
+  G1 resolvers, live design: 0
+  G1 resolvers, dev design: 0
+  G2 values: 0
+  the Almanac resolvers and the year reading on 27 charts and 53 days: 0
+  frames.mjs (it asks strays on purpose): 9
+[reading content] the whole file: no unit at code.MetricBars.stand_words > - > 0 > style > -
+[reading content] the whole file: no unit at code.MetricBars.stand_words > - > 0 > trait > -
+[reading content] the whole file: no unit at code.MetricBars.stand_words > - > 2.5 > style > -
+[reading content] the whole file: no unit at code.MetricBars.stand_words > - > 2.5 > trait > -
+[reading content] the whole file: no unit at code.MetricBars.stand_words > - > 6 > style > -
+[reading content] the whole file: no unit at code.MetricBars.stand_words > - > 6 > trait > -
+[reading content] the whole file: no unit at code.MetricBars.stand_words > - > undefined > style > -
+[reading content] the whole file: no unit at code.MetricBars.stand_words > - > undefined > trait > -
+[reading content] the whole file: no unit at code.archetypeSchema.ELEMENTS > - >  > - > -
+  the same Almanac run with the dev part NOT joined (the live build has no console line, this shows what would miss):
+    13 lines:      13 code.yearReactions.REACTION_ID;
