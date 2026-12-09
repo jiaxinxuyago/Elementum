@@ -100,3 +100,28 @@ to 583.04 KB gzip. The old `content` chunk 537.48 to 376.27 KB raw (content/doma
 - Left in `work/CLEANUP.md` (12 lines, G5): the MetricBars frame of `JourneyStage.jsx:1375, 1417` and `DepthViews.jsx:223`
   (G4's file holds the same frame), GATE_ZH (read by no file), the draft lines, the number words NUMW and NUM, the two
   files no batch owns, the " Gate" cut, more uncounted words of DomainsViews and the J1 files.
+
+## Screens (after the director's word, 9 December evening)
+
+Head `9cd19836`. Walked with the tool of wtG5 (part 7, capture logic 6) through the slot, the scope of side A
+(`scratchpad/W1/gate/B_live`, `B_dev`: main's builds as they are now): c08, three tiers, every route, `--par 2`.
+Walks in `scratchpad/G5/walk/`, both `check` sound.
+
+- Live (`compare_live.out.txt`): 1,632 screens in both, 1,632 the same byte for byte, 0 differ, 0 only in one run.
+- Dev (`compare_dev.out.txt`): 2,616 in both, 2,616 the same, 0 differ, 0 only in one run.
+- No screen differs in text, so no text rewalk was due.
+- Pixels, read as MERGE.md says, against the pixel table of wave 1's own A and B walks (`ctl_w1_live.out.txt`,
+  `ctl_w1_dev.out.txt`): live 157 screenshots differ (wave 1 A against B: 88), dev 204 (159). The large boxes are the
+  same boxes in both tables (the reveal 124 to 329 by 389 to 534: 19 and 20 live, 23 and 15 dev). Looked at by crop
+  (`next.png`, `dm.png`, `gate.png`, `codex.png`): differences spread over many rows of lines G5 never touched.
+  One box sits on one line on 12 dev screens and not in the control: the heading "Ask your Mentor" of the upgrade
+  modal (UpgradeModal.jsx, not a G5 file; the entry chunk of both dev builds is the same bytes but the chunk names it
+  lists). Rewalked on both sides with shots (`compare_rewalk_draw.out.txt`, c08 free app-draw): 107 of 107 the same text,
+  the box moved to one other screen and left the screen it was on: the modal's own timing, walk noise. No box of one
+  word repeats on the G5 lines.
+- Planted break (`compare_planted.out.txt`): AcrossChart "When it comes" to "When it arrives" in a scratch change of the
+  station (reverted), live build, c08 free app-reading, beside the head's live build: 119 of 120 the same, 1 differs and
+  is named: `c08|free|app-reading|… > button:Read Metal, your Order#0`, "WHEN IT COMES" against "WHEN IT ARRIVES". The
+  same noise boxes appear between these two builds as in the main compare.
+- Dists walked: live tree sha1 21cada89048d7be9cacfa69de4363f97cc6e99f5 (rebuilt once after a disk scare, the same
+  bytes), dev ca4a4fb1bdb3e91de45b74a0fe14d4a8841a4460.

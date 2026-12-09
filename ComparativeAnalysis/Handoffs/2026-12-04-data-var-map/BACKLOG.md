@@ -550,3 +550,17 @@ The QA baseline was paused at 7 of 81 live jobs (17:40) so G4 and G5 walk side b
 - Pixels, read: live 126 differ (main vs wave 1 gave 88), largest 0.60% apart from the hint screen. Dev 206 (159), largest 0.53%. The boxes that repeat (Codex column, compat measures tile, friend form year wheel) repeat the same way in main vs wave 1. Nothing over 1%.
 - Report: `work/29/G4/SUMMARY.md`. Walks: `scratchpad/G4/walk/`.
 - Disk: the scratch disk hit 99% during G5's walk. I removed 14 worktrees of landed batches and 10 scratch folders from before wave 1 (all landed work, no repo file touched). 24 GB free.
+
+### 2026-12-09: G5 screen walk passed (head 9cd19836 on 533dbb9c)
+
+- The text-node split at `DepthViews.jsx:307` is mended by `seatHeadParts` in journeyWords.js (cuts the station line by shape, no word typed). SSR proof: 8,019 of 8,019 renders with the same markup.
+- Walk: c08, three tiers, every route, against `W1/gate/B_*`. Live 1,632 of 1,632 the same. Dev 2,616 of 2,616 the same.
+- Planted break ("When it arrives") caught on `…> button:Read Metal, your Order#0`.
+- Pixels, read: live 157 (wave 1 control 88), dev 204 (159). One dev box (the "Ask your Mentor" heading of the upgrade modal, not a G5 file) sat on 12 screens. Rewalked with screenshots: it moved to another screen, walk noise.
+- Sizes: cold open 826.11 KB gzip (main 870.54), app core 583.04 KB, old content chunk 376.27 KB raw.
+- Report: `work/29/G5/SUMMARY.md`.
+
+### 2026-12-09: wave 2 merge started
+
+- Brief: `work/29/MERGE2.md`. G4 and G5 share no app source file. They share generated files and one station (`code.AlmanacViews.CODEX_NOTE` and its md twin), the map records and the REA docs.
+- The QA baseline resumed at 7 of the live jobs, one slot.
