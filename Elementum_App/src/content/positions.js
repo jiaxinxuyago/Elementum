@@ -5,20 +5,26 @@
 // pianyin_month_branch, batch authored to it). Configurations are NAMED
 // EVENTS: "The Alchemist inside the Month Gate · 偏印在月支". Every
 // reading DECLARES its ruled domains (canonical taxonomy ×8) first.
-// Station truth: by_axis/json/POSITION/*.json; this file is the
-// deliberate transcription (REA_05).
+// Station truth: by_axis/json/POSITION/*.json.
+// B26 (9 December 2026): the words of the live variables are read from the one
+// content file through the loader (POSITION.domains, POSITION.term, POSITION.term_zh,
+// POSITION.slot_zh, the gate and chapter names, the eight domain names). The keys
+// stay here (owner Q35). The other fields of POSITION_READINGS are tables the map
+// retired (obsolete.json): they stay as they were typed.
 // ===================================================================
+import { unit } from './readingContentLoader.js';
 
-export const GATES = { year: 'Year Gate', month: 'Month Gate', day: 'Day Gate', hour: 'Hour Gate' };
+// the keys of the four gates, in the order of a life
+const GATE_KEYS = ['year', 'month', 'day', 'hour'];
+const gateWords = (form) => Object.fromEntries(GATE_KEYS.map((g) => [g, unit('code.positions.GATES', g, form)]));
+
+export const GATES = gateWords('name');
 export const GATE_ZH = { year: '年柱', month: '月柱', day: '日柱', hour: '时柱' };
 
 // The four life chapters (REA_02 §5e, LOCKED with the POS-D anatomy,
 // owner 2026-08-19): each pillar's era as reading vocabulary — the
 // life_chapter ¶ renders under its chapter name.
-export const CHAPTERS = {
-  year: 'The Early Chapter', month: 'The Rising Chapter',
-  day: 'The Home Chapter', hour: 'The Late Chapter',
-};
+export const CHAPTERS = gateWords('chapter');
 
 // The seat significance ranking (REA_02 §5e, LOCKED, owner 2026-08-19):
 // 月支 > 月干 > 日支 > 时支 > 时干 > 年支 > 年干 — lower = deeper. Drives
@@ -29,35 +35,44 @@ export const SLOT_RANK = {
   hour_branch: 4, hour_stem: 5, year_branch: 6, year_stem: 7,
 };
 
-export const DOMAIN_TAXONOMY = ['Wealth', 'Health', 'Career', 'Love', 'Family', 'Social', 'Mind', 'Growth'];
+// the eight keys in the canonical order, each printed in the station's word for it (today the same word)
+export const DOMAIN_TAXONOMY = ['Wealth', 'Health', 'Career', 'Love', 'Family', 'Social', 'Mind', 'Growth'].map((d) => unit('code.positions.DOMAIN_TAXONOMY', d));
 // (the DOMAIN_DEF one-liners were retired the day they were authored —
 // owner 2026-08-19: domain rows tag their source gate instead; the wording
 // is preserved in REA_02 §5e for a future Codex domains chapter)
 
+// the seat's Chinese name is written in each of the ten POSITION files of its seat, the same word in all ten: read from the first
+const slotZh = (id) => unit('POSITION.slot_zh', id, 'bijian');
 export const SLOTS = [
-  { id: 'year_stem', gate: 'year', kind: 'stem', zh: '年干' },
-  { id: 'year_branch', gate: 'year', kind: 'branch', zh: '年支' },
-  { id: 'month_stem', gate: 'month', kind: 'stem', zh: '月干' },
-  { id: 'month_branch', gate: 'month', kind: 'branch', zh: '月支' },
-  { id: 'day_branch', gate: 'day', kind: 'branch', zh: '日支' },
-  { id: 'hour_stem', gate: 'hour', kind: 'stem', zh: '时干' },
-  { id: 'hour_branch', gate: 'hour', kind: 'branch', zh: '时支' },
+  { id: 'year_stem', gate: 'year', kind: 'stem', zh: slotZh('year_stem') },
+  { id: 'year_branch', gate: 'year', kind: 'branch', zh: slotZh('year_branch') },
+  { id: 'month_stem', gate: 'month', kind: 'stem', zh: slotZh('month_stem') },
+  { id: 'month_branch', gate: 'month', kind: 'branch', zh: slotZh('month_branch') },
+  { id: 'day_branch', gate: 'day', kind: 'branch', zh: slotZh('day_branch') },
+  { id: 'hour_stem', gate: 'hour', kind: 'stem', zh: slotZh('hour_stem') },
+  { id: 'hour_branch', gate: 'hour', kind: 'branch', zh: slotZh('hour_branch') },
 ];
 
-export const positionTerm = (persona, slot) =>
-  `${persona} ${slot.kind === 'stem' ? 'at' : 'inside'} the ${GATES[slot.gate]}`;
-export const positionZh = (godHz, slot) => `${godHz}在${slot.zh}`;
+// The 70 seat names, by god and seat. The callers name the god by its persona name (positionTerm) or its Chinese
+// name (positionZh), as before: both are turned into the god's key here.
+const GOD_ID = { 比肩: 'bijian', 劫财: 'jiecai', 食神: 'shishen', 伤官: 'shangguan', 偏财: 'piancai', 正财: 'zhengcai', 七杀: 'qisha', 正官: 'zhengguan', 偏印: 'pianyin', 正印: 'zhengyin' };
+const GOD_OF_PERSONA = Object.fromEntries(Object.keys(GOD_ID).map((zh) => [unit('GOD.persona_name', zh), GOD_ID[zh]]));
+export const positionTerm = (persona, slot) => unit('POSITION.term', `${GOD_OF_PERSONA[persona]}_${slot.id}`);
+export const positionZh = (godHz, slot) => unit('POSITION.term_zh', `${GOD_ID[godHz]}_${slot.id}`);
 
 // (the SET_PIECES ×5 one-liners were superseded 2026-08-19 by the
 // TG_PATTERN axis — src/content/tgPatterns.js — which carries each
 // pattern's full cell: line + reading + fused_line, owner directive:
 // the relation patterns are the 精华 and a first-class reading angle)
 
+// the parts of life a seat rules (POSITION.domains): two or three, in the station's order
+const domainsOf = (id) => [1, 2, 3].map((i) => unit('POSITION.domains', id, String(i))).filter((d) => d != null);
+
 // The locked corpus ×70, keyed `${godId}_${slotId}`.
 export const POSITION_READINGS = {
   bijian_year_stem: {
     teaser: 'Independence was the family lesson, and you took it early. You still manage on your own before you ask, even when help is right beside you.',
-    domains: ['Social', 'Family'],
+    domains: domainsOf('bijian_year_stem'),
     defline: 'The Twin stands at your Year Gate, in plain view. Your family raised you to stand on your own.',
     reading: 'As a child you were noticed for being capable, and help at home was something you earned. Managing alone won you approval early, and people still meet that capable face first and trust you to carry your share. The cost is that you go without more than the people around you guess, at home and everywhere else.',
     domain_readings: {
@@ -72,7 +87,7 @@ export const POSITION_READINGS = {
   },
   bijian_year_branch: {
     teaser: 'Some part of you grew up fast and private, learning to need very little. That toughness still holds, and people get in only when you decide.',
-    domains: ['Family', 'Growth'],
+    domains: domainsOf('bijian_year_branch'),
     defline: 'The Twin lives inside your Year Gate. Underneath your early years you learned to rely on yourself.',
     reading: 'Your first home expected you to manage, and you were trusted with your own problems before most children are. Being trusted that young taught you to trust yourself before anyone else, which is why you worked out much of what you know without asking. The habit makes you slow to accept help, at home or anywhere, until you have tried alone first.',
     domain_readings: {
@@ -87,7 +102,7 @@ export const POSITION_READINGS = {
   },
   bijian_month_stem: {
     teaser: 'At work you want one task that is fully yours and no one checking it. You stay independent by taking the jobs that leave the method to you.',
-    domains: ['Career', 'Social'],
+    domains: domainsOf('bijian_month_stem'),
     defline: 'The Twin stands at your Month Gate, in plain view. At work you are seen as the one who carries their own weight.',
     reading: 'In study and at work people learn early that a job handed to you comes back done. Doing it yourself is what keeps you sure of your worth, and you put your name to a job from start to finish. The cost is that you carry more alone than you need to. You stay friends with the classmates and colleagues who let you see a task through.',
     domain_readings: {
@@ -102,7 +117,7 @@ export const POSITION_READINGS = {
   },
   bijian_month_branch: {
     teaser: 'You run on your own engine, and what you build without rescue holds.',
-    domains: ['Career', 'Growth'],
+    domains: domainsOf('bijian_month_branch'),
     defline: 'The Twin holds your strongest seat, inside your Month Gate. Your working years run on your own effort.',
     reading: 'Under everything you do at work and in study sits a need to own it, the skill and the result and the name on it. Depending on anyone feels like losing yourself, which is why you put your effort where nobody else can claim it. You finish later than you would beside one trusted colleague, and you accept the delay as the price of owning the result.',
     domain_readings: {
@@ -117,7 +132,7 @@ export const POSITION_READINGS = {
   },
   bijian_day_branch: {
     teaser: 'In love you need an equal, someone with a spine that matches yours. In any bond you want two captains who take turns to steer.',
-    domains: ['Love', 'Social'],
+    domains: domainsOf('bijian_day_branch'),
     defline: 'The Twin lives inside your Day Gate, the seat of your partner. You love as an equal, and only as an equal.',
     reading: 'With anyone close you want two people deciding and neither one in charge, and you lose patience with someone who leans on you for every choice. Equality is how you feel respected, which is why you notice at once when someone starts deciding for you, though you rarely say so. Your friendships run on the same level terms. You grow easier about being looked after once someone has proved they stand level with you.',
     domain_readings: {
@@ -132,7 +147,7 @@ export const POSITION_READINGS = {
   },
   bijian_hour_stem: {
     teaser: 'You make independence look easy in later life. You teach the younger people around you to stand on their own just by letting them watch.',
-    domains: ['Growth', 'Family'],
+    domains: domainsOf('bijian_hour_stem'),
     defline: 'The Twin stands at your Hour Gate, in plain view. People see you run your later life on your own terms.',
     reading: 'Through your Late Chapter you look after yourself and keep your own pace, and the people around you notice. You show who you are by standing on your own, and you would rather do a thing slowly yourself than quickly with help. The cost is that fewer people think to offer, because you seem to need nothing.',
     domain_readings: {
@@ -147,7 +162,7 @@ export const POSITION_READINGS = {
   },
   bijian_hour_branch: {
     teaser: 'In later life you count on a few friends who turned into family, and you give that small circle your best hours.',
-    domains: ['Family', 'Growth'],
+    domains: domainsOf('bijian_hour_branch'),
     defline: 'The Twin lives inside your Hour Gate. Your later years rest on a few people who treat you as their equal.',
     reading: 'In your Late Chapter you keep company only where you are met as an equal, with old friends and with younger people in your family or at work who talk to you as a peer. Dignity matters more to you than comfort, and you turn down help that comes with pity. The cost is the help you go without, and some weeks are harder than they needed to be.',
     domain_readings: {
@@ -162,7 +177,7 @@ export const POSITION_READINGS = {
   },
   jiecai_year_stem: {
     teaser: 'You learned your nerve at a loud family table where everyone competed to be heard, and you still enjoy holding your own in a crowd.',
-    domains: ['Wealth', 'Social'],
+    domains: domainsOf('jiecai_year_stem'),
     defline: 'The Rival stands at your Year Gate, in plain view. You grew up in a bold family where money moved fast.',
     reading: 'You measure yourself against the boldest person around you, wanting to be the one who goes first. Nerve won the most praise in the house you grew up in, and you came to treat each challenge as a test. The cost is that you hate being outdone and say yes to risks you would never have chosen alone.',
     domain_readings: {
@@ -177,7 +192,7 @@ export const POSITION_READINGS = {
   },
   jiecai_year_branch: {
     teaser: 'You grew up where mine and yours blurred, and you learned that loose money costs you relationships before it costs you cash.',
-    domains: ['Family', 'Wealth'],
+    domains: domainsOf('jiecai_year_branch'),
     defline: 'The Rival lives inside your Year Gate. In your first home almost everything was shared, and almost everything was claimed.',
     reading: 'As a child you shared a bed or a bike or a birthday with a sibling or a cousin who wanted their turn. Nothing at home stayed yours for long, which taught you to give quickly and to keep a quiet count. As an adult you say yes to family before you have worked out what it costs you.',
     domain_readings: {
@@ -192,7 +207,7 @@ export const POSITION_READINGS = {
   },
   jiecai_month_stem: {
     teaser: 'At work and in study you compete the way other people breathe, and everyone around you feels it.',
-    domains: ['Career', 'Social'],
+    domains: domainsOf('jiecai_month_stem'),
     defline: 'The Rival stands at your Month Gate, in plain view. At work people see your nerve before anything else.',
     reading: 'You volunteer whenever there is a contest to enter, and the classmate or colleague who ranks first is the one you watch. You prove your worth by winning in the open, and a quiet success that nobody sees barely counts for you. You take your worst knocks on bets you share with someone else, because their half going wrong drags yours down too.',
     domain_readings: {
@@ -207,7 +222,7 @@ export const POSITION_READINGS = {
   },
   jiecai_month_branch: {
     teaser: 'At work you have a gambler’s pulse, and a bold move feels safer to you than waiting. You take your best risks with money that answers to you alone.',
-    domains: ['Career', 'Wealth', 'Social'],
+    domains: domainsOf('jiecai_month_branch'),
     defline: 'The Rival holds your strongest seat, inside your Month Gate. Your working years are built on risk and on people who share it.',
     reading: 'In work and study you need something on the line, and you want the people around you to have put something in too. You measure yourself against whoever is next to you, pushing hardest when a friend is in the race. You build more than you keep through these years, and it rarely troubles you.',
     domain_readings: {
@@ -223,7 +238,7 @@ export const POSITION_READINGS = {
   },
   jiecai_day_branch: {
     teaser: 'In love you are drawn to fire, a bold partner who matches you instead of giving way.',
-    domains: ['Love', 'Wealth'],
+    domains: domainsOf('jiecai_day_branch'),
     defline: 'The Rival lives inside your Day Gate, the seat of your partner. Your love life carries real stakes, in money and in pride.',
     reading: 'In your Home Chapter you want closeness with some contest in it, where every opinion gets argued out. You feel most alive when someone pushes back, and wherever you live you fill the place with debate and shared plans. The cost is that a calm week makes you uneasy, and you pick a fight just to feel close again.',
     domain_readings: {
@@ -238,7 +253,7 @@ export const POSITION_READINGS = {
   },
   jiecai_hour_stem: {
     teaser: 'In later life you treat the young people around you as your favourite rivals, and they copy your daring before your caution.',
-    domains: ['Wealth', 'Growth'],
+    domains: domainsOf('jiecai_hour_stem'),
     defline: 'The Rival stands at your Hour Gate, in plain view. In later life people see your nerve and ask you to back them.',
     reading: 'Through your Late Chapter you keep taking risks in public after most people your age have stopped. Being in the contest keeps you feeling alive, and you learn from the young people you back as much as they learn from you. You say yes to them more than you planned. You lose part of what you give, because you agree before you know what the money is for.',
     domain_readings: {
@@ -253,7 +268,7 @@ export const POSITION_READINGS = {
   },
   jiecai_hour_branch: {
     teaser: 'In later life you pass your boldness on to those who follow you, and you enjoy it most when they turn it into ideas of their own.',
-    domains: ['Family', 'Wealth'],
+    domains: domainsOf('jiecai_hour_branch'),
     defline: 'The Rival lives inside your Hour Gate. What you build in later life you will share, and you will defend your part of it.',
     reading: 'Through your later years you want to be matched by the people after you, valuing that more than being obeyed. You feel respected in a good argument, which draws you to the bold ones among them, and you back them hardest. The cost is that you give them more than you promised yourself and notice only when you count it up later.',
     domain_readings: {
@@ -268,7 +283,7 @@ export const POSITION_READINGS = {
   },
   shishen_year_stem: {
     teaser: 'You spoke warmth as your first language, and you still open doors with charm and good taste.',
-    domains: ['Social', 'Health'],
+    domains: domainsOf('shishen_year_stem'),
     defline: 'The Artisan stands at your Year Gate, in plain view. Warmth and easy charm were the first things people saw in you.',
     reading: 'As a child you drew affection without effort, from the older relatives around you and from children you had only just met. Being liked came so easily that you walk into new places expecting a welcome. You pay for that ease when a welcome does not come, because a cool reception unsettles you more than you let anyone see.',
     domain_readings: {
@@ -283,7 +298,7 @@ export const POSITION_READINGS = {
   },
   shishen_year_branch: {
     teaser: 'You were fed well early on in every sense, and you keep that ease alive by looking after other people.',
-    domains: ['Family', 'Health'],
+    domains: domainsOf('shishen_year_branch'),
     defline: 'The Artisan lives inside your Year Gate. Underneath your early years were comfort and care, given freely.',
     reading: 'Ease came to you early, before you had to earn it, and you trust simple pleasures and take them without apology. Whatever else your first home held, you took a store of warmth from the people who raised you and drew on it in every hard season since. You feel the cost when a task offers no comfort at all, putting such work off longer than you mean to.',
     domain_readings: {
@@ -298,7 +313,7 @@ export const POSITION_READINGS = {
   },
   shishen_month_stem: {
     teaser: 'You follow your appetite more than your ambition, and you earn the most from the work you would gladly do for its own sake.',
-    domains: ['Career', 'Social'],
+    domains: domainsOf('shishen_month_stem'),
     defline: 'The Artisan stands at your Month Gate, in plain view. At work and among friends you are known as the easy, gifted maker.',
     reading: 'In your Rising Chapter much of what you produce looks effortless to the people around you, and most of it is simply work you enjoy. Enjoyment is what drives you, and a job you only endure stalls in your hands. You coast through a smooth year without noticing, and you feel the cost only when it ends.',
     domain_readings: {
@@ -313,7 +328,7 @@ export const POSITION_READINGS = {
   },
   shishen_month_branch: {
     teaser: 'You carry craft in your bones, and you get ahead of louder people through quiet and steady practice at whatever you study or build.',
-    domains: ['Career', 'Health'],
+    domains: domainsOf('shishen_month_branch'),
     defline: 'The Artisan holds your strongest seat, inside your Month Gate. Your working years run on steady craft and a body kept well.',
     reading: 'In your Rising Chapter you put your best energy into learning a craft properly, at work or in your studies. Making things settles you, and you practise for the enjoyment of it more than for anyone’s praise. You pay for it in time with friends and family, because practice takes the evenings they hoped to share with you.',
     domain_readings: {
@@ -328,7 +343,7 @@ export const POSITION_READINGS = {
   },
   shishen_day_branch: {
     teaser: 'You make a warm table the centre of your private life, and anyone gentle who shares it with you feeds you in more ways than one.',
-    domains: ['Love', 'Family', 'Health'],
+    domains: domainsOf('shishen_day_branch'),
     defline: 'The Artisan lives inside your Day Gate, the seat of your partner. Your private life is built around comfort shared at home.',
     reading: 'In your Home Chapter you are happiest when rest and easy company are part of every day, and you are drawn to a partner who enjoys them with you. Ease makes you feel safe, which is why you look after the people close to you through meals and small favours more than through words. You give so much to the people around you that your own rest comes last.',
     domain_readings: {
@@ -344,7 +359,7 @@ export const POSITION_READINGS = {
   },
   shishen_hour_stem: {
     teaser: 'Later in life you do some of your finest making, and you pass your gifts to the people learning beside you.',
-    domains: ['Family', 'Career'],
+    domains: domainsOf('shishen_hour_stem'),
     defline: 'The Artisan stands at your Hour Gate, in plain view. Your later years are known for what you make and give.',
     reading: 'In later life you cook, mend and teach for the younger ones around you, and your generosity shows in all of it. Being useful puts you at ease, and you keep making things for the pleasure of it. In the weeks with no one to make anything for, you sink into easy comfort and your work stalls.',
     domain_readings: {
@@ -359,7 +374,7 @@ export const POSITION_READINGS = {
   },
   shishen_hour_branch: {
     teaser: 'You grow easier with age, sharing the comfort you earned as freely as you enjoy it.',
-    domains: ['Family', 'Health'],
+    domains: domainsOf('shishen_hour_branch'),
     defline: 'The Artisan lives inside your Hour Gate. Your later life settles into good food, deep sleep and people who keep coming back.',
     reading: 'In your Late Chapter you fill your home with younger people and old friends. You have always shown care through a good meal and a warm bed, which is why you keep feeding whoever turns up, from a younger cousin to the apprentice you are training. You treat ease as your reward for the years of effort behind you, and it becomes your one risk when you stop making plans.',
     domain_readings: {
@@ -374,7 +389,7 @@ export const POSITION_READINGS = {
   },
   shangguan_year_stem: {
     teaser: 'You outgrew the script early, and you and authority started rough. You do better every year you pick your own stage.',
-    domains: ['Social', 'Mind'],
+    domains: domainsOf('shangguan_year_stem'),
     defline: 'The Virtuoso stands at your Year Gate, in plain view. You were known early as the bright child who answered back.',
     reading: 'In class you spotted the flaws in lessons and said so before the teacher had finished. Your mind moves faster than others expect, and the company you keep sorts quickly into those who enjoy you and those who resent you. Teachers and older relatives were the first to feel both reactions, back when you were still too young to soften what you said.',
     domain_readings: {
@@ -389,7 +404,7 @@ export const POSITION_READINGS = {
   },
   shangguan_year_branch: {
     teaser: 'You carry an early refusal, because as a child you knew a house rule did not fit you. Your edge becomes brilliance once you stop needing an audience.',
-    domains: ['Family', 'Growth'],
+    domains: domainsOf('shangguan_year_branch'),
     defline: 'The Virtuoso lives inside your Year Gate. Underneath your childhood ran a quiet disagreement with the way things were done at home.',
     reading: 'You asked why before most children do, and the habit of doubting first has stayed with you. You learned early to trust your own judgement over what you were told, growing fastest in places that let you test things for yourself. Some in your family took your honesty for defiance, and you still bristle when anyone calls it that.',
     domain_readings: {
@@ -404,7 +419,7 @@ export const POSITION_READINGS = {
   },
   shangguan_month_stem: {
     teaser: 'You show your talent first and your discipline later, and both are real. You get in the door on the first and stay on the second.',
-    domains: ['Career', 'Social'],
+    domains: domainsOf('shangguan_month_stem'),
     defline: 'The Virtuoso stands at your Month Gate, in plain view. At work and among friends you are seen as gifted and hard to manage.',
     reading: 'At work and in class you run out of patience quickly with rules that exist only for show. You need your work to be judged fairly, shining under bosses who reward results and stalling under bosses who want obedience. Your friends are the people who enjoy your sharpest remarks, and you have lost a few who did not. You lose interest fast in any job that wants you quieter.',
     domain_readings: {
@@ -419,7 +434,7 @@ export const POSITION_READINGS = {
   },
   shangguan_month_branch: {
     teaser: 'In work and study you cannot leave a flaw alone, and you earn best where people want your notes.',
-    domains: ['Career', 'Mind'],
+    domains: domainsOf('shangguan_month_branch'),
     defline: 'The Virtuoso holds your strongest seat, inside your Month Gate. Your working years run on seeing how everything could be better.',
     reading: 'Good enough has never felt finished to you, and at work or in class you hold every plan and process to the version it could be. You keep at it long after others have moved on, and you miss deadlines that a rougher version would have met. Managers find you tiring and colleagues find you useful, a double name you are proud of.',
     domain_readings: {
@@ -434,7 +449,7 @@ export const POSITION_READINGS = {
   },
   shangguan_day_branch: {
     teaser: 'In love you need someone who applauds, and you notice at once when the applause stops. You love best side by side against the world, never against each other.',
-    domains: ['Love', 'Mind'],
+    domains: domainsOf('shangguan_day_branch'),
     defline: 'The Virtuoso lives inside your Day Gate, the seat of your partner. Your closest bond runs on talk, wit and honesty.',
     reading: 'You want a partner quick enough to argue with and warm enough to praise you, and anyone who only agrees soon bores you. Being understood is how you feel loved, and you say exactly what you notice, with the sharpest of it landing on the person you care about most. From your mid-thirties your closest bonds run on these talks. You trust anyone who answers your honesty with their own.',
     domain_readings: {
@@ -449,7 +464,7 @@ export const POSITION_READINGS = {
   },
   shangguan_hour_stem: {
     teaser: 'You do your boldest work in later life, and you say things plainly enough for the young to quote you.',
-    domains: ['Career', 'Growth'],
+    domains: domainsOf('shangguan_hour_stem'),
     defline: 'The Virtuoso stands at your Hour Gate, in plain view. Your later years are when people hear you most clearly.',
     reading: 'From your late forties you speak more freely each year, at a point when most people expect you to ease off. Saying the true thing matters more to you than a title, and you say it in public while some who hold rank resent it. You pass your talent to the people after you, along with your dislike of being told what to do.',
     domain_readings: {
@@ -464,7 +479,7 @@ export const POSITION_READINGS = {
   },
   shangguan_hour_branch: {
     teaser: 'In your later years you keep making, correcting and dazzling, and your voice does not retire. Staying in the conversation is what keeps you sharp.',
-    domains: ['Family', 'Mind'],
+    domains: domainsOf('shangguan_hour_branch'),
     defline: 'The Virtuoso lives inside your Hour Gate. Your later life stays full of ideas, opinions and people who argue back.',
     reading: 'In your Late Chapter you keep saying what you think and look for younger people who will take you on. Being heard is how you feel alive, and the ones who stand up to you become your favourites. You give them your sharpest wit and your newest plans. The cost is that only the few who also get your warmth stay close to you.',
     domain_readings: {
@@ -479,7 +494,7 @@ export const POSITION_READINGS = {
   },
   piancai_year_stem: {
     teaser: 'You find your money on the move and through strangers, and rarely by sitting still.',
-    domains: ['Wealth', 'Family'],
+    domains: domainsOf('piancai_year_stem'),
     defline: 'The Horizon stands at your Year Gate, in plain view. Your first home spent openly on people and on chances.',
     reading: 'Money moved freely in the house you grew up in, and you learned early to spot a chance quickly and to hold your cash loosely. As a child you met a steady stream of guests and relatives, watching how one contact led to the next. That ease with risk has served you well, though you still give faster than you keep.',
     domain_readings: {
@@ -494,7 +509,7 @@ export const POSITION_READINGS = {
   },
   piancai_year_branch: {
     teaser: 'You find more of your openings far from home, farther than feels comfortable, and you go after them anyway.',
-    domains: ['Family', 'Wealth'],
+    domains: domainsOf('piancai_year_branch'),
     defline: 'The Horizon lives inside your Year Gate. Underneath your settled surface sits a pull toward somewhere else, carried down your family.',
     reading: 'As a child you were drawn to anywhere beyond your own street, and talk of elsewhere at home held you longest. Distance feels like possibility to you, and a plan with a ticket in it wakes you up. You feel most alive in unfamiliar places. The cost is that an ordinary week at home bores you before it has had a chance to work.',
     domain_readings: {
@@ -509,7 +524,7 @@ export const POSITION_READINGS = {
   },
   piancai_month_stem: {
     teaser: 'You find work and money through people, and your circle and your income grow together.',
-    domains: ['Career', 'Wealth', 'Social'],
+    domains: domainsOf('piancai_month_stem'),
     defline: 'The Horizon stands at your Month Gate, in plain view. At work you are known as the one who spots the opening first.',
     reading: 'You want to be where things are moving, at the meeting or the party where the next lead turns up. Your chances arrive through conversation, and you spend your working and studying years meeting people and saying yes to most invitations. You let money go the same way it comes, through gifts and plans that drift.',
     domain_readings: {
@@ -525,7 +540,7 @@ export const POSITION_READINGS = {
   },
   piancai_month_branch: {
     teaser: 'You work on a trader’s instinct, sensing where value is heading before it moves, and you back that sense out in the field.',
-    domains: ['Career', 'Wealth'],
+    domains: domainsOf('piancai_month_branch'),
     defline: 'The Horizon lives inside your Month Gate. Under your working years runs a quiet sense of where value is about to move.',
     reading: 'You read where prices, people and fashions are heading before most of the people around you, and you build your work on that read. You trust it more than any plan, which is why you earn in waves, with strong seasons followed by flat ones. From your late teens to your mid-thirties you are still finding out which of your hunches pay.',
     domain_readings: {
@@ -540,7 +555,7 @@ export const POSITION_READINGS = {
   },
   piancai_day_branch: {
     teaser: 'You let new people and their plans into your private life, and they open doors you would not find alone. For you, love is also where opportunity walks in.',
-    domains: ['Love', 'Social', 'Wealth'],
+    domains: domainsOf('piancai_day_branch'),
     defline: 'The Horizon lives inside your Day Gate, the seat of your partner. Your private life always has an opening in it.',
     reading: 'You want a home life with somewhere to go in it, and your appetite for new chances does not switch off at the front door. The cost is that love and business blur, and a quiet weekend with someone close turns into planning the next venture. That pull is strongest in your Home Chapter, the years from your mid-thirties to your late forties.',
     domain_readings: {
@@ -556,7 +571,7 @@ export const POSITION_READINGS = {
   },
   piancai_hour_stem: {
     teaser: 'You keep a wide door open in later life, and you say yes to late ventures and late windfalls.',
-    domains: ['Wealth', 'Growth'],
+    domains: domainsOf('piancai_hour_stem'),
     defline: 'The Horizon stands at your Hour Gate, in plain view. People see your later years as busy with new chances and new ventures.',
     reading: 'In your Late Chapter you keep finding openings long after most people have settled. A fresh start keeps you sharp, and you take on a new venture while others your age are winding down. In those years you also give the people coming up behind you more of your time and money than you planned. You care more about what you start than about what you keep.',
     domain_readings: {
@@ -571,7 +586,7 @@ export const POSITION_READINGS = {
   },
   piancai_hour_branch: {
     teaser: 'In later life you keep your world wide, with a bag half packed and a reason to visit someone far away.',
-    domains: ['Family', 'Wealth'],
+    domains: domainsOf('piancai_hour_branch'),
     defline: 'The Horizon lives inside your Hour Gate. Underneath your later years runs a wish to keep moving and keep meeting people.',
     reading: 'From your late forties on you want plans on the calendar and younger people arriving from far away to see you. New places and new company keep you lively, and you say yes to almost every trip and every visit. The cost is that you spend on travel without much counting, and a quiet year weighs on you more than a busy one.',
     domain_readings: {
@@ -586,7 +601,7 @@ export const POSITION_READINGS = {
   },
   zhengcai_year_stem: {
     teaser: 'You learned early what things cost, and it shows in how carefully you build.',
-    domains: ['Wealth', 'Family'],
+    domains: domainsOf('zhengcai_year_stem'),
     defline: 'The Steward stands at your Year Gate, in plain view. Your first home ran on care, counting and things kept.',
     reading: 'You grew up where money was spoken about plainly and spent with a plan, and that good sense was the first thing people saw in your family. Care with money reached you as safety, and you still feel calm when the accounts are in order and uneasy when they are not. The habits you formed before sixteen come back to you whenever money gets tight, and they steady you when others stall.',
     domain_readings: {
@@ -601,7 +616,7 @@ export const POSITION_READINGS = {
   },
   zhengcai_year_branch: {
     teaser: 'Your thrift goes back to your first home, and you grow your savings quietly, earlier than anyone notices.',
-    domains: ['Family', 'Wealth'],
+    domains: domainsOf('zhengcai_year_branch'),
     defline: 'The Steward lives inside your Year Gate. Underneath your first years lay a careful home where nothing was wasted.',
     reading: 'You picked up your family\'s habits with money long before you had words for them, and they still shape how you feel about spending. Thrift felt like safety when you were small, and a purchase without a reason feels wrong to you even now. Your relatives remain the people you turn to first, and they turn to you. The cost is that pleasure bought with money arrives with a small bill of guilt.',
     domain_readings: {
@@ -616,7 +631,7 @@ export const POSITION_READINGS = {
   },
   zhengcai_month_stem: {
     teaser: 'You choose steady roles with real budgets over flashier work, and you keep the value in your care safe.',
-    domains: ['Career', 'Wealth'],
+    domains: domainsOf('zhengcai_month_stem'),
     defline: 'The Steward stands at your Month Gate, in plain view. At work you are known as the one trusted with the money.',
     reading: 'In every place you work or study you are handed the jobs that need careful hands, the rota, the shared money or the thing that must not go wrong. Being relied on tells you that you matter, and you take on other people’s messes and sort them without fuss. Your pay rises a step at a time, and every step is one you clearly earned. The cost is that you do more than your job description says and rarely ask for credit.',
     domain_readings: {
@@ -631,7 +646,7 @@ export const POSITION_READINGS = {
   },
   zhengcai_month_branch: {
     teaser: 'You stand on earned ground at work, with income you could account for line by line.',
-    domains: ['Career', 'Wealth'],
+    domains: domainsOf('zhengcai_month_branch'),
     defline: 'The Steward lives inside your Month Gate. Your working years rest on steady effort and money you have plainly earned.',
     reading: 'You want to build something that lasts, a skill kept up and savings that grow each year. You trust only what you have earned yourself, turning down quick gains that would ask you to become someone else. The cost is a tight grip, and you take less pleasure in what you have built than it could give you.',
     domain_readings: {
@@ -646,7 +661,7 @@ export const POSITION_READINGS = {
   },
   zhengcai_day_branch: {
     teaser: 'You want a steady partner who keeps what you build and builds what you keep. You tend love the way you tend your savings, a little every week.',
-    domains: ['Love', 'Family'],
+    domains: domainsOf('zhengcai_day_branch'),
     defline: 'The Steward lives inside your Day Gate, the seat of your partner. Your private life is built on steady, practical care.',
     reading: 'You love by providing, with the bills paid and food in the cupboard on ordinary days. Steadiness is how you feel safe, and you want a partner who values upkeep as much as you do. The cost comes when care turns into chores, and the people around you stop hearing the love in them. The people you love come to rely on the calm you keep, which is what you are proudest of.',
     domain_readings: {
@@ -661,7 +676,7 @@ export const POSITION_READINGS = {
   },
   zhengcai_hour_stem: {
     teaser: 'In your later years you trust slow saving over quick wins, and you still enjoy watching what you built grow. You share it with the people you care for.',
-    domains: ['Wealth', 'Family'],
+    domains: domainsOf('zhengcai_hour_stem'),
     defline: 'The Steward stands at your Hour Gate, in plain view. Your later life is ordered and well provided for.',
     reading: 'In later life you pay your own way and owe nobody, and that gives you a calm you value more than any purchase. Careful saving is how you look after people, and in those years you cover what they need without being asked. The cost is that you find it hard to ask for help with money, even from those you have helped.',
     domain_readings: {
@@ -676,7 +691,7 @@ export const POSITION_READINGS = {
   },
   zhengcai_hour_branch: {
     teaser: 'You grow calmer with age and teach the people after you thrift just by how you live.',
-    domains: ['Family', 'Health', 'Wealth'],
+    domains: domainsOf('zhengcai_hour_branch'),
     defline: 'The Steward lives inside your Hour Gate. Underneath your later years sits a quiet habit of keeping everything provided for.',
     reading: 'In later life you want your money steady, with the bills met and little left to chance. Providing is how you love, and you cover a need before anyone has named it. In these years you keep things so steady that the younger people around you, at home or at work, come to count on it. Enjoying what you have earned is the part that comes to you last.',
     domain_readings: {
@@ -692,7 +707,7 @@ export const POSITION_READINGS = {
   },
   qisha_year_stem: {
     teaser: 'You carried real pressure from the start, and it forged you early. You still draw on it in every hard test you take on.',
-    domains: ['Social', 'Career'],
+    domains: domainsOf('qisha_year_stem'),
     defline: 'The General stands at your Year Gate, in plain view. From childhood people saw you as someone strong under pressure.',
     reading: 'A demanding home, a tough school or a name you had to defend kept you in public view as a child. You learned early that strength earned respect, and authority came to you sooner than to your friends. That made you hard to push around. The cost is that you size up every new group before you let it near you, and warmth reaches you late.',
     domain_readings: {
@@ -707,7 +722,7 @@ export const POSITION_READINGS = {
   },
   qisha_year_branch: {
     teaser: 'You turned the strain you lived with as a child into spine. You rise in a crisis, because hard times are what you know best.',
-    domains: ['Family', 'Growth', 'Health'],
+    domains: domainsOf('qisha_year_branch'),
     defline: 'The General lives inside your Year Gate. Underneath your early years was a weight you carried quietly.',
     reading: 'As a child you gave your family more strength than anyone thought to ask about, because home asked a lot of you. Having to be strong early, you grew up quickly and learned to handle things before anyone showed you how. That left you with a habit of carrying everything alone, and you still rarely ask for help. Each hard stretch since has added to what you are able to carry, leaving you steadier.',
     domain_readings: {
@@ -723,7 +738,7 @@ export const POSITION_READINGS = {
   },
   qisha_month_stem: {
     teaser: 'You give off command at work before you speak, and you choose jobs with real stakes. You rise fastest in the places where others crack.',
-    domains: ['Career', 'Social'],
+    domains: domainsOf('qisha_month_stem'),
     defline: 'The General stands at your Month Gate, in plain view. At work people see someone who can handle pressure.',
     reading: 'In study and at work you meet pressure head on, and you step forward when a task turns hard. You stay level when things go wrong, and people trust you with serious work sooner than your age suggests. The cost is that you take on more than your share, and teachers and managers get used to handing it to you.',
     domain_readings: {
@@ -738,7 +753,7 @@ export const POSITION_READINGS = {
   },
   qisha_month_branch: {
     teaser: 'You pick hard arenas on purpose, because easy work bores you. Through your working years you turn the campaigns others refused into real power.',
-    domains: ['Career', 'Health'],
+    domains: domainsOf('qisha_month_branch'),
     defline: 'The General holds your strongest seat, inside your Month Gate. Your working years run on pressure you choose for yourself.',
     reading: 'From your late teens to your mid-thirties you measure your progress by the weight you carry, and comfort makes you uneasy. Hard stretches build your ability faster than ease could, and teachers and colleagues respect you more with every one you finish. You rarely rest before a job is done, and your sleep and your energy are what that pace costs you.',
     domain_readings: {
@@ -753,7 +768,7 @@ export const POSITION_READINGS = {
   },
   qisha_day_branch: {
     teaser: 'Up close you want intensity, a partner with force and a home with some weather in it. You love best when that pressure points outward.',
-    domains: ['Love', 'Health'],
+    domains: domainsOf('qisha_day_branch'),
     defline: 'The General lives inside your Day Gate, the seat of your partner. Your closest bond runs on force and pressure.',
     reading: 'Pressure is how you know a bond is real, which is why a calm, easy match leaves you restless. You run hot with the people closest to you, holding on to a fight for days before you let it go. From your mid-thirties this side of you shows most at close range, where you give your full force and want it back.',
     domain_readings: {
@@ -768,7 +783,7 @@ export const POSITION_READINGS = {
   },
   qisha_hour_stem: {
     teaser: 'You keep command in later life, and younger people both fear you and follow you. You win their deepest loyalty on the days you give your orders gently.',
-    domains: ['Career', 'Growth', 'Family'],
+    domains: domainsOf('qisha_hour_stem'),
     defline: 'The General stands at your Hour Gate, in plain view. In later life people see your authority before your warmth.',
     reading: 'From your late forties you keep working under pressure, and you would rather carry a heavy load than set it down. Demanding work is how you know you matter, and stopping feels like losing your place, though you keep growing in how calmly you handle strain. You set the pace for the people you train, and they respect you more than they relax around you.',
     domain_readings: {
@@ -784,7 +799,7 @@ export const POSITION_READINGS = {
   },
   qisha_hour_branch: {
     teaser: 'You carry your discipline into later life and keep reaching for one more campaign. You earn real respect for how well you hold up under strain.',
-    domains: ['Health', 'Family', 'Growth'],
+    domains: domainsOf('qisha_hour_branch'),
     defline: 'The General lives inside your Hour Gate. Your later years keep a private discipline that never quite stops.',
     reading: 'In your Late Chapter you keep up the habits others let slip, the early start and the daily training. Being strong is how you feel safe, and you push on past the point where others would ease off, with rest coming hard to you. The people after you lean on that strength and see less of your softness than they would like.',
     domain_readings: {
@@ -800,7 +815,7 @@ export const POSITION_READINGS = {
   },
   zhengguan_year_stem: {
     teaser: 'You grew up under a respected name, with standards met in public. Your reputation keeps paying as long as you keep it clean.',
-    domains: ['Social', 'Family'],
+    domains: domainsOf('zhengguan_year_stem'),
     defline: 'The Magistrate stands at your Year Gate, in plain view. You come from a family whose good name others could see.',
     reading: 'Your family’s good name reached school and the street before you did, and your word was believed early while responsibility found you young. The name has its price, and you have always felt the pressure to live up to it. You carry your family’s standing into every group you join, behaving as if the neighbours were still watching.',
     domain_readings: {
@@ -815,7 +830,7 @@ export const POSITION_READINGS = {
   },
   zhengguan_year_branch: {
     teaser: 'You breathed in discipline in your early home, and it gave you a straight spine. You keep to a rule even when nobody is checking.',
-    domains: ['Family', 'Growth'],
+    domains: domainsOf('zhengguan_year_branch'),
     defline: 'The Magistrate lives inside your Year Gate. Underneath your early years was a quiet order you absorbed as a child.',
     reading: 'Rules in your first home were felt more than spoken, and you took them in before you could name them. Order meant safety to you when you were small, which is why you formed a firm sense of right early. The same conscience keeps a close record of your mistakes, and guilt reaches you faster than it reaches most people.',
     domain_readings: {
@@ -830,7 +845,7 @@ export const POSITION_READINGS = {
   },
   zhengguan_month_stem: {
     teaser: 'You climb by rank and record at work and in your studies, keeping that record clean. Your reputation is worth more than your salary.',
-    domains: ['Career', 'Social'],
+    domains: domainsOf('zhengguan_month_stem'),
     defline: 'The Magistrate stands at your Month Gate, in plain view. At work people see someone reliable and ready for promotion.',
     reading: 'You do what you said you would, on time, and people answer that by giving you more responsibility. Keeping your word is how you know you are a good person, which is why you treat a promise to a friend as seriously as one to a boss. The cost is that a small slip bothers you far longer than it bothers anyone else.',
     domain_readings: {
@@ -845,7 +860,7 @@ export const POSITION_READINGS = {
   },
   zhengguan_month_branch: {
     teaser: 'You take on responsibility early, at work and in your studies, carrying it well. You keep each title you earn by doing the next task properly.',
-    domains: ['Career', 'Growth', 'Social'],
+    domains: domainsOf('zhengguan_month_branch'),
     defline: 'The Magistrate holds your strongest seat, inside your Month Gate. Your working years are built on duty done properly.',
     reading: 'You feel most yourself with a clear role and a job done right, looking for that in every place you join. Steady reliability earns trust, and your responsibilities grow year by year while each new role teaches you what the last one could not. Among friends you end up making the plans and keeping the dates, and you find it hard to simply turn up and let someone else hold the details.',
     domain_readings: {
@@ -861,7 +876,7 @@ export const POSITION_READINGS = {
   },
   zhengguan_day_branch: {
     teaser: 'You are made for committed love, with promises kept on both sides. You steady once a bond is clear and settled, and you want romance with weight that stays.',
-    domains: ['Love', 'Family'],
+    domains: domainsOf('zhengguan_day_branch'),
     defline: 'The Magistrate lives inside your Day Gate, the seat of your partner. You love seriously, with promises meant to last.',
     reading: 'You want a partner whose word holds as firmly as yours, and you offer the same in return. You show care by keeping promises, so you judge someone from the start by what they do on ordinary days. Through your Home Chapter that seriousness turns part of your love into routine, and the warmth goes quiet before you notice.',
     domain_readings: {
@@ -876,7 +891,7 @@ export const POSITION_READINGS = {
   },
   zhengguan_hour_stem: {
     teaser: 'You gain standing as you age and collect most of your honours late. You become the measure the younger people around you hold themselves to.',
-    domains: ['Family', 'Social', 'Career'],
+    domains: domainsOf('zhengguan_hour_stem'),
     defline: 'The Magistrate stands at your Hour Gate, in plain view. In later life your standing and your standards are what people see.',
     reading: 'In your Late Chapter you are still asked for your judgement after a job has ended, and the requests grow with each year. You earn your place by doing things properly, taking on roles of trust and filling them with care. Friends and colleagues bring you their duties more than their company, and you rarely turn a duty down.',
     domain_readings: {
@@ -892,7 +907,7 @@ export const POSITION_READINGS = {
   },
   zhengguan_hour_branch: {
     teaser: 'In your later years you see to your duties as they come and keep your name in good repair. You earn the trust of the people after you.',
-    domains: ['Family', 'Growth'],
+    domains: domainsOf('zhengguan_hour_branch'),
     defline: 'The Magistrate lives inside your Hour Gate. Your later years rest on a quiet sense of duty done well.',
     reading: 'In later life you want your word kept and your debts paid, and an unanswered letter stays on your mind until it is done. You only feel at peace once a promise is met, and one still open weighs on you more than a full day of work. You turn up when you said you would for the people who count on you, though few of them see what that certainty costs you.',
     domain_readings: {
@@ -907,7 +922,7 @@ export const POSITION_READINGS = {
   },
   pianyin_year_stem: {
     teaser: 'You were the watchful child who learned differently, and your path stays unusual. You make your way with the strange skills you gathered early.',
-    domains: ['Mind', 'Social'],
+    domains: domainsOf('pianyin_year_stem'),
     defline: 'The Alchemist stands at your Year Gate, in plain view. As a child you were seen as watchful, deep and a little apart.',
     reading: 'Adults noticed your difference early, and some of them were unsure what to make of it. You took in the world on your own terms, and teachers found you older than your years while other children found you hard to read. That early difference still shapes how people see you, as thoughtful and selective, and new people take your quiet for distance.',
     domain_readings: {
@@ -922,7 +937,7 @@ export const POSITION_READINGS = {
   },
   pianyin_year_branch: {
     teaser: 'You grew up on care that reached you sideways, through books, silence or an unconventional guardian. Solitude restores you, today as much as when you were small.',
-    domains: ['Family', 'Mind', 'Growth'],
+    domains: domainsOf('pianyin_year_branch'),
     defline: 'The Alchemist lives inside your Year Gate. Underneath your childhood was care that came in unusual forms.',
     reading: 'You have depended on yourself for understanding since childhood, because the adults around you showed love in ideas more than in hugs. You grew up through odd subjects and unlikely teachers, at a pace nobody at home could set for you. You are used to being slightly apart, and it still feels easier to puzzle something out alone than to ask.',
     domain_readings: {
@@ -938,7 +953,7 @@ export const POSITION_READINGS = {
   },
   pianyin_month_stem: {
     teaser: 'You come across at work as the specialist with an odd angle, the one who reads between the lines. You build your work in a niche, not up a ladder.',
-    domains: ['Career', 'Mind'],
+    domains: domainsOf('pianyin_month_stem'),
     defline: 'The Alchemist stands at your Month Gate, in plain view. At work you are known as the specialist nobody quite understands.',
     reading: 'From your first jobs and courses people bring you the problems that have beaten everyone else. Your thinking catches what training does not teach, and you are paid for insight more than for hours. The same oddness keeps you outside the circle that hands out promotions. You are remembered for the problem you solved yet left out of the meeting after it.',
     domain_readings: {
@@ -953,7 +968,7 @@ export const POSITION_READINGS = {
   },
   pianyin_month_branch: {
     teaser: 'You think best in private, on subjects few people care about. You build your study and work around that niche, and it repays you better than the mainstream would.',
-    domains: ['Mind', 'Growth', 'Career'],
+    domains: domainsOf('pianyin_month_branch'),
     defline: 'The Alchemist holds your strongest seat, inside your Month Gate. Your working years run on thinking done in private.',
     reading: 'You trust what you have worked out yourself more than what you were taught, and your work and study rest on that. The real effort happens inside your head, and you look quiet from outside while people in group work take your silence for having nothing to add. Through your late teens and twenties you find your important teachers off the usual path, in books nobody assigned and mentors few others would pick.',
     domain_readings: {
@@ -969,7 +984,7 @@ export const POSITION_READINGS = {
   },
   pianyin_day_branch: {
     teaser: 'You look for a partner who respects your moods and keeps breathing space inside the closeness. You want love to work like two studies joined by a single door.',
-    domains: ['Love', 'Mind'],
+    domains: domainsOf('pianyin_day_branch'),
     defline: 'The Alchemist lives inside your Day Gate, the seat of your partner. Your closest life keeps a quiet corner of its own.',
     reading: 'You want someone close and hours that belong to you alone, and you need both. You go quiet for long stretches without meaning anything by it, and anyone who reads that quiet as coldness wears you down. Those stretches are your thinking time, kept private. Through your Home Chapter you keep a rhythm of company and solitude, most at ease with people who leave your silences alone.',
     domain_readings: {
@@ -984,7 +999,7 @@ export const POSITION_READINGS = {
   },
   pianyin_hour_stem: {
     teaser: 'You grow sharper with age instead of duller. You mentor the unusual and the gifted, and you do your best thinking later than anyone expects.',
-    domains: ['Mind', 'Growth', 'Career'],
+    domains: domainsOf('pianyin_hour_stem'),
     defline: 'The Alchemist stands at your Hour Gate, in plain view. In later life people come to you for what few others know.',
     reading: 'In your Late Chapter you become known for a rare kind of knowledge, and people with odd problems come looking for you. You teach the people who seek you out a method you built alone, one no course offered them. That method stays unwritten for years, and you carry more of it in your head than anyone else knows.',
     domain_readings: {
@@ -1000,7 +1015,7 @@ export const POSITION_READINGS = {
   },
   pianyin_hour_branch: {
     teaser: 'You spend your later years in an inner library of study, intuition and chosen quiet. Age suits you, because depth is the one thing you own that only grows.',
-    domains: ['Family', 'Mind', 'Growth'],
+    domains: domainsOf('pianyin_hour_branch'),
     defline: 'The Alchemist lives inside your Hour Gate. Your later years turn inward, toward study and a quiet you choose.',
     reading: 'In your Late Chapter you gather your days around a few deep interests and let the rest fall away. You trust what you have worked out alone, following your own questions further each year instead of chasing the views of others. The people after you get your thinking slowly, in long talks more than lessons. You are hardest to reach on the very days someone needs you, and you know it.',
     domain_readings: {
@@ -1016,7 +1031,7 @@ export const POSITION_READINGS = {
   },
   zhengyin_year_stem: {
     teaser: 'You were sheltered by a principled person, and it shows in how you hold yourself. You seek out a teacher wherever you go.',
-    domains: ['Family', 'Mind'],
+    domains: domainsOf('zhengyin_year_stem'),
     defline: 'The Sage stands at your Year Gate, in plain view. As a child you were seen to be well looked after and well taught.',
     reading: 'As a child you did your best work with an adult close by, checking in and cheering you on. Learning was valued at home, and teachers took to you early while help arrived each time you needed it. Older people still trust you on sight. You expect shelter to appear when things go wrong, and you are slower than most to build your own.',
     domain_readings: {
@@ -1031,7 +1046,7 @@ export const POSITION_READINGS = {
   },
   zhengyin_year_branch: {
     teaser: 'You carry real nurture from your first years, a warmth at home that lasted. You trust people by default and settle quickly wherever someone is kind to you.',
-    domains: ['Family', 'Growth', 'Health'],
+    domains: domainsOf('zhengyin_year_branch'),
     defline: 'The Sage lives inside your Year Gate. Underneath your childhood was real care, steady enough to trust.',
     reading: 'Someone in your first home gave you decent, patient care, and that ease became the way you meet the world. You learned early that kindness could be counted on, and you find the protective people in any crowd quickly. The same safety made leaving it hard, which is why you have stayed in comfortable places longer than they helped you grow. You judge a new place by how kind it is before you ask what it can teach you.',
     domain_readings: {
@@ -1047,7 +1062,7 @@ export const POSITION_READINGS = {
   },
   zhengyin_month_stem: {
     teaser: 'At work you come across as someone worth believing, because you know your subject properly. You move up on your name and your study.',
-    domains: ['Career', 'Mind', 'Social'],
+    domains: domainsOf('zhengyin_month_stem'),
     defline: 'The Sage stands at your Month Gate, in plain view. At work you are seen as the calm one who knows things.',
     reading: 'The people above you at work take you seriously early, because you have the facts and a steady manner. Their trust moves your career through reputation and study more than through pushing, and you learn whatever they are willing to teach. You give a great deal of calm away, yet you are rarely the one anyone thinks to look after.',
     domain_readings: {
@@ -1063,7 +1078,7 @@ export const POSITION_READINGS = {
   },
   zhengyin_month_branch: {
     teaser: 'Through your working years you rise on learning, and the deeper your study goes, the steadier your climb. You let your name rest on what you know, which ages well.',
-    domains: ['Mind', 'Career', 'Growth'],
+    domains: domainsOf('zhengyin_month_branch'),
     defline: 'The Sage holds your strongest seat, inside your Month Gate. Your working years are carried by steady learning.',
     reading: 'You keep studying long after the people around you have stopped, and what you know sits under everything you do. Learning is how you feel safe, and you prepare thoroughly for every step, waiting to feel ready before you put yourself forward at work. Your ability has outrun your confidence for years, and the people who taught you saw it before you did. You are the last to see how far you have come.',
     domain_readings: {
@@ -1079,7 +1094,7 @@ export const POSITION_READINGS = {
   },
   zhengyin_day_branch: {
     teaser: 'You thrive when someone cares for you up close and you trust it. You find shelter in steady people and rest more deeply for it.',
-    domains: ['Love', 'Family', 'Health'],
+    domains: domainsOf('zhengyin_day_branch'),
     defline: 'The Sage lives inside your Day Gate, the seat of your partner. Your closest life is built around shelter and care.',
     reading: 'You want a home that feels safe before it feels exciting. Being cared for close up steadies you, and you carry a calm evening at home into everything else you do. That comfort has a cost, because you stay in a safe arrangement long after it stops asking anything of you. From your mid-thirties you start returning the care you are given, learning to look after whoever looks after you.',
     domain_readings: {
@@ -1095,7 +1110,7 @@ export const POSITION_READINGS = {
   },
   zhengyin_hour_stem: {
     teaser: 'Later on you become the elder people consult, and you keep your knowledge warm by giving it away.',
-    domains: ['Family', 'Growth', 'Mind'],
+    domains: domainsOf('zhengyin_hour_stem'),
     defline: 'The Sage stands at your Hour Gate, in plain view. In later life you are seen as the one who teaches and protects.',
     reading: 'In your Late Chapter you give care and knowledge freely to anyone younger who will listen, in the family or out of it. Teaching keeps you useful, which is why you are the person others call when something goes wrong. You hear other people’s troubles far more than anyone asks after you, and you feel that on quiet evenings.',
     domain_readings: {
@@ -1111,7 +1126,7 @@ export const POSITION_READINGS = {
   },
   zhengyin_hour_branch: {
     teaser: 'In later years you lean on quiet backing, drawing on goodwill you built when you were younger. You sleep easily, because you know who would come if you called.',
-    domains: ['Family', 'Health', 'Mind'],
+    domains: domainsOf('zhengyin_hour_branch'),
     defline: 'The Sage lives inside your Hour Gate. Underneath your later years is a quiet store of care, given back.',
     reading: 'As you grow older you keep a house that people like to visit, and help reaches you from the people after you without your asking. Being looked after is how you refill, and others take on jobs you once did alone. The cost is that you hand over more than you need to and lose the knack of the jobs you gave away. You feel smallest in the weeks when nobody needs anything from you, and you rarely say so.',
     domain_readings: {
