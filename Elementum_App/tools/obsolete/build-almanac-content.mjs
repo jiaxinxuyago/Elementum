@@ -7,10 +7,11 @@
 //       (template.json, out-N.json) and adopt the units, with provenance,
 //       into the station: Reading/Database/templates/by_axis/json/
 //       TEMPLATED/tpl_almanac.json
-//   node tools/build-almanac-content.mjs           transcribe the station
-//       into src/content/almanac.js and the push worker's copy
-//   node tools/build-almanac-content.mjs --check   exit 1 if almanac.js is stale
-// The station is the editing surface: later edits go there, then transcribe.
+// B26 G6 (9 December 2026): moved to tools/obsolete. The app reads the one content file, so the transcription into
+// src/content/almanac.js and --check went with that module. --adopt stays. After an adopt, build the content file
+// (node tools/build-reading-content.mjs) and the push worker's copy (node tools/build-push-copy.mjs).
+//   node tools/obsolete/build-almanac-content.mjs --adopt
+// The station is the editing surface: later edits go there.
 // No mode of this tool loses words (B26 S4, 8 December 2026, as S2 did for the chapters tool). --adopt owns
 // candidates.units, the top-level provenance of each unit and candidates.__ore.retired. Every other key of the
 // station (the keys beside units, such as condition_head, ahead or lock_whole_year, which hold words the app built in
@@ -23,10 +24,9 @@ import path from 'path';
 import { execFileSync } from 'child_process';
 import { fileURLToPath } from 'url';
 
-const APP = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const APP = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const DIR = path.resolve(APP, '../ComparativeAnalysis/Prompts/out/handoff/2026-10-21-almanac-template');
 const STATION = path.resolve(APP, '../Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json');
-const OUT = path.join(APP, 'src/content/almanac.js');
 const sortObj = (o) => Object.fromEntries(Object.keys(o).sort().map((k) => [k, o[k]]));
 
 if (process.argv.includes('--adopt')) {
@@ -86,17 +86,9 @@ if (process.argv.includes('--adopt')) {
   fs.writeFileSync(STATION, JSON.stringify(station, null, 2) + '\n');
   if (left.length) console.log(`${left.length} earlier units kept in candidates.__ore.retired`);
   console.log(`adopted ${Object.keys(units).length} units into the station from ${files.join(', ')}`);
+  console.log('next: node tools/build-reading-content.mjs, then node tools/build-push-copy.mjs');
   process.exit(0);
 }
 
-const { candidates } = JSON.parse(fs.readFileSync(STATION, 'utf8'));
-const units = sortObj(candidates.units || {});
-const head = fs.readFileSync(OUT, 'utf8').split('export const ALMANAC_UNITS')[0];
-const body = `${head}export const ALMANAC_UNITS = {\n${Object.keys(units).map((k) => `  ${JSON.stringify(k)}: ${JSON.stringify(units[k])},`).join('\n')}\n};\n`;
-if (process.argv.includes('--check')) {
-  if (fs.readFileSync(OUT, 'utf8') !== body) { console.log('almanac.js is stale: run node tools/build-almanac-content.mjs'); process.exit(1); }
-  console.log(`almanac.js is current (${Object.keys(units).length} units).`); process.exit(0);
-}
-fs.writeFileSync(OUT, body);
-console.log(`transcribed ${Object.keys(units).length} units from the station into src/content/almanac.js`);
-execFileSync(process.execPath, [path.join(APP, 'tools/build-push-copy.mjs')], { stdio: 'inherit' });
+console.log('build-almanac-content (obsolete): only --adopt is kept. The app reads the content file (node tools/build-reading-content.mjs).');
+process.exit(1);

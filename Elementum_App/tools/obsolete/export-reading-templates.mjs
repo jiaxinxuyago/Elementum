@@ -1,3 +1,7 @@
+// RETIRED 2026-12-09 (B26 G6). Kept for reference, not run. Every table it compared is now read from the one content file
+// (src/content/reading-content.json, built by tools/build-reading-content.mjs, whose --check guards drift), and two of
+// the modules it imports (src/content/dmPools.js, almanac.js) are gone. Its paths are no longer right from this folder.
+// Never run --harvest.
 // ===================================================================
 // ELEMENTUM · station ↔ code transcription checker (+ bootstrap harvester)
 // ===================================================================
