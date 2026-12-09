@@ -1026,7 +1026,12 @@ export function outputs(map, opts = {}) {
   // The placeholder templates: one for each variable, in the folder of its axis. They are made first, because
   // the cards and the index count their slots. Their pointers are read from the keys of the station.
   let T
-  try { T = buildTemplates(map, { root, frozen: opts.check === true }) } catch (e) { throw new Error(`The placeholder templates could not be made, because a station file could not be read (${String(e.message).split('\n')[0]}). Mend the station file, then run the tool again.`) }
+  try { T = buildTemplates(map, { root, frozen: opts.check === true }) } catch (e) {
+    // a station file that is not JSON, or a record of the map the station does not bear out (a cell named that is no cell,
+    // a member beside the axis with no line, a count ahead of the station's): each says what to mend
+    const why = String(e.message).split('\n')[0]
+    throw new Error(e && e.constructor && e.constructor.name === 'StationError' ? `The placeholder templates could not be made, because a station file could not be read (${why}). Mend the station file, then run the tool again.` : `The placeholder templates could not be made: a record of the map and the station do not agree (${why}) Mend the record or the station, then run the tool again.`)
+  }
   if (T.homeless.length) throw new Error(`${T.homeless.length === 1 ? 'A live class has' : `${T.homeless.length} live classes have`} no folder, so the templates of ${T.homeless.length === 1 ? 'its' : 'their'} variables have no place: ${T.homeless.join(', ')}. In datamap/axes.json, set station_folder or held_in on the axis, or flag it NEW_AXIS with a tier.`)
   c.templates = T
   // A template whose file on disk holds something a person typed where the tool does not keep it carries `hold`:
