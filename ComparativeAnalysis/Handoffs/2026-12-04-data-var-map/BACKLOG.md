@@ -665,3 +665,8 @@ The director's order of work for the night: F20 and B34 find and fix (each fix w
 - The main folder held the 13 files wave 3 deleted or moved, each byte for byte its last committed version: removed from the folder.
 - F20 verified by the investigator on the rebuilt fix (IMAGES.md, Fix verified): old cache heals after one reload, 35 of 35 redirects refused, a missing PNG answered with index.html refused, live still caches art offline. The fix is rebased on wave 3 and in its gates.
 - B26 is complete: every reading word the app prints comes from the content file or is locked to its code copy, the six generators are retired.
+
+### 2026-12-10: F20 landed (2a874e77), both deploys green
+
+- Two commits on wave 3: the art cache keeps only a 200 image in `elementum-art-v2`, and push-sw.js deletes the old `elementum-art` on activate. Gates green. Against wave 3's builds only sw.js and push-sw.js differ, live and dev. Served sw.js, push-sw.js and the root page equal the dist.
+- For the owner: the dev link heals by itself. On the next visit signed in, the new service worker takes over, deletes the old cache, and the paintings load once more. If a page still shows a broken picture, one reload finishes it.
