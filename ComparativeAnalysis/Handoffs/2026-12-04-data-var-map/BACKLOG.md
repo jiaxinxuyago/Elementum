@@ -649,3 +649,5 @@ B34 (new, before B31's deletions): the load sweep. Every page of the map, reache
 The owner, verbatim, 10 December: "Keep going and please proceed with a full QA sweep to investigate this issue and make sure the app runs procedurally and visually bug-free, after that we wrap it up with folder cleanup. I am about to go to bed, please keep it up and complete it safe and sound until the last step, thank you" (Q47).
 
 The director's order of work for the night: F20 and B34 find and fix (each fix with its proofs, a check and a walk, pushed only when green, the live site unchanged in words), then wave 3, then B31 (baseline dev half, the sweep against it), then the deletions, B33 and B9, each step only when the one before passed. Every rule of the brief stays: no wrangler, no hand deploy, no word edited, __ore kept, no live design change.
+
+- 06:25 UTC: the live half of the baseline ended (81 of 81). Its screens.json (34 MB) went into one notes commit (b464238d) by the stop hook's push. From now on `23/baseline/*/screens.json` is ignored by git and kept on disk only. The copy in history stays.

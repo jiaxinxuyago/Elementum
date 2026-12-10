@@ -4,3 +4,4 @@ tmp/
 *.jpg
 __pycache__/
 23/baseline/*/jobs/
+23/baseline/*/screens.json
