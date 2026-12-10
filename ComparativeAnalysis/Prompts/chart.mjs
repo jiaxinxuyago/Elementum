@@ -13,10 +13,11 @@
 import path from 'node:path';
 import fs from 'node:fs';
 import { fileURLToPath } from 'node:url';
+import { J, STEMS } from './lib.mjs';
 const APP = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../Elementum_App/');
 const { calculateBaziChart, HIDDEN_STEMS, getTenGod } = await import(APP + '/src/engine/calculator.js');
 const { buildEnergyChart } = await import(APP + '/src/engine/buildEnergyChart.js');
-const { buildJourneyModel, poolDoors, buildElementScreen, buildCarryModel } = await import(APP + '/src/components/journey/journeyData.js');
+const { buildJourneyModel, buildElementScreen, buildMergedModel, buildDiagnosisModel } = await import(APP + '/src/components/journey/journeyData.js');
 const { resolvePositions } = await import(APP + '/src/components/reading/positionsResolve.js');
 const { resolveDayMasterReading } = await import(APP + '/src/components/reading/readingResolve.js');
 const { STEM_CARD_DATA } = await import(APP + '/src/content/index.js');
@@ -69,9 +70,22 @@ export function resolveChart(spec) {
       fnRows: (r.fnRows || []).map((x, i) => ({ word: x.word, god: x.god || ecE?.leadGod || null, angle: ['drive', 'cost_self', 'cost_others'][i % 3] })),
     };
   });
-  const doors = poolDoors(m);
-  const dm = resolveDayMasterReading(stem, chart, doors, m.band);
-  const carry = buildCarryModel(m, dm);
+  // The Day Master page as the app draws it now: the merged reading's "How am I running?" (RunSequence.jsx, MERGE_V1). Its
+  // Grow and Release rows are the model's seek and ease energies (every energy on a Balanced chart), and each row shows its
+  // face of the stem's door-tagged pool (journeyData.buildMergedModel faces). A door is the function the energy runs (the
+  // model's row fnKey). The face (wide, excess, echo) is the station's key on the pool item the phrase is read from.
+  // resolveDayMasterReading takes no doors since the gift and shadow trios retired (2026-10-17).
+  const g = buildMergedModel(m, chart);
+  const shown = new Set(g.balanced ? g.order : [...g.seek, ...g.ease]);
+  const dm = resolveDayMasterReading(stem, chart, m.band);
+  const pool = J(`STEM/${STEMS[stem].file}.json`);
+  const doorOf = (f) => { const r = m.byEl[f.el]; return { door: g.rows[f.el].fnKey, volume: r.volume, el: f.el, isCore: !!r.isCore, excess: !!r.excess }; };
+  const chipOf = (f) => ({ phrase: f.phrase, door: g.rows[f.el].fnKey, face: pool[f.kind]?.find((x) => x.phrase === f.phrase)?.face || null });
+  const facesOf = (kind) => g.faces.filter((f) => f.kind === kind && f.phrase && shown.has(f.el));
+  const doors = { gifts: facesOf('gifts').map(doorOf), shadows: facesOf('shadows').map(doorOf) };
+  // The carry card is the P4 diagnosis now (journeyData.buildDiagnosisModel, ReadingDayMasterScreen.jsx): its lead is the
+  // carry lead. The carry rows retired with the pools (2026-10-17), so the ease and seek sentences no longer exist: null.
+  const dx = buildDiagnosisModel(m);
   // seats and the god-pair patterns (positionsResolve attaches the pattern reading; the key is matched back)
   const positions = spec.birth ? resolvePositions(chart).map((p) => ({ id: p.id, god: p.god, persona: p.persona, slot: p.slot, kind: p.kind, gate: p.gate, term: p.term, domains: p.domains, el: p.el || null, pattern: p.pattern ? { key: TG_PATTERNS.find((t) => t.reading === p.pattern.reading)?.key || null, targets: p.pattern.targets, fused: !!p.pattern.fusedLine } : null })) : [];
   const pillars = spec.birth ? Object.fromEntries(Object.entries(chart.pillars).map(([k, p]) => [k, { ...p, hidden: (HIDDEN_STEMS[p.branch] || []).map((h) => ({ stem: h.s, weight: h.w ?? h.weight ?? null, tenGod: getTenGod(stem, h.s)?.zh || null })), stemTenGod: k === 'day' ? 'Day Master' : getTenGod(stem, p.stem)?.zh || null }])) : null;
@@ -81,8 +95,8 @@ export function resolveChart(spec) {
     dayMaster: chart.dayMaster, pillars, tenGods: chart.tenGods || null, composition: chart.elements, missingElements: chart.missingElements || [],
     tension: chart.tension || null, tgPattern: chart.tgPattern || null, catalystElement: chart.catalyst || null, archetypeKey: chart.archetypeKey || null,
     pattern: chart.pattern || null, combinations: chart.combinations || [], branchPatterns: chart.patterns || [], luckPillars: chart.luckPillars || [], currentFlow: spec.birth ? { year: chart.currentFlowYear, month: chart.currentFlowMonth, day: chart.currentFlowDay } : null,
-    energies, doors, selected: { gifts: dm.gifts.map((g) => ({ phrase: g.phrase, door: g.door, face: g.face })), shadows: dm.shadows.map((g) => ({ phrase: g.phrase, door: g.door, face: g.face })), nature: dm.nature ? dm.nature.slice(0, 80) + '…' : null },
-    carryCard: { lead: carry.lead || null, ease: carry.ease?.sentence || null, seek: carry.seek?.sentence || null },
+    energies, doors, selected: { gifts: facesOf('gifts').map(chipOf), shadows: facesOf('shadows').map(chipOf), nature: dm?.nature ? dm.nature.slice(0, 80) + '…' : null },
+    carryCard: { lead: dx?.lead || null, ease: null, seek: null },
     positions,
   };
 }
