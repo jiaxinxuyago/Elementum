@@ -615,3 +615,8 @@ The QA baseline was paused at 7 of 81 live jobs (17:40) so G4 and G5 walk side b
 - Push gates on the rebased stack (18 commits on 7cf244d3, no code change against 25538569): eslint 0 errors (91 warnings), npm run check 0, map steps 0, content and md checks 0, both builds green, 0 dev markers, tree clean. Live dist 1b65c1ad7e04 and dev dist bf8bbbc54f30, byte for byte the builds walked.
 - Pushed 7cf244d3..60fd6ef7. Remote head checked. Deploy elementum.life, Deploy elementum-dev and pages: success. Site check: no dev bar, no dev requests. Served root page, sw.js and the entry chunk equal the dist.
 - The re-check of G6 at e1bce9aa: PASS (work/30/G6check/CHECK.md, Re-check). 10 of 10 planted edits of typed words fail the restored export check, 8 content-file words pass as they should, clean tree 0. 5,700 renders and 343 aria cases the same. G6's walk is running.
+
+### 2026-12-10: two slips of the director, mended
+
+- `push-work.sh` still wrote the Fable 5.2 co-author line after the switch to Opus 5.5, so the notes-only commits since the switch carry the wrong trailer (code commits carry the right one). Mended in the script. The pushed history is left as it is: rewriting main would need a force push.
+- `push-work.sh` resets the main folder's HEAD to origin/main without touching files, so after a code push from another worktree the main folder showed the old app files as 312 changes. Checked equal to the pre-push tree (0 files outside the notes differ from 7cf244d3), then restored to HEAD. Nothing was lost.
