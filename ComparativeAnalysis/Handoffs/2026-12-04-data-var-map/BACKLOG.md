@@ -620,3 +620,15 @@ The QA baseline was paused at 7 of 81 live jobs (17:40) so G4 and G5 walk side b
 
 - `push-work.sh` still wrote the Fable 5.2 co-author line after the switch to Opus 5.5, so the notes-only commits since the switch carry the wrong trailer (code commits carry the right one). Mended in the script. The pushed history is left as it is: rewriting main would need a force push.
 - `push-work.sh` resets the main folder's HEAD to origin/main without touching files, so after a code push from another worktree the main folder showed the old app files as 312 changes. Checked equal to the pre-push tree (0 files outside the notes differ from 7cf244d3), then restored to HEAD. Nothing was lost.
+
+### 2026-12-10: the owner on the 00_ folders (Q45)
+
+The owner, verbatim: "Every file under the 00_NAMED, 00_NEW_AXES and 00_NO_AXIS folders goes into a plain axis folder, with no word lost (B33)
+This can be deleted if they are temp files, but only with a safe call after QA sweep" (Q45).
+
+B33 amended: after B31's sweep, each file under the three folders is sorted by a script into one of three, and the director makes the call per file:
+- feeds the content file (live or dev part): moved to a plain axis folder, never deleted;
+- a marked slot to write (Q32) or a station holding any word: moved, never deleted;
+- a temp file (no word, read by no tool, screen or map record): deleted, with the list and the reason for each in the backlog before the delete.
+
+What the folders hold today (10 December, by script against the content file): 00_NAMED 144 stations, 28 feed the live part and 5 the dev part. 00_NEW_AXES 38 stations, 2 live and 2 dev, with the `1_TO_WRITE` and `3_PART_ONLY` subfolders. 00_NO_AXIS 12 `derived.*` records (age, date, birth chart and the like), none in the content file.
