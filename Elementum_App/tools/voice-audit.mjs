@@ -111,12 +111,17 @@ const flatStrings = (v, prefix = '') => {
 
 const gramSeen = new Map(); // `${key}|${gram}` -> Set(file)
 const poolPhraseSeen = new Map(); // `${axis}.${field}|${phrase}` -> Set(file)
-// The station folders only, as before B33: a card folder of a class with no station folder (its station files beside
-// its card, owner Q34) was under a 00_ folder, which this walk never read. Whether the audit should read them is open.
+// Every station file: the files of the station folders (an axis names its folder as station_folder or held_in in
+// datamap/axes.json, read by stationFolderNames), and the station files beside a card in a card folder (owner Q34: a
+// class with no station folder keeps its station JSON beside its card). A card folder is every other folder whose name
+// does not start with `_`, as readStation in tools/datamap/recount.mjs reads it. Its field is keyed by the folder,
+// which is the id of its class: station:<CLASS>.<field>. The owner ruled the audit reads them (Q49, 10 December 2026).
+// The station folders come first, so their findings print in the order they did before.
 const STATION_FOLDERS = stationFolderNames();
-for (const axis of fs.readdirSync(STATION)) {
+const FOLDERS = fs.readdirSync(STATION).filter((d) => !d.startsWith('_') && fs.statSync(path.join(STATION, d)).isDirectory()).sort();
+const CARD_FOLDERS = FOLDERS.filter((d) => !STATION_FOLDERS.has(d));
+for (const axis of [...FOLDERS.filter((d) => STATION_FOLDERS.has(d)), ...CARD_FOLDERS]) {
   const dir = path.join(STATION, axis);
-  if (!fs.statSync(dir).isDirectory() || !STATION_FOLDERS.has(axis)) continue;
   // a placeholder template of the data variable map (<variable>.template.json) holds no reading words and is not audited
   for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.json') && !x.endsWith('.template.json'))) {
     const data = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'));
