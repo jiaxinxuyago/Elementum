@@ -55,7 +55,7 @@ const STEM_META = [
   { el: 'Wood',  name: 'the Oak',      line: 'Wood runs today — growth wants a direction. One deliberate step counts double.' },
   { el: 'Wood',  name: 'the Vine',     line: 'Yin Wood runs today — progress bends around obstacles instead of breaking on them.' },
   { el: 'Fire',  name: 'the Sun',      line: 'Fire runs today — visibility is cheap and attention is warm. Show the thing.' },
-  { el: 'Fire',  name: 'the Ember',    line: 'Yin Fire runs today — a small sustained warmth outlasts a blaze. Tend one thing.' },
+  { el: 'Fire',  name: 'the Candle',   line: 'Yin Fire runs today — a small sustained warmth outlasts a blaze. Tend one thing.' },
   { el: 'Earth', name: 'the Mountain', line: 'Earth runs today — steadiness reads as strength. Hold your position.' },
   { el: 'Earth', name: 'the Field',    line: 'Yin Earth runs today — quiet tending compounds. Feed what is already planted.' },
   { el: 'Metal', name: 'the Blade',    line: 'Metal runs today — the current favors clean cuts and honest edges.' },
