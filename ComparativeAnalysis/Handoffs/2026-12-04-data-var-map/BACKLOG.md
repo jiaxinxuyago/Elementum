@@ -692,3 +692,12 @@ The director's order of work for the night: F20 and B34 find and fix (each fix w
 - B31 live compare (baseline live, main 65e06e30, against B31 live, main 2a874e77, `--lines all`, out scratchpad/B31/cmp/live.txt): 23,906 screens in both, 23,896 the same byte for byte, 10 differ, plus 1 screen on each side only. All of them are timing: the "N min left" label in or out on 7 app-pillars screens, a tap one card apart on 2 app-month screens, and 2 Life Chapters screens read one step early. Pixels over 1% are the same 3 screens. A rewalk of all 10 on both sides is running (scratchpad/B31/run_rewalk_live.sh, out W1/gate/B31R{A,B}{1..4}).
 - B31 dev half: 8 of 81 at 14:51.
 - 14:54 UTC, the live rewalk (both sides, shots none, W1/gate/B31R{A,B}{1..4}): 49 screens, 48 the same. The one left, c17 seeker app-pillars, had the "N min left" label (V5Views.jsx:105) on A this time and not on B. In the first compare the label was on either side, at 5 to 11 minutes: it races the load. c17 walked twice more on both sides (B31R{A,B}5r{1,2}): 3 of 3 the same each time. **B31 live passes: no word, screen or step of the live site changed between main 65e06e30 and main 2a874e77.**
+
+### 2026-12-10, 15:30 UTC: the deletions prepared (not landed)
+
+- Brief work/32/DELETIONS.md, report work/32/DELETIONS_REPORT.md. Branch `b31-deletions` in scratchpad/wtDel on b4be8eb8: D1 d33c9929 (tools/obsolete/, 5 tools), D2 63b8c4da (`_archive/` less `templates/TEMPLATED/`, 974 files).
+- The director sent D2 back once: the first pass deleted `_archive/templates/TEMPLATED/`, whose four station files hold `__ore` words (16 units, 257 words). Retired words are never deleted, so that folder stays, with `_archive/README.md` saying why. The harness lost its fallback and stopped at 12 retired-field templates: those are now a retired list, refused with a plain message, and `--reach` adds no row for them.
+- Gates all rc 0. Live and dev dists byte for byte main's (25ec03ae, 058e10a3).
+- Found, older than this work: the prompt harness's chart reader (`ComparativeAnalysis/Prompts/chart.mjs`) calls `poolDoors` and `buildCarryModel`, which journeyData.js no longer exports. `--reach`, `--plan`, `--chart`, `handoff --chart` and `--run` stop on main with "poolDoors is not a function". Not repaired: it needs its own item. For the owner's list.
+- Left as is: `TEMPLATED/tpl_almanac.json` candidate_note names `build-almanac-content.mjs` (station JSON is not edited).
+- Next: an independent check (work/32/CHECK.md), then landing only after B31's dev half passes.
