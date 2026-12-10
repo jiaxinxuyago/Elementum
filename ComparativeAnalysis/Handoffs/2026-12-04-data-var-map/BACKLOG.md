@@ -702,3 +702,12 @@ The director's order of work for the night: F20 and B34 find and fix (each fix w
 - Left as is: `TEMPLATED/tpl_almanac.json` candidate_note names `build-almanac-content.mjs` (station JSON is not edited).
 - Next: an independent check (work/32/CHECK.md), then landing only after B31's dev half passes.
 - 15:50 UTC: the check (work/32/CHECK.md): PASS WITH NOTES, nothing must be fixed. Gates green, dists 25ec03ae and 058e10a3. The director took N1 (Operations/README.md: four of the five TEMPLATED files hold `__ore`, not five) and N2 (three tool comments name the deleted tools as if they stood) as D3 9de79426, comments and one count only, map check green. N3 to N8 left as records (N8 is the chart.mjs break above). The branch now: D1 d33c9929, D2 63b8c4da, D3 9de79426. It lands after B31's dev half passes.
+
+### 2026-12-10, about 16:30 UTC: B33 prepared (not landed)
+
+- Brief work/32/B33.md, report work/32/B33_REPORT.md. Branch `b33-move` in scratchpad/wtB33 on the deletions branch 9de79426: 9483d6d1 (194 folder moves carrying 446 files, `00_NO_AXIS` becomes `DERIVED`, tool changes, regenerated files), 5a76d3c2 (the 4 temp files: the two README files of `00_NAMED` and `00_NEW_AXES`, json and md, whose facts are in 00_AXES.md, the cards, axes.json `new_axis_tier` and REA_03), 60c52758 (documents).
+- Sort (scratchpad/B33/scripts/sort.mjs, 450 files): feeds the content file 25, holds a word or a slot 421, temp 4.
+- The builder's proofs: 87,748 strings in 285 station files equal before and after, md twins equal apart from path lines, the three content files byte for byte the same, live dist 25ec03ae unchanged, dev dist differs only in chunk names and the dev map copy. Gates all rc 0. The md round trip works on a moved twin.
+- The tools told station folders from card folders by the `00_` prefix. They now read it from axes.json (`station_folder`, `held_in`). So a new station folder needs its axis record first.
+- For the owner: `voice-audit.mjs` (not a gate) reads the station folders only, as before. Reading the 29 station files now in card folders would add 43 UNREGISTERED findings.
+- Next: an independent check (work/32/B33_CHECK.md).
