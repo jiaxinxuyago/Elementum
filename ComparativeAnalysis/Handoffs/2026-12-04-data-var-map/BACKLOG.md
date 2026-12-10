@@ -684,3 +684,10 @@ The director's order of work for the night: F20 and B34 find and fix (each fix w
 - Fault proof first: on a copy of dev B with one painting removed and one icon id renamed, both were reported (404, naturalWidth 0, failed CSS background; `<use>` with no target, icon draws nothing).
 - Director's own spot check: the sweep's image field holds only failures. The revelation function cards (465 stops across dev A, B and C) hold none. Every strip painting (50) and every stem card painting (d1, d3, stage, ten stems) is in both main builds.
 - So the owner's missing pictures on dev.elementum.life were the service worker art cache alone (F20, landed in 2a874e77). Not seen by the sweep by design, since it blocks the service worker.
+
+### 2026-12-10, 14:51 UTC: the baseline is whole, and the B31 live compare
+
+- The container restarted at about 12:17 and again at about 13:19. Each time the captures were started again from disk, no finished job lost. The baseline wrapper reads the live half back on each start and rewrites its log.txt and meta.json: those were put back to the committed record each time.
+- Baseline dev half: 81 of 81, 30,475 screens, map pages met 109 of 139. The capture tool's own walk does not reach the 30 others (the reader steps of the revelation, the day master and the energy readers, the friend form's steps, the ceremony, the error screen). B34's reach recipes met all 139 on dev, with no finding.
+- B31 live compare (baseline live, main 65e06e30, against B31 live, main 2a874e77, `--lines all`, out scratchpad/B31/cmp/live.txt): 23,906 screens in both, 23,896 the same byte for byte, 10 differ, plus 1 screen on each side only. All of them are timing: the "N min left" label in or out on 7 app-pillars screens, a tap one card apart on 2 app-month screens, and 2 Life Chapters screens read one step early. Pixels over 1% are the same 3 screens. A rewalk of all 10 on both sides is running (scratchpad/B31/run_rewalk_live.sh, out W1/gate/B31R{A,B}{1..4}).
+- B31 dev half: 8 of 81 at 14:51.
