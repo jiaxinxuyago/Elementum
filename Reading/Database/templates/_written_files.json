@@ -2,8 +2,6 @@
  "note": "Written by Elementum_App/tools/build-template-twins.mjs and tools/build-data-var-map.mjs. The hash of each file they wrote under Reading/Database/templates, as last written. A file that no longer gives its hash was changed by hand and is never written over or removed. Never hand-edit.",
  "files": {
   "Reading/Database/templates/by_axis/json/00_AXES.md": "2273d762191ef573",
-  "Reading/Database/templates/by_axis/json/00_NAMED/README.md": "fe943662b4c9059a",
-  "Reading/Database/templates/by_axis/json/00_NEW_AXES/README.md": "0a69ef08e66f47f1",
   "Reading/Database/templates/by_axis/json/ANIMAL/README.md": "14b3dbc3facfd4a9",
   "Reading/Database/templates/by_axis/json/BOND/README.md": "ef2e028b21df9374",
   "Reading/Database/templates/by_axis/json/BOND_GATE_SET/README.md": "40334ad555cae68a",
@@ -126,8 +124,6 @@
   "Reading/Database/templates/by_axis/json/YEAR_REACTION_FAMILY/README.md": "6f1f96aa8d08dd86",
   "Reading/Database/templates/by_axis/json/YEAR_REACTION_FAMILY_STRENGTH/README.md": "cd24d8a4ac322b8d",
   "Reading/Database/templates/by_axis/md/00_AXES.md": "2273d762191ef573",
-  "Reading/Database/templates/by_axis/md/00_NAMED/README.md": "fe943662b4c9059a",
-  "Reading/Database/templates/by_axis/md/00_NEW_AXES/README.md": "0a69ef08e66f47f1",
   "Reading/Database/templates/by_axis/md/ANIMAL/README.md": "14b3dbc3facfd4a9",
   "Reading/Database/templates/by_axis/md/ANIMAL/animals.md": "4c38ca591290fb31",
   "Reading/Database/templates/by_axis/md/BOND/README.md": "ef2e028b21df9374",
