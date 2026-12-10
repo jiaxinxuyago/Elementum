@@ -45,6 +45,7 @@ Elementum_Project/
 │   └── Database/                        ← Reading data artifacts (was root Reading/, earlier Data/):
 │       └── _archive/elementum_profile_database.html  ← Archived 2026-12-07 (ruling Q17).
 │                                               A record of April 2026, not a twin of the code.
+│                                               Deleted 2026-12-10 (B31), in git history (b4be8eb8).
 │
 ├── archive/legacy-monolith/            ← Archived 2026-07. Historical reference only.
 │   ├── Elementum_Engine.jsx             ← Original prototype. Dashboard was REBUILT, not
@@ -75,7 +76,7 @@ Elementum_Project/
 
 | File | Paired with | Rule |
 |---|---|---|
-| `Elementum_App/src/content/archetypeSource.js` | none. `Reading/Database/_archive/elementum_profile_database.html` is a record of April 2026, archived on 2026-12-07 (ruling Q17) | A field change is not applied to the archived page. |
+| `Elementum_App/src/content/archetypeSource.js` | none. `Reading/Database/_archive/elementum_profile_database.html` was a record of April 2026, archived on 2026-12-07 (ruling Q17), deleted on 10 December 2026 (B31) and held in git history (last in `b4be8eb8`) | A field change is not applied to the archived page. |
 | `Elementum_App/src/content/archetypeSource.js` | `archive/legacy-monolith/Elementum_Engine.jsx` inlined `STEM_CARD_DATA` (lines 4–979) and `TG_CARD_DATA` (lines 980–1558) | When a field is authored in archetypeSource.js, sync to the engine's inlined copy **only if** you intend to open the engine in legacy browser-preview mode. The live Vite app reads from the content file directly and does not require engine sync. |
 | `Elementum_App/src/content/stemVariants.js` | `archive/legacy-monolith/Elementum_Engine.jsx` inlined variant entries | Same conditional — sync only for legacy preview; Vite app is already authoritative. |
 | `Elementum_App/tools/batchGenerate.js` | `Elementum_App/src/content/stemVariants.js`, `DomEnergyTg_Data.js` | Do not hand-edit generated entries — re-run the pipeline. The script reads the content files from the app folder. |

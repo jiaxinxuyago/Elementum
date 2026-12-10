@@ -11,7 +11,7 @@ Rewrites/<model>/by_variable/json/<var>.<model>.json          the pivot: one var
 Rewrites/<model>/README.md                                    how and when it was filed
 ```
 
-The 23 model stations filed from 23 September to 16 October 2026 moved whole to `Reading/Database/_archive/Rewrites/` on 2026-12-07 (ruling Q17 of the data variable map). `adopt.mjs` looks there when a model's station is not here. `owner-northstar/` stays.
+The 23 model stations filed from 23 September to 16 October 2026 moved whole to `Reading/Database/_archive/Rewrites/` on 2026-12-07 (ruling Q17 of the data variable map). They were deleted from it on 10 December 2026 (B31), and git history holds them (last in `b4be8eb8`). `adopt.mjs` reads a station from here only. `owner-northstar/` stays.
 
 Filed by `ComparativeAnalysis/Prompts/file-rewrites.mjs` from a model's filled skeletons after the template gate has run; the model's own `_generated_by` line names it. The older flat form (`<model>/<chart>/<id>.json` from `compare.mjs`) is kept for the per-prompt comparison runs.
 

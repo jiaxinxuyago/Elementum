@@ -392,7 +392,7 @@ if (refused.length) {
     if (lines.length > 8) console.log(`      and ${lines.length - 8} more lines`);
     for (const x of lockedEdits(it)) console.log(x);
   }
-  console.log('  What to do: put the line back as the twin wrote it. A | inside a word is written \\|, and a line break <br>, so that the row stays one row of two cells. A row is never added or removed through the md. Or, if the typed text is not needed, run node tools/build-template-twins.mjs --restore: it keeps a copy of the twin under Reading/Database/_archive/md_restored/ and writes it again from the JSON.');
+  console.log('  What to do: put the line back as the twin wrote it. A | inside a word is written \\|, and a line break <br>, so that the row stays one row of two cells. A row is never added or removed through the md. Or, if the typed text is not needed, run node tools/build-template-twins.mjs --restore: it keeps a copy of the twin under Reading/Database/md_restored/ and writes it again from the JSON.');
   if (unsure.length) console.log(`  With no row of the sync base (${repoRel(BASE_FILE)}), the tool cannot tell a hand change from a change of the JSON (an __ore row written by --keep md, a key added). If nothing was typed in ${unsure.length === 1 ? 'that twin' : 'those twins'}, node tools/build-template-twins.mjs --restore writes ${unsure.length === 1 ? 'it' : 'them'} again from the JSON and keeps a copy.`);
 }
 // a word of a planned variable (B32): said plainly, each time one is written. It is kept in the station and left out of

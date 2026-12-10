@@ -27,7 +27,7 @@
 //   - archetypeSource.js  = live data for all 10 stems (庚 complete,
 //                           others partial). Continues to be the source.
 //   - STEM_CARD_DATA.js   = band×pattern variant copy (庚 complete).
-//   - elementum_profile_database.html = a record in Reading/Database/_archive/ (Q17), not a twin.
+//   - elementum_profile_database.html = a record, retired (Q17) and deleted (B31), in git history.
 //   - THIS FILE           = the contract the first two should eventually agree on.
 //
 // When fields change

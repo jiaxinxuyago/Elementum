@@ -5,11 +5,11 @@
 // Exit 1 on any blocking finding. --json also writes <output>.gate.json.
 import fs from 'node:fs';
 import path from 'node:path';
-import { OUT, FIELDS, makeGate, fourGramCheck, swapGramCheck, zoneCheck, ZONE_BLOCK_PER100, flat, STEMS, wc, channel, longSentences, rhythmLabel, formulaRepeat, objectOpener, DESCRIPTIVE_FIELD, descriptiveGate, v071KindOfField } from './lib.mjs';
+import { OUT, FIELDS, RETIRED_FIELDS, makeGate, fourGramCheck, swapGramCheck, zoneCheck, ZONE_BLOCK_PER100, flat, STEMS, wc, channel, longSentences, rhythmLabel, formulaRepeat, objectOpener, DESCRIPTIVE_FIELD, descriptiveGate, v071KindOfField } from './lib.mjs';
 
 export function validate(id, file, { quiet = false } = {}) {
   const metaPath = OUT + id + '.meta.json'; if (!fs.existsSync(metaPath)) throw new Error(`no meta for ${id}: run assemble.mjs first (out/${id}.meta.json)`);
-  const meta = JSON.parse(fs.readFileSync(metaPath, 'utf8')); const spec = FIELDS[meta.field];
+  const meta = JSON.parse(fs.readFileSync(metaPath, 'utf8')); const spec = FIELDS[meta.field] || RETIRED_FIELDS[meta.field]; // a retired field's output filed before B31 is still gated
   const log = (s) => { if (!quiet) console.log(s); };
   const R = { id, file: path.basename(file), field: meta.field, cell: meta.ctx.cell, state: meta.ctx.state || meta.ctx.pole || meta.ctx.band || null, chart: meta.ctx.chart?.id || null, json: true, shape: [], notes: [], readFlags: [], gate: [], rep: [], repInfo: [], swap: [], zone: null, blocking: [] };
   log(`\n## ${id} · ${meta.field} · ${meta.ctx.cell}${R.state ? ' · ' + R.state : ''} · ${path.basename(file)}`);

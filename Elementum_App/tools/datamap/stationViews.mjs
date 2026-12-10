@@ -1209,7 +1209,7 @@ export async function writeStationViews(opts = {}) {
     return { files: 0, changed: 0, pruned: [], failed: true }
   }
   let changed = 0
-  // --restore (from the twin tool): a generated file changed by hand is kept whole in _archive/md_restored, then written
+  // --restore (from the twin tool): a generated file changed by hand is kept whole in Reading/Database/md_restored, then written
   if (opts.restore) for (const o of list) if (o.hold && o.hold.generated) { console.log(`  kept a copy of ${o.path.replace('Reading/Database/templates/', '')} at ${keepCopy(o.path, root)}`); delete o.hold }
   const held = list.filter((o) => o.hold)
   for (const o of list) {

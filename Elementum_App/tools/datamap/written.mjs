@@ -9,7 +9,7 @@
 //                                                 longer writes it
 //   anything else                                  changed by hand: held, never written or removed, named with the
 //                                                 lines that differ, and the run ends with exit 1 (--restore of the
-//                                                 twin tool keeps a copy in Reading/Database/_archive/md_restored/)
+//                                                 twin tool keeps a copy in Reading/Database/md_restored/)
 // A file the tools never recorded, where they write nothing (a draft of the owner's), is never touched: it is named as a
 // note. The placeholder templates (*.template.json) keep their own seal and are not recorded here, and neither are the
 // station JSON files, which no tool of these writes.
@@ -103,13 +103,13 @@ export function heldLines(rel, h, text) {
   if (edit.length) out.push(`      Its words are edited in ${edit.slice(0, 6).map((x) => `by_axis/md/${x}`).join(', ')}${edit.length > 6 ? ` and ${edit.length - 6} more twins` : ''}.`);
   return out;
 }
-export const HELD_WHAT_TO_DO = 'A generated file is never synced. Make a change of words in the md twin named under it and run node tools/sync-md-to-station.mjs. Then run node tools/build-template-twins.mjs --restore: it keeps a copy of each held file under Reading/Database/_archive/md_restored/ and writes it again.';
+export const HELD_WHAT_TO_DO = 'A generated file is never synced. Make a change of words in the md twin named under it and run node tools/sync-md-to-station.mjs. Then run node tools/build-template-twins.mjs --restore: it keeps a copy of each held file under Reading/Database/md_restored/ and writes it again.';
 // Keep a whole copy of a held file before --restore writes it again.
 export function keepCopy(rel, root = REPO) {
   const day = new Date().toISOString().slice(0, 10);
   const sub = rel.replace(`${TEMPLATES}/`, '');
-  let dst = path.join(root, 'Reading/Database/_archive/md_restored', day, sub);
-  for (let i = 2; fs.existsSync(dst); i++) dst = path.join(root, 'Reading/Database/_archive/md_restored', day, sub.replace(/(\.\w+)$/, ` (${i})$1`));
+  let dst = path.join(root, 'Reading/Database/md_restored', day, sub);
+  for (let i = 2; fs.existsSync(dst); i++) dst = path.join(root, 'Reading/Database/md_restored', day, sub.replace(/(\.\w+)$/, ` (${i})$1`));
   fs.mkdirSync(path.dirname(dst), { recursive: true });
   fs.copyFileSync(path.join(root, rel), dst);
   return path.relative(root, dst).split(path.sep).join('/');

@@ -30,7 +30,7 @@
 // anything it compares every twin with the JSON and the sync base, and if
 // one holds such a change it writes nothing, names each place and ends with
 // exit 1. Run the sync first. --restore writes the held twins from the JSON
-// after copying each whole to Reading/Database/_archive/md_restored/<date>/.
+// after copying each whole to Reading/Database/md_restored/<date>/.
 //   node tools/build-template-twins.mjs [--restore]
 // Spec: REA_05 §1–§3.
 // ===================================================================
@@ -280,7 +280,7 @@ if (held.length || genHeld.length) {
   // --restore: every held file is kept whole before it is written again (or removed, when no tool writes it any more)
   for (const p of held) console.log(`  kept a copy of by_axis/md/${p.rel} at ${keepCopy(rel(p.md), REPO)}`);
   // a file only the map's views write is kept and written again by step 4 (writeStationViews, restore)
-  console.log('  --restore: each held file is kept whole under Reading/Database/_archive/md_restored/, then written again.');
+  console.log('  --restore: each held file is kept whole under Reading/Database/md_restored/, then written again.');
   for (const g of genHeld) { if (g.views && !plan.has(g.rel)) continue; console.log(`  kept a copy of ${g.rel.replace('Reading/Database/templates/', '')} at ${keepCopy(g.rel, REPO)}`); if (!expected.has(g.rel)) stale.push(g.rel); }
 }
 
