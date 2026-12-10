@@ -70,7 +70,8 @@ export function resolveChart(spec) {
       fnRows: (r.fnRows || []).map((x, i) => ({ word: x.word, god: x.god || ecE?.leadGod || null, angle: ['drive', 'cost_self', 'cost_others'][i % 3] })),
     };
   });
-  // The Day Master page as the app draws it now: the merged reading's "How am I running?" (RunSequence.jsx, MERGE_V1). Its
+  // The Day Master page as the dev site draws it now (RunSequence.jsx mounts under DP2, elementum.life draws no chips yet):
+  // the merged reading's "How am I running?" (MERGE_V1). The shown rows below restate RunSequence.jsx:137-138. Its
   // Grow and Release rows are the model's seek and ease energies (every energy on a Balanced chart), and each row shows its
   // face of the stem's door-tagged pool (journeyData.buildMergedModel faces). A door is the function the energy runs (the
   // model's row fnKey). The face (wide, excess, echo) is the station's key on the pool item the phrase is read from.
