@@ -2,11 +2,11 @@
 
 The owner moved handoffs out of this folder on 2026-12-04. New handoffs go to `Memory/handoffs/YYYY-MM-DD-topic/`. Read `Memory/handoffs/README.md`.
 
-Seven folders remain here for now.
+Four folders remain here for now.
 
-## In use by running sessions
+## Moved on 2026-12-10
 
-The design pass session moves these itself when its current task ends.
+The design pass session moved its three folders to `Memory/handoffs/` when its work ended (B9), and rewrote every citation of them.
 
 - `2026-12-04-data-var-map/`
 - `2026-12-03-content-coverage/`
