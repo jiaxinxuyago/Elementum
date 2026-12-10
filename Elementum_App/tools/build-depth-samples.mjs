@@ -5,7 +5,7 @@
 // implement (unruled, unpolished are fine), pipe them into our dev link".
 // Each in-depth section gets its own generated module, so no session
 // regenerates another's content (04_DEPTH_STATE §3):
-//   (Life Chapters left this tool on 2026-10-21: its corpus is in the station, built by tools/build-chapters-content.mjs; A4)
+//   (Life Chapters left this tool on 2026-10-21: its corpus is in the station, built by tools/build-chapters-content.mjs, deleted on 10 December 2026 (B31); A4)
 //   Stars         · ComparativeAnalysis/Prompts/out/handoff/2026-10-19-stars/samples.json             → src/content/depthStars.js
 // The units are keyed by station key, like src/content/depth.js; a sample
 // supersedes the round-8 template for the same key (the newer writing).
@@ -21,7 +21,7 @@ import { fileURLToPath } from 'node:url';
 
 const APP = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const HO = path.resolve(APP, '../ComparativeAnalysis/Prompts/out/handoff');
-// Stars moved to the station on 2026-11-14 (tools/build-stars-content.mjs, TEMPLATED/tpl_stars.json);
+// Stars moved to the station on 2026-11-14 (tools/build-stars-content.mjs, deleted on 10 December 2026 (B31), TEMPLATED/tpl_stars.json);
 // its round-9 samples are kept in the station's __ore. No section is served from samples any more.
 const SETS = [];
 let stale = 0;

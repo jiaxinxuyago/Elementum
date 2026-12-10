@@ -64,7 +64,7 @@ export function copiesOf(id, root = REPO) {
   const av = a && a.get(id);
   // A planned variable has no copy in code: no screen draws it, and its place in the station is a key no generator
   // copies (B32: the planned families of tpl_almanac sit beside `units`, where the audit of 7 December expected them
-  // inside it, in the module build-almanac-content.mjs writes). Only a code place its record names itself counts.
+  // inside it, in the module build-almanac-content.mjs wrote, a tool deleted on 10 December 2026 (B31)). Only a code place its record names itself counts.
   const planned = (recordOf(id, root) || {}).status === 'planned';
   const fromAudit = !planned && av && ['A', 'B'].includes(av.cls) && Array.isArray(av.app) ? av : null;
   // A class A row names a generated module, written by its generator. B26 G6 (9 December 2026) deleted the seven
