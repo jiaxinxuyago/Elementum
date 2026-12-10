@@ -716,3 +716,12 @@ The director's order of work for the night: F20 and B34 find and fix (each fix w
 ### 2026-12-10, 18:00 UTC: why the container restarts
 
 - Restarts at about 12:17, 13:19, 17:10 and 17:58, each in an hour when no background task of this session ran. None while B34's agent ran (overnight) or while a waiter ran (13:20 to 14:51, 14:55 to 16:55). Each restart drops the capture's job in flight. The director now keeps an overlapping waiter running at every check-in. B31 dev at 36 of 81, restarted at 17:59.
+
+### 2026-12-10, 19:20 UTC: F21, the dev link still shows broken paintings
+
+The owner, verbatim: "The image missing issue still occur, will that be fixed after the screen by screen check?"
+
+- The screen check cannot see it: the capture blocks the service worker, and the fault lives there.
+- Checked 19:15 UTC: elementum.life serves F20's sw.js (`elementum-art-v2`) and paintings answer 200. dev.elementum.life answers every request, `/sw.js` and the paintings included, with a 302 to the Access login when the session has lapsed.
+- The director's reading, to be proved: with a lapsed Access session the update check of `/sw.js` gets a 302 and fails, so the pre-F20 service worker stays in control. It opens the app from its precache, so no page load reaches Access and the owner is never asked to sign in. Every painting request follows the 302 and draws broken. F20's "heals on the next signed-in visit" never comes.
+- Brief work/33/BRIEF.md: reproduce with the F20 harness, then mend on the dev build only (page loads to the network first, paintings not cached past the session, or no service worker on dev). Live dist must stay byte for byte. An agent works on it beside the capture.
