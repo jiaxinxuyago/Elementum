@@ -408,8 +408,9 @@ T('tpl_carry_lead', 'LIVE 2026-09-15 · P4 carry card lead line', '≤20w', {
 // tpl_carry_row, tpl_pool_bridge, tpl_pool_note (RETIRED 2026-10-17 with the
 // P4 v3 panel, their text kept in __ore.retired_2026-10-17_diagnosis) and
 // tpl_presence_frames (RETIRED 2026-11-29, owner CC5 A) left the station on
-// 2026-12-07 (ruling Q18 of the data variable map): the files are kept whole,
-// with their md twins, in Reading/Database/_archive/templates/TEMPLATED/.
+// 2026-12-07 (ruling Q18 of the data variable map): the files were kept whole,
+// with their md twins, in Reading/Database/_archive/templates/TEMPLATED/,
+// deleted on 10 December 2026 (ruling Q49), in git history (last at 97e07a65).
 // Nothing was code-mapped in them, so this check no longer audits them.
 T('tpl_cycle_line', 'VOCABULARY LOCKED (REA_02 §5d, owner 2026-08-14) — the 生/克 cognition floor; surfaces pending (wheel arrows · seat derivations · team sentence · Codex chapter)', 'law verb + image line ≤8w · ×10', {
   pattern: '{ElA} {feeds|tames} {ElB} — {image line}',
@@ -430,7 +431,8 @@ T('tpl_elemental_draw', 'LIVE, NOT RULED · moved into the station 2026-11-29 (o
 T('tpl_compat', 'LIVE, NOT RULED · moved into the station 2026-11-29 (owner ST1 A, ST2 A), wording unchanged; for the Beta 1 content audit', 'reading 3–4 sentences', { pairs: compat.COMPAT_PAIR_TEXT, teaser: compat.COMPAT_TEASER });
 T('tpl_self_report', 'LIVE, NOT RULED · moved into the station 2026-11-29 (owner ST1 A, ST2 A), wording unchanged; for the Beta 1 content audit', 'one short paragraph each', { chapter_element: selfReport.CHAPTER_ELEMENT, domain_element: selfReport.DOMAIN_ELEMENT, catalyst_close: selfReport.CATALYST_CLOSE });
 // tpl_pattern_conclusion (RETIRED 2026-11-29, owner CC5 A, never written) left the station on 2026-12-07
-// (ruling Q18): kept whole in Reading/Database/_archive/templates/TEMPLATED/.
+// (ruling Q18): kept whole in Reading/Database/_archive/templates/TEMPLATED/, deleted on 10 December 2026
+// (ruling Q49), in git history (last at 97e07a65).
 T('tpl_section_teasers', 'LIVE (curation v6, owner 2026-08-19) — ONE conclusive quoted line per section card', 'one line each', {
   pattern: 'mech: "{state turn, first sentence}" · fn: "{function body, first sentence}" · dom: "{lead seat defline}[ And {n-1 word} more seat(s) besides.]" — position rows above the dom line: {term} · {汉字} / "rules {declared domains}"',
   balanced_lines: { core: 'In your chart it holds its measure.', other: 'In your chart it runs balanced: nothing to force.' },
