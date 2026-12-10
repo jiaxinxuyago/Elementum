@@ -89,7 +89,7 @@ export default function AlmanacMonthB1({ onBack, onOpenCodex, kit }) {
   // ── reading 1: how the month sits with you, page by page (LS1) ──
   // the reading and its advice · the days to plan around · behind the reading
   if (view === 'sits') {
-    const sents = String(L.body?.text || '').match(/[^.!?]+[.!?]+/g) || []; const tag = L.body?.draft ? <span className="al-draft">draft</span> : null;
+    const sents = String(L.body?.text || '').match(/[^.!?]+[.!?]+/g) || [];
     const ahead = (m.marked || []).filter((a) => a.date >= today).slice(0, 5);
     const sections = [
       { key: 'read', node: <>
@@ -98,9 +98,9 @@ export default function AlmanacMonthB1({ onBack, onOpenCodex, kit }) {
         <h1 className="paper-h">How this month sits with you</h1>
         <Meter lift={m.lift} />
         {seeker ? <>
-          {sents.length ? <p className="paper-lead">{sents[0].trim()}{sents.length === 1 ? tag : null}</p> : null}
-          {sents.length > 1 ? <p className="paper-p">{sents.slice(1).join(' ').trim()}{tag}</p> : null}
-          {L.echo?.text ? <p className="paper-p">{L.echo.text}{L.echo.draft ? <span className="al-draft">draft</span> : null}</p> : null}
+          {sents.length ? <p className="paper-lead">{sents[0].trim()}</p> : null}
+          {sents.length > 1 ? <p className="paper-p">{sents.slice(1).join(' ').trim()}</p> : null}
+          {L.echo?.text ? <p className="paper-p">{L.echo.text}</p> : null}
         </> : null}
       </> },
       m.rule?.text ? { key: 'advice', glue: true, node: <Advice m={m} /> } : null,
@@ -158,7 +158,7 @@ export default function AlmanacMonthB1({ onBack, onOpenCodex, kit }) {
         <span className="adb-trow"><span className="adb-ey">How this month sits with you</span><span className="adb-go" aria-hidden="true"><Use id="ico-arrow-r" /></span></span>
         <b className="adb-thead">{m.lift.word}</b>
         <ThreadEnds at={m.lift.step + 1} ends={['Weighs', 'Lifts']} tone="ink" wash />
-        {tease ? <span className="adb-tline">{tease}{L.body.draft ? <span className="al-draft">draft</span> : null}</span> : null}
+        {tease ? <span className="adb-tline">{tease}</span> : null}
       </div>
       <div role="button" tabIndex={0} className="adb-tile adb-tile-cond amb-tile-lands" onClick={() => open('lands')} onKeyDown={tileKey(() => open('lands'))} aria-label={`Where this month lands in your life. ${landHead}${landTail()}`}>
         <span className="adb-trow"><span className="adb-ey">Where this month lands</span><span className="adb-go" aria-hidden="true"><Use id="ico-arrow-r" /></span></span>

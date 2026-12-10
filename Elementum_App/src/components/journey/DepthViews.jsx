@@ -31,10 +31,10 @@ const GATE_ORDER = ['year', 'month', 'day', 'hour'];
 const NUMW = Array.from({ length: 11 }, (_, i) => unit('code.DepthViews.NUMW', 'one', String(i))); // B26 G6 S3: the number words of a count of seats, from the content file
 const isSeeker = (t) => t === 'seeker' || t === 'advisor';
 
-/** A unit's text, with the dev tag when it is still a draft (B3). */
+/** A unit's text. A unit the station does not hold has no text, and its place draws nothing (owner Q49). */
 export function U({ u, as: Tag = 'p', className = 'elpos-domread dp-text' }) {
   if (!u?.text) return null;
-  return <Tag className={className}>{u.text}{u.draft ? <span className="dp-draft">draft</span> : null}</Tag>;
+  return <Tag className={className}>{u.text}</Tag>;
 }
 
 // ── THE PAPER PAGES (UI-A A, owner 2026-12-03, dev only) ─────────────────
@@ -354,8 +354,8 @@ export function ChaptersPage({ L, positions, hourUnknown, tier, onUpgrade, onOpe
 // ── Stars ────────────────────────────────────────────────────────────
 // Owner STAR-L1 A (2026-11-14) hid unwritten star units on elementum.life while the
 // batch was written; the batch landed the same day (283 units, 0% drafts), so the
-// hiding is off and every unit shows.
-const shown = (u) => !!u;
+// hiding is off and every unit shows. A unit the station does not hold has no text and is not shown (owner Q49).
+const shown = (u) => !!u?.text;
 function StarCard({ s, kind, seeker, art = false }) {
   const readings = (s.readings || [s.reading]).filter(shown);
   return (
@@ -500,10 +500,10 @@ function BlueprintPaper({ B, tier, onUpgrade, onCodex, seek, ease, Use, art, col
   // LS1 (owner 2026-12-03): each part opens on its figure, the page's one box, and its passages are laid into as many
   // pages as the screen needs. A part that runs on keeps its name over the page that follows, without the figure.
   const blocks = [
-    blk('s', 'rule', <div className="dpp-item"><PMeta>why · the revealed-stem rule</PMeta><PU u={s.rule} /></div>),
-    blk('s', 'status', <p className="paper-p"><Lead>{s.statusLabel}</Lead> {s.status.text}{s.status.draft ? <span className="dp-draft">draft</span> : null}</p>),
+    s.rule.text ? blk('s', 'rule', <div className="dpp-item"><PMeta>why · the revealed-stem rule</PMeta><PU u={s.rule} /></div>) : null,
+    s.status.text ? blk('s', 'status', <p className="paper-p"><Lead>{s.statusLabel}</Lead> {s.status.text}</p>) : null,
     s.rescue ? blk('s', 'rescue', item(s.rescue)) : null,
-    blk('r', 'strong', <p className="paper-p"><Lead>Strongest.</Lead> {r.strongest.text}{r.strongest.draft ? <span className="dp-draft">draft</span> : null}</p>),
+    r.strongest.text ? blk('r', 'strong', <p className="paper-p"><Lead>Strongest.</Lead> {r.strongest.text}</p>) : null,
     ...r.missing.map((x, i) => blk('r', `miss${x.god}`, i === 0 ? led('Missing.', item(x)) : item(x))),
     ...(fig && hasSeason ? [] : seasonBlocks('r')),
     ...(fig && hasSeason ? seasonBlocks('season') : []),
@@ -511,7 +511,7 @@ function BlueprintPaper({ B, tier, onUpgrade, onCodex, seek, ease, Use, art, col
     ...seen.inside.map((x, i) => blk('unseen', x.key, i === 0 ? led('Inside.', item(x)) : item(x))),
     seen.close?.text ? blk('unseen', 'close', <PU u={seen.close} />) : null,
     ...pairs.pairs.map((x) => blk('pairs', `p${x.key}`, item(x))),
-    ...pairs.bonds.map((x, i) => blk('pairs', `b${x.key}${i}`, item(x))),
+    ...pairs.bonds.filter(shown).map((x, i) => blk('pairs', `b${x.key}${i}`, item(x))),
     pairs.noneHard ? blk('pairs', 'none', <U u={pairs.noneHard} className="paper-p dpp-note" />) : null,
   ].filter(Boolean);
   const NAME = { s: '1 · Your structure', r: '2 · What your chart runs on and lacks', season: '2 · What your season asks', seen: '3 · Seen', unseen: '3 · Unseen', pairs: '4 · Pairings and clashes' };
@@ -555,13 +555,13 @@ export function BlueprintPage({ B, tier, onUpgrade, seek, ease, Use, art = null,
         <div className="cardstock dp-bp dp-bpf"><span className="dp-stepey">1 · Your structure</span>
           <GatesFigure cols={cols} mode="structure" pick={B.fig.pick} Use={Use} />
           <U u={s.reading} />
-          <Meta>why · the revealed-stem rule</Meta><U u={s.rule} />
-          <p className="elpos-domread dp-text"><Lab>{s.statusLabel}</Lab> {s.status.text}{s.status.draft ? <span className="dp-draft">draft</span> : null}</p>
+          {s.rule.text ? <><Meta>why · the revealed-stem rule</Meta><U u={s.rule} /></> : null}
+          {s.status.text ? <p className="elpos-domread dp-text"><Lab>{s.statusLabel}</Lab> {s.status.text}</p> : null}
           {s.rescue && <><Meta>{s.rescue.label}</Meta><U u={s.rescue} /></>}
         </div>
         <div className="cardstock dp-bp dp-bpf"><span className="dp-stepey">2 · What your chart runs on and lacks</span>
           <ShareFigure shares={shares} top={B.fig.top} Use={Use} />
-          <p className="elpos-domread dp-text"><Lab>Strongest.</Lab> {r.strongest.text}{r.strongest.draft ? <span className="dp-draft">draft</span> : null}</p>
+          {r.strongest.text ? <p className="elpos-domread dp-text"><Lab>Strongest.</Lab> {r.strongest.text}</p> : null}
           {r.missing.length > 0 && <p className="elpos-domread dp-text" style={{ marginBottom: 0 }}><Lab>Missing.</Lab></p>}
           {r.missing.map((x) => <div key={x.god}><Meta>{x.label}</Meta><U u={x} /></div>)}
           {hasSeason ? null : se}
@@ -588,7 +588,7 @@ export function BlueprintPage({ B, tier, onUpgrade, seek, ease, Use, art = null,
         <div className="cardstock dp-bp dp-bpf"><span className="dp-stepey">4 · Pairings and clashes</span>
           <GatesFigure cols={cols} mode="ties" bonds={pairs.bonds} Use={Use} />
           {pairs.pairs.map((x) => <div key={x.key}><Meta>{x.label}</Meta><U u={x} /></div>)}
-          {pairs.bonds.map((x, i) => <div key={x.key + i}><Meta>{x.label}</Meta><U u={x} /></div>)}
+          {pairs.bonds.filter(shown).map((x, i) => <div key={x.key + i}><Meta>{x.label}</Meta><U u={x} /></div>)}
           {pairs.noneHard && <U u={pairs.noneHard} className="body2 el-domlock dp-note" />}
         </div>
       </>
@@ -599,12 +599,12 @@ export function BlueprintPage({ B, tier, onUpgrade, seek, ease, Use, art = null,
       {head}
       <div className="cardstock dp-bp"><span className="dp-stepey">1 · Your structure</span>
         <U u={s.reading} />
-        <Meta>why · the revealed-stem rule</Meta><U u={s.rule} />
-        <p className="elpos-domread dp-text"><Lab>{s.statusLabel}</Lab> {s.status.text}{s.status.draft ? <span className="dp-draft">draft</span> : null}</p>
+        {s.rule.text ? <><Meta>why · the revealed-stem rule</Meta><U u={s.rule} /></> : null}
+        {s.status.text ? <p className="elpos-domread dp-text"><Lab>{s.statusLabel}</Lab> {s.status.text}</p> : null}
         {s.rescue && <><Meta>{s.rescue.label}</Meta><U u={s.rescue} /></>}
       </div>
       <div className="cardstock dp-bp"><span className="dp-stepey">2 · What your chart runs on and lacks</span>
-        <p className="elpos-domread dp-text"><Lab>Strongest.</Lab> {r.strongest.text}{r.strongest.draft ? <span className="dp-draft">draft</span> : null}</p>
+        {r.strongest.text ? <p className="elpos-domread dp-text"><Lab>Strongest.</Lab> {r.strongest.text}</p> : null}
         {r.missing.length > 0 && <p className="elpos-domread dp-text" style={{ marginBottom: 0 }}><Lab>Missing.</Lab></p>}
         {r.missing.map((x) => <div key={x.god}><Meta>{x.label}</Meta><U u={x} /></div>)}
         {r.season && <><p className="elpos-domread dp-text" style={{ marginBottom: 0 }}><Lab>Your season · 调候.</Lab></p><Meta>{r.seasonCell.name} · 穷通宝鉴</Meta><U u={r.season} />{r.bridge && <U u={r.bridge} />}</>}
@@ -623,7 +623,7 @@ export function BlueprintPage({ B, tier, onUpgrade, seek, ease, Use, art = null,
       </div>
       <div className="cardstock dp-bp"><span className="dp-stepey">4 · Pairings and clashes</span>
         {pairs.pairs.map((x) => <div key={x.key}><Meta>{x.label}</Meta><U u={x} /></div>)}
-        {pairs.bonds.map((x, i) => <div key={x.key + i}><Meta>{x.label}</Meta><U u={x} /></div>)}
+        {pairs.bonds.filter(shown).map((x, i) => <div key={x.key + i}><Meta>{x.label}</Meta><U u={x} /></div>)}
         {pairs.noneHard && <U u={pairs.noneHard} className="body2 el-domlock dp-note" />}
       </div>
     </>

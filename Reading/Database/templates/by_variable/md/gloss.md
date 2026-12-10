@@ -17,9 +17,9 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Fields that draw `code.depthResolve.GLOSS`, each as `[UI Field] - [Var] - [AXIS] × [Count]`:
 
-- none today: dormant, it waits behind the units of tpl_depth and tpl_domains: each use sits in the draft line of a unit that is written (depthResolve.js:232, 280, 298, 299, 387)
+- none today: dormant, it waits behind a reader in code: the draft lines that read it were removed (owner Q49, 10 December 2026)
 
-Note: Ten glosses. Read by the draft lines of the resolvers and by the labels of Domains and the Blueprint. Dormant: it cannot show today and nobody needs to write for it. It waits behind the units of tpl_depth and tpl_domains: each use sits in the draft line of a unit that is written (depthResolve.js:232, 280, 298, 299, 387). B26 G2 (9 December 2026): depthResolve.js reads the content file through the loader, so its place has left source.also. No code place is left, so the lock is off and the words can be edited in the md twin.
+Note: Ten glosses. Read by the draft lines of the resolvers and by the labels of Domains and the Blueprint. Dormant: it cannot show today and nobody needs to write for it. It waits behind the units of tpl_depth and tpl_domains: each use sits in the draft line of a unit that is written (depthResolve.js:232, 280, 298, 299, 387). B26 G2 (9 December 2026): depthResolve.js reads the content file through the loader, so its place has left source.also. No code place is left, so the lock is off and the words can be edited in the md twin. Q49 (10 December 2026): the owner ruled the draft lines removed ("Remove them"), so no code reads these words now. They stay in the station.
 
 <!-- GENERATED:datamap:variable END -->
 

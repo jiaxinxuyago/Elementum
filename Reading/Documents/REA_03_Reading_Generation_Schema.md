@@ -1,7 +1,7 @@
 # REA_03 · Reading Generation Schema: the data variable map
 
 <!-- GENERATED:datamap:headline START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash e6c81f12fd14). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 302cae3d22aa). Do not edit between the marks. -->
 
 - **Axes:** 133, of which 122 live and 11 obsolete. Each has its count, basis and proof in [M3](#m3).
 - **Variables:** 374 on 139 pages and 1,083 fields. By type: reading text 138, vocabulary 93, sentence patterns 74, teaser text 3, icons 10, pictures 13, metrics 26, derived facts 17.
@@ -88,7 +88,7 @@ Everything between two marks is written by `Elementum_App/tools/build-data-var-m
 ## M1 · Flags for the owner
 
 <!-- GENERATED:datamap:flags START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash e6c81f12fd14). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 302cae3d22aa). Do not edit between the marks. -->
 
 The map holds 133 axes, 374 variables, 139 pages and 1,083 fields. 25 axes are new: 11 have content still to write and 14 are parts or sets of outcomes. Every written axis now has a name and a home in REA_01. 76 classes that were new on 2026-12-04 are named there since 2026-12-05, in the table under the taxonomy. 223 fields home to a special family (67 axes, 116 variables). The totals of every flag, each in its unit, are in M2 under "Flags, counted".
 
@@ -473,7 +473,7 @@ One entry a family: the pages, and on each page the fields that draw it.
 ## M2 · Totals
 
 <!-- GENERATED:datamap:totals START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash e6c81f12fd14). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 302cae3d22aa). Do not edit between the marks. -->
 
 | What | Count | Split |
 |---|---|---|
@@ -559,7 +559,7 @@ One unit for each number, and the same numbers in this document, in the workbook
 ## M3 · The axis family catalogue (was §1)
 
 <!-- GENERATED:datamap:axes START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash e6c81f12fd14). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 302cae3d22aa). Do not edit between the marks. -->
 
 133 axes: 122 live and 11 obsolete. An axis family is a class of archetypes: the smallest set of chart facts a field's content differs by. Its count is the number of variants that must exist. A compound is shown with `·` between its parts, and its id joins them with `_`.
 
@@ -1039,7 +1039,7 @@ In taxonomy order. A class of up to thirty members is listed whole. A larger cla
 ## M4 · The variables (was §3 to §6)
 
 <!-- GENERATED:datamap:variables START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash e6c81f12fd14). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 302cae3d22aa). Do not edit between the marks. -->
 
 374 variables: one table a type, sorted by axis in the order of the catalogue. Dormant variables have a table of their own at the end, and 14 keys that hold no content follow them.
 
@@ -1473,11 +1473,11 @@ Written, and unable to show today: the only reader of each is a fallback that ca
 |---|---|---|---|---|---|---|
 | `GOD.adj_catalyst` | `text.vocab` | Three trait words of a god, to grow (fallback) | `GOD × 10` | 30 of 30 (3 forms) | ELEMENT_GOD.adj_chips and ELEMENT_GOD.fn_reading: read only for a cell with no chips, and all 100 cells have a ledger |   |
 | `GOD.adj_friction` | `text.vocab` | Three trait words of a god, to release (fallback) | `GOD × 10` | 30 of 30 (3 forms) | ELEMENT_GOD.adj_chips and ELEMENT_GOD.fn_reading: read only for a cell with no chips, and all 100 cells have a ledger |   |
-| `code.depthResolve.GLOSS` | `text.vocab` | Short gloss of a god, printed inside reading lines | `GOD × 10` | 10 of 10 | the units of tpl_depth and tpl_domains: each use sits in the draft line of a unit that is written (depthResolve.js:232, 280, 298, 299, 387) |   |
+| `code.depthResolve.GLOSS` | `text.vocab` | Short gloss of a god, printed inside reading lines | `GOD × 10` | 10 of 10 | a reader in code: the draft lines that read it were removed (owner Q49, 10 December 2026) |   |
 | `code.journeyData.REL_HEAD_FALLBACK` | `text.template` | Headline pattern of an energy, used where a pair has no headline | `FAMILY × 5` | 5 of 5 | ELEMENT_PAIR.head and ELEMENT_PAIR.head_yin: all 25 pairs have both | AXIS_CHANGED |
 | `CONDITION.run_line` | `text.template` | Run line (how you are running) | `CONDITION × 3` | 3 of 3 | the ladder reading: its only reader is FirstReading (components/journey/MergedViews.jsx:510), which JourneyStage.jsx:778 to 790 draws only when the type is not built, and journeyData.js:1030 builds the type for every chart | AXIS_CHANGED |
 | `code.DomainsViews.life_key` | `text.vocab` | The stretch of life of each gate under the older life line (childhood, working prime, home years, late life) | `GATE × 4` | 4 of 4 | DOMAINS_V2 (JourneyStage.jsx): the older domains hub and its life line draw these words, and the switch is off on both sites |   |
-| `code.depthResolve.STAR_GLOSS` | `text.vocab` | Short gloss of a star, used in draft lines | `STAR × 19` | 19 of 19 | tpl_stars · STAR · line, reading and arriving: all are written, so no draft line shows |   |
+| `code.depthResolve.STAR_GLOSS` | `text.vocab` | Short gloss of a star, used in draft lines | `STAR × 19` | 19 of 19 | a reader in code: the draft lines that read it were removed (owner Q49, 10 December 2026) |   |
 | `ELEMENT_GOD.adj_chips` | `text.vocab` | Three trait chips of a god | `ELEMENT·GOD·DIRECTION × 100` | 300 of 300 (3 forms) | ELEMENT_GOD.fn_reading: journeyData.js:505 takes the first three ledger words whenever the cell holds a ledger, and all 100 cells do. The three chips equal those words in all 100 cells, a second copy that must stay in step |   |
 | `tpl_almanac · ENERGY · year` | `text.reading` | Year energy line (Almanac copy) | `FAMILY·ENERGY_STATE × 17` | 17 of 17 | tpl_chapters · ENERGY · year: almanacResolve.js energyLine reads the Life Chapters unit of the same key first, and it is always written | NEW_AXIS, SPECIAL_FAMILY |
 | `tpl_depth · TEMPLATED · year_bond` | `text.reading` | Year landing line (Blueprint copy) | `EVENT_KIND·GATE × 24` | 6 of 6 | tpl_chapters · TEMPLATED · land: read only where Life Chapters has no line for the landing, and it has all 24 | SPECIAL_FAMILY |
@@ -1559,7 +1559,7 @@ These never change with the chart, so they are not variables. A page counts them
 ## M5 · The pages: index (was §9)
 
 <!-- GENERATED:datamap:pageindex START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash e6c81f12fd14). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 302cae3d22aa). Do not edit between the marks. -->
 
 139 pages and 1,083 fields. The tables of every page, one row a field in the form `[UI Field] - [Var] - [AXIS] × [Count]`, are in the generated companion [REA_03A](REA_03A_Data_Variable_Map_Pages.md). They are a file of their own so that each document stays small enough for github.com to render. This index lists every page by area, then in the order of the source. A page id names a page template, not a numbered page: a reading whose page count changes with the chart is one template for each kind of page.
 
@@ -1712,7 +1712,7 @@ These never change with the chart, so they are not variables. A page counts them
 ## M6 · Obsolete (was §8)
 
 <!-- GENERATED:datamap:obsolete START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash e6c81f12fd14). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 302cae3d22aa). Do not edit between the marks. -->
 
 274 rows: what the app holds and the new design does not use. Nothing here is deleted: the content stays where the row says it lives. Grouped by status. Reasons are quoted from the station as written. Nothing in this list is authored further until the owner rules on it.
 

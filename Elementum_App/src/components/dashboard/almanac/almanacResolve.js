@@ -6,7 +6,8 @@
 // in this reader, the lift, where the period lands, the eight domains with
 // what it favours, the rhythm around it. Units are read from the content file
 // (src/content/reading-content.json) at the map's address (B26 G3);
-// a unit not yet written gets a plain draft line flagged `draft` (B3). The
+// a unit the station does not hold has no text (`draft` true) and its
+// place draws nothing (owner Q49, 10 December 2026). The
 // year's energy line and landing are Life Chapters' units (owner L9 A, one
 // set of year lines), its domain lines the Domains section's By-year units
 // (E4 A), read here, never rewritten.
@@ -25,7 +26,7 @@ import {
 // ── the words ─────────────────────────────────────────────────────
 // The resolver names a unit by its station key (`ENERGY body · day.grow.a`, `TEMPLATED tpl_almanac · rule.even`). Each
 // function below turns that key into the address the data variable map gives the unit (variable, member, form,
-// alternate) and reads it from the content file. Null where the station holds no words: the resolver then takes its draft line, so these reads say a miss is expected (probe: { optional: true }).
+// alternate) and reads it from the content file. Null where the station holds no words: the unit then has no text, so these reads say a miss is expected (probe: { optional: true }).
 const GOD_ZH = Object.fromEntries(Object.entries(GOD_ID).map(([zh, id]) => [id, zh]));
 const TPL = 'TEMPLATED tpl_almanac · '; const probe = (variable, member, form, alternate) => words(variable, member, form, alternate, { optional: true });
 /** A unit of TEMPLATED/tpl_almanac.json. */
@@ -65,22 +66,19 @@ export function depthWords(key) {
   if ((m = /^GOD ([a-z]+) · year_domain\.([A-Za-z]+)$/.exec(key))) return GOD_ZH[m[1]] ? probe('tpl_depth · GOD · year_domain', `${GOD_ZH[m[1]]}.${m[2]}`) : null;
   return null;
 }
-const unit = (key, draft) => { const t = almanacWords(key); return t ? { key, text: t, draft: false } : { key, text: draft, draft: true }; };
-const depthUnit = (key, draft) => { const t = depthWords(key); return t ? { key, text: t, draft: false } : { key, text: draft, draft: true }; };
-// owner L9 A: one set of year lines, written by Life Chapters and read by both pages; ours stand in where theirs are not written
+const unit = (key) => { const t = almanacWords(key); return t ? { key, text: t, draft: false } : { key, text: null, draft: true }; };
+const depthUnit = (key) => { const t = depthWords(key); return t ? { key, text: t, draft: false } : { key, text: null, draft: true }; };
+// owner L9 A: one set of year lines, written by Life Chapters and read by both pages; ours where theirs are not written
 const chapterUnit = (key, fallback) => { const t = chapterWords(key); return t ? { key, text: t, draft: false } : fallback; };
-const pairUnit = (key, draft) => { const u = unit(key, draft); const [lean, over] = String(u.text || '').split('|'); return { ...u, lean, over }; };
+const pairUnit = (key) => { const u = unit(key); const [lean, over] = String(u.text || '').split('|'); return { ...u, lean, over }; };
 const lc = (s) => String(s || '').toLowerCase();
 
 // the verb of a landing, set into the landing clause with a small first letter (the station holds it with a capital)
 const landVerb = (kind) => { const v = words('code.chaptersResolve.LAND_VERB', kind); return v ? v.charAt(0).toLowerCase() + v.slice(1) : v; };
-const LAND_PHRASE = { clash: 'is shaken', punish: 'grinds', harm: 'wears thin', bind: 'draws closer', frame: 'gathers strength', repeat: 'echoes itself' };
 const SIGN_WORD = (s) => (s > 0 ? 'grow' : s < 0 ? 'release' : 'even');
 // the five steps of the lift, by the member the map names each (the LIFT axis), from the heaviest to the lightest
 const LIFT_STEP = ['Weighs on you', 'Leans against you', 'Even', 'Leans with you', 'Lifts you'];
 const liftWord = (step) => words('code.almanacResolve.LIFT_WORD', LIFT_STEP[step]) ?? undefined;
-const GROUND = { matches: 'more {g}, and it does not let up', feeds: '{g}, which feeds the {e}', drains: '{g}, which the {e} feeds in turn', presses: '{g}, which the {e} holds down', resists: '{g}, which pushes back against the {e}' };
-const MARK_HEAD = { month: 'A new month opens', year: 'A new year opens', birthday: 'Your birthday', gate: 'A new gate opens', decade: 'A new decade begins' };
 const BOND_KEY_DEPTH = { bind: 'bind', clash: 'clash', punish: 'punish', harm: 'harm', frame: 'frame', repeat: 'selfpunish' };
 
 function rolesOf(chart) {
@@ -90,17 +88,19 @@ function rolesOf(chart) {
 }
 
 // ── the parts of a reading ────────────────────────────────────────
+// the headline: the energy's clause, then the lead's. Without the energy's clause there is no headline (the lead's clause
+// alone starts with a small letter), and a lead clause the station does not hold is left out
 function headline(r) {
   const e = r.energy; const s = SIGN_WORD(e.sign);
-  const a0 = unit(`TEMPLATED tpl_almanac · head.energy.${lc(e.fn)}.${s}`, `{el} ${s === 'grow' ? 'lifts' : s === 'release' ? 'weighs on' : 'steadies'} you`);
-  const a = { ...a0, text: a0.text.replace(/\{el\}/g, elWord(e.el)) };
+  const a0 = unit(`TEMPLATED tpl_almanac · head.energy.${lc(e.fn)}.${s}`);
+  const a = { ...a0, text: a0.text ? a0.text.replace(/\{el\}/g, elWord(e.el)) : null };
   const L = r.lead; let b = null;
-  if (L.gate) b = unit(`TEMPLATED tpl_almanac · head.land.${L.kind}.${L.gate}`, `your ${GATES[L.gate]} ${LAND_PHRASE[L.kind]}`);
-  else if (L.kind === 'mark') b = unit(`TEMPLATED tpl_almanac · head.mark.${L.mark}`, lc(MARK_HEAD[L.mark]));
-  else if (L.kind === 'return' || L.kind === 'turned') b = unit(`TEMPLATED tpl_almanac · head.${L.kind}`, L.kind === 'return' ? 'your own day returns' : 'your day turns over');
-  else if (L.kind === 'void') b = unit('TEMPLATED tpl_almanac · head.void', 'the day runs light');
-  else if (L.kind === 'star') b = unit(`TEMPLATED tpl_almanac · head.star.${L.star}`, `${lc(L.domain)} opens`);
-  return { text: b ? `${a.text}, and ${b.text}` : a.text, draft: a.draft || !!b?.draft, keys: [a.key, b?.key].filter(Boolean) };
+  if (L.gate) b = unit(`TEMPLATED tpl_almanac · head.land.${L.kind}.${L.gate}`);
+  else if (L.kind === 'mark') b = unit(`TEMPLATED tpl_almanac · head.mark.${L.mark}`);
+  else if (L.kind === 'return' || L.kind === 'turned') b = unit(`TEMPLATED tpl_almanac · head.${L.kind}`);
+  else if (L.kind === 'void') b = unit('TEMPLATED tpl_almanac · head.void');
+  else if (L.kind === 'star') b = unit(`TEMPLATED tpl_almanac · head.star.${L.star}`);
+  return { text: a.text && b?.text ? `${a.text}, and ${b.text}` : a.text, draft: a.draft || !!b?.draft, keys: [a.key, b?.key].filter(Boolean) };
 }
 function energyLine(r, hor) {
   const e = r.energy;
@@ -108,24 +108,23 @@ function energyLine(r, hor) {
   // months in a row often share an element and a function; the yin month reads its own variant (.b).
   const v = hor === 'day' ? `.${Math.floor(Math.round(atNoon(r.period.start) / 86400000) / 10) % 2 ? 'b' : 'a'}`
     : hor === 'month' && '乙丁己辛癸'.includes(r.stem) ? '.b' : '';
-  const draft = `${e.fn}, an energy you ${e.sign > 0 ? 'grow' : e.sign < 0 ? 'release' : 'hold even'}. ${{ need: 'Your chart is short of it, and this brings it.', grow: 'Your chart holds it already, and more of it helps.', heavy: 'Your chart already holds too much of it.', core_over: 'It is your own element, and you already run over.', core_under: 'It is your own element, and it refills you.', core_even: 'It is your own element.', even: 'It neither lifts nor weighs on you.' }[e.state]}`;
   // keyed by the energy's function, so the text holds for every chart in that state; {el} is filled here
   const key = `ENERGY ${lc(e.fn)} · ${hor}.${e.state}${v}`;
   // a reader under sixteen reads the year line's child line (.early) where one is written (Life Chapters re-score, 2026-12-04)
-  let u = hor === 'year' ? chapterUnit(key, unit(key, draft)) : unit(key, draft);
+  let u = hor === 'year' ? chapterUnit(key, unit(key)) : unit(key);
   if (hor === 'year' && r.age != null && r.age < MINOR_AGE) u = chapterUnit(`${key}.early`, u);
-  if (u.draft && hor === 'month' && v) u = unit(key.slice(0, -2), draft); // a yin variant not yet written reads its base
-  return { ...u, text: u.text.replace(/\{el\}/g, elWord(e.el)) };
+  if (u.draft && hor === 'month' && v) u = unit(key.slice(0, -2)); // a yin variant not yet written reads its base
+  return { ...u, text: u.text ? u.text.replace(/\{el\}/g, elWord(e.el)) : null };
 }
 // ALM-AR1 A: one action rule per energy, by the reader's direction (grow, release or even)
 function ruleLine(r) {
   const e = r.energy; const dir = e.sign > 0 ? 'grow' : e.sign < 0 ? 'release' : null;
-  const u = dir ? unit(`TEMPLATED tpl_almanac · rule.${lc(e.fn)}.${dir}`, `Use your ${e.fn} as it comes.`) : unit('TEMPLATED tpl_almanac · rule.even', `Use your ${e.fn} at your usual pace.`);
-  return { ...u, text: u.text.replace(/\{fn\}/g, fnWord(e.fn)) };
+  const u = dir ? unit(`TEMPLATED tpl_almanac · rule.${lc(e.fn)}.${dir}`) : unit('TEMPLATED tpl_almanac · rule.even');
+  return { ...u, text: u.text ? u.text.replace(/\{fn\}/g, fnWord(e.fn)) : null };
 }
 function groundLine(r) {
-  const e = r.energy; const u = unit(`TEMPLATED tpl_almanac · ground.${e.ground}`, `Under it runs ${GROUND[e.ground]}.`);
-  return { ...u, text: u.text.replace(/\{g\}/g, elWord(e.gel)).replace(/\{e\}/g, elWord(e.el)) };
+  const e = r.energy; const u = unit(`TEMPLATED tpl_almanac · ground.${e.ground}`);
+  return { ...u, text: u.text ? u.text.replace(/\{g\}/g, elWord(e.gel)).replace(/\{e\}/g, elWord(e.el)) : null };
 }
 function landing(ctx, r, hor) {
   const L = r.lead; const who = words('code.almanacResolve.who', 'one', hor);
@@ -133,18 +132,18 @@ function landing(ctx, r, hor) {
     const seat = ctx.gates[L.gate];
     const clause = words('code.almanacResolve.landing_clause', 'one', '-', '-', { values: { Period: who, ground: elWord(r.energy.gel), verb: landVerb(L.kind), seat: elWord(seat.el), gate: GATES[L.gate], life: GATE_LIFE[L.gate] } });
     // a reader under sixteen reads the year landing's child line (.early) where one is written (P-3 A, 2026-12-03)
-    const yk = `TEMPLATED tpl_almanac · land.year.${L.kind}.${L.gate}`; const yearBody = () => chapterUnit(yk, depthUnit(`TEMPLATED tpl_depth · year_bond.${BOND_KEY_DEPTH[L.kind]}.${L.gate}`, `This year ${GATE_LIFE[L.gate]} ${LAND_PHRASE[L.kind]}.`));
+    const yk = `TEMPLATED tpl_almanac · land.year.${L.kind}.${L.gate}`; const yearBody = () => chapterUnit(yk, depthUnit(`TEMPLATED tpl_depth · year_bond.${BOND_KEY_DEPTH[L.kind]}.${L.gate}`));
     const body = hor === 'year'
       ? (r.age != null && r.age < MINOR_AGE ? chapterUnit(`${yk}.early`, yearBody()) : yearBody())
-      : unit(`TEMPLATED tpl_almanac · land.${hor}.${L.kind}.${L.gate}`, null);
-    const echo = L.echo ? unit(`TEMPLATED tpl_almanac · echo.${L.gate}`, 'The month presses on the same gate, and today it comes to a head.') : null;
+      : unit(`TEMPLATED tpl_almanac · land.${hor}.${L.kind}.${L.gate}`);
+    const echo = L.echo ? unit(`TEMPLATED tpl_almanac · echo.${L.gate}`) : null;
     return { clause, body, echo };
   }
-  if (L.kind === 'mark') return { clause: null, body: unit(`TEMPLATED tpl_almanac · mark.${L.mark}`, `${MARK_HEAD[L.mark]} today${L.term ? `, with ${L.term}` : ''}.`) };
-  if (L.kind === 'return' || L.kind === 'turned') return { clause: null, body: unit(`TEMPLATED tpl_almanac · pillar.${L.kind}`, L.kind === 'return' ? 'Today repeats the day you were born on.' : 'Today is your own day turned over, its stem striking yours and its branch clashing your Day Gate.') };
-  if (L.kind === 'void') return { clause: null, body: unit('TEMPLATED tpl_almanac · land.void', 'The day falls in your Void, and what starts today arrives late or light.') };
-  if (L.kind === 'star') return { clause: null, body: unit(`STAR ${L.star} · day`, `The day opens your ${lc(L.domain)}.`) };
-  return { clause: null, body: unit('TEMPLATED tpl_almanac · land.quiet', 'Nothing touches your gates, and the time is yours to spend.') };
+  if (L.kind === 'mark') return { clause: null, body: unit(`TEMPLATED tpl_almanac · mark.${L.mark}`) };
+  if (L.kind === 'return' || L.kind === 'turned') return { clause: null, body: unit(`TEMPLATED tpl_almanac · pillar.${L.kind}`) };
+  if (L.kind === 'void') return { clause: null, body: unit('TEMPLATED tpl_almanac · land.void') };
+  if (L.kind === 'star') return { clause: null, body: unit(`STAR ${L.star} · day`) };
+  return { clause: null, body: unit('TEMPLATED tpl_almanac · land.quiet') };
 }
 function domainBoard(r, hor, yearGod) {
   const pole = r.pole > 0 ? 'helping' : 'heavy';
@@ -152,7 +151,7 @@ function domainBoard(r, hor, yearGod) {
     const x = r.domains[d]; const row = { domain: d, lvl: x.lvl, dir: x.dir, why: x.why };
     if (x.lvl < 2) return row;
     if (hor === 'year') {
-      if (x.why.includes('energy')) row.line = depthUnit(`GOD ${GOD_ID[yearGod]} · year_domain.${d}`, `The year touches your ${lc(d)}.`);
+      if (x.why.includes('energy')) { const u = depthUnit(`GOD ${GOD_ID[yearGod]} · year_domain.${d}`); if (u.text) row.line = u; } // a line the station does not hold: the row has none
       return row;
     }
     // a reader under sixteen is not shown the Career and Wealth pairs (owner P-3 A, 2026-12-01)
@@ -162,11 +161,11 @@ function domainBoard(r, hor, yearGod) {
     // turned (tested or mixed under a helping energy, mixed or open under a heavy one) shows that landing's pair, and
     // on an even energy the god's pairs are not shown at all.
     const even = !r.energy.sign; const own = r.pole > 0 ? 'open' : 'tested';
-    if (x.why.includes('energy') && !even && x.dir === own) { row.fav = pairUnit(`GOD ${GOD_ID[r.god]} · favours.${hor}.${d}.${pole}`, null); return row; }
+    if (x.why.includes('energy') && !even && x.dir === own) { row.fav = pairUnit(`GOD ${GOD_ID[r.god]} · favours.${hor}.${d}.${pole}`); return row; }
     // the landing that turned the row leads: against the energy's pole first, then the heavier kind
     const lands = x.why.filter((w) => w.startsWith('land.')).map((w) => { const [, k, g] = w.split('.'); return { k, g, w: KIND[k][1], against: KIND[k][2] !== r.pole }; })
       .sort((a, c) => (c.against - a.against) || (c.w - a.w));
-    if (lands[0]) row.fav = pairUnit(`TEMPLATED tpl_almanac · favours_land.${lands[0].k}.${lands[0].g}`, null);
+    if (lands[0]) row.fav = pairUnit(`TEMPLATED tpl_almanac · favours_land.${lands[0].k}.${lands[0].g}`);
     else if (x.why.includes('energy') && even) row.held = 'even';
     return row;
   });
@@ -203,7 +202,7 @@ export function resolveAlmanac(chart, opts = {}) {
     const t = atNoon(day); t.setDate(t.getDate() - ((t.getDay() + 6) % 7)); const monday = isoDay(t);
     const week = leadsFor(ctx, monday, 7); const r = week.find((x) => x.period.start === day);
     const m = { ...common(ctx, r, 'day', presence), domains: domainBoard(r, 'day'), week: week.map((x) => ribbonItem(x, WD[atNoon(x.period.start).getDay()])) };
-    m.ahead = leadsFor(ctx, day, 36).slice(1).filter((x) => x.loud >= 4).slice(0, 6).map((x) => ({ date: x.period.start, el: x.energy.el, sign: x.lead.kind, head: headline(x) }));
+    m.ahead = leadsFor(ctx, day, 36).slice(1).filter((x) => x.loud >= 4).slice(0, 6).map((x) => ({ date: x.period.start, el: x.energy.el, sign: x.lead.kind, head: headline(x) })).filter((x) => x.head.text);
     if (kind === 'hub') {
       const mo = readPeriod(ctx, periodOf('month', day), { asOf: day }); const yr = readPeriod(ctx, periodOf('year', day), { asOf: day });
       const cur = ctx.luck.find((l) => l.startYear <= Number(day.slice(0, 4)) && Number(day.slice(0, 4)) <= (l.endYear ?? l.startYear + 9));
@@ -221,7 +220,7 @@ export function resolveAlmanac(chart, opts = {}) {
     const days = leadsFor(ctx, p.start, n);
     return { ...common(ctx, r, 'month', presence), domains: domainBoard(r, 'month'), season: seasonSlots(chart, r, opts.hourUnknown),
       days: days.map((x) => { const n = atNoon(x.period.start).getDate(); return ribbonItem(x, n === 1 || n % 5 === 0 ? String(n) : ''); }), today: day,
-      marked: days.filter((x) => x.loud >= 4).map((x) => ({ date: x.period.start, el: x.energy.el, sign: x.lead.kind, head: headline(x) })) };
+      marked: days.filter((x) => x.loud >= 4).map((x) => ({ date: x.period.start, el: x.energy.el, sign: x.lead.kind, head: headline(x) })).filter((x) => x.head.text) };
   }
   // the year: Life Chapters' line, the Domains section's By-year lines
   const p = periodOf('year', day); const r = readPeriod(ctx, p, { asOf: day });

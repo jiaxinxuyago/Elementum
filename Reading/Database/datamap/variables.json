@@ -9653,7 +9653,7 @@
       "units": 10,
       "written": 10,
       "status": "dormant",
-      "waits_behind": "the units of tpl_depth and tpl_domains: each use sits in the draft line of a unit that is written (depthResolve.js:232, 280, 298, 299, 387)",
+      "waits_behind": "a reader in code: the draft lines that read it were removed (owner Q49, 10 December 2026)",
       "source": {
         "kind": "station",
         "path": "GOD/*.json",
@@ -9662,7 +9662,7 @@
       "pages": [],
       "flags": [],
       "flag_note": {},
-      "notes": "Ten glosses. Read by the draft lines of the resolvers and by the labels of Domains and the Blueprint. Dormant: it cannot show today and nobody needs to write for it. It waits behind the units of tpl_depth and tpl_domains: each use sits in the draft line of a unit that is written (depthResolve.js:232, 280, 298, 299, 387). B26 G2 (9 December 2026): depthResolve.js reads the content file through the loader, so its place has left source.also. No code place is left, so the lock is off and the words can be edited in the md twin."
+      "notes": "Ten glosses. Read by the draft lines of the resolvers and by the labels of Domains and the Blueprint. Dormant: it cannot show today and nobody needs to write for it. It waits behind the units of tpl_depth and tpl_domains: each use sits in the draft line of a unit that is written (depthResolve.js:232, 280, 298, 299, 387). B26 G2 (9 December 2026): depthResolve.js reads the content file through the loader, so its place has left source.also. No code place is left, so the lock is off and the words can be edited in the md twin. Q49 (10 December 2026): the owner ruled the draft lines removed (\"Remove them\"), so no code reads these words now. They stay in the station."
     },
     {
       "id": "code.depthResolve.STAR_GLOSS",
@@ -9677,7 +9677,7 @@
       "units": 19,
       "written": 19,
       "status": "dormant",
-      "waits_behind": "tpl_stars · STAR · line, reading and arriving: all are written, so no draft line shows",
+      "waits_behind": "a reader in code: the draft lines that read it were removed (owner Q49, 10 December 2026)",
       "source": {
         "kind": "station",
         "path": "STAR/stars.json",
@@ -9686,7 +9686,7 @@
       "pages": [],
       "flags": [],
       "flag_note": {},
-      "notes": "Nineteen glosses, read only as the draft that stands in for a star unit that is not written (depthResolve.js:126, 131, 153, 173). Dormant: it cannot show today and nobody needs to write for it. It waits behind tpl_stars · STAR · line, reading and arriving: all are written, so no draft line shows. B26 S6 (8 December 2026): the words moved into the station file beside the card of STAR (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/reading/depthResolve.js, STAR_GLOSS (line 44). B26 G2 (9 December 2026): depthResolve.js reads the content file through the loader, so its place has left source.also. No code place is left, so the lock is off and the words can be edited in the md twin.",
+      "notes": "Nineteen glosses, read only as the draft that stands in for a star unit that is not written (depthResolve.js:126, 131, 153, 173). Dormant: it cannot show today and nobody needs to write for it. It waits behind tpl_stars · STAR · line, reading and arriving: all are written, so no draft line shows. B26 S6 (8 December 2026): the words moved into the station file beside the card of STAR (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/reading/depthResolve.js, STAR_GLOSS (line 44). B26 G2 (9 December 2026): depthResolve.js reads the content file through the loader, so its place has left source.also. No code place is left, so the lock is off and the words can be edited in the md twin. Q49 (10 December 2026): the owner ruled the draft lines removed (\"Remove them\"), so no code reads these words now. They stay in the station.",
       "added_by": "merge"
     },
     {
@@ -11300,7 +11300,7 @@
         "SPECIAL_FAMILY": "SHOWN: A computed state."
       },
       "notes": "Units 10: five rank words, three state words and the two absent lines of the figure. Slots: the stem asked for and its persona name (GOD.persona_name). B26 S7 (8 December 2026): the words moved into the station file beside the card of SHOWN (owner Q34), read from the code by script, never retyped. Forms 2 (PART), units 13 (the map counted forms 4, units 10): each spelling the code types is a unit of its own, see units_reason. Members beside the axis: rank, absent, frame (members_beside_axis). Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/reading/depthResolve.js, resolveBlueprint · needs[].label, STATE_WORD. B26 G2 (9 December 2026): depthResolve.js reads the content file through the loader, so its 2 places have left source.also. Code places in other files are left, so the lock stays until their batches switch them. B26 G5 (9 December 2026): the screens of J1 and J2 read these words from the content file (the last code places left source.also), so the lock came off.",
-      "proof": "depthResolve.js:298 STATE_WORD has three states (shown, rooted, hidden) and line 301 builds \"{first need|second need|third need|need|support} · {stem}, the {persona} · {state word}\". BlueprintFigures.jsx:136 to 149 prints the same rank and a short state word under each stem seal, and \"not in your chart\" or \"not in your known gates\" for an absent stem.",
+      "proof": "depthResolve.js:265 STATE_WORD has three states (shown, rooted, hidden) and line 301 builds \"{first need|second need|third need|need|support} · {stem}, the {persona} · {state word}\". BlueprintFigures.jsx:136 to 149 prints the same rank and a short state word under each stem seal, and \"not in your chart\" or \"not in your known gates\" for an absent stem.",
       "proposed_by": "2P2",
       "members_beside_axis": {
         "rank": "The rank of a need (first need, second need, third need, need, support): the same five words whatever the state.",
@@ -11363,7 +11363,7 @@
       "flags": [],
       "flag_note": {},
       "notes": "Slots: the gate names (code.positions.GATES) and the branch signs of the chart. B26 S7 (8 December 2026): the words moved into the station file beside the card of BOND (owner Q34), read from the code by script, never retyped. Forms 3 (PART), units 13 (the map counted forms 1, units 6): each spelling the code types is a unit of its own, see units_reason. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/reading/depthResolve.js, resolveBlueprint · bonds[].label, BOND_LABEL. B26 G2 (9 December 2026): depthResolve.js reads the content file through the loader, so its 3 places have left source.also. No code place is left, so the lock is off and the words can be edited in the md twin.",
-      "proof": "depthResolve.js:56 BOND_LABEL holds six verbs (Binds with, Clashes with, Punishes, Harms, Joins, Repeats). Lines 318 and 319 build \"{Gate} {verb} {Gate} · {branches}{合|冲|害|刑}\", \"{Gate} and {Gate} share {branch} · 自刑\" and, for a full three-way punishment, \"{Gate}, {Gate} and {Gate} punish each other · {branches}刑\".",
+      "proof": "depthResolve.js:44 BOND_LABEL holds six verbs (Binds with, Clashes with, Punishes, Harms, Joins, Repeats). Lines 318 and 319 build \"{Gate} {verb} {Gate} · {branches}{合|冲|害|刑}\", \"{Gate} and {Gate} share {branch} · 自刑\" and, for a full three-way punishment, \"{Gate}, {Gate} and {Gate} punish each other · {branches}刑\".",
       "proposed_by": "2P2",
       "units_reason": "13 of 18: a verb and a line for each of the six kinds, and one more line for a punishment of three branches (trio), which joins three or four gates. No other kind has a second line."
     },
@@ -11518,7 +11518,7 @@
       "flags": [],
       "flag_note": {},
       "notes": "A free number. One id for a year or a date wherever a page prints one.",
-      "proof": "chaptersResolve.js:105 fromYear = birthYear + the chapter's start age, line 138 \"from {startYear}\" of a decade, line 182 the six years from this one on, line 207 the lived years of the decade.",
+      "proof": "chaptersResolve.js:101 fromYear = birthYear + the chapter's start age, line 138 \"from {startYear}\" of a decade, line 182 the six years from this one on, line 207 the lived years of the decade.",
       "proposed_by": "2P2"
     },
     {
@@ -11813,7 +11813,7 @@
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
       "notes": "Three sentence shapes. Slots: a number word, the domain name and the chapter names (code.positions.GATES). B26 S3 (8 December 2026): the words moved into the station, read from the code: 9 units, each a form (rules_many, rules_none, rules_one, sits_all, sits_both, sits_one, split_first_many, split_first_one, split_next). Every code place that still holds them: source.also. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/reading/depthResolve.js (resolveDomainView · intro). B26 G2 (9 December 2026): depthResolve.js reads the content file through the loader, so its 2 places have left source.also. No code place is left, so the lock is off and the words can be edited in the md twin.",
-      "proof": "depthResolve.js:378 to 380: \"{N} seat rules|seats rule {domain} in your chart. {It sits|Both sit|All N sit} in your {chapter}.\" or one clause a chapter, or \"No seat rules {domain} in your chart, and your decades set its course.\"",
+      "proof": "depthResolve.js:362 to 364: \"{N} seat rules|seats rule {domain} in your chart. {It sits|Both sit|All N sit} in your {chapter}.\" or one clause a chapter, or \"No seat rules {domain} in your chart, and your decades set its course.\"",
       "proposed_by": "2P2"
     },
     {
@@ -11975,7 +11975,7 @@
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
       "notes": "Two shapes. Slots: the persona name (GOD.persona_name) and the years. B26 S3 (8 December 2026): the words moved into the station, read from the code: 3 units, each a form (decade, decade_now, year). Every code place that still holds them: source.also. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/reading/depthResolve.js (decLabel, resolveDomainView · byYear label). B26 G2 (9 December 2026): depthResolve.js reads the content file through the loader, so its 3 places have left source.also. No code place is left, so the lock is off and the words can be edited in the md twin.",
-      "proof": "depthResolve.js:93 decLabel: \"{A|An} {persona} decade · {start} to {end}\", with \" · now\" added at line 384. Line 387: \"{year} · {a|an} {persona} year\".",
+      "proof": "depthResolve.js:82 decLabel: \"{A|An} {persona} decade · {start} to {end}\", with \" · now\" added at line 384. Line 387: \"{year} · {a|an} {persona} year\".",
       "proposed_by": "2P2"
     },
     {
@@ -12173,7 +12173,7 @@
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
       "notes": "Two shapes: a star in the chart, a star on its way. Slots: the gate and chapter names (code.positions.GATES), the persona name of a decade (GOD.persona_name), years. B26 S3 (8 December 2026): the words moved into the station, read from the code: 5 units, each a form (decade, decades, gate, gate_from, gate_now). Every code place that still holds them: source.also. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/reading/depthResolve.js (gateWhere, resolveStars · where). B26 G2 (9 December 2026): depthResolve.js reads the content file through the loader, so its 4 places have left source.also. No code place is left, so the lock is off and the words can be edited in the md twin.",
-      "proof": "depthResolve.js:106 gateWhere: \"{gate} · {chapter}\", with \" · now\" or \" · from {year}\". Line 125 joins the gate names with a middle dot when a star sits at several gates. Line 152: \"With your {persona} decade, {start} to {end}\", and line 162 the form for two decades.",
+      "proof": "depthResolve.js:95 gateWhere: \"{gate} · {chapter}\", with \" · now\" or \" · from {year}\". Line 125 joins the gate names with a middle dot when a star sits at several gates. Line 152: \"With your {persona} decade, {start} to {end}\", and line 162 the form for two decades.",
       "proposed_by": "2P2"
     },
     {
@@ -12361,7 +12361,7 @@
         "AXIS_CHANGED": "FAMILY: REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces. The code keys them five ways (K2_FUNCTIONS, FAMILY_FN, RELATION_LABELS, FN_OF_FAMILY, the chartDepth FAMILY map) and every page of the new design draws them as the five functions."
       },
       "notes": " B26 G2 (9 December 2026): depthResolve.js reads the content file through the loader, so its place has left source.also. No code place is left, so the lock is off and the words can be edited in the md twin.",
-      "proof": "depthResolve.js:60 FAMILY_NOUN has five entries, one a function. Lines 266 to 269 fill them into the slots {a_noun} and {b_noun} of the strongest line.",
+      "proof": "depthResolve.js:48 FAMILY_NOUN has five entries, one a function. Lines 266 to 269 fill them into the slots {a_noun} and {b_noun} of the strongest line.",
       "proposed_by": "2P2"
     },
     {
@@ -12423,7 +12423,7 @@
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
       "notes": "Station since 2026-12-08 (B26 S2): TEMPLATED/tpl_depth.json candidates.when. Seven phrases keyed by the decades that bring the protection (now, next, later, as the code keys them, joined by underscores). They fill {when} of the rescue line. The app builds the same words in code (source.also) until batch R8 of B26 reads them from the content file. B26 G2 (9 December 2026): depthResolve.js reads the content file through the loader, so its place has left source.also. No code place is left, so the lock is off and the words can be edited in the md twin.",
-      "proof": "depthResolve.js:220 WHEN has seven phrases, by which of the decades now, next and later bring the protection. Line 262 fills one into the slot {when} of the rescue line.",
+      "proof": "depthResolve.js:200 WHEN has seven phrases, by which of the decades now, next and later bring the protection. Line 262 fills one into the slot {when} of the rescue line.",
       "proposed_by": "2P2"
     },
     {
@@ -13368,12 +13368,12 @@
         "engine/almanac/index.js:228 伏吟 (in a test of the type of a bond. A key of the engine, never printed from here. By owner Q35 it stays in code.)",
         "components/reading/chaptersResolve.js:31 BOND_KIND (a table keyed by the names. A key of the engine, never printed from here. By owner Q35 it stays in code.)",
         "components/reading/chaptersResolve.js:32 BOND_PRI (a table keyed by the names. A key of the engine, never printed from here. By owner Q35 it stays in code.)",
-        "components/reading/depthResolve.js:55 BOND_KEY (a table keyed by the names. A key of the engine, never printed from here. By owner Q35 it stays in code.)",
-        "components/reading/depthResolve.js:188 BOND_RANK (a table keyed by the names. A key of the engine, never printed from here. By owner Q35 it stays in code.)",
-        "components/reading/depthResolve.js:193 刑 (in a test or a bond made by the code. A key of the engine, never printed from here. By owner Q35 it stays in code.)",
-        "components/reading/depthResolve.js:197 刑 (in a test or a bond made by the code. A key of the engine, never printed from here. By owner Q35 it stays in code.)",
-        "components/reading/depthResolve.js:330 自刑 (in a test or a bond made by the code. A key of the engine, never printed from here. By owner Q35 it stays in code.)",
-        "components/reading/depthResolve.js:335 六冲 (with 刑, 六害, 自刑, in a test or a bond made by the code. A key of the engine, never printed from here. By owner Q35 it stays in code.)",
+        "components/reading/depthResolve.js:43 BOND_KEY (a table keyed by the names. A key of the engine, never printed from here. By owner Q35 it stays in code.)",
+        "components/reading/depthResolve.js:176 BOND_RANK (a table keyed by the names. A key of the engine, never printed from here. By owner Q35 it stays in code.)",
+        "components/reading/depthResolve.js:181 刑 (in a test or a bond made by the code. A key of the engine, never printed from here. By owner Q35 it stays in code.)",
+        "components/reading/depthResolve.js:185 刑 (in a test or a bond made by the code. A key of the engine, never printed from here. By owner Q35 it stays in code.)",
+        "components/reading/depthResolve.js:298 自刑 (in a test or a bond made by the code. A key of the engine, never printed from here. By owner Q35 it stays in code.)",
+        "components/reading/depthResolve.js:304 六冲 (with 刑, 六害, 自刑, in a test or a bond made by the code. A key of the engine, never printed from here. By owner Q35 it stays in code.)",
         "engine/depth/season.js:41 三合 (with 半合, in a test or a bond made by the code. A key of the engine, never printed from here. By owner Q35 it stays in code.)",
         "engine/depth/chartDepth.js:205 六合 (the type branchBonds gives a bond. A key of the engine: the year page prints the station word found by it (almanacWords.js bondWord). By owner Q35 it stays in code.)",
         "engine/depth/chartDepth.js:206 六冲 (the type branchBonds gives a bond. A key of the engine: the year page prints the station word found by it (almanacWords.js bondWord). By owner Q35 it stays in code.)",

@@ -254,7 +254,7 @@ export default function AlmanacDayB1({ onBack, onOpenCodex, kit }) {
   // ── reading 1: how the day sits with you, page by page (LS1) ──
   // the reading and its advice · where it lands · the week and the days ahead · behind the reading
   if (view === 'sits') {
-    const sents = String(L.body?.text || '').match(/[^.!?]+[.!?]+/g) || []; const tag = L.body?.draft ? <span className="al-draft">draft</span> : null;
+    const sents = String(L.body?.text || '').match(/[^.!?]+[.!?]+/g) || [];
     const sections = [
       { key: 'read', node: <>
         <span className="paper-ey">{eyebrow}</span>
@@ -262,9 +262,9 @@ export default function AlmanacDayB1({ onBack, onOpenCodex, kit }) {
         <Meter lift={m.lift} />
         <div className="adb-flow">
           {strip.painted ? <img className="paper-strip" src={strip.src} alt="" /> : null}
-          {sents.length ? <p className="paper-lead">{sents[0].trim()}{sents.length === 1 ? tag : null}</p> : null}
-          {sents.length > 1 ? <p className="paper-p">{sents.slice(1).join(' ').trim()}{tag}</p> : null}
-          {L.echo?.text ? <p className="paper-p">{L.echo.text}{L.echo.draft ? <span className="al-draft">draft</span> : null}</p> : null}
+          {sents.length ? <p className="paper-lead">{sents[0].trim()}</p> : null}
+          {sents.length > 1 ? <p className="paper-p">{sents.slice(1).join(' ').trim()}</p> : null}
+          {L.echo?.text ? <p className="paper-p">{L.echo.text}</p> : null}
           {voidRow}
           <Advice m={m} />
           <span className="paper-clear" />
@@ -300,7 +300,7 @@ export default function AlmanacDayB1({ onBack, onOpenCodex, kit }) {
   if (view === 'cond') {
     const row = (d) => m.domains.find((r) => r.domain === d);
     const text = (b) => {
-      if (b.key === 'drive') { const s = pastFirst(m.line?.text); return s ? <p className="paper-p">{s}{m.line.draft ? <span className="al-draft">draft</span> : null}</p> : null; }
+      if (b.key === 'drive') { const s = pastFirst(m.line?.text); return s ? <p className="paper-p">{s}</p> : null; }
       const r = BORROW[b.key] ? row(BORROW[b.key]) : null; if (!r) return null;
       if (!seeker) return (r.line || (r.fav && !r.fav.draft)) ? <p className="adb-with"><Use id="ico-lock" />A line for this measure, with Seeker</p> : null;
       return r.line?.text ? <p className="paper-p">{r.line.text}</p> : r.fav && !r.fav.draft ? <p className="paper-p adb-pair"><b>{r.fav.lean}</b> over {r.fav.over}</p> : null;
@@ -364,7 +364,7 @@ export default function AlmanacDayB1({ onBack, onOpenCodex, kit }) {
         <span className="adb-trow"><span className="adb-ey">How {when} sits with you</span><span className="adb-go" aria-hidden="true"><Use id="ico-arrow-r" /></span></span>
         <b className="adb-thead">{m.lift.word}</b>
         <ThreadEnds at={m.lift.step + 1} ends={['Weighs', 'Lifts']} tone="ink" wash />
-        {tease ? <span className="adb-tline">{tease}{L.body.draft ? <span className="al-draft">draft</span> : null}</span> : null}
+        {tease ? <span className="adb-tline">{tease}</span> : null}
       </div>
       {bars.length ? (
         <div role="button" tabIndex={0} className="adb-tile adb-tile-cond" onClick={() => open('cond')} onKeyDown={tileKey(() => open('cond'))} aria-label={`Your condition ${when}. Read each measure`}>

@@ -11,7 +11,7 @@
 // gate's domain and the two weightiest), working with it (the chapter the
 // reader is in), its decades as energies, and the years from this one on.
 // Units come from the one content file by their station key (stationUnits.js): the station's tpl_chapters, then
-// Your Almanac's shared ground and year lines. A unit not yet written gets a plain draft line flagged `draft` (B3).
+// Your Almanac's shared ground and year lines. A unit the station does not hold has no text (`draft` true): its place draws nothing (owner Q49).
 // B26 (9 December 2026): the labels and words typed here before are read from the content file too. The keys stay.
 // ===================================================================
 
@@ -35,17 +35,19 @@ const LAND_VERB = Object.fromEntries(['clash', 'punish', 'harm', 'bind', 'frame'
 const gateOfAge = (a) => (a < 16 ? 'year' : a < 35 ? 'month' : a < 48 ? 'day' : 'hour');
 const an = (w) => (/^[AEIOU]/.test(w) ? 'an' : 'a');
 
-/** A unit by key (or the first written of several keys): the text with the elements filled in, or the draft line standing in for it. */
-function unit(keys, draft, fill = {}) {
+/** A unit by key (or the first written of several keys): the text with the elements filled in, or no text when the station holds none of the keys. */
+function unit(keys, fill = {}) {
   const list = [].concat(keys); const key = list.find((k) => stationWords(k) != null) || list[0];
   const raw = stationWords(key);
   const put = (t) => String(t).replace(/\{el\}/g, elw(fill.el) || '').replace(/\{e\}/g, elw(fill.el) || '').replace(/\{g\}/g, elw(fill.g) || '');
-  return raw != null ? { key, text: put(raw), draft: false } : { key, text: put(draft), draft: true };
+  return raw != null ? { key, text: put(raw), draft: false } : { key, text: null, draft: true };
 }
+// a unit that is the whole of an optional block: none when the station does not hold it
+const said = (u) => (u?.text ? u : null);
 // the ground line by the relation and the direction of the energy above it (audit M3 A); the older keys stand in until written
 const groundKeys = (rel, dir, lived) => (lived ? [`TEMPLATED tpl_chapters · ground.${rel}.${dir}.lived`, `TEMPLATED tpl_chapters · ground.${rel}.lived`] : [`TEMPLATED tpl_chapters · ground.${rel}.${dir}`, `TEMPLATED tpl_almanac · ground.${rel}`]);
 const LATE_AGE = 55; // a decade from 55 on, and a reader from 55 on, read their own lines (audit M5 A)
-const pair = (key, draft) => { const u = unit(key, draft); const [lean, over] = u.text.split('|'); return { ...u, lean, over }; };
+const pair = (key) => { const u = unit(key); const [lean, over] = u.text ? u.text.split('|') : []; return { ...u, lean, over }; };
 
 const mainHidden = (b) => (HIDDEN_STEMS[b] || []).slice().sort((x, y) => y.w - x.w)[0]?.s;
 /** What a stem over a branch carries for this reader: energy, function, grow/release, lift, the ground, the domain weights. */
@@ -66,12 +68,6 @@ function readEnergy(ctx, stem, branch, gate) {
   };
 }
 const ranked = (w) => DOMAINS.filter((d) => w[d] > 0).sort((a, b) => w[b] - w[a] || DOMAINS.indexOf(a) - DOMAINS.indexOf(b));
-
-// ── draft lines (B3) ───────────────────────────────────────────────
-const dChapter = (name, e, t) => `Your ${name} ${t === 'lived' ? 'carried' : 'carries'} {el}, the energy of ${e.fn}, and your chart ${e.dir === 'grow' ? (t === 'lived' ? 'welcomed' : 'welcomes') : (t === 'lived' ? 'had' : 'has')} ${e.dir === 'grow' ? 'it' : 'more of it than it needs'}.`;
-const dGround = (t) => (t === 'lived' ? 'Under it ran {g}, and you felt the two together.' : 'Under it runs {g}, and you feel the two together.');
-const dDomain = (d, e) => `In ${d}, this chapter favours what ${e.fn} brings, and you ${e.dir === 'grow' ? 'take it up' : 'spend it well'}.`;
-const dDecade = (e, t) => (t === 'lived' || t === 'early' ? `These years brought {el}, ${e.dir === 'grow' ? 'and they worked for you' : 'and they weighed on you'}.` : `This decade brings {el}, ${e.dir === 'grow' ? 'and it works for you' : 'and it weighs on you'}.`);
 
 /**
  * Life Chapters, energy first.
@@ -115,7 +111,7 @@ export function resolveEnergyChapters(chart, positions, opts = {}) {
       // a chapter keeps at least two lines: when the repeats are dropped, the next domains not yet read fill in (re-audit G1-016)
       if (pick.length < 2) pick = [...pick, ...DOMAINS.filter((d) => !held(d) && !(noCareer && d === 'Career') && !pick.includes(d) && !used.has(fk(d)))].slice(0, 2);
       pick.forEach((d) => used.add(fk(d)));
-      lines = pick.map((d) => ({ domain: d, ...unit(fk(d), dDomain(d, e), fill) }));
+      lines = pick.map((d) => ({ domain: d, ...unit(fk(d), fill) }));
     }
     // decades by start age; the current one sits in the chapter the reader is in (R2 A)
     const decs = luck.filter((l) => l.endAge >= DEC_MIN && l.startAge <= decMax && (l === cur ? g === gateNow : gateOfAge(Math.max(l.startAge, 0)) === g)).map((l) => {
@@ -136,29 +132,29 @@ export function resolveEnergyChapters(chart, positions, opts = {}) {
       const d = { el: l.el, fn: l.fn, dir: l.dir, lift: l.lift, startAge: l.startAge, startYear: l.startYear, endYear: l.endYear, tense: dt,
         // ages, not calendar years: the decade turns near a birthday, so a year span would end before the reader leaves it (re-audit)
         label: words('code.chaptersResolve.decade_label', 'one', dt === 'now' ? 'now' : 'line', NONE, { values: { an: an(elw(l.el)), An: an(elw(l.el)).replace(/^a/, 'A'), el: elw(l.el), start_age: l.startAge, end_age: l.endAge, start_year: l.startYear } }),
-        ...unit(keys, dDecade(l, early ? 'early' : dt), { el: l.el, g: l.ground?.el }) };
+        ...unit(keys, { el: l.el, g: l.ground?.el }) };
       if (dt === 'now') {
         d.groundEl = l.ground?.el;
-        d.ground = l.ground ? unit(groundKeys(l.ground.rel, l.dir, false), dGround('now'), { el: l.el, g: l.ground.el }) : null;
+        d.ground = l.ground ? said(unit(groundKeys(l.ground.rel, l.dir, false), { el: l.el, g: l.ground.el })) : null;
         // the favours skip the domains the chapter has already read (audit M6 A)
         const shown = new Set(lines.map((x) => x.domain));
         // a decade from sixty-five shows no Career chip; the next domain by the ranking fills in (re-score rule 5, 2026-12-04).
         // From the reader's sixty-fifth year no current decade shows one either, whenever it began (final pass, Q4-001)
-        d.favours = ranked(l.weights).filter((dm) => !held(dm) && !shown.has(dm) && !((l.startAge >= 65 || age >= 65) && dm === 'Career')).slice(0, 3).map((dm) => ({ domain: dm, ...pair(`ENERGY ${l.fn.toLowerCase()} · favours.decade.${dm}.${l.dir}`, `What ${l.fn} brings|the rest`) }));
+        d.favours = ranked(l.weights).filter((dm) => !held(dm) && !shown.has(dm) && !((l.startAge >= 65 || age >= 65) && dm === 'Career')).slice(0, 3).map((dm) => ({ domain: dm, ...pair(`ENERGY ${l.fn.toLowerCase()} · favours.decade.${dm}.${l.dir}`) })).filter((f) => f.text);
       }
       return d;
     });
     if (closed) return { ...base, decades: decs };
     const out = { ...base, energy: e, decades: decs,
       // a reader under sixteen reads the child coming Home line where one is written (re-score rule 4c, 2026-12-04)
-      energyU: unit([...(minor && g === 'day' && t === 'coming' ? [`ENERGY ${e.fn.toLowerCase()} · chapter.day.${e.dir}.coming.early`] : []), `ENERGY ${e.fn.toLowerCase()} · chapter.${g}.${e.dir}.${t}`], dChapter(CHAPTER[g], e, t), fill),
-      groundU: e.ground ? unit(groundKeys(e.ground.rel, e.dir, t === 'lived'), dGround(t), fill) : null,
+      energyU: unit([...(minor && g === 'day' && t === 'coming' ? [`ENERGY ${e.fn.toLowerCase()} · chapter.day.${e.dir}.coming.early`] : []), `ENERGY ${e.fn.toLowerCase()} · chapter.${g}.${e.dir}.${t}`], fill),
+      groundU: e.ground ? said(unit(groundKeys(e.ground.rel, e.dir, t === 'lived'), fill)) : null,
       board: DOMAINS.filter((d) => !held(d)).map((d) => ({ domain: d, w: e.weights[d] })),
       lines, manual: null };
     if (t === 'now' && !minor) {
       const first = seekEls[0];
       const brings = first ? luck.find((l) => l.el === first && decTense(l) !== 'lived') : null;
-      out.manual = { ...unit(`ENERGY ${e.fn.toLowerCase()} · chapter_manual.${e.dir}`, `This chapter works for you when its ${e.fn} is put to use, and you feel the difference.`, fill),
+      out.manual = { ...unit(`ENERGY ${e.fn.toLowerCase()} · chapter_manual.${e.dir}`, fill),
         seek: seekEls.slice(0, 2).map((el) => ({ el, fn: ctx.fn[el] })),
         brings: first ? words('code.chaptersResolve.brings', 'one', brings ? (decTense(brings) === 'now' ? 'now' : 'coming') : 'none', NONE, { values: { el: elw(first), year: brings?.startYear } }) : null };
     }
@@ -168,7 +164,7 @@ export function resolveEnergyChapters(chart, positions, opts = {}) {
   // (2026-12-04, Q1-001): the uses are counted in page order (each chapter, then its current decade, then the later
   // chapters), and a third use reads its .c line where one is written; otherwise the base line, as before
   { const seen = {}; const nth = (u, fill) => { if (!u || u.draft) return u; const n = (seen[u.key] = (seen[u.key] || 0) + 1); const v = n === 2 ? 'b' : n === 3 ? 'c' : null;
-      return v && stationWords(`${u.key}.${v}`) != null ? unit(`${u.key}.${v}`, '', fill) : u; };
+      return v && stationWords(`${u.key}.${v}`) != null ? unit(`${u.key}.${v}`, fill) : u; };
     for (const c of chapters) {
       if (c.groundU) c.groundU = nth(c.groundU, { el: c.energy.el, g: c.energy.ground.el });
       for (const d of c.decades) if (d.ground) d.ground = nth(d.ground, { el: d.el, g: d.groundEl });
@@ -192,15 +188,15 @@ export function resolveEnergyChapters(chart, positions, opts = {}) {
     const earlyK = minor && b0 ? `TEMPLATED tpl_almanac · land.year.${BOND_KIND[b0.type]}.${b0.g}.early` : null;
     const b = minor ? (earlyK && stationWords(earlyK) != null ? b0 : null) : b0;
     const kind = b ? BOND_KIND[b.type] : null;
-    let landU = !b ? null : minor ? unit(earlyK, '') : unit([...(age + (y.year - yearNow) >= LATE_AGE && (b.g === 'year' || b.g === 'month') ? [`TEMPLATED tpl_almanac · land.year.${kind}.${b.g}.late`] : []), `TEMPLATED tpl_almanac · land.year.${kind}.${b.g}`], `This year reaches your ${GATE_NAME[b.g]}, and you feel it there.`);
+    let landU = !b ? null : minor ? unit(earlyK) : unit([...(age + (y.year - yearNow) >= LATE_AGE && (b.g === 'year' || b.g === 'month') ? [`TEMPLATED tpl_almanac · land.year.${kind}.${b.g}.late`] : []), `TEMPLATED tpl_almanac · land.year.${kind}.${b.g}`]);
     // LC-2 A (2026-12-03): the second year card that reads one landing key reads its .b line where one is written
-    if (landU && !landU.draft) { landSeen[landU.key] = (landSeen[landU.key] || 0) + 1; if (landSeen[landU.key] === 2 && stationWords(`${landU.key}.b`) != null) landU = unit(`${landU.key}.b`, ''); }
+    if (landU && !landU.draft) { landSeen[landU.key] = (landSeen[landU.key] || 0) + 1; if (landSeen[landU.key] === 2 && stationWords(`${landU.key}.b`) != null) landU = unit(`${landU.key}.b`); }
     return {
       year: y.year, el: e.el, fn: e.fn, dir: e.dir, state: stateOf(e), lift: e.lift, status: y.year === yearNow ? 'now' : 'coming',
       newDecade: nextDec && y.year === nextDec.startYear ? nextDec.el : null,
       // a reader under sixteen reads the child year line (.early) where one is written (re-score rule 4a, 2026-12-04)
-      ...unit([...(minor ? [`${ykey}.early`] : []), ykey], `{el} brings ${e.fn} for a whole year, and you feel it ${e.dir === 'grow' ? 'lift you' : 'weigh on you'}.`, { el: e.el }),
-      land: b ? { kind, gate: b.g, label: words('code.chaptersResolve.land_label', 'one', NONE, NONE, { values: { verb: LAND_VERB[kind], gate: GATE_NAME[b.g] } }), ...landU } : null,
+      ...unit([...(minor ? [`${ykey}.early`] : []), ykey], { el: e.el }),
+      land: b && landU.text ? { kind, gate: b.g, label: words('code.chaptersResolve.land_label', 'one', NONE, NONE, { values: { verb: LAND_VERB[kind], gate: GATE_NAME[b.g] } }), ...landU } : null,
       stars: arrivingStars(chart, { stem: y.stem, branch: y.branch }, { hourUnknown: ctx.hourUnknown }).filter((s) => !s.natal && s.en && !(under && ROMANCE_GUESTS.has(s.id))).map((s) => ({ id: s.id, en: s.en })),
     };
   });

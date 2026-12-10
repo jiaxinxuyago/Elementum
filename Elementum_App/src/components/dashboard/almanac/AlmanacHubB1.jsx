@@ -39,10 +39,10 @@ export default function AlmanacHubB1({ onOpen, kit }) {
   if (!m) return null;
   const h = m.hub; const t = new Date();
   const go = (route) => () => onOpen?.(route);
-  const head = (u) => <b className="ahb-head">{u.text}{u.draft ? <span className="al-draft">draft</span> : null}</b>;
+  const head = (u) => (u.text ? <b className="ahb-head">{u.text}</b> : null); // a headline the station does not hold draws nothing (owner Q49)
   const arrow = <span className="ahb-go" aria-hidden="true"><Use id="ico-arrow-r" /></span>;
   const row = (route, period, x, model, eyebrow, art, focus) => (
-    <div role="button" tabIndex={0} className={`ahb-tile ahb-row ahb-${period}`} onClick={go(route)} onKeyDown={tileKey(go(route))} aria-label={`${eyebrow}. ${x.head.text}`}>
+    <div role="button" tabIndex={0} className={`ahb-tile ahb-row ahb-${period}`} onClick={go(route)} onKeyDown={tileKey(go(route))} aria-label={x.head.text ? `${eyebrow}. ${x.head.text}` : eyebrow}>
       <span className="ahb-thumb" style={{ backgroundImage: `url('${art}')`, backgroundPosition: focus }} aria-hidden="true"><Dot el={x.el} size={28} /></span>
       <span className="ahb-body">
         <span className="ahb-top"><span className="ahb-ey">{eyebrow}</span>{arrow}</span>
@@ -54,7 +54,7 @@ export default function AlmanacHubB1({ onOpen, kit }) {
   return (
     <main className="al ahb"><Sprite />
       <header className="al-header"><span>Your Almanac</span><h1>Across time</h1></header>
-      <div role="button" tabIndex={0} className="ahb-tile ahb-day" onClick={go('app-day')} onKeyDown={tileKey(go('app-day'))} aria-label={`Today. ${m.head.text}`}>
+      <div role="button" tabIndex={0} className="ahb-tile ahb-day" onClick={go('app-day')} onKeyDown={tileKey(go('app-day'))} aria-label={m.head.text ? `Today. ${m.head.text}` : 'Today'}>
         <span className="ahb-band" style={{ backgroundImage: `url('${periodArt('day', m.energy.el)}')`, backgroundPosition: periodFocus('day', m.energy.el) }} aria-hidden="true" />
         <span className="ahb-body">
           <span className="ahb-top"><Dot el={m.energy.el} size={30} /><span className="ahb-ey">Today · {WDL[t.getDay()].slice(0, 3)} {fmt(today)} · {an(elWord(m.energy.el))} {elWord(m.energy.el)} day</span>{arrow}</span>

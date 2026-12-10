@@ -62,10 +62,10 @@ function Sign({ kind, size = 14 }) {
 const Use = ({ id, style }) => <svg viewBox="0 0 24 24" style={style} aria-hidden="true"><use href={`#jny-${id}`} /></svg>;
 const Sprite = () => <span style={{ display: 'none' }} dangerouslySetInnerHTML={{ __html: `<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>${JOURNEY_DEFS}</defs></svg>` }} />;
 
-/** A unit's text, with the dev tag while it is a draft (B3). */
+/** A unit's text. A unit the station does not hold has no text, and its place draws nothing (owner Q49). */
 function T({ u, className = 'al-t' }) {
   if (!u?.text) return null;
-  return <p className={className}>{u.text}{u.draft ? <span className="al-draft">draft</span> : null}</p>;
+  return <p className={className}>{u.text}</p>;
 }
 function Dot({ el, size = 48, sign }) {
   // Beta 1 (owner AL1, 2026-12-01): the Almanac shows each energy as its ink dot sign, the same sign as Your reading
@@ -317,10 +317,10 @@ function Words({ m }) {
 function Hero({ el, sign, eyebrow, head, art = null, m = null }) {
   // Beta 1 (owner 2026-12-01): a painting opens its card, it never floats between cards
   if (art) return (
-    <div className="al-hero dp-open">{art}<div className="al-herorow"><Dot el={el} size={64} sign={sign} /><div style={{ minWidth: 0 }}><div className="e">{eyebrow}</div><h1>{head.text}{head.draft ? <span className="al-draft">draft</span> : null}</h1><Words m={m} /></div></div></div>
+    <div className="al-hero dp-open">{art}<div className="al-herorow"><Dot el={el} size={64} sign={sign} /><div style={{ minWidth: 0 }}><div className="e">{eyebrow}</div>{head.text ? <h1>{head.text}</h1> : null}<Words m={m} /></div></div></div>
   );
   return (
-    <div className="al-hero"><Dot el={el} size={64} sign={sign} /><div style={{ minWidth: 0 }}><div className="e">{eyebrow}</div><h1>{head.text}{head.draft ? <span className="al-draft">draft</span> : null}</h1><Words m={m} /></div></div>
+    <div className="al-hero"><Dot el={el} size={64} sign={sign} /><div style={{ minWidth: 0 }}><div className="e">{eyebrow}</div>{head.text ? <h1>{head.text}</h1> : null}<Words m={m} /></div></div>
   );
 }
 
@@ -629,7 +629,7 @@ function AlmanacHubOld({ onOpen }) {
   const tile = (x, eyebrow, route) => (
     <button type="button" className={`al-card al-tile${V5_LIVE ? ' v5-tileart' : ''}`} onClick={() => onOpen?.(route)}>
       {V5_LIVE ? <span className="v5-tart" style={{ backgroundImage: `url('${elementArt(x.el, route === 'app-year' ? null : undefined)}')` }} /> : null}
-      <div className="al-row" style={{ gap: 8 }}><Dot el={x.el} size={34} sign={undefined} /><div style={{ minWidth: 0 }}><div className="al-l"><span>{eyebrow}</span></div><h2>{x.head.text}</h2></div></div>
+      <div className="al-row" style={{ gap: 8 }}><Dot el={x.el} size={34} sign={undefined} /><div style={{ minWidth: 0 }}><div className="al-l"><span>{eyebrow}</span></div>{x.head.text ? <h2>{x.head.text}</h2> : null}</div></div>
       <div className="al-meterl"><span>{x.lift.value >= 0.2 ? '↑ lifts' : x.lift.value <= -0.2 ? '↓ weighs' : '· even'}</span><Loud n={x.loud} /></div>
     </button>
   );
@@ -640,7 +640,7 @@ function AlmanacHubOld({ onOpen }) {
         const hero = (
           <button type="button" className="al-hero" style={{ appearance: 'none', font: 'inherit', textAlign: 'left', cursor: 'pointer', color: 'inherit' }} onClick={() => onOpen?.('app-day')}>
             <Dot el={m.energy.el} size={64} sign={m.energy.sign} />
-            <div style={{ minWidth: 0 }}><div className="e">Today · {WDL[t.getDay()].slice(0, 3)} {fmt(isoDay(t))}</div><h1>{m.head.text}</h1>
+            <div style={{ minWidth: 0 }}><div className="e">Today · {WDL[t.getDay()].slice(0, 3)} {fmt(isoDay(t))}</div>{m.head.text ? <h1>{m.head.text}</h1> : null}
               <div className="m"><span style={{ color: m.lift.value >= 0 ? 'var(--grow)' : 'var(--rel)' }}>{m.lift.word}</span><Loud n={m.loud} /><Sign kind={m.lead.kind} size={13} /></div></div>
           </button>
         );

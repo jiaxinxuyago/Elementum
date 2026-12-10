@@ -156,13 +156,13 @@ export function EnergyChaptersPage({ L, positions, hourUnknown, tier, onUpgrade,
             </div>
             <Lift lift={c.energy.lift} />
             {seeker ? <>
-              {full || c.status !== 'coming' ? <><Sec>The energy</Sec><U u={c.energyU} /></> : null}
+              {(full || c.status !== 'coming') && c.energyU.text ? <><Sec>The energy</Sec><U u={c.energyU} /></> : null}
               {(full || c.status === 'now') && c.groundU ? <><Sec>Underneath · {elName(c.energy.ground.el)}, {c.energy.ground.fn}</Sec><U u={c.groundU} /></> : null}
             </> : <p className="dp-locked">This chapter’s reading opens with Seeker.</p>}
             {full || c.status === 'now' ? <LandPage name={c.name}>
             <Sec>Where it lands</Sec>
             <Board board={c.board} picks={c.lines.map((x) => x.domain)} onOpenDomain={onOpenDomain} Use={Use} />
-            {seeker && c.lines.map((x) => (
+            {seeker && c.lines.filter((x) => x.text).map((x) => (
               <div key={x.domain} className="lc-line"><span className="lc-ring sm"><Use id={DOMI[x.domain]} /></span><U u={x} /></div>
             ))}
             {seeker && c.manual ? <>
@@ -178,7 +178,7 @@ export function EnergyChaptersPage({ L, positions, hourUnknown, tier, onUpgrade,
               {d.tense === 'now' && seeker && d.ground ? <><Sec>Underneath · {d.groundEl}</Sec><U u={d.ground} /></> : null}
               {d.tense === 'now' && seeker && d.favours?.length ? <>
                 <Sec>This decade favours</Sec>
-                <div className="lc-favs">{d.favours.map((f) => <div key={f.domain} className="lc-fav"><span className="lc-ring sm"><Use id={DOMI[f.domain]} /></span><b>{f.lean}</b><em>over</em><span>{f.over}</span>{f.draft ? <span className="dp-draft">draft</span> : null}</div>)}</div>
+                <div className="lc-favs">{d.favours.map((f) => <div key={f.domain} className="lc-fav"><span className="lc-ring sm"><Use id={DOMI[f.domain]} /></span><b>{f.lean}</b><em>over</em><span>{f.over}</span></div>)}</div>
               </> : null}
               {d.tense === 'now' && (
                 <>
@@ -241,12 +241,12 @@ export function ChaptersPaper({ L, positions, hourUnknown, tier, onUpgrade, onOp
       </>
     ) }];
     // the chapter's name and its reading are two blocks: when the chapter needs a second page the break falls between them, not after them
-    if (!c.closed && seeker && (full || c.status !== 'coming')) out.push({ key: k('energy'), group: g, c, node: <><Sec>The energy</Sec><U u={c.energyU} /></> });
+    if (!c.closed && seeker && (full || c.status !== 'coming') && c.energyU.text) out.push({ key: k('energy'), group: g, c, node: <><Sec>The energy</Sec><U u={c.energyU} /></> });
     if (!c.closed) {
       if (seeker && open && c.groundU) out.push({ key: k('ground'), group: g, c, node: <><Sec>Underneath · {elName(c.energy.ground.el)}, {c.energy.ground.fn}</Sec><U u={c.groundU} /></> });
       if (open) {
         out.push({ key: k('land'), group: g, c, node: <><Sec>Where it lands</Sec><Board board={c.board} picks={c.lines.map((x) => x.domain)} onOpenDomain={onOpenDomain} Use={Use} /></> });
-        if (seeker) c.lines.forEach((x) => out.push({ key: k(`line${x.domain}`), group: g, c, node: <div className="lc-line"><span className="lc-ring sm"><Use id={DOMI[x.domain]} /></span><U u={x} /></div> }));
+        if (seeker) c.lines.filter((x) => x.text).forEach((x) => out.push({ key: k(`line${x.domain}`), group: g, c, node: <div className="lc-line"><span className="lc-ring sm"><Use id={DOMI[x.domain]} /></span><U u={x} /></div> }));
         if (seeker && c.manual) out.push({ key: k('manual'), group: g, c, node: (
           <>
             <Sec>Working with it</Sec><U u={c.manual} />
@@ -267,7 +267,7 @@ export function ChaptersPaper({ L, positions, hourUnknown, tier, onUpgrade, onOp
       if (now && seeker && d.favours?.length) out.push({ key: k(`fav${d.startYear}`), group: g, c, node: (
         <>
           <Sec>This decade favours</Sec>
-          <div className="lc-favs">{d.favours.map((f) => <div key={f.domain} className="lc-fav"><span className="lc-ring sm"><Use id={DOMI[f.domain]} /></span><b>{f.lean}</b><em>over</em><span>{f.over}</span>{f.draft ? <span className="dp-draft">draft</span> : null}</div>)}</div>
+          <div className="lc-favs">{d.favours.map((f) => <div key={f.domain} className="lc-fav"><span className="lc-ring sm"><Use id={DOMI[f.domain]} /></span><b>{f.lean}</b><em>over</em><span>{f.over}</span></div>)}</div>
         </>
       ) });
       if (now) {

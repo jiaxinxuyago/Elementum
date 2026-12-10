@@ -17168,7 +17168,7 @@
           "sel": "div.paper.dpp-page.dpp-ruled > div.fit-b > div.dpp-seat > h3.paper-h2",
           "flags": [],
           "flag_note": {},
-          "note": "\"An Artisan decade · 2007 to 2016\", with \" · now\" for the decade the reader is in (depthResolve.js:93 and 384). One a decade that rules this domain."
+          "note": "\"An Artisan decade · 2007 to 2016\", with \" · now\" for the decade the reader is in (depthResolve.js:82 and 366). One a decade that rules this domain."
         },
         {
           "field": "Decade line",
@@ -17197,7 +17197,7 @@
             "NEW_AXIS": "GOD_DOMAIN_PERIOD_SIDE × 60 (to_write).",
             "SPECIAL_FAMILY": "GOD_DOMAIN_PERIOD_SIDE: One of its parts is computed for the period (PERIOD_SIDE)."
           },
-          "note": "D[god][domain][helping|heavy][lived|ahead] (depthResolve.js:384): the god of the decade, the domain, the side the decade takes for this chart, and whether it is lived. Decades from age 10 to 75."
+          "note": "D[god][domain][helping|heavy][lived|ahead] (depthResolve.js:366): the god of the decade, the domain, the side the decade takes for this chart, and whether it is lived. Decades from age 10 to 75."
         }
       ],
       "fixed": {
@@ -18216,7 +18216,7 @@
           "sel": "div.jstage > div.dpp.dpp-domain > div.paper.dpp-page.dpp-open > p.paper-p",
           "flags": [],
           "flag_note": {},
-          "note": "v.intro, built at depthResolve.js:375 to 380."
+          "note": "v.intro, built at depthResolve.js:362 to 364."
         },
         {
           "field": "Measures: Weight and This year level marks",
@@ -18953,7 +18953,7 @@
           "sel": "div.paper.dpp-page.dpp-ruled > div.fit-b > div.dpp-seat > h3.paper-h2",
           "flags": [],
           "flag_note": {},
-          "note": "\"2026 · a Virtuoso year\" (depthResolve.js:387). One a year left in the current decade whose god rules this domain."
+          "note": "\"2026 · a Virtuoso year\" (depthResolve.js:370). One a year left in the current decade whose god rules this domain."
         },
         {
           "field": "Year line",
@@ -18973,7 +18973,7 @@
           "sel": "div.paper.dpp-page.dpp-ruled > div.fit-b > div.dpp-seat > p.paper-p",
           "flags": [],
           "flag_note": {},
-          "note": "The unit \"GOD {god} · year_domain.{domain}\" (depthResolve.js:387)."
+          "note": "The unit \"GOD {god} · year_domain.{domain}\" (depthResolve.js:370)."
         }
       ],
       "fixed": {
