@@ -267,7 +267,7 @@ Record: `Memory/handoffs/_HOUSEKEEPING_2026-12-04.md` (what was deleted and move
 | j | The Design Library pages kept twice (`Design/Library/` and `Elementum_App/public/Library/`) | 15 MB | Ruled A 2026-12-04, changed on inspection: the copies in `public/Library/` were the newer ones, so `Design/Library/` was brought level with them. The mirror is not deleted, it is what the dev link serves. Waits on the owner |
 | k | `Design/Library/Library_Screens/Reading_Journey.html` | 4.6 MB | ✅ DONE 2026-12-04: deleted in both places |
 | l | ✅ DONE 2026-12-04: the citations of the nine moved folders now read `Memory/handoffs/<name>` in 31 files (documents and code comments). Left as they were: evaluation records, the station files and the data map, and the `sources` label that three build tools write into generated files (`build-almanac-content.mjs` line 40, `build-chapters-content.mjs` line 88, `build-stars-content.mjs` line 51). Changing those three rewrites station files, so it goes with the next content build | 3 lines | |
-| m | The three handoff folders that were in use (`2026-12-04-data-var-map`, `2026-12-03-content-coverage`, `2026-11-29-pre-beta`) | With the design pass session |
+| m | The three handoff folders that were in use (`2026-12-04-data-var-map`, `2026-12-03-content-coverage`, `2026-11-29-pre-beta`) | Done 10 December 2026 (B9): moved to `Memory/handoffs/` |
 | n | A citation that was already broken | ✅ DONE 2026-12-04 |
 
 ### CR-1 · The full QA sweep and code review of 2026-12-04: what was not fixed that day ⏳ BACKLOG

@@ -6,7 +6,7 @@ Four folders remain here for now.
 
 ## Moved on 2026-12-10
 
-The design pass session moved its three folders to `Memory/handoffs/` when its work ended (B9), and rewrote every citation of them.
+The design pass session moved its three folders to `Memory/handoffs/` when its work ended (B9), and rewrote every citation of them but the dated records that name the old places (`Memory/handoffs/_HOUSEKEEPING_2026-12-04.md`, the B9 brief).
 
 - `2026-12-04-data-var-map/`
 - `2026-12-03-content-coverage/`
