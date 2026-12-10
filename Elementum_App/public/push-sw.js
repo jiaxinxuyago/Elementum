@@ -53,3 +53,9 @@ self.addEventListener('notificationclick', (event) => {
     return self.clients.openWindow(url);
   })());
 });
+
+// F20 (10 December 2026): the art cache before 'elementum-art-v2' could hold a sign-in page under a
+// painting's URL (see vite.config.js runtimeCaching). It is never read now, and is dropped here.
+self.addEventListener('activate', (event) => {
+  event.waitUntil(caches.delete('elementum-art').catch(() => false));
+});

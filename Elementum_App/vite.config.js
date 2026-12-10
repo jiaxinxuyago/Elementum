@@ -191,11 +191,15 @@ export default defineConfig(({ command }) => ({
           {
             // Painted art (plates, library tiles, seals) — immutable PNGs.
             urlPattern: /\/(art|assets|backgrounds|concept-arts|icons)\/.*\.(png|jpe?g)$/i,
+            // Only a real 200 is kept (F20, 10 December 2026). The art is same-origin, so a status 0
+            // (opaque) answer is never the painting: behind Cloudflare Access it was the sign-in page,
+            // which the old rule stored under the art's URL for 30 days and every page then drew broken.
+            // The cache was renamed so those entries are never read again. push-sw.js deletes the old one.
             handler: 'CacheFirst',
             options: {
-              cacheName: 'elementum-art',
+              cacheName: 'elementum-art-v2',
               expiration: { maxEntries: 300, maxAgeSeconds: 60 * 60 * 24 * 30 },
-              cacheableResponse: { statuses: [0, 200] },
+              cacheableResponse: { statuses: [200] },
             },
           },
           {
