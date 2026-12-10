@@ -182,13 +182,20 @@ export default defineConfig(({ command }) => ({
         globPatterns: ['**/*.{js,css,html,svg}'],
         // The dev bar is dev tooling: its chunk loads on demand when the dev tools are on and is never
         // precached for readers (2026-12-04, with the Schema tab of the data variable map).
-        globIgnores: ['**/DevBar-*.js'],
+        // The dev build precaches no page either (F21, 10 December 2026). dev.elementum.life is behind Cloudflare
+        // Access, and with index.html precached the service worker answered every page load itself: when the Access
+        // session lapsed, no page load reached Access to ask for sign-in, the update of sw.js was refused (a
+        // redirected service worker script is not allowed), and every painting fetched behind the lapsed session drew
+        // broken. Now a page load on the dev build always goes to the network, and Access sees it.
+        globIgnores: ['**/DevBar-*.js', ...(DEVTOOLS ? ['**/*.html'] : [])],
         // The main chunk passed workbox's 2 MiB default (2.10 MB, 2026-11-14,
         // with the Domains content); 3 MiB keeps it precached for offline use.
         maximumFileSizeToCacheInBytes: 3 * 1024 * 1024,
         navigateFallback: undefined, // single index.html, no client-side routes
         runtimeCaching: [
-          {
+          // The dev build keeps no painting in a cache (F21): each painting comes from the network, so none is served
+          // from a cache that outlives the Access session. elementum.life keeps the rule.
+          ...(DEVTOOLS ? [] : [{
             // Painted art (plates, library tiles, seals) — immutable PNGs.
             urlPattern: /\/(art|assets|backgrounds|concept-arts|icons)\/.*\.(png|jpe?g)$/i,
             // Only a real 200 is kept (F20, 10 December 2026). The art is same-origin, so a status 0
@@ -204,7 +211,7 @@ export default defineConfig(({ command }) => ({
               // which must never be stored as a painting (F20 check, should fix 4).
               plugins: [{ cacheWillUpdate: async ({ response }) => (response && response.status === 200 && (response.headers.get('content-type') || '').startsWith('image/') ? response : null) }],
             },
-          },
+          }]),
           {
             urlPattern: /^https:\/\/fonts\.googleapis\.com\//,
             handler: 'StaleWhileRevalidate',
