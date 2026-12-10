@@ -641,3 +641,7 @@ The owner, verbatim: "While I am running the app, I noticed a lot of images are 
 - A route sweep of the current dev build (87 routes, first screens) found 0 broken images: the fault is deeper in the pages.
 - An investigator reproduces it on the pre-switch dev build, current main and G6, and names the cause and the commit (work/31/IMAGES.md).
 - Wave 3 (G6) is held until the cause is known, even though its gates passed.
+
+The owner, verbatim: "That is a systematic issue i want you to pay attention to holistically, since we just restructured our database, please consider sweep through the app t make sure it loads all the reading, image and iconography data" (Q46).
+
+B34 (new, before B31's deletions): the load sweep. Every page of the map, reached by its own recipe, on charts that cover every stem, element and function, three tiers, live and dev, on the current build and on the pre-switch build. Each screen is checked for: every reading slot filled (no loader miss, no raw token, no "undefined", "null", "NaN", no empty slot that the pre-switch build fills), every image loaded (img, CSS background, SVG image), every icon resolved (each `<use href="#id">` finds its symbol and draws). Every finding is marked a regression (the pre-switch build has it right) or older. Brief: `work/31/LOADSWEEP.md`. Wave 3 stays held until F20 and B34 report.
