@@ -607,3 +607,11 @@ The QA baseline was paused at 7 of 81 live jobs (17:40) so G4 and G5 walk side b
 - S3: NUMW (new variable code.DepthViews.NUMW), MetricBars labels, ReadingDayMasterCard and FnMark words, wave 2 note 2. STEM_EL was already done. Locks off: pillOf, body_mind_line. tpl_relation_row stays on (copy at journeyData.js:692). PATTERNS: read by nothing, no station word, listed for the owner.
 - Dists live 80b25f19, dev 9d6b67a2. 7 of 335 live files differ from wave 2's, each explained, printed text proved the same.
 - The checker re-checks S1. G6's walk queued behind the Social domain page rewalk of wave 2.
+
+### 2026-12-10: wave 2 landed (60fd6ef7), both deploys green
+
+- Gate walk of the stack against main's walk (`W1/gate/B_*`): live 1,629 of 1,632, dev 2,614 of 2,616, reading routes to 400: 2,378 of 2,380. Every difference was walked again on both sides: the friend-form date wheels (106 of 106 the same), the Life Chapters hint (it swapped sides on the rewalk), the Social domain page hint (400 of 400 the same, 0.05% pixels). All timing. Pixels: largest 0.59% outside the hint screens.
+- Container restart at about 23:00 UTC stopped the walks, the baseline and the re-check. All resumed from disk. The push worktree's node_modules pointed at a worktree removed in the disk cleanup: repointed to the main folder's, gates run again.
+- Push gates on the rebased stack (18 commits on 7cf244d3, no code change against 25538569): eslint 0 errors (91 warnings), npm run check 0, map steps 0, content and md checks 0, both builds green, 0 dev markers, tree clean. Live dist 1b65c1ad7e04 and dev dist bf8bbbc54f30, byte for byte the builds walked.
+- Pushed 7cf244d3..60fd6ef7. Remote head checked. Deploy elementum.life, Deploy elementum-dev and pages: success. Site check: no dev bar, no dev requests. Served root page, sw.js and the entry chunk equal the dist.
+- The re-check of G6 at e1bce9aa: PASS (work/30/G6check/CHECK.md, Re-check). 10 of 10 planted edits of typed words fail the restored export check, 8 content-file words pass as they should, clean tree 0. 5,700 renders and 343 aria cases the same. G6's walk is running.

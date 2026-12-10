@@ -102,3 +102,68 @@ The owner's list holds: the draft lines (a stand-in in the station would read as
 | tree after both builds | 0 changed files |
 
 Not run by me: G6's proofs 7 and 8 and the 8,019 render (I re-proved the changed values directly above), the screen walk (the director's).
+
+## Re-check of the mends, head e1bce9aa (10 December 2026)
+
+Same checker, same habits. `scratchpad/wtG6chk` moved to e1bce9aa, plants in `scratchpad/G6chk/wtplant` (e1bce9aa, put back by git after each, clean at the end), base renders in `scratchpad/G6chk/wtbase` (25538569). Nothing written in wtG6. No browser. The container restarted during the plant run. The plants done before the restart are kept (`plant-chk.part1.log`) and the run went on from the next plant (`plant-chk.part2.log`).
+
+### Result: PASS
+
+S1, S2 and S3 are mended. No must fix, no should fix left. The notes left open are free text or out of reach (the WelcomeScreen note, MetricBars for a level outside 1 to 5) and are listed in G6's SUMMARY.
+
+### S1: the station against the code
+
+`tools/export-reading-templates.mjs` is back in tools/ and in `npm run check` (command 25 of the chain). Only its comparisons with the two deleted modules (dmPools.js, almanac.js) went. The app reads those words from the content file, which the content check holds to the station. The `_ORDER.json` check keeps tpl_almanac in its place. `--check` writes nothing.
+
+I chose my own 19 plants (`scripts/plant-chk.mjs`): my two from the first check and the last file of each folder the tool compares, with a leaf typed in src where one exists, plus six TEMPLATED files. Each plant ran the writer's flow (map, twins, map, content tool) and then every command of `npm run check` after eslint, stopping at the first failure as `&&` does. The plants change only JSON and md, and eslint lints neither.
+
+| Plant | Where the app reads it | npm run check |
+|---|---|---|
+| TEMPLATED/tpl_elemental_draw decks.Wood.questions.0.a | typed, elementalDraw.js | exit 1, OWED |
+| POSITION/bijian_day_branch defline | typed, positions.js | exit 1, OWED |
+| POSITION/zhengyin_year_stem health_line | typed, positions.js | exit 1, OWED |
+| ELEMENT/wood energy_tile_tag | typed, surfaceContent.js | exit 1, OWED |
+| GOD/zhengyin family_element.notAlone | typed, facesContent.js | exit 1, OWED |
+| ELEMENT_GOD/金_食神 k2_domain_readings.Children | typed, k2.js | exit 1, OWED |
+| TG_PATTERN/xiao_shen_duo_shi reading | typed, tgPatterns.js | exit 1, OWED |
+| TEMPLATED/tpl_self_report catalyst_close.Water | typed, selfReportContent.js | exit 1, OWED |
+| TEMPLATED/tpl_cycle_line image_lines.metal>wood | typed, cycles.js | exit 1, OWED |
+| TEMPLATED/tpl_type five.balanced | typed, mergedReading.js | exit 1, OWED |
+| CONDITION/underfueled reading.release | content file | exit 0, the new word is in the content file |
+| FAMILY/voice family_noun | content file | exit 0, the same |
+| FUNCTION_METRICS/Order bars.2.ask | content file | exit 0, the same |
+| STEM_BAND/yi_open yourNature_desc | content file | exit 0, the same |
+| ELEMENT_PAIR/金_金 story_yin | content file | exit 0, the same |
+| TEMPLATED/tpl_compat measures_head.you_give | content file | exit 0, the same |
+| TEMPLATED/tpl_ladder try_bridged.Order.high_grow | content file | exit 0, the same |
+| TEMPLATED/tpl_now_line volume_clause.dominant | content file | exit 0, the same |
+| STEM/yi shadows.6.dim | a station only field, read by no code and in no content file | exit 0 |
+
+Every family the old check guarded where code still types the word now fails, both of my first plants among them. Where the app reads the content file, the edit reaches the app and the check rightly stays green. The matches of my picker in ReadingDayMasterCard.jsx, depthResolve.js and CompatB1.jsx are other sentences or comments that happen to hold the same words. They are not copies. On the clean tree `npm run check` exits 0 (gates below).
+
+### S2 and S3: the switched sites
+
+- AlmanacDayB1.jsx:211 calls levelAria. almanacWords.js re-exports the same function (`===`). My 343 case proof still gives 0 differences. No `level ${` template is left in src.
+- The content file, unit by unit against e3241b1e: 17 units added, 0 removed, 0 changed, the dev and early parts untouched. The 17 are the code's words: NUMW No to Ten, pillOf group "Grow these", "Release these", "Keep the mix", stand_words frame "{label} metrics" and "Function", and aria_tail ", open its reading".
+- DomainsViews NUM equals the old array (the word for 0 lowered in code). MetricBars' two list labels pass a String label, as the template turned it. FnMark builds FN_KEY and FN_SPLIT from the five printed names, which are today's words.
+- Renders: my own harness (`scripts/render-card.mjs`), 150 seeded births (one in seven with no hour). It renders ReadingDayMasterCard with deep and open both ways, MetricBars of every energy, and FnText and fnKeyIn of each label and line. That is 2,850 renders live and 2,850 dev, at 25538569 and at e1bce9aa: 0 differ, 0 threw. 1,350 of them hold the switched words ("For you, Body is", the group titles, the row tail, " metrics"). This is beside G6's 523 and 8,019.
+- nodes(): a value that is named but null now prints nothing in place of keeping `{token}`. A token with no value named is kept as before. Both render runs show no reachable change.
+- Locks: the lock check reads 64 words. Nothing in src types the pillOf words ("Grow it", "Release it", "Grow these", "Release these", "Keep the mix" as that unit) or the body and mind line. Only comments are left, plus `MergedViews.jsx:323`, a longer line of its own for the owner. So taking the two locks off was right.
+- PATTERNS (`calculator.js:689`): its six English words stand in no station file, and no file of src, workers or tools reads chart.pattern (only chart.patterns, the 合冲刑害 list). With no station word there is nothing to lock.
+
+### The live dist against `scratchpad/M2/dist_m2w_live`
+
+My live build gives 335 files with tree sha1 80b25f19, G6's to the byte. Against M2: 328 files the same and 7 differ, none on one side only. They are reading-content (the 17 units), ReadingDayMasterScreen (the card's reads), journeyDefs (journeyWords.js moved in, since the card and the Almanac share it), appCore (lost journeyWords, holds the switched calls), readingResolve (POOL_DOORS), AlmanacViews and sw.js. AlmanacViews differs only by hashed import names and two short names the minifier swapped (`le`, `ce`). sw.js holds the revisions. The live dist has 0 files with DevBar, data-devbar or dataVarMap. The dev dist has 340 files and tree 9d6b67a2, G6's. It differs in the same seven files and dataVarMap.generated.json.
+
+### Gates on e1bce9aa (`regates/gates.txt`)
+
+| gate | result |
+|---|---|
+| eslint | 0 errors, 90 warnings |
+| map steps | wrote 0, no warning, twins exit 0, wrote 0, `--check` 0, tree clean |
+| content, md, lock checks | 0, 0, 0 (64 words) |
+| `npm run check` | exit 0 with the export check in it, tree clean |
+| `datamap:engine --quick` | 0 |
+| live build | exit 0, strict sizes, start-up 811.19 KB raw, core part 583.97 KB gzip |
+| dev build | exit 0, strict sizes, start-up 812.01 KB, core part 737.61 KB gzip (the watchdog warning, as before) |
+| tree after the builds | 0 changed files |
