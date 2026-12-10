@@ -20,7 +20,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Written | 12 |
 | Missing | 0 |
 | Status | live |
-| Lives today | station: `00_NAMED/CODEX_ENTRY/codex.json`, key `ref` |
+| Lives today | station: `CODEX_ENTRY/codex.json`, key `ref` |
 | New since the Beta 1 design | yes: the old map did not hold it |
 | Flags | `SPECIAL_FAMILY`: CODEX_ENTRY: A fixed list of entries that can grow, not a class of archetypes. |
 | Notes | Units 7 of 8: the Void entry has no line. Slots: the four pillars, the Day Master's stem, polarity, element and strength band, the count of each element and the dominant one, the persona names on the three stems (GOD.persona_name), the element and ages of the current decade, the count of patterns between branches. To write: 7 of 8. Left out: the Void entry, which has no line. B26 S6 (8 December 2026): the words moved into the station file beside the card of CODEX_ENTRY (owner Q34), read from the code by script, never retyped. Forms 2 (PART), units 10, see units_reason. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/dashboard/CodexScreen.jsx, ENTRIES[].ref. B26 G4 (9 December 2026): CodexScreen.jsx reads each line from the content file and fills it (REF), every value as the typed template set it. The J list: the word of the polarity that fills {polarity} (Yin, Yang, CodexScreen.jsx:52 and :124), read from the code by script, is in the station under candidates.ref.polarity, a member beside the axis. No code copy is left, so the lock is off. |

@@ -18,7 +18,7 @@
     "status": "live",
     "source": {
       "kind": "station",
-      "path": "00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json",
+      "path": "PAIR_MEASURE/pair_measures.json",
       "key": "candidates.labels"
     },
     "flags": [

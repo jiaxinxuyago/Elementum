@@ -17,7 +17,7 @@
     "status": "live",
     "source": {
       "kind": "station",
-      "path": "00_NAMED/GATE/gates.json",
+      "path": "GATE/gates.json",
       "key": "candidates.gate",
       "also": [
         "engine/depth/chartDepth.js:25 GATE_OF (name, the same four words)"

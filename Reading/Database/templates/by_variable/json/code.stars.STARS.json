@@ -17,7 +17,7 @@
     "status": "live",
     "source": {
       "kind": "station",
-      "path": "00_NAMED/STAR/stars.json",
+      "path": "STAR/stars.json",
       "key": "candidates.name"
     },
     "flags": [],

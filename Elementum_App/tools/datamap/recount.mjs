@@ -19,8 +19,9 @@
 //      longer holds NAME: the line moved inside its file.
 //   4. Every axis flagged NEW_AXIS with a station JSON file in a folder of its own
 //      under by_axis/json/ (named by its id, or by its station_folder when no other
-//      axis shares that folder), or in its card folder under 00_NEW_AXES. A file in
-//      the card folder is its home by ruling Q34 (7 December 2026): said, not warned.
+//      axis shares that folder). The folder named by its id is its card folder when the
+//      axis has no station folder (B33), and a file there is its home by ruling Q34
+//      (7 December 2026): said, not warned.
 //   5. Every placeholder template that is behind the station: it points at other
 //      station keys than the station holds today (tools/datamap/templates.mjs
 //      finds them, and tools/qa-data-var-map.mjs hands the list to report()).
@@ -38,8 +39,9 @@
 //                       Every line of text under that key, in every file named. A claim on named
 //                       files takes those files away from the claim on the whole folder.
 //   a template          source.path `TEMPLATED/<file>.json`, source.key `candidates.<name>`. Every line of text.
-//   a card file         source.path `00_<...>/<AXIS>/<file>.json` (a station file beside the card of its class in a
-//                       00_ folder, owner Q34), source.key `candidates.<name>`. Every line of text, as a template.
+//   a card file         source.path `<AXIS>/<file>.json` in the card folder of a class with no station folder (a station
+//                       file beside the card of its class, owner Q34, B33), source.key `candidates.<name>`. Every line
+//                       of text, as a template.
 //   a unit family       source.path `TEMPLATED/<file>.json`, source.key `candidates.units[...]`. A unit key reads
 //                       `<NS> <value> · <part>.<part>...` (tpl_year has no NS). The variable's id names the
 //                       family: `<file> · <NS> · <part>[.<part>]`. A key belongs to the variable whose parts
@@ -53,10 +55,7 @@ import path from 'node:path'
 import { REPO_ROOT } from './load.mjs'
 
 export const STATION_DIR = 'Reading/Database/templates/by_axis/json'
-// The card folders of the new axes, as tools/datamap/templates.mjs names them (NEW_AXES_DIR, TIER_DIR). Written
-// out here because templates.mjs imports this file.
-const NEW_AXES_CARDS = '00_NEW_AXES'
-const CARD_TIER_DIRS = { to_write: '1_TO_WRITE', to_home: '2_TO_HOME', part_only: '3_PART_ONLY' }
+const AXES_FILE = 'Reading/Database/datamap/axes.json'
 export const RECOUNT_PATH = 'Reading/Database/datamap/_recount.json'
 const APP = path.join(REPO_ROOT, 'Elementum_App')
 
@@ -93,11 +92,23 @@ export class StationError extends Error {
     this.file = file
   }
 }
+// The station folders: every folder an axis names as its station_folder or held_in in datamap/axes.json (of the
+// checkout read, else of this one). Every other folder of by_axis/json whose name does not start with `_` is the card
+// folder of one class with no station folder (B33, owner Q43 to Q45: the 00_ holding folders are retired), or
+// DERIVED, which holds only placeholder templates.
+export function stationFolderNames(root = REPO_ROOT) {
+  const file = [path.join(root, AXES_FILE), path.join(REPO_ROOT, AXES_FILE)].find((f) => fs.existsSync(f))
+  const axes = JSON.parse(fs.readFileSync(file, 'utf8')).axes
+  return new Set(axes.flatMap((a) => [a.station_folder, a.held_in]).filter(Boolean))
+}
 export function readStation(root = REPO_ROOT) {
   const dir = path.join(root, STATION_DIR)
-  // A folder whose name starts with `_` or `00_` is not a station folder (00_NEW_AXES, 00_NO_AXIS). A file that
+  // A folder whose name starts with `_` is not a station folder, and neither is a card folder. A file that
   // ends in .template.json is a placeholder of the map (tools/datamap/templates.mjs), not a station file.
-  const folders = fs.readdirSync(dir, { withFileTypes: true }).filter((d) => d.isDirectory() && !d.name.startsWith('_') && !d.name.startsWith('00_')).map((d) => d.name).sort()
+  const stationNames = stationFolderNames(root)
+  const dirs = fs.readdirSync(dir, { withFileTypes: true }).filter((d) => d.isDirectory() && !d.name.startsWith('_')).map((d) => d.name).sort()
+  const folders = dirs.filter((d) => stationNames.has(d))
+  const cardDirs = new Set(dirs.filter((d) => !stationNames.has(d)))
   const registry = {} // folder -> key -> [{ file, value }]
   const templated = {} // file -> { units: { key: text } | null, templates: { name: value } }
   const ore = {} // folder -> set name -> files that hold it
@@ -129,16 +140,15 @@ export function readStation(root = REPO_ROOT) {
       }
     }
   }
-  // The station files beside a card in a 00_ folder (owner Q34, 7 December 2026: a class with no station folder of its
-  // own keeps its station JSON beside its card). The same files the twin tool mirrors: every *.json that is not a
-  // placeholder template, two or more folders down a 00_ folder. Read as a template file is read: each key of its
-  // candidates is one place (B26 S6). cards: '00_NAMED/LIFT/lifts' -> { templates: { name: value } }
+  // The station files beside a card in a card folder (owner Q34, 7 December 2026: a class with no station folder of its
+  // own keeps its station JSON beside its card). The same files the twin tool mirrors: every *.json of the folder that
+  // is not a placeholder template. Read as a template file is read: each key of its candidates is one place (B26 S6).
+  // cards: 'LIFT/lifts' -> { templates: { name: value } }
   const cards = {}
   const walk = (rel) => {
     for (const e of fs.readdirSync(path.join(dir, rel), { withFileTypes: true }).sort((a, b) => (a.name < b.name ? -1 : 1))) {
       const child = `${rel}/${e.name}`
-      if (e.isDirectory()) { walk(child); continue }
-      if (rel.split('/').length < 2 || !e.name.endsWith('.json') || e.name.endsWith('.template.json')) continue
+      if (e.isDirectory() || !e.name.endsWith('.json') || e.name.endsWith('.template.json')) continue
       let doc
       try { doc = JSON.parse(fs.readFileSync(path.join(dir, child), 'utf8')) } catch (err) { throw new StationError(`${STATION_DIR}/${child}`, String((err && err.message) || err)) }
       const c = (cards[child.slice(0, -5)] = { templates: {} })
@@ -150,8 +160,8 @@ export function readStation(root = REPO_ROOT) {
       }
     }
   }
-  for (const d of fs.readdirSync(dir, { withFileTypes: true }).filter((x) => x.isDirectory() && x.name.startsWith('00_')).map((x) => x.name).sort()) walk(d)
-  return { dir, folders, filesOf, registry, templated, ore, cards }
+  for (const d of cardDirs) walk(d)
+  return { dir, folders, filesOf, registry, templated, ore, cards, cardDirs }
 }
 
 // ---- the grammar of a unit key and of a claim
@@ -172,15 +182,16 @@ const JIAZI = /^[甲乙丙丁戊己庚辛壬癸][子丑寅卯辰巳午未申酉�
 // Where a row of the map says its content lives. Gives null when it names no place in the station.
 //   { shape: 'registry', folder, files: null | [names], key }
 //   { shape: 'template', file, key }
-//   { shape: 'card', file: '00_NAMED/LIFT/lifts', key }
+//   { shape: 'card', file: 'LIFT/lifts', key }
 //   { shape: 'units', file, example: 'the key in the brackets' | null }
 //   { shape: 'ore', folder, set }
-export function parsePlace(p, k) {
+// `cardDirs` is the set of card folders of the station read (readStation gives it).
+export function parsePlace(p, k, cardDirs = new Set()) {
   const pathText = String(p || '')
   const keyText = String(Array.isArray(k) ? k.join(', ') : k || '')
-  // a station file beside a card in a 00_ folder (owner Q34): one file, each key of its candidates one place
-  const cm = /^(00_[A-Z_]+(?:\/[0-9A-Z_]+)+)\/(\*|\{[^}]+\}|[\w.-]+)\.json$/.exec(pathText)
-  if (cm) {
+  // a station file beside the card of its class in a card folder (owner Q34): one file, each key of its candidates one place
+  const cm = /^([0-9A-Z_]+)\/(\*|\{[^}]+\}|[\w.-]+)\.json$/.exec(pathText)
+  if (cm && cardDirs.has(cm[1])) {
     const om = /^__ore\.(.+)$/.exec(keyText)
     if (om) return { shape: 'ore', folder: cm[1], set: om[1] }
     const tm = /^candidates\.([\w$]+)/.exec(keyText)
@@ -257,7 +268,7 @@ export function claimsOf(map, st) {
   const stationVars = map.variables.filter((v) => v.source && v.source.kind === 'station')
   const placeOf = new Map()
   for (const v of stationVars) {
-    let place = parsePlace(v.source.path, v.source.key)
+    let place = parsePlace(v.source.path, v.source.key, st.cardDirs)
     // A variable of a file of units is found by its id, whatever its source.key says: a planned family
     // ("to be written") is counted from the day its first key is in the station.
     const tf = /^TEMPLATED\/([\w.-]+)\.json$/.exec(String(v.source.path || ''))
@@ -272,16 +283,16 @@ export function claimsOf(map, st) {
     if (!claim(`variable ${v.id}`, place, v, v.id)) placeOf.set(v.id, null)
   }
   // A variable drawn from code whose station twin no code reads (rulings 21 and 33): the twin is claimed, not counted.
-  for (const v of map.variables) if (v.source && v.source.twin && v.source.twin.kind === 'station') claim(`the twin of variable ${v.id}`, parsePlace(v.source.twin.path, v.source.twin.key), null, v.id)
+  for (const v of map.variables) if (v.source && v.source.twin && v.source.twin.kind === 'station') claim(`the twin of variable ${v.id}`, parsePlace(v.source.twin.path, v.source.twin.key, st.cardDirs), null, v.id)
   for (const k of map.keys) {
     const [p, key] = String(k.station_path || '').split(' · ')
-    claim(`key ${k.id}`, parsePlace(p, key), null, k.id)
+    claim(`key ${k.id}`, parsePlace(p, key, st.cardDirs), null, k.id)
   }
   for (const o of map.obsolete) {
     const li = String(o.lives_in || '')
     const i = li.indexOf(' · ')
     if (i < 0) continue
-    claim(`obsolete row ${o.id}`, parsePlace(li.slice(0, i), li.slice(i + 3)), null, o.id)
+    claim(`obsolete row ${o.id}`, parsePlace(li.slice(0, i), li.slice(i + 3), st.cardDirs), null, o.id)
   }
 
   // -- unit families: give every key of a file to the claimant with the longest prefix
@@ -333,7 +344,7 @@ export function linesOfVariable(v, claims, st) {
     if (t && place.key in t.templates) for (const l of keptLeaves(t.templates[place.key], rule)) out.push({ file: `TEMPLATED/${place.file}.json`, key: keyText([place.key, ...l.steps]), tokens: [...l.names, ...words(l.steps)], items: l.items })
   } else if (place.shape === 'card') {
     const t = (st.cards || {})[place.file]
-    if (t && place.key in t.templates) for (const l of keptLeaves(t.templates[place.key], rule)) out.push({ file: `${place.file}.json`, key: keyText([place.key, ...l.steps]), tokens: [...l.names, ...words(l.steps)], items: l.items })
+    if (t && place.key in t.templates) for (const l of keptLeaves(t.templates[place.key], rule)) out.push({ file: `${place.file}.json`, key: keyText([place.key, ...l.steps]), tokens: [...l.names, ...words(l.steps)], items: l.items, card: true })
   } else if (place.shape === 'units') {
     const c = (claims.unitClaims[place.file] || []).find((x) => x.v === v)
     for (const u of c ? c.keys.filter((k) => isText(k.text)) : []) {
@@ -432,17 +443,15 @@ export function recount(map, opts = {}) {
   // -- 3. code lines cited in the source
   const cited = citedLines(map)
 
-  // -- 4. a new axis with station files of its own: in a folder named by its id, in the folder its station_folder
-  // names when no other axis shares it (a home under another name), or in its card folder under 00_NEW_AXES,
-  // which no tool reads as a station folder. A folder shared with another axis (GOD_DOMAIN_PERIOD_SIDE held
-  // inside GOD) is not its own.
+  // -- 4. a new axis with station files of its own: in a folder named by its id, which is its card folder when the
+  // axis has no station folder (B33), or in the folder its station_folder names when no other axis shares it (a home
+  // under another name). A folder shared with another axis (GOD_DOMAIN_PERIOD_SIDE held inside GOD) is not its own.
   const homed = []
   const sharedFolder = (a, folder) => map.axes.some((b) => b !== a && (b.id === folder || b.station_folder === folder || b.held_in === folder))
   for (const a of map.axes) {
     if (!(a.flags || []).includes('NEW_AXIS')) continue
-    const places = [{ where: 'own', folder: a.id }]
+    const places = [{ where: a.station_folder || a.held_in ? 'own' : 'card', folder: a.id }]
     if (a.station_folder && a.station_folder !== a.id && !sharedFolder(a, a.station_folder)) places.push({ where: 'station_folder', folder: a.station_folder })
-    for (const tier of Object.values(CARD_TIER_DIRS)) places.push({ where: 'card', folder: `${NEW_AXES_CARDS}/${tier}/${a.id}` })
     for (const p of places) {
       const dir = path.join(st.dir, p.folder)
       if (!fs.existsSync(dir) || !fs.statSync(dir).isDirectory()) continue
@@ -602,8 +611,8 @@ export function report(r, { all = false, templates = null } = {}) {
   const files = (n) => `${n} station ${n === 1 ? 'file' : 'files'}`
   const flagOff = 'take the flag and new_axis_tier off the axis, its variables and its fields in the source'
   for (const h of r.new_axis_with_station_files) {
-    // Owner Q34 (7 December 2026): a class in a 00_ folder keeps its station JSON and md beside its card, and the twin
-    // tool mirrors them. So a file there is said, never warned.
+    // Owner Q34 (7 December 2026): a class with no station folder keeps its station JSON and md beside its card, and
+    // the twin tool mirrors them. So a file there is said, never warned.
     if (h.where === 'card') out.push(`  ${h.display} holds ${files(h.files)} beside its card (${h.folder}), its home by ruling Q34. The twin tool mirrors ${h.files === 1 ? 'it' : 'them'}.`)
     else if (h.where === 'station_folder') out.push(`  ${h.display} is flagged NEW_AXIS and the folder its station_folder names, which no other axis shares, holds ${files(h.files)} (${h.folder}). If that folder is its home, ${flagOff}.`)
     else out.push(`  ${h.display} is flagged NEW_AXIS and has a folder of its own with ${files(h.files)} (${h.folder}). If that folder is its home, ${flagOff}.`)

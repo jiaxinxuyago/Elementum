@@ -8221,7 +8221,7 @@
       "status": "live",
       "source": {
         "kind": "station",
-        "path": "00_NAMED/GATE/gates.json",
+        "path": "GATE/gates.json",
         "key": "candidates.cap"
       },
       "pages": [
@@ -8232,7 +8232,7 @@
       ],
       "flags": [],
       "flag_note": {},
-      "notes": "B26 G5 (9 December 2026), the J list: found by the S batches as words the map never counted. Read from the code by script (work/29/G5/scripts/jwords.mjs), never retyped: 4 units, one a gate, in 00_NAMED/GATE/gates.json candidates.cap. BlueprintFigures.jsx reads them from the content file.",
+      "notes": "B26 G5 (9 December 2026), the J list: found by the S batches as words the map never counted. Read from the code by script (work/29/G5/scripts/jwords.mjs), never retyped: 4 units, one a gate, in GATE/gates.json candidates.cap. BlueprintFigures.jsx reads them from the content file.",
       "proof": "BlueprintFigures.jsx:24 CAP, printed over each column (:101) and, on the ties figure, under each branch (:89).",
       "proposed_by": "G5"
     },
@@ -8402,7 +8402,7 @@
       "status": "planned",
       "source": {
         "kind": "station",
-        "path": "00_NEW_AXES/1_TO_WRITE/DAY_MEASURE_BAND/day_measure_bands.json",
+        "path": "DAY_MEASURE_BAND/day_measure_bands.json",
         "key": "candidates.line"
       },
       "pages": [
@@ -8434,7 +8434,7 @@
       "status": "planned",
       "source": {
         "kind": "station",
-        "path": "00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE_BAND/pair_measure_bands.json",
+        "path": "PAIR_MEASURE_BAND/pair_measure_bands.json",
         "key": "candidates.line"
       },
       "pages": [
@@ -8466,7 +8466,7 @@
       "status": "planned",
       "source": {
         "kind": "station",
-        "path": "00_NEW_AXES/1_TO_WRITE/DOMAIN_MEASURE_BAND/domain_measure_bands.json",
+        "path": "DOMAIN_MEASURE_BAND/domain_measure_bands.json",
         "key": "candidates.line"
       },
       "pages": [
@@ -8498,7 +8498,7 @@
       "status": "planned",
       "source": {
         "kind": "station",
-        "path": "00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json",
+        "path": "DAY_MEASURE/day_measures.json",
         "key": "candidates.ask"
       },
       "pages": [],
@@ -8528,7 +8528,7 @@
       "status": "planned",
       "source": {
         "kind": "station",
-        "path": "00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json",
+        "path": "PAIR_MEASURE/pair_measures.json",
         "key": "candidates.ask"
       },
       "pages": [],
@@ -8558,7 +8558,7 @@
       "status": "planned",
       "source": {
         "kind": "station",
-        "path": "00_NEW_AXES/1_TO_WRITE/DOMAIN_MEASURE/domain_measures.json",
+        "path": "DOMAIN_MEASURE/domain_measures.json",
         "key": "candidates.ask"
       },
       "pages": [
@@ -9593,7 +9593,7 @@
       "status": "live",
       "source": {
         "kind": "station",
-        "path": "00_NAMED/CODEX_ENTRY/codex.json",
+        "path": "CODEX_ENTRY/codex.json",
         "key": "candidates.entries"
       },
       "pages": [
@@ -9680,7 +9680,7 @@
       "waits_behind": "tpl_stars · STAR · line, reading and arriving: all are written, so no draft line shows",
       "source": {
         "kind": "station",
-        "path": "00_NAMED/STAR/stars.json",
+        "path": "STAR/stars.json",
         "key": "candidates.gloss"
       },
       "pages": [],
@@ -9704,7 +9704,7 @@
       "status": "live",
       "source": {
         "kind": "station",
-        "path": "00_NAMED/LIFE_STAGE/life_stages.json",
+        "path": "LIFE_STAGE/life_stages.json",
         "key": "candidates.name_en"
       },
       "pages": [
@@ -9732,7 +9732,7 @@
       "status": "live",
       "source": {
         "kind": "station",
-        "path": "00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json",
+        "path": "DAY_MEASURE/day_measures.json",
         "key": "candidates.facts"
       },
       "pages": [
@@ -9766,7 +9766,7 @@
       "status": "live",
       "source": {
         "kind": "station",
-        "path": "00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json",
+        "path": "PAIR_MEASURE/pair_measures.json",
         "key": "candidates.facts"
       },
       "pages": [
@@ -9798,7 +9798,7 @@
       "status": "live",
       "source": {
         "kind": "station",
-        "path": "00_NAMED/THREAD_STAND/thread_stands.json",
+        "path": "THREAD_STAND/thread_stands.json",
         "key": "candidates.where"
       },
       "pages": [
@@ -9831,7 +9831,7 @@
       "status": "live",
       "source": {
         "kind": "station",
-        "path": "00_NAMED/LIFT/lifts.json",
+        "path": "LIFT/lifts.json",
         "key": "candidates.word",
         "also": []
       },
@@ -9870,7 +9870,7 @@
       "status": "live",
       "source": {
         "kind": "station",
-        "path": "00_NAMED/TIE/ties.json",
+        "path": "TIE/ties.json",
         "key": "candidates.tie"
       },
       "pages": [
@@ -9904,7 +9904,7 @@
       "status": "live",
       "source": {
         "kind": "station",
-        "path": "00_NAMED/LEVEL/levels.json",
+        "path": "LEVEL/levels.json",
         "key": "candidates.stand"
       },
       "pages": [
@@ -9939,7 +9939,7 @@
       "status": "live",
       "source": {
         "kind": "station",
-        "path": "00_NAMED/STRUCTURE/structures.json",
+        "path": "STRUCTURE/structures.json",
         "key": "candidates.name"
       },
       "pages": [
@@ -10004,7 +10004,7 @@
       "status": "live",
       "source": {
         "kind": "station",
-        "path": "00_NAMED/STAR/stars.json",
+        "path": "STAR/stars.json",
         "key": "candidates.name"
       },
       "pages": [
@@ -10038,7 +10038,7 @@
       "status": "live",
       "source": {
         "kind": "station",
-        "path": "00_NAMED/GATE/gates.json",
+        "path": "GATE/gates.json",
         "key": "candidates.gate",
         "also": [
           "engine/depth/chartDepth.js:25 GATE_OF (name, the same four words)"
@@ -10072,46 +10072,46 @@
       "flag_note": {},
       "notes": "Four forms a gate: gate name, chapter name, part of life, age span. The age span is typed in four spellings and the chapter name in three files. B26 S7 (8 December 2026): the words moved into the station file beside the card of GATE (owner Q34), read from the code by script, never retyped. Forms 10 (PART), units 40 (the map counted forms 4, units 16): each spelling the code types is a unit of its own. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: content/positions.js, GATES, CHAPTERS, and GATE_LIFE in engine/almanac/index.js. B26 G2 (9 December 2026): positions.js, chaptersResolve.js, depthResolve.js, domainsResolve.js read the content file through the loader, so its 7 places have left source.also. Code places in other files are left, so the lock stays until their batches switch them. B26 G3 (9 December 2026): engine/almanac/index.js builds GATE_LIFE (the form life) from the content file. The other code places still hold their copies.",
       "lock_base": {
-        "00_NAMED/GATE/gates.json · gate.day.age_span": "be104af6b5fa",
-        "00_NAMED/GATE/gates.json · gate.day.age_span_dash": "dc3a0aac3a39",
-        "00_NAMED/GATE/gates.json · gate.day.age_span_head": "9896ab1e7274",
-        "00_NAMED/GATE/gates.json · gate.day.age_span_worded": "13080d574d84",
-        "00_NAMED/GATE/gates.json · gate.day.chapter": "ed13150440ee",
-        "00_NAMED/GATE/gates.json · gate.day.chapter_short": "42c0493251fb",
-        "00_NAMED/GATE/gates.json · gate.day.chapter_word": "3a78695388b3",
-        "00_NAMED/GATE/gates.json · gate.day.life": "c68278dd5add",
-        "00_NAMED/GATE/gates.json · gate.day.life_draft": "b5afe729dc23",
-        "00_NAMED/GATE/gates.json · gate.day.name": "b88de1e89c4c",
-        "00_NAMED/GATE/gates.json · gate.hour.age_span": "8f6c2467b263",
-        "00_NAMED/GATE/gates.json · gate.hour.age_span_dash": "8f6c2467b263",
-        "00_NAMED/GATE/gates.json · gate.hour.age_span_head": "e4c5bb1785d3",
-        "00_NAMED/GATE/gates.json · gate.hour.age_span_worded": "a24da4a6963b",
-        "00_NAMED/GATE/gates.json · gate.hour.chapter": "379a0716108a",
-        "00_NAMED/GATE/gates.json · gate.hour.chapter_short": "964610da7eca",
-        "00_NAMED/GATE/gates.json · gate.hour.chapter_word": "0f950da185fc",
-        "00_NAMED/GATE/gates.json · gate.hour.life": "4c3cfc7aed98",
-        "00_NAMED/GATE/gates.json · gate.hour.life_draft": "4c3cfc7aed98",
-        "00_NAMED/GATE/gates.json · gate.hour.name": "8e3173bebecb",
-        "00_NAMED/GATE/gates.json · gate.month.age_span": "1742668baf92",
-        "00_NAMED/GATE/gates.json · gate.month.age_span_dash": "4108344b356f",
-        "00_NAMED/GATE/gates.json · gate.month.age_span_head": "850921613c01",
-        "00_NAMED/GATE/gates.json · gate.month.age_span_worded": "40d0e296b157",
-        "00_NAMED/GATE/gates.json · gate.month.chapter": "407c7525ac44",
-        "00_NAMED/GATE/gates.json · gate.month.chapter_short": "b977745c2a2e",
-        "00_NAMED/GATE/gates.json · gate.month.chapter_word": "522e5549af01",
-        "00_NAMED/GATE/gates.json · gate.month.life": "558a584a752f",
-        "00_NAMED/GATE/gates.json · gate.month.life_draft": "558a584a752f",
-        "00_NAMED/GATE/gates.json · gate.month.name": "a887e9276c1a",
-        "00_NAMED/GATE/gates.json · gate.year.age_span": "24661ad5f4f7",
-        "00_NAMED/GATE/gates.json · gate.year.age_span_dash": "cae5b37bae3b",
-        "00_NAMED/GATE/gates.json · gate.year.age_span_head": "e829fa3dc2a1",
-        "00_NAMED/GATE/gates.json · gate.year.age_span_worded": "24661ad5f4f7",
-        "00_NAMED/GATE/gates.json · gate.year.chapter": "7254e571fa1d",
-        "00_NAMED/GATE/gates.json · gate.year.chapter_short": "d0b8f2f4a3fb",
-        "00_NAMED/GATE/gates.json · gate.year.chapter_word": "c7abfa484299",
-        "00_NAMED/GATE/gates.json · gate.year.life": "4d5daa779a9f",
-        "00_NAMED/GATE/gates.json · gate.year.life_draft": "cd99a6290170",
-        "00_NAMED/GATE/gates.json · gate.year.name": "9e6c4df4c289"
+        "GATE/gates.json · gate.day.age_span": "be104af6b5fa",
+        "GATE/gates.json · gate.day.age_span_dash": "dc3a0aac3a39",
+        "GATE/gates.json · gate.day.age_span_head": "9896ab1e7274",
+        "GATE/gates.json · gate.day.age_span_worded": "13080d574d84",
+        "GATE/gates.json · gate.day.chapter": "ed13150440ee",
+        "GATE/gates.json · gate.day.chapter_short": "42c0493251fb",
+        "GATE/gates.json · gate.day.chapter_word": "3a78695388b3",
+        "GATE/gates.json · gate.day.life": "c68278dd5add",
+        "GATE/gates.json · gate.day.life_draft": "b5afe729dc23",
+        "GATE/gates.json · gate.day.name": "b88de1e89c4c",
+        "GATE/gates.json · gate.hour.age_span": "8f6c2467b263",
+        "GATE/gates.json · gate.hour.age_span_dash": "8f6c2467b263",
+        "GATE/gates.json · gate.hour.age_span_head": "e4c5bb1785d3",
+        "GATE/gates.json · gate.hour.age_span_worded": "a24da4a6963b",
+        "GATE/gates.json · gate.hour.chapter": "379a0716108a",
+        "GATE/gates.json · gate.hour.chapter_short": "964610da7eca",
+        "GATE/gates.json · gate.hour.chapter_word": "0f950da185fc",
+        "GATE/gates.json · gate.hour.life": "4c3cfc7aed98",
+        "GATE/gates.json · gate.hour.life_draft": "4c3cfc7aed98",
+        "GATE/gates.json · gate.hour.name": "8e3173bebecb",
+        "GATE/gates.json · gate.month.age_span": "1742668baf92",
+        "GATE/gates.json · gate.month.age_span_dash": "4108344b356f",
+        "GATE/gates.json · gate.month.age_span_head": "850921613c01",
+        "GATE/gates.json · gate.month.age_span_worded": "40d0e296b157",
+        "GATE/gates.json · gate.month.chapter": "407c7525ac44",
+        "GATE/gates.json · gate.month.chapter_short": "b977745c2a2e",
+        "GATE/gates.json · gate.month.chapter_word": "522e5549af01",
+        "GATE/gates.json · gate.month.life": "558a584a752f",
+        "GATE/gates.json · gate.month.life_draft": "558a584a752f",
+        "GATE/gates.json · gate.month.name": "a887e9276c1a",
+        "GATE/gates.json · gate.year.age_span": "24661ad5f4f7",
+        "GATE/gates.json · gate.year.age_span_dash": "cae5b37bae3b",
+        "GATE/gates.json · gate.year.age_span_head": "e829fa3dc2a1",
+        "GATE/gates.json · gate.year.age_span_worded": "24661ad5f4f7",
+        "GATE/gates.json · gate.year.chapter": "7254e571fa1d",
+        "GATE/gates.json · gate.year.chapter_short": "d0b8f2f4a3fb",
+        "GATE/gates.json · gate.year.chapter_word": "c7abfa484299",
+        "GATE/gates.json · gate.year.life": "4d5daa779a9f",
+        "GATE/gates.json · gate.year.life_draft": "cd99a6290170",
+        "GATE/gates.json · gate.year.name": "9e6c4df4c289"
       }
     },
     {
@@ -10130,13 +10130,13 @@
       "waits_behind": "DOMAINS_V2 (JourneyStage.jsx): the older domains hub and its life line draw these words, and the switch is off on both sites",
       "source": {
         "kind": "station",
-        "path": "00_NAMED/GATE/gates.json",
+        "path": "GATE/gates.json",
         "key": "candidates.life_key"
       },
       "pages": [],
       "flags": [],
       "flag_note": {},
-      "notes": "B26 G5 (9 December 2026), the J list: found by the S batches as words the map never counted. Read from the code by script (work/29/G5/scripts/jwords.mjs), never retyped: 4 units, one a gate, in 00_NAMED/GATE/gates.json candidates.life_key, in gate order. DomainsViews.jsx reads them from the dev part.",
+      "notes": "B26 G5 (9 December 2026), the J list: found by the S batches as words the map never counted. Read from the code by script (work/29/G5/scripts/jwords.mjs), never retyped: 4 units, one a gate, in GATE/gates.json candidates.life_key, in gate order. DomainsViews.jsx reads them from the dev part.",
       "proof": "DomainsViews.jsx:24 KEY, printed under the four gates of the life line (:61), in gate order.",
       "proposed_by": "G5",
       "dev_only": "\"childhood\", \"working prime\", \"home years\", \"late life\": main's live build does not hold DomainsViews.jsx (the older domains hub, drawn on neither site). DomainsViews.jsx reads them through the dev part."
@@ -10552,7 +10552,7 @@
       "status": "live",
       "source": {
         "kind": "station",
-        "path": "00_NAMED/POLE/poles.json",
+        "path": "POLE/poles.json",
         "key": "candidates.pill"
       },
       "pages": [
@@ -11133,7 +11133,7 @@
       "status": "live",
       "source": {
         "kind": "station",
-        "path": "00_NAMED/DOMAIN/domains.json",
+        "path": "DOMAIN/domains.json",
         "key": "candidates.name",
         "also": [
           "components/reading/domainsResolve.js:47 RULING (the eight names typed as keys: the ruling domains of each god, which give a seat its domains)",
@@ -11172,14 +11172,14 @@
         "engine/almanac/index.js:30 DOMAINS (the eight parts of life in the engine. The engine keys a part by its name (the weights, the ruling domains, the station key of a unit). A key of the engine: the Almanac prints the station word found by it (almanacWords.js domainWord). By owner Q35 it stays in code.)"
       ],
       "lock_base": {
-        "00_NAMED/DOMAIN/domains.json · name.Career": "732863fa5c61",
-        "00_NAMED/DOMAIN/domains.json · name.Family": "bd2d677b2ed4",
-        "00_NAMED/DOMAIN/domains.json · name.Growth": "66b06e996553",
-        "00_NAMED/DOMAIN/domains.json · name.Health": "55898449eb74",
-        "00_NAMED/DOMAIN/domains.json · name.Love": "9f4024faec10",
-        "00_NAMED/DOMAIN/domains.json · name.Mind": "a765af77a8a7",
-        "00_NAMED/DOMAIN/domains.json · name.Social": "f1b7505afa5c",
-        "00_NAMED/DOMAIN/domains.json · name.Wealth": "35466d70b118"
+        "DOMAIN/domains.json · name.Career": "732863fa5c61",
+        "DOMAIN/domains.json · name.Family": "bd2d677b2ed4",
+        "DOMAIN/domains.json · name.Growth": "66b06e996553",
+        "DOMAIN/domains.json · name.Health": "55898449eb74",
+        "DOMAIN/domains.json · name.Love": "9f4024faec10",
+        "DOMAIN/domains.json · name.Mind": "a765af77a8a7",
+        "DOMAIN/domains.json · name.Social": "f1b7505afa5c",
+        "DOMAIN/domains.json · name.Wealth": "35466d70b118"
       }
     },
     {
@@ -11197,7 +11197,7 @@
       "status": "live",
       "source": {
         "kind": "station",
-        "path": "00_NAMED/STRUCTURE_STATUS/structure_status.json",
+        "path": "STRUCTURE_STATUS/structure_status.json",
         "key": "candidates.label"
       },
       "pages": [
@@ -11287,7 +11287,7 @@
       "status": "live",
       "source": {
         "kind": "station",
-        "path": "00_NAMED/SHOWN/shown.json",
+        "path": "SHOWN/shown.json",
         "key": "candidates.need_label"
       },
       "pages": [
@@ -11354,7 +11354,7 @@
       "status": "live",
       "source": {
         "kind": "station",
-        "path": "00_NAMED/BOND/bonds.json",
+        "path": "BOND/bonds.json",
         "key": "candidates.label"
       },
       "pages": [
@@ -11382,7 +11382,7 @@
       "status": "live",
       "source": {
         "kind": "station",
-        "path": "00_NAMED/BOND/bonds.json",
+        "path": "BOND/bonds.json",
         "key": "candidates.sign_zh"
       },
       "pages": [
@@ -11409,7 +11409,7 @@
       "status": "live",
       "source": {
         "kind": "station",
-        "path": "00_NAMED/BOND/bonds.json",
+        "path": "BOND/bonds.json",
         "key": "candidates.tie_word"
       },
       "pages": [
@@ -11417,7 +11417,7 @@
       ],
       "flags": [],
       "flag_note": {},
-      "notes": "B26 G5 (9 December 2026), the J list: found by the S batches as words the map never counted. Read from the code by script (work/29/G5/scripts/jwords.mjs), never retyped: 6 units, one a bond kind, in 00_NAMED/BOND/bonds.json candidates.tie_word. BlueprintFigures.jsx reads them from the content file.",
+      "notes": "B26 G5 (9 December 2026), the J list: found by the S batches as words the map never counted. Read from the code by script (work/29/G5/scripts/jwords.mjs), never retyped: 6 units, one a bond kind, in BOND/bonds.json candidates.tie_word. BlueprintFigures.jsx reads them from the content file.",
       "proof": "BlueprintFigures.jsx:26 TIE_WORD, the title of the sign of a tie (:67).",
       "proposed_by": "G5"
     },
@@ -11666,7 +11666,7 @@
       "status": "live",
       "source": {
         "kind": "station",
-        "path": "00_NAMED/EVENT_KIND/event_kinds.json",
+        "path": "EVENT_KIND/event_kinds.json",
         "key": "candidates.land_verb",
         "also": []
       },
@@ -12026,7 +12026,7 @@
       "status": "live",
       "source": {
         "kind": "station",
-        "path": "00_NAMED/DOMAIN/domains.json",
+        "path": "DOMAIN/domains.json",
         "key": "candidates.own"
       },
       "pages": [
@@ -12313,7 +12313,7 @@
       "status": "live",
       "source": {
         "kind": "station",
-        "path": "00_NAMED/CODEX_ENTRY/codex.json",
+        "path": "CODEX_ENTRY/codex.json",
         "key": "candidates.ref"
       },
       "pages": [
@@ -12448,7 +12448,7 @@
       "status": "live",
       "source": {
         "kind": "station",
-        "path": "00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json",
+        "path": "DAY_MEASURE/day_measures.json",
         "key": "candidates.labels"
       },
       "pages": [
@@ -12492,7 +12492,7 @@
       "status": "live",
       "source": {
         "kind": "station",
-        "path": "00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json",
+        "path": "PAIR_MEASURE/pair_measures.json",
         "key": "candidates.labels"
       },
       "pages": [
@@ -12543,7 +12543,7 @@
       "status": "live",
       "source": {
         "kind": "station",
-        "path": "00_NAMED/LEAD_KIND/lead_kinds.json",
+        "path": "LEAD_KIND/lead_kinds.json",
         "key": "candidates.rarity"
       },
       "pages": [
@@ -12590,7 +12590,7 @@
       "status": "live",
       "source": {
         "kind": "station",
-        "path": "00_NAMED/CODEX_ENTRY/codex.json",
+        "path": "CODEX_ENTRY/codex.json",
         "key": "candidates.almanac_note"
       },
       "pages": [
@@ -12628,7 +12628,7 @@
       "status": "live",
       "source": {
         "kind": "station",
-        "path": "00_NAMED/PAIR_RELATION/pair_relations.json",
+        "path": "PAIR_RELATION/pair_relations.json",
         "key": "candidates.tie"
       },
       "pages": [
@@ -12797,7 +12797,7 @@
       "status": "live",
       "source": {
         "kind": "station",
-        "path": "00_NAMED/POLE/poles.json",
+        "path": "POLE/poles.json",
         "key": "candidates.energy_row"
       },
       "pages": [
@@ -13201,7 +13201,7 @@
       "status": "live",
       "source": {
         "kind": "station",
-        "path": "00_NAMED/ANIMAL/animals.json",
+        "path": "ANIMAL/animals.json",
         "key": "candidates.name"
       },
       "pages": [
@@ -13242,7 +13242,7 @@
       "status": "live",
       "source": {
         "kind": "station",
-        "path": "00_NAMED/DOMAIN_STATE/domain_states.json",
+        "path": "DOMAIN_STATE/domain_states.json",
         "key": "candidates.cue"
       },
       "pages": [
@@ -13293,7 +13293,7 @@
       "status": "live",
       "source": {
         "kind": "station",
-        "path": "00_NAMED/YEAR_REACTION/year_reactions.json",
+        "path": "YEAR_REACTION/year_reactions.json",
         "key": "candidates.name_zh"
       },
       "pages": [
@@ -13347,7 +13347,7 @@
       "status": "live",
       "source": {
         "kind": "station",
-        "path": "00_NAMED/EVENT_KIND/event_kinds.json",
+        "path": "EVENT_KIND/event_kinds.json",
         "key": "candidates.sign_zh"
       },
       "pages": [
@@ -13400,7 +13400,7 @@
       "status": "live",
       "source": {
         "kind": "station",
-        "path": "00_NAMED/HEXAGRAM/hexagrams.json",
+        "path": "HEXAGRAM/hexagrams.json",
         "key": "candidates.name_zh"
       },
       "pages": [
@@ -13496,7 +13496,7 @@
       "status": "live",
       "source": {
         "kind": "station",
-        "path": "00_NAMED/POLARITY/polarities.json",
+        "path": "POLARITY/polarities.json",
         "key": "candidates.energy_current"
       },
       "pages": [
@@ -13579,7 +13579,7 @@
       "status": "live",
       "source": {
         "kind": "station",
-        "path": "00_NAMED/BRANCH/branches.json",
+        "path": "BRANCH/branches.json",
         "key": "candidates.hour"
       },
       "pages": [

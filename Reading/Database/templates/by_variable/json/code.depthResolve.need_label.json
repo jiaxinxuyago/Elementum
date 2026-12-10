@@ -19,7 +19,7 @@
     "status": "live",
     "source": {
       "kind": "station",
-      "path": "00_NAMED/SHOWN/shown.json",
+      "path": "SHOWN/shown.json",
       "key": "candidates.need_label"
     },
     "flags": [

@@ -1,0 +1,79 @@
+{
+  "$template": "tpl_year · lived.worldname",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable tpl_year · lived.worldname: 1 of its 9 slots are empty and wait for a writer. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. A slot points at the place where its line lives today, or it is empty. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:c58abf69f99e21d2bb4f574761aba67094480c51186483af2ba88e8899d26156",
+  "seal_parts": "2cdc5425dc78feed0c822576baca5990494b8e2aeef802eef2261e5b82c0726e9904f8ccb39f17f1d0115a1b0957973f9036b136333a02ae2b6f285c86d78a66514396b61ea20c46a06f81d374d511c332b6fa9d7a3c203d6991490f3b0e5616f7e669bf5363e8a06360c37b59d897eee0c7aa226f133e528f903a9412ec5c5ae83bf87a66f3029ec48518ba19cc2e1e83724ca09eafc1ac30272c9eb7f79a9a7acece2f28993eb0e4494b06b6f70c7b075a876939bd4e694fdb786b00edb0b93f1b86661a9c2a2b18247fbd4d441beeb82f3d94",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "Write a line into \"value\" of a slot whose state is empty (1 here). Change nothing else. The tool keeps every value on its next run and the index counts it.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "tpl_year · lived.worldname",
+    "name": "Name of the world's sign, lived form",
+    "type": "text.vocab",
+    "status": "partial"
+  },
+  "axis": {
+    "id": "WORLD_YEAR",
+    "display": "WORLD_YEAR",
+    "name": "The years with a world hexagram",
+    "count": 9,
+    "folder": "Reading/Database/templates/by_axis/json/WORLD_YEAR/"
+  },
+  "forms": {
+    "count": 1,
+    "axis": null,
+    "names": []
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 9,
+    "units": 9,
+    "written": 1,
+    "to_write": 1,
+    "not_due_yet": 7,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04. to_write is the need of the member due next, 2026. The other 7 units missing are not due yet (owner Q36)."
+  },
+  "content_lives_today": {
+    "words": "The station file Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json, key candidates.units[\"lived.worldname.乙巳\"] and its family.",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_year.json",
+      "key": "candidates.units[\"lived.worldname.乙巳\"] and its family"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words.",
+    "empty": "Nothing is written yet. A writer puts the line in \"value\".",
+    "not_due": "Not due yet: the cell of a member that is not the one due next (owner Q36). Nothing is to write for it now. A value a writer puts in \"value\" is kept."
+  },
+  "slot_count": {
+    "slots": 9,
+    "pointer": 1,
+    "computed": 0,
+    "to_write": 1,
+    "unreachable": 0,
+    "not_due": 7
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"2024","member":"2024","state":"not_due","value":"","why":"Not due yet: the member due next is 2026 (owner Q36, the next sign only)."},
+    {"slot":"lived.worldname.乙巳","member":"2025","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.worldname.乙巳\"]"}},
+    {"slot":"2026","member":"2026","state":"empty","value":""},
+    {"slot":"2027","member":"2027","state":"not_due","value":"","why":"Not due yet: the member due next is 2026 (owner Q36, the next sign only)."},
+    {"slot":"2028","member":"2028","state":"not_due","value":"","why":"Not due yet: the member due next is 2026 (owner Q36, the next sign only)."},
+    {"slot":"2029","member":"2029","state":"not_due","value":"","why":"Not due yet: the member due next is 2026 (owner Q36, the next sign only)."},
+    {"slot":"2030","member":"2030","state":"not_due","value":"","why":"Not due yet: the member due next is 2026 (owner Q36, the next sign only)."},
+    {"slot":"2031","member":"2031","state":"not_due","value":"","why":"Not due yet: the member due next is 2026 (owner Q36, the next sign only)."},
+    {"slot":"2032","member":"2032","state":"not_due","value":"","why":"Not due yet: the member due next is 2026 (owner Q36, the next sign only)."}
+  ]
+}

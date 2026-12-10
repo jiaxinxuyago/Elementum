@@ -1,0 +1,71 @@
+{
+  "$template": "tpl_now_line · volume_clause",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable tpl_now_line · volume_clause, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:3bf66bb0a3b8744d901f847a9ba92539347cad83ba84ba2f6dfe4bb5c4b23ab2",
+  "seal_parts": "b635e5b0dc78feedacd520a8baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc65537419d71f4c5023042d06e8248ad1ead728226c43db02758b7eb0226d3f4e6cfc0bbfa06f81d374d511c332b6fa9d7a3c203d6991490f6f3f7fe9b3d5ca7c8cb0365667f9d43ee0c7aa2276d7497a45dcd05412ec5c5a2d97260c9face618c48518ba39de8287d5e165b0b7f79a9aebbf71b128993eb0b6f70c7b919c504e5c4d4eee76f9d7c05317dcc9d1f4a547",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "tpl_now_line · volume_clause",
+    "name": "Now line clause (the amount)",
+    "type": "text.reading",
+    "status": "live"
+  },
+  "axis": {
+    "id": "VOLUME",
+    "display": "VOLUME",
+    "name": "How much of an energy",
+    "count": 5,
+    "folder": "Reading/Database/templates/by_axis/json/VOLUME/"
+  },
+  "forms": {
+    "count": 1,
+    "axis": null,
+    "names": []
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 5,
+    "units": 5,
+    "written": 5,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
+  },
+  "content_lives_today": {
+    "words": "The station file Reading/Database/templates/by_axis/json/TEMPLATED/tpl_now_line.json, key candidates.volume_clause.",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_now_line.json",
+      "key": "candidates.volume_clause"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
+  },
+  "slot_count": {
+    "slots": 5,
+    "pointer": 5,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 0
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"volume_clause.absent","member":"absent","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_now_line.json","key":"candidates.volume_clause.absent"}},
+    {"slot":"volume_clause.thin","member":"thin","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_now_line.json","key":"candidates.volume_clause.thin"}},
+    {"slot":"volume_clause.present","member":"present","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_now_line.json","key":"candidates.volume_clause.present"}},
+    {"slot":"volume_clause.abundant","member":"abundant","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_now_line.json","key":"candidates.volume_clause.abundant"}},
+    {"slot":"volume_clause.dominant","member":"dominant","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_now_line.json","key":"candidates.volume_clause.dominant"}}
+  ]
+}

@@ -17,7 +17,7 @@
     "status": "live",
     "source": {
       "kind": "station",
-      "path": "00_NAMED/DOMAIN/domains.json",
+      "path": "DOMAIN/domains.json",
       "key": "candidates.name",
       "also": [
         "components/reading/domainsResolve.js:47 RULING (the eight names typed as keys: the ruling domains of each god, which give a seat its domains)",

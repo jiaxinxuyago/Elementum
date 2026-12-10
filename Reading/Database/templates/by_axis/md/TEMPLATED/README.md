@@ -269,7 +269,7 @@ Retired keys and fields of this class. Nothing is deleted: the content stays whe
 
 ## Other classes with content in this folder's files (116)
 
-The folder `TEMPLATED` also holds the unit families of the Almanac, Life Chapters, Stars, the Blueprint, Domains, the year and the first reading. Each family is keyed by its own axis, and most of those axes are new and have their card under `00_NEW_AXES`. One row a variable, by file.
+The folder `TEMPLATED` also holds the unit families of the Almanac, Life Chapters, Stars, the Blueprint, Domains, the year and the first reading. Each family is keyed by its own axis, and most of those axes are new and have their card in a folder of their own, named by the axis. One row a variable, by file.
 
 | File | Variable | Type | Axis and count | Units | Written | Missing | Status |
 |---|---|---|---|---|---|---|---|

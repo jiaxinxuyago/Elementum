@@ -1,0 +1,72 @@
+{
+  "$template": "code.BlueprintFigures.TIE_ZH",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable code.BlueprintFigures.TIE_ZH, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:3ab2af50ec3fd9db763678bc540eaa7b8b8668a38c7afad601fe22c64ff48c8a",
+  "seal_parts": "a3e21ae7dc78feed28ac41e1baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc7d07e052e09c48570957973fe8248ad1f72bdfa3f112f248a338c4d6fe549d1cb778c246a06f81d374d511c332b6fa9d7a3c203d6991490ffa52db1f95af02a5d2808a2067f9d43ee0c7aa2276d7497a18e7274112ec5c5a847d8dffd19d893dc48518ba76d0955f2284d0beb7f79a9aebbf71b128993eb0b6f70c7bd77fbe5ae0a99cb64db692bf3e9fb7e121add0f710051de3",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "code.BlueprintFigures.TIE_ZH",
+    "name": "Sign of a tie on the gates figure (合, 冲, 刑, 害)",
+    "type": "text.vocab",
+    "status": "live"
+  },
+  "axis": {
+    "id": "BOND",
+    "display": "BOND",
+    "name": "The bonds between branches",
+    "count": 6,
+    "folder": "Reading/Database/templates/by_axis/json/BOND/"
+  },
+  "forms": {
+    "count": 1,
+    "axis": null,
+    "names": []
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 6,
+    "units": 6,
+    "written": 6,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
+  },
+  "content_lives_today": {
+    "words": "The station file Reading/Database/templates/by_axis/json/BOND/bonds.json, key candidates.sign_zh.",
+    "source": {
+      "kind": "station",
+      "path": "BOND/bonds.json",
+      "key": "candidates.sign_zh"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
+  },
+  "slot_count": {
+    "slots": 6,
+    "pointer": 6,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 0
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"sign_zh.bind","member":"bind","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/BOND/bonds.json","key":"candidates.sign_zh.bind"}},
+    {"slot":"sign_zh.clash","member":"clash","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/BOND/bonds.json","key":"candidates.sign_zh.clash"}},
+    {"slot":"sign_zh.punish","member":"punish","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/BOND/bonds.json","key":"candidates.sign_zh.punish"}},
+    {"slot":"sign_zh.harm","member":"harm","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/BOND/bonds.json","key":"candidates.sign_zh.harm"}},
+    {"slot":"sign_zh.frame","member":"frame","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/BOND/bonds.json","key":"candidates.sign_zh.frame"}},
+    {"slot":"sign_zh.selfpunish","member":"selfpunish","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/BOND/bonds.json","key":"candidates.sign_zh.selfpunish"}}
+  ]
+}

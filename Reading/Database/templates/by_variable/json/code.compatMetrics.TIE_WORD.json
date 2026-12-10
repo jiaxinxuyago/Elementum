@@ -17,7 +17,7 @@
     "status": "live",
     "source": {
       "kind": "station",
-      "path": "00_NAMED/TIE/ties.json",
+      "path": "TIE/ties.json",
       "key": "candidates.tie"
     },
     "flags": [

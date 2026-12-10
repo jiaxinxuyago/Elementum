@@ -1,0 +1,80 @@
+{
+  "$template": "code.AlmanacViews.CODEX_NOTE",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable code.AlmanacViews.CODEX_NOTE, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:0f2369595b452f7b2498f2728ce810fb22458635a98e434bdd4efd45bec6cb8d",
+  "seal_parts": "442943c3dc78feed236e68ecbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc16070591fefec0690957973fe8248ad12d4e2994449285777a5c6535d9fecc86e8dd79db7aa1f326a06f81d374d511c332b6fa9d7a3c203d6991490f3efab8615a7b2f04c6e38d3467f9d43ee0c7aa22a93e8b11a51456f912ec5c5ac19a0d9ce7842e09c48518ba0d831b7bc75a08614b0144a1b7f79a9aebbf71b1ed7937beb6f70c7ba748b46cb2dc0c95f026ec1479f91b085c8a36adf4f7d75ad88201efd109b93c6499f1d2525a7448",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "code.AlmanacViews.CODEX_NOTE",
+    "name": "Topic line of the Codex door behind a reading",
+    "type": "text.vocab",
+    "status": "live"
+  },
+  "axis": {
+    "id": "CODEX_ENTRY",
+    "display": "CODEX_ENTRY",
+    "name": "The entries of the Codex",
+    "count": 8,
+    "folder": "Reading/Database/templates/by_axis/json/CODEX_ENTRY/"
+  },
+  "members_beside_axis": {
+    "door": "The words of the Codex door itself: its label and the note of a door whose entry has no note. The same for every entry."
+  },
+  "forms": {
+    "count": 1,
+    "axis": null,
+    "names": []
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 8,
+    "units": 7,
+    "written": 7,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04. Why units are not the plain product: Units 7: five of the eight Codex entries are named on an Almanac page (three can show on a day, two on a month, one on the year, one on the day condition page), and the two words of the door itself, which no entry keys (door.label, door.fallback). Written for 3 of 8 members. Left out: three entries no Almanac page names. Five are named here. 2 of the lines sit on a member beside the axis (door): no member of CODEX_ENTRY keys them. The map names each and why (members_beside_axis). 3 cells hold no line by design. The map names them."
+  },
+  "content_lives_today": {
+    "words": "The station file Reading/Database/templates/by_axis/json/CODEX_ENTRY/codex.json, key candidates.almanac_note.",
+    "source": {
+      "kind": "station",
+      "path": "CODEX_ENTRY/codex.json",
+      "key": "candidates.almanac_note"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words.",
+    "unreachable": "No line is due here: the cell cannot occur, or no reader reaches it. \"cells\" says how many cells one row stands for."
+  },
+  "slot_count": {
+    "slots": 10,
+    "pointer": 7,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 3
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"What is BaZi? · no line","member":"What is BaZi?","state":"unreachable","cells":1,"why":"Not written for this member. Left out: three entries no Almanac page names. Five are named here."},
+    {"slot":"Day Master · no line","member":"Day Master","state":"unreachable","cells":1,"why":"Not written for this member. Left out: three entries no Almanac page names. Five are named here."},
+    {"slot":"almanac_note[\"The Five Elements\"]","member":"The Five Elements","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/CODEX_ENTRY/codex.json","key":"candidates.almanac_note[\"The Five Elements\"]"}},
+    {"slot":"almanac_note[\"The Council\"]","member":"The Council","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/CODEX_ENTRY/codex.json","key":"candidates.almanac_note[\"The Council\"]"}},
+    {"slot":"almanac_note[\"Life Chapters\"]","member":"Life Chapters","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/CODEX_ENTRY/codex.json","key":"candidates.almanac_note[\"Life Chapters\"]"}},
+    {"slot":"almanac_note[\"Clashes & Combinations\"]","member":"Clashes & Combinations","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/CODEX_ENTRY/codex.json","key":"candidates.almanac_note[\"Clashes & Combinations\"]"}},
+    {"slot":"almanac_note[\"Void & Empty Branch\"]","member":"Void & Empty Branch","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/CODEX_ENTRY/codex.json","key":"candidates.almanac_note[\"Void & Empty Branch\"]"}},
+    {"slot":"Yin / Yang Polarity · no line","member":"Yin / Yang Polarity","state":"unreachable","cells":1,"why":"Not written for this member. Left out: three entries no Almanac page names. Five are named here."},
+    {"slot":"almanac_note.door.label","member":"door","form":"label","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/CODEX_ENTRY/codex.json","key":"candidates.almanac_note.door.label"}},
+    {"slot":"almanac_note.door.fallback","member":"door","form":"fallback","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/CODEX_ENTRY/codex.json","key":"candidates.almanac_note.door.fallback"}}
+  ]
+}

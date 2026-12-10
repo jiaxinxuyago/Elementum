@@ -18,12 +18,12 @@
     "waits_behind": "DOMAINS_V2 (JourneyStage.jsx): the older domains hub and its life line draw these words, and the switch is off on both sites",
     "source": {
       "kind": "station",
-      "path": "00_NAMED/GATE/gates.json",
+      "path": "GATE/gates.json",
       "key": "candidates.life_key"
     },
     "flags": [],
     "flag_note": {},
-    "notes": "B26 G5 (9 December 2026), the J list: found by the S batches as words the map never counted. Read from the code by script (work/29/G5/scripts/jwords.mjs), never retyped: 4 units, one a gate, in 00_NAMED/GATE/gates.json candidates.life_key, in gate order. DomainsViews.jsx reads them from the dev part.",
+    "notes": "B26 G5 (9 December 2026), the J list: found by the S batches as words the map never counted. Read from the code by script (work/29/G5/scripts/jwords.mjs), never retyped: 4 units, one a gate, in GATE/gates.json candidates.life_key, in gate order. DomainsViews.jsx reads them from the dev part.",
     "pages": [],
     "new_since_beta1": true
   },

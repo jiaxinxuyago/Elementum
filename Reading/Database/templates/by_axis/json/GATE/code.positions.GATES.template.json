@@ -1,0 +1,120 @@
+{
+  "$template": "code.positions.GATES",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable code.positions.GATES, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:0c04fb6db0cb77660ef1c8e39f6d50241b05f7af9ab21f78a41780c4ddfee6c2",
+  "seal_parts": "61db1073dc78feed7324442fbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc1541a7edbe8361fa0957973fe8248ad1326548e86e0659e772abba32c4685b8b23dbd672bec3da199e8961ced5a3cbd74232d87d91a13ed0998c8e7dc24f3715ab1d0bb5c10c3923eb690060c76fc1a70eac9c7c7a3c203d6991490f2af3b9b4bb4cca3f5482dc7f67f9d43ee0c7aa2276d7497a4390437e12ec5c5a597600797139995d814555c9c48518bab260cc2a5885d5a2b7f79a9aebbf71b128993eb0b6f70c7b4d2a2503d84a7365075f170af7ed8ec4e5133c6beeb44076cb296812258071a7ce2342c03455acbfa3e0f591d84dcfe5f4e7923eec2e4d80198d8206db4f6bb8aec47c2dc99fddb0ac2118f6498c835a90f4c7ac95f9ff694ecae5a636f344470930aaefe4dd8619de35c6a6cb589b5ca9f7e531c7075181dc96d466e58d510200dfd2231228b855cbb44f3a16e98cbede767e9e1a9c8f9064cf0499bf97c61a",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "code.positions.GATES",
+    "name": "Words of a gate: its name, the name of its chapter, its part of life and its ages, in every spelling the app prints",
+    "type": "text.vocab",
+    "status": "live"
+  },
+  "axis": {
+    "id": "GATE",
+    "display": "GATE",
+    "name": "The four gates (life chapters)",
+    "count": 4,
+    "folder": "Reading/Database/templates/by_axis/json/GATE/"
+  },
+  "forms": {
+    "count": 10,
+    "axis": "PART",
+    "names": [
+      "part 1",
+      "part 2",
+      "part 3",
+      "part 4",
+      "part 5",
+      "part 6",
+      "part 7",
+      "part 8",
+      "part 9",
+      "part 10"
+    ]
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 40,
+    "units": 40,
+    "written": 40,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
+  },
+  "content_lives_today": {
+    "words": "The station file Reading/Database/templates/by_axis/json/GATE/gates.json, key candidates.gate.",
+    "source": {
+      "kind": "station",
+      "path": "GATE/gates.json",
+      "key": "candidates.gate",
+      "also": [
+        "engine/depth/chartDepth.js:25 GATE_OF (name, the same four words)"
+      ]
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
+  },
+  "slot_count": {
+    "slots": 40,
+    "pointer": 40,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 0
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"gate.year.name","member":"year","form":"name","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GATE/gates.json","key":"candidates.gate.year.name"}},
+    {"slot":"gate.year.chapter","member":"year","form":"chapter","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GATE/gates.json","key":"candidates.gate.year.chapter"}},
+    {"slot":"gate.year.chapter_short","member":"year","form":"chapter_short","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GATE/gates.json","key":"candidates.gate.year.chapter_short"}},
+    {"slot":"gate.year.chapter_word","member":"year","form":"chapter_word","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GATE/gates.json","key":"candidates.gate.year.chapter_word"}},
+    {"slot":"gate.year.life","member":"year","form":"life","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GATE/gates.json","key":"candidates.gate.year.life"}},
+    {"slot":"gate.year.life_draft","member":"year","form":"life_draft","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GATE/gates.json","key":"candidates.gate.year.life_draft"}},
+    {"slot":"gate.year.age_span","member":"year","form":"age_span","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GATE/gates.json","key":"candidates.gate.year.age_span"}},
+    {"slot":"gate.year.age_span_dash","member":"year","form":"age_span_dash","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GATE/gates.json","key":"candidates.gate.year.age_span_dash"}},
+    {"slot":"gate.year.age_span_worded","member":"year","form":"age_span_worded","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GATE/gates.json","key":"candidates.gate.year.age_span_worded"}},
+    {"slot":"gate.year.age_span_head","member":"year","form":"age_span_head","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GATE/gates.json","key":"candidates.gate.year.age_span_head"}},
+    {"slot":"gate.month.name","member":"month","form":"name","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GATE/gates.json","key":"candidates.gate.month.name"}},
+    {"slot":"gate.month.chapter","member":"month","form":"chapter","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GATE/gates.json","key":"candidates.gate.month.chapter"}},
+    {"slot":"gate.month.chapter_short","member":"month","form":"chapter_short","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GATE/gates.json","key":"candidates.gate.month.chapter_short"}},
+    {"slot":"gate.month.chapter_word","member":"month","form":"chapter_word","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GATE/gates.json","key":"candidates.gate.month.chapter_word"}},
+    {"slot":"gate.month.life","member":"month","form":"life","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GATE/gates.json","key":"candidates.gate.month.life"}},
+    {"slot":"gate.month.life_draft","member":"month","form":"life_draft","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GATE/gates.json","key":"candidates.gate.month.life_draft"}},
+    {"slot":"gate.month.age_span","member":"month","form":"age_span","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GATE/gates.json","key":"candidates.gate.month.age_span"}},
+    {"slot":"gate.month.age_span_dash","member":"month","form":"age_span_dash","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GATE/gates.json","key":"candidates.gate.month.age_span_dash"}},
+    {"slot":"gate.month.age_span_worded","member":"month","form":"age_span_worded","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GATE/gates.json","key":"candidates.gate.month.age_span_worded"}},
+    {"slot":"gate.month.age_span_head","member":"month","form":"age_span_head","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GATE/gates.json","key":"candidates.gate.month.age_span_head"}},
+    {"slot":"gate.day.name","member":"day","form":"name","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GATE/gates.json","key":"candidates.gate.day.name"}},
+    {"slot":"gate.day.chapter","member":"day","form":"chapter","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GATE/gates.json","key":"candidates.gate.day.chapter"}},
+    {"slot":"gate.day.chapter_short","member":"day","form":"chapter_short","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GATE/gates.json","key":"candidates.gate.day.chapter_short"}},
+    {"slot":"gate.day.chapter_word","member":"day","form":"chapter_word","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GATE/gates.json","key":"candidates.gate.day.chapter_word"}},
+    {"slot":"gate.day.life","member":"day","form":"life","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GATE/gates.json","key":"candidates.gate.day.life"}},
+    {"slot":"gate.day.life_draft","member":"day","form":"life_draft","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GATE/gates.json","key":"candidates.gate.day.life_draft"}},
+    {"slot":"gate.day.age_span","member":"day","form":"age_span","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GATE/gates.json","key":"candidates.gate.day.age_span"}},
+    {"slot":"gate.day.age_span_dash","member":"day","form":"age_span_dash","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GATE/gates.json","key":"candidates.gate.day.age_span_dash"}},
+    {"slot":"gate.day.age_span_worded","member":"day","form":"age_span_worded","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GATE/gates.json","key":"candidates.gate.day.age_span_worded"}},
+    {"slot":"gate.day.age_span_head","member":"day","form":"age_span_head","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GATE/gates.json","key":"candidates.gate.day.age_span_head"}},
+    {"slot":"gate.hour.name","member":"hour","form":"name","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GATE/gates.json","key":"candidates.gate.hour.name"}},
+    {"slot":"gate.hour.chapter","member":"hour","form":"chapter","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GATE/gates.json","key":"candidates.gate.hour.chapter"}},
+    {"slot":"gate.hour.chapter_short","member":"hour","form":"chapter_short","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GATE/gates.json","key":"candidates.gate.hour.chapter_short"}},
+    {"slot":"gate.hour.chapter_word","member":"hour","form":"chapter_word","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GATE/gates.json","key":"candidates.gate.hour.chapter_word"}},
+    {"slot":"gate.hour.life","member":"hour","form":"life","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GATE/gates.json","key":"candidates.gate.hour.life"}},
+    {"slot":"gate.hour.life_draft","member":"hour","form":"life_draft","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GATE/gates.json","key":"candidates.gate.hour.life_draft"}},
+    {"slot":"gate.hour.age_span","member":"hour","form":"age_span","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GATE/gates.json","key":"candidates.gate.hour.age_span"}},
+    {"slot":"gate.hour.age_span_dash","member":"hour","form":"age_span_dash","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GATE/gates.json","key":"candidates.gate.hour.age_span_dash"}},
+    {"slot":"gate.hour.age_span_worded","member":"hour","form":"age_span_worded","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GATE/gates.json","key":"candidates.gate.hour.age_span_worded"}},
+    {"slot":"gate.hour.age_span_head","member":"hour","form":"age_span_head","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GATE/gates.json","key":"candidates.gate.hour.age_span_head"}}
+  ]
+}

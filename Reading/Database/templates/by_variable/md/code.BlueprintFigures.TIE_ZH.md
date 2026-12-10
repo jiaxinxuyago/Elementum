@@ -19,7 +19,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Written | 6 |
 | Missing | 0 |
 | Status | live |
-| Lives today | station: `00_NAMED/BOND/bonds.json`, key `sign_zh` |
+| Lives today | station: `BOND/bonds.json`, key `sign_zh` |
 | New since the Beta 1 design | yes: the old map did not hold it |
 | Flags | none |
 | Notes | Six kinds, four signs. B26 S7 (8 December 2026): the words moved into the station file beside the card of BOND (owner Q34), read from the code by script, never retyped. Forms 1, units 6 (the map counted forms 1, units 4): each spelling the code types is a unit of its own. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/journey/BlueprintFigures.jsx, TIE_ZH. B26 G5 (9 December 2026): the screens of J1 and J2 read these words from the content file (the last code places left source.also), so the lock came off. |

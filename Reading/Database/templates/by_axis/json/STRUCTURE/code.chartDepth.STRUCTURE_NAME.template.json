@@ -1,0 +1,91 @@
+{
+  "$template": "code.chartDepth.STRUCTURE_NAME",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable code.chartDepth.STRUCTURE_NAME, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:6903f74f61dedb886128273e8ba5088ad73a025dc183b78a81b6338f8663dd7f",
+  "seal_parts": "e9a00812dc78feed9c6cbd1fbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccb1c14553e813e0c40957973fe8248ad13a3dd3b66e7adf9a845b01f7867716d79a0346d0d2ca98509e8961ced5a3cbd74232d87d7a3c203d6991490f4703900a9cfa00cf887da1c667f9d43ee0c7aa2276d7497a70d1c13112ec5c5a13b85ed0f0f8c640c48518ba64b6237151cb5aabb7f79a9aebbf71b128993eb0b6f70c7b244769315a00827a609051a71ee7c42089eea7f3e121040fe9b898963d663edfe7d85c0ff2ee8fa4e0cd00e0f95f853020eebb15b1f96f8e8c7585788b24c9944443a314f2382d2acdd20889e334a11b2c77903032557fe1",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "code.chartDepth.STRUCTURE_NAME",
+    "name": "Name of a structure (Chinese and English)",
+    "type": "text.vocab",
+    "status": "live"
+  },
+  "axis": {
+    "id": "STRUCTURE",
+    "display": "STRUCTURE",
+    "name": "The eleven structures",
+    "count": 11,
+    "folder": "Reading/Database/templates/by_axis/json/STRUCTURE/"
+  },
+  "forms": {
+    "count": 2,
+    "axis": "PART",
+    "names": [
+      "part 1",
+      "part 2"
+    ]
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 22,
+    "units": 22,
+    "written": 22,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
+  },
+  "content_lives_today": {
+    "words": "The station file Reading/Database/templates/by_axis/json/STRUCTURE/structures.json, key candidates.name.",
+    "source": {
+      "kind": "station",
+      "path": "STRUCTURE/structures.json",
+      "key": "candidates.name"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
+  },
+  "slot_count": {
+    "slots": 22,
+    "pointer": 22,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 0
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"name[\"正官\"].zh","member":"正官","form":"zh","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STRUCTURE/structures.json","key":"candidates.name[\"正官\"].zh"}},
+    {"slot":"name[\"正官\"].en","member":"正官","form":"en","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STRUCTURE/structures.json","key":"candidates.name[\"正官\"].en"}},
+    {"slot":"name[\"七杀\"].zh","member":"七杀","form":"zh","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STRUCTURE/structures.json","key":"candidates.name[\"七杀\"].zh"}},
+    {"slot":"name[\"七杀\"].en","member":"七杀","form":"en","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STRUCTURE/structures.json","key":"candidates.name[\"七杀\"].en"}},
+    {"slot":"name[\"正财\"].zh","member":"正财","form":"zh","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STRUCTURE/structures.json","key":"candidates.name[\"正财\"].zh"}},
+    {"slot":"name[\"正财\"].en","member":"正财","form":"en","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STRUCTURE/structures.json","key":"candidates.name[\"正财\"].en"}},
+    {"slot":"name[\"偏财\"].zh","member":"偏财","form":"zh","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STRUCTURE/structures.json","key":"candidates.name[\"偏财\"].zh"}},
+    {"slot":"name[\"偏财\"].en","member":"偏财","form":"en","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STRUCTURE/structures.json","key":"candidates.name[\"偏财\"].en"}},
+    {"slot":"name[\"正印\"].zh","member":"正印","form":"zh","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STRUCTURE/structures.json","key":"candidates.name[\"正印\"].zh"}},
+    {"slot":"name[\"正印\"].en","member":"正印","form":"en","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STRUCTURE/structures.json","key":"candidates.name[\"正印\"].en"}},
+    {"slot":"name[\"偏印\"].zh","member":"偏印","form":"zh","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STRUCTURE/structures.json","key":"candidates.name[\"偏印\"].zh"}},
+    {"slot":"name[\"偏印\"].en","member":"偏印","form":"en","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STRUCTURE/structures.json","key":"candidates.name[\"偏印\"].en"}},
+    {"slot":"name[\"食神\"].zh","member":"食神","form":"zh","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STRUCTURE/structures.json","key":"candidates.name[\"食神\"].zh"}},
+    {"slot":"name[\"食神\"].en","member":"食神","form":"en","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STRUCTURE/structures.json","key":"candidates.name[\"食神\"].en"}},
+    {"slot":"name[\"伤官\"].zh","member":"伤官","form":"zh","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STRUCTURE/structures.json","key":"candidates.name[\"伤官\"].zh"}},
+    {"slot":"name[\"伤官\"].en","member":"伤官","form":"en","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STRUCTURE/structures.json","key":"candidates.name[\"伤官\"].en"}},
+    {"slot":"name[\"建禄\"].zh","member":"建禄","form":"zh","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STRUCTURE/structures.json","key":"candidates.name[\"建禄\"].zh"}},
+    {"slot":"name[\"建禄\"].en","member":"建禄","form":"en","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STRUCTURE/structures.json","key":"candidates.name[\"建禄\"].en"}},
+    {"slot":"name[\"月刃\"].zh","member":"月刃","form":"zh","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STRUCTURE/structures.json","key":"candidates.name[\"月刃\"].zh"}},
+    {"slot":"name[\"月刃\"].en","member":"月刃","form":"en","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STRUCTURE/structures.json","key":"candidates.name[\"月刃\"].en"}},
+    {"slot":"name[\"月劫\"].zh","member":"月劫","form":"zh","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STRUCTURE/structures.json","key":"candidates.name[\"月劫\"].zh"}},
+    {"slot":"name[\"月劫\"].en","member":"月劫","form":"en","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STRUCTURE/structures.json","key":"candidates.name[\"月劫\"].en"}}
+  ]
+}

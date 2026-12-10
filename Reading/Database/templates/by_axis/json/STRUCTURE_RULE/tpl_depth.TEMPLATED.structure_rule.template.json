@@ -1,0 +1,75 @@
+{
+  "$template": "tpl_depth · TEMPLATED · structure_rule",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable tpl_depth · TEMPLATED · structure_rule, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:b511b34504df3d4c535c99857c723f1149949a67b9042c903ec910a918d6c8c2",
+  "seal_parts": "ca3abf6fdc78feed120de9bcbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc3a5c53d253e9e1774adc7ed6e8248ad182c95988782c70549f226dd8514396b61469bc67a06f81d374d511c332b6fa9d7a3c203d6991490f3b0e5616f7e669bfaef569a267f9d43ee0c7aa2276d7497a5b06ded112ec5c5a2a8055e0002faf59c48518ba9eafc1ac740105ecb7f79a9aebbf71b128993eb0b6f70c7bb2badd9e67c282954e2dd1efc2de2b282c6ef2b33bc8b2b748de989bf256f37bc39228a1",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "tpl_depth · TEMPLATED · structure_rule",
+    "name": "Why this structure (the rule that named it)",
+    "type": "text.template",
+    "status": "live"
+  },
+  "axis": {
+    "id": "STRUCTURE_RULE",
+    "display": "STRUCTURE_RULE",
+    "name": "The rule that named the structure",
+    "count": 9,
+    "folder": "Reading/Database/templates/by_axis/json/STRUCTURE_RULE/"
+  },
+  "forms": {
+    "count": 1,
+    "axis": null,
+    "names": []
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 9,
+    "units": 9,
+    "written": 9,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
+  },
+  "content_lives_today": {
+    "words": "The station file Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json, key candidates.units[\"TEMPLATED tpl_depth · structure_rule.jie\"] and its family.",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_depth.json",
+      "key": "candidates.units[\"TEMPLATED tpl_depth · structure_rule.jie\"] and its family"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
+  },
+  "slot_count": {
+    "slots": 9,
+    "pointer": 9,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 0
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"TEMPLATED tpl_depth · structure_rule.jie","member":"jie","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"TEMPLATED tpl_depth · structure_rule.jie\"]"}},
+    {"slot":"TEMPLATED tpl_depth · structure_rule.lu","member":"lu","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"TEMPLATED tpl_depth · structure_rule.lu\"]"}},
+    {"slot":"TEMPLATED tpl_depth · structure_rule.main","member":"main","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"TEMPLATED tpl_depth · structure_rule.main\"]"}},
+    {"slot":"TEMPLATED tpl_depth · structure_rule.middle","member":"middle","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"TEMPLATED tpl_depth · structure_rule.middle\"]"}},
+    {"slot":"TEMPLATED tpl_depth · structure_rule.none","member":"none","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"TEMPLATED tpl_depth · structure_rule.none\"]"}},
+    {"slot":"TEMPLATED tpl_depth · structure_rule.own","member":"own","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"TEMPLATED tpl_depth · structure_rule.own\"]"}},
+    {"slot":"TEMPLATED tpl_depth · structure_rule.passed","member":"passed","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"TEMPLATED tpl_depth · structure_rule.passed\"]"}},
+    {"slot":"TEMPLATED tpl_depth · structure_rule.ren","member":"ren","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"TEMPLATED tpl_depth · structure_rule.ren\"]"}},
+    {"slot":"TEMPLATED tpl_depth · structure_rule.residual","member":"residual","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"TEMPLATED tpl_depth · structure_rule.residual\"]"}}
+  ]
+}

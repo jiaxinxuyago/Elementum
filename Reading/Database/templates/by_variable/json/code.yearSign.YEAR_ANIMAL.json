@@ -18,7 +18,7 @@
     "status": "live",
     "source": {
       "kind": "station",
-      "path": "00_NAMED/ANIMAL/animals.json",
+      "path": "ANIMAL/animals.json",
       "key": "candidates.name"
     },
     "flags": [

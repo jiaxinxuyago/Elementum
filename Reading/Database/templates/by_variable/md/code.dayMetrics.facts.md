@@ -19,7 +19,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Written | 34 |
 | Missing | 0 |
 | Status | live |
-| Lives today | station: `00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/day_measures.json`, key `facts` |
+| Lives today | station: `DAY_MEASURE/day_measures.json`, key `facts` |
 | New since the Beta 1 design | yes: the old map did not hold it |
 | Flags | `NEW_AXIS`: DAY_MEASURE: No folder in the station and no name in REA_01. To write: 1 of its 5 variables wait for content a ruling asks for (CBR-1 A).<br>`SPECIAL_FAMILY`: DAY_MEASURE: A measure of a day against the chart, not a standing class of the chart. |
 | Notes | Units 142: the audit of 2026-12-03 counted 142 distinct sentences over 2,000 days. Sentence frames filled from the day and the chart. Not recounted here. B26 S6 (8 December 2026): the words moved into the station file beside the card of DAY_MEASURE (owner Q34), read from the code by script, never retyped. Forms 8 (PART), units 34, see units_reason. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: engine/dayMetrics.js, dayMetrics · bars[].facts. B26 G4 (9 December 2026): engine/dayMetrics.js reads it from the content file through the door of the dev only part (readingContentDev.js), inside dayMetrics() only: its one reader in the app is the day page of the design pass (AlmanacDayB1.jsx), which the live build drops, so the live build holds neither the call nor the part. The engine keeps which frames a day shows, their order and their fill-ins. No code copy is left, so the lock is off. |

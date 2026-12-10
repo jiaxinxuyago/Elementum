@@ -1,0 +1,125 @@
+{
+  "$template": "code.compatMetrics.facts",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable code.compatMetrics.facts, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:5c0bb93c1ccaa040cd25c64ba3b9e31e74b4dd3ed5b2f775dbaa8fc592dc5ef6",
+  "seal_parts": "94bd62cddc78feed9370b043baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccaa1a030e71e55d834adc7ed6e8248ad14fc19c9f9362cee84a82ccb282a17ee01fa2378c47c6aeea9e8961ced5a3cbd74232d87d91a13ed0998c8e7dc24f3715ab1d0bb5c10c3923eb6900607a3c203d6991490f73f23570d80d104095bd692167f9d43ee0c7aa228301a907146c3e0612ec5c5a54753c25d249f0d5c48518ba0d831b7b49dca37d387eff9db7f79a9aebbf71b1ae12bbd0b6f70c7b85bde4f2d56467dd8d0ae5512aeeff4b7e40a1ee6d97237d17c06bcd49435c499453d79d4dc293074383e90b3022c76bafd57887d7a99e27d86756620551d8da8cd4f7c430ea361510ac7e3dee5ad13db728f63805716fb7321b95e956f665c9109372b3f9aa2fc92224fb3a967a5fdf4978a3ccd9afaf7fd874601a52385a3415438f6eee5f5da0aa1103cd7e1277a6dd7534f7d6720412bbe18cd0934f285db1c8161a8a0f6293ea09da6a71434e430dca4aa76e18e3d191513720afbf47a5ca69fef6",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "code.compatMetrics.facts",
+    "name": "The facts behind a pair measure",
+    "type": "text.template",
+    "status": "live"
+  },
+  "axis": {
+    "id": "PAIR_MEASURE",
+    "display": "PAIR_MEASURE",
+    "name": "The seven pair measures",
+    "count": 7,
+    "folder": "Reading/Database/templates/by_axis/json/PAIR_MEASURE/"
+  },
+  "forms": {
+    "count": 8,
+    "axis": "PART",
+    "names": [
+      "part 1",
+      "part 2",
+      "part 3",
+      "part 4",
+      "part 5",
+      "part 6",
+      "part 7",
+      "part 8"
+    ]
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 56,
+    "units": 43,
+    "written": 43,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04. Why units are not the plain product: 43: 35 frames of 56 cells (the station holds the sentence frames with their fill-ins, not the 53 sentences the audit of 2026-12-03 counted over 1,797 pairs: Chemistry 5, Comfort 5, Trust 4, Growth 5, Lasting 8, Who gives 3, Who leads 5), and the 8 number words of the lasting frames (number.1 to 4, seats.1 to 4)."
+  },
+  "content_lives_today": {
+    "words": "The station file Reading/Database/templates/by_axis/json/PAIR_MEASURE/pair_measures.json, key candidates.facts.",
+    "source": {
+      "kind": "station",
+      "path": "PAIR_MEASURE/pair_measures.json",
+      "key": "candidates.facts"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words.",
+    "unreachable": "No line is due here: the cell cannot occur, or no reader reaches it. \"cells\" says how many cells one row stands for."
+  },
+  "slot_count": {
+    "slots": 64,
+    "pointer": 43,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 21
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"facts.chemistry.stems_pair","member":"chemistry","form":"stems_pair","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/PAIR_MEASURE/pair_measures.json","key":"candidates.facts.chemistry.stems_pair"}},
+    {"slot":"facts.chemistry.element_checks","member":"chemistry","form":"element_checks","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/PAIR_MEASURE/pair_measures.json","key":"candidates.facts.chemistry.element_checks"}},
+    {"slot":"facts.chemistry.polarity_opposite","member":"chemistry","form":"polarity_opposite","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/PAIR_MEASURE/pair_measures.json","key":"candidates.facts.chemistry.polarity_opposite"}},
+    {"slot":"facts.chemistry.peach","member":"chemistry","form":"peach","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/PAIR_MEASURE/pair_measures.json","key":"candidates.facts.chemistry.peach"}},
+    {"slot":"facts.chemistry.same_sign","member":"chemistry","form":"same_sign","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/PAIR_MEASURE/pair_measures.json","key":"candidates.facts.chemistry.same_sign"}},
+    {"slot":"chemistry · no line","member":"chemistry","state":"unreachable","cells":3,"why":"43: 35 frames of 56 cells (the station holds the sentence frames with their fill-ins, not the 53 sentences the audit of 2026-12-03 counted over 1,797 pairs: Chemistry 5, Comfort 5, Trust 4, Growth 5, Lasting 8, Who gives 3, Who leads 5), and the 8 number words of the lasting frames (number.1 to 4, seats.1 to 4)."},
+    {"slot":"facts.comfort.same_element","member":"comfort","form":"same_element","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/PAIR_MEASURE/pair_measures.json","key":"candidates.facts.comfort.same_element"}},
+    {"slot":"facts.comfort.element_feeds","member":"comfort","form":"element_feeds","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/PAIR_MEASURE/pair_measures.json","key":"candidates.facts.comfort.element_feeds"}},
+    {"slot":"facts.comfort.element_checks","member":"comfort","form":"element_checks","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/PAIR_MEASURE/pair_measures.json","key":"candidates.facts.comfort.element_checks"}},
+    {"slot":"facts.comfort.tie_year","member":"comfort","form":"tie_year","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/PAIR_MEASURE/pair_measures.json","key":"candidates.facts.comfort.tie_year"}},
+    {"slot":"facts.comfort.same_polarity","member":"comfort","form":"same_polarity","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/PAIR_MEASURE/pair_measures.json","key":"candidates.facts.comfort.same_polarity"}},
+    {"slot":"comfort · no line","member":"comfort","state":"unreachable","cells":3,"why":"43: 35 frames of 56 cells (the station holds the sentence frames with their fill-ins, not the 53 sentences the audit of 2026-12-03 counted over 1,797 pairs: Chemistry 5, Comfort 5, Trust 4, Growth 5, Lasting 8, Who gives 3, Who leads 5), and the 8 number words of the lasting frames (number.1 to 4, seats.1 to 4)."},
+    {"slot":"facts.trust.tie_day","member":"trust","form":"tie_day","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/PAIR_MEASURE/pair_measures.json","key":"candidates.facts.trust.tie_day"}},
+    {"slot":"facts.trust.day_alone","member":"trust","form":"day_alone","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/PAIR_MEASURE/pair_measures.json","key":"candidates.facts.trust.day_alone"}},
+    {"slot":"facts.trust.stems_pair","member":"trust","form":"stems_pair","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/PAIR_MEASURE/pair_measures.json","key":"candidates.facts.trust.stems_pair"}},
+    {"slot":"facts.trust.carries","member":"trust","form":"carries","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/PAIR_MEASURE/pair_measures.json","key":"candidates.facts.trust.carries"}},
+    {"slot":"trust · no line","member":"trust","state":"unreachable","cells":4,"why":"43: 35 frames of 56 cells (the station holds the sentence frames with their fill-ins, not the 53 sentences the audit of 2026-12-03 counted over 1,797 pairs: Chemistry 5, Comfort 5, Trust 4, Growth 5, Lasting 8, Who gives 3, Who leads 5), and the 8 number words of the lasting frames (number.1 to 4, seats.1 to 4)."},
+    {"slot":"facts.growth.carries","member":"growth","form":"carries","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/PAIR_MEASURE/pair_measures.json","key":"candidates.facts.growth.carries"}},
+    {"slot":"facts.growth.carries_some","member":"growth","form":"carries_some","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/PAIR_MEASURE/pair_measures.json","key":"candidates.facts.growth.carries_some"}},
+    {"slot":"facts.growth.carries_little","member":"growth","form":"carries_little","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/PAIR_MEASURE/pair_measures.json","key":"candidates.facts.growth.carries_little"}},
+    {"slot":"facts.growth.tie_month","member":"growth","form":"tie_month","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/PAIR_MEASURE/pair_measures.json","key":"candidates.facts.growth.tie_month"}},
+    {"slot":"facts.growth.element_feeds","member":"growth","form":"element_feeds","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/PAIR_MEASURE/pair_measures.json","key":"candidates.facts.growth.element_feeds"}},
+    {"slot":"growth · no line","member":"growth","state":"unreachable","cells":3,"why":"43: 35 frames of 56 cells (the station holds the sentence frames with their fill-ins, not the 53 sentences the audit of 2026-12-03 counted over 1,797 pairs: Chemistry 5, Comfort 5, Trust 4, Growth 5, Lasting 8, Who gives 3, Who leads 5), and the 8 number words of the lasting frames (number.1 to 4, seats.1 to 4)."},
+    {"slot":"facts.lasting.joins_one","member":"lasting","form":"joins_one","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/PAIR_MEASURE/pair_measures.json","key":"candidates.facts.lasting.joins_one"}},
+    {"slot":"facts.lasting.joins_many","member":"lasting","form":"joins_many","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/PAIR_MEASURE/pair_measures.json","key":"candidates.facts.lasting.joins_many"}},
+    {"slot":"facts.lasting.clashes_one","member":"lasting","form":"clashes_one","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/PAIR_MEASURE/pair_measures.json","key":"candidates.facts.lasting.clashes_one"}},
+    {"slot":"facts.lasting.clashes_many","member":"lasting","form":"clashes_many","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/PAIR_MEASURE/pair_measures.json","key":"candidates.facts.lasting.clashes_many"}},
+    {"slot":"facts.lasting.seats_alone","member":"lasting","form":"seats_alone","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/PAIR_MEASURE/pair_measures.json","key":"candidates.facts.lasting.seats_alone"}},
+    {"slot":"facts.lasting.more_even_both","member":"lasting","form":"more_even_both","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/PAIR_MEASURE/pair_measures.json","key":"candidates.facts.lasting.more_even_both"}},
+    {"slot":"facts.lasting.more_even_one","member":"lasting","form":"more_even_one","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/PAIR_MEASURE/pair_measures.json","key":"candidates.facts.lasting.more_even_one"}},
+    {"slot":"facts.lasting.lean_same","member":"lasting","form":"lean_same","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/PAIR_MEASURE/pair_measures.json","key":"candidates.facts.lasting.lean_same"}},
+    {"slot":"facts.lasting.number[0]","member":"lasting","form":"number.1","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/PAIR_MEASURE/pair_measures.json","key":"candidates.facts.lasting.number[0]"}},
+    {"slot":"facts.lasting.number[1]","member":"lasting","form":"number.2","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/PAIR_MEASURE/pair_measures.json","key":"candidates.facts.lasting.number[1]"}},
+    {"slot":"facts.lasting.number[2]","member":"lasting","form":"number.3","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/PAIR_MEASURE/pair_measures.json","key":"candidates.facts.lasting.number[2]"}},
+    {"slot":"facts.lasting.number[3]","member":"lasting","form":"number.4","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/PAIR_MEASURE/pair_measures.json","key":"candidates.facts.lasting.number[3]"}},
+    {"slot":"facts.lasting.seats[0]","member":"lasting","form":"seats.1","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/PAIR_MEASURE/pair_measures.json","key":"candidates.facts.lasting.seats[0]"}},
+    {"slot":"facts.lasting.seats[1]","member":"lasting","form":"seats.2","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/PAIR_MEASURE/pair_measures.json","key":"candidates.facts.lasting.seats[1]"}},
+    {"slot":"facts.lasting.seats[2]","member":"lasting","form":"seats.3","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/PAIR_MEASURE/pair_measures.json","key":"candidates.facts.lasting.seats[2]"}},
+    {"slot":"facts.lasting.seats[3]","member":"lasting","form":"seats.4","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/PAIR_MEASURE/pair_measures.json","key":"candidates.facts.lasting.seats[3]"}},
+    {"slot":"facts.gives.even","member":"gives","form":"even","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/PAIR_MEASURE/pair_measures.json","key":"candidates.facts.gives.even"}},
+    {"slot":"facts.gives.you_carry","member":"gives","form":"you_carry","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/PAIR_MEASURE/pair_measures.json","key":"candidates.facts.gives.you_carry"}},
+    {"slot":"facts.gives.they_carry","member":"gives","form":"they_carry","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/PAIR_MEASURE/pair_measures.json","key":"candidates.facts.gives.they_carry"}},
+    {"slot":"gives · no line","member":"gives","state":"unreachable","cells":5,"why":"43: 35 frames of 56 cells (the station holds the sentence frames with their fill-ins, not the 53 sentences the audit of 2026-12-03 counted over 1,797 pairs: Chemistry 5, Comfort 5, Trust 4, Growth 5, Lasting 8, Who gives 3, Who leads 5), and the 8 number words of the lasting frames (number.1 to 4, seats.1 to 4)."},
+    {"slot":"facts.leads.you_check","member":"leads","form":"you_check","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/PAIR_MEASURE/pair_measures.json","key":"candidates.facts.leads.you_check"}},
+    {"slot":"facts.leads.they_check","member":"leads","form":"they_check","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/PAIR_MEASURE/pair_measures.json","key":"candidates.facts.leads.they_check"}},
+    {"slot":"facts.leads.fuel","member":"leads","form":"fuel","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/PAIR_MEASURE/pair_measures.json","key":"candidates.facts.leads.fuel"}},
+    {"slot":"facts.leads.you_yang","member":"leads","form":"you_yang","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/PAIR_MEASURE/pair_measures.json","key":"candidates.facts.leads.you_yang"}},
+    {"slot":"facts.leads.they_yang","member":"leads","form":"they_yang","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/PAIR_MEASURE/pair_measures.json","key":"candidates.facts.leads.they_yang"}},
+    {"slot":"leads · no line","member":"leads","state":"unreachable","cells":3,"why":"43: 35 frames of 56 cells (the station holds the sentence frames with their fill-ins, not the 53 sentences the audit of 2026-12-03 counted over 1,797 pairs: Chemistry 5, Comfort 5, Trust 4, Growth 5, Lasting 8, Who gives 3, Who leads 5), and the 8 number words of the lasting frames (number.1 to 4, seats.1 to 4)."}
+  ]
+}

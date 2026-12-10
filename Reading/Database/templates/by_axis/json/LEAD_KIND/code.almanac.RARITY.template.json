@@ -1,0 +1,103 @@
+{
+  "$template": "code.almanac.RARITY",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable code.almanac.RARITY, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:3dfca455570044cc0563caedc33b73d6b6d5eac12f8b27853b8e374e86b4625e",
+  "seal_parts": "543d6394dc78feed617bc520baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccd10de6bbf91cef210957973fe8248ad1fc6ad3ebba43ae5d8f5a38ce5ebd993054c7102cf9d4ce1844ee78081dffc05ff685b30e687ad6db7a3c203d6991490f396da811a5c01759bd29e56167f9d43e814cb65d76fda9f0f66f6abc12ec5c5a320801b6c2e2383dc48518ba0d831b7b4456a9e2024cb4d9b7f79a9aebbf71b175b04712b6f70c7b857bc47dac3995c33500e6ca8f926363157f4f4edbfb182b46168b7236aeef3ff9075bc4631e4d266d8c93a84f04fd27951528844b8d3df8b8b85a5fd95da6d2e539d7e49d97ff819f8e98b54c762e6f2cbbb57482ee1d74f31cc2559703f5104c9a6bac4036a1a2068577f6def946f56efb98f5ac9a42fc3753f4716c1164bb",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "code.almanac.RARITY",
+    "name": "How often a lead comes round (every 12 days, once a year, once in 12 years)",
+    "type": "text.vocab",
+    "status": "live"
+  },
+  "axis": {
+    "id": "LEAD_KIND",
+    "display": "LEAD_KIND",
+    "name": "What leads a period",
+    "count": 12,
+    "folder": "Reading/Database/templates/by_axis/json/LEAD_KIND/"
+  },
+  "forms": {
+    "count": 3,
+    "axis": "PERIOD",
+    "names": [
+      "day",
+      "month",
+      "year"
+    ]
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 36,
+    "units": 23,
+    "written": 23,
+    "to_write": 0,
+    "written_and_out_of_reach": 4,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04. Why units are not the plain product: Units 23 in reach: 21 phrases of RARITY (11 for a day, 5 for a month, 5 for a year) and the 2 of RARITY_EXACT for an exact return of the pillar. A quiet period has none. Four more phrases are written and out of reach: repeat and void of a month and of a year. A repeat scores 20 (engine/almanac/index.js:43) times at most 1.3 (engine/almanac/index.js:183), under the 30 a lead needs (engine/almanac/index.js:221), and the echo that lifts it on a day is for a day only. Void is a signature of a day only (engine/almanac/index.js:207). So a month or a year never leads with either, and its phrase is never printed. Written for 11 of 12 members. Left out: quiet. A quiet period has no phrase. 4 of the lines pointed at are written and no reader reaches them. The map names them (written_unreachable_cells), and each of their slots says out_of_reach. 11 cells hold no line by design. The map names them."
+  },
+  "content_lives_today": {
+    "words": "The station file Reading/Database/templates/by_axis/json/LEAD_KIND/lead_kinds.json, key candidates.rarity.",
+    "source": {
+      "kind": "station",
+      "path": "LEAD_KIND/lead_kinds.json",
+      "key": "candidates.rarity"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words.",
+    "unreachable": "No line is due here: the cell cannot occur, or no reader reaches it. \"cells\" says how many cells one row stands for."
+  },
+  "slot_count": {
+    "slots": 38,
+    "pointer": 27,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 11
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"rarity.clash.day","member":"clash","form":"day","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/LEAD_KIND/lead_kinds.json","key":"candidates.rarity.clash.day"}},
+    {"slot":"rarity.clash.month","member":"clash","form":"month","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/LEAD_KIND/lead_kinds.json","key":"candidates.rarity.clash.month"}},
+    {"slot":"rarity.clash.year","member":"clash","form":"year","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/LEAD_KIND/lead_kinds.json","key":"candidates.rarity.clash.year"}},
+    {"slot":"rarity.punish.day","member":"punish","form":"day","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/LEAD_KIND/lead_kinds.json","key":"candidates.rarity.punish.day"}},
+    {"slot":"rarity.punish.month","member":"punish","form":"month","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/LEAD_KIND/lead_kinds.json","key":"candidates.rarity.punish.month"}},
+    {"slot":"rarity.punish.year","member":"punish","form":"year","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/LEAD_KIND/lead_kinds.json","key":"candidates.rarity.punish.year"}},
+    {"slot":"rarity.punish.exact.month","member":"punish","form":"exact.month","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/LEAD_KIND/lead_kinds.json","key":"candidates.rarity.punish.exact.month"}},
+    {"slot":"rarity.punish.exact.year","member":"punish","form":"exact.year","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/LEAD_KIND/lead_kinds.json","key":"candidates.rarity.punish.exact.year"}},
+    {"slot":"rarity.harm.day","member":"harm","form":"day","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/LEAD_KIND/lead_kinds.json","key":"candidates.rarity.harm.day"}},
+    {"slot":"rarity.harm.month","member":"harm","form":"month","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/LEAD_KIND/lead_kinds.json","key":"candidates.rarity.harm.month"}},
+    {"slot":"rarity.harm.year","member":"harm","form":"year","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/LEAD_KIND/lead_kinds.json","key":"candidates.rarity.harm.year"}},
+    {"slot":"rarity.bind.day","member":"bind","form":"day","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/LEAD_KIND/lead_kinds.json","key":"candidates.rarity.bind.day"}},
+    {"slot":"rarity.bind.month","member":"bind","form":"month","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/LEAD_KIND/lead_kinds.json","key":"candidates.rarity.bind.month"}},
+    {"slot":"rarity.bind.year","member":"bind","form":"year","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/LEAD_KIND/lead_kinds.json","key":"candidates.rarity.bind.year"}},
+    {"slot":"rarity.frame.day","member":"frame","form":"day","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/LEAD_KIND/lead_kinds.json","key":"candidates.rarity.frame.day"}},
+    {"slot":"rarity.frame.month","member":"frame","form":"month","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/LEAD_KIND/lead_kinds.json","key":"candidates.rarity.frame.month"}},
+    {"slot":"rarity.frame.year","member":"frame","form":"year","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/LEAD_KIND/lead_kinds.json","key":"candidates.rarity.frame.year"}},
+    {"slot":"rarity.repeat.day","member":"repeat","form":"day","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/LEAD_KIND/lead_kinds.json","key":"candidates.rarity.repeat.day"}},
+    {"slot":"rarity.repeat.month","member":"repeat","form":"month","state":"pointer","out_of_reach":"Written, and no reader reaches it: the map names this cell under written_unreachable_cells. Its words stay where they are.","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/LEAD_KIND/lead_kinds.json","key":"candidates.rarity.repeat.month"}},
+    {"slot":"rarity.repeat.year","member":"repeat","form":"year","state":"pointer","out_of_reach":"Written, and no reader reaches it: the map names this cell under written_unreachable_cells. Its words stay where they are.","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/LEAD_KIND/lead_kinds.json","key":"candidates.rarity.repeat.year"}},
+    {"slot":"rarity.star.day","member":"star","form":"day","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/LEAD_KIND/lead_kinds.json","key":"candidates.rarity.star.day"}},
+    {"slot":"star · no line","member":"star","state":"unreachable","cells":2,"why":"Not written for this member. Left out: quiet. A quiet period has no phrase."},
+    {"slot":"rarity.void.day","member":"void","form":"day","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/LEAD_KIND/lead_kinds.json","key":"candidates.rarity.void.day"}},
+    {"slot":"rarity.void.month","member":"void","form":"month","state":"pointer","out_of_reach":"Written, and no reader reaches it: the map names this cell under written_unreachable_cells. Its words stay where they are.","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/LEAD_KIND/lead_kinds.json","key":"candidates.rarity.void.month"}},
+    {"slot":"rarity.void.year","member":"void","form":"year","state":"pointer","out_of_reach":"Written, and no reader reaches it: the map names this cell under written_unreachable_cells. Its words stay where they are.","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/LEAD_KIND/lead_kinds.json","key":"candidates.rarity.void.year"}},
+    {"slot":"rarity.return.day","member":"return","form":"day","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/LEAD_KIND/lead_kinds.json","key":"candidates.rarity.return.day"}},
+    {"slot":"return · no line","member":"return","state":"unreachable","cells":2,"why":"Not written for this member. Left out: quiet. A quiet period has no phrase."},
+    {"slot":"rarity.turned.day","member":"turned","form":"day","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/LEAD_KIND/lead_kinds.json","key":"candidates.rarity.turned.day"}},
+    {"slot":"turned · no line","member":"turned","state":"unreachable","cells":2,"why":"Not written for this member. Left out: quiet. A quiet period has no phrase."},
+    {"slot":"rarity.mark.day","member":"mark","form":"day","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/LEAD_KIND/lead_kinds.json","key":"candidates.rarity.mark.day"}},
+    {"slot":"mark · no line","member":"mark","state":"unreachable","cells":2,"why":"Not written for this member. Left out: quiet. A quiet period has no phrase."},
+    {"slot":"quiet · no line","member":"quiet","state":"unreachable","cells":3,"why":"Not written for this member. Left out: quiet. A quiet period has no phrase."}
+  ]
+}

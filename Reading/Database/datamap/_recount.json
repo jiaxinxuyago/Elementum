@@ -1,6 +1,6 @@
 {
   "note": "Written by Elementum_App/tools/build-data-var-map.mjs on every plain run (and by tools/qa-data-var-map.mjs --write). Its --check fails when the part of this file that comes from the source (source_hash, and each variable with its status and what the map says) is not the source of today, and warns when only what the station and the code hold has moved since. Never hand-edit.",
-  "source_hash": "a5af2f4f28f8bf881ea108c4c99682a3bff906f6440411e6aa6fa2165d1aae6c",
+  "source_hash": "b88f3e2cf76d74369dfd0fd2c06def0bf375f1449081282702537cdeb1b67191",
   "totals": {
     "station_variables": 308,
     "counted": 308,
@@ -3501,7 +3501,7 @@
       "axis": "DAY_MEASURE",
       "display": "DAY_MEASURE",
       "where": "card",
-      "folder": "Reading/Database/templates/by_axis/json/00_NEW_AXES/1_TO_WRITE/DAY_MEASURE",
+      "folder": "Reading/Database/templates/by_axis/json/DAY_MEASURE",
       "files": 1,
       "tier": "to_write"
     },
@@ -3509,7 +3509,7 @@
       "axis": "PAIR_MEASURE",
       "display": "PAIR_MEASURE",
       "where": "card",
-      "folder": "Reading/Database/templates/by_axis/json/00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE",
+      "folder": "Reading/Database/templates/by_axis/json/PAIR_MEASURE",
       "files": 1,
       "tier": "to_write"
     },
@@ -3517,7 +3517,7 @@
       "axis": "DOMAIN_MEASURE",
       "display": "DOMAIN_MEASURE",
       "where": "card",
-      "folder": "Reading/Database/templates/by_axis/json/00_NEW_AXES/1_TO_WRITE/DOMAIN_MEASURE",
+      "folder": "Reading/Database/templates/by_axis/json/DOMAIN_MEASURE",
       "files": 1,
       "tier": "to_write"
     },
@@ -3525,7 +3525,7 @@
       "axis": "DAY_MEASURE_BAND",
       "display": "DAY_MEASURE·BAND",
       "where": "card",
-      "folder": "Reading/Database/templates/by_axis/json/00_NEW_AXES/1_TO_WRITE/DAY_MEASURE_BAND",
+      "folder": "Reading/Database/templates/by_axis/json/DAY_MEASURE_BAND",
       "files": 1,
       "tier": "to_write"
     },
@@ -3533,7 +3533,7 @@
       "axis": "PAIR_MEASURE_BAND",
       "display": "PAIR_MEASURE·BAND",
       "where": "card",
-      "folder": "Reading/Database/templates/by_axis/json/00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE_BAND",
+      "folder": "Reading/Database/templates/by_axis/json/PAIR_MEASURE_BAND",
       "files": 1,
       "tier": "to_write"
     },
@@ -3541,7 +3541,7 @@
       "axis": "DOMAIN_MEASURE_BAND",
       "display": "DOMAIN_MEASURE·BAND",
       "where": "card",
-      "folder": "Reading/Database/templates/by_axis/json/00_NEW_AXES/1_TO_WRITE/DOMAIN_MEASURE_BAND",
+      "folder": "Reading/Database/templates/by_axis/json/DOMAIN_MEASURE_BAND",
       "files": 1,
       "tier": "to_write"
     }

@@ -17,6 +17,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { stationFolderNames } from './datamap/recount.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const STATION = path.resolve(__dirname, '../../Reading/Database/templates/by_axis/json');
@@ -110,9 +111,12 @@ const flatStrings = (v, prefix = '') => {
 
 const gramSeen = new Map(); // `${key}|${gram}` -> Set(file)
 const poolPhraseSeen = new Map(); // `${axis}.${field}|${phrase}` -> Set(file)
+// The station folders only, as before B33: a card folder of a class with no station folder (its station files beside
+// its card, owner Q34) was under a 00_ folder, which this walk never read. Whether the audit should read them is open.
+const STATION_FOLDERS = stationFolderNames();
 for (const axis of fs.readdirSync(STATION)) {
   const dir = path.join(STATION, axis);
-  if (!fs.statSync(dir).isDirectory()) continue;
+  if (!fs.statSync(dir).isDirectory() || !STATION_FOLDERS.has(axis)) continue;
   // a placeholder template of the data variable map (<variable>.template.json) holds no reading words and is not audited
   for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.json') && !x.endsWith('.template.json'))) {
     const data = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'));

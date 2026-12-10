@@ -19,7 +19,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Written | 13 |
 | Missing | 0 |
 | Status | live |
-| Lives today | station: `00_NAMED/BOND/bonds.json`, key `label` |
+| Lives today | station: `BOND/bonds.json`, key `label` |
 | New since the Beta 1 design | yes: the old map did not hold it |
 | Flags | none |
 | Notes | Slots: the gate names (code.positions.GATES) and the branch signs of the chart. B26 S7 (8 December 2026): the words moved into the station file beside the card of BOND (owner Q34), read from the code by script, never retyped. Forms 3 (PART), units 13 (the map counted forms 1, units 6): each spelling the code types is a unit of its own, see units_reason. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/reading/depthResolve.js, resolveBlueprint · bonds[].label, BOND_LABEL. B26 G2 (9 December 2026): depthResolve.js reads the content file through the loader, so its 3 places have left source.also. No code place is left, so the lock is off and the words can be edited in the md twin. |

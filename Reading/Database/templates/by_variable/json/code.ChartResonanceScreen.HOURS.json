@@ -17,7 +17,7 @@
     "status": "live",
     "source": {
       "kind": "station",
-      "path": "00_NAMED/BRANCH/branches.json",
+      "path": "BRANCH/branches.json",
       "key": "candidates.hour"
     },
     "flags": [],

@@ -1,0 +1,86 @@
+{
+  "$template": "code.compatMetrics.labels",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable code.compatMetrics.labels, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:340759a0752f6bc4b65134347be7efd26bf70ee7e7f1f4296c64c8349bf5f35f",
+  "seal_parts": "3750431edc78feed606f036ebaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cce13713e554e7fef30957973fe8248ad14fc19c9f9362cee84a82ccb282a17ee01fa2378cd2ca98509e8961ced5a3cbd74232d87d7a3c203d6991490fe273e288bcaf70373a3bbbd667f9d43ee0c7aa22173b612a3572ccf712ec5c5a54753c25383cf17dc48518ba0d831b7bce6f535a0900ff45b7f79a9aebbf71b11d68d11fb6f70c7b44325b26fbff47508fbb94180eddeabaf8d5a210eb783f8f89252585bc58632b296bc0ec95187d8140b8b4cdb6b76f98cadaf14ca509fd7c076cc3ec52bc63e1",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "code.compatMetrics.labels",
+    "name": "Name of a pair measure (Chemistry, Comfort, Trust, Growth, Lasting, Who gives, Who leads) and the two ends of a thread",
+    "type": "text.vocab",
+    "status": "live"
+  },
+  "axis": {
+    "id": "PAIR_MEASURE",
+    "display": "PAIR_MEASURE",
+    "name": "The seven pair measures",
+    "count": 7,
+    "folder": "Reading/Database/templates/by_axis/json/PAIR_MEASURE/"
+  },
+  "forms": {
+    "count": 2,
+    "axis": "PART",
+    "names": [
+      "part 1",
+      "part 2"
+    ]
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 14,
+    "units": 11,
+    "written": 11,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04. Why units are not the plain product: 11 of 14: seven names, and the two ends of each of the two threads (Who gives and Who leads each hold You and Them, as the engine gives each bar its own ends). 5 cells hold no line by design. The map names them."
+  },
+  "content_lives_today": {
+    "words": "The station file Reading/Database/templates/by_axis/json/PAIR_MEASURE/pair_measures.json, key candidates.labels.",
+    "source": {
+      "kind": "station",
+      "path": "PAIR_MEASURE/pair_measures.json",
+      "key": "candidates.labels"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words.",
+    "unreachable": "No line is due here: the cell cannot occur, or no reader reaches it. \"cells\" says how many cells one row stands for."
+  },
+  "slot_count": {
+    "slots": 16,
+    "pointer": 11,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 5
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"labels.chemistry.label","member":"chemistry","form":"label","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/PAIR_MEASURE/pair_measures.json","key":"candidates.labels.chemistry.label"}},
+    {"slot":"chemistry · no line","member":"chemistry","state":"unreachable","cells":1,"why":"11 of 14: seven names, and the two ends of each of the two threads (Who gives and Who leads each hold You and Them, as the engine gives each bar its own ends)."},
+    {"slot":"labels.comfort.label","member":"comfort","form":"label","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/PAIR_MEASURE/pair_measures.json","key":"candidates.labels.comfort.label"}},
+    {"slot":"comfort · no line","member":"comfort","state":"unreachable","cells":1,"why":"11 of 14: seven names, and the two ends of each of the two threads (Who gives and Who leads each hold You and Them, as the engine gives each bar its own ends)."},
+    {"slot":"labels.trust.label","member":"trust","form":"label","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/PAIR_MEASURE/pair_measures.json","key":"candidates.labels.trust.label"}},
+    {"slot":"trust · no line","member":"trust","state":"unreachable","cells":1,"why":"11 of 14: seven names, and the two ends of each of the two threads (Who gives and Who leads each hold You and Them, as the engine gives each bar its own ends)."},
+    {"slot":"labels.growth.label","member":"growth","form":"label","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/PAIR_MEASURE/pair_measures.json","key":"candidates.labels.growth.label"}},
+    {"slot":"growth · no line","member":"growth","state":"unreachable","cells":1,"why":"11 of 14: seven names, and the two ends of each of the two threads (Who gives and Who leads each hold You and Them, as the engine gives each bar its own ends)."},
+    {"slot":"labels.lasting.label","member":"lasting","form":"label","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/PAIR_MEASURE/pair_measures.json","key":"candidates.labels.lasting.label"}},
+    {"slot":"lasting · no line","member":"lasting","state":"unreachable","cells":1,"why":"11 of 14: seven names, and the two ends of each of the two threads (Who gives and Who leads each hold You and Them, as the engine gives each bar its own ends)."},
+    {"slot":"labels.gives.label","member":"gives","form":"label","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/PAIR_MEASURE/pair_measures.json","key":"candidates.labels.gives.label"}},
+    {"slot":"labels.gives.ends[0]","member":"gives","form":"ends.1","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/PAIR_MEASURE/pair_measures.json","key":"candidates.labels.gives.ends[0]"}},
+    {"slot":"labels.gives.ends[1]","member":"gives","form":"ends.2","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/PAIR_MEASURE/pair_measures.json","key":"candidates.labels.gives.ends[1]"}},
+    {"slot":"labels.leads.label","member":"leads","form":"label","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/PAIR_MEASURE/pair_measures.json","key":"candidates.labels.leads.label"}},
+    {"slot":"labels.leads.ends[0]","member":"leads","form":"ends.1","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/PAIR_MEASURE/pair_measures.json","key":"candidates.labels.leads.ends[0]"}},
+    {"slot":"labels.leads.ends[1]","member":"leads","form":"ends.2","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/PAIR_MEASURE/pair_measures.json","key":"candidates.labels.leads.ends[1]"}}
+  ]
+}

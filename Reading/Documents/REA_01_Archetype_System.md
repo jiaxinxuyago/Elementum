@@ -47,7 +47,7 @@ Around the compound sit the two non-archetype classes: **derived values** (perce
 The data variable map of 2026-12-04 found classes of archetypes that the content and the code already use and that the table above does not name. On 2026-12-05 the owner named 76 of them here, one row each, and ruled that their content stays where it is (owner answers Q8 and Q26, recorded in `ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/BACKLOG.md`). None of these classes has a station folder of its own. Four have their content inside a coarser station folder, and the row says which. The others have their lines in a `TEMPLATED` file, in code, in the icon set or the picture files, or the engine works them out. The table above still owns the classes with a station folder. The rows below are written by `Elementum_App/tools/build-data-var-map.mjs` from `Reading/Database/datamap/axes.json` (each class there carries `named_in: "REA_01"`), so they stay true to the map. The full catalogue, with the basis, the proof and the members of every class, is REA_03 M3.
 
 <!-- GENERATED:datamap:rea01_named START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash a5af2f4f28f8). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash b88f3e2cf76d). Do not edit between the marks. -->
 
 76 classes, in five groups by kind. Each row names the class, its count, what its archetypes are and where its content lives today. The last column is the folder of its card and of one placeholder template for each of its variables, under `Reading/Database/templates/by_axis/json/`. No content moved.
 
@@ -55,102 +55,102 @@ The data variable map of 2026-12-04 found classes of archetypes that the content
 
 | Axis (archetype class) | Count | What its archetypes are | Where its content lives | Card and templates |
 |---|---|---|---|---|
-| **POLARITY** | ×2 | Yang and yin | the icon set, `00_NAMED/POLARITY/polarities.json` | [00_NAMED/POLARITY/](../Database/templates/by_axis/json/00_NAMED/POLARITY/README.md) |
-| **BRANCH** | ×12 | The twelve branches | `00_NAMED/BRANCH/branches.json` | [00_NAMED/BRANCH/](../Database/templates/by_axis/json/00_NAMED/BRANCH/README.md) |
-| **POLE** | ×3 | Grow, release, keep | `TEMPLATED/tpl_year.json`, `00_NAMED/POLE/poles.json` | [00_NAMED/POLE/](../Database/templates/by_axis/json/00_NAMED/POLE/README.md) |
-| **DIRECTION** | ×2 | Grow or release | the icon set | [00_NAMED/DIRECTION/](../Database/templates/by_axis/json/00_NAMED/DIRECTION/README.md) |
-| **VOLUME** | ×5 | How much of an energy | `TEMPLATED/tpl_now_line.json` | [00_NAMED/VOLUME/](../Database/templates/by_axis/json/00_NAMED/VOLUME/README.md) |
-| **GATE** | ×4 | The four gates (life chapters) | `TEMPLATED/tpl_almanac.json`, `TEMPLATED/tpl_year.json`, `00_NAMED/GATE/gates.json`, picture files, the engine (worked out) | [00_NAMED/GATE/](../Database/templates/by_axis/json/00_NAMED/GATE/README.md) |
-| **DOMAIN** | ×8 | The eight parts of life | `TEMPLATED/tpl_domains.json`, `TEMPLATED/tpl_year.json`, the engine (worked out), the icon set, picture files and more | [00_NAMED/DOMAIN/](../Database/templates/by_axis/json/00_NAMED/DOMAIN/README.md) |
-| **STAR** | ×19 | The nineteen stars | `TEMPLATED/tpl_stars.json`, `TEMPLATED/tpl_year.json`, `00_NAMED/STAR/stars.json` | [00_NAMED/STAR/](../Database/templates/by_axis/json/00_NAMED/STAR/README.md) |
-| **STAR_KIND** | ×2 | Helping and testing stars | `TEMPLATED/tpl_stars.json` | [00_NAMED/STAR_KIND/](../Database/templates/by_axis/json/00_NAMED/STAR_KIND/README.md) |
-| **STAR_FAMILY** | ×8 | The painting families of the stars | picture files | [00_NAMED/STAR_FAMILY/](../Database/templates/by_axis/json/00_NAMED/STAR_FAMILY/README.md) |
-| **STRUCTURE** | ×11 | The eleven structures | `TEMPLATED/tpl_depth.json`, `00_NAMED/STRUCTURE/structures.json` | [00_NAMED/STRUCTURE/](../Database/templates/by_axis/json/00_NAMED/STRUCTURE/README.md) |
-| **STRUCTURE_STATUS** | ×3 | Formed, strained, broken | `00_NAMED/STRUCTURE_STATUS/structure_status.json` | [00_NAMED/STRUCTURE_STATUS/](../Database/templates/by_axis/json/00_NAMED/STRUCTURE_STATUS/README.md) |
-| **BOND** | ×6 | The bonds between branches | `00_NAMED/BOND/bonds.json` | [00_NAMED/BOND/](../Database/templates/by_axis/json/00_NAMED/BOND/README.md) |
-| **LIFE_STAGE** | ×12 | The twelve life stages | `00_NAMED/LIFE_STAGE/life_stages.json` | [00_NAMED/LIFE_STAGE/](../Database/templates/by_axis/json/00_NAMED/LIFE_STAGE/README.md) |
-| **CHART** | ×1 | The whole chart | the engine (worked out), code (`chaptersResolve.js`), code (`depthResolve.js`), code (`RunSequence.jsx`), code (`almanacResolve.js`) | [00_NAMED/CHART/](../Database/templates/by_axis/json/00_NAMED/CHART/README.md) |
-| **CODEX_ENTRY** | ×8 | The entries of the Codex | `00_NAMED/CODEX_ENTRY/codex.json` | [00_NAMED/CODEX_ENTRY/](../Database/templates/by_axis/json/00_NAMED/CODEX_ENTRY/README.md) |
+| **POLARITY** | ×2 | Yang and yin | the icon set, `POLARITY/polarities.json` | [POLARITY/](../Database/templates/by_axis/json/POLARITY/README.md) |
+| **BRANCH** | ×12 | The twelve branches | `BRANCH/branches.json` | [BRANCH/](../Database/templates/by_axis/json/BRANCH/README.md) |
+| **POLE** | ×3 | Grow, release, keep | `TEMPLATED/tpl_year.json`, `POLE/poles.json` | [POLE/](../Database/templates/by_axis/json/POLE/README.md) |
+| **DIRECTION** | ×2 | Grow or release | the icon set | [DIRECTION/](../Database/templates/by_axis/json/DIRECTION/README.md) |
+| **VOLUME** | ×5 | How much of an energy | `TEMPLATED/tpl_now_line.json` | [VOLUME/](../Database/templates/by_axis/json/VOLUME/README.md) |
+| **GATE** | ×4 | The four gates (life chapters) | `TEMPLATED/tpl_almanac.json`, `TEMPLATED/tpl_year.json`, `GATE/gates.json`, picture files, the engine (worked out) | [GATE/](../Database/templates/by_axis/json/GATE/README.md) |
+| **DOMAIN** | ×8 | The eight parts of life | `TEMPLATED/tpl_domains.json`, `TEMPLATED/tpl_year.json`, the engine (worked out), the icon set, picture files and more | [DOMAIN/](../Database/templates/by_axis/json/DOMAIN/README.md) |
+| **STAR** | ×19 | The nineteen stars | `TEMPLATED/tpl_stars.json`, `TEMPLATED/tpl_year.json`, `STAR/stars.json` | [STAR/](../Database/templates/by_axis/json/STAR/README.md) |
+| **STAR_KIND** | ×2 | Helping and testing stars | `TEMPLATED/tpl_stars.json` | [STAR_KIND/](../Database/templates/by_axis/json/STAR_KIND/README.md) |
+| **STAR_FAMILY** | ×8 | The painting families of the stars | picture files | [STAR_FAMILY/](../Database/templates/by_axis/json/STAR_FAMILY/README.md) |
+| **STRUCTURE** | ×11 | The eleven structures | `TEMPLATED/tpl_depth.json`, `STRUCTURE/structures.json` | [STRUCTURE/](../Database/templates/by_axis/json/STRUCTURE/README.md) |
+| **STRUCTURE_STATUS** | ×3 | Formed, strained, broken | `STRUCTURE_STATUS/structure_status.json` | [STRUCTURE_STATUS/](../Database/templates/by_axis/json/STRUCTURE_STATUS/README.md) |
+| **BOND** | ×6 | The bonds between branches | `BOND/bonds.json` | [BOND/](../Database/templates/by_axis/json/BOND/README.md) |
+| **LIFE_STAGE** | ×12 | The twelve life stages | `LIFE_STAGE/life_stages.json` | [LIFE_STAGE/](../Database/templates/by_axis/json/LIFE_STAGE/README.md) |
+| **CHART** | ×1 | The whole chart | the engine (worked out), code (`chaptersResolve.js`), code (`depthResolve.js`), code (`RunSequence.jsx`), code (`almanacResolve.js`) | [CHART/](../Database/templates/by_axis/json/CHART/README.md) |
+| **CODEX_ENTRY** | ×8 | The entries of the Codex | `CODEX_ENTRY/codex.json` | [CODEX_ENTRY/](../Database/templates/by_axis/json/CODEX_ENTRY/README.md) |
 
 **Compounds of two or three classes (21).**
 
 | Axis (archetype class) | Count | What its archetypes are | Where its content lives | Card and templates |
 |---|---|---|---|---|
-| **ELEMENT_PAIR_OTHER** | ×20 | Two different elements, in order (ELEMENT by ELEMENT) | `TEMPLATED/tpl_ladder.json` | [00_NAMED/ELEMENT_PAIR_OTHER/](../Database/templates/by_axis/json/00_NAMED/ELEMENT_PAIR_OTHER/README.md) |
+| **ELEMENT_PAIR_OTHER** | ×20 | Two different elements, in order (ELEMENT by ELEMENT) | `TEMPLATED/tpl_ladder.json` | [ELEMENT_PAIR_OTHER/](../Database/templates/by_axis/json/ELEMENT_PAIR_OTHER/README.md) |
 | **ELEMENT·GOD·DIRECTION** | ×100 | God by Day Master element, to grow or to release (ELEMENT by GOD by DIRECTION) | inside the folder `ELEMENT_GOD`, `ELEMENT_GOD/*.json` | [ELEMENT_GOD/](../Database/templates/by_axis/json/ELEMENT_GOD/README.md) |
 | **ELEMENT·PAIR·CARRY_STATE** | ×115 | Element pair by carry state (ELEMENT·PAIR by CARRY_STATE) | inside the folder `ELEMENT_PAIR`, `ELEMENT_PAIR/*.json` | [ELEMENT_PAIR/](../Database/templates/by_axis/json/ELEMENT_PAIR/README.md) |
-| **STEM·ELEMENT** | ×50 | Day Master by energy element (STEM by ELEMENT) | picture files | [00_NAMED/STEM_ELEMENT/](../Database/templates/by_axis/json/00_NAMED/STEM_ELEMENT/README.md) |
-| **ELEMENT·POLARITY** | ×10 | Element by polarity (ELEMENT by POLARITY) | picture files | [00_NAMED/ELEMENT_POLARITY/](../Database/templates/by_axis/json/00_NAMED/ELEMENT_POLARITY/README.md) |
-| **STEM·MONTH** | ×120 | Day Master by birth month (STEM by BRANCH) | `TEMPLATED/tpl_depth.json`, the engine (worked out) | [00_NAMED/STEM_MONTH/](../Database/templates/by_axis/json/00_NAMED/STEM_MONTH/README.md) |
-| **GOD·DOMAIN** | ×30 | God by the part of life it rules (GOD by DOMAIN) | `TEMPLATED/tpl_depth.json`, `TEMPLATED/tpl_year.json` | [00_NAMED/GOD_DOMAIN/](../Database/templates/by_axis/json/00_NAMED/GOD_DOMAIN/README.md) |
+| **STEM·ELEMENT** | ×50 | Day Master by energy element (STEM by ELEMENT) | picture files | [STEM_ELEMENT/](../Database/templates/by_axis/json/STEM_ELEMENT/README.md) |
+| **ELEMENT·POLARITY** | ×10 | Element by polarity (ELEMENT by POLARITY) | picture files | [ELEMENT_POLARITY/](../Database/templates/by_axis/json/ELEMENT_POLARITY/README.md) |
+| **STEM·MONTH** | ×120 | Day Master by birth month (STEM by BRANCH) | `TEMPLATED/tpl_depth.json`, the engine (worked out) | [STEM_MONTH/](../Database/templates/by_axis/json/STEM_MONTH/README.md) |
+| **GOD·DOMAIN** | ×30 | God by the part of life it rules (GOD by DOMAIN) | `TEMPLATED/tpl_depth.json`, `TEMPLATED/tpl_year.json` | [GOD_DOMAIN/](../Database/templates/by_axis/json/GOD_DOMAIN/README.md) |
 | **GOD·POSITION·DOMAIN** | ×160 | Seat by the part of life it rules (GOD·POSITION by DOMAIN) | inside the folder `POSITION`, `POSITION/*.json` | [POSITION/](../Database/templates/by_axis/json/POSITION/README.md) |
 | **TG_PAIRING·DOMAIN** | ×18 | Pairing by the part of life it touches (TG_PAIRING by DOMAIN) | inside the folder `TG_PATTERN`, `TG_PATTERN/*.json` | [TG_PATTERN/](../Database/templates/by_axis/json/TG_PATTERN/README.md) |
-| **STAR·GATE** | ×68 | Star by the gate it sits in (STAR by GATE) | `TEMPLATED/tpl_stars.json` | [00_NAMED/STAR_GATE/](../Database/templates/by_axis/json/00_NAMED/STAR_GATE/README.md) |
-| **GOD·SHOWN** | ×30 | God by how it shows (GOD by SHOWN) | `TEMPLATED/tpl_depth.json` | [00_NAMED/GOD_SHOWN/](../Database/templates/by_axis/json/00_NAMED/GOD_SHOWN/README.md) |
-| **GOD·SEEN_KIND** | ×20 | God seen plainly or carried inside (GOD by SEEN_KIND) | `TEMPLATED/tpl_depth.json` | [00_NAMED/GOD_SEEN_KIND/](../Database/templates/by_axis/json/00_NAMED/GOD_SEEN_KIND/README.md) |
-| **DOMAIN·GATE** | ×21 | Part of life by a gate with no seat for it (DOMAIN by GATE) | `TEMPLATED/tpl_domains.json` | [00_NAMED/DOMAIN_GATE/](../Database/templates/by_axis/json/00_NAMED/DOMAIN_GATE/README.md) |
-| **FAMILY·VOLUME** | ×25 | Function by amount (FAMILY by VOLUME) | `TEMPLATED/tpl_ladder.json` | [00_NAMED/FAMILY_VOLUME/](../Database/templates/by_axis/json/00_NAMED/FAMILY_VOLUME/README.md) |
-| **FAMILY·LEVEL_BAND** | ×15 | Function by low, middle, high (FAMILY by LEVEL_BAND) | `TEMPLATED/tpl_ladder.json` | [00_NAMED/FAMILY_LEVEL_BAND/](../Database/templates/by_axis/json/00_NAMED/FAMILY_LEVEL_BAND/README.md) |
-| **FAMILY·POLE** | ×15 | Function by grow, release, keep (FAMILY by POLE) | `TEMPLATED/tpl_ladder.json` | [00_NAMED/FAMILY_POLE/](../Database/templates/by_axis/json/00_NAMED/FAMILY_POLE/README.md) |
-| **FAMILY·BRIDGE** | ×10 | Function by a bridging case (FAMILY by BRIDGE) | `TEMPLATED/tpl_ladder.json` | [00_NAMED/FAMILY_BRIDGE/](../Database/templates/by_axis/json/00_NAMED/FAMILY_BRIDGE/README.md) |
-| **FAMILY·DIRECTION** | ×10 | Function by grow or release (FAMILY by DIRECTION) | `TEMPLATED/tpl_almanac.json`, `TEMPLATED/tpl_chapters.json` | [00_NAMED/FAMILY_DIRECTION/](../Database/templates/by_axis/json/00_NAMED/FAMILY_DIRECTION/README.md) |
-| **FAMILY·GATE·DIRECTION** | ×40 | Function by gate, to grow or to release (FAMILY by GATE by DIRECTION) | `TEMPLATED/tpl_chapters.json` | [00_NAMED/FAMILY_GATE_DIRECTION/](../Database/templates/by_axis/json/00_NAMED/FAMILY_GATE_DIRECTION/README.md) |
-| **FAMILY·DOMAIN·DIRECTION** | ×80 | Function by part of life, to grow or to release (FAMILY by DOMAIN by DIRECTION) | `TEMPLATED/tpl_chapters.json` | [00_NAMED/FAMILY_DOMAIN_DIRECTION/](../Database/templates/by_axis/json/00_NAMED/FAMILY_DOMAIN_DIRECTION/README.md) |
-| **CONDITION·FAMILY** | ×12 | Condition by function (not the core) (CONDITION by FAMILY) | `TEMPLATED/tpl_now_line.json` | [00_NAMED/CONDITION_FAMILY/](../Database/templates/by_axis/json/00_NAMED/CONDITION_FAMILY/README.md) |
+| **STAR·GATE** | ×68 | Star by the gate it sits in (STAR by GATE) | `TEMPLATED/tpl_stars.json` | [STAR_GATE/](../Database/templates/by_axis/json/STAR_GATE/README.md) |
+| **GOD·SHOWN** | ×30 | God by how it shows (GOD by SHOWN) | `TEMPLATED/tpl_depth.json` | [GOD_SHOWN/](../Database/templates/by_axis/json/GOD_SHOWN/README.md) |
+| **GOD·SEEN_KIND** | ×20 | God seen plainly or carried inside (GOD by SEEN_KIND) | `TEMPLATED/tpl_depth.json` | [GOD_SEEN_KIND/](../Database/templates/by_axis/json/GOD_SEEN_KIND/README.md) |
+| **DOMAIN·GATE** | ×21 | Part of life by a gate with no seat for it (DOMAIN by GATE) | `TEMPLATED/tpl_domains.json` | [DOMAIN_GATE/](../Database/templates/by_axis/json/DOMAIN_GATE/README.md) |
+| **FAMILY·VOLUME** | ×25 | Function by amount (FAMILY by VOLUME) | `TEMPLATED/tpl_ladder.json` | [FAMILY_VOLUME/](../Database/templates/by_axis/json/FAMILY_VOLUME/README.md) |
+| **FAMILY·LEVEL_BAND** | ×15 | Function by low, middle, high (FAMILY by LEVEL_BAND) | `TEMPLATED/tpl_ladder.json` | [FAMILY_LEVEL_BAND/](../Database/templates/by_axis/json/FAMILY_LEVEL_BAND/README.md) |
+| **FAMILY·POLE** | ×15 | Function by grow, release, keep (FAMILY by POLE) | `TEMPLATED/tpl_ladder.json` | [FAMILY_POLE/](../Database/templates/by_axis/json/FAMILY_POLE/README.md) |
+| **FAMILY·BRIDGE** | ×10 | Function by a bridging case (FAMILY by BRIDGE) | `TEMPLATED/tpl_ladder.json` | [FAMILY_BRIDGE/](../Database/templates/by_axis/json/FAMILY_BRIDGE/README.md) |
+| **FAMILY·DIRECTION** | ×10 | Function by grow or release (FAMILY by DIRECTION) | `TEMPLATED/tpl_almanac.json`, `TEMPLATED/tpl_chapters.json` | [FAMILY_DIRECTION/](../Database/templates/by_axis/json/FAMILY_DIRECTION/README.md) |
+| **FAMILY·GATE·DIRECTION** | ×40 | Function by gate, to grow or to release (FAMILY by GATE by DIRECTION) | `TEMPLATED/tpl_chapters.json` | [FAMILY_GATE_DIRECTION/](../Database/templates/by_axis/json/FAMILY_GATE_DIRECTION/README.md) |
+| **FAMILY·DOMAIN·DIRECTION** | ×80 | Function by part of life, to grow or to release (FAMILY by DOMAIN by DIRECTION) | `TEMPLATED/tpl_chapters.json` | [FAMILY_DOMAIN_DIRECTION/](../Database/templates/by_axis/json/FAMILY_DOMAIN_DIRECTION/README.md) |
+| **CONDITION·FAMILY** | ×12 | Condition by function (not the core) (CONDITION by FAMILY) | `TEMPLATED/tpl_now_line.json` | [CONDITION_FAMILY/](../Database/templates/by_axis/json/CONDITION_FAMILY/README.md) |
 
 **Outcomes the engine works out (30).**
 
 | Axis (archetype class) | Count | What its archetypes are | Where its content lives | Card and templates |
 |---|---|---|---|---|
-| **HEXAGRAM** | ×64 | The sixty-four hexagrams | `TEMPLATED/tpl_year.json`, the engine (worked out), `00_NAMED/HEXAGRAM/hexagrams.json` | [00_NAMED/HEXAGRAM/](../Database/templates/by_axis/json/00_NAMED/HEXAGRAM/README.md) |
-| **LEVEL** | ×5 | The five levels of a measure | `00_NAMED/LEVEL/levels.json` | [00_NAMED/LEVEL/](../Database/templates/by_axis/json/00_NAMED/LEVEL/README.md) |
-| **THREAD_STAND** | ×5 | The five stands on a thread | `00_NAMED/THREAD_STAND/thread_stands.json` | [00_NAMED/THREAD_STAND/](../Database/templates/by_axis/json/00_NAMED/THREAD_STAND/README.md) |
-| **LIFT** | ×5 | The lift of a period | `00_NAMED/LIFT/lifts.json` | [00_NAMED/LIFT/](../Database/templates/by_axis/json/00_NAMED/LIFT/README.md) |
-| **FAMILY·PERIOD·POLE** | ×13 | Function of a period's energy by grow, release, even (FAMILY by POLE) | `TEMPLATED/tpl_almanac.json`, `TEMPLATED/tpl_year.json` | [00_NAMED/FAMILY_PERIOD_POLE/](../Database/templates/by_axis/json/00_NAMED/FAMILY_PERIOD_POLE/README.md) |
-| **GROUND** | ×5 | The ground under a period's energy | `TEMPLATED/tpl_almanac.json` | [00_NAMED/GROUND/](../Database/templates/by_axis/json/00_NAMED/GROUND/README.md) |
-| **GROUND·DIRECTION** | ×10 | Ground by grow or release (GROUND by DIRECTION) | `TEMPLATED/tpl_chapters.json` | [00_NAMED/GROUND_DIRECTION/](../Database/templates/by_axis/json/00_NAMED/GROUND_DIRECTION/README.md) |
-| **NEED_STATE** | ×7 | What the chart needs | `TEMPLATED/tpl_type.json` | [00_NAMED/NEED_STATE/](../Database/templates/by_axis/json/00_NAMED/NEED_STATE/README.md) |
-| **BRIDGE** | ×2 | The two bridging cases | `TEMPLATED/tpl_ladder.json` | [00_NAMED/BRIDGE/](../Database/templates/by_axis/json/00_NAMED/BRIDGE/README.md) |
-| **STRENGTH_TEST_OUTCOME** | ×4 | The outcomes of the strength score | `TEMPLATED/tpl_codex_tests.json` | [00_NAMED/STRENGTH_TEST_OUTCOME/](../Database/templates/by_axis/json/00_NAMED/STRENGTH_TEST_OUTCOME/README.md) |
-| **TEST_RESULT** | ×3 | The result of one strength test | `TEMPLATED/tpl_codex_tests.json` | [00_NAMED/TEST_RESULT/](../Database/templates/by_axis/json/00_NAMED/TEST_RESULT/README.md) |
-| **STRUCTURE_RULE** | ×9 | The rule that named the structure | `TEMPLATED/tpl_depth.json` | [00_NAMED/STRUCTURE_RULE/](../Database/templates/by_axis/json/00_NAMED/STRUCTURE_RULE/README.md) |
-| **STRUCTURE_STATE** | ×87 | The state of a structure (STRUCTURE by STRUCTURE_STATUS by BREAKER by BREAKER_DETAIL) | `TEMPLATED/tpl_depth.json` | [00_NAMED/STRUCTURE_STATE/](../Database/templates/by_axis/json/00_NAMED/STRUCTURE_STATE/README.md) |
-| **SHOWN** | ×3 | Shown, rooted, hidden | `00_NAMED/SHOWN/shown.json` | [00_NAMED/SHOWN/](../Database/templates/by_axis/json/00_NAMED/SHOWN/README.md) |
-| **BOND·GATE_SET** | ×41 | Bond by the gates it joins (BOND by GATE_SET) | `TEMPLATED/tpl_depth.json` | [00_NAMED/BOND_GATE_SET/](../Database/templates/by_axis/json/00_NAMED/BOND_GATE_SET/README.md) |
-| **YEAR_REACTION** | ×14 | The reactions of a year | `00_NAMED/YEAR_REACTION/year_reactions.json` | [00_NAMED/YEAR_REACTION/](../Database/templates/by_axis/json/00_NAMED/YEAR_REACTION/README.md) |
-| **YEAR_REACTION·FAMILY** | ×22 | Reaction by the function of the year's god (YEAR_REACTION by FAMILY) | `TEMPLATED/tpl_year.json` | [00_NAMED/YEAR_REACTION_FAMILY/](../Database/templates/by_axis/json/00_NAMED/YEAR_REACTION_FAMILY/README.md) |
-| **YEAR_REACTION·FAMILY·STRENGTH** | ×42 | Reaction by function and strength (YEAR_REACTION·FAMILY by STRENGTH) | `TEMPLATED/tpl_year.json` | [00_NAMED/YEAR_REACTION_FAMILY_STRENGTH/](../Database/templates/by_axis/json/00_NAMED/YEAR_REACTION_FAMILY_STRENGTH/README.md) |
-| **MEET_KIND** | ×4 | Rare meetings of a year sign | `TEMPLATED/tpl_year.json` | [00_NAMED/MEET_KIND/](../Database/templates/by_axis/json/00_NAMED/MEET_KIND/README.md) |
-| **TURN_KIND·POLE** | ×9 | Turning month by grow, release, even (TURN_KIND by POLE) | `TEMPLATED/tpl_year.json` | [00_NAMED/TURN_KIND_POLE/](../Database/templates/by_axis/json/00_NAMED/TURN_KIND_POLE/README.md) |
-| **DOMAIN_STATE** | ×4 | How a period touches a part of life | `00_NAMED/DOMAIN_STATE/domain_states.json` | [00_NAMED/DOMAIN_STATE/](../Database/templates/by_axis/json/00_NAMED/DOMAIN_STATE/README.md) |
-| **EVENT_KIND** | ×6 | The six landings | `00_NAMED/EVENT_KIND/event_kinds.json` | [00_NAMED/EVENT_KIND/](../Database/templates/by_axis/json/00_NAMED/EVENT_KIND/README.md) |
-| **EVENT_KIND·GATE** | ×24 | Landing by the gate it lands on (EVENT_KIND by GATE) | `TEMPLATED/tpl_almanac.json`, `TEMPLATED/tpl_chapters.json`, `TEMPLATED/tpl_depth.json`, `TEMPLATED/tpl_year.json` | [00_NAMED/EVENT_KIND_GATE/](../Database/templates/by_axis/json/00_NAMED/EVENT_KIND_GATE/README.md) |
-| **LANDING** | ×25 | The lead landing of a period, or none (EVENT_KIND·GATE) | `TEMPLATED/tpl_year.json` | [00_NAMED/LANDING/](../Database/templates/by_axis/json/00_NAMED/LANDING/README.md) |
-| **LEAD_KIND** | ×12 | What leads a period | `00_NAMED/LEAD_KIND/lead_kinds.json` | [00_NAMED/LEAD_KIND/](../Database/templates/by_axis/json/00_NAMED/LEAD_KIND/README.md) |
-| **PILLAR_ECHO** | ×2 | The reader's own day comes back | `TEMPLATED/tpl_almanac.json` | [00_NAMED/PILLAR_ECHO/](../Database/templates/by_axis/json/00_NAMED/PILLAR_ECHO/README.md) |
-| **PERIOD_LEAD** | ×37 | The lead of a period, in full (LEAD_KIND by GATE by MARK by STAR_DAY) | `TEMPLATED/tpl_almanac.json` | [00_NAMED/PERIOD_LEAD/](../Database/templates/by_axis/json/00_NAMED/PERIOD_LEAD/README.md) |
-| **MARK** | ×5 | The marks of a reader's calendar | `TEMPLATED/tpl_almanac.json` | [00_NAMED/MARK/](../Database/templates/by_axis/json/00_NAMED/MARK/README.md) |
-| **STAR_DAY** | ×8 | The stars of a passing day | `TEMPLATED/tpl_almanac.json` | [00_NAMED/STAR_DAY/](../Database/templates/by_axis/json/00_NAMED/STAR_DAY/README.md) |
-| **DAY_SIGN** | ×8 | The signs of a day's lead | the icon set | [00_NAMED/DAY_SIGN/](../Database/templates/by_axis/json/00_NAMED/DAY_SIGN/README.md) |
+| **HEXAGRAM** | ×64 | The sixty-four hexagrams | `TEMPLATED/tpl_year.json`, the engine (worked out), `HEXAGRAM/hexagrams.json` | [HEXAGRAM/](../Database/templates/by_axis/json/HEXAGRAM/README.md) |
+| **LEVEL** | ×5 | The five levels of a measure | `LEVEL/levels.json` | [LEVEL/](../Database/templates/by_axis/json/LEVEL/README.md) |
+| **THREAD_STAND** | ×5 | The five stands on a thread | `THREAD_STAND/thread_stands.json` | [THREAD_STAND/](../Database/templates/by_axis/json/THREAD_STAND/README.md) |
+| **LIFT** | ×5 | The lift of a period | `LIFT/lifts.json` | [LIFT/](../Database/templates/by_axis/json/LIFT/README.md) |
+| **FAMILY·PERIOD·POLE** | ×13 | Function of a period's energy by grow, release, even (FAMILY by POLE) | `TEMPLATED/tpl_almanac.json`, `TEMPLATED/tpl_year.json` | [FAMILY_PERIOD_POLE/](../Database/templates/by_axis/json/FAMILY_PERIOD_POLE/README.md) |
+| **GROUND** | ×5 | The ground under a period's energy | `TEMPLATED/tpl_almanac.json` | [GROUND/](../Database/templates/by_axis/json/GROUND/README.md) |
+| **GROUND·DIRECTION** | ×10 | Ground by grow or release (GROUND by DIRECTION) | `TEMPLATED/tpl_chapters.json` | [GROUND_DIRECTION/](../Database/templates/by_axis/json/GROUND_DIRECTION/README.md) |
+| **NEED_STATE** | ×7 | What the chart needs | `TEMPLATED/tpl_type.json` | [NEED_STATE/](../Database/templates/by_axis/json/NEED_STATE/README.md) |
+| **BRIDGE** | ×2 | The two bridging cases | `TEMPLATED/tpl_ladder.json` | [BRIDGE/](../Database/templates/by_axis/json/BRIDGE/README.md) |
+| **STRENGTH_TEST_OUTCOME** | ×4 | The outcomes of the strength score | `TEMPLATED/tpl_codex_tests.json` | [STRENGTH_TEST_OUTCOME/](../Database/templates/by_axis/json/STRENGTH_TEST_OUTCOME/README.md) |
+| **TEST_RESULT** | ×3 | The result of one strength test | `TEMPLATED/tpl_codex_tests.json` | [TEST_RESULT/](../Database/templates/by_axis/json/TEST_RESULT/README.md) |
+| **STRUCTURE_RULE** | ×9 | The rule that named the structure | `TEMPLATED/tpl_depth.json` | [STRUCTURE_RULE/](../Database/templates/by_axis/json/STRUCTURE_RULE/README.md) |
+| **STRUCTURE_STATE** | ×87 | The state of a structure (STRUCTURE by STRUCTURE_STATUS by BREAKER by BREAKER_DETAIL) | `TEMPLATED/tpl_depth.json` | [STRUCTURE_STATE/](../Database/templates/by_axis/json/STRUCTURE_STATE/README.md) |
+| **SHOWN** | ×3 | Shown, rooted, hidden | `SHOWN/shown.json` | [SHOWN/](../Database/templates/by_axis/json/SHOWN/README.md) |
+| **BOND·GATE_SET** | ×41 | Bond by the gates it joins (BOND by GATE_SET) | `TEMPLATED/tpl_depth.json` | [BOND_GATE_SET/](../Database/templates/by_axis/json/BOND_GATE_SET/README.md) |
+| **YEAR_REACTION** | ×14 | The reactions of a year | `YEAR_REACTION/year_reactions.json` | [YEAR_REACTION/](../Database/templates/by_axis/json/YEAR_REACTION/README.md) |
+| **YEAR_REACTION·FAMILY** | ×22 | Reaction by the function of the year's god (YEAR_REACTION by FAMILY) | `TEMPLATED/tpl_year.json` | [YEAR_REACTION_FAMILY/](../Database/templates/by_axis/json/YEAR_REACTION_FAMILY/README.md) |
+| **YEAR_REACTION·FAMILY·STRENGTH** | ×42 | Reaction by function and strength (YEAR_REACTION·FAMILY by STRENGTH) | `TEMPLATED/tpl_year.json` | [YEAR_REACTION_FAMILY_STRENGTH/](../Database/templates/by_axis/json/YEAR_REACTION_FAMILY_STRENGTH/README.md) |
+| **MEET_KIND** | ×4 | Rare meetings of a year sign | `TEMPLATED/tpl_year.json` | [MEET_KIND/](../Database/templates/by_axis/json/MEET_KIND/README.md) |
+| **TURN_KIND·POLE** | ×9 | Turning month by grow, release, even (TURN_KIND by POLE) | `TEMPLATED/tpl_year.json` | [TURN_KIND_POLE/](../Database/templates/by_axis/json/TURN_KIND_POLE/README.md) |
+| **DOMAIN_STATE** | ×4 | How a period touches a part of life | `DOMAIN_STATE/domain_states.json` | [DOMAIN_STATE/](../Database/templates/by_axis/json/DOMAIN_STATE/README.md) |
+| **EVENT_KIND** | ×6 | The six landings | `EVENT_KIND/event_kinds.json` | [EVENT_KIND/](../Database/templates/by_axis/json/EVENT_KIND/README.md) |
+| **EVENT_KIND·GATE** | ×24 | Landing by the gate it lands on (EVENT_KIND by GATE) | `TEMPLATED/tpl_almanac.json`, `TEMPLATED/tpl_chapters.json`, `TEMPLATED/tpl_depth.json`, `TEMPLATED/tpl_year.json` | [EVENT_KIND_GATE/](../Database/templates/by_axis/json/EVENT_KIND_GATE/README.md) |
+| **LANDING** | ×25 | The lead landing of a period, or none (EVENT_KIND·GATE) | `TEMPLATED/tpl_year.json` | [LANDING/](../Database/templates/by_axis/json/LANDING/README.md) |
+| **LEAD_KIND** | ×12 | What leads a period | `LEAD_KIND/lead_kinds.json` | [LEAD_KIND/](../Database/templates/by_axis/json/LEAD_KIND/README.md) |
+| **PILLAR_ECHO** | ×2 | The reader's own day comes back | `TEMPLATED/tpl_almanac.json` | [PILLAR_ECHO/](../Database/templates/by_axis/json/PILLAR_ECHO/README.md) |
+| **PERIOD_LEAD** | ×37 | The lead of a period, in full (LEAD_KIND by GATE by MARK by STAR_DAY) | `TEMPLATED/tpl_almanac.json` | [PERIOD_LEAD/](../Database/templates/by_axis/json/PERIOD_LEAD/README.md) |
+| **MARK** | ×5 | The marks of a reader's calendar | `TEMPLATED/tpl_almanac.json` | [MARK/](../Database/templates/by_axis/json/MARK/README.md) |
+| **STAR_DAY** | ×8 | The stars of a passing day | `TEMPLATED/tpl_almanac.json` | [STAR_DAY/](../Database/templates/by_axis/json/STAR_DAY/README.md) |
+| **DAY_SIGN** | ×8 | The signs of a day's lead | the icon set | [DAY_SIGN/](../Database/templates/by_axis/json/DAY_SIGN/README.md) |
 
 **Classes of the calendar (4).**
 
 | Axis (archetype class) | Count | What its archetypes are | Where its content lives | Card and templates |
 |---|---|---|---|---|
-| **ANIMAL** | ×12 | The twelve animals | `00_NAMED/ANIMAL/animals.json` | [00_NAMED/ANIMAL/](../Database/templates/by_axis/json/00_NAMED/ANIMAL/README.md) |
-| **PERIOD** | ×3 | Day, month, year | the engine (worked out) | [00_NAMED/PERIOD/](../Database/templates/by_axis/json/00_NAMED/PERIOD/README.md) |
-| **TIME_SPAN** | ×5 | Chapter, decade, year, month, day | the engine (worked out) | [00_NAMED/TIME_SPAN/](../Database/templates/by_axis/json/00_NAMED/TIME_SPAN/README.md) |
-| **LUNAR_SIDE** | ×2 | Lunar New Year before or after 立春 | `TEMPLATED/tpl_year.json` | [00_NAMED/LUNAR_SIDE/](../Database/templates/by_axis/json/00_NAMED/LUNAR_SIDE/README.md) |
+| **ANIMAL** | ×12 | The twelve animals | `ANIMAL/animals.json` | [ANIMAL/](../Database/templates/by_axis/json/ANIMAL/README.md) |
+| **PERIOD** | ×3 | Day, month, year | the engine (worked out) | [PERIOD/](../Database/templates/by_axis/json/PERIOD/README.md) |
+| **TIME_SPAN** | ×5 | Chapter, decade, year, month, day | the engine (worked out) | [TIME_SPAN/](../Database/templates/by_axis/json/TIME_SPAN/README.md) |
+| **LUNAR_SIDE** | ×2 | Lunar New Year before or after 立春 | `TEMPLATED/tpl_year.json` | [LUNAR_SIDE/](../Database/templates/by_axis/json/LUNAR_SIDE/README.md) |
 
 **Classes of two charts (5).**
 
 | Axis (archetype class) | Count | What its archetypes are | Where its content lives | Card and templates |
 |---|---|---|---|---|
-| **TIE** | ×7 | How two branches stand | `00_NAMED/TIE/ties.json` | [00_NAMED/TIE/](../Database/templates/by_axis/json/00_NAMED/TIE/README.md) |
-| **ELEMENT_PAIR_UNORDERED** | ×15 | Two Day Master elements, in either order (ELEMENT by ELEMENT) | `TEMPLATED/tpl_compat.json` | [00_NAMED/ELEMENT_PAIR_UNORDERED/](../Database/templates/by_axis/json/00_NAMED/ELEMENT_PAIR_UNORDERED/README.md) |
-| **PAIR_RELATION** | ×5 | How one element stands to the other | `TEMPLATED/tpl_compat.json`, `00_NAMED/PAIR_RELATION/pair_relations.json` | [00_NAMED/PAIR_RELATION/](../Database/templates/by_axis/json/00_NAMED/PAIR_RELATION/README.md) |
-| **COMPAT_ART** | ×11 | The picture class of a pair (ELEMENT by ELEMENT) | picture files | [00_NAMED/COMPAT_ART/](../Database/templates/by_axis/json/00_NAMED/COMPAT_ART/README.md) |
-| **PAIR** | ×1 | The pair of charts | the engine (worked out) | [00_NAMED/PAIR/](../Database/templates/by_axis/json/00_NAMED/PAIR/README.md) |
+| **TIE** | ×7 | How two branches stand | `TIE/ties.json` | [TIE/](../Database/templates/by_axis/json/TIE/README.md) |
+| **ELEMENT_PAIR_UNORDERED** | ×15 | Two Day Master elements, in either order (ELEMENT by ELEMENT) | `TEMPLATED/tpl_compat.json` | [ELEMENT_PAIR_UNORDERED/](../Database/templates/by_axis/json/ELEMENT_PAIR_UNORDERED/README.md) |
+| **PAIR_RELATION** | ×5 | How one element stands to the other | `TEMPLATED/tpl_compat.json`, `PAIR_RELATION/pair_relations.json` | [PAIR_RELATION/](../Database/templates/by_axis/json/PAIR_RELATION/README.md) |
+| **COMPAT_ART** | ×11 | The picture class of a pair (ELEMENT by ELEMENT) | picture files | [COMPAT_ART/](../Database/templates/by_axis/json/COMPAT_ART/README.md) |
+| **PAIR** | ×1 | The pair of charts | the engine (worked out) | [PAIR/](../Database/templates/by_axis/json/PAIR/README.md) |
 
 <!-- GENERATED:datamap:rea01_named END -->
 
@@ -202,7 +202,7 @@ Born 1995-04-29 at 18:00 in Beijing → pillars 乙亥 / 庚辰 / 庚寅 / 乙�
 The data variable map (REA_03, rebuilt 2026-12-04 for the Beta 1 design) traced every field of the UI to its variable and its axis family. It found classes of archetypes this document did not name, and classes it names that the code no longer keys content by. The list below is written by `Elementum_App/tools/build-data-var-map.mjs` from `Reading/Database/datamap/axes.json`. The full catalogue, with the basis, the proof and the members of every axis, is REA_03 M3. The taxonomy table was left as it was finalized until 2026-12-05, when the owner named 76 of these classes in the table "The axes of the map, named on 2026-12-05" under it. That table is made from the map's source, so a change to `Reading/Database/datamap/axes.json` rewrites its rows on the next run of the map tool.
 
 <!-- GENERATED:datamap:rea01 START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash a5af2f4f28f8). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash b88f3e2cf76d). Do not edit between the marks. -->
 
 The map of 2026-12-04 holds 133 axes: 122 live and 11 obsolete. 101 of the live ones had no folder of their own in the station and no name in this document. On 2026-12-05 the owner named 76 of them in the table under the taxonomy. 25 are still new.
 

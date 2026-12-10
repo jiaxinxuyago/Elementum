@@ -1,0 +1,106 @@
+{
+  "$template": "code.ChartResonanceScreen.HOURS",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable code.ChartResonanceScreen.HOURS, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:fc9be63910dc89d6437ea1ad558a3299636deb436590c8b15810f2e1a7ca69f3",
+  "seal_parts": "2f9173c4dc78feed1bdf8e9bbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccd44a606a377727d50957973fe8248ad1c283af7f0649381348e8a96a5ebd9930dca05c93f9d4ce189e8961ced5a3cbd74232d87d91a13ed07a3c203d6991490f396da81185e60cf8a18b49fa67f9d43ee0c7aa2276d7497addf724a812ec5c5aa2098d23215afdeec48518bad61658d1b8fbe76fb7f79a9aebbf71b128993eb0b6f70c7bb386a80b0d3dbf5117d5a40dc3580886cc43fc4a6f5415d8b4f5b1721804971bea9c689d90f946b741de0da687a5b0ab9d288aaa6c576169cdc9182711f79723eb45db6e549350cb745904ec82f633f42f91c94f9a0bf6107c99daea2cf8c8711d0165fdcfe5063f598b96475eb3863fdcaeafa3a9c5a749b10f9be98bcfad272243216aa440ca626167e0b1d282159a",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "code.ChartResonanceScreen.HOURS",
+    "name": "The twelve branch hours of the hour finder (sign, animal, clock window)",
+    "type": "text.vocab",
+    "status": "live"
+  },
+  "axis": {
+    "id": "BRANCH",
+    "display": "BRANCH",
+    "name": "The twelve branches",
+    "count": 12,
+    "folder": "Reading/Database/templates/by_axis/json/BRANCH/"
+  },
+  "forms": {
+    "count": 3,
+    "axis": "PART",
+    "names": [
+      "part 1",
+      "part 2",
+      "part 3"
+    ]
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 36,
+    "units": 36,
+    "written": 36,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
+  },
+  "content_lives_today": {
+    "words": "The station file Reading/Database/templates/by_axis/json/BRANCH/branches.json, key candidates.hour.",
+    "source": {
+      "kind": "station",
+      "path": "BRANCH/branches.json",
+      "key": "candidates.hour"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
+  },
+  "slot_count": {
+    "slots": 36,
+    "pointer": 36,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 0
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"hour[\"子\"].sign","member":"子","form":"sign","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/BRANCH/branches.json","key":"candidates.hour[\"子\"].sign"}},
+    {"slot":"hour[\"子\"].animal","member":"子","form":"animal","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/BRANCH/branches.json","key":"candidates.hour[\"子\"].animal"}},
+    {"slot":"hour[\"子\"].window","member":"子","form":"window","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/BRANCH/branches.json","key":"candidates.hour[\"子\"].window"}},
+    {"slot":"hour[\"丑\"].sign","member":"丑","form":"sign","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/BRANCH/branches.json","key":"candidates.hour[\"丑\"].sign"}},
+    {"slot":"hour[\"丑\"].animal","member":"丑","form":"animal","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/BRANCH/branches.json","key":"candidates.hour[\"丑\"].animal"}},
+    {"slot":"hour[\"丑\"].window","member":"丑","form":"window","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/BRANCH/branches.json","key":"candidates.hour[\"丑\"].window"}},
+    {"slot":"hour[\"寅\"].sign","member":"寅","form":"sign","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/BRANCH/branches.json","key":"candidates.hour[\"寅\"].sign"}},
+    {"slot":"hour[\"寅\"].animal","member":"寅","form":"animal","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/BRANCH/branches.json","key":"candidates.hour[\"寅\"].animal"}},
+    {"slot":"hour[\"寅\"].window","member":"寅","form":"window","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/BRANCH/branches.json","key":"candidates.hour[\"寅\"].window"}},
+    {"slot":"hour[\"卯\"].sign","member":"卯","form":"sign","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/BRANCH/branches.json","key":"candidates.hour[\"卯\"].sign"}},
+    {"slot":"hour[\"卯\"].animal","member":"卯","form":"animal","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/BRANCH/branches.json","key":"candidates.hour[\"卯\"].animal"}},
+    {"slot":"hour[\"卯\"].window","member":"卯","form":"window","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/BRANCH/branches.json","key":"candidates.hour[\"卯\"].window"}},
+    {"slot":"hour[\"辰\"].sign","member":"辰","form":"sign","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/BRANCH/branches.json","key":"candidates.hour[\"辰\"].sign"}},
+    {"slot":"hour[\"辰\"].animal","member":"辰","form":"animal","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/BRANCH/branches.json","key":"candidates.hour[\"辰\"].animal"}},
+    {"slot":"hour[\"辰\"].window","member":"辰","form":"window","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/BRANCH/branches.json","key":"candidates.hour[\"辰\"].window"}},
+    {"slot":"hour[\"巳\"].sign","member":"巳","form":"sign","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/BRANCH/branches.json","key":"candidates.hour[\"巳\"].sign"}},
+    {"slot":"hour[\"巳\"].animal","member":"巳","form":"animal","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/BRANCH/branches.json","key":"candidates.hour[\"巳\"].animal"}},
+    {"slot":"hour[\"巳\"].window","member":"巳","form":"window","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/BRANCH/branches.json","key":"candidates.hour[\"巳\"].window"}},
+    {"slot":"hour[\"午\"].sign","member":"午","form":"sign","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/BRANCH/branches.json","key":"candidates.hour[\"午\"].sign"}},
+    {"slot":"hour[\"午\"].animal","member":"午","form":"animal","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/BRANCH/branches.json","key":"candidates.hour[\"午\"].animal"}},
+    {"slot":"hour[\"午\"].window","member":"午","form":"window","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/BRANCH/branches.json","key":"candidates.hour[\"午\"].window"}},
+    {"slot":"hour[\"未\"].sign","member":"未","form":"sign","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/BRANCH/branches.json","key":"candidates.hour[\"未\"].sign"}},
+    {"slot":"hour[\"未\"].animal","member":"未","form":"animal","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/BRANCH/branches.json","key":"candidates.hour[\"未\"].animal"}},
+    {"slot":"hour[\"未\"].window","member":"未","form":"window","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/BRANCH/branches.json","key":"candidates.hour[\"未\"].window"}},
+    {"slot":"hour[\"申\"].sign","member":"申","form":"sign","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/BRANCH/branches.json","key":"candidates.hour[\"申\"].sign"}},
+    {"slot":"hour[\"申\"].animal","member":"申","form":"animal","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/BRANCH/branches.json","key":"candidates.hour[\"申\"].animal"}},
+    {"slot":"hour[\"申\"].window","member":"申","form":"window","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/BRANCH/branches.json","key":"candidates.hour[\"申\"].window"}},
+    {"slot":"hour[\"酉\"].sign","member":"酉","form":"sign","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/BRANCH/branches.json","key":"candidates.hour[\"酉\"].sign"}},
+    {"slot":"hour[\"酉\"].animal","member":"酉","form":"animal","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/BRANCH/branches.json","key":"candidates.hour[\"酉\"].animal"}},
+    {"slot":"hour[\"酉\"].window","member":"酉","form":"window","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/BRANCH/branches.json","key":"candidates.hour[\"酉\"].window"}},
+    {"slot":"hour[\"戌\"].sign","member":"戌","form":"sign","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/BRANCH/branches.json","key":"candidates.hour[\"戌\"].sign"}},
+    {"slot":"hour[\"戌\"].animal","member":"戌","form":"animal","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/BRANCH/branches.json","key":"candidates.hour[\"戌\"].animal"}},
+    {"slot":"hour[\"戌\"].window","member":"戌","form":"window","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/BRANCH/branches.json","key":"candidates.hour[\"戌\"].window"}},
+    {"slot":"hour[\"亥\"].sign","member":"亥","form":"sign","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/BRANCH/branches.json","key":"candidates.hour[\"亥\"].sign"}},
+    {"slot":"hour[\"亥\"].animal","member":"亥","form":"animal","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/BRANCH/branches.json","key":"candidates.hour[\"亥\"].animal"}},
+    {"slot":"hour[\"亥\"].window","member":"亥","form":"window","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/BRANCH/branches.json","key":"candidates.hour[\"亥\"].window"}}
+  ]
+}

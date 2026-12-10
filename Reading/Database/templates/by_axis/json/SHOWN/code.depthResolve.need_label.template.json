@@ -1,0 +1,88 @@
+{
+  "$template": "code.depthResolve.need_label",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable code.depthResolve.need_label, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:5e2342533c82b6f9abfd1fb32dc96c00c1b495cc07e7f1a5a572fd14ccf2f7f4",
+  "seal_parts": "8d759c1cdc78feed3e55c2bebaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccf9491c34aab7e71e4adc7ed6e8248ad100a559f8fed26891b5b2e4ee2250fed9c54f7a56b5e0eaf3278e6a4849c964ded2ca98509e8961ced5a3cbd74232d87d7a3c203d6991490ffa52db1f434449b562f2096767f9d43e83a68af48519d79dcec794b712ec5c5a4109f584c3f96ac1c48518ba34ddd5525b023bfeb7f79a9aebbf71b128993eb0b6f70c7ba30e986059e8114bbc8ee49f27f0bed8870264e47970e5154ab83f45c6f670050a3345b2676f81d69e8e925fca994147372e8bc993868d69",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "code.depthResolve.need_label",
+    "name": "Label of a season need: the state word in the label and under the stem seal, the rank words, the lines of a stem the chart does not hold, and the frame of the label",
+    "type": "text.template",
+    "status": "live"
+  },
+  "axis": {
+    "id": "SHOWN",
+    "display": "SHOWN",
+    "name": "Shown, rooted, hidden",
+    "count": 3,
+    "folder": "Reading/Database/templates/by_axis/json/SHOWN/"
+  },
+  "members_beside_axis": {
+    "rank": "The rank of a need (first need, second need, third need, need, support): the same five words whatever the state.",
+    "absent": "A stem the season asks for that the chart does not hold: no state of SHOWN. The season figure prints one of two lines under its seal.",
+    "frame": "The frame of the label, which the rank word, the stem, the persona and the state word fill."
+  },
+  "forms": {
+    "count": 2,
+    "axis": "PART",
+    "names": [
+      "part 1",
+      "part 2"
+    ]
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 6,
+    "units": 13,
+    "written": 13,
+    "to_write": 0,
+    "written_and_out_of_reach": 1,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04. Why units are not the plain product: 13: two state words a state (word in the label, figure under the stem seal, 6), and the lines no state keys: four rank words a reader can meet, two lines for a stem the chart does not hold, and the frame of the label. One more word is written and out of reach: the rank word need, for a fourth first-rank need, and no cell of the season table (engine/depth/seasonTable.js) asks for more than three. 1 of the lines pointed at are written and no reader reaches them. The map names them (written_unreachable_cells), and each of their slots says out_of_reach. 8 of the lines sit on members beside the axis (rank, absent, frame): no member of SHOWN keys them. The map names each and why (members_beside_axis)."
+  },
+  "content_lives_today": {
+    "words": "The station file Reading/Database/templates/by_axis/json/SHOWN/shown.json, key candidates.need_label.",
+    "source": {
+      "kind": "station",
+      "path": "SHOWN/shown.json",
+      "key": "candidates.need_label"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
+  },
+  "slot_count": {
+    "slots": 14,
+    "pointer": 14,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 0
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"need_label.hidden.word","member":"hidden","form":"word","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/SHOWN/shown.json","key":"candidates.need_label.hidden.word"}},
+    {"slot":"need_label.hidden.figure","member":"hidden","form":"figure","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/SHOWN/shown.json","key":"candidates.need_label.hidden.figure"}},
+    {"slot":"need_label.rooted.word","member":"rooted","form":"word","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/SHOWN/shown.json","key":"candidates.need_label.rooted.word"}},
+    {"slot":"need_label.rooted.figure","member":"rooted","form":"figure","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/SHOWN/shown.json","key":"candidates.need_label.rooted.figure"}},
+    {"slot":"need_label.shown.word","member":"shown","form":"word","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/SHOWN/shown.json","key":"candidates.need_label.shown.word"}},
+    {"slot":"need_label.shown.figure","member":"shown","form":"figure","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/SHOWN/shown.json","key":"candidates.need_label.shown.figure"}},
+    {"slot":"need_label.rank.first","member":"rank","form":"first","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/SHOWN/shown.json","key":"candidates.need_label.rank.first"}},
+    {"slot":"need_label.rank.second","member":"rank","form":"second","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/SHOWN/shown.json","key":"candidates.need_label.rank.second"}},
+    {"slot":"need_label.rank.third","member":"rank","form":"third","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/SHOWN/shown.json","key":"candidates.need_label.rank.third"}},
+    {"slot":"need_label.rank.need","member":"rank","form":"need","state":"pointer","out_of_reach":"Written, and no reader reaches it: the map names this cell under written_unreachable_cells. Its words stay where they are.","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/SHOWN/shown.json","key":"candidates.need_label.rank.need"}},
+    {"slot":"need_label.rank.support","member":"rank","form":"support","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/SHOWN/shown.json","key":"candidates.need_label.rank.support"}},
+    {"slot":"need_label.absent.chart","member":"absent","form":"chart","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/SHOWN/shown.json","key":"candidates.need_label.absent.chart"}},
+    {"slot":"need_label.absent.known_gates","member":"absent","form":"known_gates","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/SHOWN/shown.json","key":"candidates.need_label.absent.known_gates"}},
+    {"slot":"need_label.frame","member":"frame","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/SHOWN/shown.json","key":"candidates.need_label.frame"}}
+  ]
+}

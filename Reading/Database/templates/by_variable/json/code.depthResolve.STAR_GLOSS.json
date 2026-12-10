@@ -18,7 +18,7 @@
     "waits_behind": "tpl_stars · STAR · line, reading and arriving: all are written, so no draft line shows",
     "source": {
       "kind": "station",
-      "path": "00_NAMED/STAR/stars.json",
+      "path": "STAR/stars.json",
       "key": "candidates.gloss"
     },
     "flags": [],

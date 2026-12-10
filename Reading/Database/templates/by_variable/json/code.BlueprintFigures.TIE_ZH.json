@@ -17,7 +17,7 @@
     "status": "live",
     "source": {
       "kind": "station",
-      "path": "00_NAMED/BOND/bonds.json",
+      "path": "BOND/bonds.json",
       "key": "candidates.sign_zh"
     },
     "flags": [],

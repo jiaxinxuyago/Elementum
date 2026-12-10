@@ -1,0 +1,128 @@
+{
+  "$template": "tpl_chapters · TEMPLATED · ground",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable tpl_chapters · TEMPLATED · ground, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:83d254a24db1698c4839ba8c6b91256c8d2661e12704d40e73bf22aae08a057a",
+  "seal_parts": "eceb15c1dc78feed4f80aa83baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc038f7c4bcfeb93de23042d06e8248ad1cda19cd936bbbe8e7088a91d112f75214342dff1d2ca9850aad5d64ae8acc0f4f8c31f9e717ff2e05867d9f4e3fc6940cb91e95d8747714bd80d104095bd692167f9d43e83a68af458b92136cd07893c12ec5c5ac854c5f4fd3eb859c48518ba0d831b7b2584018b47f52bffb7f79a9aebbf71b1ba6ec7d1b6f70c7bec8d52e11ea6243cfd538d65279c2fabf0d612e217c2d8ffe26e27c434fa6d8363f41d2ad8068d26780d2e772e9c9414d25ae7e701f3169b37806f1d9df575a17a8d4ea778ddc91e965376a8dd938238c96c5a0d1f5cffac3b5dd02f8095b4031024a0a013b12fc3caae4da8e69fcb65d06b42511cfb6b98dbe217959d64d899eee0cd906efcd32fd2eac26064112067df456c73fc6c94e91cfffacd518688dc7f11eaff014a9524e2a587d35b3ff7fe76c9ac44332f921a4696c5f655ce33c636ecc8116f2a9f93d9fcf73d71ed1930671bf9935af04d9e",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "tpl_chapters · TEMPLATED · ground",
+    "name": "Ground line of a chapter or a decade",
+    "type": "text.reading",
+    "status": "live"
+  },
+  "axis": {
+    "id": "GROUND_DIRECTION",
+    "display": "GROUND·DIRECTION",
+    "name": "Ground by grow or release",
+    "count": 10,
+    "folder": "Reading/Database/templates/by_axis/json/GROUND_DIRECTION/"
+  },
+  "forms": {
+    "count": 2,
+    "axis": "TENSE",
+    "names": [
+      "form 1",
+      "form 2"
+    ]
+  },
+  "alternates": {
+    "count": 3,
+    "names": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  "numbers_of_the_map": {
+    "cells": 60,
+    "units": 43,
+    "written": 43,
+    "to_write": 0,
+    "written_and_out_of_reach": 1,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04. Why units are not the plain product: Units 43 of 44 written. Two moments (the line and its lived form) in an a and a b version are 40 lines, and four cells have a c version for a third use on one page. ground.matches.grow.lived.b was not met in 51,000 charts. 1 of the lines pointed at are written and no reader reaches them. The map counts them and does not name them."
+  },
+  "content_lives_today": {
+    "words": "The station file Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json, key candidates.units[\"TEMPLATED tpl_chapters · ground.drains.grow\"] and its family.",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_chapters.json",
+      "key": "candidates.units[\"TEMPLATED tpl_chapters · ground.drains.grow\"] and its family"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words.",
+    "unreachable": "No line is due here: the cell cannot occur, or no reader reaches it. \"cells\" says how many cells one row stands for."
+  },
+  "slot_count": {
+    "slots": 60,
+    "pointer": 44,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 16
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"TEMPLATED tpl_chapters · ground.feeds.grow","member":"feeds_grow","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json","key":"candidates.units[\"TEMPLATED tpl_chapters · ground.feeds.grow\"]"}},
+    {"slot":"TEMPLATED tpl_chapters · ground.feeds.grow.lived","member":"feeds_grow","form":"lived","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json","key":"candidates.units[\"TEMPLATED tpl_chapters · ground.feeds.grow.lived\"]"}},
+    {"slot":"TEMPLATED tpl_chapters · ground.feeds.grow.b","member":"feeds_grow","form":"b","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json","key":"candidates.units[\"TEMPLATED tpl_chapters · ground.feeds.grow.b\"]"}},
+    {"slot":"TEMPLATED tpl_chapters · ground.feeds.grow.lived.b","member":"feeds_grow","form":"lived.b","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json","key":"candidates.units[\"TEMPLATED tpl_chapters · ground.feeds.grow.lived.b\"]"}},
+    {"slot":"feeds_grow · no line","member":"feeds_grow","state":"unreachable","cells":2,"why":"Units 43 of 44 written. Two moments (the line and its lived form) in an a and a b version are 40 lines, and four cells have a c version for a third use on one page. ground.matches.grow.lived.b was not met in 51,000 charts."},
+    {"slot":"TEMPLATED tpl_chapters · ground.feeds.release","member":"feeds_release","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json","key":"candidates.units[\"TEMPLATED tpl_chapters · ground.feeds.release\"]"}},
+    {"slot":"TEMPLATED tpl_chapters · ground.feeds.release.lived","member":"feeds_release","form":"lived","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json","key":"candidates.units[\"TEMPLATED tpl_chapters · ground.feeds.release.lived\"]"}},
+    {"slot":"TEMPLATED tpl_chapters · ground.feeds.release.b","member":"feeds_release","form":"b","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json","key":"candidates.units[\"TEMPLATED tpl_chapters · ground.feeds.release.b\"]"}},
+    {"slot":"TEMPLATED tpl_chapters · ground.feeds.release.lived.b","member":"feeds_release","form":"lived.b","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json","key":"candidates.units[\"TEMPLATED tpl_chapters · ground.feeds.release.lived.b\"]"}},
+    {"slot":"TEMPLATED tpl_chapters · ground.feeds.release.c","member":"feeds_release","form":"c","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json","key":"candidates.units[\"TEMPLATED tpl_chapters · ground.feeds.release.c\"]"}},
+    {"slot":"feeds_release · no line","member":"feeds_release","state":"unreachable","cells":1,"why":"Units 43 of 44 written. Two moments (the line and its lived form) in an a and a b version are 40 lines, and four cells have a c version for a third use on one page. ground.matches.grow.lived.b was not met in 51,000 charts."},
+    {"slot":"TEMPLATED tpl_chapters · ground.drains.grow","member":"drains_grow","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json","key":"candidates.units[\"TEMPLATED tpl_chapters · ground.drains.grow\"]"}},
+    {"slot":"TEMPLATED tpl_chapters · ground.drains.grow.lived","member":"drains_grow","form":"lived","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json","key":"candidates.units[\"TEMPLATED tpl_chapters · ground.drains.grow.lived\"]"}},
+    {"slot":"TEMPLATED tpl_chapters · ground.drains.grow.b","member":"drains_grow","form":"b","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json","key":"candidates.units[\"TEMPLATED tpl_chapters · ground.drains.grow.b\"]"}},
+    {"slot":"TEMPLATED tpl_chapters · ground.drains.grow.lived.b","member":"drains_grow","form":"lived.b","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json","key":"candidates.units[\"TEMPLATED tpl_chapters · ground.drains.grow.lived.b\"]"}},
+    {"slot":"drains_grow · no line","member":"drains_grow","state":"unreachable","cells":2,"why":"Units 43 of 44 written. Two moments (the line and its lived form) in an a and a b version are 40 lines, and four cells have a c version for a third use on one page. ground.matches.grow.lived.b was not met in 51,000 charts."},
+    {"slot":"TEMPLATED tpl_chapters · ground.drains.release","member":"drains_release","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json","key":"candidates.units[\"TEMPLATED tpl_chapters · ground.drains.release\"]"}},
+    {"slot":"TEMPLATED tpl_chapters · ground.drains.release.lived","member":"drains_release","form":"lived","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json","key":"candidates.units[\"TEMPLATED tpl_chapters · ground.drains.release.lived\"]"}},
+    {"slot":"TEMPLATED tpl_chapters · ground.drains.release.b","member":"drains_release","form":"b","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json","key":"candidates.units[\"TEMPLATED tpl_chapters · ground.drains.release.b\"]"}},
+    {"slot":"TEMPLATED tpl_chapters · ground.drains.release.lived.b","member":"drains_release","form":"lived.b","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json","key":"candidates.units[\"TEMPLATED tpl_chapters · ground.drains.release.lived.b\"]"}},
+    {"slot":"drains_release · no line","member":"drains_release","state":"unreachable","cells":2,"why":"Units 43 of 44 written. Two moments (the line and its lived form) in an a and a b version are 40 lines, and four cells have a c version for a third use on one page. ground.matches.grow.lived.b was not met in 51,000 charts."},
+    {"slot":"TEMPLATED tpl_chapters · ground.presses.grow","member":"presses_grow","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json","key":"candidates.units[\"TEMPLATED tpl_chapters · ground.presses.grow\"]"}},
+    {"slot":"TEMPLATED tpl_chapters · ground.presses.grow.lived","member":"presses_grow","form":"lived","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json","key":"candidates.units[\"TEMPLATED tpl_chapters · ground.presses.grow.lived\"]"}},
+    {"slot":"TEMPLATED tpl_chapters · ground.presses.grow.b","member":"presses_grow","form":"b","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json","key":"candidates.units[\"TEMPLATED tpl_chapters · ground.presses.grow.b\"]"}},
+    {"slot":"TEMPLATED tpl_chapters · ground.presses.grow.lived.b","member":"presses_grow","form":"lived.b","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json","key":"candidates.units[\"TEMPLATED tpl_chapters · ground.presses.grow.lived.b\"]"}},
+    {"slot":"TEMPLATED tpl_chapters · ground.presses.grow.c","member":"presses_grow","form":"c","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json","key":"candidates.units[\"TEMPLATED tpl_chapters · ground.presses.grow.c\"]"}},
+    {"slot":"presses_grow · no line","member":"presses_grow","state":"unreachable","cells":1,"why":"Units 43 of 44 written. Two moments (the line and its lived form) in an a and a b version are 40 lines, and four cells have a c version for a third use on one page. ground.matches.grow.lived.b was not met in 51,000 charts."},
+    {"slot":"TEMPLATED tpl_chapters · ground.presses.release","member":"presses_release","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json","key":"candidates.units[\"TEMPLATED tpl_chapters · ground.presses.release\"]"}},
+    {"slot":"TEMPLATED tpl_chapters · ground.presses.release.lived","member":"presses_release","form":"lived","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json","key":"candidates.units[\"TEMPLATED tpl_chapters · ground.presses.release.lived\"]"}},
+    {"slot":"TEMPLATED tpl_chapters · ground.presses.release.b","member":"presses_release","form":"b","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json","key":"candidates.units[\"TEMPLATED tpl_chapters · ground.presses.release.b\"]"}},
+    {"slot":"TEMPLATED tpl_chapters · ground.presses.release.lived.b","member":"presses_release","form":"lived.b","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json","key":"candidates.units[\"TEMPLATED tpl_chapters · ground.presses.release.lived.b\"]"}},
+    {"slot":"presses_release · no line","member":"presses_release","state":"unreachable","cells":2,"why":"Units 43 of 44 written. Two moments (the line and its lived form) in an a and a b version are 40 lines, and four cells have a c version for a third use on one page. ground.matches.grow.lived.b was not met in 51,000 charts."},
+    {"slot":"TEMPLATED tpl_chapters · ground.resists.grow","member":"resists_grow","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json","key":"candidates.units[\"TEMPLATED tpl_chapters · ground.resists.grow\"]"}},
+    {"slot":"TEMPLATED tpl_chapters · ground.resists.grow.lived","member":"resists_grow","form":"lived","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json","key":"candidates.units[\"TEMPLATED tpl_chapters · ground.resists.grow.lived\"]"}},
+    {"slot":"TEMPLATED tpl_chapters · ground.resists.grow.b","member":"resists_grow","form":"b","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json","key":"candidates.units[\"TEMPLATED tpl_chapters · ground.resists.grow.b\"]"}},
+    {"slot":"TEMPLATED tpl_chapters · ground.resists.grow.lived.b","member":"resists_grow","form":"lived.b","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json","key":"candidates.units[\"TEMPLATED tpl_chapters · ground.resists.grow.lived.b\"]"}},
+    {"slot":"TEMPLATED tpl_chapters · ground.resists.grow.c","member":"resists_grow","form":"c","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json","key":"candidates.units[\"TEMPLATED tpl_chapters · ground.resists.grow.c\"]"}},
+    {"slot":"resists_grow · no line","member":"resists_grow","state":"unreachable","cells":1,"why":"Units 43 of 44 written. Two moments (the line and its lived form) in an a and a b version are 40 lines, and four cells have a c version for a third use on one page. ground.matches.grow.lived.b was not met in 51,000 charts."},
+    {"slot":"TEMPLATED tpl_chapters · ground.resists.release","member":"resists_release","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json","key":"candidates.units[\"TEMPLATED tpl_chapters · ground.resists.release\"]"}},
+    {"slot":"TEMPLATED tpl_chapters · ground.resists.release.lived","member":"resists_release","form":"lived","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json","key":"candidates.units[\"TEMPLATED tpl_chapters · ground.resists.release.lived\"]"}},
+    {"slot":"TEMPLATED tpl_chapters · ground.resists.release.b","member":"resists_release","form":"b","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json","key":"candidates.units[\"TEMPLATED tpl_chapters · ground.resists.release.b\"]"}},
+    {"slot":"TEMPLATED tpl_chapters · ground.resists.release.lived.b","member":"resists_release","form":"lived.b","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json","key":"candidates.units[\"TEMPLATED tpl_chapters · ground.resists.release.lived.b\"]"}},
+    {"slot":"resists_release · no line","member":"resists_release","state":"unreachable","cells":2,"why":"Units 43 of 44 written. Two moments (the line and its lived form) in an a and a b version are 40 lines, and four cells have a c version for a third use on one page. ground.matches.grow.lived.b was not met in 51,000 charts."},
+    {"slot":"TEMPLATED tpl_chapters · ground.matches.grow","member":"matches_grow","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json","key":"candidates.units[\"TEMPLATED tpl_chapters · ground.matches.grow\"]"}},
+    {"slot":"TEMPLATED tpl_chapters · ground.matches.grow.lived","member":"matches_grow","form":"lived","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json","key":"candidates.units[\"TEMPLATED tpl_chapters · ground.matches.grow.lived\"]"}},
+    {"slot":"TEMPLATED tpl_chapters · ground.matches.grow.b","member":"matches_grow","form":"b","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json","key":"candidates.units[\"TEMPLATED tpl_chapters · ground.matches.grow.b\"]"}},
+    {"slot":"TEMPLATED tpl_chapters · ground.matches.grow.lived.b","member":"matches_grow","form":"lived.b","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json","key":"candidates.units[\"TEMPLATED tpl_chapters · ground.matches.grow.lived.b\"]"}},
+    {"slot":"matches_grow · no line","member":"matches_grow","state":"unreachable","cells":2,"why":"Units 43 of 44 written. Two moments (the line and its lived form) in an a and a b version are 40 lines, and four cells have a c version for a third use on one page. ground.matches.grow.lived.b was not met in 51,000 charts."},
+    {"slot":"TEMPLATED tpl_chapters · ground.matches.release","member":"matches_release","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json","key":"candidates.units[\"TEMPLATED tpl_chapters · ground.matches.release\"]"}},
+    {"slot":"TEMPLATED tpl_chapters · ground.matches.release.lived","member":"matches_release","form":"lived","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json","key":"candidates.units[\"TEMPLATED tpl_chapters · ground.matches.release.lived\"]"}},
+    {"slot":"TEMPLATED tpl_chapters · ground.matches.release.b","member":"matches_release","form":"b","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json","key":"candidates.units[\"TEMPLATED tpl_chapters · ground.matches.release.b\"]"}},
+    {"slot":"TEMPLATED tpl_chapters · ground.matches.release.lived.b","member":"matches_release","form":"lived.b","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json","key":"candidates.units[\"TEMPLATED tpl_chapters · ground.matches.release.lived.b\"]"}},
+    {"slot":"TEMPLATED tpl_chapters · ground.matches.release.c","member":"matches_release","form":"c","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json","key":"candidates.units[\"TEMPLATED tpl_chapters · ground.matches.release.c\"]"}},
+    {"slot":"matches_release · no line","member":"matches_release","state":"unreachable","cells":1,"why":"Units 43 of 44 written. Two moments (the line and its lived form) in an a and a b version are 40 lines, and four cells have a c version for a third use on one page. ground.matches.grow.lived.b was not met in 51,000 charts."}
+  ]
+}

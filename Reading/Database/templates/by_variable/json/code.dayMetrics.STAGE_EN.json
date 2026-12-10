@@ -17,7 +17,7 @@
     "status": "live",
     "source": {
       "kind": "station",
-      "path": "00_NAMED/LIFE_STAGE/life_stages.json",
+      "path": "LIFE_STAGE/life_stages.json",
       "key": "candidates.name_en"
     },
     "flags": [],

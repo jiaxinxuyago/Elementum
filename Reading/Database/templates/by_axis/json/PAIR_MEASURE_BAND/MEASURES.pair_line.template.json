@@ -1,0 +1,87 @@
+{
+  "$template": "MEASURES.pair_line",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable MEASURES.pair_line: nothing is written yet, and all 21 slots are empty and wait for a writer. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:f552ee87d61b6fa620edc1f55436808debab97d9766aba34f0be10791598886a",
+  "seal_parts": "ac758dcfdc78feed3e54f2f3baca5990494b8e2aeef802ee943f7a5382c0726e9904f8cc3f1e954de5879e2e23042d06380c3b972fd46eab9c68f50b8527fcf16d675750cd318a4ba06f81d374d511c332b6fa9d7a3c203d6991490f8be6b3976e052f79a5073a4ee8701cd0e0c7aa2276d7497a3bd9cdaf12ec5c5a2409fa0da12f2ec519cc2e1e06106d12a6a1400bb7f79a9aa5bb94cb28993eb0b6f70c7b79f1fbe97b60cc2b347dd2ed85ec3e178ff35eca5352a98a4cdedf3b550ceb232d43f23dea28b4e1ce696f7c06d6795257094ba8077c5b163a689c264b8d209110071f05d8f23dec9cfa2234579c1ea268622370",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "Write a line into \"value\" of a slot whose state is empty (21 here). Change nothing else. The tool keeps every value on its next run and the index counts it.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "MEASURES.pair_line",
+    "name": "Pair measure line (a line for each band or stand)",
+    "type": "text.reading",
+    "status": "planned"
+  },
+  "axis": {
+    "id": "PAIR_MEASURE_BAND",
+    "display": "PAIR_MEASURE·BAND",
+    "name": "Pair measure by band",
+    "count": 21,
+    "folder": "Reading/Database/templates/by_axis/json/PAIR_MEASURE_BAND/"
+  },
+  "forms": {
+    "count": 1,
+    "axis": null,
+    "names": []
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 21,
+    "units": 21,
+    "written": 0,
+    "to_write": 21,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
+  },
+  "content_lives_today": {
+    "words": "The station file Reading/Database/templates/by_axis/json/PAIR_MEASURE_BAND/pair_measure_bands.json, key candidates.line.",
+    "source": {
+      "kind": "station",
+      "path": "PAIR_MEASURE_BAND/pair_measure_bands.json",
+      "key": "candidates.line"
+    }
+  },
+  "slot_states": {
+    "empty": "Nothing is written yet. A writer puts the line in \"value\"."
+  },
+  "slot_count": {
+    "slots": 21,
+    "pointer": 0,
+    "computed": 0,
+    "to_write": 21,
+    "unreachable": 0
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"chemistry=Chemistry_low","member":"chemistry=Chemistry_low","state":"empty","value":""},
+    {"slot":"chemistry=Chemistry_mid","member":"chemistry=Chemistry_mid","state":"empty","value":""},
+    {"slot":"chemistry=Chemistry_high","member":"chemistry=Chemistry_high","state":"empty","value":""},
+    {"slot":"comfort=Comfort_low","member":"comfort=Comfort_low","state":"empty","value":""},
+    {"slot":"comfort=Comfort_mid","member":"comfort=Comfort_mid","state":"empty","value":""},
+    {"slot":"comfort=Comfort_high","member":"comfort=Comfort_high","state":"empty","value":""},
+    {"slot":"trust=Trust_low","member":"trust=Trust_low","state":"empty","value":""},
+    {"slot":"trust=Trust_mid","member":"trust=Trust_mid","state":"empty","value":""},
+    {"slot":"trust=Trust_high","member":"trust=Trust_high","state":"empty","value":""},
+    {"slot":"growth=Growth_low","member":"growth=Growth_low","state":"empty","value":""},
+    {"slot":"growth=Growth_mid","member":"growth=Growth_mid","state":"empty","value":""},
+    {"slot":"growth=Growth_high","member":"growth=Growth_high","state":"empty","value":""},
+    {"slot":"lasting=Lasting_low","member":"lasting=Lasting_low","state":"empty","value":""},
+    {"slot":"lasting=Lasting_mid","member":"lasting=Lasting_mid","state":"empty","value":""},
+    {"slot":"lasting=Lasting_high","member":"lasting=Lasting_high","state":"empty","value":""},
+    {"slot":"gives=Who gives_low","member":"gives=Who gives_low","state":"empty","value":""},
+    {"slot":"gives=Who gives_mid","member":"gives=Who gives_mid","state":"empty","value":""},
+    {"slot":"gives=Who gives_high","member":"gives=Who gives_high","state":"empty","value":""},
+    {"slot":"leads=Who leads_low","member":"leads=Who leads_low","state":"empty","value":""},
+    {"slot":"leads=Who leads_mid","member":"leads=Who leads_mid","state":"empty","value":""},
+    {"slot":"leads=Who leads_high","member":"leads=Who leads_high","state":"empty","value":""}
+  ]
+}

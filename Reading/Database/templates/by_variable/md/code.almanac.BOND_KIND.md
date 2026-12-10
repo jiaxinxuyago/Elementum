@@ -19,7 +19,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Written | 8 |
 | Missing | 0 |
 | Status | live |
-| Lives today | station: `00_NAMED/EVENT_KIND/event_kinds.json`, key `sign_zh` |
+| Lives today | station: `EVENT_KIND/event_kinds.json`, key `sign_zh` |
 | New since the Beta 1 design | yes: the old map did not hold it |
 | Flags | `SPECIAL_FAMILY`: EVENT_KIND: Computed from a period's branch against the chart. |
 | Notes | Units 8 over 6 kinds: frame holds 半合 and 三合, punish holds 刑 and 伏吟. The others are 六合, 六冲, 六害, 自刑. B26 S8 (8 December 2026): the words moved into the station file beside the card of EVENT_KIND (owner Q34), read from the code by script, never retyped. The form of a word is the name the engine gives the bond (b.type), so a page reads the word of its kind and its type. The names stay keys of the engine (owner Q35): each place where a name is only a key, never printed, is under engine_keys, which the lock does not wait on. The same characters in other tables are other words: calculator.js detectPatterns (zh of a pattern of the chart, not printed), BlueprintFigures.jsx TIE_ZH and the bond label of depthResolve.js. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: engine/almanac/index.js, BOND_KIND keys, and 伏吟 at line 196. B26 G3 (9 December 2026): the year page prints the classical name through the content file (yearResolve.js, almanacWords.js bondWord: the kind and the engine name are the address). The names in the engine are keys only (engine_keys). No code copy is left, so the lock is off. |

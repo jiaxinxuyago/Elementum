@@ -19,7 +19,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Written | 11 |
 | Missing | 0 |
 | Status | live |
-| Lives today | station: `00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json`, key `labels` |
+| Lives today | station: `PAIR_MEASURE/pair_measures.json`, key `labels` |
 | New since the Beta 1 design | yes: the old map did not hold it |
 | Flags | `NEW_AXIS`: PAIR_MEASURE: No folder in the station and no name in REA_01. To write: 1 of its 5 variables wait for content a ruling asks for (CBR-1 A).<br>`SPECIAL_FAMILY`: PAIR_MEASURE: Its home is two charts at once. |
 | Notes | Units as counted: 7 names and the 2 ends of a thread. Owner ruling CM3 named the seven. B26 S6 (8 December 2026): the words moved into the station file beside the card of PAIR_MEASURE (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: engine: engine/compatMetrics.js, compatMetrics · bars[].label and ends. B26 G4 (9 December 2026): engine/compatMetrics.js reads the label and the two ends of each measure from the content file, through its early slice (list EAGER). No code copy is left, so the lock is off. |

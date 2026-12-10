@@ -1,0 +1,82 @@
+{
+  "$template": "code.almanac.BOND_KIND",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable code.almanac.BOND_KIND, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:38365747ad58a9025488b2eeeb587b4e7929a06ab6db8e963073aacfa43c5548",
+  "seal_parts": "0afd59ffdc78feed94f08b78baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc641eb4b5e44530620957973fe8248ad173c5f54c4bec550c4876d778fe549d1cec6d6519d2ca98509e8961ced5a3cbd74232d87d7a3c203d6991490fdc6c576b6dcc872824b039d867f9d43ee0c7aa22c58dd93e65e11c4212ec5c5a30e6aadad19d893dc48518ba0d831b7b11c26f43f94c7ffab7f79a9aebbf71b15b41fe74b6f70c7b0d7e8c8019f3709183775fd447081330f006b1772c954bc580486c48abb30407a54622ba7d8dec4c242f854794f3a381",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "code.almanac.BOND_KIND",
+    "name": "Classical name of a landing, printed small beside its heading (六冲, 半合)",
+    "type": "text.vocab",
+    "status": "live"
+  },
+  "axis": {
+    "id": "EVENT_KIND",
+    "display": "EVENT_KIND",
+    "name": "The six landings",
+    "count": 6,
+    "folder": "Reading/Database/templates/by_axis/json/EVENT_KIND/"
+  },
+  "forms": {
+    "count": 2,
+    "axis": "PART",
+    "names": [
+      "part 1",
+      "part 2"
+    ]
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 12,
+    "units": 8,
+    "written": 8,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04. Why units are not the plain product: 8 of 12: frame holds 半合 and 三合, punish holds 刑 and 伏吟, and the other four kinds hold one name. 4 cells hold no line by design. The map names them."
+  },
+  "content_lives_today": {
+    "words": "The station file Reading/Database/templates/by_axis/json/EVENT_KIND/event_kinds.json, key candidates.sign_zh.",
+    "source": {
+      "kind": "station",
+      "path": "EVENT_KIND/event_kinds.json",
+      "key": "candidates.sign_zh"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words.",
+    "unreachable": "No line is due here: the cell cannot occur, or no reader reaches it. \"cells\" says how many cells one row stands for."
+  },
+  "slot_count": {
+    "slots": 12,
+    "pointer": 8,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 4
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"sign_zh.clash[\"六冲\"]","member":"clash","form":"六冲","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/EVENT_KIND/event_kinds.json","key":"candidates.sign_zh.clash[\"六冲\"]"}},
+    {"slot":"clash · no line","member":"clash","state":"unreachable","cells":1,"why":"8 of 12: frame holds 半合 and 三合, punish holds 刑 and 伏吟, and the other four kinds hold one name."},
+    {"slot":"sign_zh.punish[\"刑\"]","member":"punish","form":"刑","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/EVENT_KIND/event_kinds.json","key":"candidates.sign_zh.punish[\"刑\"]"}},
+    {"slot":"sign_zh.punish[\"伏吟\"]","member":"punish","form":"伏吟","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/EVENT_KIND/event_kinds.json","key":"candidates.sign_zh.punish[\"伏吟\"]"}},
+    {"slot":"sign_zh.harm[\"六害\"]","member":"harm","form":"六害","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/EVENT_KIND/event_kinds.json","key":"candidates.sign_zh.harm[\"六害\"]"}},
+    {"slot":"harm · no line","member":"harm","state":"unreachable","cells":1,"why":"8 of 12: frame holds 半合 and 三合, punish holds 刑 and 伏吟, and the other four kinds hold one name."},
+    {"slot":"sign_zh.bind[\"六合\"]","member":"bind","form":"六合","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/EVENT_KIND/event_kinds.json","key":"candidates.sign_zh.bind[\"六合\"]"}},
+    {"slot":"bind · no line","member":"bind","state":"unreachable","cells":1,"why":"8 of 12: frame holds 半合 and 三合, punish holds 刑 and 伏吟, and the other four kinds hold one name."},
+    {"slot":"sign_zh.frame[\"半合\"]","member":"frame","form":"半合","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/EVENT_KIND/event_kinds.json","key":"candidates.sign_zh.frame[\"半合\"]"}},
+    {"slot":"sign_zh.frame[\"三合\"]","member":"frame","form":"三合","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/EVENT_KIND/event_kinds.json","key":"candidates.sign_zh.frame[\"三合\"]"}},
+    {"slot":"sign_zh.repeat[\"自刑\"]","member":"repeat","form":"自刑","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/EVENT_KIND/event_kinds.json","key":"candidates.sign_zh.repeat[\"自刑\"]"}},
+    {"slot":"repeat · no line","member":"repeat","state":"unreachable","cells":1,"why":"8 of 12: frame holds 半合 and 三合, punish holds 刑 and 伏吟, and the other four kinds hold one name."}
+  ]
+}

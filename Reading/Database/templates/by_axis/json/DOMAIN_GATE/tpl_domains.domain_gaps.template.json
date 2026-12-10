@@ -1,0 +1,87 @@
+{
+  "$template": "tpl_domains · domain_gaps",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable tpl_domains · domain_gaps, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:25679e6548a24911bff8d90f00e77b93717637942e343132f95ea1dffa956906",
+  "seal_parts": "d3718e57dc78feedd176e535baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccf2db0c33f2210a8d23042d06e8248ad1f9986ea92512b903c93dbf626d67575046417d58a06f81d374d511c332b6fa9d7a3c203d6991490f8be6b3976e052f790c1d42ea67f9d43ee0c7aa2276d7497aae4d5ead12ec5c5a1d3e22adf15c7be3c48518ba06106d1287cbde6db7f79a9aebbf71b128993eb0b6f70c7bd56cacecdca29cd4afc92e6ff790c7e6067c6cbd305a32b75f1284848ce5463780938694cf9a2e17f357d7b67042963b3152701bcd63696f30ae7167a6ba6e274200d2306c0cc31ee771a6d2f8b193ab21bf05c9",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "tpl_domains · domain_gaps",
+    "name": "Gap line (a gate with no seat for a part of life)",
+    "type": "text.reading",
+    "status": "live"
+  },
+  "axis": {
+    "id": "DOMAIN_GATE",
+    "display": "DOMAIN·GATE",
+    "name": "Part of life by a gate with no seat for it",
+    "count": 21,
+    "folder": "Reading/Database/templates/by_axis/json/DOMAIN_GATE/"
+  },
+  "forms": {
+    "count": 1,
+    "axis": null,
+    "names": []
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 21,
+    "units": 21,
+    "written": 21,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
+  },
+  "content_lives_today": {
+    "words": "The station file Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json, key candidates.domain_gaps.",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_domains.json",
+      "key": "candidates.domain_gaps"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
+  },
+  "slot_count": {
+    "slots": 21,
+    "pointer": 21,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 0
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"domain_gaps.Career.month","member":"Career_month","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json","key":"candidates.domain_gaps.Career.month"}},
+    {"slot":"domain_gaps.Career.day","member":"Career_day","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json","key":"candidates.domain_gaps.Career.day"}},
+    {"slot":"domain_gaps.Career.hour","member":"Career_hour","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json","key":"candidates.domain_gaps.Career.hour"}},
+    {"slot":"domain_gaps.Wealth.month","member":"Wealth_month","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json","key":"candidates.domain_gaps.Wealth.month"}},
+    {"slot":"domain_gaps.Wealth.day","member":"Wealth_day","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json","key":"candidates.domain_gaps.Wealth.day"}},
+    {"slot":"domain_gaps.Wealth.hour","member":"Wealth_hour","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json","key":"candidates.domain_gaps.Wealth.hour"}},
+    {"slot":"domain_gaps.Family.month","member":"Family_month","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json","key":"candidates.domain_gaps.Family.month"}},
+    {"slot":"domain_gaps.Family.day","member":"Family_day","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json","key":"candidates.domain_gaps.Family.day"}},
+    {"slot":"domain_gaps.Family.hour","member":"Family_hour","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json","key":"candidates.domain_gaps.Family.hour"}},
+    {"slot":"domain_gaps.Social.month","member":"Social_month","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json","key":"candidates.domain_gaps.Social.month"}},
+    {"slot":"domain_gaps.Social.day","member":"Social_day","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json","key":"candidates.domain_gaps.Social.day"}},
+    {"slot":"domain_gaps.Social.hour","member":"Social_hour","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json","key":"candidates.domain_gaps.Social.hour"}},
+    {"slot":"domain_gaps.Health.month","member":"Health_month","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json","key":"candidates.domain_gaps.Health.month"}},
+    {"slot":"domain_gaps.Health.day","member":"Health_day","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json","key":"candidates.domain_gaps.Health.day"}},
+    {"slot":"domain_gaps.Health.hour","member":"Health_hour","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json","key":"candidates.domain_gaps.Health.hour"}},
+    {"slot":"domain_gaps.Mind.month","member":"Mind_month","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json","key":"candidates.domain_gaps.Mind.month"}},
+    {"slot":"domain_gaps.Mind.day","member":"Mind_day","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json","key":"candidates.domain_gaps.Mind.day"}},
+    {"slot":"domain_gaps.Mind.hour","member":"Mind_hour","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json","key":"candidates.domain_gaps.Mind.hour"}},
+    {"slot":"domain_gaps.Growth.month","member":"Growth_month","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json","key":"candidates.domain_gaps.Growth.month"}},
+    {"slot":"domain_gaps.Growth.day","member":"Growth_day","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json","key":"candidates.domain_gaps.Growth.day"}},
+    {"slot":"domain_gaps.Growth.hour","member":"Growth_hour","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json","key":"candidates.domain_gaps.Growth.hour"}}
+  ]
+}

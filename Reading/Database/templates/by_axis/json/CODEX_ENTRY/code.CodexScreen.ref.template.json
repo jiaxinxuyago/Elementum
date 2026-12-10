@@ -1,0 +1,90 @@
+{
+  "$template": "code.CodexScreen.ref",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable code.CodexScreen.ref, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:9c30432368dcfcf101c706ddaaf64fa238c258086d2c0e52e9e1a1b70577d2cd",
+  "seal_parts": "8558958adc78feed88603047baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccc37b1b3b0260cd354adc7ed6e8248ad12d4e2994449285777a5c6535d9fecc86e8dd79dbcbbd65e3d2ca98509e8961ced5a3cbd74232d87d7a3c203d6991490fd38448735e42bdb042393b7067f9d43ee0c7aa22441b6d8c8416d76d12ec5c5ac19a0d9ca544a678c48518ba0d831b7b063b5b9db1ef3d1db7f79a9aebbf71b1f0362359b6f70c7b6e6010bafca318309a55c6193b1bd728f81c979b0b571adbdd5310b5b02aec1ac85f6508d856ea32310981b4688a3205c951bdb1a467faab8d988897505525bd3b5421a3",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "code.CodexScreen.ref",
+    "name": "Codex entry: the line \"In your chart\"",
+    "type": "text.template",
+    "status": "live"
+  },
+  "axis": {
+    "id": "CODEX_ENTRY",
+    "display": "CODEX_ENTRY",
+    "name": "The entries of the Codex",
+    "count": 8,
+    "folder": "Reading/Database/templates/by_axis/json/CODEX_ENTRY/"
+  },
+  "members_beside_axis": {
+    "polarity": "The word of the Day Master's polarity that fills {polarity} in the lines of Day Master and Yin / Yang Polarity (yin, yang). The same for every entry."
+  },
+  "forms": {
+    "count": 2,
+    "axis": "PART",
+    "names": [
+      "part 1",
+      "part 2"
+    ]
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 16,
+    "units": 12,
+    "written": 12,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04. Why units are not the plain product: 12: 10 lines of 16 cells (seven entries have a line, three of them a second form: Day Master band and no_band, The Five Elements dominant and no_dominant, Clashes & Combinations many and one. The Void entry has no line), and the two words of the polarity that fill {polarity} (polarity, yin and yang). Written for 7 of 8 members. Left out: the Void entry, which has no line. 2 of the lines sit on a member beside the axis (polarity): no member of CODEX_ENTRY keys them. The map names each and why (members_beside_axis). 1 cell holds no line by design. The map names it."
+  },
+  "content_lives_today": {
+    "words": "The station file Reading/Database/templates/by_axis/json/CODEX_ENTRY/codex.json, key candidates.ref.",
+    "source": {
+      "kind": "station",
+      "path": "CODEX_ENTRY/codex.json",
+      "key": "candidates.ref"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words.",
+    "unreachable": "No line is due here: the cell cannot occur, or no reader reaches it. \"cells\" says how many cells one row stands for."
+  },
+  "slot_count": {
+    "slots": 18,
+    "pointer": 12,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 6
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"ref[\"What is BaZi?\"]","member":"What is BaZi?","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/CODEX_ENTRY/codex.json","key":"candidates.ref[\"What is BaZi?\"]"}},
+    {"slot":"What is BaZi? · no line","member":"What is BaZi?","state":"unreachable","cells":1,"why":"Not written for this member. Left out: the Void entry, which has no line."},
+    {"slot":"ref[\"Day Master\"].band","member":"Day Master","form":"band","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/CODEX_ENTRY/codex.json","key":"candidates.ref[\"Day Master\"].band"}},
+    {"slot":"ref[\"Day Master\"].no_band","member":"Day Master","form":"no_band","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/CODEX_ENTRY/codex.json","key":"candidates.ref[\"Day Master\"].no_band"}},
+    {"slot":"ref[\"The Five Elements\"].dominant","member":"The Five Elements","form":"dominant","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/CODEX_ENTRY/codex.json","key":"candidates.ref[\"The Five Elements\"].dominant"}},
+    {"slot":"ref[\"The Five Elements\"].no_dominant","member":"The Five Elements","form":"no_dominant","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/CODEX_ENTRY/codex.json","key":"candidates.ref[\"The Five Elements\"].no_dominant"}},
+    {"slot":"ref[\"The Council\"]","member":"The Council","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/CODEX_ENTRY/codex.json","key":"candidates.ref[\"The Council\"]"}},
+    {"slot":"The Council · no line","member":"The Council","state":"unreachable","cells":1,"why":"Not written for this member. Left out: the Void entry, which has no line."},
+    {"slot":"ref[\"Life Chapters\"]","member":"Life Chapters","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/CODEX_ENTRY/codex.json","key":"candidates.ref[\"Life Chapters\"]"}},
+    {"slot":"Life Chapters · no line","member":"Life Chapters","state":"unreachable","cells":1,"why":"Not written for this member. Left out: the Void entry, which has no line."},
+    {"slot":"ref[\"Clashes & Combinations\"].many","member":"Clashes & Combinations","form":"many","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/CODEX_ENTRY/codex.json","key":"candidates.ref[\"Clashes & Combinations\"].many"}},
+    {"slot":"ref[\"Clashes & Combinations\"].one","member":"Clashes & Combinations","form":"one","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/CODEX_ENTRY/codex.json","key":"candidates.ref[\"Clashes & Combinations\"].one"}},
+    {"slot":"Void & Empty Branch · no line","member":"Void & Empty Branch","state":"unreachable","cells":2,"why":"Not written for this member. Left out: the Void entry, which has no line."},
+    {"slot":"ref[\"Yin / Yang Polarity\"]","member":"Yin / Yang Polarity","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/CODEX_ENTRY/codex.json","key":"candidates.ref[\"Yin / Yang Polarity\"]"}},
+    {"slot":"Yin / Yang Polarity · no line","member":"Yin / Yang Polarity","state":"unreachable","cells":1,"why":"Not written for this member. Left out: the Void entry, which has no line."},
+    {"slot":"ref.polarity.yin","member":"polarity","form":"yin","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/CODEX_ENTRY/codex.json","key":"candidates.ref.polarity.yin"}},
+    {"slot":"ref.polarity.yang","member":"polarity","form":"yang","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/CODEX_ENTRY/codex.json","key":"candidates.ref.polarity.yang"}}
+  ]
+}

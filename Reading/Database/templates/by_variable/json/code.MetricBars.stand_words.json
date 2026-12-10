@@ -18,7 +18,7 @@
     "status": "live",
     "source": {
       "kind": "station",
-      "path": "00_NAMED/LEVEL/levels.json",
+      "path": "LEVEL/levels.json",
       "key": "candidates.stand"
     },
     "flags": [

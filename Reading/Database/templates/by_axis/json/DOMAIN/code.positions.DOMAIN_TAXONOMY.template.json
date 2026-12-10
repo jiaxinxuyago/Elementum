@@ -1,0 +1,78 @@
+{
+  "$template": "code.positions.DOMAIN_TAXONOMY",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable code.positions.DOMAIN_TAXONOMY, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:7b126c32b0ef88f9cb2cf4747c4adfef4f93934e49869f6b0cce2eeeb7c24986",
+  "seal_parts": "0d3f870adc78feed22f3126fbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc6a397d5f1305a1b00957973fe8248ad1f4d1fcdb5f11cbee8bd74524d9fecc861563381aa06f81d374d511c332b6fa9d7a3c203d6991490f3efab8616dcc872824b039d867f9d43ee0c7aa2276d7497a89d2c3a912ec5c5aba94c804f0f8c64038aadff2e3f541fcc48518ba46b83df0f94c7ffab7f79a9aebbf71b128993eb0b6f70c7b0d228525007bc54678b5154d184c2ef02c0d3fa6ae11489d0c7303f53a1efbb4",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "code.positions.DOMAIN_TAXONOMY",
+    "name": "Name of a part of life (Wealth, Health, Career, Love, Family, Social, Mind, Growth)",
+    "type": "text.vocab",
+    "status": "live"
+  },
+  "axis": {
+    "id": "DOMAIN",
+    "display": "DOMAIN",
+    "name": "The eight parts of life",
+    "count": 8,
+    "folder": "Reading/Database/templates/by_axis/json/DOMAIN/"
+  },
+  "forms": {
+    "count": 1,
+    "axis": null,
+    "names": []
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 8,
+    "units": 8,
+    "written": 8,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
+  },
+  "content_lives_today": {
+    "words": "The station file Reading/Database/templates/by_axis/json/DOMAIN/domains.json, key candidates.name.",
+    "source": {
+      "kind": "station",
+      "path": "DOMAIN/domains.json",
+      "key": "candidates.name",
+      "also": [
+        "components/reading/domainsResolve.js:47 RULING (the eight names typed as keys: the ruling domains of each god, which give a seat its domains)",
+        "components/reading/domainsResolve.js:102 DOMAIN_TAXONOMY (each page is built for a name of the list and matched against the seat domains by that name, then printed as it is: domain: d at :192, drawn by DepthViews.jsx)"
+      ]
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
+  },
+  "slot_count": {
+    "slots": 8,
+    "pointer": 8,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 0
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"name.Career","member":"Career","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/DOMAIN/domains.json","key":"candidates.name.Career"}},
+    {"slot":"name.Wealth","member":"Wealth","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/DOMAIN/domains.json","key":"candidates.name.Wealth"}},
+    {"slot":"name.Love","member":"Love","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/DOMAIN/domains.json","key":"candidates.name.Love"}},
+    {"slot":"name.Family","member":"Family","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/DOMAIN/domains.json","key":"candidates.name.Family"}},
+    {"slot":"name.Social","member":"Social","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/DOMAIN/domains.json","key":"candidates.name.Social"}},
+    {"slot":"name.Health","member":"Health","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/DOMAIN/domains.json","key":"candidates.name.Health"}},
+    {"slot":"name.Mind","member":"Mind","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/DOMAIN/domains.json","key":"candidates.name.Mind"}},
+    {"slot":"name.Growth","member":"Growth","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/DOMAIN/domains.json","key":"candidates.name.Growth"}}
+  ]
+}

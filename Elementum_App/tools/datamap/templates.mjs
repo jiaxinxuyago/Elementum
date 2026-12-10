@@ -40,10 +40,10 @@
 // run of the tool brings it in step.
 //
 // The folder of an axis, one rule (folderOfAxis): the station folder it names (`station_folder`), else
-// the folder that holds its data (`held_in`), else, for a class the owner named in REA_01 (`named_in`), the
-// folder of its card under 00_NAMED, else the folder of its card under 00_NEW_AXES. A form, the
-// alternate and NONE are not classes and have no folder. The facts keyed by no axis have their templates
-// in 00_NO_AXIS, which is not an axis folder.
+// the folder that holds its data (`held_in`), else, for a class the owner named in REA_01 (`named_in`) or a
+// new axis with a tier (`new_axis_tier`), the folder of its card, named by the axis (B33, owner Q43 to Q45: the
+// 00_ holding folders are retired). A form, the alternate and NONE are not classes and have no folder. The facts
+// keyed by no axis have their templates in DERIVED, which is not an axis folder.
 //
 // Which tools must skip these files: every tool that reads `*.json` in a station folder. The rule is
 // one line, `isTemplateFile(name)`. The twin tool, the recount, the station views, the voice audit and
@@ -57,7 +57,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import crypto from 'node:crypto'
 import { readStation, claimsOf, linesOfVariable } from './recount.mjs'
-import { dueOfSign, notDueOf, toWriteOf } from './load.mjs'
+import { dueOfSign, notDueOf, toWriteOf, NEW_AXIS_TIERS } from './load.mjs'
 
 // A fault of a record that the templates cannot be built past (cells_with_no_line, members_beside_axis): one plain
 // sentence, which every tool prints as it is, never under a trace (the round 4 re-check, CLEANUP).
@@ -65,12 +65,11 @@ export class TemplateError extends Error {}
 export const TEMPLATE_SUFFIX = '.template.json'
 export const isTemplateFile = (name) => String(name).endsWith(TEMPLATE_SUFFIX)
 export const AXIS_JSON = 'Reading/Database/templates/by_axis/json'
-export const NEW_AXES_DIR = '00_NEW_AXES'
-export const TIER_DIR = { to_write: '1_TO_WRITE', to_home: '2_TO_HOME', part_only: '3_PART_ONLY' }
-export const NO_AXIS_DIR = '00_NO_AXIS'
-// The cards and templates of the classes named in REA_01 that have no station folder of its own (owner Q8, Q26).
-// Its name starts with 00_, so no tool takes it for a station folder.
-export const NAMED_DIR = '00_NAMED'
+// The folder of the templates of the facts keyed by no axis (the type `derived`). It is not an axis folder.
+export const NO_AXIS_DIR = 'DERIVED'
+// A new axis has a card folder when its tier is one of the map's (new_axis_tier in datamap/axes.json, which keeps
+// what the class still needs: to write, to home, part only).
+export const hasTier = (a) => NEW_AXIS_TIERS.includes(a.new_axis_tier)
 // The day the placeholders were made. A fixed date, so the same source gives the same file on every run.
 export const TEMPLATES_MADE = '2026-12-04'
 
@@ -83,8 +82,8 @@ export function folderOfAxis(a) {
   if (!a || a.status === 'obsolete' || a.kind === 'form' || a.kind === 'alternate' || a.id === 'NONE') return null
   if (a.station_folder) return a.station_folder
   if (a.held_in) return a.held_in
-  if (a.named_in) return `${NAMED_DIR}/${a.id}`
-  if ((a.flags || []).includes('NEW_AXIS') && TIER_DIR[a.new_axis_tier]) return `${NEW_AXES_DIR}/${TIER_DIR[a.new_axis_tier]}/${a.id}`
+  if (a.named_in) return a.id
+  if ((a.flags || []).includes('NEW_AXIS') && hasTier(a)) return a.id
   return null
 }
 export const isClassAxis = (a) => a.status !== 'obsolete' && a.kind !== 'form' && a.kind !== 'alternate' && a.id !== 'NONE'
@@ -395,8 +394,8 @@ function slotsOf(v, axis, ctx, frozen = null) {
   // lines (written_unreachable). Up to that count they are listed as such. More than that, and the keys do not
   // name the members: every line is then listed by its station key.
   const sorted = frozen ? frozen.slots_listed !== 'by station key' : Boolean(sorter) && members.length > 0 && unsorted <= (v.written_unreachable || 0)
-  // a line of a TEMPLATED file or of a station file beside a card in a 00_ folder (one file a class) is named by its key
-  const slotId = (l) => l.unit || (l.file.startsWith('TEMPLATED/') || l.file.startsWith('00_') ? l.key.replace(/^candidates\./, '') : `${l.file.replace(/^[A-Z_]+\//, '').replace(/\.json$/, '')} · ${l.key.replace(/^candidates\./, '')}`)
+  // a line of a TEMPLATED file or of a station file beside the card of its class (one file a class) is named by its key
+  const slotId = (l) => l.unit || (l.file.startsWith('TEMPLATED/') || l.card ? l.key.replace(/^candidates\./, '') : `${l.file.replace(/^[A-Z_]+\//, '').replace(/\.json$/, '')} · ${l.key.replace(/^candidates\./, '')}`)
   const pointer = (p, off) => ({ slot: p.l ? uid(slotId(p.l)) : (ids.add(p.id), p.id), member: p.member, ...(p.sign ? { year_sign: p.sign } : {}), ...(p.residue ? { form: p.residue } : {}), state: 'pointer', ...(off ? { out_of_reach: typeof off === 'string' ? off : 'Written for a cell that is not a member of the axis. No reader reaches it.' } : {}), at: p.l ? { kind: 'station', file: stationFile(p.l.file), key: p.l.key } : p.at })
   // the written lines the map names as reached by no reader (written_unreachable_cells)
   const namedOut = new Set(v.written_unreachable_cells || [])

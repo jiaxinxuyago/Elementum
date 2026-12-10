@@ -316,7 +316,8 @@ export function parseTwin(text) {
 
 // ---- which station files have a twin ---------------------------------
 // The same files the twin tool has always mirrored: every *.json of a folder of by_axis/json (not a placeholder
-// template), and in a 00_ folder every such file two or more folders down (owner Q34).
+// template). That takes in the station files beside the card of a class with no station folder (owner Q34), which
+// sit in the card folder of the class since the 00_ holding folders were retired (B33).
 export function twinTargets() {
   const out = [];
   const add = (jsonAbs, axis) => out.push({ json: jsonAbs, md: path.join(MD_DIR, path.relative(JSON_DIR, jsonAbs)).replace(/\.json$/, '.md'), rel: path.relative(JSON_DIR, jsonAbs).split(path.sep).join('/').replace(/\.json$/, '.md'), axis });
@@ -326,15 +327,6 @@ export function twinTargets() {
     if (!fs.statSync(src).isDirectory()) continue;
     for (const f of fs.readdirSync(src).sort()) if (isStation(f) && fs.statSync(path.join(src, f)).isFile()) add(path.join(src, f), axis);
   }
-  const walk00 = (r) => {
-    for (const e of fs.readdirSync(path.join(JSON_DIR, r), { withFileTypes: true }).sort((a, b) => (a.name < b.name ? -1 : 1))) {
-      const child = `${r}/${e.name}`;
-      if (e.isDirectory()) { walk00(child); continue; }
-      if (r.split('/').length < 2 || !isStation(e.name)) continue;
-      add(path.join(JSON_DIR, child), path.basename(r));
-    }
-  };
-  for (const d of fs.readdirSync(JSON_DIR).sort()) if (d.startsWith('00_') && fs.statSync(path.join(JSON_DIR, d)).isDirectory()) walk00(d);
   return out;
 }
 

@@ -17,7 +17,7 @@
     "status": "live",
     "source": {
       "kind": "station",
-      "path": "00_NAMED/CODEX_ENTRY/codex.json",
+      "path": "CODEX_ENTRY/codex.json",
       "key": "candidates.entries"
     },
     "flags": [

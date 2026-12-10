@@ -1,0 +1,130 @@
+{
+  "$template": "tpl_year · hexname",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable tpl_year · hexname, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:005d860cc12a8d9ed5b31a05938515e75d4f364c78176288b67160515bd0609e",
+  "seal_parts": "df615535dc78feeda4f03548baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccc55e1e60e9eaeeb80957973fe8248ad1f7aa01e7aaba90571edd54e66cb8ce6503b70b59a06f81d374d511c332b6fa9d7a3c203d6991490fe762756552e801e7f506ff5e67f9d43ee0c7aa2276d7497a7386debc12ec5c5ae83bf87a6df2163ac48518ba49dca37d4fa9008fb7f79a9aebbf71b128993eb0b6f70c7bbe164fb48b2cbfb065253a856d1db5af2a2cea43ac18274638596d2b6d7c07886b9fb8376af1ff95563e47e98dcf71bebf47f97e2efc3f1b458b82a00951df558a9a50fbfc2ed35436c5585104a912b4009cd5eb702d11d33309869b3e06a6cb93da5349cfc8a57ecb31cf34f75097287cd8d71239743efffd9342e579cb0ecc31504fd53c85fe2dc77856e5da188e07cfc7a3380c5b30150d588b02d9d21ba392d55f7cd18d31b813a9ee5aca931af9fae9e44cfe97dd068d3bdbf6e142e806683d74c2a47c24a19eec7c1194e389d8626cbec6839b2ee7e5f3008bce45011bac7f11ada005573fba911e762f1779ba8cdb220caa3d231cbebcc1ecdce6c64f",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "tpl_year · hexname",
+    "name": "Name of your own sign",
+    "type": "text.vocab",
+    "status": "live"
+  },
+  "axis": {
+    "id": "HEXAGRAM",
+    "display": "HEXAGRAM",
+    "name": "The sixty-four hexagrams",
+    "count": 64,
+    "folder": "Reading/Database/templates/by_axis/json/HEXAGRAM/"
+  },
+  "forms": {
+    "count": 1,
+    "axis": null,
+    "names": []
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 64,
+    "units": 64,
+    "written": 64,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
+  },
+  "content_lives_today": {
+    "words": "The station file Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json, key candidates.units[\"hexname.1\"] and its family.",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_year.json",
+      "key": "candidates.units[\"hexname.1\"] and its family"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
+  },
+  "slot_count": {
+    "slots": 64,
+    "pointer": 64,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 0
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"hexname.1","member":"1","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.1\"]"}},
+    {"slot":"hexname.2","member":"2","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.2\"]"}},
+    {"slot":"hexname.3","member":"3","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.3\"]"}},
+    {"slot":"hexname.4","member":"4","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.4\"]"}},
+    {"slot":"hexname.5","member":"5","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.5\"]"}},
+    {"slot":"hexname.6","member":"6","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.6\"]"}},
+    {"slot":"hexname.7","member":"7","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.7\"]"}},
+    {"slot":"hexname.8","member":"8","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.8\"]"}},
+    {"slot":"hexname.9","member":"9","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.9\"]"}},
+    {"slot":"hexname.10","member":"10","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.10\"]"}},
+    {"slot":"hexname.11","member":"11","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.11\"]"}},
+    {"slot":"hexname.12","member":"12","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.12\"]"}},
+    {"slot":"hexname.13","member":"13","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.13\"]"}},
+    {"slot":"hexname.14","member":"14","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.14\"]"}},
+    {"slot":"hexname.15","member":"15","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.15\"]"}},
+    {"slot":"hexname.16","member":"16","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.16\"]"}},
+    {"slot":"hexname.17","member":"17","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.17\"]"}},
+    {"slot":"hexname.18","member":"18","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.18\"]"}},
+    {"slot":"hexname.19","member":"19","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.19\"]"}},
+    {"slot":"hexname.20","member":"20","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.20\"]"}},
+    {"slot":"hexname.21","member":"21","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.21\"]"}},
+    {"slot":"hexname.22","member":"22","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.22\"]"}},
+    {"slot":"hexname.23","member":"23","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.23\"]"}},
+    {"slot":"hexname.24","member":"24","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.24\"]"}},
+    {"slot":"hexname.25","member":"25","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.25\"]"}},
+    {"slot":"hexname.26","member":"26","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.26\"]"}},
+    {"slot":"hexname.27","member":"27","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.27\"]"}},
+    {"slot":"hexname.28","member":"28","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.28\"]"}},
+    {"slot":"hexname.29","member":"29","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.29\"]"}},
+    {"slot":"hexname.30","member":"30","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.30\"]"}},
+    {"slot":"hexname.31","member":"31","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.31\"]"}},
+    {"slot":"hexname.32","member":"32","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.32\"]"}},
+    {"slot":"hexname.33","member":"33","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.33\"]"}},
+    {"slot":"hexname.34","member":"34","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.34\"]"}},
+    {"slot":"hexname.35","member":"35","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.35\"]"}},
+    {"slot":"hexname.36","member":"36","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.36\"]"}},
+    {"slot":"hexname.37","member":"37","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.37\"]"}},
+    {"slot":"hexname.38","member":"38","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.38\"]"}},
+    {"slot":"hexname.39","member":"39","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.39\"]"}},
+    {"slot":"hexname.40","member":"40","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.40\"]"}},
+    {"slot":"hexname.41","member":"41","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.41\"]"}},
+    {"slot":"hexname.42","member":"42","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.42\"]"}},
+    {"slot":"hexname.43","member":"43","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.43\"]"}},
+    {"slot":"hexname.44","member":"44","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.44\"]"}},
+    {"slot":"hexname.45","member":"45","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.45\"]"}},
+    {"slot":"hexname.46","member":"46","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.46\"]"}},
+    {"slot":"hexname.47","member":"47","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.47\"]"}},
+    {"slot":"hexname.48","member":"48","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.48\"]"}},
+    {"slot":"hexname.49","member":"49","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.49\"]"}},
+    {"slot":"hexname.50","member":"50","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.50\"]"}},
+    {"slot":"hexname.51","member":"51","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.51\"]"}},
+    {"slot":"hexname.52","member":"52","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.52\"]"}},
+    {"slot":"hexname.53","member":"53","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.53\"]"}},
+    {"slot":"hexname.54","member":"54","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.54\"]"}},
+    {"slot":"hexname.55","member":"55","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.55\"]"}},
+    {"slot":"hexname.56","member":"56","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.56\"]"}},
+    {"slot":"hexname.57","member":"57","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.57\"]"}},
+    {"slot":"hexname.58","member":"58","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.58\"]"}},
+    {"slot":"hexname.59","member":"59","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.59\"]"}},
+    {"slot":"hexname.60","member":"60","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.60\"]"}},
+    {"slot":"hexname.61","member":"61","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.61\"]"}},
+    {"slot":"hexname.62","member":"62","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.62\"]"}},
+    {"slot":"hexname.63","member":"63","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.63\"]"}},
+    {"slot":"hexname.64","member":"64","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"hexname.64\"]"}}
+  ]
+}

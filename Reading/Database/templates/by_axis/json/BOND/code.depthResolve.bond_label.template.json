@@ -1,0 +1,89 @@
+{
+  "$template": "code.depthResolve.bond_label",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable code.depthResolve.bond_label, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:14daf2559bddf1f9bafcb7aa9b2e6bf214a5f1748bc463f3c0cc4d91308b07c2",
+  "seal_parts": "044252dddc78feed5dfd87f6baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc37fd804276cc27174adc7ed6e8248ad1f72bdfa3f112f248a338c4d6fe549d1cb778c246f9d4ce189e8961ced5a3cbd74232d87d91a13ed07a3c203d6991490f862ab45f434449b562f2096767f9d43ee0c7aa22fa7c29a5dddf325f12ec5c5a847d8dff804c2dc3c48518ba0d831b7b063b5b9d64610f7cb7f79a9aebbf71b11d68d11fb6f70c7badb60399d948b4656b3df87d43621e6891942be3f8f70e584ce6633951710585c6068faf205457d9d819a6b137a5f01af8a4a35319eb1bbd7d965d59cad403e7937cf03f036df8cc",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "code.depthResolve.bond_label",
+    "name": "Label of a bond between gates",
+    "type": "text.template",
+    "status": "live"
+  },
+  "axis": {
+    "id": "BOND",
+    "display": "BOND",
+    "name": "The bonds between branches",
+    "count": 6,
+    "folder": "Reading/Database/templates/by_axis/json/BOND/"
+  },
+  "forms": {
+    "count": 3,
+    "axis": "PART",
+    "names": [
+      "part 1",
+      "part 2",
+      "part 3"
+    ]
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 18,
+    "units": 13,
+    "written": 13,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04. Why units are not the plain product: 13 of 18: a verb and a line for each of the six kinds, and one more line for a punishment of three branches (trio), which joins three or four gates. No other kind has a second line."
+  },
+  "content_lives_today": {
+    "words": "The station file Reading/Database/templates/by_axis/json/BOND/bonds.json, key candidates.label.",
+    "source": {
+      "kind": "station",
+      "path": "BOND/bonds.json",
+      "key": "candidates.label"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words.",
+    "unreachable": "No line is due here: the cell cannot occur, or no reader reaches it. \"cells\" says how many cells one row stands for."
+  },
+  "slot_count": {
+    "slots": 18,
+    "pointer": 13,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 5
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"label.bind.verb","member":"bind","form":"verb","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/BOND/bonds.json","key":"candidates.label.bind.verb"}},
+    {"slot":"label.bind.line","member":"bind","form":"line","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/BOND/bonds.json","key":"candidates.label.bind.line"}},
+    {"slot":"bind · no line","member":"bind","state":"unreachable","cells":1,"why":"13 of 18: a verb and a line for each of the six kinds, and one more line for a punishment of three branches (trio), which joins three or four gates. No other kind has a second line."},
+    {"slot":"label.clash.verb","member":"clash","form":"verb","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/BOND/bonds.json","key":"candidates.label.clash.verb"}},
+    {"slot":"label.clash.line","member":"clash","form":"line","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/BOND/bonds.json","key":"candidates.label.clash.line"}},
+    {"slot":"clash · no line","member":"clash","state":"unreachable","cells":1,"why":"13 of 18: a verb and a line for each of the six kinds, and one more line for a punishment of three branches (trio), which joins three or four gates. No other kind has a second line."},
+    {"slot":"label.punish.verb","member":"punish","form":"verb","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/BOND/bonds.json","key":"candidates.label.punish.verb"}},
+    {"slot":"label.punish.line","member":"punish","form":"line","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/BOND/bonds.json","key":"candidates.label.punish.line"}},
+    {"slot":"label.punish.trio","member":"punish","form":"trio","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/BOND/bonds.json","key":"candidates.label.punish.trio"}},
+    {"slot":"label.harm.verb","member":"harm","form":"verb","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/BOND/bonds.json","key":"candidates.label.harm.verb"}},
+    {"slot":"label.harm.line","member":"harm","form":"line","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/BOND/bonds.json","key":"candidates.label.harm.line"}},
+    {"slot":"harm · no line","member":"harm","state":"unreachable","cells":1,"why":"13 of 18: a verb and a line for each of the six kinds, and one more line for a punishment of three branches (trio), which joins three or four gates. No other kind has a second line."},
+    {"slot":"label.frame.verb","member":"frame","form":"verb","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/BOND/bonds.json","key":"candidates.label.frame.verb"}},
+    {"slot":"label.frame.line","member":"frame","form":"line","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/BOND/bonds.json","key":"candidates.label.frame.line"}},
+    {"slot":"frame · no line","member":"frame","state":"unreachable","cells":1,"why":"13 of 18: a verb and a line for each of the six kinds, and one more line for a punishment of three branches (trio), which joins three or four gates. No other kind has a second line."},
+    {"slot":"label.selfpunish.verb","member":"selfpunish","form":"verb","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/BOND/bonds.json","key":"candidates.label.selfpunish.verb"}},
+    {"slot":"label.selfpunish.line","member":"selfpunish","form":"line","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/BOND/bonds.json","key":"candidates.label.selfpunish.line"}},
+    {"slot":"selfpunish · no line","member":"selfpunish","state":"unreachable","cells":1,"why":"13 of 18: a verb and a line for each of the six kinds, and one more line for a punishment of three branches (trio), which joins three or four gates. No other kind has a second line."}
+  ]
+}

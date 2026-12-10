@@ -20,7 +20,7 @@
     "status": "live",
     "source": {
       "kind": "station",
-      "path": "00_NAMED/YEAR_REACTION/year_reactions.json",
+      "path": "YEAR_REACTION/year_reactions.json",
       "key": "candidates.name_zh"
     },
     "flags": [

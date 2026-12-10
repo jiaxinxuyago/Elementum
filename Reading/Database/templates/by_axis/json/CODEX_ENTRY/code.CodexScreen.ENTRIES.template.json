@@ -1,0 +1,112 @@
+{
+  "$template": "code.CodexScreen.ENTRIES",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable code.CodexScreen.ENTRIES, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:0f02d92390c3ea4a8a24a6e03ed410cd439c006a4c14b8a64fd1206456b84974",
+  "seal_parts": "8276a398dc78feedb9fa4545baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc8908176e35d84a8f23042d06e8248ad12d4e2994449285777a5c6535d9fecc86e8dd79dbdea312c89e8961ced5a3cbd74232d87d91a13ed0998c8e7dc24f37157a3c203d6991490f2af3b9b4bb4cca3f5482dc7f67f9d43ee0c7aa2276d7497afbd01a3a12ec5c5ac19a0d9ca5c1caffc48518bab260cc2a5885d5a2b7f79a9aebbf71b128993eb0b6f70c7b94f6bf5c4116136eb4a910e4e60f1441a220c79a030ad2237606a167cfc31939e85ed613546e173073eaeda698099c470883db1423d1ba53480566a2fee3254c33bb58b8cca2bfc459e50710bd8d6f60b5af2f9cbd1f9ff20acc61e8b478e707cee1051ebf730a00a55fd92d816ae13e7ae32f21ecff533f51d997014345fe165f6b30169e0a3f31e481491793ee07fd9a66b987630bf1987e34ceb2627a8ec3",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "code.CodexScreen.ENTRIES",
+    "name": "Codex entry (title, sign, body)",
+    "type": "text.reading",
+    "status": "live"
+  },
+  "axis": {
+    "id": "CODEX_ENTRY",
+    "display": "CODEX_ENTRY",
+    "name": "The entries of the Codex",
+    "count": 8,
+    "folder": "Reading/Database/templates/by_axis/json/CODEX_ENTRY/"
+  },
+  "forms": {
+    "count": 5,
+    "axis": "PART",
+    "names": [
+      "part 1",
+      "part 2",
+      "part 3",
+      "part 4",
+      "part 5"
+    ]
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 40,
+    "units": 40,
+    "written": 40,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
+  },
+  "content_lives_today": {
+    "words": "The station file Reading/Database/templates/by_axis/json/CODEX_ENTRY/codex.json, key candidates.entries.",
+    "source": {
+      "kind": "station",
+      "path": "CODEX_ENTRY/codex.json",
+      "key": "candidates.entries"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
+  },
+  "slot_count": {
+    "slots": 40,
+    "pointer": 40,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 0
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"entries[\"What is BaZi?\"].title","member":"What is BaZi?","form":"title","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/CODEX_ENTRY/codex.json","key":"candidates.entries[\"What is BaZi?\"].title"}},
+    {"slot":"entries[\"What is BaZi?\"].hanzi","member":"What is BaZi?","form":"hanzi","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/CODEX_ENTRY/codex.json","key":"candidates.entries[\"What is BaZi?\"].hanzi"}},
+    {"slot":"entries[\"What is BaZi?\"].def","member":"What is BaZi?","form":"def","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/CODEX_ENTRY/codex.json","key":"candidates.entries[\"What is BaZi?\"].def"}},
+    {"slot":"entries[\"What is BaZi?\"].body[0]","member":"What is BaZi?","form":"body.1","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/CODEX_ENTRY/codex.json","key":"candidates.entries[\"What is BaZi?\"].body[0]"}},
+    {"slot":"entries[\"What is BaZi?\"].body[1]","member":"What is BaZi?","form":"body.2","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/CODEX_ENTRY/codex.json","key":"candidates.entries[\"What is BaZi?\"].body[1]"}},
+    {"slot":"entries[\"Day Master\"].title","member":"Day Master","form":"title","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/CODEX_ENTRY/codex.json","key":"candidates.entries[\"Day Master\"].title"}},
+    {"slot":"entries[\"Day Master\"].hanzi","member":"Day Master","form":"hanzi","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/CODEX_ENTRY/codex.json","key":"candidates.entries[\"Day Master\"].hanzi"}},
+    {"slot":"entries[\"Day Master\"].def","member":"Day Master","form":"def","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/CODEX_ENTRY/codex.json","key":"candidates.entries[\"Day Master\"].def"}},
+    {"slot":"entries[\"Day Master\"].body[0]","member":"Day Master","form":"body.1","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/CODEX_ENTRY/codex.json","key":"candidates.entries[\"Day Master\"].body[0]"}},
+    {"slot":"entries[\"Day Master\"].body[1]","member":"Day Master","form":"body.2","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/CODEX_ENTRY/codex.json","key":"candidates.entries[\"Day Master\"].body[1]"}},
+    {"slot":"entries[\"The Five Elements\"].title","member":"The Five Elements","form":"title","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/CODEX_ENTRY/codex.json","key":"candidates.entries[\"The Five Elements\"].title"}},
+    {"slot":"entries[\"The Five Elements\"].hanzi","member":"The Five Elements","form":"hanzi","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/CODEX_ENTRY/codex.json","key":"candidates.entries[\"The Five Elements\"].hanzi"}},
+    {"slot":"entries[\"The Five Elements\"].def","member":"The Five Elements","form":"def","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/CODEX_ENTRY/codex.json","key":"candidates.entries[\"The Five Elements\"].def"}},
+    {"slot":"entries[\"The Five Elements\"].body[0]","member":"The Five Elements","form":"body.1","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/CODEX_ENTRY/codex.json","key":"candidates.entries[\"The Five Elements\"].body[0]"}},
+    {"slot":"entries[\"The Five Elements\"].body[1]","member":"The Five Elements","form":"body.2","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/CODEX_ENTRY/codex.json","key":"candidates.entries[\"The Five Elements\"].body[1]"}},
+    {"slot":"entries[\"The Council\"].title","member":"The Council","form":"title","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/CODEX_ENTRY/codex.json","key":"candidates.entries[\"The Council\"].title"}},
+    {"slot":"entries[\"The Council\"].hanzi","member":"The Council","form":"hanzi","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/CODEX_ENTRY/codex.json","key":"candidates.entries[\"The Council\"].hanzi"}},
+    {"slot":"entries[\"The Council\"].def","member":"The Council","form":"def","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/CODEX_ENTRY/codex.json","key":"candidates.entries[\"The Council\"].def"}},
+    {"slot":"entries[\"The Council\"].body[0]","member":"The Council","form":"body.1","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/CODEX_ENTRY/codex.json","key":"candidates.entries[\"The Council\"].body[0]"}},
+    {"slot":"entries[\"The Council\"].body[1]","member":"The Council","form":"body.2","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/CODEX_ENTRY/codex.json","key":"candidates.entries[\"The Council\"].body[1]"}},
+    {"slot":"entries[\"Life Chapters\"].title","member":"Life Chapters","form":"title","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/CODEX_ENTRY/codex.json","key":"candidates.entries[\"Life Chapters\"].title"}},
+    {"slot":"entries[\"Life Chapters\"].hanzi","member":"Life Chapters","form":"hanzi","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/CODEX_ENTRY/codex.json","key":"candidates.entries[\"Life Chapters\"].hanzi"}},
+    {"slot":"entries[\"Life Chapters\"].def","member":"Life Chapters","form":"def","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/CODEX_ENTRY/codex.json","key":"candidates.entries[\"Life Chapters\"].def"}},
+    {"slot":"entries[\"Life Chapters\"].body[0]","member":"Life Chapters","form":"body.1","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/CODEX_ENTRY/codex.json","key":"candidates.entries[\"Life Chapters\"].body[0]"}},
+    {"slot":"entries[\"Life Chapters\"].body[1]","member":"Life Chapters","form":"body.2","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/CODEX_ENTRY/codex.json","key":"candidates.entries[\"Life Chapters\"].body[1]"}},
+    {"slot":"entries[\"Clashes & Combinations\"].title","member":"Clashes & Combinations","form":"title","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/CODEX_ENTRY/codex.json","key":"candidates.entries[\"Clashes & Combinations\"].title"}},
+    {"slot":"entries[\"Clashes & Combinations\"].hanzi","member":"Clashes & Combinations","form":"hanzi","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/CODEX_ENTRY/codex.json","key":"candidates.entries[\"Clashes & Combinations\"].hanzi"}},
+    {"slot":"entries[\"Clashes & Combinations\"].def","member":"Clashes & Combinations","form":"def","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/CODEX_ENTRY/codex.json","key":"candidates.entries[\"Clashes & Combinations\"].def"}},
+    {"slot":"entries[\"Clashes & Combinations\"].body[0]","member":"Clashes & Combinations","form":"body.1","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/CODEX_ENTRY/codex.json","key":"candidates.entries[\"Clashes & Combinations\"].body[0]"}},
+    {"slot":"entries[\"Clashes & Combinations\"].body[1]","member":"Clashes & Combinations","form":"body.2","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/CODEX_ENTRY/codex.json","key":"candidates.entries[\"Clashes & Combinations\"].body[1]"}},
+    {"slot":"entries[\"Void & Empty Branch\"].title","member":"Void & Empty Branch","form":"title","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/CODEX_ENTRY/codex.json","key":"candidates.entries[\"Void & Empty Branch\"].title"}},
+    {"slot":"entries[\"Void & Empty Branch\"].hanzi","member":"Void & Empty Branch","form":"hanzi","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/CODEX_ENTRY/codex.json","key":"candidates.entries[\"Void & Empty Branch\"].hanzi"}},
+    {"slot":"entries[\"Void & Empty Branch\"].def","member":"Void & Empty Branch","form":"def","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/CODEX_ENTRY/codex.json","key":"candidates.entries[\"Void & Empty Branch\"].def"}},
+    {"slot":"entries[\"Void & Empty Branch\"].body[0]","member":"Void & Empty Branch","form":"body.1","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/CODEX_ENTRY/codex.json","key":"candidates.entries[\"Void & Empty Branch\"].body[0]"}},
+    {"slot":"entries[\"Void & Empty Branch\"].body[1]","member":"Void & Empty Branch","form":"body.2","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/CODEX_ENTRY/codex.json","key":"candidates.entries[\"Void & Empty Branch\"].body[1]"}},
+    {"slot":"entries[\"Yin / Yang Polarity\"].title","member":"Yin / Yang Polarity","form":"title","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/CODEX_ENTRY/codex.json","key":"candidates.entries[\"Yin / Yang Polarity\"].title"}},
+    {"slot":"entries[\"Yin / Yang Polarity\"].hanzi","member":"Yin / Yang Polarity","form":"hanzi","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/CODEX_ENTRY/codex.json","key":"candidates.entries[\"Yin / Yang Polarity\"].hanzi"}},
+    {"slot":"entries[\"Yin / Yang Polarity\"].def","member":"Yin / Yang Polarity","form":"def","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/CODEX_ENTRY/codex.json","key":"candidates.entries[\"Yin / Yang Polarity\"].def"}},
+    {"slot":"entries[\"Yin / Yang Polarity\"].body[0]","member":"Yin / Yang Polarity","form":"body.1","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/CODEX_ENTRY/codex.json","key":"candidates.entries[\"Yin / Yang Polarity\"].body[0]"}},
+    {"slot":"entries[\"Yin / Yang Polarity\"].body[1]","member":"Yin / Yang Polarity","form":"body.2","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/CODEX_ENTRY/codex.json","key":"candidates.entries[\"Yin / Yang Polarity\"].body[1]"}}
+  ]
+}

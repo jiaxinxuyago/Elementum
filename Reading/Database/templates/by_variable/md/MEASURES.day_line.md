@@ -20,7 +20,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Missing | 30 |
 | Status | planned |
 | Ruling | CBR-1 A |
-| Lives today | station: `00_NEW_AXES/1_TO_WRITE/DAY_MEASURE_BAND/day_measure_bands.json`, key `line` |
+| Lives today | station: `DAY_MEASURE_BAND/day_measure_bands.json`, key `line` |
 | New since the Beta 1 design | yes: the old map did not hold it |
 | Flags | `NEW_AXIS`: DAY_MEASURE_BAND: No folder in the station and no name in REA_01. To write: 1 of its 1 variable wait for content a ruling asks for (CBR-1 A).<br>`SPECIAL_FAMILY`: DAY_MEASURE_BAND: Keyed by a computed outcome of a day (ruling 9). |
 | Notes | CBR-1 A: 30 new lines. They wait for the methods tests and the BaZi reader's check of the day rules (MMR-2 A). B32: its place in the station is candidates.line (one key a member, then the alternate a or b). Every key is there and holds null, an empty place marked to write (owner Q32), and a line is written in the md twin (owner Q37). Nothing is written yet. |

@@ -18,7 +18,7 @@
     "ruling": "CBR-1 A",
     "source": {
       "kind": "station",
-      "path": "00_NEW_AXES/1_TO_WRITE/DAY_MEASURE_BAND/day_measure_bands.json",
+      "path": "DAY_MEASURE_BAND/day_measure_bands.json",
       "key": "candidates.line"
     },
     "flags": [

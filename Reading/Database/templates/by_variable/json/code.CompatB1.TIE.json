@@ -17,7 +17,7 @@
     "status": "live",
     "source": {
       "kind": "station",
-      "path": "00_NAMED/PAIR_RELATION/pair_relations.json",
+      "path": "PAIR_RELATION/pair_relations.json",
       "key": "candidates.tie"
     },
     "flags": [

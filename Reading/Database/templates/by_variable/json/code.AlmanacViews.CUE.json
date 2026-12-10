@@ -18,7 +18,7 @@
     "status": "live",
     "source": {
       "kind": "station",
-      "path": "00_NAMED/DOMAIN_STATE/domain_states.json",
+      "path": "DOMAIN_STATE/domain_states.json",
       "key": "candidates.cue"
     },
     "flags": [

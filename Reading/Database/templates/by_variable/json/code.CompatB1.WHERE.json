@@ -17,7 +17,7 @@
     "status": "live",
     "source": {
       "kind": "station",
-      "path": "00_NAMED/THREAD_STAND/thread_stands.json",
+      "path": "THREAD_STAND/thread_stands.json",
       "key": "candidates.where"
     },
     "flags": [

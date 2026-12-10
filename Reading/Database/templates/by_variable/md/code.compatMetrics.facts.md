@@ -19,7 +19,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Written | 43 |
 | Missing | 0 |
 | Status | live |
-| Lives today | station: `00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/pair_measures.json`, key `facts` |
+| Lives today | station: `PAIR_MEASURE/pair_measures.json`, key `facts` |
 | New since the Beta 1 design | yes: the old map did not hold it |
 | Flags | `NEW_AXIS`: PAIR_MEASURE: No folder in the station and no name in REA_01. To write: 1 of its 5 variables wait for content a ruling asks for (CBR-1 A).<br>`SPECIAL_FAMILY`: PAIR_MEASURE: Its home is two charts at once. |
 | Notes | Units 53: the audit of 2026-12-03 counted 53 distinct sentences over 1,797 pairs. Not recounted here. B26 S6 (8 December 2026): the words moved into the station file beside the card of PAIR_MEASURE (owner Q34), read from the code by script, never retyped. Forms 8 (PART), units 35, see units_reason. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: engine/compatMetrics.js, compatMetrics · bars[].facts. B26 G4 (9 December 2026): engine/compatMetrics.js reads every frame from the content file, through its early slice (the engine barrel loads with the first screens, so the variable is on the list EAGER of tools/build-reading-content.mjs), and fills it. The J list: the number words that fill {Number} and {seats} of the lasting frames (NUM and nSeats, compatMetrics.js:135), read from the code by script, are in the station under candidates.facts.lasting.number and seats (8 units, forms number.1 to number.4 and seats.1 to seats.4). No code copy is left, so the lock is off. |

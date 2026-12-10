@@ -1,0 +1,74 @@
+{
+  "$template": "icon.sign",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable icon.sign, with nothing to write: every icon is drawn. It gives the variable one file in the folder of its axis, and each slot says where the icon comes from.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:49dd4795661fef380566b7e3a81080f30c54734c26e093f79715abb3c10227c0",
+  "seal_parts": "75452df3dc78feed4235e8adbaca5990494b8e2aeef802ee1c756de382c0726e2f38ce1c2439d0345baa2b6dcb685332e8248ad1eb97ce191ab96a13cbcef5ebd9fecc8684ec513da06f81d374d511c332b6fa9d7a3c203d6991490f3efab8616dcc872824b039d867f9d43ee0c7aa2276d7497ac74fa293e74a3844a43600ef57c0db51c48518ba46b83df0f94c7ffab7f79a9aebbf71b128993eb0b6f70c7b0775570ee08bb0aaebddbe2af107b89a9ae6a379e41fa70c1bbac7913de16025",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "Nothing to write.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "No code reads this file. The value comes from the place each slot names."
+  },
+  "variable": {
+    "id": "icon.sign",
+    "name": "Day sign",
+    "type": "icon",
+    "status": "live"
+  },
+  "axis": {
+    "id": "DAY_SIGN",
+    "display": "DAY_SIGN",
+    "name": "The signs of a day's lead",
+    "count": 8,
+    "folder": "Reading/Database/templates/by_axis/json/DAY_SIGN/"
+  },
+  "forms": {
+    "count": 1,
+    "axis": null,
+    "names": []
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 8,
+    "units": 8,
+    "written": 8,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
+  },
+  "content_lives_today": {
+    "words": "The icon set: Elementum_App/src/icons/readingIcons.js, sign-bind, sign-clash, sign-frame, sign-harm, sign-punish, sign-repeat, sign-star, sign-void.",
+    "source": {
+      "kind": "icon",
+      "path": "icons/readingIcons.js",
+      "key": "sign-bind, sign-clash, sign-frame, sign-harm, sign-punish, sign-repeat, sign-star, sign-void"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
+  },
+  "slot_count": {
+    "slots": 8,
+    "pointer": 8,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 0
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"sign-bind","member":"sign-bind","state":"pointer","at":{"kind":"icon","file":"Elementum_App/src/icons/readingIcons.js","key":"sign-bind, sign-clash, sign-frame, sign-harm, sign-punish, sign-repeat, sign-star, sign-void","entry":"sign-bind"}},
+    {"slot":"sign-clash","member":"sign-clash","state":"pointer","at":{"kind":"icon","file":"Elementum_App/src/icons/readingIcons.js","key":"sign-bind, sign-clash, sign-frame, sign-harm, sign-punish, sign-repeat, sign-star, sign-void","entry":"sign-clash"}},
+    {"slot":"sign-frame","member":"sign-frame","state":"pointer","at":{"kind":"icon","file":"Elementum_App/src/icons/readingIcons.js","key":"sign-bind, sign-clash, sign-frame, sign-harm, sign-punish, sign-repeat, sign-star, sign-void","entry":"sign-frame"}},
+    {"slot":"sign-harm","member":"sign-harm","state":"pointer","at":{"kind":"icon","file":"Elementum_App/src/icons/readingIcons.js","key":"sign-bind, sign-clash, sign-frame, sign-harm, sign-punish, sign-repeat, sign-star, sign-void","entry":"sign-harm"}},
+    {"slot":"sign-punish","member":"sign-punish","state":"pointer","at":{"kind":"icon","file":"Elementum_App/src/icons/readingIcons.js","key":"sign-bind, sign-clash, sign-frame, sign-harm, sign-punish, sign-repeat, sign-star, sign-void","entry":"sign-punish"}},
+    {"slot":"sign-repeat","member":"sign-repeat","state":"pointer","at":{"kind":"icon","file":"Elementum_App/src/icons/readingIcons.js","key":"sign-bind, sign-clash, sign-frame, sign-harm, sign-punish, sign-repeat, sign-star, sign-void","entry":"sign-repeat"}},
+    {"slot":"sign-star","member":"sign-star","state":"pointer","at":{"kind":"icon","file":"Elementum_App/src/icons/readingIcons.js","key":"sign-bind, sign-clash, sign-frame, sign-harm, sign-punish, sign-repeat, sign-star, sign-void","entry":"sign-star"}},
+    {"slot":"sign-void","member":"sign-void","state":"pointer","at":{"kind":"icon","file":"Elementum_App/src/icons/readingIcons.js","key":"sign-bind, sign-clash, sign-frame, sign-harm, sign-punish, sign-repeat, sign-star, sign-void","entry":"sign-void"}}
+  ]
+}

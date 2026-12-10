@@ -1,0 +1,103 @@
+{
+  "$template": "tpl_almanac · ENERGY · month_portrait",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable tpl_almanac · ENERGY · month_portrait: nothing is written yet, and all 34 slots are empty and wait for a writer. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:6a4b50013ed840a4670a7771f5a5df5ae4ac2f04670ac49e3d8a5ca395d0d27e",
+  "seal_parts": "dec11ca9dc78feed226c7e33baca5990494b8e2aeef802eee3a2cf0f82c0726e9904f8ccdc032e1be88c03eb23042d06380c3b972a6803ad0a9e0602f7daff8b01d63502fd17b8edd2ca98509e8961ced5a3cbd74232d87d7a3c203d6991490ff8aef318054b8a53a5073a4e045e29a8e0c7aa2276d7497a973a2ea112ec5c5a33a56233bda61ca719cc2e1e30c347a2a6a1400bb7f79a9a2600b74f28993eb0b6f70c7b175bc2c07c404f14de23f624f782a4c6831ff2d9bdc3420ca98b76edf28aefd35e8c4e60a4dc5ca08fc0287c38629e8ca833d6a0bba4239dc26f810065592719d3a28985e39db01a82aac025cd5fe22f8675014a017ac29b140914799b51d553d3e57a3ec70630be559cdface646091f91c88f29c7b4b62474f26736266968b21f5d974e920c8f5c",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "Write a line into \"value\" of a slot whose state is empty (34 here). Change nothing else. The tool keeps every value on its next run and the index counts it.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "tpl_almanac · ENERGY · month_portrait",
+    "name": "Free portrait of a month (two paragraphs)",
+    "type": "text.reading",
+    "status": "planned"
+  },
+  "axis": {
+    "id": "FAMILY_ENERGY_STATE",
+    "display": "FAMILY·ENERGY_STATE",
+    "name": "Function by the state of its energy",
+    "count": 17,
+    "folder": "Reading/Database/templates/by_axis/json/FAMILY_ENERGY_STATE/"
+  },
+  "forms": {
+    "count": 2,
+    "axis": "PART",
+    "names": [
+      "part 1",
+      "part 2"
+    ]
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 34,
+    "units": 34,
+    "written": 0,
+    "to_write": 34,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
+  },
+  "content_lives_today": {
+    "words": "The station file Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json, key candidates.month_portrait.",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_almanac.json",
+      "key": "candidates.month_portrait"
+    }
+  },
+  "slot_states": {
+    "empty": "Nothing is written yet. A writer puts the line in \"value\"."
+  },
+  "slot_count": {
+    "slots": 34,
+    "pointer": 0,
+    "computed": 0,
+    "to_write": 34,
+    "unreachable": 0
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"body.core_over · part 1","member":"body.core_over","state":"empty","value":""},
+    {"slot":"body.core_over · part 2","member":"body.core_over","state":"empty","value":""},
+    {"slot":"body.core_under · part 1","member":"body.core_under","state":"empty","value":""},
+    {"slot":"body.core_under · part 2","member":"body.core_under","state":"empty","value":""},
+    {"slot":"body.core_even · part 1","member":"body.core_even","state":"empty","value":""},
+    {"slot":"body.core_even · part 2","member":"body.core_even","state":"empty","value":""},
+    {"slot":"mind.grow · part 1","member":"mind.grow","state":"empty","value":""},
+    {"slot":"mind.grow · part 2","member":"mind.grow","state":"empty","value":""},
+    {"slot":"mind.need · part 1","member":"mind.need","state":"empty","value":""},
+    {"slot":"mind.need · part 2","member":"mind.need","state":"empty","value":""},
+    {"slot":"mind.heavy · part 1","member":"mind.heavy","state":"empty","value":""},
+    {"slot":"mind.heavy · part 2","member":"mind.heavy","state":"empty","value":""},
+    {"slot":"expression.grow · part 1","member":"expression.grow","state":"empty","value":""},
+    {"slot":"expression.grow · part 2","member":"expression.grow","state":"empty","value":""},
+    {"slot":"expression.need · part 1","member":"expression.need","state":"empty","value":""},
+    {"slot":"expression.need · part 2","member":"expression.need","state":"empty","value":""},
+    {"slot":"expression.heavy · part 1","member":"expression.heavy","state":"empty","value":""},
+    {"slot":"expression.heavy · part 2","member":"expression.heavy","state":"empty","value":""},
+    {"slot":"expression.even · part 1","member":"expression.even","state":"empty","value":""},
+    {"slot":"expression.even · part 2","member":"expression.even","state":"empty","value":""},
+    {"slot":"action.grow · part 1","member":"action.grow","state":"empty","value":""},
+    {"slot":"action.grow · part 2","member":"action.grow","state":"empty","value":""},
+    {"slot":"action.need · part 1","member":"action.need","state":"empty","value":""},
+    {"slot":"action.need · part 2","member":"action.need","state":"empty","value":""},
+    {"slot":"action.heavy · part 1","member":"action.heavy","state":"empty","value":""},
+    {"slot":"action.heavy · part 2","member":"action.heavy","state":"empty","value":""},
+    {"slot":"action.even · part 1","member":"action.even","state":"empty","value":""},
+    {"slot":"action.even · part 2","member":"action.even","state":"empty","value":""},
+    {"slot":"order.grow · part 1","member":"order.grow","state":"empty","value":""},
+    {"slot":"order.grow · part 2","member":"order.grow","state":"empty","value":""},
+    {"slot":"order.need · part 1","member":"order.need","state":"empty","value":""},
+    {"slot":"order.need · part 2","member":"order.need","state":"empty","value":""},
+    {"slot":"order.heavy · part 1","member":"order.heavy","state":"empty","value":""},
+    {"slot":"order.heavy · part 2","member":"order.heavy","state":"empty","value":""}
+  ]
+}

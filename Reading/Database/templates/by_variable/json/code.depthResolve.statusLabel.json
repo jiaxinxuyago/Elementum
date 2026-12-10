@@ -17,7 +17,7 @@
     "status": "live",
     "source": {
       "kind": "station",
-      "path": "00_NAMED/STRUCTURE_STATUS/structure_status.json",
+      "path": "STRUCTURE_STATUS/structure_status.json",
       "key": "candidates.label"
     },
     "flags": [],

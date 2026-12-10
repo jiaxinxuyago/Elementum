@@ -21,7 +21,7 @@
     "status": "live",
     "source": {
       "kind": "station",
-      "path": "00_NAMED/LEAD_KIND/lead_kinds.json",
+      "path": "LEAD_KIND/lead_kinds.json",
       "key": "candidates.rarity"
     },
     "flags": [

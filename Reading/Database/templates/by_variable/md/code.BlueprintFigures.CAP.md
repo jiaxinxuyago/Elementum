@@ -19,10 +19,10 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Written | 4 |
 | Missing | 0 |
 | Status | live |
-| Lives today | station: `00_NAMED/GATE/gates.json`, key `cap` |
+| Lives today | station: `GATE/gates.json`, key `cap` |
 | New since the Beta 1 design | yes: the old map did not hold it |
 | Flags | none |
-| Notes | B26 G5 (9 December 2026), the J list: found by the S batches as words the map never counted. Read from the code by script (work/29/G5/scripts/jwords.mjs), never retyped: 4 units, one a gate, in 00_NAMED/GATE/gates.json candidates.cap. BlueprintFigures.jsx reads them from the content file. |
+| Notes | B26 G5 (9 December 2026), the J list: found by the S batches as words the map never counted. Read from the code by script (work/29/G5/scripts/jwords.mjs), never retyped: 4 units, one a gate, in GATE/gates.json candidates.cap. BlueprintFigures.jsx reads them from the content file. |
 
 ## Fields that draw it
 

@@ -20,7 +20,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Missing | 3 |
 | Status | planned |
 | Ruling | CBR-1 A |
-| Lives today | station: `00_NEW_AXES/1_TO_WRITE/DOMAIN_MEASURE/domain_measures.json`, key `ask` |
+| Lives today | station: `DOMAIN_MEASURE/domain_measures.json`, key `ask` |
 | New since the Beta 1 design | yes: the old map did not hold it |
 | Flags | `NEW_AXIS`: DOMAIN_MEASURE: No folder in the station and no name in REA_01. To write: 1 of its 2 variables wait for content a ruling asks for (CBR-1 A).<br>`SPECIAL_FAMILY`: DOMAIN_MEASURE: Read from a function body, and one member is a reading of the year in progress. |
 | Notes | CBR-1 A: 3 ask lines. B32: its place in the station is candidates.ask (one key a measure). Every key is there and holds null, an empty place marked to write (owner Q32), and a line is written in the md twin (owner Q37). Nothing is written yet. |

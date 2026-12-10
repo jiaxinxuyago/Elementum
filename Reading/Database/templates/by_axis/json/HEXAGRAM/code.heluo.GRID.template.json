@@ -1,0 +1,130 @@
+{
+  "$template": "code.heluo.GRID",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable code.heluo.GRID, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:b87dcbdb8a6921230d4a9b106212949ea0eff6729d8f1f00dcdb8724e4264613",
+  "seal_parts": "780ff988dc78feedfdf48608baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc7c53f3b70be0abdf0957973fe8248ad1f7aa01e7aaba90571edd54e66cb8ce6503b70b59a06f81d374d511c332b6fa9d7a3c203d6991490fe762756552e801e7f506ff5e67f9d43ee0c7aa2276d7497af0c438d412ec5c5a95123ba3b0284240c48518ba49dca37d4fa9008fb7f79a9aebbf71b128993eb0b6f70c7b105f3f2e49243d8d537900d3f1b1f0c0a8cbb31c4ddfbcc34a251d15a5bf2f9a98ca317f4a0dad57f933c628046a19341a6d35a4025b5f4ef81f040c805a5a7281c86ff09bf82a4272e21ddff2e32503553d048a9fddeda9c35d50589849216cb902f5a9dfcd2628e97f1d328d82e198f4f489d0d4b31263c7b117d497f3d51564b9d8c764dd6f048b5834ceee5299e3b558958805317409f8707333dc90d519879ce96e407e801b01628c43376296820e486833df304588d5446675e5dffafa6f30f169d93c1c9d0ecb597c1a7ccda2fc892d9fc9288849acf367b1a181f35edac1ec296a2dcc1a2b38d918689a76f34d57c7725ade8c3a2184e470deaefec5",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "code.heluo.GRID",
+    "name": "Chinese name of a hexagram (同人, 大过)",
+    "type": "text.vocab",
+    "status": "live"
+  },
+  "axis": {
+    "id": "HEXAGRAM",
+    "display": "HEXAGRAM",
+    "name": "The sixty-four hexagrams",
+    "count": 64,
+    "folder": "Reading/Database/templates/by_axis/json/HEXAGRAM/"
+  },
+  "forms": {
+    "count": 1,
+    "axis": null,
+    "names": []
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 64,
+    "units": 64,
+    "written": 64,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
+  },
+  "content_lives_today": {
+    "words": "The station file Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json, key candidates.name_zh.",
+    "source": {
+      "kind": "station",
+      "path": "HEXAGRAM/hexagrams.json",
+      "key": "candidates.name_zh"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
+  },
+  "slot_count": {
+    "slots": 64,
+    "pointer": 64,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 0
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"name_zh[\"1\"]","member":"1","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"1\"]"}},
+    {"slot":"name_zh[\"2\"]","member":"2","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"2\"]"}},
+    {"slot":"name_zh[\"3\"]","member":"3","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"3\"]"}},
+    {"slot":"name_zh[\"4\"]","member":"4","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"4\"]"}},
+    {"slot":"name_zh[\"5\"]","member":"5","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"5\"]"}},
+    {"slot":"name_zh[\"6\"]","member":"6","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"6\"]"}},
+    {"slot":"name_zh[\"7\"]","member":"7","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"7\"]"}},
+    {"slot":"name_zh[\"8\"]","member":"8","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"8\"]"}},
+    {"slot":"name_zh[\"9\"]","member":"9","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"9\"]"}},
+    {"slot":"name_zh[\"10\"]","member":"10","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"10\"]"}},
+    {"slot":"name_zh[\"11\"]","member":"11","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"11\"]"}},
+    {"slot":"name_zh[\"12\"]","member":"12","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"12\"]"}},
+    {"slot":"name_zh[\"13\"]","member":"13","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"13\"]"}},
+    {"slot":"name_zh[\"14\"]","member":"14","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"14\"]"}},
+    {"slot":"name_zh[\"15\"]","member":"15","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"15\"]"}},
+    {"slot":"name_zh[\"16\"]","member":"16","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"16\"]"}},
+    {"slot":"name_zh[\"17\"]","member":"17","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"17\"]"}},
+    {"slot":"name_zh[\"18\"]","member":"18","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"18\"]"}},
+    {"slot":"name_zh[\"19\"]","member":"19","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"19\"]"}},
+    {"slot":"name_zh[\"20\"]","member":"20","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"20\"]"}},
+    {"slot":"name_zh[\"21\"]","member":"21","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"21\"]"}},
+    {"slot":"name_zh[\"22\"]","member":"22","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"22\"]"}},
+    {"slot":"name_zh[\"23\"]","member":"23","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"23\"]"}},
+    {"slot":"name_zh[\"24\"]","member":"24","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"24\"]"}},
+    {"slot":"name_zh[\"25\"]","member":"25","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"25\"]"}},
+    {"slot":"name_zh[\"26\"]","member":"26","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"26\"]"}},
+    {"slot":"name_zh[\"27\"]","member":"27","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"27\"]"}},
+    {"slot":"name_zh[\"28\"]","member":"28","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"28\"]"}},
+    {"slot":"name_zh[\"29\"]","member":"29","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"29\"]"}},
+    {"slot":"name_zh[\"30\"]","member":"30","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"30\"]"}},
+    {"slot":"name_zh[\"31\"]","member":"31","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"31\"]"}},
+    {"slot":"name_zh[\"32\"]","member":"32","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"32\"]"}},
+    {"slot":"name_zh[\"33\"]","member":"33","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"33\"]"}},
+    {"slot":"name_zh[\"34\"]","member":"34","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"34\"]"}},
+    {"slot":"name_zh[\"35\"]","member":"35","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"35\"]"}},
+    {"slot":"name_zh[\"36\"]","member":"36","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"36\"]"}},
+    {"slot":"name_zh[\"37\"]","member":"37","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"37\"]"}},
+    {"slot":"name_zh[\"38\"]","member":"38","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"38\"]"}},
+    {"slot":"name_zh[\"39\"]","member":"39","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"39\"]"}},
+    {"slot":"name_zh[\"40\"]","member":"40","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"40\"]"}},
+    {"slot":"name_zh[\"41\"]","member":"41","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"41\"]"}},
+    {"slot":"name_zh[\"42\"]","member":"42","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"42\"]"}},
+    {"slot":"name_zh[\"43\"]","member":"43","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"43\"]"}},
+    {"slot":"name_zh[\"44\"]","member":"44","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"44\"]"}},
+    {"slot":"name_zh[\"45\"]","member":"45","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"45\"]"}},
+    {"slot":"name_zh[\"46\"]","member":"46","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"46\"]"}},
+    {"slot":"name_zh[\"47\"]","member":"47","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"47\"]"}},
+    {"slot":"name_zh[\"48\"]","member":"48","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"48\"]"}},
+    {"slot":"name_zh[\"49\"]","member":"49","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"49\"]"}},
+    {"slot":"name_zh[\"50\"]","member":"50","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"50\"]"}},
+    {"slot":"name_zh[\"51\"]","member":"51","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"51\"]"}},
+    {"slot":"name_zh[\"52\"]","member":"52","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"52\"]"}},
+    {"slot":"name_zh[\"53\"]","member":"53","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"53\"]"}},
+    {"slot":"name_zh[\"54\"]","member":"54","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"54\"]"}},
+    {"slot":"name_zh[\"55\"]","member":"55","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"55\"]"}},
+    {"slot":"name_zh[\"56\"]","member":"56","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"56\"]"}},
+    {"slot":"name_zh[\"57\"]","member":"57","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"57\"]"}},
+    {"slot":"name_zh[\"58\"]","member":"58","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"58\"]"}},
+    {"slot":"name_zh[\"59\"]","member":"59","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"59\"]"}},
+    {"slot":"name_zh[\"60\"]","member":"60","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"60\"]"}},
+    {"slot":"name_zh[\"61\"]","member":"61","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"61\"]"}},
+    {"slot":"name_zh[\"62\"]","member":"62","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"62\"]"}},
+    {"slot":"name_zh[\"63\"]","member":"63","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"63\"]"}},
+    {"slot":"name_zh[\"64\"]","member":"64","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/HEXAGRAM/hexagrams.json","key":"candidates.name_zh[\"64\"]"}}
+  ]
+}

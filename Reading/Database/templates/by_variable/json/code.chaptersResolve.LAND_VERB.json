@@ -17,7 +17,7 @@
     "status": "live",
     "source": {
       "kind": "station",
-      "path": "00_NAMED/EVENT_KIND/event_kinds.json",
+      "path": "EVENT_KIND/event_kinds.json",
       "key": "candidates.land_verb",
       "also": []
     },

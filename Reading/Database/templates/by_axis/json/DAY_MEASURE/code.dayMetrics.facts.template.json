@@ -1,0 +1,113 @@
+{
+  "$template": "code.dayMetrics.facts",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable code.dayMetrics.facts, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:b7bea972be73763d441fc274253b8497a965e0ee548057d39d714de8a289ff75",
+  "seal_parts": "5cfba779dc78feed06c1de36baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccf596c8be9df503f14adc7ed6e8248ad164faa1016be7aba79b2fdac4226d3f4e276abda447c6aeea9e8961ced5a3cbd74232d87d91a13ed0998c8e7dc24f3715ab1d0bb5c10c3923eb6900607a3c203d6991490f2af3b9b4054b8a532d82f6db67f9d43ee0c7aa2221b44ec02cde3b4512ec5c5a83ba7c4fd249f0d5c48518ba0d831b7bb260cc2a494936aeb7f79a9aebbf71b1f0362359b6f70c7b6977bd0da52180df91cc8bc036f786b5f5d93bdd09683633b2a80202519e15f4cfadd6d9bb7c015018ed01c9e890c7004b6d7c4656dc7ede36aa60d0def8c4007f44c1c56d3447c689c1f49ebfe1aa3a6c00cf2a366caaabc9e8f2a858cd9a1a77141b0bfac78308489d0b66626611c0657b6ba7f17cf67afff5b9acdfeb046ee68270b2b5e9457178576389f049d2ec1fba4e1e",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "code.dayMetrics.facts",
+    "name": "The facts behind a day measure (Advisor)",
+    "type": "text.template",
+    "status": "live"
+  },
+  "axis": {
+    "id": "DAY_MEASURE",
+    "display": "DAY_MEASURE",
+    "name": "The five day measures",
+    "count": 5,
+    "folder": "Reading/Database/templates/by_axis/json/DAY_MEASURE/"
+  },
+  "forms": {
+    "count": 8,
+    "axis": "PART",
+    "names": [
+      "part 1",
+      "part 2",
+      "part 3",
+      "part 4",
+      "part 5",
+      "part 6",
+      "part 7",
+      "part 8"
+    ]
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 40,
+    "units": 34,
+    "written": 34,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04. Why units are not the plain product: 34 frames of 40 cells: the station holds the sentence frames with their fill-ins, not the 142 sentences the audit of 2026-12-03 counted over 2,000 days. Drive 6, Mood 6, Stamina 8, Intimacy 6, Instinct vs Intellect 8."
+  },
+  "content_lives_today": {
+    "words": "The station file Reading/Database/templates/by_axis/json/DAY_MEASURE/day_measures.json, key candidates.facts.",
+    "source": {
+      "kind": "station",
+      "path": "DAY_MEASURE/day_measures.json",
+      "key": "candidates.facts"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words.",
+    "unreachable": "No line is due here: the cell cannot occur, or no reader reaches it. \"cells\" says how many cells one row stands for."
+  },
+  "slot_count": {
+    "slots": 40,
+    "pointer": 34,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 6
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"facts.drive.stage","member":"drive","form":"stage","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/DAY_MEASURE/day_measures.json","key":"candidates.facts.drive.stage"}},
+    {"slot":"facts.drive.lift_grows","member":"drive","form":"lift_grows","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/DAY_MEASURE/day_measures.json","key":"candidates.facts.drive.lift_grows"}},
+    {"slot":"facts.drive.lift_weighs","member":"drive","form":"lift_weighs","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/DAY_MEASURE/day_measures.json","key":"candidates.facts.drive.lift_weighs"}},
+    {"slot":"facts.drive.lift_even","member":"drive","form":"lift_even","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/DAY_MEASURE/day_measures.json","key":"candidates.facts.drive.lift_even"}},
+    {"slot":"facts.drive.day_clash","member":"drive","form":"day_clash","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/DAY_MEASURE/day_measures.json","key":"candidates.facts.drive.day_clash"}},
+    {"slot":"facts.drive.void","member":"drive","form":"void","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/DAY_MEASURE/day_measures.json","key":"candidates.facts.drive.void"}},
+    {"slot":"drive · no line","member":"drive","state":"unreachable","cells":2,"why":"34 frames of 40 cells: the station holds the sentence frames with their fill-ins, not the 142 sentences the audit of 2026-12-03 counted over 2,000 days. Drive 6, Mood 6, Stamina 8, Intimacy 6, Instinct vs Intellect 8."},
+    {"slot":"facts.mood.god","member":"mood","form":"god","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/DAY_MEASURE/day_measures.json","key":"candidates.facts.mood.god"}},
+    {"slot":"facts.mood.tie_day","member":"mood","form":"tie_day","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/DAY_MEASURE/day_measures.json","key":"candidates.facts.mood.tie_day"}},
+    {"slot":"facts.mood.tie_month","member":"mood","form":"tie_month","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/DAY_MEASURE/day_measures.json","key":"candidates.facts.mood.tie_month"}},
+    {"slot":"facts.mood.stem_pairs","member":"mood","form":"stem_pairs","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/DAY_MEASURE/day_measures.json","key":"candidates.facts.mood.stem_pairs"}},
+    {"slot":"facts.mood.stem_clashes","member":"mood","form":"stem_clashes","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/DAY_MEASURE/day_measures.json","key":"candidates.facts.mood.stem_clashes"}},
+    {"slot":"facts.mood.noble","member":"mood","form":"noble","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/DAY_MEASURE/day_measures.json","key":"candidates.facts.mood.noble"}},
+    {"slot":"mood · no line","member":"mood","state":"unreachable","cells":2,"why":"34 frames of 40 cells: the station holds the sentence frames with their fill-ins, not the 142 sentences the audit of 2026-12-03 counted over 2,000 days. Drive 6, Mood 6, Stamina 8, Intimacy 6, Instinct vs Intellect 8."},
+    {"slot":"facts.stamina.tie_day","member":"stamina","form":"tie_day","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/DAY_MEASURE/day_measures.json","key":"candidates.facts.stamina.tie_day"}},
+    {"slot":"facts.stamina.tie_month","member":"stamina","form":"tie_month","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/DAY_MEASURE/day_measures.json","key":"candidates.facts.stamina.tie_month"}},
+    {"slot":"facts.stamina.day_calm","member":"stamina","form":"day_calm","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/DAY_MEASURE/day_measures.json","key":"candidates.facts.stamina.day_calm"}},
+    {"slot":"facts.stamina.god_rests","member":"stamina","form":"god_rests","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/DAY_MEASURE/day_measures.json","key":"candidates.facts.stamina.god_rests"}},
+    {"slot":"facts.stamina.god_draws","member":"stamina","form":"god_draws","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/DAY_MEASURE/day_measures.json","key":"candidates.facts.stamina.god_draws"}},
+    {"slot":"facts.stamina.god_leaves","member":"stamina","form":"god_leaves","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/DAY_MEASURE/day_measures.json","key":"candidates.facts.stamina.god_leaves"}},
+    {"slot":"facts.stamina.stage","member":"stamina","form":"stage","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/DAY_MEASURE/day_measures.json","key":"candidates.facts.stamina.stage"}},
+    {"slot":"facts.stamina.virtue","member":"stamina","form":"virtue","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/DAY_MEASURE/day_measures.json","key":"candidates.facts.stamina.virtue"}},
+    {"slot":"facts.closeness.tie_day","member":"closeness","form":"tie_day","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/DAY_MEASURE/day_measures.json","key":"candidates.facts.closeness.tie_day"}},
+    {"slot":"facts.closeness.day_alone","member":"closeness","form":"day_alone","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/DAY_MEASURE/day_measures.json","key":"candidates.facts.closeness.day_alone"}},
+    {"slot":"facts.closeness.stem_pairs","member":"closeness","form":"stem_pairs","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/DAY_MEASURE/day_measures.json","key":"candidates.facts.closeness.stem_pairs"}},
+    {"slot":"facts.closeness.peach","member":"closeness","form":"peach","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/DAY_MEASURE/day_measures.json","key":"candidates.facts.closeness.peach"}},
+    {"slot":"facts.closeness.phoenix","member":"closeness","form":"phoenix","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/DAY_MEASURE/day_measures.json","key":"candidates.facts.closeness.phoenix"}},
+    {"slot":"facts.closeness.god","member":"closeness","form":"god","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/DAY_MEASURE/day_measures.json","key":"candidates.facts.closeness.god"}},
+    {"slot":"closeness · no line","member":"closeness","state":"unreachable","cells":2,"why":"34 frames of 40 cells: the station holds the sentence frames with their fill-ins, not the 142 sentences the audit of 2026-12-03 counted over 2,000 days. Drive 6, Mood 6, Stamina 8, Intimacy 6, Instinct vs Intellect 8."},
+    {"slot":"facts.mind.god_measured","member":"mind","form":"god_measured","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/DAY_MEASURE/day_measures.json","key":"candidates.facts.mind.god_measured"}},
+    {"slot":"facts.mind.god_quick","member":"mind","form":"god_quick","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/DAY_MEASURE/day_measures.json","key":"candidates.facts.mind.god_quick"}},
+    {"slot":"facts.mind.under_measured","member":"mind","form":"under_measured","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/DAY_MEASURE/day_measures.json","key":"candidates.facts.mind.under_measured"}},
+    {"slot":"facts.mind.under_quick","member":"mind","form":"under_quick","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/DAY_MEASURE/day_measures.json","key":"candidates.facts.mind.under_quick"}},
+    {"slot":"facts.mind.under_mixed","member":"mind","form":"under_mixed","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/DAY_MEASURE/day_measures.json","key":"candidates.facts.mind.under_mixed"}},
+    {"slot":"facts.mind.lean_measured","member":"mind","form":"lean_measured","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/DAY_MEASURE/day_measures.json","key":"candidates.facts.mind.lean_measured"}},
+    {"slot":"facts.mind.lean_quick","member":"mind","form":"lean_quick","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/DAY_MEASURE/day_measures.json","key":"candidates.facts.mind.lean_quick"}},
+    {"slot":"facts.mind.scholar","member":"mind","form":"scholar","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/DAY_MEASURE/day_measures.json","key":"candidates.facts.mind.scholar"}}
+  ]
+}

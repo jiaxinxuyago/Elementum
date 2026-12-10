@@ -1,0 +1,122 @@
+{
+  "$template": "tpl_year · seasons",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable tpl_year · seasons: the lines of the year signs written so far are written, and the 13 slots of the year sign due next, 戊申, are empty and wait for a writer. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate of each sign. A slot points at the place where its line lives today, or it is empty. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:d27aa5a2fe7474281b7aab6ee0812cd794bc36a6af482e6ff3b8dde3a9b237ed",
+  "seal_parts": "e7e46c88dc78feed05d86c86baca5990494b8e2aeef802eee3c098c682c0726e9904f8cca7704875104cdc4523042d06e8248ad1dd87a350bc08c50e753681e0cda3045e587ef7dba06f81d374d511c332b6fa9d7a3c203d6991490f4c7bfccd6f01031141ee06b31921673889eca0ab161119243f3573052c6db432c0ff992b434449b52ebc995e0cb8659b814cb65df8c69fadeacd8c7a12ec5c5ae83bf87a4902e21bc48518ba19cc2e1ef7ff98e13331ff58b7f79a9a2c8382ee28993eb0b6f70c7bc95223f759cd43cfba7f095496965417faf8fff969970876197a5734bb6f2eeeb7822d5962ba00b02419bc839f334d085a4234150080a437d5061434a040c9570cc080fb33466f87b9c756f364a0ba2b69d594181f92df31dae95b6f1496bb19aba91575d6f88484588536e9e51a6905f46ed5c486cc2af6a4aaa28a0e557d4f5dd9bce79686f2bdada356f6a57da3f7f97104d4c68d94e90859bdd80bbda35aa8d2f1f1b0cfaf1ad8407904",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "Write a line into \"value\" of a slot whose state is empty (13 here). Change nothing else. The tool keeps every value on its next run and the index counts it.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "tpl_year · seasons",
+    "name": "The seasons of the year",
+    "type": "text.reading",
+    "status": "live"
+  },
+  "axis": {
+    "id": "FAMILY_PERIOD_POLE",
+    "display": "FAMILY·PERIOD·POLE",
+    "name": "Function of a period's energy by grow, release, even",
+    "count": 13,
+    "folder": "Reading/Database/templates/by_axis/json/FAMILY_PERIOD_POLE/"
+  },
+  "forms": {
+    "count": 1,
+    "axis": null,
+    "names": []
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "each_year_sign": {
+    "axis": "JIAZI",
+    "signs_written": [
+      "丙午",
+      "丁未"
+    ],
+    "sign_due_next": "戊申",
+    "slots_of_the_sign_due": 13,
+    "to_write_for_the_sign_due": 13,
+    "due_next": "By 4 February 2027 the lived form of 丙午 and the Fire Goat painting. By 1 July 2027 the year after, 戊申 (rulings 24 and 37).",
+    "note": "The lines are written again for each year sign. The slots here are the lines of the signs written so far (丙午, 丁未), each a pointer, and the cells of the sign due next (戊申), each an empty slot. The due sign has the same cells as 丁未. When its lines are in the station, the map names them as written and names the sign after it."
+  },
+  "numbers_of_the_map": {
+    "cells": 13,
+    "units": 13,
+    "written": 26,
+    "to_write": 13,
+    "written_and_out_of_reach": 4,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04. 4 of the lines pointed at are written and no reader reaches them. The map counts them and does not name them. units is the need of one year sign, and written is the count over every sign written. to_write is the need of the sign due next, 戊申."
+  },
+  "content_lives_today": {
+    "words": "The station file Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json, key candidates.units[\"seasons.丁未.action.even\"] and its family.",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_year.json",
+      "key": "candidates.units[\"seasons.丁未.action.even\"] and its family"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words.",
+    "empty": "Nothing is written yet. A writer puts the line in \"value\"."
+  },
+  "slot_count": {
+    "slots": 43,
+    "pointer": 30,
+    "computed": 0,
+    "to_write": 13,
+    "unreachable": 0
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"seasons.丁未.body.grow","member":"body.grow","year_sign":"丁未","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"seasons.丁未.body.grow\"]"}},
+    {"slot":"seasons.丙午.body.grow","member":"body.grow","year_sign":"丙午","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"seasons.丙午.body.grow\"]"}},
+    {"slot":"seasons.戊申.body.grow","member":"body.grow","year_sign":"戊申","state":"empty","value":"","why":"The year sign due next, 戊申. Nothing is written for it yet."},
+    {"slot":"seasons.丁未.body.release","member":"body.release","year_sign":"丁未","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"seasons.丁未.body.release\"]"}},
+    {"slot":"seasons.丙午.body.release","member":"body.release","year_sign":"丙午","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"seasons.丙午.body.release\"]"}},
+    {"slot":"seasons.戊申.body.release","member":"body.release","year_sign":"戊申","state":"empty","value":"","why":"The year sign due next, 戊申. Nothing is written for it yet."},
+    {"slot":"seasons.丁未.body.even","member":"body.even","year_sign":"丁未","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"seasons.丁未.body.even\"]"}},
+    {"slot":"seasons.丙午.body.even","member":"body.even","year_sign":"丙午","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"seasons.丙午.body.even\"]"}},
+    {"slot":"seasons.戊申.body.even","member":"body.even","year_sign":"戊申","state":"empty","value":"","why":"The year sign due next, 戊申. Nothing is written for it yet."},
+    {"slot":"seasons.丁未.mind.grow","member":"mind.grow","year_sign":"丁未","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"seasons.丁未.mind.grow\"]"}},
+    {"slot":"seasons.丙午.mind.grow","member":"mind.grow","year_sign":"丙午","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"seasons.丙午.mind.grow\"]"}},
+    {"slot":"seasons.戊申.mind.grow","member":"mind.grow","year_sign":"戊申","state":"empty","value":"","why":"The year sign due next, 戊申. Nothing is written for it yet."},
+    {"slot":"seasons.丁未.mind.release","member":"mind.release","year_sign":"丁未","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"seasons.丁未.mind.release\"]"}},
+    {"slot":"seasons.丙午.mind.release","member":"mind.release","year_sign":"丙午","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"seasons.丙午.mind.release\"]"}},
+    {"slot":"seasons.戊申.mind.release","member":"mind.release","year_sign":"戊申","state":"empty","value":"","why":"The year sign due next, 戊申. Nothing is written for it yet."},
+    {"slot":"seasons.丁未.expression.grow","member":"expression.grow","year_sign":"丁未","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"seasons.丁未.expression.grow\"]"}},
+    {"slot":"seasons.丙午.expression.grow","member":"expression.grow","year_sign":"丙午","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"seasons.丙午.expression.grow\"]"}},
+    {"slot":"seasons.戊申.expression.grow","member":"expression.grow","year_sign":"戊申","state":"empty","value":"","why":"The year sign due next, 戊申. Nothing is written for it yet."},
+    {"slot":"seasons.丁未.expression.release","member":"expression.release","year_sign":"丁未","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"seasons.丁未.expression.release\"]"}},
+    {"slot":"seasons.丙午.expression.release","member":"expression.release","year_sign":"丙午","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"seasons.丙午.expression.release\"]"}},
+    {"slot":"seasons.戊申.expression.release","member":"expression.release","year_sign":"戊申","state":"empty","value":"","why":"The year sign due next, 戊申. Nothing is written for it yet."},
+    {"slot":"seasons.丁未.expression.even","member":"expression.even","year_sign":"丁未","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"seasons.丁未.expression.even\"]"}},
+    {"slot":"seasons.丙午.expression.even","member":"expression.even","year_sign":"丙午","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"seasons.丙午.expression.even\"]"}},
+    {"slot":"seasons.戊申.expression.even","member":"expression.even","year_sign":"戊申","state":"empty","value":"","why":"The year sign due next, 戊申. Nothing is written for it yet."},
+    {"slot":"seasons.丁未.action.grow","member":"action.grow","year_sign":"丁未","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"seasons.丁未.action.grow\"]"}},
+    {"slot":"seasons.丙午.action.grow","member":"action.grow","year_sign":"丙午","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"seasons.丙午.action.grow\"]"}},
+    {"slot":"seasons.戊申.action.grow","member":"action.grow","year_sign":"戊申","state":"empty","value":"","why":"The year sign due next, 戊申. Nothing is written for it yet."},
+    {"slot":"seasons.丁未.action.release","member":"action.release","year_sign":"丁未","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"seasons.丁未.action.release\"]"}},
+    {"slot":"seasons.丙午.action.release","member":"action.release","year_sign":"丙午","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"seasons.丙午.action.release\"]"}},
+    {"slot":"seasons.戊申.action.release","member":"action.release","year_sign":"戊申","state":"empty","value":"","why":"The year sign due next, 戊申. Nothing is written for it yet."},
+    {"slot":"seasons.丁未.action.even","member":"action.even","year_sign":"丁未","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"seasons.丁未.action.even\"]"}},
+    {"slot":"seasons.丙午.action.even","member":"action.even","year_sign":"丙午","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"seasons.丙午.action.even\"]"}},
+    {"slot":"seasons.戊申.action.even","member":"action.even","year_sign":"戊申","state":"empty","value":"","why":"The year sign due next, 戊申. Nothing is written for it yet."},
+    {"slot":"seasons.丁未.order.grow","member":"order.grow","year_sign":"丁未","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"seasons.丁未.order.grow\"]"}},
+    {"slot":"seasons.丙午.order.grow","member":"order.grow","year_sign":"丙午","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"seasons.丙午.order.grow\"]"}},
+    {"slot":"seasons.戊申.order.grow","member":"order.grow","year_sign":"戊申","state":"empty","value":"","why":"The year sign due next, 戊申. Nothing is written for it yet."},
+    {"slot":"seasons.丁未.order.release","member":"order.release","year_sign":"丁未","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"seasons.丁未.order.release\"]"}},
+    {"slot":"seasons.丙午.order.release","member":"order.release","year_sign":"丙午","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"seasons.丙午.order.release\"]"}},
+    {"slot":"seasons.戊申.order.release","member":"order.release","year_sign":"戊申","state":"empty","value":"","why":"The year sign due next, 戊申. Nothing is written for it yet."},
+    {"slot":"seasons.丁未.mind.even","member":"mind.even","year_sign":"丁未","state":"pointer","out_of_reach":"Written for mind.even, a cell that FAMILY·PERIOD·POLE does not list, so no reader reaches it. The member is spelled as the station key spells it, where the words live.","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"seasons.丁未.mind.even\"]"}},
+    {"slot":"seasons.丁未.order.even","member":"order.even","year_sign":"丁未","state":"pointer","out_of_reach":"Written for order.even, a cell that FAMILY·PERIOD·POLE does not list, so no reader reaches it. The member is spelled as the station key spells it, where the words live.","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"seasons.丁未.order.even\"]"}},
+    {"slot":"seasons.丙午.mind.even","member":"mind.even","year_sign":"丙午","state":"pointer","out_of_reach":"Written for mind.even, a cell that FAMILY·PERIOD·POLE does not list, so no reader reaches it. The member is spelled as the station key spells it, where the words live.","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"seasons.丙午.mind.even\"]"}},
+    {"slot":"seasons.丙午.order.even","member":"order.even","year_sign":"丙午","state":"pointer","out_of_reach":"Written for order.even, a cell that FAMILY·PERIOD·POLE does not list, so no reader reaches it. The member is spelled as the station key spells it, where the words live.","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"seasons.丙午.order.even\"]"}}
+  ]
+}

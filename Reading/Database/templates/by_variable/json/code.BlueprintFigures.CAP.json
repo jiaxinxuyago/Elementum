@@ -17,12 +17,12 @@
     "status": "live",
     "source": {
       "kind": "station",
-      "path": "00_NAMED/GATE/gates.json",
+      "path": "GATE/gates.json",
       "key": "candidates.cap"
     },
     "flags": [],
     "flag_note": {},
-    "notes": "B26 G5 (9 December 2026), the J list: found by the S batches as words the map never counted. Read from the code by script (work/29/G5/scripts/jwords.mjs), never retyped: 4 units, one a gate, in 00_NAMED/GATE/gates.json candidates.cap. BlueprintFigures.jsx reads them from the content file.",
+    "notes": "B26 G5 (9 December 2026), the J list: found by the S batches as words the map never counted. Read from the code by script (work/29/G5/scripts/jwords.mjs), never retyped: 4 units, one a gate, in GATE/gates.json candidates.cap. BlueprintFigures.jsx reads them from the content file.",
     "pages": [
       "guidance.blueprint.pairings",
       "guidance.blueprint.seen",

@@ -1,0 +1,118 @@
+{
+  "$template": "tpl_almanac · TEMPLATED · land",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable tpl_almanac · TEMPLATED · land, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:feb65e88d7007a4e30a69d36b6a756d065ad9c0fe9e97b0a31051cd2e0db2c23",
+  "seal_parts": "8450e593dc78feeda325559bbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccc9107c23f57a3da023042d06e8248ad17da539b109d01613471502de1254e8caae6896edd2ca985044ee7808e8acc0f4f8c31f9e7a3c203d6991490f68ee5cc443f939063465f51d67f9d43ee0c7aa2203c402f73149a05e12ec5c5a33a562334aea9d92c48518ba0d831b7b206d04a347f52bffb7f79a9aebbf71b15b41fe74b6f70c7b42cc23fc81e9caaaf8e370ff1fd1c7bbc6d8b0780a3678d2169959cd39d5318649cf1c8394cc6a93e99acbb03ba5e4c7cf19ec9f67889aa9edb7186913903eb4afe88bec64ea32409578c62826cc2df3ca7403ef9e5b9030b252850f6f954294f2fa1fea3b2c4e80c0b6b906eab53cc0f0b264ecbb892b1d2e21f436feb28e308a7f4c7d8363c3718ad311e45b5953d8a1e0ae0c61fd8f246aedef9dfbe9f3248d40ff7df00b5a3f3cea8466232c81066dcffc82af17792b3cb47dd5513d69a1",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "tpl_almanac · TEMPLATED · land",
+    "name": "Landing line for a day and a month",
+    "type": "text.reading",
+    "status": "live"
+  },
+  "axis": {
+    "id": "EVENT_KIND_GATE",
+    "display": "EVENT_KIND·GATE",
+    "name": "Landing by the gate it lands on",
+    "count": 24,
+    "folder": "Reading/Database/templates/by_axis/json/EVENT_KIND_GATE/"
+  },
+  "forms": {
+    "count": 2,
+    "axis": "PERIOD",
+    "names": [
+      "form 1",
+      "form 2"
+    ]
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 48,
+    "units": 44,
+    "written": 44,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04. Why units are not the plain product: 44 of 48: a repeat never leads a month, so 4 landing lines do not exist."
+  },
+  "content_lives_today": {
+    "words": "The station file Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json, key candidates.units[\"TEMPLATED tpl_almanac · land.day.bind.day\"] and its family.",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_almanac.json",
+      "key": "candidates.units[\"TEMPLATED tpl_almanac · land.day.bind.day\"] and its family"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words.",
+    "unreachable": "No line is due here: the cell cannot occur, or no reader reaches it. \"cells\" says how many cells one row stands for."
+  },
+  "slot_count": {
+    "slots": 48,
+    "pointer": 44,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 4
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"TEMPLATED tpl_almanac · land.day.clash.year","member":"clash_year","form":"day","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"TEMPLATED tpl_almanac · land.day.clash.year\"]"}},
+    {"slot":"TEMPLATED tpl_almanac · land.month.clash.year","member":"clash_year","form":"month","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"TEMPLATED tpl_almanac · land.month.clash.year\"]"}},
+    {"slot":"TEMPLATED tpl_almanac · land.day.clash.month","member":"clash_month","form":"day","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"TEMPLATED tpl_almanac · land.day.clash.month\"]"}},
+    {"slot":"TEMPLATED tpl_almanac · land.month.clash.month","member":"clash_month","form":"month","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"TEMPLATED tpl_almanac · land.month.clash.month\"]"}},
+    {"slot":"TEMPLATED tpl_almanac · land.day.clash.day","member":"clash_day","form":"day","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"TEMPLATED tpl_almanac · land.day.clash.day\"]"}},
+    {"slot":"TEMPLATED tpl_almanac · land.month.clash.day","member":"clash_day","form":"month","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"TEMPLATED tpl_almanac · land.month.clash.day\"]"}},
+    {"slot":"TEMPLATED tpl_almanac · land.day.clash.hour","member":"clash_hour","form":"day","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"TEMPLATED tpl_almanac · land.day.clash.hour\"]"}},
+    {"slot":"TEMPLATED tpl_almanac · land.month.clash.hour","member":"clash_hour","form":"month","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"TEMPLATED tpl_almanac · land.month.clash.hour\"]"}},
+    {"slot":"TEMPLATED tpl_almanac · land.day.punish.year","member":"punish_year","form":"day","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"TEMPLATED tpl_almanac · land.day.punish.year\"]"}},
+    {"slot":"TEMPLATED tpl_almanac · land.month.punish.year","member":"punish_year","form":"month","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"TEMPLATED tpl_almanac · land.month.punish.year\"]"}},
+    {"slot":"TEMPLATED tpl_almanac · land.day.punish.month","member":"punish_month","form":"day","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"TEMPLATED tpl_almanac · land.day.punish.month\"]"}},
+    {"slot":"TEMPLATED tpl_almanac · land.month.punish.month","member":"punish_month","form":"month","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"TEMPLATED tpl_almanac · land.month.punish.month\"]"}},
+    {"slot":"TEMPLATED tpl_almanac · land.day.punish.day","member":"punish_day","form":"day","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"TEMPLATED tpl_almanac · land.day.punish.day\"]"}},
+    {"slot":"TEMPLATED tpl_almanac · land.month.punish.day","member":"punish_day","form":"month","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"TEMPLATED tpl_almanac · land.month.punish.day\"]"}},
+    {"slot":"TEMPLATED tpl_almanac · land.day.punish.hour","member":"punish_hour","form":"day","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"TEMPLATED tpl_almanac · land.day.punish.hour\"]"}},
+    {"slot":"TEMPLATED tpl_almanac · land.month.punish.hour","member":"punish_hour","form":"month","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"TEMPLATED tpl_almanac · land.month.punish.hour\"]"}},
+    {"slot":"TEMPLATED tpl_almanac · land.day.harm.year","member":"harm_year","form":"day","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"TEMPLATED tpl_almanac · land.day.harm.year\"]"}},
+    {"slot":"TEMPLATED tpl_almanac · land.month.harm.year","member":"harm_year","form":"month","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"TEMPLATED tpl_almanac · land.month.harm.year\"]"}},
+    {"slot":"TEMPLATED tpl_almanac · land.day.harm.month","member":"harm_month","form":"day","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"TEMPLATED tpl_almanac · land.day.harm.month\"]"}},
+    {"slot":"TEMPLATED tpl_almanac · land.month.harm.month","member":"harm_month","form":"month","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"TEMPLATED tpl_almanac · land.month.harm.month\"]"}},
+    {"slot":"TEMPLATED tpl_almanac · land.day.harm.day","member":"harm_day","form":"day","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"TEMPLATED tpl_almanac · land.day.harm.day\"]"}},
+    {"slot":"TEMPLATED tpl_almanac · land.month.harm.day","member":"harm_day","form":"month","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"TEMPLATED tpl_almanac · land.month.harm.day\"]"}},
+    {"slot":"TEMPLATED tpl_almanac · land.day.harm.hour","member":"harm_hour","form":"day","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"TEMPLATED tpl_almanac · land.day.harm.hour\"]"}},
+    {"slot":"TEMPLATED tpl_almanac · land.month.harm.hour","member":"harm_hour","form":"month","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"TEMPLATED tpl_almanac · land.month.harm.hour\"]"}},
+    {"slot":"TEMPLATED tpl_almanac · land.day.bind.year","member":"bind_year","form":"day","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"TEMPLATED tpl_almanac · land.day.bind.year\"]"}},
+    {"slot":"TEMPLATED tpl_almanac · land.month.bind.year","member":"bind_year","form":"month","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"TEMPLATED tpl_almanac · land.month.bind.year\"]"}},
+    {"slot":"TEMPLATED tpl_almanac · land.day.bind.month","member":"bind_month","form":"day","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"TEMPLATED tpl_almanac · land.day.bind.month\"]"}},
+    {"slot":"TEMPLATED tpl_almanac · land.month.bind.month","member":"bind_month","form":"month","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"TEMPLATED tpl_almanac · land.month.bind.month\"]"}},
+    {"slot":"TEMPLATED tpl_almanac · land.day.bind.day","member":"bind_day","form":"day","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"TEMPLATED tpl_almanac · land.day.bind.day\"]"}},
+    {"slot":"TEMPLATED tpl_almanac · land.month.bind.day","member":"bind_day","form":"month","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"TEMPLATED tpl_almanac · land.month.bind.day\"]"}},
+    {"slot":"TEMPLATED tpl_almanac · land.day.bind.hour","member":"bind_hour","form":"day","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"TEMPLATED tpl_almanac · land.day.bind.hour\"]"}},
+    {"slot":"TEMPLATED tpl_almanac · land.month.bind.hour","member":"bind_hour","form":"month","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"TEMPLATED tpl_almanac · land.month.bind.hour\"]"}},
+    {"slot":"TEMPLATED tpl_almanac · land.day.frame.year","member":"frame_year","form":"day","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"TEMPLATED tpl_almanac · land.day.frame.year\"]"}},
+    {"slot":"TEMPLATED tpl_almanac · land.month.frame.year","member":"frame_year","form":"month","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"TEMPLATED tpl_almanac · land.month.frame.year\"]"}},
+    {"slot":"TEMPLATED tpl_almanac · land.day.frame.month","member":"frame_month","form":"day","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"TEMPLATED tpl_almanac · land.day.frame.month\"]"}},
+    {"slot":"TEMPLATED tpl_almanac · land.month.frame.month","member":"frame_month","form":"month","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"TEMPLATED tpl_almanac · land.month.frame.month\"]"}},
+    {"slot":"TEMPLATED tpl_almanac · land.day.frame.day","member":"frame_day","form":"day","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"TEMPLATED tpl_almanac · land.day.frame.day\"]"}},
+    {"slot":"TEMPLATED tpl_almanac · land.month.frame.day","member":"frame_day","form":"month","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"TEMPLATED tpl_almanac · land.month.frame.day\"]"}},
+    {"slot":"TEMPLATED tpl_almanac · land.day.frame.hour","member":"frame_hour","form":"day","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"TEMPLATED tpl_almanac · land.day.frame.hour\"]"}},
+    {"slot":"TEMPLATED tpl_almanac · land.month.frame.hour","member":"frame_hour","form":"month","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"TEMPLATED tpl_almanac · land.month.frame.hour\"]"}},
+    {"slot":"TEMPLATED tpl_almanac · land.day.repeat.year","member":"repeat_year","form":"day","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"TEMPLATED tpl_almanac · land.day.repeat.year\"]"}},
+    {"slot":"repeat_year · no line","member":"repeat_year","state":"unreachable","cells":1,"why":"44 of 48: a repeat never leads a month, so 4 landing lines do not exist."},
+    {"slot":"TEMPLATED tpl_almanac · land.day.repeat.month","member":"repeat_month","form":"day","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"TEMPLATED tpl_almanac · land.day.repeat.month\"]"}},
+    {"slot":"repeat_month · no line","member":"repeat_month","state":"unreachable","cells":1,"why":"44 of 48: a repeat never leads a month, so 4 landing lines do not exist."},
+    {"slot":"TEMPLATED tpl_almanac · land.day.repeat.day","member":"repeat_day","form":"day","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"TEMPLATED tpl_almanac · land.day.repeat.day\"]"}},
+    {"slot":"repeat_day · no line","member":"repeat_day","state":"unreachable","cells":1,"why":"44 of 48: a repeat never leads a month, so 4 landing lines do not exist."},
+    {"slot":"TEMPLATED tpl_almanac · land.day.repeat.hour","member":"repeat_hour","form":"day","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"TEMPLATED tpl_almanac · land.day.repeat.hour\"]"}},
+    {"slot":"repeat_hour · no line","member":"repeat_hour","state":"unreachable","cells":1,"why":"44 of 48: a repeat never leads a month, so 4 landing lines do not exist."}
+  ]
+}

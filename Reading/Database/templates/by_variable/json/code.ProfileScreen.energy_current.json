@@ -17,7 +17,7 @@
     "status": "live",
     "source": {
       "kind": "station",
-      "path": "00_NAMED/POLARITY/polarities.json",
+      "path": "POLARITY/polarities.json",
       "key": "candidates.energy_current"
     },
     "flags": [],

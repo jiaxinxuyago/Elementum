@@ -17,7 +17,7 @@
     "status": "live",
     "source": {
       "kind": "station",
-      "path": "00_NAMED/LIFT/lifts.json",
+      "path": "LIFT/lifts.json",
       "key": "candidates.word",
       "also": []
     },

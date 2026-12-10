@@ -19,7 +19,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Written | 40 |
 | Missing | 0 |
 | Status | live |
-| Lives today | station: `00_NAMED/GATE/gates.json`, key `gate`. Also in: engine/depth/chartDepth.js:25 GATE_OF (name, the same four words) |
+| Lives today | station: `GATE/gates.json`, key `gate`. Also in: engine/depth/chartDepth.js:25 GATE_OF (name, the same four words) |
 | New since the Beta 1 design | yes: the old map did not hold it |
 | Flags | none |
 | Notes | Four forms a gate: gate name, chapter name, part of life, age span. The age span is typed in four spellings and the chapter name in three files. B26 S7 (8 December 2026): the words moved into the station file beside the card of GATE (owner Q34), read from the code by script, never retyped. Forms 10 (PART), units 40 (the map counted forms 4, units 16): each spelling the code types is a unit of its own. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: content/positions.js, GATES, CHAPTERS, and GATE_LIFE in engine/almanac/index.js. B26 G2 (9 December 2026): positions.js, chaptersResolve.js, depthResolve.js, domainsResolve.js read the content file through the loader, so its 7 places have left source.also. Code places in other files are left, so the lock stays until their batches switch them. B26 G3 (9 December 2026): engine/almanac/index.js builds GATE_LIFE (the form life) from the content file. The other code places still hold their copies. |
