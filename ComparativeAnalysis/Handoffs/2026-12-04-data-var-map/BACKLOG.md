@@ -632,3 +632,12 @@ B33 amended: after B31's sweep, each file under the three folders is sorted by a
 - a temp file (no word, read by no tool, screen or map record): deleted, with the list and the reason for each in the backlog before the delete.
 
 What the folders hold today (10 December, by script against the content file): 00_NAMED 144 stations, 28 feed the live part and 5 the dev part. 00_NEW_AXES 38 stations, 2 live and 2 dev, with the `1_TO_WRITE` and `3_PART_ONLY` subfolders. 00_NO_AXIS 12 `derived.*` records (age, date, birth chart and the like), none in the content file.
+
+### 2026-12-10: the owner reports missing images on the dev link (F20)
+
+The owner, verbatim: "While I am running the app, I noticed a lot of images are gone and miss the reference, is that being fixed now or an item you are aware of?" Then: "For example, the revelation sequence pages are all missing background images, I believe there are plenty of pages missing as I move on. I am testing on dev.elementum.life" (screenshot: the card "Earth is your Mind.", plain page, a broken-image icon top left, a thin line at the left with the content pushed right).
+
+- Not known before. The 287 image files are in every build since before B26 and are served (checked on elementum.life). The screen walks never reached the revelation function cards, so their pixel proofs say nothing about this page.
+- A route sweep of the current dev build (87 routes, first screens) found 0 broken images: the fault is deeper in the pages.
+- An investigator reproduces it on the pre-switch dev build, current main and G6, and names the cause and the commit (work/31/IMAGES.md).
+- Wave 3 (G6) is held until the cause is known, even though its gates passed.
