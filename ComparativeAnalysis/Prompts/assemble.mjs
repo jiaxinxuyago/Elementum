@@ -21,7 +21,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { FIELDS, FIELD_ALIASES, RETIRED_FIELDS, RETIRED_FIELD_ALIASES, OUT, HERE, master, inputPackGeneral, card, rea17Version, STEMS, STEM_OF_FILE, HZ, EL_OF_HZ, J, GOD_FILE, wc, flat } from './lib.mjs';
+import { FIELDS, FIELD_ALIASES, RETIRED_FIELDS, isRetired, OUT, HERE, master, inputPackGeneral, card, rea17Version, STEMS, STEM_OF_FILE, HZ, EL_OF_HZ, J, GOD_FILE, wc, flat } from './lib.mjs';
 import { CHARTS, resolveChart, describeChart } from './chart.mjs';
 
 const argv = process.argv.slice(2);
@@ -63,10 +63,11 @@ function resolveCtx(fieldKey, cellArg, o) {
   return ctx;
 }
 
-// A retired field (an obsolete row of the data variable map, its card deleted in B31) is never assembled.
-export const isRetired = (f) => !!(RETIRED_FIELDS[f] || RETIRED_FIELD_ALIASES[f]);
+// A retired field (an obsolete row of the data variable map, its card deleted in B31, or STEM_BAND.self_card, its card
+// deleted in Q49) is never assembled (lib.isRetired).
+export { isRetired };
 export function assemble(fieldArg, cellArg, o = {}) {
-  if (isRetired(fieldArg)) throw new Error(fieldArg + ' is a retired field (an obsolete row of the data variable map): its card was deleted in B31, so no prompt is built');
+  if (isRetired(fieldArg)) throw new Error(fieldArg + ' is a retired field (an obsolete row of the data variable map): its card was deleted (B31, Q49), so no prompt is built');
   const fieldKey = FIELDS[fieldArg] ? fieldArg : FIELD_ALIASES[fieldArg]; if (!fieldKey) throw new Error('unknown field ' + fieldArg + ' (node assemble.mjs --fields)');
   const spec = FIELDS[fieldKey]; const ctx = resolveCtx(fieldKey, cellArg, o);
   const { ask, shape } = spec.task(ctx);
@@ -100,7 +101,7 @@ export function reach(chartId) {
   const all = []; const add = (slug, field, o) => { const r = { id: `${P}${String(++n).padStart(2, '0')}.${slug}`, field, chart: chartId, ...o }; all.push(r); if (FIELDS[field]) rows.push(r); };
   const stemFile = STEMS[ch.stem].file;
   add(`manifesto.${stemFile}`, 'STEM.manifesto', { cell: ch.stem }); add(`inscription.${stemFile}`, 'STEM.inscription', { cell: ch.stem }); add(`overview.${stemFile}`, 'STEM.dm_overview', { cell: ch.stem }); add(`nature.${stemFile}`, 'STEM.yourNature_desc', { cell: ch.stem }); add(`pools.${stemFile}`, 'STEM.gifts+shadows', { cell: ch.stem });
-  add(`band.${stemFile}-${ch.band}`, 'STEM_BAND.yourNature_desc+self_card', { cell: ch.stem });
+  add(`band.${stemFile}-${ch.band}`, 'STEM_BAND.yourNature_desc', { cell: ch.stem });
   for (const e of ch.energies) {
     const el = e.el.toLowerCase(); const pole = e.pole === 'none' ? null : e.pole;
     add(`base.${e.pairKey}`, 'ELEMENT_PAIR.mechanism.base', { energy: e.el });
@@ -116,10 +117,10 @@ export function reach(chartId) {
 
 if (fileURLToPath(import.meta.url) === path.resolve(process.argv[1])) {
   if (opt('reach')) { const man = reach(opt('reach')); const f = HERE + '/runs/' + man.name + '.json'; fs.writeFileSync(f, JSON.stringify(man, null, 1)); console.log(`${man.rows.length} rows → runs/${man.name}.json`); process.exit(0); }
-  if (flag('fields')) { for (const [k, v] of Object.entries(FIELDS)) console.log(k.padEnd(44), v.axis.padEnd(13), v.cards.join(' + '), v.zone ? ' [reader zone]' : '', v.repBlock ? ' [rep-block]' : ''); console.log('\naliases:', Object.keys(FIELD_ALIASES).join(', ')); console.log('\nretired, never assembled (B31):', Object.keys(RETIRED_FIELDS).join(', ')); }
+  if (flag('fields')) { for (const [k, v] of Object.entries(FIELDS)) console.log(k.padEnd(44), v.axis.padEnd(13), v.cards.join(' + '), v.zone ? ' [reader zone]' : '', v.repBlock ? ' [rep-block]' : ''); console.log('\naliases:', Object.keys(FIELD_ALIASES).join(', ')); console.log('\nretired, never assembled (B31, Q49):', Object.keys(RETIRED_FIELDS).filter(isRetired).join(', ')); }
   else if (flag('plan')) { const ids = positional.length ? positional : Object.keys(CHARTS); for (const id of ids) console.log(describeChart(resolveChart(CHARTS[id])) + '\n'); }
   else if (flag('legacy')) { const originals = fs.existsSync(OUT + 'originals.json') ? JSON.parse(fs.readFileSync(OUT + 'originals.json', 'utf8')) : {}; for (const [id, [f, c, o]] of Object.entries(LEGACY)) { if (isRetired(f)) { console.log(`${id}: ${f} is a retired field, not built (its original stays as filed)`); continue; } const a = assemble(f, c, { ...o, id }); write(a); originals[id] = a.meta.original; } fs.writeFileSync(OUT + 'originals.json', JSON.stringify(originals, null, 1)); console.log('originals.json rewritten'); }
-  else if (opt('run')) { const man = JSON.parse(fs.readFileSync(opt('run'), 'utf8')); const all = man.rows || man; const rows = all.filter((r) => !isRetired(r.field)); if (rows.length < all.length) console.log(`${all.length - rows.length} rows of retired fields skipped (no card since B31)`); for (const r of rows) { const a = assemble(r.field, r.cell, r); write(a); } console.log(`${rows.length} prompts assembled from ${opt('run')}`); }
+  else if (opt('run')) { const man = JSON.parse(fs.readFileSync(opt('run'), 'utf8')); const all = man.rows || man; const rows = all.filter((r) => !isRetired(r.field)); if (rows.length < all.length) console.log(`${all.length - rows.length} rows of retired fields skipped (no card since B31 and Q49)`); for (const r of rows) { const a = assemble(r.field, r.cell, r); write(a); } console.log(`${rows.length} prompts assembled from ${opt('run')}`); }
   else {
     const [fieldArg, cellArg] = positional; if (!fieldArg) { console.log(fs.readFileSync(fileURLToPath(import.meta.url), 'utf8').split('\n').filter((l) => l.startsWith('//')).slice(0, 20).join('\n')); process.exit(0); }
     const a = assemble(fieldArg, cellArg, { pole: opt('pole'), state: opt('state'), row: opt('row'), band: opt('band'), chart: opt('chart'), energy: opt('energy'), god: opt('god'), seat: opt('seat'), stem: opt('stem'), id: opt('id') });

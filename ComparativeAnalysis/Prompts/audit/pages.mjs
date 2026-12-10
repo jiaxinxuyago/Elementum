@@ -26,6 +26,30 @@ const FN = { self: 'Body', resource: 'Mind', output: 'Expression', wealth: 'Acti
 const ANG = ['drive', 'cost_self', 'cost_others'];
 const head = (t) => (t.match(/[^.!?]+[.!?]+/g) || []).slice(0, 2).map((x) => x.trim()).join(' ');
 
+// The units of a reading as the five generated modules held them (depth.js, depthChaptersEnergy.js, almanac.js,
+// depthStars.js, domains.js, deleted in B26 G6): { station key: words }. The keys are the station's (the units of a
+// TEMPLATED file, or the domain_climb lines of the POSITION seats), because the content file holds no index by key.
+// The words are read from the app's content file (reading-content.json, through readingContentLoader.js) by the
+// app's own readers of a station key: stationWords (stationUnits.js), almanacWords (almanacResolve.js), and for a
+// reminder (PUSH · <code>[.<member>]) the address tools/build-push-copy.mjs reads it at. A key no reader reads is left out.
+const STATION = ROOT + 'Reading/Database/templates/by_axis/json/';
+const candidates = (file) => JSON.parse(fs.readFileSync(STATION + file, 'utf8')).candidates || {};
+async function unitsOf(source) {
+  const { stationWords } = await import(ROOT + 'Elementum_App/src/components/reading/stationUnits.js');
+  const { almanacWords } = await import(ROOT + 'Elementum_App/src/components/dashboard/almanac/almanacResolve.js');
+  const { unit } = await import(A + 'readingContentLoader.js');
+  const push = (k) => { const m = /^PUSH · ([a-z_]+)(?:\.([a-z_]+))?$/.exec(k); return m ? unit(`tpl_almanac · PUSH · ${m[1]}`, m[2] || 'one', '-', '-', { optional: true }) : null; };
+  let keys; let read = stationWords;
+  if (source === 'domains') {
+    keys = [];
+    for (const f of fs.readdirSync(STATION + 'POSITION').filter((x) => x.endsWith('.json') && !x.endsWith('.template.json')).sort()) for (const [d, u] of Object.entries(candidates(`POSITION/${f}`).domain_climb || {})) for (const k of Object.keys(u)) keys.push(`POSITION ${f.slice(0, -5)} · domain_climb.${d}.${k}`);
+  } else {
+    keys = Object.keys(candidates(`TEMPLATED/${source}.json`).units || {});
+    if (source === 'tpl_almanac') read = (k) => almanacWords(k) ?? push(k);
+  }
+  return Object.fromEntries(keys.map((k) => [k, read(k)]).filter(([, w]) => w != null));
+}
+
 // THE FUNCTION PAGE: every pair cell × both poles × (each god as the single face, and the 2+2 blend),
 // the order the app renders (journeyData.buildElementScreen): definition, character, keywords, remedy or advice + edge.
 async function functionSurface() {
@@ -80,12 +104,11 @@ async function domainsSurface() {
   const { resolvePositions } = await import(ROOT + 'Elementum_App/src/components/reading/positionsResolve.js');
   const { resolveDomains } = await import(ROOT + 'Elementum_App/src/components/reading/domainsResolve.js');
   const { resolveDomainView } = await import(ROOT + 'Elementum_App/src/components/reading/depthResolve.js');
-  const { DOMAINS_CONTENT } = await import(A + 'domains.js');
-  const { DEPTH_UNITS } = await import(A + 'depth.js');
+  const SEAT_UNITS = await unitsOf('domains'); const DEPTH_UNITS = await unitsOf('tpl_depth');
   const compose = (c, hu) => { const chart = calculateBaziChart(c); const ec = buildEnergyChart(chart); const m = buildJourneyModel({ chart, ec, identity: {}, card: STEM_CARD_DATA[chart.pillars.day.stem] });
     const opts = { hourUnknown: hu, condition: m.condition, roles: Object.fromEntries(Object.entries(m.byEl).map(([k, v]) => [k, v.role])), year: 2026 };
-    const pos = resolvePositions(chart, hu); const r = resolveDomains(chart, pos, DOMAINS_CONTENT, opts);
-    return { m, r, views: r.pages.map((p) => ({ p, v: resolveDomainView(p, chart, DOMAINS_CONTENT, opts) })) }; };
+    const pos = resolvePositions(chart, hu); const r = resolveDomains(chart, pos, null, opts);
+    return { m, r, views: r.pages.map((p) => ({ p, v: resolveDomainView(p, chart, null, opts) })) }; };
   const sectionsOf = ({ p, v }) => {
     const sec = [{ head: 'TITLE', sub: v.intro, key: p.headlineSrc, text: v.headline || '(none)' }, { head: 'HOW YOU ARE', sub: '', key: p.howSrc, text: v.how || '(none)' }];
     if (v.pattern) sec.push({ head: 'HOW YOU ARE · the pair line', sub: '', key: v.pattern.src, text: v.pattern.text });
@@ -97,7 +120,7 @@ async function domainsSurface() {
     return sec;
   };
   const all = new Set();
-  for (const [id, st] of Object.entries(DOMAINS_CONTENT.seats)) for (const [d, u] of Object.entries(st.domains)) for (const k of Object.keys(u)) all.add(`POSITION ${id} · domain_climb.${d}.${k}`);
+  for (const k of Object.keys(SEAT_UNITS)) all.add(k);
   for (const k of Object.keys(DEPTH_UNITS)) if (/· year_domain\./.test(k)) all.add(k);
   const seen = new Set(); const pages = []; let i = 0;
   // the target reader first (owner audience 18 to 35, audit round 1): births 1986 to 2008, then the older band
@@ -113,7 +136,7 @@ async function domainsSurface() {
   }
   const miss = [...all].filter((x) => !seen.has(x));
   if (miss.length) {
-    const get = (k) => { const m = k.match(/^POSITION (\S+) · domain_climb\.(\w+)\.(\w+)$/); return m ? DOMAINS_CONTENT.seats[m[1]]?.domains?.[m[2]]?.[m[3]] : DEPTH_UNITS[k] || ''; };
+    const get = (k) => SEAT_UNITS[k] ?? DEPTH_UNITS[k] ?? '';
     pages.push({ id: 'D999', group: 'unreached', title: `Units no sampled chart reaches (${miss.length}); read as a seat sheet`, sections: miss.map((k) => ({ head: 'UNIT', sub: '', key: k, text: get(k) || '' })), exempt: [] });
   }
   return pages;
@@ -129,7 +152,7 @@ async function blueprintSurface() {
   const { STEM_CARD_DATA } = await import(A + 'index.js');
   const { resolvePositions } = await import(ROOT + 'Elementum_App/src/components/reading/positionsResolve.js');
   const { resolveBlueprint } = await import(ROOT + 'Elementum_App/src/components/reading/depthResolve.js');
-  const { DEPTH_UNITS } = await import(A + 'depth.js');
+  const DEPTH_UNITS = await unitsOf('tpl_depth');
   const BP = /^(SEASON |STRUCTURE |TG_PATTERN \S+ · blueprint_line|GOD \S+ · (missing|seen|season_need)|TEMPLATED tpl_depth · (bond|seen\.close|structure_rule|rescue|strongest))/;
   const all = new Set(Object.keys(DEPTH_UNITS).filter((k) => BP.test(k)));
   const sectionsOf = (B) => {
@@ -168,7 +191,7 @@ async function chaptersSurface() {
   const { STEM_CARD_DATA } = await import(A + 'index.js');
   const { resolvePositions } = await import(ROOT + 'Elementum_App/src/components/reading/positionsResolve.js');
   const { resolveEnergyChapters } = await import(ROOT + 'Elementum_App/src/components/reading/chaptersResolve.js');
-  const { ENERGY_CHAPTER_UNITS } = await import(A + 'depthChaptersEnergy.js');
+  const ENERGY_CHAPTER_UNITS = await unitsOf('tpl_chapters');
   const compose = (c, hu) => { const chart = calculateBaziChart(c); const ec = buildEnergyChart(chart); const m = buildJourneyModel({ chart, ec, identity: {}, card: STEM_CARD_DATA[chart.pillars.day.stem] });
     return { m, L: resolveEnergyChapters(chart, resolvePositions(chart, hu), { hourUnknown: hu, condition: m.condition, roles: Object.fromEntries(Object.entries(m.byEl).map(([k, v]) => [k, v.role])), year: 2026 }) }; };
   const sectionsOf = (L) => {
@@ -213,7 +236,7 @@ async function almanacSurface() {
   process.env.TZ = 'Asia/Shanghai';
   const { calculateBaziChart } = await import(ROOT + 'Elementum_App/src/engine/calculator.js');
   const { resolveAlmanac } = await import(ROOT + 'Elementum_App/src/components/dashboard/almanac/almanacResolve.js');
-  const { ALMANAC_UNITS } = await import(A + 'almanac.js');
+  const ALMANAC_UNITS = await unitsOf('tpl_almanac');
   const { buildEnergyChart } = await import(ROOT + 'Elementum_App/src/engine/buildEnergyChart.js');
   const STEM_EL = { 甲: 'Wood', 乙: 'Wood', 丙: 'Fire', 丁: 'Fire', 戊: 'Earth', 己: 'Earth', 庚: 'Metal', 辛: 'Metal', 壬: 'Water', 癸: 'Water' };
   const all = new Set(Object.keys(ALMANAC_UNITS)); const seen = new Set(); const pages = [];
@@ -461,7 +484,7 @@ async function starsSurface() {
   const { buildJourneyModel } = await import(ROOT + 'Elementum_App/src/components/journey/journeyData.js');
   const { STEM_CARD_DATA } = await import(A + 'index.js');
   const { resolveStars } = await import(ROOT + 'Elementum_App/src/components/reading/depthResolve.js');
-  const { STAR_UNITS } = await import(A + 'depthStars.js');
+  const STAR_UNITS = await unitsOf('tpl_stars');
   const TODAY = '2026-11-30'; const YEAR = 2026; const NOTE = 'The stars are an older, lighter layer of your reading. Each one is a guest that colours one part of your life at certain ages, and none of them outweighs the rest of your chart.';
   const all = new Set(Object.keys(STAR_UNITS));
   const sectionsOf = (S) => {

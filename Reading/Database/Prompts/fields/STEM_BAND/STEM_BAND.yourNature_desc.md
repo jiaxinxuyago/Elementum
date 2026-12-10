@@ -7,7 +7,7 @@ _Prompt file (data). Edit here; the harness reads this file. Born 2026-09-21 fro
 | **Field** | `STEM_BAND.yourNature_desc` |
 | **Axis** | STEM_BAND |
 | **Header** | Day Master page P4, second paragraph (THE PERSON), one per band · portrait · second person, opens on "You" · 50–75 words · LOCKED ×30 |
-| **Harness field key** | STEM_BAND.yourNature_desc+self_card |
+| **Harness field key** | STEM_BAND.yourNature_desc |
 | **Status** | LOCKED ×30 |
 
 ## The card
