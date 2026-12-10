@@ -670,3 +670,9 @@ The director's order of work for the night: F20 and B34 find and fix (each fix w
 
 - Two commits on wave 3: the art cache keeps only a 200 image in `elementum-art-v2`, and push-sw.js deletes the old `elementum-art` on activate. Gates green. Against wave 3's builds only sw.js and push-sw.js differ, live and dev. Served sw.js, push-sw.js and the root page equal the dist.
 - For the owner: the dev link heals by itself. On the next visit signed in, the new service worker takes over, deletes the old cache, and the paintings load once more. If a page still shows a broken picture, one reload finishes it.
+
+### 2026-12-10, 07:15 UTC: B31 sweep capture started
+
+- Side B: origin/main 2a874e77 (B26 complete plus F20), builds copied to `scratchpad/B31/dist_{live,dev}` (live tree 25ec03ae, dev 058e10a3, see the .sha1 files), the same tool (wt23cap, part 6) and the same options as the baseline (27 cases x 3 tiers = 81 jobs a build). Script `scratchpad/B31/run_sweep.sh`, resumable.
+- Side A: the baseline, live done (81/81), dev at 14/81.
+- B34 (the load sweep) is in its full run: dev builds A, B, C at 15 charts x 3 tiers, live at 5 charts x 3 tiers.
