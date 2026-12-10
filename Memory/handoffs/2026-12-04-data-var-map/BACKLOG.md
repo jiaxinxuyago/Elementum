@@ -754,3 +754,28 @@ The owner, verbatim, 10 December: "Use The Candle for 丁 and repair the chart r
 
 - F19: the Mentor's instructions (`Elementum_App/workers/llm/index.js:65`) say "The Candle" for 丁, as the station and every screen do.
 - B35 (new): repair the prompt harness's chart reader (`ComparativeAnalysis/Prompts/chart.mjs`), broken since before this work (it calls `poolDoors` and `buildCarryModel`, which `journeyData.js` no longer exports).
+
+### 2026-12-10, late: Q48 landed, and Q49
+
+- **F19 and B35 landed: 72ba8610..6cfdced9.** The check (independent): PASS WITH NOTES, nothing must be fixed. F19: no "Ember" left in live code, the station, the documents or the harness, 丁 is The Candle everywhere it is named. B35: the harness's doors, chips, carry lead and nature equal what RunSequence.jsx and ReadingDayMasterCard.jsx draw on 9 charts (a Balanced 丁 and a Balanced 庚 among them), every broken entry point runs to the end. The director took note 1 (the comment names the dev site and the screen lines it restates). Gates: eslint 0 errors, check, content, map, md, both builds. Live dist 25ec03ae byte for byte, dev 9d77e766. Both deploys success, elementum.life serves root and sw.js equal to the dist.
+- The llm and push workers are not deployed by CI: the Mentor and the daily push say The Candle once the owner redeploys them.
+- A slip of the checker, in its own words: it ran `assemble.mjs --run runs/2026-09-21-comparison.json` in a scratch copy, a filed manifest with 11 rows on the `golden` chart, so the 1995-04-29 18:00 birth was computed there. It deleted the 22 files and the log it wrote. Nothing reached the repo. Future briefs name the filed manifests that hold the golden chart.
+
+The owner, verbatim, 10 December, on the decision list of the final report (Q49):
+"1. Keep the mix, with capital
+2. Remove them
+3. What is a Gate?
+4. Delete
+5. Include them
+6. Delete
+
+Fix the prompt tools as well"
+
+The director's reading of each, against the list as it was given (the list numbered after the two ruled in Q48):
+1. "Keep the mix." with the capital K is the one wording: the code line and the station agree on it.
+2. The draft lines in code that show only when a station unit is missing (depthResolve.js, chaptersResolve.js, almanacResolve.js, AlmanacViews.jsx) are removed.
+3. A question, answered to the owner. Not ruled yet.
+4. `engine/calculator.js` PATTERNS (three older pattern names no screen reads) is deleted.
+5. `tools/voice-audit.mjs` reads the 29 station files that sit in card folders (43 more findings to review).
+6. `Reading/Database/_archive/` is deleted whole, `templates/TEMPLATED/` with its 257 retired words included (git keeps them).
+7. The prompt tools are fixed: selftest skips retired rows, `self_card` leaves the live field list, `audit/pages.mjs` reads the content file in place of the five deleted modules, and the stale texts (the ding-weak label, the ledger `undefined`, the fixed "nine").
