@@ -712,3 +712,7 @@ The director's order of work for the night: F20 and B34 find and fix (each fix w
 - For the owner: `voice-audit.mjs` (not a gate) reads the station folders only, as before. Reading the 29 station files now in card folders would add 43 UNREGISTERED findings.
 - Next: an independent check (work/32/B33_CHECK.md).
 - 17:00 UTC: the B33 check (work/32/B33_CHECK.md): PASS WITH NOTES, nothing must be fixed. The checker's own proofs: 222,050 of 223,702 json strings unchanged, 920 differ by path only, 732 are hashes (seal, `_written_files.json`, `_sync_base.json`). Every `__ore` area the same. The rule finds the same 13 station folders as on base. The tiers are kept in axes.json (`to_write` 10, `part_only` 14). Content files byte for byte. Live dist 25ec03ae, dev 8bd53abb (confirmed). The md round trip works. The director took N1 and N2 (two document sentences) as 8ce09a33. N3 to N5 go to CLEANUP. The B33 branch head is 8ce09a33. It lands after the deletions, after B31's dev half passes.
+
+### 2026-12-10, 18:00 UTC: why the container restarts
+
+- Restarts at about 12:17, 13:19, 17:10 and 17:58, each in an hour when no background task of this session ran. None while B34's agent ran (overnight) or while a waiter ran (13:20 to 14:51, 14:55 to 16:55). Each restart drops the capture's job in flight. The director now keeps an overlapping waiter running at every check-in. B31 dev at 36 of 81, restarted at 17:59.
