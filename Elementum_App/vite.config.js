@@ -200,6 +200,9 @@ export default defineConfig(({ command }) => ({
               cacheName: 'elementum-art-v2',
               expiration: { maxEntries: 300, maxAgeSeconds: 60 * 60 * 24 * 30 },
               cacheableResponse: { statuses: [200] },
+              // and only an image: the Worker answers a missing PNG with index.html and a 200 (SPA fallback),
+              // which must never be stored as a painting (F20 check, should fix 4).
+              plugins: [{ cacheWillUpdate: async ({ response }) => (response && response.status === 200 && (response.headers.get('content-type') || '').startsWith('image/') ? response : null) }],
             },
           },
           {
