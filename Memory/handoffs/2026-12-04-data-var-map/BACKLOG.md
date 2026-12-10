@@ -747,3 +747,10 @@ The owner, verbatim, 10 December: "Images are loaded after clear cache data and 
 - The check (independent, in the director's record here): PASS WITH NOTES, nothing must be fixed. 2,226 files moved, 297 changed lines each equal to its base line with the path swapped, station json changed only in `sources`, content files byte for byte, BACKLOG's 34 verbatim quotes byte for byte, 778 broken relative links before and the same 778 after. The director took notes 1 to 3 (PM_02 row m marked done, the citers of the two folders listed in Memory/handoffs/README.md, the dated records named in ComparativeAnalysis/Handoffs/README.md) as one commit, check and live build green after.
 - **Landed: 21269b6e..50c0caac.** Gates (builder, checker, director after the mends): eslint 0 errors, check, the four map steps (0 writes), content, md, both builds. Live dist 25ec03ae byte for byte, dev 9d77e766 unchanged. Deploy elementum.life, Deploy elementum-dev and Pages: success. elementum.life serves root and sw.js equal to the dist.
 - The main folder levelled: the 2,226 old copies (each byte for byte its 21269b6e version) removed, the 16,162 git-ignored files of the capture data (2.9 GB, work/23/baseline and others) moved on disk to the new place, no clash. `ComparativeAnalysis/Handoffs/` holds four folders and its README. The director's scratchpad scripts name the new path.
+
+### 2026-12-10, after the final report: two rulings
+
+The owner, verbatim, 10 December: "Use The Candle for 丁 and repair the chart reader" (Q48).
+
+- F19: the Mentor's instructions (`Elementum_App/workers/llm/index.js:65`) say "The Candle" for 丁, as the station and every screen do.
+- B35 (new): repair the prompt harness's chart reader (`ComparativeAnalysis/Prompts/chart.mjs`), broken since before this work (it calls `poolDoors` and `buildCarryModel`, which `journeyData.js` no longer exports).
