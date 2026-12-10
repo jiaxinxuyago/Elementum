@@ -10,8 +10,6 @@ _Prompt file (data). Every word range is a gate, both ends (owner 2026-09-23): a
 | `STEM.inscription` | not on a live surface this round | 6 | 17 (and ≤85 characters) | "you" within the first three words |
 | `STEM.dm_overview` | P4 first paragraph, THE SIGN | 55 | 85 | third person, opens on the archetype name, no "you" |
 | `STEM_BAND.yourNature_desc` | P4 second paragraph, THE PERSON (the band variant) | 50 | 75 | opens on "You"; after the reception sentence no arena word, no turn word, no sentence over two commas, the last sentence at least eight words with the reader as its subject and no tag after the cost (owner 2026-10-14, v0.7.1 and Q03) |
-| `STEM_BAND.self_card.face` | the core element's screen, the band mirror | 1 | 8 | impersonal noun phrase |
-| `STEM_BAND.self_card.presence` | same | 5 | 30 | second person allowed; no arena word, no turn word, the last sentence at least eight words with the reader as its subject (owner 2026-10-14, v0.7.1) |
 | `STEM.gifts[].phrase` · `STEM.shadows[].phrase` | P4 chips (one per open door) | 1 | 3 (or an admitted four-word idiom) | the symptom in plain words |
 | `STEM.gifts[].dim` · `STEM.shadows[].dim` | selection metadata, unrendered | 1 | 4 | the life-facet angle |
 | `STEM.gifts[].desc` · `STEM.shadows[].desc` | P4 under the chip | 1 sentence | 4 sentences, ≤60 words | second person, never opening "You can" (the capacity opener, owner 2026-09-30); no arena word, no turn word, no sentence over two commas, the last sentence at least eight words with the reader as its subject (owner 2026-10-14, v0.7.1) |

@@ -43,7 +43,7 @@ Elementum_Project/
 ├── Reading/                             ← Reading discipline home (2026-07-27 restructuring)
 │   ├── Documents/                       ← REA_01–REA_06 + REA_16 (formerly DevLog_Docs/Reading/).
 │   └── Database/                        ← Reading data artifacts (was root Reading/, earlier Data/):
-│       └── _archive/elementum_profile_database.html  ← Archived 2026-12-07 (ruling Q17).
+│       └── (_archive/ deleted whole on 10 December 2026, ruling Q49, in git history at 97e07a65)
 │                                               A record of April 2026, not a twin of the code.
 │                                               Deleted 2026-12-10 (B31), in git history (b4be8eb8).
 │
