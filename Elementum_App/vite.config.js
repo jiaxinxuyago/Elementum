@@ -191,7 +191,9 @@ export default defineConfig(({ command }) => ({
         // The main chunk passed workbox's 2 MiB default (2.10 MB, 2026-11-14,
         // with the Domains content); 3 MiB keeps it precached for offline use.
         maximumFileSizeToCacheInBytes: 3 * 1024 * 1024,
-        navigateFallback: undefined, // single index.html, no client-side routes
+        // Single index.html, no client-side routes. The dev build precaches no page (F21), so a navigateFallback
+        // set here would make the dev service worker fail to install, and push on dev would stop with it.
+        navigateFallback: undefined,
         runtimeCaching: [
           // The dev build keeps no painting in a cache (F21): each painting comes from the network, so none is served
           // from a cache that outlives the Access session. elementum.life keeps the rule.
