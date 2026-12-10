@@ -10,7 +10,7 @@
 | **key** | domains |
 | **construct** | The eight parts of life: the name of each (name), and the part of life in the reader's words (own). The station file of the class, beside its card (owner Q34, 7 December 2026). The eight names stay the keys of the engine and of every station file keyed by domain (Q35). |
 | **status** | LIVE · moved from code (B26 S7), still shown from code until its screen batch |
-| **sources** | Reading/Database/datamap/variables.json · ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/BACKLOG.md (Q31, Q33, Q34, Q35) · ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/work/21/PLAN.md (S7) |
+| **sources** | Reading/Database/datamap/variables.json · Memory/handoffs/2026-12-04-data-var-map/BACKLOG.md (Q31, Q33, Q34, Q35) · Memory/handoffs/2026-12-04-data-var-map/work/21/PLAN.md (S7) |
 
 ## Reading words (editable)
 

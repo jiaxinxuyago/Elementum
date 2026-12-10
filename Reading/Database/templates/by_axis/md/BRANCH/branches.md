@@ -10,7 +10,7 @@
 | **key** | branches |
 | **construct** | The twelve branches: the twelve hours of the hour finder, each with its character, its animal and its clock window (hour). The station file of the class, beside its card (owner Q34, 7 December 2026). |
 | **status** | LIVE · moved from code (B26 S8), still shown from code until its screen batch |
-| **sources** | Reading/Database/datamap/variables.json · ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/BACKLOG.md (Q31, Q33, Q34, Q35) · ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/work/21/PLAN.md (S8) |
+| **sources** | Reading/Database/datamap/variables.json · Memory/handoffs/2026-12-04-data-var-map/BACKLOG.md (Q31, Q33, Q34, Q35) · Memory/handoffs/2026-12-04-data-var-map/work/21/PLAN.md (S8) |
 
 ## Reading words (editable)
 

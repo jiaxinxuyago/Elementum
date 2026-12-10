@@ -7,7 +7,7 @@
   "candidate_note": "Nothing is written yet. Every unit waits as an empty marked slot under __to_write (owner Q32). Write a line into candidates, then take its row away.",
   "sources": [
     "Reading/Database/datamap/variables.json",
-    "ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/BACKLOG.md (Q32, Q34)"
+    "Memory/handoffs/2026-12-04-data-var-map/BACKLOG.md (Q32, Q34)"
   ],
   "status_note": "PLANNED · no words yet, never shown",
   "candidates": {

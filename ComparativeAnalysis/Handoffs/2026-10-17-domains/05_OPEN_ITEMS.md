@@ -1,6 +1,6 @@
 # Domains, the Energy Blueprint and the seat readings · Pre-Beta Gate 1 (2026-11-29)
 
-For the coordinator's tracker and the Beta 1 kickoff (`ComparativeAnalysis/Handoffs/2026-11-29-pre-beta/BETA_1_KICKOFF.md`).
+For the coordinator's tracker and the Beta 1 kickoff (`Memory/handoffs/2026-11-29-pre-beta/BETA_1_KICKOFF.md`).
 
 ## Gate 1: done
 

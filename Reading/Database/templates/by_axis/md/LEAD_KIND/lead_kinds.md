@@ -10,7 +10,7 @@
 | **key** | lead_kinds |
 | **construct** | What leads a period: how often each lead comes round, for a day, a month and a year, and for the exact return of a pillar (rarity). The station file of the class, beside its card (owner Q34, 7 December 2026). The engine keeps the choice of the phrase. |
 | **status** | LIVE · moved from code (B26 S8), still shown from code until its screen batch |
-| **sources** | Reading/Database/datamap/variables.json · ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/BACKLOG.md (Q31, Q33, Q34, Q35) · ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/work/21/PLAN.md (S8) |
+| **sources** | Reading/Database/datamap/variables.json · Memory/handoffs/2026-12-04-data-var-map/BACKLOG.md (Q31, Q33, Q34, Q35) · Memory/handoffs/2026-12-04-data-var-map/work/21/PLAN.md (S8) |
 
 ## Reading words (editable)
 

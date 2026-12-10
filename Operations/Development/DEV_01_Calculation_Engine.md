@@ -209,7 +209,7 @@ Five-element control cycle:    Wood → Earth → Water → Fire → Metal → W
 
 ### 2.8 The Current Flow: the year, month and day for now [HARD]
 
-Added 2026-12-02 on the owner's rulings ENG1 A, ENG1-D A and ENG1-C A (`ComparativeAnalysis/Handoffs/2026-11-29-pre-beta/DESIGN_PASS_PLAN.md` §10, §11).
+Added 2026-12-02 on the owner's rulings ENG1 A, ENG1-D A and ENG1-C A (`Memory/handoffs/2026-11-29-pre-beta/DESIGN_PASS_PLAN.md` §10, §11).
 
 **Release state.** This is the engine's default and what the dev link's new version shows. elementum.life and the dev bar's "before" view keep the older reckoning until `ENG1_LIVE` (`liveFlags.js`) is set to `true`: the app calls `setLegacyCurrentFlow(true)` where `ENG1` (`designPass.js`) is off. The older reckoning is described in the last bullet below and is deleted at release.
 

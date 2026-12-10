@@ -242,7 +242,7 @@ Units to write on chart classes: 328, all on planned variables. The 7 partial va
 
 ### 2. New axes that are written and need only a name and a home
 
-Every written axis now has a name and a home in REA_01. On 2026-12-05 the owner named the 76 classes that stood here, in the table "The axes of the map, named on 2026-12-05" under the taxonomy, and their content stays where it lives (owner answers Q8 and Q26, recorded in `ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/BACKLOG.md`). Each has its card in a folder of its own under `templates/by_axis/json/`, named by the class, or in the README of the station folder that holds it.
+Every written axis now has a name and a home in REA_01. On 2026-12-05 the owner named the 76 classes that stood here, in the table "The axes of the map, named on 2026-12-05" under the taxonomy, and their content stays where it lives (owner answers Q8 and Q26, recorded in `Memory/handoffs/2026-12-04-data-var-map/BACKLOG.md`). Each has its card in a folder of its own under `templates/by_axis/json/`, named by the class, or in the README of the station folder that holds it.
 
 ### 3. Parts and sets
 
@@ -2232,7 +2232,7 @@ Lens: Cece = reading-angles/content benchmark only; design goal = minimal cognit
 - **JSON is the source (owner).** "JSON is the source file and we need document and spreadsheet generate from it." The map lives in `Reading/Database/datamap/` as four files. Part A of this document, its companion REA_03A, the workbook and the dev bar's copy are generated from them.
 - **Every UI field maps to a variable, its axis family and its count (owner).** The display form everywhere is `[UI Field] - [Var] - [AXIS] × [Count]`. The map covers four kinds of data: written text, metrics, icons and pictures.
 - **New axes and special families are flagged (owner).** M1 gathers them.
-- **Axis and classification questions are the director's to decide (owner).** The 61 rulings that built the map are in `ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/01_AXIS_RULINGS.md`. Every choice between two reasonable homes is in `Reading/Database/datamap/JUDGEMENT_CALLS.md`, with the choice not taken.
+- **Axis and classification questions are the director's to decide (owner).** The 61 rulings that built the map are in `Memory/handoffs/2026-12-04-data-var-map/01_AXIS_RULINGS.md`. Every choice between two reasonable homes is in `Reading/Database/datamap/JUDGEMENT_CALLS.md`, with the choice not taken.
 - **The three numbers of a variable are never mixed (ruling A).** Count is the variants of the axis family. Forms are the lines one variant holds for different moments, parts or tiers. Alternates are interchangeable versions of one line. Units are the product, less the cells the engine cannot reach.
 
 <a id="s10"></a>

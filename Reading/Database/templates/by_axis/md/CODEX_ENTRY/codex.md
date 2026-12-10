@@ -10,7 +10,7 @@
 | **key** | codex |
 | **construct** | The eight entries of the Codex: the entry itself (title, sign, definition and two paragraphs), the line In your chart, and the topic line of the Codex door behind an Almanac reading. The station file of the class, beside its card (owner Q34, 7 December 2026). |
 | **status** | LIVE · moved from code (B26 S6), still shown from code until its screen batch |
-| **sources** | Reading/Database/datamap/variables.json · ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/BACKLOG.md (Q31, Q33, Q34) · ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/work/21/PLAN.md (S6) |
+| **sources** | Reading/Database/datamap/variables.json · Memory/handoffs/2026-12-04-data-var-map/BACKLOG.md (Q31, Q33, Q34) · Memory/handoffs/2026-12-04-data-var-map/work/21/PLAN.md (S6) |
 
 ## Reading words (editable)
 

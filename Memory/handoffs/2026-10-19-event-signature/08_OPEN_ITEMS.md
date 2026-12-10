@@ -1,6 +1,6 @@
 # Your Almanac · items left open at Pre-Beta Gate 1 (2026-11-29)
 
-These are for the Beta 1 kickoff (`ComparativeAnalysis/Handoffs/2026-11-29-pre-beta/BETA_1_KICKOFF.md`). The Almanac has no open content ruling. ALM-AR1 A, ALM-YR2 A, ALM-P4 C, ALM-H1 A and ALM-H2 A are all landed and live (`03_RULINGS.md`). After Beta 1 starts, nothing needs this session. Each item below is written down where it says.
+These are for the Beta 1 kickoff (`Memory/handoffs/2026-11-29-pre-beta/BETA_1_KICKOFF.md`). The Almanac has no open content ruling. ALM-AR1 A, ALM-YR2 A, ALM-P4 C, ALM-H1 A and ALM-H2 A are all landed and live (`03_RULINGS.md`). After Beta 1 starts, nothing needs this session. Each item below is written down where it says.
 
 1. **Reminders are off (ALM-P4 C).**
    - To turn them on, the owner:

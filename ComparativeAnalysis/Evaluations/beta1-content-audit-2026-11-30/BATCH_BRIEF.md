@@ -10,7 +10,7 @@ words are stable. You write one section's batch. You do not land it.
    your section's `samples.json` (the shape the owner was shown: match its register and its rule for each ruling, and
    reuse each sample line as written), your section's `AUDITOR_BRIEF.md` (laws, budgets, rulings in force).
 2. `ComparativeAnalysis/Handoffs/2026-11-29-humanized-language/CHECKLIST.md` (the seven tests) and `Reading/Documents/REA_16_The_Voice.md` §2c for each field.
-3. The owner's later direction, which also binds: `ComparativeAnalysis/Handoffs/2026-11-29-pre-beta/DESIGN_PASS_PLAN.md`,
+3. The owner's later direction, which also binds: `Memory/handoffs/2026-11-29-pre-beta/DESIGN_PASS_PLAN.md`,
    "Owner's direction, 2026-12-02 (UX …)": the reading about the person comes first and speaks to them; nothing explains
    the BaZi system or gives the reasoning. And 2026-12-01 WM8: the reader sees Grow, Release and Keep, never the nouns
    Catalyst or Friction.

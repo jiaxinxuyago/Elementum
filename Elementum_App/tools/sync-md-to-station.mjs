@@ -38,7 +38,7 @@
 //   --check --no-code                           the check without the copies in code
 // The sync owns its base: each word it writes (or settles) has its hash put into by_axis/md/_sync_base.json at once,
 // whatever the twin tool then does or holds (the check's ruling M1).
-// Design: ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/work/22/DESIGN.md
+// Design: Memory/handoffs/2026-12-04-data-var-map/work/22/DESIGN.md
 // ===================================================================
 import fs from 'node:fs';
 import path from 'node:path';

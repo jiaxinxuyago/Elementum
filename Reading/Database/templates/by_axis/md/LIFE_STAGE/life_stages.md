@@ -10,7 +10,7 @@
 | **key** | life_stages |
 | **construct** | The twelve life stages: the English word printed in the facts of a day measure. The station file of the class, beside its card (owner Q34, 7 December 2026). The engine keeps the twelve Chinese keys (Q35). |
 | **status** | LIVE · moved from code (B26 S6), still shown from code until its screen batch |
-| **sources** | Reading/Database/datamap/variables.json · ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/BACKLOG.md (Q31, Q33, Q34) · ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/work/21/PLAN.md (S6) |
+| **sources** | Reading/Database/datamap/variables.json · Memory/handoffs/2026-12-04-data-var-map/BACKLOG.md (Q31, Q33, Q34) · Memory/handoffs/2026-12-04-data-var-map/work/21/PLAN.md (S6) |
 
 ## Reading words (editable)
 

@@ -10,7 +10,7 @@
 | **key** | gates |
 | **construct** | The four gates: the name of a gate, the name of its chapter, the part of life it stands for and its ages, each in every spelling the app prints. The station file of the class, beside its card (owner Q34, 7 December 2026). The engine keeps the four keys (Q35). |
 | **status** | LIVE · moved from code (B26 S7), still shown from code until its screen batch |
-| **sources** | Reading/Database/datamap/variables.json · ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/BACKLOG.md (Q31, Q33, Q34, Q35) · ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/work/21/PLAN.md (S7) |
+| **sources** | Reading/Database/datamap/variables.json · Memory/handoffs/2026-12-04-data-var-map/BACKLOG.md (Q31, Q33, Q34, Q35) · Memory/handoffs/2026-12-04-data-var-map/work/21/PLAN.md (S7) |
 
 ## Reading words (editable)
 

@@ -1,6 +1,6 @@
 # The Stars guests, by family (for the design pass, P8)
 
-Written by the Stars session (session_01MspmFFbcsCTE5ZhyTBhyBN), 2026-11-29, for the design director's plan step P8 (`ComparativeAnalysis/Handoffs/2026-11-29-pre-beta/DESIGN_PASS_PLAN.md`: one painting per guest family, the guest as an object at a threshold).
+Written by the Stars session (session_01MspmFFbcsCTE5ZhyTBhyBN), 2026-11-29, for the design director's plan step P8 (`Memory/handoffs/2026-11-29-pre-beta/DESIGN_PASS_PLAN.md`: one painting per guest family, the guest as an object at a threshold).
 
 The 19 guests are ruled (owner round 9 v5, N0 and N1–N19 A, 2026-11-14) and their names are locked. The families below are a grouping for the paintings only. They change no text and no page group. The page groups stay: guests who help, guests who test, guests on their way.
 

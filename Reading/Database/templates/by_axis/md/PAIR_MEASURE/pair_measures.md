@@ -10,7 +10,7 @@
 | **key** | pair_measures |
 | **construct** | The seven pair measures: Pair measure ask line (what the measure measures) (MEASURES.pair_ask). The station file of the class, beside its card (owner Q34, 7 December 2026). |
 | **status** | LIVE · facts and labels moved from code (B26 S6), still shown from code until their screen batch. The ask lines: PLANNED, no words yet, never shown |
-| **sources** | Reading/Database/datamap/variables.json · ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/BACKLOG.md (Q32, Q34) · ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/BACKLOG.md (Q31, Q33, Q34) · ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/work/21/PLAN.md (S6) |
+| **sources** | Reading/Database/datamap/variables.json · Memory/handoffs/2026-12-04-data-var-map/BACKLOG.md (Q32, Q34) · Memory/handoffs/2026-12-04-data-var-map/BACKLOG.md (Q31, Q33, Q34) · Memory/handoffs/2026-12-04-data-var-map/work/21/PLAN.md (S6) |
 
 ## Reading words (editable)
 

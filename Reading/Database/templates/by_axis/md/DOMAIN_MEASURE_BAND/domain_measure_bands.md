@@ -10,7 +10,7 @@
 | **key** | domain_measure_bands |
 | **construct** | Domain measure by band: Domain measure line (a line for each band) (MEASURES.domain_line). The station file of the class, beside its card (owner Q34, 7 December 2026). |
 | **status** | PLANNED · no words yet, never shown |
-| **sources** | Reading/Database/datamap/variables.json · ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/BACKLOG.md (Q32, Q34) |
+| **sources** | Reading/Database/datamap/variables.json · Memory/handoffs/2026-12-04-data-var-map/BACKLOG.md (Q32, Q34) |
 
 ## Reading words (editable)
 

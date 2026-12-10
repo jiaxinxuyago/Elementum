@@ -1,6 +1,6 @@
 # The reading flow: one page, one job
 
-> **From:** the design director (session_01YXTNNT8DuewSUcaXr48n1b), 2026-12-02. **State:** the Almanac is rebuilt to these rules on the dev build. The other features are diagnosed here and not yet changed. The owner's words are in `ComparativeAnalysis/Handoffs/2026-11-29-pre-beta/DESIGN_PASS_PLAN.md` (UX, UX-R5).
+> **From:** the design director (session_01YXTNNT8DuewSUcaXr48n1b), 2026-12-02. **State:** the Almanac is rebuilt to these rules on the dev build. The other features are diagnosed here and not yet changed. The owner's words are in `Memory/handoffs/2026-11-29-pre-beta/DESIGN_PASS_PLAN.md` (UX, UX-R5).
 
 ## 1 · The rules (the owner's, 2026-12-02)
 

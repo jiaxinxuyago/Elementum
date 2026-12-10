@@ -7,7 +7,7 @@
 
 ## 0 · Correction, 2026-12-02 19:45 UTC: Part A is already done. Do not redo it.
 
-The calendar fix (ENG1) was built, documented and merged by another session (session_01YXTNNRuachg55GGbDKQYeC), which the owner started from a suggested-task card before this brief was written. It is on main: commits 467ffce (ENG1-D), ab89de6 (ENG1-C), 3039064 (records and documentation), 33e4a4a (released to the dev link's new version only, behind `ENG1_LIVE = false`; the owner: "Merge to main now but pushed it to the dev link new version tab"). Its record is `ComparativeAnalysis/Handoffs/2026-11-29-pre-beta/DESIGN_PASS_PLAN.md` §11, with `Operations/Development/DEV_01_Calculation_Engine.md` §2.8, `DEV_04` and `INF_01`, and `PM_04` §3 (ENG1-LIVE is queued for the owner: turn it on for elementum.life before 1 January?).
+The calendar fix (ENG1) was built, documented and merged by another session (session_01YXTNNRuachg55GGbDKQYeC), which the owner started from a suggested-task card before this brief was written. It is on main: commits 467ffce (ENG1-D), ab89de6 (ENG1-C), 3039064 (records and documentation), 33e4a4a (released to the dev link's new version only, behind `ENG1_LIVE = false`; the owner: "Merge to main now but pushed it to the dev link new version tab"). Its record is `Memory/handoffs/2026-11-29-pre-beta/DESIGN_PASS_PLAN.md` §11, with `Operations/Development/DEV_01_Calculation_Engine.md` §2.8, `DEV_04` and `INF_01`, and `PM_04` §3 (ENG1-LIVE is queued for the owner: turn it on for elementum.life before 1 January?).
 
 So for the session reading this: **drop Part A** (section 4, Part A below) and any branch you made for it, and do not push a second calendar fix. **YR0 is answered** by the owner's ruling there (the dev link's new version only). Pull main, read §11, and build Part B on top of what is there (`periodOf`, the Consultant's dated year and month, `ENG1` in `src/designPass.js`). Everything else in this brief stands.
 
@@ -21,10 +21,10 @@ On release (ruling REL1, same day): "Nothing is pushed to Elementum.life yet. El
 
 ## 2 · Read first
 
-1. `ComparativeAnalysis/Handoffs/2026-11-29-pre-beta/BETA_1_KICKOFF.md`: the standing laws and how the owner works (rulings by code, recommended option first; real screens; test first, then batch).
+1. `Memory/handoffs/2026-11-29-pre-beta/BETA_1_KICKOFF.md`: the standing laws and how the owner works (rulings by code, recommended option first; real screens; test first, then batch).
 2. `Operations/Business/BIZ_07_Product_Pillars.md`: pillar 1's guardrail ("One label per layer. Never 'your year animal'. The year animal is a different thing, and every first touch says so.") and pillar 3 ("Not what will happen to you, but how to use what you have." No fate, destiny or prediction words).
 3. `Reading/Documents/REA_16*.md` §2c (the content register and the voice laws) and `ComparativeAnalysis/Handoffs/2026-11-29-humanized-language/CHECKLIST.md`.
-4. `ComparativeAnalysis/Handoffs/2026-11-29-pre-beta/DESIGN_PASS_PLAN.md`: the note "The Almanac's calendar, checked 2026-12-02" and sections 9 and 10.
+4. `Memory/handoffs/2026-11-29-pre-beta/DESIGN_PASS_PLAN.md`: the note "The Almanac's calendar, checked 2026-12-02" and sections 9 and 10.
 5. `ComparativeAnalysis/Handoffs/2026-10-19-event-signature/03_RULINGS.md` and `08_OPEN_ITEMS.md`: how Your Almanac was ruled and what is open.
 6. `Operations/README.md`: the document registry. The year reading rule must get its own registered document.
 7. The code: `Elementum_App/src/engine/almanac/index.js` (`periodOf`, the 立春 year, the 节 month), `src/engine/almanac/solarTerms.js`, `src/engine/calculator.js` (the end of `calculateBaziChart`: `currentFlowYear`, `currentFlowMonth`), `src/engine/temporal.js`, `src/components/dashboard/almanac/almanacResolve.js` and `AlmanacViews.jsx` (`AlmanacYear`), `src/components/dashboard/consultantPayload.js`, the station `Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac*`.

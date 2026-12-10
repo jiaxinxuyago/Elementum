@@ -20,7 +20,7 @@
 // to tell an md edit from a JSON edit, and both from a clash. Written only by the twin tool.
 //
 // Used by tools/build-template-twins.mjs (writes), tools/sync-md-to-station.mjs (sync, --check).
-// Design: ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/work/22/DESIGN.md
+// Design: Memory/handoffs/2026-12-04-data-var-map/work/22/DESIGN.md
 // ===================================================================
 
 import fs from 'node:fs';

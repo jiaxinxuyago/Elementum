@@ -319,7 +319,7 @@ Owner 2026-10-22: the store build is backlogged behind the design polish (PM_02 
 
 ## Follow-up · tiles and paper (UI-A, owner 2026-12-03, RULED A, BUILT ON DEV)
 
-The owner's rule of thumb, ruled A the same day: a hub is tiles and thumbnails with as little scroll as it can manage and no reading text stacked in boxes. A reading page is paper: the words lie on the ground, the painting melts into it at straight edges, and one box is kept only for a group of data marks. The owner's words and every ruling of the day are in `ComparativeAnalysis/Handoffs/2026-11-29-pre-beta/DESIGN_PASS_PLAN.md` (sections dated 2026-12-03). The normative text is DES_04 §4 ("Page kinds: tiles and paper"). The live library page is `Elementum_App/public/Library/Library_Components.html` §11.
+The owner's rule of thumb, ruled A the same day: a hub is tiles and thumbnails with as little scroll as it can manage and no reading text stacked in boxes. A reading page is paper: the words lie on the ground, the painting melts into it at straight edges, and one box is kept only for a group of data marks. The owner's words and every ruling of the day are in `Memory/handoffs/2026-11-29-pre-beta/DESIGN_PASS_PLAN.md` (sections dated 2026-12-03). The normative text is DES_04 §4 ("Page kinds: tiles and paper"). The live library page is `Elementum_App/public/Library/Library_Components.html` §11.
 
 - **Vocabulary:** `Elementum_App/src/components/shared/paperPage.css`.
 - **Applied, first round (commit ecc3159):** the five energy pages (two tiles, two paper pages each), the Day Master reading (six paper pages), the Almanac day (two tiles, two paper pages), the Almanac year (three tiles, three paper pages).
@@ -334,7 +334,7 @@ The owner's rule of thumb, ruled A the same day: a hub is tiles and thumbnails w
 
 ## Follow-up · the log of 2 and 3 December (every item, in order)
 
-One row for each ruling, direction or delivery of the two days, in the order it came. The owner's words for each are in `ComparativeAnalysis/Handoffs/2026-11-29-pre-beta/DESIGN_PASS_PLAN.md`. The rulings as a ledger are in DES_13 §5. The screens are described in DES_04. File paths are under `Elementum_App/src/components/` unless they start elsewhere.
+One row for each ruling, direction or delivery of the two days, in the order it came. The owner's words for each are in `Memory/handoffs/2026-11-29-pre-beta/DESIGN_PASS_PLAN.md`. The rulings as a ledger are in DES_13 §5. The screens are described in DES_04. File paths are under `Elementum_App/src/components/` unless they start elsewhere.
 
 **State words.** *Built on dev* means built, pushed to main, and showing only behind the dev-only design switch (`DP2` in `Elementum_App/src/designPass.js`). *Ruled* means the owner gave the ruling by code or in words. *Open* means the owner has not ruled and the build stays on the design director's pick. *In build* means a builder has it and it is not on main. Nothing in this log is on elementum.life, which stays the older version until the owner releases the pass (REL1 A).
 

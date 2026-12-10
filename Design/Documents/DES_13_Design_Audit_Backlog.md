@@ -140,7 +140,7 @@ Source: structural audit of the live reading IA (`App.jsx` FLOW + dashboard tabs
 
 ## 5 · Beta 1 design pass rulings (owner, 2026-12-02 and 2026-12-03)
 
-Source: the owner's words as recorded in `ComparativeAnalysis/Handoffs/2026-11-29-pre-beta/DESIGN_PASS_PLAN.md` (the sections dated 2026-12-02 and 2026-12-03). What was built for each ruling, with its files and commits, is in DES_15 ("Follow-up · the log of 2 and 3 December"). The screens themselves are described in DES_04 (§4 and the "Under the Beta 1 design" block in §10, §11, §12, §13 and §15).
+Source: the owner's words as recorded in `Memory/handoffs/2026-11-29-pre-beta/DESIGN_PASS_PLAN.md` (the sections dated 2026-12-02 and 2026-12-03). What was built for each ruling, with its files and commits, is in DES_15 ("Follow-up · the log of 2 and 3 December"). The screens themselves are described in DES_04 (§4 and the "Under the Beta 1 design" block in §10, §11, §12, §13 and §15).
 
 **Everything in this section is built behind the dev-only design switch** (`DP2` in `Elementum_App/src/designPass.js`). None of it is on elementum.life, which stays the older version until the owner releases the pass (REL1). The rulings of 2026-12-01 and earlier in this pass are in the plan and are not repeated here.
 

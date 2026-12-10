@@ -10,7 +10,7 @@
 | **key** | domain_measures |
 | **construct** | The three measures of a part of life: Domain measure ask line (what the measure measures) (MEASURES.domain_ask). The station file of the class, beside its card (owner Q34, 7 December 2026). |
 | **status** | PLANNED · no words yet, never shown |
-| **sources** | Reading/Database/datamap/variables.json · ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/BACKLOG.md (Q32, Q34) |
+| **sources** | Reading/Database/datamap/variables.json · Memory/handoffs/2026-12-04-data-var-map/BACKLOG.md (Q32, Q34) |
 
 ## Reading words (editable)
 

@@ -3,7 +3,7 @@
 // ===================================================================
 // Until B26 moves every screen to the content file, some words the owner edits in an md twin also live as a copy in
 // app code: a module a generator writes from the station (class A of the B25 audit), or a table typed by hand
-// (class B). The audit (ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/work/18/audit.json) names, for each
+// (class B). The audit (Memory/handoffs/2026-12-04-data-var-map/work/18/audit.json) names, for each
 // variable, its files and the table (WELCOME_PLATES, STEM_CARD_DATA[].identity.archetypeName). A copy is written by
 // the director, since it changes the live app.
 // A copy is judged at its exact place, never by the word anywhere in the file (R3):
@@ -29,7 +29,7 @@ import { fileURLToPath } from 'node:url';
 import { stepsOfKey } from './stationMd.mjs';
 
 const REPO = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../..');
-export const AUDIT = 'ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/work/18/audit.json';
+export const AUDIT = 'Memory/handoffs/2026-12-04-data-var-map/work/18/audit.json';
 export const VARIABLES = 'Reading/Database/datamap/variables.json';
 export const AXES = 'Reading/Database/datamap/axes.json';
 const cache = new Map();

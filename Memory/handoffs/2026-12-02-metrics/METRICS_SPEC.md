@@ -1,7 +1,7 @@
 # Metrics on Compatibility, the Almanac and Guidance
 
 > **From:** the design director (session_01YXTNNT8DuewSUcaXr48n1b), 2026-12-02. **State:** first build on the dev link behind the design switch. Every rule here is a proposal until the owner rules on it. Once ruled, the compatibility rules belong in `Reading/Documents/` beside REA_19.
-> **The owner's direction** is quoted in full in `ComparativeAnalysis/Handoffs/2026-11-29-pre-beta/DESIGN_PASS_PLAN.md` ("Owner's direction, 2026-12-02 (MET)").
+> **The owner's direction** is quoted in full in `Memory/handoffs/2026-11-29-pre-beta/DESIGN_PASS_PLAN.md` ("Owner's direction, 2026-12-02 (MET)").
 
 ## 0 · The law
 

@@ -25,12 +25,12 @@ Every tool under `Elementum_App/tools` and the prompt harness (`ComparativeAnaly
 
 | File | What it holds |
 |---|---|
-| `axes.json` | The axis family catalogue. One record an axis: id, display form, name, kind, count, the list of its members (and the rule that gives them, where it has one), the parts of a compound, the BaZi basis, the proof of the count, the station folder, status, flags. A new axis also carries `new_axis_tier`: `to_write`, `to_home` or `part_only`. A class the owner named in REA_01 on 2026-12-05 (owner answers Q8 and Q26, recorded in `ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/BACKLOG.md`: 76 classes, their content stays where it is) carries `named_in: "REA_01"` in place of the tier, and the flag `NEW_AXIS` is off it, its variables and its fields. Its row is in the table under the taxonomy of REA_01, written by the map tool (the block `rea01_named`). An axis with no folder of its own whose data sits in another folder carries `held_in` (`POSITION`). Every live axis lists its members but `PART`, whose parts are named on each variable. |
+| `axes.json` | The axis family catalogue. One record an axis: id, display form, name, kind, count, the list of its members (and the rule that gives them, where it has one), the parts of a compound, the BaZi basis, the proof of the count, the station folder, status, flags. A new axis also carries `new_axis_tier`: `to_write`, `to_home` or `part_only`. A class the owner named in REA_01 on 2026-12-05 (owner answers Q8 and Q26, recorded in `Memory/handoffs/2026-12-04-data-var-map/BACKLOG.md`: 76 classes, their content stays where it is) carries `named_in: "REA_01"` in place of the tier, and the flag `NEW_AXIS` is off it, its variables and its fields. Its row is in the table under the taxonomy of REA_01, written by the map tool (the block `rea01_named`). An axis with no folder of its own whose data sits in another folder carries `held_in` (`POSITION`). Every live axis lists its members but `PART`, whose parts are named on each variable. |
 | `variables.json` | Every variable: text (teaser, reading, vocabulary, sentence pattern), metric, icon, picture, derived fact. Each has its axis, count, forms, alternates, units, units written, status, where its content lives today, the pages that draw it, flags. `source.key` names a key or a line number and never holds the words of a line. A variable of text held in code that has cells with no line by design names them under `cells_with_no_line` (seven variables, 30 cells, each list made again from the code by `tools/datamap/members.mjs`). The list `keys` holds the station fields that only steer a lookup. A variable whose station key holds lines that no member of its axis keys (the rank words of a season need, the same for every state) names each such member and why under `members_beside_axis`: a line whose key starts with that word is a line of that member, a reader reaches it, and the rest of its key is its form (B26 S7, two variables). |
 | `pages.json` | Every page template of the new design, with its fields from top to bottom. Each field names the variables it draws. `fixed` holds what never varies: interface labels, fixed icons and pictures. |
 | `obsolete.json` | The retired rows: variables, fields, axes, icons, pictures and pages the new design does not use, with where the content still lives and why it was retired. Nothing in it is deleted from the station. |
 
-The shape of each record is fixed in `ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/02_PHASE2.md` section 1, with the keys added by rulings 26 to 61 (`01_AXIS_RULINGS.md` and `03_PHASES_3_TO_5.md` sections 5 and 6). Beside the source sit `_generated.json`, the record of the last run of the generator, and the hand-finished lists for the owner that the generator's document links to (`JUDGEMENT_CALLS.md`, `FOUND_ON_THE_WAY.md`).
+The shape of each record is fixed in `Memory/handoffs/2026-12-04-data-var-map/02_PHASE2.md` section 1, with the keys added by rulings 26 to 61 (`01_AXIS_RULINGS.md` and `03_PHASES_3_TO_5.md` sections 5 and 6). Beside the source sit `_generated.json`, the record of the last run of the generator, and the hand-finished lists for the owner that the generator's document links to (`JUDGEMENT_CALLS.md`, `FOUND_ON_THE_WAY.md`).
 
 ## What is generated from them
 
@@ -155,14 +155,14 @@ How a unit key finds its variable. A unit key reads `<NS> <value> · <part>.<par
 
 To bring a row that is behind in step:
 
-1. Read the code that reads the new keys, and find out whether a chart can reach them. `ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/work/7/reach_new_keys.mjs` runs Life Chapters, the Blueprint and the Domains pages over 51,000 charts in under a minute and lists every unit key met.
+1. Read the code that reads the new keys, and find out whether a chart can reach them. `Memory/handoffs/2026-12-04-data-var-map/work/7/reach_new_keys.mjs` runs Life Chapters, the Blueprint and the Domains pages over 51,000 charts in under a minute and lists every unit key met.
 2. Edit the variable: `forms`, `alternates`, `units`, `written`, `written_unreachable`, `units_reason` and `notes`. A new form of every cell is a form. A second or third version of the same line is an alternate. A line no chart reaches is counted in `written_unreachable` and not in `units`.
 3. A family nobody claims: if a page draws it, it becomes a new variable with its field bindings (`work/6/patch_domain_note.py` shows how). If no page draws it, it is a question for the director, and it stays in the warning until it is ruled.
 4. Run the two tools as in "How to change the map", then the recount again.
 
 ## Brought up to date on 2026-12-04, and what is still open
 
-The final check found the map behind the station on the evening it was pushed. The recount was built that night and the source was brought in step by one script, `ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/work/7/update_source.py`. After it the recount reads 197 of 197.
+The final check found the map behind the station on the evening it was pushed. The recount was built that night and the source was brought in step by one script, `Memory/handoffs/2026-12-04-data-var-map/work/7/update_source.py`. After it the recount reads 197 of 197.
 
 | Variable | What the station had gained | The source now says |
 |---|---|---|

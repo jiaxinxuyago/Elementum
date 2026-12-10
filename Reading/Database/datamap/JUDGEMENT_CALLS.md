@@ -2,7 +2,7 @@
 
 Date 2026-12-04. Hand-written. These are the choices the builders of the map made between two reasonable homes for a field or a class. Each row gives the choice the map holds, the choice not taken, and the reason, so the owner can overturn any of them. To overturn one, change the source files of this folder and run `node Elementum_App/tools/build-data-var-map.mjs`.
 
-This file was part 6 of the flags list written at the end of Phase 2 (`ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/work/2/FLAGS.md`). The other parts of that list are generated from the source and stand at the top of `Reading/Documents/REA_03_Reading_Generation_Schema.md` (M1). The rulings the rows cite are in `ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/01_AXIS_RULINGS.md`.
+This file was part 6 of the flags list written at the end of Phase 2 (`Memory/handoffs/2026-12-04-data-var-map/work/2/FLAGS.md`). The other parts of that list are generated from the source and stand at the top of `Reading/Documents/REA_03_Reading_Generation_Schema.md` (M1). The rulings the rows cite are in `Memory/handoffs/2026-12-04-data-var-map/01_AXIS_RULINGS.md`.
 
 50 choices between two reasonable homes. Each row gives the choice the map holds, the choice not taken, and the reason.
 

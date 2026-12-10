@@ -1,7 +1,7 @@
 # Beta 1 content audit · brief for a section lead (2026-11-30)
 
 The owner ruled AUDIT-1 A on 2026-11-30: the coordinator session runs Part 1 of
-`ComparativeAnalysis/Handoffs/2026-11-29-pre-beta/BETA_1_KICKOFF.md` ("the automated content audit"). You are the lead
+`Memory/handoffs/2026-11-29-pre-beta/BETA_1_KICKOFF.md` ("the automated content audit"). You are the lead
 for one section, named in your task. You organise the audit of that section. You do not audit the pages yourself and you
 do not change any reading content.
 
