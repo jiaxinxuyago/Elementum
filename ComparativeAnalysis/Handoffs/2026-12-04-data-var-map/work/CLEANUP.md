@@ -60,3 +60,5 @@
 - B33 check N2: `Elementum_App/tools/datamap/stationViews.mjs:1141` cardFolders takes only names matching `^[A-Z][A-Z0-9_]*$`, while `readStation` in `recount.mjs` takes any folder not starting with `_`. A lower-case stray folder under by_axis/json is read by one and not the other.
 - B33 check N3: `tools/voice-audit.mjs` (not a gate) reads the station folders only, as on base. The 29 station files that sit beside cards (`STAR/stars.json` and others) are not audited. For the owner: reading them adds 43 UNREGISTERED findings.
 - B33 check N5: commit 5a76d3c2's message says a twin tool run would remove the four record rows. At 9483d6d1 it does not. The deletion is right, the message is loose.
+- F21 check note 1: a dev profile that healed from the F20 worker keeps its `elementum-art-v2` cache (61 entries in the check's run). No route reads it and nothing deletes it on dev. push-sw.js is shared with live, where v2 is the live cache, so a delete there would need a dev-only guard.
+- F21 check note 2: the dev link no longer opens offline, and caches no painting. Offline and painting-cache checks belong on a live-mode build now.
