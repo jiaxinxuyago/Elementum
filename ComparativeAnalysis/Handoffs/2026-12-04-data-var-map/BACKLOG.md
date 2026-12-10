@@ -676,3 +676,11 @@ The director's order of work for the night: F20 and B34 find and fix (each fix w
 - Side B: origin/main 2a874e77 (B26 complete plus F20), builds copied to `scratchpad/B31/dist_{live,dev}` (live tree 25ec03ae, dev 058e10a3, see the .sha1 files), the same tool (wt23cap, part 6) and the same options as the baseline (27 cases x 3 tiers = 81 jobs a build). Script `scratchpad/B31/run_sweep.sh`, resumable.
 - Side A: the baseline, live done (81/81), dev at 14/81.
 - B34 (the load sweep) is in its full run: dev builds A, B, C at 15 charts x 3 tiers, live at 5 charts x 3 tiers.
+
+### 2026-12-10, about 11:30 UTC: B34 (the load sweep) done, nothing found
+
+- Report: work/31/LOADSWEEP_REPORT.md. 33,914 screens across six builds: the pre-switch build, main 60fd6ef7 and main plus G6, each live and dev. Dev B met all 139 pages of the map, dev A and C 138 (only `almanac.year.unwritten`, run on B alone). Live met 54 pages: it draws the older design, and every live card was still walked. Ten stems, three tiers, each element seen as each of the five functions.
+- Findings: words 0, images 0, icons 0, console 0 (only the harness's own lines: blocked service worker, aborted off-machine requests). The visible text of B and C equals A byte for byte on every shared screen. So the database switch dropped no word, image or icon.
+- Fault proof first: on a copy of dev B with one painting removed and one icon id renamed, both were reported (404, naturalWidth 0, failed CSS background; `<use>` with no target, icon draws nothing).
+- Director's own spot check: the sweep's image field holds only failures. The revelation function cards (465 stops across dev A, B and C) hold none. Every strip painting (50) and every stem card painting (d1, d3, stage, ten stems) is in both main builds.
+- So the owner's missing pictures on dev.elementum.life were the service worker art cache alone (F20, landed in 2a874e77). Not seen by the sweep by design, since it blocks the service worker.
