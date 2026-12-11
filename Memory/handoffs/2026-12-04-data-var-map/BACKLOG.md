@@ -788,7 +788,7 @@ The director's reading of each, against the list as it was given (the list numbe
 - The disk was at 60 MB free when the builder started. The director removed the worktrees and scratch of landed batches: 35 GB free.
 - For the owner: the 43 fields the voice audit now lists as UNREGISTERED need REA_16 §2c rows (a register, a budget and a status each).
 
-### 2026-12-11, about 15:00 UTC: the Q49 app batch (ruling 2) landed, rulings 1 and 4 stopped
+### 2026-12-11, about 13:40 UTC: the Q49 app batch (ruling 2) landed, rulings 1 and 4 stopped
 
 - **Ruling 2 landed: 86dda191..9263d32b.** Commits 6d3bc85c (the draft lines removed from depthResolve.js, chaptersResolve.js, almanacResolve.js and the views that draw them), 8852d8f7 (the mends of the first check: the coverage tools see missing units through a `misses` side list no view reads, a missing unit draws nothing, 'your own strength' removed, map lines, the proof script saves its hash), 9263d32b (map only: 469 cited code lines in pages.json, variables.json and axes.json set to today's lines). Reports work/35/APP_REPORT.md, APP_CHECK.md, APP_MENDS_REPORT.md, APP_CHECK2.md.
 - The proof (the owner's rule: live code changes only when words and screens are proved identical): no draft line reached any page model before the change. The page models of 3,027 and 30,022 invented charts, with and without the dev setting, hash the same on main and the branch (e6a58e98, 707edce0, 7a9ebe43, 73c0c9c4), rerun by both checkers. The full capture of both builds (W1/gate/Q49BL, Q49BD, capture logic 6, 27 cases, 3 tiers) against B31: live 23,907 screens, 9 differ, all timing and identical when walked again (46 of 46); dev 30,475 screens, all the same.
