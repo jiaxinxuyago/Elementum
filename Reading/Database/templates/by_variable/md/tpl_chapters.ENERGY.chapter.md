@@ -22,7 +22,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Lives today | station: `TEMPLATED/tpl_chapters.json`, key `units["ENERGY action · chapter.day.grow.coming"] and its family` |
 | New since the Beta 1 design | yes: the old map did not hold it |
 | Flags | none |
-| Notes | Units 110, not 160: the Year Gate is never coming and the Hour Gate is never lived (100 lines in the three tenses). The fourth form is the child line chapter.day.{side}.coming.early, written on 2026-12-04 for the ten cells of the Home Chapter: a reader under sixteen reads it for the Home Chapter ahead (components/reading/chaptersResolve.js:154). Recount of 2026-12-04: 110 of 110 lines met. |
+| Notes | Units 110, not 160: the Year Gate is never coming and the Hour Gate is never lived (100 lines in the three tenses). The fourth form is the child line chapter.day.{side}.coming.early, written on 2026-12-04 for the ten cells of the Home Chapter: a reader under sixteen reads it for the Home Chapter ahead (components/reading/chaptersResolve.js:155). Recount of 2026-12-04: 110 of 110 lines met. |
 
 ## Fields that draw it
 

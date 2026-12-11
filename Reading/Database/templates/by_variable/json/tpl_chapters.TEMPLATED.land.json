@@ -28,7 +28,7 @@
     "flag_note": {
       "SPECIAL_FAMILY": "EVENT_KIND_GATE: Computed from a period against the chart."
     },
-    "notes": "Units as counted: 61 met of 67 written. Three moments: 24 base lines, 18 early lines for a reader under sixteen and 12 late lines. b versions: 8 base, 4 late and 1 early (land.year.frame.year.early.b, written on 2026-12-04: the second year card on one landing reads it, components/reading/chaptersResolve.js:197). Six punish alternates (b and late.b) were not met in 51,000 charts.",
+    "notes": "Units as counted: 61 met of 67 written. Three moments: 24 base lines, 18 early lines for a reader under sixteen and 12 late lines. b versions: 8 base, 4 late and 1 early (land.year.frame.year.early.b, written on 2026-12-04: the second year card on one landing reads it, components/reading/chaptersResolve.js:200). Six punish alternates (b and late.b) were not met in 51,000 charts.",
     "pages": [
       "guidance.chapters.decade",
       "guidance.chapters.years"

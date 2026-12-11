@@ -16,14 +16,14 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | To write | 36 of 37 members. Left out: quiet. A quiet period has no second half. |
 | Forms | 1 |
 | Alternates | 1 |
-| Units | 36. Units 36, not 37: a quiet period has no second half. 24 landings, 4 marks, 5 star days, return, turned and Void (almanacResolve.js:52 to 56). |
+| Units | 36. Units 36, not 37: a quiet period has no second half. 24 landings, 4 marks, 5 star days, return, turned and Void (almanacResolve.js:101 to 105). |
 | Written | 36 |
 | Missing | 0 |
 | Status | live |
 | Lives today | station: `TEMPLATED/tpl_almanac.json`, key `units["TEMPLATED tpl_almanac · head.land.{kind}.{gate}"], head.mark.{mark}, head.star.{star}, head.return, head.turned, head.void` |
 | New since the Beta 1 design | yes: the old map did not hold it |
 | Flags | `SPECIAL_FAMILY`: PERIOD_LEAD: Computed from a day against the chart. |
-| Notes | Units 36, not 37: a quiet period has no second half. 24 landings, 4 marks, 5 star days, return, turned and Void (almanacResolve.js:52 to 56). head.mark.decade is written and never met: a new decade falls on the birthday and the birthday mark leads. To write: 36 of 37. Left out: quiet. A quiet period has no second half. |
+| Notes | Units 36, not 37: a quiet period has no second half. 24 landings, 4 marks, 5 star days, return, turned and Void (almanacResolve.js:101 to 105). head.mark.decade is written and never met: a new decade falls on the birthday and the birthday mark leads. To write: 36 of 37. Left out: quiet. A quiet period has no second half. |
 
 ## Fields that draw it
 

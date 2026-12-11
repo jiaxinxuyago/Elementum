@@ -2,7 +2,7 @@
 
 > **A generated companion of [REA_03](REA_03_Reading_Generation_Schema.md), the data variable map.** This file is written whole by `Elementum_App/tools/build-data-var-map.mjs` from `Reading/Database/datamap/pages.json`. Never edit it: change the source and run the tool. REA_03 holds the law, the flags, the totals, the axis catalogue, the variables, the obsolete list and the index of these pages (M5). The pages are a file of their own so that each document stays small enough for github.com to render.
 
-<!-- Made from Reading/Database/datamap/ (source hash 9862c16cc16d). -->
+<!-- Made from Reading/Database/datamap/ (source hash b881b89df192). -->
 
 139 pages and 1,083 fields, by area, then in the order of the source. A page id names a page template, not a numbered page: a reading whose page count changes with the chart is one template for each kind of page.
 
@@ -2126,7 +2126,7 @@ Note: One section a measure, laid one to three to a page. Free reads "A line for
 | Measure: where it stands, in words - code.dayMetrics.labels - DAY_MEASURE × 5 | text.vocab | Free | NEW_AXIS, SPECIAL_FAMILY | slot: the end the thread leans to |
 | Measure: level stroke - metric.day_measure.level - DAY_MEASURE × 5 | metric | Free | NEW_AXIS, SPECIAL_FAMILY |   |
 | Measure: bead on the Instinct to Intellect thread - metric.day_measure.level - DAY_MEASURE × 5 | metric | Free | NEW_AXIS, SPECIAL_FAMILY |   |
-| Measure: its line (Drive) - tpl_almanac · ENERGY · day - FAMILY·ENERGY_STATE × 17 | text.reading | Free | NEW_AXIS, SPECIAL_FAMILY | today: the day's energy line past its first sentence (pastFirst, AlmanacDayB1.jsx:193) |
+| Measure: its line (Drive) - tpl_almanac · ENERGY · day - FAMILY·ENERGY_STATE × 17 | text.reading | Free | NEW_AXIS, SPECIAL_FAMILY | today: the day's energy line past its first sentence (pastFirst, AlmanacDayB1.jsx:194) |
 | Measure: its line (Drive) - MEASURES.day_line - DAY_MEASURE·BAND × 15 | text.reading | Free | NEW_AXIS, SPECIAL_FAMILY | planned (CBR-1 A): a line of its own for each band of each measure. Not written |
 | Measure: its line (Stamina, Intimacy, Instinct vs Intellect) - tpl_almanac · GOD · favours - GOD·DOMAIN·PERIOD_SIDE × 60 | text.reading | Seeker, locked for Free | NEW_AXIS, SPECIAL_FAMILY | today: the pair of the part of life the measure borrows (Health, Love, Mind) when the day's energy marks that part |
 | Measure: its line (Stamina, Intimacy, Instinct vs Intellect) - tpl_almanac · TEMPLATED · favours_land - EVENT_KIND·GATE × 24 | text.reading | Seeker, locked for Free | SPECIAL_FAMILY | today: the same, when a landing turned that part of life |
@@ -2294,7 +2294,7 @@ Fixed, the same for every reader: 15 interface labels, 2 icons, 1 picture, 0 mar
 
 Reading page · Advisor · 9 fields · component `AlmanacDayB1`.
 
-Note: The first of three pages the Advisor door adds: the first box of Workings (AlmanacViews.jsx:374). One box a page (almanacDayB1.css:153).
+Note: The first of three pages the Advisor door adds: the first box of Workings (AlmanacViews.jsx:379). One box a page (almanacDayB1.css:153).
 
 | Field - Var - Axis × Count | Type | From | Marks | When |
 |---|---|---|---|---|
@@ -2546,7 +2546,7 @@ Fixed, the same for every reader: 6 interface labels, 3 icons, 1 picture, 1 mark
 
 Reading page · Advisor · 9 fields · component `AlmanacMonthB1`.
 
-Note: The first of three pages the Advisor door adds: the first box of Workings (AlmanacViews.jsx:374). One box a page (almanacDayB1.css:153).
+Note: The first of three pages the Advisor door adds: the first box of Workings (AlmanacViews.jsx:379). One box a page (almanacDayB1.css:153).
 
 | Field - Var - Axis × Count | Type | From | Marks | When |
 |---|---|---|---|---|

@@ -28,7 +28,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `almanac.day.cond.measures`: Measure: its line (Drive) - tpl_almanac · ENERGY · day - FAMILY·ENERGY_STATE × 17 (text.reading, from free, NEW_AXIS, SPECIAL_FAMILY). When: today: the day's energy line past its first sentence (pastFirst, AlmanacDayB1.jsx:193)
+- `almanac.day.cond.measures`: Measure: its line (Drive) - tpl_almanac · ENERGY · day - FAMILY·ENERGY_STATE × 17 (text.reading, from free, NEW_AXIS, SPECIAL_FAMILY). When: today: the day's energy line past its first sentence (pastFirst, AlmanacDayB1.jsx:194)
 - `almanac.day.sits.work.energy`: Energy line of the day - tpl_almanac · ENERGY · day - FAMILY·ENERGY_STATE × 17 (text.reading, from advisor, NEW_AXIS, SPECIAL_FAMILY)
 
 ## Members of FAMILY·ENERGY_STATE × 17

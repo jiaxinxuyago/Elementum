@@ -1,7 +1,7 @@
 # REA_03 · Reading Generation Schema: the data variable map
 
 <!-- GENERATED:datamap:headline START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 9862c16cc16d). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash b881b89df192). Do not edit between the marks. -->
 
 - **Axes:** 133, of which 122 live and 11 obsolete. Each has its count, basis and proof in [M3](#m3).
 - **Variables:** 374 on 139 pages and 1,083 fields. By type: reading text 138, vocabulary 93, sentence patterns 74, teaser text 3, icons 10, pictures 13, metrics 26, derived facts 17.
@@ -88,7 +88,7 @@ Everything between two marks is written by `Elementum_App/tools/build-data-var-m
 ## M1 · Flags for the owner
 
 <!-- GENERATED:datamap:flags START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 9862c16cc16d). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash b881b89df192). Do not edit between the marks. -->
 
 The map holds 133 axes, 374 variables, 139 pages and 1,083 fields. 25 axes are new: 11 have content still to write and 14 are parts or sets of outcomes. Every written axis now has a name and a home in REA_01. 76 classes that were new on 2026-12-04 are named there since 2026-12-05, in the table under the taxonomy. 223 fields home to a special family (67 axes, 116 variables). The totals of every flag, each in its unit, are in M2 under "Flags, counted".
 
@@ -473,7 +473,7 @@ One entry a family: the pages, and on each page the fields that draw it.
 ## M2 · Totals
 
 <!-- GENERATED:datamap:totals START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 9862c16cc16d). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash b881b89df192). Do not edit between the marks. -->
 
 | What | Count | Split |
 |---|---|---|
@@ -559,7 +559,7 @@ One unit for each number, and the same numbers in this document, in the workbook
 ## M3 · The axis family catalogue (was §1)
 
 <!-- GENERATED:datamap:axes START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 9862c16cc16d). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash b881b89df192). Do not edit between the marks. -->
 
 133 axes: 122 live and 11 obsolete. An axis family is a class of archetypes: the smallest set of chart facts a field's content differs by. Its count is the number of variants that must exist. A compound is shown with `·` between its parts, and its id joins them with `_`.
 
@@ -817,7 +817,7 @@ The basis is the BaZi reason the class exists and why its count is what it is. T
 | `ENERGY_STATE × 7` | How a period's element stands to the chart: wanted and scarce (need), wanted and held (grow), unwanted (heavy), even, and for the Day Master's own element over, under or even. | src/engine/almanac/index.js · energyState:153. read from the function body: need, grow, heavy, even, and three for the core element. Engine: main and calendar runs: 7 of 7 states met for a day, a month and a year |
 | `FAMILY·ENERGY_STATE × 17` | A period's energy read by the function it is to the Day Master and by its state. The Day Master's own element takes its own three states, and the other four take the rest. Cells cut: 18 cut of 35: Body takes only the three core states and the others never take them (16), and Mind and Order are never even (2). In a Balanced chart the officer and resource elements are the two the chart grows (calculator.js CATALYST_MAP). | src/engine/almanac/index.js · energyState:153. Engine: main run and calendar run: 17 cells met for a day, a month and a year. The station writes 19 a period |
 | `FAMILY·PERIOD·POLE × 13` | A period's energy by its function and by what the chart does with it: grow, release, or even. Cells cut: 2 cut of 15: Mind and Order are never even. | src/components/dashboard/almanac/almanacResolve.js · SIGN_WORD:34. Engine: calendar run: 13 cells met for a day and for a year |
-| `PERIOD_SIDE × 2` | 喜忌 of a passing period: heavy when its element is one the chart releases, helping otherwise. Two sides. | src/components/reading/domainsResolve.js · decadePole:74 to 79: heavy for an energy to release and for the core of a chart that is not Underfueled, helping for every other energy, one held even or absent included. components/dashboard/almanac/almanacResolve.js:102 with engine/almanac/index.js:225: helping whenever the sign is zero or above. The two homes disagree on the own element of a Balanced chart (see FOUND_ON_THE_WAY.md). REA_01 does not name it |
+| `PERIOD_SIDE × 2` | 喜忌 of a passing period: heavy when its element is one the chart releases, helping otherwise. Two sides. | src/components/reading/domainsResolve.js · decadePole:74 to 79: heavy for an energy to release and for the core of a chart that is not Underfueled, helping for every other energy, one held even or absent included. components/dashboard/almanac/almanacResolve.js:152 with engine/almanac/index.js:225: helping whenever the sign is zero or above. The two homes disagree on the own element of a Balanced chart (see FOUND_ON_THE_WAY.md). REA_01 does not name it |
 | `GROUND × 5` | 生克 inside one pillar: how the branch's element stands to the stem's. It feeds it, drains it, presses it, resists it, or matches it. | src/engine/almanac/index.js · groundRelation:145. Engine: calendar run: 5 of 5 met |
 | `GROUND·DIRECTION × 10` | The ground under a chapter's or a decade's energy, read for an energy the chart grows or one it releases. | src/components/reading/chaptersResolve.js · groundKeys:46 |
 | `CARRY_STATE × 8` | How the chart holds an energy, by its side and its amount: catalyst, friction, wide, missing, spared, thin, excess, unrooted. | src/components/journey/journeyData.js · CARRY_POLES:306. Engine: dense run: the six states the page reads were all met. catalyst and friction are written and never read |
@@ -1039,7 +1039,7 @@ In taxonomy order. A class of up to thirty members is listed whole. A larger cla
 ## M4 · The variables (was §3 to §6)
 
 <!-- GENERATED:datamap:variables START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 9862c16cc16d). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash b881b89df192). Do not edit between the marks. -->
 
 374 variables: one table a type, sorted by axis in the order of the catalogue. Dormant variables have a table of their own at the end, and 14 keys that hold no content follow them.
 
@@ -1559,7 +1559,7 @@ These never change with the chart, so they are not variables. A page counts them
 ## M5 · The pages: index (was §9)
 
 <!-- GENERATED:datamap:pageindex START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 9862c16cc16d). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash b881b89df192). Do not edit between the marks. -->
 
 139 pages and 1,083 fields. The tables of every page, one row a field in the form `[UI Field] - [Var] - [AXIS] × [Count]`, are in the generated companion [REA_03A](REA_03A_Data_Variable_Map_Pages.md). They are a file of their own so that each document stays small enough for github.com to render. This index lists every page by area, then in the order of the source. A page id names a page template, not a numbered page: a reading whose page count changes with the chart is one template for each kind of page.
 
@@ -1712,7 +1712,7 @@ These never change with the chart, so they are not variables. A page counts them
 ## M6 · Obsolete (was §8)
 
 <!-- GENERATED:datamap:obsolete START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 9862c16cc16d). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash b881b89df192). Do not edit between the marks. -->
 
 274 rows: what the app holds and the new design does not use. Nothing here is deleted: the content stays where the row says it lives. Grouped by status. Reasons are quoted from the station as written. Nothing in this list is authored further until the owner rules on it.
 
@@ -2059,7 +2059,7 @@ A picture no page of the new design draws.
 
 ### Pages of the census folded into another page
 
-- `almanac.day.sits.days` is bound once, on `almanac.day.sits.week`. The section "Days to plan around" has no page start. It sits under "Your week" when it fits and takes a page of its own when it does not (AlmanacDayB1.jsx:282). It is bound once, on almanac.day.sits.week (QA2 section 5 and note 10).
+- `almanac.day.sits.days` is bound once, on `almanac.day.sits.week`. The section "Days to plan around" has no page start. It sits under "Your week" when it fits and takes a page of its own when it does not (AlmanacDayB1.jsx:283). It is bound once, on almanac.day.sits.week (QA2 section 5 and note 10).
 
 <!-- GENERATED:datamap:obsolete END -->
 

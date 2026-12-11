@@ -22,7 +22,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Lives today | station: `TEMPLATED/tpl_stars.json`, key `units["TEMPLATED tpl_stars · star_void.help"] and its family` |
 | New since the Beta 1 design | yes: the old map did not hold it |
 | Flags | none |
-| Notes | A note under a helping and under a testing star whose branch sits on the Empty Seat, each now and lived (depthResolve.js:109). |
+| Notes | A note under a helping and under a testing star whose branch sits on the Empty Seat, each now and lived (depthResolve.js:103). |
 
 ## Fields that draw it
 

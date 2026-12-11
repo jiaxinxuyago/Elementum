@@ -2139,7 +2139,7 @@
       "flag_note": {
         "SPECIAL_FAMILY": "FAMILY_PERIOD_POLE: Computed for a period, not a standing class of the chart."
       },
-      "notes": "The first half of a period's headline (almanacResolve.js:49), with the element name set in. 13 cells met and 15 written: mind.even and order.even are never reached.",
+      "notes": "The first half of a period's headline (almanacResolve.js:98), with the element name set in. 13 cells met and 15 written: mind.even and order.even are never reached.",
       "split_of": "tpl_almanac · TEMPLATED · head",
       "read": "yes",
       "reader": [
@@ -2162,7 +2162,7 @@
       "form_axis": null,
       "alternates": 1,
       "units": 36,
-      "units_reason": "Units 36, not 37: a quiet period has no second half. 24 landings, 4 marks, 5 star days, return, turned and Void (almanacResolve.js:52 to 56).",
+      "units_reason": "Units 36, not 37: a quiet period has no second half. 24 landings, 4 marks, 5 star days, return, turned and Void (almanacResolve.js:101 to 105).",
       "written": 36,
       "written_unreachable": 1,
       "status": "live",
@@ -2184,7 +2184,7 @@
       "flag_note": {
         "SPECIAL_FAMILY": "PERIOD_LEAD: Computed from a day against the chart."
       },
-      "notes": "Units 36, not 37: a quiet period has no second half. 24 landings, 4 marks, 5 star days, return, turned and Void (almanacResolve.js:52 to 56). head.mark.decade is written and never met: a new decade falls on the birthday and the birthday mark leads. To write: 36 of 37. Left out: quiet. A quiet period has no second half.",
+      "notes": "Units 36, not 37: a quiet period has no second half. 24 landings, 4 marks, 5 star days, return, turned and Void (almanacResolve.js:101 to 105). head.mark.decade is written and never met: a new decade falls on the birthday and the birthday mark leads. To write: 36 of 37. Left out: quiet. A quiet period has no second half.",
       "split_of": "tpl_almanac · TEMPLATED · head",
       "read": "yes",
       "reader": [
@@ -2483,7 +2483,7 @@
       ],
       "flags": [],
       "flag_note": {},
-      "notes": "Units 110, not 160: the Year Gate is never coming and the Hour Gate is never lived (100 lines in the three tenses). The fourth form is the child line chapter.day.{side}.coming.early, written on 2026-12-04 for the ten cells of the Home Chapter: a reader under sixteen reads it for the Home Chapter ahead (components/reading/chaptersResolve.js:154). Recount of 2026-12-04: 110 of 110 lines met.",
+      "notes": "Units 110, not 160: the Year Gate is never coming and the Hour Gate is never lived (100 lines in the three tenses). The fourth form is the child line chapter.day.{side}.coming.early, written on 2026-12-04 for the ten cells of the Home Chapter: a reader under sixteen reads it for the Home Chapter ahead (components/reading/chaptersResolve.js:155). Recount of 2026-12-04: 110 of 110 lines met.",
       "read": "yes",
       "reader": [
         "dashboard/almanac/AlmanacHubB1.jsx",
@@ -2672,7 +2672,7 @@
         "NEW_AXIS": "FAMILY_ENERGY_STATE: No folder in the station and no name in REA_01. To write: 2 of its 12 variables wait for content a ruling asks for (UX7 A).",
         "SPECIAL_FAMILY": "FAMILY_ENERGY_STATE: Keyed by a computed state of a period (ENERGY_STATE)."
       },
-      "notes": "Two forms: the year line, and its child form .early for a reader under sixteen, written on 2026-12-04 (components/reading/chaptersResolve.js:202). The second year of a pair reads the b line, in both forms. The station also writes mind.even and order.even in every form and alternate (8 lines), which the engine never reaches. Key shapes: FAMILY×5.ENERGY_STATE×7 19, with .b 19, with .early 19, with .b.early 19. Recount of 2026-12-04: 68 of 76 lines met.",
+      "notes": "Two forms: the year line, and its child form .early for a reader under sixteen, written on 2026-12-04 (components/reading/chaptersResolve.js:205). The second year of a pair reads the b line, in both forms. The station also writes mind.even and order.even in every form and alternate (8 lines), which the engine never reaches. Key shapes: FAMILY×5.ENERGY_STATE×7 19, with .b 19, with .early 19, with .b.early 19. Recount of 2026-12-04: 68 of 76 lines met.",
       "read": "yes",
       "reader": [
         "dashboard/almanac/AlmanacHubB1.jsx",
@@ -2711,7 +2711,7 @@
       "flag_note": {
         "SPECIAL_FAMILY": "EVENT_KIND_GATE: Computed from a period against the chart."
       },
-      "notes": "Units as counted: 61 met of 67 written. Three moments: 24 base lines, 18 early lines for a reader under sixteen and 12 late lines. b versions: 8 base, 4 late and 1 early (land.year.frame.year.early.b, written on 2026-12-04: the second year card on one landing reads it, components/reading/chaptersResolve.js:197). Six punish alternates (b and late.b) were not met in 51,000 charts.",
+      "notes": "Units as counted: 61 met of 67 written. Three moments: 24 base lines, 18 early lines for a reader under sixteen and 12 late lines. b versions: 8 base, 4 late and 1 early (land.year.frame.year.early.b, written on 2026-12-04: the second year card on one landing reads it, components/reading/chaptersResolve.js:200). Six punish alternates (b and late.b) were not met in 51,000 charts.",
       "read": "yes",
       "reader": [
         "dashboard/almanac/AlmanacHubB1.jsx",
@@ -2752,7 +2752,7 @@
       "flag_note": {
         "SPECIAL_FAMILY": "GROUND_DIRECTION: One of its parts is computed (GROUND)."
       },
-      "notes": "Units 43 of 44 written. Two moments (the line and its lived form) in an a and a b version are 40 lines. A ground line read a second time on a page reads its b version and a third time its c version where one is written (components/reading/chaptersResolve.js:170). Four c lines were written on 2026-12-04: feeds.release, matches.release, presses.grow and resists.grow, each met. ground.matches.grow.lived.b was not met in 51,000 charts.",
+      "notes": "Units 43 of 44 written. Two moments (the line and its lived form) in an a and a b version are 40 lines. A ground line read a second time on a page reads its b version and a third time its c version where one is written (components/reading/chaptersResolve.js:173). Four c lines were written on 2026-12-04: feeds.release, matches.release, presses.grow and resists.grow, each met. ground.matches.grow.lived.b was not met in 51,000 charts.",
       "read": "yes",
       "reader": [
         "dashboard/almanac/AlmanacHubB1.jsx",
@@ -3397,7 +3397,7 @@
       "flag_note": {
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
-      "notes": "One line, drawn when no clash, punishment or harm sits between the gates (components/reading/depthResolve.js:336). The station also holds bond.none_hard.nohour since 2026-12-04, a version for a reader with no birth hour. No code builds its key: it is stored and unread (ENG-Q3), so it is counted as out of reach and not as a unit.",
+      "notes": "One line, drawn when no clash, punishment or harm sits between the gates (components/reading/depthResolve.js:317). The station also holds bond.none_hard.nohour since 2026-12-04, a version for a reader with no birth hour. No code builds its key: it is stored and unread (ENG-Q3), so it is counted as out of reach and not as a unit.",
       "split_of": "tpl_depth · TEMPLATED · bond",
       "read": "yes",
       "reader": [
@@ -4984,7 +4984,7 @@
       ],
       "flags": [],
       "flag_note": {},
-      "notes": "A note under a helping and under a testing star whose branch sits on the Empty Seat, each now and lived (depthResolve.js:109).",
+      "notes": "A note under a helping and under a testing star whose branch sits on the Empty Seat, each now and lived (depthResolve.js:103).",
       "read": "yes",
       "reader": [
         "journey/DepthViews.jsx (StarsPage)"
@@ -5019,7 +5019,7 @@
       "flag_note": {
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
-      "notes": "One note in two forms, now and lived, read on the card of the reader's own Empty Seat (depthResolve.js:141).",
+      "notes": "One note in two forms, now and lived, read on the card of the reader's own Empty Seat (depthResolve.js:137).",
       "split_of": "tpl_stars · TEMPLATED · star_void",
       "read": "yes",
       "reader": [
@@ -9986,7 +9986,7 @@
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
       "notes": "B26 G5 (9 December 2026), the J list: found by the S batches as words the map never counted. Read from the code by script (work/29/G5/scripts/jwords.mjs), never retyped: 1 unit in TEMPLATED/tpl_depth.json candidates.blueprint_title. {An} is chosen in code by the first letter of the name. depthResolve.js reads it from the content file.",
-      "proof": "depthResolve.js:339: title \"{A|An} {name} · {zh}\". BlueprintPage and the album tile print it (the tile cuts it at the dot).",
+      "proof": "depthResolve.js:320: title \"{A|An} {name} · {zh}\". BlueprintPage and the album tile print it (the tile cuts it at the dot).",
       "proposed_by": "G5"
     },
     {
@@ -11206,7 +11206,7 @@
       "flags": [],
       "flag_note": {},
       "notes": "B26 S7 (8 December 2026): the words moved into the station file beside the card of STRUCTURE_STATUS (owner Q34), read from the code by script, never retyped. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/reading/depthResolve.js, resolveBlueprint · statusLabel. B26 G2 (9 December 2026): depthResolve.js reads the content file through the loader, so its place has left source.also. No code place is left, so the lock is off and the words can be edited in the md twin.",
-      "proof": "depthResolve.js:239: { formed: \"Formed.\", strained: \"Formed, under strain.\", broken: \"Broken.\" }[s.status]. Drawn in bold before the state note at DepthViews.jsx:504.",
+      "proof": "depthResolve.js:222: { formed: \"Formed.\", strained: \"Formed, under strain.\", broken: \"Broken.\" }[s.status]. Drawn in bold before the state note at DepthViews.jsx:505.",
       "proposed_by": "2P2"
     },
     {
@@ -11237,7 +11237,7 @@
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
       "notes": "Station since 2026-12-08 (B26 S2): TEMPLATED/tpl_depth.json candidates.rescue_label. Two forms: the label alone, and the words of one decade that brings the protection ({god} is the persona). The code joins the label and each decade with a middle dot. The app builds the same words in code (source.also) until batch R8 of B26 reads them from the content file. B26 G2 (9 December 2026): depthResolve.js reads the content file through the loader, so its place has left source.also. No code place is left, so the lock is off and the words can be edited in the md twin.",
-      "proof": "depthResolve.js:261: \"what protects it\" alone, or \"what protects it · {persona} decade {start} to {end}\" for each decade that brings it. Drawn by item() at DepthViews.jsx:492.",
+      "proof": "depthResolve.js:246: \"what protects it\" alone, or \"what protects it · {persona} decade {start} to {end}\" for each decade that brings it. Drawn by item() at DepthViews.jsx:493.",
       "proposed_by": "2P2"
     },
     {
@@ -11268,7 +11268,7 @@
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
       "notes": "Station since 2026-12-08 (B26 S2): TEMPLATED/tpl_depth.json candidates.missing_label. Seven clauses, joined by the code with a middle dot: no {god} (or the Hour Gate clause with no birth hour), the season clause, and one of four decade clauses. The app builds the same words in code (source.also) until batch R8 of B26 reads them from the content file. B26 G2 (9 December 2026): depthResolve.js reads the content file through the loader, so its place has left source.also. No code place is left, so the lock is off and the words can be edited in the md twin.",
-      "proof": "depthResolve.js:276 to 277 join up to three clauses with a middle dot: \"no {persona}\" (or \"not in your three known gates · your Hour Gate could hold it\" with no birth hour), \"your season asks for it too\", and one of four decade clauses (it comes with your decade now, it arrives with your decade, your {persona} decade is lived, no decade of yours brings it).",
+      "proof": "depthResolve.js:262 to 263 join up to three clauses with a middle dot: \"no {persona}\" (or \"not in your three known gates · your Hour Gate could hold it\" with no birth hour), \"your season asks for it too\", and one of four decade clauses (it comes with your decade now, it arrives with your decade, your {persona} decade is lived, no decade of yours brings it).",
       "proposed_by": "2P2"
     },
     {
@@ -11336,7 +11336,7 @@
       "flags": [],
       "flag_note": {},
       "notes": "Joined from the table, never written apart from it.",
-      "proof": "depthResolve.js:293: name = `${season.monthName}${dm}`, for example 八月乙. monthName is the cell.month of SEASON_TABLE (engine/depth/seasonTable.js), one of twelve, and dm one of ten stems. Drawn at DepthViews.jsx:496 before \"· 穷通宝鉴\".",
+      "proof": "depthResolve.js:283: name = `${season.monthName}${dm}`, for example 八月乙. monthName is the cell.month of SEASON_TABLE (engine/depth/seasonTable.js), one of twelve, and dm one of ten stems. Drawn at DepthViews.jsx:497 before \"· 穷通宝鉴\".",
       "proposed_by": "2P2"
     },
     {
@@ -11459,7 +11459,7 @@
       "flags": [],
       "flag_note": {},
       "notes": "A free number. The four chapters have fixed ages (birth to 15, 16 to 34, 35 to 47, from 48).",
-      "proof": "domainsResolve.js readerAge gives the age from the birth year and today. chaptersResolve.js:85 reads startAge and endAge of each decade from chart.luckPillars. DepthViews.jsx:100 prints \"you · age {age}\" on the life line and places the mark by it.",
+      "proof": "domainsResolve.js readerAge gives the age from the birth year and today. chaptersResolve.js:86 reads startAge and endAge of each decade from chart.luckPillars. DepthViews.jsx:100 prints \"you · age {age}\" on the life line and places the mark by it.",
       "proposed_by": "2P2"
     },
     {
@@ -11583,7 +11583,7 @@
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
       "notes": "Station since 2026-12-08 (B26 S2): TEMPLATED/tpl_chapters.json candidates.decade_label. Two forms: the line ({An} the article with a capital), and the line of the decade you are in, which starts with Now. The app builds the same words in code (source.also) until batch R9 of B26 reads them from the content file. B26 G2 (9 December 2026): chaptersResolve.js reads the content file through the loader, so its place has left source.also. No code place is left, so the lock is off and the words can be edited in the md twin.",
-      "proof": "chaptersResolve.js:135: \"{Now · }{A|An} {element} decade · ages {start} to {end} · from {year}\". ChaptersViews.jsx:262 adds \" · {function}\".",
+      "proof": "chaptersResolve.js:139: \"{Now · }{A|An} {element} decade · ages {start} to {end} · from {year}\". ChaptersViews.jsx:262 adds \" · {function}\".",
       "proposed_by": "2P2"
     },
     {
@@ -11683,7 +11683,7 @@
         "SPECIAL_FAMILY": "EVENT_KIND: Computed from a period's branch against the chart."
       },
       "notes": "Slot: the gate name (code.positions.GATES). The six verbs are typed in two tables, one with a capital and one without. B26 S8 (8 December 2026): the words moved into the station file beside the card of EVENT_KIND (owner Q34), read from the code by script, never retyped. The second table holds the word in lower case: a reader of the station takes the word and lowers it. Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/reading/chaptersResolve.js, LAND_VERB. B26 G2 (9 December 2026): chaptersResolve.js reads the content file through the loader, so its place has left source.also. Code places in other files were left then, so the lock stayed until their batches switched them. B26 G3 (9 December 2026): almanacResolve.js reads the verb from the content file and sets its first letter small (landVerb). Life Chapters read its own copy until G2 and G3 were joined. B26 W1 (9 December 2026, the merge of wave 1): with G1, G2 and G3 in one stack no code place is left in source.also, so the lock base went with the last place and the words are editable in the md twin.",
-      "proof": "chaptersResolve.js:34 LAND_VERB has six entries, one a kind of landing. Line 189 builds the label \"{verb} your {gate name}\".",
+      "proof": "chaptersResolve.js:34 LAND_VERB has six entries, one a kind of landing. Line 206 builds the label \"{verb} your {gate name}\".",
       "proposed_by": "2P2"
     },
     {
@@ -11715,7 +11715,7 @@
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
       "notes": "B26 G5 (9 December 2026), the J list: found by the S batches as words the map never counted. Read from the code by script (work/29/G5/scripts/jwords.mjs), never retyped: 1 unit in TEMPLATED/tpl_chapters.json candidates.land_label. chaptersResolve.js reads it from the content file.",
-      "proof": "chaptersResolve.js:203: the landing label \"{verb} your {gate}\" of a year card.",
+      "proof": "chaptersResolve.js:206: the landing label \"{verb} your {gate}\" of a year card.",
       "proposed_by": "G5"
     },
     {
@@ -11747,7 +11747,7 @@
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
       "notes": "Station since 2026-12-08 (B26 S2): TEMPLATED/tpl_chapters.json candidates.brings. Three sentences: the decade you are in brings it, a decade to come brings it from {year}, no decade brings it. The app builds the same words in code (source.also) until batch R9 of B26 reads them from the content file. B26 G2 (9 December 2026): chaptersResolve.js reads the content file through the loader, so its place has left source.also. No code place is left, so the lock is off and the words can be edited in the md twin.",
-      "proof": "chaptersResolve.js:157: one of \"{element} is in the decade you are in now\", \"{element} arrives with your decade from {year}\", \"No decade of yours brings {element}\".",
+      "proof": "chaptersResolve.js:166: one of \"{element} is in the decade you are in now\", \"{element} arrives with your decade from {year}\", \"No decade of yours brings {element}\".",
       "proposed_by": "2P2"
     },
     {
@@ -11782,7 +11782,7 @@
         "AXIS_CHANGED": "DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D)."
       },
       "notes": "The rule stays in code. A reader under sixteen has no Career, Wealth or Love cell.",
-      "proof": "chaptersResolve.js:56 to 59: each part of life gets 2 for the god of the gate's energy, 1 for the god of its ground, 1 for the gate's own part of life. ChaptersViews.jsx:72 to 86 draws 0 to 4 beads a part of life.",
+      "proof": "chaptersResolve.js:62 to 65: each part of life gets 2 for the god of the gate's energy, 1 for the god of its ground, 1 for the gate's own part of life. ChaptersViews.jsx:72 to 86 draws 0 to 4 beads a part of life.",
       "proposed_by": "2P2"
     },
     {
@@ -11879,7 +11879,7 @@
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
       "notes": "B26 G6 S3 (9 December 2026, the check of G6): the number words were typed in code and counted by no variable (G5, CLEANUP: DepthViews.jsx:31 NUMW, the {number} of code.DepthViews.seatHead, and DomainsViews.jsx:25 NUM, the {number} of code.DomainsViews.claim). Read from the code by script (work/30/G6/scripts/g6words.mjs), never retyped: 11 units, each a form (0 to 10), in TEMPLATED/tpl_domains.json candidates.number_words. DepthViews.jsx reads them and the seat head takes the word in lower case. DomainsViews.jsx (drawn on neither site) reads the same words to 7, with the word for 0 in lower case, as its NUM typed it. No code copy is left.",
-      "proof": "DepthViews.jsx:236 and :307 fill {number} of the seat head with the word for the count of seats, in lower case. DomainsViews.jsx:74 fills {number} of the claim with it."
+      "proof": "DepthViews.jsx:236 and :308 fill {number} of the seat head with the word for the count of seats, in lower case. DomainsViews.jsx:74 fills {number} of the claim with it."
     },
     {
       "id": "code.depthResolve.seat_meta",
@@ -11911,7 +11911,7 @@
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
       "notes": "Slots: the chapter name (code.positions.GATES), the ages of the gate (GATE_SPAN, domainsResolve.js:43), a year. B26 S3 (8 December 2026): the words moved into the station, read from the code: 6 units, each a form (from, from_year, plain_view, tense_coming, tense_lived, tense_now). Every code place that still holds them: source.also. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/reading/depthResolve.js (resolveDomainView · blocks[].meta). B26 G2 (9 December 2026): depthResolve.js reads the content file through the loader, so its 3 places have left source.also. No code place is left, so the lock is off and the words can be edited in the md twin.",
-      "proof": "depthResolve.js:350: \"{chapter} · {ages, or from {age} · {year}} · in plain view · {lived|now|coming}\", the parts joined by a middle dot. \"in plain view\" shows for a stem seat only.",
+      "proof": "depthResolve.js:344: \"{chapter} · {ages, or from {age} · {year}} · in plain view · {lived|now|coming}\", the parts joined by a middle dot. \"in plain view\" shows for a stem seat only.",
       "proposed_by": "2P2"
     },
     {
@@ -11943,7 +11943,7 @@
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
       "notes": "Slots: the chapter name, its start age, the domain name. B26 S3 (8 December 2026): the words moved into the station, read from the code: 1 unit. Every code place that still holds them: source.also. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/reading/depthResolve.js (resolveDomainView · gap label). B26 G2 (9 December 2026): depthResolve.js reads the content file through the loader, so its place has left source.also. No code place is left, so the lock is off and the words can be edited in the md twin.",
-      "proof": "depthResolve.js:372: \"{chapter} · {start age} to now · no {domain} seat.\" Drawn in bold before the gap line (DepthViews.jsx:249).",
+      "proof": "depthResolve.js:369: \"{chapter} · {start age} to now · no {domain} seat.\" Drawn in bold before the gap line (DepthViews.jsx:249).",
       "proposed_by": "2P2"
     },
     {
@@ -12078,7 +12078,7 @@
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
       "notes": "Nine interface sentences with one slot, the domain name. They vary with the page's domain only. B26 S3 (8 December 2026): the words moved into the station, read from the code: 11 units, each a form (back, decade_lock, decade_none, door, eyebrow, eyebrow_caps, read, seat_lock, seats_lock, year_lock, year_none). Every code place that still holds them: source.also. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/journey/DepthViews.jsx (DomainPaper). B26 G5 (9 December 2026): the screens of J1 and J2 read these words from the content file (the last code places left source.also), so the lock came off.",
-      "proof": "DepthViews.jsx:268 \"The domains · {domain}\", 240 \"See your {domain} across your Life Chapters\", 258 \"Your {domain} seats, what they have already done and what they bring next, open with Seeker.\", 281 \"Your {domain} decade by decade opens with Advisor.\" and \"No decade in your reading window rules your {domain}.\", 282 \"Your {domain} year by year opens with Advisor.\" and \"No year left in this decade touches your {domain} directly.\". DomainScrolls line 182: \"Read {domain}\". JourneyStage.jsx:1617 \"YOUR DOMAINS · {DOMAIN}\" on the back row.",
+      "proof": "DepthViews.jsx:269 \"The domains · {domain}\", 240 \"See your {domain} across your Life Chapters\", 258 \"Your {domain} seats, what they have already done and what they bring next, open with Seeker.\", 281 \"Your {domain} decade by decade opens with Advisor.\" and \"No decade in your reading window rules your {domain}.\", 282 \"Your {domain} year by year opens with Advisor.\" and \"No year left in this decade touches your {domain} directly.\". DomainScrolls line 182: \"Read {domain}\". JourneyStage.jsx:1617 \"YOUR DOMAINS · {DOMAIN}\" on the back row.",
       "proposed_by": "2P2"
     },
     {
@@ -12204,7 +12204,7 @@
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
       "notes": "Slots: the first and the last year a guest visits. B26 S3 (8 December 2026): the words moved into the station, read from the code: 1 unit. Every code place that still holds them: source.also. The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/journey/DepthViews.jsx (StarsPaper · locks). B26 G5 (9 December 2026): the screens of J1 and J2 read these words from the content file (the last code places left source.also), so the lock came off.",
-      "proof": "DepthViews.jsx:403: \"The guests your years bring, from {first year} to {last year}, open with Advisor.\" Shown to Free and Seeker when a year of the next five brings a guest.",
+      "proof": "DepthViews.jsx:404: \"The guests your years bring, from {first year} to {last year}, open with Advisor.\" Shown to Free and Seeker when a year of the next five brings a guest.",
       "proposed_by": "2P2"
     },
     {
@@ -12235,7 +12235,7 @@
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
       "notes": "B26 G5 (9 December 2026), the J list: found by the S batches as words the map never counted. Read from the code by script (work/29/G5/scripts/jwords.mjs), never retyped: 2 units, each a form, in TEMPLATED/tpl_stars.json candidates.seeker_lock. DepthViews.jsx reads them from the content file.",
-      "proof": "DepthViews.jsx:404 and :457: \"Every guest’s reading, and the guests your decades bring, open with Seeker.\" DepthViews.jsx:367: \"Its full reading opens with Seeker.\"",
+      "proof": "DepthViews.jsx:405 and :458: \"Every guest’s reading, and the guests your decades bring, open with Seeker.\" DepthViews.jsx:368: \"Its full reading opens with Seeker.\"",
       "proposed_by": "G5"
     },
     {
@@ -12392,7 +12392,7 @@
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
       "notes": "Station since 2026-12-08 (B26 S2): TEMPLATED/tpl_depth.json candidates.share. Four phrases by the share of the one or two leading elements: from 0.72, from 0.6, from 0.5, under 0.5. They fill {share} of the strongest line. The app builds the same words in code (source.also) until batch R8 of B26 reads them from the content file. B26 G2 (9 December 2026): depthResolve.js reads the content file through the loader, so its place has left source.also. No code place is left, so the lock is off and the words can be edited in the md twin.",
-      "proof": "depthResolve.js:208: four phrases by the share of the one or two leading elements (under 0.5, from 0.5, from 0.6, from 0.72). Fills the slot {share} of the strongest line.",
+      "proof": "depthResolve.js:205: four phrases by the share of the one or two leading elements (under 0.5, from 0.5, from 0.6, from 0.72). Fills the slot {share} of the strongest line.",
       "proposed_by": "2P2"
     },
     {
@@ -12678,7 +12678,7 @@
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
       "notes": "Slots: two day measure names (code.dayMetrics.labels). Two frames. B26 S4 (8 December 2026): the words moved into the station, read from the code: 2 units, each a form (even, top_low), in TEMPLATED/tpl_almanac.json candidates.condition_head, a key of its own beside units. Every code place that still holds them: source.also. The app still reads the code there until the B26 batch of its screen switches it to the content file, so the words are locked in the station (read-only in the md twin, lock_base). The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/dashboard/almanac/AlmanacDayB1.jsx (the headline of the condition tile and page). B26 G3 (9 December 2026): the Almanac pages read the words from the content file (almanacWords.js). No code copy is left, so the lock is off.",
-      "proof": "AlmanacDayB1.jsx:311 and 371: \"{top.label} runs highest, {low.label} lowest\", or \"Even on every measure\" when the four levels are equal.",
+      "proof": "AlmanacDayB1.jsx:312 and 372: \"{top.label} runs highest, {low.label} lowest\", or \"Even on every measure\" when the four levels are equal.",
       "proposed_by": "2P3",
       "dev_only": "The head of the day page of the design pass (AlmanacDayB1.jsx, through almanacWords.js conditionHead). The live build drops that page."
     },
@@ -12746,8 +12746,8 @@
       "flag_note": {
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
-      "notes": "One sentence frame: {The day's} {ground element} {verb} the {seat element} in your {gate name}, which stands for {gate life}. Slots: the period, two element names (code.archetypeSchema.ELEMENTS), the verb (code.chaptersResolve.LAND_VERB), the gate name and the life of the gate (code.positions.GATES). Drawn by Workings for Advisor only (AlmanacViews.jsx:384). B26 S4 (8 December 2026): the words moved into the station, read from the code: 1 unit, in TEMPLATED/tpl_almanac.json candidates.landing_clause, a key of its own beside units. Every code place that still holds them: source.also. The app still reads the code there until the B26 batch of its screen switches it to the content file, so the words are locked in the station (read-only in the md twin, lock_base). The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/dashboard/almanac/almanacResolve.js (landing · clause (line 86)). B26 G3 (9 December 2026): almanacResolve.js reads the frame from the content file and fills it. No code copy is left, so the lock is off.",
-      "proof": "almanacResolve.js:86: \"{The day's} {ground element} {VERB[kind]} the {seat element} in your {gate name}, which stands for {gate life}.\" VERB (line 32) holds one verb for each of the six landing kinds.",
+      "notes": "One sentence frame: {The day's} {ground element} {verb} the {seat element} in your {gate name}, which stands for {gate life}. Slots: the period, two element names (code.archetypeSchema.ELEMENTS), the verb (code.chaptersResolve.LAND_VERB), the gate name and the life of the gate (code.positions.GATES). Drawn by Workings for Advisor only (AlmanacViews.jsx:389). B26 S4 (8 December 2026): the words moved into the station, read from the code: 1 unit, in TEMPLATED/tpl_almanac.json candidates.landing_clause, a key of its own beside units. Every code place that still holds them: source.also. The app still reads the code there until the B26 batch of its screen switches it to the content file, so the words are locked in the station (read-only in the md twin, lock_base). The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/dashboard/almanac/almanacResolve.js (landing · clause (line 136)). B26 G3 (9 December 2026): almanacResolve.js reads the frame from the content file and fills it. No code copy is left, so the lock is off.",
+      "proof": "almanacResolve.js:136: \"{The day's} {ground element} {VERB[kind]} the {seat element} in your {gate name}, which stands for {gate life}.\" VERB (line 80) holds one verb for each of the six landing kinds.",
       "proposed_by": "2P3"
     },
     {
@@ -12807,7 +12807,7 @@
       "flags": [],
       "flag_note": {},
       "notes": "Slots: element names and function names. Three phrases, one a pole: grow, release, keep. B26 S7 (8 December 2026): the words moved into the station file beside the card of POLE (owner Q34), read from the code by script, never retyped. Forms 1, units 5 (the map counted forms 1, units 3): each spelling the code types is a unit of its own, see units_reason. Members beside the axis: row (members_beside_axis). Every code place that still holds them: source.also. The app still reads the code until its screen batch, and the md twin holds the words locked. The code before the switch: code: components/dashboard/almanac/AlmanacViews.jsx, Workings · the two rows. B26 G3 (9 December 2026): the Almanac pages read the words from the content file (almanacWords.js). No code copy is left, so the lock is off.",
-      "proof": "AlmanacViews.jsx:379 and 380: \"{El}\" or \"{El}, over {El}\", \"{Fn} · you grow it\", \"you release it\" or \"you hold it even\", and \"{El} underneath\" with its function.",
+      "proof": "AlmanacViews.jsx:384 and 385: \"{El}\" or \"{El}, over {El}\", \"{Fn} · you grow it\", \"you release it\" or \"you hold it even\", and \"{El} underneath\" with its function.",
       "proposed_by": "2P3",
       "units_reason": "5: one phrase a pole (3), and the two heads of the row, which no pole keys (row.over when the ground matches, row.under for the ground row).",
       "members_beside_axis": {
@@ -12844,7 +12844,7 @@
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
       "notes": "Slots: names of parts of life (code.positions.DOMAIN_TAXONOMY). The census matched one row of it to tpl_year · title.domain, which is wrong (QA2 note 1). The frame Also touched and Quiet is typed in three files. B26 S4 (8 December 2026): the words moved into the station, read from the code: 3 units, each a form (all_quiet, also, quiet), in TEMPLATED/tpl_almanac.json candidates.also_touched, a key of its own beside units. Every code place that still holds them: source.also. The app still reads the code there until the B26 batch of its screen switches it to the content file, so the words are locked in the station (read-only in the md twin, lock_base). The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/dashboard/almanac/AlmanacViews.jsx (TopAreas · p.al-also), and components/dashboard/almanac/AlmanacMonthB1.jsx:141, components/dashboard/almanac/AlmanacYearB2.jsx:315. B26 G3 (9 December 2026): the Almanac pages read the words from the content file (almanacWords.js). No code copy is left, so the lock is off. B26 G3 (9 December 2026), the J list: the three words for the period that fill {when} (today, this month, this year), read from WHO in AlmanacViews.jsx by script, are in the station under candidates.also_touched.when. The pages read them from the content file.",
-      "proof": "AlmanacViews.jsx:348: \"Also touched: {names}. \" and \"Quiet: {names}.\". Line 339: \"All eight parts of your life are quiet {today}.\" AlmanacMonthB1.jsx:141 holds the same two frames for the month (p.amb-rest).",
+      "proof": "AlmanacViews.jsx:353: \"Also touched: {names}. \" and \"Quiet: {names}.\". Line 344: \"All eight parts of your life are quiet {today}.\" AlmanacMonthB1.jsx:141 holds the same two frames for the month (p.amb-rest).",
       "proposed_by": "2P3"
     },
     {
@@ -12907,8 +12907,8 @@
       "flag_note": {
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
-      "notes": "Slots: element names of the stems the birth season asks for first. B26 S4 (8 December 2026): the words moved into the station, read from the code: 3 units, each a form (brings, none, trace), in TEMPLATED/tpl_almanac.json candidates.season_month, a key of its own beside units. Every code place that still holds them: source.also. The app still reads the code there until the B26 batch of its screen switches it to the content file, so the words are locked in the station (read-only in the md twin, lock_base). The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/dashboard/almanac/AlmanacViews.jsx (Workings · the season card). R3 mend (8 December 2026): AlmanacViews.jsx:483 added to source.also, the same line on the older month page. B26 G3 (9 December 2026): the Almanac pages read the words from the content file (almanacWords.js). No code copy is left, so the lock is off.",
-      "proof": "AlmanacViews.jsx:388: \"{El} and {El}. This month brings it.\", \"This month holds a trace.\" or \"This month brings none.\". The states come from seasonSlots, almanacResolve.js:126.",
+      "notes": "Slots: element names of the stems the birth season asks for first. B26 S4 (8 December 2026): the words moved into the station, read from the code: 3 units, each a form (brings, none, trace), in TEMPLATED/tpl_almanac.json candidates.season_month, a key of its own beside units. Every code place that still holds them: source.also. The app still reads the code there until the B26 batch of its screen switches it to the content file, so the words are locked in the station (read-only in the md twin, lock_base). The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/dashboard/almanac/AlmanacViews.jsx (Workings · the season card). R3 mend (8 December 2026): AlmanacViews.jsx:485 added to source.also, the same line on the older month page. B26 G3 (9 December 2026): the Almanac pages read the words from the content file (almanacWords.js). No code copy is left, so the lock is off.",
+      "proof": "AlmanacViews.jsx:393: \"{El} and {El}. This month brings it.\", \"This month holds a trace.\" or \"This month brings none.\". The states come from seasonSlots, almanacResolve.js:176.",
       "proposed_by": "2P3"
     },
     {
@@ -12939,7 +12939,7 @@
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
       "notes": "One line, shown on a Void day only. The station holds the Void lead line as tpl_almanac · TEMPLATED · land (land.void). This second line is written in JSX. B26 S4 (8 December 2026): the words moved into the station, read from the code: 1 unit, in TEMPLATED/tpl_almanac.json candidates.void_line, a key of its own beside units. Every code place that still holds them: source.also. The app still reads the code there until the B26 batch of its screen switches it to the content file, so the words are locked in the station (read-only in the md twin, lock_base). The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/dashboard/almanac/AlmanacDayB1.jsx (voidRow). B26 G3 (9 December 2026): the Almanac pages read the words from the content file (almanacWords.js). No code copy is left, so the lock is off.",
-      "proof": "AlmanacDayB1.jsx:251: \"A Void day: what starts today arrives late or light.\" It is drawn when m.isVoid (the day's branch is the reader's 空亡), with the sign-void icon.",
+      "proof": "AlmanacDayB1.jsx:252: \"A Void day: what starts today arrives late or light.\" It is drawn when m.isVoid (the day's branch is the reader's 空亡), with the sign-void icon.",
       "proposed_by": "2P3"
     },
     {
@@ -12972,7 +12972,7 @@
       "flags": [],
       "flag_note": {},
       "notes": "One mark a gate. A chart with no hour has three gates.",
-      "proof": "readPeriod (engine/almanac/index.js:185 to 205) reads the bonds between the period's branch and the branch of each gate. LandMap (AlmanacViews.jsx:127) draws a line to each gate that is hit, with the sign of the kind, and lights the gate.",
+      "proof": "readPeriod (engine/almanac/index.js:185 to 205) reads the bonds between the period's branch and the branch of each gate. LandMap (AlmanacViews.jsx:134) draws a line to each gate that is hit, with the sign of the kind, and lights the gate.",
       "proposed_by": "2P3"
     },
     {
@@ -13004,7 +13004,7 @@
       "flags": [],
       "flag_note": {},
       "notes": "One mark an element.",
-      "proof": "energyMix (engine/almanac/index.js:131) gives half to the stem's element and half to the hidden stems of the branch. almanacResolve.js:132 turns it into add, and ChartToday (AlmanacViews.jsx:105) draws a plus where add is above zero.",
+      "proof": "energyMix (engine/almanac/index.js:131) gives half to the stem's element and half to the hidden stems of the branch. almanacResolve.js:182 turns it into add, and ChartToday (AlmanacViews.jsx:110) draws a plus where add is above zero.",
       "proposed_by": "2P3"
     },
     {
@@ -13035,7 +13035,7 @@
       "flags": [],
       "flag_note": {},
       "notes": "One to a few slots a chart. Advisor only, on the month.",
-      "proof": "seasonSlots (almanacResolve.js:126) takes the primary asks of the season (seasonOf, engine/depth) and marks each met when the month's stem is that stem, trace when a hidden stem of its branch is, none otherwise. Workings draws one washed slot a stem (AlmanacViews.jsx:387).",
+      "proof": "seasonSlots (almanacResolve.js:176) takes the primary asks of the season (seasonOf, engine/depth) and marks each met when the month's stem is that stem, trace when a hidden stem of its branch is, none otherwise. Workings draws one washed slot a stem (AlmanacViews.jsx:392).",
       "proposed_by": "2P3"
     },
     {
@@ -13444,7 +13444,7 @@
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
       "notes": "Three patterns. Slots: the element name of next year, the gate name (code.positions.GATES), an age. B26 S4 (8 December 2026): the words moved into the station, read from the code: 3 units, each a form (decade, gate, year), in TEMPLATED/tpl_almanac.json candidates.ahead, a key of its own beside units. Every code place that still holds them: source.also. The app still reads the code there until the B26 batch of its screen switches it to the content file, so the words are locked in the station (read-only in the md twin, lock_base). The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/dashboard/almanac/almanacResolve.js (resolveAlmanac: ahead). B26 G3 (9 December 2026): almanacResolve.js reads the three frames from the content file and fills them. No code copy is left, so the lock is off. B26 G3 (9 December 2026), the J list: the two articles that fill {A} (A, An), read from almanacResolve.js by script, are in the station under candidates.ahead.article. The resolver reads them from the content file.",
-      "proof": "almanacResolve.js:187 `A {el} year begins`, :189 `Your {Gate} opens, at {age}`, :190 `A new decade, at {age}`. AlmanacYearB2.jsx:268 prints up to three rows.",
+      "proof": "almanacResolve.js:241 `A {el} year begins`, :243 `Your {Gate} opens, at {age}`, :244 `A new decade, at {age}`. AlmanacYearB2.jsx:268 prints up to three rows.",
       "proposed_by": "2P4"
     },
     {
@@ -13476,7 +13476,7 @@
       "flag_note": {
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
-      "notes": "One pattern. Slot: the year name (derived.year_name). Ruling 25 names it as data. B26 S3 (8 December 2026): the year voice gate refused this line (build-year-content.mjs --gate: unknown family \"lock\", slot {year} not allowed), so it does not go into tpl_year. By the fallback of work/21/PLAN.md S3 it goes to tpl_almanac in batch S4. B26 S4 (8 December 2026): the words moved into the station, read from the code: 1 unit, in TEMPLATED/tpl_almanac.json candidates.lock_whole_year, a key of its own beside units. Every code place that still holds them: source.also. The app still reads the code there until the B26 batch of its screen switches it to the content file, so the words are locked in the station (read-only in the md twin, lock_base). The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/dashboard/almanac/AlmanacYearB2.jsx (line 140). R3 mend (8 December 2026): AlmanacViews.jsx:557 added to source.also, the same sentence in AlmanacYearB1. B26 G3 (9 December 2026): the Almanac pages read the words from the content file (almanacWords.js). No code copy is left, so the lock is off.",
+      "notes": "One pattern. Slot: the year name (derived.year_name). Ruling 25 names it as data. B26 S3 (8 December 2026): the year voice gate refused this line (build-year-content.mjs --gate: unknown family \"lock\", slot {year} not allowed), so it does not go into tpl_year. By the fallback of work/21/PLAN.md S3 it goes to tpl_almanac in batch S4. B26 S4 (8 December 2026): the words moved into the station, read from the code: 1 unit, in TEMPLATED/tpl_almanac.json candidates.lock_whole_year, a key of its own beside units. Every code place that still holds them: source.also. The app still reads the code there until the B26 batch of its screen switches it to the content file, so the words are locked in the station (read-only in the md twin, lock_base). The fill-ins: the $provenance row of the key in the station file. The code before the switch: components/dashboard/almanac/AlmanacYearB2.jsx (line 140). R3 mend (8 December 2026): AlmanacViews.jsx:559 added to source.also, the same sentence in AlmanacYearB1. B26 G3 (9 December 2026): the Almanac pages read the words from the content file (almanacWords.js). No code copy is left, so the lock is off.",
       "proof": "AlmanacYearB2.jsx:140: `The whole of the {year name}, with its turning points and its two signs, opens with Advisor.` Shown to a Seeker on the year after, which Seeker reads as a portrait only (yearResolve.js:102).",
       "proposed_by": "2P4",
       "dev_only": "The Advisor lock of the year page of the design pass (AlmanacYearB2.jsx, through almanacWords.js lockWholeYear). The live build drops that page."

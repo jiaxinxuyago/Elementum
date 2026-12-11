@@ -43,7 +43,7 @@
       "shown": "Measure: its line (Drive) - tpl_almanac · ENERGY · day - FAMILY·ENERGY_STATE × 17",
       "type": "text.reading",
       "from": "free",
-      "when": "today: the day's energy line past its first sentence (pastFirst, AlmanacDayB1.jsx:193)",
+      "when": "today: the day's energy line past its first sentence (pastFirst, AlmanacDayB1.jsx:194)",
       "flags": [
         "NEW_AXIS",
         "SPECIAL_FAMILY"

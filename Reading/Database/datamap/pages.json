@@ -11407,7 +11407,7 @@
           "sel": "div.paper.dpp-page.dpp-open > div.dpp-arthead > div.dpp-arttitle > h2.paper-h",
           "flags": [],
           "flag_note": {},
-          "note": "The headline \"A {name} structure\" and the Chinese name under it: B.title and B.zh from STRUCTURE_NAME (chartDepth.js:35), depthResolve.js:325 to 327. Free and Seeker read the name. The reading under it is Advisor."
+          "note": "The headline \"A {name} structure\" and the Chinese name under it: B.title and B.zh from STRUCTURE_NAME (chartDepth.js:35), depthResolve.js:318 to 320. Free and Seeker read the name. The reading under it is Advisor."
         },
         {
           "field": "Structure reading",
@@ -11430,7 +11430,7 @@
           "sel": "div.jstage > div.dpp.dpp-blueprint > div.paper.dpp-page.dpp-open > p.paper-p",
           "flags": [],
           "flag_note": {},
-          "note": "B.structure.reading, the unit \"STRUCTURE {id} · reading\" (depthResolve.js:232). DepthViews.jsx:481 draws it for Advisor only."
+          "note": "B.structure.reading, the unit \"STRUCTURE {id} · reading\" (depthResolve.js:220). DepthViews.jsx:482 draws it for Advisor only."
         }
       ],
       "fixed": {
@@ -11646,7 +11646,7 @@
           "sel": "div.paper.dpp-page > div.fit-b > div.dpp-item > span.dpp-meta",
           "flags": [],
           "flag_note": {},
-          "note": "\"{English name} · {Chinese name}\" of each pairing of gods the chart holds (tp.en and tp.zh of TG_PATTERNS, depthResolve.js:309). ×0 to several."
+          "note": "\"{English name} · {Chinese name}\" of each pairing of gods the chart holds (tp.en and tp.zh of TG_PATTERNS, depthResolve.js:301). ×0 to several."
         },
         {
           "field": "Bond: label",
@@ -11681,7 +11681,7 @@
           "sel": "div.paper.dpp-page > div.fit-b > div.dpp-item > span.dpp-meta",
           "flags": [],
           "flag_note": {},
-          "note": "One label a bond: the two gates, the verb and the classical spelling of the pair (depthResolve.js:318 to 319)."
+          "note": "One label a bond: the two gates, the verb and the classical spelling of the pair (depthResolve.js:310 to 311)."
         },
         {
           "field": "Pairing: line",
@@ -11701,7 +11701,7 @@
           "sel": "div.paper.dpp-page > div.fit-b > div.dpp-item > p.paper-p",
           "flags": [],
           "flag_note": {},
-          "note": "The unit \"TG_PATTERN {key} · blueprint_line\" (depthResolve.js:309). A pairing shows only when its classical condition holds (pairingHolds)."
+          "note": "The unit \"TG_PATTERN {key} · blueprint_line\" (depthResolve.js:300). A pairing shows only when its classical condition holds (pairingHolds)."
         },
         {
           "field": "Bond: line",
@@ -11727,7 +11727,7 @@
           "flag_note": {
             "SPECIAL_FAMILY": "BOND_GATE_SET: One of its parts is computed (GATE_SET)."
           },
-          "note": "The unit \"bond.{kind}.{gates}\", in its lived, coming or past form by the reader's age (depthResolve.js:313 to 321). One line a pair of gates, the strongest bond first."
+          "note": "The unit \"bond.{kind}.{gates}\", in its lived, coming or past form by the reader's age (depthResolve.js:307 to 314). One line a pair of gates, the strongest bond first."
         },
         {
           "field": "No hard bond line",
@@ -11747,7 +11747,7 @@
           "sel": "div.dpp.dpp-blueprint > div.paper.dpp-page > div.fit-b > p.paper-p.dpp-note",
           "flags": [],
           "flag_note": {},
-          "note": "The unit bond.none_hard, drawn when no clash, punishment or harm sits between the gates (depthResolve.js:324)."
+          "note": "The unit bond.none_hard, drawn when no clash, punishment or harm sits between the gates (depthResolve.js:317)."
         }
       ],
       "fixed": {
@@ -11957,7 +11957,7 @@
           "sel": "div.dpp.dpp-blueprint > div.paper.dpp-page > div.fit-b > p.paper-p",
           "flags": [],
           "flag_note": {},
-          "note": "The lead \"Strongest.\" is a label. The line is the unit strongest.one or strongest.two (depthResolve.js:267 to 269), filled with the element names, a share in words (nearly half to three quarters) and what each element is to the reader (FAMILY_NOUN, depthResolve.js:60)."
+          "note": "The lead \"Strongest.\" is a label. The line is the unit strongest.one or strongest.two (depthResolve.js:252 to 254), filled with the element names, a share in words (nearly half to three quarters) and what each element is to the reader (FAMILY_NOUN, depthResolve.js:48)."
         },
         {
           "field": "Missing god: label",
@@ -11985,7 +11985,7 @@
           "sel": "div.paper.dpp-page > div.fit-b > div.dpp-item > span.dpp-meta",
           "flags": [],
           "flag_note": {},
-          "note": "One label for each god the chart holds no seat of (depthResolve.js:276 to 277). ×0 to several."
+          "note": "One label for each god the chart holds no seat of (depthResolve.js:262 to 263). ×0 to several."
         },
         {
           "field": "Missing god: line",
@@ -12005,7 +12005,7 @@
           "sel": "div.paper.dpp-page > div.fit-b > div.dpp-item > p.paper-p",
           "flags": [],
           "flag_note": {},
-          "note": "The unit \"GOD {god} · missing\" (depthResolve.js:280), under its label."
+          "note": "The unit \"GOD {god} · missing\" (depthResolve.js:266), under its label."
         }
       ],
       "fixed": {
@@ -12182,7 +12182,7 @@
           "sel": "div.paper.dpp-page > div.fit-b > div.dpp-item > span.dpp-meta",
           "flags": [],
           "flag_note": {},
-          "note": "\"{lunar month}{Day Master stem} · 穷通宝鉴\", for example 八月乙 (DepthViews.jsx:496). The second half is a label."
+          "note": "\"{lunar month}{Day Master stem} · 穷通宝鉴\", for example 八月乙 (DepthViews.jsx:497). The second half is a label."
         },
         {
           "field": "Season need: label",
@@ -12224,7 +12224,7 @@
           "flag_note": {
             "SPECIAL_FAMILY": "SHOWN: A computed state."
           },
-          "note": "One label for each stem the season asks for that the chart holds (depthResolve.js:290). ×0 to 5."
+          "note": "One label for each stem the season asks for that the chart holds (depthResolve.js:279). ×0 to 5."
         },
         {
           "field": "Season figure: rank and state under each seal",
@@ -12270,7 +12270,7 @@
           "sel": "div.paper.dpp-page > div.fit-b > div.dpp-item > p.paper-p",
           "flags": [],
           "flag_note": {},
-          "note": "The unit \"SEASON {stem}.{month branch} · reading\" (depthResolve.js:282). All 120 cells are written and reached."
+          "note": "The unit \"SEASON {stem}.{month branch} · reading\" (depthResolve.js:269). All 120 cells are written and reached."
         },
         {
           "field": "Season and structure bridge line",
@@ -12298,7 +12298,7 @@
           "sel": "div.paper.dpp-page > div.fit-b > div.dpp-item > p.paper-p",
           "flags": [],
           "flag_note": {},
-          "note": "Drawn only when the season warns against the god the structure is built on (depthResolve.js:285 to 286). One unit, bridge.season_structure, with the slot {element}."
+          "note": "Drawn only when the season warns against the god the structure is built on (depthResolve.js:274 to 275). One unit, bridge.season_structure, with the slot {element}."
         },
         {
           "field": "Season need: line",
@@ -12324,7 +12324,7 @@
           "flag_note": {
             "SPECIAL_FAMILY": "GOD_SHOWN: One of its parts is a computed state (SHOWN)."
           },
-          "note": "The unit \"GOD {god} · season_need.{shown|rooted|hidden}\" (depthResolve.js:291)."
+          "note": "The unit \"GOD {god} · season_need.{shown|rooted|hidden}\" (depthResolve.js:280)."
         },
         {
           "field": "Grow and Release: ink dots",
@@ -12537,7 +12537,7 @@
           "sel": "div.paper.dpp-page > div.fit-b > div.dpp-item > span.dpp-meta",
           "flags": [],
           "flag_note": {},
-          "note": "\"the {persona}\", with \", twice\" or \", three times\" when the god shows on more than one stem (depthResolve.js:298). One label a god."
+          "note": "\"the {persona}\", with \", twice\" or \", three times\" when the god shows on more than one stem (depthResolve.js:288). One label a god."
         },
         {
           "field": "Seen: line",
@@ -12557,7 +12557,7 @@
           "sel": "div.paper.dpp-page > div.fit-b > div.dpp-item > p.paper-p",
           "flags": [],
           "flag_note": {},
-          "note": "The unit \"GOD {god} · seen.plain\" (depthResolve.js:298). One line a god."
+          "note": "The unit \"GOD {god} · seen.plain\" (depthResolve.js:288). One line a god."
         }
       ],
       "fixed": {
@@ -12787,7 +12787,7 @@
           "flag_note": {
             "SPECIAL_FAMILY": "STRUCTURE_RULE: A computed outcome of the structure rule."
           },
-          "note": "s.rule: the unit \"structure_rule.{how}\" filled with {element}, {count}, {god} and {holder} (depthResolve.js:328). how is one of nine rules that can name a structure."
+          "note": "s.rule: the unit \"structure_rule.{how}\" filled with {element}, {count}, {god} and {holder} (depthResolve.js:321). how is one of nine rules that can name a structure."
         },
         {
           "field": "Structure state",
@@ -12828,7 +12828,7 @@
           "flag_note": {
             "SPECIAL_FAMILY": "STRUCTURE_STATE: Keyed by a computed outcome of the structure rules."
           },
-          "note": "One paragraph: the status word in bold, then the state note keyed by structure, status, breaker and the path that formed it (depthResolve.js:239 to 254, DepthViews.jsx:504)."
+          "note": "One paragraph: the status word in bold, then the state note keyed by structure, status, breaker and the path that formed it (depthResolve.js:222 to 231, DepthViews.jsx:505)."
         },
         {
           "field": "What protects it",
@@ -12871,7 +12871,7 @@
           "sel": "div.dpp-blueprint div.fit-b > div.dpp-item",
           "flags": [],
           "flag_note": {},
-          "note": "Drawn only for a strained or broken structure that something protects (s.rescue, depthResolve.js:260 to 263, DepthViews.jsx:505). No walked chart had one. The engine run drew all 12 units (work/2/base/counts.md, section 4). The label names each decade that brings the protection."
+          "note": "Drawn only for a strained or broken structure that something protects (s.rescue, depthResolve.js:239 to 248, DepthViews.jsx:506). No walked chart had one. The engine run drew all 12 units (work/2/base/counts.md, section 4). The label names each decade that brings the protection."
         }
       ],
       "fixed": {
@@ -13048,7 +13048,7 @@
           "sel": "div.paper.dpp-page > div.fit-b > div.dpp-item > span.dpp-meta",
           "flags": [],
           "flag_note": {},
-          "note": "\"the {persona}\" for each god held inside a branch (depthResolve.js:299). One label a god."
+          "note": "\"the {persona}\" for each god held inside a branch (depthResolve.js:289). One label a god."
         },
         {
           "field": "Unseen: line",
@@ -13068,7 +13068,7 @@
           "sel": "div.paper.dpp-page > div.fit-b > div.dpp-item > p.paper-p",
           "flags": [],
           "flag_note": {},
-          "note": "The unit \"GOD {god} · seen.inside\" (depthResolve.js:299). One line a god."
+          "note": "The unit \"GOD {god} · seen.inside\" (depthResolve.js:289). One line a god."
         },
         {
           "field": "Seen and unseen closing line",
@@ -13088,7 +13088,7 @@
           "sel": "div.dpp.dpp-blueprint > div.paper.dpp-page > div.fit-b > p.paper-p",
           "flags": [],
           "flag_note": {},
-          "note": "The unit seen.close, once, after the last inside line (depthResolve.js:300)."
+          "note": "The unit seen.close, once, after the last inside line (depthResolve.js:290)."
         }
       ],
       "fixed": {
@@ -13240,7 +13240,7 @@
           "sel": "div.dpp.dpp-chapters > div.paper.dpp-page.lc-pg > div.fit-b > p.elpos-domread.dp-text",
           "flags": [],
           "flag_note": {},
-          "note": "c.energyU: the unit \"ENERGY {function} · chapter.{gate}.{grow|release}.{lived|now|coming}\" with {el} filled (chaptersResolve.js:148). A coming chapter shows it only after \"Show every chapter in full\"."
+          "note": "c.energyU: the unit \"ENERGY {function} · chapter.{gate}.{grow|release}.{lived|now|coming}\" with {el} filled (chaptersResolve.js:155). A coming chapter shows it only after \"Show every chapter in full\"."
         },
         {
           "field": "Chapter ground line",
@@ -13276,7 +13276,7 @@
           "flag_note": {
             "SPECIAL_FAMILY": "GROUND_DIRECTION: One of its parts is computed (GROUND)."
           },
-          "note": "c.groundU: the unit \"ground.{relation}.{grow|release}\", with its lived form for a lived chapter and its b line on a second use (chaptersResolve.js:46, 149, 163 to 165). The Almanac's ground line is the fallback and is not reached, since every chapter key is written."
+          "note": "c.groundU: the unit \"ground.{relation}.{grow|release}\", with its lived form for a lived chapter and its b line on a second use (chaptersResolve.js:52, 156, 173 to 178). The Almanac's ground line is the fallback and is not reached, since every chapter key is written."
         },
         {
           "field": "Where it lands board: part-of-life marks",
@@ -13395,7 +13395,7 @@
           "sel": "div.paper.dpp-page.lc-pg > div.fit-b > div.lc-line > p.elpos-domread.dp-text",
           "flags": [],
           "flag_note": {},
-          "note": "c.lines: two or three lines, the gate's own part of life first, then the weightiest. The unit \"ENERGY {function} · chapter_domain.{domain}.{grow|release}\" (chaptersResolve.js:109 to 115). Not shown for a lived chapter."
+          "note": "c.lines: two or three lines, the gate's own part of life first, then the weightiest. The unit \"ENERGY {function} · chapter_domain.{domain}.{grow|release}\" (chaptersResolve.js:113 to 119). Not shown for a lived chapter."
         },
         {
           "field": "Part-of-life line: mark",
@@ -13437,7 +13437,7 @@
           "sel": "div.paper.dpp-page.lc-pg > div.fit-b > div.lc-lived > span.lc-yc.s#",
           "flags": [],
           "flag_note": {},
-          "note": "The years of the current decade already lived, as chips (L.lived, chaptersResolve.js:193)."
+          "note": "The years of the current decade already lived, as chips (L.lived, chaptersResolve.js:212)."
         },
         {
           "field": "Years of this decade: ink dot",
@@ -13624,7 +13624,7 @@
           "sel": "div.paper.dpp-page.lc-pg > div.fit-b > div.dp-dec.lc-dec > p.elpos-domread.dp-text",
           "flags": [],
           "flag_note": {},
-          "note": "The unit \"ENERGY {function} · decade.{grow|release}.{form}\": lived, now, coming, early, late or teen, in a or b (chaptersResolve.js:118 to 136). Shown for the decade the reader is in and the next one, and for every decade after \"Show every chapter in full\"."
+          "note": "The unit \"ENERGY {function} · decade.{grow|release}.{form}\": lived, now, coming, early, late or teen, in a or b (chaptersResolve.js:122 to 140). Shown for the decade the reader is in and the next one, and for every decade after \"Show every chapter in full\"."
         },
         {
           "field": "Lock line of the years",
@@ -13779,7 +13779,7 @@
           "sel": "div.paper.dpp-page.lc-pg > div.fit-b > div.dp-chh > span.dp-cn",
           "flags": [],
           "flag_note": {},
-          "note": "\"The Early Chapter\" and the like: c.name from CHAPTER (chaptersResolve.js:26 and 105). One of four."
+          "note": "\"The Early Chapter\" and the like: c.name from CHAPTER (chaptersResolve.js:26 and 106). One of four."
         },
         {
           "field": "Chapter age span and status",
@@ -13836,7 +13836,7 @@
           "sel": "div.fit-b > div.lc-ehead > div.lc-eh > span.lc-en",
           "flags": [],
           "flag_note": {},
-          "note": "\"{element}\" or \"{element} over {element}\": the element of the gate's stem, over the element of its branch (readEnergy, chaptersResolve.js:52 to 67, ChaptersViews.jsx:233). The Home Chapter has no stem of its own and shows one name."
+          "note": "\"{element}\" or \"{element} over {element}\": the element of the gate's stem, over the element of its branch (readEnergy, chaptersResolve.js:58 to 73, ChaptersViews.jsx:233). The Home Chapter has no stem of its own and shows one name."
         },
         {
           "field": "Chapter energy: ink dot",
@@ -13945,7 +13945,7 @@
           "sel": "div.lc-ehead > span.lc-ink.lc-ink-l > span.lc-dir.grow > svg",
           "flags": [],
           "flag_note": {},
-          "note": "ar-up when the chart grows this element, ar-down when it releases it (ChaptersViews.jsx:40). A rare even energy reads with grow (chaptersResolve.js:55)."
+          "note": "ar-up when the chart grows this element, ar-down when it releases it (ChaptersViews.jsx:40). A rare even energy reads with grow (chaptersResolve.js:61)."
         },
         {
           "field": "Chapter lift: arrows and word",
@@ -14039,7 +14039,7 @@
           "sel": "div.dpp.dpp-chapters > div.paper.dpp-page.lc-pg > div.fit-b > p.elpos-domread.dp-text",
           "flags": [],
           "flag_note": {},
-          "note": "c.energyU: the unit \"ENERGY {function} · chapter.{gate}.{grow|release}.{lived|now|coming}\" with {el} filled (chaptersResolve.js:148). A coming chapter shows it only after \"Show every chapter in full\"."
+          "note": "c.energyU: the unit \"ENERGY {function} · chapter.{gate}.{grow|release}.{lived|now|coming}\" with {el} filled (chaptersResolve.js:155). A coming chapter shows it only after \"Show every chapter in full\"."
         },
         {
           "field": "Chapter ground line",
@@ -14075,7 +14075,7 @@
           "flag_note": {
             "SPECIAL_FAMILY": "GROUND_DIRECTION: One of its parts is computed (GROUND)."
           },
-          "note": "c.groundU: the unit \"ground.{relation}.{grow|release}\", with its lived form for a lived chapter and its b line on a second use (chaptersResolve.js:46, 149, 163 to 165). The Almanac's ground line is the fallback and is not reached, since every chapter key is written."
+          "note": "c.groundU: the unit \"ground.{relation}.{grow|release}\", with its lived form for a lived chapter and its b line on a second use (chaptersResolve.js:52, 156, 173 to 178). The Almanac's ground line is the fallback and is not reached, since every chapter key is written."
         },
         {
           "field": "Decade line",
@@ -14105,7 +14105,7 @@
           "sel": "div.paper.dpp-page.lc-pg > div.fit-b > div.dp-dec.lc-dec > p.elpos-domread.dp-text",
           "flags": [],
           "flag_note": {},
-          "note": "The unit \"ENERGY {function} · decade.{grow|release}.{form}\": lived, now, coming, early, late or teen, in a or b (chaptersResolve.js:118 to 136). Shown for the decade the reader is in and the next one, and for every decade after \"Show every chapter in full\"."
+          "note": "The unit \"ENERGY {function} · decade.{grow|release}.{form}\": lived, now, coming, early, late or teen, in a or b (chaptersResolve.js:122 to 140). Shown for the decade the reader is in and the next one, and for every decade after \"Show every chapter in full\"."
         },
         {
           "field": "Decade label",
@@ -14665,7 +14665,7 @@
           "sel": "div.dpp.dpp-chapters > div.paper.dpp-page.lc-pg > div.fit-b > p.elpos-domread.dp-text",
           "flags": [],
           "flag_note": {},
-          "note": "c.energyU: the unit \"ENERGY {function} · chapter.{gate}.{grow|release}.{lived|now|coming}\" with {el} filled (chaptersResolve.js:148). A coming chapter shows it only after \"Show every chapter in full\"."
+          "note": "c.energyU: the unit \"ENERGY {function} · chapter.{gate}.{grow|release}.{lived|now|coming}\" with {el} filled (chaptersResolve.js:155). A coming chapter shows it only after \"Show every chapter in full\"."
         },
         {
           "field": "Working with it line",
@@ -14695,7 +14695,7 @@
           "sel": "div.dpp.dpp-chapters > div.paper.dpp-page.lc-pg > div.fit-b > p.elpos-domread.dp-text",
           "flags": [],
           "flag_note": {},
-          "note": "c.manual, for the chapter the reader is in: the unit \"ENERGY {function} · chapter_manual.{grow|release}\" (chaptersResolve.js:155)."
+          "note": "c.manual, for the chapter the reader is in: the unit \"ENERGY {function} · chapter_manual.{grow|release}\" (chaptersResolve.js:163)."
         },
         {
           "field": "Part-of-life line of the chapter",
@@ -14725,7 +14725,7 @@
           "sel": "div.paper.dpp-page.lc-pg > div.fit-b > div.lc-line > p.elpos-domread.dp-text",
           "flags": [],
           "flag_note": {},
-          "note": "c.lines: two or three lines, the gate's own part of life first, then the weightiest. The unit \"ENERGY {function} · chapter_domain.{domain}.{grow|release}\" (chaptersResolve.js:109 to 115). Not shown for a lived chapter."
+          "note": "c.lines: two or three lines, the gate's own part of life first, then the weightiest. The unit \"ENERGY {function} · chapter_domain.{domain}.{grow|release}\" (chaptersResolve.js:113 to 119). Not shown for a lived chapter."
         },
         {
           "field": "Part-of-life line: mark",
@@ -14767,7 +14767,7 @@
           "sel": "div.paper.dpp-page.lc-pg > div.fit-b > div.lc-lived > span.lc-yc.s#",
           "flags": [],
           "flag_note": {},
-          "note": "The years of the current decade already lived, as chips (L.lived, chaptersResolve.js:193)."
+          "note": "The years of the current decade already lived, as chips (L.lived, chaptersResolve.js:212)."
         },
         {
           "field": "Years of this decade: ink dot",
@@ -14896,7 +14896,7 @@
             "NEW_AXIS": "FAMILY_ENERGY_STATE × 17 (to_write).",
             "SPECIAL_FAMILY": "FAMILY_ENERGY_STATE: Keyed by a computed state of a period (ENERGY_STATE)."
           },
-          "note": "The unit \"ENERGY {function} · year.{state}\", the b line for the second year of a pair of one element (chaptersResolve.js:175 and 188)."
+          "note": "The unit \"ENERGY {function} · year.{state}\", the b line for the second year of a pair of one element (chaptersResolve.js:188 and 205)."
         },
         {
           "field": "Year card: landing line",
@@ -14925,7 +14925,7 @@
           "flag_note": {
             "SPECIAL_FAMILY": "EVENT_KIND_GATE: Computed from a period against the chart."
           },
-          "note": "The unit \"land.year.{kind}.{gate}\", with early, late and b forms (chaptersResolve.js:178 to 184). The strongest bond of the year only."
+          "note": "The unit \"land.year.{kind}.{gate}\", with early, late and b forms (chaptersResolve.js:195 to 206). The strongest bond of the year only."
         },
         {
           "field": "Year card: landing label",
@@ -14970,7 +14970,7 @@
           "flag_note": {
             "SPECIAL_FAMILY": "EVENT_KIND: Computed from a period's branch against the chart."
           },
-          "note": "\"{verb} your {gate}\", for a year whose branch meets one of the reader's gates (chaptersResolve.js:189)."
+          "note": "\"{verb} your {gate}\", for a year whose branch meets one of the reader's gates (chaptersResolve.js:206)."
         },
         {
           "field": "Seek: element and function",
@@ -15007,7 +15007,7 @@
           "sel": "div.paper.dpp-page.lc-pg > div.fit-b > div.lc-seek > span.lc-seekel",
           "flags": [],
           "flag_note": {},
-          "note": "\"{element}, {function}\" for the one or two scarcest energies the chart grows (manual.seek, chaptersResolve.js:156)."
+          "note": "\"{element}, {function}\" for the one or two scarcest energies the chart grows (manual.seek, chaptersResolve.js:165)."
         },
         {
           "field": "Seek: element sign",
@@ -15067,7 +15067,7 @@
           "sel": "div.paper.dpp-page.lc-pg > div.fit-b > div.lc-seek > span.lc-brings",
           "flags": [],
           "flag_note": {},
-          "note": "One sentence after the Seek row (chaptersResolve.js:157)."
+          "note": "One sentence after the Seek row (chaptersResolve.js:166)."
         },
         {
           "field": "Decade label",
@@ -15228,7 +15228,7 @@
           "sel": "div.paper.dpp-page.lc-pg > div.fit-b > div.dp-dec.lc-dec > p.elpos-domread.dp-text",
           "flags": [],
           "flag_note": {},
-          "note": "The unit \"ENERGY {function} · decade.{grow|release}.{form}\": lived, now, coming, early, late or teen, in a or b (chaptersResolve.js:118 to 136). Shown for the decade the reader is in and the next one, and for every decade after \"Show every chapter in full\"."
+          "note": "The unit \"ENERGY {function} · decade.{grow|release}.{form}\": lived, now, coming, early, late or teen, in a or b (chaptersResolve.js:122 to 140). Shown for the decade the reader is in and the next one, and for every decade after \"Show every chapter in full\"."
         },
         {
           "field": "Decade ground line",
@@ -15264,7 +15264,7 @@
           "flag_note": {
             "SPECIAL_FAMILY": "GROUND_DIRECTION: One of its parts is computed (GROUND)."
           },
-          "note": "The ground line of the decade the reader is in (chaptersResolve.js:139)."
+          "note": "The ground line of the decade the reader is in (chaptersResolve.js:143)."
         },
         {
           "field": "Underneath heading of the decade",
@@ -15309,7 +15309,7 @@
           "sel": "div.lc-years > div.lc-year > div.lc-stars > button.dp-star.{group}",
           "flags": [],
           "flag_note": {},
-          "note": "A chip for each star the year brings that the chart does not hold (arrivingStars, chaptersResolve.js:190). A tap opens Your stars."
+          "note": "A chip for each star the year brings that the chart does not hold (arrivingStars, chaptersResolve.js:207). A tap opens Your stars."
         },
         {
           "field": "This decade favours: lean into and over",
@@ -15331,7 +15331,7 @@
           "sel": "div.fit-b > div.lc-favs > div.lc-fav > b~16/600",
           "flags": [],
           "flag_note": {},
-          "note": "Up to three pairs for the decade the reader is in: the unit \"ENERGY {function} · favours.decade.{domain}.{grow|release}\" is written \"lean|over\" and split at the bar (pair, chaptersResolve.js:48 and 142). The word \"over\" between the halves is a label."
+          "note": "Up to three pairs for the decade the reader is in: the unit \"ENERGY {function} · favours.decade.{domain}.{grow|release}\" is written \"lean|over\" and split at the bar (pair, chaptersResolve.js:54 and 148). The word \"over\" between the halves is a label."
         },
         {
           "field": "This decade favours: part-of-life mark",
@@ -15500,7 +15500,7 @@
           "sel": "div.paper.dpp-page.lc-pg > div.fit-b > div.dp-chh > span.dp-cn",
           "flags": [],
           "flag_note": {},
-          "note": "\"The Early Chapter\" and the like: c.name from CHAPTER (chaptersResolve.js:26 and 105). One of four."
+          "note": "\"The Early Chapter\" and the like: c.name from CHAPTER (chaptersResolve.js:26 and 106). One of four."
         },
         {
           "field": "Chapter age span and status",
@@ -15690,7 +15690,7 @@
           "sel": "div.paper.dpp-page.lc-pg > div.fit-b > div.dp-dec.lc-dec > p.elpos-domread.dp-text",
           "flags": [],
           "flag_note": {},
-          "note": "The unit \"ENERGY {function} · decade.{grow|release}.{form}\": lived, now, coming, early, late or teen, in a or b (chaptersResolve.js:118 to 136). Shown for the decade the reader is in and the next one, and for every decade after \"Show every chapter in full\"."
+          "note": "The unit \"ENERGY {function} · decade.{grow|release}.{form}\": lived, now, coming, early, late or teen, in a or b (chaptersResolve.js:122 to 140). Shown for the decade the reader is in and the next one, and for every decade after \"Show every chapter in full\"."
         },
         {
           "field": "Next card: headline of Your stars",
@@ -15818,7 +15818,7 @@
           "sel": "div.jstage > div.dpp.dpp-chapters > div.paper.dpp-page.dpp-open > h2.paper-h",
           "flags": [],
           "flag_note": {},
-          "note": "\"You are in your {chapter}, carrying {element}, in a {element} decade.\" Built at chaptersResolve.js:196 to 199 and labelled with a key no station file holds."
+          "note": "\"You are in your {chapter}, carrying {element}, in a {element} decade.\" Built at chaptersResolve.js:214 to 215 and labelled with a key no station file holds."
         },
         {
           "field": "Life line: your age on the four chapters",
@@ -16114,7 +16114,7 @@
           "sel": "div.fit-b > div.lc-favs > div.lc-fav > b~16/600",
           "flags": [],
           "flag_note": {},
-          "note": "Up to three pairs for the decade the reader is in: the unit \"ENERGY {function} · favours.decade.{domain}.{grow|release}\" is written \"lean|over\" and split at the bar (pair, chaptersResolve.js:48 and 142). The word \"over\" between the halves is a label."
+          "note": "Up to three pairs for the decade the reader is in: the unit \"ENERGY {function} · favours.decade.{domain}.{grow|release}\" is written \"lean|over\" and split at the bar (pair, chaptersResolve.js:54 and 148). The word \"over\" between the halves is a label."
         },
         {
           "field": "This decade favours: part-of-life mark",
@@ -16162,7 +16162,7 @@
           "sel": "div.paper.dpp-page.lc-pg > div.fit-b > div.lc-line > p.elpos-domread.dp-text",
           "flags": [],
           "flag_note": {},
-          "note": "c.lines: two or three lines, the gate's own part of life first, then the weightiest. The unit \"ENERGY {function} · chapter_domain.{domain}.{grow|release}\" (chaptersResolve.js:109 to 115). Not shown for a lived chapter."
+          "note": "c.lines: two or three lines, the gate's own part of life first, then the weightiest. The unit \"ENERGY {function} · chapter_domain.{domain}.{grow|release}\" (chaptersResolve.js:113 to 119). Not shown for a lived chapter."
         },
         {
           "field": "Part-of-life line: mark",
@@ -16202,7 +16202,7 @@
           "sel": "div.paper.dpp-page.lc-pg > div.fit-b > div.lc-lived > span.lc-yc.s#",
           "flags": [],
           "flag_note": {},
-          "note": "The years of the current decade already lived, as chips (L.lived, chaptersResolve.js:193)."
+          "note": "The years of the current decade already lived, as chips (L.lived, chaptersResolve.js:212)."
         },
         {
           "field": "Years of this decade: ink dot",
@@ -16319,7 +16319,7 @@
           "sel": "div.dpp.dpp-chapters > div.paper.dpp-page.lc-pg > div.fit-b > p.elpos-domread.dp-text",
           "flags": [],
           "flag_note": {},
-          "note": "c.manual, for the chapter the reader is in: the unit \"ENERGY {function} · chapter_manual.{grow|release}\" (chaptersResolve.js:155)."
+          "note": "c.manual, for the chapter the reader is in: the unit \"ENERGY {function} · chapter_manual.{grow|release}\" (chaptersResolve.js:163)."
         },
         {
           "field": "Seek: element and function",
@@ -16354,7 +16354,7 @@
           "sel": "div.paper.dpp-page.lc-pg > div.fit-b > div.lc-seek > span.lc-seekel",
           "flags": [],
           "flag_note": {},
-          "note": "\"{element}, {function}\" for the one or two scarcest energies the chart grows (manual.seek, chaptersResolve.js:156)."
+          "note": "\"{element}, {function}\" for the one or two scarcest energies the chart grows (manual.seek, chaptersResolve.js:165)."
         },
         {
           "field": "Seek: element sign",
@@ -16410,7 +16410,7 @@
           "sel": "div.paper.dpp-page.lc-pg > div.fit-b > div.lc-seek > span.lc-brings",
           "flags": [],
           "flag_note": {},
-          "note": "One sentence after the Seek row (chaptersResolve.js:157)."
+          "note": "One sentence after the Seek row (chaptersResolve.js:166)."
         },
         {
           "field": "Underneath heading of the chapter",
@@ -16465,7 +16465,7 @@
           "sel": "div.dpp.dpp-chapters > div.paper.dpp-page.lc-pg > div.fit-b > p.elpos-domread.dp-text",
           "flags": [],
           "flag_note": {},
-          "note": "The chapter's reading run on to a page of its own, met at a frame of 667. c.energyU: the unit \"ENERGY {function} · chapter.{gate}.{grow|release}.{lived|now|coming}\" with {el} filled (chaptersResolve.js:148). A coming chapter shows it only after \"Show every chapter in full\"."
+          "note": "The chapter's reading run on to a page of its own, met at a frame of 667. c.energyU: the unit \"ENERGY {function} · chapter.{gate}.{grow|release}.{lived|now|coming}\" with {el} filled (chaptersResolve.js:155). A coming chapter shows it only after \"Show every chapter in full\"."
         },
         {
           "field": "Chapter ground line",
@@ -16499,7 +16499,7 @@
           "flag_note": {
             "SPECIAL_FAMILY": "GROUND_DIRECTION: One of its parts is computed (GROUND)."
           },
-          "note": "The chapter's reading run on to a page of its own, met at a frame of 667. c.groundU: the unit \"ground.{relation}.{grow|release}\", with its lived form for a lived chapter and its b line on a second use (chaptersResolve.js:46, 149, 163 to 165). The Almanac's ground line is the fallback and is not reached, since every chapter key is written."
+          "note": "The chapter's reading run on to a page of its own, met at a frame of 667. c.groundU: the unit \"ground.{relation}.{grow|release}\", with its lived form for a lived chapter and its b line on a second use (chaptersResolve.js:52, 156, 173 to 178). The Almanac's ground line is the fallback and is not reached, since every chapter key is written."
         }
       ],
       "fixed": {
@@ -16783,7 +16783,7 @@
           "sel": "div.fit-b > div.lc-favs > div.lc-fav > b~16/600",
           "flags": [],
           "flag_note": {},
-          "note": "Up to three pairs for the decade the reader is in: the unit \"ENERGY {function} · favours.decade.{domain}.{grow|release}\" is written \"lean|over\" and split at the bar (pair, chaptersResolve.js:48 and 142). The word \"over\" between the halves is a label."
+          "note": "Up to three pairs for the decade the reader is in: the unit \"ENERGY {function} · favours.decade.{domain}.{grow|release}\" is written \"lean|over\" and split at the bar (pair, chaptersResolve.js:54 and 148). The word \"over\" between the halves is a label."
         },
         {
           "field": "This decade favours: part-of-life mark",
@@ -16823,7 +16823,7 @@
           "sel": "div.paper.dpp-page.lc-pg > div.fit-b > div.lc-lived > span.lc-yc.s#",
           "flags": [],
           "flag_note": {},
-          "note": "The years of the current decade already lived, as chips (L.lived, chaptersResolve.js:193)."
+          "note": "The years of the current decade already lived, as chips (L.lived, chaptersResolve.js:212)."
         },
         {
           "field": "Years of this decade: ink dot",
@@ -16918,7 +16918,7 @@
           "flag_note": {
             "SPECIAL_FAMILY": "EVENT_KIND: Computed from a period's branch against the chart."
           },
-          "note": "\"{verb} your {gate}\", for a year whose branch meets one of the reader's gates (chaptersResolve.js:189)."
+          "note": "\"{verb} your {gate}\", for a year whose branch meets one of the reader's gates (chaptersResolve.js:206)."
         },
         {
           "field": "Year card: energy line",
@@ -16955,7 +16955,7 @@
             "NEW_AXIS": "FAMILY_ENERGY_STATE × 17 (to_write).",
             "SPECIAL_FAMILY": "FAMILY_ENERGY_STATE: Keyed by a computed state of a period (ENERGY_STATE)."
           },
-          "note": "The unit \"ENERGY {function} · year.{state}\", the b line for the second year of a pair of one element (chaptersResolve.js:175 and 188)."
+          "note": "The unit \"ENERGY {function} · year.{state}\", the b line for the second year of a pair of one element (chaptersResolve.js:188 and 205)."
         },
         {
           "field": "Year card: landing line",
@@ -16981,7 +16981,7 @@
           "flag_note": {
             "SPECIAL_FAMILY": "EVENT_KIND_GATE: Computed from a period against the chart."
           },
-          "note": "The unit \"land.year.{kind}.{gate}\", with early, late and b forms (chaptersResolve.js:178 to 184). The strongest bond of the year only."
+          "note": "The unit \"land.year.{kind}.{gate}\", with early, late and b forms (chaptersResolve.js:195 to 206). The strongest bond of the year only."
         },
         {
           "field": "Year card: arriving stars",
@@ -17001,7 +17001,7 @@
           "sel": "div.lc-years > div.lc-year > div.lc-stars > button.dp-star.{group}",
           "flags": [],
           "flag_note": {},
-          "note": "A chip for each star the year brings that the chart does not hold (arrivingStars, chaptersResolve.js:190). A tap opens Your stars."
+          "note": "A chip for each star the year brings that the chart does not hold (arrivingStars, chaptersResolve.js:207). A tap opens Your stars."
         }
       ],
       "fixed": {
@@ -17132,7 +17132,7 @@
           "sel": "div.jstage > div.dpp.dpp-domain > div.paper.dpp-page > p.paper-p",
           "flags": [],
           "flag_note": {},
-          "note": "\"No decade in your reading window rules your {domain}.\" (DepthViews.jsx:281). The walk met it on Love only. Every domain can read it."
+          "note": "\"No decade in your reading window rules your {domain}.\" (DepthViews.jsx:282). The walk met it on Love only. Every domain can read it."
         },
         {
           "field": "Decade heading",
@@ -17510,7 +17510,7 @@
           "sel": "div.paper.dpp-page.dpp-ruled > div.fit-b > div.dpp-seat > h3.paper-h2",
           "flags": [],
           "flag_note": {},
-          "note": "b.name: the seat's term, or \"{persona} and the {persona} in your {gate}\" when two seats of one gate rule the domain (depthResolve.js:356 to 365). The term is built in code, \"{persona} at|inside the {gate}\" (positionTerm, content/positions.js:47). The station holds the same 70 names under POSITION.term and no code reads them (see disputes_2.md)."
+          "note": "b.name: the seat's term, or \"{persona} and the {persona} in your {gate}\" when two seats of one gate rule the domain (depthResolve.js:348 to 359). The term is built in code, \"{persona} at|inside the {gate}\" (positionTerm, content/positions.js:47). The station holds the same 70 names under POSITION.term and no code reads them (see disputes_2.md)."
         },
         {
           "field": "Seat: chapter, ages and tense",
@@ -17546,7 +17546,7 @@
           "sel": "div.paper.dpp-page.dpp-ruled > div.fit-b > div.dpp-seat > span.dpp-meta",
           "flags": [],
           "flag_note": {},
-          "note": "b.meta (depthResolve.js:350)."
+          "note": "b.meta (depthResolve.js:344)."
         },
         {
           "field": "Closing note",
@@ -17612,7 +17612,7 @@
           "sel": "div.paper.dpp-page.dpp-ruled > div.fit-b > div.dpp-seat > p.paper-p",
           "flags": [],
           "flag_note": {},
-          "note": "The seat's line for this domain in the form that fits the reader's age: lived, ahead or lived_past (depthResolve.js:344 to 354). Two seats to a page."
+          "note": "The seat's line for this domain in the form that fits the reader's age: lived, ahead or lived_past (depthResolve.js:339 to 348). Two seats to a page."
         }
       ],
       "fixed": {
@@ -17744,7 +17744,7 @@
           "sel": "div.dpp.dpp-domain > div.paper.dpp-page > div.dpp-lock > p.paper-p",
           "flags": [],
           "flag_note": {},
-          "note": "One of three lines with the domain's name: the seats open with Seeker (DepthViews.jsx:258), By decade and By year open with Advisor (lines 281 and 282)."
+          "note": "One of three lines with the domain's name: the seats open with Seeker (DepthViews.jsx:258), By decade and By year open with Advisor (lines 282 and 283)."
         },
         {
           "field": "Seats heading",
@@ -18095,7 +18095,7 @@
           "sel": "div.jstage > div.dpp.dpp-domain > div.paper.dpp-page.dpp-open > img.paper-art",
           "flags": [],
           "flag_note": {},
-          "note": "sectionArt(\"dom\", domain), DepthViews.jsx:267. One painting a part of life."
+          "note": "sectionArt(\"dom\", domain), DepthViews.jsx:268. One painting a part of life."
         },
         {
           "field": "Domain mark",
@@ -18143,7 +18143,7 @@
           "sel": "div.jstage > div.dpp.dpp-domain > div.paper.dpp-page.dpp-open > span.paper-ey",
           "flags": [],
           "flag_note": {},
-          "note": "\"The domains · {domain}\" (DepthViews.jsx:268)."
+          "note": "\"The domains · {domain}\" (DepthViews.jsx:269)."
         },
         {
           "field": "Headline",
@@ -18575,7 +18575,7 @@
           "sel": "div.paper.dpp-page.dpp-ruled > div.fit-b > div.dpp-seat > h3.paper-h2",
           "flags": [],
           "flag_note": {},
-          "note": "b.name: the seat's term, or \"{persona} and the {persona} in your {gate}\" when two seats of one gate rule the domain (depthResolve.js:356 to 365). The term is built in code, \"{persona} at|inside the {gate}\" (positionTerm, content/positions.js:47). The station holds the same 70 names under POSITION.term and no code reads them (see disputes_2.md)."
+          "note": "b.name: the seat's term, or \"{persona} and the {persona} in your {gate}\" when two seats of one gate rule the domain (depthResolve.js:348 to 359). The term is built in code, \"{persona} at|inside the {gate}\" (positionTerm, content/positions.js:47). The station holds the same 70 names under POSITION.term and no code reads them (see disputes_2.md)."
         },
         {
           "field": "Life line: your age on the four chapters",
@@ -18659,7 +18659,7 @@
           "sel": "div.paper.dpp-page.dpp-ruled > div.fit-b > div.dpp-seat > span.dpp-meta",
           "flags": [],
           "flag_note": {},
-          "note": "b.meta (depthResolve.js:350)."
+          "note": "b.meta (depthResolve.js:344)."
         },
         {
           "field": "Seat: reading",
@@ -18687,7 +18687,7 @@
           "sel": "div.paper.dpp-page.dpp-ruled > div.fit-b > div.dpp-seat > p.paper-p",
           "flags": [],
           "flag_note": {},
-          "note": "The seat's line for this domain in the form that fits the reader's age: lived, ahead or lived_past (depthResolve.js:344 to 354). Two seats to a page."
+          "note": "The seat's line for this domain in the form that fits the reader's age: lived, ahead or lived_past (depthResolve.js:339 to 348). Two seats to a page."
         },
         {
           "field": "Gap row",
@@ -18917,7 +18917,7 @@
           "sel": "div.jstage > div.dpp.dpp-domain > div.paper.dpp-page > p.paper-p",
           "flags": [],
           "flag_note": {},
-          "note": "\"No year left in this decade touches your {domain} directly.\" (DepthViews.jsx:282)."
+          "note": "\"No year left in this decade touches your {domain} directly.\" (DepthViews.jsx:283)."
         },
         {
           "field": "Year heading",
@@ -19894,7 +19894,7 @@
           "sel": "div.paper.dpp-page.dpp-starpage > div.fit-b.fit-tail > div.dpp-lock > p.paper-p",
           "flags": [],
           "flag_note": {},
-          "note": "\"The guests your years bring, from 2026 to 2030, open with Advisor.\" (DepthViews.jsx:403). A lock line with year slots, so a field."
+          "note": "\"The guests your years bring, from 2026 to 2030, open with Advisor.\" (DepthViews.jsx:404). A lock line with year slots, so a field."
         },
         {
           "field": "Next card: headline of Your energy blueprint",
@@ -20019,7 +20019,7 @@
           "flag_note": {
             "SPECIAL_FAMILY": "STAR_FAMILY: Its true home is a judgement call: the grouping was made for the paintings, and a star reads by STAR in every text."
           },
-          "note": "The painting of the star's family, over the first guest of each family (sectionArt(\"star\", STAR_FAMILY[id]), DepthViews.jsx:425). Eight families for nineteen stars."
+          "note": "The painting of the star's family, over the first guest of each family (sectionArt(\"star\", STAR_FAMILY[id]), DepthViews.jsx:426). Eight families for nineteen stars."
         },
         {
           "field": "Guest: name and Chinese name",
@@ -20039,7 +20039,7 @@
           "sel": "div.fit-b > div.dpp-star > div.dpp-starhead > span.dp-star.gift",
           "flags": [],
           "flag_note": {},
-          "note": "The chip with the star's name, then \"a star · {Chinese name}\" (DepthViews.jsx:378). The Empty Seat is named in depthResolve.js:53."
+          "note": "The chip with the star's name, then \"a star · {Chinese name}\" (DepthViews.jsx:379). The Empty Seat is named in depthResolve.js:42."
         },
         {
           "field": "Guest: where it sits or when it comes",
@@ -20083,7 +20083,7 @@
           "sel": "div.paper.dpp-page.dpp-starpage > div.fit-b > div.dpp-star > span.dpp-meta",
           "flags": [],
           "flag_note": {},
-          "note": "s.where: \"Year Gate · Early Chapter\", \"Month Gate · Rising Chapter · now\", or \"With your Horizon decade, 2017 to 2026\" (depthResolve.js:106, 125, 152)."
+          "note": "s.where: \"Year Gate · Early Chapter\", \"Month Gate · Rising Chapter · now\", or \"With your Horizon decade, 2017 to 2026\" (depthResolve.js:101, 120, 148)."
         },
         {
           "field": "Guest reading: gate label",
@@ -20113,7 +20113,7 @@
           "sel": "div.fit-b > div.dpp-star > div.dpp-reading > span.dpp-meta",
           "flags": [],
           "flag_note": {},
-          "note": "Over each reading when a star sits at more than one gate (r.label, depthResolve.js:130)."
+          "note": "Over each reading when a star sits at more than one gate (r.label, depthResolve.js:125)."
         },
         {
           "field": "Guest: one line",
@@ -20133,7 +20133,7 @@
           "sel": "div.paper.dpp-page.dpp-starpage > div.fit-b > div.dpp-star > p.paper-lead.dpp-one",
           "flags": [],
           "flag_note": {},
-          "note": "The unit \"STAR {id} · line\", or \"line.arriving\" for a guest on its way (depthResolve.js:126 and 152). Free reads it for the stars in the chart."
+          "note": "The unit \"STAR {id} · line\", or \"line.arriving\" for a guest on its way (depthResolve.js:121 and 148). Free reads it for the stars in the chart."
         },
         {
           "field": "Guest reading: at a gate",
@@ -20155,7 +20155,7 @@
           "sel": "div.fit-b > div.dpp-star > div.dpp-reading > p.paper-p",
           "flags": [],
           "flag_note": {},
-          "note": "The unit \"STAR {id} · reading.{gate}.{lived|now|coming}\" (depthResolve.js:131). One a gate the star sits at."
+          "note": "The unit \"STAR {id} · reading.{gate}.{lived|now|coming}\" (depthResolve.js:126). One a gate the star sits at."
         },
         {
           "field": "Guest reading: arriving with a decade",
@@ -20177,7 +20177,7 @@
           "sel": "div.fit-b > div.dpp-star > div.dpp-reading > p.paper-p",
           "flags": [],
           "flag_note": {},
-          "note": "The unit \"STAR {id} · arriving.decade.{now|coming}\" for a star the current or the next decade brings (depthResolve.js:153)."
+          "note": "The unit \"STAR {id} · arriving.decade.{now|coming}\" for a star the current or the next decade brings (depthResolve.js:149)."
         },
         {
           "field": "Empty Seat note",
@@ -20208,7 +20208,7 @@
           "sel": "div.fit-b > div.dpp-star > div.dpp-reading > p.paper-p",
           "flags": [],
           "flag_note": {},
-          "note": "Under a star whose branch sits on the Empty Seat: the unit \"star_void.{help|test}\", in its lived form under a lived reading (depthResolve.js:109 and 132 to 141). Once a card."
+          "note": "Under a star whose branch sits on the Empty Seat: the unit \"star_void.{help|test}\", in its lived form under a lived reading (depthResolve.js:103 and 127 to 137). Once a card."
         }
       ],
       "fixed": {
@@ -20304,7 +20304,7 @@
           "sel": "div.jstage > div.dpp.dpp-stars > div.paper.dpp-page.dpp-open > h2.paper-h",
           "flags": [],
           "flag_note": {},
-          "note": "\"{N} guests sit in your chart, and a helper is on the way.\" Built at depthResolve.js:182 and labelled with a key no station file holds. The second half shows when a helping star arrives with this decade or the next."
+          "note": "\"{N} guests sit in your chart, and a helper is on the way.\" Built at depthResolve.js:179 and labelled with a key no station file holds. The second half shows when a helping star arrives with this decade or the next."
         },
         {
           "field": "Who is here: star names",
@@ -20332,7 +20332,7 @@
           "sel": "div.paper.dpp-page.dpp-open > div.dpp-who > div.dpp-chips > span.dp-star.gift",
           "flags": [],
           "flag_note": {},
-          "note": "One chip a star under \"Guests who help\", \"Guests who test\" and \"Guests on their way\" (DepthViews.jsx:415 to 420). A guest on its way adds \" · {start} to {end}\"."
+          "note": "One chip a star under \"Guests who help\", \"Guests who test\" and \"Guests on their way\" (DepthViews.jsx:416 to 421). A guest on its way adds \" · {start} to {end}\"."
         }
       ],
       "fixed": {
@@ -20419,7 +20419,7 @@
           "sel": "div.paper.dpp-page.dpp-starpage > div.fit-b > div.dpp-star > h3.paper-h2",
           "flags": [],
           "flag_note": {},
-          "note": "x.when: \"2030\", or \"2026 and 2029\" (depthResolve.js:179). One row a guest, with every year of the next five it visits."
+          "note": "x.when: \"2030\", or \"2026 and 2029\" (depthResolve.js:175). One row a guest, with every year of the next five it visits."
         },
         {
           "field": "Year guest: name and Chinese name",
@@ -20439,7 +20439,7 @@
           "sel": "div.paper.dpp-page.dpp-starpage > div.fit-b > div.dpp-star > span.dpp-meta",
           "flags": [],
           "flag_note": {},
-          "note": "\"{name} · {Chinese name}\" (DepthViews.jsx:400)."
+          "note": "\"{name} · {Chinese name}\" (DepthViews.jsx:401)."
         },
         {
           "field": "Year guest: reading",
@@ -20459,7 +20459,7 @@
           "sel": "div.paper.dpp-page.dpp-starpage > div.fit-b > div.dpp-star > p.paper-p",
           "flags": [],
           "flag_note": {},
-          "note": "The unit \"STAR {id} · arriving.year\" (depthResolve.js:173)."
+          "note": "The unit \"STAR {id} · arriving.year\" (depthResolve.js:169)."
         },
         {
           "field": "Next card: headline of Your energy blueprint",
@@ -20937,7 +20937,7 @@
           "sel": "div.el-frame > main.al.adb.adb-cat > div.al-hero > span.al-dot.al-inkdot",
           "flags": [],
           "flag_note": {},
-          "note": "Hero in AlmanacViews.jsx:312 draws Dot for the element of the day's stem."
+          "note": "Hero in AlmanacViews.jsx:319 draws Dot for the element of the day's stem."
         },
         {
           "field": "Header: grow or release arrow on the dot",
@@ -20965,7 +20965,7 @@
           "sel": "div.al-hero > span.al-dot.al-inkdot > span.al-badge > svg",
           "flags": [],
           "flag_note": {},
-          "note": "Dot draws ar-up when the reader grows the element of the day, ar-down when the reader releases it, none when it is held even (AlmanacViews.jsx:70, sign from almanacContext)."
+          "note": "Dot draws ar-up when the reader grows the element of the day, ar-down when the reader releases it, none when it is held even (AlmanacViews.jsx:77, sign from almanacContext)."
         },
         {
           "field": "Header: eyebrow (the date and the element of the day)",
@@ -20993,7 +20993,7 @@
           "sel": "div.el-frame > main.al.adb.adb-cat > div.al-hero > div.e",
           "flags": [],
           "flag_note": {},
-          "note": "Built in code (AlmanacDayB1.jsx:242)."
+          "note": "Built in code (AlmanacDayB1.jsx:243)."
         },
         {
           "field": "Header: headline",
@@ -21038,7 +21038,7 @@
           "flag_note": {
             "SPECIAL_FAMILY": "FAMILY_PERIOD_POLE: Computed for a period, not a standing class of the chart. PERIOD_LEAD: Computed from a day against the chart."
           },
-          "note": "headline() in almanacResolve.js:93 joins two units of TEMPLATED/tpl_almanac.json with \", and\" (line 103). The census gave ELEMENT_PAIR.head on some rows of this slot, which is wrong (QA2 note 1). The base holds both halves as one variable keyed by the lead: the first half is keyed by FAMILY·POLE (see disputes_3.md)."
+          "note": "headline() in almanacResolve.js:96 joins two units of TEMPLATED/tpl_almanac.json with \", and\" (line 106). The census gave ELEMENT_PAIR.head on some rows of this slot, which is wrong (QA2 note 1). The base holds both halves as one variable keyed by the lead: the first half is keyed by FAMILY·POLE (see disputes_3.md)."
         },
         {
           "field": "Header: three keywords",
@@ -21081,7 +21081,7 @@
           "flag_note": {
             "SPECIAL_FAMILY": "PERIOD: A calendar horizon, not a chart class. Where one archetype is written for a day and for a month, it is a form."
           },
-          "note": "Words in AlmanacViews.jsx:306 calls periodKeywords(dm, stem, branch) (engine/functionMetrics.js:87). Two or three words, never written for the period: the reader's own bar names. \"Mind\" here is the function name."
+          "note": "Words in AlmanacViews.jsx:313 calls periodKeywords(dm, stem, branch) (engine/functionMetrics.js:87). Two or three words, never written for the period: the reader's own bar names. \"Mind\" here is the function name."
         },
         {
           "field": "Tile \"How it sits with you\": the lift in words",
@@ -21107,7 +21107,7 @@
           "flag_note": {
             "SPECIAL_FAMILY": "LIFT: A computed outcome of a period read against the chart."
           },
-          "note": "m.lift.word: LIFT_WORD[step] (almanacResolve.js:35 and 135)."
+          "note": "m.lift.word: LIFT_WORD[step] (almanacResolve.js:84 and 185)."
         },
         {
           "field": "Tile \"How it sits with you\": bead on the weighs to lifts thread",
@@ -21206,7 +21206,7 @@
           "flag_note": {
             "SPECIAL_FAMILY": "EVENT_KIND_GATE: Computed from a period against the chart. MARK: A calendar event of one reader. PILLAR_ECHO: Computed from a day against the chart. STAR_DAY: Computed from a day against the chart."
           },
-          "note": "landing() in almanacResolve.js:82 picks one unit by what leads the period. The tile shows its first sentence (firstSentence)."
+          "note": "landing() in almanacResolve.js:132 picks one unit by what leads the period. The tile shows its first sentence (firstSentence)."
         },
         {
           "field": "Tile \"Your condition\": headline",
@@ -21243,7 +21243,7 @@
             "NEW_AXIS": "DAY_MEASURE × 5 (to_write).",
             "SPECIAL_FAMILY": "DAY_MEASURE: A measure of a day against the chart, not a standing class of the chart."
           },
-          "note": "AlmanacDayB1.jsx:371. Built from the four level measures."
+          "note": "AlmanacDayB1.jsx:372. Built from the four level measures."
         },
         {
           "field": "Tile \"Your condition\": level stroke of each measure",
@@ -21272,7 +21272,7 @@
             "NEW_AXIS": "DAY_MEASURE × 5 (to_write).",
             "SPECIAL_FAMILY": "DAY_MEASURE: A measure of a day against the chart, not a standing class of the chart."
           },
-          "note": "×4 rows: Drive, Mood, Stamina, Intimacy, each a brush stroke at level 1 to 5 (DayBars, AlmanacDayB1.jsx:202, from dayMetrics)."
+          "note": "×4 rows: Drive, Mood, Stamina, Intimacy, each a brush stroke at level 1 to 5 (DayBars, AlmanacDayB1.jsx:203, from dayMetrics)."
         },
         {
           "field": "Tile \"Your condition\": bead on the Instinct to Intellect thread",
@@ -21388,7 +21388,7 @@
           "sel": "main.al.adb.adb-page > div.alp-host > div.lf-bar > div.lf-prog",
           "flags": [],
           "flag_note": {},
-          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:63)."
+          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:64)."
         }
       ],
       "fixed": {
@@ -21463,7 +21463,7 @@
           "sel": "main.al.adb.adb-page > div.alp-host > div.lf-bar > div.lf-prog",
           "flags": [],
           "flag_note": {},
-          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:63)."
+          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:64)."
         },
         {
           "field": "Measure: name",
@@ -21560,7 +21560,7 @@
             "NEW_AXIS": "DAY_MEASURE × 5 (to_write).",
             "SPECIAL_FAMILY": "LEVEL: A computed outcome: the level a measure takes for this chart, this day or this pair. DAY_MEASURE: A measure of a day against the chart, not a standing class of the chart."
           },
-          "note": "stand() in AlmanacDayB1.jsx:194: \"{level} of 5\" for a level, \"Leans {end}\" or \"Between the two\" for the thread. The same pattern as the energy pages, written again in this file."
+          "note": "stand() in AlmanacDayB1.jsx:195: \"{level} of 5\" for a level, \"Leans {end}\" or \"Between the two\" for the thread. The same pattern as the energy pages, written again in this file."
         },
         {
           "field": "Measure: level stroke",
@@ -21632,7 +21632,7 @@
                 "NEW_AXIS",
                 "SPECIAL_FAMILY"
               ],
-              "when": "today: the day's energy line past its first sentence (pastFirst, AlmanacDayB1.jsx:193)"
+              "when": "today: the day's energy line past its first sentence (pastFirst, AlmanacDayB1.jsx:194)"
             },
             {
               "var": "MEASURES.day_line",
@@ -21659,7 +21659,7 @@
             "NEW_AXIS": "FAMILY_ENERGY_STATE × 17 (to_write). DAY_MEASURE_BAND × 15 (to_write).",
             "SPECIAL_FAMILY": "FAMILY_ENERGY_STATE: Keyed by a computed state of a period (ENERGY_STATE). DAY_MEASURE_BAND: Keyed by a computed outcome of a day (ruling 9)."
           },
-          "note": "text() in AlmanacDayB1.jsx:301: no line is written for a day measure yet, so a measure borrows the nearest line the day has. Drive borrows the energy line and every tier reads it. Mood has no line."
+          "note": "text() in AlmanacDayB1.jsx:302: no line is written for a day measure yet, so a measure borrows the nearest line the day has. Drive borrows the energy line and every tier reads it. Mood has no line."
         },
         {
           "field": "Measure: its line (Stamina, Intimacy, Instinct vs Intellect)",
@@ -21712,7 +21712,7 @@
             "NEW_AXIS": "GOD_DOMAIN_PERIOD_SIDE × 60 (to_write). DAY_MEASURE_BAND × 15 (to_write).",
             "SPECIAL_FAMILY": "GOD_DOMAIN_PERIOD_SIDE: One of its parts is computed for the period (PERIOD_SIDE). EVENT_KIND_GATE: Computed from a period against the chart. DAY_MEASURE_BAND: Keyed by a computed outcome of a day (ruling 9)."
           },
-          "note": "BORROW in AlmanacDayB1.jsx:196: Stamina reads the Health pair, Intimacy the Love pair, Instinct vs Intellect the Mind pair, when the day touches that part with weight 2 or more. Free reads \"A line for this measure, with Seeker\" in its place."
+          "note": "BORROW in AlmanacDayB1.jsx:197: Stamina reads the Health pair, Intimacy the Love pair, Instinct vs Intellect the Mind pair, when the day touches that part with weight 2 or more. Free reads \"A line for this measure, with Seeker\" in its place."
         }
       ],
       "fixed": {
@@ -21783,7 +21783,7 @@
           "sel": "main.al.adb.adb-page > div.alp-host > div.lf-bar > div.lf-prog",
           "flags": [],
           "flag_note": {},
-          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:63)."
+          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:64)."
         },
         {
           "field": "Eyebrow: the date and the element of the day",
@@ -21811,7 +21811,7 @@
           "sel": "div.alp-host > section.alp.paper > div.alp-sec > span.paper-ey",
           "flags": [],
           "flag_note": {},
-          "note": "Built in code: the weekday, the date and \"a {Element} day\" (AlmanacDayB1.jsx:242). The element is the period's own, picked by the calendar."
+          "note": "Built in code: the weekday, the date and \"a {Element} day\" (AlmanacDayB1.jsx:243). The element is the period's own, picked by the calendar."
         },
         {
           "field": "Headline of the condition",
@@ -21848,7 +21848,7 @@
             "NEW_AXIS": "DAY_MEASURE × 5 (to_write).",
             "SPECIAL_FAMILY": "DAY_MEASURE: A measure of a day against the chart, not a standing class of the chart."
           },
-          "note": "AlmanacDayB1.jsx:311."
+          "note": "AlmanacDayB1.jsx:312."
         },
         {
           "field": "Panel: level stroke of each measure",
@@ -21877,7 +21877,7 @@
             "NEW_AXIS": "DAY_MEASURE × 5 (to_write).",
             "SPECIAL_FAMILY": "DAY_MEASURE: A measure of a day against the chart, not a standing class of the chart."
           },
-          "note": "×4 rows: Drive, Mood, Stamina, Intimacy (DayBars, AlmanacDayB1.jsx:202)."
+          "note": "×4 rows: Drive, Mood, Stamina, Intimacy (DayBars, AlmanacDayB1.jsx:203)."
         },
         {
           "field": "Panel: bead on the Instinct to Intellect thread",
@@ -21984,7 +21984,7 @@
           "sel": "main.al.adb.adb-page > div.alp-host > div.lf-bar > div.lf-prog",
           "flags": [],
           "flag_note": {},
-          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:63)."
+          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:64)."
         },
         {
           "field": "Eyebrow: the sign of the day",
@@ -22154,7 +22154,7 @@
           "sel": "main.al.adb.adb-page > div.alp-host > div.lf-bar > div.lf-prog",
           "flags": [],
           "flag_note": {},
-          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:63)."
+          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:64)."
         },
         {
           "field": "Facts each measure was read from",
@@ -22289,7 +22289,7 @@
           "sel": "main.al.adb.adb-page > div.alp-host > div.lf-bar > div.lf-prog",
           "flags": [],
           "flag_note": {},
-          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:63)."
+          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:64)."
         },
         {
           "field": "Codex door: the topic it names",
@@ -22315,7 +22315,7 @@
           "flag_note": {
             "SPECIAL_FAMILY": "CODEX_ENTRY: A fixed list of entries that can grow, not a class of archetypes."
           },
-          "note": "Void days on a Void day, Clashes and combinations when the day lands on a gate, The five elements otherwise (AlmanacDayB1.jsx:250)."
+          "note": "Void days on a Void day, Clashes and combinations when the day lands on a gate, The five elements otherwise (AlmanacDayB1.jsx:251)."
         }
       ],
       "fixed": {
@@ -22389,7 +22389,7 @@
           "sel": "main.al.adb.adb-page > div.alp-host > div.lf-bar > div.lf-prog",
           "flags": [],
           "flag_note": {},
-          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:63)."
+          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:64)."
         },
         {
           "field": "Eyebrow: the date and the element of the day",
@@ -22417,7 +22417,7 @@
           "sel": "div.alp-host > section.alp.paper > div.alp-sec > span.paper-ey",
           "flags": [],
           "flag_note": {},
-          "note": "Built in code: the weekday, the date and \"a {Element} day\" (AlmanacDayB1.jsx:242). The element is the period's own, picked by the calendar."
+          "note": "Built in code: the weekday, the date and \"a {Element} day\" (AlmanacDayB1.jsx:243). The element is the period's own, picked by the calendar."
         },
         {
           "field": "Top two parts of life: name",
@@ -22437,7 +22437,7 @@
           "sel": "div.al-top2 > div.al-area.d-{state} > div.al-areahead > b~21/600",
           "flags": [],
           "flag_note": {},
-          "note": "×2: the two parts of life the day touches most (TopAreas, AlmanacViews.jsx:336), out of the eight."
+          "note": "×2: the two parts of life the day touches most (TopAreas, AlmanacViews.jsx:341), out of the eight."
         },
         {
           "field": "Top two parts of life: icon",
@@ -22503,7 +22503,7 @@
           "sel": "div.al-top2 > div.al-area.d-{state} > span.ink-level > svg",
           "flags": [],
           "flag_note": {},
-          "note": "×2: BrushLevel at weight 1 to 3, toned by the direction (AlmanacViews.jsx:345)."
+          "note": "×2: BrushLevel at weight 1 to 3, toned by the direction (AlmanacViews.jsx:350)."
         },
         {
           "field": "Top two parts of life: what the day favours",
@@ -22543,7 +22543,7 @@
             "NEW_AXIS": "GOD_DOMAIN_PERIOD_SIDE × 60 (to_write).",
             "SPECIAL_FAMILY": "GOD_DOMAIN_PERIOD_SIDE: One of its parts is computed for the period (PERIOD_SIDE). EVENT_KIND_GATE: Computed from a period against the chart."
           },
-          "note": "×2: \"{lean} over {ease off}\", the two halves of one unit split at \"|\" (domainBoard, almanacResolve.js:101 to 123). A reader under sixteen is not shown the Career and Wealth pairs, and an even energy shows no god pair."
+          "note": "×2: \"{lean} over {ease off}\", the two halves of one unit split at \"|\" (domainBoard, almanacResolve.js:151 to 175). A reader under sixteen is not shown the Career and Wealth pairs, and an even energy shows no god pair."
         },
         {
           "field": "The other parts of life, named in a line",
@@ -22571,7 +22571,7 @@
           "sel": "section.alp.paper > div.alp-sec > div.paper-data > p.al-also",
           "flags": [],
           "flag_note": {},
-          "note": "\"Also touched: ... Quiet: ...\" (AlmanacViews.jsx:348). One census row of it was matched to tpl_year · title.domain, which is wrong (QA2 note 1)."
+          "note": "\"Also touched: ... Quiet: ...\" (AlmanacViews.jsx:353). One census row of it was matched to tpl_year · title.domain, which is wrong (QA2 note 1)."
         }
       ],
       "fixed": {
@@ -22638,7 +22638,7 @@
           "sel": "main.al.adb.adb-page > div.alp-host > div.lf-bar > div.lf-prog",
           "flags": [],
           "flag_note": {},
-          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:63)."
+          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:64)."
         },
         {
           "field": "Eyebrow: the date and the element of the day",
@@ -22666,7 +22666,7 @@
           "sel": "div.alp-host > section.alp.paper > div.alp-sec > span.paper-ey",
           "flags": [],
           "flag_note": {},
-          "note": "Built in code: the weekday, the date and \"a {Element} day\" (AlmanacDayB1.jsx:242). The element is the period's own, picked by the calendar."
+          "note": "Built in code: the weekday, the date and \"a {Element} day\" (AlmanacDayB1.jsx:243). The element is the period's own, picked by the calendar."
         },
         {
           "field": "Weighs to lifts thread: where the bead sits",
@@ -22692,7 +22692,7 @@
           "flag_note": {
             "SPECIAL_FAMILY": "TIME_SPAN: A span of the calendar set against the chart, not a chart class. Nothing is written for it: the lift is a metric."
           },
-          "note": "Meter in AlmanacViews.jsx:81: ThreadBead at step + 1 of 5."
+          "note": "Meter in AlmanacViews.jsx:88: ThreadBead at step + 1 of 5."
         },
         {
           "field": "Weighs to lifts thread: the lift in words",
@@ -22718,7 +22718,7 @@
           "flag_note": {
             "SPECIAL_FAMILY": "LIFT: A computed outcome of a period read against the chart."
           },
-          "note": "LIFT_WORD[step] (almanacResolve.js:35)."
+          "note": "LIFT_WORD[step] (almanacResolve.js:84)."
         },
         {
           "field": "Painting strip: the Day Master meets the day's energy",
@@ -22738,7 +22738,7 @@
           "sel": "section.alp.paper > div.alp-sec > div.adb-flow > img.paper-strip",
           "flags": [],
           "flag_note": {},
-          "note": "stripArt(dayMaster.stem, energy.el) (AlmanacDayB1.jsx:229): the reader's Day Master with the element of the day."
+          "note": "stripArt(dayMaster.stem, energy.el) (AlmanacDayB1.jsx:230): the reader's Day Master with the element of the day."
         },
         {
           "field": "Echo line (the month presses the same gate)",
@@ -22758,7 +22758,7 @@
           "sel": "section.alp.paper > div.alp-sec > div.adb-flow > p.paper-p",
           "flags": [],
           "flag_note": {},
-          "note": "L.echo: echo.{gate}, drawn when the day hits, hard, a gate the month already hits hard (almanacResolve.js:92). Every tier reads it. The walk met it at Advisor only."
+          "note": "L.echo: echo.{gate}, drawn when the day hits, hard, a gate the month already hits hard (almanacResolve.js:142). Every tier reads it. The walk met it at Advisor only."
         },
         {
           "field": "Day reading: what leads the day",
@@ -22844,7 +22844,7 @@
             "NEW_AXIS": "FAMILY_ENERGY_STATE × 17 (to_write).",
             "SPECIAL_FAMILY": "EVENT_KIND_GATE: Computed from a period against the chart. MARK: A calendar event of one reader. PILLAR_ECHO: Computed from a day against the chart. STAR_DAY: Computed from a day against the chart. FAMILY_ENERGY_STATE: Keyed by a computed state of a period (ENERGY_STATE)."
           },
-          "note": "landing() in almanacResolve.js:82 picks one unit by what leads the period. Its first sentence is set as the lead line and the rest as the paragraph (AlmanacDayB1.jsx:264 and 265). Every tier reads it. The walk met landings and marks. The pillar and star day lines are read by the same code."
+          "note": "landing() in almanacResolve.js:132 picks one unit by what leads the period. Its first sentence is set as the lead line and the rest as the paragraph (AlmanacDayB1.jsx:265 and 266). Every tier reads it. The walk met landings and marks. The pillar and star day lines are read by the same code."
         },
         {
           "field": "Void day line",
@@ -22864,7 +22864,7 @@
           "sel": "div.alp-sec > div.adb-flow > div.al-row > span.al-t",
           "flags": [],
           "flag_note": {},
-          "note": "Drawn only when the day falls in the reader's Void (m.isVoid), with the sign-void icon (AlmanacDayB1.jsx:251)."
+          "note": "Drawn only when the day falls in the reader's Void (m.isVoid), with the sign-void icon (AlmanacDayB1.jsx:252)."
         },
         {
           "field": "Advice line",
@@ -22901,7 +22901,7 @@
           "sel": "div.alp-sec > div.adb-flow > div.al-use.al-advice > p.al-t.al-use-t",
           "flags": [],
           "flag_note": {},
-          "note": "ruleLine() in almanacResolve.js:73: rule.{function}.{grow or release}, or rule.even. One action rule a period (ALM-AR1 A)."
+          "note": "ruleLine() in almanacResolve.js:123: rule.{function}.{grow or release}, or rule.even. One action rule a period (ALM-AR1 A)."
         }
       ],
       "fixed": {
@@ -22972,7 +22972,7 @@
           "sel": "main.al.adb.adb-page > div.alp-host > div.lf-bar > div.lf-prog",
           "flags": [],
           "flag_note": {},
-          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:63)."
+          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:64)."
         },
         {
           "field": "Eyebrow: the date and the element of the day",
@@ -23000,7 +23000,7 @@
           "sel": "div.alp-host > section.alp.paper > div.alp-sec > span.paper-ey",
           "flags": [],
           "flag_note": {},
-          "note": "Built in code: the weekday, the date and \"a {Element} day\" (AlmanacDayB1.jsx:242). The element is the period's own, picked by the calendar."
+          "note": "Built in code: the weekday, the date and \"a {Element} day\" (AlmanacDayB1.jsx:243). The element is the period's own, picked by the calendar."
         },
         {
           "field": "Week: element ink dot of each day",
@@ -23027,7 +23027,7 @@
           "sel": "div.alp-sec > div.al-signs > button.al-sc > span.al-dot.al-inkdot",
           "flags": [],
           "flag_note": {},
-          "note": "×7: the element of each day's stem, Monday to Sunday (Ribbon, AlmanacViews.jsx:217). A tap opens that day."
+          "note": "×7: the element of each day's stem, Monday to Sunday (Ribbon, AlmanacViews.jsx:223). A tap opens that day."
         },
         {
           "field": "Week: sign of each day's lead",
@@ -23075,7 +23075,7 @@
           "sel": "div.alp-sec > div.al-list > button.al-li > span.d",
           "flags": [],
           "flag_note": {},
-          "note": "×up to 6 rows: the loud days of the next five weeks (m.ahead, almanacResolve.js:158: loudness 4 or 5). A tap opens that day."
+          "note": "×up to 6 rows: the loud days of the next five weeks (m.ahead, almanacResolve.js:209: loudness 4 or 5). A tap opens that day."
         },
         {
           "field": "Days to plan around: element ink dot",
@@ -23151,7 +23151,7 @@
           "flag_note": {
             "SPECIAL_FAMILY": "FAMILY_PERIOD_POLE: Computed for a period, not a standing class of the chart. PERIOD_LEAD: Computed from a day against the chart."
           },
-          "note": "×up to 6 rows. headline() in almanacResolve.js:93 joins two units of TEMPLATED/tpl_almanac.json with \", and\" (line 103). The census gave ELEMENT_PAIR.head on some rows of this slot, which is wrong (QA2 note 1). The base holds both halves as one variable keyed by the lead: the first half is keyed by FAMILY·POLE (see disputes_3.md)."
+          "note": "×up to 6 rows. headline() in almanacResolve.js:96 joins two units of TEMPLATED/tpl_almanac.json with \", and\" (line 106). The census gave ELEMENT_PAIR.head on some rows of this slot, which is wrong (QA2 note 1). The base holds both halves as one variable keyed by the lead: the first half is keyed by FAMILY·POLE (see disputes_3.md)."
         }
       ],
       "fixed": {
@@ -23225,7 +23225,7 @@
           "sel": "main.al.adb.adb-page > div.alp-host > div.lf-bar > div.lf-prog",
           "flags": [],
           "flag_note": {},
-          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:63)."
+          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:64)."
         },
         {
           "field": "Loudness ripples",
@@ -23251,7 +23251,7 @@
           "flag_note": {
             "SPECIAL_FAMILY": "PERIOD: A calendar horizon, not a chart class. Where one archetype is written for a day and for a month, it is a form."
           },
-          "note": "Loud in AlmanacViews.jsx:80: 1 to 5 ripples from the score of the lead (engine/almanac/index.js:222)."
+          "note": "Loud in AlmanacViews.jsx:87: 1 to 5 ripples from the score of the lead (engine/almanac/index.js:222)."
         },
         {
           "field": "Energy rows: element ink dots",
@@ -23278,7 +23278,7 @@
           "sel": "div.alp-work.w# > div.al-card.al-work > div.al-row > span.al-dot.al-inkdot",
           "flags": [],
           "flag_note": {},
-          "note": "The element of the day's stem, and under it the element of its branch when the two differ (Workings, AlmanacViews.jsx:379 and 380)."
+          "note": "The element of the day's stem, and under it the element of its branch when the two differ (Workings, AlmanacViews.jsx:384 and 385)."
         },
         {
           "field": "Energy rows: grow or release arrow on each dot",
@@ -23334,7 +23334,7 @@
           "sel": "div.al-card.al-work > div.al-row > div.al-fx > b~18/600",
           "flags": [],
           "flag_note": {},
-          "note": "\"{El}\", \"{El}, over {El}\" when the branch matches, and \"{El} underneath\" (AlmanacViews.jsx:379 and 380)."
+          "note": "\"{El}\", \"{El}, over {El}\" when the branch matches, and \"{El} underneath\" (AlmanacViews.jsx:384 and 385)."
         },
         {
           "field": "Energy rows: function and what the reader does with it",
@@ -23382,7 +23382,7 @@
           "sel": "div.al-card.al-work > div.al-row > div.al-fx > svg",
           "flags": [],
           "flag_note": {},
-          "note": "FNI[e.fn] and FNI[e.fnGround] (AlmanacViews.jsx:41)."
+          "note": "FNI[e.fn] and FNI[e.fnGround] (AlmanacViews.jsx:46)."
         },
         {
           "field": "Energy line of the day",
@@ -23419,7 +23419,7 @@
             "NEW_AXIS": "FAMILY_ENERGY_STATE × 17 (to_write).",
             "SPECIAL_FAMILY": "FAMILY_ENERGY_STATE: Keyed by a computed state of a period (ENERGY_STATE)."
           },
-          "note": "energyLine() in almanacResolve.js:59: \"ENERGY {function} · day.{state}\", alternate a or b by the ten day cycle. Keyed by the function and the state of the energy for this chart."
+          "note": "energyLine() in almanacResolve.js:108: \"ENERGY {function} · day.{state}\", alternate a or b by the ten day cycle. Keyed by the function and the state of the energy for this chart."
         },
         {
           "field": "Ground line (the energy under it)",
@@ -23453,7 +23453,7 @@
           "flag_note": {
             "SPECIAL_FAMILY": "GROUND: Computed from a period's own stem and branch."
           },
-          "note": "groundLine() in almanacResolve.js:78: ground.{relation of the branch element to the stem element}."
+          "note": "groundLine() in almanacResolve.js:128: ground.{relation of the branch element to the stem element}."
         }
       ],
       "fixed": {
@@ -23472,7 +23472,7 @@
         ],
         "marks": []
       },
-      "note": "The first of three pages the Advisor door adds: the first box of Workings (AlmanacViews.jsx:374). One box a page (almanacDayB1.css:153)."
+      "note": "The first of three pages the Advisor door adds: the first box of Workings (AlmanacViews.jsx:379). One box a page (almanacDayB1.css:153)."
     },
     {
       "id": "almanac.day.sits.work.five",
@@ -23516,7 +23516,7 @@
           "sel": "main.al.adb.adb-page > div.alp-host > div.lf-bar > div.lf-prog",
           "flags": [],
           "flag_note": {},
-          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:63)."
+          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:64)."
         },
         {
           "field": "Five energies: share of each element (dot size and percent)",
@@ -23544,7 +23544,7 @@
           "sel": "div.alp-sec > div.alp-work.w# > div.al-card.al-work > div.al-five",
           "flags": [],
           "flag_note": {},
-          "note": "×5: ChartToday in AlmanacViews.jsx:97 sizes each ink dot by the element's share of the chart and prints the percent."
+          "note": "×5: ChartToday in AlmanacViews.jsx:104 sizes each ink dot by the element's share of the chart and prints the percent."
         },
         {
           "field": "Five energies: grow or release arrow",
@@ -23592,7 +23592,7 @@
           "sel": "div.al-five > div.al-fivecell > span.al-fivedot > b~19/600",
           "flags": [],
           "flag_note": {},
-          "note": "A plus beside each element the day's sign carries (AlmanacViews.jsx:105)."
+          "note": "A plus beside each element the day's sign carries (AlmanacViews.jsx:110)."
         }
       ],
       "fixed": {
@@ -23666,7 +23666,7 @@
           "sel": "main.al.adb.adb-page > div.alp-host > div.lf-bar > div.lf-prog",
           "flags": [],
           "flag_note": {},
-          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:63)."
+          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:64)."
         },
         {
           "field": "How often this lead comes round",
@@ -23712,7 +23712,7 @@
           "sel": "div.alp-sec > div.alp-work.w# > div.al-card.al-work > div.al-land",
           "flags": [],
           "flag_note": {},
-          "note": "LandMap in AlmanacViews.jsx:127: a line from the day's branch to each gate it bonds with."
+          "note": "LandMap in AlmanacViews.jsx:134: a line from the day's branch to each gate it bonds with."
         },
         {
           "field": "Landing map: sign on each line",
@@ -23878,7 +23878,7 @@
           "flag_note": {
             "SPECIAL_FAMILY": "EVENT_KIND: Computed from a period's branch against the chart."
           },
-          "note": "almanacResolve.js:86, drawn when the lead is a landing on a gate."
+          "note": "almanacResolve.js:136, drawn when the lead is a landing on a gate."
         }
       ],
       "fixed": {
@@ -24003,7 +24003,7 @@
           "sel": "div.ahb-tile.ahb-day > span.ahb-body > span.ahb-top > span.ahb-ey",
           "flags": [],
           "flag_note": {},
-          "note": "\"Today · Fri 4 Dec · a Water day\", built in AlmanacHubB1.jsx:59."
+          "note": "\"Today · Fri 4 Dec · a Water day\", built in AlmanacHubB1.jsx:60."
         },
         {
           "field": "Day tile: headline",
@@ -24048,7 +24048,7 @@
           "flag_note": {
             "SPECIAL_FAMILY": "FAMILY_PERIOD_POLE: Computed for a period, not a standing class of the chart. PERIOD_LEAD: Computed from a day against the chart."
           },
-          "note": "headline() in almanacResolve.js:93 joins two units of TEMPLATED/tpl_almanac.json with \", and\" (line 103). The census gave ELEMENT_PAIR.head on some rows of this slot, which is wrong (QA2 note 1). The base holds both halves as one variable keyed by the lead: the first half is keyed by FAMILY·POLE (see disputes_3.md)."
+          "note": "headline() in almanacResolve.js:96 joins two units of TEMPLATED/tpl_almanac.json with \", and\" (line 106). The census gave ELEMENT_PAIR.head on some rows of this slot, which is wrong (QA2 note 1). The base holds both halves as one variable keyed by the lead: the first half is keyed by FAMILY·POLE (see disputes_3.md)."
         },
         {
           "field": "Day tile: three keywords",
@@ -24091,7 +24091,7 @@
           "flag_note": {
             "SPECIAL_FAMILY": "PERIOD: A calendar horizon, not a chart class. Where one archetype is written for a day and for a month, it is a form."
           },
-          "note": "Words in AlmanacViews.jsx:306 calls periodKeywords(dm, stem, branch) (engine/functionMetrics.js:87). Two or three words, never written for the period: the reader's own bar names. \"Mind\" here is the function name."
+          "note": "Words in AlmanacViews.jsx:313 calls periodKeywords(dm, stem, branch) (engine/functionMetrics.js:87). Two or three words, never written for the period: the reader's own bar names. \"Mind\" here is the function name."
         },
         {
           "field": "Month tile: element ink dot",
@@ -24118,7 +24118,7 @@
           "sel": "main.al.ahb > div.ahb-tile.ahb-row.ahb-month > span.ahb-thumb > span.al-dot.al-inkdot",
           "flags": [],
           "flag_note": {},
-          "note": "The element of the month's stem (Dot, AlmanacViews.jsx:65)."
+          "note": "The element of the month's stem (Dot, AlmanacViews.jsx:72)."
         },
         {
           "field": "Month tile: painting",
@@ -24158,7 +24158,7 @@
           "sel": "div.ahb-tile.ahb-row.ahb-month > span.ahb-body > span.ahb-top > span.ahb-ey",
           "flags": [],
           "flag_note": {},
-          "note": "\"This month · 7 Nov to 6 Dec\": the first and last day of the solar month (AlmanacHubB1.jsx:64)."
+          "note": "\"This month · 7 Nov to 6 Dec\": the first and last day of the solar month (AlmanacHubB1.jsx:65)."
         },
         {
           "field": "Month tile: headline",
@@ -24203,7 +24203,7 @@
           "flag_note": {
             "SPECIAL_FAMILY": "FAMILY_PERIOD_POLE: Computed for a period, not a standing class of the chart. PERIOD_LEAD: Computed from a day against the chart."
           },
-          "note": "headline() in almanacResolve.js:93 joins two units of TEMPLATED/tpl_almanac.json with \", and\" (line 103). The census gave ELEMENT_PAIR.head on some rows of this slot, which is wrong (QA2 note 1). The base holds both halves as one variable keyed by the lead: the first half is keyed by FAMILY·POLE (see disputes_3.md)."
+          "note": "headline() in almanacResolve.js:96 joins two units of TEMPLATED/tpl_almanac.json with \", and\" (line 106). The census gave ELEMENT_PAIR.head on some rows of this slot, which is wrong (QA2 note 1). The base holds both halves as one variable keyed by the lead: the first half is keyed by FAMILY·POLE (see disputes_3.md)."
         },
         {
           "field": "Month tile: three keywords",
@@ -24246,7 +24246,7 @@
           "flag_note": {
             "SPECIAL_FAMILY": "PERIOD: A calendar horizon, not a chart class. Where one archetype is written for a day and for a month, it is a form."
           },
-          "note": "Words in AlmanacViews.jsx:306 calls periodKeywords(dm, stem, branch) (engine/functionMetrics.js:87). Two or three words, never written for the period: the reader's own bar names. \"Mind\" here is the function name."
+          "note": "Words in AlmanacViews.jsx:313 calls periodKeywords(dm, stem, branch) (engine/functionMetrics.js:87). Two or three words, never written for the period: the reader's own bar names. \"Mind\" here is the function name."
         },
         {
           "field": "Year tile: element ink dot",
@@ -24311,7 +24311,7 @@
             "NEW_AXIS": "JIAZI × 60 (to_write).",
             "SPECIAL_FAMILY": "JIAZI: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a reader who picks that year meets the page that says its reading is being written (almanac.year.unwritten)."
           },
-          "note": "AlmanacHubB1.jsx:37: useArtSrc(sectionArt(\"yearsign\", ...), periodArt(\"year\", el)). The same rule as the Year page."
+          "note": "AlmanacHubB1.jsx:38: useArtSrc(sectionArt(\"yearsign\", ...), periodArt(\"year\", el)). The same rule as the Year page."
         },
         {
           "field": "Year tile: eyebrow (the element of the year)",
@@ -24332,7 +24332,7 @@
           "sel": "div.ahb-tile.ahb-row.ahb-year > span.ahb-body > span.ahb-top > span.ahb-ey",
           "flags": [],
           "flag_note": {},
-          "note": "\"This year · a Fire year\" (AlmanacHubB1.jsx:65)."
+          "note": "\"This year · a Fire year\" (AlmanacHubB1.jsx:66)."
         },
         {
           "field": "Year tile: headline",
@@ -24377,7 +24377,7 @@
           "flag_note": {
             "SPECIAL_FAMILY": "FAMILY_PERIOD_POLE: Computed for a period, not a standing class of the chart. PERIOD_LEAD: Computed from a day against the chart."
           },
-          "note": "headline() in almanacResolve.js:93 joins two units of TEMPLATED/tpl_almanac.json with \", and\" (line 103). The census gave ELEMENT_PAIR.head on some rows of this slot, which is wrong (QA2 note 1). The base holds both halves as one variable keyed by the lead: the first half is keyed by FAMILY·POLE (see disputes_3.md). The year's tile reads the same head units as a day and a month."
+          "note": "headline() in almanacResolve.js:96 joins two units of TEMPLATED/tpl_almanac.json with \", and\" (line 106). The census gave ELEMENT_PAIR.head on some rows of this slot, which is wrong (QA2 note 1). The base holds both halves as one variable keyed by the lead: the first half is keyed by FAMILY·POLE (see disputes_3.md). The year's tile reads the same head units as a day and a month."
         },
         {
           "field": "Year tile: three keywords",
@@ -24420,7 +24420,7 @@
           "flag_note": {
             "SPECIAL_FAMILY": "PERIOD: A calendar horizon, not a chart class. Where one archetype is written for a day and for a month, it is a form."
           },
-          "note": "Words in AlmanacViews.jsx:306 calls periodKeywords(dm, stem, branch) (engine/functionMetrics.js:87). Two or three words, never written for the period: the reader's own bar names. \"Mind\" here is the function name."
+          "note": "Words in AlmanacViews.jsx:313 calls periodKeywords(dm, stem, branch) (engine/functionMetrics.js:87). Two or three words, never written for the period: the reader's own bar names. \"Mind\" here is the function name."
         },
         {
           "field": "Decade tile: element ink dot",
@@ -24447,7 +24447,7 @@
           "sel": "main.al.ahb > div.ahb-tile.ahb-decade > span.ahb-top > span.al-dot.al-inkdot",
           "flags": [],
           "flag_note": {},
-          "note": "The element of the stem of the decade the reader is in (almanacResolve.js:165)."
+          "note": "The element of the stem of the decade the reader is in (almanacResolve.js:216)."
         },
         {
           "field": "Decade tile: the years of the decade",
@@ -24467,7 +24467,7 @@
           "sel": "main.al.ahb > div.ahb-tile.ahb-decade > span.ahb-top > span.ahb-ey",
           "flags": [],
           "flag_note": {},
-          "note": "\"Life chapter · 2017 to 2026\": the first and last year of the decade the reader is in, from the chart's decades (AlmanacHubB1.jsx:68, almanacResolve.js:165)."
+          "note": "\"Life chapter · 2017 to 2026\": the first and last year of the decade the reader is in, from the chart's decades (AlmanacHubB1.jsx:69, almanacResolve.js:216)."
         },
         {
           "field": "Decade tile: year of the decade, in words and as beads",
@@ -24487,7 +24487,7 @@
           "sel": "main.al.ahb > div.ahb-tile.ahb-decade > span.ahb-drow > b.ahb-head.sm",
           "flags": [],
           "flag_note": {},
-          "note": "\"Year k of 10\" and BeadCount k of 10 (AlmanacHubB1.jsx:69). The census read the beads as a count of seats or stars, which is wrong (QA2 note 6)."
+          "note": "\"Year k of 10\" and BeadCount k of 10 (AlmanacHubB1.jsx:70). The census read the beads as a count of seats or stars, which is wrong (QA2 note 6)."
         }
       ],
       "fixed": {
@@ -24556,7 +24556,7 @@
           "sel": "div.el-frame > main.al.adb.amb > div.al-hero > span.al-dot.al-inkdot",
           "flags": [],
           "flag_note": {},
-          "note": "Hero in AlmanacViews.jsx:312 draws Dot for the element of the month's stem."
+          "note": "Hero in AlmanacViews.jsx:319 draws Dot for the element of the month's stem."
         },
         {
           "field": "Header: grow or release arrow on the dot",
@@ -24584,7 +24584,7 @@
           "sel": "div.al-hero > span.al-dot.al-inkdot > span.al-badge > svg",
           "flags": [],
           "flag_note": {},
-          "note": "Dot draws ar-up when the reader grows the element of the month, ar-down when the reader releases it, none when it is held even (AlmanacViews.jsx:70, sign from almanacContext)."
+          "note": "Dot draws ar-up when the reader grows the element of the month, ar-down when the reader releases it, none when it is held even (AlmanacViews.jsx:77, sign from almanacContext)."
         },
         {
           "field": "Header: eyebrow (the date and the element of the month)",
@@ -24657,7 +24657,7 @@
           "flag_note": {
             "SPECIAL_FAMILY": "FAMILY_PERIOD_POLE: Computed for a period, not a standing class of the chart. PERIOD_LEAD: Computed from a day against the chart."
           },
-          "note": "headline() in almanacResolve.js:93 joins two units of TEMPLATED/tpl_almanac.json with \", and\" (line 103). The census gave ELEMENT_PAIR.head on some rows of this slot, which is wrong (QA2 note 1). The base holds both halves as one variable keyed by the lead: the first half is keyed by FAMILY·POLE (see disputes_3.md)."
+          "note": "headline() in almanacResolve.js:96 joins two units of TEMPLATED/tpl_almanac.json with \", and\" (line 106). The census gave ELEMENT_PAIR.head on some rows of this slot, which is wrong (QA2 note 1). The base holds both halves as one variable keyed by the lead: the first half is keyed by FAMILY·POLE (see disputes_3.md)."
         },
         {
           "field": "Header: three keywords",
@@ -24700,7 +24700,7 @@
           "flag_note": {
             "SPECIAL_FAMILY": "PERIOD: A calendar horizon, not a chart class. Where one archetype is written for a day and for a month, it is a form."
           },
-          "note": "Words in AlmanacViews.jsx:306 calls periodKeywords(dm, stem, branch) (engine/functionMetrics.js:87). Two or three words, never written for the period: the reader's own bar names. \"Mind\" here is the function name."
+          "note": "Words in AlmanacViews.jsx:313 calls periodKeywords(dm, stem, branch) (engine/functionMetrics.js:87). Two or three words, never written for the period: the reader's own bar names. \"Mind\" here is the function name."
         },
         {
           "field": "Tile \"How it sits with you\": the lift in words",
@@ -24726,7 +24726,7 @@
           "flag_note": {
             "SPECIAL_FAMILY": "LIFT: A computed outcome of a period read against the chart."
           },
-          "note": "m.lift.word: LIFT_WORD[step] (almanacResolve.js:35 and 135)."
+          "note": "m.lift.word: LIFT_WORD[step] (almanacResolve.js:84 and 185)."
         },
         {
           "field": "Tile \"How it sits with you\": bead on the weighs to lifts thread",
@@ -24787,7 +24787,7 @@
           "flag_note": {
             "SPECIAL_FAMILY": "EVENT_KIND_GATE: Computed from a period against the chart."
           },
-          "note": "landing() in almanacResolve.js:82 picks one unit by what leads the period. The tile shows its first sentence (firstSentence). Free sees no line on this tile (AlmanacMonthB1.jsx:152: tease only for Seeker)."
+          "note": "landing() in almanacResolve.js:132 picks one unit by what leads the period. The tile shows its first sentence (firstSentence). Free sees no line on this tile (AlmanacMonthB1.jsx:152: tease only for Seeker)."
         },
         {
           "field": "Tile \"Where it lands\": headline",
@@ -24835,7 +24835,7 @@
           "sel": "div.adb-tile.adb-tile-cond.amb-tile-lands > div.amb-bars > div.amb-bar.d-{state} > span.amb-barlab",
           "flags": [],
           "flag_note": {},
-          "note": "×6 rows: Career, Wealth, Love, Family, Health, Mind (SIX, AlmanacMonthB1.jsx:39), sorted by weight, so the order changes with the month. \"Mind\" here is the part of life."
+          "note": "×6 rows: Career, Wealth, Love, Family, Health, Mind (SIX, AlmanacMonthB1.jsx:40), sorted by weight, so the order changes with the month. \"Mind\" here is the part of life."
         },
         {
           "field": "Tile \"Where it lands\": icon of each part of life",
@@ -24970,7 +24970,7 @@
           "sel": "main.al.adb.amb > div.alp-host > div.lf-bar > div.lf-prog",
           "flags": [],
           "flag_note": {},
-          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:63)."
+          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:64)."
         },
         {
           "field": "Part of life: name",
@@ -25107,7 +25107,7 @@
             "NEW_AXIS": "GOD_DOMAIN_PERIOD_SIDE × 60 (to_write).",
             "SPECIAL_FAMILY": "GOD_DOMAIN_PERIOD_SIDE: One of its parts is computed for the period (PERIOD_SIDE). EVENT_KIND_GATE: Computed from a period against the chart."
           },
-          "note": "\"{lean} over {ease off}\" (domainBoard, almanacResolve.js:101)."
+          "note": "\"{lean} over {ease off}\" (domainBoard, almanacResolve.js:151)."
         },
         {
           "field": "The other parts of life, named in a line",
@@ -25200,7 +25200,7 @@
           "sel": "main.al.adb.amb > div.alp-host > div.lf-bar > div.lf-prog",
           "flags": [],
           "flag_note": {},
-          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:63)."
+          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:64)."
         },
         {
           "field": "Eyebrow: the date and the element of the month",
@@ -25276,7 +25276,7 @@
           "sel": "div.paper-data > div.amb-bars > div.amb-bar.d-{state} > span.amb-barlab",
           "flags": [],
           "flag_note": {},
-          "note": "×6 rows: Career, Wealth, Love, Family, Health, Mind (SIX, AlmanacMonthB1.jsx:39), sorted by weight, so the order changes with the month. \"Mind\" here is the part of life."
+          "note": "×6 rows: Career, Wealth, Love, Family, Health, Mind (SIX, AlmanacMonthB1.jsx:40), sorted by weight, so the order changes with the month. \"Mind\" here is the part of life."
         },
         {
           "field": "Six parts of life: icon of each part of life",
@@ -25414,7 +25414,7 @@
           "sel": "main.al.adb.amb > div.alp-host > div.lf-bar > div.lf-prog",
           "flags": [],
           "flag_note": {},
-          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:63)."
+          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:64)."
         },
         {
           "field": "Eyebrow: the date and the element of the month",
@@ -25462,7 +25462,7 @@
           "sel": "div.alp-sec > div.al-list > div.al-li > span.d",
           "flags": [],
           "flag_note": {},
-          "note": "×up to 5 rows: the loud days still ahead in the month (m.marked, almanacResolve.js:176, and AlmanacMonthB1.jsx:93). Not tappable here."
+          "note": "×up to 5 rows: the loud days still ahead in the month (m.marked, almanacResolve.js:228, and AlmanacMonthB1.jsx:93). Not tappable here."
         },
         {
           "field": "Days to plan around this month: element ink dot",
@@ -25534,7 +25534,7 @@
           "flag_note": {
             "SPECIAL_FAMILY": "FAMILY_PERIOD_POLE: Computed for a period, not a standing class of the chart. PERIOD_LEAD: Computed from a day against the chart."
           },
-          "note": "×up to 5 rows. headline() in almanacResolve.js:93 joins two units of TEMPLATED/tpl_almanac.json with \", and\" (line 103). The census gave ELEMENT_PAIR.head on some rows of this slot, which is wrong (QA2 note 1). The base holds both halves as one variable keyed by the lead: the first half is keyed by FAMILY·POLE (see disputes_3.md)."
+          "note": "×up to 5 rows. headline() in almanacResolve.js:96 joins two units of TEMPLATED/tpl_almanac.json with \", and\" (line 106). The census gave ELEMENT_PAIR.head on some rows of this slot, which is wrong (QA2 note 1). The base holds both halves as one variable keyed by the lead: the first half is keyed by FAMILY·POLE (see disputes_3.md)."
         },
         {
           "field": "Codex door: the topic it names",
@@ -25636,7 +25636,7 @@
           "sel": "main.al.adb.amb > div.alp-host > div.lf-bar > div.lf-prog",
           "flags": [],
           "flag_note": {},
-          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:63)."
+          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:64)."
         },
         {
           "field": "Painting of the month",
@@ -25710,7 +25710,7 @@
           "flag_note": {
             "SPECIAL_FAMILY": "TIME_SPAN: A span of the calendar set against the chart, not a chart class. Nothing is written for it: the lift is a metric."
           },
-          "note": "Meter in AlmanacViews.jsx:81: ThreadBead at step + 1 of 5."
+          "note": "Meter in AlmanacViews.jsx:88: ThreadBead at step + 1 of 5."
         },
         {
           "field": "Weighs to lifts thread: the lift in words",
@@ -25736,7 +25736,7 @@
           "flag_note": {
             "SPECIAL_FAMILY": "LIFT: A computed outcome of a period read against the chart."
           },
-          "note": "LIFT_WORD[step] (almanacResolve.js:35)."
+          "note": "LIFT_WORD[step] (almanacResolve.js:84)."
         },
         {
           "field": "Month reading: what leads the month",
@@ -25786,7 +25786,7 @@
             "NEW_AXIS": "FAMILY_ENERGY_STATE × 17 (to_write).",
             "SPECIAL_FAMILY": "EVENT_KIND_GATE: Computed from a period against the chart. FAMILY_ENERGY_STATE: Keyed by a computed state of a period (ENERGY_STATE)."
           },
-          "note": "landing() in almanacResolve.js:82 picks one unit by what leads the period. Seeker and Advisor read it (AlmanacMonthB1.jsx:100). Free reads the thread and the advice, then a lock line. The planned portrait is what Free is to read in this place."
+          "note": "landing() in almanacResolve.js:132 picks one unit by what leads the period. Seeker and Advisor read it (AlmanacMonthB1.jsx:100). Free reads the thread and the advice, then a lock line. The planned portrait is what Free is to read in this place."
         },
         {
           "field": "Advice line",
@@ -25823,7 +25823,7 @@
           "sel": "section.alp.paper > div.alp-sec.glue > div.al-use.al-advice > p.al-t.al-use-t",
           "flags": [],
           "flag_note": {},
-          "note": "ruleLine() in almanacResolve.js:73: rule.{function}.{grow or release}, or rule.even. One action rule a period (ALM-AR1 A)."
+          "note": "ruleLine() in almanacResolve.js:123: rule.{function}.{grow or release}, or rule.even. One action rule a period (ALM-AR1 A)."
         }
       ],
       "fixed": {
@@ -25891,7 +25891,7 @@
           "sel": "main.al.adb.amb > div.alp-host > div.lf-bar > div.lf-prog",
           "flags": [],
           "flag_note": {},
-          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:63)."
+          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:64)."
         },
         {
           "field": "Loudness ripples",
@@ -25917,7 +25917,7 @@
           "flag_note": {
             "SPECIAL_FAMILY": "PERIOD: A calendar horizon, not a chart class. Where one archetype is written for a day and for a month, it is a form."
           },
-          "note": "Loud in AlmanacViews.jsx:80: 1 to 5 ripples from the score of the lead (engine/almanac/index.js:222)."
+          "note": "Loud in AlmanacViews.jsx:87: 1 to 5 ripples from the score of the lead (engine/almanac/index.js:222)."
         },
         {
           "field": "Energy rows: element ink dots",
@@ -25944,7 +25944,7 @@
           "sel": "div.alp-work.w# > div.al-card.al-work > div.al-row > span.al-dot.al-inkdot",
           "flags": [],
           "flag_note": {},
-          "note": "The element of the month's stem, and under it the element of its branch when the two differ (Workings, AlmanacViews.jsx:379 and 380)."
+          "note": "The element of the month's stem, and under it the element of its branch when the two differ (Workings, AlmanacViews.jsx:384 and 385)."
         },
         {
           "field": "Energy rows: grow or release arrow on each dot",
@@ -26000,7 +26000,7 @@
           "sel": "div.al-card.al-work > div.al-row > div.al-fx > b~18/600",
           "flags": [],
           "flag_note": {},
-          "note": "\"{El}\", \"{El}, over {El}\" when the branch matches, and \"{El} underneath\" (AlmanacViews.jsx:379 and 380)."
+          "note": "\"{El}\", \"{El}, over {El}\" when the branch matches, and \"{El} underneath\" (AlmanacViews.jsx:384 and 385)."
         },
         {
           "field": "Energy rows: function and what the reader does with it",
@@ -26048,7 +26048,7 @@
           "sel": "div.al-card.al-work > div.al-row > div.al-fx > svg",
           "flags": [],
           "flag_note": {},
-          "note": "FNI[e.fn] and FNI[e.fnGround] (AlmanacViews.jsx:41)."
+          "note": "FNI[e.fn] and FNI[e.fnGround] (AlmanacViews.jsx:46)."
         },
         {
           "field": "Energy line of the month",
@@ -26085,7 +26085,7 @@
             "NEW_AXIS": "FAMILY_ENERGY_STATE × 17 (to_write).",
             "SPECIAL_FAMILY": "FAMILY_ENERGY_STATE: Keyed by a computed state of a period (ENERGY_STATE)."
           },
-          "note": "energyLine() in almanacResolve.js:59: \"ENERGY {function} · month.{state}\", with the b line for a yin month. Keyed by the function and the state of the energy for this chart."
+          "note": "energyLine() in almanacResolve.js:108: \"ENERGY {function} · month.{state}\", with the b line for a yin month. Keyed by the function and the state of the energy for this chart."
         },
         {
           "field": "Ground line (the energy under it)",
@@ -26119,7 +26119,7 @@
           "flag_note": {
             "SPECIAL_FAMILY": "GROUND: Computed from a period's own stem and branch."
           },
-          "note": "groundLine() in almanacResolve.js:78: ground.{relation of the branch element to the stem element}."
+          "note": "groundLine() in almanacResolve.js:128: ground.{relation of the branch element to the stem element}."
         }
       ],
       "fixed": {
@@ -26138,7 +26138,7 @@
         ],
         "marks": []
       },
-      "note": "The first of three pages the Advisor door adds: the first box of Workings (AlmanacViews.jsx:374). One box a page (almanacDayB1.css:153)."
+      "note": "The first of three pages the Advisor door adds: the first box of Workings (AlmanacViews.jsx:379). One box a page (almanacDayB1.css:153)."
     },
     {
       "id": "almanac.month.sits.work.five",
@@ -26182,7 +26182,7 @@
           "sel": "main.al.adb.amb > div.alp-host > div.lf-bar > div.lf-prog",
           "flags": [],
           "flag_note": {},
-          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:63)."
+          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:64)."
         },
         {
           "field": "Five energies: share of each element (dot size and percent)",
@@ -26210,7 +26210,7 @@
           "sel": "div.alp-sec > div.alp-work.w# > div.al-card.al-work > div.al-five",
           "flags": [],
           "flag_note": {},
-          "note": "×5: ChartToday in AlmanacViews.jsx:97 sizes each ink dot by the element's share of the chart and prints the percent."
+          "note": "×5: ChartToday in AlmanacViews.jsx:104 sizes each ink dot by the element's share of the chart and prints the percent."
         },
         {
           "field": "Five energies: grow or release arrow",
@@ -26258,7 +26258,7 @@
           "sel": "div.al-five > div.al-fivecell > span.al-fivedot > b~19/600",
           "flags": [],
           "flag_note": {},
-          "note": "A plus beside each element the month's sign carries (AlmanacViews.jsx:105)."
+          "note": "A plus beside each element the month's sign carries (AlmanacViews.jsx:110)."
         },
         {
           "field": "Birth season slots: the elements the season asks for",
@@ -26286,7 +26286,7 @@
           "sel": "div.al-card.al-work > div.al-slots > span.al-slot.wash.s-met > svg",
           "flags": [],
           "flag_note": {},
-          "note": "One slot for each stem the reader's birth season asks for first (seasonSlots, almanacResolve.js:126, from the season table of the Blueprint). Drawn on the month only (AlmanacViews.jsx:386)."
+          "note": "One slot for each stem the reader's birth season asks for first (seasonSlots, almanacResolve.js:176, from the season table of the Blueprint). Drawn on the month only (AlmanacViews.jsx:392)."
         },
         {
           "field": "Birth season line",
@@ -26314,7 +26314,7 @@
           "sel": "div.alp-work.w# > div.al-card.al-work > div.al-slots > span.al-t",
           "flags": [],
           "flag_note": {},
-          "note": "AlmanacViews.jsx:388."
+          "note": "AlmanacViews.jsx:393."
         }
       ],
       "fixed": {
@@ -26389,7 +26389,7 @@
           "sel": "main.al.adb.amb > div.alp-host > div.lf-bar > div.lf-prog",
           "flags": [],
           "flag_note": {},
-          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:63)."
+          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:64)."
         },
         {
           "field": "How often this lead comes round",
@@ -26435,7 +26435,7 @@
           "sel": "div.alp-sec > div.alp-work.w# > div.al-card.al-work > div.al-land",
           "flags": [],
           "flag_note": {},
-          "note": "LandMap in AlmanacViews.jsx:127: a line from the month's branch to each gate it bonds with."
+          "note": "LandMap in AlmanacViews.jsx:134: a line from the month's branch to each gate it bonds with."
         },
         {
           "field": "Landing map: sign on each line",
@@ -26601,7 +26601,7 @@
           "flag_note": {
             "SPECIAL_FAMILY": "EVENT_KIND: Computed from a period's branch against the chart."
           },
-          "note": "almanacResolve.js:86, drawn when the lead is a landing on a gate."
+          "note": "almanacResolve.js:136, drawn when the lead is a landing on a gate."
         }
       ],
       "fixed": {
@@ -26684,7 +26684,7 @@
             "NEW_AXIS": "JIAZI × 60 (to_write).",
             "SPECIAL_FAMILY": "JIAZI: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a reader who picks that year meets the page that says its reading is being written (almanac.year.unwritten)."
           },
-          "note": "×3 tabs: the year before, this year, the year after. Each prints the element and the animal of that year (AlmanacYearB2.jsx:91, YearSwitch in AlmanacViews.jsx:506). Free sees the two outer tabs locked. A paid tier sees the year after from 1 July."
+          "note": "×3 tabs: the year before, this year, the year after. Each prints the element and the animal of that year (AlmanacYearB2.jsx:91, YearSwitch in AlmanacViews.jsx:511). Free sees the two outer tabs locked. A paid tier sees the year after from 1 July."
         },
         {
           "field": "Energy tile: scroll strip",
@@ -26761,7 +26761,7 @@
           "sel": "div.yc-tile.yc-tile-energy > span.yc-tbody > span.yc-tfn > span.al-dot.al-inkdot",
           "flags": [],
           "flag_note": {},
-          "note": "Dot, AlmanacViews.jsx:65: the ink dot of the element with its mark on it."
+          "note": "Dot, AlmanacViews.jsx:72: the ink dot of the element with its mark on it."
         },
         {
           "field": "Energy tile: function line",
@@ -26838,7 +26838,7 @@
           "flag_note": {
             "SPECIAL_FAMILY": "PERIOD: A calendar horizon, not a chart class. Where one archetype is written for a day and for a month, it is a form."
           },
-          "note": "Two or three words. periodKeywords (engine/functionMetrics.js:87) takes the bar names of two gods and the name of the function. Read from AlmanacViews.jsx:306 Words."
+          "note": "Two or three words. periodKeywords (engine/functionMetrics.js:87) takes the bar names of two gods and the name of the function. Read from AlmanacViews.jsx:313 Words."
         },
         {
           "field": "Energy tile: lift bead",
@@ -26864,7 +26864,7 @@
           "flag_note": {
             "SPECIAL_FAMILY": "TIME_SPAN: A span of the calendar set against the chart, not a chart class. Nothing is written for it: the lift is a metric."
           },
-          "note": "liftOf (engine/almanac/index.js) gives one of five steps for the year. Meter, AlmanacViews.jsx:81. The bead stands at one of five places on the thread."
+          "note": "liftOf (engine/almanac/index.js) gives one of five steps for the year. Meter, AlmanacViews.jsx:88. The bead stands at one of five places on the thread."
         },
         {
           "field": "Energy tile: lift word",
@@ -26928,7 +26928,7 @@
             "NEW_AXIS": "JIAZI × 60 (to_write).",
             "SPECIAL_FAMILY": "JIAZI: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a reader who picks that year meets the page that says its reading is being written (almanac.year.unwritten)."
           },
-          "note": "YearArt, AlmanacViews.jsx:301: sectionArt yearsign `{element}_{animal}`, else sectionArt year `{element}`. Planned: one painting a year sign (ASR-3 A). Of the three years the switch shows, the Fire Horse is painted. The Fire Goat is due before 4 February 2027."
+          "note": "YearArt, AlmanacViews.jsx:308: sectionArt yearsign `{element}_{animal}`, else sectionArt year `{element}`. Planned: one painting a year sign (ASR-3 A). Of the three years the switch shows, the Fire Horse is painted. The Fire Goat is due before 4 February 2027."
         },
         {
           "field": "Zodiac tile: the animal of the year",
@@ -27043,7 +27043,7 @@
           "sel": "div.yc-bars > div.yc-bar.d-{state} > span.yc-barlab > svg",
           "flags": [],
           "flag_note": {},
-          "note": "×6 rows. DOMI, AlmanacViews.jsx:40."
+          "note": "×6 rows. DOMI, AlmanacViews.jsx:45."
         },
         {
           "field": "Measures tile: weight stroke",
@@ -27293,7 +27293,7 @@
           "sel": "section.alp.paper.yc-unwritten > div.alp-sec > span.yc-pfn > span.al-dot.al-inkdot",
           "flags": [],
           "flag_note": {},
-          "note": "Dot, AlmanacViews.jsx:65: the ink dot of the element with its mark on it."
+          "note": "Dot, AlmanacViews.jsx:72: the ink dot of the element with its mark on it."
         },
         {
           "field": "Function line",
@@ -27692,7 +27692,7 @@
           "sel": "div.alp-sec > div.yc-openrow > span.yc-pfn > span.al-dot.al-inkdot",
           "flags": [],
           "flag_note": {},
-          "note": "Dot, AlmanacViews.jsx:65: the ink dot of the element with its mark on it."
+          "note": "Dot, AlmanacViews.jsx:72: the ink dot of the element with its mark on it."
         },
         {
           "field": "Function line",
@@ -27769,7 +27769,7 @@
           "flag_note": {
             "SPECIAL_FAMILY": "PERIOD: A calendar horizon, not a chart class. Where one archetype is written for a day and for a month, it is a form."
           },
-          "note": "Two or three words. periodKeywords (engine/functionMetrics.js:87) takes the bar names of two gods and the name of the function. Read from AlmanacViews.jsx:306 Words."
+          "note": "Two or three words. periodKeywords (engine/functionMetrics.js:87) takes the bar names of two gods and the name of the function. Read from AlmanacViews.jsx:313 Words."
         },
         {
           "field": "Contents: section titles under each part",
@@ -27885,7 +27885,7 @@
             "NEW_AXIS": "WORLD_YEAR × 9 (to_write).",
             "SPECIAL_FAMILY": "YEAR_REACTION_FAMILY: Computed from the year against the chart. WORLD_YEAR: A calendar class that grows: one entry a year, nine entered. HEXAGRAM: Keyed by an outcome the engine works out from the chart and the year, not by a standing class of the chart."
           },
-          "note": "×4 rows. Each row joins the titles of its sections with a middle dot (PagedReading, AlmanacDayB1.jsx:139). The part names are fixed labels."
+          "note": "×4 rows. Each row joins the titles of its sections with a middle dot (PagedReading, AlmanacDayB1.jsx:146). The part names are fixed labels."
         }
       ],
       "fixed": {
@@ -28109,7 +28109,7 @@
           "flag_note": {
             "SPECIAL_FAMILY": "TIME_SPAN: A span of the calendar set against the chart, not a chart class. Nothing is written for it: the lift is a metric."
           },
-          "note": "liftOf (engine/almanac/index.js) gives one of five steps for the year. Meter, AlmanacViews.jsx:81."
+          "note": "liftOf (engine/almanac/index.js) gives one of five steps for the year. Meter, AlmanacViews.jsx:88."
         },
         {
           "field": "Lift word",
@@ -29906,7 +29906,7 @@
           "sel": "section.alp.paper > div.alp-sec > div.paper-data > div.al-signs",
           "flags": [],
           "flag_note": {},
-          "note": "×12 cells. Ribbon, AlmanacViews.jsx:217: each month of the year shows the ink dot of its element (m.months, almanacResolve.js:182)."
+          "note": "×12 cells. Ribbon, AlmanacViews.jsx:223: each month of the year shows the ink dot of its element (m.months, almanacResolve.js:233)."
         },
         {
           "field": "Month strip: month letter",
@@ -29952,7 +29952,7 @@
           "flag_note": {
             "SPECIAL_FAMILY": "DAY_SIGN: Keyed by a day's computed lead."
           },
-          "note": "Shown when the month is loud enough (loud 2 or more). Sign, AlmanacViews.jsx:51: the kind of the lead of the month. A month takes six landings or Void, never a star."
+          "note": "Shown when the month is loud enough (loud 2 or more). Sign, AlmanacViews.jsx:56: the kind of the lead of the month. A month takes six landings or Void, never a star."
         },
         {
           "field": "Decade heading: year of the decade",
@@ -29972,7 +29972,7 @@
           "sel": "div.alp-host > section.alp.paper > div.alp-sec > h2.paper-h2.yc-h2",
           "flags": [],
           "flag_note": {},
-          "note": "`Your decade, year {k} of 10` (AlmanacYearB2.jsx:266), k from m.decade.yearOf (almanacResolve.js:194)."
+          "note": "`Your decade, year {k} of 10` (AlmanacYearB2.jsx:266), k from m.decade.yearOf (almanacResolve.js:248)."
         },
         {
           "field": "Decade beads",
@@ -30040,7 +30040,7 @@
           "sel": "div.paper-data.yc-decade > div.al-list > div.al-li > span.al-dot.al-inkdot",
           "flags": [],
           "flag_note": {},
-          "note": "Dot, AlmanacViews.jsx:65: the ink dot of the element with its mark on it."
+          "note": "Dot, AlmanacViews.jsx:72: the ink dot of the element with its mark on it."
         },
         {
           "field": "What lies ahead: line",
@@ -35750,7 +35750,7 @@
     {
       "id": "almanac.day.sits.days",
       "into": "almanac.day.sits.week",
-      "why": "The section \"Days to plan around\" has no page start. It sits under \"Your week\" when it fits and takes a page of its own when it does not (AlmanacDayB1.jsx:282). It is bound once, on almanac.day.sits.week (QA2 section 5 and note 10).",
+      "why": "The section \"Days to plan around\" has no page start. It sits under \"Your week\" when it fits and takes a page of its own when it does not (AlmanacDayB1.jsx:283). It is bound once, on almanac.day.sits.week (QA2 section 5 and note 10).",
       "by": "2P3"
     }
   ]

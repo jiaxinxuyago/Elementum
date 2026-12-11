@@ -22,7 +22,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Lives today | station: `TEMPLATED/tpl_depth.json`, key `units["TEMPLATED tpl_depth · bond.none_hard"]` |
 | New since the Beta 1 design | yes: the old map did not hold it |
 | Flags | `AXIS_CHANGED`: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. |
-| Notes | One line, drawn when no clash, punishment or harm sits between the gates (components/reading/depthResolve.js:336). The station also holds bond.none_hard.nohour since 2026-12-04, a version for a reader with no birth hour. No code builds its key: it is stored and unread (ENG-Q3), so it is counted as out of reach and not as a unit. |
+| Notes | One line, drawn when no clash, punishment or harm sits between the gates (components/reading/depthResolve.js:317). The station also holds bond.none_hard.nohour since 2026-12-04, a version for a reader with no birth hour. No code builds its key: it is stored and unread (ENG-Q3), so it is counted as out of reach and not as a unit. |
 
 ## Fields that draw it
 

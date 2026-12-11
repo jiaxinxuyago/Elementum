@@ -22,7 +22,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Lives today | station: `TEMPLATED/tpl_almanac.json`, key `units["TEMPLATED tpl_almanac · head.energy.{function}.{grow\|release\|even}"]` |
 | New since the Beta 1 design | yes: the old map did not hold it |
 | Flags | `SPECIAL_FAMILY`: FAMILY_PERIOD_POLE: Computed for a period, not a standing class of the chart. |
-| Notes | The first half of a period's headline (almanacResolve.js:49), with the element name set in. 13 cells met and 15 written: mind.even and order.even are never reached. |
+| Notes | The first half of a period's headline (almanacResolve.js:98), with the element name set in. 13 cells met and 15 written: mind.even and order.even are never reached. |
 
 ## Fields that draw it
 

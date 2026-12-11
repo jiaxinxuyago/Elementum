@@ -27,7 +27,7 @@
     "flag_note": {
       "SPECIAL_FAMILY": "FAMILY_PERIOD_POLE: Computed for a period, not a standing class of the chart."
     },
-    "notes": "The first half of a period's headline (almanacResolve.js:49), with the element name set in. 13 cells met and 15 written: mind.even and order.even are never reached.",
+    "notes": "The first half of a period's headline (almanacResolve.js:98), with the element name set in. 13 cells met and 15 written: mind.even and order.even are never reached.",
     "pages": [
       "almanac.day",
       "almanac.day.sits.week",

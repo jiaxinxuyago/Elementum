@@ -14,7 +14,7 @@
     "form_axis": null,
     "alternates": 1,
     "units": 36,
-    "units_reason": "Units 36, not 37: a quiet period has no second half. 24 landings, 4 marks, 5 star days, return, turned and Void (almanacResolve.js:52 to 56).",
+    "units_reason": "Units 36, not 37: a quiet period has no second half. 24 landings, 4 marks, 5 star days, return, turned and Void (almanacResolve.js:101 to 105).",
     "written": 36,
     "missing": 0,
     "written_unreachable": 1,
@@ -30,7 +30,7 @@
     "flag_note": {
       "SPECIAL_FAMILY": "PERIOD_LEAD: Computed from a day against the chart."
     },
-    "notes": "Units 36, not 37: a quiet period has no second half. 24 landings, 4 marks, 5 star days, return, turned and Void (almanacResolve.js:52 to 56). head.mark.decade is written and never met: a new decade falls on the birthday and the birthday mark leads. To write: 36 of 37. Left out: quiet. A quiet period has no second half.",
+    "notes": "Units 36, not 37: a quiet period has no second half. 24 landings, 4 marks, 5 star days, return, turned and Void (almanacResolve.js:101 to 105). head.mark.decade is written and never met: a new decade falls on the birthday and the birthday mark leads. To write: 36 of 37. Left out: quiet. A quiet period has no second half.",
     "pages": [
       "almanac.day",
       "almanac.day.sits.week",

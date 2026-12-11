@@ -14,7 +14,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Count | 2 |
 | Members | `helping`, `heavy` |
 | Basis | 喜忌 of a passing period: heavy when its element is one the chart releases, helping otherwise. Two sides. |
-| Proof of the count | src/components/reading/domainsResolve.js · decadePole:74 to 79: heavy for an energy to release and for the core of a chart that is not Underfueled, helping for every other energy, one held even or absent included. components/dashboard/almanac/almanacResolve.js:102 with engine/almanac/index.js:225: helping whenever the sign is zero or above. The two homes disagree on the own element of a Balanced chart (see FOUND_ON_THE_WAY.md). REA_01 does not name it |
+| Proof of the count | src/components/reading/domainsResolve.js · decadePole:74 to 79: heavy for an energy to release and for the core of a chart that is not Underfueled, helping for every other energy, one held even or absent included. components/dashboard/almanac/almanacResolve.js:152 with engine/almanac/index.js:225: helping whenever the sign is zero or above. The two homes disagree on the own element of a Balanced chart (see FOUND_ON_THE_WAY.md). REA_01 does not name it |
 | Station folder | none yet |
 | Folder of its templates | `by_axis/json/PERIOD_SIDE/` |
 | Status | live |
