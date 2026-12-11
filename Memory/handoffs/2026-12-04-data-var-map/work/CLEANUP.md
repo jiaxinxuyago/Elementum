@@ -62,3 +62,5 @@
 - B33 check N5: commit 5a76d3c2's message says a twin tool run would remove the four record rows. At 9483d6d1 it does not. The deletion is right, the message is loose.
 - F21 check note 1: a dev profile that healed from the F20 worker keeps its `elementum-art-v2` cache (61 entries in the check's run). No route reads it and nothing deletes it on dev. push-sw.js is shared with live, where v2 is the live cache, so a delete there would need a dev-only guard.
 - F21 check note 2: the dev link no longer opens offline, and caches no painting. Offline and painting-cache checks belong on a live-mode build now.
+- Q49 tools check N3: `ComparativeAnalysis/Prompts/assemble.mjs:91` LEGACY T5 is named `STEM_BAND.yourNature_desc+self_card`, which now builds through the alias with the live template. A future `--legacy` run would rewrite `out/T5.meta.json` with field `STEM_BAND.yourNature_desc`, not what was filed.
+- Q49 tools check N4: `ComparativeAnalysis/Prompts/selftest.mjs:17-18` exits 0 even when originals fail their own gate (older than Q49).
