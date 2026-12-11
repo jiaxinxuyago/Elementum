@@ -280,10 +280,10 @@ export default function AlmanacDayB1({ onBack, onOpenCodex, kit }) {
         <h2 className="paper-h alp-h">Your week</h2>
         <Ribbon items={m.week} now={date} onPick={pick} note="Tap a day to open it." />
       </> } : null,
-      adv ? { key: 'ahead', node: <>
+      adv ? (!m.ahead.length || m.ahead.some((a) => a.head.text) ? { key: 'ahead', node: <>
         <span className="paper-ey">Days to plan around · the next five weeks</span>
-        <div className="al-list">{m.ahead.map((a) => <button type="button" key={a.date} className="al-li" onClick={() => pick(a.date)}><span className="d">{fmt(a.date)}</span><Dot el={a.el} size={22} /><span>{a.head.text}</span></button>)}</div>
-      </> } : seeker ? { key: 'lock-advisor', node: <Lock tier="Advisor" what="The days to plan around in the next five weeks open with Advisor." /> } : null,
+        <div className="al-list">{m.ahead.filter((a) => a.head.text).map((a) => <button type="button" key={a.date} className="al-li" onClick={() => pick(a.date)}><span className="d">{fmt(a.date)}</span><Dot el={a.el} size={22} /><span>{a.head.text}</span></button>)}</div>
+      </> } : null) : seeker ? { key: 'lock-advisor', node: <Lock tier="Advisor" what="The days to plan around in the next five weeks open with Advisor." /> } : null,
       { key: 'behind', node: <Behind hor="day" tier={tier} open={work} onToggle={() => setWork((v) => !v)} onOpenCodex={onOpenCodex} codexKey={codexKey} /> },
       // the Advisor's workings open as pages of their own, one box a page, and the reader turns to the first
       ...(adv && work ? [1, 2, 3].map((n) => ({ key: `work-${n}`, start: true, node: <div className={`alp-work w${n}`}><span className="paper-ey">Behind this reading</span><Workings m={m} who="today" what="today" /></div> })) : []),

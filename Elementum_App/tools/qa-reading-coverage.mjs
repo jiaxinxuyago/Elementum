@@ -54,6 +54,8 @@ function walk(section, v, path = '', seen = new WeakSet()) {
     const key = v.key || (v.keys || []).join(' + ') || path;
     line(section, key, !v.draft && !!(v.text || v.lean || v.over), v.draft ? 'draft stand-in (not written)' : 'empty text', String(v.text || '').slice(0, 140));
   }
+  // the units a page leaves out because the station does not hold them: the model lists their keys under `misses` (owner Q49)
+  if (Array.isArray(v.misses)) for (const k of v.misses) line(section, k, false, 'not written (left out of the page)', '');
   if (Array.isArray(v)) v.forEach((x, i) => walk(section, x, `${path}[${i}]`, seen));
   else for (const [k, x] of Object.entries(v)) if (k !== 'chart' && k !== 'ctx') walk(section, x, path ? `${path}.${k}` : k, seen);
 }

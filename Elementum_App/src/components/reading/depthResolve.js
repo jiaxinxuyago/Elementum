@@ -53,14 +53,20 @@ const FAMILY_OF = { 比肩: 'self', 劫财: 'self', 食神: 'output', 伤官: 'o
 /** A unit by station key: the written text, or no text when the station does not hold it. */
 const unit = (key) => { const t = stationWords(key); return t ? { key, text: t, draft: false } : { key, text: null, draft: true }; };
 
-/** A slot template by station key ({god}, {when} …), filled; no text when the station does not hold it. */
+/** A slot template by station key ({god}, {when} …), filled; no text when the station does not hold it, or holds no word for one of its slots. */
 const fill = (key, slots) => {
   const t = stationWords(key);
-  if (!t) return { key, text: null, draft: true };
-  return { key, text: t.replace(/\{(\w+)\}/g, (m, k) => (slots[k] ?? m)), draft: false };
+  if (!t || [...t.matchAll(/\{(\w+)\}/g)].some(([, k]) => slots[k] == null)) return { key, text: null, draft: true };
+  return { key, text: t.replace(/\{(\w+)\}/g, (m, k) => slots[k]), draft: false };
 };
-// a unit that is the whole of an optional block, or the body of a list row: none when the station does not hold it
-const said = (u) => (u?.text ? u : null);
+// The keys of the units a page leaves out because the station does not hold them (owner Q49): a list row or a whole
+// block draws nothing, and the page model lists its key under `misses` for the coverage tools. No view reads it.
+let MISS = null;
+const missed = (...us) => { for (const u of us) if (u && !u.text && MISS) MISS.push(u.key); };
+// a unit that is the whole of an optional block: none when the station does not hold it
+const said = (u) => { if (u?.text) return u; missed(u); return null; };
+// the rows of a list whose unit the station holds
+const kept = (list) => list.filter((x) => { if (x.text) return true; missed(x); return false; });
 
 /** Where the reader stands in a gate: lived, now or coming. */
 export function gateTense(g, age) {
@@ -103,6 +109,7 @@ const voidNote = (form, tense) => { const k = `TEMPLATED tpl_stars · star_void.
  * Empty Seat (空亡); S6 the years are this year and the next four.
  */
 export function resolveStars(chart, opts = {}) {
+  MISS = [];
   const c = context(chart, opts); const { age, birthYear, nowYear, luck, cur } = c;
   const natal = starsOf(chart, { hourUnknown: c.hourUnknown });
   const empty = voidOf(chart.pillars.day);
@@ -120,7 +127,8 @@ export function resolveStars(chart, opts = {}) {
         emptyNote: onEmpty ? voidNote(s.kind === 'help' ? 'help' : 'test', t) : null };
     }),
   });
-  const cards = [...byId.values()].map(card);
+  // a guest with no line and no reading the station holds is left out, card and chip
+  const cards = [...byId.values()].map(card).filter((s) => { if (s.line.text || s.readings.some((r) => r.text)) return true; missed(s.line, ...s.readings); return false; });
   // the Empty Seat note (owner ST-3 A, 2026-12-01): once per card, under the last reading that carries it; when three or
   // more cards carry it, once only, on the Empty Seat's own card (a `star_void.own` unit if one is written, else the test form)
   const noted = cards.filter((s) => s.readings.some((r) => r.emptyNote));
@@ -163,12 +171,13 @@ export function resolveStars(chart, opts = {}) {
   }
   // by year: one row per guest, with every year it visits in its label (owner ST-6 A, 2026-12-01), in order of first visit
   const yearStars = [];
-  for (const r of yearRows) { const g = yearStars.find((x) => x.id === r.id); if (g) g.years.push(r.year); else yearStars.push({ ...r, years: [r.year] }); }
+  for (const r of yearRows.filter((x) => { if (x.reading.text) return true; missed(x.reading); return false; })) { const g = yearStars.find((x) => x.id === r.id); if (g) g.years.push(r.year); else yearStars.push({ ...r, years: [r.year] }); }
   for (const g of yearStars) { const ys = g.years.map(String); g.when = ys.length < 2 ? ys[0] : `${ys.slice(0, -1).join(', ')} and ${ys[ys.length - 1]}`; g.label = `${g.when} · ${g.en}`; }
+  for (let i = arriving.length - 1; i >= 0; i--) if (!arriving[i].line.text && !arriving[i].reading.text) { missed(arriving[i].line, arriving[i].reading); arriving.splice(i, 1); }
   const helper = arriving.some((s) => s.kind === 'help');
   const n = cards.length;
   const claim = one('code.depthResolve.stars_claim', `${pl(n, 'single', 'many')}${helper ? '_helper' : ''}`, { Count: NUMW[n] || n });
-  return { age, claim: { key: 'TEMPLATED tpl_depth · stars.claim', text: claim, draft: false }, help, test, arriving, yearStars, count: n };
+  return { age, claim: { key: 'TEMPLATED tpl_depth · stars.claim', text: claim, draft: false }, help, test, arriving, yearStars, count: n, misses: MISS };
 }
 
 // ── Energy Blueprint ────────────────────────────────────────────────
@@ -200,6 +209,7 @@ const BREAKER_ID = { 比劫: 'peers', 官杀混杂: 'mixed', 伤官: 'virtuoso',
 const WHEN = Object.fromEntries(['now', 'next', 'later', 'now next', 'now later', 'next later', 'now next later'].map((k) => [k, one('code.depthResolve.WHEN', k.replace(/ /g, '_'))]));
 /** The four parts: the structure, what the chart runs on and lacks (with the season), seen and unseen, pairings and clashes. */
 export function resolveBlueprint(chart, positions, opts = {}) {
+  MISS = [];
   const c = context(chart, opts); const { age, luck, cur } = c; const hu = c.hourUnknown;
   const dm = chart.pillars.day.stem; const dmEl = STEM_EL[dm];
   // 1 · the structure
@@ -238,7 +248,7 @@ export function resolveBlueprint(chart, positions, opts = {}) {
   } : null;
   // 2 · strongest, missing, the season
   const els = Object.entries(chart.elements || {}).map(([e, v]) => [e, v.score || 0]).sort((a, b) => b[1] - a[1]);
-  const [e1, e2] = els; const noun = (e) => FAMILY_NOUN[relationOf(e, dmEl)] || 'your own strength';
+  const [e1, e2] = els; const noun = (e) => FAMILY_NOUN[relationOf(e, dmEl)];
   const strongest = e1[1] >= 0.5
     ? fill('TEMPLATED tpl_depth · strongest.one', { a: e1[0], share: shareWords(e1[1]), a_noun: noun(e1[0]) })
     : fill('TEMPLATED tpl_depth · strongest.two', { a: e1[0], b: e2[0], share: shareWords(e1[1] + e2[1]), a_noun: noun(e1[0]), b_noun: noun(e2[0]) });
@@ -254,7 +264,8 @@ export function resolveBlueprint(chart, positions, opts = {}) {
     // AU-8 A (owner 2026-11-29): with no birth hour the label carries the Hour Gate caveat, and the line under it is the
     // plain missing line (the missing.open versions repeated the caveat and tied a habit to the unknown hour; retired).
     return { god: g.god, label: tag, ...unit(`GOD ${GOD_ID[g.god]} · missing`) };
-  }).filter((x) => x.text);
+  });
+  const missingKept = kept(missing);
   const seasonReading = season ? said(unit(`SEASON ${PINYIN[dm]}.${PINYIN[season.month]} · reading`)) : null;
   // AU-14 A (owner 2026-11-29, under I1 A): when the season warns against the very character the structure is built on,
   // one line joins the two statements on the page
@@ -267,14 +278,15 @@ export function resolveBlueprint(chart, positions, opts = {}) {
   const needs = (season?.asks || []).filter((a) => a.state !== 'absent').map((a) => ({
     label: words(NL, 'frame', NONE, NONE, { values: { rank: words(NL, 'rank', a.rank === 'primary' ? (['first', 'second', 'third'][primaryOrder.indexOf(a.stem)] || 'need') : 'support'), stem: a.stem, persona: persona(a.god), state: STATE_WORD[a.state] } }),
     ...unit(`GOD ${GOD_ID[a.god]} · season_need.${a.state}`),
-  })).filter((x) => x.text);
+  }));
+  const needsKept = kept(needs);
   const seasonCell = season ? { name: `${season.monthName}${dm}`, asks: season.asks.map((a) => a.stem).join(''), absentNeeds: season.asks.filter((a) => a.state === 'absent').map((a) => persona(a.god)) } : null;
   // 3 · seen and unseen
   const plainGods = []; const insideGods = [];
   for (const p of positions) (p.kind === 'stem' ? plainGods : insideGods).push(p.god);
   const tally = (arr) => [...new Set(arr)].map((g) => ({ god: g, n: arr.filter((x) => x === g).length }));
-  const plain = tally(plainGods).map(({ god, n }) => ({ label: `the ${persona(god)}${n > 1 ? `, ${n === 2 ? 'twice' : `${NUM_LOWER[n]} times`}` : ''}`, ...unit(`GOD ${GOD_ID[god]} · seen.plain`) })).filter((x) => x.text);
-  const inside = tally(insideGods).map(({ god }) => ({ label: `the ${persona(god)}`, ...unit(`GOD ${GOD_ID[god]} · seen.inside`) })).filter((x) => x.text);
+  const plain = tally(plainGods).map(({ god, n }) => ({ label: `the ${persona(god)}${n > 1 ? `, ${n === 2 ? 'twice' : `${NUM_LOWER[n]} times`}` : ''}`, ...unit(`GOD ${GOD_ID[god]} · seen.plain`) }));
+  const inside = tally(insideGods).map(({ god }) => ({ label: `the ${persona(god)}`, ...unit(`GOD ${GOD_ID[god]} · seen.inside`) }));
   const seenClose = unit('TEMPLATED tpl_depth · seen.close');
   // 4 · pairings and clashes: the god pairings the seats carry (one per seat, TG_PATTERNS order), then the branch bonds
   const present = new Set(positions.map((p) => p.god)); const taken = new Set(); const pairs = [];
@@ -286,7 +298,7 @@ export function resolveBlueprint(chart, positions, opts = {}) {
     const carriers = positions.filter((p) => !taken.has(p.id) && (a.includes(p.god) || b.includes(p.god)));
     if (!carriers.length) continue; carriers.forEach((p) => taken.add(p.id));
     const line = unit(`TG_PATTERN ${tp.key} · blueprint_line`);
-    if (line.text) pairs.push({ label: `${tp.en} · ${tp.zh}`, ...line });
+    if (line.text) pairs.push({ label: `${tp.en} · ${tp.zh}`, ...line }); else missed(line);
   }
   const bonds = oneBondPerPair(branchBonds(chart, { hourUnknown: hu })).map((b) => {
     const gs = b.gates.filter((g) => GATE_ORDER.includes(g)).sort((x, y) => GATE_ORDER.indexOf(x) - GATE_ORDER.indexOf(y));
@@ -307,11 +319,12 @@ export function resolveBlueprint(chart, positions, opts = {}) {
   return {
     title: one('code.depthResolve.blueprint_title', NONE, { An: an(en).replace(/^a/, 'A'), name: en, zh }), zh, en,
     structure: { reading, rule: fill(`TEMPLATED tpl_depth · structure_rule.${w.how}`, { element: w.element, count: NUM_LOWER[w.shown] || w.shown, god: P, holder }), statusLabel, status: statusUnit, rescue },
-    runs: { strongest, missing, season: seasonReading, bridge, needs, seasonCell },
-    seen: { plain, inside, close: seenClose },
+    runs: { strongest, missing: missingKept, season: seasonReading, bridge, needs: needsKept, seasonCell },
+    seen: { plain: kept(plain), inside: kept(inside), close: seenClose },
     pairs: { pairs, bonds, noneHard },
     // figures only (design pass BP1 A): the leading elements and what the season asks for, as data
     fig: { top: (e1[1] >= 0.5 ? [e1[0]] : [e1[0], e2[0]]).map((e) => String(e).toLowerCase()), asks: (season?.asks || []).map((a) => ({ stem: a.stem, rank: a.rank, state: a.state })), pick: w.stem || null, shown: w.shown || 0 },
+    misses: MISS,
   };
 }
 
@@ -362,13 +375,13 @@ export function resolveDomainView(page, chart, content, opts = {}) {
   const where = per.length === 1 ? one(DI, n === 1 ? 'sits_one' : n === 2 ? 'sits_both' : 'sits_all', { number: NUMW[n].toLowerCase(), chapter: CHAPTER[per[0][0]] })
     : `${per.map(([g, k], i) => one(DI, i === 0 ? pl(k, 'split_first_one', 'split_first_many') : 'split_next', { Number: NUMW[k], number: NUMW[k].toLowerCase(), chapter: CHAPTER[g] })).join(', ').replace(/, ([^,]*)$/, ' and $1')}.`;
   const intro = n ? `${one(DI, pl(n, 'rules_one', 'rules_many'), { Number: NUMW[n], domain: d })} ${where}` : one(DI, 'rules_none', { domain: d });
-  // the Advisor tabs: By decade and By year (the lines the station holds)
+  // the Advisor tabs: By decade (the decade lines the station holds) and By year
   const byDecade = luck.filter((l) => RULING[l.god]?.includes(d) && l.startAge >= DEC_MIN && l.startAge <= DEC_MAX && !childhoodDecade(l, d)).map((l) => {
     const t = l.endAge < age ? 'lived' : 'ahead';
     return { label: decLabel(l, l === cur), text: stationWords(`GOD ${GOD_ID[l.god]} · decade_lines.${d}.${l.pole}.${t}`) || null, src: `GOD ${GOD_ID[l.god]} · decade_lines.${d}.${l.pole}.${t}` };
   }).filter((x) => x.text);
   const byYear = cur ? flowYears(chart, Math.max(nowYear, cur.startYear), cur.endYear, { hourUnknown: c.hourUnknown }).filter((y) => RULING[y.god]?.includes(d)).map((y) => ({
     label: one('code.depthResolve.period_label', 'year', { year: y.year, a: an(persona(y.god)), persona: persona(y.god) }), ...unit(`GOD ${GOD_ID[y.god]} · year_domain.${d}`),
-  })).filter((x) => x.text) : [];
+  })) : []; // a year whose line the station does not hold stays here with no text: the page draws only the years with a line
   return { domain: d, headline: page.headline, intro, how: page.how, pattern: page.pattern, blocks, byDecade, byYear, lit: page.seats.map((p) => p.id), empty: page.empty, notes: page.notes };
 }

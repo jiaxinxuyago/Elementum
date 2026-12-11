@@ -258,6 +258,7 @@ function DomainPaper({ v, positions, age, hourUnknown, tier, onUpgrade, onChapte
         <Lock what={frame('code.DepthViews.domain_frames', 'seats_lock', { domain: v.domain })} onUpgrade={onUpgrade} />
       </>
     ) }] : [];
+  const years = v.byYear.filter(shown); // the years whose line the station holds: none drawn, and no "no year" line, when every line is missing
   const passages = (list, render, k) => list.map((x) => ({ key: `${k}${x.label}`, group: k, node: <div className="dpp-seat"><h3 className="paper-h2">{x.label}</h3>{render(x)}</div> }));
   const lockPage = (what) => <div className="paper dpp-page"><Lock tier="Advisor" what={what} onUpgrade={onUpgrade} /></div>;
   const none = (t) => <div className="paper dpp-page"><p className="paper-p">{t}</p></div>;
@@ -279,7 +280,7 @@ function DomainPaper({ v, positions, age, hourUnknown, tier, onUpgrade, onChapte
       {tab === 0 ? <FitPages blocks={[...how, life, ...seats]} tail={tail} pageClass="paper dpp-page dpp-ruled"
         top={(b, cont) => (b.own ? null : <span className="paper-ey">{cont ? seatHead : 'How you are'}</span>)} /> : null}
       {tab === 1 ? (adv ? (v.byDecade.length ? <FitPages blocks={passages(v.byDecade, (x) => <p className="paper-p">{x.text}</p>, 'dec')} pageClass="paper dpp-page dpp-ruled" fallback={3} /> : none(frame('code.DepthViews.domain_frames', 'decade_none', { domain: v.domain }))) : lockPage(frame('code.DepthViews.domain_frames', 'decade_lock', { domain: v.domain }))) : null}
-      {tab === 2 ? (adv ? (v.byYear.length ? <FitPages blocks={passages(v.byYear, (x) => <PU u={x} />, 'yr')} pageClass="paper dpp-page dpp-ruled" fallback={3} /> : none(frame('code.DepthViews.domain_frames', 'year_none', { domain: v.domain }))) : lockPage(frame('code.DepthViews.domain_frames', 'year_lock', { domain: v.domain }))) : null}
+      {tab === 2 ? (adv ? (v.byYear.length ? (years.length ? <FitPages blocks={passages(years, (x) => <PU u={x} />, 'yr')} pageClass="paper dpp-page dpp-ruled" fallback={3} /> : null) : none(frame('code.DepthViews.domain_frames', 'year_none', { domain: v.domain }))) : lockPage(frame('code.DepthViews.domain_frames', 'year_lock', { domain: v.domain }))) : null}
     </div>
   );
 }
@@ -327,12 +328,12 @@ function DomainReadingCards({ v, positions, age, hourUnknown, tier, onUpgrade, o
             : <p className="body2" style={{ margin: 0 }}>{nodes(frame('code.DepthViews.domain_frames', 'decade_none'), { domain: v.domain })}</p>}
         </div>
       ) : <div className="cardstock dp-seats"><Lock tier="Advisor" what={frame('code.DepthViews.domain_frames', 'decade_lock', { domain: v.domain })} onUpgrade={onUpgrade} /></div>)}
-      {tab === 2 && (adv ? (
+      {tab === 2 && (adv ? (v.byYear.length && !v.byYear.some(shown) ? null : (
         <div className="cardstock dp-seats">
-          {v.byYear.length ? v.byYear.map((x) => <div key={x.label} className="dp-seat"><span className="dp-seatmeta">{x.label}</span><U u={x} /></div>)
+          {v.byYear.length ? v.byYear.filter(shown).map((x) => <div key={x.label} className="dp-seat"><span className="dp-seatmeta">{x.label}</span><U u={x} /></div>)
             : <p className="body2" style={{ margin: 0 }}>{nodes(frame('code.DepthViews.domain_frames', 'year_none'), { domain: v.domain })}</p>}
         </div>
-      ) : <div className="cardstock dp-seats"><Lock tier="Advisor" what={frame('code.DepthViews.domain_frames', 'year_lock', { domain: v.domain })} onUpgrade={onUpgrade} /></div>)}
+      )) : <div className="cardstock dp-seats"><Lock tier="Advisor" what={frame('code.DepthViews.domain_frames', 'year_lock', { domain: v.domain })} onUpgrade={onUpgrade} /></div>)}
     </>
   );
 }
@@ -576,12 +577,12 @@ export function BlueprintPage({ B, tier, onUpgrade, seek, ease, Use, art = null,
         ) : null}
         <div className="cardstock dp-bp dp-bpf"><span className="dp-stepey">3 · Seen</span>
           <GatesFigure cols={cols} mode="plain" Use={Use} />
-          <p className="elpos-domread dp-text" style={{ marginBottom: 0 }}><Lab>In plain view.</Lab></p>
+          {seen.plain.length > 0 && <p className="elpos-domread dp-text" style={{ marginBottom: 0 }}><Lab>In plain view.</Lab></p>}
           {seen.plain.map((x) => <div key={x.key}><Meta>{x.label}</Meta><U u={x} /></div>)}
         </div>
         <div className="cardstock dp-bp dp-bpf"><span className="dp-stepey">3 · Unseen</span>
           <GatesFigure cols={cols} mode="inside" Use={Use} />
-          <p className="elpos-domread dp-text" style={{ marginBottom: 0 }}><Lab>Inside.</Lab></p>
+          {seen.inside.length > 0 && <p className="elpos-domread dp-text" style={{ marginBottom: 0 }}><Lab>Inside.</Lab></p>}
           {seen.inside.map((x) => <div key={x.key}><Meta>{x.label}</Meta><U u={x} /></div>)}
           <U u={seen.close} />
         </div>
@@ -597,12 +598,12 @@ export function BlueprintPage({ B, tier, onUpgrade, seek, ease, Use, art = null,
   return (
     <>
       {head}
-      <div className="cardstock dp-bp"><span className="dp-stepey">1 · Your structure</span>
+      {s.reading.text || s.rule.text || s.status.text || s.rescue ? <div className="cardstock dp-bp"><span className="dp-stepey">1 · Your structure</span>
         <U u={s.reading} />
         {s.rule.text ? <><Meta>why · the revealed-stem rule</Meta><U u={s.rule} /></> : null}
         {s.status.text ? <p className="elpos-domread dp-text"><Lab>{s.statusLabel}</Lab> {s.status.text}</p> : null}
         {s.rescue && <><Meta>{s.rescue.label}</Meta><U u={s.rescue} /></>}
-      </div>
+      </div> : null}
       <div className="cardstock dp-bp"><span className="dp-stepey">2 · What your chart runs on and lacks</span>
         {r.strongest.text ? <p className="elpos-domread dp-text"><Lab>Strongest.</Lab> {r.strongest.text}</p> : null}
         {r.missing.length > 0 && <p className="elpos-domread dp-text" style={{ marginBottom: 0 }}><Lab>Missing.</Lab></p>}
@@ -614,18 +615,18 @@ export function BlueprintPage({ B, tier, onUpgrade, seek, ease, Use, art = null,
           <span className="role-pill fric" style={{ marginLeft: 10 }}><Use id="ar-down" />Ease</span>{ease.map((e) => <span key={e} className={`node n-${e} dp-mini`} />)}
         </div>
       </div>
-      <div className="cardstock dp-bp"><span className="dp-stepey">3 · Seen and unseen</span>
-        <p className="elpos-domread dp-text" style={{ marginBottom: 0 }}><Lab>In plain view.</Lab></p>
+      {seen.plain.length || seen.inside.length || seen.close.text ? <div className="cardstock dp-bp"><span className="dp-stepey">3 · Seen and unseen</span>
+        {seen.plain.length > 0 && <p className="elpos-domread dp-text" style={{ marginBottom: 0 }}><Lab>In plain view.</Lab></p>}
         {seen.plain.map((x) => <div key={x.key}><Meta>{x.label}</Meta><U u={x} /></div>)}
-        <p className="elpos-domread dp-text" style={{ marginBottom: 0 }}><Lab>Inside.</Lab></p>
+        {seen.inside.length > 0 && <p className="elpos-domread dp-text" style={{ marginBottom: 0 }}><Lab>Inside.</Lab></p>}
         {seen.inside.map((x) => <div key={x.key}><Meta>{x.label}</Meta><U u={x} /></div>)}
         <U u={seen.close} />
-      </div>
-      <div className="cardstock dp-bp"><span className="dp-stepey">4 · Pairings and clashes</span>
+      </div> : null}
+      {pairs.pairs.length || pairs.bonds.some(shown) || pairs.noneHard ? <div className="cardstock dp-bp"><span className="dp-stepey">4 · Pairings and clashes</span>
         {pairs.pairs.map((x) => <div key={x.key}><Meta>{x.label}</Meta><U u={x} /></div>)}
         {pairs.bonds.filter(shown).map((x, i) => <div key={x.key + i}><Meta>{x.label}</Meta><U u={x} /></div>)}
         {pairs.noneHard && <U u={pairs.noneHard} className="body2 el-domlock dp-note" />}
-      </div>
+      </div> : null}
     </>
   );
 }

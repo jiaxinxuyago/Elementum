@@ -90,7 +90,7 @@ export default function AlmanacMonthB1({ onBack, onOpenCodex, kit }) {
   // the reading and its advice · the days to plan around · behind the reading
   if (view === 'sits') {
     const sents = String(L.body?.text || '').match(/[^.!?]+[.!?]+/g) || [];
-    const ahead = (m.marked || []).filter((a) => a.date >= today).slice(0, 5);
+    const ahead = (m.marked || []).filter((a) => a.date >= today && a.head.text).slice(0, 5);
     const sections = [
       { key: 'read', node: <>
         <img className="paper-art amb-art" src={art} alt="" />

@@ -42,8 +42,12 @@ function unit(keys, fill = {}) {
   const put = (t) => String(t).replace(/\{el\}/g, elw(fill.el) || '').replace(/\{e\}/g, elw(fill.el) || '').replace(/\{g\}/g, elw(fill.g) || '');
   return raw != null ? { key, text: put(raw), draft: false } : { key, text: null, draft: true };
 }
+// The keys of the units the page leaves out because the station does not hold them (owner Q49): the page model lists
+// them under `misses` for the coverage tools. No view reads it.
+let MISS = null;
+const missed = (...us) => { for (const u of us) if (u && !u.text && MISS) MISS.push(u.key); };
 // a unit that is the whole of an optional block: none when the station does not hold it
-const said = (u) => (u?.text ? u : null);
+const said = (u) => { if (u?.text) return u; missed(u); return null; };
 // the ground line by the relation and the direction of the energy above it (audit M3 A); the older keys stand in until written
 const groundKeys = (rel, dir, lived) => (lived ? [`TEMPLATED tpl_chapters · ground.${rel}.${dir}.lived`, `TEMPLATED tpl_chapters · ground.${rel}.lived`] : [`TEMPLATED tpl_chapters · ground.${rel}.${dir}`, `TEMPLATED tpl_almanac · ground.${rel}`]);
 const LATE_AGE = 55; // a decade from 55 on, and a reader from 55 on, read their own lines (audit M5 A)
@@ -74,6 +78,7 @@ const ranked = (w) => DOMAINS.filter((d) => w[d] > 0).sort((a, b) => w[b] - w[a]
  * @returns { energy:true, age, birthYear, nowYear, gateNow, claim, current, strip, chapters, years, lived }
  */
 export function resolveEnergyChapters(chart, positions, opts = {}) {
+  MISS = [];
   const who = readerAge(chart, opts.year) || { age: 30, birthYear: null, nowYear: new Date().getFullYear() };
   const { age, birthYear, nowYear } = who;
   const ctx = almanacContext(chart, { hourUnknown: !!opts.hourUnknown });
@@ -140,7 +145,7 @@ export function resolveEnergyChapters(chart, positions, opts = {}) {
         const shown = new Set(lines.map((x) => x.domain));
         // a decade from sixty-five shows no Career chip; the next domain by the ranking fills in (re-score rule 5, 2026-12-04).
         // From the reader's sixty-fifth year no current decade shows one either, whenever it began (final pass, Q4-001)
-        d.favours = ranked(l.weights).filter((dm) => !held(dm) && !shown.has(dm) && !((l.startAge >= 65 || age >= 65) && dm === 'Career')).slice(0, 3).map((dm) => ({ domain: dm, ...pair(`ENERGY ${l.fn.toLowerCase()} · favours.decade.${dm}.${l.dir}`) })).filter((f) => f.text);
+        d.favours = ranked(l.weights).filter((dm) => !held(dm) && !shown.has(dm) && !((l.startAge >= 65 || age >= 65) && dm === 'Career')).slice(0, 3).map((dm) => ({ domain: dm, ...pair(`ENERGY ${l.fn.toLowerCase()} · favours.decade.${dm}.${l.dir}`) })).filter((f) => { if (f.text) return true; missed(f); return false; });
       }
       return d;
     });
@@ -154,7 +159,9 @@ export function resolveEnergyChapters(chart, positions, opts = {}) {
     if (t === 'now' && !minor) {
       const first = seekEls[0];
       const brings = first ? luck.find((l) => l.el === first && decTense(l) !== 'lived') : null;
-      out.manual = { ...unit(`ENERGY ${e.fn.toLowerCase()} · chapter_manual.${e.dir}`, fill),
+      // the chapter's working line, with its Seek row: none when the station does not hold the line
+      const mu = said(unit(`ENERGY ${e.fn.toLowerCase()} · chapter_manual.${e.dir}`, fill));
+      out.manual = mu && { ...mu,
         seek: seekEls.slice(0, 2).map((el) => ({ el, fn: ctx.fn[el] })),
         brings: first ? words('code.chaptersResolve.brings', 'one', brings ? (decTense(brings) === 'now' ? 'now' : 'coming') : 'none', NONE, { values: { el: elw(first), year: brings?.startYear } }) : null };
     }
@@ -175,7 +182,7 @@ export function resolveEnergyChapters(chart, positions, opts = {}) {
   // a year runs from 立春 (about 4 February): before it, the year still running is the one before (section audit 2026-10-21)
   const yearNow = opts.year ?? periodOf('year', new Date()).baziYear ?? nowYear;
   let prevKey = null; const landSeen = {};
-  const years = flowYears(chart, yearNow, yearNow + 5, { hourUnknown: ctx.hourUnknown }).map((y) => {
+  const yearCards = flowYears(chart, yearNow, yearNow + 5, { hourUnknown: ctx.hourUnknown }).map((y) => {
     const e = readEnergy(ctx, y.stem, y.branch, null);
     // years come in pairs of one element: the second of a pair reads the .b line
     const yk = `ENERGY ${e.fn.toLowerCase()} · year.${stateOf(e)}`; const ykey = yk === prevKey ? `${yk}.b` : yk; prevKey = yk;
@@ -196,10 +203,12 @@ export function resolveEnergyChapters(chart, positions, opts = {}) {
       newDecade: nextDec && y.year === nextDec.startYear ? nextDec.el : null,
       // a reader under sixteen reads the child year line (.early) where one is written (re-score rule 4a, 2026-12-04)
       ...unit([...(minor ? [`${ykey}.early`] : []), ykey], { el: e.el }),
-      land: b && landU.text ? { kind, gate: b.g, label: words('code.chaptersResolve.land_label', 'one', NONE, NONE, { values: { verb: LAND_VERB[kind], gate: GATE_NAME[b.g] } }), ...landU } : null,
+      land: b && said(landU) ? { kind, gate: b.g, label: words('code.chaptersResolve.land_label', 'one', NONE, NONE, { values: { verb: LAND_VERB[kind], gate: GATE_NAME[b.g] } }), ...landU } : null,
       stars: arrivingStars(chart, { stem: y.stem, branch: y.branch }, { hourUnknown: ctx.hourUnknown }).filter((s) => !s.natal && s.en && !(under && ROMANCE_GUESTS.has(s.id))).map((s) => ({ id: s.id, en: s.en })),
     };
   });
+  // a year whose line the station does not hold is left out, card and landing
+  const years = yearCards.filter((y) => { if (y.text) return true; missed(y, y.land); return false; });
   const lived = cur ? Array.from({ length: Math.max(0, yearNow - cur.startYear) }, (_, i) => { const yr = cur.startYear + i; const HS = '甲乙丙丁戊己庚辛壬癸'; const EB = '子丑寅卯辰巳午未申酉戌亥'; const st = HS[(((yr - 4) % 10) + 10) % 10]; return { year: yr, el: STEM_ELEM[st], step: liftOf(ctx, energyMix(st, EB[(((yr - 4) % 12) + 12) % 12])).step }; }) : [];
 
   const chNow = chapters.find((c) => c.key === gateNow);
@@ -210,7 +219,7 @@ export function resolveEnergyChapters(chart, positions, opts = {}) {
     // the catalogue beat reads `current.persona` as the decade's name
     current: cur ? { el: cur.el, persona: elw(cur.el), startYear: cur.startYear, endYear: cur.endYear } : null,
     strip: luck.filter((l) => l.startAge <= decMax).map((l) => ({ startAge: l.startAge, startYear: l.startYear, el: l.el, persona: elw(l.el), step: l.lift.step, pole: l.lift.step >= 2 ? 'helping' : 'heavy', now: l === cur })),
-    chapters, years, lived, fnWord: FN_WORD,
+    chapters, years, lived, fnWord: FN_WORD, misses: MISS,
   };
 }
 // the word of an element the engine keys by its name (owner Q35: the key stays, the page prints the station's word)

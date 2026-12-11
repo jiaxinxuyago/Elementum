@@ -72,6 +72,9 @@ const depthUnit = (key) => { const t = depthWords(key); return t ? { key, text: 
 const chapterUnit = (key, fallback) => { const t = chapterWords(key); return t ? { key, text: t, draft: false } : fallback; };
 const pairUnit = (key) => { const u = unit(key); const [lean, over] = String(u.text || '').split('|'); return { ...u, lean, over }; };
 const lc = (s) => String(s || '').toLowerCase();
+// The keys of the units the page leaves out because the station does not hold them (owner Q49): the page model lists
+// them under `misses` for the coverage tools. No view reads it.
+let MISS = null;
 
 // the verb of a landing, set into the landing clause with a small first letter (the station holds it with a capital)
 const landVerb = (kind) => { const v = words('code.chaptersResolve.LAND_VERB', kind); return v ? v.charAt(0).toLowerCase() + v.slice(1) : v; };
@@ -151,7 +154,7 @@ function domainBoard(r, hor, yearGod) {
     const x = r.domains[d]; const row = { domain: d, lvl: x.lvl, dir: x.dir, why: x.why };
     if (x.lvl < 2) return row;
     if (hor === 'year') {
-      if (x.why.includes('energy')) { const u = depthUnit(`GOD ${GOD_ID[yearGod]} · year_domain.${d}`); if (u.text) row.line = u; } // a line the station does not hold: the row has none
+      if (x.why.includes('energy')) { const u = depthUnit(`GOD ${GOD_ID[yearGod]} · year_domain.${d}`); if (u.text) row.line = u; else MISS?.push(u.key); } // a line the station does not hold: the row has none
       return row;
     }
     // a reader under sixteen is not shown the Career and Wealth pairs (owner P-3 A, 2026-12-01)
@@ -193,6 +196,7 @@ const atNoon = (iso) => { const [y, m, d] = iso.split('-').map(Number); return n
  * @param opts   { kind: 'day'|'month'|'year'|'hub', date (Date or ISO), hourUnknown, birthDate }
  */
 export function resolveAlmanac(chart, opts = {}) {
+  MISS = [];
   const day = typeof opts.date === 'string' ? opts.date : isoDay(opts.date || new Date());
   const ctx = almanacContext(chart, { hourUnknown: opts.hourUnknown, birthDate: opts.birthDate });
   const { presence } = rolesOf(chart);
@@ -202,7 +206,7 @@ export function resolveAlmanac(chart, opts = {}) {
     const t = atNoon(day); t.setDate(t.getDate() - ((t.getDay() + 6) % 7)); const monday = isoDay(t);
     const week = leadsFor(ctx, monday, 7); const r = week.find((x) => x.period.start === day);
     const m = { ...common(ctx, r, 'day', presence), domains: domainBoard(r, 'day'), week: week.map((x) => ribbonItem(x, WD[atNoon(x.period.start).getDay()])) };
-    m.ahead = leadsFor(ctx, day, 36).slice(1).filter((x) => x.loud >= 4).slice(0, 6).map((x) => ({ date: x.period.start, el: x.energy.el, sign: x.lead.kind, head: headline(x) })).filter((x) => x.head.text);
+    m.ahead = leadsFor(ctx, day, 36).slice(1).filter((x) => x.loud >= 4).slice(0, 6).map((x) => ({ date: x.period.start, el: x.energy.el, sign: x.lead.kind, head: headline(x) }));
     if (kind === 'hub') {
       const mo = readPeriod(ctx, periodOf('month', day), { asOf: day }); const yr = readPeriod(ctx, periodOf('year', day), { asOf: day });
       const cur = ctx.luck.find((l) => l.startYear <= Number(day.slice(0, 4)) && Number(day.slice(0, 4)) <= (l.endYear ?? l.startYear + 9));
@@ -212,6 +216,7 @@ export function resolveAlmanac(chart, opts = {}) {
         decade: cur ? { el: STEM_ELEM[cur.stem], startYear: cur.startYear, endYear: cur.endYear ?? cur.startYear + 9, yearOf: Number(day.slice(0, 4)) - cur.startYear + 1 } : null,
       };
     }
+    m.misses = MISS;
     return m;
   }
   if (kind === 'month') {
@@ -220,7 +225,7 @@ export function resolveAlmanac(chart, opts = {}) {
     const days = leadsFor(ctx, p.start, n);
     return { ...common(ctx, r, 'month', presence), domains: domainBoard(r, 'month'), season: seasonSlots(chart, r, opts.hourUnknown),
       days: days.map((x) => { const n = atNoon(x.period.start).getDate(); return ribbonItem(x, n === 1 || n % 5 === 0 ? String(n) : ''); }), today: day,
-      marked: days.filter((x) => x.loud >= 4).map((x) => ({ date: x.period.start, el: x.energy.el, sign: x.lead.kind, head: headline(x) })).filter((x) => x.head.text) };
+      marked: days.filter((x) => x.loud >= 4).map((x) => ({ date: x.period.start, el: x.energy.el, sign: x.lead.kind, head: headline(x) })), misses: MISS };
   }
   // the year: Life Chapters' line, the Domains section's By-year lines
   const p = periodOf('year', day); const r = readPeriod(ctx, p, { asOf: day });
@@ -239,7 +244,7 @@ export function resolveAlmanac(chart, opts = {}) {
   const nextDec = ctx.luck.find((l) => l.startYear > p.baziYear); if (nextDec) ahead.push({ when: String(nextDec.startYear), el: STEM_ELEM[nextDec.stem], text: aheadLine('decade', { age: nextDec.startAge }) });
   // a gate or a decade turns on the birthday, so a year-only row sorts by it and not ahead of a dated row of its year (owner ALM-9 A, 2026-12-01)
   const bday = ctx.birthDate ? ctx.birthDate.slice(4) : '-12-31'; const at = (x) => (x.when.length === 4 ? x.when + bday : x.when);
-  return { ...common(ctx, r, 'year', presence), domains: domainBoard(r, 'year', r.god), season: seasonSlots(chart, r, opts.hourUnknown), months,
+  return { ...common(ctx, r, 'year', presence), misses: MISS, domains: domainBoard(r, 'year', r.god), season: seasonSlots(chart, r, opts.hourUnknown), months,
     decade: cur ? { el: STEM_ELEM[cur.stem], yearOf: p.baziYear - cur.startYear + 1, startYear: cur.startYear } : null, ahead: ahead.sort((a, b) => (at(a) < at(b) ? -1 : at(a) > at(b) ? 1 : 0)).slice(0, 3) };
 }
 

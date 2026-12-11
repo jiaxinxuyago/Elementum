@@ -63,6 +63,8 @@ const Use = ({ id, style }) => <svg viewBox="0 0 24 24" style={style} aria-hidde
 const Sprite = () => <span style={{ display: 'none' }} dangerouslySetInnerHTML={{ __html: `<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>${JOURNEY_DEFS}</defs></svg>` }} />;
 
 /** A unit's text. A unit the station does not hold has no text, and its place draws nothing (owner Q49). */
+// a list of days with their headlines: an empty list keeps its card as before, a list whose every headline is missing draws nothing
+const headed = (list) => !list.length || list.some((a) => a.head.text);
 function T({ u, className = 'al-t' }) {
   if (!u?.text) return null;
   return <p className={className}>{u.text}</p>;
@@ -407,8 +409,8 @@ function DayFlow({ m, date, setDate, tier, onOpenCodex }) {
         <div className="al-card"><div className="al-l"><span>Where today lands in your life</span></div><TopAreas rows={m.domains} hor="day" /></div>
         <div className="al-card"><div className="al-l"><span>This week</span></div><Ribbon items={m.week} now={date} onPick={setDate} note="Tap a day to open it." /></div>
       </> : <Lock tier="Seeker" what="The two parts of your life today touches most, and your week, open with Seeker." />}
-      {adv ? <div className="al-card"><div className="al-l"><span>Days to plan around</span><span className="r">the next five weeks</span></div>
-        <div className="al-list">{m.ahead.map((a) => <button type="button" key={a.date} className="al-li" onClick={() => setDate(a.date)}><span className="d">{fmt(a.date)}</span><Dot el={a.el} size={22} /><span>{a.head.text}</span></button>)}</div></div>
+      {adv ? (headed(m.ahead) ? <div className="al-card"><div className="al-l"><span>Days to plan around</span><span className="r">the next five weeks</span></div>
+        <div className="al-list">{m.ahead.filter((a) => a.head.text).map((a) => <button type="button" key={a.date} className="al-li" onClick={() => setDate(a.date)}><span className="d">{fmt(a.date)}</span><Dot el={a.el} size={22} /><span>{a.head.text}</span></button>)}</div></div> : null)
         : seeker ? <Lock tier="Advisor" what="The days to plan around in the next five weeks open with Advisor." /> : null}
       <Behind hor="day" tier={tier} open={work} onToggle={() => setWork((v) => !v)} onOpenCodex={onOpenCodex} codexKey={codexKey} />
       {adv && work ? <Workings m={m} who="today" what="today" /> : null}
@@ -452,8 +454,8 @@ function AlmanacDayOld({ onBack, onOpenCodex }) {
         <div className="al-card"><div className="al-l"><span>Your chart today</span></div><ChartToday c={m.chartToday} what="today" /></div>
         <div className="al-card"><div className="al-l"><span>This week</span></div><Ribbon items={m.week} now={date} onPick={setDate} note="Bars: lift or weight. Signs: each day's lead. Tap a day to open it." /></div>
       </> : <Lock tier="Seeker" what="Your eight domains, what the day favours in each, your chart today and the week open with Seeker." />}
-      {adv ? <div className="al-card"><div className="al-l"><span>Days to plan around</span><span className="r">the next five weeks</span></div>
-        <div className="al-list">{m.ahead.map((a) => <button type="button" key={a.date} className="al-li" onClick={() => setDate(a.date)}><span className="d">{fmt(a.date)}</span>{DP2 ? <Dot el={a.el} size={22} /> : <span style={{ color: `var(--${a.el})` }}><Use id={`el-${a.el.toLowerCase()}`} /></span>}<span>{a.head.text}</span></button>)}</div></div>
+      {adv ? (headed(m.ahead) ? <div className="al-card"><div className="al-l"><span>Days to plan around</span><span className="r">the next five weeks</span></div>
+        <div className="al-list">{m.ahead.filter((a) => a.head.text).map((a) => <button type="button" key={a.date} className="al-li" onClick={() => setDate(a.date)}><span className="d">{fmt(a.date)}</span>{DP2 ? <Dot el={a.el} size={22} /> : <span style={{ color: `var(--${a.el})` }}><Use id={`el-${a.el.toLowerCase()}`} /></span>}<span>{a.head.text}</span></button>)}</div></div> : null)
         : seeker ? <Lock tier="Advisor" what="The days to plan around in the next five weeks open with Advisor." /> : null}
       </Leaves>}
     </main>
@@ -486,7 +488,7 @@ function AlmanacMonthOld({ onBack, onOpenCodex }) {
         {/* Beta 1 (owner 2026-12-02): "a calendar view of the month reading is not necessary, we only need an
             overview of the month like the Today's reading". The day by day card stays on elementum.life until release. */}
         {DP2 ? null : <div className="al-card"><div className="al-l"><span>The month, day by day</span><span className="r">{m.marked.length} loud days</span></div><Ribbon items={m.days} now={m.today} bare note="Bars coloured by each day's energy. Signs mark the loud days." />
-          <div className="al-list">{m.marked.map((a) => <div key={a.date} className="al-li"><span className="d">{fmt(a.date)}</span><Sign kind={a.sign} size={16} /><span>{a.head.text}</span></div>)}</div></div>}
+          <div className="al-list">{m.marked.filter((a) => a.head.text).map((a) => <div key={a.date} className="al-li"><span className="d">{fmt(a.date)}</span><Sign kind={a.sign} size={16} /><span>{a.head.text}</span></div>)}</div></div>}
       </> : <Lock tier="Seeker" what={DP2 ? 'Where the month lands, your domains and the season open with Seeker.' : 'Where the month lands, your domains, the season and every day of the month open with Seeker.'} />}
       </Leaves>}
     </main>
@@ -625,7 +627,7 @@ function AlmanacHubOld({ onOpen }) {
   const m = useModel('hub', isoDay(new Date()));
   const dayM = useModel('day', isoDay(new Date()));   // V5: the week strip on the hub (Seeker, as on the Day page)
   if (!m) return null;
-  const h = m.hub; const t = new Date(); const next = m.ahead[0];
+  const h = m.hub; const t = new Date(); const next = m.ahead.find((a) => a.head.text);
   const tile = (x, eyebrow, route) => (
     <button type="button" className={`al-card al-tile${V5_LIVE ? ' v5-tileart' : ''}`} onClick={() => onOpen?.(route)}>
       {V5_LIVE ? <span className="v5-tart" style={{ backgroundImage: `url('${elementArt(x.el, route === 'app-year' ? null : undefined)}')` }} /> : null}

@@ -52,6 +52,9 @@ for (const [birth, hu] of charts) {
   unitOk('Blueprint · 2 season', B.runs.season); B.runs.needs.forEach((x) => unitOk('Blueprint · 2 season', x));
   [...B.seen.plain, ...B.seen.inside, B.seen.close].forEach((x) => unitOk('Blueprint · 3 seen and unseen', x));
   [...B.pairs.pairs, ...B.pairs.bonds, B.pairs.noneHard].forEach((x) => unitOk('Blueprint · 4 pairings and clashes', x));
+  // the units the page leaves out because the station does not hold them (a list row, or a whole block): the model lists
+  // their keys under `misses` (owner Q49), so each one counts as a placeholder here
+  for (const k of B.misses || []) count('Blueprint · left out (not written)', k, false);
   rendered++;
 }
 console.log(`${rendered} charts rendered (the three review charts + ${N} seeded random)\n`);
